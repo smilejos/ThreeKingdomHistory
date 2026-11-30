@@ -4,6 +4,7 @@
 
 - **新接手先讀 `.claude/skills/project-guide/SKILL.md`**：專案目標、已確定的決策（例如不要章節、地圖只標戰役）、架構、部署、已知問題。
 - 動到 `data/` 底下任何資料前，先讀 `.claude/skills/history-data/SKILL.md`。
+- **開新朝代**照 project-guide §10 SOP：一個朝代一套單元集（郡界＋地形範圍），每個朝代在自己的分支／worktree 做。
 - 資料改完一定跑 `npm run check`；程式改完跑 `npx tsc -b`；改完在瀏覽器實際看過。
 - 受眾是 7–12 歲孩子：介面文字口語、正向；演義情節不可當史實。
 - 不要新增需要每個朝代手寫的敘事內容（章節、導讀等），先問使用者。

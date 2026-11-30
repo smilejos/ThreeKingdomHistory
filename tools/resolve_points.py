@@ -117,15 +117,13 @@ def main():
             points[key] = {
                 'coord': [round(float(best['X_COOR']), 3), round(float(best['Y_COOR']), 3)],
                 'src': 'chgis-v6' if gap == 0 else f'chgis-v6(年代差{gap})',
-                'loc': best['PRES_LOC'][:40],
             }
     with open(OUT, 'w', encoding='utf-8') as f:
         f.write('# 縣治座標表（由 tools/resolve_points.py 產生，可手動修正；手改請設 src: manual）\n')
         f.write('# 位置參考：CHGIS V6（Harvard / Fudan），座標取至小數三位。\n')
         f.write('points:\n')
         for k, v in points.items():
-            loc = v.get('loc', '').replace('"', '')
-            f.write(f'  "{k}": {{coord: [{v["coord"][0]}, {v["coord"][1]}], src: "{v["src"]}", loc: "{loc}"}}\n')
+            f.write(f'  "{k}": {{coord: [{v["coord"][0]}, {v["coord"][1]}], src: "{v["src"]}"}}\n')
     print(f'resolved {len(points)}, missing {len(missing)}')
     print(' '.join(missing))
 
