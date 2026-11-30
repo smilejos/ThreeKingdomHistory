@@ -28,3 +28,8 @@ export function westernLabel(t: number) {
   const y = yearOf(t);
   return y > 0 ? `西元 ${y} 年` : `西元前 ${1 - y} 年`;
 }
+
+/** 年代線上的年份，例如「約前2070」「前221」「220」 */
+export function yearText({ y, approx }: { y: number; approx: boolean }) {
+  return (approx ? '約' : '') + (y > 0 ? `${y}` : `前${1 - y}`);
+}

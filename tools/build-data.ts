@@ -14,8 +14,8 @@ import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { z } from 'zod';
 import {
-  Place, Polity, TerritoryChange, Event, Era, Track, toT,
-  type CompiledData, type PlaceT,
+  Place, Polity, TerritoryChange, Event, Era, Track, Region, Civilization, Period, toT, toYear,
+  type CompiledData, type PlaceT, type WorldData,
 } from '../src/data/schema';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -49,9 +49,11 @@ function main() {
   const placeById = new Map(places.map((p) => [p.id, p]));
   dupCheck(places.map((p) => p.id), 'place');
 
+  const eraRange = new Map<string, [number, number]>();
   for (const eraDir of fs.readdirSync(path.join(ROOT, 'data/eras'))) {
-    compileEra(`data/eras/${eraDir}`, eraDir, places, placeById);
+    eraRange.set(eraDir, compileEra(`data/eras/${eraDir}`, eraDir, places, placeById));
   }
+  compileWorld(eraRange);
 
   if (warns.length) console.log(`\n⚠️  ${warns.length} 個警告\n` + warns.map((w) => '  - ' + w).join('\n'));
   if (errors.length) {
@@ -61,7 +63,7 @@ function main() {
   console.log('\n✅ 驗證通過');
 }
 
-function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>) {
+function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number] {
   const meta = load(`${dir}/meta.yaml`) as {
     title: string; unit_set: string; start: string; end: string; eras: unknown[]; decor?: string;
   };
@@ -230,6 +232,50 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     fs.mkdirSync(path.dirname(p), { recursive: true });
     fs.writeFileSync(p, JSON.stringify(out));
   }
+  return [T0, T1];
+}
+
+/** 入口資料：世界地圖的地區與古文明、各地區的年代線 → public/data/world.json */
+function compileWorld(eraRange: Map<string, [number, number]>) {
+  const regions = parseList(Region, (load('data/world/regions.yaml') as { regions: unknown[] }).regions, 'data/world/regions.yaml');
+  const civs = parseList(Civilization, (load('data/world/civilizations.yaml') as { civilizations: unknown[] }).civilizations, 'data/world/civilizations.yaml');
+  dupCheck(regions.map((r) => r.id), 'region');
+  dupCheck(civs.map((c) => c.id), 'civilization');
+  const regionIds = new Set(regions.map((r) => r.id));
+
+  const timelines: WorldData['timelines'] = {};
+  for (const f of files('data/timelines')) {
+    const rid = path.basename(f, '.yaml');
+    if (!regionIds.has(rid)) errors.push(`${f}: 找不到地區 ${rid}（檔名要等於 data/world/regions.yaml 的 id）`);
+    const periods = parseList(Period, (load(f) as { periods: unknown[] }).periods, f);
+    dupCheck(periods.map((p) => `${rid}/${p.id}`), 'period');
+    let prev = -Infinity;
+    timelines[rid] = periods.map((p) => {
+      const where = `${f} ${p.id}`;
+      const start = toYear(p.start), end = p.end ? toYear(p.end) : undefined;
+      if (end && end.y < start.y) errors.push(`${where}: end 早於 start`);
+      if (start.y < prev) errors.push(`${where}: 要依開始年份排序`);
+      prev = start.y;
+      let from: number | undefined;
+      if (p.era) {
+        const range = eraRange.get(p.era);
+        if (!range) errors.push(`${where}: 找不到時間軸 data/eras/${p.era}`);
+        else if (p.from) {
+          from = toT(p.from);
+          if (from < range[0] || from >= range[1]) errors.push(`${where}: from ${p.from} 不在時間軸 ${p.era} 範圍內`);
+        }
+      } else if (p.from) warns.push(`${where}: 有 from 但沒有 era，from 不會生效`);
+      return { id: p.id, name: p.name, note: p.note, start, end, era: p.era, from };
+    });
+  }
+
+  const out: WorldData = {
+    regions: regions.map((r) => ({ ...r, ready: (timelines[r.id] ?? []).some((p) => p.era) })),
+    civilizations: civs.map((c) => ({ ...c, since: toYear(c.since) })),
+    timelines,
+  };
+  console.log(`[world] 地區 ${regions.length}（可進入 ${out.regions.filter((r) => r.ready).length}）、古文明 ${civs.length}、年代線 ${Object.keys(timelines).join('、')}`);
+  if (!CHECK_ONLY && errors.length === 0) fs.writeFileSync(path.join(ROOT, 'public/data/world.json'), JSON.stringify(out));
 }
 
 function unitAdjacency(unitSet: string): [string, string][] {

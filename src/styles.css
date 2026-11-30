@@ -70,7 +70,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .title h1 { margin: 0; font: 900 24px var(--font-title); color: var(--gold-2); border-radius: 3px; padding: 7px 30px; letter-spacing: 3px; white-space: nowrap; text-shadow: 0 1px 0 #000; }
 
 /* ── 勢力一覽 ── */
-.legend { position: absolute; top: 14px; left: 14px; width: 200px; border-radius: 4px; overflow: hidden; max-height: calc(100% - 220px); display: flex; flex-direction: column; }
+.legend { position: absolute; top: 64px; left: 14px; width: 200px; border-radius: 4px; overflow: hidden; max-height: calc(100% - 270px); display: flex; flex-direction: column; }
 .legend-head { all: unset; cursor: pointer; font: 700 17px var(--font-title); color: var(--gold-2); letter-spacing: 3px; padding: 10px 14px 8px; border-bottom: 1px solid rgba(201,164,92,.45); margin: 0 4px; }
 .legend.closed .legend-head { border-bottom: 0; }
 .legend ul { list-style: none; margin: 0; padding: 6px 8px 8px; overflow-y: auto; }
@@ -143,3 +143,69 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .tl-dot.imp-3 { width: 7px; height: 7px; border-width: 1px; box-shadow: none; }
 .tl-dot:hover { transform: translate(-50%, -50%) scale(1.4); z-index: 3; }
 .tl-knob { position: absolute; top: -8px; bottom: -8px; width: 5px; margin-left: -2.5px; background: var(--gold-2); border: 1px solid #0A0806; border-radius: 1px; box-shadow: 0 0 10px rgba(230,207,143,.7); pointer-events: none; z-index: 4; }
+
+/* ── 入口：返回鈕、頁首 ── */
+.back { position: absolute; top: 14px; left: 14px; z-index: 10; text-decoration: none; font: 700 16px var(--font-title); color: var(--gold-2); letter-spacing: 1px;
+  background: var(--panel-bg); border: 1px solid var(--gold); box-shadow: var(--panel-frame); border-radius: 3px; padding: 8px 16px; }
+.back:hover { background: #3A2F22; color: #FFF3D0; }
+.title h1 small { font-size: 15px; font-weight: 700; color: var(--on-dark-soft); letter-spacing: 1px; margin-left: 4px; }
+.page-head { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); text-align: center; pointer-events: none; z-index: 5; }
+.page-head h1 { margin: 0 auto; display: inline-block; font: 900 30px var(--font-title); color: var(--gold-2); letter-spacing: 8px; padding: 7px 34px 7px 42px; border-radius: 3px; text-shadow: 0 1px 0 #000;
+  background: var(--panel-bg); border: 1px solid var(--gold); box-shadow: var(--panel-frame); }
+.page-head p { margin: 8px 0 0; font-size: 17px; color: var(--on-dark); text-shadow: 0 1px 3px #000, 0 0 8px #000; }
+
+/* ── 世界地圖 ── */
+.world-page { position: relative; width: 100%; height: 100%; overflow: hidden; }
+.world-map { display: block; }
+.lbl-civ { font-size: 17px; font-weight: 900; fill: var(--ink); stroke: #F2E8CC; stroke-width: 4px; letter-spacing: 1px; }
+.lbl-civ-sub { font-size: 12px; font-weight: 700; fill: #5A4630; stroke: #F2E8CC; stroke-width: 3.5px; }
+.region-btn { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; gap: 2px; text-decoration: none; z-index: 4;
+  background: var(--panel-bg); border: 1px solid var(--gold); box-shadow: var(--panel-frame); border-radius: 4px; padding: 8px 22px 9px; min-width: 112px; }
+.region-btn b { font: 900 26px var(--font-title); color: var(--gold-2); letter-spacing: 4px; padding-left: 4px; }
+.region-btn span { font: 700 14px var(--font-title); letter-spacing: 1px; }
+.region-btn.ready { cursor: pointer; animation: beckon 2.4s ease-in-out infinite; }
+.region-btn.ready span { color: #F6EBD0; background: var(--seal); border-radius: 2px; padding: 1px 10px; }
+.region-btn.ready:hover { background: #3A2F22; transform: translate(-50%, -50%) scale(1.06); animation: none; }
+@keyframes beckon { 0%, 100% { box-shadow: var(--panel-frame), 0 0 0 0 rgba(230, 207, 143, 0); } 50% { box-shadow: var(--panel-frame), 0 0 18px 4px rgba(230, 207, 143, .45); } }
+.region-btn.soon { cursor: default; filter: saturate(.3); opacity: .82; }
+.region-btn.soon b { color: var(--on-dark-soft); }
+.region-btn.soon span { color: var(--on-dark-soft); border: 1px dashed rgba(181, 162, 124, .7); border-radius: 2px; padding: 0 9px; }
+.world-key { position: absolute; left: 16px; bottom: 16px; display: flex; align-items: center; gap: 10px; font-size: 15px; color: var(--on-dark);
+  background: var(--panel-bg); border: 1px solid var(--gold); box-shadow: var(--panel-frame); border-radius: 3px; padding: 8px 14px; }
+.key-civ { width: 22px; height: 22px; border-radius: 50%; border: 1.3px dashed #C04A40; background: radial-gradient(rgba(158, 43, 37, .6), rgba(158, 43, 37, .15)); }
+
+/* ── 地區年代線 ── */
+.region-page { position: relative; height: 100%; overflow-y: auto;
+  background: radial-gradient(ellipse at 50% 30%, #2B4459 0%, #182A3B 55%, #0F1A26 100%); }
+.region-page .page-head { position: sticky; top: 0; left: auto; transform: none; padding: 14px 0 18px;
+  background: linear-gradient(180deg, rgba(15, 26, 38, .95) 70%, rgba(15, 26, 38, 0)); }
+.region-page .back { position: fixed; }
+.periods { list-style: none; position: relative; width: min(780px, calc(100% - 40px)); margin: 6px auto 0; padding: 10px 0 60px; }
+/* 縱軸 */
+.periods::before { content: ''; position: absolute; left: 50%; top: 0; bottom: 40px; width: 4px; margin-left: -2px; border-radius: 2px;
+  background: linear-gradient(180deg, rgba(201, 164, 92, .2), var(--gold) 6%, var(--gold) 94%, rgba(201, 164, 92, .2)); }
+.periods li { position: relative; width: 50%; height: 74px; }
+.periods li + li { margin-top: -32px; }
+.periods li.left { padding-right: 34px; }
+.periods li.right { margin-left: 50%; padding-left: 34px; }
+/* 軸上的節點與連接線 */
+.periods li::before { content: ''; position: absolute; top: 50%; width: 34px; height: 2px; background: rgba(201, 164, 92, .7); }
+.periods li.left::before { right: 0; }
+.periods li.right::before { left: 0; }
+.periods li::after { content: ''; position: absolute; top: 50%; width: 14px; height: 14px; margin-top: -6px; border-radius: 50%; background: #3B3326; border: 2px solid var(--gold); }
+.periods li.left::after { right: -8px; }
+.periods li.right::after { left: -8px; }
+.periods li:has(.ready)::after { background: var(--seal); box-shadow: 0 0 10px rgba(230, 207, 143, .8); }
+.period { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 14px; align-items: center; height: 100%; padding: 8px 16px;
+  border-radius: 4px; text-decoration: none; border: 1px solid var(--gold); box-shadow: var(--panel-frame); background: var(--panel-bg); }
+.pd-name { font: 900 25px var(--font-title); color: var(--gold-2); letter-spacing: 3px; white-space: nowrap; }
+.pd-years { font: 700 15px var(--font-title); color: var(--on-dark); white-space: nowrap; }
+.pd-info { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
+.pd-note { font-size: 14px; color: var(--on-dark-soft); }
+.pd-go, .pd-soon { font: 700 14px var(--font-title); white-space: nowrap; border-radius: 2px; padding: 2px 10px; }
+.pd-go { color: #F6EBD0; background: var(--seal); }
+.pd-soon { color: var(--on-dark-soft); border: 1px dashed rgba(181, 162, 124, .7); }
+.period.ready { cursor: pointer; }
+.period.ready:hover { background: #3A2F22; transform: scale(1.03); }
+.period.soon { opacity: .62; filter: saturate(.25); }
+.period.soon .pd-name { color: var(--on-dark-soft); }

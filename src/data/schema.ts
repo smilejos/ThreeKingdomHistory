@@ -93,6 +93,32 @@ export const Track = z.object({
   points: z.array(z.object({ t: DateStr, place: Id })),
 });
 
+// ── 入口：世界地圖、地區年代線 ──
+export const Slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id 格式：小寫英數與連字號');
+export const Region = z.object({ id: Slug, name: z.string(), at: Coord, label: Coord });
+export const Civilization = z.object({
+  id: Slug, name: z.string(), where: z.string(), since: DateStr, at: Coord,
+  r: z.number().positive().max(15), side: z.enum(['n', 's', 'e', 'w']).default('s'),
+});
+export const Period = z.object({
+  id: Slug, name: z.string(), start: DateStr, end: DateStr.optional(), note: z.string().optional(),
+  era: z.string().optional(), from: DateStr.optional(),
+});
+
+/** 年份：天文紀年＋是否約略 */
+export type Year = { y: number; approx: boolean };
+export const toYear = (d: string): Year => ({ y: Math.floor(toT(d) / 12), approx: d.startsWith('~') });
+
+/** 編譯後的入口資料 public/data/world.json */
+export type WorldData = {
+  regions: (z.infer<typeof Region> & { ready: boolean })[];
+  civilizations: (Omit<z.infer<typeof Civilization>, 'since'> & { since: Year })[];
+  timelines: Record<string, {
+    id: string; name: string; note?: string; start: Year; end?: Year;
+    era?: string; from?: number;
+  }[]>;
+};
+
 export type PlaceT = z.infer<typeof Place>;
 export type PolityT = z.infer<typeof Polity>;
 export type TerritoryChangeT = z.infer<typeof TerritoryChange>;

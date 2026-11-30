@@ -32,8 +32,12 @@ data/
     territory.yaml               版圖變更（最重要）
     events/*.yaml                事件（含行軍路線）
     tracks.yaml                  移動軌跡（例如皇帝在哪）
+  world/
+    regions.yaml                 世界地圖上的地區入口（中國、台灣、歐洲、北美洲）
+    civilizations.yaml           世界地圖上的古代文明分布
+  timelines/cn.yaml              地區年代線：朝代清單（檔名 = 地區 id）
 src/data/schema.ts               資料 schema（zod），欄位以這裡為準
-tools/build-data.ts              驗證＋編譯 → public/data/<era>.json
+tools/build-data.ts              驗證＋編譯 → public/data/<era>.json、public/data/world.json
 tools/build-geo.ts               產生郡界幾何 → public/data/geo/*.json
 ```
 
@@ -202,6 +206,18 @@ routes:
 - `eras`：年號表。`year1` 是「元年」的西元年；年號恢復使用時（189 年底復稱中平六年），`year1` 仍填原本的元年。共用年號可加 `to:` 限定結束時間。三國不同政權的年號加 `polity:`，事件卡按參與勢力顯示，時間軸使用西元年與史書月份。
 - `tracks`：會移動的特殊標記（目前只有漢獻帝的位置）。軌跡需要在某個日期消失時，在軌跡上加 `end:`。
 
+## 8.5 入口：世界地圖與地區年代線
+
+畫面流程：世界地圖 `#/` → 地區年代線 `#/cn` → 朝代時間軸 `#/cn/dong-han`。
+
+- `data/timelines/<地區>.yaml` 的 `periods`：依開始年份排序。**用常見的朝代名稱概稱**，並立的政權寫進 `note`，不另開一格（例如三國寫在東漢的 `note: 含三國`、金寫在南宋）。
+  - `start` / `end`：日期格式同第 3 節（天文紀年、`~` 表約略）；畫面顯示為「約前2070」「前221」「220」。
+  - `era`：可進入的時間軸資料夾名稱（`data/eras/<era>`）。沒有 `era` 的朝代顯示灰色「製作中」。一段時間軸可以跨朝代（`han-end` 189–280 掛在東漢）。
+  - `from`：進入時從哪個月開始播；省略 = 時間軸起點。
+- 地區只要年代線上有一個朝代可進入，世界地圖的入口就能點；否則顯示「製作中」。
+- `civilizations.yaml`：只標大略中心與半徑，不畫疆界；`since` 是大約開始的年份；`side` 控制文字在圓的哪一側，用來避開重疊。
+- 不要在年代線或世界地圖加需要每代手寫的介紹文字（見 project-guide §2）。
+
 ## 9. 郡國單元與座標（進階，改之前先想清楚）
 
 - 郡的形狀由「治所＋屬縣」的座標自動長出來（Voronoi 後依郡合併、裁切到陸地）。郡的形狀怪，通常是**某個屬縣座標錯了**：
@@ -234,7 +250,8 @@ routes:
 1. `data/eras/<新代號>/` 建立 meta、polities、territory、events、tracks。
 2. 決定單元集：沿用或新建（見第 9 節）。
 3. 先寫**起點版圖**（每個郡一筆），`npm run check` 通過後，再按年份往後加變更與事件。
-4. 前端目前固定載入 `han-end`（`src/App.tsx` 的 `ERA`），涵蓋 189 至 280 年；多時代切換是待做功能，需要時再改程式。
+4. 在 `data/timelines/<地區>.yaml` 對應的朝代加上 `era: <新代號>`，入口就會出現（見 8.5 節）。
+5. 新時代若不在東漢郡國範圍（`han140`），前端目前固定用 `han140` 郡界與中國地形圖（`src/pages/EraPage.tsx`），要先把單元集與投影改成由 meta 決定。
 
 ## 12. 交付前檢查表
 

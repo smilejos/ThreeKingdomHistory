@@ -1,0 +1,11 @@
+# 世界地圖上的古代文明分布（只標大略位置，不畫疆界）。
+#   since：大約開始的年份（天文紀年，-3499 = 西元前 3500 年；"~" 表示約略）
+#   at：中心經緯度；r：範圍半徑（度）；side：文字放在圓的哪一側（n/s/e/w，預設 s）
+civilizations:
+  - {id: mesopotamia, name: 兩河流域, where: 今伊拉克, since: "~-3499", at: [45, 32.5], r: 4.5, side: e}
+  - {id: egypt, name: 古埃及, where: 尼羅河流域, since: "~-3099", at: [31.3, 26.5], r: 4.5, side: s}
+  - {id: indus, name: 古印度, where: 印度河流域, since: "~-2599", at: [70, 28], r: 4.5, side: s}
+  - {id: china, name: 古中國, where: 黃河流域, since: "~-2069", at: [112, 35], r: 5, side: e}
+  - {id: greece, name: 古希臘, where: 今希臘, since: "~-799", at: [22.5, 38.5], r: 3, side: e}
+  - {id: rome, name: 古羅馬, where: 今義大利, since: "~-752", at: [12.5, 42], r: 3, side: w}
+  - {id: maya, name: 馬雅, where: 今墨西哥、瓜地馬拉, since: "~-1999", at: [-89.5, 17.5], r: 4, side: s}

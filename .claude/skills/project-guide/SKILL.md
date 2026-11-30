@@ -12,7 +12,8 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
 
 - **給國小學童（7–12 歲）看的互動歷史地圖**。背景是中國地圖，勢力版圖隨時間軸自動播放變化，戰役有行軍路線動畫。
 - 靈感來源：抖音／YouTube 的「地圖推演 三國鼎立全過程」類影片。
-- **目前範圍**：189 年 8 月（董卓進京）至 280 年 3 月（孫皓投降）。連續時間軸留到四月月初，讓最終版圖變更播完。
+- **入口**：世界地圖 → 地區年代線 → 朝代時間軸（見 §2）。
+- **目前範圍**：中國年代線上只有「東漢」可進入，內容是 189 年 8 月（董卓進京）至 280 年 3 月（孫皓投降）。連續時間軸留到四月月初，讓最終版圖變更播完。
 - **長期目標**：全中國、全朝代（遠古～民國初年），再擴展到歐洲、北美洲。資料格式從一開始就為此設計，但**功能只做眼前需要的**。
 - 線上網址：https://smilejos.github.io/ThreeKingdomHistory/
 - Repo：https://github.com/smilejos/ThreeKingdomHistory （公開）
@@ -29,7 +30,10 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
 | 版圖儲存 | **Event sourcing**：起點歸屬＋「某月某郡改歸誰」，任一時刻重播得出；**絕不存每年的版圖多邊形** | 可動畫、好修改、可擴展 |
 | 分層 | 史實層（地點、勢力、事件、版圖、路線）與演出層（播放節奏、鏡頭）分開 | 同一份資料可換呈現方式 |
 | **不要章節** | 已移除章節橫幅、時間軸章節條、標題章節名、`chapters` 資料欄位 | 每個朝代都要編章節太麻煩 |
-| **不要開場介紹** | 開啟即是地圖，按時間軸 ▶ 開始 | 使用者要求 |
+| **不要開場介紹** | 進入朝代即是地圖，按時間軸 ▶ 開始 | 使用者要求 |
+| **入口三層**（2026-12-01） | 世界地圖（中國、台灣、歐洲、北美洲四個入口＋古代文明分布）→ 地區年代線（縱軸、朝代格子大小相近、左右交錯）→ 朝代時間軸 | 使用者規劃；目前只做中國 |
+| 年代線命名 | 用常見朝代名稱概稱，並立政權寫在 note（三國含在東漢、金在南宋）；189–280 這段掛在「東漢」，之後再補 25–189 | 使用者指定 |
+| 未完成的朝代／地區 | 照樣列出，灰色加「製作中」，不能點 | 使用者指定，讓孩子看到完整的歷史長度 |
 | **地圖事件標記** | 只有 `battle`/`siege` 顯示交叉劍圖示；其他事件不在地圖上放標記（只出事件卡）；不要用「戰／政／逝／繼」等文字 | 使用者要求，避免雜訊 |
 | 呈現原則 | **畫面應由史實資料自動產生**，不要新增需要每個朝代手寫的敘事內容 | 規模化到全朝代 |
 | 平台 | 桌機優先；部署 GitHub Pages（Cloudflare Pages 也可） | 使用者指定 |
@@ -44,6 +48,8 @@ data/                 史實資料（YAML）→ 規範見 history-data SKILL
   places/cn.yaml        地點（跨時代共用）
   geo/                  郡國單元、縣治座標、插畫裝飾（山、民族、海、河名）
   eras/han-end/         一個時代一個資料夾：meta、polities、territory、events/、tracks
+  world/                世界地圖：地區入口 regions、古代文明 civilizations
+  timelines/cn.yaml     地區年代線（朝代清單，`era:` 連到可播放的時間軸）
 src/
   data/schema.ts        zod schema + 編譯後型別 CompiledData + toT() 日期轉換
   lib/state.ts          時刻 t 的世界狀態：ownershipAt、focusEvent、pace（播放節奏）、eventWindow
@@ -55,11 +61,16 @@ src/
   ui/Timeline.tsx       時間軸：年號、播放鍵、速度、事件點、拖曳
   ui/EventCard.tsx      事件卡：兒童說明＋「給大人看的補充」
   ui/Legend.tsx         勢力一覽（hover 會高亮）
-  App.tsx               載入資料、播放迴圈（requestAnimationFrame）
+  App.tsx               hash 路由：#/ 世界地圖、#/cn 年代線、#/cn/dong-han 朝代時間軸
+  lib/route.ts          useRoute（hash 路由）、href、useDocTitle
+  pages/WorldPage.tsx   世界地圖（Natural Earth 投影、古文明、地區入口牌）
+  pages/RegionPage.tsx  地區年代線（縱軸）
+  pages/EraPage.tsx     朝代時間軸：載入資料、播放迴圈（requestAnimationFrame）、返回鈕
 tools/
   build-data.ts         驗證＋編譯 data/eras/* → public/data/<era>.json
   build-geo.ts          縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → public/data/geo/*.json（TopoJSON）
   resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/han140-points.yaml
+  build-world.ts        Natural Earth 50m 陸地＋古文明河流 → public/data/geo/world.json（npm run world）
   build-relief.ts       ETOPO 高度 → 投影後的地形圖 public/data/geo/relief-{land,sea,shade}.jpg＋relief.json
   fetch-raw.sh          下載 Natural Earth、CHGIS、ETOPO 2022 到 raw/（不進版控）
 public/data/geo/      郡界與底圖幾何（**進版控**，因為重建需要 raw/）
@@ -84,6 +95,7 @@ npx tsc -b           # 型別檢查（改程式後必跑）
 npm run build        # 驗證 + 編譯資料 + 打包 dist/
 bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
 bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、範圍或投影才需要
+bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（陸地簡化程度、河流）才需要
 ```
 
 - **改完一定在瀏覽器實際看**。可用 chrome-devtools MCP 開頁面截圖；拖時間軸的方法：對 `.tl-bar` 派送 `pointerdown`，clientX 依 (t−start)/(end−start) 換算。
@@ -115,7 +127,8 @@ bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、範圍�
 - 河流用現代河道（Natural Earth），東漢黃河下游與今大致相近，但淮河、海岸線有差異。
 - 地形圖每像素約 2.5 km，放大 4 倍以上會變柔；投影參數（parallels、rotate）若改，必須重跑 `npm run relief`。
 - 未做手機版排版。
-- 前端固定載入涵蓋 189 至 280 年的 `han-end`（`src/App.tsx` 的 `ERA`）。如需更精細的三國行政區，另建單元集並處理不同地圖之間的銜接。
+- 朝代時間軸固定用 `han140` 郡界與中國地形圖（`src/pages/EraPage.tsx`）；開新朝代或台灣、歐洲時，要把單元集、投影、地形圖改成由各時代 meta 決定。如需更精細的三國行政區，另建單元集並處理不同地圖之間的銜接。
+- 世界地圖的古文明標籤在地中海一帶較擠（古羅馬、古希臘、兩河流域），用 `side` 調整。
 
 ## 8. 未來方向（使用者提過，尚未決定做法）
 
@@ -124,6 +137,7 @@ bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、範圍�
 3. 全朝代、全中國 → 每代一個單元集與資料夾；地點檔共用。
 4. 歐洲、北美洲 → 座標、ID 命名空間（`eu.`、`na.`）、多語名稱已預留概念，尚未實作。
 5. 可能的改進：正式插畫圖示取代簡易 SVG、旗幟避讓更聰明、古河道與古海岸線。
+6. **並排年代線（使用者 2026-12-01 認可，等有第二個地區時做）**：中國、台灣、歐洲、北美洲的年代線用**同一個年份刻度並排**，讓孩子看到「漢朝時，歐洲是羅馬帝國」。完全由 `data/timelines/*.yaml` 產生，不需手寫內容。做法要點：各地區年代線目前是「每格大小相近」，並排時要改成依年份比例（或分段比例尺），並處理史前／遠古的超長時期。可從世界地圖頁或各地區年代線頁進入。
 
 做大方向的新功能前，先跟使用者討論再動工（使用者偏好先深度討論）。
 
