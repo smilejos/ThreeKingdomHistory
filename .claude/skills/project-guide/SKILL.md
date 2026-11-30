@@ -1,0 +1,129 @@
+---
+name: project-guide
+description: 互動歷史地圖專案的交接手冊：專案目標、已確定的設計決策、使用者偏好、程式架構、開發／驗證／部署流程、已知問題與未來規劃。新接手這個 repo、要改前端程式（地圖、時間軸、事件卡、播放節奏）、要部署、要規劃新功能或新時代、或不確定某個做法是否符合專案方向時，先讀這份。動 data/ 底下的史實資料則另外讀 history-data。
+---
+
+# 專案交接手冊
+
+> 讀完這份你應該知道：這是什麼、哪些事**已經決定不要再改**、程式怎麼組成、怎麼驗證與部署、還有什麼沒做。
+> 史實資料的格式與整理規範在 `.claude/skills/history-data/SKILL.md`，兩份互補。
+
+## 1. 專案是什麼
+
+- **給國小學童（7–12 歲）看的互動歷史地圖**。背景是中國地圖，勢力版圖隨時間軸自動播放變化，戰役有行軍路線動畫。
+- 靈感來源：抖音／YouTube 的「地圖推演 三國鼎立全過程」類影片。
+- **目前範圍（MVP）**：東漢末年 189 年 8 月（董卓進京）～ 209 年 1 月（赤壁之後）。
+- **長期目標**：全中國、全朝代（遠古～民國初年），再擴展到歐洲、北美洲。資料格式從一開始就為此設計，但**功能只做眼前需要的**。
+- 線上網址：https://smilejos.github.io/ThreeKingdomHistory/
+- Repo：https://github.com/smilejos/ThreeKingdomHistory （公開）
+- 使用者以繁體中文溝通；回覆、介面文字、資料一律繁體中文。
+
+## 2. 已確定的決策（不要推翻，除非使用者主動提出）
+
+| 主題 | 決定 | 原因 |
+|---|---|---|
+| 受眾與畫風 | 兒童繪本插畫風：暖紙色、粗圓角描邊、粉圓／芫荽字體、可愛圖示 | 國小學童 |
+| 內容原則 | 好看、好懂、正確；用動畫呈現歷史事件 | 使用者要求 |
+| 版圖單位 | **郡**（東漢《續漢書·郡國志》105 郡國，單元集 `han140`），不細分到縣 | 編輯成本與可讀性平衡 |
+| 爭奪中的郡 | 雙色斜紋＋雙方小旗＋晃動的交叉劍（「對峙」） | 使用者指定，不細分郡 |
+| 版圖儲存 | **Event sourcing**：起點歸屬＋「某月某郡改歸誰」，任一時刻重播得出；**絕不存每年的版圖多邊形** | 可動畫、好修改、可擴展 |
+| 分層 | 史實層（地點、勢力、事件、版圖、路線）與演出層（播放節奏、鏡頭）分開 | 同一份資料可換呈現方式 |
+| **不要章節** | 已移除章節橫幅、時間軸章節條、標題章節名、`chapters` 資料欄位 | 每個朝代都要編章節太麻煩 |
+| **不要開場介紹** | 開啟即是地圖，按時間軸 ▶ 開始 | 使用者要求 |
+| **地圖事件標記** | 只有 `battle`/`siege` 顯示交叉劍圖示；其他事件不在地圖上放標記（只出事件卡）；不要用「戰／政／逝／繼」等文字 | 使用者要求，避免雜訊 |
+| 呈現原則 | **畫面應由史實資料自動產生**，不要新增需要每個朝代手寫的敘事內容 | 規模化到全朝代 |
+| 平台 | 桌機優先；部署 GitHub Pages（Cloudflare Pages 也可） | 使用者指定 |
+| 資料協作 | Claude 寫初稿，其他 Agent 依 `history-data` SKILL 補充、覆核 | 使用者規劃 |
+
+**新增任何「需要人為每代編寫」的功能前，先問使用者。**
+
+## 3. 架構
+
+```
+data/                 史實資料（YAML）→ 規範見 history-data SKILL
+  places/cn.yaml        地點（跨時代共用）
+  geo/                  郡國單元、縣治座標、插畫裝飾（山、民族、海、河名）
+  eras/han-end/         一個時代一個資料夾：meta、polities、territory、events/、tracks
+src/
+  data/schema.ts        zod schema + 編譯後型別 CompiledData + toT() 日期轉換
+  lib/state.ts          時刻 t 的世界狀態：ownershipAt、focusEvent、pace（播放節奏）、eventWindow
+  lib/time.ts           年號顯示（建安五年十月）、西元顯示
+  map/MapView.tsx       SVG 地圖本體：投影、郡著色、勢力邊界、旗幟、對峙、地點、路線、戰役標記、鏡頭跟隨
+  map/Defs.tsx          SVG 濾鏡（手繪抖動、紙紋）、圖樣（海浪、斜紋）、所有圖示 symbol
+  map/route.ts          路線平滑（Catmull-Rom）與「畫到第 p 比例」
+  ui/Timeline.tsx       時間軸：年號、播放鍵、速度、事件點、拖曳
+  ui/EventCard.tsx      事件卡：兒童說明＋「給大人看的補充」
+  ui/Legend.tsx         勢力一覽（hover 會高亮）
+  App.tsx               載入資料、播放迴圈（requestAnimationFrame）
+tools/
+  build-data.ts         驗證＋編譯 data/eras/* → public/data/<era>.json
+  build-geo.ts          縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → public/data/geo/*.json（TopoJSON）
+  resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/han140-points.yaml
+  fetch-raw.sh          下載 Natural Earth 與 CHGIS 到 raw/（不進版控）
+public/data/geo/      郡界與底圖幾何（**進版控**，因為重建需要 raw/）
+public/data/*.json    編譯後史實資料（**不進版控**，建置時產生）
+```
+
+**技術選型**：Vite 5 + React 18 + TypeScript；d3-geo（投影 `geoConicEqualArea`，parallels 25/45、中心經度 112）、d3-zoom、topojson-client；純 SVG 繪製（郡只有百餘個，SVG 效能足夠，也最容易做插畫風）。不用 MapLibre。
+
+**時間模型**：t = 年×12 + (月−1)，可帶小數。月份是史書農曆月，不換算西曆。版圖變更在該月後 1/4 才變色（`CHANGE_LAG`），讓路線動畫先跑。
+
+**播放節奏**（`lib/state.ts` 的 `pace`）：重大事件（importance 1）開始與結局的那個月放慢到 0.12 倍、一般事件 0.35 倍；`BASE_RATE` 每秒 1 個月。鏡頭跟隨只對 importance 1 事件，使用者手動拖地圖就自動關閉跟隨。
+
+**繪製分兩層**：郡、河流、邊界在縮放座標內（會跟著放大）；圖示、旗幟、文字在螢幕座標（大小固定），並有碰撞避讓（`layout`）。
+
+## 4. 開發流程
+
+```bash
+npm install
+npm run dev          # http://localhost:5173
+npm run check        # 只驗證史實資料（改資料後必跑）
+npx tsc -b           # 型別檢查（改程式後必跑）
+npm run build        # 驗證 + 編譯資料 + 打包 dist/
+bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
+```
+
+- **改完一定在瀏覽器實際看**。可用 chrome-devtools MCP 開頁面截圖；拖時間軸的方法：對 `.tl-bar` 派送 `pointerdown`，clientX 依 (t−start)/(end−start) 換算。
+- 驗證工具會抓：引用不存在、勢力滅亡仍佔郡、郡缺起點歸屬、**相鄰勢力顏色太接近**、重大事件無出處、兒童說明過長。警告要逐條處理或說明。
+- Python 工具一律 `python3 -I` 執行。
+
+## 5. 部署
+
+- 推到 `main` → `.github/workflows/deploy.yml` 自動建置部署 GitHub Pages（Source 已設為 GitHub Actions）。
+- 建置包含資料驗證，資料錯誤會讓部署失敗，這是刻意的。
+- `vite.config.ts` 用 `base: './'`，所以子路徑（/ThreeKingdomHistory/）與 Cloudflare Pages 都能用。
+- 推送用 SSH（`git@github.com:smilejos/ThreeKingdomHistory.git`）。本機 `gh` 未登入；查 Actions 狀態可用公開 API（`curl https://api.github.com/repos/smilejos/ThreeKingdomHistory/actions/runs`）。
+- commit／push 前先徵得使用者同意（除非使用者已明確要求部署）。
+
+## 6. 授權（重要）
+
+- 底圖 Natural Earth：公有領域。
+- **CHGIS V6**：Dataverse 頁面標 CC0，但檔案 README 寫「僅限非商業學術使用、不得再散布」。保守以 README 為準：
+  - `raw/` 不進版控。
+  - `data/geo/han140-points.yaml` 是參考 CHGIS 整理的座標（含 `loc` 今地描述）。**repo 目前公開，此事尚未解決**：建議使用者向 CHGIS 申請授權，或改以其他來源覆核座標並移除 `loc` 欄位。處理前不要再擴大使用 CHGIS 資料。
+- 字型：Huninn（jf open 粉圓）、Iansui（芫荽），經 Google Fonts 載入。
+
+## 7. 已知問題
+
+- 中原事件密集時（如 194 年兗州），旗幟、標記仍會擁擠。
+- 郡界是演算法近似（Voronoi），不是考證界線；個別屬縣座標錯誤會讓郡形狀怪異（修法見 history-data §9）。
+- 所有史實資料為初稿（`status: draft`），尚未覆核；`conf: low` 座標需優先查證。
+- 河流用現代河道（Natural Earth），東漢黃河下游與今大致相近，但淮河、海岸線有差異。
+- 未做手機版排版。
+- 前端固定載入 `han-end`（`src/App.tsx` 的 `ERA`），尚無時代切換。
+
+## 8. 未來方向（使用者提過，尚未決定做法）
+
+1. 依 history-data SKILL 派 Agent 覆核 189–208 資料。
+2. 延伸到三國鼎立（209–280）→ 需要時代切換或連續時間軸；行政區變化大時建新單元集。
+3. 全朝代、全中國 → 每代一個單元集與資料夾；地點檔共用。
+4. 歐洲、北美洲 → 座標、ID 命名空間（`eu.`、`na.`）、多語名稱已預留概念，尚未實作。
+5. 可能的改進：正式插畫圖示取代簡易 SVG、旗幟避讓更聰明、古河道與古海岸線。
+
+做大方向的新功能前，先跟使用者討論再動工（使用者偏好先深度討論）。
+
+## 9. 和使用者合作的習慣
+
+- 使用者會用截圖指出「這個不需要」；照做並同步更新規範與資料 schema，不要只藏起 UI。
+- 偏好精簡畫面，資訊靠地圖本身與事件卡傳達。
+- 回報要具體：改了什麼、怎麼驗證的、還有什麼風險。

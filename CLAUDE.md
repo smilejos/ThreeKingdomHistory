@@ -1,8 +1,11 @@
 # 互動歷史地圖
 
-給國小學童的互動歷史地圖（目前：東漢末年 189–208）。
+給國小學童的互動歷史地圖（目前：東漢末年 189–208）。線上：https://smilejos.github.io/ThreeKingdomHistory/
 
+- **新接手先讀 `.claude/skills/project-guide/SKILL.md`**：專案目標、已確定的決策（例如不要章節、地圖只標戰役）、架構、部署、已知問題。
 - 動到 `data/` 底下任何資料前，先讀 `.claude/skills/history-data/SKILL.md`。
-- 資料改完一定跑 `npm run check`；程式改完跑 `npx tsc -b`。
+- 資料改完一定跑 `npm run check`；程式改完跑 `npx tsc -b`；改完在瀏覽器實際看過。
 - 受眾是 7–12 歲孩子：介面文字口語、正向；演義情節不可當史實。
-- 不要把 `raw/`（含 CHGIS 原始資料）加入版控。
+- 不要新增需要每個朝代手寫的敘事內容（章節、導讀等），先問使用者。
+- 不要把 `raw/`（含 CHGIS 原始資料）加入版控；CHGIS 授權問題見 project-guide §6。
+- 推到 `main` 會自動部署 GitHub Pages。
