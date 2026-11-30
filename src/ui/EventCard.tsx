@@ -1,6 +1,6 @@
 import { useState } from 'react';
-import type { Data, EventC } from '../lib/state';
-import { eraLabel, westernLabel } from '../lib/time';
+import { identityAt, type Data, type EventC } from '../lib/state';
+import { eraLabel, monthLabel, westernLabel } from '../lib/time';
 
 const TYPE_LABEL: Record<string, string> = {
   battle: '戰役', siege: '攻城戰', politics: '大事件', alliance: '結盟', death: '人物逝世', succession: '接班',
@@ -10,7 +10,16 @@ const TYPE_LABEL: Record<string, string> = {
 export function EventCard({ data, event, onClose }: { data: Data; event: EventC; onClose: () => void }) {
   const [more, setMore] = useState(false);
   const polity = new Map(data.polities.map((p) => [p.id, p]));
-  const d = eraLabel(data.eras, event.t0);
+  const globalEra = eraLabel(data.eras, event.t0);
+  const participants = [...new Set(event.sides.map((side) => side.polity))];
+  const eras = participants.flatMap((id) => {
+    const p = polity.get(id);
+    const era = eraLabel(data.eras, event.t0, id);
+    return p && era ? [`${identityAt(p, event.t0).flag ?? p.name}・${era.era}${era.year}`] : [];
+  });
+  const date = globalEra
+    ? `${globalEra.era}${globalEra.year}${monthLabel(event.t0)}・${westernLabel(event.t0)}`
+    : `${westernLabel(event.t0)}${monthLabel(event.t0)}${eras.length ? `（${eras.join('、')}）` : ''}`;
   const winner = event.winner && polity.get(event.winner);
   const isFight = event.type === 'battle' || event.type === 'siege';
 
@@ -19,19 +28,20 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
-      <div className="card-date">{d.era}{d.year}{d.month}・{westernLabel(event.t0)}</div>
+      <div className="card-date">{event.start.startsWith('~') ? '約 ' : ''}{date}</div>
 
       {event.sides.length > 0 && (
         <div className={`card-sides ${isFight && event.sides.length >= 2 ? 'versus' : ''}`}>
           {event.sides.map((s, i) => {
             const p = polity.get(s.polity);
+            const identity = p && identityAt(p, event.t0);
             return (
               <div key={i} className="side">
                 {isFight && i > 0 && (s.team ?? `#${i}`) !== (event.sides[i - 1].team ?? `#${i - 1}`) && <div className="vs">VS</div>}
                 {isFight && i > 0 && s.team !== undefined && s.team === event.sides[i - 1].team && <div className="vs ally">＋</div>}
-                <div className="side-flag" style={{ background: p?.color }}>{p?.flag ?? '　'}</div>
+                <div className="side-flag" style={{ background: p?.color }}>{identity?.flag ?? '　'}</div>
                 <div className="side-text">
-                  <b>{s.leaders.join('、') || p?.name}</b>
+                  <b>{s.leaders.join('、') || identity?.name}</b>
                   {s.troops && <small>{s.troops}</small>}
                 </div>
                 {winner && (winner.id === s.polity || (s.team !== undefined && s.team === event.sides.find((x) => x.polity === winner.id)?.team)) && <div className="win">勝</div>}

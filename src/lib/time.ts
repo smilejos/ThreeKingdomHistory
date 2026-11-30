@@ -11,12 +11,18 @@ export const yearOf = (t: number) => Math.floor(t / 12);
 export const monthOf = (t: number) => Math.floor(((t % 12) + 12) % 12) + 1;
 
 /** 例如「建安五年 十月」 */
-export function eraLabel(eras: CompiledData['eras'], t: number) {
-  let era = eras[0];
-  for (const e of eras) if (e.t <= t) era = e;
+export function eraLabel(eras: CompiledData['eras'], t: number, polity?: string) {
+  let era: CompiledData['eras'][number] | undefined;
+  for (const e of eras) {
+    if (e.t > t) break;
+    if (e.polity === polity) era = e;
+  }
+  if (!era || (era.t1 !== undefined && t >= era.t1)) return undefined;
   const n = yearOf(t) - era.year1 + 1;
-  return { era: era.name, year: n === 1 ? '元年' : `${cnNum(n)}年`, month: `${cnNum(monthOf(t))}月` };
+  return { era: era.name, year: n === 1 ? '元年' : `${cnNum(n)}年` };
 }
+
+export const monthLabel = (t: number) => `${cnNum(monthOf(t))}月`;
 
 export function westernLabel(t: number) {
   const y = yearOf(t);

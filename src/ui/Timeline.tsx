@@ -1,6 +1,6 @@
 import { useRef } from 'react';
 import type { Data, EventC } from '../lib/state';
-import { eraLabel, westernLabel, yearOf } from '../lib/time';
+import { eraLabel, monthLabel, westernLabel, yearOf } from '../lib/time';
 
 type Props = {
   data: Data;
@@ -29,14 +29,20 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
   };
 
   const years: number[] = [];
-  for (let y = yearOf(start) + 1; y <= yearOf(end); y++) years.push(y);
+  const endYear = yearOf(end);
+  const span = endYear - yearOf(start);
+  const tickStep = span <= 25 ? 2 : span <= 60 ? 5 : 10;
+  for (let y = Math.ceil((yearOf(start) + 1) / tickStep) * tickStep; y < endYear; y += tickStep) {
+    if (endYear - y >= tickStep / 2) years.push(y);
+  }
+  years.push(endYear);
 
   return (
     <div className="timeline">
       <div className="tl-controls">
         <div className="tl-date">
-          <div className="tl-era">{label.era}<b>{label.year}</b></div>
-          <div className="tl-month">{label.month}　<span>{westernLabel(t)}</span></div>
+          <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : westernLabel(t)}</div>
+          <div className="tl-month">{monthLabel(t)}{label && <span>　{westernLabel(t)}</span>}</div>
         </div>
         <div className="tl-buttons">
           <button className="btn-step" onClick={() => onStep(-1)} title="上一個事件">⏮</button>
@@ -60,7 +66,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
           <div className="tl-fill" style={{ width: `${pct(t)}%` }} />
           {years.map((y) => (
             <div key={y} className="tl-tick" style={{ left: `${pct(y * 12)}%` }}>
-              <span>{y % 2 === 0 || y === yearOf(end) ? y : ''}</span>
+              <span>{y}</span>
             </div>
           ))}
           {data.events.map((e) => (

@@ -1,0 +1,268 @@
+# 三方由割據走到建國，以及鼎立後的往來
+events:
+  - id: cn.220-hexi
+    type: politics
+    title: 蘇則平定河西
+    start: "~220-08"
+    place: cn.guzang
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [蘇則, 毌丘興]}]
+    kid: 河西走廊有幾處接連發生叛亂。蘇則一邊出兵，一邊接受地方歸附，北方政權才穩住通往西域的路。
+    detail: 張掖張進、酒泉黃華相繼起事，武威也受攻擾。建安末至黃初之初的接管並非同月；河西與居延按主要城邑在一次變更表現。
+    sources: [三國志·文帝紀, 三國志·蘇則傳, 三國志·張既傳及裴注引魏略]
+
+  - id: cn.220-cao-cao-dies
+    type: succession
+    title: 曹操病逝，曹丕接班
+    start: "220-01"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操, 曹丕]}]
+    kid: 曹操病逝後，曹丕接過父親掌管的軍隊和地盤，也成了魏王。
+    detail: 曹操於建安二十五年正月在雒陽病逝，曹丕繼丞相、魏王。此時東漢仍在。
+    sources: [三國志·武帝紀, 三國志·文帝紀]
+
+  - id: cn.220-wei-founded
+    type: founding
+    title: 曹丕代漢，建立曹魏
+    start: "220-10"
+    place: cn.fanyang-chan
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [曹丕]}
+      - {polity: cn.han, leaders: [漢獻帝]}
+    kid: 漢獻帝把皇位交給曹丕。曹丕在北方建立魏朝，定都雒陽，東漢就此結束。
+    detail: 漢獻帝禪讓後被封山陽公，仍在世。即位的壇在潁陰繁陽，與范陽郡是不同地方；圖上只標今許昌一帶的近似位置。
+    sources: [三國志·文帝紀, 後漢書·孝獻帝紀, 資治通鑑·卷69]
+
+  - id: cn.221-shu-founded
+    type: founding
+    title: 劉備在成都稱帝
+    start: "221-04"
+    place: cn.chengdu
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [劉備, 諸葛亮]}]
+    kid: 曹丕稱帝後，劉備也在成都登上皇位，國號仍是「漢」。後來的人常叫這個國家「蜀漢」。
+    detail: 劉備於成都武擔之南即位，改元章武。國號為漢，蜀漢是後世用來區分的稱呼。
+    sources: [三國志·先主傳, 資治通鑑·卷69]
+
+  - id: cn.221-sun-king
+    type: politics
+    title: 孫權受封吳王
+    start: "221-08"
+    place: cn.wuchang-wu
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [孫權]}
+      - {polity: cn.cao, leaders: [曹丕, 邢貞]}
+    kid: 孫權一邊準備抵擋劉備東來，一邊接受曹丕封他為吳王。他把大本營設在長江邊的武昌。
+    detail: 曹丕於八月遣邢貞持節封孫權為吳王；孫權同年已自公安徙治鄂縣，改名武昌，即今湖北鄂州一帶。
+    sources: [三國志·文帝紀, 三國志·吳主傳, 資治通鑑·卷69]
+
+  - id: cn.222-yiling
+    type: battle
+    title: 夷陵之戰
+    start: "221-07"
+    end: "222-06"
+    place: cn.xiaoting
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [劉備, 馮習]}
+      - {polity: cn.sun, leaders: [陸遜]}
+    winner: cn.sun
+    kid: 劉備沿長江出兵，要奪回荊州。陸遜等到對方扎營多時才反攻，劉備敗退到白帝城，孫權守住了荊州要地。
+    detail: 劉備於章武元年七月出兵，次年進至猇亭。《先主傳》將大敗記於六月，《吳主傳》繫於閏月，本圖採蜀書紀月。戰爭涉及若干縣與關隘，郡級主要治所未因此換手。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.yongan, cn.zigui, cn.yiling, cn.xiaoting], start: "221-07", end: "222-02", label: 沿江東進}
+      - {polity: cn.liu-bei, kind: retreat, path: [cn.xiaoting, cn.zigui, cn.yongan], start: "222-06", end: "222-06", label: 退回永安}
+    sources: [三國志·先主傳, 三國志·陸遜傳, 三國志·吳主傳, 資治通鑑·卷69]
+
+  - id: cn.223-yongan-succession
+    type: succession
+    title: 劉備託孤，劉禪接班
+    start: "223-04"
+    end: "223-05"
+    place: cn.yongan
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [劉備, 劉禪, 諸葛亮, 李嚴]}]
+    kid: 劉備病重時，請諸葛亮和李嚴照顧兒子劉禪。劉備過世後，劉禪在成都接位，諸葛亮幫他處理國事。
+    detail: 章武三年四月劉備病逝於永安，五月劉禪即位、改元建興。諸葛亮受遺輔政，李嚴為副。
+    sources: [三國志·先主傳, 三國志·後主傳, 三國志·諸葛亮傳]
+
+  - id: cn.223-nanzhong-unrest
+    type: politics
+    title: 南中多地起事
+    start: "~223-06"
+    place: cn.dianchi
+    importance: 2
+    sides: [{polity: cn.liu-bei, leaders: [劉禪, 呂凱]}]
+    kid: 劉備過世前後，蜀漢南邊的幾個郡發生叛亂。永昌的守軍沒有跟著起事，還在等成都派人來幫忙。
+    detail: 雍闓、朱褒、高定等分據南中。《後主傳》及地方傳記顯示各郡發難並非同月，故以推估月份反映失去控制，永昌仍由呂凱、王伉等守住。
+    sources: [三國志·後主傳, 三國志·呂凱傳, 華陽國志·南中志]
+
+  - id: cn.223-shu-wu-alliance
+    type: alliance
+    title: 蜀漢與吳重新結盟
+    start: "223-10"
+    place: cn.wuchang-wu
+    importance: 2
+    sides:
+      - {polity: cn.liu-bei, leaders: [鄧芝], team: 1}
+      - {polity: cn.sun, leaders: [孫權], team: 1}
+    kid: 夷陵打完後，蜀漢派鄧芝去和孫權談。兩邊重新通好，一起防備更強的魏。
+    detail: 建興元年冬十月蜀遣鄧芝聘吳。後續互遣使者，229 年孫權稱帝後再申盟約。
+    sources: [三國志·後主傳, 三國志·鄧芝傳, 三國志·吳主傳]
+
+  - id: cn.225-nanzhong
+    type: battle
+    title: 諸葛亮平定南中
+    start: "225-03"
+    end: "~225-11"
+    place: cn.dianchi
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [諸葛亮, 李恢, 馬忠]}]
+    kid: 諸葛亮率軍往南，和另外兩路蜀軍一起平定叛亂。他讓部分當地人繼續治理家鄉，蜀漢南邊逐漸安定。
+    detail: 建興三年春出師，秋平南中，十二月返成都。治所改色用約九月近似，諸葛亮渡瀘的確切路徑有待考證。「七擒孟獲」見裴注引《漢晉春秋》，其細節在後世敘事中有演繹。
+    sources: [三國志·諸葛亮傳及裴注引漢晉春秋, 三國志·後主傳, 三國志·李恢傳, 華陽國志·南中志]
+
+  - id: cn.226-jiaozhi
+    type: politics
+    title: 吳直接接管交趾
+    start: "~226-12"
+    place: cn.longbian
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [孫權, 呂岱]}
+      - {polity: cn.shi-xie, leaders: [士徽]}
+    kid: 管理交趾多年的士燮去世，兒子士徽想接班。孫權派呂岱接手，交趾一帶由吳派來的官員直接管理。
+    detail: 士燮卒後，士徽抗拒吳廷的人事調整，呂岱進軍，士徽出降。原士氏所轄的交趾及鄰郡改記吳直接管領。確月採推估。
+    sources: [三國志·士燮傳, 三國志·呂岱傳, 三國志·吳主傳]
+
+  - id: cn.228-jieting
+    type: battle
+    title: 諸葛亮首次北伐，馬謖失街亭
+    start: "~228-02"
+    end: "~228-04"
+    place: cn.jieting
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [諸葛亮, 馬謖]}
+      - {polity: cn.cao, leaders: [曹叡, 張郃]}
+    winner: cn.cao
+    kid: 諸葛亮從漢中向北出兵，魏國有幾個郡一度響應。守在街亭的馬謖被張郃打敗後，蜀軍只好撤回漢中。
+    detail: 蜀軍出祁山，南安、天水、安定一度響應。現有單元以較早郡治為準，地方短暫響應不等同各原郡治皆易手。街亭位置與確月有歧說。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.nanzheng, cn.yangpingguan, cn.hechi, cn.qishan], start: "~228-02", end: "~228-03", label: 出祁山}
+    sources: [三國志·諸葛亮傳, 三國志·張郃傳, 資治通鑑·卷71]
+
+  - id: cn.228-shiting
+    type: battle
+    title: 石亭之戰
+    start: "228-08"
+    place: cn.shiting
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [陸遜, 周魴]}
+      - {polity: cn.cao, leaders: [曹休]}
+    winner: cn.sun
+    kid: 周魴假裝要投降，曹休帶著魏軍來接應。陸遜在石亭打敗曹休，吳軍守住了長江北岸的要道。
+    detail: 吳鄱陽太守周魴誘曹休南下，陸遜督軍迎擊；所繪位置採今安徽潛山一帶的近似點。無整郡移交。
+    sources: [三國志·吳主傳, 三國志·周魴傳, 三國志·曹休傳]
+
+  - id: cn.229-wu-founded
+    type: founding
+    title: 孫權在武昌稱帝
+    start: "229-04"
+    place: cn.wuchang-wu
+    importance: 1
+    sides: [{polity: cn.sun, leaders: [孫權]}]
+    kid: 孫權在武昌登上皇位。這時北方有魏、西南有蜀漢、東南有吳，三國各有自己的皇帝。
+    detail: 黃龍元年四月孫權在武昌即帝位。蜀漢遣使祝賀並重申同盟；盟約中對魏土的預先分配並未造成當時版圖易手。
+    sources: [三國志·吳主傳, 三國志·陳震傳, 資治通鑑·卷71]
+
+  - id: cn.229-wudu-yinping
+    type: battle
+    title: 蜀漢取得武都、陰平
+    start: "~229-05"
+    place: cn.hechi
+    importance: 2
+    sides:
+      - {polity: cn.liu-bei, leaders: [陳式, 諸葛亮]}
+      - {polity: cn.cao, leaders: [郭淮]}
+    winner: cn.liu-bei
+    kid: 諸葛亮派陳式往西北進軍。魏軍退走後，蜀漢取得武都和陰平，漢中西邊多了兩個據點。
+    detail: 《諸葛亮傳》繫於建興七年，郭淮聞諸葛亮進至建威而退。現有郡界以東漢武都單元近似，陰平與部分武都縣的分治需要更晚期的郡界才能個別顯示。
+    sources: [三國志·諸葛亮傳, 三國志·後主傳, 資治通鑑·卷71]
+
+  - id: cn.229-capital-jianye
+    type: migration
+    title: 孫權遷都建業
+    start: "229-09"
+    place: cn.moling
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [孫權]}]
+    kid: 孫權稱帝後，把都城從上游的武昌移回下游的建業，讓太子留下守武昌。
+    detail: 黃龍元年九月遷都建業，太子孫登留鎮武昌。路線只標長江沿線轉折，表示遷都方向。
+    routes:
+      - {polity: cn.sun, kind: migration, path: [cn.wuchang-wu, cn.chaisang, [117.16, 30.51], [118.37, 31.35], cn.moling], label: 順江遷都}
+    sources: [三國志·吳主傳, 三國志·孫登傳]
+
+  - id: cn.234-wuzhang
+    type: battle
+    title: 五丈原對峙
+    start: "234-02"
+    end: "234-08"
+    place: cn.wuzhangyuan
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [諸葛亮]}
+      - {polity: cn.cao, leaders: [司馬懿]}
+    kid: 諸葛亮再次北伐，在五丈原和司馬懿的軍隊對峙。諸葛亮病逝後，蜀軍撤回漢中。
+    detail: 建興十二年二月出斜谷，據武功五丈原，與司馬懿相持百餘日，八月病逝於軍中。雙方未因此取得對方的郡治。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.nanzheng, cn.xiegu, cn.wuzhangyuan], start: "234-02", end: "~234-04", label: 出斜谷}
+      - {polity: cn.liu-bei, kind: retreat, path: [cn.wuzhangyuan, cn.xiegu, cn.nanzheng], start: "234-08", end: "234-08", label: 撤回漢中}
+    sources: [三國志·諸葛亮傳, 三國志·後主傳, 晉書·宣帝紀]
+
+  - id: cn.238-liaodong
+    type: siege
+    title: 司馬懿攻取遼東
+    start: "238-06"
+    end: "238-08"
+    place: cn.xiangping
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [司馬懿]}
+      - {polity: cn.gongsun-du, leaders: [公孫淵]}
+    winner: cn.cao
+    kid: 公孫家在東北治理遼東多年，公孫淵還自稱燕王。司馬懿奉魏帝之命圍攻襄平，公孫家的地盤被魏接管。
+    detail: 景初二年六月魏軍至遼東，八月克襄平；遼東、玄菟、樂浪及當時已另置的帶方逐步接管，帶方在現有單元併入舊樂浪。
+    sources: [三國志·明帝紀, 三國志·公孫度傳, 晉書·宣帝紀]
+
+  - id: cn.244-xingshi
+    type: battle
+    title: 王平守住興勢
+    start: "~244-03"
+    end: "244-04"
+    place: cn.xingshi
+    importance: 2
+    sides:
+      - {polity: cn.cao, leaders: [曹爽, 夏侯玄]}
+      - {polity: cn.liu-bei, leaders: [王平, 費禕]}
+    winner: cn.liu-bei
+    kid: 曹爽帶領魏軍穿過山谷，想攻進漢中。王平守住興勢山，等到費禕來援，魏軍只好撤走。
+    detail: 《後主傳》繫於延熙七年閏月，記夏四月魏軍退；因閏月紀法在不同史料有待核對，展示起始月份採推估。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.changan, cn.luo-valley, cn.xingshi], start: "~244-03", end: "244-04", label: 由駱谷入漢中}
+    sources: [三國志·後主傳, 三國志·王平傳, 三國志·曹爽傳]
+
+  - id: cn.249-gaopingling
+    type: politics
+    title: 高平陵之變
+    start: "249-01"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [司馬懿, 曹爽, 曹芳]}]
+    kid: 曹爽陪皇帝出城祭祖時，司馬懿控制了雒陽。曹爽交出兵權，從此司馬家掌握了魏國大權。
+    detail: 曹芳仍在位。司馬懿向曹爽等施壓後奪取軍政權力，接下來由司馬師、司馬昭相繼掌權，魏至司馬炎受禪時才改朝。
+    sources: [三國志·三少帝紀, 三國志·曹爽傳, 晉書·宣帝紀]

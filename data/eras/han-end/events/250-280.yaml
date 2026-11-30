@@ -1,0 +1,174 @@
+# 三國後期至孫吳投降
+events:
+  - id: cn.252-sun-quan-dies
+    type: succession
+    title: 孫權病逝，孫亮接班
+    start: "252-04"
+    place: cn.moling
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [孫權, 孫亮, 諸葛恪]}]
+    kid: 孫權過世後，小兒子孫亮接位。孫亮年紀還小，由諸葛恪等大臣幫他治理國家。
+    detail: 神鳳元年四月孫權病逝，同月孫亮即位，改元建興。吳的建興與蜀漢 223 年所用的建興為不同年號。
+    sources: [三國志·吳主傳, 三國志·三嗣主傳]
+
+  - id: cn.252-dongxing
+    type: battle
+    title: 東興之戰
+    start: "252-12"
+    place: cn.dongxing-fort
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [諸葛恪, 丁奉]}
+      - {polity: cn.cao, leaders: [胡遵, 諸葛誕]}
+    winner: cn.sun
+    kid: 魏軍來攻東興。丁奉帶著吳軍趁雪天搶先登岸，魏軍沒能攻下堤壩附近的據點。
+    detail: 吳復築東興堤、夾築兩城，魏軍架浮橋進攻。吳軍擊退來敵，版圖無整郡移交。古堤位置採今巢湖出口一帶近似。
+    sources: [三國志·三嗣主傳, 三國志·諸葛恪傳, 三國志·丁奉傳]
+
+  - id: cn.255-taoxi
+    type: siege
+    title: 姜維圍攻狄道
+    start: "255-08"
+    end: "255-09"
+    place: cn.didao
+    importance: 2
+    sides:
+      - {polity: cn.liu-bei, leaders: [姜維]}
+      - {polity: cn.cao, leaders: [王經, 陳泰, 鄧艾]}
+    kid: 姜維在洮水西邊打敗魏軍，接著圍住狄道。魏國派人救援，姜維最後撤軍，狄道仍由魏守著。
+    detail: 蜀軍先破王經，圍狄道。陳泰等解圍，姜維退住鍾題。狄道治所未失守，版圖維持原狀。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.fuhan, cn.didao], start: "255-08", end: "255-08", label: 由枹罕東進}
+    sources: [三國志·姜維傳, 三國志·陳泰傳, 資治通鑑·卷76]
+
+  - id: cn.257-shouchun
+    type: siege
+    title: 諸葛誕起兵，壽春被圍
+    start: "257-05"
+    end: "258-02"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.cao, leaders: [司馬昭, 王基]}
+      - {polity: cn.sun, leaders: [文欽, 唐咨]}
+    winner: cn.cao
+    kid: 魏將諸葛誕在壽春起兵，向吳求援。吳軍來幫忙，壽春最後還是被司馬昭的軍隊攻下。
+    detail: 實際守城方是諸葛誕及其與吳的援軍。地圖上以壽春為九江單元的治所，圍城期間標為魏與吳援軍對峙；這是對圍城的近似，並不表示壽春已成為吳郡。
+    sources: [三國志·諸葛誕傳, 三國志·三少帝紀, 資治通鑑·卷77]
+
+  - id: cn.260-cao-mao
+    type: politics
+    title: 曹髦與司馬昭決裂
+    start: "260-05"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹髦, 司馬昭, 曹奐]}]
+    kid: 魏帝曹髦想拿回朝廷大權，帶人出宮對抗司馬昭，卻被殺害。魏改立曹奐，軍政大權仍在司馬家手上。
+    detail: 甘露五年五月曹髦死，六月曹奐即位，改元景元。此時魏的國號與版圖仍延續。
+    sources: [三國志·三少帝紀, 資治通鑑·卷77]
+
+  - id: cn.263-wei-invades-shu
+    type: battle
+    title: 魏軍三路伐蜀
+    start: "263-08"
+    end: "263-10"
+    place: cn.jiange
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [鍾會, 鄧艾, 諸葛緒]}
+      - {polity: cn.liu-bei, leaders: [姜維, 張翼, 廖化]}
+    kid: 魏軍兵分幾路進攻。鍾會進入漢中，姜維退守劍閣，守住了通往成都的大路。
+    detail: 魏於秋八月自洛陽發兵，鍾會分由斜谷、駱谷入漢中，取陽安關口後進逼劍閣。漢中單元按主要交通與治所一帶易手近似，不代表漢、樂二城同時失守。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.meixian, cn.xiegu, cn.nanzheng, cn.yangpingguan, cn.jiange], start: "263-09", end: "263-10", label: 鍾會經漢中}
+    sources: [三國志·鍾會傳, 三國志·鄧艾傳, 三國志·姜維傳, 資治通鑑·卷78]
+
+  - id: cn.263-shu-surrenders
+    type: surrender
+    title: 鄧艾到成都，劉禪投降
+    start: "263-10"
+    end: "263-11"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [鄧艾]}
+      - {polity: cn.liu-bei, leaders: [劉禪, 諸葛瞻]}
+    kid: 鍾會被擋在劍閣，鄧艾走另一條山路到了成都附近。劉禪決定投降，蜀漢的地盤從此由魏接管。
+    detail: 鄧艾自陰平走小道，經江由、綿竹抵成都，劉禪向鄧艾請降。《後主傳》事繫於當年冬，圖以十月越險、十一月受降表現。山路只依記載標出已知節點。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.yinping, cn.jiangyou-han, cn.mianzhu, cn.chengdu], start: "263-10", end: "263-11", label: 經陰平入蜀}
+    sources: [三國志·後主傳, 三國志·鄧艾傳, 三國志·諸葛亮傳附諸葛瞻, 資治通鑑·卷78]
+
+  - id: cn.264-zhong-hui-revolt
+    type: politics
+    title: 鍾會在成都起事
+    start: "264-01"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.cao, leaders: [鍾會, 鄧艾]}
+      - {polity: cn.liu-bei, leaders: [姜維]}
+    kid: 蜀漢投降後，魏將鍾會在成都起事，姜維也參與其中。起事很快失敗，成都仍由魏接管。
+    detail: 鍾會誣奏鄧艾後入成都，拘禁諸將並計畫起兵。部眾反擊，鍾會、姜維同死，史料對姜維意圖及行動有不同記載。
+    sources: [三國志·鍾會傳, 三國志·姜維傳, 資治通鑑·卷78]
+
+  - id: cn.265-jin-founded
+    type: founding
+    title: 司馬炎代魏，建立西晉
+    start: "265-12"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬炎]}
+      - {polity: cn.cao, leaders: [曹奐]}
+    kid: 魏帝曹奐讓出皇位，司馬炎在雒陽建立晉朝。北方和原來的蜀漢地盤，都成了晉的領土。南邊的吳還在。
+    detail: 《晉書》記於泰始元年農曆十二月。日期依本圖慣例用年號年對應西元年、保留史書月序；換成公曆實際日期已跨到 266 年初。
+    sources: [晉書·武帝紀, 三國志·三少帝紀, 資治通鑑·卷79]
+
+  - id: cn.272-xiling
+    type: siege
+    title: 陸抗守住西陵
+    start: "272-08"
+    end: "272-11"
+    place: cn.yiling
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [陸抗]}
+      - {polity: cn.jin, leaders: [羊祜, 楊肇]}
+    winner: cn.sun
+    kid: 守西陵的步闡投向晉。陸抗帶吳軍圍住城，擋下晉國援軍，吳重新控制了這處長江要道。
+    detail: 步闡以西陵降晉，陸抗在城外築圍阻援。西陵是由舊南郡析出的守地，現有圖形與行政區不重合，江陵所在的整個舊南郡未因此改色。
+    sources: [三國志·陸抗傳, 三國志·三嗣主傳, 晉書·武帝紀]
+
+  - id: cn.279-jin-invades-wu
+    type: battle
+    title: 西晉分兵攻吳
+    start: "279-11"
+    end: "280-02"
+    place: cn.jiangling
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬炎, 王濬, 杜預, 王渾]}
+      - {polity: cn.sun, leaders: [孫皓, 張悌]}
+    winner: cn.jin
+    kid: 司馬炎派幾路軍隊同時攻吳。王濬的船隊從上游順江而下，杜預攻下江陵，晉軍逐步控制長江要地。
+    detail: 咸寧五年十一月晉分道進兵。次年二月，王濬部克西陵，杜預克江陵，晉軍又取夏口、武昌。地圖示上游水軍及江陵一路，末段另接孫皓投降事件。
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.jiangzhou, cn.yongan, cn.zigui, cn.yiling, cn.jiangling], start: "279-11", end: "280-02", label: 王濬順江東下}
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.yicheng, cn.jiangling], start: "279-11", end: "280-02", label: 杜預攻江陵}
+    sources: [晉書·武帝紀, 晉書·王濬傳, 晉書·杜預傳, 資治通鑑·卷81]
+
+  - id: cn.280-wu-surrenders
+    type: surrender
+    title: 孫皓投降，三國時代結束
+    start: "280-03"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [王濬]}
+      - {polity: cn.sun, leaders: [孫皓]}
+    kid: 晉的船隊到了吳都建業，孫皓投降。原來由魏、蜀、吳管領的大部分地方，合在了西晉的版圖裡。
+    detail: 太康元年三月，王濬率舟師抵建業石頭城，孫皓投降。終點使用郡級交接近似，其餘邊境單元依已知控制狀態保留。
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.wuchang-wu, cn.chaisang, [117.16, 30.51], [118.38, 31.35], cn.moling], label: 船隊抵達建業}
+    sources: [晉書·武帝紀, 晉書·王濬傳, 三國志·三嗣主傳, 資治通鑑·卷81]

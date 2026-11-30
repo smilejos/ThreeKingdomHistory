@@ -34,6 +34,7 @@ export const Polity = z.object({
   name: z.string(),
   /** 旗幟上的字（通常是姓氏） */
   flag: z.string().max(2).optional(),
+  identities: z.array(z.object({ from: DateStr, name: z.string(), flag: z.string().max(2) })).default([]),
   color: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
   kind: z.enum(['court', 'warlord', 'local', 'people']),
   active: z.object({ from: DateStr, to: DateStr.optional() }),
@@ -86,9 +87,9 @@ export const Event = z.object({
 });
 
 /** 年號。year1 為「元年」的西元年（年號恢復使用時，例如 189 年底復稱中平六年，year1 仍為 184） */
-export const Era = z.object({ name: z.string(), start: DateStr, year1: z.number().int(), polity: Id.optional() });
+export const Era = z.object({ name: z.string(), start: DateStr, year1: z.number().int(), polity: Id.optional(), to: DateStr.optional() });
 export const Track = z.object({
-  id: z.string(), name: z.string(), icon: z.string(),
+  id: z.string(), name: z.string(), icon: z.string(), end: DateStr.optional(),
   points: z.array(z.object({ t: DateStr, place: Id })),
 });
 
@@ -114,13 +115,13 @@ export function toT(d: string): number {
 /** 編譯後輸出給前端的資料 */
 export type CompiledData = {
   meta: { title: string; unitSet: string; start: number; end: number; generated: string };
-  eras: (EraT & { t: number })[];
+  eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
-  polities: (PolityT & { t0: number; t1: number; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
+  polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
   /** 依時間排序 */
   territory: { t: number; unit: string; owner: string | string[] | null; event?: string }[];
   events: (EventT & { t0: number; t1: number; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
-  tracks: (TrackT & { pointsT: { t: number; place: string }[] })[];
+  tracks: (TrackT & { t1?: number; pointsT: { t: number; place: string }[] })[];
   decor: Decor;
 };
 

@@ -89,6 +89,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     try { return toT(d); } catch { errors.push(`${where}: 日期錯誤 ${d}`); return fallback; }
   };
 
+  for (const era of eras) if (era.polity) needPolity(era.polity, `era ${era.name}`);
+
   // ── 勢力 ──
   const politiesOut = polities.map((p) => {
     const t0 = safeT(p.active.from, p.id, T0), t1 = safeT(p.active.to, p.id, T1 + 1);
@@ -98,6 +100,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     if (p.kind !== 'local' && p.kind !== 'people' && !p.flag) warns.push(`勢力 ${p.name} 沒有旗幟字`);
     return {
       ...p, t0, t1,
+      identitiesT: p.identities.map(({ name, flag, from }) => ({ name, flag, t0: toT(from) })).sort((a, b) => a.t0 - b.t0),
       capitalsT: span(p.capitals).map(({ place, t0, t1 }) => ({ place, t0, t1 })),
       leadersT: span(p.leaders).map(({ name, title, t0, t1 }) => ({ name, title, t0, t1 })),
     };
@@ -196,7 +199,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
 
   const tracksOut = tracks.map((tr) => {
     tr.points.forEach((p) => needPlace(p.place, `track ${tr.id}`));
-    return { ...tr, pointsT: tr.points.map((p) => ({ t: safeT(p.t, `track ${tr.id}`, T0), place: p.place })) };
+    return { ...tr, t1: tr.end ? toT(tr.end) : undefined, pointsT: tr.points.map((p) => ({ t: safeT(p.t, `track ${tr.id}`, T0), place: p.place })) };
   });
 
   // 只輸出被使用到或 tier<=2 的地點
@@ -210,7 +213,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   const out: CompiledData = {
     decor,
     meta: { title: meta.title, unitSet: meta.unit_set, start: T0, end: T1, generated: new Date().toISOString() },
-    eras: eras.map((e) => ({ ...e, t: toT(e.start) })).sort((a, b) => a.t - b.t),
+    eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
     territory: territoryOut,

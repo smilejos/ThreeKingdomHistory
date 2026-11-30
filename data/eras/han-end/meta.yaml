@@ -1,11 +1,12 @@
-# 時代：東漢末年・群雄割據（MVP 範圍 189–208）
-title: 群雄割據：從董卓進京到赤壁之戰
+# 連續播放；日期依史書農曆紀月，年號年映射為西元年。
+title: 三國歷史地圖
 unit_set: han140
 start: "189-08"
-end: "209-01"
+# 三月下旬的版圖變更須在時間軸內顯示。
+end: "280-04"
 
-# 東漢年號（以漢廷為準）。189 年一年內改元多次，十二月復稱中平六年。
 eras:
+  # 189 年一年內改元多次，十二月復稱中平六年。
   - {name: 中平, start: "184-12", year1: 184}
   - {name: 光熹, start: "189-04", year1: 189}
   - {name: 昭寧, start: "189-08", year1: 189}
@@ -14,4 +15,44 @@ eras:
   - {name: 初平, start: "190-01", year1: 190}
   - {name: 興平, start: "194-01", year1: 194}
   - {name: 建安, start: "196-01", year1: 196}
+  - {name: 延康, start: "220-03", year1: 220, to: "220-10"}
+  # 並立年號用於各事件卡。
+  - {name: 黃初, start: "220-10", year1: 220, polity: cn.cao}
+  - {name: 太和, start: "227-01", year1: 227, polity: cn.cao}
+  - {name: 青龍, start: "233-02", year1: 233, polity: cn.cao}
+  - {name: 景初, start: "237-03", year1: 237, polity: cn.cao}
+  - {name: 正始, start: "240-01", year1: 240, polity: cn.cao}
+  - {name: 嘉平, start: "249-04", year1: 249, polity: cn.cao}
+  - {name: 正元, start: "254-10", year1: 254, polity: cn.cao}
+  - {name: 甘露, start: "256-06", year1: 256, polity: cn.cao}
+  - {name: 景元, start: "260-06", year1: 260, polity: cn.cao}
+  - {name: 咸熙, start: "264-05", year1: 264, polity: cn.cao, to: "265-12"}
 
+  - {name: 章武, start: "221-04", year1: 221, polity: cn.liu-bei}
+  - {name: 建興, start: "223-05", year1: 223, polity: cn.liu-bei}
+  - {name: 延熙, start: "238-01", year1: 238, polity: cn.liu-bei}
+  - {name: 景耀, start: "258-01", year1: 258, polity: cn.liu-bei}
+  - {name: 炎興, start: "263-08", year1: 263, polity: cn.liu-bei, to: "263-12"}
+
+  - {name: 黃武, start: "222-10", year1: 222, polity: cn.sun}
+  - {name: 黃龍, start: "229-04", year1: 229, polity: cn.sun}
+  - {name: 嘉禾, start: "232-01", year1: 232, polity: cn.sun}
+  - {name: 赤烏, start: "238-08", year1: 238, polity: cn.sun}
+  - {name: 太元, start: "251-05", year1: 251, polity: cn.sun}
+  - {name: 神鳳, start: "252-02", year1: 252, polity: cn.sun}
+  - {name: 建興, start: "252-04", year1: 252, polity: cn.sun}
+  - {name: 五鳳, start: "254-01", year1: 254, polity: cn.sun}
+  - {name: 太平, start: "256-10", year1: 256, polity: cn.sun}
+  - {name: 永安, start: "258-10", year1: 258, polity: cn.sun}
+  - {name: 元興, start: "264-07", year1: 264, polity: cn.sun}
+  - {name: 甘露, start: "265-04", year1: 265, polity: cn.sun}
+  - {name: 寶鼎, start: "266-08", year1: 266, polity: cn.sun}
+  - {name: 建衡, start: "269-10", year1: 269, polity: cn.sun}
+  - {name: 鳳凰, start: "272-01", year1: 272, polity: cn.sun}
+  - {name: 天冊, start: "275-01", year1: 275, polity: cn.sun}
+  - {name: 天璽, start: "276-07", year1: 276, polity: cn.sun}
+  - {name: 天紀, start: "277-01", year1: 277, polity: cn.sun, to: "280-04"}
+
+  - {name: 泰始, start: "265-12", year1: 265, polity: cn.jin}
+  - {name: 咸寧, start: "275-01", year1: 275, polity: cn.jin}
+  - {name: 太康, start: "280-03", year1: 280, polity: cn.jin}

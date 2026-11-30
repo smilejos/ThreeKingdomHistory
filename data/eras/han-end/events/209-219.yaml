@@ -1,0 +1,236 @@
+# 赤壁戰後至漢末最後一年的前夕
+events:
+  - id: cn.209-jingnan
+    type: surrender
+    title: 劉備取得荊南四郡
+    start: "~209-02"
+    place: cn.linxiang
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [劉備, 劉琦]}]
+    kid: 赤壁打完後，劉備往南走。武陵、長沙、桂陽和零陵的長官先後投降，他總算有了一片能立足的地盤。
+    detail: 《先主傳》把四郡歸降放在赤壁後，未載確月。《通鑑》接在江陵爭奪的敘事之後交代劉備經略江南，本圖把四郡的移交放在建安十四年初，作為近似時間。
+    sources: [三國志·先主傳, 資治通鑑·卷66]
+
+  - id: cn.210-nanjun-transfer
+    type: alliance
+    title: 孫權把江陵一帶交給劉備
+    start: "~210-12"
+    place: cn.jiangling
+    importance: 1
+    sides:
+      - {polity: cn.sun, leaders: [孫權, 魯肅]}
+      - {polity: cn.liu-bei, leaders: [劉備]}
+    kid: 周瑜在江陵站穩腳步後病逝。魯肅勸孫權把這一帶交給劉備，讓兩家一起抵擋北方的曹操。
+    detail: 魯肅傳記載劉備求都督荊州，魯肅主張借地共拒曹操。周瑜死後的移交為逐步形成，月份採推估。這裡指以江陵為中心的南郡地區，曹軍仍守襄陽。
+    sources: [三國志·周瑜魯肅呂蒙傳, 三國志·吳主傳, 資治通鑑·卷66]
+
+  - id: cn.211-jiaozhou
+    type: politics
+    title: 步騭入交州
+    start: "~211-06"
+    place: cn.panyu
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [步騭]}
+      - {polity: cn.shi-xie, leaders: [士燮]}
+    kid: 孫權派步騭到南方管理交州。士燮同意合作，繼續在交趾一帶治理，江東的勢力也伸到了更南方。
+    detail: 步騭於建安十五年受命，入境後接替吳巨，士氏接受孫權節制並繼續掌理交趾一帶。圖上分別表現吳官較直接控制的區域和士氏留任地區；起始月份推估，鬱林與蒼梧以州級接管近似。
+    sources: [三國志·步騭傳, 三國志·士燮傳, 資治通鑑·卷66]
+
+  - id: cn.211-tongguan
+    type: battle
+    title: 潼關之戰
+    start: "211-07"
+    end: "211-09"
+    place: cn.tongguan
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [曹操, 徐晃]}
+      - {polity: cn.xiliang, leaders: [馬超, 韓遂]}
+    winner: cn.cao
+    kid: 馬超和韓遂守住潼關。曹操派兵從黃河上游一側渡河，繞到對手背後，終於打開通往關中的路。
+    detail: 曹操先遣徐晃、朱靈夜渡蒲阪津，後從潼關之北渡河，沿河築甬道南下，渡渭後決戰。關中失守後，馬超、韓遂仍在隴右活動。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.luoyang, cn.hangu, cn.tongguan], start: "211-07", end: "211-07"}
+      - {polity: cn.cao, kind: march, path: [cn.tongguan, cn.pubanjin, cn.weikou], start: "211-08", end: "211-09", label: 渡河繞過潼關}
+    sources: [三國志·武帝紀, 三國志·徐晃傳, 三國志·馬超傳]
+
+  - id: cn.211-liu-bei-enters-yi
+    type: alliance
+    title: 劉璋請劉備入蜀
+    start: "~211-11"
+    place: cn.fu-yi
+    importance: 2
+    sides:
+      - {polity: cn.liu-bei, leaders: [劉備, 龐統], team: 1}
+      - {polity: cn.liu-yan, leaders: [劉璋], team: 1}
+    kid: 劉璋擔心漢中的張魯來攻，於是請劉備到益州幫忙。劉備進入山地後，在北邊的葭萌駐了下來。
+    detail: 劉璋與劉備會於涪，劉備受命北向漢中，屯葭萌而未進攻張魯。入蜀記於建安十六年，會面確月未見於《先主傳》。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.jiangling, cn.yiling, cn.yongan, cn.jiangzhou, cn.fu-yi, cn.jiameng], label: 沿江入蜀}
+    sources: [三國志·先主傳, 三國志·劉二牧傳]
+
+  - id: cn.212-jianye
+    type: migration
+    title: 孫權經營建業
+    start: "~212-06"
+    place: cn.moling
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [孫權]}]
+    kid: 孫權把大本營移到長江邊的秣陵，在那裡築城，將這座城改名為建業。這裡後來成了吳國的都城。
+    detail: 《吳主傳》記建安十六年徙治秣陵，隔年築石頭城、改名建業。此事件選在改名之年，月份推估。
+    sources: [三國志·吳主傳]
+
+  - id: cn.214-chengdu
+    type: siege
+    title: 劉備攻取成都
+    start: "~214-05"
+    end: "~214-06"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [劉備, 諸葛亮, 張飛, 趙雲, 馬超]}
+      - {polity: cn.liu-yan, leaders: [劉璋]}
+    winner: cn.liu-bei
+    kid: 劉備和原本請他幫忙的劉璋翻了臉。打了一年多之後，劉備的軍隊來到成都城下，劉璋開城投降。
+    detail: 戰事自建安十七年冬決裂後展開，雒城守了一年多，建安十九年夏成都投降。按州郡交接把舊益州轉給劉備，南中管領較鬆散，後續地方起事另行記錄。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.jiameng, cn.fu-yi, cn.luo-yi, cn.chengdu], start: "~214-05", end: "~214-06", label: 成都方向}
+      - {polity: cn.liu-bei, kind: march, path: [cn.yongan, cn.jiangzhou, cn.chengdu], start: "~214-05", end: "~214-06", label: 援軍入蜀}
+    sources: [三國志·先主傳, 三國志·劉二牧傳, 三國志·關張馬黃趙傳, 資治通鑑·卷67]
+
+  - id: cn.214-longyou
+    type: politics
+    title: 曹操勢力進入隴右
+    start: "~214-07"
+    end: "~215-01"
+    place: cn.ji-tianshui
+    importance: 2
+    sides:
+      - {polity: cn.cao, leaders: [夏侯淵, 張郃]}
+      - {polity: cn.xiliang, leaders: [馬超, 韓遂]}
+    kid: 潼關打完後，西邊的戰事還沒結束。夏侯淵西進，打退馬超和韓遂的部隊，曹操才把勢力伸到隴右。
+    detail: 版圖依建安十八至二十年的逐步控制近似。安定較早歸附，金城與河西收束較晚；河西尚有地方勢力，張掖等地依主要治所最後納入。
+    sources: [三國志·武帝紀, 三國志·夏侯淵傳, 三國志·張既傳, 資治通鑑·卷67]
+
+  - id: cn.215-xiang-river
+    type: alliance
+    title: 孫劉以湘水一帶分荊州
+    start: "~215-07"
+    place: cn.yiyang-jing
+    importance: 1
+    sides:
+      - {polity: cn.sun, leaders: [孫權, 魯肅, 呂蒙]}
+      - {polity: cn.liu-bei, leaders: [劉備, 關羽]}
+    kid: 孫權和劉備為了荊州差點開戰。聽說曹操正在打漢中，兩人先談好分地，讓劉備能回去守西邊。
+    detail: 江夏、長沙、桂陽劃歸孫權，南郡、零陵、武陵劃歸劉備。這是雙方和議的劃分，江夏、南郡內仍有曹軍據點。確月未詳，按曹操攻漢中之時序推定。
+    sources: [三國志·先主傳, 三國志·吳主傳, 三國志·魯肅傳, 資治通鑑·卷67]
+
+  - id: cn.215-hefei
+    type: siege
+    title: 合肥與逍遙津之戰
+    start: "215-08"
+    place: cn.hefei
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [孫權, 甘寧, 淩統]}
+      - {polity: cn.cao, leaders: [張遼, 李典, 樂進]}
+    winner: cn.cao
+    kid: 孫權攻不下合肥，便帶兵撤退。張遼趁他還在逍遙津附近時出擊，孫權在部下保護下逃過一劫。
+    detail: 《張遼傳》記張遼先出城反擊，孫權圍城十餘日後撤退，張遼再於津北追擊。合肥未易手，因此沒有版圖變更。
+    routes:
+      - {polity: cn.cao, kind: raid, path: [cn.hefei, cn.xiaoyaojin], label: 津北追擊}
+    sources: [三國志·張遼傳, 三國志·吳主傳, 資治通鑑·卷67]
+
+  - id: cn.215-zhang-lu
+    type: siege
+    title: 曹操攻取漢中
+    start: "215-07"
+    end: "215-11"
+    place: cn.yangpingguan
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [曹操]}
+      - {polity: cn.zhang-lu, leaders: [張魯, 張衛]}
+    winner: cn.cao
+    kid: 曹操的大軍翻過山路，攻下守在漢中西邊的陽平關。張魯先退到山裡，幾個月後向曹操投降。
+    detail: 曹操七月入南鄭，張魯走巴中，十一月率家屬出降。漢中依治所於七月改色，勢力在十一月投降事件後移出。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.chencang, cn.sanguan, cn.hechi, cn.yangpingguan, cn.nanzheng], label: 由關中入漢中}
+    sources: [三國志·武帝紀, 三國志·張魯傳, 資治通鑑·卷67]
+
+  - id: cn.216-king-of-wei
+    type: politics
+    title: 曹操進爵魏王
+    start: "216-05"
+    place: cn.ye
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操]}]
+    kid: 曹操原本是魏公，這一年又成了魏王。他已經掌握北方大部分地盤，漢獻帝仍然是東漢的皇帝。
+    detail: 建安十八年五月封魏公、加九錫，建安二十一年五月進爵魏王。魏國作為漢朝之內的封國，稱帝建朝見 220 年曹丕代漢。
+    sources: [三國志·武帝紀, 後漢書·孝獻帝紀]
+
+  - id: cn.219-hanzhong
+    type: battle
+    title: 定軍山與漢中之戰
+    start: "219-01"
+    end: "219-05"
+    place: cn.dingjunshan
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [劉備, 黃忠, 法正]}
+      - {polity: cn.cao, leaders: [夏侯淵, 曹操]}
+    winner: cn.liu-bei
+    kid: 劉備軍先登上定軍山，黃忠打敗了守軍。曹操後來親自趕來，仍守不住漢中，劉備就有了益州北面的一道屏障。
+    detail: 劉備軍自陽平南渡沔水，據定軍山勢，黃忠擊斬夏侯淵。曹操三月由長安出斜谷，五月撤回，治所以劉備軍確立控制時換色。漢中東部原屬縣上庸等地另有爭奪。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.yangpingguan, cn.dingjunshan], start: "219-01", end: "219-01", label: 渡沔水據山}
+      - {polity: cn.cao, kind: march, path: [cn.changan, cn.meixian, cn.xiegu, cn.nanzheng], start: "219-03", end: "219-05", label: 從斜谷增援}
+    sources: [三國志·先主傳, 三國志·武帝紀, 三國志·黃忠傳]
+
+  - id: cn.219-king-of-hanzhong
+    type: politics
+    title: 劉備為漢中王
+    start: "219-07"
+    place: cn.mianyang-han
+    importance: 2
+    sides: [{polity: cn.liu-bei, leaders: [劉備]}]
+    kid: 得到漢中後，劉備的部下推舉他做漢中王。劉備回成都，留下將領守住剛打下的北方大門。
+    detail: 群臣上表推立劉備為漢中王，劉備於沔陽設壇受璽綬，後還成都。此時尚未稱帝。
+    sources: [三國志·先主傳, 資治通鑑·卷68]
+
+  - id: cn.219-fancheng
+    type: siege
+    title: 關羽圍攻樊城
+    start: "219-08"
+    end: "219-11"
+    place: cn.fancheng
+    importance: 1
+    sides:
+      - {polity: cn.liu-bei, leaders: [關羽]}
+      - {polity: cn.cao, leaders: [曹仁, 于禁, 徐晃]}
+    winner: cn.cao
+    kid: 大雨讓漢水暴漲，關羽趁勢圍住樊城。曹軍的援兵後來解了圍，關羽只好撤走。
+    detail: 建安二十四年八月漢水暴溢，于禁所督諸軍受淹。徐晃破關羽圍軍，襄陽、樊城仍在曹方控制下。樊城不在以江陵為治所的著色核心，圍城期間不整塊改色。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.jiangling, cn.xiangyang, cn.fancheng], start: "219-08", end: "219-08"}
+      - {polity: cn.cao, kind: march, path: [cn.wan, cn.xinye, cn.fancheng], start: "~219-10", end: "219-11", label: 徐晃解圍}
+    sources: [三國志·關羽傳, 三國志·曹仁傳, 三國志·徐晃傳, 資治通鑑·卷68]
+
+  - id: cn.219-lu-meng-jingzhou
+    type: battle
+    title: 呂蒙奪江陵，關羽失荊州
+    start: "219-10"
+    end: "219-12"
+    place: cn.jiangling
+    importance: 1
+    sides:
+      - {polity: cn.sun, leaders: [呂蒙, 陸遜, 潘璋]}
+      - {polity: cn.liu-bei, leaders: [關羽, 麋芳, 士仁]}
+    winner: cn.sun
+    kid: 關羽在北邊圍城時，呂蒙帶兵沿長江向西，拿下了江陵。關羽回頭時，原先守住的地盤已經丟了。
+    detail: 呂蒙令士卒扮成商旅並控制沿江警戒據點，士仁及麋芳先後降，江陵易手。關羽從麥城一帶突圍，十二月被孫軍截獲。演義裡的細節另有渲染。
+    routes:
+      - {polity: cn.sun, kind: naval, path: [cn.lukou, cn.gongan, cn.jiangling], start: "219-10", end: "219-11", label: 溯江西上}
+      - {polity: cn.liu-bei, kind: retreat, path: [cn.fancheng, cn.maicheng], start: "219-11", end: "219-12", label: 退往麥城}
+    sources: [三國志·吳主傳, 三國志·呂蒙傳, 三國志·關羽傳, 資治通鑑·卷68]

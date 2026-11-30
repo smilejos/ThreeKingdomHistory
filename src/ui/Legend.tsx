@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ownershipAt, ownershipKey, leaderAt, type Data } from '../lib/state';
+import { ownershipAt, ownershipKey, identityAt, leaderAt, type Data } from '../lib/state';
 
 export function Legend({ data, t, highlight, onHighlight }: {
   data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void;
@@ -24,14 +24,18 @@ export function Legend({ data, t, highlight, onHighlight }: {
       <button className="legend-head" onClick={() => setOpen(!open)}>勢力一覽 {open ? '▴' : '▾'}</button>
       {open && (
         <ul>
-          {rows.map(({ p, n }) => (
-            <li key={p.id} className={highlight === p.id ? 'on' : ''}
-              onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)} title={p.kid}>
-              <span className="lg-flag" style={{ background: p.color }}>{p.flag ?? ''}</span>
-              <span className="lg-name">{p.kind === 'local' ? p.name : leaderAt(p, t)?.name ?? p.name}</span>
-              <span className="lg-n">{n ? `${Math.round(n)} 郡` : '寄居'}</span>
-            </li>
-          ))}
+          {rows.map(({ p, n }) => {
+            const identity = identityAt(p, t);
+            const name = p.kind === 'local' || p.kind === 'court' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
+            return (
+              <li key={p.id} className={highlight === p.id ? 'on' : ''}
+                onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)} title={p.kid}>
+                <span className="lg-flag" style={{ background: p.color }}>{identity.flag ?? ''}</span>
+                <span className="lg-name">{name}</span>
+                <span className="lg-n">{n ? `${Math.round(n)} 郡` : '寄居'}</span>
+              </li>
+            );
+          })}
           <li className="lg-none"><span className="lg-flag hatch" /><span className="lg-name">沒有人管理</span></li>
         </ul>
       )}

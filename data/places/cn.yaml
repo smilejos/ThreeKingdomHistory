@@ -29,7 +29,7 @@ places:
   - {id: cn.chaisang, name: 柴桑, kind: city, coord: [115.98, 29.70], tier: 2, modern: 江西九江西南, conf: medium}
   - {id: cn.wu, name: 吳, kind: city, coord: [120.62, 31.31], tier: 1, modern: 江蘇蘇州, conf: high, kid: 孫策、孫權在江東的大本營。}
   - {id: cn.quea, name: 曲阿, kind: city, coord: [119.58, 32.00], tier: 3, modern: 江蘇丹陽, conf: high}
-  - {id: cn.moling, name: 秣陵, kind: city, coord: [118.78, 32.03], tier: 2, modern: 江蘇南京, conf: high}
+  - {id: cn.moling, name: 秣陵（建業）, aliases: [秣陵, 建業], kind: city, coord: [118.78, 32.03], tier: 2, modern: 江蘇南京, conf: medium, kid: 孫權把秣陵改名為建業，後來在這裡定都。}
   - {id: cn.shanyin, name: 山陰, kind: city, coord: [120.58, 30.00], tier: 2, modern: 浙江紹興, conf: high}
   - {id: cn.liyang, name: 歷陽, kind: city, coord: [118.37, 31.73], tier: 3, modern: 安徽和縣, conf: high}
   - {id: cn.wan-lujiang, name: 皖, kind: city, coord: [116.55, 30.75], tier: 3, modern: 安徽潛山, conf: medium}
@@ -84,3 +84,43 @@ places:
   - {id: cn.huarong, name: 華容, kind: city, coord: [112.60, 30.10], tier: 3, modern: 湖北潛江西南, conf: low}
   - {id: cn.niuzhu, name: 牛渚, kind: ford, coord: [118.48, 31.65], tier: 3, modern: 安徽馬鞍山采石磯, conf: high}
   - {id: cn.xuanwuchi, name: 玄武池, kind: fort, coord: [114.40, 36.30], tier: 3, modern: 河北臨漳附近, conf: low}
+
+  # ── 赤壁後、三國與西晉初年的事件地點 ──
+  - {id: cn.gongan, name: 公安, aliases: [油江口], kind: city, coord: [112.23, 30.08], tier: 3, modern: 湖北公安北部, conf: medium}
+  - {id: cn.jingkou, name: 京口, aliases: [丹徒], kind: city, coord: [119.45, 32.21], tier: 3, modern: 江蘇鎮江, conf: medium}
+  - {id: cn.wuchang-wu, name: 武昌, aliases: [鄂], kind: capital, coord: [114.88, 30.40], tier: 2, exists: {from: "~221-04"}, modern: 湖北鄂州舊城, conf: medium, kid: 孫權稱帝的地方，在今天的鄂州。}
+  - {id: cn.yiyang-jing, name: 益陽, kind: city, coord: [112.35, 28.59], tier: 3, modern: 湖南益陽附近, conf: medium}
+  - {id: cn.lukou, name: 陸口, kind: ford, coord: [113.60, 29.92], tier: 3, modern: 湖北嘉魚陸溪口一帶, conf: low}
+  - {id: cn.yiling, name: 夷陵, aliases: [西陵], kind: city, coord: [111.28, 30.70], tier: 2, modern: 湖北宜昌舊城一帶, conf: medium}
+  - {id: cn.zigui, name: 秭歸, kind: city, coord: [110.98, 30.97], tier: 3, modern: 湖北秭歸歸州故城一帶, conf: medium}
+  - {id: cn.xiaoting, name: 猇亭, kind: battlefield, coord: [111.43, 30.49], tier: 3, modern: 湖北宜昌東南至宜都一帶（戰場位置有歧說）, conf: low}
+  - {id: cn.maicheng, name: 麥城, kind: city, coord: [111.90, 30.71], tier: 3, modern: 湖北當陽兩河鎮附近, conf: medium}
+  - {id: cn.yicheng, name: 宜城, kind: city, coord: [112.22, 31.69], tier: 3, modern: 湖北宜城, conf: medium}
+  - {id: cn.yongan, name: 魚復（永安）, aliases: [魚復, 永安, 白帝城], kind: city, coord: [109.57, 31.04], tier: 2, modern: 重慶奉節白帝城一帶, conf: medium}
+  - {id: cn.jiangzhou, name: 江州, kind: city, coord: [106.58, 29.56], tier: 2, modern: 重慶渝中一帶, conf: medium}
+  - {id: cn.fu-yi, name: 涪, aliases: [涪縣], kind: city, coord: [104.74, 31.45], tier: 3, modern: 四川綿陽, conf: medium}
+  - {id: cn.luo-yi, name: 雒城, aliases: [雒縣], kind: city, coord: [104.28, 30.98], tier: 3, modern: 四川廣漢, conf: medium}
+  - {id: cn.dianchi, name: 滇池縣, kind: city, coord: [102.60, 24.67], tier: 3, modern: 雲南昆明晉寧一帶, conf: medium}
+  - {id: cn.pubanjin, name: 蒲阪津, aliases: [蒲坂津], kind: ford, coord: [110.27, 34.84], tier: 3, modern: 山西永濟西、陝西大荔東的黃河兩岸, conf: medium}
+  - {id: cn.weikou, name: 渭口, kind: ford, coord: [110.28, 34.62], tier: 3, modern: 陝西潼關附近（古河口近似）, conf: low}
+  - {id: cn.chencang, name: 陳倉, kind: city, coord: [107.16, 34.36], tier: 3, modern: 陝西寶雞渭濱一帶, conf: medium}
+  - {id: cn.hechi, name: 河池, kind: city, coord: [106.05, 33.78], tier: 3, modern: 甘肅徽縣至兩當一帶, conf: low}
+  - {id: cn.mianyang-han, name: 沔陽, kind: city, coord: [106.74, 33.14], tier: 3, modern: 陝西勉縣, conf: medium}
+  - {id: cn.dingjunshan, name: 定軍山, kind: battlefield, coord: [106.69, 33.10], tier: 3, modern: 陝西勉縣南, conf: medium}
+  - {id: cn.meixian, name: 郿, aliases: [郿縣], kind: city, coord: [107.76, 34.32], tier: 3, modern: 陝西眉縣東北, conf: medium}
+  - {id: cn.xiegu, name: 斜谷, aliases: [褒斜道], kind: pass, coord: [107.44, 33.75], tier: 3, modern: 陝西秦嶺褒斜道中段近似點, conf: low}
+  - {id: cn.luo-valley, name: 駱谷, aliases: [儻駱道], kind: pass, coord: [107.91, 33.81], tier: 3, modern: 陝西秦嶺儻駱道中段近似點, conf: low}
+  - {id: cn.wuzhangyuan, name: 五丈原, kind: battlefield, coord: [107.62, 34.26], tier: 3, modern: 陝西寶雞岐山五丈原一帶, conf: medium}
+  - {id: cn.qishan, name: 祁山, kind: fort, coord: [105.29, 34.18], tier: 3, modern: 甘肅禮縣祁山堡一帶, conf: medium}
+  - {id: cn.jieting, name: 街亭, kind: battlefield, coord: [106.11, 34.96], tier: 3, modern: 甘肅秦安隴城一帶（地點有爭議）, conf: low}
+  - {id: cn.xingshi, name: 興勢山, kind: battlefield, coord: [107.57, 33.30], tier: 3, modern: 陝西洋縣北部（近似）, conf: low}
+  - {id: cn.didao, name: 狄道, kind: city, coord: [103.86, 35.38], tier: 3, modern: 甘肅臨洮舊城一帶, conf: medium}
+  - {id: cn.fuhan, name: 枹罕, kind: city, coord: [103.19, 35.57], tier: 3, modern: 甘肅臨夏一帶, conf: medium}
+  - {id: cn.jiange, name: 劍閣, aliases: [劍門關], kind: pass, coord: [105.56, 32.22], tier: 3, modern: 四川劍閣劍門關, conf: medium}
+  - {id: cn.yinping, name: 陰平, kind: city, coord: [104.71, 32.96], tier: 3, modern: 甘肅文縣一帶, conf: medium}
+  - {id: cn.jiangyou-han, name: 江由, aliases: [江油戍], kind: fort, coord: [104.52, 32.07], tier: 3, modern: 四川平武南壩鎮, conf: medium}
+  - {id: cn.hefei, name: 合肥, kind: city, coord: [117.28, 31.86], tier: 2, modern: 安徽合肥舊城一帶, conf: medium}
+  - {id: cn.xiaoyaojin, name: 逍遙津, kind: battlefield, coord: [117.30, 31.88], tier: 3, modern: 安徽合肥舊城東北一帶, conf: medium}
+  - {id: cn.shiting, name: 石亭, kind: battlefield, coord: [116.55, 30.67], tier: 3, modern: 安徽潛山一帶（近似）, conf: low}
+  - {id: cn.dongxing-fort, name: 東興堤, kind: fort, coord: [117.90, 31.55], tier: 3, modern: 安徽巢湖出口附近（近似）, conf: low}
+  - {id: cn.fanyang-chan, name: 繁陽亭, aliases: [繁昌, 受禪臺], kind: city, coord: [113.73, 33.88], tier: 3, modern: 河南臨潁繁城鎮一帶, conf: medium}

@@ -1,4 +1,4 @@
-# 勢力（東漢末年 189–208）
+# 勢力（東漢末年至西晉滅吳）
 # 顏色原則：主角勢力沿用大眾熟悉的配色（魏藍、蜀綠、吳紅），其餘用柔和、彼此可分辨的顏色；
 #           同時存在、地理相鄰的勢力顏色必須明顯不同（建置時會檢查色差）。
 # flag：旗幟上的字，通常是姓氏；同姓勢力靠顏色與旗下名字區分。
@@ -41,16 +41,25 @@ polities:
     flag: 曹
     color: "#3F7CC4"
     kind: warlord
-    active: {from: "189-12"}
-    leaders: [{name: 曹操, from: "189-12"}]
+    active: {from: "189-12", to: "266-01"}
+    identities:
+      - {name: 曹魏, flag: 魏, from: "220-10"}
+    leaders:
+      - {name: 曹操, from: "189-12"}
+      - {name: 曹丕, from: "220-01"}
+      - {name: 曹叡, from: "226-05"}
+      - {name: 曹芳, from: "239-01"}
+      - {name: 曹髦, from: "254-10"}
+      - {name: 曹奐, from: "260-06"}
     capitals:
       - {place: cn.chenliu, from: "189-12"}
       - {place: cn.dongwuyang, from: "191-07"}
       - {place: cn.juancheng, from: "192-04"}
       - {place: cn.xu, from: "196-08"}
       - {place: cn.ye, from: "204-08"}
-    kid: 很會打仗也很會用人的英雄，把皇帝接到許都，後來統一了北方。
-    sources: [三國志·武帝紀]
+      - {place: cn.luoyang, from: "220-10", to: "265-12"}
+    kid: 曹操在北方打下地盤，後來曹丕建立了魏。
+    sources: [三國志·武帝紀, 三國志·文帝紀, 三國志·明帝紀, 三國志·三少帝紀]
 
   - id: cn.yuan-shao
     name: 袁紹
@@ -127,8 +136,12 @@ polities:
     flag: 劉
     color: "#3FA55B"
     kind: warlord
-    active: {from: "191-01"}
-    leaders: [{name: 劉備, from: "191-01"}]
+    active: {from: "191-01", to: "263-12"}
+    identities:
+      - {name: 蜀漢, flag: 漢, from: "221-04"}
+    leaders:
+      - {name: 劉備, from: "191-01"}
+      - {name: 劉禪, from: "223-05"}
     capitals:
       - {place: cn.pingyuan, from: "192-01", to: "194-03"}
       - {place: cn.xiapi, from: "194-12"}
@@ -136,8 +149,10 @@ polities:
       - {place: cn.xiapi, from: "199-12", to: "200-01"}
       - {place: cn.xinye, from: "201-09"}
       - {place: cn.xiakou, from: "208-09"}
-    kid: 漢朝皇室的遠親，身邊有關羽、張飛兩位好兄弟。到處奔波，一直想找到自己的地盤。
-    sources: [三國志·先主傳]
+      - {place: cn.gongan, from: "~209-06"}
+      - {place: cn.chengdu, from: "~214-06", to: "263-11"}
+    kid: 劉備起初四處奔波，後來在成都建立蜀漢，由兒子劉禪接班。
+    sources: [三國志·先主傳, 三國志·後主傳]
 
   - id: cn.lu-bu
     name: 呂布
@@ -166,17 +181,30 @@ polities:
     flag: 孫
     color: "#E4572E"
     kind: warlord
-    active: {from: "190-01"}
+    active: {from: "190-01", to: "280-04"}
+    identities:
+      - {name: 吳王政權, flag: 吳, from: "221-08"}
+      - {name: 東吳, flag: 吳, from: "229-04"}
     leaders:
       - {name: 孫堅, from: "190-01"}
       - {name: 孫策, from: "194-01"}
       - {name: 孫權, from: "200-04"}
+      - {name: 孫亮, from: "252-04"}
+      - {name: 孫休, from: "258-10"}
+      - {name: 孫皓, from: "264-07"}
     capitals:
       - {place: cn.linxiang, from: "190-01", to: "191-01"}
       - {place: cn.wu, from: "195-12"}
-      - {place: cn.chaisang, from: "208-09", to: "209-01"}
-    kid: 孫堅、孫策、孫權一家三人，打下了長江下游的「江東」。
-    sources: [三國志·孫破虜討逆傳, 三國志·吳主傳]
+      - {place: cn.chaisang, from: "208-09"}
+      - {place: cn.jingkou, from: "~209-03"}
+      - {place: cn.moling, from: "~211-06"}
+      - {place: cn.gongan, from: "~219-12"}
+      - {place: cn.wuchang-wu, from: "~221-04"}
+      - {place: cn.moling, from: "229-09"}
+      - {place: cn.wuchang-wu, from: "265-09"}
+      - {place: cn.moling, from: "266-12", to: "280-03"}
+    kid: 孫家在江東立足，孫權建立吳國，後來定都建業。
+    sources: [三國志·孫破虜討逆傳, 三國志·吳主傳, 三國志·三嗣主傳, 建康實錄]
 
   - id: cn.liu-yao
     name: 劉繇
@@ -193,7 +221,7 @@ polities:
     flag: 劉
     color: "#F09A84"
     kind: warlord
-    active: {from: "189-08"}
+    active: {from: "189-08", to: "214-07"}
     leaders: [{name: 劉焉, title: 益州牧, from: "189-08"}, {name: 劉璋, from: "194-06"}]
     capitals: [{place: cn.mianzhu, from: "189-08"}, {place: cn.chengdu, from: "194-06"}]
     kid: 劉焉、劉璋父子守著四川盆地，靠著高山保護，很少參加外面的戰爭。
@@ -204,7 +232,7 @@ polities:
     flag: 張
     color: "#6CC3E0"
     kind: warlord
-    active: {from: "191-01"}
+    active: {from: "191-01", to: "215-12"}
     leaders: [{name: 張魯, from: "191-01"}]
     capitals: [{place: cn.nanzheng, from: "191-01"}]
     kid: 用「五斗米道」治理漢中的宗教領袖，在路邊放免費的米飯給旅人吃。
@@ -215,9 +243,12 @@ polities:
     flag: 馬
     color: "#C47A4A"
     kind: warlord
-    active: {from: "189-08"}
-    leaders: [{name: 韓遂、馬騰, from: "189-08"}]
-    capitals: [{place: cn.ji-tianshui, from: "189-08"}]
+    active: {from: "189-08", to: "215-02"}
+    leaders:
+      - {name: 韓遂、馬騰, from: "189-08"}
+      - {name: 馬超、韓遂, from: "208-01"}
+      - {name: 韓遂, from: "~214-07"}
+    capitals: [{place: cn.ji-tianshui, from: "189-08", to: "~214-07"}]
     kid: 西涼的軍閥，手下有很多擅長騎馬的羌族戰士。
     sources: [三國志·馬超傳注引典略]
 
@@ -237,8 +268,12 @@ polities:
     flag: 公
     color: "#7FA9A0"
     kind: warlord
-    active: {from: "190-01"}
-    leaders: [{name: 公孫度, from: "190-01"}, {name: 公孫康, from: "204-01"}]
+    active: {from: "190-01", to: "238-09"}
+    leaders:
+      - {name: 公孫度, from: "190-01"}
+      - {name: 公孫康, from: "204-01"}
+      - {name: 公孫恭, from: "~220-08"}
+      - {name: 公孫淵, from: "~228-06"}
     capitals: [{place: cn.xiangping, from: "190-01"}]
     kid: 遼東的統治者，遠離中原的戰亂，自己當起了「遼東王」。
     sources: [三國志·公孫度傳]
@@ -248,8 +283,10 @@ polities:
     flag: 士
     color: "#B9C98A"
     kind: warlord
-    active: {from: "189-08"}
-    leaders: [{name: 士燮, title: 交趾太守, from: "189-08"}]
+    active: {from: "189-08", to: "227-01"}
+    leaders:
+      - {name: 士燮, title: 交趾太守, from: "189-08"}
+      - {name: 士徽, from: "~226-11"}
     capitals: [{place: cn.longbian, from: "189-08"}]
     kid: 交州（今天廣東、廣西、越南北部）的長官，很重視讀書和學問。
     sources: [三國志·士燮傳]
@@ -270,3 +307,14 @@ polities:
     kind: local
     active: {from: "189-08"}
     kid: 還沒有被大勢力統一的地方，由當地的長官或豪強各自管理。
+
+  - id: cn.jin
+    name: 西晉
+    flag: 晉
+    color: "#A880C9"
+    kind: court
+    active: {from: "265-12"}
+    leaders: [{name: 司馬炎, title: 晉武帝, from: "265-12"}]
+    capitals: [{place: cn.luoyang, from: "265-12"}]
+    kid: 司馬炎接替了魏朝，後來又接收東吳的領土。
+    sources: [晉書·武帝紀]

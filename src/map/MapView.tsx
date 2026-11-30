@@ -9,7 +9,7 @@ import type { Topology, GeometryCollection } from 'topojson-specification';
 import { Defs, stripeId } from './Defs';
 import { smooth, partial, toPath, type XY } from './route';
 import {
-  ownershipAt, ownershipKey, capitalAt, leaderAt, eventWindow, trackAt,
+  ownershipAt, ownershipKey, capitalAt, identityAt, leaderAt, eventWindow, trackAt,
   type Data, type EventC, type Owner, type PolityC,
 } from '../lib/state';
 
@@ -116,7 +116,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     const out: { p: PolityC; at: XY; guest: boolean; count: number }[] = [];
     const idx = new Map(unitsObj.geometries.map((g, i) => [up(g).id, i]));
     for (const p of data.polities) {
-      if (t < p.t0 || t >= p.t1 || p.kind === 'local' || !p.flag) continue;
+      if (t < p.t0 || t >= p.t1 || p.kind === 'local' || !identityAt(p, t).flag) continue;
       const mine = unitsObj.geometries.map((g, i) => (owners.get(up(g).id) === p.id ? i : -1)).filter((i) => i >= 0);
       const cap = capitalAt(p, t);
       const capPlace = cap && placeById.get(cap.place);
@@ -287,7 +287,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
               <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${p.kind}`}>
                 <use href={`#${icon}`} x={-sz / 2} y={-sz / 2} width={sz} height={sz} filter="url(#soft-shadow)" />
                 {label && <text x={sz / 2 + 3} y={4} className={`lbl-place tier-${p.tier}`}>{p.name}</text>}
-                {p.kid && <title>{p.name}：{p.kid}</title>}
+                {p.kid && <title>{`${p.name}：${p.kid}`}</title>}
               </g>
             );
           })}
@@ -302,7 +302,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
               <g key={unit.id} transform={`translate(${x},${y - 6})`} className="clash">
                 {os.slice(0, 2).map((o, i) => {
                   const p = polityById.get(o); if (!p) return null;
-                  return <MiniFlag key={o} p={p} x={i === 0 ? -15 : 15} lean={i === 0 ? -12 : 12} />;
+                  return <MiniFlag key={o} p={p} flag={identityAt(p, t).flag} x={i === 0 ? -15 : 15} lean={i === 0 ? -12 : 12} />;
                 })}
                 <use href="#i-swords" x={-11} y={-4} width={22} height={22} className="pulse" />
               </g>
@@ -312,7 +312,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
         <g className="flags">
           {flagPos.map(({ p, sx, sy, guest }) => (
-            <Flag key={p.id} p={p} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} />
+            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} />
           ))}
         </g>
 
@@ -350,31 +350,35 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       {hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
-          <div>{ownerText(owners.get(hover.unit.id), polityById)}</div>
+          <div>{ownerText(owners.get(hover.unit.id), polityById, t)}</div>
         </div>
       )}
     </div>
   );
 }
 
-function ownerText(o: Owner | undefined, m: Map<string, PolityC>) {
+function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number) {
   if (o === undefined || o === null) return '沒有人管理（邊疆、外族活動區）';
-  if (Array.isArray(o)) return `${o.map((x) => m.get(x)?.name).join(' 和 ')} 正在爭奪`;
-  return `屬於：${m.get(o)?.name}`;
+  const name = (id: string) => {
+    const p = polities.get(id);
+    return p ? identityAt(p, t).name : id;
+  };
+  if (Array.isArray(o)) return `${o.map(name).join(' 和 ')} 正在爭奪`;
+  return `屬於：${name(o)}`;
 }
 
 const toMonth = (d: string) => { const [y, m] = d.replace('~', '').split('-').map(Number); return y * 12 + (m ? m - 1 : 0); };
 
-function Flag({ p, x, y, guest, leader, dim }: { p: PolityC; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
+function Flag({ p, identity, x, y, guest, leader, dim }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
   const dark = shade(p.color, -0.35);
   return (
     <g transform={`translate(${x},${y})`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : 1}>
-      <title>{p.name}{p.kid ? `：${p.kid}` : ''}</title>
+      <title>{p.kid ? `${identity.name}：${p.kid}` : identity.name}</title>
       <line x1={0} y1={6} x2={0} y2={-40} stroke="#6B4F3A" strokeWidth={3} strokeLinecap="round" />
       <circle cx={0} cy={-41} r={2.6} fill="#F2B705" stroke="#6B4F3A" strokeWidth={1} />
       <path d="M1.5 -38 h28 q-4 7 0 14 q4 7 0 13 h-28 Z" fill={p.color} stroke={dark} strokeWidth={2} strokeLinejoin="round"
         strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
-      <text x={14.5} y={-18.5} className="flag-char">{p.flag}</text>
+      <text x={14.5} y={-18.5} className="flag-char">{identity.flag}</text>
       <g transform="translate(0, 18)">
         <rect x={-leader.length * 7 - 6} y={-11} width={leader.length * 14 + 12} height={19} rx={9.5} fill="#FFFBF0" stroke={dark} strokeWidth={1.5} />
         <text y={4} className="flag-name">{leader}</text>
@@ -383,13 +387,13 @@ function Flag({ p, x, y, guest, leader, dim }: { p: PolityC; x: number; y: numbe
   );
 }
 
-function MiniFlag({ p, x, lean }: { p: PolityC; x: number; lean: number }) {
+function MiniFlag({ p, flag, x, lean }: { p: PolityC; flag?: string; x: number; lean: number }) {
   const dark = shade(p.color, -0.35);
   return (
     <g transform={`translate(${x},0) rotate(${lean})`}>
       <line x1={0} y1={8} x2={0} y2={-26} stroke="#6B4F3A" strokeWidth={2.4} strokeLinecap="round" />
       <path d={lean < 0 ? 'M-1 -25 h-18 v15 h18 Z' : 'M1 -25 h18 v15 h-18 Z'} fill={p.color} stroke={dark} strokeWidth={1.6} />
-      <text x={lean < 0 ? -10 : 10} y={-13.5} className="flag-char small">{p.flag ?? '?'}</text>
+      <text x={lean < 0 ? -10 : 10} y={-13.5} className="flag-char small">{flag ?? '?'}</text>
     </g>
   );
 }

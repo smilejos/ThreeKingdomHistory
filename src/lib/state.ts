@@ -38,6 +38,15 @@ export function ownershipKey(data: Data, t: number) {
 
 export const inSpan = (t: number, a: { t0: number; t1: number }) => t >= a.t0 && t < a.t1;
 
+export function identityAt(p: PolityC, t: number) {
+  let identity: { name: string; flag?: string } = p;
+  for (const entry of p.identitiesT ?? []) {
+    if (entry.t0 > t) break;
+    identity = entry;
+  }
+  return identity;
+}
+
 export function capitalAt(p: PolityC, t: number) {
   return p.capitalsT.find((c) => t >= c.t0 && t < c.t1);
 }
@@ -81,6 +90,7 @@ export function focusEvent(data: Data, t: number): EventC | undefined {
 }
 
 export function trackAt(track: Data['tracks'][number], t: number) {
+  if (track.t1 !== undefined && t >= track.t1) return undefined;
   let cur: string | undefined;
   for (const p of track.pointsT) if (p.t <= t) cur = p.place;
   return cur;
