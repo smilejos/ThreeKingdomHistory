@@ -1,0 +1,249 @@
+/**
+ * 產生地圖幾何：
+ *   public/data/geo/base.json   底圖（陸地、湖泊、河流）
+ *   public/data/geo/han140.json 東漢郡國單元（TopoJSON，共用邊界）
+ *
+ * 郡界演算法（可替換，只要輸出同樣的 TopoJSON 物件即可）：
+ *   1. 每個郡的「治所 + 屬縣」都是一個種子點
+ *   2. 全部種子點做 Voronoi
+ *   3. 每個 Voronoi 格只保留種子點周圍半徑 R 內的部分（邊疆因此自然呈圓弧，人煙稀少處留白）
+ *   4. 依郡合併，再與陸地取交集
+ *
+ * 用法： npm run geo   （需要 raw/ne 下的 Natural Earth 檔案，見 SKILL 說明）
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import yaml from 'js-yaml';
+import { Delaunay } from 'd3-delaunay';
+import polygonClipping, { type MultiPolygon, type Polygon, type Ring } from 'polygon-clipping';
+import { topology } from 'topojson-server';
+import { presimplify, simplify, quantile } from 'topojson-simplify';
+
+const ROOT = path.resolve(import.meta.dirname, '..');
+const BBOX: [number, number, number, number] = [88, 13, 132, 46]; // Voronoi 範圍
+const LAND_BBOX: [number, number, number, number] = [66, -4, 156, 60]; // 底圖範圍（放大，避免畫面上看到裁切直線）
+const KX = Math.cos((32 * Math.PI) / 180); // 經度壓縮，讓 Voronoi 在 32°N 附近近似等距
+const RADIUS = 1.15; // 度，種子點的影響半徑
+
+type Pt = { coord: [number, number]; conf?: string; src?: string };
+type Unit = {
+  id: string; name: string; zhou: string; seat: string; anchors?: string[];
+  frontier?: boolean; aliases?: { name: string; note?: string }[];
+};
+
+const readYaml = <T>(p: string) => yaml.load(fs.readFileSync(path.join(ROOT, p), 'utf8')) as T;
+
+function circle([x, y]: [number, number], r: number, n = 28): Ring {
+  const ring: Ring = [];
+  for (let i = 0; i <= n; i++) {
+    const a = (i / n) * Math.PI * 2;
+    ring.push([x + (r * Math.cos(a)) / KX, y + r * Math.sin(a)]);
+  }
+  return ring;
+}
+
+function bboxPolygon([x0, y0, x1, y1]: number[]): Polygon {
+  return [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]];
+}
+
+function landInBbox(file: string): MultiPolygon {
+  const gj = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
+  const polys: MultiPolygon = [];
+  for (const f of gj.features) {
+    const g = f.geometry;
+    const list: Polygon[] = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+    for (const p of list) {
+      const xs = p[0].map((c) => c[0]);
+      const ys = p[0].map((c) => c[1]);
+      if (Math.max(...xs) < LAND_BBOX[0] || Math.min(...xs) > LAND_BBOX[2] || Math.max(...ys) < LAND_BBOX[1] || Math.min(...ys) > LAND_BBOX[3]) continue;
+      polys.push(p);
+    }
+  }
+  return polygonClipping.intersection(polys, bboxPolygon(LAND_BBOX));
+}
+
+function main() {
+  const unitsDoc = readYaml<{ units: Unit[] }>('data/geo/han140-units.yaml');
+  const auto = readYaml<{ points: Record<string, Pt> }>('data/geo/han140-points.yaml').points;
+  const manual = readYaml<{ points: Record<string, Pt> }>('data/geo/han140-points-manual.yaml').points;
+  const lookup = (zhou: string, raw: string): Pt | undefined => {
+    for (const alt of raw.split('|')) {
+      const k = `${zhou}/${alt}`;
+      if (manual[k]) return manual[k];
+      if (auto[k]) return auto[k];
+    }
+    return undefined;
+  };
+
+  // 1. 種子點
+  const seeds: { unit: string; coord: [number, number]; isSeat: boolean }[] = [];
+  const warnings: string[] = [];
+  const seats: Record<string, [number, number]> = {};
+  for (const u of unitsDoc.units) {
+    const seat = lookup(u.zhou, u.seat);
+    if (!seat) { warnings.push(`缺治所座標：${u.name} ${u.seat}`); continue; }
+    seats[u.id] = seat.coord;
+    seeds.push({ unit: u.id, coord: seat.coord, isSeat: true });
+    for (const a of u.anchors ?? []) {
+      const p = lookup(u.zhou, a);
+      if (!p) { warnings.push(`略過屬縣（無座標）：${u.name} ${a}`); continue; }
+      const d = Math.hypot((p.coord[0] - seat.coord[0]) * KX, p.coord[1] - seat.coord[1]);
+      if (d > 4.5) warnings.push(`屬縣距治所過遠（${d.toFixed(1)}°），可能消歧義錯誤：${u.name} ${a}`);
+      seeds.push({ unit: u.id, coord: p.coord, isSeat: false });
+    }
+  }
+  // 同座標去重（同城不同名），避免 Voronoi 退化
+  const seen = new Set<string>();
+  const uniq = seeds.filter((s) => {
+    const k = s.coord.join(',');
+    if (seen.has(k)) return false;
+    seen.add(k);
+    return true;
+  });
+
+  // 2. Voronoi（在經度壓縮空間）
+  const delaunay = Delaunay.from(uniq, (s) => s.coord[0] * KX, (s) => s.coord[1]);
+  const vor = delaunay.voronoi([BBOX[0] * KX, BBOX[1], BBOX[2] * KX, BBOX[3]]);
+
+  // 3. 每格 ∩ 圓，依郡收集
+  const byUnit = new Map<string, Polygon[]>();
+  uniq.forEach((s, i) => {
+    const cell = vor.cellPolygon(i);
+    if (!cell) return;
+    const ring: Ring = cell.map(([x, y]) => [x / KX, y] as [number, number]);
+    const r = s.isSeat ? RADIUS * 1.1 : RADIUS;
+    const clipped = polygonClipping.intersection([ring], [circle(s.coord, r)]);
+    const arr = byUnit.get(s.unit) ?? [];
+    for (const p of clipped) arr.push(p);
+    byUnit.set(s.unit, arr);
+  });
+
+  // 4. 陸地
+  console.log('clipping land…');
+  const land = landInBbox('raw/ne/ne_50m_land.geojson');
+  const features: GeoJSON.Feature[] = [];
+  for (const u of unitsDoc.units) {
+    const parts = byUnit.get(u.id);
+    if (!parts?.length) continue;
+    const merged = polygonClipping.union(parts[0], ...parts.slice(1));
+    const onLand = polygonClipping.intersection(merged, land);
+    // 去掉碎片（< 0.02 平方度）
+    const kept = onLand.filter((p) => Math.abs(ringArea(p[0])) > 0.02);
+    if (!kept.length) { warnings.push(`郡在陸地上沒有面積：${u.name}`); continue; }
+    features.push({
+      type: 'Feature',
+      id: u.id,
+      properties: { id: u.id, name: u.name, zhou: u.zhou, seat: seats[u.id], frontier: !!u.frontier },
+      geometry: { type: 'MultiPolygon', coordinates: forD3(kept) },
+    });
+  }
+
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let unitsTopo: any = topology({ units: { type: 'FeatureCollection', features } as GeoJSON.FeatureCollection }, 1e5);
+  unitsTopo = simplify(presimplify(unitsTopo), quantile(presimplify(unitsTopo), 0.35));
+  write('public/data/geo/han140.json', unitsTopo);
+
+  // 5. 底圖：陸地、湖泊、河流
+  const lakes = filterLakes();
+  const rivers = filterRivers();
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  let baseTopo: any = topology({
+    land: { type: 'Feature', properties: {}, geometry: { type: 'MultiPolygon', coordinates: forD3(land) } },
+    lakes,
+    rivers,
+  } as never, 1e5);
+  baseTopo = simplify(presimplify(baseTopo), quantile(presimplify(baseTopo), 0.5));
+  write('public/data/geo/base.json', baseTopo);
+
+  console.log(`units: ${features.length}/${unitsDoc.units.length}, seeds: ${uniq.length}`);
+  if (warnings.length) console.log('\n' + warnings.join('\n'));
+}
+
+/** polygon-clipping 輸出逆時針外環（RFC 7946），d3-geo 需要順時針外環，否則會被當成「整個地球減去這塊」 */
+function forD3(mp: MultiPolygon): MultiPolygon {
+  return mp.map((poly) => poly.map((ring) => ring.slice().reverse()));
+}
+
+function ringArea(r: Ring) {
+  let a = 0;
+  for (let i = 0; i < r.length - 1; i++) a += r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1];
+  return a / 2;
+}
+
+function inBbox(g: GeoJSON.Geometry) {
+  const cs: number[][] = [];
+  const walk = (c: unknown): void => {
+    if (Array.isArray(c) && typeof c[0] === 'number') cs.push(c as number[]);
+    else if (Array.isArray(c)) c.forEach(walk);
+  };
+  walk((g as GeoJSON.Polygon).coordinates);
+  return cs.some(([x, y]) => x >= BBOX[0] && x <= BBOX[2] && y >= BBOX[1] && y <= BBOX[3]);
+}
+
+// 河流白名單：Natural Earth 名稱 → 古名、等級（1 大河 2 支流）
+const RIVERS: Record<string, { zh: string; rank: number; lonMax?: number }> = {
+  'Huang': { zh: '河水', rank: 1 },
+  'Chang Jiang': { zh: '江水', rank: 1 },
+  'Yangtze': { zh: '江水', rank: 1 },
+  'Jinsha': { zh: '繩水', rank: 2 },
+  'Han': { zh: '沔水', rank: 2, lonMax: 118 },
+  'Huai': { zh: '淮水', rank: 2 },
+  'Wei': { zh: '渭水', rank: 2, lonMax: 111 },
+  'Xiang': { zh: '湘水', rank: 2 },
+  'Gan': { zh: '贛水', rank: 2 },
+  'Yuan': { zh: '沅水', rank: 2, lonMax: 112.5 },
+  'Jialing': { zh: '西漢水', rank: 2 },
+  'Min': { zh: '江水', rank: 2, lonMax: 105 },
+  'Xi': { zh: '鬱水', rank: 2 },
+  'Liao': { zh: '遼水', rank: 2 },
+  'Fen': { zh: '汾水', rank: 2 },
+  'Ying': { zh: '潁水', rank: 3 },
+  'Hai': { zh: '', rank: 3 },
+  'Sanggan': { zh: '治水', rank: 3 },
+  'Yongding': { zh: '', rank: 3 },
+  'Jing': { zh: '涇水', rank: 3, lonMax: 109.5 },
+  'Dadu': { zh: '沫水', rank: 3 },
+  'Wu': { zh: '延江', rank: 3, lonMax: 108.5 },
+  'Hong': { zh: '', rank: 3 },
+  'Bei': { zh: '', rank: 3 },
+  'Yu': { zh: '', rank: 3 },
+  'Qiantang': { zh: '浙江', rank: 3 },
+  'Fuchun': { zh: '浙江', rank: 3 },
+};
+
+function filterRivers(): GeoJSON.FeatureCollection {
+  const gj = JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_10m_rivers_lake_centerlines.geojson'), 'utf8'));
+  const features = gj.features.filter((f: GeoJSON.Feature) => {
+    const name = (f.properties as { name?: string })?.name;
+    const r = name ? RIVERS[name] : undefined;
+    if (!r || !f.geometry || !inBbox(f.geometry)) return false;
+    if (r.lonMax) {
+      const first = (f.geometry as GeoJSON.LineString).coordinates?.[0];
+      const pt = Array.isArray(first?.[0]) ? (first as unknown as number[][])[0] : first;
+      if (pt && pt[0] > r.lonMax) return false;
+    }
+    return true;
+  }).map((f: GeoJSON.Feature) => {
+    const name = (f.properties as { name: string }).name;
+    return { type: 'Feature', properties: { name: RIVERS[name].zh, rank: RIVERS[name].rank }, geometry: f.geometry };
+  });
+  return { type: 'FeatureCollection', features };
+}
+
+function filterLakes(): GeoJSON.FeatureCollection {
+  const gj = JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_10m_lakes.geojson'), 'utf8'));
+  const features = gj.features.filter((f: GeoJSON.Feature) => {
+    const p = f.properties as { scalerank?: number };
+    return f.geometry && inBbox(f.geometry) && (p.scalerank ?? 9) <= 4;
+  }).map((f: GeoJSON.Feature) => ({ type: 'Feature', properties: {}, geometry: f.geometry }));
+  return { type: 'FeatureCollection', features };
+}
+
+function write(rel: string, obj: unknown) {
+  const p = path.join(ROOT, rel);
+  fs.mkdirSync(path.dirname(p), { recursive: true });
+  fs.writeFileSync(p, JSON.stringify(obj));
+  console.log(`wrote ${rel} (${(fs.statSync(p).size / 1024).toFixed(0)} KB)`);
+}
+
+main();

@@ -1,0 +1,416 @@
+# 版圖變更（event sourcing）：t 時間起，unit 歸 owner。
+#   owner: 單一勢力 | [甲, 乙] 對峙/爭奪中 | null 無人有效統治（荒廢、外族遊牧）
+#   event: 造成此變更的事件（可省略，例如和平移交、逐步滲透）
+# 原則：
+#   - 以「實際控制」為準，不是名義上的官職。
+#   - 郡內部分地區被佔，以「多數 / 治所」判斷；雙方長期拉鋸才用對峙。
+#   - 寫同一天的多筆變更時，用註解標明理由與出處。
+# status: draft（全部待覆核）
+changes:
+  # ═══ 189 初始狀態（董卓入京前夕）═══
+  # 司隸
+  - {t: "189-08", unit: han140.henan, owner: cn.han}
+  - {t: "189-08", unit: han140.henei, owner: cn.han}
+  - {t: "189-08", unit: han140.hedong, owner: cn.han}
+  - {t: "189-08", unit: han140.hongnong, owner: cn.han}
+  - {t: "189-08", unit: han140.jingzhao, owner: cn.han}
+  - {t: "189-08", unit: han140.pingyi, owner: cn.han}
+  - {t: "189-08", unit: han140.fufeng, owner: cn.han}
+  # 豫州
+  - {t: "189-08", unit: han140.yingchuan, owner: cn.han}
+  - {t: "189-08", unit: han140.runan, owner: cn.han}
+  - {t: "189-08", unit: han140.liang, owner: cn.han}
+  - {t: "189-08", unit: han140.pei, owner: cn.han}
+  - {t: "189-08", unit: han140.chen, owner: cn.han}
+  - {t: "189-08", unit: han140.lu, owner: cn.han}
+  # 冀州
+  - {t: "189-08", unit: han140.wei, owner: cn.han}
+  - {t: "189-08", unit: han140.julu, owner: cn.han}
+  - {t: "189-08", unit: han140.changshan, owner: cn.han}
+  - {t: "189-08", unit: han140.zhongshan, owner: cn.han}
+  - {t: "189-08", unit: han140.anping, owner: cn.han}
+  - {t: "189-08", unit: han140.hejian, owner: cn.han}
+  - {t: "189-08", unit: han140.qinghe, owner: cn.han}
+  - {t: "189-08", unit: han140.zhao, owner: cn.han}
+  - {t: "189-08", unit: han140.bohai, owner: cn.han}
+  # 兗州
+  - {t: "189-08", unit: han140.chenliu, owner: cn.han}
+  - {t: "189-08", unit: han140.dong, owner: cn.han}
+  - {t: "189-08", unit: han140.dongping, owner: cn.han}
+  - {t: "189-08", unit: han140.rencheng, owner: cn.han}
+  - {t: "189-08", unit: han140.taishan, owner: cn.han}
+  - {t: "189-08", unit: han140.jibei, owner: cn.han}
+  - {t: "189-08", unit: han140.shanyang, owner: cn.han}
+  - {t: "189-08", unit: han140.jiyin, owner: cn.han}
+  # 徐州
+  - {t: "189-08", unit: han140.donghai, owner: cn.han}
+  - {t: "189-08", unit: han140.langya, owner: cn.han}
+  - {t: "189-08", unit: han140.pengcheng, owner: cn.han}
+  - {t: "189-08", unit: han140.guangling, owner: cn.han}
+  - {t: "189-08", unit: han140.xiapi, owner: cn.han}
+  # 青州
+  - {t: "189-08", unit: han140.jinan, owner: cn.han}
+  - {t: "189-08", unit: han140.pingyuan, owner: cn.han}
+  - {t: "189-08", unit: han140.lean, owner: cn.han}
+  - {t: "189-08", unit: han140.beihai, owner: cn.han}
+  - {t: "189-08", unit: han140.donglai, owner: cn.han}
+  - {t: "189-08", unit: han140.qi, owner: cn.han}
+  # 荊州
+  - {t: "189-08", unit: han140.nanyang, owner: cn.han}
+  - {t: "189-08", unit: han140.nanjun, owner: cn.han}
+  - {t: "189-08", unit: han140.jiangxia, owner: cn.han}
+  - {t: "189-08", unit: han140.lingling, owner: cn.han}
+  - {t: "189-08", unit: han140.guiyang, owner: cn.han}
+  - {t: "189-08", unit: han140.wuling, owner: cn.han}
+  - {t: "189-08", unit: han140.changsha, owner: cn.han}
+  # 揚州
+  - {t: "189-08", unit: han140.jiujiang, owner: cn.han}
+  - {t: "189-08", unit: han140.danyang, owner: cn.han}
+  - {t: "189-08", unit: han140.lujiang, owner: cn.han}
+  - {t: "189-08", unit: han140.kuaiji, owner: cn.han}
+  - {t: "189-08", unit: han140.wu, owner: cn.han}
+  - {t: "189-08", unit: han140.yuzhang, owner: cn.han}
+  # 益州：劉焉 188 年任益州牧，已自成一方
+  - {t: "189-08", unit: han140.hanzhong, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.ba, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.guanghan, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.shu, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.qianwei, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.zangke, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.yuexi, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.yizhou, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.yongchang, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.guanghan-sg, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.shu-sg, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.qianwei-sg, owner: cn.liu-yan}
+  # 涼州：韓遂、馬騰自 184 年起割據涼州東部；河西諸郡各自為政
+  - {t: "189-08", unit: han140.longxi, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.hanyang, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.jincheng, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.wudu, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.anding, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.beidi, owner: null, note: 北地郡已內徙，原地為羌胡所居}
+  - {t: "189-08", unit: han140.wuwei, owner: cn.local}
+  - {t: "189-08", unit: han140.zhangye, owner: cn.local}
+  - {t: "189-08", unit: han140.jiuquan, owner: cn.local}
+  - {t: "189-08", unit: han140.dunhuang, owner: cn.local}
+  - {t: "189-08", unit: han140.juyan, owner: cn.local}
+  # 并州：北部邊郡名存實亡（南匈奴、鮮卑活動區）
+  - {t: "189-08", unit: han140.shangdang, owner: cn.han}
+  - {t: "189-08", unit: han140.taiyuan, owner: cn.han}
+  - {t: "189-08", unit: han140.yanmen, owner: cn.han}
+  - {t: "189-08", unit: han140.shangjun, owner: null}
+  - {t: "189-08", unit: han140.xihe, owner: null}
+  - {t: "189-08", unit: han140.wuyuan, owner: null}
+  - {t: "189-08", unit: han140.yunzhong, owner: null}
+  - {t: "189-08", unit: han140.dingxiang, owner: null}
+  - {t: "189-08", unit: han140.shuofang, owner: null}
+  # 幽州
+  - {t: "189-08", unit: han140.zhuo, owner: cn.han}
+  - {t: "189-08", unit: han140.guangyang, owner: cn.han}
+  - {t: "189-08", unit: han140.dai, owner: cn.han}
+  - {t: "189-08", unit: han140.shanggu, owner: cn.han}
+  - {t: "189-08", unit: han140.yuyang, owner: cn.han}
+  - {t: "189-08", unit: han140.youbeiping, owner: cn.han}
+  - {t: "189-08", unit: han140.liaoxi, owner: cn.han}
+  - {t: "189-08", unit: han140.liaodong, owner: cn.han}
+  - {t: "189-08", unit: han140.xuantu, owner: cn.han}
+  - {t: "189-08", unit: han140.lelang, owner: cn.han}
+  - {t: "189-08", unit: han140.liaodong-sg, owner: cn.han}
+  # 交州：士燮兄弟分任交趾、九真、合浦、南海太守
+  - {t: "189-08", unit: han140.jiaozhi, owner: cn.shi-xie}
+  - {t: "189-08", unit: han140.jiuzhen, owner: cn.shi-xie}
+  - {t: "189-08", unit: han140.rinan, owner: cn.shi-xie}
+  - {t: "189-08", unit: han140.hepu, owner: cn.shi-xie}
+  - {t: "189-08", unit: han140.nanhai, owner: cn.shi-xie}
+  - {t: "189-08", unit: han140.cangwu, owner: cn.han}
+  - {t: "189-08", unit: han140.yulin, owner: cn.han}
+
+  # ═══ 189-09 董卓掌控朝廷 ═══
+  - {t: "189-09", unit: han140.henan, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+  - {t: "189-09", unit: han140.hedong, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+  - {t: "189-09", unit: han140.hongnong, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+  - {t: "189-09", unit: han140.jingzhao, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+  - {t: "189-09", unit: han140.pingyi, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+  - {t: "189-09", unit: han140.fufeng, owner: cn.dong-zhuo, event: cn.189-dong-zhuo-enters}
+
+  # ═══ 190-01 關東州郡起兵，天下分裂 ═══
+  - {t: "190-01", unit: han140.henei, owner: cn.local, event: cn.190-coalition, note: 河內太守王匡}
+  - {t: "190-01", unit: han140.yingchuan, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.runan, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.liang, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.pei, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.chen, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.lu, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.wei, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.julu, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.changshan, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.zhongshan, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.anping, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.hejian, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.qinghe, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.zhao, owner: cn.han-fu, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.bohai, owner: cn.yuan-shao, event: cn.190-coalition, note: 袁紹為勃海太守}
+  - {t: "190-01", unit: han140.chenliu, owner: cn.local, event: cn.190-coalition, note: 陳留太守張邈}
+  - {t: "190-01", unit: han140.dong, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.dongping, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.rencheng, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.taishan, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.jibei, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.shanyang, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.jiyin, owner: cn.local, event: cn.190-coalition}
+  - {t: "190-01", unit: han140.donghai, owner: cn.tao-qian}
+  - {t: "190-01", unit: han140.langya, owner: cn.tao-qian}
+  - {t: "190-01", unit: han140.pengcheng, owner: cn.tao-qian}
+  - {t: "190-01", unit: han140.guangling, owner: cn.tao-qian}
+  - {t: "190-01", unit: han140.xiapi, owner: cn.tao-qian}
+  - {t: "190-01", unit: han140.jinan, owner: cn.local}
+  - {t: "190-01", unit: han140.pingyuan, owner: cn.local}
+  - {t: "190-01", unit: han140.lean, owner: cn.local}
+  - {t: "190-01", unit: han140.beihai, owner: cn.local, note: 北海相孔融}
+  - {t: "190-01", unit: han140.donglai, owner: cn.local}
+  - {t: "190-01", unit: han140.qi, owner: cn.local}
+  - {t: "190-01", unit: han140.nanyang, owner: cn.local, note: 南陽太守張咨}
+  - {t: "190-01", unit: han140.nanjun, owner: cn.local}
+  - {t: "190-01", unit: han140.jiangxia, owner: cn.local}
+  - {t: "190-01", unit: han140.lingling, owner: cn.local}
+  - {t: "190-01", unit: han140.guiyang, owner: cn.local}
+  - {t: "190-01", unit: han140.wuling, owner: cn.local}
+  - {t: "190-01", unit: han140.changsha, owner: cn.sun, note: 孫堅為長沙太守}
+  - {t: "190-01", unit: han140.jiujiang, owner: cn.local}
+  - {t: "190-01", unit: han140.danyang, owner: cn.local}
+  - {t: "190-01", unit: han140.lujiang, owner: cn.local, note: 廬江太守陸康}
+  - {t: "190-01", unit: han140.kuaiji, owner: cn.local}
+  - {t: "190-01", unit: han140.wu, owner: cn.local}
+  - {t: "190-01", unit: han140.yuzhang, owner: cn.local}
+  - {t: "190-01", unit: han140.shangdang, owner: cn.local}
+  - {t: "190-01", unit: han140.taiyuan, owner: cn.local}
+  - {t: "190-01", unit: han140.yanmen, owner: cn.local}
+  - {t: "190-01", unit: han140.zhuo, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.guangyang, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.dai, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.shanggu, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.yuyang, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.youbeiping, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.liaoxi, owner: cn.liu-yu}
+  - {t: "190-01", unit: han140.liaodong, owner: cn.gongsun-du}
+  - {t: "190-01", unit: han140.xuantu, owner: cn.gongsun-du}
+  - {t: "190-01", unit: han140.lelang, owner: cn.gongsun-du}
+  - {t: "190-01", unit: han140.liaodong-sg, owner: cn.local}
+  - {t: "190-01", unit: han140.cangwu, owner: cn.local}
+  - {t: "190-01", unit: han140.yulin, owner: cn.local}
+
+  # ═══ 190 ═══
+  - {t: "190-03", unit: han140.nanyang, owner: cn.yuan-shu, note: 孫堅殺張咨，袁術據南陽}
+  - {t: "190-06", unit: han140.nanjun, owner: cn.liu-biao, note: 劉表單騎入宜城，平定荊州}
+  - {t: "190-06", unit: han140.jiangxia, owner: cn.liu-biao}
+  - {t: "190-06", unit: han140.wuling, owner: cn.liu-biao}
+  - {t: "190-06", unit: han140.lingling, owner: cn.liu-biao}
+  - {t: "190-06", unit: han140.guiyang, owner: cn.liu-biao}
+
+  # ═══ 191 ═══
+  - {t: "191-01", unit: han140.changsha, owner: cn.liu-biao, note: 孫堅北上後，長沙歸劉表}
+  - {t: "191-01", unit: han140.runan, owner: cn.yuan-shu}
+  - {t: "191-04", unit: han140.henan, owner: null, event: cn.191-sun-jian-luoyang, note: 董卓西撤，洛陽一帶殘破無主}
+  - {t: "191-06", unit: han140.hanzhong, owner: cn.zhang-lu, note: 張魯據漢中}
+  - {t: "191-07", unit: han140.wei, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.julu, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.changshan, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.zhongshan, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.anping, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.hejian, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.qinghe, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.zhao, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
+  - {t: "191-07", unit: han140.dong, owner: cn.cao, event: cn.191-cao-dongjun}
+
+  # ═══ 192 ═══
+  - {t: "192-01", unit: han140.pingyuan, owner: cn.gongsun-zan, event: cn.192-jieqiao, note: 公孫瓚以田楷為青州刺史、劉備為平原相}
+  - {t: "192-04", unit: han140.hedong, owner: cn.local, event: cn.192-dong-zhuo-killed}
+  - {t: "192-04", unit: han140.hongnong, owner: cn.local, event: cn.192-dong-zhuo-killed}
+  - {t: "192-04", unit: han140.jingzhao, owner: cn.local, event: cn.192-dong-zhuo-killed}
+  - {t: "192-04", unit: han140.pingyi, owner: cn.local, event: cn.192-dong-zhuo-killed}
+  - {t: "192-04", unit: han140.fufeng, owner: cn.local, event: cn.192-dong-zhuo-killed}
+  - {t: "192-05", unit: han140.jibei, owner: cn.cao, event: cn.192-qingzhou-army, note: 劉岱戰死，曹操領兗州牧}
+  - {t: "192-05", unit: han140.dongping, owner: cn.cao, event: cn.192-qingzhou-army}
+  - {t: "192-05", unit: han140.rencheng, owner: cn.cao, event: cn.192-qingzhou-army}
+  - {t: "192-05", unit: han140.taishan, owner: cn.cao, event: cn.192-qingzhou-army}
+  - {t: "192-05", unit: han140.shanyang, owner: cn.cao, event: cn.192-qingzhou-army}
+  - {t: "192-05", unit: han140.jiyin, owner: cn.cao, event: cn.192-qingzhou-army}
+  - {t: "192-06", unit: han140.hongnong, owner: cn.li-jue, event: cn.192-li-jue-changan}
+  - {t: "192-06", unit: han140.jingzhao, owner: cn.li-jue, event: cn.192-li-jue-changan}
+  - {t: "192-06", unit: han140.pingyi, owner: cn.li-jue, event: cn.192-li-jue-changan}
+  - {t: "192-06", unit: han140.fufeng, owner: cn.li-jue, event: cn.192-li-jue-changan}
+
+  # ═══ 193 ═══
+  - {t: "193-03", unit: han140.nanyang, owner: cn.liu-biao, event: cn.193-kuangting, note: 袁術敗走，南陽入劉表}
+  - {t: "193-03", unit: han140.jiujiang, owner: cn.yuan-shu, event: cn.193-kuangting}
+  - {t: "193-03", unit: han140.liang, owner: cn.yuan-shu}
+  - {t: "193-09", unit: han140.pengcheng, owner: [cn.cao, cn.tao-qian], event: cn.193-cao-xuzhou}
+  - {t: "193-10", unit: han140.zhuo, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.guangyang, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.dai, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.shanggu, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.yuyang, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.youbeiping, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+  - {t: "193-10", unit: han140.liaoxi, owner: cn.gongsun-zan, event: cn.193-liu-yu-killed}
+
+  # ═══ 194 ═══
+  - {t: "194-02", unit: han140.pengcheng, owner: cn.tao-qian, note: 曹軍糧盡退兵}
+  - {t: "194-04", unit: han140.langya, owner: [cn.cao, cn.tao-qian], event: cn.193-cao-xuzhou, note: 曹操第二次東征}
+  - {t: "194-04", unit: han140.donghai, owner: [cn.cao, cn.tao-qian], event: cn.193-cao-xuzhou}
+  - {t: "194-05", unit: han140.langya, owner: cn.tao-qian, event: cn.194-lu-bu-yanzhou, note: 兗州有變，曹操回師}
+  - {t: "194-05", unit: han140.donghai, owner: cn.tao-qian, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.chenliu, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.jibei, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.dongping, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.rencheng, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.taishan, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.shanyang, owner: cn.lu-bu, event: cn.194-lu-bu-yanzhou}
+  - {t: "194-05", unit: han140.dong, owner: [cn.cao, cn.lu-bu], event: cn.194-lu-bu-yanzhou, note: 曹操守東阿、范}
+  - {t: "194-05", unit: han140.jiyin, owner: [cn.cao, cn.lu-bu], event: cn.194-lu-bu-yanzhou, note: 荀彧守鄄城}
+  - {t: "194-06", unit: han140.wu, owner: cn.liu-yao, note: 劉繇渡江據曲阿}
+  - {t: "194-06", unit: han140.danyang, owner: cn.liu-yao}
+  - {t: "194-12", unit: han140.lujiang, owner: cn.yuan-shu, note: 孫策為袁術攻破廬江}
+  - {t: "194-12", unit: han140.donghai, owner: cn.liu-bei, event: cn.194-xuzhou-to-liu-bei}
+  - {t: "194-12", unit: han140.langya, owner: cn.liu-bei, event: cn.194-xuzhou-to-liu-bei}
+  - {t: "194-12", unit: han140.pengcheng, owner: cn.liu-bei, event: cn.194-xuzhou-to-liu-bei}
+  - {t: "194-12", unit: han140.guangling, owner: cn.liu-bei, event: cn.194-xuzhou-to-liu-bei}
+  - {t: "194-12", unit: han140.xiapi, owner: cn.liu-bei, event: cn.194-xuzhou-to-liu-bei}
+  - {t: "194-12", unit: han140.pei, owner: cn.liu-bei, note: 劉備屯小沛}
+
+  # ═══ 195 ═══
+  - {t: "195-06", unit: han140.dong, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.jiyin, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.jibei, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.dongping, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.rencheng, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.taishan, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.shanyang, owner: cn.cao, event: cn.195-cao-retakes-yanzhou}
+  - {t: "195-06", unit: han140.dai, owner: cn.local, note: 鮑丘之戰後，劉虞舊部鮮于輔等聯合袁紹、烏桓驅逐公孫瓚}
+  - {t: "195-06", unit: han140.shanggu, owner: cn.local}
+  - {t: "195-06", unit: han140.yuyang, owner: cn.local}
+  - {t: "195-06", unit: han140.guangyang, owner: cn.local}
+  - {t: "195-06", unit: han140.youbeiping, owner: cn.local}
+  - {t: "195-06", unit: han140.liaoxi, owner: cn.wuhuan}
+  - {t: "195-08", unit: han140.chenliu, owner: [cn.cao, cn.local], note: 呂布已投奔劉備，張邈之弟張超據雍丘，曹操圍之}
+  - {t: "195-12", unit: han140.chenliu, owner: cn.cao, note: 雍丘陷落}
+  - {t: "195-12", unit: han140.wu, owner: cn.sun, event: cn.195-sun-ce-jiangdong}
+  - {t: "195-12", unit: han140.danyang, owner: cn.sun, event: cn.195-sun-ce-jiangdong}
+  - {t: "195-12", unit: han140.yuzhang, owner: cn.liu-yao, note: 劉繇退往豫章}
+
+  # ═══ 196 ═══
+  - {t: "196-02", unit: han140.yingchuan, owner: cn.cao, note: 曹操破汝南、潁川黃巾}
+  - {t: "196-02", unit: han140.runan, owner: cn.cao}
+  - {t: "196-02", unit: han140.lu, owner: cn.cao}
+  - {t: "196-06", unit: han140.xiapi, owner: cn.lu-bu, event: cn.196-lu-bu-xiapi}
+  - {t: "196-06", unit: han140.pengcheng, owner: cn.lu-bu, event: cn.196-lu-bu-xiapi}
+  - {t: "196-06", unit: han140.donghai, owner: cn.lu-bu, event: cn.196-lu-bu-xiapi}
+  - {t: "196-06", unit: han140.guangling, owner: cn.lu-bu, event: cn.196-lu-bu-xiapi}
+  - {t: "196-06", unit: han140.langya, owner: cn.local, note: 臧霸等泰山諸將據琅邪}
+  - {t: "196-06", unit: han140.jinan, owner: cn.yuan-shao, note: 袁譚逐田楷、孔融，據青州}
+  - {t: "196-06", unit: han140.pingyuan, owner: cn.yuan-shao}
+  - {t: "196-06", unit: han140.lean, owner: cn.yuan-shao}
+  - {t: "196-06", unit: han140.beihai, owner: cn.yuan-shao}
+  - {t: "196-06", unit: han140.donglai, owner: cn.yuan-shao}
+  - {t: "196-06", unit: han140.qi, owner: cn.yuan-shao}
+  - {t: "196-08", unit: han140.henan, owner: cn.cao, event: cn.196-emperor-xu}
+  - {t: "196-08", unit: han140.kuaiji, owner: cn.sun, note: 孫策破王朗}
+  - {t: "196-12", unit: han140.nanyang, owner: cn.zhang-xiu, note: 張濟死，張繡領其眾屯宛，與劉表結盟}
+
+  # ═══ 197 ═══
+  - {t: "197-01", unit: han140.nanyang, owner: [cn.cao, cn.zhang-xiu], event: cn.197-wancheng}
+  - {t: "197-03", unit: han140.nanyang, owner: cn.zhang-xiu}
+  - {t: "197-02", unit: han140.chen, owner: cn.yuan-shu, note: 袁術殺陳王劉寵}
+  - {t: "197-09", unit: han140.chen, owner: cn.cao, note: 曹操東征袁術於苦縣}
+  - {t: "197-09", unit: han140.liang, owner: cn.cao}
+  - {t: "197-12", unit: han140.yuzhang, owner: cn.local, note: 劉繇病死，華歆為豫章太守}
+
+  # ═══ 198 ═══
+  - {t: "198-04", unit: han140.hongnong, owner: cn.cao, note: 李傕被段煨所殺，關中諸將歸附朝廷（鍾繇鎮關中）}
+  - {t: "198-04", unit: han140.jingzhao, owner: cn.cao}
+  - {t: "198-04", unit: han140.pingyi, owner: cn.xiliang}
+  - {t: "198-04", unit: han140.fufeng, owner: cn.xiliang}
+  - {t: "198-06", unit: han140.changsha, owner: cn.local, note: 長沙太守張羨聯合零陵、桂陽反劉表}
+  - {t: "198-06", unit: han140.lingling, owner: cn.local}
+  - {t: "198-06", unit: han140.guiyang, owner: cn.local}
+  - {t: "198-10", unit: han140.pei, owner: cn.lu-bu, note: 呂布攻破小沛}
+  - {t: "198-12", unit: han140.xiapi, owner: cn.cao, event: cn.198-xiapi}
+  - {t: "198-12", unit: han140.pengcheng, owner: cn.cao, event: cn.198-xiapi}
+  - {t: "198-12", unit: han140.donghai, owner: cn.cao, event: cn.198-xiapi}
+  - {t: "198-12", unit: han140.guangling, owner: cn.cao, event: cn.198-xiapi}
+  - {t: "198-12", unit: han140.pei, owner: cn.cao, event: cn.198-xiapi}
+  - {t: "198-12", unit: han140.langya, owner: cn.cao, event: cn.198-xiapi, note: 臧霸歸附曹操}
+
+  # ═══ 199 ═══
+  - {t: "199-03", unit: han140.zhuo, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-03", unit: han140.guangyang, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-03", unit: han140.dai, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-03", unit: han140.shanggu, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-03", unit: han140.yuyang, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-03", unit: han140.youbeiping, owner: cn.yuan-shao, event: cn.199-yijing}
+  - {t: "199-04", unit: han140.henei, owner: cn.cao, note: 曹操攻射犬，取河內}
+  - {t: "199-06", unit: han140.jiujiang, owner: cn.local, event: cn.199-yuan-shu-dies}
+  - {t: "199-06", unit: han140.lujiang, owner: cn.local, event: cn.199-yuan-shu-dies, note: 袁術部眾投廬江太守劉勳}
+  - {t: "199-06", unit: han140.shangdang, owner: cn.yuan-shao, note: 袁紹以外甥高幹為并州刺史}
+  - {t: "199-06", unit: han140.taiyuan, owner: cn.yuan-shao}
+  - {t: "199-06", unit: han140.yanmen, owner: cn.yuan-shao}
+  - {t: "199-11", unit: han140.nanyang, owner: cn.cao, note: 張繡投降曹操}
+  - {t: "199-12", unit: han140.lujiang, owner: cn.sun, note: 孫策襲取皖城}
+  - {t: "199-12", unit: han140.yuzhang, owner: cn.sun, note: 華歆開城歸孫策}
+  - {t: "199-12", unit: han140.xiapi, owner: cn.liu-bei, event: cn.199-liu-bei-xuzhou}
+  - {t: "199-12", unit: han140.pengcheng, owner: cn.liu-bei, event: cn.199-liu-bei-xuzhou}
+  - {t: "199-12", unit: han140.donghai, owner: cn.liu-bei, event: cn.199-liu-bei-xuzhou}
+
+  # ═══ 200 官渡 ═══
+  - {t: "200-01", unit: han140.xiapi, owner: cn.cao, event: cn.200-cao-east-liu-bei}
+  - {t: "200-01", unit: han140.pengcheng, owner: cn.cao, event: cn.200-cao-east-liu-bei}
+  - {t: "200-01", unit: han140.donghai, owner: cn.cao, event: cn.200-cao-east-liu-bei}
+  - {t: "200-02", unit: han140.dong, owner: [cn.cao, cn.yuan-shao], event: cn.200-baima}
+  - {t: "200-03", unit: han140.jiujiang, owner: cn.cao, note: 劉馥為揚州刺史，治合肥}
+  - {t: "200-06", unit: han140.runan, owner: [cn.cao, cn.liu-bei], note: 劉備在汝南聯合劉辟}
+  - {t: "200-10", unit: han140.dong, owner: cn.cao, event: cn.200-guandu}
+
+  # ═══ 201–207 曹操統一北方 ═══
+  - {t: "201-01", unit: han140.changsha, owner: cn.liu-biao, note: 劉表平定張羨之亂}
+  - {t: "201-01", unit: han140.lingling, owner: cn.liu-biao}
+  - {t: "201-01", unit: han140.guiyang, owner: cn.liu-biao}
+  - {t: "201-09", unit: han140.runan, owner: cn.cao, event: cn.201-liu-bei-xinye}
+  - {t: "204-02", unit: han140.wei, owner: [cn.cao, cn.yuan-shao], event: cn.204-ye}
+  - {t: "204-08", unit: han140.wei, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.zhao, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.julu, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.changshan, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.anping, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.qinghe, owner: cn.cao, event: cn.204-ye}
+  - {t: "204-08", unit: han140.zhongshan, owner: cn.cao, event: cn.204-ye}
+  - {t: "205-01", unit: han140.bohai, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.hejian, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.pingyuan, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.jinan, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.lean, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.beihai, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.donglai, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-01", unit: han140.qi, owner: cn.cao, event: cn.205-nanpi}
+  - {t: "205-04", unit: han140.zhuo, owner: cn.cao, note: 幽州焦觸、張南叛袁熙降曹}
+  - {t: "205-04", unit: han140.guangyang, owner: cn.cao}
+  - {t: "205-04", unit: han140.dai, owner: cn.cao}
+  - {t: "205-04", unit: han140.shanggu, owner: cn.cao}
+  - {t: "205-04", unit: han140.yuyang, owner: cn.cao}
+  - {t: "205-04", unit: han140.youbeiping, owner: cn.cao}
+  - {t: "206-03", unit: han140.shangdang, owner: cn.cao, event: cn.206-huguan}
+  - {t: "206-03", unit: han140.taiyuan, owner: cn.cao, event: cn.206-huguan}
+  - {t: "206-03", unit: han140.yanmen, owner: cn.cao, event: cn.206-huguan}
+  - {t: "206-03", unit: han140.hedong, owner: cn.cao, event: cn.206-huguan, note: 杜畿平定河東}
+  - {t: "207-09", unit: han140.liaoxi, owner: cn.cao, event: cn.207-bailangshan}
+  - {t: "207-09", unit: han140.liaodong-sg, owner: cn.cao, event: cn.207-bailangshan}
+
+  # ═══ 208 赤壁 ═══
+  - {t: "208-03", unit: han140.jiangxia, owner: [cn.liu-biao, cn.sun], event: cn.208-huang-zu}
+  - {t: "208-05", unit: han140.jiangxia, owner: cn.liu-biao, note: 孫權擄掠人口後撤回，劉琦為江夏太守}
+  - {t: "208-09", unit: han140.nanjun, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.wuling, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.changsha, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.lingling, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.guiyang, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.jiangxia, owner: cn.liu-bei, event: cn.208-changban, note: 劉備與劉琦會合於夏口}
+  - {t: "208-12", unit: han140.nanjun, owner: [cn.cao, cn.sun], event: cn.208-jiangling, note: 周瑜圍曹仁於江陵}

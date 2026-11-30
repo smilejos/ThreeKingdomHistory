@@ -1,0 +1,178 @@
+# 事件：196–201（挾天子以令諸侯、官渡之戰）
+events:
+  - id: cn.196-lu-bu-xiapi
+    type: battle
+    title: 呂布奪取徐州
+    start: "196-06"
+    place: cn.xiapi
+    importance: 1
+    sides: [{polity: cn.lu-bu, leaders: [呂布]}, {polity: cn.liu-bei, leaders: [劉備, 張飛]}]
+    winner: cn.lu-bu
+    kid: 劉備出門去打袁術，留張飛守下邳。結果張飛和部下吵架，呂布趁機搶下了下邳。劉備的家人都被抓走，只好反過來投靠呂布。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.xiapi, [118.5, 33.0]], start: "196-02", end: "196-03", label: 劉備迎戰袁術}
+      - {polity: cn.lu-bu, kind: raid, path: [cn.xiaopei, cn.xiapi], start: "196-06", end: "196-06"}
+    sources: [三國志·先主傳, 三國志·呂布傳]
+
+  - id: cn.196-emperor-xu
+    type: politics
+    title: 曹操迎天子，遷都許
+    start: "196-08"
+    end: "196-09"
+    place: cn.xu
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操, 荀彧]}]
+    kid: 曹操聽從謀士荀彧的建議，到洛陽把皇帝接到許，從此可以用皇帝的名義號令天下，這就是「挾天子以令諸侯」。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.luoyang], start: "196-07", end: "196-08"}
+      - {polity: cn.cao, kind: migration, path: [cn.luoyang, [113.2, 34.4], cn.xu], start: "196-08", end: "196-09", label: 遷都許}
+    sources: [三國志·武帝紀, 三國志·荀彧傳]
+
+  - id: cn.197-wancheng
+    type: battle
+    title: 宛城之戰
+    start: "197-01"
+    end: "197-02"
+    place: cn.wan
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操, 典韋]}, {polity: cn.zhang-xiu, leaders: [張繡, 賈詡]}]
+    winner: cn.zhang-xiu
+    kid: 張繡原本投降了曹操，後來又突然反擊。勇士典韋為了保護曹操，一個人擋在營門口奮戰到最後，曹操的長子曹昂也犧牲了。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.wan], start: "197-01", end: "197-01"}
+      - {polity: cn.cao, kind: retreat, path: [cn.wan, [113.2, 33.5], cn.xu], start: "197-02", end: "197-02"}
+    sources: [三國志·武帝紀, 三國志·典韋傳]
+
+  - id: cn.197-yuan-shu-emperor
+    type: politics
+    title: 袁術稱帝
+    start: "197-02"
+    place: cn.shouchun
+    importance: 1
+    sides: [{polity: cn.yuan-shu, leaders: [袁術]}]
+    kid: 袁術撿到了傳國玉璽，竟然在壽春自己當起皇帝。可是他很奢侈，百姓餓肚子，連孫策都和他絕交，大家都把他當成叛徒。
+    sources: [三國志·袁術傳]
+
+  - id: cn.198-xiapi
+    type: siege
+    title: 下邳之戰，呂布被擒
+    start: "198-09"
+    end: "198-12"
+    place: cn.xiapi
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操, 劉備]}, {polity: cn.lu-bu, leaders: [呂布, 陳宮]}]
+    winner: cn.cao
+    kid: 曹操和劉備聯手圍攻下邳，還挖開河水灌進城裡。三個月後，呂布的部下把他綁起來投降。天下第一猛將就這樣落幕了。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.pengcheng, cn.xiapi], start: "198-09", end: "198-10"}
+    sources: [三國志·武帝紀, 三國志·呂布傳]
+
+  - id: cn.199-yijing
+    type: siege
+    title: 易京之戰，公孫瓚滅亡
+    start: "198-03"
+    end: "199-03"
+    place: cn.yijing
+    importance: 2
+    sides: [{polity: cn.yuan-shao, leaders: [袁紹]}, {polity: cn.gongsun-zan, leaders: [公孫瓚]}]
+    winner: cn.yuan-shao
+    kid: 公孫瓚躲在超高的城堡「易京」裡，囤了很多糧食。袁紹挖地道挖到城樓底下，城樓倒塌，公孫瓚失敗了。袁紹統一了河北。
+    routes:
+      - {polity: cn.yuan-shao, kind: march, path: [cn.ye, [115.0, 37.8], cn.yijing], start: "198-03", end: "198-05"}
+    sources: [三國志·公孫瓚傳]
+
+  - id: cn.199-yuan-shu-dies
+    type: death
+    title: 袁術病死
+    start: "199-06"
+    place: cn.shouchun
+    importance: 3
+    sides: [{polity: cn.yuan-shu, leaders: [袁術]}]
+    kid: 袁術走投無路，想去投靠哥哥袁紹，路上被劉備擋住，最後在途中病死。
+    routes:
+      - {polity: cn.yuan-shu, kind: retreat, path: [cn.shouchun, [117.0, 33.2]], start: "199-05", end: "199-06"}
+    sources: [三國志·袁術傳]
+
+  - id: cn.199-liu-bei-xuzhou
+    type: battle
+    title: 劉備奪回徐州
+    start: "199-12"
+    place: cn.xiapi
+    importance: 3
+    sides: [{polity: cn.liu-bei, leaders: [劉備, 關羽]}]
+    winner: cn.liu-bei
+    kid: 劉備和曹操越來越合不來，趁著出兵的機會殺了曹操派駐的車冑，佔領徐州，宣布和曹操決裂。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.xu, cn.pengcheng, cn.xiapi], start: "199-06", end: "199-12"}
+    sources: [三國志·先主傳]
+
+  - id: cn.200-cao-east-liu-bei
+    type: battle
+    title: 曹操東征劉備
+    start: "200-01"
+    place: cn.xiaopei
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.liu-bei, leaders: [劉備, 關羽]}]
+    winner: cn.cao
+    kid: 曹操親自來打劉備，劉備打不過，逃去投靠袁紹。關羽為了保護劉備的家人，暫時留在曹操那裡。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.xiaopei], start: "200-01", end: "200-01"}
+      - {polity: cn.liu-bei, kind: retreat, path: [cn.xiaopei, [116.0, 35.8], cn.pingyuan, cn.ye], start: "200-01", end: "200-02"}
+    sources: [三國志·先主傳, 三國志·關羽傳]
+
+  - id: cn.200-baima
+    type: battle
+    title: 白馬之戰
+    start: "200-02"
+    end: "200-04"
+    place: cn.baima
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操, 關羽]}, {polity: cn.yuan-shao, leaders: [顏良, 文醜]}]
+    winner: cn.cao
+    kid: 袁紹派大將顏良包圍白馬。關羽騎馬衝進敵陣，一刀斬了顏良，解了白馬之圍。之後他就離開曹操，回到劉備身邊。
+    routes:
+      - {polity: cn.yuan-shao, kind: march, path: [cn.ye, cn.liyang-ford, cn.baima], start: "200-02", end: "200-02"}
+      - {polity: cn.cao, kind: march, path: [cn.guandu, cn.yanjin, cn.baima], start: "200-04", end: "200-04"}
+    sources: [三國志·關羽傳, 三國志·武帝紀]
+
+  - id: cn.200-sun-ce-dies
+    type: succession
+    title: 孫策遇刺，孫權接班
+    start: "200-04"
+    place: cn.wu
+    importance: 1
+    sides: [{polity: cn.sun, leaders: [孫策, 孫權]}]
+    kid: 「小霸王」孫策打獵時被刺客所傷，不久就過世了，年僅二十六歲。十九歲的弟弟孫權接下重任，在張昭、周瑜的幫助下守住江東。
+    sources: [三國志·孫討逆傳, 三國志·吳主傳]
+
+  - id: cn.200-guandu
+    type: battle
+    title: 官渡之戰
+    start: "200-07"
+    end: "200-10"
+    place: cn.guandu
+    importance: 1
+    sides:
+      - {polity: cn.cao, leaders: [曹操, 荀攸], troops: 約二萬}
+      - {polity: cn.yuan-shao, leaders: [袁紹], troops: 約十萬}
+    winner: cn.cao
+    kid: 袁紹帶著十萬大軍南下，曹操兵少糧也少，雙方在官渡對峙好幾個月。後來曹操親自帶兵燒掉袁紹在烏巢的糧倉，袁軍大亂。曹操以少勝多，打贏了這場決戰！
+    detail: 許攸投曹，告知烏巢屯糧，曹操率五千步騎夜襲，焚燒淳于瓊所守糧車。張郃、高覽降曹，袁軍潰敗。
+    routes:
+      - {polity: cn.yuan-shao, kind: march, path: [cn.liyang-ford, cn.yanjin, cn.wuchao, cn.guandu], start: "200-07", end: "200-08"}
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.guandu], start: "200-07", end: "200-07"}
+      - {polity: cn.cao, kind: raid, path: [cn.guandu, cn.wuchao], start: "200-10", end: "200-10", label: 夜襲烏巢}
+      - {polity: cn.yuan-shao, kind: retreat, path: [cn.guandu, cn.yanjin, cn.liyang-ford, cn.ye], start: "200-10", end: "200-10"}
+    sources: [三國志·武帝紀, 三國志·袁紹傳, 資治通鑑·卷63]
+
+  - id: cn.201-liu-bei-xinye
+    type: migration
+    title: 劉備投奔劉表
+    start: "201-09"
+    place: cn.xinye
+    importance: 2
+    sides: [{polity: cn.liu-bei, leaders: [劉備]}, {polity: cn.liu-biao, leaders: [劉表]}]
+    kid: 劉備在汝南被曹操打敗，只好南下投靠同姓的劉表。劉表讓他住在新野，幫忙守北邊。
+    routes:
+      - {polity: cn.liu-bei, kind: retreat, path: [[114.4, 33.1], cn.wan, cn.xinye], start: "201-08", end: "201-09"}
+    sources: [三國志·先主傳]

@@ -1,0 +1,126 @@
+/* 兒童繪本風格：暖紙色、圓角、粗描邊、圓體字 */
+:root {
+  --paper: #FFF8E7;
+  --paper-2: #F7EDD3;
+  --ink: #4A3626;
+  --ink-soft: #7A6650;
+  --accent: #E4572E;
+  --line: #5B4330;
+  --font-title: 'Huninn', 'Iansui', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  --font-body: 'Iansui', 'Huninn', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  color-scheme: light;
+}
+* { box-sizing: border-box; }
+html, body, #root { margin: 0; height: 100%; overflow: hidden; background: #A8D5E2; }
+body { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+button { font-family: var(--font-title); cursor: pointer; }
+
+.loading { display: grid; place-items: center; height: 100%; font: 28px var(--font-title); color: var(--ink); background: var(--paper); }
+.app { position: relative; width: 100%; height: 100%; }
+.map-wrap { position: absolute; inset: 0; }
+.map { display: block; cursor: grab; user-select: none; }
+.map:active { cursor: grabbing; }
+
+/* ── 地圖 ── */
+.units path { transition: fill .9s ease, opacity .4s; }
+.units path:hover { opacity: 1 !important; }
+text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: round; }
+.lbl-zhou { font-size: 22px; fill: #fff; fill-opacity: .9; stroke: #5B4330; stroke-opacity: .35; stroke-width: 4px; text-anchor: middle; letter-spacing: 6px; }
+.lbl-unit { font-size: 11px; fill: #5B4330; stroke: #fff; stroke-width: 3px; text-anchor: middle; opacity: .8; }
+.lbl-mountain { font-size: 11px; fill: #6E5C3E; stroke: #F1E4C3; stroke-width: 3px; text-anchor: middle; }
+.lbl-river { font-size: 13px; fill: #2F7FA8; stroke: #fff; stroke-width: 3px; text-anchor: middle; font-style: italic; }
+.lbl-sea { font-size: 20px; fill: #fff; fill-opacity: .85; text-anchor: middle; letter-spacing: 8px; stroke: #4C93AE; stroke-width: 3px; stroke-opacity: .5; }
+.lbl-island { font-size: 11px; fill: #7A6650; text-anchor: middle; stroke: #F1E4C3; stroke-width: 3px; }
+.lbl-people { font-size: 15px; fill: #8A6E4B; stroke: #F1E4C3; stroke-width: 4px; text-anchor: middle; letter-spacing: 4px; opacity: .9; }
+.lbl-place { font-size: 12px; fill: var(--ink); stroke: #FFFBF0; stroke-width: 3.5px; }
+.lbl-place.tier-1 { font-size: 14px; font-weight: bold; }
+.place-capital .lbl-place { font-size: 15px; }
+.lbl-emperor { font-size: 11px; fill: #7A5418; stroke: #FFFBF0; stroke-width: 3px; text-anchor: middle; }
+.lbl-route { font-size: 13px; fill: var(--ink); stroke-width: 4px; text-anchor: middle; }
+.token-char { font-size: 13px; fill: #fff; text-anchor: middle; stroke: rgba(0,0,0,.25); stroke-width: 2px; }
+.flag-char { font-size: 17px; fill: #fff; text-anchor: middle; stroke: rgba(60,40,20,.45); stroke-width: 2.5px; }
+.flag-char.small { font-size: 11px; stroke-width: 2px; }
+.flag-name { font-size: 12px; fill: var(--ink); text-anchor: middle; }
+.flag { transition: opacity .3s; }
+.flag.guest .flag-name { fill: var(--ink-soft); }
+.event-marker { cursor: pointer; }
+.event-marker .ring { fill: none; stroke-width: 3; animation: ring 1.6s ease-out infinite; transform-origin: center; transform-box: fill-box; }
+@keyframes ring { from { transform: scale(.8); opacity: .9; } to { transform: scale(1.7); opacity: 0; } }
+.clash .pulse { animation: wiggle .9s ease-in-out infinite; transform-origin: 0 7px; transform-box: fill-box; }
+@keyframes wiggle { 0%, 100% { transform: rotate(-8deg) scale(1); } 50% { transform: rotate(8deg) scale(1.12); } }
+
+.tooltip { position: fixed; pointer-events: none; background: var(--paper); border: 2px solid var(--line); border-radius: 12px; padding: 6px 10px; font-size: 14px; box-shadow: 0 3px 0 rgba(91,67,48,.25); z-index: 20; }
+.tooltip b { font-family: var(--font-title); font-size: 16px; }
+.tooltip span { color: var(--ink-soft); }
+
+/* ── 標題 ── */
+.title { position: absolute; top: 14px; left: 50%; transform: translateX(-50%); text-align: center; pointer-events: none; }
+.title h1 { margin: 0; font: 26px var(--font-title); color: var(--ink); background: var(--paper); border: 3px solid var(--line); border-radius: 999px; padding: 4px 22px; box-shadow: 0 4px 0 rgba(91,67,48,.3); white-space: nowrap; }
+
+/* ── 勢力一覽 ── */
+.legend { position: absolute; top: 14px; left: 14px; width: 196px; background: var(--paper); border: 3px solid var(--line); border-radius: 16px; box-shadow: 0 4px 0 rgba(91,67,48,.3); overflow: hidden; max-height: calc(100% - 220px); display: flex; flex-direction: column; }
+.legend-head { all: unset; cursor: pointer; font: 17px var(--font-title); padding: 8px 12px; background: #FFE8A3; border-bottom: 2px solid var(--line); }
+.legend.closed .legend-head { border-bottom: 0; }
+.legend ul { list-style: none; margin: 0; padding: 6px; overflow-y: auto; }
+.legend li { display: flex; align-items: center; gap: 8px; padding: 3px 6px; border-radius: 10px; font-size: 14px; cursor: default; }
+.legend li:hover, .legend li.on { background: var(--paper-2); }
+.lg-flag { width: 24px; height: 24px; flex: none; border-radius: 6px; border: 2px solid var(--line); display: grid; place-items: center; color: #fff; font: 13px var(--font-title); text-shadow: 0 1px 1px rgba(0,0,0,.35); }
+.lg-flag.hatch { background: repeating-linear-gradient(35deg, #E6D8B8 0 4px, #CDBB93 4px 7px); }
+.lg-name { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.lg-n { font-size: 12px; color: var(--ink-soft); }
+.lg-none { opacity: .8; }
+
+/* ── 事件卡 ── */
+.event-card { position: absolute; top: 14px; right: 14px; width: 340px; max-height: calc(100% - 210px); overflow-y: auto; background: var(--paper); border: 3px solid var(--line); border-radius: 20px; padding: 16px 18px 14px; box-shadow: 0 6px 0 rgba(91,67,48,.3); animation: pop .35s cubic-bezier(.2,1.4,.4,1); }
+@keyframes pop { from { transform: translateY(14px) scale(.96); opacity: 0; } to { transform: none; opacity: 1; } }
+.card-close { all: unset; cursor: pointer; position: absolute; top: 8px; right: 12px; font-size: 24px; color: var(--ink-soft); }
+.card-type { display: inline-block; font: 13px var(--font-title); color: #fff; background: var(--accent); border-radius: 999px; padding: 1px 10px; }
+.event-card.imp-2 .card-type { background: #7A9E7E; }
+.event-card h2 { margin: 6px 0 2px; font: 24px var(--font-title); }
+.card-date { font-size: 13px; color: var(--ink-soft); }
+.card-sides { margin: 10px 0 4px; display: flex; flex-direction: column; gap: 6px; }
+.side { position: relative; display: flex; align-items: center; gap: 10px; background: var(--paper-2); border-radius: 12px; padding: 6px 10px; }
+.side-flag { width: 32px; height: 32px; flex: none; border-radius: 8px; border: 2px solid var(--line); display: grid; place-items: center; color: #fff; font: 17px var(--font-title); text-shadow: 0 1px 2px rgba(0,0,0,.35); }
+.side-text { display: flex; flex-direction: column; font-size: 14px; }
+.side-text small { color: var(--ink-soft); font-size: 12px; }
+.vs { position: absolute; top: -13px; left: 50%; transform: translateX(-50%); font: 13px var(--font-title); background: var(--accent); color: #fff; border-radius: 999px; padding: 0 8px; border: 2px solid var(--paper); }
+.vs.ally { background: #7A9E7E; }
+.win { margin-left: auto; font: 15px var(--font-title); color: #fff; background: #F2B705; border: 2px solid var(--line); border-radius: 50%; width: 30px; height: 30px; display: grid; place-items: center; transform: rotate(-12deg); }
+.card-kid { font-size: 17px; line-height: 1.75; margin: 10px 0 8px; }
+.card-more button { all: unset; cursor: pointer; font: 13px var(--font-title); color: var(--ink-soft); border-bottom: 1px dashed var(--ink-soft); }
+.card-detail { font-size: 13px; line-height: 1.6; color: var(--ink-soft); }
+.card-detail .src { font-size: 12px; }
+.card-detail .draft { font-size: 12px; color: #B5523B; }
+
+
+
+/* ── 時間軸 ── */
+.timeline { position: absolute; left: 14px; right: 14px; bottom: 14px; height: 140px; display: flex; gap: 18px; align-items: stretch; background: var(--paper); border: 3px solid var(--line); border-radius: 22px; padding: 12px 18px; box-shadow: 0 5px 0 rgba(91,67,48,.3); }
+.tl-controls { display: flex; flex-direction: column; justify-content: space-between; width: 210px; flex: none; }
+.tl-era { font: 22px var(--font-title); }
+.tl-era b { font-weight: normal; margin-left: 2px; }
+.tl-month { font: 15px var(--font-title); }
+.tl-month span { color: var(--ink-soft); font-size: 13px; }
+.tl-buttons { display: flex; gap: 8px; align-items: center; }
+.tl-buttons button { border: 2.5px solid var(--line); background: var(--paper-2); color: var(--ink); border-radius: 50%; box-shadow: 0 3px 0 var(--line); }
+.tl-buttons button:active { transform: translateY(2px); box-shadow: 0 1px 0 var(--line); }
+.btn-play { width: 48px; height: 48px; font-size: 18px; background: var(--accent) !important; color: #fff !important; }
+.btn-step { width: 36px; height: 36px; font-size: 13px; }
+.tl-options { display: flex; align-items: center; gap: 8px; font-size: 12px; }
+.seg { display: flex; border: 2px solid var(--line); border-radius: 999px; overflow: hidden; }
+.seg button { border: 0; background: var(--paper-2); padding: 1px 9px; font-size: 13px; color: var(--ink); }
+.seg button.on { background: #FFD23F; }
+.follow { display: flex; align-items: center; gap: 3px; white-space: nowrap; color: var(--ink-soft); }
+.tl-track-wrap { flex: 1; display: flex; flex-direction: column; gap: 8px; justify-content: center; min-width: 0; }
+.tl-bar { position: relative; height: 46px; border-radius: 14px; background: var(--paper-2); border: 2.5px solid var(--line); cursor: pointer; touch-action: none; }
+.tl-fill { position: absolute; left: 0; top: 0; bottom: 0; background: repeating-linear-gradient(90deg, #FFE8A3 0 10px, #FFDF85 10px 20px); border-radius: 11px 0 0 11px; }
+.tl-tick { position: absolute; top: 0; bottom: 0; border-left: 1.5px dashed rgba(91,67,48,.3); pointer-events: none; }
+.tl-tick span { position: absolute; bottom: -20px; transform: translateX(-50%); font: 12px var(--font-title); color: var(--ink-soft); }
+.tl-dot { position: absolute; top: 50%; transform: translate(-50%, -50%); border: 2px solid var(--line); border-radius: 50%; padding: 0; opacity: .55; }
+.tl-dot.past { opacity: 1; }
+.tl-dot.imp-1 { width: 16px; height: 16px; z-index: 2; }
+.tl-dot.imp-2 { width: 11px; height: 11px; z-index: 1; }
+.tl-dot.imp-3 { width: 7px; height: 7px; border-width: 1.5px; }
+.tl-dot:hover { transform: translate(-50%, -50%) scale(1.4); z-index: 3; }
+.tl-knob { position: absolute; top: -8px; bottom: -8px; width: 6px; margin-left: -3px; background: var(--accent); border: 2px solid var(--line); border-radius: 4px; pointer-events: none; z-index: 4; }
+.event-marker .pulse { animation: wiggle .9s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }

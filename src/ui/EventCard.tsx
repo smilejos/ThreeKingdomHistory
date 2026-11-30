@@ -1,0 +1,60 @@
+import { useState } from 'react';
+import type { Data, EventC } from '../lib/state';
+import { eraLabel, westernLabel } from '../lib/time';
+
+const TYPE_LABEL: Record<string, string> = {
+  battle: '戰役', siege: '攻城戰', politics: '大事件', alliance: '結盟', death: '人物逝世', succession: '接班',
+  migration: '遷移', founding: '建國', surrender: '投降', story: '小故事',
+};
+
+export function EventCard({ data, event, onClose }: { data: Data; event: EventC; onClose: () => void }) {
+  const [more, setMore] = useState(false);
+  const polity = new Map(data.polities.map((p) => [p.id, p]));
+  const d = eraLabel(data.eras, event.t0);
+  const winner = event.winner && polity.get(event.winner);
+  const isFight = event.type === 'battle' || event.type === 'siege';
+
+  return (
+    <div className={`event-card imp-${event.importance}`} key={event.id}>
+      <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
+      <div className="card-type">{TYPE_LABEL[event.type]}</div>
+      <h2>{event.title}</h2>
+      <div className="card-date">{d.era}{d.year}{d.month}・{westernLabel(event.t0)}</div>
+
+      {event.sides.length > 0 && (
+        <div className={`card-sides ${isFight && event.sides.length >= 2 ? 'versus' : ''}`}>
+          {event.sides.map((s, i) => {
+            const p = polity.get(s.polity);
+            return (
+              <div key={i} className="side">
+                {isFight && i > 0 && (s.team ?? `#${i}`) !== (event.sides[i - 1].team ?? `#${i - 1}`) && <div className="vs">VS</div>}
+                {isFight && i > 0 && s.team !== undefined && s.team === event.sides[i - 1].team && <div className="vs ally">＋</div>}
+                <div className="side-flag" style={{ background: p?.color }}>{p?.flag ?? '　'}</div>
+                <div className="side-text">
+                  <b>{s.leaders.join('、') || p?.name}</b>
+                  {s.troops && <small>{s.troops}</small>}
+                </div>
+                {winner && (winner.id === s.polity || (s.team !== undefined && s.team === event.sides.find((x) => x.polity === winner.id)?.team)) && <div className="win">勝</div>}
+              </div>
+            );
+          })}
+        </div>
+      )}
+
+      <p className="card-kid">{event.kid}</p>
+
+      {(event.detail || event.sources.length > 0) && (
+        <div className="card-more">
+          <button onClick={() => setMore(!more)}>{more ? '收起' : '給大人看的補充 ▾'}</button>
+          {more && (
+            <div className="card-detail">
+              {event.detail && <p>{event.detail}</p>}
+              {event.sources.length > 0 && <p className="src">出處：{event.sources.join('；')}</p>}
+              {event.status === 'draft' && <p className="draft">⚠ 此筆資料為初稿，尚待覆核</p>}
+            </div>
+          )}
+        </div>
+      )}
+    </div>
+  );
+}

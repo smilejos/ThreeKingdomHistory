@@ -1,0 +1,9 @@
+node_modules/
+dist/
+raw/
+.DS_Store
+*.local
+.claude/settings.local.json
+# 編譯產物（CI 會重新產生）；geo/ 幾何檔需要 raw/ 原始資料才能重建，所以保留在版控
+public/data/*.json
+__pycache__/

@@ -1,0 +1,86 @@
+# 中國地點（跨時代共用）。座標為古城址的今地近似位置（WGS84 經緯度）。
+# kind: capital 都城 | city 城池 | pass 關隘 | ford 渡口 | fort 要塞 | battlefield 古戰場 | mountain 山 | hometown 故鄉
+# tier: 1 一直顯示 | 2 放大後顯示 | 3 只在事件中顯示
+# 全部為初稿（status: draft），待覆核。
+places:
+  # ── 都城與大城 ──
+  - {id: cn.luoyang, name: 雒陽, aliases: [洛陽], kind: capital, coord: [112.62, 34.72], tier: 1, modern: 河南洛陽東（漢魏故城）, conf: high, kid: 東漢的首都，皇帝住的地方。}
+  - {id: cn.changan, name: 長安, kind: capital, coord: [108.88, 34.30], tier: 1, modern: 陝西西安西北, conf: high, kid: 西漢的首都，董卓把皇帝帶到這裡。}
+  - {id: cn.xu, name: 許, aliases: [許都, 許昌], kind: capital, coord: [113.98, 34.03], tier: 1, modern: 河南許昌東, conf: high, kid: 曹操把皇帝接來這裡，變成新的首都。}
+  - {id: cn.ye, name: 鄴, kind: city, coord: [114.33, 36.33], tier: 1, modern: 河北臨漳西南, conf: high, kid: 袁紹的大本營，後來被曹操拿下。}
+  - {id: cn.shouchun, name: 壽春, kind: city, coord: [116.78, 32.58], tier: 1, modern: 安徽壽縣, conf: high, kid: 袁術在這裡自己當皇帝。}
+  - {id: cn.xiapi, name: 下邳, kind: city, coord: [117.93, 34.12], tier: 1, modern: 江蘇睢寧古邳鎮, conf: high, kid: 呂布最後被曹操包圍的城。}
+  - {id: cn.pengcheng, name: 彭城, kind: city, coord: [117.19, 34.26], tier: 2, modern: 江蘇徐州, conf: high}
+  - {id: cn.tan, name: 郯, kind: city, coord: [118.35, 34.60], tier: 2, modern: 山東郯城, conf: high, kid: 徐州的首府，陶謙的根據地。}
+  - {id: cn.xiaopei, name: 小沛, aliases: [沛], kind: city, coord: [116.93, 34.73], tier: 2, modern: 江蘇沛縣, conf: high}
+  - {id: cn.puyang, name: 濮陽, kind: city, coord: [115.00, 35.70], tier: 2, modern: 河南濮陽西南, conf: high}
+  - {id: cn.juancheng, name: 鄄城, kind: city, coord: [115.53, 35.62], tier: 2, modern: 山東鄄城北, conf: medium}
+  - {id: cn.dongwuyang, name: 東武陽, kind: city, coord: [115.75, 36.20], tier: 3, modern: 山東莘縣南, conf: medium}
+  - {id: cn.chenliu, name: 陳留, kind: city, coord: [114.60, 34.65], tier: 2, modern: 河南開封東南, conf: high}
+  - {id: cn.suanzao, name: 酸棗, kind: city, coord: [114.43, 35.20], tier: 2, modern: 河南延津西南, conf: medium, kid: 討伐董卓的聯軍在這裡集合。}
+  - {id: cn.xingyang, name: 滎陽, kind: city, coord: [113.38, 34.80], tier: 2, modern: 河南滎陽東北, conf: high}
+  - {id: cn.wan, name: 宛, aliases: [宛城], kind: city, coord: [112.53, 33.00], tier: 1, modern: 河南南陽, conf: high}
+  - {id: cn.luyang, name: 魯陽, kind: city, coord: [112.90, 33.73], tier: 3, modern: 河南魯山, conf: high}
+  - {id: cn.xinye, name: 新野, kind: city, coord: [112.36, 32.52], tier: 2, modern: 河南新野, conf: high, kid: 劉備投靠劉表後住在這裡。}
+  - {id: cn.xiangyang, name: 襄陽, kind: city, coord: [112.14, 32.02], tier: 1, modern: 湖北襄陽, conf: high, kid: 劉表的大本營，荊州的中心。}
+  - {id: cn.fancheng, name: 樊城, kind: city, coord: [112.16, 32.06], tier: 3, modern: 湖北襄陽樊城, conf: high}
+  - {id: cn.jiangling, name: 江陵, kind: city, coord: [112.19, 30.35], tier: 1, modern: 湖北荊州, conf: high, kid: 長江邊的大城，有很多糧食和船。}
+  - {id: cn.xiakou, name: 夏口, kind: city, coord: [114.27, 30.57], tier: 2, modern: 湖北武漢, conf: medium}
+  - {id: cn.chaisang, name: 柴桑, kind: city, coord: [115.98, 29.70], tier: 2, modern: 江西九江西南, conf: medium}
+  - {id: cn.wu, name: 吳, kind: city, coord: [120.62, 31.31], tier: 1, modern: 江蘇蘇州, conf: high, kid: 孫策、孫權在江東的大本營。}
+  - {id: cn.quea, name: 曲阿, kind: city, coord: [119.58, 32.00], tier: 3, modern: 江蘇丹陽, conf: high}
+  - {id: cn.moling, name: 秣陵, kind: city, coord: [118.78, 32.03], tier: 2, modern: 江蘇南京, conf: high}
+  - {id: cn.shanyin, name: 山陰, kind: city, coord: [120.58, 30.00], tier: 2, modern: 浙江紹興, conf: high}
+  - {id: cn.liyang, name: 歷陽, kind: city, coord: [118.37, 31.73], tier: 3, modern: 安徽和縣, conf: high}
+  - {id: cn.wan-lujiang, name: 皖, kind: city, coord: [116.55, 30.75], tier: 3, modern: 安徽潛山, conf: medium}
+  - {id: cn.nanchang, name: 南昌, kind: city, coord: [115.89, 28.68], tier: 2, modern: 江西南昌, conf: high}
+  - {id: cn.linxiang, name: 臨湘, kind: city, coord: [112.98, 28.20], tier: 2, modern: 湖南長沙, conf: high}
+  - {id: cn.chengdu, name: 成都, kind: city, coord: [104.07, 30.66], tier: 1, modern: 四川成都, conf: high, kid: 益州的中心，物產豐富的「天府之國」。}
+  - {id: cn.mianzhu, name: 綿竹, kind: city, coord: [104.20, 31.33], tier: 3, modern: 四川德陽北, conf: medium}
+  - {id: cn.nanzheng, name: 南鄭, kind: city, coord: [107.03, 33.07], tier: 1, modern: 陝西漢中, conf: high, kid: 張魯用宗教治理漢中的地方。}
+  - {id: cn.ji-tianshui, name: 冀, kind: city, coord: [105.38, 34.73], tier: 2, modern: 甘肅甘谷東, conf: high}
+  - {id: cn.huaili, name: 槐里, kind: city, coord: [108.50, 34.26], tier: 3, modern: 陝西興平, conf: high}
+  - {id: cn.anyi, name: 安邑, kind: city, coord: [111.10, 35.07], tier: 2, modern: 山西夏縣西北, conf: high}
+  - {id: cn.jinyang, name: 晉陽, kind: city, coord: [112.48, 37.72], tier: 1, modern: 山西太原, conf: high}
+  - {id: cn.nanpi, name: 南皮, kind: city, coord: [116.70, 38.03], tier: 2, modern: 河北南皮東北, conf: high}
+  - {id: cn.pingyuan, name: 平原, kind: city, coord: [116.43, 37.17], tier: 2, modern: 山東平原南, conf: medium}
+  - {id: cn.ju-beihai, name: 劇, kind: city, coord: [118.70, 36.75], tier: 3, modern: 山東昌樂西, conf: medium}
+  - {id: cn.ji-yan, name: 薊, kind: city, coord: [116.35, 39.90], tier: 1, modern: 北京, conf: high}
+  - {id: cn.yijing, name: 易京, kind: fort, coord: [116.05, 39.05], tier: 2, modern: 河北雄縣西北, conf: medium, kid: 公孫瓚蓋的超高城堡，最後還是被袁紹攻破。}
+  - {id: cn.xiangping, name: 襄平, kind: city, coord: [123.17, 41.27], tier: 1, modern: 遼寧遼陽, conf: high}
+  - {id: cn.liucheng, name: 柳城, kind: city, coord: [120.40, 41.55], tier: 2, modern: 遼寧朝陽南, conf: medium}
+  - {id: cn.panyu, name: 番禺, kind: city, coord: [113.26, 23.13], tier: 2, modern: 廣東廣州, conf: high}
+  - {id: cn.longbian, name: 龍編, kind: city, coord: [106.10, 21.05], tier: 2, modern: 越南北寧, conf: medium}
+  - {id: cn.guzang, name: 姑臧, kind: city, coord: [102.63, 37.93], tier: 2, modern: 甘肅武威, conf: high}
+  - {id: cn.yunwu, name: 允吾, kind: city, coord: [103.00, 36.20], tier: 3, modern: 青海民和、甘肅永靖間, conf: low}
+  - {id: cn.qiao, name: 譙, kind: hometown, coord: [115.78, 33.85], tier: 2, modern: 安徽亳州, conf: high, kid: 曹操的故鄉。}
+  - {id: cn.zhuo, name: 涿, kind: hometown, coord: [115.97, 39.48], tier: 2, modern: 河北涿州, conf: high, kid: 劉備的故鄉，傳說他在這裡和關羽、張飛結拜。}
+  - {id: cn.longzhong, name: 隆中, kind: hometown, coord: [112.05, 32.00], tier: 2, modern: 湖北襄陽西, conf: medium, kid: 諸葛亮住的地方，劉備來拜訪了三次。}
+  # ── 關隘、渡口、要塞 ──
+  - {id: cn.hulao, name: 虎牢關, aliases: [成皋, 旋門], kind: pass, coord: [113.22, 34.85], tier: 1, modern: 河南滎陽汜水鎮, conf: high, kid: 洛陽東邊的大門，非常難攻。}
+  - {id: cn.hangu, name: 函谷關, kind: pass, coord: [112.15, 34.75], tier: 1, modern: 河南新安東（漢函谷關）, conf: high, kid: 從洛陽往長安要經過的關口。}
+  - {id: cn.tongguan, name: 潼關, kind: pass, coord: [110.30, 34.60], tier: 1, modern: 陝西潼關北, exists: {from: "~196"}, conf: medium, kid: 守住關中的東大門。}
+  - {id: cn.wuguan, name: 武關, kind: pass, coord: [110.68, 33.55], tier: 2, modern: 陝西丹鳳東南, conf: medium}
+  - {id: cn.sanguan, name: 散關, kind: pass, coord: [106.98, 34.25], tier: 2, modern: 陝西寶雞西南, conf: medium}
+  - {id: cn.yangpingguan, name: 陽平關, kind: pass, coord: [106.70, 33.15], tier: 2, modern: 陝西勉縣西, conf: medium, kid: 漢中的西大門。}
+  - {id: cn.jiameng, name: 葭萌關, kind: pass, coord: [105.75, 32.30], tier: 2, modern: 四川廣元昭化, conf: medium}
+  - {id: cn.huguan, name: 壺關, kind: pass, coord: [113.20, 36.12], tier: 2, modern: 山西長治東南, conf: medium}
+  - {id: cn.jingxing, name: 井陘, kind: pass, coord: [114.10, 38.05], tier: 2, modern: 河北井陘, conf: medium}
+  - {id: cn.lulongsai, name: 盧龍塞, kind: pass, coord: [118.55, 40.40], tier: 2, modern: 河北遷西喜峰口一帶, conf: medium}
+  - {id: cn.mengjin, name: 孟津, kind: ford, coord: [112.62, 34.85], tier: 2, modern: 河南孟津, conf: high}
+  - {id: cn.baima, name: 白馬, aliases: [白馬津], kind: ford, coord: [114.65, 35.60], tier: 2, modern: 河南滑縣東, conf: medium, kid: 黃河邊的渡口，關羽在這裡斬了顏良。}
+  - {id: cn.yanjin, name: 延津, kind: ford, coord: [114.20, 35.25], tier: 3, modern: 河南延津北, conf: medium}
+  - {id: cn.liyang-ford, name: 黎陽, kind: ford, coord: [114.55, 35.68], tier: 2, modern: 河南浚縣東, conf: medium}
+  - {id: cn.guandu, name: 官渡, kind: battlefield, coord: [114.08, 34.72], tier: 1, modern: 河南中牟東北, conf: high, kid: 曹操以少勝多，打敗袁紹的地方。}
+  - {id: cn.wuchao, name: 烏巢, kind: battlefield, coord: [114.35, 35.05], tier: 3, modern: 河南封丘西, conf: medium, kid: 袁紹存放糧食的地方，被曹操一把火燒了。}
+  - {id: cn.kuangting, name: 匡亭, kind: battlefield, coord: [114.62, 35.05], tier: 3, modern: 河南長垣西南, conf: low}
+  - {id: cn.jieqiao, name: 界橋, kind: battlefield, coord: [115.20, 37.00], tier: 3, modern: 河北威縣東, conf: low}
+  - {id: cn.yangren, name: 陽人, kind: battlefield, coord: [112.85, 34.25], tier: 3, modern: 河南汝州西, conf: medium}
+  - {id: cn.xianshan, name: 峴山, kind: battlefield, coord: [112.17, 31.98], tier: 3, modern: 湖北襄陽南, conf: medium}
+  - {id: cn.bailangshan, name: 白狼山, kind: battlefield, coord: [119.80, 41.35], tier: 3, modern: 遼寧喀左, conf: medium}
+  - {id: cn.changban, name: 長坂, kind: battlefield, coord: [111.79, 30.82], tier: 2, modern: 湖北當陽, conf: medium, kid: 張飛在橋上大吼一聲，嚇退曹軍；趙雲救出了阿斗。}
+  - {id: cn.chibi, name: 赤壁, kind: battlefield, coord: [113.92, 29.73], tier: 1, modern: 湖北赤壁西北（地點有爭議）, conf: low, kid: 孫權和劉備聯手，用火燒掉曹操的船隊。}
+  - {id: cn.wulin, name: 烏林, kind: battlefield, coord: [113.55, 29.88], tier: 3, modern: 湖北洪湖東北, conf: low}
+  - {id: cn.huarong, name: 華容, kind: city, coord: [112.60, 30.10], tier: 3, modern: 湖北潛江西南, conf: low}
+  - {id: cn.niuzhu, name: 牛渚, kind: ford, coord: [118.48, 31.65], tier: 3, modern: 安徽馬鞍山采石磯, conf: high}
+  - {id: cn.xuanwuchi, name: 玄武池, kind: fort, coord: [114.40, 36.30], tier: 3, modern: 河北臨漳附近, conf: low}

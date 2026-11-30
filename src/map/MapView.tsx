@@ -1,0 +1,450 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { geoConicEqualArea, geoPath, type GeoProjection } from 'd3-geo';
+import { select } from 'd3-selection';
+import { zoom as d3zoom, zoomIdentity, type ZoomBehavior, type ZoomTransform } from 'd3-zoom';
+import 'd3-transition';
+import { easeCubicInOut } from 'd3-ease';
+import { feature, mesh, merge, neighbors } from 'topojson-client';
+import type { Topology, GeometryCollection } from 'topojson-specification';
+import { Defs, stripeId } from './Defs';
+import { smooth, partial, toPath, type XY } from './route';
+import {
+  ownershipAt, ownershipKey, capitalAt, leaderAt, eventWindow, trackAt,
+  type Data, type EventC, type Owner, type PolityC,
+} from '../lib/state';
+
+type UnitProps = { id: string; name: string; zhou: string; seat: [number, number]; frontier: boolean };
+export type Geo = { units: Topology; base: Topology };
+
+type Props = {
+  data: Data;
+  geo: Geo;
+  t: number;
+  focus?: EventC;
+  follow: boolean;
+  onUserMove: () => void;
+  onSelectEvent: (e: EventC) => void;
+  highlight?: string;
+};
+
+const up = (g: { properties?: unknown }) => g.properties as UnitProps;
+
+const isFight = (e: EventC) => e.type === 'battle' || e.type === 'siege';
+const MARGIN = { top: 74, right: 24, bottom: 176, left: 24 };
+
+export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight }: Props) {
+  const svgRef = useRef<SVGSVGElement>(null);
+  const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
+  const [tf, setTf] = useState<ZoomTransform>(zoomIdentity);
+  const [hover, setHover] = useState<{ x: number; y: number; unit: UnitProps } | null>(null);
+  const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
+  const autoMove = useRef(false);
+
+  useEffect(() => {
+    const onResize = () => setSize({ w: window.innerWidth, h: window.innerHeight });
+    window.addEventListener('resize', onResize);
+    return () => window.removeEventListener('resize', onResize);
+  }, []);
+
+  // ── 靜態幾何 ──
+  const unitsObj = geo.units.objects.units as GeometryCollection<UnitProps>;
+  const unitFeatures = useMemo(() => (feature(geo.units, unitsObj) as unknown as GeoJSON.FeatureCollection<GeoJSON.MultiPolygon, UnitProps>).features, [geo]);
+  const unitNeighbors = useMemo(() => neighbors(unitsObj.geometries as never), [geo]);
+  const base = useMemo(() => ({
+    land: feature(geo.base, geo.base.objects.land) as unknown as GeoJSON.Feature,
+    lakes: feature(geo.base, geo.base.objects.lakes) as unknown as GeoJSON.FeatureCollection,
+    rivers: feature(geo.base, geo.base.objects.rivers) as unknown as GeoJSON.FeatureCollection<GeoJSON.Geometry, { rank: number }>,
+  }), [geo]);
+
+  // 預設視野：中原為主（敦煌、日南等邊郡可拖曳查看）
+  const projection: GeoProjection = useMemo(() => geoConicEqualArea().parallels([25, 45]).rotate([-112, 0]).fitExtent(
+    [[MARGIN.left + 200, MARGIN.top], [size.w - MARGIN.right - 40, size.h - MARGIN.bottom]],
+    { type: 'MultiPoint', coordinates: [[101, 22.5], [124.5, 41.5], [101, 41.5], [124.5, 22.5]] } as GeoJSON.MultiPoint,
+  ), [size]);
+  const path = useMemo(() => geoPath(projection), [projection]);
+  const P = (c: [number, number]): XY => projection(c) as XY;
+  const S = (c: [number, number]): XY => { const p = P(c); return [tf.applyX(p[0]), tf.applyY(p[1])]; };
+
+  const unitPaths = useMemo(() => unitFeatures.map((f) => ({ id: f.properties.id, props: f.properties, d: path(f) ?? '' })), [unitFeatures, path]);
+  const staticPaths = useMemo(() => ({
+    land: path(base.land) ?? '',
+    lakes: path(base.lakes) ?? '',
+    riversMajor: path({ type: 'FeatureCollection', features: base.rivers.features.filter((f) => f.properties.rank === 1) }) ?? '',
+    riversMinor: path({ type: 'FeatureCollection', features: base.rivers.features.filter((f) => f.properties.rank > 1) }) ?? '',
+    unitMesh: path(mesh(geo.units, unitsObj, (a, b) => a !== b)) ?? '',
+  }), [base, path, geo]);
+
+  // 州名標籤位置
+  const zhouLabels = useMemo(() => {
+    const groups = new Map<string, typeof unitsObj.geometries>();
+    unitsObj.geometries.forEach((g) => { const z = up(g).zhou; groups.set(z, [...(groups.get(z) ?? []), g]); });
+    return [...groups].map(([z, gs]) => ({ z, c: path.centroid(merge(geo.units, gs as never)) as XY }));
+  }, [geo, path]);
+
+  // ── 依時間變動的狀態 ──
+  const okey = ownershipKey(data, t);
+  const owners = useMemo(() => ownershipAt(data, t), [okey, data]);
+  const polityById = useMemo(() => new Map(data.polities.map((p) => [p.id, p])), [data]);
+  const placeById = useMemo(() => new Map(data.places.map((p) => [p.id, p])), [data]);
+
+  const ownerKeyOf = (o: Owner | undefined) => (o === null || o === undefined ? '∅' : Array.isArray(o) ? o.slice().sort().join('+') : o);
+  const factionBorder = useMemo(() => path(mesh(geo.units, unitsObj, (a, b) => {
+    if (a === b) return true;
+    return ownerKeyOf(owners.get((a as never as { properties: UnitProps }).properties.id)) !== ownerKeyOf(owners.get((b as never as { properties: UnitProps }).properties.id));
+  })) ?? '', [owners, path, geo]);
+
+  const stripes = useMemo(() => {
+    const s = new Map<string, [string, string]>();
+    for (const o of owners.values()) if (Array.isArray(o)) {
+      const a = polityById.get(o[0])?.color ?? '#ccc', b = polityById.get(o[1])?.color ?? '#ccc';
+      s.set(a + b, [a, b]);
+    }
+    return [...s.values()];
+  }, [owners, polityById]);
+
+  const fillOf = (o: Owner | undefined) => {
+    if (o === undefined || o === null) return 'url(#unruled)';
+    if (Array.isArray(o)) {
+      const a = polityById.get(o[0])?.color ?? '#ccc', b = polityById.get(o[1])?.color ?? '#ccc';
+      return `url(#${stripeId(a, b)})`;
+    }
+    return polityById.get(o)?.color ?? '#ccc';
+  };
+
+  // 旗幟：有根據地就插在根據地；否則插在最大一塊領土的中心
+  const flags = useMemo(() => {
+    const out: { p: PolityC; at: XY; guest: boolean; count: number }[] = [];
+    const idx = new Map(unitsObj.geometries.map((g, i) => [up(g).id, i]));
+    for (const p of data.polities) {
+      if (t < p.t0 || t >= p.t1 || p.kind === 'local' || !p.flag) continue;
+      const mine = unitsObj.geometries.map((g, i) => (owners.get(up(g).id) === p.id ? i : -1)).filter((i) => i >= 0);
+      const cap = capitalAt(p, t);
+      const capPlace = cap && placeById.get(cap.place);
+      if (capPlace) {
+        out.push({ p, at: P(capPlace.coord), guest: mine.length === 0, count: mine.length });
+        continue;
+      }
+      if (!mine.length) continue;
+      // 找最大連通塊
+      const seen = new Set<number>(); let best: number[] = [];
+      for (const s of mine) {
+        if (seen.has(s)) continue;
+        const comp: number[] = []; const stack = [s]; seen.add(s);
+        while (stack.length) {
+          const i = stack.pop()!; comp.push(i);
+          for (const j of unitNeighbors[i]) if (!seen.has(j) && owners.get(up(unitsObj.geometries[j]).id) === p.id) { seen.add(j); stack.push(j); }
+        }
+        if (comp.length > best.length) best = comp;
+      }
+      void idx;
+      out.push({ p, at: path.centroid(merge(geo.units, best.map((i) => unitsObj.geometries[i]) as never)) as XY, guest: false, count: mine.length });
+    }
+    return out;
+  }, [okey, t >> 0, data, projection]);
+
+  const contested = useMemo(() => {
+    const list: { unit: UnitProps; owners: string[] }[] = [];
+    for (const f of unitFeatures) { const o = owners.get(f.properties.id); if (Array.isArray(o)) list.push({ unit: f.properties, owners: o }); }
+    return list;
+  }, [owners, unitFeatures]);
+
+  const activeEvents = useMemo(() => data.events.filter((e) => { const w = eventWindow(e); return t >= w.t0 && t < w.t1; }), [data, Math.floor(t * 4)]);
+  const activePlaceIds = useMemo(() => {
+    const s = new Set<string>();
+    for (const e of activeEvents) { s.add(e.place); e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && s.add(w))); }
+    return s;
+  }, [activeEvents]);
+
+  // ── 縮放 ──
+  useEffect(() => {
+    const svg = select(svgRef.current!);
+    const z = d3zoom<SVGSVGElement, unknown>().scaleExtent([0.8, 9])
+      .on('zoom', (ev) => { setTf(ev.transform); if (ev.sourceEvent && !autoMove.current) onUserMove(); });
+    zoomRef.current = z;
+    svg.call(z).on('dblclick.zoom', null);
+  }, []);
+
+  // 鏡頭跟隨重大事件
+  useEffect(() => {
+    if (!follow || !zoomRef.current) return;
+    const svg = select(svgRef.current!);
+    let target = zoomIdentity;
+    if (focus && focus.importance === 1) {
+      const pts: XY[] = [P(placeById.get(focus.place)!.coord), ...focus.routesT.flatMap((r) => r.coords.map((c) => P(c)))];
+      const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
+      let [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
+      const minSpan = 260;
+      if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
+      if (y1 - y0 < minSpan * 0.6) { const c = (y0 + y1) / 2; y0 = c - minSpan * 0.3; y1 = c + minSpan * 0.3; }
+      const availW = size.w - MARGIN.left - 400, availH = size.h - MARGIN.top - MARGIN.bottom;
+      const k = Math.min(3.2, Math.max(1, 0.8 * Math.min(availW / (x1 - x0), availH / (y1 - y0))));
+      const cx = MARGIN.left + availW / 2, cy = MARGIN.top + availH / 2;
+      target = zoomIdentity.translate(cx, cy).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
+    }
+    autoMove.current = true;
+    svg.transition().duration(1400).ease(easeCubicInOut).call(zoomRef.current.transform, target)
+      .on('end interrupt', () => { autoMove.current = false; });
+  }, [focus?.id, follow, size]);
+
+  const k = tf.k;
+  const placeVisible = (tier: number, id: string) => tier === 1 || (tier === 2 && k >= 1.8) || k >= 3 || activePlaceIds.has(id);
+
+  // 旗幟避讓：太近的往上疊
+  const flagPos = useMemo(() => {
+    const placed: XY[] = [];
+    return flags.map((f) => {
+      let [x, y] = [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+      for (let tries = 0; tries < 6; tries++) {
+        if (!placed.some((q) => Math.abs(q[0] - x) < 34 && Math.abs(q[1] - y) < 34)) break;
+        x += 22; y -= 18;
+      }
+      placed.push([x, y]);
+      return { ...f, sx: x, sy: y };
+    });
+  }, [flags, tf]);
+
+  // 標籤避讓：依重要度排序，重疊的次要標籤隱藏（圖示仍保留，除非圖示也被蓋住）
+  const layout = useMemo(() => {
+    type R = [number, number, number, number];
+    const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
+    const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
+    const prio = (p: Data['places'][number]) => (activePlaceIds.has(p.id) ? 0 : p.kind === 'capital' ? 0.5 : p.tier);
+    const list = data.places
+      .filter((p) => placeVisible(p.tier, p.id) && (!p.exists?.from || t >= toMonth(p.exists.from)))
+      .sort((a, b) => prio(a) - prio(b));
+    const places: { p: Data['places'][number]; x: number; y: number; sz: number; label: boolean }[] = [];
+    for (const p of list) {
+      const [x, y] = S(p.coord);
+      const sz = p.kind === 'capital' ? 24 : p.tier === 1 ? 20 : 16;
+      const icon: R = [x - sz / 2, y - sz / 2, x + sz / 2, y + sz / 2];
+      const fs = p.tier === 1 || p.kind === 'capital' ? 15 : 12;
+      const lbl: R = [x + sz / 2 + 2, y - fs * 0.7, x + sz / 2 + 4 + p.name.length * fs, y + fs * 0.45];
+      const active = activePlaceIds.has(p.id);
+      if (!active && hit(icon)) continue;
+      const label = active || !hit(lbl);
+      rects.push(icon);
+      if (label) rects.push(lbl);
+      places.push({ p, x, y, sz, label });
+    }
+    const units: { id: string; name: string; x: number; y: number }[] = [];
+    if (k >= 3.2) for (const u of unitPaths) {
+      const [x, y] = S(u.props.seat);
+      const r: R = [x - u.props.name.length * 5.5, y + 12, x + u.props.name.length * 5.5, y + 26];
+      if (hit(r)) continue;
+      rects.push(r);
+      units.push({ id: u.id, name: u.props.name, x, y });
+    }
+    return { places, units };
+  }, [tf, flagPos, activePlaceIds, data, Math.floor(t)]);
+
+  const emperorTrack = data.tracks.find((tr) => tr.id === 'emperor');
+  const emperorPlace = emperorTrack && trackAt(emperorTrack, t);
+
+  return (
+    <div className="map-wrap">
+      <svg ref={svgRef} width={size.w} height={size.h} className="map" onMouseLeave={() => setHover(null)}>
+        <Defs stripes={stripes} />
+        <rect width={size.w} height={size.h} fill="#A8D5E2" />
+        <rect width={size.w} height={size.h} fill="url(#waves)" />
+
+        <g transform={tf.toString()}>
+          <g filter="url(#wobble)">
+            <path d={staticPaths.land} fill="#F1E4C3" stroke="#8C7556" strokeWidth={1.6 / k} />
+            <g className="units">
+              {unitPaths.map((u) => (
+                <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
+                  opacity={highlight && owners.get(u.id) !== highlight ? 0.35 : u.props.frontier ? 0.75 : 0.92}
+                  onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
+              ))}
+            </g>
+            <path d={staticPaths.unitMesh} fill="none" stroke="#fff" strokeOpacity={0.7} strokeWidth={0.9 / k} strokeDasharray={`${3 / k} ${3 / k}`} />
+            <path d={staticPaths.lakes} fill="#A8D5E2" stroke="#6FA8BE" strokeWidth={0.8 / k} />
+            <path d={staticPaths.riversMinor} fill="none" stroke="#6FB2D2" strokeWidth={1.3 / k} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={staticPaths.riversMajor} fill="none" stroke="#5AA3C8" strokeWidth={2.8 / k} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={factionBorder} fill="none" stroke="#5B4330" strokeWidth={2.4 / k} strokeLinejoin="round" strokeLinecap="round" />
+          </g>
+        </g>
+
+        {/* ── 螢幕座標層（圖示不隨縮放變大）── */}
+        <g className="decor" pointerEvents="none">
+          {data.decor.mountains.flatMap((m) => [m.at, ...(m.more ?? [])].map((c, i) => {
+            const [x, y] = S(c);
+            const s = (m.big ? 1.25 : 0.95) * Math.min(1.5, 0.75 + k * 0.25);
+            return <use key={m.name + i} href={m.big ? '#i-mountain-big' : '#i-mountain'} x={x - 20 * s} y={y - 16 * s} width={40 * s} height={32 * s} opacity={0.9} />;
+          }))}
+          {data.decor.mountains.map((m) => { const [x, y] = S(m.at); return k >= 1.8 || m.big ? <text key={m.name} x={x} y={y + 24} className="lbl-mountain">{m.name}</text> : null; })}
+          {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
+          {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
+          {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
+          {k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
+          {layout.units.map((u) => <text key={u.id} x={u.x} y={u.y + 22} className="lbl-unit">{u.name}</text>)}
+        </g>
+
+        <g className="places">
+          {layout.places.map(({ p, x, y, sz, label }) => {
+            const icon = p.kind === 'mountain' ? 'i-mountain' : `i-${p.kind}`;
+            return (
+              <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${p.kind}`}>
+                <use href={`#${icon}`} x={-sz / 2} y={-sz / 2} width={sz} height={sz} filter="url(#soft-shadow)" />
+                {label && <text x={sz / 2 + 3} y={4} className={`lbl-place tier-${p.tier}`}>{p.name}</text>}
+                {p.kid && <title>{p.name}：{p.kid}</title>}
+              </g>
+            );
+          })}
+        </g>
+
+        <Routes data={data} t={t} events={activeEvents} S={S} polityById={polityById} />
+
+        <g className="contested">
+          {contested.map(({ unit, owners: os }) => {
+            const [x, y] = S(unit.seat);
+            return (
+              <g key={unit.id} transform={`translate(${x},${y - 6})`} className="clash">
+                {os.slice(0, 2).map((o, i) => {
+                  const p = polityById.get(o); if (!p) return null;
+                  return <MiniFlag key={o} p={p} x={i === 0 ? -15 : 15} lean={i === 0 ? -12 : 12} />;
+                })}
+                <use href="#i-swords" x={-11} y={-4} width={22} height={22} className="pulse" />
+              </g>
+            );
+          })}
+        </g>
+
+        <g className="flags">
+          {flagPos.map(({ p, sx, sy, guest }) => (
+            <Flag key={p.id} p={p} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} />
+          ))}
+        </g>
+
+        {emperorPlace && placeById.get(emperorPlace) && (() => {
+          const [x, y] = S(placeById.get(emperorPlace)!.coord);
+          return (
+            <g transform={`translate(${x - 26},${y - 30})`} className="emperor">
+              <use href="#i-crown" x={-11} y={-11} width={22} height={22} filter="url(#soft-shadow)" />
+              <text y={20} className="lbl-emperor">皇帝</text>
+              <title>漢獻帝現在在這裡</title>
+            </g>
+          );
+        })()}
+
+        <g className="event-markers">
+          {activeEvents.filter(isFight).map((e) => {
+            const pl = placeById.get(e.place); if (!pl) return null;
+            const [x, y] = S(pl.coord);
+            const r = e.importance === 1 ? 17 : e.importance === 2 ? 14 : 11;
+            const color = polityById.get(e.sides[0]?.polity ?? '')?.color ?? '#C0392B';
+            const fade = Math.max(0, Math.min(1, eventWindow(e).t1 - t));
+            return (
+              <g key={e.id} transform={`translate(${x},${y - r - 10})`} className="event-marker" opacity={fade} onClick={() => onSelectEvent(e)}>
+                {e.importance === 1 && <circle r={r + 5} className="ring" stroke={color} />}
+                <use href="#i-swords" x={-r} y={-r} width={r * 2} height={r * 2} className="pulse" filter="url(#soft-shadow)" />
+                <title>{e.title}</title>
+              </g>
+            );
+          })}
+        </g>
+
+        <rect width={size.w} height={size.h} filter="url(#paper)" pointerEvents="none" />
+      </svg>
+
+      {hover && (
+        <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
+          <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
+          <div>{ownerText(owners.get(hover.unit.id), polityById)}</div>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function ownerText(o: Owner | undefined, m: Map<string, PolityC>) {
+  if (o === undefined || o === null) return '沒有人管理（邊疆、外族活動區）';
+  if (Array.isArray(o)) return `${o.map((x) => m.get(x)?.name).join(' 和 ')} 正在爭奪`;
+  return `屬於：${m.get(o)?.name}`;
+}
+
+const toMonth = (d: string) => { const [y, m] = d.replace('~', '').split('-').map(Number); return y * 12 + (m ? m - 1 : 0); };
+
+function Flag({ p, x, y, guest, leader, dim }: { p: PolityC; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
+  const dark = shade(p.color, -0.35);
+  return (
+    <g transform={`translate(${x},${y})`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : 1}>
+      <title>{p.name}{p.kid ? `：${p.kid}` : ''}</title>
+      <line x1={0} y1={6} x2={0} y2={-40} stroke="#6B4F3A" strokeWidth={3} strokeLinecap="round" />
+      <circle cx={0} cy={-41} r={2.6} fill="#F2B705" stroke="#6B4F3A" strokeWidth={1} />
+      <path d="M1.5 -38 h28 q-4 7 0 14 q4 7 0 13 h-28 Z" fill={p.color} stroke={dark} strokeWidth={2} strokeLinejoin="round"
+        strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
+      <text x={14.5} y={-18.5} className="flag-char">{p.flag}</text>
+      <g transform="translate(0, 18)">
+        <rect x={-leader.length * 7 - 6} y={-11} width={leader.length * 14 + 12} height={19} rx={9.5} fill="#FFFBF0" stroke={dark} strokeWidth={1.5} />
+        <text y={4} className="flag-name">{leader}</text>
+      </g>
+    </g>
+  );
+}
+
+function MiniFlag({ p, x, lean }: { p: PolityC; x: number; lean: number }) {
+  const dark = shade(p.color, -0.35);
+  return (
+    <g transform={`translate(${x},0) rotate(${lean})`}>
+      <line x1={0} y1={8} x2={0} y2={-26} stroke="#6B4F3A" strokeWidth={2.4} strokeLinecap="round" />
+      <path d={lean < 0 ? 'M-1 -25 h-18 v15 h18 Z' : 'M1 -25 h18 v15 h-18 Z'} fill={p.color} stroke={dark} strokeWidth={1.6} />
+      <text x={lean < 0 ? -10 : 10} y={-13.5} className="flag-char small">{p.flag ?? '?'}</text>
+    </g>
+  );
+}
+
+function Routes({ data, t, events, S, polityById }: {
+  data: Data; t: number; events: EventC[]; S: (c: [number, number]) => XY; polityById: Map<string, PolityC>;
+}) {
+  void data;
+  return (
+    <g className="routes" pointerEvents="none">
+      {events.flatMap((e) => e.routesT.map((r, i) => {
+        if (t < r.t0) return null;
+        const span = Math.max(1, r.t1 + 1 - r.t0);
+        const prog = Math.min(1, (t - r.t0) / span);
+        const fadeStart = r.t1 + 1 + 0.6;
+        const opacity = t > fadeStart ? Math.max(0, 1 - (t - fadeStart) / 1.2) : 1;
+        if (opacity <= 0) return null;
+        const pts = smooth(r.coords.map((c) => S(c)));
+        const { pts: drawn, head, angle } = partial(pts, prog);
+        const p = polityById.get(r.polity);
+        const color = p?.color ?? '#888';
+        const dark = shade(color, -0.3);
+        const dash = r.kind === 'raid' ? '1 9' : r.kind === 'retreat' ? '9 7' : r.kind === 'migration' ? '14 6' : undefined;
+        const w = r.kind === 'raid' ? 6 : 7;
+        const d = toPath(drawn);
+        const deg = (angle * 180) / Math.PI;
+        return (
+          <g key={`${e.id}-${i}`} opacity={r.kind === 'retreat' ? opacity * 0.85 : opacity}>
+            <path d={d} fill="none" stroke="#FFFBF0" strokeWidth={w + 5} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} opacity={0.95} />
+            <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
+            {r.kind === 'naval' && <path d={d} fill="none" stroke="#fff" strokeWidth={1.6} strokeDasharray="5 6" strokeLinecap="round" />}
+            <g transform={`translate(${head[0]},${head[1]}) rotate(${deg})`}>
+              <path d="M8 0 L-8 -10 L-4 0 L-8 10 Z" fill={color} stroke={dark} strokeWidth={2} strokeLinejoin="round" />
+            </g>
+            {prog < 1 && (
+              <g transform={`translate(${head[0]},${head[1] - 20})`}>
+                {r.kind === 'naval'
+                  ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={dark} strokeWidth={1.6} strokeLinejoin="round" />
+                  : <><circle r={11} fill={color} stroke={dark} strokeWidth={2} /><text y={4.5} className="token-char">{p?.flag ?? ''}</text></>}
+              </g>
+            )}
+            {r.label && prog > 0.3 && (() => {
+              const mid = drawn[Math.floor(drawn.length / 2)];
+              return <text x={mid[0]} y={mid[1] - 12} className="lbl-route" style={{ stroke: '#FFFBF0' }}>{r.label}</text>;
+            })()}
+          </g>
+        );
+      }))}
+    </g>
+  );
+}
+
+/** 調亮/調暗顏色，amt -1..1 */
+export function shade(hex: string, amt: number) {
+  const n = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16));
+  const m = n.map((v) => Math.round(amt < 0 ? v * (1 + amt) : v + (255 - v) * amt));
+  return '#' + m.map((v) => v.toString(16).padStart(2, '0')).join('');
+}

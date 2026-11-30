@@ -1,0 +1,142 @@
+# 東漢郡國單元集（unit set: han140）
+# 依《續漢書·郡國志》（永和五年，140 年）的 105 郡國為基準，作為整個東漢末年的「著色格子」。
+# 東漢末年新設、改名、分拆的郡（如章陵、漢寧、廬陵、新都、巴東西）在 MVP 不另立單元，
+# 以 aliases 記錄，版圖變更仍以原郡為單位。
+#
+# 欄位：
+#   seat    治所（縣名，座標見 han140-points.yaml）
+#   anchors 屬縣，決定郡的形狀範圍；名稱可用 "甲|乙" 表示異寫
+#   frontier: true 表示東漢末已名存實亡的邊郡（地圖上淡化顯示）
+unit_set: han140
+zhou_bbox: # 用於縣名消歧義（minLon, minLat, maxLon, maxLat）
+  司隸: [107, 33.3, 114.5, 36.6]
+  豫州: [112.5, 32, 118.2, 35]
+  冀州: [113.5, 35.5, 118.5, 39.8]
+  兗州: [114, 34.3, 118.3, 37]
+  徐州: [116.5, 32.3, 121, 36]
+  青州: [115.5, 36, 122.8, 38.5]
+  荊州: [108.5, 24.5, 116.5, 34]
+  揚州: [114, 23.5, 122.5, 33.5]
+  益州: [97, 21, 110.5, 34.5]
+  涼州: [92, 32.5, 108.5, 42.5]
+  并州: [106, 35, 115, 42]
+  幽州: [113, 38.5, 128.5, 43.5]
+  交州: [104, 15, 117, 26]
+units:
+  # ── 司隸 ──
+  - {id: han140.henan, name: 河南尹, zhou: 司隸, seat: 雒陽, anchors: [中牟, 新城, 滎陽, 偃師, 緱氏, 成皋]}
+  - {id: han140.henei, name: 河內郡, zhou: 司隸, seat: 懷, anchors: [林慮, 朝歌, 軹, 汲, 溫, 修武]}
+  - {id: han140.hedong, name: 河東郡, zhou: 司隸, seat: 安邑, anchors: [平陽, 蒲坂, 皮氏, 垣, 楊, 永安|彘]}
+  - {id: han140.hongnong, name: 弘農郡, zhou: 司隸, seat: 弘農, anchors: [上雒, 盧氏, 新安, 陝, 湖, 黽池|澠池]}
+  - {id: han140.jingzhao, name: 京兆尹, zhou: 司隸, seat: 長安, anchors: [鄭, 藍田, 霸陵, 新豐, 杜陵]}
+  - {id: han140.pingyi, name: 左馮翊, zhou: 司隸, seat: 高陵, anchors: [夏陽, 頻陽, 臨晉, 衙, 粟邑]}
+  - {id: han140.fufeng, name: 右扶風, zhou: 司隸, seat: 槐里, anchors: [陳倉, 郿, 雍, 汧, 美陽, 漆]}
+  # ── 豫州 ──
+  - {id: han140.yingchuan, name: 潁川郡, zhou: 豫州, seat: 陽翟, anchors: [許, 長社, 舞陽, 郟, 鄢陵, 襄城, 潁陰]}
+  - {id: han140.runan, name: 汝南郡, zhou: 豫州, seat: 平輿, anchors: [上蔡, 汝陰, 新息, 西平, 新蔡, 召陵, 安成, 期思, 細陽]}
+  - {id: han140.liang, name: 梁國, zhou: 豫州, seat: 睢陽, anchors: [碭, 寧陵, 下邑, 蒙]}
+  - {id: han140.pei, name: 沛國, zhou: 豫州, seat: 相, anchors: [譙, 沛, 蘄, 豐, 龍亢, 城父, 竹邑]}
+  - {id: han140.chen, name: 陳國, zhou: 豫州, seat: 陳, anchors: [陽夏, 苦, 寧平, 武平, 柘]}
+  - {id: han140.lu, name: 魯國, zhou: 豫州, seat: 魯, anchors: [薛, 卞, 汶陽]}
+  # ── 冀州 ──
+  - {id: han140.wei, name: 魏郡, zhou: 冀州, seat: 鄴, anchors: [黎陽, 內黃, 涉, 繁陽, 斥丘, 武安, 館陶]}
+  - {id: han140.julu, name: 鉅鹿郡, zhou: 冀州, seat: 廮陶|癭陶, anchors: [鉅鹿, 下曲陽, 楊氏, 宋子, 南䜌]}
+  - {id: han140.changshan, name: 常山國, zhou: 冀州, seat: 元氏, anchors: [真定, 靈壽, 高邑, 井陘, 蒲吾]}
+  - {id: han140.zhongshan, name: 中山國, zhou: 冀州, seat: 盧奴, anchors: [北平, 上曲陽, 蠡吾, 安國, 望都, 唐]}
+  - {id: han140.anping, name: 安平國, zhou: 冀州, seat: 信都, anchors: [饒陽, 南宮, 武邑, 觀津, 下博]}
+  - {id: han140.hejian, name: 河間國, zhou: 冀州, seat: 樂成, anchors: [鄚, 易, 文安, 束州, 弓高]}
+  - {id: han140.qinghe, name: 清河國, zhou: 冀州, seat: 甘陵, anchors: [東武城, 鄃, 靈, 貝丘]}
+  - {id: han140.zhao, name: 趙國, zhou: 冀州, seat: 邯鄲, anchors: [襄國, 柏人, 易陽]}
+  - {id: han140.bohai, name: 勃海郡, zhou: 冀州, seat: 南皮, anchors: [浮陽, 章武, 東光, 重合, 陽信, 高城]}
+  # ── 兗州 ──
+  - {id: han140.chenliu, name: 陳留郡, zhou: 兗州, seat: 陳留, anchors: [酸棗, 封丘, 考城, 圉, 襄邑, 浚儀, 己吾]}
+  - {id: han140.dong, name: 東郡, zhou: 兗州, seat: 濮陽, anchors: [白馬, 東阿, 聊城, 頓丘, 東武陽, 范, 燕]}
+  - {id: han140.dongping, name: 東平國, zhou: 兗州, seat: 無鹽, anchors: [壽張, 寧陽, 須昌, 章]}
+  - {id: han140.rencheng, name: 任城國, zhou: 兗州, seat: 任城, anchors: [亢父, 樊]}
+  - {id: han140.taishan, name: 泰山郡, zhou: 兗州, seat: 奉高, anchors: [費, 蓋, 萊蕪, 南城, 博, 南武陽, 華]}
+  - {id: han140.jibei, name: 濟北國, zhou: 兗州, seat: 盧, anchors: [蛇丘, 剛, 茌平, 成]}
+  - {id: han140.shanyang, name: 山陽郡, zhou: 兗州, seat: 昌邑, anchors: [方與, 湖陸, 鉅野, 單父, 金鄉, 高平]}
+  - {id: han140.jiyin, name: 濟陰郡, zhou: 兗州, seat: 定陶, anchors: [鄄城, 成武, 離狐, 乘氏, 冤句, 句陽]}
+  # ── 徐州 ──
+  - {id: han140.donghai, name: 東海郡, zhou: 徐州, seat: 郯, anchors: [蘭陵, 朐, 戚, 祝其, 襄賁, 昌慮, 利城]}
+  - {id: han140.langya, name: 琅邪國, zhou: 徐州, seat: 開陽, anchors: [莒, 東武, 琅邪, 臨沂, 東莞, 陽都, 諸]}
+  - {id: han140.pengcheng, name: 彭城國, zhou: 徐州, seat: 彭城, anchors: [傅陽, 甾丘, 梧, 留, 呂]}
+  - {id: han140.guangling, name: 廣陵郡, zhou: 徐州, seat: 廣陵, anchors: [射陽, 鹽瀆, 東陽, 堂邑, 海陵, 海西, 高郵, 江都]}
+  - {id: han140.xiapi, name: 下邳國, zhou: 徐州, seat: 下邳, anchors: [淮陰, 盱台|盱眙, 徐, 淮浦, 取慮, 下相, 僮]}
+  # ── 青州 ──
+  - {id: han140.jinan, name: 濟南國, zhou: 青州, seat: 東平陵, anchors: [歷城, 梁鄒, 菅, 著, 於陵]}
+  - {id: han140.pingyuan, name: 平原郡, zhou: 青州, seat: 平原, anchors: [高唐, 樂陵, 鬲, 厭次, 安德, 般]}
+  - {id: han140.lean, name: 樂安國, zhou: 青州, seat: 臨濟, anchors: [千乘, 博昌, 益, 蓼城, 利]}
+  - {id: han140.beihai, name: 北海國, zhou: 青州, seat: 劇, anchors: [營陵, 都昌, 朱虛, 淳于, 安丘, 下密, 平壽]}
+  - {id: han140.donglai, name: 東萊郡, zhou: 青州, seat: 黃, anchors: [掖, 東牟, 牟平, 昌陽, 不其, 黔陬, 長廣, 曲成]}
+  - {id: han140.qi, name: 齊國, zhou: 青州, seat: 臨菑|臨淄, anchors: [臨朐, 廣, 西安]}
+  # ── 荊州 ──
+  - {id: han140.nanyang, name: 南陽郡, zhou: 荊州, seat: 宛, anchors: [新野, 魯陽, 葉, 隨, 析, 武當, 比陽, 平氏, 順陽, 穰, 舞陰, 湖陽], aliases: [{name: 章陵郡, note: 190 年分南陽置}]}
+  - {id: han140.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [襄陽, 宜城, 當陽, 巫, 秭歸, 夷陵, 華容, 州陵, 中廬, 臨沮, 枝江, 編]}
+  - {id: han140.jiangxia, name: 江夏郡, zhou: 荊州, seat: 西陵, anchors: [安陸, 竟陵, 雲杜, 沙羨, 蘄春, 鄳, 下雉, 鄂, 平春, 邾]}
+  - {id: han140.lingling, name: 零陵郡, zhou: 荊州, seat: 泉陵, anchors: [始安, 洮陽, 營道, 昭陽, 都梁, 重安, 零陵, 營浦]}
+  - {id: han140.guiyang, name: 桂陽郡, zhou: 荊州, seat: 郴, anchors: [耒陽, 臨武, 含洭, 湞陽, 曲江, 南平, 便]}
+  - {id: han140.wuling, name: 武陵郡, zhou: 荊州, seat: 臨沅, anchors: [孱陵, 零陽, 充, 沅陵, 辰陽, 酉陽, 遷陵, 鐔成, 作唐, 漢壽]}
+  - {id: han140.changsha, name: 長沙郡, zhou: 荊州, seat: 臨湘, anchors: [益陽, 下雋, 羅, 醴陵, 攸, 茶陵, 安成, 酃, 連道, 昭陵, 湘南]}
+  # ── 揚州 ──
+  - {id: han140.jiujiang, name: 九江郡, zhou: 揚州, seat: 陰陵, anchors: [壽春, 合肥, 歷陽, 鍾離, 全椒, 下蔡, 成德, 當塗]}
+  - {id: han140.danyang, name: 丹陽郡, zhou: 揚州, seat: 宛陵, anchors: [秣陵, 江乘, 溧陽, 蕪湖, 春穀, 涇, 歙, 黝, 陵陽, 故鄣, 於潛, 石城, 句容]}
+  - {id: han140.lujiang, name: 廬江郡, zhou: 揚州, seat: 舒, anchors: [皖, 居巢, 尋陽, 六安, 雩婁, 灊, 襄安, 松滋, 龍舒]}
+  - {id: han140.kuaiji, name: 會稽郡, zhou: 揚州, seat: 山陰, anchors: [鄞, 句章, 剡, 烏傷, 太末|大末, 章安, 永寧, 東部候官|候官|東冶|冶, 餘暨, 諸暨, 建安, 南平, 漢興]}
+  - {id: han140.wu, name: 吳郡, zhou: 揚州, seat: 吳, anchors: [海鹽, 烏程, 餘杭, 毗陵, 丹徒, 曲阿, 由拳, 錢唐, 富春, 陽羨, 婁, 無錫]}
+  - {id: han140.yuzhang, name: 豫章郡, zhou: 揚州, seat: 南昌, anchors: [廬陵, 彭澤, 鄱陽, 艾, 贛, 雩都, 南野, 宜春, 新淦, 餘汗, 柴桑, 海昏, 南城, 臨汝], aliases: [{name: 廬陵郡, note: 孫策分豫章置}]}
+  # ── 益州 ──
+  - {id: han140.hanzhong, name: 漢中郡, zhou: 益州, seat: 南鄭, anchors: [成固, 西城, 褒中, 沔陽, 錫, 上庸, 房陵, 安陽], aliases: [{name: 漢寧郡, note: 張魯改名}]}
+  - {id: han140.ba, name: 巴郡, zhou: 益州, seat: 江州, anchors: [閬中, 宕渠, 墊江, 魚復, 臨江, 枳, 涪陵, 安漢, 宣漢, 漢昌, 朐忍, 充國], aliases: [{name: 巴東郡}, {name: 巴西郡}]}
+  - {id: han140.guanghan, name: 廣漢郡, zhou: 益州, seat: 雒, anchors: [綿竹, 梓潼, 涪, 葭萌, 郪, 白水, 德陽, 新都, 什邡]}
+  - {id: han140.shu, name: 蜀郡, zhou: 益州, seat: 成都, anchors: [郫, 江原, 臨邛, 廣都, 汶江, 綿虒, 蠶陵, 繁]}
+  - {id: han140.qianwei, name: 犍為郡, zhou: 益州, seat: 武陽, anchors: [南安, 僰道, 江陽, 資中, 牛鞞, 符, 漢安, 南廣]}
+  - {id: han140.zangke, name: 牂柯郡, zhou: 益州, seat: 故且蘭, anchors: [夜郎, 毋斂, 平夷, 句町, 鄨, 談稿, 進桑, 同並, 西隨, 鐔封, 漏臥, 談指]}
+  - {id: han140.yuexi, name: 越嶲郡, zhou: 益州, seat: 邛都, anchors: [定莋, 臺登, 會無, 遂久, 青蛉, 姑復, 大莋, 闌, 卑水, 三絳]}
+  - {id: han140.yizhou, name: 益州郡, zhou: 益州, seat: 滇池, anchors: [弄棟, 律高, 賁古, 毋單, 勝休, 同勞, 銅瀨, 秦臧, 雙柏, 來唯, 收靡, 建伶, 連然, 俞元]}
+  - {id: han140.yongchang, name: 永昌郡, zhou: 益州, seat: 不韋, anchors: [嶲唐, 比蘇, 楪榆|葉榆, 雲南, 哀牢, 博南, 邪龍]}
+  - {id: han140.guanghan-sg, name: 廣漢屬國, zhou: 益州, seat: 陰平道|陰平, anchors: [甸氐道, 剛氐道]}
+  - {id: han140.shu-sg, name: 蜀郡屬國, zhou: 益州, seat: 漢嘉, anchors: [嚴道, 旄牛, 徙]}
+  - {id: han140.qianwei-sg, name: 犍為屬國, zhou: 益州, seat: 朱提, anchors: [漢陽]}
+  # ── 涼州 ──
+  - {id: han140.longxi, name: 隴西郡, zhou: 涼州, seat: 狄道, anchors: [襄武, 首陽, 臨洮, 大夏, 河關, 枹罕, 鄣, 安故]}
+  - {id: han140.hanyang, name: 漢陽郡, zhou: 涼州, seat: 冀, anchors: [上邽, 西, 隴, 略陽, 阿陽, 成紀, 勇士, 平襄, 豲道, 顯親]}
+  - {id: han140.wudu, name: 武都郡, zhou: 涼州, seat: 下辨, anchors: [上祿, 故道, 河池, 沮, 武都道, 羌道]}
+  - {id: han140.jincheng, name: 金城郡, zhou: 涼州, seat: 允吾, anchors: [浩亹, 令居, 金城, 榆中, 臨羌, 破羌, 安夷, 允街]}
+  - {id: han140.anding, name: 安定郡, zhou: 涼州, seat: 臨涇, anchors: [高平, 朝那, 烏枝, 三水, 陰槃, 鶉觚, 彭陽]}
+  - {id: han140.beidi, name: 北地郡, zhou: 涼州, seat: 富平, anchors: [泥陽, 弋居, 廉, 靈州], frontier: true}
+  - {id: han140.wuwei, name: 武威郡, zhou: 涼州, seat: 姑臧, anchors: [武威, 休屠, 揟次, 媼圍, 宣威, 蒼松, 鸇陰, 祖厲, 張掖]}
+  - {id: han140.zhangye, name: 張掖郡, zhou: 涼州, seat: 觻得, anchors: [昭武, 刪丹, 氐池, 日勒, 番和, 屋蘭]}
+  - {id: han140.jiuquan, name: 酒泉郡, zhou: 涼州, seat: 祿福|福祿, anchors: [表是, 樂涫, 玉門, 會水, 延壽, 乾齊]}
+  - {id: han140.dunhuang, name: 敦煌郡, zhou: 涼州, seat: 敦煌, anchors: [冥安, 淵泉|拼泉, 廣至, 龍勒, 效穀]}
+  - {id: han140.juyan, name: 張掖居延屬國, zhou: 涼州, seat: 居延, anchors: []}
+  # ── 并州 ──
+  - {id: han140.shangdang, name: 上黨郡, zhou: 并州, seat: 長子, anchors: [壺關, 屯留, 涅, 沾, 銅鞮, 高都, 泫氏, 陭氏, 穀遠, 襄垣]}
+  - {id: han140.taiyuan, name: 太原郡, zhou: 并州, seat: 晉陽, anchors: [界休, 中都, 鄔, 慮虒, 陽曲, 狼孟, 榆次, 京陵, 祁, 大陵]}
+  - {id: han140.shangjun, name: 上郡, zhou: 并州, seat: 膚施, anchors: [白土, 漆垣, 定陽, 高奴, 雕陰, 龜茲], frontier: true}
+  - {id: han140.xihe, name: 西河郡, zhou: 并州, seat: 離石, anchors: [平定, 美稷, 中陽, 皋狼, 平周, 藺, 圜陰, 圜陽, 廣衍, 隰成], frontier: true}
+  - {id: han140.wuyuan, name: 五原郡, zhou: 并州, seat: 九原, anchors: [五原, 臨沃, 河陰, 曼柏, 成宜, 西安陽, 宜梁], frontier: true}
+  - {id: han140.yunzhong, name: 雲中郡, zhou: 并州, seat: 雲中, anchors: [咸陽, 沙陵, 沙南, 北輿, 武泉, 原陽, 箕陵], frontier: true}
+  - {id: han140.dingxiang, name: 定襄郡, zhou: 并州, seat: 善無, anchors: [桐過, 武成, 駱, 中陵], frontier: true}
+  - {id: han140.yanmen, name: 雁門郡, zhou: 并州, seat: 陰館, anchors: [繁畤, 樓煩, 武州, 汪陶, 平城, 馬邑, 鹵城, 廣武, 原平, 彊陰, 崞]}
+  - {id: han140.shuofang, name: 朔方郡, zhou: 并州, seat: 臨戎, anchors: [三封, 朔方, 沃野, 廣牧, 大城], frontier: true}
+  # ── 幽州 ──
+  - {id: han140.zhuo, name: 涿郡, zhou: 幽州, seat: 涿, anchors: [故安, 范陽, 良鄉, 北新城, 方城, 迺]}
+  - {id: han140.guangyang, name: 廣陽郡, zhou: 幽州, seat: 薊, anchors: [廣陽, 昌平, 軍都, 安次]}
+  - {id: han140.dai, name: 代郡, zhou: 幽州, seat: 高柳, anchors: [桑乾, 道人, 當城, 馬城, 班氏, 狋氏, 北平邑, 東安陽, 平舒, 代]}
+  - {id: han140.shanggu, name: 上谷郡, zhou: 幽州, seat: 沮陽, anchors: [潘, 寧, 廣寧, 居庸, 雊瞀, 涿鹿, 下落]}
+  - {id: han140.yuyang, name: 漁陽郡, zhou: 幽州, seat: 漁陽, anchors: [狐奴, 潞, 雍奴, 泉州, 平谷, 安樂, 傂奚, 獷平]}
+  - {id: han140.youbeiping, name: 右北平郡, zhou: 幽州, seat: 土垠, anchors: [徐無, 俊靡, 無終]}
+  - {id: han140.liaoxi, name: 遼西郡, zhou: 幽州, seat: 陽樂, anchors: [海陽, 令支, 肥如, 臨渝, 絫]}
+  - {id: han140.liaodong, name: 遼東郡, zhou: 幽州, seat: 襄平, anchors: [新昌, 無慮, 望平, 候城, 安市, 平郭, 西安平, 汶, 沓氏]}
+  - {id: han140.xuantu, name: 玄菟郡, zhou: 幽州, seat: 高句驪|高句麗, anchors: [西蓋馬, 上殷台, 高顯, 遼陽]}
+  - {id: han140.lelang, name: 樂浪郡, zhou: 幽州, seat: 朝鮮, anchors: [含資, 黏蟬, 遂成, 帶方, 海冥, 列口, 長岑, 屯有, 昭明, 鏤方, 渾彌]}
+  - {id: han140.liaodong-sg, name: 遼東屬國, zhou: 幽州, seat: 昌遼, anchors: [賓徒, 徒河, 險瀆, 房]}
+  # ── 交州 ──
+  - {id: han140.nanhai, name: 南海郡, zhou: 交州, seat: 番禺, anchors: [博羅, 中宿, 龍川, 四會, 揭陽, 增城]}
+  - {id: han140.cangwu, name: 蒼梧郡, zhou: 交州, seat: 廣信, anchors: [謝沐, 高要, 封陽, 臨賀, 端谿, 馮乘, 富川, 荔浦, 猛陵]}
+  - {id: han140.yulin, name: 鬱林郡, zhou: 交州, seat: 布山, anchors: [安廣, 阿林, 廣鬱, 中留, 桂林, 潭中, 臨塵, 定周, 增食, 領方]}
+  - {id: han140.hepu, name: 合浦郡, zhou: 交州, seat: 合浦, anchors: [徐聞, 高涼, 臨允]}
+  - {id: han140.jiaozhi, name: 交趾郡, zhou: 交州, seat: 龍編, anchors: [羸𨻻|羸婁, 安定, 苟漏, 麊泠, 曲昜, 北帶, 稽徐, 西于, 朱鳶, 封谿, 望海]}
+  - {id: han140.jiuzhen, name: 九真郡, zhou: 交州, seat: 胥浦, anchors: [居風, 咸驩, 無功, 無編]}
+  - {id: han140.rinan, name: 日南郡, zhou: 交州, seat: 西卷, anchors: [象林, 盧容, 朱吾, 比景]}

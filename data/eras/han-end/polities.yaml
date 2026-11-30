@@ -1,0 +1,272 @@
+# 勢力（東漢末年 189–208）
+# 顏色原則：主角勢力沿用大眾熟悉的配色（魏藍、蜀綠、吳紅），其餘用柔和、彼此可分辨的顏色；
+#           同時存在、地理相鄰的勢力顏色必須明顯不同（建置時會檢查色差）。
+# flag：旗幟上的字，通常是姓氏；同姓勢力靠顏色與旗下名字區分。
+# capitals：依時間排列，後一筆的 from 即前一筆的結束；需要中斷時用 to。
+polities:
+  - id: cn.han
+    name: 東漢朝廷
+    flag: 漢
+    color: "#E9C46A"
+    kind: court
+    active: {from: "189-08", to: "190-01"}
+    leaders: [{name: 漢獻帝, from: "189-09"}]
+    capitals: [{place: cn.luoyang, from: "189-08"}]
+    kid: 東漢的中央政府。這時候皇帝年紀很小，沒有真正的權力。
+
+  - id: cn.dong-zhuo
+    name: 董卓
+    flag: 董
+    color: "#8F6BB5"
+    kind: warlord
+    active: {from: "189-08", to: "192-04"}
+    leaders: [{name: 董卓, title: 相國, from: "189-08"}]
+    capitals: [{place: cn.luoyang, from: "189-08"}, {place: cn.changan, from: "190-03"}]
+    kid: 從西涼帶兵進首都的大將，控制了皇帝，做了很多壞事。
+    sources: [後漢書·董卓列傳, 三國志·董卓傳]
+
+  - id: cn.li-jue
+    name: 李傕、郭汜
+    flag: 李
+    color: "#B39CD0"
+    kind: warlord
+    active: {from: "192-06", to: "198-04"}
+    leaders: [{name: 李傕、郭汜, from: "192-06"}]
+    capitals: [{place: cn.changan, from: "192-06"}]
+    kid: 董卓的部下，董卓死後佔領長安，彼此還互相打架。
+    sources: [三國志·董卓傳]
+
+  - id: cn.cao
+    name: 曹操
+    flag: 曹
+    color: "#3F7CC4"
+    kind: warlord
+    active: {from: "189-12"}
+    leaders: [{name: 曹操, from: "189-12"}]
+    capitals:
+      - {place: cn.chenliu, from: "189-12"}
+      - {place: cn.dongwuyang, from: "191-07"}
+      - {place: cn.juancheng, from: "192-04"}
+      - {place: cn.xu, from: "196-08"}
+      - {place: cn.ye, from: "204-08"}
+    kid: 很會打仗也很會用人的英雄，把皇帝接到許都，後來統一了北方。
+    sources: [三國志·武帝紀]
+
+  - id: cn.yuan-shao
+    name: 袁紹
+    flag: 袁
+    color: "#F0A23B"
+    kind: warlord
+    active: {from: "190-01", to: "207-11"}
+    leaders:
+      - {name: 袁紹, from: "190-01"}
+      - {name: 袁譚、袁尚, from: "202-05"}
+      - {name: 袁熙、袁尚, from: "205-01"}
+    capitals:
+      - {place: cn.nanpi, from: "190-01"}
+      - {place: cn.ye, from: "191-07"}
+      - {place: cn.nanpi, from: "204-08"}
+      - {place: cn.liucheng, from: "205-04"}
+    kid: 出身名門的大貴族，討伐董卓聯軍的盟主，曾經是北方最強的勢力。
+    sources: [三國志·袁紹傳]
+
+  - id: cn.yuan-shu
+    name: 袁術
+    flag: 袁
+    color: "#E07AA6"
+    kind: warlord
+    active: {from: "190-03", to: "199-06"}
+    leaders: [{name: 袁術, from: "190-03"}]
+    capitals: [{place: cn.luyang, from: "190-03"}, {place: cn.shouchun, from: "193-03"}]
+    kid: 袁紹的弟弟，很驕傲，後來竟然自己稱帝，大家都不支持他。
+    sources: [三國志·袁術傳]
+
+  - id: cn.han-fu
+    name: 韓馥
+    flag: 韓
+    color: "#F4B183"
+    kind: warlord
+    active: {from: "190-01", to: "191-07"}
+    leaders: [{name: 韓馥, title: 冀州牧, from: "190-01"}]
+    capitals: [{place: cn.ye, from: "190-01"}]
+    kid: 冀州的長官，膽子很小，被袁紹嚇得把冀州讓了出去。
+
+  - id: cn.liu-yu
+    name: 劉虞
+    flag: 劉
+    color: "#C5DB7A"
+    kind: warlord
+    active: {from: "190-01", to: "193-10"}
+    leaders: [{name: 劉虞, title: 幽州牧, from: "190-01"}]
+    capitals: [{place: cn.ji-yan, from: "190-01"}]
+    kid: 幽州的好長官，對百姓和外族都很寬厚，卻被公孫瓚殺害。
+
+  - id: cn.gongsun-zan
+    name: 公孫瓚
+    flag: 公
+    color: "#8DA34A"
+    kind: warlord
+    active: {from: "191-01", to: "199-03"}
+    leaders: [{name: 公孫瓚, from: "191-01"}]
+    capitals: [{place: cn.ji-yan, from: "191-01"}, {place: cn.yijing, from: "195-06"}]
+    kid: 騎著白馬的猛將，率領「白馬義從」，和袁紹爭奪北方。
+    sources: [三國志·公孫瓚傳]
+
+  - id: cn.tao-qian
+    name: 陶謙
+    flag: 陶
+    color: "#9FD4A9"
+    kind: warlord
+    active: {from: "190-01", to: "194-12"}
+    leaders: [{name: 陶謙, title: 徐州牧, from: "190-01"}]
+    capitals: [{place: cn.tan, from: "190-01"}]
+    kid: 徐州的長官，臨死前把徐州交給了劉備。
+
+  - id: cn.liu-bei
+    name: 劉備
+    flag: 劉
+    color: "#3FA55B"
+    kind: warlord
+    active: {from: "191-01"}
+    leaders: [{name: 劉備, from: "191-01"}]
+    capitals:
+      - {place: cn.pingyuan, from: "192-01", to: "194-03"}
+      - {place: cn.xiapi, from: "194-12"}
+      - {place: cn.xiaopei, from: "196-06", to: "198-10"}
+      - {place: cn.xiapi, from: "199-12", to: "200-01"}
+      - {place: cn.xinye, from: "201-09"}
+      - {place: cn.xiakou, from: "208-09"}
+    kid: 漢朝皇室的遠親，身邊有關羽、張飛兩位好兄弟。到處奔波，一直想找到自己的地盤。
+    sources: [三國志·先主傳]
+
+  - id: cn.lu-bu
+    name: 呂布
+    flag: 呂
+    color: "#6D6875"
+    kind: warlord
+    active: {from: "194-05", to: "198-12"}
+    leaders: [{name: 呂布, from: "194-05"}]
+    capitals: [{place: cn.puyang, from: "194-05"}, {place: cn.xiaopei, from: "195-08"}, {place: cn.xiapi, from: "196-06"}]
+    kid: 天下第一的猛將，騎著赤兔馬，可是常常背叛別人。
+    sources: [三國志·呂布傳]
+
+  - id: cn.liu-biao
+    name: 劉表
+    flag: 劉
+    color: "#3FB0A6"
+    kind: warlord
+    active: {from: "190-06", to: "208-09"}
+    leaders: [{name: 劉表, from: "190-06"}, {name: 劉琮, from: "208-08"}]
+    capitals: [{place: cn.xiangyang, from: "190-06"}]
+    kid: 荊州的長官，讓荊州在亂世中維持了很久的和平。
+    sources: [三國志·劉表傳]
+
+  - id: cn.sun
+    name: 孫氏
+    flag: 孫
+    color: "#E4572E"
+    kind: warlord
+    active: {from: "190-01"}
+    leaders:
+      - {name: 孫堅, from: "190-01"}
+      - {name: 孫策, from: "194-01"}
+      - {name: 孫權, from: "200-04"}
+    capitals:
+      - {place: cn.linxiang, from: "190-01", to: "191-01"}
+      - {place: cn.wu, from: "195-12"}
+      - {place: cn.chaisang, from: "208-09", to: "209-01"}
+    kid: 孫堅、孫策、孫權一家三人，打下了長江下游的「江東」。
+    sources: [三國志·孫破虜討逆傳, 三國志·吳主傳]
+
+  - id: cn.liu-yao
+    name: 劉繇
+    flag: 劉
+    color: "#7FB5D5"
+    kind: warlord
+    active: {from: "194-06", to: "197-12"}
+    leaders: [{name: 劉繇, title: 揚州刺史, from: "194-06"}]
+    capitals: [{place: cn.quea, from: "194-06"}, {place: cn.nanchang, from: "195-12"}]
+    kid: 揚州的長官，被孫策打敗。
+
+  - id: cn.liu-yan
+    name: 劉焉、劉璋
+    flag: 劉
+    color: "#F09A84"
+    kind: warlord
+    active: {from: "189-08"}
+    leaders: [{name: 劉焉, title: 益州牧, from: "189-08"}, {name: 劉璋, from: "194-06"}]
+    capitals: [{place: cn.mianzhu, from: "189-08"}, {place: cn.chengdu, from: "194-06"}]
+    kid: 劉焉、劉璋父子守著四川盆地，靠著高山保護，很少參加外面的戰爭。
+    sources: [三國志·劉二牧傳]
+
+  - id: cn.zhang-lu
+    name: 張魯
+    flag: 張
+    color: "#6CC3E0"
+    kind: warlord
+    active: {from: "191-01"}
+    leaders: [{name: 張魯, from: "191-01"}]
+    capitals: [{place: cn.nanzheng, from: "191-01"}]
+    kid: 用「五斗米道」治理漢中的宗教領袖，在路邊放免費的米飯給旅人吃。
+    sources: [三國志·張魯傳]
+
+  - id: cn.xiliang
+    name: 馬騰、韓遂
+    flag: 馬
+    color: "#C47A4A"
+    kind: warlord
+    active: {from: "189-08"}
+    leaders: [{name: 韓遂、馬騰, from: "189-08"}]
+    capitals: [{place: cn.ji-tianshui, from: "189-08"}]
+    kid: 西涼的軍閥，手下有很多擅長騎馬的羌族戰士。
+    sources: [三國志·馬超傳注引典略]
+
+  - id: cn.zhang-xiu
+    name: 張繡
+    flag: 張
+    color: "#D4A5A5"
+    kind: warlord
+    active: {from: "196-12", to: "199-11"}
+    leaders: [{name: 張繡, from: "196-12"}]
+    capitals: [{place: cn.wan, from: "196-12"}]
+    kid: 守在宛城的將軍，曾經打敗曹操，後來投降了曹操。
+    sources: [三國志·張繡傳]
+
+  - id: cn.gongsun-du
+    name: 公孫度
+    flag: 公
+    color: "#7FA9A0"
+    kind: warlord
+    active: {from: "190-01"}
+    leaders: [{name: 公孫度, from: "190-01"}, {name: 公孫康, from: "204-01"}]
+    capitals: [{place: cn.xiangping, from: "190-01"}]
+    kid: 遼東的統治者，遠離中原的戰亂，自己當起了「遼東王」。
+    sources: [三國志·公孫度傳]
+
+  - id: cn.shi-xie
+    name: 士燮
+    flag: 士
+    color: "#B9C98A"
+    kind: warlord
+    active: {from: "189-08"}
+    leaders: [{name: 士燮, title: 交趾太守, from: "189-08"}]
+    capitals: [{place: cn.longbian, from: "189-08"}]
+    kid: 交州（今天廣東、廣西、越南北部）的長官，很重視讀書和學問。
+    sources: [三國志·士燮傳]
+
+  - id: cn.wuhuan
+    name: 烏桓
+    flag: 烏
+    color: "#A08C6E"
+    kind: people
+    active: {from: "189-08"}
+    leaders: [{name: 蹋頓, from: "189-08"}]
+    capitals: [{place: cn.liucheng, from: "205-04", to: "207-09"}]
+    kid: 住在北方草原的民族，很會騎馬射箭，和袁紹家族是好朋友。
+
+  - id: cn.local
+    name: 各自為政的州郡
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "189-08"}
+    kid: 還沒有被大勢力統一的地方，由當地的長官或豪強各自管理。

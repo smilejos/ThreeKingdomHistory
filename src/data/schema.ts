@@ -1,0 +1,133 @@
+/**
+ * 史實資料的 schema（建置時用 zod 驗證，前端只 import 型別）。
+ * 修改這裡時，請同步更新 .claude/skills/history-data/SKILL.md。
+ */
+import { z } from 'zod';
+
+/** 日期字串：[~]YYYY[-MM[-DD]]，月份為史書紀月（農曆月），年為該年號年對應的西元年。
+ *  "~" 表示推估。負數年為西元前（天文紀年：-1 = 西元前 2 年）。 */
+export const DateStr = z.string().regex(/^~?-?\d{1,4}(-(0[1-9]|1[0-2]|閏(0[1-9]|1[0-2])))?(-(0[1-9]|[12]\d|30))?$/, '日期格式應為 [~]YYYY[-MM[-DD]]');
+export const Id = z.string().regex(/^[a-z0-9]+(\.[a-z0-9-]+)+$/, 'id 格式：<命名空間>.<slug>，小寫英數與連字號');
+export const Coord = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]);
+export const Status = z.enum(['draft', 'reviewed']);
+const Sources = z.array(z.string()).default([]);
+
+export const Place = z.object({
+  id: Id,
+  name: z.string(),
+  aliases: z.array(z.string()).default([]),
+  kind: z.enum(['capital', 'city', 'pass', 'ford', 'fort', 'battlefield', 'mountain', 'hometown']),
+  coord: Coord,
+  /** 1 = 一直顯示；2 = 放大一級；3 = 只在事件或近距離時顯示 */
+  tier: z.number().int().min(1).max(3),
+  modern: z.string().optional(),
+  exists: z.object({ from: DateStr.optional(), to: DateStr.optional() }).optional(),
+  kid: z.string().optional(),
+  conf: z.enum(['high', 'medium', 'low']).default('medium'),
+  status: Status.default('draft'),
+});
+
+export const TimedRef = z.object({ from: DateStr, to: DateStr.optional() });
+
+export const Polity = z.object({
+  id: Id,
+  name: z.string(),
+  /** 旗幟上的字（通常是姓氏） */
+  flag: z.string().max(2).optional(),
+  color: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
+  kind: z.enum(['court', 'warlord', 'local', 'people']),
+  active: z.object({ from: DateStr, to: DateStr.optional() }),
+  leaders: z.array(TimedRef.extend({ name: z.string(), title: z.string().optional() })).default([]),
+  /** 根據地；沒有領地時也會在此處插旗（例如劉備寄居新野） */
+  capitals: z.array(TimedRef.extend({ place: Id })).default([]),
+  kid: z.string().optional(),
+  sources: Sources,
+  status: Status.default('draft'),
+});
+
+/** 版圖變更：某時間起，某郡歸屬某勢力。owner 為陣列表示對峙（多方爭奪）；null 表示無人有效統治 */
+export const TerritoryChange = z.object({
+  t: DateStr,
+  unit: z.string(),
+  owner: z.union([Id, z.array(Id).min(2), z.null()]),
+  event: Id.optional(),
+  note: z.string().optional(),
+});
+
+export const Waypoint = z.union([Id, Coord]);
+export const Route = z.object({
+  polity: Id,
+  kind: z.enum(['march', 'naval', 'raid', 'retreat', 'migration']),
+  path: z.array(Waypoint).min(2),
+  start: DateStr.optional(),
+  end: DateStr.optional(),
+  label: z.string().optional(),
+});
+
+export const Event = z.object({
+  id: Id,
+  type: z.enum(['battle', 'siege', 'politics', 'alliance', 'death', 'succession', 'migration', 'founding', 'surrender', 'story']),
+  title: z.string(),
+  start: DateStr,
+  end: DateStr.optional(),
+  place: Id,
+  /** 1 = 重大（自動播放會停下來講解）；2 = 一般（顯示卡片）；3 = 次要（只在地圖上標記） */
+  importance: z.number().int().min(1).max(3),
+  /** team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
+  sides: z.array(z.object({ polity: Id, leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })).default([]),
+  winner: Id.optional(),
+  /** 給國小學童看的說明，80 字以內，口語、正向、避免血腥細節 */
+  kid: z.string().max(120),
+  /** 進階補充（家長、老師） */
+  detail: z.string().optional(),
+  routes: z.array(Route).default([]),
+  sources: Sources,
+  status: Status.default('draft'),
+});
+
+/** 年號。year1 為「元年」的西元年（年號恢復使用時，例如 189 年底復稱中平六年，year1 仍為 184） */
+export const Era = z.object({ name: z.string(), start: DateStr, year1: z.number().int(), polity: Id.optional() });
+export const Track = z.object({
+  id: z.string(), name: z.string(), icon: z.string(),
+  points: z.array(z.object({ t: DateStr, place: Id })),
+});
+
+export type PlaceT = z.infer<typeof Place>;
+export type PolityT = z.infer<typeof Polity>;
+export type TerritoryChangeT = z.infer<typeof TerritoryChange>;
+export type EventT = z.infer<typeof Event>;
+export type RouteT = z.infer<typeof Route>;
+export type EraT = z.infer<typeof Era>;
+export type TrackT = z.infer<typeof Track>;
+
+/** 日期字串 → 月序數（year*12 + month-1 + (day-1)/30）。閏月視同該月後半。 */
+export function toT(d: string): number {
+  const s = d.replace(/^~/, '');
+  const m = s.match(/^(-?\d+)(?:-(閏)?(\d{2}))?(?:-(\d{2}))?$/);
+  if (!m) throw new Error(`bad date ${d}`);
+  const y = Number(m[1]);
+  const mo = m[3] ? Number(m[3]) - 1 + (m[2] ? 0.5 : 0) : 0;
+  const day = m[4] ? (Number(m[4]) - 1) / 30 : 0;
+  return y * 12 + mo + day;
+}
+
+/** 編譯後輸出給前端的資料 */
+export type CompiledData = {
+  meta: { title: string; unitSet: string; start: number; end: number; generated: string };
+  eras: (EraT & { t: number })[];
+  places: PlaceT[];
+  polities: (PolityT & { t0: number; t1: number; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
+  /** 依時間排序 */
+  territory: { t: number; unit: string; owner: string | string[] | null; event?: string }[];
+  events: (EventT & { t0: number; t1: number; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
+  tracks: (TrackT & { pointsT: { t: number; place: string }[] })[];
+  decor: Decor;
+};
+
+type LL = [number, number];
+export type Decor = {
+  mountains: { name: string; at: LL; more?: LL[]; big?: boolean }[];
+  peoples: { name: string; at: LL; kid?: string }[];
+  seas: { name: string; at: LL; land?: boolean }[];
+  rivers: { name: string; at: LL }[];
+};

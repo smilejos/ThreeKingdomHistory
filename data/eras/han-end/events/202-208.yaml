@@ -1,0 +1,189 @@
+# 事件：202–208（曹操統一北方、赤壁之戰）
+events:
+  - id: cn.202-yuan-shao-dies
+    type: death
+    title: 袁紹病逝，兒子們內鬥
+    start: "202-05"
+    place: cn.ye
+    importance: 2
+    sides: [{polity: cn.yuan-shao, leaders: [袁紹, 袁譚, 袁尚]}]
+    kid: 袁紹輸了官渡之後，心情鬱悶而病死。他的兒子袁譚和袁尚為了爭家產吵翻天，讓曹操有了好機會。
+    sources: [三國志·袁紹傳]
+
+  - id: cn.204-ye
+    type: siege
+    title: 曹操攻破鄴城
+    start: "204-02"
+    end: "204-08"
+    place: cn.ye
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.yuan-shao, leaders: [袁尚, 審配]}]
+    winner: cn.cao
+    kid: 曹操挖了一條長長的壕溝圍住鄴城，再引漳河的水灌進去。圍了半年，終於攻下袁家的大本營。鄴城後來成為曹操的新家。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.guandu, cn.liyang-ford, cn.ye], start: "204-02", end: "204-03"}
+    sources: [三國志·武帝紀]
+
+  - id: cn.205-nanpi
+    type: battle
+    title: 南皮之戰
+    start: "205-01"
+    place: cn.nanpi
+    importance: 3
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.yuan-shao, leaders: [袁譚]}]
+    winner: cn.cao
+    kid: 曹操在南皮打敗袁譚，拿下了青州和冀州東部。袁尚、袁熙逃到北方去投靠烏桓。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.ye, [115.6, 37.4], cn.nanpi], start: "204-12", end: "205-01"}
+      - {polity: cn.yuan-shao, kind: retreat, path: [cn.ji-yan, cn.lulongsai, cn.liucheng], start: "205-03", end: "205-04", label: 袁熙、袁尚投烏桓}
+    sources: [三國志·武帝紀]
+
+  - id: cn.206-huguan
+    type: siege
+    title: 壺關之戰
+    start: "206-01"
+    end: "206-03"
+    place: cn.huguan
+    importance: 3
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.yuan-shao, leaders: [高幹]}]
+    winner: cn.cao
+    kid: 袁紹的外甥高幹守著并州的壺關，曹操親自翻越太行山攻打，三個月後攻下，并州也歸曹操了。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.ye, [113.8, 36.3], cn.huguan], start: "206-01", end: "206-01"}
+    sources: [三國志·武帝紀]
+
+  - id: cn.207-bailangshan
+    type: battle
+    title: 白狼山之戰（北征烏桓）
+    start: "207-05"
+    end: "207-09"
+    place: cn.bailangshan
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操, 張遼, 郭嘉]}, {polity: cn.wuhuan, leaders: [蹋頓, 袁尚, 袁熙]}]
+    winner: cn.cao
+    kid: 曹操聽了郭嘉的建議，帶兵走五百里的山路偷襲烏桓。張遼在白狼山打敗烏桓，袁尚、袁熙逃到遼東，被公孫康所殺。北方統一了！
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.ye, cn.ji-yan, [117.4, 40.05], cn.lulongsai, cn.bailangshan, cn.liucheng], start: "207-05", end: "207-08"}
+      - {polity: cn.yuan-shao, kind: retreat, path: [cn.liucheng, cn.xiangping], start: "207-09", end: "207-11", label: 袁尚、袁熙逃往遼東}
+    sources: [三國志·武帝紀, 三國志·郭嘉傳]
+
+  - id: cn.207-three-visits
+    type: story
+    title: 三顧茅廬
+    start: "207-11"
+    place: cn.longzhong
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [劉備, 諸葛亮]}]
+    kid: 劉備聽說隆中住著一位叫「臥龍」的天才諸葛亮，親自去拜訪了三次才見到他。諸葛亮為劉備規劃了「聯合孫權、對抗曹操」的大計畫。
+    detail: 「隆中對」主張據荊、益二州，外結孫權，內修政理，待天下有變再北伐。三顧茅廬確切時間不詳，一般繫於建安十二年。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.xinye, cn.longzhong], start: "207-11", end: "207-11"}
+    sources: [三國志·諸葛亮傳]
+
+  - id: cn.208-xuanwuchi
+    type: story
+    title: 玄武池練水軍
+    start: "208-01"
+    place: cn.xuanwuchi
+    importance: 3
+    sides: [{polity: cn.cao, leaders: [曹操]}]
+    kid: 曹操的士兵大多是北方人，不會坐船打仗。曹操在鄴城挖了一個大水池「玄武池」來練習水戰，準備南下。
+    sources: [三國志·武帝紀]
+
+  - id: cn.208-huang-zu
+    type: battle
+    title: 孫權攻破江夏黃祖
+    start: "208-03"
+    place: cn.xiakou
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [孫權, 甘寧]}, {polity: cn.liu-biao, leaders: [黃祖]}]
+    winner: cn.sun
+    kid: 孫權為了替爸爸孫堅報仇，攻打江夏，終於打敗了殺父仇人黃祖。
+    routes:
+      - {polity: cn.sun, kind: naval, path: [cn.chaisang, [115.0, 30.0], cn.xiakou], start: "208-02", end: "208-03"}
+    sources: [三國志·吳主傳]
+
+  - id: cn.208-cao-south
+    type: battle
+    title: 曹操南征荊州
+    start: "208-07"
+    end: "208-09"
+    place: cn.xiangyang
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.liu-biao, leaders: [劉琮]}]
+    winner: cn.cao
+    kid: 曹操帶著大軍南下荊州。這時劉表剛好病死，他的兒子劉琮嚇得直接投降，荊州的大部分地方都歸了曹操。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.xu, cn.wan, cn.xinye, cn.xiangyang], start: "208-07", end: "208-09"}
+    sources: [三國志·武帝紀, 三國志·劉表傳]
+
+  - id: cn.208-liu-biao-dies
+    type: death
+    title: 劉表病逝
+    start: "208-08"
+    place: cn.xiangyang
+    importance: 3
+    sides: [{polity: cn.liu-biao, leaders: [劉表, 劉琮]}]
+    kid: 治理荊州十八年的劉表病逝，小兒子劉琮接位。
+    sources: [三國志·劉表傳]
+
+  - id: cn.208-changban
+    type: battle
+    title: 長坂坡之戰
+    start: "208-09"
+    place: cn.changban
+    importance: 1
+    sides: [{polity: cn.cao, leaders: [曹操], troops: 虎豹騎五千}, {polity: cn.liu-bei, leaders: [劉備, 張飛, 趙雲]}]
+    winner: cn.cao
+    kid: 劉備帶著十幾萬百姓一起逃難，走得很慢，被曹操的騎兵追上。趙雲抱著小阿斗殺出重圍，張飛在橋上大吼，嚇得曹軍不敢過來。
+    routes:
+      - {polity: cn.liu-bei, kind: retreat, path: [cn.fancheng, cn.xiangyang, [111.9, 31.4], cn.changban], start: "208-09", end: "208-09"}
+      - {polity: cn.cao, kind: raid, path: [cn.xiangyang, [111.9, 31.4], cn.changban], start: "208-09", end: "208-09", label: 虎豹騎一日一夜三百里}
+      - {polity: cn.liu-bei, kind: naval, path: [cn.changban, [112.6, 30.8], [113.6, 30.6], cn.xiakou], start: "208-09", end: "208-10", label: 退往夏口}
+    sources: [三國志·先主傳, 三國志·趙雲傳, 三國志·張飛傳]
+
+  - id: cn.208-alliance
+    type: alliance
+    title: 孫劉聯盟
+    start: "208-10"
+    place: cn.chaisang
+    importance: 1
+    sides: [{polity: cn.sun, leaders: [孫權, 周瑜, 魯肅]}, {polity: cn.liu-bei, leaders: [劉備, 諸葛亮]}]
+    kid: 諸葛亮到柴桑見孫權，魯肅和周瑜也支持作戰。孫權拔劍砍斷桌角說：「誰再說投降，就跟這張桌子一樣！」孫劉聯盟成立了。
+    routes:
+      - {polity: cn.liu-bei, kind: naval, path: [cn.xiakou, [115.3, 30.0], cn.chaisang], start: "208-10", end: "208-10", label: 諸葛亮出使}
+    sources: [三國志·諸葛亮傳, 三國志·周瑜傳, 資治通鑑·卷65]
+
+  - id: cn.208-chibi
+    type: battle
+    title: 赤壁之戰
+    start: "208-11"
+    end: "208-12"
+    place: cn.chibi
+    importance: 1
+    sides:
+      - {polity: cn.sun, leaders: [周瑜, 黃蓋, 程普], troops: 約三萬, team: 1}
+      - {polity: cn.liu-bei, leaders: [劉備], troops: 約二萬, team: 1}
+      - {polity: cn.cao, leaders: [曹操], troops: 號稱八十萬（實約二十多萬）}
+    winner: cn.sun
+    kid: 曹操的大船隊沿著長江來到赤壁。黃蓋假裝投降，把裝滿柴草的船點火衝向曹營，大火一下子燒光了曹操的船！曹軍大敗，從華容道逃回北方。
+    detail: 演義的「草船借箭」「借東風」等情節為小說創作；正史記載黃蓋獻火攻之計，又因疾疫流行，曹軍損失慘重。赤壁確切位置有多種說法，此處採湖北赤壁市說。
+    routes:
+      - {polity: cn.cao, kind: naval, path: [cn.jiangling, [112.9, 29.9], cn.wulin], start: "208-11", end: "208-12"}
+      - {polity: cn.sun, kind: naval, path: [cn.chaisang, [115.0, 29.95], cn.xiakou, cn.chibi], start: "208-11", end: "208-12"}
+      - {polity: cn.sun, kind: raid, path: [cn.chibi, cn.wulin], start: "208-12", end: "208-12", label: 黃蓋火攻}
+      - {polity: cn.cao, kind: retreat, path: [cn.wulin, cn.huarong, cn.jiangling], start: "208-12", end: "208-12", label: 華容道}
+    sources: [三國志·武帝紀, 三國志·周瑜傳, 三國志·先主傳, 資治通鑑·卷65]
+
+  - id: cn.208-jiangling
+    type: siege
+    title: 江陵對峙
+    start: "208-12"
+    end: "209-12"
+    place: cn.jiangling
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [周瑜]}, {polity: cn.cao, leaders: [曹仁]}]
+    kid: 曹操回北方後，留下曹仁守江陵。周瑜包圍江陵，雙方在這裡對峙了一年。三國鼎立的局面，就要開始了！
+    routes:
+      - {polity: cn.sun, kind: march, path: [cn.chibi, [113.2, 30.0], cn.jiangling], start: "208-12", end: "208-12"}
+    sources: [三國志·周瑜傳]

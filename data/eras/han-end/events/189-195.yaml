@@ -1,0 +1,283 @@
+# 事件：189–195（董卓亂政、群雄並起）
+# kid：給國小學童的說明（建議 90 字內、口語、不描寫血腥細節）
+# importance：1 重大（自動播放會停下來講解）｜2 一般（顯示卡片）｜3 次要（地圖標記）
+# routes.path：地點 id 或 [經度, 緯度]
+events:
+  - id: cn.189-dong-zhuo-enters
+    type: politics
+    title: 董卓進京
+    start: "189-08"
+    end: "189-09"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.dong-zhuo, leaders: [董卓]}]
+    kid: 首都洛陽發生大亂，西涼大將董卓趁機帶兵進城。他廢掉原來的皇帝，改立九歲的漢獻帝，從此大權都在董卓手上。
+    detail: 中平六年八月，何進謀誅宦官反被殺，袁紹等入宮誅殺宦官。董卓應何進之召率軍入洛陽，九月廢少帝劉辯為弘農王，立陳留王劉協（漢獻帝）。
+    routes:
+      - {polity: cn.dong-zhuo, kind: march, path: [[110.9, 34.9], cn.hangu, cn.luoyang], start: "189-08", end: "189-08"}
+    sources: [後漢書·董卓列傳, 資治通鑑·卷59]
+
+  - id: cn.190-coalition
+    type: alliance
+    title: 關東聯軍討伐董卓
+    start: "190-01"
+    end: "190-03"
+    place: cn.suanzao
+    importance: 1
+    sides:
+      - {polity: cn.yuan-shao, leaders: [袁紹], troops: 盟主}
+      - {polity: cn.cao, leaders: [曹操]}
+      - {polity: cn.yuan-shu, leaders: [袁術]}
+      - {polity: cn.han-fu, leaders: [韓馥]}
+      - {polity: cn.sun, leaders: [孫堅]}
+    kid: 東方各地的長官們很生氣，一起組成「聯軍」要打倒董卓，推舉袁紹當盟主。可是大家都怕吃虧，只有曹操和孫堅真的往前衝。
+    detail: 初平元年正月，關東州郡起兵，袁紹屯河內、張邈、劉岱、橋瑁、袁遺、鮑信、曹操屯酸棗，袁術屯魯陽，孔伷屯潁川，韓馥留鄴供應軍糧。
+    routes:
+      - {polity: cn.yuan-shao, kind: march, path: [cn.nanpi, cn.ye, [113.4, 35.3]], start: "190-01", end: "190-02"}
+      - {polity: cn.cao, kind: march, path: [cn.chenliu, cn.suanzao], start: "190-01", end: "190-02"}
+      - {polity: cn.sun, kind: march, path: [cn.linxiang, [112.9, 30.5], cn.wan, cn.luyang], start: "190-01", end: "190-04"}
+    sources: [三國志·武帝紀, 資治通鑑·卷59]
+
+  - id: cn.190-move-capital
+    type: migration
+    title: 董卓火燒洛陽、遷都長安
+    start: "190-02"
+    end: "190-03"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.dong-zhuo, leaders: [董卓]}]
+    kid: 董卓害怕聯軍，決定把皇帝和洛陽的百姓全部搬到長安，臨走前還放火燒了洛陽城。美麗的首都變成了廢墟。
+    routes:
+      - {polity: cn.dong-zhuo, kind: migration, path: [cn.luoyang, cn.hangu, cn.tongguan, cn.changan], start: "190-02", end: "190-03", label: 遷都}
+    sources: [後漢書·董卓列傳]
+
+  - id: cn.190-bianshui
+    type: battle
+    title: 汴水之戰
+    start: "190-02"
+    place: cn.xingyang
+    importance: 2
+    sides:
+      - {polity: cn.cao, leaders: [曹操], troops: 約五千}
+      - {polity: cn.dong-zhuo, leaders: [徐榮]}
+    winner: cn.dong-zhuo
+    kid: 曹操帶著少少的兵追擊董卓，在滎陽被董卓的大將徐榮打敗，曹操還差點被抓。雖然輸了，但大家都佩服他的勇氣。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.suanzao, cn.xingyang], start: "190-02", end: "190-02"}
+    sources: [三國志·武帝紀]
+
+  - id: cn.191-sun-jian-luoyang
+    type: battle
+    title: 孫堅攻入洛陽
+    start: "191-02"
+    end: "191-04"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [孫堅]}
+      - {polity: cn.dong-zhuo, leaders: [董卓, 呂布, 華雄]}
+    winner: cn.sun
+    kid: 「江東猛虎」孫堅在陽人打敗董卓軍，斬了大將華雄，一路打進洛陽。他還修好被挖壞的皇帝陵墓。
+    detail: 演義中「溫酒斬華雄」是關羽的事蹟，正史記載華雄為孫堅所斬。
+    routes:
+      - {polity: cn.sun, kind: march, path: [cn.luyang, cn.yangren, cn.luoyang], start: "191-02", end: "191-04"}
+      - {polity: cn.dong-zhuo, kind: retreat, path: [cn.luoyang, cn.hangu, cn.changan], start: "191-04", end: "191-04"}
+    sources: [三國志·孫破虜傳]
+
+  - id: cn.191-yuan-shao-jizhou
+    type: politics
+    title: 袁紹奪取冀州
+    start: "191-07"
+    place: cn.ye
+    importance: 1
+    sides: [{polity: cn.yuan-shao, leaders: [袁紹]}, {polity: cn.han-fu, leaders: [韓馥]}]
+    winner: cn.yuan-shao
+    kid: 袁紹想要富裕的冀州，就一邊請公孫瓚從北邊施壓，一邊派人嚇唬韓馥。膽小的韓馥就把冀州讓給了袁紹。
+    routes:
+      - {polity: cn.yuan-shao, kind: march, path: [[113.4, 35.3], cn.ye], start: "191-07", end: "191-07"}
+    sources: [三國志·袁紹傳]
+
+  - id: cn.191-cao-dongjun
+    type: battle
+    title: 曹操當上東郡太守
+    start: "191-07"
+    place: cn.dongwuyang
+    importance: 3
+    sides: [{polity: cn.cao, leaders: [曹操]}]
+    winner: cn.cao
+    kid: 曹操打敗了黑山的強盜，袁紹推薦他當東郡太守。曹操終於有了自己的第一塊地盤。
+    sources: [三國志·武帝紀]
+
+  - id: cn.191-sun-jian-dies
+    type: death
+    title: 孫堅戰死峴山
+    start: "191-12"
+    place: cn.xianshan
+    importance: 2
+    sides: [{polity: cn.sun, leaders: [孫堅]}, {polity: cn.liu-biao, leaders: [黃祖]}]
+    winner: cn.liu-biao
+    kid: 孫堅幫袁術去打劉表，在襄陽附近的峴山中了埋伏，不幸戰死。他的兒子孫策當時才十七歲。
+    detail: 孫堅卒年史料有初平二年（191）與三年（192）兩說，此處採初平二年。
+    routes:
+      - {polity: cn.sun, kind: march, path: [cn.luyang, cn.wan, cn.xinye, cn.xiangyang], start: "191-10", end: "191-12"}
+    sources: [三國志·孫破虜傳]
+
+  - id: cn.192-jieqiao
+    type: battle
+    title: 界橋之戰
+    start: "192-01"
+    place: cn.jieqiao
+    importance: 2
+    sides:
+      - {polity: cn.yuan-shao, leaders: [袁紹, 麴義]}
+      - {polity: cn.gongsun-zan, leaders: [公孫瓚], troops: 白馬義從}
+    winner: cn.yuan-shao
+    kid: 公孫瓚帶著威風的白馬騎兵南下，袁紹的大將麴義用盾牌和弓箭兵擋住了騎兵衝鋒，打敗了公孫瓚。
+    routes:
+      - {polity: cn.gongsun-zan, kind: march, path: [cn.ji-yan, [115.9, 38.3], cn.jieqiao], start: "191-12", end: "192-01"}
+    sources: [三國志·公孫瓚傳注引英雄記]
+
+  - id: cn.192-dong-zhuo-killed
+    type: death
+    title: 王允、呂布除掉董卓
+    start: "192-04"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.dong-zhuo, leaders: [董卓]}]
+    kid: 大臣王允說服董卓的乾兒子呂布，兩人聯手在長安除掉了董卓。百姓們開心得在街上唱歌跳舞！
+    detail: 演義的「連環計」與貂蟬為小說創作，正史記載呂布與董卓侍婢私通，懼事發而與王允合謀。
+    sources: [三國志·董卓傳, 三國志·呂布傳]
+
+  - id: cn.192-li-jue-changan
+    type: battle
+    title: 李傕、郭汜攻陷長安
+    start: "192-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.li-jue, leaders: [李傕, 郭汜]}, {polity: cn.local, leaders: [王允, 呂布]}]
+    winner: cn.li-jue
+    kid: 董卓的部下李傕、郭汜不甘心，帶兵打回長安。王允被殺，呂布只好逃走，開始到處流浪。
+    routes:
+      - {polity: cn.li-jue, kind: march, path: [[107.0, 35.0], cn.huaili, cn.changan], start: "192-05", end: "192-06"}
+    sources: [三國志·董卓傳]
+
+  - id: cn.192-qingzhou-army
+    type: battle
+    title: 曹操收編青州兵
+    start: "192-05"
+    end: "192-12"
+    place: cn.juancheng
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操]}]
+    winner: cn.cao
+    kid: 兗州的長官劉岱被黃巾軍打死，曹操接手兗州，打敗了三十萬黃巾軍，還挑出精兵組成「青州兵」，實力大增。
+    sources: [三國志·武帝紀]
+
+  - id: cn.193-kuangting
+    type: battle
+    title: 匡亭之戰
+    start: "193-01"
+    end: "193-03"
+    place: cn.kuangting
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.yuan-shu, leaders: [袁術]}]
+    winner: cn.cao
+    kid: 袁術帶兵來打曹操，結果大敗，一路逃到淮河南邊的壽春，在那裡建立新的根據地。
+    routes:
+      - {polity: cn.yuan-shu, kind: march, path: [cn.luyang, [113.9, 34.6], cn.kuangting], start: "193-01", end: "193-01"}
+      - {polity: cn.yuan-shu, kind: retreat, path: [cn.kuangting, [115.0, 34.0], [116.2, 33.2], cn.shouchun], start: "193-02", end: "193-03"}
+    sources: [三國志·武帝紀, 三國志·袁術傳]
+
+  - id: cn.193-liu-yu-killed
+    type: death
+    title: 公孫瓚殺劉虞
+    start: "193-10"
+    place: cn.ji-yan
+    importance: 2
+    sides: [{polity: cn.gongsun-zan, leaders: [公孫瓚]}, {polity: cn.liu-yu, leaders: [劉虞]}]
+    winner: cn.gongsun-zan
+    kid: 幽州的劉虞和公孫瓚吵架，劉虞出兵攻打卻失敗被殺。公孫瓚佔領了幽州，但很多人都為劉虞感到難過。
+    sources: [三國志·公孫瓚傳]
+
+  - id: cn.193-cao-xuzhou
+    type: battle
+    title: 曹操征討徐州
+    start: "193-09"
+    end: "194-05"
+    place: cn.pengcheng
+    importance: 2
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.tao-qian, leaders: [陶謙]}]
+    kid: 曹操的爸爸在徐州被殺，曹操非常憤怒，兩次攻打徐州的陶謙，讓徐州的百姓吃了很多苦。
+    routes:
+      - {polity: cn.cao, kind: march, path: [cn.juancheng, [116.5, 34.9], cn.pengcheng], start: "193-09", end: "193-10"}
+      - {polity: cn.cao, kind: march, path: [cn.juancheng, [117.3, 35.2], cn.tan], start: "194-04", end: "194-05"}
+    sources: [三國志·武帝紀, 三國志·陶謙傳]
+
+  - id: cn.194-lu-bu-yanzhou
+    type: battle
+    title: 呂布偷襲兗州
+    start: "194-05"
+    end: "195-05"
+    place: cn.puyang
+    importance: 1
+    sides: [{polity: cn.lu-bu, leaders: [呂布, 陳宮, 張邈]}, {polity: cn.cao, leaders: [曹操, 荀彧]}]
+    kid: 曹操出門打仗時，好朋友張邈和陳宮竟然迎接呂布，搶走了曹操的兗州！只剩三座城還守著，曹操急忙趕回來，和呂布在濮陽大戰。
+    routes:
+      - {polity: cn.lu-bu, kind: march, path: [cn.chenliu, cn.puyang], start: "194-05", end: "194-05"}
+      - {polity: cn.cao, kind: march, path: [cn.tan, [116.8, 35.2], cn.juancheng, cn.puyang], start: "194-05", end: "194-06"}
+    sources: [三國志·武帝紀, 三國志·呂布傳]
+
+  - id: cn.194-xuzhou-to-liu-bei
+    type: succession
+    title: 陶謙讓徐州
+    start: "194-12"
+    place: cn.tan
+    importance: 1
+    sides: [{polity: cn.liu-bei, leaders: [劉備]}, {polity: cn.tao-qian, leaders: [陶謙]}]
+    kid: 陶謙生了重病，臨終前說：「只有劉備能保護徐州。」劉備推辭了好幾次，最後才接下徐州，第一次有了自己的地盤。
+    routes:
+      - {polity: cn.liu-bei, kind: march, path: [cn.pingyuan, [117.0, 36.0], cn.tan], start: "194-03", end: "194-04"}
+    sources: [三國志·先主傳]
+
+  - id: cn.195-cao-retakes-yanzhou
+    type: battle
+    title: 曹操奪回兗州
+    start: "195-05"
+    end: "195-06"
+    place: cn.juancheng
+    importance: 3
+    sides: [{polity: cn.cao, leaders: [曹操]}, {polity: cn.lu-bu, leaders: [呂布]}]
+    winner: cn.cao
+    kid: 經過一年的苦戰，曹操終於打敗呂布，把兗州搶了回來。呂布只好跑去投靠劉備。
+    routes:
+      - {polity: cn.lu-bu, kind: retreat, path: [cn.puyang, [116.3, 35.0], cn.xiaopei], start: "195-06", end: "195-08"}
+    sources: [三國志·武帝紀]
+
+  - id: cn.195-sun-ce-jiangdong
+    type: battle
+    title: 孫策渡江，平定江東
+    start: "195-06"
+    end: "196-08"
+    place: cn.niuzhu
+    importance: 1
+    sides: [{polity: cn.sun, leaders: [孫策, 周瑜]}, {polity: cn.liu-yao, leaders: [劉繇]}]
+    winner: cn.sun
+    kid: 孫堅的兒子孫策向袁術借了一千多個兵，和好朋友周瑜一起渡過長江，打敗劉繇，人稱「小霸王」，很快就佔領了江東。
+    routes:
+      - {polity: cn.sun, kind: march, path: [cn.shouchun, cn.liyang, cn.niuzhu, cn.moling, cn.quea], start: "195-06", end: "195-12"}
+      - {polity: cn.sun, kind: march, path: [cn.quea, cn.wu, [120.2, 30.3], cn.shanyin], start: "196-01", end: "196-08"}
+      - {polity: cn.liu-yao, kind: retreat, path: [cn.quea, [117.5, 30.5], cn.nanchang], start: "195-12", end: "196-02"}
+    sources: [三國志·孫討逆傳]
+
+  - id: cn.195-emperor-east
+    type: migration
+    title: 漢獻帝逃離長安
+    start: "195-07"
+    end: "196-07"
+    place: cn.anyi
+    importance: 2
+    sides: [{polity: cn.li-jue, leaders: [李傕, 郭汜]}]
+    kid: 李傕和郭汜在長安打來打去，小皇帝趁機逃出長安，一路餓著肚子、吃了很多苦，終於回到燒毀的洛陽。
+    routes:
+      - {polity: cn.local, kind: migration, path: [cn.changan, [109.9, 34.6], cn.anyi, [111.8, 34.9], cn.luoyang], start: "195-07", end: "196-07", label: 天子東歸}
+    sources: [後漢書·獻帝紀]

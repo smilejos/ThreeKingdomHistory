@@ -1,0 +1,40 @@
+import { useMemo, useState } from 'react';
+import { ownershipAt, ownershipKey, leaderAt, type Data } from '../lib/state';
+
+export function Legend({ data, t, highlight, onHighlight }: {
+  data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void;
+}) {
+  const [open, setOpen] = useState(true);
+  const key = ownershipKey(data, t);
+  const rows = useMemo(() => {
+    const own = ownershipAt(data, t);
+    const count = new Map<string, number>();
+    for (const o of own.values()) {
+      const list = o === null ? [] : Array.isArray(o) ? o : [o];
+      for (const x of list) count.set(x, (count.get(x) ?? 0) + (Array.isArray(o) ? 0.5 : 1));
+    }
+    return data.polities
+      .filter((p) => t >= p.t0 && t < p.t1 && (count.get(p.id) || p.capitalsT.some((c) => t >= c.t0 && t < c.t1)))
+      .map((p) => ({ p, n: count.get(p.id) ?? 0 }))
+      .sort((a, b) => (a.p.kind === 'local' ? 1 : 0) - (b.p.kind === 'local' ? 1 : 0) || b.n - a.n);
+  }, [key, data, Math.floor(t)]);
+
+  return (
+    <div className={`legend ${open ? '' : 'closed'}`}>
+      <button className="legend-head" onClick={() => setOpen(!open)}>勢力一覽 {open ? '▴' : '▾'}</button>
+      {open && (
+        <ul>
+          {rows.map(({ p, n }) => (
+            <li key={p.id} className={highlight === p.id ? 'on' : ''}
+              onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)} title={p.kid}>
+              <span className="lg-flag" style={{ background: p.color }}>{p.flag ?? ''}</span>
+              <span className="lg-name">{p.kind === 'local' ? p.name : leaderAt(p, t)?.name ?? p.name}</span>
+              <span className="lg-n">{n ? `${Math.round(n)} 郡` : '寄居'}</span>
+            </li>
+          ))}
+          <li className="lg-none"><span className="lg-flag hatch" /><span className="lg-name">沒有人管理</span></li>
+        </ul>
+      )}
+    </div>
+  );
+}
