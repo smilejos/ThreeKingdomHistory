@@ -1,7 +1,9 @@
 # 東漢郡國單元集（unit set: han140）
 # 依《續漢書·郡國志》（永和五年，140 年）的 105 郡國為基準，作為整個東漢末年的「著色格子」。
-# 東漢末年新設、改名、分拆的郡（如章陵、漢寧、廬陵、新都、巴東西）在 MVP 不另立單元，
+# 東漢末年新設、改名、分拆的郡（如章陵、漢寧、廬陵、新都、巴東西）原則上不另立單元，
 # 以 aliases 記錄，版圖變更仍以原郡為單位。
+# 例外：同一個原郡被不同政權長期（數十年）南北分治、整塊著色會明顯誤導時，才從原郡切出一個單元
+# （目前只有 襄陽郡←南郡、江夏北部←江夏郡）。切出後要替新單元補齊從時代起點開始的歸屬紀錄。
 #
 # 欄位：
 #   seat    治所（縣名，座標見 han140-points.yaml）
@@ -72,8 +74,11 @@ units:
   - {id: han140.qi, name: 齊國, zhou: 青州, seat: 臨菑|臨淄, anchors: [臨朐, 廣, 西安]}
   # ── 荊州 ──
   - {id: han140.nanyang, name: 南陽郡, zhou: 荊州, seat: 宛, anchors: [新野, 魯陽, 葉, 隨, 析, 武當, 比陽, 平氏, 順陽, 穰, 舞陰, 湖陽], aliases: [{name: 章陵郡, note: 190 年分南陽置}]}
-  - {id: han140.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [襄陽, 宜城, 當陽, 巫, 秭歸, 夷陵, 華容, 州陵, 中廬, 臨沮, 枝江, 編]}
-  - {id: han140.jiangxia, name: 江夏郡, zhou: 荊州, seat: 西陵, anchors: [安陸, 竟陵, 雲杜, 沙羨, 蘄春, 鄳, 下雉, 鄂, 平春, 邾]}
+  - {id: han140.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [當陽, 巫, 秭歸, 夷陵, 華容, 州陵, 臨沮, 枝江, 編]}
+  # 例外：三國時期南郡、江夏南北長期分屬不同政權，從原郡切出北半部另立單元（見檔頭說明）
+  - {id: han140.xiangyang, name: 襄陽郡, zhou: 荊州, seat: 襄陽, anchors: [中廬, 宜城], aliases: [{name: 南郡北部, note: 208 年曹操分南郡北部置襄陽郡；東漢時屬南郡}]}
+  - {id: han140.jiangxia, name: 江夏郡, zhou: 荊州, seat: 西陵, anchors: [竟陵, 雲杜, 沙羨, 蘄春, 下雉, 鄂, 邾]}
+  - {id: han140.jiangxia-n, name: 江夏北部, zhou: 荊州, seat: 安陸, anchors: [鄳, 平春], aliases: [{name: 魏江夏郡, note: 赤壁後文聘任曹方江夏太守，鎮石陽，與吳的江夏南北分治}]}
   - {id: han140.lingling, name: 零陵郡, zhou: 荊州, seat: 泉陵, anchors: [始安, 洮陽, 營道, 昭陽, 都梁, 重安, 零陵, 營浦]}
   - {id: han140.guiyang, name: 桂陽郡, zhou: 荊州, seat: 郴, anchors: [耒陽, 臨武, 含洭, 湞陽, 曲江, 南平, 便]}
   - {id: han140.wuling, name: 武陵郡, zhou: 荊州, seat: 臨沅, anchors: [孱陵, 零陽, 充, 沅陵, 辰陽, 酉陽, 遷陵, 鐔成, 作唐, 漢壽]}

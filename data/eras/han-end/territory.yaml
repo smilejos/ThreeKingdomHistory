@@ -59,6 +59,8 @@ changes:
   - {t: "189-08", unit: han140.nanyang, owner: cn.han}
   - {t: "189-08", unit: han140.nanjun, owner: cn.han}
   - {t: "189-08", unit: han140.jiangxia, owner: cn.han}
+  - {t: "189-08", unit: han140.xiangyang, owner: cn.han}
+  - {t: "189-08", unit: han140.jiangxia-n, owner: cn.han}
   - {t: "189-08", unit: han140.lingling, owner: cn.han}
   - {t: "189-08", unit: han140.guiyang, owner: cn.han}
   - {t: "189-08", unit: han140.wuling, owner: cn.han}
@@ -173,6 +175,8 @@ changes:
   - {t: "190-01", unit: han140.nanyang, owner: cn.local, note: 南陽太守張咨}
   - {t: "190-01", unit: han140.nanjun, owner: cn.local}
   - {t: "190-01", unit: han140.jiangxia, owner: cn.local}
+  - {t: "190-01", unit: han140.xiangyang, owner: cn.local}
+  - {t: "190-01", unit: han140.jiangxia-n, owner: cn.local}
   - {t: "190-01", unit: han140.lingling, owner: cn.local}
   - {t: "190-01", unit: han140.guiyang, owner: cn.local}
   - {t: "190-01", unit: han140.wuling, owner: cn.local}
@@ -204,6 +208,8 @@ changes:
   - {t: "190-03", unit: han140.nanyang, owner: cn.yuan-shu, note: 孫堅殺張咨，袁術據南陽}
   - {t: "190-06", unit: han140.nanjun, owner: cn.liu-biao, note: 劉表單騎入宜城，平定荊州}
   - {t: "190-06", unit: han140.jiangxia, owner: cn.liu-biao}
+  - {t: "190-06", unit: han140.xiangyang, owner: cn.liu-biao, note: 劉表入宜城，後以襄陽為治所}
+  - {t: "190-06", unit: han140.jiangxia-n, owner: cn.liu-biao}
   - {t: "190-06", unit: han140.wuling, owner: cn.liu-biao}
   - {t: "190-06", unit: han140.lingling, owner: cn.liu-biao}
   - {t: "190-06", unit: han140.guiyang, owner: cn.liu-biao}
@@ -408,6 +414,8 @@ changes:
   - {t: "208-03", unit: han140.jiangxia, owner: [cn.liu-biao, cn.sun], event: cn.208-huang-zu}
   - {t: "208-05", unit: han140.jiangxia, owner: cn.liu-biao, note: 孫權擄掠人口後撤回，劉琦為江夏太守}
   - {t: "208-09", unit: han140.nanjun, owner: cn.cao, event: cn.208-cao-south}
+  - {t: "208-09", unit: han140.xiangyang, owner: cn.cao, event: cn.208-cao-south, note: 劉琮在襄陽投降；曹操隨即分南郡北部置襄陽郡}
+  - {t: "208-09", unit: han140.jiangxia-n, owner: cn.cao, event: cn.208-cao-south, note: 曹操以文聘為江夏太守，鎮守江夏北部（三國志·文聘傳）}
   - {t: "208-09", unit: han140.wuling, owner: cn.cao, event: cn.208-cao-south}
   - {t: "208-09", unit: han140.changsha, owner: cn.cao, event: cn.208-cao-south}
   - {t: "208-09", unit: han140.lingling, owner: cn.cao, event: cn.208-cao-south}
@@ -420,8 +428,8 @@ changes:
   - {t: "~209-02", unit: han140.changsha, owner: cn.liu-bei, event: cn.209-jingnan}
   - {t: "~209-02", unit: han140.guiyang, owner: cn.liu-bei, event: cn.209-jingnan}
   - {t: "~209-02", unit: han140.lingling, owner: cn.liu-bei, event: cn.209-jingnan}
-  - {t: "~209-12", unit: han140.nanjun, owner: cn.sun, event: cn.208-jiangling, note: 以江陵治所為準；襄陽仍由曹軍據守}
-  - {t: "~210-12", unit: han140.nanjun, owner: cn.liu-bei, event: cn.210-nanjun-transfer, note: 江陵一帶移交；襄陽一帶仍歸曹方}
+  - {t: "~209-12", unit: han140.nanjun, owner: cn.sun, event: cn.208-jiangling, note: 曹仁撤出江陵；北邊的襄陽郡仍由曹軍據守}
+  - {t: "~210-12", unit: han140.nanjun, owner: cn.liu-bei, event: cn.210-nanjun-transfer, note: 江陵一帶移交劉備}
   - {t: "~211-06", unit: han140.nanhai, owner: cn.sun, event: cn.211-jiaozhou, note: 東部由孫方派官管領；士氏仍掌交趾一帶}
   - {t: "~211-06", unit: han140.cangwu, owner: cn.sun, event: cn.211-jiaozhou, note: 東部由孫方派官管領；士氏仍掌交趾一帶}
   - {t: "~211-06", unit: han140.yulin, owner: cn.sun, event: cn.211-jiaozhou, note: 東部由孫方派官管領；士氏仍掌交趾一帶}
@@ -444,14 +452,16 @@ changes:
   - {t: "~214-07", unit: han140.longxi, owner: cn.cao, event: cn.214-longyou, note: 夏侯淵平隴右，按郡治粗略記錄}
   - {t: "~214-07", unit: han140.wudu, owner: cn.cao, event: cn.214-longyou, note: 夏侯淵平隴右，按郡治粗略記錄}
   - {t: "~215-01", unit: han140.jincheng, owner: cn.cao, event: cn.214-longyou, note: 韓遂退走後，主要城邑逐步納入曹方}
-  - {t: "~215-07", unit: han140.jiangxia, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉劃分；江夏北部仍有曹方據點}
-  - {t: "~215-07", unit: han140.changsha, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉劃分；江夏北部仍有曹方據點}
-  - {t: "~215-07", unit: han140.guiyang, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉劃分；江夏北部仍有曹方據點}
+  - {t: "~215-07", unit: han140.jiangxia, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉以湘水劃分荊州}
+  - {t: "~215-07", unit: han140.changsha, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉以湘水劃分荊州}
+  - {t: "~215-07", unit: han140.guiyang, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉以湘水劃分荊州}
   - {t: "215-07", unit: han140.hanzhong, owner: cn.cao, event: cn.215-zhang-lu, note: 曹軍入南鄭，張魯十一月方正式投降}
 
   # ═══ 219–238 漢中、荊州與三國鼎立 ═══
   - {t: "219-05", unit: han140.hanzhong, owner: cn.liu-bei, event: cn.219-hanzhong, note: 以南鄭一帶為準；東部上庸等地後續另有爭奪}
-  - {t: "219-11", unit: han140.nanjun, owner: cn.sun, event: cn.219-lu-meng-jingzhou, note: 江陵守將麋芳投降，襄陽仍歸曹軍}
+  - {t: "219-08", unit: han140.xiangyang, owner: [cn.cao, cn.liu-bei], event: cn.219-fancheng, note: 關羽圍曹仁於樊、呂常於襄陽}
+  - {t: "219-11", unit: han140.xiangyang, owner: cn.cao, event: cn.219-fancheng, note: 徐晃解圍，關羽撤走}
+  - {t: "219-11", unit: han140.nanjun, owner: cn.sun, event: cn.219-lu-meng-jingzhou, note: 江陵守將麋芳投降}
   - {t: "~219-12", unit: han140.wuling, owner: cn.sun, event: cn.219-lu-meng-jingzhou, note: 江陵失守後吳接管南面諸郡，移交月份推估}
   - {t: "~219-12", unit: han140.lingling, owner: cn.sun, event: cn.219-lu-meng-jingzhou, note: 江陵失守後吳接管南面諸郡，移交月份推估}
   - {t: "~220-08", unit: han140.wuwei, owner: cn.cao, event: cn.220-hexi, note: 河西走廊按治所近似，邊界不代表完整掌握草原}
@@ -541,6 +551,8 @@ changes:
   - {t: "265-12", unit: han140.donglai, owner: cn.jin, event: cn.265-jin-founded}
   - {t: "265-12", unit: han140.qi, owner: cn.jin, event: cn.265-jin-founded}
   - {t: "265-12", unit: han140.nanyang, owner: cn.jin, event: cn.265-jin-founded}
+  - {t: "265-12", unit: han140.xiangyang, owner: cn.jin, event: cn.265-jin-founded}
+  - {t: "265-12", unit: han140.jiangxia-n, owner: cn.jin, event: cn.265-jin-founded}
   - {t: "265-12", unit: han140.jiujiang, owner: cn.jin, event: cn.265-jin-founded}
   - {t: "265-12", unit: han140.hanzhong, owner: cn.jin, event: cn.265-jin-founded}
   - {t: "265-12", unit: han140.ba, owner: cn.jin, event: cn.265-jin-founded}
