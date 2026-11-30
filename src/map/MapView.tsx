@@ -454,7 +454,7 @@ function Routes({ data, t, events, S, polityById }: {
                   ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={M.ink} strokeWidth={1.6} strokeLinejoin="round" />
                   : <><rect x={-11} y={-11} width={22} height={22} rx={2} fill={color} stroke={M.ink} strokeWidth={1.6} />
                     <rect x={-8.5} y={-8.5} width={17} height={17} fill="none" stroke={M.gold} strokeOpacity={0.7} strokeWidth={0.9} />
-                    <text y={5} className="token-char">{p?.flag ?? ''}</text></>}
+                    <text y={5} className="token-char">{(p && identityAt(p, t).flag) ?? ''}</text></>}
               </g>
             )}
             {r.label && prog > 0.3 && (() => {

@@ -67,6 +67,20 @@ events:
     detail: 甘露五年五月曹髦死，六月曹奐即位，改元景元。此時魏的國號與版圖仍延續。
     sources: [三國志·三少帝紀, 資治通鑑·卷77]
 
+  - id: cn.263-lu-xing
+    type: politics
+    title: 呂興在交趾起事，改投魏國
+    start: "263-05"
+    end: "264-09"
+    place: cn.longbian
+    importance: 3
+    sides:
+      - {polity: cn.local, leaders: [呂興]}
+      - {polity: cn.sun, leaders: [孫休, 孫諝]}
+    kid: 吳國派到交趾的官員常強迫百姓做苦工，大家很不滿。當地官吏呂興起兵反抗，還派人到北方請魏國來接管，九真、日南也跟著響應。
+    detail: 《三嗣主傳》永安六年五月記呂興等反、殺太守孫諝，十月遣使如魏請太守及兵。《三少帝紀》咸熙元年九月詔書記九真、日南響應，魏封呂興為南中大將軍，策命未至，呂興已為部下所殺。是歲魏置交阯太守，此後由霍弋所遣楊稷、毛炅等鎮守。
+    sources: [三國志·三嗣主傳, 三國志·三少帝紀, 晉書·陶璜傳]
+
   - id: cn.263-wei-invades-shu
     type: battle
     title: 魏軍三路伐蜀
@@ -124,6 +138,23 @@ events:
     kid: 魏帝曹奐讓出皇位，司馬炎在雒陽建立晉朝。北方和原來的蜀漢地盤，都成了晉的領土。南邊的吳還在。
     detail: 《晉書》記於泰始元年農曆十二月。日期依本圖慣例用年號年對應西元年、保留史書月序；換成公曆實際日期已跨到 266 年初。
     sources: [晉書·武帝紀, 三國志·三少帝紀, 資治通鑑·卷79]
+
+  - id: cn.271-jiaozhi
+    type: siege
+    title: 吳軍收復交趾
+    start: "269-11"
+    end: "~271-10"
+    place: cn.longbian
+    importance: 2
+    sides:
+      - {polity: cn.sun, leaders: [陶璜, 虞汜, 薛珝]}
+      - {polity: cn.jin, leaders: [楊稷, 毛炅]}
+    winner: cn.sun
+    kid: 吳國派陶璜等將領，從陸路和海路兩邊南下。晉軍守了很久，城裡的糧食吃完了，吳軍終於拿回交趾，九真、日南也重新歸吳。
+    detail: 寶鼎三年吳遣劉俊、脩則攻交阯，為晉將毛炅所敗。建衡元年十一月，虞汜、薛珝、陶璜由荊州，李勗、徐存從建安海道，會於合浦再攻交阯。《三嗣主傳》記建衡三年「是歲」破交阯、九真日南皆還屬，未載確月，本圖以該年秋冬推估。
+    routes:
+      - {polity: cn.sun, kind: march, path: [cn.guangxin, cn.hepu-city, cn.longbian], start: "269-11", end: "~270-06", label: 經合浦南下}
+    sources: [三國志·三嗣主傳及裴注引漢晉春秋, 晉書·陶璜傳]
 
   - id: cn.272-xiling
     type: siege
