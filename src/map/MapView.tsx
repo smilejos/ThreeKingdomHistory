@@ -7,6 +7,7 @@ import { easeCubicInOut } from 'd3-ease';
 import { feature, mesh, merge, neighbors } from 'topojson-client';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { Defs, stripeId } from './Defs';
+import { M } from '../theme';
 import { smooth, partial, toPath, type XY } from './route';
 import {
   ownershipAt, ownershipKey, capitalAt, leaderAt, eventWindow, trackAt,
@@ -14,7 +15,9 @@ import {
 } from '../lib/state';
 
 type UnitProps = { id: string; name: string; zhou: string; seat: [number, number]; frontier: boolean };
-export type Geo = { units: Topology; base: Topology };
+/** 地形圖在 scale=1、translate=[0,0] 投影座標中的範圍（tools/build-relief.ts 產生） */
+export type Relief = { x0: number; y0: number; w: number; h: number };
+export type Geo = { units: Topology; base: Topology; relief: Relief };
 
 type Props = {
   data: Data;
@@ -62,6 +65,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     { type: 'MultiPoint', coordinates: [[101, 22.5], [124.5, 41.5], [101, 41.5], [124.5, 22.5]] } as GeoJSON.MultiPoint,
   ), [size]);
   const path = useMemo(() => geoPath(projection), [projection]);
+  const relief = useMemo(() => {
+    const s = projection.scale(), [tx, ty] = projection.translate(), r = geo.relief;
+    return { x: tx + s * r.x0, y: ty + s * r.y0, width: s * r.w, height: s * r.h };
+  }, [projection, geo]);
   const P = (c: [number, number]): XY => projection(c) as XY;
   const S = (c: [number, number]): XY => { const p = P(c); return [tf.applyX(p[0]), tf.applyY(p[1])]; };
 
@@ -243,36 +250,44 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   return (
     <div className="map-wrap">
       <svg ref={svgRef} width={size.w} height={size.h} className="map" onMouseLeave={() => setHover(null)}>
-        <Defs stripes={stripes} />
-        <rect width={size.w} height={size.h} fill="#A8D5E2" />
-        <rect width={size.w} height={size.h} fill="url(#waves)" />
+        <Defs stripes={stripes} k={tf.k} />
+        <rect width={size.w} height={size.h} fill="url(#sea-g)" />
 
         <g transform={tf.toString()}>
+          {/* 地形：海底深度 → 海紋 → 陸地高度色（以陸地輪廓裁切）*/}
+          <image href="./data/geo/relief-sea.jpg" {...relief} preserveAspectRatio="none" />
+          <rect {...relief} fill="url(#waves)" />
+          <path d={staticPaths.land} fill="none" stroke={M.coastGlow} strokeOpacity={0.4} strokeWidth={8 / k} strokeLinejoin="round" />
+          <clipPath id="land-clip"><path d={staticPaths.land} /></clipPath>
+          <path d={staticPaths.land} fill={M.land} />
+          <image href="./data/geo/relief-land.jpg" {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
           <g filter="url(#wobble)">
-            <path d={staticPaths.land} fill="#F1E4C3" stroke="#8C7556" strokeWidth={1.6 / k} />
             <g className="units">
               {unitPaths.map((u) => (
                 <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
-                  opacity={highlight && owners.get(u.id) !== highlight ? 0.35 : u.props.frontier ? 0.75 : 0.92}
+                  opacity={highlight && owners.get(u.id) !== highlight ? 0.3 : u.props.frontier ? 0.68 : 0.8}
                   onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
               ))}
             </g>
-            <path d={staticPaths.unitMesh} fill="none" stroke="#fff" strokeOpacity={0.7} strokeWidth={0.9 / k} strokeDasharray={`${3 / k} ${3 / k}`} />
-            <path d={staticPaths.lakes} fill="#A8D5E2" stroke="#6FA8BE" strokeWidth={0.8 / k} />
-            <path d={staticPaths.riversMinor} fill="none" stroke="#6FB2D2" strokeWidth={1.3 / k} strokeLinecap="round" strokeLinejoin="round" />
-            <path d={staticPaths.riversMajor} fill="none" stroke="#5AA3C8" strokeWidth={2.8 / k} strokeLinecap="round" strokeLinejoin="round" />
-            <path d={factionBorder} fill="none" stroke="#5B4330" strokeWidth={2.4 / k} strokeLinejoin="round" strokeLinecap="round" />
+          </g>
+          {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
+          <image href="./data/geo/relief-shade.jpg" {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
+            opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
+          <g filter="url(#wobble)" pointerEvents="none">
+            <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / k} />
+            <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />
+            <path d={staticPaths.lakes} fill={M.lake} stroke={M.lakeEdge} strokeWidth={0.8 / k} />
+            <path d={staticPaths.riversMinor} fill="none" stroke={M.riverMinor} strokeWidth={1.1 / k} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={staticPaths.riversMajor} fill="none" stroke={M.river} strokeWidth={2.4 / k} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />
+            <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />
           </g>
         </g>
 
         {/* ── 螢幕座標層（圖示不隨縮放變大）── */}
         <g className="decor" pointerEvents="none">
-          {data.decor.mountains.flatMap((m) => [m.at, ...(m.more ?? [])].map((c, i) => {
-            const [x, y] = S(c);
-            const s = (m.big ? 1.25 : 0.95) * Math.min(1.5, 0.75 + k * 0.25);
-            return <use key={m.name + i} href={m.big ? '#i-mountain-big' : '#i-mountain'} x={x - 20 * s} y={y - 16 * s} width={40 * s} height={32 * s} opacity={0.9} />;
-          }))}
-          {data.decor.mountains.map((m) => { const [x, y] = S(m.at); return k >= 1.8 || m.big ? <text key={m.name} x={x} y={y + 24} className="lbl-mountain">{m.name}</text> : null; })}
+          {/* 山勢由地形圖呈現，這裡只標山名 */}
+          {data.decor.mountains.map((m) => { const [x, y] = S(m.at); return k >= 1.8 || m.big ? <text key={m.name} x={x} y={y + 4} className="lbl-mountain">{m.name}</text> : null; })}
           {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
           {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
           {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
@@ -345,6 +360,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
         </g>
 
         <rect width={size.w} height={size.h} filter="url(#paper)" pointerEvents="none" />
+        <rect width={size.w} height={size.h} fill="url(#vignette)" pointerEvents="none" />
       </svg>
 
       {hover && (
@@ -366,17 +382,20 @@ function ownerText(o: Owner | undefined, m: Map<string, PolityC>) {
 const toMonth = (d: string) => { const [y, m] = d.replace('~', '').split('-').map(Number); return y * 12 + (m ? m - 1 : 0); };
 
 function Flag({ p, x, y, guest, leader, dim }: { p: PolityC; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
-  const dark = shade(p.color, -0.35);
+  const dark = shade(p.color, -0.5);
   return (
     <g transform={`translate(${x},${y})`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : 1}>
       <title>{p.name}{p.kid ? `：${p.kid}` : ''}</title>
-      <line x1={0} y1={6} x2={0} y2={-40} stroke="#6B4F3A" strokeWidth={3} strokeLinecap="round" />
-      <circle cx={0} cy={-41} r={2.6} fill="#F2B705" stroke="#6B4F3A" strokeWidth={1} />
-      <path d="M1.5 -38 h28 q-4 7 0 14 q4 7 0 13 h-28 Z" fill={p.color} stroke={dark} strokeWidth={2} strokeLinejoin="round"
+      <line x1={0} y1={6} x2={0} y2={-41} stroke={M.wood} strokeWidth={3} />
+      <path d="M0 -49 L2.6 -41 H-2.6 Z" fill={M.gold} stroke={M.goldDark} strokeWidth={0.8} strokeLinejoin="round" />
+      {/* 牙旗：方旗，飄揚側有牙邊 */}
+      <path d="M1.5 -40 h27 l3.5 3.5 -3.5 3.5 3.5 3.5 -3.5 3.5 3.5 3.5 -3.5 3.5 3.5 3.5 -3.5 3.5 h-27 Z"
+        fill={p.color} stroke={dark} strokeWidth={1.6} strokeLinejoin="round"
         strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
-      <text x={14.5} y={-18.5} className="flag-char">{p.flag}</text>
+      <rect x={4} y={-37.5} width={22} height={23} fill="none" stroke={M.cream} strokeOpacity={0.55} strokeWidth={1} />
+      <text x={15} y={-19.5} className="flag-char">{p.flag}</text>
       <g transform="translate(0, 18)">
-        <rect x={-leader.length * 7 - 6} y={-11} width={leader.length * 14 + 12} height={19} rx={9.5} fill="#FFFBF0" stroke={dark} strokeWidth={1.5} />
+        <rect x={-leader.length * 7 - 7} y={-11} width={leader.length * 14 + 14} height={20} rx={2} fill={M.ink} fillOpacity={0.88} stroke={M.gold} strokeOpacity={0.8} strokeWidth={1} />
         <text y={4} className="flag-name">{leader}</text>
       </g>
     </g>
@@ -384,12 +403,13 @@ function Flag({ p, x, y, guest, leader, dim }: { p: PolityC; x: number; y: numbe
 }
 
 function MiniFlag({ p, x, lean }: { p: PolityC; x: number; lean: number }) {
-  const dark = shade(p.color, -0.35);
+  const dark = shade(p.color, -0.5);
   return (
     <g transform={`translate(${x},0) rotate(${lean})`}>
-      <line x1={0} y1={8} x2={0} y2={-26} stroke="#6B4F3A" strokeWidth={2.4} strokeLinecap="round" />
-      <path d={lean < 0 ? 'M-1 -25 h-18 v15 h18 Z' : 'M1 -25 h18 v15 h-18 Z'} fill={p.color} stroke={dark} strokeWidth={1.6} />
-      <text x={lean < 0 ? -10 : 10} y={-13.5} className="flag-char small">{p.flag ?? '?'}</text>
+      <line x1={0} y1={8} x2={0} y2={-27} stroke={M.wood} strokeWidth={2.4} />
+      <path d="M0 -31 L1.8 -26 H-1.8 Z" fill={M.gold} />
+      <path d={lean < 0 ? 'M-1 -26 h-17 v17 h17 Z' : 'M1 -26 h17 v17 h-17 Z'} fill={p.color} stroke={dark} strokeWidth={1.4} />
+      <text x={lean < 0 ? -9.5 : 9.5} y={-13.5} className="flag-char small">{p.flag ?? '?'}</text>
     </g>
   );
 }
@@ -411,29 +431,31 @@ function Routes({ data, t, events, S, polityById }: {
         const { pts: drawn, head, angle } = partial(pts, prog);
         const p = polityById.get(r.polity);
         const color = p?.color ?? '#888';
-        const dark = shade(color, -0.3);
+        const light = shade(color, 0.25);
         const dash = r.kind === 'raid' ? '1 9' : r.kind === 'retreat' ? '9 7' : r.kind === 'migration' ? '14 6' : undefined;
         const w = r.kind === 'raid' ? 6 : 7;
         const d = toPath(drawn);
         const deg = (angle * 180) / Math.PI;
         return (
           <g key={`${e.id}-${i}`} opacity={r.kind === 'retreat' ? opacity * 0.85 : opacity}>
-            <path d={d} fill="none" stroke="#FFFBF0" strokeWidth={w + 5} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} opacity={0.95} />
-            <path d={d} fill="none" stroke={color} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
-            {r.kind === 'naval' && <path d={d} fill="none" stroke="#fff" strokeWidth={1.6} strokeDasharray="5 6" strokeLinecap="round" />}
+            <path d={d} fill="none" stroke={M.ink} strokeWidth={w + 4} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} opacity={0.8} />
+            <path d={d} fill="none" stroke={light} strokeWidth={w} strokeLinecap="round" strokeLinejoin="round" strokeDasharray={dash} />
+            {r.kind === 'naval' && <path d={d} fill="none" stroke={M.cream} strokeWidth={1.6} strokeDasharray="5 6" strokeLinecap="round" />}
             <g transform={`translate(${head[0]},${head[1]}) rotate(${deg})`}>
-              <path d="M8 0 L-8 -10 L-4 0 L-8 10 Z" fill={color} stroke={dark} strokeWidth={2} strokeLinejoin="round" />
+              <path d="M11 0 L-8 -12 L-3 0 L-8 12 Z" fill={light} stroke={M.ink} strokeWidth={2} strokeLinejoin="round" />
             </g>
             {prog < 1 && (
-              <g transform={`translate(${head[0]},${head[1] - 20})`}>
+              <g transform={`translate(${head[0]},${head[1] - 22})`} filter="url(#soft-shadow)">
                 {r.kind === 'naval'
-                  ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={dark} strokeWidth={1.6} strokeLinejoin="round" />
-                  : <><circle r={11} fill={color} stroke={dark} strokeWidth={2} /><text y={4.5} className="token-char">{p?.flag ?? ''}</text></>}
+                  ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={M.ink} strokeWidth={1.6} strokeLinejoin="round" />
+                  : <><rect x={-11} y={-11} width={22} height={22} rx={2} fill={color} stroke={M.ink} strokeWidth={1.6} />
+                    <rect x={-8.5} y={-8.5} width={17} height={17} fill="none" stroke={M.gold} strokeOpacity={0.7} strokeWidth={0.9} />
+                    <text y={5} className="token-char">{p?.flag ?? ''}</text></>}
               </g>
             )}
             {r.label && prog > 0.3 && (() => {
               const mid = drawn[Math.floor(drawn.length / 2)];
-              return <text x={mid[0]} y={mid[1] - 12} className="lbl-route" style={{ stroke: '#FFFBF0' }}>{r.label}</text>;
+              return <text x={mid[0]} y={mid[1] - 12} className="lbl-route">{r.label}</text>;
             })()}
           </g>
         );

@@ -8,6 +8,7 @@
     "build": "npm run data && tsc -b && vite build",
     "preview": "vite preview",
     "geo": "tsx tools/build-geo.ts",
+    "relief": "tsx tools/build-relief.ts",
     "data": "tsx tools/build-data.ts",
     "check": "tsx tools/build-data.ts --check"
   },
@@ -42,6 +43,7 @@
     "@types/topojson-specification": "^1.0.5",
     "@vitejs/plugin-react": "^4.3.4",
     "d3-delaunay": "^6.0.4",
+    "jpeg-js": "^0.4.4",
     "js-yaml": "^4.1.0",
     "polygon-clipping": "^0.15.7",
     "topojson-server": "^3.0.1",
