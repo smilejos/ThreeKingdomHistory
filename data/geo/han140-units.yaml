@@ -10,6 +10,15 @@
 #   anchors 屬縣，決定郡的形狀範圍；名稱可用 "甲|乙" 表示異寫
 #   frontier: true 表示東漢末已名存實亡的邊郡（地圖上淡化顯示）
 unit_set: han140
+# 地圖設定：這個單元集的郡界計算範圍、底圖與地形範圍、投影、預設視野。
+# 範圍一律 [minLon, minLat, maxLon, maxLat]。改了要重跑 npm run geo（與 npm run relief）。
+map:
+  projection: {parallels: [25, 45], center: 112}  # 等積圓錐投影：兩條標準緯線、中央經線
+  units_bbox: [88, 13, 132, 46]     # 郡界（Voronoi）計算範圍；也用來篩選河流、湖泊
+  units_lat: 32                     # Voronoi 的經度壓縮基準緯度（約為疆域中心）
+  base_bbox: [66, -4, 156, 60]      # 底圖（陸地輪廓）範圍；放大一些，避免畫面看到裁切直線
+  relief_bbox: [71, 4, 147, 56]     # 地形圖範圍；必須在 ETOPO 下載範圍（經 66–156、緯 -4–60）內
+  view: [101, 22.5, 124.5, 41.5]    # 進入時的預設視野
 zhou_bbox: # 用於縣名消歧義（minLon, minLat, maxLon, maxLat）
   司隸: [107, 33.3, 114.5, 36.6]
   豫州: [112.5, 32, 118.2, 35]

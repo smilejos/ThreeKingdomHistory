@@ -1,7 +1,7 @@
 /**
- * 產生地圖幾何：
- *   public/data/geo/base.json   底圖（陸地、湖泊、河流）
- *   public/data/geo/han140.json 東漢郡國單元（TopoJSON，共用邊界）
+ * 產生地圖幾何（每套單元集各一份，範圍等設定見 data/geo/<單元集>-units.yaml 的 map:）：
+ *   public/data/geo/<單元集>-base.json  底圖（陸地、湖泊、河流）
+ *   public/data/geo/<單元集>.json       郡國單元（TopoJSON，共用邊界）
  *
  * 郡界演算法（可替換，只要輸出同樣的 TopoJSON 物件即可）：
  *   1. 每個郡的「治所 + 屬縣」都是一個種子點
@@ -9,7 +9,9 @@
  *   3. 每個 Voronoi 格只保留種子點周圍半徑 R 內的部分（邊疆因此自然呈圓弧，人煙稀少處留白）
  *   4. 依郡合併，再與陸地取交集
  *
- * 用法： npm run geo   （需要 raw/ne 下的 Natural Earth 檔案，見 SKILL 說明）
+ * 用法： npm run geo            全部單元集
+ *       npm run geo -- han140  只做指定的單元集
+ *   （需要 raw/ne 下的 Natural Earth 檔案：bash tools/fetch-raw.sh）
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -18,11 +20,12 @@ import { Delaunay } from 'd3-delaunay';
 import polygonClipping, { type MultiPolygon, type Polygon, type Ring } from 'polygon-clipping';
 import { topology } from 'topojson-server';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
+import { ROOT, unitSetMap, unitSetsFromArgs } from './unit-sets';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
-const BBOX: [number, number, number, number] = [88, 13, 132, 46]; // Voronoi 範圍
-const LAND_BBOX: [number, number, number, number] = [66, -4, 156, 60]; // 底圖範圍（放大，避免畫面上看到裁切直線）
-const KX = Math.cos((32 * Math.PI) / 180); // 經度壓縮，讓 Voronoi 在 32°N 附近近似等距
+type BBox = [number, number, number, number];
+let BBOX: BBox; // Voronoi 範圍（map.units_bbox）
+let LAND_BBOX: BBox; // 底圖範圍（map.base_bbox）
+let KX: number; // 經度壓縮，讓 Voronoi 在 map.units_lat 附近近似等距
 const RADIUS = 1.15; // 度，種子點的影響半徑
 
 type Pt = { coord: [number, number]; conf?: string; src?: string };
@@ -63,9 +66,19 @@ function landInBbox(file: string): MultiPolygon {
 }
 
 function main() {
-  const unitsDoc = readYaml<{ units: Unit[] }>('data/geo/han140-units.yaml');
-  const auto = readYaml<{ points: Record<string, Pt> }>('data/geo/han140-points.yaml').points;
-  const manual = readYaml<{ points: Record<string, Pt> }>('data/geo/han140-points-manual.yaml').points;
+  for (const id of unitSetsFromArgs()) buildUnitSet(id);
+}
+
+function buildUnitSet(set: string) {
+  console.log(`\n── ${set} ──`);
+  const cfg = unitSetMap(set);
+  BBOX = cfg.units_bbox;
+  LAND_BBOX = cfg.base_bbox;
+  KX = Math.cos((cfg.units_lat * Math.PI) / 180);
+  const unitsDoc = readYaml<{ units: Unit[] }>(`data/geo/${set}-units.yaml`);
+  const auto = readYaml<{ points: Record<string, Pt> }>(`data/geo/${set}-points.yaml`).points;
+  const manualFile = `data/geo/${set}-points-manual.yaml`;
+  const manual = fs.existsSync(path.join(ROOT, manualFile)) ? readYaml<{ points: Record<string, Pt> }>(manualFile).points : {};
   const lookup = (zhou: string, raw: string): Pt | undefined => {
     for (const alt of raw.split('|')) {
       const k = `${zhou}/${alt}`;
@@ -141,7 +154,7 @@ function main() {
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let unitsTopo: any = topology({ units: { type: 'FeatureCollection', features } as GeoJSON.FeatureCollection }, 1e5);
   unitsTopo = simplify(presimplify(unitsTopo), quantile(presimplify(unitsTopo), 0.35));
-  write('public/data/geo/han140.json', unitsTopo);
+  write(`public/data/geo/${set}.json`, unitsTopo);
 
   // 5. 底圖：陸地、湖泊、河流
   const lakes = filterLakes();
@@ -153,7 +166,7 @@ function main() {
     rivers,
   } as never, 1e5);
   baseTopo = simplify(presimplify(baseTopo), quantile(presimplify(baseTopo), 0.5));
-  write('public/data/geo/base.json', baseTopo);
+  write(`public/data/geo/${set}-base.json`, baseTopo);
 
   console.log(`units: ${features.length}/${unitsDoc.units.length}, seeds: ${uniq.length}`);
   if (warnings.length) console.log('\n' + warnings.join('\n'));

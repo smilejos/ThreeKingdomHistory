@@ -17,6 +17,7 @@ import {
   Place, Polity, TerritoryChange, Event, Era, Track, Region, Civilization, Period, toT, toYear,
   type CompiledData, type PlaceT, type WorldData,
 } from '../src/data/schema';
+import { unitSetMap } from './unit-sets';
 
 const ROOT = path.resolve(import.meta.dirname, '..');
 const CHECK_ONLY = process.argv.includes('--check');
@@ -65,7 +66,7 @@ function main() {
 
 function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number] {
   const meta = load(`${dir}/meta.yaml`) as {
-    title: string; unit_set: string; start: string; end: string; eras: unknown[]; decor?: string;
+    title: string; unit_set: string; start: string; end: string; eras: unknown[];
   };
   const T0 = toT(meta.start), T1 = toT(meta.end);
   const unitsDoc = load(`data/geo/${meta.unit_set}-units.yaml`) as { units: { id: string; name: string; frontier?: boolean }[] };
@@ -212,10 +213,15 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   tracksOut.forEach((t) => t.points.forEach((p) => used.add(p.place)));
   const placesOut = allPlaces.filter((p) => used.has(p.id) || p.tier <= 2);
 
-  const decor = load(`data/geo/${meta.decor ?? 'decor-cn'}.yaml`) as CompiledData['decor'];
+  const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
+  let map: CompiledData['meta']['map'] = { parallels: [25, 45], center: 112, view: [101, 22.5, 124.5, 41.5] };
+  try {
+    const m = unitSetMap(meta.unit_set);
+    map = { parallels: m.projection.parallels, center: m.projection.center, view: m.view };
+  } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, start: T0, end: T1, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,

@@ -48,7 +48,8 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
 ```
 data/                 史實資料（YAML）→ 規範見 history-data SKILL
   places/cn.yaml        地點（跨時代共用）
-  geo/                  郡國單元、縣治座標、插畫裝飾（山、民族、海、河名）
+  geo/                  一個朝代一套單元集，檔名都以單元集開頭：<單元集>-units.yaml（郡國單元＋map: 地圖設定）、
+                        -points(-manual).yaml（縣治座標）、-decor.yaml（插畫裝飾：山、民族、海、河名）
   eras/han-end/         一個時代一個資料夾：meta、polities、territory、events/、tracks
   world/                世界地圖：地區入口 regions、古代文明 civilizations
   timelines/cn.yaml     地區年代線（朝代清單，`era:` 連到可播放的時間軸）
@@ -67,13 +68,14 @@ src/
   lib/route.ts          useRoute（hash 路由）、href、useDocTitle
   pages/WorldPage.tsx   世界地圖（Natural Earth 投影、古文明、地區入口牌）
   pages/RegionPage.tsx  地區年代線（縱軸）
-  pages/EraPage.tsx     朝代時間軸：載入資料、播放迴圈（requestAnimationFrame）、返回鈕
+  pages/EraPage.tsx     朝代時間軸：載入資料（再依 meta.unitSet 載入該單元集的郡界、底圖、地形）、播放迴圈、返回鈕
 tools/
   build-data.ts         驗證＋編譯 data/eras/* → public/data/<era>.json
-  build-geo.ts          縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → public/data/geo/*.json（TopoJSON）
+  unit-sets.ts          單元集共用：列出所有單元集、讀取並驗證 map: 設定、解析命令列指定的單元集
+  build-geo.ts          每套單元集：縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → <單元集>.json、<單元集>-base.json（TopoJSON）
   resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/han140-points.yaml
   build-world.ts        Natural Earth 50m 陸地＋古文明河流 → public/data/geo/world.json（npm run world）
-  build-relief.ts       ETOPO 高度 → 投影後的地形圖 public/data/geo/relief-{land,sea,shade}.jpg＋relief.json
+  build-relief.ts       每套單元集：ETOPO 高度 → 投影後的地形圖 <單元集>-relief-{land,sea,shade}.jpg＋<單元集>-relief.json
   fetch-raw.sh          下載 Natural Earth、CHGIS、ETOPO 2022 到 raw/（不進版控）
 public/data/geo/      郡界與底圖幾何（**進版控**，因為重建需要 raw/）
 public/data/*.json    編譯後史實資料（**不進版控**，建置時產生）
@@ -95,8 +97,8 @@ npm run dev          # http://localhost:5173
 npm run check        # 只驗證史實資料（改資料後必跑）
 npx tsc -b           # 型別檢查（改程式後必跑）
 npm run build        # 驗證 + 編譯資料 + 打包 dist/
-bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
-bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、範圍或投影才需要
+bash tools/fetch-raw.sh && npm run geo     # 只有改了 data/geo/ 才需要；npm run geo -- han140 只做一套
+bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、map: 的範圍或投影才需要；同樣可指定單元集
 bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（陸地簡化程度、河流）才需要
 ```
 
@@ -128,9 +130,9 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 - 郡界是演算法近似（Voronoi），不是考證界線；個別屬縣座標錯誤會讓郡形狀怪異（修法見 history-data §9）。
 - 所有史實資料為初稿（`status: draft`），尚未覆核；`conf: low` 座標需優先查證。
 - 河流用現代河道（Natural Earth），東漢黃河下游與今大致相近，但淮河、海岸線有差異。
-- 地形圖每像素約 2.5 km，放大 4 倍以上會變柔；投影參數（parallels、rotate）若改，必須重跑 `npm run relief`。
+- 地形圖每像素約 2.5 km（han140），放大 4 倍以上會變柔；單元集的 `map:` 投影或範圍若改，必須重跑 `npm run geo` 與 `npm run relief`。
+- ETOPO 只下載經度 66–156、緯度 −4–60；單元集的 `relief_bbox` 超出時 `npm run relief` 會報錯，要先擴充 `tools/fetch-raw.sh` 與 `build-relief.ts` 的格網常數（例如唐、元的西域）。
 - 未做手機版排版。
-- **尚未支援多套單元集**：朝代時間軸固定載入 `han140` 郡界與中國地形圖（`src/pages/EraPage.tsx:25`），`tools/build-geo.ts` 也寫死讀 `han140-*.yaml`；`tools/build-data.ts` 已依 `meta.unit_set` 驗證。開東漢以外的朝代前必須先完成 §10 的前置工作 A。
 - 世界地圖的古文明標籤在地中海一帶較擠（古羅馬、古希臘、兩河流域），用 `side` 調整。
 
 ## 8. 未來方向（使用者提過，尚未決定做法）
@@ -154,11 +156,11 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 
 新 session 會自動讀 `CLAUDE.md` → 本檔與 history-data，所以格式規範不必重講；本節講**順序、分工與卡點**。
 
-### 10.1 前置工作（一次性，未完成前只能做東漢）
+### 10.1 前置工作（一次性，B 未決定前只能做東漢）
 
 | | 工作 | 狀態 |
 |---|---|---|
-| A | **程式支援多套單元集**：`EraPage` 依 `meta.unit_set` 載入 `geo/<單元集>.json`；`build-geo` 可指定單元集產生 `public/data/geo/<單元集>.json`；地形圖（`build-relief`）的範圍與投影由單元集決定，輸出各自的檔案（例如 `relief-<單元集>-*.jpg`）。改完 `han-end` 畫面要和改前一模一樣。 | 未完成 |
+| A | **程式支援多套單元集**：郡界、底圖、地形圖、投影、預設視野、插畫裝飾都依 `meta.unit_set` 決定（設定在 `<單元集>-units.yaml` 的 `map:`，見 10.2）。han140 重新產生的檔案與改前逐位元組相同，畫面一致；已用假單元集驗證可切換。 | ✅ 2026-12-01 完成 |
 | B | **新單元集的縣治座標來源**：CHGIS 授權未解決（§6），使用者決定要申請授權、改用其他來源，或其他做法之前，不要用 CHGIS 建新的單元集。 | 待使用者決定 |
 
 ### 10.2 單元集規則
@@ -167,6 +169,14 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 - 單位層級原則上用「郡」或同級（州郡縣制的郡、唐的州）；層級不同時先跟使用者討論。
 - 一個時代資料夾只用一套單元集（`meta.unit_set`）；同一朝代的多個時代資料夾共用同一套。年代線上掛在某朝代的時間軸，就用那個朝代的單元集（`han-end` 189–280 掛在東漢 → `han140`）。
 - 地形範圍、投影跟著單元集：只涵蓋該朝疆域加適當邊界，不要每代都畫全亞洲。
+- 一套單元集的檔案（全部以單元集名稱開頭）：
+  | 檔案 | 內容 |
+  |---|---|
+  | `data/geo/<單元集>-units.yaml` | 郡國單元＋`map:` 地圖設定（照抄 `han140-units.yaml` 的 `map:` 再改） |
+  | `data/geo/<單元集>-points.yaml`、`-points-manual.yaml`（選填） | 縣治座標 |
+  | `data/geo/<單元集>-decor.yaml` | 插畫裝飾：該朝的山、周邊民族、海、河名 |
+  | `public/data/geo/<單元集>.json`、`-base.json`、`-relief*.{jpg,json}` | `npm run geo -- <單元集>`、`npm run relief -- <單元集>` 產生，進版控（每套約 2 MB） |
+- `map:` 欄位：`projection`（`parallels` 兩條標準緯線、`center` 中央經線，取疆域中央）、`units_bbox`（郡界計算範圍）、`units_lat`（約疆域中心緯度）、`base_bbox`（陸地輪廓範圍，比疆域大一圈）、`relief_bbox`（地形圖範圍，須在 ETOPO 下載範圍內）、`view`（進入時的預設視野）。格式錯誤 `npm run check` 會報錯。
 - 已建立的單元集不要為了別的朝代改動；朝代內長期分治的切分見 history-data §9。
 
 ### 10.3 每個朝代的步驟
@@ -174,9 +184,9 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 0. **開自己的分支／worktree**（例如 `claude --worktree`）。推到 `main` 會直接部署，不要多個 session 同時在 `main` 上改。
 1. **先討論、再動手**（使用者偏好先深度討論），跟使用者確認：
    - 起訖年月、年代線掛在哪一格（`data/timelines/cn.yaml`）、進入時從哪個月開始（`from`）。
-   - 單元集：用哪部地理志、哪一年（東漢以外要先完成 10.1 A、B）。
+   - 單元集：用哪部地理志、哪一年（東漢以外要先決定 10.1 B）。
    - 勢力清單與顏色、importance 1 事件候選（約 15–25 個）。
-2. **建單元集**（新朝代才需要）：`data/geo/<單元集>-units.yaml` ＋ 座標檔 → `npm run geo`，逐條看「屬縣距治所過遠」警告，在瀏覽器確認郡的形狀。
+2. **建單元集**（新朝代才需要）：`<單元集>-units.yaml`（含 `map:`）＋座標檔＋`-decor.yaml` → `npm run geo -- <單元集>`、`npm run relief -- <單元集>`，逐條看「屬縣距治所過遠」警告，在瀏覽器確認郡的形狀、預設視野與地形範圍。
 3. **建時代資料夾** `data/eras/<代號>/`：meta（含年號表）、polities、territory、events/、tracks。
 4. **先寫起點版圖**（每個單元一筆）→ `npm run check` 通過。
 5. **按年份往後補**版圖變更與事件，每段做完就 `npm run check`。
@@ -185,16 +195,14 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 
 ### 10.4 多個 session 平行時
 
-- 一個 session 負責一個朝代；改程式（10.1 A）的 session 單獨做，先合併，資料 session 再從新的 `main` 開分支。
-- 共用檔案**只新增、不改別人的**：`data/places/cn.yaml`（ID 不改名；新增前 grep 是否重複）、`data/timelines/cn.yaml`（只改自己那一格）、`data/geo/decor-cn.yaml`。合併衝突時通常兩邊都保留。
+- 一個 session 負責一個朝代；要改程式的 session 單獨做，先合併，資料 session 再從新的 `main` 開分支。
+- 共用檔案**只新增、不改別人的**：`data/places/cn.yaml`（ID 不改名；新增前 grep 是否重複）、`data/timelines/cn.yaml`（只改自己那一格）。單元集與裝飾檔各朝代各自一份，不會互相衝突。合併衝突時通常兩邊都保留。
 - 勢力 ID 跨朝代共用命名空間 `cn.`，新勢力先 grep 其他時代有沒有同 ID。
 
 ### 10.5 開場提示範本
 
 把 `<…>` 換掉後貼給新 session：
 
-- **前置工作 A（程式）**
-  > 讀 project-guide §10。做 10.1 A：讓郡界、地形範圍、投影依各時代的 `meta.unit_set` 決定，不再寫死 han140。先提方案給我看，改完確認 han-end 畫面跟原本一樣。
 - **東漢前段（不需前置工作）**
   > 讀 project-guide §10 和 history-data。我要做東漢 <25–189> 年（<光武中興到董卓進京前>），單元集用 han140。先跟我討論：延伸 han-end 還是另開時代資料夾、起點版圖、勢力清單、importance 1 事件候選，確認後再動手。
 - **其他朝代**

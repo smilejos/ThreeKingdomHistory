@@ -22,10 +22,15 @@ export function EraPage({ region, period }: { region: Region; period: Period }) 
 
   useEffect(() => {
     const get = (p: string) => fetch(`./data/${p}`).then((r) => { if (!r.ok) throw new Error(`${p} ${r.status}`); return r.json(); });
-    Promise.all([get(`${period.era}.json`), get('geo/han140.json'), get('geo/base.json'), get('geo/relief.json')])
-      .then(([d, units, base, relief]: [Data, Geo['units'], Geo['base'], Geo['relief']]) => {
-        setData({ ...d, polities: d.polities.map((p) => ({ ...p, color: themeColor(p.color) })) });
-        setGeo({ units, base, relief });
+    // 先讀時代資料，才知道要用哪一套單元集（郡界、底圖、地形圖）
+    get(`${period.era}.json`)
+      .then((d: Data) => {
+        const set = d.meta.unitSet;
+        return Promise.all([get(`geo/${set}.json`), get(`geo/${set}-base.json`), get(`geo/${set}-relief.json`)])
+          .then(([units, base, relief]: [Geo['units'], Geo['base'], Geo['relief']]) => {
+            setData({ ...d, polities: d.polities.map((p) => ({ ...p, color: themeColor(p.color) })) });
+            setGeo({ set, units, base, relief });
+          });
       })
       .catch((e) => setErr(String(e)));
   }, [period.era]);

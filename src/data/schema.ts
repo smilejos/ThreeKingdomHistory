@@ -138,9 +138,24 @@ export function toT(d: string): number {
   return y * 12 + mo + day;
 }
 
+const BBox = z.tuple([z.number(), z.number(), z.number(), z.number()])
+  .refine(([x0, y0, x1, y1]) => x0 < x1 && y0 < y1, '範圍應為 [minLon, minLat, maxLon, maxLat]');
+/** 單元集的地圖設定（data/geo/<單元集>-units.yaml 的 map:） */
+export const UnitSetMap = z.object({
+  projection: z.object({ parallels: z.tuple([z.number(), z.number()]), center: z.number() }),
+  units_bbox: BBox,
+  units_lat: z.number(),
+  base_bbox: BBox,
+  relief_bbox: BBox,
+  view: BBox,
+});
+export type UnitSetMapT = z.infer<typeof UnitSetMap>;
+/** 前端需要的地圖設定 */
+export type MapMeta = { parallels: [number, number]; center: number; view: [number, number, number, number] };
+
 /** 編譯後輸出給前端的資料 */
 export type CompiledData = {
-  meta: { title: string; unitSet: string; start: number; end: number; generated: string };
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];

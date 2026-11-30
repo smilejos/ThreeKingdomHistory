@@ -17,7 +17,8 @@ import {
 type UnitProps = { id: string; name: string; zhou: string; seat: [number, number]; frontier: boolean };
 /** 地形圖在 scale=1、translate=[0,0] 投影座標中的範圍（tools/build-relief.ts 產生） */
 export type Relief = { x0: number; y0: number; w: number; h: number };
-export type Geo = { units: Topology; base: Topology; relief: Relief };
+/** 一套單元集的幾何：郡界、底圖、地形圖範圍（檔名皆以單元集名稱開頭） */
+export type Geo = { set: string; units: Topology; base: Topology; relief: Relief };
 
 type Props = {
   data: Data;
@@ -59,11 +60,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     rivers: feature(geo.base, geo.base.objects.rivers) as unknown as GeoJSON.FeatureCollection<GeoJSON.Geometry, { rank: number }>,
   }), [geo]);
 
-  // 預設視野：中原為主（敦煌、日南等邊郡可拖曳查看）
-  const projection: GeoProjection = useMemo(() => geoConicEqualArea().parallels([25, 45]).rotate([-112, 0]).fitExtent(
+  // 投影與預設視野由單元集的 map: 設定決定（邊郡可拖曳查看）
+  const { parallels, center, view: [vx0, vy0, vx1, vy1] } = data.meta.map;
+  const projection: GeoProjection = useMemo(() => geoConicEqualArea().parallels(parallels).rotate([-center, 0]).fitExtent(
     [[MARGIN.left + 200, MARGIN.top], [size.w - MARGIN.right - 40, size.h - MARGIN.bottom]],
-    { type: 'MultiPoint', coordinates: [[101, 22.5], [124.5, 41.5], [101, 41.5], [124.5, 22.5]] } as GeoJSON.MultiPoint,
-  ), [size]);
+    { type: 'MultiPoint', coordinates: [[vx0, vy0], [vx1, vy1], [vx0, vy1], [vx1, vy0]] } as GeoJSON.MultiPoint,
+  ), [size, parallels[0], parallels[1], center, vx0, vy0, vx1, vy1]);
   const path = useMemo(() => geoPath(projection), [projection]);
   const relief = useMemo(() => {
     const s = projection.scale(), [tx, ty] = projection.translate(), r = geo.relief;
@@ -255,12 +257,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
         <g transform={tf.toString()}>
           {/* 地形：海底深度 → 海紋 → 陸地高度色（以陸地輪廓裁切）*/}
-          <image href="./data/geo/relief-sea.jpg" {...relief} preserveAspectRatio="none" />
+          <image href={`./data/geo/${geo.set}-relief-sea.jpg`} {...relief} preserveAspectRatio="none" />
           <rect {...relief} fill="url(#waves)" />
           <path d={staticPaths.land} fill="none" stroke={M.coastGlow} strokeOpacity={0.4} strokeWidth={8 / k} strokeLinejoin="round" />
           <clipPath id="land-clip"><path d={staticPaths.land} /></clipPath>
           <path d={staticPaths.land} fill={M.land} />
-          <image href="./data/geo/relief-land.jpg" {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
+          <image href={`./data/geo/${geo.set}-relief-land.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
           <g filter="url(#wobble)">
             <g className="units">
               {unitPaths.map((u) => (
@@ -271,7 +273,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
             </g>
           </g>
           {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
-          <image href="./data/geo/relief-shade.jpg" {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
+          <image href={`./data/geo/${geo.set}-relief-shade.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
             opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
           <g filter="url(#wobble)" pointerEvents="none">
             <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / k} />

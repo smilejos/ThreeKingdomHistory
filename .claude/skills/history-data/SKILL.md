@@ -22,10 +22,11 @@ description: 整理、新增、修正或覆核互動歷史地圖的史實資料�
 data/
   places/cn.yaml                 地點（跨時代共用）：城池、關隘、渡口、古戰場
   geo/
-    han140-units.yaml            郡國單元：治所＋屬縣（決定郡的形狀）；一個朝代一套 <單元集>-units.yaml
+                                 一個朝代一套單元集，檔名以單元集開頭（東漢＝han140）：
+    han140-units.yaml            郡國單元：治所＋屬縣（決定郡的形狀）＋ map: 地圖設定（投影、範圍、預設視野）
     han140-points.yaml           縣治座標（工具產生，可手改 → src: manual）
     han140-points-manual.yaml    手動補的縣治座標（優先）
-    decor-cn.yaml                插畫裝飾：山、民族、海、河名（不影響史實）
+    han140-decor.yaml            插畫裝飾：山、民族、海、河名（不影響史實）
   eras/han-end/                  一個「時代」一個資料夾
     meta.yaml                    標題、時間範圍、年號
     polities.yaml                勢力
@@ -38,7 +39,8 @@ data/
   timelines/cn.yaml              地區年代線：朝代清單（檔名 = 地區 id）
 src/data/schema.ts               資料 schema（zod），欄位以這裡為準
 tools/build-data.ts              驗證＋編譯 → public/data/<era>.json、public/data/world.json
-tools/build-geo.ts               產生郡界幾何 → public/data/geo/*.json
+tools/build-geo.ts               產生郡界幾何 → public/data/geo/<單元集>.json、<單元集>-base.json
+tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>-relief*
 ```
 
 ## 2. 工作流程（每次都要做）
@@ -49,7 +51,7 @@ tools/build-geo.ts               產生郡界幾何 → public/data/geo/*.json
 4. 視覺確認：`npm run dev`，拖時間軸到你改的時間點看一眼（版圖顏色、旗子、路線是否合理）。
 5. 回報時列出：改了哪些檔、依據哪些出處、還有哪些不確定之處。
 
-改了 `data/geo/han140-units.yaml` 或座標檔時，還要先執行 `bash tools/fetch-raw.sh`（第一次）與 `npm run geo` 重建幾何，再 `npm run check`。
+改了 `data/geo/<單元集>-units.yaml` 或座標檔時，還要先執行 `bash tools/fetch-raw.sh`（第一次）與 `npm run geo -- <單元集>` 重建幾何，再 `npm run check`；改了 `map:` 的投影或 `relief_bbox` 還要 `npm run relief -- <單元集>`。
 
 ---
 
@@ -251,7 +253,7 @@ routes:
 2. 決定單元集：同朝代沿用該朝的單元集；新朝代建立自己的單元集（見第 9 節、project-guide §10.2）。
 3. 先寫**起點版圖**（每個郡一筆），`npm run check` 通過後，再按年份往後加變更與事件。
 4. 在 `data/timelines/<地區>.yaml` 對應的朝代加上 `era: <新代號>`，入口就會出現（見 8.5 節）。
-5. 東漢以外的朝代：前端目前固定用 `han140` 郡界與中國地形圖，要先完成 project-guide §10.1 的前置工作（程式支援多套單元集、座標來源）。
+5. 新單元集要有 `map:` 設定與 `<單元集>-decor.yaml`，前端會自動依 `meta.unit_set` 載入（見 project-guide §10.2）。縣治座標來源須先依 project-guide §10.1 B 決定。
 
 ## 12. 交付前檢查表
 

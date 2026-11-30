@@ -1,26 +1,28 @@
 /**
- * 產生地形底圖（已投影成與前端相同的 geoConicEqualArea）：
- *   public/data/geo/relief-land.jpg   陸地高度色（平原淺古紙 → 高山深赭）
- *   public/data/geo/relief-sea.jpg    海底深度色（近岸淺 → 遠洋深）
- *   public/data/geo/relief-shade.jpg  地形陰影（灰階，前端以 multiply 疊在勢力顏色上；白色 = 不變）
- *   public/data/geo/relief.json       圖片在「scale=1、translate=[0,0]」投影座標中的範圍
+ * 產生地形底圖（每套單元集各一份；範圍與投影見 data/geo/<單元集>-units.yaml 的 map:，
+ * 已投影成與前端相同的 geoConicEqualArea）：
+ *   public/data/geo/<單元集>-relief-land.jpg   陸地高度色（平原淺古紙 → 高山深赭）
+ *   public/data/geo/<單元集>-relief-sea.jpg    海底深度色（近岸淺 → 遠洋深）
+ *   public/data/geo/<單元集>-relief-shade.jpg  地形陰影（灰階，前端以 multiply 疊在勢力顏色上；白色 = 不變）
+ *   public/data/geo/<單元集>-relief.json       圖片在「scale=1、translate=[0,0]」投影座標中的範圍
  *
  * 前端放置：x = translate[0] + scale * x0，寬 = scale * w（y 同理）。
  * 來源：ETOPO 2022 1 弧分（NOAA NCEI，公有領域），由 tools/fetch-raw.sh 下載到 raw/etopo。
- * 用法： npm run relief
+ * 用法： npm run relief            全部單元集
+ *       npm run relief -- han140  只做指定的單元集
  */
 import fs from 'node:fs';
 import path from 'node:path';
 import { geoConicEqualArea } from 'd3-geo';
 import jpeg from 'jpeg-js';
+import { ROOT, unitSetMap, unitSetsFromArgs } from './unit-sets';
 
-const ROOT = path.resolve(import.meta.dirname, '..');
 const OUT = path.join(ROOT, 'public/data/geo');
 
 // 原始格網（與 fetch-raw.sh 一致）：緯度索引 5160 起、共 4×960 列；經度索引 14760 起、共 5400 欄
 const LAT0 = 5160, LON0 = 14760, ROWS = 3840, COLS = 5400;
-// 圖片涵蓋範圍（經緯度）；範圍外前端以純色陸地／海洋補底
-const REGION = { w: 71, e: 147, s: 4, n: 56 };
+// 下載範圍（經緯度）；各單元集的 map.relief_bbox 必須在這之內，否則要先擴充 fetch-raw.sh 與上面的格網常數
+const DEM = { w: 66, s: -4, e: 156, n: 60 };
 const SHADE_W = 3600; // 陰影圖寬度（像素）；色圖用一半解析度
 const Z_FACTOR = 7; // 地形誇張倍率（全國尺度下山勢才看得出來）
 const EARTH_R = 6371008.8;
@@ -83,7 +85,27 @@ function writeJpeg(file: string, w: number, h: number, px: (x: number, y: number
 }
 
 function main() {
-  const proj = geoConicEqualArea().parallels([25, 45]).rotate([-112, 0]).scale(1).translate([0, 0]).precision(0);
+  const sets = unitSetsFromArgs();
+  const cfgs = sets.map((id) => {
+    const cfg = unitSetMap(id);
+    const [w, s, e, n] = cfg.relief_bbox;
+    if (w < DEM.w || s < DEM.s || e > DEM.e || n > DEM.n) {
+      throw new Error(`${id} 的 map.relief_bbox [${cfg.relief_bbox}] 超出 ETOPO 下載範圍 [${DEM.w}, ${DEM.s}, ${DEM.e}, ${DEM.n}]：請先擴充 tools/fetch-raw.sh 與 build-relief.ts 的格網常數`);
+    }
+    return { id, cfg };
+  });
+  console.log('讀取 ETOPO…');
+  const sample = sampler(readDem());
+  for (const { id, cfg } of cfgs) buildRelief(id, cfg, sample);
+  console.log('完成');
+}
+
+function buildRelief(set: string, cfg: ReturnType<typeof unitSetMap>, sample: ReturnType<typeof sampler>) {
+  console.log(`\n── ${set} ──`);
+  const b = cfg.relief_bbox;
+  const REGION = { w: b[0], s: b[1], e: b[2], n: b[3] };
+  const { parallels, center } = cfg.projection;
+  const proj = geoConicEqualArea().parallels(parallels).rotate([-center, 0]).scale(1).translate([0, 0]).precision(0);
   // 範圍：投影區域邊界取樣
   let [x0, y0, x1, y1] = [Infinity, Infinity, -Infinity, -Infinity];
   for (let t = 0; t <= 1; t += 0.01) for (const [lon, lat] of [
@@ -97,8 +119,6 @@ function main() {
   const step = (x1 - x0) / W; // 每像素的投影單位（= 弧度）
   console.log(`範圍 ${x0.toFixed(4)},${y0.toFixed(4)} – ${x1.toFixed(4)},${y1.toFixed(4)}；每像素 ${(step * EARTH_R / 1000).toFixed(2)} km`);
 
-  console.log('讀取 ETOPO…');
-  const sample = sampler(readDem());
   console.log('重投影…');
   const elev = new Float32Array(W * H);
   for (let y = 0; y < H; y++) for (let x = 0; x < W; x++) {
@@ -131,7 +151,7 @@ function main() {
 
   fs.mkdirSync(OUT, { recursive: true });
   console.log('輸出圖片…');
-  writeJpeg('relief-shade.jpg', W, H, (x, y) => {
+  writeJpeg(`${set}-relief-shade.jpg`, W, H, (x, y) => {
     const s = shadeAt(x, y);
     // 平地 ≈ 0.97，向光面最亮到 1，背光面最暗到 ~0.35
     const g = Math.round(255 * Math.max(0.35, Math.min(1, 0.97 + (s - 1) * 1.1)));
@@ -144,15 +164,14 @@ function main() {
     const a = E(2 * x, 2 * y), b = E(2 * x + 1, 2 * y), c = E(2 * x, 2 * y + 1), d = E(2 * x + 1, 2 * y + 1);
     return (a + b + c + d) / 4;
   };
-  writeJpeg('relief-land.jpg', w2, h2, (x, y) => ramp(LAND, Math.max(0, E2(x, y))), 85);
-  writeJpeg('relief-sea.jpg', w2, h2, (x, y) => ramp(SEA, Math.min(0, E2(x, y))), 85);
+  writeJpeg(`${set}-relief-land.jpg`, w2, h2, (x, y) => ramp(LAND, Math.max(0, E2(x, y))), 85);
+  writeJpeg(`${set}-relief-sea.jpg`, w2, h2, (x, y) => ramp(SEA, Math.min(0, E2(x, y))), 85);
 
-  fs.writeFileSync(path.join(OUT, 'relief.json'), JSON.stringify({
+  fs.writeFileSync(path.join(OUT, `${set}-relief.json`), JSON.stringify({
     source: 'ETOPO 2022 v1 60s surface (NOAA NCEI, public domain)',
-    projection: 'geoConicEqualArea parallels [25,45] rotate [-112,0] scale 1 translate [0,0]',
+    projection: `geoConicEqualArea parallels [${parallels}] rotate [${-center},0] scale 1 translate [0,0]`,
     x0, y0, w: x1 - x0, h: y1 - y0,
   }, null, 1) + '\n');
-  console.log('完成');
 }
 
 main();

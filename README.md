@@ -11,7 +11,7 @@ npm run check      # 只驗證史實資料
 npm run build      # 驗證 + 編譯資料 + 打包到 dist/
 ```
 
-重建郡界幾何（只有改了 `data/geo/` 才需要）：
+重建郡界幾何（只有改了 `data/geo/` 才需要；每個朝代一套單元集，可用 `npm run geo -- han140` 只做一套）：
 
 ```bash
 bash tools/fetch-raw.sh   # 下載 Natural Earth、CHGIS 到 raw/（不進版控）
