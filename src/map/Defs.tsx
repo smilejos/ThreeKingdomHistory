@@ -1,27 +1,49 @@
-/** SVG 定義：手繪濾鏡、紙張紋理、海浪、斜線，以及兒童插畫風的圖示。 */
-export function Defs({ stripes }: { stripes: [string, string][] }) {
+import { M } from '../theme';
+
+/** SVG 定義：筆觸濾鏡、古紙紋理、海紋、斜紋，以及戰略地圖風的圖示。 */
+export function Defs({ stripes, k }: { stripes: [string, string][]; k: number }) {
   return (
     <defs>
-      {/* 手繪邊緣：輕微抖動 */}
+      {/* 墨線邊緣：極輕微的抖動，像毛筆描線 */}
       <filter id="wobble" x="-5%" y="-5%" width="110%" height="110%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7" result="n" />
-        <feDisplacementMap in="SourceGraphic" in2="n" scale="3.2" xChannelSelector="R" yChannelSelector="G" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.04" numOctaves="2" seed="7" result="n" />
+        <feDisplacementMap in="SourceGraphic" in2="n" scale="1.6" xChannelSelector="R" yChannelSelector="G" />
       </filter>
-      {/* 紙張顆粒 */}
+      {/* 古紙：細顆粒＋大塊斑駁 */}
       <filter id="paper" x="0" y="0" width="100%" height="100%">
-        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="3" />
-        <feColorMatrix values="0 0 0 0 0.45  0 0 0 0 0.36  0 0 0 0 0.22  0 0 0 0.10 0" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="3" seed="3" result="fine" />
+        <feColorMatrix in="fine" values="0 0 0 0 0.20  0 0 0 0 0.15  0 0 0 0 0.08  0 0 0 0.13 0" result="grain" />
+        <feTurbulence type="fractalNoise" baseFrequency="0.006" numOctaves="4" seed="11" result="big" />
+        <feColorMatrix in="big" values="0 0 0 0 0.25  0 0 0 0 0.18  0 0 0 0 0.08  0 0 0 0.32 -0.06" result="mottle" />
+        <feMerge><feMergeNode in="mottle" /><feMergeNode in="grain" /></feMerge>
       </filter>
       <filter id="soft-shadow" x="-30%" y="-30%" width="160%" height="160%">
-        <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" floodColor="#5b4330" floodOpacity="0.35" />
+        <feDropShadow dx="0" dy="1.5" stdDeviation="1.2" floodColor="#000" floodOpacity="0.5" />
       </filter>
 
-      <pattern id="waves" width="46" height="22" patternUnits="userSpaceOnUse">
-        <path d="M3 12 q5 -5 10 0 t10 0" fill="none" stroke="#fff" strokeOpacity="0.45" strokeWidth="1.4" strokeLinecap="round" />
+      <radialGradient id="sea-g" cx="0.55" cy="0.45" r="0.85">
+        <stop offset="0" stopColor={M.seaIn} />
+        <stop offset="1" stopColor={M.seaOut} />
+      </radialGradient>
+      <radialGradient id="vignette" cx="0.5" cy="0.45" r="0.75">
+        <stop offset="0.6" stopColor="#000" stopOpacity="0" />
+        <stop offset="1" stopColor="#0A0806" stopOpacity="0.5" />
+      </radialGradient>
+      <linearGradient id="mtn-g" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stopColor="#36402F" stopOpacity="0.95" />
+        <stop offset="1" stopColor="#6F7A5E" stopOpacity="0.1" />
+      </linearGradient>
+
+      {/* 海紋：古地圖的細波線 */}
+      <pattern id="waves" width="40" height="14" patternUnits="userSpaceOnUse" patternTransform={`scale(${1 / k})`}>
+        <g fill="none" stroke={M.waveLine} strokeOpacity="0.16" strokeWidth="0.9" strokeLinecap="round">
+          <path d="M0 4 q5 -3 10 0 t10 0 t10 0 t10 0" />
+          <path d="M-10 11 q5 -3 10 0 t10 0 t10 0 t10 0 t10 0" />
+        </g>
       </pattern>
       <pattern id="unruled" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
-        <rect width="9" height="9" fill="#E6D8B8" />
-        <line x1="0" y1="0" x2="0" y2="9" stroke="#CDBB93" strokeWidth="3" />
+        <rect width="9" height="9" fill={M.unruledA} />
+        <line x1="0" y1="0" x2="0" y2="9" stroke={M.unruledB} strokeWidth="2.4" />
       </pattern>
       {stripes.map(([a, b]) => (
         <pattern key={a + b} id={stripeId(a, b)} width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
@@ -31,57 +53,69 @@ export function Defs({ stripes }: { stripes: [string, string][] }) {
       ))}
 
       {/* ── 圖示（以 0,0 為中心，約 20px）── */}
+      {/* 城：俯視的方城，四角角樓 */}
       <symbol id="i-city" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-8 9 V-2 h3 v-3 h2 v3 h6 v-3 h2 v3 h3 V9 Z" fill="#F8F1E0" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M-2 9 v-4 a2 2 0 0 1 4 0 v4" fill="#6B4F3A" />
+        <rect x="-7.5" y="-7.5" width="15" height="15" fill="#E9DDBB" stroke={M.ink} strokeWidth="1.8" />
+        <rect x="-2.6" y="-2.6" width="5.2" height="5.2" fill={M.ink} />
+        <path d="M-9.5 -9.5 h4 v4 h-4Z M5.5 -9.5 h4 v4 h-4Z M-9.5 5.5 h4 v4 h-4Z M5.5 5.5 h4 v4 h-4Z" fill={M.ink} />
       </symbol>
+      {/* 都城：金色重城，朱紅宮城 */}
       <symbol id="i-capital" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-10 10 V-1 h3 v-3 h2 v3 h3 v-4 h4 v4 h3 v-3 h2 v3 h3 V10 Z" fill="#FFE8A3" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M-2.5 10 v-4.5 a2.5 2.5 0 0 1 5 0 v4.5" fill="#6B4F3A" />
-        <path d="M0 -12 l1.6 3.2 3.4 .4 -2.5 2.3 .7 3.4 -3.2 -1.7 -3.2 1.7 .7 -3.4 -2.5 -2.3 3.4 -.4Z" fill="#F2B705" stroke="#6B4F3A" strokeWidth="1" />
+        <rect x="-9" y="-9" width="18" height="18" fill={M.gold} stroke={M.ink} strokeWidth="1.8" />
+        <rect x="-5" y="-5" width="10" height="10" fill="none" stroke={M.ink} strokeWidth="1.2" />
+        <rect x="-2.8" y="-2.8" width="5.6" height="5.6" fill={M.seal} />
+        <path d="M-11 -11 h4.5 v4.5 h-4.5Z M6.5 -11 h4.5 v4.5 h-4.5Z M-11 6.5 h4.5 v4.5 h-4.5Z M6.5 6.5 h4.5 v4.5 h-4.5Z" fill={M.ink} />
       </symbol>
+      {/* 關：城門樓 */}
       <symbol id="i-pass" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-11 -3 Q0 -10 11 -3 Z" fill="#C0583A" stroke="#6B4F3A" strokeWidth="1.4" strokeLinejoin="round" />
-        <path d="M-8 -3 V9 h5 V3 a3 3 0 0 1 6 0 V9 h5 V-3 Z" fill="#E9DCC0" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
+        <path d="M-12 -4 Q-6 -6 0 -10 Q6 -6 12 -4 L9 -2 H-9 Z" fill="#2B2620" />
+        <rect x="-6.5" y="-2" width="13" height="4.5" fill="#D9C9A0" stroke={M.ink} strokeWidth="1.1" />
+        <path d="M-9 2.5 H9 V10 H3 V6.5 A3 3 0 0 0 -3 6.5 V10 H-9 Z" fill="#B8A57A" stroke={M.ink} strokeWidth="1.4" strokeLinejoin="round" />
       </symbol>
+      {/* 營寨：箭樓 */}
       <symbol id="i-fort" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-6 10 V-6 h2 v-3 h3 v3 h2 v-3 h3 v3 h2 V10 Z" fill="#E9DCC0" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
-        <rect x="-1.5" y="-1" width="3" height="4" fill="#6B4F3A" />
+        <path d="M-8 -5 L0 -11 L8 -5 Z" fill="#2B2620" />
+        <path d="M-6 -5 H6 V10 H-6 Z" fill="#CDBB8F" stroke={M.ink} strokeWidth="1.5" />
+        <path d="M-6 1 H6 M0 -5 V10" stroke={M.ink} strokeWidth="1" />
       </symbol>
+      {/* 渡口：舟 */}
       <symbol id="i-ford" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-10 2 h20 l-4 6 h-12 Z" fill="#B98A5E" stroke="#6B4F3A" strokeWidth="1.5" strokeLinejoin="round" />
-        <path d="M0 2 V-10 L8 -1 Z" fill="#FFF8E8" stroke="#6B4F3A" strokeWidth="1.3" strokeLinejoin="round" />
+        <path d="M-11 2 h22 l-4 6 h-14 Z" fill="#3A2A1C" stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M0 2 V-10 L7 -1 Z" fill="#E9DDBB" stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
       </symbol>
+      {/* 古戰場：交叉長戟 */}
       <symbol id="i-battlefield" viewBox="-12 -12 24 24" overflow="visible">
-        <g stroke="#6B4F3A" strokeWidth="1.4" strokeLinecap="round">
-          <path d="M-8 -8 L6 6" stroke="#9AA5AE" strokeWidth="3" />
-          <path d="M8 -8 L-6 6" stroke="#9AA5AE" strokeWidth="3" />
-          <path d="M3 9 L9 3 M-3 9 L-9 3" strokeWidth="2.6" stroke="#8A5A3B" />
+        <g stroke={M.ink} strokeLinecap="round">
+          <path d="M-9 -9 L8 8 M9 -9 L-8 8" strokeWidth="2" />
+          <path d="M-9 -9 l5 1 M-9 -9 l1 5 M9 -9 l-5 1 M9 -9 l-1 5" strokeWidth="1.6" />
         </g>
       </symbol>
+      {/* 故鄉：民居 */}
       <symbol id="i-hometown" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-9 0 L0 -8 L9 0" fill="#D9774B" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
-        <path d="M-7 -1 V8 H7 V-1" fill="#FFF3DC" stroke="#6B4F3A" strokeWidth="1.6" strokeLinejoin="round" />
-        <rect x="-2" y="3" width="4" height="5" fill="#6B4F3A" />
+        <path d="M-10 -1 Q-4 -3 0 -8 Q4 -3 10 -1 Z" fill="#2B2620" />
+        <path d="M-7 -1 V8 H7 V-1" fill="#E9DDBB" stroke={M.ink} strokeWidth="1.5" strokeLinejoin="round" />
+        <rect x="-2" y="3" width="4" height="5" fill={M.ink} />
       </symbol>
+      {/* 皇帝：冕冠 */}
       <symbol id="i-crown" viewBox="-12 -12 24 24" overflow="visible">
-        <path d="M-9 6 L-10 -6 L-4 -1 L0 -9 L4 -1 L10 -6 L9 6 Z" fill="#FFD23F" stroke="#7A5418" strokeWidth="1.6" strokeLinejoin="round" />
-        <circle cx="0" cy="2" r="1.8" fill="#E4572E" />
+        <path d="M-11 -8 H11 L10 -4.5 H-10 Z" fill={M.gold} stroke={M.goldDark} strokeWidth="1.2" strokeLinejoin="round" />
+        <g stroke={M.gold} strokeWidth="1.3" strokeLinecap="round">
+          <path d="M-9 -4.5 V1 M-6.5 -4.5 V2 M6.5 -4.5 V2 M9 -4.5 V1" />
+        </g>
+        <g fill={M.seal}><circle cx="-9" cy="2" r="1.3" /><circle cx="-6.5" cy="3" r="1.3" /><circle cx="6.5" cy="3" r="1.3" /><circle cx="9" cy="2" r="1.3" /></g>
+        <path d="M-5 -4.5 H5 V6 Q0 9 -5 6 Z" fill={M.ink} stroke={M.gold} strokeWidth="1.2" strokeLinejoin="round" />
       </symbol>
       <symbol id="i-mountain" viewBox="-20 -16 40 32" overflow="visible">
-        <path d="M-18 12 L-6 -8 L0 1 L6 -12 L19 12 Z" fill="#B7C48E" stroke="#7D6A4C" strokeWidth="1.5" strokeLinejoin="round" />
-        <path d="M6 -12 L2 -5 L5 -6 L7 -3 L10 -6 Z" fill="#fff" />
-        <path d="M-6 -8 L-9 -3 L-6 -4 L-4 -2 Z" fill="#fff" />
+        <path d="M-18 12 Q-11 2 -6 -8 Q-3 -3 0 1 Q3 -6 6 -12 Q12 0 19 12 Z" fill="url(#mtn-g)" />
+        <path d="M-18 12 Q-11 2 -6 -8 Q-3 -3 0 1 Q3 -6 6 -12 Q12 0 19 12" fill="none" stroke="#24261D" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+        <path d="M6 -12 Q4.5 -4 8 4 M-6 -8 Q-7.5 -2 -4 5" fill="none" stroke="#24261D" strokeWidth="0.8" strokeOpacity="0.55" strokeLinecap="round" />
       </symbol>
-      <symbol id="i-mountain-big" viewBox="-20 -16 40 32" overflow="visible">
-        <path d="M-18 12 L-5 -10 L1 -1 L7 -13 L19 12 Z" fill="#C9C1A9" stroke="#7D6A4C" strokeWidth="1.5" strokeLinejoin="round" />
-        <path d="M7 -13 L2 -4 L5 -5 L8 -2 L11 -6 Z M-5 -10 L-9 -3 L-5 -4 L-3 -2 Z" fill="#fff" />
-      </symbol>
+      {/* 戰役：朱紅底、金框的交叉劍徽 */}
       <symbol id="i-swords" viewBox="-12 -12 24 24" overflow="visible">
-        <circle r="11" fill="#FFF3D6" stroke="#C0392B" strokeWidth="2" />
+        <circle r="11" fill="#7A1F1A" stroke={M.gold} strokeWidth="1.8" />
         <g strokeLinecap="round">
-          <path d="M-6 -6 L5 5 M6 -6 L-5 5" stroke="#5D6D7E" strokeWidth="2.6" />
-          <path d="M2 7 L7 2 M-2 7 L-7 2" stroke="#8A5A3B" strokeWidth="2.4" />
+          <path d="M-6 -6 L5 5 M6 -6 L-5 5" stroke={M.cream} strokeWidth="2.4" />
+          <path d="M2 7 L7 2 M-2 7 L-7 2" stroke={M.gold} strokeWidth="2.2" />
         </g>
       </symbol>
     </defs>

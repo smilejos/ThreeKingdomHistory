@@ -22,7 +22,7 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
 
 | 主題 | 決定 | 原因 |
 |---|---|---|
-| 受眾與畫風 | 兒童繪本插畫風：暖紙色、粗圓角描邊、粉圓／芫荽字體、可愛圖示 | 國小學童 |
+| 受眾與畫風 | 歷史戰略地圖風（2026-11 由兒童繪本風改版，使用者覺得原本太可愛）：真實地形（古紙高度色＋地形陰影）、深色海、黑漆金邊面板、宋體／楷體、方形牙旗；參考光榮三國志的「感覺」，不使用其任何素材 | 國小學童到高年級都能接受；字級與易讀性不可縮減 |
 | 內容原則 | 好看、好懂、正確；用動畫呈現歷史事件 | 使用者要求 |
 | 版圖單位 | **郡**（東漢《續漢書·郡國志》105 郡國，單元集 `han140`），不細分到縣 | 編輯成本與可讀性平衡 |
 | 爭奪中的郡 | 雙色斜紋＋雙方小旗＋晃動的交叉劍（「對峙」） | 使用者指定，不細分郡 |
@@ -49,7 +49,8 @@ src/
   lib/state.ts          時刻 t 的世界狀態：ownershipAt、focusEvent、pace（播放節奏）、eventWindow
   lib/time.ts           年號顯示（建安五年十月）、西元顯示
   map/MapView.tsx       SVG 地圖本體：投影、郡著色、勢力邊界、旗幟、對峙、地點、路線、戰役標記、鏡頭跟隨
-  map/Defs.tsx          SVG 濾鏡（手繪抖動、紙紋）、圖樣（海浪、斜紋）、所有圖示 symbol
+  map/Defs.tsx          SVG 濾鏡（墨線抖動、古紙紋）、圖樣（海紋、斜紋）、所有圖示 symbol
+  theme.ts              地圖配色 M 與 themeColor()：勢力顏色載入時統一壓暗（資料不改）；面板色在 styles.css :root
   map/route.ts          路線平滑（Catmull-Rom）與「畫到第 p 比例」
   ui/Timeline.tsx       時間軸：年號、播放鍵、速度、事件點、拖曳
   ui/EventCard.tsx      事件卡：兒童說明＋「給大人看的補充」
@@ -59,7 +60,8 @@ tools/
   build-data.ts         驗證＋編譯 data/eras/* → public/data/<era>.json
   build-geo.ts          縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → public/data/geo/*.json（TopoJSON）
   resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/han140-points.yaml
-  fetch-raw.sh          下載 Natural Earth 與 CHGIS 到 raw/（不進版控）
+  build-relief.ts       ETOPO 高度 → 投影後的地形圖 public/data/geo/relief-{land,sea,shade}.jpg＋relief.json
+  fetch-raw.sh          下載 Natural Earth、CHGIS、ETOPO 2022 到 raw/（不進版控）
 public/data/geo/      郡界與底圖幾何（**進版控**，因為重建需要 raw/）
 public/data/*.json    編譯後史實資料（**不進版控**，建置時產生）
 ```
@@ -81,6 +83,7 @@ npm run check        # 只驗證史實資料（改資料後必跑）
 npx tsc -b           # 型別檢查（改程式後必跑）
 npm run build        # 驗證 + 編譯資料 + 打包 dist/
 bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
+bash tools/fetch-raw.sh && npm run relief  # 只有改了地形配色、範圍或投影才需要
 ```
 
 - **改完一定在瀏覽器實際看**。可用 chrome-devtools MCP 開頁面截圖；拖時間軸的方法：對 `.tl-bar` 派送 `pointerdown`，clientX 依 (t−start)/(end−start) 換算。
@@ -98,10 +101,11 @@ bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
 ## 6. 授權（重要）
 
 - 底圖 Natural Earth：公有領域。
+- 地形 ETOPO 2022（NOAA NCEI）：公有領域。
 - **CHGIS V6**：Dataverse 頁面標 CC0，但檔案 README 寫「僅限非商業學術使用、不得再散布」。保守以 README 為準：
   - `raw/` 不進版控。
   - `data/geo/han140-points.yaml` 是參考 CHGIS 整理的座標（含 `loc` 今地描述）。**repo 目前公開，此事尚未解決**：建議使用者向 CHGIS 申請授權，或改以其他來源覆核座標並移除 `loc` 欄位。處理前不要再擴大使用 CHGIS 資料。
-- 字型：Huninn（jf open 粉圓）、Iansui（芫荽），經 Google Fonts 載入。
+- 字型：Noto Serif TC（標題）、LXGW WenKai TC 霞鶩文楷（內文），皆 OFL，經 Google Fonts 載入。
 
 ## 7. 已知問題
 
@@ -109,6 +113,7 @@ bash tools/fetch-raw.sh && npm run geo   # 只有改了 data/geo/ 才需要
 - 郡界是演算法近似（Voronoi），不是考證界線；個別屬縣座標錯誤會讓郡形狀怪異（修法見 history-data §9）。
 - 所有史實資料為初稿（`status: draft`），尚未覆核；`conf: low` 座標需優先查證。
 - 河流用現代河道（Natural Earth），東漢黃河下游與今大致相近，但淮河、海岸線有差異。
+- 地形圖每像素約 2.5 km，放大 4 倍以上會變柔；投影參數（parallels、rotate）若改，必須重跑 `npm run relief`。
 - 未做手機版排版。
 - 前端固定載入涵蓋 189 至 280 年的 `han-end`（`src/App.tsx` 的 `ERA`）。如需更精細的三國行政區，另建單元集並處理不同地圖之間的銜接。
 

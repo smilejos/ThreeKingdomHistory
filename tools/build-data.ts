@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
 import { neighbors } from 'topojson-client';
+import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { z } from 'zod';
 import {
@@ -150,8 +151,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
         const pa = polityById.get(oa), pb = polityById.get(ob);
         if (!pa || !pb) continue;
         const key = [pa.id, pb.id].sort().join('|');
-        if (!colorPairs.has(key) && colorDist(pa.color, pb.color) < 45)
-          colorPairs.set(key, `相鄰勢力顏色太接近：${pa.name} ${pa.color} / ${pb.name} ${pb.color}（${fmtT(t)} ${unitName.get(a)}–${unitName.get(b)}）`);
+        if (!colorPairs.has(key) && colorDist(themeColor(pa.color), themeColor(pb.color)) < 45)
+          colorPairs.set(key, `相鄰勢力顏色太接近（以畫面主題轉換後比較）：${pa.name} ${pa.color} / ${pb.name} ${pb.color}（${fmtT(t)} ${unitName.get(a)}–${unitName.get(b)}）`);
       }
     }
   }

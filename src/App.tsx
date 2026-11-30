@@ -4,6 +4,7 @@ import { Timeline } from './ui/Timeline';
 import { EventCard } from './ui/EventCard';
 import { Legend } from './ui/Legend';
 import { focusEvent, pace, type Data, type EventC } from './lib/state';
+import { themeColor } from './theme';
 
 const ERA = 'han-end';
 /** 速度 1 時，每秒前進的月數 */
@@ -16,8 +17,11 @@ export function App() {
 
   useEffect(() => {
     const get = (p: string) => fetch(`./data/${p}`).then((r) => { if (!r.ok) throw new Error(`${p} ${r.status}`); return r.json(); });
-    Promise.all([get(`${ERA}.json`), get('geo/han140.json'), get('geo/base.json')])
-      .then(([d, units, base]) => { setData(d); setGeo({ units, base }); })
+    Promise.all([get(`${ERA}.json`), get('geo/han140.json'), get('geo/base.json'), get('geo/relief.json')])
+      .then(([d, units, base, relief]: [Data, Geo['units'], Geo['base'], Geo['relief']]) => {
+        setData({ ...d, polities: d.polities.map((p) => ({ ...p, color: themeColor(p.color) })) });
+        setGeo({ units, base, relief });
+      })
       .catch((e) => setErr(String(e)));
   }, []);
 
