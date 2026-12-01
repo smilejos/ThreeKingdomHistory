@@ -302,6 +302,145 @@ places:
   - {id: cn.qiuchi, name: 仇池, kind: fort, coord: [105.23, 33.93], tier: 3, modern: 甘肅隴南西和縣南部仇池山, conf: medium, status: draft}
   - {id: cn.jixian-wei, name: 汲縣, kind: city, coord: [113.97, 35.38], tier: 3, modern: 河南新鄉衛輝市西南汲縣故城一帶, conf: medium, status: draft}
   - {id: cn.linzi-qi, name: 臨淄, kind: city, coord: [118.37, 36.86], tier: 3, modern: 山東淄博臨淄區齊國故城, conf: high, status: draft}
+
+
+# 戰國新增地點（供據點、事件及路線引用）
+  - {id: cn.yangdi, name: 陽翟, kind: capital, coord: [113.48, 34.16], tier: 3, modern: 河南禹州潁河岸一帶, conf: medium, status: draft}
+  - {id: cn.baimen, name: 陘山, kind: pass, coord: [113.61, 34.3], tier: 3, modern: 河南新鄭西南、長葛西北陘山一帶, conf: medium, status: draft}
+  - {id: cn.fushu, name: 負黍, kind: fort, coord: [113, 34.4], tier: 3, modern: 河南登封西南負黍亭地望, conf: medium, status: draft}
+  - {id: cn.sangqiu, name: 桑丘, kind: battlefield, coord: [115.61, 39.03], tier: 3, modern: 河北保定徐水附近桑丘故地說, conf: low, status: draft}
+  - {id: cn.zhuoze, name: 濁澤, kind: battlefield, coord: [111.08, 35.23], tier: 3, modern: 山西運城安邑附近，依韓趙圍魏的活動範圍, conf: low, status: draft}
+  - {id: cn.zhiguanxing, name: 軹關陘, kind: pass, coord: [112.24, 35.12], tier: 3, modern: 河南濟源西至山西垣曲的山道, conf: medium, status: draft}
+  - {id: cn.shimen, name: 石門（河東）, kind: battlefield, coord: [110.81, 35.09], tier: 3, modern: 山西永濟至運城西南的中條山山口一帶, conf: low, status: draft}
+  - {id: cn.shaoliang, name: 少梁, aliases: [夏陽], kind: city, coord: [110.46, 35.50], modern: 陝西韓城南芝川一帶, conf: medium, tier: 3, status: draft}
+  - {id: cn.julu-ford, name: 漳水渡口, kind: ford, coord: [114.61, 36.34], tier: 3, modern: 河北臨漳漳河渡口帶，僅示意路線, conf: low, status: draft}
+  - {id: cn.guiling, name: 桂陵, kind: battlefield, coord: [115.45, 35.3], tier: 3, modern: 山東菏澤西北一帶採地望說，亦有長垣說, conf: low, status: draft}
+  - {id: cn.maling, name: 馬陵, kind: battlefield, coord: [118.63, 34.76], tier: 3, modern: 山東郯城東北馬陵山一帶，另有莘縣等說, conf: low, status: draft}
+  - {id: cn.xuzhou-qi, name: 徐州（齊）, kind: city, coord: [117.21, 35.1], tier: 3, modern: 山東滕州東南一帶，與今徐州分開, conf: low, status: draft}
+  - {id: cn.mianchi, name: 澠池, kind: city, coord: [111.76, 34.75], tier: 3, modern: 河南澠池縣城一帶, conf: medium, status: draft}
+  - {id: cn.dianjiang, name: 墊江, kind: city, coord: [106.28, 30], tier: 3, modern: 重慶合川嘉陵江、涪江會合一帶, conf: medium, status: draft}
+  - {id: cn.dan-yang, name: 丹陽（秦楚戰場）, kind: battlefield, coord: [111.34, 32.94], tier: 3, modern: 河南淅川丹水入漢水舊流域一帶，另有陝南說, conf: low, status: draft}
+  - {id: cn.danyuan, name: 丹水上游, kind: ford, coord: [110.9, 33.33], tier: 3, modern: 陝西丹鳳到商南的丹江谷地, conf: medium, status: draft}
+  - {id: cn.yunzhong, name: 雲中, kind: city, coord: [111.2, 40.42], tier: 3, modern: 內蒙古托克托古城鎮, conf: medium, status: draft}
+  - {id: cn.hutuo, name: 滹沱河谷, kind: ford, coord: [114.07, 38.21], tier: 3, modern: 河北平山滹沱河谷，取山口平緩地段, conf: medium, status: draft}
+  - {id: cn.lingshou, name: 靈壽, kind: capital, coord: [114.18, 38.31], tier: 3, modern: 河北平山三汲中山國都城遺址, conf: high, status: draft}
+  - {id: cn.rang, name: 穰, kind: city, coord: [112.08, 32.68], tier: 3, modern: 河南鄧州穰城一帶, conf: medium, status: draft}
+  - {id: cn.pinggang, name: 平剛, kind: city, coord: [119.45, 41], tier: 3, modern: 河北平泉至內蒙古寧城一帶，採平泉附近比定, conf: low, status: draft}
+  - {id: cn.wuzhong, name: 無終, kind: city, coord: [117.4, 40.04], tier: 3, modern: 天津薊州, conf: medium, status: draft}
+  - {id: cn.tuhe, name: 徒河, kind: city, coord: [121.17, 41.1], tier: 3, modern: 遼寧錦州小凌河一帶, conf: medium, status: draft}
+  - {id: cn.yique, name: 伊闕, kind: pass, coord: [112.47, 34.56], tier: 3, modern: 河南洛陽龍門伊河穿山處, conf: high, status: draft}
+  - {id: cn.yangcheng, name: 陽城, kind: city, coord: [113.15, 34.43], tier: 3, modern: 河南登封告成鎮陽城遺址, conf: high, status: draft}
+  - {id: cn.diji, name: 濟西, kind: battlefield, coord: [116.53, 36.44], tier: 3, modern: 山東平陰東阿與濟水故道以西一帶，戰場範圍待考, conf: low, status: draft}
+  - {id: cn.jimo, name: 即墨, kind: city, coord: [120.09, 36.76], tier: 3, modern: 山東平度古峴，即墨故城遺址, conf: high, status: draft}
+  - {id: cn.wu-gorge, name: 巫, kind: city, coord: [109.89, 31.09], tier: 3, modern: 重慶巫山巫峽西口故城一帶, conf: medium, status: draft}
+  - {id: cn.miluo, name: 汨羅江, kind: city, coord: [113.06, 28.78], tier: 3, modern: 湖南汨羅，戰國屈原行跡的文獻地望, conf: medium, status: draft}
+  - {id: cn.qianzhong, name: 黔中・沅陵, kind: city, coord: [110.39, 28.45], tier: 3, modern: 湖南沅陵沅水、酉水交會處, conf: medium, status: draft}
+  - {id: cn.zhi-ba, name: 枳, kind: city, coord: [107.4, 29.71], tier: 3, modern: 重慶涪陵烏江入江口一帶, conf: medium, status: draft}
+  - {id: cn.huayang, name: 華陽, kind: battlefield, coord: [113.67, 34.56], tier: 3, modern: 河南新鄭郭店鎮華陽故城一帶, conf: medium, status: draft}
+  - {id: cn.yiqu, name: 義渠, kind: capital, coord: [107.91, 35.51], tier: 3, modern: 甘肅寧縣焦村一帶, conf: medium, status: draft}
+  - {id: cn.zhenzhong, name: 閼與, kind: battlefield, coord: [113.7, 37.08], tier: 3, modern: 山西和順一帶，另有沁縣、武安說, conf: low, status: draft}
+  - {id: cn.taihangxing, name: 太行陘, kind: pass, coord: [113.02, 35.26], tier: 3, modern: 河南沁陽常平至晉城天井關的山道, conf: medium, status: draft}
+  - {id: cn.changping, name: 長平, kind: battlefield, coord: [112.91, 35.86], tier: 3, modern: 山西高平長平之戰遺址群, conf: high, status: draft}
+  - {id: cn.fukouxing, name: 滏口陘, kind: pass, coord: [114.12, 36.44], tier: 3, modern: 河北邯鄲峰峰礦區東西穿太行山的滏陽河峽口, conf: medium, status: draft}
+  - {id: cn.xiadu, name: 武陽（燕下都）, kind: city, coord: [115.57, 39.31], tier: 3, modern: 河北易縣燕下都遺址, conf: high, status: draft}
+  - {id: cn.juyang, name: 沮陽, kind: city, coord: [115.52, 40.41], tier: 3, modern: 河北懷來大古城附近, conf: medium, status: draft}
+  - {id: cn.gong, name: 鞏, kind: capital, coord: [113.05, 34.78], modern: 河南鞏義康店至站街一帶，取早期鞏縣故城地望, conf: medium, tier: 3, status: draft}
+  - {id: cn.gaodu, name: 高都, kind: city, coord: [112.9, 35.58], tier: 3, modern: 山西晉城高都鎮, conf: medium, status: draft}
+  # ── 春秋城邑、會盟地與路線據點 ──
+  - {id: cn.wangcheng, name: 王城, aliases: [周王城], kind: capital, coord: [112.42, 34.67], modern: 河南洛陽澗河東岸東周王城遺址, conf: high, tier: 3, status: draft}
+  - {id: cn.xichui, name: 西垂, aliases: [西犬丘], kind: capital, coord: [105.27, 34.02], tier: 3, modern: "甘肅禮縣大堡子山秦墓區", conf: medium, status: draft}
+  - {id: cn.qian, name: 汧渭之會, aliases: [汧], kind: capital, coord: [107.27, 34.38], tier: 3, modern: "陝西寶雞千河入渭水一帶，文公營邑確址有歧說", conf: low, status: draft}
+  - {id: cn.pingyang-qin, name: 秦平陽, kind: capital, coord: [107.63, 34.36], tier: 3, modern: "陝西寶雞陳倉區一帶，秦寧公所居", conf: medium, status: draft}
+  - {id: cn.tang-jin, name: 唐（故絳）, aliases: [故絳, 翼], kind: capital, coord: [111.49, 35.86], tier: 3, modern: "山西翼城曲村—天馬遺址範圍", conf: high, status: draft}
+  - {id: cn.xintian, name: 新田, aliases: [新絳], kind: capital, coord: [111.34, 35.62], tier: 3, modern: "山西侯馬晉國新田遺址", conf: high, status: draft}
+  - {id: cn.quwo, name: 曲沃, kind: capital, coord: [111.22, 35.41], tier: 3, modern: "山西聞喜、曲沃間的曲沃故地，取聞喜東北", conf: medium, status: draft}
+  - {id: cn.zhongmou-zhao, name: 中牟（趙）, kind: capital, coord: [114.26, 35.92], tier: 3, modern: "河南鶴壁山城與湯陰一帶，趙中牟另有河北邢臺等說", conf: low, status: draft}
+  - {id: cn.xiong, name: 丹陽（楚初都）, kind: capital, coord: [111.80, 31.31], tier: 3, modern: "湖北宜城西、南漳東部沮漳至蠻河地帶示意，楚初都另有秭歸、丹淅說", conf: low, status: draft}
+  - {id: cn.ying, name: 郢, aliases: [郢都, 紀南城], kind: capital, coord: [112.19, 30.42], modern: 湖北荊州紀南城，早期郢都的地望另有歧說, conf: high, tier: 3, status: draft}
+  - {id: cn.sui, name: 隨, kind: capital, coord: [113.36, 31.69], tier: 3, modern: "湖北隨州擂鼓墩、葉家山一帶曾侯遺存", conf: high, status: draft}
+  - {id: cn.liulihe, name: 燕（琉璃河）, kind: capital, coord: [116.06, 39.61], tier: 3, modern: "北京房山琉璃河董家林燕都遺址", conf: high, status: draft}
+  - {id: cn.cao-wei, name: 漕, kind: capital, coord: [114.52, 35.61], tier: 3, modern: "河南濬縣東一帶，衛渡河後的暫駐地", conf: medium, status: draft}
+  - {id: cn.chuqiu-wei, name: 楚丘（滑縣）, kind: capital, coord: [114.69, 35.53], tier: 3, modern: "河南滑縣東一帶。衛遷都的楚丘另有濬縣說", conf: medium, status: draft}
+  - {id: cn.qufu, name: 曲阜, aliases: [魯], kind: capital, coord: [117.00, 35.61], modern: 山東曲阜魯國故城, conf: high, tier: 3, status: draft}
+  - {id: cn.xianyu, name: 鮮虞, kind: capital, coord: [114.69, 38.35], tier: 3, modern: "河北新樂至定州間，鮮虞中心有歧說", conf: low, status: draft}
+  - {id: cn.gu-zhongshan, name: 顧, kind: capital, coord: [115.05, 38.54], tier: 3, modern: "河北定州一帶，中山早期都邑顧的確址待考", conf: low, status: draft}
+  - {id: cn.meili, name: 梅里, kind: capital, coord: [120.45, 31.54], tier: 3, modern: "江蘇無錫梅村、鴻山一帶，梅里地望有說", conf: medium, status: draft}
+  - {id: cn.shangcai, name: 上蔡, kind: capital, coord: [114.27, 33.30], tier: 3, modern: "河南上蔡蔡國故城", conf: high, status: draft}
+  - {id: cn.zhoulai, name: 州來, aliases: [下蔡], kind: capital, coord: [116.71, 32.71], tier: 3, modern: "安徽鳳臺淮河北岸，後為下蔡", conf: medium, status: draft}
+  - {id: cn.xu-si, name: 徐, kind: capital, coord: [118.29, 33.43], tier: 3, modern: "江蘇泗洪至安徽泗縣一帶，徐都地望有歧說", conf: low, status: draft}
+  - {id: cn.sanmenxia, name: 上陽（南虢）, kind: capital, coord: [111.21, 34.77], tier: 3, modern: "河南三門峽李家窯城址、虢國墓地一帶", conf: high, status: draft}
+  - {id: cn.dayang, name: 虞, kind: capital, coord: [111.38, 34.98], tier: 3, modern: "山西平陸北部虞國故地", conf: medium, status: draft}
+  - {id: cn.yi-xing, name: 夷儀（邢）, kind: capital, coord: [114.84, 36.60], tier: 3, modern: "取山東聊城西部邢遷夷儀地望，另有邢臺西說", conf: low, status: draft}
+  - {id: cn.wen, name: 溫, kind: capital, coord: [113.08, 34.94], tier: 3, modern: "河南溫縣西南溫國故地", conf: medium, status: draft}
+  - {id: cn.ye-chu, name: 葉, kind: capital, coord: [113.44, 33.56], tier: 3, modern: "河南葉縣南舊縣一帶", conf: medium, status: draft}
+  - {id: cn.xi-zhuyang, name: 析, kind: capital, coord: [111.49, 33.30], tier: 3, modern: "河南西峽丹水河谷。又見白羽", conf: medium, status: draft}
+  - {id: cn.lai, name: 萊, kind: capital, coord: [120.46, 37.18], tier: 3, modern: "山東萊州東南一帶，萊都曾遷", conf: medium, status: draft}
+  - {id: cn.jitai, name: 紀, kind: capital, coord: [118.85, 36.88], tier: 3, modern: "山東壽光紀臺附近", conf: medium, status: draft}
+  - {id: cn.zhuying, name: 邾, aliases: [鄒, 邾（嶧山）], kind: capital, coord: [117.06, 35.31], modern: 山東鄒城嶧山南邾國故城, conf: high, tier: 3, status: draft}
+  - {id: cn.teng, name: 滕, kind: capital, coord: [117.00, 35.09], tier: 3, modern: "山東滕州西南滕國故城", conf: high, status: draft}
+  - {id: cn.xue, name: 薛, kind: capital, coord: [117.21, 34.97], modern: 山東滕州官橋南薛國故城，皇殿崗村一帶, conf: high, tier: 3, status: draft}
+  - {id: cn.deng, name: 鄧, aliases: [鄧城], kind: capital, coord: [112.14, 32.10], modern: 湖北襄陽樊城北鄧城遺址, conf: high, tier: 3, status: draft}
+  - {id: cn.tang-chu, name: 唐（隨北）, kind: capital, coord: [113.31, 32.11], tier: 3, modern: "湖北隨州唐縣鎮一帶", conf: medium, status: draft}
+  - {id: cn.shen, name: 申, kind: capital, coord: [112.53, 33.00], tier: 3, modern: "河南南陽市北至宛城附近，申國故地", conf: medium, status: draft}
+  - {id: cn.huang, name: 黃, kind: capital, coord: [114.90, 32.17], tier: 3, modern: "河南潢川隆古黃國故城", conf: high, status: draft}
+  - {id: cn.xi-xiguo, name: 息, kind: capital, coord: [114.74, 32.31], tier: 3, modern: "河南息縣古息城一帶", conf: high, status: draft}
+  - {id: cn.shangyong, name: 上庸, kind: capital, coord: [110.25, 32.16], tier: 3, modern: "湖北竹山堵河河谷，庸國故地", conf: medium, status: draft}
+  - {id: cn.zhigu, name: 智, kind: capital, coord: [111.83, 36.81], tier: 3, modern: "山西介休西南汾河谷地，取智氏代表點", conf: low, status: draft}
+  - {id: cn.fenghao, name: 豐鎬, kind: city, coord: [108.73, 34.20], tier: 3, modern: "陝西西安灃河兩岸豐鎬遺址", conf: high, status: draft}
+  - {id: cn.taolin, name: 桃林塞, kind: pass, coord: [110.72, 34.57], tier: 3, modern: "河南靈寶西至潼關東的黃河貼山通道", conf: medium, status: draft}
+  - {id: cn.xiao-pass, name: 崤山古道, kind: pass, coord: [111.52, 34.63], tier: 3, modern: "河南陝州區硤石東至洛寧北的崤山古道", conf: medium, status: draft}
+  - {id: cn.qi, name: 岐, kind: city, coord: [107.72, 34.45], tier: 3, modern: "陝西岐山與扶風交界周原遺址", conf: high, status: draft}
+  - {id: cn.jing-zheng, name: 京, kind: city, coord: [113.52, 34.72], tier: 3, modern: "河南滎陽京襄城一帶", conf: medium, status: draft}
+  - {id: cn.yanling, name: 鄢陵, kind: city, coord: [114.17, 34.11], tier: 3, modern: "河南鄢陵彭店附近，古鄢地望有歧說", conf: medium, status: draft}
+  - {id: cn.xuge, name: 繻葛, kind: battlefield, coord: [114.01, 34.36], tier: 3, modern: "河南長葛東北一帶，戰地地望有歧說", conf: low, status: draft}
+  - {id: cn.changshao, name: 長勺, kind: battlefield, coord: [117.70, 36.25], tier: 3, modern: "山東濟南萊蕪一帶，另有曲阜北說", conf: low, status: draft}
+  - {id: cn.beixing, name: 北杏, kind: city, coord: [115.88, 36.12], tier: 3, modern: "山東東阿至莘縣之間，北杏地望未定", conf: low, status: draft}
+  - {id: cn.minge, name: 冥阨, kind: pass, coord: [114.02, 31.91], tier: 3, modern: "河南信陽南與湖北大悟北的桐柏、大別山間隘口", conf: low, status: draft}
+  - {id: cn.guzhu, name: 孤竹, kind: city, coord: [119.13, 39.84], tier: 3, modern: "河北盧龍灤河谷，孤竹都址無定論", conf: low, status: draft}
+  - {id: cn.wei-ruicheng, name: 魏（芮城北）, kind: city, coord: [110.70, 34.75], tier: 3, modern: "山西芮城北部魏國地望", conf: medium, status: draft}
+  - {id: cn.huo, name: 霍, kind: city, coord: [111.73, 36.57], tier: 3, modern: "山西霍州汾河谷", conf: medium, status: draft}
+  - {id: cn.lucheng, name: 潞, kind: city, coord: [113.22, 36.33], tier: 3, modern: "山西潞城一帶", conf: medium, status: draft}
+  - {id: cn.ju-nan, name: 楚丘與河津, kind: ford, coord: [114.42, 35.52], tier: 3, modern: "河南浚縣、滑縣附近取古河道渡口", conf: low, status: draft}
+  - {id: cn.zhaoling, name: 召陵, kind: city, coord: [114.16, 33.58], tier: 3, modern: "河南漯河召陵區古城附近", conf: medium, status: draft}
+  - {id: cn.xiayang, name: 下陽, kind: city, coord: [111.20, 34.83], tier: 3, modern: "山西平陸張店鎮古城一帶", conf: high, status: draft}
+  - {id: cn.kuiqiu, name: 葵丘, kind: city, coord: [115.07, 34.63], tier: 3, modern: "河南蘭考東部一帶，有民權說及魯西說", conf: low, status: draft}
+  - {id: cn.han-jin, name: 韓原, kind: city, coord: [110.62, 35.26], tier: 3, modern: "山西河津、陝西韓城隔河一帶，韓原有河東與河西說", conf: low, status: draft}
+  - {id: cn.puyi, name: 蒲（蒲阪）, kind: city, coord: [110.42, 34.84], tier: 3, modern: "山西永濟蒲州一帶，晉邑蒲另有隰縣說", conf: medium, status: draft}
+  - {id: cn.geng, name: 耿, kind: city, coord: [110.72, 35.59], tier: 3, modern: "山西河津東南汾水沿岸", conf: medium, status: draft}
+  - {id: cn.pengxi, name: 彭衙, kind: city, coord: [109.77, 35.23], tier: 3, modern: "陝西白水東北彭衙古城一帶", conf: medium, status: draft}
+  - {id: cn.luhun, name: 陸渾, kind: city, coord: [112.10, 34.19], tier: 3, modern: "河南嵩縣東北伊水沿岸", conf: medium, status: draft}
+  - {id: cn.hong, name: 泓水, kind: battlefield, coord: [115.31, 34.51], tier: 3, modern: "河南柘城以北至睢縣一帶，泓水故道未定", conf: low, status: draft}
+  - {id: cn.chengpu, name: 城濮, kind: battlefield, coord: [115.14, 35.29], tier: 3, modern: "河南濮陽西南至鄄城西南一帶，傳統地望有歧說", conf: low, status: draft}
+  - {id: cn.yi-han, name: 陽翟南河谷, kind: pass, coord: [113.38, 34.14], tier: 3, modern: "河南禹州西南的潁河谷口", conf: low, status: draft}
+  - {id: cn.xiao-battle, name: 崤之戰地, kind: battlefield, coord: [111.63, 34.65], tier: 3, modern: "河南陝州、洛寧間崤山峽道，伏擊確址待考", conf: low, status: draft}
+  - {id: cn.mianzhu-qin, name: 綿諸, kind: city, coord: [105.85, 34.57], tier: 3, modern: "甘肅天水東側渭水谷地，綿諸戎地望有歧說", conf: low, status: draft}
+  - {id: cn.bi-battle, name: 邲, kind: battlefield, coord: [113.62, 34.89], tier: 3, modern: "河南滎陽東北至鄭州北的黃河沖積帶", conf: low, status: draft}
+  - {id: cn.yuanshi, name: 原, kind: city, coord: [112.66, 34.98], tier: 3, modern: "河南濟源西北原城一帶", conf: low, status: draft}
+  - {id: cn.jiantu, name: 踐土, kind: city, coord: [113.48, 35.04], tier: 3, modern: "河南滎陽、原陽間古河道附近", conf: low, status: draft}
+  - {id: cn.zhe, name: 柘, kind: city, coord: [115.31, 34.07], tier: 3, modern: "河南柘城一帶", conf: medium, status: draft}
+  - {id: cn.xuanshi, name: 泫氏, kind: city, coord: [112.92, 35.78], tier: 3, modern: "山西高平丹河谷地", conf: medium, status: draft}
+  - {id: cn.an-qi, name: 鞌, kind: battlefield, coord: [116.84, 36.65], tier: 3, modern: "山東濟南城西北至長清之間，鞌地有歧說", conf: low, status: draft}
+  - {id: cn.gaotang, name: 高唐, kind: city, coord: [116.22, 36.86], tier: 3, modern: "山東禹城西南梁莊故城一帶", conf: medium, status: draft}
+  - {id: cn.fangcheng, name: 方城道, kind: pass, coord: [113.04, 33.25], tier: 3, modern: "河南方城盆地東北口，楚方城防線以此段示意", conf: medium, status: draft}
+  - {id: cn.jishi, name: 棘津, kind: ford, coord: [114.90, 35.22], tier: 3, modern: "河南延津至長垣間古黃河渡口，定位為示意", conf: low, status: draft}
+  - {id: cn.qunshu, name: 群舒（舒城）, kind: city, coord: [116.94, 31.46], tier: 3, modern: "安徽舒城至廬江一帶，舒、舒庸、舒鳩等分布", conf: low, status: draft}
+  - {id: cn.fei-xianyu, name: 肥, kind: city, coord: [114.92, 38.02], tier: 3, modern: "河北晉州一帶肥國故地", conf: medium, status: draft}
+  - {id: cn.yuci, name: 榆次, kind: city, coord: [112.70, 37.68], tier: 3, modern: "山西晉中榆次舊城一帶", conf: medium, status: draft}
+  - {id: cn.xianyu-route, name: 太行井陘西口, kind: pass, coord: [113.79, 37.95], tier: 3, modern: "山西平定東側，綿河谷道", conf: medium, status: draft}
+  - {id: cn.shiyi, name: 石邑, kind: city, coord: [114.30, 38.08], tier: 3, modern: "河北石家莊鹿泉一帶", conf: medium, status: draft}
+  - {id: cn.zhongli, name: 鍾離, kind: city, coord: [117.61, 32.95], tier: 3, modern: "安徽鳳陽臨淮關及鍾離國遺存範圍", conf: high, status: draft}
+  - {id: cn.jifu, name: 雞父, kind: battlefield, coord: [115.50, 32.46], tier: 3, modern: "河南固始北至安徽阜南南一帶，雞父戰地待考", conf: low, status: draft}
+  - {id: cn.huai-ford, name: 淮汭（示意）, kind: ford, coord: [115.95, 32.45], tier: 3, modern: "淮河上游入安徽前後水陸轉接區，確址待考", conf: low, status: draft}
+  - {id: cn.boju, name: 柏舉, kind: battlefield, coord: [114.42, 31.55], tier: 3, modern: "湖北孝昌、小悟山一帶的比定區，另有麻城等說", conf: low, status: draft}
+  - {id: cn.shang, name: 商, aliases: [商邑, 商於], kind: city, coord: [110.29, 33.70], modern: 陝西丹鳳龍駒寨西古城村商邑遺址，為商於道上的一座城, conf: medium, tier: 3, status: draft}
+  - {id: cn.jiagu, name: 夾谷, kind: city, coord: [117.69, 36.32], tier: 3, modern: "取山東萊蕪北境說，另有淄川及蘇北等說", conf: low, status: draft}
+  - {id: cn.zuili, name: 檇李, kind: city, coord: [120.61, 30.68], tier: 3, modern: "浙江嘉興西南至桐鄉一帶，古戰場位置待考", conf: low, status: draft}
+  - {id: cn.fujiao, name: 夫椒, kind: battlefield, coord: [120.13, 31.38], tier: 3, modern: "江蘇無錫太湖馬山一帶，傳統地望有異", conf: low, status: draft}
+  - {id: cn.ailing, name: 艾陵, kind: battlefield, coord: [117.58, 36.27], tier: 3, modern: "山東萊蕪附近，另有泰安、新泰說", conf: low, status: draft}
+  - {id: cn.huangchi, name: 黃池, kind: city, coord: [114.40, 34.94], modern: 河南封丘南荊隆宮壩臺村一帶，會盟地另有原陽說, conf: low, tier: 3, status: draft}
+  - {id: cn.juze, name: 笠澤, kind: battlefield, coord: [120.64, 30.99], tier: 3, modern: "江蘇蘇州吳江松陵附近的古水道一帶", conf: low, status: draft}
+  - {id: cn.dali, name: 大荔, kind: city, coord: [109.94, 34.78], tier: 3, modern: "陝西大荔洛河以東", conf: medium, status: draft}
+  - {id: cn.linjin, name: 臨晉, kind: city, coord: [110.30, 34.82], tier: 3, modern: "陝西大荔縣朝邑鎮、臨晉故城與黃河渡口一帶", conf: medium, status: draft}
   # ── 東晉十六國 ──
   - {id: cn.shitou, name: 石頭城, kind: fort, coord: [118.76, 32.05], tier: 3, modern: "江蘇南京清涼山石頭城遺址一帶", conf: high, status: draft}
   - {id: cn.zhuque-heng, name: 朱雀橋, kind: ford, coord: [118.79, 32.02], tier: 3, modern: "江蘇南京秦淮河武定橋至鎮淮橋一帶", conf: medium, status: draft}

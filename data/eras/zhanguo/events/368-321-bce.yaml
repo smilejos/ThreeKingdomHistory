@@ -1,0 +1,338 @@
+events:
+  - id: cn.364-daliang-capital
+    type: migration
+    title: 魏惠王把都城搬到大梁
+    start: "-363-04"
+    place: cn.daliang-wei
+    importance: 2
+    kid: 魏惠王把都城由安邑搬到大梁。大梁在中原的平原上，水路和陸路都很方便。
+    detail: 採《水經注·渠水》引古本《竹書紀年》惠王六年夏正四月甲寅，換算前364年。〈魏世家〉正文繫三十一年，集解所引作九年。路線經中條山北側與軹關陘。
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏惠王]}
+    routes:
+      - {polity: cn.wei-warring, kind: migration, path: [cn.anyi, cn.zhiguanxing, cn.wangye-wei, [114.02, 34.86], cn.daliang-wei]}
+    sources: [水經注·渠水, 史記·魏世家, 古本竹書紀年輯證·魏惠成王紀]
+    status: draft
+
+  - id: cn.364-shimen
+    type: battle
+    title: 秦、魏在石門交戰
+    start: ~-363-08
+    place: cn.shimen
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍東進，在石門打敗魏軍。這是秦獻公爭取黃河兩岸地盤的一次勝仗。
+    detail: 《秦本紀》獻公二十一年，《通鑑》周顯王五年，未載月。石門地望有河東、洛水西岸等說，本圖採河東說。
+    sides:
+      - {polity: cn.qin, leaders: [秦獻公]}
+      - {polity: cn.wei-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yueyang, cn.pubanjin, cn.shimen]}
+      - {polity: cn.wei-warring, kind: march, path: [cn.anyi, cn.shimen]}
+    sources: [史記·秦本紀, 資治通鑑·卷2]
+    status: draft
+
+  - id: cn.362-shaoliang
+    type: battle
+    title: 秦、魏在少梁交戰
+    start: ~-361-06
+    place: cn.shaoliang
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍在黃河西邊的少梁打敗魏軍，俘虜了魏將公叔痤。幾年後，兩國還會在這裡交戰。
+    detail: 《通鑑》繫周顯王七年，月不詳。《秦本紀》與《魏世家》對將領名字的寫法有差別。少梁地望從陝西韓城南。
+    sides:
+      - {polity: cn.qin, leaders: [秦獻公]}
+      - {polity: cn.wei-warring, leaders: [公叔痤]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yueyang, [109.83, 35.04], cn.shaoliang]}
+      - {polity: cn.wei-warring, kind: march, path: [cn.anyi, [110.63, 35.38], cn.shaoliang]}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·魏世家]
+    status: draft
+
+  - id: cn.361-qin-seeks-talent
+    type: politics
+    title: 秦孝公招攬人才
+    start: ~-360-06
+    place: cn.yueyang
+    importance: 2
+    kid: 秦孝公想讓秦國強起來，請各地有本事的人來出主意。後來叫作商鞅的公孫鞅，聽到消息便離魏入秦。
+    detail: 《通鑑》顯王八年、《秦本紀》孝公元年載求賢令。入秦確月不詳，放在招賢年。
+    sides:
+      - {polity: cn.qin, leaders: [秦孝公, 公孫鞅]}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·商君列傳]
+    status: draft
+
+  - id: cn.356-shang-yang-reform
+    type: politics
+    title: 商鞅在秦國推行變法
+    start: ~-355-06
+    place: cn.yueyang
+    importance: 1
+    kid: 秦孝公讓商鞅訂新規矩。努力耕種或打仗立功可以得獎勵。秦國用這些規矩來增加糧食，也讓軍隊更聽指揮。
+    detail: 採《通鑑》顯王十三年。〈商君列傳〉依敘事先後記變法，在年份上有前359年說。史書無確月。
+    sides:
+      - {polity: cn.qin, leaders: [秦孝公, 商鞅]}
+    sources: [資治通鑑·卷2, 史記·商君列傳, 史記·秦本紀]
+    status: draft
+
+  - id: cn.354-wei-sieges-handan
+    type: siege
+    title: 魏軍圍攻邯鄲
+    start: ~-353-06
+    end: ~-352-07
+    place: cn.handan
+    importance: 2
+    kid: 魏國出兵圍住邯鄲。趙國很難獨自解圍，便向齊國等鄰國求援。
+    detail: 《通鑑》周顯王十五年起圍，次年邯鄲降魏。原文未載起訖月，圖把失城排在桂陵交戰同一個約月。
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏惠王]}
+      - {polity: cn.zhao-warring, leaders: [趙成侯]}
+    routes:
+      - {polity: cn.wei-warring, kind: march, path: [cn.daliang-wei, cn.huangchi, cn.ye, cn.julu-ford, cn.handan]}
+    sources: [資治通鑑·卷2, 史記·趙世家, 史記·魏世家]
+    status: draft
+
+  - id: cn.353-guiling
+    type: battle
+    title: 桂陵之戰，齊國出兵救趙
+    start: ~-352-07
+    place: cn.guiling
+    importance: 1
+    winner: cn.qi-warring
+    kid: 魏軍正在攻趙，孫臏建議齊軍去威脅魏都大梁。魏軍回頭，齊軍在桂陵打敗它。這就是「圍魏救趙」。
+    detail: 《通鑑》周顯王十六年，月無載。銀雀山漢簡《孫臏兵法》〈擒龐涓〉記桂陵擒龐涓，和《史記》馬陵記龐涓之死可分開理解。桂陵取菏澤說，另有長垣說。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田忌, 孫臏], team: 1}
+      - {polity: cn.zhao-warring, team: 1}
+      - {polity: cn.wei-warring, leaders: [龐涓]}
+    routes:
+      - {polity: cn.qi-warring, kind: march, path: [cn.linzi, cn.lishancheng, cn.donga-qin, cn.guiling]}
+      - {polity: cn.wei-warring, kind: retreat, path: [cn.handan, cn.ye, cn.baima, cn.guiling]}
+    sources: [資治通鑑·卷2, 史記·孫子吳起列傳, 銀雀山漢簡·孫臏兵法·擒龐涓]
+    status: draft
+
+  - id: cn.352-shang-yang-anyi
+    type: siege
+    title: 商鞅圍住魏國舊都安邑
+    start: ~-351-06
+    place: cn.anyi
+    importance: 2
+    winner: cn.qin
+    kid: 商鞅帶秦軍圍攻安邑，城裡向秦投降了。這場仗讓魏國在黃河東邊的舊地也感到威脅。
+    detail: 《秦本紀》孝公十年及《通鑑》周顯王十七年。安邑此時歸降後，何時復屬魏未詳，以稍後魏仍有河東故地的狀態回推。月份未載。
+    sides:
+      - {polity: cn.qin, leaders: [商鞅]}
+      - {polity: cn.wei-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yueyang, cn.pubanjin, cn.anyi]}
+    sources: [史記·秦本紀, 資治通鑑·卷2]
+    status: draft
+
+  - id: cn.351-handan-return
+    type: alliance
+    title: 魏把邯鄲還給趙
+    start: ~-350-04
+    place: cn.handan
+    importance: 2
+    kid: 魏、趙在漳水邊訂下約定，魏國把佔領的邯鄲還給趙國。趙國又能以邯鄲為都城。
+    detail: 《通鑑》周顯王十八年，《趙世家》成侯二十四年，未載月。
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏惠王]}
+      - {polity: cn.zhao-warring, leaders: [趙成侯]}
+    sources: [資治通鑑·卷2, 史記·趙世家]
+    status: draft
+
+  - id: cn.351-shen-buhai
+    type: politics
+    title: 申不害在韓國當相國
+    start: ~-350-08
+    place: cn.xinzheng-han
+    importance: 2
+    kid: 韓昭侯請申不害幫忙管國。他要國君看清楚官員負責什麼，再看看他們做得怎麼樣。
+    detail: 取《通鑑》周顯王十八年入相，月不詳。《老子韓非列傳》記其相韓十五年。
+    sides:
+      - {polity: cn.han-warring, leaders: [韓昭侯, 申不害]}
+    sources: [資治通鑑·卷2, 史記·老子韓非列傳]
+    status: draft
+
+  - id: cn.350-qin-xianyang-capital
+    type: migration
+    title: 秦遷都咸陽，推行新制度
+    start: ~-349-06
+    place: cn.xianyang-qin
+    importance: 1
+    kid: 秦國搬到咸陽，也把不少村鎮合成縣，由國君派官員來管。量長短、稱重量也漸漸有了共同標準。
+    detail: 《秦本紀》孝公十二年、《通鑑》顯王十九年記遷都置縣，與商鞅銅方升銘所見量制相參。月份不詳，改制分年推行。
+    sides:
+      - {polity: cn.qin, leaders: [秦孝公, 商鞅]}
+    routes:
+      - {polity: cn.qin, kind: migration, path: [cn.yueyang, cn.xianyang-qin]}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·商君列傳]
+    status: draft
+
+  - id: cn.341-maling
+    type: battle
+    title: 馬陵之戰，齊軍打敗魏軍
+    start: ~-340-06
+    place: cn.maling
+    importance: 1
+    winner: cn.qi-warring
+    kid: 魏國攻韓，齊國再次出兵。孫臏讓魏軍誤以為齊軍人越來越少，等魏軍追到馬陵，齊軍打了勝仗。
+    detail: 採《通鑑》周顯王二十八年（前341年），另有前342年說。〈魏世家〉寫伐趙而救趙，從《通鑑》伐韓說。馬陵取郯城東北說，另有莘縣等說，月無載。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田忌, 孫臏], team: 1}
+      - {polity: cn.wei-warring, leaders: [龐涓, 太子申]}
+      - {polity: cn.han-warring, team: 1}
+    routes:
+      - {polity: cn.qi-warring, kind: march, path: [cn.linzi, cn.ju-county, cn.maling]}
+      - {polity: cn.wei-warring, kind: march, path: [cn.yangdi, cn.daliang-wei, cn.pengcheng, cn.maling]}
+    sources: [資治通鑑·卷2, 史記·孫子吳起列傳, 史記·魏世家, 史記·六國年表]
+    status: draft
+
+  - id: cn.340-shang-yang-wei
+    type: battle
+    title: 商鞅擊敗魏公子卬
+    start: ~-339-06
+    place: cn.linjin-ford
+    importance: 2
+    winner: cn.qin
+    kid: 魏國剛在馬陵打了敗仗，秦國便出兵。商鞅俘虜了魏將公子卬，秦、魏接下來還在黃河西岸爭奪。
+    detail: 《通鑑》周顯王二十九年，月、確址未詳，以秦魏河西戰場示意。〈魏世家〉把遷都連在敗戰後，本文採古本《竹書紀年》遷都較早說。
+    sides:
+      - {polity: cn.qin, leaders: [商鞅]}
+      - {polity: cn.wei-warring, leaders: [公子卬]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xianyang-qin, cn.yueyang, cn.linjin-ford]}
+      - {polity: cn.wei-warring, kind: march, path: [cn.anyi, cn.linjin-ford]}
+    sources: [資治通鑑·卷2, 史記·商君列傳, 史記·魏世家]
+    status: draft
+
+  - id: cn.338-shang-yang-dies
+    type: death
+    title: 秦孝公去世，商鞅遇害
+    start: ~-337-06
+    place: cn.shang
+    importance: 2
+    kid: 支持商鞅的秦孝公去世，新君即位後，商鞅逃回封地，後來被殺害。他推行的許多制度仍在秦國用下去。
+    detail: 《通鑑》繫周顯王三十一年，〈商君列傳〉記逃向魏而被拒，又入商邑。史書未載月。
+    sides:
+      - {polity: cn.qin, leaders: [秦孝公, 秦惠文王, 商鞅]}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·商君列傳]
+    status: draft
+
+  - id: cn.336-mencius-meets-wei
+    type: politics
+    title: 孟子到大梁見魏惠王
+    start: ~-335-06
+    place: cn.daliang-wei
+    importance: 2
+    kid: 孟子見到魏惠王。魏王想知道怎麼讓國家得到好處，孟子請他先想想怎麼照顧百姓。
+    detail: 《孟子·梁惠王上》載對話，未繫年；《通鑑》敘在顯王三十三年。學界另有較晚繫年，暫從《通鑑》並標約月。
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏惠王, 孟子]}
+    sources: [孟子·梁惠王章句上, 資治通鑑·卷2]
+    status: draft
+
+  - id: cn.334-xuzhou-kings
+    type: alliance
+    title: 齊、魏在徐州互認王號
+    start: ~-333-06
+    place: cn.xuzhou-qi
+    importance: 2
+    kid: 齊國和魏國的君主在徐州見面，彼此承認對方的王號。此時，周王已不是各國唯一稱王的人。
+    detail: 《通鑑》顯王三十五年，《六國年表》有會徐州一系記錄，並參惠成王改元的《竹書紀年》輯證。徐州採齊之薛附近說，月不詳。
+    sides:
+      - {polity: cn.qi-warring}
+      - {polity: cn.wei-warring, leaders: [魏惠王]}
+    sources: [資治通鑑·卷2, 史記·六國年表, 古本竹書紀年輯證·魏惠成王紀]
+    status: draft
+
+  - id: cn.330-qin-west-of-yellow-river
+    type: politics
+    title: 魏把河西交給秦
+    start: ~-329-06
+    place: cn.shaoliang
+    importance: 2
+    kid: 秦軍威脅魏國在黃河邊的城，魏國交出了少梁和河西土地。秦的地盤向東推到了黃河。
+    detail: 《通鑑》顯王三十九年，《秦本紀》惠文君八年，未載月。河西各城並非在同一時刻全數易手，臨晉已屬此一進程。
+    sides:
+      - {polity: cn.wei-warring}
+      - {polity: cn.qin, leaders: [秦惠文王]}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·魏世家]
+    status: draft
+
+  - id: cn.329-qin-crosses-yellow-river
+    type: battle
+    title: 秦軍渡河，攻魏河東
+    start: ~-328-06
+    place: cn.xintian
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍渡過黃河，拿下魏國河東幾座城。兩國爭奪的地方已到了黃河東岸。
+    detail: 《通鑑》顯王四十年記秦取汾陰、皮氏、焦，秦紀並記曲沃等地的得失。路線以蒲阪津及汾河下游示意，確月不詳。
+    sides:
+      - {polity: cn.qin}
+      - {polity: cn.wei-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.linjin-ford, cn.pubanjin, [110.62, 35.38], cn.xintian]}
+    sources: [資治通鑑·卷2, 史記·秦本紀]
+    status: draft
+
+  - id: cn.328-qin-shang-commandery
+    type: politics
+    title: 魏把上郡交給秦
+    start: ~-327-06
+    place: cn.gaonu
+    importance: 2
+    kid: 魏國把黃河西北一帶的上郡交給秦。秦國從此能把據點往陝北推得更遠。
+    detail: 《通鑑》顯王四十一年載張儀取蒲陽後魏獻上郡十五縣，月不詳。膚施格兼示後來的上郡北緣，秦向北經營的確切界線待考。
+    sides:
+      - {polity: cn.qin, leaders: [張儀]}
+      - {polity: cn.wei-warring}
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·張儀列傳]
+    status: draft
+
+  - id: cn.325-qin-first-king
+    type: politics
+    title: 秦惠文君正式稱王
+    start: "-324-04"
+    place: cn.xianyang-qin
+    importance: 2
+    kid: 秦惠文君開始稱王。原本是諸侯的秦國，這時已能和東方各國以王的身分交往。
+    detail: 《通鑑》顯王四十四年引秦事記四月戊午。照《通鑑》所引秦史紀月記四月，主表依周王年；依《秦本紀》次年改元。
+    sides:
+      - {polity: cn.qin, leaders: [秦惠文王]}
+    sources: [資治通鑑·卷2, 史記·秦本紀]
+    status: draft
+
+  - id: cn.323-kings-and-alliances
+    type: alliance
+    title: 諸侯拉盟友，合縱與連橫
+    start: ~-322-06
+    place: cn.daliang-wei
+    importance: 1
+    kid: 有些國家想聯手擋住強國，這種做法叫「合縱」。秦也會和其中一國單獨談合作，拆開聯盟，這叫「連橫」。
+    detail: 《通鑑》顯王四十六年記韓、燕稱王及張儀會齊楚之相，隔年張儀又入魏；《戰國策》的遊說辭可能誇大。此卡以當年的多國外交說明兩個詞，月不詳，圖釘取魏都。
+    sides:
+      - {polity: cn.wei-warring}
+      - {polity: cn.han-warring}
+      - {polity: cn.yan-warring}
+      - {polity: cn.zhao-warring}
+      - {polity: cn.qin, leaders: [張儀]}
+    sources: [資治通鑑·卷2, 史記·張儀列傳, 戰國策·魏策一]
+    status: draft
+
+  - id: cn.322-tian-ying-xue
+    type: politics
+    title: 齊王把薛封給田嬰
+    start: ~-321-04
+    place: cn.xue
+    importance: 3
+    kid: 齊王把薛這片地方交給田嬰管理。後來，田嬰的兒子孟嘗君也以薛為自己的封地。
+    detail: 《通鑑》周顯王四十七年校本補夏四月，〈孟嘗君列傳〉有年次差異。以約四月表示補入的紀月。薛早期獨立、滅國與齊封地之間的確切交接待考。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田嬰]}
+      - {polity: cn.xue-state}
+    sources: [資治通鑑·卷2, 史記·孟嘗君列傳]
+    status: draft

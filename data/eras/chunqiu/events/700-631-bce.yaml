@@ -1,0 +1,452 @@
+# 史書月名照錄，確月無載時以約月（~）安排。
+status: draft
+events:
+  - id: cn.-689-ji-goes
+    type: politics
+    title: 紀侯離開紀國
+    start: "~-689-05"
+    place: cn.jitai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.ji-state}
+      - {polity: cn.qi-warring}
+    kid: 齊國步步進逼，紀侯把剩下的地方交給弟弟，自己離開了紀國。
+    detail: 《春秋》《左傳》魯莊公四年夏記紀侯大去其國，經傳未記確月，周正約置五月。前一年紀季以酅入齊。
+    sources: [春秋·莊公三至四年, 左傳·莊公四年]
+
+  - id: cn.-688-chu-ying
+    type: migration
+    title: 楚文王把國都搬到郢
+    start: "~-688-06"
+    place: cn.ying
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚文王]}
+    kid: 楚文王把大本營移到郢。靠著長江和漢水，楚國可以更方便地往附近發展。
+    detail: 《史記·楚世家》繫楚文王即位始都郢，月無載。早期丹陽和郢的地望有歧說，郢取紀南城作楚都代表。
+    sources: [史記·楚世家]
+
+  - id: cn.-684-qi-huan-guan-zhong
+    type: succession
+    title: 齊桓公回國，任用管仲
+    start: "~-684-06"
+    place: cn.linzi
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊桓公, 管仲, 鮑叔牙]}
+      - {polity: cn.lu-state, leaders: [魯莊公]}
+    kid: 齊國兩位公子爭著回去做國君。小白先回國，成了齊桓公，後來還請曾經幫對手的管仲來治理齊國。
+    detail: 《春秋》《左傳》魯莊公九年夏記小白入齊，未記入城確月，取約六月。管仲回齊在秋日乾時之戰後，月份按周正。
+    sources: [春秋·莊公九年, 左傳·莊公九年, 史記·齊太公世家, 國語·齊語]
+
+  - id: cn.-683-changshao
+    type: battle
+    title: 魯國在長勺打退齊軍
+    start: "-683-01"
+    place: cn.changshao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.lu-state, leaders: [魯莊公, 曹劌]}
+      - {polity: cn.qi-warring}
+    winner: cn.lu-state
+    kid: 齊軍來攻魯國。曹劌勸魯莊公等齊軍鼓聲響過三次再出兵，魯軍在長勺打退了齊軍。
+    detail: 《春秋》《左傳》魯莊公十年春王正月，周正。長勺地望未定，取萊蕪一帶。
+    sources: [春秋·莊公十年, 左傳·莊公十年]
+    routes:
+      - {polity: cn.qi-warring, kind: march, label: 齊軍西南進, path: [cn.linzi, [118.11, 36.54], cn.changshao]}
+      - {polity: cn.lu-state, kind: march, label: 魯軍北上, path: [cn.qufu, [117.40, 35.90], cn.changshao]}
+
+  - id: cn.-680-beixing
+    type: alliance
+    title: 齊桓公召集北杏之會
+    start: "~-680-03"
+    place: cn.beixing
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊桓公]}
+      - {polity: cn.song-state}
+      - {polity: cn.chen-state}
+      - {polity: cn.cai-state}
+    kid: 宋國發生內亂，齊桓公和幾國代表在北杏會面。齊開始召集諸侯一起處理各國的事。
+    detail: 《春秋》《左傳》魯莊公十三年春載北杏之會，未載確月，取約三月，周正。與會另有邾。
+    sources: [春秋·莊公十三年, 左傳·莊公十三年, 史記·齊太公世家]
+
+  - id: cn.-679-chu-xi
+    type: battle
+    title: 楚攻下息國
+    start: "~-679-06"
+    place: cn.xi-xiguo
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚文王]}
+      - {polity: cn.xi-state}
+    winner: cn.chu-warring
+    kid: 息和蔡鬧翻，把楚國也捲了進來。楚後來趁機攻下息，淮河上游又多了一處楚國據點。
+    detail: 《左傳·莊公十四年》追述楚滅息並再伐蔡，周正，無確月。左傳以蔡侯與息侯家族衝突解釋事端。
+    sources: [左傳·莊公十年, 左傳·莊公十四年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 沿淮東進, path: [cn.sui, cn.minge, cn.xi-xiguo]}
+
+  - id: cn.-678-quwo-unites-jin
+    type: succession
+    title: 曲沃取代晉國原來的君主
+    start: "~-678-06"
+    place: cn.quwo
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉武公]}
+      - {polity: cn.zhou, leaders: [周釐王]}
+    kid: 曲沃的力量勝過原來的晉君。曲沃武公拿下晉，後來獲周王承認，成了新的晉君。
+    detail: 《史記·晉世家》先記曲沃武公滅晉侯緡，再記受周命，與年表的連續紀年略有出入。本圖取前679年作曲沃取代晉君的約年。
+    sources: [史記·晉世家, 史記·十二諸侯年表, 左傳·莊公十六年]
+
+  - id: cn.-677-chu-deng
+    type: battle
+    title: 楚滅鄧國
+    start: "~-677-10"
+    place: cn.deng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚文王]}
+      - {polity: cn.deng-state}
+    winner: cn.chu-warring
+    kid: 鄧國守在漢水北岸。楚文王幾次往北用兵，最後把鄧納入楚國。
+    detail: 《左傳·莊公十六年》於冬條後敘楚文王滅鄧，前置莊公六年的經過。通行繫年取前678年，確月未詳，周正冬段取約十月。
+    sources: [左傳·莊公六年, 左傳·莊公十六年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 沿漢水北上, path: [cn.xiong, [112.15, 31.75], cn.deng]}
+
+  - id: cn.-676-qin-yong
+    type: migration
+    title: 秦德公遷到雍
+    start: "~-676-06"
+    place: cn.yong-qin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦德公]}
+    kid: 秦德公搬到雍城。這座城位在關中西部，往後很長一段時間都是秦國的大本營。
+    detail: 《史記·秦本紀》秦德公元年始居雍城大鄭宮，無確月。
+    sources: [史記·秦本紀, 史記·十二諸侯年表]
+
+  - id: cn.-663-qi-shanrong
+    type: battle
+    title: 齊桓公北上救燕
+    start: "~-663-10"
+    place: cn.wuzhong
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊桓公]}
+      - {polity: cn.yan-warring}
+      - {polity: cn.shanrong}
+    winner: cn.qi-warring
+    kid: 燕國受山戎進攻，齊桓公出兵幫忙。齊軍走到燕國以東，也到了孤竹一帶。
+    detail: 《春秋》魯莊公三十年冬記齊人伐山戎，三十一年六月送戎捷。《史記·齊太公世家》敘救燕。起點採前664年冬取約十月，確月未載，周正。路線沿燕山南緣，屬概略。
+    sources: [春秋·莊公三十至三十一年, 史記·齊太公世家]
+    routes:
+      - {polity: cn.qi-warring, kind: march, label: 燕山南緣, path: [cn.ji-yan, cn.wuzhong, cn.lingzhi, cn.guzhu]}
+
+  - id: cn.-660-jin-three-states
+    type: battle
+    title: 晉攻取耿、霍和魏
+    start: "~-660-06"
+    place: cn.wei-ruicheng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉獻公, 趙夙, 畢萬]}
+      - {polity: cn.small-states}
+    winner: cn.jin-state
+    kid: 晉獻公攻下黃河、汾水旁的三個小國。耿封給趙夙，古魏地封給畢萬，後來趙、魏兩家都在晉國壯大。
+    detail: 《左傳·閔公元年》敘晉滅三國及分封，未載確月，月份按周正估計。《史記·晉世家》也記耿、霍、魏。
+    sources: [左傳·閔公元年, 史記·晉世家, 史記·魏世家]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 南下河東, path: [cn.tang-jin, cn.anyi, cn.wei-ruicheng]}
+      - {polity: cn.jin-state, kind: march, label: 汾谷北上, path: [cn.tang-jin, [112.00, 36.04], cn.huo]}
+
+  - id: cn.-659-di-wei
+    type: battle
+    title: 狄攻入衛，衛人渡河
+    start: "-659-12"
+    place: cn.chaoge
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.di-red}
+      - {polity: cn.wei-minor, leaders: [衛懿公]}
+    winner: cn.di-red
+    kid: 狄人的軍隊攻進衛國，衛懿公戰死。衛人渡河暫住在漕，後來才在諸侯幫助下重建家園。
+    detail: 《春秋》《左傳》魯閔公二年冬十二月，周正。《左傳》稱狄，本圖借太行一帶狄部的赤狄色示意朝歌失守後的短期控制。
+    sources: [春秋·閔公二年, 左傳·閔公二年, 史記·衛康叔世家]
+    routes:
+      - {polity: cn.di-red, kind: march, label: 太行南口, path: [cn.lucheng, cn.huguan, [113.69, 35.62], cn.chaoge]}
+      - {polity: cn.wei-minor, kind: retreat, label: 衛人渡河, path: [cn.chaoge, cn.ju-nan, cn.cao-wei]}
+
+  - id: cn.-658-qi-rescues-xing
+    type: migration
+    title: 諸侯救邢，邢遷夷儀
+    start: "-658-06"
+    place: cn.yi-xing
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.xing-state}
+      - {polity: cn.qi-warring, leaders: [齊桓公]}
+      - {polity: cn.song-state}
+      - {polity: cn.cao-state}
+    kid: 狄人威脅邢國。齊、宋、曹出兵救邢，並幫邢在夷儀築城安置。
+    detail: 《春秋》《左傳》魯僖公元年夏六月，周正。夷儀本圖取魯西聊城附近的傳統地望，另有邢臺西說。
+    sources: [春秋·僖公元年, 左傳·僖公元年]
+    routes:
+      - {polity: cn.xing-state, kind: migration, label: 遷往夷儀, path: [cn.xiangguo, [114.76, 36.84], cn.yi-xing]}
+
+  - id: cn.-657-wei-chuqiu
+    type: migration
+    title: 諸侯幫衛在楚丘築城
+    start: "-657-01"
+    place: cn.chuqiu-wei
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wei-minor}
+      - {polity: cn.qi-warring, leaders: [齊桓公]}
+    kid: 衛人在漕安頓了一陣子，齊桓公召集諸侯幫忙在楚丘築城，衛國有了新的都城。
+    detail: 《春秋·僖公二年》春王正月城楚丘，《左傳》敘諸侯遷衛於此，周正。取滑縣一帶地望。
+    sources: [春秋·僖公二年, 左傳·僖公二年]
+    routes:
+      - {polity: cn.wei-minor, kind: migration, label: 衛遷楚丘, path: [cn.cao-wei, cn.chuqiu-wei]}
+
+  - id: cn.-655-shaoling
+    type: alliance
+    title: 齊楚在召陵訂盟
+    start: "~-655-04"
+    place: cn.zhaoling
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊桓公, 管仲]}
+      - {polity: cn.chu-warring, leaders: [屈完]}
+    kid: 齊桓公帶著諸侯軍隊南下。楚派屈完來交涉，兩邊最後在召陵約定停兵。
+    detail: 《春秋》《左傳》魯僖公四年春侵蔡遂伐楚，夏屈完來盟，均未載確月。約四月標示結盟。周正。
+    sources: [春秋·僖公四年, 左傳·僖公四年, 史記·齊太公世家]
+    routes:
+      - {polity: cn.qi-warring, kind: march, label: 蔡地到召陵, path: [cn.shangcai, cn.zhaoling]}
+
+  - id: cn.-654-jin-yu-guo
+    type: battle
+    title: 晉借虞國的路攻滅虢國
+    start: "-654-12"
+    place: cn.sanmenxia
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉獻公, 荀息]}
+      - {polity: cn.guo-state}
+      - {polity: cn.yu-state}
+    winner: cn.jin-state
+    kid: 虞國借路讓晉去攻虢。晉攻下虢國後，回程又攻下虞國，把這段黃河兩岸都握在手中。
+    detail: 《春秋》《左傳》魯僖公五年載八月圍上陽、冬十二月滅虢旋襲虞，周正。前658年晉虞已取下陽。
+    sources: [春秋·僖公二年及五年, 左傳·僖公二年及五年, 史記·晉世家]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 借道南下, path: [cn.anyi, cn.dayang, cn.xiayang, cn.sanmenxia]}
+      - {polity: cn.jin-state, kind: raid, label: 回師攻虞, path: [cn.sanmenxia, cn.xiayang, cn.dayang]}
+
+  - id: cn.-650-kuiqiu
+    type: alliance
+    title: 齊桓公主持葵丘會盟
+    start: "-650-09"
+    place: cn.kuiqiu
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊桓公]}
+      - {polity: cn.zhou}
+      - {polity: cn.lu-state, leaders: [魯僖公]}
+      - {polity: cn.song-state}
+      - {polity: cn.wei-minor}
+      - {polity: cn.zheng-state}
+      - {polity: cn.xu-state}
+      - {polity: cn.cao-state}
+    kid: 齊桓公邀諸侯在葵丘立約，周王也派代表參加。齊成了這時最有號召力的諸侯。
+    detail: 《春秋》《左傳》魯僖公九年夏會葵丘，秋九月諸侯特盟，取九月，周正。周使宰周公參會，另見賜胙。
+    sources: [春秋·僖公九年, 左傳·僖公九年, 國語·齊語]
+
+  - id: cn.-649-di-wen
+    type: battle
+    title: 狄滅溫，溫君逃往衛
+    start: "~-649-02"
+    place: cn.wen
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.di-red}
+      - {polity: cn.wen-state}
+      - {polity: cn.wei-minor}
+    winner: cn.di-red
+    kid: 狄人攻下黃河北岸的小國溫。溫國的國君逃到鄰近的衛國。
+    detail: 《春秋》魯僖公十年春記狄滅溫，確月未記，周正，取約二月。後來周襄王以溫等地給晉。
+    sources: [春秋·僖公十年, 左傳·僖公十年]
+    routes:
+      - {polity: cn.di-red, kind: march, label: 太行南麓, path: [cn.wangye-wei, cn.wen]}
+
+  - id: cn.-647-chu-huang
+    type: siege
+    title: 楚攻滅黃國
+    start: "-647-05"
+    place: cn.huang
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring}
+      - {polity: cn.huang-state}
+    winner: cn.chu-warring
+    kid: 黃國與齊結盟，仍沒能擋住近鄰楚國。楚圍攻黃，最後把它納入楚國。
+    detail: 《春秋》《左傳》魯僖公十二年夏五月明記楚滅黃，周正。前一年冬已見楚伐黃。
+    sources: [春秋·僖公十一至十二年, 左傳·僖公十二年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 沿淮東進, path: [cn.xi-xiguo, cn.huang]}
+
+  - id: cn.-644-hanyuan
+    type: battle
+    title: 秦在韓原俘虜晉惠公
+    start: "-644-11"
+    place: cn.han-jin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦穆公]}
+      - {polity: cn.jin-state, leaders: [晉惠公]}
+    winner: cn.qin
+    kid: 秦穆公曾送糧給晉。後來秦缺糧，晉卻不肯賣糧，兩國在韓原交戰，晉惠公被秦俘虜。
+    detail: 《春秋·僖公十五年》冬十一月壬戌書韓之戰，周正，從經。《左傳》詳戰事，《史記·秦本紀》亦繫十一月。韓原位置有河東、河西說，取河東。
+    sources: [春秋·僖公十五年, 左傳·僖公十五年, 史記·秦本紀]
+    routes:
+      - {polity: cn.qin, kind: march, label: 渡黃河赴韓原, path: [cn.zheng-huazhou, [110.19, 34.82], cn.puyi, cn.han-jin]}
+      - {polity: cn.jin-state, kind: march, label: 沿汾河迎秦, path: [cn.tang-jin, cn.geng, cn.han-jin]}
+
+  - id: cn.-640-liang-falls
+    type: battle
+    title: 秦併吞梁國
+    start: "~-640-12"
+    place: cn.shaoliang
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦穆公]}
+      - {polity: cn.liang-state}
+    winner: cn.qin
+    kid: 梁國在黃河西岸。國君經常要百姓築城，國內不安，秦趁機把梁併入版圖。
+    detail: 《春秋》魯僖公十九年冬記梁亡，月份未詳，周正，取約十二月。左傳記其國亂，秦遂取梁。
+    sources: [春秋·僖公十九年, 左傳·僖公十九年, 史記·秦本紀]
+    routes:
+      - {polity: cn.qin, kind: march, label: 洛水赴少梁, path: [cn.zheng-huazhou, cn.pengxi, cn.shaoliang]}
+
+  - id: cn.-637-luhun-moves
+    type: migration
+    title: 秦、晉把陸渾之戎遷到伊川
+    start: "~-637-09"
+    place: cn.luhun
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.luhun-rong}
+      - {polity: cn.qin}
+      - {polity: cn.jin-state}
+    kid: 秦和晉把一支戎人遷到周王都南方的伊水河谷。後來這支人就住在陸渾一帶。
+    detail: 《春秋》《左傳》魯僖公二十二年秋記事，周正，確月留作約九月。原居具體位置未定，僅標遷入地。
+    sources: [春秋·僖公二十二年, 左傳·僖公二十二年]
+
+  - id: cn.-637-hong
+    type: battle
+    title: 楚在泓水打敗宋
+    start: "-637-11"
+    place: cn.hong
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.song-state, leaders: [宋襄公]}
+      - {polity: cn.chu-warring}
+    winner: cn.chu-warring
+    kid: 宋襄公想當諸侯盟主，在泓水和楚軍交戰。楚軍打敗宋軍，宋襄公也受了傷。
+    detail: 《春秋》《左傳》魯僖公二十二年冬十一月，周正。泓水地望有異，路線沿豫東平原示意。
+    sources: [春秋·僖公二十二年, 左傳·僖公二十二年, 史記·宋微子世家]
+    routes:
+      - {polity: cn.song-state, kind: march, label: 宋軍出城, path: [cn.suiyang, cn.hong]}
+      - {polity: cn.chu-warring, kind: march, label: 楚軍北上, path: [cn.chen-qin, [115.05, 34.11], cn.hong]}
+
+  - id: cn.-635-chonger-returns
+    type: succession
+    title: 重耳回國，成為晉文公
+    start: "-635-02"
+    place: cn.tang-jin
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉文公, 狐偃]}
+      - {polity: cn.qin, leaders: [秦穆公]}
+    kid: 公子重耳在外流亡多年，得到秦穆公幫助回到晉國。他成了晉文公，召集跟隨他的人一起治理晉國。
+    detail: 《左傳·僖公二十四年》載秦伯納重耳，二月晉師軍廬柳及入曲沃，周正，取二月。路線用渭河至河東的蒲津走廊，渡點為示意。
+    sources: [左傳·僖公二十四年, 史記·晉世家, 國語·晉語四]
+    routes:
+      - {polity: cn.jin-state, kind: migration, label: 重耳返晉, path: [cn.yong-qin, cn.zheng-huazhou, cn.puyi, cn.quwo, cn.tang-jin]}
+
+  - id: cn.-634-wei-takes-xing
+    type: battle
+    title: 衛攻滅邢國
+    start: "-634-01"
+    place: cn.yi-xing
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.wei-minor, leaders: [衛文公]}
+      - {polity: cn.xing-state}
+    winner: cn.wei-minor
+    kid: 邢在夷儀安頓多年後受衛國進攻，都城失守，邢國也就結束了。
+    detail: 《春秋》《左傳》魯僖公二十五年春王正月記衛滅邢，周正。
+    sources: [春秋·僖公二十五年, 左傳·僖公二十五年]
+    routes:
+      - {polity: cn.wei-minor, kind: march, label: 楚丘北上, path: [cn.chuqiu-wei, [114.77, 36.11], cn.yi-xing]}
+
+  - id: cn.-634-jin-restores-king
+    type: politics
+    title: 晉文公幫周襄王回王城
+    start: "-634-04"
+    place: cn.wangcheng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉文公]}
+      - {polity: cn.zhou, leaders: [周襄王]}
+    kid: 周王室有人爭位，周襄王逃出王城。晉文公出兵把他接回去，周王把黃河北岸幾處土地給了晉。
+    detail: 《左傳·僖公二十五年》夏四月記晉納王、王入王城，又賜陽樊、溫、原、攢茅之田，周正。以溫、原、野王周緣示意，陽樊與野王不能等同。
+    sources: [左傳·僖公二十五年, 史記·周本紀, 國語·周語中]
+
+  - id: cn.-631-chengpu
+    type: battle
+    title: 晉在城濮打敗楚國
+    start: "-631-04"
+    place: cn.chengpu
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉文公, 先軫], team: 1}
+      - {polity: cn.qi-warring, team: 1}
+      - {polity: cn.qin, team: 1}
+      - {polity: cn.song-state, team: 1}
+      - {polity: cn.chu-warring, leaders: [子玉], team: 2}
+    winner: cn.jin-state
+    kid: 楚圍攻宋國，晉文公率軍來解圍，後來成了諸侯盟主。晉軍先往後退，再和盟軍在城濮打敗楚軍。晉文公後來成了諸侯盟主。
+    detail: 《春秋》《左傳》魯僖公二十八年夏四月，周正。《左傳》另載取曹、楚救衛及晉退三舍，地圖以濟水與古黃河平原示意。同年五月，晉文公於踐土會諸侯，受周王命為侯伯。
+    sources: [春秋·僖公二十八年, 左傳·僖公二十八年, 史記·晉世家]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 出曹赴城濮, path: [cn.dingtao-qin, [115.35, 35.18], cn.chengpu]}
+      - {polity: cn.chu-warring, kind: march, label: 救衛赴城濮, path: [cn.puyang, [115.12, 35.52], cn.chengpu]}

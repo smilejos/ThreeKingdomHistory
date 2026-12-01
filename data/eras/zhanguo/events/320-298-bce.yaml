@@ -1,0 +1,260 @@
+events:
+  - id: cn.318-hangu-alliance
+    type: battle
+    title: 五國合兵攻函谷關
+    start: ~-317-06
+    place: cn.hangu-qin
+    importance: 2
+    winner: cn.qin
+    kid: 幾國出兵想擋住秦國擴張。秦軍守住西進必經的函谷關，聯軍沒能打進去。
+    detail: 《通鑑》慎靚王三年，列楚、趙、魏、韓、燕。〈秦本紀〉另列韓、趙、魏、燕、齊及匈奴。此處採《通鑑》名單，路線只畫魏、韓軍可經的河洛幹道。月不詳。
+    sides:
+      - {polity: cn.chu-warring, team: 1}
+      - {polity: cn.zhao-warring, team: 1}
+      - {polity: cn.wei-warring, team: 1}
+      - {polity: cn.han-warring, team: 1}
+      - {polity: cn.yan-warring, team: 1}
+      - {polity: cn.qin}
+    routes:
+      - {polity: cn.wei-warring, kind: march, path: [cn.daliang-wei, cn.xingyang, cn.luoyang, cn.mianchi, cn.hangu-qin]}
+      - {polity: cn.han-warring, kind: march, path: [cn.xinzheng-han, cn.yiyang-hongnong, cn.mianchi, cn.hangu-qin]}
+    sources: [資治通鑑·卷3, 史記·秦本紀, 戰國策·中山策]
+    status: draft
+
+  - id: cn.316-yan-yields-to-zizhi
+    type: politics
+    title: 燕王噲把國政交給子之
+    start: ~-315-04
+    place: cn.ji-yan
+    importance: 2
+    kid: 燕王噲把權力交給相國子之。燕國內部有人反對，不久就發生爭鬥，鄰國也趁機進兵。
+    detail: 《通鑑》慎靚王五年，《燕召公世家》《燕策一》有勸禪的說辭，可能經過編飾。確月未詳。
+    sides:
+      - {polity: cn.yan-warring, leaders: [燕王噲, 子之]}
+    sources: [資治通鑑·卷3, 史記·燕召公世家, 戰國策·燕策一]
+    status: draft
+
+  - id: cn.316-qin-takes-ba-shu
+    type: battle
+    title: 秦攻下蜀，也取得巴地
+    start: ~-315-07
+    place: cn.chengdu
+    importance: 1
+    winner: cn.qin
+    kid: 秦軍沿著秦嶺和山谷南下，攻入成都平原。秦國接著掌握巴、蜀的軍事和糧食據點，能從長江上游向東發展。
+    detail: 《通鑑》慎靚王五年、〈秦本紀〉後元九年記取蜀，《華陽國志》補巴、苴經過。「十月」見《華陽國志》蜀志，與不同秦紀年口徑的換算有爭議，採通行前316年並以約月標西進漢中、沿金牛道入蜀及巴地交接。
+    sides:
+      - {polity: cn.qin, leaders: [司馬錯, 張儀]}
+      - {polity: cn.shu-state}
+      - {polity: cn.ba-state}
+      - {polity: cn.ju-shu}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.chencang, cn.sanguan, cn.hechi, cn.jiameng, cn.jiange, cn.chengdu]}
+      - {polity: cn.qin, kind: naval, path: [[106.15, 30.82], cn.dianjiang, cn.jiangzhou], label: 取巴示意}
+    sources: [史記·秦本紀, 資治通鑑·卷3, 華陽國志·蜀志, 華陽國志·巴志]
+    status: draft
+
+  - id: cn.314-qi-enters-yan
+    type: battle
+    title: 燕國內亂，齊軍進入燕都
+    start: ~-313-06
+    place: cn.ji-yan
+    importance: 2
+    winner: cn.qi-warring
+    kid: 燕國為誰來掌權打了起來。齊軍趁機北上，攻入燕都薊。燕人後來重新擁立自己的國君。
+    detail: 採《通鑑》赧王元年。〈燕召公世家〉作齊湣王，與《孟子》對話及司馬光繫年對照，此役用齊宣王時。未載月。燕下都格以易水走廊的燕方腹地示意。
+    sides:
+      - {polity: cn.qi-warring, leaders: [匡章]}
+      - {polity: cn.yan-warring, leaders: [子之]}
+    routes:
+      - {polity: cn.qi-warring, kind: march, path: [cn.linzi, cn.pingyuan, cn.nanpi, [116.31, 38.52], cn.ji-yan]}
+    sources: [資治通鑑·卷3, 史記·燕召公世家, 孟子·梁惠王章句下, 戰國策·燕策一]
+    status: draft
+
+  - id: cn.313-zhang-yi-chu
+    type: alliance
+    title: 張儀勸楚國和齊國斷交
+    start: ~-312-06
+    place: cn.ying
+    importance: 2
+    kid: 秦國派張儀去楚國，勸楚王和齊國斷交。楚王答應了，後來才發現秦沒有交出答應的土地。
+    detail: 《通鑑》周赧王二年，張儀許商於六百里、後稱六里一說見《楚世家》《戰國策》，遊說辭可能誇飾。確月不詳。
+    sides:
+      - {polity: cn.qin, leaders: [張儀]}
+      - {polity: cn.chu-warring, leaders: [楚懷王, 陳軫]}
+      - {polity: cn.qi-warring}
+    sources: [資治通鑑·卷3, 史記·楚世家, 史記·張儀列傳, 戰國策·秦策二]
+    status: draft
+
+  - id: cn.312-danyang-lantian
+    type: battle
+    title: 秦、楚在丹陽和藍田交戰
+    start: ~-311-02
+    end: ~-311-05
+    place: cn.dan-yang
+    importance: 2
+    winner: cn.qin
+    kid: 楚國向秦國出兵，先在丹陽打了敗仗。楚王再出兵到藍田，仍沒能打贏，秦國接著奪取漢中。
+    detail: 《通鑑》赧王三年記春戰丹陽並取漢中，藍田再戰在後。兩段確月未載，丹陽地望採丹淅交界說。楚通往關中的反攻循武關、藍田示意。
+    sides:
+      - {polity: cn.qin, leaders: [樗里疾]}
+      - {polity: cn.chu-warring, leaders: [屈匄, 楚懷王]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xianyang-qin, cn.lantian-qin, cn.wuguan, cn.danyuan, cn.dan-yang], end: ~-311-04}
+      - {polity: cn.chu-warring, kind: march, path: [cn.dan-yang, cn.danyuan, cn.wuguan, cn.lantian-qin], start: ~-311-04}
+    sources: [資治通鑑·卷3, 史記·秦本紀, 史記·楚世家]
+    status: draft
+
+  - id: cn.312-yan-restored
+    type: succession
+    title: 燕昭王即位，招攬各地人才
+    start: ~-311-07
+    place: cn.ji-yan
+    importance: 2
+    kid: 燕國在戰亂後重新有了自己的國君。燕昭王請郭隗幫忙招人，樂毅等人先後來到燕國。
+    detail: 採《通鑑》赧王三年燕人立昭王以復國，未詳月。古本《紀年》及《趙世家》另載趙立公子職，傳世史有前311年作元年及昭王身分的異說。
+    sides:
+      - {polity: cn.yan-warring, leaders: [燕昭王, 郭隗, 樂毅]}
+    sources: [資治通鑑·卷3, 史記·燕召公世家, 史記·趙世家, 戰國策·燕策一, 古本竹書紀年輯證·魏襄王紀]
+    status: draft
+
+  - id: cn.308-qin-sieges-yiyang
+    type: siege
+    title: 甘茂攻下韓國的宜陽
+    start: ~-307-09
+    end: ~-306-03
+    place: cn.yiyang-hongnong
+    importance: 2
+    winner: cn.qin
+    kid: 宜陽守住了幾個月。秦王增派兵力後，甘茂打下宜陽，秦國往洛陽前進更容易了。
+    detail: 《通鑑》赧王七年秋起攻、八年記城破。五月而不拔指圍攻已過五個月，並非在五月攻下。確月不詳。
+    sides:
+      - {polity: cn.qin, leaders: [甘茂]}
+      - {polity: cn.han-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.hangu-qin, cn.mianchi, [111.98, 34.58], cn.yiyang-hongnong]}
+    sources: [資治通鑑·卷3, 史記·秦本紀, 史記·樗里子甘茂列傳]
+    status: draft
+
+  - id: cn.307-zhao-cavalry-reform
+    type: politics
+    title: 趙武靈王推行胡服騎射
+    start: ~-306-06
+    place: cn.handan
+    importance: 1
+    kid: 趙武靈王向北方草原的人學習，讓士兵穿方便騎馬的短衣和長褲，練習在馬背上射箭。
+    detail: 《趙世家》武靈王十九年、《通鑑》赧王八年。《戰國策》相關對話可能經過潤飾。確月未載。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙武靈王, 肥義]}
+    sources: [史記·趙世家, 資治通鑑·卷3, 戰國策·趙策二]
+    status: draft
+
+  - id: cn.307-qin-wu-dies
+    type: death
+    title: 秦武王去世，秦昭襄王繼位
+    start: "-306-08"
+    place: cn.luoyang
+    importance: 2
+    kid: 秦武王到周王住的地方，試著舉起一口大鼎，受傷去世。秦國迎回他的弟弟，後來稱為秦昭襄王。
+    detail: 《秦本紀》武王四年八月，《通鑑》赧王八年附秋八月，月從秦史紀月。秦昭襄王次年紀元。
+    sides:
+      - {polity: cn.qin, leaders: [秦武王, 秦昭襄王]}
+    sources: [史記·秦本紀, 資治通鑑·卷3]
+    status: draft
+
+  - id: cn.306-zhao-northern-expedition
+    type: battle
+    title: 趙軍向中山和北方草原出兵
+    start: ~-305-06
+    place: cn.yunzhong
+    importance: 2
+    kid: 練成騎兵後，趙武靈王先打中山，也向北方推進。林胡的君長送來馬匹，表示願意講和。
+    detail: 《趙世家》武靈王二十年（周赧王九年）分記攻中山及略胡地。雲中用作北拓方向，確月未載。北境染色依前300至前296年幾次進展分段表示。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙武靈王]}
+      - {polity: cn.zhongshan}
+      - {polity: cn.linhu}
+    routes:
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.hutuo, cn.lingshou]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.dai-zhao, [113, 40.58], cn.yunzhong], label: 北拓方向}
+    sources: [史記·趙世家, 資治通鑑·卷3]
+    status: draft
+
+  - id: cn.306-chu-yue
+    type: battle
+    title: 楚國擊敗越國
+    start: ~-305-08
+    place: cn.wu
+    importance: 1
+    winner: cn.chu-warring
+    kid: 楚軍打敗越軍，拿到了原屬吳國的一些土地。越國後來分成許多小勢力，還有越人住在東南沿海。
+    detail: 〈越王句踐世家〉繫楚威王，《通鑑》置前334年。這裡採楊寬《戰國史》楚懷王時約前306年之說，以同期楚越形勢與越系史料參校。月和戰場未定，圖釘及路線示意楚沿江進入吳地。
+    sides:
+      - {polity: cn.chu-warring}
+      - {polity: cn.yue-state, leaders: [越王無彊]}
+    routes:
+      - {polity: cn.chu-warring, kind: naval, path: [cn.guangling-city, [119.65, 32.22], [120.13, 31.99], cn.wu]}
+    sources: [史記·越王句踐世家, 史記·楚世家, 資治通鑑·卷2, 楊寬·戰國史]
+    status: draft
+
+  - id: cn.301-qin-takes-rang
+    type: battle
+    title: 秦軍取韓國的穰
+    start: ~-300-03
+    place: cn.rang
+    importance: 2
+    winner: cn.qin
+    kid: 秦國攻下穰。穰位在南陽盆地南部，往南便能進入楚國的漢水流域。
+    detail: 《通鑑》赧王十四年，月不詳。自秦沿商於道、武關及丹淅走廊東進示意。
+    sides:
+      - {polity: cn.qin}
+      - {polity: cn.han-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.shang, cn.wuguan, cn.danyuan, cn.dan-yang, cn.rang]}
+    sources: [資治通鑑·卷3, 史記·秦本紀]
+    status: draft
+
+  - id: cn.300-qin-kai-north
+    type: battle
+    title: 燕國向東胡一帶拓展
+    start: ~-299-08
+    place: cn.pinggang
+    importance: 2
+    winner: cn.yan-warring
+    kid: 燕將秦開出兵北方，燕國後來沿燕山和遼河一帶設下新的守備據點。
+    detail: 〈匈奴列傳〉記燕將秦開擊東胡，列上谷至遼東五郡，未記年月。以燕昭王時期的前300年為展示用約年，畫沿燕山南側與遼西走廊的大方向。各郡形成過程跨年。
+    sides:
+      - {polity: cn.yan-warring, leaders: [秦開]}
+      - {polity: cn.donghu}
+    routes:
+      - {polity: cn.yan-warring, kind: march, path: [cn.ji-yan, cn.yuyang-mi, cn.wuzhong, cn.pinggang]}
+      - {polity: cn.yan-warring, kind: march, path: [cn.wuzhong, cn.lingzhi, cn.tuhe, cn.xiangping], label: 遼西走廊}
+    sources: [史記·匈奴列傳, 史記·燕召公世家]
+    status: draft
+
+  - id: cn.299-zhao-passes-throne
+    type: succession
+    title: 趙武靈王把王位傳給兒子
+    start: "-298-05"
+    place: cn.handan
+    importance: 2
+    kid: 趙武靈王把王位傳給兒子趙何，自己稱「主父」，繼續帶軍往北方。
+    detail: 《趙世家》及《通鑑》周赧王十六年五月戊申，照《趙世家》所記五月。趙曆月份在此直接保留。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙武靈王, 趙惠文王]}
+    sources: [史記·趙世家, 資治通鑑·卷3]
+    status: draft
+
+  - id: cn.299-chu-king-detained
+    type: politics
+    title: 楚懷王到武關後被秦扣留
+    start: ~-298-09
+    place: cn.wuguan
+    importance: 2
+    kid: 楚懷王以為要去和秦王見面，到了武關卻被扣住。楚人後來另立國君，懷王到去世都沒能回楚。
+    detail: 《通鑑》周赧王十六年和《楚世家》記會武關、秦扣王。會面未載月，暫排同年後段。《戰國策》相關說辭可能誇飾。
+    sides:
+      - {polity: cn.qin, leaders: [秦昭襄王]}
+      - {polity: cn.chu-warring, leaders: [楚懷王, 昭雎]}
+    sources: [資治通鑑·卷3, 史記·楚世家, 史記·秦本紀, 戰國策·楚策二]
+    status: draft

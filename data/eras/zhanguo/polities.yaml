@@ -1,0 +1,434 @@
+# 共用勢力沿用秦時間軸的 ID、種類與色碼。
+polities:
+  - id: cn.qin
+    name: 秦
+    flag: 秦
+    color: "#A9AEB2"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 秦簡公, from: "-402-01"}
+      - {name: 秦惠公, from: ~-399-06}
+      - {name: 秦出公, from: ~-386-06}
+      - {name: 秦獻公, from: ~-384-06}
+      - {name: 秦孝公, from: ~-360-06}
+      - {name: 秦惠文王, from: ~-336-06}
+      - {name: 秦武王, from: ~-309-06}
+      - {name: 秦昭襄王, from: "-306-08"}
+      - {name: 秦孝文王, from: "-250-閏09"}
+      - {name: 秦莊襄王, from: "-250-10"}
+      - {name: 秦王政, from: "-246-05"}
+    capitals:
+      - {place: cn.yong-qin, from: "-402-01"}
+      - {place: cn.yueyang, from: ~-382-06}
+      - {place: cn.xianyang-qin, from: ~-349-06}
+    kid: 秦國從關中向外擴張，也靠變法把農田和軍隊管得更有條理。
+    sources: [史記·秦本紀]
+    status: draft
+
+  - id: cn.han-warring
+    name: 韓
+    flag: 韓
+    color: "#B48DCA"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 韓景侯, from: "-402-01"}
+      - {name: 韓烈侯, from: ~-398-06}
+      - {name: 韓文侯, from: ~-385-06}
+      - {name: 韓哀侯, from: ~-375-06}
+      - {name: 韓懿侯, from: ~-373-06}
+      - {name: 韓昭侯, from: ~-361-06}
+      - {name: 韓宣惠王, from: ~-331-06}
+      - {name: 韓襄王, from: ~-310-06}
+      - {name: 韓釐王, from: ~-294-06}
+      - {name: 韓桓惠王, from: ~-271-06}
+    capitals:
+      - {place: cn.yangdi, from: "-402-01"}
+      - {place: cn.xinzheng-han, from: ~-374-06}
+    kid: 韓國在中原和太行山南邊，滅鄭後搬到新鄭。
+    sources: [史記·韓世家]
+    status: draft
+
+  - id: cn.zhao-warring
+    name: 趙
+    flag: 趙
+    color: "#4A8CA8"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 趙烈侯, from: "-402-01"}
+      - {name: 趙武侯, from: ~-398-06}
+      - {name: 趙敬侯, from: ~-385-06}
+      - {name: 趙成侯, from: ~-374-06}
+      - {name: 趙肅侯, from: ~-348-06}
+      - {name: 趙武靈王, from: ~-324-06}
+      - {name: 趙惠文王, from: "-298-05"}
+      - {name: 趙孝成王, from: ~-264-06}
+    capitals:
+      - {place: cn.zhongmou-zhao, from: "-402-01"}
+      - {place: cn.handan, from: ~-385-08, to: ~-352-07}
+      - {place: cn.handan, from: ~-350-04}
+    kid: 趙國在太行山兩側。趙武靈王練騎兵後，還把據點推到北方草原。
+    sources: [史記·趙世家]
+    status: draft
+
+  - id: cn.wei-warring
+    name: 魏
+    flag: 魏
+    color: "#B19D64"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 魏文侯, from: "-402-01"}
+      - {name: 魏武侯, from: ~-394-06}
+      - {name: 魏惠王, from: ~-369-06}
+      - {name: 魏襄王, from: ~-318-06}
+      - {name: 魏昭王, from: ~-294-06}
+      - {name: 魏安釐王, from: ~-275-06}
+    capitals:
+      - {place: cn.anyi, from: "-402-01"}
+      - {place: cn.daliang-wei, from: "-363-04"}
+    kid: 魏國原以安邑為大本營，後來把都城搬到大梁。
+    sources: [史記·魏世家]
+    status: draft
+
+  - id: cn.chu-warring
+    name: 楚
+    flag: 楚
+    color: "#AB4F53"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 楚聲王, from: "-402-01"}
+      - {name: 楚悼王, from: ~-401-06}
+      - {name: 楚肅王, from: ~-380-09}
+      - {name: 楚宣王, from: ~-368-06}
+      - {name: 楚威王, from: ~-338-06}
+      - {name: 楚懷王, from: ~-327-06}
+      - {name: 楚頃襄王, from: ~-297-06}
+      - {name: 楚考烈王, from: ~-261-06}
+    capitals:
+      - {place: cn.ying, from: "-402-01"}
+      - {place: cn.chen-qin, from: ~-277-06}
+      - {place: cn.juyang-chu, from: ~-252-06}
+    kid: 楚的城邑沿著長江和淮河分布。舊都郢失守後，楚王搬到陳，再到鉅陽。
+    sources: [史記·楚世家]
+    status: draft
+
+  - id: cn.yan-warring
+    name: 燕
+    flag: 燕
+    color: "#628D5B"
+    kind: court
+    active: {from: "-402-01"}
+    leaders:
+      - {name: 燕君, from: "-402-01"}
+      - {name: 燕文公, from: ~-360-06}
+      - {name: 燕易王, from: ~-331-06}
+      - {name: 燕王噲, from: ~-319-06}
+      - {name: 燕昭王, from: ~-311-06}
+      - {name: 燕惠王, from: ~-277-06}
+      - {name: 燕武成王, from: ~-270-06}
+      - {name: 燕孝王, from: ~-256-06}
+      - {name: 燕王喜, from: ~-253-06}
+    capitals:
+      - {place: cn.ji-yan, from: "-402-01"}
+    kid: 燕國都城在薊，和北方草原的部族相鄰。
+    sources: [史記·燕召公世家]
+    status: draft
+
+  - id: cn.qi-warring
+    name: 齊
+    flag: 齊
+    color: "#D58E54"
+    kind: court
+    active: {from: "-402-01"}
+    identities:
+      - {from: ~-385-06, name: 田氏齊國, flag: 齊}
+    leaders:
+      - {name: 齊康公, from: "-402-01"}
+      - {name: 田和, from: ~-385-06}
+      - {name: 田剡, from: ~-383-06}
+      - {name: 齊桓公田午, from: ~-373-06}
+      - {name: 齊威王, from: ~-355-06}
+      - {name: 齊宣王, from: ~-318-06}
+      - {name: 齊湣王, from: ~-299-06}
+      - {name: 齊襄王, from: ~-282-04}
+      - {name: 齊王建, from: ~-264-06}
+    capitals:
+      - {place: cn.linzi, from: "-402-01", to: ~-283-07}
+      - {place: cn.ju-county, from: ~-282-04}
+      - {place: cn.linzi, from: ~-278-06}
+    kid: 齊國靠海，都城在臨淄。田氏接掌齊國後，國名還是齊。
+    sources: [史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.wei-minor
+    name: 衛
+    flag: 衛
+    color: "#63AB79"
+    kind: court
+    active: {from: "-402-01"}
+    capitals:
+      - {place: cn.puyang, from: "-402-01"}
+    kid: 衛國的都城在濮陽，周圍是魏、齊等國。
+    sources: [史記·衛康叔世家]
+    status: draft
+
+  - id: cn.baiyue
+    name: 百越
+    flag: 越
+    color: "#CB875F"
+    kind: people
+    active: {from: "-402-01"}
+    kid: 南方住著許多不同的越人群體，古書常把他們合稱為百越。
+    sources: [史記·南越列傳]
+    status: draft
+
+  - id: cn.xiongnu
+    name: 匈奴
+    flag: 匈
+    color: "#655C73"
+    kind: people
+    active: {from: ~-299-07}
+    kid: 匈奴等部族在北方草原放牧。圖上用陰山和河套一帶提示大致活動方向。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.minyue
+    name: 閩越
+    flag: 閩
+    color: "#4976C0"
+    kind: court
+    active: {from: "-402-01"}
+    kid: 閩越諸部住在今天福建一帶，古書把他們和越國王族的後代連在一起。
+    sources: [史記·東越列傳]
+    status: draft
+
+  - id: cn.zhou
+    name: 周王室
+    flag: 周
+    color: "#D8BA40"
+    kind: court
+    active: {from: "-402-01", to: ~-248-04}
+    identities:
+      - {from: "-255-10", name: 東周君, flag: 周}
+    leaders:
+      - {name: 周威烈王, from: "-402-01"}
+      - {name: 周安王, from: ~-400-06}
+      - {name: 周烈王, from: ~-374-06}
+      - {name: 周顯王, from: ~-367-06}
+      - {name: 周慎靚王, from: ~-319-06}
+      - {name: 周赧王, from: ~-313-06}
+    capitals:
+      - {place: cn.luoyang, from: "-402-01"}
+      - {place: cn.wangcheng, from: ~-313-06}
+      - {place: cn.gong, from: ~-255-09}
+    kid: 周王住在洛陽一帶。各國仍認得周王的名號，周王能直接管的地方已經很小。
+    sources: [史記·周本紀]
+    status: draft
+
+  - id: cn.lu-state
+    name: 魯
+    flag: 魯
+    color: "#7F9CC6"
+    kind: court
+    active: {from: "-402-01", to: ~-255-06}
+    capitals:
+      - {place: cn.qufu, from: "-402-01"}
+    kid: 魯國的都城在曲阜，後來被南邊的楚國攻下。
+    sources: [史記·魯周公世家]
+    status: draft
+
+  - id: cn.song-state
+    name: 宋
+    flag: 宋
+    color: "#8A6FC6"
+    kind: court
+    active: {from: "-402-01", to: ~-285-06}
+    capitals:
+      - {place: cn.suiyang, from: "-402-01"}
+    kid: 宋國以睢陽為中心，附近有幾條連通各國的河流與道路。
+    sources: [史記·宋微子世家]
+    status: draft
+
+  - id: cn.zheng-state
+    name: 鄭
+    flag: 鄭
+    color: "#7EB4AB"
+    kind: court
+    active: {from: "-402-01", to: ~-374-06}
+    capitals:
+      - {place: cn.xinzheng-han, from: "-402-01"}
+    kid: 鄭國的都城在新鄭。韓國攻下鄭後，把都城搬到這裡。
+    sources: [史記·鄭世家]
+    status: draft
+
+  - id: cn.yue-state
+    name: 越
+    flag: 越
+    color: "#4E8E86"
+    kind: court
+    active: {from: "-402-01", to: ~-305-08}
+    capitals:
+      - {place: cn.shanyin, from: "-402-01"}
+    kid: 越國沿海發展。楚國打敗越王之後，沿海仍有許多越人的小政權。
+    sources: [史記·越王句踐世家]
+    status: draft
+
+  - id: cn.zhongshan
+    name: 中山
+    flag: 山
+    color: "#B76375"
+    kind: court
+    active: {from: ~-379-09, to: ~-295-06}
+    capitals:
+      - {place: cn.lingshou, from: ~-379-09}
+    kid: 中山國在太行山東面，城裡出土過刻有長篇文字的青銅器。
+    sources: [史記·趙世家]
+    status: draft
+
+  - id: cn.jin-state
+    name: 晉
+    flag: 晉
+    color: "#7B99CC"
+    kind: court
+    active: {from: "-402-01", to: ~-375-06}
+    capitals:
+      - {place: cn.quwo, from: "-402-01"}
+    kid: 韓、趙、魏成為諸侯後，晉君還保有曲沃一帶的小片土地。
+    sources: [史記·晉世家]
+    status: draft
+
+  - id: cn.ba-state
+    name: 巴
+    flag: 巴
+    color: "#506F4A"
+    kind: court
+    active: {from: "-402-01", to: ~-315-07}
+    capitals:
+      - {place: cn.jiangzhou, from: "-402-01"}
+    kid: 巴人的城邑多在長江上游和嘉陵江沿岸。
+    sources: [華陽國志·巴志]
+    status: draft
+
+  - id: cn.shu-state
+    name: 蜀
+    flag: 蜀
+    color: "#B5835A"
+    kind: court
+    active: {from: "-402-01", to: ~-315-07}
+    capitals:
+      - {place: cn.chengdu, from: "-402-01"}
+    kid: 蜀國在成都平原。考古學家在成都找到用大木頭做的船形棺。
+    sources: [華陽國志·蜀志]
+    status: draft
+
+  - id: cn.yiqu
+    name: 義渠
+    flag: 渠
+    color: "#9C695F"
+    kind: people
+    active: {from: "-402-01", to: ~-271-06}
+    capitals:
+      - {place: cn.yiqu, from: "-402-01"}
+    kid: 義渠人在秦國西北，和秦國有過往來，也曾交戰。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.linhu
+    name: 林胡
+    flag: 林
+    color: "#745486"
+    kind: people
+    active: {from: "-402-01", to: ~-299-07}
+    kid: 林胡在河套附近活動，趙國曾從這裡取得土地和馬匹。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.loufan
+    name: 樓煩
+    flag: 樓
+    color: "#786981"
+    kind: people
+    active: {from: "-402-01", to: ~-295-03}
+    kid: 樓煩人在北方山地和草原間活動，趙武靈王曾帶兵到這裡。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.donghu
+    name: 東胡
+    flag: 胡
+    color: "#70525C"
+    kind: people
+    active: {from: "-402-01"}
+    kid: 東胡在燕國北面和東北面活動，燕軍曾往北推進。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.ju-shu
+    name: 苴
+    flag: 苴
+    color: "#A48455"
+    kind: local
+    active: {from: ~-315-04, to: ~-315-07}
+    capitals:
+      - {place: cn.jiameng, from: ~-315-04}
+    kid: 苴侯在葭萌一帶，夾在巴國和蜀國之間。
+    sources: [華陽國志·蜀志]
+    status: draft
+
+  - id: cn.zhu-state
+    name: 邾
+    flag: 邾
+    color: "#998A5A"
+    kind: court
+    active: {from: "-402-01", to: ~-255-06}
+    capitals:
+      - {place: cn.zhuying, from: "-402-01"}
+    kid: 邾是魯國南邊的小國，也叫鄒。
+    sources: [孟子·梁惠王章句上]
+    status: draft
+
+  - id: cn.xue-state
+    name: 薛
+    flag: 薛
+    color: "#4E6AB6"
+    kind: court
+    active: {from: "-402-01", to: ~-321-04}
+    capitals:
+      - {place: cn.xue, from: "-402-01"}
+    kid: 薛的城址在今天山東滕州。後來齊國把這裡封給田嬰一家。
+    sources: [史記·孟嘗君列傳]
+    status: draft
+
+  - id: cn.dongou
+    name: 東甌
+    flag: 甌
+    color: "#929254"
+    kind: court
+    active: {from: ~-305-08}
+    kid: 甌江附近的越人後來建立東甌國。圖上用江口一帶顯示早期聚落。
+    sources: [史記·東越列傳]
+    status: draft
+
+  - id: cn.bo-people
+    name: 僰人
+    flag: 僰
+    color: "#796C88"
+    kind: people
+    status: draft
+    active: {from: "-402-01", to: ~-315-07}
+    kid: 僰人活動的地方靠近長江上游的河流交會處。
+    sources: [華陽國志·蜀志]
+
+  - id: cn.shanrong
+    name: 山戎
+    flag: 戎
+    color: "#725A9C"
+    kind: people
+    status: draft
+    active: {from: "-402-01", to: ~-299-08}
+    kid: 山戎活動於燕以東一帶。齊桓公曾出兵援助燕國。
+    sources: [史記·齊太公世家, 春秋·莊公三十年]

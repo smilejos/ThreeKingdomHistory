@@ -1,0 +1,165 @@
+# 依譚其驤主編《中國歷史地圖集》第一冊（1982）春秋圖組選樣：
+# 〈春秋時期全圖〉及晉秦、鄭宋衛、齊魯、北燕、楚吳越分幅。
+# 以城邑或考古遺址為中心，邊區少數格取地理代表點。每格在全時段使用同一個中心。
+# zhou 是地理分組，seat 是座標索引。版圖著色示意各城邑及周邊的主要控制者。
+unit_set: chunqiu
+map:
+  projection: {parallels: [27, 41], center: 112}
+  units_bbox: [101, 26, 124, 42]
+  units_lat: 34
+  base_bbox: [87, 17, 140, 51]
+  relief_bbox: [87, 17, 140, 51]
+  view: [102.5, 27.4, 122.3, 41.2]
+units:
+  - {id: chunqiu.xichui, name: 西垂, zhou: 關隴, seat: 西垂}
+  - {id: chunqiu.mianzhu-qin, name: 綿諸, zhou: 關隴, seat: 綿諸}
+  - {id: chunqiu.ji, name: 冀, zhou: 關隴, seat: 冀}
+  - {id: chunqiu.wushi, name: 烏氏, zhou: 關隴, seat: 烏氏}
+  - {id: chunqiu.yiqu, name: 義渠, zhou: 關隴, seat: 義渠}
+  - {id: chunqiu.pengxi, name: 彭衙, zhou: 關隴, seat: 彭衙}
+  - {id: chunqiu.qian, name: 汧渭之會, zhou: 關隴, seat: 汧渭之會}
+  - {id: chunqiu.yong, name: 雍, zhou: 關隴, seat: 雍}
+  - {id: chunqiu.chencang, name: 陳倉, zhou: 關隴, seat: 陳倉}
+  - {id: chunqiu.qi, name: 岐, zhou: 關隴, seat: 岐}
+  - {id: chunqiu.quanqiu, name: 犬丘（槐里）, zhou: 關隴, seat: 犬丘（槐里）}
+  - {id: chunqiu.du, name: 杜, zhou: 關隴, seat: 杜}
+  - {id: chunqiu.fenghao, name: 豐鎬, zhou: 關隴, seat: 豐鎬}
+  - {id: chunqiu.dali, name: 大荔, zhou: 關隴, seat: 大荔}
+  - {id: chunqiu.linjin, name: 臨晉, zhou: 關隴, seat: 臨晉}
+  - {id: chunqiu.shaoliang, name: 少梁, zhou: 關隴, seat: 少梁}
+  - {id: chunqiu.beizheng, name: 北鄭, zhou: 關隴, seat: 北鄭}
+  - {id: chunqiu.tang-jin, name: 唐（故絳）, zhou: 河汾, seat: 唐（故絳）}
+  - {id: chunqiu.quwo, name: 曲沃, zhou: 河汾, seat: 曲沃}
+  - {id: chunqiu.xintian, name: 新田, zhou: 河汾, seat: 新田}
+  - {id: chunqiu.anyi, name: 安邑, zhou: 河汾, seat: 安邑}
+  - {id: chunqiu.puyi, name: 蒲（蒲阪）, zhou: 河汾, seat: 蒲（蒲阪）}
+  - {id: chunqiu.xiayang, name: 下陽, zhou: 河汾, seat: 下陽}
+  - {id: chunqiu.dayang, name: 虞, zhou: 河汾, seat: 虞}
+  - {id: chunqiu.han-jin, name: 韓原, zhou: 河汾, seat: 韓原}
+  - {id: chunqiu.geng, name: 耿, zhou: 河汾, seat: 耿}
+  - {id: chunqiu.wei-ruicheng, name: 魏（芮城北）, zhou: 河汾, seat: 魏（芮城北）}
+  - {id: chunqiu.pingyang-jin, name: 平陽（河東）, zhou: 河汾, seat: 平陽（河東）}
+  - {id: chunqiu.yangshe, name: 楊, zhou: 河汾, seat: 楊}
+  - {id: chunqiu.bei-qu, name: 北屈, zhou: 河汾, seat: 北屈}
+  - {id: chunqiu.huo, name: 霍, zhou: 河汾, seat: 霍}
+  - {id: chunqiu.zhigu, name: 智, zhou: 河汾, seat: 智}
+  - {id: chunqiu.lishi, name: 離石, zhou: 河汾, seat: 離石}
+  - {id: chunqiu.jinyang, name: 晉陽, zhou: 河汾, seat: 晉陽}
+  - {id: chunqiu.yuci, name: 榆次, zhou: 河汾, seat: 榆次}
+  - {id: chunqiu.loushan, name: 樓煩, zhou: 河汾, seat: 樓煩, frontier: true}
+  - {id: chunqiu.dai, name: 代, zhou: 河北, seat: 代}
+  - {id: chunqiu.wuzhong, name: 無終, zhou: 河北, seat: 無終}
+  - {id: chunqiu.lingzhi, name: 令支, zhou: 河北, seat: 令支}
+  - {id: chunqiu.jicheng, name: 薊, zhou: 河北, seat: 薊}
+  - {id: chunqiu.liulihe, name: 燕（琉璃河）, zhou: 河北, seat: 燕（琉璃河）}
+  - {id: chunqiu.wuyang-yan, name: 武陽（易水）, zhou: 河北, seat: 武陽（易水）}
+  - {id: chunqiu.guzhu, name: 孤竹, zhou: 河北, seat: 孤竹}
+  - {id: chunqiu.pinggang, name: 平剛, zhou: 河北, seat: 平剛, frontier: true}
+  - {id: chunqiu.xianyu, name: 鮮虞, zhou: 河北, seat: 鮮虞}
+  - {id: chunqiu.gu-zhongshan, name: 顧, zhou: 河北, seat: 顧}
+  - {id: chunqiu.fei-xianyu, name: 肥, zhou: 河北, seat: 肥}
+  - {id: chunqiu.gu-xianyu, name: 鼓, zhou: 河北, seat: 鼓}
+  - {id: chunqiu.jingxing, name: 井陘, zhou: 河北, seat: 井陘}
+  - {id: chunqiu.shiyi, name: 石邑, zhou: 河北, seat: 石邑}
+  - {id: chunqiu.handan, name: 邯鄲, zhou: 河北, seat: 邯鄲}
+  - {id: chunqiu.xingtai, name: 邢, zhou: 河北, seat: 邢}
+  - {id: chunqiu.yi-xing, name: 夷儀（邢）, zhou: 河北, seat: 夷儀（邢）}
+  - {id: chunqiu.ye, name: 鄴, zhou: 河北, seat: 鄴}
+  - {id: chunqiu.zhangzi, name: 長子（潞地）, zhou: 河汾, seat: 長子（潞地）}
+  - {id: chunqiu.tunliu, name: 留吁, zhou: 河汾, seat: 留吁}
+  - {id: chunqiu.lucheng, name: 潞, zhou: 河汾, seat: 潞}
+  - {id: chunqiu.zhaoge, name: 朝歌, zhou: 中原, seat: 朝歌}
+  - {id: chunqiu.chuqiu-wei, name: 楚丘（滑縣）, zhou: 中原, seat: 楚丘（滑縣）}
+  - {id: chunqiu.diqiu, name: 帝丘（濮陽）, zhou: 中原, seat: 帝丘（濮陽）}
+  - {id: chunqiu.wen, name: 溫, zhou: 中原, seat: 溫}
+  - {id: chunqiu.yewang, name: 野王, zhou: 中原, seat: 野王}
+  - {id: chunqiu.yuanshi, name: 原, zhou: 中原, seat: 原}
+  - {id: chunqiu.wangcheng, name: 王城, zhou: 中原, seat: 王城}
+  - {id: chunqiu.chengzhou, name: 成周, zhou: 中原, seat: 成周}
+  - {id: chunqiu.gong, name: 鞏, zhou: 中原, seat: 鞏}
+  - {id: chunqiu.chenggao, name: 制（虎牢）, zhou: 中原, seat: 制（虎牢）}
+  - {id: chunqiu.sanmenxia, name: 上陽（南虢）, zhou: 中原, seat: 上陽（南虢）}
+  - {id: chunqiu.luhun, name: 陸渾, zhou: 中原, seat: 陸渾}
+  - {id: chunqiu.yiyang, name: 宜陽, zhou: 中原, seat: 宜陽}
+  - {id: chunqiu.xinzheng, name: 新鄭, zhou: 中原, seat: 新鄭}
+  - {id: chunqiu.jing-zheng, name: 京, zhou: 中原, seat: 京}
+  - {id: chunqiu.changge, name: 長葛, zhou: 中原, seat: 長葛}
+  - {id: chunqiu.xu, name: 許, zhou: 中原, seat: 許}
+  - {id: chunqiu.yangzhai, name: 陽翟, zhou: 中原, seat: 陽翟}
+  - {id: chunqiu.yanling, name: 鄢陵, zhou: 中原, seat: 鄢陵}
+  - {id: chunqiu.shangcai, name: 上蔡, zhou: 中原, seat: 上蔡}
+  - {id: chunqiu.xincai, name: 新蔡, zhou: 中原, seat: 新蔡}
+  - {id: chunqiu.chen, name: 陳（宛丘）, zhou: 中原, seat: 陳（宛丘）}
+  - {id: chunqiu.zhe, name: 柘, zhou: 中原, seat: 柘}
+  - {id: chunqiu.suiyang, name: 商丘（宋都）, zhou: 中原, seat: 商丘（宋都）}
+  - {id: chunqiu.daliang, name: 大梁一帶, zhou: 中原, seat: 大梁一帶}
+  - {id: chunqiu.huangchi, name: 黃池, zhou: 中原, seat: 黃池}
+  - {id: chunqiu.taoqiu, name: 陶丘, zhou: 海岱, seat: 陶丘}
+  - {id: chunqiu.ji-shandong, name: 濟西（廩丘）, zhou: 海岱, seat: 濟西（廩丘）}
+  - {id: chunqiu.linzi, name: 臨淄, zhou: 海岱, seat: 臨淄}
+  - {id: chunqiu.gaotang, name: 高唐, zhou: 海岱, seat: 高唐}
+  - {id: chunqiu.luqi, name: 盧, zhou: 海岱, seat: 盧}
+  - {id: chunqiu.jimo, name: 即墨, zhou: 海岱, seat: 即墨}
+  - {id: chunqiu.lai, name: 萊, zhou: 海岱, seat: 萊}
+  - {id: chunqiu.muping, name: 牟平（東牟）, zhou: 海岱, seat: 牟平（東牟）}
+  - {id: chunqiu.jitai, name: 紀, zhou: 海岱, seat: 紀}
+  - {id: chunqiu.ju, name: 莒, zhou: 海岱, seat: 莒}
+  - {id: chunqiu.xiang, name: 向（莒南）, zhou: 海岱, seat: 向（莒南）}
+  - {id: chunqiu.qufu, name: 曲阜, zhou: 海岱, seat: 曲阜}
+  - {id: chunqiu.fei-lu, name: 費, zhou: 海岱, seat: 費}
+  - {id: chunqiu.xu-shandong, name: 須句, zhou: 海岱, seat: 須句}
+  - {id: chunqiu.donga, name: 東阿, zhou: 海岱, seat: 東阿}
+  - {id: chunqiu.zhuying, name: 邾（嶧山）, zhou: 海岱, seat: 邾（嶧山）}
+  - {id: chunqiu.teng, name: 滕, zhou: 海岱, seat: 滕}
+  - {id: chunqiu.xue, name: 薛, zhou: 海岱, seat: 薛}
+  - {id: chunqiu.tancheng, name: 郯, zhou: 淮泗, seat: 郯}
+  - {id: chunqiu.zoucheng, name: 小邾（郳）, zhou: 海岱, seat: 小邾（郳）}
+  - {id: chunqiu.pengcheng, name: 彭城, zhou: 淮泗, seat: 彭城}
+  - {id: chunqiu.xu-si, name: 徐, zhou: 淮泗, seat: 徐}
+  - {id: chunqiu.zhongli, name: 鍾離, zhou: 淮泗, seat: 鍾離}
+  - {id: chunqiu.zhoulai, name: 州來, zhou: 淮泗, seat: 州來}
+  - {id: chunqiu.qunshu, name: 群舒（舒城）, zhou: 淮泗, seat: 群舒（舒城）}
+  - {id: chunqiu.chao, name: 巢, zhou: 淮泗, seat: 巢}
+  - {id: chunqiu.liu, name: 六, zhou: 淮泗, seat: 六}
+  - {id: chunqiu.zhang-huai, name: 淮夷（淮浦）, zhou: 淮泗, seat: 淮夷（淮浦）, frontier: true}
+  - {id: chunqiu.han-wu, name: 邗, zhou: 江東, seat: 邗}
+  - {id: chunqiu.yanling-wu, name: 延陵, zhou: 江東, seat: 延陵}
+  - {id: chunqiu.meili, name: 梅里, zhou: 江東, seat: 梅里}
+  - {id: chunqiu.wu, name: 吳（姑蘇）, zhou: 江東, seat: 吳（姑蘇）}
+  - {id: chunqiu.zuili, name: 檇李, zhou: 江東, seat: 檇李}
+  - {id: chunqiu.huiji, name: 會稽（越）, zhou: 江東, seat: 會稽（越）}
+  - {id: chunqiu.goujian-cheng, name: 句章, zhou: 江東, seat: 句章}
+  - {id: chunqiu.yuhang, name: 餘杭, zhou: 江東, seat: 餘杭}
+  - {id: chunqiu.ou, name: 甌江下游, zhou: 江東, seat: 甌江下游, frontier: true}
+  - {id: chunqiu.xiong, name: 丹陽（楚初都）, zhou: 江漢, seat: 丹陽（楚初都）}
+  - {id: chunqiu.ying, name: 郢, zhou: 江漢, seat: 郢}
+  - {id: chunqiu.ruo, name: 若, zhou: 江漢, seat: 若}
+  - {id: chunqiu.zhonglu, name: 盧, zhou: 江漢, seat: 盧}
+  - {id: chunqiu.deng, name: 鄧, zhou: 江漢, seat: 鄧}
+  - {id: chunqiu.sui, name: 隨, zhou: 江漢, seat: 隨}
+  - {id: chunqiu.tang-chu, name: 唐（隨北）, zhou: 江漢, seat: 唐（隨北）}
+  - {id: chunqiu.shen, name: 申, zhou: 江漢, seat: 申}
+  - {id: chunqiu.lv-nanyang, name: 呂（南陽）, zhou: 江漢, seat: 呂（南陽）}
+  - {id: chunqiu.xi-zhuyang, name: 析, zhou: 江漢, seat: 析}
+  - {id: chunqiu.shang, name: 商, zhou: 關隴, seat: 商}
+  - {id: chunqiu.ye-chu, name: 葉, zhou: 江漢, seat: 葉}
+  - {id: chunqiu.huang, name: 黃, zhou: 江漢, seat: 黃}
+  - {id: chunqiu.xi-xiguo, name: 息, zhou: 江漢, seat: 息}
+  - {id: chunqiu.xian, name: 弦, zhou: 江漢, seat: 弦}
+  - {id: chunqiu.yun-chu, name: 鄖（安陸）, zhou: 江漢, seat: 鄖（安陸）}
+  - {id: chunqiu.e, name: 鄂, zhou: 江漢, seat: 鄂}
+  - {id: chunqiu.luo-chu, name: 羅, zhou: 江漢, seat: 羅}
+  - {id: chunqiu.miluo, name: 羅（汨羅）, zhou: 江漢, seat: 羅（汨羅）}
+  - {id: chunqiu.linxiang, name: 湘江下游（長沙）, zhou: 江漢, seat: 湘江下游（長沙）}
+  - {id: chunqiu.wu-gorge, name: 巫峽, zhou: 巴蜀, seat: 巫峽}
+  - {id: chunqiu.yufu, name: 魚復, zhou: 巴蜀, seat: 魚復}
+  - {id: chunqiu.zhi-ba, name: 枳, zhou: 巴蜀, seat: 枳}
+  - {id: chunqiu.jiangzhou, name: 江州（巴）, zhou: 巴蜀, seat: 江州（巴）}
+  - {id: chunqiu.langzhong, name: 閬中, zhou: 巴蜀, seat: 閬中}
+  - {id: chunqiu.jiameng, name: 葭萌, zhou: 巴蜀, seat: 葭萌}
+  - {id: chunqiu.dujiangyan, name: 郫（古蜀）, zhou: 巴蜀, seat: 郫（古蜀）}
+  - {id: chunqiu.chengdu, name: 成都（金沙）, zhou: 巴蜀, seat: 成都（金沙）}
+  - {id: chunqiu.guanghan, name: 三星堆, zhou: 巴蜀, seat: 三星堆}
+  - {id: chunqiu.bodao, name: 僰地（三江口）, zhou: 巴蜀, seat: 僰地（三江口）, frontier: true}
+  - {id: chunqiu.nanzheng, name: 漢中盆地, zhou: 巴蜀, seat: 漢中盆地}
+  - {id: chunqiu.shangyong, name: 上庸, zhou: 江漢, seat: 上庸}

@@ -1,0 +1,242 @@
+events:
+  - id: cn.403-three-jin
+    type: founding
+    title: 周威烈王命韓、趙、魏為諸侯
+    start: ~-402-01
+    place: cn.luoyang
+    importance: 1
+    kid: 晉國的韓、趙、魏三家早已各有地盤。這一年，周王正式封他們為諸侯。這一步常被叫作「三家分晉」。
+    detail: 《通鑑》開篇繫周威烈王二十三年，與《六國年表》相合。未載月，以約正月接春秋終點。三家早在前453年已合力滅智氏，晉君舊邑到前376年才完全被瓜分。
+    sides:
+      - {polity: cn.zhou, leaders: [周威烈王]}
+      - {polity: cn.han-warring, leaders: [韓虔]}
+      - {polity: cn.zhao-warring, leaders: [趙籍]}
+      - {polity: cn.wei-warring, leaders: [魏斯]}
+    sources: [資治通鑑·卷1, 史記·周本紀, 史記·六國年表]
+    status: draft
+
+  - id: cn.403-wei-reform
+    type: politics
+    title: 魏文侯用李悝改革
+    start: ~-402-06
+    place: cn.anyi
+    importance: 1
+    kid: 李悝教百姓把田種得更好，也提出用糧倉調節糧價：收成好時多存些，收成差時再拿出來。
+    detail: 《漢書·食貨志上》載李悝為魏文侯盡地力、行平糴，《通鑑》卷一在文侯事跡中記李克論治。各項措施推行時間未載，約排於戰國起點，用以交代改革背景。
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏文侯, 李悝]}
+    sources: [漢書·食貨志上, 資治通鑑·卷1]
+    status: draft
+
+  - id: cn.400-siege-yangdi
+    type: siege
+    title: 鄭國圍攻韓城陽翟
+    start: ~-399-06
+    place: cn.yangdi
+    importance: 2
+    kid: 鄭軍趕到陽翟，把韓國的城圍了起來。這兩個鄰國在潁水兩岸爭奪多年。
+    detail: 《通鑑》繫周安王二年，圍城起訖月和攻城結果未載。路線沿潁水下游通往上游示意。
+    sides:
+      - {polity: cn.zheng-state}
+      - {polity: cn.han-warring}
+    routes:
+      - {polity: cn.zheng-state, kind: march, path: [cn.xinzheng-han, cn.baimen, cn.yangdi]}
+    sources: [資治通鑑·卷1]
+    status: draft
+
+  - id: cn.394-fushu-returns
+    type: politics
+    title: 負黍回到韓國
+    start: ~-393-06
+    place: cn.fushu
+    importance: 3
+    kid: 負黍是一座靠山的城。原先投向鄭國的負黍人，這一年又轉向韓國。
+    detail: 《通鑑》周安王八年記負黍叛鄭復歸韓，未載月。
+    sides:
+      - {polity: cn.han-warring}
+      - {polity: cn.zheng-state}
+    sources: [資治通鑑·卷1, 史記·韓世家]
+    status: draft
+
+  - id: cn.391-tian-moves-kang
+    type: politics
+    title: 田和把齊康公遷到海邊
+    start: ~-390-06
+    place: cn.linzi
+    importance: 2
+    kid: 齊國的政事早已由田氏掌握。田和把姜姓的齊康公請出都城，讓他住到海邊的一座城。
+    detail: 《通鑑》繫安王十一年，月不詳。《田敬仲完世家》也記康公遷海上。所食一城確址未定，僅標原都臨淄。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田和, 齊康公]}
+    sources: [資治通鑑·卷1, 史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.387-first-nanzheng
+    type: battle
+    title: 秦從蜀手中攻取南鄭
+    start: ~-386-06
+    place: cn.nanzheng
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍翻過秦嶺，進入漢水上游，拿下蜀所據的南鄭。這一帶往後還會由幾個國家反覆爭奪。
+    detail: 《通鑑》周安王十五年、《秦本紀》惠公十三年。史未載月與進軍線，路徑用陳倉故道及漢中盆地示意。
+    sides:
+      - {polity: cn.qin}
+      - {polity: cn.shu-state}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yong-qin, cn.chencang, cn.sanguan, cn.hechi, cn.nanzheng]}
+    sources: [資治通鑑·卷1, 史記·秦本紀]
+    status: draft
+
+  - id: cn.386-tian-qi
+    type: succession
+    title: 田氏代齊
+    start: ~-385-06
+    place: cn.linzi
+    importance: 1
+    kid: 周王承認田和是齊國的諸侯。從此齊國由田家當家，都城還在臨淄，國名也仍然叫齊。
+    detail: 《通鑑》繫安王十六年，月不詳。姜姓齊康公仍在海邊食邑，至前379年去世。田氏繼承人採 田剡相關齊器銘文的校讀。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田和]}
+    sources: [資治通鑑·卷1, 史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.386-zhao-handan-capital
+    type: migration
+    title: 趙國把都城搬到邯鄲
+    start: ~-385-08
+    place: cn.handan
+    importance: 2
+    kid: 趙國把都城從中牟搬到邯鄲。邯鄲就在太行山東邊，連著北方與中原的道路。
+    detail: 《趙世家》記敬侯元年始都邯鄲，月不詳。中牟取鶴壁、湯陰一帶說，也有今河南中牟等說。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙敬侯]}
+    routes:
+      - {polity: cn.zhao-warring, kind: migration, path: [cn.zhongmou-zhao, cn.handan]}
+    sources: [史記·趙世家, 資治通鑑·卷1]
+    status: draft
+
+  - id: cn.383-qin-yueyang-capital
+    type: migration
+    title: 秦獻公遷都櫟陽
+    start: ~-382-06
+    place: cn.yueyang
+    importance: 2
+    kid: 秦獻公把大本營搬到更靠東的櫟陽。這裡離秦、魏爭奪的黃河西岸近了些。
+    detail: 《秦本紀》獻公二年城櫟陽，《通鑑》卷二回述徙治櫟陽。以築城年示意遷治，月不詳。
+    sides:
+      - {polity: cn.qin, leaders: [秦獻公]}
+    routes:
+      - {polity: cn.qin, kind: migration, path: [cn.yong-qin, cn.yueyang]}
+    sources: [史記·秦本紀, 資治通鑑·卷2]
+    status: draft
+
+  - id: cn.381-wu-qi-reform
+    type: politics
+    title: 吳起在楚國推行變法
+    start: ~-380-06
+    place: cn.ying
+    importance: 1
+    kid: 楚悼王請吳起幫忙整頓國家。吳起裁掉一些多餘的官職，把省下的錢用來整頓軍隊，也因此得罪了不少貴族。
+    detail: 《孫子吳起列傳》記吳起由魏入楚任相，明法、裁冗官。任相及各項改革之月不詳，用楚悼王卒年回看既行措施，改革在此前已開始。
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚悼王, 吳起]}
+    sources: [史記·孫子吳起列傳, 資治通鑑·卷1]
+    status: draft
+
+  - id: cn.381-wu-qi-dies
+    type: death
+    title: 楚悼王去世，吳起遇害
+    start: ~-380-09
+    place: cn.ying
+    importance: 2
+    kid: 一直支持吳起的楚悼王去世了。反對變法的貴族趁機殺害吳起，楚國的改革也受到打擊。
+    detail: 《通鑑》繫安王二十一年，《孫子吳起列傳》詳述改革與悼王死後的政變。兩書皆無月。
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚悼王, 吳起]}
+    sources: [資治通鑑·卷1, 史記·孫子吳起列傳]
+    status: draft
+
+  - id: cn.380-sangqiu
+    type: battle
+    title: 齊攻燕，三晉出兵桑丘
+    start: ~-379-06
+    place: cn.sangqiu
+    importance: 2
+    kid: 齊軍攻下燕國的桑丘。韓、趙、魏也出兵攻齊，軍隊一路到了桑丘。
+    detail: 《通鑑》周安王二十二年記兩次行動，月無載。桑丘地望從河北徐水說，路線沿易水以南平原示意，三晉反攻之後的據守情況未明。
+    sides:
+      - {polity: cn.qi-warring}
+      - {polity: cn.yan-warring}
+      - {polity: cn.wei-warring, team: 2}
+      - {polity: cn.han-warring, team: 2}
+      - {polity: cn.zhao-warring, team: 2}
+    routes:
+      - {polity: cn.qi-warring, kind: march, path: [cn.pingyuan, cn.julu-qin, cn.sangqiu]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.julu-qin, cn.sangqiu]}
+    sources: [資治通鑑·卷1, 史記·六國年表]
+    status: draft
+
+  - id: cn.379-kang-of-qi-dies
+    type: death
+    title: 齊康公去世
+    start: ~-378-06
+    place: cn.linzi
+    importance: 3
+    kid: 齊康公在海邊的封地去世，沒有兒子接替他。從此，姜家在齊國的這一支也失去了最後的地盤。
+    detail: 《通鑑》周安王二十三年及《齊太公世家》記康公卒，月不詳。事件標於齊都，康公食邑確址不明。
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊康公]}
+    sources: [資治通鑑·卷1, 史記·齊太公世家]
+    status: draft
+
+  - id: cn.376-jin-ends
+    type: politics
+    title: 三家瓜分晉國最後的封地
+    start: ~-375-06
+    place: cn.xintian
+    importance: 2
+    kid: 晉君原本還管著幾座舊城。韓、趙、魏分掉這些地方，晉君從此不再是諸侯。
+    detail: 採《通鑑》周安王二十六年，月不詳。晉國最後一任君主及終年，各世家與《竹書紀年》有異，此處以晉宗室舊邑不再作獨立勢力為界。
+    sides:
+      - {polity: cn.wei-warring}
+      - {polity: cn.han-warring}
+      - {polity: cn.zhao-warring}
+      - {polity: cn.jin-state}
+    sources: [資治通鑑·卷1, 史記·晉世家, 史記·魏世家]
+    status: draft
+
+  - id: cn.375-han-takes-zheng
+    type: siege
+    title: 韓國滅鄭，遷都新鄭
+    start: ~-374-06
+    place: cn.xinzheng-han
+    importance: 1
+    winner: cn.han-warring
+    kid: 韓軍攻下鄭國都城。鄭國從此消失，韓國則把自己的都城搬到新鄭。
+    detail: 周烈王元年，《通鑑》《韓世家》均載滅鄭，未載月。韓軍路線從潁水上游經低丘進入新鄭示意。
+    sides:
+      - {polity: cn.han-warring, leaders: [韓哀侯]}
+      - {polity: cn.zheng-state, leaders: [鄭康公]}
+    routes:
+      - {polity: cn.han-warring, kind: march, path: [cn.yangdi, cn.baimen, cn.xinzheng-han]}
+    sources: [資治通鑑·卷1, 史記·韓世家, 史記·鄭世家]
+    status: draft
+
+  - id: cn.369-zhuoze
+    type: battle
+    title: 韓、趙在濁澤打敗魏軍
+    start: ~-368-06
+    place: cn.zhuoze
+    importance: 2
+    kid: 魏國兩位公子爭當國君。韓、趙趁機出兵，卻談不攏如何處理魏國，最後各自撤走，魏罃保住了君位。
+    detail: 《通鑑》周烈王七年，《魏世家》及集解引古本《紀年》可參。月份、濁澤確址不明，取安邑附近。以韓自平陽南下、趙軍合圍示意。
+    sides:
+      - {polity: cn.han-warring, leaders: [韓懿侯], team: 1}
+      - {polity: cn.zhao-warring, leaders: [趙成侯], team: 1}
+      - {polity: cn.wei-warring, leaders: [魏罃]}
+    routes:
+      - {polity: cn.han-warring, kind: march, path: [cn.pingyang-hedong, [111.27, 35.67], cn.zhuoze]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.jinyang, [111.86, 36.5], cn.zhuoze]}
+    sources: [資治通鑑·卷1, 史記·魏世家]
+    status: draft

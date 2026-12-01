@@ -1,0 +1,281 @@
+# 史書月名照錄，確月無載時以約月（~）安排。
+status: draft
+events:
+  - id: cn.-547-qi-cuizhu
+    type: politics
+    title: 崔杼殺齊莊公，另立國君
+    start: "-547-05"
+    place: cn.linzi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [崔杼, 齊莊公, 晏嬰]}
+    kid: 齊國大夫崔杼殺了齊莊公，改立齊景公。負責寫史的人照樣把崔杼做的事記了下來。
+    detail: 《春秋》《左傳》魯襄公二十五年五月乙亥記崔杼弒齊莊公，周正。
+    sources: [春秋·襄公二十五年, 左傳·襄公二十五年, 史記·齊太公世家]
+
+  - id: cn.-547-chu-shujiu
+    type: siege
+    title: 楚攻下舒鳩
+    start: "-547-08"
+    place: cn.qunshu
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [屈建]}
+      - {polity: cn.qunshu}
+    winner: cn.chu-warring
+    kid: 舒鳩反抗楚，楚派屈建出兵圍城。舒鳩失守後被楚併吞。
+    detail: 《春秋》魯襄公二十五年秋書滅舒鳩，無確月。《左傳》詳七月楚師至舒鳩，八月滅舒鳩。周正。座標以舒城附近代表群舒。
+    sources: [春秋·襄公二十五年, 左傳·襄公二十五年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 淮南至舒鳩, path: [cn.liu-county, cn.qunshu]}
+
+  - id: cn.-545-mibing
+    type: alliance
+    title: 宋促成晉、楚弭兵會盟
+    start: "-545-07"
+    place: cn.suiyang
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.song-state, leaders: [向戌]}
+      - {polity: cn.jin-state, leaders: [趙武]}
+      - {polity: cn.chu-warring, leaders: [屈建]}
+      - {polity: cn.lu-state}
+      - {polity: cn.qi-warring}
+      - {polity: cn.wei-minor}
+      - {polity: cn.zheng-state}
+      - {polity: cn.chen-state}
+      - {polity: cn.cai-state}
+    kid: 宋大夫向戌把晉、楚和多國代表請到宋國。大家同意少打仗，讓長年交戰的諸侯有一段喘息時間。
+    detail: 《春秋》《左傳》魯襄公二十七年夏會宋，七月辛巳盟於宋西門之外，周正。會盟代表出席有先後，名單只列主要各方。
+    sources: [春秋·襄公二十七年, 左傳·襄公二十七年]
+
+  - id: cn.-533-chu-chen-first
+    type: siege
+    title: 楚第一次滅陳
+    start: "-533-11"
+    place: cn.chen-qin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [公子棄疾]}
+      - {polity: cn.chen-state}
+    winner: cn.chu-warring
+    kid: 陳國內亂後，楚軍攻進陳都，把陳變成自己的地方。幾年後陳國還會再恢復。
+    detail: 《春秋》《左傳》魯昭公八年經作冬十月壬午，傳作十一月壬午。本圖取傳記十一月，周正。
+    sources: [春秋·昭公八年, 左傳·昭公八年, 史記·陳杞世家]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 上蔡方向北上, path: [cn.shangcai, [114.60, 33.50], cn.chen-qin]}
+
+  - id: cn.-530-chu-cai-first
+    type: siege
+    title: 楚圍蔡，蔡國一度失去國土
+    start: "-530-11"
+    place: cn.shangcai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [公子棄疾]}
+      - {polity: cn.cai-state}
+    winner: cn.chu-warring
+    kid: 楚把蔡國國君扣住，又出兵圍蔡。蔡城失守，直到楚國換君後蔡才恢復。
+    detail: 《春秋》《左傳》魯昭公十一年四月記誘殺蔡侯，十一月滅蔡，周正。取十一月。
+    sources: [春秋·昭公十一年, 左傳·昭公十一年, 史記·管蔡世家]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 自楚境圍蔡, path: [cn.xi-xiguo, [114.46, 32.75], cn.shangcai]}
+
+  - id: cn.-529-jin-fei
+    type: battle
+    title: 晉越太行攻下肥國
+    start: "-529-08"
+    place: cn.fei-xianyu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [荀吳]}
+      - {polity: cn.di-white}
+      - {polity: cn.zhongshan}
+    winner: cn.jin-state
+    kid: 晉軍穿過太行山進入山東側平原，攻下白狄小國肥。
+    detail: 《春秋》《左傳》魯昭公十二年秋八月晉滅肥，周正。《左傳》記借道鮮虞，路線採井陘的谷地示意。
+    sources: [春秋·昭公十二年, 左傳·昭公十二年]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 經井陘東出, path: [cn.jinyang, cn.yuci, cn.xianyu-route, cn.jingxing, cn.shiyi, cn.fei-xianyu]}
+
+  - id: cn.-528-restore-chen-cai
+    type: politics
+    title: 楚平王讓陳、蔡復國
+    start: "~-528-07"
+    place: cn.chen-qin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚平王]}
+      - {polity: cn.chen-state}
+      - {polity: cn.cai-state}
+    kid: 楚平王上位後，讓原來陳國、蔡國的繼承人回去治理，兩國重新有了國君。
+    detail: 《春秋》《左傳》魯昭公十三年在秋段記蔡侯廬、陳侯吳歸國，周正。兩侯歸的確月未記，取約七月。蔡據點暫採上蔡，遷新蔡的年月難定。
+    sources: [春秋·昭公十三年, 左傳·昭公十三年, 史記·管蔡世家, 史記·陳杞世家]
+
+  - id: cn.-528-wu-zhoulai
+    type: battle
+    title: 吳攻入州來
+    start: "~-528-11"
+    place: cn.zhoulai
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.wu-state}
+      - {polity: cn.chu-warring}
+      - {polity: cn.zhoulai-state}
+    winner: cn.wu-state
+    kid: 吳沿淮河攻入州來，讓吳、楚爭奪的地方向淮河中游移動。
+    detail: 《左傳·昭公十三年》冬段載吳滅州來，周正，確月未詳，取約十一月。楚舊曾有地方控制，吳的駐守與失復日期不明，本圖取這次攻取作界點。
+    sources: [左傳·昭公十三年]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 淮河中游西進, path: [cn.xu-si, cn.zhongli, cn.zhoulai]}
+
+  - id: cn.-524-jin-luhun
+    type: battle
+    title: 晉攻滅陸渾戎
+    start: "-524-09"
+    place: cn.luhun
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [荀吳]}
+      - {polity: cn.luhun-rong}
+    winner: cn.jin-state
+    kid: 晉軍以祭祀的名義經過周王都附近，突然往伊水上游前進，打下陸渾。
+    detail: 《春秋》《左傳》魯昭公十七年秋九月載晉滅陸渾戎，周正。沿伊水谷道示意。
+    sources: [春秋·昭公十七年, 左傳·昭公十七年]
+    routes:
+      - {polity: cn.jin-state, kind: raid, label: 沿伊水南下, path: [cn.wangcheng, [112.47, 34.55], [112.32, 34.44], cn.luhun]}
+
+  - id: cn.-519-zhou-rivals
+    type: succession
+    title: 周景王死後，王室爭位
+    start: "-519-04"
+    place: cn.wangcheng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周景王, 王子猛, 王子朝, 王子匄]}
+      - {polity: cn.jin-state}
+    kid: 周景王死後，幾位王子爭奪王位。諸侯和王室大臣各支持不同的人，洛陽一帶多年不得安寧。
+    detail: 《春秋》《左傳》魯昭公二十二年四月記周景王崩，周正。王子猛卒月經作十月、傳作十一月。傳記十一月敬王即位，主紀年循通行年表從次年起算。此處取景王卒月標示爭位開端。
+    sources: [春秋·昭公二十二年, 左傳·昭公二十二年, 史記·周本紀]
+
+  - id: cn.-518-jifu
+    type: battle
+    title: 吳在雞父打敗楚的盟國
+    start: "-518-07"
+    place: cn.jifu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王僚], team: 1}
+      - {polity: cn.chu-warring, team: 2}
+      - {polity: cn.cai-state, team: 2}
+      - {polity: cn.xu-state, team: 2}
+      - {polity: cn.chen-state, team: 2}
+    winner: cn.wu-state
+    kid: 楚和幾個盟國一同去救州來。吳在雞父打敗援軍，暫時保住了淮河邊的據點。
+    detail: 《春秋》《左傳》魯昭公二十三年七月，周正。軍中另有胡、沈等國。雞父地望未定，取固始北至阜南南的淮河平原。
+    sources: [春秋·昭公二十三年, 左傳·昭公二十三年]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 沿淮河西進, path: [cn.zhoulai, [116.08, 32.64], cn.huai-ford, cn.jifu]}
+      - {polity: cn.chu-warring, kind: march, label: 沿淮河北援, path: [cn.huang, cn.jifu]}
+
+  - id: cn.-511-wu-xu
+    type: battle
+    title: 吳攻滅徐國
+    start: "-511-12"
+    place: cn.xu-si
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王闔閭]}
+      - {polity: cn.xu-huai}
+    winner: cn.wu-state
+    kid: 吳王發兵攻徐，徐國失守，徐君逃到楚國。吳的勢力伸進淮河流域。
+    detail: 《春秋》《左傳》魯昭公三十年冬十二月，周正。《左傳》記徐子章羽奔楚。
+    sources: [春秋·昭公三十年, 左傳·昭公三十年, 史記·吳太伯世家]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 沿淮泗赴徐, path: [cn.guangling-city, [119.10, 33.01], [118.75, 33.25], cn.xu-si]}
+
+  - id: cn.-509-build-chengzhou
+    type: politics
+    title: 諸侯同意為周王築成周城
+    start: "-509-12"
+    place: cn.luoyang
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周敬王]}
+      - {polity: cn.jin-state, leaders: [魏舒]}
+      - {polity: cn.lu-state}
+    kid: 周王室經過多年爭位，諸侯在狄泉商量修成周城，讓周王有一座可防守的新城。
+    detail: 《左傳》魯昭公三十二年載冬十一月周告晉、十二月會狄泉合諸侯，次年正月城成周。周正。以次年正月代表實際築城及都址過渡。
+    sources: [春秋·定公元年, 左傳·昭公三十二年, 左傳·定公元年]
+
+  - id: cn.-505-boju
+    type: battle
+    title: 吳在柏舉打敗楚軍，攻入郢都
+    start: "-505-11"
+    place: cn.boju
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王闔閭, 伍員], team: 1}
+      - {polity: cn.cai-state, leaders: [蔡昭侯], team: 1}
+      - {polity: cn.tang-state, team: 1}
+      - {polity: cn.chu-warring, leaders: [楚昭王, 子常], team: 2}
+    winner: cn.wu-state
+    kid: 吳和蔡、唐聯手攻楚，在柏舉打敗楚軍，一路攻入楚都。楚昭王只好離開郢，到隨國求援。
+    detail: 《春秋》《左傳》魯定公四年十一月記柏舉之戰與隨後入郢，周正。柏舉及三隘地望有歧說。《史記》另載孫武參與，生平和任將細節有爭議。路線依淮汭、漢東及桐柏—大別山隘道概略呈現。
+    sources: [春秋·定公四年, 左傳·定公四年, 史記·吳太伯世家, 史記·孫子吳起列傳]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 淮水到柏舉, path: [cn.zhoulai, cn.huai-ford, [114.47, 32.25], cn.minge, cn.boju]}
+      - {polity: cn.wu-state, kind: march, label: 漢東入郢, path: [cn.boju, [113.58, 31.23], [112.82, 30.90], cn.ying]}
+      - {polity: cn.chu-warring, kind: retreat, label: 楚王往隨, path: [cn.ying, cn.anlu, cn.sui]}
+
+  - id: cn.-504-qin-helps-chu
+    type: battle
+    title: 秦出兵援楚，楚收回郢
+    start: "-504-06"
+    end: "-504-09"
+    place: cn.ying
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚昭王, 申包胥], team: 1}
+      - {polity: cn.qin, leaders: [子蒲, 子虎], team: 1}
+      - {polity: cn.wu-state, team: 2}
+    winner: cn.chu-warring
+    kid: 申包胥向秦求援。秦軍趕來幫楚，吳軍退出楚國，楚昭王回到郢。
+    detail: 《左傳·定公五年》夏六月秦師至並合戰，周正。返郢取《史記·楚世家》所記九月。吳留楚的部隊撤出分段發生，秦軍走丹水、漢水走廊為地理示意。
+    sources: [左傳·定公四至五年, 史記·秦本紀, 史記·楚世家]
+    routes:
+      - {polity: cn.qin, kind: march, label: 經武關援楚, path: [cn.shang, cn.wuguan, cn.xi-zhuyang, cn.deng, [112.31, 31.51], cn.ying]}
+      - {polity: cn.wu-state, kind: retreat, label: 吳軍東撤, path: [cn.ying, [112.82, 30.90], cn.anlu, cn.boju]}
+
+  - id: cn.-504-chu-tang
+    type: battle
+    title: 楚攻滅唐國
+    start: "-504-07"
+    place: cn.tang-chu
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, team: 1}
+      - {polity: cn.qin, team: 1}
+      - {polity: cn.tang-state, team: 2}
+    winner: cn.chu-warring
+    kid: 早先唐跟著吳攻楚。秦出兵援楚後，楚軍反攻，把唐國納入版圖。
+    detail: 《左傳·定公五年》秋七月記楚將子期與秦將子蒲滅唐，周正。
+    sources: [左傳·定公五年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 隨北至唐, path: [cn.sui, cn.tang-chu]}

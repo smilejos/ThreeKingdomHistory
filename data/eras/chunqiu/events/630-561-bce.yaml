@@ -1,0 +1,291 @@
+# 史書月名照錄，確月無載時以約月（~）安排。
+status: draft
+events:
+  - id: cn.-629-qin-jin-zheng
+    type: siege
+    title: 燭之武說服秦軍離開鄭國
+    start: "-629-09"
+    place: cn.xinzheng-han
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦穆公]}
+      - {polity: cn.jin-state, leaders: [晉文公]}
+      - {polity: cn.zheng-state, leaders: [燭之武]}
+    kid: 秦和晉一起包圍鄭國。燭之武出城去見秦君，說鄭可以接待秦的使者。秦與鄭立約後撤軍，晉也跟著退走。
+    detail: 《左傳·僖公三十年》秋九月載秦、晉圍鄭，周正。晉軍函陵、秦軍氾南，精度採約地。
+    sources: [春秋·僖公三十年, 左傳·僖公三十年]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 晉軍至函陵, path: [cn.yi-han, [113.60, 34.56], cn.xinzheng-han]}
+      - {polity: cn.qin, kind: march, label: 秦軍至氾南, path: [cn.hulao, [113.47, 34.52], cn.xinzheng-han]}
+
+  - id: cn.-628-wei-diqiu
+    type: migration
+    title: 衛遷都帝丘
+    start: "-628-12"
+    place: cn.puyang
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.wei-minor, leaders: [衛成公]}
+    kid: 衛國再一次搬家，把都城遷到帝丘，也就是今天濮陽一帶。
+    detail: 《春秋》《左傳》魯僖公三十一年冬記晉狄交戰後衛遷帝丘，經明載十二月，周正。
+    sources: [春秋·僖公三十一年, 左傳·僖公三十一年]
+    routes:
+      - {polity: cn.wei-minor, kind: migration, label: 東遷帝丘, path: [cn.chuqiu-wei, cn.puyang]}
+
+  - id: cn.-626-xiao
+    type: battle
+    title: 晉在崤山打敗秦軍
+    start: "-626-04"
+    place: cn.xiao-battle
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [先軫], team: 1}
+      - {polity: cn.jiangrong, team: 1}
+      - {polity: cn.qin, leaders: [孟明視], team: 2}
+    winner: cn.jin-state
+    kid: 秦軍遠行，本想偷襲鄭國，後來掉頭回秦。晉軍等在崤山的山道上，截住了回程的秦軍。
+    detail: 《春秋》《左傳》魯僖公三十三年夏四月，周正。經傳用姜戎，姜戎助晉。路線示秦從滑地向西經崤，取崤山古道作地形定位。
+    sources: [春秋·僖公三十三年, 左傳·僖公三十二至三十三年, 史記·秦本紀]
+    routes:
+      - {polity: cn.qin, kind: retreat, label: 秦軍西返, path: [[115.0, 34.68], cn.hulao, cn.luoyang, cn.wangcheng, cn.xiao-pass, cn.xiao-battle]}
+      - {polity: cn.jin-state, kind: march, label: 河東入崤, path: [cn.anyi, cn.xiayang, cn.sanmenxia, cn.xiao-battle]}
+
+  - id: cn.-622-qin-west
+    type: battle
+    title: 秦穆公向西拓地，稱霸西戎
+    start: "~-622-06"
+    place: cn.mianzhu-qin
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦穆公, 由余]}
+      - {polity: cn.rong-west}
+    winner: cn.qin
+    kid: 秦穆公請熟悉西邊的由余幫忙，秦軍向西擴張，讓秦在關隴一帶更有力量。
+    detail: 《史記·秦本紀》繫繆公三十七年，稱益國十二、開地千里，未列全部國名與確月。版圖只示秦向近鄰渭河谷擴張。
+    sources: [史記·秦本紀, 史記·十二諸侯年表]
+    routes:
+      - {polity: cn.qin, kind: march, label: 沿渭水西進, path: [cn.yong-qin, cn.qian, [106.39, 34.57], cn.mianzhu-qin, cn.ji-tianshui]}
+
+  - id: cn.-610-chu-yong
+    type: battle
+    title: 楚聯合秦、巴滅庸
+    start: "~-610-09"
+    place: cn.shangyong
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, team: 1}
+      - {polity: cn.qin, team: 1}
+      - {polity: cn.ba-state, team: 1}
+      - {polity: cn.yong-state, team: 2}
+    winner: cn.chu-warring
+    kid: 楚國鬧饑荒時，庸起兵反抗。楚和秦、巴一起出兵，把庸納入版圖。
+    detail: 《左傳·文公十六年》記事在秋段，確月未載，周正，取約九月。路線循漢水入堵河谷，巴、秦的集合處未詳。
+    sources: [左傳·文公十六年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 漢沔入堵河, path: [cn.deng, [111.60, 32.47], [110.80, 32.80], [110.48, 32.52], cn.shangyong]}
+
+  - id: cn.-605-chu-tripods
+    type: politics
+    title: 楚莊王向周使問九鼎
+    start: "~-605-03"
+    place: cn.wangcheng
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚莊王]}
+      - {polity: cn.zhou, leaders: [王孫滿]}
+    kid: 楚莊王領軍到了周王都附近，問周的九鼎有多大、多重。九鼎代表周王的地位，周使回答，能不能治理天下，要看君主怎麼做。
+    detail: 《左傳·宣公三年》於春段記楚伐陸渾之戎及問鼎，確月未載，周正，取約三月。楚軍到洛地觀兵，周派王孫滿慰勞。
+    sources: [左傳·宣公三年, 史記·周本紀, 史記·楚世家]
+
+  - id: cn.-596-bi
+    type: battle
+    title: 楚莊王在邲打敗晉軍
+    start: "-596-06"
+    place: cn.bi-battle
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚莊王, 孫叔敖], team: 1}
+      - {polity: cn.jin-state, leaders: [荀林父], team: 2}
+      - {polity: cn.zheng-state, team: 1}
+    winner: cn.chu-warring
+    kid: 楚國先迫使鄭國求和。晉軍渡過黃河來救鄭時，楚和晉在邲交戰，晉軍敗退回河的北岸。
+    detail: 《春秋》《左傳》魯宣公十二年六月記邲之戰，周正。楚先入鄭，鄭降後未併入楚。晉軍渡河點未記，取踐土附近古河道及河內走廊示意。
+    sources: [春秋·宣公十二年, 左傳·宣公十二年, 史記·楚世家]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 楚軍由鄭北上, path: [cn.xinzheng-han, [113.62, 34.66], cn.bi-battle]}
+      - {polity: cn.jin-state, kind: march, label: 晉軍由河內渡河, path: [cn.yuanshi, cn.wen, cn.jiantu, cn.bi-battle]}
+
+  - id: cn.-594-chu-sieges-song
+    type: siege
+    title: 楚軍圍宋，次年議和
+    start: "-594-09"
+    end: "-593-05"
+    place: cn.suiyang
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚莊王, 子反]}
+      - {polity: cn.song-state, leaders: [華元]}
+    kid: 楚軍圍住宋都，城裡缺糧。宋大夫華元出城與楚將談判，約定楚軍退開，兩國才停戰。
+    detail: 《春秋》魯宣公十四年九月楚子圍宋，十五年五月宋人及楚人平，周正。路線沿淮北及豫東平原作概略。
+    sources: [春秋·宣公十四至十五年, 左傳·宣公十四至十五年]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 從陳北上, path: [cn.chen-qin, cn.zhe, cn.suiyang]}
+
+  - id: cn.-593-jin-lu
+    type: battle
+    title: 晉攻滅赤狄潞氏
+    start: "-593-06"
+    place: cn.lucheng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [荀林父]}
+      - {polity: cn.di-red}
+    winner: cn.jin-state
+    kid: 晉軍打到太行山西邊的上黨，擊敗赤狄潞氏。晉在這片山間盆地有了更多地盤。
+    detail: 《春秋》《左傳》魯宣公十五年六月荀林父敗赤狄於曲梁、滅潞，周正。曲梁地望有歧說，路線取丹河谷與上黨盆地，細線不定。
+    sources: [春秋·宣公十五年, 左傳·宣公十五年]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 沿丹河入上黨, path: [cn.xuanshi, cn.changzi-qin, cn.lucheng]}
+
+  - id: cn.-592-jin-di
+    type: battle
+    title: 晉攻取甲氏、留吁等地
+    start: "-592-01"
+    place: cn.tunliu-qin
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [士會]}
+      - {polity: cn.di-red}
+    winner: cn.jin-state
+    kid: 晉打敗潞氏後繼續出兵，把甲氏和留吁等赤狄地區納入控制。
+    detail: 《春秋》《左傳》魯宣公十六年春正月，周正。經書甲氏及留吁，傳另記鐸辰。
+    sources: [春秋·宣公十六年, 左傳·宣公十六年]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 潞地往留吁, path: [cn.lucheng, cn.tunliu-qin]}
+
+  - id: cn.-588-an
+    type: battle
+    title: 晉魯衛在鞌擊敗齊軍
+    start: "-588-06"
+    place: cn.an-qi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [郤克], team: 1}
+      - {polity: cn.lu-state, team: 1}
+      - {polity: cn.wei-minor, team: 1}
+      - {polity: cn.qi-warring, leaders: [齊頃公], team: 2}
+    winner: cn.jin-state
+    kid: 齊先攻了魯、衛。晉率軍與兩國一起反擊，在鞌打敗了齊國。
+    detail: 《春秋》《左傳》魯成公二年六月，周正。鞌取濟南西側傳統地望，另有諸說。
+    sources: [春秋·成公二年, 左傳·成公二年, 史記·齊太公世家]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 諸軍沿濟水, path: [cn.puyang, cn.gaotang, cn.an-qi]}
+      - {polity: cn.qi-warring, kind: march, label: 齊軍西進, path: [cn.linzi, [117.47, 36.76], cn.an-qi]}
+
+  - id: cn.-584-jin-xintian
+    type: migration
+    title: 晉國遷都新田
+    start: "-584-04"
+    place: cn.xintian
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉景公, 韓厥]}
+    kid: 晉景公把國都搬到新田。韓厥說那裡地勢較高，又靠近汾水和澮水，適合長久居住。
+    detail: 《左傳》魯成公六年夏四月丁丑記遷新田，周正。新田是今侯馬晉國遺址。
+    sources: [左傳·成公六年, 史記·晉世家]
+    routes:
+      - {polity: cn.jin-state, kind: migration, label: 入新都, path: [cn.tang-jin, cn.xintian]}
+
+  - id: cn.-583-wu-jin-contact
+    type: politics
+    title: 晉派巫臣出使吳國
+    start: "~-583-08"
+    place: cn.wu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [巫臣]}
+      - {polity: cn.wu-state, leaders: [吳王壽夢]}
+    kid: 晉派熟悉楚國的巫臣到吳國，教吳人使用戰車，吳也開始向楚施加壓力。
+    detail: 《左傳·成公七年》在秋段敘巫臣請使於吳、教戰陳及吳始大。八年另有晉再遣巫臣及吳來聘。首次出使取周正約八月。
+    sources: [左傳·成公七至八年, 史記·吳太伯世家]
+
+  - id: cn.-578-song-mibing-first
+    type: alliance
+    title: 宋第一次促成晉楚停戰
+    start: "-578-05"
+    place: cn.suiyang
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.song-state, leaders: [華元]}
+      - {polity: cn.jin-state, leaders: [士燮]}
+      - {polity: cn.chu-warring, leaders: [公子罷]}
+    kid: 宋大夫華元在晉、楚之間奔走，讓這兩個常打仗的國家先約好停戰。
+    detail: 《左傳·成公十二年》載夏五月晉、楚盟於宋西門之外，周正。晉楚其後仍起戰事。
+    sources: [左傳·成公十二年]
+
+  - id: cn.-575-xu-ye
+    type: migration
+    title: 許國從許邑搬到葉
+    start: "~-575-10"
+    place: cn.ye-chu
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.xu-state}
+      - {polity: cn.chu-warring, leaders: [公子申]}
+      - {polity: cn.zheng-state}
+    kid: 許常受到鄭國壓力，就請楚國幫忙，把國都搬到葉。原來的許邑後來進入鄭的控制。
+    detail: 《春秋》魯成公十五年冬書許遷於葉。《左傳》敘許靈公畏鄭而請楚遷許。確月未載，周正冬段取約十月。
+    sources: [春秋·成公十五年, 左傳·成公十五年]
+    routes:
+      - {polity: cn.xu-state, kind: migration, label: 沿潁汝西遷, path: [cn.xu, [113.66, 33.87], cn.ye-chu]}
+
+  - id: cn.-574-yanling
+    type: battle
+    title: 晉在鄢陵打敗楚、鄭
+    start: "-574-06"
+    place: cn.yanling
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉厲公], team: 1}
+      - {polity: cn.chu-warring, leaders: [楚共王], team: 2}
+      - {polity: cn.zheng-state, leaders: [鄭成公], team: 2}
+    winner: cn.jin-state
+    kid: 鄭國轉去和楚結盟，晉派兵攻鄭。楚來幫鄭，在鄢陵和晉軍交手。楚軍受挫後夜裡撤走。
+    detail: 《春秋》《左傳》魯成公十六年六月，周正。楚軍自南陽經方城北上是地理示意，最後交戰點取鄢陵一帶。
+    sources: [春秋·成公十六年, 左傳·成公十六年, 史記·晉世家]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 循方城北上, path: [cn.shen, cn.fangcheng, cn.ye-chu, [113.94, 34.01], cn.yanling]}
+      - {polity: cn.jin-state, kind: march, label: 從河津南下, path: [cn.jishi, [114.58, 34.76], cn.yanling]}
+
+  - id: cn.-566-qi-lai
+    type: battle
+    title: 齊攻滅萊，擴展到膠東
+    start: "-566-12"
+    place: cn.lai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊靈公]}
+      - {polity: cn.lai-state}
+    winner: cn.qi-warring
+    kid: 齊國打下萊，地盤伸向山東半島東部。萊的居民有一部分被遷走。
+    detail: 《春秋》魯襄公六年冬十二月書齊侯滅萊。《左傳》敘晏弱先圍萊、十一月入萊，另有齊軍取棠，本文從經取十二月，周正。路線沿膠萊平原。
+    sources: [春秋·襄公六年, 左傳·襄公六年]
+    routes:
+      - {polity: cn.qi-warring, kind: march, label: 沿膠萊平原, path: [cn.linzi, cn.jitai, [119.45, 36.90], cn.lai]}

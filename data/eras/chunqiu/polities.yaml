@@ -1,0 +1,763 @@
+# 春秋諸侯、卿族與周邊族群。韓趙魏的著色從三家消滅智氏起算。
+status: draft
+polities:
+  - id: cn.zhou
+    name: 周王室
+    flag: 周
+    color: "#D8BA40"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    leaders:
+      - {name: 周平王, from: "-769-01"}
+      - {name: 周桓王, from: "-718-01"}
+      - {name: 周莊王, from: "-695-01"}
+      - {name: 周釐王, from: "-680-01"}
+      - {name: 周惠王, from: "-675-01"}
+      - {name: 周襄王, from: "-650-01"}
+      - {name: 周頃王, from: "-617-01"}
+      - {name: 周匡王, from: "-611-01"}
+      - {name: 周定王, from: "-605-01"}
+      - {name: 周簡王, from: "-584-01"}
+      - {name: 周靈王, from: "-570-01"}
+      - {name: 周景王, from: "-543-01"}
+      - {name: 周悼王, from: "~-519-06"}
+      - {name: 周敬王, from: "-519-11"}
+      - {name: 周元王, from: "-474-01"}
+      - {name: 周貞定王, from: "-467-01"}
+      - {name: 周哀王, from: "~-440-02"}
+      - {name: 周思王, from: "~-440-05"}
+      - {name: 周考王, from: "-439-01"}
+      - {name: 周威烈王, from: "-424-01"}
+    capitals:
+      - {place: cn.wangcheng, from: "-769-01"}
+      - {place: cn.luoyang, from: "-508-01"}
+    kid: 周王東遷後住在洛陽一帶。諸侯各有地盤，但仍會找周王主持大事。
+    sources: [史記·周本紀, 左傳·昭公三十二年]
+
+  - id: cn.qin
+    name: 秦
+    flag: 秦
+    color: "#A9AEB2"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.xichui, from: "-769-01"}
+      - {place: cn.qian, from: "~-761-06"}
+      - {place: cn.pingyang-qin, from: "~-713-06"}
+      - {place: cn.yong-qin, from: "~-676-06"}
+    kid: 秦從關中西邊出發，慢慢把勢力伸到黃河邊。
+    sources: [史記·秦本紀]
+
+  - id: cn.jin-state
+    name: 晉
+    flag: 晉
+    color: "#7B99CC"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.tang-jin, from: "-769-01"}
+      - {place: cn.xintian, from: "-584-04"}
+      - {place: cn.quwo, from: "~-452-06"}
+    kid: 晉在黃河和太行山之間，曾是諸侯盟主。後來國內幾個大家族掌握了軍隊和城邑。
+    sources: [史記·晉世家, 左傳·成公六年]
+
+  - id: cn.han-warring
+    name: 韓
+    flag: 韓
+    color: "#B48DCA"
+    kind: court
+    status: draft
+    active: {from: "~-454-06"}
+    capitals:
+      - {place: cn.pingyang-hedong, from: "~-452-06"}
+    kid: 韓氏和趙、魏打敗智氏，開始各自治理分到的地方。
+    sources: [史記·韓世家, 史記·六國年表]
+
+  - id: cn.zhao-warring
+    name: 趙
+    flag: 趙
+    color: "#4A8CA8"
+    kind: court
+    status: draft
+    active: {from: "~-454-06"}
+    capitals:
+      - {place: cn.jinyang, from: "~-452-06"}
+      - {place: cn.zhongmou-zhao, from: "~-423-06"}
+    kid: 趙氏守住晉陽，又和韓、魏一起瓜分智氏的地盤。
+    sources: [史記·趙世家]
+
+  - id: cn.wei-warring
+    name: 魏
+    flag: 魏
+    color: "#B19D64"
+    kind: court
+    status: draft
+    active: {from: "~-454-06"}
+    capitals:
+      - {place: cn.anyi, from: "~-452-06"}
+    kid: 魏氏從河東掌握大片土地，與韓、趙並立。
+    sources: [史記·魏世家]
+
+  - id: cn.chu-warring
+    name: 楚
+    flag: 楚
+    color: "#AB4F53"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.xiong, from: "-769-01"}
+      - {place: cn.ying, from: "~-688-06"}
+      - {place: cn.sui, from: "-505-11"}
+      - {place: cn.ying, from: "-504-09"}
+    kid: 楚從漢水、長江一帶壯大，和中原諸侯爭當盟主。
+    sources: [史記·楚世家]
+
+  - id: cn.yan-warring
+    name: 燕
+    flag: 燕
+    color: "#628D5B"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.liulihe, from: "-769-01"}
+      - {place: cn.ji-yan, from: "~-662-06"}
+    kid: 燕在太行山以北，靠近平原和山地相接的地方。
+    sources: [史記·燕召公世家, 中國歷史地圖集第一冊·北燕]
+
+  - id: cn.qi-warring
+    name: 齊
+    flag: 齊
+    color: "#D58E54"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.linzi, from: "-769-01"}
+    kid: 齊在海邊，管仲幫齊桓公把國家治理得更有力量。
+    sources: [史記·齊太公世家, 史記·田敬仲完世家]
+
+  - id: cn.wei-minor
+    name: 衛
+    flag: 衛
+    color: "#63AB79"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.chaoge, from: "-769-01"}
+      - {place: cn.cao-wei, from: "-659-12"}
+      - {place: cn.chuqiu-wei, from: "-657-01"}
+      - {place: cn.puyang, from: "-628-12"}
+    kid: 衛原來在朝歌，遇到狄人進攻後渡過黃河，後來把都城搬到帝丘。
+    sources: [左傳·閔公二年, 左傳·僖公二年, 左傳·僖公三十一年]
+
+  - id: cn.baiyue
+    name: 百越
+    flag: 越
+    color: "#CB875F"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 古書把長江以南和東南沿海的許多在地族群合稱為百越。
+    sources: [中國歷史地圖集第一冊·春秋時期全圖]
+
+  - id: cn.lu-state
+    name: 魯
+    flag: 魯
+    color: "#7F9CC6"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.qufu, from: "-769-01"}
+    kid: 魯國留下《春秋》。我們能從這本書知道許多諸侯會盟和交戰的日期。
+    sources: [史記·魯周公世家]
+
+  - id: cn.song-state
+    name: 宋
+    flag: 宋
+    color: "#8A6FC6"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.suiyang, from: "-769-01"}
+    kid: 宋國的國君是商朝王族的後裔。宋人曾邀請晉、楚坐下來談停戰。
+    sources: [史記·宋微子世家]
+
+  - id: cn.zheng-state
+    name: 鄭
+    flag: 鄭
+    color: "#7EB4AB"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.zheng-huazhou, from: "-769-01"}
+      - {place: cn.xinzheng-han, from: "~-766-06"}
+    kid: 鄭靠近周王都，鄭莊公時勢力強盛。往後晉、楚常為了拉攏鄭國交手。
+    sources: [史記·鄭世家, 國語·鄭語]
+
+  - id: cn.yue-state
+    name: 越
+    flag: 越
+    color: "#4E8E86"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.shanyin, from: "-769-01"}
+    kid: 越國從會稽和錢塘江一帶向北發展。勾踐敗給吳王後保存了國家，後來反攻滅吳。
+    sources: [史記·越王句踐世家]
+
+  - id: cn.zhongshan
+    name: 鮮虞
+    flag: 鮮
+    color: "#B76375"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-405-06"}
+    identities:
+      - {from: "~-413-06", name: 中山, flag: 中}
+    capitals:
+      - {place: cn.xianyu, from: "-769-01", to: "~-405-06"}
+      - {place: cn.gu-zhongshan, from: "~-413-06", to: "~-405-06"}
+    kid: 鮮虞在太行山東邊活動，後來的中山國與它關係密切。
+    sources: [左傳·昭公, 左傳·定公, 史記·趙世家]
+
+  - id: cn.wu-state
+    name: 吳
+    flag: 吳
+    color: "#CBB752"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-472-11"}
+    capitals:
+      - {place: cn.meili, from: "-769-01"}
+      - {place: cn.wu, from: "~-583-08"}
+    kid: 吳在太湖和長江下游壯大，一度攻進楚都，後來被越打敗。
+    sources: [史記·吳太伯世家]
+
+  - id: cn.chen-state
+    name: 陳
+    flag: 陳
+    color: "#8FB36A"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-477-07"}
+    capitals:
+      - {place: cn.chen-qin, from: "-769-01", to: "-533-11"}
+      - {place: cn.chen-qin, from: "~-528-07"}
+    kid: 陳在淮河上游一帶，曾被楚占領又復國，最後仍併入楚。
+    sources: [史記·陳杞世家, 左傳·哀公十七年]
+
+  - id: cn.cai-state
+    name: 蔡
+    flag: 蔡
+    color: "#B98AA8"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-446-06"}
+    capitals:
+      - {place: cn.shangcai, from: "-769-01", to: "-530-11"}
+      - {place: cn.shangcai, from: "~-528-07"}
+      - {place: cn.xin-cai, from: "~-527-06"}
+      - {place: cn.zhoulai, from: "-492-11"}
+    kid: 蔡國幾次搬家，在楚、吳兩個強鄰之間周旋。
+    sources: [史記·管蔡世家, 左傳·昭公十一年, 左傳·哀公二年]
+
+  - id: cn.ba-state
+    name: 巴
+    flag: 巴
+    color: "#506F4A"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.jiangzhou, from: "-769-01"}
+    kid: 巴人住在長江上游一帶，順著河谷和其他國家來往。
+    sources: [華陽國志·巴志, 左傳·桓公九年]
+
+  - id: cn.shu-state
+    name: 蜀
+    flag: 蜀
+    color: "#B5835A"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.chengdu, from: "-769-01"}
+    kid: 蜀在成都平原。金沙遺址的器物讓我們看到古蜀人的技藝。
+    sources: [華陽國志·蜀志, 中國歷史地圖集第一冊·春秋時期全圖]
+
+  - id: cn.quanrong
+    name: 犬戎
+    flag: 犬
+    color: "#64599B"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 西周末年，犬戎和申侯等打到周王都。秦後來在關中與戎人爭地。
+    sources: [史記·周本紀, 史記·秦本紀]
+
+  - id: cn.rong-west
+    name: 西戎
+    flag: 戎
+    color: "#683C60"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 秦以西的河谷和山地有許多戎人聚落，綿諸就是其中之一。
+    sources: [史記·秦本紀]
+
+  - id: cn.yiqu
+    name: 義渠
+    flag: 義
+    color: "#9C695F"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 義渠在涇水上游一帶活動，與秦往來，也曾和秦交戰。
+    sources: [史記·秦本紀, 史記·匈奴列傳]
+
+  - id: cn.dali-rong
+    name: 大荔戎
+    flag: 荔
+    color: "#AD6874"
+    kind: people
+    status: draft
+    active: {from: "-769-01", to: "~-460-06"}
+    kid: 大荔戎在洛水與黃河之間，後來被秦併吞。
+    sources: [史記·秦本紀]
+
+  - id: cn.shanrong
+    name: 山戎
+    flag: 戎
+    color: "#725A9C"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 山戎活動於燕以東一帶。齊桓公曾出兵援助燕國。
+    sources: [史記·齊太公世家, 春秋·莊公三十年]
+
+  - id: cn.di-red
+    name: 赤狄
+    flag: 赤
+    color: "#AD4834"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 赤狄的一些部落住在太行山西側，潞氏就是其中一支。
+    sources: [左傳·宣公十五至十六年]
+
+  - id: cn.di-white
+    name: 白狄
+    flag: 白
+    color: "#C4AD88"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 白狄各部在汾水與太行山兩側活動，與晉有戰事，也有盟約。
+    sources: [左傳·宣公, 左傳·昭公十二至十五年]
+
+  - id: cn.luhun-rong
+    name: 陸渾戎
+    flag: 渾
+    color: "#8A6981"
+    kind: people
+    status: draft
+    active: {from: "~-637-09", to: "-524-09"}
+    kid: 陸渾戎從西方移到伊水流域，後來被晉吞併。
+    sources: [左傳·僖公二十二年, 左傳·昭公十七年]
+
+  - id: cn.loufan
+    name: 樓煩
+    flag: 樓
+    color: "#786981"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 樓煩在晉地以北的山地活動。
+    sources: [史記·匈奴列傳, 中國歷史地圖集第一冊·春秋時期全圖]
+
+  - id: cn.huaiyi
+    name: 淮夷
+    flag: 淮
+    color: "#757543"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 古書把淮河一帶一些族群稱為淮夷。
+    sources: [詩經·魯頌·閟宮, 中國歷史地圖集第一冊·春秋時期全圖]
+
+  - id: cn.xu-huai
+    name: 徐國
+    flag: 徐
+    color: "#547D95"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-511-12"}
+    capitals:
+      - {place: cn.xu-si, from: "-769-01"}
+    kid: 徐國在淮河附近，最後被吳攻滅。
+    sources: [左傳·昭公三十年, 史記·吳太伯世家]
+
+  - id: cn.qunshu
+    name: 群舒
+    flag: 舒
+    color: "#7B727F"
+    kind: people
+    status: draft
+    active: {from: "-769-01", to: "-547-08"}
+    kid: 舒城一帶有好幾個名字帶「舒」的小國。楚陸續把它們的城邑納入版圖。
+    sources: [左傳·文公, 左傳·襄公二十五年]
+
+  - id: cn.bo-people
+    name: 僰人
+    flag: 僰
+    color: "#796C88"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 僰人活動的地方靠近長江上游的河流交會處。
+    sources: [華陽國志·蜀志]
+
+  - id: cn.small-states
+    name: 地方小國
+    flag: 邑
+    color: "#DCD2C2"
+    kind: local
+    status: draft
+    active: {from: "-769-01"}
+    kid: 幾個規模較小的國和地方據點用同一種顏色，地圖資料會分別記下它們的名稱。
+    sources: [左傳, 中國歷史地圖集第一冊·春秋時期全圖]
+
+  - id: cn.guo-state
+    name: 南虢
+    flag: 虢
+    color: "#9E654A"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-654-12"}
+    capitals:
+      - {place: cn.sanmenxia, from: "-769-01"}
+    kid: 南虢守在黃河兩岸。晉向虞借路攻虢，回程又攻下虞。
+    sources: [左傳·僖公二年及五年]
+
+  - id: cn.guo-east
+    name: 東虢
+    flag: 虢
+    color: "#927392"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-766-06"}
+    capitals:
+      - {place: cn.hulao, from: "-769-01"}
+    kid: 東虢在王都以東，後來成為鄭的地盤。
+    sources: [國語·鄭語, 左傳·隱公元年]
+
+  - id: cn.yu-state
+    name: 虞
+    flag: 虞
+    color: "#667B68"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-654-12"}
+    capitals:
+      - {place: cn.dayang, from: "-769-01"}
+    kid: 虞國借路給晉，等晉軍攻下虢，虞國也守不住了。
+    sources: [左傳·僖公五年]
+
+  - id: cn.liang-state
+    name: 梁
+    flag: 梁
+    color: "#A77C6D"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-640-12"}
+    capitals:
+      - {place: cn.shaoliang, from: "-769-01"}
+    kid: 梁在黃河西岸，後來被秦併吞。
+    sources: [左傳·僖公十九年]
+
+  - id: cn.dai-state
+    name: 代
+    flag: 代
+    color: "#78577C"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-456-06"}
+    capitals:
+      - {place: cn.dai-zhao, from: "-769-01"}
+    kid: 代國在山間盆地，趙氏向北擴張時把它納入自己的地盤。
+    sources: [史記·趙世家, 史記·晉世家]
+
+  - id: cn.xing-state
+    name: 邢
+    flag: 邢
+    color: "#824A66"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-634-01"}
+    capitals:
+      - {place: cn.xiangguo, from: "-769-01"}
+      - {place: cn.yi-xing, from: "-658-06"}
+    kid: 邢先受齊等國救援而搬家，後來仍被衛攻滅。
+    sources: [春秋·僖公元年及二十五年]
+
+  - id: cn.wen-state
+    name: 溫
+    flag: 溫
+    color: "#848E52"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-649-02"}
+    capitals:
+      - {place: cn.wen, from: "-769-01"}
+    kid: 蘇氏的溫國在黃河北岸，鄰近周王的土地。
+    sources: [春秋·僖公十年]
+
+  - id: cn.xu-state
+    name: 許
+    flag: 許
+    color: "#525C8E"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.xu, from: "-769-01"}
+      - {place: cn.ye-chu, from: "~-575-10", to: "~-522-06"}
+      - {place: cn.xi-zhuyang, from: "~-522-06", to: "~-503-06"}
+    kid: 許國離鄭很近，受到壓力後幾次搬家。
+    sources: [左傳·隱公十一年, 春秋·成公十五年, 春秋·昭公九年及十八年]
+
+  - id: cn.cao-state
+    name: 曹
+    flag: 曹
+    color: "#B88362"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-486-01"}
+    capitals:
+      - {place: cn.dingtao-qin, from: "-769-01"}
+    kid: 曹國在濟水旁，國都陶丘後來被宋攻下。
+    sources: [春秋·哀公八年, 史記·管蔡世家]
+
+  - id: cn.lai-state
+    name: 萊
+    flag: 萊
+    color: "#646FA6"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-566-12"}
+    capitals:
+      - {place: cn.lai, from: "-769-01"}
+    kid: 萊在山東半島。齊攻滅萊後，勢力伸到更東邊。
+    sources: [左傳·襄公六年]
+
+  - id: cn.ji-state
+    name: 紀
+    flag: 紀
+    color: "#9E7284"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-689-05"}
+    capitals:
+      - {place: cn.jitai, from: "-769-01"}
+    kid: 紀是齊的鄰國。在齊國壓力下，紀侯離開國土。
+    sources: [春秋·莊公三至四年]
+
+  - id: cn.ju-state
+    name: 莒
+    flag: 莒
+    color: "#648E72"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-430-06"}
+    capitals:
+      - {place: cn.ju-county, from: "-769-01"}
+    kid: 莒靠近東海岸，齊桓公年輕時曾到這裡避難。
+    sources: [左傳·隱公, 左傳·昭公]
+
+  - id: cn.zhu-state
+    name: 邾
+    flag: 邾
+    color: "#998A5A"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.zhuying, from: "-769-01"}
+    kid: 邾在魯國南邊，後來把國都遷到嶧山附近。
+    sources: [春秋·隱公元年, 左傳·文公十三年]
+
+  - id: cn.teng-state
+    name: 滕
+    flag: 滕
+    color: "#5D824A"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.teng, from: "-769-01"}
+    kid: 滕是魯國南邊的一個小國，和薛一起來拜訪過魯君。
+    sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·魯]
+
+  - id: cn.xue-state
+    name: 薛
+    flag: 薛
+    color: "#4E6AB6"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.xue, from: "-769-01"}
+    kid: 薛在滕附近，位置接近魯國與淮泗諸國之間。
+    sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·魯]
+
+  - id: cn.tan-state
+    name: 郯
+    flag: 郯
+    color: "#9C9B66"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-413-06"}
+    capitals:
+      - {place: cn.tan, from: "-769-01"}
+    kid: 郯君到魯國作客時，孔子向他請教古代的官名。
+    sources: [左傳·宣公四年, 左傳·昭公十七年]
+
+  - id: cn.zhoulai-state
+    name: 州來
+    flag: 州
+    color: "#82824A"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-528-11"}
+    capitals:
+      - {place: cn.zhoulai, from: "-769-01"}
+    kid: 州來在淮河岸邊，後來成為蔡國的新都。
+    sources: [左傳·昭公十三年, 左傳·哀公二年]
+
+  - id: cn.deng-state
+    name: 鄧
+    flag: 鄧
+    color: "#757EAA"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-677-10"}
+    capitals:
+      - {place: cn.deng, from: "-769-01"}
+    kid: 鄧在漢水北岸，鄰近楚，後來被楚攻滅。
+    sources: [左傳·莊公六年及十六年]
+
+  - id: cn.sui-state
+    name: 隨（曾）
+    flag: 隨
+    color: "#528E7A"
+    kind: court
+    status: draft
+    active: {from: "-769-01"}
+    capitals:
+      - {place: cn.sui, from: "-769-01"}
+    kid: 隨在楚國東北，楚王曾在這裡避難。出土銅器留下了曾國的名字。
+    sources: [左傳·桓公六年, 左傳·定公四年]
+
+  - id: cn.tang-state
+    name: 唐（隨北）
+    flag: 唐
+    color: "#C8896A"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-504-07"}
+    capitals:
+      - {place: cn.tang-chu, from: "-769-01"}
+    kid: 唐國在隨的北邊，曾與蔡、吳一起出兵。
+    sources: [左傳·定公四年及五年]
+
+  - id: cn.shen-state
+    name: 申
+    flag: 申
+    color: "#758856"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-677-10"}
+    capitals:
+      - {place: cn.shen, from: "-769-01"}
+    kid: 申在南陽一帶，與周王室有婚姻關係，後來成為楚的北方據點。
+    sources: [左傳·莊公六年, 左傳·哀公十七年, 史記·楚世家]
+
+  - id: cn.huang-state
+    name: 黃
+    flag: 黃
+    color: "#BDAA4C"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "-647-05"}
+    capitals:
+      - {place: cn.huang, from: "-769-01"}
+    kid: 黃在淮河上游，曾與齊結盟，後來被楚攻滅。
+    sources: [春秋·僖公二年及十二年]
+
+  - id: cn.xi-state
+    name: 息
+    flag: 息
+    color: "#9A7D62"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-679-06"}
+    capitals:
+      - {place: cn.xi-xiguo, from: "-769-01"}
+    kid: 息靠近淮河，夾在蔡與楚之間，後來成為楚邑。
+    sources: [左傳·莊公十四年]
+
+  - id: cn.yong-state
+    name: 庸
+    flag: 庸
+    color: "#B5907D"
+    kind: court
+    status: draft
+    active: {from: "-769-01", to: "~-610-09"}
+    capitals:
+      - {place: cn.shangyong, from: "-769-01"}
+    kid: 庸在漢水上游支流附近，秦、巴和楚曾一起攻打它。
+    sources: [左傳·文公十六年]
+
+  - id: cn.jiangrong
+    name: 姜戎
+    flag: 姜
+    color: "#986E88"
+    kind: people
+    status: draft
+    active: {from: "-769-01"}
+    kid: 姜戎曾跟晉一同出兵。後來有姜戎首領在會盟時向晉說明族人如何遷來。
+    sources: [左傳·僖公三十三年, 左傳·襄公十四年]
+
+  - id: cn.zhi-clan
+    name: 智氏
+    flag: 智
+    color: "#846497"
+    kind: warlord
+    status: draft
+    active: {from: "~-454-06", to: "~-452-06"}
+    leaders:
+      - {name: 智伯, from: "~-454-06"}
+    capitals:
+      - {place: cn.zhigu, from: "~-454-06"}
+    kid: 智氏原是晉國有實力的家族。智伯圍攻趙氏的晉陽，後來被趙、韓、魏聯手打敗。
+    sources: [史記·趙世家, 史記·晉世家, 國語·晉語九]
+
+  - id: cn.donghu
+    name: 東胡
+    flag: 胡
+    color: "#70525C"
+    kind: people
+    active: {from: "-769-01"}
+    kid: 東胡在燕國北面和東北面活動，燕軍曾往北推進。
+    sources: [史記·匈奴列傳]
+    status: draft

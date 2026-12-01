@@ -1,0 +1,44 @@
+title: 春秋歷史地圖
+unit_set: chunqiu
+status: draft
+start: "-769-01"
+end: "-402-01"
+detail: 3
+referenced_places_only: true
+
+# 周正的編號正月即歲首，日期欄保留史書的月名。
+# 周王元年取通行年表，前520、前441同年換王另分段。
+# 魯公給《春秋》《左傳》的事件卡對照，顯示到《左傳》敘事終段。
+eras:
+  - {name: 周平王, start: "-769-01", year1: -769, yearStartMonth: 1}
+  - {name: 周桓王, start: "-718-01", year1: -718, yearStartMonth: 1}
+  - {name: 周莊王, start: "-695-01", year1: -695, yearStartMonth: 1}
+  - {name: 周釐王, start: "-680-01", year1: -680, yearStartMonth: 1}
+  - {name: 周惠王, start: "-675-01", year1: -675, yearStartMonth: 1}
+  - {name: 周襄王, start: "-650-01", year1: -650, yearStartMonth: 1}
+  - {name: 周頃王, start: "-617-01", year1: -617, yearStartMonth: 1}
+  - {name: 周匡王, start: "-611-01", year1: -611, yearStartMonth: 1}
+  - {name: 周定王, start: "-605-01", year1: -605, yearStartMonth: 1}
+  - {name: 周簡王, start: "-584-01", year1: -584, yearStartMonth: 1}
+  - {name: 周靈王, start: "-570-01", year1: -570, yearStartMonth: 1}
+  - {name: 周景王, start: "-543-01", year1: -543, yearStartMonth: 1}
+  - {name: 周悼王, start: "~-519-06", year1: -519, yearStartMonth: 1}
+  - {name: 周敬王, start: "-518-01", year1: -518, yearStartMonth: 1}
+  - {name: 周元王, start: "-474-01", year1: -474, yearStartMonth: 1}
+  - {name: 周貞定王, start: "-467-01", year1: -467, yearStartMonth: 1}
+  - {name: 周哀王, start: "~-440-02", year1: -440, yearStartMonth: 1}
+  - {name: 周思王, start: "~-440-05", year1: -440, yearStartMonth: 1}
+  - {name: 周考王, start: "-439-01", year1: -439, yearStartMonth: 1}
+  - {name: 周威烈王, start: "-424-01", year1: -424, yearStartMonth: 1}
+  - {name: 魯隱公, start: "-721-01", year1: -721, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯桓公, start: "-710-01", year1: -710, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯莊公, start: "-692-01", year1: -692, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯閔公, start: "-660-01", year1: -660, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯僖公, start: "-658-01", year1: -658, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯文公, start: "-625-01", year1: -625, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯宣公, start: "-607-01", year1: -607, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯成公, start: "-589-01", year1: -589, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯襄公, start: "-571-01", year1: -571, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯昭公, start: "-540-01", year1: -540, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯定公, start: "-508-06", year1: -508, yearStartMonth: 1, polity: cn.lu-state}
+  - {name: 魯哀公, start: "-493-01", year1: -493, yearStartMonth: 1, polity: cn.lu-state, to: "-466-01"}

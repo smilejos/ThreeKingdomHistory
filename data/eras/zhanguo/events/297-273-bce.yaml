@@ -1,0 +1,283 @@
+events:
+  - id: cn.296-zhao-takes-zhongshan
+    type: battle
+    title: 趙國攻下中山
+    start: ~-295-06
+    place: cn.lingshou
+    importance: 1
+    winner: cn.zhao-warring
+    kid: 趙國多次攻打中山，最後佔領它的都城靈壽。從邯鄲通往代地的道路暢通多了。
+    detail: 《趙世家》惠文王三年，採通行前296年。《通鑑》及《六國年表》繫前295年。東垣曾先行易手。確月未載，兩路按太行山東麓與井陘、滹沱河谷示意。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙武靈王]}
+      - {polity: cn.zhongshan}
+    routes:
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.hao, cn.dongyuan, cn.lingshou]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.jinyang, [113.66, 37.86], cn.jingxing, cn.hutuo, cn.lingshou]}
+    sources: [史記·趙世家, 史記·六國年表, 資治通鑑·卷4]
+    status: draft
+
+  - id: cn.295-shaqiu-zhou-crisis
+    type: death
+    title: 趙武靈王死於沙丘之亂
+    start: ~-294-07
+    place: cn.shaqiu-qin
+    importance: 2
+    kid: 趙國的兩位公子為權位起了衝突。趙武靈王被困在沙丘的宮中，最後沒能活著離開。
+    detail: 《趙世家》惠文王四年敘公子章起事，主父被圍三個多月後去世。《通鑑》繫同一通行之年，未詳月。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙武靈王, 趙惠文王, 趙章]}
+    sources: [史記·趙世家, 資治通鑑·卷4]
+    status: draft
+
+  - id: cn.293-yique
+    type: battle
+    title: 伊闕之戰，白起打敗韓魏聯軍
+    start: ~-292-06
+    place: cn.yique
+    importance: 2
+    winner: cn.qin
+    kid: 韓、魏合兵抵擋秦軍。秦將白起在伊闕打敗聯軍，秦國從此更能威脅韓、魏。
+    detail: 《通鑑》周赧王二十二年，《秦本紀》昭襄王十四年，月不詳。以洛河、伊河峽口示意秦軍接近路線。
+    sides:
+      - {polity: cn.qin, leaders: [白起]}
+      - {polity: cn.han-warring, team: 2}
+      - {polity: cn.wei-warring, team: 2}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.hangu-qin, cn.mianchi, cn.yiyang-hongnong, cn.yique]}
+      - {polity: cn.han-warring, kind: march, path: [cn.xinzheng-han, cn.yangcheng, cn.yique]}
+    sources: [資治通鑑·卷4, 史記·秦本紀, 史記·白起王翦列傳]
+    status: draft
+
+  - id: cn.291-qin-takes-wan
+    type: battle
+    title: 秦軍攻下宛城
+    start: ~-290-06
+    place: cn.wan
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍又往南走，攻下了南陽盆地裡的宛城。從這裡再向南，就能到楚國勢力很強的漢水兩岸。
+    detail: 採《六國年表》韓欄所列前291年取宛，並見《通鑑》周赧王二十四年封公子巿於宛。〈秦本紀〉把白起取宛列在前292年。宛一帶原屬、過渡時的控制有交錯，確月未載。
+    sides:
+      - {polity: cn.qin, leaders: [白起]}
+      - {polity: cn.chu-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.rang, [112.3, 32.86], cn.wan]}
+    sources: [史記·秦本紀, 史記·六國年表, 資治通鑑·卷4]
+    status: draft
+
+  - id: cn.290-qin-hedong-lands
+    type: politics
+    title: 魏把部分河東土地交給秦
+    start: ~-289-06
+    place: cn.anyi
+    importance: 2
+    kid: 魏國把黃河東岸的一部分土地交給秦。秦國有了更多渡河以後可以駐紮的地方。
+    detail: 《通鑑》周赧王二十五年及《秦本紀》記魏入河東地，韓亦交武遂。安邑在前286年另有明確獻秦記錄。此年各城交接月不詳。
+    sides:
+      - {polity: cn.qin}
+      - {polity: cn.wei-warring}
+    sources: [資治通鑑·卷4, 史記·秦本紀, 史記·魏世家]
+    status: draft
+
+  - id: cn.288-two-emperors
+    type: alliance
+    title: 秦與齊短暫稱帝
+    start: "-287-10"
+    end: "-287-12"
+    place: cn.xianyang-qin
+    importance: 2
+    kid: 秦王自稱西帝，也請齊王稱東帝。但其他國家沒有跟從，秦王和齊王後來都取消了帝號。
+    detail: 《通鑑》在赧王二十七年條記冬十月稱帝、十二月秦去帝號。此處沿《通鑑》的周王紀年和原月序。秦原記以顓頊曆十月為歲首，兩書年首口徑有別。《秦本紀》另記昭襄王十九年十月為帝、月餘去之，和《通鑑》的時距不同。
+    sides:
+      - {polity: cn.qin, leaders: [秦昭襄王]}
+      - {polity: cn.qi-warring, leaders: [齊湣王]}
+    sources: [資治通鑑·卷4, 史記·秦本紀, 戰國策·齊策四]
+    status: draft
+
+  - id: cn.286-wei-cedes-anyi
+    type: politics
+    title: 魏獻出安邑
+    start: ~-285-04
+    place: cn.anyi
+    importance: 2
+    kid: 秦軍進攻魏國，魏國把以前的都城安邑交給秦，換取停戰。安邑的一些居民因此搬到魏國的其他地方。
+    detail: 《通鑑》赧王二十九年記司馬錯擊魏河內、魏獻安邑，秦讓安邑人歸魏。《秦本紀》繫昭襄王二十一年，月份未載。
+    sides:
+      - {polity: cn.wei-warring}
+      - {polity: cn.qin, leaders: [司馬錯]}
+    sources: [資治通鑑·卷4, 史記·秦本紀]
+    status: draft
+
+  - id: cn.286-qi-conquers-song
+    type: battle
+    title: 齊國攻下宋國
+    start: ~-285-06
+    place: cn.suiyang
+    importance: 1
+    winner: cn.qi-warring
+    kid: 齊軍向南出兵，宋國都城守不住了。宋王逃到魏國，宋國的土地很快成了幾個大國爭奪的地方。
+    detail: 《通鑑》周赧王二十九年、《田敬仲完世家》記齊滅宋。魏、楚參與及分地方式另見各書。確月無載，先畫齊進睢陽與彭城一帶。
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊湣王]}
+      - {polity: cn.song-state, leaders: [宋康王]}
+    routes:
+      - {polity: cn.qi-warring, kind: march, path: [cn.lishancheng, cn.donga-qin, cn.dingtao-qin, cn.suiyang]}
+    sources: [資治通鑑·卷4, 史記·田敬仲完世家, 史記·宋微子世家, 史記·六國年表]
+    status: draft
+
+  - id: cn.284-jixi
+    type: battle
+    title: 樂毅率五國攻齊，打贏濟西之戰
+    start: ~-283-04
+    end: ~-283-07
+    place: cn.diji
+    importance: 1
+    winner: cn.yan-warring
+    kid: 燕將樂毅帶著幾國的軍隊，在濟水以西打敗齊軍。之後他帶燕軍繼續東進，連齊都臨淄也攻下了。
+    detail: 《通鑑》周赧王三十一年，採燕、秦、趙、韓、魏參戰。《樂毅列傳》另有楚而無韓的名單。以濟水故道與泰山北麓示意，臨淄為燕軍單獨深入，確月未詳。齊境廣受燕軍控制，東阿缺逐城易手紀錄，地圖暫沿齊國西界。
+    sides:
+      - {polity: cn.yan-warring, leaders: [樂毅], team: 1}
+      - {polity: cn.qin, team: 1}
+      - {polity: cn.zhao-warring, team: 1}
+      - {polity: cn.han-warring, team: 1}
+      - {polity: cn.wei-warring, team: 1}
+      - {polity: cn.qi-warring, leaders: [齊湣王]}
+    routes:
+      - {polity: cn.yan-warring, kind: march, path: [cn.ji-yan, cn.nanpi, cn.pingyuan, cn.diji], end: ~-283-06}
+      - {polity: cn.yan-warring, kind: march, path: [cn.diji, cn.lishancheng, cn.linzi], label: 續攻臨淄, start: ~-283-06}
+    sources: [資治通鑑·卷4, 史記·樂毅列傳, 史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.283-king-in-ju
+    type: succession
+    title: 齊人在莒地擁立新王
+    start: ~-282-04
+    place: cn.ju-county
+    importance: 2
+    kid: 臨淄失守，仍有齊人守住莒和即墨。齊湣王的兒子在莒被立為王，繼續抵抗燕軍。
+    detail: 《通鑑》周赧王三十二年，《田敬仲完世家》記齊襄王立於莒，未載月。先標莒為齊王的據點，臨淄收復後再復原。
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊襄王]}
+      - {polity: cn.yan-warring}
+    sources: [資治通鑑·卷4, 史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.279-mianchi-meeting
+    type: alliance
+    title: 秦王、趙王在澠池見面
+    start: ~-278-03
+    place: cn.mianchi
+    importance: 2
+    kid: 秦、趙兩位國君在澠池碰面。藺相如替趙王說話，會後趙王平安回國。
+    detail: 《通鑑》周赧王三十六年，《廉頗藺相如列傳》詳飲宴交涉。次序依《通鑑》，確月未詳。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [藺相如, 趙惠文王]}
+      - {polity: cn.qin, leaders: [秦昭襄王]}
+    sources: [資治通鑑·卷4, 史記·廉頗藺相如列傳]
+    status: draft
+
+  - id: cn.279-tian-dan-restores-qi
+    type: battle
+    title: 田單守住即墨，收復齊地
+    start: ~-278-06
+    place: cn.jimo
+    importance: 1
+    winner: cn.qi-warring
+    kid: 燕軍包圍即墨，田單帶著城裡的人反擊，打敗燕軍。其他地方也陸續回到齊國手中。
+    detail: 《通鑑》周赧王三十六年同繫燕換將與田單破燕，〈田單列傳〉記城內反攻及齊襄王入臨淄。未載月，路線以即墨經膠萊水網回臨淄示意。
+    sides:
+      - {polity: cn.qi-warring, leaders: [田單]}
+      - {polity: cn.yan-warring, leaders: [騎劫]}
+    routes:
+      - {polity: cn.qi-warring, kind: raid, path: [cn.jimo, [119.92, 36.76]], label: 即墨反攻}
+      - {polity: cn.qi-warring, kind: march, path: [cn.jimo, [119.39, 36.84], cn.linzi], label: 收復臨淄}
+    sources: [資治通鑑·卷4, 史記·田單列傳, 史記·樂毅列傳]
+    status: draft
+
+  - id: cn.279-bai-qi-takes-yan
+    type: battle
+    title: 白起攻下楚國的鄢和鄧
+    start: ~-278-09
+    place: cn.yicheng
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍沿漢水南下，拿下楚國北邊的鄧和鄢。這兩座城一失，楚都郢也更難守了。
+    detail: 《秦本紀》昭襄王二十八年、《白起王翦列傳》記鄢、鄧之役。鄢採宜城皇城遺址。年內確月未載。
+    sides:
+      - {polity: cn.qin, leaders: [白起]}
+      - {polity: cn.chu-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.wan, [112.21, 32.43], cn.deng, cn.yicheng]}
+    sources: [史記·秦本紀, 史記·白起王翦列傳, 資治通鑑·卷4]
+    status: draft
+
+  - id: cn.278-ying-falls
+    type: battle
+    title: 白起攻下楚都郢
+    start: ~-277-06
+    place: cn.ying
+    importance: 1
+    winner: cn.qin
+    kid: 秦軍進入楚國的舊都郢。楚王帶著朝廷搬到陳，秦國則在郢附近設了南郡。
+    detail: 《通鑑》周赧王三十七年及〈秦本紀〉昭襄王二十九年記拔郢。《楚世家》記徙陳，確月不詳。路線從鄢至江漢平原及長江上游來路示意。
+    sides:
+      - {polity: cn.qin, leaders: [白起]}
+      - {polity: cn.chu-warring, leaders: [楚頃襄王]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yicheng, [112.19, 31.02], cn.ying]}
+      - {polity: cn.qin, kind: naval, path: [cn.wu-gorge, cn.zigui, cn.yiling, cn.ying]}
+      - {polity: cn.chu-warring, kind: migration, path: [cn.ying, cn.anlu, [113.95, 32.66], cn.chen-qin]}
+    sources: [資治通鑑·卷4, 史記·秦本紀, 史記·楚世家, 史記·白起王翦列傳]
+    status: draft
+
+  - id: cn.278-qu-yuan
+    type: death
+    title: 楚國詩人屈原去世
+    start: ~-277-08
+    place: cn.miluo
+    importance: 2
+    kid: 屈原在楚國做過官，也寫了流傳很久的詩。離開朝廷後，他在汨羅江一帶度過人生最後的日子。
+    detail: 〈屈原賈生列傳〉記屈原沉於汨羅，無卒年和月份。暫從與郢陷相關的前278年推說，約排於郢陷後，五月初五的民俗日期未入資料。
+    sides:
+      - {polity: cn.chu-warring, leaders: [屈原]}
+    sources: [史記·屈原賈生列傳, 史記·楚世家]
+    status: draft
+
+  - id: cn.277-qin-qianzhong
+    type: battle
+    title: 秦奪取巫和黔中
+    start: ~-276-06
+    place: cn.qianzhong
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍從巴蜀向東進攻，又拿下巫地和黔中的一些據點。從長江上游往南，也能走到這些山間河谷。
+    detail: 《秦本紀》昭襄王三十年載蜀守若取巫郡及江南為黔中郡，《通鑑》歸白起。以秦紀人名，月未載。秦楚在沅水、江南爭奪，城邑交接按郡的主體示意。
+    sides:
+      - {polity: cn.qin, leaders: [蜀守若]}
+      - {polity: cn.chu-warring}
+    routes:
+      - {polity: cn.qin, kind: naval, path: [cn.jiangzhou, cn.zhi-ba, [108.39, 30.82], cn.wu-gorge]}
+      - {polity: cn.qin, kind: march, path: [cn.wu-gorge, [109.7, 29.83], [109.49, 28.5], cn.qianzhong], label: 武陵山河谷}
+    sources: [史記·秦本紀, 資治通鑑·卷4, 史記·楚世家]
+    status: draft
+
+  - id: cn.273-huayang
+    type: battle
+    title: 華陽之戰，秦軍出兵救韓
+    start: ~-272-06
+    place: cn.huayang
+    importance: 2
+    winner: cn.qin
+    kid: 趙、魏攻到韓國的華陽。韓向秦求援，秦軍趕來打敗趙、魏，秦國也得到更多向東擴張的機會。
+    detail: 《通鑑》周赧王四十二年，採前273年；〈白起王翦列傳〉的秦年次與《秦本紀》有歧異。無確月，華陽取新鄭北地望。
+    sides:
+      - {polity: cn.qin, leaders: [白起, 魏冉], team: 1}
+      - {polity: cn.han-warring, team: 1}
+      - {polity: cn.wei-warring, leaders: [芒卯], team: 2}
+      - {polity: cn.zhao-warring, leaders: [賈偃], team: 2}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.hangu-qin, cn.mianchi, cn.yiyang-hongnong, cn.yique, cn.huayang]}
+      - {polity: cn.wei-warring, kind: march, path: [cn.daliang-wei, cn.huayang]}
+    sources: [資治通鑑·卷4, 史記·白起王翦列傳, 史記·秦本紀, 史記·六國年表]
+    status: draft
