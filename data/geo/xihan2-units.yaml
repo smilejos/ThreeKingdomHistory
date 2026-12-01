@@ -1,0 +1,151 @@
+# 西漢郡國單元集（xihan2），以《漢書·地理志》元始二年（2 年）所載 103 郡國為底圖。
+# 京兆尹、左馮翊、右扶風為與郡同級的三輔。州部是縣名消歧義及地圖分組用。
+# 臨屯、真番、儋耳、珠崖在元始二年以前已省，另以四個邊地單元近似早期範圍。# 會稽南部的閩越及東甌故地分格，讓早期各國能長期獨立著色。
+# 臨屯與真番的 anchors 從後來的樂浪所轄範圍分出。朱盧見合浦郡條，暫借作海南南部錨點。
+# 地理志未逐一標出治所。若治所存疑，seat 採代表縣，位置與限制見 XI-HAN-REPORT.md。
+# 屬縣是選樣；以「甲|乙」表示異寫。座標 [經度, 緯度]，範圍 [西, 南, 東, 北]。
+unit_set: xihan2
+map:
+  projection: {parallels: [24, 43], center: 109}
+  units_bbox: [90, 14, 132, 46]
+  units_lat: 32
+  base_bbox: [66, -4, 156, 60]
+  relief_bbox: [66, 2, 150, 58]
+  view: [93, 15, 129, 43]
+zhou_bbox:
+  司隸: [106.3, 32.7, 114.5, 36.4]
+  豫州: [112.8, 31.7, 117.9, 35.2]
+  冀州: [113.5, 35.5, 117.2, 39.4]
+  兗州: [113.9, 34.2, 118.5, 37]
+  青州: [115.5, 35.3, 122.8, 38.6]
+  徐州: [116.5, 32.1, 121.1, 37]
+  揚州: [113.6, 25.4, 122.5, 33.5]
+  荊州: [108.1, 23.8, 116.4, 34]
+  益州: [97.3, 21.8, 111.3, 34.6]
+  涼州: [92, 32.8, 108.7, 42.9]
+  并州: [105.7, 35, 114.7, 42.5]
+  幽州: [113, 36.9, 129.5, 44.8]
+  交阯: [104, 14.7, 117, 26.5]
+units:
+  # ── 司隸 ──
+  - {id: xihan2.jingzhao, name: 京兆尹, zhou: 司隸, seat: 長安, anchors: [新豐, 藍田, 華陰, 鄭, 下邽, 杜陵]}
+  - {id: xihan2.pingyi, name: 左馮翊, zhou: 司隸, seat: 高陵, anchors: [櫟陽, 池陽, 夏陽, 臨晉, 重泉, 雲陽]}
+  - {id: xihan2.fufeng, name: 右扶風, zhou: 司隸, seat: 槐里, anchors: [渭城, 鄠, 盩厔, 郿, 雍, 陳倉, 汧]}
+  - {id: xihan2.hongnong, name: 弘農郡, zhou: 司隸, seat: 弘農, anchors: [盧氏, 陝, 宜陽, 黽池|澠池, 丹水, 上雒]}
+  - {id: xihan2.hedong, name: 河東郡, zhou: 司隸, seat: 安邑, anchors: [蒲反|蒲坂, 聞喜, 垣, 皮氏, 平陽, 北屈]}
+  - {id: xihan2.henei, name: 河內郡, zhou: 司隸, seat: 懷, anchors: [汲, 朝歌, 脩武|修武, 溫, 野王, 隆慮|林慮]}
+  - {id: xihan2.henan, name: 河南郡, zhou: 司隸, seat: 雒陽, anchors: [滎陽, 偃師, 中牟, 鞏, 成皋, 新鄭]}
+  # ── 豫州 ──
+  - {id: xihan2.yingchuan, name: 潁川郡, zhou: 豫州, seat: 陽翟, anchors: [昆陽, 長社, 襄城, 郾, 舞陽, 許, 陽城]}
+  - {id: xihan2.runan, name: 汝南郡, zhou: 豫州, seat: 平輿, anchors: [上蔡, 弋陽, 新蔡, 女陰, 新息, 項, 西華]}
+  - {id: xihan2.pei, name: 沛郡, zhou: 豫州, seat: 相, anchors: [龍亢, 蕭, 下蔡, 譙, 符離, 沛, 城父]}
+  - {id: xihan2.chen, name: 淮陽國, zhou: 豫州, seat: 陳, anchors: [苦, 陽夏, 寧平, 扶溝, 圉, 柘]}
+  - {id: xihan2.liang, name: 梁國, zhou: 豫州, seat: 睢陽, anchors: [碭, 甾|菑, 虞, 下邑]}
+  - {id: xihan2.lu, name: 魯國, zhou: 豫州, seat: 魯, anchors: [卞, 汶陽, 蕃, 騶, 薛]}
+  # ── 冀州 ──
+  - {id: xihan2.wei, name: 魏郡, zhou: 冀州, seat: 鄴, anchors: [館陶, 斥丘, 內黃, 黎陽, 武安]}
+  - {id: xihan2.julu, name: 鉅鹿郡, zhou: 冀州, seat: 鉅鹿, anchors: [廮陶|癭陶, 宋子, 下曲陽, 柏鄉]}
+  - {id: xihan2.changshan, name: 常山郡, zhou: 冀州, seat: 元氏, anchors: [石邑, 靈壽, 上曲陽, 井陘, 鄗, 南行唐]}
+  - {id: xihan2.qinghe, name: 清河郡, zhou: 冀州, seat: 清陽, anchors: [東武城, 繹幕, 鄃, 貝丘, 棗彊|棗強]}
+  - {id: xihan2.zhao, name: 趙國, zhou: 冀州, seat: 邯鄲, anchors: [易陽, 柏人, 襄國]}
+  - {id: xihan2.guangping, name: 廣平國, zhou: 冀州, seat: 廣平, anchors: [列人, 南和, 任, 曲周, 曲梁, 廣年]}
+  - {id: xihan2.zhending, name: 真定國, zhou: 冀州, seat: 真定, anchors: [稿城|藁城, 肥纍, 綿曼]}
+  - {id: xihan2.zhongshan, name: 中山國, zhou: 冀州, seat: 盧奴, anchors: [北平, 安國, 曲逆, 望都, 毋極]}
+  - {id: xihan2.xindu, name: 信都國, zhou: 冀州, seat: 信都, anchors: [扶柳, 南宮, 下博, 武邑, 廣川], aliases: [{name: 安平國, note: 東漢後期名稱}]}
+  - {id: xihan2.hejian, name: 河間國, zhou: 冀州, seat: 樂成, anchors: [候井, 武隧, 弓高]}
+  # ── 兗州 ──
+  - {id: xihan2.dong, name: 東郡, zhou: 兗州, seat: 濮陽, anchors: [頓丘, 東武陽, 聊城, 東阿, 須昌, 白馬, 廩丘]}
+  - {id: xihan2.chenliu, name: 陳留郡, zhou: 兗州, seat: 陳留, anchors: [寧陵, 雍丘, 酸棗, 襄邑, 封丘, 尉氏, 長垣]}
+  - {id: xihan2.shanyang, name: 山陽郡, zhou: 兗州, seat: 昌邑, anchors: [南平陽, 成武, 方與, 鉅野, 單父, 瑕丘]}
+  - {id: xihan2.jiyin, name: 濟陰郡, zhou: 兗州, seat: 定陶, anchors: [冤句, 成陽, 鄄城, 句陽, 乘氏]}
+  - {id: xihan2.taishan, name: 泰山郡, zhou: 兗州, seat: 奉高, anchors: [盧, 梁父, 萊蕪, 蒙陰, 鉅平, 寧陽]}
+  - {id: xihan2.dongping, name: 東平國, zhou: 兗州, seat: 無鹽, anchors: [任城, 東平陸, 亢父]}
+  # ── 青州 ──
+  - {id: xihan2.pingyuan, name: 平原郡, zhou: 青州, seat: 平原, anchors: [高唐, 平昌, 般, 樂陵, 祝阿, 安德]}
+  - {id: xihan2.qiancheng, name: 千乘郡, zhou: 青州, seat: 千乘, anchors: [東鄒, 博昌, 蓼城, 狄, 樂安], aliases: [{name: 樂安國, note: 東漢改名}]}
+  - {id: xihan2.jinan, name: 濟南郡, zhou: 青州, seat: 東平陵, anchors: [鄒平, 梁鄒, 於陵, 般陽, 歷城]}
+  - {id: xihan2.qi, name: 齊郡, zhou: 青州, seat: 臨淄|臨菑, anchors: [昌國, 利, 西安, 廣饒, 臨朐]}
+  - {id: xihan2.beihai, name: 北海郡, zhou: 青州, seat: 營陵, anchors: [安丘, 淳于, 平壽, 都昌, 壽光]}
+  - {id: xihan2.donglai, name: 東萊郡, zhou: 青州, seat: 掖, anchors: [腄, 黃, 曲成, 牟平, 東牟, 昌陽]}
+  - {id: xihan2.zichuan, name: 甾川國, zhou: 青州, seat: 劇, anchors: [東安平, 樓鄉]}
+  - {id: xihan2.jiaodong, name: 膠東國, zhou: 青州, seat: 即墨, anchors: [下密, 壯武, 挺, 觀陽]}
+  - {id: xihan2.gaomi, name: 高密國, zhou: 青州, seat: 高密, anchors: [昌安, 石泉, 夷安, 成鄉]}
+  # ── 徐州 ──
+  - {id: xihan2.langya, name: 琅邪郡, zhou: 徐州, seat: 東武, anchors: [不其, 海曲, 朱虛, 諸, 琅邪, 黔陬, 東莞]}
+  - {id: xihan2.donghai, name: 東海郡, zhou: 徐州, seat: 郯, anchors: [蘭陵, 下邳, 開陽, 費, 承, 臨沂]}
+  - {id: xihan2.linhuai, name: 臨淮郡, zhou: 徐州, seat: 徐, anchors: [取慮, 淮浦, 盱眙, 射陽, 鹽瀆, 淮陰, 下相, 海陵], aliases: [{name: 下邳國, note: 東漢下邳國與廣陵等郡的部分地域}]}
+  - {id: xihan2.chengyang, name: 城陽國, zhou: 徐州, seat: 莒, anchors: [陽都, 東安, 慮]}
+  - {id: xihan2.chu, name: 楚國, zhou: 徐州, seat: 彭城, anchors: [留, 梧, 傅陽, 呂, 武原, 甾丘]}
+  - {id: xihan2.sishui, name: 泗水國, zhou: 徐州, seat: 淩|凌, anchors: [泗陽, 于]}
+  - {id: xihan2.guangling, name: 廣陵國, zhou: 徐州, seat: 廣陵, anchors: [江都, 高郵, 平安]}
+  # ── 揚州 ──
+  - {id: xihan2.lujiang, name: 廬江郡, zhou: 揚州, seat: 舒, anchors: [居巢, 龍舒, 臨湖, 雩婁, 襄安, 尋陽]}
+  - {id: xihan2.jiujiang, name: 九江郡, zhou: 揚州, seat: 壽春|壽春邑, anchors: [陰陵, 歷陽, 全椒, 合肥, 東城, 鍾離]}
+  - {id: xihan2.kuaiji, name: 會稽郡, zhou: 揚州, seat: 吳, anchors: [曲阿, 烏傷, 無錫, 山陰, 丹徒, 餘姚, 錢唐, 鄞]}
+  - {id: xihan2.minyue, name: 會稽南部, zhou: 揚州, seat: 冶, anchors: [閩越王城], frontier: true, aliases: [{name: 閩越, note: 以閩越故地及後來會稽冶縣近似}]}
+  - {id: xihan2.dongou, name: 會稽東甌地, zhou: 揚州, seat: 東甌, anchors: [回浦], frontier: true, aliases: [{name: 東甌, note: 以甌江流域及後來會稽回浦縣近似}]}
+  - {id: xihan2.danyang, name: 丹揚郡, zhou: 揚州, seat: 宛陵, anchors: [秣陵, 故鄣, 句容, 石城, 蕪湖, 歙]}
+  - {id: xihan2.yuzhang, name: 豫章郡, zhou: 揚州, seat: 南昌, anchors: [廬陵, 鄱陽, 柴桑, 贛, 新淦, 南城, 宜春, 雩都]}
+  - {id: xihan2.liuan, name: 六安國, zhou: 揚州, seat: 六, anchors: [蓼, 安豐, 安風, 陽泉]}
+  # ── 荊州 ──
+  - {id: xihan2.nanyang, name: 南陽郡, zhou: 荊州, seat: 宛, anchors: [新野, 武當, 隨, 葉, 魯陽, 比陽, 穰]}
+  - {id: xihan2.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [臨沮, 夷陵, 宜城, 當陽, 襄陽, 秭歸, 巫]}
+  - {id: xihan2.jiangxia, name: 江夏郡, zhou: 荊州, seat: 西陵, anchors: [竟陵, 邾, 鄂, 安陸, 沙羨, 蘄春, 下雉]}
+  - {id: xihan2.guiyang, name: 桂陽郡, zhou: 荊州, seat: 郴, anchors: [臨武, 耒陽, 陽山, 曲江, 含洭]}
+  - {id: xihan2.wuling, name: 武陵郡, zhou: 荊州, seat: 索, anchors: [孱陵, 臨沅, 沅陵, 遷陵, 辰陽, 酉陽]}
+  - {id: xihan2.lingling, name: 零陵郡, zhou: 荊州, seat: 零陵, anchors: [營道, 始安, 夫夷, 營浦, 泉陵, 洮陽]}
+  - {id: xihan2.changsha, name: 長沙國, zhou: 荊州, seat: 臨湘, anchors: [羅, 益陽, 下雋, 湘南, 昭陵, 荼陵]}
+  # ── 益州 ──
+  - {id: xihan2.hanzhong, name: 漢中郡, zhou: 益州, seat: 西城, anchors: [旬陽, 南鄭, 褒中, 房陵, 成固, 上庸]}
+  - {id: xihan2.guanghan, name: 廣漢郡, zhou: 益州, seat: 梓潼, anchors: [涪, 雒, 綿竹, 葭萌|葭明, 郪, 新都, 陰平道]}
+  - {id: xihan2.shu, name: 蜀郡, zhou: 益州, seat: 成都, anchors: [郫, 臨邛, 青衣, 江原, 嚴道, 旄牛, 汶江]}
+  - {id: xihan2.qianwei, name: 犍為郡, zhou: 益州, seat: 僰道, anchors: [江陽, 武陽, 南安, 資中, 朱提, 堂琅]}
+  - {id: xihan2.yuexi, name: 越嶲郡, zhou: 益州, seat: 邛都, anchors: [臺登, 定莋, 會無, 姑復, 闌, 卑水]}
+  - {id: xihan2.yizhou, name: 益州郡, zhou: 益州, seat: 滇池, anchors: [連然, 俞元, 邪龍, 葉榆, 不韋, 律高]}
+  - {id: xihan2.zangke, name: 牂柯郡, zhou: 益州, seat: 故且蘭, anchors: [鄨, 平夷, 同並, 夜郎, 毋斂, 句町]}
+  - {id: xihan2.ba, name: 巴郡, zhou: 益州, seat: 江州, anchors: [臨江, 枳, 閬中, 安漢, 宕渠, 魚復, 涪陵]}
+  - {id: xihan2.wudu, name: 武都郡, zhou: 益州, seat: 武都|武都道, anchors: [上祿, 故道, 河池, 下辨道|下辨]}
+  # ── 涼州 ──
+  - {id: xihan2.longxi, name: 隴西郡, zhou: 涼州, seat: 狄道, anchors: [上邽, 安故, 大夏, 襄武, 臨洮]}
+  - {id: xihan2.jincheng, name: 金城郡, zhou: 涼州, seat: 允吾, anchors: [浩亹, 令居, 枹罕, 榆中, 河關, 臨羌]}
+  - {id: xihan2.tianshui, name: 天水郡, zhou: 涼州, seat: 平襄, anchors: [冀, 阿陽, 略陽道|略陽, 勇士, 成紀], aliases: [{name: 漢陽郡, note: 東漢改名}]}
+  - {id: xihan2.wuwei, name: 武威郡, zhou: 涼州, seat: 姑臧, anchors: [武威, 休屠, 揟次, 媼圍, 張掖]}
+  - {id: xihan2.zhangye, name: 張掖郡, zhou: 涼州, seat: 觻得, anchors: [昭武, 刪丹, 番和, 居延, 顯美]}
+  - {id: xihan2.jiuquan, name: 酒泉郡, zhou: 涼州, seat: 祿福|福祿, anchors: [表是, 樂涫, 玉門, 會水]}
+  - {id: xihan2.dunhuang, name: 敦煌郡, zhou: 涼州, seat: 敦煌, anchors: [冥安, 效穀, 淵泉, 廣至, 龍勒]}
+  - {id: xihan2.anding, name: 安定郡, zhou: 涼州, seat: 高平, anchors: [朝那, 臨涇, 烏氏, 三水, 陰槃, 彭陽]}
+  - {id: xihan2.beidi, name: 北地郡, zhou: 涼州, seat: 馬領, anchors: [富平, 靈州, 方渠, 泥陽, 義渠道]}
+  # ── 并州 ──
+  - {id: xihan2.taiyuan, name: 太原郡, zhou: 并州, seat: 晉陽, anchors: [界休, 榆次, 中都, 陽曲, 原平, 祁]}
+  - {id: xihan2.shangdang, name: 上黨郡, zhou: 并州, seat: 長子, anchors: [屯留, 銅鞮, 襄垣, 壺關, 泫氏, 高都, 潞]}
+  - {id: xihan2.shangjun, name: 上郡, zhou: 并州, seat: 膚施, anchors: [陽周, 白土, 漆垣, 龜茲, 定陽, 高奴]}
+  - {id: xihan2.xihe, name: 西河郡, zhou: 并州, seat: 富昌, anchors: [美稷, 中陽, 皋狼, 圜陽, 離石, 隰成]}
+  - {id: xihan2.shuofang, name: 朔方郡, zhou: 并州, seat: 三封, anchors: [臨河, 沃野, 廣牧, 臨戎]}
+  - {id: xihan2.wuyuan, name: 五原郡, zhou: 并州, seat: 九原, anchors: [五原, 臨沃, 曼柏, 宜梁, 成宜, 西安陽]}
+  - {id: xihan2.yunzhong, name: 雲中郡, zhou: 并州, seat: 雲中, anchors: [咸陽, 沙陵, 原陽, 沙南, 北輿, 武泉]}
+  - {id: xihan2.dingxiang, name: 定襄郡, zhou: 并州, seat: 成樂, anchors: [桐過, 武進, 武皋, 駱]}
+  - {id: xihan2.yanmen, name: 雁門郡, zhou: 并州, seat: 善無, anchors: [陰館, 樓煩, 汪陶, 平城, 馬邑]}
+  # ── 幽州 ──
+  - {id: xihan2.zhuo, name: 涿郡, zhou: 幽州, seat: 涿, anchors: [故安, 范陽, 容城, 鄚, 高陽, 良鄉, 武垣]}
+  - {id: xihan2.bohai, name: 勃海郡, zhou: 幽州, seat: 浮陽, anchors: [陽信, 東光, 南皮, 東平舒, 文安, 章武]}
+  - {id: xihan2.dai, name: 代郡, zhou: 幽州, seat: 桑乾, anchors: [當城, 高柳, 陽原, 代, 靈丘, 廣昌]}
+  - {id: xihan2.shanggu, name: 上谷郡, zhou: 幽州, seat: 沮陽, anchors: [軍都, 居庸, 昌平, 廣寧, 涿鹿]}
+  - {id: xihan2.yuyang, name: 漁陽郡, zhou: 幽州, seat: 漁陽, anchors: [狐奴, 雍奴, 泉州, 平谷, 獷平|犷平]}
+  - {id: xihan2.youbeiping, name: 右北平郡, zhou: 幽州, seat: 平剛, anchors: [無終, 土垠, 白狼, 俊靡, 徐無]}
+  - {id: xihan2.liaoxi, name: 遼西郡, zhou: 幽州, seat: 且慮, anchors: [海陽, 柳城, 令支, 陽樂, 徒河, 臨渝]}
+  - {id: xihan2.liaodong, name: 遼東郡, zhou: 幽州, seat: 襄平, anchors: [無慮, 望平, 候城, 平郭, 西安平, 沓氏]}
+  - {id: xihan2.xuantu, name: 玄菟郡, zhou: 幽州, seat: 高句驪|高句麗, anchors: [上殷台, 西蓋馬]}
+  - {id: xihan2.lelang, name: 樂浪郡, zhou: 幽州, seat: 朝鮮, anchors: [浿水, 黏蟬, 帶方, 列口, 屯有, 昭明]}
+  - {id: xihan2.guangyang, name: 廣陽國, zhou: 幽州, seat: 薊, anchors: [方城, 廣陽]}
+  - {id: xihan2.lintun, name: 臨屯郡, zhou: 幽州, seat: 東暆, anchors: [華麗, 夫租], frontier: true, aliases: [{name: 樂浪東部都尉, note: 省郡後分屬樂浪及玄菟，圖上近似東部據點}]}
+  - {id: xihan2.zhenfan, name: 真番郡, zhou: 幽州, seat: 霅縣, frontier: true, aliases: [{name: 樂浪南部都尉, note: 省郡後以樂浪統轄的南部近似}]}
+  # ── 交阯 ──
+  - {id: xihan2.nanhai, name: 南海郡, zhou: 交阯, seat: 番禺, anchors: [博羅, 中宿, 龍川, 四會, 揭陽]}
+  - {id: xihan2.yulin, name: 鬱林郡, zhou: 交阯, seat: 布山, anchors: [廣鬱, 中留, 桂林, 潭中, 臨塵, 領方]}
+  - {id: xihan2.cangwu, name: 蒼梧郡, zhou: 交阯, seat: 廣信, anchors: [高要, 封陽, 臨賀, 端谿|端溪, 富川, 荔蒲]}
+  - {id: xihan2.jiaozhi, name: 交趾郡, zhou: 交阯, seat: 羸𨻻|羸婁, anchors: [安定, 苟漏, 麊泠, 西于, 龍編, 朱鳶]}
+  - {id: xihan2.hepu, name: 合浦郡, zhou: 交阯, seat: 徐聞, anchors: [高涼, 合浦, 臨允]}
+  - {id: xihan2.jiuzhen, name: 九真郡, zhou: 交阯, seat: 胥浦, anchors: [居風, 咸驩, 無編]}
+  - {id: xihan2.rinan, name: 日南郡, zhou: 交阯, seat: 西卷|西捲, anchors: [朱吾, 比景, 盧容, 象林]}
+  - {id: xihan2.daner, name: 儋耳郡, zhou: 交阯, seat: 儋耳, frontier: true, aliases: [{name: 珠崖郡西部, note: 儋耳省入珠崖後仍用同一形狀表示西部}]}
+  - {id: xihan2.zhuya, name: 珠崖郡, zhou: 交阯, seat: 瞫都, anchors: [朱盧], frontier: true}

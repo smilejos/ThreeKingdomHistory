@@ -13,7 +13,9 @@ export type EventC = Data['events'][number];
 export const CHANGE_LAG = 0.75;
 
 export function effectiveT(changeT: number, data: Data) {
-  return changeT <= data.meta.start ? changeT : changeT + CHANGE_LAG;
+  if (changeT <= data.meta.start || changeT >= data.meta.end) return changeT;
+  // 避免最後一次交接落在時間軸停止之後。
+  return Math.min(changeT + CHANGE_LAG, data.meta.end);
 }
 
 /** 回傳 t 時每個郡的歸屬。territory 已依時間排序。 */

@@ -14,7 +14,9 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
 - **給國小學童（7–12 歲）看的互動歷史地圖**。背景是中國地圖，勢力版圖隨時間軸自動播放變化，戰役有行軍路線動畫。
 - 靈感來源：抖音／YouTube 的「地圖推演 三國鼎立全過程」類影片。
 - **入口**：世界地圖 → 地區年代線 → 朝代時間軸（見 §2）。
-- **目前範圍**：中國年代線上只有「東漢」可進入，內容是 25 年 6 月（光武帝即位）至 280 年 3 月（孫皓投降）。資料分兩段：`han-early`（25–189，光武中興到靈帝去世）與 `han-end`（189 年 8 月董卓進京起），由組合時間軸 `dong-han` 接成一條。連續時間軸留到四月月初，讓最終版圖變更播完。
+- **目前範圍**：中國年代線上「西漢」「東漢」可進入。
+  - 西漢 `xi-han`（單元集 `xihan2`）：前 206 年 2 月（劉邦受封漢王）至 25 年 6 月（劉秀即位），含楚漢相爭、新朝、更始；太初以前十月歲首（年號表 `yearStartMonth: 10`）。
+  - 東漢 `dong-han`（單元集 `han140`）：25 年 6 月（光武帝即位）至 280 年 3 月（孫皓投降）。資料分兩段：`han-early`（25–189，光武中興到靈帝去世）與 `han-end`（189 年 8 月董卓進京起），由組合時間軸 `dong-han` 接成一條。連續時間軸留到四月月初，讓最終版圖變更播完。
 - **長期目標**：全中國、全朝代（遠古～民國初年），再擴展到歐洲、北美洲。資料格式從一開始就為此設計，但**功能只做眼前需要的**。
 - 線上網址：https://smilejos.github.io/ThreeKingdomHistory/
 - Repo：https://github.com/smilejos/ThreeKingdomHistory （公開）
@@ -78,7 +80,7 @@ tools/
   build-data.ts         驗證＋編譯 data/eras/* → public/data/<era>.json
   unit-sets.ts          單元集共用：列出所有單元集、讀取並驗證 map: 設定、解析命令列指定的單元集
   build-geo.ts          每套單元集：縣治座標 → Voronoi → 依郡合併 → 裁切陸地 → <單元集>.json、<單元集>-base.json（TopoJSON）
-  resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/han140-points.yaml
+  resolve_points.py     開發用：從本機 CHGIS 查縣治座標 → data/geo/<單元集>-points.yaml
   build-world.ts        Natural Earth 50m 陸地＋古文明河流 → public/data/geo/world.json（npm run world）
   build-relief.ts       每套單元集：ETOPO 高度 → 投影後的地形圖 <單元集>-relief-{land,sea,shade}.jpg＋<單元集>-relief.json
   fetch-raw.sh          下載 Natural Earth、CHGIS、ETOPO 2022 到 raw/（不進版控）
@@ -127,7 +129,8 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 - 地形 ETOPO 2022（NOAA NCEI）：公有領域。
 - **CHGIS V6**：Dataverse 頁面標 CC0，但檔案 README 寫「僅限非商業學術使用、不得再散布」。保守以 README 為準：
   - `raw/` 不進版控。
-  - **repo 裡直接含 CHGIS 資料的只有兩個檔**：`data/geo/han140-points.yaml`（614 筆縣治座標，`src: chgis-v6`）與由它算出的 `public/data/geo/han140.json`（也經 GitHub Pages 對外提供）。2026-12-01 已移除原樣照抄 CHGIS 今地描述的 `loc` 欄位（`resolve_points.py` 也不再寫入），並刪掉本機沒用到的 CHGIS 州府圖層。`han140-points-manual.yaml`（自行推定）、`data/places/cn.yaml`（比對過，無一筆與 CHGIS 相同）不含 CHGIS 資料。
+  - 東漢採用 CHGIS 資料的檔案是 `data/geo/han140-points.yaml` 與由它算出的 `public/data/geo/han140.json`（也經 GitHub Pages 對外提供）。2026-12-01 已移除原樣照抄 CHGIS 今地描述的 `loc` 欄位（`resolve_points.py` 也不再寫入），並刪掉本機沒用到的 CHGIS 州府圖層。`han140-points-manual.yaml`（自行推定）和原有共用地點是獨立定位。
+  - 使用者於 2026-12-01 決定西漢單元集 `xihan2` 也用本機 CHGIS 產生座標。授權問題仍未解決，repo 中採用 CHGIS 資料的檔案多了 `data/geo/xihan2-points.yaml`、`public/data/geo/xihan2.json`。
   - **repo 目前公開，此事尚未解決**：建議使用者向 CHGIS 申請授權；若不同意或無回音，改用其他來源（史書地理志注／地名辭典的今地 → GeoNames、Wikidata 等開放座標）重建這 614 點，重跑 `npm run geo` 即可讓郡界脫離 CHGIS。git 歷史仍保有舊版，若被要求完全移除需改寫歷史。處理前不要再擴大使用 CHGIS 資料（見 §10.1 B）。
 - 字型：Noto Serif TC（標題）、LXGW WenKai TC 霞鶩文楷（內文），皆 OFL，經 Google Fonts 載入。
 
@@ -147,6 +150,7 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 1. 依 history-data SKILL 派 Agent 覆核 189–208 資料。
 2. 覆核三國新增資料與推估日期，並評估有需要細畫的郡界。
 3. 覆核東漢前段 `han-early`（25–189，codex 子代理初稿，尚未審核，含不少 `~` 推估日期）。
+3. 覆核西漢 `xi-han`（codex 子代理初稿＋地點覆核，2026-12-01 上線；33 個 `~` 推估日期、11 個仍無定論的 `conf: low` 地點、楚漢分封起點版圖）。
 4. 全朝代、全中國 → 每代一個單元集與資料夾；地點檔共用。做法見 §10。
 5. 歐洲、北美洲 → 座標、ID 命名空間（`eu.`、`na.`）、多語名稱已預留概念，尚未實作。
 6. 可能的改進：正式插畫圖示取代簡易 SVG、旗幟避讓更聰明、古河道與古海岸線。
@@ -164,12 +168,12 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 
 新 session 會自動讀 `CLAUDE.md` → 本檔與 history-data，所以格式規範不必重講；本節講**順序、分工與卡點**。
 
-### 10.1 前置工作（一次性，B 未決定前只能做東漢）
+### 10.1 前置工作
 
 | | 工作 | 狀態 |
 |---|---|---|
 | A | **程式支援多套單元集**：郡界、底圖、地形圖、投影、預設視野、插畫裝飾都依 `meta.unit_set` 決定（設定在 `<單元集>-units.yaml` 的 `map:`，見 10.2）。han140 重新產生的檔案與改前逐位元組相同，畫面一致；已用假單元集驗證可切換。 | ✅ 2026-12-01 完成 |
-| B | **新單元集的縣治座標來源**：CHGIS 授權未解決（§6），使用者決定要申請授權、改用其他來源，或其他做法之前，不要用 CHGIS 建新的單元集。 | 待使用者決定 |
+| B | **新單元集的縣治座標來源**：使用者於 2026-12-01 決定西漢單元集 `xihan2` 也用本機 CHGIS 產生座標。授權問題仍未解決，repo 新增採用 CHGIS 資料的 `data/geo/xihan2-points.yaml`、`public/data/geo/xihan2.json`（§6）。其他新單元集的座標來源仍須先由使用者決定。 | 東漢與西漢已有決定 |
 
 ### 10.2 單元集規則
 

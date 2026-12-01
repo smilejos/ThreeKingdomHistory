@@ -26,7 +26,7 @@ export function Legend({ data, t, highlight, onHighlight }: {
         <ul>
           {rows.map(({ p, n }) => {
             const identity = identityAt(p, t);
-            const name = p.kind === 'local' || p.kind === 'court' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
+            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
             return (
               <li key={p.id} className={highlight === p.id ? 'on' : ''}
                 onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)} title={p.kid}>

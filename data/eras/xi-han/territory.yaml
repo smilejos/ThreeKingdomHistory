@@ -1,0 +1,568 @@
+# 起點與每次交接以元始二年郡國形狀近似歷代範圍。
+# status: draft。各戰區以郡治及多數屬縣為準，縣級據點見事件與旗幟。
+changes:
+  # 受封漢王及十八諸侯（漢元年二月）
+  # 司隸
+  - {t: "-205-02", unit: xihan2.jingzhao, owner: cn.sima-xin, note: "塞王治櫟陽，以咸陽以東及渭北近似"}
+  - {t: "-205-02", unit: xihan2.pingyi, owner: cn.sima-xin, note: "塞王治櫟陽，以咸陽以東及渭北近似"}
+  - {t: "-205-02", unit: xihan2.fufeng, owner: cn.zhang-han, note: "雍王治廢丘，以咸陽以西、隴右舊秦地近似"}
+  - {t: "-205-02", unit: xihan2.hongnong, owner: cn.local, note: "申陽為河南王，治雒陽；弘農借其境內東段近似"}
+  - {t: "-205-02", unit: xihan2.hedong, owner: cn.wei-bao, note: "西魏治平陽，漢二年平魏後分置河東、太原、上黨"}
+  - {t: "-205-02", unit: xihan2.henei, owner: cn.local, note: "司馬卬為殷王，治朝歌"}
+  - {t: "-205-02", unit: xihan2.henan, owner: cn.local, note: "申陽為河南王，治雒陽；弘農借其境內東段近似"}
+  # 豫州
+  - {t: "-205-02", unit: xihan2.yingchuan, owner: cn.local, note: "韓王成受封韓地，遭項羽扣留"}
+  - {t: "-205-02", unit: xihan2.runan, owner: cn.local, note: "陳、汝南在楚、韓諸勢力之間，分封細界待考"}
+  - {t: "-205-02", unit: xihan2.pei, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.chen, owner: cn.local, note: "陳、汝南在楚、韓諸勢力之間，分封細界待考"}
+  - {t: "-205-02", unit: xihan2.liang, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.lu, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  # 冀州
+  - {t: "-205-02", unit: xihan2.wei, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.julu, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.changshan, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.qinghe, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.zhao, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.guangping, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.zhending, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.zhongshan, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.xindu, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  - {t: "-205-02", unit: xihan2.hejian, owner: cn.zhang-er, note: "常山王治襄國，借趙地主要郡縣近似"}
+  # 兗州
+  - {t: "-205-02", unit: xihan2.dong, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.chenliu, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.shanyang, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.jiyin, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.taishan, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.dongping, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  # 青州
+  - {t: "-205-02", unit: xihan2.pingyuan, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.qiancheng, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.jinan, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.qi, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.beihai, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.donglai, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.zichuan, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.jiaodong, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.gaomi, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  # 徐州
+  - {t: "-205-02", unit: xihan2.langya, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.donghai, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.linhuai, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.chengyang, owner: cn.local, note: "田都、田市、田安分受三齊，田榮起兵前合用地方色"}
+  - {t: "-205-02", unit: xihan2.chu, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.sishui, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.guangling, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  # 揚州
+  - {t: "-205-02", unit: xihan2.lujiang, owner: cn.local, note: "吳芮為衡山王，治邾。封地與後來郡界有出入"}
+  - {t: "-205-02", unit: xihan2.jiujiang, owner: cn.ying-bu, note: "九江王英布都六，據淮河以南一帶"}
+  - {t: "-205-02", unit: xihan2.kuaiji, owner: cn.local, note: "吳與江南北部按地方治理，南部閩越與東甌各立單元"}
+  - {t: "-205-02", unit: xihan2.minyue, owner: cn.minyue, note: "以後來的會稽冶縣及閩越王城近似閩越控制區"}
+  - {t: "-205-02", unit: xihan2.dongou, owner: cn.dongou, note: "以甌江流域及回浦附近近似東甌控制區"}
+  - {t: "-205-02", unit: xihan2.danyang, owner: cn.xiang-yu, note: "西楚王梁楚九郡及相鄰地域，按後來的郡界近似"}
+  - {t: "-205-02", unit: xihan2.yuzhang, owner: cn.local, note: "吳芮為衡山王，治邾。封地與後來郡界有出入"}
+  - {t: "-205-02", unit: xihan2.liuan, owner: cn.ying-bu, note: "九江王英布都六，據淮河以南一帶"}
+  # 荊州
+  - {t: "-205-02", unit: xihan2.nanyang, owner: cn.local, note: "王陵在南陽一帶聚兵"}
+  - {t: "-205-02", unit: xihan2.nanjun, owner: cn.local, note: "共敖為臨江王，治江陵；武陵南部仍多地方部族"}
+  - {t: "-205-02", unit: xihan2.jiangxia, owner: cn.local, note: "吳芮為衡山王，治邾。封地與後來郡界有出入"}
+  - {t: "-205-02", unit: xihan2.guiyang, owner: cn.local, note: "湘江、南嶺北緣地方據點，秦末歸屬待考"}
+  - {t: "-205-02", unit: xihan2.wuling, owner: cn.local, note: "共敖為臨江王，治江陵；武陵南部仍多地方部族"}
+  - {t: "-205-02", unit: xihan2.lingling, owner: cn.local, note: "湘江、南嶺北緣地方據點，秦末歸屬待考"}
+  - {t: "-205-02", unit: xihan2.changsha, owner: cn.local, note: "湘江、南嶺北緣地方據點，秦末歸屬待考"}
+  # 益州
+  - {t: "-205-02", unit: xihan2.hanzhong, owner: cn.han, note: "分封巴、蜀、漢中，郡界借元始二年近似（《漢書·高帝紀》）"}
+  - {t: "-205-02", unit: xihan2.guanghan, owner: cn.han, note: "分封巴、蜀、漢中，郡界借元始二年近似（《漢書·高帝紀》）"}
+  - {t: "-205-02", unit: xihan2.shu, owner: cn.han, note: "分封巴、蜀、漢中，郡界借元始二年近似（《漢書·高帝紀》）"}
+  - {t: "-205-02", unit: xihan2.qianwei, owner: cn.han, note: "北部隨蜀地，朱提一帶漢初尚未置縣"}
+  - {t: "-205-02", unit: xihan2.yuexi, owner: cn.local, note: "邛都、羌等地方部落與聚落各自管領"}
+  - {t: "-205-02", unit: xihan2.yizhou, owner: cn.dian, note: "以滇池附近的滇王國為主，郡西部另有地方部落"}
+  - {t: "-205-02", unit: xihan2.zangke, owner: cn.yelang, note: "以牂柯郡借作夜郎及鄰近部族的活動區，另有且蘭、句町"}
+  - {t: "-205-02", unit: xihan2.ba, owner: cn.han, note: "分封巴、蜀、漢中，郡界借元始二年近似（《漢書·高帝紀》）"}
+  - {t: "-205-02", unit: xihan2.wudu, owner: cn.local, note: "氐、羌各部與巴、漢中勢力交錯"}
+  # 涼州
+  - {t: "-205-02", unit: xihan2.longxi, owner: cn.zhang-han, note: "雍王治廢丘，以咸陽以西、隴右舊秦地近似"}
+  - {t: "-205-02", unit: xihan2.jincheng, owner: cn.local, note: "邛都、羌等地方部落與聚落各自管領"}
+  - {t: "-205-02", unit: xihan2.tianshui, owner: cn.zhang-han, note: "雍王治廢丘，以咸陽以西、隴右舊秦地近似"}
+  - {t: "-205-02", unit: xihan2.wuwei, owner: cn.local, note: "月氏等部活動，後來逐步由匈奴控制河西"}
+  - {t: "-205-02", unit: xihan2.zhangye, owner: cn.local, note: "月氏等部活動，後來逐步由匈奴控制河西"}
+  - {t: "-205-02", unit: xihan2.jiuquan, owner: cn.local, note: "月氏等部活動，後來逐步由匈奴控制河西"}
+  - {t: "-205-02", unit: xihan2.dunhuang, owner: cn.local, note: "月氏等部活動，後來逐步由匈奴控制河西"}
+  - {t: "-205-02", unit: xihan2.anding, owner: cn.local, note: "秦末北方舊郡控制鬆動，地方城邑與草原勢力交錯"}
+  - {t: "-205-02", unit: xihan2.beidi, owner: cn.zhang-han, note: "雍王治廢丘，以咸陽以西、隴右舊秦地近似"}
+  # 并州
+  - {t: "-205-02", unit: xihan2.taiyuan, owner: cn.wei-bao, note: "西魏治平陽，漢二年平魏後分置河東、太原、上黨"}
+  - {t: "-205-02", unit: xihan2.shangdang, owner: cn.wei-bao, note: "西魏治平陽，漢二年平魏後分置河東、太原、上黨"}
+  - {t: "-205-02", unit: xihan2.shangjun, owner: cn.dong-yi, note: "翟王治高奴，據上郡一帶"}
+  - {t: "-205-02", unit: xihan2.xihe, owner: cn.local, note: "秦末北方舊郡控制鬆動，地方城邑與草原勢力交錯"}
+  - {t: "-205-02", unit: xihan2.shuofang, owner: cn.xiongnu, note: "借元始二年朔方與五原近似匈奴河南地、河套一帶"}
+  - {t: "-205-02", unit: xihan2.wuyuan, owner: cn.xiongnu, note: "借元始二年朔方與五原近似匈奴河南地、河套一帶"}
+  - {t: "-205-02", unit: xihan2.yunzhong, owner: cn.local, note: "秦末北方舊郡控制鬆動，地方城邑與草原勢力交錯"}
+  - {t: "-205-02", unit: xihan2.dingxiang, owner: cn.local, note: "秦末北方舊郡控制鬆動，地方城邑與草原勢力交錯"}
+  - {t: "-205-02", unit: xihan2.yanmen, owner: cn.local, note: "秦末北方舊郡控制鬆動，地方城邑與草原勢力交錯"}
+  # 幽州
+  - {t: "-205-02", unit: xihan2.zhuo, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.bohai, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.dai, owner: cn.zhao-xie, note: "趙歇被徙封代王"}
+  - {t: "-205-02", unit: xihan2.shanggu, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.yuyang, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.youbeiping, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.liaoxi, owner: cn.local, note: "韓廣被徙封遼東王，並未就國，當地守治另待考"}
+  - {t: "-205-02", unit: xihan2.liaodong, owner: cn.local, note: "韓廣被徙封遼東王，並未就國，當地守治另待考"}
+  - {t: "-205-02", unit: xihan2.xuantu, owner: cn.local, note: "借遼東東緣表示濊貊部落。早期玄菟所設郡治與此圖有出入"}
+  - {t: "-205-02", unit: xihan2.lelang, owner: cn.weiman, note: "後來漢郡借作朝鮮王國及其周邊，東南邊部仍有地方勢力"}
+  - {t: "-205-02", unit: xihan2.guangyang, owner: cn.local, note: "臧荼為燕王，都薊；渤海北緣隨燕地近似"}
+  - {t: "-205-02", unit: xihan2.lintun, owner: cn.weiman, note: "後來漢郡借作朝鮮王國及其周邊，東南邊部仍有地方勢力"}
+  - {t: "-205-02", unit: xihan2.zhenfan, owner: cn.weiman, note: "後來漢郡借作朝鮮王國及其周邊，東南邊部仍有地方勢力"}
+  # 交阯
+  - {t: "-205-02", unit: xihan2.nanhai, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.yulin, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.cangwu, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.jiaozhi, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.hepu, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.jiuzhen, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.rinan, owner: cn.nanyue, note: "嶺南及交趾一帶以南越近似，對九真、日南的管領程度待考"}
+  - {t: "-205-02", unit: xihan2.daner, owner: cn.local, note: "海南各聚落原有地方首領"}
+  - {t: "-205-02", unit: xihan2.zhuya, owner: cn.local, note: "海南各聚落原有地方首領"}
+
+  # 楚漢相爭（漢《高帝紀》）。先按各地實際歸附，晚出的郡名用來定位。
+  - {t: "-205-05", unit: xihan2.fufeng, owner: [cn.han, cn.zhang-han], event: cn.-205-three-qin, note: "漢軍破雍軍、圍廢丘，雍地主要通道多已落入漢軍。"}
+  - {t: "~-205-06", unit: xihan2.qiancheng, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.jinan, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.qi, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.beihai, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.donglai, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.zichuan, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.jiaodong, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.gaomi, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "~-205-06", unit: xihan2.chengyang, owner: cn.tian-rong, event: cn.-205-tian-rong, note: "田榮合併原來的三齊，山界以田氏主要城邑近似。"}
+  - {t: "-205-08", unit: xihan2.jingzhao, owner: cn.han, event: cn.-205-three-qin, note: "塞、翟王降漢。章邯仍守廢丘。"}
+  - {t: "-205-08", unit: xihan2.pingyi, owner: cn.han, event: cn.-205-three-qin, note: "塞、翟王降漢。章邯仍守廢丘。"}
+  - {t: "-205-08", unit: xihan2.shangjun, owner: cn.han, event: cn.-205-three-qin, note: "塞、翟王降漢。章邯仍守廢丘。"}
+  - {t: "-205-10", unit: xihan2.wei, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.julu, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.changshan, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.qinghe, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.zhao, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.guangping, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.zhending, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.zhongshan, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.xindu, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-10", unit: xihan2.hejian, owner: cn.zhao-xie, note: "陳餘逐張耳，迎代王趙歇返趙；代郡改由陳餘掌軍。"}
+  - {t: "-205-11", unit: xihan2.hongnong, owner: cn.han, note: "申陽降，漢王控制雒陽；韓王信攻下韓地，漢諸將亦拔隴西。"}
+  - {t: "-205-11", unit: xihan2.henan, owner: cn.han, note: "申陽降，漢王控制雒陽；韓王信攻下韓地，漢諸將亦拔隴西。"}
+  - {t: "-205-11", unit: xihan2.yingchuan, owner: cn.han, note: "申陽降，漢王控制雒陽；韓王信攻下韓地，漢諸將亦拔隴西。"}
+  - {t: "-205-11", unit: xihan2.longxi, owner: cn.han, note: "申陽降，漢王控制雒陽；韓王信攻下韓地，漢諸將亦拔隴西。"}
+  - {t: "-205-11", unit: xihan2.tianshui, owner: cn.han, note: "申陽降，漢王控制雒陽；韓王信攻下韓地，漢諸將亦拔隴西。"}
+  - {t: "-204-01", unit: xihan2.beidi, owner: cn.han, note: "《漢書·高帝紀》漢二年正月漢軍拔北地，虜章平。"}
+  - {t: "~-204-03", unit: xihan2.henei, owner: cn.han, note: "三月俘殷王、置河內郡，治所區借懷與朝歌示意。"}
+  - {t: "~-204-04", unit: xihan2.henei, owner: cn.xiang-yu, event: cn.-204-pengcheng, note: "彭城敗後殷王死，楚勢重回河內一帶。秦末郡級控制變動快，暫按主要軍隊近似。"}
+  - {t: "-204-06", unit: xihan2.fufeng, owner: cn.han, event: cn.-204-feiqiu, note: "廢丘降，原雍王所守交接。"}
+  - {t: "-204-09", unit: xihan2.hedong, owner: cn.han, event: cn.-204-wei-bao, note: "魏豹被俘，河東、太原、上黨依《漢書》改歸漢。"}
+  - {t: "-204-09", unit: xihan2.taiyuan, owner: cn.han, event: cn.-204-wei-bao, note: "魏豹被俘，河東、太原、上黨依《漢書》改歸漢。"}
+  - {t: "-204-09", unit: xihan2.shangdang, owner: cn.han, event: cn.-204-wei-bao, note: "魏豹被俘，河東、太原、上黨依《漢書》改歸漢。"}
+  - {t: "-204-10", unit: xihan2.wei, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.julu, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.changshan, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.qinghe, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.zhao, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.guangping, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.zhending, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.zhongshan, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.xindu, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.hejian, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "-204-10", unit: xihan2.dai, owner: cn.han, event: cn.-204-jingxing, note: "井陘勝後趙、代主要城邑歸漢，燕尚未改色。"}
+  - {t: "~-204-12", unit: xihan2.jiujiang, owner: cn.xiang-yu, event: cn.-204-ying-bu-defects, note: "英布敗退歸漢，原九江國核心據點暫從楚。"}
+  - {t: "~-204-12", unit: xihan2.liuan, owner: cn.xiang-yu, event: cn.-204-ying-bu-defects, note: "英布敗退歸漢，原九江國核心據點暫從楚。"}
+  - {t: "~-203-04", unit: xihan2.henan, owner: [cn.han, cn.xiang-yu], event: cn.-203-xingyang, note: "滎陽及成皋長期攻守，以河南郡近似對峙。"}
+  - {t: "-203-06", unit: xihan2.henan, owner: cn.xiang-yu, event: cn.-203-xingyang, note: "楚軍取滎陽和成皋，雒陽一帶持續控制待考。"}
+  - {t: "-203-10", unit: xihan2.henan, owner: [cn.han, cn.xiang-yu], event: cn.-203-chenggao, note: "漢軍復取成皋和敖倉，雙方在廣武相守。"}
+  - {t: "~-203-10", unit: xihan2.henei, owner: cn.han, note: "劉邦北渡收河北兵，漢軍仍以脩武為大營。"}
+  - {t: "-203-10", unit: xihan2.jinan, owner: cn.han, event: cn.-203-qi, note: "韓信入齊，歷下及臨淄失守。"}
+  - {t: "-203-10", unit: xihan2.qi, owner: cn.han, event: cn.-203-qi, note: "韓信入齊，歷下及臨淄失守。"}
+  - {t: "-203-11", unit: xihan2.qiancheng, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.beihai, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.donglai, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.zichuan, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.jiaodong, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.gaomi, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-203-11", unit: xihan2.chengyang, owner: cn.han, event: cn.-203-qi, note: "濰水戰後，韓信控制齊地主要城邑。"}
+  - {t: "-202-09", unit: xihan2.henan, owner: cn.han, event: cn.-202-honggou, note: "楚漢約從鴻溝分界，項羽撤軍東歸。"}
+  - {t: "-202-12", unit: xihan2.pei, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.liang, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.lu, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.dong, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.chenliu, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.shanyang, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.jiyin, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.dongping, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.langya, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.donghai, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.linhuai, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.chu, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.sishui, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.guangling, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.jiujiang, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.danyang, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-202-12", unit: xihan2.liuan, owner: cn.han, event: cn.-202-gaixia, note: "垓下後楚軍瓦解，魯亦隨後降。"}
+  - {t: "-201-02", unit: xihan2.runan, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.nanyang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.chen, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.jiangxia, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.yuzhang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.lujiang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.guiyang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.lingling, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.changsha, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.kuaiji, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.zhuo, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.bohai, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.shanggu, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.yuyang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.youbeiping, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.guangyang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.liaoxi, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.liaodong, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.pingyuan, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.taishan, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.anding, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.yanmen, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.dingxiang, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.yunzhong, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "-201-02", unit: xihan2.xihe, owner: cn.han, event: cn.-201-emperor, note: "諸侯擁立漢帝，漢郡及受封王國同色；北地仍有部落及軍隊活動。"}
+  - {t: "~-201-07", unit: xihan2.nanjun, owner: cn.han, note: "臨江王共尉敗於漢，江陵主要據點歸漢；武陵南部各部落仍有自治。"}
+  - {t: "~-201-07", unit: xihan2.wuling, owner: cn.han, note: "臨江王共尉敗於漢，江陵主要據點歸漢；武陵南部各部落仍有自治。"}
+  - {t: "-196-08", unit: xihan2.dai, owner: cn.chen-xi, event: cn.-196-chen-xi, note: "陳豨起事，控制代地若干重要城邑；東垣等地以事件呈現。"}
+  - {t: "-195-07", unit: xihan2.jiujiang, owner: cn.ying-bu, event: cn.-195-ying-bu, note: "英布起兵佔淮南核心，東取荊地；圖借廣陵近似。"}
+  - {t: "-195-07", unit: xihan2.liuan, owner: cn.ying-bu, event: cn.-195-ying-bu, note: "英布起兵佔淮南核心，東取荊地；圖借廣陵近似。"}
+  - {t: "-195-07", unit: xihan2.guangling, owner: cn.ying-bu, event: cn.-195-ying-bu, note: "英布起兵佔淮南核心，東取荊地；圖借廣陵近似。"}
+  - {t: "-195-10", unit: xihan2.dai, owner: cn.han, event: cn.-196-chen-xi, note: "陳豨敗亡，代地主要城邑復歸漢軍。"}
+  - {t: "-195-10", unit: xihan2.jiujiang, owner: cn.han, event: cn.-195-ying-bu, note: "會甀兵敗、英布南逃，漢軍接管淮南及原荊地。"}
+  - {t: "-195-10", unit: xihan2.liuan, owner: cn.han, event: cn.-195-ying-bu, note: "會甀兵敗、英布南逃，漢軍接管淮南及原荊地。"}
+  - {t: "-195-10", unit: xihan2.guangling, owner: cn.han, event: cn.-195-ying-bu, note: "會甀兵敗、英布南逃，漢軍接管淮南及原荊地。"}
+
+  # 文景時期與北方游牧勢力。河西月氏退走、匈奴接管只知約略年代。
+  - {t: "~-175-06", unit: xihan2.wuwei, owner: cn.xiongnu, note: "《史記·匈奴列傳》文帝時單于書稱已破月氏，月份與逐地接管待考。"}
+  - {t: "~-175-06", unit: xihan2.zhangye, owner: cn.xiongnu, note: "《史記·匈奴列傳》文帝時單于書稱已破月氏，月份與逐地接管待考。"}
+  - {t: "~-175-06", unit: xihan2.jiuquan, owner: cn.xiongnu, note: "《史記·匈奴列傳》文帝時單于書稱已破月氏，月份與逐地接管待考。"}
+  - {t: "~-175-06", unit: xihan2.dunhuang, owner: cn.xiongnu, note: "《史記·匈奴列傳》文帝時單于書稱已破月氏，月份與逐地接管待考。"}
+  - {t: "-153-01", unit: xihan2.kuaiji, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.guangling, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.chu, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.zhao, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.jinan, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.zichuan, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.jiaodong, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-01", unit: xihan2.gaomi, owner: cn.seven-kingdoms, event: cn.-153-seven-kingdoms, note: "七國起兵。吳國以廣陵與會稽北部格近似；膠西借晚期高密一帶，境界重疊。"}
+  - {t: "-153-03", unit: xihan2.zhao, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.jinan, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.zichuan, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.jiaodong, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.gaomi, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.chu, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.guangling, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+  - {t: "-153-03", unit: xihan2.kuaiji, owner: cn.han, event: cn.-153-seven-kingdoms, note: "漢軍平亂，梁國始終效忠漢廷。"}
+
+  # 武帝擴張。置郡文獻彼此有出入，分期優先畫可見的控制。
+  - {t: "~-137-09", unit: xihan2.dongou, owner: cn.han, event: cn.-137-dongou, note: "閩越退兵，東甌居民徙江淮；原址以接受漢廷處置近似，駐治情況不詳。"}
+  - {t: "~-126-03", unit: xihan2.shuofang, owner: cn.han, event: cn.-126-henan-land, note: "漢軍收取河南地，沿河築塞屯墾，晚期朔方、五原用來定位。"}
+  - {t: "~-126-03", unit: xihan2.wuyuan, owner: cn.han, event: cn.-126-henan-land, note: "漢軍收取河南地，沿河築塞屯墾，晚期朔方、五原用來定位。"}
+  - {t: "~-120-08", unit: xihan2.wuwei, owner: cn.han, event: cn.-120-hexi-surrender, note: "渾邪王降，武威與酒泉先按漢軍接收，郡制何時普及各縣仍有歧說。"}
+  - {t: "~-120-08", unit: xihan2.jiuquan, owner: cn.han, event: cn.-120-hexi-surrender, note: "渾邪王降，武威與酒泉先按漢軍接收，郡制何時普及各縣仍有歧說。"}
+  - {t: "~-119-06", unit: xihan2.zhangye, owner: cn.han, event: cn.-120-hexi-surrender, note: "張掖隨屯戍擴展近似；《地理志》與紀傳對初置、分置郡的記年不同。"}
+  - {t: "~-111-12", unit: xihan2.nanhai, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.yulin, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.cangwu, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.jiaozhi, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.hepu, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.jiuzhen, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-111-12", unit: xihan2.rinan, owner: cn.han, event: cn.-111-nanyue, note: "南越亡後在嶺南及更南方設郡，日南、九真至各縣推進時間待考。"}
+  - {t: "~-110-06", unit: xihan2.dunhuang, owner: cn.han, note: "借元鼎六年前後漢軍向走廊西端拓展及設塞近似，敦煌後由酒泉分置。"}
+  - {t: "~-110-09", unit: xihan2.zangke, owner: cn.han, event: cn.-110-yelang, note: "平且蘭、置牂柯。夜郎等首領仍有在地管領。"}
+  - {t: "~-110-09", unit: xihan2.yuexi, owner: cn.han, note: "《漢書·地理志》越嶲繫元鼎六年，取秋季近似；邛都等原有首領。"}
+  - {t: "~-110-09", unit: xihan2.wudu, owner: cn.han, note: "《武帝紀》「以為武都郡」在元鼎六年平氐事中，取秋月近似。"}
+  - {t: "-110-10", unit: xihan2.minyue, owner: cn.han, event: cn.-110-minyue, note: "東越政權降，漢廷控制冶及周邊主要據點，之後遷民。"}
+  - {t: "~-109-06", unit: xihan2.daner, owner: cn.han, event: cn.-109-hainan, note: "海南置儋耳、珠崖。兩個圖形保留至罷郡。"}
+  - {t: "~-109-06", unit: xihan2.zhuya, owner: cn.han, event: cn.-109-hainan, note: "海南置儋耳、珠崖。兩個圖形保留至罷郡。"}
+  - {t: "~-108-09", unit: xihan2.yizhou, owner: cn.han, event: cn.-108-dian, note: "置益州郡，滇王留其本部。"}
+  - {t: "~-107-06", unit: xihan2.lelang, owner: cn.han, event: cn.-108-korea, note: "設朝鮮四郡。元始二年位置用於近似，玄菟此後移治。"}
+  - {t: "~-107-06", unit: xihan2.lintun, owner: cn.han, event: cn.-108-korea, note: "設朝鮮四郡。元始二年位置用於近似，玄菟此後移治。"}
+  - {t: "~-107-06", unit: xihan2.zhenfan, owner: cn.han, event: cn.-108-korea, note: "設朝鮮四郡。元始二年位置用於近似，玄菟此後移治。"}
+  - {t: "~-107-06", unit: xihan2.xuantu, owner: cn.han, event: cn.-108-korea, note: "設朝鮮四郡。元始二年位置用於近似，玄菟此後移治。"}
+  - {t: "~-80-06", unit: xihan2.jincheng, owner: cn.han, note: "《漢書·地理志》昭帝始元六年置金城郡，確月待考；黃河谷先有漢羌相接的聚落。"}
+  - {t: "~-45-06", unit: xihan2.daner, owner: null, event: cn.-45-abandon-zhuya, note: "罷珠崖，海南仍有地方部族治理，留白表示失去可畫的漢郡控制。"}
+  - {t: "~-45-06", unit: xihan2.zhuya, owner: null, event: cn.-45-abandon-zhuya, note: "罷珠崖，海南仍有地方部族治理，留白表示失去可畫的漢郡控制。"}
+
+  # 王莽代漢與新朝解體。更始受各地歸附但郡級控制不一。
+  - {t: "9-01", unit: xihan2.jingzhao, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.pingyi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.fufeng, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.hongnong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.hedong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.henei, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.henan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yingchuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.runan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.pei, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.chen, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.liang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.lu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.wei, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.julu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.changshan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.qinghe, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhao, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.guangping, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhending, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhongshan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.xindu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.hejian, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.chenliu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shanyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiyin, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.taishan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dongping, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.pingyuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.qiancheng, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jinan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.qi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.beihai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.donglai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zichuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiaodong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.gaomi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.langya, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.donghai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.linhuai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.chengyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.chu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.sishui, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.guangling, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.lujiang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiujiang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.kuaiji, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.minyue, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dongou, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.danyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yuzhang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.liuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.nanyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.nanjun, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiangxia, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.guiyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.wuling, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.lingling, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.changsha, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.hanzhong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.guanghan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.qianwei, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yuexi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yizhou, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zangke, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.ba, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.wudu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.longxi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jincheng, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.tianshui, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.wuwei, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhangye, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiuquan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dunhuang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.anding, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.beidi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.taiyuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shangdang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shangjun, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.xihe, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shuofang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.wuyuan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yunzhong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dingxiang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yanmen, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhuo, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.bohai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.dai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.shanggu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yuyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.youbeiping, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.liaoxi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.liaodong, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.xuantu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.lelang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.guangyang, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.lintun, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.zhenfan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.nanhai, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.yulin, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.cangwu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiaozhi, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.hepu, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.jiuzhen, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "9-01", unit: xihan2.rinan, owner: cn.wang-mang, event: cn.9-xin, note: "王莽改朝，原朝廷郡國的行政系統先行接收；各地反抗到新朝末分次記錄。"}
+  - {t: "~22-06", unit: xihan2.chengyang, owner: cn.liu-penzi, event: cn.18-red-eyebrows, note: "以莒附近赤眉長期聚兵與活躍範圍作近似。"}
+  - {t: "23-05", unit: xihan2.nanyang, owner: cn.liu-xuan, note: "收取宛城；《後漢書·光武帝紀》記昆陽戰勝後更始遷都宛。"}
+  - {t: "23-06", unit: xihan2.yingchuan, owner: cn.liu-xuan, event: cn.23-kunyang, note: "昆陽破新軍後以郡治及主要城邑陸續歸更始近似。"}
+  - {t: "23-10", unit: xihan2.henei, owner: cn.liu-xuan, note: "昆陽後更始派兵往河北，河內主要交通圈與雒陽相連，確月待考。"}
+  - {t: "23-10", unit: xihan2.henan, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.jingzhao, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.pingyi, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.fufeng, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.hongnong, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.chen, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.hanzhong, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.taiyuan, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.shangdang, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.wuwei, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.zhangye, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.jiuquan, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "23-10", unit: xihan2.dunhuang, owner: cn.liu-xuan, event: cn.23-changan-falls, note: "雒陽降、長安失守及任命地方長官。河西與關東郡治實際移交的月份各異，按更始初年近似。"}
+  - {t: "~23-10", unit: xihan2.tianshui, owner: cn.wei-xiao, note: "隗囂等在隴右起兵，據冀縣附近。"}
+  - {t: "23-10", unit: xihan2.lujiang, owner: cn.li-xian, note: "李憲據廬江，自稱淮南王，見《後漢書·李憲列傳》。"}
+  - {t: "23-10", unit: xihan2.hedong, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.runan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.pei, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.liang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.lu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.wei, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.julu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.changshan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.qinghe, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zhao, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.guangping, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zhending, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zhongshan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.xindu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.hejian, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.dong, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.chenliu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.shanyang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiyin, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.taishan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.dongping, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.pingyuan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.qiancheng, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jinan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.qi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.beihai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.donglai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zichuan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiaodong, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.gaomi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.langya, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.donghai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.linhuai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.chu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.sishui, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.guangling, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiujiang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.kuaiji, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.minyue, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.dongou, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.danyang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yuzhang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.liuan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.nanjun, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiangxia, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.guiyang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.wuling, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.lingling, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.changsha, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.guanghan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.shu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.qianwei, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yuexi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yizhou, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zangke, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.ba, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.wudu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.longxi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jincheng, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.anding, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.beidi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.shangjun, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.xihe, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.shuofang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.wuyuan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yunzhong, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.dingxiang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yanmen, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zhuo, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.bohai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.dai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.shanggu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yuyang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.youbeiping, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.liaoxi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.liaodong, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.xuantu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.lelang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.guangyang, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.lintun, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.zhenfan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.nanhai, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.yulin, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.cangwu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiaozhi, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.hepu, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.jiuzhen, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "23-10", unit: xihan2.rinan, owner: cn.local, note: "原新朝地方官吏自行守治，確知哪一方掌控後另改色。"}
+  - {t: "~23-11", unit: xihan2.shu, owner: cn.gongsun-shu, note: "公孫述逐步控制蜀地，先以成都與盆地主要幾郡表達，確月待考。"}
+  - {t: "~23-11", unit: xihan2.guanghan, owner: cn.gongsun-shu, note: "公孫述逐步控制蜀地，先以成都與盆地主要幾郡表達，確月待考。"}
+  - {t: "~23-11", unit: xihan2.ba, owner: cn.gongsun-shu, note: "公孫述逐步控制蜀地，先以成都與盆地主要幾郡表達，確月待考。"}
+  - {t: "~23-11", unit: xihan2.qianwei, owner: cn.gongsun-shu, note: "公孫述逐步控制蜀地，先以成都與盆地主要幾郡表達，確月待考。"}
+  - {t: "~23-11", unit: xihan2.langya, owner: cn.zhang-bu, note: "張步起兵據琅邪；王閎等仍守部分城邑。"}
+  - {t: "~23-11", unit: xihan2.donghai, owner: cn.dong-xian, note: "董憲在東海起兵，最早控制到郯治的月份待考。"}
+  - {t: "23-12", unit: xihan2.zhao, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.wei, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.julu, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.changshan, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.guangping, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.zhending, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "23-12", unit: xihan2.xindu, owner: cn.wang-lang, note: "王郎自立，數郡響應；典型數郡借鄴、邯鄲間的區域近似。"}
+  - {t: "~24-02", unit: xihan2.liang, owner: cn.liu-yong, note: "劉永受命為梁王，都睢陽並自行擴大軍政。月份借更始遷長安後近似。"}
+  - {t: "24-05", unit: xihan2.wei, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.julu, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.changshan, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.zhao, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.guangping, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.zhending, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "24-05", unit: xihan2.xindu, owner: cn.han, event: cn.23-wang-lang, note: "邯鄲失守，河北王郎政權瓦解。劉秀當時仍受更始封號。"}
+  - {t: "~24-06", unit: xihan2.tianshui, owner: cn.liu-xuan, note: "隗囂應徵赴長安，隴右暫以更始近似。"}
+  - {t: "~24-07", unit: xihan2.zhongshan, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.hejian, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.qinghe, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.bohai, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.zhuo, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.guangyang, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.dai, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.shanggu, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.yuyang, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.youbeiping, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-07", unit: xihan2.liaoxi, owner: cn.han, note: "吳漢、耿弇等徵調北州兵，這些郡分別建起與劉秀聯絡的軍政網。"}
+  - {t: "~24-10", unit: xihan2.jiyin, owner: cn.liu-yong, note: "劉永乘亂攻取濟陰、山陽等地，按大致擴張方向及與東漢接縫近似，逐郡確月欠考。"}
+  - {t: "~24-10", unit: xihan2.shanyang, owner: cn.liu-yong, note: "劉永乘亂攻取濟陰、山陽等地，按大致擴張方向及與東漢接縫近似，逐郡確月欠考。"}
+  - {t: "~24-10", unit: xihan2.dongping, owner: cn.liu-yong, note: "劉永乘亂攻取濟陰、山陽等地，按大致擴張方向及與東漢接縫近似，逐郡確月欠考。"}
+  - {t: "~24-10", unit: xihan2.pei, owner: cn.liu-yong, note: "劉永乘亂攻取濟陰、山陽等地，按大致擴張方向及與東漢接縫近似，逐郡確月欠考。"}
+  - {t: "~24-10", unit: xihan2.chu, owner: cn.liu-yong, note: "劉永乘亂攻取濟陰、山陽等地，按大致擴張方向及與東漢接縫近似，逐郡確月欠考。"}
+  - {t: "~25-03", unit: xihan2.yuexi, owner: cn.gongsun-shu, note: "任貴據越嶲後臣屬成都，確月待考。"}
+  - {t: "~25-04", unit: xihan2.chengyang, owner: cn.local, note: "赤眉已轉向關中，莒及其周邊逐步由在地軍政據點接手。"}
+  - {t: "25-06", unit: xihan2.hedong, owner: cn.han, event: cn.25-guangwu, note: "河內寇恂支應劉秀，河東依鄧禹擊破更始軍後安邑一帶交接。"}
+  - {t: "25-06", unit: xihan2.henei, owner: cn.han, event: cn.25-guangwu, note: "河內寇恂支應劉秀，河東依鄧禹擊破更始軍後安邑一帶交接。"}
+
+  # 銜接
+  - {t: "~25-05", unit: xihan2.hongnong, owner: null, note: "赤眉曾會兵弘農後西進，當月治所持續歸屬未明"}
+  - {t: "~25-05", unit: xihan2.yingchuan, owner: cn.local, note: "劉茂據京、密一帶，潁川何月多數易手未詳"}
+  - {t: "~25-05", unit: xihan2.chengyang, owner: cn.zhang-bu, note: "借東漢琅邪張步起兵區域，以莒縣所在區域近似。"}
+  - {t: "~25-05", unit: xihan2.jincheng, owner: null, note: "更始年間先零羌封何等據郡，治所當月控制待考"}
+  - {t: "~25-05", unit: xihan2.anding, owner: null, note: "盧芳在三水一帶有部眾，尚無安定治所穩定控制的證據"}
+  - {t: "~25-05", unit: xihan2.beidi, owner: null, note: "郡縣與地方營保的控制待考"}
+  - {t: "~25-05", unit: xihan2.shangjun, owner: null, note: "依下一月可見的地方管領回推近似，確月待考。"}
+  - {t: "~25-05", unit: xihan2.xihe, owner: null, note: "邊郡治所控制待考"}
+  - {t: "~25-05", unit: xihan2.shuofang, owner: null, note: "依下一月可見的地方管領回推近似，確月待考。"}
+  - {t: "~25-05", unit: xihan2.wuyuan, owner: null, note: "依下一月可見的地方管領回推近似，確月待考。"}
+  - {t: "~25-05", unit: xihan2.yunzhong, owner: null, note: "依下一月可見的地方管領回推近似，確月待考。"}
+  - {t: "~25-05", unit: xihan2.dingxiang, owner: null, note: "依下一月可見的地方管領回推近似，確月待考。"}
+  - {t: "~25-05", unit: xihan2.yanmen, owner: null, note: "邊郡治所控制待考"}
+  - {t: "~25-05", unit: xihan2.xuantu, owner: null, note: "25 年難對應到永和五年的郡治範圍"}

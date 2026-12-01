@@ -1,0 +1,140 @@
+# 昭宣至西漢末年
+events:
+  - id: cn.-81-daner
+    type: politics
+    title: 儋耳郡併入珠崖
+    start: "~-81-06"
+    place: cn.hainan-haikou
+    importance: 3
+    sides: [{polity: cn.han, leaders: [劉弗陵]}]
+    kid: 朝廷撤掉海南西邊的儋耳郡，把那裡的事交給珠崖郡管理。島上原有的聚落仍在。
+    detail: 始元五年罷儋耳，確月不詳。圖上保留島西形狀表示原儋耳範圍，色仍屬漢。
+    sources: [漢書·地理志, 漢書·賈捐之傳]
+    status: draft
+
+  - id: cn.-81-korea-reorganization
+    type: politics
+    title: 朝鮮四郡重新分管
+    start: "~-81-09"
+    place: cn.yuelang-district
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉弗陵]}]
+    kid: 朝廷撤去臨屯、真番兩郡，把原來的城邑交給附近的郡。玄菟郡後來也向西北搬遷。
+    detail: 臨屯、真番省併常繫始元五年，行政交接及玄菟移治的時間有歧說。兩區以代表點保留早期形狀，色仍屬漢。
+    sources: [漢書·地理志, 後漢書·東夷列傳, 三國志·東夷傳]
+    status: draft
+
+  - id: cn.-80-salt-iron
+    type: politics
+    title: 朝廷辯論鹽和鐵該怎麼賣
+    start: "-80-02"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉弗陵, 霍光, 桑弘羊]}]
+    kid: 朝廷把賣鹽、賣鐵的收入拿來支應軍費。有人說這樣讓百姓買得貴，朝廷便請各地來的人一起辯論。
+    detail: 昭帝始元六年二月問民疾苦。《鹽鐵論》記辯論，鹽鐵官營大致維持，後罷酒榷。
+    sources: [漢書·昭帝紀, 桓寬·鹽鐵論]
+    status: draft
+
+  - id: cn.-73-liu-he
+    type: succession
+    title: 劉賀接位不久，就被廢黜
+    start: "-73-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉賀, 霍光]}]
+    kid: 朝臣請昌邑王劉賀來做皇帝。二十多天後，霍光等人認為他不適合當皇帝，又把他送回故國。
+    detail: 元平元年六月即位。同月廢劉賀，奏章稱在位二十七日；罪狀的性質與政治背景仍可討論。
+    sources: [漢書·宣帝紀, 漢書·霍光金日磾傳, 漢書·武五子傳]
+    status: draft
+
+  - id: cn.-73-emperor-xuan
+    type: succession
+    title: 在民間長大的劉詢即位
+    start: "-73-07"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉詢, 霍光]}]
+    kid: 劉詢小時候在民間長大，也知道平常人怎麼生活。劉賀被廢後，朝廷迎他做皇帝，他就是漢宣帝。
+    detail: 原名病已，元平元年七月即位； in 64 B.C. name change. 衛太子劉據的曾孫。
+    sources: [漢書·宣帝紀]
+    status: draft
+
+  - id: cn.-59-protectorate
+    type: founding
+    title: 鄭吉出任西域都護
+    start: "~-59-06"
+    place: cn.wulei
+    importance: 1
+    sides: [{polity: cn.han, leaders: [鄭吉]}]
+    kid: 漢朝派鄭吉在烏壘做都護。他負責跟西域各國聯絡，也照看使者往來的道路。沙漠邊的綠洲仍由各國各自管理。
+    detail: 《漢書》以鄭吉並護南北道為都護之始，通常繫神爵三年，確月待考。西域諸國留在郡國著色網之外。
+    sources: [漢書·西域傳上, 漢書·傅常鄭甘陳段傳]
+    status: draft
+
+  - id: cn.-50-huhanye
+    type: alliance
+    title: 呼韓邪單于到漢朝相見
+    start: "-50-01"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉詢]}, {polity: cn.xiongnu, leaders: [呼韓邪單于]}]
+    kid: 匈奴內部發生爭戰。呼韓邪單于到漢朝見宣帝，得到糧食和幫助，也跟漢朝建立了新的往來。
+    detail: 甘露三年正月朝天子於甘泉宮，事件以長安作關中地標。《漢書》載呼韓邪先到五原塞通報，路線取五原至甘泉的方向。
+    routes:
+      - {polity: cn.xiongnu, kind: migration, path: [[110.02, 40.77], [109.82, 39.55], [108.74, 36.49], [108.59, 34.87]], label: 五原入朝}
+    sources: [漢書·宣帝紀, 漢書·匈奴傳下]
+    status: draft
+
+  - id: cn.-45-abandon-zhuya
+    type: politics
+    title: 漢元帝撤去海南的珠崖郡
+    start: "~-45-06"
+    place: cn.hainan-haikou
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉奭, 賈捐之]}]
+    kid: 海南長期有戰事，又隔著海，派兵和運糧都很困難。元帝聽了賈捐之的意見，撤掉珠崖郡。
+    detail: 初元三年罷珠崖。原儋耳已併入，兩個圖形一併改成海南地方部族自行治理的留白。月份約取六月。
+    sources: [漢書·元帝紀, 漢書·賈捐之傳]
+    status: draft
+
+  - id: cn.-35-zhizhi
+    type: battle
+    title: 甘延壽、陳湯遠征郅支
+    start: "~-35-09"
+    place: cn.zhizhi-city
+    importance: 2
+    sides: [{polity: cn.han, leaders: [甘延壽, 陳湯]}, {polity: cn.xiongnu, leaders: [郅支單于]}]
+    winner: cn.han
+    kid: 郅支單于往西方建立據點。漢朝的甘延壽、陳湯集合西域各地的隊伍，遠行到他的城下，打下城池。
+    detail: 建昭三年。相關城址在怛羅斯河流域一帶，具體位置與交戰月分待考。此戰由兩將自行發兵，圖取《漢書》所載經溫宿、赤谷的北路示意。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.wulei, [80.25, 41.27], [78.43, 41.43], cn.wusun, [75.31, 42.83], cn.zhizhi-city], label: 經赤谷赴康居}
+    sources: [漢書·元帝紀, 漢書·傅常鄭甘陳段傳]
+    status: draft
+
+  - id: cn.-32-zhaojun
+    type: alliance
+    title: 王昭君出塞，漢與匈奴通婚
+    start: "-32-01"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉奭, 王昭君]}, {polity: cn.xiongnu, leaders: [呼韓邪單于]}]
+    kid: 呼韓邪又到漢朝來。王昭君嫁到匈奴，住在塞外。兩邊來往更密切，邊境有一段比較平靜的日子。
+    detail: 竟寧元年正月單于入朝，元帝允婚。出塞確日及行程不詳，地圖取長安經蕭關到朔方、沿黃河進入河套的走向示意。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.changan, cn.xiaoguan, [106.20, 38.05], [106.76, 39.29], [107.06, 40.35], cn.shuofang-seat], label: 出塞示意}
+    sources: [漢書·元帝紀, 漢書·匈奴傳下]
+    status: draft
+
+  - id: cn.2-geography
+    type: story
+    title: 從元始二年的戶口看西漢
+    start: "~2-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉衎]}]
+    kid: 漢朝會清點各地有多少戶人家。後來班固把元始二年的戶口和各郡資料寫進《漢書》，我們可以照著看當時有哪些郡國。
+    detail: 地理志以元始二年戶口為主要統計斷代，傳世名錄有後出層次。六月只是時間軸的展示落點。
+    sources: [漢書·地理志, 漢書·平帝紀]
+    status: draft

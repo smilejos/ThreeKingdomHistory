@@ -86,8 +86,11 @@ export const Event = z.object({
   status: Status.default('draft'),
 });
 
-/** 年號。year1 為「元年」的西元年（年號恢復使用時，例如 189 年底復稱中平六年，year1 仍為 184） */
-export const Era = z.object({ name: z.string(), start: DateStr, year1: z.number().int(), polity: Id.optional(), to: DateStr.optional() });
+/** 年號。year1 為元年正月所在的西元年。歲首不是正月時，以 yearStartMonth 指定。 */
+export const Era = z.object({
+  name: z.string(), start: DateStr, year1: z.number().int(), polity: Id.optional(), to: DateStr.optional(),
+  yearStartMonth: z.number().int().min(1).max(12).optional(),
+});
 export const Track = z.object({
   id: z.string(), name: z.string(), icon: z.string(), end: DateStr.optional(),
   points: z.array(z.object({ t: DateStr, place: Id })),

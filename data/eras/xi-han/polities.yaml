@@ -1,0 +1,474 @@
+# 西漢及新朝末年的勢力，全部為初稿。
+polities:
+  - id: cn.han
+    name: 漢
+    flag: 漢
+    color: "#E9C46A"
+    kind: court
+    active: {from: "-205-02"}
+    identities:
+      - {from: "-201-02", name: 漢朝廷, flag: 漢}
+      - {from: "25-06", name: 東漢朝廷, flag: 漢}
+    leaders:
+      - {name: 劉邦, title: 漢王, from: "-205-02"}
+      - {name: 劉邦, title: 漢高帝, from: "-201-02"}
+      - {name: 劉盈, title: 漢惠帝, from: "-194-05"}
+      - {name: 呂雉, title: 高后, from: "-187-08", to: "-179-07"}
+      - {name: 劉恆, title: 漢文帝, from: "-179-閏09"}
+      - {name: 劉啟, title: 漢景帝, from: "-156-06"}
+      - {name: 劉徹, title: 漢武帝, from: "-140-01"}
+      - {name: 劉弗陵, title: 漢昭帝, from: "-86-02"}
+      - {name: 劉賀, title: 昌邑王, from: "-73-06"}
+      - {name: 劉詢, title: 漢宣帝, from: "-73-07"}
+      - {name: 劉奭, title: 漢元帝, from: "-48-05"}
+      - {name: 劉驁, title: 漢成帝, from: "-32-06"}
+      - {name: 劉欣, title: 漢哀帝, from: "-6-04"}
+      - {name: 劉衎, title: 漢平帝, from: "0-09", to: "5-12"}
+      - {name: 劉嬰, title: 皇太子（孺子）, from: "6-03", to: "9-01"}
+      - {name: 劉秀, title: 蕭王, from: "24-05"}
+      - {name: 劉秀, title: 漢光武帝, from: "25-06"}
+    capitals:
+      - {place: cn.nanzheng, from: "-205-04"}
+      - {place: cn.yueyang, from: "-205-11"}
+      - {place: cn.luoyang, from: "-201-02"}
+      - {place: cn.changan, from: "-201-05", to: "9-01"}
+      - {place: cn.hao, from: "25-06"}
+    kid: 劉邦在漢中建立自己的班底，打下天下後，漢朝延續了兩百多年。王莽改朝以後，劉秀再次打出漢朝旗號。
+    sources: [史記·高祖本紀, 漢書·高帝紀, 後漢書·光武帝紀上]
+    status: draft
+
+  - id: cn.xiang-yu
+    name: 西楚
+    flag: 楚
+    color: "#C05142"
+    kind: warlord
+    active: {from: "-205-02", to: "-202-12"}
+    leaders:
+      - {name: 項羽, title: 西楚霸王, from: "-205-02"}
+    capitals:
+      - {place: cn.pengcheng, from: "-205-04"}
+    kid: 項羽打敗秦軍後，分封諸王，自稱西楚霸王。他和劉邦爭奪天下。
+    sources: [史記·項羽本紀, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.zhang-han
+    name: 雍王章邯
+    flag: 雍
+    color: "#746797"
+    kind: warlord
+    active: {from: "-205-02", to: "-204-06"}
+    leaders:
+      - {name: 章邯, from: "-205-02"}
+    capitals:
+      - {place: cn.feiqiu, from: "-205-04"}
+    kid: 秦將章邯受封雍王。陳倉戰敗後，他在廢丘守了將近一年。
+    sources: [史記·高祖本紀, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.sima-xin
+    name: 塞王司馬欣
+    flag: 塞
+    color: "#3D799F"
+    kind: warlord
+    active: {from: "-205-02", to: "-205-08"}
+    leaders:
+      - {name: 司馬欣, from: "-205-02"}
+    capitals:
+      - {place: cn.yueyang, from: "-205-04"}
+    kid: 司馬欣受封塞王，據有櫟陽附近。漢軍進入關中，他交出了地盤。
+    sources: [史記·項羽本紀, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.dong-yi
+    name: 翟王董翳
+    flag: 翟
+    color: "#527B43"
+    kind: warlord
+    active: {from: "-205-02", to: "-205-08"}
+    leaders:
+      - {name: 董翳, from: "-205-02"}
+    capitals:
+      - {place: cn.gaonu, from: "-205-04"}
+    kid: 董翳受封翟王，在高奴管理陝北一帶。劉邦重返關中後，他投降了。
+    sources: [史記·項羽本紀, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.tian-rong
+    name: 田氏齊軍
+    flag: 齊
+    color: "#3A8491"
+    kind: warlord
+    active: {from: "-205-06", to: "-203-11"}
+    leaders:
+      - {name: 田榮, title: 齊王, from: "-205-06"}
+      - {name: 田廣, title: 齊王, from: "-204-04"}
+    capitals:
+      - {place: cn.linzi, from: "-205-06", to: "-204-01"}
+      - {place: cn.linzi, from: "-204-04", to: "-203-10"}
+      - {place: cn.gaomi, from: "-203-10"}
+    kid: 田榮不服項羽重新分地，集合齊軍。他死後，田氏又集結起來，和楚、漢爭奪齊地。
+    sources: [史記·田儋列傳, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.zhao-xie
+    name: 趙王趙歇
+    flag: 趙
+    color: "#6A8BAF"
+    kind: warlord
+    active: {from: "-205-02", to: "-204-10"}
+    leaders:
+      - {name: 趙歇, from: "-205-02"}
+      - {name: 趙歇, title: 趙王, from: "-205-10"}
+    capitals:
+      - {place: cn.xiangguo, from: "-205-10"}
+    kid: 趙歇先被移封到代地，後回趙地。漢軍通過井陘時，陳餘率趙軍迎戰。
+    sources: [史記·張耳陳餘列傳, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.zhang-er
+    name: 常山王張耳
+    flag: 常
+    color: "#927750"
+    kind: warlord
+    active: {from: "-205-02", to: "-205-10"}
+    leaders:
+      - {name: 張耳, from: "-205-02"}
+    capitals:
+      - {place: cn.xiangguo, from: "-205-04"}
+    kid: 張耳被封為常山王，陳餘攻來時投靠劉邦，後來跟韓信一起打回趙地。
+    sources: [史記·張耳陳餘列傳, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.wei-bao
+    name: 西魏王魏豹
+    flag: 魏
+    color: "#9E568E"
+    kind: warlord
+    active: {from: "-205-02", to: "-204-09"}
+    leaders:
+      - {name: 魏豹, from: "-205-02"}
+    capitals:
+      - {place: cn.pingyang-hedong, from: "-205-04"}
+    kid: 魏豹在黃河以東立國，後來投向劉邦又離開。韓信渡過黃河，打敗了他。
+    sources: [史記·魏豹彭越列傳, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.ying-bu
+    name: 九江王英布
+    flag: 九江
+    color: "#465A8A"
+    kind: warlord
+    active: {from: "-205-02", to: "-195-10"}
+    identities:
+      - {from: "-195-07", name: 淮南王英布, flag: 英}
+    leaders:
+      - {name: 英布, from: "-205-02"}
+    capitals:
+      - {place: cn.liu-county, from: "-205-04", to: "-204-12"}
+      - {place: cn.shouchun, from: "-195-07", to: "-195-10"}
+    kid: 英布起先跟隨項羽，後來投向劉邦。漢朝建立後，他在淮南起兵。
+    sources: [史記·黥布列傳, 漢書·高帝紀]
+    status: draft
+
+  - id: cn.chen-xi
+    name: 陳豨軍
+    flag: 陳
+    color: "#457A85"
+    kind: warlord
+    active: {from: "-196-08", to: "-195-10"}
+    leaders:
+      - {name: 陳豨, from: "-196-08"}
+    capitals:
+      - {place: cn.mayi, from: "-196-08"}
+    kid: 陳豨在北方帶兵起事。劉邦親自領兵迎戰，各路漢軍陸續收回城池。
+    sources: [史記·高祖本紀, 史記·韓信盧綰列傳]
+    status: draft
+
+  - id: cn.seven-kingdoms
+    name: 吳楚七國聯軍
+    flag: 吳
+    color: "#385C87"
+    kind: warlord
+    active: {from: "-153-01", to: "-153-03"}
+    leaders:
+      - {name: 劉濞, title: 吳王, from: "-153-01"}
+    capitals:
+      - {place: cn.guangling-city, from: "-153-01"}
+    kid: 吳王劉濞拉攏其他六國起兵。梁國守住睢陽，周亞夫帶漢軍截斷叛軍糧道。
+    sources: [史記·吳王濞列傳, 漢書·景帝紀]
+    status: draft
+
+  - id: cn.nanyue
+    name: 南越
+    flag: 越
+    color: "#457F69"
+    kind: court
+    active: {from: "-205-02", to: "-111-12"}
+    leaders:
+      - {name: 趙佗, from: "-205-02"}
+      - {name: 趙眜, from: "~-136-06"}
+      - {name: 趙嬰齊, from: "~-121-06"}
+      - {name: 趙興, from: "~-112-06"}
+      - {name: 趙建德, from: "~-111-08"}
+    capitals:
+      - {place: cn.panyu, from: "-205-02"}
+    kid: 趙佗在嶺南建立南越。都城番禺靠近海，南來北往的人在這裡做買賣。
+    sources: [史記·南越列傳, 漢書·兩粵朝鮮列傳]
+    status: draft
+
+  - id: cn.minyue
+    name: 閩越
+    flag: 閩
+    color: "#4E78A2"
+    kind: court
+    active: {from: "-205-02", to: "-110-10"}
+    leaders:
+      - {name: 無諸, title: 閩越君長, from: "-205-02"}
+      - {name: 無諸, title: 閩越王, from: "~-201-06", to: "~-136-06"}
+      - {name: 郢, title: 閩越王, from: "~-136-06", to: "-134-08"}
+      - {name: 餘善, title: 東越王, from: "-134-08"}
+    capitals:
+      - {place: cn.minyue-capital, from: "-205-02"}
+    kid: 閩越的王在福建一帶統領山地和河谷。西漢和他們有往來，也出過兵。
+    sources: [史記·東越列傳, 漢書·兩粵朝鮮列傳]
+    status: draft
+
+  - id: cn.dongou
+    name: 東甌
+    flag: 甌
+    color: "#929254"
+    kind: court
+    active: {from: "-205-02", to: "~-137-09"}
+    leaders:
+      - {name: 搖, title: 東甌君長, from: "-205-02"}
+      - {name: 搖, title: 東海王, from: "~-191-06"}
+    capitals:
+      - {place: cn.dongou, from: "-205-02"}
+    kid: 東甌在甌江一帶。閩越出兵圍攻時，東甌向漢朝求援，之後遷到江淮。
+    sources: [史記·東越列傳, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.weiman
+    name: 朝鮮王國
+    flag: 朝
+    color: "#7E5393"
+    kind: court
+    active: {from: "-205-02", to: "-107-06"}
+    identities:
+      - {from: "~-193-06", name: 衛氏朝鮮, flag: 朝}
+    leaders:
+      - {name: 朝鮮王, from: "-205-02"}
+      - {name: 衛滿, title: 朝鮮王, from: "~-193-06", to: "~-170-06"}
+      - {name: 衛氏朝鮮王, from: "~-170-06"}
+      - {name: 衛右渠, title: 朝鮮王, from: "~-127-06"}
+    capitals:
+      - {place: cn.wanggeom, from: "-205-02"}
+    kid: 朝鮮王國以平壤一帶為中心，衛滿來到這裡建立自己的王朝。幾代後，漢朝派軍從陸路和海上攻打。
+    sources: [史記·朝鮮列傳, 漢書·兩粵朝鮮列傳]
+    status: draft
+
+  - id: cn.dian
+    name: 滇
+    flag: 滇
+    color: "#6A588F"
+    kind: court
+    active: {from: "-205-02", to: "~-108-09"}
+    capitals:
+      - {place: cn.dian-wang, from: "-205-02"}
+    kid: 滇王的都城在滇池附近。工匠能鑄造有許多人物和動物的青銅器。
+    sources: [史記·西南夷列傳, 漢書·西南夷兩粵朝鮮傳]
+    status: draft
+
+  - id: cn.yelang
+    name: 夜郎諸部
+    flag: 夜
+    color: "#A2834D"
+    kind: court
+    active: {from: "-205-02", to: "~-110-09"}
+    capitals:
+      - {place: cn.zangke-yelang, from: "-205-02"}
+    kid: 夜郎在西南山地，以河谷和周邊部族往來。漢朝派使者來商量通路和結盟。
+    sources: [史記·西南夷列傳, 漢書·西南夷兩粵朝鮮傳]
+    status: draft
+
+  - id: cn.xiongnu
+    name: 匈奴
+    flag: 匈
+    color: "#655C73"
+    kind: people
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 冒頓, title: 單于, from: "-205-02"}
+      - {name: 老上, title: 單于, from: "~-173-06"}
+      - {name: 軍臣, title: 單于, from: "~-160-06"}
+      - {name: 伊稚斜, title: 單于, from: "~-125-06"}
+    kid: 匈奴各部能在北方草原集結大批騎兵。漢朝有時和他們作戰，有時互派使者。
+    sources: [史記·匈奴列傳, 漢書·匈奴傳]
+    status: draft
+
+  - id: cn.local
+    name: 各自為政的州郡
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "-205-02"}
+    kid: 地方官吏或首領自己守城、保護家鄉。有些地方到底聽誰指揮，史書沒有留下清楚記錄。
+    sources: [史記·項羽本紀, 後漢書·光武帝紀上]
+    status: draft
+
+  - id: cn.wang-mang
+    name: 新朝
+    flag: 新
+    color: "#4C7680"
+    kind: court
+    active: {from: "9-01", to: "23-10"}
+    leaders:
+      - {name: 王莽, title: 新皇帝, from: "9-01"}
+    capitals:
+      - {place: cn.changan, from: "9-01"}
+    kid: 王莽取代西漢，建立新朝。他改了田地、錢幣和官名，接著遇上大水和各地起兵。
+    sources: [漢書·王莽傳]
+    status: draft
+
+  - id: cn.liu-xuan
+    name: 更始政權
+    flag: 更
+    color: "#493878"
+    kind: court
+    active: {from: "23-02"}
+    leaders:
+      - {name: 劉玄, title: 更始帝, from: "23-02"}
+    capitals:
+      - {place: cn.wan, from: "23-02"}
+      - {place: cn.luoyang, from: "23-10"}
+      - {place: cn.changan, from: "24-02"}
+    kid: 綠林軍推劉玄當皇帝，想恢復漢朝。劉玄從宛、雒陽一路遷到長安。
+    sources: [後漢書·劉玄列傳, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.liu-penzi
+    name: 赤眉軍
+    flag: 赤
+    color: "#CF4F54"
+    kind: warlord
+    active: {from: "~18-06"}
+    leaders:
+      - {name: 樊崇, from: "~18-06"}
+      - {name: 劉盆子、樊崇, from: "25-06"}
+    capitals:
+      - {place: cn.zheng-huazhou, from: "25-06"}
+    kid: 樊崇等人在山東一帶起兵，後來以紅眉辨認同伴。進軍關中時，他們推少年劉盆子當皇帝。
+    sources: [後漢書·劉盆子列傳, 漢書·王莽傳]
+    status: draft
+
+  - id: cn.wei-xiao
+    name: 隗囂
+    flag: 隗
+    color: "#8467A4"
+    kind: warlord
+    active: {from: "~23-10", to: "~24-06"}
+    leaders:
+      - {name: 隗囂, from: "~23-10"}
+    capitals:
+      - {place: cn.ji-tianshui, from: "~23-10"}
+    kid: 隗囂在隴右集結部眾，反對王莽，後來帶人前往更始朝廷。
+    sources: [後漢書·隗囂列傳]
+    status: draft
+
+  - id: cn.gongsun-shu
+    name: 公孫述
+    flag: 成
+    color: "#267B6A"
+    kind: court
+    active: {from: "~23-11"}
+    identities:
+      - {from: "25-04", name: 成家, flag: 成}
+    leaders:
+      - {name: 公孫述, from: "~23-11"}
+      - {name: 公孫述, title: 成家皇帝, from: "25-04"}
+    capitals:
+      - {place: cn.chengdu, from: "~23-11"}
+    kid: 公孫述守住四川盆地，以成都為大本營，後來建立了叫「成家」的政權。
+    sources: [後漢書·公孫述列傳]
+    status: draft
+
+  - id: cn.liu-yong
+    name: 梁王劉永
+    flag: 梁
+    color: "#A24770"
+    kind: warlord
+    active: {from: "~24-02"}
+    leaders:
+      - {name: 劉永, title: 梁王, from: "~24-02"}
+    capitals:
+      - {place: cn.suiyang, from: "~24-02"}
+    kid: 劉永以睢陽為大本營，逐步收服附近城邑，後來與劉秀爭奪中原東部。
+    sources: [後漢書·劉永列傳]
+    status: draft
+
+  - id: cn.zhang-bu
+    name: 張步
+    flag: 張
+    color: "#467DAD"
+    kind: warlord
+    active: {from: "~23-11"}
+    leaders:
+      - {name: 張步, from: "~23-11"}
+    kid: 張步在琅邪一帶逐步召集人馬，後來在山東成為一股大勢力。
+    sources: [後漢書·張步列傳]
+    status: draft
+
+  - id: cn.dong-xian
+    name: 董憲
+    flag: 董
+    color: "#829347"
+    kind: warlord
+    active: {from: "~23-11"}
+    leaders:
+      - {name: 董憲, from: "~23-11"}
+    capitals:
+      - {place: cn.tan, from: "~24-06"}
+    kid: 董憲在東海郡集結人馬，後來和劉永互相幫忙。
+    sources: [後漢書·劉永列傳附董憲]
+    status: draft
+
+  - id: cn.li-xian
+    name: 李憲
+    flag: 李
+    color: "#C97B53"
+    kind: warlord
+    active: {from: "23-10"}
+    leaders:
+      - {name: 李憲, from: "23-10"}
+    capitals:
+      - {place: cn.shu-lujiang, from: "23-10"}
+    kid: 李憲在廬江擁有自己的隊伍。王莽垮台後，他控制了附近幾座城。
+    sources: [後漢書·李憲列傳]
+    status: draft
+
+  - id: cn.qin-feng
+    name: 秦豐
+    flag: 秦
+    color: "#617EA7"
+    kind: warlord
+    active: {from: "~23-10"}
+    leaders:
+      - {name: 秦豐, from: "~23-10"}
+    capitals:
+      - {place: cn.liqiu, from: "~23-10"}
+    kid: 秦豐在漢水邊的黎丘附近掌握多座城池。
+    sources: [後漢書·岑彭列傳]
+    status: draft
+
+  - id: cn.wang-lang
+    name: 王郎
+    flag: 趙
+    color: "#4D875A"
+    kind: warlord
+    active: {from: "23-12", to: "24-05"}
+    leaders:
+      - {name: 王郎, from: "23-12"}
+    capitals:
+      - {place: cn.handan, from: "23-12"}
+    kid: 王郎自稱是漢成帝的兒子，在邯鄲即位。劉秀後來攻下邯鄲。
+    sources: [後漢書·光武帝紀上, 資治通鑑·卷39]
+    status: draft

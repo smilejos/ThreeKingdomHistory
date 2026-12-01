@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Data, EventC } from '../lib/state';
-import { eraLabel, monthLabel, westernLabel } from '../lib/time';
+import { eraLabel, monthLabel, westernLabel, yearText } from '../lib/time';
 import { makeScale, makeTicks } from './timeScale';
 
 /** 兩側壓縮區事件點的最小間距（px）：重大事件點縮小後約 9px 寬 */
@@ -90,8 +90,8 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
     <div className="timeline">
       <div className="tl-controls">
         <div className="tl-date">
-          <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : westernLabel(t)}</div>
-          <div className="tl-month">{monthLabel(t)}{label && <span>　{westernLabel(t)}</span>}</div>
+          <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : westernLabel(t, data.eras)}</div>
+          <div className="tl-month">{monthLabel(t)}{label && <span>　{westernLabel(t, data.eras)}</span>}</div>
         </div>
         <div className="tl-buttons">
           <button className="btn-step" onClick={() => onStep(-1)} title="上一個事件">⏮</button>
@@ -121,7 +121,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
           <div className="tl-fill" style={{ width: `${pct(t)}%` }} />
           {ticks.map(({ y, ctx, label: showLabel }) => (
             <div key={y} className={`tl-tick${ctx ? ' ctx' : ''}`} style={{ left: `${pct(y * 12)}%` }}>
-              {showLabel && <span>{y}</span>}
+              {showLabel && <span>{yearText({ y, approx: false })}</span>}
             </div>
           ))}
           {data.events.map((e) => {

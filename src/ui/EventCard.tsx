@@ -17,9 +17,10 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
     const era = eraLabel(data.eras, event.t0, id);
     return p && era ? [`${identityAt(p, event.t0).flag ?? p.name}・${era.era}${era.year}`] : [];
   });
+  const month = monthLabel(event.t0, event.start);
   const date = globalEra
-    ? `${globalEra.era}${globalEra.year}${monthLabel(event.t0)}・${westernLabel(event.t0)}`
-    : `${westernLabel(event.t0)}${monthLabel(event.t0)}${eras.length ? `（${eras.join('、')}）` : ''}`;
+    ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
+    : `${westernLabel(event.t0, data.eras)}${month}${eras.length ? `（${eras.join('、')}）` : ''}`;
   const winner = event.winner && polity.get(event.winner);
   const isFight = event.type === 'battle' || event.type === 'siege';
 

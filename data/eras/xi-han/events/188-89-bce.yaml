@@ -1,0 +1,425 @@
+# 惠帝、高后、文景及武帝
+events:
+  - id: cn.-187-lu-empress
+    type: politics
+    title: 呂太后主持朝政
+    start: "-187-08"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [呂雉]}]
+    kid: 漢惠帝過世後，小皇帝年紀還很小，呂太后主持朝政。她把不少重要職位交給呂家人。
+    detail: 惠帝七年八月崩，高后稱制，自下一歲起以高后紀年。
+    sources: [漢書·惠帝紀, 漢書·高后紀, 史記·呂太后本紀]
+    status: draft
+
+  - id: cn.-179-emperor-wen
+    type: succession
+    title: 周勃等人迎立漢文帝
+    start: "-179-閏09"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉恆, 周勃, 陳平]}]
+    kid: 呂太后去世後，周勃和陳平等人控制京城，再請代王劉恆來做皇帝。他就是漢文帝。
+    detail: 《漢書·高后紀》與《史記·呂太后本紀》將誅諸呂繫於八月。《資治通鑑》卷13把迎代王入長安繫於後九月。正式即位亦見《漢書·文帝紀》。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.jinyang, [111.76, 36.86], cn.pingyang-hedong, cn.linjin-ford, [109.46, 34.50], cn.changan], label: 代王入長安}
+    sources: [漢書·高后紀, 漢書·文帝紀, 資治通鑑·卷13]
+    status: draft
+
+  - id: cn.-166-punishment
+    type: politics
+    title: 緹縈上書，文帝下令改刑
+    start: "-166-05"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉恆, 緹縈]}]
+    kid: 緹縈的父親要受傷害身體的刑罰。她寫信求皇帝給父親改過機會。文帝讀了，下令廢除幾種肉刑。
+    detail: 漢文帝十三年五月，詳《史記·扁鵲倉公列傳》。代用的杖刑仍很嚴厲，文帝的制度後由景帝再修。
+    sources: [漢書·文帝紀, 史記·扁鵲倉公列傳]
+    status: draft
+
+  - id: cn.-166-land-tax
+    type: politics
+    title: 文帝減免田租
+    start: "-166-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉恆]}]
+    kid: 種田的人原本得把一部分收成交給朝廷。文帝免收田租，後來景帝恢復徵收時，稅也比早先低。
+    detail: 文帝十三年六月除田租，景帝元年令民半出田租。《漢書·食貨志》概述為三十而稅一。
+    sources: [漢書·文帝紀, 漢書·景帝紀, 漢書·食貨志]
+    status: draft
+
+  - id: cn.-158-xiliu
+    type: story
+    title: 周亞夫守細柳營
+    start: "~-158-11"
+    place: cn.xiliu-camp
+    importance: 3
+    sides: [{polity: cn.han, leaders: [劉恆, 周亞夫]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
+    kid: 匈奴來到邊境，周亞夫到京城西邊守營。連文帝來看，守營的人也先問清楚才放行，文帝稱讚他帶兵有規矩。
+    detail: 文帝後六年冬，匈奴大入上郡、雲中。細柳營今址有多說，圖上取咸陽西南一帶示意。
+    sources: [漢書·文帝紀, 史記·絳侯周勃世家]
+    status: draft
+
+  - id: cn.-153-seven-kingdoms
+    type: battle
+    title: 吳楚七國起兵，睢陽守住了
+    start: "-153-01"
+    end: "-153-03"
+    place: cn.suiyang
+    importance: 1
+    sides: [{polity: cn.seven-kingdoms, leaders: [劉濞, 劉戊]}, {polity: cn.han, leaders: [周亞夫, 劉武, 竇嬰]}]
+    winner: cn.han
+    kid: 吳王找六個諸侯國一起起兵。梁王在睢陽擋住進攻，周亞夫繞開正面，截斷聯軍糧道。幾個月後戰事就平息了。
+    detail: 景帝前三年。梁國效忠漢廷。吳在長江下游及會稽部分區域，膠西以晚期高密附近的格子近似。周亞夫從藍田、武關繞往洛陽，進軍截糧。
+    routes:
+      - {polity: cn.seven-kingdoms, kind: march, path: [cn.guangling-city, [118.16, 33.46], cn.pengcheng, cn.suiyang], label: 吳楚攻梁}
+      - {polity: cn.han, kind: march, path: [cn.changan, cn.wuguan-yuanmen, cn.wuguan, [111.05, 34.05], cn.luoyang, [116.16, 34.12]], label: 周亞夫截糧}
+      - {polity: cn.han, kind: march, path: [cn.luoyang, cn.mengjin, cn.handan], label: 北路援軍}
+    sources: [漢書·景帝紀, 史記·吳王濞列傳, 史記·梁孝王世家]
+    status: draft
+
+  - id: cn.-140-wu
+    type: succession
+    title: 劉徹成為漢武帝
+    start: "-140-01"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉徹]}]
+    kid: 景帝去世後，年輕的劉徹成了皇帝。後來他派使者走遠路，也派軍隊到邊疆。
+    detail: 景帝後三年正月即位，翌年正月所在之年為建元元年。
+    sources: [漢書·景帝紀, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.-138-zhang-qian
+    type: migration
+    title: 張騫第一次出使西域
+    start: "~-138-06"
+    end: "~-125-06"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [張騫]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
+    kid: 張騫出發尋找大月氏。他被匈奴扣留多年，逃出後繼續走到遠方。回來時，他把沿路見到的國家告訴漢朝。
+    detail: 《大宛列傳》敘建元中出使，歷十三歲回漢。出發與歸抵月只作近似，沿途按大致廊道示意。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.changan, [107.15, 34.35], [105.73, 34.58], [104.22, 35.14], cn.longxi-frontier, [103.73, 36.08]], label: 初出隴西, start: "~-138-06", end: "~-138-09"}
+      - {polity: cn.han, kind: migration, path: [[99.8, 40.2], [91.0, 42.2], [81.8, 41.3], [74.70, 41.05], [72.08, 40.38], cn.yuezhi-daxia], label: 逃出後西行, start: "~-128-06", end: "~-127-06"}
+    sources: [史記·大宛列傳, 漢書·張騫李廣利傳]
+    status: draft
+
+  - id: cn.-137-dongou
+    type: migration
+    title: 東甌向漢朝求援，居民遷往江淮
+    start: "~-137-09"
+    place: cn.dongou
+    importance: 2
+    sides: [{polity: cn.han, leaders: [嚴助]}, {polity: cn.dongou, leaders: [東甌王]}, {polity: cn.minyue, leaders: [閩越王]}]
+    kid: 閩越派兵包圍東甌，東甌向漢朝求救。漢軍渡海來時，閩越退兵。東甌後來請漢朝把居民遷到江淮。
+    detail: 《史記·東越列傳》記建元三年。授兵出發與遷徙確日不詳，取秋季近似。會稽郡整體仍按吳縣與主要屬縣著色。
+    routes:
+      - {polity: cn.han, kind: naval, path: [[121.36, 30.31], [122.20, 29.85], [122.08, 28.95], [121.39, 28.01], [120.89, 27.99], cn.dongou], label: 由會稽渡海}
+    sources: [史記·東越列傳, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.-134-xiaolian
+    type: politics
+    title: 武帝請郡國推薦孝廉
+    start: "-134-11"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉徹]}]
+    kid: 武帝請各郡推舉被認為孝順又廉潔的人。推薦到了朝廷，地方的人也有機會做官。
+    detail: 元光元年冬十一月初令郡國舉孝廉各一人。另有元光元年五月策問賢良。
+    sources: [漢書·武帝紀, 漢書·董仲舒傳]
+    status: draft
+
+  - id: cn.-132-mayi
+    type: battle
+    title: 馬邑設伏，匈奴臨時撤退
+    start: "-132-06"
+    place: cn.mayi
+    importance: 2
+    sides: [{polity: cn.han, leaders: [聶壹, 王恢]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
+    kid: 漢軍想引匈奴進入馬邑。單于在路上發現情形不對，問出前面埋伏了軍隊，便轉身離開。
+    detail: 元光二年夏六月，埋伏未能接戰。路線借武州至馬邑山道表示。
+    routes:
+      - {polity: cn.xiongnu, kind: march, path: [[112.51, 40.83], [112.29, 39.98], cn.mayi], label: 向馬邑前進}
+      - {polity: cn.han, kind: march, path: [cn.mayi, [112.25, 39.54]], label: 漢軍設伏}
+    sources: [史記·匈奴列傳, 漢書·武帝紀, 資治通鑑·卷17]
+    status: draft
+
+  - id: cn.-128-wei-qing
+    type: battle
+    title: 衛青第一次出塞
+    start: "~-128-09"
+    place: cn.xiongnu-steppe
+    importance: 2
+    sides: [{polity: cn.han, leaders: [衛青]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
+    winner: cn.han
+    kid: 漢軍幾路出塞，遇到的情況各不相同。衛青從上谷走得很遠，突襲匈奴祭祀的一處地方。
+    detail: 元光六年擊匈奴。地圖標出蒙古後杭愛省的龍城候選遺址，同名祭祀地與衛青所至位置仍有爭議。箭頭只畫出上谷出塞的方向。
+    routes:
+      - {polity: cn.han, kind: raid, path: [[115.66, 40.38], [114.2, 41.65], [112.9, 43.3]], label: 上谷出塞}
+    sources: [史記·衛將軍驃騎列傳, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.-126-henan-land
+    type: battle
+    title: 衛青收取黃河河套一帶
+    start: "~-126-03"
+    place: cn.shuofang-seat
+    importance: 1
+    sides: [{polity: cn.han, leaders: [衛青, 李息]}, {polity: cn.xiongnu, leaders: [匈奴樓煩王, 白羊王]}]
+    winner: cn.han
+    kid: 衛青帶兵奪下黃河彎曲處的河南地。漢朝後來設朔方等郡，把百姓遷去種田，也沿河設防。
+    detail: 元朔二年春。衛青自雲中向西經高闕，朝廷收取河南地後命蘇建築朔方。事件標記取後來的朔方縣故城，箭頭示意入河套的進軍方向。
+    routes:
+      - {polity: cn.han, kind: march, path: [[111.15, 40.29], [109.99, 40.53], [108.62, 40.85], [107.37, 41.24], [107.01, 40.34]], label: 自雲中經高闕}
+    sources: [漢書·武帝紀, 史記·匈奴列傳, 史記·衛將軍驃騎列傳]
+    status: draft
+
+  - id: cn.-122-huainan-plot
+    type: politics
+    title: 淮南王、衡山王謀反案
+    start: "-122-11"
+    place: cn.shouchun
+    importance: 3
+    sides: [{polity: cn.han, leaders: [劉安, 劉賜, 劉徹]}]
+    kid: 淮南王劉安和衡山王劉賜都被查出曾準備反抗朝廷。事情曝光後，兩個王國被朝廷收回。
+    detail: 元狩元年冬十一月見於《武帝紀》，兩王先後死。史載多為謀畫與查辦，未見足以另畫郡級控制的全面交戰。
+    sources: [漢書·武帝紀, 史記·淮南衡山列傳]
+    status: draft
+
+  - id: cn.-120-hexi-rides
+    type: battle
+    title: 霍去病兩次出擊河西
+    start: "~-120-03"
+    end: "~-120-06"
+    place: cn.qilian
+    importance: 1
+    sides: [{polity: cn.han, leaders: [霍去病]}, {polity: cn.xiongnu, leaders: [渾邪王, 休屠王]}]
+    winner: cn.han
+    kid: 霍去病率騎兵沿著河西前進，兩次打到祁連山一帶。河西日後成為從中原去西域的重要走廊。
+    detail: 元狩二年春、夏兩次襲擊，月份作近似。《史記》所述出塞里程與若干山川定位有歧說，曲線按隴西、北地與河西山脈間連通路廊概畫。
+    routes:
+      - {polity: cn.han, kind: raid, path: [cn.longxi-frontier, [103.73, 36.08], [103.26, 36.73], [102.88, 37.19], [102.65, 37.93], cn.qilian], label: 春季沿河西, start: "~-120-03", end: "~-120-03"}
+      - {polity: cn.han, kind: raid, path: [cn.xiaoguan, [105.68, 37.48], [104.16, 39.22], [101.13, 41.96], [100.45, 39.03], cn.qilian], label: 夏季經居延, start: "~-120-06", end: "~-120-06"}
+    sources: [史記·衛將軍驃騎列傳, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.-120-hexi-surrender
+    type: surrender
+    title: 渾邪王帶部眾歸漢
+    start: "~-120-08"
+    place: cn.hexi-surrender
+    importance: 2
+    sides: [{polity: cn.han, leaders: [霍去病]}, {polity: cn.xiongnu, leaders: [渾邪王]}]
+    kid: 渾邪王帶著成千上萬的部眾歸附漢朝。漢朝為他們安排住處，又逐步在河西設郡。
+    detail: 元狩二年秋。史書記霍去病渡河接應，未記渡處，圖取蘭州一帶黃河示意。武威、酒泉、張掖、敦煌的置郡記年有歧說，圖以降附與後續屯戍表示控制轉移。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.longxi-frontier, [103.72, 35.76], [103.68, 36.08], cn.hexi-surrender], label: 渡河接應}
+    sources: [漢書·武帝紀, 史記·衛將軍驃騎列傳, 漢書·地理志]
+    status: draft
+
+  - id: cn.-118-mobei
+    type: battle
+    title: 衛青、霍去病越過大漠
+    start: "~-118-04"
+    end: "~-118-06"
+    place: cn.mobei
+    importance: 1
+    sides: [{polity: cn.han, leaders: [衛青, 霍去病]}, {polity: cn.xiongnu, leaders: [伊稚斜單于]}]
+    winner: cn.han
+    kid: 兩支漢軍越過沙漠，一支迎戰單于，另一支打到很遠的山地。匈奴大批人馬往更北方移動，漢軍也折損很多人馬。
+    detail: 元狩四年春夏，據《史記》分出定襄、代郡兩路。漠北戰地與狼居胥山地望有歧說，箭頭表示進軍方向。
+    routes:
+      - {polity: cn.han, kind: march, path: [[111.80, 40.42], [110.10, 43.10], [106.72, 44.53], cn.mobei], label: 衛青出定襄}
+      - {polity: cn.han, kind: march, path: [[114.3, 40.10], [113.6, 43.0], [111.6, 45.6], cn.langjuxu], label: 霍去病出代地}
+    sources: [史記·衛將軍驃騎列傳, 史記·匈奴列傳, 漢書·武帝紀]
+    status: draft
+
+  - id: cn.-117-wuzhu
+    type: politics
+    title: 漢朝鑄行五銖錢
+    start: "~-117-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉徹]}]
+    kid: 市面上原本有好幾種錢。漢朝開始鑄五銖錢，讓各地買賣時更容易認得同一種錢。
+    detail: 元狩五年始行五銖，月分待考。元鼎年間才收歸上林三官專鑄。
+    sources: [漢書·武帝紀, 漢書·食貨志]
+    status: draft
+
+  - id: cn.-114-wusun
+    type: alliance
+    title: 張騫再往西域，拜訪烏孫
+    start: "~-114-06"
+    end: "~-111-06"
+    place: cn.wusun
+    importance: 2
+    sides: [{polity: cn.han, leaders: [張騫]}]
+    kid: 張騫第二次往西走，拜訪烏孫，還派助手去其他國家。後來有些西域國家的使者也來到漢朝。
+    detail: 第二次通使常繫於元鼎初年，王庭位置有多說。路徑取河西和天山北麓大略方向。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.changan, cn.jiuquan-pass, cn.dunhuang-city, [87.80, 43.64], [80.42, 43.94], cn.wusun], label: 出使烏孫}
+    sources: [史記·大宛列傳, 漢書·張騫李廣利傳]
+    status: draft
+
+  - id: cn.-111-nanyue
+    type: siege
+    title: 漢軍攻入番禺，嶺南設郡
+    start: "-111-09"
+    end: "~-111-12"
+    place: cn.panyu
+    importance: 1
+    sides: [{polity: cn.han, leaders: [路博德, 楊僕]}, {polity: cn.nanyue, leaders: [呂嘉, 趙建德]}]
+    winner: cn.han
+    kid: 南越大臣呂嘉和漢朝決裂。漢軍從山道和水路進攻番禺，南越政權結束。朝廷開始在嶺南和更南方設郡。
+    detail: 《武帝紀》以元鼎五年秋出師、六年冬下番禺。冬季按十月歲首仍在 -111，十二月用作落點近似。海南兩郡另依《地理志》繫元封元年。
+    routes:
+      - {polity: cn.han, kind: naval, path: [cn.quanling, cn.lingqu, cn.guangxin, [112.42, 23.12], cn.panyu], label: 沿漓江及西江}
+      - {polity: cn.han, kind: march, path: [cn.nanchang, [115.36, 27.08], [114.93, 25.82], [114.30, 25.30], [114.30, 25.12]], label: 翻越大庾嶺, start: "-111-09", end: "-111-10"}
+      - {polity: cn.han, kind: naval, path: [[114.30, 25.12], [113.59, 24.82], [113.04, 23.69], [113.20, 23.05], cn.panyu], label: 沿北江入越, start: "-111-10", end: "~-111-12"}
+    sources: [漢書·武帝紀, 史記·南越列傳]
+    status: draft
+
+  - id: cn.-110-yelang
+    type: surrender
+    title: 夜郎與鄰近部落納入漢郡
+    start: "~-110-09"
+    place: cn.zangke-yelang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [唐蒙, 司馬相如]}, {polity: cn.yelang, leaders: [夜郎侯]}]
+    kid: 漢使從蜀地往南，去見夜郎和附近首領。後來漢軍進入且蘭一帶，設牂柯郡。夜郎侯接受漢朝冊封。
+    detail: 元鼎六年平且蘭、置牂柯。唐蒙、司馬相如早年出使，建郡為後續。夜郎受印之後仍有本地首領。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.chengdu, [104.62, 28.76], [104.51, 27.94], [103.72, 27.33], cn.zangke-yelang], label: 由蜀向南}
+    sources: [史記·西南夷列傳, 漢書·武帝紀, 漢書·西南夷兩粵朝鮮傳]
+    status: draft
+
+  - id: cn.-110-minyue
+    type: surrender
+    title: 東越政權結束
+    start: "-110-10"
+    place: cn.minyue-capital
+    importance: 2
+    sides: [{polity: cn.han, leaders: [楊僕, 韓說]}, {polity: cn.minyue, leaders: [餘善]}]
+    winner: cn.han
+    kid: 漢軍從幾個方向接近東越，東越王身邊的人轉而向漢投降。後來漢朝把不少居民遷往江淮一帶。
+    detail: 《武帝紀》記元封元年冬東越殺王降，按十月歲首取 -110-10；《史記·東越列傳》詳軍路。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.wu, [119.65, 29.07], [118.69, 28.42], cn.minyue-capital], label: 沿江南山路}
+    sources: [漢書·武帝紀, 史記·東越列傳]
+    status: draft
+
+  - id: cn.-109-hainan
+    type: founding
+    title: 漢朝在海南設兩郡
+    start: "~-109-06"
+    place: cn.hainan-haikou
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉徹]}]
+    kid: 漢朝的人從徐聞渡海到海南，設立儋耳和珠崖兩郡。島上原有許多聚落，朝廷在這裡的控制時強時弱。
+    detail: 《漢書·地理志》繫元封元年，月約取夏季。圖上兩塊按可靠度較低的治所點表示。
+    routes:
+      - {polity: cn.han, kind: naval, path: [[110.17, 20.25], [110.25, 20.11], cn.hainan-haikou], label: 渡過海峽}
+    sources: [漢書·地理志, 漢書·賈捐之傳]
+    status: draft
+
+  - id: cn.-108-dian
+    type: surrender
+    title: 滇王受印，漢置益州郡
+    start: "~-108-09"
+    place: cn.dian-wang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [郭昌, 衛廣]}, {polity: cn.dian, leaders: [滇王]}]
+    winner: cn.han
+    kid: 漢軍進入西南山地，滇王歸附漢朝。朝廷在滇池附近設益州郡，滇王仍能管領自己的部眾。
+    detail: 《武帝紀》繫元封二年秋與朝鮮用兵同段，月份取九月近似。石寨山出土滇王之印。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.chengdu, [103.77, 29.57], [104.60, 28.76], [103.72, 27.35], cn.dian-wang], label: 沿河谷入滇}
+    sources: [漢書·武帝紀, 史記·西南夷列傳]
+    status: draft
+
+  - id: cn.-108-korea
+    type: siege
+    title: 王險城失守，漢設朝鮮四郡
+    start: "~-108-09"
+    end: "~-107-06"
+    place: cn.wanggeom
+    importance: 1
+    sides: [{polity: cn.han, leaders: [楊僕, 荀彘]}, {polity: cn.weiman, leaders: [衛右渠]}]
+    winner: cn.han
+    kid: 漢軍一隊走陸路，一隊渡海，包圍朝鮮王都。城裡有人殺了國王，最後向漢投降。朝廷在這一帶設四郡。
+    detail: 元封二年秋出發、三年夏朝鮮降，月份取近似。玄菟後來內徙，臨屯、真番地望亦有歧說。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.xiangping, [124.36, 40.15], [125.22, 39.70], cn.wanggeom], label: 荀彘走陸路}
+      - {polity: cn.han, kind: naval, path: [[120.78, 37.82], [122.47, 38.44], [124.13, 38.60], cn.wanggeom], label: 楊僕渡海}
+    sources: [漢書·武帝紀, 史記·朝鮮列傳]
+    status: draft
+
+  - id: cn.-103-taichu
+    type: politics
+    title: 太初曆改用正月當歲首
+    start: "-103-05"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉徹, 司馬遷, 落下閎]}]
+    kid: 以前漢朝把十月當作一年的開始。武帝時，朝廷重新訂曆法，改用正月開始新的一年。
+    detail: 太初元年五月改曆，該年之前的十至十二月仍依舊歲首。制曆分工見《史記·曆書》與《漢書·律曆志》。
+    sources: [漢書·武帝紀, 史記·曆書, 漢書·律曆志]
+    status: draft
+
+  - id: cn.-103-dayuan
+    type: siege
+    title: 李廣利遠征大宛
+    start: "-103-08"
+    end: "~-100-02"
+    place: cn.dayuan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [李廣利]}]
+    kid: 漢軍遠行到大宛，希望得到那裡的好馬。第一次出兵沒有成功，之後隊伍再次出發，才帶馬回到漢朝。
+    detail: 《武帝紀》記太初元年八月遣軍、四年春獲馬。《史記》區分出好馬的貳師與漢軍最後包圍的大宛都城。圖以費爾干納盆地的貳師候選地表示遠征所向。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.dunhuang-city, cn.yumen-pass, cn.qiuci, [76.01, 39.47], [73.90, 39.70], cn.dayuan], label: 遠征大宛, start: "~-101-06", end: "~-100-02"}
+    sources: [漢書·武帝紀, 史記·大宛列傳]
+    status: draft
+
+  - id: cn.-90-witchcraft
+    type: battle
+    title: 巫蠱案引發長安兵變
+    start: "-90-07"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉據, 江充, 劉徹]}]
+    kid: 有人告發朝裡有人用法術害皇帝，事情越查越大。太子劉據起兵自保，長安爆發打鬥。太子出逃，後來去世。
+    detail: 征和二年七月。《漢書·武五子傳》載太子與丞相劉屈氂軍交手。路線以長安城內、城門和出逃方向示意。
+    routes:
+      - {polity: cn.han, kind: retreat, path: [cn.changan, [108.98, 34.26], [109.76, 34.50], [110.25, 34.56], cn.huxian], label: 出逃方向}
+    sources: [漢書·武帝紀, 漢書·武五子傳, 資治通鑑·卷22]
+    status: draft
+
+  - id: cn.-90-shiji
+    type: story
+    title: 司馬遷寫成《史記》
+    start: "~-90-12"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [司馬遷]}]
+    kid: 司馬遷讀舊書、走訪各地，把許多人物和大事寫進《史記》。我們今天知道楚漢相爭的很多故事，就靠這本書留下來。
+    detail: 《報任安書》與《太史公自序》可見寫作過程，成書確年、確月都有歧說，約繫征和二年後。
+    sources: [司馬遷·報任安書, 史記·太史公自序, 漢書·司馬遷傳]
+    status: draft
+
+  - id: cn.-88-luntai
+    type: politics
+    title: 武帝下詔停止新開輪臺屯田
+    start: "~-88-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉徹, 桑弘羊]}]
+    kid: 有人建議在很遠的輪臺開田駐軍。武帝想到百姓已經很辛苦，決定不派人去開新田。
+    detail: 輪臺詔常繫征和四年，確月待考。《西域傳》把詔書接在李廣利降匈奴後敘述。
+    sources: [漢書·西域傳上, 資治通鑑·卷22]
+    status: draft

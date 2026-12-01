@@ -1,0 +1,371 @@
+# 楚漢相爭與漢初（天文紀年）
+events:
+  - id: cn.-205-fief
+    type: founding
+    title: 項羽分封，劉邦成為漢王
+    start: "-205-02"
+    place: cn.hongmen-guba
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉邦]}, {polity: cn.xiang-yu, leaders: [項羽]}]
+    kid: 秦朝倒了。項羽分配地盤，把劉邦派去巴、蜀和漢中。在那之前，兩人曾在鴻門宴上險些翻臉。
+    detail: 分封在漢元年二月，諸侯四月就國。卡片以鴻門為分封前戲下會合區的地標。鴻門宴在漢元年十二月，即 -206-12。
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-205-nanzheng
+    type: migration
+    title: 劉邦翻過秦嶺，到南鄭就國
+    start: "-205-04"
+    place: cn.nanzheng
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦, 張良]}]
+    kid: 劉邦帶著隊伍翻山，到新封地南鄭。張良勸他燒掉身後的棧道，防追兵，也讓項羽以為漢軍不會打回來。
+    detail: 《漢書》記從杜南入蝕中、至褒中送張良。蝕中路線及所燒棧道位置未定。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.du, [108.67, 33.62], cn.baozhong, cn.nanzheng], label: 赴漢中}
+    sources: [漢書·高帝紀上, 史記·留侯世家]
+    status: draft
+
+  - id: cn.-205-han-xin
+    type: politics
+    title: 蕭何推薦韓信當大將
+    start: "~-205-04"
+    place: cn.nanzheng
+    importance: 2
+    sides: [{polity: cn.han, leaders: [韓信, 蕭何]}]
+    kid: 韓信原本想離開，蕭何趕去請他回來，向劉邦推薦他。劉邦請韓信當大將，商量怎麼打回關中。
+    detail: 《漢書》與《史記》皆繫於抵南鄭後、出兵三秦前，確日不詳。
+    sources: [漢書·高帝紀上, 史記·淮陰侯列傳]
+    status: draft
+
+  - id: cn.-205-three-qin
+    type: battle
+    title: 漢軍從陳倉打回關中
+    start: "-205-05"
+    end: "-205-08"
+    place: cn.chencang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉邦, 韓信]}, {polity: cn.zhang-han, leaders: [章邯]}, {polity: cn.sima-xin, leaders: [司馬欣]}, {polity: cn.dong-yi, leaders: [董翳]}]
+    winner: cn.han
+    kid: 劉邦聽韓信的計畫，走山道出陳倉。章邯連敗，退守廢丘。漢軍拿下關中大部，有了向東出兵的基地。
+    detail: 按《漢書·高帝紀》五月從故道出襲雍，八月塞、翟王降。《史記·高祖本紀》從八月敘還定三秦。廢丘到次年六月才失守。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.nanzheng, cn.hechi, cn.sanguan, cn.chencang], label: 漢軍出陳倉, start: "-205-05", end: "-205-05"}
+      - {polity: cn.zhang-han, kind: retreat, path: [cn.chencang, cn.haozhi, cn.feiqiu], label: 章邯退守, start: "-205-05", end: "-205-05"}
+    sources: [漢書·高帝紀上, 史記·高祖本紀, 史記·淮陰侯列傳]
+    status: draft
+
+  - id: cn.-205-tian-rong
+    type: battle
+    title: 田榮在齊地起兵
+    start: "~-205-06"
+    place: cn.linzi
+    importance: 2
+    sides: [{polity: cn.tian-rong, leaders: [田榮]}, {polity: cn.xiang-yu, leaders: [田都]}]
+    winner: cn.tian-rong
+    kid: 田榮不服項羽派來的齊王，帶兵把他趕走，接著掌握三個齊地封國。項羽不得不回頭處理齊地。
+    detail: 田都與濟北、膠東諸王為分封各方。全齊合一的時段取六月近似。
+    routes:
+      - {polity: cn.tian-rong, kind: march, path: [[118.30, 37.00], cn.linzi], label: 趕走田都}
+    sources: [漢書·高帝紀上, 史記·田儋列傳]
+    status: draft
+
+  - id: cn.-205-zhi-di
+    type: death
+    title: 義帝在郴地遇害
+    start: "-205-10"
+    place: cn.chen-guiyang
+    importance: 2
+    sides: [{polity: cn.xiang-yu, leaders: [項羽]}, {polity: cn.ying-bu, leaders: [英布]}]
+    kid: 項羽先尊楚懷王為義帝，接著把他送往南方。義帝遇害後，劉邦後來拿這件事號召諸侯一同討伐項羽。
+    detail: 《漢書》繫漢二年十月，指義帝死於郴。取漢郴縣所對應的今地作近似。
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-204-river-crossings
+    type: battle
+    title: 劉邦過黃河，拿下河內
+    start: "-204-03"
+    place: cn.chaoge
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦], team: 1}, {polity: cn.wei-bao, leaders: [魏豹], team: 1}]
+    winner: cn.han
+    kid: 劉邦過黃河跟魏豹合兵，拿下殷王的地盤，又南渡黃河到雒陽。打彭城前，漢軍先打通了東進的路。
+    detail: 臨晉渡、修武和平陰津見《漢書》。魏豹此時隨行，殷王司馬卬是被攻者。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.linjin-ford, cn.anyi, cn.chaoge, cn.xiuwu, cn.pingyin-ford, cn.luoyang], label: 過河取河內}
+    sources: [漢書·高帝紀上, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.-204-pengcheng
+    type: battle
+    title: 項羽回師，反攻彭城
+    start: "-204-04"
+    place: cn.pengcheng
+    importance: 1
+    sides: [{polity: cn.xiang-yu, leaders: [項羽]}, {polity: cn.han, leaders: [劉邦]}]
+    winner: cn.xiang-yu
+    kid: 漢軍先進了彭城。項羽從齊地趕回來，從西面反攻。劉邦帶著少數人逃走，先前跟隨他的諸侯也散了。
+    detail: 《漢書》記項羽由魯出胡陵、至蕭，交戰延至靈璧東睢水。河道及戰地只能近似。
+    routes:
+      - {polity: cn.xiang-yu, kind: raid, path: [[117.0, 35.59], cn.hu-ling, cn.xiao-pei, cn.pengcheng, cn.lingbi-sui], label: 從西面反攻}
+      - {polity: cn.han, kind: retreat, path: [cn.pengcheng, cn.xiaopei, cn.xiayi-liang], label: 漢軍西退}
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-204-feiqiu
+    type: siege
+    title: 廢丘失守，關中平定
+    start: "-204-06"
+    place: cn.feiqiu
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦]}, {polity: cn.zhang-han, leaders: [章邯]}]
+    winner: cn.han
+    kid: 章邯在廢丘守了很久。漢軍引水攻城，廢丘終於投降。劉邦往東打仗時，背後的關中更安穩了。
+    detail: 《漢書》記櫟陽立太子、廢丘降並列在漢二年六月。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.yueyang, [108.83, 34.37], cn.feiqiu], label: 合圍廢丘}
+    sources: [漢書·高帝紀上, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.-204-wei-bao
+    type: battle
+    title: 韓信渡黃河，打下魏豹地盤
+    start: "-204-08"
+    end: "-204-09"
+    place: cn.anyi
+    importance: 2
+    sides: [{polity: cn.han, leaders: [韓信, 曹參, 灌嬰]}, {polity: cn.wei-bao, leaders: [魏豹]}]
+    winner: cn.han
+    kid: 魏豹封住渡口，以為漢軍過不來。韓信讓人假裝在臨晉準備渡河，自己從上游渡過去，直奔安邑。
+    detail: 《史記·淮陰侯列傳》記從夏陽以木罌缻渡軍，路線以韓城南側黃河示意。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.linjin-ford, [110.23, 35.18], [110.47, 35.45], cn.fenyin, cn.anyi], label: 從上游渡河}
+    sources: [漢書·高帝紀上, 史記·淮陰侯列傳]
+    status: draft
+
+  - id: cn.-204-jingxing
+    type: battle
+    title: 韓信在井陘背水迎戰
+    start: "-204-10"
+    place: cn.jingxing-camp
+    importance: 1
+    sides: [{polity: cn.han, leaders: [韓信, 張耳]}, {polity: cn.zhao-xie, leaders: [趙歇, 陳餘]}]
+    winner: cn.han
+    kid: 韓信一面讓士兵背靠河水迎敵，一面派騎兵繞去換掉趙軍營裡的旗。趙軍回頭一看大營變了，隊伍一下亂了。
+    detail: 《史記·淮陰侯列傳》記背水佈陣、輕騎拔趙旗。戰地依《畿輔通志》取微水附近的綿蔓河谷，換旗路線以河谷北側山地示意。
+    routes:
+      - {polity: cn.han, kind: march, path: [[113.73, 37.94], [113.92, 37.98], cn.jingxing, cn.jingxing-camp], label: 穿過井陘}
+      - {polity: cn.han, kind: raid, path: [cn.jingxing, [114.12, 38.08], cn.jingxing-camp], label: 輕騎換旗}
+      - {polity: cn.zhao-xie, kind: march, path: [cn.zhending, cn.jingxing-camp]}
+    sources: [漢書·高帝紀上, 史記·淮陰侯列傳]
+    status: draft
+
+  - id: cn.-204-ying-bu-defects
+    type: alliance
+    title: 英布從西楚轉向漢軍
+    start: "-204-12"
+    place: cn.shouchun
+    importance: 2
+    sides: [{polity: cn.han, leaders: [隨何]}, {polity: cn.ying-bu, leaders: [英布]}, {polity: cn.xiang-yu, leaders: [龍且]}]
+    kid: 劉邦派隨何去見英布，說服他轉向漢軍。項羽派兵來打，英布失去原來的據點，帶著部下投奔劉邦。
+    detail: 《漢書》記漢三年十二月英布與隨何間行歸漢，當月地方實際交接以其失守近似。
+    routes:
+      - {polity: cn.ying-bu, kind: retreat, path: [cn.shouchun, [115.74, 33.01], [114.47, 34.32], cn.xingyang], label: 英布去投漢}
+    sources: [漢書·高帝紀上, 史記·黥布列傳]
+    status: draft
+
+  - id: cn.-203-xingyang
+    type: siege
+    title: 項羽圍滎陽，紀信掩護劉邦離開
+    start: "-203-04"
+    end: "-203-06"
+    place: cn.xingyang
+    importance: 2
+    sides: [{polity: cn.xiang-yu, leaders: [項羽]}, {polity: cn.han, leaders: [劉邦, 紀信]}]
+    winner: cn.xiang-yu
+    kid: 楚軍切斷糧道，包圍滎陽。紀信冒充劉邦到城東，真正的劉邦趁機從西門離開。滎陽最後仍被楚軍攻下。
+    detail: 圍城始於漢三年四月，五月出走，六月陷城。交戰限在滎陽及成皋一帶，色塊以河南郡近似。
+    routes:
+      - {polity: cn.xiang-yu, kind: march, path: [cn.suiyang, cn.aocang, cn.xingyang], label: 攻斷糧道, start: "-203-04", end: "-203-04"}
+      - {polity: cn.han, kind: retreat, path: [cn.xingyang, cn.hulao, cn.hangu-qin, cn.wuguan, cn.wan], label: 漢軍轉往宛, start: "-203-05", end: "-203-05"}
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-203-chenggao
+    type: battle
+    title: 漢軍搶回成皋和敖倉
+    start: "-203-10"
+    place: cn.hulao
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦]}, {polity: cn.xiang-yu, leaders: [曹咎]}]
+    winner: cn.han
+    kid: 項羽到東邊迎戰彭越。留守的曹咎走出關口，漢軍打敗楚軍，拿回成皋，也取回敖倉的糧食。
+    detail: 漢四年十月曹咎在汜水戰敗。此處汜水在成皋附近，與即位的山東汜水不同。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.xiuwu, [113.26, 34.98], cn.hulao, cn.aocang], label: 取回成皋}
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-203-qi
+    type: battle
+    title: 韓信攻齊，在濰水擊敗楚援軍
+    start: "-203-10"
+    end: "-203-11"
+    place: cn.weishui-qi
+    importance: 2
+    sides: [{polity: cn.han, leaders: [韓信, 灌嬰], team: 1}, {polity: cn.tian-rong, leaders: [田廣], team: 2}, {polity: cn.xiang-yu, leaders: [龍且], team: 2}]
+    winner: cn.han
+    kid: 齊王剛同意與漢朝和談，韓信就帶兵進攻。項羽派龍且來救，龍且趕到濰水，又被韓信打敗。
+    detail: 戰地以高密西濰河沿岸近似。《淮陰侯列傳》有壅水之說，實際河道和渡口待考。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.pingyuan, cn.lishancheng, cn.linzi, [119.22, 36.68], cn.weishui-qi], label: 漢軍入齊}
+      - {polity: cn.xiang-yu, kind: march, path: [cn.pengcheng, [118.83, 35.59], [119.40, 36.00], cn.weishui-qi], label: 楚軍援齊}
+    sources: [漢書·高帝紀上, 史記·淮陰侯列傳]
+    status: draft
+
+  - id: cn.-202-honggou
+    type: alliance
+    title: 楚漢約定用鴻溝分界
+    start: "-202-09"
+    place: cn.guangwu-xingyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦]}, {polity: cn.xiang-yu, leaders: [項羽]}]
+    kid: 打了多年，楚漢雙方約定以鴻溝分地。項羽交還劉邦的家人，帶兵向東。後來漢軍又追了上去。
+    detail: 《漢書》以漢四年秋敘和約，九月據《資治通鑑》卷11。鴻溝為水道系統，地點借廣武對峙地。
+    sources: [漢書·高帝紀上, 史記·項羽本紀, 資治通鑑·卷11]
+    status: draft
+
+  - id: cn.-202-guling
+    type: battle
+    title: 劉邦追楚，到固陵受挫
+    start: "-202-10"
+    place: cn.guling
+    importance: 2
+    sides: [{polity: cn.xiang-yu, leaders: [項羽]}, {polity: cn.han, leaders: [劉邦]}]
+    winner: cn.xiang-yu
+    kid: 劉邦到固陵時，約好的援軍還沒到，項羽打敗了追兵。劉邦與張良商量，重新找韓信、彭越來合兵。
+    detail: 《漢書》繫漢五年冬十月。依《史記·項羽本紀》所記陽夏南，取今太康縣南、淮陽西北一帶。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.guangwu-xingyang, cn.chenliu, cn.guling], label: 追擊楚軍}
+      - {polity: cn.xiang-yu, kind: raid, path: [cn.yangxia, cn.guling], label: 楚軍回擊}
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-202-gaixia
+    type: battle
+    title: 楚軍困在垓下，項羽兵敗
+    start: "-202-12"
+    place: cn.gaixia
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉邦, 韓信, 彭越, 英布]}, {polity: cn.xiang-yu, leaders: [項羽]}]
+    winner: cn.han
+    kid: 韓信等隊伍終於會合，把楚軍圍在垓下。夜裡四周都是楚歌，項羽帶人突圍，楚軍失去主力。
+    detail: 《漢書》繫漢五年十二月，按十月歲首寫 -202-12。《漢書》記東城；《史記·項羽本紀》敘至烏江。退路依《史記》概畫，垓下及東城定位有異說。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.guling, [115.79, 33.86], [116.55, 33.28], cn.gaixia], label: 漢軍合圍}
+      - {polity: cn.han, kind: march, path: [cn.linzi, [118.52, 35.52], [117.50, 34.43], cn.gaixia], label: 韓信南下}
+      - {polity: cn.xiang-yu, kind: retreat, path: [cn.gaixia, [117.91, 32.95], [117.74, 32.49], cn.wujiang-he], label: 楚軍突圍}
+    sources: [漢書·高帝紀上, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.-201-emperor
+    type: founding
+    title: 劉邦在汜水之陽即皇帝位
+    start: "-201-02"
+    place: cn.fanshui
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉邦, 張良, 蕭何]}]
+    kid: 楚漢相爭結束後，諸侯擁立劉邦做皇帝。漢朝把郡縣與諸侯王國放在同一套制度下。
+    detail: 《漢書·高帝紀》記二月甲午即位。《定陶縣志》將即位壇繫於定陶西北的官堌堆，圖上依此標記。
+    sources: [漢書·高帝紀上, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.-201-changan
+    type: politics
+    title: 劉邦把朝廷搬進關中
+    start: "-201-05"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦, 婁敬, 張良]}]
+    kid: 劉邦原本住在雒陽。張良和婁敬說，關中有山河保護，又有地方種糧。劉邦決定把國都放在關中。
+    detail: 《漢書》繫五月先都關中，長樂宮及未央宮隨後建成，圖上從決定定都起顯示長安。
+    routes:
+      - {polity: cn.han, kind: migration, path: [cn.luoyang, cn.hangu-qin, cn.changan], label: 遷往關中}
+    sources: [漢書·高帝紀上, 史記·留侯世家, 史記·劉敬叔孫通列傳]
+    status: draft
+
+  - id: cn.-200-baideng
+    type: battle
+    title: 劉邦在白登被匈奴包圍
+    start: "~-200-10"
+    place: cn.baideng
+    importance: 1
+    sides: [{polity: cn.xiongnu, leaders: [冒頓]}, {polity: cn.han, leaders: [劉邦]}]
+    kid: 劉邦追到平城附近，被冒頓帶領的匈奴騎兵圍在白登。被圍七天後，他終於能撤出。漢朝後來和匈奴談和。
+    detail: 《通鑑》繫高帝七年冬，敘事在十月條之後，圍城確月待考，《史記·匈奴列傳》載被圍七日。解圍細節諸說有異。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.jinyang, cn.mayi, cn.pingcheng-han, cn.baideng], label: 漢軍北上}
+      - {polity: cn.xiongnu, kind: march, path: [[113.62, 41.28], [113.27, 40.33], cn.baideng], label: 騎兵包圍}
+    sources: [史記·匈奴列傳, 漢書·高帝紀下, 資治通鑑·卷11]
+    status: draft
+
+  - id: cn.-196-chen-xi
+    type: battle
+    title: 陳豨在代地起兵
+    start: "-196-08"
+    end: "-195-10"
+    place: cn.mayi
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦, 周勃, 樊噲]}, {polity: cn.chen-xi, leaders: [陳豨]}]
+    winner: cn.han
+    kid: 代地的陳豨帶兵反抗漢朝。劉邦到邯鄲，其他漢軍從太原進入代地，各路部隊陸續拿回城池。
+    detail: 陳豨主要控制代地及趙國北部幾處重鎮，趙國大部未隨反。樊噲最後於當城斬陳豨，取高帝十二年冬十月。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.jinyang, cn.mayi, [114.20, 40.10]], label: 太原入代, start: "-196-10", end: "-196-11"}
+      - {polity: cn.han, kind: march, path: [cn.handan, cn.dongyuan, cn.quni], label: 走趙地北上, start: "-196-09", end: "-196-11"}
+    sources: [漢書·高帝紀上, 史記·高祖本紀, 史記·韓信盧綰列傳]
+    status: draft
+
+  - id: cn.-195-lu-jia
+    type: alliance
+    title: 陸賈到番禺會趙佗
+    start: "~-195-06"
+    place: cn.panyu
+    importance: 2
+    sides: [{polity: cn.han, leaders: [陸賈]}, {polity: cn.nanyue, leaders: [趙佗]}]
+    kid: 漢使陸賈到南越見趙佗。趙佗接受南越王的封號，兩邊暫時維持和平。
+    detail: 漢高帝十一年的冊封見《史記·南越列傳》，月份待考。受封後南越仍自行治理。
+    sources: [史記·南越列傳, 漢書·兩粵朝鮮列傳]
+    status: draft
+
+  - id: cn.-195-ying-bu
+    type: battle
+    title: 英布在淮南起兵
+    start: "-195-07"
+    end: "-195-10"
+    place: cn.huizhui
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦]}, {polity: cn.ying-bu, leaders: [英布]}]
+    winner: cn.han
+    kid: 英布起兵後向東進入荊王的地盤，再越過淮河。劉邦親自出戰，漢軍取勝。英布逃向江南，兵馬也散了。
+    detail: 《史記》記會甀會戰及逃往鄱陽。淮南王國以九江、六安近似，向東攻下的荊地僅以廣陵示意。
+    routes:
+      - {polity: cn.ying-bu, kind: march, path: [cn.shouchun, [117.75, 32.96], cn.guangling-city], label: 英布東進, start: "-195-07", end: "-195-07"}
+      - {polity: cn.han, kind: march, path: [cn.luoyang, cn.chenliu, [116.00, 33.89], cn.huizhui], label: 漢軍南下, start: "-195-08", end: "-195-10"}
+      - {polity: cn.ying-bu, kind: retreat, path: [cn.huizhui, [117.88, 32.90], [117.20, 30.58], cn.poyang-han], label: 英布南逃, start: "-195-10", end: "-195-10"}
+    sources: [漢書·高帝紀上, 史記·黥布列傳]
+    status: draft
+
+  - id: cn.-194-gao-death
+    type: succession
+    title: 劉邦去世，劉盈接位
+    start: "-194-04"
+    end: "-194-05"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉邦, 劉盈, 呂雉]}]
+    kid: 劉邦去世後，他的兒子劉盈成為漢惠帝。劉盈還很年輕，母親呂雉在朝廷裡很有影響力。
+    detail: 高帝十二年四月崩，五月葬、太子即位。翌年正月所在之年紀惠帝元年，從此前十月起算。
+    sources: [漢書·高帝紀下, 漢書·惠帝紀]
+    status: draft

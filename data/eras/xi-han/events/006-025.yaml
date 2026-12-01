@@ -1,0 +1,189 @@
+# 王莽新朝、更始與劉秀
+events:
+  - id: cn.6-regency
+    type: politics
+    title: 王莽以攝皇帝身分管理朝廷
+    start: "6-03"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉嬰, 王莽]}]
+    kid: 平帝去世後，朝廷選了還很小的劉嬰當繼承人。王莽以「攝皇帝」的身分代管，卻已經能發號施令。
+    detail: 居攝元年三月立劉嬰為皇太子，號孺子。王莽稱攝皇帝，劉嬰未正式即位。
+    sources: [漢書·平帝紀, 漢書·王莽傳上]
+    status: draft
+
+  - id: cn.9-xin
+    type: founding
+    title: 王莽建立新朝
+    start: "9-01"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.wang-mang, leaders: [王莽]}, {polity: cn.han, leaders: [劉嬰]}]
+    kid: 王莽把漢朝改成新朝，自己當皇帝。他想用很多新規則來改變生活，從怎樣分田到用什麼錢都管。
+    detail: 《王莽傳》繫始建國元年正月朔，舊漢曆視作初始元年十二月朔。用新朝本紀的月份記這次正式改朝。
+    sources: [漢書·王莽傳上, 漢書·王莽傳中]
+    status: draft
+
+  - id: cn.9-wang-tian
+    type: politics
+    title: 王莽推行王田等新規定
+    start: "~9-06"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.wang-mang, leaders: [王莽]}]
+    kid: 王莽想限制大地主買更多田，也想改變人口買賣。新規定推行起來很困難，過了幾年又放寬。
+    detail: 始建國元年改田為王田、奴婢為私屬，禁買賣；始建國四年解禁。頒令確月暫用推估。
+    sources: [漢書·王莽傳中, 漢書·食貨志]
+    status: draft
+
+  - id: cn.11-yellow-river-flood
+    type: story
+    title: 黃河決口，農田和聚落被淹
+    start: "~11-07"
+    place: cn.puyang
+    importance: 2
+    sides: [{polity: cn.wang-mang, leaders: [王莽]}]
+    kid: 黃河沖破堤岸，把水引進農田和聚落。許多人得離開家鄉。天災和其他困難加在一起，地方更不安定。
+    detail: 《王莽傳》記始建國三年黃河決魏郡，泛清河以東數郡。用濮陽作下游附近地標，月份依夏秋汛期近似。現代底圖河道與當時不同。
+    sources: [漢書·王莽傳中, 漢書·溝洫志]
+    status: draft
+
+  - id: cn.17-lulin
+    type: politics
+    title: 缺糧的人聚到綠林山
+    start: "~17-06"
+    place: cn.lulin-hill
+    importance: 2
+    sides: [{polity: cn.wang-mang, leaders: [王莽]}]
+    kid: 鬧饑荒時，許多人找不到足夠的糧食。王匡、王鳳等人帶著隊伍聚在綠林山，後來成了反抗新朝的力量。
+    detail: 《後漢書·劉玄列傳》繫天鳳四年。綠林初期仍以山地營聚為主，直到擁立更始、攻入郡治才進入郡級著色。
+    sources: [後漢書·劉玄列傳, 漢書·王莽傳下]
+    status: draft
+
+  - id: cn.18-red-eyebrows
+    type: politics
+    title: 樊崇在山東一帶起兵
+    start: "~18-06"
+    place: cn.ju-county
+    importance: 2
+    sides: [{polity: cn.liu-penzi, leaders: [樊崇]}, {polity: cn.wang-mang, leaders: [王莽]}]
+    kid: 遇到饑荒時，樊崇在莒附近集結人馬。隊伍後來把眉毛染紅，方便自己人互相辨認，就被叫做赤眉軍。
+    detail: 《後漢書·劉盆子列傳》繫樊崇天鳳五年起兵，《漢書》以地皇元年敘赤眉聚起。起兵月待考，染眉在後來臨戰以前。
+    sources: [後漢書·劉盆子列傳, 漢書·王莽傳下]
+    status: draft
+
+  - id: cn.23-gengshi
+    type: founding
+    title: 綠林各軍推劉玄當皇帝
+    start: "23-02"
+    place: cn.wan
+    importance: 1
+    sides: [{polity: cn.liu-xuan, leaders: [劉玄, 王匡, 王鳳]}, {polity: cn.han, leaders: [劉縯, 劉秀]}]
+    kid: 綠林各軍推劉玄做皇帝。他們想恢復漢朝。參加起兵的劉秀和哥哥劉縯，也成了更始政權的將領。
+    detail: 更始元年二月即位於淯水上。當時宛城尚未攻下，以宛南淯水戰區近似，五月才把南陽改色。
+    sources: [後漢書·劉玄列傳, 後漢書·光武帝紀上, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.23-kunyang
+    type: battle
+    title: 昆陽守軍反敗為勝
+    start: "23-05"
+    end: "23-06"
+    place: cn.kunyang
+    importance: 1
+    sides: [{polity: cn.liu-xuan, leaders: [劉秀, 王鳳, 王常]}, {polity: cn.wang-mang, leaders: [王邑, 王尋]}]
+    winner: cn.liu-xuan
+    kid: 新朝的大軍包圍昆陽。劉秀出城找援軍，帶人打回城邊。城裡的守軍也一起出擊，新朝大軍很快亂了陣腳。
+    detail: 更始元年五月圍昆陽，六月決戰。劉秀至定陵、郾徵兵。新軍人數史載有差，卡片採大軍概稱。
+    routes:
+      - {polity: cn.liu-xuan, kind: retreat, path: [cn.kunyang, cn.dingling-yingchuan, cn.yan-yingchuan], label: 出城徵援, start: "23-05", end: "23-05"}
+      - {polity: cn.liu-xuan, kind: raid, path: [cn.yan-yingchuan, cn.dingling-yingchuan, cn.kunyang], label: 援軍解圍, start: "23-06", end: "23-06"}
+      - {polity: cn.wang-mang, kind: march, path: [cn.luoyang, [113.17, 34.42], cn.changshe, cn.kunyang], label: 新軍南下, start: "23-05", end: "23-05"}
+    sources: [後漢書·光武帝紀上, 漢書·王莽傳下, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.23-changan-falls
+    type: siege
+    title: 更始軍進長安，新朝結束
+    start: "23-09"
+    end: "23-10"
+    place: cn.changan
+    importance: 1
+    sides: [{polity: cn.liu-xuan, leaders: [申屠建, 李松]}, {polity: cn.wang-mang, leaders: [王莽]}]
+    winner: cn.liu-xuan
+    kid: 更始軍打進關中，長安城內也有人響應。王莽在城中被殺，新朝結束。可是各地的軍隊還在爭誰來當家。
+    detail: 《王莽傳》載十月朔入長安，三日王莽死。《通鑑》及《後漢書》循漢曆繫九月攻入，圖上留九月至十月表攻城與接管。
+    routes:
+      - {polity: cn.liu-xuan, kind: march, path: [cn.wan, cn.wuguan, [109.73, 34.00], cn.wuguan-yuanmen, cn.du, cn.changan], label: 自武關入關}
+    sources: [漢書·王莽傳下, 後漢書·劉玄列傳, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.23-wang-lang
+    type: siege
+    title: 王郎在邯鄲自立，劉秀攻下城
+    start: "23-12"
+    end: "24-05"
+    place: cn.handan
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉秀, 鄧禹, 耿弇]}, {polity: cn.wang-lang, leaders: [王郎, 劉林]}]
+    winner: cn.han
+    kid: 王郎自稱是漢朝皇子，在邯鄲當上皇帝。劉秀找來河北各地的支持者，帶兵圍城，最後拿下邯鄲。
+    detail: 劉秀使河北仍領更始官號，攻邯鄲時借其後來的漢旗標示部隊。邯鄲五月破。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.ji-yan, cn.zhuo, [115.47, 38.85], cn.hao, cn.handan], label: 從河北南下, start: "24-04", end: "24-05"}
+    sources: [後漢書·光武帝紀上, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.24-gengshi-capital
+    type: migration
+    title: 更始帝從雒陽遷到長安
+    start: "24-02"
+    place: cn.changan
+    importance: 2
+    sides: [{polity: cn.liu-xuan, leaders: [劉玄]}]
+    kid: 劉玄在宛起家，接著到雒陽。奪下長安後，他把朝廷搬進先前的漢朝首都。
+    detail: 更始二年二月自雒陽至長安，部隊沿關中東口通道示意。
+    routes:
+      - {polity: cn.liu-xuan, kind: migration, path: [cn.luoyang, cn.hangu, cn.changan], label: 更始帝入關}
+    sources: [後漢書·劉玄列傳, 資治通鑑·卷39]
+    status: draft
+
+  - id: cn.24-chimei-west
+    type: migration
+    title: 赤眉分兩路往關中走
+    start: "~24-11"
+    end: "~25-02"
+    place: cn.hangu
+    importance: 2
+    sides: [{polity: cn.liu-penzi, leaders: [樊崇, 逄安]}, {polity: cn.liu-xuan, leaders: [劉玄]}]
+    kid: 赤眉不再聽更始帝的指揮。他們分兩路西行，先後跨過山與關口，準備在關中會合。
+    detail: 《劉盆子列傳》記一路過武關、一路入陸渾關，朱鮪等仍守雒陽；路線只示兩路走向。
+    routes:
+      - {polity: cn.liu-penzi, kind: march, path: [cn.xiayi-liang, [113.85, 33.35], cn.wan, cn.wuguan], label: 南路入武關}
+      - {polity: cn.liu-penzi, kind: march, path: [cn.chenliu, [112.10, 34.23], cn.hangu], label: 北路過陸渾}
+    sources: [後漢書·劉盆子列傳, 資治通鑑·卷39, 資治通鑑·卷40]
+    status: draft
+
+  - id: cn.25-chengjia
+    type: founding
+    title: 公孫述在成都稱帝
+    start: "25-04"
+    place: cn.chengdu
+    importance: 2
+    sides: [{polity: cn.gongsun-shu, leaders: [公孫述]}]
+    kid: 公孫述掌握了四川盆地，把成都當作大本營。各地還在爭奪時，他建立了一個叫「成家」的政權。
+    detail: 《後漢書·公孫述列傳》繫建武元年四月，即劉秀即位前。漢中在更始所封劉嘉手中，盆地控制以主要郡治為準。
+    sources: [後漢書·公孫述列傳, 資治通鑑·卷40]
+    status: draft
+
+  - id: cn.25-guangwu
+    type: founding
+    title: 劉秀在鄗即位，東漢開始
+    start: "25-06"
+    place: cn.hao
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉秀]}, {polity: cn.liu-penzi, leaders: [劉盆子]}]
+    kid: 劉秀在鄗附近當上皇帝。他仍用「漢」做國號。後來把首都設在更東邊的雒陽，所以我們常把這個時代叫東漢。
+    detail: 《後漢書》記六月己未即位於鄗南。此月接到東漢時間軸，當時更始還在長安，雒陽到九月才歸劉秀。同月赤眉在鄭縣北以抽籤推立劉盆子，改元建世。
+    sources: [後漢書·光武帝紀上, 資治通鑑·卷40]
+    status: draft

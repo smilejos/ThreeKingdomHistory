@@ -1,0 +1,67 @@
+title: 西漢歷史地圖
+unit_set: xihan2
+status: draft
+start: "-205-02"
+end: "25-06"
+detail: 3
+
+# 顓頊曆十月開始下一年，year1 填該年正月所在的天文年。
+# 帝號紀年隨史書跨年。武帝早期的年號由後世追稱。
+eras:
+  - {name: 高帝, start: "-205-02", year1: -205, yearStartMonth: 10}
+  - {name: 惠帝, start: "-194-10", year1: -193, yearStartMonth: 10}
+  - {name: 高后, start: "-187-10", year1: -186, yearStartMonth: 10}
+  - {name: 文帝前元, start: "-179-10", year1: -178, yearStartMonth: 10}
+  - {name: 文帝後元, start: "-163-10", year1: -162, yearStartMonth: 10}
+  - {name: 景帝前元, start: "-156-10", year1: -155, yearStartMonth: 10}
+  - {name: 景帝中元, start: "-149-10", year1: -148, yearStartMonth: 10}
+  - {name: 景帝後元, start: "-143-10", year1: -142, yearStartMonth: 10}
+  - {name: 建元, start: "-140-10", year1: -139, yearStartMonth: 10}
+  - {name: 元光, start: "-134-10", year1: -133, yearStartMonth: 10}
+  - {name: 元朔, start: "-128-10", year1: -127, yearStartMonth: 10}
+  - {name: 元狩, start: "-122-10", year1: -121, yearStartMonth: 10}
+  - {name: 元鼎, start: "-116-10", year1: -115, yearStartMonth: 10}
+  - {name: 元封, start: "-110-10", year1: -109, yearStartMonth: 10}
+  # 太初元年從舊曆十月起，夏五月改正月為歲首。
+  - {name: 太初, start: "-104-10", year1: -103, yearStartMonth: 10}
+  - {name: 太初, start: "-103-05", year1: -103}
+  - {name: 天漢, start: "-99-01", year1: -99}
+  - {name: 太始, start: "-95-01", year1: -95}
+  - {name: 征和, start: "-91-01", year1: -91}
+  - {name: 後元, start: "-87-01", year1: -87}
+  - {name: 始元, start: "-85-01", year1: -85}
+  - {name: 元鳳, start: "-79-01", year1: -79}
+  - {name: 元平, start: "-73-01", year1: -73}
+  - {name: 本始, start: "-72-01", year1: -72}
+  - {name: 地節, start: "-68-01", year1: -68}
+  - {name: 元康, start: "-64-01", year1: -64}
+  - {name: 神爵, start: "-60-03", year1: -60}
+  - {name: 五鳳, start: "-56-01", year1: -56}
+  - {name: 甘露, start: "-52-01", year1: -52}
+  - {name: 黃龍, start: "-48-01", year1: -48}
+  - {name: 初元, start: "-47-01", year1: -47}
+  - {name: 永光, start: "-42-01", year1: -42}
+  - {name: 建昭, start: "-37-01", year1: -37}
+  - {name: 竟寧, start: "-32-01", year1: -32}
+  - {name: 建始, start: "-31-01", year1: -31}
+  - {name: 河平, start: "-27-03", year1: -27}
+  - {name: 陽朔, start: "-23-01", year1: -23}
+  - {name: 鴻嘉, start: "-19-01", year1: -19}
+  - {name: 永始, start: "-15-01", year1: -15}
+  - {name: 元延, start: "-11-01", year1: -11}
+  - {name: 綏和, start: "-7-01", year1: -7}
+  - {name: 建平, start: "-5-01", year1: -5}
+  - {name: 太初元將, start: "-4-06", year1: -4, to: "-4-08"}
+  - {name: 建平, start: "-4-08", year1: -5}
+  - {name: 元壽, start: "0-01", year1: 0}
+  - {name: 元始, start: "1-01", year1: 1}
+  - {name: 居攝, start: "6-01", year1: 6}
+  - {name: 初始, start: "8-11", year1: 8, to: "9-01"}
+  # 並立時年號由事件卡依參與勢力顯示，時間軸顯示西元。
+  - {name: 始建國, start: "9-01", year1: 9, polity: cn.wang-mang}
+  - {name: 天鳳, start: "14-01", year1: 14, polity: cn.wang-mang}
+  - {name: 地皇, start: "20-01", year1: 20, polity: cn.wang-mang, to: "23-10"}
+  - {name: 更始, start: "23-02", year1: 23, polity: cn.liu-xuan}
+  - {name: 龍興, start: "25-04", year1: 25, polity: cn.gongsun-shu}
+  - {name: 建世, start: "25-06", year1: 25, polity: cn.liu-penzi}
+  - {name: 建武, start: "25-06", year1: 25, polity: cn.han}
