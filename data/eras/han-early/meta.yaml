@@ -1,0 +1,51 @@
+# 日期依史書農曆紀月，年號年映射為西元年。
+title: 東漢歷史地圖
+unit_set: han140
+start: "25-06"
+end: "189-07"
+
+eras:
+  # 光武帝（《後漢書·光武帝紀》稱中元）
+  - {name: 建武, start: "25-06", year1: 25}
+  - {name: 建武中元, start: "56-04", year1: 56}
+  # 明帝
+  - {name: 永平, start: "58-01", year1: 58}
+  # 章帝
+  - {name: 建初, start: "76-01", year1: 76}
+  - {name: 元和, start: "84-08", year1: 84}
+  - {name: 章和, start: "87-07", year1: 87}
+  # 和帝
+  - {name: 永元, start: "89-01", year1: 89}
+  - {name: 元興, start: "105-04", year1: 105}
+  # 殤帝
+  - {name: 延平, start: "106-01", year1: 106}
+  # 安帝（北鄉侯、順帝在 125 年相繼即位，當年沿用延光）
+  - {name: 永初, start: "107-01", year1: 107}
+  - {name: 元初, start: "114-01", year1: 114}
+  - {name: 永寧, start: "120-04", year1: 120}
+  - {name: 建光, start: "121-07", year1: 121}
+  - {name: 延光, start: "122-03", year1: 122}
+  # 順帝
+  - {name: 永建, start: "126-01", year1: 126}
+  - {name: 陽嘉, start: "132-03", year1: 132}
+  - {name: 永和, start: "136-01", year1: 136}
+  - {name: 漢安, start: "142-01", year1: 142}
+  - {name: 建康, start: "144-04", year1: 144}
+  # 沖帝、質帝
+  - {name: 永嘉, start: "145-01", year1: 145}
+  - {name: 本初, start: "146-01", year1: 146}
+  # 桓帝
+  - {name: 建和, start: "147-01", year1: 147}
+  - {name: 和平, start: "150-01", year1: 150}
+  - {name: 元嘉, start: "151-01", year1: 151}
+  - {name: 永興, start: "153-05", year1: 153}
+  - {name: 永壽, start: "155-01", year1: 155}
+  - {name: 延熹, start: "158-06", year1: 158}
+  - {name: 永康, start: "167-06", year1: 167}
+  # 靈帝
+  - {name: 建寧, start: "168-01", year1: 168}
+  - {name: 熹平, start: "172-05", year1: 172}
+  - {name: 光和, start: "178-03", year1: 178}
+  - {name: 中平, start: "184-12", year1: 184}
+  # 少帝（《後漢書·孝靈帝紀》作光喜，依 han-end 顯示為光熹）
+  - {name: 光熹, start: "189-04", year1: 189}

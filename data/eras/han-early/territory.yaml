@@ -1,0 +1,336 @@
+# 版圖變更（event sourcing）：t 時間起，unit 歸 owner。
+#   owner: 單一勢力 | [甲, 乙] 對峙 | null 無可著色的有效郡級統治
+#   event: 造成此變更的事件（和平移交或逐步接管可只註 note）
+# 以治所及主要屬縣表示實際控制。han140 的郡名、郡界以 140 年為底圖，
+# 後置或改名的單元用於對照同一地區，局部軍事活動原則上不帶動整郡改色。
+# status: draft（全部待覆核）
+changes:
+  # ═══ 25-06 起點（劉秀在鄗即位）═══
+  # 近似月份以本條註解交代。可見地方治理但難證歸附時用 cn.local，
+  # 當月連郡治控制都難以確認的戰地、邊地用 null。赤眉仍在行軍，九月才入長安。
+  # 司隸：《後漢書·光武帝紀上》《鄧禹列傳》《資治通鑑》卷40
+  - {t: "25-06", unit: han140.henan, owner: cn.liu-xuan, note: 朱鮪守雒陽，七月才開始被圍}
+  - {t: "25-06", unit: han140.henei, owner: cn.han, note: 寇恂據懷，支應劉秀軍}
+  - {t: "25-06", unit: han140.hedong, owner: cn.han, note: 鄧禹六月破更始軍，河東按安邑一帶易手}
+  - {t: "25-06", unit: han140.hongnong, owner: null, note: 赤眉曾會兵弘農後西進，當月治所持續歸屬未明}
+  - {t: "25-06", unit: han140.jingzhao, owner: cn.liu-xuan, note: 更始仍據長安，赤眉至關中東側}
+  - {t: "25-06", unit: han140.pingyi, owner: cn.liu-xuan}
+  - {t: "25-06", unit: han140.fufeng, owner: cn.liu-xuan}
+  # 豫州：梁王睢陽據地依《劉永列傳》，其餘缺乏當月郡級證據時從地方治理
+  - {t: "25-06", unit: han140.yingchuan, owner: cn.local, note: 劉茂據京、密一帶，潁川何月多數易手未詳}
+  - {t: "25-06", unit: han140.runan, owner: cn.local, note: 劉茂攻下汝南的確月未詳}
+  - {t: "25-06", unit: han140.liang, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.pei, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.chen, owner: cn.liu-xuan, note: 以更始淮陽太守守郾、淮陽一線近似}
+  - {t: "25-06", unit: han140.lu, owner: cn.local, note: 魯縣歸屬未明，劉永據附近數縣的記載不足以換色}
+  # 冀州：以邯鄲平定後劉秀掌握的主要郡縣近似，並保留真定等地方武裝的註解
+  - {t: "25-06", unit: han140.wei, owner: cn.han, note: 銚期先據鄴，部分縣仍有其他武裝}
+  - {t: "25-06", unit: han140.julu, owner: cn.han}
+  - {t: "25-06", unit: han140.changshan, owner: cn.han, note: 鄗南是劉秀即位地，真定劉楊仍保有自己的部眾}
+  - {t: "25-06", unit: han140.zhongshan, owner: cn.han}
+  - {t: "25-06", unit: han140.anping, owner: cn.han}
+  - {t: "25-06", unit: han140.hejian, owner: cn.han}
+  - {t: "25-06", unit: han140.qinghe, owner: cn.han}
+  - {t: "25-06", unit: han140.zhao, owner: cn.han}
+  - {t: "25-06", unit: han140.bohai, owner: cn.han}
+  # 兗州：梁王早期據地依《劉永列傳》所記濟陰、山陽、楚、沛等地與後續戰況推估
+  - {t: "25-06", unit: han140.chenliu, owner: cn.local}
+  - {t: "25-06", unit: han140.dong, owner: cn.local}
+  - {t: "25-06", unit: han140.dongping, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.rencheng, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.taishan, owner: cn.local}
+  - {t: "25-06", unit: han140.jibei, owner: cn.local}
+  - {t: "25-06", unit: han140.shanyang, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.jiyin, owner: cn.liu-yong, note: 劉永據濟陰等地（《劉永列傳》）}
+  # 徐州：《後漢書·劉永列傳》《張步列傳》，依楚、東海及琅邪的主要城邑記錄
+  - {t: "25-06", unit: han140.donghai, owner: cn.dong-xian, note: 依董憲起兵據東海以及後據郯的記載近似}
+  - {t: "25-06", unit: han140.langya, owner: cn.zhang-bu, note: 張步先據琅邪，王閎仍一度掌握東北數縣}
+  - {t: "25-06", unit: han140.pengcheng, owner: cn.liu-yong}
+  - {t: "25-06", unit: han140.guangling, owner: cn.local}
+  - {t: "25-06", unit: han140.xiapi, owner: cn.local, note: 當月下邳歸屬未詳，董憲後期才明確見於下邳}
+  # 青州：張步拓地有先後，先保留各郡地方治理，之後再依《張步列傳》記改色
+  - {t: "25-06", unit: han140.jinan, owner: cn.local}
+  - {t: "25-06", unit: han140.pingyuan, owner: cn.local, note: 伏湛守平原，召赴朝廷前由當地官吏保境}
+  - {t: "25-06", unit: han140.lean, owner: cn.local}
+  - {t: "25-06", unit: han140.beihai, owner: cn.local}
+  - {t: "25-06", unit: han140.donglai, owner: cn.local}
+  - {t: "25-06", unit: han140.qi, owner: cn.local}
+  # 荊州：《後漢書·光武帝紀上》《岑彭列傳》，後世拆分單元依原郡，秦豐據點例外
+  - {t: "25-06", unit: han140.nanyang, owner: cn.liu-xuan, note: 更始宛王劉賜仍據宛}
+  - {t: "25-06", unit: han140.nanjun, owner: cn.local, note: 江陵歸屬未明，田戎活動於夷陵}
+  - {t: "25-06", unit: han140.xiangyang, owner: cn.qin-feng, note: 秦豐以黎丘及宜城一帶諸縣為根據地，借後世南郡北部單元示意}
+  - {t: "25-06", unit: han140.jiangxia, owner: cn.local, note: 江夏治所控制未明，秦豐所略諸縣範圍另待覆核}
+  - {t: "25-06", unit: han140.jiangxia-n, owner: cn.local, note: 與江夏同看，後世分出的圖形僅供沿用}
+  - {t: "25-06", unit: han140.lingling, owner: cn.local}
+  - {t: "25-06", unit: han140.guiyang, owner: cn.local}
+  - {t: "25-06", unit: han140.wuling, owner: cn.local}
+  - {t: "25-06", unit: han140.changsha, owner: cn.local}
+  # 揚州：李憲的廬江之外，先保留地方治理
+  - {t: "25-06", unit: han140.jiujiang, owner: cn.local}
+  - {t: "25-06", unit: han140.danyang, owner: cn.local}
+  - {t: "25-06", unit: han140.lujiang, owner: cn.li-xian}
+  - {t: "25-06", unit: han140.kuaiji, owner: cn.local}
+  - {t: "25-06", unit: han140.wu, owner: cn.local}
+  - {t: "25-06", unit: han140.yuzhang, owner: cn.local}
+  # 益州：公孫述已據蜀地；南中地方控制及漢中另按可考進程補寫
+  - {t: "25-06", unit: han140.hanzhong, owner: cn.liu-xuan, note: 更始所封漢中王劉嘉據南鄭}
+  - {t: "25-06", unit: han140.ba, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.guanghan, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.shu, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.qianwei, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.zangke, owner: cn.local}
+  - {t: "25-06", unit: han140.yuexi, owner: cn.gongsun-shu, note: 任貴據越嶲後歸公孫述}
+  - {t: "25-06", unit: han140.yizhou, owner: cn.local}
+  - {t: "25-06", unit: han140.yongchang, owner: null, note: 69 年才設郡，初期不把滇西整塊視為成都直接管領}
+  - {t: "25-06", unit: han140.guanghan-sg, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.shu-sg, owner: cn.gongsun-shu}
+  - {t: "25-06", unit: han140.qianwei-sg, owner: cn.local, note: 朱提地方管領待考}
+  # 涼州：河西五郡聯合在更始敗後，隗囂回隴及盧芳自立也另記
+  - {t: "25-06", unit: han140.longxi, owner: cn.local}
+  - {t: "25-06", unit: han140.hanyang, owner: cn.liu-xuan, note: 當時稱天水；六月隗囂尚在更始一方，回隴後另記}
+  - {t: "25-06", unit: han140.wudu, owner: cn.local}
+  - {t: "25-06", unit: han140.jincheng, owner: null, note: 更始年間先零羌封何等據郡，治所當月控制待考}
+  - {t: "25-06", unit: han140.anding, owner: null, note: 盧芳在三水一帶有部眾，尚無安定治所穩定控制的證據}
+  - {t: "25-06", unit: han140.beidi, owner: null, note: 郡縣與地方營保的控制待考}
+  - {t: "25-06", unit: han140.wuwei, owner: cn.liu-xuan}
+  - {t: "25-06", unit: han140.zhangye, owner: cn.liu-xuan}
+  - {t: "25-06", unit: han140.jiuquan, owner: cn.liu-xuan}
+  - {t: "25-06", unit: han140.dunhuang, owner: cn.liu-xuan}
+  - {t: "25-06", unit: han140.juyan, owner: cn.liu-xuan, note: 當時沿著居延邊塞駐守，借後設屬國單元表示}
+  # 并州：太原、上黨依更始軍政系統，其他北方邊郡欠缺同月郡治資料
+  - {t: "25-06", unit: han140.shangdang, owner: cn.liu-xuan, note: 更始的田邑守天井關，漢軍尚未入上黨}
+  - {t: "25-06", unit: han140.taiyuan, owner: cn.liu-xuan, note: 更始軍事長官鮑永仍在太原一帶}
+  - {t: "25-06", unit: han140.shangjun, owner: null}
+  - {t: "25-06", unit: han140.xihe, owner: null, note: 邊郡治所控制待考}
+  - {t: "25-06", unit: han140.wuyuan, owner: null}
+  - {t: "25-06", unit: han140.yunzhong, owner: null}
+  - {t: "25-06", unit: han140.dingxiang, owner: null}
+  - {t: "25-06", unit: han140.yanmen, owner: null, note: 邊郡治所控制待考}
+  - {t: "25-06", unit: han140.shuofang, owner: null}
+  # 幽州：幽州以吳漢、耿弇等接收北州軍隊後的核心郡近似
+  - {t: "25-06", unit: han140.zhuo, owner: cn.han}
+  - {t: "25-06", unit: han140.guangyang, owner: cn.han}
+  - {t: "25-06", unit: han140.dai, owner: cn.han}
+  - {t: "25-06", unit: han140.shanggu, owner: cn.han}
+  - {t: "25-06", unit: han140.yuyang, owner: cn.han, note: 彭寵當時供兵糧給劉秀，26 年反叛另記}
+  - {t: "25-06", unit: han140.youbeiping, owner: cn.han}
+  - {t: "25-06", unit: han140.liaoxi, owner: cn.han}
+  - {t: "25-06", unit: han140.liaodong, owner: cn.local, note: 地方官吏據守，祭肜在建武中期出任太守}
+  - {t: "25-06", unit: han140.xuantu, owner: null, note: 25 年難對應到永和五年的郡治範圍}
+  - {t: "25-06", unit: han140.lelang, owner: cn.local, note: 由地方官吏治理，30 年王調據郡另記}
+  - {t: "25-06", unit: han140.liaodong-sg, owner: cn.local, note: 後置屬國，暫隨遼東一帶處理}
+  # 交州：交趾刺史部由地方長官守治，後續歸附參《岑彭列傳》
+  - {t: "25-06", unit: han140.nanhai, owner: cn.local}
+  - {t: "25-06", unit: han140.cangwu, owner: cn.local, note: 鄧讓等由地方自保，後經岑彭聯絡歸附}
+  - {t: "25-06", unit: han140.yulin, owner: cn.local}
+  - {t: "25-06", unit: han140.hepu, owner: cn.local}
+  - {t: "25-06", unit: han140.jiaozhi, owner: cn.local, note: 歲初無可確定遙奉哪方的郡治控制資料，按地方官吏自保暫記}
+  - {t: "25-06", unit: han140.jiuzhen, owner: cn.local}
+  - {t: "25-06", unit: han140.rinan, owner: cn.local}
+
+  # ═══ 25–27 長安、雒陽與關中 ═══
+  - {t: "25-07", unit: han140.henan, owner: [cn.han, cn.liu-xuan], event: cn.25-luoyang-surrenders, note: 吳漢等圍雒陽}
+  - {t: "25-07", unit: han140.pingyi, owner: cn.han, note: 鄧禹在衙擊破左馮翊軍，控制北側主要通道（《資治通鑑》卷40）}
+  - {t: "25-07", unit: han140.yingchuan, owner: cn.han, note: 劉茂據兩郡後歸降，當月接管按《資治通鑑》卷40 近似}
+  - {t: "25-07", unit: han140.runan, owner: cn.han, note: 劉茂據兩郡後歸降，當月接管按《資治通鑑》卷40 近似}
+  - {t: "25-09", unit: han140.jingzhao, owner: cn.liu-penzi, event: cn.25-red-eyebrows-changan, note: 以長安為準}
+  - {t: "25-09", unit: han140.henan, owner: cn.han, event: cn.25-luoyang-surrenders, note: 朱鮪出降，十月劉秀入城定都}
+  - {t: "25-09", unit: han140.fufeng, owner: cn.local, note: 關中外圍多有營保各自固守（《資治通鑑》卷40）}
+  - {t: "~25-11", unit: han140.taishan, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-11", unit: han140.jinan, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-11", unit: han140.lean, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-11", unit: han140.beihai, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-11", unit: han140.donglai, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-11", unit: han140.qi, owner: cn.zhang-bu, note: 張步先據琅邪後取青州各城，千乘一帶隨主要據點推估（《張步列傳》）}
+  - {t: "~25-12", unit: han140.hanyang, owner: cn.wei-xiao, note: 隗囂回天水集舊部，歲末確立統治（《隗囂列傳》）}
+  - {t: "~25-12", unit: han140.wuwei, owner: cn.dou-rong, event: cn.25-hexi-alliance, note: 沿居延塞的部隊附河西聯盟，借後設屬國圖形表示}
+  - {t: "~25-12", unit: han140.zhangye, owner: cn.dou-rong, event: cn.25-hexi-alliance, note: 沿居延塞的部隊附河西聯盟，借後設屬國圖形表示}
+  - {t: "~25-12", unit: han140.jiuquan, owner: cn.dou-rong, event: cn.25-hexi-alliance, note: 沿居延塞的部隊附河西聯盟，借後設屬國圖形表示}
+  - {t: "~25-12", unit: han140.dunhuang, owner: cn.dou-rong, event: cn.25-hexi-alliance, note: 沿居延塞的部隊附河西聯盟，借後設屬國圖形表示}
+  - {t: "~25-12", unit: han140.juyan, owner: cn.dou-rong, event: cn.25-hexi-alliance, note: 沿居延塞的部隊附河西聯盟，借後設屬國圖形表示}
+  - {t: "~25-12", unit: han140.shangjun, owner: cn.han, note: 鄧禹經營北道，所至若干郡邑營保歸附；按主要通道暫記（《資治通鑑》卷40）}
+  - {t: "~25-12", unit: han140.beidi, owner: cn.han, note: 鄧禹經營北道，所至若干郡邑營保歸附；按主要通道暫記（《資治通鑑》卷40）}
+  - {t: "~25-12", unit: han140.shangdang, owner: cn.han, note: 田邑在更始失勢後歸降，仍任太守（《資治通鑑》卷40）}
+  - {t: "26-01", unit: han140.jingzhao, owner: cn.han, note: 赤眉缺糧西走，鄧禹一度進駐長安（《光武帝紀上》）}
+  - {t: "26-02", unit: han140.taiyuan, owner: cn.han, note: 鮑永、馮衍確認更始已亡，罷兵歸降（《資治通鑑》卷40）}
+  - {t: "26-02", unit: han140.hongnong, owner: cn.han, note: 景丹、祭遵擊破弘農武裝（《光武帝紀上》）}
+  - {t: "26-02", unit: han140.hanzhong, owner: cn.local, note: 延岑擊敗劉嘉占南鄭，旋即遭成家軍逐出（《資治通鑑》卷40）}
+  - {t: "~26-03", unit: han140.hanzhong, owner: cn.gongsun-shu, note: 公孫述部將侯丹取南鄭；漢中王劉嘉尚在北面抵抗（《資治通鑑》卷40）}
+  - {t: "26-09", unit: han140.jingzhao, owner: cn.liu-penzi, note: 赤眉向西受阻，回到長安（《資治通鑑》卷40）}
+  - {t: "27-閏01", unit: han140.jingzhao, owner: cn.han, event: cn.27-red-eyebrows-surrender, note: 以赤眉退出後馮異招撫關中為近似時間}
+  - {t: "27-閏01", unit: han140.fufeng, owner: cn.han, event: cn.27-red-eyebrows-surrender, note: 以赤眉退出後馮異招撫關中為近似時間}
+
+  # ═══ 26–30 河北、豫徐青兗與荊揚 ═══
+  - {t: "26-02", unit: han140.yuyang, owner: cn.peng-chong, event: cn.26-peng-chong-revolt, note: 彭寵在漁陽起兵}
+  - {t: "26-02", unit: han140.guangyang, owner: [cn.han, cn.peng-chong], event: cn.26-peng-chong-revolt, note: 彭寵圍薊，朱浮仍守城}
+  - {t: "26-03", unit: han140.chen, owner: cn.han, note: 郾王尹尊和淮陽太守暴汜降（《資治通鑑》卷40）}
+  - {t: "26-04", unit: han140.nanyang, owner: cn.han, note: 更始宛王劉賜交城，附近數縣仍有武裝（《資治通鑑》卷40）}
+  - {t: "26-04", unit: han140.liang, owner: [cn.han, cn.liu-yong], event: cn.26-suiyang, note: 蓋延圍睢陽}
+  - {t: "26-08", unit: han140.liang, owner: cn.han, event: cn.26-suiyang, note: 克睢陽後經略沛、楚、臨淮，按主要據點近似}
+  - {t: "26-08", unit: han140.pei, owner: cn.han, event: cn.26-suiyang, note: 克睢陽後經略沛、楚、臨淮，按主要據點近似}
+  - {t: "26-08", unit: han140.pengcheng, owner: cn.han, event: cn.26-suiyang, note: 克睢陽後經略沛、楚、臨淮，按主要據點近似}
+  - {t: "26-08", unit: han140.xiapi, owner: cn.han, event: cn.26-suiyang, note: 克睢陽後經略沛、楚、臨淮，按主要據點近似}
+  - {t: "27-03", unit: han140.guangyang, owner: cn.peng-chong, event: cn.26-peng-chong-revolt, note: 彭寵攻下薊城}
+  - {t: "~27-05", unit: han140.liang, owner: cn.liu-yong, event: cn.27-liu-yong-dies, note: 睢陽人迎劉永入城}
+  - {t: "27-07", unit: han140.liang, owner: cn.han, event: cn.27-liu-yong-dies, note: 漢軍奪回睢陽，劉紆仍在垂惠一帶抵抗}
+  - {t: "27-07", unit: han140.xiangyang, owner: [cn.han, cn.qin-feng], event: cn.29-liqiu, note: 宜城已降，黎丘仍被圍}
+  - {t: "~27-08", unit: han140.jiujiang, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-08", unit: han140.danyang, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-08", unit: han140.kuaiji, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-08", unit: han140.wu, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-08", unit: han140.yuzhang, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-08", unit: han140.guangling, owner: cn.han, note: 傅俊徇江東，參《資治通鑑》卷41；按揚州主要治所近似，吳郡當時尚未從會稽析置}
+  - {t: "~27-11", unit: han140.zhuo, owner: cn.local, note: 涿郡太守張豐據郡反（《光武帝紀上》）}
+  - {t: "28-05", unit: han140.zhuo, owner: cn.han, note: 祭遵平張豐（《光武帝紀上》）}
+  - {t: "28-09", unit: han140.lujiang, owner: [cn.han, cn.li-xian], event: cn.30-shu-lujiang, note: 馬成等圍舒}
+  - {t: "29-02", unit: han140.yuyang, owner: cn.han, event: cn.29-peng-chong-ends}
+  - {t: "29-02", unit: han140.guangyang, owner: cn.han, event: cn.29-peng-chong-ends}
+  - {t: "29-02", unit: han140.pingyuan, owner: cn.han, note: 吳漢、耿弇平富平、獲索部（《光武帝紀上》）}
+  - {t: "29-03", unit: han140.pengcheng, owner: cn.dong-xian, event: cn.29-donghai, note: 龐萌殺楚太守，帶兵與董憲結合；以楚郡主要地帶近似}
+  - {t: "~29-03", unit: han140.xiapi, owner: cn.dong-xian, event: cn.29-donghai, note: 《劉永列傳》事繫於垂惠敗後，蘇茂至下邳與董憲會合}
+  - {t: "29-03", unit: han140.nanjun, owner: cn.han, note: 岑彭在津鄉破田戎，荊江主要城邑逐步由漢掌握（《光武帝紀上》《岑彭列傳》）}
+  - {t: "29-06", unit: han140.xiangyang, owner: cn.han, event: cn.29-liqiu}
+  - {t: "29-07", unit: han140.shanyang, owner: cn.han, note: 劉永餘部與龐萌相繼敗退；山陽、東平、任城、魯的主要據點隨漢軍推進近似（《光武帝紀上》）}
+  - {t: "29-07", unit: han140.dongping, owner: cn.han, note: 劉永餘部與龐萌相繼敗退；山陽、東平、任城、魯的主要據點隨漢軍推進近似（《光武帝紀上》）}
+  - {t: "29-07", unit: han140.rencheng, owner: cn.han, note: 劉永餘部與龐萌相繼敗退；山陽、東平、任城、魯的主要據點隨漢軍推進近似（《光武帝紀上》）}
+  - {t: "29-07", unit: han140.lu, owner: cn.han, note: 劉永餘部與龐萌相繼敗退；山陽、東平、任城、魯的主要據點隨漢軍推進近似（《光武帝紀上》）}
+  - {t: "29-08", unit: han140.donghai, owner: cn.han, event: cn.29-donghai, note: 漢軍取郯及下邳、彭城一線，董憲退守朐}
+  - {t: "29-08", unit: han140.pengcheng, owner: cn.han, event: cn.29-donghai, note: 漢軍取郯及下邳、彭城一線，董憲退守朐}
+  - {t: "29-08", unit: han140.xiapi, owner: cn.han, event: cn.29-donghai, note: 漢軍取郯及下邳、彭城一線，董憲退守朐}
+  - {t: "~29-08", unit: han140.jiyin, owner: cn.han, event: cn.29-donghai, note: 劉紆敗後按梁地獲平推估，濟陰確月未詳}
+  - {t: "~29-09", unit: han140.jinan, owner: cn.han, event: cn.29-linzi, note: 取祝阿後攻定濟南，確月推估}
+  - {t: "29-10", unit: han140.taishan, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "29-10", unit: han140.lean, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "29-10", unit: han140.beihai, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "29-10", unit: han140.donglai, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "29-10", unit: han140.qi, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "29-10", unit: han140.langya, owner: cn.han, event: cn.29-linzi, note: 以張步出降後主要諸郡歸附為準}
+  - {t: "~29-11", unit: han140.jibei, owner: cn.han, note: 中原主要地方武裝失勢後分區整編，此數郡確月難定（《光武帝紀上》）}
+  - {t: "~29-11", unit: han140.dong, owner: cn.han, note: 中原主要地方武裝失勢後分區整編，此數郡確月難定（《光武帝紀上》）}
+  - {t: "~29-11", unit: han140.chenliu, owner: cn.han, note: 中原主要地方武裝失勢後分區整編，此數郡確月難定（《光武帝紀上》）}
+  - {t: "~29-11", unit: han140.jiangxia, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "~29-11", unit: han140.jiangxia-n, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "~29-11", unit: han140.lingling, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "~29-11", unit: han140.guiyang, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "~29-11", unit: han140.wuling, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "~29-11", unit: han140.changsha, owner: cn.han, note: 岑彭招諭後，荊南長官相率遣使；先於交趾七郡用推估月（《岑彭列傳》）}
+  - {t: "29-12", unit: han140.nanhai, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.cangwu, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.yulin, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.hepu, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.jiaozhi, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.jiuzhen, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "29-12", unit: han140.rinan, owner: cn.han, event: cn.29-jiaozhi-submits}
+  - {t: "30-01", unit: han140.lujiang, owner: cn.han, event: cn.30-shu-lujiang}
+
+  # ═══ 29–36 北疆、隴右與巴蜀 ═══
+  - {t: "29-12", unit: han140.wuyuan, owner: cn.lu-fang, event: cn.29-lu-fang-jiuyuan, note: 盧芳由九原在五個邊郡置守令}
+  - {t: "29-12", unit: han140.shuofang, owner: cn.lu-fang, event: cn.29-lu-fang-jiuyuan, note: 盧芳由九原在五個邊郡置守令}
+  - {t: "29-12", unit: han140.yunzhong, owner: cn.lu-fang, event: cn.29-lu-fang-jiuyuan, note: 盧芳由九原在五個邊郡置守令}
+  - {t: "29-12", unit: han140.dingxiang, owner: cn.lu-fang, event: cn.29-lu-fang-jiuyuan, note: 盧芳由九原在五個邊郡置守令}
+  - {t: "29-12", unit: han140.yanmen, owner: cn.lu-fang, event: cn.29-lu-fang-jiuyuan, note: 盧芳由九原在五個邊郡置守令}
+  - {t: "~30-05", unit: han140.anding, owner: cn.wei-xiao, event: cn.30-long-road, note: 《光武帝紀》見安定、隴西受隗囂牽動，安定高平後由其部高峻固守}
+  - {t: "~30-05", unit: han140.longxi, owner: cn.wei-xiao, event: cn.30-long-road, note: 《光武帝紀》見安定、隴西受隗囂牽動，安定高平後由其部高峻固守}
+  - {t: "~30-08", unit: han140.lelang, owner: cn.han, note: 王調據郡不服，王遵奉命前往，當地郡吏殺王調後歸漢（《光武帝紀下》載秋）}
+  - {t: "~30-08", unit: han140.xuantu, owner: cn.han, note: 東北郡治整編暫繫樂浪歸漢前後，玄菟郡治仍有遷改}
+  - {t: "~31-11", unit: han140.shuofang, owner: cn.han, note: 盧芳所任田颯、喬扈在冬季舉郡降（《光武帝紀下》）}
+  - {t: "~31-11", unit: han140.yunzhong, owner: cn.han, note: 盧芳所任田颯、喬扈在冬季舉郡降（《光武帝紀下》）}
+  - {t: "32-01", unit: han140.hanyang, owner: [cn.wei-xiao, cn.han], event: cn.32-lueyang, note: 來歙取略陽，隗囂圍城，天水主要據點分治}
+  - {t: "~32-06", unit: han140.jincheng, owner: cn.dou-rong, note: 逐退封何等後，竇融聯盟的厙鈞以金城太守受封；沿河主要城邑歸屬仍是近似（《竇融列傳》）}
+  - {t: "~32-10", unit: han140.hanyang, owner: cn.wei-xiao, note: 成家援軍解西城之圍，漢軍退長安（《光武帝紀下》）}
+  - {t: "33-08", unit: han140.hanyang, owner: [cn.wei-xiao, cn.han], event: cn.34-longyou, note: 來歙、馮異等圍隗純的主要據點}
+  - {t: "34-08", unit: han140.anding, owner: cn.han, event: cn.34-longyou, note: 高峻以高平歸降，確月從《資治通鑑》卷42 秋八月敘事}
+  - {t: "34-10", unit: han140.hanyang, owner: cn.han, event: cn.34-longyou, note: 隗純降，隴右主要城邑接管}
+  - {t: "34-10", unit: han140.longxi, owner: cn.han, event: cn.34-longyou, note: 隗純降，隴右主要城邑接管}
+  - {t: "~35-06", unit: han140.wudu, owner: cn.han, note: 來歙、馬成取下辯，河池等據點稍後再收復（《光武帝紀下》）}
+  - {t: "~35-10", unit: han140.yuexi, owner: cn.han, note: 邛穀王任貴遣使歸漢，《資治通鑑》卷42 繫岑彭遇害前後，郡級交接近似}
+  - {t: "36-01", unit: han140.qianwei, owner: cn.han, note: 吳漢接續岑彭在武陽的進軍，破史興後按郡治近似（《光武帝紀下》）}
+  - {t: "36-07", unit: han140.ba, owner: cn.han, event: cn.36-chengdu, note: 荊門破後漢軍漸進，馮駿至此攻下江州}
+  - {t: "36-09", unit: han140.shu, owner: [cn.han, cn.gongsun-shu], event: cn.36-chengdu, note: 廣都失守後漢軍進逼成都}
+  - {t: "36-11", unit: han140.shu, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "36-11", unit: han140.guanghan, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "36-11", unit: han140.hanzhong, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "36-11", unit: han140.shu-sg, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "36-11", unit: han140.guanghan-sg, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "36-11", unit: han140.qianwei-sg, owner: cn.han, event: cn.36-chengdu, note: 隨成都投降及主要城邑接管，後置屬國範圍按區域近似}
+  - {t: "~36-11", unit: han140.zangke, owner: cn.han, note: 益州南部地方陸續納入漢廷，文齊先已遣使；以平蜀時近似（《資治通鑑》卷43）}
+  - {t: "~36-11", unit: han140.yizhou, owner: cn.han, note: 益州南部地方陸續納入漢廷，文齊先已遣使；以平蜀時近似（《資治通鑑》卷43）}
+  - {t: "~36-12", unit: han140.wuwei, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+  - {t: "~36-12", unit: han140.zhangye, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+  - {t: "~36-12", unit: han140.jiuquan, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+  - {t: "~36-12", unit: han140.dunhuang, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+  - {t: "~36-12", unit: han140.juyan, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+  - {t: "~36-12", unit: han140.jincheng, owner: cn.han, event: cn.36-hexi-handover, note: 河西由朝廷直接管領，金城東部、湟中另有馬援安輯}
+
+  # ═══ 37–50 北疆郡治的撤回與恢復、交趾起兵 ═══
+  - {t: "37-02", unit: han140.wuyuan, owner: cn.han, event: cn.37-lu-fang-retreats, note: 九原守將隨昱歸降}
+  - {t: "37-02", unit: han140.dingxiang, owner: null, event: cn.37-lu-fang-retreats, note: 盧芳北逃後當地有效郡治不清，至 50 年復置前留白}
+  - {t: "38-09", unit: han140.yanmen, owner: cn.han, note: 平城賈丹殺盧芳將尹由後歸漢，按雁門主要據點近似（《光武帝紀下》）}
+  - {t: "39-02", unit: han140.yanmen, owner: null, note: 雁門、代郡和上谷部分居民內遷，先以雁門、代郡兩個失守或遷離主要據點的單元近似（《光武帝紀下》）}
+  - {t: "39-02", unit: han140.dai, owner: null, note: 雁門、代郡和上谷部分居民內遷，先以雁門、代郡兩個失守或遷離主要據點的單元近似（《光武帝紀下》）}
+  - {t: "~39-12", unit: han140.dai, owner: cn.lu-fang, note: 盧芳回到代郡治所高柳（《光武帝紀下》）}
+  - {t: "40-02", unit: han140.jiaozhi, owner: cn.trung-sisters, event: cn.40-trung-sisters, note: 徵氏攻取交趾多城}
+  - {t: "~40-05", unit: han140.jiuzhen, owner: cn.trung-sisters, event: cn.40-trung-sisters, note: 九真響應，按後續都羊所據地帶近似，起月未詳}
+  - {t: "40-12", unit: han140.dai, owner: cn.han, note: 盧芳請降受封漢代王，以郡國納入漢的治理近似，後續叛逃另記（《光武帝紀下》）}
+  - {t: "43-01", unit: han140.jiaozhi, owner: cn.han, event: cn.43-ma-yuan-jiaozhi, note: 按《馬援列傳》正月破徵氏}
+  - {t: "43-01", unit: han140.jiuzhen, owner: cn.local, event: cn.43-ma-yuan-jiaozhi, note: 徵側敗後都羊等仍在九真抵抗}
+  - {t: "~43-04", unit: han140.jiuzhen, owner: cn.han, event: cn.43-ma-yuan-jiaozhi, note: 馬援隨後擊破九真餘部，確月未詳}
+  - {t: "~44-12", unit: han140.wuyuan, owner: null, note: 五原郡吏民遷河東，《光武帝紀下》繫建武二十年歲末}
+  - {t: "~45-08", unit: han140.liaodong, owner: cn.han, note: 《光武帝紀下》建武二十一年秋已見漢太守祭肜駐守，實際接管可能更早}
+  - {t: "~45-08", unit: han140.liaodong-sg, owner: cn.han, note: 屬國尚未分置，暫隨遼東}
+  - {t: "~50-03", unit: han140.yanmen, owner: cn.han, event: cn.50-southern-xiongnu, note: 邊郡吏民陸續返回，依《南匈奴列傳》於春季先入雲中推估}
+  - {t: "~50-03", unit: han140.dai, owner: cn.han, event: cn.50-southern-xiongnu, note: 邊郡吏民陸續返回，依《南匈奴列傳》於春季先入雲中推估}
+  - {t: "~50-03", unit: han140.dingxiang, owner: cn.han, event: cn.50-southern-xiongnu, note: 邊郡吏民陸續返回，依《南匈奴列傳》於春季先入雲中推估}
+  - {t: "~50-03", unit: han140.wuyuan, owner: cn.han, event: cn.50-southern-xiongnu, note: 邊郡吏民陸續返回，依《南匈奴列傳》於春季先入雲中推估}
+  - {t: "~50-12", unit: han140.xihe, owner: cn.han, event: cn.50-southern-xiongnu, note: 南單于後徙西河美稷，漢由邊郡官吏與南匈奴共同防守}
+
+  # ═══ 69 永昌設郡 ═══
+  - {t: "69-01", unit: han140.yongchang, owner: cn.han, event: cn.69-yongchang, note: 哀牢內附，新縣與原益州西部六縣合置永昌}
+
+  # ═══ 110–141 羌亂之下的郡治內徙與返回 ═══
+  - {t: "110-12", unit: han140.jincheng, owner: null, note: 金城郡府移襄武，原郡部分縣失守，暫留白（《孝安帝紀》）}
+  - {t: "111-03", unit: han140.anding, owner: null, event: cn.111-frontier-relocation, note: 分徙美陽、池陽、衙，均在原單元外}
+  - {t: "111-03", unit: han140.beidi, owner: null, event: cn.111-frontier-relocation, note: 分徙美陽、池陽、衙，均在原單元外}
+  - {t: "111-03", unit: han140.shangjun, owner: null, event: cn.111-frontier-relocation, note: 分徙美陽、池陽、衙，均在原單元外}
+  - {t: "129-09", unit: han140.anding, owner: cn.han, event: cn.129-frontier-returns, note: 三郡復歸舊土}
+  - {t: "129-09", unit: han140.beidi, owner: cn.han, event: cn.129-frontier-returns, note: 三郡復歸舊土}
+  - {t: "129-09", unit: han140.shangjun, owner: cn.han, event: cn.129-frontier-returns, note: 三郡復歸舊土}
+  - {t: "~132-07", unit: han140.jincheng, owner: cn.han, note: 金城治回允吾確月未詳；以《西羌列傳》陽嘉元年擴充湟中屯田作恢復控制近似}
+  - {t: "141-10", unit: han140.anding, owner: null, event: cn.141-frontier-relocation, note: 二郡分徙扶風、馮翊，原地控制減弱}
+  - {t: "141-10", unit: han140.beidi, owner: null, event: cn.141-frontier-relocation, note: 二郡分徙扶風、馮翊，原地控制減弱}
+
+  # ═══ 145–164 廣陵與南方的短期控制變化 ═══
+  - {t: "~145-03", unit: han140.guangling, owner: cn.local, event: cn.145-guangling, note: 《滕撫列傳》張嬰據廣陵，起月暫繫永嘉元年春}
+  - {t: "~145-11", unit: han140.guangling, owner: cn.han, event: cn.145-guangling, note: 《滕撫列傳》張嬰等平，按冬季推估}
+  - {t: "~149-06", unit: han140.anding, owner: cn.han, note: 內徙後復治月份待考，暫繫建和末年；桓帝後期仍有安定守治記載}
+  - {t: "~162-04", unit: han140.cangwu, owner: cn.local, event: cn.162-southern-revolts, note: 蒼梧、交趾出現郡級失守，交趾與蒼梧非必同月}
+  - {t: "~162-04", unit: han140.jiaozhi, owner: cn.local, event: cn.162-southern-revolts, note: 蒼梧、交趾出現郡級失守，交趾與蒼梧非必同月}
+  - {t: "~164-06", unit: han140.cangwu, owner: cn.han, event: cn.162-southern-revolts, note: 參《度尚列傳》攻討三年，以延熹七年接管近似}
+  - {t: "~164-06", unit: han140.jiaozhi, owner: cn.han, event: cn.162-southern-revolts, note: 參《度尚列傳》攻討三年，以延熹七年接管近似}
+
+  # ═══ 184 黃巾軍在冀州與南陽的主要據點 ═══
+  - {t: "~184-06", unit: han140.julu, owner: [cn.han, cn.zhang-jue], event: cn.184-guangzong, note: 張角各部退守廣宗，盧植進圍，冀州戰線以鉅鹿單元近似}
+  - {t: "184-06", unit: han140.nanyang, owner: [cn.han, cn.zhang-jue], event: cn.184-wan-yellow-turbans, note: 張曼成死後趙弘據宛，漢軍長期圍攻}
+  - {t: "184-11", unit: han140.julu, owner: cn.han, event: cn.184-guangzong, note: 廣宗、下曲陽相繼失守，漢軍重掌主要城邑}
+  - {t: "184-11", unit: han140.nanyang, owner: cn.han, event: cn.184-wan-yellow-turbans, note: 朱儁攻回宛城}
+
+  # ═══ 184–189 涼州聯軍、北方局勢與益州牧 ═══
+  - {t: "~184-11", unit: han140.jincheng, owner: cn.xiliang, event: cn.184-liangzhou-revolt, note: 陳懿被殺，按金城主要城邑失去漢廷控制近似}
+  - {t: "~186-12", unit: han140.longxi, owner: cn.xiliang, note: 韓遂圍隴西，太守李相如聯合韓遂（《董卓列傳》）}
+  - {t: "187-04", unit: han140.hanyang, owner: cn.xiliang, event: cn.187-hanyang, note: 傅燮戰死，冀縣易手}
+  - {t: "~187-04", unit: han140.wuwei, owner: cn.local, event: cn.187-hanyang, note: 《後漢書》卷58 耿鄙軍變後，以州府失去統調能力推估河西自理；《三國志》卷18 裴注引《典略》較晚才明載武威及河西另置雍州}
+  - {t: "~187-04", unit: han140.zhangye, owner: cn.local, event: cn.187-hanyang, note: 《後漢書》卷58 耿鄙軍變後，以州府失去統調能力推估；《三國志》卷18 記張掖後自行決定是否增援酒泉}
+  - {t: "~187-04", unit: han140.jiuquan, owner: cn.local, event: cn.187-hanyang, note: 《後漢書》卷58 記州軍潰敗且故酒泉太守黃衍替王國勸降；以州府失去統調能力推估，黃衍當時已離任}
+  - {t: "~187-04", unit: han140.dunhuang, owner: cn.local, event: cn.187-hanyang, note: 《後漢書》卷58 耿鄙軍變後，以州府失去統調能力推估；《三國志》卷18 記敦煌後自行決定是否增援酒泉}
+  - {t: "~187-04", unit: han140.juyan, owner: cn.local, event: cn.187-hanyang, note: 《後漢書》志23 列張掖居延屬國於涼州；卷58 州府軍變後的地方控制隨張掖近似，居延無單獨紀年}
+  - {t: "~188-03", unit: han140.xihe, owner: null, note: 休屠各胡殺西河守，南單于亦遇害；西河有效管領持續受破壞（《孝靈帝紀》《南匈奴列傳》）}
+  - {t: "~188-03", unit: han140.shangjun, owner: null, note: 休屠各胡起事加重邊地動盪，按北疆郡治衰退近似；各郡撤廢確月欠詳，參《孝靈帝紀》《南匈奴列傳》}
+  - {t: "~188-03", unit: han140.wuyuan, owner: null, note: 休屠各胡起事加重邊地動盪，按北疆郡治衰退近似；各郡撤廢確月欠詳，參《孝靈帝紀》《南匈奴列傳》}
+  - {t: "~188-03", unit: han140.yunzhong, owner: null, note: 休屠各胡起事加重邊地動盪，按北疆郡治衰退近似；各郡撤廢確月欠詳，參《孝靈帝紀》《南匈奴列傳》}
+  - {t: "~188-03", unit: han140.dingxiang, owner: null, note: 休屠各胡起事加重邊地動盪，按北疆郡治衰退近似；各郡撤廢確月欠詳，參《孝靈帝紀》《南匈奴列傳》}
+  - {t: "~188-03", unit: han140.shuofang, owner: null, note: 休屠各胡起事加重邊地動盪，按北疆郡治衰退近似；各郡撤廢確月欠詳，參《孝靈帝紀》《南匈奴列傳》}
+  - {t: "~188-12", unit: han140.guanghan, owner: cn.liu-yan, event: cn.188-liu-yan, note: 劉焉移治綿竹後依軍政核心一帶近似}
+  - {t: "~188-12", unit: han140.shu, owner: cn.liu-yan, event: cn.188-liu-yan, note: 劉焉移治綿竹後依軍政核心一帶近似}
+  - {t: "~188-12", unit: han140.qianwei, owner: cn.liu-yan, event: cn.188-liu-yan, note: 劉焉移治綿竹後依軍政核心一帶近似}
+  - {t: "~188-12", unit: han140.ba, owner: cn.liu-yan, event: cn.188-liu-yan, note: 劉焉移治綿竹後依軍政核心一帶近似}
+  - {t: "~188-12", unit: han140.shu-sg, owner: cn.liu-yan, event: cn.188-liu-yan, note: 《三國志》卷31 記蜀郡屬國都尉董扶隨劉焉入蜀，裴注引《益部耆舊傳》稱董扶出任後一年靈帝崩；按劉焉入治綿竹推估交接月}

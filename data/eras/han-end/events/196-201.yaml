@@ -28,6 +28,17 @@ events:
       - {polity: cn.cao, kind: migration, path: [cn.luoyang, [113.2, 34.4], cn.xu], start: "196-08", end: "196-09", label: 遷都許}
     sources: [三國志·武帝紀, 三國志·荀彧傳]
 
+  - id: cn.196-shi-xie-command
+    type: politics
+    title: 士燮兄弟分頭治理交州
+    start: "~196-12"
+    place: cn.longbian
+    importance: 2
+    sides: [{polity: cn.shi-xie, leaders: [士燮, 士壹, 士䵋, 士武]}]
+    kid: 交州的長官朱符遇害後，各郡一度混亂。原本治理交趾的士燮請三個弟弟分頭管理合浦、九真和南海，士家的影響就從交趾擴到這些地方。
+    detail: 《三國志》卷49 載士壹在董卓作亂後返鄉，朱符死後士燮表三弟領郡，確月無載。以《萬曆廣東通志》所繫建安元年朱符遇害、翌年張津接任，暫置於元年末。士燮受命督七郡在張津死後。
+    sources: [三國志·卷49·士燮傳及裴注引吳書, 萬曆廣東通志·卷2]
+
   - id: cn.197-wancheng
     type: battle
     title: 宛城之戰

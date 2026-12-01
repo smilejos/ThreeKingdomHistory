@@ -1,0 +1,154 @@
+# 事件：37–105（戰後治理、邊疆往來與造紙）
+events:
+  - id: cn.37-lu-fang-retreats
+    type: surrender
+    title: 盧芳離開九原
+    start: "37-02"
+    place: cn.jiuyuan-han
+    importance: 2
+    sides: [{polity: cn.han, leaders: [隨昱]}, {polity: cn.lu-fang, leaders: [盧芳]}]
+    kid: 手下打算交出九原時，盧芳先逃往北方。守在九原的隨昱向東漢投降，朝廷讓他繼續管理五原。
+    detail: 建武十三年二月盧芳自五原亡入匈奴，隨昱率九原守眾降。定襄交接另待查，暫用無可確認的有效郡治表示。盧芳後曾回高柳，受封代王，最終再出塞。
+    sources: [後漢書·光武帝紀下, 後漢書·盧芳列傳, 資治通鑑·卷43]
+
+  - id: cn.39-land-survey
+    type: politics
+    title: 劉秀派人重查田地和戶口
+    start: "~39-06"
+    end: "40-10"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉秀]}]
+    kid: 戰亂過後，朝廷重查各地有多少田和多少人，才能知道怎麼收稅。有些地方官報得不實，引發了新的爭執和衝突。
+    detail: 建武十五年詔覈墾田頃畝與戶口，確月從《帝紀》編次取約六月。次年九月追究度田不實官員，十月另遣使處理各地武裝反抗。
+    sources: [後漢書·光武帝紀下, 後漢書·劉隆列傳, 資治通鑑·卷43]
+
+  - id: cn.40-trung-sisters
+    type: founding
+    title: 徵氏姊妹在交趾起兵
+    start: "40-02"
+    place: cn.me-linh
+    importance: 1
+    sides: [{polity: cn.trung-sisters, leaders: [徵側, 徵貳]}, {polity: cn.han, leaders: [蘇定]}]
+    kid: 交趾的徵側和妹妹徵貳不滿地方長官的治理，帶領人們起兵。附近許多城邑響應，徵側在麊泠一帶自立為王。
+    detail: 《南蠻西南夷列傳》記交趾太守蘇定以法繩徵側，徵側與徵貳起兵，合浦、九真、日南均有響應。版圖只改交趾和隨後確見有組織抵抗的九真；麊泠座標取河內麊泠地區近似。
+    sources: [後漢書·光武帝紀下, 後漢書·馬援列傳, 後漢書·南蠻西南夷列傳]
+
+  - id: cn.43-ma-yuan-jiaozhi
+    type: battle
+    title: 馬援出兵交趾
+    start: "~42-02"
+    end: "43-01"
+    place: cn.me-linh
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [馬援, 劉隆]}
+      - {polity: cn.trung-sisters, leaders: [徵側, 徵貳]}
+    winner: cn.han
+    kid: 馬援從合浦沿海向交趾進軍。徵氏姊妹抵抗一段時間後戰敗，漢軍重新控制交趾，接著進軍九真。
+    detail: 《馬援列傳》載建武十八年春戰於浪泊，起月以春季二月推估，次年正月徵氏姊妹被殺；九真在其後平定。《光武帝紀》把結果載於十九年四月條一帶，交趾交接採列傳正月，九真暫繫四月。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.hepu-city, [108.36, 21.68], [107.30, 21.29], cn.me-linh], start: "~42-02", end: "~42-02", label: 沿海向交趾}
+    sources: [後漢書·光武帝紀下, 後漢書·馬援列傳]
+
+  - id: cn.50-southern-xiongnu
+    type: alliance
+    title: 南匈奴與東漢合作守邊
+    start: "~50-03"
+    end: "~50-12"
+    place: cn.jiuyuan-han
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉秀, 段郴, 南單于比]}]
+    kid: 匈奴分成南北兩支後，南單于和東漢合作守邊。原先離開家園的北方居民陸續回鄉，城牆和村落也重新修建。
+    detail: 48 年比自立南單于，49 年與漢通使。50 年漢先許居雲中、後移西河美稷，南匈奴分駐邊郡與漢官並存。版圖用漢色表示恢復郡縣行政，事件點取五原九原作邊郡代表。
+    sources: [後漢書·光武帝紀下, 後漢書·南匈奴列傳, 資治通鑑·卷44]
+
+  - id: cn.57-ming-succeeds
+    type: succession
+    title: 光武帝過世，漢明帝接位
+    start: "57-02"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉秀, 劉莊]}]
+    kid: 劉秀過世後，太子劉莊接過治理的工作，成為漢明帝。東漢的首都仍然在雒陽。
+    detail: 中元二年二月光武帝崩、皇太子劉莊即位，翌年才改元永平。
+    sources: [後漢書·光武帝紀下, 後漢書·顯宗孝明帝紀]
+
+  - id: cn.69-yongchang
+    type: politics
+    title: 東漢設立永昌郡
+    start: "69-01"
+    place: cn.buwei
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉莊, 柳貌]}]
+    kid: 西南的哀牢王柳貌帶著地方首領歸附。東漢把新設的縣和原有幾個縣合起來，設立永昌郡。
+    detail: 永平十二年正月置永昌郡，合原益州西部都尉所領六縣與新置哀牢、博南兩縣。用整個永昌單元標示新郡，因此較早已有的漢縣未單獨著色。
+    sources: [後漢書·顯宗孝明帝紀, 後漢書·南蠻西南夷列傳]
+
+  - id: cn.69-bian-canal
+    type: politics
+    title: 王景和王吳修好汴渠
+    start: "69-04"
+    end: "70-04"
+    place: cn.xingyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [王景, 王吳]}]
+    kid: 河水常淹到田地。王景和王吳帶人修堤、挖水道，還設水門調節水量。忙了一年，這段水路終於修好了。
+    detail: 永平十二年夏四月動工，十三年夏四月汴渠告成。工程始自滎陽，東至千乘海口。《明帝紀》記王吳，《循吏列傳》補記王景的分工與治水技術。
+    sources: [後漢書·顯宗孝明帝紀, 後漢書·循吏列傳·王景]
+
+  - id: cn.73-ban-chao-west
+    type: alliance
+    title: 班超出使西域
+    start: "~73-08"
+    place: cn.shanshan
+    importance: 1
+    sides: [{polity: cn.han, leaders: [班超, 郭恂]}]
+    kid: 班超越過沙漠，到西域和當地各國打交道。他先讓鄯善與東漢建立聯絡，後來又前往于闐、疏勒等地。
+    detail: 永平十六年班超隨竇固出擊，後與郭恂出使鄯善，確月未詳。若羌一帶取作鄯善國都扜泥的近似點；各西域國自有國王與領地。
+    sources: [後漢書·班超列傳, 後漢書·顯宗孝明帝紀, 後漢書·西域列傳]
+
+  - id: cn.79-baihu
+    type: story
+    title: 雒陽白虎觀討論經典
+    start: "79-11"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉炟, 班固, 魏應]}]
+    kid: 漢章帝請熟悉古書的人到白虎觀，討論大家讀法不同的地方。他也參與討論，讓朝廷把會議內容記下來。
+    detail: 建初四年十一月，詔諸儒會於白虎觀講議五經異同，由魏應承制問難、章帝稱制臨決。事件以雒陽城定位。
+    sources: [後漢書·肅宗孝章帝紀, 後漢書·班固列傳]
+
+  - id: cn.89-yanran
+    type: battle
+    title: 竇憲北征，燕然山刻石
+    start: "89-06"
+    place: cn.yanran
+    importance: 1
+    sides: [{polity: cn.han, leaders: [竇憲, 耿秉, 南單于屯屠何]}]
+    winner: cn.han
+    kid: 竇憲和南匈奴的軍隊合力出塞，打敗北匈奴一支軍隊。回程時，他們把班固寫的文章刻在燕然山的岩壁上。
+    detail: 永元元年六月，漢與南匈奴於稽落山破北單于軍，追擊後登燕然山刻石。地點標在今蒙古國的勒石處，戰場稽落山另在別處，本次未改郡級版圖。
+    sources: [後漢書·孝和孝殤帝紀, 後漢書·竇憲列傳]
+
+  - id: cn.91-western-protectorate
+    type: politics
+    title: 班超成為西域都護
+    start: "91-12"
+    place: cn.qiuci
+    importance: 2
+    sides: [{polity: cn.han, leaders: [班超]}]
+    kid: 班超在西域奔走多年。朝廷派他做西域都護，讓他在龜茲和各國聯絡，也照應往來的道路。
+    detail: 永元三年十二月復置西域都護等官，班超為都護，居龜茲它乾城。它乾城確址待考，事件取龜茲地區作定位。
+    sources: [後漢書·孝和孝殤帝紀, 後漢書·班超列傳]
+
+  - id: cn.105-cai-lun-paper
+    type: story
+    title: 蔡倫把改良的紙送給皇帝
+    start: "~105-06"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [蔡倫, 劉肇]}]
+    kid: 有人用沉重的竹簡寫字，也有人用貴重的絲布。蔡倫改用樹皮、破布和舊魚網等材料造紙，做出了方便使用的紙。
+    detail: 《蔡倫傳》繫奏上於元興元年而未載月，本圖取改元後的約六月。蔡倫以前已有紙，他的貢獻在改良用料、技術與推廣。
+    sources: [後漢書·宦者列傳·蔡倫]

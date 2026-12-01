@@ -1,0 +1,140 @@
+# 事件：106–167（鄧太后、羌亂、地動儀與黨錮）
+events:
+  - id: cn.106-deng-regency
+    type: succession
+    title: 鄧太后在小皇帝身旁主持朝政
+    start: "106-08"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [鄧綏, 劉祜]}]
+    kid: 漢殤帝還是嬰兒時，鄧太后就替他主持朝政。殤帝過世後，新皇帝年紀也小，鄧太后繼續治理，還下令救助遇到天災的人。
+    detail: 元興元年十二月和帝崩，殤帝即位，鄧綏臨朝。延平元年八月殤帝崩，鄧綏立劉祜為安帝，直至 121 年去世前仍主持朝政。《皇后紀》記其減省宮中用度、發倉賑濟等。
+    sources: [後漢書·孝和孝殤帝紀, 後漢書·孝安帝紀, 後漢書·皇后紀上·和熹鄧皇后]
+
+  - id: cn.107-qiang-uprising
+    type: politics
+    title: 西北羌人起事，隴道受阻
+    start: "~107-06"
+    place: cn.ji-tianshui
+    importance: 1
+    sides: [{polity: cn.han, leaders: [王弘, 鄧隲]}]
+    kid: 一些羌人長期被官吏和地方豪強差使，這回又被催著遠征，許多人離開隊伍。幾支羌人聯手起兵，西北往來的山路也被阻斷。
+    detail: 永初元年夏，王弘徵發金城、隴西、漢陽羌騎，行至酒泉多人逃散，遂連鎖起事。其後先零羌滇零在北地自立，集結多部。羌是多個群體的通稱，各部行動與立場不一。
+    sources: [後漢書·孝安帝紀, 後漢書·西羌列傳]
+
+  - id: cn.111-frontier-relocation
+    type: migration
+    title: 西北幾個郡把郡府搬往內地
+    start: "111-03"
+    place: cn.linjing
+    importance: 2
+    sides: [{polity: cn.han}]
+    kid: 西北戰事還沒停，朝廷把幾個郡的官府搬到較安全的地方。許多百姓也被迫離開家園，路上還碰到缺糧。
+    detail: 永初五年三月，隴西自狄道徙襄武，安定徙美陽，北地徙池陽，上郡徙衙；金城前一年已徙襄武。隴西仍在原單元內，其餘遷出者以原地的有效管領不足留白。
+    sources: [後漢書·孝安帝紀, 後漢書·西羌列傳]
+
+  - id: cn.117-longyou-relief
+    type: battle
+    title: 富平交戰後，隴右戰事漸歇
+    start: "117-12"
+    place: cn.fuping-beidi
+    importance: 2
+    sides: [{polity: cn.han, leaders: [任尚, 馬賢, 鄧遵]}]
+    winner: cn.han
+    kid: 漢軍在富平附近打敗先零羌的部隊，一些羌人也向東漢議和。打了十多年的戰事逐漸停歇，搬走的郡府後來才慢慢遷回。
+    detail: 元初四年十二月，任尚、馬賢破先零羌於富平上河，虔人羌多有歸降。翌年狼莫死後，參與起事的部眾進一步離散。事件以北地富平古縣一帶近似，河灘戰地確址待考。
+    sources: [後漢書·孝安帝紀, 後漢書·西羌列傳]
+
+  - id: cn.123-ban-yong
+    type: alliance
+    title: 班勇重新聯絡西域各國
+    start: "~123-05"
+    end: "124-01"
+    place: cn.liuzhong
+    importance: 2
+    sides: [{polity: cn.han, leaders: [班勇]}]
+    kid: 班超的兒子班勇帶人到西域，在柳中建立據點。他先到樓蘭，跟鄯善等國重新合作。
+    detail: 永初元年六月朝廷罷西域都護、撤回吏士。延光二年夏，以班勇為西域長史遣屯柳中，三年正月至樓蘭；柳中是後續據點，起始月份按夏季推估。
+    sources: [後漢書·孝安帝紀, 後漢書·班超列傳附班勇, 後漢書·西域列傳]
+
+  - id: cn.129-frontier-returns
+    type: migration
+    title: 三個邊郡回到舊地
+    start: "129-09"
+    place: cn.linjing
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉保, 虞詡]}]
+    kid: 安定、北地和上郡的官府曾經搬到內地。戰事稍歇後，朝廷把三個郡搬回原來的地方，重新安排百姓生活。
+    detail: 永建四年九月，安定、北地、上郡復舊土。陝甘一帶的防務仍有起伏，安定、北地在 141 年又內徙。
+    sources: [後漢書·孝順孝沖孝質帝紀, 後漢書·虞詡列傳]
+
+  - id: cn.132-zhang-heng-seismoscope
+    type: story
+    title: 張衡做出候風地動儀
+    start: "132-07"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [張衡]}]
+    kid: 張衡造了一件銅器，外面有八條龍。照史書記載，地面震動時，其中一條龍會吐出銅球，讓人知道地震大約來自哪個方向。
+    detail: 《順帝紀》記陽嘉元年七月始作候風地動銅儀，《張衡列傳》記其外形、作用以及曾與隴西地震的驛報相符。原物失傳，內部機構仍有多種復原說法。
+    sources: [後漢書·孝順孝沖孝質帝紀, 後漢書·張衡列傳]
+
+  - id: cn.141-frontier-relocation
+    type: migration
+    title: 安定、北地的郡府再次搬遷
+    start: "141-10"
+    place: cn.linjing
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉保, 趙沖]}]
+    kid: 西北又起了戰事，安定和北地的官府再次搬到內地。住在兩郡的百姓又得面對搬家和重建生活的難題。
+    detail: 永和六年十月，安定徙扶風，北地徙馮翊。安定後來恢復，確月待考；北地仍以原郡治所在地留白。
+    sources: [後漢書·孝順孝沖孝質帝紀, 後漢書·西羌列傳]
+
+  - id: cn.145-guangling
+    type: battle
+    title: 滕撫平定江淮一帶的戰事
+    start: "145-03"
+    end: "~145-11"
+    place: cn.guangling-city
+    importance: 2
+    sides: [{polity: cn.han, leaders: [滕撫]}, {polity: cn.local, leaders: [馬勉, 張嬰]}]
+    winner: cn.han
+    kid: 九江、廣陵一帶已有好幾支隊伍起兵，有的還進了城。滕撫帶兵逐一平定，兩郡百姓的生活才逐漸恢復。
+    detail: 永嘉元年三月滕撫破馬勉等，入冬再平廣陵等部。九江的合肥、歷陽等縣曾陷，未據此改整個九江；廣陵據《滕撫列傳》明載張嬰據廣陵，短期另記。
+    sources: [後漢書·孝順孝沖孝質帝紀, 後漢書·滕撫列傳]
+
+  - id: cn.159-liang-ji
+    type: politics
+    title: 漢桓帝收回梁冀的兵權
+    start: "159-08"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉志, 梁冀, 單超]}]
+    kid: 大將軍梁冀掌權多年。漢桓帝和單超等宮中宦官合作，把兵權收回來。立了功的宦官得到封賞，也變得更有影響力。
+    detail: 延熹二年八月，桓帝收大將軍印綬，梁冀夫婦自殺。單超、徐璜、具瑗、左悺、唐衡五名宦官同日封侯。梁氏掌權及失勢均在漢廷內部。
+    sources: [後漢書·孝桓帝紀, 後漢書·梁冀列傳, 後漢書·宦者列傳]
+
+  - id: cn.162-southern-revolts
+    type: battle
+    title: 荊州與南方郡縣發生戰事
+    start: "162-04"
+    end: "~164-06"
+    place: cn.guangxin
+    importance: 2
+    sides: [{polity: cn.han, leaders: [馮緄, 度尚]}, {polity: cn.local, leaders: [卜陽, 潘鴻]}]
+    winner: cn.han
+    kid: 幾支起事的隊伍從荊州向南走，一度攻下蒼梧等地。朝廷派馮緄和度尚等人前往，戰事到後來才慢慢平息。
+    detail: 延熹五年四月起事者入桂陽、蒼梧等地。《度尚傳》記交趾與蒼梧皆沒，馮緄同年另平武陵；度尚攻討歷時數年。位於蒼梧與交趾的主要行政權恢復月份為推估。
+    sources: [後漢書·孝桓帝紀, 後漢書·馮緄列傳, 後漢書·度尚列傳]
+
+  - id: cn.166-first-partisan-ban
+    type: politics
+    title: 李膺等人被捕，第一次黨錮
+    start: "166-12"
+    end: "167-06"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉志, 李膺, 竇武]}]
+    kid: 李膺等官員被指控結成一夥，朝廷下令把他們關起來。有人替他們求情，後來他們獲釋，卻還是不能再做官，這叫作「黨錮」。
+    detail: 延熹九年末，牢脩告李膺等為黨，受牽連者兩百餘人。翌年六月詔赦，據《黨錮列傳》及《通鑑》，赦歸田里仍禁錮仕進。《桓帝紀》「悉除黨錮」與列傳有異，採列傳解釋。
+    sources: [後漢書·孝桓帝紀, 後漢書·黨錮列傳, 資治通鑑·卷55]

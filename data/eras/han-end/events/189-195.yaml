@@ -84,6 +84,19 @@ events:
       - {polity: cn.dong-zhuo, kind: retreat, path: [cn.luoyang, cn.hangu, cn.changan], start: "191-04", end: "191-04"}
     sources: [三國志·孫破虜傳]
 
+  - id: cn.191-zhang-lu-hanzhong
+    type: politics
+    title: 張魯帶兵進入漢中
+    start: "~191-06"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: cn.liu-yan, leaders: [劉焉]}
+      - {polity: cn.zhang-lu, leaders: [張魯, 張脩]}
+    kid: 劉焉派張魯和張脩帶兵攻下漢中，守郡的蘇固遇害。兩人切斷了通往北方的山道，張魯後來把軍隊收歸自己指揮。
+    detail: 《三國志》卷8〈張魯傳〉記劉焉遣張魯、張脩攻蘇固，張魯後併張脩部眾，與繼任的劉璋反目。《後漢書》卷75〈劉焉傳〉敘張魯得漢中後殺張脩。以攻取郡治代表張魯軍進駐，與劉氏正式決裂較晚。《通鑑》繫於初平二年，無確月，沿用六月近似。
+    sources: [三國志·卷8·張魯傳, 三國志·卷31·劉焉傳, 後漢書·卷75·劉焉傳, 資治通鑑·卷60]
+
   - id: cn.191-yuan-shao-jizhou
     type: politics
     title: 袁紹奪取冀州

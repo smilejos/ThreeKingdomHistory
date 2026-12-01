@@ -1,0 +1,222 @@
+# 勢力（東漢建立至漢靈帝過世）
+# 旗字供地圖顯示；capitals 標主要據點。起點前已存在的勢力以時間軸起月起算。
+polities:
+  - id: cn.han
+    name: 東漢朝廷
+    flag: 漢
+    color: "#E9C46A"
+    kind: court
+    active: {from: "25-06"}
+    leaders:
+      - {name: 劉秀, title: 漢光武帝, from: "25-06"}
+      - {name: 劉莊, title: 漢明帝, from: "57-02"}
+      - {name: 劉炟, title: 漢章帝, from: "75-08"}
+      - {name: 劉肇, title: 漢和帝, from: "88-02"}
+      - {name: 劉隆, title: 漢殤帝, from: "105-12"}
+      - {name: 劉祜, title: 漢安帝, from: "106-08"}
+      - {name: 劉懿, title: 北鄉侯, from: "125-03", to: "125-10"}
+      - {name: 劉保, title: 漢順帝, from: "125-11"}
+      - {name: 劉炳, title: 漢沖帝, from: "144-08"}
+      - {name: 劉纘, title: 漢質帝, from: "145-01"}
+      - {name: 劉志, title: 漢桓帝, from: "146-閏06"}
+      - {name: 劉宏, title: 漢靈帝, from: "168-01"}
+      - {name: 劉辯, title: 漢少帝, from: "189-04"}
+    capitals: [{place: cn.hao, from: "25-06", to: "25-07"}, {place: cn.luoyang, from: "25-10"}]
+    kid: 劉秀重新建立漢朝，後來把首都設在雒陽。因為雒陽在長安以東，後人稱這個朝代為東漢。
+    sources: [後漢書·光武帝紀]
+
+  - id: cn.liu-xuan
+    name: 更始政權
+    flag: 更
+    color: "#493878"
+    kind: court
+    active: {from: "25-06", to: "26-04"}
+    identities: [{name: 更始舊部, flag: 更, from: "25-10"}]
+    leaders: [{name: 劉玄, title: 更始帝, from: "25-06", to: "25-10"}]
+    capitals: [{place: cn.changan, from: "25-06", to: "25-09"}]
+    kid: 劉玄在劉秀之前就當上皇帝，在長安發號施令。赤眉軍打進長安後，他的部下陸續投向別方。
+    sources: [後漢書·劉玄列傳, 資治通鑑·卷40]
+
+  - id: cn.liu-penzi
+    name: 赤眉軍
+    flag: 赤
+    color: "#CF4F54"
+    kind: warlord
+    active: {from: "25-06", to: "27-閏01"}
+    leaders: [{name: 劉盆子、樊崇, from: "25-06"}]
+    capitals:
+      - {place: cn.zheng-huazhou, from: "25-06", to: "25-07"}
+      - {place: cn.changan, from: "25-09", to: "26-01"}
+      - {place: cn.changan, from: "26-09", to: "27-閏01"}
+    kid: 這支起兵的隊伍把眉毛塗紅來辨認自己人，還推了一位少年劉盆子當皇帝。
+    sources: [後漢書·劉盆子列傳, 資治通鑑·卷40, 資治通鑑·卷41]
+
+  - id: cn.wei-xiao
+    name: 隗囂
+    flag: 隗
+    color: "#8467A4"
+    kind: warlord
+    active: {from: "~25-08", to: "34-10"}
+    leaders: [{name: 隗囂, from: "~25-08"}, {name: 隗純, from: "~33-02"}]
+    capitals: [{place: cn.ji-tianshui, from: "~25-08"}]
+    kid: 隗囂在隴右集結隊伍，掌握翻過隴山的道路。他過世後，由兒子隗純接手。
+    sources: [後漢書·隗囂列傳, 資治通鑑·卷40]
+
+  - id: cn.gongsun-shu
+    name: 成家
+    flag: 成
+    color: "#267B6A"
+    kind: court
+    active: {from: "25-06", to: "36-11"}
+    leaders: [{name: 公孫述, from: "25-06"}]
+    capitals: [{place: cn.chengdu, from: "25-06"}]
+    kid: 公孫述在成都建立了叫「成家」的政權，靠四川四周的高山和河道守住地盤。
+    sources: [後漢書·公孫述列傳]
+
+  - id: cn.liu-yong
+    name: 梁王劉永
+    flag: 梁
+    color: "#A24770"
+    kind: warlord
+    active: {from: "25-06", to: "29-08"}
+    leaders: [{name: 劉永, from: "25-06"}, {name: 劉紆, from: "27-07"}]
+    capitals:
+      - {place: cn.suiyang, from: "25-06", to: "26-08"}
+      - {place: cn.suiyang, from: "~27-05", to: "27-07"}
+    kid: 劉永從睢陽出發，招攬張步和董憲一起對抗劉秀。劉永死後，部下擁立他的兒子劉紆。
+    sources: [後漢書·劉永列傳, 資治通鑑·卷40, 資治通鑑·卷41]
+
+  - id: cn.zhang-bu
+    name: 張步
+    flag: 張
+    color: "#467DAD"
+    kind: warlord
+    active: {from: "25-06", to: "29-11"}
+    identities: [{name: 齊王張步, flag: 齊, from: "27-02"}]
+    leaders: [{name: 張步, from: "25-06"}]
+    capitals: [{place: cn.ju-beihai, from: "~25-11", to: "29-10"}]
+    kid: 張步從琅邪一帶起兵，後來以劇城為大本營，掌握青州一帶。
+    sources: [後漢書·張步列傳, 後漢書·耿弇列傳]
+
+  - id: cn.dong-xian
+    name: 董憲
+    flag: 董
+    color: "#829347"
+    kind: warlord
+    active: {from: "25-06", to: "30-02"}
+    leaders: [{name: 董憲, from: "25-06"}]
+    capitals: [{place: cn.tan, from: "25-06", to: "29-08"}]
+    kid: 董憲在東海郡集結人馬，和劉永互相幫忙。漢軍打下郯城後，他帶兵退到海邊。
+    sources: [後漢書·劉永列傳附董憲, 後漢書·光武帝紀]
+
+  - id: cn.li-xian
+    name: 李憲
+    flag: 李
+    color: "#C97B53"
+    kind: warlord
+    active: {from: "25-06", to: "30-01"}
+    leaders: [{name: 李憲, from: "25-06"}]
+    capitals: [{place: cn.shu-lujiang, from: "25-06"}]
+    kid: 李憲在廬江守住了好幾座城，還自稱淮南王。漢軍後來包圍了他的據點舒縣。
+    sources: [後漢書·李憲列傳]
+
+  - id: cn.qin-feng
+    name: 秦豐
+    flag: 秦
+    color: "#617EA7"
+    kind: warlord
+    active: {from: "25-06", to: "29-06"}
+    leaders: [{name: 秦豐, from: "25-06"}]
+    capitals: [{place: cn.liqiu, from: "25-06"}]
+    kid: 秦豐在漢水邊的黎丘附近控制了多座城。漢軍圍城很久，他才出城投降。
+    sources: [後漢書·岑彭列傳, 後漢書·光武帝紀]
+
+  - id: cn.peng-chong
+    name: 彭寵
+    flag: 彭
+    color: "#BC729A"
+    kind: warlord
+    active: {from: "26-02", to: "29-02"}
+    leaders: [{name: 彭寵, from: "26-02"}]
+    capitals: [{place: cn.yuyang-mi, from: "26-02"}, {place: cn.ji-yan, from: "27-03"}]
+    kid: 彭寵曾出兵幫劉秀，後來和朝廷鬧翻，出兵拿下薊城，自稱燕王。
+    sources: [後漢書·彭寵列傳, 後漢書·光武帝紀]
+
+  - id: cn.lu-fang
+    name: 盧芳
+    flag: 盧
+    color: "#6B899D"
+    kind: warlord
+    active: {from: "~25-12", to: "~42-05"}
+    leaders: [{name: 盧芳, from: "~25-12"}]
+    capitals: [{place: cn.jiuyuan-han, from: "29-12", to: "37-02"}]
+    kid: 盧芳得到匈奴首領支持，一度以九原為大本營，掌握北方幾個邊郡。
+    sources: [後漢書·盧芳列傳, 後漢書·光武帝紀]
+
+  - id: cn.dou-rong
+    name: 竇融的河西聯盟
+    flag: 竇
+    color: "#A66863"
+    kind: warlord
+    active: {from: "~25-12", to: "~36-12"}
+    leaders: [{name: 竇融, from: "~25-12"}]
+    kid: 河西的幾位長官推竇融帶頭，一起保護通往西域的路。後來竇融和劉秀合作，河西逐步歸入東漢。
+    sources: [後漢書·竇融列傳, 資治通鑑·卷40]
+
+  - id: cn.local
+    name: 各自為政的州郡
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "25-06"}
+    kid: 有些地方由當地長官或豪強自己管理，他們可能觀望，也可能聯手自保。
+
+  - id: cn.trung-sisters
+    name: 徵氏姊妹
+    flag: 徵
+    color: "#A55185"
+    kind: court
+    active: {from: "40-02", to: "43-01"}
+    leaders: [{name: 徵側、徵貳, from: "40-02"}]
+    capitals: [{place: cn.me-linh, from: "40-02"}]
+    kid: 徵側和妹妹徵貳在交趾起兵，許多城邑響應，徵側自立為王。
+    sources: [後漢書·馬援列傳, 後漢書·南蠻西南夷列傳]
+
+  - id: cn.zhang-jue
+    name: 黃巾軍
+    flag: 黃
+    color: "#D48831"
+    kind: warlord
+    active: {from: "184-02", to: "184-12"}
+    leaders:
+      - {name: 張角、張寶、張梁, from: "184-02"}
+      - {name: 張寶、孫夏等餘部, from: "184-10"}
+    capitals: [{place: cn.guangzong-han, from: "~184-06", to: "184-10"}]
+    kid: 張角和他的同伴約好在各地起兵，用黃頭巾辨認自己人。北方和南陽都有他們的隊伍。
+    sources: [後漢書·孝靈帝紀, 後漢書·皇甫嵩朱儁列傳]
+
+  - id: cn.xiliang
+    name: 涼州起事聯軍
+    flag: 涼
+    color: "#C47A4A"
+    kind: warlord
+    active: {from: "~184-11"}
+    identities: [{name: 馬騰、韓遂, flag: 馬, from: "~189-04"}]
+    leaders:
+      - {name: 北宮伯玉、邊章、韓遂, from: "~184-11"}
+      - {name: 韓遂、李相如, from: "~186-12"}
+      - {name: 王國、韓遂、馬騰, from: "187-04"}
+      - {name: 韓遂、馬騰, from: "~189-04"}
+    capitals: [{place: cn.ji-tianshui, from: "187-04"}]
+    kid: 涼州好幾支隊伍聯手起兵，後來由韓遂、馬騰等人各帶部眾，掌握當地幾座重要的城。
+    sources: [後漢書·孝靈帝紀, 後漢書·董卓列傳, 三國志·馬超傳注引典略, 資治通鑑·卷58, 資治通鑑·卷59]
+
+  - id: cn.liu-yan
+    name: 劉焉、劉璋
+    flag: 劉
+    color: "#F09A84"
+    kind: warlord
+    active: {from: "~188-12"}
+    leaders: [{name: 劉焉, title: 益州牧, from: "~188-12"}]
+    capitals: [{place: cn.mianzhu, from: "~188-12"}]
+    kid: 劉焉到益州後，以綿竹為大本營，用當地官員和軍隊穩住四川盆地一帶。
+    sources: [後漢書·劉焉列傳, 三國志·劉二牧傳, 資治通鑑·卷59]

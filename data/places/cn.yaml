@@ -126,3 +126,31 @@ places:
   - {id: cn.fanyang-chan, name: 繁陽亭, aliases: [繁昌, 受禪臺], kind: city, coord: [113.73, 33.88], tier: 3, modern: 河南臨潁繁城鎮一帶, conf: medium}
   - {id: cn.guangxin, name: 廣信, kind: city, coord: [111.28, 23.48], tier: 3, modern: 廣西梧州, conf: medium}
   - {id: cn.hepu-city, name: 合浦, kind: city, coord: [109.20, 21.66], tier: 3, modern: 廣西合浦一帶, conf: low}
+
+  # ── 東漢前段的根據地 ──
+  - {id: cn.hao, name: 鄗, aliases: [高邑], kind: city, coord: [114.67, 37.54], tier: 3, modern: 河北柏鄉固城店鎮鄗城遺址一帶, conf: medium, kid: 劉秀在鄗城南邊的千秋亭一帶登上皇位。}
+  - {id: cn.zheng-huazhou, name: 鄭, aliases: [鄭縣], kind: city, coord: [109.77, 34.51], tier: 3, modern: 陝西渭南華州區一帶, conf: medium}
+  - {id: cn.suiyang, name: 睢陽, kind: city, coord: [115.64, 34.39], tier: 3, modern: 河南商丘睢陽古城一帶, conf: medium}
+  - {id: cn.shu-lujiang, name: 舒, aliases: [舒縣], kind: city, coord: [116.95, 31.46], tier: 3, modern: 安徽舒城城關一帶（故城位置有歧說）, conf: low}
+  - {id: cn.liqiu, name: 黎丘, kind: city, coord: [112.25, 31.75], tier: 3, modern: 湖北宜城北至襄陽南一帶（近似）, conf: low}
+  - {id: cn.yuyang-mi, name: 漁陽, aliases: [漁陽縣], kind: city, coord: [116.78, 40.32], tier: 3, modern: 北京密雲西南十里堡一帶, conf: medium}
+  - {id: cn.jiuyuan-han, name: 九原, kind: city, coord: [109.82, 40.58], tier: 3, modern: 內蒙古包頭麻池古城一帶, conf: medium}
+  - {id: cn.yiyang-hongnong, name: 宜陽, kind: city, coord: [112.05, 34.44], tier: 3, modern: 河南宜陽韓城鎮東一帶, conf: medium}
+  - {id: cn.linzi, name: 臨淄, aliases: [臨菑], kind: city, coord: [118.30, 36.85], tier: 3, modern: 山東淄博臨淄齊國故城, conf: high}
+  - {id: cn.lueyang-han, name: 略陽, kind: city, coord: [105.94, 35.10], tier: 3, modern: 甘肅秦安隴城鎮一帶, conf: medium}
+  - {id: cn.luomen, name: 落門, aliases: [落門聚], kind: battlefield, coord: [104.99, 34.75], tier: 3, modern: 甘肅武山洛門鎮一帶, conf: medium}
+
+  # ── 東漢前段的邊疆與往來 ──
+  - {id: cn.me-linh, name: 麊泠, aliases: [麋泠], kind: city, coord: [105.72, 21.18], tier: 3, modern: 越南河內麊泠縣一帶（古縣治近似）, conf: low}
+  - {id: cn.buwei, name: 不韋, kind: city, coord: [99.17, 25.11], tier: 3, modern: 雲南保山隆陽一帶（郡治近似）, conf: low}
+  - {id: cn.shanshan, name: 鄯善, aliases: [扜泥城], kind: city, coord: [88.17, 39.03], tier: 3, modern: 新疆若羌縣城附近（王都位置有歧說）, conf: low}
+  - {id: cn.yanran, name: 燕然山刻石, kind: mountain, coord: [104.55, 45.18], tier: 3, modern: 蒙古國中戈壁省西南杭愛山東南側刻石處, conf: high}
+  - {id: cn.qiuci, name: 龜茲, kind: city, coord: [82.95, 41.72], tier: 3, modern: 新疆庫車皮朗古城一帶, conf: medium}
+  - {id: cn.liuzhong, name: 柳中, kind: fort, coord: [89.69, 42.83], tier: 3, modern: 新疆鄯善縣魯克沁一帶, conf: medium}
+  - {id: cn.linjing, name: 臨涇, kind: city, coord: [107.20, 35.70], tier: 3, modern: 甘肅鎮原一帶（古郡治近似）, conf: low}
+  - {id: cn.guangling-city, name: 廣陵, kind: city, coord: [119.44, 32.43], tier: 3, modern: 江蘇揚州蜀岡廣陵城遺址一帶, conf: medium}
+
+  # ── 東漢後期戰事 ──
+  - {id: cn.guangzong-han, name: 廣宗, kind: battlefield, coord: [115.28, 36.98], tier: 3, modern: 河北威縣東一帶（古城近似）, conf: low}
+  - {id: cn.changshe, name: 長社, kind: city, coord: [113.69, 34.24], tier: 3, modern: 河南長葛西北一帶, conf: medium}
+  - {id: cn.fuping-beidi, name: 富平, kind: city, coord: [106.17, 37.94], tier: 3, modern: 寧夏吳忠西南黃河沿岸一帶（古縣治近似）, conf: low}

@@ -1,0 +1,188 @@
+# 事件：168–189（朝廷政爭、地方起兵與州牧權力擴大）
+events:
+  - id: cn.168-palace-struggle
+    type: politics
+    title: 竇武和陳蕃在宮廷鬥爭中失敗
+    start: "168-09"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [竇武, 陳蕃, 曹節]}]
+    kid: 竇武和陳蕃想除掉掌握宮中權力的幾名宦官。消息走漏後，宦官先行動，竇武和陳蕃都沒能活下來。
+    detail: 建寧元年九月，曹節等假託皇帝詔令對付竇武、陳蕃，竇太后遷居南宮。宮廷權力有變，中央控制的郡未因此移交。
+    sources: [後漢書·孝靈帝紀, 後漢書·陳蕃列傳, 後漢書·竇武列傳]
+
+  - id: cn.169-second-partisan-ban
+    type: politics
+    title: 朝廷再次下令搜捕黨人
+    start: "169-10"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉宏, 李膺, 杜密, 侯覽]}]
+    kid: 朝廷再次抓捕被叫作「黨人」的官員和讀書人，李膺、杜密也在其中。許多人連家人都受牽連，不能出來做官。
+    detail: 建寧二年十月大捕黨人，李膺、杜密等死，妻子徙邊。熹平五年禁錮擴及故吏、門生和親屬，光和二年部分放寬；184 年三月才大赦黨人。
+    sources: [後漢書·孝靈帝紀, 後漢書·黨錮列傳, 資治通鑑·卷56]
+
+  - id: cn.175-stone-classics
+    type: story
+    title: 蔡邕把經典刻上石碑
+    start: "~175-06"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [蔡邕]}]
+    kid: 古書一抄再抄，容易抄出不同的字。蔡邕和同伴校對經典，把定下來的文字刻上石碑，放在太學門外讓大家查對。
+    detail: 熹平四年蔡邕等奏請正定經文，朝廷允准後刻碑，今稱熹平石經。確月未詳，事件以開始校定的年份為準。
+    sources: [後漢書·蔡邕列傳]
+
+  - id: cn.177-xianbei-campaign
+    type: battle
+    title: 漢軍出塞討鮮卑失利
+    start: "177-08"
+    place: cn.jiuyuan-han
+    importance: 2
+    sides: [{polity: cn.han, leaders: [夏育, 田晏, 臧旻]}]
+    kid: 邊境多次發生衝突，東漢派三路軍隊北上。鮮卑首領檀石槐分兵迎戰，漢軍沒能取勝，只好退回。
+    detail: 熹平六年八月三路各出高柳、雲中、雁門。戰地在塞外，事件取九原代表北部邊郡；現有上色範圍未因此改變。
+    sources: [後漢書·孝靈帝紀, 後漢書·烏桓鮮卑列傳, 資治通鑑·卷57]
+
+  - id: cn.178-southern-unrest
+    type: politics
+    title: 合浦、交趾一帶的居民起事
+    start: "178-01"
+    place: cn.hepu-city
+    importance: 2
+    sides: [{polity: cn.han}, {polity: cn.local, leaders: [烏滸各部]}]
+    kid: 合浦、交趾一帶有居民起事，九真和日南也有人響應。這些戰事讓東漢最南邊的幾個郡再次動盪。
+    detail: 光和元年正月，烏滸起事者與九真、日南響應者攻沒郡縣。記載未清楚分辨各郡失守治所與恢復日期，地圖保留郡級顏色。
+    sources: [後漢書·孝靈帝紀]
+
+  - id: cn.184-yellow-turbans
+    type: politics
+    title: 張角發動黃巾起義
+    start: "184-02"
+    place: cn.guangzong-han
+    importance: 1
+    sides:
+      - {polity: cn.zhang-jue, leaders: [張角, 張寶, 張梁]}
+      - {polity: cn.han, leaders: [劉宏, 何進]}
+    kid: 東漢末年不少人生活困難，追隨張角的人分頭起兵，用黃頭巾辨認彼此。朝廷急忙派兵應戰，也赦免了受黨錮牽連的人。
+    detail: 《靈帝紀》在中平元年二月記起事，三月赦黨人，但同紀載十二月才正式改元，故畫面二月仍顯示光和。事件以張角後來固守的廣宗代表河北起事區。
+    sources: [後漢書·孝靈帝紀, 後漢書·皇甫嵩朱儁列傳, 資治通鑑·卷58]
+
+  - id: cn.184-changshe
+    type: battle
+    title: 皇甫嵩在長社打退黃巾軍
+    start: "184-05"
+    place: cn.changshe
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [皇甫嵩, 朱儁, 曹操]}
+      - {polity: cn.zhang-jue, leaders: [波才]}
+    winner: cn.han
+    kid: 波才帶黃巾軍包圍長社。皇甫嵩趁機出城反擊，碰上曹操帶兵來援，漢軍解了長社的包圍。
+    detail: 《靈帝紀》以五月繫長社勝；《皇甫嵩傳》記漢軍依風縱火破圍，收合援軍進擊。黃巾圍的是長社縣，潁川郡治陽翟未據此改色。
+    sources: [後漢書·孝靈帝紀, 後漢書·皇甫嵩列傳, 資治通鑑·卷58]
+
+  - id: cn.184-wan-yellow-turbans
+    type: siege
+    title: 宛城的黃巾軍與漢軍拉鋸
+    start: "184-06"
+    end: "184-11"
+    place: cn.wan
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [朱儁, 徐璆, 秦頡]}
+      - {polity: cn.zhang-jue, leaders: [趙弘, 韓忠, 孫夏]}
+    winner: cn.han
+    kid: 南陽黃巾軍占住宛城。朱儁和幾位地方長官圍了幾個月，城內的隊伍換過幾次首領，最後漢軍拿回了宛城。
+    detail: 《朱儁傳》記張曼成先屯宛外，死後趙弘據宛；六月至八月受圍，後經韓忠、孫夏等接續抵抗。《靈帝紀》記十一月朱儁拔宛；期間以郡治被圍標為對峙。
+    sources: [後漢書·孝靈帝紀, 後漢書·朱儁列傳, 資治通鑑·卷58]
+
+  - id: cn.184-guangzong
+    type: siege
+    title: 廣宗與下曲陽的黃巾主力戰敗
+    start: "184-10"
+    end: "184-11"
+    place: cn.guangzong-han
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [皇甫嵩]}
+      - {polity: cn.zhang-jue, leaders: [張梁, 張寶]}
+    winner: cn.han
+    kid: 張角病逝後，弟弟們繼續帶兵。皇甫嵩先在廣宗打敗張梁，再攻下張寶守的下曲陽。黃巾軍主力散了，各地仍有人繼續抵抗。
+    detail: 《靈帝紀》繫廣宗之戰於十月、下曲陽於十一月。廣宗和下曲陽是冀州主要拉鋸點，圖以鉅鹿單元代表，並非其所有縣同時失陷。
+    sources: [後漢書·孝靈帝紀, 後漢書·皇甫嵩列傳, 資治通鑑·卷58]
+
+  - id: cn.184-liangzhou-revolt
+    type: politics
+    title: 涼州多支隊伍聯手起兵
+    start: "~184-11"
+    place: cn.yunwu
+    importance: 1
+    sides:
+      - {polity: cn.xiliang, leaders: [北宮伯玉, 邊章, 韓遂]}
+      - {polity: cn.han, leaders: [陳懿]}
+    kid: 黃巾起義還在各地延續時，涼州也有幾支隊伍聯手起兵。他們推舉首領攻打金城，朝廷一時拿不回這塊地盤。
+    detail: 《靈帝紀》《通鑑》列在下曲陽平定之後，以約十一月為起月。北地先零羌與枹罕、河關等地武裝推北宮伯玉、李文侯為將，邊章、韓遂掌軍政，金城太守陳懿遇害。
+    sources: [後漢書·孝靈帝紀, 後漢書·董卓列傳, 後漢書·西羌列傳, 資治通鑑·卷58]
+
+  - id: cn.187-hanyang
+    type: battle
+    title: 涼州聯軍取得漢陽
+    start: "187-04"
+    place: cn.ji-tianshui
+    importance: 2
+    sides:
+      - {polity: cn.xiliang, leaders: [韓遂, 王國, 馬騰]}
+      - {polity: cn.han, leaders: [耿鄙, 傅燮]}
+    winner: cn.xiliang
+    kid: 漢軍去攻打韓遂時，自己人出了變故。韓遂的軍隊攻進漢陽，馬騰也加入聯軍。通往河西的路越來越難走，沿路各郡多半靠自己守城。
+    detail: 中平四年四月，涼州刺史耿鄙軍變，漢陽太守傅燮守冀戰死，韓遂已在前一冬攻隴西並結納太守李相如。河西各郡以這次州軍瓦解近似轉入地方自理，確月未詳。《通鑑》卷61 到興平元年才明載道路受阻、河西請求另置一州，《龐淯傳》裴注引《典略》把分置繫於建安初，並有武威太守的任命。
+    sources: [三國志·卷18·龐淯傳注引典略, 後漢書·孝靈帝紀, 後漢書·傅燮列傳, 後漢書·董卓列傳, 資治通鑑·卷61]
+
+  - id: cn.188-governors
+    type: politics
+    title: 朝廷讓州牧掌管地方軍政
+    start: "188-03"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉宏, 劉焉, 劉虞, 黃琬]}]
+    kid: 各地戰事多，朝廷讓一些州的長官有更大的權力，稱為「州牧」。劉焉去益州，劉虞去幽州，各自想辦法穩住當地。
+    detail: 《資治通鑑》卷59 繫於中平五年三月（劉焉建議改置牧伯，以劉焉為益州牧、黃琬為豫州牧、劉虞為幽州牧）；《後漢書·靈帝紀》只記「是歲，改刺史，新置牧」。本圖從《通鑑》取三月。
+    sources: [後漢書·孝靈帝紀, 後漢書·劉焉列傳, 三國志·劉二牧傳, 資治通鑑·卷59]
+
+  - id: cn.189-chencang
+    type: siege
+    title: 皇甫嵩解陳倉之圍
+    start: "188-11"
+    end: "189-02"
+    place: cn.chencang
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [皇甫嵩, 董卓]}
+      - {polity: cn.xiliang, leaders: [王國]}
+    winner: cn.han
+    kid: 王國圍攻陳倉，守軍撐了兩個多月。皇甫嵩等到敵軍退去時才出兵，守住了往長安的要道。
+    detail: 中平五年十一月王國圍陳倉，次年二月退軍敗於皇甫嵩。韓遂等廢王國，曾推閻忠，閻忠病死後諸部互爭；陳倉未易手，扶風郡治槐里也未改色。
+    sources: [後漢書·孝靈帝紀, 後漢書·皇甫嵩列傳, 資治通鑑·卷59]
+
+  - id: cn.188-liu-yan
+    type: politics
+    title: 劉焉到綿竹治理益州
+    start: "~188-12"
+    place: cn.mianzhu
+    importance: 2
+    sides: [{polity: cn.liu-yan, leaders: [劉焉, 賈龍]}]
+    kid: 益州先有馬相等人起兵，賈龍平定後迎接劉焉。劉焉把辦公和駐軍的地方搬到綿竹，逐步掌握四川盆地的主要城市。
+    detail: 《劉焉傳》《劉二牧傳》均有賈龍迎焉、徙治綿竹之記。《劉二牧傳》另記董扶求任蜀郡屬國都尉，隨劉焉入蜀。地圖據地方軍隊、主要治所及董扶隨行推估管領範圍，劉焉仍以漢官身分行事。馬相與張角的起義相隔數年，為各自起兵。
+    sources: [後漢書·劉焉列傳, 三國志·劉二牧傳, 資治通鑑·卷59]
+
+  - id: cn.189-shao-emperor
+    type: succession
+    title: 漢靈帝去世，劉辯即位
+    start: "189-04"
+    place: cn.luoyang
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉宏, 劉辯, 何太后, 何進]}]
+    kid: 漢靈帝去世後，皇子劉辯登上皇位。何太后主持朝政，大將軍何進掌握兵權。雒陽城裡，各方對該怎麼治理意見不同。
+    detail: 中平六年四月靈帝崩，劉辯即位，尊何皇后為皇太后，改元光熹，《孝靈帝紀》作「光喜」。何進遇害與董卓進京在八月，接下來見漢末時段。
+    sources: [後漢書·孝靈帝紀, 後漢書·何進列傳, 資治通鑑·卷59]

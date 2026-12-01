@@ -72,25 +72,25 @@ changes:
   - {t: "189-08", unit: han140.kuaiji, owner: cn.han}
   - {t: "189-08", unit: han140.wu, owner: cn.han}
   - {t: "189-08", unit: han140.yuzhang, owner: cn.han}
-  # 益州：劉焉 188 年任益州牧，已自成一方
-  - {t: "189-08", unit: han140.hanzhong, owner: cn.liu-yan}
+  # 益州：劉焉掌綿竹周邊，漢中與南中等地另按郡治記錄
+  - {t: "189-08", unit: han140.hanzhong, owner: cn.han}
   - {t: "189-08", unit: han140.ba, owner: cn.liu-yan}
   - {t: "189-08", unit: han140.guanghan, owner: cn.liu-yan}
   - {t: "189-08", unit: han140.shu, owner: cn.liu-yan}
   - {t: "189-08", unit: han140.qianwei, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.zangke, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.yuexi, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.yizhou, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.yongchang, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.guanghan-sg, owner: cn.liu-yan}
+  - {t: "189-08", unit: han140.zangke, owner: cn.han}
+  - {t: "189-08", unit: han140.yuexi, owner: cn.han}
+  - {t: "189-08", unit: han140.yizhou, owner: cn.han}
+  - {t: "189-08", unit: han140.yongchang, owner: cn.han}
+  - {t: "189-08", unit: han140.guanghan-sg, owner: cn.han}
   - {t: "189-08", unit: han140.shu-sg, owner: cn.liu-yan}
-  - {t: "189-08", unit: han140.qianwei-sg, owner: cn.liu-yan}
-  # 涼州：韓遂、馬騰自 184 年起割據涼州東部；河西諸郡各自為政
+  - {t: "189-08", unit: han140.qianwei-sg, owner: cn.han}
+  # 涼州：起事諸部已據隴西、漢陽與金城，河西各郡自理
   - {t: "189-08", unit: han140.longxi, owner: cn.xiliang}
   - {t: "189-08", unit: han140.hanyang, owner: cn.xiliang}
   - {t: "189-08", unit: han140.jincheng, owner: cn.xiliang}
-  - {t: "189-08", unit: han140.wudu, owner: cn.xiliang}
-  - {t: "189-08", unit: han140.anding, owner: cn.xiliang}
+  - {t: "189-08", unit: han140.wudu, owner: cn.han}
+  - {t: "189-08", unit: han140.anding, owner: cn.han}
   - {t: "189-08", unit: han140.beidi, owner: null, note: 北地郡已內徙，原地為羌胡所居}
   - {t: "189-08", unit: han140.wuwei, owner: cn.local}
   - {t: "189-08", unit: han140.zhangye, owner: cn.local}
@@ -119,12 +119,12 @@ changes:
   - {t: "189-08", unit: han140.xuantu, owner: cn.han}
   - {t: "189-08", unit: han140.lelang, owner: cn.han}
   - {t: "189-08", unit: han140.liaodong-sg, owner: cn.han}
-  # 交州：士燮兄弟分任交趾、九真、合浦、南海太守
-  - {t: "189-08", unit: han140.jiaozhi, owner: cn.shi-xie}
-  - {t: "189-08", unit: han140.jiuzhen, owner: cn.shi-xie}
-  - {t: "189-08", unit: han140.rinan, owner: cn.shi-xie}
-  - {t: "189-08", unit: han140.hepu, owner: cn.shi-xie}
-  - {t: "189-08", unit: han140.nanhai, owner: cn.shi-xie}
+  # 交州：士燮兄弟擴大管領發生於朱符遇害後
+  - {t: "189-08", unit: han140.jiaozhi, owner: cn.han}
+  - {t: "189-08", unit: han140.jiuzhen, owner: cn.han}
+  - {t: "189-08", unit: han140.rinan, owner: cn.han}
+  - {t: "189-08", unit: han140.hepu, owner: cn.han}
+  - {t: "189-08", unit: han140.nanhai, owner: cn.han}
   - {t: "189-08", unit: han140.cangwu, owner: cn.han}
   - {t: "189-08", unit: han140.yulin, owner: cn.han}
 
@@ -204,6 +204,22 @@ changes:
   - {t: "190-01", unit: han140.cangwu, owner: cn.local}
   - {t: "190-01", unit: han140.yulin, owner: cn.local}
 
+  # 朝廷失去直接控制後，按郡縣自理著色；正月是地圖分期，逐郡交接月份未詳。
+  - {t: "~190-01", unit: han140.hanzhong, owner: cn.local, note: 《三國志》卷8〈張魯傳〉記張魯進兵前由太守蘇固守郡，隨朝廷失勢分期暫列地方官自理}
+  - {t: "~190-01", unit: han140.zangke, owner: cn.local, note: 《三國志》卷31〈劉焉傳〉只見蜀中軍政易手，牂柯沿郡府自理近似，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.yuexi, owner: cn.local, note: 《三國志》卷31〈劉焉傳〉無越嶲郡治易手年月，沿郡府自理近似，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.yizhou, owner: cn.local, note: 《三國志》卷39〈董和傳〉較晚方見劉璋任用太守；此前郡府自理，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.yongchang, owner: cn.local, note: 《三國志》卷43〈呂凱傳〉見永昌郡吏在偏遠地區守郡，早年隸屬待考，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.guanghan-sg, owner: cn.local, note: 《華陽國志》卷2 以陰平為舊廣漢北部都尉治；《三國志》卷31 未載該治所易手，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.qianwei-sg, owner: cn.local, note: 《華陽國志》卷4 載朱提為犍為南部；《三國志》卷31 的任岐治理屬犍為郡，朱提自理起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.anding, owner: cn.local, note: 《三國志》卷46〈孫堅傳〉裴注載官軍曾屯安定；卷1 至建安十六年方明載楊秋據守，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.wudu, owner: cn.local, note: 《三國志》卷30 裴注引《魏略·西戎傳》記武都氐部久有首領，郡治去向欠詳，起月取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.jiaozhi, owner: cn.local, note: 《三國志》卷49 記士燮先任交趾太守，朱符死後士氏勢力擴大；郡守自理取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.jiuzhen, owner: cn.local, note: 《三國志》卷49 記朱符遇害後士䵋才領九真，此前郡府自理取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.rinan, owner: cn.local, note: 《三國志》卷49 只記士賜早年任日南太守，士燮此時無督郡之記；郡府自理取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.hepu, owner: cn.local, note: 《三國志》卷49 裴注引《吳書》載士壹於董卓入關後才歸鄉，郡府自理取朝廷失勢分期}
+  - {t: "~190-01", unit: han140.nanhai, owner: cn.local, note: 《三國志》卷49 記朱符遇害後士武才領南海，此前郡府自理取朝廷失勢分期}
+
   # ═══ 190 ═══
   - {t: "190-03", unit: han140.nanyang, owner: cn.yuan-shu, note: 孫堅殺張咨，袁術據南陽}
   - {t: "190-06", unit: han140.nanjun, owner: cn.liu-biao, note: 劉表單騎入宜城，平定荊州}
@@ -218,7 +234,7 @@ changes:
   - {t: "191-01", unit: han140.changsha, owner: cn.liu-biao, note: 孫堅北上後，長沙歸劉表}
   - {t: "191-01", unit: han140.runan, owner: cn.yuan-shu}
   - {t: "191-04", unit: han140.henan, owner: null, event: cn.191-sun-jian-luoyang, note: 董卓西撤，洛陽一帶殘破無主}
-  - {t: "191-06", unit: han140.hanzhong, owner: cn.zhang-lu, note: 張魯據漢中}
+  - {t: "~191-06", unit: han140.hanzhong, owner: cn.zhang-lu, event: cn.191-zhang-lu-hanzhong, note: 張魯受劉焉命與張脩攻取漢中，按當地領兵者著色；《資治通鑑》卷60 繫初平二年，六月沿既有推估}
   - {t: "191-07", unit: han140.wei, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
   - {t: "191-07", unit: han140.julu, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
   - {t: "191-07", unit: han140.changshan, owner: cn.yuan-shao, event: cn.191-yuan-shao-jizhou}
@@ -323,6 +339,11 @@ changes:
   - {t: "196-08", unit: han140.kuaiji, owner: cn.sun, note: 孫策破王朗}
   - {t: "196-12", unit: han140.nanyang, owner: cn.zhang-xiu, note: 張濟死，張繡領其眾屯宛，與劉表結盟}
 
+  - {t: "~196-12", unit: han140.jiaozhi, owner: cn.shi-xie, event: cn.196-shi-xie-command, note: 士燮已任交趾太守，朱符遇害後成為地方軍政核心，取建安元年末近似}
+  - {t: "~196-12", unit: han140.jiuzhen, owner: cn.shi-xie, event: cn.196-shi-xie-command, note: 《三國志》卷49 記士䵋由徐聞令領九真，依朱符遇害與張津接任的先後推估}
+  - {t: "~196-12", unit: han140.hepu, owner: cn.shi-xie, event: cn.196-shi-xie-command, note: 《三國志》卷49 記士壹領合浦，依朱符遇害與張津接任的先後推估}
+  - {t: "~196-12", unit: han140.nanhai, owner: cn.shi-xie, event: cn.196-shi-xie-command, note: 《三國志》卷49 記士武領南海，依朱符遇害與張津接任的先後推估}
+
   # ═══ 197 ═══
   - {t: "197-01", unit: han140.nanyang, owner: [cn.cao, cn.zhang-xiu], event: cn.197-wancheng}
   - {t: "197-03", unit: han140.nanyang, owner: cn.zhang-xiu}
@@ -407,6 +428,7 @@ changes:
   - {t: "206-03", unit: han140.taiyuan, owner: cn.cao, event: cn.206-huguan}
   - {t: "206-03", unit: han140.yanmen, owner: cn.cao, event: cn.206-huguan}
   - {t: "206-03", unit: han140.hedong, owner: cn.cao, event: cn.206-huguan, note: 杜畿平定河東}
+  - {t: "~207-06", unit: han140.rinan, owner: cn.shi-xie, note: 《三國志》卷49 記張津死後士燮受命督交州七郡，日南按州南部軍政近似；《萬曆廣東通志》卷2 繫建安十二年，暫取年中，日南郡守待考}
   - {t: "207-09", unit: han140.liaoxi, owner: cn.cao, event: cn.207-bailangshan}
   - {t: "207-09", unit: han140.liaodong-sg, owner: cn.cao, event: cn.207-bailangshan}
 
@@ -436,21 +458,23 @@ changes:
   - {t: "~211-06", unit: han140.hepu, owner: cn.sun, event: cn.211-jiaozhou, note: 東部由孫方派官管領；士氏仍掌交趾一帶}
   - {t: "211-09", unit: han140.pingyi, owner: cn.cao, event: cn.211-tongguan, note: 關中戰後收束，隴右部分仍由馬韓一方活動}
   - {t: "211-09", unit: han140.fufeng, owner: cn.cao, event: cn.211-tongguan, note: 關中戰後收束，隴右部分仍由馬韓一方活動}
-  - {t: "~212-01", unit: han140.anding, owner: cn.cao, note: 張既招撫安定楊秋，前後確月難定（《三國志·張既傳》）}
+  - {t: "211-09", unit: han140.anding, owner: cn.xiliang, event: cn.211-tongguan, note: 《三國志》卷1〈武帝紀〉載楊秋參與馬超、韓遂聯軍，九月戰敗後奔據安定；此前管領始點待考}
+  - {t: "211-10", unit: han140.anding, owner: cn.cao, note: 《三國志》卷1〈武帝紀〉載十月曹操圍安定，楊秋降、復爵留撫其民}
+  - {t: "~212-12", unit: han140.yizhou, owner: cn.liu-yan, note: 《三國志》卷39、43 載劉璋任董和為益州太守，確月未詳；以郡吏李恢在劉備回兵攻劉璋前已通州府、冬季轉投劉備作最遲近似}
   - {t: "~214-06", unit: han140.ba, owner: cn.liu-bei, event: cn.214-chengdu}
   - {t: "~214-06", unit: han140.guanghan, owner: cn.liu-bei, event: cn.214-chengdu}
   - {t: "~214-06", unit: han140.shu, owner: cn.liu-bei, event: cn.214-chengdu}
   - {t: "~214-06", unit: han140.qianwei, owner: cn.liu-bei, event: cn.214-chengdu}
-  - {t: "~214-06", unit: han140.zangke, owner: cn.liu-bei, event: cn.214-chengdu}
-  - {t: "~214-06", unit: han140.yuexi, owner: cn.liu-bei, event: cn.214-chengdu}
+  - {t: "~214-06", unit: han140.zangke, owner: cn.liu-bei, event: cn.214-chengdu, note: 成都易手後按南中轉隸推估；《三國志》卷43〈李恢傳〉後見牂柯由朱褒反叛，早年郡治交接待考}
+  - {t: "~214-06", unit: han140.yuexi, owner: cn.liu-bei, event: cn.214-chengdu, note: 成都易手後按南中轉隸推估；《三國志》卷40〈李嚴傳〉後見劉備部將李嚴應援被高定圍攻的越嶲新道}
   - {t: "~214-06", unit: han140.yizhou, owner: cn.liu-bei, event: cn.214-chengdu}
-  - {t: "~214-06", unit: han140.yongchang, owner: cn.liu-bei, event: cn.214-chengdu}
-  - {t: "~214-06", unit: han140.guanghan-sg, owner: cn.liu-bei, event: cn.214-chengdu}
+  - {t: "~214-06", unit: han140.yongchang, owner: cn.liu-bei, event: cn.214-chengdu, note: 《三國志》卷43〈呂凱傳〉記呂凱、王伉守郡十餘年，依成都易手近似歸屬，郡府仍以地方官自守}
+  - {t: "~214-06", unit: han140.guanghan-sg, owner: cn.liu-bei, event: cn.214-chengdu, note: 《華陽國志》卷2 載陰平舊為廣漢北部都尉治；此處借成都易手近似，陰平實際交接待考}
   - {t: "~214-06", unit: han140.shu-sg, owner: cn.liu-bei, event: cn.214-chengdu}
-  - {t: "~214-06", unit: han140.qianwei-sg, owner: cn.liu-bei, event: cn.214-chengdu}
+  - {t: "~214-06", unit: han140.qianwei-sg, owner: cn.liu-bei, event: cn.214-chengdu, note: 《三國志》卷45《季漢輔臣贊》原注載蜀定後鄧方任犍為屬國都尉；《華陽國志》卷4 載次年以朱提名郡，接管月隨成都易手近似}
   - {t: "~214-07", unit: han140.hanyang, owner: cn.cao, event: cn.214-longyou, note: 夏侯淵平隴右，按郡治粗略記錄}
   - {t: "~214-07", unit: han140.longxi, owner: cn.cao, event: cn.214-longyou, note: 夏侯淵平隴右，按郡治粗略記錄}
-  - {t: "~214-07", unit: han140.wudu, owner: cn.cao, event: cn.214-longyou, note: 夏侯淵平隴右，按郡治粗略記錄}
+  - {t: "~214-07", unit: han140.wudu, owner: cn.cao, event: cn.214-longyou, note: 《三國志》卷9〈夏侯淵傳〉載夏侯淵攻武都下辨氐羌，沿用隴右戰事近似；卷1 至次年仍見武都氐人阻曹軍}
   - {t: "~215-01", unit: han140.jincheng, owner: cn.cao, event: cn.214-longyou, note: 韓遂退走後，主要城邑逐步納入曹方}
   - {t: "~215-07", unit: han140.jiangxia, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉以湘水劃分荊州}
   - {t: "~215-07", unit: han140.changsha, owner: cn.sun, event: cn.215-xiang-river, note: 孫劉以湘水劃分荊州}

@@ -1,0 +1,316 @@
+# 事件：25–36（東漢建立、群雄並立與隴蜀平定）
+events:
+  - id: cn.25-han-founded
+    type: founding
+    title: 劉秀在鄗登上皇位
+    start: "25-06"
+    place: cn.hao
+    importance: 1
+    sides: [{polity: cn.han, leaders: [劉秀]}]
+    kid: 王莽的政權倒下後，好幾支隊伍各有地盤。劉秀曾帶兵打下河北不少城，在鄗城南邊登上皇位，東漢從這裡開始。
+    detail: 劉秀於鄗南千秋亭五成陌即帝位，改元建武，並改鄗為高邑。當時劉玄仍據長安，公孫述已在成都稱帝。事件點取故鄗城一帶。
+    sources: [後漢書·光武帝紀上, 資治通鑑·卷40]
+
+  - id: cn.25-luoyang-surrenders
+    type: siege
+    title: 朱鮪打開雒陽城門
+    start: "25-07"
+    end: "25-09"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [吳漢, 岑彭, 劉秀]}
+      - {polity: cn.liu-xuan, leaders: [朱鮪]}
+    winner: cn.han
+    kid: 劉秀派兵圍住雒陽。守城的朱鮪怕投降後被追究舊事，岑彭替劉秀帶話保證他的安全。朱鮪最後帶守軍出城投降。
+    detail: 建武元年七月，劉秀遣吳漢等圍朱鮪，九月朱鮪交城。朱鮪曾參與殺害劉秀兄長劉縯，受降後仍獲任用。
+    sources: [後漢書·光武帝紀上, 後漢書·岑彭列傳, 資治通鑑·卷40]
+
+  - id: cn.25-red-eyebrows-changan
+    type: battle
+    title: 赤眉軍進入長安
+    start: "25-09"
+    end: "25-10"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.liu-penzi, leaders: [樊崇, 劉盆子]}
+      - {polity: cn.liu-xuan, leaders: [劉玄, 李松]}
+    winner: cn.liu-penzi
+    kid: 赤眉軍在長安東邊推立少年劉盆子當皇帝，接著攻進長安。更始帝劉玄逃出城，後來向赤眉交出了皇帝的印信。
+    detail: 六月於鄭縣北立劉盆子，九月在更始降將協力下入長安，十月劉玄降。版圖按長安易手改色，外圍各營保仍可能自守。
+    routes:
+      - {polity: cn.liu-penzi, kind: march, path: [[109.09, 34.53], cn.changan], start: "25-09", end: "25-09", label: 由高陵入城}
+    sources: [後漢書·劉玄劉盆子列傳, 資治通鑑·卷40]
+
+  - id: cn.25-capital-luoyang
+    type: politics
+    title: 劉秀定都雒陽
+    start: "25-10"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉秀]}]
+    kid: 劉秀進了剛接收的雒陽城，在這裡設立首都。從這時起，朝廷就在雒陽發出命令、聯絡各地。
+    detail: 建武元年冬十月車駕入雒陽，居南宮。《後漢書》常用「雒陽」，也寫作洛陽。
+    sources: [後漢書·光武帝紀上, 資治通鑑·卷40]
+
+  - id: cn.25-hexi-alliance
+    type: alliance
+    title: 河西各郡推舉竇融
+    start: "~25-12"
+    place: cn.guzang
+    importance: 2
+    sides: [{polity: cn.dou-rong, leaders: [竇融, 梁統, 史苞]}]
+    kid: 長安大亂後，河西幾位長官商量一起守家園，請竇融帶頭。他們約好哪裡有危險，附近各郡就來幫忙。
+    detail: 更始敗後，梁統、史苞等推張掖屬國都尉竇融行河西五郡大將軍事，確月未詳。以聯盟中的武威郡治姑臧定位，竇融本人仍居其屬國。
+    sources: [後漢書·竇融列傳, 資治通鑑·卷40]
+
+  - id: cn.26-peng-chong-revolt
+    type: siege
+    title: 彭寵圍攻薊城
+    start: "26-02"
+    end: "27-03"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.peng-chong, leaders: [彭寵]}
+      - {polity: cn.han, leaders: [朱浮, 鄧隆]}
+    winner: cn.peng-chong
+    kid: 原先幫助劉秀的漁陽太守彭寵和朝廷鬧翻，帶兵圍攻薊城，還打退援軍。薊城失守後，他自稱燕王。
+    detail: 《光武帝紀》在建武二年二月記彭寵攻薊，八月鄧隆救援失利，三年三月薊陷。彭寵也略得上谷、右北平數縣，這兩個郡按治所仍保留漢色。
+    routes:
+      - {polity: cn.peng-chong, kind: march, path: [cn.yuyang-mi, [116.66, 40.13], cn.ji-yan], start: "26-02", end: "26-02"}
+    sources: [後漢書·光武帝紀上, 後漢書·彭寵列傳, 資治通鑑·卷40, 資治通鑑·卷41]
+
+  - id: cn.26-suiyang
+    type: siege
+    title: 蓋延攻下睢陽
+    start: "26-04"
+    end: "26-08"
+    place: cn.suiyang
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [蓋延, 馬武]}
+      - {polity: cn.liu-yong, leaders: [劉永, 蘇茂]}
+    winner: cn.han
+    kid: 漢將蓋延圍住梁王劉永的大本營睢陽。城被攻下後，劉永逃走，漢軍接著拿下沛、楚、臨淮一帶。
+    detail: 漢軍夏四月開始圍城，八月克睢陽。劉永先後退至虞、譙、湖陵，次年睢陽人又迎劉永入城。
+    sources: [後漢書·光武帝紀上, 後漢書·劉永列傳, 資治通鑑·卷40]
+
+  - id: cn.27-red-eyebrows-surrender
+    type: surrender
+    title: 赤眉軍在宜陽投降
+    start: "27-01"
+    end: "27-閏01"
+    place: cn.yiyang-hongnong
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [劉秀, 馮異, 鄧禹]}
+      - {polity: cn.liu-penzi, leaders: [樊崇, 劉盆子]}
+    winner: cn.han
+    kid: 赤眉軍缺糧，離開長安往東走。馮異打敗了他們，劉秀又在宜陽攔住去路。劉盆子帶著部下投降，把皇帝的印信交給劉秀。
+    detail: 鄧禹等先敗於回溪，馮異於閏正月破赤眉於崤底，餘眾至宜陽降。漢軍隨後招撫關中諸營保，郡級接管按此役前後近似。
+    routes:
+      - {polity: cn.liu-penzi, kind: retreat, path: [cn.changan, cn.zheng-huazhou, [110.86, 34.61], [111.64, 34.50], cn.yiyang-hongnong], start: "27-01", end: "27-閏01", label: 向東撤往宜陽}
+    sources: [後漢書·光武帝紀上, 後漢書·劉盆子列傳, 後漢書·馮異列傳, 資治通鑑·卷41]
+
+  - id: cn.27-liu-yong-dies
+    type: siege
+    title: 睢陽再度易手
+    start: "~27-05"
+    end: "27-07"
+    place: cn.suiyang
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [吳漢, 蓋延]}
+      - {polity: cn.liu-yong, leaders: [劉永, 蘇茂, 周建]}
+    winner: cn.han
+    kid: 劉永被城裡的人迎回睢陽。漢軍再來圍城，糧食吃完後劉永出逃，途中被部下殺害。有人擁立他的兒子劉紆繼續抵抗。
+    detail: 《劉永列傳》記睢陽人反城迎永、後因糧絕出奔。《光武帝紀》記其死於七月，重入睢陽的月份採推估。
+    sources: [後漢書·光武帝紀上, 後漢書·劉永列傳, 資治通鑑·卷41]
+
+  - id: cn.29-liqiu
+    type: siege
+    title: 黎丘守軍投降
+    start: "27-07"
+    end: "29-06"
+    place: cn.liqiu
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [岑彭, 朱祐]}
+      - {polity: cn.qin-feng, leaders: [秦豐]}
+    winner: cn.han
+    kid: 漢軍包圍秦豐的據點黎丘，兩邊僵持了很久。黎丘能守的範圍越來越小，最後秦豐帶家人出城投降。
+    detail: 建武三年七月岑彭破秦豐、圍黎丘，趙京以宜城降。五年六月朱祐取黎丘。以今南郡北部圖形顯示爭奪，秦豐所占範圍與後設襄陽郡不重合。
+    sources: [後漢書·光武帝紀上, 後漢書·岑彭列傳, 資治通鑑·卷41]
+
+  - id: cn.30-shu-lujiang
+    type: siege
+    title: 漢軍攻下李憲的舒城
+    start: "28-09"
+    end: "30-01"
+    place: cn.shu-lujiang
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [馬成]}
+      - {polity: cn.li-xian, leaders: [李憲]}
+    winner: cn.han
+    kid: 李憲靠廬江的城池守住地盤。馬成包圍舒縣一年多，終於打下城，廬江由漢朝接管。
+    detail: 建武四年九月圍舒，六年正月克城；李憲餘部仍曾據灊山。圖上以廬江主要城邑易手為準。
+    sources: [後漢書·光武帝紀上, 後漢書·光武帝紀下, 後漢書·李憲列傳]
+
+  - id: cn.29-peng-chong-ends
+    type: politics
+    title: 漁陽與薊城回到漢朝
+    start: "29-02"
+    place: cn.yuyang-mi
+    importance: 2
+    sides: [{polity: cn.han}, {polity: cn.peng-chong, leaders: [彭寵, 彭午]}]
+    kid: 彭寵被部下殺害。他的兒子短暫接班，很快也失去權力。漁陽和薊城一帶重新由漢朝管領。
+    detail: 建武五年二月彭寵死，其子午短暫被立為王，國師韓利殺午來降；漁陽、廣陽一併按此月交接。
+    sources: [後漢書·光武帝紀上, 後漢書·彭寵列傳, 資治通鑑·卷41]
+
+  - id: cn.29-donghai
+    type: battle
+    title: 漢軍攻下郯城
+    start: "29-07"
+    end: "30-02"
+    place: cn.tan
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [吳漢, 劉秀]}
+      - {polity: cn.dong-xian, leaders: [董憲, 龐萌], team: 2}
+      - {polity: cn.liu-yong, leaders: [劉紆], team: 2}
+    winner: cn.han
+    kid: 劉秀和吳漢出兵攻打董憲。吳漢拿下東海郡的郯城後，董憲帶人退到海邊的朐城，隔年仍被漢軍打敗。
+    detail: 建武五年七月破董憲於昌慮，八月拔郯、彭城與下邳一帶隨漢軍經略易手。劉紆同年敗亡，董憲退至朐；六年二月朐陷，其餘部眾離散。
+    sources: [後漢書·光武帝紀上, 後漢書·光武帝紀下, 後漢書·劉永列傳附董憲]
+
+  - id: cn.29-linzi
+    type: battle
+    title: 耿弇攻下臨淄，張步投降
+    start: "~29-09"
+    end: "29-10"
+    place: cn.linzi
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [耿弇, 劉秀]}
+      - {polity: cn.zhang-bu, leaders: [張步, 張藍]}
+    winner: cn.han
+    kid: 耿弇先放出消息說要攻西安城，卻轉身攻下臨淄。張步趕來反攻也沒能奪回城，最後投降，青州多地歸了東漢。
+    detail: 耿弇先渡河取祝阿、攻濟南，後以聲東擊西取臨菑。此西安為臨淄附近的西安縣。入齊前段以九月推估，《帝紀》繫臨淄交戰及降於十月。
+    routes:
+      - {polity: cn.zhang-bu, kind: march, path: [cn.ju-beihai, cn.linzi], start: "29-10", end: "29-10", label: 張步反攻臨淄}
+    sources: [後漢書·光武帝紀上, 後漢書·耿弇列傳, 後漢書·張步列傳, 資治通鑑·卷41]
+
+  - id: cn.29-lu-fang-jiuyuan
+    type: founding
+    title: 盧芳以九原為大本營
+    start: "29-12"
+    place: cn.jiuyuan-han
+    importance: 2
+    sides: [{polity: cn.lu-fang, leaders: [盧芳, 李興, 閔堪]}]
+    kid: 北邊幾位帶兵的首領和匈奴單于支持盧芳。他們迎盧芳到九原，盧芳自稱皇帝，還派人管理附近幾個邊郡。
+    detail: 更始敗後盧芳先入匈奴。建武五年十二月入塞，以九原為都，據五原、朔方、雲中、定襄、雁門。《盧芳傳》記有設官，版圖按五郡主要城邑著色。
+    sources: [後漢書·光武帝紀上, 後漢書·盧芳列傳, 資治通鑑·卷41]
+
+  - id: cn.29-jiaozhi-submits
+    type: surrender
+    title: 南方七郡與東漢接上聯絡
+    start: "29-12"
+    place: cn.guangxin
+    importance: 2
+    sides: [{polity: cn.local, leaders: [鄧讓, 錫光, 杜穆]}, {polity: cn.han, leaders: [岑彭]}]
+    kid: 戰亂時，南邊的幾個郡各自守住家園。岑彭寫信聯絡，南方長官派使者到朝廷，七個郡重新接上東漢的政令。
+    detail: 《帝紀》繫交趾牧鄧讓率七郡遣使奉貢於建武五年十二月，列傳另載荊州長官相率遣使。圖標放在蒼梧郡治廣信，交趾刺史部的七郡與荊州交接日期分列。
+    sources: [後漢書·光武帝紀上, 後漢書·岑彭列傳, 資治通鑑·卷41]
+
+  - id: cn.30-long-road
+    type: battle
+    title: 隗囂在隴山擋住漢軍
+    start: "30-05"
+    place: cn.lueyang-han
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [蓋延]}
+      - {polity: cn.wei-xiao, leaders: [隗囂]}
+    winner: cn.wei-xiao
+    kid: 劉秀想讓軍隊穿過隴山去攻蜀。掌握山路的隗囂拒絕放行，還出兵打退漢軍，雙方從此正式開戰。
+    detail: 建武六年五月，漢諸將與隗囂戰於隴坻失利。事件以古隴道西側的略陽一帶定位；後來公孫述封隗囂為朔寧王，但隗氏仍管領原部。
+    sources: [後漢書·光武帝紀下, 後漢書·隗囂列傳, 資治通鑑·卷42]
+
+  - id: cn.32-lueyang
+    type: siege
+    title: 來歙守住略陽
+    start: "32-01"
+    end: "32-閏04"
+    place: cn.lueyang-han
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [來歙, 劉秀, 馬援], team: 1}
+      - {polity: cn.dou-rong, leaders: [竇融], team: 1}
+      - {polity: cn.wei-xiao, leaders: [隗囂], team: 2}
+      - {polity: cn.gongsun-shu, leaders: [李育, 田弇], team: 2}
+    winner: cn.han
+    kid: 來歙先拿下山路上的略陽，隗囂把城圍了幾個月。劉秀和竇融的軍隊會合後趕來，來歙終於等到援軍。
+    detail: 建武八年正月來歙取略陽，閏四月漢軍會竇融於高平後解圍。隗囂退保西城，另有成家軍守上邽，漢軍短期無法接管整個天水。
+    sources: [後漢書·光武帝紀下, 後漢書·來歙列傳, 後漢書·竇融列傳, 資治通鑑·卷42]
+
+  - id: cn.34-longyou
+    type: siege
+    title: 隗純出降，漢軍平定隴右
+    start: "33-08"
+    end: "34-10"
+    place: cn.luomen
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [來歙, 馮異, 寇恂]}
+      - {polity: cn.wei-xiao, leaders: [隗純, 周宗, 王元]}
+    winner: cn.han
+    kid: 隗囂過世後，兒子隗純繼續在隴右抵抗。漢軍圍攻落門，隗純最後投降，劉秀才掌握往西南進兵的要道。
+    detail: 建武九年八月來歙等討隗純，十年秋高峻降於安定高平，冬十月落門破而隗純降。隴西與天水改色依隗氏最後陣地的交接，金城另記馬援治理。
+    sources: [後漢書·光武帝紀下, 後漢書·隗囂列傳, 資治通鑑·卷42]
+
+  - id: cn.35-jingmen
+    type: battle
+    title: 漢軍船隊突破荊門
+    start: "35-閏03"
+    place: cn.yiling
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [岑彭, 魯奇]}
+      - {polity: cn.gongsun-shu, leaders: [任滿, 田戎]}
+    winner: cn.han
+    kid: 成家的軍隊用浮橋擋住長江。岑彭派船破開障礙，漢軍跟著往上游走，打開了通往巴蜀的水路。
+    detail: 建武十一年閏月，岑彭破荊門、虎牙間防線，兩山在夷陵附近。此處路線只取長江上已知節點，江陵與巴郡主要郡治未在當月易手。
+    routes:
+      - {polity: cn.han, kind: naval, path: [[111.55, 30.46], cn.yiling, cn.zigui, cn.yongan], start: "35-閏03", end: "35-05", label: 溯江入蜀}
+    sources: [後漢書·光武帝紀下, 後漢書·岑彭列傳, 資治通鑑·卷42]
+
+  - id: cn.36-chengdu
+    type: battle
+    title: 漢軍進成都，成家結束
+    start: "36-09"
+    end: "36-11"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [吳漢, 臧宮]}
+      - {polity: cn.gongsun-shu, leaders: [公孫述, 延岑]}
+    winner: cn.han
+    kid: 漢軍先拿下四川盆地裡幾個據點，再合力攻打成都。公孫述戰敗去世，延岑交出成都，劉秀完成了主要的統一戰爭。
+    detail: 建武十二年七月漢軍取江州，九月臧宮拔涪、吳漢破廣都，十一月成都降。入城後吳漢縱兵掠城，遭劉秀責備。北方邊郡仍有盧芳等部活動。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.fu-yi, cn.luo-yi, cn.chengdu], start: "36-09", end: "36-11", label: 臧宮由涪進軍}
+    sources: [後漢書·光武帝紀下, 後漢書·公孫述列傳, 後漢書·吳漢列傳, 資治通鑑·卷43]
+
+  - id: cn.36-hexi-handover
+    type: politics
+    title: 竇融入朝，河西由東漢接管
+    start: "~36-12"
+    place: cn.luoyang
+    importance: 2
+    sides: [{polity: cn.han, leaders: [劉秀]}, {polity: cn.dou-rong, leaders: [竇融, 梁統]}]
+    kid: 竇融早就和劉秀合作。隴右和巴蜀平定後，他和河西幾位長官一起到雒陽，交回管理河西的官印。
+    detail: 竇融建武五年遣使與漢聯絡、八年率軍會師。傳記在隴蜀平後記竇融交還印綬，月份以建武十二年末推估。
+    sources: [後漢書·竇融列傳, 資治通鑑·卷43]
