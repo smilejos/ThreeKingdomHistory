@@ -1,6 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { Data, EventC } from '../lib/state';
-import { eraLabel, monthLabel, westernLabel, yearText } from '../lib/time';
+import { eraLabel, isApprox, monthLabel, westernLabel, yearText } from '../lib/time';
 import { makeScale, makeTicks } from './timeScale';
 
 /** 兩側壓縮區事件點的最小間距（px）：重大事件點縮小後約 9px 寬 */
@@ -23,7 +23,8 @@ type Props = {
 export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, onSpeed, onStep, onFollow, onSelectEvent }: Props) {
   const barRef = useRef<HTMLDivElement>(null);
   const { start, end } = data.meta;
-  const label = eraLabel(data.eras, t);
+  const approx = isApprox(data.meta, t);
+  const label = approx ? undefined : eraLabel(data.eras, t);
   // toT 把閏月放在同名月份的後半段，事件日期保留閏月標記。
   const leapMonths = useMemo(() => {
     const dates = new Map<number, string>();
@@ -101,8 +102,8 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
     <div className="timeline">
       <div className="tl-controls">
         <div className="tl-date">
-          <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : westernLabel(t, data.eras)}</div>
-          <div className="tl-month">{monthLabel(t, leapDate)}{label && <span>　{westernLabel(t, data.eras)}</span>}</div>
+          <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : `${approx ? '約 ' : ''}${westernLabel(t, data.eras)}`}</div>
+          <div className="tl-month">{approx ? '年代是推估的' : <>{monthLabel(t, leapDate)}{label && <span>　{westernLabel(t, data.eras)}</span>}</>}</div>
         </div>
         <div className="tl-buttons">
           <button className="btn-step" onClick={() => onStep(-1)} title="上一個事件">⏮</button>

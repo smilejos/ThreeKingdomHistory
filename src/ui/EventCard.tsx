@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { identityAt, type Data, type EventC } from '../lib/state';
-import { eraLabel, monthLabel, westernLabel } from '../lib/time';
+import { eraLabel, isApprox, monthLabel, westernLabel } from '../lib/time';
 
 const TYPE_LABEL: Record<string, string> = {
   battle: '戰役', siege: '攻城戰', politics: '大事件', alliance: '結盟', death: '人物逝世', succession: '接班',
@@ -18,9 +18,12 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
     return p && era ? [`${identityAt(p, event.t0).flag ?? p.name}・${era.era}${era.year}`] : [];
   });
   const month = monthLabel(event.t0, event.start);
-  const date = globalEra
-    ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
-    : `${westernLabel(event.t0, data.eras)}${month}${eras.length ? `（${eras.join('、')}）` : ''}`;
+  const approx = isApprox(data.meta, event.t0);
+  const date = approx
+    ? westernLabel(event.t0, data.eras)
+    : globalEra
+      ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
+      : `${westernLabel(event.t0, data.eras)}${month}${eras.length ? `（${eras.join('、')}）` : ''}`;
   const winner = event.winner && polity.get(event.winner);
   const isFight = event.type === 'battle' || event.type === 'siege';
 
@@ -29,7 +32,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
-      <div className="card-date">{event.start.startsWith('~') ? '約 ' : ''}{date}</div>
+      <div className="card-date">{approx || event.start.startsWith('~') ? '約 ' : ''}{date}</div>
 
       {event.sides.length > 0 && (
         <div className={`card-sides ${isFight && event.sides.length >= 2 ? 'versus' : ''}`}>

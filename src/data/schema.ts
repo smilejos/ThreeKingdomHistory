@@ -159,7 +159,8 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 /** 編譯後輸出給前端的資料 */
 export type CompiledData = {
   /** detail：顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；版圖變更不受影響 */
-  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; generated: string };
+  /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];

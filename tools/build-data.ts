@@ -78,6 +78,8 @@ type EraMeta = {
   detail?: number;
   /** 地圖僅載入本時代引用的共用地點 */
   referenced_places_only?: boolean;
+  /** 這個日期以前的年代都是推估：畫面只顯示「約 西元前 X 年」，不顯示月份與紀年（例如西周共和元年以前） */
+  approx_until?: string;
   /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
   parts?: string[];
 };
@@ -184,6 +186,7 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
       eras,
       detail: meta.detail,
       referenced_places_only: meta.referenced_places_only,
+      approx_until: meta.approx_until ?? parts[0].meta.approx_until,
     },
     label: `${dir}（組合）`,
     polities,
@@ -350,7 +353,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
