@@ -1,6 +1,6 @@
 # 互動歷史地圖
 
-給國小學童的互動歷史地圖（目前：西漢 前206–25、東漢建立至西晉滅吳 25–280）。線上：https://smilejos.github.io/ThreeKingdomHistory/
+給國小學童的互動歷史地圖（目前：秦 前247–前206、西漢 前206–25、東漢建立至西晉滅吳 25–280、西晉 280–317）。線上：https://smilejos.github.io/ThreeKingdomHistory/
 
 - **新接手先讀 `.claude/skills/project-guide/SKILL.md`**：專案目標、已確定的決策（例如不要章節、地圖只標戰役）、架構、部署、已知問題。
 - 動到 `data/` 底下任何資料前，先讀 `.claude/skills/history-data/SKILL.md`。
