@@ -1,0 +1,494 @@
+events:
+  - id: cn.605-linyi-campaign
+    type: battle
+    title: "劉方由海路出兵林邑"
+    start: "605-01"
+    end: "605-04"
+    place: cn.bijing-sui
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [劉方, 寧長真]}
+      - {polity: cn.lam-ap, leaders: [梵志]}
+    winner: cn.sui
+    kid: "隋軍分陸路和海路前進。林邑曾派象隊應戰，國王最後撤離都城。隋軍進城後也撤回了。"
+    detail: "正月劉方水軍至海口，四月入林邑都城後班師，主帥病逝。地理志記設三州，旋改三郡，長期實控有疑。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.ri-nan-sui, [106.51, 18.30], cn.bijing-sui, [107.51, 16.56], cn.xianglin], start: "605-01", end: "605-04"}
+    sources: [資治通鑑·卷180, 隋書·劉方傳, 隋書·卷31]
+    status: draft
+
+  - id: cn.605-build-eastern-capital
+    type: politics
+    title: "隋煬帝下令新建東都洛陽"
+    start: "605-03"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 楊素, 楊達, 宇文愷]}
+    kid: "楊廣在洛水兩岸建一座新都城，請宇文愷等人主持工程。許多工人和居民從各地來到新城。"
+    detail: "三月丁未詔營東京，城址在漢魏洛陽城以西。大業二年正月記東京成，五年正月改稱東都。"
+    sources: [資治通鑑·卷180, 資治通鑑·卷181, 隋書·卷30]
+    status: draft
+
+  - id: cn.605-tongji-canal
+    type: politics
+    title: "通濟渠和邗溝串起大運河"
+    start: "605-03"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 皇甫議]}
+    kid: "隋開通濟渠，又整修邗溝，把黃河、淮水和長江連起來。糧船能走得更遠，挖渠也徵用了許多百姓。"
+    detail: "三月辛亥詔開通濟渠，自洛水至黃河，經滎澤、汴水入淮，另修邗溝從山陽至揚子。路線取古水運走廊。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.dongdu, cn.luokou-granary, [114.34, 34.80], [116.45, 33.50], cn.shanyang-canal, cn.guangling-city]}
+    sources: [資治通鑑·卷180, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.605-first-jiangdu-tour
+    type: politics
+    title: "隋煬帝乘船巡行江都"
+    start: "605-08"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "楊廣從洛陽乘船到江都。船隊載著官員、士兵和物資，沿新修的水道南下。"
+    detail: "八月壬寅自顯仁宮出發，乙巳至洛口登龍舟。路線依通濟渠、淮水、邗溝。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.dongdu, cn.luokou-granary, [114.34, 34.80], [116.45, 33.50], cn.shanyang-canal, cn.guangling-city]}
+    sources: [資治通鑑·卷180, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.606-eastern-capital-ready
+    type: politics
+    title: "洛水兩岸的新都城建成"
+    start: "606-01"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 宇文愷]}
+    kid: "東京主要城區建好了，官署和居民陸續進駐。設計都城的宇文愷也因此升官。"
+    detail: "正月辛酉東京成，進宇文愷位。大業五年才正式改東京為東都。"
+    sources: [資治通鑑·卷180, 隋書·卷30]
+    status: draft
+
+  - id: cn.606-luokou-granary
+    type: politics
+    title: "洛口倉挖了許多儲糧窖"
+    start: "~606-11"
+    place: cn.luokou-granary
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "隋在鞏縣一帶築起大糧倉，把糧食存進地下的窖。隋末，各路隊伍都想拿到這裡的糧食。"
+    detail: "《通鑑》列在十月詔修律令之後、十二月置回洛倉之前，洛口倉確月未明，暫繫十一月。"
+    sources: [資治通鑑·卷180]
+    status: draft
+
+  - id: cn.607-zhu-kuan-sails
+    type: politics
+    title: "朱寬出海尋訪流求"
+    start: "607-03"
+    place: cn.fuqing-coast
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [朱寬]}
+    kid: "隋派朱寬出海，訪問一個史書稱作流求的地方。他回來後，隋還派人再次前往。"
+    detail: "《通鑑》三月書使朱寬入海，與《隋書·流求傳》對讀。流求地望有臺灣、琉球群島等說，圖標只定航向。"
+    sources: [資治通鑑·卷180, 隋書·卷81]
+    status: draft
+
+  - id: cn.607-daye-code-and-commanderies
+    type: politics
+    title: "隋改州為郡，頒行大業律"
+    start: "607-04"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 牛弘]}
+    kid: "楊廣把地方的州改稱郡，也請牛弘等人修訂法律。這張地圖使用大業年間的郡格。"
+    detail: "四月甲申頒行《大業律》，壬辰改州為郡，並改官制與度量權衡。"
+    sources: [資治通鑑·卷180, 隋書·卷29, 隋書·刑法志]
+    status: draft
+
+  - id: cn.607-jinshi-record
+    type: politics
+    title: "隋按十科舉薦，史書另記進士科"
+    start: "607-04"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "隋朝有好幾種挑選官員的辦法。後來的書提到，大業年間有選進士的一科。它怎麼發展成後來的科舉，還要靠史料慢慢拼起來。"
+    detail: "四月甲午，詔五品以上文武官按十科舉人，詔中未列進士科名。《唐摭言》追述進士科始於大業中。進士科確立的年月及科舉起點仍有討論。"
+    sources: [隋書·煬帝紀上, 唐摭言·卷1, 通典·選舉]
+    status: draft
+
+  - id: cn.607-northern-tour
+    type: politics
+    title: "隋煬帝從榆林巡行北方"
+    start: "607-08"
+    place: cn.yulin-sui
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 宇文愷]}
+      - {polity: cn.tujue, leaders: [啟民可汗]}
+    kid: "楊廣巡到北方邊塞，到過啟民可汗的營地。宇文愷還為巡行隊伍製作能拆裝和移動的行殿。"
+    detail: "八月壬午車駕發榆林，歷雲中、溯金河，經樓煩入太原；此卡取八月路段。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.yulin-sui, cn.shengle, [112.47, 40.09], cn.shanyang-sui, cn.loufan-pass, cn.jinyang]}
+    sources: [資治通鑑·卷180, 隋書·宇文愷傳]
+    status: draft
+
+  - id: cn.607-pei-ju-maps-west
+    type: politics
+    title: "裴矩向商人打聽西域路線"
+    start: "~607-10"
+    place: cn.zhangye-seat
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [裴矩]}
+    kid: "西域商人常到張掖做生意。裴矩向他們問路、問各地風俗，整理成書和地圖，記下經敦煌西去的幾條路。"
+    detail: "《通鑑》大業三年十月條後敘張掖互市及《西域圖記》成書，未載確月。"
+    sources: [隋書·卷67, 資治通鑑·卷180]
+    status: draft
+
+  - id: cn.608-yongji-canal
+    type: politics
+    title: "永濟渠讓船隊通向涿郡"
+    start: "608-01"
+    place: cn.yongji-canal
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "隋開挖永濟渠，把水路向北接到涿郡。丁男不夠時，朝廷也徵調了婦女來挖渠。"
+    detail: "正月乙巳詔穿永濟渠，引沁水南達黃河，北通涿郡。線按黃河以北古運河大致走廊。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.yongji-canal, cn.liyang-ford, [115.65, 36.91], [116.87, 38.30], [117.05, 39.14], cn.ji-yan]}
+    sources: [資治通鑑·卷181, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.608-wa-envoy
+    type: alliance
+    title: "倭國使者帶國書來到隋"
+    start: "608-03"
+    place: cn.dongdu
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "海東的倭國派使者帶來國書。隋後來也派裴世清渡海回訪。"
+    detail: "三月壬戌倭使入貢。《隋書·倭國傳》寫裴清，《通鑑》用裴世清。"
+    sources: [資治通鑑·卷181, 隋書·卷81]
+    status: draft
+
+  - id: cn.608-yiwu-garrison
+    type: surrender
+    title: "薛世雄越過沙地，在伊吾留兵"
+    start: "~608-12"
+    place: cn.yiwu-sui
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [薛世雄, 王威]}
+    kid: "薛世雄的軍隊從玉門關向西北走，穿過沙地。伊吾請降，隋在舊城東邊另築城留兵。"
+    detail: "《通鑑》繫大業四年末，確月未載。伊吾屬軍事據點，與翌年新設四郡分開。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.dunhuang-city, cn.yumen-pass, [92.78, 41.50], cn.yiwu-sui]}
+    sources: [資治通鑑·卷181, 隋書·薛世雄傳]
+    status: draft
+
+  - id: cn.609-tuyuhun-campaign
+    type: battle
+    title: "隋軍進入青海，吐谷渾伏允南走"
+    start: "609-05"
+    end: "609-06"
+    place: cn.fusi
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 劉權]}
+      - {polity: cn.tuyuhun, leaders: [伏允]}
+    winner: cn.sui
+    kid: "隋煬帝向西巡行，軍隊進入青海一帶。吐谷渾的伏允帶部眾避走，隋在青海和西域設立四個郡。"
+    detail: "五月隋軍合圍覆袁川，伏允逃走；六月劉權至伏俟城，同月置西海、河源、鄯善、且末。西巡從三月開始。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.jincheng-sui, cn.linjin-pass-sui, cn.xiping-sui, [101.15, 36.76], cn.fusi], start: "609-05", end: "609-06"}
+      - {polity: cn.tuyuhun, kind: retreat, path: [cn.fusi, [99.99, 35.33], [100.15, 33.90], cn.tuyuhun-south], start: "609-05", end: "609-06"}
+    sources: [資治通鑑·卷181, 隋書·卷29, 隋書·吐谷渾傳]
+    status: draft
+
+  - id: cn.609-western-courts-meet
+    type: alliance
+    title: "西域多國使者在燕支山相會"
+    start: "609-06"
+    place: cn.yan-zhi-shan
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 裴矩]}
+    kid: "楊廣西巡到燕支山，高昌王和伊吾等地的使者來見他。張掖附近也接待了這些遠來的客人。"
+    detail: "六月壬子至燕支山，西域多國使者來見。丙辰在張掖觀風殿宴使節。"
+    sources: [資治通鑑·卷181, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.610-chen-leng-liuqiu
+    type: battle
+    title: "陳稜、張鎮周渡海到流求"
+    start: "610-02"
+    place: cn.fuqing-coast
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [陳稜, 張鎮周]}
+    kid: "陳稜和張鎮周從義安出海，抵達史書所稱的流求。他們與當地軍隊交戰，抓走不少居民，後來乘船返回。"
+    detail: "《隋書·煬帝紀上》二月記敗流求，《通鑑》二月己巳記還獻所俘。出航及戰鬥確日不詳，以此月記結果。海線只示意可能航向，地望有異說。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.yian-port, [117.12, 23.40], [119.40, 24.05], cn.fuqing-coast]}
+    sources: [隋書·煬帝紀上, 隋書·卷81, 資治通鑑·卷181]
+    status: draft
+
+  - id: cn.610-jiangnan-canal
+    type: politics
+    title: "江南河從京口通到餘杭"
+    start: "~610-12"
+    place: cn.qiantang-sui
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "隋把長江南岸的水路接到餘杭。從京口經江南的城鎮，船可以繼續往南走。"
+    detail: "《通鑑》大業六年末記敕穿江南河，京口至餘杭，確月未詳。路線取太湖東側水運走廊。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.jingkou, cn.piling-sui, cn.wu, [120.75, 30.76], cn.qiantang-sui]}
+    sources: [資治通鑑·卷181, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.611-zhaozhou-bridge
+    type: story
+    title: "李春造的趙州橋"
+    start: "~611-02"
+    place: cn.zhaozhou-bridge
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [李春]}
+    kid: "大石拱跨過洨河，橋面能讓人車通過。大拱兩邊的小拱，也能讓漲水時的河水流過去。"
+    detail: "唐人張嘉貞〈石橋銘序〉記洨河石橋為隋匠李春所造。建造起訖年與月份無明文，常見推估約開皇末至大業初段，暫置 611 年示意。"
+    sources: [全唐文·張嘉貞〈石橋銘序〉]
+    status: draft
+
+  - id: cn.611-journey-north
+    type: politics
+    title: "煬帝沿運河北上，動員征遼"
+    start: "611-02"
+    end: "611-04"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 元弘嗣]}
+    kid: "楊廣坐船從江都往涿郡，隋徵集士兵、工匠和船隻，準備攻打高句麗。"
+    detail: "二月乙亥自江都入永濟渠，壬午下討高麗詔；四月至涿郡臨朔宮。東萊海口同年造船。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.guangling-city, cn.shanyang-canal, [116.45, 33.50], cn.yongji-canal, [116.87, 38.30], cn.ji-yan]}
+    sources: [資治通鑑·卷181, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.611-wang-bo-song
+    type: story
+    title: "王薄在長白山聚眾"
+    start: "~611-11"
+    place: cn.changbai-qi
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣]}
+      - {polity: cn.local, leaders: [王薄]}
+    kid: "許多人害怕被徵去打仗。王薄到山東的長白山聚眾，還用歌勸人不要遠赴遼東。"
+    detail: "《通鑑》在大業七年徵遼與水患之後敘王薄作〈無向遼東浪死歌〉，確月無載。"
+    sources: [資治通鑑·卷181]
+    status: draft
+
+  - id: cn.611-gaojibo-militia
+    type: politics
+    title: "孫安祖、竇建德聚眾高雞泊一帶"
+    start: "~611-12"
+    place: cn.gaojibo
+    importance: 2
+    sides:
+      - {polity: cn.dou-jiande, leaders: [竇建德, 孫安祖]}
+    kid: "家園遭遇水災，有些人仍被徵去打仗。竇建德幫孫安祖聚集人手，逃到高雞泊一帶。"
+    detail: "大業七年徵遼之際，孫安祖走高雞泊，竇建德後投高士達；此時尚無可證郡格。"
+    sources: [資治通鑑·卷181, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.612-first-goguryeo-expedition
+    type: siege
+    title: "煬帝第一次征高句麗，遼東城守住了"
+    start: "612-01"
+    end: "612-07"
+    place: cn.xiangping
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 宇文愷, 來護兒]}
+      - {polity: cn.goguryeo, leaders: [嬰陽王]}
+    winner: cn.goguryeo
+    kid: "隋軍渡遼水，圍住遼東城。高句麗的守軍堅持不退，隋的水軍也沒能拿下平壤。"
+    detail: "正月發軍詔，三月進臨遼水、渡水，五月攻城；來護兒由海路入浿水，七月前後各路退兵。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.ji-yan, cn.linyu-pass, [120.3, 40.3], cn.liaoshui-ford, cn.xiangping], start: "612-01", end: "612-05"}
+      - {polity: cn.sui, kind: naval, path: [[119.94, 37.58], [122.52, 37.50], [125.16, 38.70], cn.pyongyang-sui], start: "612-05", end: "612-07"}
+    sources: [資治通鑑·卷181, 隋書·卷81, 隋書·煬帝紀上]
+    status: draft
+
+  - id: cn.612-salsu-defeat
+    type: battle
+    title: "乙支文德在薩水打退隋軍"
+    start: "612-07"
+    end: "612-07"
+    place: cn.salsu
+    importance: 1
+    sides:
+      - {polity: cn.goguryeo, leaders: [乙支文德]}
+      - {polity: cn.sui, leaders: [宇文述, 于仲文]}
+    winner: cn.goguryeo
+    kid: "隋軍往平壤推進時，糧食快用完了。他們退到薩水，乙支文德率高句麗軍追擊，隋軍遭到大敗。"
+    detail: "九軍會於鴨綠水西後進向平壤，七月在薩水撤退時敗。隋僅在遼水西保通定鎮一帶。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.liaoshui-ford, [123.75, 40.85], [124.02, 40.48], cn.yalushui-ford, cn.salsu, [125.71, 39.17]]}
+      - {polity: cn.sui, kind: retreat, path: [[125.71, 39.17], cn.salsu, cn.yalushui-ford, cn.liaoshui-ford]}
+    sources: [資治通鑑·卷181, 隋書·卷81, 三國史記·高句麗本紀]
+    status: draft
+
+  - id: cn.613-second-goguryeo-expedition
+    type: siege
+    title: "第二次征高句麗，隋軍半途撤走"
+    start: "613-04"
+    end: "613-06"
+    place: cn.xiangping
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 宇文述, 楊義臣]}
+      - {polity: cn.goguryeo, leaders: [嬰陽王]}
+    kid: "隋煬帝再次派兵攻遼東城。城還沒攻下，他聽見楊玄感在國內起兵，便把軍隊撤回來。"
+    detail: "正月詔徵兵，四月庚午渡遼並分軍向平壤，六月聞變而撤，並留下軍需。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.linyu-pass, [120.3, 40.3], cn.liaoshui-ford, cn.xiangping], start: "613-04", end: "613-05"}
+      - {polity: cn.sui, kind: retreat, path: [cn.xiangping, cn.liaoshui-ford, [120.3, 40.3], cn.linyu-pass], start: "613-06", end: "613-06"}
+    sources: [隋書·卷4, 隋書·卷81, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.613-yang-xuangan-rises
+    type: siege
+    title: "楊玄感從黎陽起兵，圍住東都"
+    start: "613-06"
+    end: "613-07"
+    place: cn.dongdu
+    importance: 1
+    sides:
+      - {polity: cn.yang-xuangan, leaders: [楊玄感, 李密]}
+      - {polity: cn.sui, leaders: [樊子蓋, 宇文述, 來護兒]}
+    winner: cn.sui
+    kid: "楊玄感本來負責運軍糧，卻在黎陽起兵包圍洛陽。隋軍從遼東趕回，楊玄感沒能拿下東都。"
+    detail: "六月乙巳楊玄感入黎陽，夏秋間東都受圍。隋軍回援，七月楊玄感向西解圍。"
+    routes:
+      - {polity: cn.yang-xuangan, kind: march, path: [cn.liyang-ford, cn.baima, cn.hulao, cn.dongdu], start: "613-06", end: "613-06"}
+      - {polity: cn.sui, kind: march, path: [cn.linyu-pass, cn.ji-yan, [115.16, 36.23], cn.hulao, cn.dongdu], start: "613-06", end: "613-07"}
+    sources: [隋書·卷4, 隋書·楊玄感傳, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.613-yang-xuangan-defeated
+    type: battle
+    title: "楊玄感在西行路上戰敗"
+    start: "613-08"
+    end: "613-08"
+    place: cn.tongguan
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [宇文述, 屈突通]}
+      - {polity: cn.yang-xuangan, leaders: [楊玄感, 李密]}
+    winner: cn.sui
+    kid: "楊玄感打不下洛陽，想改走潼關進入關中。隋軍追到函谷一帶，楊玄感的隊伍被打散。"
+    detail: "八月壬寅《隋書》繫玄感敗於閿鄉，《通鑑》記最後戰於董杜原。地點標作西進方向的潼關，路線止於其東。"
+    routes:
+      - {polity: cn.yang-xuangan, kind: retreat, path: [cn.dongdu, cn.hangu, [111.05, 34.63], [110.42, 34.56]], start: "613-08", end: "613-08"}
+      - {polity: cn.sui, kind: march, path: [cn.dongdu, cn.hangu, [111.05, 34.63], [110.42, 34.56]], start: "613-08", end: "613-08"}
+    sources: [隋書·卷4, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.613-liu-yuanjin-rises
+    type: politics
+    title: "劉元進在餘杭聚眾"
+    start: "613-07"
+    place: cn.qiantang-sui
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuanjin, leaders: [劉元進, 朱燮, 管崇]}
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "江南接連被徵調士兵。餘杭的劉元進聚集部眾，後來在吳郡得到其他起兵隊伍擁護。"
+    detail: "七月癸未起兵，十月前後受朱燮、管崇推戴，據吳郡。毗陵等郡豪傑響應，確切控制因城而異。"
+    sources: [隋書·卷4, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.613-jiangnan-campaign-yuanjin
+    type: battle
+    title: "隋軍在曲阿、毗陵迎戰劉元進軍"
+    start: "~613-12"
+    end: "~614-03"
+    place: cn.piling-sui
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [吐萬緒, 魚俱羅]}
+      - {polity: cn.liu-yuanjin, leaders: [劉元進, 朱燮, 管崇]}
+    winner: cn.sui
+    kid: "劉元進的軍隊想攻丹陽，隋派兵渡江阻擋。兩軍在曲阿附近對峙，隋軍後來向毗陵推進。"
+    detail: "《通鑑》大業九年末敘曲阿相持百餘日及毗陵之戰，起訖月份不詳。各地餘部仍活動到次年。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.liyang, cn.niuzhu, cn.moling, cn.quea, cn.piling-sui], start: "~613-12", end: "~614-03"}
+      - {polity: cn.local, kind: retreat, path: [cn.moling, cn.quea, cn.piling-sui], start: "~613-12", end: "~614-03"}
+    sources: [隋書·卷4, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.614-third-goguryeo-expedition
+    type: battle
+    title: "第三次征高句麗，兩國停戰"
+    start: "614-02"
+    end: "614-08"
+    place: cn.bisa
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 來護兒]}
+      - {polity: cn.goguryeo, leaders: [嬰陽王]}
+    kid: "隋再次出兵，但許多士兵沒能按時抵達。來護兒打到畢奢城，高句麗派使者求和，隋軍最後撤回。"
+    detail: "二月戊子復詔徵兵，七月至懷遠鎮，來護兒破畢奢城，高句麗送回斛斯政；八月隋班師。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.ji-yan, cn.linyu-pass, [120.3, 40.3], cn.liaoshui-ford], start: "614-03", end: "614-07"}
+      - {polity: cn.sui, kind: naval, path: [[119.94, 37.58], [120.61, 38.50], cn.bisa], start: "614-03", end: "614-07"}
+    sources: [隋書·卷4, 隋書·卷81, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.615-yanmen-siege
+    type: siege
+    title: "雁門被圍，義成公主傳信解急"
+    start: "615-08"
+    end: "615-09"
+    place: cn.yanmen-sui
+    importance: 1
+    sides:
+      - {polity: cn.tujue, leaders: [始畢可汗]}
+      - {polity: cn.sui, leaders: [楊廣, 義成公主]}
+    winner: cn.sui
+    kid: "楊廣巡到北方時，東突厥圍住雁門。義成公主傳來消息，各地援軍也趕到，突厥在次月撤走。"
+    detail: "八月乙丑巡北塞，義成先報始畢將來；圍城時再遣使報北邊有急。九月甲辰始畢解圍。"
+    routes:
+      - {polity: cn.tujue, kind: march, path: [cn.baidao, cn.shengle, cn.shanyang-sui, cn.yanmen-sui], start: "615-08", end: "615-08"}
+      - {polity: cn.sui, kind: march, path: [cn.jinyang, cn.xin-kou, cn.yanmen-sui], start: "615-08", end: "615-09"}
+    sources: [隋書·卷4, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.615-li-zitong-hailing
+    type: politics
+    title: "李子通帶軍隊轉往海陵"
+    start: "~615-12"
+    place: cn.hailing-sui
+    importance: 3
+    sides:
+      - {polity: cn.li-zitong, leaders: [李子通]}
+      - {polity: cn.du-fuwei, leaders: [杜伏威]}
+    kid: "李子通曾和杜伏威會合，兩人後來分開。李子通帶著自己的軍隊在海陵一帶落腳。"
+    detail: "《通鑑》大業十一年末敘李子通與杜伏威分裂；卷183 大業十二年七月已記子通據海陵。事件取年末插敘，確月待考。"
+    sources: [資治通鑑·卷182, 資治通鑑·卷183, 舊唐書·卷56]
+    status: draft

@@ -1,0 +1,507 @@
+polities:
+  - id: cn.sui
+    name: 隋
+    flag: 隋
+    color: "#D7A53C"
+    kind: court
+    active: {from: "581-02", to: "618-05"}
+    leaders:
+      - {name: 楊堅, from: "581-02"}
+      - {name: 楊廣, from: "604-07", to: "618-04"}
+    capitals:
+      - {place: cn.changan, from: "581-02"}
+      - {place: cn.daxing, from: "583-03"}
+      - {place: cn.dongdu, from: "606-01"}
+      - {place: cn.guangling-city, from: "616-07"}
+    kid: "隋文帝和隋煬帝先後統治。隋打下陳朝，修了運河，也遇到各地起兵。"
+    sources: [隋書·高祖紀, 隋書·煬帝紀]
+    status: draft
+
+  - id: cn.chen-south
+    name: 陳
+    flag: 陳
+    color: "#C04E76"
+    kind: court
+    active: {from: "581-02", to: "589-01"}
+    leaders:
+      - {name: 陳頊, from: "581-02"}
+      - {name: 陳叔寶, from: "582-01"}
+    capitals:
+      - {place: cn.moling, from: "581-02"}
+    kid: "陳朝的都城是建康，長江是守衛都城的一道屏障。"
+    sources: [陳書·宣帝紀, 陳書·後主紀]
+    status: draft
+
+  - id: cn.hou-liang
+    name: 後梁
+    flag: 梁
+    color: "#8A7BB0"
+    kind: court
+    active: {from: "581-02", to: "587-09"}
+    leaders:
+      - {name: 蕭巋, from: "581-02"}
+      - {name: 蕭琮, from: "585-05"}
+    capitals:
+      - {place: cn.jiangling, from: "581-02"}
+    kid: "後梁在江陵有自己的朝廷，北周和隋先後派兵在附近駐守。"
+    sources: [隋書·蕭巋傳]
+    status: draft
+
+  - id: cn.tujue
+    name: 突厥
+    flag: 突厥
+    color: "#6F6A4E"
+    kind: people
+    active: {from: "581-02"}
+    identities:
+      - {from: "583-05", name: 東突厥, flag: 東突}
+    leaders:
+      - {name: 佗鉢可汗, from: "581-02"}
+      - {name: 沙鉢略可汗, from: "~581-12"}
+      - {name: 莫何可汗, from: "~587-04"}
+      - {name: 都藍可汗, from: "588-12"}
+      - {name: 啟民可汗, from: "599-10"}
+      - {name: 始畢可汗, from: "~609-07"}
+    capitals:
+      - {place: cn.tujue-steppe, from: "581-02"}
+      - {place: cn.shengle, from: "599-10"}
+      - {place: cn.tujue-steppe, from: "~609-07"}
+    kid: "突厥部眾在北方草原生活。幾位可汗爭位後，東部一支繼續活動。"
+    sources: [隋書·突厥傳, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.tujue-west
+    name: 西突厥
+    flag: 西突
+    color: "#398782"
+    kind: people
+    active: {from: "583-05"}
+    leaders:
+      - {name: 阿波可汗, from: "583-05"}
+      - {name: 達頭可汗, from: "~587-06"}
+      - {name: 處羅可汗, from: "~604-01"}
+      - {name: 射匱可汗, from: "~611-12"}
+    capitals:
+      - {place: cn.tujue-west-steppe, from: "583-05"}
+    kid: "突厥分裂後，西部各部在天山以北一帶活動。"
+    sources: [隋書·西突厥傳, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.tuyuhun
+    name: 吐谷渾
+    flag: 吐渾
+    color: "#7A9A8C"
+    kind: people
+    active: {from: "581-02"}
+    leaders:
+      - {name: 誇呂, from: "581-02"}
+      - {name: 世伏, from: "591-02"}
+      - {name: 伏允, from: "~597-01"}
+    capitals:
+      - {place: cn.fusi, from: "581-02"}
+      - {place: cn.tuyuhun-south, from: "~609-06"}
+      - {place: cn.fusi, from: "~618-04"}
+    kid: "青海是吐谷渾的家園。伏允避開隋軍後，趁隋末重新回到故地。"
+    sources: [隋書·吐谷渾傳, 資治通鑑·卷181]
+    status: draft
+
+  - id: cn.goguryeo
+    name: 高句麗
+    flag: 麗
+    color: "#3E83A1"
+    kind: people
+    active: {from: "581-02"}
+    leaders:
+      - {name: 平原王, from: "581-02"}
+      - {name: 嬰陽王, from: "~590-10"}
+    capitals:
+      - {place: cn.pyongyang-sui, from: "581-02"}
+    kid: "高句麗以平壤為都城，也守著遼水東面的許多山城。"
+    sources: [隋書·高麗傳, 三國史記·高句麗本紀]
+    status: draft
+
+  - id: cn.lam-ap
+    name: 林邑
+    flag: 林
+    color: "#996438"
+    kind: people
+    active: {from: "581-02"}
+    leaders:
+      - {name: 梵志, from: "~605-01"}
+    capitals:
+      - {place: cn.xianglin, from: "581-02"}
+    kid: "林邑在紅河南方的海岸與河谷建立城邑。"
+    sources: [隋書·林邑傳]
+    status: draft
+
+  - id: cn.gao-baoning
+    name: 營州高寶寧
+    flag: 高
+    color: "#7C5F9F"
+    kind: warlord
+    active: {from: "581-02", to: "583-04"}
+    leaders:
+      - {name: 高寶寧, from: "581-02"}
+    capitals:
+      - {place: cn.longcheng-yan, from: "581-02"}
+    kid: "北齊已經滅亡，高寶寧仍守著遼西的和龍，並向突厥求援。"
+    sources: [北史·高寶寧傳, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.ly-phat-tu
+    name: 交州李佛子
+    flag: 李
+    color: "#5E8F4D"
+    kind: local
+    active: {from: "581-02", to: "602-12"}
+    leaders:
+      - {name: 李佛子, from: "581-02"}
+    capitals:
+      - {place: cn.co-loa, from: "581-02"}
+    kid: "李佛子在紅河平原有自己的軍隊和城池。"
+    sources: [隋書·高祖紀下, 資治通鑑·卷179]
+    status: draft
+
+  - id: cn.yang-liang
+    name: 漢王楊諒
+    flag: 漢
+    color: "#685AA5"
+    kind: warlord
+    active: {from: "604-07", to: "604-08"}
+    leaders:
+      - {name: 楊諒, from: "604-07"}
+    capitals:
+      - {place: cn.jinyang, from: "604-07"}
+    kid: "文帝去世後，漢王楊諒從晉陽調兵反抗楊廣。"
+    sources: [隋書·漢王諒傳, 資治通鑑·卷180]
+    status: draft
+
+  - id: cn.dou-jiande
+    name: 竇建德軍
+    flag: 竇
+    color: "#27A582"
+    kind: warlord
+    active: {from: "~611-12"}
+    identities:
+      - {from: "617-01", name: 竇建德（長樂王）, flag: 竇}
+    leaders:
+      - {name: 竇建德, from: "~611-12"}
+    capitals:
+      - {place: cn.gaojibo, from: "~611-12"}
+      - {place: cn.leshou, from: "617-01"}
+    kid: "竇建德以河北為根據地，部眾推他為長樂王，後來建立夏。"
+    sources: [舊唐書·竇建德傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.yang-xuangan
+    name: 楊玄感軍
+    flag: 楊
+    color: "#AA5B8A"
+    kind: warlord
+    active: {from: "613-06", to: "613-08"}
+    leaders:
+      - {name: 楊玄感, from: "613-06"}
+    capitals:
+      - {place: cn.liyang-ford, from: "613-06"}
+    kid: "楊玄感原本負責運糧，後來在黎陽起兵，逼得隋軍從遼東撤回。"
+    sources: [隋書·楊玄感傳, 資治通鑑·卷182]
+    status: draft
+
+  - id: cn.du-fuwei
+    name: 杜伏威軍
+    flag: 杜
+    color: "#5178D3"
+    kind: warlord
+    active: {from: "~613-07"}
+    leaders:
+      - {name: 杜伏威, from: "~613-07"}
+    capitals:
+      - {place: cn.changbai-qi, from: "~613-07"}
+      - {place: cn.liyang, from: "617-01"}
+    kid: "杜伏威和輔公祏在江淮打出一片地盤，把歷陽當作大本營。"
+    sources: [舊唐書·杜伏威傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.li-mi
+    name: 瓦崗軍
+    flag: 翟
+    color: "#B24E59"
+    kind: warlord
+    active: {from: "~611-12"}
+    identities:
+      - {from: "617-02", name: 瓦崗軍（魏公李密）, flag: 魏}
+    leaders:
+      - {name: 翟讓, from: "~611-12"}
+      - {name: 李密, from: "617-02"}
+    capitals:
+      - {place: cn.wagan, from: "~611-12"}
+      - {place: cn.luokou-granary, from: "617-02"}
+      - {place: cn.jinyong, from: "618-01"}
+    kid: "翟讓的隊伍在瓦崗聚集。李密拿下糧倉後，許多人來領糧，也有人加入他的軍隊。"
+    sources: [舊唐書·李密傳, 資治通鑑·卷183, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.lin-shihong
+    name: 豫章操師乞部
+    flag: 操
+    color: "#8D5BAE"
+    kind: warlord
+    active: {from: "~616-11"}
+    identities:
+      - {from: "616-12", name: 林士弘楚, flag: 楚}
+    leaders:
+      - {name: 操師乞, from: "~616-11"}
+      - {name: 林士弘, from: "616-12"}
+    capitals:
+      - {place: cn.nanchang, from: "~616-11"}
+    kid: "操師乞攻占豫章後戰死，林士弘接手軍隊，在長江以南建立楚。"
+    sources: [舊唐書·林士弘傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.luo-yi
+    name: 幽州羅藝
+    flag: 羅
+    color: "#9359A9"
+    kind: warlord
+    active: {from: "~616-12"}
+    leaders:
+      - {name: 羅藝, from: "~616-12"}
+    capitals:
+      - {place: cn.ji-yan, from: "~616-12"}
+    kid: "羅藝掌控薊城和涿郡，後來幾次擋住竇建德的進攻。"
+    sources: [舊唐書·羅藝傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.liu-wuzhou
+    name: 馬邑劉武周
+    flag: 劉
+    color: "#6E5076"
+    kind: warlord
+    active: {from: "617-02"}
+    identities:
+      - {from: "617-03", name: 定楊可汗劉武周, flag: 劉}
+    leaders:
+      - {name: 劉武周, from: "617-02"}
+    capitals:
+      - {place: cn.shanyang-sui, from: "617-02"}
+    kid: "劉武周以馬邑為根據地，從突厥得到馬匹，往南攻下樓煩。"
+    sources: [舊唐書·劉武周傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.liang-shidu
+    name: 朔方梁師都
+    flag: 梁
+    color: "#C78BB9"
+    kind: warlord
+    active: {from: "617-02"}
+    identities:
+      - {from: "617-03", name: 梁師都梁, flag: 梁}
+    leaders:
+      - {name: 梁師都, from: "617-02"}
+    capitals:
+      - {place: cn.tongwan, from: "617-02"}
+    kid: "梁師都從朔方起兵，與突厥結盟，在陝北建立梁。"
+    sources: [舊唐書·梁師都傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.guo-zihe
+    name: 榆林郭子和
+    flag: 郭
+    color: "#BF8152"
+    kind: warlord
+    active: {from: "617-03"}
+    leaders:
+      - {name: 郭子和, from: "617-03"}
+    capitals:
+      - {place: cn.yulin-sui, from: "617-03"}
+    kid: "郭子和在榆林開倉放糧，並與梁師都、突厥往來。"
+    sources: [舊唐書·郭子和傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.xue-ju
+    name: 薛舉西秦
+    flag: 秦
+    color: "#AA4948"
+    kind: warlord
+    active: {from: "617-04"}
+    leaders:
+      - {name: 薛舉, from: "617-04"}
+    capitals:
+      - {place: cn.jincheng-sui, from: "617-04"}
+      - {place: cn.shanggui, from: "617-07"}
+    kid: "薛舉從金城起兵，往東打到天水，把那裡當作統治中心。"
+    sources: [舊唐書·薛舉傳, 資治通鑑·卷183, 資治通鑑·卷184]
+    status: draft
+
+  - id: cn.li-gui
+    name: 河西李軌
+    flag: 涼
+    color: "#5072AD"
+    kind: warlord
+    active: {from: "617-07"}
+    identities:
+      - {from: "617-07", name: 李軌（河西大涼王）, flag: 涼}
+    leaders:
+      - {name: 李軌, from: "617-07"}
+    capitals:
+      - {place: cn.guzang, from: "617-07"}
+    kid: "李軌以姑臧為中心，逐漸控制河西走廊的幾座郡城。"
+    sources: [舊唐書·李軌傳, 資治通鑑·卷184]
+    status: draft
+
+  - id: cn.tang
+    name: 李淵軍
+    flag: 唐
+    color: "#3D8550"
+    kind: court
+    active: {from: "617-05"}
+    identities:
+      - {from: "618-05", name: 唐, flag: 唐}
+    leaders:
+      - {name: 李淵, from: "617-05"}
+    capitals:
+      - {place: cn.jinyang, from: "617-05"}
+      - {place: cn.daxing, from: "617-11"}
+    kid: "李淵從太原帶兵進入關中，占領長安後建立唐朝。"
+    sources: [舊唐書·高祖紀, 資治通鑑·卷183, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.xiao-xian
+    name: 蕭銑軍
+    flag: 蕭
+    color: "#3D939C"
+    kind: warlord
+    active: {from: "617-10"}
+    identities:
+      - {from: "617-10", name: 蕭銑梁, flag: 梁}
+    leaders:
+      - {name: 蕭銑, from: "617-10"}
+    capitals:
+      - {place: cn.baling, from: "617-10"}
+      - {place: cn.jiangling, from: "618-04"}
+    kid: "蕭銑先據巴陵，再把朝廷移到江陵，沿著長江擴張。"
+    sources: [舊唐書·蕭銑傳, 資治通鑑·卷184, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.yuwen-huaji
+    name: 宇文家驍果軍
+    flag: 宇文
+    color: "#7771BA"
+    kind: warlord
+    active: {from: "618-03"}
+    leaders:
+      - {name: 宇文化及, from: "618-03"}
+    capitals:
+      - {place: cn.guangling-city, from: "618-03"}
+      - {place: cn.pengcheng, from: "~618-04"}
+    kid: "宇文化及在江都兵變後帶走大批隋軍，沿運河北上。"
+    sources: [隋書·宇文化及傳, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.chen-leng
+    name: 江都陳稜
+    flag: 陳
+    color: "#4D969B"
+    kind: warlord
+    active: {from: "~618-04"}
+    leaders:
+      - {name: 陳稜, from: "~618-04"}
+    capitals:
+      - {place: cn.guangling-city, from: "~618-04"}
+    kid: "驍果軍離開後，陳稜收回江都，修整隋煬帝的葬地。"
+    sources: [隋書·陳稜傳, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.shen-faxing
+    name: 沈法興軍
+    flag: 沈
+    color: "#9B5266"
+    kind: warlord
+    active: {from: "~618-04"}
+    leaders:
+      - {name: 沈法興, from: "~618-04"}
+    capitals:
+      - {place: cn.piling-sui, from: "~618-05"}
+    kid: "沈法興籌集地方兵力，沿長江下游擴張，控制毗陵一帶。"
+    sources: [舊唐書·沈法興傳, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.zhu-can
+    name: 朱粲軍
+    flag: 朱
+    color: "#83539A"
+    kind: warlord
+    active: {from: "~615-12"}
+    leaders:
+      - {name: 朱粲, from: "~615-12"}
+    capitals:
+      - {place: cn.guan-jun, from: "~618-05"}
+    kid: "朱粲的軍隊在荊襄與南陽之間來去，曾自稱楚帝。"
+    sources: [舊唐書·朱粲傳, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.wang-shichong
+    name: 洛陽隋廷（王世充等）
+    flag: 隋
+    color: "#C4A845"
+    kind: court
+    active: {from: "618-05"}
+    leaders:
+      - {name: 楊侗, from: "618-05"}
+    capitals:
+      - {place: cn.dongdu, from: "618-05"}
+    kid: "楊廣遇害後，王世充等人在洛陽推楊侗做皇帝，守住洛陽朝廷。"
+    sources: [隋書·恭帝紀, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.local
+    name: 各自為政的州郡
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "581-02"}
+    kid: "地方軍隊或首領在戰亂中自行管理一些城池。"
+    sources: [隋書·地理志, 資治通鑑·卷177, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.li-zitong
+    name: 海陵李子通
+    flag: 李
+    color: "#A96E9A"
+    kind: warlord
+    active: {from: "~615-12"}
+    leaders:
+      - {name: 李子通, from: "~615-12"}
+    capitals:
+      - {place: cn.hailing-sui, from: "~615-12"}
+    kid: "李子通在海陵聚集兵馬，與掌握江都、歷陽的兩支隊伍相鄰。"
+    sources: [舊唐書·李子通傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.xu-yuanlang
+    name: 東平徐圓朗
+    flag: 徐
+    color: "#839846"
+    kind: warlord
+    active: {from: "617-01"}
+    leaders:
+      - {name: 徐圓朗, from: "617-01"}
+    capitals:
+      - {place: cn.dongping-sui, from: "617-01"}
+    kid: "徐圓朗以東平為根據地，往魯郡與琅邪方向擴展。"
+    sources: [舊唐書·徐圓朗傳, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.liu-yuanjin
+    name: 劉元進軍
+    flag: 劉
+    color: "#5279A7"
+    kind: warlord
+    active: {from: "613-07", to: "~614-04"}
+    leaders:
+      - {name: 劉元進, from: "613-07"}
+    capitals:
+      - {place: cn.qiantang-sui, from: "613-07"}
+      - {place: cn.wu, from: "~613-10"}
+    kid: "江南又一次徵兵時，劉元進在餘杭召集部眾，其他隊伍後來推他為首領。"
+    sources: [隋書·煬帝紀下, 資治通鑑·卷182]
+    status: draft
