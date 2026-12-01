@@ -1,0 +1,514 @@
+events:
+  - id: cn.317-rui-takes-jin-kingship
+    type: founding
+    title: "司馬睿在建康稱晉王"
+    start: "317-03"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬睿]}
+    kid: "長安失守後，司馬睿在長江南岸建立新的朝廷。他先當晉王，讓官員在建康繼續治理。"
+    detail: "《資治通鑑》卷90，三月辛卯稱王改建武；次年三月才即皇帝位。"
+    sources: [晉書·元帝紀, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.317-zu-ti-takes-qiao
+    type: siege
+    title: "祖逖拿下譙城，再守住它"
+    start: "~317-06"
+    place: cn.qiao
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [祖逖, 桓宣]}
+      - {polity: cn.shi-le, leaders: [石虎]}
+    winner: cn.jin
+    kid: "桓宣說服守城的樊雅加入晉軍。石虎來包圍譙城時，桓宣又趕來解圍，祖逖保住了北上的落腳處。"
+    detail: "《資治通鑑》卷90，把譙城前後經過插敘於六月，樊雅投降與石虎撤圍確月未詳。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.huaiyin, cn.qiao], start: "~317-06", end: "~317-06"}
+      - {polity: cn.shi-le, kind: march, path: [cn.xiangguo, cn.ye, cn.qiao], start: "~317-06", end: "~317-06"}
+    sources: [晉書·祖逖傳, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.317-first-taixue
+    type: politics
+    title: "建康開辦太學"
+    start: "317-11"
+    place: cn.moling
+    importance: 3
+    sides:
+      - {polity: cn.jin, leaders: [戴邈, 司馬睿]}
+    kid: "北方戰亂讓不少學校停了課。戴邈勸晉王先把學校辦起來，建康便開始設立太學。"
+    detail: "《資治通鑑》卷90，十一月戴邈上疏，晉王從其議。"
+    sources: [晉書·戴邈傳, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.317-min-dies-at-pingyang
+    type: death
+    title: "被俘的晉愍帝在平陽遇害"
+    start: "317-12"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉聰]}
+      - {polity: cn.jin, leaders: [司馬鄴]}
+    kid: "長安失守後，晉愍帝被帶到平陽。晉將仍想救回他，劉聰卻下令殺害了他。"
+    detail: "《資治通鑑》卷90，十二月戊戌。史書按農曆紀年，西曆換算已入 318 年。"
+    sources: [晉書·愍帝紀, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.318-yuan-emperor
+    type: succession
+    title: "司馬睿稱帝，東晉立足江南"
+    start: "318-03"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬睿, 王導]}
+    kid: "建康收到晉愍帝遇害的消息後，司馬睿登上皇位。王導等人繼續幫他治理，晉朝從此以建康為都。"
+    detail: "《資治通鑑》卷90，三月丙辰即位改元。《晉書》作大興，《通鑑》作太興。"
+    sources: [晉書·元帝紀, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.318-liu-kun-dies
+    type: death
+    title: "與段部結盟的劉琨在薊城遇害"
+    start: "318-05"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.duan, leaders: [段匹磾]}
+      - {polity: cn.jin, leaders: [劉琨]}
+    kid: "劉琨失去并州後，和段匹磾結盟。段家內鬥使兩人的關係破裂，劉琨最後在薊城被殺害。"
+    detail: "《資治通鑑》卷90，五月癸丑段匹磾使人縊劉琨。"
+    sources: [晉書·劉琨傳, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.318-jin-zhun-takes-pingyang
+    type: politics
+    title: "平陽宮廷生變"
+    start: "318-08"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.jin-zhun, leaders: [靳準]}
+      - {polity: cn.liu-yuan, leaders: [劉粲]}
+    kid: "劉聰去世後，劉粲才當了不久的皇帝，靳準就在平陽奪權。劉曜和石勒都調兵對付他。"
+    detail: "《資治通鑑》卷90，八月靳準奪權，十月劉曜在赤壁稱帝改光初。"
+    sources: [晉書·劉聰載記, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.319-zhou-fang-defeats-du-zeng
+    type: battle
+    title: "周訪平定漢水上游的戰事"
+    start: "319-04"
+    place: cn.wudang-county
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [周訪]}
+      - {polity: cn.du-zeng, leaders: [杜曾]}
+    winner: cn.jin
+    kid: "杜曾退守武當後仍在漢水上游帶兵。周訪發兵擊敗他，杜曾被自己部下交給晉軍。"
+    detail: "《資治通鑑》卷91，四月周訪破杜曾並擒第五猗。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.yicheng, [110.79, 32.58], cn.wudang-county], start: "319-04", end: "319-04"}
+    sources: [晉書·周訪傳, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.319-liu-yao-renames-zhao
+    type: founding
+    title: "劉曜把國號從漢改成趙"
+    start: "319-06"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜]}
+    kid: "平陽失去原有的朝廷後，劉曜以長安為大本營，將國號改為趙。後來人們稱這個政權為前趙。"
+    detail: "《資治通鑑》卷91，六月在長安立宗廟、社稷，改國號趙；沿用 318 年十月的光初。"
+    sources: [晉書·劉曜載記, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.319-shi-le-king-of-zhao
+    type: founding
+    title: "石勒稱趙王，北方有了兩個趙"
+    start: "319-11"
+    place: cn.xiangguo
+    importance: 1
+    sides:
+      - {polity: cn.shi-le, leaders: [石勒]}
+    kid: "石勒在襄國稱趙王，從此和長安的劉曜各自掌兵。為了分清楚，人們把石勒的政權叫作後趙。"
+    detail: "《資治通鑑》卷91，十一月戊寅即趙王位，用列國紀年；《石勒載記》記其後來稱帝改建平。"
+    sources: [晉書·石勒載記, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.319-murong-wei-liaodong
+    type: politics
+    title: "慕容廆在遼東站穩腳步"
+    start: "319-12"
+    place: cn.xiangping
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容廆]}
+      - {polity: cn.jin, leaders: [崔毖]}
+    kid: "遼東的晉官崔毖找了幾方人馬攻慕容廆，聯軍卻散了。崔毖逃走後，慕容廆派人治理遼東。"
+    detail: "《資治通鑑》卷91，十二月段記三方合攻、崔毖出奔及慕容氏接管；《載記》另詳王濟通海道。"
+    sources: [晉書·慕容廆載記, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.320-zhang-mao-guards-liang
+    type: succession
+    title: "張茂接下河西的軍政"
+    start: "320-06"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.zhang-gui, leaders: [張實, 張茂]}
+    kid: "張實遇害後，官員推張茂接手。河西有自己的軍隊，也收留了許多來避難的人。"
+    detail: "《資治通鑑》卷91，六月張實遇害，州人推張茂；仍奉晉的紀年，當時用西晉建興。"
+    sources: [晉書·張軌傳, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.321-zu-ti-legacy
+    type: death
+    title: "祖逖在黃河南岸守住一片地"
+    start: "321-09"
+    place: cn.yongqiu
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [祖逖]}
+      - {polity: cn.shi-le, leaders: [石勒]}
+    kid: "祖逖一邊打仗、一邊安頓百姓，讓黃河以南不少地方回到晉方。他在雍丘去世後，北進的腳步慢了下來。"
+    detail: "《資治通鑑》卷91，八月敘修武牢、通市和祖逖憂憤，九月壬寅卒於雍丘。"
+    sources: [晉書·祖逖傳, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.322-wang-dun-first-revolt
+    type: siege
+    title: "王敦從武昌打進建康"
+    start: "322-01"
+    end: "322-03"
+    place: cn.shitou
+    importance: 1
+    sides:
+      - {polity: cn.wang-dun, leaders: [王敦, 沈充]}
+      - {polity: cn.jin, leaders: [司馬睿, 周札]}
+    winner: cn.wang-dun
+    kid: "王敦帶兵順著長江東下，拿下建康的石頭城。皇帝留在宮中，王敦卻握住了不少軍政大權。"
+    detail: "《資治通鑑》卷92，正月戊辰自武昌起兵，三月入石頭，自留武昌；《元帝紀》繫石頭失守於四月。丹陽以對峙短暫表示。"
+    routes:
+      - {polity: cn.wang-dun, kind: naval, path: [cn.wuchang-wu, cn.chaisang, cn.niuzhu, cn.shitou], start: "322-01", end: "322-03"}
+    sources: [晉書·元帝紀, 晉書·王敦傳, 資治通鑑·卷92]
+    status: draft
+
+  - id: cn.323-shi-hu-takes-guanggu
+    type: siege
+    title: "石虎拿下青州廣固"
+    start: "323-08"
+    place: cn.guanggu
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石虎, 劉征]}
+      - {polity: cn.cao-yi, leaders: [曹嶷]}
+    winner: cn.shi-le
+    kid: "石虎帶後趙軍進入青州，好些地方先投降了。曹嶷守在廣固，城被包圍後也出城投降。"
+    detail: "《資治通鑑》卷92，八月曹嶷出降；石虎留劉征鎮廣固。"
+    routes:
+      - {polity: cn.shi-le, kind: march, path: [cn.ye, cn.pingyuan, cn.linzi-qi, cn.guanggu], start: "323-08", end: "323-08"}
+    sources: [晉書·石勒載記, 資治通鑑·卷92]
+    status: draft
+
+  - id: cn.323-liu-yao-threatens-liang
+    type: alliance
+    title: "前趙兵臨河西，張茂選擇議和"
+    start: "323-08"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜]}
+      - {polity: cn.zhang-gui, leaders: [張茂]}
+    kid: "前趙拿下隴右後逼近黃河，張茂派使者送禮議和。張氏繼續自己治理河西。"
+    detail: "《資治通鑑》卷92，八月劉曜逼河，張茂遣使稱藩。政權間關係短期改變，河西郡治仍由張氏掌握。"
+    sources: [晉書·張軌傳, 晉書·劉曜載記, 資治通鑑·卷92]
+    status: draft
+
+  - id: cn.324-guo-pu-keeps-his-word
+    type: death
+    title: "郭璞勸王敦收兵"
+    start: "324-06"
+    place: cn.wuchang-wu
+    importance: 3
+    sides:
+      - {polity: cn.wang-dun, leaders: [王敦, 郭璞]}
+    kid: "王敦向學者郭璞問起出兵的前景。郭璞直說這次出兵不會成功，後來因此遇害。"
+    detail: "《資治通鑑》卷93，六月敘王敦病重欲伐京師而殺郭璞。郭璞亦以注解古書著稱。"
+    sources: [晉書·郭璞傳, 資治通鑑·卷93]
+    status: draft
+
+  - id: cn.324-ming-defends-capital
+    type: battle
+    title: "晉明帝守住建康"
+    start: "324-07"
+    place: cn.zhuque-heng
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬紹, 溫嶠, 庾亮]}
+      - {polity: cn.wang-dun, leaders: [王含, 錢鳳, 沈充]}
+    winner: cn.jin
+    kid: "王敦病重，派部下再次攻向建康。溫嶠切斷朱雀橋，朝廷援軍隨後趕到，王敦的隊伍散了。"
+    detail: "《資治通鑑》卷93，七月壬申朔王含至江寧南岸，後敗退。王敦在行動中病死。"
+    routes:
+      - {polity: cn.wang-dun, kind: naval, path: [cn.wuchang-wu, cn.chaisang, cn.niuzhu, cn.moling], start: "324-07", end: "324-07"}
+      - {polity: cn.jin, kind: march, path: [cn.shitou, cn.zhuque-heng], start: "324-07", end: "324-07"}
+    sources: [晉書·明帝紀, 晉書·王敦傳, 資治通鑑·卷93]
+    status: draft
+
+  - id: cn.325-cheng-emperor-succeeds
+    type: succession
+    title: "年幼的司馬衍接任皇帝"
+    start: "325-閏08"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬衍, 庾亮, 王導]}
+    kid: "晉明帝去世時，他的兒子還很小。皇太后和幾位大臣一起處理朝廷的事。"
+    detail: "《資治通鑑》卷93，閏八月明帝崩，太子衍即位；九月庾太后臨朝；咸和至 326 年二月始改。"
+    sources: [晉書·成帝紀, 資治通鑑·卷93]
+    status: draft
+
+  - id: cn.327-gaochang-commandery
+    type: politics
+    title: "前涼在吐魯番盆地設高昌郡"
+    start: "~327-06"
+    place: cn.gaochang
+    importance: 3
+    sides:
+      - {polity: cn.zhang-gui, leaders: [張駿]}
+    kid: "張駿把管轄伸到河西走廊以西，在高昌設郡，照管路上往來的聚落。"
+    detail: "據《晉書·張軌傳》《宋書·氐胡傳》及譚圖前涼西部圖，咸和二年是常用繫年，月無載。"
+    sources: [晉書·張軌傳, 宋書·氐胡傳]
+    status: draft
+
+  - id: cn.327-su-jun-revolts
+    type: battle
+    title: "蘇峻渡江攻向建康"
+    start: "327-12"
+    end: "328-02"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.su-jun, leaders: [蘇峻, 祖約]}
+      - {polity: cn.jin, leaders: [庾亮, 卞壺]}
+    winner: cn.su-jun
+    kid: "朝廷要蘇峻交出兵權，他和祖約卻帶兵反抗。蘇峻攻進建康，年幼的晉成帝落入他手中。"
+    detail: "《資治通鑑》卷93–94，327 十二月部將襲姑孰；328 正月親自渡江、二月入建康。"
+    routes:
+      - {polity: cn.su-jun, kind: march, path: [cn.liyang, cn.niuzhu, cn.moling], start: "327-12", end: "328-02"}
+    sources: [晉書·成帝紀, 晉書·蘇峻傳, 資治通鑑·卷93, 資治通鑑·卷94]
+    status: draft
+
+  - id: cn.328-zhao-battle-of-luoyang
+    type: battle
+    title: "洛陽城外，兩個趙決戰"
+    start: "328-12"
+    place: cn.jinyong
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石勒, 石虎]}
+      - {polity: cn.liu-yuan, leaders: [劉曜]}
+    winner: cn.shi-le
+    kid: "劉曜先圍住後趙的金墉城。石勒帶援軍趕到洛陽，打敗前趙並俘虜了劉曜。"
+    detail: "《資治通鑑》卷94，十二月石勒由成皋突至洛陽，劉曜在交戰中被俘。"
+    routes:
+      - {polity: cn.shi-le, kind: march, path: [cn.xiangguo, cn.liyang-ford, cn.hulao, cn.jinyong], start: "328-12", end: "328-12"}
+      - {polity: cn.liu-yuan, kind: march, path: [cn.changan, cn.tongguan, cn.hangu, cn.jinyong], start: "328-12", end: "328-12"}
+    sources: [晉書·劉曜載記, 晉書·石勒載記, 資治通鑑·卷94]
+    status: draft
+
+  - id: cn.329-tao-kan-recovers-jiankang
+    type: siege
+    title: "晉軍收回建康"
+    start: "329-02"
+    place: cn.shitou
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [陶侃, 溫嶠, 滕含]}
+      - {polity: cn.su-jun, leaders: [蘇逸, 韓晃]}
+    winner: cn.jin
+    kid: "陶侃、溫嶠和庾亮先合兵趕到建康。蘇峻戰死後，他的部下還守著石頭城。晉軍終於攻入，將晉成帝接了出來。"
+    detail: "《資治通鑑》卷94，328 年五月陶侃、溫嶠等會師，九月蘇峻戰死；329 年二月丙戌克石頭、救成帝。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.niuzhu, cn.shitou], start: "329-02", end: "329-02"}
+      - {polity: cn.jin, kind: march, path: [cn.baishi-lei, cn.shitou], start: "329-02", end: "329-02"}
+      - {polity: cn.su-jun, kind: retreat, path: [cn.shitou, cn.quea], start: "329-02", end: "329-02"}
+    sources: [晉書·成帝紀, 晉書·陶侃傳, 資治通鑑·卷94]
+    status: draft
+
+  - id: cn.329-later-zhao-ends-former-zhao
+    type: battle
+    title: "後趙攻下上邽，前趙結束"
+    start: "329-08"
+    end: "329-09"
+    place: cn.shanggui
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石虎, 石生]}
+      - {polity: cn.liu-yuan, leaders: [劉胤, 劉熙]}
+    winner: cn.shi-le
+    kid: "劉曜被俘後，前趙一度退守上邽。石虎擊退反攻，又追到上邽拿下這座城。"
+    detail: "《資治通鑑》卷94，八月劉胤反攻長安，九月敗於義渠，石虎破上邽。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.shanggui, cn.meixian, cn.changan], start: "329-08", end: "329-08"}
+      - {polity: cn.shi-le, kind: march, path: [cn.changan, cn.linjing, cn.shanggui], start: "329-09", end: "329-09"}
+    sources: [晉書·劉曜載記, 晉書·石季龍載記, 資治通鑑·卷94]
+    status: draft
+
+  - id: cn.333-shi-le-dies
+    type: death
+    title: "石勒去世，石虎接管後趙軍政"
+    start: "333-07"
+    place: cn.xiangguo
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石勒, 石弘, 石虎]}
+    kid: "石勒死後，兒子石弘即位，實際掌兵的卻是石虎。石虎後來取代了石弘。"
+    detail: "《資治通鑑》卷95，七月勒卒，弘即位；334 十月石虎廢弘。"
+    sources: [晉書·石勒載記, 晉書·石季龍載記, 資治通鑑·卷95]
+    status: draft
+
+  - id: cn.334-li-xiong-dies
+    type: succession
+    title: "成漢的李雄去世"
+    start: "334-06"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李雄, 李班]}
+    kid: "李雄在成都治理多年。他去世後，李班先接掌政權，李家幾支人很快為皇位起了爭執。"
+    detail: "《資治通鑑》卷95，六月丁卯李雄卒，李班即位；十月李期一派殺班。"
+    sources: [晉書·李雄載記, 資治通鑑·卷95]
+    status: draft
+
+  - id: cn.337-former-yan-founding
+    type: founding
+    title: "慕容皝在遼西稱燕王"
+    start: "337-09"
+    place: cn.dajicheng
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容皝]}
+    kid: "慕容皝原本在遼西帶領部眾。他稱燕王、設置官職，這個政權後來叫作前燕。"
+    detail: "《資治通鑑》卷95，九月封弈等勸進。《通鑑考異》列《晉書》作十月。341 年東晉才正式冊封。"
+    sources: [晉書·慕容皝載記, 資治通鑑·卷95]
+    status: draft
+
+  - id: cn.338-duan-loses-lingzhi
+    type: battle
+    title: "段部失去令支"
+    start: "338-03"
+    place: cn.lingzhi
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石虎, 支雄], team: 1}
+      - {polity: cn.murong, leaders: [慕容皝], team: 1}
+      - {polity: cn.duan, leaders: [段遼], team: 2}
+    winner: cn.shi-le
+    kid: "後趙從南邊進兵，慕容皝也從北邊攻來。段遼撤離令支，當地的段部人馬分散了。"
+    detail: "《資治通鑑》卷96，三月支雄入薊，段遼棄令支奔密雲山；兩軍共同進兵、各取其地。"
+    routes:
+      - {polity: cn.shi-le, kind: march, path: [cn.ye, cn.zhuo, cn.ji-yan, cn.lingzhi], start: "338-03", end: "338-03"}
+      - {polity: cn.murong, kind: march, path: [cn.dajicheng, cn.lingzhi], start: "338-03", end: "338-03"}
+    sources: [晉書·慕容皝載記, 晉書·石季龍載記, 資治通鑑·卷96]
+    status: draft
+
+  - id: cn.338-li-shou-renames-han
+    type: succession
+    title: "李壽進成都，把國號改成漢"
+    start: "338-04"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李壽, 李期]}
+    kid: "李壽從涪城帶兵進成都，接過了皇位。他改國號為漢，這也是後人稱它為成漢的原因。"
+    detail: "《資治通鑑》卷96，四月李壽取成都，即帝位改漢興。"
+    sources: [晉書·李勢載記, 資治通鑑·卷96]
+    status: draft
+
+  - id: cn.339-wang-dao-dies
+    type: death
+    title: "扶助過三位晉帝的王導去世"
+    start: "339-07"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [王導]}
+    kid: "王導和司馬睿一同在江南建立朝廷，後來又輔佐明帝和成帝。王導去世時，已在朝廷做了很多年。"
+    detail: "《資治通鑑》卷96，七月庚申王導薨。"
+    sources: [晉書·王導傳, 資治通鑑·卷96]
+    status: draft
+
+  - id: cn.342-yan-attacks-wandu
+    type: battle
+    title: "前燕進入高句麗的丸都"
+    start: "342-11"
+    place: cn.wandu
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容皝, 慕容翰]}
+      - {polity: cn.goguryeo, leaders: [故國原王]}
+    winner: cn.murong
+    kid: "前燕從山路攻向丸都，高句麗的王離開都城。前燕軍隨後撤走，並帶走一批百姓。"
+    detail: "《資治通鑑》卷97，十一月慕容皝由南道入丸都，北道偏軍失利。沿鴨綠江側山谷示意南道。"
+    routes:
+      - {polity: cn.murong, kind: march, path: [cn.longcheng-yan, cn.xiangping, [124.35, 40.11], [125.38, 40.83], cn.wandu], start: "342-11", end: "342-11"}
+    sources: [晉書·慕容皝載記, 三國史記·高句麗本紀·故國原王, 資治通鑑·卷97]
+    status: draft
+
+  - id: cn.344-yan-defeats-yuwen
+    type: battle
+    title: "前燕擊敗宇文部"
+    start: "344-01"
+    place: cn.zishui-yan
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容皝, 慕容翰]}
+      - {polity: cn.yuwen, leaders: [宇文逸豆歸]}
+    winner: cn.murong
+    kid: "前燕兵分幾路北上，宇文逸豆歸的軍隊沒能守住。許多宇文部的人被遷到前燕境內。"
+    detail: "《資治通鑑》卷97，正月前燕破宇文部，改都城為威德城，逸豆歸出奔漠北。"
+    routes:
+      - {polity: cn.murong, kind: march, path: [cn.longcheng-yan, [120.23, 42.06], cn.zishui-yan], start: "344-01", end: "344-01"}
+    sources: [晉書·慕容皝載記, 資治通鑑·卷97]
+    status: draft
+
+  - id: cn.346-huan-wen-conquers-shu
+    type: battle
+    title: "桓溫逆江而上，拿下成都"
+    start: "346-11"
+    end: "347-03"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [桓溫, 袁喬]}
+      - {polity: cn.li-te, leaders: [李勢]}
+    winner: cn.jin
+    kid: "桓溫帶著晉軍逆著長江往西走，進入蜀地。晉軍在成都城外打勝，李勢投降，成漢結束。"
+    detail: "《資治通鑑》卷97，十一月發江陵，347 三月笮橋交戰後李勢出降。《通鑑》載成漢在蜀多年，部分山地後續仍須重新接管。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.jiangling, cn.yiling, cn.zigui, cn.yongan, cn.jiangzhou], start: "346-11", end: "347-02"}
+      - {polity: cn.jin, kind: march, path: [cn.jiangzhou, cn.jiangyang-jin, cn.pengmo, cn.chengdu], start: "347-02", end: "347-03"}
+      - {polity: cn.li-te, kind: retreat, path: [cn.chengdu, cn.luo-yi, cn.jiameng], start: "347-03", end: "347-03"}
+    sources: [晉書·穆帝紀, 晉書·桓溫傳, 晉書·李勢載記, 資治通鑑·卷97]
+    status: draft
+
+  - id: cn.349-shi-hu-dies
+    type: death
+    title: "石虎死後，後趙的王子們爭位"
+    start: "349-04"
+    place: cn.ye
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石虎, 石世, 石遵]}
+    kid: "石虎去世時，接位的石世年紀還小。握有軍隊的兄弟很快爭起皇位，後趙的地盤也漸漸分散。"
+    detail: "《資治通鑑》卷98，四月己巳石虎死、石世即位；五月石遵入鄴。"
+    sources: [晉書·石季龍載記, 資治通鑑·卷98]
+    status: draft

@@ -1,0 +1,54 @@
+title: 東晉歷史地圖
+unit_set: dongjin382
+start: "317-03"
+end: "420-06"
+status: draft
+referenced_places_only: true
+
+# 史書農曆月。即位時尚未改元的月份沿用當時紀年。
+eras:
+  - {name: 建武, start: "317-03", year1: 317}
+  - {name: 大興, start: "318-03", year1: 318}
+  - {name: 永昌, start: "322-01", year1: 322}
+  - {name: 太寧, start: "323-03", year1: 323}
+  - {name: 咸和, start: "326-02", year1: 326}
+  - {name: 咸康, start: "335-01", year1: 335}
+  - {name: 建元, start: "343-01", year1: 343}
+  - {name: 永和, start: "345-01", year1: 345}
+  - {name: 昇平, start: "357-01", year1: 357}
+  - {name: 隆和, start: "362-01", year1: 362}
+  - {name: 興寧, start: "363-02", year1: 363}
+  - {name: 太和, start: "366-01", year1: 366}
+  - {name: 咸安, start: "371-11", year1: 371}
+  - {name: 寧康, start: "373-01", year1: 373}
+  - {name: 太元, start: "376-01", year1: 376}
+  - {name: 隆安, start: "397-01", year1: 397}
+  # 《通鑑》卷112另記桓玄入建康後曾改大亨。此處採《晉書·安帝紀》主段紀元興。
+  - {name: 元興, start: "402-01", year1: 402}
+  - {name: 永始, start: "403-12", year1: 403}
+  # 404 二月京口起兵時桓楚仍在建康。三月晉留臺運作後主軸回到元興。
+  - {name: 元興, start: "404-03", year1: 402}
+  - {name: 義熙, start: "405-01", year1: 405}
+  - {name: 元熙, start: "419-01", year1: 419}
+  - {name: 永初, start: "420-06", year1: 420}
+
+  # 並立政權中與本段事件有關的紀年。
+  - {name: 光初, start: "318-10", year1: 318, polity: cn.liu-yuan, to: "329-09"}
+  - {name: 漢興, start: "338-04", year1: 338, polity: cn.li-te, to: "343-08"}
+  - {name: 太寧, start: "349-01", year1: 349, polity: cn.shi-le, to: "349-04"}
+  - {name: 永興, start: "350-01", year1: 350, polity: cn.ran-min, to: "352-08"}
+  - {name: 皇始, start: "351-01", year1: 351, polity: cn.fu-jian, to: "355-06"}
+  - {name: 永興, start: "357-06", year1: 357, polity: cn.fu-jian, to: "359-06"}
+  - {name: 建熙, start: "360-01", year1: 360, polity: cn.murong, to: "370-11"}
+  - {name: 建元, start: "365-01", year1: 365, polity: cn.fu-jian, to: "385-08"}
+  - {name: 白雀, start: "384-04", year1: 384, polity: cn.yao-chang, to: "386-04"}
+  - {name: 建義, start: "385-09", year1: 385, polity: cn.qi-fu, to: "388-06"}
+  - {name: 登國, start: "386-01", year1: 386, polity: cn.tuoba, to: "396-07"}
+  - {name: 建興, start: "386-02", year1: 386, polity: cn.murong-chui, to: "396-04"}
+  - {name: 大安, start: "386-10", year1: 386, polity: cn.lu-guang, to: "389-02"}
+  - {name: 太初, start: "397-01", year1: 397, polity: cn.tu-fa, to: "399-08"}
+  - {name: 神璽, start: "397-05", year1: 397, polity: cn.ju-qu, to: "399-02"}
+  - {name: 庚子, start: "400-11", year1: 400, polity: cn.li-gao, to: "405-01"}
+  - {name: 龍升, start: "407-06", year1: 407, polity: cn.helian-bobo, to: "413-03"}
+  - {name: 正始, start: "407-07", year1: 407, polity: cn.feng-ba, to: "409-10"}
+  - {name: 更始, start: "409-07", year1: 409, polity: cn.qi-fu, to: "412-08"}

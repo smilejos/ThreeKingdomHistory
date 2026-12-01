@@ -1,0 +1,1313 @@
+# 起點承接西晉 317 年三月終點。圖格依 382 年郡治，政權變動以郡級實控近似。
+status: draft
+changes:
+  # ── 起點・司洛 ──
+  - {t: "317-03", unit: dongjin382.henan, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.xingyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.hongnong, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.shangluo, owner: cn.local}
+  - {t: "317-03", unit: dongjin382.ji, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.henei, owner: cn.jin}
+  # ── 起點・河北 ──
+  - {t: "317-03", unit: dongjin382.guangping, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.yangping, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.wei, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.dunqiu, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.zhao, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.julu, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.anping, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.pingyuan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.leling, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.bohai, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.zhangwu, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.hejian, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.gaoyang, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.boling, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.qinghe, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.zhongshan, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.changshan, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  # ── 起點・青兗 ──
+  - {t: "317-03", unit: dongjin382.chenliu, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.puyang, owner: cn.shi-le, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.jiyin, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.gaoping, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.rencheng, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.dongping, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.jibei, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.taishan, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.lu, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.qi, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.jinan, owner: cn.cao-yi, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.lean, owner: cn.cao-yi, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.chengyang, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.donglai, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.changguang, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.dongguan, owner: cn.cao-yi}
+  # ── 起點・豫州 ──
+  - {t: "317-03", unit: dongjin382.yingchuan, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.runan, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.xiangcheng, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.ruyin, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.liang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.pei, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.qiao, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.yiyang, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.anfeng, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.xincai, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.nantun, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.chen, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  # ── 起點・幽州 ──
+  - {t: "317-03", unit: dongjin382.fanyang, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.yan, owner: cn.duan}
+  - {t: "317-03", unit: dongjin382.beiping, owner: cn.duan}
+  - {t: "317-03", unit: dongjin382.shanggu, owner: cn.local}
+  - {t: "317-03", unit: dongjin382.guangning, owner: cn.local}
+  - {t: "317-03", unit: dongjin382.dai, owner: cn.tuoba}
+  - {t: "317-03", unit: dongjin382.liaoxi, owner: cn.duan}
+  # ── 起點・平營 ──
+  - {t: "317-03", unit: dongjin382.changli, owner: cn.murong, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.liaodong, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.lelang, owner: cn.goguryeo}
+  - {t: "317-03", unit: dongjin382.xuantu, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.daifang, owner: cn.goguryeo}
+  # ── 起點・并州 ──
+  - {t: "317-03", unit: dongjin382.taiyuan, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.shangdang, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.xihe, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.leping, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.yanmen, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xinxing, owner: cn.shi-le}
+  - {t: "317-03", unit: dongjin382.pingyang, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.hedong, owner: cn.liu-yuan}
+  # ── 起點・朔方 ──
+  - {t: "317-03", unit: dongjin382.daijun, owner: cn.tuoba, note: "代國北部的實地據點，西晉以代郡近似"}
+  - {t: "317-03", unit: dongjin382.wuyuan, owner: null, note: "382 年前秦圖有五原，317 年無同位置西晉郡格"}
+  - {t: "317-03", unit: dongjin382.shuofang, owner: null, note: "382 年前秦圖有朔方，317 年無同位置西晉郡格"}
+  - {t: "317-03", unit: dongjin382.xia, owner: null, note: "統萬城在 413 年始營建，用地理格呈現夏國核心"}
+  # ── 起點・雍州 ──
+  - {t: "317-03", unit: dongjin382.jingzhao, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.fengyi, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.fufeng, owner: cn.liu-yuan, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.anding, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.beidi, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.shiping, owner: cn.liu-yuan}
+  - {t: "317-03", unit: dongjin382.xinping, owner: cn.liu-yuan}
+  # ── 起點・河涼 ──
+  - {t: "317-03", unit: dongjin382.jincheng, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.xiping, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.wuwei, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.zhangye, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.xijun, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jiuquan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.dunhuang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xihai, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.gaochang, owner: null, note: "前涼於 327 年置高昌郡，317 年先留白"}
+  - {t: "317-03", unit: dongjin382.jincang, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.jiankangwest, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.wushi, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  # ── 起點・秦州 ──
+  - {t: "317-03", unit: dongjin382.longxi, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.nanan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.tianshui, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.lueyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.wudu, owner: cn.yang-maosou}
+  - {t: "317-03", unit: dongjin382.yinping, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xilong, owner: cn.jin, note: "西秦先後在勇士、苑川、枹罕建都。以枹罕附近河谷表示金城郡南部。"}
+  - {t: "317-03", unit: dongjin382.qiuchi, owner: cn.yang-maosou, note: "隴南山地和武都郡長期分治，仇池另格"}
+  # ── 起點・梁益 ──
+  - {t: "317-03", unit: dongjin382.hanzhong, owner: cn.yang-maosou}
+  - {t: "317-03", unit: dongjin382.zitong, owner: cn.li-te}
+  - {t: "317-03", unit: dongjin382.guanghan, owner: cn.li-te}
+  - {t: "317-03", unit: dongjin382.fuling, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.ba, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.baxi, owner: cn.li-te}
+  - {t: "317-03", unit: dongjin382.badong, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.shu, owner: cn.li-te}
+  - {t: "317-03", unit: dongjin382.qianwei, owner: cn.li-te}
+  - {t: "317-03", unit: dongjin382.wenshan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.hanjia, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jiangyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yuexi, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yichang, owner: cn.li-te, note: "東晉後期分晉壽郡，前秦圖仍屬梓潼郡"}
+  # ── 起點・寧州 ──
+  - {t: "317-03", unit: dongjin382.yunnan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xinggu, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jianning, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yongchang, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.zhuti, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.zangke, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jinning, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.yelang, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  # ── 起點・徐州 ──
+  - {t: "317-03", unit: dongjin382.pengcheng, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xiapi, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.donghai, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.langya, owner: cn.cao-yi}
+  - {t: "317-03", unit: dongjin382.guangling, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.linhuai, owner: cn.jin}
+  # ── 起點・荊州 ──
+  - {t: "317-03", unit: dongjin382.jiangxia, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.nanjun, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xiangyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.nanyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.shunyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yiyang-n, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xincheng, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.weixing, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.shangyong, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jianping, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yidu, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.nanping, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.wuling, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.tianmen, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.jingling, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.suijun, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.yijun, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.xiyang, owner: cn.jin, note: "原西晉弋陽郡的南部，另畫長江北岸西陽。起點沿晉色。"}
+  # ── 起點・湘州 ──
+  - {t: "317-03", unit: dongjin382.changsha, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.hengyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xiangdong, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.lingling, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.shaoling, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.guiyang, owner: cn.jin}
+  # ── 起點・江州 ──
+  - {t: "317-03", unit: dongjin382.wuchang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.ancheng, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yuzhang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.linchuan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.poyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.luling, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jianan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xunyang, owner: cn.jin, note: "東晉渡江後治柴桑，北岸原尋陽也作錨點；西晉分在武昌與廬江，起點同色"}
+  - {t: "317-03", unit: dongjin382.jinnan, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.nankang, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  # ── 起點・揚州 ──
+  - {t: "317-03", unit: dongjin382.danyang, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.xuancheng, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.huainan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.lujiang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.piling, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.wu, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.wuxing, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.kuaiji, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.dongyang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xinan, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.linhai, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.liyang, owner: cn.jin, note: "從舊地理郡另取治所，起點同色"}
+  - {t: "317-03", unit: dongjin382.yixing, owner: cn.jin, note: "陽羨為實土治，兼有原丹陽縣；兩格起點同色"}
+  # ── 起點・交州 ──
+  - {t: "317-03", unit: dongjin382.hepu, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jiaozhi, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.xinchang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.wuping, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jiuzhen, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.jiude, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.rinan, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.linyi, owner: null, note: "範圍以日南南緣近似，317 年無新格對應；象林所在已脫離晉實際控制"}
+  # ── 起點・廣州 ──
+  - {t: "317-03", unit: dongjin382.nanhai, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.linhe, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.shian, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.shixing, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.cangwu, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.yulin, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.guilin, owner: cn.jin, note: "同區郡治依圖幅或沿革調整"}
+  - {t: "317-03", unit: dongjin382.gaoliang, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.gaoxing, owner: cn.jin}
+  - {t: "317-03", unit: dongjin382.ningpu, owner: cn.jin}
+
+  # ── 310 年代 ──
+  - {t: "~317-06", unit: dongjin382.qiao, owner: cn.jin, event: cn.317-zu-ti-takes-qiao, note: "《通鑑》卷90敘桓宣說降樊雅，祖逖入譙城，太守另署。六月為約置。"}
+  - {t: "317-08", unit: dongjin382.henan, owner: cn.jin, note: "《通鑑》卷90，洛陽的趙固歸李矩，再受命守洛陽。"}
+  - {t: "318-08", unit: dongjin382.pingyang, owner: cn.jin-zhun, event: cn.318-jin-zhun-takes-pingyang, note: "靳準據平陽，自置百官。"}
+  - {t: "318-12", unit: dongjin382.pingyang, owner: cn.shi-le, note: "《通鑑》卷90，石勒入平陽後置戍。"}
+  - {t: "319-04", unit: dongjin382.yan, owner: cn.shi-le, note: "《通鑑》卷91，孔萇取幽州諸郡，段匹磾離薊。令支仍由段氏別支掌握。"}
+  - {t: "319-04", unit: dongjin382.shanggu, owner: cn.shi-le, note: "《通鑑》卷91，孔萇取幽州諸郡，段匹磾離薊。令支仍由段氏別支掌握。"}
+  - {t: "319-04", unit: dongjin382.guangning, owner: cn.shi-le, note: "《通鑑》卷91，孔萇取幽州諸郡，段匹磾離薊。令支仍由段氏別支掌握。"}
+  - {t: "~319-04", unit: dongjin382.wuyuan, owner: cn.shi-le, note: "《通鑑》卷91，石虎擊日六延於朔方；譚圖 327 年後趙在河套設郡。從西晉郡格之外開始，加色年月依戰事約置。"}
+  - {t: "~319-04", unit: dongjin382.shuofang, owner: cn.shi-le, note: "《通鑑》卷91，石虎擊日六延於朔方；譚圖 327 年後趙在河套設郡。從西晉郡格之外開始，加色年月依戰事約置。"}
+  - {t: "~319-04", unit: dongjin382.xia, owner: cn.shi-le, note: "《通鑑》卷91，石虎擊日六延於朔方；譚圖 327 年後趙在河套設郡。從西晉郡格之外開始，加色年月依戰事約置。"}
+  - {t: "319-12", unit: dongjin382.liaodong, owner: cn.murong, event: cn.319-murong-wei-liaodong, note: "崔毖奔高句麗，遼東由慕容氏接管。玄菟取同區軍政範圍近似。"}
+  - {t: "319-12", unit: dongjin382.xuantu, owner: cn.murong, event: cn.319-murong-wei-liaodong, note: "崔毖奔高句麗，遼東由慕容氏接管。玄菟取同區軍政範圍近似。"}
+
+  # ── 320 年代 ──
+  - {t: "~320-05", unit: dongjin382.chenliu, owner: cn.jin, event: cn.321-zu-ti-legacy, note: "《通鑑》卷91春敘桃豹退守，祖逖鎮雍丘。陳留治所一帶改色為近似。"}
+  - {t: "320-06", unit: dongjin382.jincheng, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.xiping, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.wuwei, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.zhangye, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.xijun, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.jiuquan, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.dunhuang, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.xihai, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.jincang, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.jiankangwest, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "320-06", unit: dongjin382.xilong, owner: cn.zhang-gui, event: cn.320-zhang-mao-guards-liang, note: "張茂承接張氏河西軍政，自此獨立著色，實控東緣多有往復。"}
+  - {t: "~320-07", unit: dongjin382.tianshui, owner: cn.local, note: "《通鑑》卷91，南陽王保本部瓦解，陳安在上邽、隴城逐漸自立，和劉曜一度合作。以地方色近似。"}
+  - {t: "~320-07", unit: dongjin382.nanan, owner: cn.local, note: "《通鑑》卷91，南陽王保本部瓦解，陳安在上邽、隴城逐漸自立，和劉曜一度合作。以地方色近似。"}
+  - {t: "~320-07", unit: dongjin382.longxi, owner: cn.local, note: "《通鑑》卷91，南陽王保本部瓦解，陳安在上邽、隴城逐漸自立，和劉曜一度合作。以地方色近似。"}
+  - {t: "~320-07", unit: dongjin382.lueyang, owner: cn.local, note: "《通鑑》卷91，南陽王保本部瓦解，陳安在上邽、隴城逐漸自立，和劉曜一度合作。以地方色近似。"}
+  - {t: "~320-07", unit: dongjin382.wushi, owner: cn.local, note: "《通鑑》卷91，南陽王保本部瓦解，陳安在上邽、隴城逐漸自立，和劉曜一度合作。以地方色近似。"}
+  - {t: "321-03", unit: dongjin382.leling, owner: cn.shi-le, note: "《通鑑》卷91，石虎攻厭次，段匹磾與邵續部失去據地。郡格沿渡口、河道近似。"}
+  - {t: "321-03", unit: dongjin382.pingyuan, owner: cn.shi-le, note: "《通鑑》卷91，石虎攻厭次，段匹磾與邵續部失去據地。郡格沿渡口、河道近似。"}
+  - {t: "321-03", unit: dongjin382.bohai, owner: cn.shi-le, note: "《通鑑》卷91，石虎攻厭次，段匹磾與邵續部失去據地。郡格沿渡口、河道近似。"}
+  - {t: "~321-08", unit: dongjin382.yingchuan, owner: cn.jin, note: "《祖逖傳》《通鑑》卷91，祖逖勢力推到黃河南岸。各縣錯雜，按潁川與襄城近似。"}
+  - {t: "~321-08", unit: dongjin382.xiangcheng, owner: cn.jin, note: "《祖逖傳》《通鑑》卷91，祖逖勢力推到黃河南岸。各縣錯雜，按潁川與襄城近似。"}
+  - {t: "322-01", unit: dongjin382.wuchang, owner: cn.wang-dun, event: cn.322-wang-dun-first-revolt, note: "王敦在武昌起兵。"}
+  - {t: "~322-03", unit: dongjin382.wuxing, owner: cn.wang-dun, event: cn.322-wang-dun-first-revolt, note: "沈充應王敦，以其部眾所控制的吳興近似。"}
+  - {t: "322-03", unit: dongjin382.danyang, owner: [cn.jin, cn.wang-dun], event: cn.322-wang-dun-first-revolt, note: "王敦攻入石頭，晉帝尚在建康宮中。"}
+  - {t: "~322-04", unit: dongjin382.danyang, owner: cn.jin, event: cn.322-wang-dun-first-revolt, note: "王敦退回武昌，朝廷仍留在建康。《通鑑》未給撤回的確月。"}
+  - {t: "322-04", unit: dongjin382.changsha, owner: cn.wang-dun, note: "《通鑑》卷92，魏乂攻克長沙，譙王司馬承遇害。"}
+  - {t: "322-10", unit: dongjin382.xiangcheng, owner: cn.shi-le, note: "《晉書·元帝紀》，石勒攻襄城、城父，圍譙，祖約退守壽春。"}
+  - {t: "322-10", unit: dongjin382.qiao, owner: cn.shi-le, note: "《晉書·元帝紀》，石勒攻襄城、城父，圍譙，祖約退守壽春。"}
+  - {t: "323-03", unit: dongjin382.xiapi, owner: cn.shi-le, note: "《晉書·明帝紀》太寧元年三月石勒攻陷下邳，徐州刺史卞敦退保盱眙。"}
+  - {t: "323-04", unit: dongjin382.xuancheng, owner: cn.wang-dun, event: cn.324-ming-defends-capital, note: "《通鑑》卷92，王敦移鎮姑孰，以姑孰所在郡格表示。"}
+  - {t: "323-08", unit: dongjin382.qi, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.jinan, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.lean, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.chengyang, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.donglai, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.changguang, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.langya, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.dongguan, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.lu, owner: cn.shi-le, event: cn.323-shi-hu-takes-guanggu, note: "廣固失守，青州各郡接受石氏治理。郡界按治所近似。"}
+  - {t: "323-08", unit: dongjin382.tianshui, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "323-08", unit: dongjin382.nanan, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "323-08", unit: dongjin382.longxi, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "323-08", unit: dongjin382.lueyang, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "323-08", unit: dongjin382.wushi, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "323-08", unit: dongjin382.anding, owner: cn.liu-yuan, note: "《通鑑》卷92，劉曜攻破隴城，陳安敗亡，隴右郡鎮入前趙。"}
+  - {t: "~323-09", unit: dongjin382.hanzhong, owner: cn.li-te, note: "《通鑑》卷92，楊難敵奔漢中後又歸武都，成漢在漢中仍有兵力。當地城寨控制有缺。"}
+  - {t: "324-07", unit: dongjin382.wuchang, owner: cn.jin, event: cn.324-ming-defends-capital, note: "王敦病亡，王含、錢鳳、沈充諸部敗散，回晉色。"}
+  - {t: "324-07", unit: dongjin382.changsha, owner: cn.jin, event: cn.324-ming-defends-capital, note: "王敦病亡，王含、錢鳳、沈充諸部敗散，回晉色。"}
+  - {t: "324-07", unit: dongjin382.xuancheng, owner: cn.jin, event: cn.324-ming-defends-capital, note: "王敦病亡，王含、錢鳳、沈充諸部敗散，回晉色。"}
+  - {t: "324-07", unit: dongjin382.wuxing, owner: cn.jin, event: cn.324-ming-defends-capital, note: "王敦病亡，王含、錢鳳、沈充諸部敗散，回晉色。"}
+  - {t: "~325-04", unit: dongjin382.yingchuan, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.chenliu, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.henan, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.hongnong, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.henei, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.pengcheng, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~325-04", unit: dongjin382.donghai, owner: cn.shi-le, note: "《晉書·明帝紀》四月石氏陷司、兗、豫多地，李矩等退，中原圖格以主要交通線近似；彭城、東海另對照譚圖 327 年。"}
+  - {t: "~326-11", unit: dongjin382.henan, owner: cn.liu-yuan, note: "《資治通鑑》卷93，石生、劉曜互攻。洛陽按前趙主控期近似，金墉後又入後趙。"}
+  - {t: "~326-11", unit: dongjin382.henei, owner: cn.liu-yuan, note: "《資治通鑑》卷93，石生、劉曜互攻。洛陽按前趙主控期近似，金墉後又入後趙。"}
+  - {t: "~326-11", unit: dongjin382.hongnong, owner: cn.liu-yuan, note: "《資治通鑑》卷93，石生、劉曜互攻。洛陽按前趙主控期近似，金墉後又入後趙。"}
+  - {t: "~327-06", unit: dongjin382.wenshan, owner: cn.li-te, note: "譚圖 327 年成國簡圖，川西、川南若干座郡治已在成方區內。從西晉終點過渡，變色用斷面代表月份。"}
+  - {t: "~327-06", unit: dongjin382.hanjia, owner: cn.li-te, note: "譚圖 327 年成國簡圖，川西、川南若干座郡治已在成方區內。從西晉終點過渡，變色用斷面代表月份。"}
+  - {t: "~327-06", unit: dongjin382.jiangyang, owner: cn.li-te, note: "譚圖 327 年成國簡圖，川西、川南若干座郡治已在成方區內。從西晉終點過渡，變色用斷面代表月份。"}
+  - {t: "~327-06", unit: dongjin382.yuexi, owner: cn.li-te, note: "譚圖 327 年成國簡圖，川西、川南若干座郡治已在成方區內。從西晉終點過渡，變色用斷面代表月份。"}
+  - {t: "~327-06", unit: dongjin382.gaochang, owner: cn.zhang-gui, event: cn.327-gaochang-commandery, note: "譚圖前涼西部圖的高昌；置郡確月不詳。"}
+  - {t: "327-12", unit: dongjin382.liyang, owner: cn.su-jun, event: cn.327-su-jun-revolts, note: "歷陽蘇峻起兵、壽春祖約響應，韓晃等取姑孰。"}
+  - {t: "327-12", unit: dongjin382.huainan, owner: cn.su-jun, event: cn.327-su-jun-revolts, note: "歷陽蘇峻起兵、壽春祖約響應，韓晃等取姑孰。"}
+  - {t: "327-12", unit: dongjin382.xuancheng, owner: cn.su-jun, event: cn.327-su-jun-revolts, note: "歷陽蘇峻起兵、壽春祖約響應，韓晃等取姑孰。"}
+  - {t: "328-02", unit: dongjin382.danyang, owner: cn.su-jun, event: cn.327-su-jun-revolts, note: "蘇峻進入建康，晉成帝受制。"}
+  - {t: "328-05", unit: dongjin382.danyang, owner: [cn.jin, cn.su-jun], note: "晉方水軍及城南營壘和蘇峻一方拉鋸。"}
+  - {t: "~328-07", unit: dongjin382.huainan, owner: cn.shi-le, note: "《通鑑》卷94，石勒乘虛遣兵，祖約逃走，後趙取得壽春。取七月前後。"}
+  - {t: "~328-12", unit: dongjin382.henan, owner: cn.shi-le, event: cn.328-zhao-battle-of-luoyang, note: "石勒擊敗劉曜。河洛一帶按洛陽與河內走廊分批易手近似。"}
+  - {t: "~328-12", unit: dongjin382.hongnong, owner: cn.shi-le, event: cn.328-zhao-battle-of-luoyang, note: "石勒擊敗劉曜。河洛一帶按洛陽與河內走廊分批易手近似。"}
+  - {t: "~328-12", unit: dongjin382.henei, owner: cn.shi-le, event: cn.328-zhao-battle-of-luoyang, note: "石勒擊敗劉曜。河洛一帶按洛陽與河內走廊分批易手近似。"}
+  - {t: "329-01", unit: dongjin382.jingzhao, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.fengyi, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.fufeng, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.beidi, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.shiping, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.xinping, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.shangluo, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.hedong, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.shangdang, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-01", unit: dongjin382.xihe, owner: cn.shi-le, note: "《通鑑》卷94，前趙東部失去號令，劉熙奔上邽，長安降後趙；關隴其餘守鎮九月後陸續易手。"}
+  - {t: "329-02", unit: dongjin382.danyang, owner: cn.jin, event: cn.329-tao-kan-recovers-jiankang, note: "石頭收復，首都和周邊郡回到晉方。"}
+  - {t: "329-02", unit: dongjin382.liyang, owner: cn.jin, event: cn.329-tao-kan-recovers-jiankang, note: "石頭收復，首都和周邊郡回到晉方。"}
+  - {t: "329-02", unit: dongjin382.xuancheng, owner: cn.jin, event: cn.329-tao-kan-recovers-jiankang, note: "石頭收復，首都和周邊郡回到晉方。"}
+  - {t: "329-09", unit: dongjin382.anding, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+  - {t: "329-09", unit: dongjin382.tianshui, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+  - {t: "329-09", unit: dongjin382.nanan, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+  - {t: "329-09", unit: dongjin382.longxi, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+  - {t: "329-09", unit: dongjin382.lueyang, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+  - {t: "329-09", unit: dongjin382.wushi, owner: cn.shi-le, event: cn.329-later-zhao-ends-former-zhao, note: "石虎克上邽，前趙原掌握的隴右郡格轉向後趙。"}
+
+  # ── 330 年代 ──
+  - {t: "~333-06", unit: dongjin382.liaodong, owner: cn.local, note: "《通鑑》卷95，慕容仁與慕容皝各領部眾，遼東受仁控制，暫用地方色。"}
+  - {t: "~333-06", unit: dongjin382.xuantu, owner: cn.local, note: "《通鑑》卷95，慕容仁與慕容皝各領部眾，遼東受仁控制，暫用地方色。"}
+  - {t: "336-01", unit: dongjin382.liaodong, owner: cn.murong, note: "《通鑑》卷95，慕容皝乘冰渡海取平郭，慕容仁敗，遼東諸地重新合一。"}
+  - {t: "336-01", unit: dongjin382.xuantu, owner: cn.murong, note: "《通鑑》卷95，慕容皝乘冰渡海取平郭，慕容仁敗，遼東諸地重新合一。"}
+  - {t: "338-03", unit: dongjin382.liaoxi, owner: cn.shi-le, event: cn.338-duan-loses-lingzhi, note: "後趙取薊與令支一帶，段遼退出，雁門以北仍有拓跋勢力。"}
+  - {t: "338-03", unit: dongjin382.beiping, owner: cn.shi-le, event: cn.338-duan-loses-lingzhi, note: "後趙取薊與令支一帶，段遼退出，雁門以北仍有拓跋勢力。"}
+  - {t: "338-03", unit: dongjin382.dai, owner: cn.shi-le, event: cn.338-duan-loses-lingzhi, note: "後趙取薊與令支一帶，段遼退出，雁門以北仍有拓跋勢力。"}
+  - {t: "~339-01", unit: dongjin382.yanmen, owner: cn.shi-le, note: "《通鑑》卷95–96、譚圖十六國早期簡圖的後趙北境取近似。代部仍在山北。"}
+
+  # ── 340 年代 ──
+  - {t: "~341-06", unit: dongjin382.ba, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.zhuti, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.jianning, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.yunnan, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.xinggu, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.jinning, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~341-06", unit: dongjin382.yongchang, owner: cn.li-te, note: "《晉書·李勢載記》《華陽國志·大同志》，成漢擴至巴蜀與寧州部分地區。郡縣歸屬分期缺詳， 347 年後才由晉方逐步收回。"}
+  - {t: "~347-03", unit: dongjin382.shu, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.guanghan, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.qianwei, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.ba, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.baxi, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.yichang, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.hanjia, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.wenshan, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.jiangyang, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.yuexi, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成都失守後成漢核心郡轉晉。此組依主要城鎮近似。"}
+  - {t: "~347-03", unit: dongjin382.hanzhong, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.zitong, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.zhuti, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.jianning, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.yunnan, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.xinggu, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.jinning, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-03", unit: dongjin382.yongchang, owner: cn.jin, event: cn.346-huan-wen-conquers-shu, note: "成漢結束後漢中與寧州諸地按主要守鎮復晉，川南仍有李氏餘部。"}
+  - {t: "~347-06", unit: dongjin382.linyi, owner: cn.lam-ap, note: "《晉書·南蠻傳》記林邑與交州爭奪，南緣象林格以林邑表示，未將九真因一次襲擊改色。"}
+  - {t: "~349-07", unit: dongjin382.jingzhao, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.fengyi, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.fufeng, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.anding, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.beidi, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.shiping, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.xinping, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.tianshui, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.lueyang, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.nanan, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.longxi, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.wushi, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.wuyuan, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.shuofang, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+  - {t: "~349-07", unit: dongjin382.xia, owner: cn.local, note: "《通鑑》卷98，石虎死後關中軍鎮多自守。前秦建國以前以地方色表示。"}
+
+  # ── 350 年代 ──
+  - {t: "~350-01", unit: dongjin382.wei, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-01", unit: dongjin382.guangping, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-01", unit: dongjin382.yangping, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-01", unit: dongjin382.ji, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-01", unit: dongjin382.qinghe, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-01", unit: dongjin382.dunqiu, owner: cn.ran-min, event: cn.350-ran-min-founds-wei, note: "冉閔控制鄴，周圍州縣按冉魏核心與道路近似。"}
+  - {t: "~350-03", unit: dongjin382.yan, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.beiping, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.shanggu, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.guangning, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.fanyang, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.liaoxi, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-03", unit: dongjin382.dai, owner: cn.murong, event: cn.350-yan-takes-ji, note: "慕容儁取薊後設郡縣官守，幽州軍鎮隨前燕。"}
+  - {t: "~350-06", unit: dongjin382.taiyuan, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.shangdang, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.leping, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.xihe, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.yanmen, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.xinxing, owner: cn.local, note: "《通鑑》卷100 回述張平自置征鎮。後趙瓦解後，并州以張平等地方軍近似。"}
+  - {t: "~350-06", unit: dongjin382.huainan, owner: cn.jin, note: "《通鑑》卷98–99，後趙內亂，晉軍重新經營淮北。北緣守鎮多仍各自為政。"}
+  - {t: "~350-06", unit: dongjin382.pengcheng, owner: cn.jin, note: "《通鑑》卷98–99，後趙內亂，晉軍重新經營淮北。北緣守鎮多仍各自為政。"}
+  - {t: "~350-06", unit: dongjin382.xiapi, owner: cn.jin, note: "《通鑑》卷98–99，後趙內亂，晉軍重新經營淮北。北緣守鎮多仍各自為政。"}
+  - {t: "~350-06", unit: dongjin382.donghai, owner: cn.jin, note: "《通鑑》卷98–99，後趙內亂，晉軍重新經營淮北。北緣守鎮多仍各自為政。"}
+  - {t: "~350-06", unit: dongjin382.qiao, owner: cn.jin, note: "《通鑑》卷98–99，後趙內亂，晉軍重新經營淮北。北緣守鎮多仍各自為政。"}
+  - {t: "~350-10", unit: dongjin382.qi, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.jinan, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.lean, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.chengyang, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.donglai, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.changguang, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.dongguan, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "~350-10", unit: dongjin382.langya, owner: cn.local, note: "《通鑑》卷99，段龕據廣固、表求晉命，在部分青州自掌軍。色以各自為政表示。"}
+  - {t: "350-11", unit: dongjin382.jingzhao, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.fengyi, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.fufeng, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.beidi, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.shiping, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.xinping, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "350-11", unit: dongjin382.shangluo, owner: cn.fu-jian, event: cn.351-former-qin-founding, note: "苻健入長安後秦雍諸郡多歸附。治所具體日期不同，按 351 稱國之前已掌握關中處理。"}
+  - {t: "~351-03", unit: dongjin382.tianshui, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "~351-03", unit: dongjin382.longxi, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "~351-03", unit: dongjin382.nanan, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "~351-03", unit: dongjin382.lueyang, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "~351-03", unit: dongjin382.anding, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "~351-03", unit: dongjin382.wushi, owner: cn.fu-jian, note: "《通鑑》卷98–99，石寧原據上邽，苻氏經營秦雍，隴右郡治接管日期缺載。"}
+  - {t: "351-04", unit: dongjin382.zhao, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.julu, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.anping, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.zhongshan, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.changshan, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.hejian, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.gaoyang, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.boling, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.zhangwu, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.bohai, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.leling, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "351-04", unit: dongjin382.pingyuan, owner: cn.local, note: "《通鑑》卷99，石祗為劉顯所殺，襄國由地方將領掌握，冀州各郡勢力未整合。"}
+  - {t: "~351-04", unit: dongjin382.chenliu, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.puyang, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.jiyin, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.gaoping, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.rencheng, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.dongping, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.jibei, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.taishan, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.lu, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.pei, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.xiangcheng, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.yingchuan, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.xingyang, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.henei, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.hongnong, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.henan, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.pingyang, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "~351-04", unit: dongjin382.hedong, owner: cn.local, note: "後趙已亡，黃河以南城寨歸附多變。《通鑑》卷99記張遇、周成等反覆。"}
+  - {t: "352-01", unit: dongjin382.zhao, owner: cn.ran-min, event: cn.352-former-yan-takes-ye, note: "《通鑑》卷99，冉閔滅劉顯，取襄國。"}
+  - {t: "352-04", unit: dongjin382.guangping, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.zhao, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.julu, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.anping, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.zhongshan, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.changshan, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.hejian, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.gaoyang, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.boling, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.zhangwu, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.leling, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.bohai, owner: cn.murong, note: "《通鑑》卷99，冉閔廉臺敗，鄴外各地多降燕。取冀州內部郡治的近似分批。"}
+  - {t: "352-04", unit: dongjin382.wei, owner: [cn.murong, cn.ran-min], event: cn.352-former-yan-takes-ye, note: "慕容評進圍鄴，冉智仍閉城守。"}
+  - {t: "352-07", unit: dongjin382.yingchuan, owner: cn.fu-jian, note: "《通鑑》卷99，楊群鎮許昌。"}
+  - {t: "352-08", unit: dongjin382.wei, owner: cn.murong, event: cn.352-former-yan-takes-ye, note: "鄴開門，前燕進入魏郡及近鄴的河北地帶。"}
+  - {t: "352-08", unit: dongjin382.yangping, owner: cn.murong, event: cn.352-former-yan-takes-ye, note: "鄴開門，前燕進入魏郡及近鄴的河北地帶。"}
+  - {t: "352-08", unit: dongjin382.ji, owner: cn.murong, event: cn.352-former-yan-takes-ye, note: "鄴開門，前燕進入魏郡及近鄴的河北地帶。"}
+  - {t: "352-08", unit: dongjin382.qinghe, owner: cn.murong, event: cn.352-former-yan-takes-ye, note: "鄴開門，前燕進入魏郡及近鄴的河北地帶。"}
+  - {t: "352-08", unit: dongjin382.dunqiu, owner: cn.murong, event: cn.352-former-yan-takes-ye, note: "鄴開門，前燕進入魏郡及近鄴的河北地帶。"}
+  - {t: "352-10", unit: dongjin382.yingchuan, owner: cn.jin, note: "《通鑑》卷99，謝尚遣王俠入許昌，楊群退弘農。"}
+  - {t: "~352-10", unit: dongjin382.hongnong, owner: cn.fu-jian, note: "《通鑑》卷99，楊群自許昌退弘農，地理格取弘農一帶。"}
+  - {t: "353-12", unit: dongjin382.linhuai, owner: cn.yao-xiang, event: cn.353-yin-hao-northern-expedition, note: "《通鑑》卷99，姚襄北入盱眙，分置守宰。"}
+  - {t: "354-04", unit: dongjin382.jingzhao, owner: [cn.jin, cn.fu-jian], event: cn.354-huan-first-northern-expedition, note: "桓溫至灞上，長安小城仍由苻健控制，京兆短暫對峙。"}
+  - {t: "~354-06", unit: dongjin382.linhuai, owner: cn.jin, note: "姚襄後屯淮北、許昌，盱眙轉回東晉，兩段之間確月不足。"}
+  - {t: "354-06", unit: dongjin382.jingzhao, owner: cn.fu-jian, event: cn.354-huan-first-northern-expedition, note: "晉軍缺糧撤退，長安仍由前秦控制。"}
+  - {t: "~356-03", unit: dongjin382.yingchuan, owner: cn.yao-xiang, note: "《通鑑》卷100，五月從許昌進圍洛陽，置於進發前的約月。"}
+  - {t: "356-08", unit: dongjin382.henan, owner: cn.jin, event: cn.356-huan-recovers-luoyang, note: "洛陽周成降，桓溫留晉軍守。姚襄撤離許洛。"}
+  - {t: "356-08", unit: dongjin382.yingchuan, owner: cn.jin, event: cn.356-huan-recovers-luoyang, note: "洛陽周成降，桓溫留晉軍守。姚襄撤離許洛。"}
+  - {t: "356-08", unit: dongjin382.pingyang, owner: cn.yao-xiang, event: cn.356-huan-recovers-luoyang, note: "《通鑑》卷100，姚襄逃平陽、據襄陵，平陽格局再變。"}
+  - {t: "~356-11", unit: dongjin382.qi, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.jinan, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.lean, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.chengyang, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.donglai, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.changguang, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.dongguan, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.langya, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "~356-11", unit: dongjin382.pingyuan, owner: cn.murong, note: "《通鑑》卷100，慕容恪於 356 年末至 357 年初圍取廣固，段龕敗亡。青州逐步易手。"}
+  - {t: "357-05", unit: dongjin382.pingyang, owner: cn.local, note: "《通鑑》卷100，姚襄在三原敗亡，平陽軍勢先按張平所部的并州割據近似。"}
+  - {t: "~358-03", unit: dongjin382.taiyuan, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.xihe, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.yanmen, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.xinxing, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.leping, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.pingyang, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.hedong, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.wuyuan, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.shuofang, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-03", unit: dongjin382.xia, owner: cn.fu-jian, note: "《通鑑》卷100，苻堅擊張平，兼併并州多堡；東麓後有燕方守將；河套近似依譚圖 366 年圖幅。"}
+  - {t: "~358-06", unit: dongjin382.shangdang, owner: cn.murong, note: "譚圖 366 年前燕圖上黨在燕境，張平敗後東麓各守鎮以燕方近似。"}
+
+  # ── 360 年代 ──
+  - {t: "361-07", unit: dongjin382.henei, owner: cn.murong, note: "《晉書·哀帝紀》七月前燕攻陷野王，河內一格轉燕。"}
+  - {t: "~363-05", unit: dongjin382.xingyang, owner: cn.murong, note: "《晉書·哀帝紀》四至五月燕陷滎陽附近密城，取太守出奔當月。"}
+  - {t: "364-02", unit: dongjin382.yingchuan, owner: cn.murong, note: "《晉書·哀帝紀》二月襲許昌，太守死，周圍郡縣仍有晉守。"}
+  - {t: "365-03", unit: dongjin382.henan, owner: cn.murong, event: cn.365-yan-takes-luoyang, note: "慕容恪攻取洛陽。"}
+  - {t: "~365-11", unit: dongjin382.hanzhong, owner: cn.local, note: "《晉書·廢帝紀》司馬勳據梁州、入劍閣取涪，圍成都未下。以地方色表示。"}
+  - {t: "~365-11", unit: dongjin382.zitong, owner: cn.local, note: "《晉書·廢帝紀》司馬勳據梁州、入劍閣取涪，圍成都未下。以地方色表示。"}
+  - {t: "366-05", unit: dongjin382.hanzhong, owner: cn.jin, note: "《晉書·廢帝紀》朱序破司馬勳，梁益復。"}
+  - {t: "366-05", unit: dongjin382.zitong, owner: cn.jin, note: "《晉書·廢帝紀》朱序破司馬勳，梁益復。"}
+  - {t: "~366-12", unit: dongjin382.gaoping, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.lu, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.puyang, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.jiyin, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.rencheng, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.dongping, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.jibei, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.taishan, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.chenliu, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "~366-12", unit: dongjin382.pei, owner: cn.murong, note: "《晉書·廢帝紀》十二月前燕取魯、高平等，北界依譚圖簡圖及主要城鎮近似。"}
+  - {t: "369-06", unit: dongjin382.gaoping, owner: cn.jin, event: cn.369-fangtou-northern-expedition, note: "《通鑑》卷102，徐翻以高平降桓溫。"}
+  - {t: "~369-09", unit: dongjin382.gaoping, owner: cn.murong, event: cn.369-fangtou-northern-expedition, note: "桓溫撤退後，高平重新入燕方控制圈。"}
+  - {t: "369-10", unit: dongjin382.huainan, owner: cn.yuan-zhen, note: "《通鑑》卷102，袁真據壽春，自行調兵並向燕、秦求援。"}
+
+  # ── 370 年代 ──
+  - {t: "370-01", unit: dongjin382.henan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "洛陽守將慕容築投降前秦。"}
+  - {t: "370-08", unit: dongjin382.shangdang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "王猛取壺關與上黨。圍鄴戰事仍繼續。"}
+  - {t: "370-10", unit: dongjin382.wei, owner: [cn.fu-jian, cn.murong], event: cn.370-wang-meng-ends-yan, note: "王猛破慕容評後進圍鄴城。"}
+  - {t: "370-11", unit: dongjin382.wei, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.zhao, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.guangping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.yangping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.ji, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.qinghe, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.dunqiu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.julu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.anping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.zhongshan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.changshan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.hejian, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.gaoyang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.boling, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.leling, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.pingyuan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.zhangwu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "370-11", unit: dongjin382.bohai, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "前秦克鄴，河北郡格隨前燕亡國移交。"}
+  - {t: "~370-11", unit: dongjin382.yan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.fanyang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.beiping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.shanggu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.guangning, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.dai, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.liaoxi, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.changli, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.liaodong, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.xuantu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.henei, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.xingyang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.yingchuan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.chenliu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.puyang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.jiyin, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.gaoping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.rencheng, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.dongping, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.jibei, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.taishan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.lu, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.qi, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.jinan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.lean, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.chengyang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.donglai, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.changguang, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.dongguan, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.langya, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "~370-11", unit: dongjin382.pei, owner: cn.fu-jian, event: cn.370-wang-meng-ends-yan, note: "《通鑑》卷102，秦遣人巡撫關東，幽平、青兗諸郡按交通圈近似；東平、東萊等不能逐縣定月。"}
+  - {t: "371-01", unit: dongjin382.huainan, owner: cn.jin, note: "《通鑑》卷103，桓溫拔壽春、擒袁瑾。"}
+  - {t: "371-04", unit: dongjin382.wudu, owner: cn.fu-jian, event: cn.371-qin-takes-qiuchi, note: "楊統、楊纂先後向前秦投降，仇池與武都改色。"}
+  - {t: "371-04", unit: dongjin382.qiuchi, owner: cn.fu-jian, event: cn.371-qin-takes-qiuchi, note: "楊統、楊纂先後向前秦投降，仇池與武都改色。"}
+  - {t: "373-09", unit: dongjin382.hanzhong, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "朱肜攻入漢中，劍門方向亦入前秦。"}
+  - {t: "373-09", unit: dongjin382.yichang, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "朱肜攻入漢中，劍門方向亦入前秦。"}
+  - {t: "~373-11", unit: dongjin382.shu, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.guanghan, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.zitong, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.baxi, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.ba, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.qianwei, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.wenshan, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.hanjia, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.jiangyang, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "~373-11", unit: dongjin382.yuexi, owner: cn.fu-jian, event: cn.373-qin-takes-ba-shu, note: "楊安、朱肜取梁益州，按前秦圖著色至越嶲。南廣、朱提、巴東及涪陵守鎮仍分屬晉。"}
+  - {t: "376-08", unit: dongjin382.jincheng, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.xiping, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.xilong, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.wuwei, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.zhangye, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.xijun, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.jiuquan, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.dunhuang, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.xihai, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.gaochang, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.jincang, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-08", unit: dongjin382.jiankangwest, owner: cn.fu-jian, event: cn.376-former-qin-takes-liang, note: "張天錫降，前涼接管按郡治近似。"}
+  - {t: "376-12", unit: dongjin382.daijun, owner: cn.fu-jian, event: cn.376-fu-jian-unifies-north, note: "前秦分代地予劉庫仁、劉衛辰管理，依 382 圖以秦掌軍政的北緣近似。河套此前留白表示未對應舊單元。"}
+  - {t: "~377-04", unit: dongjin382.qiao, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.liang, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.ruyin, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.runan, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.xincai, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.nantun, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.chen, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.xiangcheng, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "~377-04", unit: dongjin382.anfeng, owner: cn.fu-jian, note: "《晉書·地理志》與譚圖，前秦逐步進逼淮水上游，部分郡格採主治近似；壽春仍由晉守。"}
+  - {t: "378-04", unit: dongjin382.xiangyang, owner: [cn.jin, cn.fu-jian], event: cn.378-qin-besieges-xiangyang, note: "前秦渡沔，襄陽仍由朱序守。北部縣鎮已爭奪。"}
+  - {t: "~378-08", unit: dongjin382.pengcheng, owner: [cn.jin, cn.fu-jian], note: "《通鑑》卷104，彭超開始進攻彭城。"}
+  - {t: "379-02", unit: dongjin382.xiangyang, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.weixing, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.shangyong, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.xincheng, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.shunyang, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.yiyang-n, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "379-02", unit: dongjin382.nanyang, owner: cn.fu-jian, event: cn.378-qin-besieges-xiangyang, note: "前秦取襄陽、西城等，漢水上游和南陽盆地依譚圖治所近似。"}
+  - {t: "~379-03", unit: dongjin382.pengcheng, owner: cn.fu-jian, note: "《通鑑》卷104，戴逯撤彭城，彭超入，七月毛當鎮之。"}
+  - {t: "379-05", unit: dongjin382.linhuai, owner: cn.fu-jian, note: "《通鑑》卷104，俱難、彭超攻取盱眙。"}
+  - {t: "379-06", unit: dongjin382.linhuai, owner: cn.jin, event: cn.379-xie-xuan-junchuan, note: "謝玄取回盱眙，前秦軍向淮北撤退。"}
+  - {t: "~379-07", unit: dongjin382.xiapi, owner: cn.fu-jian, note: "《通鑑》卷104，七月王顯戍下邳；東海據 382 圖對照。"}
+  - {t: "~379-07", unit: dongjin382.donghai, owner: cn.fu-jian, note: "《通鑑》卷104，七月王顯戍下邳；東海據 382 圖對照。"}
+
+  # ── 380 年代 ──
+  - {t: "~380-06", unit: dongjin382.yiyang, owner: cn.fu-jian, note: "譚圖以汝南與新野為前秦南線，弋陽、義陽按圖與戰時分治近似。"}
+  - {t: "~380-06", unit: dongjin382.yijun, owner: cn.fu-jian, note: "譚圖以汝南與新野為前秦南線，弋陽、義陽按圖與戰時分治近似。"}
+  - {t: "383-10", unit: dongjin382.huainan, owner: cn.fu-jian, event: cn.383-fei-river, note: "前秦攻下壽陽，以郭褒為淮南太守。"}
+  - {t: "383-11", unit: dongjin382.huainan, owner: cn.jin, event: cn.383-fei-river, note: "晉軍渡淝水後收回壽陽。"}
+  - {t: "384-01", unit: dongjin382.xingyang, owner: cn.murong-chui, event: cn.384-later-yan-rises, note: "慕容垂在滎陽稱王。"}
+  - {t: "384-02", unit: dongjin382.wei, owner: [cn.murong-chui, cn.fu-jian], event: cn.384-later-yan-rises, note: "前秦苻丕保鄴內城，後燕兵佔外郭、築長圍。"}
+  - {t: "~384-03", unit: dongjin382.changshan, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.anping, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.zhongshan, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.guangping, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.zhao, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.julu, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.hejian, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.boling, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.gaoyang, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.zhangwu, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "~384-03", unit: dongjin382.yangping, owner: cn.murong-chui, note: "《通鑑》卷105，慕容垂取冀州各堡。信都、中山尚曾抗拒，郡格待其軍力進入後依戰線近似。"}
+  - {t: "384-04", unit: dongjin382.fengyi, owner: cn.murong-hong, event: cn.384-western-yan-rises, note: "西燕在華陰與關東之間掌兵，馮翊郡格取渭北東部近似。"}
+  - {t: "384-05", unit: dongjin382.beidi, owner: cn.yao-chang, event: cn.384-later-qin-rises, note: "姚萇自渭北進屯北地，周圍部落附從。"}
+  - {t: "~384-06", unit: dongjin382.xiangyang, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.weixing, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.shangyong, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.xincheng, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.shunyang, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.yiyang-n, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "~384-06", unit: dongjin382.nanyang, owner: cn.jin, note: "《晉書·孝武帝紀》《通鑑》卷105，前秦敗後東晉沿漢水、南陽恢復守地，分郡確月未一。"}
+  - {t: "384-07", unit: dongjin382.henan, owner: cn.jin, event: cn.384-later-yan-rises, note: "《通鑑》卷105，壘襲以涪城降晉，桓石民派高茂守洛陽。兩地都因前秦解體易手。"}
+  - {t: "384-07", unit: dongjin382.zitong, owner: cn.jin, event: cn.384-later-yan-rises, note: "《通鑑》卷105，壘襲以涪城降晉，桓石民派高茂守洛陽。兩地都因前秦解體易手。"}
+  - {t: "384-08", unit: dongjin382.pengcheng, owner: cn.jin, note: "《通鑑》卷105，秦徐州刺史趙遷棄彭城，謝玄自下邳進據。"}
+  - {t: "384-08", unit: dongjin382.xiapi, owner: cn.jin, note: "《通鑑》卷105，秦徐州刺史趙遷棄彭城，謝玄自下邳進據。"}
+  - {t: "~384-08", unit: dongjin382.qinghe, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.pingyuan, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.bohai, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.leling, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.qi, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.jinan, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.lean, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.chengyang, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.donglai, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "~384-08", unit: dongjin382.changguang, owner: cn.murong-chui, note: "《通鑑》卷105，慕容農徇清河、平原，後燕開始徵賦，渤海與樂陵取鄰郡治理近似。"}
+  - {t: "384-09", unit: dongjin382.puyang, owner: cn.jin, note: "《通鑑》卷105，張崇棄鄄城，劉牢之軍進駐。"}
+  - {t: "~384-09", unit: dongjin382.donghai, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.langya, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.dongguan, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.chenliu, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.jiyin, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.gaoping, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.rencheng, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.dongping, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.jibei, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.taishan, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.lu, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.pei, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.yingchuan, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.qiao, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.liang, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.ruyin, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.runan, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.xincai, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.nantun, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.chen, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.xiangcheng, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.anfeng, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.yiyang, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-09", unit: dongjin382.yijun, owner: cn.jin, note: "《通鑑》卷105，河南城堡多歸晉，淮泗與青兗各郡歸轉約置。青州晚在晉、燕之間反覆，濟南以北先按燕方逐步用兵近似。"}
+  - {t: "~384-10", unit: dongjin382.henei, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.yan, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.fanyang, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.shanggu, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.guangning, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.beiping, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.dai, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-10", unit: dongjin382.liaoxi, owner: cn.murong-chui, note: "《通鑑》卷105，秋冬後燕進入薊，逐步取得幽州州郡，與北魏交戰前山口多次重配。"}
+  - {t: "~384-11", unit: dongjin382.shu, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.guanghan, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.ba, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.qianwei, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.jiangyang, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.yichang, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.baxi, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.hanzhong, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.wenshan, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.hanjia, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~384-11", unit: dongjin382.yuexi, owner: cn.jin, note: "《晉書·孝武帝紀》青州、梁益諸軍往返，《通鑑》卷105 楊亮出兵取巴蜀，前秦守鎮陸續散去。準確月份待分郡覆核。"}
+  - {t: "~385-02", unit: dongjin382.jingzhao, owner: [cn.murong-hong, cn.fu-jian], note: "《通鑑》卷106，慕容沖即位、圍長安，苻堅仍守城。"}
+  - {t: "385-06", unit: dongjin382.jingzhao, owner: cn.murong-hong, event: cn.385-fu-jian-dies, note: "《通鑑》卷106，苻堅五月出長安，六月城入西燕。"}
+  - {t: "385-06", unit: dongjin382.liaodong, owner: cn.goguryeo, note: "《通鑑》卷106，慕容佐遣兵被破，高句麗取得遼東、玄菟。"}
+  - {t: "385-06", unit: dongjin382.xuantu, owner: cn.goguryeo, note: "《通鑑》卷106，慕容佐遣兵被破，高句麗取得遼東、玄菟。"}
+  - {t: "~385-07", unit: dongjin382.xinping, owner: cn.yao-chang, note: "《通鑑》卷105–106，姚萇圍新平，苻堅在新平被害；始平與上洛等郡格依關中軍勢近似。"}
+  - {t: "~385-07", unit: dongjin382.shiping, owner: cn.yao-chang, note: "《通鑑》卷105–106，姚萇圍新平，苻堅在新平被害；始平與上洛等郡格依關中軍勢近似。"}
+  - {t: "~385-07", unit: dongjin382.shangluo, owner: cn.yao-chang, note: "《通鑑》卷105–106，姚萇圍新平，苻堅在新平被害；始平與上洛等郡格依關中軍勢近似。"}
+  - {t: "~385-08", unit: dongjin382.wei, owner: cn.murong-chui, event: cn.384-later-yan-rises, note: "《通鑑》卷106，苻丕離鄴西行，後燕取得鄴與其鄰近的軍鎮。"}
+  - {t: "~385-08", unit: dongjin382.ji, owner: cn.murong-chui, event: cn.384-later-yan-rises, note: "《通鑑》卷106，苻丕離鄴西行，後燕取得鄴與其鄰近的軍鎮。"}
+  - {t: "~385-08", unit: dongjin382.dunqiu, owner: cn.murong-chui, event: cn.384-later-yan-rises, note: "《通鑑》卷106，苻丕離鄴西行，後燕取得鄴與其鄰近的軍鎮。"}
+  - {t: "~385-09", unit: dongjin382.wuwei, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.zhangye, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.xijun, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.jiuquan, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.dunhuang, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.xihai, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.gaochang, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.jincang, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.jiankangwest, owner: cn.lu-guang, event: cn.386-later-liang-founding, note: "《通鑑》卷106，呂光入姑臧後河西各郡逐步附從。酒泉、西郡曾拒守，取開始統攝的約月。"}
+  - {t: "~385-09", unit: dongjin382.xilong, owner: cn.qi-fu, note: "《通鑑》卷106，乞伏國仁於隴右起兵，金城郡南部以西秦核心河谷近似。"}
+  - {t: "385-11", unit: dongjin382.liaodong, owner: cn.murong-chui, note: "《三國史記·高句麗本紀》故國壤王二年冬十一月，慕容農收復遼東、玄菟；《晉書·慕容垂載記》亦記其事。"}
+  - {t: "385-11", unit: dongjin382.xuantu, owner: cn.murong-chui, note: "《三國史記·高句麗本紀》故國壤王二年冬十一月，慕容農收復遼東、玄菟；《晉書·慕容垂載記》亦記其事。"}
+  - {t: "385-11", unit: dongjin382.qiuchi, owner: cn.yang-maosou, note: "《通鑑》卷106，楊定治歷城，立後仇池。"}
+  - {t: "385-11", unit: dongjin382.wudu, owner: cn.yang-maosou, note: "《通鑑》卷106，楊定治歷城，立後仇池。"}
+  - {t: "~385-12", unit: dongjin382.changli, owner: cn.murong-chui, note: "《通鑑》卷106，慕容農鎮龍城，昌黎以燕系治所表示。"}
+  - {t: "386-01", unit: dongjin382.daijun, owner: cn.tuoba, event: cn.386-northern-wei-founding, note: "拓跋珪稱代王，盛樂一帶重新由拓跋部統合。"}
+  - {t: "~386-03", unit: dongjin382.fengyi, owner: cn.yao-chang, note: "《通鑑》卷106，西燕東出後關中轉屬姚萇，渭北各郡月日不詳。"}
+  - {t: "386-04", unit: dongjin382.jingzhao, owner: cn.yao-chang, event: cn.384-later-qin-rises, note: "姚萇據長安稱帝，京兆及渭水西畔改色。"}
+  - {t: "386-04", unit: dongjin382.fufeng, owner: cn.yao-chang, event: cn.384-later-qin-rises, note: "姚萇據長安稱帝，京兆及渭水西畔改色。"}
+  - {t: "~386-04", unit: dongjin382.yanmen, owner: cn.tuoba, note: "《魏書·太祖紀》《通鑑》卷106–108，拓跋珪建魏後在平城、雁門與并州北端逐步進取。西河谷地先以其北方軍勢近似。"}
+  - {t: "~386-04", unit: dongjin382.xinxing, owner: cn.tuoba, note: "《魏書·太祖紀》《通鑑》卷106–108，拓跋珪建魏後在平城、雁門與并州北端逐步進取。西河谷地先以其北方軍勢近似。"}
+  - {t: "~386-04", unit: dongjin382.xihe, owner: cn.tuoba, note: "《魏書·太祖紀》《通鑑》卷106–108，拓跋珪建魏後在平城、雁門與并州北端逐步進取。西河谷地先以其北方軍勢近似。"}
+  - {t: "~386-07", unit: dongjin382.anding, owner: cn.yao-chang, note: "《通鑑》卷106，姚萇破安定秦軍，郡控制變更按交戰段近似。"}
+  - {t: "386-10", unit: dongjin382.shangdang, owner: cn.murong-hong, note: "《通鑑》卷106，慕容永破苻丕於襄陵，以長子周邊的西燕郡區近似，并州郡城不盡同時易主。"}
+  - {t: "386-10", unit: dongjin382.pingyang, owner: cn.murong-hong, note: "《通鑑》卷106，慕容永破苻丕於襄陵，以長子周邊的西燕郡區近似，并州郡城不盡同時易主。"}
+  - {t: "386-10", unit: dongjin382.leping, owner: cn.murong-hong, note: "《通鑑》卷106，慕容永破苻丕於襄陵，以長子周邊的西燕郡區近似，并州郡城不盡同時易主。"}
+  - {t: "386-10", unit: dongjin382.taiyuan, owner: cn.murong-hong, note: "《通鑑》卷106，慕容永破苻丕於襄陵，以長子周邊的西燕郡區近似，并州郡城不盡同時易主。"}
+  - {t: "~386-10", unit: dongjin382.hedong, owner: cn.yao-chang, note: "《通鑑》卷106–108，河東與洛陽以西對峙，先按姚氏向蒲阪及河洛滲入近似。河套原前秦外圍部落和城市多次易手，此步取近似。"}
+  - {t: "~386-10", unit: dongjin382.hongnong, owner: cn.yao-chang, note: "《通鑑》卷106–108，河東與洛陽以西對峙，先按姚氏向蒲阪及河洛滲入近似。河套原前秦外圍部落和城市多次易手，此步取近似。"}
+  - {t: "~386-10", unit: dongjin382.wuyuan, owner: cn.yao-chang, note: "《通鑑》卷106–108，河東與洛陽以西對峙，先按姚氏向蒲阪及河洛滲入近似。河套原前秦外圍部落和城市多次易手，此步取近似。"}
+  - {t: "~386-10", unit: dongjin382.shuofang, owner: cn.yao-chang, note: "《通鑑》卷106–108，河東與洛陽以西對峙，先按姚氏向蒲阪及河洛滲入近似。河套原前秦外圍部落和城市多次易手，此步取近似。"}
+  - {t: "~386-10", unit: dongjin382.xia, owner: cn.yao-chang, note: "《通鑑》卷106–108，河東與洛陽以西對峙，先按姚氏向蒲阪及河洛滲入近似。河套原前秦外圍部落和城市多次易手，此步取近似。"}
+  - {t: "388-02", unit: dongjin382.dunqiu, owner: cn.di-liao, note: "《通鑑》卷107，翟遼自稱魏天王，滑臺與近旁城寨以一格近似。"}
+  - {t: "~388-09", unit: dongjin382.jincheng, owner: cn.qi-fu, note: "《通鑑》卷107，乞伏乾歸遷治金城，西秦控制金城郡地。"}
+
+  # ── 390 年代 ──
+  - {t: "~391-11", unit: dongjin382.wuyuan, owner: cn.tuoba, note: "《通鑑》卷107，拓跋珪西擊劉衛辰，取部落聚居地及黃河河套要點。朔方西緣部落實際歸屬有變。"}
+  - {t: "392-06", unit: dongjin382.dunqiu, owner: cn.murong-chui, note: "《通鑑》卷108，慕容垂破翟釗，滑臺轉後燕。"}
+  - {t: "394-07", unit: dongjin382.longxi, owner: cn.yao-chang, event: cn.394-former-qin-ends, note: "姚興擊敗苻登後，關隴部分原前秦據地改後秦；西平附近苻崇仍在。"}
+  - {t: "394-07", unit: dongjin382.nanan, owner: cn.yao-chang, event: cn.394-former-qin-ends, note: "姚興擊敗苻登後，關隴部分原前秦據地改後秦；西平附近苻崇仍在。"}
+  - {t: "394-07", unit: dongjin382.wushi, owner: cn.yao-chang, event: cn.394-former-qin-ends, note: "姚興擊敗苻登後，關隴部分原前秦據地改後秦；西平附近苻崇仍在。"}
+  - {t: "394-08", unit: dongjin382.shangdang, owner: cn.murong-chui, event: cn.394-western-yan-falls, note: "慕容垂取長子及西燕轄區，東西守鎮按郡格近似。"}
+  - {t: "394-08", unit: dongjin382.pingyang, owner: cn.murong-chui, event: cn.394-western-yan-falls, note: "慕容垂取長子及西燕轄區，東西守鎮按郡格近似。"}
+  - {t: "394-08", unit: dongjin382.leping, owner: cn.murong-chui, event: cn.394-western-yan-falls, note: "慕容垂取長子及西燕轄區，東西守鎮按郡格近似。"}
+  - {t: "394-08", unit: dongjin382.taiyuan, owner: cn.murong-chui, event: cn.394-western-yan-falls, note: "慕容垂取長子及西燕轄區，東西守鎮按郡格近似。"}
+  - {t: "394-10", unit: dongjin382.xiping, owner: cn.qi-fu, event: cn.394-former-qin-ends, note: "苻崇與楊定戰敗，《通鑑》卷108記西秦取秦州；小部分堡寨仍因楊氏自守而異。"}
+  - {t: "394-10", unit: dongjin382.tianshui, owner: cn.qi-fu, event: cn.394-former-qin-ends, note: "苻崇與楊定戰敗，《通鑑》卷108記西秦取秦州；小部分堡寨仍因楊氏自守而異。"}
+  - {t: "394-10", unit: dongjin382.lueyang, owner: cn.qi-fu, event: cn.394-former-qin-ends, note: "苻崇與楊定戰敗，《通鑑》卷108記西秦取秦州；小部分堡寨仍因楊氏自守而異。"}
+  - {t: "~394-11", unit: dongjin382.dongping, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.gaoping, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.taishan, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.langya, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.dongguan, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.jiyin, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.jibei, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.rencheng, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.lu, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~394-11", unit: dongjin382.puyang, owner: cn.murong-chui, note: "《通鑑》卷108，慕容農南下取廩丘與臨淄，青兗多郡易手，沿海依置守宰近似。"}
+  - {t: "~395-11", unit: dongjin382.guangning, owner: cn.tuoba, event: cn.395-canhe-slope, note: "後燕退出五原，北魏反擊。廣寧按山北與參合陂附近通道近似。"}
+  - {t: "~396-08", unit: dongjin382.dai, owner: cn.tuoba, note: "《通鑑》卷108，拓跋珪從馬邑越句注，分兵攻幽州。先以北方通道近似。"}
+  - {t: "~396-08", unit: dongjin382.shanggu, owner: cn.tuoba, note: "《通鑑》卷108，拓跋珪從馬邑越句注，分兵攻幽州。先以北方通道近似。"}
+  - {t: "~396-09", unit: dongjin382.taiyuan, owner: cn.tuoba, note: "《通鑑》卷108–109，北魏南入并州，晉陽方向依并州軍事線近似。"}
+  - {t: "~396-09", unit: dongjin382.leping, owner: cn.tuoba, note: "《通鑑》卷108–109，北魏南入并州，晉陽方向依并州軍事線近似。"}
+  - {t: "397-01", unit: dongjin382.anping, owner: cn.tuoba, note: "《通鑑》卷109，信都降魏。"}
+  - {t: "397-01", unit: dongjin382.jincheng, owner: cn.tu-fa, event: cn.397-southern-liang-founding, note: "禿髮烏孤取後涼金城，以州郡治所一格表示。西秦勢力仍近。"}
+  - {t: "397-05", unit: dongjin382.jiankangwest, owner: cn.ju-qu, event: cn.397-northern-liang-founding, note: "河西建康太守段業脫離後涼，由沮渠氏支援。"}
+  - {t: "~397-10", unit: dongjin382.zhongshan, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.changshan, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.boling, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.hejian, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.gaoyang, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.zhangwu, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.bohai, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.leling, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.pingyuan, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.julu, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.zhao, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.guangping, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.yangping, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.qinghe, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.yan, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.fanyang, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.beiping, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~397-10", unit: dongjin382.shangdang, owner: cn.tuoba, event: cn.397-wei-takes-zhongshan, note: "魏克中山後控制河北、并州多郡，後燕退守龍城。各城改色為分區近似。"}
+  - {t: "~398-01", unit: dongjin382.wei, owner: cn.tuoba, event: cn.398-southern-yan-founding, note: "慕容德去鄴南渡，鄴及近旁之汲郡改魏色。"}
+  - {t: "~398-01", unit: dongjin382.ji, owner: cn.tuoba, event: cn.398-southern-yan-founding, note: "慕容德去鄴南渡，鄴及近旁之汲郡改魏色。"}
+  - {t: "398-01", unit: dongjin382.dunqiu, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "滑臺為新據點，用跨古黃河的頓丘郡格近似。"}
+  - {t: "~398-08", unit: dongjin382.pingyang, owner: cn.yao-chang, note: "《通鑑》卷110及譚圖 395、409 年圖，後燕北退後，汾水下游與蒲阪一線逐漸歸後秦，平陽確月待考。"}
+  - {t: "~398-11", unit: dongjin382.zhangye, owner: cn.ju-qu, note: "《通鑑》卷110–111，段業軍擴至張掖，張掖和西郡依附近城治近似。"}
+  - {t: "~398-11", unit: dongjin382.xijun, owner: cn.ju-qu, note: "《通鑑》卷110–111，段業軍擴至張掖，張掖和西郡依附近城治近似。"}
+  - {t: "~399-03", unit: dongjin382.xiping, owner: cn.tu-fa, note: "《通鑑》卷111，禿髮烏孤由廉川徙治樂都；河湟附近的西平郡與西秦爭奪頻繁。"}
+  - {t: "~399-08", unit: dongjin382.puyang, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.jiyin, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.gaoping, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.rencheng, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.dongping, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.jibei, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "~399-08", unit: dongjin382.lu, owner: cn.jin, note: "譚圖 395、409 年圖與《通鑑》卷111，後燕退往龍城後，青兗南側按晉軍北向與慕容德入青兩條線近似。"}
+  - {t: "399-08", unit: dongjin382.qi, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.jinan, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.lean, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.chengyang, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.donglai, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.changguang, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.dongguan, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.langya, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "399-08", unit: dongjin382.taishan, owner: cn.murong-de, event: cn.398-southern-yan-founding, note: "慕容德取青州廣固，安置守宰，南燕佔近旁地理郡格。"}
+  - {t: "~399-08", unit: dongjin382.dunqiu, owner: cn.tuoba, note: "《通鑑》卷111，慕容德失滑臺，北魏守軍進入，郡格取主治近似。"}
+  - {t: "399-10", unit: dongjin382.kuaiji, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "孫恩軍取會稽，王凝之遇害。"}
+  - {t: "~399-11", unit: dongjin382.wu, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "《通鑑》卷111，東南八郡響應。只在確知有戰事的實土郡格用孫恩色，部分郡治仍為官軍。"}
+  - {t: "~399-11", unit: dongjin382.wuxing, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "《通鑑》卷111，東南八郡響應。只在確知有戰事的實土郡格用孫恩色，部分郡治仍為官軍。"}
+  - {t: "~399-11", unit: dongjin382.yixing, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "《通鑑》卷111，東南八郡響應。只在確知有戰事的實土郡格用孫恩色，部分郡治仍為官軍。"}
+  - {t: "~399-11", unit: dongjin382.dongyang, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "《通鑑》卷111，東南八郡響應。只在確知有戰事的實土郡格用孫恩色，部分郡治仍為官軍。"}
+  - {t: "~399-11", unit: dongjin382.linhai, owner: cn.sun-en, event: cn.399-sun-en-rises, note: "《通鑑》卷111，東南八郡響應。只在確知有戰事的實土郡格用孫恩色，部分郡治仍為官軍。"}
+  - {t: "399-12", unit: dongjin382.kuaiji, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.wu, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.wuxing, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.yixing, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.dongyang, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.linhai, owner: cn.jin, event: cn.399-sun-en-rises, note: "晉軍進入，孫恩再退海外。"}
+  - {t: "399-12", unit: dongjin382.nanjun, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.xiangyang, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.wuchang, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.jianping, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.yidu, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.nanping, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.jingling, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.suijun, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.jiangxia, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.changsha, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.wuling, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+  - {t: "399-12", unit: dongjin382.yijun, owner: cn.huan-xuan, note: "《通鑑》卷111，桓玄擊敗殷仲堪與楊佺期，並荊、雍等州，江漢主治近似。"}
+
+  # ── 400 年代 ──
+  - {t: "400-08", unit: dongjin382.xilong, owner: cn.yao-chang, note: "《通鑑》卷111，乞伏乾歸敗亡走降後秦，前此所部秦州和河州郡格轉後秦。"}
+  - {t: "400-08", unit: dongjin382.tianshui, owner: cn.yao-chang, note: "《通鑑》卷111，乞伏乾歸敗亡走降後秦，前此所部秦州和河州郡格轉後秦。"}
+  - {t: "400-08", unit: dongjin382.lueyang, owner: cn.yao-chang, note: "《通鑑》卷111，乞伏乾歸敗亡走降後秦，前此所部秦州和河州郡格轉後秦。"}
+  - {t: "400-11", unit: dongjin382.dunhuang, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "李暠在敦煌自立，晉昌呼應，高昌依西涼實際控地範圍近似。"}
+  - {t: "400-11", unit: dongjin382.jincang, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "李暠在敦煌自立，晉昌呼應，高昌依西涼實際控地範圍近似。"}
+  - {t: "400-11", unit: dongjin382.gaochang, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "李暠在敦煌自立，晉昌呼應，高昌依西涼實際控地範圍近似。"}
+  - {t: "~400-12", unit: dongjin382.henan, owner: cn.yao-chang, note: "《通鑑》卷109–112，姚興乘燕、魏相攻取河洛，後秦將鎮洛陽，取南燕、西秦分立時的近似月份。"}
+  - {t: "~400-12", unit: dongjin382.xingyang, owner: cn.yao-chang, note: "《通鑑》卷109–112，姚興乘燕、魏相攻取河洛，後秦將鎮洛陽，取南燕、西秦分立時的近似月份。"}
+  - {t: "~400-12", unit: dongjin382.henei, owner: cn.yao-chang, note: "《通鑑》卷109–112，姚興乘燕、魏相攻取河洛，後秦將鎮洛陽，取南燕、西秦分立時的近似月份。"}
+  - {t: "~401-06", unit: dongjin382.wu, owner: cn.sun-en, note: "《通鑑》卷112，孫恩攻下滬瀆，守軍其後收回。用一月表示沿江爭奪過程。"}
+  - {t: "~401-07", unit: dongjin382.wu, owner: cn.jin, note: "《通鑑》卷112，孫恩敗退入海，吳郡再由晉守。多久完全恢復治所待核。"}
+  - {t: "~402-01", unit: dongjin382.xunyang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.yuzhang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.linchuan, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.luling, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.nankang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.ancheng, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.poyang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.xiangdong, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.hengyang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.shaoling, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.lingling, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.guiyang, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-01", unit: dongjin382.tianmen, owner: cn.huan-xuan, note: "《通鑑》卷112，桓玄阻斷江路、留桓偉守江陵、出兵東下，沿中游所掌地區近似。"}
+  - {t: "~402-05", unit: dongjin382.liaodong, owner: cn.goguryeo, note: "《通鑑》卷112高句麗取宿軍，卷114 後燕攻遼東城不下。以宿軍陷落時近似表現遼河以東各守鎮相繼易手。"}
+  - {t: "~402-05", unit: dongjin382.xuantu, owner: cn.goguryeo, note: "《通鑑》卷112高句麗取宿軍，卷114 後燕攻遼東城不下。以宿軍陷落時近似表現遼河以東各守鎮相繼易手。"}
+  - {t: "403-08", unit: dongjin382.wuwei, owner: cn.yao-chang, event: cn.403-later-liang-ends, note: "後秦接收姑臧，武威與河套西部部分舊戍受其影響。"}
+  - {t: "403-08", unit: dongjin382.xihai, owner: cn.yao-chang, event: cn.403-later-liang-ends, note: "後秦接收姑臧，武威與河套西部部分舊戍受其影響。"}
+  - {t: "~403-08", unit: dongjin382.jiuquan, owner: cn.ju-qu, note: "《通鑑》卷113，蒙遜控制張掖，西郡保留北涼色。"}
+  - {t: "403-12", unit: dongjin382.chenliu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.puyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jiyin, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.gaoping, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.rencheng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.dongping, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jibei, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.lu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yingchuan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.runan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xiangcheng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.ruyin, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.liang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.pei, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.qiao, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yiyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.anfeng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xincai, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.nantun, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.chen, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yinping, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.hanzhong, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.zitong, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.guanghan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.fuling, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.ba, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.baxi, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.badong, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.shu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.qianwei, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.wenshan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.hanjia, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jiangyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yuexi, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yichang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yunnan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xinggu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jianning, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yongchang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.zhuti, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.zangke, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jinning, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yelang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.pengcheng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xiapi, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.donghai, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.guangling, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.linhuai, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.nanyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.shunyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yiyang-n, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xincheng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.weixing, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.shangyong, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xiyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jianan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jinnan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.danyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xuancheng, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.huainan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.lujiang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.piling, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.wu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.wuxing, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.kuaiji, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.dongyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xinan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.linhai, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.liyang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yixing, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.hepu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jiaozhi, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.xinchang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.wuping, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jiuzhen, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.jiude, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.rinan, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.nanhai, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.linhe, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.shian, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.shixing, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.cangwu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.yulin, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.guilin, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.gaoliang, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.gaoxing, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "403-12", unit: dongjin382.ningpu, owner: cn.huan-xuan, event: cn.403-huan-xuan-usurps, note: "桓玄在建康稱帝，晉朝所屬且受楚朝令的郡格轉楚色；前線軍事控制仍見各地備註。"}
+  - {t: "404-02", unit: dongjin382.piling, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "京口、廣陵起兵，桓修、桓弘被殺。"}
+  - {t: "404-02", unit: dongjin382.guangling, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "京口、廣陵起兵，桓修、桓弘被殺。"}
+  - {t: "404-03", unit: dongjin382.danyang, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.xuancheng, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.liyang, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.lujiang, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.huainan, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.wu, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.wuxing, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.kuaiji, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.dongyang, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.xinan, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.linhai, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.yixing, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.jianan, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.jinnan, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.linhuai, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.pengcheng, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.xiapi, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "404-03", unit: dongjin382.donghai, owner: cn.jin, event: cn.404-liu-yu-rises-at-jingkou, note: "劉裕入建康，江東及淮泗近郡承認晉方留臺；各地投順日期不一。"}
+  - {t: "~404-05", unit: dongjin382.xunyang, owner: cn.jin, event: cn.404-zhengrong-island, note: "西征軍進出尋陽、武昌，崢嶸洲之後夏口仍有桓氏部將；武昌約置。"}
+  - {t: "~404-05", unit: dongjin382.wuchang, owner: cn.jin, event: cn.404-zhengrong-island, note: "西征軍進出尋陽、武昌，崢嶸洲之後夏口仍有桓氏部將；武昌約置。"}
+  - {t: "404-10", unit: dongjin382.nanhai, owner: cn.sun-en, event: cn.404-lu-xun-takes-panyu, note: "盧循陷番禺，徐道覆進兵始興。"}
+  - {t: "404-10", unit: dongjin382.shixing, owner: cn.sun-en, event: cn.404-lu-xun-takes-panyu, note: "盧循陷番禺，徐道覆進兵始興。"}
+  - {t: "404-12", unit: dongjin382.changsha, owner: cn.jin, event: cn.405-an-restored, note: "《通鑑》卷113，劉毅等復克巴陵，作長沙郡與湘江北部回復近似。"}
+  - {t: "405-01", unit: dongjin382.xiangyang, owner: cn.jin, event: cn.405-an-restored, note: "魯宗之取襄陽，劉道規奉帝在江陵復位。"}
+  - {t: "405-01", unit: dongjin382.nanjun, owner: cn.jin, event: cn.405-an-restored, note: "魯宗之取襄陽，劉道規奉帝在江陵復位。"}
+  - {t: "405-02", unit: dongjin382.shu, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.guanghan, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.qianwei, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.hanjia, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.wenshan, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.jiangyang, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.zitong, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.baxi, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.ba, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.yichang, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-02", unit: dongjin382.yuexi, owner: cn.qiao-zong, event: cn.405-western-shu-rises, note: "譙縱破蜀守軍後據成都，郡治分守依蜀腹地近似。白帝仍有晉軍。"}
+  - {t: "405-03", unit: dongjin382.chenliu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.puyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jiyin, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.gaoping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.rencheng, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.dongping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jibei, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.lu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yingchuan, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.runan, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xiangcheng, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.ruyin, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.liang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.pei, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.qiao, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yiyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.anfeng, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xincai, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.nantun, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.chen, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yinping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.hanzhong, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.fuling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.badong, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yunnan, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xinggu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jianning, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yongchang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.zhuti, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.zangke, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jinning, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yelang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jiangxia, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.nanyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.shunyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yiyang-n, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xincheng, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.weixing, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.shangyong, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jianping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yidu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.nanping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.wuling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.tianmen, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jingling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.suijun, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yijun, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xiyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.hengyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xiangdong, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.lingling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.shaoling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.guiyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.ancheng, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yuzhang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.linchuan, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.poyang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.luling, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.nankang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.hepu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jiaozhi, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.xinchang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.wuping, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jiuzhen, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.jiude, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.rinan, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.linhe, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.shian, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.cangwu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.yulin, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.guilin, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.gaoliang, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.gaoxing, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-03", unit: dongjin382.ningpu, owner: cn.jin, event: cn.405-an-restored, note: "桓振再攻江陵並敗亡，尚在楚方名下的郡格轉回晉方。"}
+  - {t: "405-09", unit: dongjin382.jiuquan, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "《通鑑》卷114，李暠遷酒泉，以張體順鎮樂涫。"}
+  - {t: "405-09", unit: dongjin382.jiankangwest, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "《通鑑》卷114，李暠遷酒泉，以張體順鎮樂涫。"}
+  - {t: "405-09", unit: dongjin382.xihai, owner: cn.li-gao, event: cn.400-western-liang-founding, note: "《通鑑》卷114，李暠遷酒泉，以張體順鎮樂涫。"}
+  - {t: "~406-06", unit: dongjin382.wuwei, owner: cn.tu-fa, note: "《通鑑》卷114，姚興令禿髮傉檀鎮姑臧，遣王尚還；南涼仍以本身官制治理。"}
+  - {t: "~406-06", unit: dongjin382.beiping, owner: cn.murong-chui, note: "譚圖 409 年圖北燕轄北平，放在後燕晚期與北魏交界調整期；郡級確月仍待核。"}
+  - {t: "407-06", unit: dongjin382.shuofang, owner: cn.helian-bobo, event: cn.407-xia-founding, note: "赫連勃勃於朔方立政權，統萬城所屬大夏區先以當地核心活動範圍近似。"}
+  - {t: "407-06", unit: dongjin382.xia, owner: cn.helian-bobo, event: cn.407-xia-founding, note: "赫連勃勃於朔方立政權，統萬城所屬大夏區先以當地核心活動範圍近似。"}
+  - {t: "407-06", unit: dongjin382.wuyuan, owner: cn.helian-bobo, event: cn.407-xia-founding, note: "赫連勃勃於朔方立政權，統萬城所屬大夏區先以當地核心活動範圍近似。"}
+  - {t: "407-07", unit: dongjin382.beiping, owner: cn.feng-ba, event: cn.407-northern-yan-founding, note: "慕容熙被殺，高雲即位，後燕留在龍城附近的郡格改北燕色。"}
+  - {t: "407-07", unit: dongjin382.liaoxi, owner: cn.feng-ba, event: cn.407-northern-yan-founding, note: "慕容熙被殺，高雲即位，後燕留在龍城附近的郡格改北燕色。"}
+  - {t: "407-07", unit: dongjin382.changli, owner: cn.feng-ba, event: cn.407-northern-yan-founding, note: "慕容熙被殺，高雲即位，後燕留在龍城附近的郡格改北燕色。"}
+  - {t: "~409-06", unit: dongjin382.hanzhong, owner: cn.yao-chang, note: "譚圖 409 年圖，漢中、魏興在後秦控制圈；漢中先前為晉夷、蜀與後秦勢力交錯地帶。置於義熙五年作代表。"}
+  - {t: "~409-06", unit: dongjin382.weixing, owner: cn.yao-chang, note: "譚圖 409 年圖，漢中、魏興在後秦控制圈；漢中先前為晉夷、蜀與後秦勢力交錯地帶。置於義熙五年作代表。"}
+  - {t: "409-07", unit: dongjin382.xilong, owner: cn.qi-fu, event: cn.409-western-qin-restored, note: "乞伏乾歸復稱秦王，分據隴右河谷。"}
+  - {t: "~409-08", unit: dongjin382.qi, owner: [cn.jin, cn.murong-de], event: cn.409-liu-yu-conquers-southern-yan, note: "劉裕圍廣固，南燕仍控制城內，秋冬之間以對峙表示。"}
+
+  # ── 410 年代 ──
+  - {t: "410-02", unit: dongjin382.taishan, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.qi, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.jinan, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.lean, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.chengyang, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.donglai, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.changguang, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.dongguan, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-02", unit: dongjin382.langya, owner: cn.jin, event: cn.409-liu-yu-conquers-southern-yan, note: "廣固陷落，實由南燕掌握的青州郡格歸晉。"}
+  - {t: "410-03", unit: dongjin382.jincheng, owner: cn.qi-fu, event: cn.409-western-qin-restored, note: "《通鑑》卷115，乞伏乾歸取後秦金城郡；此前南涼、後秦在河湟治理重疊。"}
+  - {t: "~410-03", unit: dongjin382.nankang, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "《通鑑》卷115，徐道覆沿贛水北進，各守相先後出走。都邑退路取近似。"}
+  - {t: "~410-03", unit: dongjin382.luling, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "《通鑑》卷115，徐道覆沿贛水北進，各守相先後出走。都邑退路取近似。"}
+  - {t: "~410-03", unit: dongjin382.yuzhang, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "《通鑑》卷115，徐道覆沿贛水北進，各守相先後出走。都邑退路取近似。"}
+  - {t: "~410-03", unit: dongjin382.ancheng, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "《通鑑》卷115，徐道覆沿贛水北進，各守相先後出走。都邑退路取近似。"}
+  - {t: "~410-03", unit: dongjin382.linchuan, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "《通鑑》卷115，徐道覆沿贛水北進，各守相先後出走。都邑退路取近似。"}
+  - {t: "~410-05", unit: dongjin382.xunyang, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "盧循、徐道覆在荊江沿途控制一時，江州建康之間官軍仍分處固守。"}
+  - {t: "~410-05", unit: dongjin382.wuchang, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "盧循、徐道覆在荊江沿途控制一時，江州建康之間官軍仍分處固守。"}
+  - {t: "~410-05", unit: dongjin382.changsha, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "盧循、徐道覆在荊江沿途控制一時，江州建康之間官軍仍分處固守。"}
+  - {t: "~410-05", unit: dongjin382.xiangdong, owner: cn.sun-en, event: cn.410-lu-xun-presses-jiankang, note: "盧循、徐道覆在荊江沿途控制一時，江州建康之間官軍仍分處固守。"}
+  - {t: "~410-07", unit: dongjin382.wuwei, owner: cn.local, note: "《通鑑》卷115，南涼還樂都後，侯諶等據姑臧南城並向北涼投降。姑臧各城之受控狀態待核。"}
+  - {t: "410-11", unit: dongjin382.nanhai, owner: cn.jin, event: cn.411-du-defeats-lu-xun, note: "《通鑑》卷115，孫處、沈田子海道襲取番禺。"}
+  - {t: "410-12", unit: dongjin382.nankang, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.luling, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.yuzhang, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.ancheng, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.linchuan, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.xunyang, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.wuchang, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.changsha, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "410-12", unit: dongjin382.xiangdong, owner: cn.jin, event: cn.410-lu-xun-presses-jiankang, note: "雷池、左里之戰後盧循敗退，荊江此段復晉。"}
+  - {t: "~411-02", unit: dongjin382.shixing, owner: cn.jin, event: cn.411-du-defeats-lu-xun, note: "《通鑑》卷116，劉籓取始興，徐道覆死，盧循尚在嶺南。"}
+  - {t: "~412-10", unit: dongjin382.wuwei, owner: cn.ju-qu, note: "《通鑑》卷116，沮渠蒙遜攻定姑臧後遷都，北涼取得河西中部。"}
+  - {t: "413-07", unit: dongjin382.zitong, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.guanghan, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.ba, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.baxi, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.shu, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.qianwei, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.wenshan, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.hanjia, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.jiangyang, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.yuexi, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "413-07", unit: dongjin382.yichang, owner: cn.jin, event: cn.413-jin-ends-western-shu, note: "成都失守，譙縱敗亡，實受西蜀掌握的蜀郡改回晉方。"}
+  - {t: "414-06", unit: dongjin382.xiping, owner: cn.qi-fu, event: cn.414-western-qin-ends-southern-liang, note: "樂都先陷，傉檀投降後其餘南涼實控郡移交西秦。"}
+  - {t: "416-10", unit: dongjin382.henan, owner: cn.jin, event: cn.416-liu-yu-recaptures-luoyang, note: "檀道濟受姚洸降，滎陽、虎牢與河洛沿線轉晉，弘農以西軍先後進據。"}
+  - {t: "416-10", unit: dongjin382.xingyang, owner: cn.jin, event: cn.416-liu-yu-recaptures-luoyang, note: "檀道濟受姚洸降，滎陽、虎牢與河洛沿線轉晉，弘農以西軍先後進據。"}
+  - {t: "416-10", unit: dongjin382.henei, owner: cn.jin, event: cn.416-liu-yu-recaptures-luoyang, note: "檀道濟受姚洸降，滎陽、虎牢與河洛沿線轉晉，弘農以西軍先後進據。"}
+  - {t: "416-10", unit: dongjin382.hongnong, owner: cn.jin, event: cn.416-liu-yu-recaptures-luoyang, note: "檀道濟受姚洸降，滎陽、虎牢與河洛沿線轉晉，弘農以西軍先後進據。"}
+  - {t: "~417-08", unit: dongjin382.anding, owner: cn.local, note: "長安失守後安定舊守鎮短暫自理，待夏軍進據才改夏色。"}
+  - {t: "417-08", unit: dongjin382.jingzhao, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.fengyi, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.fufeng, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.shiping, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.shangluo, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.beidi, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.xinping, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.hedong, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.hanzhong, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "417-08", unit: dongjin382.weixing, owner: cn.jin, event: cn.417-jin-takes-changan, note: "姚泓降。除北境與隴右夾雜的郡外，長安、渭河及蒲阪等要點暫由晉軍掌握。"}
+  - {t: "~417-08", unit: dongjin382.tianshui, owner: cn.qi-fu, note: "《通鑑》卷118，西秦收納姚艾，秦州分守。以西秦和晉方在上邽周圍分治的近似畫法處理。"}
+  - {t: "~417-08", unit: dongjin382.lueyang, owner: cn.qi-fu, note: "《通鑑》卷118，西秦收納姚艾，秦州分守。以西秦和晉方在上邽周圍分治的近似畫法處理。"}
+  - {t: "~417-08", unit: dongjin382.longxi, owner: cn.qi-fu, note: "後秦結束。西秦與夏在隴右、渭上各有軍勢，依渭水上游與河湟的城寨歸附近似。"}
+  - {t: "~417-08", unit: dongjin382.nanan, owner: cn.qi-fu, note: "後秦結束。西秦與夏在隴右、渭上各有軍勢，依渭水上游與河湟的城寨歸附近似。"}
+  - {t: "~417-08", unit: dongjin382.wushi, owner: cn.qi-fu, note: "後秦結束。西秦與夏在隴右、渭上各有軍勢，依渭水上游與河湟的城寨歸附近似。"}
+  - {t: "~417-08", unit: dongjin382.pingyang, owner: cn.helian-bobo, note: "後秦結束後河東北緣先按夏軍接收近似。安定進據見《通鑑》卷118九月段。"}
+  - {t: "~417-09", unit: dongjin382.anding, owner: cn.helian-bobo, note: "《通鑑》卷118，赫連勃勃聞晉滅後秦，進據安定，秦嶺北郡縣鎮戍皆降。"}
+  - {t: "418-11", unit: dongjin382.jingzhao, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.fengyi, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.fufeng, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.shiping, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.shangluo, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.beidi, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "418-11", unit: dongjin382.xinping, owner: cn.helian-bobo, event: cn.418-xia-takes-changan, note: "夏軍在晉軍撤走後接管長安，關中郡格依主要城鎮轉給夏。"}
+  - {t: "419-01", unit: dongjin382.hedong, owner: cn.helian-bobo, note: "《通鑑》卷118，夏軍進蒲阪，毛德祖撤回彭城。"}
+
+  # ── 420 年代 ──
+  - {t: "420-06", unit: dongjin382.henan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xingyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.hongnong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.henei, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.chenliu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.puyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiyin, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.gaoping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.rencheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.dongping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jibei, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.taishan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.lu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.qi, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jinan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.lean, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.chengyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.donglai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.changguang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.dongguan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yingchuan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.runan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xiangcheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.ruyin, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.liang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.pei, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.qiao, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yiyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.anfeng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xincai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nantun, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.chen, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yinping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.hanzhong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.zitong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.guanghan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.fuling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.ba, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.baxi, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.badong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.qianwei, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wenshan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.hanjia, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiangyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yuexi, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yichang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yunnan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xinggu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jianning, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yongchang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.zhuti, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.zangke, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jinning, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yelang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.pengcheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xiapi, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.donghai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.langya, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.guangling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.linhuai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiangxia, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nanjun, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xiangyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nanyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shunyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yiyang-n, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xincheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.weixing, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shangyong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jianping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yidu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nanping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wuling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.tianmen, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jingling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.suijun, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yijun, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xiyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.changsha, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.hengyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xiangdong, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.lingling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shaoling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.guiyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wuchang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.ancheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yuzhang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.linchuan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.poyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.luling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jianan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xunyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jinnan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nankang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.danyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xuancheng, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.huainan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.lujiang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.piling, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wuxing, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.kuaiji, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.dongyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xinan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.linhai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.liyang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yixing, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.hepu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiaozhi, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.xinchang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.wuping, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiuzhen, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.jiude, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.rinan, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.nanhai, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.linhe, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shian, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.shixing, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.cangwu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.yulin, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.guilin, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.gaoliang, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.gaoxing, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}
+  - {t: "420-06", unit: dongjin382.ningpu, owner: cn.liu-yu-song, event: cn.420-liu-yu-founds-song, note: "劉裕在建康即位，晉方郡格交給宋朝，與南北朝接續。"}

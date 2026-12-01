@@ -1,0 +1,688 @@
+polities:
+  - id: cn.jin
+    name: 晉王司馬睿
+    flag: 晉
+    color: "#A880C9"
+    kind: court
+    active: {from: "317-03", to: "420-06"}
+    identities:
+      - {name: 東晉, flag: 晉, from: "318-03"}
+    leaders:
+      - {name: 司馬睿, title: 晉王, from: "317-03"}
+      - {name: 司馬睿, title: 晉元帝, from: "318-03"}
+      - {name: 司馬紹, title: 晉明帝, from: "322-閏11"}
+      - {name: 司馬衍, title: 晉成帝, from: "325-閏08"}
+      - {name: 司馬岳, title: 晉康帝, from: "342-06"}
+      - {name: 司馬聃, title: 晉穆帝, from: "344-09"}
+      - {name: 司馬丕, title: 晉哀帝, from: "361-05"}
+      - {name: 司馬奕, title: 晉帝, from: "365-02"}
+      - {name: 司馬昱, title: 晉簡文帝, from: "371-11"}
+      - {name: 司馬曜, title: 晉孝武帝, from: "372-07"}
+      - {name: 司馬德宗, title: 晉安帝, from: "396-09"}
+      - {name: 司馬德文, title: 晉恭帝, from: "418-12"}
+    capitals:
+      - {place: cn.moling, from: "317-03", to: "403-12"}
+      - {place: cn.moling, from: "404-03"}
+    kid: 司馬睿在建康接續晉室。東晉以長江流域為根本，和北方好幾個政權先後相鄰。
+    sources: [晉書·元帝紀, 晉書·恭帝紀]
+    status: draft
+
+  - id: cn.liu-yuan
+    name: 漢趙（漢）
+    flag: 漢
+    color: "#B95252"
+    kind: court
+    active: {from: "317-03", to: "329-09"}
+    identities:
+      - {name: 前趙, flag: 趙, from: "319-06"}
+    leaders:
+      - {name: 劉聰, from: "317-03"}
+      - {name: 劉粲, title: 漢帝, from: "318-07", to: "318-08"}
+      - {name: 劉曜, from: "318-10"}
+      - {name: 劉熙, from: "329-01"}
+    capitals:
+      - {place: cn.pingyang-hedong, from: "317-03", to: "318-08"}
+      - {place: cn.changan, from: "318-10", to: "329-01"}
+      - {place: cn.shanggui, from: "329-01"}
+    kid: 劉淵建立漢。後來劉曜在長安改用趙做國號，和石勒的後趙對峙。
+    sources: [晉書·劉聰載記, 晉書·劉曜載記]
+    status: draft
+
+  - id: cn.shi-le
+    name: 石勒
+    flag: 石
+    color: "#D28C3A"
+    kind: warlord
+    active: {from: "317-03", to: "351-04"}
+    identities:
+      - {name: 後趙, flag: 趙, from: "319-11"}
+    leaders:
+      - {name: 石勒, from: "317-03"}
+      - {name: 石弘, from: "333-07"}
+      - {name: 石虎, from: "334-10"}
+      - {name: 石世, from: "349-04"}
+      - {name: 石遵, from: "349-05"}
+      - {name: 石鑒, title: 趙帝, from: "349-11", to: "350-01"}
+      - {name: 石祗, from: "350-03"}
+    capitals:
+      - {place: cn.xiangguo, from: "317-03"}
+      - {place: cn.ye, from: "335-09", to: "350-01"}
+      - {place: cn.xiangguo, from: "350-03"}
+    kid: 石勒從襄國擴張，稱趙王後又稱帝。石虎接掌後把都城搬到鄴。
+    sources: [晉書·石勒載記, 晉書·石季龍載記]
+    status: draft
+
+  - id: cn.li-te
+    name: 成漢（成）
+    flag: 成
+    color: "#418779"
+    kind: court
+    active: {from: "317-03", to: "347-03"}
+    identities:
+      - {name: 成漢（漢）, flag: 漢, from: "338-04"}
+    leaders:
+      - {name: 李雄, from: "317-03"}
+      - {name: 李班, from: "334-06"}
+      - {name: 李期, from: "334-10"}
+      - {name: 李壽, from: "338-04"}
+      - {name: 李勢, from: "343-08"}
+    capitals:
+      - {place: cn.chengdu, from: "317-03"}
+    kid: 李雄一家在成都掌權。李壽改國號為漢，後來桓溫的軍隊打到了成都。
+    sources: [晉書·李雄載記, 晉書·李勢載記]
+    status: draft
+
+  - id: cn.tuoba
+    name: 代（拓跋鮮卑）
+    flag: 代
+    color: "#699747"
+    kind: people
+    active: {from: "317-03"}
+    identities:
+      - {name: 北魏, flag: 魏, from: "386-04"}
+    leaders:
+      - {name: 拓跋鬱律, from: "317-03"}
+      - {name: 拓跋賀傉, from: "321-07"}
+      - {name: 拓跋紇那, from: "325-01"}
+      - {name: 拓跋翳槐, from: "329-01"}
+      - {name: 拓跋紇那, from: "335-01"}
+      - {name: 拓跋翳槐, from: "337-01"}
+      - {name: 拓跋什翼犍, title: 代王, from: "338-11", to: "376-12"}
+      - {name: 拓跋珪, from: "386-01"}
+      - {name: 拓跋嗣, from: "409-10"}
+    capitals:
+      - {place: cn.shengle, from: "317-03", to: "376-12"}
+      - {place: cn.niuchuan, from: "386-01", to: "386-02"}
+      - {place: cn.shengle, from: "386-02", to: "396-08"}
+      - {place: cn.pingcheng-han, from: "398-07"}
+    kid: 拓跋部早先建立代國。代亡後，拓跋珪重新聚集部眾，後來把國號改成魏。
+    sources: [魏書·序紀, 魏書·太祖紀, 資治通鑑·卷104, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.murong
+    name: 慕容鮮卑
+    flag: 慕容
+    color: "#C4779B"
+    kind: people
+    active: {from: "317-03", to: "370-11"}
+    identities:
+      - {name: 前燕, flag: 燕, from: "337-09"}
+    leaders:
+      - {name: 慕容廆, from: "317-03"}
+      - {name: 慕容皝, from: "333-05"}
+      - {name: 慕容儁, from: "348-09"}
+      - {name: 慕容暐, from: "360-01"}
+    capitals:
+      - {place: cn.dajicheng, from: "317-03"}
+      - {place: cn.longcheng-yan, from: "342-10"}
+      - {place: cn.ji-yan, from: "350-03"}
+      - {place: cn.ye, from: "357-11"}
+    kid: 慕容家先在遼西立足，後來建燕，將都城一路往南遷到鄴。
+    sources: [晉書·慕容廆載記, 晉書·慕容皝載記, 晉書·慕容儁載記, 晉書·慕容暐載記]
+    status: draft
+
+  - id: cn.duan
+    name: 段部鮮卑
+    flag: 段
+    color: "#4A9274"
+    kind: people
+    active: {from: "317-03", to: "338-03"}
+    leaders:
+      - {name: 段疾陸眷, from: "317-03"}
+      - {name: 段末柸, from: "318-01"}
+      - {name: 段牙, from: "325-03"}
+      - {name: 段遼, from: "325-12"}
+    capitals:
+      - {place: cn.ji-yan, from: "317-03", to: "319-04"}
+      - {place: cn.lingzhi, from: "319-04"}
+    kid: 段部有人在薊城守地，也有一支以令支為大本營。後來後趙和前燕先後進攻，段部散開。
+    sources: [晉書·鮮卑傳, 資治通鑑·卷90, 資治通鑑·卷96]
+    status: draft
+
+  - id: cn.goguryeo
+    name: 高句麗
+    flag: 麗
+    color: "#3E83A1"
+    kind: people
+    active: {from: "317-03"}
+    leaders:
+      - {name: 美川王, from: "317-03"}
+      - {name: 故國原王, from: "331-01"}
+      - {name: 小獸林王, from: "371-01"}
+      - {name: 故國壤王, from: "384-01"}
+      - {name: 廣開土王, from: "391-01"}
+      - {name: 長壽王, from: "413-01"}
+    capitals:
+      - {place: cn.wandu, from: "317-03", to: "342-11"}
+      - {place: cn.wandu, from: "~343-07"}
+    kid: 高句麗以鴨綠江流域為核心，並曾向南和向西擴張。
+    sources: [三國史記·高句麗本紀, 晉書·慕容皝載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.yang-maosou
+    name: 仇池氐
+    flag: 楊
+    color: "#8E9A4E"
+    kind: people
+    active: {from: "317-03"}
+    identities:
+      - {name: 後仇池, flag: 楊, from: "385-11"}
+    leaders:
+      - {name: 楊茂搜, from: "317-03"}
+      - {name: 楊難敵, from: "~318-01"}
+      - {name: 楊毅, from: "~334-01"}
+      - {name: 楊初, from: "~337-01"}
+      - {name: 楊國, from: "~355-01"}
+      - {name: 楊俊, from: "~356-12"}
+      - {name: 楊世, from: "~360-01"}
+      - {name: 楊統、楊纂, title: 仇池首領, from: "~370-01", to: "371-04"}
+      - {name: 楊定, from: "385-11"}
+      - {name: 楊盛, from: "394-10"}
+    capitals:
+      - {place: cn.qiuchi, from: "317-03", to: "371-04"}
+      - {place: cn.lincheng-wudu, from: "385-11", to: "394-10"}
+      - {place: cn.qiuchi, from: "394-10"}
+    kid: 楊氏以隴南山地為大本營，接連和周圍多個政權作戰，前秦衰弱後又回到仇池一帶。
+    sources: [晉書·氐傳, 資治通鑑·卷103, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.cao-yi
+    name: 青州曹嶷
+    flag: 曹
+    color: "#5089BA"
+    kind: warlord
+    active: {from: "317-03", to: "323-08"}
+    leaders:
+      - {name: 曹嶷, from: "317-03"}
+    capitals:
+      - {place: cn.linzi-qi, from: "317-03"}
+      - {place: cn.guanggu, from: "~318-06"}
+    kid: 曹嶷自行經營齊地，在廣固守了幾年，後來敗給了後趙。
+    sources: [資治通鑑·卷92, 晉書·石勒載記]
+    status: draft
+
+  - id: cn.du-zeng
+    name: 杜曾部
+    flag: 杜
+    color: "#528B3F"
+    kind: warlord
+    active: {from: "317-08", to: "319-04"}
+    leaders:
+      - {name: 杜曾, from: "317-08"}
+    capitals:
+      - {place: cn.wudang-county, from: "317-08"}
+    kid: 杜曾率部眾退守武當，周訪再出兵，才結束漢水上游這段戰事。
+    sources: [晉書·周訪傳, 資治通鑑·卷90, 資治通鑑·卷91]
+    status: draft
+
+  - id: cn.jin-zhun
+    name: 靳準部
+    flag: 靳
+    color: "#526B90"
+    kind: warlord
+    active: {from: "318-08", to: "318-12"}
+    leaders:
+      - {name: 靳準, from: "318-08"}
+    capitals:
+      - {place: cn.pingyang-hedong, from: "318-08"}
+    kid: 靳準短暫奪取漢的都城平陽，石勒和劉曜都出兵攻他。
+    sources: [晉書·劉聰載記, 資治通鑑·卷90]
+    status: draft
+
+  - id: cn.zhang-gui
+    name: 前涼
+    flag: 張
+    color: "#2F567F"
+    kind: court
+    active: {from: "320-06", to: "376-08"}
+    leaders:
+      - {name: 張茂, from: "320-06"}
+      - {name: 張駿, from: "324-05"}
+      - {name: 張重華, from: "346-06"}
+      - {name: 張耀靈, from: "353-11"}
+      - {name: 張祚, from: "353-12"}
+      - {name: 張玄靚, from: "355-09"}
+      - {name: 張天錫, from: "363-閏08"}
+    capitals:
+      - {place: cn.guzang, from: "320-06"}
+    kid: 涼州張氏在河西治理多年，收留前來避難的人，也經營往西的交通。
+    sources: [晉書·張軌傳, 資治通鑑·卷91, 資治通鑑·卷104]
+    status: draft
+
+  - id: cn.wang-dun
+    name: 王敦部
+    flag: 王
+    color: "#476276"
+    kind: warlord
+    active: {from: "322-01", to: "324-08"}
+    leaders:
+      - {name: 王敦, title: 大將軍, from: "322-01", to: "324-07"}
+      - {name: 王含, from: "324-07"}
+    capitals:
+      - {place: cn.wuchang-wu, from: "322-01"}
+      - {place: cn.gushu, from: "323-04"}
+    kid: 王敦帶兵攻進建康，在武昌、姑孰一帶握有大軍，後被晉明帝擊敗。
+    sources: [晉書·王敦傳, 資治通鑑·卷92, 資治通鑑·卷93]
+    status: draft
+
+  - id: cn.su-jun
+    name: 蘇峻、祖約
+    flag: 蘇
+    color: "#AF503E"
+    kind: warlord
+    active: {from: "327-12", to: "329-02"}
+    leaders:
+      - {name: 蘇峻, from: "327-12"}
+      - {name: 蘇逸, from: "328-09"}
+    capitals:
+      - {place: cn.liyang, from: "327-12"}
+      - {place: cn.shitou, from: "328-02"}
+    kid: 蘇峻與祖約帶兵攻入建康，後來被陶侃、溫嶠等人的軍隊打敗。
+    sources: [晉書·蘇峻傳, 資治通鑑·卷93, 資治通鑑·卷94]
+    status: draft
+
+  - id: cn.yuwen
+    name: 宇文鮮卑
+    flag: 宇文
+    color: "#977348"
+    kind: people
+    active: {from: "317-03", to: "344-01"}
+    leaders:
+      - {name: 宇文乞得歸, from: "317-03"}
+      - {name: 宇文逸豆歸, from: "333-06"}
+    capitals:
+      - {place: cn.zishui-yan, from: "~333-06"}
+    kid: 宇文部在遼西以北的河谷和草原生活，後來敗給慕容皝。
+    sources: [晉書·慕容皝載記, 資治通鑑·卷97]
+    status: draft
+
+  - id: cn.ran-min
+    name: 冉魏
+    flag: 冉
+    color: "#486BA5"
+    kind: court
+    active: {from: "350-01", to: "352-08"}
+    leaders:
+      - {name: 冉閔, title: 魏帝, from: "350-01", to: "352-04"}
+      - {name: 冉智, from: "352-04"}
+    capitals:
+      - {place: cn.ye, from: "350-01"}
+    kid: 冉閔在後趙內亂時取得鄴城，建立魏。兩年後，前燕攻入鄴城。
+    sources: [晉書·石季龍載記, 資治通鑑·卷98, 資治通鑑·卷99]
+    status: draft
+
+  - id: cn.fu-jian
+    name: 前秦
+    flag: 秦
+    color: "#2B824D"
+    kind: court
+    active: {from: "350-11", to: "394-10"}
+    leaders:
+      - {name: 苻健, from: "350-11"}
+      - {name: 苻生, from: "355-06"}
+      - {name: 苻堅, from: "357-06"}
+      - {name: 苻丕, from: "385-08"}
+      - {name: 苻登, from: "386-11"}
+      - {name: 苻崇, from: "394-07"}
+    capitals:
+      - {place: cn.changan, from: "350-11", to: "385-06"}
+      - {place: cn.jinyang, from: "385-08", to: "386-10"}
+      - {place: cn.yunwu, from: "~386-11", to: "394-07"}
+      - {place: cn.xiping-seat, from: "394-07"}
+    kid: 苻氏在長安建立前秦。苻堅一度控制北方大部分地區，淝水戰後政權逐漸分裂。
+    sources: [晉書·苻健載記, 晉書·苻堅載記, 晉書·苻登載記]
+    status: draft
+
+  - id: cn.yao-xiang
+    name: 姚襄部
+    flag: 姚
+    color: "#705EB1"
+    kind: warlord
+    active: {from: "353-10", to: "357-05"}
+    leaders:
+      - {name: 姚襄, from: "353-10"}
+    capitals:
+      - {place: cn.xuyi-qin, from: "353-12", to: "354-06"}
+      - {place: cn.xu, from: "~356-03", to: "356-08"}
+      - {place: cn.pingyang-hedong, from: "356-08", to: "357-04"}
+    kid: 姚襄帶領自己的部眾在淮河和中原之間走動，多次與東晉或前秦交戰。
+    sources: [晉書·姚弋仲載記, 資治通鑑·卷99, 資治通鑑·卷100]
+    status: draft
+
+  - id: cn.yuan-zhen
+    name: 壽春袁氏
+    flag: 袁
+    color: "#627D48"
+    kind: warlord
+    active: {from: "369-10", to: "371-01"}
+    leaders:
+      - {name: 袁真, from: "369-10"}
+      - {name: 袁瑾, from: "370-02"}
+    capitals:
+      - {place: cn.shouchun, from: "369-10"}
+    kid: 袁真和桓溫不和，據壽春與朝廷對抗。他的兒子接著守城，後來壽春被晉軍收回。
+    sources: [晉書·桓溫傳, 資治通鑑·卷102, 資治通鑑·卷103]
+    status: draft
+
+  - id: cn.murong-chui
+    name: 後燕
+    flag: 燕
+    color: "#BB6335"
+    kind: court
+    active: {from: "384-01", to: "407-07"}
+    leaders:
+      - {name: 慕容垂, from: "384-01"}
+      - {name: 慕容寶, from: "396-04"}
+      - {name: 蘭汗, from: "398-04"}
+      - {name: 慕容盛, from: "398-07"}
+      - {name: 慕容熙, from: "401-07"}
+    capitals:
+      - {place: cn.xingyang, from: "384-01", to: "384-02"}
+      - {place: cn.zhongshan, from: "385-12"}
+      - {place: cn.longcheng-yan, from: "397-03"}
+    kid: 慕容垂離開前秦，重建燕國。後燕一度控制河北，後來被北魏逼到遼西。
+    sources: [晉書·慕容垂載記, 晉書·慕容寶載記, 晉書·慕容熙載記]
+    status: draft
+
+  - id: cn.murong-hong
+    name: 西燕
+    flag: 燕
+    color: "#C55579"
+    kind: court
+    active: {from: "384-03", to: "394-08"}
+    leaders:
+      - {name: 慕容泓, from: "384-03"}
+      - {name: 慕容沖, from: "384-06"}
+      - {name: 段隨, from: "386-02"}
+      - {name: 慕容顗, from: "386-03"}
+      - {name: 慕容瑤, from: "386-03"}
+      - {name: 慕容忠, from: "386-03"}
+      - {name: 慕容永, from: "386-06"}
+    capitals:
+      - {place: cn.huayin, from: "384-03", to: "385-01"}
+      - {place: cn.changan, from: "385-06", to: "386-03"}
+      - {place: cn.changzi-qin, from: "386-10"}
+    kid: 慕容泓在關中召集舊部，這支隊伍後來離開長安，在山西長子立足。
+    sources: [晉書·慕容沖載記, 晉書·慕容永載記, 資治通鑑·卷105, 資治通鑑·卷108]
+    status: draft
+
+  - id: cn.yao-chang
+    name: 後秦
+    flag: 秦
+    color: "#4F8FA8"
+    kind: court
+    active: {from: "384-04", to: "417-08"}
+    leaders:
+      - {name: 姚萇, from: "384-04"}
+      - {name: 姚興, from: "394-05"}
+      - {name: 姚泓, from: "416-02"}
+    capitals:
+      - {place: cn.weibei-mamu, from: "384-04", to: "386-04"}
+      - {place: cn.changan, from: "386-04"}
+    kid: 姚萇在渭北聚起軍隊，後來控制長安。劉裕北伐時，姚泓把長安交給晉軍。
+    sources: [晉書·姚萇載記, 晉書·姚興載記, 晉書·姚泓載記]
+    status: draft
+
+  - id: cn.qi-fu
+    name: 西秦
+    flag: 秦
+    color: "#1E7187"
+    kind: court
+    active: {from: "385-09"}
+    leaders:
+      - {name: 乞伏國仁, from: "385-09"}
+      - {name: 乞伏乾歸, title: 西秦王, from: "388-06", to: "400-08"}
+      - {name: 乞伏乾歸, from: "409-07"}
+      - {name: 乞伏熾磐, from: "412-06"}
+    capitals:
+      - {place: cn.yongshi-longxi, from: "385-09"}
+      - {place: cn.yuanchuan, from: "388-06"}
+      - {place: cn.yunwu, from: "388-09", to: "400-08"}
+      - {place: cn.yuanchuan, from: "409-07"}
+      - {place: cn.fuhan, from: "412-06"}
+    kid: 乞伏家在隴右建國，一度投靠後秦，又重新建起自己的政權。
+    sources: [晉書·乞伏國仁載記, 晉書·乞伏乾歸載記, 晉書·乞伏熾磐載記]
+    status: draft
+
+  - id: cn.lu-guang
+    name: 呂光部
+    flag: 呂
+    color: "#A35D46"
+    kind: court
+    active: {from: "385-09", to: "403-08"}
+    identities:
+      - {name: 後涼, flag: 涼, from: "386-12"}
+    leaders:
+      - {name: 呂光, from: "385-09"}
+      - {name: 呂紹, from: "399-12"}
+      - {name: 呂纂, from: "399-12"}
+      - {name: 呂隆, from: "401-02"}
+    capitals:
+      - {place: cn.guzang, from: "385-09"}
+    kid: 呂光從西域回到河西，在姑臧建起後涼。後來南涼和北涼都從這一帶另起。
+    sources: [晉書·呂光載記, 晉書·呂隆載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.di-liao
+    name: 翟魏
+    flag: 翟
+    color: "#A85D76"
+    kind: court
+    active: {from: "388-02", to: "392-06"}
+    leaders:
+      - {name: 翟遼, from: "388-02"}
+      - {name: 翟釗, from: "391-10"}
+    capitals:
+      - {place: cn.huatai, from: "388-02"}
+    kid: 翟遼在黃河邊建立魏，守著滑臺和附近城寨。後燕攻來後，翟氏失去地盤。
+    sources: [晉書·慕容垂載記, 資治通鑑·卷107, 資治通鑑·卷108]
+    status: draft
+
+  - id: cn.tu-fa
+    name: 南涼
+    flag: 涼
+    color: "#5693CF"
+    kind: court
+    active: {from: "397-01", to: "414-06"}
+    leaders:
+      - {name: 禿髮烏孤, from: "397-01"}
+      - {name: 禿髮利鹿孤, from: "399-08"}
+      - {name: 禿髮傉檀, from: "402-03"}
+    capitals:
+      - {place: cn.lianchuan, from: "397-01"}
+      - {place: cn.ledu, from: "399-03"}
+      - {place: cn.ledu, from: "402-03"}
+      - {place: cn.guzang, from: "406-11"}
+      - {place: cn.ledu, from: "410-03"}
+    kid: 禿髮家在河湟建立南涼，曾住在樂都和姑臧。後來都城樂都被西秦攻下。
+    sources: [晉書·禿髮烏孤載記, 晉書·禿髮傉檀載記]
+    status: draft
+
+  - id: cn.ju-qu
+    name: 北涼
+    flag: 涼
+    color: "#D6AB37"
+    kind: court
+    active: {from: "397-05"}
+    leaders:
+      - {name: 段業, from: "397-05"}
+      - {name: 沮渠蒙遜, from: "401-05"}
+    capitals:
+      - {place: cn.hexi-jiankang, from: "397-05"}
+      - {place: cn.zhangye-seat, from: "398-11"}
+      - {place: cn.guzang, from: "412-10"}
+    kid: 段業先受推舉，後來沮渠蒙遜接掌北涼，讓姑臧成為大本營。
+    sources: [晉書·沮渠蒙遜載記, 資治通鑑·卷109, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.murong-de
+    name: 南燕
+    flag: 燕
+    color: "#725941"
+    kind: court
+    active: {from: "398-01", to: "410-02"}
+    leaders:
+      - {name: 慕容德, from: "398-01"}
+      - {name: 慕容超, from: "405-09"}
+    capitals:
+      - {place: cn.huatai, from: "398-01"}
+      - {place: cn.guanggu, from: "399-08"}
+    kid: 慕容德渡過黃河再往青州移動，建立南燕。慕容超時，東晉軍攻入廣固。
+    sources: [晉書·慕容德載記, 晉書·慕容超載記, 資治通鑑·卷115]
+    status: draft
+
+  - id: cn.sun-en
+    name: 孫恩部
+    flag: 孫
+    color: "#A13348"
+    kind: warlord
+    active: {from: "399-10", to: "411-06"}
+    identities:
+      - {name: 盧循部, flag: 盧, from: "402-03"}
+    leaders:
+      - {name: 孫恩, from: "399-10"}
+      - {name: 盧循, from: "402-03"}
+    capitals:
+      - {place: cn.shanyin, from: "399-10", to: "399-12"}
+      - {place: cn.zhoushan, from: "399-12", to: "402-03"}
+      - {place: cn.panyu, from: "404-10", to: "410-11"}
+    kid: 孫恩從海上攻進會稽。後來盧循接掌餘部，攻取番禺，又沿江逼近建康。
+    sources: [晉書·孫恩傳, 資治通鑑·卷111, 資治通鑑·卷115, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.huan-xuan
+    name: 荊州桓氏
+    flag: 桓
+    color: "#49365D"
+    kind: warlord
+    active: {from: "399-12", to: "405-03"}
+    identities:
+      - {name: 桓楚, flag: 楚, from: "403-12"}
+    leaders:
+      - {name: 桓玄, from: "399-12"}
+      - {name: 桓振, from: "404-閏05"}
+    capitals:
+      - {place: cn.jiangling, from: "399-12"}
+      - {place: cn.moling, from: "403-12"}
+      - {place: cn.jiangling, from: "404-03"}
+    kid: 桓玄先控制長江上游，後在建康稱帝，國號楚。劉裕起兵後，桓氏失去建康。
+    sources: [晉書·桓玄傳, 資治通鑑·卷111, 資治通鑑·卷113, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.li-gao
+    name: 西涼
+    flag: 涼
+    color: "#547F45"
+    kind: court
+    active: {from: "400-11"}
+    leaders:
+      - {name: 李暠, from: "400-11"}
+      - {name: 李歆, from: "417-02"}
+    capitals:
+      - {place: cn.dunhuang-city, from: "400-11"}
+      - {place: cn.jiuquan-pass, from: "405-09"}
+    kid: 李暠在敦煌自立，後來把大本營搬到酒泉。
+    sources: [晉書·李玄盛傳, 資治通鑑·卷111, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.qiao-zong
+    name: 西蜀
+    flag: 蜀
+    color: "#457B54"
+    kind: court
+    active: {from: "405-02", to: "413-07"}
+    leaders:
+      - {name: 譙縱, from: "405-02"}
+    capitals:
+      - {place: cn.chengdu, from: "405-02"}
+    kid: 蜀中士兵推譙縱帶頭。他在成都掌權，直到朱齡石率晉軍再入蜀地。
+    sources: [晉書·譙縱傳, 資治通鑑·卷114, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.helian-bobo
+    name: 夏
+    flag: 夏
+    color: "#C44F70"
+    kind: court
+    active: {from: "407-06"}
+    leaders:
+      - {name: 赫連勃勃, from: "407-06"}
+    capitals:
+      - {place: cn.shuofang-seat, from: "407-06"}
+      - {place: cn.tongwan, from: "413-03"}
+    kid: 赫連勃勃從朔方起家，築統萬城，後來在晉軍南撤後又拿下長安。
+    sources: [晉書·赫連勃勃載記, 資治通鑑·卷114, 資治通鑑·卷118]
+    status: draft
+
+  - id: cn.feng-ba
+    name: 北燕
+    flag: 燕
+    color: "#B38133"
+    kind: court
+    active: {from: "407-07"}
+    leaders:
+      - {name: 高雲, from: "407-07"}
+      - {name: 馮跋, from: "409-10"}
+    capitals:
+      - {place: cn.longcheng-yan, from: "407-07"}
+    kid: 馮跋等人推高雲在龍城即位。高雲死後，馮跋接管龍城和附近的郡縣。
+    sources: [晉書·慕容熙載記, 晉書·馮跋載記, 資治通鑑·卷114, 資治通鑑·卷115]
+    status: draft
+
+  - id: cn.liu-yu-song
+    name: 劉宋
+    flag: 宋
+    color: "#187F6C"
+    kind: court
+    active: {from: "420-06"}
+    leaders:
+      - {name: 劉裕, title: 宋武帝, from: "420-06"}
+    capitals:
+      - {place: cn.moling, from: "420-06"}
+    kid: 劉裕在建康稱帝，國號宋，從此進入南朝的第一個朝代。
+    sources: [宋書·武帝紀下, 資治通鑑·卷119]
+    status: draft
+
+  - id: cn.lam-ap
+    name: 林邑
+    flag: 林
+    color: "#996438"
+    kind: people
+    active: {from: "317-03"}
+    leaders:
+      - {name: 范文, from: "~337-06"}
+      - {name: 范佛, from: "~349-06"}
+      - {name: 范胡達, from: "~380-06"}
+    capitals:
+      - {place: cn.xianglin, from: "~347-06"}
+    kid: 林邑位在交州南方。它和晉廷往來，也曾爭奪日南、九真一帶。
+    sources: [晉書·南蠻傳·林邑, 宋書·夷蠻傳·林邑, 資治通鑑·卷98]
+    status: draft
+
+  - id: cn.local
+    name: 各自為政的州郡
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "317-03"}
+    kid: 有些地方一時由當地官員、城寨或軍隊自行管理。
+    status: draft

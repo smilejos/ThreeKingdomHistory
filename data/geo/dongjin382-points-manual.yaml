@@ -1,0 +1,154 @@
+# 用舊址及地理文獻定位的種子點。低信心點僅表示大致地理區域。
+points:
+  "河北/樂平": {coord: [115.63, 36.45], src: manual, conf: medium} # 山東莘縣北，與并州樂平縣異地
+  "河北/襄國": {coord: [114.5,37.07], src: manual, conf: medium} # 沿用 cn.xiangguo，邢臺襄都區一帶
+  "河北/清河": {coord: [115.66, 37.06], src: manual, conf: low} # 河北清河故城一帶，治所比定待考
+  "青兗/長垣": {coord: [114.7, 35.18], src: manual, conf: low} # 沿用專案已手定的同址古縣
+  "青兗/濮陽": {coord: [115, 35.7], src: manual, conf: high} # 河南濮陽西南
+  "青兗/城陽": {coord: [115.51, 35.36], src: manual, conf: medium} # 山東菏澤東北
+  "青兗/歷城": {coord: [117, 36.67], src: manual, conf: high} # 山東濟南
+  "青兗/蓼城": {coord: [118.3, 37.4], src: manual, conf: low} # 山東利津一帶
+  "青兗/曲城": {coord: [120.19, 37.38], src: manual, conf: medium} # 山東招遠西部
+  "青兗/惤": {coord: [120.49, 37.64], src: manual, conf: medium} # 山東龍口一帶
+  "豫州/固始": {coord: [115.35, 32.52], src: manual, conf: medium} # 安徽臨泉、河南新蔡之間的東漢固始舊地
+  "豫州/鮦陽": {coord: [115.21, 32.9], src: manual, conf: medium} # 安徽臨泉西
+  "豫州/松滋": {coord: [116.19, 31.96], src: manual, conf: low} # 安徽霍邱東南，與荊州松滋異地
+  "幽州/薊": {coord: [116.35, 39.9], src: manual, conf: high} # 北京
+  "幽州/安樂": {coord: [116.65, 40.14], src: manual, conf: medium} # 北京順義一帶
+  "幽州/狐奴": {coord: [116.7, 40.18], src: manual, conf: medium} # 北京順義
+  "幽州/無終": {coord: [117.4, 40.05], src: manual, conf: medium} # 天津薊州
+  "幽州/居庸": {coord: [115.97, 40.46], src: manual, conf: medium} # 北京延慶
+  "平營/龍城": {coord: [120.45,41.58], src: manual, conf: high} # 遼寧朝陽北塔及三燕龍城宮城遺址一帶
+  "平營/昌黎": {coord: [120.43, 41.57], src: manual, conf: medium} # 遼寧朝陽柳城一帶，與今河北昌黎異地
+  "平營/賓徒": {coord: [121.3, 41.3], src: manual, conf: low} # 遼寧錦州北
+  "平營/襄平": {coord: [123.17, 41.27], src: manual, conf: high} # 遼寧遼陽
+  "平營/汶": {coord: [122.8, 40.5], src: manual, conf: low} # 遼寧海城以南一帶
+  "平營/安市": {coord: [122.7, 40.85], src: manual, conf: medium} # 遼寧海城
+  "平營/新昌": {coord: [122.9, 41], src: manual, conf: low} # 遼寧海城東北
+  "平營/朝鮮": {coord: [125.75, 39], src: manual, conf: high} # 朝鮮平壤
+  "平營/屯有": {coord: [125.8, 38.7], src: manual, conf: low} # 朝鮮黃州
+  "平營/渾彌": {coord: [125.8, 39.18], src: manual, conf: low} # 平壤北大同江谷地
+  "平營/遂城": {coord: [126.05, 38.75], src: manual, conf: low} # 樂浪南部今黃海北道一帶
+  "平營/高句麗": {coord: [123.9, 41.85], src: manual, conf: medium} # 遼寧撫順渾河一帶，採玄菟內徙後的第三郡治
+  "平營/望平": {coord: [122.6, 42.1], src: manual, conf: low} # 遼寧新民北
+  "平營/高顯": {coord: [123.85, 42.3], src: manual, conf: low} # 遼寧鐵嶺
+  "平營/帶方": {coord: [125.75, 38.55], src: manual, conf: medium} # 朝鮮鳳山
+  "平營/列口": {coord: [125.2, 38.5], src: manual, conf: low} # 朝鮮殷栗
+  "平營/含資": {coord: [126.3, 38.5], src: manual, conf: low} # 朝鮮黃海北道東部
+  "平營/海冥": {coord: [125.7, 38.05], src: manual, conf: low} # 朝鮮海州
+  "并州/晉陽": {coord: [112.48, 37.72], src: manual, conf: high} # 山西太原
+  "并州/離石": {coord: [111.13, 37.52], src: manual, conf: high} # 山西呂梁離石
+  "并州/隰城": {coord: [110.85, 37.43], src: manual, conf: medium} # 山西柳林
+  "并州/中陽": {coord: [111.18, 37.35], src: manual, conf: medium} # 山西中陽
+  "并州/崞": {coord: [113.1, 39.03], src: manual, conf: low} # 山西原平東北至代縣附近
+  "朔方/盛樂": {coord: [111.83,40.41], src: manual, conf: high} # 和林格爾土城子古城，沿用 cn.shengle
+  "朔方/九原": {coord: [109.89,40.59], src: manual, conf: medium} # 包頭麻池古城附近，與并州忻州九原有別
+  "朔方/臨河": {coord: [107.45,40.76], src: manual, conf: low} # 漢朔方臨河故城在河套西端，十六國治址比定採河套南緣近似
+  "朔方/統萬城": {coord: [108.85,37.99], src: manual, conf: high} # 陝西靖邊白城則統萬城遺址
+  "雍州/汧": {coord: [106.85, 34.89], src: manual, conf: high} # 陝西隴縣
+  "雍州/美陽": {coord: [108.12, 34.33], src: manual, conf: medium} # 陝西武功西北
+  "雍州/臨涇": {coord: [107.2, 35.68], src: manual, conf: medium} # 甘肅鎮原
+  "雍州/鶉觚": {coord: [107.6, 35.07], src: manual, conf: medium} # 甘肅靈台
+  "雍州/陰密": {coord: [107.3, 35.3], src: manual, conf: medium} # 甘肅靈臺西
+  "雍州/富平": {coord: [109.18, 34.76], src: manual, conf: low} # 取北地內徙後關中富平一帶，與寧夏吳忠古富平異地
+  "河涼/允街": {coord: [103.35, 36.55], src: manual, conf: low} # 甘肅永登南
+  "河涼/白土": {coord: [102, 36.02], src: manual, conf: low} # 青海化隆黃河谷地一帶
+  "河涼/浩亹": {coord: [102.95, 36.45], src: manual, conf: low} # 甘肅永登西南
+  "河涼/長寧": {coord: [101.72, 36.88], src: manual, conf: medium} # 青海大通一帶
+  "河涼/姑臧": {coord: [102.63, 37.93], src: manual, conf: high} # 甘肅武威
+  "河涼/宣威": {coord: [102.57, 38.2], src: manual, conf: low} # 甘肅武威北
+  "河涼/倉松": {coord: [102.9, 37.43], src: manual, conf: medium} # 甘肅古浪一帶
+  "河涼/觻得": {coord: [100.43,38.94], src: manual, conf: medium} # 張掖甘州城一帶，與永平點區別
+  "河涼/福祿": {coord: [98.5, 39.74], src: manual, conf: high} # 甘肅酒泉
+  "河涼/會水": {coord: [98.9, 40], src: manual, conf: low} # 甘肅金塔
+  "河涼/騂馬": {coord: [97.74, 40.05], src: manual, conf: low} # 甘肅玉門一帶
+  "河涼/沙頭": {coord: [96.9, 40.28], src: manual, conf: low} # 甘肅玉門至瓜州之間
+  "河涼/陽關": {coord: [94.07, 39.92], src: manual, conf: high} # 甘肅敦煌西南陽關遺址附近
+  "河涼/高昌": {coord: [89.53,42.85], src: manual, conf: high} # 吐魯番高昌故城
+  "河涼/廣至": {coord: [95.8, 40.4], src: manual, conf: medium} # 甘肅瓜州
+  "河涼/宜禾": {coord: [94.68, 40.42], src: manual, conf: low} # 甘肅敦煌北
+  "河涼/樂涫": {coord: [99.2, 39.6], src: manual, conf: low} # 甘肅酒泉東
+  "河涼/表氏": {coord: [99.82, 39.38], src: manual, conf: medium} # 甘肅高台
+  "秦州/獂道": {coord: [104.9, 34.75], src: manual, conf: low} # 甘肅武山一帶
+  "秦州/上邽": {coord: [105.72,34.58], src: manual, conf: medium} # 天水秦州城一帶，前秦天水郡治
+  "秦州/顯新": {coord: [105.83, 34.96], src: manual, conf: low} # 甘肅秦安東南一帶
+  "秦州/成紀": {coord: [105.55, 35.2], src: manual, conf: medium} # 甘肅秦安北
+  "秦州/臨渭": {coord: [105.96, 34.57], src: manual, conf: low} # 甘肅天水東渭河谷地
+  "秦州/平襄": {coord: [105.24, 35.21], src: manual, conf: medium} # 甘肅通渭
+  "秦州/略陽": {coord: [105.95, 35], src: manual, conf: medium} # 甘肅秦安東北
+  "秦州/清水": {coord: [106.14, 34.75], src: manual, conf: medium} # 甘肅清水一帶
+  "秦州/下辯": {coord: [105.72, 33.75], src: manual, conf: medium} # 甘肅成縣
+  "秦州/河池": {coord: [106.08, 33.77], src: manual, conf: medium} # 甘肅徽縣
+  "秦州/武都": {coord: [105.3, 34], src: manual, conf: low} # 沿用專案已手定的同址古縣
+  "秦州/陰平": {coord: [104.71, 32.96], src: manual, conf: medium} # 甘肅文縣白水江一帶
+  "秦州/仇池山": {coord: [105.23,33.93], src: manual, conf: medium} # 西和縣南仇池山，沿用 cn.qiuchi
+  "梁益/漢德": {coord: [105.53, 31.92], src: manual, conf: low} # 四川劍閣南
+  "梁益/廣漢": {coord: [105.42, 30.87], src: manual, conf: medium} # 四川射洪東南，與新都郡雒縣異地
+  "梁益/涪陵": {coord: [108.17, 29.3], src: manual, conf: medium} # 重慶彭水（漢涪陵縣）
+  "梁益/漢復": {coord: [108.24, 29.33], src: manual, conf: low} # 重慶彭水附近，漢復與漢葭各有比定
+  "梁益/漢葭": {coord: [108.17, 29.31], src: manual, conf: low} # 重慶彭水烏江與郁江交會一帶
+  "梁益/白帝": {coord: [109.57,31.05], src: manual, conf: high} # 重慶奉節白帝城遺址，舊魚復城一帶
+  "梁益/魚復": {coord: [109.47, 31.03], src: manual, conf: high} # 重慶奉節
+  "梁益/朐䏰": {coord: [108.67, 30.93], src: manual, conf: medium} # 重慶雲陽舊縣一帶
+  "梁益/南安": {coord: [103.77, 29.57], src: manual, conf: high} # 四川樂山
+  "梁益/平康": {coord: [103.16, 32.13], src: manual, conf: low} # 四川黑水至茂縣間
+  "梁益/旄牛": {coord: [102.65, 29.35], src: manual, conf: medium} # 四川漢源
+  "梁益/會無": {coord: [102.25, 26.65], src: manual, conf: medium} # 四川會理
+  "梁益/卑水": {coord: [102.85, 28], src: manual, conf: low} # 四川昭覺一帶
+  "梁益/定苲": {coord: [101.5, 27.4], src: manual, conf: medium} # 四川鹽源
+  "梁益/臺登": {coord: [102.17, 28.55], src: manual, conf: medium} # 四川冕寧
+  "梁益/白水": {coord: [105.5, 32.75], src: manual, conf: low} # 四川青川東北
+  "寧州/梇棟": {coord: [101.01, 25.5], src: manual, conf: low} # 雲南姚安附近
+  "寧州/姑復": {coord: [100.75, 26.68], src: manual, conf: medium} # 雲南永勝
+  "寧州/邪龍": {coord: [100.3, 25.23], src: manual, conf: medium} # 雲南巍山
+  "寧州/律高": {coord: [102.75, 24.1], src: manual, conf: low} # 雲南通海一帶
+  "寧州/永壽": {coord: [99.16,25.07], src: manual, conf: low} # 東晉永昌郡治永壽取保山隆陽附近，與舊不韋大致同區
+  "寧州/漢陽": {coord: [104.7, 27.1], src: manual, conf: low} # 貴州赫章
+  "寧州/平夷": {coord: [105.3, 27.3], src: manual, conf: low} # 貴州畢節一帶
+  "寧州/俞元": {coord: [102.9, 24.67], src: manual, conf: medium} # 雲南澄江
+  "徐州/梧": {coord: [117, 34.05], src: manual, conf: low} # 安徽淮北東
+  "徐州/郯": {coord: [118.35, 34.6], src: manual, conf: high} # 山東郯城
+  "荊州/酇": {coord: [111.74, 32.2], src: manual, conf: medium} # 湖北老河口西北，與譙郡酇縣異地
+  "荊州/順陽": {coord: [111.55, 32.93], src: manual, conf: medium} # 河南淅川東南
+  "荊州/南安": {coord: [112.19, 29.83], src: manual, conf: low} # 湖北公安至湖南安鄉間，與廬陵南安異地
+  "荊州/石城": {coord: [112.58,31.17], src: manual, conf: medium} # 湖北鍾祥漢水東岸，六朝竟陵郡治
+  "荊州/平陽": {coord: [114.09,32.15], src: manual, conf: low} # 義陽郡平陽治取信陽溮河古城區，與山西平陽有別
+  "湘州/邵陵": {coord: [111.47, 27.23], src: manual, conf: medium} # 湖南邵陽舊城，與潁川邵陵異地
+  "湘州/高平": {coord: [111.19, 27.33], src: manual, conf: medium} # 湖南隆回東北、新邵西，與北方高平異地
+  "揚州/建康": {coord: [118.79,32.05], src: manual, conf: high} # 沿用 cn.moling，南京東晉建康故城範圍
+  "揚州/宣城": {coord: [118.28, 30.93], src: manual, conf: low} # 安徽南陵東一帶，與宛陵縣分點
+  "揚州/富陽": {coord: [119.95, 30.05], src: manual, conf: medium} # 浙江杭州富陽
+  "揚州/鄮": {coord: [121.76, 29.88], src: manual, conf: medium} # 浙江寧波鄞州東
+  "揚州/永康": {coord: [120.03, 28.9], src: manual, conf: medium} # 浙江永康
+  "揚州/陽羨": {coord: [119.82,31.36], src: manual, conf: medium} # 宜興宜城古城一帶
+  "揚州/國山": {coord: [119.72,31.2], src: manual, conf: medium} # 宜興張渚國山碑與古國山區
+  "交州/龍編": {coord: [106.1, 21.05], src: manual, conf: medium} # 越南北寧
+  "交州/苟漏": {coord: [105.5, 20.5], src: manual, conf: low} # 越南和平南
+  "交州/西於": {coord: [105.58, 21.03], src: manual, conf: low} # 越南河內市西部紅河谷地
+  "交州/朱鳶": {coord: [105.95, 20.75], src: manual, conf: low} # 越南河內南
+  "交州/安定": {coord: [106.3, 20.9], src: manual, conf: low} # 越南海陽一帶
+  "交州/麋泠": {coord: [105.6, 21.25], src: manual, conf: low} # 越南永福
+  "交州/嘉甯": {coord: [105.23, 21.31], src: manual, conf: medium} # 越南富壽省越池、白鶴一帶
+  "交州/武甯": {coord: [106.06, 21.16], src: manual, conf: low} # 越南北寧省武寧山一帶
+  "交州/武興": {coord: [106.33, 21.33], src: manual, conf: low} # 越南北江流域，近似
+  "交州/進山": {coord: [106.58, 21.3], src: manual, conf: low} # 越南北江東部河谷，近似
+  "交州/胥浦": {coord: [105.75, 19.85], src: manual, conf: medium} # 越南清化
+  "交州/移風": {coord: [105.53, 19.89], src: manual, conf: low} # 越南清化馬江中游
+  "交州/都龐": {coord: [105.58, 19.52], src: manual, conf: low} # 越南清化南部，古縣比定待考
+  "交州/咸驩": {coord: [105.6, 18.85], src: manual, conf: low} # 越南義安
+  "交州/九德": {coord: [105.7, 18.64], src: manual, conf: low} # 越南義安省藍江下游
+  "交州/朱吾": {coord: [106.6, 17.45], src: manual, conf: low} # 越南廣平
+  "交州/盧容": {coord: [107.6, 16.45], src: manual, conf: low} # 越南順化
+  "交州/比景": {coord: [106.4, 17.7], src: manual, conf: low} # 越南廣平北
+  "交州/象林": {coord: [108.09,15.8], src: manual, conf: low} # 林邑象林故地取廣南秋盆河一帶，縣城確址待考
+  "廣州/中溜": {coord: [109.28,23.74], src: manual, conf: low} # 桂林郡治取柳江中游，今來賓至柳州南部，比定待考
+  "廣州/寧浦": {coord: [109.26, 22.69], src: manual, conf: medium} # 廣西南寧橫州鬱江一帶
+  "雍州/臨晉": {coord: [109.94, 34.8], src: manual, conf: medium} # 陝西大荔舊治一帶，前秦馮翊治
+  "梁益/汶山": {coord: [103.85, 31.69], src: manual, conf: medium} # 茂縣鳳儀鎮附近的汶山故地
+  "江州/原豐": {coord: [119.30, 26.08], src: manual, conf: medium} # 福州冶城一帶，晉安郡治
+  "江州/溫麻": {coord: [120.01, 26.81], src: manual, conf: low} # 福建霞浦縣城附近，晉代故址待考
+  "交州/西卷": {coord: [107.1, 16.75], src: manual, conf: low} # 越南廣治，林邑北緣近似
+  "河北/安平": {coord: [115.51, 38.23], src: manual, conf: medium} # 河北衡水安平故地，與青州東安平有別
+  "豫州/汝陰": {coord: [115.81, 32.90], src: manual, conf: medium} # 安徽阜陽潁州潁河西岸古城
+  "梁益/漢安": {coord: [105.06, 29.59], src: manual, conf: medium} # 四川內江市區一帶，與江陽鄰近同名點區分
+  "秦州/故道": {coord: [106.66, 33.98], src: manual, conf: low} # 《讀史方輿紀要》以鳳縣故治比定，取今鳳州鎮嘉陵江上游

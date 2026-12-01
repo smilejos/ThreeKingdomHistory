@@ -1,0 +1,230 @@
+events:
+  - id: cn.383-lu-guang-marches-west
+    type: migration
+    title: "呂光帶兵走向西域"
+    start: "383-01"
+    end: "384-08"
+    place: cn.qiuci
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [呂光]}
+    kid: "苻堅派呂光從長安向西。隊伍走過河西走廊，再穿過綠洲，到達龜茲一帶。"
+    detail: "《資治通鑑》卷105，383 正月發長安，384 年入龜茲，385 年返回河西。河西以西採綠洲走廊概略線。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.guzang, cn.jiuquan-pass, cn.dunhuang-city, cn.gaochang, cn.qiuci], start: "383-01", end: "384-08"}
+    sources: [晉書·呂光載記, 資治通鑑·卷105]
+    status: draft
+
+  - id: cn.383-fei-river
+    type: battle
+    title: "淝水之戰，東晉守住了淮河"
+    start: "383-10"
+    end: "383-11"
+    place: cn.feishui
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [謝石, 謝玄, 劉牢之, 謝琰]}
+      - {polity: cn.fu-jian, leaders: [苻堅, 苻融, 梁成]}
+    winner: cn.jin
+    kid: "前秦先拿下壽陽。兩軍隔著淝水對陣時，前秦隊伍往後移，隊形突然亂了，晉軍趁機渡水打勝。"
+    detail: "《資治通鑑》卷105，十月秦克壽陽，十一月晉軍先勝洛澗，再渡淝水，收復壽陽。《苻堅載記》記草木皆兵、風聲鶴唳。史書兵力有不同說法，數字仍有爭議。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.chen-qin, [114.86, 33.45], cn.shouchun], start: "383-10", end: "383-10"}
+      - {polity: cn.jin, kind: naval, path: [cn.guangling-city, cn.huaiyin, cn.xuyi-qin, cn.luojian, cn.feishui], start: "383-10", end: "383-11"}
+      - {polity: cn.jin, kind: raid, path: [cn.luojian, cn.feishui], start: "383-11", end: "383-11"}
+      - {polity: cn.fu-jian, kind: retreat, path: [cn.feishui, cn.shouchun, cn.qiao], start: "383-11", end: "383-11"}
+    sources: [晉書·孝武帝紀, 晉書·苻堅載記下, 晉書·謝玄傳, 資治通鑑·卷105]
+    status: draft
+
+  - id: cn.384-later-yan-rises
+    type: founding
+    title: "淝水戰後，慕容垂另立後燕"
+    start: "384-01"
+    place: cn.xingyang
+    importance: 1
+    sides:
+      - {polity: cn.murong-chui, leaders: [慕容垂]}
+      - {polity: cn.fu-jian, leaders: [苻丕]}
+    kid: "前秦戰敗後，原本歸附前秦的慕容垂重新召集部眾。他在滎陽稱燕王，又北上和前秦爭奪鄴城。"
+    detail: "《資治通鑑》卷105，正月慕容垂於滎陽稱燕王，旋攻鄴，385 年苻丕退出鄴；386 正月稱帝，二月改建興。在圖上與前燕分開。"
+    routes:
+      - {polity: cn.murong-chui, kind: march, path: [cn.xingyang, cn.fangtou, cn.ye], start: "384-01", end: "384-01"}
+    sources: [晉書·慕容垂載記, 資治通鑑·卷105]
+    status: draft
+
+  - id: cn.384-western-yan-rises
+    type: founding
+    title: "慕容泓在關中召集西燕"
+    start: "384-03"
+    place: cn.huayin
+    importance: 2
+    sides:
+      - {polity: cn.murong-hong, leaders: [慕容泓, 慕容沖]}
+      - {polity: cn.fu-jian, leaders: [苻堅]}
+    kid: "慕容泓在華陰集結前燕舊部，向長安進軍。這支人馬後來叫作西燕，和慕容垂的後燕各有軍隊。"
+    detail: "《資治通鑑》卷105，三月泓據華陰，六月部下改立慕容沖；翌年入長安，後又東徙。"
+    sources: [晉書·苻堅載記下, 晉書·慕容沖載記, 資治通鑑·卷105]
+    status: draft
+
+  - id: cn.384-later-qin-rises
+    type: founding
+    title: "姚萇離開前秦，在渭北起兵"
+    start: "384-04"
+    place: cn.weibei-mamu
+    importance: 2
+    sides:
+      - {polity: cn.yao-chang, leaders: [姚萇]}
+      - {polity: cn.fu-jian, leaders: [苻堅]}
+    kid: "姚萇帶著追隨者在渭水以北另立隊伍，自稱秦王。後來人們用「後秦」稱呼他的政權。"
+    detail: "《資治通鑑》卷105，四月姚萇奔渭北馬牧，自稱萬年秦王，改白雀；五月進屯北地。"
+    sources: [晉書·姚萇載記, 資治通鑑·卷105]
+    status: draft
+
+  - id: cn.385-fu-jian-dies
+    type: death
+    title: "苻堅遇害，前秦分裂成幾塊"
+    start: "385-07"
+    place: cn.xinping
+    importance: 1
+    sides:
+      - {polity: cn.yao-chang, leaders: [姚萇]}
+      - {polity: cn.fu-jian, leaders: [苻堅, 苻丕]}
+    kid: "西燕進入長安後，苻堅被後秦抓住，在新平遇害。前秦還有幾支人馬，但已無法再掌管原來的大地盤。"
+    detail: "《資治通鑑》卷106，七月辛丑苻堅死於新平；苻丕、苻登、苻崇政權續存，直到 394 年。"
+    sources: [晉書·苻堅載記下, 晉書·姚萇載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.385-western-qin-founding
+    type: founding
+    title: "乞伏國仁在隴右另立西秦"
+    start: "385-09"
+    place: cn.yongshi-longxi
+    importance: 2
+    sides:
+      - {polity: cn.qi-fu, leaders: [乞伏國仁]}
+    kid: "淝水戰後，乞伏國仁在隴右集結人馬、設立官署，自行治理當地。後人把這個政權叫作西秦。"
+    detail: "《資治通鑑》卷106，九月乞伏國仁自稱大都督等，改元建義，置十二郡、築勇士城。"
+    sources: [晉書·乞伏國仁載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.386-northern-wei-founding
+    type: founding
+    title: "拓跋珪重建代國，後來改稱魏"
+    start: "386-01"
+    place: cn.niuchuan
+    importance: 1
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋珪]}
+    kid: "拓跋珪召集部眾，在牛川成為代王。幾個月後他改稱魏王，這個政權後來叫作北魏。"
+    detail: "《資治通鑑》卷106，正月戊申於牛川即代王位、改登國；四月改稱魏王。"
+    sources: [魏書·太祖紀, 晉書·苻登載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.386-later-liang-founding
+    type: founding
+    title: "呂光在河西站穩腳步"
+    start: "386-12"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.lu-guang, leaders: [呂光]}
+    kid: "呂光從西域回到河西，掌握姑臧和附近城鎮。他自封酒泉公，後來建立了後涼。"
+    detail: "《資治通鑑》卷106，385 年入姑臧；386 十月用大安，十二月自稱酒泉公。396 年稱天王。"
+    sources: [晉書·呂光載記, 資治通鑑·卷106]
+    status: draft
+
+  - id: cn.394-western-yan-falls
+    type: siege
+    title: "後燕攻下長子，西燕結束"
+    start: "394-08"
+    place: cn.changzi-qin
+    importance: 2
+    sides:
+      - {polity: cn.murong-chui, leaders: [慕容垂]}
+      - {polity: cn.murong-hong, leaders: [慕容永]}
+    winner: cn.murong-chui
+    kid: "西燕從關中東遷後，以長子為大本營。後燕圍城多月，最後進城，西燕從此結束。"
+    detail: "《資治通鑑》卷108，五月臺壁一帶決戰後圍長子，八月城中開門，慕容永被擒。"
+    routes:
+      - {polity: cn.murong-chui, kind: march, path: [cn.zhongshan, cn.ye, cn.huguan, cn.changzi-qin], start: "394-08", end: "394-08"}
+    sources: [晉書·慕容垂載記, 晉書·慕容永載記, 資治通鑑·卷108]
+    status: draft
+
+  - id: cn.394-former-qin-ends
+    type: politics
+    title: "前秦最後一支人馬在隴右敗亡"
+    start: "394-10"
+    place: cn.xiping-seat
+    importance: 2
+    sides:
+      - {polity: cn.qi-fu, leaders: [乞伏乾歸]}
+      - {polity: cn.fu-jian, leaders: [苻崇]}
+    kid: "苻堅去世後，前秦將領又撐了好幾年。最後的國君苻崇到了隴右，仍沒能保住手上的地盤。"
+    detail: "《資治通鑑》卷108，秋七月姚興擊敗苻登；冬十月苻崇被逐，與楊定攻西秦而敗亡。枹罕標示西秦隴右活動方向。"
+    sources: [晉書·苻登載記, 晉書·乞伏乾歸載記, 資治通鑑·卷108]
+    status: draft
+
+  - id: cn.395-canhe-slope
+    type: battle
+    title: "參合陂之戰，北魏打敗後燕"
+    start: "395-11"
+    place: cn.canhebei
+    importance: 1
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋珪]}
+      - {polity: cn.murong-chui, leaders: [慕容寶]}
+    winner: cn.tuoba
+    kid: "慕容寶攻打北魏，見黃河難渡便東撤。拓跋珪等河水結冰後過河，追到參合陂摘下勝局。"
+    detail: "《資治通鑑》卷108，十一月魏軍渡冰、丙戌臨陂擊燕；參合陂地望有異說，取山北回燕的走廊。"
+    routes:
+      - {polity: cn.murong-chui, kind: retreat, path: [cn.wuyuan-ford, cn.shengle, cn.canhebei], start: "395-11", end: "395-11"}
+      - {polity: cn.tuoba, kind: raid, path: [cn.wuyuan-ford, [112.24, 40.73], cn.canhebei], start: "395-11", end: "395-11"}
+    sources: [魏書·太祖紀, 晉書·慕容寶載記, 資治通鑑·卷108]
+    status: draft
+
+  - id: cn.397-southern-liang-founding
+    type: founding
+    title: "禿髮烏孤在河湟建立南涼"
+    start: "397-01"
+    place: cn.lianchuan
+    importance: 2
+    sides:
+      - {polity: cn.tu-fa, leaders: [禿髮烏孤]}
+      - {polity: cn.lu-guang, leaders: [呂光]}
+    kid: "後涼原有的部眾逐漸分開。禿髮烏孤自己稱王，在河湟一帶建立了南涼。"
+    detail: "《資治通鑑》卷109，正月自稱西平王、改太初，治兵廣武並取金城；廉川堡為早期據點。"
+    sources: [晉書·禿髮烏孤載記, 資治通鑑·卷109]
+    status: draft
+
+  - id: cn.397-wei-takes-zhongshan
+    type: siege
+    title: "北魏攻下中山，後燕退往遼西"
+    start: "397-03"
+    end: "397-10"
+    place: cn.zhongshan
+    importance: 2
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋珪]}
+      - {polity: cn.murong-chui, leaders: [慕容寶, 慕容麟]}
+    winner: cn.tuoba
+    kid: "北魏包圍中山很久。後燕君主先退到龍城，北魏拿下中山，也控制了河北不少土地。"
+    detail: "《資治通鑑》卷109，三月慕容寶出奔龍城，十月甲申北魏克中山。"
+    routes:
+      - {polity: cn.tuoba, kind: march, path: [cn.pingcheng-han, cn.dai-daixian, cn.zhongshan], start: "397-03", end: "397-10"}
+      - {polity: cn.murong-chui, kind: retreat, path: [cn.zhongshan, cn.ji-yan, cn.lulongsai, cn.longcheng-yan], start: "397-03", end: "397-03"}
+    sources: [魏書·太祖紀, 晉書·慕容寶載記, 資治通鑑·卷109]
+    status: draft
+
+  - id: cn.397-northern-liang-founding
+    type: founding
+    title: "河西的建康郡出現北涼"
+    start: "397-05"
+    place: cn.hexi-jiankang
+    importance: 2
+    sides:
+      - {polity: cn.ju-qu, leaders: [段業, 沮渠蒙遜, 沮渠男成]}
+      - {polity: cn.lu-guang, leaders: [呂光]}
+    kid: "後涼將領和當地官員推舉段業掌權。這座建康在甘肅河西，和東晉的都城建康相隔很遠。"
+    detail: "《資治通鑑》卷109，五月沮渠男成說段業，推為涼州牧、建康公，改神璽；401 蒙遜取代段業。"
+    sources: [晉書·沮渠蒙遜載記, 資治通鑑·卷109]
+    status: draft

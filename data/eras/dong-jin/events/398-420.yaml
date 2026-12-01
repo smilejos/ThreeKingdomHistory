@@ -1,0 +1,471 @@
+events:
+  - id: cn.398-southern-yan-founding
+    type: founding
+    title: "慕容德渡河建立南燕"
+    start: "398-01"
+    place: cn.huatai
+    importance: 2
+    sides:
+      - {polity: cn.murong-de, leaders: [慕容德]}
+      - {polity: cn.tuoba, leaders: [拓跋珪]}
+    kid: "北魏逼近鄴城，慕容德帶領部眾過黃河，先在滑臺稱燕王。他後來又把大本營移到青州廣固。"
+    detail: "《資治通鑑》卷110，正月慕容德就滑臺稱燕王；111，399 八月取廣固，400 稱帝。"
+    routes:
+      - {polity: cn.murong-de, kind: migration, path: [cn.ye, cn.liyang-ford, cn.huatai], start: "398-01", end: "398-01"}
+    sources: [晉書·慕容德載記, 資治通鑑·卷110]
+    status: draft
+
+  - id: cn.398-wei-moves-pingcheng
+    type: migration
+    title: "北魏遷都平城"
+    start: "398-07"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋珪]}
+    kid: "拓跋珪把都城搬到平城，在那裡重建宮室。平城在今天的山西大同一帶。"
+    detail: "《資治通鑑》卷110，七月遷都，十二月即皇帝位，改天興。"
+    routes:
+      - {polity: cn.tuoba, kind: migration, path: [cn.shengle, [112.47, 40.45], cn.pingcheng-han], start: "398-07", end: "398-07"}
+    sources: [魏書·太祖紀, 資治通鑑·卷110]
+    status: draft
+
+  - id: cn.399-faxian-departs
+    type: migration
+    title: "法顯從長安出發，到遠方求經"
+    start: "~399-03"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [法顯]}
+      - {polity: cn.yao-chang, leaders: [姚興]}
+    kid: "法顯想找齊佛教典籍，與同伴從長安出發，走過沙漠和高山。他多年後搭船回到中國。"
+    detail: "法顯《佛國記》自記弘始二年，原文另有歲在己亥的版本傳統。通行繫年取 399，部分整理取 400，起行月份未載； 412 年自海道到青州。卡中東晉年號供跨區比較，旅行起點在後秦。"
+    routes:
+      - {polity: cn.yao-chang, kind: migration, path: [cn.changan, cn.guzang, cn.dunhuang-city, cn.shanshan], start: "~399-03", end: "~399-03"}
+    sources: [法顯·佛國記, 高僧傳·法顯傳]
+    status: draft
+
+  - id: cn.399-sun-en-rises
+    type: battle
+    title: "孫恩從海島攻入會稽"
+    start: "399-10"
+    end: "399-12"
+    place: cn.shanyin
+    importance: 1
+    sides:
+      - {polity: cn.sun-en, leaders: [孫恩]}
+      - {polity: cn.jin, leaders: [王凝之, 謝琰]}
+    kid: "孫恩從海上進入上虞、會稽，附近好幾郡有人響應。朝廷派兵反擊，他又退回海上。"
+    detail: "《資治通鑑》卷111，十月孫恩取會稽，十一月多郡響應；十二月劉牢之等討平，孫恩遁海。"
+    routes:
+      - {polity: cn.sun-en, kind: naval, path: [cn.zhoushan, cn.shangyu, cn.shanyin], start: "399-10", end: "399-12"}
+      - {polity: cn.jin, kind: march, path: [cn.jingkou, cn.wu, cn.shanyin], start: "399-10", end: "399-12"}
+    sources: [晉書·孫恩傳, 晉書·安帝紀, 資治通鑑·卷111]
+    status: draft
+
+  - id: cn.400-western-liang-founding
+    type: founding
+    title: "李暠在敦煌建立西涼"
+    start: "400-11"
+    place: cn.dunhuang-city
+    importance: 2
+    sides:
+      - {polity: cn.li-gao, leaders: [李暠, 唐瑤]}
+      - {polity: cn.ju-qu, leaders: [段業]}
+    kid: "北涼的幾位官員推舉李暠。他在敦煌掌權，後來將大本營移到酒泉。"
+    detail: "《資治通鑑》卷111，十一月唐瑤等推李暠為涼公、領敦煌太守，改庚子；405 徙酒泉。"
+    sources: [晉書·李玄盛傳, 資治通鑑·卷111]
+    status: draft
+
+  - id: cn.401-liu-yu-defends-dantu
+    type: battle
+    title: "劉裕趕到丹徒，守住京口"
+    start: "401-06"
+    place: cn.jingkou
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [劉裕]}
+      - {polity: cn.sun-en, leaders: [孫恩]}
+    winner: cn.jin
+    kid: "孫恩的船隊突然出現在丹徒附近。劉裕帶著人趕回京口，擊退已經登岸的孫恩軍。"
+    detail: "《資治通鑑》卷112，六月甲戌孫恩至丹徒，劉裕自海鹽兼程到，戰於蒜山附近。"
+    routes:
+      - {polity: cn.sun-en, kind: naval, path: [cn.hudu, [122, 31.38], [120.67, 32.02], cn.jingkou], start: "401-06", end: "401-06"}
+      - {polity: cn.jin, kind: march, path: [cn.haiyan, cn.wu, cn.quea, cn.jingkou], start: "401-06", end: "401-06"}
+    sources: [宋書·武帝紀上, 晉書·孫恩傳, 資治通鑑·卷112]
+    status: draft
+
+  - id: cn.403-later-liang-ends
+    type: surrender
+    title: "呂隆交出姑臧，後涼結束"
+    start: "403-08"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.yao-chang, leaders: [姚興, 齊難]}
+      - {polity: cn.lu-guang, leaders: [呂隆]}
+      - {polity: cn.tu-fa, leaders: [禿髮傉檀]}
+      - {polity: cn.ju-qu, leaders: [沮渠蒙遜]}
+    kid: "姑臧受南涼、北涼夾攻，城裡糧食越來越少。呂隆請後秦派人接收，自己離開了姑臧。"
+    detail: "《資治通鑑》卷113，七月呂隆請迎；八月齊難至姑臧接收，姜紀鎮姑臧，呂隆東遷。"
+    routes:
+      - {polity: cn.lu-guang, kind: migration, path: [cn.guzang, cn.yunwu, cn.shanggui, cn.changan], start: "403-08", end: "403-08"}
+    sources: [晉書·呂隆載記, 晉書·姚興載記, 資治通鑑·卷113]
+    status: draft
+
+  - id: cn.403-huan-xuan-usurps
+    type: founding
+    title: "桓玄奪位，國號改成楚"
+    start: "403-12"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.huan-xuan, leaders: [桓玄]}
+      - {polity: cn.jin, leaders: [司馬德宗]}
+    kid: "桓玄先控制建康的軍政，又逼晉安帝交出皇位。他在建康稱帝，把國號改成楚。"
+    detail: "《資治通鑑》卷113，十二月壬辰於南郊即位，改永始；此前 402 三月入建康，《通鑑》記大亨，《晉書》帝紀以元興統攝。"
+    sources: [晉書·安帝紀, 晉書·桓玄傳, 資治通鑑·卷113]
+    status: draft
+
+  - id: cn.404-liu-yu-rises-at-jingkou
+    type: battle
+    title: "劉裕在京口起兵，收回建康"
+    start: "404-02"
+    end: "404-03"
+    place: cn.jingkou
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 劉毅, 何無忌]}
+      - {polity: cn.huan-xuan, leaders: [桓玄, 桓修]}
+    winner: cn.jin
+    kid: "劉裕和同伴先拿下京口，又往建康前進。桓玄逃走，劉裕重新以晉朝的名義處理政事。"
+    detail: "《資治通鑑》卷113，二月京口起兵、廣陵響應；三月破桓軍入建康，安帝尚未回京。市面年表或用元興三年回記這場戰事。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.jingkou, cn.jiangcheng, cn.moling], start: "404-02", end: "404-03"}
+      - {polity: cn.huan-xuan, kind: retreat, path: [cn.shitou, cn.niuzhu, cn.gushu], start: "404-02", end: "404-03"}
+    sources: [晉書·安帝紀, 宋書·武帝紀上, 資治通鑑·卷113]
+    status: draft
+
+  - id: cn.404-zhengrong-island
+    type: battle
+    title: "晉軍在崢嶸洲擊退桓玄"
+    start: "404-05"
+    place: cn.zhengrong
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [劉毅, 何無忌, 劉道規]}
+      - {polity: cn.huan-xuan, leaders: [桓玄]}
+    winner: cn.jin
+    kid: "劉毅等在江上遇到桓玄，晉軍乘風進攻。桓玄的船隊潰散，他逃往上游，途中被殺。"
+    detail: "《資治通鑑》卷113，五月癸酉崢嶸洲戰；桓玄在貊盤洲遇害，閏五月桓振反攻江陵。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.chaisang, cn.zhengrong], start: "404-05", end: "404-05"}
+      - {polity: cn.huan-xuan, kind: naval, path: [cn.jiangling, cn.wuchang-wu, cn.zhengrong], start: "404-05", end: "404-05"}
+    sources: [晉書·安帝紀, 晉書·桓玄傳, 資治通鑑·卷113]
+    status: draft
+
+  - id: cn.404-lu-xun-takes-panyu
+    type: siege
+    title: "盧循在嶺南拿下番禺"
+    start: "404-09"
+    end: "404-10"
+    place: cn.panyu
+    importance: 2
+    sides:
+      - {polity: cn.sun-en, leaders: [盧循, 徐道覆]}
+      - {polity: cn.jin, leaders: [吳隱之]}
+    winner: cn.sun-en
+    kid: "孫恩死後，盧循接掌餘部。他從海路南下，攻進番禺，又把徐道覆派到北面的始興。"
+    detail: "《資治通鑑》卷113，九月起圍番禺，十月壬戌城陷；《晉書·安帝紀》亦繫吳隱之敗於十月。"
+    routes:
+      - {polity: cn.sun-en, kind: naval, path: [cn.dongou, [118.11, 24.42], [114.9, 22.3], cn.panyu], start: "404-09", end: "404-10"}
+    sources: [晉書·安帝紀, 晉書·孫恩傳, 資治通鑑·卷113]
+    status: draft
+
+  - id: cn.405-an-restored
+    type: politics
+    title: "晉安帝在江陵重新掌權"
+    start: "405-01"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬德宗, 劉道規]}
+      - {polity: cn.huan-xuan, leaders: [桓振]}
+    kid: "朝廷軍隊來到江陵附近，晉安帝終於能離開桓振的軍營。兩個月後，安帝回到建康。"
+    detail: "《資治通鑑》卷114，正月江陵復位、改義熙；三月桓振再襲江陵、旋敗，安帝至建康。"
+    sources: [晉書·安帝紀, 宋書·武帝紀上, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.405-western-shu-rises
+    type: founding
+    title: "蜀地士兵推譙縱掌權"
+    start: "405-02"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.qiao-zong, leaders: [譙縱, 侯暉]}
+      - {polity: cn.jin, leaders: [毛璩]}
+    kid: "蜀地的士兵不願離家遠征，在五城水口推譙縱帶頭。他們回頭進入成都，另立西蜀。"
+    detail: "《資治通鑑》卷114，二月部眾推譙縱，成都易手。《晉書·安帝紀》同月記毛璩遇害。"
+    sources: [晉書·安帝紀, 晉書·譙縱傳, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.405-tao-returns-to-farm
+    type: story
+    title: "陶淵明辭官回家種田"
+    start: "~405-11"
+    place: cn.pengze
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [陶淵明]}
+    kid: "陶淵明當了沒多久的彭澤縣令，就離開官府回家。他把回鄉的心情寫成了〈歸去來兮辭〉。"
+    detail: "〈歸去來兮辭〉序自題乙巳歲十一月，這是作辭紀月。辭官本身在當年秋冬，確月未另見本傳。"
+    sources: [陶淵明·歸去來兮辭, 晉書·陶潛傳, 宋書·陶潛傳]
+    status: draft
+
+  - id: cn.407-xia-founding
+    type: founding
+    title: "赫連勃勃在朔方建立夏"
+    start: "407-06"
+    place: cn.shuofang-seat
+    importance: 2
+    sides:
+      - {polity: cn.helian-bobo, leaders: [赫連勃勃]}
+      - {polity: cn.yao-chang, leaders: [姚興]}
+    kid: "赫連勃勃原先替後秦掌兵。他在北方集結軍隊，自稱天王，國號叫夏。"
+    detail: "《資治通鑑》卷114，六月自稱大夏天王、大單于，改龍升；413 始築統萬城。"
+    sources: [晉書·赫連勃勃載記, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.407-northern-yan-founding
+    type: founding
+    title: "龍城換了君主，進入北燕時期"
+    start: "407-07"
+    place: cn.longcheng-yan
+    importance: 2
+    sides:
+      - {polity: cn.murong-chui, leaders: [慕容熙]}
+      - {polity: cn.feng-ba, leaders: [高雲, 馮跋]}
+    kid: "馮跋等人推翻慕容熙，推高雲做燕王。兩年後，高雲遇害，馮跋接掌龍城。"
+    detail: "《資治通鑑》卷114，七月高雲自立，八月馮跋掌軍政；115，409 年十月馮跋即位。譚圖 409 年用北燕，高雲的分期有異說。"
+    sources: [晉書·慕容熙載記, 晉書·馮跋載記, 資治通鑑·卷114]
+    status: draft
+
+  - id: cn.409-liu-yu-conquers-southern-yan
+    type: siege
+    title: "劉裕翻過大峴山，攻下南燕"
+    start: "409-04"
+    end: "410-02"
+    place: cn.guanggu
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 檀韶]}
+      - {polity: cn.murong-de, leaders: [慕容超]}
+    winner: cn.jin
+    kid: "劉裕北上越過大峴山，先打敗南燕的軍隊，再包圍廣固。第二年南燕失守，青州回到東晉手中。"
+    detail: "《資治通鑑》卷115，409 四月發建康，六月過大峴、破臨朐，410 二月丁亥廣固陷，南燕終結。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.moling, cn.jingkou, cn.guangling-city, cn.huaiyin, cn.xiapi, cn.tan], start: "409-04", end: "409-06"}
+      - {polity: cn.jin, kind: march, path: [cn.tan, cn.daxian, cn.linqu, cn.guanggu], start: "409-06", end: "409-06"}
+    sources: [宋書·武帝紀上, 晉書·慕容超載記, 資治通鑑·卷115]
+    status: draft
+
+  - id: cn.409-western-qin-restored
+    type: founding
+    title: "乞伏乾歸重新建立西秦"
+    start: "409-07"
+    place: cn.yuanchuan
+    importance: 2
+    sides:
+      - {polity: cn.qi-fu, leaders: [乞伏乾歸]}
+      - {polity: cn.yao-chang, leaders: [姚興]}
+    kid: "西秦一度被後秦兼併。幾年後，乞伏乾歸回到原來的據點，再把西秦的官署和軍隊組織起來。"
+    detail: "《資治通鑑》卷115，七月乾歸復稱秦王，改更始。400 年西秦敗降後秦，409 年復國。"
+    sources: [晉書·乞伏乾歸載記, 資治通鑑·卷115]
+    status: draft
+
+  - id: cn.410-lu-xun-presses-jiankang
+    type: battle
+    title: "盧循沿長江逼近建康"
+    start: "410-03"
+    end: "410-12"
+    place: cn.leichi
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 劉毅]}
+      - {polity: cn.sun-en, leaders: [盧循, 徐道覆]}
+    winner: cn.jin
+    kid: "劉裕北伐時，盧循從嶺南帶兵北上，一度逼近建康。劉裕趕回來守城，後來在雷池打退了他的船隊。"
+    detail: "《資治通鑑》卷115，三月何無忌敗於豫章，五月劉毅敗、盧循至淮口，十二月雷池之戰。"
+    routes:
+      - {polity: cn.sun-en, kind: march, path: [cn.panyu, cn.shaoguan, cn.dayu-pass], start: "410-03", end: "410-03"}
+      - {polity: cn.sun-en, kind: naval, path: [[114.35, 25.45], cn.nanchang, cn.chaisang], start: "410-03", end: "410-05"}
+      - {polity: cn.sun-en, kind: naval, path: [cn.chaisang, cn.niuzhu, cn.shitou], start: "410-05", end: "410-05"}
+      - {polity: cn.jin, kind: naval, path: [cn.shitou, cn.niuzhu, cn.leichi], start: "410-10", end: "410-12"}
+    sources: [宋書·武帝紀中, 晉書·孫恩傳, 資治通鑑·卷115]
+    status: draft
+
+  - id: cn.411-du-defeats-lu-xun
+    type: battle
+    title: "杜慧度在交州打退盧循"
+    start: "411-06"
+    place: cn.longbian
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [杜慧度]}
+      - {polity: cn.sun-en, leaders: [盧循]}
+    winner: cn.jin
+    kid: "盧循在長江失利後逃往交州。杜慧度帶兵守住龍編一帶，盧循的隊伍從此散了。"
+    detail: "《資治通鑑》卷116，四月於石碕敗盧循，六月再戰於龍編南津，盧循死。"
+    routes:
+      - {polity: cn.sun-en, kind: naval, path: [cn.panyu, cn.hepu-city, [107.12, 21.1], cn.longbian], start: "411-06", end: "411-06"}
+    sources: [宋書·杜慧度傳, 晉書·孫恩傳, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.413-tongwan-city-built
+    type: politics
+    title: "夏在河套南邊興建統萬城"
+    start: "413-03"
+    place: cn.tongwan
+    importance: 2
+    sides:
+      - {polity: cn.helian-bobo, leaders: [赫連勃勃, 叱干阿利]}
+    kid: "赫連勃勃在沙地和河谷交會處築城，取名統萬城。遺址今天還看得到城牆。"
+    detail: "《資治通鑑》卷116，三月命叱干阿利築城，以統萬為名。《載記》記徵發人力之多。"
+    sources: [晉書·赫連勃勃載記, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.413-jin-ends-western-shu
+    type: battle
+    title: "朱齡石換路進蜀，拿下成都"
+    start: "413-06"
+    end: "413-07"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [朱齡石, 臧熹]}
+      - {polity: cn.qiao-zong, leaders: [譙縱, 譙道福]}
+    winner: cn.jin
+    kid: "譙縱把重兵放在一條水路上。朱齡石分兵改走另一條，越過平模後進到成都，西蜀結束。"
+    detail: "《資治通鑑》卷116，六月至白帝，讀劉裕分兵書；七月破平模、成都失守。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.yongan, cn.jiangzhou, cn.jiangyang-jin, cn.pengmo], start: "413-06", end: "413-07"}
+      - {polity: cn.jin, kind: march, path: [cn.pengmo, cn.chengdu], start: "413-07", end: "413-07"}
+      - {polity: cn.jin, kind: march, path: [cn.jiangzhou, [105.58, 30.17], cn.fu-yi], start: "413-06", end: "413-07"}
+    sources: [宋書·朱齡石傳, 晉書·安帝紀, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.414-western-qin-ends-southern-liang
+    type: siege
+    title: "西秦攻下樂都，南涼結束"
+    start: "414-05"
+    end: "414-06"
+    place: cn.ledu
+    importance: 2
+    sides:
+      - {polity: cn.qi-fu, leaders: [乞伏熾磐]}
+      - {polity: cn.tu-fa, leaders: [禿髮傉檀, 禿髮虎台]}
+    winner: cn.qi-fu
+    kid: "南涼的國君帶兵出遠門時，西秦攻進樂都。失去都城後，南涼國君只好投降。"
+    detail: "《資治通鑑》卷116，五月西秦攻克樂都，六月傉檀歸西秦。"
+    routes:
+      - {polity: cn.qi-fu, kind: march, path: [cn.fuhan, [102.43, 35.95], cn.ledu], start: "414-05", end: "414-06"}
+    sources: [晉書·禿髮傉檀載記, 晉書·乞伏熾磐載記, 資治通鑑·卷116]
+    status: draft
+
+  - id: cn.416-liu-yu-recaptures-luoyang
+    type: siege
+    title: "劉裕兵分幾路，晉軍再入洛陽"
+    start: "416-08"
+    end: "416-10"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 檀道濟, 王鎮惡]}
+      - {polity: cn.yao-chang, leaders: [姚洸, 趙玄]}
+    winner: cn.jin
+    kid: "劉裕帶兵北上。檀道濟等先接近洛陽，守城的姚洸投降，晉軍再一次回到舊都。"
+    detail: "《資治通鑑》卷117，八月出兵，十月檀道濟入洛陽、姚洸降；隨後派人守五陵。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.pengcheng, cn.qiao, cn.xu, cn.xingyang, cn.luoyang], start: "416-08", end: "416-10"}
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.wan, cn.yiyang-hongnong, cn.luoyang], start: "416-08", end: "416-10"}
+    sources: [宋書·武帝紀中, 晉書·姚泓載記, 資治通鑑·卷117]
+    status: draft
+
+  - id: cn.417-jin-takes-changan
+    type: siege
+    title: "劉裕的軍隊收復長安，後秦結束"
+    start: "417-07"
+    end: "417-08"
+    place: cn.changan
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 王鎮惡, 沈田子]}
+      - {polity: cn.yao-chang, leaders: [姚泓, 姚紹]}
+    winner: cn.jin
+    kid: "晉軍先打到潼關，又沿渭水接近長安。王鎮惡率軍進城，姚泓投降，後秦結束。"
+    detail: "《資治通鑑》卷118，七月晉軍進陝、沈田子入武關，八月劉裕至潼關、王鎮惡由渭水入長安，姚泓降。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.mengjin, [111.2, 34.82], cn.tongguan, cn.weikou, cn.changan], start: "417-08", end: "417-08"}
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.wuguan, cn.lantian-qin, cn.changan], start: "417-07", end: "417-08"}
+    sources: [宋書·武帝紀中, 晉書·姚泓載記, 資治通鑑·卷118]
+    status: draft
+
+  - id: cn.418-xia-takes-changan
+    type: battle
+    title: "劉裕南歸後，夏軍拿下長安"
+    start: "418-11"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.helian-bobo, leaders: [赫連勃勃, 赫連璝]}
+      - {polity: cn.jin, leaders: [劉義真, 傅弘之]}
+    winner: cn.helian-bobo
+    kid: "劉裕留下年幼的劉義真守長安。守軍內部起了爭執，最後撤走，夏軍接管了這座城。"
+    detail: "《資治通鑑》卷118，十一月朱齡石、劉義真相繼撤走，赫連勃勃入長安；前一年十二月劉裕已回東。"
+    routes:
+      - {polity: cn.helian-bobo, kind: march, path: [cn.tongwan, [108.54, 36.44], cn.xinping, cn.jingyang-jin, cn.changan], start: "418-11", end: "418-11"}
+      - {polity: cn.jin, kind: retreat, path: [cn.changan, cn.lantian-qin, cn.wuguan], start: "418-11", end: "418-11"}
+    sources: [宋書·武帝紀中, 晉書·赫連勃勃載記, 資治通鑑·卷118]
+    status: draft
+
+  - id: cn.418-gong-emperor-succeeds
+    type: succession
+    title: "司馬德文成為東晉最後一位皇帝"
+    start: "418-12"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬德文, 司馬德宗]}
+    kid: "晉安帝去世後，弟弟司馬德文即位。大部分軍政決定已由劉裕和支持他的官員處理。"
+    detail: "《資治通鑑》卷118，十二月安帝死、琅邪王德文即位。《通鑑》記劉裕使王韶之弒安帝；元熙從翌年正月起。"
+    sources: [晉書·恭帝紀, 資治通鑑·卷118]
+    status: draft
+
+  - id: cn.419-liu-yu-king-of-song
+    type: politics
+    title: "劉裕受封宋王"
+    start: "419-07"
+    place: cn.pengcheng
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [劉裕, 司馬德文]}
+    kid: "劉裕先受封宋公，後來又進為宋王。這時東晉皇帝仍在建康，劉裕的軍政權力已經很大。"
+    detail: "《資治通鑑》卷118，七月劉裕受宋王位；此前為宋公。"
+    sources: [宋書·武帝紀中, 晉書·恭帝紀, 資治通鑑·卷118]
+    status: draft
+
+  - id: cn.420-liu-yu-founds-song
+    type: founding
+    title: "劉裕稱帝，東晉進入劉宋"
+    start: "420-06"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.liu-yu-song, leaders: [劉裕]}
+      - {polity: cn.jin, leaders: [司馬德文]}
+    kid: "晉恭帝交出皇位，劉裕在建康城南稱帝，建立宋。歷史上常叫它「劉宋」，和幾百年後的宋朝分開。"
+    detail: "《資治通鑑》卷119，六月甲子恭帝退位，丁卯劉裕於南郊即位、改元永初。以丁卯當月作南北朝接點。"
+    sources: [宋書·武帝紀下, 晉書·恭帝紀, 資治通鑑·卷119]
+    status: draft

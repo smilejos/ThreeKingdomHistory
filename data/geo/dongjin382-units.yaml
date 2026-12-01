@@ -1,0 +1,249 @@
+# 譚其驤主編《中國歷史地圖集》第四冊，太元七年（382）：全圖 3–4、東晉 5–6、前秦 11–12。
+# 東晉、前秦圖幅读取郡治與實土位置，跨期政權參照 327、366、395、409 年圖及《晉書》《宋書·州郡志》。
+# 北圖只選畫郡治，圖格採治所與近鄰古縣近似，不等同譚圖或當年完整行政清冊。僑郡置於實土格的沿革。
+# zhou 為查找地望的區域；跨期時無法一律用同一個政權的州界。
+unit_set: dongjin382
+map:
+  projection: {parallels: [23, 42], center: 108}
+  units_bbox: [87.5, 14.6, 129.5, 45.5]
+  units_lat: 32
+  base_bbox: [71, 2, 151, 57]
+  relief_bbox: [71, 2, 151, 57]
+  view: [88, 15, 129.5, 45]
+zhou_bbox:
+  司洛: [110, 32, 116.5, 36]
+  河北: [113, 35.5, 119.2, 39.8]
+  青兗: [114.5, 33.5, 123.3, 38.5]
+  豫州: [112.2, 30.5, 118.5, 35.9]
+  幽州: [113, 38, 120.8, 42.1]
+  平營: [118.5, 37, 128.8, 44.2]
+  并州: [109.7, 35, 114.8, 41.1]
+  朔方: [106.3, 37, 114.2, 42]
+  雍州: [105.6, 33.3, 110.6, 38.5]
+  河涼: [88.8, 34.3, 105.8, 43.2]
+  秦州: [102.9, 32, 108, 36.4]
+  梁益: [101, 27.1, 110.2, 34]
+  寧州: [97, 22, 106.8, 29.6]
+  徐州: [116, 31.4, 121.9, 36.1]
+  荊州: [108, 27.8, 115, 34.2]
+  湘州: [109, 24, 115.1, 30.4]
+  江州: [112.6, 24, 120.9, 31.6]
+  揚州: [115.3, 26.7, 122.8, 34.1]
+  交州: [104.4, 15.1, 110.2, 23.5]
+  廣州: [107.6, 19.5, 117.8, 26.5]
+units:
+  # ── 司洛 ──
+  - {id: dongjin382.henan, name: 河南郡, zhou: 司洛, seat: 洛陽|雒陽, anchors: [河南, 緱氏, 陽翟]}
+  - {id: dongjin382.xingyang, name: 滎陽郡, zhou: 司洛, seat: 滎陽, anchors: [京, 苑陵, 開封]}
+  - {id: dongjin382.hongnong, name: 弘農郡, zhou: 司洛, seat: 弘農, anchors: [湖, 宜陽, 華陰]}
+  - {id: dongjin382.shangluo, name: 上洛郡, zhou: 司洛, seat: 上洛|上雒, anchors: [商, 盧氏]}
+  - {id: dongjin382.ji, name: 汲郡, zhou: 司洛, seat: 汲, anchors: [朝歌, 林慮|隆慮, 修武]}
+  - {id: dongjin382.henei, name: 河內郡, zhou: 司洛, seat: 野王, anchors: [懷, 軹, 溫]}
+  # ── 河北 ──
+  - {id: dongjin382.guangping, name: 廣平郡, zhou: 河北, seat: 邯鄲, anchors: [廣平, 南和, 平恩]}
+  - {id: dongjin382.yangping, name: 陽平郡, zhou: 河北, seat: 元城, anchors: [館陶, 東武陽, 樂平]}
+  - {id: dongjin382.wei, name: 魏郡, zhou: 河北, seat: 鄴, anchors: [斥丘, 蕩陰, 黎陽]}
+  - {id: dongjin382.dunqiu, name: 頓丘郡, zhou: 河北, seat: 頓丘, anchors: [繁陽, 陰安, 衛]}
+  - {id: dongjin382.zhao, name: 襄國郡, zhou: 河北, seat: 襄國, anchors: [房子, 中丘, 下曲陽], aliases: [{name: 趙國, note: "前段舊名，襄國為後趙都及前秦郡治"}]}
+  - {id: dongjin382.julu, name: 鉅鹿郡, zhou: 河北, seat: 鉅鹿, anchors: [廮陶|癭陶]}
+  - {id: dongjin382.anping, name: 長樂郡, zhou: 河北, seat: 信都, anchors: [下博, 觀津, 廣宗], aliases: [{name: 安平國, note: "信都同地"}]}
+  - {id: dongjin382.pingyuan, name: 平原郡, zhou: 河北, seat: 平原, anchors: [高唐, 安德, 鬲]}
+  - {id: dongjin382.leling, name: 樂陵郡, zhou: 河北, seat: 樂陵, anchors: [厭次, 漯沃, 新樂]}
+  - {id: dongjin382.bohai, name: 勃海郡, zhou: 河北, seat: 南皮, anchors: [東光, 重合, 阜城]}
+  - {id: dongjin382.zhangwu, name: 章武郡, zhou: 河北, seat: 章武, anchors: [東平舒, 文安, 束州]}
+  - {id: dongjin382.hejian, name: 河間郡, zhou: 河北, seat: 樂城, anchors: [武垣, 易城, 成平]}
+  - {id: dongjin382.gaoyang, name: 高陽郡, zhou: 河北, seat: 高陽, anchors: [博陸, 北新城, 蠡吾]}
+  - {id: dongjin382.boling, name: 博陵郡, zhou: 河北, seat: 安平, anchors: [饒陽, 南深澤, 安國]}
+  - {id: dongjin382.qinghe, name: 清河郡, zhou: 河北, seat: 清河, anchors: [東武城, 貝丘, 鄃]}
+  - {id: dongjin382.zhongshan, name: 中山郡, zhou: 河北, seat: 盧奴, anchors: [魏昌, 蒲陰, 北平]}
+  - {id: dongjin382.changshan, name: 常山郡, zhou: 河北, seat: 元氏, anchors: [真定, 蒲吾, 九門]}
+  # ── 青兗 ──
+  - {id: dongjin382.chenliu, name: 陳留郡, zhou: 青兗, seat: 浚儀, anchors: [小黃, 長垣, 襄邑]}
+  - {id: dongjin382.puyang, name: 濮陽郡, zhou: 青兗, seat: 鄄城, anchors: [濮陽, 廩丘, 白馬]}
+  - {id: dongjin382.jiyin, name: 濟陰郡, zhou: 青兗, seat: 定陶, anchors: [乘氏, 成武, 城陽]}
+  - {id: dongjin382.gaoping, name: 高平郡, zhou: 青兗, seat: 昌邑, anchors: [鉅野, 金鄉, 南平陽]}
+  - {id: dongjin382.rencheng, name: 任城郡, zhou: 青兗, seat: 任城, anchors: [亢父, 樊]}
+  - {id: dongjin382.dongping, name: 東平郡, zhou: 青兗, seat: 須昌, anchors: [壽張, 無鹽, 東平陸]}
+  - {id: dongjin382.jibei, name: 濟北郡, zhou: 青兗, seat: 盧, anchors: [臨邑, 穀城, 蛇丘]}
+  - {id: dongjin382.taishan, name: 泰山郡, zhou: 青兗, seat: 奉高, anchors: [博, 新泰, 鉅平]}
+  - {id: dongjin382.lu, name: 魯郡, zhou: 青兗, seat: 魯, anchors: [汶陽, 鄒|騶, 薛]}
+  - {id: dongjin382.qi, name: 齊郡, zhou: 青兗, seat: 臨淄, anchors: [西安, 廣饒, 昌國]}
+  - {id: dongjin382.jinan, name: 濟南郡, zhou: 青兗, seat: 歷城, anchors: [東平陵|平陵, 祝阿, 著]}
+  - {id: dongjin382.lean, name: 樂安郡, zhou: 青兗, seat: 博昌, anchors: [高苑, 蓼城, 東朝陽]}
+  - {id: dongjin382.chengyang, name: 東莞郡（莒）, zhou: 青兗, seat: 莒, anchors: [姑幕, 高密, 昌安], aliases: [{name: 城陽郡, note: "莒城一帶"}]}
+  - {id: dongjin382.donglai, name: 東萊郡, zhou: 青兗, seat: 掖, anchors: [當利, 曲城, 惤]}
+  - {id: dongjin382.changguang, name: 長廣郡, zhou: 青兗, seat: 不其, anchors: [長廣, 挺]}
+  - {id: dongjin382.dongguan, name: 東安郡, zhou: 青兗, seat: 東莞, anchors: [朱虛, 蓋, 廣], aliases: [{name: 東莞郡舊格, note: "畫入東安，北鄰莒城另格"}]}
+  # ── 豫州 ──
+  - {id: dongjin382.yingchuan, name: 潁川郡, zhou: 豫州, seat: 許昌|許, anchors: [長社, 郾, 新汲]}
+  - {id: dongjin382.runan, name: 汝南郡, zhou: 豫州, seat: 新息, anchors: [上蔡, 慎陽, 西平]}
+  - {id: dongjin382.xiangcheng, name: 襄城郡, zhou: 豫州, seat: 襄城, anchors: [繁昌, 定陵, 舞陽]}
+  - {id: dongjin382.ruyin, name: 汝陰郡, zhou: 豫州, seat: 汝陰|女陰, anchors: [原鹿, 固始, 鮦陽]}
+  - {id: dongjin382.liang, name: 梁郡, zhou: 豫州, seat: 睢陽, anchors: [虞, 穀熟, 苦]}
+  - {id: dongjin382.pei, name: 沛郡, zhou: 豫州, seat: 相, anchors: [沛, 杼秋, 蕭]}
+  - {id: dongjin382.qiao, name: 譙郡, zhou: 豫州, seat: 譙, anchors: [城父, 龍亢, 銍]}
+  - {id: dongjin382.yiyang, name: 弋陽郡, zhou: 豫州, seat: 弋陽, anchors: [期思]}
+  - {id: dongjin382.anfeng, name: 安豐郡, zhou: 豫州, seat: 蓼, anchors: [安風, 安豐, 松滋]}
+  - {id: dongjin382.xincai, name: 新蔡郡, zhou: 豫州, seat: 新蔡, anchors: [褒信]}
+  - {id: dongjin382.nantun, name: 南頓郡, zhou: 豫州, seat: 南頓, anchors: [汝陽]}
+  - {id: dongjin382.chen, name: 陳郡, zhou: 豫州, seat: 陳, anchors: [陽夏, 項]}
+  # ── 幽州 ──
+  - {id: dongjin382.fanyang, name: 范陽郡, zhou: 幽州, seat: 涿, anchors: [良鄉, 故安, 容城]}
+  - {id: dongjin382.yan, name: 廣陽郡, zhou: 幽州, seat: 薊, anchors: [安次, 安樂, 狐奴]}
+  - {id: dongjin382.beiping, name: 北平郡, zhou: 幽州, seat: 徐無, anchors: [土垠, 俊靡, 無終]}
+  - {id: dongjin382.shanggu, name: 上谷郡, zhou: 幽州, seat: 沮陽, anchors: [居庸]}
+  - {id: dongjin382.guangning, name: 廣寧郡, zhou: 幽州, seat: 下洛, anchors: [潘, 涿鹿]}
+  - {id: dongjin382.dai, name: 代郡, zhou: 幽州, seat: 代, anchors: [廣昌, 平舒, 當城]}
+  - {id: dongjin382.liaoxi, name: 遼西郡, zhou: 幽州, seat: 陽樂, anchors: [肥如, 海陽]}
+  # ── 平營 ──
+  - {id: dongjin382.changli, name: 昌黎郡, zhou: 平營, seat: 龍城|柳城, anchors: [昌黎, 賓徒], frontier: true}
+  - {id: dongjin382.liaodong, name: 遼東郡, zhou: 平營, seat: 襄平, anchors: [汶, 安市, 新昌]}
+  - {id: dongjin382.lelang, name: 樂浪郡, zhou: 平營, seat: 朝鮮, anchors: [屯有, 渾彌, 遂城], frontier: true}
+  - {id: dongjin382.xuantu, name: 玄菟郡, zhou: 平營, seat: 高句麗|高句驪, anchors: [望平, 高顯], frontier: true}
+  - {id: dongjin382.daifang, name: 帶方郡, zhou: 平營, seat: 帶方, anchors: [列口, 含資, 海冥], frontier: true}
+  # ── 并州 ──
+  - {id: dongjin382.taiyuan, name: 太原郡, zhou: 并州, seat: 晉陽, anchors: [陽曲, 大陵, 鄔]}
+  - {id: dongjin382.shangdang, name: 上黨郡, zhou: 并州, seat: 潞, anchors: [屯留, 高都, 武鄉]}
+  - {id: dongjin382.xihe, name: 西河郡, zhou: 并州, seat: 離石, anchors: [隰城|隰成, 中陽, 介休]}
+  - {id: dongjin382.leping, name: 樂平郡, zhou: 并州, seat: 沾, anchors: [上艾, 轑陽, 樂平]}
+  - {id: dongjin382.yanmen, name: 雁門郡, zhou: 并州, seat: 廣武, anchors: [崞, 葰人, 馬邑]}
+  - {id: dongjin382.xinxing, name: 新興郡, zhou: 并州, seat: 九原, anchors: [定襄, 雲中]}
+  - {id: dongjin382.pingyang, name: 平陽郡, zhou: 并州, seat: 平陽, anchors: [端氏, 絳邑, 皮氏]}
+  - {id: dongjin382.hedong, name: 河東郡, zhou: 并州, seat: 安邑, anchors: [聞喜, 猗氏, 蒲阪|蒲坂]}
+  # ── 朔方 ──
+  - {id: dongjin382.daijun, name: 代地盛樂, zhou: 朔方, seat: 盛樂, frontier: true, aliases: [{name: 代郡, note: "代國北部的實地據點，西晉以代郡近似"}]}
+  - {id: dongjin382.wuyuan, name: 五原郡, zhou: 朔方, seat: 九原, frontier: true}
+  - {id: dongjin382.shuofang, name: 朔方郡, zhou: 朔方, seat: 臨河, frontier: true}
+  - {id: dongjin382.xia, name: 大夏郡, zhou: 朔方, seat: 統萬城, frontier: true}
+  # ── 雍州 ──
+  - {id: dongjin382.jingzhao, name: 京兆郡, zhou: 雍州, seat: 長安, anchors: [高陸, 鄭]}
+  - {id: dongjin382.fengyi, name: 馮翊郡, zhou: 雍州, seat: 臨晉, anchors: [下邽, 粟邑, 夏陽]}
+  - {id: dongjin382.fufeng, name: 扶風郡, zhou: 雍州, seat: 郿, anchors: [池陽, 汧, 美陽]}
+  - {id: dongjin382.anding, name: 安定郡, zhou: 雍州, seat: 臨涇, anchors: [朝那, 鶉觚, 陰密]}
+  - {id: dongjin382.beidi, name: 北地郡, zhou: 雍州, seat: 泥陽, anchors: [富平]}
+  - {id: dongjin382.shiping, name: 始平郡, zhou: 雍州, seat: 槐里, anchors: [始平, 武功, 鄠]}
+  - {id: dongjin382.xinping, name: 新平郡, zhou: 雍州, seat: 漆}
+  # ── 河涼 ──
+  - {id: dongjin382.jincheng, name: 金城郡, zhou: 河涼, seat: 金城, anchors: [榆中, 允街, 白土, 浩亹]}
+  - {id: dongjin382.xiping, name: 西平郡, zhou: 河涼, seat: 西都, anchors: [臨羌, 長寧, 安夷]}
+  - {id: dongjin382.wuwei, name: 武威郡, zhou: 河涼, seat: 姑臧, anchors: [宣威, 倉松, 顯美, 番和]}
+  - {id: dongjin382.zhangye, name: 張掖郡, zhou: 河涼, seat: 觻得, anchors: [永平, 臨澤]}
+  - {id: dongjin382.xijun, name: 西郡, zhou: 河涼, seat: 日勒, anchors: [刪丹, 仙提]}
+  - {id: dongjin382.jiuquan, name: 酒泉郡, zhou: 河涼, seat: 福祿|祿福, anchors: [會水, 騂馬, 延壽, 沙頭]}
+  - {id: dongjin382.dunhuang, name: 敦煌郡, zhou: 河涼, seat: 敦煌, anchors: [龍勒, 陽關, 效穀|效谷, 新鄉], frontier: true}
+  - {id: dongjin382.xihai, name: 西海郡, zhou: 河涼, seat: 居延, frontier: true}
+  - {id: dongjin382.gaochang, name: 高昌郡, zhou: 河涼, seat: 高昌, frontier: true}
+  - {id: dongjin382.jincang, name: 晉昌郡, zhou: 河涼, seat: 冥安, anchors: [廣至, 宜禾]}
+  - {id: dongjin382.jiankangwest, name: 建康郡（河西）, zhou: 河涼, seat: 樂涫, anchors: [表氏|表是]}
+  - {id: dongjin382.wushi, name: 武始郡, zhou: 河涼, seat: 狄道, anchors: [臨洮]}
+  # ── 秦州 ──
+  - {id: dongjin382.longxi, name: 隴西郡, zhou: 秦州, seat: 襄武, anchors: [首陽]}
+  - {id: dongjin382.nanan, name: 南安郡, zhou: 秦州, seat: 獂道|豲道, anchors: [新興]}
+  - {id: dongjin382.tianshui, name: 天水郡, zhou: 秦州, seat: 上邽, anchors: [冀, 顯新, 成紀]}
+  - {id: dongjin382.lueyang, name: 略陽郡, zhou: 秦州, seat: 臨渭, anchors: [平襄, 略陽, 清水]}
+  - {id: dongjin382.wudu, name: 武都郡, zhou: 秦州, seat: 下辯|下辨, anchors: [河池, 武都, 故道]}
+  - {id: dongjin382.yinping, name: 陰平郡, zhou: 秦州, seat: 陰平, anchors: [平武|平廣], frontier: true}
+  - {id: dongjin382.xilong, name: 金城枹罕地, zhou: 秦州, seat: 枹罕, aliases: [{name: 金城郡南部, note: "西秦先後在勇士、苑川、枹罕建都。以枹罕附近河谷表示金城郡南部。"}]}
+  - {id: dongjin382.qiuchi, name: 仇池郡地, zhou: 秦州, seat: 仇池山, frontier: true, aliases: [{name: 武都郡南部, note: "隴南山地和武都郡長期分治，仇池另格"}]}
+  # ── 梁益 ──
+  - {id: dongjin382.hanzhong, name: 漢中郡, zhou: 梁益, seat: 南鄭, anchors: [褒中, 沔陽, 西鄉, 興道]}
+  - {id: dongjin382.zitong, name: 梓潼郡, zhou: 梁益, seat: 涪城|涪, anchors: [梓潼, 漢德]}
+  - {id: dongjin382.guanghan, name: 廣漢郡, zhou: 梁益, seat: 廣漢, anchors: [德陽, 五城, 新都, 什方|什邡]}
+  - {id: dongjin382.fuling, name: 涪陵郡, zhou: 梁益, seat: 涪陵, anchors: [漢復, 漢平, 漢葭]}
+  - {id: dongjin382.ba, name: 巴郡, zhou: 梁益, seat: 江州, anchors: [墊江, 臨江, 枳]}
+  - {id: dongjin382.baxi, name: 巴西郡, zhou: 梁益, seat: 閬中, anchors: [西充國, 南充國, 漢昌, 安漢]}
+  - {id: dongjin382.badong, name: 巴東郡, zhou: 梁益, seat: 白帝|魚復, anchors: [魚復, 朐䏰, 南浦]}
+  - {id: dongjin382.shu, name: 蜀郡, zhou: 梁益, seat: 成都, anchors: [廣都, 繁, 臨邛, 郫]}
+  - {id: dongjin382.qianwei, name: 犍為郡, zhou: 梁益, seat: 武陽, anchors: [南安, 僰道, 資中, 牛鞞]}
+  - {id: dongjin382.wenshan, name: 汶山郡, zhou: 梁益, seat: 汶山|汶江, anchors: [都安, 平康, 蠶陵, 廣柔]}
+  - {id: dongjin382.hanjia, name: 沈黎郡, zhou: 梁益, seat: 漢嘉, anchors: [徙陽, 嚴道, 旄牛], aliases: [{name: 漢嘉郡, note: "西晉舊名，成漢分設漢嘉、沈黎一帶以此格代表"}]}
+  - {id: dongjin382.jiangyang, name: 江陽郡, zhou: 梁益, seat: 江陽, anchors: [符, 漢安]}
+  - {id: dongjin382.yuexi, name: 越嶲郡, zhou: 梁益, seat: 邛都, anchors: [會無, 卑水, 定苲|定莋, 臺登]}
+  - {id: dongjin382.yichang, name: 漢壽地, zhou: 梁益, seat: 晉壽|漢壽, anchors: [白水], aliases: [{name: 梓潼郡北部, note: "東晉後期分晉壽郡，前秦圖仍屬梓潼郡"}]}
+  # ── 寧州 ──
+  - {id: dongjin382.yunnan, name: 雲南郡, zhou: 寧州, seat: 雲南, anchors: [梇棟, 姑復, 邪龍, 遂久]}
+  - {id: dongjin382.xinggu, name: 興古郡, zhou: 寧州, seat: 律高, anchors: [句町, 宛溫, 漏臥, 漢興]}
+  - {id: dongjin382.jianning, name: 建寧郡, zhou: 寧州, seat: 味, anchors: [雙柏]}
+  - {id: dongjin382.yongchang, name: 永昌郡, zhou: 寧州, seat: 永壽|不韋, anchors: [不韋, 比蘇, 哀牢, 博南], frontier: true}
+  - {id: dongjin382.zhuti, name: 朱提郡, zhou: 寧州, seat: 朱提, anchors: [南廣, 漢陽, 堂狼]}
+  - {id: dongjin382.zangke, name: 牂柯郡, zhou: 寧州, seat: 萬壽, anchors: [且蘭, 平夷]}
+  - {id: dongjin382.jinning, name: 晉寧郡, zhou: 寧州, seat: 滇池, anchors: [俞元, 連然, 穀昌]}
+  - {id: dongjin382.yelang, name: 夜郎郡, zhou: 寧州, seat: 夜郎}
+  # ── 徐州 ──
+  - {id: dongjin382.pengcheng, name: 彭城郡, zhou: 徐州, seat: 彭城, anchors: [留, 武原, 梧]}
+  - {id: dongjin382.xiapi, name: 下邳郡, zhou: 徐州, seat: 下邳, anchors: [淩|凌, 夏丘, 僮]}
+  - {id: dongjin382.donghai, name: 東海郡, zhou: 徐州, seat: 郯, anchors: [祝其, 厚丘, 戚]}
+  - {id: dongjin382.langya, name: 琅邪郡, zhou: 徐州, seat: 開陽, anchors: [臨沂, 華, 蒙陰]}
+  - {id: dongjin382.guangling, name: 廣陵郡, zhou: 徐州, seat: 廣陵, anchors: [淮陰, 海陵, 江都], aliases: [{name: 南兗州, note: "後期州治廣陵，地理郡格沿用廣陵"}]}
+  - {id: dongjin382.linhuai, name: 臨淮郡, zhou: 徐州, seat: 盱眙, anchors: [東陽, 司吾, 徐], aliases: [{name: 淮陵郡, note: "盱眙和淮泗地帶官治多次更改"}]}
+  # ── 荊州 ──
+  - {id: dongjin382.jiangxia, name: 江夏郡, zhou: 荊州, seat: 安陸, anchors: [鄳]}
+  - {id: dongjin382.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [編, 枝江, 石首], aliases: [{name: 南平郡僑治, note: "江陵附近分合多次"}]}
+  - {id: dongjin382.xiangyang, name: 襄陽郡, zhou: 荊州, seat: 襄陽, anchors: [宜城, 臨沮, 山都], aliases: [{name: 南雍州, note: "南渡戶口與土著州郡交錯"}]}
+  - {id: dongjin382.nanyang, name: 南陽郡, zhou: 荊州, seat: 宛, anchors: [西鄂, 堵陽, 酈]}
+  - {id: dongjin382.shunyang, name: 順陽郡, zhou: 荊州, seat: 酇, anchors: [順陽, 武當, 析]}
+  - {id: dongjin382.yiyang-n, name: 新野郡, zhou: 荊州, seat: 新野, anchors: [穰, 棘陽], aliases: [{name: 義陽郡西部, note: "前段治所新野，同一地理格"}]}
+  - {id: dongjin382.xincheng, name: 新城郡, zhou: 荊州, seat: 房陵, anchors: [綏陽, 昌魏, 沶鄉]}
+  - {id: dongjin382.weixing, name: 魏興郡, zhou: 荊州, seat: 西城, anchors: [安康, 錫]}
+  - {id: dongjin382.shangyong, name: 上庸郡, zhou: 荊州, seat: 上庸, anchors: [安富, 上廉, 微陽]}
+  - {id: dongjin382.jianping, name: 建平郡, zhou: 荊州, seat: 巫, anchors: [北井, 建始, 沙渠]}
+  - {id: dongjin382.yidu, name: 宜都郡, zhou: 荊州, seat: 夷道, anchors: [夷陵, 佷山]}
+  - {id: dongjin382.nanping, name: 南平郡, zhou: 荊州, seat: 江安, anchors: [作唐, 孱陵, 南安]}
+  - {id: dongjin382.wuling, name: 武陵郡, zhou: 荊州, seat: 臨沅, anchors: [龍陽, 黚陽, 遷陵]}
+  - {id: dongjin382.tianmen, name: 天門郡, zhou: 荊州, seat: 澧陽, anchors: [零陽]}
+  - {id: dongjin382.jingling, name: 竟陵郡, zhou: 荊州, seat: 石城, anchors: [竟陵, 雲杜]}
+  - {id: dongjin382.suijun, name: 隨郡, zhou: 荊州, seat: 隨, anchors: [安昌, 平林]}
+  - {id: dongjin382.yijun, name: 義陽郡, zhou: 荊州, seat: 平陽|義陽, anchors: [平春]}
+  - {id: dongjin382.xiyang, name: 西陽郡, zhou: 荊州, seat: 西陽, anchors: [蘄春, 邾], aliases: [{name: 弋陽郡南部, note: 譚圖東晉西陽一格，在長江北岸與武昌相望。}]}
+  # ── 湘州 ──
+  - {id: dongjin382.changsha, name: 長沙郡, zhou: 湘州, seat: 臨湘, anchors: [攸, 劉陽|瀏陽, 巴陵]}
+  - {id: dongjin382.hengyang, name: 衡陽郡, zhou: 湘州, seat: 湘鄉, anchors: [重安, 烝陽, 益陽]}
+  - {id: dongjin382.xiangdong, name: 湘東郡, zhou: 湘州, seat: 酃, anchors: [茶陵|荼陵, 臨烝, 陰山]}
+  - {id: dongjin382.lingling, name: 零陵郡, zhou: 湘州, seat: 泉陵, anchors: [祁陽, 觀陽, 應陽]}
+  - {id: dongjin382.shaoling, name: 邵陵郡, zhou: 湘州, seat: 都梁, anchors: [邵陵, 夫夷, 高平]}
+  - {id: dongjin382.guiyang, name: 桂陽郡, zhou: 湘州, seat: 郴, anchors: [耒陽, 臨武, 南平]}
+  # ── 江州 ──
+  - {id: dongjin382.wuchang, name: 武昌郡, zhou: 江州, seat: 武昌|鄂, anchors: [陽新, 沙羨, 沙陽]}
+  - {id: dongjin382.ancheng, name: 安成郡, zhou: 江州, seat: 平都, anchors: [永新, 萍鄉]}
+  - {id: dongjin382.yuzhang, name: 豫章郡, zhou: 江州, seat: 南昌, anchors: [海昏, 建昌, 新吳]}
+  - {id: dongjin382.linchuan, name: 臨川郡, zhou: 江州, seat: 臨汝, anchors: [南城, 南豐, 宜黃]}
+  - {id: dongjin382.poyang, name: 鄱陽郡, zhou: 江州, seat: 鄱陽|番陽, anchors: [廣晉, 鄡陽, 葛陽]}
+  - {id: dongjin382.luling, name: 廬陵郡, zhou: 江州, seat: 石陽, anchors: [西昌, 東昌, 平固]}
+  - {id: dongjin382.jianan, name: 建安郡, zhou: 江州, seat: 建安, anchors: [吳興, 將樂, 新羅]}
+  - {id: dongjin382.xunyang, name: 尋陽郡, zhou: 江州, seat: 柴桑, anchors: [尋陽]}
+  - {id: dongjin382.jinnan, name: 晉安郡, zhou: 江州, seat: 原豐, anchors: [晉安, 溫麻, 同安]}
+  - {id: dongjin382.nankang, name: 南康郡, zhou: 江州, seat: 贛, anchors: [南康, 雩都]}
+  # ── 揚州 ──
+  - {id: dongjin382.danyang, name: 丹陽郡, zhou: 揚州, seat: 建康|建業|建鄴|秣陵, anchors: [永世, 湖熟], aliases: [{name: 丹陽尹, note: "京城所在，保留丹陽地理郡格"}]}
+  - {id: dongjin382.xuancheng, name: 宣城郡, zhou: 揚州, seat: 宛陵, anchors: [宣城, 涇, 甯國|寧國]}
+  - {id: dongjin382.huainan, name: 淮南郡, zhou: 揚州, seat: 壽春, anchors: [成德, 合肥, 東城], aliases: [{name: 淮南郡舊界, note: "前秦治壽春，東晉歷陽一帶另格"}]}
+  - {id: dongjin382.lujiang, name: 廬江郡, zhou: 揚州, seat: 舒, anchors: [陽泉, 居巢, 六]}
+  - {id: dongjin382.piling, name: 晉陵郡, zhou: 揚州, seat: 毗陵, anchors: [丹徒, 武進, 無錫], aliases: [{name: 毗陵郡, note: "避晉東海王司馬越世子毗名改稱晉陵"}, {name: 南東海郡, note: "京口一帶僑置，後來擴大"}]}
+  - {id: dongjin382.wu, name: 吳郡, zhou: 揚州, seat: 吳, anchors: [嘉興, 富陽, 婁], aliases: [{name: 義興郡, note: "西側別格及吳郡西界近似"}]}
+  - {id: dongjin382.wuxing, name: 吳興郡, zhou: 揚州, seat: 烏程, anchors: [臨安, 於潛, 長城]}
+  - {id: dongjin382.kuaiji, name: 會稽郡, zhou: 揚州, seat: 山陰, anchors: [上虞, 鄮, 諸暨]}
+  - {id: dongjin382.dongyang, name: 東陽郡, zhou: 揚州, seat: 長山, anchors: [永康, 信安, 遂昌]}
+  - {id: dongjin382.xinan, name: 新安郡, zhou: 揚州, seat: 始新, anchors: [遂安, 歙, 黎陽]}
+  - {id: dongjin382.linhai, name: 臨海郡, zhou: 揚州, seat: 章安, anchors: [臨海, 甯海|寧海, 橫陽]}
+  - {id: dongjin382.liyang, name: 歷陽郡, zhou: 揚州, seat: 歷陽, anchors: [全椒, 阜陵, 烏江]}
+  - {id: dongjin382.yixing, name: 義興郡, zhou: 揚州, seat: 陽羨, anchors: [國山]}
+  # ── 交州 ──
+  - {id: dongjin382.hepu, name: 合浦郡, zhou: 交州, seat: 合浦, anchors: [徐聞]}
+  - {id: dongjin382.jiaozhi, name: 交趾郡, zhou: 交州, seat: 龍編, anchors: [苟漏, 西於, 朱鳶, 安定]}
+  - {id: dongjin382.xinchang, name: 新昌郡, zhou: 交州, seat: 麋泠|麊泠, anchors: [嘉甯|嘉寧]}
+  - {id: dongjin382.wuping, name: 武平郡, zhou: 交州, seat: 武甯|武寧, anchors: [武興, 進山]}
+  - {id: dongjin382.jiuzhen, name: 九真郡, zhou: 交州, seat: 胥浦, anchors: [移風, 都龐]}
+  - {id: dongjin382.jiude, name: 九德郡, zhou: 交州, seat: 咸驩, anchors: [九德]}
+  - {id: dongjin382.rinan, name: 日南郡, zhou: 交州, seat: 朱吾, anchors: [盧容, 比景], frontier: true}
+  - {id: dongjin382.linyi, name: 林邑北部, zhou: 交州, seat: 象林, anchors: [西卷], frontier: true}
+  # ── 廣州 ──
+  - {id: dongjin382.nanhai, name: 南海郡, zhou: 廣州, seat: 番禺, anchors: [四會, 博羅, 龍川]}
+  - {id: dongjin382.linhe, name: 臨賀郡, zhou: 廣州, seat: 臨賀, anchors: [謝沐, 封陽, 富川]}
+  - {id: dongjin382.shian, name: 始安郡, zhou: 廣州, seat: 始安, anchors: [平樂, 荔浦]}
+  - {id: dongjin382.shixing, name: 始興郡, zhou: 廣州, seat: 曲江, anchors: [桂陽, 湞陽, 陽山]}
+  - {id: dongjin382.cangwu, name: 蒼梧郡, zhou: 廣州, seat: 廣信, anchors: [端溪, 建陵, 猛陵]}
+  - {id: dongjin382.yulin, name: 鬱林郡, zhou: 廣州, seat: 布山, anchors: [阿林, 領方]}
+  - {id: dongjin382.guilin, name: 桂林郡, zhou: 廣州, seat: 中溜|中留, anchors: [潭中, 龍剛]}
+  - {id: dongjin382.gaoliang, name: 高涼郡, zhou: 廣州, seat: 安寧, anchors: [高涼, 思平]}
+  - {id: dongjin382.gaoxing, name: 高興郡, zhou: 廣州, seat: 廣化, anchors: [莫陽|黃陽]}
+  - {id: dongjin382.ningpu, name: 寧浦郡, zhou: 廣州, seat: 寧浦|甯浦, anchors: [連道|興道, 平山]}

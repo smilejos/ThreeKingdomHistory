@@ -1,0 +1,364 @@
+events:
+  - id: cn.350-ran-min-founds-wei
+    type: founding
+    title: "冉閔在鄴建立魏"
+    start: "350-01"
+    place: cn.ye
+    importance: 1
+    sides:
+      - {polity: cn.ran-min, leaders: [冉閔]}
+      - {polity: cn.shi-le, leaders: [石鑒, 石祗]}
+    kid: "後趙內亂時，冉閔在鄴奪權，建立魏。他下令按族群攻擊百姓，很多居民因此遇害或逃離。"
+    detail: "《資治通鑑》卷98，屠殺命令繫於 349 十一月政變後。350 正月殺石鑒、稱帝改永興，史稱冉魏，與曹魏、北魏各為不同政權。"
+    sources: [晉書·石季龍載記, 資治通鑑·卷98]
+    status: draft
+
+  - id: cn.350-yan-takes-ji
+    type: battle
+    title: "前燕從遼西進入薊城"
+    start: "350-02"
+    end: "350-03"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容儁, 慕容霸]}
+      - {polity: cn.shi-le, leaders: [王午]}
+    winner: cn.murong
+    kid: "後趙內亂時，慕容儁帶兵南下。守薊的王午撤走，前燕進城，朝中原又走近了一步。"
+    detail: "《資治通鑑》卷98，二月燕兵分道出發，三月乙巳慕容儁克薊，王午退保魯口。"
+    routes:
+      - {polity: cn.murong, kind: march, path: [cn.longcheng-yan, cn.lingzhi, cn.lulongsai, cn.ji-yan], start: "350-02", end: "350-03"}
+    sources: [晉書·慕容儁載記, 資治通鑑·卷98]
+    status: draft
+
+  - id: cn.351-former-qin-founding
+    type: founding
+    title: "苻健在關中建立前秦"
+    start: "351-01"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [苻健]}
+    kid: "後趙分裂後，苻健帶部眾進長安。他在城裡建立秦，史書上稱它為前秦。"
+    detail: "《資治通鑑》卷99，正月丙辰稱天王、大單于，改皇始；352 正月再稱帝。"
+    sources: [晉書·苻健載記, 資治通鑑·卷99]
+    status: draft
+
+  - id: cn.352-former-yan-takes-ye
+    type: siege
+    title: "前燕攻入鄴城，冉魏結束"
+    start: "352-04"
+    end: "352-08"
+    place: cn.ye
+    importance: 1
+    sides:
+      - {polity: cn.murong, leaders: [慕容恪, 慕容評]}
+      - {polity: cn.ran-min, leaders: [冉閔, 蔣干]}
+    winner: cn.murong
+    kid: "前燕先在野外打敗冉閔，又圍住鄴城。好幾個月後，城裡有人開門讓前燕軍進城。"
+    detail: "《資治通鑑》卷99，四月冉閔在廉臺被擒及慕容評進圍鄴，八月庚午鄴城開門；十一月慕容儁稱帝。"
+    routes:
+      - {polity: cn.murong, kind: march, path: [cn.ji-yan, cn.zhending, cn.xiangguo, cn.ye], start: "352-04", end: "352-08"}
+      - {polity: cn.ran-min, kind: march, path: [cn.ye, cn.xiangguo, cn.zhending], start: "352-04", end: "352-08"}
+    sources: [晉書·慕容儁載記, 資治通鑑·卷99]
+    status: draft
+
+  - id: cn.353-orchid-pavilion
+    type: story
+    title: "王羲之在蘭亭寫下一篇序"
+    start: "353-03"
+    place: cn.lanting
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [王羲之, 謝安]}
+    kid: "王羲之和朋友在會稽的蘭亭聚會。他們沿著彎彎的小溪坐著、作詩，王羲之替這些詩寫了一篇序。"
+    detail: "〈蘭亭集序〉自題永和九年暮春，為三月。依《王羲之傳》所記蘭亭修禊。"
+    sources: [晉書·王羲之傳, 王羲之·蘭亭集序]
+    status: draft
+
+  - id: cn.353-yin-hao-northern-expedition
+    type: battle
+    title: "殷浩北上，在山桑遇到姚襄"
+    start: "353-10"
+    place: cn.sangsang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [殷浩]}
+      - {polity: cn.yao-xiang, leaders: [姚襄]}
+    winner: cn.yao-xiang
+    kid: "殷浩準備往洛陽走，和同在淮河一帶帶兵的姚襄起了衝突。晉軍在山桑受挫，退回壽春。"
+    detail: "《資治通鑑》卷99，十月殷浩至山桑，姚襄襲之；姚襄當時已有獨立部眾，沿淮移動，未長期更動郡格。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.shouchun, cn.sangsang], start: "353-10", end: "353-10"}
+      - {polity: cn.yao-xiang, kind: raid, path: [[114.96, 32.71], cn.sangsang], start: "353-10", end: "353-10"}
+    sources: [晉書·殷浩傳, 晉書·姚弋仲載記, 資治通鑑·卷99]
+    status: draft
+
+  - id: cn.354-huan-first-northern-expedition
+    type: battle
+    title: "桓溫出武關，打到長安附近"
+    start: "354-02"
+    end: "354-06"
+    place: cn.bashang
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [桓溫, 桓沖, 司馬勳]}
+      - {polity: cn.fu-jian, leaders: [苻健, 苻萇, 苻雄]}
+    winner: cn.fu-jian
+    kid: "桓溫翻過山口，攻到長安城外。前秦軍守住長安，又先把郊外的麥子割走，晉軍缺糧只好退回。"
+    detail: "《資治通鑑》卷99，二月發江陵，四月進灞上，五月白鹿原戰不利，六月退兵。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.jiangling, cn.xiangyang, [110.9, 33.14], cn.wuguan, cn.lantian-qin, cn.bashang], start: "354-02", end: "354-06"}
+      - {polity: cn.jin, kind: march, path: [cn.nanzheng, cn.ziwu-pass, cn.changan], start: "354-02", end: "354-06"}
+      - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.bailuyuan, cn.bashang], start: "354-02", end: "354-06"}
+    sources: [晉書·桓溫傳, 晉書·苻健載記, 資治通鑑·卷99]
+    status: draft
+
+  - id: cn.356-huan-recovers-luoyang
+    type: battle
+    title: "桓溫渡過伊水，收回洛陽"
+    start: "356-08"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [桓溫, 謝尚]}
+      - {polity: cn.yao-xiang, leaders: [姚襄]}
+    winner: cn.jin
+    kid: "姚襄正在圍洛陽，桓溫沿路北上，在伊水打敗他。守城的周成投降後，晉軍進城，也修整了舊皇陵。"
+    detail: "《資治通鑑》卷100，八月桓溫至伊水，破姚襄，周成降。365 年城又失守。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.wan, [112.52, 33.97], cn.luoyang], start: "356-08", end: "356-08"}
+      - {polity: cn.yao-xiang, kind: retreat, path: [cn.luoyang, cn.mengjin, cn.pingyang-hedong], start: "356-08", end: "356-08"}
+    sources: [晉書·桓溫傳, 晉書·穆帝紀, 資治通鑑·卷100]
+    status: draft
+
+  - id: cn.357-fu-jian-rules-qin
+    type: succession
+    title: "苻堅接掌前秦"
+    start: "357-06"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [苻堅, 苻生, 王猛]}
+    kid: "苻堅在長安取代苻生，成為前秦的天王。他重用王猛，整頓官府，讓前秦逐漸強大。"
+    detail: "《資治通鑑》卷100，六月苻堅入宮廢苻生，即天王位，改永興。《苻堅載記》詳任用王猛。"
+    sources: [晉書·苻堅載記上, 資治通鑑·卷100]
+    status: draft
+
+  - id: cn.360-xie-an-takes-office
+    type: story
+    title: "謝安離開山林，出來做官"
+    start: "360-08"
+    place: cn.shanyin
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [謝安, 桓溫]}
+    kid: "謝安在會稽讀書、遊山，幾次婉拒做官。後來他答應到桓溫身邊辦事，這就是「東山再起」故事的背景。"
+    detail: "《資治通鑑》卷101，八月敘謝安赴桓溫任司馬；《世說新語·排調》另有送別時拿「東山」取笑的軼事。"
+    sources: [晉書·謝安傳, 世說新語·排調, 資治通鑑·卷101]
+    status: draft
+
+  - id: cn.364-gengxu-registers
+    type: politics
+    title: "住在哪裡，就在哪裡登記"
+    start: "364-03"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬丕, 桓溫]}
+    kid: "朝廷把旅居江南多年的住戶重新登記。有些僑戶從此按現在住的地區交稅、服役。"
+    detail: "《資治通鑑》卷101，三月庚戌朔大閱戶口、行土斷，故稱庚戌制。各僑郡的分併時間不一。"
+    sources: [晉書·哀帝紀, 宋書·州郡志, 資治通鑑·卷101]
+    status: draft
+
+  - id: cn.365-yan-takes-luoyang
+    type: siege
+    title: "前燕攻下洛陽"
+    start: "365-03"
+    place: cn.jinyong
+    importance: 2
+    sides:
+      - {polity: cn.murong, leaders: [慕容恪, 慕容垂]}
+      - {polity: cn.jin, leaders: [沈勁]}
+    winner: cn.murong
+    kid: "前燕包圍洛陽，晉方守軍援助有限。城被攻下後，洛陽從東晉轉到前燕手中。"
+    detail: "《資治通鑑》卷101，二月圍洛陽，三月攻克，沈勁被俘。"
+    routes:
+      - {polity: cn.murong, kind: march, path: [cn.ye, cn.jixian-wei, cn.hulao, cn.jinyong], start: "365-03", end: "365-03"}
+    sources: [晉書·慕容暐載記, 晉書·沈勁傳, 資治通鑑·卷101]
+    status: draft
+
+  - id: cn.369-fangtou-northern-expedition
+    type: battle
+    title: "枋頭之戰，桓溫北伐受挫"
+    start: "369-04"
+    end: "369-09"
+    place: cn.fangtou
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [桓溫, 袁真, 郗超], team: 1}
+      - {polity: cn.murong, leaders: [慕容垂, 慕容德], team: 2}
+      - {polity: cn.fu-jian, leaders: [苟池, 鄧羌], team: 2}
+    winner: cn.murong
+    kid: "桓溫的船隊到了枋頭，運糧的水路卻走不通。晉軍退走時，前燕的慕容垂追上來，在襄邑擊敗了他。"
+    detail: "《資治通鑑》卷102，四月發姑孰，六月經金鄉與清水，七月至枋頭，九月陸路退至襄邑。《廢帝紀》至枋頭繫九月，取《通鑑》七月；前秦援兵遵同卷八月。"
+    routes:
+      - {polity: cn.jin, kind: naval, path: [cn.gushu, cn.huaiyin, cn.pengcheng, cn.jinxiang, cn.dongwuyang, cn.fangtou], start: "369-04", end: "369-07"}
+      - {polity: cn.jin, kind: retreat, path: [cn.fangtou, cn.yanchang-fank, cn.xiangyi], start: "369-09", end: "369-09"}
+      - {polity: cn.murong, kind: march, path: [cn.ye, cn.fangtou, cn.xiangyi], start: "369-07", end: "369-09"}
+      - {polity: cn.fu-jian, kind: march, path: [cn.luoyang, cn.hulao, cn.xu], start: "369-08", end: "369-09"}
+    sources: [晉書·桓溫傳, 晉書·慕容暐載記, 資治通鑑·卷102]
+    status: draft
+
+  - id: cn.370-wang-meng-ends-yan
+    type: siege
+    title: "王猛越過太行，前秦攻下鄴城"
+    start: "370-06"
+    end: "370-11"
+    place: cn.ye
+    importance: 1
+    sides:
+      - {polity: cn.fu-jian, leaders: [王猛, 苻堅]}
+      - {polity: cn.murong, leaders: [慕容評, 慕容暐]}
+    winner: cn.fu-jian
+    kid: "王猛從山西越過太行山，打敗前燕援軍。苻堅也趕到鄴城，這座都城失守後，前燕結束。"
+    detail: "《資治通鑑》卷102，正月洛陽先降前秦；六月王猛出兵，十月破慕容評、圍鄴，十一月城中開門。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.pubanjin, cn.anyi, cn.huguan, cn.ye], start: "370-06", end: "370-11"}
+      - {polity: cn.fu-jian, kind: march, path: [cn.luoyang, cn.mengjin, cn.jixian-wei, cn.ye], start: "370-06", end: "370-11"}
+    sources: [晉書·苻堅載記上, 晉書·慕容暐載記, 資治通鑑·卷102]
+    status: draft
+
+  - id: cn.371-qin-takes-qiuchi
+    type: battle
+    title: "前秦攻進仇池山地"
+    start: "371-04"
+    place: cn.qiuchi
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [苻雅, 楊安]}
+      - {polity: cn.yang-maosou, leaders: [楊纂]}
+    winner: cn.fu-jian
+    kid: "前秦軍隊進入仇池一帶。武都有人先投降，仇池的楊纂也交出了山上的據點。"
+    detail: "《資治通鑑》卷103，三月前秦發兵，四月楊統降秦、楊纂出降。楊氏之後在 385 年重據仇池。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.shanggui, cn.hechi, cn.qiuchi], start: "371-04", end: "371-04"}
+    sources: [晉書·苻堅載記上, 晉書·氐傳, 資治通鑑·卷103]
+    status: draft
+
+  - id: cn.371-huan-replaces-emperor
+    type: politics
+    title: "桓溫換了東晉皇帝"
+    start: "371-11"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [桓溫, 司馬奕, 司馬昱]}
+    kid: "桓溫掌握大軍，要求皇太后撤換司馬奕。司馬昱接任，成為晉簡文帝。"
+    detail: "《資治通鑑》卷103，十一月太后令廢帝，立會稽王昱，改元咸安。桓溫仍以晉臣身分掌權。"
+    sources: [晉書·廢帝紀, 晉書·簡文帝紀, 資治通鑑·卷103]
+    status: draft
+
+  - id: cn.373-qin-takes-ba-shu
+    type: battle
+    title: "前秦攻取漢中和蜀地"
+    start: "373-09"
+    end: "373-11"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [楊安, 朱肜, 毛當]}
+      - {polity: cn.jin, leaders: [周仲孫, 楊亮]}
+    winner: cn.fu-jian
+    kid: "前秦軍分頭進入漢中和蜀地。守軍陸續撤走，成都也落到前秦手中。"
+    detail: "《資治通鑑》卷103，九月入梁益，十一月梓潼最後失守，周仲孫離成都。《晉書》同年九月先記楊安寇成都。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.qiuchi, cn.yangpingguan, cn.nanzheng], start: "373-09", end: "373-11"}
+      - {polity: cn.fu-jian, kind: march, path: [cn.nanzheng, cn.jiameng, cn.jiange, cn.fu-yi, cn.chengdu], start: "373-09", end: "373-11"}
+    sources: [晉書·孝武帝紀, 晉書·苻堅載記上, 資治通鑑·卷103]
+    status: draft
+
+  - id: cn.375-wang-meng-dies
+    type: death
+    title: "前秦丞相王猛去世"
+    start: "375-07"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [王猛, 苻堅]}
+    kid: "王猛幫苻堅治理前秦，也領兵攻下鄴城。他最後仍提醒苻堅，應先管好已得到的地方。"
+    detail: "《資治通鑑》卷103，七月癸亥王猛卒。病中所言見《通鑑》及《苻堅載記》。"
+    sources: [晉書·苻堅載記上, 資治通鑑·卷103]
+    status: draft
+
+  - id: cn.376-former-qin-takes-liang
+    type: surrender
+    title: "前秦攻到姑臧，前涼投降"
+    start: "376-08"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [苟萇, 梁熙]}
+      - {polity: cn.zhang-gui, leaders: [張天錫]}
+    winner: cn.fu-jian
+    kid: "前秦軍渡過黃河，進到河西走廊。涼州守軍敗了，張天錫在姑臧出城投降。"
+    detail: "《資治通鑑》卷104，七月使節至姑臧；八月甲午張天錫出降，涼州郡縣降秦。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.shanggui, cn.didao, cn.yunwu, cn.guzang], start: "376-08", end: "376-08"}
+    sources: [晉書·張軌傳, 晉書·苻堅載記上, 資治通鑑·卷104]
+    status: draft
+
+  - id: cn.376-fu-jian-unifies-north
+    type: battle
+    title: "代國瓦解，苻堅控制北方大部分地區"
+    start: "376-11"
+    end: "376-12"
+    place: cn.shengle
+    importance: 1
+    sides:
+      - {polity: cn.fu-jian, leaders: [苻洛]}
+      - {polity: cn.tuoba, leaders: [拓跋什翼犍, 劉庫仁]}
+    winner: cn.fu-jian
+    kid: "前秦先接收涼州，再出兵攻打代國。代國內部也起了爭鬥，前秦由此控制了北方大部分地區。"
+    detail: "《資治通鑑》卷104，十一月石子嶺交戰；十二月什翼犍遇害，前秦分代地交劉庫仁、劉衛辰管理。《魏書·序紀》敘事異。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.xiaoguan, [108.27, 38.76], [109.88, 40.29], cn.shengle], start: "376-11", end: "376-12"}
+    sources: [晉書·苻堅載記上, 魏書·序紀, 資治通鑑·卷104]
+    status: draft
+
+  - id: cn.378-qin-besieges-xiangyang
+    type: siege
+    title: "襄陽守了一年，還是失守"
+    start: "378-02"
+    end: "379-02"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.fu-jian, leaders: [苻丕, 慕容垂]}
+      - {polity: cn.jin, leaders: [朱序, 韓氏]}
+    winner: cn.fu-jian
+    kid: "前秦幾路兵馬來到襄陽。朱序的母親看出城牆薄弱，帶人加築一道牆，讓守軍多了一處可以退守的地方。"
+    detail: "《資治通鑑》卷104，378 二月起兵、四月渡沔；379 二月城陷。韓氏所築即史書所稱夫人城。"
+    routes:
+      - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.wuguan, cn.wan, cn.fancheng, cn.xiangyang], start: "378-02", end: "379-02"}
+      - {polity: cn.fu-jian, kind: march, path: [cn.wudang-county, cn.xiangyang], start: "378-02", end: "379-02"}
+    sources: [晉書·朱序傳, 晉書·苻堅載記下, 資治通鑑·卷104]
+    status: draft
+
+  - id: cn.379-xie-xuan-junchuan
+    type: battle
+    title: "謝玄在君川打退前秦"
+    start: "379-06"
+    place: cn.junchuan
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [謝玄, 何謙, 田洛]}
+      - {polity: cn.fu-jian, leaders: [彭超, 俱難]}
+    winner: cn.jin
+    kid: "前秦從彭城往淮水進軍。謝玄等人攔住他們，在君川打勝，前秦軍退向北邊。"
+    detail: "《資治通鑑》卷104，六月破俱難、彭超於君川。君川地望取淮北撤退走廊近似。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.guangling-city, cn.xuyi-qin, cn.junchuan], start: "379-06", end: "379-06"}
+      - {polity: cn.fu-jian, kind: retreat, path: [cn.junchuan, cn.pengcheng], start: "379-06", end: "379-06"}
+    sources: [晉書·謝玄傳, 資治通鑑·卷104]
+    status: draft
