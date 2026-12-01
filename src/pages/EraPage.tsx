@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { MapView, type Geo } from '../map/MapView';
 import { Timeline } from '../ui/Timeline';
 import { EventCard } from '../ui/EventCard';
@@ -41,9 +41,11 @@ export function EraPage({ region, period }: { region: Region; period: Period }) 
     title={period.name} note={period.note} back={{ href: href(region.id), label: `${region.name}年代` }} />;
 }
 
-function Player({ data, geo, start, title, note, back }: {
+function Player({ data: full, geo, start, title, note, back }: {
   data: Data; geo: Geo; start: number; title: string; note?: string; back: { href: string; label: string };
 }) {
+  // 呈現的顆粒度：只顯示重要度在 meta.detail 以內的事件（版圖照常變化）
+  const data = useMemo(() => ({ ...full, events: full.events.filter((e) => e.importance <= full.meta.detail) }), [full]);
   const [t, setT] = useState(start);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);

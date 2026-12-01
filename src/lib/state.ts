@@ -60,7 +60,15 @@ export function eventWindow(e: EventC, linger = 1.5) {
   return { t0: e.t0, t1: e.t1 + 1 + linger };
 }
 
-/** 播放速度倍率：重大事件開始的那一個月放慢，好讓小朋友看清楚 */
+/** 空檔快轉的上限：速度「中」時每秒最多前進幾個月 */
+export const FAST_MAX = 12;
+
+/**
+ * 播放速度倍率：
+ * - 重大／一般事件開始（與長期事件結局）的那個月放慢，好讓小朋友看清楚
+ * - 事件卡還在畫面上時用正常速度
+ * - 其餘的空檔依「離下一個事件／版圖變更多遠」快轉，越接近越慢，所以事件稀疏的朝代會自動播得快
+ */
 export function pace(data: Data, t: number) {
   let rate = 1;
   for (const e of data.events) {
@@ -71,7 +79,16 @@ export function pace(data: Data, t: number) {
     if (e.importance === 1 && (atStart || atEnd)) rate = Math.min(rate, 0.12);
     else if (e.importance === 2 && (atStart || atEnd)) rate = Math.min(rate, 0.35);
   }
-  return rate;
+  if (rate < 1 || focusEvent(data, t)) return rate;
+
+  // gap：距離下一個錨點幾個月；lead：提前幾個月回到正常速度
+  const ramp = (gap: number, lead: number) => Math.max(1, Math.min(FAST_MAX, 1 + (gap - lead) / 4));
+  let fast = FAST_MAX;
+  const nextEvent = data.events.find((e) => e.t0 > t);
+  if (nextEvent) fast = Math.min(fast, ramp(nextEvent.t0 - t, 6));
+  const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
+  if (nextChange) fast = Math.min(fast, ramp(effectiveT(nextChange.t, data) - t, 1.5));
+  return fast;
 }
 
 /** 目前應該顯示卡片的事件：最近開始、仍在時間窗內、重要度最高者 */

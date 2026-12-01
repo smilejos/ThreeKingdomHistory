@@ -50,11 +50,19 @@ function main() {
   const placeById = new Map(places.map((p) => [p.id, p]));
   dupCheck(places.map((p) => p.id), 'place');
 
+  // 組合時間軸（meta.parts）引用的分段，只透過組合時間軸編譯，不單獨輸出
+  const eraDirs = fs.readdirSync(path.join(ROOT, 'data/eras')).filter((d) => fs.existsSync(path.join(ROOT, `data/eras/${d}/meta.yaml`)));
+  const partOf = new Map<string, string>();
+  for (const d of eraDirs) for (const p of (load(`data/eras/${d}/meta.yaml`) as EraMeta).parts ?? []) {
+    if (partOf.has(p)) errors.push(`data/eras/${p} 同時是 ${partOf.get(p)} 和 ${d} 的分段`);
+    partOf.set(p, d);
+  }
   const eraRange = new Map<string, [number, number]>();
-  for (const eraDir of fs.readdirSync(path.join(ROOT, 'data/eras'))) {
+  for (const eraDir of eraDirs) {
+    if (partOf.has(eraDir)) continue;
     eraRange.set(eraDir, compileEra(`data/eras/${eraDir}`, eraDir, places, placeById));
   }
-  compileWorld(eraRange);
+  compileWorld(eraRange, partOf);
 
   if (warns.length) console.log(`\n⚠️  ${warns.length} 個警告\n` + warns.map((w) => '  - ' + w).join('\n'));
   if (errors.length) {
@@ -64,22 +72,140 @@ function main() {
   console.log('\n✅ 驗證通過');
 }
 
-function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number] {
-  const meta = load(`${dir}/meta.yaml`) as {
-    title: string; unit_set: string; start: string; end: string; eras: unknown[];
+type EraMeta = {
+  title: string; unit_set: string; start: string; end: string; eras: unknown[];
+  /** 顯示到第幾級重要度的事件（預設 3＝全部） */
+  detail?: number;
+  /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
+  parts?: string[];
+};
+type EraSource = {
+  meta: EraMeta;
+  /** 錯誤訊息用的位置前綴，例如 data/eras/han-end/ 或 data/eras/dong-han（組合） */
+  label: string;
+  polities: unknown[];
+  territory: unknown[];
+  events: { file: string; items: unknown[] }[];
+  tracks: unknown[];
+};
+type RawSpan = { from: string; to?: string; [k: string]: unknown };
+type RawPolity = {
+  id: string; name: string; flag?: string; color?: string; kind?: string; kid?: string; status?: string;
+  active: { from: string; to?: string };
+  leaders?: RawSpan[]; capitals?: RawSpan[]; identities?: { name: string; flag: string; from: string }[]; sources?: string[];
+};
+
+function readEraSource(dir: string): EraSource {
+  const meta = load(`${dir}/meta.yaml`) as EraMeta;
+  if (meta.parts) return mergeParts(dir, meta);
+  const list = (rel: string, key: string) =>
+    fs.existsSync(path.join(ROOT, rel)) ? ((load(rel) as Record<string, unknown[]>)?.[key] ?? []) : [];
+  return {
+    meta,
+    label: `${dir}/`,
+    polities: list(`${dir}/polities.yaml`, 'polities'),
+    territory: list(`${dir}/territory.yaml`, 'changes'),
+    events: files(`${dir}/events`).map((f) => ({ file: f, items: (load(f) as { events: unknown[] }).events })),
+    tracks: list(`${dir}/tracks.yaml`, 'tracks'),
   };
+}
+
+/**
+ * 組合時間軸：把幾個分段資料夾依序接起來。
+ * - 分段要用同一套單元集，且時間相接（後段 start = 前段 end 的下一個月）。
+ * - 年號表、版圖變更、事件、軌跡直接串接（年號重複的只留一筆）。
+ * - 同 ID 的勢力合併成一個：存在時間取頭尾、在位者與據點依序串接（相鄰同名同地合併），
+ *   後段名稱或旗字不同時自動加一筆 identities；名稱、說明以前段為準，顏色或種類不同會警告。
+ */
+function mergeParts(dir: string, meta: EraMeta): EraSource {
+  const parts: EraSource[] = [];
+  for (const p of meta.parts!) {
+    const d = `data/eras/${p}`;
+    if (!fs.existsSync(path.join(ROOT, d, 'meta.yaml'))) { errors.push(`${dir}/meta.yaml: 找不到分段 ${d}`); continue; }
+    const s = readEraSource(d);
+    if (s.meta.parts) { errors.push(`${dir}/meta.yaml: 分段 ${p} 本身也是組合時間軸，不能巢狀`); continue; }
+    parts.push(s);
+  }
+  if (!parts.length) throw new Error(`${dir}: 沒有可用的分段`);
+  for (let i = 1; i < parts.length; i++) {
+    const a = parts[i - 1].meta, b = parts[i].meta;
+    if (a.unit_set !== b.unit_set) errors.push(`${dir}: 分段 ${meta.parts![i]} 的單元集 ${b.unit_set} 與前段 ${a.unit_set} 不同`);
+    const gap = toT(b.start) - toT(a.end);
+    if (gap < 0) errors.push(`${dir}: 分段 ${meta.parts![i]} 的 start ${b.start} 早於前段 end ${a.end}`);
+    else if (gap > 1) warns.push(`${dir}: 分段 ${meta.parts![i]} 與前段之間空了 ${gap - 1} 個月（${a.end} → ${b.start}）`);
+  }
+
+  const seenEra = new Set<string>();
+  const eras = parts.flatMap((p) => p.meta.eras).filter((e) => {
+    const { name, start, polity } = e as { name: string; start: string; polity?: string };
+    const k = `${name}|${start}|${polity ?? ''}`;
+    if (seenEra.has(k)) return false;
+    seenEra.add(k);
+    return true;
+  });
+
+  const byId = new Map<string, RawPolity>();
+  const polities: RawPolity[] = [];
+  const chain = (a: RawSpan[] = [], b: RawSpan[] = [], key: string) => {
+    const out = a.map((x) => ({ ...x }));
+    for (const x of b) {
+      const prev = out[out.length - 1];
+      if (prev && prev[key] === x[key]) { if (x.to) prev.to = x.to; else delete prev.to; continue; }
+      out.push({ ...x });
+    }
+    return out;
+  };
+  for (const part of parts) for (const raw of part.polities as RawPolity[]) {
+    const q = byId.get(raw.id);
+    if (!q) { const c = structuredClone(raw); byId.set(raw.id, c); polities.push(c); continue; }
+    if (raw.color && q.color && themeColor(raw.color) !== themeColor(q.color)) warns.push(`${dir}: 勢力 ${raw.id} 各分段顏色不同（${q.color} / ${raw.color}），採用前段`);
+    if (raw.kind && q.kind && raw.kind !== q.kind) warns.push(`${dir}: 勢力 ${raw.id} 各分段種類不同（${q.kind} / ${raw.kind}），採用前段`);
+    const ids = q.identities ?? [];
+    const cur = ids.length ? ids[ids.length - 1] : { name: q.name, flag: q.flag };
+    const flag = raw.flag ?? cur.flag;
+    if (flag && (raw.name !== cur.name || flag !== cur.flag)) ids.push({ name: raw.name, flag, from: raw.active.from });
+    q.identities = [...ids, ...(raw.identities ?? [])];
+    q.active = raw.active.to ? { from: q.active.from, to: raw.active.to } : { from: q.active.from };
+    q.leaders = chain(q.leaders, raw.leaders, 'name');
+    q.capitals = chain(q.capitals, raw.capitals, 'place');
+    q.sources = [...new Set([...(q.sources ?? []), ...(raw.sources ?? [])])];
+    q.kid ??= raw.kid;
+    if (raw.status === 'draft' || q.status === undefined) q.status = raw.status ?? q.status;
+  }
+
+  return {
+    meta: {
+      title: meta.title ?? parts[0].meta.title,
+      unit_set: parts[0].meta.unit_set,
+      start: parts[0].meta.start,
+      end: parts[parts.length - 1].meta.end,
+      eras,
+      detail: meta.detail,
+    },
+    label: `${dir}（組合）`,
+    polities,
+    territory: parts.flatMap((p) => p.territory),
+    events: parts.flatMap((p) => p.events),
+    tracks: parts.flatMap((p) => p.tracks),
+  };
+}
+
+
+function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number] {
+  const src = readEraSource(dir);
+  const meta = src.meta;
+  const detail = meta.detail ?? 3;
+  if (![1, 2, 3].includes(detail)) errors.push(`${eraId}: meta.detail 必須是 1、2 或 3（顯示到第幾級重要度的事件）`);
   const T0 = toT(meta.start), T1 = toT(meta.end);
   const unitsDoc = load(`data/geo/${meta.unit_set}-units.yaml`) as { units: { id: string; name: string; frontier?: boolean }[] };
   const unitIds = new Set(unitsDoc.units.map((u) => u.id));
   const unitName = new Map(unitsDoc.units.map((u) => [u.id, u.name]));
 
   const eras = parseList(Era, meta.eras, `${dir}/meta.yaml eras`);
-  const polities = parseList(Polity, (load(`${dir}/polities.yaml`) as { polities: unknown[] }).polities, `${dir}/polities.yaml`);
-  const territory = parseList(TerritoryChange, (load(`${dir}/territory.yaml`) as { changes: unknown[] }).changes, `${dir}/territory.yaml`);
-  const events = files(`${dir}/events`).flatMap((f) => parseList(Event, (load(f) as { events: unknown[] }).events, f));
-  const tracks = fs.existsSync(path.join(ROOT, `${dir}/tracks.yaml`))
-    ? parseList(Track, (load(`${dir}/tracks.yaml`) as { tracks: unknown[] }).tracks, `${dir}/tracks.yaml`)
-    : [];
+  const polities = parseList(Polity, src.polities, `${src.label}polities.yaml`);
+  const territory = parseList(TerritoryChange, src.territory, `${src.label}territory.yaml`);
+  const events = src.events.flatMap(({ file, items }) => parseList(Event, items, file));
+  const tracks = parseList(Track, src.tracks, `${src.label}tracks.yaml`);
 
   dupCheck(polities.map((p) => p.id), 'polity');
   dupCheck(events.map((e) => e.id), 'event');
@@ -221,7 +347,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
@@ -242,7 +368,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
 }
 
 /** 入口資料：世界地圖的地區與古文明、各地區的年代線 → public/data/world.json */
-function compileWorld(eraRange: Map<string, [number, number]>) {
+function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<string, string>) {
   const regions = parseList(Region, (load('data/world/regions.yaml') as { regions: unknown[] }).regions, 'data/world/regions.yaml');
   const civs = parseList(Civilization, (load('data/world/civilizations.yaml') as { civilizations: unknown[] }).civilizations, 'data/world/civilizations.yaml');
   dupCheck(regions.map((r) => r.id), 'region');
@@ -265,7 +391,7 @@ function compileWorld(eraRange: Map<string, [number, number]>) {
       let from: number | undefined;
       if (p.era) {
         const range = eraRange.get(p.era);
-        if (!range) errors.push(`${where}: 找不到時間軸 data/eras/${p.era}`);
+        if (!range) errors.push(partOf.has(p.era) ? `${where}: ${p.era} 是組合時間軸 ${partOf.get(p.era)} 的分段，請改用 era: ${partOf.get(p.era)}` : `${where}: 找不到時間軸 data/eras/${p.era}`);
         else if (p.from) {
           from = toT(p.from);
           if (from < range[0] || from >= range[1]) errors.push(`${where}: from ${p.from} 不在時間軸 ${p.era} 範圍內`);

@@ -143,6 +143,15 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .tl-dot.imp-3 { width: 7px; height: 7px; border-width: 1px; box-shadow: none; }
 .tl-dot:hover { transform: translate(-50%, -50%) scale(1.4); z-index: 3; }
 .tl-knob { position: absolute; top: -8px; bottom: -8px; width: 5px; margin-left: -2.5px; background: var(--gold-2); border: 1px solid #0A0806; border-radius: 1px; box-shadow: 0 0 10px rgba(230,207,143,.7); pointer-events: none; z-index: 4; }
+/* 分段時間軸：兩側壓縮的年份顏色較暗 */
+.tl-zone { position: absolute; top: 0; bottom: 0; background: repeating-linear-gradient(135deg, rgba(0,0,0,.35) 0 4px, rgba(0,0,0,.15) 4px 8px); pointer-events: none; }
+.tl-zone.l { border-right: 1px dashed rgba(201,164,92,.55); }
+.tl-zone.r { border-left: 1px dashed rgba(201,164,92,.55); }
+.tl-tick.ctx { border-left-color: rgba(201,164,92,.1); }
+.tl-tick.ctx span { font-size: 11px; opacity: .75; }
+.tl-dot.ctx { transform: translate(-50%, -50%) scale(.55); opacity: .45; }
+.tl-dot.ctx.past { opacity: .7; }
+.tl-dot.ctx:hover { transform: translate(-50%, -50%) scale(1); }
 
 /* ── 入口：返回鈕、頁首 ── */
 .back { position: absolute; top: 14px; left: 14px; z-index: 10; text-decoration: none; font: 700 16px var(--font-title); color: var(--gold-2); letter-spacing: 1px;

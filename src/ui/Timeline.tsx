@@ -1,6 +1,7 @@
-import { useRef } from 'react';
+import { useEffect, useLayoutEffect, useRef, useState } from 'react';
 import type { Data, EventC } from '../lib/state';
-import { eraLabel, monthLabel, westernLabel, yearOf } from '../lib/time';
+import { eraLabel, monthLabel, westernLabel } from '../lib/time';
+import { makeScale, makeTicks } from './timeScale';
 
 type Props = {
   data: Data;
@@ -19,23 +20,52 @@ type Props = {
 export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, onSpeed, onStep, onFollow, onSelectEvent }: Props) {
   const barRef = useRef<HTMLDivElement>(null);
   const { start, end } = data.meta;
-  const pct = (x: number) => ((x - start) / (end - start)) * 100;
   const label = eraLabel(data.eras, t);
   const polityColor = new Map(data.polities.map((p) => [p.id, p.color]));
 
+  // 橫軸寬度（算刻度文字會不會太擠）
+  const [width, setWidth] = useState(1000);
+  useLayoutEffect(() => {
+    const el = barRef.current!;
+    const ro = new ResizeObserver(() => setWidth(el.clientWidth));
+    ro.observe(el);
+    return () => ro.disconnect();
+  }, []);
+
+  // 比例尺的中心：
+  // - 拖曳時凍結（否則游標下的年份會跟著跑）
+  // - 跳到別的時間（點事件、上一個／下一個、放開拖曳）時，中心在 0.4 秒內平滑移過去；
+  //   每一幀都重算整條比例尺，所以任何瞬間主要區塊的每一年都等寬、標籤也不會重疊
+  const [dragT, setDragT] = useState<number>();
+  const [animC, setAnimC] = useState<number>();
+  const shownC = useRef(t);
+  useEffect(() => {
+    if (dragT !== undefined) return;
+    const from = shownC.current;
+    if (Math.abs(t - from) <= 2) return;
+    const t0 = performance.now();
+    let raf = 0;
+    const step = (now: number) => {
+      const k = Math.min(1, (now - t0) / 400);
+      const e = 1 - (1 - k) ** 3;
+      setAnimC(k < 1 ? from + (t - from) * e : undefined);
+      if (k < 1) raf = requestAnimationFrame(step);
+    };
+    raf = requestAnimationFrame(step);
+    return () => cancelAnimationFrame(raf);
+  }, [t, dragT]);
+  const center = dragT ?? animC ?? t;
+  shownC.current = center;
+  const scale = makeScale(start, end, center);
+  const pct = (m: number) => scale.x(m) * 100;
+
   const seekFromEvent = (clientX: number) => {
     const r = barRef.current!.getBoundingClientRect();
-    onSeek(start + Math.max(0, Math.min(1, (clientX - r.left) / r.width)) * (end - start));
+    onSeek(scale.inv((clientX - r.left) / r.width));
   };
 
-  const years: number[] = [];
-  const endYear = yearOf(end);
-  const span = endYear - yearOf(start);
-  const tickStep = span <= 25 ? 2 : span <= 60 ? 5 : 10;
-  for (let y = Math.ceil((yearOf(start) + 1) / tickStep) * tickStep; y < endYear; y += tickStep) {
-    if (endYear - y >= tickStep / 2) years.push(y);
-  }
-  years.push(endYear);
+  const ticks = makeTicks(scale, start, end, width);
+  const split = scale.segs.length > 1;
 
   return (
     <div className="timeline">
@@ -61,21 +91,31 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
 
       <div className="tl-track-wrap">
         <div className="tl-bar" ref={barRef}
-          onPointerDown={(e) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); seekFromEvent(e.clientX); }}
-          onPointerMove={(e) => { if (e.buttons) seekFromEvent(e.clientX); }}>
+          onPointerDown={(e) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); setDragT(t); seekFromEvent(e.clientX); }}
+          onPointerMove={(e) => { if (e.buttons) seekFromEvent(e.clientX); }}
+          onPointerUp={() => setDragT(undefined)}
+          onPointerCancel={() => setDragT(undefined)}>
+          {split && <>
+            <div className="tl-zone l" style={{ left: 0, width: `${pct(scale.f0)}%` }} />
+            <div className="tl-zone r" style={{ left: `${pct(scale.f1)}%`, right: 0 }} />
+          </>}
           <div className="tl-fill" style={{ width: `${pct(t)}%` }} />
-          {years.map((y) => (
-            <div key={y} className="tl-tick" style={{ left: `${pct(y * 12)}%` }}>
-              <span>{y}</span>
+          {ticks.map(({ y, ctx, label: showLabel }) => (
+            <div key={y} className={`tl-tick${ctx ? ' ctx' : ''}`} style={{ left: `${pct(y * 12)}%` }}>
+              {showLabel && <span>{y}</span>}
             </div>
           ))}
-          {data.events.map((e) => (
-            <button key={e.id} className={`tl-dot imp-${e.importance} ${t >= e.t0 ? 'past' : ''}`}
-              style={{ left: `${pct(e.t0 + 0.5)}%`, background: polityColor.get(e.sides[0]?.polity ?? '') ?? '#999' }}
-              title={e.title}
-              onPointerDown={(ev) => ev.stopPropagation()}
-              onClick={(ev) => { ev.stopPropagation(); onSelectEvent(e); }} />
-          ))}
+          {data.events.map((e) => {
+            const ctx = split && (e.t0 < scale.f0 || e.t0 > scale.f1);
+            if (ctx && e.importance > 2) return null;
+            return (
+              <button key={e.id} className={`tl-dot imp-${e.importance} ${t >= e.t0 ? 'past' : ''}${ctx ? ' ctx' : ''}`}
+                style={{ left: `${pct(e.t0 + 0.5)}%`, background: polityColor.get(e.sides[0]?.polity ?? '') ?? '#999' }}
+                title={e.title}
+                onPointerDown={(ev) => ev.stopPropagation()}
+                onClick={(ev) => { ev.stopPropagation(); onSelectEvent(e); }} />
+            );
+          })}
           <div className="tl-knob" style={{ left: `${pct(t)}%` }} />
         </div>
       </div>
