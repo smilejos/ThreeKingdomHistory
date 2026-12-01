@@ -1,0 +1,307 @@
+events:
+  - id: cn.502-liang-established
+    type: founding
+    title: "蕭衍建立梁"
+    start: "502-04"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.liang-south", leaders: ["蕭衍"]}
+      - {polity: "cn.nan-qi", leaders: ["蕭寶融"]}
+    kid: "蕭衍從襄陽起兵，拿下建康，最後在京城即位。南齊結束，新的國號是梁。"
+    detail: "501 年十二月蕭寶卷遇害，蕭衍已控制建康。502 年四月丙寅即帝位，改天監。"
+    sources: ["資治通鑑·卷145", "梁書·武帝紀上", "南齊書·和帝紀"]
+    status: draft
+
+  - id: cn.503-wei-takes-yiyang
+    type: siege
+    title: "北魏攻下義陽"
+    start: "503-08"
+    end: "504-08"
+    place: cn.yiyang-xinyang
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["元英", "傅永"]}
+      - {polity: "cn.liang-south", leaders: ["蔡道恭", "馬仙琕"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.xuanhu", [114.18, 32.54], "cn.yiyang-xinyang"]}
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.anlu", [113.98, 31.72], "cn.yiyang-xinyang"]}
+    kid: "蔡道恭帶兵守住義陽很久。守將病逝後，梁軍的援兵沒能解圍，義陽改由北魏控制。"
+    detail: "503 八月命元英出兵，504 八月梁援軍失利，蔡靈恩以城降。"
+    sources: ["資治通鑑·卷145", "梁書·蔡道恭傳", "魏書·中山王英傳"]
+    status: draft
+
+  - id: cn.505-nanzheng-defects
+    type: surrender
+    title: "南鄭轉到北魏手中"
+    start: "505-01"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["邢巒"]}
+      - {polity: "cn.liang-south", leaders: ["夏侯道遷"]}
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.shanggui", "cn.qishan", "cn.hechi", "cn.wuxing-fort", "cn.yangpingguan", "cn.nanzheng"]}
+    kid: "守漢中的夏侯道遷改投北魏，打開南鄭城門。北魏軍沿著山谷又接收了附近幾座城。"
+    detail: "正月夏侯道遷以漢中叛梁降魏，朝廷以邢巒統兵入漢中。巴西主城仍屬梁。"
+    sources: ["資治通鑑·卷146", "魏書·邢巒傳"]
+    status: draft
+
+  - id: cn.506-zhongli-relieved
+    type: siege
+    title: "鍾離之戰，梁軍解圍"
+    start: "506-10"
+    end: "507-03"
+    place: cn.zhongli
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["韋叡", "曹景宗", "昌義之"]}
+      - {polity: "cn.tuoba", leaders: ["元英", "楊大眼"]}
+    winner: cn.liang-south
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.pengcheng", [117.38, 33.53], "cn.zhongli"]}
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.hefei", [117.49, 32.35], "cn.zhongli"]}
+    kid: "北魏圍住鍾離，在淮河上搭橋運糧。韋叡和曹景宗帶援軍趕來，趁淮水上漲攻破橋柵，守住了鍾離。"
+    detail: "506 十月元英圍城，507 三月梁軍水陸進擊，魏軍退。"
+    sources: ["資治通鑑·卷146", "梁書·韋叡傳", "梁書·昌義之傳"]
+    status: draft
+
+  - id: cn.508-bai-zaosheng
+    type: siege
+    title: "懸瓠短暫轉向梁"
+    start: "508-10"
+    end: "508-12"
+    place: cn.xuanhu
+    importance: 3
+    sides:
+      - {polity: "cn.tuoba", leaders: ["邢巒", "元英"]}
+      - {polity: "cn.liang-south", leaders: ["白早生", "馬仙琕"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.xu", [114.08, 33.55], "cn.xuanhu"]}
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.anlu", [113.92, 31.8], [114.59, 32.42], "cn.xuanhu"]}
+    kid: "懸瓠的白早生起兵，向梁請援。北魏再次包圍城池，守軍開門投降，懸瓠回到北魏手中。"
+    detail: "十月白早生據城、梁軍赴援；十二月魏取城。義陽仍由北魏堅守。"
+    sources: ["資治通鑑·卷147", "魏書·邢巒傳"]
+    status: draft
+
+  - id: cn.514-huai-dam
+    type: story
+    title: "梁軍築浮山堰，淮河兩岸受災"
+    start: "514-10"
+    end: "516-09"
+    place: cn.fushan-fort
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["蕭衍", "康絢"]}
+      - {polity: "cn.tuoba", leaders: ["李崇"]}
+    kid: "梁軍想攔住淮水淹壽陽。工人築了很久，堰卻被大水沖垮，兩岸好些村落受了災。"
+    detail: "《通鑑》天監十三年十月記興築，十五年九月潰堰。壽陽仍由北魏守住。"
+    sources: ["資治通鑑·卷147", "資治通鑑·卷148", "梁書·康絢傳"]
+    status: draft
+
+  - id: cn.516-yongning-temple
+    type: story
+    title: "北魏在洛陽建永寧寺"
+    start: "~516-06"
+    place: cn.yongning-si
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["胡太后"]}
+    kid: "胡太后讓人在洛陽宮城附近建一座大佛寺。寺裡的高木塔成了城中顯眼的地標。"
+    detail: "《洛陽伽藍記》繫熙平元年，起建確月未載。塔後於永熙三年焚毀。"
+    sources: ["魏書·釋老志", "洛陽伽藍記·城內"]
+    status: draft
+
+  - id: cn.522-song-yun-returns
+    type: story
+    title: "宋雲和惠生帶佛經回洛陽"
+    start: "522-02"
+    place: cn.luoyang
+    importance: 3
+    sides:
+      - {polity: "cn.tuoba", leaders: ["宋雲", "惠生"]}
+    kid: "宋雲和惠生遠行到西域以西。他們沿山谷和綠洲走了幾年，帶回一批佛經。"
+    detail: "普通三年二月返洛。《伽藍記》記出發在神龜元年十一月，旅途紀年另有異文。"
+    sources: ["資治通鑑·卷149", "洛陽伽藍記·卷五"]
+    status: draft
+
+  - id: cn.523-six-garrisons-revolt
+    type: battle
+    title: "北魏六鎮之亂"
+    start: "523-04"
+    end: "525-08"
+    place: cn.woye
+    importance: 1
+    sides:
+      - {polity: "cn.po-liu-han", leaders: ["破六韓拔陵"], team: 1}
+      - {polity: "cn.tuoba", leaders: ["李崇", "元深"], team: 2}
+      - {polity: "cn.rouran", leaders: ["阿那瓌"], team: 2}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.po-liu-han", kind: "march", path: ["cn.woye", "cn.huaishuo-zhen", "cn.wuchuan-zhen"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.pingcheng-han", [111.96, 40.62], "cn.wuchuan-zhen"]}
+      - {polity: "cn.rouran", kind: "march", path: [[108.7, 43.6], [109.46, 42.25], "cn.woye"]}
+    kid: "北邊守邊的人缺糧，又覺得待遇不公平。沃野鎮的破六韓拔陵領頭起兵，幾座軍鎮接連被攻下。"
+    detail: "《通鑑》繫懷荒、沃野初亂於 523 四月條後。《魏書》以正光五年紀六鎮兵勢擴大。武川、懷朔 524 陷，525 柔然協助魏軍擊破起事軍。"
+    sources: ["資治通鑑·卷149", "資治通鑑·卷150", "魏書·肅宗紀"]
+    status: draft
+
+  - id: cn.526-ge-rong-rises
+    type: politics
+    title: "六鎮的動亂擴散到河北"
+    start: "526-08"
+    place: cn.zhongshan
+    importance: 2
+    sides:
+      - {polity: "cn.ge-rong", leaders: ["葛榮"]}
+      - {polity: "cn.tuoba", leaders: ["鮮于修禮"]}
+    kid: "許多北鎮居民被遷到河北。接連的起兵之中，葛榮接掌一支大軍，北魏在河北的局勢更加不穩。"
+    detail: "八月元洪業殺鮮于修禮，葛榮隨即殺洪業自立。九月又在白牛邏擊敗北魏。"
+    sources: ["資治通鑑·卷151", "魏書·肅宗紀"]
+    status: draft
+
+  - id: cn.526-liang-recovers-shouyang
+    type: surrender
+    title: "梁軍收回壽陽"
+    start: "526-11"
+    end: "527-01"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["夏侯亶"]}
+      - {polity: "cn.tuoba", leaders: ["李憲"]}
+    routes:
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.hefei", [116.88, 32.27], "cn.shouchun"]}
+    kid: "夏侯亶率梁軍北上，攻下壽陽周圍的城鎮。守將李憲交出壽陽，梁又在淮河邊有了據點。"
+    detail: "526 十一月攻壽陽周邊，527 正月李憲請降，夏侯亶入城。"
+    sources: ["資治通鑑·卷151", "梁書·夏侯亶傳"]
+    status: draft
+
+  - id: cn.527-liang-tongtai-ritual
+    type: story
+    title: "梁武帝到同泰寺作法會"
+    start: "527-03"
+    place: cn.tongtai
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["蕭衍"]}
+    kid: "梁武帝信佛，常到建康的同泰寺參加法會。這一次，他到寺裡行禮，停留數日才返回宮中。"
+    detail: "三月幸同泰寺捨身，數日後還宮，改元大通。547 年又有同泰寺捨身法會。"
+    sources: ["資治通鑑·卷151", "梁書·武帝紀下"]
+    status: draft
+
+  - id: cn.527-li-daoyuan-waterways
+    type: story
+    title: "酈道元寫下河流的故事"
+    start: "~527-06"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["酈道元"]}
+    kid: "酈道元把河流從哪裡來、經過哪些城都記下來。他也寫了河邊的山、橋和故事，成為《水經注》。"
+    detail: "《魏書》記注《水經》四十卷，成書年月不詳，取 527 卒年前後代表其一生著述。"
+    sources: ["魏書·酈道元傳", "北史·酈道元傳", "水經注"]
+    status: draft
+
+  - id: cn.528-heyin-incident
+    type: politics
+    title: "河陰之變，北魏朝廷大亂"
+    start: "528-04"
+    place: cn.hebie
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["爾朱榮", "胡太后", "元子攸"]}
+    kid: "爾朱榮帶兵到洛陽，擁立元子攸。他在黃河邊殺害太后和許多官員，朝廷失去大批處理國事的人。"
+    detail: "四月元子攸先於河陽即位；爾朱榮在河陰殺胡太后、幼主及群臣，史書人數有出入。"
+    sources: ["資治通鑑·卷152", "魏書·孝莊紀", "魏書·爾朱榮傳"]
+    status: draft
+
+  - id: cn.528-ge-rong-defeated
+    type: battle
+    title: "爾朱榮擊敗葛榮軍"
+    start: "528-09"
+    place: cn.ye
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["爾朱榮", "侯景"]}
+      - {polity: "cn.ge-rong", leaders: ["葛榮"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.jinyang", [113.1, 37.13], "cn.huguan", "cn.fukou", "cn.ye"]}
+      - {polity: "cn.ge-rong", kind: "march", path: ["cn.zhongshan", "cn.xiangguo", "cn.ye"]}
+    kid: "葛榮包圍鄴城。爾朱榮從太行山西邊趕來，打散葛榮的大軍，河北多地重新歸北魏。"
+    detail: "九月出滏口、擒葛榮，十月葛榮至洛陽被處死。"
+    sources: ["資治通鑑·卷152", "魏書·爾朱榮傳"]
+    status: draft
+
+  - id: cn.529-chen-qingzhi-escort
+    type: battle
+    title: "陳慶之護送元顥入洛陽"
+    start: "529-04"
+    end: "529-07"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: "cn.yuan-hao", leaders: ["元顥"], team: 1}
+      - {polity: "cn.liang-south", leaders: ["陳慶之"], team: 1}
+      - {polity: "cn.tuoba", leaders: ["元子攸", "爾朱榮"], team: 2}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.pengcheng", "cn.suiyang", "cn.chenliu", "cn.xingyang", "cn.hulao", "cn.luoyang"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.huguan", [112.75, 35.31], "cn.heqiao-nanbei", "cn.luoyang"]}
+    kid: "梁派陳慶之護送北魏宗室元顥北上。元顥一度進入洛陽，幾個月後爾朱榮領軍打回，陳慶之只好南歸。"
+    detail: "四月入睢陽，五月經滎陽、虎牢至洛陽，七月爾朱榮渡河，元顥敗亡。"
+    sources: ["資治通鑑·卷153", "梁書·陳慶之傳"]
+    status: draft
+
+  - id: cn.530-heba-yue-west
+    type: battle
+    title: "賀拔岳在關隴打敗起事軍"
+    start: "530-02"
+    end: "530-04"
+    place: cn.pingliang-xia
+    importance: 3
+    sides:
+      - {polity: "cn.tuoba", leaders: ["爾朱天光", "賀拔岳"]}
+      - {polity: "cn.wanqi-chounu", leaders: ["萬俟醜奴"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.changan", "cn.xinping", [107.3, 35.4], "cn.pingliang-xia"]}
+    kid: "北魏派將領前往關隴。賀拔岳等人攻下幾座城，拿住萬俟醜奴，平涼附近重新歸北魏。"
+    detail: "二月命討關西，四月萬俟醜奴被擒。平涼與高平的地名依各書略有差異。"
+    sources: ["資治通鑑·卷154", "周書·賀拔岳傳"]
+    status: draft
+
+  - id: cn.530-erzhu-rong-killed
+    type: politics
+    title: "孝莊帝除掉爾朱榮"
+    start: "530-09"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["元子攸", "爾朱榮"]}
+    kid: "北魏皇帝想收回權力，在宮裡殺了爾朱榮。不久，爾朱家的軍隊進入洛陽，朝廷又換了皇帝。"
+    detail: "九月元子攸殺爾朱榮；十二月爾朱兆入洛，元子攸被俘。"
+    sources: ["資治通鑑·卷154", "魏書·孝莊紀"]
+    status: draft
+
+  - id: cn.532-gao-huan-hanling
+    type: battle
+    title: "高歡在韓陵取勝"
+    start: "532-03"
+    end: "532-04"
+    place: cn.hanling
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["高歡"]}
+      - {polity: "cn.local", leaders: ["爾朱兆", "爾朱天光"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.zhongshan", "cn.xiangguo", "cn.ye", "cn.hanling"]}
+      - {polity: "cn.local", kind: "march", path: ["cn.luoyang", "cn.heqiao-nanbei", "cn.dangyin", "cn.hanling"]}
+    kid: "高歡在鄴城附近打敗爾朱家的聯軍。後來他擁立元修，成了北魏最有勢力的將領。"
+    detail: "三月韓陵交戰，四月元修即位，改太昌。"
+    sources: ["資治通鑑·卷155", "北齊書·神武帝紀上"]
+    status: draft

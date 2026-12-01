@@ -1,0 +1,109 @@
+title: 南北朝歷史地圖
+unit_set: nanbei497
+start: "420-06"
+end: "581-02"
+status: draft
+referenced_places_only: true
+
+# 依建康南朝年號；梁末江陵政權的紀年另見下列註解。月份皆沿史書農曆。
+eras:
+  - {name: "永初", start: "420-06", year1: 420}
+  - {name: "景平", start: "423-01", year1: 423}
+  - {name: "元嘉", start: "424-08", year1: 424}
+  - {name: "太初", start: "453-02", year1: 453}
+  - {name: "元嘉", start: "453-04", year1: 424}
+  - {name: "孝建", start: "454-01", year1: 454}
+  - {name: "大明", start: "457-01", year1: 457}
+  - {name: "永光", start: "465-01", year1: 465}
+  - {name: "景和", start: "465-08", year1: 465}
+  - {name: "泰始", start: "465-12", year1: 465}
+  - {name: "泰豫", start: "472-01", year1: 472}
+  - {name: "元徽", start: "473-01", year1: 473}
+  - {name: "昇明", start: "477-07", year1: 477}
+  - {name: "建元", start: "479-04", year1: 479}
+  - {name: "永明", start: "483-01", year1: 483}
+  - {name: "隆昌", start: "494-01", year1: 494}
+  - {name: "延興", start: "494-07", year1: 494}
+  - {name: "建武", start: "494-10", year1: 494}
+  - {name: "永泰", start: "498-04", year1: 498}
+  - {name: "永元", start: "499-01", year1: 499}
+  - {name: "中興", start: "501-03", year1: 501}
+  - {name: "天監", start: "502-04", year1: 502}
+  - {name: "普通", start: "520-01", year1: 520}
+  - {name: "大通", start: "527-03", year1: 527}
+  - {name: "中大通", start: "529-10", year1: 529}
+  - {name: "大同", start: "535-01", year1: 535}
+  - {name: "中大同", start: "546-04", year1: 546}
+  - {name: "太清", start: "547-04", year1: 547}
+  - {name: "大寶", start: "550-01", year1: 550}
+  - {name: "天正", start: "551-08", year1: 551}
+  - {name: "太清", start: "551-11", year1: 547}
+  - {name: "承聖", start: "552-11", year1: 552}
+  - {name: "天成", start: "555-05", year1: 555}
+  - {name: "紹泰", start: "555-09", year1: 555}
+  - {name: "太平", start: "556-09", year1: 556}
+  - {name: "永定", start: "557-10", year1: 557}
+  - {name: "天嘉", start: "560-01", year1: 560}
+  - {name: "天康", start: "566-02", year1: 566}
+  - {name: "光大", start: "567-01", year1: 567}
+  - {name: "太建", start: "569-01", year1: 569}
+  # 侯景之亂。蕭綱初即位仍用太清。侯景稱帝後，南朝主表按《梁書·元帝紀》所載江陵沿用太清。
+  - {name: "太始", start: "551-11", year1: 551, polity: "cn.hou-jing", to: "552-03"}
+  - {name: "天正", start: "552-04", year1: 552, polity: "cn.xiao-ji", to: "553-08"}
+  - {name: "天啟", start: "558-03", year1: 558, polity: "cn.xiao-zhuang", to: "560-02"}
+  # 北方年號用在事件卡。北周起初用王年，武成起始有年號。
+  - {name: "泰常", start: "416-04", year1: 416, polity: "cn.tuoba"}
+  - {name: "始光", start: "424-01", year1: 424, polity: "cn.tuoba"}
+  - {name: "神䴥", start: "428-02", year1: 428, polity: "cn.tuoba"}
+  - {name: "延和", start: "432-01", year1: 432, polity: "cn.tuoba"}
+  - {name: "太延", start: "435-01", year1: 435, polity: "cn.tuoba"}
+  - {name: "太平真君", start: "440-06", year1: 440, polity: "cn.tuoba"}
+  - {name: "正平", start: "451-06", year1: 451, polity: "cn.tuoba"}
+  - {name: "承平", start: "452-02", year1: 452, polity: "cn.tuoba"}
+  - {name: "興安", start: "452-10", year1: 452, polity: "cn.tuoba"}
+  - {name: "興光", start: "454-07", year1: 454, polity: "cn.tuoba"}
+  - {name: "太安", start: "455-06", year1: 455, polity: "cn.tuoba"}
+  - {name: "和平", start: "460-01", year1: 460, polity: "cn.tuoba"}
+  - {name: "天安", start: "466-01", year1: 466, polity: "cn.tuoba"}
+  - {name: "皇興", start: "467-08", year1: 467, polity: "cn.tuoba"}
+  - {name: "延興", start: "471-08", year1: 471, polity: "cn.tuoba"}
+  - {name: "承明", start: "476-06", year1: 476, polity: "cn.tuoba"}
+  - {name: "太和", start: "477-01", year1: 477, polity: "cn.tuoba"}
+  - {name: "景明", start: "500-01", year1: 500, polity: "cn.tuoba"}
+  - {name: "正始", start: "504-01", year1: 504, polity: "cn.tuoba"}
+  - {name: "永平", start: "508-08", year1: 508, polity: "cn.tuoba"}
+  - {name: "延昌", start: "512-04", year1: 512, polity: "cn.tuoba"}
+  - {name: "熙平", start: "516-01", year1: 516, polity: "cn.tuoba"}
+  - {name: "神龜", start: "518-02", year1: 518, polity: "cn.tuoba"}
+  - {name: "正光", start: "520-07", year1: 520, polity: "cn.tuoba"}
+  - {name: "孝昌", start: "525-06", year1: 525, polity: "cn.tuoba"}
+  - {name: "武泰", start: "528-01", year1: 528, polity: "cn.tuoba"}
+  - {name: "建義", start: "528-04", year1: 528, polity: "cn.tuoba"}
+  - {name: "永安", start: "528-09", year1: 528, polity: "cn.tuoba"}
+  - {name: "普泰", start: "531-02", year1: 531, polity: "cn.tuoba"}
+  - {name: "太昌", start: "532-04", year1: 532, polity: "cn.tuoba"}
+  - {name: "永熙", start: "532-12", year1: 532, polity: "cn.tuoba", to: "534-10"}
+  - {name: "天平", start: "534-10", year1: 534, polity: "cn.dong-wei"}
+  - {name: "元象", start: "538-01", year1: 538, polity: "cn.dong-wei"}
+  - {name: "興和", start: "539-11", year1: 539, polity: "cn.dong-wei"}
+  - {name: "武定", start: "543-01", year1: 543, polity: "cn.dong-wei", to: "550-05"}
+  - {name: "大統", start: "535-01", year1: 535, polity: "cn.xi-wei"}
+  - {name: "廢帝紀年", start: "552-01", year1: 552, polity: "cn.xi-wei"}
+  - {name: "恭帝紀年", start: "554-01", year1: 554, polity: "cn.xi-wei", to: "557-01"}
+  - {name: "天保", start: "550-05", year1: 550, polity: "cn.bei-qi"}
+  - {name: "乾明", start: "560-01", year1: 560, polity: "cn.bei-qi"}
+  - {name: "皇建", start: "560-08", year1: 560, polity: "cn.bei-qi"}
+  - {name: "太寧", start: "561-11", year1: 561, polity: "cn.bei-qi"}
+  - {name: "河清", start: "562-04", year1: 562, polity: "cn.bei-qi"}
+  - {name: "天統", start: "565-04", year1: 565, polity: "cn.bei-qi"}
+  - {name: "武平", start: "570-01", year1: 570, polity: "cn.bei-qi"}
+  - {name: "隆化", start: "576-12", year1: 576, polity: "cn.bei-qi"}
+  - {name: "承光", start: "577-01", year1: 577, polity: "cn.bei-qi", to: "577-02"}
+  - {name: "武成", start: "559-08", year1: 559, polity: "cn.bei-zhou"}
+  - {name: "保定", start: "561-01", year1: 561, polity: "cn.bei-zhou"}
+  - {name: "天和", start: "566-01", year1: 566, polity: "cn.bei-zhou"}
+  - {name: "建德", start: "572-03", year1: 572, polity: "cn.bei-zhou"}
+  - {name: "宣政", start: "578-03", year1: 578, polity: "cn.bei-zhou"}
+  - {name: "大成", start: "579-01", year1: 579, polity: "cn.bei-zhou"}
+  - {name: "大象", start: "579-02", year1: 579, polity: "cn.bei-zhou"}
+  - {name: "大定", start: "581-01", year1: 581, polity: "cn.bei-zhou"}

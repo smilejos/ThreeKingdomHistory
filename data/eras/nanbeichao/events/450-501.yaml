@@ -1,0 +1,425 @@
+events:
+  - id: cn.450-xuanhu-holds-out
+    type: siege
+    title: "陳憲守住懸瓠"
+    start: "450-02"
+    end: "450-04"
+    place: cn.xuanhu
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾"]}
+      - {polity: "cn.liu-yu-song", leaders: ["陳憲", "臧質"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.xu", [114.06, 33.61], "cn.xuanhu"]}
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.shouchun", "cn.yingkou", [114.91, 32.75], "cn.xuanhu"]}
+    kid: "北魏軍圍住懸瓠，宋將陳憲帶人整修防線，守了四十多天。宋軍前來救援，魏軍才撤退。"
+    detail: "二月受圍，三月攻防及宋援到，四月魏軍北返。路線取汝水與淮河走廊。"
+    sources: ["資治通鑑·卷125", "宋書·文帝紀", "宋書·臧質傳"]
+    status: draft
+
+  - id: cn.450-yuanjia-northern-expedition
+    type: battle
+    title: "元嘉北伐失利，北魏打到長江"
+    start: "450-06"
+    end: "450-12"
+    place: cn.huatai
+    importance: 1
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["王玄謨", "柳元景"]}
+      - {polity: "cn.tuoba", leaders: ["拓跋燾"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.pengcheng", "cn.qiaoao", "cn.huatai"]}
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.xiangyang", "cn.wan", [111.43, 34.01], "cn.huayin"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.liyang-ford", "cn.huatai", "cn.pengcheng", "cn.xuyi-cheng", "cn.guabu"]}
+    kid: "劉宋分幾路北伐，一度打進河南。圍滑臺的王玄謨撤退後，北魏騎兵一路追到長江北岸。"
+    detail: "六月下詔，七月宋軍進取碻磝並圍滑臺，秋冬魏軍反攻，十二月至瓜步。西路柳元景進弘農後撤，並無持久接管。"
+    sources: ["資治通鑑·卷125", "宋書·文帝紀", "宋書·王玄謨傳"]
+    status: draft
+
+  - id: cn.451-xuyi-holds-out
+    type: siege
+    title: "臧質和沈璞守盱眙"
+    start: "451-01"
+    end: "451-02"
+    place: cn.xuyi-cheng
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾"]}
+      - {polity: "cn.liu-yu-song", leaders: ["臧質", "沈璞"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.tuoba", kind: "retreat", path: ["cn.guabu", [118.68, 32.6], "cn.xuyi-cheng"]}
+    kid: "北魏從長江北岸撤回時圍住盱眙。臧質和沈璞帶人守城，魏軍最後撤走，盱眙留在宋手中。"
+    detail: "正月自瓜步北還並攻盱眙，攻逾一月後退。"
+    sources: ["資治通鑑·卷126", "宋書·臧質傳"]
+    status: draft
+
+  - id: cn.452-wencheng-restores-order
+    type: succession
+    title: "文成帝繼位"
+    start: "452-10"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋濬", "劉尼"]}
+    kid: "幾位大臣把拓跋濬帶進平城，擁立他做皇帝。北魏宮廷的動亂平息，朝廷也開始准許佛教恢復。"
+    detail: "十月文成帝即位，改興安；十二月詔復佛法。"
+    sources: ["資治通鑑·卷126", "魏書·高宗紀"]
+    status: draft
+
+  - id: cn.453-liu-shao-seizes-court
+    type: battle
+    title: "宋文帝遇害，兩兄弟爭皇位"
+    start: "453-02"
+    end: "453-05"
+    place: cn.taicheng
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉劭", "劉駿"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.xiyang-ford", "cn.chaisang", "cn.liyang", "cn.niuzhu", "cn.taicheng"]}
+    kid: "太子劉劭在建康奪位。弟弟劉駿和外地將領沿長江進軍，五月控制建康，皇位轉到劉駿手中。"
+    detail: "《宋書》明繫元嘉三十年二月甲子劭弒文帝。《通鑑》卷127部分版本脫二月月標。四月劉駿於新亭即位，五月克臺城。"
+    sources: ["資治通鑑·卷127", "宋書·二凶傳", "宋書·孝武帝紀"]
+    status: draft
+
+  - id: cn.454-yixuan-revolt
+    type: battle
+    title: "劉義宣起兵，宋軍守住梁山"
+    start: "454-02"
+    end: "454-06"
+    place: cn.liangshan-yangzi
+    importance: 3
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["沈慶之", "王玄謨"]}
+      - {polity: "cn.local", leaders: ["劉義宣", "臧質"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.local", kind: "naval", path: ["cn.jiangling", "cn.xiakou", "cn.chaisang", "cn.liangshan-yangzi"]}
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.jiankang-palace", "cn.liangshan-yangzi"]}
+    kid: "劉義宣和臧質領兵沿長江向建康前進，王玄謨守在梁山。戰事進行到夏天，叛軍戰敗。"
+    detail: "二月起事，五月梁山決戰，六月劉義宣遇害。梁山取當塗、和縣之間長江兩岸的東、西梁山。"
+    sources: ["資治通鑑·卷128", "宋書·南譙王義宣傳"]
+    status: draft
+
+  - id: cn.460-rouran-takes-gaochang
+    type: battle
+    title: "柔然攻高昌，闞伯周稱王"
+    start: "~460-11"
+    place: cn.gaochang
+    importance: 2
+    sides:
+      - {polity: "cn.rouran", leaders: ["吐賀真"]}
+      - {polity: "cn.ju-qu", leaders: ["沮渠安周"]}
+      - {polity: "cn.gaochang-kingdom", leaders: ["闞伯周"]}
+    winner: cn.rouran
+    routes:
+      - {polity: "cn.rouran", kind: "march", path: [[91.2, 43.94], [90.25, 43.5], "cn.gaochang"]}
+    kid: "柔然的軍隊從草原來到高昌，打敗沮渠安周，讓闞伯周在這裡稱王。"
+    detail: "《通鑑》敘於十一月條之後，確月未單標，表列取該月。高昌由當地王治理，受柔然支持。"
+    sources: ["資治通鑑·卷129", "魏書·高昌傳"]
+    status: draft
+
+  - id: cn.460-yungang-five-caves
+    type: story
+    title: "工匠在雲岡鑿出大佛"
+    start: "~460-12"
+    place: cn.yungang
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["曇曜", "拓跋濬"]}
+    kid: "僧人曇曜得到北魏朝廷支持，請工匠在平城附近的山壁上造出五座石窟。今天還能看到其中的大佛。"
+    detail: "《魏書》繫和平初，通常以和平元年起工；確月未載。五窟即今雲岡第十六至二十窟。"
+    sources: ["魏書·釋老志", "魏書·高宗紀"]
+    status: draft
+
+  - id: cn.462-zu-chongzhi-calendar
+    type: story
+    title: "祖沖之把新曆呈給朝廷"
+    start: "~462-10"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["祖沖之"]}
+    kid: "祖沖之發現舊曆的冬至會慢慢算偏。他提出新算法，希望過了很多年，曆書和天空的變化還能對得上。"
+    detail: "《通鑑》繫十月條後。祖沖之提出《大明曆》，戴法興反對，生前未施行。"
+    sources: ["資治通鑑·卷129", "宋書·律曆志下"]
+    status: draft
+
+  - id: cn.466-liu-zixun-rival
+    type: battle
+    title: "劉宋有了兩個皇帝"
+    start: "466-01"
+    end: "466-08"
+    place: cn.chaisang
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉彧", "沈攸之"]}
+      - {polity: "cn.liu-zixun", leaders: ["劉子勳", "鄧琬"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.jiankang-palace", "cn.liyang", "cn.leichi", "cn.chaisang"]}
+      - {polity: "cn.liu-zixun", kind: "naval", path: ["cn.chaisang", "cn.leichi", "cn.gushu"]}
+    kid: "劉子勳在尋陽稱帝，許多州郡跟隨他。宋明帝派兵逆江而上，八月尋陽一方戰敗，長江沿岸又歸建康管轄。"
+    detail: "正月即位，八月張悅殺鄧琬，沈攸之入尋陽。北方州鎮的割裂另見後續事件。"
+    sources: ["資治通鑑·卷131", "宋書·晉安王子勳傳"]
+    status: draft
+
+  - id: cn.466-pengcheng-defects
+    type: battle
+    title: "彭城改歸北魏"
+    start: "466-10"
+    end: "467-01"
+    place: cn.pengcheng
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["尉元", "薛安都"]}
+      - {polity: "cn.liu-yu-song", leaders: ["張永", "沈攸之"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.suiyang", "cn.pengcheng"]}
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.huaiyin", "cn.xiapi", "cn.pengcheng"]}
+    kid: "薛安都原先支持尋陽，宋軍北上後，他改向北魏求援。魏軍進入彭城，又擊退追來的宋軍。"
+    detail: "466 十月請降，十二月魏軍入彭城，467 正月宋軍撤。汝南同期由常珍奇以懸瓠降魏。"
+    sources: ["資治通鑑·卷131", "資治通鑑·卷132", "宋書·薛安都傳"]
+    status: draft
+
+  - id: cn.467-wei-takes-qingzhou
+    type: siege
+    title: "北魏取歷城和東陽，劉宋失去青州"
+    start: "467-02"
+    end: "469-01"
+    place: cn.dongyang-qing
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["慕容白曜"]}
+      - {polity: "cn.liu-yu-song", leaders: ["崔道固", "沈文秀"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.qiaoao", "cn.jibei-lucheng", "cn.licheng-nanbei", "cn.dongyang-qing"]}
+    kid: "慕容白曜先攻歷城，再圍東陽。守東陽的沈文秀等不到援軍，東陽失守，青州大部分落到北魏手中。"
+    detail: "467 二月魏兵先攻無鹽等城，秋冬圍歷城及東陽；468 二月崔道固出降，十二月不其失守；469 正月乙丑東陽陷。"
+    sources: ["資治通鑑·卷132", "宋書·沈文秀傳", "魏書·慕容白曜傳"]
+    status: draft
+
+  - id: cn.471-xiaowen-succeeds
+    type: succession
+    title: "年幼的孝文帝即位"
+    start: "471-08"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋弘", "拓跋宏"]}
+    kid: "北魏獻文帝把皇位交給年幼的拓跋宏。拓跋宏長大後，成為推行許多改革的孝文帝。"
+    detail: "八月丙午即帝位，改延興。476 獻文帝崩後，馮太皇太后再度臨朝。"
+    sources: ["資治通鑑·卷133", "魏書·高祖紀上"]
+    status: draft
+
+  - id: cn.474-liu-xiufan
+    type: battle
+    title: "蕭道成守建康"
+    start: "474-05"
+    place: cn.xinting-nanbei
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["蕭道成"]}
+      - {polity: "cn.local", leaders: ["劉休範"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.local", kind: "naval", path: ["cn.chaisang", "cn.liyang", "cn.xinting-nanbei"]}
+    kid: "桂陽王劉休範帶兵順長江攻建康。蕭道成守住新亭，挺過這場危機，在宋朝的地位更高了。"
+    detail: "元徽二年起兵，五月發尋陽、到新亭並敗亡。事件月依《宋書·後廢帝紀》修正。"
+    sources: ["資治通鑑·卷133", "宋書·桂陽王休範傳", "南齊書·高帝紀上"]
+    status: draft
+
+  - id: cn.477-liu-zhun
+    type: succession
+    title: "宋順帝登位，蕭道成掌權"
+    start: "477-07"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["蕭道成", "劉準"]}
+    kid: "後廢帝劉昱在宮中遇害。年幼的劉準登位，主持朝政的人是將領蕭道成。"
+    detail: "七月劉昱遇害，迎立安成王劉準，改元昇明。"
+    sources: ["資治通鑑·卷134", "宋書·順帝紀"]
+    status: draft
+
+  - id: cn.477-shen-youzhi
+    type: battle
+    title: "沈攸之出兵挑戰蕭道成"
+    start: "477-12"
+    end: "478-01"
+    place: cn.xiakou
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["蕭道成", "柳世隆"]}
+      - {polity: "cn.local", leaders: ["沈攸之"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.local", kind: "naval", path: ["cn.jiangling", "cn.gongan", "cn.baling", "cn.lukou", "cn.xiakou"]}
+    kid: "沈攸之從江陵出發，到了夏口附近卻被守軍擋住。他的隊伍四散，蕭道成掌權的地位更穩固。"
+    detail: "前一年十二月由江陵起兵，478 正月攻郢城失利並敗亡。"
+    sources: ["資治通鑑·卷134", "宋書·沈攸之傳"]
+    status: draft
+
+  - id: cn.479-nan-qi-founded
+    type: founding
+    title: "蕭道成建立南齊"
+    start: "479-04"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.nan-qi", leaders: ["蕭道成"]}
+      - {polity: "cn.liu-yu-song", leaders: ["劉準"]}
+    kid: "蕭道成在建康即位，國號改成齊。劉裕建立的宋到這裡結束，南朝進入下一個朝代。"
+    detail: "四月蕭道成受禪，甲午即位。劉宋原有治區由蕭齊接掌，北魏地區維持原歸屬。"
+    sources: ["資治通鑑·卷135", "南齊書·高帝紀下", "宋書·順帝紀"]
+    status: draft
+
+  - id: cn.485-wei-equal-field
+    type: politics
+    title: "北魏推行均田制"
+    start: "485-10"
+    place: cn.pingcheng-han
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["馮太后", "拓跋宏", "李安世"]}
+    kid: "北魏讓官員按規定把田地分給百姓耕種。能分多少地、什麼時候還田，都有朝廷訂下的辦法。"
+    detail: "冬十月丁未頒均田令。受田類型含露田和桑田，並非一律等額，地方執行程度不一。"
+    sources: ["資治通鑑·卷136", "魏書·食貨志"]
+    status: draft
+
+  - id: cn.486-wei-neighborhood-system
+    type: politics
+    title: "五家一組，北魏設三長"
+    start: "486-02"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["馮太后", "李沖"]}
+    kid: "北魏把附近的人家編成鄰、里、黨，每一級都選人管理。官府用這個辦法登記戶口、徵收賦稅。"
+    detail: "二月議行三長制。五家為鄰，五鄰為里，五里為黨。"
+    sources: ["資治通鑑·卷136", "魏書·李沖傳"]
+    status: draft
+
+  - id: cn.490-feng-empress-dies
+    type: death
+    title: "馮太后去世，孝文帝親理朝政"
+    start: "490-09"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["馮太后", "拓跋宏"]}
+    kid: "照顧孝文帝長大的馮太后去世。孝文帝開始自己主持朝政，繼續推動改變。"
+    detail: "九月文明太皇太后崩。她在臨朝期間參與推行俸祿、均田與三長制度。"
+    sources: ["資治通鑑·卷137", "魏書·皇后列傳"]
+    status: draft
+
+  - id: cn.493-xiaowen-moves-capital
+    type: migration
+    title: "孝文帝把都城搬到洛陽"
+    start: "493-09"
+    end: "494-10"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋宏"]}
+    routes:
+      - {polity: "cn.tuoba", kind: "migration", path: ["cn.pingcheng-han", "cn.jinyang", "cn.queshu-gu", "cn.pingyang-zhou", "cn.heqiao-nanbei", "cn.luoyang"]}
+    kid: "孝文帝從平城南下，宣布把都城搬到洛陽。官員和家人跟著搬來，朝廷從北方山地移到黃河流域。"
+    detail: "493 九月抵洛並定遷都之議，494 年車駕南移，十月置平城留守。遷移按太行以西、汾河谷與黃河渡口表示。"
+    sources: ["資治通鑑·卷138", "資治通鑑·卷139", "魏書·高祖紀下"]
+    status: draft
+
+  - id: cn.494-qi-ming-emperor
+    type: succession
+    title: "蕭鸞成為齊明帝"
+    start: "494-10"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.nan-qi", leaders: ["蕭鸞", "蕭昭文"]}
+    kid: "蕭鸞先後廢掉兩位年輕皇帝，自己登位。他改年號為建武，北魏很快利用這場動亂出兵。"
+    detail: "七月蕭昭文即位，十月癸亥蕭鸞即位，十一月魏軍分道向南。"
+    sources: ["資治通鑑·卷139", "南齊書·明帝紀"]
+    status: draft
+
+  - id: cn.495-xiaowen-reforms
+    type: politics
+    title: "北魏朝廷改語言，也改姓氏"
+    start: "495-06"
+    end: "496-01"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋宏"]}
+    kid: "孝文帝要求年輕官員在朝廷說中原通行的話，也把皇族姓氏拓跋改成元。許多鮮卑官員的家族也換了姓。"
+    detail: "495 六月朝廷語言詔；496 正月改姓。494 十二月先有禁胡服等措施。各項規定分期實施。"
+    sources: ["資治通鑑·卷140", "魏書·高祖紀下"]
+    status: draft
+
+  - id: cn.495-longmen-carving
+    type: story
+    title: "洛陽南邊開始鑿龍門石窟"
+    start: "~495-12"
+    place: cn.longmen-grottoes
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋宏"]}
+    kid: "北魏遷都後，工匠在洛陽南邊的伊河兩岸鑿佛像。那些刻在山壁上的洞窟，後來成了龍門石窟的一部分。"
+    detail: "古陽洞等早期洞窟常繫遷洛前後，《魏書》可確定宣武、孝明期間伊闕大窟工程，495 的初鑿年月仍待覆核。"
+    sources: ["魏書·釋老志", "資治通鑑·卷149"]
+    status: draft
+
+  - id: cn.497-wei-takes-wan
+    type: battle
+    title: "北魏攻宛城，襄陽仍在南齊手中"
+    start: "497-08"
+    end: "498-03"
+    place: cn.wan
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋宏"]}
+      - {polity: "cn.nan-qi", leaders: ["房伯玉", "曹虎"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.luoyang", "cn.luyang", "cn.zheyang", "cn.wan", "cn.xinye", "cn.fancheng"]}
+    kid: "北魏攻進漢水北邊的宛城，又到襄陽對岸。南齊守住樊城，魏軍沒有渡過漢水占領襄陽。"
+    detail: "497 八月發兵，498 正月宛城失守，三月至樊城後退。新野等鄰近城分批失守。"
+    sources: ["資治通鑑·卷141", "南齊書·明帝紀", "魏書·高祖紀下"]
+    status: draft
+
+  - id: cn.500-shouyang-defects
+    type: battle
+    title: "壽陽轉到北魏手中"
+    start: "500-01"
+    end: "500-03"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["裴叔業", "元勰"]}
+      - {polity: "cn.nan-qi", leaders: ["蕭懿"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.xuanhu", "cn.yingkou", "cn.shouchun", "cn.hefei"]}
+    kid: "守壽陽的裴叔業怕被齊朝廷處置，向北魏求援。魏軍進入壽陽，又攻下合肥，淮南局勢改變了。"
+    detail: "正月裴叔業請降，二月病逝而其家人接引魏軍，三月魏軍克合肥。"
+    sources: ["資治通鑑·卷143", "南齊書·裴叔業傳", "魏書·裴叔業傳"]
+    status: draft
+
+  - id: cn.500-zu-chongzhi-pi
+    type: story
+    title: "祖沖之算出圓周率的範圍"
+    start: "~500-06"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.nan-qi", leaders: ["祖沖之"]}
+    kid: "圓的周長大約是直徑的三倍多一點。祖沖之把那「一點」算得很準，知道圓周率落在兩個很接近的數字中間。"
+    detail: "《隋書》記圓周率在 3.1415926 和 3.1415927 之間；成果沒有可確定年月，以《南齊書》所載卒年 500 年附近提示其生涯，非成書年。"
+    sources: ["南齊書·祖沖之傳", "隋書·律曆志上"]
+    status: draft
