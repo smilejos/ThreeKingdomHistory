@@ -1,0 +1,221 @@
+# 西晉太康二年（281 年）郡國，以《晉書·地理志》卷十四、十五的太康初郡國為底。
+# 斷代依譚其驤主編《中國歷史地圖集》第三冊西晉圖組：太康二年。總敘與各州細目出入見工作報告。
+# 治所與部分屬縣是推算郡界的種子點。異寫以「|」連接。範圍順序為西、南、東、北。
+unit_set: jin281
+map:
+  projection: {parallels: [23, 42], center: 111}
+  units_bbox: [92, 14.5, 129.5, 44.7]
+  units_lat: 32
+  base_bbox: [72, 2, 151, 57]
+  relief_bbox: [72, 2, 151, 57]
+  view: [93, 14.5, 130, 44]
+zhou_bbox:
+  司州: [110.1, 33.0, 116.4, 37.3]
+  兗州: [114.0, 33.7, 118.4, 37.0]
+  豫州: [112.2, 30.0, 118.0, 35.9]
+  冀州: [113.6, 36.3, 118.9, 39.5]
+  幽州: [113.7, 38.0, 120.8, 42.1]
+  平州: [118.5, 36.5, 127.9, 44.2]
+  并州: [109.3, 35.0, 114.8, 41.1]
+  雍州: [105.3, 33.3, 110.6, 37.2]
+  涼州: [92.0, 34.3, 105.4, 42.7]
+  秦州: [102.9, 32.0, 107.5, 36.4]
+  梁州: [103.0, 28.1, 110.1, 34.1]
+  益州: [101.0, 24.7, 108.9, 33.4]
+  寧州: [97.0, 22.0, 106.8, 29.6]
+  青州: [115.9, 35.0, 123.3, 38.5]
+  徐州: [116.0, 31.7, 121.9, 37.2]
+  荊州: [108.0, 24.0, 116.5, 34.2]
+  揚州: [114.0, 23.4, 122.8, 34.1]
+  交州: [104.4, 15.3, 111.8, 23.2]
+  廣州: [107.6, 19.5, 117.8, 26.5]
+units:
+  # ── 司州 ──
+  - {id: jin281.henan, name: 河南郡, zhou: 司州, seat: 洛陽|雒陽, anchors: [河南, 鞏, 新安, 成皋, 緱氏, 陽城, 陸渾, 陽翟]}
+  - {id: jin281.xingyang, name: 滎陽郡, zhou: 司州, seat: 滎陽, anchors: [京, 密, 陽武, 苑陵, 中牟, 開封]}
+  - {id: jin281.hongnong, name: 弘農郡, zhou: 司州, seat: 弘農, anchors: [湖, 陝, 宜陽, 黽池|澠池, 華陰]}
+  - {id: jin281.shangluo, name: 上洛郡, zhou: 司州, seat: 上洛|上雒, anchors: [商, 盧氏]}
+  - {id: jin281.pingyang, name: 平陽郡, zhou: 司州, seat: 平陽, anchors: [端氏, 永安, 襄陵, 絳邑, 臨汾, 北屈, 皮氏]}
+  - {id: jin281.hedong, name: 河東郡, zhou: 司州, seat: 安邑, anchors: [聞喜, 垣, 大陽, 猗氏, 解, 蒲阪|蒲坂]}
+  - {id: jin281.ji, name: 汲郡, zhou: 司州, seat: 汲, anchors: [朝歌, 共, 林慮|隆慮, 獲嘉, 修武]}
+  - {id: jin281.henei, name: 河內郡, zhou: 司州, seat: 野王, anchors: [懷, 河陽, 沁水, 軹, 山陽, 溫]}
+  - {id: jin281.guangping, name: 廣平郡, zhou: 司州, seat: 廣平, anchors: [邯鄲, 易陽, 武安, 涉, 襄國, 南和, 任, 曲梁, 肥鄉, 平恩]}
+  - {id: jin281.yangping, name: 陽平郡, zhou: 司州, seat: 元城, anchors: [館陶, 發干|發乾, 東武陽, 樂平]}
+  - {id: jin281.wei, name: 魏郡, zhou: 司州, seat: 鄴, anchors: [斥丘, 安陽, 蕩陰, 內黃, 黎陽]}
+  - {id: jin281.dunqiu, name: 頓丘郡, zhou: 司州, seat: 頓丘, anchors: [繁陽, 陰安, 衛]}
+  # ── 兗州 ──
+  - {id: jin281.chenliu, name: 陳留國, zhou: 兗州, seat: 小黃, anchors: [浚儀, 封丘, 酸棗, 濟陽, 長垣, 雍丘, 尉氏, 襄邑]}
+  - {id: jin281.puyang, name: 濮陽國, zhou: 兗州, seat: 濮陽, anchors: [廩丘, 白馬, 鄄城]}
+  - {id: jin281.jiyin, name: 濟陰郡, zhou: 兗州, seat: 定陶, anchors: [乘氏, 句陽, 離狐, 成武, 單父, 城陽]}
+  - {id: jin281.gaoping, name: 高平國, zhou: 兗州, seat: 昌邑, anchors: [鉅野, 方與, 金鄉, 湖陸, 南平陽]}
+  - {id: jin281.rencheng, name: 任城國, zhou: 兗州, seat: 任城, anchors: [亢父, 樊]}
+  - {id: jin281.dongping, name: 東平國, zhou: 兗州, seat: 須昌, anchors: [壽張, 范, 無鹽, 東平陸]}
+  - {id: jin281.jibei, name: 濟北國, zhou: 兗州, seat: 盧, anchors: [臨邑, 東阿, 穀城, 蛇丘]}
+  - {id: jin281.taishan, name: 泰山郡, zhou: 兗州, seat: 奉高, anchors: [博, 嬴, 梁父, 山茌, 新泰, 南武陽, 萊蕪, 鉅平]}
+  # ── 豫州 ──
+  - {id: jin281.yingchuan, name: 潁川郡, zhou: 豫州, seat: 許昌|許, anchors: [長社, 潁陰, 臨潁, 郾, 邵陵, 鄢陵, 新汲]}
+  - {id: jin281.runan, name: 汝南郡, zhou: 豫州, seat: 上蔡, anchors: [平輿, 新息, 慎陽, 朗陵, 南頓, 汝陽, 西平], aliases: [{name: 南頓郡, note: 惠帝時析置}]}
+  - {id: jin281.xiangcheng, name: 襄城郡, zhou: 豫州, seat: 襄城, anchors: [繁昌, 郟, 定陵, 昆陽, 舞陽]}
+  - {id: jin281.ruyin, name: 汝陰郡, zhou: 豫州, seat: 汝陰|女陰, anchors: [原鹿, 固始, 鮦陽, 新蔡, 褒信], aliases: [{name: 新蔡郡, note: 惠帝時析置}]}
+  - {id: jin281.liang, name: 梁國, zhou: 豫州, seat: 睢陽, anchors: [虞, 下邑, 寧陵, 穀熟, 陳, 項, 陽夏, 武平, 苦], aliases: [{name: 陳郡, note: 惠帝時析置}]}
+  - {id: jin281.pei, name: 沛國, zhou: 豫州, seat: 相, anchors: [沛, 豐, 符離, 杼秋, 洨, 虹, 蕭]}
+  - {id: jin281.qiao, name: 譙郡, zhou: 豫州, seat: 譙, anchors: [城父, 酇, 山桑, 龍亢, 蘄, 銍]}
+  - {id: jin281.lu, name: 魯郡, zhou: 豫州, seat: 魯, anchors: [汶陽, 卞, 鄒|騶, 蕃, 薛]}
+  - {id: jin281.yiyang, name: 弋陽郡, zhou: 豫州, seat: 西陽, anchors: [蘄春, 邾, 期思, 弋陽]}
+  - {id: jin281.anfeng, name: 安豐郡, zhou: 豫州, seat: 安風, anchors: [雩婁, 安豐, 蓼, 松滋]}
+  # ── 冀州 ──
+  - {id: jin281.zhao, name: 趙國, zhou: 冀州, seat: 房子, anchors: [元氏, 平棘, 高邑, 中丘, 柏人, 平鄉, 下曲陽]}
+  - {id: jin281.julu, name: 鉅鹿國, zhou: 冀州, seat: 廮陶|癭陶, anchors: [鉅鹿]}
+  - {id: jin281.anping, name: 安平國, zhou: 冀州, seat: 信都, anchors: [下博, 武邑, 武遂, 觀津, 扶柳, 廣宗]}
+  - {id: jin281.pingyuan, name: 平原國, zhou: 冀州, seat: 平原, anchors: [高唐, 茌平, 博平, 聊城, 安德, 西平昌, 般, 鬲]}
+  - {id: jin281.leling, name: 樂陵國, zhou: 冀州, seat: 厭次, anchors: [陽信, 漯沃, 新樂, 樂陵]}
+  - {id: jin281.bohai, name: 勃海郡, zhou: 冀州, seat: 南皮, anchors: [東光, 浮陽, 饒安, 高城, 重合, 東安陵, 蓨, 廣川, 阜城]}
+  - {id: jin281.zhangwu, name: 章武國, zhou: 冀州, seat: 東平舒, anchors: [文安, 章武, 束州]}
+  - {id: jin281.hejian, name: 河間國, zhou: 冀州, seat: 樂城, anchors: [武垣, 鄚, 易城, 中水, 成平]}
+  - {id: jin281.gaoyang, name: 高陽國, zhou: 冀州, seat: 博陸, anchors: [高陽, 北新城, 蠡吾]}
+  - {id: jin281.boling, name: 博陵郡, zhou: 冀州, seat: 安平, anchors: [饒陽, 南深澤, 安國]}
+  - {id: jin281.qinghe, name: 清河國, zhou: 冀州, seat: 清河, anchors: [東武城, 繹幕, 貝丘, 靈, 鄃]}
+  - {id: jin281.zhongshan, name: 中山國, zhou: 冀州, seat: 盧奴, anchors: [魏昌, 新市, 安喜, 蒲陰, 望都, 唐, 北平]}
+  - {id: jin281.changshan, name: 常山郡, zhou: 冀州, seat: 真定, anchors: [石邑, 井陘, 上曲陽, 蒲吾, 南行唐, 靈壽, 九門]}
+  # ── 幽州 ──
+  - {id: jin281.fanyang, name: 范陽國, zhou: 幽州, seat: 涿, anchors: [良鄉, 方城, 遒, 故安, 范陽, 容城], aliases: [{name: 涿郡, note: 漢舊名}]}
+  - {id: jin281.yan, name: 燕國, zhou: 幽州, seat: 薊, anchors: [安次, 昌平, 軍都, 廣陽, 潞, 安樂, 泉州, 雍奴, 狐奴], aliases: [{name: 廣陽郡, note: 漢舊名}]}
+  - {id: jin281.beiping, name: 北平郡, zhou: 幽州, seat: 徐無, anchors: [土垠, 俊靡, 無終], aliases: [{name: 右北平郡, note: 秦漢舊名}]}
+  - {id: jin281.shanggu, name: 上谷郡, zhou: 幽州, seat: 沮陽, anchors: [居庸]}
+  - {id: jin281.guangning, name: 廣寧郡, zhou: 幽州, seat: 下洛, anchors: [潘, 涿鹿]}
+  - {id: jin281.dai, name: 代郡, zhou: 幽州, seat: 代, anchors: [廣昌, 平舒, 當城], aliases: [{name: 代國南部, note: 拓跋猗盧受封後，山北核心另以據點顯示}]}
+  - {id: jin281.liaoxi, name: 遼西郡, zhou: 幽州, seat: 陽樂, anchors: [肥如, 海陽]}
+  # ── 平州 ──
+  - {id: jin281.changli, name: 昌黎郡, zhou: 平州, seat: 昌黎, anchors: [賓徒], frontier: true}
+  - {id: jin281.liaodong, name: 遼東國, zhou: 平州, seat: 襄平, anchors: [汶, 居就, 安市, 西安平, 新昌]}
+  - {id: jin281.lelang, name: 樂浪郡, zhou: 平州, seat: 朝鮮, anchors: [屯有, 渾彌, 遂城], frontier: true}
+  - {id: jin281.xuantu, name: 玄菟郡, zhou: 平州, seat: 高句麗|高句驪, anchors: [望平, 高顯], frontier: true}
+  - {id: jin281.daifang, name: 帶方郡, zhou: 平州, seat: 帶方, anchors: [列口, 含資, 海冥], frontier: true}
+  # ── 并州 ──
+  - {id: jin281.taiyuan, name: 太原國, zhou: 并州, seat: 晉陽, anchors: [陽曲, 榆次, 盂, 狼孟, 陽邑, 大陵, 祁, 平陶, 京陵, 鄔]}
+  - {id: jin281.shangdang, name: 上黨郡, zhou: 并州, seat: 潞, anchors: [屯留, 壺關, 長子, 泫氏, 高都, 銅鞮, 涅|湼, 襄垣, 武鄉]}
+  - {id: jin281.xihe, name: 西河國, zhou: 并州, seat: 離石, anchors: [隰城|隰成, 中陽, 介休]}
+  - {id: jin281.leping, name: 樂平郡, zhou: 并州, seat: 沾, anchors: [上艾, 壽陽, 轑陽, 樂平]}
+  - {id: jin281.yanmen, name: 雁門郡, zhou: 并州, seat: 廣武, anchors: [崞, 𣳫陶|汪陶, 平城, 葰人, 繁畤, 原平, 馬邑]}
+  - {id: jin281.xinxing, name: 新興郡, zhou: 并州, seat: 九原, anchors: [定襄, 雲中], aliases: [{name: 晉昌郡, note: 惠帝改名，與河西同名郡位置有別}]}
+  # ── 雍州 ──
+  - {id: jin281.jingzhao, name: 京兆郡, zhou: 雍州, seat: 長安, anchors: [杜陵, 霸城|霸陵, 藍田, 高陸, 萬年, 新豐, 鄭]}
+  - {id: jin281.fengyi, name: 馮翊郡, zhou: 雍州, seat: 臨晉, anchors: [下邽, 重泉, 頻陽, 粟邑, 蓮芍, 郃陽, 夏陽]}
+  - {id: jin281.fufeng, name: 扶風郡, zhou: 雍州, seat: 池陽, anchors: [郿, 雍, 汧, 陳倉, 美陽], aliases: [{name: 秦國, note: 惠帝時扶風國一度改名}]}
+  - {id: jin281.anding, name: 安定郡, zhou: 雍州, seat: 臨涇, anchors: [朝那, 烏氏, 鶉觚, 陰密]}
+  - {id: jin281.beidi, name: 北地郡, zhou: 雍州, seat: 泥陽, anchors: [富平]}
+  - {id: jin281.shiping, name: 始平郡, zhou: 雍州, seat: 槐里, anchors: [始平, 武功, 鄠]}
+  - {id: jin281.xinping, name: 新平郡, zhou: 雍州, seat: 漆}
+  # ── 涼州 ──
+  - {id: jin281.jincheng, name: 金城郡, zhou: 涼州, seat: 榆中, anchors: [允街, 金城, 白土, 浩亹]}
+  - {id: jin281.xiping, name: 西平郡, zhou: 涼州, seat: 西都, anchors: [臨羌, 長寧, 安夷], aliases: [{name: 晉興郡, note: 張軌時析置}]}
+  - {id: jin281.wuwei, name: 武威郡, zhou: 涼州, seat: 姑臧, anchors: [宣威, 揖次|揟次, 倉松, 顯美, 驪靬, 番和], aliases: [{name: 武興郡, note: 張軌安置流民後置}]}
+  - {id: jin281.zhangye, name: 張掖郡, zhou: 涼州, seat: 永平, anchors: [臨澤, 屋蘭]}
+  - {id: jin281.xijun, name: 西郡, zhou: 涼州, seat: 日勒, anchors: [刪丹, 仙提]}
+  - {id: jin281.jiuquan, name: 酒泉郡, zhou: 涼州, seat: 福祿|祿福, anchors: [會水, 安彌, 騂馬, 樂涫, 表氏|表是, 延壽, 玉門, 沙頭]}
+  - {id: jin281.dunhuang, name: 敦煌郡, zhou: 涼州, seat: 敦煌, anchors: [龍勒, 陽關, 效穀|效谷, 廣至, 宜禾, 冥安, 新鄉], frontier: true, aliases: [{name: 河西晉昌郡, note: 惠帝置，郡格大致併回敦煌}]}
+  - {id: jin281.xihai, name: 西海郡, zhou: 涼州, seat: 居延, frontier: true}
+  # ── 秦州 ──
+  - {id: jin281.longxi, name: 隴西郡, zhou: 秦州, seat: 襄武, anchors: [首陽, 臨洮, 狄道], aliases: [{name: 狄道郡, note: 惠帝時分置}]}
+  - {id: jin281.nanan, name: 南安郡, zhou: 秦州, seat: 獂道|豲道, anchors: [新興]}
+  - {id: jin281.tianshui, name: 天水郡, zhou: 秦州, seat: 冀, anchors: [上邽, 新陽, 顯新, 成紀]}
+  - {id: jin281.lueyang, name: 略陽郡, zhou: 秦州, seat: 臨渭, anchors: [平襄, 略陽, 清水]}
+  - {id: jin281.wudu, name: 武都郡, zhou: 秦州, seat: 下辯|下辨, anchors: [河池, 沮, 武都, 故道]}
+  - {id: jin281.yinping, name: 陰平郡, zhou: 秦州, seat: 陰平, anchors: [平武|平廣], frontier: true}
+  # ── 梁州 ──
+  - {id: jin281.hanzhong, name: 漢中郡, zhou: 梁州, seat: 南鄭, anchors: [褒中, 沔陽, 成固, 西鄉, 興道]}
+  - {id: jin281.zitong, name: 梓潼郡, zhou: 梁州, seat: 涪城|涪, anchors: [梓潼, 漢德, 晉壽|漢壽, 白水]}
+  - {id: jin281.guanghan, name: 廣漢郡, zhou: 梁州, seat: 廣漢, anchors: [德陽, 五城]}
+  - {id: jin281.xindu, name: 新都郡, zhou: 梁州, seat: 雒, anchors: [什方|什邡, 緜竹|綿竹, 新都]}
+  - {id: jin281.fuling, name: 涪陵郡, zhou: 梁州, seat: 漢復, anchors: [涪陵, 漢平, 漢葭]}
+  - {id: jin281.ba, name: 巴郡, zhou: 梁州, seat: 江州, anchors: [墊江, 臨江, 枳]}
+  - {id: jin281.baxi, name: 巴西郡, zhou: 梁州, seat: 閬中, anchors: [西充國, 蒼溪, 南充國, 漢昌, 宕渠, 安漢], aliases: [{name: 宕渠郡, note: 惠帝時再析置}]}
+  - {id: jin281.badong, name: 巴東郡, zhou: 梁州, seat: 魚復, anchors: [朐䏰, 南浦]}
+  # ── 益州 ──
+  - {id: jin281.shu, name: 蜀郡, zhou: 益州, seat: 成都, anchors: [廣都, 繁, 江原, 臨邛, 郫], aliases: [{name: 漢原郡, note: 成漢析置}]}
+  - {id: jin281.qianwei, name: 犍為郡, zhou: 益州, seat: 武陽, anchors: [南安, 僰道, 資中, 牛鞞]}
+  - {id: jin281.wenshan, name: 汶山郡, zhou: 益州, seat: 汶山|汶江, anchors: [都安, 平康, 蠶陵, 廣柔]}
+  - {id: jin281.hanjia, name: 漢嘉郡, zhou: 益州, seat: 漢嘉, anchors: [徙陽, 嚴道, 旄牛], aliases: [{name: 沈黎郡, note: 成漢析置}]}
+  - {id: jin281.jiangyang, name: 江陽郡, zhou: 益州, seat: 江陽, anchors: [符, 漢安]}
+  - {id: jin281.zhuti, name: 朱提郡, zhou: 益州, seat: 朱提, anchors: [南廣, 漢陽, 堂狼]}
+  - {id: jin281.yuexi, name: 越嶲郡, zhou: 益州, seat: 邛都, anchors: [會無, 卑水, 定苲|定莋, 臺登]}
+  - {id: jin281.zangke, name: 牂柯郡, zhou: 益州, seat: 萬壽, anchors: [且蘭, 夜郎, 平夷], aliases: [{name: 平夷郡, note: 永嘉二年析置}, {name: 夜郎郡, note: 永嘉二年析置}]}
+  # ── 寧州 ──
+  - {id: jin281.yunnan, name: 雲南郡, zhou: 寧州, seat: 雲南, anchors: [梇棟, 青蛉, 姑復, 邪龍, 楪榆|葉榆, 遂久]}
+  - {id: jin281.xinggu, name: 興古郡, zhou: 寧州, seat: 律高, anchors: [句町, 宛溫, 漏臥, 漢興]}
+  - {id: jin281.jianning, name: 建寧郡, zhou: 寧州, seat: 味, anchors: [穀昌, 連然, 雙柏, 俞元, 滇池], aliases: [{name: 晉寧郡, note: 惠帝析置益州郡，懷帝永嘉二年改名}]}
+  - {id: jin281.yongchang, name: 永昌郡, zhou: 寧州, seat: 不韋, anchors: [比蘇, 哀牢, 博南], frontier: true}
+  # ── 青州 ──
+  - {id: jin281.qi, name: 齊國, zhou: 青州, seat: 臨淄, anchors: [西安, 東安平, 廣饒, 昌國]}
+  - {id: jin281.jinan, name: 濟南郡, zhou: 青州, seat: 東平陵|平陵, anchors: [歷城, 祝阿, 著]}
+  - {id: jin281.lean, name: 樂安國, zhou: 青州, seat: 高苑, anchors: [臨濟, 博昌, 蓼城, 壽光, 東朝陽]}
+  - {id: jin281.chengyang, name: 城陽郡, zhou: 青州, seat: 莒, anchors: [姑幕, 諸, 淳于, 東武, 高密, 壯武, 黔陬, 昌安]}
+  - {id: jin281.donglai, name: 東萊國, zhou: 青州, seat: 掖, anchors: [當利, 廬鄉, 曲城, 黃, 惤]}
+  - {id: jin281.changguang, name: 長廣郡, zhou: 青州, seat: 不其, anchors: [長廣, 挺]}
+  # ── 徐州 ──
+  - {id: jin281.pengcheng, name: 彭城國, zhou: 徐州, seat: 彭城, anchors: [留, 廣戚, 傅陽, 武原, 呂, 梧]}
+  - {id: jin281.xiapi, name: 下邳國, zhou: 徐州, seat: 下邳, anchors: [淩|凌, 良城, 睢陵, 夏丘, 取慮, 僮]}
+  - {id: jin281.donghai, name: 東海郡, zhou: 徐州, seat: 郯, anchors: [祝其, 朐, 襄賁, 利城, 贛榆, 厚丘, 蘭陵, 承, 合鄉, 戚], aliases: [{name: 蘭陵郡, note: 元康元年析置}]}
+  - {id: jin281.langya, name: 琅邪國, zhou: 徐州, seat: 開陽, anchors: [臨沂, 陽都, 繒, 即丘, 華, 費, 東安, 蒙陰]}
+  - {id: jin281.dongguan, name: 東莞郡, zhou: 徐州, seat: 東莞, anchors: [朱虛, 營陵, 安丘, 蓋, 臨朐, 劇, 廣], aliases: [{name: 東安郡, note: 元康七年析置}]}
+  - {id: jin281.guangling, name: 廣陵郡, zhou: 徐州, seat: 廣陵, anchors: [淮陰, 射陽, 輿, 海陵, 鹽瀆, 淮浦, 江都]}
+  - {id: jin281.linhuai, name: 臨淮郡, zhou: 徐州, seat: 盱眙, anchors: [東陽, 高郵, 淮陵, 司吾, 下相, 徐], aliases: [{name: 淮陵郡, note: 元康七年析置}]}
+  # ── 荊州 ──
+  - {id: jin281.jiangxia, name: 江夏郡, zhou: 荊州, seat: 安陸, anchors: [雲杜, 平春, 鄳, 竟陵, 南新市], aliases: [{name: 竟陵郡, note: 惠帝時析置}]}
+  - {id: jin281.nanjun, name: 南郡, zhou: 荊州, seat: 江陵, anchors: [編, 當陽, 華容, 鄀, 枝江, 州陵, 監利, 松滋, 石首], aliases: [{name: 成都郡, note: 懷帝時以華容一帶封成都王穎國，與蜀郡成都位置有別}]}
+  - {id: jin281.xiangyang, name: 襄陽郡, zhou: 荊州, seat: 襄陽, anchors: [宜城, 中廬, 臨沮, 邔, 山都]}
+  - {id: jin281.nanyang, name: 南陽國, zhou: 荊州, seat: 宛, anchors: [西鄂, 雉, 魯陽, 犨, 博望, 堵陽, 葉, 舞陰, 比陽, 冠軍, 酈]}
+  - {id: jin281.shunyang, name: 順陽郡, zhou: 荊州, seat: 酇, anchors: [順陽, 南鄉, 丹水, 武當, 陰, 筑陽, 析]}
+  - {id: jin281.yiyang-n, name: 義陽郡, zhou: 荊州, seat: 新野, anchors: [穰, 鄧, 蔡陽, 隨, 安昌, 棘陽, 平氏, 義陽, 平林], aliases: [{name: 隨郡, note: 依地理志荊州篇置於惠帝時，郡格併回義陽}, {name: 新野郡, note: 惠帝時置，圖格以原義陽新野附近近似}]}
+  - {id: jin281.xincheng, name: 新城郡, zhou: 荊州, seat: 房陵, anchors: [綏陽, 昌魏, 沶鄉]}
+  - {id: jin281.weixing, name: 魏興郡, zhou: 荊州, seat: 西城, anchors: [安康, 錫]}
+  - {id: jin281.shangyong, name: 上庸郡, zhou: 荊州, seat: 上庸, anchors: [安富, 上廉, 微陽]}
+  - {id: jin281.jianping, name: 建平郡, zhou: 荊州, seat: 巫, anchors: [北井, 興山, 建始, 秭歸, 沙渠]}
+  - {id: jin281.yidu, name: 宜都郡, zhou: 荊州, seat: 夷陵, anchors: [夷道, 佷山]}
+  - {id: jin281.nanping, name: 南平郡, zhou: 荊州, seat: 作唐, anchors: [孱陵, 南安, 江安]}
+  - {id: jin281.wuling, name: 武陵郡, zhou: 荊州, seat: 臨沅, anchors: [龍陽, 漢壽, 沅陵, 黚陽, 酉陽, 遷陵]}
+  - {id: jin281.tianmen, name: 天門郡, zhou: 荊州, seat: 零陽, anchors: [充, 澧陽]}
+  - {id: jin281.changsha, name: 長沙郡, zhou: 荊州, seat: 臨湘, anchors: [攸, 下雋, 醴陵, 劉陽|瀏陽, 建甯|建寧, 羅, 巴陵]}
+  - {id: jin281.hengyang, name: 衡陽郡, zhou: 荊州, seat: 湘鄉, anchors: [重安, 湘南, 湘西, 烝陽, 衡山, 連道, 益陽]}
+  - {id: jin281.xiangdong, name: 湘東郡, zhou: 荊州, seat: 酃, anchors: [茶陵|荼陵, 臨烝, 陰山]}
+  - {id: jin281.lingling, name: 零陵郡, zhou: 荊州, seat: 泉陵, anchors: [祁陽, 零陵, 營浦, 洮陽, 觀陽, 營道, 舂陵, 應陽]}
+  - {id: jin281.shaoling, name: 邵陵郡, zhou: 荊州, seat: 邵陵, anchors: [都梁, 夫夷, 高平]}
+  - {id: jin281.guiyang, name: 桂陽郡, zhou: 荊州, seat: 郴, anchors: [耒陽, 便, 臨武, 晉寧, 南平]}
+  - {id: jin281.wuchang, name: 武昌郡, zhou: 荊州, seat: 武昌|鄂, anchors: [柴桑, 陽新, 沙羨, 沙陽], aliases: [{name: 尋陽郡南部, note: 永興元年析柴桑入新郡}]}
+  - {id: jin281.ancheng, name: 安成郡, zhou: 荊州, seat: 平都, anchors: [宜春, 新諭, 永新, 安復, 萍鄉]}
+  # ── 揚州 ──
+  - {id: jin281.danyang, name: 丹陽郡, zhou: 揚州, seat: 建業|建鄴|秣陵, anchors: [江甯|江寧, 丹楊, 於湖, 蕪湖, 永世, 溧陽, 江乘, 句容, 湖熟]}
+  - {id: jin281.xuancheng, name: 宣城郡, zhou: 揚州, seat: 宛陵, anchors: [宣城, 陵陽, 臨城, 石城, 涇, 春谷, 廣德, 甯國|寧國]}
+  - {id: jin281.huainan, name: 淮南郡, zhou: 揚州, seat: 壽春, anchors: [成德, 下蔡, 西曲陽, 平阿, 歷陽, 全椒, 阜陵, 鍾離, 合肥, 逡遒, 陰陵, 當塗, 東城, 烏江], aliases: [{name: 歷陽郡, note: 永興元年析置}]}
+  - {id: jin281.lujiang, name: 廬江郡, zhou: 揚州, seat: 舒, anchors: [陽泉, 灊, 皖, 尋陽, 居巢, 襄安, 龍舒, 六], aliases: [{name: 尋陽郡北部, note: 永興元年析尋陽入新郡}]}
+  - {id: jin281.piling, name: 毗陵郡, zhou: 揚州, seat: 毗陵, anchors: [丹徒, 曲阿, 武進, 延陵, 無錫], aliases: [{name: 晉陵郡, note: 惠帝時改名}]}
+  - {id: jin281.wu, name: 吳郡, zhou: 揚州, seat: 吳, anchors: [嘉興, 海鹽, 鹽官, 錢唐|錢塘, 富陽, 桐廬, 海虞, 婁]}
+  - {id: jin281.wuxing, name: 吳興郡, zhou: 揚州, seat: 烏程, anchors: [臨安, 餘杭, 武康, 東遷, 於潛, 故鄣, 安吉, 原鄉, 長城], aliases: [{name: 義興郡, note: 永興元年析置，另含原丹陽兩縣}]}
+  - {id: jin281.kuaiji, name: 會稽郡, zhou: 揚州, seat: 山陰, anchors: [上虞, 餘姚, 句章, 鄞, 鄮, 剡, 永興, 諸暨]}
+  - {id: jin281.dongyang, name: 東陽郡, zhou: 揚州, seat: 長山, anchors: [永康, 烏傷, 太末, 信安, 豐安, 定陽, 遂昌]}
+  - {id: jin281.xinan, name: 新安郡, zhou: 揚州, seat: 始新, anchors: [遂安, 黝|黟, 歙, 海甯, 黎陽]}
+  - {id: jin281.linhai, name: 臨海郡, zhou: 揚州, seat: 章安, anchors: [臨海, 始豐, 永甯|永寧, 甯海|寧海, 松陽, 安固, 橫陽]}
+  - {id: jin281.jianan, name: 建安郡, zhou: 揚州, seat: 建安, anchors: [吳興, 東平, 建陽, 將樂, 邵武, 延平, 原豐, 新羅, 同安, 晉安, 溫麻], aliases: [{name: 晉安郡, note: 太康三年析交接後的閩江下游及沿海諸縣}]}
+  - {id: jin281.yuzhang, name: 豫章郡, zhou: 揚州, seat: 南昌, anchors: [海昏, 新淦, 建城, 望蔡, 永修, 建昌, 彭澤, 艾, 豐城, 新吳]}
+  - {id: jin281.linchuan, name: 臨川郡, zhou: 揚州, seat: 臨汝, anchors: [南城, 南豐, 宜黃]}
+  - {id: jin281.poyang, name: 鄱陽郡, zhou: 揚州, seat: 鄱陽|番陽, anchors: [廣晉, 餘汗|餘干, 鄡陽, 歷陵, 葛陽]}
+  - {id: jin281.luling, name: 廬陵郡, zhou: 揚州, seat: 石陽, anchors: [西昌, 巴丘, 南野, 東昌, 吉陽, 陽豐, 贛, 雩都, 平固, 南康], aliases: [{name: 南康郡, note: 太康三年析置}]}
+  # ── 交州 ──
+  - {id: jin281.hepu, name: 合浦郡, zhou: 交州, seat: 合浦, anchors: [徐聞]}
+  - {id: jin281.jiaozhi, name: 交趾郡, zhou: 交州, seat: 龍編, anchors: [苟漏, 西於, 朱鳶, 安定]}
+  - {id: jin281.xinchang, name: 新昌郡, zhou: 交州, seat: 麋泠|麊泠, anchors: [嘉甯|嘉寧]}
+  - {id: jin281.wuping, name: 武平郡, zhou: 交州, seat: 武甯|武寧, anchors: [武興, 進山]}
+  - {id: jin281.jiuzhen, name: 九真郡, zhou: 交州, seat: 胥浦, anchors: [移風, 都龐]}
+  - {id: jin281.jiude, name: 九德郡, zhou: 交州, seat: 九德, anchors: [咸驩]}
+  - {id: jin281.rinan, name: 日南郡, zhou: 交州, seat: 西卷, anchors: [盧容, 朱吾, 比景], frontier: true}
+  # ── 廣州 ──
+  - {id: jin281.nanhai, name: 南海郡, zhou: 廣州, seat: 番禺, anchors: [四會, 增城, 博羅, 龍川]}
+  - {id: jin281.linhe, name: 臨賀郡, zhou: 廣州, seat: 臨賀, anchors: [謝沐, 馮乘, 封陽, 興安, 富川]}
+  - {id: jin281.shian, name: 始安郡, zhou: 廣州, seat: 始安, anchors: [平樂, 荔浦]}
+  - {id: jin281.shixing, name: 始興郡, zhou: 廣州, seat: 曲江, anchors: [桂陽, 始興, 含洭, 湞陽, 中宿, 陽山]}
+  - {id: jin281.cangwu, name: 蒼梧郡, zhou: 廣州, seat: 廣信, anchors: [端溪, 高要, 建陵, 猛陵]}
+  - {id: jin281.yulin, name: 鬱林郡, zhou: 廣州, seat: 布山, anchors: [阿林, 領方]}
+  - {id: jin281.guilin, name: 桂林郡, zhou: 廣州, seat: 潭中, anchors: [龍剛]}
+  - {id: jin281.gaoliang, name: 高涼郡, zhou: 廣州, seat: 安寧, anchors: [高涼, 思平]}
+  - {id: jin281.gaoxing, name: 高興郡, zhou: 廣州, seat: 廣化, anchors: [莫陽|黃陽]}
+  - {id: jin281.ningpu, name: 寧浦郡, zhou: 廣州, seat: 寧浦|甯浦, anchors: [連道|興道, 平山]}

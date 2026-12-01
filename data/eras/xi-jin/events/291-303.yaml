@@ -1,0 +1,276 @@
+# 惠帝、賈后與八王之亂前期
+events:
+  - id: cn.291-yang-jun-falls
+    type: politics
+    title: "楊駿倒臺，八王之亂開始"
+    start: "291-03"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [賈南風, 司馬瑋, 楊駿]}
+    kid: "賈皇后聯合楚王司馬瑋等人，除掉掌權的楊駿。接下來幾位司馬家的王爺為了朝廷的指揮權不斷爭鬥。"
+    detail: "三月改元元康。八王是先後參與爭權的八位宗室，並非同時從各自的封國起兵。"
+    sources: [晉書·惠帝紀, 晉書·八王傳, 資治通鑑·卷82]
+    status: draft
+
+  - id: cn.291-jia-rules
+    type: politics
+    title: "賈皇后掌握朝政"
+    start: "291-06"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [賈南風, 司馬瑋, 司馬亮, 衛瓘]}
+    kid: "賈皇后叫楚王司馬瑋帶兵對付司馬亮和衛瓘，之後又處置了司馬瑋。這場宮廷爭鬥過後，朝廷大事多由賈皇后決定。"
+    sources: [晉書·惠帝紀, 資治通鑑·卷82]
+    status: draft
+
+  - id: cn.296-qiuchi-settlement
+    type: migration
+    title: "楊茂搜在仇池安置避難者"
+    start: "296-12"
+    place: cn.qiuchi
+    importance: 2
+    sides:
+      - {polity: cn.yang-maosou, leaders: [楊茂搜]}
+    kid: "關隴一帶打仗，不少人離開家園。氐人首領楊茂搜帶部眾到仇池山，接納了一些從關中逃來的百姓。"
+    detail: "《通鑑》繫元康六年十二月，自略陽還保仇池。地圖顯示西和一帶據點，武都郡其他屬縣歸屬不明。"
+    sources: [晉書·氐傳, 資治通鑑·卷82]
+    status: draft
+
+  - id: cn.297-zhou-chu-liumo
+    type: battle
+    title: "周處在六陌戰死"
+    start: "297-01"
+    place: cn.liumo
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [周處, 盧播]}
+      - {polity: cn.qi-wannian, leaders: [齊萬年]}
+    winner: cn.qi-wannian
+    kid: "周處帶兵迎戰齊萬年。他請求後方派人支援，直到隊伍用完箭，援軍還沒到。周處在六陌戰死。"
+    detail: "《通鑑》記齊萬年於前年八月被推為首領、圍涇陽，文中六陌、梁山均在關中。戰地比定待考。郡治的持續控制不明，卡片列部眾而地圖沿用晉色。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.huaili, [108.47, 34.49], cn.liumo], label: 晉軍出陣}
+      - {polity: cn.qi-wannian, kind: march, path: [[108.17, 34.64], cn.liumo], label: 齊萬年軍}
+    sources: [晉書·惠帝紀, 晉書·周處傳, 資治通鑑·卷82]
+    status: draft
+
+  - id: cn.298-refugees-head-to-shu
+    type: migration
+    title: "關隴百姓翻山入蜀"
+    start: "~298-07"
+    place: cn.jiange
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [關隴流民, 李特]}
+    kid: "西北連年饑荒，又有戰事。李特和許多百姓沿山谷南下，經過險要的山口，想到蜀地找糧食和住處。"
+    detail: "《通鑑》在元康八年敘述入蜀請求，月份未載。路線用秦嶺西側嘉陵江廊道銜接漢中與劍門，表示流民大致方向。"
+    routes:
+      - {polity: cn.jin, kind: migration, path: [cn.ji-tianshui, cn.hechi, cn.yangpingguan, cn.jiameng, cn.jiange, cn.mianzhu], label: 關隴入蜀}
+    sources: [晉書·李特載記, 資治通鑑·卷82]
+    status: draft
+
+  - id: cn.299-qi-wannian-defeated
+    type: battle
+    title: "孟觀打敗齊萬年"
+    start: "299-01"
+    place: cn.zhongting
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [孟觀]}
+      - {polity: cn.qi-wannian, leaders: [齊萬年]}
+    winner: cn.jin
+    kid: "西北的戰事拖了好幾年。晉將孟觀在中亭打敗齊萬年的軍隊，抓住齊萬年，這場叛亂才告一段落。"
+    detail: "《通鑑》繫元康九年正月。中亭比定有歧說，路線取渭北走廊示意，孟觀個別營地不詳。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.huaili, cn.meixian, cn.zhongting], label: 西行至中亭}
+    sources: [晉書·惠帝紀, 資治通鑑·卷83]
+    status: draft
+
+  - id: cn.299-meat-porridge
+    type: story
+    title: "「何不食肉糜」的故事"
+    start: "~299-08"
+    place: cn.luoyang
+    importance: 3
+    sides:
+      - {polity: cn.jin, leaders: [司馬衷]}
+    kid: "史書說，有人告訴晉惠帝，百姓鬧饑荒、沒有糧食。惠帝問，為什麼不吃肉粥呢？這句話顯出宮裡和百姓的生活相差很遠。"
+    detail: "《晉書》在惠帝紀末回述此事，無年、月。《通鑑》敘在元康九年事中，月份取八月示意。"
+    sources: [晉書·惠帝紀, 資治通鑑·卷83]
+    status: draft
+
+  - id: cn.300-jia-overthrown
+    type: politics
+    title: "趙王司馬倫廢掉賈皇后"
+    start: "300-04"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬倫, 孫秀, 賈南風]}
+    kid: "賈皇后讓司馬遹失去太子身分，後來又派人害死他。趙王司馬倫利用朝臣的不滿，帶兵進宮廢去賈皇后，自己掌權。"
+    sources: [晉書·惠帝紀, 資治通鑑·卷83]
+    status: draft
+
+  - id: cn.301-lun-usurps
+    type: succession
+    title: "趙王司馬倫搶走皇位"
+    start: "301-01"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.sima-lun, leaders: [司馬倫, 孫秀]}
+      - {polity: cn.jin, leaders: [司馬衷]}
+    kid: "趙王司馬倫逼惠帝離開皇宮，自己登上皇位。齊王、成都王和河間王隨後起兵，要讓惠帝回來。"
+    detail: "司馬倫改元建始。惠帝被移到金墉城，四月才回宮，並改元永寧。"
+    sources: [晉書·惠帝紀, 資治通鑑·卷84]
+    status: draft
+
+  - id: cn.301-zhang-gui-hexi
+    type: politics
+    title: "張軌前往河西治理涼州"
+    start: "301-01"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [張軌]}
+    kid: "張軌到姑臧擔任涼州刺史。中原愈來愈亂時，他一面守住河西，一面保留與晉朝的往來。"
+    sources: [晉書·張軌傳, 資治通鑑·卷84]
+    status: draft
+
+  - id: cn.301-kings-challenge-lun
+    type: battle
+    title: "三王聯軍向洛陽進逼"
+    start: "301-03"
+    end: "301-04"
+    place: cn.xingyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬冏, 司馬穎, 司馬顒]}
+      - {polity: cn.sima-lun, leaders: [司馬倫, 孫秀]}
+    winner: cn.jin
+    kid: "齊王司馬冏從東邊起兵，成都王司馬穎從鄴出發。河間王司馬顒也加入，他們一起對抗趙王司馬倫。"
+    detail: "書中並載潁陰、陽翟一帶及黃河北岸的交戰，圖線呈現會攻方向。四月王輿等人倒向聯軍，惠帝回宮，改元永寧。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.xu, cn.changshe, cn.xingyang, cn.hulao, cn.luoyang], label: 齊王向西}
+      - {polity: cn.jin, kind: march, path: [cn.ye, cn.liyang-ford, [114.12, 35.3], cn.xingyang], label: 成都王南下}
+      - {polity: cn.sima-lun, kind: march, path: [cn.luoyang, cn.hulao, cn.xingyang], label: 趙王軍迎戰}
+    sources: [資治通鑑·卷84, 晉書·八王傳]
+    status: draft
+
+  - id: cn.301-li-te-organizes
+    type: battle
+    title: "李特的隊伍在綿竹立足"
+    start: "301-10"
+    place: cn.mianzhu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李特, 李流]}
+      - {polity: cn.jin, leaders: [羅尚, 辛冉]}
+    winner: cn.li-te
+    kid: "從北邊搬來的百姓想留在蜀地。官軍夜裡來攻打他們的營地，李特擊退官軍，更多人加入他的隊伍。"
+    routes:
+      - {polity: cn.li-te, kind: march, path: [[104.42, 31.24], cn.mianzhu], label: 流民軍合營}
+      - {polity: cn.jin, kind: raid, path: [cn.luo-yi, cn.mianzhu], label: 官軍來襲}
+    sources: [晉書·李特載記, 資治通鑑·卷84]
+    status: draft
+
+  - id: cn.302-changsha-takes-power
+    type: politics
+    title: "長沙王司馬乂接手朝政"
+    start: "302-12"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬乂, 司馬冏]}
+    kid: "河間王等人要求齊王交出權力。長沙王司馬乂先在洛陽打敗齊王，留在惠帝身邊處理軍政。"
+    detail: "齊王被殺，同月改元太安。《通鑑》以太安元年統攝當年敘事，正式改元在十二月。"
+    sources: [晉書·惠帝紀, 資治通鑑·卷84]
+    status: draft
+
+  - id: cn.303-li-te-shaocheng
+    type: siege
+    title: "李特攻進成都少城"
+    start: "303-01"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李特]}
+      - {polity: cn.jin, leaders: [羅尚]}
+    winner: cn.li-te
+    kid: "成都有內外相連的兩座城。蜀郡太守把少城交給了李特，晉將羅尚仍守著太城。兩邊各據一處，城外也有百姓築堡自保。"
+    detail: "《通鑑》繫太安二年正月改元建初，《晉書·李特載記》作太安元年。二月羅尚與城外各堡反攻，李特戰死，李流繼領部眾。"
+    routes:
+      - {polity: cn.li-te, kind: march, path: [cn.pi-shu, cn.chengdu], label: 攻入少城}
+    sources: [晉書·李特載記, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.303-zhang-chang-rises
+    type: politics
+    title: "張昌在江夏起兵"
+    start: "303-05"
+    place: cn.anlu
+    importance: 2
+    sides:
+      - {polity: cn.zhang-chang, leaders: [張昌, 丘沈]}
+      - {polity: cn.jin, leaders: [弓欽]}
+    kid: "朝廷徵兵去蜀地打仗。許多人不想遠行，聚到江夏。張昌帶著其中一些人攻下安陸，戰事接著擴散到長江沿岸。"
+    detail: "張昌推丘沈改名劉尼，立為首領並建元神鳳。張昌部的各路控制時間不一，版圖依可辨認的軍隊據點近似。"
+    sources: [晉書·惠帝紀, 晉書·張昌傳, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.303-tao-kan-jingling
+    type: battle
+    title: "陶侃在竟陵打退張昌"
+    start: "~303-07"
+    place: cn.jingling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [陶侃, 劉弘]}
+      - {polity: cn.zhang-chang, leaders: [張昌]}
+    winner: cn.jin
+    kid: "張昌的軍隊一度攻到漢水附近。荊州長官劉弘派陶侃等人出戰。張昌在竟陵附近打敗仗，逃進山裡。"
+    detail: "《通鑑》將竟陵交戰敘於七月一組，未明記日月。《晉書》又有奉命討、擒獲先後之別。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.xiangyang, cn.yicheng, [112.45, 31.08], cn.jingling], label: 荊州軍東進}
+      - {polity: cn.zhang-chang, kind: retreat, path: [cn.anlu, cn.jingling, [113.76, 29.36]], label: 江夏軍退走}
+    sources: [晉書·陶侃傳, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.303-kings-besiege-luoyang
+    type: siege
+    title: "兩位王爺出兵圍洛陽"
+    start: "303-08"
+    end: "304-01"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.sima-ying, leaders: [司馬穎, 陸機], team: 1}
+      - {polity: cn.sima-yong, leaders: [司馬顒, 張方], team: 1}
+      - {polity: cn.jin, leaders: [司馬乂, 司馬衷], team: 2}
+    kid: "成都王司馬穎和河間王司馬顒從兩面逼近洛陽。長沙王司馬乂帶著惠帝守城，兩軍打了好幾個月。"
+    detail: "八月上表、九月接戰、十月陸機在建春門外敗北。次年正月城中將領拘禁長沙王，張方將他殺害。開城後朝廷改元永安。"
+    routes:
+      - {polity: cn.sima-yong, kind: march, path: [cn.changan, cn.zheng-huazhou, cn.tongguan, cn.huxian, cn.hangu, cn.luoyang], label: 關中軍東進}
+      - {polity: cn.sima-ying, kind: march, path: [cn.ye, cn.liyang-ford, [114.05, 35.27], cn.hulao, cn.luoyang-jianchun], label: 鄴軍南下}
+    sources: [晉書·惠帝紀, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.303-li-xiong-enters-chengdu
+    type: siege
+    title: "羅尚撤離，李雄進成都"
+    start: "303-閏12"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李雄, 李驤]}
+      - {polity: cn.jin, leaders: [羅尚]}
+    winner: cn.li-te
+    kid: "成都守軍的糧食快用完了。羅尚趁夜從水路離開，留守的人開門，李雄的軍隊進了成都。"
+    detail: "《通鑑》繫太安二年閏月，承十二月。羅尚經牛鞞水東撤，後至江陽。地圖用沱江水系標出大致方向。"
+    routes:
+      - {polity: cn.li-te, kind: march, path: [cn.pi-shu, cn.chengdu], label: 郫軍進城}
+      - {polity: cn.jin, kind: retreat, path: [cn.chengdu, [104.55, 30.39], [104.65, 30.12], [104.87, 29.59], cn.jiangyang-jin], label: 沿水路撤離}
+    sources: [資治通鑑·卷85, 晉書·惠帝紀, 晉書·李雄載記]
+    status: draft

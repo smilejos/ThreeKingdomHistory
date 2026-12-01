@@ -1,0 +1,380 @@
+# 郡界固定使用太康二年圖格。各郡在四月初先有歸屬，之後只記實際控制變更。
+status: draft
+changes:
+  # ── 司州 ──
+  - {t: "280-04", unit: jin281.henan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xingyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.hongnong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shangluo, owner: cn.jin}
+  - {t: "280-04", unit: jin281.pingyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.hedong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.ji, owner: cn.jin}
+  - {t: "280-04", unit: jin281.henei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guangping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yangping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dunqiu, owner: cn.jin}
+  # ── 兗州 ──
+  - {t: "280-04", unit: jin281.chenliu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.puyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiyin, owner: cn.jin}
+  - {t: "280-04", unit: jin281.gaoping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.rencheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dongping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jibei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.taishan, owner: cn.jin}
+  # ── 豫州 ──
+  - {t: "280-04", unit: jin281.yingchuan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.runan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xiangcheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.ruyin, owner: cn.jin}
+  - {t: "280-04", unit: jin281.liang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.pei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.qiao, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yiyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.anfeng, owner: cn.jin}
+  # ── 冀州 ──
+  - {t: "280-04", unit: jin281.zhao, owner: cn.jin}
+  - {t: "280-04", unit: jin281.julu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.anping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.pingyuan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.leling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.bohai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zhangwu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.hejian, owner: cn.jin}
+  - {t: "280-04", unit: jin281.gaoyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.boling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.qinghe, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zhongshan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.changshan, owner: cn.jin}
+  # ── 幽州 ──
+  - {t: "280-04", unit: jin281.fanyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.beiping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shanggu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guangning, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.liaoxi, owner: cn.jin}
+  # ── 平州 ──
+  - {t: "280-04", unit: jin281.changli, owner: cn.jin}
+  - {t: "280-04", unit: jin281.liaodong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lelang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xuantu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.daifang, owner: cn.jin, note: 曹魏時已從樂浪南部分置，沿用平州晉守。}
+  # ── 并州 ──
+  - {t: "280-04", unit: jin281.taiyuan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shangdang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xihe, owner: cn.jin, note: 西晉西河已收縮到離石、介休附近的山西一側。}
+  - {t: "280-04", unit: jin281.leping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yanmen, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xinxing, owner: cn.jin, note: 治今山西忻州的九原，與包頭的漢五原郡九原不同。}
+  # ── 雍州 ──
+  - {t: "280-04", unit: jin281.jingzhao, owner: cn.jin}
+  - {t: "280-04", unit: jin281.fengyi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.fufeng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.anding, owner: cn.jin}
+  - {t: "280-04", unit: jin281.beidi, owner: cn.jin, note: 以內徙後的泥陽、富平近似，東漢舊北地核心仍在圖格之外。}
+  - {t: "280-04", unit: jin281.shiping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xinping, owner: cn.jin}
+  # ── 涼州 ──
+  - {t: "280-04", unit: jin281.jincheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xiping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wuwei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zhangye, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xijun, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiuquan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dunhuang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xihai, owner: cn.jin, note: 《晉書》列居延為西海郡，沿接東漢末圖的居延。}
+  # ── 秦州 ──
+  - {t: "280-04", unit: jin281.longxi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.nanan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.tianshui, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lueyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wudu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yinping, owner: cn.jin}
+  # ── 梁州 ──
+  - {t: "280-04", unit: jin281.hanzhong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zitong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guanghan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xindu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.fuling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.ba, owner: cn.jin}
+  - {t: "280-04", unit: jin281.baxi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.badong, owner: cn.jin}
+  # ── 益州 ──
+  - {t: "280-04", unit: jin281.shu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.qianwei, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wenshan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.hanjia, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiangyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zhuti, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yuexi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.zangke, owner: cn.jin}
+  # ── 寧州 ──
+  - {t: "280-04", unit: jin281.yunnan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xinggu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jianning, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yongchang, owner: cn.jin}
+  # ── 青州 ──
+  - {t: "280-04", unit: jin281.qi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jinan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lean, owner: cn.jin}
+  - {t: "280-04", unit: jin281.chengyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.donglai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.changguang, owner: cn.jin}
+  # ── 徐州 ──
+  - {t: "280-04", unit: jin281.pengcheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xiapi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.donghai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.langya, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dongguan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guangling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.linhuai, owner: cn.jin}
+  # ── 荊州 ──
+  - {t: "280-04", unit: jin281.jiangxia, owner: cn.jin}
+  - {t: "280-04", unit: jin281.nanjun, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xiangyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.nanyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shunyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yiyang-n, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xincheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.weixing, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shangyong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jianping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yidu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.nanping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wuling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.tianmen, owner: cn.jin}
+  - {t: "280-04", unit: jin281.changsha, owner: cn.jin}
+  - {t: "280-04", unit: jin281.hengyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xiangdong, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lingling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shaoling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guiyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wuchang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.ancheng, owner: cn.jin}
+  # ── 揚州 ──
+  - {t: "280-04", unit: jin281.danyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xuancheng, owner: cn.jin}
+  - {t: "280-04", unit: jin281.huainan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.lujiang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.piling, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wuxing, owner: cn.jin}
+  - {t: "280-04", unit: jin281.kuaiji, owner: cn.jin}
+  - {t: "280-04", unit: jin281.dongyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xinan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.linhai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jianan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yuzhang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.linchuan, owner: cn.jin}
+  - {t: "280-04", unit: jin281.poyang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.luling, owner: cn.jin}
+  # ── 交州 ──
+  - {t: "280-04", unit: jin281.hepu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiaozhi, owner: cn.jin}
+  - {t: "280-04", unit: jin281.xinchang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.wuping, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiuzhen, owner: cn.jin}
+  - {t: "280-04", unit: jin281.jiude, owner: cn.jin}
+  - {t: "280-04", unit: jin281.rinan, owner: cn.jin, note: 按《地理志》太康初列日南，沿用東漢末段的江北郡地。象林留在林邑標記範圍。}
+  # ── 廣州 ──
+  - {t: "280-04", unit: jin281.nanhai, owner: cn.jin}
+  - {t: "280-04", unit: jin281.linhe, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shian, owner: cn.jin}
+  - {t: "280-04", unit: jin281.shixing, owner: cn.jin}
+  - {t: "280-04", unit: jin281.cangwu, owner: cn.jin}
+  - {t: "280-04", unit: jin281.yulin, owner: cn.jin}
+  - {t: "280-04", unit: jin281.guilin, owner: cn.jin}
+  - {t: "280-04", unit: jin281.gaoliang, owner: cn.jin}
+  - {t: "280-04", unit: jin281.gaoxing, owner: cn.jin}
+  - {t: "280-04", unit: jin281.ningpu, owner: cn.jin}
+
+  # 宮廷爭權與巴蜀流民
+  - {t: "301-01", unit: jin281.henan, owner: cn.sima-lun, event: cn.301-lun-usurps, note: "司馬倫控制都城。"}
+  - {t: "301-04", unit: jin281.henan, owner: cn.jin, event: cn.301-kings-challenge-lun, note: "惠帝回宮。"}
+  - {t: "301-10", unit: jin281.xindu, owner: cn.li-te, event: cn.301-li-te-organizes, note: "285 年新都郡已併入廣漢，保留舊格近似流民綿竹營地及周圍的控制區。"}
+  - {t: "301-10", unit: jin281.guanghan, owner: cn.li-te, event: cn.301-li-te-organizes, note: "《通鑑》卷84，李特擊敗辛冉後進據廣漢，任李超為太守。"}
+  - {t: "~302-06", unit: jin281.zitong, owner: cn.li-te, note: "《通鑑》卷84，八月前李蕩破衙博，梓潼守軍退、巴西郡丞以郡降。"}
+  - {t: "~302-06", unit: jin281.baxi, owner: cn.li-te, note: "《通鑑》卷84，八月前李蕩破衙博，梓潼守軍退、巴西郡丞以郡降。"}
+  - {t: "303-01", unit: jin281.shu, owner: [cn.jin, cn.li-te], event: cn.303-li-te-shaocheng, note: "成都少城、太城分據。"}
+  - {t: "303-02", unit: jin281.shu, owner: cn.jin, event: cn.303-li-te-shaocheng, note: "羅尚反攻，李特戰死。"}
+  - {t: "303-05", unit: jin281.jiangxia, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "安陸失守。"}
+  - {t: "~303-07", unit: jin281.wuling, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰等所部攻取諸郡，取夏秋之交近似。"}
+  - {t: "~303-07", unit: jin281.lingling, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰等所部攻取諸郡，取夏秋之交近似。"}
+  - {t: "~303-07", unit: jin281.yuzhang, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰等所部攻取諸郡，取夏秋之交近似。"}
+  - {t: "~303-07", unit: jin281.wuchang, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰等所部攻取諸郡，取夏秋之交近似。"}
+  - {t: "~303-07", unit: jin281.changsha, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰等所部攻取諸郡，取夏秋之交近似。"}
+  - {t: "~303-07", unit: jin281.danyang, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.wu, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.wuxing, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.kuaiji, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.piling, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.xuancheng, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-07", unit: jin281.linhuai, owner: cn.zhang-chang, event: cn.303-zhang-chang-rises, note: "石冰攻揚州，封雲在臨淮起兵。以下游已舉兵或後來反攻的核心地帶近似。"}
+  - {t: "~303-08", unit: jin281.jiangxia, owner: cn.jin, event: cn.303-tao-kan-jingling, note: "陶侃擊破張昌後，荊州先復，東面石冰仍在。諸郡接管確月未詳。"}
+  - {t: "~303-08", unit: jin281.wuling, owner: cn.jin, event: cn.303-tao-kan-jingling, note: "陶侃擊破張昌後，荊州先復，東面石冰仍在。諸郡接管確月未詳。"}
+  - {t: "~303-08", unit: jin281.lingling, owner: cn.jin, event: cn.303-tao-kan-jingling, note: "陶侃擊破張昌後，荊州先復，東面石冰仍在。諸郡接管確月未詳。"}
+  - {t: "~303-08", unit: jin281.wuchang, owner: cn.jin, event: cn.303-tao-kan-jingling, note: "陶侃擊破張昌後，荊州先復，東面石冰仍在。諸郡接管確月未詳。"}
+  - {t: "~303-08", unit: jin281.changsha, owner: cn.jin, event: cn.303-tao-kan-jingling, note: "陶侃擊破張昌後，荊州先復，東面石冰仍在。諸郡接管確月未詳。"}
+  - {t: "303-08", unit: jin281.wei, owner: cn.sima-ying, event: cn.303-kings-besiege-luoyang, note: "鄴、頓丘相連，按司馬穎出兵與司馬穎後來在頓丘被捕的活動區近似。"}
+  - {t: "303-08", unit: jin281.dunqiu, owner: cn.sima-ying, event: cn.303-kings-besiege-luoyang, note: "鄴、頓丘相連，按司馬穎出兵與司馬穎後來在頓丘被捕的活動區近似。"}
+  - {t: "303-08", unit: jin281.jingzhao, owner: cn.sima-yong, event: cn.303-kings-besiege-luoyang, note: "司馬顒控制長安，張方兼馮翊太守。皇甫重守天水，秦州保留晉色。"}
+  - {t: "303-08", unit: jin281.fengyi, owner: cn.sima-yong, event: cn.303-kings-besiege-luoyang, note: "司馬顒控制長安，張方兼馮翊太守。皇甫重守天水，秦州保留晉色。"}
+  - {t: "303-09", unit: jin281.henan, owner: [cn.jin, cn.sima-yong], event: cn.303-kings-besiege-luoyang, note: "張方由西入洛，守城者仍據宮城，往後相持數月。"}
+  - {t: "~303-10", unit: jin281.qianwei, owner: cn.li-te, event: cn.303-li-xiong-enters-chengdu, note: "李驤攻破犍為，擄太守，確月從《通鑑》秋冬段推估。"}
+  - {t: "303-閏12", unit: jin281.shu, owner: cn.li-te, event: cn.303-li-xiong-enters-chengdu, note: "羅尚出走，成都易手。"}
+  - {t: "304-01", unit: jin281.henan, owner: cn.jin, event: cn.303-kings-besiege-luoyang, note: "長沙王被捕，張方旋回關中；鄴幕府控制宿衛，洛陽留在晉廷名下。"}
+  - {t: "304-03", unit: jin281.danyang, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.wu, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.wuxing, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.kuaiji, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.piling, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.xuancheng, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.linhuai, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-03", unit: jin281.yuzhang, owner: cn.jin, event: cn.304-shi-bing-defeated, note: "石冰軍解體，揚徐及豫章陸續復晉。"}
+  - {t: "304-08", unit: jin281.wei, owner: cn.jin, event: cn.304-wang-jun-takes-ye, note: "王浚攻入鄴後返幽州，晉方諸軍接續。"}
+  - {t: "304-08", unit: jin281.dunqiu, owner: cn.jin, event: cn.304-wang-jun-takes-ye, note: "王浚攻入鄴後返幽州，晉方諸軍接續。"}
+  - {t: "304-08", unit: jin281.henan, owner: cn.sima-yong, event: cn.304-emperor-taken-west, note: "張方攻退上官巳，入洛接掌軍隊。"}
+  - {t: "304-08", unit: jin281.xihe, owner: cn.liu-yuan, event: cn.304-liu-yuan-raises-banner, note: "離石、左國城為劉淵根據地，拓跋一度擊破，劉淵仍能聚兵。"}
+  - {t: "304-12", unit: jin281.henan, owner: cn.jin, event: cn.304-emperor-taken-west, note: "長安詔命高密王守洛陽，城內此前已設留臺。"}
+  - {t: "~304-12", unit: jin281.shangdang, owner: cn.liu-yuan, note: "《通鑑》卷85，劉曜取上黨泫氏、屯留、長子，按多縣失守推估其軍在上黨南部取得優勢。"}
+  - {t: "305-12", unit: jin281.danyang, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.wu, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.wuxing, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.kuaiji, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.piling, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.xuancheng, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.dongyang, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.xinan, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.linhai, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "據丹陽、分任親族及江東大郡，依《陳敏傳》與《通鑑》卷86，按可辨識範圍近似。"}
+  - {t: "305-12", unit: jin281.yuzhang, owner: cn.chen-min, event: cn.305-chen-min-jiangdong, note: "陳恢南略江州，刺史退守弋陽。江州各郡持續控制未詳，僅用首郡近似。"}
+  - {t: "305-12", unit: jin281.henan, owner: cn.sima-yong, note: "《通鑑》卷86，受司馬顒起用的司馬穎進據洛陽，兩人復在同一陣營。"}
+  - {t: "306-01", unit: jin281.henan, owner: cn.jin, note: "《通鑑》卷86，宋冑等擊破穎將，司馬穎西奔。"}
+  - {t: "306-05", unit: jin281.jingzhao, owner: cn.jin, event: cn.306-yue-retakes-changan, note: "祁弘攻進長安，關中諸軍失去河間王指揮。"}
+  - {t: "306-05", unit: jin281.fengyi, owner: cn.jin, event: cn.306-yue-retakes-changan, note: "祁弘攻進長安，關中諸軍失去河間王指揮。"}
+  - {t: "307-03", unit: jin281.danyang, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.wu, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.wuxing, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.kuaiji, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.piling, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.xuancheng, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.dongyang, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.xinan, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.linhai, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-03", unit: jin281.yuzhang, owner: cn.jin, event: cn.307-chen-min-falls, note: "江東諸軍響應，陳敏軍敗。"}
+  - {t: "307-05", unit: jin281.wei, owner: cn.local, note: "《通鑑》卷86，汲桑、石勒攻陷鄴城。"}
+  - {t: "307-08", unit: jin281.wei, owner: cn.jin, note: "《通鑑》卷86，苟晞在東武陽等處重創汲桑軍，晉將再守鄴。"}
+
+  # 平陽、洛陽、長安和太行兩側
+  - {t: "308-07", unit: jin281.pingyang, owner: cn.liu-yuan, event: cn.308-liu-yuan-puzi, note: "平陽太守出走，河東太守戰死，漢軍在汾水下游建立根據。"}
+  - {t: "308-07", unit: jin281.hedong, owner: cn.liu-yuan, event: cn.308-liu-yuan-puzi, note: "平陽太守出走，河東太守戰死，漢軍在汾水下游建立根據。"}
+  - {t: "308-09", unit: jin281.wei, owner: cn.liu-yuan, note: "《通鑑》卷86，漢軍攻鄴，晉將和郁棄城。後見王浚、劉琨系統仍爭魏郡。"}
+  - {t: "309-10", unit: jin281.henan, owner: [cn.jin, cn.liu-yuan], event: cn.309-first-luoyang-siege, note: "漢軍再次進圍洛陽。"}
+  - {t: "~309-10", unit: jin281.zitong, owner: cn.jin, note: "《通鑑》卷87，李離遇害，梓潼歸羅尚。《懷帝紀》放在九月組，採《通鑑》十月。"}
+  - {t: "~309-10", unit: jin281.baxi, owner: cn.jin, note: "《晉書·李雄載記》與梓潼內變並敘文碩以巴西降羅尚。確月未詳。"}
+  - {t: "309-11", unit: jin281.henan, owner: cn.jin, event: cn.309-first-luoyang-siege, note: "洛陽仍由晉軍守住。"}
+  - {t: "309-11", unit: jin281.anping, owner: cn.liu-yuan, note: "《通鑑》卷87，石勒攻信都、殺冀州刺史；其後王浚名領冀州，治所仍反覆受攻。"}
+  - {t: "310-04", unit: jin281.anping, owner: cn.jin, note: "《通鑑》卷87，王浚遣將在廣宗破漢冀州刺史劉靈，按信都南部晉方復有勢力近似。"}
+  - {t: "310-07", unit: jin281.henei, owner: cn.liu-yuan, note: "《通鑑》卷87，漢軍得懷城。郭默收集晉方餘眾據塢，後復守懷。"}
+  - {t: "~311-01", unit: jin281.langya, owner: cn.liu-yuan, note: "《通鑑》卷87，曹嶷破琅邪、北入齊地；苟晞一度反擊，歲首前後復敗。"}
+  - {t: "~311-01", unit: jin281.qi, owner: cn.liu-yuan, note: "《通鑑》卷87，曹嶷破琅邪、北入齊地；苟晞一度反擊，歲首前後復敗。"}
+  - {t: "311-01", unit: jin281.zitong, owner: cn.li-te, event: cn.311-cheng-takes-fu, note: "李驤取涪城，李始取巴西。"}
+  - {t: "311-01", unit: jin281.baxi, owner: cn.li-te, event: cn.311-cheng-takes-fu, note: "李驤取涪城，李始取巴西。"}
+  - {t: "311-02", unit: jin281.yingchuan, owner: cn.liu-yuan, event: cn.311-ningping, note: "石勒在寧平城之戰前已攻下許昌。"}
+  - {t: "311-05", unit: jin281.changsha, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-05", unit: jin281.hengyang, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-05", unit: jin281.xiangdong, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-05", unit: jin281.shaoling, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-05", unit: jin281.lingling, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-05", unit: jin281.guiyang, owner: cn.du-tao, event: cn.311-du-tao-rises, note: "五月流民攻取湘州多郡。各處表現按郡治和受襲程度近似，仍有晉軍據點。"}
+  - {t: "311-06", unit: jin281.henan, owner: cn.liu-yuan, event: cn.311-luoyang-falls, note: "洛陽失守，懷帝被俘。"}
+  - {t: "311-07", unit: jin281.yan, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.fanyang, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.beiping, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.shanggu, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.guangning, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.dai, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-07", unit: jin281.liaoxi, owner: cn.wang-jun, event: cn.311-wang-jun-sets-up, note: "王浚從幽州發出假署，塗色用薊城及由其勢力主導的幽州郡格。"}
+  - {t: "311-08", unit: jin281.jingzhao, owner: cn.liu-yuan, event: cn.311-han-first-changan, note: "漢軍由潼關至下邽，司馬模投降。"}
+  - {t: "311-08", unit: jin281.fengyi, owner: cn.liu-yuan, event: cn.311-han-first-changan, note: "漢軍由潼關至下邽，司馬模投降。"}
+  - {t: "~311-09", unit: jin281.qiao, owner: cn.liu-yuan, note: "《通鑑》卷87，石勒抓到據蒙城的苟晞、豫章王端，譙郡南部受其控制，用太康郡格近似。"}
+  - {t: "~311-10", unit: jin281.wei, owner: cn.jin, note: "《通鑑》卷88追述劉演守鄴，暫取永嘉五年秋冬。"}
+  - {t: "312-04", unit: jin281.jingzhao, owner: cn.jin, event: cn.312-jin-recovers-changan, note: "賈疋與關中守將會兵，漢軍撤出。"}
+  - {t: "312-04", unit: jin281.fengyi, owner: cn.jin, event: cn.312-jin-recovers-changan, note: "賈疋與關中守將會兵，漢軍撤出。"}
+  - {t: "~312-05", unit: jin281.henei, owner: cn.jin, note: "《通鑑》卷88，郭默還守懷城，五月漢軍來攻。取其復守的近似時點。"}
+  - {t: "312-07", unit: jin281.guangping, owner: cn.shi-le, event: cn.312-shi-le-xiangguo, note: "石勒據襄國，以張賓建議經營趙魏與鄰近兩格，位置以襄國和交通線近似。"}
+  - {t: "312-07", unit: jin281.zhao, owner: cn.shi-le, event: cn.312-shi-le-xiangguo, note: "石勒據襄國，以張賓建議經營趙魏與鄰近兩格，位置以襄國和交通線近似。"}
+  - {t: "312-08", unit: jin281.taiyuan, owner: cn.liu-yuan, note: "《通鑑》卷88，太原太守以晉陽降漢，劉琨遁往常山。"}
+  - {t: "~312-08", unit: jin281.xinxing, owner: cn.liu-yuan, note: "《通鑑》卷87歲末已敘邢延以新興附漢，卷88再敘漢軍入并州，本圖以這波漢軍進佔的明確年月近似。"}
+  - {t: "312-10", unit: jin281.taiyuan, owner: cn.jin, note: "《通鑑》卷88，拓跋猗盧援助劉琨，劉曜撤出晉陽。"}
+  - {t: "~312-11", unit: jin281.anping, owner: cn.shi-le, note: "《通鑑》卷88，石勒在襄國取冀州諸壁壘；治守反覆，以二郡作早期東向延伸近似。"}
+  - {t: "~312-11", unit: jin281.yangping, owner: cn.shi-le, note: "《通鑑》卷88，石勒在襄國取冀州諸壁壘；治守反覆，以二郡作早期東向延伸近似。"}
+  - {t: "313-04", unit: jin281.lelang, owner: cn.local, note: "《通鑑》卷88敘張統與高句麗交戰，又率部分群眾西投慕容氏。舊土間段用地方色。"}
+  - {t: "313-04", unit: jin281.daifang, owner: cn.local, note: "《通鑑》卷88敘張統與高句麗交戰，又率部分群眾西投慕容氏。舊土間段用地方色。"}
+  - {t: "~313-05", unit: jin281.wei, owner: cn.shi-le, note: "《通鑑》卷88，劉演失守鄴後轉守廩丘。以建興元年四月至五月相關敘事近似。"}
+  - {t: "~313-05", unit: jin281.xiangcheng, owner: cn.shi-le, note: "《通鑑》卷88，孔萇擊定陵，附近郡縣相繼被石勒取得；晉將以滎陽等要點繼續抵抗。"}
+  - {t: "313-10", unit: jin281.lelang, owner: cn.goguryeo, event: cn.313-goguryeo-takes-lelang, note: "美川王冬十月進兵，郡治易手按本年軍事結果近似。"}
+  - {t: "~313-11", unit: jin281.hanzhong, owner: cn.yang-maosou, event: cn.313-chouchi-hanzhong, note: "楊難敵入漢中。武都用其仇池根據地近似，邊緣屬縣仍有不同歸屬。"}
+  - {t: "~313-11", unit: jin281.wudu, owner: cn.yang-maosou, event: cn.313-chouchi-hanzhong, note: "楊難敵入漢中。武都用其仇池根據地近似，邊緣屬縣仍有不同歸屬。"}
+  - {t: "314-03", unit: jin281.yan, owner: cn.shi-le, event: cn.314-shi-le-takes-ji, note: "石勒入薊、王浚敗亡，幽州其餘各處隨後分散。"}
+  - {t: "314-03", unit: jin281.fanyang, owner: cn.shi-le, event: cn.314-shi-le-takes-ji, note: "石勒入薊、王浚敗亡，幽州其餘各處隨後分散。"}
+  - {t: "314-03", unit: jin281.beiping, owner: cn.shi-le, event: cn.314-shi-le-takes-ji, note: "石勒入薊、王浚敗亡，幽州其餘各處隨後分散。"}
+  - {t: "314-03", unit: jin281.shanggu, owner: cn.shi-le, event: cn.314-shi-le-takes-ji, note: "石勒入薊、王浚敗亡，幽州其餘各處隨後分散。"}
+  - {t: "314-03", unit: jin281.guangning, owner: cn.shi-le, event: cn.314-shi-le-takes-ji, note: "石勒入薊、王浚敗亡，幽州其餘各處隨後分散。"}
+  - {t: "314-03", unit: jin281.liaoxi, owner: cn.duan, event: cn.314-shi-le-takes-ji, note: "王浚敗後，其部屬赴令支依段部，遼西郡用作段部的核心地帶近似。"}
+  - {t: "314-03", unit: jin281.dai, owner: cn.local, event: cn.314-shi-le-takes-ji, note: "王浚的三郡戶口此前已多遷散，石勒入薊後代郡控制不明。"}
+  - {t: "~314-03", unit: jin281.changli, owner: cn.murong, note: "《通鑑》卷89，幽州人赴昌黎依慕容廆，取昌黎郡格近似大棘城、遼西北的勢力。"}
+  - {t: "~314-04", unit: jin281.yan, owner: cn.duan, event: cn.314-shi-le-takes-ji, note: "石勒撤出，段匹磾據薊。段部由令支與薊分頭治理，北平用地理連帶近似。"}
+  - {t: "~314-04", unit: jin281.beiping, owner: cn.duan, event: cn.314-shi-le-takes-ji, note: "石勒撤出，段匹磾據薊。段部由令支與薊分頭治理，北平用地理連帶近似。"}
+  - {t: "~314-04", unit: jin281.shanggu, owner: cn.local, note: "《通鑑》卷89，石勒掠薊即還襄國。兩郡去向缺連續可考史料，先用地方色近似。"}
+  - {t: "~314-04", unit: jin281.guangning, owner: cn.local, note: "《通鑑》卷89，石勒掠薊即還襄國。兩郡去向缺連續可考史料，先用地方色近似。"}
+  - {t: "314-09", unit: jin281.daifang, owner: cn.goguryeo, event: cn.314-goguryeo-takes-daifang, note: "美川王九月攻帶方，據軍事結果近似舊郡易手。"}
+  - {t: "315-02", unit: jin281.dai, owner: cn.tuoba, event: cn.315-prince-of-dai, note: "代王得食代、常山。以代地一格近似活動區，常山仍按軍事實況，雁門陘北五縣只在報告交代。"}
+  - {t: "~315-04", unit: jin281.qi, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.jinan, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.lean, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.chengyang, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.donglai, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.changguang, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.langya, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.dongguan, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "~315-04", unit: jin281.lu, owner: cn.cao-yi, event: cn.315-cao-yi-controls-qi, note: "此前從屬漢趙，建興三年掌控齊魯郡縣後按本色示意。"}
+  - {t: "315-08", unit: jin281.changsha, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "315-08", unit: jin281.hengyang, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "315-08", unit: jin281.xiangdong, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "315-08", unit: jin281.shaoling, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "315-08", unit: jin281.lingling, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "315-08", unit: jin281.guiyang, owner: cn.jin, event: cn.315-tao-kan-recovers-xiang, note: "陶侃、應詹進入長沙，湘州重歸晉。"}
+  - {t: "~315-09", unit: jin281.zhongshan, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.changshan, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.boling, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.zhangwu, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.hejian, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.gaoyang, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.julu, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.qinghe, owner: cn.shi-le, note: "《通鑑》卷89，石勒受陝東專征任命之前已攻取冀州多地，此處依勢力擴張與後續郡治資料推估。"}
+  - {t: "~315-09", unit: jin281.dunqiu, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.ji, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.chenliu, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.jiyin, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.gaoping, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.rencheng, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.dongping, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.jibei, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.taishan, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~315-09", unit: jin281.pei, owner: cn.shi-le, note: "《晉書·地理志》敘兗州、豫北多地入石氏。留廩丘所在濮陽至 316 年石虎攻取，另取李矩實守滎陽、江東軍持守江淮。"}
+  - {t: "~316-05", unit: jin281.puyang, owner: cn.shi-le, note: "《通鑑》卷89，石虎攻破廩丘，劉演奔段部。記事在四月後、六月前，以五月近似。"}
+  - {t: "316-07", unit: jin281.beidi, owner: cn.liu-yuan, event: cn.316-liu-yao-takes-beidi, note: "劉曜圍克北地，麴允救援失敗。"}
+  - {t: "316-08", unit: jin281.jingzhao, owner: [cn.jin, cn.liu-yuan], note: "《晉書·愍帝紀》及《通鑑》卷89，劉曜逼長安、晉方堅守，故用對峙。"}
+  - {t: "~316-08", unit: jin281.fengyi, owner: cn.liu-yuan, note: "《通鑑》卷89，漢軍取北地後，渭北諸城相繼崩潰。馮翊以受影響的渭北、洛河平原近似。"}
+  - {t: "316-11", unit: jin281.jingzhao, owner: cn.liu-yuan, event: cn.316-changan-surrenders, note: "愍帝出降。"}
+  - {t: "~316-11", unit: jin281.shiping, owner: cn.liu-yuan, note: "《晉書·地理志》以建興後雍州入漢趙。關中西部的守軍分散，批次近似，安定依焦嵩在 317 年仍具領軍能力保留晉色。"}
+  - {t: "~316-11", unit: jin281.fufeng, owner: cn.liu-yuan, note: "《晉書·地理志》以建興後雍州入漢趙。關中西部的守軍分散，批次近似，安定依焦嵩在 317 年仍具領軍能力保留晉色。"}
+  - {t: "~316-11", unit: jin281.xinping, owner: cn.liu-yuan, note: "《晉書·地理志》以建興後雍州入漢趙。關中西部的守軍分散，批次近似，安定依焦嵩在 317 年仍具領軍能力保留晉色。"}
+  - {t: "~316-11", unit: jin281.shangluo, owner: cn.local, note: "戰後上洛地方間段所屬未詳，長安周邊晉軍號令中斷，保留為地方軍自守。"}
+  - {t: "316-12", unit: jin281.taiyuan, owner: cn.shi-le, note: "《通鑑》卷89，石勒圍坫城、破劉琨援兵，晉陽軍中降石勒，石勒遷陽曲、樂平之民並置官。"}
+  - {t: "316-12", unit: jin281.leping, owner: cn.shi-le, note: "《通鑑》卷89，石勒圍坫城、破劉琨援兵，晉陽軍中降石勒，石勒遷陽曲、樂平之民並置官。"}
+  - {t: "~316-12", unit: jin281.xinxing, owner: cn.shi-le, note: "《通鑑》卷89，段匹磾接應劉琨時并州已失。新興自漢趙向石勒轉色為連續控制區近似。"}
+  - {t: "317-01", unit: jin281.hongnong, owner: cn.liu-yuan, note: "《通鑑》卷90，漢兵東略弘農，宋哲奔江東。郡格以太守出奔作轉色點。"}

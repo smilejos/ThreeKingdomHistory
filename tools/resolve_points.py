@@ -15,7 +15,7 @@ import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DBF = os.path.join(ROOT, 'raw/chgis-cnty/v6_time_cnty_pts_utf_wgs84.dbf')
-TARGETS = {'han140': (184, 220), 'xihan2': (2, 2), 'qin': (-221, -207)}
+TARGETS = {'han140': (184, 220), 'xihan2': (2, 2), 'qin': (-221, -207), 'jin281': (280, 282)}
 
 
 def read_dbf(path):
@@ -114,7 +114,11 @@ def main():
             for alt in alternatives(raw):
                 for s in SUFFIXES:
                     for r in by_name.get(alt + s, []):
-                        x, y = float(r['X_COOR']), float(r['Y_COOR'])
+                        try:
+                            x, y = float(r['X_COOR']), float(r['Y_COOR'])
+                        except ValueError:
+                            # DBF 以星號表示部分縣治的座標缺值。
+                            continue
                         if bbox[0] - 1 <= x <= bbox[2] + 1 and bbox[1] - 1 <= y <= bbox[3] + 1:
                             cands.append(r)
             if not cands:

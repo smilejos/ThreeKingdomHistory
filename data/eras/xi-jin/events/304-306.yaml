@@ -1,0 +1,179 @@
+# 軍閥混戰、成都建國與漢趙興起
+events:
+  - id: cn.304-shi-bing-defeated
+    type: battle
+    title: "周玘等人收復江東"
+    start: "304-03"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [周玘, 賀循, 陳敏]}
+      - {polity: cn.zhang-chang, leaders: [石冰, 封雲]}
+    winner: cn.jin
+    kid: "石冰的隊伍曾控制江東許多地方。周玘、賀循、陳敏等人出兵，石冰退到淮河附近，江東重新歸晉。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.wu, cn.quea, cn.jingkou, cn.moling], label: 江東軍會攻}
+      - {polity: cn.zhang-chang, kind: retreat, path: [cn.moling, [118.62, 32.25], [118.79, 32.94], [118.56, 33.1]], label: 北撤臨淮}
+    sources: [晉書·惠帝紀, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-dangyin
+    type: battle
+    title: "蕩陰之戰，惠帝被帶到鄴"
+    start: "304-07-24"
+    end: "304-07-25"
+    place: cn.dangyin
+    importance: 1
+    sides:
+      - {polity: cn.sima-ying, leaders: [司馬穎, 石超]}
+      - {polity: cn.jin, leaders: [司馬衷, 司馬越, 嵇紹]}
+    winner: cn.sima-ying
+    kid: "司馬越陪惠帝北上。司馬穎派石超在蕩陰打敗晉軍，惠帝被帶到鄴城。司馬家的爭鬥愈來愈激烈。"
+    detail: "《通鑑》記七月丙申朔、己未交戰（七月二十四日）。嵇紹護衛惠帝而死。隔日庚申入鄴，改元建武。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.luoyang, cn.mengjin, [113.23, 35.09], cn.liyang-ford, cn.dangyin], label: 惠帝向北}
+      - {polity: cn.sima-ying, kind: march, path: [cn.ye, [114.36, 36.1], cn.dangyin], label: 石超出鄴}
+    sources: [晉書·惠帝紀, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-wang-jun-takes-ye
+    type: battle
+    title: "王浚帶兵攻下鄴城"
+    start: "304-08"
+    place: cn.ye
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [王浚, 祁弘, 段務勿塵]}
+      - {polity: cn.sima-ying, leaders: [司馬穎]}
+    winner: cn.jin
+    kid: "王浚從幽州出兵，還請段部鮮卑、烏桓幫忙。司馬穎的軍隊守不住鄴，他帶著惠帝趕回洛陽。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.ji-yan, cn.yishui-yan, [114.77, 37.75], cn.ye], label: 幽州軍南下}
+      - {polity: cn.sima-ying, kind: retreat, path: [cn.ye, cn.dangyin, cn.liyang-ford, [112.95, 34.91], cn.mengjin, cn.luoyang], label: 退回洛陽}
+    sources: [晉書·惠帝紀, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-liu-yuan-raises-banner
+    type: politics
+    title: "劉淵回到匈奴五部起兵"
+    start: "304-08"
+    place: cn.li-shi
+    importance: 1
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉淵, 劉宣]}
+    kid: "劉淵離開鄴城，回到山西一帶。匈奴五部推他為大單于，很多人來投奔。他有了自己的軍隊和根據地。"
+    detail: "《晉書》繫八月，稱離石之事。《通鑑》記左國城受推、進駐離石，十月稱王前再遷左國城。"
+    sources: [晉書·惠帝紀, 晉書·劉元海載記, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-li-xiong-crowned
+    type: founding
+    title: "李雄在成都稱王"
+    start: "304-10"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.li-te, leaders: [李雄, 范長生]}
+    kid: "李雄在成都稱王，改元建興。他在蜀地安排官員、訂下新規矩，幾年後又建立成國，後世稱為成漢。"
+    detail: "《晉書·惠帝紀》把李雄、劉淵稱王附在十一月；本圖兩事均採《通鑑》十月。"
+    sources: [晉書·李雄載記, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-liu-yuan-king-of-han
+    type: founding
+    title: "劉淵在左國城稱漢王"
+    start: "304-10"
+    place: cn.zuoguocheng
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉淵, 劉宣]}
+    kid: "劉淵在左國城稱王，把國號定為漢。他招收官員，也用新年號元熙紀年。這個政權後來又改稱趙。"
+    sources: [晉書·劉元海載記, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.304-emperor-taken-west
+    type: migration
+    title: "張方把惠帝帶到長安"
+    start: "304-11"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.sima-yong, leaders: [張方, 司馬顒]}
+      - {polity: cn.jin, leaders: [司馬衷, 荀藩]}
+    kid: "河間王的部下張方把惠帝帶往長安。一些官員留在洛陽辦事，於是兩個地方都有官員以晉廷名義發號施令。"
+    detail: "洛陽留臺於十一月復稱永安。十二月，長安朝廷立司馬熾為皇太弟，詔改永興。"
+    routes:
+      - {polity: cn.sima-yong, kind: march, path: [cn.luoyang, cn.hangu, cn.huxian, cn.tongguan, cn.bashang, cn.changan], label: 由洛陽西行}
+    sources: [晉書·惠帝紀, 資治通鑑·卷85]
+    status: draft
+
+  - id: cn.305-chen-min-jiangdong
+    type: politics
+    title: "陳敏控制江東"
+    start: "305-12"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.chen-min, leaders: [陳敏]}
+      - {polity: cn.jin, leaders: [劉弘]}
+    kid: "陳敏把家人和親信派去掌管江東的幾座城。北方的戰事正忙，朝廷一時無法派兵收回這些地方。"
+    sources: [晉書·陳敏傳, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.306-yue-retakes-changan
+    type: battle
+    title: "司馬越的軍隊攻進長安"
+    start: "306-05"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [祁弘, 司馬越]}
+      - {polity: cn.sima-yong, leaders: [司馬顒, 彭隨]}
+    winner: cn.jin
+    kid: "祁弘率軍走過關口，打敗了河間王的守軍。河間王逃走，惠帝坐著牛車回洛陽。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.luoyang, cn.hangu, cn.huxian, cn.tongguan, cn.bashang, cn.changan], label: 晉軍入關}
+      - {polity: cn.sima-yong, kind: retreat, path: [cn.changan, cn.huaili, cn.meixian, [107.84, 34.1]], label: 河間王退走}
+    sources: [晉書·惠帝紀, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.306-hui-returns
+    type: politics
+    title: "惠帝回到洛陽，八王之亂走向尾聲"
+    start: "306-06"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬衷, 司馬越]}
+    kid: "幾次被軍隊帶離洛陽後，晉惠帝終於回到舊宮。東海王司馬越成了掌權的人，但打了多年的地方還需要休養。"
+    detail: "司馬越自去年七月號召各地迎回惠帝，今年六月惠帝回洛陽，同月改元光熙。司馬穎十月被殺，司馬顒十二月在新安遇害。"
+    routes:
+      - {polity: cn.jin, kind: migration, path: [cn.changan, cn.bashang, cn.tongguan, cn.huxian, cn.hangu, cn.luoyang], label: 惠帝東歸}
+    sources: [晉書·惠帝紀, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.306-cheng-empire
+    type: founding
+    title: "李雄稱帝，國號大成"
+    start: "~306-06"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李雄, 范長生]}
+    kid: "李雄稱帝，把國號定為大成，改元晏平。他請范長生幫忙治理，成都成為新政權的中心。"
+    detail: "《通鑑》敘在六月事後、七月事前，未另記月日，從六月段推估。李壽日後才改國號為漢。"
+    sources: [晉書·李雄載記, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.306-huai-succeeds
+    type: succession
+    title: "晉懷帝司馬熾繼位"
+    start: "306-11"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬熾, 司馬越]}
+    kid: "晉惠帝去世後，弟弟司馬熾繼位。新皇帝想把朝廷管好，但朝中軍隊仍多由司馬越指揮。"
+    detail: "《晉書》和《通鑑》記惠帝在十一月去世。懷帝翌年正月改元永嘉。"
+    sources: [晉書·惠帝紀, 晉書·懷帝紀, 資治通鑑·卷86]
+    status: draft

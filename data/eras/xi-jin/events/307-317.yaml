@@ -1,0 +1,480 @@
+# 永嘉年間，南北分途
+events:
+  - id: cn.307-chen-min-falls
+    type: battle
+    title: "江東將領聯手打敗陳敏"
+    start: "307-03"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [周玘, 顧榮, 甘卓]}
+      - {polity: cn.chen-min, leaders: [陳敏]}
+    winner: cn.jin
+    kid: "周玘、顧榮等人與晉軍聯絡，請甘卓改站到晉軍這邊。陳敏的部隊散去，江東重新回到晉朝手中。"
+    detail: "朝廷收到陳敏首級在三月朔，事件按帝紀三月落點。前期聯絡與交戰另見陳敏傳。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.shouchun, cn.hefei, cn.liyang, cn.moling], label: 壽春方向施壓}
+    sources: [晉書·懷帝紀, 晉書·陳敏傳, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.307-rui-arrives-south
+    type: politics
+    title: "司馬睿來到建鄴"
+    start: "307-09"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬睿, 王導, 顧榮, 賀循]}
+    kid: "琅邪王司馬睿到了長江南邊的建鄴。王導幫他請來顧榮、賀循等江東人士，共同管理地方。"
+    detail: "晉書帝紀記七月任命，《通鑑》記九月戊申抵達。建鄴後因避愍帝司馬鄴名諱改稱建康，共用點仍使用既有秣陵標籤。"
+    sources: [晉書·懷帝紀, 晉書·元帝紀, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.308-liu-yuan-puzi
+    type: battle
+    title: "劉淵拿下平陽，遷到蒲子"
+    start: "308-07"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉淵]}
+      - {polity: cn.jin, leaders: [宋抽, 路述]}
+    winner: cn.liu-yuan
+    kid: "劉淵帶兵南下，晉軍失去平陽。劉淵把大本營搬到蒲子，隔年又搬到平陽。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.li-shi, [111.3, 36.96], cn.puzi, cn.pingyang-hedong], label: 沿汾水南下}
+    sources: [晉書·劉元海載記, 資治通鑑·卷86]
+    status: draft
+
+  - id: cn.309-han-moves-pingyang
+    type: migration
+    title: "漢趙把都城遷到平陽"
+    start: "309-01"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉淵]}
+    kid: "蒲子山路崎嶇，來往不便。劉淵把都城搬到汾河旁的平陽，改用河瑞年號。"
+    detail: "《通鑑》記劉淵前一年十月在蒲子稱帝改元永鳳，此次遷都於翌年正月改元河瑞。"
+    routes:
+      - {polity: cn.liu-yuan, kind: migration, path: [cn.puzi, [111.19, 36.28], cn.pingyang-hedong], label: 蒲子遷平陽}
+    sources: [資治通鑑·卷87, 晉書·劉元海載記]
+    status: draft
+
+  - id: cn.309-first-luoyang-siege
+    type: siege
+    title: "洛陽守住漢趙的攻勢"
+    start: "309-10"
+    end: "309-11"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉聰, 劉曜, 王彌]}
+      - {polity: cn.jin, leaders: [北宮純]}
+    winner: cn.jin
+    kid: "劉聰、劉曜等人再次帶兵來到洛陽。北宮純率晉軍反擊，漢趙軍缺少支援，包圍了一段時間後撤走。"
+    detail: "《通鑑》分記八月至九月與十月至十一月兩次進攻。《晉書·懷帝紀》把若干十月事併入九月段。本卡畫第二次。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.pingyang-hedong, cn.anyi, [111.2, 34.82], [111.28, 34.72], cn.yiyang-hongnong, cn.luoyang], label: 渡河向洛陽}
+    sources: [晉書·懷帝紀, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.310-liu-cong-succeeds
+    type: succession
+    title: "劉淵去世，劉聰繼位"
+    start: "310-07"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉淵, 劉和, 劉聰]}
+    kid: "劉淵去世後，兒子劉和先繼位。不久劉聰在爭位中勝出，成為漢趙的新皇帝。"
+    detail: "劉和短暫在位，郡級地盤連續。劉聰即位改元光興。"
+    sources: [晉書·劉元海載記, 晉書·劉聰載記, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.310-tuoba-helps-liu-kun
+    type: alliance
+    title: "拓跋猗盧援助劉琨，受封代公"
+    start: "310-10"
+    place: cn.dai-daixian
+    importance: 1
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋猗盧, 拓跋鬱律]}
+      - {polity: cn.jin, leaders: [劉琨, 王浚]}
+    kid: "晉將劉琨請拓跋鮮卑出兵幫忙，兩人結盟。劉琨上奏請封拓跋猗盧為代公，王浚卻不願交出代郡。"
+    detail: "《通鑑》在冬十月一段敘此事。拓跋部的核心早在塞外，代郡南部是受封和移民活動範圍的郡級近似。"
+    sources: [魏書·序紀, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-cheng-takes-fu
+    type: battle
+    title: "成軍攻回涪城和巴西"
+    start: "311-01"
+    place: cn.fu-yi
+    importance: 2
+    sides:
+      - {polity: cn.li-te, leaders: [李驤, 李始]}
+      - {polity: cn.jin, leaders: [譙登, 文碩]}
+    winner: cn.li-te
+    kid: "晉軍原先守著涪城和巴西，李雄派兵把兩處都拿回來。成國在蜀地站得更穩，李雄改元玉衡。"
+    routes:
+      - {polity: cn.li-te, kind: march, path: [cn.chengdu, cn.luo-yi, cn.fu-yi], label: 成都向涪城}
+      - {polity: cn.li-te, kind: march, path: [cn.fu-yi, [105.16, 31.64], [105.97, 31.58]], label: 向巴西進軍}
+    sources: [晉書·懷帝紀, 晉書·李雄載記, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-ningping
+    type: battle
+    title: "石勒在寧平城擊破晉軍"
+    start: "311-04"
+    place: cn.ningping-city
+    importance: 1
+    sides:
+      - {polity: cn.liu-yuan, leaders: [石勒]}
+      - {polity: cn.jin, leaders: [王衍, 司馬範]}
+    winner: cn.liu-yuan
+    kid: "東海王司馬越病逝後，他的隊伍護送靈柩向東。石勒在寧平城追上這支晉軍，洛陽少了一支能來救援的軍隊。"
+    detail: "司馬越三月死於項，四月石勒在苦縣寧平城截擊。兩條線以河南東部平原標示來向。"
+    routes:
+      - {polity: cn.jin, kind: retreat, path: [[114.88, 33.73], [115.06, 33.4], cn.ningping-city], label: 護送靈柩}
+      - {polity: cn.liu-yuan, kind: raid, path: [cn.xin-cai, [115.03, 33.08], cn.ningping-city], label: 石勒追擊}
+    sources: [晉書·懷帝紀, 晉書·石勒載記, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-du-tao-rises
+    type: politics
+    title: "荊湘流民推舉杜弢"
+    start: "311-05"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.du-tao, leaders: [杜弢, 汝班]}
+      - {polity: cn.jin, leaders: [荀眺]}
+    kid: "巴蜀來的百姓被當地官員懷疑要造反，害怕遭到處罰，便推舉杜弢帶頭。戰事從長沙擴大到湘州各地。"
+    detail: "《晉書·懷帝紀》正月已先記杜弢起事，五月另敘流民攻各郡；校注與杜弢傳以五月入長沙較可信。本卡用五月記湘州守治變動。"
+    sources: [晉書·懷帝紀, 晉書·杜弢傳, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-luoyang-falls
+    type: siege
+    title: "永嘉之亂，洛陽失守"
+    start: "311-06"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜, 王彌, 呼延晏]}
+      - {polity: cn.jin, leaders: [司馬熾]}
+    winner: cn.liu-yuan
+    kid: "漢趙的劉曜、王彌等人打進洛陽，晉懷帝被俘。城裡有許多人失去家園，混亂也波及周圍的州郡。"
+    detail: "《通鑑》記呼延晏先到洛陽，王彌、劉曜會師入城。石勒此前破晉軍並進擾洛川，未列作本卡攻城的主將。漢趙俘帝後改元嘉平。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.pingyang-hedong, cn.anyi, [111.2, 34.82], [111.28, 34.72], cn.yiyang-hongnong, cn.luoyang], label: 呼延晏從西進軍}
+      - {polity: cn.liu-yuan, kind: march, path: [cn.yanchang-fank, cn.xingyang, cn.hulao, cn.luoyang-jianchun], label: 王彌從東會師}
+    sources: [晉書·懷帝紀, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-southward-refugees
+    type: migration
+    title: "北方百姓與士人渡江避難"
+    start: "~311-07"
+    place: cn.jingkou
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [各地避難百姓, 王導]}
+    kid: "洛陽失守前後，許多人帶著家人南下。有人過了淮河，再渡過長江，到江南找地方住下。人們常把這一波遷徙叫作衣冠南渡。"
+    detail: "遷徙延續多年，各家各自取道。《通鑑》在洛陽失守後概述士民渡江，七月作呈現用的代表時點。"
+    routes:
+      - {polity: cn.jin, kind: migration, path: [cn.pengcheng, cn.huaiyin, cn.guangling-city, [119.38, 32.27], cn.jingkou], label: 由淮河渡江}
+      - {polity: cn.jin, kind: migration, path: [cn.xu, [115.94, 32.91], cn.shouchun, cn.liyang, cn.moling], label: 沿淮河轉往建鄴}
+    sources: [晉書·元帝紀, 晉書·地理志下, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.311-wang-jun-sets-up
+    type: politics
+    title: "王浚在幽州自行任命官員"
+    start: "311-07"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.wang-jun, leaders: [王浚]}
+    kid: "洛陽失守以後，王浚在薊城設壇，聲稱自己受詔書授權，可以任命各地官員。幽州從此更少聽晉廷指揮。"
+    sources: [資治通鑑·卷87, 晉書·王浚傳]
+    status: draft
+
+  - id: cn.311-han-first-changan
+    type: siege
+    title: "漢趙第一次拿下長安"
+    start: "311-08"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜, 趙染, 劉粲]}
+      - {polity: cn.jin, leaders: [司馬模]}
+    winner: cn.liu-yuan
+    kid: "劉曜和趙染等人攻入關中，晉將司馬模投降。長安城許多居民逃往漢中，一些晉將仍在城外集結。"
+    detail: "《通鑑》記趙染八月破潼關，圍長安，司馬模降，九月才遇害。旗色按八月圍城、司馬模出降一段改變。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.pingyang-hedong, cn.pubanjin, [109.68, 34.63], cn.bashang, cn.changan], label: 由河東入關}
+    sources: [晉書·懷帝紀, 資治通鑑·卷87]
+    status: draft
+
+  - id: cn.312-jin-recovers-changan
+    type: siege
+    title: "晉軍收回長安"
+    start: "312-04"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [賈疋, 司馬鄴]}
+      - {polity: cn.liu-yuan, leaders: [劉曜]}
+    winner: cn.jin
+    kid: "賈疋等人圍住長安，漢趙軍退往平陽。秦王司馬鄴進入長安，晉朝在城裡重新集結。"
+    detail: "《通鑑》接四月敘長安收復，五月劉曜受降職處分。九月司馬鄴在長安被推為皇太子，建立行臺，當時懷帝仍留在平陽。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.huaili, [108.69, 34.34], cn.changan], label: 圍攻長安}
+      - {polity: cn.liu-yuan, kind: retreat, path: [cn.changan, cn.bashang, [109.68, 34.63], cn.pubanjin, cn.pingyang-hedong], label: 退回平陽}
+    sources: [資治通鑑·卷88, 晉書·愍帝紀]
+    status: draft
+
+  - id: cn.312-shi-le-xiangguo
+    type: politics
+    title: "石勒把襄國當作根據地"
+    start: "312-07"
+    place: cn.xiangguo
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石勒, 張賓]}
+    kid: "謀士張賓勸石勒找一座城落腳，儲備糧食。石勒選了襄國，從此能從固定的根據地派兵出征。"
+    detail: "石勒仍向漢趙稱臣、接受任命。襄國起採獨立顏色來表示他自行掌兵和治理地盤，正式稱趙王在本時間範圍之外。"
+    sources: [晉書·石勒載記, 資治通鑑·卷88]
+    status: draft
+
+  - id: cn.313-huai-killed
+    type: death
+    title: "晉懷帝在平陽遇害"
+    start: "313-02"
+    place: cn.pingyang-hedong
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [司馬熾]}
+      - {polity: cn.liu-yuan, leaders: [劉聰]}
+    kid: "晉懷帝被帶到平陽後，和前來投奔的晉臣住在漢趙的都城。後來劉聰下令殺害懷帝。消息過了一陣子才傳到長安。"
+    sources: [晉書·懷帝紀, 資治通鑑·卷88]
+    status: draft
+
+  - id: cn.313-min-succeeds
+    type: succession
+    title: "司馬鄴在長安繼位"
+    start: "313-04"
+    place: cn.changan
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬鄴, 麴允, 索綝]}
+    kid: "懷帝去世的消息傳到長安後，司馬鄴繼位，成為晉愍帝。這時長安的居民和物資都很少，朝廷只能想辦法節省。"
+    sources: [晉書·愍帝紀, 資治通鑑·卷88]
+    status: draft
+
+  - id: cn.313-zu-ti-crosses-yangtze
+    type: migration
+    title: "祖逖渡江北伐"
+    start: "~313-08"
+    place: cn.jingkou
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [祖逖, 司馬睿]}
+    kid: "祖逖帶著一群勇士從京口出發。他在船上敲著船槳立誓，要收復中原。到了淮陰，他招募新兵，準備繼續向北。"
+    detail: "《通鑑》繫建興元年八月敘事，任命、出發及到達各無月日。《晉書·祖逖傳》作屯江陰，本圖採《通鑑》的淮陰。"
+    routes:
+      - {polity: cn.jin, kind: migration, path: [cn.jingkou, [119.39, 32.26], cn.guangling-city, [119.43, 32.85], cn.huaiyin], label: 京口渡江北上}
+    sources: [晉書·祖逖傳, 資治通鑑·卷88]
+    status: draft
+
+  - id: cn.313-goguryeo-takes-lelang
+    type: battle
+    title: "高句麗攻取樂浪"
+    start: "313-10"
+    place: cn.yuelang-district
+    importance: 2
+    sides:
+      - {polity: cn.goguryeo, leaders: [美川王]}
+      - {polity: cn.local, leaders: [樂浪守軍]}
+    winner: cn.goguryeo
+    kid: "高句麗從鴨綠江一帶向南出兵，攻到大同江旁的樂浪。從漢代設立、後來由晉朝管理的樂浪郡，失去了舊有的據點。"
+    detail: "《三國史記》美川王十四年冬十月侵樂浪。《通鑑》四月段已記張統率樂浪、帶方百姓投慕容廆。圖先記地方分治，再以美川王的兩次進兵作轉色依據。"
+    routes:
+      - {polity: cn.goguryeo, kind: march, path: [[125.7, 40.8], [125.15, 40.13], [125.43, 39.6], cn.yuelang-district], label: 南向大同江}
+    sources: [三國史記·高句麗本紀·美川王, 資治通鑑·卷88, 晉書·地理志上]
+    status: draft
+
+  - id: cn.313-chouchi-hanzhong
+    type: siege
+    title: "仇池的楊難敵進入漢中"
+    start: "~313-11"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: cn.yang-maosou, leaders: [楊難敵, 楊虎]}
+      - {polity: cn.jin, leaders: [張光, 胡子序]}
+    winner: cn.yang-maosou
+    kid: "漢中的晉軍和幾支地方軍隊交戰。楊難敵從仇池帶兵加入，最後晉軍放棄城池，楊難敵自稱梁州刺史。"
+    detail: "張光九月病逝，漢中棄守列在十月事後、十一月事前，取建興元年冬近似。楊茂搜仍為仇池首領，卡片列前線主帥楊難敵。"
+    routes:
+      - {polity: cn.yang-maosou, kind: march, path: [cn.qiuchi, cn.hechi, cn.yangpingguan, cn.mianyang-han, cn.nanzheng], label: 由西入漢中}
+    sources: [資治通鑑·卷88, 晉書·張光傳]
+    status: draft
+
+  - id: cn.314-shi-le-takes-ji
+    type: battle
+    title: "石勒突入薊城，王浚敗亡"
+    start: "314-03"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.shi-le, leaders: [石勒, 張賓]}
+      - {polity: cn.wang-jun, leaders: [王浚]}
+    winner: cn.shi-le
+    kid: "王浚以為石勒要來投靠，沒有下令守城。石勒的軍隊進了薊城，王浚被抓。石勒回襄國後，段匹磾帶兵守住薊城。"
+    detail: "《通鑑》以三月記戰事和後續。圖把破城放在三月，段匹磾入守用次月示意。"
+    routes:
+      - {polity: cn.shi-le, kind: raid, path: [cn.xiangguo, [114.64, 37.38], [114.73, 38.11], cn.yishui-yan, cn.ji-yan], label: 由襄國北上}
+      - {polity: cn.duan, kind: march, path: [cn.lingzhi, [117.4, 40.05], cn.ji-yan], label: 入守薊城}
+    sources: [晉書·愍帝紀, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.314-zhang-shi-inherits
+    type: succession
+    title: "張實接掌涼州"
+    start: "314-05"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [張軌, 張實]}
+    kid: "張軌去世後，部下推張實暫代父親的職務。張實繼續守住河西，也接受晉朝任命。"
+    detail: "五月去世，十月張實正式受任。兩書記干支異同，皆在五月。"
+    sources: [晉書·張軌傳, 晉書·愍帝紀, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.314-goguryeo-takes-daifang
+    type: battle
+    title: "高句麗進入帶方"
+    start: "314-09"
+    place: cn.daifang-seat
+    importance: 2
+    sides:
+      - {polity: cn.goguryeo, leaders: [美川王]}
+      - {polity: cn.local, leaders: [帶方守軍]}
+    winner: cn.goguryeo
+    kid: "高句麗繼續出兵，攻向樂浪南邊的帶方郡。這兩個曾由晉朝管轄的郡，先後轉入高句麗勢力範圍。"
+    detail: "《三國史記》繫美川王十五年秋九月。郡治採黃海北道鳳山一帶，地望仍有歧說。"
+    routes:
+      - {polity: cn.goguryeo, kind: march, path: [cn.yuelang-district, [125.8, 38.72], cn.daifang-seat], label: 由樂浪南下}
+    sources: [三國史記·高句麗本紀·美川王, 晉書·地理志上]
+    status: draft
+
+  - id: cn.315-prince-of-dai
+    type: politics
+    title: "拓跋猗盧成為代王"
+    start: "315-02"
+    place: cn.shengle
+    importance: 2
+    sides:
+      - {polity: cn.tuoba, leaders: [拓跋猗盧]}
+      - {polity: cn.jin, leaders: [司馬鄴, 劉琨]}
+    kid: "朝廷把拓跋猗盧從代公升為代王，准許他設官。他仍以北方根據地為中心，也繼續支持在并州守城的劉琨。"
+    sources: [晉書·愍帝紀, 魏書·序紀, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.315-cao-yi-controls-qi
+    type: politics
+    title: "曹嶷在青州掌兵"
+    start: "~315-04"
+    place: cn.linzi-qi
+    importance: 2
+    sides:
+      - {polity: cn.cao-yi, leaders: [曹嶷]}
+      - {polity: cn.liu-yuan, leaders: [劉聰]}
+      - {polity: cn.shi-le, leaders: [石勒]}
+    kid: "曹嶷原來替漢趙打仗，後來自己在青州任命部下、守著城池。石勒想攻打他，漢趙的劉聰沒有答應。"
+    detail: "《通鑑》在建興三年春事敘曹嶷盡得齊、魯間郡縣，自鎮臨淄。地理志記其後築廣固，本圖採春夏交界作局勢落點。"
+    sources: [晉書·地理志下, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.315-tao-kan-recovers-xiang
+    type: battle
+    title: "陶侃收復長沙"
+    start: "315-08"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [陶侃, 應詹]}
+      - {polity: cn.du-tao, leaders: [杜弢, 王貢]}
+    winner: cn.jin
+    kid: "陶侃說服杜弢的將領王貢放下武器，杜弢的隊伍於是散去。陶侃和應詹進入長沙，湘州戰事告一段落。"
+    detail: "路線呈現從武昌沿長江到洞庭湖、再溯湘水的方向。《晉書》明繫八月。"
+    routes:
+      - {polity: cn.jin, kind: march, path: [cn.wuchang-wu, [114.22, 30.6], [113.69, 29.96], cn.baling, [112.83, 28.96], cn.linxiang], label: 沿湘水進長沙}
+    sources: [晉書·愍帝紀, 晉書·杜弢傳, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.316-liu-yao-takes-beidi
+    type: siege
+    title: "劉曜拿下北地郡"
+    start: "316-07"
+    place: cn.qinzhou-beidi
+    importance: 2
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜]}
+      - {polity: cn.jin, leaders: [麴允, 麴昌]}
+    winner: cn.liu-yuan
+    kid: "劉曜的軍隊包圍北地，晉將麴允趕去救援。他的部下以為城已失守，隊伍散了。劉曜拿下北地，接著逼近長安。"
+    detail: "北地郡治在不同時期遷徙，今址難精確定位。路線表示由河東入關、接上渭北平原的方向。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.pingyang-hedong, cn.pubanjin, [109.66, 34.71], cn.jingyang-jin, cn.qinzhou-beidi], label: 入關攻北地}
+    sources: [晉書·愍帝紀, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.316-changan-surrenders
+    type: surrender
+    title: "長安被圍，晉愍帝出降"
+    start: "316-11"
+    place: cn.changan
+    importance: 1
+    sides:
+      - {polity: cn.liu-yuan, leaders: [劉曜, 劉聰]}
+      - {polity: cn.jin, leaders: [司馬鄴, 麴允, 索綝]}
+    winner: cn.liu-yuan
+    kid: "劉曜包圍長安好幾個月，城裡糧食用完，援兵也進不來。晉愍帝出城投降，西晉朝廷就此結束。江南和一些地方仍有晉軍。"
+    detail: "八月劉曜逼長安，十一月愍帝出降。降後漢趙改元麟嘉。涼州、秦州部分地區、江東等晉方守鎮仍在。次年二月，晉將李矩仍守住滎陽。"
+    routes:
+      - {polity: cn.liu-yuan, kind: march, path: [cn.qinzhou-beidi, cn.jingyang-jin, cn.bashang, cn.changan], label: 圍向長安}
+    sources: [晉書·愍帝紀, 資治通鑑·卷89]
+    status: draft
+
+  - id: cn.316-liu-kun-leaves-jinyang
+    type: migration
+    title: "劉琨離開并州，到薊城求援"
+    start: "316-12"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.jin, leaders: [劉琨]}
+      - {polity: cn.duan, leaders: [段匹磾]}
+      - {polity: cn.shi-le, leaders: [石勒]}
+    kid: "石勒打敗并州的晉軍，當地有人開城投降。劉琨帶著剩下的人從山口離開，前去和守薊城的段匹磾會合。"
+    routes:
+      - {polity: cn.jin, kind: retreat, path: [cn.jinyang, [112.95, 38.49], [113.58, 39.3], cn.huti-pass, cn.yishui-yan, cn.ji-yan], label: 由山口往薊城}
+    sources: [資治通鑑·卷89, 晉書·劉琨傳]
+    status: draft
+
+  - id: cn.317-rui-king-of-jin
+    type: founding
+    title: "司馬睿在建康稱晉王"
+    start: "317-03"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.jin, leaders: [司馬睿, 王導]}
+    kid: "長安失守的消息傳到江南。司馬睿在建康稱晉王，改元建武，設立官署，讓晉朝能在長江南邊繼續運作。"
+    detail: "三月為稱晉王。司馬睿到次年三月才稱帝。建康是西晉建鄴的後名，共用地點仍保留秣陵、建業標籤。"
+    sources: [晉書·愍帝紀, 晉書·元帝紀, 資治通鑑·卷90]
+    status: draft

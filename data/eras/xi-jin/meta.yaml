@@ -1,0 +1,41 @@
+title: 西晉歷史地圖
+unit_set: jin281
+start: "280-04"
+end: "317-03"
+status: draft
+# 只載入本時代用到的共用地點，避免官渡、長坂等三國戰場出現在西晉地圖。
+referenced_places_only: true
+
+# 依史書農曆紀月。主表隨晉廷紀年，並立政權年號另標勢力。
+eras:
+  - {name: 太康, start: "280-04", year1: 280}
+  - {name: 太熙, start: "290-01", year1: 290}
+  - {name: 永熙, start: "290-04", year1: 290}
+  - {name: 永平, start: "291-01", year1: 291}
+  - {name: 元康, start: "291-03", year1: 291}
+  # 趙王倫篡位期間（301 年正至三月）的建始只用在他的事件卡，主時間軸沿用永康。
+  - {name: 永康, start: "300-01", year1: 300}
+  - {name: 永寧, start: "301-04", year1: 301}
+  - {name: 太安, start: "302-12", year1: 302}
+  - {name: 永安, start: "304-01", year1: 304}
+  - {name: 建武, start: "304-07-25", year1: 304}
+  - {name: 永安, start: "304-11", year1: 304}
+  - {name: 永興, start: "304-12", year1: 304}
+  - {name: 光熙, start: "306-06", year1: 306}
+  - {name: 永嘉, start: "307-01", year1: 307}
+  - {name: 建興, start: "313-04", year1: 313}
+  - {name: 建武, start: "317-03", year1: 317}
+
+  - {name: 建始, start: "301-01", year1: 301, polity: cn.sima-lun, to: "301-05"}
+  - {name: 建初, start: "303-01", year1: 303, polity: cn.li-te}
+  - {name: 建興, start: "304-10", year1: 304, polity: cn.li-te}
+  - {name: 晏平, start: "~306-06", year1: 306, polity: cn.li-te}
+  - {name: 玉衡, start: "311-01", year1: 311, polity: cn.li-te}
+  - {name: 神鳳, start: "303-05", year1: 303, polity: cn.zhang-chang, to: "304-03"}
+  - {name: 元熙, start: "304-10", year1: 304, polity: cn.liu-yuan}
+  - {name: 永鳳, start: "308-10", year1: 308, polity: cn.liu-yuan}
+  - {name: 河瑞, start: "309-01", year1: 309, polity: cn.liu-yuan}
+  - {name: 光興, start: "310-07", year1: 310, polity: cn.liu-yuan}
+  - {name: 嘉平, start: "311-06", year1: 311, polity: cn.liu-yuan}
+  - {name: 建元, start: "~315-03", year1: 315, polity: cn.liu-yuan}
+  - {name: 麟嘉, start: "316-11", year1: 316, polity: cn.liu-yuan}
