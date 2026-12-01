@@ -76,6 +76,8 @@ type EraMeta = {
   title: string; unit_set: string; start: string; end: string; eras: unknown[];
   /** 顯示到第幾級重要度的事件（預設 3＝全部） */
   detail?: number;
+  /** 地圖僅載入本時代引用的共用地點 */
+  referenced_places_only?: boolean;
   /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
   parts?: string[];
 };
@@ -181,6 +183,7 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
       end: parts[parts.length - 1].meta.end,
       eras,
       detail: meta.detail,
+      referenced_places_only: meta.referenced_places_only,
     },
     label: `${dir}（組合）`,
     polities,
@@ -332,12 +335,12 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     return { ...tr, t1: tr.end ? toT(tr.end) : undefined, pointsT: tr.points.map((p) => ({ t: safeT(p.t, `track ${tr.id}`, T0), place: p.place })) };
   });
 
-  // 只輸出被使用到或 tier<=2 的地點
+  // 共用地點預設也載入 tier 1–2；個別時代可只載入本時代用到的地點。
   const used = new Set<string>();
   eventsOut.forEach((e) => { used.add(e.place); e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && used.add(w))); });
   politiesOut.forEach((p) => p.capitals.forEach((c) => used.add(c.place)));
   tracksOut.forEach((t) => t.points.forEach((p) => used.add(p.place)));
-  const placesOut = allPlaces.filter((p) => used.has(p.id) || p.tier <= 2);
+  const placesOut = allPlaces.filter((p) => used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
   let map: CompiledData['meta']['map'] = { parallels: [25, 45], center: 112, view: [101, 22.5, 124.5, 41.5] };

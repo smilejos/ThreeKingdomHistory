@@ -1,0 +1,73 @@
+# 對照譚其驤秦圖的城邑及地理輪廓手定。代表點用於約束地圖邊緣。
+# 座標取古城或所屬廊道，位置有歧說者標 low。
+points:
+  "關中/雍": {coord: [107.39, 34.50], src: manual, conf: high} # 鳳翔秦雍城
+  "隴右/下辨": {coord: [105.69, 33.72], src: manual, conf: medium} # 成縣西北西漢水
+  "隴右/枹罕": {coord: [103.16, 35.58], src: manual, conf: medium} # 臨夏洮河以西
+  "隴右/義渠": {coord: [107.90, 35.65], src: manual, conf: medium} # 寧縣西北
+  "隴右/烏氏": {coord: [106.35, 35.53], src: manual, conf: medium} # 涇河上游
+  "陝北/膚施": {coord: [109.75, 37.87], src: manual, conf: low} # 譚圖取榆林東南一帶，另有綏德說
+  "陝北/高奴": {coord: [109.50, 36.59], src: manual, conf: medium} # 延安延河谷
+  "陝北/陽周": {coord: [109.57, 37.06], src: manual, conf: low} # 譚圖橫山南側候選地
+  "陝北/雕陰": {coord: [109.43, 36.11], src: manual, conf: medium} # 甘泉洛河段
+  "陝北/定陽": {coord: [110.18, 36.15], src: manual, conf: medium} # 宜川一帶
+  "陝北/上郡北境": {coord: [110.11, 39.04], src: manual, conf: low} # 神木至鄂爾多斯東緣
+  "河套/九原": {coord: [109.82, 40.57], src: manual, conf: medium} # 包頭麻池古城一帶
+  "河套/高闕": {coord: [106.91, 41.15], src: manual, conf: medium} # 陰山狼山口
+  "河套/陰山口": {coord: [108.65, 40.96], src: manual, conf: low}
+  "河套/陽山塞": {coord: [110.27, 41.05], src: manual, conf: low}
+  "河套/河南地西部": {coord: [107.43, 39.68], src: manual, conf: low}
+  "河套/河南地中部": {coord: [108.95, 39.49], src: manual, conf: low}
+  "河套/雲中": {coord: [111.20, 40.42], src: manual, conf: medium} # 托克托古城
+  "河套/原陽": {coord: [111.62, 40.76], src: manual, conf: medium} # 呼和浩特西南
+  "河套/北假東段": {coord: [111.82, 41.16], src: manual, conf: low}
+  "河套/沙南": {coord: [111.23, 39.95], src: manual, conf: low} # 黃河東南岸取點
+  "山西/晉陽": {coord: [112.45, 37.70], src: manual, conf: high} # 太原晉源晉陽遺址
+  "山西/離石": {coord: [111.14, 37.52], src: manual, conf: medium} # 呂梁離石
+  "山西/平陽": {coord: [111.51, 36.08], src: manual, conf: medium} # 臨汾西南
+  "山西/北屈": {coord: [110.65, 36.12], src: manual, conf: medium} # 吉縣東北
+  "燕北/薊": {coord: [116.35, 39.89], src: manual, conf: medium} # 北京西南城區
+  "燕北/漁陽": {coord: [116.86, 40.34], src: manual, conf: high} # 密雲統軍莊漁陽郡故城
+  "燕北/雍奴": {coord: [117.01, 39.41], src: manual, conf: medium} # 天津武清
+  "燕北/狐奴": {coord: [116.71, 40.13], src: manual, conf: medium} # 順義附近
+  "燕北/無終": {coord: [117.40, 40.04], src: manual, conf: medium} # 天津薊州
+  "燕北/且慮": {coord: [119.13, 41.57], src: manual, conf: low} # 喀左一帶的譚圖比定
+  "燕北/陽樂": {coord: [120.98, 40.83], src: manual, conf: low} # 遼西走廊，縣治有歧說
+  "燕北/徒河": {coord: [121.17, 41.10], src: manual, conf: medium} # 錦州小凌河一帶
+  "燕北/襄平": {coord: [123.17, 41.27], src: manual, conf: medium} # 遼陽老城
+  "燕北/望平": {coord: [122.77, 41.98], src: manual, conf: low} # 新民附近遼河流域
+  "燕北/無慮": {coord: [121.82, 41.61], src: manual, conf: medium} # 北鎮醫巫閭山東側
+  "燕北/平郭": {coord: [122.41, 40.40], src: manual, conf: medium} # 蓋州古城一帶
+  "燕北/沓氏": {coord: [121.73, 39.08], src: manual, conf: medium} # 大連金州
+  "燕北/西安平": {coord: [124.36, 40.14], src: manual, conf: medium} # 丹東九連城一帶
+  "燕北/遼東北境": {coord: [123.65, 42.24], src: manual, conf: low}
+  "河南/濮陽": {coord: [115.07, 35.81], src: manual, conf: medium} # 濮陽戚城至古城一帶
+  "河南/長垣": {coord: [114.70, 35.16], src: manual, conf: medium} # 譚圖長垣故城
+  "海岱/博昌": {coord: [118.13, 37.12], src: manual, conf: medium} # 博興
+  "海岱/千乘": {coord: [118.04, 37.27], src: manual, conf: medium} # 高青東北
+  "海岱/牟平半島": {coord: [121.95, 37.32], src: manual, conf: low} # 膠東東端約束
+  "淮泗/居巢北岸": {coord: [117.65, 31.65], src: manual, conf: low} # 巢湖北緣
+  "江東/南昌代表點": {coord: [115.86, 28.68], src: manual, conf: low} # 贛江下游
+  "江東/贛東南代表點": {coord: [116.06, 25.24], src: manual, conf: low}
+  "江東/鄣": {coord: [119.61, 30.97], src: manual, conf: medium} # 安吉安城古城一帶，鄣治舊說
+  "江東/回浦": {coord: [121.13, 28.82], src: manual, conf: low} # 臨海章安，借後世縣位近似北緣
+  "閩中/武夷山城址": {coord: [117.97, 27.63], src: manual, conf: high} # 城村漢城，僅為區域錨點
+  "閩中/閩江上游": {coord: [118.15, 26.62], src: manual, conf: low}
+  "閩中/閩南沿海": {coord: [118.05, 24.50], src: manual, conf: low}
+  "閩中/甌江下游": {coord: [120.62, 28.02], src: manual, conf: medium}
+  "湘沅/黔中西境": {coord: [108.86, 27.62], src: manual, conf: low}
+  "巴蜀/僰道": {coord: [104.62, 28.77], src: manual, conf: medium} # 三江口西岸一帶
+  "嶺南/揭陽": {coord: [116.57, 23.57], src: manual, conf: low} # 潮汕平原，秦縣治未定
+  "嶺南/中宿": {coord: [113.05, 23.70], src: manual, conf: medium} # 清遠北江沿岸
+  "嶺南/陽山": {coord: [112.64, 24.47], src: manual, conf: medium} # 粵北陽山一帶
+  "嶺南/雷州半島北段": {coord: [110.10, 21.39], src: manual, conf: low} # 向南近似徐聞所在半島，避開海南島
+  "嶺南/中留": {coord: [109.69, 23.64], src: manual, conf: medium} # 武宣上游黔江一帶
+  "嶺南/潭中": {coord: [109.41, 24.32], src: manual, conf: medium} # 柳州柳江河谷
+  "嶺南/廣鬱": {coord: [109.58, 23.08], src: manual, conf: low} # 鬱江中段，取譚圖桂林郡南緣
+  "嶺南/蒼梧代表點": {coord: [111.28, 23.47], src: manual, conf: low} # 西江與桂江交會
+  "嶺南/桂林北境": {coord: [110.53, 25.49], src: manual, conf: low} # 湘桂通道
+  "嶺南/桂林西境": {coord: [106.64, 23.91], src: manual, conf: low} # 桂林、象郡交界過渡
+  "嶺南/左江代表點": {coord: [106.76, 22.14], src: manual, conf: low}
+  "嶺南/右江代表點": {coord: [107.57, 23.05], src: manual, conf: low}
+  "嶺南/北部灣代表點": {coord: [108.55, 21.97], src: manual, conf: low}
+  "嶺南/象郡北境": {coord: [107.58, 25.48], src: manual, conf: low}

@@ -1,0 +1,85 @@
+# 秦末郡級單元集。依譚其驤主編《中國歷史地圖集》第二冊（1982）〈秦時期全圖〉
+# 的四十八郡及內史，參校〈關中諸郡〉〈山東南部諸郡〉〈淮漢以南諸郡〉。
+# 戰國沿用同一批圖格。zhou 是座標消歧義的地理分組，seat 是治所或代表點。
+# 只選用可考的縣邑和邊地錨點。別名及存疑地望見 QIN-REPORT.md。
+unit_set: qin
+map:
+  projection: {parallels: [24, 42], center: 112}
+  units_bbox: [98, 19, 127, 45]
+  units_lat: 33
+  base_bbox: [82, 12, 143, 52]
+  relief_bbox: [82, 12, 143, 52]
+  view: [101, 21, 125, 42.5]
+zhou_bbox:
+  關中: [106.6, 33.4, 110.8, 35.7]
+  隴右: [102.4, 33.4, 109.0, 38.8]
+  陝北: [108.2, 35.2, 111.0, 39.5]
+  河套: [105.7, 38.5, 112.5, 42.3]
+  山西: [110.2, 34.5, 114.0, 40.8]
+  燕北: [114.2, 38.0, 124.3, 43.4]
+  河北: [112.6, 35.6, 117.0, 39.1]
+  河南: [110.9, 32.4, 116.0, 35.8]
+  海岱: [115.4, 34.2, 122.5, 38.0]
+  淮泗: [115.1, 31.8, 120.1, 35.1]
+  江漢: [109.6, 29.5, 115.6, 32.5]
+  江東: [115.1, 26.7, 122.1, 32.3]
+  漢水上游: [105.1, 32, 110.9, 34]
+  巴蜀: [102.1, 28.3, 109.9, 32.6]
+  湘沅: [108.5, 25.5, 114.2, 30]
+  閩中: [117, 24.0, 121.2, 28.7]
+  嶺南: [106, 20.5, 117.6, 25.1]
+units:
+  # 關中、河套、隴右
+  - {id: qin.neishi, name: 內史, zhou: 關中, seat: 咸陽, anchors: [杜, 雍, 陳倉, 郿, 武功, 好畤, 藍田, 商, 櫟陽, 高陵, 下邽, 鄭, 甯秦, 臨晉, 夏陽, 漆]}
+  - {id: qin.longxi, name: 隴西郡, zhou: 隴右, seat: 狄道, anchors: [臨洮, 冀, 西, 下辨, 枹罕]}
+  - {id: qin.beidi, name: 北地郡, zhou: 隴右, seat: 義渠, anchors: [馬領, 泥陽, 烏氏, 朝那, 富平, 廉, 方渠]}
+  - {id: qin.shangjun, name: 上郡, zhou: 陝北, seat: 膚施, anchors: [高奴, 陽周, 雕陰, 定陽, 上郡北境]}
+  - {id: qin.jiuyuan, name: 九原郡, zhou: 河套, seat: 九原, frontier: true, anchors: [高闕, 陰山口, 陽山塞, 河南地西部, 河南地中部]}
+  - {id: qin.yunzhong, name: 雲中郡, zhou: 河套, seat: 雲中, anchors: [原陽, 北假東段, 沙南]}
+  - {id: qin.yanmen, name: 雁門郡, zhou: 山西, seat: 善無, anchors: [馬邑, 繁畤, 平城, 葰人]}
+  - {id: qin.dai, name: 代郡, zhou: 燕北, seat: 代, anchors: [高柳, 靈丘, 東安陽, 平舒, 當城, 延陵]}
+  - {id: qin.taiyuan, name: 太原郡, zhou: 山西, seat: 晉陽, anchors: [榆次, 原平, 界休, 狼孟, 離石, 盂, 鄔, 祁]}
+  - {id: qin.hedong, name: 河東郡, zhou: 山西, seat: 安邑, anchors: [蒲阪, 平陽, 垣, 皮氏, 北屈]}
+  - {id: qin.shangdang, name: 上黨郡, zhou: 山西, seat: 長子, anchors: [潞, 屯留, 襄垣, 銅鞮, 泫氏, 高都, 端氏]}
+  # 燕、趙故地
+  - {id: qin.shanggu, name: 上谷郡, zhou: 燕北, seat: 沮陽, anchors: [潘, 且居, 茹, 涿鹿]}
+  - {id: qin.guangyang, name: 廣陽郡, zhou: 燕北, seat: 薊, anchors: [涿, 方城, 易, 文安, 武垣, 南皮]}
+  - {id: qin.yuyang, name: 漁陽郡, zhou: 燕北, seat: 漁陽, anchors: [泉州, 雍奴, 狐奴]}
+  - {id: qin.youbeiping, name: 右北平郡, zhou: 燕北, seat: 平剛, anchors: [無終, 徐無, 昌城, 夕陽]}
+  - {id: qin.liaoxi, name: 遼西郡, zhou: 燕北, seat: 且慮, anchors: [令支, 肥如, 陽樂, 徒河]}
+  - {id: qin.liaodong, name: 遼東郡, zhou: 燕北, seat: 襄平, anchors: [望平, 無慮, 平郭, 沓氏, 西安平, 遼東北境]}
+  - {id: qin.hengshan-zhao, name: 恆山郡, zhou: 河北, seat: 東垣, anchors: [石邑, 井陘, 上曲陽, 曲逆, 苦陘, 元氏, 房子, 行唐|南行唐], aliases: [{name: 常山郡, note: 漢因避諱改稱常山}]}
+  - {id: qin.julu, name: 鉅鹿郡, zhou: 河北, seat: 鉅鹿, anchors: [信都, 柏人, 任, 南宮, 楊氏, 鄗, 安平, 武邑, 厝]}
+  - {id: qin.handan, name: 邯鄲郡, zhou: 河北, seat: 邯鄲, anchors: [武安, 鄴, 易陽, 廣平, 魏, 武始, 蕩陰]}
+  # 中原與海岱
+  - {id: qin.sanchuan, name: 三川郡, zhou: 河南, seat: 雒陽, anchors: [河南, 陝, 黽池, 宜陽, 偃師, 緱氏, 盧氏, 滎陽, 京, 陽武, 卷]}
+  - {id: qin.henei, name: 河內郡, zhou: 河南, seat: 懷, anchors: [汲, 共, 朝歌, 修武, 溫, 野王, 軹]}
+  - {id: qin.yingchuan, name: 潁川郡, zhou: 河南, seat: 陽翟, anchors: [新鄭, 許, 長社, 陽城, 父城, 襄城, 潁陽, 郟, 郾]}
+  - {id: qin.nanyang, name: 南陽郡, zhou: 河南, seat: 宛, anchors: [穰, 葉, 舞陽, 魯陽, 析, 雉, 酈, 博望, 比陽, 湖陽]}
+  - {id: qin.dong, name: 東郡, zhou: 河南, seat: 濮陽, anchors: [白馬, 長垣, 燕, 酸棗, 東武陽, 東阿, 茌平, 定陶, 鄄城, 成陽, 廩丘]}
+  - {id: qin.dang, name: 碭郡, zhou: 河南, seat: 睢陽, anchors: [大梁|大樑, 陳留, 啟封, 襄邑, 雍丘, 外黃, 虞, 栗, 寧陵, 蒙, 單父]}
+  - {id: qin.chen, name: 陳郡, zhou: 河南, seat: 陳, anchors: [陽夏, 苦, 柘, 上蔡, 新蔡, 召陵, 譙, 城父, 汝陰]}
+  - {id: qin.jibei, name: 濟北郡, zhou: 海岱, seat: 博陽, anchors: [曆城, 盧, 平原, 鬲, 著, 漯陰, 須昌]}
+  - {id: qin.linzi, name: 臨淄郡, zhou: 海岱, seat: 臨淄, anchors: [狄, 昌國, 博昌, 東安平, 千乘]}
+  - {id: qin.jiaodong, name: 膠東郡, zhou: 海岱, seat: 即墨, anchors: [黃, 腄, 下密, 牟平半島]}
+  - {id: qin.langya, name: 琅邪郡, zhou: 海岱, seat: 琅邪, anchors: [莒, 諸, 不其, 黔陬, 東武]}
+  - {id: qin.xue, name: 薛郡, zhou: 海岱, seat: 魯, anchors: [薛, 鄒, 滕, 亢父, 任城, 方與, 昌邑]}
+  - {id: qin.donghai, name: 東海郡, zhou: 淮泗, seat: 郯|郯城, anchors: [蘭陵, 朐, 下邳, 贛榆, 淮陰]}
+  - {id: qin.sishui, name: 泗水郡, zhou: 淮泗, seat: 相, anchors: [彭城, 蕭, 沛, 留, 蘄, 符離, 竹邑, 銍, 徐, 取慮, 下相, 湖陵, 碭], aliases: [{name: 泗川郡, note: 史記·高祖本紀等作泗川}]}
+  # 淮漢、江南
+  - {id: qin.jiujiang, name: 九江郡, zhou: 淮泗, seat: 壽春, anchors: [下蔡, 陰陵, 東城, 鍾離|鐘離, 歷陽, 盱眙, 東陽, 廣陵, 六, 居巢北岸]}
+  - {id: qin.hengshan-chu, name: 衡山郡, zhou: 江漢, seat: 邾, anchors: [西陵, 鄂, 下雉, 雩婁, 期思]}
+  - {id: qin.lujiang, name: 廬江郡, zhou: 江東, seat: 番陽, anchors: [廬陵, 贛, 南昌代表點, 鄡陽, 贛東南代表點]}
+  - {id: qin.zhang, name: 鄣郡, zhou: 江東, seat: 鄣|故鄣, anchors: [歙, 黝, 丹陽, 宛陵, 秣陵, 江乘]}
+  - {id: qin.kuaiji, name: 會稽郡, zhou: 江東, seat: 吳, anchors: [由拳, 海鹽, 錢唐, 烏程, 烏傷, 太末, 句章, 鄞, 山陰, 諸暨, 丹徒, 曲阿, 回浦]}
+  - {id: qin.minzhong, name: 閩中郡, zhou: 閩中, seat: 冶|東冶, frontier: true, anchors: [武夷山城址, 閩江上游, 閩南沿海, 甌江下游]}
+  - {id: qin.nanjun, name: 南郡, zhou: 江漢, seat: 江陵, anchors: [安陸, 竟陵, 當陽, 夷陵, 巫, 鄢, 邔, 鄧, 若, 沙羨, 孱陵]}
+  - {id: qin.changsha, name: 長沙郡, zhou: 湘沅, seat: 臨湘, anchors: [羅, 益陽, 郴, 耒陽, 零陵, 下雋, 湘南]}
+  - {id: qin.qianzhong, name: 黔中郡, zhou: 湘沅, seat: 沅陵, anchors: [遷陵, 臨沅, 辰陽, 鐔成, 義陵, 黔中西境], aliases: [{name: 洞庭郡, note: 里耶秦簡所見郡名，所轄與此格部分重合}]}
+  - {id: qin.hanzhong, name: 漢中郡, zhou: 漢水上游, seat: 南鄭, anchors: [褒, 成固, 西城, 旬陽, 房陵, 上庸]}
+  - {id: qin.ba, name: 巴郡, zhou: 巴蜀, seat: 江州, anchors: [閬中, 葭明|葭萌, 枳, 墊江, 宕渠, 朐忍, 魚復|魚複]}
+  - {id: qin.shu, name: 蜀郡, zhou: 巴蜀, seat: 成都, anchors: [郫, 臨邛, 武陽, 青衣, 嚴道, 綿竹, 僰道]}
+  # 嶺南三郡
+  - {id: qin.nanhai, name: 南海郡, zhou: 嶺南, seat: 番禺, anchors: [龍川, 博羅, 四會, 揭陽, 中宿, 陽山]}
+  - {id: qin.guilin, name: 桂林郡, zhou: 嶺南, seat: 布山, anchors: [中留, 潭中, 廣鬱, 蒼梧代表點, 桂林北境, 桂林西境]}
+  - {id: qin.xiang, name: 象郡, zhou: 嶺南, seat: 臨塵, frontier: true, anchors: [左江代表點, 右江代表點, 北部灣代表點, 雷州半島北段, 象郡北境]}

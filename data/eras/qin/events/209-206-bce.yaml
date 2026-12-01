@@ -1,0 +1,457 @@
+events:
+  - id: cn.209-dazexiang
+    type: founding
+    title: 陳勝、吳廣在大澤鄉起兵
+    start: "-208-07"
+    place: cn.dazexiang
+    importance: 1
+    sides:
+      - {polity: cn.zhangchu, leaders: [陳勝, 吳廣]}
+      - {polity: cn.qin}
+    kid: 陳勝、吳廣帶一隊人去邊地服役，途中遇到大雨。他們怕誤期受罰，於是起兵，到了陳縣建立張楚。
+    detail: 〈陳涉世家〉與月表均記二世元年七月。〈陳涉世家〉稱失期將死，出土秦律對徭役延誤另有規定，兩種情境能否對讀仍有討論。
+    routes:
+      - {polity: cn.zhangchu, kind: march, path: [cn.dazexiang, cn.qi-sishui, cn.qiao, cn.chen-qin]}
+    sources: [史記·陳涉世家, 史記·秦楚之際月表]
+    status: draft
+
+  - id: cn.209-wu-chen
+    type: founding
+    title: 武臣到了邯鄲，自立趙王
+    start: "-208-08"
+    place: cn.handan
+    importance: 2
+    sides:
+      - {polity: cn.zhao-xie, leaders: [武臣, 張耳, 陳餘]}
+      - {polity: cn.zhangchu, leaders: [陳勝]}
+    kid: 陳勝派武臣帶兵去趙國舊地。許多城加入他們，武臣到邯鄲後自稱趙王。
+    detail: 月表繫二世元年八月。河道和渡口畫出由白馬渡河北上的大致走向。
+    routes:
+      - {polity: cn.zhao-xie, kind: march, path: [cn.chen-qin, cn.baima, cn.ye, cn.handan]}
+    sources: [史記·秦楚之際月表, 史記·張耳陳餘列傳]
+    status: draft
+
+  - id: cn.209-xiang-liang
+    type: founding
+    title: 項梁、項羽在會稽起兵
+    start: "-208-09"
+    place: cn.wu
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項梁, 項羽]}
+      - {polity: cn.qin}
+    kid: 項梁和姪子項羽在吳地集結軍隊。後來他們渡過長江，到北邊與其他反秦軍會合。
+    detail: 月表把項梁稱武信君記在九月。〈項羽本紀〉記九月起會稽，渡江繫翌年。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.209-liu-bang
+    type: founding
+    title: 劉邦在沛縣起兵
+    start: "-208-09"
+    place: cn.xiaopei
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦, 蕭何, 曹參]}
+    kid: 沛縣的人推舉劉邦帶隊，叫他沛公。蕭何、曹參也一起加入，這支隊伍後來成為漢軍。
+    detail: 漢元年之前沿用秦紀年。旗幟標在後世常稱小沛的同一城。
+    sources: [史記·秦楚之際月表, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.209-tian-dan
+    type: founding
+    title: 田儋在齊地起兵
+    start: "-208-09"
+    place: cn.diqi
+    importance: 2
+    sides:
+      - {polity: cn.tian-rong, leaders: [田儋, 田榮]}
+    kid: 魏軍到了狄縣，田儋趁機召集當地人自立為齊王，收回齊國的許多舊地。
+    detail: 月表把田儋稱王繫九月，十月欄又追敘狄縣起事。
+    sources: [史記·秦楚之際月表, 史記·田儋列傳]
+    status: draft
+
+  - id: cn.209-han-guang
+    type: founding
+    title: 韓廣在燕地稱王
+    start: "-208-09"
+    place: cn.ji-yan
+    importance: 3
+    sides:
+      - {polity: cn.han-guang, leaders: [韓廣]}
+      - {polity: cn.zhao-xie, leaders: [武臣]}
+    kid: 趙王派韓廣去燕地。當地人請韓廣留下當燕王，他接受了。
+    detail: 月表繫二世元年九月，按舊燕的郡格示意。
+    sources: [史記·秦楚之際月表, 史記·張耳陳餘列傳]
+    status: draft
+
+  - id: cn.209-xi
+    type: battle
+    title: 章邯在關中打退張楚軍
+    start: "-208-09"
+    end: "-208-11"
+    place: cn.xi-qin
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [章邯]}
+      - {polity: cn.zhangchu, leaders: [周文]}
+    winner: cn.qin
+    kid: 周文領著張楚軍攻進關中。秦將章邯調兵迎戰，周文退出秦函谷關，後來再度戰敗。
+    detail: 月表繫九月到戲、十一月周文死。《秦始皇本紀》把章邯反擊記入二年冬。周文又作周章。
+    routes:
+      - {polity: cn.zhangchu, kind: march, path: [cn.chen-qin, cn.xingyang, cn.luoyang, cn.hangu-qin, cn.xi-qin], end: "-208-09"}
+      - {polity: cn.qin, kind: march, path: [cn.lishan-qin, cn.xi-qin], end: "-208-10"}
+      - {polity: cn.zhangchu, kind: retreat, path: [cn.xi-qin, cn.hangu-qin, [111.07, 34.68]], start: "-208-10"}
+    sources: [史記·秦楚之際月表, 史記·秦始皇本紀, 史記·陳涉世家]
+    status: draft
+
+  - id: cn.209-chen-falls
+    type: death
+    title: 陳勝去世，張楚瓦解
+    start: "-208-12"
+    place: cn.qiao
+    importance: 2
+    sides:
+      - {polity: cn.zhangchu, leaders: [陳勝]}
+      - {polity: cn.qin, leaders: [章邯]}
+    kid: 秦軍反攻後，陳勝離開陳縣，在逃亡途中遇害。各地反秦的軍隊仍繼續作戰。
+    detail: 月表繫二世二年十二月。《陳涉世家》記陳勝至下城父遇害，圖釘借近處的譙示意。
+    sources: [史記·秦楚之際月表, 史記·陳涉世家]
+    status: draft
+
+  - id: cn.208-xiang-crosses
+    type: migration
+    title: 項梁渡江，反秦軍會合
+    start: "-207-02"
+    place: cn.wujiang-chu
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項梁, 項羽, 陳嬰, 英布]}
+    kid: 項梁從江東渡過長江，陳嬰、英布等人的隊伍也加入。反秦軍的規模變大了。
+    detail: 月表繫二世二年二月。渡口借長江鎮江一帶示意，史書未記確切渡口。
+    routes:
+      - {polity: cn.xiang-yu, kind: march, path: [cn.wu, cn.quea, cn.wujiang-chu, cn.guangling-city]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.208-linji
+    type: siege
+    title: 章邯攻下臨濟
+    start: "-207-06"
+    place: cn.linji-wei
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [章邯]}
+      - {polity: cn.wei-bao, leaders: [魏咎], team: 1}
+      - {polity: cn.tian-rong, leaders: [田儋], team: 1}
+    winner: cn.qin
+    kid: 秦軍圍住魏王魏咎。齊王田儋率兵來救，戰敗身亡，魏軍交出了臨濟。
+    detail: 月表繫二世二年六月，端月已記秦圍城。取封丘至原陽一帶比定。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xingyang, [113.79, 35.04], cn.linji-wei]}
+      - {polity: cn.tian-rong, kind: march, path: [cn.donga-qin, cn.puyang, cn.linji-wei]}
+    sources: [史記·秦楚之際月表, 史記·魏豹彭越列傳, 史記·田儋列傳]
+    status: draft
+
+  - id: cn.208-king-huai
+    type: succession
+    title: 項梁擁立楚懷王
+    start: "-207-06"
+    place: cn.xuyi-qin
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項梁, 熊心]}
+      - {polity: cn.han, leaders: [劉邦]}
+      - {polity: cn.han-cheng, leaders: [韓成]}
+    kid: 項梁找到了楚國王族熊心，和反秦的將領一起推他當楚王，仍叫楚懷王。他以盱眙為都城。
+    detail: 月表同月還記韓王成復立。楚懷王舊號承其祖，後來尊為義帝。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.208-lisi
+    type: death
+    title: 李斯被趙高陷害
+    start: "-207-07"
+    place: cn.xianyang-qin
+    importance: 3
+    sides:
+      - {polity: cn.qin, leaders: [李斯, 趙高]}
+    kid: 李斯曾幫秦始皇管理全國。秦二世時，趙高指控他反叛，李斯最後被處死。
+    detail: 〈李斯列傳〉明記二世二年七月受刑。〈秦始皇本紀〉另在二年末與三年開頭敘及此事。
+    sources: [史記·李斯列傳, 史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.208-dingtao
+    type: battle
+    title: 項梁在定陶戰死
+    start: "-207-09"
+    place: cn.dingtao-qin
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [章邯]}
+      - {polity: cn.xiang-yu, leaders: [項梁]}
+    winner: cn.qin
+    kid: 秦軍前來增援章邯。章邯在定陶擊敗楚軍，項梁戰死，項羽等人退回彭城。
+    detail: 月表繫二世二年九月。章邯從秦軍所據的黃河沿線反擊。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xingyang, cn.kaifeng-qin, cn.dingtao-qin]}
+      - {polity: cn.xiang-yu, kind: retreat, path: [cn.dingtao-qin, [116.08, 34.80], cn.pengcheng]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.208-two-armies
+    type: politics
+    title: 楚懷王分派兩路軍隊
+    start: "-207-閏09"
+    place: cn.pengcheng
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [楚懷王, 宋義, 項羽]}
+      - {polity: cn.han, leaders: [劉邦]}
+    kid: 楚懷王讓宋義和項羽北上救趙，劉邦則往西攻秦。他和將領約定，先攻進關中的人可以在那裡當王。
+    detail: 月表二世二年後九月載任命及先入關之約。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.207-handan
+    type: battle
+    title: 章邯攻下邯鄲
+    start: "-207-10"
+    place: cn.handan
+    importance: 3
+    sides:
+      - {polity: cn.qin, leaders: [章邯]}
+      - {polity: cn.zhao-xie, leaders: [趙歇]}
+    winner: cn.qin
+    kid: 章邯攻下邯鄲，把當地的居民遷往河內。同一段時間，趙王歇也在鉅鹿被秦軍困住了。
+    detail: 月表三年十月記破邯鄲。鉅鹿受圍記於更早的後九月，兩地戰事重疊。路線用黃河渡口及河北平原示意。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.dingtao-qin, cn.baima, cn.ye, cn.handan]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+  - id: cn.207-song-yi
+    type: death
+    title: 項羽接掌北路楚軍
+    start: "-207-11"
+    place: cn.anyang-songyi
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽, 宋義]}
+    kid: 宋義帶軍走到安陽後停留很久。項羽急著去救趙，殺了宋義，接手領兵。
+    detail: 月表繫三年十一月。《項羽本紀》記留四十六日。安陽採《曹縣志》古營集一帶，〈正義〉另指相州安陽。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.207-julu
+    type: battle
+    title: 鉅鹿之戰，項羽打破秦軍包圍
+    start: "-207-12"
+    end: "-206-01"
+    place: cn.julu-qin
+    importance: 1
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽, 英布], team: 1}
+      - {polity: cn.zhao-xie, leaders: [趙歇, 張耳], team: 1}
+      - {polity: cn.qin, leaders: [王離, 章邯]}
+    winner: cn.xiang-yu
+    kid: 秦軍圍住鉅鹿。項羽渡過河，催大家專心迎戰，打破包圍，救出了鉅鹿的守軍。
+    detail: 月表把破秦軍繫三年十二月，俘王離繫端月。〈項羽本紀〉記渡河、破釜沉舟與斷秦軍糧道。各路的渡河點以黃河、漳水廊道示意。
+    routes:
+      - {polity: cn.xiang-yu, kind: march, path: [cn.anyang-songyi, cn.baima, cn.ye, [114.70, 36.43], cn.julu-qin]}
+      - {polity: cn.qin, kind: march, path: [cn.handan, [114.72, 36.77], cn.julu-qin]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.207-chenliu
+    type: politics
+    title: 酈食其幫劉邦拿下陳留
+    start: "-206-02"
+    place: cn.chenliu
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦, 酈食其]}
+    kid: 酈食其告訴劉邦，陳留交通方便，城裡也存了很多糧食。劉邦聽了他的計策，取得城池和軍糧。
+    detail: 月表繫三年二月，〈酈生陸賈列傳〉詳述會見和取城。
+    sources: [史記·秦楚之際月表, 史記·高祖本紀, 史記·酈生陸賈列傳]
+    status: draft
+
+  - id: cn.207-nanyang
+    type: siege
+    title: 劉邦攻打南陽，宛城投降
+    start: "-206-06"
+    end: "-206-07"
+    place: cn.wan
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦, 張良]}
+      - {polity: cn.qin, leaders: [南陽守齮]}
+    winner: cn.han
+    kid: 劉邦打到南陽後，聽了張良的勸告，回頭處理宛城的守軍。宛交出了城，劉邦才繼續西進。
+    detail: 月表三年六月記秦軍敗、七月記南陽降。〈高祖本紀〉具載夜回圍宛及守臣請降。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.kaifeng-qin, cn.xinzheng-han, [113.46, 34.16], [113.02, 33.25], cn.wan]}
+    sources: [史記·秦楚之際月表, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.207-zhang-han
+    type: surrender
+    title: 章邯率秦軍投降項羽
+    start: "-206-07"
+    place: cn.yinxu-zhanghan
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽]}
+      - {polity: cn.qin, leaders: [章邯, 司馬欣, 董翳]}
+    kid: 章邯請求朝廷增援，卻等不到支援。他最後帶領部下向項羽投降，秦失去了在東邊的一大支軍隊。
+    detail: 月表繫三年七月，盟地殷墟依〈項羽本紀〉。同月申陽下河南、降楚，圖以楚色代表其所屬一方。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.207-wuguan
+    type: battle
+    title: 劉邦經武關、藍田進關中
+    start: "-206-08"
+    end: "-206-09"
+    place: cn.wuguan
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦, 張良]}
+      - {polity: cn.qin}
+    winner: cn.han
+    kid: 劉邦從南陽向西，拿下武關後再過嶢關，到藍田一帶。咸陽已經不遠了。
+    detail: 月表三年八月記取武關、九月記嶢及藍田。〈高祖本紀〉與月表對談判、交戰的先後和細節有出入。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.wan, [111.48, 33.31], cn.wuguan, [110.30, 33.70], cn.wuguan-yuanmen, cn.lantian-qin]}
+    sources: [史記·秦楚之際月表, 史記·高祖本紀, 史記·留侯世家]
+    status: draft
+
+  - id: cn.207-deer
+    type: politics
+    title: 趙高指鹿為馬
+    start: "-206-08"
+    place: cn.xianyang-qin
+    importance: 3
+    sides:
+      - {polity: cn.qin, leaders: [趙高, 胡亥]}
+    kid: 趙高把鹿牽到秦二世面前，硬說它是馬。有人不敢開口，有人跟著趙高說，朝中大臣越來越怕他。
+    detail: 本紀繫三年八月己亥。典故取本紀所述，未換算干支日。
+    sources: [史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.207-huhai
+    type: death
+    title: 秦二世死在望夷宮
+    start: "-206-08"
+    place: cn.wangyi-palace
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [胡亥, 趙高]}
+    kid: 劉邦帶兵逼近時，趙高害怕秦二世怪罪他。他派人逼秦二世自盡，後來讓子嬰接掌秦國。
+    detail: 月表八月記秦二世死、九月記子嬰為王。〈秦始皇本紀〉詳述宮變，月份取月表。
+    sources: [史記·秦楚之際月表, 史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.207-ziying
+    type: succession
+    title: 子嬰繼位，除掉趙高
+    start: "-206-09"
+    place: cn.xianyang-qin
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [子嬰, 趙高]}
+    kid: 秦的地盤已經大幅縮小，子嬰以秦王的身分繼位。他很快除掉趙高，但反秦軍已逼近咸陽。
+    detail: 月表繫三年九月。〈秦始皇本紀〉記子嬰只做了四十六天秦王。
+    sources: [史記·秦楚之際月表, 史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.206-surrender
+    type: surrender
+    title: 子嬰投降，秦朝結束
+    start: "-206-10"
+    place: cn.zhidao-qin
+    importance: 1
+    sides:
+      - {polity: cn.han, leaders: [劉邦]}
+      - {polity: cn.qin, leaders: [子嬰]}
+    winner: cn.han
+    kid: 劉邦到霸上時，秦王子嬰帶著印信，出城向劉邦投降。秦王朝就此結束。
+    detail: 月表與〈高祖本紀〉繫漢元年十月。此前子嬰仍在位。路線示意灞河附近的受降處。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xianyang-qin, [109.00, 34.36], cn.zhidao-qin]}
+    sources: [史記·秦楚之際月表, 史記·高祖本紀, 史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.206-xianyang
+    type: politics
+    title: 劉邦入咸陽，封存府庫
+    start: "-206-10"
+    place: cn.xianyang-qin
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦, 樊噲, 張良, 蕭何]}
+    kid: 劉邦進了咸陽。聽從部下的勸告後，他封存宮中財物，退出城，在霸上駐軍。
+    detail: 月表在子嬰投降同一欄記入咸陽及還軍霸上。保存奏章及地圖典籍另見〈蕭相國世家〉。
+    routes:
+      - {polity: cn.han, kind: march, path: [cn.zhidao-qin, [109.00, 34.36], cn.xianyang-qin]}
+      - {polity: cn.han, kind: retreat, path: [cn.xianyang-qin, cn.zhidao-qin, cn.bashang]}
+    sources: [史記·秦楚之際月表, 史記·高祖本紀, 史記·蕭相國世家]
+    status: draft
+
+  - id: cn.206-three-rules
+    type: politics
+    title: 劉邦約法三章
+    start: "-206-11"
+    place: cn.bashang
+    importance: 2
+    sides:
+      - {polity: cn.han, leaders: [劉邦]}
+    kid: 劉邦召集關中長老，把暫時要守的法律說成三條。居民聽見繁重的秦法可以先放下，感到高興。
+    detail: 月表明列十一月。《高祖本紀》連於十月入關後，未另標月。
+    sources: [史記·秦楚之際月表, 史記·高祖本紀]
+    status: draft
+
+  - id: cn.206-hongmen
+    type: politics
+    title: 劉邦赴鴻門宴，平安返回
+    start: "-206-12"
+    place: cn.hongmen-guba
+    importance: 1
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽, 范增, 項伯]}
+      - {polity: cn.han, leaders: [劉邦, 張良, 樊噲]}
+    kid: 項羽聽說劉邦先進咸陽，很不高興。劉邦到鴻門見項羽，席間一度十分危險，最後和樊噲等人回到營地。
+    detail: 月表繫漢元年十二月。項羽先破秦函谷關，再到鴻門。〈項羽本紀〉記項莊舞劍、項伯護住劉邦，以及劉邦沿驪山下的小路離開。
+    routes:
+      - {polity: cn.han, kind: retreat, path: [cn.hongmen-guba, cn.lishan-qin, [109.16, 34.32], cn.bashang]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.206-xiang-xianyang
+    type: death
+    title: 項羽入咸陽，秦王子嬰遇害
+    start: "-206-12"
+    place: cn.xianyang-qin
+    importance: 2
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽]}
+    kid: 鴻門宴後，項羽帶兵進咸陽，殺了已投降的子嬰。秦朝的一些宮殿也在戰亂中被燒毀。
+    detail: 月表繫漢元年十二月。〈項羽本紀〉未把被燒的宮室指為阿房宮。
+    routes:
+      - {polity: cn.xiang-yu, kind: march, path: [cn.hongmen-guba, [109.09, 34.36], cn.xianyang-qin]}
+    sources: [史記·秦楚之際月表, 史記·項羽本紀]
+    status: draft
+
+  - id: cn.206-partition
+    type: founding
+    title: 項羽分封，劉邦成為漢王
+    start: "-205-02"
+    place: cn.xianyang-qin
+    importance: 1
+    sides:
+      - {polity: cn.xiang-yu, leaders: [項羽]}
+      - {polity: cn.han, leaders: [劉邦]}
+    kid: 秦亡後，項羽和將領重新分配地盤。他自稱西楚霸王，把巴、蜀、漢中分給劉邦，封他為漢王。
+    detail: 取月表及《漢書·高帝紀》二月受封。各王到封地的日程另計。此月即西漢時間軸起點。
+    sources: [史記·秦楚之際月表, 史記·項羽本紀, 漢書·高帝紀上]
+    status: draft
+

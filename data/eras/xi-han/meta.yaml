@@ -4,6 +4,8 @@ status: draft
 start: "-205-02"
 end: "25-06"
 detail: 3
+# 只載入本時代用到的共用地點，避免赤壁等三國地標出現在西漢地圖。
+referenced_places_only: true
 
 # 顓頊曆十月開始下一年，year1 填該年正月所在的天文年。
 # 帝號紀年隨史書跨年。武帝早期的年號由後世追稱。

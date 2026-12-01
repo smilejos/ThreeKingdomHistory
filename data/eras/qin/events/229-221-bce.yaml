@@ -1,0 +1,185 @@
+events:
+  - id: cn.229-siege-zhao
+    type: siege
+    title: 秦兵分路包圍邯鄲
+    start: "~-228-03"
+    end: "-228-10"
+    place: cn.handan
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王翦, 楊端和, 羌瘣]}
+      - {polity: cn.zhao-warring, leaders: [李牧, 司馬尚]}
+    winner: cn.qin
+    kid: 秦軍從兩個方向向邯鄲推進。王翦翻過太行山，楊端和從黃河北面北上，趙都被圍住了。
+    detail: 本紀記十八年攻趙。用井陘與河北平原連接史載的進兵方向，未載起兵月份。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.jinyang, cn.jingxing, [114.45, 37.78], cn.handan]}
+      - {polity: cn.qin, kind: march, path: [cn.xiuwu, cn.chaoge, cn.ye, cn.handan]}
+    sources: [史記·秦始皇本紀, 史記·趙世家]
+    status: draft
+
+  - id: cn.228-li-mu
+    type: death
+    title: 趙王撤換李牧
+    start: "~-228-08"
+    place: cn.handan
+    importance: 2
+    sides:
+      - {polity: cn.zhao-warring, leaders: [李牧, 趙王遷]}
+    kid: 李牧守住趙國多年。秦攻趙時，趙王聽信了對李牧不利的話，李牧被殺，守軍也換了將領。
+    detail: 《趙世家》繫趙王遷七年，列傳描述秦用反間計。秦十八年攻、十九年取趙，月未詳。
+    sources: [史記·趙世家, 史記·廉頗藺相如列傳, 資治通鑑·卷6]
+    status: draft
+
+  - id: cn.228-handan
+    type: surrender
+    title: 邯鄲失守，趙王投降
+    start: "-228-10"
+    place: cn.handan
+    importance: 1
+    sides:
+      - {polity: cn.qin, leaders: [王翦, 羌瘣]}
+      - {polity: cn.zhao-warring, leaders: [趙王遷, 趙嘉]}
+    winner: cn.qin
+    kid: 秦軍打下趙國首都邯鄲。趙王遷投降，公子嘉往北到代地，還想繼續抵抗。
+    detail: 取《趙世家》八年十月的邯鄲歸秦。秦王政十九年的十月寫在上一個天文年。趙王投降及公子嘉出走的月份可能不同。
+    sources: [史記·秦始皇本紀, 史記·趙世家]
+    status: draft
+
+  - id: cn.227-jing-ke
+    type: politics
+    title: 荊軻到咸陽見秦王
+    start: "~-226-03"
+    place: cn.xianyang-qin
+    importance: 1
+    sides:
+      - {polity: cn.yan-warring, leaders: [荊軻, 燕太子丹]}
+      - {polity: cn.qin, leaders: [嬴政]}
+    kid: 燕太子丹派荊軻借獻地圖的機會接近秦王。荊軻在殿上行刺失敗，秦派兵攻燕。
+    detail: 本紀繫二十年，未載月。刺客列傳另記樊於期與秦舞陽。
+    sources: [史記·秦始皇本紀, 史記·刺客列傳]
+    status: draft
+
+  - id: cn.226-ji-falls
+    type: battle
+    title: 秦軍攻下燕都薊
+    start: "~-225-06"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王翦]}
+      - {polity: cn.yan-warring, leaders: [燕王喜]}
+    winner: cn.qin
+    kid: 秦軍攻下薊城。燕王喜向東退到遼東，燕國還留著東邊一片地盤。
+    detail: 本紀繫二十一年，未載月。遼西走廊以燕王退守一線近似。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yishui-yan, cn.zhuo, cn.ji-yan]}
+      - {polity: cn.yan-warring, kind: retreat, path: [cn.ji-yan, cn.yuyang-mi, [118.66, 39.99], cn.liucheng, cn.xiangping]}
+    sources: [史記·秦始皇本紀, 史記·燕召公世家]
+    status: draft
+
+  - id: cn.225-daliang
+    type: siege
+    title: 秦軍引水灌大梁，魏亡
+    start: "~-224-03"
+    end: "~-224-06"
+    place: cn.daliang-wei
+    importance: 1
+    sides:
+      - {polity: cn.qin, leaders: [王賁]}
+      - {polity: cn.wei-warring, leaders: [魏王假]}
+    winner: cn.qin
+    kid: 魏都大梁城牆堅固。秦將王賁把水引向城裡，城牆受損，魏王投降。
+    detail: 本紀繫二十二年，《魏世家》記由河溝引水。月份未載。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xingyang, cn.kaifeng-qin, cn.daliang-wei]}
+    sources: [史記·秦始皇本紀, 史記·魏世家, 資治通鑑·卷7]
+    status: draft
+
+  - id: cn.224-chu-king
+    type: battle
+    title: 王翦攻楚，俘虜楚王
+    start: "~-223-05"
+    place: cn.chen-qin
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王翦, 蒙武]}
+      - {polity: cn.chu-warring, leaders: [楚王負芻, 項燕]}
+    winner: cn.qin
+    kid: 王翦領兵打進楚地，秦軍俘虜楚王負芻。楚將項燕又擁立昌平君，在淮南繼續抵抗。
+    detail: 取本紀二十三年虜楚王的次序。〈楚世家〉把俘楚王繫於負芻五年，與本文先後有別，月份未詳。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.xu, cn.yan-yingchuan, cn.chen-qin, cn.pingyu-qin]}
+    sources: [史記·秦始皇本紀, 史記·楚世家, 史記·白起王翦列傳]
+    status: draft
+
+  - id: cn.223-chu-falls
+    type: battle
+    title: 楚軍最後一次反攻失敗
+    start: "~-222-06"
+    place: cn.qinan-chu
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王翦, 蒙武]}
+      - {polity: cn.chu-warring, leaders: [項燕, 昌平君]}
+    winner: cn.qin
+    kid: 楚軍在淮水以北與秦軍交戰。項燕和昌平君相繼死去，秦又往長江以南前進。
+    detail: 本紀繫二十四年。蘄南見〈白起王翦列傳〉，該傳對項燕敗亡及俘楚王的先後記載不同。確切戰場未定。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.chen-qin, cn.qiao, cn.qi-sishui, cn.qinan-chu]}
+    sources: [史記·秦始皇本紀, 史記·白起王翦列傳]
+    status: draft
+
+  - id: cn.222-yan-dai
+    type: battle
+    title: 秦取遼東，也攻下代
+    start: "~-221-03"
+    place: cn.xiangping
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王賁]}
+      - {polity: cn.yan-warring, leaders: [燕王喜], team: 1}
+      - {polity: cn.zhao-warring, leaders: [代王嘉], team: 1}
+    winner: cn.qin
+    kid: 王賁帶秦軍到了遼東，俘虜燕王喜。接著他回軍攻代，公子嘉也被俘，燕和代的抵抗結束。
+    detail: 本紀繫二十五年，未載月，沿燕地舊路折回山前，再沿桑乾河谷進代。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.ji-yan, cn.yuyang-mi, [118.66, 39.99], cn.liucheng, cn.xiangping]}
+      - {polity: cn.qin, kind: march, path: [cn.ji-yan, [115.73, 40.33], [115.14, 40.28], cn.dai-zhao]}
+    sources: [史記·秦始皇本紀, 史記·燕召公世家, 史記·趙世家]
+    status: draft
+
+  - id: cn.222-jiangnan
+    type: surrender
+    title: 秦軍渡江，設會稽郡
+    start: "~-221-06"
+    place: cn.wu
+    importance: 2
+    sides:
+      - {polity: cn.qin, leaders: [王翦]}
+      - {polity: cn.chu-warring}
+      - {polity: cn.minyue}
+    kid: 秦軍繼續平定楚國的江南地區。越地的君長投降，秦在江南設會稽郡。
+    detail: 本紀繫二十五年，未載月。閩中郡另依〈東越列傳〉合在同一階段示意，當地君長仍存。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.shouchun, cn.liyang, cn.wujiang-chu, cn.quea, cn.wu]}
+    sources: [史記·秦始皇本紀, 史記·東越列傳]
+    status: draft
+
+  - id: cn.221-qi-falls
+    type: battle
+    title: 王賁從燕南下，齊亡
+    start: "~-220-08"
+    place: cn.linzi
+    importance: 1
+    sides:
+      - {polity: cn.qin, leaders: [王賁]}
+      - {polity: cn.qi-warring, leaders: [齊王建]}
+    winner: cn.qin
+    kid: 齊軍防著秦從西邊打來。王賁卻從燕地南下，攻入齊都臨淄，齊王投降。戰國七雄只剩秦。
+    detail: 本紀繫二十六年，月份未詳。取燕地經河北平原往齊都的大致走向，避開渤海。
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.ji-yan, [116.65, 38.38], cn.pingyuan, [117.38, 36.99], cn.linzi]}
+    sources: [史記·秦始皇本紀, 史記·田敬仲完世家]
+    status: draft
+

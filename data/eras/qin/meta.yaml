@@ -1,0 +1,17 @@
+title: 秦歷史地圖
+unit_set: qin
+status: draft
+start: "-246-05"
+end: "-205-02"
+detail: 3
+referenced_places_only: true
+
+# 十月換紀年，year1 填元年正月所在的天文年。
+eras:
+  - {name: 秦莊襄王, start: "-246-05", year1: -248, yearStartMonth: 10}
+  - {name: 秦王政, start: "-246-10", year1: -245, yearStartMonth: 10}
+  - {name: 秦始皇, start: "~-220-09", year1: -245, yearStartMonth: 10}
+  - {name: 秦二世, start: "-209-10", year1: -208, yearStartMonth: 10}
+  - {name: 秦王子嬰, start: "-206-09", year1: -206, yearStartMonth: 10}
+  # 秦王投降後沿用《史記·秦楚之際月表》的漢元年，銜接西漢。
+  - {name: 漢, start: "-206-10", year1: -205, yearStartMonth: 10}

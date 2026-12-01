@@ -1,4 +1,4 @@
-import { useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import type { Data, EventC } from '../lib/state';
 import { eraLabel, monthLabel, westernLabel, yearText } from '../lib/time';
 import { makeScale, makeTicks } from './timeScale';
@@ -24,6 +24,17 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
   const barRef = useRef<HTMLDivElement>(null);
   const { start, end } = data.meta;
   const label = eraLabel(data.eras, t);
+  // toT 把閏月放在同名月份的後半段，事件日期保留閏月標記。
+  const leapMonths = useMemo(() => {
+    const dates = new Map<number, string>();
+    for (const e of data.events) {
+      if (e.start.includes('-閏')) dates.set(Math.floor(e.t0), e.start);
+      if (e.end?.includes('-閏')) dates.set(Math.floor(e.t1), e.end);
+    }
+    return dates;
+  }, [data.events]);
+  const month = Math.floor(t);
+  const leapDate = t >= month + 0.5 ? leapMonths.get(month) : undefined;
   const polityColor = new Map(data.polities.map((p) => [p.id, p.color]));
 
   // 橫軸寬度（算刻度文字會不會太擠）
@@ -91,7 +102,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
       <div className="tl-controls">
         <div className="tl-date">
           <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : westernLabel(t, data.eras)}</div>
-          <div className="tl-month">{monthLabel(t)}{label && <span>　{westernLabel(t, data.eras)}</span>}</div>
+          <div className="tl-month">{monthLabel(t, leapDate)}{label && <span>　{westernLabel(t, data.eras)}</span>}</div>
         </div>
         <div className="tl-buttons">
           <button className="btn-step" onClick={() => onStep(-1)} title="上一個事件">⏮</button>

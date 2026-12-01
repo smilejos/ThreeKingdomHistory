@@ -1,0 +1,498 @@
+# 沿用西漢已有的勢力 ID 及色碼。秦末同一支軍隊用 identities 表示受封。
+polities:
+  - id: cn.qin
+    name: 秦
+    flag: 秦
+    color: "#A9AEB2"
+    kind: court
+    active: {from: "-246-05", to: "-206-10"}
+    identities:
+      - {from: "~-220-09", name: 秦朝廷, flag: 秦}
+    leaders:
+      - {name: 秦王政, from: "-246-05"}
+      - {name: 秦始皇, from: "~-220-09"}
+      - {name: 胡亥, from: "~-209-09"}
+      - {name: 子嬰, from: "-206-09"}
+    capitals:
+      - {place: cn.xianyang-qin, from: "-246-05"}
+    kid: 秦王政先併六國，後稱皇帝。二世時，各地陸續起兵反秦。
+    sources: [史記·秦始皇本紀]
+    status: draft
+
+  - id: cn.han-warring
+    name: 韓
+    flag: 韓
+    color: "#B48DCA"
+    kind: court
+    active: {from: "-246-05", to: "~-229-05"}
+    leaders:
+      - {name: 韓桓惠王, from: "-246-05"}
+      - {name: 韓王安, from: "~-237-06"}
+    capitals:
+      - {place: cn.xinzheng-han, from: "-246-05"}
+    kid: 韓國的都城是新鄭，秦國把韓國的土地設成潁川郡。
+    sources: [史記·韓世家]
+    status: draft
+
+  - id: cn.zhao-warring
+    name: 趙
+    flag: 趙
+    color: "#4A8CA8"
+    kind: court
+    active: {from: "-246-05", to: "~-221-03"}
+    identities:
+      - {from: "-228-10", name: 代王嘉, flag: 代}
+    leaders:
+      - {name: 趙孝成王, from: "-246-05"}
+      - {name: 趙悼襄王, from: "~-244-06"}
+      - {name: 趙王遷, from: "~-235-06"}
+      - {name: 代王嘉, from: "-228-10"}
+    capitals:
+      - {place: cn.handan, from: "-246-05"}
+      - {place: cn.dai-zhao, from: "-228-10"}
+    kid: 秦軍拿下邯鄲後，王族公子嘉退到代地，繼續抵抗。
+    sources: [史記·趙世家]
+    status: draft
+
+  - id: cn.wei-warring
+    name: 魏
+    flag: 魏
+    color: "#B19D64"
+    kind: court
+    active: {from: "-246-05", to: "~-224-06"}
+    leaders:
+      - {name: 魏安釐王, from: "-246-05"}
+      - {name: 魏景湣王, from: "~-242-06"}
+      - {name: 魏王假, from: "~-226-06"}
+    capitals:
+      - {place: cn.daliang-wei, from: "-246-05"}
+    kid: 大梁是魏的都城。秦軍引水灌城，魏王投降。
+    sources: [史記·魏世家]
+    status: draft
+
+  - id: cn.chu-warring
+    name: 楚
+    flag: 楚
+    color: "#AB4F53"
+    kind: court
+    active: {from: "-246-05", to: "~-221-06"}
+    leaders:
+      - {name: 楚考烈王, from: "-246-05"}
+      - {name: 楚幽王, from: "~-237-06"}
+      - {name: 楚哀王, from: "~-227-04"}
+      - {name: 楚王負芻, from: "~-227-06"}
+      - {name: 昌平君, from: "~-223-10"}
+    capitals:
+      - {place: cn.juyang-chu, from: "-246-05"}
+      - {place: cn.shouchun, from: "~-240-07"}
+    kid: 楚的都城曾搬到壽春。秦軍打敗楚軍後，又繼續往江南走。
+    sources: [史記·楚世家]
+    status: draft
+
+  - id: cn.yan-warring
+    name: 燕
+    flag: 燕
+    color: "#628D5B"
+    kind: court
+    active: {from: "-246-05", to: "~-221-03"}
+    leaders:
+      - {name: 燕王喜, from: "-246-05"}
+    capitals:
+      - {place: cn.ji-yan, from: "-246-05"}
+      - {place: cn.xiangping, from: "~-225-06"}
+    kid: 燕太子丹派荊軻到秦國。秦軍攻下燕都薊，燕王向東退到遼東。
+    sources: [史記·燕召公世家]
+    status: draft
+
+  - id: cn.qi-warring
+    name: 齊
+    flag: 齊
+    color: "#D58E54"
+    kind: court
+    active: {from: "-246-05", to: "~-220-08"}
+    leaders:
+      - {name: 齊王建, from: "-246-05"}
+    capitals:
+      - {place: cn.linzi, from: "-246-05"}
+    kid: 齊地靠海，都城是臨淄。秦打下齊國後，戰國時代結束。
+    sources: [史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.wei-minor
+    name: 衛
+    flag: 衛
+    color: "#63AB79"
+    kind: court
+    active: {from: "-246-05", to: "~-208-09"}
+    leaders:
+      - {name: 衛元君, from: "-246-05"}
+      - {name: 衛君角, from: "~-240-06"}
+    capitals:
+      - {place: cn.puyang, from: "-246-05"}
+      - {place: cn.wangye-wei, from: "~-240-06"}
+    kid: 小小的衛國原在濮陽，後來搬到野王，一直留到秦二世時。
+    sources: [史記·衛康叔世家]
+    status: draft
+
+  - id: cn.baiyue
+    name: 百越
+    flag: 越
+    color: "#CB875F"
+    kind: people
+    active: {from: "-246-05", to: "~-213-09"}
+    kid: 「百越」是古人對南方許多部族的合稱。
+    sources: [史記·南越列傳]
+    status: draft
+
+  - id: cn.xiongnu
+    name: 匈奴
+    flag: 匈
+    color: "#655C73"
+    kind: people
+    active: {from: "-246-05"}
+    leaders:
+      - {name: 頭曼單于, from: "-246-05"}
+      - {name: 冒頓單于, from: "~-208-06"}
+    kid: 匈奴在北方草原和河套一帶放牧。蒙恬曾率秦軍把他們逐出河南地。
+    sources: [史記·匈奴列傳]
+    status: draft
+
+  - id: cn.minyue
+    name: 閩越
+    flag: 閩
+    color: "#4976C0"
+    kind: court
+    active: {from: "-246-05"}
+    leaders:
+      - {name: 無諸, from: "~-221-06"}
+    kid: 無諸領導閩越諸部。秦滅後，他也加入了反秦諸侯的行動。
+    sources: [史記·東越列傳]
+    status: draft
+
+  - id: cn.nanyue
+    name: 南越
+    flag: 越
+    color: "#457F69"
+    kind: court
+    active: {from: "~-205-01"}
+    leaders:
+      - {name: 趙佗, from: "~-205-01"}
+    capitals:
+      - {place: cn.panyu, from: "~-205-01"}
+    kid: 秦力衰退後，趙佗守住南海郡，後來在嶺南建立南越。
+    sources: [史記·南越列傳]
+    status: draft
+
+  - id: cn.zhangchu
+    name: 張楚
+    flag: 楚
+    color: "#DA965A"
+    kind: warlord
+    active: {from: "-208-07", to: "-208-12"}
+    leaders:
+      - {name: 陳勝, from: "-208-07"}
+    capitals:
+      - {place: cn.chen-qin, from: "-208-07"}
+    kid: 陳勝、吳廣在大澤鄉起兵。陳勝到陳縣後，給新政權取名張楚。
+    sources: [史記·陳涉世家]
+    status: draft
+
+  - id: cn.jing-ju
+    name: 景駒楚軍
+    flag: 楚
+    color: "#DA965A"
+    kind: warlord
+    active: {from: "-207-01", to: "-207-04"}
+    leaders:
+      - {name: 景駒, from: "-207-01"}
+    capitals:
+      - {place: cn.liu-pei, from: "-207-01"}
+    kid: 陳勝死後，秦嘉等人另立景駒當楚王，後來被項梁打敗。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.xiang-yu
+    name: 項氏楚軍
+    flag: 楚
+    color: "#C05142"
+    kind: warlord
+    active: {from: "-208-09"}
+    identities:
+      - {from: "-205-02", name: 西楚, flag: 楚}
+    leaders:
+      - {name: 項梁, from: "-208-09"}
+      - {name: 楚懷王熊心, from: "-207-06"}
+      - {name: 項羽, title: 上將軍, from: "-207-11"}
+      - {name: 項羽, title: 西楚霸王, from: "-205-02"}
+    capitals:
+      - {place: cn.wu, from: "-208-09"}
+      - {place: cn.xuyi-qin, from: "-207-06"}
+      - {place: cn.pengcheng, from: "-207-09"}
+    kid: 項梁先領楚軍，項羽在鉅鹿大勝，最後自稱西楚霸王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.han
+    name: 沛公軍
+    flag: 沛
+    color: "#E9C46A"
+    kind: court
+    active: {from: "-208-09"}
+    identities:
+      - {from: "-205-02", name: 漢, flag: 漢}
+    leaders:
+      - {name: 劉邦, title: 沛公, from: "-208-09"}
+      - {name: 劉邦, title: 漢王, from: "-205-02"}
+    capitals:
+      - {place: cn.xiaopei, from: "-208-09"}
+      - {place: cn.bashang, from: "-206-10"}
+    kid: 劉邦在沛縣起兵，得到漢王的封號後，他的軍隊有了新的根據地。
+    sources: [史記·高祖本紀]
+    status: draft
+
+  - id: cn.zhao-xie
+    name: 秦末趙軍
+    flag: 趙
+    color: "#6A8BAF"
+    kind: warlord
+    active: {from: "-208-08"}
+    identities:
+      - {from: "-205-02", name: 代王趙歇, flag: 代}
+    leaders:
+      - {name: 武臣, from: "-208-08"}
+      - {name: 趙歇, from: "-207-01"}
+    capitals:
+      - {place: cn.handan, from: "-208-08"}
+      - {place: cn.julu-qin, from: "-207-閏09", to: "-205-02"}
+    kid: 武臣在邯鄲稱王。後來張耳和陳餘擁立趙歇，在鉅鹿等到楚軍來援。
+    sources: [史記·張耳陳餘列傳]
+    status: draft
+
+  - id: cn.tian-rong
+    name: 田氏齊軍
+    flag: 齊
+    color: "#206E86"
+    kind: warlord
+    active: {from: "-208-09", to: "-205-02"}
+    leaders:
+      - {name: 田儋, from: "-208-09"}
+      - {name: 田假, from: "-207-07"}
+      - {name: 田市, from: "-207-08"}
+    capitals:
+      - {place: cn.diqi, from: "-208-09"}
+      - {place: cn.linzi, from: "-207-08"}
+    kid: 田儋在齊地自立，田榮又擁立田儋之子田市。
+    sources: [史記·田儋列傳]
+    status: draft
+
+  - id: cn.wei-bao
+    name: 秦末魏軍
+    flag: 魏
+    color: "#9E568E"
+    kind: warlord
+    active: {from: "-208-12"}
+    identities:
+      - {from: "-205-02", name: 西魏王魏豹, flag: 魏}
+    leaders:
+      - {name: 魏咎, from: "-208-12"}
+      - {name: 魏豹, from: "-207-09"}
+    capitals:
+      - {place: cn.linji-wei, from: "-208-12"}
+      - {place: cn.pingyang-hedong, from: "-205-02"}
+    kid: 魏咎在臨濟抵抗章邯，他的弟弟魏豹後來獲封西魏。
+    sources: [史記·魏豹彭越列傳]
+    status: draft
+
+  - id: cn.han-guang
+    name: 燕王韓廣
+    flag: 燕
+    color: "#A9A650"
+    kind: warlord
+    active: {from: "-208-09"}
+    identities:
+      - {from: "-205-02", name: 遼東王韓廣, flag: 遼東}
+    leaders:
+      - {name: 韓廣, from: "-208-09"}
+    capitals:
+      - {place: cn.ji-yan, from: "-208-09", to: "-205-02"}
+    kid: 韓廣趁秦末起兵成為燕王，後來被改封遼東。
+    sources: [史記·張耳陳餘列傳]
+    status: draft
+
+  - id: cn.han-cheng
+    name: 韓王成
+    flag: 韓
+    color: "#B48DCA"
+    kind: warlord
+    active: {from: "-207-06"}
+    leaders:
+      - {name: 韓成, from: "-207-06"}
+    kid: 韓成和張良收集韓國舊地的兵馬，得到項梁支持。
+    sources: [史記·留侯世家]
+    status: draft
+
+  - id: cn.zhang-han
+    name: 雍王章邯
+    flag: 雍
+    color: "#746797"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 章邯, from: "-205-02"}
+    kid: 項羽封降將章邯為雍王，封地在關中西部。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.sima-xin
+    name: 塞王司馬欣
+    flag: 塞
+    color: "#3D799F"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 司馬欣, from: "-205-02"}
+    kid: 項羽把關中東部封給司馬欣。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.dong-yi
+    name: 翟王董翳
+    flag: 翟
+    color: "#527B43"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 董翳, from: "-205-02"}
+    kid: 董翳受封翟王，封地在上郡一帶。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.zhang-er
+    name: 常山王張耳
+    flag: 常
+    color: "#927750"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 張耳, from: "-205-02"}
+    kid: 趙歇被移到代地後，張耳受封常山王，得到趙的大片舊地。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.ying-bu
+    name: 九江王英布
+    flag: 九江
+    color: "#465A8A"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 英布, from: "-205-02"}
+    kid: 英布跟項羽打了多場仗，後來在淮河以南獲封。
+    sources: [史記·黥布列傳]
+    status: draft
+
+  - id: cn.zang-tu
+    name: 燕王臧荼
+    flag: 燕
+    color: "#507A49"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 臧荼, from: "-205-02"}
+    kid: 燕將臧荼跟項羽入關，受封為燕王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.shen-yang
+    name: 河南王申陽
+    flag: 河南
+    color: "#9B9D6B"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 申陽, from: "-205-02"}
+    kid: 申陽在秦末拿下河南一帶，後來獲封河南王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.sima-ang
+    name: 殷王司馬卬
+    flag: 殷
+    color: "#586475"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 司馬卬, from: "-205-02"}
+    kid: 趙將司馬卬得到黃河北岸的河內一帶。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.wu-rui
+    name: 衡山王吳芮
+    flag: 衡山
+    color: "#BC904D"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 吳芮, from: "-205-02"}
+    kid: 吳芮原在番陽得到地方支持，項羽封他做衡山王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.gong-ao
+    name: 臨江王共敖
+    flag: 臨江
+    color: "#8E709F"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 共敖, from: "-205-02"}
+    kid: 共敖進攻南郡立功，項羽封他做臨江王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.tian-du
+    name: 齊王田都
+    flag: 齊
+    color: "#DEAD67"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 田都, from: "-205-02"}
+    kid: 田都跟項羽救趙、入關，後來受封齊王。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.tian-shi
+    name: 膠東王田市
+    flag: 膠東
+    color: "#597BB5"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 田市, from: "-205-02"}
+    kid: 項羽把原本的齊王田市改封到膠東。
+    sources: [史記·田儋列傳]
+    status: draft
+
+  - id: cn.tian-an
+    name: 濟北王田安
+    flag: 濟北
+    color: "#8C72AD"
+    kind: warlord
+    active: {from: "-205-02"}
+    leaders:
+      - {name: 田安, from: "-205-02"}
+    kid: 田安跟著項羽打仗，分封時得到濟北。
+    sources: [史記·項羽本紀]
+    status: draft
+
+  - id: cn.local
+    name: 各自為政的州郡
+    flag: 地
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "-246-05"}
+    kid: 秦末有些郡縣由地方官員或首領自行管理。
+    sources: [史記·秦楚之際月表]
+    status: draft
