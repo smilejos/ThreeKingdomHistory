@@ -4,7 +4,7 @@ polities:
   - id: cn.zhou
     name: 周王室
     flag: 周
-    color: "#D5B472"
+    color: "#D8BA40"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -53,7 +53,7 @@ polities:
   - id: cn.jin-state
     name: 晉
     flag: 晉
-    color: "#7A8FBF"
+    color: "#7B99CC"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -181,7 +181,7 @@ polities:
   - id: cn.song-state
     name: 宋
     flag: 宋
-    color: "#9974BE"
+    color: "#8A6FC6"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -193,7 +193,7 @@ polities:
   - id: cn.zheng-state
     name: 鄭
     flag: 鄭
-    color: "#7DB5AB"
+    color: "#7EB4AB"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -218,14 +218,14 @@ polities:
   - id: cn.zhongshan
     name: 鮮虞
     flag: 鮮
-    color: "#A57A58"
+    color: "#B76375"
     kind: court
     status: draft
-    active: {from: "-769-01"}
+    active: {from: "-769-01", to: "~-405-06"}
     identities:
       - {from: "~-413-06", name: 中山, flag: 中}
     capitals:
-      - {place: cn.xianyu, from: "-769-01"}
+      - {place: cn.xianyu, from: "-769-01", to: "~-405-06"}
       - {place: cn.gu-zhongshan, from: "~-413-06", to: "~-405-06"}
     kid: 鮮虞在太行山東邊活動，後來的中山國與它關係密切。
     sources: [左傳·昭公, 左傳·定公, 史記·趙世家]
@@ -274,7 +274,7 @@ polities:
   - id: cn.ba-state
     name: 巴
     flag: 巴
-    color: "#8A9A5B"
+    color: "#506F4A"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -286,7 +286,7 @@ polities:
   - id: cn.shu-state
     name: 蜀
     flag: 蜀
-    color: "#B78166"
+    color: "#B5835A"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -318,7 +318,7 @@ polities:
   - id: cn.yiqu
     name: 義渠
     flag: 義
-    color: "#527768"
+    color: "#9C695F"
     kind: people
     status: draft
     active: {from: "-769-01"}
@@ -338,7 +338,7 @@ polities:
   - id: cn.shanrong
     name: 山戎
     flag: 戎
-    color: "#715982"
+    color: "#725A9C"
     kind: people
     status: draft
     active: {from: "-769-01"}
@@ -378,7 +378,7 @@ polities:
   - id: cn.loufan
     name: 樓煩
     flag: 樓
-    color: "#796B82"
+    color: "#786981"
     kind: people
     status: draft
     active: {from: "-769-01"}
@@ -505,7 +505,7 @@ polities:
     status: draft
     active: {from: "-769-01", to: "-634-01"}
     capitals:
-      - {place: cn.xingtai, from: "-769-01"}
+      - {place: cn.xiangguo, from: "-769-01"}
       - {place: cn.yi-xing, from: "-658-06"}
     kid: 邢先受齊等國救援而搬家，後來仍被衛攻滅。
     sources: [春秋·僖公元年及二十五年]
@@ -544,7 +544,7 @@ polities:
     status: draft
     active: {from: "-769-01", to: "-486-01"}
     capitals:
-      - {place: cn.taoqiu, from: "-769-01"}
+      - {place: cn.dingtao-qin, from: "-769-01"}
     kid: 曹國在濟水旁，國都陶丘後來被宋攻下。
     sources: [春秋·哀公八年, 史記·管蔡世家]
 
@@ -578,7 +578,7 @@ polities:
     color: "#648E72"
     kind: court
     status: draft
-    active: {from: "-769-01"}
+    active: {from: "-769-01", to: "~-430-06"}
     capitals:
       - {place: cn.ju-county, from: "-769-01"}
     kid: 莒靠近東海岸，齊桓公年輕時曾到這裡避難。
@@ -587,7 +587,7 @@ polities:
   - id: cn.zhu-state
     name: 邾
     flag: 邾
-    color: "#9B6F59"
+    color: "#998A5A"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -611,7 +611,7 @@ polities:
   - id: cn.xue-state
     name: 薛
     flag: 薛
-    color: "#A47793"
+    color: "#4E6AB6"
     kind: court
     status: draft
     active: {from: "-769-01"}
@@ -626,7 +626,7 @@ polities:
     color: "#9C9B66"
     kind: court
     status: draft
-    active: {from: "-769-01"}
+    active: {from: "-769-01", to: "~-413-06"}
     capitals:
       - {place: cn.tan, from: "-769-01"}
     kid: 郯君到魯國作客時，孔子向他請教古代的官名。
@@ -751,3 +751,13 @@ polities:
       - {place: cn.zhigu, from: "~-454-06"}
     kid: 智氏原是晉國有實力的家族。智伯圍攻趙氏的晉陽，後來被趙、韓、魏聯手打敗。
     sources: [史記·趙世家, 史記·晉世家, 國語·晉語九]
+
+  - id: cn.donghu
+    name: 東胡
+    flag: 胡
+    color: "#70525C"
+    kind: people
+    active: {from: "-769-01"}
+    kid: 東胡在燕國北面和東北面活動，燕軍曾往北推進。
+    sources: [史記·匈奴列傳]
+    status: draft

@@ -12,7 +12,7 @@ events:
       - {polity: cn.zhao-warring, leaders: [趙武靈王]}
       - {polity: cn.zhongshan}
     routes:
-      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.gao-zhao, cn.dongyuan, cn.lingshou]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.hao, cn.dongyuan, cn.lingshou]}
       - {polity: cn.zhao-warring, kind: march, path: [cn.jinyang, [113.66, 37.86], cn.jingxing, cn.hutuo, cn.lingshou]}
     sources: [史記·趙世家, 史記·六國年表, 資治通鑑·卷4]
     status: draft
@@ -122,7 +122,7 @@ events:
       - {polity: cn.qi-warring, leaders: [齊湣王]}
       - {polity: cn.song-state, leaders: [宋康王]}
     routes:
-      - {polity: cn.qi-warring, kind: march, path: [cn.lixia, cn.donga-qin, cn.dingtao-qin, cn.suiyang]}
+      - {polity: cn.qi-warring, kind: march, path: [cn.lishancheng, cn.donga-qin, cn.dingtao-qin, cn.suiyang]}
     sources: [資治通鑑·卷4, 史記·田敬仲完世家, 史記·宋微子世家, 史記·六國年表]
     status: draft
 
@@ -135,7 +135,7 @@ events:
     importance: 1
     winner: cn.yan-warring
     kid: 燕將樂毅帶著幾國的軍隊，在濟水以西打敗齊軍。之後他帶燕軍繼續東進，連齊都臨淄也攻下了。
-    detail: 《通鑑》周赧王三十一年，採燕、秦、趙、韓、魏參戰。《樂毅列傳》另有楚而無韓的名單。以濟水故道與泰山北麓示意，臨淄為燕軍單獨深入，確月未詳。
+    detail: 《通鑑》周赧王三十一年，採燕、秦、趙、韓、魏參戰。《樂毅列傳》另有楚而無韓的名單。以濟水故道與泰山北麓示意，臨淄為燕軍單獨深入，確月未詳。齊境廣受燕軍控制，東阿缺逐城易手紀錄，地圖暫沿齊國西界。
     sides:
       - {polity: cn.yan-warring, leaders: [樂毅], team: 1}
       - {polity: cn.qin, team: 1}
@@ -145,7 +145,7 @@ events:
       - {polity: cn.qi-warring, leaders: [齊湣王]}
     routes:
       - {polity: cn.yan-warring, kind: march, path: [cn.ji-yan, cn.nanpi, cn.pingyuan, cn.diji], end: ~-283-06}
-      - {polity: cn.yan-warring, kind: march, path: [cn.diji, cn.lixia, cn.linzi], label: 續攻臨淄, start: ~-283-06}
+      - {polity: cn.yan-warring, kind: march, path: [cn.diji, cn.lishancheng, cn.linzi], label: 續攻臨淄, start: ~-283-06}
     sources: [資治通鑑·卷4, 史記·樂毅列傳, 史記·田敬仲完世家]
     status: draft
 

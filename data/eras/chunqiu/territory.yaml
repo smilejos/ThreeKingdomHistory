@@ -33,6 +33,7 @@ changes:
   - {t: "-769-01", unit: chunqiu.bei-qu, owner: cn.jin-state, note: 晉邑屈常繫吉縣}
   - {t: "-769-01", unit: chunqiu.huo, owner: cn.small-states, note: 霍國}
   - {t: "-769-01", unit: chunqiu.zhigu, owner: cn.di-white, note: 春秋早期以汾河上游戎狄活動近似}
+  - {t: "-769-01", unit: chunqiu.lishi, owner: cn.jin-state, note: 以呂梁西側晉之邊地示意，早期勢力交錯}
   - {t: "-769-01", unit: chunqiu.jinyang, owner: cn.di-white, note: 早期以汾河上游戎狄活動近似}
   - {t: "-769-01", unit: chunqiu.yuci, owner: cn.di-white}
   - {t: "-769-01", unit: chunqiu.loushan, owner: cn.loufan}
@@ -43,10 +44,12 @@ changes:
   - {t: "-769-01", unit: chunqiu.liulihe, owner: cn.yan-warring}
   - {t: "-769-01", unit: chunqiu.wuyang-yan, owner: cn.yan-warring, note: 春秋燕南緣以後世下都遺址定位，城建年代較晚}
   - {t: "-769-01", unit: chunqiu.guzhu, owner: cn.small-states, note: 孤竹，令支與山戎活動相鄰}
+  - {t: "-769-01", unit: chunqiu.pinggang, owner: cn.donghu, note: 《史記·匈奴列傳》載燕北有東胡、山戎，這格示燕山北側活動區}
   - {t: "-769-01", unit: chunqiu.xianyu, owner: cn.zhongshan}
   - {t: "-769-01", unit: chunqiu.gu-zhongshan, owner: cn.zhongshan, note: 鮮虞與其東北周緣聚落}
   - {t: "-769-01", unit: chunqiu.fei-xianyu, owner: cn.di-white, note: 肥，鮮虞同系小國}
   - {t: "-769-01", unit: chunqiu.gu-xianyu, owner: cn.di-white, note: 鼓，鮮虞同系小國}
+  - {t: "-769-01", unit: chunqiu.jingxing, owner: cn.zhongshan, note: 太行東側山口，據周邊鮮虞活動近似}
   - {t: "-769-01", unit: chunqiu.shiyi, owner: cn.zhongshan}
   - {t: "-769-01", unit: chunqiu.handan, owner: cn.wei-minor, note: 近衛北境，春秋早期歸屬未詳}
   - {t: "-769-01", unit: chunqiu.xingtai, owner: cn.xing-state}
@@ -95,6 +98,7 @@ changes:
   - {t: "-769-01", unit: chunqiu.qufu, owner: cn.lu-state}
   - {t: "-769-01", unit: chunqiu.fei-lu, owner: cn.lu-state}
   - {t: "-769-01", unit: chunqiu.xu-shandong, owner: cn.small-states, note: 須句及其周邊小國，曾為邾、魯所據}
+  - {t: "-769-01", unit: chunqiu.donga, owner: cn.qi-warring, note: 齊魯邊地，按《史記·田敬仲完世家》較早可知的齊阿邑回推，確年未詳}
   - {t: "-769-01", unit: chunqiu.zhuying, owner: cn.zhu-state}
   - {t: "-769-01", unit: chunqiu.teng, owner: cn.teng-state}
   - {t: "-769-01", unit: chunqiu.xue, owner: cn.xue-state}
@@ -237,6 +241,9 @@ changes:
   - {t: "~-631-08", unit: chunqiu.handan, owner: cn.jin-state, note: 《左傳》後見晉趙氏邯鄲支系。邯鄲、鄴由衛北緣轉入晉的時段以此近似}
   - {t: "~-631-08", unit: chunqiu.ye, owner: cn.jin-state, note: 《左傳》後見晉趙氏邯鄲支系。邯鄲、鄴由衛北緣轉入晉的時段以此近似}
 
+  # 前 634 年
+  - {t: "~-633-06", unit: chunqiu.wu-gorge, owner: cn.chu-warring, note: 《左傳·僖公二十六年》楚滅夔，依夔在秭歸至巫峽之間的地望，以巫峽近似楚西進，逐城歸屬未詳}
+
   # 前 623 年
   - {t: "~-622-06", unit: chunqiu.mianzhu-qin, owner: cn.qin, event: cn.-622-qin-west, note: 《秦本紀》秦穆公拓地西戎。綿諸活動仍見於後世記載，格取上游渭水主要控制走勢}
 
@@ -370,6 +377,7 @@ changes:
   - {t: "~-452-06", unit: chunqiu.dai, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
   - {t: "~-452-06", unit: chunqiu.handan, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
   - {t: "~-452-06", unit: chunqiu.jinyang, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
+  - {t: "~-452-06", unit: chunqiu.lishi, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 《史記·趙世家》後載趙有離石、藺，按趙氏太原西緣推估，特設離石格保留汾河谷智地的韓色}
   - {t: "~-452-06", unit: chunqiu.yuci, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
   - {t: "~-452-06", unit: chunqiu.geng, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
   - {t: "~-452-06", unit: chunqiu.huo, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 趙氏太原、代與邯鄲方向，邢與夷儀各自進入趙勢力的確年不詳}
@@ -384,24 +392,24 @@ changes:
   - {t: "~-452-06", unit: chunqiu.sanmenxia, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 魏氏河東、河西及鄴一帶，後見戰國魏境的地段按區域控制近似}
   - {t: "~-452-06", unit: chunqiu.bei-qu, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 魏氏河東、河西及鄴一帶，後見戰國魏境的地段按區域控制近似}
   - {t: "~-452-06", unit: chunqiu.ye, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 魏氏河東、河西及鄴一帶，後見戰國魏境的地段按區域控制近似}
-  - {t: "~-452-06", unit: chunqiu.pingyang-jin, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.zhangzi, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.tunliu, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.lucheng, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.yangshe, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.zhigu, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.wen, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.yewang, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.yuanshi, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.luhun, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.xintian, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
-  - {t: "~-452-06", unit: chunqiu.yangzhai, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據上黨、河內與潁川西緣。新田及智地等歸屬是接縫的近似著色，仍存晉君在曲沃一帶另見報告}
+  - {t: "~-452-06", unit: chunqiu.pingyang-jin, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.zhangzi, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.tunliu, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.lucheng, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.yangshe, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.zhigu, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.wen, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 《鹽鐵論·通有》稱魏之溫、軹，以魏之河內舊地回推其東側懷、溫，交接確年未詳}
+  - {t: "~-452-06", unit: chunqiu.yewang, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.yuanshi, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.luhun, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
+  - {t: "~-452-06", unit: chunqiu.xintian, owner: cn.jin-state, note: 《史記·晉世家》載晉君仍有絳、曲沃，侯馬的新田以新絳計}
+  - {t: "~-452-06", unit: chunqiu.yangzhai, owner: cn.han-warring, event: cn.-452-zhi-falls, note: 韓氏據平陽、上黨、河內西部與潁川西緣，各城易手確年未詳}
   - {t: "~-452-06", unit: chunqiu.fei-xianyu, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 晉先前佔領的太行山東側城邑按趙勢力示意，石邑控制日期待考}
   - {t: "~-452-06", unit: chunqiu.gu-xianyu, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 晉先前佔領的太行山東側城邑按趙勢力示意，石邑控制日期待考}
+  - {t: "~-452-06", unit: chunqiu.jingxing, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 取趙據太行通路的近似，魏占中山時保留西側山口的趙色}
   - {t: "~-452-06", unit: chunqiu.shiyi, owner: cn.zhao-warring, event: cn.-452-zhi-falls, note: 晉先前佔領的太行山東側城邑按趙勢力示意，石邑控制日期待考}
   - {t: "~-452-06", unit: chunqiu.zhaoge, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 朝歌為范氏和中行氏舊據點，《魏世家》記魏太子擊後經朝歌赴中山，格取魏氏控制近似}
-  - {t: "~-452-06", unit: chunqiu.tang-jin, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 據《晉世家》，晚晉公室仍有絳、曲沃。兩格沿周邊主體控制用魏色，公室只留據點旗}
-  - {t: "~-452-06", unit: chunqiu.quwo, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 據《晉世家》，晚晉公室仍有絳、曲沃。兩格沿周邊主體控制用魏色，公室只留據點旗}
+  - {t: "~-452-06", unit: chunqiu.tang-jin, owner: cn.wei-warring, event: cn.-452-zhi-falls, note: 此格為翼地的故絳，與晉君所存新絳、曲沃分列，按河東魏氏控制近似}
 
   # 前 451 年
   - {t: "~-450-06", unit: chunqiu.nanzheng, owner: cn.qin, note: 《六國年表》秦厲共公二十六年城南鄭，整格以秦勢力近似}
@@ -413,8 +421,17 @@ changes:
   - {t: "~-440-06", unit: chunqiu.nanzheng, owner: cn.shu-state, note: 《秦本紀》秦躁公二年南鄭反，本格以西側蜀系勢力代表，當地政權未詳}
   - {t: "~-440-06", unit: chunqiu.yiyang, owner: cn.han-warring, note: 宜陽處王畿與韓地邊緣，戰國早期已為韓重鎮，取得確年未載}
 
+  # 前 431 年
+  - {t: "~-430-06", unit: chunqiu.ju, owner: cn.chu-warring, event: cn.-430-chu-takes-ju, note: 《史記·楚世家》楚簡王元年北伐滅莒，取前431年，月份未載}
+
   # 前 420 年
   - {t: "~-419-06", unit: chunqiu.linxiang, owner: cn.chu-warring, note: 長沙所見東周楚墓以春秋晚段及其延續示意楚的南進，接管年尚無定論}
+
+  # 前 414 年
+  - {t: "~-413-06", unit: chunqiu.tancheng, owner: cn.yue-state, event: cn.-413-yue-takes-tan, note: 《史記·越王句踐世家》索隱引古本《竹書紀年》越王朱句三十五年滅郯，取前414年，月份未載}
+
+  # 前 412 年
+  - {t: "~-411-06", unit: chunqiu.ju, owner: cn.qi-warring, note: 《史記·六國年表》載齊伐魯莒，採盧緒友考證的前412年入齊說，莒是否短暫復國及確月待考}
 
   # 前 409 年
   - {t: "~-408-06", unit: chunqiu.linjin, owner: cn.wei-warring, event: cn.-408-wei-west-river, note: 《史記·六國年表》載魏伐秦築臨晉、元里}
@@ -424,5 +441,6 @@ changes:
   - {t: "~-407-06", unit: chunqiu.pengxi, owner: cn.wei-warring, note: 取《六國年表》魏持續攻築洛陰、合陽的斷面，以少梁、彭衙概略呈現洛河東側勢力消長，逐城易手年難定}
 
   # 前 406 年
-  - {t: "~-405-06", unit: chunqiu.xianyu, owner: cn.wei-warring, note: 前408年魏伐中山，前406年通常作魏控制首都的時間，以顧及鮮虞核心格示意}
-  - {t: "~-405-06", unit: chunqiu.gu-zhongshan, owner: cn.wei-warring, note: 前408年魏伐中山，前406年通常作魏控制首都的時間，以顧及鮮虞核心格示意}
+  - {t: "~-405-06", unit: chunqiu.xianyu, owner: cn.wei-warring, event: cn.-407-wei-zhongshan, note: 《史記·魏世家》記魏文侯伐中山，使太子擊留守，取前406年示意占領核心}
+  - {t: "~-405-06", unit: chunqiu.gu-zhongshan, owner: cn.wei-warring, event: cn.-407-wei-zhongshan, note: 《史記·魏世家》記魏文侯伐中山，使太子擊留守，取前406年示意占領核心}
+  - {t: "~-405-06", unit: chunqiu.shiyi, owner: cn.wei-warring, event: cn.-407-wei-zhongshan, note: 魏克中山後以石邑格近似靈壽、東垣所在的太行山前地帶，各城接管確年待考}

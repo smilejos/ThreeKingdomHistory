@@ -107,7 +107,7 @@ events:
       - {polity: cn.zhao-warring, team: 1}
       - {polity: cn.wei-warring, leaders: [龐涓]}
     routes:
-      - {polity: cn.qi-warring, kind: march, path: [cn.linzi, cn.lixia, cn.donga-qin, cn.guiling]}
+      - {polity: cn.qi-warring, kind: march, path: [cn.linzi, cn.lishancheng, cn.donga-qin, cn.guiling]}
       - {polity: cn.wei-warring, kind: retreat, path: [cn.handan, cn.ye, cn.baima, cn.guiling]}
     sources: [資治通鑑·卷2, 史記·孫子吳起列傳, 銀雀山漢簡·孫臏兵法·擒龐涓]
     status: draft
@@ -266,7 +266,7 @@ events:
     type: battle
     title: 秦軍渡河，攻魏河東
     start: ~-328-06
-    place: cn.jiang
+    place: cn.xintian
     importance: 2
     winner: cn.qin
     kid: 秦軍渡過黃河，拿下魏國河東幾座城。兩國爭奪的地方已到了黃河東岸。
@@ -275,7 +275,7 @@ events:
       - {polity: cn.qin}
       - {polity: cn.wei-warring}
     routes:
-      - {polity: cn.qin, kind: march, path: [cn.linjin-ford, cn.pubanjin, [110.62, 35.38], cn.jiang]}
+      - {polity: cn.qin, kind: march, path: [cn.linjin-ford, cn.pubanjin, [110.62, 35.38], cn.xintian]}
     sources: [資治通鑑·卷2, 史記·秦本紀]
     status: draft
 

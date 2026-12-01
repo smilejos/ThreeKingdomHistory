@@ -29,7 +29,7 @@ events:
     detail: 《春秋》魯襄公二十五年秋書滅舒鳩，無確月。《左傳》詳七月楚師至舒鳩，八月滅舒鳩。周正。座標以舒城附近代表群舒。
     sources: [春秋·襄公二十五年, 左傳·襄公二十五年]
     routes:
-      - {polity: cn.chu-warring, kind: march, label: 淮南至舒鳩, path: [cn.liu, cn.qunshu]}
+      - {polity: cn.chu-warring, kind: march, label: 淮南至舒鳩, path: [cn.liu-county, cn.qunshu]}
 
   - id: cn.-545-mibing
     type: alliance
@@ -204,7 +204,7 @@ events:
     detail: 《春秋》《左傳》魯昭公三十年冬十二月，周正。《左傳》記徐子章羽奔楚。
     sources: [春秋·昭公三十年, 左傳·昭公三十年, 史記·吳太伯世家]
     routes:
-      - {polity: cn.wu-state, kind: march, label: 沿淮泗赴徐, path: [cn.han-wu, [119.10, 33.01], [118.75, 33.25], cn.xu-si]}
+      - {polity: cn.wu-state, kind: march, label: 沿淮泗赴徐, path: [cn.guangling-city, [119.10, 33.01], [118.75, 33.25], cn.xu-si]}
 
   - id: cn.-509-build-chengzhou
     type: politics

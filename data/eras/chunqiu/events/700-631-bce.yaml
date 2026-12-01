@@ -207,7 +207,7 @@ events:
     detail: 《春秋》《左傳》魯僖公元年夏六月，周正。夷儀本圖取魯西聊城附近的傳統地望，另有邢臺西說。
     sources: [春秋·僖公元年, 左傳·僖公元年]
     routes:
-      - {polity: cn.xing-state, kind: migration, label: 遷往夷儀, path: [cn.xingtai, [114.76, 36.84], cn.yi-xing]}
+      - {polity: cn.xing-state, kind: migration, label: 遷往夷儀, path: [cn.xiangguo, [114.76, 36.84], cn.yi-xing]}
 
   - id: cn.-657-wei-chuqiu
     type: migration
@@ -448,5 +448,5 @@ events:
     detail: 《春秋》《左傳》魯僖公二十八年夏四月，周正。《左傳》另載取曹、楚救衛及晉退三舍，地圖以濟水與古黃河平原示意。同年五月，晉文公於踐土會諸侯，受周王命為侯伯。
     sources: [春秋·僖公二十八年, 左傳·僖公二十八年, 史記·晉世家]
     routes:
-      - {polity: cn.jin-state, kind: march, label: 出曹赴城濮, path: [cn.taoqiu, [115.35, 35.18], cn.chengpu]}
+      - {polity: cn.jin-state, kind: march, label: 出曹赴城濮, path: [cn.dingtao-qin, [115.35, 35.18], cn.chengpu]}
       - {polity: cn.chu-warring, kind: march, label: 救衛赴城濮, path: [cn.puyang, [115.12, 35.52], cn.chengpu]}

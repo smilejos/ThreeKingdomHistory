@@ -85,7 +85,7 @@ events:
     type: siege
     title: 宋攻滅曹國
     start: "-486-01"
-    place: cn.taoqiu
+    place: cn.dingtao-qin
     importance: 2
     status: draft
     sides:
@@ -96,13 +96,13 @@ events:
     detail: 《春秋》《左傳》魯哀公八年正月記宋公入曹，周正。宋自前一年起攻曹，取入城之月。
     sources: [春秋·哀公七至八年, 左傳·哀公八年, 史記·管蔡世家]
     routes:
-      - {polity: cn.song-state, kind: march, label: 沿濟水北進, path: [cn.suiyang, [115.61, 34.74], cn.taoqiu]}
+      - {polity: cn.song-state, kind: march, label: 沿濟水北進, path: [cn.suiyang, [115.61, 34.74], cn.dingtao-qin]}
 
   - id: cn.-485-wu-han-canal
     type: politics
     title: 吳築邗城，開水道通江淮
     start: "~-485-09"
-    place: cn.han-wu
+    place: cn.guangling-city
     importance: 2
     status: draft
     sides:
@@ -331,6 +331,21 @@ events:
     routes:
       - {polity: cn.chu-warring, kind: march, label: 沿淮河北岸, path: [cn.huang, [116.00, 32.52], cn.zhoulai]}
 
+  - id: cn.-430-chu-takes-ju
+    type: battle
+    title: 楚國攻下莒國
+    start: "~-430-06"
+    place: cn.ju-county
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚簡王]}
+      - {polity: cn.ju-state}
+    winner: cn.chu-warring
+    kid: 楚簡王派兵北上，攻下了莒國。莒國一度失去了自己的地盤。
+    detail: 《史記·楚世家》記楚簡王元年北伐滅莒，通行繫年前431年，未載月份。《六國年表》又載齊伐魯莒。盧緒友認為莒曾短暫復國，前412年再被齊滅。復國確年無載，版圖約示楚、齊先後取得莒地。
+    sources: [史記·楚世家, 史記·六國年表, 盧緒友·戰國時期莒國亡國問題新探]
+
   - id: cn.-413-zhongshan-wugong
     type: politics
     title: 中山武公在顧立足
@@ -343,6 +358,21 @@ events:
     kid: 太行山東邊的中山人在顧立下據點。它的位置就在趙、燕、齊幾個大國之間。
     detail: 《史記·趙世家》趙獻侯十年見中山武公初立，未記月。年表語句並未明言遷顧。顧地依戰國中山常用地望。
     sources: [史記·趙世家, 史記·六國年表, 中國歷史地圖集第一冊·趙中山]
+
+  - id: cn.-413-yue-takes-tan
+    type: battle
+    title: 越國攻下郯國
+    start: "~-413-06"
+    place: cn.tan
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.yue-state, leaders: [越王朱句]}
+      - {polity: cn.tan-state}
+    winner: cn.yue-state
+    kid: 越王朱句向北進兵，攻下淮河以北的郯。越國的地盤伸到了沂河一帶。
+    detail: 《史記·越王句踐世家》索隱引古本《竹書紀年》記越王朱句三十五年滅郯。採前414年，月份未載。
+    sources: [史記·越王句踐世家索隱引竹書紀年, 水經注·沂水]
 
   - id: cn.-408-wei-west-river
     type: battle
@@ -365,6 +395,7 @@ events:
     type: battle
     title: 魏軍出兵中山
     start: "~-407-06"
+    end: "~-405-06"
     place: cn.gu-zhongshan
     importance: 2
     status: draft

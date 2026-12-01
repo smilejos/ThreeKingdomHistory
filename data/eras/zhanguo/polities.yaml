@@ -66,7 +66,7 @@ polities:
       - {name: 趙惠文王, from: "-298-05"}
       - {name: 趙孝成王, from: ~-264-06}
     capitals:
-      - {place: cn.zhongmou, from: "-402-01"}
+      - {place: cn.zhongmou-zhao, from: "-402-01"}
       - {place: cn.handan, from: ~-385-08, to: ~-352-07}
       - {place: cn.handan, from: ~-350-04}
     kid: 趙國在太行山兩側。趙武靈王練騎兵後，還把據點推到北方草原。
@@ -244,7 +244,7 @@ polities:
   - id: cn.song-state
     name: 宋
     flag: 宋
-    color: "#9C7DB4"
+    color: "#8A6FC6"
     kind: court
     active: {from: "-402-01", to: ~-285-06}
     capitals:
@@ -256,7 +256,7 @@ polities:
   - id: cn.zheng-state
     name: 鄭
     flag: 鄭
-    color: "#6DA38C"
+    color: "#7EB4AB"
     kind: court
     active: {from: "-402-01", to: ~-374-06}
     capitals:
@@ -280,11 +280,11 @@ polities:
   - id: cn.zhongshan
     name: 中山
     flag: 山
-    color: "#9C5764"
+    color: "#B76375"
     kind: court
-    active: {from: "-402-01", to: ~-295-06}
+    active: {from: ~-379-09, to: ~-295-06}
     capitals:
-      - {place: cn.lingshou, from: "-402-01"}
+      - {place: cn.lingshou, from: ~-379-09}
     kid: 中山國在太行山東面，城裡出土過刻有長篇文字的青銅器。
     sources: [史記·趙世家]
     status: draft
@@ -292,11 +292,11 @@ polities:
   - id: cn.jin-state
     name: 晉
     flag: 晉
-    color: "#7A8FBF"
+    color: "#7B99CC"
     kind: court
     active: {from: "-402-01", to: ~-375-06}
     capitals:
-      - {place: cn.jiang, from: "-402-01"}
+      - {place: cn.quwo, from: "-402-01"}
     kid: 韓、趙、魏成為諸侯後，晉君還保有曲沃一帶的小片土地。
     sources: [史記·晉世家]
     status: draft
@@ -350,7 +350,7 @@ polities:
   - id: cn.loufan
     name: 樓煩
     flag: 樓
-    color: "#B69A9B"
+    color: "#786981"
     kind: people
     active: {from: "-402-01", to: ~-295-03}
     kid: 樓煩人在北方山地和草原間活動，趙武靈王曾帶兵到這裡。
@@ -367,26 +367,26 @@ polities:
     sources: [史記·匈奴列傳]
     status: draft
 
-  - id: cn.ju-state
+  - id: cn.ju-shu
     name: 苴
     flag: 苴
     color: "#A48455"
     kind: local
-    active: {from: "-402-01", to: ~-315-07}
+    active: {from: ~-315-04, to: ~-315-07}
     capitals:
-      - {place: cn.jiameng, from: "-402-01"}
+      - {place: cn.jiameng, from: ~-315-04}
     kid: 苴侯在葭萌一帶，夾在巴國和蜀國之間。
     sources: [華陽國志·蜀志]
     status: draft
 
-  - id: cn.zou-state
+  - id: cn.zhu-state
     name: 邾
     flag: 邾
-    color: "#C59B8B"
+    color: "#998A5A"
     kind: court
     active: {from: "-402-01", to: ~-255-06}
     capitals:
-      - {place: cn.zou, from: "-402-01"}
+      - {place: cn.zhuying, from: "-402-01"}
     kid: 邾是魯國南邊的小國，也叫鄒。
     sources: [孟子·梁惠王章句上]
     status: draft
@@ -412,3 +412,23 @@ polities:
     kid: 甌江附近的越人後來建立東甌國。圖上用江口一帶顯示早期聚落。
     sources: [史記·東越列傳]
     status: draft
+
+  - id: cn.bo-people
+    name: 僰人
+    flag: 僰
+    color: "#796C88"
+    kind: people
+    status: draft
+    active: {from: "-402-01", to: ~-315-07}
+    kid: 僰人活動的地方靠近長江上游的河流交會處。
+    sources: [華陽國志·蜀志]
+
+  - id: cn.shanrong
+    name: 山戎
+    flag: 戎
+    color: "#725A9C"
+    kind: people
+    status: draft
+    active: {from: "-402-01", to: ~-299-08}
+    kid: 山戎活動於燕以東一帶。齊桓公曾出兵援助燕國。
+    sources: [史記·齊太公世家, 春秋·莊公三十年]

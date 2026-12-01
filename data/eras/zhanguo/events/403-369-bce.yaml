@@ -112,7 +112,7 @@ events:
     sides:
       - {polity: cn.zhao-warring, leaders: [趙敬侯]}
     routes:
-      - {polity: cn.zhao-warring, kind: migration, path: [cn.zhongmou, cn.handan]}
+      - {polity: cn.zhao-warring, kind: migration, path: [cn.zhongmou-zhao, cn.handan]}
     sources: [史記·趙世家, 資治通鑑·卷1]
     status: draft
 
@@ -194,7 +194,7 @@ events:
     type: politics
     title: 三家瓜分晉國最後的封地
     start: ~-375-06
-    place: cn.jiang
+    place: cn.xintian
     importance: 2
     kid: 晉君原本還管著幾座舊城。韓、趙、魏分掉這些地方，晉君從此不再是諸侯。
     detail: 採《通鑑》周安王二十六年，月不詳。晉國最後一任君主及終年，各世家與《竹書紀年》有異，此處以晉宗室舊邑不再作獨立勢力為界。

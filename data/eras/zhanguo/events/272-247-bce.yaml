@@ -171,7 +171,7 @@ events:
     type: battle
     title: 廉頗在鄗打敗燕軍
     start: ~-250-06
-    place: cn.gao-zhao
+    place: cn.hao
     importance: 2
     winner: cn.zhao-warring
     kid: 燕國以為趙國剛打過大仗，便出兵進攻。廉頗在鄗迎戰，樂乘也在代地擋下另一支燕軍。
@@ -180,9 +180,9 @@ events:
       - {polity: cn.zhao-warring, leaders: [廉頗, 樂乘]}
       - {polity: cn.yan-warring, leaders: [栗腹, 卿秦]}
     routes:
-      - {polity: cn.yan-warring, kind: march, path: [cn.xiadu, [115.27, 38.73], [115.02, 38.14], cn.gao-zhao]}
+      - {polity: cn.yan-warring, kind: march, path: [cn.xiadu, [115.27, 38.73], [115.02, 38.14], cn.hao]}
       - {polity: cn.yan-warring, kind: march, path: [cn.ji-yan, cn.juyang, cn.dai-zhao]}
-      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.gao-zhao]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.hao]}
     sources: [資治通鑑·卷6, 史記·燕召公世家, 史記·廉頗藺相如列傳]
     status: draft
 
@@ -284,7 +284,7 @@ events:
     importance: 2
     winner: cn.qin
     kid: 秦軍拿下上黨一帶更多城邑，也攻佔了高都。山上的盆地和通往中原的道路，多了秦軍的據點。
-    detail: 《通鑑》秦莊襄王三年記王齕攻盡上黨，又記蒙驁取高都、汲。今本〈秦本紀〉記高都汲、上黨與初置太原郡，具體先後仍有歧異，以五月前約月表示。
+    detail: 《通鑑》秦莊襄王三年記王齕攻盡上黨，又記蒙驁取高都、汲。今本〈秦本紀〉記高都汲、上黨與初置太原郡，具體先後仍有歧異，以五月前約月表示。卷六又載魏合諸侯敗蒙驁及秦王政五年秦再取汲，前247年汲暫取先入秦、後復魏的解讀。
     sides:
       - {polity: cn.qin, leaders: [王齕, 蒙驁]}
       - {polity: cn.zhao-warring}
