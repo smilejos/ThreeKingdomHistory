@@ -1,0 +1,309 @@
+events:
+  - id: cn.272-qin-takes-yiqu
+    type: politics
+    title: 秦國兼併義渠
+    start: ~-271-06
+    place: cn.yiqu
+    importance: 2
+    kid: 義渠是秦西北的鄰居，兩方交往了很久。義渠王被殺後，秦軍接管義渠的土地，西北地盤變大了。
+    detail: 〈匈奴列傳〉記宣太后殺義渠王，秦遂伐滅義渠並據隴西、北地、上郡，未記年次。通行繫前272年，約排周赧王四十三年年中。三郡建立不是同月完成。
+    sides:
+      - {polity: cn.qin, leaders: [宣太后, 秦昭襄王]}
+      - {polity: cn.yiqu}
+    sources: [史記·匈奴列傳, 史記·秦本紀]
+    status: draft
+
+  - id: cn.269-yuyu
+    type: battle
+    title: 趙奢在閼與打敗秦軍
+    start: ~-268-06
+    place: cn.zhenzhong
+    importance: 2
+    winner: cn.zhao-warring
+    kid: 秦軍攻到太行山一帶。趙奢趕去救援，在閼與打敗秦軍，趙王也因這一仗封賞了他。
+    detail: 採《通鑑》周赧王四十六年、《廉頗藺相如列傳》所敘救閼與。《趙世家》記趙惠文王二十九年，與《六國年表》前270年條相應，與《通鑑》相差一年。月不詳。閼與取山西和順說，另有沁縣說。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙奢]}
+      - {polity: cn.qin}
+      - {polity: cn.han-warring, team: 1}
+    routes:
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, [114.2, 36.7], [113.99, 36.92], cn.zhenzhong]}
+      - {polity: cn.qin, kind: march, path: [cn.wangye-wei, cn.taihangxing, cn.changzi-qin, cn.zhenzhong]}
+    sources: [資治通鑑·卷5, 史記·趙世家, 史記·廉頗藺相如列傳]
+    status: draft
+
+  - id: cn.266-fan-ju
+    type: politics
+    title: 秦王用范雎做相國
+    start: ~-265-06
+    place: cn.xianyang-qin
+    importance: 2
+    kid: 范雎建議秦王先攻近處的國家，和遠處的國家交好。這個辦法叫「遠交近攻」，秦國可以一步一步擴大地盤。
+    detail: 《通鑑》繫周赧王四十九年任范雎；〈范雎蔡澤列傳〉把初說、任客卿及拜相分敘。以任相年回看策略，確月不詳。
+    sides:
+      - {polity: cn.qin, leaders: [秦昭襄王, 范雎]}
+    sources: [資治通鑑·卷5, 史記·范雎蔡澤列傳]
+    status: draft
+
+  - id: cn.262-shangdang-offer
+    type: battle
+    title: 秦取野王，上黨轉向趙國
+    start: ~-261-06
+    place: cn.wangye-wei
+    importance: 2
+    winner: cn.qin
+    kid: 秦國打下野王，切斷了韓國通往上黨的路。上黨守將馮亭把城邑交給趙國，秦、趙因此要爭同一塊地方。
+    detail: 《通鑑》周赧王五十三年及〈白起王翦列傳〉昭襄王四十五年記拔野王與上黨入趙；無確月。以太行陘指出被切斷的通路。
+    sides:
+      - {polity: cn.qin, leaders: [白起]}
+      - {polity: cn.zhao-warring, leaders: [趙孝成王]}
+      - {polity: cn.han-warring, leaders: [馮亭]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.yiyang-hongnong, [112.62, 34.75], cn.wangye-wei]}
+      - {polity: cn.han-warring, kind: retreat, path: [cn.wangye-wei, cn.taihangxing, cn.changzi-qin], label: 上黨通道}
+    sources: [資治通鑑·卷5, 史記·白起王翦列傳, 史記·趙世家]
+    status: draft
+
+  - id: cn.260-changping
+    type: battle
+    title: 長平之戰，趙軍大敗
+    start: "-259-04"
+    end: "-259-09"
+    place: cn.changping
+    importance: 1
+    winner: cn.qin
+    kid: 秦、趙在長平交戰。趙軍被圍，糧食用完後只好投降，許多人沒有再回家。這場仗讓趙國很難恢復原來的力量。
+    detail: 〈白起王翦列傳〉秦昭襄王四十七年四月交戰，至九月趙軍投降。《通鑑》列周赧王五十五年，原月照秦顓頊曆記。傳世文獻載大量趙軍降卒被殺，四十萬為史載數字，實數有爭議。
+    sides:
+      - {polity: cn.qin, leaders: [王齕, 白起]}
+      - {polity: cn.zhao-warring, leaders: [廉頗, 趙括]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.wangye-wei, cn.taihangxing, cn.changping]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.fukouxing, [113.42, 36.04], cn.changzi-qin, cn.changping]}
+    sources: [史記·白起王翦列傳, 史記·趙世家, 資治通鑑·卷5]
+    status: draft
+
+  - id: cn.259-qin-sieges-handan
+    type: siege
+    title: 秦軍再攻趙，圍住邯鄲
+    start: "-258-09"
+    end: ~-256-02
+    place: cn.handan
+    importance: 2
+    kid: 長平戰後，秦軍又向邯鄲進發。趙人守住都城，也派人去請魏國和楚國來幫忙。
+    detail: 採《通鑑》周赧王五十六年秋九月王陵出兵，五十七年圍城持續。九月為《通鑑》校本依史例補入，與〈白起王翦列傳〉作四十八年九月合，照秦史紀月。結束另見救趙卡。
+    sides:
+      - {polity: cn.qin, leaders: [王陵, 王齕]}
+      - {polity: cn.zhao-warring, leaders: [趙孝成王, 平原君]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.changzi-qin, [113.42, 36.04], cn.fukouxing, cn.handan]}
+    sources: [資治通鑑·卷5, 史記·白起王翦列傳, 史記·平原君虞卿列傳]
+    status: draft
+
+  - id: cn.257-xinling-saves-zhao
+    type: battle
+    title: 信陵君與楚軍合力救趙
+    start: ~-256-02
+    place: cn.handan
+    importance: 1
+    winner: cn.zhao-warring
+    kid: 邯鄲被圍，魏國的信陵君接掌魏軍，楚軍也出兵。援軍與城裡的趙軍合力，終於讓秦兵撤退。
+    detail: 《通鑑》赧王五十八年與〈魏公子列傳〉載魏軍解邯鄲圍，〈春申君列傳〉亦載楚出兵。解圍月未詳，綜合四十九、五十年秦史月份取前257年約二月。楚軍沿豫東平原北上為示意。
+    sides:
+      - {polity: cn.wei-warring, leaders: [信陵君], team: 1}
+      - {polity: cn.chu-warring, leaders: [春申君], team: 1}
+      - {polity: cn.zhao-warring, leaders: [平原君], team: 1}
+      - {polity: cn.qin, leaders: [王齕]}
+    routes:
+      - {polity: cn.wei-warring, kind: march, path: [cn.daliang-wei, cn.huangchi, cn.ye, cn.julu-ford, cn.handan]}
+      - {polity: cn.chu-warring, kind: march, path: [cn.chen-qin, cn.chenliu, cn.baima, cn.ye, cn.handan]}
+      - {polity: cn.qin, kind: retreat, path: [cn.handan, cn.fukouxing, [113.42, 36.04], cn.changzi-qin]}
+    sources: [資治通鑑·卷5, 史記·魏公子列傳, 史記·春申君列傳, 史記·白起王翦列傳]
+    status: draft
+
+  - id: cn.256-chu-conquers-lu
+    type: battle
+    title: 楚國攻下魯國
+    start: ~-255-06
+    place: cn.qufu
+    importance: 2
+    winner: cn.chu-warring
+    kid: 楚軍攻進魯國，魯君離開曲阜。這座曾是魯國都城的老城，從此由楚國掌管。
+    detail: 採《通鑑》卷五校本前256年。《六國年表》在前255年記取魯、前249年又記楚滅魯，舊本《通鑑》繫前249年，〈魯周公世家〉以頃公二十四年載滅國。魯君去莒、卞亦有異記，月份不詳。
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚考烈王, 春申君]}
+      - {polity: cn.lu-state, leaders: [魯頃公]}
+    routes:
+      - {polity: cn.chu-warring, kind: march, path: [cn.pengcheng, cn.xue, cn.qufu]}
+    sources: [史記·六國年表, 史記·魯周公世家, 史記·楚世家, 資治通鑑·卷5]
+    status: draft
+
+  - id: cn.256-zhou-ends
+    type: surrender
+    title: 周赧王去世，周王室結束
+    start: ~-255-09
+    place: cn.wangcheng
+    importance: 1
+    kid: 西周君把據點交給秦國。周赧王在同一年去世，沒有新周王繼位。從這之後，時間軸接著用秦王的年份。
+    detail: 《周本紀》《秦本紀》及《通鑑》周赧王五十九年。西周君獻邑與赧王之死是同年兩件事，未載月。以約九月示意周王室結束，次月依秦十月歲首顯示昭襄王五十二年；鞏的東周君仍存。
+    sides:
+      - {polity: cn.qin, leaders: [秦昭襄王, 將軍摎]}
+      - {polity: cn.zhou, leaders: [周赧王, 西周君]}
+    sources: [史記·周本紀, 史記·秦本紀, 資治通鑑·卷5]
+    status: draft
+
+  - id: cn.253-chu-juyang-capital
+    type: migration
+    title: 楚王把都城搬到鉅陽
+    start: ~-252-06
+    place: cn.juyang-chu
+    importance: 2
+    kid: 楚國把都城從陳搬到鉅陽，仍住在潁河附近。後來，楚王還會再搬到更靠東的壽春。
+    detail: 《六國年表》楚考烈王十年記徙鉅陽，確月不詳。鉅陽暫採安徽太和原牆說，沿潁河示意大方向。
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚考烈王]}
+    routes:
+      - {polity: cn.chu-warring, kind: migration, path: [cn.chen-qin, [115.24, 33.42], cn.juyang-chu]}
+    sources: [史記·六國年表, 史記·楚世家]
+    status: draft
+
+  - id: cn.251-zhao-beats-yan-at-gao
+    type: battle
+    title: 廉頗在鄗打敗燕軍
+    start: ~-250-06
+    place: cn.gao-zhao
+    importance: 2
+    winner: cn.zhao-warring
+    kid: 燕國以為趙國剛打過大仗，便出兵進攻。廉頗在鄗迎戰，樂乘也在代地擋下另一支燕軍。
+    detail: 《通鑑》昭襄王五十六年，〈燕召公世家〉、〈廉頗藺相如列傳〉詳燕出兵。確月不詳。兩路只示意易水南下與桑乾河谷西進。
+    sides:
+      - {polity: cn.zhao-warring, leaders: [廉頗, 樂乘]}
+      - {polity: cn.yan-warring, leaders: [栗腹, 卿秦]}
+    routes:
+      - {polity: cn.yan-warring, kind: march, path: [cn.xiadu, [115.27, 38.73], [115.02, 38.14], cn.gao-zhao]}
+      - {polity: cn.yan-warring, kind: march, path: [cn.ji-yan, cn.juyang, cn.dai-zhao]}
+      - {polity: cn.zhao-warring, kind: march, path: [cn.handan, cn.gao-zhao]}
+    sources: [資治通鑑·卷6, 史記·燕召公世家, 史記·廉頗藺相如列傳]
+    status: draft
+
+  - id: cn.251-qin-zhaoxiang-dies
+    type: death
+    title: 秦昭襄王去世
+    start: "-250-閏09"
+    place: cn.xianyang-qin
+    importance: 2
+    kid: 秦昭襄王做了很久的秦王。他去世後，兒子安國君接位，也就是後來說的秦孝文王。
+    detail: 《通鑑》秦昭襄王五十六年校本補秋後九月，依秦顓頊曆，以後九月作閏九月。〈秦本紀〉只記五十六年秋和安國君立，並有正月歸質子的文句。
+    sides:
+      - {polity: cn.qin, leaders: [秦昭襄王, 安國君]}
+    sources: [資治通鑑·卷6, 史記·秦本紀]
+    status: draft
+
+  - id: cn.250-qin-xiaowen-enthroned
+    type: succession
+    title: 秦孝文王即位，三天後去世
+    start: "-250-10"
+    place: cn.xianyang-qin
+    importance: 2
+    kid: 秦孝文王服喪後正式即位，三天後就去世了。他的兒子子楚成為新秦王，後人稱他為秦莊襄王。
+    detail: 《通鑑》秦孝文王元年冬十月己亥即位、辛丑薨，照秦顓頊曆存上一個天文年的十月，以年號表顯示前250年。〈秦本紀〉也記除喪、即位與卒日，後繼王元年從下一個十月算。
+    sides:
+      - {polity: cn.qin, leaders: [秦孝文王, 秦莊襄王]}
+    sources: [資治通鑑·卷6, 史記·秦本紀]
+    status: draft
+
+  - id: cn.249-qin-ends-eastern-zhou
+    type: battle
+    title: 秦軍收取東周君的鞏地
+    start: ~-248-04
+    place: cn.gong
+    importance: 2
+    winner: cn.qin
+    kid: 周王室結束後，鞏還有一位東周君。秦派呂不韋出兵，帶走東周君，秦就接管了他的土地。
+    detail: 《通鑑》及《秦本紀》繫秦莊襄王元年。周王室前256年已無天子；本年失去的是東周君封地。確月不載。以秦軍沿河洛東進示意。
+    sides:
+      - {polity: cn.qin, leaders: [秦莊襄王, 呂不韋]}
+      - {polity: cn.zhou, leaders: [東周君]}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.hangu-qin, cn.mianchi, cn.luoyang, cn.gong]}
+    sources: [資治通鑑·卷6, 史記·秦本紀, 史記·周本紀]
+    status: draft
+
+  - id: cn.249-qin-sanchuan
+    type: battle
+    title: 秦從韓國取得成皋、滎陽
+    start: ~-248-06
+    place: cn.xingyang
+    importance: 2
+    winner: cn.qin
+    kid: 秦將蒙驁攻下成皋和滎陽，在這一帶設三川郡。秦往中原走，又多了兩個重要的據點。
+    detail: 《通鑑》及〈秦本紀〉秦莊襄王元年。成皋取虎牢一帶，確月不詳；以成皋、滎陽及河洛道路示意。
+    sides:
+      - {polity: cn.qin, leaders: [蒙驁]}
+      - {polity: cn.han-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.luoyang, cn.gong, cn.hulao, cn.xingyang]}
+    sources: [資治通鑑·卷6, 史記·秦本紀]
+    status: draft
+
+  - id: cn.248-qin-takes-jinyang
+    type: battle
+    title: 蒙驁攻取晉陽周圍
+    start: ~-247-04
+    place: cn.jinyang
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍北上太原盆地，拿下晉陽附近的許多城。趙人後來還在這一帶抵抗。
+    detail: 《秦本紀》莊襄王二年記定太原，三年續記取三十七城。《通鑑》將榆次、狼孟等繫於二年。圖上用前248年晉陽易手近似，確月不詳。
+    sides:
+      - {polity: cn.qin, leaders: [蒙驁]}
+      - {polity: cn.zhao-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.anyi, cn.pingyang-hedong, [112.05, 36.75], cn.jinyang]}
+    sources: [史記·秦本紀, 資治通鑑·卷6, 史記·六國年表]
+    status: draft
+
+  - id: cn.248-chunshen-at-wu
+    type: politics
+    title: 春申君到吳地經營
+    start: ~-247-07
+    place: cn.wu
+    importance: 2
+    kid: 春申君請楚王收回靠近齊國的封地。他改到江東，在原來吳國的城址上經營新的據點。
+    detail: 《通鑑》秦莊襄王二年。《春申君列傳》將徙封江東與初封相隔十五年，前後繫年口徑有別，本圖取《通鑑》年、約月，沿岸越人聚落持續存在。
+    sides:
+      - {polity: cn.chu-warring, leaders: [春申君, 楚考烈王]}
+    sources: [資治通鑑·卷6, 史記·春申君列傳]
+    status: draft
+
+  - id: cn.247-qin-takes-gaodu
+    type: battle
+    title: 秦軍攻取上黨餘城
+    start: ~-246-03
+    place: cn.gaodu
+    importance: 2
+    winner: cn.qin
+    kid: 秦軍拿下上黨一帶更多城邑，也攻佔了高都。山上的盆地和通往中原的道路，多了秦軍的據點。
+    detail: 《通鑑》秦莊襄王三年記王齕攻盡上黨，又記蒙驁取高都、汲。今本〈秦本紀〉記高都汲、上黨與初置太原郡，具體先後仍有歧異，以五月前約月表示。
+    sides:
+      - {polity: cn.qin, leaders: [王齕, 蒙驁]}
+      - {polity: cn.zhao-warring}
+      - {polity: cn.wei-warring}
+    routes:
+      - {polity: cn.qin, kind: march, path: [cn.pingyang-hedong, [112.2, 36.08], cn.changzi-qin]}
+      - {polity: cn.qin, kind: march, path: [cn.wangye-wei, cn.taihangxing, cn.gaodu]}
+    sources: [資治通鑑·卷6, 史記·秦本紀, 史記·六國年表]
+    status: draft
+
+  - id: cn.247-zhuangxiang-to-zheng
+    type: succession
+    title: 秦莊襄王去世，秦王政即位
+    start: "-246-05"
+    place: cn.xianyang-qin
+    importance: 1
+    kid: 秦莊襄王去世，兒子政接任秦王。他長大以後，秦國陸續併入其餘六國。
+    detail: 〈秦本紀〉莊襄王三年五月丙午記莊襄王卒、子政立。《通鑑》同繫五月。照秦顓頊曆紀月，五月仍顯示莊襄王三年，與秦時間軸起點一致。
+    sides:
+      - {polity: cn.qin, leaders: [秦莊襄王, 秦王政]}
+    sources: [史記·秦本紀, 史記·秦始皇本紀, 資治通鑑·卷6]
+    status: draft

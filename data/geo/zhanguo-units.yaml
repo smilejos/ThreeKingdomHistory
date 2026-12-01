@@ -1,0 +1,145 @@
+# 譚其驤主編《中國歷史地圖集》第一冊〈戰國時期全圖〉、〈諸侯稱雄形勢圖（前350年）〉
+# 及韓魏、趙中山、齊魯宋、燕、秦蜀、楚越六幅分圖，參校戰國城址及史載地望。
+# 城邑、關塞或可辨的考古遺址各一格。zhou 表示座標索引分組。疆界由這些據點推算。
+# 晚出的地名用作同一地理位置的索引，出土遺址只作所在區域的定位。
+unit_set: zhanguo
+map:
+  projection: {parallels: [24, 42], center: 112}
+  units_bbox: [101, 21, 126, 43.5]
+  units_lat: 34
+  base_bbox: [83, 13, 143, 52]
+  relief_bbox: [83, 13, 143, 52]
+  view: [102, 22.2, 125, 42]
+units:
+  # 關隴
+  - {id: zhanguo.yong, name: 雍, zhou: 關隴, seat: 雍}
+  - {id: zhanguo.xianyang, name: 咸陽, zhou: 關隴, seat: 咸陽}
+  - {id: zhanguo.yueyang, name: 櫟陽, zhou: 關隴, seat: 櫟陽}
+  - {id: zhanguo.shang, name: 商於・商, zhou: 關隴, seat: 商於・商}
+  - {id: zhanguo.linjin, name: 臨晉, zhou: 關隴, seat: 臨晉}
+  - {id: zhanguo.didao, name: 狄道, zhou: 關隴, seat: 狄道}
+  - {id: zhanguo.xi, name: 西垂, zhou: 關隴, seat: 西垂}
+  - {id: zhanguo.yiqu, name: 義渠, zhou: 關隴, seat: 義渠}
+  - {id: zhanguo.wushi, name: 烏氏, zhou: 關隴, seat: 烏氏}
+  - {id: zhanguo.diaoyin, name: 雕陰, zhou: 關隴, seat: 雕陰}
+  - {id: zhanguo.gaonu, name: 高奴, zhou: 關隴, seat: 高奴}
+  - {id: zhanguo.fushi, name: 膚施, zhou: 關隴, seat: 膚施}
+  # 河套與汾水
+  - {id: zhanguo.jiuyuan, name: 九原, zhou: 河套與汾水, seat: 九原, frontier: true}
+  - {id: zhanguo.gaoque, name: 高闕塞, zhou: 河套與汾水, seat: 高闕塞, frontier: true}
+  - {id: zhanguo.yunzhong, name: 雲中, zhou: 河套與汾水, seat: 雲中, frontier: true}
+  - {id: zhanguo.shanwu, name: 善無, zhou: 河套與汾水, seat: 善無, frontier: true}
+  - {id: zhanguo.dai, name: 代, zhou: 河套與汾水, seat: 代}
+  - {id: zhanguo.jinyang, name: 晉陽, zhou: 河套與汾水, seat: 晉陽}
+  - {id: zhanguo.lishi, name: 離石, zhou: 河套與汾水, seat: 離石}
+  - {id: zhanguo.anyi, name: 安邑, zhou: 河套與汾水, seat: 安邑}
+  - {id: zhanguo.puban, name: 蒲阪, zhou: 河套與汾水, seat: 蒲阪}
+  - {id: zhanguo.jiang, name: 絳, zhou: 河套與汾水, seat: 絳}
+  - {id: zhanguo.pingyang, name: 平陽, zhou: 河套與汾水, seat: 平陽}
+  - {id: zhanguo.changzi, name: 長子, zhou: 河套與汾水, seat: 長子}
+  - {id: zhanguo.xuanshi, name: 泫氏, zhou: 河套與汾水, seat: 泫氏}
+  - {id: zhanguo.gaodu, name: 高都, zhou: 河套與汾水, seat: 高都}
+  # 燕趙與遼河
+  - {id: zhanguo.juyang, name: 沮陽, zhou: 燕趙與遼河, seat: 沮陽}
+  - {id: zhanguo.ji-yan, name: 薊, zhou: 燕趙與遼河, seat: 薊}
+  - {id: zhanguo.xiadu, name: 武陽（燕下都）, zhou: 燕趙與遼河, seat: 武陽（燕下都）}
+  - {id: zhanguo.yuyang, name: 漁陽, zhou: 燕趙與遼河, seat: 漁陽}
+  - {id: zhanguo.wuzhong, name: 無終, zhou: 燕趙與遼河, seat: 無終}
+  - {id: zhanguo.pinggang, name: 平剛, zhou: 燕趙與遼河, seat: 平剛, frontier: true}
+  - {id: zhanguo.lingzhi, name: 令支, zhou: 燕趙與遼河, seat: 令支}
+  - {id: zhanguo.tuhe, name: 徒河, zhou: 燕趙與遼河, seat: 徒河, frontier: true}
+  - {id: zhanguo.xiangping, name: 襄平, zhou: 燕趙與遼河, seat: 襄平, frontier: true}
+  - {id: zhanguo.pingguo, name: 平郭, zhou: 燕趙與遼河, seat: 平郭, frontier: true}
+  - {id: zhanguo.lingshou, name: 靈壽, zhou: 燕趙與遼河, seat: 靈壽}
+  - {id: zhanguo.gu, name: 顧, zhou: 燕趙與遼河, seat: 顧}
+  - {id: zhanguo.dongyuan, name: 東垣, zhou: 燕趙與遼河, seat: 東垣}
+  - {id: zhanguo.jingxing, name: 井陘, zhou: 燕趙與遼河, seat: 井陘}
+  - {id: zhanguo.handan, name: 邯鄲, zhou: 燕趙與遼河, seat: 邯鄲}
+  - {id: zhanguo.wuan, name: 武安, zhou: 燕趙與遼河, seat: 武安}
+  - {id: zhanguo.ye, name: 鄴, zhou: 燕趙與遼河, seat: 鄴}
+  - {id: zhanguo.dangyin, name: 蕩陰, zhou: 燕趙與遼河, seat: 蕩陰}
+  - {id: zhanguo.julu, name: 鉅鹿, zhou: 燕趙與遼河, seat: 鉅鹿}
+  - {id: zhanguo.xindu, name: 信都, zhou: 燕趙與遼河, seat: 信都}
+  # 河洛與中原
+  - {id: zhanguo.wangcheng, name: 王城, zhou: 河洛與中原, seat: 王城}
+  - {id: zhanguo.chengzhou, name: 成周, zhou: 河洛與中原, seat: 成周}
+  - {id: zhanguo.gong, name: 鞏, zhou: 河洛與中原, seat: 鞏}
+  - {id: zhanguo.yiyang, name: 宜陽, zhou: 河洛與中原, seat: 宜陽}
+  - {id: zhanguo.hangu, name: 函谷關, zhou: 河洛與中原, seat: 函谷關}
+  - {id: zhanguo.chenggao, name: 成皋, zhou: 河洛與中原, seat: 成皋}
+  - {id: zhanguo.xingyang, name: 滎陽, zhou: 河洛與中原, seat: 滎陽}
+  - {id: zhanguo.yewang, name: 野王, zhou: 河洛與中原, seat: 野王}
+  - {id: zhanguo.huai, name: 懷, zhou: 河洛與中原, seat: 懷}
+  - {id: zhanguo.chaoge, name: 朝歌, zhou: 河洛與中原, seat: 朝歌}
+  - {id: zhanguo.ji-wei, name: 汲, zhou: 河洛與中原, seat: 汲}
+  - {id: zhanguo.xinzheng, name: 新鄭, zhou: 河洛與中原, seat: 新鄭}
+  - {id: zhanguo.yangdi, name: 陽翟, zhou: 河洛與中原, seat: 陽翟}
+  - {id: zhanguo.xu, name: 許, zhou: 河洛與中原, seat: 許}
+  - {id: zhanguo.wan, name: 宛, zhou: 河洛與中原, seat: 宛}
+  - {id: zhanguo.rang, name: 穰, zhou: 河洛與中原, seat: 穰}
+  - {id: zhanguo.ye-chu, name: 葉, zhou: 河洛與中原, seat: 葉}
+  - {id: zhanguo.fangcheng-chu, name: 方城塞, zhou: 河洛與中原, seat: 方城塞}
+  - {id: zhanguo.puyang, name: 濮陽（帝丘）, zhou: 河洛與中原, seat: 濮陽（帝丘）}
+  - {id: zhanguo.donga, name: 東阿, zhou: 河洛與中原, seat: 東阿}
+  - {id: zhanguo.dingtao, name: 定陶, zhou: 河洛與中原, seat: 定陶}
+  - {id: zhanguo.daliang, name: 大梁, zhou: 河洛與中原, seat: 大梁}
+  - {id: zhanguo.chenliu, name: 陳留, zhou: 河洛與中原, seat: 陳留}
+  - {id: zhanguo.suiyang, name: 睢陽, zhou: 河洛與中原, seat: 睢陽}
+  - {id: zhanguo.chen-qin, name: 陳, zhou: 河洛與中原, seat: 陳}
+  - {id: zhanguo.shangcai, name: 上蔡, zhou: 河洛與中原, seat: 上蔡}
+  - {id: zhanguo.xincai, name: 新蔡, zhou: 河洛與中原, seat: 新蔡}
+  # 海岱與淮泗
+  - {id: zhanguo.lixia, name: 歷下, zhou: 海岱與淮泗, seat: 歷下}
+  - {id: zhanguo.pingyuan, name: 平原, zhou: 海岱與淮泗, seat: 平原}
+  - {id: zhanguo.linzi, name: 臨淄, zhou: 海岱與淮泗, seat: 臨淄}
+  - {id: zhanguo.jimo, name: 即墨, zhou: 海岱與淮泗, seat: 即墨}
+  - {id: zhanguo.yi-qi, name: 夜（掖地）, zhou: 海岱與淮泗, seat: 夜（掖地）}
+  - {id: zhanguo.langya, name: 琅邪, zhou: 海岱與淮泗, seat: 琅邪}
+  - {id: zhanguo.ju, name: 莒, zhou: 海岱與淮泗, seat: 莒}
+  - {id: zhanguo.qufu, name: 魯, zhou: 海岱與淮泗, seat: 魯}
+  - {id: zhanguo.zou, name: 鄒, zhou: 海岱與淮泗, seat: 鄒}
+  - {id: zhanguo.xue, name: 薛, zhou: 海岱與淮泗, seat: 薛}
+  - {id: zhanguo.tan, name: 郯, zhou: 海岱與淮泗, seat: 郯}
+  - {id: zhanguo.xiapi, name: 下邳, zhou: 海岱與淮泗, seat: 下邳}
+  - {id: zhanguo.pengcheng, name: 彭城, zhou: 海岱與淮泗, seat: 彭城}
+  - {id: zhanguo.xiang, name: 相, zhou: 海岱與淮泗, seat: 相}
+  # 江淮與越地
+  - {id: zhanguo.shouchun, name: 壽春, zhou: 江淮與越地, seat: 壽春}
+  - {id: zhanguo.juyang-chu, name: 鉅陽, zhou: 江淮與越地, seat: 鉅陽}
+  - {id: zhanguo.guangling-city, name: 廣陵（邗）, zhou: 江淮與越地, seat: 廣陵（邗）}
+  - {id: zhanguo.e, name: 鄂, zhou: 江淮與越地, seat: 鄂}
+  - {id: zhanguo.huang, name: 黃, zhou: 江淮與越地, seat: 黃}
+  - {id: zhanguo.poyang, name: 番陽, zhou: 江淮與越地, seat: 番陽}
+  - {id: zhanguo.jinling, name: 金陵, zhou: 江淮與越地, seat: 金陵}
+  - {id: zhanguo.zhang, name: 鄣, zhou: 江淮與越地, seat: 鄣}
+  - {id: zhanguo.wu, name: 吳, zhou: 江淮與越地, seat: 吳}
+  - {id: zhanguo.kuaiji, name: 會稽, zhou: 江淮與越地, seat: 會稽}
+  - {id: zhanguo.juzhang, name: 句章, zhou: 江淮與越地, seat: 句章}
+  - {id: zhanguo.dongou, name: 東甌・甌江口, zhou: 江淮與越地, seat: 東甌・甌江口}
+  - {id: zhanguo.yefu, name: 閩中・冶地, zhou: 江淮與越地, seat: 閩中・冶地}
+  # 江漢與湘沅
+  - {id: zhanguo.ying, name: 郢, zhou: 江漢與湘沅, seat: 郢}
+  - {id: zhanguo.yan-chu, name: 鄢, zhou: 江漢與湘沅, seat: 鄢}
+  - {id: zhanguo.deng, name: 鄧, zhou: 江漢與湘沅, seat: 鄧}
+  - {id: zhanguo.yiling, name: 夷陵, zhou: 江漢與湘沅, seat: 夷陵}
+  - {id: zhanguo.wu-gorge, name: 巫, zhou: 江漢與湘沅, seat: 巫}
+  - {id: zhanguo.linxiang, name: 長沙, zhou: 江漢與湘沅, seat: 長沙}
+  - {id: zhanguo.quanling, name: 零陵古邑, zhou: 江漢與湘沅, seat: 零陵古邑}
+  - {id: zhanguo.qianzhong, name: 黔中・沅陵, zhou: 江漢與湘沅, seat: 黔中・沅陵}
+  - {id: zhanguo.xupu, name: 漵浦, zhou: 江漢與湘沅, seat: 漵浦}
+  # 巴蜀漢中與嶺南
+  - {id: zhanguo.nanzheng, name: 南鄭, zhou: 巴蜀漢中與嶺南, seat: 南鄭}
+  - {id: zhanguo.xicheng, name: 西城, zhou: 巴蜀漢中與嶺南, seat: 西城}
+  - {id: zhanguo.jiangzhou, name: 江州, zhou: 巴蜀漢中與嶺南, seat: 江州}
+  - {id: zhanguo.zhi-ba, name: 枳, zhou: 巴蜀漢中與嶺南, seat: 枳}
+  - {id: zhanguo.dianjiang, name: 墊江, zhou: 巴蜀漢中與嶺南, seat: 墊江}
+  - {id: zhanguo.chengdu, name: 成都, zhou: 巴蜀漢中與嶺南, seat: 成都}
+  - {id: zhanguo.pi, name: 郫, zhou: 巴蜀漢中與嶺南, seat: 郫}
+  - {id: zhanguo.luo-yi, name: 雒, zhou: 巴蜀漢中與嶺南, seat: 雒}
+  - {id: zhanguo.jiameng, name: 葭萌, zhou: 巴蜀漢中與嶺南, seat: 葭萌}
+  - {id: zhanguo.bodao, name: 僰道, zhou: 巴蜀漢中與嶺南, seat: 僰道}
+  - {id: zhanguo.huocun, name: 火村遺址, zhou: 巴蜀漢中與嶺南, seat: 火村遺址, frontier: true}
+  - {id: zhanguo.shixia, name: 石峽遺址, zhou: 巴蜀漢中與嶺南, seat: 石峽遺址, frontier: true}
+  - {id: zhanguo.lingqu, name: 湘桂古道北口, zhou: 巴蜀漢中與嶺南, seat: 湘桂古道北口, frontier: true}
+  - {id: zhanguo.yinshanling, name: 銀山嶺遺址, zhou: 巴蜀漢中與嶺南, seat: 銀山嶺遺址, frontier: true}
+  - {id: zhanguo.andong, name: 安等秧遺址, zhou: 巴蜀漢中與嶺南, seat: 安等秧遺址, frontier: true}

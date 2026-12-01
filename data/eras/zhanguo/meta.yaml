@@ -1,0 +1,19 @@
+title: 戰國歷史地圖
+unit_set: zhanguo
+status: draft
+start: "-402-01"
+end: "-246-05"
+detail: 3
+referenced_places_only: true
+
+# 周王依《資治通鑑》的紀年年標示。秦王十月換年，year1 填元年正月所在的天文年。
+eras:
+  - {name: 周威烈王, start: "-402-01", year1: -424}
+  - {name: 周安王, start: "-400-01", year1: -400}
+  - {name: 周烈王, start: "-374-01", year1: -374}
+  - {name: 周顯王, start: "-367-01", year1: -367}
+  - {name: 周慎靚王, start: "-319-01", year1: -319}
+  - {name: 周赧王, start: "-313-01", year1: -313}
+  - {name: 秦昭襄王, start: "-255-10", year1: -305, yearStartMonth: 10}
+  - {name: 秦孝文王, start: "-250-10", year1: -249, yearStartMonth: 10}
+  - {name: 秦莊襄王, start: "-249-10", year1: -248, yearStartMonth: 10}
