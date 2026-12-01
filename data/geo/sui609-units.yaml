@@ -1,0 +1,238 @@
+# 《隋書·地理志》卷29–31 列郡 190 筆，以大業五年（609）為基準。
+# 《資治通鑑》卷181 記大業五年置青海與西域四郡，並記總數一百九十。
+# 地理志兼錄不同年份的沿革，實際控制見隋時代的 territory.yaml。
+# 文末另列伊吾、通定與高句麗二城，均為戰事與鄰境用格。
+# zhou 是 CHGIS 消歧義用的地望分區。郡界依治所與選樣屬縣近似。
+unit_set: sui609
+map:
+  projection: {parallels: [22, 42], center: 108}
+  units_bbox: [83, 14, 129.5, 46]
+  units_lat: 32
+  base_bbox: [75, 6, 144, 55]
+  relief_bbox: [75, 6, 144, 55]
+  view: [85, 15, 129, 45]
+zhou_bbox:
+  關隴: [104.7, 33.6, 110.6, 36.4]
+  陝北: [104.7, 35.1, 111.4, 39.3]
+  河套: [107.8, 39.6, 112.3, 41.5]
+  河湟: [98, 34, 107, 38]
+  河西: [93.9, 37.2, 104, 41.2]
+  西域: [84.5, 37.4, 96, 44.1]
+  漢中: [102.2, 30.3, 111.3, 35.4]
+  巴蜀: [101.5, 27.3, 111.3, 33.1]
+  黔中: [106.2, 25.5, 109.4, 28.7]
+  中原: [109.3, 32.3, 117, 36.7]
+  海岱: [113.9, 33, 122.6, 38.7]
+  河北: [113.9, 36.2, 117.3, 39.1]
+  幽燕: [113.9, 38.7, 119.7, 41]
+  遼河: [119.2, 39, 125, 43]
+  平壤: [124, 38, 128, 41.5]
+  河東: [110, 34.6, 114.4, 40.8]
+  淮南: [114.7, 29.6, 121, 34]
+  江東: [117.8, 27.7, 122, 32.4]
+  江西: [113.9, 25.2, 118.3, 29.9]
+  閩地: [117, 24.2, 119.9, 27.9]
+  嶺南: [108.5, 18, 117.8, 25.6]
+  交州: [104.6, 17.9, 109.2, 22.7]
+  林邑: [105.7, 15.3, 108.8, 18.6]
+  荊楚: [110.7, 29.4, 117.1, 32.6]
+  湘沅: [108.4, 24.6, 114.3, 30.8]
+units:
+  # 《隋書》卷29
+  - {id: sui609.jingzhao, name: 京兆郡, zhou: 關隴, seat: 大興, anchors: [始平, 盩厔, 藍田, 華陰, 涇陽]}
+  - {id: sui609.fengyi, name: 馮翊郡, zhou: 關隴, seat: 馮翊, anchors: [韓城, 白水, 郃陽]}
+  - {id: sui609.fufeng, name: 扶風郡, zhou: 關隴, seat: 雍, anchors: [岐山, 陳倉]}
+  - {id: sui609.anding, name: 安定郡, zhou: 關隴, seat: 安定, anchors: [朝那, 華亭]}
+  - {id: sui609.beidi, name: 北地郡, zhou: 關隴, seat: 定安, anchors: [新平, 三水]}
+  - {id: sui609.shang, name: 上郡, zhou: 陝北, seat: 洛交, anchors: [鄜城, 內部, 三川]}
+  - {id: sui609.diaoyin, name: 雕陰郡, zhou: 陝北, seat: 上縣, anchors: [開光, 真鄉, 綏德]}
+  - {id: sui609.yanan, name: 延安郡, zhou: 陝北, seat: 膚施, anchors: [魏平, 義川, 延安]}
+  - {id: sui609.honghua, name: 弘化郡, zhou: 陝北, seat: 合水}
+  - {id: sui609.pingliang, name: 平涼郡, zhou: 關隴, seat: 平高, anchors: [會寧, 平涼, 百泉]}
+  - {id: sui609.shuofang, name: 朔方郡, zhou: 陝北, seat: 巖綠, anchors: [寧朔, 長澤]}
+  - {id: sui609.yanchuan, name: 鹽川郡, zhou: 陝北, seat: 五原}
+  - {id: sui609.lingwu, name: 靈武郡, zhou: 陝北, seat: 回樂, anchors: [鳴沙, 懷遠]}
+  - {id: sui609.yulin, name: 榆林郡, zhou: 河套, seat: 榆林, frontier: true}
+  - {id: sui609.wuyuan, name: 五原郡, zhou: 河套, seat: 九原, frontier: true}
+  - {id: sui609.tianshui, name: 天水郡, zhou: 河湟, seat: 上邽, anchors: [冀城]}
+  - {id: sui609.longxi, name: 隴西郡, zhou: 河湟, seat: 襄武, anchors: [渭源, 障]}
+  - {id: sui609.jincheng, name: 金城郡, zhou: 河湟, seat: 金城, anchors: [狄道]}
+  - {id: sui609.fuhan, name: 枹罕郡, zhou: 河湟, seat: 枹罕}
+  - {id: sui609.jiaohe, name: 澆河郡, zhou: 河湟, seat: 河津, frontier: true}
+  - {id: sui609.xiping, name: 西平郡, zhou: 河湟, seat: 湟水}
+  - {id: sui609.wuwei, name: 武威郡, zhou: 河西, seat: 姑臧}
+  - {id: sui609.zhangye, name: 張掖郡, zhou: 河西, seat: 張掖, anchors: [刪丹|山丹]}
+  - {id: sui609.dunhuang, name: 敦煌郡, zhou: 河西, seat: 敦煌, anchors: [常樂], frontier: true}
+  - {id: sui609.shanshan, name: 鄯善郡, zhou: 西域, seat: 顯武, frontier: true}
+  - {id: sui609.qiemo, name: 且末郡, zhou: 西域, seat: 肅寧, frontier: true}
+  - {id: sui609.xihai, name: 西海郡, zhou: 河湟, seat: 宣德, frontier: true}
+  - {id: sui609.heyuan, name: 河源郡, zhou: 河湟, seat: 遠化, frontier: true}
+  - {id: sui609.hanchuan, name: 漢川郡, zhou: 漢中, seat: 南鄭, anchors: [難江, 黃金, 西鄉]}
+  - {id: sui609.xicheng, name: 西城郡, zhou: 漢中, seat: 金川, anchors: [豐利, 石泉, 黃土]}
+  - {id: sui609.fangling, name: 房陵郡, zhou: 漢中, seat: 光遷, anchors: [上庸, 竹山, 永清]}
+  - {id: sui609.qinghua, name: 清化郡, zhou: 漢中, seat: 化成, anchors: [白石, 永穆, 安固]}
+  - {id: sui609.tongchuan, name: 通川郡, zhou: 漢中, seat: 通川, anchors: [萬世, 宣漢, 東鄉]}
+  - {id: sui609.dangqu, name: 宕渠郡, zhou: 漢中, seat: 流江, anchors: [墊江, 咸安, 鄰水]}
+  - {id: sui609.hanyang, name: 漢陽郡, zhou: 漢中, seat: 上祿}
+  - {id: sui609.lintao, name: 臨洮郡, zhou: 漢中, seat: 美相, anchors: [臨洮]}
+  - {id: sui609.dangchang, name: 宕昌郡, zhou: 漢中, seat: 良恭}
+  - {id: sui609.wudu, name: 武都郡, zhou: 漢中, seat: 將利}
+  - {id: sui609.tongchang, name: 同昌郡, zhou: 漢中, seat: 尚安, anchors: [嘉誠]}
+  - {id: sui609.hechi, name: 河池郡, zhou: 漢中, seat: 梁泉}
+  - {id: sui609.shunzheng, name: 順政郡, zhou: 漢中, seat: 順政, anchors: [鳴水, 長舉]}
+  - {id: sui609.yicheng, name: 義城郡, zhou: 巴蜀, seat: 綿谷, anchors: [岐坪, 義城, 葭萌]}
+  - {id: sui609.pingwu, name: 平武郡, zhou: 巴蜀, seat: 江油, anchors: [方維, 平武]}
+  - {id: sui609.wenshan, name: 汶山郡, zhou: 巴蜀, seat: 汶山, anchors: [交川, 通軌, 平康]}
+  - {id: sui609.puan, name: 普安郡, zhou: 巴蜀, seat: 普安, anchors: [梓潼, 臨津, 武連]}
+  - {id: sui609.jinshan, name: 金山郡, zhou: 巴蜀, seat: 巴西, anchors: [金山, 魏城, 萬安]}
+  - {id: sui609.xincheng, name: 新城郡, zhou: 巴蜀, seat: 郪, anchors: [鹽亭, 通泉, 射洪]}
+  - {id: sui609.baxi, name: 巴西郡, zhou: 巴蜀, seat: 閬內, anchors: [南充, 相如, 大寅]}
+  - {id: sui609.suining, name: 遂寧郡, zhou: 巴蜀, seat: 方義, anchors: [長江, 青石]}
+  - {id: sui609.fuling, name: 涪陵郡, zhou: 巴蜀, seat: 石鏡, anchors: [赤水]}
+  - {id: sui609.ba, name: 巴郡, zhou: 巴蜀, seat: 巴, anchors: [涪陵, 江津]}
+  - {id: sui609.badong, name: 巴東郡, zhou: 巴蜀, seat: 人復, anchors: [臨江, 武寧, 新浦]}
+  - {id: sui609.shu, name: 蜀郡, zhou: 巴蜀, seat: 成都, anchors: [綿竹, 玄武, 平泉]}
+  - {id: sui609.linqiong, name: 臨邛郡, zhou: 巴蜀, seat: 嚴道, anchors: [依政, 漢源, 臨邛]}
+  - {id: sui609.meishan, name: 眉山郡, zhou: 巴蜀, seat: 龍遊, anchors: [洪雅, 通義, 夾江]}
+  - {id: sui609.longshan, name: 隆山郡, zhou: 巴蜀, seat: 仁壽, anchors: [井研, 隆山, 貴平]}
+  - {id: sui609.ziyang, name: 資陽郡, zhou: 巴蜀, seat: 磐石, anchors: [安居, 普慈, 大牢]}
+  - {id: sui609.luchuan, name: 瀘川郡, zhou: 巴蜀, seat: 瀘川, anchors: [富世, 綿水, 合江]}
+  - {id: sui609.jianwei, name: 犍為郡, zhou: 巴蜀, seat: 僰道, anchors: [犍為, 南溪]}
+  - {id: sui609.yuexi, name: 越巂郡, zhou: 巴蜀, seat: 越巂, anchors: [邛部, 台登], frontier: true}
+  - {id: sui609.zangke, name: 牂柯郡, zhou: 黔中, seat: 牂柯, anchors: [賓化], frontier: true}
+  - {id: sui609.qianan, name: 黔安郡, zhou: 黔中, seat: 鼓水, anchors: [涪川], frontier: true}
+  # 《隋書》卷30
+  - {id: sui609.henan, name: 河南郡, zhou: 中原, seat: 河南, anchors: [新安, 偃師, 伊闕, 宜陽]}
+  - {id: sui609.xingyang, name: 滎陽郡, zhou: 中原, seat: 管城, anchors: [開封, 酸棗, 浚儀]}
+  - {id: sui609.liang, name: 梁郡, zhou: 中原, seat: 宋城, anchors: [陳留, 圉城, 雍丘]}
+  - {id: sui609.qiao, name: 譙郡, zhou: 中原, seat: 譙, anchors: [臨渙, 山桑, 城父]}
+  - {id: sui609.jiyin, name: 濟陰郡, zhou: 中原, seat: 濟陰, anchors: [金鄉, 單父, 成武]}
+  - {id: sui609.xiangcheng, name: 襄城郡, zhou: 中原, seat: 承休, anchors: [犨城, 陽翟, 郟城]}
+  - {id: sui609.yingchuan, name: 潁川郡, zhou: 中原, seat: 潁川, anchors: [葉, 郾城, 扶溝]}
+  - {id: sui609.runan, name: 汝南郡, zhou: 中原, seat: 汝陽, anchors: [城陽, 新息, 褒信]}
+  - {id: sui609.huaiyang, name: 淮陽郡, zhou: 中原, seat: 宛丘, anchors: [項城, 太康, 溵水]}
+  - {id: sui609.ruyin, name: 汝陰郡, zhou: 中原, seat: 汝陰, anchors: [下蔡, 潁上, 潁陽]}
+  - {id: sui609.shangluo, name: 上洛郡, zhou: 中原, seat: 上洛, anchors: [商洛, 洛南, 豐陽, 上津]}
+  - {id: sui609.hongnong, name: 弘農郡, zhou: 中原, seat: 弘農, anchors: [長泉, 盧氏]}
+  - {id: sui609.xiyang, name: 淅陽郡, zhou: 中原, seat: 南鄉, anchors: [鄖鄉, 內鄉, 武當]}
+  - {id: sui609.nanyang, name: 南陽郡, zhou: 中原, seat: 穰, anchors: [菊潭, 南陽, 新城]}
+  - {id: sui609.yuyang-nanyang, name: 淯陽郡, zhou: 中原, seat: 武川, anchors: [方城, 向城]}
+  - {id: sui609.huaian, name: 淮安郡, zhou: 中原, seat: 比陽, anchors: [真昌, 桐柏, 慈丘]}
+  - {id: sui609.dong, name: 東郡, zhou: 海岱, seat: 白馬, anchors: [離狐, 封丘, 匡城]}
+  - {id: sui609.dongping, name: 東平郡, zhou: 海岱, seat: 鄆城, anchors: [鄄城, 宿城, 雷澤]}
+  - {id: sui609.jibei, name: 濟北郡, zhou: 海岱, seat: 盧, anchors: [壽張, 肥城, 長清]}
+  - {id: sui609.wuyang, name: 武陽郡, zhou: 海岱, seat: 貴鄉, anchors: [聊城, 臨黃, 武水]}
+  - {id: sui609.bohai, name: 渤海郡, zhou: 海岱, seat: 陽信, anchors: [樂陵, 鹽山, 清池]}
+  - {id: sui609.pingyuan, name: 平原郡, zhou: 海岱, seat: 安樂, anchors: [平原, 將陵, 東光]}
+  - {id: sui609.xindu, name: 信都郡, zhou: 河北, seat: 長樂, anchors: [武強, 鹿城, 下博]}
+  - {id: sui609.qinghe, name: 清河郡, zhou: 河北, seat: 清河, anchors: [茌平, 博平, 鄃]}
+  - {id: sui609.wei, name: 魏郡, zhou: 中原, seat: 安陽, anchors: [鄴, 成安, 林慮]}
+  - {id: sui609.ji, name: 汲郡, zhou: 中原, seat: 衛, anchors: [內黃, 湯陰, 汲]}
+  - {id: sui609.henei, name: 河內郡, zhou: 中原, seat: 河內, anchors: [共城, 獲嘉, 王屋]}
+  - {id: sui609.changping, name: 長平郡, zhou: 河東, seat: 丹川, anchors: [沁水, 濩澤, 端氏]}
+  - {id: sui609.shangdang, name: 上黨郡, zhou: 河東, seat: 上黨, anchors: [沁源, 鄉, 涉]}
+  - {id: sui609.hedong, name: 河東郡, zhou: 河東, seat: 河東, anchors: [夏, 河北, 汾陰]}
+  - {id: sui609.jiang, name: 絳郡, zhou: 河東, seat: 正平, anchors: [垣, 翼城, 絳]}
+  - {id: sui609.wencheng, name: 文城郡, zhou: 河東, seat: 吉昌, anchors: [文城, 昌寧]}
+  - {id: sui609.linfen, name: 臨汾郡, zhou: 河東, seat: 臨汾, anchors: [冀氏, 霍邑, 岳陽]}
+  - {id: sui609.longquan, name: 龍泉郡, zhou: 河東, seat: 隰川, anchors: [永和, 蒲, 石樓]}
+  - {id: sui609.xihe, name: 西河郡, zhou: 河東, seat: 隰城, anchors: [綿上, 靈石, 平遙]}
+  - {id: sui609.lishi, name: 離石郡, zhou: 河東, seat: 離石, anchors: [太和, 修化, 定胡]}
+  - {id: sui609.yanmen, name: 雁門郡, zhou: 河東, seat: 雁門, anchors: [靈丘, 繁畤, 崞]}
+  - {id: sui609.mayi, name: 馬邑郡, zhou: 河東, seat: 善陽, anchors: [雲內, 神武, 開陽]}
+  - {id: sui609.dingxiang, name: 定襄郡, zhou: 河套, seat: 大利, frontier: true}
+  - {id: sui609.loufan, name: 樓煩郡, zhou: 河東, seat: 靜樂, anchors: [臨泉, 秀容]}
+  - {id: sui609.taiyuan, name: 太原郡, zhou: 河東, seat: 晉陽, anchors: [交城, 文水, 榆次, 太谷]}
+  - {id: sui609.xiangguo, name: 襄國郡, zhou: 河北, seat: 龍岡, anchors: [鉅鹿, 平鄉, 內丘]}
+  - {id: sui609.wuan, name: 武安郡, zhou: 河北, seat: 永年, anchors: [武安, 清漳, 邯鄲]}
+  - {id: sui609.zhao, name: 趙郡, zhou: 河北, seat: 平棘, anchors: [大陸, 房子, 鼓城]}
+  - {id: sui609.hengshan-hebei, name: 恆山郡, zhou: 河北, seat: 真定, anchors: [滋陽, 井陘, 靈壽]}
+  - {id: sui609.boling, name: 博陵郡, zhou: 河北, seat: 鮮虞, anchors: [安平, 深澤, 義豐]}
+  - {id: sui609.hejian, name: 河間郡, zhou: 河北, seat: 河間, anchors: [魯城, 長蘆, 文安]}
+  - {id: sui609.zhuo, name: 涿郡, zhou: 幽燕, seat: 薊}
+  - {id: sui609.shanggu, name: 上谷郡, zhou: 幽燕, seat: 易, anchors: [飛狐, 永樂, 遂城]}
+  - {id: sui609.yuyang-youzhou, name: 漁陽郡, zhou: 幽燕, seat: 無終}
+  - {id: sui609.beiping, name: 北平郡, zhou: 幽燕, seat: 盧龍}
+  - {id: sui609.anle, name: 安樂郡, zhou: 幽燕, seat: 燕樂}
+  - {id: sui609.liaoxi, name: 遼西郡, zhou: 遼河, seat: 柳城, frontier: true}
+  - {id: sui609.beihai, name: 北海郡, zhou: 海岱, seat: 益都, anchors: [北海, 博昌, 壽光]}
+  - {id: sui609.qi, name: 齊郡, zhou: 海岱, seat: 歷城, anchors: [高苑, 淄川, 長山]}
+  - {id: sui609.donglai, name: 東萊郡, zhou: 海岱, seat: 掖, anchors: [牟平, 觀陽, 即墨]}
+  - {id: sui609.gaomi, name: 高密郡, zhou: 海岱, seat: 諸城, anchors: [東莞, 郚城, 琅邪]}
+  # 《隋書》卷31
+  - {id: sui609.pengcheng, name: 彭城郡, zhou: 海岱, seat: 彭城, anchors: [方與, 蘄, 滕]}
+  - {id: sui609.lu, name: 魯郡, zhou: 海岱, seat: 瑕丘, anchors: [嬴, 博城, 平陸]}
+  - {id: sui609.langya, name: 琅邪郡, zhou: 海岱, seat: 臨沂, anchors: [東安, 新泰, 沂水]}
+  - {id: sui609.donghai, name: 東海郡, zhou: 海岱, seat: 朐山, anchors: [漣水, 沭陽, 懷仁]}
+  - {id: sui609.xiapi, name: 下邳郡, zhou: 海岱, seat: 宿豫, anchors: [良城, 郯, 夏丘]}
+  - {id: sui609.jiangdu, name: 江都郡, zhou: 淮南, seat: 江陽, anchors: [海陵, 高郵, 山陽, 盱眙, 鹽城, 六合]}
+  - {id: sui609.zhongli, name: 鍾離郡, zhou: 淮南, seat: 鍾離, anchors: [定遠]}
+  - {id: sui609.huainan, name: 淮南郡, zhou: 淮南, seat: 壽春, anchors: [安豐]}
+  - {id: sui609.yiyang-huainan, name: 弋陽郡, zhou: 淮南, seat: 光山, anchors: [固始, 殷城, 樂安]}
+  - {id: sui609.qichun, name: 蘄春郡, zhou: 淮南, seat: 蘄春, anchors: [浠水, 黃梅, 羅田]}
+  - {id: sui609.lujiang, name: 廬江郡, zhou: 淮南, seat: 合肥, anchors: [霍山, 廬江, 襄安]}
+  - {id: sui609.tongan, name: 同安郡, zhou: 淮南, seat: 懷寧, anchors: [宿松, 同安, 望江]}
+  - {id: sui609.liyang, name: 歷陽郡, zhou: 淮南, seat: 歷陽, anchors: [烏江]}
+  - {id: sui609.danyang, name: 丹陽郡, zhou: 江東, seat: 江寧, anchors: [當塗, 溧水]}
+  - {id: sui609.xuancheng, name: 宣城郡, zhou: 江東, seat: 宣城, anchors: [秋浦, 永世, 南陵]}
+  - {id: sui609.piling, name: 毗陵郡, zhou: 江東, seat: 晉陵, anchors: [義興, 無錫, 江陰]}
+  - {id: sui609.wu, name: 吳郡, zhou: 江東, seat: 吳, anchors: [常熟, 烏程]}
+  - {id: sui609.kuaiji, name: 會稽郡, zhou: 江東, seat: 會稽, anchors: [句章, 剡, 諸暨]}
+  - {id: sui609.yuhang, name: 餘杭郡, zhou: 江東, seat: 錢唐, anchors: [鹽官, 武康, 富陽]}
+  - {id: sui609.xinan, name: 新安郡, zhou: 江東, seat: 休寧, anchors: [黟, 歙]}
+  - {id: sui609.dongyang, name: 東陽郡, zhou: 江東, seat: 金華, anchors: [信安, 烏傷, 永康]}
+  - {id: sui609.yongjia, name: 永嘉郡, zhou: 江東, seat: 括倉, anchors: [松陽, 永嘉]}
+  - {id: sui609.jianan, name: 建安郡, zhou: 閩地, seat: 閩, anchors: [建安, 南安]}
+  - {id: sui609.suian, name: 遂安郡, zhou: 江西, seat: 雉山, anchors: [遂安]}
+  - {id: sui609.poyang, name: 鄱陽郡, zhou: 江西, seat: 鄱陽, anchors: [弋陽]}
+  - {id: sui609.linchuan, name: 臨川郡, zhou: 江西, seat: 臨川, anchors: [邵武, 南城, 崇仁]}
+  - {id: sui609.luling, name: 廬陵郡, zhou: 江西, seat: 廬陵, anchors: [泰和, 新淦, 安復]}
+  - {id: sui609.nankang, name: 南康郡, zhou: 江西, seat: 贛, anchors: [虔化, 雩都, 南康]}
+  - {id: sui609.yichun, name: 宜春郡, zhou: 江西, seat: 宜春, anchors: [萍鄉]}
+  - {id: sui609.yuzhang, name: 豫章郡, zhou: 江西, seat: 豫章, anchors: [豐城, 建城, 建昌]}
+  - {id: sui609.nanhai, name: 南海郡, zhou: 嶺南, seat: 南海, anchors: [增城, 四會, 新會]}
+  - {id: sui609.longchuan, name: 龍川郡, zhou: 嶺南, seat: 歸善, anchors: [興寧, 海豐, 河源]}
+  - {id: sui609.yian, name: 義安郡, zhou: 嶺南, seat: 海陽, anchors: [程鄉, 海寧, 萬川]}
+  - {id: sui609.gaoliang, name: 高涼郡, zhou: 嶺南, seat: 高涼, anchors: [吳川, 石龍, 茂名]}
+  - {id: sui609.xinan-lingnan, name: 信安郡, zhou: 嶺南, seat: 高要, anchors: [銅陵, 端溪, 新興]}
+  - {id: sui609.yongxi, name: 永熙郡, zhou: 嶺南, seat: 瀧水, anchors: [良德, 懷德, 安遂]}
+  - {id: sui609.cangwu, name: 蒼梧郡, zhou: 嶺南, seat: 封川, anchors: [封陽, 蒼梧, 都城]}
+  - {id: sui609.shian, name: 始安郡, zhou: 嶺南, seat: 始安, anchors: [桂林, 馬平, 龍平]}
+  - {id: sui609.yongping, name: 永平郡, zhou: 嶺南, seat: 永平, anchors: [普寧, 大賓, 隋建]}
+  - {id: sui609.yulin-lingnan, name: 鬱林郡, zhou: 嶺南, seat: 鬱林, anchors: [領方, 嶺山, 馬度]}
+  - {id: sui609.hepu, name: 合浦郡, zhou: 嶺南, seat: 合浦, anchors: [海康, 北流, 鐵杷]}
+  - {id: sui609.zhuya, name: 珠崖郡, zhou: 嶺南, seat: 義倫, anchors: [寧遠, 武德, 延德]}
+  - {id: sui609.ningyue, name: 寧越郡, zhou: 交州, seat: 欽江, anchors: [海安, 遵化, 內亭]}
+  - {id: sui609.jiaozhi, name: 交趾郡, zhou: 交州, seat: 宋平, anchors: [龍編, 嘉寧], frontier: true}
+  - {id: sui609.jiuzhen, name: 九真郡, zhou: 交州, seat: 九真, anchors: [胥浦], frontier: true}
+  - {id: sui609.rinan, name: 日南郡, zhou: 交州, seat: 九德, anchors: [咸驩], frontier: true}
+  - {id: sui609.bijing, name: 比景郡, zhou: 林邑, seat: 比景, frontier: true}
+  - {id: sui609.haiyin, name: 海陰郡, zhou: 林邑, seat: 新容, frontier: true}
+  - {id: sui609.linyi, name: 林邑郡, zhou: 林邑, seat: 象浦, frontier: true}
+  - {id: sui609.nan, name: 南郡, zhou: 荊楚, seat: 江陵, anchors: [枝江, 當陽, 松滋, 公安]}
+  - {id: sui609.yiling, name: 夷陵郡, zhou: 荊楚, seat: 夷陵, anchors: [遠安, 夷道]}
+  - {id: sui609.jingling, name: 竟陵郡, zhou: 荊楚, seat: 長壽, anchors: [清騰, 章山, 樂鄉]}
+  - {id: sui609.mianyang, name: 沔陽郡, zhou: 荊楚, seat: 沔陽, anchors: [監利, 竟陵, 漢陽]}
+  - {id: sui609.yuanling, name: 沅陵郡, zhou: 湘沅, seat: 沅陵, anchors: [龍檦, 大鄉, 辰溪]}
+  - {id: sui609.wuling, name: 武陵郡, zhou: 湘沅, seat: 武陵, anchors: [龍陽]}
+  - {id: sui609.qingjiang, name: 清江郡, zhou: 湘沅, seat: 鹽水, anchors: [開夷, 清江, 建始]}
+  - {id: sui609.xiangyang, name: 襄陽郡, zhou: 荊楚, seat: 襄陽, anchors: [陰城, 鄀, 南漳]}
+  - {id: sui609.chongling, name: 舂陵郡, zhou: 荊楚, seat: 棗陽, anchors: [上馬, 清潭, 湖陽]}
+  - {id: sui609.handong, name: 漢東郡, zhou: 荊楚, seat: 隋, anchors: [上明, 順義, 平林]}
+  - {id: sui609.anlu, name: 安陸郡, zhou: 荊楚, seat: 安陸, anchors: [京山, 應山, 應陽]}
+  - {id: sui609.yongan, name: 永安郡, zhou: 荊楚, seat: 黃岡, anchors: [麻城, 木蘭, 黃陂]}
+  - {id: sui609.yiyang-hubei, name: 義陽郡, zhou: 荊楚, seat: 義陽, anchors: [羅山, 禮山, 淮源]}
+  - {id: sui609.jiujiang, name: 九江郡, zhou: 荊楚, seat: 湓城, anchors: [彭澤]}
+  - {id: sui609.jiangxia, name: 江夏郡, zhou: 荊楚, seat: 江夏, anchors: [武昌, 永興, 蒲圻]}
+  - {id: sui609.liyang-hunan, name: 澧陽郡, zhou: 湘沅, seat: 澧陽, anchors: [崇義, 慈利, 石門]}
+  - {id: sui609.baling, name: 巴陵郡, zhou: 湘沅, seat: 巴陵, anchors: [華容, 沅江, 湘陰]}
+  - {id: sui609.changsha, name: 長沙郡, zhou: 湘沅, seat: 長沙, anchors: [益陽]}
+  - {id: sui609.hengshan-hunan, name: 衡山郡, zhou: 湘沅, seat: 衡陽, anchors: [新寧, 湘潭, 洡陰]}
+  - {id: sui609.guiyang, name: 桂陽郡, zhou: 湘沅, seat: 郴, anchors: [盧陽, 臨武]}
+  - {id: sui609.lingling, name: 零陵郡, zhou: 湘沅, seat: 零陵, anchors: [馮乘, 營道, 永陽]}
+  - {id: sui609.xiping-lingnan, name: 熙平郡, zhou: 嶺南, seat: 桂陽, anchors: [陽山, 連山]}
+  # 伊吾戍、612 通定鎮與遼東戰事所需的高句麗據點；不計入 190 郡。
+  - {id: sui609.yiwu, name: 伊吾戍, zhou: 西域, seat: 伊吾, frontier: true}
+  - {id: sui609.tongding, name: 遼東郡（通定鎮）, zhou: 遼河, seat: 通定, frontier: true}
+  - {id: sui609.liaodong-city, name: 遼東城, zhou: 遼河, seat: 遼東城, frontier: true}
+  - {id: sui609.pyongyang, name: 平壤城, zhou: 平壤, seat: 平壤, frontier: true}

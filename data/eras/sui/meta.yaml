@@ -1,0 +1,28 @@
+title: 隋歷史地圖
+unit_set: sui609
+start: "581-02"
+end: "618-05"
+status: draft
+referenced_places_only: true
+
+# 主軸從長安改元。江都仍用大業，洛陽同月另改皇泰。
+eras:
+  - {name: 開皇, start: "581-02", year1: 581}
+  - {name: 仁壽, start: "601-01", year1: 601}
+  - {name: 大業, start: "605-01", year1: 605}
+  - {name: 義寧, start: "617-11", year1: 617}
+  - {name: 武德, start: "618-05", year1: 618}
+  - {name: 仁壽, start: "601-01", year1: 601, polity: cn.sui, to: "605-01"}
+  - {name: 大業, start: "605-01", year1: 605, polity: cn.sui, to: "618-04"}
+  - {name: 義寧, start: "617-11", year1: 617, polity: cn.tang, to: "618-05"}
+  - {name: 武德, start: "618-05", year1: 618, polity: cn.tang}
+  - {name: 皇泰, start: "618-05", year1: 618, polity: cn.wang-shichong}
+  - {name: 廣運, start: "586-01", year1: 586, polity: cn.hou-liang, to: "587-10"}
+  - {name: 至德, start: "583-01", year1: 583, polity: cn.chen-south, to: "587-01"}
+  - {name: 禎明, start: "587-01", year1: 587, polity: cn.chen-south, to: "589-02"}
+  - {name: 太平, start: "616-12", year1: 616, polity: cn.lin-shihong}
+  - {name: 丁丑, start: "617-01", year1: 617, polity: cn.dou-jiande}
+  - {name: 天興, start: "617-03", year1: 617, polity: cn.liu-wuzhou}
+  - {name: 永隆, start: "617-03", year1: 617, polity: cn.liang-shidu}
+  - {name: 秦興, start: "617-04", year1: 617, polity: cn.xue-ju}
+  - {name: 鳴鳳, start: "617-10", year1: 617, polity: cn.xiao-xian}
