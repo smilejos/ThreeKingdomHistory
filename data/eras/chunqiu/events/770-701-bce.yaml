@@ -1,0 +1,113 @@
+# 史書月名照錄，確月無載時以約月（~）安排。
+status: draft
+events:
+  - id: cn.-769-pingwang-east
+    type: migration
+    title: 周平王把王都搬到洛邑
+    start: "-769-01"
+    place: cn.wangcheng
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周平王]}
+      - {polity: cn.qin, leaders: [秦襄公]}
+      - {polity: cn.jin-state, leaders: [晉文侯]}
+    kid: 周平王把王都往東搬到洛邑，也就是今天的洛陽一帶。晉、秦等諸侯支持周王，周朝從此進入東周。
+    detail: 《史記·十二諸侯年表》繫周平王元年。確月未載，正月為時間軸起點。清華簡《繫年》第二章的敘事次序有別，東遷年代仍有討論。路線取渭河、桃林與崤山間的東西通道。
+    sources: [史記·周本紀, 史記·秦本紀, 史記·十二諸侯年表, 清華簡·繫年]
+    routes:
+      - {polity: cn.zhou, kind: migration, label: 東遷洛邑, path: [cn.fenghao, cn.taolin, cn.xiao-pass, cn.wangcheng]}
+
+  - id: cn.-766-zheng-east
+    type: migration
+    title: 鄭在東方站穩腳步
+    start: "~-766-06"
+    place: cn.xinzheng-han
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zheng-state, leaders: [鄭武公]}
+    kid: 鄭國在今天的河南一帶立足，逐漸取得附近的城邑，成為周王都東邊的重要諸侯。
+    detail: 《史記·十二諸侯年表》繫鄭武公四年滅虢、鄶，確月未詳。《國語·鄭語》及清華簡《繫年》所載先後有別，著色以先後併入鄭作概略呈現。
+    sources: [史記·十二諸侯年表, 國語·鄭語, 清華簡·繫年]
+
+  - id: cn.-761-qin-qianwei
+    type: migration
+    title: 秦文公在汧渭一帶定居
+    start: "~-761-06"
+    place: cn.qian
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦文公]}
+    kid: 秦文公帶人沿著渭水走，在汧水匯入渭水的一帶建立新據點。秦從這裡繼續向東發展。
+    detail: 《史記·秦本紀》載文公三年東獵，四年到汧渭之會並營邑，取前762年，確月未載。地點取寶雞千河入渭附近，營邑確址未定。
+    sources: [史記·秦本紀, 史記·十二諸侯年表]
+
+  - id: cn.-749-qin-returns-qi
+    type: battle
+    title: 秦文公打敗西戎，拓地到岐山
+    start: "~-749-06"
+    place: cn.qi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦文公]}
+      - {polity: cn.rong-west}
+    winner: cn.qin
+    kid: 秦文公的軍隊向東推進，地盤擴張到岐山一帶。西周留下來的一些居民也歸入秦。
+    detail: 《史記·秦本紀》繫秦文公十六年，未載確月。路線取渭水北岸廊道，起訖控制範圍為概略。
+    sources: [史記·秦本紀]
+    routes:
+      - {polity: cn.qin, kind: march, label: 沿渭水東進, path: [cn.qian, cn.chencang, cn.yong-qin, cn.qi]}
+
+  - id: cn.-744-jin-quwo
+    type: politics
+    title: 晉國把曲沃封給桓叔
+    start: "~-744-06"
+    place: cn.quwo
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [晉昭侯, 曲沃桓叔]}
+    kid: 晉君把曲沃封給叔父。曲沃的地盤和力量越來越大，後來與晉國原來的國君爭位。
+    detail: 《史記·晉世家》繫昭侯元年，月無載。《左傳·桓公二年》追述分封。
+    sources: [史記·晉世家, 左傳·桓公二年]
+
+  - id: cn.-721-zheng-zhengbo
+    type: battle
+    title: 鄭莊公打敗共叔段
+    start: "-721-05"
+    place: cn.jing-zheng
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zheng-state, leaders: [鄭莊公, 公子呂, 共叔段]}
+    winner: cn.zheng-state
+    kid: 共叔段在京邑累積力量，想奪哥哥的國君之位。鄭莊公派人攻京，段退到鄢，最後逃到共。
+    detail: 《春秋》《左傳》繫魯隱公元年五月，周正。《左傳》有京、鄢、共的先後，路線只畫確有地望的京與鄢。
+    sources: [春秋·隱公元年, 左傳·隱公元年]
+    routes:
+      - {polity: cn.zheng-state, kind: march, label: 進攻京邑, path: [cn.xinzheng-han, cn.jing-zheng]}
+      - {polity: cn.zheng-state, kind: retreat, label: 共叔段退鄢, path: [cn.jing-zheng, cn.yanling]}
+
+  - id: cn.-706-xuge
+    type: battle
+    title: 鄭莊公在繻葛打退周王聯軍
+    start: "~-706-09"
+    place: cn.xuge
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zheng-state, leaders: [鄭莊公, 祝聃], team: 1}
+      - {polity: cn.zhou, leaders: [周桓王], team: 2}
+      - {polity: cn.chen-state, team: 2}
+      - {polity: cn.cai-state, team: 2}
+      - {polity: cn.wei-minor, team: 2}
+    winner: cn.zheng-state
+    kid: 周桓王領兵討伐鄭國。鄭軍在繻葛打退聯軍，周王也受了傷。諸侯看見周王已很難用軍隊管住各國。
+    detail: 《左傳·桓公五年》秋記事，《春秋》列於秋段，無確月，周正九月取秋末示意。戰地有長葛東北及原陽等說。
+    sources: [春秋·桓公五年, 左傳·桓公五年]
+    routes:
+      - {polity: cn.zhou, kind: march, label: 周聯軍東進, path: [cn.wangcheng, cn.gong, cn.hulao, cn.xuge]}
+      - {polity: cn.zheng-state, kind: march, label: 迎擊聯軍, path: [cn.xinzheng-han, cn.xuge]}

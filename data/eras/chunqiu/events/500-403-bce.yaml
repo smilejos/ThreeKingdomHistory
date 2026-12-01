@@ -1,0 +1,379 @@
+# 史書月名照錄，確月無載時以約月（~）安排。
+status: draft
+events:
+  - id: cn.-499-jiagu
+    type: politics
+    title: 孔子陪魯君在夾谷會齊
+    start: "~-499-05"
+    place: cn.jiagu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.lu-state, leaders: [魯定公, 孔子]}
+      - {polity: cn.qi-warring, leaders: [齊景公]}
+    kid: 孔子陪魯定公去和齊景公會面。會後，齊把一些先前占去的田地還給魯。
+    detail: 《春秋》《左傳》魯定公十年夏書會夾谷，確月未定，周正，取約五月。經載齊歸鄆、讙、龜陰田。夾谷地望多說，取萊蕪北境。
+    sources: [春秋·定公十年, 左傳·定公十年, 史記·孔子世家]
+
+  - id: cn.-496-confucius-travels
+    type: story
+    title: 孔子離開魯國，周遊列國
+    start: "~-496-06"
+    place: cn.qufu
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.lu-state, leaders: [孔子]}
+      - {polity: cn.wei-minor}
+    kid: 孔子離開魯國，到衛、陳等地拜訪國君，希望有人採用他的治國方法。他也帶著學生一路學習。
+    detail: 離魯確年有前497與前496兩說。依《史記·孔子世家》離魯前後線索，初稿取前497年，月不詳。不採女樂故事定月。各段旅途另依原文次序，不用同一條路線連起所有國家。
+    sources: [史記·孔子世家, 論語·微子]
+
+  - id: cn.-495-zuili
+    type: battle
+    title: 勾踐在檇李打敗吳王闔閭
+    start: "-495-05"
+    place: cn.zuili
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.yue-state, leaders: [越王勾踐]}
+      - {polity: cn.wu-state, leaders: [吳王闔閭]}
+    winner: cn.yue-state
+    kid: 吳軍打進越地，勾踐在檇李迎戰，把吳軍擊退。吳王闔閭負傷，回去後去世。
+    detail: 《春秋》《左傳》魯定公十四年夏五月記越敗吳於檇李，周正。檇李在太湖以南的平原，確地未定。
+    sources: [春秋·定公十四年, 左傳·定公十四年, 史記·吳太伯世家]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 吳軍南下, path: [cn.wu, [120.65, 30.98], cn.zuili]}
+      - {polity: cn.yue-state, kind: march, label: 越軍北迎, path: [cn.shanyin, [120.51, 30.30], cn.zuili]}
+
+  - id: cn.-493-fujiao
+    type: battle
+    title: 夫差在夫椒打敗越軍，越求和
+    start: "~-493-02"
+    place: cn.fujiao
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王夫差]}
+      - {polity: cn.yue-state, leaders: [越王勾踐, 文種]}
+    winner: cn.wu-state
+    kid: 夫差在夫椒打敗越軍。勾踐退守會稽，派人向吳求和，保住自己的國家。
+    detail: 《左傳·哀公元年》春記夫椒敗越和會稽求成，周正，無確月，取約二月。夫椒取太湖馬山說，另有椒山諸說。會稽用紹興山前地帶示意。
+    sources: [左傳·哀公元年, 史記·吳太伯世家, 史記·越王句踐世家]
+    routes:
+      - {polity: cn.wu-state, kind: naval, label: 太湖赴夫椒, path: [cn.wu, [120.35, 31.25], cn.fujiao]}
+      - {polity: cn.yue-state, kind: retreat, label: 向南保會稽, path: [cn.fujiao, [120.33, 31.02], [120.54, 30.65], [120.45, 30.29], cn.shanyin]}
+
+  - id: cn.-492-cai-zhoulai
+    type: migration
+    title: 蔡國搬到州來
+    start: "-492-11"
+    place: cn.zhoulai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.cai-state, leaders: [蔡昭侯]}
+      - {polity: cn.wu-state}
+    kid: 蔡國擔心楚再來進攻，就搬到吳控制的州來。這裡在淮河岸邊，後來叫下蔡。
+    detail: 《春秋》魯哀公二年冬十一月書蔡遷於州來，周正。《左傳》敘蔡昭侯與吳商議遷都。
+    sources: [春秋·哀公二年, 左傳·哀公二年, 史記·管蔡世家]
+    routes:
+      - {polity: cn.cai-state, kind: migration, label: 沿汝淮東遷, path: [cn.shangcai, cn.xin-cai, [116.20, 32.63], cn.zhoulai]}
+
+  - id: cn.-486-song-cao
+    type: siege
+    title: 宋攻滅曹國
+    start: "-486-01"
+    place: cn.taoqiu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.song-state, leaders: [宋景公]}
+      - {polity: cn.cao-state}
+    winner: cn.song-state
+    kid: 宋軍攻入陶丘，帶走曹國國君。曹國的土地從此歸宋。
+    detail: 《春秋》《左傳》魯哀公八年正月記宋公入曹，周正。宋自前一年起攻曹，取入城之月。
+    sources: [春秋·哀公七至八年, 左傳·哀公八年, 史記·管蔡世家]
+    routes:
+      - {polity: cn.song-state, kind: march, label: 沿濟水北進, path: [cn.suiyang, [115.61, 34.74], cn.taoqiu]}
+
+  - id: cn.-485-wu-han-canal
+    type: politics
+    title: 吳築邗城，開水道通江淮
+    start: "~-485-09"
+    place: cn.han-wu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王夫差]}
+    kid: 吳在長江北岸築邗城，開水道把長江和淮河連起來。船可以從江上往北走。
+    detail: 《左傳·哀公九年》在秋段記吳城邗、溝通江淮，確月未記，周正，取約九月。春秋水道線位與後世運河不同。
+    sources: [左傳·哀公九年]
+
+  - id: cn.-483-ailing
+    type: battle
+    title: 吳、魯在艾陵打敗齊軍
+    start: "-483-05"
+    place: cn.ailing
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王夫差], team: 1}
+      - {polity: cn.lu-state, team: 1}
+      - {polity: cn.qi-warring, team: 2}
+    winner: cn.wu-state
+    kid: 夫差與魯合兵攻齊，在艾陵打敗齊軍。吳國這時已能派大軍北上。
+    detail: 《春秋》《左傳》魯哀公十一年五月載艾陵之戰，周正。艾陵確地有異，取萊蕪附近山間盆地，吳軍遠程北上的水陸轉接不畫。
+    sources: [春秋·哀公十一年, 左傳·哀公十一年]
+    routes:
+      - {polity: cn.wu-state, kind: march, label: 魯北赴艾陵, path: [cn.qufu, [117.45, 36.07], cn.ailing]}
+      - {polity: cn.qi-warring, kind: march, label: 齊軍赴艾陵, path: [cn.linzi, [118.01, 36.59], cn.ailing]}
+
+  - id: cn.-483-confucius-returns
+    type: story
+    title: 孔子回到魯國
+    start: "~-483-10"
+    place: cn.qufu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.lu-state, leaders: [孔子, 冉求]}
+    kid: 孔子離開魯國很多年後，終於回到家鄉。學生冉求先在魯國受重用，也幫忙促成孔子回來。
+    detail: 《左傳·哀公十一年》記冉求答季孫後召孔子，周正，未明確月。《史記·孔子世家》有離魯及返魯時間的線索。排在同年艾陵之戰後。
+    sources: [左傳·哀公十一年, 史記·孔子世家]
+
+  - id: cn.-481-huangchi
+    type: alliance
+    title: 夫差到黃池爭盟，越軍趁機攻吳
+    start: "-481-06"
+    end: "-481-07"
+    place: cn.huangchi
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.wu-state, leaders: [吳王夫差]}
+      - {polity: cn.jin-state, leaders: [晉定公]}
+      - {polity: cn.lu-state}
+      - {polity: cn.yue-state, leaders: [越王勾踐]}
+    kid: 夫差帶軍隊北上，在黃池跟晉爭當盟主。勾踐趁吳王不在，出兵攻吳。
+    detail: 《左傳》魯哀公十三年夏記會黃池，六月越伐吳，七月辛丑盟，周正。本條以六月越軍出兵作開場，史書所記盟序有別。黃池地望取封丘西南說。
+    sources: [春秋·哀公十三年, 左傳·哀公十三年, 史記·吳太伯世家]
+    routes:
+      - {polity: cn.yue-state, kind: march, label: 越軍北攻吳, path: [cn.shanyin, cn.zuili, cn.juze, cn.wu]}
+
+  - id: cn.-480-tian-chang
+    type: politics
+    title: 田常取得齊國大權
+    start: "-480-06"
+    place: cn.linzi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [田常, 齊簡公]}
+    kid: 齊國大夫田常除掉齊簡公，改立齊平公。齊君還是原來的姜姓家族，齊國的大權逐漸落到田氏手裡。
+    detail: 《春秋》《左傳》魯哀公十四年六月記齊陳恆弒其君，周正。田氏正式代齊在前386年，留待戰國。
+    sources: [春秋·哀公十四年, 左傳·哀公十四年, 史記·田敬仲完世家]
+
+  - id: cn.-478-confucius-death
+    type: death
+    title: 孔子在魯國去世
+    start: "-478-04"
+    place: cn.qufu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.lu-state, leaders: [孔子]}
+    kid: 孔子在魯國去世。他的學生繼續傳講他的想法，後來的人從《論語》讀到他和學生的問答。
+    detail: 《春秋》《左傳》魯哀公十六年夏四月己丑記孔丘卒，周正。《史記·孔子世家》另作己丑四月。
+    sources: [春秋·哀公十六年, 左傳·哀公十六年, 史記·孔子世家]
+
+  - id: cn.-477-juze
+    type: battle
+    title: 越軍在笠澤打敗吳軍
+    start: "-477-03"
+    place: cn.juze
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.yue-state, leaders: [越王勾踐]}
+      - {polity: cn.wu-state, leaders: [吳王夫差]}
+    winner: cn.yue-state
+    kid: 吳與越在笠澤隔水列隊。越軍在夜裡改變進攻方向，吳軍敗退，越離吳都更近了。
+    detail: 《左傳·哀公十七年》三月記越伐吳及戰於笠澤，周正。笠澤取松陵附近古水道，畫面沿太湖東南低地。
+    sources: [左傳·哀公十七年, 國語·吳語]
+    routes:
+      - {polity: cn.yue-state, kind: march, label: 太湖東南北進, path: [cn.shanyin, cn.zuili, cn.juze]}
+      - {polity: cn.wu-state, kind: march, label: 吳軍南迎, path: [cn.wu, cn.juze]}
+
+  - id: cn.-477-chu-chen-final
+    type: battle
+    title: 楚再次滅陳，陳國從此併入楚
+    start: "-477-07"
+    place: cn.chen-qin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [公孫朝]}
+      - {polity: cn.chen-state}
+    winner: cn.chu-warring
+    kid: 陳復國後又過了幾十年。楚再次派軍攻下陳，陳從此成了楚的土地。
+    detail: 《左傳·哀公十七年》七月己卯記滅陳，周正。《史記·陳杞世家》的楚惠王與陳湣公年數和《左傳》有出入，正文以《左傳》為準。
+    sources: [左傳·哀公十七年, 史記·陳杞世家]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 豫東平原北上, path: [cn.shangcai, [114.66, 33.57], cn.chen-qin]}
+
+  - id: cn.-472-yue-wu
+    type: siege
+    title: 勾踐攻滅吳國
+    start: "-472-11"
+    place: cn.wu
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.yue-state, leaders: [越王勾踐, 范蠡]}
+      - {polity: cn.wu-state, leaders: [吳王夫差]}
+    winner: cn.yue-state
+    kid: 勾踐先保住越國，再慢慢恢復國力。越軍終於攻下吳都，吳國結束，長江下游的許多地方改由越掌握。
+    detail: 《史記·吳太伯世家》繫夫差二十三年十一月並記滅吳。越世家把嘗膽置於返國後。此處沿《史記》所記十一月，吳國紀月的曆制難定，沿用原文月名。越北渡淮後的據點確年有歧說。
+    sources: [史記·吳太伯世家, 史記·越王句踐世家, 國語·越語上]
+    routes:
+      - {polity: cn.yue-state, kind: march, label: 沿太湖東岸入吳, path: [cn.zuili, cn.juze, [120.60, 31.13], cn.wu]}
+
+  - id: cn.-460-qin-dali
+    type: battle
+    title: 秦攻滅大荔戎
+    start: "~-460-06"
+    place: cn.dali
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [秦厲共公]}
+      - {polity: cn.dali-rong}
+    winner: cn.qin
+    kid: 秦軍向東攻大荔戎，拿下洛水一帶的據點，讓秦的勢力更接近黃河。
+    detail: 《史記·秦本紀》厲共公十六年記以兵二萬伐大荔、取其王城，無確月，取年中。地望取大荔附近的河洛之間。
+    sources: [史記·秦本紀]
+    routes:
+      - {polity: cn.qin, kind: march, label: 越洛水東進, path: [cn.zheng-huazhou, [109.87, 34.61], cn.dali]}
+
+  - id: cn.-456-zhao-dai
+    type: battle
+    title: 趙襄子奪取代地
+    start: "~-456-06"
+    place: cn.dai-zhao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.jin-state, leaders: [趙襄子]}
+      - {polity: cn.dai-state}
+    winner: cn.jin-state
+    kid: 趙襄子殺了代王，出兵占領代地。從此趙家掌握了太行山以北的山間盆地。
+    detail: 《史記·趙世家》載趙襄子初年取代，確月未記。趙氏初年的繫年有歧。初稿取前457年。趙當時是晉卿，代地在前453年以前以晉色表示趙氏實控。
+    sources: [史記·趙世家, 史記·晉世家]
+    routes:
+      - {polity: cn.jin-state, kind: march, label: 沿桑乾河赴代, path: [cn.jinyang, [112.63, 38.42], [113.00, 39.06], [113.30, 39.49], [114.17, 39.76], cn.dai-zhao]}
+
+  - id: cn.-454-jinyang-siege
+    type: siege
+    title: 智伯聯合韓、魏圍攻晉陽
+    start: "~-454-06"
+    end: "~-452-05"
+    place: cn.jinyang
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhi-clan, leaders: [智伯], team: 1}
+      - {polity: cn.han-warring, leaders: [韓康子], team: 1}
+      - {polity: cn.wei-warring, leaders: [魏桓子], team: 1}
+      - {polity: cn.zhao-warring, leaders: [趙襄子], team: 2}
+    kid: 晉國幾個大家族爭地。智伯帶韓、魏去圍趙家的晉陽，還引水淹城。趙襄子只好想辦法請韓、魏倒向自己。
+    detail: 《史記·趙世家》有圍晉陽及水灌記載，《國語·晉語九》韋注亦敘三家反擊。圍城起點採前455年約月。各家當時仍是晉卿，版圖先顯示智氏的代表據點。水工位置未詳。
+    sources: [史記·趙世家, 國語·晉語九]
+    routes:
+      - {polity: cn.zhao-warring, kind: retreat, label: 趙氏退守晉陽, path: [cn.xintian, [111.57, 36.24], [111.77, 36.83], [112.06, 37.23], cn.jinyang]}
+      - {polity: cn.zhi-clan, kind: march, label: 沿汾水至晉陽, path: [cn.zhigu, [112.05, 37.25], cn.jinyang]}
+
+  - id: cn.-452-zhi-falls
+    type: battle
+    title: 韓、趙、魏合力打敗智伯
+    start: "~-452-06"
+    place: cn.jinyang
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zhao-warring, leaders: [趙襄子], team: 1}
+      - {polity: cn.han-warring, leaders: [韓康子], team: 1}
+      - {polity: cn.wei-warring, leaders: [魏桓子], team: 1}
+      - {polity: cn.zhi-clan, leaders: [智伯], team: 2}
+    winner: cn.zhao-warring
+    kid: 韓、魏轉而幫趙，三家合力打敗智伯，分掉智氏的地盤。從這時起，地圖上就能看到韓、趙、魏各自掌握的土地。
+    detail: 《史記·周本紀》繫周貞定王十六年，《趙世家》《魏世家》敘三家反攻，無確月。著色示三家對城邑的實控，仍存的晉君及封土見報告。
+    sources: [史記·周本紀, 史記·趙世家, 史記·魏世家, 史記·韓世家, 國語·晉語九]
+    routes:
+      - {polity: cn.zhao-warring, kind: march, label: 出晉陽反擊, path: [cn.jinyang, [112.53, 37.78]]}
+      - {polity: cn.wei-warring, kind: march, label: 魏軍倒戈, path: [[112.55, 37.72], [112.53, 37.78]]}
+
+  - id: cn.-446-chu-cai-final
+    type: battle
+    title: 楚滅蔡國
+    start: "~-446-06"
+    place: cn.zhoulai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.chu-warring, leaders: [楚惠王]}
+      - {polity: cn.cai-state}
+    winner: cn.chu-warring
+    kid: 蔡國搬到州來後又延續了一段時間。楚最後攻下蔡國，州來成了楚的一部分。
+    detail: 《史記·管蔡世家》載侯齊四年楚惠王滅蔡。《六國年表》以楚惠王四十二年合前447年，未載確月。
+    sources: [史記·管蔡世家, 史記·楚世家, 史記·六國年表]
+    routes:
+      - {polity: cn.chu-warring, kind: march, label: 沿淮河北岸, path: [cn.huang, [116.00, 32.52], cn.zhoulai]}
+
+  - id: cn.-413-zhongshan-wugong
+    type: politics
+    title: 中山武公在顧立足
+    start: "~-413-06"
+    place: cn.gu-zhongshan
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhongshan, leaders: [中山武公]}
+    kid: 太行山東邊的中山人在顧立下據點。它的位置就在趙、燕、齊幾個大國之間。
+    detail: 《史記·趙世家》趙獻侯十年見中山武公初立，未記月。年表語句並未明言遷顧。顧地依戰國中山常用地望。
+    sources: [史記·趙世家, 史記·六國年表, 中國歷史地圖集第一冊·趙中山]
+
+  - id: cn.-408-wei-west-river
+    type: battle
+    title: 魏向秦的河西推進
+    start: "~-408-06"
+    place: cn.linjin
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏文侯]}
+      - {polity: cn.qin, leaders: [秦簡公]}
+    winner: cn.wei-warring
+    kid: 魏軍渡過黃河，在河西的臨晉和元里築城。秦和魏此後持續爭奪黃河西岸。
+    detail: 取《史記·六國年表》秦簡公六年魏伐秦築臨晉、元里，並參《魏世家》。確月未載，取年中。路線以蒲津一帶渡河作概略。
+    sources: [史記·秦本紀, 史記·魏世家, 史記·六國年表]
+    routes:
+      - {polity: cn.wei-warring, kind: march, label: 渡河至臨晉, path: [cn.anyi, cn.puyi, [110.35, 34.83], cn.linjin]}
+
+  - id: cn.-407-wei-zhongshan
+    type: battle
+    title: 魏軍出兵中山
+    start: "~-407-06"
+    place: cn.gu-zhongshan
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.wei-warring, leaders: [魏文侯, 魏擊]}
+      - {polity: cn.zhongshan}
+    winner: cn.wei-warring
+    kid: 魏越過別國之間的地帶攻中山。中山一時失去原來的地盤，魏派人留下管理。
+    detail: 《史記·魏世家》載魏文侯伐中山使子擊守之。《六國年表》可據以採前408年常用繫年，確月未詳。版圖取前406年為控制核心的概略時點。行軍借趙地的交涉見《戰國策》，路線取滏口至河北平原示意。
+    sources: [史記·魏世家, 史記·六國年表, 戰國策·魏策一]
+    routes:
+      - {polity: cn.wei-warring, kind: march, label: 經太行滏口, path: [cn.changzi-qin, cn.huguan, [113.74, 36.40], cn.handan, cn.shiyi, cn.gu-zhongshan]}

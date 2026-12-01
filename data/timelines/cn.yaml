@@ -7,7 +7,8 @@ periods:
   - {id: xia, name: 夏, start: "~-2069", end: "~-1599"}
   - {id: shang, name: 商, start: "~-1599", end: "-1045"}
   - {id: xi-zhou, name: 西周, start: "-1045", end: "-770"}
-  - {id: chunqiu-zhanguo, name: 春秋戰國, start: "-769", end: "-220"}
+  - {id: chunqiu, name: 春秋, start: "-769", end: "-402", era: chunqiu}
+  - {id: zhanguo, name: 戰國, start: "-402", end: "-220"}
   - {id: qin, name: 秦, start: "-220", end: "-206", era: qin}
   - {id: xi-han, name: 西漢, start: "-201", end: "8", note: 含新朝, era: xi-han}
   - {id: dong-han, name: 東漢, start: "25", end: "220", note: 含三國, era: dong-han}
