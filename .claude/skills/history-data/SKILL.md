@@ -88,6 +88,7 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 | `kind` | `capital` 都城、`city` 城池、`pass` 關隘、`ford` 渡口、`fort` 要塞、`battlefield` 古戰場、`hometown` 人物故鄉 |
 | `tier` | 1＝全圖都看得到（都城、州級大城、名關，**整個時代不超過 25 個**）；2＝放大一級；3＝只在事件發生時或很近才顯示 |
 | `exists` | 只在特定時期存在的（潼關建於東漢末、城池被廢）要寫 |
+| （自動） | 不必為「何時開始標示」手寫 `exists`：`battlefield`、`fort`、`hometown` 從第一次被事件（地點或路線）或勢力據點引用時才畫；`capital` 在第一次當勢力據點（`capitals`）前畫成一般城池、不顯示 `kid`。沒被任何資料引用的地點照常顯示 |
 | `aliases` | 異名、後來的名字（許 → 許昌） |
 | `kid` | 選填，一句話告訴小朋友這裡為什麼重要 |
 

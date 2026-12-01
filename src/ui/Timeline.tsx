@@ -3,6 +3,9 @@ import type { Data, EventC } from '../lib/state';
 import { eraLabel, monthLabel, westernLabel } from '../lib/time';
 import { makeScale, makeTicks } from './timeScale';
 
+/** 兩側壓縮區事件點的最小間距（px）：重大事件點縮小後約 9px 寬 */
+const CTX_GAP = 10;
+
 type Props = {
   data: Data;
   t: number;
@@ -67,6 +70,22 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
   const ticks = makeTicks(scale, start, end, width);
   const split = scale.segs.length > 1;
 
+  // 兩側壓縮區的事件點會疊在一起，點下去常常選到旁邊的事件：
+  // 依重要度（同級取較早）保留，與已保留的點太近的就不畫，讓每個看得到的點都點得到自己
+  const isCtx = (e: EventC) => split && (e.t0 < scale.f0 || e.t0 > scale.f1);
+  const ctxShown = new Set<string>();
+  if (split) {
+    const xs: number[] = [];
+    const cands = data.events.filter((e) => isCtx(e) && e.importance <= 2)
+      .sort((a, b) => a.importance - b.importance || a.t0 - b.t0);
+    for (const e of cands) {
+      const x = scale.x(e.t0 + 0.5) * width;
+      if (xs.some((q) => Math.abs(q - x) < CTX_GAP)) continue;
+      xs.push(x);
+      ctxShown.add(e.id);
+    }
+  }
+
   return (
     <div className="timeline">
       <div className="tl-controls">
@@ -106,8 +125,8 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
             </div>
           ))}
           {data.events.map((e) => {
-            const ctx = split && (e.t0 < scale.f0 || e.t0 > scale.f1);
-            if (ctx && e.importance > 2) return null;
+            const ctx = isCtx(e);
+            if (ctx && !ctxShown.has(e.id)) return null;
             return (
               <button key={e.id} className={`tl-dot imp-${e.importance} ${t >= e.t0 ? 'past' : ''}${ctx ? ' ctx' : ''}`}
                 style={{ left: `${pct(e.t0 + 0.5)}%`, background: polityColor.get(e.sides[0]?.polity ?? '') ?? '#999' }}

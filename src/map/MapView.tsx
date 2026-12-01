@@ -35,6 +35,8 @@ const up = (g: { properties?: unknown }) => g.properties as UnitProps;
 
 const isFight = (e: EventC) => e.type === 'battle' || e.type === 'siege';
 const MARGIN = { top: 74, right: 24, bottom: 176, left: 24 };
+/** 因某段史事才有名的地點：第一次被事件或勢力引用之前不畫 */
+const LATE_KINDS = new Set(['battlefield', 'fort', 'hometown']);
 
 export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight }: Props) {
   const svgRef = useRef<SVGSVGElement>(null);
@@ -95,6 +97,27 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const owners = useMemo(() => ownershipAt(data, t), [okey, data]);
   const polityById = useMemo(() => new Map(data.polities.map((p) => [p.id, p])), [data]);
   const placeById = useMemo(() => new Map(data.places.map((p) => [p.id, p])), [data]);
+  // 地點第一次在史實資料中登場的時刻（事件地點、路線經過、勢力據點）。
+  // 古戰場、要塞、人物故鄉在登場前不畫，都城在第一次當都城前畫成一般城池，
+  // 免得時間軸往前延伸時（例如東漢初年）就看到官渡、赤壁、許都。
+  // 沒有被任何資料引用的地點不受影響（照常顯示）。
+  const { placeSince, capitalSince } = useMemo(() => {
+    const placeSince = new Map<string, number>(), capitalSince = new Map<string, number>();
+    const see = (m: Map<string, number>, id: string, t0: number) => { if (!(m.get(id)! <= t0)) m.set(id, t0); };
+    for (const e of data.events) {
+      const t0 = eventWindow(e).t0;
+      see(placeSince, e.place, t0);
+      e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && see(placeSince, w, t0)));
+    }
+    for (const p of data.polities) p.capitalsT.forEach((c) => { see(placeSince, c.place, c.t0); see(capitalSince, c.place, c.t0); });
+    return { placeSince, capitalSince };
+  }, [data]);
+  /** 時刻 t 時這個地點要怎麼畫：null＝還沒登場；capital 在當上都城前降為 city */
+  const placeKindAt = (p: Data['places'][number], t: number): Data['places'][number]['kind'] | null => {
+    if (LATE_KINDS.has(p.kind) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
+    if (p.kind === 'capital' && t < (capitalSince.get(p.id) ?? -Infinity)) return 'city';
+    return p.kind;
+  };
 
   const ownerKeyOf = (o: Owner | undefined) => (o === null || o === undefined ? '∅' : Array.isArray(o) ? o.slice().sort().join('+') : o);
   const factionBorder = useMemo(() => path(mesh(geo.units, unitsObj, (a, b) => {
@@ -217,23 +240,25 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     type R = [number, number, number, number];
     const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
     const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
-    const prio = (p: Data['places'][number]) => (activePlaceIds.has(p.id) ? 0 : p.kind === 'capital' ? 0.5 : p.tier);
     const list = data.places
       .filter((p) => placeVisible(p.tier, p.id) && (!p.exists?.from || t >= toMonth(p.exists.from)))
-      .sort((a, b) => prio(a) - prio(b));
-    const places: { p: Data['places'][number]; x: number; y: number; sz: number; label: boolean }[] = [];
-    for (const p of list) {
+      .map((p) => ({ p, kind: placeKindAt(p, t) }))
+      .filter((x): x is { p: Data['places'][number]; kind: NonNullable<typeof x.kind> } => x.kind !== null)
+      .map((x) => ({ ...x, prio: activePlaceIds.has(x.p.id) ? 0 : x.kind === 'capital' ? 0.5 : x.p.tier }))
+      .sort((a, b) => a.prio - b.prio);
+    const places: { p: Data['places'][number]; kind: string; x: number; y: number; sz: number; label: boolean }[] = [];
+    for (const { p, kind } of list) {
       const [x, y] = S(p.coord);
-      const sz = p.kind === 'capital' ? 24 : p.tier === 1 ? 20 : 16;
+      const sz = kind === 'capital' ? 24 : p.tier === 1 ? 20 : 16;
       const icon: R = [x - sz / 2, y - sz / 2, x + sz / 2, y + sz / 2];
-      const fs = p.tier === 1 || p.kind === 'capital' ? 15 : 12;
+      const fs = p.tier === 1 || kind === 'capital' ? 15 : 12;
       const lbl: R = [x + sz / 2 + 2, y - fs * 0.7, x + sz / 2 + 4 + p.name.length * fs, y + fs * 0.45];
       const active = activePlaceIds.has(p.id);
       if (!active && hit(icon)) continue;
       const label = active || !hit(lbl);
       rects.push(icon);
       if (label) rects.push(lbl);
-      places.push({ p, x, y, sz, label });
+      places.push({ p, kind, x, y, sz, label });
     }
     const units: { id: string; name: string; x: number; y: number }[] = [];
     if (k >= 3.2) for (const u of unitPaths) {
@@ -298,13 +323,14 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
         </g>
 
         <g className="places">
-          {layout.places.map(({ p, x, y, sz, label }) => {
-            const icon = p.kind === 'mountain' ? 'i-mountain' : `i-${p.kind}`;
+          {layout.places.map(({ p, kind, x, y, sz, label }) => {
+            const icon = `i-${kind}`;
             return (
-              <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${p.kind}`}>
+              <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${kind}`}>
                 <use href={`#${icon}`} x={-sz / 2} y={-sz / 2} width={sz} height={sz} filter="url(#soft-shadow)" />
                 {label && <text x={sz / 2 + 3} y={4} className={`lbl-place tier-${p.tier}`}>{p.name}</text>}
-                {p.kid && <title>{`${p.name}：${p.kid}`}</title>}
+                {/* 都城在當上都城前，說明（例如「曹操把皇帝接來這裡」）還沒發生，不顯示 */}
+                {p.kid && kind === p.kind && <title>{`${p.name}：${p.kid}`}</title>}
               </g>
             );
           })}
