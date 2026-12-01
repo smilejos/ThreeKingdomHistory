@@ -71,7 +71,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
   }, [t, dragT]);
   const center = dragT ?? animC ?? t;
   shownC.current = center;
-  const scale = makeScale(start, end, center);
+  const scale = makeScale(start, end, center, data.meta.mode === 'archaeology');
   const pct = (m: number) => scale.x(m) * 100;
 
   const seekFromEvent = (clientX: number) => {

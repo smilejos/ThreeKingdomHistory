@@ -1,0 +1,16 @@
+polities:
+  - id: cn.shang
+    name: 商
+    flag: 商
+    color: "#B2553F"
+    kind: court
+    active: {from: "-1599-01"}
+    leaders:
+      - {name: 商湯, from: "-1599-01"}
+      - {name: 盤庚, from: "~-1299-01"}
+      - {name: 武丁, from: "~-1249-01"}
+      - {name: 帝辛（紂）, from: "~-1074-01"}
+    capitals:
+      - {place: cn.yinxu-site, from: "~-1299-01"}
+    kid: 商朝留下了甲骨文，是目前有當時文字證明的最早朝代。
+    sources: [史記·殷本紀, 殷墟甲骨文]

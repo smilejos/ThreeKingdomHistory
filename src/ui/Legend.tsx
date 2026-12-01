@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ownershipAt, ownershipKey, identityAt, leaderAt, type Data } from '../lib/state';
+import { EVIDENCE, type Evidence } from './evidence';
 
 export function Legend({ data, t, highlight, onHighlight }: {
   data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void;
@@ -18,6 +19,30 @@ export function Legend({ data, t, highlight, onHighlight }: {
       .map((p) => ({ p, n: count.get(p.id) ?? 0 }))
       .sort((a, b) => (a.p.kind === 'local' ? 1 : 0) - (b.p.kind === 'local' ? 1 : 0) || b.n - a.n);
   }, [key, data, Math.floor(t)]);
+
+  if (data.meta.mode === 'archaeology') {
+    const cultures = (data.cultures ?? []).filter((c) => t >= c.t0 && t < c.t1);
+    return (
+      <div className={`legend ${open ? '' : 'closed'}`}>
+        <button className="legend-head" onClick={() => setOpen(!open)}>考古文化 {open ? '▴' : '▾'}</button>
+        {open && (
+          <ul>
+            {cultures.map((c) => (
+              <li key={c.id} title={c.kid}>
+                <span className="lg-flag lg-glow" style={{ background: c.color }} />
+                <span className="lg-name">{c.name}{c.link && <small>{c.link}</small>}</span>
+              </li>
+            ))}
+            {!cultures.length && <li className="lg-none"><span className="lg-name">這段時間還沒有找到大型遺址</span></li>}
+            <li className="lg-sep">我們怎麼知道？</li>
+            {(Object.keys(EVIDENCE) as Evidence[]).map((ev) => (
+              <li key={ev} title={EVIDENCE[ev].hint}><span className={`ev ev-${ev}`}>{EVIDENCE[ev].label}</span></li>
+            ))}
+          </ul>
+        )}
+      </div>
+    );
+  }
 
   return (
     <div className={`legend ${open ? '' : 'closed'}`}>

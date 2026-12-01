@@ -14,7 +14,7 @@ import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { z } from 'zod';
 import {
-  Place, Polity, TerritoryChange, Event, Era, Track, Region, Civilization, Period, toT, toYear,
+  Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, toT, toYear,
   type CompiledData, type PlaceT, type WorldData,
 } from '../src/data/schema';
 import { unitSetMap } from './unit-sets';
@@ -80,6 +80,8 @@ type EraMeta = {
   referenced_places_only?: boolean;
   /** 這個日期以前的年代都是推估：畫面只顯示「約 西元前 X 年」，不顯示月份與紀年（例如西周共和元年以前） */
   approx_until?: string;
+  /** archaeology：上古時代，地圖不畫郡格版圖，改畫考古學文化光暈與遺址（cultures.yaml） */
+  mode?: 'archaeology';
   /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
   parts?: string[];
 };
@@ -91,6 +93,7 @@ type EraSource = {
   territory: unknown[];
   events: { file: string; items: unknown[] }[];
   tracks: unknown[];
+  cultures: unknown[];
 };
 type RawSpan = { from: string; to?: string; [k: string]: unknown };
 type RawPolity = {
@@ -111,6 +114,7 @@ function readEraSource(dir: string): EraSource {
     territory: list(`${dir}/territory.yaml`, 'changes'),
     events: files(`${dir}/events`).map((f) => ({ file: f, items: (load(f) as { events: unknown[] }).events })),
     tracks: list(`${dir}/tracks.yaml`, 'tracks'),
+    cultures: list(`${dir}/cultures.yaml`, 'cultures'),
   };
 }
 
@@ -193,6 +197,7 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
     territory: parts.flatMap((p) => p.territory),
     events: parts.flatMap((p) => p.events),
     tracks: parts.flatMap((p) => p.tracks),
+    cultures: parts.flatMap((p) => p.cultures),
   };
 }
 
@@ -212,6 +217,9 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   const territory = parseList(TerritoryChange, src.territory, `${src.label}territory.yaml`);
   const events = src.events.flatMap(({ file, items }) => parseList(Event, items, file));
   const tracks = parseList(Track, src.tracks, `${src.label}tracks.yaml`);
+  const cultures = parseList(Culture, src.cultures, `${src.label}cultures.yaml`);
+  const archaeology = meta.mode === 'archaeology';
+  if (meta.mode !== undefined && !archaeology) errors.push(`${eraId}: meta.mode 只能是 archaeology`);
 
   dupCheck(polities.map((p) => p.id), 'polity');
   dupCheck(events.map((e) => e.id), 'event');
@@ -261,7 +269,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   // 每個郡在時間軸起點都要有歸屬
   const firstT = new Map<string, number>();
   for (const c of territoryOut) if (!firstT.has(c.unit)) firstT.set(c.unit, c.t);
-  for (const u of unitsDoc.units) {
+  if (!archaeology) for (const u of unitsDoc.units) {
     const f = firstT.get(u.id);
     if (f === undefined || f > T0) errors.push(`郡 ${u.name}（${u.id}）在 ${meta.start} 沒有初始歸屬`);
   }
@@ -343,7 +351,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   eventsOut.forEach((e) => { used.add(e.place); e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && used.add(w))); });
   politiesOut.forEach((p) => p.capitals.forEach((c) => used.add(c.place)));
   tracksOut.forEach((t) => t.points.forEach((p) => used.add(p.place)));
-  const placesOut = allPlaces.filter((p) => used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
+  // 上古時代：考古遺址依 exists 自己出現，不必被事件引用
+  const placesOut = allPlaces.filter((p) => used.has(p.id) || (archaeology && p.kind === 'site') || (!meta.referenced_places_only && p.tier <= 2 && p.kind !== 'site'));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
   let map: CompiledData['meta']['map'] = { parallels: [25, 45], center: 112, view: [101, 22.5, 124.5, 41.5] };
@@ -353,13 +362,14 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
     territory: territoryOut,
     events: eventsOut,
     tracks: tracksOut,
+    ...(cultures.length ? { cultures: cultures.map((c) => ({ ...c, t0: safeT(c.from, c.id, T0), t1: safeT(c.to, c.id, T1) })) } : {}),
   };
 
   const st = { draft: 0, reviewed: 0 };

@@ -496,3 +496,15 @@ places:
   - {id: cn.xiping-seat, name: 西平, kind: city, coord: [101.78, 36.62], tier: 3, modern: "青海西寧市城中湟水南岸古西平郡治一帶", conf: medium, status: draft}
   - {id: cn.zhangye-seat, name: 張掖, kind: city, coord: [100.43, 38.94], tier: 3, modern: "甘肅張掖甘州一帶，後涼、北涼的張掖郡治", conf: medium, status: draft}
   - {id: cn.xianglin, name: 象林, kind: city, coord: [108.09, 15.80], tier: 3, modern: "越南廣南秋盆河谷的林邑北部活動區，象林故縣及早期王都待考", conf: low, status: draft}
+
+  # ── 夏商（上古時代，考古遺址；雛形樣本）──
+  - {id: cn.taosi, name: 陶寺遺址, kind: site, coord: [111.49, 35.88], tier: 2, modern: 山西臨汾襄汾縣陶寺村, exists: {from: "-2299", to: "-1899"}, kid: 一座很大的古城，還發現可能用來觀察日出、定季節的建築。, conf: high, status: draft}
+  - {id: cn.shimao, name: 石峁遺址, kind: site, coord: [110.29, 38.48], tier: 2, modern: 陝西榆林神木市石峁村, exists: {from: "-2299", to: "-1799"}, kid: 用石頭砌成的大城，城牆上還刻著石雕。, conf: high, status: draft}
+  - {id: cn.wangchenggang, name: 王城崗遺址, kind: site, coord: [113.13, 34.40], tier: 2, modern: 河南登封告成鎮, exists: {from: "-2199", to: "-1899"}, kid: 有人認為這裡和傳說中大禹的都城「陽城」有關，還沒有定論。, conf: high, status: draft}
+  - {id: cn.erlitou, name: 二里頭遺址, kind: site, coord: [112.69, 34.69], tier: 2, modern: 河南洛陽偃師區二里頭村, exists: {from: "-1749", to: "-1519"}, kid: 一座有宮殿、大路和青銅作坊的大都邑，可能和夏朝有關。, conf: high, status: draft}
+  - {id: cn.yanshi-shangcheng, name: 偃師商城, kind: site, coord: [112.80, 34.71], tier: 2, modern: 河南洛陽偃師區塔莊一帶, exists: {from: "-1599", to: "-1399"}, kid: 商朝前期的城，離二里頭只有幾公里。, conf: high, status: draft}
+  - {id: cn.zhengzhou-shangcheng, name: 鄭州商城, kind: site, coord: [113.68, 34.76], tier: 2, modern: 河南鄭州管城區, exists: {from: "-1599", to: "-1399"}, kid: 商朝前期的大城，城牆到今天還看得到一段。, conf: high, status: draft}
+  - {id: cn.panlongcheng, name: 盤龍城, kind: site, coord: [114.27, 30.70], tier: 2, modern: 湖北武漢黃陂區, exists: {from: "-1549", to: "-1299"}, kid: 商朝在長江邊的據點，出土的青銅器和中原很像。, conf: high, status: draft}
+  - {id: cn.yinxu-site, name: 殷墟, kind: site, coord: [114.31, 36.13], tier: 2, modern: 河南安陽小屯村一帶, exists: {from: "-1299"}, kid: 商朝後期的都城，甲骨文就是在這裡挖到的。, conf: high, status: draft}
+  - {id: cn.sanxingdui, name: 三星堆, kind: site, coord: [104.20, 30.99], tier: 2, modern: 四川廣漢市南興鎮, exists: {from: "-1699", to: "-1149"}, kid: 挖出青銅大面具和神樹，是和商同時期、但很不一樣的文化。, conf: high, status: draft}
+  - {id: cn.wucheng, name: 吳城遺址, kind: site, coord: [115.37, 27.97], tier: 2, modern: 江西樟樹市吳城鄉, exists: {from: "-1499", to: "-1099"}, kid: 江西的古城，陶器上有刻劃的符號。, conf: high, status: draft}

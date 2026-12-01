@@ -1,0 +1,17 @@
+# 夏商（上古時代）只用作底圖與地形範圍：mode: archaeology 的時代不畫郡格，
+# 這裡的幾個大區只是讓建置工具能產生底圖，不代表當時的政區。
+unit_set: xiashang
+map:
+  projection: {parallels: [24, 42], center: 112}
+  units_bbox: [100, 22, 126, 43.5]
+  units_lat: 34
+  base_bbox: [83, 13, 143, 52]
+  relief_bbox: [83, 13, 143, 52]
+  view: [102, 25, 123, 41]
+units:
+  - {id: xiashang.zhongyuan, name: 中原, zhou: 中原, seat: 二里頭}
+  - {id: xiashang.guanzhong, name: 關中, zhou: 關中, seat: 周原}
+  - {id: xiashang.haidai, name: 海岱, zhou: 海岱, seat: 臨淄}
+  - {id: xiashang.jianghan, name: 江漢, zhou: 江漢, seat: 盤龍城}
+  - {id: xiashang.bashu, name: 巴蜀, zhou: 巴蜀, seat: 三星堆}
+  - {id: xiashang.hebei, name: 河北, zhou: 河北, seat: 殷墟}

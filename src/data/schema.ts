@@ -16,7 +16,7 @@ export const Place = z.object({
   id: Id,
   name: z.string(),
   aliases: z.array(z.string()).default([]),
-  kind: z.enum(['capital', 'city', 'pass', 'ford', 'fort', 'battlefield', 'mountain', 'hometown']),
+  kind: z.enum(['capital', 'city', 'pass', 'ford', 'fort', 'battlefield', 'mountain', 'hometown', 'site']),
   coord: Coord,
   /** 1 = 一直顯示；2 = 放大一級；3 = 只在事件或近距離時顯示 */
   tier: z.number().int().min(1).max(3),
@@ -82,6 +82,27 @@ export const Event = z.object({
   /** 進階補充（家長、老師） */
   detail: z.string().optional(),
   routes: z.array(Route).default([]),
+  /** 我們怎麼知道這件事：傳說／後世史書記載／當時的文字（甲骨文、銘文）／考古發現。上古時代必填，其他時代選填 */
+  evidence: z.array(z.enum(['legend', 'record', 'inscription', 'archaeology'])).optional(),
+  sources: Sources,
+  status: Status.default('draft'),
+});
+
+/** 考古學文化：地圖上以淡色光暈表示大致分布範圍（不是國界） */
+export const Culture = z.object({
+  id: Id,
+  name: z.string(),
+  color: z.string().regex(/^#[0-9A-Fa-f]{6}$/),
+  from: DateStr,
+  to: DateStr,
+  /** 光暈中心與半徑（經緯度），angle 為順時針旋轉角度 */
+  at: Coord,
+  rx: z.number().positive(),
+  ry: z.number().positive(),
+  angle: z.number().default(0),
+  kid: z.string().max(120),
+  /** 和史書中的朝代有什麼關係（例如「可能是夏」），沒有就省略 */
+  link: z.string().optional(),
   sources: Sources,
   status: Status.default('draft'),
 });
@@ -126,6 +147,7 @@ export type PlaceT = z.infer<typeof Place>;
 export type PolityT = z.infer<typeof Polity>;
 export type TerritoryChangeT = z.infer<typeof TerritoryChange>;
 export type EventT = z.infer<typeof Event>;
+export type CultureT = z.infer<typeof Culture>;
 export type RouteT = z.infer<typeof Route>;
 export type EraT = z.infer<typeof Era>;
 export type TrackT = z.infer<typeof Track>;
@@ -160,7 +182,7 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 export type CompiledData = {
   /** detail：顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；版圖變更不受影響 */
   /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
-  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; generated: string };
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
@@ -169,6 +191,8 @@ export type CompiledData = {
   events: (EventT & { t0: number; t1: number; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
   tracks: (TrackT & { t1?: number; pointsT: { t: number; place: string }[] })[];
   decor: Decor;
+  /** 考古學文化光暈（上古時代） */
+  cultures?: (z.infer<typeof Culture> & { t0: number; t1: number })[];
 };
 
 type LL = [number, number];

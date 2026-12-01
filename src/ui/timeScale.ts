@@ -21,10 +21,11 @@ export type TimeScale = {
 
 const clamp = (v: number, a: number, b: number) => Math.max(a, Math.min(b, v));
 
-export function makeScale(start: number, end: number, t: number): TimeScale {
+/** linear：不分段、整條等比例（上古時代年代只能推估，不放大單一年份） */
+export function makeScale(start: number, end: number, t: number, linear = false): TimeScale {
   let segs: Seg[];
   let f0 = start, f1 = end;
-  if (end - start <= FOCUS_MONTHS * 2) {
+  if (linear || end - start <= FOCUS_MONTHS * 2) {
     // 時間軸本身就短，不需要分段
     segs = [{ m0: start, m1: end, p0: 0, p1: 1 }];
   } else {
@@ -73,8 +74,9 @@ export function makeTicks(scale: TimeScale, start: number, end: number, widthPx:
   } else {
     // 時間軸短、不分段：照總長挑刻度間隔
     const span = y1 - y0;
-    const step = span <= 25 ? 2 : span <= 60 ? 5 : 10;
-    for (let y = Math.ceil(y0 / step) * step; y <= y1; y += step) add(y, 1);
+    const step = span <= 25 ? 2 : span <= 60 ? 5 : span <= 150 ? 10 : span <= 400 ? 50 : 100;
+    // 西元前以畫面上的年數取整（天文紀年 -1699 顯示為「前1700」）
+    for (let y = y0; y <= y1; y++) if ((y > 0 ? y : 1 - y) % step === 0) add(y, 1);
   }
   const placed: number[] = [];
   const ticks = [...cand.entries()]

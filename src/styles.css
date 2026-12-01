@@ -218,3 +218,17 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .period.ready:hover { background: #3A2F22; transform: scale(1.03); }
 .period.soon { opacity: .62; filter: saturate(.25); }
 .period.soon .pd-name { color: var(--on-dark-soft); }
+
+/* ── 上古時代：考古文化與證據標記 ── */
+.lbl-culture { font: 900 22px var(--font-title); letter-spacing: 4px; text-anchor: middle; paint-order: stroke; stroke: rgba(251,243,220,.75); stroke-width: 4px; }
+.lg-glow { border-radius: 50%; filter: blur(.5px); box-shadow: 0 0 6px 2px rgba(251,243,220,.35); }
+.lg-name small { display: block; font-size: 12px; opacity: .75; }
+.legend li.lg-sep { margin-top: 6px; padding-top: 8px; border-top: 1px solid rgba(201,164,92,.45); font: 700 13px var(--font-title); color: var(--gold-2); letter-spacing: 2px; }
+.card-evidence { display: flex; flex-wrap: wrap; gap: 6px; margin: 2px 0 10px; }
+.ev { display: inline-block; padding: 2px 9px; border-radius: 10px; font: 700 13px var(--font-title); letter-spacing: 1px; border: 1.5px solid; cursor: help; }
+.ev-legend { color: #7A4E9C; border-color: #A982C6; background: rgba(169,130,198,.16); }
+.ev-record { color: #8A5A22; border-color: #C79A5A; background: rgba(199,154,90,.16); }
+.ev-inscription { color: #A23B2E; border-color: #D1786A; background: rgba(209,120,106,.14); }
+.ev-archaeology { color: #3E6B3A; border-color: #7FA978; background: rgba(127,169,120,.18); }
+.legend .ev-legend { color: #D9BDF0; } .legend .ev-record { color: #F0C98C; } .legend .ev-inscription { color: #F2A99C; } .legend .ev-archaeology { color: #B8DDB0; }
+.place-site text { font-weight: 700; }

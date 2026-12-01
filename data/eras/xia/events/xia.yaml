@@ -1,0 +1,73 @@
+events:
+  - id: cn.xia-yu-flood
+    type: story
+    title: 大禹治水，傳說中夏朝開始
+    start: "~-2069-01"
+    place: cn.wangchenggang
+    importance: 1
+    sides: [{polity: cn.xia, leaders: [禹]}]
+    kid: 傳說洪水到處氾濫，大禹帶大家疏通河道，花了十三年治好水患。這個故事流傳了幾千年，但目前還沒有找到當時的證據。
+    detail: 《史記·夏本紀》《尚書·禹貢》記載大禹治水，寫成時離夏朝已經一千多年。夏商周斷代工程把夏朝開始定在約前 2070 年，是推估。
+    evidence: [legend, record]
+    sources: [史記·夏本紀, 尚書·禹貢]
+  - id: cn.xia-taosi-observatory
+    type: story
+    title: 陶寺古城的「觀象台」
+    start: "~-2049-01"
+    place: cn.taosi
+    importance: 2
+    kid: 山西陶寺挖到一座很大的古城，還有一圈排列整齊的夯土柱，可能是用來看日出、決定節氣的地方。
+    detail: 陶寺遺址年代約前 2300–前 1900 年。有學者認為和傳說中的堯都平陽有關，但沒有文字可以證明。
+    evidence: [archaeology]
+    sources: [陶寺遺址發掘報告]
+  - id: cn.xia-qi-succession
+    type: succession
+    title: 啟接替禹，改成父親傳給兒子
+    start: "~-1979-01"
+    place: cn.wangchenggang
+    importance: 1
+    sides: [{polity: cn.xia, leaders: [啟]}]
+    kid: 傳說禹去世後，兒子啟接下領袖的位子。從這時候起，王位改成在一家人裡傳下去。
+    detail: 《史記·夏本紀》的說法。古本《竹書紀年》另有啟和益爭位的記載。
+    evidence: [legend, record]
+    sources: [史記·夏本紀, 竹書紀年]
+  - id: cn.xia-shimao
+    type: story
+    title: 石峁的石頭大城
+    start: "~-1999-01"
+    place: cn.shimao
+    importance: 2
+    kid: 陝北的石峁有一座用石頭砌成的大城，城門旁還有刻著人臉的石雕。史書完全沒有提到它。
+    evidence: [archaeology]
+    sources: [石峁遺址發掘報告]
+  - id: cn.xia-erlitou-palace
+    type: story
+    title: 二里頭出現宮殿和大路
+    start: "~-1699-01"
+    place: cn.erlitou
+    importance: 1
+    kid: 洛陽附近的二里頭有大型宮殿、筆直的大路和做青銅器的作坊，是當時最大的都邑。很多學者認為它可能是夏朝的都城。
+    detail: 二里頭沒有發現文字，所以無法直接證明它就是夏。也有學者認為它是早商。
+    evidence: [archaeology]
+    sources: [二里頭遺址發掘報告]
+  - id: cn.xia-erlitou-bronze
+    type: story
+    title: 二里頭鑄出青銅爵
+    start: "~-1649-01"
+    place: cn.erlitou
+    importance: 2
+    kid: 二里頭的工匠用陶範鑄出青銅酒器「爵」，是中國目前發現最早的一批青銅禮器。
+    evidence: [archaeology]
+    sources: [二里頭遺址發掘報告]
+  - id: cn.xia-mingtiao
+    type: battle
+    title: 商湯在鳴條打敗夏桀
+    start: "~-1599-01"
+    place: cn.erlitou
+    importance: 1
+    sides: [{polity: cn.shang, leaders: [湯, 伊尹]}, {polity: cn.xia, leaders: [桀]}]
+    winner: cn.shang
+    kid: 史書說夏朝最後一位王桀不愛護百姓，商族的領袖湯起兵，在鳴條打敗桀，夏朝結束。
+    detail: 鳴條在哪裡有不同說法。這段記載來自《史記·殷本紀》，目前沒有當時的文字記錄。
+    evidence: [record]
+    sources: [史記·殷本紀]

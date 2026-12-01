@@ -4,8 +4,8 @@
 #   era：可進入的時間軸（data/eras/<era>）；沒有 era 的朝代顯示「製作中」
 #   from：進入時從哪個月開始播（省略 = 該時間軸的起點）
 periods:
-  - {id: xia, name: 夏, start: "~-2069", end: "~-1599"}
-  - {id: shang, name: 商, start: "~-1599", end: "-1045"}
+  - {id: xia, name: 夏, start: "~-2069", end: "~-1599", era: xia}
+  - {id: shang, name: 商, start: "~-1599", end: "-1045", era: shang}
   - {id: xi-zhou, name: 西周, start: "-1045", end: "-770"}
   - {id: chunqiu, name: 春秋, start: "-769", end: "-402", era: chunqiu}
   - {id: zhanguo, name: 戰國, start: "-402", end: "-220", era: zhanguo}

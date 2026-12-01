@@ -84,8 +84,10 @@ export function pace(data: Data, t: number) {
   if (rate < 1 || focusEvent(data, t)) return rate;
 
   // gap：距離下一個錨點幾個月；lead：提前幾個月回到正常速度
-  const ramp = (gap: number, lead: number) => Math.max(1, Math.min(FAST_MAX, 1 + (gap - lead) / 4));
-  let fast = FAST_MAX;
+  // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年
+  const max = data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
+  const ramp = (gap: number, lead: number) => Math.max(1, Math.min(max, 1 + (gap - lead) / 4));
+  let fast = max;
   const nextEvent = data.events.find((e) => e.t0 > t);
   if (nextEvent) fast = Math.min(fast, ramp(nextEvent.t0 - t, 6));
   const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);

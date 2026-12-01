@@ -45,6 +45,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const [hover, setHover] = useState<{ x: number; y: number; unit: UnitProps } | null>(null);
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
   const autoMove = useRef(false);
+  const archaeology = data.meta.mode === 'archaeology';
 
   useEffect(() => {
     const onResize = () => setSize({ w: window.innerWidth, h: window.innerHeight });
@@ -84,6 +85,22 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     riversMinor: path({ type: 'FeatureCollection', features: base.rivers.features.filter((f) => f.properties.rank > 1) }) ?? '',
     unitMesh: path(mesh(geo.units, unitsObj, (a, b) => a !== b)) ?? '',
   }), [base, path, geo]);
+
+  // 考古學文化光暈：經緯度上的橢圓，投影後畫成柔邊色塊
+  const cultureShapes = useMemo(() => (data.cultures ?? []).map((c) => {
+    const a = (c.angle * Math.PI) / 180, ring: [number, number][] = [];
+    for (let i = 0; i <= 48; i++) {
+      const th = (i / 48) * Math.PI * 2, x = c.rx * Math.cos(th), y = c.ry * Math.sin(th);
+      ring.push([c.at[0] + x * Math.cos(a) + y * Math.sin(a), c.at[1] - x * Math.sin(a) + y * Math.cos(a)]);
+    }
+    ring.reverse();
+    return { c, d: path({ type: 'Polygon', coordinates: [ring] } as GeoJSON.Polygon) ?? '' };
+  }), [data, path]);
+  const cultureFade = (c: { t0: number; t1: number }) => {
+    if (t < c.t0 || t >= c.t1) return 0;
+    const f = Math.min(240, (c.t1 - c.t0) * 0.15);
+    return Math.min(1, (t - c.t0) / f + 0.15, (c.t1 - t) / f + 0.15);
+  };
 
   // 州名標籤位置
   const zhouLabels = useMemo(() => {
@@ -241,7 +258,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
     const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
     const list = data.places
-      .filter((p) => placeVisible(p.tier, p.id) && (!p.exists?.from || t >= toMonth(p.exists.from)))
+      .filter((p) => (placeVisible(p.tier, p.id) || (archaeology && p.kind === 'site')) && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
       .map((p) => ({ p, kind: placeKindAt(p, t) }))
       .filter((x): x is { p: Data['places'][number]; kind: NonNullable<typeof x.kind> } => x.kind !== null)
       .map((x) => ({ ...x, prio: activePlaceIds.has(x.p.id) ? 0 : x.kind === 'capital' ? 0.5 : x.p.tier }))
@@ -261,7 +278,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       places.push({ p, kind, x, y, sz, label });
     }
     const units: { id: string; name: string; x: number; y: number }[] = [];
-    if (k >= 3.2) for (const u of unitPaths) {
+    if (k >= 3.2 && !archaeology) for (const u of unitPaths) {
       const [x, y] = S(u.props.seat);
       const r: R = [x - u.props.name.length * 5.5, y + 12, x + u.props.name.length * 5.5, y + 26];
       if (hit(r)) continue;
@@ -288,7 +305,16 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           <clipPath id="land-clip"><path d={staticPaths.land} /></clipPath>
           <path d={staticPaths.land} fill={M.land} />
           <image href={`./data/geo/${geo.set}-relief-land.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
-          <g filter="url(#wobble)">
+          {archaeology && (
+            <g className="cultures" pointerEvents="none">
+              <filter id="culture-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10 / k} /></filter>
+              {cultureShapes.map(({ c, d }) => {
+                const o = cultureFade(c);
+                return o > 0 ? <path key={c.id} d={d} fill={c.color} fillOpacity={0.5 * o} stroke={c.color} strokeOpacity={0.9 * o} strokeWidth={3 / k} strokeDasharray={`${8 / k} ${6 / k}`} filter="url(#culture-blur)" /> : null;
+              })}
+            </g>
+          )}
+          {!archaeology && <g filter="url(#wobble)">
             <g className="units">
               {unitPaths.map((u) => (
                 <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
@@ -296,18 +322,18 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
                   onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
               ))}
             </g>
-          </g>
+          </g>}
           {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
           <image href={`./data/geo/${geo.set}-relief-shade.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
             opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
           <g filter="url(#wobble)" pointerEvents="none">
             <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / k} />
-            <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />
+            {!archaeology && <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />}
             <path d={staticPaths.lakes} fill={M.lake} stroke={M.lakeEdge} strokeWidth={0.8 / k} />
             <path d={staticPaths.riversMinor} fill="none" stroke={M.riverMinor} strokeWidth={1.1 / k} strokeLinecap="round" strokeLinejoin="round" />
             <path d={staticPaths.riversMajor} fill="none" stroke={M.river} strokeWidth={2.4 / k} strokeLinecap="round" strokeLinejoin="round" />
-            <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />
-            <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />
+            {!archaeology && <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />}
+            {!archaeology && <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />}
           </g>
         </g>
 
@@ -318,7 +344,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
           {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
           {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
-          {k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
+          {archaeology && cultureShapes.map(({ c }) => {
+            const o = cultureFade(c); if (o <= 0) return null;
+            const [x, y] = S([c.at[0], c.at[1] + c.ry * 0.62]);
+            return <text key={c.id} x={x} y={y} className="lbl-culture" opacity={Math.min(1, o + 0.2)} fill={shade(c.color, -0.45)}>{c.name}</text>;
+          })}
+          {!archaeology && k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
           {layout.units.map((u) => <text key={u.id} x={u.x} y={u.y + 22} className="lbl-unit">{u.name}</text>)}
         </g>
 
@@ -411,7 +442,8 @@ function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: numb
   return `屬於：${name(o)}`;
 }
 
-const toMonth = (d: string) => { const [y, m] = d.replace('~', '').split('-').map(Number); return y * 12 + (m ? m - 1 : 0); };
+/** 日期字串 → 月序數（支援西元前的負數年，例如 "-1749"、"~-1299-03"） */
+const toMonth = (d: string) => { const [, y, m] = /^~?(-?\d+)(?:-(\d+))?/.exec(d)!; return Number(y) * 12 + (m ? Number(m) - 1 : 0); };
 
 function Flag({ p, identity, x, y, guest, leader, dim }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
   const dark = shade(p.color, -0.5);

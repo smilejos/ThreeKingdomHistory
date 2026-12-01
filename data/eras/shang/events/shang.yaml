@@ -1,0 +1,90 @@
+events:
+  - id: cn.shang-founded
+    type: founding
+    title: 商湯建立商朝
+    start: "~-1599-01"
+    place: cn.zhengzhou-shangcheng
+    importance: 1
+    sides: [{polity: cn.shang, leaders: [湯, 伊尹]}]
+    kid: 打敗夏桀之後，湯建立商朝，大臣伊尹幫他治理國家。
+    detail: 商湯的都城「亳」在哪裡，有鄭州商城、偃師商城等不同說法。
+    evidence: [record]
+    sources: [史記·殷本紀]
+  - id: cn.shang-zhengzhou-wall
+    type: story
+    title: 鄭州商城築起大城牆
+    start: "~-1549-01"
+    place: cn.zhengzhou-shangcheng
+    importance: 2
+    kid: 商朝前期在鄭州築了一圈將近七公里長的夯土城牆，有一段到今天還站在市區裡。
+    evidence: [archaeology]
+    sources: [鄭州商城發掘報告]
+  - id: cn.shang-panlongcheng
+    type: story
+    title: 長江邊的盤龍城
+    start: "~-1499-01"
+    place: cn.panlongcheng
+    importance: 2
+    kid: 武漢附近的盤龍城挖出和鄭州很像的青銅器，可能是商朝派人到南方取銅礦的據點。
+    evidence: [archaeology]
+    sources: [盤龍城發掘報告]
+  - id: cn.shang-pangeng
+    type: migration
+    title: 盤庚把都城搬到殷
+    start: "~-1299-01"
+    place: cn.yinxu-site
+    importance: 1
+    sides: [{polity: cn.shang, leaders: [盤庚]}]
+    kid: 商王盤庚把都城搬到殷，也就是今天的河南安陽。商朝後期一直以這裡為都城，所以商也叫「殷」。
+    detail: 《尚書·盤庚》《史記·殷本紀》記載遷殷；安陽殷墟的考古發現和記載相符。
+    evidence: [record, archaeology]
+    sources: [尚書·盤庚, 史記·殷本紀]
+  - id: cn.shang-oracle-bones
+    type: story
+    title: 商王在甲骨上刻字問神明
+    start: "~-1249-01"
+    place: cn.yinxu-site
+    importance: 1
+    sides: [{polity: cn.shang, leaders: [武丁]}]
+    kid: 商王在龜甲和牛骨上刻字，問會不會下雨、打仗順不順利。這些甲骨文是中國目前最早、成系統的文字。
+    detail: 1899 年起陸續發現，至今出土約十五萬片，以武丁時期最多。甲骨文裡的商王名字和《史記·殷本紀》大致對得上。
+    evidence: [inscription, archaeology]
+    sources: [殷墟甲骨文, 史記·殷本紀]
+  - id: cn.shang-fuhao
+    type: battle
+    title: 婦好帶兵出征
+    start: "~-1229-01"
+    place: cn.yinxu-site
+    importance: 1
+    sides: [{polity: cn.shang, leaders: [婦好]}]
+    kid: 甲骨文記載，武丁的妻子婦好帶兵打仗。1976 年考古學家找到她的墓，裡面有很多青銅器、玉器和兵器。
+    detail: 婦好墓是殷墟唯一沒有被盜過、又能和甲骨文人物對上的商王室墓。
+    evidence: [inscription, archaeology]
+    sources: [殷墟甲骨文, 殷墟婦好墓]
+  - id: cn.shang-houmuwu
+    type: story
+    title: 鑄出巨大的后母戊鼎
+    start: "~-1199-01"
+    place: cn.yinxu-site
+    importance: 2
+    kid: 殷墟出土的后母戊鼎有八百多公斤重，是目前發現最重的商代青銅器，要很多工匠一起合作才鑄得出來。
+    evidence: [archaeology, inscription]
+    sources: [殷墟考古]
+  - id: cn.shang-sanxingdui
+    type: story
+    title: 三星堆的青銅大面具
+    start: "~-1199-06"
+    place: cn.sanxingdui
+    importance: 1
+    kid: 四川三星堆挖出凸眼睛的青銅大面具和高高的神樹。他們和商同時期，卻有很不一樣的文化，史書幾乎沒有記載他們。
+    evidence: [archaeology]
+    sources: [三星堆祭祀坑發掘報告]
+  - id: cn.shang-wucheng
+    type: story
+    title: 江西的吳城古城
+    start: "~-1399-01"
+    place: cn.wucheng
+    importance: 3
+    kid: 江西吳城的陶器上刻著符號，這裡的人和商朝有往來，但有自己的文化。
+    evidence: [archaeology]
+    sources: [吳城遺址發掘報告]

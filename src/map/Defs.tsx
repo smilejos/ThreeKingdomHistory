@@ -90,6 +90,14 @@ export function Defs({ stripes, k }: { stripes: [string, string][]; k: number })
           <path d="M-9 -9 l5 1 M-9 -9 l1 5 M9 -9 l-5 1 M9 -9 l-1 5" strokeWidth="1.6" />
         </g>
       </symbol>
+      {/* 考古遺址：三足青銅鼎 */}
+      <symbol id="i-site" viewBox="-12 -12 24 24" overflow="visible">
+        <circle r="11" fill="#F3E6C4" stroke={M.ink} strokeWidth="1.4" />
+        <path d="M-7 -6 H7 Q7 3 0 4 Q-7 3 -7 -6 Z" fill="#6E8B6A" stroke={M.ink} strokeWidth="1.3" strokeLinejoin="round" />
+        <path d="M-5 -6 V-9 M5 -6 V-9" stroke={M.ink} strokeWidth="1.6" strokeLinecap="round" />
+        <path d="M-4 3 L-5 8 M0 4 V8 M4 3 L5 8" stroke={M.ink} strokeWidth="1.6" strokeLinecap="round" />
+        <path d="M-4.5 -2.5 H4.5" stroke="#3E5A3B" strokeWidth="1" />
+      </symbol>
       {/* 故鄉：民居 */}
       <symbol id="i-hometown" viewBox="-12 -12 24 24" overflow="visible">
         <path d="M-10 -1 Q-4 -3 0 -8 Q4 -3 10 -1 Z" fill="#2B2620" />

@@ -1,0 +1,17 @@
+polities:
+  - id: cn.xia
+    name: 夏
+    flag: 夏
+    color: "#9C6B4E"
+    kind: court
+    active: {from: "-2069-01", to: "~-1599-01"}
+    kid: 史書說的第一個朝代。目前還沒有找到夏朝當時的文字，考古學家還在找證據。
+    sources: [史記·夏本紀]
+  - id: cn.shang
+    name: 商
+    flag: 商
+    color: "#B2553F"
+    kind: court
+    active: {from: "~-1620-01"}
+    kid: 興起於東方的商族，後來打敗夏桀，建立商朝。
+    sources: [史記·殷本紀]

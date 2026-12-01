@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { identityAt, type Data, type EventC } from '../lib/state';
 import { eraLabel, isApprox, monthLabel, westernLabel } from '../lib/time';
+import { EVIDENCE } from './evidence';
 
 const TYPE_LABEL: Record<string, string> = {
   battle: '戰役', siege: '攻城戰', politics: '大事件', alliance: '結盟', death: '人物逝世', succession: '接班',
@@ -33,6 +34,11 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
       <div className="card-date">{approx || event.start.startsWith('~') ? '約 ' : ''}{date}</div>
+      {event.evidence && event.evidence.length > 0 && (
+        <div className="card-evidence">
+          {event.evidence.map((ev) => <span key={ev} className={`ev ev-${ev}`} title={EVIDENCE[ev].hint}>{EVIDENCE[ev].label}</span>)}
+        </div>
+      )}
 
       {event.sides.length > 0 && (
         <div className={`card-sides ${isFight && event.sides.length >= 2 ? 'versus' : ''}`}>
