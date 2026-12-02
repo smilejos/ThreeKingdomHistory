@@ -6,6 +6,7 @@ import { EVIDENCE } from './evidence';
 const TYPE_LABEL: Record<string, string> = {
   battle: '戰役', siege: '攻城戰', politics: '大事件', alliance: '結盟', death: '人物逝世', succession: '接班',
   migration: '遷移', founding: '建國', surrender: '投降', story: '小故事',
+  work: '作品', belief: '思想與宗教', invention: '發明與技術', building: '工程與建築', science: '天文、曆法、醫學', journey: '交流與旅行',
 };
 
 export function EventCard({ data, event, onClose }: { data: Data; event: EventC; onClose: () => void }) {
@@ -60,6 +61,8 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
           })}
         </div>
       )}
+
+      {event.people && event.people.length > 0 && <div className="card-people"><span>人物</span>{event.people.join('、')}</div>}
 
       <p className="card-kid">{event.kid}</p>
 

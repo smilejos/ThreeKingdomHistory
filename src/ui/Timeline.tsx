@@ -1,4 +1,6 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { TOPIC_COLOR } from '../lib/lens';
+import { eventTopics } from '../data/schema';
 import type { Data, EventC } from '../lib/state';
 import { eraLabel, isApprox, monthLabel, westernLabel, yearText } from '../lib/time';
 import { makeScale, makeTicks } from './timeScale';
@@ -141,7 +143,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
             if (ctx && !ctxShown.has(e.id)) return null;
             return (
               <button key={e.id} className={`tl-dot imp-${e.importance} ${t >= e.t0 ? 'past' : ''}${ctx ? ' ctx' : ''}`}
-                style={{ left: `${pct(e.t0 + 0.5)}%`, background: polityColor.get(e.sides[0]?.polity ?? '') ?? '#999' }}
+                style={{ left: `${pct(e.t0 + 0.5)}%`, background: polityColor.get(e.sides[0]?.polity ?? '') ?? TOPIC_COLOR[eventTopics(e)[0] ?? 'power'] }}
                 title={e.title}
                 onPointerDown={(ev) => ev.stopPropagation()}
                 onClick={(ev) => { ev.stopPropagation(); onSelectEvent(e); }} />

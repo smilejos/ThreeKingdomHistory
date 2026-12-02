@@ -2,9 +2,10 @@ import { useMemo, useState } from 'react';
 import { ownershipAt, ownershipKey, identityAt, leaderAt, type Data } from '../lib/state';
 import { isApprox } from '../lib/time';
 import { EVIDENCE, type Evidence } from './evidence';
+import { ICON_LEGEND, isCultureLens, type Lens } from '../lib/lens';
 
-export function Legend({ data, t, highlight, onHighlight }: {
-  data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void;
+export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
+  data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void; lens?: Lens;
 }) {
   const [open, setOpen] = useState(true);
   const key = ownershipKey(data, t);
@@ -32,6 +33,13 @@ export function Legend({ data, t, highlight, onHighlight }: {
       <button className="legend-head" onClick={() => setOpen(!open)}>{showUnits ? '勢力一覽' : '考古文化'} {open ? '▴' : '▾'}</button>
       {open && (
         <ul>
+          {isCultureLens(lens) && <>
+            <li className="lg-sep">地圖上的圖示</li>
+            {ICON_LEGEND[lens as 'thought-arts' | 'tech'].map((x) => (
+              <li key={x.icon} className="lg-icon"><svg width={22} height={22} viewBox="-12 -12 24 24"><circle r={11} className="tm-disc" /><use href={`#${x.icon}`} x={-9} y={-9} width={18} height={18} /></svg><span className="lg-name">{x.label}</span></li>
+            ))}
+            <li className="lg-sep">勢力（淡色底圖）</li>
+          </>}
           {fuzzy && <li className="lg-note">邊界是推估的，只表示大概範圍</li>}
           {showUnits && rows.map(({ p, n }) => {
             const identity = identityAt(p, t);

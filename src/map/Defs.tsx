@@ -126,6 +126,51 @@ export function Defs({ stripes, k }: { stripes: [string, string][]; k: number })
           <path d="M2 7 L7 2 M-2 7 L-7 2" stroke={M.gold} strokeWidth="2.2" />
         </g>
       </symbol>
+
+      {/* ── 主題鏡頭的事件圖示（畫在圓形底章上，墨線風格）── */}
+      {/* 作品：展開的卷軸 */}
+      <symbol id="i-work" viewBox="-12 -12 24 24" overflow="visible">
+        <rect x="-7" y="-8" width="14" height="16" fill={M.cream} stroke={M.ink} strokeWidth="1.5" />
+        <rect x="-9.5" y="-9.5" width="19" height="3" rx="1.5" fill="#7A4A26" stroke={M.ink} strokeWidth="1.1" />
+        <rect x="-9.5" y="6.5" width="19" height="3" rx="1.5" fill="#7A4A26" stroke={M.ink} strokeWidth="1.1" />
+        <path d="M3.5 -4 V4 M0 -4 V3 M-3.5 -4 V2" stroke={M.ink} strokeWidth="1.3" strokeLinecap="round" />
+      </symbol>
+      {/* 思想與宗教：蓮花 */}
+      <symbol id="i-belief" viewBox="-12 -12 24 24" overflow="visible">
+        <path d="M0 -9 C4 -4 4 2 0 6 C-4 2 -4 -4 0 -9Z" fill="#E7B8C8" stroke={M.ink} strokeWidth="1.3" />
+        <path d="M-1 6 C-7 4 -10 -1 -9 -4 C-5 -3 -2 0 -1 6Z M1 6 C7 4 10 -1 9 -4 C5 -3 2 0 1 6Z" fill="#D58FA8" stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M-8 8.5 H8" stroke={M.ink} strokeWidth="1.6" strokeLinecap="round" />
+      </symbol>
+      {/* 發明與技術：齒輪 */}
+      <symbol id="i-invention" viewBox="-12 -12 24 24" overflow="visible">
+        <path d="M-1.6 -10 h3.2 l0.6 2.6 l2.4 1 l2.3 -1.4 l2.3 2.3 l-1.4 2.3 l1 2.4 l2.6 0.6 v3.2 l-2.6 0.6 l-1 2.4 l1.4 2.3 l-2.3 2.3 l-2.3 -1.4 l-2.4 1 l-0.6 2.6 h-3.2 l-0.6 -2.6 l-2.4 -1 l-2.3 1.4 l-2.3 -2.3 l1.4 -2.3 l-1 -2.4 l-2.6 -0.6 v-3.2 l2.6 -0.6 l1 -2.4 l-1.4 -2.3 l2.3 -2.3 l2.3 1.4 l2.4 -1 Z"
+          fill="#9FB7B0" stroke={M.ink} strokeWidth="1.3" strokeLinejoin="round" />
+        <circle r="3.2" fill={M.cream} stroke={M.ink} strokeWidth="1.3" />
+      </symbol>
+      {/* 工程與建築：塔 */}
+      <symbol id="i-building" viewBox="-12 -12 24 24" overflow="visible">
+        <path d="M0 -11 V-8" stroke={M.ink} strokeWidth="1.5" strokeLinecap="round" />
+        <path d="M-5 -5 L0 -8 L5 -5 Z M-7 0 L0 -4 L7 0 Z M-9 5 L0 1 L9 5 Z" fill="#6E4A2E" stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M-3 -5 H3 V-3.5 H-3Z M-4.5 0 H4.5 V1.5 H-4.5Z M-6 5 H6 V10 H-6Z" fill="#D8C7A0" stroke={M.ink} strokeWidth="1" />
+      </symbol>
+      {/* 天文、曆法、醫學：渾儀（星與環） */}
+      <symbol id="i-science" viewBox="-12 -12 24 24" overflow="visible">
+        <ellipse rx="9.5" ry="4" fill="none" stroke={M.ink} strokeWidth="1.4" transform="rotate(-25)" />
+        <ellipse rx="9.5" ry="4" fill="none" stroke="#7A5A1E" strokeWidth="1.2" transform="rotate(35)" />
+        <path d="M0 -5.5 L1.6 -1.6 L5.5 0 L1.6 1.6 L0 5.5 L-1.6 1.6 L-5.5 0 L-1.6 -1.6 Z" fill={M.gold} stroke={M.ink} strokeWidth="1" strokeLinejoin="round" />
+      </symbol>
+      {/* 交流與旅行：帆船 */}
+      <symbol id="i-journey" viewBox="-12 -12 24 24" overflow="visible">
+        <path d="M-10 3 h20 l-4 5.5 h-12 Z" fill="#6E4A2E" stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M-1 3 V-10 L8 1 Z" fill={M.cream} stroke={M.ink} strokeWidth="1.2" strokeLinejoin="round" />
+        <path d="M-2 -6 L-8 1 H-2Z" fill="#C9A86A" stroke={M.ink} strokeWidth="1" strokeLinejoin="round" />
+      </symbol>
+      {/* 一般大事（建國、改革等）：朱印 */}
+      <symbol id="i-event" viewBox="-12 -12 24 24" overflow="visible">
+        <rect x="-8" y="-8" width="16" height="16" rx="2" fill={M.seal} stroke={M.ink} strokeWidth="1.3" />
+        <rect x="-5.5" y="-5.5" width="11" height="11" fill="none" stroke={M.cream} strokeWidth="1.2" />
+        <path d="M-3 -2 H3 M0 -4 V4 M-3 2.5 H3" stroke={M.cream} strokeWidth="1.3" strokeLinecap="round" />
+      </symbol>
     </defs>
   );
 }

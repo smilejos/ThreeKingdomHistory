@@ -1698,3 +1698,31 @@ places:
   - {id: "cn.taian-roc-route-roc", name: "泰安", kind: "city", coord: [117.12, 36.2], tier: 3, modern: "山東泰安舊城", conf: "high", status: "draft"}
   - {id: "cn.beijing-government-roc", name: "北京（中南海）", kind: "capital", coord: [116.382, 39.906], tier: 3, modern: "北京西城中南海新華門與民初政府機關一帶", conf: "high", status: "draft"}
   - {id: "cn.shenyang-hq-roc", name: "瀋陽張氏帥府", kind: "capital", coord: [123.456, 41.794], tier: 3, modern: "遼寧瀋陽張氏帥府舊址", conf: "high", status: "draft"}
+  # 唐代主題事件補用地點
+  - {id: cn.asuka-yamato, name: 飛鳥, kind: city, coord: [135.82, 34.47], tier: 3, modern: "日本奈良縣明日香村一帶，七世紀日本朝廷活動區", conf: medium, status: draft}
+  - {id: cn.huayuan-tang, name: 華原, kind: city, coord: [108.98, 34.91], tier: 3, modern: "陝西銅川市耀州區舊城一帶", conf: medium, status: draft}
+  - {id: cn.caoxi-shaoguan, name: 曹溪, kind: city, coord: [113.62, 24.65], tier: 3, modern: "廣東韶關曲江區馬壩附近曹溪流域，取南華寺一帶", conf: medium, status: draft}
+  - {id: cn.zhouzhi-tang, name: 盩厔, aliases: [周至], kind: city, coord: [108.22, 34.16], tier: 3, modern: "陝西西安周至縣，取唐縣治一帶，仙遊寺位於縣城以南", conf: medium, status: draft}
+  - {id: cn.omi-karasaki, name: 近江滋賀, kind: city, coord: [135.87, 35.05], tier: 3, modern: "日本滋賀縣大津市琵琶湖西岸，取唐崎一帶為行幸區代表", conf: low, status: draft}
+  - {id: cn.samarkand-tang, name: 撒馬爾罕, aliases: [康國], kind: city, coord: [66.99, 39.67], tier: 3, modern: "烏茲別克撒馬爾罕阿夫拉西亞卜古城", conf: high, status: draft}
+  - {id: cn.linyou-tang, name: 麟遊, kind: city, coord: [107.80, 34.68], tier: 3, modern: "陝西寶雞麟遊縣城，九成宮遺址在城西", conf: medium, status: draft}
+  - {id: cn.yuhua-village, name: 玉華村, kind: city, coord: [108.90, 35.34], tier: 3, modern: "陝西銅川印臺區金鎖關鎮玉華村，包含玉華宮遺址的一部分", conf: high, status: draft}
+  - {id: cn.lingyun-mountain-tang, name: 凌雲山, kind: mountain, coord: [103.77, 29.55], tier: 3, modern: "四川樂山凌雲山，取面向三江交會處的西坡", conf: high, status: draft}
+  - {id: cn.neiqiu-tang, name: 內丘, kind: city, coord: [114.51, 37.29], tier: 3, modern: "河北邢臺內丘縣城一帶，附近分布邢窯遺址", conf: medium, status: draft}
+  - {id: cn.wutai-tang, name: 五臺, kind: city, coord: [113.25, 38.73], tier: 3, modern: "山西忻州五臺縣台城鎮一帶，南禪寺及佛光寺分別在縣城西南與東北", conf: medium, status: draft}
+  - {id: cn.tongguan-changsha, name: 銅官, aliases: [石渚], kind: city, coord: [112.82, 28.40], tier: 3, modern: "湖南長沙望城銅官附近的湘江東岸聚落", conf: medium, status: draft}
+  - {id: cn.belitung-offshore, name: 勿里洞外海, kind: ford, coord: [107.58, -2.68], tier: 3, modern: "印尼勿里洞島丹戎潘丹以北近海，代表九世紀沉船發現水域", conf: medium, status: draft}
+  - {id: cn.fufeng-tang, name: 扶風, kind: city, coord: [107.88, 34.36], tier: 3, modern: "陝西寶雞扶風縣城舊城一帶，法門寺在城北", conf: medium, status: draft}
+# 唐的文化事件用遺址（tier 3：只在被事件引用的時代出現）
+  - {id: cn.jiuchenggong-site, name: 九成宮遺址, kind: site, coord: [107.79, 34.68], tier: 3, modern: "陝西寶雞麟遊縣城西，隋仁壽宮、唐九成宮遺址", conf: high, status: draft}
+  - {id: cn.mogao-caves, name: 莫高窟, kind: site, coord: [94.8, 40.04], tier: 3, modern: "甘肅敦煌市東南鳴沙山東麓", conf: high, status: draft}
+  - {id: cn.yuhua-temple-site, name: 玉華寺遺址, kind: site, coord: [108.9, 35.34], tier: 3, modern: "陝西銅川印臺區玉華宮遺址", conf: medium, status: draft}
+  - {id: cn.astana-tombs, name: 阿斯塔那墓群, kind: site, coord: [89.53, 42.89], tier: 3, modern: "新疆吐魯番高昌故城北", conf: high, status: draft}
+  - {id: cn.huangye-kiln, name: 黃冶窯址, kind: site, coord: [113.02, 34.76], tier: 3, modern: "河南鞏義市大黃冶村一帶", conf: high, status: draft}
+  - {id: cn.leshan-buddha, name: 樂山大佛, kind: site, coord: [103.77, 29.55], tier: 3, modern: "四川樂山凌雲山，岷江、大渡河、青衣江匯流處", conf: high, status: draft}
+  - {id: cn.xing-kiln, name: 邢窯遺址, kind: site, coord: [114.51, 37.29], tier: 3, modern: "河北邢臺內丘縣一帶", conf: medium, status: draft}
+  - {id: cn.nanchan-temple, name: 南禪寺, kind: site, coord: [113.11, 38.7], tier: 3, modern: "山西五臺縣李家莊", conf: high, status: draft}
+  - {id: cn.changsha-kiln, name: 長沙窯遺址, kind: site, coord: [112.83, 28.4], tier: 3, modern: "湖南長沙望城區銅官鎮", conf: high, status: draft}
+  - {id: cn.foguang-temple, name: 佛光寺, kind: site, coord: [113.39, 38.87], tier: 3, modern: "山西五臺縣豆村鎮", conf: high, status: draft}
+  - {id: cn.famen-temple, name: 法門寺, kind: site, coord: [107.9, 34.44], tier: 3, modern: "陝西寶雞扶風縣法門鎮", conf: high, status: draft}
+  - {id: cn.shanglinhu-kiln, name: 上林湖越窯遺址, kind: site, coord: [121.31, 30.1], tier: 3, modern: "浙江慈溪市上林湖一帶", conf: high, status: draft}

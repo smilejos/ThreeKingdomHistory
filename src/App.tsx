@@ -4,8 +4,9 @@ import { useRoute } from './lib/route';
 import { WorldPage } from './pages/WorldPage';
 import { RegionPage } from './pages/RegionPage';
 import { EraPage } from './pages/EraPage';
+import { initialLens } from './lib/lens';
 
-/** 入口：世界地圖 #/ → 地區年代線 #/cn → 朝代時間軸 #/cn/dong-han */
+/** 入口：世界地圖 #/ → 地區年代線 #/cn[/主題] → 朝代時間軸 #/cn/dong-han[/主題]（主題省略＝上次選的） */
 export function App() {
   const route = useRoute();
   const [world, setWorld] = useState<WorldData>();
@@ -21,11 +22,12 @@ export function App() {
   if (err) return <div className="loading">資料載入失敗：{err}</div>;
   if (!world) return <div className="loading">地圖準備中…</div>;
 
-  const [rid, pid] = route;
+  const [rid, pid, lensSeg] = route;
   const region = world.regions.find((r) => r.id === rid && r.ready);
   if (!region) return <WorldPage world={world} />;
   const periods = world.timelines[region.id] ?? [];
   const period = periods.find((p) => p.id === pid && p.era);
-  if (!period) return <RegionPage region={region} periods={periods} />;
-  return <EraPage key={period.id} region={region} period={period} />;
+  // #/cn/tech：年代線也可以直接帶主題
+  if (!period) return <RegionPage region={region} periods={periods} lens={initialLens(pid ?? lensSeg)} />;
+  return <EraPage key={period.id} region={region} period={period} lens={initialLens(lensSeg)} />;
 }

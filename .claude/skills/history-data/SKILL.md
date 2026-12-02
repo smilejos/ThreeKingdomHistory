@@ -85,7 +85,7 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 
 | 欄位 | 規則 |
 |---|---|
-| `kind` | `capital` 都城、`city` 城池、`pass` 關隘、`ford` 渡口、`fort` 要塞、`battlefield` 古戰場、`hometown` 人物故鄉 |
+| `kind` | `capital` 都城、`city` 城池、`pass` 關隘、`ford` 渡口、`fort` 要塞、`battlefield` 古戰場、`hometown` 人物故鄉、`site` 遺址（考古遺址、寺院、石窟、窯址） |
 | `tier` | 1＝全圖都看得到（都城、州級大城、名關，**整個時代不超過 25 個**）；2＝放大一級；3＝只在事件發生時或很近才顯示 |
 | `exists` | 只在特定時期存在的（潼關建於東漢末、城池被廢）要寫 |
 | （自動） | 不必為「何時開始標示」手寫 `exists`：`battlefield`、`fort`、`hometown` 從第一次被事件（地點或路線）或勢力據點引用時才畫；`capital` 在第一次當勢力據點（`capitals`）前畫成一般城池、不顯示 `kid`。沒被任何資料引用的地點照常顯示 |
@@ -97,6 +97,7 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 - 時代 `meta.yaml` 設 `referenced_places_only: true` 時只輸出被引用的地點，不帶入 tier 1–2 共用地點（避免赤壁、官渡等三國地點出現在其他朝代）。秦、西漢、西晉都已設定；東漢以外的新朝代預設都要加。
 - **上古時代（夏、商）**：
   - `meta.mode: archaeology`：時間軸等比例、百年刻度、空檔快轉較快；地點 `kind: site`（考古遺址，tier 2，用 `exists.from/to` 表示存續年代）會自動出現；圖例改列考古文化與「我們怎麼知道？」。
+  - **上古時代自動出現的遺址只限 tier 1–2**。其他時代用的遺址（唐的莫高窟、樂山大佛、窯址等）一律 **tier 3**：只在被事件引用的時代輸出，第一次被引用後才畫，平常照 tier 3 規則（事件發生時或放大才顯示）。
   - `meta.territory_from: "<日期>"`：這天以前不畫版圖；之後版圖約 50 年間浮現，初始歸屬以這天檢查。沒有證據的格子一律 `owner: null`（畫面顯示「不清楚」），**不要用「地方小國」之類的總稱勢力填空**。
   - `cultures.yaml`（任何時代都可用）：考古學文化光暈 `{id, name, color, from, to, at, rx, ry, angle, kid, link}`，`link` 寫和史書朝代的關係（例如「可能是夏朝晚期（學界還在討論）」）。光暈只表示遺址大致分布，不是國界。
   - 事件 `evidence: [legend|record|inscription|archaeology]`（傳說／後世史書記載／當時的文字／考古發現，可複選）上古必填；勢力另有 `evidence` 與 `attested`（最早的證據，例如「武丁時期甲骨文，《合集》6057正」）。傳說要在 kid 寫明「傳說」「史書說」。
@@ -160,6 +161,7 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 ```yaml
 - id: cn.200-guandu
   type: battle          # battle siege politics alliance death succession migration founding surrender story
+                        # 文化類：work belief invention building science journey（見「主題」）
   title: 官渡之戰
   start: "200-07"
   end: "200-10"
@@ -175,8 +177,18 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
   sources: [三國志·武帝紀, 資治通鑑·卷63]
 ```
 
+### 主題 `topics`、文化類事件（2026-12-02 起）
+畫面可以切換四個主題：勢力更迭 `power`、思想與文藝 `thought-arts`、文明科技 `tech`、重大事件（各主題 importance 1 的總和，不是標籤）。
+- 時代 `meta.yaml` 寫 `topics: [thought-arts, tech]`，宣告已收集這兩個主題；沒寫的時代只有勢力更迭與重大事件可選，輸出與以前相同。
+- 事件 `topics`（可多選）省略時依 `type` 推定：`work`、`belief` → 思想與文藝；`invention`、`building`、`science` → 文明科技；戰役、政事等 → 勢力更迭。**`story`、`journey` 一定要寫 `topics`**。同時有政治與文化意義的事件（文成公主和親、玄奘取經）保留原 `type`，`topics` 寫多個。
+- 文化類 `type`（決定地圖圖示）：`work` 作品（詩文、典籍、書畫、音樂）、`belief` 思想與宗教、`invention` 發明與技術（含工藝）、`building` 工程與建築、`science` 天文曆法醫學地理、`journey` 交流與旅行。
+- `people`：相關人物（作者、發明者、旅行者），事件卡顯示；文化類事件沒寫會警告。
+- `evidence`：文化類事件都要寫（傳說要標 `legend`，例如李白撈月；當時的實物或刊記標 `inscription`，例如敦煌《金剛經》）。
+- 路線 `kind: journey`：旅行路線（玄奘、鑑真），文化主題裡只畫這種路線。
+- 文化類事件集中放在 `events/culture.yaml`；每個主題選 4–6 筆 importance 1。地點寫創作、發生或建造的地方，人物的一生不要硬塞到一個地點；作品、工程只知大約年代時日期加 `~` 並在 `detail` 說明。範例：`data/eras/tang/events/culture.yaml`。
+
 ### importance（決定播放節奏）
-- **1 重大**：自動播放會放慢、鏡頭飛過去、跳出大卡片。地圖上只有 `battle`/`siege` 會出現交叉劍圖示，其他類型只顯示卡片。**每個時代約 15–25 個**，選「孩子應該記得的轉捩點」（官渡、赤壁、三顧茅廬、挾天子）。
+- **1 重大**：自動播放會放慢、鏡頭飛過去、跳出大卡片。勢力更迭主題的地圖上只有 `battle`/`siege` 會出現交叉劍圖示，其他類型只顯示卡片；其他主題每個事件都以類型圖示標在地點上。**每個時代約 15–25 個**，選「孩子應該記得的轉捩點」（官渡、赤壁、三顧茅廬、挾天子）。
 - **2 一般**：顯示卡片，稍微放慢。重要戰役、勢力興亡。
 - **3 次要**：只在地圖上標記、時間軸上小點。
 
@@ -198,7 +210,7 @@ routes:
   - {polity: cn.yuan-shao, kind: march, path: [cn.liyang-ford, cn.yanjin, cn.wuchao, cn.guandu], start: "200-07", end: "200-08"}
   - {polity: cn.cao, kind: raid, path: [cn.guandu, cn.wuchao], start: "200-10", end: "200-10", label: 夜襲烏巢}
 ```
-- `kind`：`march` 行軍（實線）、`raid` 奇襲/騎兵突擊（點線）、`retreat` 撤退（虛線、較淡）、`naval` 水軍（實線＋白色虛線＋船）、`migration` 遷都/百姓遷徙。
+- `kind`：`march` 行軍（實線）、`raid` 奇襲/騎兵突擊（點線）、`retreat` 撤退（虛線、較淡）、`naval` 水軍（實線＋白色虛線＋船）、`migration` 遷都/百姓遷徙、`journey` 旅行（細點線，文化主題用）。
 - `path` 用地點 id；路線**必須沿著真實可走的路**：過山要經關隘（函谷關、武關、散關、陽平關），沿江要貼著河道。中途沒有合適地點時用 `[經度, 緯度]` 補一個轉折點。
 - 每條路線 2–6 個點就好；一場戰役 1–4 條路線，太多會讓孩子看不懂。
 - `start`/`end` 控制箭頭推進的時間；同月份的路線會在該月內畫完。

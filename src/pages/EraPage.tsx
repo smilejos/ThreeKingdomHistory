@@ -7,6 +7,8 @@ import { focusEvent, pace, type Data, type EventC } from '../lib/state';
 import { href, useDocTitle } from '../lib/route';
 import { themeColor } from '../theme';
 import type { WorldData } from '../data/schema';
+import { LensTabs } from './RegionPage';
+import { eventsForLens, isCultureLens, lensAvailable, rememberLens, type Lens } from '../lib/lens';
 
 /** 速度 1 時，每秒前進的月數 */
 const BASE_RATE = 1.0;
@@ -14,7 +16,7 @@ const BASE_RATE = 1.0;
 type Region = WorldData['regions'][number];
 type Period = WorldData['timelines'][string][number];
 
-export function EraPage({ region, period }: { region: Region; period: Period }) {
+export function EraPage({ region, period, lens: wanted }: { region: Region; period: Period; lens: Lens }) {
   const [data, setData] = useState<Data>();
   const [geo, setGeo] = useState<Geo>();
   const [err, setErr] = useState<string>();
@@ -37,15 +39,19 @@ export function EraPage({ region, period }: { region: Region; period: Period }) 
 
   if (err) return <div className="loading">資料載入失敗：{err}</div>;
   if (!data || !geo) return <div className="loading">地圖準備中…</div>;
-  return <Player data={data} geo={geo} start={period.from ?? data.meta.start}
-    title={period.name} note={period.note} back={{ href: href(region.id), label: `${region.name}年代` }} />;
+  // 這個時間軸還沒有的主題，退回勢力更迭
+  const lens = lensAvailable(wanted, data.meta.topics) ? wanted : 'power';
+  const pick = (l: Lens) => { rememberLens(l); history.replaceState(null, '', href(region.id, period.id, ...(l === 'power' ? [] : [l]))); window.dispatchEvent(new HashChangeEvent('hashchange')); };
+  return <Player data={data} geo={geo} start={period.from ?? data.meta.start} lens={lens} onLens={pick}
+    title={period.name} note={period.note} back={{ href: href(region.id, ...(lens === 'power' ? [] : [lens])), label: `${region.name}年代` }} />;
 }
 
-function Player({ data: full, geo, start, title, note, back }: {
+function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
   data: Data; geo: Geo; start: number; title: string; note?: string; back: { href: string; label: string };
+  lens: Lens; onLens: (l: Lens) => void;
 }) {
-  // 呈現的顆粒度：只顯示重要度在 meta.detail 以內的事件（版圖照常變化）
-  const data = useMemo(() => ({ ...full, events: full.events.filter((e) => e.importance <= full.meta.detail) }), [full]);
+  // 依主題篩選事件；呈現的顆粒度：只顯示重要度在 meta.detail 以內的事件（版圖照常變化）
+  const data = useMemo(() => ({ ...full, events: eventsForLens(full.events, lens, full.meta.topics, full.meta.detail) }), [full, lens]);
   const [t, setT] = useState(start);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -54,6 +60,8 @@ function Player({ data: full, geo, start, title, note, back }: {
   const [dismissed, setDismissed] = useState<string>();
   const [highlight, setHighlight] = useState<string>();
   const tRef = useRef(t);
+  // 換主題時，原本開著的事件卡可能不屬於新主題
+  useEffect(() => { setSelected(undefined); setDismissed(undefined); }, [lens]);
 
   // 播放迴圈
   useEffect(() => {
@@ -62,7 +70,7 @@ function Player({ data: full, geo, start, title, note, back }: {
     const step = (now: number) => {
       const dt = Math.min(0.1, (now - last) / 1000);
       last = now;
-      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current);
+      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current, lens === 'power');
       if (nt >= data.meta.end) { nt = data.meta.end; setPlaying(false); }
       tRef.current = nt;
       setT(nt);
@@ -70,7 +78,7 @@ function Player({ data: full, geo, start, title, note, back }: {
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [playing, speed, data]);
+  }, [playing, speed, data, lens]);
 
   const seek = (nt: number) => { tRef.current = nt; setT(nt); setSelected(undefined); };
   const auto = focusEvent(data, t);
@@ -83,8 +91,8 @@ function Player({ data: full, geo, start, title, note, back }: {
   };
 
   return (
-    <div className="app">
-      <MapView data={data} geo={geo} t={t} focus={shown} follow={follow}
+    <div className={`app lens-${lens}${isCultureLens(lens) ? ' culture' : ''}`}>
+      <MapView data={data} geo={geo} t={t} focus={shown} follow={follow} lens={lens}
         onUserMove={() => setFollow(false)}
         onSelectEvent={(e) => { setSelected(e); setPlaying(false); }}
         highlight={highlight} />
@@ -93,9 +101,10 @@ function Player({ data: full, geo, start, title, note, back }: {
 
       <header className="title">
         <h1>{title}{note && <small>（{note}）</small>}</h1>
+        <LensTabs lens={lens} onPick={onLens} available={(l) => lensAvailable(l, full.meta.topics)} />
       </header>
 
-      <Legend data={data} t={t} highlight={highlight} onHighlight={setHighlight} />
+      <Legend data={data} t={t} highlight={highlight} onHighlight={setHighlight} lens={lens} />
 
       {shown && <EventCard data={data} event={shown} onClose={() => { setSelected(undefined); setDismissed(shown.id); }} />}
 
