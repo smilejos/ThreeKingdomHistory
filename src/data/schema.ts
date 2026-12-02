@@ -98,9 +98,12 @@ export const Event = z.object({
   place: Id,
   /** 1 = 重大（自動播放會停下來講解）；2 = 一般（顯示卡片）；3 = 次要（只在地圖上標記） */
   importance: z.number().int().min(1).max(3),
-  /** team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
-  sides: z.array(z.object({ polity: Id, leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })).default([]),
-  winner: Id.optional(),
+  /** polity：地圖上的勢力；不是勢力的一方（族群、部落、民眾隊伍）改寫 name，例如「賽德克族」，兩者擇一。
+   *  team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
+  sides: z.array(z.object({ polity: Id.optional(), name: z.string().min(1).max(14).optional(), leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })
+    .refine((s) => !s.polity !== !s.name, 'sides 的每一方要寫 polity 或 name，擇一')).default([]),
+  /** 勝方：勢力 ID，或 sides 裡某一方的 name */
+  winner: z.string().optional(),
   /** 給國小學童看的說明，80 字以內，口語、正向、避免血腥細節 */
   kid: z.string().max(120),
   /** 進階補充（家長、老師） */
