@@ -6,7 +6,7 @@
 periods:
   - {id: xia, name: 夏, start: "~-2069", end: "~-1599", era: xia}
   - {id: shang, name: 商, start: "~-1599", end: "-1045", era: shang}
-  - {id: xi-zhou, name: 西周, start: "-1045", end: "-770"}
+  - {id: xi-zhou, name: 西周, start: "-1045", end: "-770", era: xi-zhou}
   - {id: chunqiu, name: 春秋, start: "-769", end: "-402", era: chunqiu}
   - {id: zhanguo, name: 戰國, start: "-402", end: "-220", era: zhanguo}
   - {id: qin, name: 秦, start: "-220", end: "-206", era: qin}
@@ -14,8 +14,8 @@ periods:
   - {id: dong-han, name: 東漢, start: "25", end: "220", note: 含三國, era: dong-han}
   - {id: xi-jin, name: 西晉, start: "265", end: "316", era: xi-jin}
   - {id: dong-jin, name: 東晉, start: "317", end: "420", note: 含十六國, era: dong-jin}
-  - {id: nanbeichao, name: 南北朝, start: "420", end: "589"}
-  - {id: sui, name: 隋, start: "581", end: "618"}
+  - {id: nanbeichao, name: 南北朝, start: "420", end: "581", era: nanbeichao}
+  - {id: sui, name: 隋, start: "581", end: "618", era: sui}
   - {id: tang, name: 唐, start: "618", end: "907"}
   - {id: wudai-shiguo, name: 五代十國, start: "907", end: "960"}
   - {id: bei-song, name: 北宋, start: "960", end: "1127", note: 含遼、西夏}

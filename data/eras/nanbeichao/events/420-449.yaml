@@ -1,0 +1,440 @@
+events:
+  - id: cn.420-liu-yu-founds-song
+    type: founding
+    title: "劉裕稱帝，南朝宋開始"
+    start: "420-06"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉裕"]}
+    kid: "劉裕在建康城南即位，把國號改成宋。從這時起，長江南邊進入南朝時期，北方還有好幾個政權。"
+    detail: "六月甲子晉恭帝退位，丁卯劉裕於南郊即位，改元永初。這個宋在五世紀，史稱劉宋。"
+    sources: ["資治通鑑·卷119", "宋書·武帝紀下"]
+    status: draft
+
+  - id: cn.420-liang-jiuquan
+    type: battle
+    title: "北涼打下酒泉"
+    start: "420-07"
+    place: cn.huaicheng-hexi
+    importance: 2
+    sides:
+      - {polity: "cn.ju-qu", leaders: ["沮渠蒙遜"]}
+      - {polity: "cn.li-gao", leaders: ["李歆"]}
+    winner: cn.ju-qu
+    routes:
+      - {polity: "cn.li-gao", kind: "march", path: ["cn.jiuquan-pass", [99.04, 39.57], "cn.zhangye-seat"]}
+      - {polity: "cn.ju-qu", kind: "march", path: ["cn.zhangye-seat", [99.6, 39.3], "cn.jiuquan-pass"]}
+    kid: "沮渠蒙遜讓李歆以為張掖空虛。李歆向東出兵，在蓼泉戰敗。北涼接著拿下西涼的都城酒泉。"
+    detail: "《通鑑》記懷城、蓼泉兩戰。路線按河西走廊近似。"
+    sources: ["資治通鑑·卷119", "晉書·沮渠蒙遜載記"]
+    status: draft
+
+  - id: cn.421-dunhuang-falls
+    type: siege
+    title: "敦煌失守，西涼結束"
+    start: "421-01"
+    end: "421-03"
+    place: cn.dunhuang-city
+    importance: 2
+    sides:
+      - {polity: "cn.ju-qu", leaders: ["沮渠蒙遜"]}
+      - {polity: "cn.li-gao", leaders: ["李恂"]}
+    winner: cn.ju-qu
+    routes:
+      - {polity: "cn.ju-qu", kind: "march", path: ["cn.jiuquan-pass", [96.8, 40.55], "cn.dunhuang-city"]}
+    kid: "李恂一度回到敦煌，把城守了幾個月。城門最後向北涼軍打開，西涼就此結束。"
+    detail: "李恂前一年冬回敦煌，421 正月北涼圍城，三月李恂部將開門。"
+    sources: ["資治通鑑·卷119", "晉書·李暠載記"]
+    status: draft
+
+  - id: cn.422-wei-hulao
+    type: siege
+    title: "北魏渡黃河，宋失去洛陽和虎牢"
+    start: "422-10"
+    end: "423-04"
+    place: cn.hulao
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["奚斤", "于栗磾"]}
+      - {polity: "cn.liu-yu-song", leaders: ["毛德祖", "檀道濟"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.liyang-ford", "cn.huatai"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.jixian-wei", "cn.heqiao-nanbei", "cn.jinyong", "cn.hulao"]}
+    kid: "魏軍先攻下滑臺和洛陽。守虎牢的毛德祖撐了好幾個月，四月城陷，黃河南岸多了幾處魏軍據點。"
+    detail: "422 十月出兵、十一月取滑臺。423 正月取金墉，四月虎牢陷。東路魏軍攻青兗，有些地區後來復歸宋。"
+    sources: ["資治通鑑·卷119", "宋書·毛德祖傳", "魏書·太宗紀"]
+    status: draft
+
+  - id: cn.424-yuanjia-begins
+    type: succession
+    title: "劉義隆即位，改元元嘉"
+    start: "424-08"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉義隆"]}
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "migration", path: ["cn.jiangling", "cn.xiakou", "cn.chaisang", "cn.jiankang-palace"]}
+    kid: "大臣擁立劉裕的第三個兒子劉義隆。他從江陵來到建康，開始使用「元嘉」這個年號。"
+    detail: "五月劉義符被廢。八月劉義隆至建康，丁酉即位改元。"
+    sources: ["資治通鑑·卷120", "宋書·文帝紀"]
+    status: draft
+
+  - id: cn.426-xie-hui
+    type: battle
+    title: "劉義隆收回朝政"
+    start: "426-01"
+    end: "426-02"
+    place: cn.baling
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉義隆", "檀道濟", "到彥之"]}
+      - {polity: "cn.local", leaders: ["謝晦"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.local", kind: "naval", path: ["cn.jiangling", "cn.gongan", "cn.baling"]}
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.xiakou", "cn.lukou", "cn.baling"]}
+    kid: "劉義隆罷免掌權的大臣。鎮守江陵的謝晦帶兵抵抗，檀道濟和到彥之沿江迎戰，謝晦的軍隊最後散去。"
+    detail: "正月處置徐羨之和傅亮，二月謝晦自江陵東下，於隱圻一帶潰敗。路線取巴陵、夏口江段。"
+    sources: ["資治通鑑·卷120", "宋書·謝晦傳"]
+    status: draft
+
+  - id: cn.426-yuanjia-inspection
+    type: politics
+    title: "元嘉之治，派人到各地聽民情"
+    start: "426-05"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉義隆"]}
+    kid: "宋文帝派官員到各地看看百姓遇到什麼困難，也請各郡提出建議。這是後人說的「元嘉之治」的一部分。"
+    detail: "五月派袁渝等十六人巡察各地，訪求民隱。元嘉之治指一段時期，此卡以有明確紀月的詔令作代表。"
+    sources: ["資治通鑑·卷120", "宋書·文帝紀"]
+    status: draft
+
+  - id: cn.426-wei-captures-changan
+    type: battle
+    title: "奚斤打進關中"
+    start: "426-12"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["奚斤"]}
+      - {polity: "cn.helian-bobo", leaders: ["赫連乙斗", "赫連助興"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.anyi", "cn.pubanjin", "cn.tongguan", "cn.changan"]}
+      - {polity: "cn.helian-bobo", kind: "retreat", path: ["cn.changan", "cn.weibei-mamu", "cn.xinping"]}
+    kid: "北魏先取黃河渡口旁的蒲坂。夏的守軍離開長安，奚斤進城，魏軍一度控制了關中許多地方。"
+    detail: "夏主十一月在統萬城受襲。十二月奚斤入長安，蒲坂此前失守，關中守軍向安定撤退。"
+    sources: ["資治通鑑·卷120", "魏書·世祖紀上"]
+    status: draft
+
+  - id: cn.427-tongwan-falls
+    type: battle
+    title: "北魏攻下夏的統萬城"
+    start: "427-05"
+    end: "427-06"
+    place: cn.tongwan
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾", "崔浩"]}
+      - {polity: "cn.helian-bobo", leaders: ["赫連昌"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.pingcheng-han", [111.7, 40.18], [111.1, 39.9], [109.8, 39.32], "cn.tongwan"]}
+      - {polity: "cn.helian-bobo", kind: "retreat", path: ["cn.tongwan", [108.13, 36.58], "cn.pingliang-xia", "cn.longshan-pass", "cn.shanggui"]}
+    kid: "拓跋燾從平城出發，渡過黃河。他把夏軍引出城外再迎戰，攻進統萬城。夏王向西南退到上邽。"
+    detail: "五月辛巳渡君子津，六月甲辰會戰，乙巳入城。君子津按河套東部古渡走廊示意。"
+    sources: ["資治通鑑·卷120", "魏書·世祖紀上"]
+    status: draft
+
+  - id: cn.427-goguryeo-pyongyang
+    type: migration
+    title: "高句麗遷都平壤"
+    start: "~427-06"
+    place: cn.pyongyang-bei
+    importance: 2
+    sides:
+      - {polity: "cn.goguryeo", leaders: ["長壽王"]}
+    routes:
+      - {polity: "cn.goguryeo", kind: "migration", path: ["cn.wandu", [125.3, 40.6], [124.4, 40.12], [125.55, 39.48], "cn.pyongyang-bei"]}
+    kid: "長壽王把首都從鴨綠江附近搬到平壤。新都城靠近大同江，也讓高句麗更容易向南活動。"
+    detail: "《三國史記》長壽王十五年載移都平壤，無月。遷都近線由鴨綠江谷至西海岸平原。"
+    sources: ["三國史記·高句麗本紀·長壽王", "魏書·高句麗傳"]
+    status: draft
+
+  - id: cn.429-wei-pushes-rouran
+    type: battle
+    title: "北魏出塞，柔然北撤"
+    start: "429-04"
+    end: "429-06"
+    place: cn.rou-ran-court
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾"]}
+      - {polity: "cn.rouran", leaders: ["大檀"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.pingcheng-han", "cn.wuchuan-zhen", [112.0, 43.8], [107.9, 46.3]]}
+    kid: "拓跋燾從北邊的山口出發，深入草原。柔然分頭退走，魏軍沒有抓到可汗，卻帶回許多人和牲畜。"
+    detail: "四月出平城，五月至漠南，六月進至栗水一帶後還軍。王庭與路線為草原活動區近似。"
+    sources: ["資治通鑑·卷121", "魏書·蠕蠕傳"]
+    status: draft
+
+  - id: cn.430-dao-yan-zhi
+    type: battle
+    title: "到彥之北伐，宋魏再爭黃河"
+    start: "430-03"
+    end: "431-02"
+    place: cn.huatai
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["到彥之", "檀道濟"]}
+      - {polity: "cn.tuoba", leaders: ["安頡", "叔孫建"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.huaiyin", "cn.xiapi", "cn.pengcheng", "cn.qiaoao", "cn.huatai"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.liyang-ford", "cn.huatai"]}
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ye", "cn.heqiao-nanbei", "cn.jinyong", "cn.hulao"]}
+    kid: "宋文帝派到彥之北上，取回幾座守城。天冷後魏軍渡河反攻，宋軍退走，最後連滑臺也失去了。"
+    detail: "三月命到彥之統軍，六月北魏撤守四鎮，十月取回洛陽、虎牢，次年二月滑臺陷。"
+    sources: ["資治通鑑·卷121", "資治通鑑·卷122", "宋書·到彥之傳"]
+    status: draft
+
+  - id: cn.430-wei-retakes-guanzhong
+    type: battle
+    title: "北魏再入關中，赫連夏退向隴右"
+    start: "430-10"
+    end: "430-11"
+    place: cn.pingliang-xia
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾", "古弼"]}
+      - {polity: "cn.helian-bobo", leaders: ["赫連定"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.tongwan", [107.66, 37.08], [107.08, 36.14], "cn.pingliang-xia"]}
+      - {polity: "cn.helian-bobo", kind: "retreat", path: ["cn.pingliang-xia", "cn.longshan-pass", "cn.shanggui"]}
+    kid: "拓跋燾領軍到平涼，打退前來解圍的夏軍。守長安和臨晉的將領離開後，北魏再次控制關中。"
+    detail: "十月魏主至統萬而西進，十一月圍平涼，夏軍守將出降，長安、臨晉、武功守兵撤走。"
+    sources: ["資治通鑑·卷121", "魏書·世祖紀上"]
+    status: draft
+
+  - id: cn.431-western-qin-falls
+    type: siege
+    title: "西秦出降"
+    start: "431-01"
+    place: cn.nanan-seat
+    importance: 2
+    sides:
+      - {polity: "cn.helian-bobo", leaders: ["赫連定", "赫連韋伐"]}
+      - {polity: "cn.qi-fu", leaders: ["乞伏暮末"]}
+    winner: cn.helian-bobo
+    routes:
+      - {polity: "cn.helian-bobo", kind: "march", path: ["cn.pingliang-xia", "cn.longshan-pass", "cn.shanggui", "cn.nanan-seat"]}
+    kid: "赫連夏的軍隊包圍南安。城裡糧食不足，西秦王乞伏暮末出城投降，西秦就此結束。"
+    detail: "南安在今天甘肅隴西一帶，獂道城址待考。正月暮末降夏，六月遇害。"
+    sources: ["資治通鑑·卷122", "晉書·乞伏熾磐載記"]
+    status: draft
+
+  - id: cn.431-xia-falls
+    type: battle
+    title: "吐谷渾俘虜赫連定，夏結束"
+    start: "431-06"
+    place: cn.fuhan
+    importance: 2
+    sides:
+      - {polity: "cn.tuyuhun", leaders: ["慕璝", "慕利延"]}
+      - {polity: "cn.helian-bobo", leaders: ["赫連定"]}
+    winner: cn.tuyuhun
+    routes:
+      - {polity: "cn.helian-bobo", kind: "march", path: ["cn.shanggui", "cn.didao", "cn.fuhan", [103.28, 36.01]]}
+      - {polity: "cn.tuyuhun", kind: "raid", path: ["cn.xiping-seat", "cn.ledu", [103.28, 36.01]]}
+    kid: "赫連定想渡過黃河去攻北涼。吐谷渾在渡河途中攔下他的軍隊，俘虜了他，夏就此結束。"
+    detail: "六月吐谷渾趁夏軍半渡擒定，432 三月送至北魏。過河點有歧說，取河湟到枹罕走廊。"
+    sources: ["資治通鑑·卷122", "魏書·吐谷渾傳"]
+    status: draft
+
+  - id: cn.432-cheng-daoyang
+    type: siege
+    title: "趙廣在蜀地起兵"
+    start: "432-09"
+    end: "433-05"
+    place: cn.chengdu
+    importance: 3
+    sides:
+      - {polity: "cn.local", leaders: ["趙廣", "程道養"]}
+      - {polity: "cn.liu-yu-song", leaders: ["甄法崇", "裴方明"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.local", kind: "march", path: ["cn.fu-yi", "cn.luo-yi", "cn.chengdu"]}
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.chengdu", "cn.luo-yi", "cn.fu-yi"]}
+    kid: "趙廣等人推程道養做蜀王，圍住成都。城中的宋軍守住了成都，裴方明又往北打散起事軍。"
+    detail: "432 秋起兵並圍成都，433 五月裴方明破涪城，437 四月餘部平。"
+    sources: ["資治通鑑·卷122", "宋書·劉道濟傳"]
+    status: draft
+
+  - id: cn.433-qiuchi-hanzhong
+    type: battle
+    title: "仇池進漢中，宋軍又收回"
+    start: "433-11"
+    end: "434-02"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: "cn.yang-maosou", leaders: ["楊難當"]}
+      - {polity: "cn.liu-yu-song", leaders: ["蕭思話", "蕭承之"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.yang-maosou", kind: "march", path: ["cn.qiuchi", "cn.wuxing-fort", "cn.yangpingguan", "cn.nanzheng"]}
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.xiangyang", [110.92, 32.72], [109.03, 32.7], [107.9, 33.0], "cn.nanzheng"]}
+    kid: "楊難當趁宋軍換將，打進漢中。蕭思話帶兵沿漢水趕來，奪回南鄭。"
+    detail: "433 十一月守將棄南鄭，434 正月宋軍拔黃金戍，二月收復梁州城。"
+    sources: ["資治通鑑·卷122", "宋書·蕭思話傳", "宋書·氐胡傳"]
+    status: draft
+
+  - id: cn.436-tan-daoji
+    type: death
+    title: "名將檀道濟被殺"
+    start: "436-03"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["檀道濟", "劉義康"]}
+    kid: "檀道濟幾次帶兵抵擋北魏。宋文帝病重時，朝廷害怕他掌握太多兵力，把他召到建康殺害。"
+    detail: "三月己未下詔。史書以「萬里長城」形容檀道濟作為邊防將領的重要性。"
+    sources: ["資治通鑑·卷123", "宋書·檀道濟傳"]
+    status: draft
+
+  - id: cn.436-northern-yan-falls
+    type: battle
+    title: "馮弘離開龍城，北燕結束"
+    start: "436-04"
+    end: "436-05"
+    place: cn.longcheng-yan
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["娥清", "古弼"], team: 1}
+      - {polity: "cn.feng-ba", leaders: ["馮弘"], team: 2}
+      - {polity: "cn.goguryeo", leaders: ["葛盧", "孟光"], team: 2}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.ji-yan", [118.33, 39.85], [119.06, 40.11], "cn.bailangshan", "cn.longcheng-yan"]}
+      - {polity: "cn.feng-ba", kind: "migration", path: ["cn.longcheng-yan", [122.08, 41.39], "cn.xiangping"]}
+    kid: "北魏軍攻到北燕城外。高句麗軍隊前來接應，馮弘帶著城裡的人向東離開，北魏隨後控制龍城。"
+    detail: "三月發兵、四月克白狼城、五月乙卯馮弘東徙。北魏在次年三月設官鎮和龍。"
+    sources: ["資治通鑑·卷123", "魏書·馮跋傳"]
+    status: draft
+
+  - id: cn.438-yuanjia-schools
+    type: story
+    title: "元嘉年間開辦四學"
+    start: "~438-06"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["劉義隆", "雷次宗", "何承天"]}
+    kid: "建康有了幾處學館。雷次宗教經書，另外有人講歷史、文學和老莊思想，合稱四學。"
+    detail: "《宋書》載元嘉十五年徵雷次宗到京師開館。《通鑑》敘四學，無確月。"
+    sources: ["資治通鑑·卷123", "宋書·雷次宗傳"]
+    status: draft
+
+  - id: cn.439-wei-unifies-north
+    type: siege
+    title: "北魏攻下姑臧，統一北方"
+    start: "439-06"
+    end: "439-09"
+    place: cn.guzang
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾", "源賀"]}
+      - {polity: "cn.ju-qu", leaders: ["沮渠牧犍"]}
+    winner: cn.tuoba
+    routes:
+      - {polity: "cn.tuoba", kind: "march", path: ["cn.pingcheng-han", "cn.shengle", [111.1, 39.83], "cn.tongwan", [106.4, 37.86], "cn.guzang"]}
+    kid: "拓跋燾帶兵走到河西。姑臧的北涼王出城投降，黃河流域和河西走廊大部分地區由北魏管轄。"
+    detail: "六月發平城，八月圍姑臧，九月受降。沮渠氏仍有餘部，後來退到高昌。統一北方指華北主要農耕政權，草原與遼東仍有其他政權。"
+    sources: ["資治通鑑·卷123", "魏書·世祖紀下"]
+    status: draft
+
+  - id: cn.442-song-takes-qiuchi
+    type: battle
+    title: "宋軍進入仇池"
+    start: "442-05"
+    place: cn.qiuchi
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["裴方明", "劉真道"]}
+      - {polity: "cn.yang-maosou", leaders: ["楊難當"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "march", path: ["cn.nanzheng", "cn.yangpingguan", "cn.wuxing-fort", "cn.qiuchi"]}
+      - {polity: "cn.yang-maosou", kind: "retreat", path: ["cn.qiuchi", "cn.qishan", "cn.shanggui"]}
+    kid: "劉宋派兵從漢中打進仇池。楊難當逃到北魏。仇池周圍的山谷很快又成為兩國爭奪的地方。"
+    detail: "五月宋軍取武興、下辯、白水。七月魏遣兵，翌年北魏重新控制仇池，楊氏支族仍在各地。"
+    sources: ["資治通鑑·卷124", "宋書·氐胡傳"]
+    status: draft
+
+  - id: cn.442-liang-takes-gaochang
+    type: battle
+    title: "沮渠無諱轉到高昌"
+    start: "442-09"
+    place: cn.gaochang
+    importance: 2
+    sides:
+      - {polity: "cn.ju-qu", leaders: ["沮渠無諱", "衛興奴"]}
+      - {polity: "cn.local", leaders: ["闞爽"]}
+    winner: cn.ju-qu
+    routes:
+      - {polity: "cn.ju-qu", kind: "march", path: ["cn.dunhuang-city", [93.07, 40.3], [90.9, 40.52], [90.2, 42.67], "cn.gaochang"]}
+    kid: "北涼餘部離開敦煌，穿越沙地來到高昌。沮渠無諱派兵攻進城，高昌成了沮渠家新的據點。"
+    detail: "四月西就鄯善；八月轉向高昌；九月衛興奴襲城。路線僅示河西至鄯善、高昌的綠洲走廊。"
+    sources: ["資治通鑑·卷124", "魏書·沮渠蒙遜傳"]
+    status: draft
+
+  - id: cn.445-yuanjia-calendar
+    type: story
+    title: "何承天的新曆開始使用"
+    start: "445-01"
+    place: cn.jiankang-palace
+    importance: 3
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["何承天"]}
+    kid: "何承天用觀測和計算改進曆法。元嘉曆從新年開始使用，幫人們推算每個月和節氣。"
+    detail: "444 十二月議曆，445 正月辛卯朔始行新曆。"
+    sources: ["資治通鑑·卷124", "宋書·律曆志中"]
+    status: draft
+
+  - id: cn.446-song-lin-yi
+    type: battle
+    title: "宗愨隨宋軍南下林邑"
+    start: "446-02"
+    end: "446-05"
+    place: cn.xianglin
+    importance: 2
+    sides:
+      - {polity: "cn.liu-yu-song", leaders: ["檀和之", "宗愨"]}
+      - {polity: "cn.lam-ap", leaders: ["范陽邁"]}
+    winner: cn.liu-yu-song
+    routes:
+      - {polity: "cn.liu-yu-song", kind: "naval", path: ["cn.longbian", [106.6, 20.3], "cn.futao", [107.16, 16.75], "cn.xianglin"]}
+    kid: "交州和林邑多年有爭執。宗愨跟檀和之南下，攻下幾座城。宋軍撤走後，林邑仍然存在。"
+    detail: "二月先圍區粟，五月克區粟並至林邑都。都城地望有異說，沿沿海平原與近海取近似。"
+    sources: ["資治通鑑·卷124", "宋書·林邑國傳"]
+    status: draft
+
+  - id: cn.446-wei-buddhist-persecution
+    type: politics
+    title: "北魏下令禁佛"
+    start: "446-03"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: "cn.tuoba", leaders: ["拓跋燾", "崔浩"]}
+    kid: "拓跋燾出兵到長安時，在佛寺裡發現武器。朝廷接著下令破壞佛寺和佛像，僧人被迫離開。"
+    detail: "二月因蓋吳事件搜查長安寺院，三月擴大禁佛。452 文成帝即位後准許佛教恢復。"
+    sources: ["資治通鑑·卷124", "魏書·釋老志"]
+    status: draft

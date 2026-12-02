@@ -95,6 +95,7 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 - 新增前先 grep 確認沒有重複（同地不同名要合併成 aliases）。
 - 地點只在被事件、路線、勢力根據地引用，或 `tier ≤ 2` 時才會輸出到畫面。
 - 時代 `meta.yaml` 設 `referenced_places_only: true` 時只輸出被引用的地點，不帶入 tier 1–2 共用地點（避免赤壁、官渡等三國地點出現在其他朝代）。秦、西漢、西晉都已設定；東漢以外的新朝代預設都要加。
+- 時代 `meta.yaml` 設 `approx_until: "<日期>"` 時，這個日期以前畫面只顯示「約 西元前 X 年」，不顯示月份與紀年（西周共和以前）。這段的事件日期一律加 `~`，沒有月份史料就寫 `~YYYY-01`，不要硬編月份。
 
 ## 5. 勢力 `polities.yaml`
 

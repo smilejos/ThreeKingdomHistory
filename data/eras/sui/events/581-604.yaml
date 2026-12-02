@@ -1,0 +1,496 @@
+events:
+  - id: cn.581-sui-founded
+    type: founding
+    title: "楊堅受禪，建立隋朝"
+    start: "581-02"
+    place: cn.changan
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "北周皇帝把帝位交給楊堅。楊堅建立隋朝，接管北周原有的地盤，並把這一年叫作開皇元年。"
+    detail: "二月甲子，北周靜帝交出璽冊，楊堅即位改元開皇。地圖在這個月直接以隋色承接北周實控區。"
+    sources: [隋書·卷1, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.581-kaihuang-law
+    type: politics
+    title: "隋頒行開皇新律"
+    start: "581-10"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 高熲, 裴政]}
+    kid: "楊堅請官員改寫法律，把一些太重的刑罰拿掉，讓官員有一套共同的規則可用。"
+    detail: "十月戊子始行新律。開皇三年又命蘇威、牛弘等刪修，約束為五百條。"
+    sources: [隋書·卷1, 資治通鑑·卷175, 隋書·刑法志]
+    status: draft
+
+  - id: cn.582-chen-shubao
+    type: succession
+    title: "陳叔寶繼承陳朝"
+    start: "582-01"
+    place: cn.moling
+    importance: 2
+    sides:
+      - {polity: cn.chen-south, leaders: [陳頊, 陳叔寶]}
+    kid: "陳宣帝去世，太子陳叔寶接下帝位。隋將高熲建議不趁陳朝辦喪事出兵，隋軍於次月撤回。"
+    detail: "正月陳宣帝陳頊卒，太子叔寶即位。高熲請班師見二月己丑。"
+    sources: [陳書·後主紀, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.582-tujue-raids
+    type: battle
+    title: "突厥騎兵越過北方邊塞"
+    start: "582-05"
+    place: cn.linyu-pass
+    importance: 2
+    sides:
+      - {polity: cn.tujue, leaders: [沙鉢略可汗], team: 1}
+      - {polity: cn.gao-baoning, leaders: [高寶寧], team: 1}
+      - {polity: cn.sui, leaders: [韓僧壽, 李光], team: 2}
+    kid: "隋和突厥在北境接連交戰。高寶寧帶突厥軍進攻平州，其他部隊也從不同方向越過長城。"
+    detail: "五月己未，高寶寧引突厥攻平州。雞頭山是此前四月交戰處，五月的地圖路線依平州與塞北方向示意。"
+    routes:
+      - {polity: cn.gao-baoning, kind: march, path: [cn.longcheng-yan, [119.3, 41.0], cn.linyu-pass]}
+      - {polity: cn.tujue, kind: march, path: [cn.baidao, cn.shengle, cn.sang-gan-sui, cn.shanyang-sui]}
+    sources: [隋書·卷1, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.582-daxing-building
+    type: politics
+    title: "宇文愷規劃大興新城"
+    start: "582-06"
+    place: cn.changan
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
+    kid: "用了很久的長安城損壞不少。楊堅下令另建新城，宇文愷參與規劃新的街道、城門和宮殿。"
+    detail: "六月丙申詔營新都，十二月命名大興，次年三月遷入。事件地點採當時仍用的舊都。"
+    sources: [隋書·卷1, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.583-move-to-daxing
+    type: migration
+    title: "隋文帝搬進大興城"
+    start: "583-03"
+    end: "583-03"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
+    kid: "楊堅把朝廷搬進大興城。新城在漢代長安的東南方，後來唐朝也以這座城為首都。"
+    detail: "三月丙辰文帝入新都。北周與隋初的長安取漢故城附近。"
+    routes:
+      - {polity: cn.sui, kind: migration, path: [cn.changan, cn.daxing]}
+    sources: [隋書·卷1, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.583-gaobaoning-falls
+    type: battle
+    title: "陰壽出盧龍塞，取回營州"
+    start: "583-04"
+    end: "583-04"
+    place: cn.longcheng-yan
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [陰壽]}
+      - {polity: cn.gao-baoning, leaders: [高寶寧]}
+    winner: cn.sui
+    kid: "北齊滅亡後，高寶寧還控制著和龍。隋將陰壽出盧龍塞，打到和龍城附近，高寶寧失去了原先掌控的城縣。"
+    detail: "四月庚辰高寶寧棄城出走，後奔契丹而被部下殺死。終止其郡格控制。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.ji-yan, cn.lulongsai, [119.8, 41.2], cn.longcheng-yan]}
+    sources: [隋書·卷1, 資治通鑑·卷175]
+    status: draft
+
+  - id: cn.583-zhangsun-sheng-and-tujue
+    type: alliance
+    title: "長孫晟遊說阿波，突厥分裂加深"
+    start: "583-05"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [長孫晟, 竇榮定]}
+      - {polity: cn.tujue, leaders: [沙鉢略可汗]}
+      - {polity: cn.tujue-west, leaders: [阿波可汗]}
+    kid: "長孫晟熟悉草原上各部的關係。他在涼州勸阿波聯絡西邊的部眾，突厥幾位可汗之間的裂痕越來越大。"
+    detail: "五月竇榮定在涼州迎戰阿波，長孫晟遣使遊說。沙鉢略後來襲阿波牙帳，阿波西奔達頭。用五月標記逐步形成的分裂。"
+    sources: [隋書·卷1, 資治通鑑·卷175, 隋書·長孫晟傳]
+    status: draft
+
+  - id: cn.583-zhou-xian
+    type: politics
+    title: "開皇新政，州直接管縣"
+    start: "583-11"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 楊尚希, 蘇威]}
+    kid: "原本州下面有郡，郡再管縣。楊堅拿掉中間一層，讓州直接管縣，減少重疊的官署。"
+    detail: "十一月甲午罷天下諸郡。隋承北周舊制，設州、郡、縣，至此改州縣二級。畫面以 609 年的郡格回推位置。"
+    sources: [隋書·卷1, 資治通鑑·卷175, 隋書·卷29]
+    status: draft
+
+  - id: cn.584-guangtong-canal
+    type: politics
+    title: "廣通渠把糧船引進關中"
+    start: "584-06"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
+    kid: "渭水泥沙多，載糧的船不容易走。宇文愷帶人開了一條渠，讓糧食從潼關一帶更順利地送到大興。"
+    detail: "六月壬子開渠，自大興城東至潼關，連接渭河與黃河的漕路。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.tongguan, [109.72, 34.50], cn.xin-feng, cn.daxing]}
+    sources: [隋書·卷1, 資治通鑑·卷176]
+    status: draft
+
+  - id: cn.585-community-granaries
+    type: politics
+    title: "開皇之治，鄉里存糧備荒"
+    start: "585-05"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 長孫平]}
+    kid: "如果收成不好，糧食從哪裡來？長孫平建議每戶按家境存一些糧，讓鄉里在缺糧時取用。這種糧倉叫義倉。"
+    detail: "五月甲申初詔郡縣置義倉。開皇治理跨多年，此卡以可紀月的措施作代表。"
+    sources: [隋書·卷1, 資治通鑑·卷176]
+    status: draft
+
+  - id: cn.585-shabolue-envoy
+    type: alliance
+    title: "沙鉢略向隋遣使"
+    start: "585-07"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 長孫晟]}
+      - {polity: cn.tujue, leaders: [沙鉢略可汗]}
+    kid: "連年交戰後，突厥的沙鉢略派使者與隋談和。部眾遇到困難時，雙方也開始互相請求幫助。"
+    detail: "《隋書》七月壬午書沙鉢略上表稱臣。《通鑑》八月繫使者庫合真到長安及隋帝回詔。"
+    sources: [隋書·卷1, 資治通鑑·卷176]
+    status: draft
+
+  - id: cn.587-annual-recommendations
+    type: politics
+    title: "各州每年舉薦人才"
+    start: "587-01"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "楊堅請每個州每年舉薦三個人，讓朝廷有機會認識各地的人才。"
+    detail: "正月乙未詔諸州每歲貢三人，屬地方薦舉。進士科制度另見大業年間事件。"
+    sources: [隋書·卷1, 通典·選舉]
+    status: draft
+
+  - id: cn.587-shanyang-ditch
+    type: politics
+    title: "隋疏通山陽瀆"
+    start: "587-04"
+    place: cn.shanyang-canal
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "隋在長江和淮水之間疏通水道，讓江淮的船更容易往來。"
+    detail: "四月於揚州開山陽瀆以通運。大業元年又大修邗溝。"
+    sources: [資治通鑑·卷176]
+    status: draft
+
+  - id: cn.587-later-liang-ends
+    type: politics
+    title: "隋接管江陵，後梁結束"
+    start: "587-09"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 崔弘度]}
+      - {polity: cn.hou-liang, leaders: [蕭琮, 蕭巖]}
+      - {polity: cn.chen-south, leaders: [陳慧紀]}
+    kid: "後梁國君蕭琮到長安時，隋派兵接管江陵。後梁有些官員和百姓投奔陳朝，江陵的後梁朝廷就此結束。"
+    detail: "八月徵蕭琮入朝，九月蕭巖等奔陳，隋廢梁國。"
+    sources: [隋書·卷1, 隋書·蕭巋傳, 資治通鑑·卷176]
+    status: draft
+
+  - id: cn.588-chen-campaign
+    type: politics
+    title: "隋從長江上下游出兵"
+    start: "588-10"
+    end: "589-01"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 楊素, 賀若弼, 韓擒虎]}
+      - {polity: cn.chen-south, leaders: [陳叔寶]}
+    kid: "隋從長江沿岸分隊出發。上游的軍隊牽制陳的水軍，下游兩支軍隊找機會渡江，朝建康前進。"
+    detail: "十月置淮南行臺，諸軍分道。十一月文帝餞師，翌年正月克建康。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.yongan, cn.zigui, cn.yiling, cn.jiangling], start: "588-11", end: "589-01"}
+      - {polity: cn.sui, kind: march, path: [cn.shouchun, cn.liyang, cn.niuzhu], start: "588-11", end: "589-01"}
+    sources: [隋書·卷1, 資治通鑑·卷176]
+    status: draft
+
+  - id: cn.589-sui-unifies
+    type: battle
+    title: "隋軍進入建康，南北再統一"
+    start: "589-01"
+    place: cn.moling
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [賀若弼, 韓擒虎, 楊廣]}
+      - {polity: cn.chen-south, leaders: [陳叔寶, 蕭摩訶]}
+    winner: cn.sui
+    kid: "賀若弼和韓擒虎從兩處渡過長江，先後向建康推進。陳叔寶被俘，南北長期分立的局面結束了。"
+    detail: "正月賀若弼自廣陵渡江，韓擒虎自橫江渡採石。賀若弼破陳軍於蔣山以南，韓擒虎先入朱雀門。南方個別州郡的接管延續在後。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.guangling-city, cn.jingkou, [119.02, 32.13], cn.moling]}
+      - {polity: cn.sui, kind: march, path: [cn.liyang, cn.niuzhu, [118.67, 31.91], cn.moling]}
+    sources: [隋書·卷1, 陳書·後主紀, 資治通鑑·卷177]
+    status: draft
+
+  - id: cn.589-chen-court-resettles
+    type: migration
+    title: "陳叔寶和舊朝官員北上"
+    start: "589-03"
+    end: "589-04"
+    place: cn.changan
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+      - {polity: cn.chen-south, leaders: [陳叔寶]}
+    kid: "陳朝結束後，陳叔寶和舊朝官員離開建康。楊堅讓人準備住處，安置北上的人。"
+    detail: "三月己巳，陳叔寶及王公百司發建康；四月隋軍凱旋入京。"
+    routes:
+      - {polity: cn.sui, kind: migration, path: [cn.moling, cn.shouchun, cn.chenliu, cn.luoyang, cn.tongguan, cn.daxing]}
+    sources: [資治通鑑·卷177]
+    status: draft
+
+  - id: cn.590-military-households
+    type: politics
+    title: "軍戶也進入州縣名冊"
+    start: "590-05"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "以前有些軍人另有名冊。隋讓軍人的戶口和農田由州縣登記，軍隊仍照舊由軍府指揮。"
+    detail: "五月乙未詔軍人悉屬州縣，墾田、籍帳與民同，軍府統領仍舊。"
+    sources: [隋書·卷2, 資治通鑑·卷177]
+    status: draft
+
+  - id: cn.590-jiangnan-uprisings
+    type: battle
+    title: "江南多處起兵反隋"
+    start: "~590-11"
+    end: "~591-01"
+    place: cn.qiantang-sui
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊素, 來護兒]}
+      - {polity: cn.local, leaders: [高智慧, 沈玄懀]}
+    winner: cn.sui
+    kid: "陳朝亡後，江南換了許多地方官，有些人擔心被搬離家鄉。高智慧等人起兵，隋將楊素渡江，接連擊敗各支隊伍。"
+    detail: "《通鑑》插敘於開皇十年冬，確月未載。錢塘江兩岸是其中一處戰場，後續追至閩越。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.guangling-city, cn.jingkou, cn.piling-sui, cn.qiantang-sui], start: "~590-11", end: "~590-12"}
+      - {polity: cn.sui, kind: march, path: [cn.qiantang-sui, cn.shanyin, [121.05, 28.86]], start: "~590-12", end: "~591-01"}
+    sources: [隋書·卷2, 隋書·楊素傳, 資治通鑑·卷177]
+    status: draft
+
+  - id: cn.590-lady-xian
+    type: battle
+    title: "冼夫人派兵解廣州之圍"
+    start: "~590-12"
+    place: cn.panyu
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [冼夫人, 馮盎, 裴矩]}
+      - {polity: cn.local, leaders: [王仲宣]}
+    winner: cn.sui
+    kid: "王仲宣帶兵圍住廣州。冼夫人派馮盎出兵，和裴矩等人配合，解了廣州之圍。"
+    detail: "《通鑑》繫於開皇十年末，確月未載。冼夫人後受封譙國夫人。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [[114.93, 25.85], [114.34, 25.32], [114.29, 24.70], [113.54, 24.80], cn.panyu]}
+      - {polity: cn.sui, kind: march, path: [[111.89, 21.86], [112.44, 23.06], cn.panyu]}
+    sources: [隋書·譙國夫人傳, 資治通鑑·卷177]
+    status: draft
+
+  - id: cn.593-renshou-palace
+    type: politics
+    title: "隋在岐州北面建仁壽宮"
+    start: "593-02"
+    place: cn.ren-shou-palace
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 楊素, 宇文愷]}
+    kid: "隋在岐州北方的山谷建宮殿。工程很趕，許多被徵來工作的人受了苦。"
+    detail: "二月丙午詔營仁壽宮，楊素監建，宇文愷參與。開皇十五年三月宮成。"
+    sources: [隋書·卷2, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.594-famine-relocation
+    type: migration
+    title: "關中缺糧，百姓向洛陽找糧"
+    start: "594-08"
+    end: "594-08"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "關中遇到大旱，很多人沒飯吃。楊堅帶著缺糧的百姓往東，到洛陽一帶找糧食。"
+    detail: "八月辛未帝率戶口就食洛陽。此時的洛陽地點用漢魏城，隋東都尚未新建。"
+    routes:
+      - {polity: cn.sui, kind: migration, path: [cn.daxing, cn.xin-feng, cn.tongguan, cn.hangu, cn.luoyang]}
+    sources: [隋書·卷2, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.597-shi-wansui-southwest
+    type: battle
+    title: "史萬歲沿山谷進入西南"
+    start: "597-02"
+    place: cn.dianchi
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [史萬歲]}
+      - {polity: cn.local, leaders: [爨震]}
+    winner: cn.sui
+    kid: "西南的爨震有自己的部眾。史萬歲帶隋軍走山谷深入，爨震最後向隋軍請降。"
+    detail: "二月癸未書史萬歲平南寧羌，行經南寧山谷與盤江。滇池為爨氏勢力方向，線為黔滇交通走廊近似。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [[107.57, 27.17], [106.71, 26.56], [105.95, 25.50], [104.85, 25.02], [103.80, 25.38], cn.dianchi]}
+    sources: [隋書·卷2, 隋書·史萬歲傳, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.597-calendar-revised
+    type: politics
+    title: "張冑玄修訂曆法"
+    start: "597-04"
+    place: cn.daxing
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [張冑玄, 楊素, 牛弘]}
+    kid: "人們要知道節氣和日期，才能安排耕作和節日。張冑玄和其他官員比對算法，修成一部新曆。"
+    detail: "四月戊寅詔頒張冑玄新曆。"
+    sources: [隋書·律曆志, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.598-wen-attacks-goguryeo
+    type: battle
+    title: "隋文帝出兵高句麗，遇上風雨和疫病"
+    start: "598-06"
+    end: "598-09"
+    place: cn.linyu-pass
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊諒, 周羅睺]}
+      - {polity: cn.goguryeo, leaders: [嬰陽王]}
+    kid: "高句麗先出兵遼西，隋文帝便派水陸兩軍反擊。陸軍碰上大雨和疾病，水軍遇到風浪，兩路都撤回了。"
+    detail: "六月丙寅黜高麗王元官爵，九月己丑班師。這次在隋文帝時期，先於隋煬帝的三次出征。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.ji-yan, cn.linyu-pass, cn.longcheng-yan, cn.liaoshui-ford], start: "598-06", end: "598-08"}
+      - {polity: cn.sui, kind: naval, path: [[119.94, 37.58], [122.52, 37.50], [124.75, 38.54], cn.pyongyang-sui], start: "598-06", end: "598-08"}
+    sources: [隋書·卷2, 隋書·卷81, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.599-qimin-at-dali
+    type: alliance
+    title: "啟民可汗在大利城安置部眾"
+    start: "599-10"
+    place: cn.shengle
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 長孫晟]}
+      - {polity: cn.tujue, leaders: [啟民可汗]}
+    kid: "突利可汗戰敗後投奔隋。楊堅給他啟民可汗的稱號，讓長孫晟建大利城，安置跟著他來的人。"
+    detail: "十月甲午冊啟民，命築大利城。隋治與東突厥內附部落在這一帶並存，圖格取隋設城。"
+    sources: [隋書·卷2, 隋書·長孫晟傳, 資治通鑑·卷178]
+    status: draft
+
+  - id: cn.600-yang-guang-heir
+    type: succession
+    title: "楊廣成為太子"
+    start: "600-11"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 楊勇, 楊廣, 獨孤皇后]}
+    kid: "楊堅先廢掉太子楊勇，接著改立楊廣。朝廷原本預備由哥哥繼位，這下改成了弟弟。"
+    detail: "十月乙丑廢勇，十一月戊子立晉王廣。"
+    sources: [隋書·卷2, 資治通鑑·卷179]
+    status: draft
+
+  - id: cn.601-renshou-era
+    type: politics
+    title: "隋文帝改元仁壽"
+    start: "601-01"
+    place: cn.daxing
+    importance: 3
+    sides:
+      - {polity: cn.sui, leaders: [楊堅]}
+    kid: "隋文帝換了年號，新的一年開始稱仁壽元年。官府也用新年號記錄日期。"
+    detail: "正月乙酉朔赦天下、改元。"
+    sources: [隋書·卷2, 資治通鑑·卷179]
+    status: draft
+
+  - id: cn.602-empress-dugu-dies
+    type: death
+    title: "獨孤皇后去世"
+    start: "602-08"
+    place: cn.ren-shou-palace
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [獨孤皇后, 楊堅]}
+    kid: "獨孤皇后在仁壽宮去世。她和楊堅常一起商量朝政，朝中曾把兩人並稱為「二聖」。"
+    detail: "八月甲子，皇后獨孤氏崩。二聖稱號見本傳。"
+    sources: [隋書·卷2, 隋書·文獻獨孤皇后傳, 資治通鑑·卷179]
+    status: draft
+
+  - id: cn.602-ly-phat-tu-surrenders
+    type: surrender
+    title: "交州的李佛子向劉方投降"
+    start: "602-12"
+    place: cn.co-loa
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [劉方]}
+      - {polity: cn.ly-bi, leaders: [李佛子]}
+    kid: "李佛子在交州有自己的軍隊，親族也守著城池。隋派劉方南下，李佛子最後投降。"
+    detail: "《隋書》十二月記遣劉方討平；《通鑑》於仁壽二年年末敘述都隆嶺與李佛子請降。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [[108.72, 22.07], [106.75, 21.85], cn.longbian, cn.co-loa]}
+    sources: [隋書·卷2, 隋書·劉方傳, 資治通鑑·卷179]
+    status: draft
+
+  - id: cn.604-wen-di-dies
+    type: death
+    title: "隋文帝去世，楊廣即位"
+    start: "604-07"
+    place: cn.ren-shou-palace
+    importance: 1
+    sides:
+      - {polity: cn.sui, leaders: [楊堅, 楊廣]}
+    kid: "開創隋朝的楊堅在仁壽宮去世。太子楊廣接過帝位，後來被稱為隋煬帝。"
+    detail: "七月丁未文帝崩，乙卯發喪、太子即位。文帝死因的傳說不作定論。大業改元在次年正月。"
+    sources: [隋書·卷2, 資治通鑑·卷180]
+    status: draft
+
+  - id: cn.604-yang-liang-rebels
+    type: battle
+    title: "漢王楊諒在晉陽起兵"
+    start: "604-07"
+    end: "604-08"
+    place: cn.jinyang
+    importance: 2
+    sides:
+      - {polity: cn.yang-liang, leaders: [楊諒]}
+      - {polity: cn.sui, leaders: [楊素]}
+    winner: cn.sui
+    kid: "楊廣即位後，弟弟楊諒在晉陽出兵反抗。楊素帶隋軍從河東北上，楊諒很快投降。"
+    detail: "七月楊諒反，八月楊素破其軍，楊諒請降。太原與河東之間取汾水通道。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.pubanjin, cn.huoyi, [111.77, 37.15], cn.jinyang], start: "604-08", end: "604-08"}
+      - {polity: cn.yang-liang, kind: march, path: [cn.jinyang, [111.77, 37.15], cn.huoyi], start: "604-07", end: "604-08"}
+    sources: [隋書·漢王諒傳, 資治通鑑·卷180]
+    status: draft

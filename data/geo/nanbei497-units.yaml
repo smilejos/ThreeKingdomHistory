@@ -1,0 +1,276 @@
+# 譚其驤主編《中國歷史地圖集》第四冊，南齊建武四年／北魏太和二十一年（497）「齊、魏時期全圖」。
+# 北方按同年州郡、軍鎮分幅，南方以齊魏全圖及《南齊書·州郡志》實土郡選樣，參考宋、梁、陳地圖接續。
+# 較早或較晚的城鎮以同一地理格表示，僑郡併入所在地。zhou 是查找點位的地理分區。
+# 郡界由治所與附近古縣近似。漠地、吐谷渾等邊界以活動區代表點描繪。
+unit_set: nanbei497
+map:
+  projection: {parallels: [23, 43], center: 108}
+  units_bbox: [87, 14.3, 130, 50.5]
+  units_lat: 31.9
+  base_bbox: [74, 3, 148, 56]
+  relief_bbox: [74, 3, 148, 56]
+  view: [87.5, 15.0, 129, 48.5]
+zhou_bbox:
+  洛河: [110.0, 33.0, 115.5, 36.0]
+  河北: [113.8, 35.4, 119.3, 39.6]
+  青兗: [114.0, 34.2, 123.3, 38.5]
+  淮北: [113.0, 31.7, 119.2, 35.5]
+  幽燕: [113.8, 38.7, 121.0, 42.4]
+  遼東: [119.3, 37.2, 129.0, 45.5]
+  河東: [109.7, 34.6, 114.9, 41.2]
+  朔塞: [105.7, 36.8, 115.0, 43.8]
+  漠南: [96.0, 42.0, 119.0, 53.0]
+  關中: [105.6, 33.3, 110.8, 38.4]
+  河西: [88.6, 34.4, 105.4, 43.6]
+  隴右: [102.5, 32.1, 108.4, 36.8]
+  巴蜀: [100.7, 26.5, 110.0, 34.0]
+  寧州: [97.7, 22.0, 107.5, 29.6]
+  江漢: [108.0, 27.5, 115.5, 34.1]
+  湘江: [109.3, 23.8, 115.0, 29.8]
+  江州: [112.9, 23.8, 120.8, 31.8]
+  江淮: [115.3, 29.7, 121.9, 34.4]
+  吳越: [116.6, 26.9, 122.8, 32.0]
+  交趾: [104.3, 15.1, 110.6, 23.6]
+  嶺南: [107.0, 18.1, 117.8, 26.5]
+units:
+  # 洛河
+  - {id: nanbei497.henan, name: 河南郡, zhou: 洛河, seat: 洛陽|雒陽, anchors: [河南, 鞏, 緱氏]}
+  - {id: nanbei497.xingyang, name: 滎陽郡, zhou: 洛河, seat: 滎陽, anchors: [京, 成皋, 苑陵]}
+  - {id: nanbei497.hongnong, name: 恒農郡, zhou: 洛河, seat: 弘農|恒農, anchors: [盧氏, 華陰]}
+  - {id: nanbei497.shangluo, name: 上洛郡, zhou: 洛河, seat: 上洛|上雒, anchors: [商]}
+  - {id: nanbei497.ji, name: 汲郡, zhou: 洛河, seat: 汲, anchors: [朝歌, 林慮|隆慮]}
+  - {id: nanbei497.henei, name: 河內郡, zhou: 洛河, seat: 野王, anchors: [溫, 軹, 修武]}
+  # 河北
+  - {id: nanbei497.guangping, name: 廣平郡, zhou: 河北, seat: 廣平, anchors: [南和]}
+  - {id: nanbei497.yangping, name: 陽平郡, zhou: 河北, seat: 元城, anchors: [館陶]}
+  - {id: nanbei497.wei, name: 魏郡, zhou: 河北, seat: 鄴, anchors: [黎陽, 蕩陰], aliases: [{"name": "司州魏郡", "note": "東魏、北齊鄴北城與鄴南城同格"}]}
+  - {id: nanbei497.dunqiu, name: 頓丘郡, zhou: 河北, seat: 頓丘, anchors: [繁陽]}
+  - {id: nanbei497.zhao, name: 趙郡, zhou: 河北, seat: 平棘, anchors: [趙城]}
+  - {id: nanbei497.julu, name: 鉅鹿郡, zhou: 河北, seat: 廮陶|癭陶}
+  - {id: nanbei497.anping, name: 長樂郡, zhou: 河北, seat: 信都, anchors: [下博]}
+  - {id: nanbei497.pingyuan, name: 平原郡, zhou: 河北, seat: 平原, anchors: [高唐, 安德]}
+  - {id: nanbei497.leling, name: 樂陵郡, zhou: 河北, seat: 樂陵, anchors: [厭次, 般]}
+  - {id: nanbei497.bohai, name: 渤海郡, zhou: 河北, seat: 南皮}
+  - {id: nanbei497.zhangwu, name: 章武郡, zhou: 河北, seat: 章武, anchors: [文安]}
+  - {id: nanbei497.hejian, name: 河間郡, zhou: 河北, seat: 樂城, anchors: [成平]}
+  - {id: nanbei497.gaoyang, name: 高陽郡, zhou: 河北, seat: 高陽}
+  - {id: nanbei497.boling, name: 博陵郡, zhou: 河北, seat: 安平, anchors: [饒陽]}
+  - {id: nanbei497.qinghe, name: 清河郡, zhou: 河北, seat: 清河|清陽, anchors: [東武城, 貝丘, 鄃]}
+  - {id: nanbei497.zhongshan, name: 中山郡, zhou: 河北, seat: 盧奴, anchors: [魏昌]}
+  - {id: nanbei497.changshan, name: 常山郡, zhou: 河北, seat: 真定, anchors: [井陘]}
+  # 青兗
+  - {id: nanbei497.chenliu, name: 陳留郡, zhou: 青兗, seat: 陳留, anchors: [浚儀, 圉]}
+  - {id: nanbei497.puyang, name: 濮陽郡, zhou: 青兗, seat: 鄄城, anchors: [廩丘]}
+  - {id: nanbei497.dong, name: 東郡, zhou: 青兗, seat: 滑臺|白馬}
+  - {id: nanbei497.jiyin, name: 濟陰郡, zhou: 青兗, seat: 定陶, anchors: [冤句, 乘氏]}
+  - {id: nanbei497.gaoping, name: 高平郡, zhou: 青兗, seat: 鉅野|巨野, anchors: [金鄉, 昌邑]}
+  - {id: nanbei497.rencheng, name: 任城郡, zhou: 青兗, seat: 任城}
+  - {id: nanbei497.dongping, name: 東平郡, zhou: 青兗, seat: 須昌, anchors: [無鹽]}
+  - {id: nanbei497.jibei, name: 濟北郡, zhou: 青兗, seat: 盧, anchors: [穀城|谷城, 肥城]}
+  - {id: nanbei497.taishan, name: 泰山郡, zhou: 青兗, seat: 奉高, anchors: [嬴, 牟, 梁父]}
+  - {id: nanbei497.dongpingyang, name: 東平陽郡, zhou: 青兗, seat: 東平陽|平陽, anchors: [新泰]}
+  - {id: nanbei497.lu, name: 魯郡, zhou: 青兗, seat: 魯, anchors: [鄒, 汶陽]}
+  - {id: nanbei497.qi, name: 齊郡, zhou: 青兗, seat: 臨淄, anchors: [益都|廣固]}
+  - {id: nanbei497.jinan, name: 濟南郡, zhou: 青兗, seat: 歷城, anchors: [著]}
+  - {id: nanbei497.lean, name: 樂安郡, zhou: 青兗, seat: 博昌, anchors: [千乘, 臨濟]}
+  - {id: nanbei497.chengyang, name: 東莞郡（莒）, zhou: 青兗, seat: 莒, anchors: [諸]}
+  - {id: nanbei497.donglai, name: 東萊郡, zhou: 青兗, seat: 掖, anchors: [牟平]}
+  - {id: nanbei497.changguang, name: 長廣郡, zhou: 青兗, seat: 膠東|即墨, anchors: [不其, 挺]}
+  - {id: nanbei497.dongguan, name: 東安郡, zhou: 青兗, seat: 東莞, anchors: [蓋]}
+  # 淮北
+  - {id: nanbei497.yingchuan, name: 潁川郡, zhou: 淮北, seat: 長社, anchors: [許昌|許, 臨潁]}
+  - {id: nanbei497.runan, name: 汝南郡, zhou: 淮北, seat: 懸瓠, anchors: [汝陽|汝南, 新息, 平輿]}
+  - {id: nanbei497.xiangcheng, name: 襄城郡, zhou: 淮北, seat: 襄城, anchors: [郟, 繁昌]}
+  - {id: nanbei497.ruyin, name: 汝陰郡, zhou: 淮北, seat: 汝陰|女陰}
+  - {id: nanbei497.liang, name: 梁郡, zhou: 淮北, seat: 睢陽, anchors: [虞, 下邑]}
+  - {id: nanbei497.pei, name: 沛郡, zhou: 淮北, seat: 相, anchors: [蘄, 臨渙]}
+  - {id: nanbei497.qiao, name: 譙郡, zhou: 淮北, seat: 譙, anchors: [酂|酇]}
+  - {id: nanbei497.yiyang, name: 弋陽郡, zhou: 淮北, seat: 弋陽, anchors: [光城]}
+  - {id: nanbei497.anfeng, name: 安豐郡, zhou: 淮北, seat: 安豐|蓼, anchors: [雩婁]}
+  - {id: nanbei497.xincai, name: 新蔡郡, zhou: 淮北, seat: 新蔡}
+  - {id: nanbei497.nantun, name: 南頓郡, zhou: 淮北, seat: 南頓, anchors: [項]}
+  - {id: nanbei497.chen, name: 陳郡, zhou: 淮北, seat: 陳, anchors: [武平]}
+  - {id: nanbei497.pengcheng, name: 彭城郡, zhou: 淮北, seat: 彭城, anchors: [蕭, 留]}
+  - {id: nanbei497.xiapi, name: 下邳郡, zhou: 淮北, seat: 下邳}
+  - {id: nanbei497.donghai, name: 東海郡, zhou: 淮北, seat: 郯城|郯, anchors: [朐]}
+  - {id: nanbei497.langya, name: 琅邪郡, zhou: 淮北, seat: 開陽, anchors: [臨沂, 即丘]}
+  - {id: nanbei497.huaiyang, name: 淮陽郡, zhou: 淮北, seat: 宿預|淮陽, anchors: [淮陰, 角城]}
+  - {id: nanbei497.xiapei, name: 沛郡（沛縣一帶）, zhou: 淮北, seat: 沛, anchors: [豐]}
+  # 幽燕
+  - {id: nanbei497.fanyang, name: 范陽郡, zhou: 幽燕, seat: 涿}
+  - {id: nanbei497.yan, name: 燕郡, zhou: 幽燕, seat: 薊}
+  - {id: nanbei497.beiping, name: 北平郡, zhou: 幽燕, seat: 徐無}
+  - {id: nanbei497.shanggu, name: 上谷郡, zhou: 幽燕, seat: 沮陽}
+  - {id: nanbei497.guangning, name: 廣寧郡, zhou: 幽燕, seat: 下洛|廣寧}
+  - {id: nanbei497.dai, name: 代郡, zhou: 幽燕, seat: 代, anchors: [靈丘]}
+  - {id: nanbei497.liaoxi, name: 遼西郡, zhou: 幽燕, seat: 陽樂|海陽}
+  # 遼東
+  - {id: nanbei497.changli, name: 營州昌黎郡, zhou: 遼東, seat: 和龍|龍城, anchors: [石城], aliases: [{"name": "龍城", "note": "北魏和龍鎮，後置營州"}]}
+  - {id: nanbei497.liaodong, name: 遼東, zhou: 遼東, seat: 襄平, anchors: [安市, 建安遼東], frontier: true}
+  - {id: nanbei497.lelang, name: 平壤地, zhou: 遼東, seat: 平壤, frontier: true}
+  - {id: nanbei497.xuantu, name: 國內城地, zhou: 遼東, seat: 國內城, anchors: [丸都], frontier: true}
+  - {id: nanbei497.daifang, name: 帶方地, zhou: 遼東, seat: 帶方, frontier: true}
+  # 河東
+  - {id: nanbei497.taiyuan, name: 太原郡, zhou: 河東, seat: 晉陽, anchors: [榆次, 祁]}
+  - {id: nanbei497.shangdang, name: 上黨郡, zhou: 河東, seat: 壺關, anchors: [潞, 襄垣]}
+  - {id: nanbei497.xihe, name: 西河郡, zhou: 河東, seat: 離石}
+  - {id: nanbei497.leping, name: 樂平郡, zhou: 河東, seat: 沾, anchors: [樂平]}
+  - {id: nanbei497.yanmen, name: 雁門郡, zhou: 河東, seat: 廣武, anchors: [原平]}
+  - {id: nanbei497.xinxing, name: 新興郡, zhou: 河東, seat: 九原, anchors: [定襄]}
+  - {id: nanbei497.pingyang, name: 平陽郡, zhou: 河東, seat: 平陽, anchors: [高涼]}
+  - {id: nanbei497.hedong, name: 河東郡, zhou: 河東, seat: 安邑, anchors: [蒲坂|蒲阪, 解]}
+  - {id: nanbei497.jianxing, name: 建興郡, zhou: 河東, seat: 高都, anchors: [端氏]}
+  - {id: nanbei497.hebin, name: 河西郡（黃河東岸）, zhou: 河東, seat: 介休, anchors: [永安|彘]}
+  - {id: nanbei497.daicheng, name: 代尹, zhou: 河東, seat: 平城, anchors: [雲中], aliases: [{"name": "恒州代郡", "note": "北魏遷洛後的平城區域"}]}
+  # 朔塞
+  - {id: nanbei497.daijun, name: 金河郡（盛樂）, zhou: 朔塞, seat: 盛樂}
+  - {id: nanbei497.wuyuan, name: 河套五原, zhou: 朔塞, seat: 九原, anchors: [臨河西]}
+  - {id: nanbei497.shuofang, name: 沃野鎮, zhou: 朔塞, seat: 沃野, frontier: true}
+  - {id: nanbei497.xia, name: 夏州化政郡, zhou: 朔塞, seat: 統萬城, aliases: [{"name": "統萬鎮", "note": "夏都舊城，北魏置鎮後為夏州"}]}
+  - {id: nanbei497.bogulu, name: 薄骨律鎮, zhou: 朔塞, seat: 薄骨律, frontier: true}
+  - {id: nanbei497.wuchuan, name: 武川鎮, zhou: 朔塞, seat: 武川, frontier: true}
+  - {id: nanbei497.fuming, name: 撫冥鎮, zhou: 朔塞, seat: 撫冥, frontier: true}
+  - {id: nanbei497.huaihuang, name: 懷荒鎮, zhou: 朔塞, seat: 懷荒, frontier: true}
+  - {id: nanbei497.rouxuan, name: 柔玄鎮, zhou: 朔塞, seat: 柔玄, frontier: true}
+  - {id: nanbei497.yuyi, name: 御夷鎮, zhou: 朔塞, seat: 御夷, frontier: true}
+  - {id: nanbei497.huaishuo, name: 懷朔鎮, zhou: 朔塞, seat: 懷朔, frontier: true}
+  # 漠南
+  - {id: nanbei497.khanate, name: 柔然可汗庭一帶, zhou: 漠南, seat: 可汗庭, anchors: [漠北東部, 漠北西部, 杭愛山北, 土拉河谷], frontier: true}
+  - {id: nanbei497.gobi, name: 漠南戈壁, zhou: 漠南, seat: 黑戈壁, anchors: [漠南西部, 戈壁中西], frontier: true}
+  - {id: nanbei497.gobi-east, name: 漠南東部, zhou: 漠南, seat: 戈壁中東, anchors: [漠南東部], frontier: true}
+  # 關中
+  - {id: nanbei497.jingzhao, name: 京兆郡, zhou: 關中, seat: 長安, anchors: [杜|杜陵, 霸城]}
+  - {id: nanbei497.fengyi, name: 馮翊郡, zhou: 關中, seat: 臨晉, anchors: [郃陽]}
+  - {id: nanbei497.fufeng, name: 扶風郡, zhou: 關中, seat: 郿, anchors: [武功]}
+  - {id: nanbei497.anding, name: 安定郡, zhou: 關中, seat: 臨涇, anchors: [朝那]}
+  - {id: nanbei497.beidi, name: 北地郡, zhou: 關中, seat: 富平（關中）, anchors: [泥陽, 土門]}
+  - {id: nanbei497.shiping, name: 始平郡, zhou: 關中, seat: 槐里, anchors: [好畤]}
+  - {id: nanbei497.xinping, name: 新平郡, zhou: 關中, seat: 白土, anchors: [三水]}
+  - {id: nanbei497.lingwu, name: 靈武郡, zhou: 關中, seat: 靈武}
+  # 河西
+  - {id: nanbei497.jincheng, name: 金城郡, zhou: 河西, seat: 金城, anchors: [榆中]}
+  - {id: nanbei497.xiping, name: 西平郡, zhou: 河西, seat: 西都|西平}
+  - {id: nanbei497.wuwei, name: 武威郡, zhou: 河西, seat: 姑臧}
+  - {id: nanbei497.zhangye, name: 張掖郡, zhou: 河西, seat: 觻得|張掖}
+  - {id: nanbei497.xijun, name: 西郡, zhou: 河西, seat: 日勒}
+  - {id: nanbei497.jiuquan, name: 酒泉郡, zhou: 河西, seat: 福祿|祿福}
+  - {id: nanbei497.dunhuang, name: 敦煌鎮, zhou: 河西, seat: 敦煌, anchors: [龍勒]}
+  - {id: nanbei497.xihai, name: 居延地, zhou: 河西, seat: 居延, frontier: true}
+  - {id: nanbei497.gaochang, name: 高昌郡, zhou: 河西, seat: 高昌, anchors: [交河], frontier: true}
+  - {id: nanbei497.jincang, name: 晉昌郡, zhou: 河西, seat: 冥安|宜禾（晉昌）}
+  - {id: nanbei497.jiankangwest, name: 建康郡（河西）, zhou: 河西, seat: 樂涫}
+  - {id: nanbei497.wushi, name: 武始郡, zhou: 河西, seat: 狄道}
+  - {id: nanbei497.fuxi, name: 伏俟城地, zhou: 河西, seat: 伏俟城, anchors: [青海南岸, 青海西岸], frontier: true}
+  # 隴右
+  - {id: nanbei497.longxi, name: 隴西郡, zhou: 隴右, seat: 襄武, anchors: [首陽]}
+  - {id: nanbei497.nanan, name: 南安郡, zhou: 隴右, seat: 獂道|豲道}
+  - {id: nanbei497.tianshui, name: 天水郡, zhou: 隴右, seat: 上邽}
+  - {id: nanbei497.lueyang, name: 略陽郡, zhou: 隴右, seat: 臨渭}
+  - {id: nanbei497.wudu, name: 武都郡, zhou: 隴右, seat: 下辯|下辨, anchors: [河池]}
+  - {id: nanbei497.yinping, name: 陰平郡, zhou: 隴右, seat: 陰平, anchors: [平武]}
+  - {id: nanbei497.xilong, name: 枹罕郡, zhou: 隴右, seat: 枹罕, aliases: [{"name": "河州", "note": "枹罕與鄰近實土，曾為西秦都"}]}
+  - {id: nanbei497.qiuchi, name: 仇池山地, zhou: 隴右, seat: 仇池山}
+  # 巴蜀
+  - {id: nanbei497.hanzhong, name: 漢中郡, zhou: 巴蜀, seat: 南鄭, anchors: [城固, 褒中, 沔陽]}
+  - {id: nanbei497.zitong, name: 梓潼郡, zhou: 巴蜀, seat: 涪縣|涪城, anchors: [梓潼, 魏城]}
+  - {id: nanbei497.guanghan, name: 廣漢郡, zhou: 巴蜀, seat: 雒, anchors: [什邡, 德陽]}
+  - {id: nanbei497.sui, name: 遂寧郡, zhou: 巴蜀, seat: 小溪|廣漢}
+  - {id: nanbei497.fuling, name: 涪陵郡, zhou: 巴蜀, seat: 漢復|涪陵}
+  - {id: nanbei497.ba, name: 巴郡, zhou: 巴蜀, seat: 江州, anchors: [枳, 墊江]}
+  - {id: nanbei497.baxi, name: 巴西郡, zhou: 巴蜀, seat: 閬中, anchors: [安漢]}
+  - {id: nanbei497.badong, name: 巴東郡, zhou: 巴蜀, seat: 魚復|白帝, anchors: [朐忍]}
+  - {id: nanbei497.shu, name: 蜀郡, zhou: 巴蜀, seat: 成都, anchors: [郫, 新繁, 廣都]}
+  - {id: nanbei497.qianwei, name: 犍為郡, zhou: 巴蜀, seat: 武陽, anchors: [僰道]}
+  - {id: nanbei497.wenshan, name: 汶山郡, zhou: 巴蜀, seat: 都安|汶山}
+  - {id: nanbei497.hanjia, name: 漢嘉郡, zhou: 巴蜀, seat: 漢嘉}
+  - {id: nanbei497.jiangyang, name: 江陽郡, zhou: 巴蜀, seat: 江陽}
+  - {id: nanbei497.yuexi, name: 越嶲郡, zhou: 巴蜀, seat: 邛都}
+  - {id: nanbei497.yichang, name: 晉壽郡, zhou: 巴蜀, seat: 晉壽|漢壽, aliases: [{"name": "漢壽", "note": "劍門北、嘉陵江谷的實土格"}]}
+  - {id: nanbei497.dangqu, name: 宕渠郡, zhou: 巴蜀, seat: 宕渠}
+  # 寧州
+  - {id: nanbei497.yunnan, name: 雲南郡, zhou: 寧州, seat: 雲南, anchors: [弄棟|梇棟]}
+  - {id: nanbei497.xinggu, name: 興古郡, zhou: 寧州, seat: 律高, anchors: [句町]}
+  - {id: nanbei497.jianning, name: 建寧郡, zhou: 寧州, seat: 味, anchors: [同瀨|同勞]}
+  - {id: nanbei497.yongchang, name: 永昌郡, zhou: 寧州, seat: 永壽|不韋, anchors: [哀牢]}
+  - {id: nanbei497.zhuti, name: 朱提郡, zhou: 寧州, seat: 朱提, anchors: [南廣]}
+  - {id: nanbei497.zangke, name: 牂牁郡, zhou: 寧州, seat: 萬壽, anchors: [且蘭]}
+  - {id: nanbei497.jinning, name: 晉寧郡, zhou: 寧州, seat: 滇池, anchors: [建伶]}
+  - {id: nanbei497.yelang, name: 夜郎郡, zhou: 寧州, seat: 夜郎}
+  # 江漢
+  - {id: nanbei497.jiangxia, name: 安陸郡, zhou: 江漢, seat: 安陸, anchors: [雲杜]}
+  - {id: nanbei497.xiakou, name: 郢州夏口, zhou: 江漢, seat: 夏口}
+  - {id: nanbei497.nanjun, name: 南郡, zhou: 江漢, seat: 江陵, anchors: [枝江, 當陽], aliases: [{"name": "後梁江陵", "note": "555 年後以江陵實土代表後梁核心"}]}
+  - {id: nanbei497.xiangyang, name: 襄陽郡, zhou: 江漢, seat: 襄陽, anchors: [樊城, 宜城, 中廬], aliases: [{"name": "南雍州", "note": "所領僑郡與襄陽實土合畫"}]}
+  - {id: nanbei497.nanyang, name: 南陽郡, zhou: 江漢, seat: 宛, anchors: [冠軍]}
+  - {id: nanbei497.shunyang, name: 順陽郡, zhou: 江漢, seat: 順陽|酇, anchors: [武當, 陰]}
+  - {id: nanbei497.yiyang-n, name: 新野郡, zhou: 江漢, seat: 新野}
+  - {id: nanbei497.xincheng, name: 新城郡, zhou: 江漢, seat: 房陵}
+  - {id: nanbei497.weixing, name: 魏興郡, zhou: 江漢, seat: 西城, anchors: [洵陽]}
+  - {id: nanbei497.shangyong, name: 上庸郡, zhou: 江漢, seat: 上庸}
+  - {id: nanbei497.jianping, name: 建平郡, zhou: 江漢, seat: 巫, anchors: [秭歸, 北井]}
+  - {id: nanbei497.yidu, name: 宜都郡, zhou: 江漢, seat: 夷陵, anchors: [夷道, 佷山]}
+  - {id: nanbei497.nanping, name: 南平郡, zhou: 江漢, seat: 作唐|江安, anchors: [孱陵]}
+  - {id: nanbei497.wuling, name: 武陵郡, zhou: 江漢, seat: 臨沅, anchors: [沅南, 辰陽]}
+  - {id: nanbei497.tianmen, name: 天門郡, zhou: 江漢, seat: 澧陽, anchors: [零陽]}
+  - {id: nanbei497.jingling, name: 竟陵郡, zhou: 江漢, seat: 石城, anchors: [萇壽]}
+  - {id: nanbei497.suijun, name: 隨郡, zhou: 江漢, seat: 隨, anchors: [平林]}
+  - {id: nanbei497.yijun, name: 義陽郡, zhou: 江漢, seat: 平陽|義陽, anchors: [平春]}
+  - {id: nanbei497.xiyang, name: 西陽郡, zhou: 江漢, seat: 西陽, anchors: [蘄水]}
+  - {id: nanbei497.baling, name: 巴陵郡, zhou: 江漢, seat: 巴陵, anchors: [下雋]}
+  # 湘江
+  - {id: nanbei497.changsha, name: 長沙郡, zhou: 湘江, seat: 臨湘, anchors: [瀏陽, 攸]}
+  - {id: nanbei497.hengyang, name: 衡陽郡, zhou: 湘江, seat: 湘鄉, anchors: [湘西, 烝陽]}
+  - {id: nanbei497.xiangdong, name: 湘東郡, zhou: 湘江, seat: 酃, anchors: [茶陵]}
+  - {id: nanbei497.lingling, name: 零陵郡, zhou: 湘江, seat: 泉陵, anchors: [祁陽]}
+  - {id: nanbei497.shaoling, name: 邵陵郡, zhou: 湘江, seat: 都梁|邵陵, anchors: [扶夷]}
+  - {id: nanbei497.guiyang, name: 桂陽郡, zhou: 湘江, seat: 郴, anchors: [耒陽, 臨武]}
+  # 江州
+  - {id: nanbei497.wuchang, name: 武昌郡, zhou: 江州, seat: 武昌|鄂}
+  - {id: nanbei497.ancheng, name: 安成郡, zhou: 江州, seat: 平都, anchors: [新渝]}
+  - {id: nanbei497.yuzhang, name: 豫章郡, zhou: 江州, seat: 南昌, anchors: [建城, 海昏]}
+  - {id: nanbei497.linchuan, name: 臨川郡, zhou: 江州, seat: 臨汝, anchors: [南城]}
+  - {id: nanbei497.poyang, name: 鄱陽郡, zhou: 江州, seat: 鄱陽|番陽, anchors: [余干|餘干]}
+  - {id: nanbei497.luling, name: 廬陵郡, zhou: 江州, seat: 石陽, anchors: [吉陽, 巴丘]}
+  - {id: nanbei497.jianan, name: 建安郡, zhou: 江州, seat: 建安, anchors: [浦城|吳興, 邵武]}
+  - {id: nanbei497.xunyang, name: 尋陽郡, zhou: 江州, seat: 柴桑, anchors: [彭澤]}
+  - {id: nanbei497.jinnan, name: 晉安郡, zhou: 江州, seat: 原豐, anchors: [溫麻, 晉安]}
+  - {id: nanbei497.nankang, name: 南康郡, zhou: 江州, seat: 贛, anchors: [南野|南壄, 寧都]}
+  # 江淮
+  - {id: nanbei497.guangling, name: 南兗州廣陵郡, zhou: 江淮, seat: 廣陵, anchors: [江都, 高郵, 山陽], aliases: [{"name": "南兗州", "note": "廣陵實土及江北僑郡所在區域"}]}
+  - {id: nanbei497.linhuai, name: 盱眙郡, zhou: 江淮, seat: 盱眙, aliases: [{"name": "臨淮郡", "note": "斷面以盱眙實土城與淮河沿岸為代表"}]}
+  - {id: nanbei497.danyang, name: 丹陽尹, zhou: 江淮, seat: 建康|建業|建鄴|秣陵, anchors: [江乘, 湖熟, 溧陽], aliases: [{"name": "丹陽郡", "note": "建康及京畿實土，僑郡重疊部分附於本格"}]}
+  - {id: nanbei497.xuancheng, name: 宣城郡, zhou: 江淮, seat: 宛陵, anchors: [涇]}
+  - {id: nanbei497.huainan, name: 淮南郡, zhou: 江淮, seat: 壽春|壽陽, anchors: [下蔡], aliases: [{"name": "豫州壽陽", "note": "南北朝軍鎮與漢晉壽春同區"}]}
+  - {id: nanbei497.lujiang, name: 廬江郡, zhou: 江淮, seat: 潛|舒, anchors: [合肥]}
+  - {id: nanbei497.piling, name: 晉陵郡, zhou: 江淮, seat: 晉陵|毗陵, anchors: [曲阿, 丹徒, 江陰|暨陽], aliases: [{"name": "南東海郡", "note": "京口僑置，與晉陵實土合畫"}]}
+  - {id: nanbei497.liyang, name: 歷陽郡, zhou: 江淮, seat: 歷陽, anchors: [烏江]}
+  - {id: nanbei497.yixing, name: 義興郡, zhou: 江淮, seat: 陽羨, anchors: [國山, 臨津]}
+  # 吳越
+  - {id: nanbei497.wu, name: 吳郡, zhou: 吳越, seat: 吳, anchors: [海鹽, 婁, 嘉興]}
+  - {id: nanbei497.wuxing, name: 吳興郡, zhou: 吳越, seat: 烏程, anchors: [長城|長興]}
+  - {id: nanbei497.kuaiji, name: 會稽郡, zhou: 吳越, seat: 山陰, anchors: [上虞, 鄞, 剡]}
+  - {id: nanbei497.dongyang, name: 東陽郡, zhou: 吳越, seat: 長山, anchors: [信安, 烏傷|義烏]}
+  - {id: nanbei497.xinan, name: 新安郡, zhou: 吳越, seat: 始新, anchors: [歙]}
+  - {id: nanbei497.linhai, name: 臨海郡, zhou: 吳越, seat: 章安, anchors: [始豐, 臨海]}
+  - {id: nanbei497.yongjia, name: 永嘉郡, zhou: 吳越, seat: 永寧|永嘉, anchors: [安固, 橫陽]}
+  # 交趾
+  - {id: nanbei497.hepu, name: 合浦郡, zhou: 交趾, seat: 合浦, anchors: [徐聞]}
+  - {id: nanbei497.jiaozhi, name: 交趾郡, zhou: 交趾, seat: 龍編}
+  - {id: nanbei497.xinchang, name: 新昌郡, zhou: 交趾, seat: 麋泠|麊泠}
+  - {id: nanbei497.wuping, name: 武平郡, zhou: 交趾, seat: 武甯|武寧}
+  - {id: nanbei497.jiuzhen, name: 九真郡, zhou: 交趾, seat: 胥浦}
+  - {id: nanbei497.jiude, name: 九德郡, zhou: 交趾, seat: 咸驩}
+  - {id: nanbei497.rinan, name: 日南郡, zhou: 交趾, seat: 朱吾, anchors: [西卷]}
+  - {id: nanbei497.linyi, name: 林邑北部, zhou: 交趾, seat: 象林, frontier: true}
+  # 嶺南
+  - {id: nanbei497.nanhai, name: 南海郡, zhou: 嶺南, seat: 番禺, anchors: [增城, 博羅, 四會]}
+  - {id: nanbei497.linhe, name: 臨賀郡, zhou: 嶺南, seat: 臨賀, anchors: [封陽]}
+  - {id: nanbei497.shian, name: 始安郡, zhou: 嶺南, seat: 始安, anchors: [熙平, 荔浦]}
+  - {id: nanbei497.shixing, name: 始興郡, zhou: 嶺南, seat: 曲江, anchors: [始興, 湞陽]}
+  - {id: nanbei497.cangwu, name: 蒼梧郡, zhou: 嶺南, seat: 廣信}
+  - {id: nanbei497.yulin, name: 鬱林郡, zhou: 嶺南, seat: 布山}
+  - {id: nanbei497.guilin, name: 桂林郡, zhou: 嶺南, seat: 武熙|中溜, anchors: [潭中]}
+  - {id: nanbei497.gaoliang, name: 高涼郡, zhou: 嶺南, seat: 安寧, anchors: [電白]}
+  - {id: nanbei497.gaoxing, name: 高興郡, zhou: 嶺南, seat: 廣化, anchors: [莫陽]}
+  - {id: nanbei497.ningpu, name: 寧浦郡, zhou: 嶺南, seat: 寧浦|甯浦}
+  - {id: nanbei497.yazhou, name: 崖州珠崖地, zhou: 嶺南, seat: 珠崖, anchors: [義倫], frontier: true}
