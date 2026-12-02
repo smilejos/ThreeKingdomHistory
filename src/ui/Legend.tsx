@@ -55,11 +55,11 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
                 <span className="lg-flag" style={{ background: p.color }}>{identity.flag ?? ''}</span>
                 <span className="lg-name">{name}</span>
                 {p.evidence?.map((ev) => <span key={ev} className={`ev-dot ev-${ev}`} title={EVIDENCE[ev].label}>{EVIDENCE[ev].short}</span>)}
-                <span className="lg-n">{n ? `${Math.round(n)} ${noun}` : '寄居'}</span>
+                <span className="lg-n">{n ? `${Math.round(n)} ${noun}` : data.meta.unowned ? '不畫地盤' : '寄居'}</span>
               </li>
             );
           })}
-          {showUnits && <li className="lg-none"><span className="lg-flag hatch" /><span className="lg-name">{archaeology || fuzzy ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
+          {showUnits && <li className="lg-none"><span className={data.meta.unowned ? 'lg-flag plain' : 'lg-flag hatch'} /><span className="lg-name">{archaeology || fuzzy ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
           {groups.map((g, i) => [
             (showUnits || i > 0) && <li key={`sep-${g.label}`} className="lg-sep">{g.label}</li>,
             ...g.list.map((c) => (

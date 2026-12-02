@@ -225,6 +225,9 @@ export const UnitSetMap = z.object({
   min_area: z.number().positive().default(0.02),
   /** 地形陰影的誇張倍率；範圍小的地圖要調小，否則山勢太重 */
   relief_z: z.number().positive().default(7),
+  /** 地形資料解析度：60s＝ETOPO 1 弧分（約 1.8 公里，全國尺度夠用）；15s＝ETOPO 15 弧秒（約 450 公尺，
+   *  範圍小的地圖用，例如臺灣），只在 relief_bbox 內使用，需先由 tools/fetch-raw.sh 下載對應圖塊 */
+  relief_dem: z.enum(['60s', '15s']).default('60s'),
   base_bbox: BBox,
   relief_bbox: BBox,
   view: BBox,
