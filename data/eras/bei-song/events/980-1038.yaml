@@ -279,9 +279,12 @@ events:
       - "宋史·卷5"
     status: "draft"
   - id: "cn.990-chunhua-letters"
-    type: "story"
+    type: "work"
+    topics: ["thought-arts", "tech"]
+    people: ["趙光義", "王著"]
+    evidence: ["inscription", "record"]
     title: "《淳化閣帖》收錄歷代書法"
-    start: "~990-09"
+    start: "992-11-06"
     place: "cn.dongjing-song"
     importance: 3
     sides:
@@ -290,6 +293,7 @@ events:
           - "趙光義"
           - "王著"
     kid: "朝廷把歷代書法的範本刻下來，再拓印成帖，讓人可以照著練字。"
+    detail: "摹刻題記署淳化三年壬辰十一月六日。傳世拓本有後世翻刻，題記所繫為北宋內府的編刻。"
     sources:
       - "宋史·藝文志"
       - "淳化閣帖題記"
@@ -594,6 +598,9 @@ events:
     status: "draft"
   - id: "cn.1007-liao-central-capital"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["耶律隆緒", "遼中京工匠"]
+    evidence: ["record", "archaeology"]
     title: "遼在大定府建中京"
     start: "~1007-11"
     place: "cn.liao-dading"
@@ -603,12 +610,16 @@ events:
         leaders:
           - "耶律隆緒"
     kid: "遼在老哈河流域蓋城，設為中京。它在北方草原與燕山以南之間，方便南北往來。"
+    detail: "遼統和二十五年築大定府為中京，地點用內、外城遺址區。現用約月表示當年築城的節點。"
     sources:
       - "遼史·地理志中京道"
       - "遼史·卷14"
     status: "draft"
   - id: "cn.1008-taishan"
     type: "migration"
+    topics: ["power", "thought-arts"]
+    people: ["趙恆"]
+    evidence: ["record"]
     title: "宋真宗到泰山祭祀"
     start: "1008-10"
     place: "cn.tai-shan-song"
@@ -648,6 +659,9 @@ events:
     status: "draft"
   - id: "cn.1010-thang-long"
     type: "migration"
+    topics: ["power", "tech"]
+    people: ["李公蘊"]
+    evidence: ["record"]
     title: "李朝遷都昇龍"
     start: "1010-07"
     place: "cn.songping"
@@ -698,6 +712,9 @@ events:
     status: "draft"
   - id: "cn.1012-champ-rice-seeds"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["趙恆", "江淮與兩浙試種農民"]
+    evidence: ["record"]
     title: "宋把早稻種子分給各地"
     start: "1012-05"
     place: "cn.dongjing-song"
@@ -713,6 +730,9 @@ events:
     status: "draft"
   - id: "cn.1014-southern-capital"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["趙恆", "應天府工匠"]
+    evidence: ["record"]
     title: "應天府成為南京"
     start: "1014-01"
     place: "cn.suiyang"
@@ -721,10 +741,11 @@ events:
       - polity: "cn.song"
         leaders:
           - "趙恆"
-    kid: "原本的宋州改作應天府，又有了「南京」的稱號。百多年後，趙構在這裡接掌宋朝。"
+    kid: "朝廷把應天府升為「南京」，在這裡建行宮。百多年後，趙構就在這座城接掌宋朝。"
     sources:
       - "宋史·卷8"
       - "宋史·卷85"
+      - "宋會要輯稿·方域·南京"
     status: "draft"
   - id: "cn.1018-goryeo-guiju"
     type: "battle"
@@ -760,6 +781,9 @@ events:
     status: "draft"
   - id: "cn.1020-dingnan-moves-east"
     type: "migration"
+    topics: ["power", "tech"]
+    people: ["李德明", "興州工匠"]
+    evidence: ["record"]
     title: "李德明在懷遠鎮設府"
     start: "~1020-01"
     place: "cn.xingqing-song"
@@ -797,10 +821,13 @@ events:
     status: "draft"
   - id: "cn.1023-jiaozhi-paper-money"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["趙禎", "薛田", "成都交子務"]
+    evidence: ["record"]
     title: "成都設交子務"
     start: "1023-11"
     place: "cn.chengdu"
-    importance: 2
+    importance: 1
     sides:
       - polity: "cn.song"
         leaders:
@@ -887,16 +914,20 @@ events:
     status: "draft"
   - id: "cn.1036-tangut-writing"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["李元昊", "野利仁榮"]
+    evidence: ["record", "inscription"]
     title: "党項人制定西夏文字"
     start: "~1036-01"
     place: "cn.xingqing-song"
-    importance: 2
+    importance: 1
     sides:
       - polity: "cn.dingnan"
         leaders:
           - "李元昊"
           - "野利仁榮"
     kid: "李元昊讓人整理和推行一套文字來記錄党項語。官府和寺院後來都用這套文字寫書。"
+    detail: "《宋史·夏國傳》記元昊命野利仁榮演繹成文。通常把制定繫景祐三年，月份未詳，正月只是時間軸定位。現存西夏文辭書晚於創字。"
     sources:
       - "宋史·夏國傳"
       - "西夏文《番漢合時掌中珠》"
