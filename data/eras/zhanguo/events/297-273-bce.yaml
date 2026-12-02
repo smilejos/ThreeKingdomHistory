@@ -165,12 +165,15 @@ events:
 
   - id: cn.279-mianchi-meeting
     type: alliance
+    topics: [power, thought-arts]
+    people: [藺相如, 趙惠文王, 秦昭襄王]
+    evidence: [record]
     title: 秦王、趙王在澠池見面
     start: ~-278-03
     place: cn.mianchi
     importance: 2
     kid: 秦、趙兩位國君在澠池碰面。藺相如替趙王說話，會後趙王平安回國。
-    detail: 《通鑑》周赧王三十六年，《廉頗藺相如列傳》詳飲宴交涉。次序依《通鑑》，確月未詳。
+    detail: 《通鑑》周赧王三十六年，《廉頗藺相如列傳》詳飲宴交涉。次序依《通鑑》，確月未詳。《史記》敘秦王請趙王鼓瑟，藺相如又請秦王擊缶，雙方都讓史官記下。這是傳世史書所載的宴席交涉。
     sides:
       - {polity: cn.zhao-warring, leaders: [藺相如, 趙惠文王]}
       - {polity: cn.qin, leaders: [秦昭襄王]}
@@ -233,6 +236,9 @@ events:
 
   - id: cn.278-qu-yuan
     type: death
+    topics: [power, thought-arts]
+    people: [屈原]
+    evidence: [record]
     title: 楚國詩人屈原去世
     start: ~-277-08
     place: cn.miluo

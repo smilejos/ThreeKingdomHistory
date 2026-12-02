@@ -1,0 +1,869 @@
+events:
+  - id: cn.403-wei-duanganmu
+    type: belief
+    topics: [thought-arts]
+    title: "魏文侯禮遇段干木"
+    start: "~-402"
+    place: cn.anyi
+    importance: 2
+    people: [魏文侯, 段干木]
+    evidence: [record]
+    kid: "魏文侯出門經過段干木住的巷口，特地在車上扶著橫木行禮。古書用這個動作告訴我們，國君也會向讀書人表示敬意。"
+    detail: "《通鑑》將禮敬段干木繫於周威烈王二十三年敘魏文侯事之下。禮遇無明確年月，以魏都安邑標朝廷活動。"
+    sources: [資治通鑑·卷1, 史記·魏世家, 呂氏春秋·期賢]
+    status: draft
+
+  - id: cn.400-tingziqiao-celadon
+    type: invention
+    topics: [tech]
+    title: "越地窯工把青銅器的樣子燒進青瓷"
+    start: "~-399"
+    place: cn.tingziqiao-deqing-kiln
+    importance: 2
+    people: [越地窯工]
+    evidence: [archaeology]
+    kid: "鼎、壺，甚至像鐘的器物，都能用泥做。越地窯工在器物上罩釉，再用長長的窯燒出帶青色光澤的原始瓷。"
+    detail: "德清亭子橋窯出土窯床和大量原始瓷，部分器形可與鴻山越墓對讀。據戰國早期的器形與窯址分期取前400年為代表，始燒年未定。"
+    sources: [浙江省文物考古研究所、德清縣博物館·德清亭子橋：戰國原始瓷窯址發掘報告]
+    status: draft
+
+  - id: cn.395-mozi-luyang
+    type: belief
+    topics: [thought-arts]
+    title: "墨子勸魯陽文君別攻鄭"
+    start: "~-394"
+    place: cn.luyang
+    importance: 2
+    people: [墨子, 魯陽文君]
+    evidence: [record]
+    kid: "《墨子》裡，墨子請魯陽文君想一想：別人搶東西會受責備，一個國家搶別國的土地，又有什麼不同？"
+    detail: "《魯問》以魯陽文君將攻鄭為問答背景，對話的實際年份不明。以前五世紀末至前四世紀初墨子活動期取代表年，標魯陽文君封邑。"
+    sources: [墨子·魯問, 墨子·非攻上]
+    status: draft
+
+  - id: cn.390-mozi-gongshu
+    type: belief
+    topics: [thought-arts]
+    title: "《墨子》用守宋故事說明非攻"
+    start: "~-389"
+    place: cn.ying
+    importance: 2
+    people: [墨子, 公輸盤, 楚王]
+    evidence: [legend, record]
+    kid: "傳說墨子得知楚國想攻打宋國，便趕到楚國勸阻。《墨子》用這個故事問讀者：有力量，就可以搶別人的東西嗎？"
+    detail: "《公輸》敘墨子入郢說楚王。篇中以帶扣和小木片模擬攻守的情節無獨立史料可證。取墨子晚年活動期作代表，事件及對話未有確年。"
+    sources: [墨子·公輸, 墨子·非攻上]
+    status: draft
+
+  - id: cn.380-xindu-bashu-seals
+    type: work
+    topics: [thought-arts]
+    title: "古蜀人把圖形刻進印章"
+    start: "~-379"
+    place: cn.majia-xindu-site
+    importance: 2
+    people: [巴蜀印工, 新都墓主]
+    evidence: [inscription, archaeology]
+    kid: "這兩枚銅印上的圖形看起來像一幅小畫。那些圖形代表名字、身分，還是別的意思？至今還沒有一致的解讀。"
+    detail: "四川新都馬家鄉木槨墓出土兩枚圖符印。墓葬約當戰國早、中期之際，取前四世紀前半作代表。標出土地，墓主身分與圖符讀法未定。"
+    sources: [四川省博物館等·四川新都戰國木槨墓, 四川博物院·巴蜀圖語銅印]
+    status: draft
+
+  - id: cn.370-changtaiguan-se
+    type: work
+    topics: [thought-arts]
+    title: "楚人把人和鳥獸畫上瑟"
+    start: "~-369"
+    place: cn.changtaiguan-xinyang-site
+    importance: 2
+    people: [楚國樂工, 漆器畫工]
+    evidence: [archaeology]
+    kid: "瑟是一種放平了彈的弦樂器。楚國工匠還在瑟身畫上人物和鳥獸，讓它也成了一幅能仔細看的畫。"
+    detail: "河南信陽長臺關一號墓出土彩繪漆瑟。據墓葬形制及器物組合取戰國早、中期之際作展示，前四世紀前半為代表。標出土地。"
+    sources: [河南省文物研究所·信陽楚墓, 河南博物院·彩繪漆瑟]
+    status: draft
+
+  - id: cn.370-changtaiguan-bamboo-book
+    type: work
+    topics: [thought-arts]
+    title: "信陽楚簡留下一篇古人讀的文章"
+    start: "~-369"
+    place: cn.changtaiguan-xinyang-site
+    importance: 3
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "楚墓裡有一批寫字的竹片。一部分記下隨葬物，另一部分像是當時有人讀過的古書。"
+    detail: "長臺關一號墓竹簡包括遣策與一組先秦佚書殘簡。佚書文字殘缺，題名與篇旨未定。取墓葬同一約年，定位於出土點。"
+    sources: [河南省文物研究所·信陽楚墓, 湖北省文物考古研究院·湖北簡牘地理]
+    status: draft
+
+  - id: cn.370-wei-anyi-spade-money
+    type: invention
+    topics: [tech]
+    title: "魏國的錢有的像一把鏟子"
+    start: "~-369"
+    place: cn.anyi
+    importance: 2
+    people: [魏國鑄錢工, 安邑商民]
+    evidence: [inscription, archaeology]
+    kid: "拿起一枚魏國的布幣，看得到兩隻小腳。有些還鑄了「安邑一釿」幾個字，讓人知道它的地名和單位。"
+    detail: "取刻安邑銘、常歸於戰國早中期的橋足布代表魏國貨幣，約取前四世紀前半。錢銘可聯繫安邑，個別鑄坊位置未定。"
+    sources: [中國國家博物館·「安邑一釿」銅橋足布, 河南博物院·「安邑一釿」圓肩布]
+    status: draft
+
+  - id: cn.355-zouji-qin
+    type: belief
+    topics: [thought-arts]
+    title: "鄒忌借琴聲和齊威王談治國"
+    start: "~-354"
+    place: cn.linzi
+    importance: 2
+    people: [鄒忌, 齊威王]
+    evidence: [record]
+    kid: "鄒忌來見齊威王，話題從琴聲開始。他用琴的大小弦各有作用，說明君臣也得各自做好自己的事。"
+    detail: "《田敬仲完世家》寫騶忌子以鼓琴見威王，三月受相印。年序有歧說，取齊威王中期作代表，地點為齊廷。"
+    sources: [史記·田敬仲完世家]
+    status: draft
+
+  - id: cn.354-wei-west-wall
+    type: building
+    topics: [tech]
+    title: "魏國沿西部邊界築長城"
+    start: "~-353"
+    place: cn.dali-wei-wall-site
+    importance: 2
+    people: [魏惠王, 魏國築城工匠]
+    evidence: [record, archaeology]
+    kid: "魏國和秦國常在黃河以西相遇。魏國在邊界附近分段築牆，讓守衛能利用河谷和高地。"
+    detail: "《魏世家》記魏惠王時築長城、塞固陽。《六國年表》與王年換算有出入，取前四世紀中葉為代表，以陝西大荔調查段示意；各段始築年月未定。"
+    sources: [史記·魏世家、六國年表, 陝西省文物局·陝西省長城保護總體規劃]
+    status: draft
+
+  - id: cn.350-qi-wall-earthwork
+    type: building
+    topics: [tech]
+    title: "齊國把山脊和土牆連成一道防線"
+    start: "~-349"
+    place: cn.guangli-qi-wall-site
+    importance: 2
+    people: [齊國築城工匠]
+    evidence: [record, archaeology]
+    kid: "齊國在南邊的山脊上築牆。有些牆用一層一層夯實的泥土做成，連起來像沿著山走的一條線。"
+    detail: "長清廣里一帶勘探、發掘見多期夯土城牆，早期遺存早於本圖。以戰國中期示意後續使用與加築，前350年為代表年。"
+    sources: [山東省文物考古研究院·濟南市長清區齊長城遺址考古發掘, 中國國家博物館館刊·清華簡《繫年》與齊長城考]
+    status: draft
+
+  - id: cn.344-shang-yang-measure
+    type: invention
+    topics: [tech]
+    title: "商鞅用一個銅盒定下一升"
+    start: "-343-12"
+    place: cn.chongquan-qin
+    importance: 1
+    people: [商鞅, 秦國鑄工]
+    evidence: [inscription]
+    kid: "一升到底有多少？秦國做了一個大小有規定的銅盒。商鞅還讓人把盒子的容量刻在上頭，大家可以照同一個標準量。"
+    detail: "方升銘記秦孝公十八年冬十二月乙酉，通行年表對應前344年。依銘文標器物使用地重泉，歷日換算尚未統一，以銘文月序記錄。秦統一後另有一組詔銘。"
+    sources: [上海博物館·商鞅方升及實物銘文]
+    status: draft
+
+  - id: cn.340-jixia
+    type: belief
+    topics: [thought-arts]
+    title: "各地學者到齊國稷下談治國"
+    start: "~-339"
+    end: "~-283"
+    place: cn.jixia-linzi-site
+    importance: 1
+    people: [齊宣王, 稷下學者]
+    evidence: [record, archaeology]
+    kid: "在臨淄，齊國給一些讀書人住處，讓他們談治國。大家的答案不同，從今天留下的古書，還能看見他們怎樣辯論。"
+    detail: "起點取威王時期的代表年。《田敬仲完世家》記宣王給稷下學士宅第，前284年燕軍入臨淄為首段的斷點。起訖用來展示第一段興盛期，創設確年及其後復興過程另有討論。"
+    sources: [史記·田敬仲完世家, 史記·孟子荀卿列傳, 山東省文物考古研究院·臨淄齊故城小城西門外建築基址考古]
+    status: draft
+
+  - id: cn.340-qi-knife-money
+    type: invention
+    topics: [tech]
+    title: "齊國的大錢長得像刀"
+    start: "~-339"
+    place: cn.linzi
+    importance: 2
+    people: [齊國鑄錢工, 臨淄商民]
+    evidence: [inscription, archaeology]
+    kid: "有些齊國錢幣長得像小刀，柄尾還有圈。看看上面的字，有的標出「齊」和「法化」，表示這是齊國的錢。"
+    detail: "以田齊時期中段為代表。齊刀有不同字款與鑄期，依錢銘及齊都冶鑄調查定位於臨淄，具體某一刀幣的生產地與首鑄年未定。"
+    sources: [中國國家博物館·戰國「齊法化」刀幣, 山東臨淄齊故城冶鑄遺存考古調查]
+    status: draft
+
+  - id: cn.338-chu-ying-gold
+    type: invention
+    topics: [tech]
+    title: "楚人把有印記的金片切開來用"
+    start: "~-337"
+    place: cn.ying
+    importance: 2
+    people: [楚國金工, 楚國商民]
+    evidence: [inscription, archaeology]
+    kid: "楚國有一種金片，上面蓋著「郢爰」印記。需要的金子比較少時，可以割下一小塊，再放到秤上秤。"
+    detail: "湖北紀南城南部曾發現帶殘印的郢爰。據郢都出土和河南博物院對其流通的研究，以前四世紀中後期為代表，首鑄年月與個別器物產地未詳。"
+    sources: [河南博物院·郢爰金幣資料與郢城出土例]
+    status: draft
+
+  - id: cn.337-wangshan-screen
+    type: work
+    topics: [thought-arts, tech]
+    title: "楚人把一群動物藏進小座屏"
+    start: "~-336"
+    place: cn.wangshan-jiangling-site
+    importance: 2
+    people: [楚國雕木與彩漆工匠]
+    evidence: [archaeology]
+    kid: "一件小小的木座屏裡，有鳥、蛇、蛙和鹿。工匠把空隙鏤空，再塗上彩漆，讓動物看起來像在互相追逐。"
+    detail: "出土於江陵望山一號墓。同墓器物和蘇格等簡文用於判斷戰國中期，取前四世紀中葉稍後作代表。作坊地點不明。"
+    sources: [湖北省文物考古研究所等·江陵望山沙塚楚墓, 中國國家博物館·彩漆木雕小座屏]
+    status: draft
+
+  - id: cn.336-qin-first-coin
+    type: invention
+    topics: [tech]
+    title: "秦國開始發行自己的錢幣"
+    start: "~-335"
+    place: cn.xianyang-qin
+    importance: 2
+    people: [秦惠文君, 秦國鑄錢工]
+    evidence: [record]
+    kid: "史書記下秦國開始發錢的一年。考古也找到了戰國秦國的圓錢，錢孔是方的，有些還寫著「半兩」。"
+    detail: "《秦本紀》繫秦惠文君二年始行錢，通行繫前336年，未載月。史書未寫明錢種，青川等地考古只確證半兩在統一前已出現。標秦廷所在地。"
+    sources: [史記·秦本紀、六國年表, 四川青川縣郝家坪戰國墓群M50發掘簡報]
+    status: draft
+
+  - id: cn.330-zhuangzi-pu-river
+    type: work
+    topics: [thought-arts]
+    title: "《莊子》用濮水的烏龜談自由"
+    start: "~-329"
+    place: cn.pushui-song
+    importance: 1
+    people: [莊子, 楚國使者]
+    evidence: [record]
+    kid: "書裡的莊子在濮水釣魚。楚國派人來請他做官，他反問：烏龜喜歡待在華麗的盒子裡，還是自在地在泥裡走？"
+    detail: "《秋水》以濮水為寓言場景，對話屬文學敘事。取莊子約活動於前四世紀後半的代表年，濮水取古濮水流域傳統地望，釣處及篇章成書地未定。"
+    sources: [莊子·秋水, 史記·老子韓非列傳, 水經注·濮水]
+    status: draft
+
+  - id: cn.330-huishi-liang
+    type: belief
+    topics: [thought-arts]
+    title: "惠施在魏國談治國，古書也記下他的辯題"
+    start: "~-329"
+    place: cn.daliang-wei
+    importance: 2
+    people: [惠施, 魏惠王]
+    evidence: [record]
+    kid: "惠施在魏國做過官。古書還記下他提出的怪問題，例如把最大的東西和最小的東西放在一起想，會發現什麼？"
+    detail: "《戰國策》載惠施為梁臣獻策，《莊子·天下》保存惠施若干命題。取魏惠王後期為代表。大梁定位於惠施仕魏的活動，命題的提出時地未詳。"
+    sources: [戰國策·魏策, 莊子·天下、秋水]
+    status: draft
+
+  - id: cn.325-mengzi-teng
+    type: belief
+    topics: [thought-arts]
+    title: "孟子跟滕國談田地和學校"
+    start: "~-324"
+    place: cn.teng
+    importance: 2
+    people: [孟子, 滕文公, 畢戰]
+    evidence: [record]
+    kid: "小小的滕國能怎麼照顧百姓？《孟子》裡的孟子從田地談到學校，說人要能養家，也要有讀書學習的地方。"
+    detail: "《滕文公上》記滕文公問為國、使畢戰問井地。滕文公在位年不詳，取孟子遊說諸侯的前四世紀後期作代表。"
+    sources: [孟子·滕文公章句上]
+    status: draft
+
+  - id: cn.324-xu-xing-teng
+    type: belief
+    topics: [thought-arts]
+    title: "許行到滕國，主張國君也耕田"
+    start: "~-323"
+    place: cn.teng
+    importance: 2
+    people: [許行, 陳相, 孟子]
+    evidence: [record]
+    kid: "有人主張國君也該下田，孟子則問：種田的人都得自己做工具嗎？兩種想法對上了，大家開始談分工。"
+    detail: "《滕文公上》記許行自楚之滕，並以弟子陳相轉述其說；同篇所記孟子回應並非許、孟當面交鋒。取滕文公任內的代表年，月未詳。"
+    sources: [孟子·滕文公章句上]
+    status: draft
+
+  - id: cn.323-ejun-transport-pass
+    type: invention
+    topics: [tech]
+    title: "楚國給鄂君啟水陸通行證"
+    start: "~-322"
+    place: cn.qiujia-shouxian-site
+    importance: 2
+    people: [楚懷王, 鄂君啟, 楚國商旅]
+    evidence: [inscription, archaeology]
+    kid: "搭船和坐車，各有一種青銅通行證。上面寫著能走哪些地方、能帶多少車船，也寫明哪些情況可以免稅。"
+    detail: "銘文以楚將邵滑伐晉之年記事，通常繫楚懷王六年（前323年），未定月。定位壽縣邱家花園出土地，頒行地未明。"
+    sources: [鄂君啟車節、舟節銘文, 安徽博物院·鄂君啟金節, 中國國家博物館·鄂君啟舟節]
+    status: draft
+
+  - id: cn.320-qu-yuan-lisao
+    type: work
+    topics: [thought-arts]
+    title: "《離騷》用香草寫心願"
+    start: "~-319"
+    place: cn.ying
+    importance: 1
+    people: [屈原, 楚懷王]
+    evidence: [record]
+    kid: "《離騷》的詩人把香草戴在身上，還想像駕車遠遊。他用這些畫面寫自己的心願，也寫被人誤解時的心情。"
+    detail: "《屈原賈生列傳》承接在懷王朝失意而敘《離騷》。作者依傳統歸屬，確切作年、作地與篇旨有爭議。取懷王在郢的政治背景和在位前中期代表年，郢是相關事件所在地。"
+    sources: [楚辭·離騷, 史記·屈原賈生列傳, 王逸·楚辭章句]
+    status: draft
+
+  - id: cn.320-hui-iron-farm-tools
+    type: invention
+    topics: [tech]
+    title: "鐵鋤和鐵鏟成了種田工具"
+    start: "~-319"
+    place: cn.guwei-huixian-site
+    importance: 1
+    people: [魏地鐵器工匠, 農人]
+    evidence: [archaeology]
+    kid: "以前的工具常用木、石或青銅。輝縣一座墓裡留下一大批鐵鋤、鐵鏟等工具，讓我們看到鐵器已用來種田。"
+    detail: "據輝縣固圍村一號墓成批鐵農具及墓群分期，取戰國中晚期之際的前320年作代表。年代與墓主見不同判斷，考古證據顯示使用，無法判定起源。"
+    sources: [中國科學院考古研究所·輝縣發掘報告, 中央研究院歷史語言研究所·古代的金屬工藝]
+    status: draft
+
+  - id: cn.318-mengzi-qi-ox
+    type: belief
+    topics: [thought-arts]
+    title: "孟子用一頭牛和齊王談同情心"
+    start: "~-317"
+    place: cn.linzi
+    importance: 2
+    people: [孟子, 齊宣王]
+    evidence: [record]
+    kid: "齊宣王曾捨不得一頭發抖的牛。孟子問他：既然能心疼眼前的牛，能不能把這份心意也用在百姓身上？"
+    detail: "《梁惠王上》記齊宣王問齊桓、晉文之事及以羊易牛的回答。取齊宣王在位前期的前四世紀末作代表，標齊廷。"
+    sources: [孟子·梁惠王章句上, 史記·孟子荀卿列傳]
+    status: draft
+
+  - id: cn.316-baoshan-divination
+    type: belief
+    topics: [thought-arts]
+    title: "包山楚簡寫下生病時的問卜"
+    start: "~-315"
+    place: cn.baoshan-jingmen-site
+    importance: 2
+    people: [邵佗, 楚國卜人]
+    evidence: [inscription, archaeology]
+    kid: "邵佗生病時，向卜人問自己的情況。竹片上還寫著祭祀的安排，讓我們看見楚人當時怎樣尋求安心。"
+    detail: "包山二號墓卜筮祭禱簡記邵佗的疾病、占卜與祭禱。據紀年簡與發掘報告常繫墓葬於約前316年，卜禱早於或接近下葬。"
+    sources: [湖北省荊沙鐵路考古隊·包山楚簡, 湖北省文物考古研究院·湖北簡牘地理]
+    status: draft
+
+  - id: cn.316-baoshan-lacquer-procession
+    type: work
+    topics: [thought-arts]
+    title: "漆盒上有一整隊車馬"
+    start: "~-315"
+    place: cn.baoshan-jingmen-site
+    importance: 2
+    people: [楚國漆畫工匠]
+    evidence: [archaeology]
+    kid: "轉一圈看看漆盒的側面吧！畫裡的人乘車出行，有人迎上前，還能數一數路上的樹。"
+    detail: "包山二號墓出土〈車馬出行圖〉漆奩。圖畫在器身外壁，畫中人物和具體場合無定論。用墓葬約年前316年標出土地。"
+    sources: [湖北省荊沙鐵路考古隊·包山楚墓, 湖北省博物館·車馬出行圖漆奩]
+    status: draft
+
+  - id: cn.316-baoshan-court-records
+    type: work
+    topics: [tech]
+    title: "楚國書吏用竹簡追查案子"
+    start: "~-315"
+    place: cn.baoshan-jingmen-site
+    importance: 2
+    people: [邵佗, 楚國書吏]
+    evidence: [inscription, archaeology]
+    kid: "有人提出申訴，書吏會把人名、事情和處理進度寫在竹片上。有了這些紀錄，接手的人也知道查到哪一步。"
+    detail: "包山二號墓政務簡保存左尹機構在前四世紀末的案卷和期限紀錄，以約前316年代表接近下葬前的文書時段。標出土地。"
+    sources: [湖北省荊沙鐵路考古隊·包山楚簡, 湖北省文物考古研究院·湖北簡牘地理]
+    status: draft
+
+  - id: cn.314-chenzhang-hu-inscription
+    type: work
+    topics: [thought-arts]
+    title: "青銅壺刻下齊軍到過燕國的字"
+    start: "~-313"
+    place: cn.nanyaozhuang-xuyi-site
+    importance: 2
+    people: [陳璋, 齊國刻工]
+    evidence: [inscription, archaeology]
+    kid: "一件圓銅壺上刻著齊軍到燕國的事。把字和另一件方壺對照，兩件器物都留下了陳璋的名字。"
+    detail: "取齊伐燕約前314年作銘文所敘事件的代表年；銘文字詞、王年解讀及刻銘時間有討論。圓壺標盱眙南窯莊窖藏出土地，壺的鑄造地未定。"
+    sources: [南京博物院·陳璋圓壺, 陳璋圓壺及方壺銘文, 史記·燕召公世家]
+    status: draft
+
+  - id: cn.314-zhongshan-tomb-plan
+    type: science
+    topics: [tech]
+    title: "中山國把陵園的平面圖畫在銅板上"
+    start: "~-313"
+    place: cn.zhongshan-king-pingshan-site
+    importance: 2
+    people: [中山王厝, 中山國規劃者]
+    evidence: [inscription, archaeology]
+    kid: "一塊銅板上的方框代表不同建築，旁邊還寫了相隔多少步。工匠可以對照這張圖，知道各處要留多少空間。"
+    detail: "《兆域圖》為中山王陵的銅版規劃圖，原器有尺寸和配置文字，部分規劃要素與遺址可比對。據王陵約前四世紀末，取前314年為設計期代表年，刻製年月不詳。"
+    sources: [河北省文物考古研究院·平山中山王墓, 戰國中山王墓出土的《兆域圖》及其陵園規制的研究]
+    status: draft
+
+  - id: cn.312-zhongshan-bronze-table
+    type: work
+    topics: [thought-arts]
+    title: "四條龍和四隻鳳鳥托起桌面"
+    start: "~-311"
+    place: cn.zhongshan-king-pingshan-site
+    importance: 2
+    people: [中山國青銅工匠]
+    evidence: [archaeology]
+    kid: "看起來像一群龍和鳳鳥在轉身，其實牠們是青銅桌架。工匠還把金銀嵌到青銅表面，讓紋路更清楚。"
+    detail: "平山中山王墓出土錯金銀四龍四鳳銅方案座。據王陵分期取前四世紀末作代表，精確製造年月與作坊未定。"
+    sources: [河北省文物研究所·厝墓：戰國中山國國王之墓, 河北省文物考古研究院·平山中山王墓]
+    status: draft
+
+  - id: cn.311-zhongshan-bronze-history
+    type: work
+    topics: [thought-arts]
+    title: "中山國把自己的歷史刻在鼎上"
+    start: "~-310"
+    place: cn.zhongshan-king-pingshan-site
+    importance: 2
+    people: [中山王厝, 中山國刻工]
+    evidence: [inscription, archaeology]
+    kid: "中山王的大鼎刻了幾百個字，寫到先王和國家的事。中山國已經消失很久，讀那些字還能聽見它自己的說法。"
+    detail: "中山王厝鐵足鼎、方壺、圓壺長銘互證墓主與部分歷史。以前四世紀末、王年十四年相關器物的時段定位，相關王年繫年有歧說。"
+    sources: [中山王厝鐵足鼎銘文, 河北省文物考古研究院·平山中山王墓]
+    status: draft
+
+  - id: cn.310-mashan-embroidery
+    type: work
+    topics: [thought-arts, tech]
+    title: "楚國織工把龍、鳳和虎繡上衣服"
+    start: "~-309"
+    place: cn.mashan-jiangling-site
+    importance: 2
+    people: [楚國織工, 刺繡工匠]
+    evidence: [archaeology]
+    kid: "楚人先織出薄薄的絲布，再用不同顏色的絲線繡出龍、鳳和虎。有的衣料薄得能透光，花紋還是很清楚。"
+    detail: "馬山一號墓出土繡羅單衣等絲織品。據墓葬約前340至前278年的分期取前310年為代表，標出土地。"
+    sources: [湖北省荊州地區博物館·江陵馬山一號楚墓, 荊州博物館·馬山一號楚墓絲織品]
+    status: draft
+
+  - id: cn.310-ye-shi-qi-irrigation
+    type: building
+    topics: [tech]
+    title: "魏人把漳河的水引進鄴地的田"
+    start: "~-309"
+    place: cn.ye
+    importance: 2
+    people: [史起, 魏襄王, 鄴地農人]
+    evidence: [record]
+    kid: "河水就在田旁，怎樣才能流進田裡？古書說，史起在鄴地修水利，讓農人能用漳河的水灌田。"
+    detail: "《呂氏春秋·樂成》以魏襄王時史起為鄴令引漳灌田；《史記·河渠書》歸功西門豹，《水經注》列兩次工程。以前310年示意魏襄王活動期，地點取鄴城的灌區。"
+    sources: [呂氏春秋·樂成, 史記·河渠書, 水經注·濁漳水]
+    status: draft
+
+  - id: cn.310-yan-xiadu-city
+    type: building
+    topics: [tech]
+    title: "燕下都用夯土牆分隔城市"
+    start: "~-309"
+    place: cn.xiadu
+    importance: 2
+    people: [燕國築城工匠, 武陽居民]
+    evidence: [archaeology]
+    kid: "在北京西南的易水旁，燕人把泥土一層層夯緊，築成大城。城裡有宮殿留下的高臺，也找到製作器物的地方。"
+    detail: "燕下都遺址有夯土城垣、宮殿臺基及手工業遺存，各時期城址範圍不一。取燕昭王前期為戰國中晚期使用的代表年，開始營建的年代仍未定。"
+    sources: [河北省文物研究所·燕下都, 河北省文物局·燕下都遺址考古新識]
+    status: draft
+
+  - id: cn.309-bianque-qin-doctor
+    type: science
+    topics: [tech]
+    title: "古書裡的扁鵲到秦國行醫"
+    start: "~-308"
+    place: cn.xianyang-qin
+    importance: 3
+    people: [扁鵲, 秦武王]
+    evidence: [legend, record]
+    kid: "傳說扁鵲到秦國看病。《戰國策》用一段診病故事提醒讀者：意見不一樣時，先把理由聽完很重要。"
+    detail: "《戰國策》載扁鵲見秦武王，《史記》稱秦越人並記入咸陽。傳記串聯了相距很遠的時代，無法確認都指同一位醫者；以前309年代表秦武王在位，無確月。"
+    sources: [戰國策·秦策二·醫扁鵲見秦武王, 史記·扁鵲倉公列傳]
+    status: draft
+
+  - id: cn.309-qingchuan-field-rules
+    type: work
+    topics: [tech]
+    title: "秦國木牘記下田界和修路規矩"
+    start: "-308-11-01"
+    place: cn.haojiaping-qingchuan-site
+    importance: 2
+    people: [秦武王, 甘茂, 秦國書吏]
+    evidence: [inscription, archaeology]
+    kid: "田邊的小路要多寬、幾月該修橋？秦國把規矩寫在一片長木板上，讓各地有可以對照的做法。"
+    detail: "據青川郝家坪M50木牘正面記二年十一月己酉朔日，發掘者繫秦武王二年（通行前309年）。以通行年表及原文月序定位。出土木牘是追述，現址標蜀地留存點。"
+    sources: [四川省文物考古研究院等·四川青川縣郝家坪戰國墓群M50發掘簡報]
+    status: draft
+
+  - id: cn.305-zhao-yinshan-wall
+    type: building
+    topics: [tech]
+    title: "趙國沿陰山築長城"
+    start: "~-304"
+    place: cn.gaoque-qin
+    importance: 1
+    people: [趙武靈王, 趙國築城工匠]
+    evidence: [record]
+    kid: "趙國往北到了草原邊緣，就沿著陰山築牆，用山口和山脊當屏障。有些地方的牆跟著山勢走。"
+    detail: "《匈奴列傳》敘趙武靈王北拓後築長城，由代沿陰山下至高闕。以前305年北拓時期代表，工程起訖未載。以文獻所舉的高闕作其中一處定位。"
+    sources: [史記·匈奴列傳、趙世家]
+    status: draft
+
+  - id: cn.302-zenghou-bing-inscriptions
+    type: work
+    topics: [thought-arts]
+    title: "銅器上的名字讓人認出曾侯丙"
+    start: "~-301"
+    place: cn.wenfengta-suizhou-site
+    importance: 2
+    people: [曾侯丙, 曾國青銅工匠]
+    evidence: [inscription, archaeology]
+    kid: "曾國有位國君叫作丙。古書很少說到他，但銅器上留著「曾侯丙」的字，讓考古人員認出了他的名字。"
+    detail: "隨州文峰塔曾國墓地出土帶曾侯丙銘款的銅缶等。發掘者以器物、墓序及銘文判為戰國中期，取前四世紀末作約略展示。"
+    sources: [湖北省文物考古研究院·曾國歷史與文化, 隨州文峰塔墓地曾侯丙銅器銘文]
+    status: draft
+
+  - id: cn.301-qin-solar-eclipse
+    type: science
+    topics: [tech]
+    title: "秦國的紀事記下一次日食"
+    start: "~-300"
+    place: cn.xianyang-qin
+    importance: 2
+    people: [秦國觀測者]
+    evidence: [record]
+    kid: "白天忽然暗下來，古人把這件事記了下來。這就是日食，月球走到太陽和地球中間，擋住了我們看見的陽光。"
+    detail: "《秦本紀》將日食、晝晦記在秦昭襄王六年，通行繫前301年，沒有月份、日期及觀測地。以秦廷咸陽標紀事所屬，並沿用本時間軸同時段的周王紀年。"
+    sources: [史記·秦本紀·秦昭襄王六年, 史記·六國年表]
+    status: draft
+
+  - id: cn.300-guodian-laozi
+    type: work
+    topics: [thought-arts]
+    title: "郭店楚簡留下古老的《老子》抄本"
+    start: "~-299"
+    place: cn.guodian-jingmen-site
+    importance: 1
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "一篇《老子》被寫在一片又一片的竹片上。把這些字和今天讀到的版本對照，會發現有些句子的位置和寫法不同。"
+    detail: "郭店一號墓出土通稱《老子》甲、乙、丙三組簡。墓葬通常約前300年，具體上下限有討論。標出土地，抄寫處、篇章初成時間與人物生年不可由此確定。"
+    sources: [荊門市博物館·郭店楚墓竹簡, 湖北省文物考古研究院·湖北簡牘地理]
+    status: draft
+
+  - id: cn.300-guodian-taiyi
+    type: belief
+    topics: [thought-arts]
+    title: "〈太一生水〉想像天地的開端"
+    start: "~-299"
+    place: cn.guodian-jingmen-site
+    importance: 2
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "這組竹簡從水開始講天地怎麼出現。它讓我們看見，古人也會追問世界從哪裡來，並試著把答案寫下來。"
+    detail: "以郭店一號墓約前300年示意抄本的埋藏時間。〈太一生水〉為整理題名，和《老子》丙的編聯關係仍有研究。"
+    sources: [荊門市博物館·郭店楚墓竹簡·太一生水]
+    status: draft
+
+  - id: cn.300-guodian-xingzimingchu
+    type: belief
+    topics: [thought-arts]
+    title: "郭店竹簡談人怎樣學會表達心情"
+    start: "~-299"
+    place: cn.guodian-jingmen-site
+    importance: 2
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "人會高興，也會生氣。這篇竹簡文章談人的性情，也問詩、音樂和學習能怎樣影響人的心。"
+    detail: "〈性自命出〉為整理題名，以郭店一號墓約前300年為埋藏年代。與上海博物館藏〈性情論〉有異本對讀，作者未詳。"
+    sources: [荊門市博物館·郭店楚墓竹簡·性自命出, 上海博物館藏戰國楚竹書·性情論]
+    status: draft
+
+  - id: cn.300-guodian-tangyu
+    type: belief
+    topics: [thought-arts]
+    title: "楚簡用堯舜談誰適合當國君"
+    start: "~-299"
+    place: cn.guodian-jingmen-site
+    importance: 2
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "這篇竹簡文章借堯和舜說，選下一位國君時，應該看誰有本領、能照顧大家。"
+    detail: "〈唐虞之道〉討論禪讓與傳賢。以郭店一號墓約前300年為這份抄本的埋藏節點。堯舜是篇中用來說理的上古人物。"
+    sources: [荊門市博物館·郭店楚墓竹簡·唐虞之道]
+    status: draft
+
+  - id: cn.300-guodian-ziyi
+    type: work
+    topics: [thought-arts]
+    title: "同一篇〈緇衣〉也有不同抄本"
+    start: "~-299"
+    place: cn.guodian-jingmen-site
+    importance: 3
+    people: [楚國抄寫者]
+    evidence: [inscription, archaeology]
+    kid: "郭店竹簡裡有一篇〈緇衣〉，今天的《禮記》也有這篇。把它們並排讀，就能發現有些句子寫法不同。"
+    detail: "郭店本、上博本與傳世《禮記》本提供可對讀的異文。取郭店一號墓約前300年的埋藏節點，成文時間與作者未詳。"
+    sources: [荊門市博物館·郭店楚墓竹簡·緇衣, 禮記·緇衣]
+    status: draft
+
+  - id: cn.300-jiuliandun-bird-drum
+    type: work
+    topics: [thought-arts]
+    title: "鳥站在虎背上，把鼓吊起來"
+    start: "~-299"
+    place: cn.jiuliandun-zaoyang-site
+    importance: 2
+    people: [楚國樂工, 漆木工匠]
+    evidence: [archaeology]
+    kid: "兩隻長腿的鳥各站在一隻老虎背上，鼓就吊在中間。鼓聲響起時，木架上的動物也成了表演的一部分。"
+    detail: "虎座鳥架鼓出土於棗陽九連墩二號墓。考古據成組墓葬及器物將年代估為前300年前後，標出土地。"
+    sources: [湖北省博物館·虎座鳥架鼓, 湖北省文物考古研究院等·九連墩楚墓]
+    status: draft
+
+  - id: cn.300-jiuliandun-qin
+    type: work
+    topics: [thought-arts]
+    title: "九連墩的琴身刻了許多圖案"
+    start: "~-299"
+    place: cn.jiuliandun-zaoyang-site
+    importance: 2
+    people: [楚國琴工, 樂工]
+    evidence: [archaeology]
+    kid: "楚國工匠把神獸、鳥和人物刻在琴身上。有人彈琴，也有人把整件樂器當成一件雕刻作品來做。"
+    detail: "九連墩一號墓琴以木雕紋飾著稱；原研究對某些人形圖案的識讀有討論。墓地約前300年，標出土地。"
+    sources: [湖北省文物考古研究院等·九連墩楚墓, Ingrid Furniss·Taotie, Dragon, Phoenix, and Farmer]
+    status: draft
+
+  - id: cn.300-ling-shou-metalworking
+    type: invention
+    topics: [tech]
+    title: "中山國的都城附近有冶鐵作坊"
+    start: "~-299"
+    place: cn.lingshou
+    importance: 2
+    people: [中山國冶鐵工匠]
+    evidence: [archaeology]
+    kid: "在古城附近找到爐渣，表示有人在這裡做鐵器。考古人員把爐渣、器物和房屋的位置放在一起看，就能找出城裡工作的地方。"
+    detail: "河北平山靈壽故城調查發現多處手工業遺存及冶鐵渣，取中山都靈壽的戰國末段作代表。作坊個別工序和精確年月仍待查。"
+    sources: [河北省文物考古研究院·戰國中山國靈壽城, 河北平山戰國冶鐵遺址初步調查]
+    status: draft
+
+  - id: cn.300-yan-iron-molds
+    type: invention
+    topics: [tech]
+    title: "燕下都工匠用模子鑄鐵器"
+    start: "~-299"
+    place: cn.xiadu
+    importance: 2
+    people: [燕國鑄鐵工匠]
+    evidence: [archaeology]
+    kid: "模子裡挖出工具的形狀，把鐵水倒進去，冷卻就能取出鐵器。有了模子，工匠可以一再做出相同的形狀。"
+    detail: "燕下都出土鑄鐵遺物及鐵范，可與鐵器工藝研究對讀。取燕下都主要活動期的前300年作代表，鑄鐵技術的起源早於這批出土物。"
+    sources: [河北省文物研究所·燕下都, 北京大學考古文博學院·先秦兩漢鋼鐵技術發展與傳播研究新進展]
+    status: draft
+
+  - id: cn.295-zou-yan-yan
+    type: belief
+    topics: [thought-arts]
+    title: "燕昭王迎接談五德的鄒衍"
+    start: "~-294"
+    place: cn.ji-yan
+    importance: 2
+    people: [鄒衍, 燕昭王]
+    evidence: [record]
+    kid: "鄒衍用木、火、土、金、水的輪換解釋王朝為什麼更替。史書說，燕昭王特別禮遇這位來自齊國的學者。"
+    detail: "《孟子荀卿列傳》記鄒衍在燕受昭王禮遇，並述其五德及地理學說。以燕昭王任內中期作代表，地點為燕廷所在的薊，館舍確址不明。"
+    sources: [史記·孟子荀卿列傳, 呂氏春秋·應同]
+    status: draft
+
+  - id: cn.295-yan-north-wall
+    type: building
+    topics: [tech]
+    title: "燕國沿北邊的山地築長城"
+    start: "~-294"
+    place: cn.yan-wall-chifeng-site
+    importance: 2
+    people: [燕國築城工匠]
+    evidence: [record, archaeology]
+    kid: "燕國在北邊修築長長的防線。有的地段沿山坡走，還有些地方可以看到石牆遺跡。"
+    detail: "《匈奴列傳》在秦開卻東胡後記燕築長城，自造陽至襄平。以燕昭王任內前295年代表，取赤峰調查所辨的一段作定位，無法確定整線同時興工。"
+    sources: [史記·匈奴列傳, 赤峰市文化和旅遊局·內蒙古戰國秦漢長城]
+    status: draft
+
+  - id: cn.290-han-iron-foundry
+    type: invention
+    topics: [tech]
+    title: "新鄭城邊留下鑄鐵作坊"
+    start: "~-289"
+    place: cn.houduanwan-xinzheng-site
+    importance: 2
+    people: [韓國鑄鐵工匠]
+    evidence: [archaeology]
+    kid: "地上有鐵塊、壞掉的模子和做工留下的碎片。把這些線索拼在一起，就能找到新鄭古人鑄鐵的地方。"
+    detail: "鄭韓故城後端灣出土冶鑄遺物及相關遺跡，發掘者判為戰國韓都時期。以前三世紀初為代表，個別作坊使用期與工序仍有研究。"
+    sources: [河南省文物考古研究院·新鄭市鄭韓故城後端灣戰國鑄鐵遺址發掘]
+    status: draft
+
+  - id: cn.280-xunzi-jixia
+    type: belief
+    topics: [thought-arts]
+    title: "荀子在齊國和其他學者討論"
+    start: "~-279"
+    place: cn.jixia-linzi-site
+    importance: 2
+    people: [荀子, 稷下學者]
+    evidence: [record]
+    kid: "荀子在齊國的學者圈裡講學，也會批評其他學派。他認為人能靠學習和練習，改掉原先的習慣。"
+    detail: "《孟子荀卿列傳》記荀卿遊學於齊、齊襄王時為老師並三為祭酒。入齊年齡及歷次任職難定，取襄王初期為代表。"
+    sources: [史記·孟子荀卿列傳, 荀子·勸學、非十二子]
+    status: draft
+
+  - id: cn.278-qu-yuan-ai-ying
+    type: work
+    topics: [thought-arts]
+    title: "〈哀郢〉寫出離開故鄉的心情"
+    start: "~-277"
+    place: cn.ying
+    importance: 2
+    people: [屈原]
+    evidence: [record]
+    kid: "詩人坐船離開郢都，一次又一次回頭。〈哀郢〉把捨不得家鄉的心情，寫成一段沿江前行的畫面。"
+    detail: "傳統歸屈原，取與前278年郢陷相聯的繫年說。另有更早作年及流放路線諸說。郢是詩中所別的故都，落筆處不詳。"
+    sources: [楚辭·九章·哀郢, 王逸·楚辭章句, 史記·屈原賈生列傳]
+    status: draft
+
+  - id: cn.275-qi-round-money
+    type: invention
+    topics: [tech]
+    title: "齊國又有了帶孔的圓錢"
+    start: "~-274"
+    place: cn.linzi
+    importance: 2
+    people: [齊國鑄錢工, 齊國商民]
+    evidence: [inscription]
+    kid: "除了像刀的錢，齊國還用有孔的圓錢。幣面的字告訴人們，它和老式刀幣的價值可以怎麼比。"
+    detail: "以戰國晚期齊國賹字圜錢為例，國博藏「賹六刀」有面值及首字的不同釋讀。以前三世紀前期代表，取齊國都城定位，具體鑄年、鑄坊不明。"
+    sources: [中國國家博物館·「賹六刀」銅圜錢]
+    status: draft
+
+  - id: cn.270-gongsun-long-white-horse
+    type: belief
+    topics: [thought-arts]
+    title: "公孫龍問「白馬」和「馬」差在哪裡"
+    start: "~-269"
+    place: cn.handan
+    importance: 2
+    people: [公孫龍, 平原君]
+    evidence: [record]
+    kid: "想借一匹馬，借到棕馬也可以。只想借白馬，就得挑顏色。《公孫龍子》用這樣的差別討論名字怎樣指一件東西。"
+    detail: "《史記》記公孫龍為平原君客，《公孫龍子·跡府》把白馬之辯與平原君座上聯繫。以前三世紀前半在趙的活動為代表，《白馬論》對話地點及成篇年月未定。"
+    sources: [史記·平原君虞卿列傳, 公孫龍子·跡府、白馬論]
+    status: draft
+
+  - id: cn.270-qin-west-wall
+    type: building
+    topics: [tech]
+    title: "秦國在西北修築長城"
+    start: "~-269"
+    place: cn.guyuan-qin-wall-site
+    importance: 2
+    people: [秦昭襄王, 秦國築城工匠]
+    evidence: [record, archaeology]
+    kid: "秦國在西北把土層夯緊，築起一段段土牆。今天的寧夏固原，還能看到古牆留在山坡上的痕跡。"
+    detail: "《匈奴列傳》敘秦滅義渠後築長城。以前272年後的前270年作代表，取固原調查範圍的一段為定位。調查所見牆體兼有沿用、增修期。"
+    sources: [史記·匈奴列傳, 段清波、于春雷·陝西戰國秦長城調查與研究, 固原戰國秦長城資源調查]
+    status: draft
+
+  - id: cn.265-zhao-queen-asks-qi
+    type: belief
+    topics: [thought-arts]
+    title: "趙威后先問收成好不好"
+    start: "~-264"
+    place: cn.handan
+    importance: 2
+    people: [趙威后, 齊國使者]
+    evidence: [record]
+    kid: "《戰國策》裡，齊國使者到了趙國。趙威后先問糧食、再問百姓，最後才問齊王，因為她想知道人們過得怎樣。"
+    detail: "據趙孝成王初即位、趙威后當政的背景，取約前265年，並以趙都邯鄲代表接見地。《戰國策》的對話屬傳世敘事。"
+    sources: [戰國策·齊策四·齊王使使者問趙威后, 史記·趙世家]
+    status: draft
+
+  - id: cn.260-xunzi-yinghou
+    type: belief
+    topics: [thought-arts]
+    title: "荀子在秦國回答應侯的問題"
+    start: "~-259"
+    place: cn.xianyang-qin
+    importance: 2
+    people: [荀子, 應侯范雎]
+    evidence: [record]
+    kid: "應侯問荀子到秦國後看見了什麼。荀子說秦國辦事有秩序，也提醒他，光靠這一點還不夠。"
+    detail: "《強國》用應侯問荀卿入秦所見作敘事背景。取范雎任相時段約前266至前255年的中段，標秦廷；對話未具年月。"
+    sources: [荀子·強國, 史記·范雎蔡澤列傳]
+    status: draft
+
+  - id: cn.257-lu-zhonglian-handan
+    type: belief
+    topics: [thought-arts]
+    title: "魯仲連在邯鄲辯論要不要尊秦為帝"
+    start: "~-256"
+    place: cn.handan
+    importance: 2
+    people: [魯仲連, 新垣衍, 平原君]
+    evidence: [record]
+    kid: "邯鄲被圍，有人想尊秦王為皇帝來求和。魯仲連和他辯論，問他答應之後，趙國還能不能自己作主。"
+    detail: "《魯仲連鄒陽列傳》《戰國策》繫問答於秦圍邯鄲；取解圍前約前257年作展示點，具體日期與說辭有傳述成分。"
+    sources: [史記·魯仲連鄒陽列傳, 戰國策·趙策三]
+    status: draft
+
+  - id: cn.256-li-bing-dujiangyan
+    type: building
+    topics: [tech]
+    title: "李冰把岷江的水分給成都平原"
+    start: "~-255"
+    place: cn.dujiangyan-minjiang-site
+    importance: 1
+    people: [李冰, 蜀郡治水工匠]
+    evidence: [record]
+    kid: "岷江從山裡流到平原。李冰帶人把水分開，一股可繼續沿江往下，另一股能流進平原，幫農人灌溉田地。"
+    detail: "《史記·河渠書》《華陽國志·蜀志》記蜀守李冰整治岷江、引水灌溉。起工、完工年月未明，以世界遺產申報採用的約前256年為代表。今日渠首構件經歷朝修整。"
+    sources: [史記·河渠書, 華陽國志·蜀志, UNESCO·青城山與都江堰世界遺產申報資料]
+    status: draft
+
+  - id: cn.250-xunzi-lanling
+    type: belief
+    topics: [thought-arts]
+    title: "荀子到蘭陵任職"
+    start: "~-249"
+    place: cn.lanling-chu
+    importance: 2
+    people: [荀子, 春申君]
+    evidence: [record]
+    kid: "史書說，春申君請荀子治理蘭陵。荀子也寫文章談學習，說學問就像走路，要把一步一步累積起來。"
+    detail: "《孟子荀卿列傳》載春申君任荀卿為蘭陵令，後居蘭陵著書，未繫初任確年。以前250年取春申君任相且楚取魯後的約略活動點。卡片關聯《勸學》，其成篇時地未定。"
+    sources: [史記·孟子荀卿列傳, 荀子·勸學, 史記·春申君列傳]
+    status: draft

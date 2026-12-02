@@ -1,12 +1,15 @@
 events:
   - id: cn.364-daliang-capital
     type: migration
+    topics: [power, tech]
+    people: [魏惠王, 大梁居民]
+    evidence: [record]
     title: 魏惠王把都城搬到大梁
     start: "-363-04"
     place: cn.daliang-wei
     importance: 2
     kid: 魏惠王把都城由安邑搬到大梁。大梁在中原的平原上，水路和陸路都很方便。
-    detail: 採《水經注·渠水》引古本《竹書紀年》惠王六年夏正四月甲寅，換算前364年。〈魏世家〉正文繫三十一年，集解所引作九年。路線經中條山北側與軹關陘。
+    detail: 採《水經注·渠水》引古本《竹書紀年》惠王六年夏正四月甲寅，換算前364年。〈魏世家〉正文繫三十一年，集解所引作九年。路線經中條山北側與軹關陘。《水經注》在渠水沿線記大梁，並引《竹書紀年》遷都。
     sides:
       - {polity: cn.wei-warring, leaders: [魏惠王]}
     routes:
@@ -65,6 +68,9 @@ events:
 
   - id: cn.356-shang-yang-reform
     type: politics
+    topics: [power, thought-arts]
+    people: [商鞅, 秦孝公]
+    evidence: [record]
     title: 商鞅在秦國推行變法
     start: ~-355-06
     place: cn.yueyang
@@ -145,6 +151,9 @@ events:
 
   - id: cn.351-shen-buhai
     type: politics
+    topics: [power, thought-arts]
+    people: [申不害, 韓昭侯]
+    evidence: [record]
     title: 申不害在韓國當相國
     start: ~-350-08
     place: cn.xinzheng-han
@@ -158,17 +167,20 @@ events:
 
   - id: cn.350-qin-xianyang-capital
     type: migration
+    topics: [power, tech]
+    people: [秦孝公, 商鞅, 秦國築城工匠]
+    evidence: [record, inscription]
     title: 秦遷都咸陽，推行新制度
     start: ~-349-06
     place: cn.xianyang-qin
     importance: 1
     kid: 秦國搬到咸陽，也把不少村鎮合成縣，由國君派官員來管。量長短、稱重量也漸漸有了共同標準。
-    detail: 《秦本紀》孝公十二年、《通鑑》顯王十九年記遷都置縣，與商鞅銅方升銘所見量制相參。月份不詳，改制分年推行。
+    detail: 《秦本紀》孝公十二年、《通鑑》顯王十九年記遷都置縣，與商鞅銅方升銘所見量制相參。月份不詳，改制分年推行。《商君列傳》又載在咸陽營建宮廷，方升保存商鞅任大良造時的計量銘文。
     sides:
       - {polity: cn.qin, leaders: [秦孝公, 商鞅]}
     routes:
       - {polity: cn.qin, kind: migration, path: [cn.yueyang, cn.xianyang-qin]}
-    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·商君列傳]
+    sources: [資治通鑑·卷2, 史記·秦本紀, 史記·商君列傳, 上海博物館·商鞅方升及實物銘文]
     status: draft
 
   - id: cn.341-maling
@@ -223,6 +235,9 @@ events:
 
   - id: cn.336-mencius-meets-wei
     type: politics
+    topics: [power, thought-arts]
+    people: [孟子, 魏惠王]
+    evidence: [record]
     title: 孟子到大梁見魏惠王
     start: ~-335-06
     place: cn.daliang-wei
