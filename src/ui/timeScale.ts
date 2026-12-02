@@ -24,7 +24,7 @@ export type TimeScale = {
 /** 超過這個年數的考古時間軸改用對數比例尺（臺灣史前約 3 萬年；夏、商只有幾百年，維持等比例） */
 export const DEEP_YEARS = 3000;
 /** 對數比例尺的平移年數：越小，最後幾十年拉得越開 */
-const DEEP_C = 30;
+export const DEEP_C = 30;
 
 /**
  * 對數比例尺：位置依「離終點還有幾年」取對數，越接近終點拉得越開。
