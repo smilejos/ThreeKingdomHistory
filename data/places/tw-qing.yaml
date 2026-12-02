@@ -1,5 +1,5 @@
 places:
-  - {id: "tw.aodi", name: "澳底", kind: "ford", coord: [121.927,25.056], tier: 3, modern: "新北市貢寮區澳底、三貂灣西岸登陸區域的代表點", conf: "medium"}
+  - {id: "tw.aodi-qing", name: "澳底", kind: "ford", coord: [121.927,25.056], tier: 3, modern: "新北市貢寮區澳底、三貂灣西岸登陸區域的代表點", conf: "medium"}
   - {id: "tw.bali", name: "八里坌", kind: "ford", coord: [121.433,25.16], tier: 2, modern: "新北市八里區渡船頭和舊聚落一帶", conf: "medium", aliases: ["八里"]}
   - {id: "tw.batongguan", name: "八通關", kind: "pass", coord: [120.963,23.471], tier: 3, modern: "南投縣信義鄉八通關草原一帶", conf: "high"}
   - {id: "tw.bayao", name: "八瑤灣", kind: "ford", coord: [120.884,22.127], tier: 3, modern: "屏東縣滿州鄉九棚灣一帶的漂流上岸地望代表點", conf: "low"}
@@ -13,20 +13,20 @@ places:
   - {id: "tw.datianhougong", name: "大天后宮", kind: "site", coord: [120.202,22.995], tier: 3, modern: "臺南市中西區永福路大天后宮", conf: "high", aliases: ["臺南大天后宮"]}
   - {id: "tw.daxi", name: "大嵙崁", kind: "city", coord: [121.286,24.884], tier: 2, modern: "桃園市大溪區大溪老街和大漢溪山口一帶", conf: "medium", aliases: ["大溪"]}
   - {id: "tw.dongshi-miaoli", name: "老衢崎一帶", kind: "pass", coord: [120.904,24.676], tier: 3, modern: "苗栗縣三灣鄉、頭份東側諸丘陵的示意點，史料地望有歧說", conf: "low"}
-  - {id: "tw.douliu", name: "斗六門", kind: "city", coord: [120.543,23.71], tier: 2, modern: "雲林縣斗六市太平路舊街一帶", conf: "medium", aliases: ["斗六"]}
+  - {id: "tw.douliu-qing", name: "斗六門", kind: "city", coord: [120.543,23.71], tier: 2, modern: "雲林縣斗六市太平路舊街一帶", conf: "medium", aliases: ["斗六"]}
   - {id: "tw.eluanbi", name: "鵝鑾鼻燈塔", kind: "site", coord: [120.852,21.902], tier: 3, modern: "屏東縣恆春鎮鵝鑾鼻燈塔園區", conf: "high"}
   - {id: "tw.fangliao", name: "枋寮", kind: "ford", coord: [120.596,22.364], tier: 3, modern: "屏東縣枋寮鄉枋寮漁港及水底寮通道一帶", conf: "medium"}
-  - {id: "tw.fengshan", name: "埤頭街", kind: "city", coord: [120.359,22.625], tier: 2, modern: "高雄市鳳山區東便門及鳳山溪舊城一帶", conf: "high", aliases: ["鳳山縣新城","鳳山"]}
+  - {id: "tw.fengshan-qing", name: "埤頭街", kind: "city", coord: [120.359,22.625], tier: 2, modern: "高雄市鳳山區東便門及鳳山溪舊城一帶", conf: "high", aliases: ["鳳山縣新城","鳳山"]}
   - {id: "tw.fengyuan", name: "葫蘆墩", kind: "city", coord: [120.719,24.253], tier: 2, modern: "臺中市豐原區慈濟宮舊街及葫蘆墩圳一帶", conf: "medium", aliases: ["豐原"]}
   - {id: "tw.gougou", name: "溝仔尾", kind: "city", coord: [120.235,23.334], tier: 3, modern: "嘉義縣義竹鄉南側與鹽水交界附近的區域代表點", conf: "low"}
-  - {id: "tw.hengchun", name: "恆春縣城", kind: "city", coord: [120.745,22.003], tier: 2, modern: "屏東縣恆春鎮恆春古城內", conf: "high", aliases: ["猴洞","恆春"]}
+  - {id: "tw.hengchun-qing", name: "恆春縣城", kind: "city", coord: [120.745,22.003], tier: 2, modern: "屏東縣恆春鎮恆春古城內", conf: "high", aliases: ["猴洞","恆春"]}
   - {id: "tw.hobe-fort", name: "滬尾礮臺", kind: "fort", coord: [121.427,25.182], tier: 3, modern: "新北市淡水區中正路一段滬尾礮臺", conf: "high"}
-  - {id: "tw.hsinchu", name: "竹塹城", kind: "city", coord: [120.969,24.805], tier: 2, modern: "新竹市北區城隍廟、東區迎曦門之間", conf: "high", aliases: ["新竹"]}
+  - {id: "tw.hsinchu-qing", name: "竹塹城", kind: "city", coord: [120.969,24.805], tier: 2, modern: "新竹市北區城隍廟、東區迎曦門之間", conf: "high", aliases: ["新竹"]}
   - {id: "tw.jiali", name: "加禮宛社", kind: "city", coord: [121.607,24.025], tier: 3, modern: "花蓮縣新城鄉嘉里村天公廟附近", conf: "medium", aliases: ["加禮苑社"]}
   - {id: "tw.lukang-longshan", name: "鹿港龍山寺", kind: "site", coord: [120.435,24.05], tier: 3, modern: "彰化縣鹿港鎮龍山寺", conf: "high"}
   - {id: "tw.mengjia", name: "艋舺", kind: "city", coord: [121.501,25.037], tier: 2, modern: "臺北市萬華區貴陽街與龍山寺之間", conf: "high", aliases: ["萬華"]}
   - {id: "tw.mengjia-longshan", name: "艋舺龍山寺", kind: "site", coord: [121.5,25.037], tier: 3, modern: "臺北市萬華區廣州街龍山寺", conf: "high"}
-  - {id: "tw.miaoli", name: "貓裏", kind: "city", coord: [120.818,24.557], tier: 2, modern: "苗栗縣苗栗市中苗、文昌祠舊縣城一帶", conf: "medium", aliases: ["苗栗"]}
+  - {id: "tw.miaoli-qing", name: "貓裏", kind: "city", coord: [120.818,24.557], tier: 2, modern: "苗栗縣苗栗市中苗、文昌祠舊縣城一帶", conf: "medium", aliases: ["苗栗"]}
   - {id: "tw.nankunshen", name: "南鯤鯓代天府", kind: "site", coord: [120.14,23.285], tier: 3, modern: "臺南市北門區鯤江里南鯤鯓代天府", conf: "high"}
   - {id: "tw.neimen", name: "內門", kind: "city", coord: [120.462,22.941], tier: 3, modern: "高雄市內門區溝坪及羅漢門地區代表點", conf: "medium", aliases: ["羅漢門"]}
   - {id: "tw.oxford-college", name: "理學堂大書院", kind: "site", coord: [121.429,25.176], tier: 3, modern: "新北市淡水區真理大學校內", conf: "high", aliases: ["牛津學堂"]}
@@ -35,12 +35,12 @@ places:
   - {id: "tw.puxin", name: "小埔心", kind: "battlefield", coord: [120.459,23.892], tier: 3, modern: "彰化縣埤頭鄉合興村及小埔心周邊", conf: "medium", aliases: ["埤頭"]}
   - {id: "tw.qixingyan", name: "七星岩", kind: "site", coord: [120.824,21.756], tier: 3, modern: "屏東縣恆春半島外海南方七星岩", conf: "high"}
   - {id: "tw.rueisuei", name: "水尾", kind: "city", coord: [121.377,23.496], tier: 3, modern: "花蓮縣瑞穗鄉瑞穗市街一帶", conf: "medium", aliases: ["瑞穗"]}
-  - {id: "tw.sanxing", name: "三星一帶", kind: "city", coord: [121.651,24.669], tier: 3, modern: "宜蘭縣三星鄉及鄰近墾地的代表點", conf: "medium"}
+  - {id: "tw.sanxing-qing", name: "三星一帶", kind: "city", coord: [121.651,24.669], tier: 3, modern: "宜蘭縣三星鄉及鄰近墾地的代表點", conf: "medium"}
   - {id: "tw.sheliao", name: "射寮", kind: "ford", coord: [120.709,22.043], tier: 3, modern: "屏東縣車城鄉射寮村、社寮港與龜山營地一帶", conf: "high", aliases: ["社寮"]}
   - {id: "tw.shimen", name: "石門古戰場", kind: "battlefield", coord: [120.792,22.101], tier: 3, modern: "屏東縣牡丹鄉石門村與車城鄉交界的四重溪峽口", conf: "high"}
   - {id: "tw.shiqiu-tunnel", name: "獅球嶺隧道", kind: "site", coord: [121.734,25.119], tier: 3, modern: "基隆市安樂區崇德路旁獅球嶺隧道遺址", conf: "high"}
   - {id: "tw.suao", name: "蘇澳", kind: "ford", coord: [121.85,24.597], tier: 2, modern: "宜蘭縣蘇澳鎮蘇澳港內灣一帶", conf: "high"}
-  - {id: "tw.taichung", name: "臺灣府新城", kind: "city", coord: [120.675,24.134], tier: 2, modern: "臺中市中區與南區橋仔頭周邊的清代府城規劃區", conf: "medium", aliases: ["東大墩"]}
+  - {id: "tw.taichung-qing", name: "臺灣府新城", kind: "city", coord: [120.675,24.134], tier: 2, modern: "臺中市中區與南區橋仔頭周邊的清代府城規劃區", conf: "medium", aliases: ["東大墩"]}
   - {id: "tw.takao", name: "打狗港", kind: "ford", coord: [120.267,22.614], tier: 2, modern: "高雄市旗津區旗后港一帶", conf: "high", aliases: ["打狗","高雄港"]}
   - {id: "tw.toucheng", name: "頭圍", kind: "city", coord: [121.824,24.857], tier: 2, modern: "宜蘭縣頭城鎮頭城老街、舊烏石港一帶", conf: "medium", aliases: ["頭城"]}
   - {id: "tw.tuniu", name: "土牛溝遺跡", kind: "site", coord: [120.787,24.266], tier: 3, modern: "臺中市石岡區土牛里與土牛客家文化館一帶的展示點", conf: "medium"}
@@ -58,8 +58,8 @@ places:
   - {id: "tw.longmen-penghu", name: "龍門港", kind: "ford", coord: [119.669,23.563], tier: 3, modern: "澎湖縣湖西鄉龍門村港澳及良文港一帶", conf: "medium", aliases: ["良文港"]}
   - {id: "tw.jiangjun-penghu", name: "將軍澳", kind: "ford", coord: [119.61,23.36], tier: 3, modern: "澎湖縣望安鄉將軍村港口一帶", conf: "high"}
   - {id: "tw.shuili-nantou", name: "水里", kind: "city", coord: [120.853,23.814], tier: 3, modern: "南投縣水里鄉濁水溪與水里溪匯流附近的區域代表點", conf: "medium"}
-  - {id: "tw.matsu", name: "馬祖群島", kind: "city", coord: [119.95,26.158], tier: 2, modern: "連江縣南竿鄉福澳灣一帶的南北竿群島代表點", conf: "medium", aliases: ["南北竿塘"]}
-  - {id: "tw.zhongli", name: "中壢街", kind: "city", coord: [121.22,24.958], tier: 2, modern: "桃園市中壢區老街溪及新街溪之間的清代街市", conf: "high", aliases: ["中壢"]}
+  - {id: "tw.matsu-qing", name: "馬祖群島", kind: "city", coord: [119.95,26.158], tier: 2, modern: "連江縣南竿鄉福澳灣一帶的南北竿群島代表點", conf: "medium", aliases: ["南北竿塘"]}
+  - {id: "tw.zhongli-qing", name: "中壢街", kind: "city", coord: [121.22,24.958], tier: 2, modern: "桃園市中壢區老街溪及新街溪之間的清代街市", conf: "high", aliases: ["中壢"]}
   - {id: "tw.cepo", name: "大港口", kind: "city", coord: [121.494,23.461], tier: 3, modern: "花蓮縣豐濱鄉港口部落與秀姑巒溪出海口一帶", conf: "medium", aliases: ["Cepo’"]}
   - {id: "tw.ludao", name: "火燒島", kind: "city", coord: [121.477,22.661], tier: 3, modern: "臺東縣綠島鄉南寮聚落與舊漁港一帶", conf: "medium", aliases: ["綠島"]}
   - {id: "tw.guishan", name: "龜山島", kind: "city", coord: [121.951,24.851], tier: 3, modern: "宜蘭縣頭城鎮龜山島西側龜尾漁村一帶", conf: "high"}

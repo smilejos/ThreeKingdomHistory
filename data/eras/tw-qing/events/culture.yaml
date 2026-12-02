@@ -50,7 +50,7 @@ events:
     kid: "郁永河從府城到北投一帶採硫，也把途中看到的河流、村莊和生活寫成遊記。"
     detail: "康熙三十六年旅程，取夏季採硫階段。原書對地方社群的描述是作者觀察。"
     routes:
-      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.hsinchu","tw.xinzhuang","tw.beitou"]}
+      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.hsinchu-qing","tw.xinzhuang","tw.beitou"]}
     sources: ["郁永河《裨海紀遊》"]
     status: draft
 
@@ -176,7 +176,7 @@ events:
     type: "invention"
     title: "竹塹的田和水圳"
     start: "~1750-07"
-    place: "tw.hsinchu"
+    place: "tw.hsinchu-qing"
     importance: 3
     people: ["竹塹平原墾戶","水戶"]
     evidence: ["record"]
@@ -335,7 +335,7 @@ events:
     type: "invention"
     title: "曹公圳把河水送到稻田"
     start: "~1844-07"
-    place: "tw.fengshan"
+    place: "tw.fengshan-qing"
     importance: 2
     people: ["曹謹","鳳山平原水戶"]
     evidence: ["record"]
@@ -483,7 +483,7 @@ events:
     type: "building"
     title: "恆春縣城完工"
     start: "~1879-07"
-    place: "tw.hengchun"
+    place: "tw.hengchun-qing"
     importance: 2
     people: ["周有基","恆春縣築城工人"]
     evidence: ["archaeology"]
@@ -613,7 +613,7 @@ events:
     type: "building"
     title: "鐵路從臺北延伸到新竹"
     start: "~1893-10"
-    place: "tw.hsinchu"
+    place: "tw.hsinchu-qing"
     importance: 2
     people: ["邵友濂","臺灣鐵路工人"]
     evidence: ["record"]

@@ -275,7 +275,7 @@ events:
     type: "politics"
     title: "福建水師守備馬祖群島"
     start: "~1754-07"
-    place: "tw.matsu"
+    place: "tw.matsu-qing"
     importance: 3
     kid: "馬祖群島在福建外海。清代府志把南竿、北竿一帶列入沿海守備，居民和沿岸各地往來。"
     detail: "乾隆十九年前後《福州府志·兵制》南北竿塘所見，取修志年年中當可證截面。島上逐一復居和各塘設立的確月未明，馬祖以南、北竿居民點與汛防代表。"
@@ -286,7 +286,7 @@ events:
     type: "politics"
     title: "淡水廳官署常駐竹塹"
     start: "~1756-07"
-    place: "tw.hsinchu"
+    place: "tw.hsinchu-qing"
     importance: 2
     kid: "掌管北部的淡水同知原先常在彰化辦公。官署逐步在竹塹安定下來，辦案和管理北部更方便。"
     detail: "乾隆二十一年是官署開始穩定設在竹塹的時間，取年中。雍正十一年曾有移駐的命令。"
@@ -386,7 +386,7 @@ events:
     type: "battle"
     title: "起事隊伍攻到竹塹"
     start: "1787-01"
-    place: "tw.hsinchu"
+    place: "tw.hsinchu-qing"
     importance: 2
     kid: "起事的隊伍北上到竹塹，官員和地方守衛受到衝擊。往後官軍又回到這一帶。"
     detail: "乾隆五十一年十二月初六前後，折入 1787 年一月。官署失守及反覆控制的範圍有限。"
@@ -440,7 +440,7 @@ events:
       - {polity: "tw.lin-shuangwen"}
     routes:
       - {polity: "cn.qing", kind: "naval", start: "1787-12", end: "1787-12", label: "援軍渡海", path: ["cn.xiamen-qing",[119.42,24.18],"cn.lukang-qing"]}
-      - {polity: "cn.qing", kind: "march", start: "1787-12", end: "1787-12", label: "南下解圍", path: ["cn.lukang-qing","cn.changhua-qing",[120.471,23.826],"tw.douliu","cn.chiayi-qing"]}
+      - {polity: "cn.qing", kind: "march", start: "1787-12", end: "1787-12", label: "南下解圍", path: ["cn.lukang-qing","cn.changhua-qing",[120.471,23.826],"tw.douliu-qing","cn.chiayi-qing"]}
     sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
     status: draft
 
@@ -487,7 +487,7 @@ events:
     type: "politics"
     title: "鳳山縣治移到埤頭"
     start: "~1788-07"
-    place: "tw.fengshan"
+    place: "tw.fengshan-qing"
     importance: 3
     kid: "鳳山縣城在戰事中受損，官府把縣治搬到埤頭街。今天高雄的鳳山老街一帶，就是新縣城所在。"
     detail: "乾隆五十三年改治埤頭。取同年年中；興隆莊在道光年間重修石城，縣治仍在埤頭。"

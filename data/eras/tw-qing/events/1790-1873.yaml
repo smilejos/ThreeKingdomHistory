@@ -19,7 +19,7 @@ events:
     kid: "吳沙等人從頭城方向進入蘭陽平原，組織移民開墾。這片平原上已有噶瑪蘭族的村落，雙方因土地而有紛爭。"
     detail: "嘉慶元年秋稟墾；取十月排位。後出的開蘭敘事常把進入蘭陽說成開創無人之地，方志已有社名可對讀。"
     routes:
-      - {polity: "cn.qing", kind: "migration", start: "~1796-10", end: "~1796-10", label: "入墾蘭陽", path: ["tw.aodi",[121.941,25.023],[121.892,24.971],[121.85,24.888],"tw.toucheng"]}
+      - {polity: "cn.qing", kind: "migration", start: "~1796-10", end: "~1796-10", label: "入墾蘭陽", path: ["tw.aodi-qing",[121.941,25.023],[121.892,24.971],[121.85,24.888],"tw.toucheng"]}
     sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》"]
     status: draft
 
@@ -28,7 +28,7 @@ events:
     title: "西部原住民族移住蘭陽"
     start: "~1804-10"
     end: "~1810-07"
-    place: "tw.sanxing"
+    place: "tw.sanxing-qing"
     importance: 2
     kid: "來自西部的一些原住民族村社也搬到蘭陽平原，在新的地方耕作，和噶瑪蘭族及其他移民來往。"
     detail: "《東槎紀略》與《噶瑪蘭廳志》記嘉慶九年至十五年間的移住，取起始年秋季作順序定位。"
@@ -166,7 +166,7 @@ events:
     type: "battle"
     title: "林恭事件"
     start: "~1853-07"
-    place: "tw.fengshan"
+    place: "tw.fengshan-qing"
     importance: 2
     kid: "南部林恭等人起兵，攻入鳳山縣城。官兵後來收回縣城，並追查參與的人。"
     detail: "咸豐三年春夏的事件，折入西曆年中作排位，未為短暫進出另改格色。"
@@ -289,7 +289,7 @@ events:
     type: "surrender"
     title: "戴潮春在斗六被捕"
     start: "~1863-12"
-    place: "tw.douliu"
+    place: "tw.douliu-qing"
     importance: 2
     kid: "失去彰化後，戴潮春在斗六一帶被捕。各地助戰者並沒有同時停手，幾處戰事延續到隔年。"
     detail: "同治二年十一月間的俘獲、送審與處決，在文獻有分期。同治三年仍有其他隊伍戰鬥；以西曆十二月示主要崩解階段。"
