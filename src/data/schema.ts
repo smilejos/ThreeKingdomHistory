@@ -58,10 +58,30 @@ export const TerritoryChange = z.object({
   note: z.string().optional(),
 });
 
+/** 主題：勢力更迭／思想與文藝／文明科技（「重大事件」不是標籤，是各主題 importance 1 的總和） */
+export const TOPICS = ['power', 'thought-arts', 'tech'] as const;
+export const Topic = z.enum(TOPICS);
+export type TopicT = z.infer<typeof Topic>;
+/** 畫面上的主題鏡頭（多一個「重大事件」） */
+export type Lens = TopicT | 'major';
+export const LENSES: { id: Lens; name: string }[] = [
+  { id: 'power', name: '勢力更迭' }, { id: 'thought-arts', name: '思想與文藝' }, { id: 'tech', name: '文明科技' }, { id: 'major', name: '重大事件' },
+];
+/** 文化類事件類型（決定地圖圖示） */
+export const CULTURE_TYPES = ['work', 'belief', 'invention', 'building', 'science', 'journey'] as const;
+/** 事件沒寫 topics 時依類型推定；story、journey 沒有預設，要明寫 */
+export function eventTopics(e: { type: string; topics?: TopicT[] }): TopicT[] {
+  if (e.topics?.length) return e.topics;
+  if (e.type === 'work' || e.type === 'belief') return ['thought-arts'];
+  if (e.type === 'invention' || e.type === 'building' || e.type === 'science') return ['tech'];
+  if (e.type === 'story' || e.type === 'journey') return [];
+  return ['power'];
+}
+
 export const Waypoint = z.union([Id, Coord]);
 export const Route = z.object({
   polity: Id,
-  kind: z.enum(['march', 'naval', 'raid', 'retreat', 'migration']),
+  kind: z.enum(['march', 'naval', 'raid', 'retreat', 'migration', 'journey']),
   path: z.array(Waypoint).min(2),
   start: DateStr.optional(),
   end: DateStr.optional(),
@@ -70,7 +90,8 @@ export const Route = z.object({
 
 export const Event = z.object({
   id: Id,
-  type: z.enum(['battle', 'siege', 'politics', 'alliance', 'death', 'succession', 'migration', 'founding', 'surrender', 'story']),
+  /** work 作品（詩文、典籍、書畫）、belief 思想宗教、invention 發明技術、building 工程建築、science 天文曆法醫學地理、journey 交流旅行 */
+  type: z.enum(['battle', 'siege', 'politics', 'alliance', 'death', 'succession', 'migration', 'founding', 'surrender', 'story', ...CULTURE_TYPES]),
   title: z.string(),
   start: DateStr,
   end: DateStr.optional(),
@@ -87,6 +108,10 @@ export const Event = z.object({
   routes: z.array(Route).default([]),
   /** 我們怎麼知道這件事：傳說／後世史書記載／當時的文字（甲骨文、銘文）／考古發現。上古時代必填，其他時代選填 */
   evidence: z.array(z.enum(['legend', 'record', 'inscription', 'archaeology'])).optional(),
+  /** 屬於哪些主題；省略時依 type 推定（見 eventTopics） */
+  topics: z.array(Topic).min(1).optional(),
+  /** 相關人物（作者、發明者、旅行者），事件卡顯示 */
+  people: z.array(z.string()).optional(),
   sources: Sources,
   status: Status.default('draft'),
 });
@@ -143,6 +168,8 @@ export type WorldData = {
   timelines: Record<string, {
     id: string; name: string; note?: string; start: Year; end?: Year;
     era?: string; from?: number;
+    /** 這個時間軸支援的主題（勢力更迭一律支援，省略） */
+    topics?: TopicT[];
   }[]>;
 };
 
@@ -187,7 +214,7 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 export type CompiledData = {
   /** detail：顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；版圖變更不受影響 */
   /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
-  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; generated: string };
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];

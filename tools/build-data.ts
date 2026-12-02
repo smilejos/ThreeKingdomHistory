@@ -14,7 +14,7 @@ import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { z } from 'zod';
 import {
-  Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, toT, toYear,
+  Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, Topic, eventTopics, toT, toYear,
   type CompiledData, type PlaceT, type WorldData,
 } from '../src/data/schema';
 import { unitSetMap } from './unit-sets';
@@ -58,11 +58,14 @@ function main() {
     partOf.set(p, d);
   }
   const eraRange = new Map<string, [number, number]>();
+  const eraTopics = new Map<string, z.infer<typeof Topic>[]>();
   for (const eraDir of eraDirs) {
     if (partOf.has(eraDir)) continue;
-    eraRange.set(eraDir, compileEra(`data/eras/${eraDir}`, eraDir, places, placeById));
+    const [t0, t1, topics] = compileEra(`data/eras/${eraDir}`, eraDir, places, placeById);
+    eraRange.set(eraDir, [t0, t1]);
+    if (topics) eraTopics.set(eraDir, topics);
   }
-  compileWorld(eraRange, partOf);
+  compileWorld(eraRange, partOf, eraTopics);
 
   if (warns.length) console.log(`\n⚠️  ${warns.length} 個警告\n` + warns.map((w) => '  - ' + w).join('\n'));
   if (errors.length) {
@@ -86,6 +89,8 @@ type EraMeta = {
   territory_from?: string;
   /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
   parts?: string[];
+  /** 除勢力更迭外，這個時間軸已收集資料、可以切換的主題（thought-arts、tech） */
+  topics?: string[];
 };
 type EraSource = {
   meta: EraMeta;
@@ -204,7 +209,7 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
 }
 
 
-function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number] {
+function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number, z.infer<typeof Topic>[] | undefined] {
   const src = readEraSource(dir);
   const meta = src.meta;
   const detail = meta.detail ?? 3;
@@ -221,6 +226,12 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   const tracks = parseList(Track, src.tracks, `${src.label}tracks.yaml`);
   const cultures = parseList(Culture, src.cultures, `${src.label}cultures.yaml`);
   const archaeology = meta.mode === 'archaeology';
+  let eraTopicList: z.infer<typeof Topic>[] | undefined;
+  if (meta.topics !== undefined) {
+    const r = z.array(z.enum(['thought-arts', 'tech'])).min(1).safeParse(meta.topics);
+    if (r.success) eraTopicList = r.data;
+    else errors.push(`${eraId}: meta.topics 只能列 thought-arts、tech（勢力更迭一律支援，不用寫）`);
+  }
   if (meta.mode !== undefined && !archaeology) errors.push(`${eraId}: meta.mode 只能是 archaeology`);
 
   dupCheck(polities.map((p) => p.id), 'polity');
@@ -337,6 +348,12 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     if (t0 < T0 || t0 > T1) warns.push(`${where}: 在時間軸範圍外`);
     if (e.importance === 1 && e.sources.length === 0) warns.push(`${where}: 重大事件沒有出處`);
     if (e.kid.length > 90) warns.push(`${where}: 兒童說明 ${e.kid.length} 字，建議 90 字內`);
+    if (eraTopicList) {
+      const ts = eventTopics(e);
+      if (!ts.length) warns.push(`${where}: ${e.type} 類事件要寫 topics（屬於哪個主題）`);
+      for (const tp of ts) if (tp !== 'power' && !eraTopicList.includes(tp)) warns.push(`${where}: 主題 ${tp} 不在 meta.topics 裡，切換主題時看不到`);
+      if (ts.some((tp) => tp !== 'power') && !e.people?.length && ['work', 'belief', 'invention', 'science', 'journey'].includes(e.type)) warns.push(`${where}: 文化類事件建議寫 people（作者、發明者、旅行者）`);
+    }
     const routesT = e.routes.map((r, ri) => {
       needPolity(r.polity, `${where} route#${ri}`);
       return { ...r, t0: safeT(r.start, where, t0), t1: safeT(r.end, where, t1), coords: r.path.map((w) => resolveWp(w, `${where} route#${ri}`)) };
@@ -379,7 +396,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
@@ -397,11 +414,11 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     fs.mkdirSync(path.dirname(p), { recursive: true });
     fs.writeFileSync(p, JSON.stringify(out));
   }
-  return [T0, T1];
+  return [T0, T1, eraTopicList];
 }
 
 /** 入口資料：世界地圖的地區與古文明、各地區的年代線 → public/data/world.json */
-function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<string, string>) {
+function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<string, string>, eraTopics: Map<string, z.infer<typeof Topic>[]>) {
   const regions = parseList(Region, (load('data/world/regions.yaml') as { regions: unknown[] }).regions, 'data/world/regions.yaml');
   const civs = parseList(Civilization, (load('data/world/civilizations.yaml') as { civilizations: unknown[] }).civilizations, 'data/world/civilizations.yaml');
   dupCheck(regions.map((r) => r.id), 'region');
@@ -430,7 +447,7 @@ function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<strin
           if (from < range[0] || from >= range[1]) errors.push(`${where}: from ${p.from} 不在時間軸 ${p.era} 範圍內`);
         }
       } else if (p.from) warns.push(`${where}: 有 from 但沒有 era，from 不會生效`);
-      return { id: p.id, name: p.name, note: p.note, start, end, era: p.era, from };
+      return { id: p.id, name: p.name, note: p.note, start, end, era: p.era, from, topics: p.era ? eraTopics.get(p.era) : undefined };
     });
   }
 
