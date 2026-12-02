@@ -191,6 +191,9 @@ events:
 
   - id: cn.1850-jintian
     type: founding
+    topics: [power, thought-arts]
+    people: ["洪秀全", "馮雲山", "楊秀清"]
+    evidence: [record]
     title: "金田起義"
     start: "1850-12"
     place: "cn.jingang-qing"
@@ -198,7 +201,7 @@ events:
     sides:
       - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清"]}
     kid: "洪秀全等人在廣西金田集合隊伍，起兵反清，後來建立太平天國。"
-    detail: "道光三十年十二月，西曆已進入1851年。起義起算日有不同記法。"
+    detail: "道光三十年十二月，西曆已進入 1851 年。起義起算日有不同記法。拜上帝會成員是金田集結的重要基礎。"
     sources: ["清實錄·文宗顯皇帝實錄", "太平天國文書"]
     status: draft
 
@@ -593,6 +596,9 @@ events:
 
   - id: cn.1860-old-summer-palace
     type: politics
+    topics: [power, tech]
+    people: ["額爾金", "英法兩軍", "圓明園管理人員"]
+    evidence: [record]
     title: "英法聯軍劫掠圓明園，英軍焚園"
     start: "1860-09"
     place: "cn.yuanmingyuan-qing"
