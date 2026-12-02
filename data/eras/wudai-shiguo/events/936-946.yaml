@@ -163,15 +163,19 @@ events:
     status: draft
 
   - id: cn.940-huajian
-    type: story
+    type: work
+    topics: [thought-arts]
     title: "《花間集》編成"
     start: "940-04"
     place: cn.chengdu
-    importance: 3
+    importance: 1
+    people: [趙崇祚, 歐陽炯]
+    evidence: [inscription]
     sides:
       - {polity: cn.hou-shu, leaders: ["趙崇祚", "歐陽炯"]}
     kid: "趙崇祚把許多可以唱的詞編成《花間集》。歐陽炯替這本書寫序，介紹這些詞怎麼來的。"
-    sources: ["歐陽炯·花間集序"]
+    detail: "歐陽炯序署後蜀廣政三年四月，稱趙崇祚編近來曲子詞五百首，分為十卷。日期取作序時間。"
+    sources: ["歐陽炯·花間集序", "國家圖書館·明正德覆宋刊本《花間集》"]
     status: draft
 
   - id: cn.941-an-chongrong
