@@ -95,6 +95,12 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 - 新增前先 grep 確認沒有重複（同地不同名要合併成 aliases）。
 - 地點只在被事件、路線、勢力根據地引用，或 `tier ≤ 2` 時才會輸出到畫面。
 - 時代 `meta.yaml` 設 `referenced_places_only: true` 時只輸出被引用的地點，不帶入 tier 1–2 共用地點（避免赤壁、官渡等三國地點出現在其他朝代）。秦、西漢、西晉都已設定；東漢以外的新朝代預設都要加。
+- **上古時代（夏、商）**：
+  - `meta.mode: archaeology`：時間軸等比例、百年刻度、空檔快轉較快；地點 `kind: site`（考古遺址，tier 2，用 `exists.from/to` 表示存續年代）會自動出現；圖例改列考古文化與「我們怎麼知道？」。
+  - `meta.territory_from: "<日期>"`：這天以前不畫版圖；之後版圖約 50 年間浮現，初始歸屬以這天檢查。沒有證據的格子一律 `owner: null`（畫面顯示「不清楚」），**不要用「地方小國」之類的總稱勢力填空**。
+  - `cultures.yaml`（任何時代都可用）：考古學文化光暈 `{id, name, color, from, to, at, rx, ry, angle, kid, link}`，`link` 寫和史書朝代的關係（例如「可能是夏朝晚期（學界還在討論）」）。光暈只表示遺址大致分布，不是國界。
+  - 事件 `evidence: [legend|record|inscription|archaeology]`（傳說／後世史書記載／當時的文字／考古發現，可複選）上古必填；勢力另有 `evidence` 與 `attested`（最早的證據，例如「武丁時期甲骨文，《合集》6057正」）。傳說要在 kid 寫明「傳說」「史書說」。
+  - 推估年份寫成畫面上的整數：前 1300 年寫 `~-1299-01`。
 - 時代 `meta.yaml` 設 `approx_until: "<日期>"` 時，這個日期以前畫面只顯示「約 西元前 X 年」，不顯示月份與紀年（西周共和以前）。這段的事件日期一律加 `~`，沒有月份史料就寫 `~YYYY-01`，不要硬編月份。
 
 ## 5. 勢力 `polities.yaml`
