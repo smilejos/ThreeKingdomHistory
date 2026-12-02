@@ -3,6 +3,9 @@ status: draft
 events:
   - id: cn.-547-qi-cuizhu
     type: politics
+    topics: [power, thought-arts]
+    people: [崔杼, 齊莊公, 齊國太史, 南史氏]
+    evidence: [record]
     title: 崔杼殺齊莊公，另立國君
     start: "-547-05"
     place: cn.linzi
@@ -208,8 +211,11 @@ events:
 
   - id: cn.-509-build-chengzhou
     type: politics
+    topics: [power, tech]
+    people: [周敬王, 魏舒, 士彌牟]
+    evidence: [record]
     title: 諸侯同意為周王築成周城
-    start: "-509-12"
+    start: "-509-11"
     place: cn.luoyang
     importance: 2
     status: draft
@@ -218,7 +224,7 @@ events:
       - {polity: cn.jin-state, leaders: [魏舒]}
       - {polity: cn.lu-state}
     kid: 周王室經過多年爭位，諸侯在狄泉商量修成周城，讓周王有一座可防守的新城。
-    detail: 《左傳》魯昭公三十二年載冬十一月周告晉、十二月會狄泉合諸侯，次年正月城成周。周正。以次年正月代表實際築城及都址過渡。
+    detail: 《左傳》魯昭公三十二年冬十一月載晉魏舒等在狄泉會諸侯，議築成周。士彌牟隨後丈量城垣及溝渠，估算人力、物料和糧食，分派工程。《左傳》定公元年再敘次年正月動工，三月段落記工程三旬而畢。地圖以成周城址一帶定位。
     sources: [春秋·定公元年, 左傳·昭公三十二年, 左傳·定公元年]
 
   - id: cn.-505-boju
