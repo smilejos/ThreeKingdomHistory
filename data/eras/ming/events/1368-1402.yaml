@@ -268,6 +268,9 @@ events:
 
   - id: cn.1371-palace-exam
     type: politics
+    topics: ["power", "thought-arts"]
+    people: ["朱元璋", "吳伯宗"]
+    evidence: ["record"]
     title: "朱元璋在宮中主持考試"
     start: "1371-03"
     place: cn.yingtian-ming
@@ -328,6 +331,9 @@ events:
 
   - id: cn.1373-law-revision
     type: politics
+    topics: ["power", "thought-arts"]
+    people: ["朱元璋", "劉惟謙"]
+    evidence: ["record"]
     title: "明廷重修律令"
     start: "1373-11"
     place: cn.yingtian-ming
@@ -364,6 +370,9 @@ events:
 
   - id: cn.1381-yellow-registers
     type: politics
+    topics: ["power", "tech"]
+    people: ["朱元璋", "里甲編冊人員"]
+    evidence: ["record"]
     title: "明廷編造賦役黃冊"
     start: "1381-01"
     place: cn.yingtian-ming
@@ -371,6 +380,7 @@ events:
     sides:
       - {polity: cn.ming}
     kid: "明廷編造「黃冊」，把各戶人口和田地登記下來，用來分派賦稅與差役。"
+    detail: "《明史·食貨志》記黃冊以戶為基本單位，定期重造。與記錄田地位置和形狀的魚鱗圖冊可以對讀。"
     sources: ["明史·卷3", "明史·卷77"]
     status: draft
 
@@ -479,6 +489,9 @@ events:
 
   - id: cn.1387-fish-scale-registers
     type: politics
+    topics: ["power", "tech"]
+    people: ["朱元璋", "清丈田地人員"]
+    evidence: ["record"]
     title: "田地畫進魚鱗圖冊"
     start: "~1387-11"
     place: cn.yingtian-ming
@@ -486,6 +499,7 @@ events:
     sides:
       - {polity: cn.ming}
     kid: "官員丈量田地，把一塊塊田的位置畫進冊子，形狀像魚鱗，所以叫魚鱗圖冊。"
+    detail: "取《明史·食貨志》所述洪武二十年丈量與造冊，十一月是時間軸的約略定位。各地實際編造與推行並不同步。"
     sources: ["明史·卷77"]
     status: draft
 
@@ -544,6 +558,9 @@ events:
 
   - id: cn.1394-hanseong
     type: migration
+    topics: ["power", "tech"]
+    people: ["李成桂", "鄭道傳"]
+    evidence: ["record"]
     title: "李成桂遷都漢陽"
     start: "1394-10"
     place: cn.hanyang-joseon
@@ -551,13 +568,17 @@ events:
     sides:
       - {polity: cn.joseon, leaders: ["李成桂"]}
     kid: "李成桂把國都從開京搬到漢陽，也就是今天的首爾。"
+    detail: "本條以太祖移駐漢陽為節點。新都營建隨後陸續進行，景福宮與宗廟於朝鮮太祖四年建成。"
     routes:
       - {polity: cn.joseon, kind: migration, path: [cn.kaegyong, cn.hanyang-joseon]}
-    sources: ["朝鮮太祖實錄·卷6"]
+    sources: ["朝鮮太祖實錄·卷6", "朝鮮王朝實錄·太祖實錄·太祖四年"]
     status: draft
 
   - id: cn.1397-ming-code
     type: politics
+    topics: ["power", "thought-arts"]
+    people: ["朱元璋", "明廷修律官員"]
+    evidence: ["record"]
     title: "明廷頒布《大明律》"
     start: "1397-05"
     place: cn.yingtian-ming
