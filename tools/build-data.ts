@@ -82,6 +82,8 @@ type EraMeta = {
   approx_until?: string;
   /** archaeology：上古時代，地圖不畫郡格版圖，改畫考古學文化光暈與遺址（cultures.yaml） */
   mode?: 'archaeology';
+  /** 上古時代從這個日期起開始畫（推估的）版圖，之前只有考古光暈；版圖的初始歸屬以這個日期檢查 */
+  territory_from?: string;
   /** 組合時間軸：依序列出 data/eras 底下的分段資料夾，編譯時接成一條 */
   parts?: string[];
 };
@@ -269,9 +271,10 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   // 每個郡在時間軸起點都要有歸屬
   const firstT = new Map<string, number>();
   for (const c of territoryOut) if (!firstT.has(c.unit)) firstT.set(c.unit, c.t);
-  if (!archaeology) for (const u of unitsDoc.units) {
+  const TT = meta.territory_from ? toT(meta.territory_from) : T0;
+  if (!archaeology || meta.territory_from) for (const u of unitsDoc.units) {
     const f = firstT.get(u.id);
-    if (f === undefined || f > T0) errors.push(`郡 ${u.name}（${u.id}）在 ${meta.start} 沒有初始歸屬`);
+    if (f === undefined || f > TT) errors.push(`郡 ${u.name}（${u.id}）在 ${meta.start} 沒有初始歸屬`);
   }
   // 同一郡同一時間重複
   const seenKey = new Set<string>();
@@ -352,7 +355,11 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   politiesOut.forEach((p) => p.capitals.forEach((c) => used.add(c.place)));
   tracksOut.forEach((t) => t.points.forEach((p) => used.add(p.place)));
   // 上古時代：考古遺址依 exists 自己出現，不必被事件引用
-  const placesOut = allPlaces.filter((p) => used.has(p.id) || (archaeology && p.kind === 'site') || (!meta.referenced_places_only && p.tier <= 2 && p.kind !== 'site'));
+  // 考古遺址只在上古時代（mode: archaeology 或有考古文化光暈）自動出現，其他時代要被引用才畫
+  const ancient = archaeology || cultures.length > 0;
+  const placesOut = allPlaces.filter((p) => p.kind === 'site'
+    ? ancient || used.has(p.id)
+    : used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
   let map: CompiledData['meta']['map'] = { parallels: [25, 45], center: 112, view: [101, 22.5, 124.5, 41.5] };
@@ -362,7 +369,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,

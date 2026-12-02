@@ -9,6 +9,7 @@ import type { Topology, GeometryCollection } from 'topojson-specification';
 import { Defs, stripeId } from './Defs';
 import { M } from '../theme';
 import { smooth, partial, toPath, type XY } from './route';
+import { isApprox } from '../lib/time';
 import {
   ownershipAt, ownershipKey, capitalAt, identityAt, leaderAt, eventWindow, trackAt,
   type Data, type EventC, type Owner, type PolityC,
@@ -46,6 +47,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
   const autoMove = useRef(false);
   const archaeology = data.meta.mode === 'archaeology';
+  // 上古時代：territoryFrom 之前不畫版圖；之後版圖在約 50 年間慢慢浮現
+  const tFrom = data.meta.territoryFrom;
+  const showUnits = !archaeology || (tFrom !== undefined && t >= tFrom);
+  const unitFade = archaeology && tFrom !== undefined ? Math.max(0, Math.min(1, (t - tFrom) / 600)) : 1;
+  // 只知道約略年代的時段：版圖畫淡、邊界柔化，表示「大概在這裡」
+  const fuzzy = isApprox(data.meta, t);
 
   useEffect(() => {
     const onResize = () => setSize({ w: window.innerWidth, h: window.innerHeight });
@@ -258,7 +265,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
     const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
     const list = data.places
-      .filter((p) => (placeVisible(p.tier, p.id) || (archaeology && p.kind === 'site')) && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
+      .filter((p) => (placeVisible(p.tier, p.id) || p.kind === 'site') && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
       .map((p) => ({ p, kind: placeKindAt(p, t) }))
       .filter((x): x is { p: Data['places'][number]; kind: NonNullable<typeof x.kind> } => x.kind !== null)
       .map((x) => ({ ...x, prio: activePlaceIds.has(x.p.id) ? 0 : x.kind === 'capital' ? 0.5 : x.p.tier }))
@@ -278,7 +285,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       places.push({ p, kind, x, y, sz, label });
     }
     const units: { id: string; name: string; x: number; y: number }[] = [];
-    if (k >= 3.2 && !archaeology) for (const u of unitPaths) {
+    if (k >= 3.2 && showUnits && !fuzzy) for (const u of unitPaths) {
       const [x, y] = S(u.props.seat);
       const r: R = [x - u.props.name.length * 5.5, y + 12, x + u.props.name.length * 5.5, y + 26];
       if (hit(r)) continue;
@@ -305,7 +312,17 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           <clipPath id="land-clip"><path d={staticPaths.land} /></clipPath>
           <path d={staticPaths.land} fill={M.land} />
           <image href={`./data/geo/${geo.set}-relief-land.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
-          {archaeology && (
+          {showUnits && <g filter={fuzzy ? 'url(#fuzzy-units)' : 'url(#wobble)'} opacity={unitFade}>
+            {fuzzy && <filter id="fuzzy-units" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation={3.5 / k} /></filter>}
+            <g className="units">
+              {unitPaths.map((u) => (
+                <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
+                  opacity={highlight && owners.get(u.id) !== highlight ? 0.3 : fuzzy ? (u.props.frontier ? 0.4 : 0.5) : u.props.frontier ? 0.68 : 0.8}
+                  onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
+              ))}
+            </g>
+          </g>}
+          {cultureShapes.length > 0 && (
             <g className="cultures" pointerEvents="none">
               <filter id="culture-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10 / k} /></filter>
               {cultureShapes.map(({ c, d }) => {
@@ -314,26 +331,21 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
               })}
             </g>
           )}
-          {!archaeology && <g filter="url(#wobble)">
-            <g className="units">
-              {unitPaths.map((u) => (
-                <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
-                  opacity={highlight && owners.get(u.id) !== highlight ? 0.3 : u.props.frontier ? 0.68 : 0.8}
-                  onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
-              ))}
-            </g>
-          </g>}
           {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
           <image href={`./data/geo/${geo.set}-relief-shade.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
             opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
           <g filter="url(#wobble)" pointerEvents="none">
             <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / k} />
-            {!archaeology && <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />}
+            {showUnits && !fuzzy && <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />}
             <path d={staticPaths.lakes} fill={M.lake} stroke={M.lakeEdge} strokeWidth={0.8 / k} />
             <path d={staticPaths.riversMinor} fill="none" stroke={M.riverMinor} strokeWidth={1.1 / k} strokeLinecap="round" strokeLinejoin="round" />
             <path d={staticPaths.riversMajor} fill="none" stroke={M.river} strokeWidth={2.4 / k} strokeLinecap="round" strokeLinejoin="round" />
-            {!archaeology && <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />}
-            {!archaeology && <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />}
+            {showUnits && (fuzzy
+              ? <path d={factionBorder} fill="none" stroke={M.border} strokeOpacity={0.45 * unitFade} strokeWidth={1.6 / k} strokeDasharray={`${6 / k} ${5 / k}`} strokeLinejoin="round" strokeLinecap="round" />
+              : <>
+                <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />
+                <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />
+              </>)}
           </g>
         </g>
 
@@ -344,12 +356,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
           {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
           {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
-          {archaeology && cultureShapes.map(({ c }) => {
+          {cultureShapes.map(({ c }) => {
             const o = cultureFade(c); if (o <= 0) return null;
             const [x, y] = S([c.at[0], c.at[1] + c.ry * 0.62]);
             return <text key={c.id} x={x} y={y} className="lbl-culture" opacity={Math.min(1, o + 0.2)} fill={shade(c.color, -0.45)}>{c.name}</text>;
           })}
-          {!archaeology && k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
+          {showUnits && !archaeology && k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
           {layout.units.map((u) => <text key={u.id} x={u.x} y={u.y + 22} className="lbl-unit">{u.name}</text>)}
         </g>
 

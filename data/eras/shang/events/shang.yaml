@@ -5,7 +5,7 @@ events:
     start: "~-1599-01"
     place: cn.zhengzhou-shangcheng
     importance: 1
-    sides: [{polity: cn.shang, leaders: [湯, 伊尹]}]
+    sides: [{polity: cn.shang-dynasty, leaders: [湯, 伊尹]}]
     kid: 打敗夏桀之後，湯建立商朝，大臣伊尹幫他治理國家。
     detail: 商湯的都城「亳」在哪裡，有鄭州商城、偃師商城等不同說法。
     evidence: [record]
@@ -34,7 +34,7 @@ events:
     start: "~-1299-01"
     place: cn.yinxu-site
     importance: 1
-    sides: [{polity: cn.shang, leaders: [盤庚]}]
+    sides: [{polity: cn.shang-dynasty, leaders: [盤庚]}]
     kid: 商王盤庚把都城搬到殷，也就是今天的河南安陽。商朝後期一直以這裡為都城，所以商也叫「殷」。
     detail: 《尚書·盤庚》《史記·殷本紀》記載遷殷；安陽殷墟的考古發現和記載相符。
     evidence: [record, archaeology]
@@ -45,7 +45,7 @@ events:
     start: "~-1249-01"
     place: cn.yinxu-site
     importance: 1
-    sides: [{polity: cn.shang, leaders: [武丁]}]
+    sides: [{polity: cn.shang-dynasty, leaders: [武丁]}]
     kid: 商王在龜甲和牛骨上刻字，問會不會下雨、打仗順不順利。這些甲骨文是中國目前最早、成系統的文字。
     detail: 1899 年起陸續發現，至今出土約十五萬片，以武丁時期最多。甲骨文裡的商王名字和《史記·殷本紀》大致對得上。
     evidence: [inscription, archaeology]
@@ -56,7 +56,7 @@ events:
     start: "~-1229-01"
     place: cn.yinxu-site
     importance: 1
-    sides: [{polity: cn.shang, leaders: [婦好]}]
+    sides: [{polity: cn.shang-dynasty, leaders: [婦好]}]
     kid: 甲骨文記載，武丁的妻子婦好帶兵打仗。1976 年考古學家找到她的墓，裡面有很多青銅器、玉器和兵器。
     detail: 婦好墓是殷墟唯一沒有被盜過、又能和甲骨文人物對上的商王室墓。
     evidence: [inscription, archaeology]
@@ -88,3 +88,14 @@ events:
     kid: 江西吳城的陶器上刻著符號，這裡的人和商朝有往來，但有自己的文化。
     evidence: [archaeology]
     sources: [吳城遺址發掘報告]
+  - id: cn.shang-gugong-zhouyuan
+    type: migration
+    title: 周人搬到周原
+    start: "~-1149-01"
+    place: cn.qi
+    importance: 2
+    sides: [{polity: cn.zhou, leaders: [古公亶父]}]
+    kid: 史書說，周人的首領古公亶父帶著族人搬到岐山下的周原定居。後來周人在這裡慢慢強大，最後滅了商。
+    detail: 《詩經·大雅·緜》《史記·周本紀》都有記載。周原遺址出土的甲骨也證明周人在這裡活動。
+    evidence: [record, archaeology]
+    sources: [詩經·大雅·緜, 史記·周本紀]

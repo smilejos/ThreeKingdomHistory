@@ -1,5 +1,6 @@
 import { useMemo, useState } from 'react';
 import { ownershipAt, ownershipKey, identityAt, leaderAt, type Data } from '../lib/state';
+import { isApprox } from '../lib/time';
 import { EVIDENCE, type Evidence } from './evidence';
 
 export function Legend({ data, t, highlight, onHighlight }: {
@@ -7,6 +8,11 @@ export function Legend({ data, t, highlight, onHighlight }: {
 }) {
   const [open, setOpen] = useState(true);
   const key = ownershipKey(data, t);
+  const archaeology = data.meta.mode === 'archaeology';
+  const tFrom = data.meta.territoryFrom;
+  // 上古時代：版圖出現之前只列考古文化
+  const showUnits = !archaeology || (tFrom !== undefined && t >= tFrom);
+  const fuzzy = showUnits && isApprox(data.meta, t);
   const rows = useMemo(() => {
     const own = ownershipAt(data, t);
     const count = new Map<string, number>();
@@ -19,37 +25,15 @@ export function Legend({ data, t, highlight, onHighlight }: {
       .map((p) => ({ p, n: count.get(p.id) ?? 0 }))
       .sort((a, b) => (a.p.kind === 'local' ? 1 : 0) - (b.p.kind === 'local' ? 1 : 0) || b.n - a.n);
   }, [key, data, Math.floor(t)]);
-
-  if (data.meta.mode === 'archaeology') {
-    const cultures = (data.cultures ?? []).filter((c) => t >= c.t0 && t < c.t1);
-    return (
-      <div className={`legend ${open ? '' : 'closed'}`}>
-        <button className="legend-head" onClick={() => setOpen(!open)}>考古文化 {open ? '▴' : '▾'}</button>
-        {open && (
-          <ul>
-            {cultures.map((c) => (
-              <li key={c.id} title={c.kid}>
-                <span className="lg-flag lg-glow" style={{ background: c.color }} />
-                <span className="lg-name">{c.name}{c.link && <small>{c.link}</small>}</span>
-              </li>
-            ))}
-            {!cultures.length && <li className="lg-none"><span className="lg-name">這段時間還沒有找到大型遺址</span></li>}
-            <li className="lg-sep">我們怎麼知道？</li>
-            {(Object.keys(EVIDENCE) as Evidence[]).map((ev) => (
-              <li key={ev} title={EVIDENCE[ev].hint}><span className={`ev ev-${ev}`}>{EVIDENCE[ev].label}</span></li>
-            ))}
-          </ul>
-        )}
-      </div>
-    );
-  }
+  const cultures = (data.cultures ?? []).filter((c) => t >= c.t0 && t < c.t1);
 
   return (
     <div className={`legend ${open ? '' : 'closed'}`}>
-      <button className="legend-head" onClick={() => setOpen(!open)}>勢力一覽 {open ? '▴' : '▾'}</button>
+      <button className="legend-head" onClick={() => setOpen(!open)}>{showUnits ? '勢力一覽' : '考古文化'} {open ? '▴' : '▾'}</button>
       {open && (
         <ul>
-          {rows.map(({ p, n }) => {
+          {fuzzy && <li className="lg-note">邊界是推估的，只表示大概範圍</li>}
+          {showUnits && rows.map(({ p, n }) => {
             const identity = identityAt(p, t);
             const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
             return (
@@ -61,7 +45,19 @@ export function Legend({ data, t, highlight, onHighlight }: {
               </li>
             );
           })}
-          <li className="lg-none"><span className="lg-flag hatch" /><span className="lg-name">沒有人管理</span></li>
+          {showUnits && <li className="lg-none"><span className="lg-flag hatch" /><span className="lg-name">{archaeology || fuzzy ? '不清楚' : '沒有人管理'}</span></li>}
+          {cultures.length > 0 && showUnits && <li className="lg-sep">考古文化</li>}
+          {cultures.map((c) => (
+            <li key={c.id} title={c.kid}>
+              <span className="lg-flag lg-glow" style={{ background: c.color }} />
+              <span className="lg-name">{c.name}{c.link && <small>{c.link}</small>}</span>
+            </li>
+          ))}
+          {archaeology && !showUnits && !cultures.length && <li className="lg-none"><span className="lg-name">這段時間還沒有找到大型遺址</span></li>}
+          {archaeology && <li className="lg-sep">我們怎麼知道？</li>}
+          {archaeology && (Object.keys(EVIDENCE) as Evidence[]).map((ev) => (
+            <li key={ev} title={EVIDENCE[ev].hint}><span className={`ev ev-${ev}`}>{EVIDENCE[ev].label}</span></li>
+          ))}
         </ul>
       )}
     </div>
