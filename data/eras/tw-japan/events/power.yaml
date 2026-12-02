@@ -1,0 +1,1879 @@
+# 日期皆為西曆。
+events:
+  - id: tw.1895-exchange-treaties
+    type: politics
+    title: 馬關條約換約
+    start: "1895-05-08"
+    place: cn.taipei-qing
+    importance: 2
+    kid: 清朝與日本交換批准的條約。條約寫明臺灣和澎湖割讓給日本，消息在臺灣引起反對。
+    detail: 清方光緒二十一年四月十四日，折合西曆5月8日。換約在芝罘，地圖指向消息所影響的臺北府城。
+    sources:
+      - 國立故宮博物院外交部條約協定檢索系統《中日講和條約（馬關條約）》及外交部條文說明（第二條及光緒二十一年四月十四日換約）
+      - 國史館臺灣文獻館〈日治時期臺灣首任總督政策介紹－樺山資紀〉及總督任免文書（樺山資紀）
+    status: draft
+  - id: tw.1895-taiwan-republic
+    type: founding
+    title: 臺灣民主國成立
+    start: "1895-05-25"
+    place: cn.taipei-qing
+    importance: 1
+    sides:
+      - polity: cn.taiwan-republic
+        leaders:
+          - 唐景崧
+    kid: 官員和地方人士推舉唐景崧，宣布成立臺灣民主國，希望阻止日本接管臺灣。
+    detail: 宣言的發布及送交各國領事與5月25日唐景崧就任分屬不同日。就任日為清光緒二十一年五月初二。
+    sources:
+      - 吳德功《讓臺記》及《臺灣民主國獨立宣言》（獨立宣言與就任）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（北部戰事）
+    status: draft
+  - id: tw.1895-aodi-landing
+    type: battle
+    title: 日軍在澳底一帶登陸
+    start: "1895-05-29"
+    place: tw.aodi
+    importance: 1
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 北白川宮能久親王
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: naval
+        start: "1895-05-29"
+        end: "1895-05-29"
+        label: 登陸鹽寮
+        path:
+          - - 122.033
+            - 25.063
+          - tw.aodi
+    kid: 日軍在臺灣東北角登岸，朝基隆和臺北進軍。臺灣民主國的軍隊和各地義勇隊陸續抵抗。
+    detail: 澳底、鹽寮指同一登陸行動中的地區與岸段，標點取鹽寮海岸。此役為初登陸，整個東北角格待基隆方向推進後著色。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（軍隊登陸）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（乙未之役經過要圖）
+    status: draft
+  - id: tw.1895-handover-offshore
+    type: politics
+    title: 日清代表在臺灣東北外海辦交接
+    start: "1895-06-02"
+    place: cn.keelung-port-roc
+    importance: 2
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 樺山資紀
+      - polity: cn.qing
+        leaders:
+          - 李經方
+    kid: 清方代表李經方與日本代表樺山資紀，在臺灣東北外海的船上辦理臺灣交接。陸地上的戰事仍在進行。
+    detail: 清方日期為光緒二十一年五月初十。文獻常以三貂角外海定位，標點用鄰近航路的基隆港。
+    sources:
+      - 國史館臺灣文獻館《臺灣總督府檔案》（臺灣授受公文）
+      - 國史館臺灣文獻館〈日治時期臺灣首任總督政策介紹－樺山資紀〉及總督任免文書（樺山資紀）
+    status: draft
+  - id: tw.1895-ruifang
+    type: battle
+    title: 日軍沿基隆河谷推進
+    start: "1895-06-03"
+    place: tw.ruifang
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+        leaders:
+          - 俞明震
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-05-30"
+        end: "1895-06-03"
+        label: 山路往瑞芳
+        path:
+          - tw.aodi
+          - - 121.907
+            - 25.023
+          - - 121.861
+            - 25.038
+          - - 121.824
+            - 25.063
+          - tw.ruifang
+    kid: 日軍從東北角往基隆前進，在瑞芳一帶遇到抵抗。道路和河谷成為雙方爭奪的地方。
+    detail: 6月3日瑞芳周邊與4日基隆港防的作戰分開記。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（北部推進）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（瑞芳方向）
+    status: draft
+  - id: tw.1895-keelung
+    type: battle
+    title: 基隆港防失守
+    start: "1895-06-04"
+    place: tw.shiqiuling
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    winner: cn.japan
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-06-03"
+        end: "1895-06-04"
+        label: 推進基隆港
+        path:
+          - tw.ruifang
+          - - 121.775
+            - 25.101
+          - - 121.748
+            - 25.099
+          - tw.shiqiuling
+          - cn.keelung-port-roc
+    kid: 日軍攻下基隆港附近的砲臺和獅球嶺。臺灣民主國軍隊後撤，通往臺北的路被打開。
+    detail: 港防各砲臺及獅球嶺屬同日攻勢，標點取港南的獅球嶺。
+    sources:
+      - 國家文化記憶庫〈基隆「乙未戰爭」〉所錄砲臺戰紀與圖資
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（基隆戰事）
+    status: draft
+  - id: tw.1895-taipei-entry
+    type: politics
+    title: 日軍進入臺北城
+    start: "1895-06-07"
+    place: cn.taipei-qing
+    importance: 1
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-06-04"
+        end: "1895-06-07"
+        label: 往臺北盆地
+        path:
+          - tw.shiqiuling
+          - - 121.731
+            - 25.099
+          - - 121.66
+            - 25.067
+          - - 121.606
+            - 25.054
+          - cn.taipei-qing
+    kid: 唐景崧離開後，臺北城一度混亂。地方人士與日軍交涉，日軍進城，抵抗的重心往南移。
+    detail: 唐景崧6月4日離開臺北、其後渡海。日軍先遣隊6月7日進入臺北，總督府6月17日才舉行始政典禮。
+    sources:
+      - 吳德功《讓臺記》及《臺灣民主國獨立宣言》（唐景崧離臺與臺北接收）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（臺北入城）
+    status: draft
+  - id: tw.1895-first-government
+    type: founding
+    title: 臺灣總督府舉行始政典禮
+    start: "1895-06-17"
+    place: cn.taipei-qing
+    importance: 1
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 樺山資紀
+    kid: 日本在臺北辦典禮，宣布總督府開始在臺灣施政。當時許多地方還在抵抗，治理範圍是逐步擴大的。
+    sources:
+      - 國史館臺灣文獻館〈日治時期臺灣首任總督政策介紹－樺山資紀〉及總督任免文書（樺山資紀）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（始政式文書）
+    status: draft
+  - id: tw.1895-hsinchu-entry
+    type: battle
+    title: 日軍進入新竹城
+    start: "1895-06-22"
+    place: tw.hsinchu
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-06-08"
+        end: "1895-06-22"
+        label: 北路進新竹
+        path:
+          - cn.taipei-qing
+          - - 121.435
+            - 25.035
+          - - 121.301
+            - 24.992
+          - tw.pingzhen
+          - - 121.078
+            - 24.884
+          - tw.hsinchu
+    kid: 日軍先進入竹塹城。城外的義勇隊繼續抵抗，一度切斷新竹與北面的聯絡。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（新竹及桃園戰事）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（北部進軍）
+    status: draft
+  - id: tw.1895-yilan-admin
+    type: politics
+    title: 日軍進入宜蘭
+    start: "1895-06-22"
+    place: tw.yilan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日軍進入宜蘭，總督府設地方機關。當地部分人後來再起反抗，曾試圖包圍宜蘭城。
+    detail: 宜蘭縣史館所記進占日為6月22日。8月公布設支廳，11月、12月又有地方武裝反抗。
+    sources:
+      - 宜蘭縣史館〈宜蘭設治大事〉（1895年6月22日）
+      - 蘭陽博物館《宜蘭原住民族相關古碑調查》（宜蘭地方治理）
+    status: draft
+  - id: tw.1895-anpingzhen
+    type: battle
+    title: 平鎮一帶的抵抗
+    start: "1895-06-28"
+    place: tw.pingzhen
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    kid: 日軍為了維持桃園到新竹的交通，在平鎮和當地義勇隊交戰。附近聚落也受到戰事波及。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（安平鎮戰役）
+    status: draft
+  - id: tw.1895-daxi-longtan
+    type: battle
+    title: 戰事進入大溪和龍潭
+    start: 1895-07
+    place: tw.daxi
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: 1895-07
+        end: 1895-07
+        label: 大溪往龍潭
+        path:
+          - tw.daxi
+          - - 121.266
+            - 24.872
+          - - 121.22
+            - 24.866
+    kid: 日軍分路攻進大溪、龍潭和附近的客家聚落。義勇隊利用熟悉的道路抵抗，後來向南撤離。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（大嵙崁與龍潭陂戰役）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（桃竹進軍）
+    status: draft
+  - id: tw.1895-hsinchu-counterattack
+    type: battle
+    title: 義勇隊反攻新竹
+    start: "1895-07-10"
+    place: tw.hsinchu
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+        leaders:
+          - 姜紹祖
+    winner: cn.japan
+    kid: 姜紹祖等人帶領義勇隊反攻竹塹城，想把日軍趕出新竹。反攻失敗，日軍守住城裡。
+    detail: 7月上旬戰事有數次接觸，取7月10日為圍攻節點。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（新竹反攻）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（竹塹戰事）
+    status: draft
+  - id: tw.1895-jianbishan
+    type: battle
+    title: 尖筆山一帶交戰
+    start: 1895-08
+    place: tw.jianbishan
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+        leaders:
+          - 吳湯興
+          - 徐驤
+    kid: 義勇隊守在竹南附近的山上，想擋住南下的日軍。日軍通過防線後，繼續向苗栗城前進。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（苗栗戰事）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（南下經過）
+    status: draft
+  - id: tw.1895-miaoli
+    type: battle
+    title: 日軍進入苗栗
+    start: 1895-08
+    place: tw.miaoli
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: 1895-08
+        end: 1895-08
+        label: 往苗栗街
+        path:
+          - tw.jianbishan
+          - - 120.87
+            - 24.637
+          - - 120.836
+            - 24.58
+          - tw.miaoli
+    kid: 苗栗附近幾處抵抗據點失守。日軍進入苗栗街，義勇隊退向大甲溪一帶。
+    detail: 8月13日前後的戰鬥與8月14日的進駐在不同資料中分列，採月。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（征臺役經過要圖）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（苗栗縣城）
+    status: draft
+  - id: tw.1895-dajia-crossing
+    type: battle
+    title: 日軍渡過大甲溪
+    start: "1895-08-21"
+    place: tw.dajia
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: 1895-08
+        end: "1895-08-21"
+        label: 越大甲溪
+        path:
+          - tw.miaoli
+          - - 120.753
+            - 24.491
+          - - 120.662
+            - 24.386
+          - tw.dajia
+          - - 120.603
+            - 24.319
+    kid: 日軍攻過大甲溪，分路往葫蘆墩和牛罵頭走。臺灣的守軍和義勇隊往大肚溪方向退守。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（征臺役經過要圖）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（中部戰事）
+    status: draft
+  - id: tw.1895-huludun
+    type: battle
+    title: 葫蘆墩失守
+    start: "1895-08-24"
+    place: tw.fengyuan
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-08-21"
+        end: "1895-08-24"
+        label: 河谷向葫蘆墩
+        path:
+          - tw.dajia
+          - - 120.66
+            - 24.306
+          - - 120.72
+            - 24.287
+          - tw.fengyuan
+    kid: 日軍進入葫蘆墩一帶，準備從臺中盆地向彰化進軍。臺灣守軍在附近繼續抵抗。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（中部進軍圖）
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（8月下旬戰事）
+    status: draft
+  - id: tw.1895-baguashan
+    type: battle
+    title: 彰化八卦山之戰
+    start: "1895-08-28"
+    place: tw.baguashan
+    importance: 1
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+        leaders:
+          - 吳湯興
+    winner: cn.japan
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-08-24"
+        end: "1895-08-28"
+        label: 近衛師團
+        path:
+          - tw.fengyuan
+          - - 120.683
+            - 24.156
+          - - 120.627
+            - 24.103
+          - - 120.579
+            - 24.075
+          - tw.baguashan
+    kid: 臺灣守軍和吳湯興等人的義勇隊在八卦山迎戰。日軍攻下高地，隨後控制彰化城。
+    detail: 清曆光緒二十一年七月初九。此役後日軍暫停大規模南進，並未立刻控制濁水溪以南。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（八卦山）
+      - 吳德功《讓臺記》及《臺灣民主國獨立宣言》（彰化失守）
+    status: draft
+  - id: tw.1895-fengshan-dagou
+    type: battle
+    title: 日軍沿南部海岸向臺南推進
+    start: 1895-10
+    place: tw.dagou
+    importance: 2
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 乃木希典
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-11"
+        end: "1895-10-20"
+        label: 第三師團
+        path:
+          - tw.fangliao
+          - tw.donggang
+          - - 120.398
+            - 22.549
+          - tw.fengshan
+          - tw.dagou
+    kid: 日軍從枋寮往北，經過東港和鳳山。打狗一帶失守後，南下與北上的日軍都靠近臺南。
+    detail: 部隊沿南部海岸與平原分路行進，標點取打狗港。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（南進軍作戰圖）
+      - 《臺灣文獻》73卷第3期研究所引征臺役史料（三路進軍）
+    status: draft
+  - id: tw.1895-zhuoshui
+    type: battle
+    title: 日軍南渡濁水溪
+    start: "1895-10-05"
+    place: tw.xiluo
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    kid: 日軍渡河進入西螺一帶，兵分數路往斗六與土庫前進。守軍試著堵住渡口和南下道路。
+    sources:
+      - 國立臺灣歷史博物館《乙未之役外文史料編譯（三）》及西螺研究引文（西螺溪與斗六）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（南進軍地圖）
+    status: draft
+  - id: tw.1895-douliu
+    type: battle
+    title: 斗六一帶交戰
+    start: "1895-10-06"
+    place: tw.douliu
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-05"
+        end: "1895-10-06"
+        label: 濁水溪南進
+        path:
+          - tw.xiluo
+          - - 120.5
+            - 23.763
+          - tw.douliu
+    kid: 日軍由濁水溪以北來到斗六。臺灣守軍退向嘉義，日軍接著向嘉義城推進。
+    sources:
+      - 國立臺灣歷史博物館《乙未之役外文史料編譯（三）》及西螺研究引文（10月6日斗六）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（西螺至嘉義）
+    status: draft
+  - id: tw.1895-chiayi
+    type: battle
+    title: 日軍攻進嘉義城
+    start: "1895-10-09"
+    place: cn.chiayi-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-06"
+        end: "1895-10-09"
+        label: 近衛師團
+        path:
+          - tw.douliu
+          - - 120.477
+            - 23.678
+          - - 120.457
+            - 23.598
+          - - 120.428
+            - 23.555
+          - cn.chiayi-qing
+    kid: 日軍從北面攻進嘉義。守軍南撤後，日軍把嘉義當作往臺南前進的據點。
+    sources:
+      - 《臺灣文獻》73卷第3期研究所引征臺役史料（10月9日）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（西螺至嘉義）
+    status: draft
+  - id: tw.1895-budai
+    type: battle
+    title: 日軍在布袋嘴登陸
+    start: "1895-10-10"
+    place: tw.budai
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: naval
+        start: "1895-10-08"
+        end: "1895-10-10"
+        label: 布袋嘴登陸
+        path:
+          - - 119.888
+            - 23.402
+          - - 120.086
+            - 23.395
+          - tw.budai
+    kid: 一支日本部隊在布袋嘴登岸，沿海岸一帶往鹽水港前進，與其他部隊一同逼近臺南。
+    sources:
+      - 《臺灣文獻》73卷第3期研究所引征臺役史料（三路進軍）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（征臺役經過要圖）
+    status: draft
+  - id: tw.1895-fangliao
+    type: battle
+    title: 日軍在枋寮登陸
+    start: "1895-10-11"
+    place: tw.fangliao
+    importance: 2
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 乃木希典
+      - polity: cn.taiwan-republic
+    routes:
+      - polity: cn.japan
+        kind: naval
+        start: "1895-10-10"
+        end: "1895-10-11"
+        label: 枋寮登陸
+        path:
+          - - 120.383
+            - 22.291
+          - - 120.494
+            - 22.316
+          - tw.fangliao
+    kid: 乃木希典率一支日軍從枋寮登岸。部隊往東港、鳳山和打狗走，準備從南邊進入臺南。
+    sources:
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（南進軍第三師團）
+      - 《臺灣文獻》73卷第3期研究所引征臺役史料（枋寮登陸）
+    status: draft
+  - id: tw.1895-tainan-entry
+    type: battle
+    title: 日軍進入臺南
+    start: "1895-10-21"
+    place: cn.baodao-tainan-qing
+    importance: 1
+    sides:
+      - polity: cn.japan
+      - polity: cn.taiwan-republic
+        leaders:
+          - 劉永福
+    winner: cn.japan
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-10"
+        end: "1895-10-21"
+        label: 近衛師團
+        path:
+          - cn.chiayi-qing
+          - - 120.42
+            - 23.392
+          - - 120.318
+            - 23.299
+          - cn.mattau-voc
+          - tw.baccluan
+          - cn.baodao-tainan-qing
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-10"
+        end: "1895-10-21"
+        label: 布袋登陸部隊
+        path:
+          - tw.budai
+          - - 120.265
+            - 23.319
+          - - 120.223
+            - 23.233
+          - tw.soulang
+          - - 120.175
+            - 23.042
+          - cn.baodao-tainan-qing
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-11"
+        end: "1895-10-21"
+        label: 第三師團
+        path:
+          - tw.fengshan
+          - - 120.35
+            - 22.729
+          - - 120.278
+            - 22.792
+          - tw.erzan
+          - cn.baodao-tainan-qing
+    kid: 幾路日軍從不同方向逼近臺南。劉永福離開後，地方人士和日軍交涉，日軍進城，臺灣民主國結束。
+    detail: 各路包圍與進城分開，府城進入日取10月21日。清曆光緒二十一年九月初四。
+    sources:
+      - 《臺灣文獻》73卷第3期研究所引征臺役史料（臺南接收）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（征臺役經過要圖）
+      - 吳德功《讓臺記》及《臺灣民主國獨立宣言》（府城記事）
+    status: draft
+  - id: tw.1895-hengchun-entry
+    type: battle
+    title: 日軍進駐恆春城
+    start: "1895-11-01"
+    place: tw.hengchun
+    importance: 2
+    sides:
+      - polity: cn.japan
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1895-10-28"
+        end: "1895-11-01"
+        label: 沿海到恆春城
+        path:
+          - tw.fangliao
+          - - 120.691
+            - 22.243
+          - - 120.716
+            - 22.131
+          - tw.hengchun
+    kid: 臺南失守後，日軍繼續往南，進入恆春城。日方在城內駐兵，也把辦事機關設在這裡。
+    sources:
+      - 《臺灣文獻》69卷第4期相良長綱、東部接收研究（相良長綱進入恆春）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（恆春軍事接收）
+    status: draft
+  - id: tw.1895-pacification-announcement
+    type: politics
+    title: 總督府宣布結束征臺軍事行動
+    start: "1895-11-18"
+    place: cn.taipei-qing
+    importance: 3
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 樺山資紀
+    kid: 總督府宣布主要的進軍行動結束。此後臺灣仍有地方武裝反抗，山地也有許多部落自行生活。
+    detail: 11月18日為奏報全島平定所用日期，指日方公告。
+    sources:
+      - 國史館臺灣文獻館《臺灣總督府檔案》（樺山總督奏報）
+      - 呂理政、謝國興編《乙未之役隨軍見聞錄》所收〈明治二十八年征臺役經過要圖〉及原文（戰後紀事）
+    status: draft
+  - id: tw.1895-northern-counterattack
+    type: battle
+    title: 臺北城外的反攻
+    start: ~1895-12
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 陳秋菊、簡大獅等地方隊伍在年底前後攻向北部的日軍據點。日軍守住臺北城，衝突仍延續了一段時間。
+    detail: 戰事跨1895年12月31日至1896年元旦，日期欄取起始月且標推估，以免將各地方隊伍的出擊歸為同一時刻。
+    sources:
+      - 桃園市政府客家事務局《1895乙未桃園客家保衛戰》（乙未後續）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（匪徒與地方抗爭）
+    status: draft
+  - id: tw.1896-law-63
+    type: politics
+    title: 六三法公布
+    start: "1896-03-30"
+    place: cn.taipei-qing
+    importance: 1
+    sides:
+      - polity: cn.japan
+    kid: 日本公布六三法，讓臺灣總督可以發布像法律一樣有效的命令。臺灣由總督府依自己的規則管理。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（法律第六十三號）
+      - 國史館臺灣文獻館〈日治時期臺灣首任總督政策介紹－樺山資紀〉及總督任免文書（樺山資紀）
+    status: draft
+  - id: tw.1896-taitung-landing
+    type: battle
+    title: 日軍在臺東登陸
+    start: "1896-05-25"
+    place: tw.taitung
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.qing
+    routes:
+      - polity: cn.japan
+        kind: naval
+        start: "1896-05-25"
+        end: "1896-05-25"
+        label: 寶桑登岸
+        path:
+          - - 121.19
+            - 22.719
+          - tw.taitung
+    kid: 日本軍隊到臺東寶桑新街一帶登岸。留在東部的清軍有的交出武器，有的在縱谷一帶繼續抵抗。
+    detail: 1895年底部分東部清軍仍在營。1896年的登陸及遣返紀錄分開處理。
+    sources:
+      - 《臺灣文獻》69卷第4期相良長綱、東部接收研究（東部接收）
+      - 花蓮縣文化局《花蓮港街街區與空間變遷調查》所收田代安定圖及官署沿革（卑南登陸與奇萊進駐）
+    status: draft
+  - id: tw.1896-yunlin-uprising
+    type: battle
+    title: 雲林武裝抗日
+    start: 1896-06
+    place: tw.douliu
+    importance: 1
+    sides:
+      - polity: cn.japan
+    kid: 雲林有人拿起武器反抗日本統治。日軍反擊，附近村莊和平民遭到傷害，衝突後來也引起外國注意。
+    detail: 用軍警檔案、報紙與地方材料對讀。聚落受毀與平民傷亡見研究，傷亡總數各來源口徑不同。
+    sources:
+      - 《日治初期雲林武裝抗日活動與鐵國山組織之研究（1895–1902年）》（雲林事件）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（雲林事件）
+    status: draft
+  - id: tw.1896-hualien-garrison
+    type: politics
+    title: 日軍進駐花蓮港
+    start: 1896-06
+    place: tw.hualien
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日軍到花蓮港設駐軍，後來又向新城設小隊。附近山地部落仍維持自己的生活，並對日軍進入做出不同回應。
+    sources:
+      - 太魯閣國家公園〈蘇花古道的前世今生〉所引臺東廳、花蓮港資料（花蓮港守備隊）
+      - 花蓮縣文化局《花蓮港街街區與空間變遷調查》所收田代安定圖及官署沿革（初期花蓮）
+    status: draft
+  - id: tw.1896-puken-offices
+    type: politics
+    title: 設撫墾署管理山地交界
+    start: 1896-07
+    place: tw.sanxing
+    importance: 3
+    sides:
+      - polity: cn.japan
+    kid: 總督府在叭哩沙等地方設辦事機關，管交易、採樟和開墾。這些機關成為日後往山地擴張的據點。
+    sources:
+      - 蘭陽博物館《宜蘭原住民族相關古碑調查》（叭哩沙撫墾署）
+      - 臺灣總督府警務局《理蕃誌稿》（撫墾署）
+    status: draft
+  - id: tw.1896-xincheng-incident
+    type: battle
+    title: 新城事件
+    start: 1896-11
+    end: 1897-05
+    place: tw.xincheng
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日軍進駐新城後，和太魯閣族部落的關係惡化。有些部落出手抵抗，日軍後來一度撤離新城。
+    detail: 族人報復日軍侵擾的說法見口述與地方史，檔案所述衝突原因與時間細節有異。事件自1896年11月延續到1897年5月。
+    sources:
+      - 原民會《原住民族重大歷史事件系列叢書（九）太魯閣事件》（新城事件）
+      - 太魯閣國家公園〈蘇花古道的前世今生〉所引臺東廳、花蓮港資料（新城監視哨）
+    status: draft
+  - id: tw.1897-taitung-office
+    type: politics
+    title: 總督府設立臺東廳
+    start: 1897-05
+    place: tw.taitung
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本把臺東的辦事處改成臺東廳，接著在卑南、水尾和奇萊設辦事處。東部的行政和警察據點逐步增加。
+    detail: 臺東廳5月改設，三辦務署在6月設置，1898年又有調整。
+    sources:
+      - 花蓮縣文化局《花蓮港街街區與空間變遷調查》所收田代安定圖及官署沿革（臺東廳與花蓮港）
+      - 太魯閣國家公園〈蘇花古道的前世今生〉所引臺東廳、花蓮港資料（東部治理）
+    status: draft
+  - id: tw.1897-domicile-deadline
+    type: politics
+    title: 割讓後的去留期限屆滿
+    start: 1897-05
+    place: cn.keelung-port-roc
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 條約給臺灣和澎湖居民兩年搬離期限。許多人選擇留下，期滿後，日本依條約將留下的人視為日本臣民。
+    detail: 標點取往返福建及日本船路所經的基隆港，規定適用於臺澎全境。
+    sources:
+      - 國立故宮博物院外交部條約協定檢索系統《中日講和條約（馬關條約）》及外交部條文說明（第五條）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（國籍與居住權）
+    status: draft
+  - id: tw.1898-kodama-goto
+    type: succession
+    title: 兒玉源太郎與後藤新平主政
+    start: "1898-02-26"
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 兒玉源太郎
+          - 後藤新平
+    kid: 兒玉源太郎出任臺灣總督，後藤新平主持民政。他們用調查、警察和地方組織來加強治理。
+    sources:
+      - 國史館臺灣文獻館〈日治時期臺灣首任總督政策介紹－樺山資紀〉及總督任免文書（總督任免）
+      - 洪秋芬〈日據初期臺灣的保甲制度（1895–1903）〉及總督府保甲條例（保甲與警政）
+    status: draft
+  - id: tw.1898-hokou
+    type: politics
+    title: 總督府推行保甲
+    start: 1898-08
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府把鄰近住家編成保和甲，讓居民共同負責通報與治安。警察因而能更直接管理住戶。
+    sources:
+      - 洪秋芬〈日據初期臺灣的保甲制度（1895–1903）〉及總督府保甲條例（保甲條例）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（明治三十一年律令）
+    status: draft
+  - id: tw.1898-bandit-penalty
+    type: politics
+    title: 總督府公布匪徒刑罰令
+    start: 1898-11
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府用這道法令嚴厲處罰被認定參與武裝反抗的人，也有人因被判定協助而受罰。
+    detail: 11月5日公布，律令第24號。「匪徒」是殖民當局在法令中的稱呼。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（匪徒刑罰令）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（司法處理）
+    status: draft
+  - id: tw.1899-camphor-monopoly
+    type: politics
+    title: 總督府把樟腦納入專賣
+    start: 1899-06
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府訂規則，由官方掌握樟腦買賣。採樟的人往山地活動，與守護土地的部落發生衝突。
+    detail: 1899年的樟腦專賣規則6月公布，8月施行。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（粗製樟腦樟腦油專賣規則）
+      - 臺灣總督府警務局《理蕃誌稿》（樟腦與隘勇線）
+    status: draft
+  - id: tw.1900-jian-dashi
+    type: death
+    title: 簡大獅遭處決
+    start: "1900-03-29"
+    place: cn.taipei-qing
+    importance: 2
+    kid: 簡大獅在北臺灣組織武裝反抗，後來到了福建。清方把他交給日本當局，他被押回臺灣處決。
+    sources:
+      - 王泰升〈從跨界移動看臺灣殖民地法秩序的形成〉、新北市《新北客人誌》所錄死刑執行文書（3月29日刑罰執行）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（簡大獅收捕）
+    status: draft
+  - id: tw.1901-twenty-cho
+    type: politics
+    title: 地方改為二十廳
+    start: 1901-11
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府把臺灣改分為二十個廳，安排地方官和警察。地圖上的行政名字再一次改變。
+    sources:
+      - 國史館臺灣文獻館《臺灣總督府檔案》（明治三十四年府令第六十六號）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（地方行政）
+    status: draft
+  - id: tw.1902-renzhiguan
+    type: battle
+    title: 人止關事件
+    start: "1902-04-29"
+    place: tw.renzhiguan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方從埔里方向要進入霧社山區。賽德克族人在山口抵抗，日方一時沒有辦法走進霧社。
+    sources:
+      - 臺灣原住民族事典〈人止關事件〉及引檔（1902年4月29日）
+      - 臺灣總督府警務局《理蕃誌稿》（人止關）
+    status: draft
+  - id: tw.1902-lin-shaomao
+    type: battle
+    title: 林少貓的武裝抵抗結束
+    start: 1902-05
+    place: tw.wanluan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 林少貓曾在南部組織武裝反抗。日軍和警察出兵包圍他的據點，林少貓死亡，隊伍失去首領。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（林少貓討伐）
+      - 《日治初期雲林武裝抗日活動與鐵國山組織之研究（1895–1902年）》（初期抗日）
+    status: draft
+  - id: tw.1902-nanzhuang
+    type: battle
+    title: 南庄事件
+    start: 1902-07
+    place: tw.nanzhuang
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方擴大採樟，干涉山地交易。日阿拐等人帶領部落反抗，總督府後來用軍警把抵抗壓下去。
+    detail: 明治三十五年7月南庄、獅頭山等地的事件涉及賽夏族、泰雅族及地方採樟人員，背景亦包括樟腦利益分配。
+    sources:
+      - 臺灣總督府警務局《理蕃誌稿》（南庄事件）
+      - 原住民族委員會各族介紹及重大歷史事件資料（南庄事件）
+    status: draft
+  - id: tw.1902-beishi-action
+    type: battle
+    title: 大湖、南湖一帶隘線東移
+    start: 1902-11
+    place: tw.dahu
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方攻入大湖附近的山地，後來有更多採樟工人和其他住戶遷入。總督府再把一部分山地編進普通行政區。
+    sources:
+      - 國史館臺灣文獻館〈日治時期臺灣總督府將蕃地編入普通行政區域的考量標準〉所錄檔案（苗栗廳南湖、大湖檔案）
+      - 臺灣總督府警務局《理蕃誌稿》（北勢作戰）
+    status: draft
+  - id: tw.1903-jiemeiyuan
+    type: politics
+    title: 姊妹原事件
+    start: 1903-10
+    place: tw.wujie
+    importance: 2
+    kid: 日方限制物資進入霧社一帶，也利用部落間的衝突。許多賽德克族人因此失去生命，部落處境變得更艱難。
+    detail: 文化記憶庫引用文獻記10月5日，眉溪部落條目記10月6日。採兩者共同的月份。
+    sources:
+      - 國家文化記憶庫〈姐妹原〉及臺灣原住民族事典〈眉溪部落〉（所引殖民文獻及眉溪部落口述）
+      - 臺灣總督府警務局《理蕃誌稿》（姊妹原）
+    status: draft
+  - id: tw.1903-lanyu-police
+    type: politics
+    title: 蘭嶼出現常駐警察
+    start: ~1903-12
+    place: tw.lanyu
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府在蘭嶼紅頭社派警察駐守。達悟族仍住在各自的部落，島上也開始受到日本警察制度管理。
+    detail: 部落沿革與文化記憶庫明載1903年開始駐警，月底為年內示意。警察設施的名稱及改制另有時程。
+    sources:
+      - 蘭嶼部落文化基金會〈近代歷史沿革〉（近代沿革）
+      - 林一宏《日本時代臺灣蕃地駐在所建築之體制與實務》及駐在所圖錄（紅頭嶼駐在所圖錄）
+    status: draft
+  - id: tw.1904-mudan-police
+    type: politics
+    title: 牡丹社警察派出所事件
+    start: "1904-11-20"
+    place: tw.mudan
+    importance: 3
+    sides:
+      - polity: cn.japan
+    kid: 牡丹一帶已設日本警察派出所。警察調解兩個部落間的賠償糾紛沒有成功，後來有警察遇害。
+    detail: 官署把本案描述為私人報復，地方脈絡也涉及殖民警察介入社際關係。
+    sources:
+      - 臺灣原住民族事典〈恆春牡丹社警察官吏派出所事件〉所引官方記錄（事件與警察配置）
+      - 林一宏《日本時代臺灣蕃地駐在所建築之體制與實務》及駐在所圖錄（恆春廳派出所）
+    status: draft
+  - id: tw.1905-census
+    type: politics
+    title: 第一次臨時戶口調查
+    start: "1905-10-01"
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 調查人員到各地記錄居民的人數、年齡和住處。總督府用這些資料管理人口。
+    sources:
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（明治三十八年臨時臺灣戶口調查結果表）
+    status: draft
+  - id: tw.1906-widi-incident
+    type: battle
+    title: 威里事件
+    start: 1906-07
+    place: tw.widi
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方在威里社附近採樟，部落之間的關係也越來越緊張。威里社的人和日方發生衝突，總督府後來派兵追究。
+    detail: 1906年7月31日發生。威里社與日方原有合作，其處境也受其他部落與日方關係所左右。
+    sources:
+      - 原民會《原住民族重大歷史事件系列叢書（九）太魯閣事件》（威里事件）
+      - 太魯閣國家公園〈蘇花古道的前世今生〉所引臺東廳、花蓮港資料（採樟與東部治理）
+    status: draft
+  - id: tw.1907-beipu
+    type: battle
+    title: 北埔事件
+    start: 1907-11
+    place: tw.beipu
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 蔡清琳等人與部分賽夏族、泰雅族人聯手，在北埔攻擊日方機關和居民。總督府派軍警鎮壓。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（北埔事件）
+      - 臺灣總督府警務局《理蕃誌稿》（新竹地區）
+    status: draft
+  - id: tw.1908-wushe-police
+    type: politics
+    title: 日本在霧社設警察駐在所
+    start: ~1908-04
+    place: tw.wushe
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方延伸守衛線後，在霧社讓警察常駐。警察開始管理部落往來，後來還設了地方官署。
+    detail: 駐在所於1908年設立，取春季作大致斷面。整個合歡山與霧社格到1914年才著色。
+    sources:
+      - 原住民族文化發展中心〈隘勇線推進〉霧社地區檔案（霧社警察據點）
+      - 臺灣總督府警務局《理蕃誌稿》（南投隘勇線）
+    status: draft
+  - id: tw.1909-twelve-cho
+    type: politics
+    title: 臺灣改為十二廳
+    start: 1909-10
+    place: tw.hualien
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府合併一些地方機關，改為十二個廳。花蓮港廳從臺東廳分出，更直接管理東部北段。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（明治四十二年地方官制）
+      - 花蓮縣文化局《花蓮港街街區與空間變遷調查》所收田代安定圖及官署沿革（花蓮港廳）
+    status: draft
+  - id: tw.1910-five-year-plan
+    type: politics
+    title: 五年理蕃計畫開始
+    start: 1910-04
+    place: cn.taipei-qing
+    importance: 1
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 佐久間左馬太
+    kid: 總督府派更多軍隊和警察往山地前進，設新的守衛線和據點。許多部落為了守住土地而抵抗。
+    detail: 「理蕃」和「蕃地」為當時日方用語。1909年已規劃，1910至1914會計年度施行，最後年度延及1915年3月。
+    sources:
+      - 臺灣總督府警務局《理蕃誌稿》（五年理蕃事業計畫）
+      - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（臺北至南投進展）
+    status: draft
+  - id: tw.1910-qoyawan-frontier
+    type: battle
+    title: 軍警進逼卡奧灣群
+    start: ~1910-12
+    place: tw.tiansongpi
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方沿大漢溪和蘭陽溪上游設置守衛線。泰雅族卡奧灣群抵抗，日方逐步把警察據點推向山裡。
+    detail: 取1910年行動結果的年末斷面。以蘭陽淺山至卡奧灣群活動範圍為示意。
+    sources:
+      - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（卡奧灣群作戰）
+      - 蘭陽博物館《宜蘭原住民族相關古碑調查》（宜蘭方面隘線）
+    status: draft
+  - id: tw.1911-lidongshan
+    type: battle
+    title: 李崠山隘勇線推進
+    start: 1911-07
+    place: tw.lidongshan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府派軍警把守衛線推向李崠山。當地泰雅族人為了守住生活範圍，與軍警交戰。
+    sources:
+      - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（第一次李崠山戰役）
+      - 臺灣總督府警務局《理蕃誌稿》（李崠山）
+    status: draft
+  - id: tw.1911-fujian-independence
+    type: politics
+    title: 福建革命軍接管福州
+    start: 1911-11
+    place: tw.fuzhou
+    importance: 2
+    sides:
+      - polity: cn.qing
+    kid: 辛亥革命中，福建革命軍接管福州，另組軍政府。福建的金門和馬祖也從清朝走向民國管治。
+    detail: 福建11月9日宣告獨立。跨島格色以1912年1月作為民國成立的共同交接斷面。
+    sources:
+      - 《福建辛亥革命資料選輯》及《中華民國臨時政府公報》（福州起義）
+      - 《金門縣志》人民志、沿革與大事記（金門沿革）
+    status: draft
+  - id: tw.1911-daan-line
+    type: politics
+    title: 大安溪方向的守衛線延伸
+    start: ~1911-12
+    place: tw.dahu
+    importance: 3
+    sides:
+      - polity: cn.japan
+    kid: 日方在苗栗大安溪一帶延伸守衛線，管制往來和採樟。守衛線逐步進到更深的山谷。
+    detail: 研究列1911年完成，此筆用年末表現完成斷面。
+    sources:
+      - 鄭安睎等〈日本時代「理蕃」用電流鐵條網及其被害者之考證〉（大安溪隘勇線）
+      - 臺灣總督府警務局《理蕃誌稿》（苗栗方面推進）
+    status: draft
+  - id: tw.1912-republic-islands
+    type: founding
+    title: 民國成立，金門與馬祖隸屬福建
+    start: "1912-01-01"
+    place: cn.jinmen-qing
+    importance: 2
+    sides:
+      - polity: cn.roc
+    kid: 中華民國成立。金門與馬祖原在福建的官府轄區，接著由福建的民國政府管理。
+    sources:
+      - 《福建辛亥革命資料選輯》及《中華民國臨時政府公報》（福建軍政府）
+      - 《金門縣志》人民志、沿革與大事記（金門）
+      - 連江縣北竿鄉公所〈歷史沿革〉（清末民初沿革）
+    status: draft
+  - id: tw.1912-linyipu
+    type: battle
+    title: 林圯埔事件
+    start: "1912-03-23"
+    place: tw.zhushan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 劉乾等人試著聯絡村莊反抗日本。他們攻擊頂林警察派出所，日方後來逮捕和審判許多參與者。
+    detail: 林圯埔為竹山舊稱。使用偵查起始階段月份，案件經歷不同階段。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（林圯埔事件）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（三一法效力延長案說明書）
+    status: draft
+  - id: tw.1912-beinan-ports
+    type: politics
+    title: 總督府在火燒島設收容所
+    start: ~1912-12
+    place: tw.ludao
+    importance: 3
+    sides:
+      - polity: cn.japan
+    kid: 總督府在離臺東海岸不遠的火燒島設收容所，把一些人送到島上管理。這個島今天叫綠島。
+    detail: 資料有1911至1919與1912至1920兩種時間範圍，取1912年底表示當時已有常設治理設施。
+    sources:
+      - 文化資產局國家文化資產網〈綠島感訓監獄〉歷史沿革及《火燒島視察概要》（火燒島收容所古蹟調查）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（火燒島相關公文）
+    status: draft
+  - id: tw.1912-marikwang
+    type: battle
+    title: 馬里闊丸群抵抗軍警
+    start: ~1912-12
+    place: tw.baleng
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日方的守衛線繼續往玉峰溪推進。泰雅族馬里闊丸群為了守護部落，多次與軍警交戰。
+    detail: 事件跨數次行動，以1912年戰事結果的年末作斷面。
+    sources:
+      - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（第二次李崠山戰役）
+      - 臺灣總督府警務局《理蕃誌稿》（馬里闊丸）
+    status: draft
+  - id: tw.1913-miaoli-case
+    type: politics
+    title: 苗栗事件
+    start: 1913-10
+    place: tw.miaoli
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 羅福星等人在各地聯絡，準備反抗日本統治。總督府的警察搜捕相關人士，隔年有人被判刑或處決。
+    detail: 1913年秋展開大規模搜捕，羅福星在12月被捕，1914年3月遇害。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（苗栗事件）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（三一法效力延長案說明書）
+    status: draft
+  - id: tw.1913-kinaji
+    type: battle
+    title: 軍警進入大漢溪上游
+    start: ~1913-12
+    place: tw.lidongshan
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府再派軍警進入大漢溪上游。泰雅族基那吉群抵抗，日方後來在山區留下警察據點。
+    detail: 以1913年攻勢與後續設點的年底斷面標示。
+    sources:
+      - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（第三次李崠山戰役）
+      - 臺灣總督府警務局《理蕃誌稿》（基那吉）
+    status: draft
+  - id: tw.1914-taroko-war
+    type: battle
+    title: 太魯閣戰役
+    start: "1914-05-17"
+    end: 1914-08
+    place: tw.taroko
+    importance: 1
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 佐久間左馬太
+    winner: cn.japan
+    routes:
+      - polity: cn.japan
+        kind: march
+        start: "1914-05-17"
+        end: 1914-06
+        label: 東側沿立霧溪
+        path:
+          - tw.xincheng
+          - tw.taroko
+          - - 121.542
+            - 24.174
+          - - 121.496
+            - 24.176
+      - polity: cn.japan
+        kind: march
+        start: 1914-06
+        end: 1914-07
+        label: 西側越合歡山
+        path:
+          - tw.wushe
+          - - 121.249
+            - 24.055
+          - - 121.28
+            - 24.138
+          - - 121.304
+            - 24.169
+          - - 121.444
+            - 24.181
+    kid: 日軍和警察從東西兩邊進入太魯閣山區，太魯閣族部落抵抗。戰後，總督府在當地設更多警察據點，管制部落。
+    detail: 5月17日東側部隊開始進軍，西側亦越合歡山。戰事至8月，新設駐在所網絡於戰後逐步形成。
+    sources:
+      - 原民會《原住民族重大歷史事件系列叢書（九）太魯閣事件》（戰役經過表）
+      - 臺灣總督府警務局《理蕃誌稿》（太魯閣討伐）
+    status: draft
+  - id: tw.1915-dafen
+    type: battle
+    title: 大分事件
+    start: 1915-05
+    place: tw.dafen
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府在拉庫拉庫溪一帶收繳槍枝，布農族人擔心無法打獵、也失去自保工具。部落與日本警察爆發衝突。
+    detail: 遇襲駐在所及後來的八通關越道路不是同一建置時間。
+    sources:
+      - 政大原民中心《臺灣原住民族事典》布農族事件條目及所引檔案（大分事件）
+      - 臺灣總督府警務局《理蕃誌稿》（布農族相關事件）
+    status: draft
+  - id: tw.1915-xilaian
+    type: battle
+    title: 西來庵事件
+    start: 1915-07
+    end: 1915-08
+    place: tw.yujing
+    importance: 1
+    sides:
+      - polity: cn.japan
+    kid: 余清芳等人串聯民眾反抗日本統治，在噍吧哖一帶與軍警衝突。日方鎮壓後，大批居民遭到逮捕和審判。
+    detail: 西來庵在臺南市區，戰事集中噍吧哖等處，故事件定位玉井。7月起事與8月攻防相接。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣匪亂小史・西來庵）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（三一法效力延長案說明書）
+    status: draft
+  - id: tw.1915-xilaian-trials
+    type: politics
+    title: 西來庵事件後的大審判
+    start: 1915-09
+    place: cn.baodao-tainan-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 武裝抵抗被壓下後，總督府設臨時法庭審判。許多人被判重刑，也有判決後獲得減刑的人。
+    detail: 8月臨時法院開審，9月判決及執行陸續進行。
+    sources:
+      - 國史館臺灣文獻館《臺灣總督府檔案》（臨時法院判決原本）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（西來庵事件司法處理）
+    status: draft
+  - id: tw.1917-danda
+    type: battle
+    title: 丹大事件
+    start: "1917-01-08"
+    end: "1917-02-10"
+    place: tw.danda
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 布農族與日方人員在丹大溪附近交戰。附近部落擔心活動範圍越來越小，日方則增派警察看守。
+    detail: 大規模的道路及駐在所網是後來的變化。事件結束採2月10日。
+    sources:
+      - 臺灣原住民族事典〈丹大事件〉所引《理蕃誌稿》及〈中之線道路〉（丹大事件）
+      - 臺灣總督府警務局《理蕃誌稿》（1917年山地事件）
+    status: draft
+  - id: tw.1919-first-civilian-governor
+    type: succession
+    title: 田健治郎出任首位文官總督
+    start: "1919-10-29"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 田健治郎
+    kid: 以前的臺灣總督都是軍人。田健治郎成為第一位文官總督，提出讓臺灣的制度更接近日本本土。
+    sources:
+      - 國史館臺灣文獻館《臺灣總督府檔案》（田健治郎任免）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（文官總督時期）
+    status: draft
+  - id: tw.1920-five-prefectures
+    type: politics
+    title: 地方改設五州二廳
+    start: "1920-10-01"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府重分行政區。西部有臺北、新竹、臺中、臺南、高雄五州，東部是花蓮港、臺東兩廳，澎湖當時歸高雄州。
+    detail: 澎湖1926年另設廳。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（州制及地方官官制）
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（1920年國勢調查）
+    status: draft
+  - id: tw.1921-parliament-petitions
+    type: politics
+    title: 開始請願設置臺灣議會
+    start: 1921-01
+    end: "1934-09-02"
+    place: cn.tokyo-qing
+    importance: 1
+    kid: 林獻堂等人向日本帝國議會請願，希望臺灣人能更多參與地方立法。多年來請願十五次，議會一直沒有成立。
+    detail: 地點在東京，地圖視野外。終點取1934年9月中止決議。
+    sources:
+      - 立法院民主議政園區《臺灣議會設置請願運動》檔案與年表（首次請願及歷次連署）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣社會運動史）
+    status: draft
+  - id: tw.1921-law-3
+    type: politics
+    title: 法三號公布
+    start: 1921-04
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本公布新的法律。日本本土的法律可以由敕令指定延伸到臺灣，總督府仍可在一定條件下制定特別規則。
+    detail: 1921年4月公布、1922年1月施行。1906年公布的法律第三十一號是先前的替代規定。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（法律第三號及三一法沿革）
+    status: draft
+  - id: tw.1921-culture-association
+    type: founding
+    title: 臺灣文化協會成立
+    start: "1921-10-17"
+    place: cn.jingxiu-dadaocheng-roc
+    importance: 1
+    topics:
+      - power
+      - thought-arts
+    evidence:
+      - record
+    people:
+      - 蔣渭水
+      - 林獻堂
+      - 蔡培火
+    kid: 蔣渭水、林獻堂等人成立臺灣文化協會。他們用演講、讀報和電影，讓更多人一起討論教育與社會上的問題。
+    detail: 成立會場為當時大稻埕靜修女學校。
+    sources:
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺灣文化協會檔案）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣社會運動史）
+    status: draft
+  - id: tw.1923-police-law-case
+    type: politics
+    title: 治警事件
+    start: "1923-12-16"
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府認為爭取臺灣議會的組織違反治安規定，搜查並逮捕蔣渭水等人。案件審了很久，請願運動仍持續。
+    sources:
+      - 立法院民主議政園區《臺灣議會設置請願運動》檔案與年表（治警事件檔案）
+      - 曾文亮〈治警事件的審判與影響〉及法院文件（治警事件的審判與影響）
+    status: draft
+  - id: tw.1926-penghu-cho
+    type: politics
+    title: 澎湖獨立設廳
+    start: 1926-07
+    place: cn.penghu-ming
+    importance: 3
+    sides:
+      - polity: cn.japan
+    kid: 澎湖原由高雄州管理，總督府把它改成澎湖廳，改由當地的地方機關處理行政。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（澎湖廳設置府令）
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（澎湖廳統計書）
+    status: draft
+  - id: tw.1927-culture-association-split
+    type: politics
+    title: 臺灣文化協會分裂
+    start: "1927-01-03"
+    place: tw.taichung-hall
+    importance: 2
+    kid: 文化協會成員對改革的做法和要先幫助誰有不同看法。有人留在協會，有人離開並另外組織。
+    sources:
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺中公會堂全島大會）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣文化協會改組）
+    status: draft
+  - id: tw.1927-peoples-party
+    type: founding
+    title: 臺灣民眾黨成立
+    start: "1927-07-10"
+    place: cn.taipei-qing
+    importance: 2
+    kid: 蔣渭水等人成立臺灣民眾黨。他們主張臺灣人應有更多參與政治的機會，也關心工人和農民的生活。
+    sources:
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺灣民眾黨）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣社會運動史）
+    status: draft
+  - id: tw.1930-local-autonomy-league
+    type: founding
+    title: 臺灣地方自治聯盟成立
+    start: 1930-08
+    place: tw.taichung-hall
+    importance: 2
+    kid: 林獻堂、蔡培火等人組成聯盟，要求地方議員由居民選出，讓臺灣人能參與地方事務。
+    sources:
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺灣地方自治聯盟文書）
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（臺灣社會運動史）
+    status: draft
+  - id: tw.1930-wushe
+    type: battle
+    title: 霧社事件
+    start: "1930-10-27"
+    end: "1930-12-08"
+    place: tw.wushe
+    importance: 1
+    sides:
+      - polity: cn.japan
+    kid: 賽德克族一些部落因勞役和長期受警察管制，由莫那魯道等人帶領起事。日本軍警鎮壓，雙方都有許多人死亡。
+    detail: 起事六社屬賽德克族德固達雅群。運動會攻擊造成在場民眾與學童傷亡，軍警鎮壓則造成部落大量死傷。
+    sources:
+      - 國史館臺灣文獻館藏《霧社事件書類》及原民會賽德克族史料（霧社事件檔案與口述）
+      - 臺大圖書館《臺灣舊照片資料庫》川中島照片及霧社資料（警務局報告）
+    status: draft
+  - id: tw.1931-peoples-party-dissolved
+    type: politics
+    title: 臺灣民眾黨被勒令解散
+    start: 1931-02
+    place: cn.taipei-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府的警察勒令臺灣民眾黨解散。黨員原本想在大會討論下一步，活動因此停下。
+    sources:
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（民眾黨解散）
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（民眾黨全島大會）
+    status: draft
+  - id: tw.1931-second-wushe
+    type: battle
+    title: 第二次霧社事件
+    start: "1931-04-25"
+    place: tw.wushe
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 霧社事件後，起事部落的倖存者被集中看管。其他部落的人在殖民警察的介入下攻擊他們，再次造成傷亡。
+    detail: 殖民政府的介入與責任應綜合警務檔案、部落口述及學者研究。
+    sources:
+      - 國史館臺灣文獻館藏《霧社事件書類》及原民會賽德克族史料（第二次霧社事件）
+      - 中研院臺史所《臺灣史研究》31卷第4期霧社起事六社遷住研究、總督府《高砂族授產年報》（保護蕃與遷住）
+    status: draft
+  - id: tw.1931-gluban-relocation
+    type: migration
+    title: 霧社起事六社倖存者遷往川中島
+    start: "1931-05-06"
+    place: tw.gluban
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本當局把倖存者遷到川中島。原來分居六個部落的人在同一處重新生活，這裡後來叫清流部落。
+    sources:
+      - 中研院臺史所《臺灣史研究》31卷第4期霧社起事六社遷住研究、總督府《高砂族授產年報》（川中島）
+      - 臺大圖書館《臺灣舊照片資料庫》川中島照片及霧社資料（川中島照片）
+    status: draft
+  - id: tw.1931-mountain-policy
+    type: politics
+    title: 總督府訂定新的山地政策
+    start: 1931-12
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 霧社事件後，總督府改訂管理山地的方針。警察繼續管理部落，並把部分住在深山的人集中遷到較容易監管的地方。
+    sources:
+      - 臺灣總督府警務局《理蕃誌稿》（理蕃政策大綱）
+      - 中研院臺史所《臺灣史研究》31卷第4期霧社起事六社遷住研究、總督府《高砂族授產年報》（集團移住政策）
+    status: draft
+  - id: tw.1932-daguanshan
+    type: battle
+    title: 大關山事件
+    start: "1932-09-19"
+    place: tw.guanshan-pass
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 警察沿新修的山路巡查時遭到攻擊。總督府調查並加強山區的警備，布農族部落受到更多管制。
+    sources:
+      - 政大原民中心《臺灣原住民族事典》布農族事件條目及所引檔案（大關山事件）
+      - 國立臺灣圖書館〈日治時期修築理蕃道路〉及古道調查（關山越道路）
+    status: draft
+  - id: tw.1934-parliament-petitions-end
+    type: politics
+    title: 設置臺灣議會的請願停止
+    start: "1934-09-02"
+    place: tw.taichung-hall
+    importance: 2
+    kid: 林獻堂和參與請願的人開會，決定結束這場運動。十五次請願讓更多人認識自治這個想法。
+    detail: 會議在臺中市，標點取當時臺中市街代表點。
+    sources:
+      - 立法院民主議政園區《臺灣議會設置請願運動》檔案與年表（第十五回請願）
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺中中止會議）
+    status: draft
+  - id: tw.1935-local-elections
+    type: politics
+    title: 第一次地方選舉
+    start: "1935-11-22"
+    place: tw.governor-general
+    importance: 1
+    sides:
+      - polity: cn.japan
+    kid: 臺灣第一次舉行地方選舉。部分男性居民能投票選出一半的市、街和庄議員，其他席次仍由官方指派。
+    detail: 選舉權有年齡、納稅等限制；此處指市會與街庄協議會員選舉。
+    sources:
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（選舉傳單與票單）
+      - 陳若蘭〈臺灣初次地方選舉：日本殖民政府的制度性操作〉（1935年選舉）
+    status: draft
+  - id: tw.1937-kominka
+    type: politics
+    title: 皇民化運動加強
+    start: ~1937-07
+    place: tw.governor-general
+    importance: 1
+    sides:
+      - polity: cn.japan
+        leaders:
+          - 小林躋造
+    kid: 日本擴大戰爭後，總督府更要求臺灣人使用日語、參加日本式儀式，想讓居民認同日本並支持戰爭。
+    detail: 政策自1937年逐步擴大，7月以中日戰爭全面爆發作分期標記，政策無單一啟動日。
+    sources:
+      - 國史館臺灣文獻館總督府公文類纂〈姓名變更ニ關スル件〉及皇民化專題（民風作興與皇民化）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（戰時法令）
+    status: draft
+  - id: tw.1937-matsu-occupation
+    type: battle
+    title: 日軍佔領馬祖南、北竿
+    start: "1937-09-10"
+    place: tw.nangan
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.roc
+    kid: 中日戰爭爆發後，日軍進入馬祖的南竿與北竿。各島在戰時經歷日軍、地方武裝與福建當局的角力。
+    sources:
+      - 連江縣北竿鄉公所〈歷史沿革〉（民國二十六年九月十日）
+      - 連江縣莒光鄉公所〈鄉史〉（抗戰時期東西莒）
+    status: draft
+  - id: tw.1937-kinmen-occupation
+    type: battle
+    title: 日軍佔領金門
+    start: "1937-10-26"
+    place: cn.jinmen-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.roc
+    kid: 日軍在金門登陸後控制金門本島和烈嶼。金門縣政府移往大嶝，島上也有人逃離戰亂。
+    sources:
+      - 《金門縣志》人民志、沿革與大事記（人民志1937年10月26日）
+      - 金門縣文化局《金門縣定古蹟清邊何德寺古厝修復及再利用計畫》（日軍占領與金門接收）
+    status: draft
+  - id: tw.1938-mobilization-law
+    type: politics
+    title: 戰時總動員法適用於臺灣
+    start: 1938-05
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本把戰時管理的法律用到臺灣。政府可以安排物資、生產和人力，讓更多工作服從戰爭所需。
+    sources:
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（國家總動員法及臺灣施行敕令）
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（戰時動員）
+    status: draft
+  - id: tw.1939-matsu-local-control
+    type: politics
+    title: 日方支持的地方武裝控制馬祖主島
+    start: ~1939-10
+    place: tw.nangan
+    importance: 2
+    sides:
+      - polity: tw.matsu-forces
+        leaders:
+          - 林義和
+      - polity: cn.japan
+    kid: 林義和等地方武裝得到日方支援，控制南竿和北竿一帶。馬祖各島在戰時的情況並不相同。
+    detail: 鄉公所記秋季，取10月示意。各島曾由不同組織控制，本格以南北竿為代表。
+    sources:
+      - 連江縣北竿鄉公所〈歷史沿革〉（民國二十八年秋）
+      - 連江縣莒光鄉公所〈鄉史〉（1939年9月以後）
+    status: draft
+  - id: tw.1940-name-change
+    type: politics
+    title: 總督府准許申請改日本式姓名
+    start: "1940-02-11"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府推出改姓名的規定。符合條件的家庭可以申請日本式姓名，政策也給居民帶來用日語和改名的壓力。
+    sources:
+      - 國史館臺灣文獻館總督府公文類纂〈姓名變更ニ關スル件〉及皇民化專題（1940年2月戶口規則改正）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（姓名變更ニ關スル件）
+    status: draft
+  - id: tw.1941-laipunuk
+    type: battle
+    title: 內本鹿事件
+    start: "1941-03-09"
+    place: tw.laipunuk
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 被迫搬離山區的布農族人想回到舊部落。部分族人與日本警察衝突，後來遭逮捕，更多居民被迫遷走。
+    detail: 內本鹿居民分批遷往臺東縱谷附近，族人不同家庭的移動時間各異。
+    sources:
+      - 臺灣原住民族事典〈內本鹿事件〉及所引總督府檔案、部落口述（內本鹿事件）
+      - 中研院臺史所《臺灣史研究》31卷第4期霧社起事六社遷住研究、總督府《高砂族授產年報》（布農族集團移住）
+    status: draft
+  - id: tw.1941-imperial-service-association
+    type: founding
+    title: 皇民奉公會成立
+    start: "1941-04-19"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 總督府組織皇民奉公會，把學校、工作場所和村里納入戰時動員。人們的生活越來越受戰爭影響。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（皇民奉公會中央本部）
+      - 國史館臺灣文獻館總督府公文類纂〈姓名變更ニ關スル件〉及皇民化專題（皇民化）
+    status: draft
+  - id: tw.1941-pacific-war
+    type: politics
+    title: 太平洋戰爭把臺灣捲入戰場
+    start: "1941-12-08"
+    place: cn.songshan-air-roc
+    importance: 1
+    sides:
+      - polity: cn.japan
+      - polity: cn.us
+    kid: 日本對美英開戰，臺灣成為日軍往南方出動的基地。島上的機場、港口和居民逐漸受到戰爭影響。
+    detail: 臺灣時間12月8日，夏威夷當地為12月7日。地圖以在臺基地之一松山機場示意。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（由臺灣飛往菲律賓的日本部隊）
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（1941年12月菲律賓行動）
+    status: draft
+  - id: tw.1942-takasago-volunteers
+    type: politics
+    title: 第一批高砂義勇隊赴菲律賓
+    start: 1942-03
+    place: tw.dagou
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本徵集原住民族青年到海外支援軍隊。有人運送物資，也有人被派進戰區，許多家庭等不到親人回來。
+    detail: 第一隊當時稱高砂挺身報國隊。派遣表記3月15日，另有資料記3月23日從高雄港出發。日期欄採3月。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（高砂義勇隊派遣時間表）
+      - 原住民族文獻《高砂義勇隊》及〈第五回高砂義勇隊名簿〉（原住民族戰時動員）
+      - 日本國立國會圖書館藏研究附表〈高砂義勇隊表〉（高雄港出發）
+    status: draft
+  - id: tw.1942-army-volunteers
+    type: politics
+    title: 臺灣開始招募陸軍志願兵
+    start: 1942-04
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本開放臺灣人申請加入陸軍，並用宣傳鼓勵報名。更多臺灣人因此被派往海外戰場。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（陸軍特別志願兵令）
+      - 原住民族文獻《高砂義勇隊》及〈第五回高砂義勇隊名簿〉（陸軍志願兵）
+    status: draft
+  - id: tw.1943-navy-volunteers
+    type: politics
+    title: 日本公布海軍志願兵規定
+    start: "1943-05-11"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 日本發布海軍志願兵的規定，讓臺灣人可以申請參加海軍。這是在陸軍招募後擴大的動員。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（海軍特別志願兵令）
+      - 原住民族文獻《高砂義勇隊》及〈第五回高砂義勇隊名簿〉（1943年動員）
+    status: draft
+  - id: tw.1943-cairo-declaration
+    type: politics
+    title: 盟方公布開羅公報
+    start: "1943-12-01"
+    place: cn.cairo-roc
+    importance: 2
+    sides:
+      - polity: cn.roc
+        leaders:
+          - 蔣中正
+      - polity: cn.us
+        leaders:
+          - 羅斯福
+    kid: 美國、英國和中華民國的領袖在開羅開會。會後公布的文字提到，戰後臺灣和澎湖應交給中華民國。
+    detail: 會議在11月舉行，公報12月公布。圖上地點在臺灣視野外。
+    sources:
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（1943 Cairo Communiqué）
+      - 國家發展委員會檔案管理局《臺灣戰後初期的接收與治理》（戰後接收相關文件）
+    status: draft
+  - id: tw.1944-formosa-air-battle
+    type: battle
+    title: 美日軍機在臺灣周邊交戰
+    start: "1944-10-12"
+    end: "1944-10-16"
+    place: tw.dagou
+    importance: 1
+    sides:
+      - polity: cn.us
+      - polity: cn.japan
+    kid: 美軍派出艦載機空襲臺灣的機場與港口，日軍起飛迎戰。戰火也波及城鎮，居民得躲空襲。
+    detail: 空戰主要階段為10月12日至16日，個別史料另列到17日。本筆取開端，地點以受襲的高雄港代表。
+    sources:
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（美軍艦隊1944年10月行動報告）
+      - 臺史博《美國國家檔案館館藏臺灣二戰相關及美援時期產業相關紙本類資料調查研究》（臺灣沖航空戰）
+    status: draft
+  - id: tw.1945-conscription
+    type: politics
+    title: 日本在臺灣實施徵兵
+    start: 1945-04
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.japan
+    kid: 戰爭到了最後一年，日本開始依法徵召臺灣男子服役。許多人因此離開家庭去受軍事訓練。
+    sources:
+      - 《臺灣總督府官報》戰時動員敕令；鍾淑敏、沈昱廷、陳柏棕〈由靖國神社《祭神簿》分析臺灣的戰時動員與臺人傷亡〉（戰爭動員及兵役）
+      - 原住民族文獻《高砂義勇隊》及〈第五回高砂義勇隊名簿〉（1945年實施徵兵）
+    status: draft
+  - id: tw.1945-taipei-air-raid
+    type: battle
+    title: 臺北大空襲
+    start: 1945-05
+    place: tw.governor-general
+    importance: 1
+    sides:
+      - polity: cn.us
+      - polity: cn.japan
+    kid: 5月31日，美軍轟炸臺北市。很多居民傷亡，房屋和公共建築也受到破壞，有人搬到郊外避難。
+    detail: 5月31日確定。日期欄只寫月，因資料格式的日欄最多支援30日。
+    sources:
+      - 臺史博《美國國家檔案館館藏臺灣二戰相關及美援時期產業相關紙本類資料調查研究》（1945年5月31日臺北空襲）
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（第5航空隊任務紀錄）
+    status: draft
+  - id: tw.1945-potsdam-declaration
+    type: politics
+    title: 盟方發布波茨坦公告
+    start: "1945-07-26"
+    place: tw.governor-general
+    importance: 2
+    sides:
+      - polity: cn.us
+      - polity: cn.roc
+      - polity: cn.japan
+    kid: 美國、英國和中華民國發出公告，要求日本投降。公告也提到戰後要落實開羅公報寫下的條件。
+    detail: 公告由波茨坦發出，地圖定位公告所影響的在臺殖民政府。
+    sources:
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（Proclamation Defining Terms for Japanese Surrender）
+      - 國家發展委員會檔案管理局《臺灣戰後初期的接收與治理》（戰後接收）
+    status: draft
+  - id: tw.1945-japan-surrender
+    type: surrender
+    title: 日本宣布接受投降條件
+    start: "1945-08-15"
+    place: tw.governor-general
+    importance: 1
+    sides:
+      - polity: cn.japan
+      - polity: cn.us
+    kid: 日本天皇透過廣播宣布接受投降條件。臺灣民眾聽到戰爭結束的消息，政府機關仍要等候交接。
+    sources:
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（日本終戰詔書與降書）
+      - 國家發展委員會檔案管理局《臺灣戰後初期的接收與治理》（軍事接收）
+    status: draft
+  - id: tw.1945-matsu-recovery
+    type: politics
+    title: 馬祖逐步恢復福建民國政府管治
+    start: 1945-09
+    place: tw.nangan
+    importance: 2
+    sides:
+      - polity: cn.roc
+      - polity: tw.matsu-forces
+    kid: 日本戰敗後，日本支持的地方武裝失去靠山。部分隊伍被改編。福建的地方政府九月起重整南竿和北竿的戶口、鄉里組織。
+    detail: 8月南竿先遣軍進駐，部分地方武裝仍自行管理港口和稅收。採北竿鄉志所載9月恢復地方行政，編查於1946年初完成。
+    sources:
+      - 連江縣北竿鄉公所〈歷史沿革〉（1945年9月複查保甲）
+      - 《連江縣志》兵事志〈復員與緊張時期〉、歷史志〈海盜與敵偽的插曲〉（南竿先遣軍與縣志）
+      - 羅士傑〈中日開戰初期英國對日本航行遮斷行動的反應（1937）〉引《連江縣志》及南竿先遣軍資料（8月南竿先遣軍進駐）
+    status: draft
+  - id: tw.1945-signed-surrender
+    type: surrender
+    title: 日本簽署投降書
+    start: "1945-09-02"
+    place: cn.tokyo-qing
+    importance: 2
+    sides:
+      - polity: cn.japan
+      - polity: cn.us
+    kid: 日本代表在東京灣的一艘軍艦上簽署投降書。盟軍接著依命令分區接收各地的日軍。
+    sources:
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（Instrument of Surrender）
+      - 國家發展委員會檔案管理局《臺灣戰後初期的接收與治理》（一般命令第一號）
+    status: draft
+  - id: tw.1945-kinmen-recovery
+    type: surrender
+    title: 金門恢復中華民國管治
+    start: "1945-10-03"
+    place: cn.jinmen-qing
+    importance: 2
+    sides:
+      - polity: cn.roc
+        leaders:
+          - 葉維奏
+          - 朱鏡波
+      - polity: cn.japan
+    kid: 金門縣長葉維奏與軍隊登島辦理接收。隔天，駐金門的日軍也正式向中華民國軍隊投降。
+    sources:
+      - 《金門縣志》人民志、沿革與大事記（民國三十四年十月）
+      - 金門縣文化局《金門縣定古蹟清邊何德寺古厝修復及再利用計畫》（1945年10月3至4日）
+    status: draft
+  - id: tw.1945-taipei-surrender
+    type: surrender
+    title: 臺灣與澎湖受降接管
+    start: "1945-10-25"
+    place: cn.taipei-hall-roc
+    importance: 1
+    sides:
+      - polity: cn.roc
+        leaders:
+          - 陳儀
+      - polity: cn.japan
+        leaders:
+          - 安藤利吉
+    kid: 陳儀在臺北公會堂受降，日方代表安藤利吉遞交受降文件。中華民國政府開始接管臺灣和澎湖。
+    detail: 版圖以軍政與行政實際接管換色。戰後條約對日本放棄權利的處理另有時間與文件。
+    sources:
+      - 國家發展委員會檔案管理局《臺灣戰後初期的接收與治理》（臺灣省受降典禮降書及第一號命令）
+      - 美國國家檔案館 RG 18、RG 38 及盟軍受降文件（盟軍一般命令第一號）
+    status: draft
