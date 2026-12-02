@@ -1,0 +1,475 @@
+events:
+  - id: cn.907-liang-founded
+    type: founding
+    title: "朱溫稱帝，唐朝結束"
+    start: "907-04"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.zhu-wen, leaders: ["朱晃"]}
+    kid: "朱全忠在汴州稱帝，國號叫梁。李克用等幾位地方首領仍守著各自的地盤。"
+    detail: "朱全忠受禪時改名朱晃，後世稱朱溫。史家用後梁來區別梁朝。"
+    sources: ["資治通鑑·卷266", "舊五代史·梁太祖紀"]
+    status: draft
+
+  - id: cn.907-gao-jixing
+    type: politics
+    title: "高季昌接掌荊南"
+    start: "907-05"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.jingnan, leaders: ["高季昌"]}
+    kid: "高季昌接掌江陵，修城、招回居民。高家從這座江邊大城逐漸站穩腳步。"
+    detail: "後因避後唐廟諱改名季興。此時受梁節鉞，其後逐步獨立。"
+    sources: ["資治通鑑·卷266", "新五代史·南平世家"]
+    status: draft
+
+  - id: cn.907-hunan-navy
+    type: battle
+    title: "馬殷的水軍奪取岳州"
+    start: "907-05"
+    end: "907-06"
+    place: cn.yuezhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.ma-yin, leaders: ["秦彥暉"]}
+      - {polity: cn.yang-xingmi, leaders: ["劉存"]}
+    winner: cn.ma-yin
+    kid: "淮南軍從岳州出發攻湖南。馬殷的水軍攔住他們，接著取得岳州。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: naval, path: [cn.yuezhou-wudai, cn.huangling-wudai, cn.langli-wudai]}
+      - {polity: cn.ma-yin, kind: naval, path: [cn.linxiang, cn.langli-wudai, cn.yuezhou-wudai]}
+    sources: ["資治通鑑·卷266"]
+    status: draft
+
+  - id: cn.907-chuzhou
+    type: surrender
+    title: "處州盧約歸吳越"
+    start: "907-05"
+    place: cn.chuzhou-wudai
+    importance: 3
+    sides:
+      - {polity: cn.qian-liu, leaders: ["錢鏐"]}
+    kid: "處州守將盧約投降，錢鏐把這座浙南城池納入自己的地盤。"
+    sources: ["資治通鑑·卷266"]
+    status: draft
+
+  - id: cn.907-qian-wuyue
+    type: politics
+    title: "梁封錢鏐為吳越王"
+    start: "907-05"
+    place: cn.qiantang-sui
+    importance: 2
+    sides:
+      - {polity: cn.qian-liu, leaders: ["錢鏐"]}
+      - {polity: cn.zhu-wen, leaders: ["朱晃"]}
+    kid: "錢鏐掌管杭州、越州等地。後梁封他為吳越王，希望和他保持友好。"
+    sources: ["資治通鑑·卷266", "新五代史·吳越世家"]
+    status: draft
+
+  - id: cn.907-wang-jian-emperor
+    type: founding
+    title: "王建在成都稱帝"
+    start: "907-09"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: ["王建"]}
+    kid: "王建早已掌管四川許多城池。唐亡後，他在成都稱帝，建立前蜀。"
+    sources: ["資治通鑑·卷266", "新五代史·前蜀世家"]
+    status: draft
+
+  - id: cn.908-li-keyong-death
+    type: succession
+    title: "李存勖接掌河東"
+    start: "908-01"
+    place: cn.jinyang-palace
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李克用", "李存勖"]}
+    kid: "李克用病逝，兒子李存勖接掌太原的軍隊。此時潞州還被後梁包圍。"
+    sources: ["資治通鑑·卷266"]
+    status: draft
+
+  - id: cn.908-jiazhai
+    type: battle
+    title: "夾寨之戰，晉軍解潞州之圍"
+    start: "908-05"
+    place: cn.luzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖", "周德威"]}
+      - {polity: cn.zhu-wen, leaders: ["劉知俊"]}
+    winner: cn.li-keyong
+    kid: "李存勖乘清晨霧氣出兵，攻進城外的梁軍營寨。潞州終於解除包圍。"
+    detail: "《通鑑》記五月辛未朔，晦冥而軍至夾寨。"
+    routes:
+      - {polity: cn.li-keyong, kind: raid, path: [cn.qinyuan-wudai, cn.luzhou-wudai]}
+    sources: ["資治通鑑·卷266"]
+    status: draft
+
+  - id: cn.908-langzhou
+    type: siege
+    title: "楚取得朗州，武貞軍瓦解"
+    start: "908-05"
+    place: cn.langzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.ma-yin, leaders: ["秦彥暉"]}
+      - {polity: cn.jingnan, leaders: ["倪可福"]}
+      - {polity: cn.lei-man, leaders: ["雷彥恭"]}
+    winner: cn.ma-yin
+    kid: "楚軍攻入朗州，雷彥恭逃往淮南。洞庭湖西側的朗州、澧州歸馬殷。"
+    routes:
+      - {polity: cn.ma-yin, kind: naval, path: [cn.yuezhou-wudai, cn.dongting-wudai, cn.langzhou-tang]}
+      - {polity: cn.jingnan, kind: march, path: [cn.jiangling, cn.gongan-wudai, cn.langzhou-tang]}
+    sources: ["資治通鑑·卷266"]
+    status: draft
+
+  - id: cn.908-suzhou-siege
+    type: siege
+    title: "淮南兵圍蘇州"
+    start: "908-09"
+    end: "909-04"
+    place: cn.wu
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: ["周本"]}
+      - {polity: cn.qian-liu, leaders: ["錢鏐", "錢鏢"]}
+    winner: cn.qian-liu
+    kid: "淮南軍想攻下蘇州。吳越援軍趕到，蘇州守住了。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: naval, path: [cn.changzhou-wudai, cn.wuxi-wudai, cn.wu]}
+      - {polity: cn.qian-liu, kind: naval, path: [cn.qiantang-sui, cn.jiaxing-wudai, cn.wu]}
+    sources: ["資治通鑑·卷267"]
+    status: draft
+
+  - id: cn.909-min-prince
+    type: politics
+    title: "王審知受封閩王"
+    start: "909-04"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.wang-shenzhi, leaders: ["王審知"]}
+    kid: "王審知以福州為大本營。後梁封他為閩王，閩地仍由他自己治理。"
+    sources: ["資治通鑑·卷267", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.909-liu-zhijun
+    type: battle
+    title: "劉知俊轉投岐，關中起戰事"
+    start: "909-06"
+    end: "909-08"
+    place: cn.tongzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-maozhen, leaders: ["劉知俊"]}
+      - {polity: cn.zhu-wen, leaders: ["劉鄩"]}
+    winner: cn.zhu-wen
+    kid: "劉知俊原是梁將，後來投靠岐。兩邊打到潼關和關中一帶，後梁守住了大部分地方。"
+    routes:
+      - {polity: cn.li-maozhen, kind: march, path: [cn.fengxiang-city, cn.huazhou-wudai, cn.tongzhou-wudai]}
+      - {polity: cn.zhu-wen, kind: march, path: [cn.shanzhou-tang, cn.tongguan, cn.huazhou-wudai]}
+    sources: ["資治通鑑·卷267"]
+    status: draft
+
+  - id: cn.910-yichang
+    type: surrender
+    title: "滄州降幽州"
+    start: "910-01"
+    place: cn.cangzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.liu-rengong, leaders: ["劉守光"]}
+      - {polity: cn.liu-shouwen, leaders: ["劉延祚"]}
+    kid: "滄州被圍多時，糧食見底。劉守文的兒子劉延祚交出城池。"
+    sources: ["資治通鑑·卷267"]
+    status: draft
+
+  - id: cn.911-baixiang
+    type: battle
+    title: "柏鄉之戰"
+    start: "911-01"
+    place: cn.baixiang-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖", "周德威"], team: 1}
+      - {polity: cn.chengde, leaders: ["王鎔"], team: 1}
+      - {polity: cn.zhu-wen, leaders: ["王景仁"]}
+    winner: cn.li-keyong
+    kid: "晉軍和成德軍拖住梁軍。等到對方又累又餓時，他們再出擊，守住河北的地盤。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.zhending, cn.hao, cn.baixiang-wudai]}
+      - {polity: cn.zhu-wen, kind: march, path: [cn.xingzhou-wudai, cn.baixiang-wudai]}
+    sources: ["資治通鑑·卷267"]
+    status: draft
+
+  - id: cn.911-yan-founded
+    type: founding
+    title: "劉守光建立燕國"
+    start: "911-08"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.liu-rengong, leaders: ["劉守光"]}
+      - {polity: cn.liao, leaders: ["耶律阿保機"]}
+    kid: "劉守光在幽州稱帝，國號叫燕。就在這時，契丹軍拿下了燕國東邊的平州。"
+    sources: ["資治通鑑·卷268"]
+    status: draft
+
+  - id: cn.911-qingshan
+    type: battle
+    title: "岐與前蜀爭奪青泥嶺"
+    start: "911-08"
+    end: "911-11"
+    place: cn.qingni-wudai
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: ["王宗侃"]}
+      - {polity: cn.li-maozhen, leaders: ["劉知俊", "李繼崇"]}
+    winner: cn.wang-jian
+    kid: "岐軍從山道攻入蜀地，前蜀軍守住青泥嶺一帶，後來向北追擊。"
+    routes:
+      - {polity: cn.li-maozhen, kind: march, path: [cn.fengxiang-city, cn.dasanguan-wudai, cn.fengzhou-wudai, cn.qingni-wudai]}
+      - {polity: cn.wang-jian, kind: march, path: [cn.nanzheng, cn.yangpingguan, cn.qingni-wudai, cn.shanggui]}
+    sources: ["資治通鑑·卷268"]
+    status: draft
+
+  - id: cn.912-qigou
+    type: siege
+    title: "周德威攻下祁溝關、涿州"
+    start: "912-02"
+    end: "912-03"
+    place: cn.qigou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["周德威"], team: 1}
+      - {polity: cn.chengde, leaders: ["王德明"], team: 1}
+      - {polity: cn.yiwu, leaders: ["程巖"], team: 1}
+      - {polity: cn.liu-rengong}
+    winner: cn.li-keyong
+    kid: "晉與盟軍從不同山道會合，攻下祁溝關。接著，他們包圍幽州南邊的涿州。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.yuxian-wudai, cn.yishui-wudai, cn.qigou-wudai, cn.zhuo]}
+    sources: ["資治通鑑·卷268"]
+    status: draft
+
+  - id: cn.913-zhu-youzhen
+    type: succession
+    title: "朱友貞接掌後梁"
+    start: "913-02"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: ["朱友貞"]}
+    kid: "朱友貞在汴州即位，重新使用乾化年號。後梁的朝廷回到汴州。"
+    sources: ["資治通鑑·卷268"]
+    status: draft
+
+  - id: cn.913-pingzhou
+    type: siege
+    title: "晉軍進取平州"
+    start: "913-04"
+    end: "913-05"
+    place: cn.pingzhou-wudai
+    importance: 3
+    sides:
+      - {polity: cn.li-keyong, leaders: ["劉光濬"]}
+      - {polity: cn.liu-rengong}
+    winner: cn.li-keyong
+    kid: "晉軍向幽州東面進軍。劉光濬攻下平州，接著進取營州。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.jizhou-wudai, cn.pingzhou-wudai, cn.lulong-pass-tang, cn.liucheng]}
+    sources: ["資治通鑑·卷268"]
+    status: draft
+
+  - id: cn.913-yan-falls
+    type: siege
+    title: "李存勖攻下幽州，燕國結束"
+    start: "913-11"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖", "周德威"]}
+      - {polity: cn.liu-rengong, leaders: ["劉守光"]}
+    winner: cn.li-keyong
+    kid: "晉軍包圍幽州很久，最後攻進城。劉守光逃出後被捉住，燕的地盤歸晉。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.zhuo, cn.ji-yan]}
+    sources: ["資治通鑑·卷268", "新五代史·劉守光傳"]
+    status: draft
+
+  - id: cn.914-huangzhou
+    type: battle
+    title: "楚軍乘風突襲黃州"
+    start: "914-04"
+    place: cn.huangzhou-wudai
+    importance: 3
+    sides:
+      - {polity: cn.ma-yin, leaders: ["王環"]}
+      - {polity: cn.yang-xingmi, leaders: ["馬鄴"]}
+    winner: cn.ma-yin
+    kid: "楚的船隊乘夜間南風靠近黃州。王環帶兵入城，俘獲吳軍的刺史後撤回。"
+    routes:
+      - {polity: cn.ma-yin, kind: naval, path: [cn.yuezhou-wudai, cn.lukou, cn.jiangxia-wudai, cn.huangzhou-wudai]}
+    sources: ["資治通鑑·卷269"]
+    status: draft
+
+  - id: cn.915-weibo
+    type: politics
+    title: "魏博軍迎李存勖入魏州"
+    start: "915-03"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖"]}
+      - {polity: cn.zhu-wen, leaders: ["賀德倫"]}
+    kid: "梁想把魏博的軍隊分開管，魏州士兵起來反對。他們請李存勖入城，晉因此取得重要據點。"
+    sources: ["資治通鑑·卷269"]
+    status: draft
+
+  - id: cn.916-khitan-founded
+    type: founding
+    title: "耶律阿保機建立契丹國"
+    start: "916-02"
+    place: cn.huangdu-liao
+    importance: 1
+    sides:
+      - {polity: cn.liao, leaders: ["耶律阿保機", "述律平"]}
+    kid: "阿保機把契丹各部聯合起來，稱帝立國。述律平成為皇后，也參與國事。"
+    detail: "《遼史》神冊元年二月。皇都築城的記載在神冊三年，圖示置於後來的都城位置。"
+    sources: ["資治通鑑·卷269", "遼史·太祖本紀"]
+    status: draft
+
+  - id: cn.917-youzhou
+    type: siege
+    title: "契丹圍幽州，晉援軍解圍"
+    start: "917-02"
+    end: "917-08"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.liao, leaders: ["耶律阿保機", "盧文進"]}
+      - {polity: cn.li-keyong, leaders: ["周德威", "李存審"]}
+    winner: cn.li-keyong
+    kid: "契丹軍進逼幽州。周德威守城，李存審等從山間趕來，協助解圍。"
+    routes:
+      - {polity: cn.liao, kind: march, path: [cn.liucheng, cn.pingzhou-wudai, cn.jizhou-wudai, cn.ji-yan]}
+      - {polity: cn.li-keyong, kind: march, path: [cn.yishui-wudai, cn.baoyuguan-wudai, cn.ji-yan]}
+    sources: ["資治通鑑·卷269", "資治通鑑·卷270"]
+    status: draft
+
+  - id: cn.917-southern-han
+    type: founding
+    title: "劉巖在廣州稱帝"
+    start: "917-08"
+    place: cn.panyu
+    importance: 2
+    sides:
+      - {polity: cn.liu-yin, leaders: ["劉巖"]}
+    kid: "劉巖在廣州稱帝，起先國號是大越，第二年改稱漢。後來的人稱它為南漢。"
+    sources: ["資治通鑑·卷270", "新五代史·南漢世家"]
+    status: draft
+
+  - id: cn.918-goryeo
+    type: founding
+    title: "王建在朝鮮半島建立高麗"
+    start: "918-06"
+    place: cn.cheorwon-wudai
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王建"]}
+      - {polity: cn.hou-goguryeo, leaders: ["弓裔"]}
+    kid: "王建接掌弓裔的地盤，建立高麗。這時半島上還有新羅和後百濟。"
+    detail: "這位王建與在成都建立前蜀的王建同名。"
+    sources: ["高麗史·太祖世家", "三國史記·弓裔傳"]
+    status: draft
+
+  - id: cn.918-huliu
+    type: battle
+    title: "胡柳陂之戰"
+    start: "918-11"
+    place: cn.huliu-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖", "周德威"]}
+      - {polity: cn.zhu-wen, leaders: ["賀瑰", "王彥章"]}
+    winner: cn.li-keyong
+    kid: "晉軍在胡柳陂先吃敗仗，周德威戰死。李存勖重整隊伍，奪下土丘後反擊。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.weizhou-tang, cn.desheng-wudai, cn.huliu-wudai]}
+      - {polity: cn.zhu-wen, kind: march, path: [cn.hua-wudai, cn.huliu-wudai]}
+    sources: ["資治通鑑·卷270"]
+    status: draft
+
+  - id: cn.919-wu-kingdom
+    type: founding
+    title: "楊隆演建吳國"
+    start: "919-04"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: ["楊隆演", "徐溫"]}
+    kid: "楊隆演在廣陵即吳國王位，設官並改用自己的年號。"
+    sources: ["資治通鑑·卷270"]
+    status: draft
+
+  - id: cn.920-jinzhou
+    type: siege
+    title: "前蜀攻下金州"
+    start: "920-01"
+    place: cn.jinzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: ["王宗昱"]}
+      - {polity: cn.zhu-wen, leaders: ["全師朗"]}
+    winner: cn.wang-jian
+    kid: "前蜀從漢水上游出兵，攻下金州，擴大在山南東側的地盤。"
+    routes:
+      - {polity: cn.wang-jian, kind: march, path: [cn.nanzheng, cn.yangzhou-shu-wudai, cn.jinzhou-wudai]}
+    sources: ["資治通鑑·卷271"]
+    status: draft
+
+  - id: cn.920-hezhong
+    type: politics
+    title: "朱友謙以河中歸晉"
+    start: "920-04"
+    place: cn.hezhong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖"]}
+      - {polity: cn.zhu-wen, leaders: ["朱友謙"]}
+    kid: "朱友謙和梁朝廷起了衝突，便帶著黃河曲流旁的河中等地投向晉。"
+    sources: ["資治通鑑·卷271"]
+    status: draft
+
+  - id: cn.921-zhao-coup
+    type: politics
+    title: "成德軍變，張文禮掌權"
+    start: "921-02"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.zhang-wenli, leaders: ["張文禮"]}
+      - {polity: cn.chengde, leaders: ["王鎔"]}
+    kid: "真定的軍隊發生變亂，王鎔被殺害。張文禮接掌成德，晉隨後出兵。"
+    sources: ["資治通鑑·卷271"]
+    status: draft
+
+  - id: cn.922-chengde
+    type: siege
+    title: "晉軍攻下真定"
+    start: "922-09"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存審"]}
+      - {polity: cn.zhang-wenli, leaders: ["張處瑾"]}
+    winner: cn.li-keyong
+    kid: "真定被晉軍包圍很久。城內糧食不足，晉軍攻入城後接管成德地盤。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.zhaozhou-wudai, cn.zhending]}
+    sources: ["資治通鑑·卷271"]
+    status: draft

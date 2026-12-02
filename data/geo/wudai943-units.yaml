@@ -1,0 +1,392 @@
+# 譚其驤《中國歷史地圖集》第五冊，晉天福八年（943）五代十國時期全圖及後晉、楚／南平分幅。
+# 州級補讀吳／閩（934）、南唐／吳越、後蜀、南漢（954）、後周（959）分幅，回推 943 年格名與隸屬。
+# 對讀《舊五代史》卷150〈郡縣志〉、《新五代史》卷60〈職方考〉及各國世家、《遼史》地理志。
+# 共 349 格（核心與州、府、軍、監 321 格，邊疆合併 28 格）。以治所與選列屬縣定位。
+# 州格同時容納前後期行政改置。區名用於消歧義，不表示五代正式行政區。
+unit_set: wudai943
+map:
+  projection: {parallels: [24, 44], center: 108}
+  units_bbox: [70, 15, 134, 48]
+  units_lat: 33
+  base_bbox: [69, 10, 141, 52]
+  relief_bbox: [69, 10, 141, 52]
+  view: [100.2, 19.5, 130.2, 44.8]
+zhou_bbox:
+  中原東: [113.0,32.0,119.0,37.1]
+  中原西: [108.0,32.5,113.5,36.4]
+  河東: [110.5,34.6,115.0,40.0]
+  河北與燕雲: [112.0,35.1,120.0,41.5]
+  海岱: [115.2,34.1,122.5,38.1]
+  淮江: [113.7,30.3,122.0,34.6]
+  荊襄與漢中: [105.0,28.6,115.0,33.9]
+  江南: [113.0,24.1,122.5,32.0]
+  福建: [115.9,23.5,120.8,28.7]
+  湖南: [108.0,24.1,114.4,30.1]
+  蜀與黔: [102.0,27.0,110.5,33.5]
+  嶺南與桂邕: [105.5,18.1,117.8,26.4]
+  西北: [93.0,34.5,110.0,41.5]
+  邊疆: [72.0,16.0,132.0,48.0]
+units:
+  # 中原東
+  - {id: wudai943.kaifeng, name: 開封府, zhou: 中原東, seat: 開封, anchors: [陳留, 雍丘]}
+  - {id: wudai943.song, name: 宋州, zhou: 中原東, seat: 宋城, anchors: [寧陵, 虞城, 碭山]}
+  - {id: wudai943.bo, name: 亳州, zhou: 中原東, seat: 譙, anchors: [城父, 鹿邑]}
+  - {id: wudai943.chen, name: 陳州, zhou: 中原東, seat: 宛丘, anchors: [太康, 西華, 項城]}
+  - {id: wudai943.ying-he, name: 潁州, zhou: 中原東, seat: 汝陰, anchors: [潁上, 沈丘]}
+  - {id: wudai943.cai, name: 蔡州, zhou: 中原東, seat: 汝陽, anchors: [上蔡, 真陽, 新蔡]}
+  - {id: wudai943.xu-henan, name: 許州, zhou: 中原東, seat: 長社, anchors: [鄢陵, 臨潁, 舞陽]}
+  - {id: wudai943.ru, name: 汝州, zhou: 中原東, seat: 梁, anchors: [郟城, 魯山, 臨汝]}
+  - {id: wudai943.zheng, name: 鄭州, zhou: 中原東, seat: 管城, anchors: [滎陽, 新鄭]}
+  - {id: wudai943.hua-he, name: 滑州, zhou: 中原東, seat: 白馬, anchors: [韋城, 匡城]}
+  - {id: wudai943.pu, name: 濮州, zhou: 中原東, seat: 鄄城, anchors: [范, 雷澤]}
+  - {id: wudai943.cao, name: 曹州, zhou: 中原東, seat: 濟陰, aliases: [{name: "濟陰郡"}]}
+  - {id: wudai943.shan-east, name: 單州, zhou: 中原東, seat: 單父, anchors: [成武], aliases: [{name: "後唐析宋州"}]}
+  - {id: wudai943.xu, name: 徐州, zhou: 中原東, seat: 彭城, anchors: [蕭, 豐, 沛]}
+  - {id: wudai943.su-huai, name: 宿州, zhou: 中原東, seat: 符離, anchors: [虹, 蘄], aliases: [{name: "唐末復置"}]}
+  - {id: wudai943.ji-east, name: 濟州, zhou: 中原東, seat: 巨野, aliases: [{name: "後周置，長期與鄆州分治"}]}
+  # 中原西
+  - {id: wudai943.luoyang, name: 河南府, zhou: 中原西, seat: 河南, anchors: [偃師, 新安, 鞏, 伊闕]}
+  - {id: wudai943.shan, name: 陝州, zhou: 中原西, seat: 陝, anchors: [靈寶, 芮城]}
+  - {id: wudai943.guo, name: 虢州, zhou: 中原西, seat: 弘農, anchors: [閿鄉, 朱陽]}
+  - {id: wudai943.heyang, name: 孟州, zhou: 中原西, seat: 河陽, anchors: [河清]}
+  - {id: wudai943.huai, name: 懷州, zhou: 中原西, seat: 河內, anchors: [修武]}
+  - {id: wudai943.jingzhao, name: 京兆府, zhou: 中原西, seat: 長安, anchors: [鄠, 藍田, 渭南], aliases: [{name: "唐京兆府", note: "後晉京兆府"}]}
+  - {id: wudai943.hua-guan, name: 華州, zhou: 中原西, seat: 鄭, anchors: [華陰, 下邽]}
+  - {id: wudai943.tong, name: 同州, zhou: 中原西, seat: 馮翊, anchors: [朝邑, 澄城, 韓城]}
+  - {id: wudai943.yao, name: 耀州, zhou: 中原西, seat: 華原, anchors: [三原], aliases: [{name: "義勝軍"}]}
+  - {id: wudai943.qian-guan, name: 乾州, zhou: 中原西, seat: 奉天, anchors: [武功, 醴泉], aliases: [{name: "奉天軍"}]}
+  - {id: wudai943.shang, name: 商州, zhou: 中原西, seat: 上洛, anchors: [洛南, 豐陽, 上津]}
+  - {id: wudai943.fengxiang, name: 鳳翔府, zhou: 中原西, seat: 天興, anchors: [岐山, 寶雞], aliases: [{name: "岐州"}]}
+  - {id: wudai943.bin, name: 邠州, zhou: 中原西, seat: 新平, anchors: [永壽, 宜祿]}
+  - {id: wudai943.long, name: 隴州, zhou: 中原西, seat: 汧源, anchors: [汧陽]}
+  - {id: wudai943.jing, name: 涇州, zhou: 中原西, seat: 保定, anchors: [靈臺]}
+  - {id: wudai943.yuan, name: 原州, zhou: 中原西, seat: 臨涇}
+  - {id: wudai943.wei-guan, name: 渭州, zhou: 中原西, seat: 襄武, aliases: [{name: "隴西渭州地望補點"}]}
+  - {id: wudai943.wei-ping, name: 渭州（平涼）, zhou: 中原西, seat: 平涼, aliases: [{name: "後晉彰義軍所轄，治所與隴西故州相別"}]}
+  - {id: wudai943.yi-guan, name: 義州, zhou: 中原西, seat: 華亭, aliases: [{name: "近隴山，後唐析置"}]}
+  - {id: wudai943.qing, name: 慶州, zhou: 中原西, seat: 順化}
+  - {id: wudai943.ning-guan, name: 寧州, zhou: 中原西, seat: 定安, anchors: [彭原]}
+  - {id: wudai943.fu-guan, name: 鄜州, zhou: 中原西, seat: 洛交, anchors: [洛川, 直羅]}
+  - {id: wudai943.fang-guan, name: 坊州, zhou: 中原西, seat: 中部, anchors: [宜君]}
+  - {id: wudai943.dan-guan, name: 丹州, zhou: 中原西, seat: 義川}
+  - {id: wudai943.yan-guan, name: 延州, zhou: 中原西, seat: 膚施, anchors: [延川, 延長, 金明]}
+  - {id: wudai943.wei-north, name: 威州, zhou: 中原西, seat: 環, aliases: [{name: "唐末環州地望"}]}
+  - {id: wudai943.xing-zhi, name: 行州, zhou: 中原西, seat: 行州城, aliases: [{name: "晉圖涇寧間行州，州治欠詳"}]}
+  - {id: wudai943.qin, name: 秦州, zhou: 中原西, seat: 成紀, anchors: [長道, 清水]}
+  - {id: wudai943.cheng, name: 成州, zhou: 中原西, seat: 同谷}
+  - {id: wudai943.jie, name: 階州, zhou: 中原西, seat: 福津, aliases: [{name: "武州"}]}
+  - {id: wudai943.feng, name: 鳳州, zhou: 中原西, seat: 梁泉, anchors: [兩當]}
+  - {id: wudai943.wen-shu, name: 文州, zhou: 中原西, seat: 曲水}
+  # 河東
+  - {id: wudai943.taiyuan, name: 太原府, zhou: 河東, seat: 晉陽, anchors: [榆次, 清源]}
+  - {id: wudai943.fen, name: 汾州, zhou: 河東, seat: 西河, anchors: [介休, 孝義, 平遙]}
+  - {id: wudai943.shi, name: 石州, zhou: 河東, seat: 離石, anchors: [平夷, 方山]}
+  - {id: wudai943.lan, name: 嵐州, zhou: 河東, seat: 宜芳, anchors: [合河]}
+  - {id: wudai943.xin-hedong, name: 忻州, zhou: 河東, seat: 秀容, anchors: [定襄]}
+  - {id: wudai943.dai, name: 代州, zhou: 河東, seat: 雁門, anchors: [崞, 五臺, 繁畤]}
+  - {id: wudai943.lu, name: 潞州, zhou: 河東, seat: 上黨, anchors: [長子, 屯留, 襄垣]}
+  - {id: wudai943.ze, name: 澤州, zhou: 河東, seat: 晉城, anchors: [高平, 陽城, 沁水]}
+  - {id: wudai943.qin-hedong, name: 沁州, zhou: 河東, seat: 沁源, anchors: [綿上]}
+  - {id: wudai943.liao, name: 遼州, zhou: 河東, seat: 遼山, anchors: [榆社, 和順]}
+  - {id: wudai943.jin, name: 晉州, zhou: 河東, seat: 臨汾, anchors: [洪洞, 霍邑, 襄陵]}
+  - {id: wudai943.jiang-he, name: 絳州, zhou: 河東, seat: 正平, anchors: [曲沃, 稷山, 翼城]}
+  - {id: wudai943.jie-hedong, name: 解州, zhou: 河東, seat: 解, anchors: [安邑, 夏]}
+  - {id: wudai943.ci, name: 慈州, zhou: 河東, seat: 吉昌}
+  - {id: wudai943.xi-hedong, name: 隰州, zhou: 河東, seat: 隰川, anchors: [溫泉]}
+  - {id: wudai943.hezhong, name: 河中府, zhou: 河東, seat: 河東, anchors: [臨晉, 龍門], aliases: [{name: "蒲州"}]}
+  - {id: wudai943.fu-hetao, name: 府州, zhou: 河東, seat: 府谷}
+  - {id: wudai943.lin-hetao, name: 麟州, zhou: 河東, seat: 新秦}
+  - {id: wudai943.sheng-hetao, name: 勝州, zhou: 河東, seat: 榆林}
+  # 河北與燕雲
+  - {id: wudai943.wei, name: 鄴都（廣晉府）, zhou: 河北與燕雲, seat: 貴鄉, anchors: [館陶, 魏], aliases: [{name: "魏州", note: "後漢大名府"}]}
+  - {id: wudai943.bo-hebei, name: 博州, zhou: 河北與燕雲, seat: 聊城, anchors: [博平]}
+  - {id: wudai943.xiang-hebei, name: 相州, zhou: 河北與燕雲, seat: 安陽, anchors: [臨漳, 湯陰, 堯城]}
+  - {id: wudai943.wei-hebei, name: 衛州, zhou: 河北與燕雲, seat: 汲, anchors: [獲嘉]}
+  - {id: wudai943.chan, name: 澶州, zhou: 河北與燕雲, seat: 頓丘, anchors: [臨河, 觀城]}
+  - {id: wudai943.bei, name: 貝州, zhou: 河北與燕雲, seat: 清河, anchors: [武城, 漳南]}
+  - {id: wudai943.xing, name: 邢州, zhou: 河北與燕雲, seat: 龍岡, anchors: [堯山, 內丘]}
+  - {id: wudai943.ming, name: 洺州, zhou: 河北與燕雲, seat: 永年, anchors: [曲周, 肥鄉]}
+  - {id: wudai943.ci-hebei, name: 磁州, zhou: 河北與燕雲, seat: 滏陽, anchors: [武安, 邯鄲]}
+  - {id: wudai943.heng, name: 恆州, zhou: 河北與燕雲, seat: 真定, anchors: [靈壽, 九門], aliases: [{name: "鎮州", note: "鎮州與真定府為歷時稱號"}]}
+  - {id: wudai943.ji-hebei, name: 冀州, zhou: 河北與燕雲, seat: 信都, anchors: [南宮, 衡水]}
+  - {id: wudai943.shen, name: 深州, zhou: 河北與燕雲, seat: 靜安, anchors: [饒陽, 束鹿]}
+  - {id: wudai943.zhao, name: 趙州, zhou: 河北與燕雲, seat: 平棘, anchors: [臨城, 贊皇]}
+  - {id: wudai943.ding, name: 定州, zhou: 河北與燕雲, seat: 安喜, anchors: [唐, 望都, 北平]}
+  - {id: wudai943.yi-hebei, name: 易州, zhou: 河北與燕雲, seat: 易, anchors: [淶水]}
+  - {id: wudai943.cang, name: 滄州, zhou: 河北與燕雲, seat: 清池, anchors: [鹽山, 樂陵]}
+  - {id: wudai943.de, name: 德州, zhou: 河北與燕雲, seat: 安德, anchors: [平原, 平昌]}
+  - {id: wudai943.jing-hebei, name: 景州, zhou: 河北與燕雲, seat: 弓高, aliases: [{name: "後周省，北宋復置"}]}
+  - {id: wudai943.you, name: 幽州, zhou: 河北與燕雲, seat: 薊, anchors: [良鄉, 安次, 潞], aliases: [{name: "遼南京幽都府", note: "幽州"}]}
+  - {id: wudai943.ji-yan, name: 薊州, zhou: 河北與燕雲, seat: 漁陽, anchors: [三河, 玉田]}
+  - {id: wudai943.zhuo, name: 涿州, zhou: 河北與燕雲, seat: 范陽, anchors: [固安], aliases: [{name: "唐末析幽州"}]}
+  - {id: wudai943.tan, name: 檀州, zhou: 河北與燕雲, seat: 密雲, anchors: [燕樂]}
+  - {id: wudai943.shun, name: 順州, zhou: 河北與燕雲, seat: 溫陽, aliases: [{name: "薊北順州"}]}
+  - {id: wudai943.xin-yan, name: 新州, zhou: 河北與燕雲, seat: 永興}
+  - {id: wudai943.gui-yan, name: 媯州, zhou: 河北與燕雲, seat: 懷戎}
+  - {id: wudai943.ru-yan, name: 儒州, zhou: 河北與燕雲, seat: 縉山, aliases: [{name: "唐末析媯州"}]}
+  - {id: wudai943.wu-yan, name: 武州, zhou: 河北與燕雲, seat: 文德}
+  - {id: wudai943.yun-yan, name: 雲州, zhou: 河北與燕雲, seat: 雲中}
+  - {id: wudai943.ying-yan, name: 應州, zhou: 河北與燕雲, seat: 金城}
+  - {id: wudai943.huan-yan, name: 寰州, zhou: 河北與燕雲, seat: 馬邑}
+  - {id: wudai943.shuo-yan, name: 朔州, zhou: 河北與燕雲, seat: 鄯陽}
+  - {id: wudai943.wei-yan, name: 蔚州, zhou: 河北與燕雲, seat: 靈仙, anchors: [飛狐]}
+  - {id: wudai943.ying-n, name: 瀛州, zhou: 河北與燕雲, seat: 河間, anchors: [樂壽, 束城]}
+  - {id: wudai943.mo, name: 莫州, zhou: 河北與燕雲, seat: 鄚, anchors: [任丘]}
+  - {id: wudai943.ning-n, name: 寧州（乾寧軍）, zhou: 河北與燕雲, seat: 乾寧軍城, aliases: [{name: "唐末瀛州北境", note: "五代乾寧軍"}]}
+  - {id: wudai943.xiong, name: 瓦橋關（雄州）, zhou: 河北與燕雲, seat: 瓦橋關, aliases: [{name: "959 以瓦橋關置雄州"}]}
+  - {id: wudai943.ba, name: 益津關（霸州）, zhou: 河北與燕雲, seat: 益津關, anchors: [淤口關], aliases: [{name: "959 以益津關置霸州，併淤口關"}]}
+  - {id: wudai943.ping, name: 平州, zhou: 河北與燕雲, seat: 盧龍}
+  - {id: wudai943.ying-ne, name: 營州, zhou: 河北與燕雲, seat: 柳城, aliases: [{name: "遼柳城一帶"}]}
+  # 海岱
+  - {id: wudai943.yun-east, name: 鄆州, zhou: 海岱, seat: 須昌, anchors: [壽張, 東阿]}
+  - {id: wudai943.qi, name: 齊州, zhou: 海岱, seat: 歷城, anchors: [章丘, 臨邑]}
+  - {id: wudai943.zi, name: 淄州, zhou: 海岱, seat: 淄川, anchors: [長山, 高苑]}
+  - {id: wudai943.qing-east, name: 青州, zhou: 海岱, seat: 益都, anchors: [臨淄, 壽光, 臨朐]}
+  - {id: wudai943.deng, name: 登州, zhou: 海岱, seat: 蓬萊, anchors: [黃, 文登]}
+  - {id: wudai943.lai, name: 萊州, zhou: 海岱, seat: 掖, anchors: [即墨, 膠水]}
+  - {id: wudai943.mi, name: 密州, zhou: 海岱, seat: 諸城, anchors: [高密, 莒]}
+  - {id: wudai943.yi-east, name: 沂州, zhou: 海岱, seat: 臨沂, anchors: [費, 沂水]}
+  - {id: wudai943.yan-east, name: 兗州, zhou: 海岱, seat: 瑕丘, anchors: [曲阜, 鄒, 泗水]}
+  - {id: wudai943.di, name: 棣州, zhou: 海岱, seat: 厭次, anchors: [陽信]}
+  - {id: wudai943.bin-east, name: 濱州, zhou: 海岱, seat: 渤海, aliases: [{name: "後周析棣州"}]}
+  - {id: wudai943.hai, name: 海州, zhou: 海岱, seat: 朐山, anchors: [東海, 沭陽]}
+  # 淮江
+  - {id: wudai943.jiangdu, name: 江都府, zhou: 淮江, seat: 江都, anchors: [六合], aliases: [{name: "揚州", note: "東都"}]}
+  - {id: wudai943.tai-huai, name: 泰州, zhou: 淮江, seat: 海陵, aliases: [{name: "南唐以海陵置泰州"}]}
+  - {id: wudai943.tong-huai, name: 通州, zhou: 淮江, seat: 靜海, aliases: [{name: "後周改靜海軍置通州"}]}
+  - {id: wudai943.chu-huai, name: 楚州, zhou: 淮江, seat: 山陽, anchors: [鹽城, 寶應, 淮陰]}
+  - {id: wudai943.si, name: 泗州, zhou: 淮江, seat: 臨淮, anchors: [盱眙]}
+  - {id: wudai943.hao, name: 濠州, zhou: 淮江, seat: 鍾離, anchors: [定遠]}
+  - {id: wudai943.shou, name: 壽州, zhou: 淮江, seat: 壽春, anchors: [霍丘, 盛唐]}
+  - {id: wudai943.lu-huai, name: 廬州, zhou: 淮江, seat: 合肥, anchors: [舒城, 巢, 廬江]}
+  - {id: wudai943.shu-huai, name: 舒州, zhou: 淮江, seat: 懷寧, anchors: [太湖, 桐城, 宿松]}
+  - {id: wudai943.qi-huai, name: 蘄州, zhou: 淮江, seat: 蘄春, anchors: [黃梅, 廣濟]}
+  - {id: wudai943.huang-huai, name: 黃州, zhou: 淮江, seat: 黃岡, anchors: [麻城, 黃陂]}
+  - {id: wudai943.guang-huai, name: 光州, zhou: 淮江, seat: 定城, anchors: [固始, 光山]}
+  - {id: wudai943.chu-east, name: 滁州, zhou: 淮江, seat: 清流, anchors: [全椒, 永陽]}
+  - {id: wudai943.he-huai, name: 和州, zhou: 淮江, seat: 歷陽, anchors: [含山, 烏江]}
+  - {id: wudai943.jianwu, name: 建武軍（天長）, zhou: 淮江, seat: 天長, aliases: [{name: "南唐雄州、周軍、宋天長縣"}]}
+  - {id: wudai943.jiangning, name: 江寧府, zhou: 淮江, seat: 上元, anchors: [句容, 溧水], aliases: [{name: "金陵府", note: "西都"}]}
+  - {id: wudai943.run, name: 潤州, zhou: 淮江, seat: 丹徒, anchors: [丹陽, 延陵]}
+  - {id: wudai943.chang-wu, name: 常州, zhou: 淮江, seat: 晉陵, anchors: [無錫, 宜興]}
+  - {id: wudai943.jiangyin, name: 江陰軍, zhou: 淮江, seat: 江陰, aliases: [{name: "南唐於江陰縣設軍"}]}
+  # 荊襄與漢中
+  - {id: wudai943.xiang, name: 襄州, zhou: 荊襄與漢中, seat: 襄陽, anchors: [穀城, 南漳, 宜城]}
+  - {id: wudai943.deng-han, name: 鄧州, zhou: 荊襄與漢中, seat: 穰, anchors: [南陽, 內鄉]}
+  - {id: wudai943.tang-han, name: 唐州, zhou: 荊襄與漢中, seat: 泌陽, anchors: [湖陽, 桐柏]}
+  - {id: wudai943.shen-han, name: 申州, zhou: 荊襄與漢中, seat: 義陽}
+  - {id: wudai943.an, name: 安州, zhou: 荊襄與漢中, seat: 安陸, anchors: [雲夢, 應城]}
+  - {id: wudai943.sui, name: 隨州, zhou: 荊襄與漢中, seat: 隨, anchors: [應山]}
+  - {id: wudai943.ying-han, name: 郢州, zhou: 荊襄與漢中, seat: 長壽, anchors: [京山]}
+  - {id: wudai943.fu-han, name: 復州, zhou: 荊襄與漢中, seat: 竟陵, anchors: [監利, 沔陽]}
+  - {id: wudai943.jun, name: 均州, zhou: 荊襄與漢中, seat: 武當, anchors: [鄖鄉]}
+  - {id: wudai943.fang, name: 房州, zhou: 荊襄與漢中, seat: 房陵, anchors: [竹山]}
+  - {id: wudai943.jin-han, name: 金州, zhou: 荊襄與漢中, seat: 西城, anchors: [石泉, 洵陽]}
+  - {id: wudai943.jiangling, name: 江陵府, zhou: 荊襄與漢中, seat: 江陵, anchors: [公安, 枝江, 石首], aliases: [{name: "荊州"}]}
+  - {id: wudai943.xia-han, name: 峽州, zhou: 荊襄與漢中, seat: 夷陵, anchors: [遠安]}
+  - {id: wudai943.gui-han, name: 歸州, zhou: 荊襄與漢中, seat: 秭歸, anchors: [巴東]}
+  - {id: wudai943.jingmen, name: 荊門軍, zhou: 荊襄與漢中, seat: 當陽, aliases: [{name: "江陵北境，長期軍治"}]}
+  - {id: wudai943.e, name: 鄂州, zhou: 荊襄與漢中, seat: 江夏, anchors: [武昌, 蒲圻, 永興]}
+  - {id: wudai943.xingyuan, name: 興元府, zhou: 荊襄與漢中, seat: 南鄭, anchors: [褒城, 西], aliases: [{name: "梁州"}]}
+  - {id: wudai943.yang-han, name: 洋州, zhou: 荊襄與漢中, seat: 興道}
+  - {id: wudai943.xing-shu, name: 興州, zhou: 荊襄與漢中, seat: 順政, anchors: [長舉]}
+  # 江南
+  - {id: wudai943.xuan, name: 宣州, zhou: 江南, seat: 宣城, anchors: [當塗, 涇, 南陵]}
+  - {id: wudai943.chi, name: 池州, zhou: 江南, seat: 秋浦, anchors: [青陽, 至德]}
+  - {id: wudai943.she, name: 歙州, zhou: 江南, seat: 歙, anchors: [婺源]}
+  - {id: wudai943.hong, name: 洪州, zhou: 江南, seat: 南昌, anchors: [豐城]}
+  - {id: wudai943.jun-jiang, name: 筠州, zhou: 江南, seat: 高安, anchors: [新昌, 上高], aliases: [{name: "晚期增置"}]}
+  - {id: wudai943.jiang, name: 江州, zhou: 江南, seat: 潯陽, anchors: [彭澤, 德安]}
+  - {id: wudai943.rao, name: 饒州, zhou: 江南, seat: 鄱陽, anchors: [浮梁, 樂平]}
+  - {id: wudai943.xin-jiang, name: 信州, zhou: 江南, seat: 上饒, anchors: [弋陽, 玉山]}
+  - {id: wudai943.fu-jiang, name: 撫州, zhou: 江南, seat: 臨川, anchors: [崇仁, 南城]}
+  - {id: wudai943.ji-jiang, name: 吉州, zhou: 江南, seat: 廬陵, anchors: [吉水, 安福]}
+  - {id: wudai943.yuan-jiang, name: 袁州, zhou: 江南, seat: 宜春, anchors: [分宜, 萍鄉]}
+  - {id: wudai943.qian, name: 虔州, zhou: 江南, seat: 贛, anchors: [南康, 大庾]}
+  - {id: wudai943.su-wuyue, name: 蘇州, zhou: 江南, seat: 吳, anchors: [常熟]}
+  - {id: wudai943.xiu, name: 秀州, zhou: 江南, seat: 嘉興, anchors: [華亭, 海鹽], aliases: [{name: "吳越析蘇州"}]}
+  - {id: wudai943.hu, name: 湖州, zhou: 江南, seat: 烏程, anchors: [武康, 長城]}
+  - {id: wudai943.hang, name: 杭州, zhou: 江南, seat: 錢塘, anchors: [富陽, 鹽官], aliases: [{name: "西府"}]}
+  - {id: wudai943.yijin, name: 衣錦軍, zhou: 江南, seat: 臨安, aliases: [{name: "吳越軍治"}]}
+  - {id: wudai943.mu, name: 睦州, zhou: 江南, seat: 建德, anchors: [分水]}
+  - {id: wudai943.yue, name: 越州, zhou: 江南, seat: 山陰, anchors: [諸暨, 蕭山], aliases: [{name: "東府"}]}
+  - {id: wudai943.ming-yue, name: 明州, zhou: 江南, seat: 鄮, anchors: [奉化, 象山]}
+  - {id: wudai943.tai-yue, name: 台州, zhou: 江南, seat: 臨海, anchors: [黃巖, 天台, 寧海]}
+  - {id: wudai943.wu-yue, name: 婺州, zhou: 江南, seat: 金華, anchors: [義烏, 蘭溪, 永康]}
+  - {id: wudai943.qu-yue, name: 衢州, zhou: 江南, seat: 西安, anchors: [常山, 江山]}
+  - {id: wudai943.chu-yue, name: 處州, zhou: 江南, seat: 麗水, anchors: [松陽, 縉雲, 遂昌]}
+  - {id: wudai943.wen-yue, name: 溫州, zhou: 江南, seat: 永嘉, anchors: [樂成, 平陽, 瑞安]}
+  # 福建
+  - {id: wudai943.fu-min, name: 長樂府, zhou: 福建, seat: 閩, anchors: [長溪, 古田], aliases: [{name: "福州"}]}
+  - {id: wudai943.jian-min, name: 建州, zhou: 福建, seat: 建安, anchors: [浦城, 建陽, 邵武], aliases: [{name: "殷國都城"}]}
+  - {id: wudai943.quan, name: 泉州, zhou: 福建, seat: 晉江, anchors: [南安, 莆田]}
+  - {id: wudai943.zhang, name: 漳州, zhou: 福建, seat: 龍溪, anchors: [漳浦, 長泰], aliases: [{name: "南唐改南州"}]}
+  - {id: wudai943.ting, name: 汀州, zhou: 福建, seat: 長汀, anchors: [寧化, 上杭]}
+  - {id: wudai943.jianpu, name: 劍州, zhou: 福建, seat: 劍浦, anchors: [將樂, 沙], aliases: [{name: "南唐析建州"}]}
+  # 湖南
+  - {id: wudai943.changsha, name: 長沙府, zhou: 湖南, seat: 長沙, anchors: [衡山, 湘潭, 瀏陽], aliases: [{name: "潭州"}]}
+  - {id: wudai943.lang, name: 朗州, zhou: 湖南, seat: 武陵, anchors: [龍陽, 桃源]}
+  - {id: wudai943.li-hunan, name: 澧州, zhou: 湖南, seat: 澧陽, anchors: [安鄉, 石門]}
+  - {id: wudai943.yue-hu, name: 岳州, zhou: 湖南, seat: 巴陵, anchors: [華容, 平江]}
+  - {id: wudai943.heng-hunan, name: 衡州, zhou: 湖南, seat: 衡陽, anchors: [耒陽, 常寧]}
+  - {id: wudai943.yong, name: 永州, zhou: 湖南, seat: 零陵, anchors: [祁陽]}
+  - {id: wudai943.dao, name: 道州, zhou: 湖南, seat: 弘道, anchors: [江華, 永明]}
+  - {id: wudai943.chuan, name: 全州, zhou: 湖南, seat: 清湘, anchors: [灌陽], aliases: [{name: "後晉楚析永州"}]}
+  - {id: wudai943.shao, name: 邵州, zhou: 湖南, seat: 邵陽, anchors: [武岡]}
+  - {id: wudai943.chen-hunan, name: 辰州, zhou: 湖南, seat: 沅陵, anchors: [辰溪]}
+  - {id: wudai943.jin-hunan, name: 錦州, zhou: 湖南, seat: 盧陽}
+  - {id: wudai943.xi-hunan, name: 溪州, zhou: 湖南, seat: 大鄉}
+  - {id: wudai943.chen-south, name: 郴州, zhou: 湖南, seat: 郴, anchors: [宜章, 資興]}
+  - {id: wudai943.guiyang, name: 桂陽監, zhou: 湖南, seat: 平陽, aliases: [{name: "楚以銀場置監"}]}
+  - {id: wudai943.ye, name: 業州, zhou: 湖南, seat: 都亭}
+  - {id: wudai943.wu-hu, name: 巫州, zhou: 湖南, seat: 龍標, aliases: [{name: "南楚改敘州"}]}
+  # 蜀與黔
+  - {id: wudai943.chengdu, name: 成都府, zhou: 蜀與黔, seat: 成都, anchors: [郫, 新都, 雙流]}
+  - {id: wudai943.han-shu, name: 漢州, zhou: 蜀與黔, seat: 雒, anchors: [綿竹, 德陽]}
+  - {id: wudai943.peng, name: 彭州, zhou: 蜀與黔, seat: 九隴}
+  - {id: wudai943.guan-shu, name: 灌州, zhou: 蜀與黔, seat: 導江, aliases: [{name: "前蜀析彭、蜀州"}]}
+  - {id: wudai943.shu, name: 蜀州, zhou: 蜀與黔, seat: 晉原, anchors: [新津]}
+  - {id: wudai943.qiong-shu, name: 邛州, zhou: 蜀與黔, seat: 臨邛, anchors: [蒲江, 大邑]}
+  - {id: wudai943.mei, name: 眉州, zhou: 蜀與黔, seat: 通義, anchors: [彭山, 丹稜]}
+  - {id: wudai943.jia, name: 嘉州, zhou: 蜀與黔, seat: 龍遊, anchors: [峨眉, 犍為, 洪雅]}
+  - {id: wudai943.ya, name: 雅州, zhou: 蜀與黔, seat: 嚴道, anchors: [名山, 百丈]}
+  - {id: wudai943.li-shu, name: 黎州, zhou: 蜀與黔, seat: 漢源}
+  - {id: wudai943.mao, name: 茂州, zhou: 蜀與黔, seat: 汶山, anchors: [汶川]}
+  - {id: wudai943.wei-shu, name: 維州, zhou: 蜀與黔, seat: 薛城}
+  - {id: wudai943.zi-shu, name: 梓州, zhou: 蜀與黔, seat: 郪, anchors: [射洪, 中江]}
+  - {id: wudai943.mian, name: 綿州, zhou: 蜀與黔, seat: 巴西, anchors: [昌明, 羅江]}
+  - {id: wudai943.long-shu, name: 龍州, zhou: 蜀與黔, seat: 江油}
+  - {id: wudai943.jian-shu, name: 劍州, zhou: 蜀與黔, seat: 普安, anchors: [梓潼, 劍門]}
+  - {id: wudai943.li-north, name: 利州, zhou: 蜀與黔, seat: 綿谷, anchors: [葭萌]}
+  - {id: wudai943.ba-shu, name: 巴州, zhou: 蜀與黔, seat: 化城, anchors: [清化]}
+  - {id: wudai943.bi, name: 壁州, zhou: 蜀與黔, seat: 通江, anchors: [符陽]}
+  - {id: wudai943.ji-shu, name: 集州, zhou: 蜀與黔, seat: 難江}
+  - {id: wudai943.lang-shu, name: 閬州, zhou: 蜀與黔, seat: 閬中, anchors: [蒼溪, 西水]}
+  - {id: wudai943.guo-shu, name: 果州, zhou: 蜀與黔, seat: 南充, anchors: [相如]}
+  - {id: wudai943.peng-east, name: 蓬州, zhou: 蜀與黔, seat: 大寅}
+  - {id: wudai943.tong-shu, name: 通州, zhou: 蜀與黔, seat: 通川, anchors: [永穆, 宣漢]}
+  - {id: wudai943.qu-shu, name: 渠州, zhou: 蜀與黔, seat: 流江, anchors: [鄰水]}
+  - {id: wudai943.sui-shu, name: 遂州, zhou: 蜀與黔, seat: 方義, anchors: [青石]}
+  - {id: wudai943.pu-shu, name: 普州, zhou: 蜀與黔, seat: 安岳, anchors: [普康, 樂至]}
+  - {id: wudai943.jian-south, name: 簡州, zhou: 蜀與黔, seat: 陽安, anchors: [平泉]}
+  - {id: wudai943.ling-shu, name: 陵州, zhou: 蜀與黔, seat: 仁壽, anchors: [貴平, 井研]}
+  - {id: wudai943.zi-south, name: 資州, zhou: 蜀與黔, seat: 盤石, anchors: [內江, 資陽]}
+  - {id: wudai943.rong-shu, name: 榮州, zhou: 蜀與黔, seat: 旭川, anchors: [威遠, 應靈]}
+  - {id: wudai943.chang-shu, name: 昌州, zhou: 蜀與黔, seat: 大足, anchors: [昌元, 永川]}
+  - {id: wudai943.he-shu, name: 合州, zhou: 蜀與黔, seat: 石鏡}
+  - {id: wudai943.yu-shu, name: 渝州, zhou: 蜀與黔, seat: 巴, anchors: [江津, 南平]}
+  - {id: wudai943.lu-shu, name: 瀘州, zhou: 蜀與黔, seat: 瀘川, anchors: [江安]}
+  - {id: wudai943.rong-shu-south, name: 戎州, zhou: 蜀與黔, seat: 僰道, anchors: [南溪]}
+  - {id: wudai943.wan, name: 萬州, zhou: 蜀與黔, seat: 南浦, anchors: [武寧]}
+  - {id: wudai943.kai, name: 開州, zhou: 蜀與黔, seat: 盛山, anchors: [新浦]}
+  - {id: wudai943.kui, name: 夔州, zhou: 蜀與黔, seat: 奉節, anchors: [巫山, 雲安]}
+  - {id: wudai943.zhong, name: 忠州, zhou: 蜀與黔, seat: 臨江, anchors: [豐都, 墊江]}
+  - {id: wudai943.fu-shu, name: 涪州, zhou: 蜀與黔, seat: 涪陵, anchors: [樂溫, 武龍]}
+  - {id: wudai943.qian-shu, name: 黔州, zhou: 蜀與黔, seat: 彭水, anchors: [黔江]}
+  - {id: wudai943.shi-shu, name: 施州, zhou: 蜀與黔, seat: 清江, anchors: [建始]}
+  - {id: wudai943.bo-shu, name: 播州, zhou: 蜀與黔, seat: 遵義}
+  - {id: wudai943.yin-shu, name: 殷州, zhou: 蜀與黔, seat: 歸順}
+  # 嶺南與桂邕
+  - {id: wudai943.guang-south, name: 興王府, zhou: 嶺南與桂邕, seat: 番禺, anchors: [南海, 增城, 東莞, 新會], aliases: [{name: "廣州"}]}
+  - {id: wudai943.shao-south, name: 韶州, zhou: 嶺南與桂邕, seat: 曲江, anchors: [始興, 翁源]}
+  - {id: wudai943.ying-south, name: 英州, zhou: 嶺南與桂邕, seat: 英德, aliases: [{name: "南漢析廣州"}]}
+  - {id: wudai943.xun, name: 循州, zhou: 嶺南與桂邕, seat: 龍川, anchors: [河源, 興寧]}
+  - {id: wudai943.zhen-east, name: 禎州, zhou: 嶺南與桂邕, seat: 歸善, anchors: [博羅, 海豐], aliases: [{name: "原循州舊治"}]}
+  - {id: wudai943.chao, name: 潮州, zhou: 嶺南與桂邕, seat: 海陽, anchors: [潮陽]}
+  - {id: wudai943.qichang, name: 齊昌府, zhou: 嶺南與桂邕, seat: 齊昌}
+  - {id: wudai943.jing-south, name: 敬州, zhou: 嶺南與桂邕, seat: 程鄉城, aliases: [{name: "南漢末置，程鄉地望另取治所"}]}
+  - {id: wudai943.duan, name: 端州, zhou: 嶺南與桂邕, seat: 高要, anchors: [四會]}
+  - {id: wudai943.xin-lingnan, name: 新州, zhou: 嶺南與桂邕, seat: 新興}
+  - {id: wudai943.kang, name: 康州, zhou: 嶺南與桂邕, seat: 端溪, anchors: [晉康]}
+  - {id: wudai943.long-south, name: 瀧州, zhou: 嶺南與桂邕, seat: 瀧水}
+  - {id: wudai943.feng-lingnan, name: 封州, zhou: 嶺南與桂邕, seat: 封川, anchors: [開建]}
+  - {id: wudai943.chun, name: 春州, zhou: 嶺南與桂邕, seat: 陽春}
+  - {id: wudai943.qin-lingnan, name: 勤州, zhou: 嶺南與桂邕, seat: 銅陵}
+  - {id: wudai943.en, name: 恩州, zhou: 嶺南與桂邕, seat: 恩平, anchors: [陽江]}
+  - {id: wudai943.gao, name: 高州, zhou: 嶺南與桂邕, seat: 良德, anchors: [電白]}
+  - {id: wudai943.pan, name: 潘州, zhou: 嶺南與桂邕, seat: 茂名}
+  - {id: wudai943.bian, name: 辯州, zhou: 嶺南與桂邕, seat: 石龍}
+  - {id: wudai943.luo-south, name: 羅州, zhou: 嶺南與桂邕, seat: 石城, anchors: [吳川]}
+  - {id: wudai943.lei, name: 雷州, zhou: 嶺南與桂邕, seat: 海康, anchors: [徐聞, 遂溪]}
+  - {id: wudai943.lian-south, name: 廉州, zhou: 嶺南與桂邕, seat: 合浦}
+  - {id: wudai943.chang-le, name: 常樂州, zhou: 嶺南與桂邕, seat: 常樂}
+  - {id: wudai943.ya-hainan, name: 崖州, zhou: 嶺南與桂邕, seat: 舍城}
+  - {id: wudai943.qiong-hainan, name: 瓊州, zhou: 嶺南與桂邕, seat: 瓊山, anchors: [文昌]}
+  - {id: wudai943.dan-south, name: 儋州, zhou: 嶺南與桂邕, seat: 義倫, anchors: [昌化]}
+  - {id: wudai943.wanan, name: 萬安州, zhou: 嶺南與桂邕, seat: 萬安}
+  - {id: wudai943.zhen-hainan, name: 振州, zhou: 嶺南與桂邕, seat: 寧遠}
+  - {id: wudai943.wu-south, name: 梧州, zhou: 嶺南與桂邕, seat: 蒼梧}
+  - {id: wudai943.teng, name: 藤州, zhou: 嶺南與桂邕, seat: 鐔津, anchors: [感義]}
+  - {id: wudai943.he-south, name: 賀州, zhou: 嶺南與桂邕, seat: 臨賀, anchors: [桂嶺, 封陽]}
+  - {id: wudai943.gui-south, name: 桂州, zhou: 嶺南與桂邕, seat: 臨桂, anchors: [興安, 荔浦, 陽朔]}
+  - {id: wudai943.zhao-south, name: 昭州, zhou: 嶺南與桂邕, seat: 平樂}
+  - {id: wudai943.meng, name: 蒙州, zhou: 嶺南與桂邕, seat: 立山}
+  - {id: wudai943.fu-gui, name: 富州, zhou: 嶺南與桂邕, seat: 龍平}
+  - {id: wudai943.liu-south, name: 柳州, zhou: 嶺南與桂邕, seat: 馬平, anchors: [龍城]}
+  - {id: wudai943.xiang-south, name: 象州, zhou: 嶺南與桂邕, seat: 陽壽, anchors: [武化]}
+  - {id: wudai943.rong-gui, name: 融州, zhou: 嶺南與桂邕, seat: 融水}
+  - {id: wudai943.yi-gui, name: 宜州, zhou: 嶺南與桂邕, seat: 龍水}
+  - {id: wudai943.yan-gui, name: 嚴州, zhou: 嶺南與桂邕, seat: 來賓}
+  - {id: wudai943.gui-xun, name: 貴州, zhou: 嶺南與桂邕, seat: 鬱林}
+  - {id: wudai943.gong, name: 龔州, zhou: 嶺南與桂邕, seat: 平南}
+  - {id: wudai943.xun-gui, name: 潯州, zhou: 嶺南與桂邕, seat: 桂平}
+  - {id: wudai943.yong-south, name: 邕州, zhou: 嶺南與桂邕, seat: 宣化, anchors: [武緣, 晉興]}
+  - {id: wudai943.cheng-gui, name: 澄州, zhou: 嶺南與桂邕, seat: 上林, anchors: [無虞]}
+  - {id: wudai943.bin-gui, name: 賓州, zhou: 嶺南與桂邕, seat: 領方}
+  - {id: wudai943.heng-south, name: 橫州, zhou: 嶺南與桂邕, seat: 寧浦}
+  - {id: wudai943.luan, name: 巒州, zhou: 嶺南與桂邕, seat: 武羅}
+  - {id: wudai943.qin-coast, name: 欽州, zhou: 嶺南與桂邕, seat: 欽江, anchors: [保京]}
+  - {id: wudai943.rong-yulin, name: 容州, zhou: 嶺南與桂邕, seat: 普寧}
+  - {id: wudai943.yu-lin, name: 鬱林州, zhou: 嶺南與桂邕, seat: 石南}
+  - {id: wudai943.bai, name: 白州, zhou: 嶺南與桂邕, seat: 博白}
+  - {id: wudai943.lao, name: 牢州, zhou: 嶺南與桂邕, seat: 南流}
+  - {id: wudai943.xiu-yulin, name: 繡州, zhou: 嶺南與桂邕, seat: 常林}
+  - {id: wudai943.yi-south, name: 義州, zhou: 嶺南與桂邕, seat: 岑溪}
+  - {id: wudai943.dou, name: 竇州, zhou: 嶺南與桂邕, seat: 信義}
+  - {id: wudai943.lian-kuang, name: 連州, zhou: 嶺南與桂邕, seat: 桂陽}
+  # 西北
+  - {id: wudai943.ling, name: 靈州, zhou: 西北, seat: 回樂, anchors: [靈武, 懷遠]}
+  - {id: wudai943.yan-north, name: 鹽州, zhou: 西北, seat: 五原}
+  - {id: wudai943.xia, name: 夏州, zhou: 西北, seat: 朔方}
+  - {id: wudai943.you-ordos, name: 宥州, zhou: 西北, seat: 長澤}
+  - {id: wudai943.yin, name: 銀州, zhou: 西北, seat: 儒林}
+  - {id: wudai943.sui-north, name: 綏州, zhou: 西北, seat: 龍泉, anchors: [延福]}
+  - {id: wudai943.liang, name: 涼州, zhou: 西北, seat: 姑臧}
+  - {id: wudai943.gan, name: 甘州, zhou: 西北, seat: 張掖}
+  - {id: wudai943.su-hex, name: 肅州, zhou: 西北, seat: 酒泉}
+  - {id: wudai943.gua, name: 瓜州, zhou: 西北, seat: 晉昌}
+  - {id: wudai943.sha, name: 沙州, zhou: 西北, seat: 敦煌}
+  - {id: wudai943.lan-west, name: 蘭州, zhou: 西北, seat: 五泉}
+  - {id: wudai943.he-west, name: 河州, zhou: 西北, seat: 枹罕}
+  - {id: wudai943.shan-west, name: 鄯州, zhou: 西北, seat: 湟水}
+  - {id: wudai943.tao-west, name: 洮州, zhou: 西北, seat: 臨潭}
+  - {id: wudai943.min-west, name: 岷州, zhou: 西北, seat: 溢樂}
+  # 邊疆
+  - {id: wudai943.liao-core, name: 西拉木倫河流域, zhou: 邊疆, seat: 臨潢府, anchors: [地喇山, 祖州], frontier: true, aliases: [{name: "契丹核心"}]}
+  - {id: wudai943.liao-south, name: 遼西走廊, zhou: 邊疆, seat: 北平府, anchors: [錦州], frontier: true, aliases: [{name: "唐末遼西營、平州以北"}]}
+  - {id: wudai943.liao-east, name: 遼東半島與遼河, zhou: 邊疆, seat: 遼陽府, anchors: [安市城, 蘇州], frontier: true, aliases: [{name: "渤海以西、漢人州縣與契丹控制過渡"}]}
+  - {id: wudai943.balhae-south, name: 鴨綠江中游, zhou: 邊疆, seat: 國內城, anchors: [神州], frontier: true, aliases: [{name: "渤海西京鴨綠府一帶"}]}
+  - {id: wudai943.balhae-upper, name: 渤海上京, zhou: 邊疆, seat: 龍泉府, anchors: [中京顯德府, 鐵利府], frontier: true, aliases: [{name: "渤海上京及腹地"}]}
+  - {id: wudai943.balhae-east, name: 東牟山至東海, zhou: 邊疆, seat: 東牟山, anchors: [東京龍原府], frontier: true, aliases: [{name: "渤海東京一帶"}]}
+  - {id: wudai943.gaeseong, name: 松嶽與平壤, zhou: 邊疆, seat: 松嶽, anchors: [平壤], frontier: true, aliases: [{name: "後高句麗、高麗"}]}
+  - {id: wudai943.cheorwon, name: 鐵圓與漢江, zhou: 邊疆, seat: 鐵圓, anchors: [漢陽], frontier: true, aliases: [{name: "後高句麗前期都城"}]}
+  - {id: wudai943.jeonju, name: 完山與錦江, zhou: 邊疆, seat: 完山, anchors: [熊津, 泗沘], frontier: true, aliases: [{name: "後百濟"}]}
+  - {id: wudai943.gyeongju, name: 新羅王京與洛東江, zhou: 邊疆, seat: 金城, anchors: [達句伐], frontier: true, aliases: [{name: "新羅"}]}
+  - {id: wudai943.kocho, name: 西州與北庭, zhou: 邊疆, seat: 高昌, anchors: [交河, 北庭, 伊州], frontier: true, aliases: [{name: "西州回鶻與伊州"}]}
+  - {id: wudai943.kucha, name: 龜茲與焉耆, zhou: 邊疆, seat: 龜茲, anchors: [焉耆], frontier: true, aliases: [{name: "西州回鶻勢力向塔里木盆地東北延伸"}]}
+  - {id: wudai943.khotan, name: 于闐綠洲, zhou: 邊疆, seat: 于闐, anchors: [媲摩], frontier: true, aliases: [{name: "于闐"}]}
+  - {id: wudai943.kashgar, name: 疏勒綠洲, zhou: 邊疆, seat: 疏勒, frontier: true, aliases: [{name: "喀喇汗王朝東部"}]}
+  - {id: wudai943.talas, name: 怛羅斯與楚河, zhou: 邊疆, seat: 怛羅斯, anchors: [碎葉], frontier: true, aliases: [{name: "河中至七河的政權過渡"}]}
+  - {id: wudai943.tubo, name: 衛藏, zhou: 邊疆, seat: 邏些, anchors: [桑耶, 日喀則], frontier: true, aliases: [{name: "吐蕃諸部"}]}
+  - {id: wudai943.kokonor, name: 青海湖與河源, zhou: 邊疆, seat: 青海湖西, anchors: [大非川, 黃河九曲], frontier: true, aliases: [{name: "吐蕃諸部"}]}
+  - {id: wudai943.dali, name: 洱海與劍川, zhou: 邊疆, seat: 陽苴咩城, anchors: [太和城, 劍川城], frontier: true, aliases: [{name: "大長和、大天興、大義寧、大理"}]}
+  - {id: wudai943.kunming, name: 滇池與通海, zhou: 邊疆, seat: 善闡府, anchors: [通海城, 易門], frontier: true, aliases: [{name: "大理東部"}]}
+  - {id: wudai943.yao-yun, name: 姚州與弄棟, zhou: 邊疆, seat: 姚府, anchors: [弄棟城], frontier: true, aliases: [{name: "大理北部"}]}
+  - {id: wudai943.yongchang, name: 永昌與騰衝, zhou: 邊疆, seat: 永昌城, anchors: [騰衝城], frontier: true, aliases: [{name: "大理西部"}]}
+  - {id: wudai943.yinsheng, name: 銀生與開南, zhou: 邊疆, seat: 銀生城, anchors: [威楚, 開南], frontier: true, aliases: [{name: "大理南部"}]}
+  - {id: wudai943.jianchang, name: 建昌府, zhou: 邊疆, seat: 建昌城, anchors: [會川城], frontier: true, aliases: [{name: "大理東北"}]}
+  - {id: wudai943.luocheng, name: 交州（螺城）, zhou: 邊疆, seat: 螺城, anchors: [大羅城, 白藤江口], frontier: true, aliases: [{name: "靜海軍、吳朝"}]}
+  - {id: wudai943.feng-viet, name: 峰州, zhou: 邊疆, seat: 嘉寧, anchors: [紅河中游], frontier: true, aliases: [{name: "靜海軍"}]}
+  - {id: wudai943.ai-viet, name: 愛州, zhou: 邊疆, seat: 九真, anchors: [長州], frontier: true, aliases: [{name: "靜海軍"}]}
+  - {id: wudai943.huan-viet, name: 驩州, zhou: 邊疆, seat: 九德, anchors: [演州], frontier: true, aliases: [{name: "靜海軍"}]}
+  - {id: wudai943.cham, name: 占城北境, zhou: 邊疆, seat: 占不牢, anchors: [茶蕎], frontier: true, aliases: [{name: "唐末環王、五代占城"}]}

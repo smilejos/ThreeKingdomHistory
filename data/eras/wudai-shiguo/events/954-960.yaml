@@ -1,0 +1,334 @@
+events:
+  - id: cn.954-gaoping
+    type: battle
+    title: "高平之戰，後周擊退北漢"
+    start: "954-03"
+    place: cn.gaoping-wudai
+    importance: 1
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "趙匡胤"]}
+      - {polity: cn.bei-han, leaders: ["劉崇"], team: 1}
+      - {polity: cn.liao, leaders: ["耶律敵祿"], team: 1}
+    winner: cn.hou-zhou
+    kid: "北漢借遼兵南下，後周軍在高平遇上他們。有些周軍先退走，柴榮和趙匡胤等重整隊伍，打退北漢。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.yanchang-fank, cn.heyang-wudai, cn.tianjing-pass-wudai, cn.zezhou-wudai, cn.gaoping-wudai]}
+      - {polity: cn.bei-han, kind: march, path: [cn.jinyang-palace, cn.qinyuan-wudai, cn.luzhou-wudai, cn.gaoping-wudai]}
+    sources: ["資治通鑑·卷291", "舊五代史·周世宗紀"]
+    status: draft
+
+  - id: cn.954-feng-dao-death
+    type: death
+    title: "馮道病逝"
+    start: "954-04"
+    place: cn.yanchang-fank
+    importance: 3
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["馮道"]}
+    kid: "馮道當過好幾個朝代的大臣。他參與推動雕版印經書，到了後周仍在朝中任職。"
+    sources: ["資治通鑑·卷291", "舊五代史·馮道傳"]
+    status: draft
+
+  - id: cn.954-taiyuan
+    type: siege
+    title: "柴榮進圍太原後撤兵"
+    start: "954-05"
+    end: "954-06"
+    place: cn.jinyang-palace
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.bei-han, leaders: ["劉崇"], team: 1}
+      - {polity: cn.liao, team: 1}
+    winner: cn.bei-han
+    kid: "高平之戰後，後周趁勝來到太原。北漢守住城，後周又遇上雨天與補給困難，只得南撤。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.gaoping-wudai, cn.luzhou-wudai, cn.qinyuan-wudai, cn.jinyang-palace]}
+    sources: ["資治通鑑·卷292"]
+    status: draft
+
+  - id: cn.955-four-prefectures
+    type: battle
+    title: "後周取後蜀秦、鳳、階、成四州"
+    start: "955-05"
+    end: "955-10"
+    place: cn.fengzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["王景", "韓通"]}
+      - {polity: cn.hou-shu, leaders: ["孟昶"]}
+    winner: cn.hou-zhou
+    kid: "後周從鳳翔出兵，沿秦嶺的谷道攻取四州。後蜀失去北邊幾處據點。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.fengxiang-city, cn.dasanguan-wudai, cn.fengzhou-wudai]}
+      - {polity: cn.hou-zhou, kind: march, path: [cn.longzhou-guan-wudai, cn.qingshui-wudai, cn.shanggui]}
+    sources: ["資治通鑑·卷292"]
+    status: draft
+
+  - id: cn.955-huainan
+    type: siege
+    title: "後周三征淮南，取得江北諸州"
+    start: "955-11"
+    end: "958-03"
+    place: cn.shouchun
+    importance: 1
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.nan-tang, leaders: ["李璟"]}
+    winner: cn.hou-zhou
+    kid: "後周多次渡淮出兵。打了兩年多，南唐交出長江以北的十四個州，雙方以長江劃界。"
+    detail: "顯德二年十一月部署並圍壽州，主戰在顯德三至五年（956–958）。《通鑑》記得州十四、縣六十。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.yanchang-fank, cn.caizhou-wudai, cn.yingkou, cn.xiacai-wudai, cn.shouchun], start: "955-11", end: "955-12"}
+      - {polity: cn.hou-zhou, kind: naval, path: [cn.sizhou-wudai, cn.hongze-wudai, cn.qingkou-wudai, cn.shanyang-canal], start: "957-12", end: "958-01"}
+    sources: ["資治通鑑·卷292", "資治通鑑·卷293、294", "舊五代史·周世宗紀"]
+    status: draft
+
+  - id: cn.956-goryeo-reform
+    type: politics
+    title: "高麗光宗命人查驗奴婢身分"
+    start: "~956-01"
+    place: cn.gaeseong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王昭"]}
+    kid: "有些人在戰亂中被迫成為奴婢。高麗國王下令查清這些人的身分，讓一部分人恢復自由。"
+    sources: ["高麗史·光宗世家", "高麗史節要·卷二"]
+    status: draft
+
+  - id: cn.956-li-yu-huainan
+    type: politics
+    title: "李從嘉受命巡撫淮上"
+    start: "~956-01"
+    place: cn.jinling-wudai
+    importance: 3
+    sides:
+      - {polity: cn.nan-tang, leaders: ["李從嘉"]}
+    kid: "南唐和後周在淮河一帶交戰時，李璟的兒子李從嘉受命前往當地。他後來改名李煜，也留下了許多詞。"
+    detail: "馬令記「淮上兵起」後受命，月日未載。"
+    sources: ["馬令南唐書·卷5 後主書"]
+    status: draft
+
+  - id: cn.956-chuzhou
+    type: battle
+    title: "趙匡胤在清流關打敗南唐軍"
+    start: "956-02"
+    place: cn.qingliu-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["趙匡胤"]}
+      - {polity: cn.nan-tang, leaders: ["皇甫暉", "姚鳳"]}
+    winner: cn.hou-zhou
+    kid: "南唐軍退向滁州。趙匡胤帶兵越過清流關，追到滁州城，取得這座城池。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.zhongli, cn.qingliu-wudai, cn.chuzhou-huainan-wudai]}
+    sources: ["資治通鑑·卷292", "資治通鑑·卷293"]
+    status: draft
+
+  - id: cn.956-yangzhou
+    type: battle
+    title: "韓令坤進入揚州"
+    start: "956-02"
+    end: "956-03"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["韓令坤"]}
+      - {polity: cn.nan-tang, leaders: ["賈崇"]}
+    winner: cn.hou-zhou
+    kid: "韓令坤從滁州方向進揚州。守城的南唐軍撤走，後周短暫掌握揚州和附近城鎮。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.chuzhou-huainan-wudai, cn.tianchang-wudai, cn.guangling-city]}
+    sources: ["資治通鑑·卷292"]
+    status: draft
+
+  - id: cn.956-zhou-xingfeng
+    type: succession
+    title: "周行逢接掌湖南"
+    start: "956-02"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.zhou-xingfeng, leaders: ["周行逢", "潘叔嗣", "王逵"]}
+    kid: "王逵被潘叔嗣殺害，湖南軍中再起衝突。周行逢掌握軍隊，接手治理湖南。"
+    sources: ["資治通鑑·卷292"]
+    status: draft
+
+  - id: cn.956-zhou-withdraws
+    type: politics
+    title: "後周收縮淮南守備"
+    start: "956-07"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou}
+      - {polity: cn.nan-tang, leaders: ["李璟"]}
+    kid: "後周大軍北返後，一些守軍離開江北城池。南唐趁機收回揚州等地。"
+    sources: ["資治通鑑·卷293"]
+    status: draft
+
+  - id: cn.957-shouzhou
+    type: siege
+    title: "後周攻下壽州"
+    start: "957-03"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.nan-tang, leaders: ["劉仁贍"]}
+    winner: cn.hou-zhou
+    kid: "壽州被圍很久，守將劉仁贍病重。城中將領交出城池，後周打開了淮河交通。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.xiacai-wudai, cn.shouchun]}
+      - {polity: cn.nan-tang, kind: naval, path: [cn.zhongli, cn.yingkou, cn.xiacai-wudai]}
+    sources: ["資治通鑑·卷293"]
+    status: draft
+
+  - id: cn.957-sihao
+    type: battle
+    title: "泗州投降，後周水陸並進"
+    start: "957-12"
+    place: cn.sizhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "趙匡胤"]}
+      - {polity: cn.nan-tang, leaders: ["范再遇"]}
+    winner: cn.hou-zhou
+    kid: "泗州守將投降後，後周軍從淮河兩岸和水上同時前進，追趕南唐船隊。"
+    routes:
+      - {polity: cn.hou-zhou, kind: naval, path: [cn.sizhou-wudai, cn.hongze-wudai, cn.qingkou-wudai]}
+    sources: ["資治通鑑·卷293"]
+    status: draft
+
+  - id: cn.958-chu-hai
+    type: siege
+    title: "後周取得楚州、海州"
+    start: "958-01"
+    place: cn.shanyang-canal
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.nan-tang, leaders: ["張彥卿"]}
+    winner: cn.hou-zhou
+    kid: "後周軍攻進淮河下游的楚州，海州也交給了後周。"
+    routes:
+      - {polity: cn.hou-zhou, kind: naval, path: [cn.qingkou-wudai, cn.shanyang-canal]}
+      - {polity: cn.hou-zhou, kind: march, path: [cn.shanyang-canal, cn.haizhou-wudai]}
+    sources: ["資治通鑑·卷294"]
+    status: draft
+
+  - id: cn.958-goryeo-exams
+    type: story
+    title: "高麗開始用科舉選人"
+    start: "~958-01"
+    place: cn.gaeseong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王昭", "雙冀"]}
+    kid: "高麗採用雙冀的建議，辦考試選官。會寫文章、懂經書的人多了一條入仕的路。"
+    sources: ["高麗史·光宗世家", "高麗史·選舉志"]
+    status: draft
+
+  - id: cn.958-yangzhou
+    type: battle
+    title: "後周再入揚州，進至江邊"
+    start: "958-02"
+    end: "958-03"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.nan-tang, leaders: ["李璟"]}
+    winner: cn.hou-zhou
+    kid: "後周沿運河向南，再次取得揚州，軍隊抵達長江北岸。金陵隔江相望。"
+    routes:
+      - {polity: cn.hou-zhou, kind: naval, path: [cn.shanyang-canal, cn.gaoyou-sui, cn.guangling-city, cn.yingluan-wudai]}
+    sources: ["資治通鑑·卷294"]
+    status: draft
+
+  - id: cn.958-huainan-peace
+    type: surrender
+    title: "南唐獻出江北最後四州"
+    start: "958-03"
+    place: cn.yingluan-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.nan-tang, leaders: ["李璟", "陳覺"]}
+    kid: "南唐使者過江求和，把廬、舒、蘄、黃四州交給後周。江北十四州至此全部易手。"
+    detail: "南唐去帝號，改稱國主，後用後周年號。"
+    sources: ["資治通鑑·卷294"]
+    status: draft
+
+  - id: cn.959-canals
+    type: politics
+    title: "後周整修汴水等運糧水道"
+    start: "959-02"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "王樸"]}
+    kid: "後周疏通好幾條河渠。船可以把糧食從不同地方運到開封。"
+    sources: ["資治通鑑·卷294"]
+    status: draft
+
+  - id: cn.959-northern-expedition
+    type: battle
+    title: "周世宗北伐，取關南三州三關"
+    start: "959-03"
+    end: "959-05"
+    place: cn.ba-wudai
+    importance: 1
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "趙匡胤", "韓通"]}
+      - {polity: cn.liao, leaders: ["耶律璟"]}
+    winner: cn.hou-zhou
+    kid: "柴榮帶兵沿水道北上。寧州、莫州、瀛州和三道關口先後歸後周。他病了，軍隊停在幽州南邊。"
+    detail: "三關通常指瓦橋、益津、淤口。淤口作霸州格屬點。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.yanchang-fank, cn.hua-wudai, cn.weizhou-tang, cn.cangzhou-tang, cn.qianning-wudai], start: "959-03", end: "959-04"}
+      - {polity: cn.hou-zhou, kind: naval, path: [cn.qianning-wudai, cn.duliu-wudai, cn.ba-wudai], start: "959-04", end: "959-04"}
+      - {polity: cn.hou-zhou, kind: march, path: [cn.ba-wudai, cn.waqiao-wudai, cn.mozhou-wudai, cn.yingzhou-hebei-wudai], start: "959-04", end: "959-05"}
+    sources: ["資治通鑑·卷294", "舊五代史·周世宗紀", "遼史·穆宗本紀"]
+    status: draft
+
+  - id: cn.959-yingzhou
+    type: surrender
+    title: "瀛州降周，瓦橋、益津升州"
+    start: "959-05"
+    place: cn.waqiao-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮"]}
+      - {polity: cn.liao, leaders: ["高彥暉"]}
+    kid: "瀛州守將投降，後周把瓦橋關改為雄州、益津關改為霸州，留下守軍。"
+    detail: "《通鑑》網路轉錄的「正月乙巳朔」應對此段五月。"
+    sources: ["資治通鑑·卷294"]
+    status: draft
+
+  - id: cn.959-chai-rong-death
+    type: succession
+    title: "柴宗訓繼承後周"
+    start: "959-06"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "柴宗訓"]}
+    kid: "柴榮從北方回來後病逝，由年幼的柴宗訓接手。"
+    sources: ["資治通鑑·卷294", "舊五代史·周恭帝紀"]
+    status: draft
+
+  - id: cn.960-chenqiao
+    type: founding
+    title: "陳橋兵變，趙匡胤建立宋"
+    start: "960-01"
+    place: cn.chenqiao-wudai
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["趙匡胤"]}
+      - {polity: cn.hou-zhou, leaders: ["柴宗訓"]}
+    kid: "趙匡胤帶兵經過陳橋時，被軍士推舉為皇帝。他回到開封，接過後周的地盤，建立宋。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.chenqiao-wudai, cn.yanchang-fank]}
+    sources: ["宋史·卷1 太祖本紀", "續資治通鑑長編·卷1"]
+    status: draft

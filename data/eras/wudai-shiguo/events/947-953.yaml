@@ -1,0 +1,307 @@
+events:
+  - id: cn.947-liao-kaifeng
+    type: surrender
+    title: "契丹入汴州，後晉結束"
+    start: "947-01"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["石重貴"]}
+    winner: cn.liao
+    kid: "耶律德光帶契丹軍進入汴州。後晉皇帝石重貴投降，後晉結束。"
+    detail: "後晉兵敗在開運三年十二月；契丹主正月入汴，二月改國號。"
+    routes:
+      - {polity: cn.liao, kind: march, path: [cn.zhending, cn.weizhou-tang, cn.liyang-ford, cn.hua-wudai, cn.yanchang-fank]}
+    sources: ["資治通鑑·卷286", "遼史·太宗本紀"]
+    status: draft
+
+  - id: cn.947-shu-four-prefectures
+    type: surrender
+    title: "秦州等地轉歸後蜀"
+    start: "947-01"
+    place: cn.shanggui
+    importance: 2
+    sides:
+      - {polity: cn.hou-shu, leaders: ["孟昶", "何重建"]}
+    kid: "中原新舊政權交替時，何重建把秦、成、階三州交給後蜀。後蜀接著派兵取鳳州。"
+    sources: ["資治通鑑·卷286", "資治通鑑·卷287"]
+    status: draft
+
+  - id: cn.947-great-liao
+    type: politics
+    title: "耶律德光在汴州改國號為遼"
+    start: "947-02"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+    kid: "耶律德光在後晉皇宮接受百官朝賀，國號改為大遼。"
+    detail: "《通鑑》早前會同改元時也有稱大遼之文。本稿循太宗汴京大同元年條作正式改號。"
+    sources: ["資治通鑑·卷286", "遼史·太宗本紀"]
+    status: draft
+
+  - id: cn.947-later-han
+    type: founding
+    title: "劉知遠在太原建立後漢"
+    start: "947-02"
+    place: cn.jinyang-palace
+    importance: 1
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["劉知遠"]}
+    kid: "後晉結束後，劉知遠在太原稱帝，沿用天福年號。後來他進入汴州，國號為漢。"
+    detail: "當月稱帝時未改國號，六月進汴後才定國號為漢。採用通行的建政起算月。"
+    sources: ["資治通鑑·卷286", "舊五代史·漢高祖紀"]
+    status: draft
+
+  - id: cn.947-fuzhou-relief
+    type: battle
+    title: "吳越援軍進入福州"
+    start: "947-03"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.qian-liu, leaders: ["余安"], team: 1}
+      - {polity: cn.local, leaders: ["李仁達"], team: 1}
+      - {polity: cn.nan-tang, leaders: ["馮延魯"]}
+    winner: cn.qian-liu
+    kid: "南唐軍攻打福州，吳越軍從海路來幫守城的人。南唐軍撤退後，吳越在福州站穩腳步。"
+    routes:
+      - {polity: cn.qian-liu, kind: naval, path: [cn.wenzhou-wudai, cn.minjiang-mouth-wudai, cn.fuzhou-tang]}
+      - {polity: cn.nan-tang, kind: march, path: [cn.jianzhou-wudai, cn.jianpu-wudai, cn.fuzhou-tang]}
+    sources: ["資治通鑑·卷286"]
+    status: draft
+
+  - id: cn.947-deguang-death
+    type: death
+    title: "耶律德光北返途中病逝"
+    start: "947-04"
+    place: cn.luancheng-wudai
+    importance: 2
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+    kid: "遼軍從汴州北返，耶律德光途中病逝。遼軍後來推舉耶律阮接掌。"
+    routes:
+      - {polity: cn.liao, kind: march, path: [cn.yanchang-fank, cn.hua-wudai, cn.liyang-ford, cn.weizhou-tang, cn.luancheng-wudai]}
+    sources: ["資治通鑑·卷286", "遼史·太宗本紀"]
+    status: draft
+
+  - id: cn.947-central-plains
+    type: migration
+    title: "劉知遠自太原進入中原"
+    start: "947-05"
+    end: "947-06"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["劉知遠"]}
+    kid: "遼軍北撤後，劉知遠由太原南下。各地陸續歸附，六月他進入汴州。"
+    routes:
+      - {polity: cn.hou-han-wudai, kind: migration, path: [cn.jinyang-palace, cn.hezhong-wudai, cn.pubanjin, cn.shanzhou-tang, cn.dongdu, cn.yanchang-fank]}
+    sources: ["資治通鑑·卷287", "舊五代史·漢高祖紀"]
+    status: draft
+
+  - id: cn.947-ye-siege
+    type: siege
+    title: "後漢圍住杜重威的鄴都"
+    start: "947-06"
+    end: "947-11"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["高行周"]}
+      - {polity: cn.du-chongwei, leaders: ["杜重威"]}
+    winner: cn.hou-han-wudai
+    kid: "杜重威關城抵抗後漢。圍城多月後，他讓軍隊放下武器，交出鄴都。"
+    routes:
+      - {polity: cn.hou-han-wudai, kind: march, path: [cn.yanchang-fank, cn.hua-wudai, cn.liyang-ford, cn.weizhou-tang]}
+    sources: ["資治通鑑·卷287"]
+    status: draft
+
+  - id: cn.947-hengzhou
+    type: battle
+    title: "真定守軍驅逐遼軍"
+    start: "947-07"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["李榮", "白再榮"]}
+      - {polity: cn.liao, leaders: ["麻答"]}
+    winner: cn.hou-han-wudai
+    kid: "留守真定的遼軍準備帶糧北撤。城內士兵起而抵抗，最後將城交給後漢。"
+    routes:
+      - {polity: cn.hou-han-wudai, kind: raid, path: [cn.zhending, cn.zhongdu-bridge-wudai]}
+      - {polity: cn.liao, kind: retreat, path: [cn.zhending, cn.jizhou-wudai]}
+    sources: ["資治通鑑·卷287"]
+    status: draft
+
+  - id: cn.948-three-revolts
+    type: politics
+    title: "河中、永興與鳳翔起兵抗漢"
+    start: "948-04"
+    place: cn.hezhong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-shouzhen, leaders: ["李守貞"]}
+      - {polity: cn.hou-han-wudai, leaders: ["郭威"]}
+    kid: "後漢立了新皇帝不久，河中、永興和鳳翔的幾位將領先後起兵，朝廷派郭威等出兵。"
+    sources: ["資治通鑑·卷288"]
+    status: draft
+
+  - id: cn.949-hezhong
+    type: siege
+    title: "郭威攻克河中"
+    start: "949-07"
+    place: cn.hezhong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["郭威"]}
+      - {polity: cn.li-shouzhen, leaders: ["李守貞"]}
+    winner: cn.hou-han-wudai
+    kid: "郭威率軍包圍河中，多次勸城中軍士投降。守軍糧盡，朝廷接回河中。"
+    routes:
+      - {polity: cn.hou-han-wudai, kind: march, path: [cn.shanzhou-tang, cn.pubanjin, cn.hezhong-wudai]}
+    sources: ["資治通鑑·卷288"]
+    status: draft
+
+  - id: cn.949-qingyuan
+    type: politics
+    title: "南唐設清源軍"
+    start: "~949-12"
+    place: cn.quanzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.qingyuan, leaders: ["留從效"]}
+      - {polity: cn.nan-tang, leaders: ["李璟"]}
+    kid: "南唐讓留從效當清源軍節度使。他在泉州和漳州已有自己的軍隊，這份任命承認了他的地位。"
+    sources: ["資治通鑑·卷288", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.950-guo-enters
+    type: battle
+    title: "郭威自鄴都進攻汴州，後漢隱帝死"
+    start: "950-11"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-han-wudai, leaders: ["郭威", "劉承祐"]}
+    kid: "後漢皇帝與郭威起了衝突。郭威從鄴都出兵，皇帝在軍亂中死去。"
+    routes:
+      - {polity: cn.hou-han-wudai, kind: march, path: [cn.weizhou-tang, cn.liyang-ford, cn.hua-wudai, cn.yanchang-fank]}
+    sources: ["資治通鑑·卷289"]
+    status: draft
+
+  - id: cn.950-machu-crisis
+    type: battle
+    title: "馬希萼從朗州攻入長沙"
+    start: "950-12"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.ma-yin, leaders: ["馬希萼", "馬希廣"]}
+    winner: cn.ma-yin
+    kid: "楚王馬希廣與哥哥馬希萼爭位。馬希萼帶兵攻入長沙，接掌楚國。"
+    routes:
+      - {polity: cn.ma-yin, kind: naval, path: [cn.langzhou-tang, cn.dongting-wudai, cn.yuezhou-wudai, cn.linxiang]}
+    sources: ["資治通鑑·卷289", "資治通鑑·卷290"]
+    status: draft
+
+  - id: cn.951-later-zhou
+    type: founding
+    title: "郭威建立後周"
+    start: "951-01"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["郭威"]}
+      - {polity: cn.hou-han-wudai}
+    kid: "郭威在汴州即位，國號叫周。後世稱他建立的政權為後周。"
+    sources: ["資治通鑑·卷290", "舊五代史·周太祖紀"]
+    status: draft
+
+  - id: cn.951-northern-han
+    type: founding
+    title: "劉崇在太原建立北漢"
+    start: "951-01"
+    place: cn.jinyang-palace
+    importance: 1
+    sides:
+      - {polity: cn.bei-han, leaders: ["劉崇"]}
+      - {polity: cn.hou-zhou, leaders: ["郭威"]}
+    kid: "後周建立時，劉崇還握有太原和周圍一些州。他在太原稱帝，後人稱這個政權為北漢。"
+    sources: ["資治通鑑·卷290", "新五代史·東漢世家"]
+    status: draft
+
+  - id: cn.951-chu-falls
+    type: surrender
+    title: "南唐接收長沙，馬楚結束"
+    start: "951-10"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.nan-tang, leaders: ["邊鎬"]}
+      - {polity: cn.ma-yin, leaders: ["馬希崇"]}
+    kid: "馬家爭位使楚國分裂。南唐派邊鎬帶兵進長沙，馬希崇交出城池，馬楚結束。"
+    sources: ["資治通鑑·卷290", "新五代史·楚世家"]
+    status: draft
+
+  - id: cn.951-south-han-gui
+    type: battle
+    title: "南漢趁楚內亂取得桂管"
+    start: "951-11"
+    place: cn.guiyang-tang
+    importance: 2
+    sides:
+      - {polity: cn.liu-yin, leaders: ["劉晟"]}
+      - {polity: cn.ma-yin}
+    winner: cn.liu-yin
+    kid: "楚國內部在爭位，南漢派兵取得桂州等地，嶺南北側的地盤向外擴大。"
+    routes:
+      - {polity: cn.liu-yin, kind: march, path: [cn.wuzhou-wudai, cn.zhaozhou-gui-wudai, cn.guiyang-tang]}
+    sources: ["資治通鑑·卷290", "新五代史·南漢世家"]
+    status: draft
+
+  - id: cn.952-yanzhou
+    type: siege
+    title: "郭威攻取兗州"
+    start: "952-06"
+    place: cn.yanzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["郭威", "向訓"]}
+      - {polity: cn.local, leaders: ["慕容彥超"]}
+    winner: cn.hou-zhou
+    kid: "兗州將領慕容彥超和後周交戰。郭威親自帶兵，後周軍攻下兗州。"
+    routes:
+      - {polity: cn.hou-zhou, kind: march, path: [cn.yanchang-fank, cn.caozhou-tang, cn.zhongdu-wudai, cn.yanzhou-wudai]}
+    sources: ["資治通鑑·卷290"]
+    status: draft
+
+  - id: cn.952-hunan-returns
+    type: battle
+    title: "湖南地方軍逐出南唐軍"
+    start: "952-10"
+    place: cn.langzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.zhou-xingfeng, leaders: ["劉言", "王逵"]}
+      - {polity: cn.nan-tang, leaders: ["邊鎬"]}
+    winner: cn.zhou-xingfeng
+    kid: "劉言與王逵守住朗州後，向長沙推進。南唐軍離開湖南，當地再次由自己的將領治理。"
+    routes:
+      - {polity: cn.zhou-xingfeng, kind: naval, path: [cn.langzhou-tang, cn.dongting-wudai, cn.yuezhou-wudai, cn.linxiang]}
+    sources: ["資治通鑑·卷290", "資治通鑑·卷291"]
+    status: draft
+
+  - id: cn.953-nine-classics
+    type: story
+    title: "雕版《九經》印成"
+    start: "953-06"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-zhou, leaders: ["田敏", "馮道"]}
+    kid: "工匠把校過的經書一頁頁刻在木板上。馮道等推動的《九經》印好後，更多人有機會讀到它。"
+    detail: "從後唐長興三年下令，到後周廣順三年完成。"
+    sources: ["資治通鑑·卷291", "舊五代史·馮道傳"]
+    status: draft

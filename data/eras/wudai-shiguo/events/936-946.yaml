@@ -1,0 +1,382 @@
+events:
+  - id: cn.936-shi-uprising
+    type: siege
+    title: "石敬瑭在太原抗拒調任"
+    start: "936-05"
+    end: "936-09"
+    place: cn.jinyang-palace
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["張敬達"]}
+      - {polity: cn.shi-jingtang-taiyuan, leaders: ["石敬瑭"]}
+    kid: "後唐命石敬瑭離開太原，他拒絕調任。後唐派兵圍城，他派使者向契丹求援。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.luzhou-wudai, cn.qinyuan-wudai, cn.jinyang-palace]}
+    sources: ["資治通鑑·卷280"]
+    status: draft
+
+  - id: cn.936-goryeo-unification
+    type: battle
+    title: "高麗統一朝鮮後三國"
+    start: "936-09"
+    place: cn.illicheon-wudai
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王建"], team: 1}
+      - {polity: cn.hu-baekje, leaders: ["神劍"]}
+    winner: cn.goryeo
+    kid: "王建在一利川打敗後百濟軍，神劍投降。原先三個政權各管的地區，從此主要由高麗治理。"
+    routes:
+      - {polity: cn.goryeo, kind: march, path: [cn.gaeseong-wudai, cn.hanyang-wudai, cn.sangju-wudai, cn.illicheon-wudai]}
+      - {polity: cn.hu-baekje, kind: march, path: [cn.jeonju-tang, cn.muju-pass-wudai, cn.illicheon-wudai]}
+    sources: ["高麗史·太祖世家", "三國史記·甄萱傳"]
+    status: draft
+
+  - id: cn.936-later-jin
+    type: founding
+    title: "石敬瑭借契丹兵建立後晉"
+    start: "936-11"
+    place: cn.jinyang-palace
+    importance: 1
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["石敬瑭"], team: 1}
+      - {polity: cn.liao, leaders: ["耶律德光"], team: 1}
+      - {polity: cn.li-keyong, leaders: ["李從珂"]}
+    kid: "契丹軍趕到太原解圍。石敬瑭稱帝，建立後晉，答應把北邊十六州交給契丹。"
+    detail: "《通鑑》十一月在柳林冊立。名單與交割分兩個事件呈現。"
+    sources: ["資治通鑑·卷280", "舊五代史·晉高祖紀"]
+    status: draft
+
+  - id: cn.936-later-tang-falls
+    type: surrender
+    title: "後唐結束，後晉入洛陽"
+    start: "936-閏11"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["石敬瑭"]}
+      - {polity: cn.li-keyong, leaders: ["李從珂"]}
+    kid: "後晉軍向洛陽前進，沿路許多部隊投降。後唐末帝死於洛陽，後晉接手中原。"
+    sources: ["資治通鑑·卷280", "舊五代史·唐末帝紀"]
+    status: draft
+
+  - id: cn.937-dali
+    type: founding
+    title: "段思平建立大理"
+    start: "~937-01"
+    place: cn.yangjumie-wudai
+    importance: 2
+    sides:
+      - {polity: cn.dali, leaders: ["段思平"]}
+      - {polity: cn.dachanghe-successors, leaders: ["楊干貞"]}
+    kid: "段思平在洱海一帶建立大理，接掌原先的大義寧地盤。"
+    detail: "建國月份以約年表示。"
+    sources: ["宋史·大理國傳", "中國歷史地圖集·第五冊"]
+    status: draft
+
+  - id: cn.937-anzhou
+    type: migration
+    title: "盧文進自安州投吳"
+    start: "937-01"
+    place: cn.anlu
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: ["楊溥"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["盧文進"]}
+    kid: "原先為契丹守平州的盧文進，後來在安州任職。後晉建立後，他離開安州去投靠吳。"
+    sources: ["資治通鑑·卷281"]
+    status: draft
+
+  - id: cn.937-southern-tang
+    type: founding
+    title: "徐知誥取代吳，建立南唐"
+    start: "937-10"
+    place: cn.jinling-wudai
+    importance: 1
+    sides:
+      - {polity: cn.nan-tang, leaders: ["徐知誥（李昪）"]}
+      - {polity: cn.yang-xingmi, leaders: ["楊溥"]}
+    kid: "徐知誥在金陵即位，接過吳的地盤。他後來恢復李姓，改名李昪，史家稱這個政權為南唐。"
+    detail: "《通鑑》即位條已稱唐，《新五代史》敘先稱齊、後復李姓。本稿地圖名稱按後者分期。"
+    sources: ["資治通鑑·卷281", "新五代史·南唐世家"]
+    status: draft
+
+  - id: cn.938-sixteen-prefectures
+    type: politics
+    title: "燕雲十六州交給契丹"
+    start: "938-11"
+    place: cn.ji-yan
+    importance: 1
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["石敬瑭"]}
+    kid: "為了報答契丹出兵相助，石敬瑭把幽州、雲州等十六個州交給契丹。兩國的邊界往南移了。"
+    detail: "936 年冊立時已議定交割。《遼史》會同元年記升幽州為南京等事，本稿以 938 年十一月代表接管完成。"
+    sources: ["資治通鑑·卷280", "資治通鑑·卷281", "遼史·太宗本紀"]
+    status: draft
+
+  - id: cn.938-bachdang
+    type: battle
+    title: "吳權在白藤江擊退南漢船隊"
+    start: "938-12"
+    place: cn.bachdang
+    importance: 2
+    sides:
+      - {polity: cn.khuc, leaders: ["吳權"]}
+      - {polity: cn.liu-yin, leaders: ["劉弘操"]}
+    winner: cn.khuc
+    kid: "吳權讓人在白藤江水中埋木樁，趁漲潮引來南漢船隊。潮退後木樁露出，南漢軍敗退。"
+    detail: "兩書都記河中植樁。《大越史記全書》在戊戌冬條。"
+    routes:
+      - {polity: cn.liu-yin, kind: naval, path: [cn.hepu-city, cn.halong-wudai, cn.bachdang]}
+      - {polity: cn.khuc, kind: naval, path: [cn.songping, cn.haiduong-wudai, cn.bachdang]}
+    sources: ["大越史記全書·外紀卷五", "新五代史·南漢世家"]
+    status: draft
+
+  - id: cn.939-ngo
+    type: founding
+    title: "吳權在螺城自立"
+    start: "939-01"
+    place: cn.coloa-wudai
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["吳權"]}
+    kid: "打退南漢之後，吳權稱王，把大本營設在螺城。這裡靠近紅河平原的中心。"
+    sources: ["大越史記全書·外紀卷五"]
+    status: draft
+
+  - id: cn.940-min-siblings
+    type: battle
+    title: "福州與建州的王氏兄弟交兵"
+    start: "940-02"
+    end: "940-05"
+    place: cn.jianzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.wang-shenzhi, leaders: ["王延羲", "王延政"]}
+    winner: cn.wang-shenzhi
+    kid: "閩的兩兄弟各自掌兵。福州的軍隊進攻建州，王延政抵住攻勢，兩地愈來愈像分開的政權。"
+    routes:
+      - {polity: cn.wang-shenzhi, kind: march, path: [cn.fuzhou-tang, cn.jianpu-wudai, cn.jianzhou-wudai]}
+      - {polity: cn.qian-liu, kind: march, path: [cn.chuzhou-wudai, cn.pucheng-wudai, cn.jianzhou-wudai]}
+    sources: ["資治通鑑·卷282"]
+    status: draft
+
+  - id: cn.940-huajian
+    type: story
+    title: "《花間集》編成"
+    start: "940-04"
+    place: cn.chengdu
+    importance: 3
+    sides:
+      - {polity: cn.hou-shu, leaders: ["趙崇祚", "歐陽炯"]}
+    kid: "趙崇祚把許多可以唱的詞編成《花間集》。歐陽炯替這本書寫序，介紹這些詞怎麼來的。"
+    sources: ["歐陽炯·花間集序"]
+    status: draft
+
+  - id: cn.941-an-chongrong
+    type: battle
+    title: "安重榮從成德起兵"
+    start: "941-12"
+    end: "942-01"
+    place: cn.zongcheng-wudai
+    importance: 2
+    sides:
+      - {polity: cn.an-chongrong, leaders: ["安重榮"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["杜重威"]}
+    winner: cn.hou-jin-wudai
+    kid: "安重榮和後晉朝廷起了衝突。他從真定南下，在宗城遇到朝廷軍。"
+    routes:
+      - {polity: cn.an-chongrong, kind: march, path: [cn.zhending, cn.zhaozhou-wudai, cn.zongcheng-wudai]}
+      - {polity: cn.hou-jin-wudai, kind: march, path: [cn.weizhou-tang, cn.zongcheng-wudai]}
+    sources: ["資治通鑑·卷282"]
+    status: draft
+
+  - id: cn.942-zhending
+    type: siege
+    title: "後晉攻下鎮州"
+    start: "942-01"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["杜重威"]}
+      - {polity: cn.an-chongrong, leaders: ["安重榮"]}
+    winner: cn.hou-jin-wudai
+    kid: "安重榮敗回城後，後晉軍緊追到鎮州，接回城池。"
+    routes:
+      - {polity: cn.hou-jin-wudai, kind: march, path: [cn.zongcheng-wudai, cn.zhaozhou-wudai, cn.zhending]}
+    sources: ["資治通鑑·卷283"]
+    status: draft
+
+  - id: cn.942-shi-chonggui
+    type: succession
+    title: "石重貴即後晉皇帝位"
+    start: "942-06"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["石敬瑭", "石重貴"]}
+    kid: "石敬瑭病逝，石重貴接掌後晉。他和身邊的大臣改變了對契丹的態度。"
+    sources: ["資治通鑑·卷283", "舊五代史·晉少帝紀"]
+    status: draft
+
+  - id: cn.943-yin
+    type: founding
+    title: "王延政在建州建立殷國"
+    start: "943-02"
+    place: cn.jianzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.wang-yan-zheng, leaders: ["王延政"]}
+      - {polity: cn.wang-shenzhi, leaders: ["王延羲"]}
+    kid: "王延政在建州稱帝，國號叫殷。福州還由閩國的王延羲掌管，福建分成兩邊。"
+    sources: ["資治通鑑·卷283", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.943-li-jing
+    type: succession
+    title: "李璟繼承南唐"
+    start: "943-03"
+    place: cn.jinling-wudai
+    importance: 2
+    sides:
+      - {polity: cn.nan-tang, leaders: ["李昪", "李璟"]}
+    kid: "李昪在上個月病逝，兒子李璟在金陵接掌南唐。都城仍在金陵，南唐後來出兵攻閩與楚。"
+    sources: ["資治通鑑·卷283", "新五代史·南唐世家"]
+    status: draft
+
+  - id: cn.944-liao-jin-war
+    type: battle
+    title: "契丹南下，後晉出兵抵擋"
+    start: "944-01"
+    end: "944-03"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["石重貴"]}
+    kid: "石重貴不願像石敬瑭一樣向契丹稱臣。契丹軍南下，後晉派兵到河北抵擋。"
+    routes:
+      - {polity: cn.liao, kind: march, path: [cn.ji-yan, cn.mozhou-wudai, cn.zhending, cn.weizhou-tang]}
+      - {polity: cn.hou-jin-wudai, kind: march, path: [cn.yanchang-fank, cn.liyang-ford, cn.weizhou-tang]}
+    sources: ["資治通鑑·卷283", "資治通鑑·卷284"]
+    status: draft
+
+  - id: cn.944-qingzhou
+    type: siege
+    title: "後晉圍攻青州"
+    start: "944-04"
+    end: "944-12"
+    place: cn.qingzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["李守貞"]}
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+    winner: cn.hou-jin-wudai
+    kid: "青州將領楊光遠和契丹聯絡，後晉派兵圍城。契丹援軍沒能解圍，青州最後投降。"
+    routes:
+      - {polity: cn.hou-jin-wudai, kind: march, path: [cn.yunzhou-wudai, cn.jinan-wudai, cn.qingzhou-wudai]}
+    sources: ["資治通鑑·卷284"]
+    status: draft
+
+  - id: cn.945-fuzhou-coup
+    type: politics
+    title: "福州軍變，建州王延政復稱閩"
+    start: "945-02"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.wang-yan-zheng, leaders: ["王延政"]}
+      - {polity: cn.wang-shenzhi, leaders: ["朱文進"]}
+    kid: "福州的朱文進失去兵權，王延政暫時接掌各州，改回閩的國號。福州很快又被李仁達控制。"
+    sources: ["資治通鑑·卷284", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.945-yangcheng
+    type: battle
+    title: "陽城之戰，後晉軍擊退契丹"
+    start: "945-03"
+    place: cn.yangcheng-wudai
+    importance: 2
+    sides:
+      - {polity: cn.hou-jin-wudai, leaders: ["杜重威", "符彥卿"]}
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+    winner: cn.hou-jin-wudai
+    kid: "契丹軍在大風中包圍晉軍。晉將符彥卿帶騎兵反擊，契丹軍北退。"
+    routes:
+      - {polity: cn.hou-jin-wudai, kind: march, path: [cn.dingzhou-tang, cn.yangcheng-wudai]}
+      - {polity: cn.liao, kind: march, path: [cn.yishui-wudai, cn.yangcheng-wudai]}
+    sources: ["資治通鑑·卷284"]
+    status: draft
+
+  - id: cn.945-min-falls
+    type: siege
+    title: "南唐攻下建州，閩國結束"
+    start: "945-08"
+    place: cn.jianzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.nan-tang, leaders: ["查文徽", "王建封"]}
+      - {polity: cn.wang-yan-zheng, leaders: ["王延政"]}
+    winner: cn.nan-tang
+    kid: "南唐軍翻過武夷山圍攻建州，王延政投降。閩國結束，福州、泉州一帶之後各有變化。"
+    detail: "王延政已復用閩號。福州在攻城前即由李仁達控制。"
+    routes:
+      - {polity: cn.nan-tang, kind: march, path: [cn.xinzhou-wudai, cn.wuyipass-wudai, cn.pucheng-wudai, cn.jianzhou-wudai]}
+    sources: ["資治通鑑·卷285", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.945-min-pacified
+    type: surrender
+    title: "汀、泉、漳三州向南唐投降"
+    start: "945-09"
+    place: cn.quanzhou-tang
+    importance: 3
+    sides:
+      - {polity: cn.nan-tang}
+      - {polity: cn.wang-yan-zheng}
+    kid: "建州投降後，汀州、泉州和漳州也向南唐交出城池。"
+    sources: ["資治通鑑·卷285"]
+    status: draft
+
+  - id: cn.946-liu-congxiao
+    type: battle
+    title: "留從效守住泉州"
+    start: "946-04"
+    place: cn.quanzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.qingyuan, leaders: ["留從效"]}
+      - {polity: cn.local, leaders: ["李弘通"]}
+    winner: cn.qingyuan
+    kid: "福州軍來攻泉州。留從效接過指揮，打退來軍，開始掌握泉州軍政。"
+    routes:
+      - {polity: cn.local, kind: naval, path: [cn.fuzhou-tang, cn.putian-wudai, cn.quanzhou-tang]}
+    sources: ["資治通鑑·卷285"]
+    status: draft
+
+  - id: cn.946-zhangzhou
+    type: politics
+    title: "留從效派人管理漳州"
+    start: "946-10"
+    place: cn.zhangzhou-wudai
+    importance: 3
+    sides:
+      - {polity: cn.qingyuan, leaders: ["留從效", "董思安"]}
+      - {polity: cn.nan-tang}
+    kid: "漳州內部發生變亂，留從效派董思安接手。漳州和泉州逐漸由同一支地方軍隊管領。"
+    sources: ["資治通鑑·卷285"]
+    status: draft
+
+  - id: cn.946-hutuo-surrender
+    type: surrender
+    title: "杜重威在中渡橋向契丹投降"
+    start: "946-12"
+    place: cn.zhongdu-bridge-wudai
+    importance: 2
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+      - {polity: cn.hou-jin-wudai, leaders: ["杜重威", "李守貞"]}
+    kid: "後晉軍在滹沱河邊被契丹軍切斷糧道。杜重威交出軍隊，汴州失去了重要防線。"
+    sources: ["資治通鑑·卷285"]
+    status: draft

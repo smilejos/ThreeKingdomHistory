@@ -1,0 +1,422 @@
+events:
+  - id: cn.923-later-tang
+    type: founding
+    title: "李存勖在魏州建立後唐"
+    start: "923-04"
+    place: cn.weizhou-tang
+    importance: 1
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖"]}
+    kid: "李存勖在魏州稱帝，國號叫唐，沿用了唐朝的名字。後世稱它為後唐。"
+    sources: ["資治通鑑·卷272", "舊五代史·唐莊宗紀"]
+    status: draft
+
+  - id: cn.923-yunzhou
+    type: battle
+    title: "李嗣源夜取鄆州"
+    start: "923-04"
+    place: cn.yunzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李嗣源"]}
+      - {polity: cn.zhu-wen, leaders: ["戴思遠"]}
+    winner: cn.li-keyong
+    kid: "李嗣源趁夜渡過黃河，攻進鄆州。後唐在黃河以南有了進軍的據點。"
+    routes:
+      - {polity: cn.li-keyong, kind: raid, path: [cn.desheng-wudai, cn.yangliu-wudai, cn.yunzhou-wudai]}
+    sources: ["資治通鑑·卷272"]
+    status: draft
+
+  - id: cn.923-desheng
+    type: battle
+    title: "王彥章攻下德勝南城"
+    start: "923-05"
+    place: cn.desheng-wudai
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: ["王彥章"]}
+      - {polity: cn.li-keyong, leaders: ["朱守殷"]}
+    winner: cn.zhu-wen
+    kid: "王彥章斷開黃河上的浮橋，攻下德勝南城。後唐軍退往下游的楊劉守渡口。"
+    routes:
+      - {polity: cn.zhu-wen, kind: naval, path: [cn.hua-wudai, cn.desheng-wudai]}
+      - {polity: cn.li-keyong, kind: retreat, path: [cn.desheng-wudai, cn.yangliu-wudai]}
+    sources: ["資治通鑑·卷272"]
+    status: draft
+
+  - id: cn.923-liang-falls
+    type: battle
+    title: "後唐攻入汴州，後梁結束"
+    start: "923-10"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖", "李嗣源"]}
+      - {polity: cn.zhu-wen, leaders: ["朱友貞"]}
+    winner: cn.li-keyong
+    kid: "後唐軍從鄆州向西推進，直取汴州。後梁皇帝朱友貞死去，後梁結束。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.yunzhou-wudai, cn.zhongdu-wudai, cn.caozhou-tang, cn.yanchang-fank]}
+    sources: ["資治通鑑·卷272", "舊五代史·唐莊宗紀"]
+    status: draft
+
+  - id: cn.924-qi-submits
+    type: death
+    title: "李茂貞病逝，岐地歸後唐"
+    start: "924-04"
+    place: cn.fengxiang-city
+    importance: 2
+    sides:
+      - {polity: cn.li-maozhen, leaders: ["李茂貞"]}
+      - {polity: cn.li-keyong, leaders: ["李存勖"]}
+    kid: "岐王李茂貞早先已向後唐稱臣。他病逝後，鳳翔一帶由後唐接掌。"
+    sources: ["資治通鑑·卷273", "新五代史·李茂貞傳"]
+    status: draft
+
+  - id: cn.925-later-tang-shu-campaign
+    type: battle
+    title: "後唐翻山進攻前蜀"
+    start: "925-09"
+    end: "925-11"
+    place: cn.qingni-wudai
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李繼岌", "郭崇韜"]}
+      - {polity: cn.wang-jian, leaders: ["王衍"]}
+    winner: cn.li-keyong
+    kid: "後唐從鳳翔出兵，接連通過秦嶺與蜀道。前蜀軍節節後退。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.fengxiang-city, cn.dasanguan-wudai, cn.fengzhou-wudai, cn.qingni-wudai, cn.li-wudai, cn.jiange]}
+    sources: ["資治通鑑·卷273", "資治通鑑·卷274"]
+    status: draft
+
+  - id: cn.925-shu-falls
+    type: surrender
+    title: "王衍投降，後唐滅前蜀"
+    start: "925-11"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李繼岌", "郭崇韜"]}
+      - {polity: cn.wang-jian, leaders: ["王衍"]}
+    kid: "後唐軍逼近成都。前蜀皇帝王衍交出國印，前蜀的地盤交給後唐。"
+    sources: ["資治通鑑·卷274", "新五代史·前蜀世家"]
+    status: draft
+
+  - id: cn.926-balhae
+    type: siege
+    title: "契丹攻下渤海上京"
+    start: "926-01"
+    place: cn.balhae-sanggyeong
+    importance: 1
+    sides:
+      - {polity: cn.liao, leaders: ["耶律阿保機", "耶律倍"]}
+      - {polity: cn.balhae, leaders: ["大諲譔"]}
+    winner: cn.liao
+    kid: "契丹從西面攻入渤海。渤海國王大諲譔投降，渤海國結束。"
+    detail: "契丹先取扶餘府，再進忽汗城（渤海上京）。"
+    routes:
+      - {polity: cn.liao, kind: march, path: [cn.huangdu-liao, cn.fuyu-wudai, cn.balhae-sanggyeong]}
+    sources: ["資治通鑑·卷274", "遼史·太祖本紀"]
+    status: draft
+
+  - id: cn.926-dongdan
+    type: founding
+    title: "渤海故地設東丹國"
+    start: "926-02"
+    place: cn.balhae-sanggyeong
+    importance: 2
+    sides:
+      - {polity: cn.dongdan, leaders: ["耶律倍"]}
+      - {polity: cn.liao, leaders: ["耶律阿保機"]}
+    kid: "阿保機在原先的渤海都城設東丹國，讓長子耶律倍治理。"
+    sources: ["遼史·太祖本紀、義宗倍傳"]
+    status: draft
+
+  - id: cn.926-zhuangzong-death
+    type: death
+    title: "李存勖死於洛陽兵變"
+    start: "926-04"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李存勖"]}
+    kid: "洛陽宮中發生兵變。李存勖受傷後死去，將領李嗣源隨後掌權。"
+    sources: ["資治通鑑·卷275", "舊五代史·唐莊宗紀"]
+    status: draft
+
+  - id: cn.926-three-prefectures
+    type: politics
+    title: "後唐准夔、忠、萬三州隸荊南"
+    start: "926-05"
+    place: cn.jiangling
+    importance: 3
+    sides:
+      - {polity: cn.jingnan, leaders: ["高季興"]}
+      - {polity: cn.li-keyong, leaders: ["李嗣源"]}
+    kid: "後唐一度答應讓高季興管理長江上游三州。雙方後來因任免官員起了爭執。"
+    sources: ["資治通鑑·卷275"]
+    status: draft
+
+  - id: cn.927-jingnan-siege
+    type: siege
+    title: "後唐派兵圍江陵"
+    start: "927-03"
+    end: "927-06"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["劉訓"]}
+      - {polity: cn.jingnan, leaders: ["高季興"], team: 1}
+      - {polity: cn.yang-xingmi, team: 1}
+    winner: cn.jingnan
+    kid: "後唐軍包圍江陵。高季興守城並向吳求援，後唐軍遇上連雨，最後撤走。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.xiangyang, cn.jingmen-wudai, cn.jiangling]}
+      - {polity: cn.yang-xingmi, kind: naval, path: [cn.jiangxia-wudai, cn.lukou, cn.jiangling]}
+    sources: ["資治通鑑·卷275", "新五代史·南平世家"]
+    status: draft
+
+  - id: cn.928-dachanghe
+    type: succession
+    title: "大長和之後，趙善政建大天興"
+    start: "~928-01"
+    place: cn.taihe-dali
+    importance: 2
+    sides:
+      - {polity: cn.dachanghe-successors, leaders: ["趙善政"]}
+      - {polity: cn.dachanghe, leaders: ["鄭隆亶"]}
+    kid: "洱海附近的統治從鄭家轉到趙善政手中。趙善政建立大天興。"
+    detail: "此段月日難定，時間軸以年初近似。"
+    sources: ["新五代史·四夷附錄·南詔"]
+    status: draft
+
+  - id: cn.928-daorenji
+    type: battle
+    title: "楚在道人磯打退吳水軍"
+    start: "928-04"
+    place: cn.daorenji-wudai
+    importance: 2
+    sides:
+      - {polity: cn.ma-yin, leaders: ["許德勳"]}
+      - {polity: cn.yang-xingmi, leaders: ["苗璘"]}
+    winner: cn.ma-yin
+    kid: "吳水軍沿長江前進。楚派小船繞到後方，兩面夾擊，保住了岳州。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: naval, path: [cn.jiangxia-wudai, cn.lukou, cn.daorenji-wudai]}
+      - {polity: cn.ma-yin, kind: naval, path: [cn.yuezhou-wudai, cn.daorenji-wudai]}
+    sources: ["資治通鑑·卷276"]
+    status: draft
+
+  - id: cn.928-dongdan-move
+    type: migration
+    title: "契丹把東丹治所遷往遼陽"
+    start: "928-12"
+    place: cn.liaoyang-wudai
+    importance: 2
+    sides:
+      - {polity: cn.liao, leaders: ["耶律德光"]}
+      - {polity: cn.dongdan, leaders: ["耶律倍"]}
+    kid: "契丹把東丹的治所移到遼陽，許多渤海舊民也被遷往遼東。"
+    routes:
+      - {polity: cn.dongdan, kind: migration, path: [cn.balhae-sanggyeong, cn.jilin-wudai, cn.liaoyang-wudai]}
+    sources: ["遼史·太宗本紀、義宗倍傳"]
+    status: draft
+
+  - id: cn.929-dingzhou
+    type: siege
+    title: "後唐收復定州"
+    start: "929-02"
+    place: cn.dingzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["王晏球"]}
+      - {polity: cn.yiwu, leaders: ["王都"]}
+    winner: cn.li-keyong
+    kid: "王晏球長期圍困定州。後唐軍攻進城，王都的割據結束。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.tanghe-wudai, cn.dingzhou-tang]}
+    sources: ["資治通鑑·卷276"]
+    status: draft
+
+  - id: cn.930-south-han-jiaozhou
+    type: siege
+    title: "南漢軍攻下交州"
+    start: "930-09"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.liu-yin, leaders: ["梁克貞", "李守鄜"]}
+      - {polity: cn.khuc, leaders: ["曲承美"]}
+    winner: cn.liu-yin
+    kid: "南漢從嶺南南下，捉住曲承美，留下軍隊看守交州。"
+    routes:
+      - {polity: cn.liu-yin, kind: naval, path: [cn.panyu, cn.hepu-city, cn.bachdang, cn.songping]}
+    sources: ["資治通鑑·卷277", "大越史記全書·外紀卷五"]
+    status: draft
+
+  - id: cn.930-shu-campaign
+    type: battle
+    title: "孟知祥、董璋聯手抵抗後唐"
+    start: "930-12"
+    end: "931-01"
+    place: cn.jiange
+    importance: 2
+    sides:
+      - {polity: cn.meng-zhixiang-shu, leaders: ["孟知祥"], team: 1}
+      - {polity: cn.dong-zhang, leaders: ["董璋"], team: 1}
+      - {polity: cn.li-keyong, leaders: ["石敬瑭"]}
+    winner: cn.meng-zhixiang-shu
+    kid: "孟知祥管西川，董璋管東川。後唐出兵後，兩人聯手守住蜀道，朝廷沒能收回兩川。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.nanzheng, cn.li-wudai, cn.jiange]}
+      - {polity: cn.meng-zhixiang-shu, kind: march, path: [cn.chengdu, cn.zizhou-wudai, cn.jiange]}
+    sources: ["資治通鑑·卷277", "資治通鑑·卷278"]
+    status: draft
+
+  - id: cn.931-yang-jiaozhou
+    type: battle
+    title: "楊廷藝收復交州"
+    start: "~931-01"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.khuc, leaders: ["楊廷藝"]}
+      - {polity: cn.liu-yin, leaders: ["李進"]}
+    winner: cn.khuc
+    kid: "楊廷藝從愛州帶兵來到交州，趕走南漢守軍，接掌靜海軍。"
+    detail: "《大越史記全書》把起事繫於辛卯年，月分以年初示；《通鑑》記楊廷藝圍交州與南漢援軍。"
+    routes:
+      - {polity: cn.khuc, kind: march, path: [cn.aizhou-wudai, cn.truongchau-wudai, cn.songping]}
+    sources: ["大越史記全書·外紀卷五", "資治通鑑·卷277"]
+    status: draft
+
+  - id: cn.931-suizhou
+    type: siege
+    title: "兩川軍攻入遂州"
+    start: "931-01"
+    place: cn.suizhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.dong-zhang, leaders: ["董璋"]}
+      - {polity: cn.meng-zhixiang-shu, leaders: ["李仁罕"]}
+      - {polity: cn.li-keyong, leaders: ["夏魯奇"]}
+    winner: cn.dong-zhang
+    kid: "遂州卡在兩川之間。夏魯奇守城數月，最後城破，後唐只得收兵。"
+    routes:
+      - {polity: cn.meng-zhixiang-shu, kind: march, path: [cn.chengdu, cn.suizhou-wudai]}
+    sources: ["資治通鑑·卷277"]
+    status: draft
+
+  - id: cn.932-nine-classics-start
+    type: story
+    title: "馮道等奏請雕印《九經》"
+    start: "932-02"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["馮道", "李愚"]}
+    kid: "馮道等請朝廷校對經書，再把字刻到木板上印。這樣就能讓更多人讀到同一套書。"
+    sources: ["資治通鑑·卷277", "資治通鑑·卷291"]
+    status: draft
+
+  - id: cn.932-two-sichuan
+    type: battle
+    title: "孟知祥擊敗董璋，掌握兩川"
+    start: "932-06"
+    place: cn.zizhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.meng-zhixiang-shu, leaders: ["孟知祥"]}
+      - {polity: cn.dong-zhang, leaders: ["董璋"]}
+    winner: cn.meng-zhixiang-shu
+    kid: "兩川聯手守住蜀地後又起了衝突。孟知祥擊敗董璋，接過東川。"
+    routes:
+      - {polity: cn.dong-zhang, kind: march, path: [cn.zizhou-wudai, cn.han-shu-wudai]}
+      - {polity: cn.meng-zhixiang-shu, kind: march, path: [cn.chengdu, cn.han-shu-wudai, cn.zizhou-wudai]}
+    sources: ["資治通鑑·卷277"]
+    status: draft
+
+  - id: cn.933-great-min
+    type: founding
+    title: "王延鈞在福州稱帝"
+    start: "933-01"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.wang-shenzhi, leaders: ["王延鈞"]}
+    kid: "王延鈞在福州稱帝，國號大閩，改元龍啟。"
+    sources: ["資治通鑑·卷278", "新五代史·閩世家"]
+    status: draft
+
+  - id: cn.934-later-shu
+    type: founding
+    title: "孟知祥建立後蜀"
+    start: "934-01"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.hou-shu, leaders: ["孟知祥"]}
+    kid: "孟知祥在成都稱帝，建立後蜀。幾年來由他掌管的四川兩川有了自己的皇帝。"
+    sources: ["資治通鑑·卷278", "新五代史·後蜀世家"]
+    status: draft
+
+  - id: cn.934-jianzhou-siege
+    type: siege
+    title: "吳軍圍攻建州"
+    start: "934-01"
+    place: cn.jianzhou-wudai
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: ["蔣延徽"]}
+      - {polity: cn.wang-shenzhi, leaders: ["王璘"], team: 1}
+      - {polity: cn.qian-liu, team: 1}
+    winner: cn.wang-shenzhi
+    kid: "吳軍越過武夷山進攻建州。閩守城，吳越援軍趕來，吳軍後撤。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: march, path: [cn.xinzhou-wudai, cn.wuyipass-wudai, cn.pucheng-wudai, cn.jianzhou-wudai]}
+      - {polity: cn.qian-liu, kind: march, path: [cn.chuzhou-wudai, cn.pucheng-wudai, cn.jianzhou-wudai]}
+    sources: ["資治通鑑·卷278"]
+    status: draft
+
+  - id: cn.934-li-congke
+    type: battle
+    title: "李從珂自鳳翔起兵"
+    start: "934-02"
+    end: "934-04"
+    place: cn.fengxiang-city
+    importance: 2
+    sides:
+      - {polity: cn.li-keyong, leaders: ["李從珂", "李從厚"]}
+    winner: cn.li-keyong
+    kid: "朝廷派兵包圍鳳翔，許多軍士轉而支持李從珂。他進入洛陽，取代李從厚。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.fengxiang-city, cn.daming-palace, cn.huazhou-wudai, cn.tongguan, cn.shanzhou-tang, cn.dongdu]}
+    sources: ["資治通鑑·卷279"]
+    status: draft
+
+  - id: cn.934-hanzhong
+    type: politics
+    title: "興元、洋州改隸後蜀"
+    start: "934-04"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: cn.hou-shu, leaders: ["張業"]}
+      - {polity: cn.li-keyong, leaders: ["李從珂"]}
+    kid: "趁後唐換皇帝時，後蜀軍進入漢中。後蜀在秦嶺南側多了兩個州府。"
+    sources: ["資治通鑑·卷279"]
+    status: draft
+
+  - id: cn.935-silla
+    type: surrender
+    title: "新羅國王歸附高麗"
+    start: "935-11"
+    place: cn.gaeseong-wudai
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王建"]}
+      - {polity: cn.silla, leaders: ["敬順王"]}
+    kid: "新羅國王把土地與百姓交給高麗治理。半島上剩下高麗與後百濟兩方對立。"
+    sources: ["三國史記·新羅本紀", "高麗史·太祖世家"]
+    status: draft
