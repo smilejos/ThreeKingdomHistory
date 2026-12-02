@@ -1,0 +1,353 @@
+events:
+  - id: cn.1235-mongols-south
+    type: politics
+    title: "蒙古決定分路攻宋"
+    start: "1235-06"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["窩闊台"]}
+    kid: "金朝已亡，宋與蒙古卻沒有建立長久的和平。蒙古派軍往兩淮、荊湖和四川方向進兵。"
+    sources: ["元史·卷2"]
+    status: draft
+
+  - id: cn.1236-second-western-expedition
+    type: story
+    title: "拔都等率軍第二次西征"
+    start: "~1236-02"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["拔都", "速不臺", "窩闊台"]}
+    kid: "蒙古把一部分軍隊派往西方，同時仍有軍隊進攻南宋。出發的各支軍隊在很遠的地方會合。"
+    detail: "《元史·太宗紀》分載決議與出兵，取 1236 年進兵，不把西方地區加入本圖版圖。"
+    sources: ["元史·卷2", "元史·卷121", "蒙古祕史·第270節"]
+    status: draft
+
+  - id: cn.1236-yangping
+    type: battle
+    title: "大安軍陽平關失守"
+    start: "1236-09"
+    place: cn.yangpingguan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["闊端"]}
+      - {polity: cn.song, leaders: ["曹友聞"]}
+    winner: cn.mongol
+    kid: "曹友聞在漢中西面的山口抵抗，宋軍戰敗。蒙古軍接著從山路向成都平原推進。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.fengzhou-song, cn.xingzhou-han, cn.yangpingguan]}
+    sources: ["宋史·卷42", "元史·卷2"]
+    status: draft
+
+  - id: cn.1236-chengdu-attacked
+    type: siege
+    title: "蒙古兵進入成都"
+    start: "1236-10"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["闊端"]}
+      - {polity: cn.song}
+    winner: cn.mongol
+    kid: "蒙古軍穿過四川北面的關口，打入成都。軍隊撤離後，宋方仍在四川重建守備。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.yangpingguan, cn.jianmen-pass, cn.mianzhou-song, cn.chengdu]}
+    sources: ["宋史·卷42", "元史·卷2"]
+    status: draft
+
+  - id: cn.1237-huangzhou-defense
+    type: siege
+    title: "宋軍守住長江邊的黃州"
+    start: "1237-10"
+    place: cn.huangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["陳韡", "孟珙"]}
+      - {polity: cn.mongol}
+    winner: cn.song
+    kid: "蒙古軍攻打黃州。宋軍守城並派人接應，阻住大軍繼續沿江向東。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.ezhou-song, [114.63,30.60], cn.huangzhou-song]}
+    sources: ["宋史·卷42", "宋史·孟珙傳"]
+    status: draft
+
+  - id: cn.1238-meng-gong-xiangyang
+    type: battle
+    title: "孟珙等人重回襄陽"
+    start: "1238-10"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["孟珙", "劉全"]}
+      - {polity: cn.mongol}
+    winner: cn.song
+    kid: "宋軍回到襄陽，重新守住漢水北邊的重要據點。這讓江陵和鄂州有了較遠的防線。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.jiangling, cn.yingzhou-jing, cn.xiangyang]}
+    sources: ["宋史·卷42", "宋史·孟珙傳"]
+    status: draft
+
+  - id: cn.1241-ogedei-dies
+    type: death
+    title: "窩闊台去世"
+    start: "1241-11"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["窩闊台", "脫列哥那"]}
+    kid: "蒙古大汗窩闊台去世。推選下一位大汗之前，皇后脫列哥那處理國事。"
+    sources: ["元史·卷2"]
+    status: draft
+
+  - id: cn.1242-yu-jie-sichuan
+    type: politics
+    title: "余玠負責四川防守"
+    start: "1242-06"
+    place: cn.chongqing-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["余玠"]}
+    kid: "四川不少城鎮遭到戰火。宋廷派余玠掌管防務，他在可以相互照應的山地上整修城寨。"
+    sources: ["宋史·卷43", "宋史·余玠傳"]
+    status: draft
+
+  - id: cn.1243-diaoyu-built
+    type: story
+    title: "釣魚山上修築城寨"
+    start: "~1243-04"
+    place: cn.diaoyu-fort
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["余玠", "冉璡", "冉璞"]}
+    kid: "冉氏兄弟建議選擇靠近幾條河的釣魚山。余玠採納了建議，後來合州和守軍都搬到山上。"
+    detail: "建城過程跨時，取淳祐三年代表月。"
+    sources: ["宋史·余玠傳", "宋史·卷43"]
+    status: draft
+
+  - id: cn.1246-meng-gong-dies
+    type: death
+    title: "守護京湖的孟珙病逝"
+    start: "1246-07"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["孟珙"]}
+    kid: "孟珙多年指揮長江中游的守軍。他病重後請求退休，不久去世。"
+    sources: ["宋史·卷43", "宋史·孟珙傳"]
+    status: draft
+
+  - id: cn.1246-guyuk
+    type: succession
+    title: "貴由接任蒙古大汗"
+    start: "1246-08"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["貴由"]}
+    kid: "蒙古諸王開會，推選窩闊台的兒子貴由。脫列哥那原來主持的國務交給新大汗。"
+    sources: ["元史·卷2"]
+    status: draft
+
+  - id: cn.1247-sakya-meeting
+    type: politics
+    title: "薩迦班智達到涼州和闊端會面"
+    start: "~1247-03"
+    place: cn.guzang
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["闊端"]}
+      - {polity: cn.tubo, leaders: ["薩迦班智達"]}
+    kid: "高原上的薩迦班智達來到涼州，和蒙古王子闊端商量往後怎樣往來。蒙古後來透過寺院和地方首領管理一些高原地區。"
+    detail: "會見常繫 1247 年，月份推估。用會談地點標示，不畫成同月全高原易手。"
+    sources: ["薩迦班智達·致蕃人書", "元史·卷202"]
+    status: draft
+
+  - id: cn.1251-mongke
+    type: succession
+    title: "蒙哥成為蒙古大汗"
+    start: "1251-06"
+    place: cn.onon-headwaters
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["蒙哥"]}
+    kid: "草原上的諸王再度集會，推舉蒙哥處理國事。蒙哥接著安排東西兩面的戰事。"
+    sources: ["元史·卷3"]
+    status: draft
+
+  - id: cn.1252-mongke-plans
+    type: politics
+    title: "蒙哥派人分頭向南和向西"
+    start: "1252-07"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["蒙哥", "忽必烈", "旭烈兀"]}
+    kid: "蒙哥讓忽必烈準備進入大理，又派旭烈兀往西方。這兩支軍隊從不同方向離開蒙古本部。"
+    sources: ["元史·卷3"]
+    status: draft
+
+  - id: cn.1253-jinsha-dali
+    type: migration
+    title: "蒙古軍越過金沙江"
+    start: "1253-09"
+    place: cn.jinsha-ford
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈", "兀良合台"]}
+    kid: "忽必烈從西北進入山地，分兵南下。軍隊越過金沙江後，朝大理都城前進。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.jinsha-approach, cn.jinsha-ford, [100.24,26.57], cn.dali-kingdom]}
+    sources: ["元史·卷3", "元史·卷4"]
+    status: draft
+
+  - id: cn.1253-dali-falls
+    type: siege
+    title: "蒙古攻下大理都城"
+    start: "1253-12"
+    place: cn.dali-kingdom
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈", "兀良合台"]}
+      - {polity: cn.dali, leaders: ["段興智"]}
+    winner: cn.mongol
+    kid: "蒙古軍攻下大理的都城。大理國王段興智先離開，後來降服，蒙古仍讓段氏管理一些地方。"
+    detail: "《元史·憲宗紀》記十二月大理平。段氏與滇東各部後續歸附另處理，版圖以都城易手為起點。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.jinsha-ford, [100.24,26.57], cn.dali-kingdom]}
+    sources: ["元史·卷3", "元史·卷4", "元史·卷121"]
+    status: draft
+
+  - id: cn.1254-dali-duan
+    type: politics
+    title: "段興智降服，段氏仍管理地方"
+    start: "~1254-07"
+    place: cn.shanchan-kunming
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["兀良合台", "段興智"]}
+    kid: "蒙古軍繼續前往大理都城以外的各地。段興智向蒙古降服，段家後來仍參與治理。"
+    detail: "《兀良合台傳》按年敘述，月份推估。"
+    sources: ["元史·卷3", "元史·卷121", "元史·地理志"]
+    status: draft
+
+  - id: cn.1255-third-western-expedition
+    type: story
+    title: "旭烈兀率軍繼續西行"
+    start: "~1255-01"
+    place: cn.central-asia-road
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["旭烈兀", "蒙哥"]}
+    kid: "蒙哥派弟弟旭烈兀往西方遠行。蒙古一邊在西方用兵，一邊繼續和南宋打仗。"
+    detail: "以大軍西進的代表月呈現。受命見《元史》卷3 壬子條，西進時序參《史集》。"
+    sources: ["元史·卷3", "史集·旭烈兀汗紀"]
+    status: draft
+
+  - id: cn.1257-tran-resists
+    type: battle
+    title: "蒙古軍進入昇龍，陳朝反擊"
+    start: "1257-12"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["兀良合台"]}
+      - {polity: cn.dai-viet, leaders: ["陳煚", "陳國峻"]}
+    kid: "蒙古軍由雲南南下，暫時進入昇龍。陳朝軍隊接著反擊，蒙古軍退出，陳朝繼續管理安南。"
+    detail: "越史繫丁巳十二月，對應西曆 1258 年一月。元方敘述繫次年。此條按越方農曆紀次排序。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.shanchan-kunming, [103.70,23.30], cn.van-nam-tang, [104.99,21.72], cn.songping]}
+    sources: ["元史·卷121", "元史·卷209", "大越史記全書·本紀卷5"]
+    status: draft
+
+  - id: cn.1258-mongke-sichuan
+    type: battle
+    title: "蒙哥率蒙古軍進入四川"
+    start: "1258-04"
+    end: "1259-02"
+    place: cn.hezhou-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["蒙哥"]}
+      - {polity: cn.song, leaders: ["王堅", "蒲擇之"]}
+    winner: cn.mongol
+    kid: "蒙哥帶兵沿嘉陵江方向南下。許多城寨相繼受到攻擊，合州的釣魚城成了重要守地。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.xingyuan-song, cn.yangpingguan, cn.jianmen-pass, cn.langzhou-song, cn.hezhou-song]}
+    sources: ["元史·卷3", "宋史·卷44"]
+    status: draft
+
+  - id: cn.1259-diaoyu
+    type: siege
+    title: "釣魚城守住蒙古軍的圍攻"
+    start: "1259-02"
+    end: "1259-07"
+    place: cn.diaoyu-fort
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["王堅", "張珏"]}
+      - {polity: cn.mongol, leaders: ["蒙哥"]}
+    winner: cn.song
+    kid: "蒙古大汗蒙哥進攻四川。王堅等人在山上的釣魚城守了幾個月，蒙古軍最後撤離。"
+    detail: "《元史·憲宗紀》記二月軍至合州、七月蒙哥去世。釣魚城維持宋守，部分外城另有戰事。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.langzhou-song, cn.hezhou-song, cn.diaoyu-fort]}
+    sources: ["元史·卷3", "宋史·卷44", "宋史·王堅傳"]
+    status: draft
+
+  - id: cn.1259-mongke-dies
+    type: death
+    title: "蒙哥在四川戰事中去世"
+    start: "1259-07"
+    place: cn.diaoyu-fort
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["蒙哥"]}
+    kid: "蒙哥在圍攻釣魚城期間去世。蒙古軍撤退，草原上的諸王得再決定誰主持國事。"
+    detail: "《元史·憲宗紀》記七月崩於釣魚山，六月已病。死因另有記述，兒童卡不採傳說。"
+    sources: ["元史·卷3"]
+    status: draft
+
+  - id: cn.1259-ezhou-siege
+    type: siege
+    title: "忽必烈圍攻鄂州，隨後北返"
+    start: "1259-09"
+    end: "1259-11"
+    place: cn.ezhou-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈", "兀良合台"]}
+      - {polity: cn.song, leaders: ["賈似道", "高達"]}
+    kid: "蒙古軍渡江圍攻鄂州。忽必烈得知大汗去世，後來撤兵北返。賈似道在守城後掌握更多朝政。"
+    detail: "雙方接觸、停戰條件及責任歸屬在不同傳記有出入。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.xuanhu, cn.shenzhou-huai, [114.56,30.66], cn.ezhou-song]}
+    sources: ["元史·卷4", "宋史·卷44", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1259-goryeo-crown-prince
+    type: politics
+    title: "高麗與蒙古恢復議和"
+    start: "~1259-12"
+    place: cn.gaegyeong
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王倎"]}
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "高麗王族派人去見忽必烈，雙方逐步停戰。高麗仍有自己的國王，也開始更多受蒙古影響。"
+    detail: "王倎入朝和返回高麗跨年。此列呈現戰後轉折。"
+    sources: ["元史·卷4", "元史·卷208", "高麗史·元宗世家"]
+    status: draft
+
+  - id: cn.1260-kublai
+    type: succession
+    title: "忽必烈在開平即位"
+    start: "1260-03"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "忽必烈在開平即位。另一支蒙古王族也擁立阿里不哥，雙方都說自己是大汗。"
+    detail: "開平後為上都，中統改元在同年五月。"
+    sources: ["元史·卷4"]
+    status: draft

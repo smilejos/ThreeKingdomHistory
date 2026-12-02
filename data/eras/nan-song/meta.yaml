@@ -1,0 +1,70 @@
+title: 南宋歷史地圖
+unit_set: nansong1208
+start: "1127-05"
+end: "1279-02"
+status: draft
+referenced_places_only: true
+
+# 年月以史書農曆紀月編碼。德祐延續到福州的景炎改元，景炎延續到祥興改元。
+eras:
+  - {name: 建炎, start: "1127-05", year1: 1127}
+  - {name: 明受, start: "1129-03", year1: 1129}
+  - {name: 建炎, start: "1129-04", year1: 1127}
+  - {name: 紹興, start: "1131-01", year1: 1131}
+  - {name: 隆興, start: "1163-01", year1: 1163}
+  - {name: 乾道, start: "1165-01", year1: 1165}
+  - {name: 淳熙, start: "1174-01", year1: 1174}
+  - {name: 紹熙, start: "1190-01", year1: 1190}
+  - {name: 慶元, start: "1195-01", year1: 1195}
+  - {name: 嘉泰, start: "1201-01", year1: 1201}
+  - {name: 開禧, start: "1205-01", year1: 1205}
+  - {name: 嘉定, start: "1208-01", year1: 1208}
+  - {name: 寶慶, start: "1225-01", year1: 1225}
+  - {name: 紹定, start: "1228-01", year1: 1228}
+  - {name: 端平, start: "1234-01", year1: 1234}
+  - {name: 嘉熙, start: "1237-01", year1: 1237}
+  - {name: 淳祐, start: "1241-01", year1: 1241}
+  - {name: 寶祐, start: "1253-01", year1: 1253}
+  - {name: 開慶, start: "1259-01", year1: 1259}
+  - {name: 景定, start: "1260-01", year1: 1260}
+  - {name: 咸淳, start: "1265-01", year1: 1265}
+  - {name: 德祐, start: "1275-01", year1: 1275}
+  - {name: 景炎, start: "1276-05", year1: 1276}
+  - {name: 祥興, start: "1278-05", year1: 1278}
+  - {name: 天會, start: "1123-09", year1: 1123, polity: cn.jurchen-jin}
+  - {name: 天眷, start: "1138-01", year1: 1138, polity: cn.jurchen-jin}
+  - {name: 皇統, start: "1141-01", year1: 1141, polity: cn.jurchen-jin}
+  - {name: 天德, start: "1149-12", year1: 1149, polity: cn.jurchen-jin}
+  - {name: 貞元, start: "1153-03", year1: 1153, polity: cn.jurchen-jin}
+  - {name: 正隆, start: "1156-02", year1: 1156, polity: cn.jurchen-jin}
+  - {name: 大定, start: "1161-10", year1: 1161, polity: cn.jurchen-jin}
+  - {name: 明昌, start: "1190-01", year1: 1190, polity: cn.jurchen-jin}
+  - {name: 承安, start: "1196-11", year1: 1196, polity: cn.jurchen-jin}
+  - {name: 泰和, start: "1201-01", year1: 1201, polity: cn.jurchen-jin}
+  - {name: 大安, start: "1209-01", year1: 1209, polity: cn.jurchen-jin}
+  - {name: 崇慶, start: "1212-01", year1: 1212, polity: cn.jurchen-jin}
+  - {name: 至寧, start: "1213-05", year1: 1213, polity: cn.jurchen-jin}
+  - {name: 貞祐, start: "1213-09", year1: 1213, polity: cn.jurchen-jin}
+  - {name: 興定, start: "1217-09", year1: 1217, polity: cn.jurchen-jin}
+  - {name: 元光, start: "1222-08", year1: 1222, polity: cn.jurchen-jin}
+  - {name: 正大, start: "1224-01", year1: 1224, polity: cn.jurchen-jin}
+  - {name: 開興, start: "1232-01", year1: 1232, polity: cn.jurchen-jin}
+  - {name: 天興, start: "1232-04", year1: 1232, polity: cn.jurchen-jin, to: "1234-02"}
+  - {name: 阜昌, start: "1130-09", year1: 1130, polity: cn.wei-qi, to: "1137-12"}
+  - {name: 天泰, start: "1215-10", year1: 1215, polity: cn.east-xia, to: "1233-09"}
+  - {name: 貞觀, start: "1101-01", year1: 1101, polity: cn.dingnan}
+  - {name: 元德, start: "1119-01", year1: 1119, polity: cn.dingnan}
+  - {name: 正德, start: "1127-01", year1: 1127, polity: cn.dingnan}
+  - {name: 大德, start: "1135-01", year1: 1135, polity: cn.dingnan}
+  - {name: 大慶, start: "1140-01", year1: 1140, polity: cn.dingnan}
+  - {name: 人慶, start: "1144-01", year1: 1144, polity: cn.dingnan}
+  - {name: 天盛, start: "1149-01", year1: 1149, polity: cn.dingnan}
+  - {name: 乾祐, start: "1170-01", year1: 1170, polity: cn.dingnan}
+  - {name: 天慶, start: "1194-01", year1: 1194, polity: cn.dingnan}
+  - {name: 應天, start: "1206-01", year1: 1206, polity: cn.dingnan}
+  - {name: 皇建, start: "1210-01", year1: 1210, polity: cn.dingnan}
+  - {name: 光定, start: "1211-01", year1: 1211, polity: cn.dingnan}
+  - {name: 乾定, start: "1223-01", year1: 1223, polity: cn.dingnan}
+  - {name: 寶義, start: "1226-01", year1: 1226, polity: cn.dingnan, to: "1227-08"}
+  - {name: 中統, start: "1260-05", year1: 1260, polity: cn.mongol}
+  - {name: 至元, start: "1264-08", year1: 1264, polity: cn.mongol}

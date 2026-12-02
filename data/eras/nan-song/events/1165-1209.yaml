@@ -1,0 +1,351 @@
+events:
+  - id: cn.1167-wu-lin-dies
+    type: death
+    title: "守川陝多年的吳璘病逝"
+    start: "1167-05"
+    place: cn.xingyuan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳璘"]}
+    kid: "吳璘與哥哥吳玠在秦嶺打過多場仗。他在西部守了多年，病逝後，由其他將領接守。"
+    sources: ["宋史·卷34", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1170-lu-you-diary
+    type: story
+    title: "陸游沿長江入蜀"
+    start: "1170-閏05"
+    end: "1170-10"
+    place: cn.kuizhou-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["陸游"]}
+    kid: "陸游從家鄉出發，經過長江上的城鎮、渡口和山峽，一邊走一邊寫下日記。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.yuezhou-kuaiji, cn.jingkou, cn.ezhou-song, cn.jiangling, cn.xiling-gorge, cn.kuizhou-song]}
+    sources: ["陸游·入蜀記"]
+    status: draft
+
+  - id: cn.1172-lu-you-hanzhong
+    type: story
+    title: "陸游到漢中軍中任職"
+    start: "~1172-03"
+    place: cn.xingyuan-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["陸游", "王炎"]}
+    kid: "陸游從長江邊的夔州來到漢中，在王炎的幕府幫忙。他後來寫了不少回憶這段生活的詩。"
+    sources: ["宋史·卷395"]
+    status: draft
+
+  - id: cn.1175-ehu-meeting
+    type: story
+    title: "朱熹和陸九淵在鵝湖討論讀書"
+    start: "1175-06"
+    place: cn.ehu-academy
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["朱熹", "陸九淵", "呂祖謙"]}
+    kid: "大家到鵝湖寺談怎樣學習。朱熹和陸九淵有不同的想法，這場討論後來被稱為鵝湖之會。"
+    sources: ["宋史·卷429", "宋史·卷434", "陸九淵集·年譜"]
+    status: draft
+
+  - id: cn.1178-zhu-xi-nankang
+    type: politics
+    title: "朱熹受命治理南康軍"
+    start: "1178-12"
+    place: cn.nankang-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["朱熹"]}
+    kid: "朱熹被派到南康軍。他在當地處理民生，也開始留意廬山附近原有的讀書地方。"
+    sources: ["宋史·卷429"]
+    status: draft
+
+  - id: cn.1180-bailudong
+    type: story
+    title: "朱熹恢復白鹿洞書院"
+    start: "~1180-03"
+    place: cn.bailudong
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["朱熹"]}
+    kid: "朱熹整修廬山旁的書院，請人來讀書講學，還寫下怎樣學習和相處的規矩。"
+    detail: "書院修復與講學有先後，取淳熙年間代表月。"
+    sources: ["宋史·卷429", "晦庵集·白鹿洞書院揭示"]
+    status: draft
+
+  - id: cn.1181-xin-qiji-army
+    type: politics
+    title: "辛棄疾在湖南整備飛虎軍"
+    start: "1181-02"
+    place: cn.tanzhou-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["辛棄疾"]}
+    kid: "辛棄疾在湖南負責地方軍務。他招募和訓練士兵，這支隊伍叫飛虎軍。"
+    detail: "整備跨淳熙七、八年，取本傳敘述任內時間。"
+    sources: ["宋史·卷401"]
+    status: draft
+
+  - id: cn.1187-gao-zong-dies
+    type: death
+    title: "宋高宗去世"
+    start: "1187-10"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙構", "趙昚"]}
+    kid: "趙構在南渡後當了多年皇帝，也做了多年太上皇。他去世時，孝宗仍在位。"
+    sources: ["宋史·卷35"]
+    status: draft
+
+  - id: cn.1189-jin-zhangzong
+    type: succession
+    title: "金章宗接掌朝廷"
+    start: "1189-01"
+    place: cn.zhongdu-jin
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏雍", "完顏璟"]}
+    kid: "金世宗病逝後，皇太孫完顏璟接任。他就是金章宗。"
+    sources: ["金史·卷8", "金史·卷9"]
+    status: draft
+
+  - id: cn.1189-guangzong
+    type: succession
+    title: "光宗接任宋朝皇帝"
+    start: "1189-02"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昚", "趙惇"]}
+    kid: "孝宗讓兒子趙惇接任。趙惇就是宋光宗。"
+    sources: ["宋史·卷35", "宋史·卷36"]
+    status: draft
+
+  - id: cn.1190-zhu-ximeng
+    type: story
+    title: "朱熹治漳州，推廣讀書"
+    start: "~1190-03"
+    place: cn.zhangzhou-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["朱熹"]}
+    kid: "朱熹在漳州做地方官。他鼓勵讀書，也整理地方的治理辦法。"
+    sources: ["宋史·卷429"]
+    status: draft
+
+  - id: cn.1194-xiaozong-dies
+    type: death
+    title: "宋孝宗去世"
+    start: "1194-06"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昚"]}
+    kid: "孝宗退位後仍住在臨安。他去世時，宋廷為誰主持喪禮爭論起來。"
+    sources: ["宋史·卷36"]
+    status: draft
+
+  - id: cn.1194-ningzong
+    type: succession
+    title: "寧宗在臨安即位"
+    start: "1194-07"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙擴", "趙汝愚", "韓侂冑"]}
+    kid: "皇室與大臣商定由趙擴接掌朝政，改由他主持宋廷。趙擴就是宋寧宗。"
+    sources: ["宋史·卷37"]
+    status: draft
+
+  - id: cn.1195-zhao-ruyu
+    type: politics
+    title: "趙汝愚離開相位"
+    start: "1195-02"
+    place: cn.linan-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["趙汝愚", "韓侂冑"]}
+    kid: "趙汝愚曾協助寧宗即位，後來與韓侂冑等人意見不合，被調離朝廷。"
+    sources: ["宋史·卷37", "宋史·卷392"]
+    status: draft
+
+  - id: cn.1196-qingyuan-ban
+    type: politics
+    title: "一些講學和任官受到限制"
+    start: "1196-12"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["韓侂冑", "朱熹"]}
+    kid: "朝廷把朱熹等人的學說叫作「偽學」，限制一些人任官。後來人稱這次事件為慶元黨禁。"
+    sources: ["宋史·卷37", "宋史·卷429", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1200-zhu-xi-dies
+    type: death
+    title: "朱熹在建陽病逝"
+    start: "1200-03"
+    place: cn.jianyang-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["朱熹"]}
+    kid: "在多地教過書、寫過書的朱熹，在建陽去世。後來，他對經典的解說被很多讀書人採用。"
+    sources: ["宋史·卷37", "宋史·卷429"]
+    status: draft
+
+  - id: cn.1203-xin-qiji-shaoxing
+    type: politics
+    title: "辛棄疾再獲起用"
+    start: "1203-06"
+    place: cn.yuezhou-kuaiji
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["辛棄疾"]}
+    kid: "辛棄疾離開官場一段時間後，被派去管理紹興一帶。後來他又到鎮江負責地方軍政。"
+    sources: ["宋史·卷38", "宋史·卷401"]
+    status: draft
+
+  - id: cn.1204-xin-qiji-jingkou
+    type: story
+    title: "辛棄疾到鎮江任職"
+    start: "1204-01"
+    place: cn.jingkou
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["辛棄疾"]}
+    kid: "辛棄疾來到鎮江。他登上北固亭，在詞中想起過去的戰事，也寫下對北方的牽掛。"
+    detail: "任命載於嘉泰四年，詞的具體作月沒有定論。"
+    sources: ["宋史·卷38", "宋史·卷401", "辛棄疾·永遇樂京口北固亭懷古"]
+    status: draft
+
+  - id: cn.1206-mongol-founded
+    type: founding
+    title: "鐵木真建立大蒙古國"
+    start: "~1206-03"
+    place: cn.onon-headwaters
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+    kid: "草原上的首領們聚在斡難河源，推舉鐵木真為成吉思汗。許多原本分開的部族從此由他統領。"
+    detail: "《元史·太祖紀》繫丙寅年，未載月。以春季推估，地點以河源區代表。"
+    sources: ["元史·卷1", "蒙古祕史·第202節"]
+    status: draft
+
+  - id: cn.1206-kaixi-expedition
+    type: battle
+    title: "宋朝發動開禧北伐"
+    start: "1206-05"
+    end: "1206-09"
+    place: cn.pengcheng
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["韓侂冑", "李汝翼", "郭倪"]}
+      - {polity: cn.jurchen-jin, leaders: ["紇石烈子仁"]}
+    kid: "宋軍從淮河和襄陽等地分路北上。幾支軍隊受挫，金軍反過來渡淮，宋又得守自己的城。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xuyi-cheng, cn.sizhou-huai, [118.03,33.59], cn.pengcheng]}
+      - {polity: cn.song, kind: march, path: [cn.xiangyang, cn.rang]}
+    sources: ["宋史·卷38", "金史·卷12"]
+    status: draft
+
+  - id: cn.1206-jin-retaliates
+    type: battle
+    title: "金軍分路渡淮反攻"
+    start: "1206-10"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏匡", "僕散揆"]}
+      - {polity: cn.song, leaders: ["畢再遇"]}
+    kid: "宋軍北上受挫後，金軍分路南下。畢再遇等在兩淮守城，兩國才慢慢轉向談判。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.shunchang-huai, cn.xiacai, cn.shouchun]}
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.sizhou-huai, cn.xuyi-cheng]}
+    sources: ["宋史·卷38", "金史·卷12"]
+    status: draft
+
+  - id: cn.1206-wu-xi
+    type: politics
+    title: "吳曦短暫投向金朝"
+    start: "1206-12"
+    end: "1207-03"
+    place: cn.xingzhou-han
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳曦", "安丙"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏璟"]}
+    kid: "守四川的吳曦接受金的封號，自稱蜀王。安丙等很快制止他，川陝宋軍回到宋廷指揮。"
+    detail: "開禧二年十二月受冊，三年正月公開稱王，二月下旬被殺。受封、稱王及恢復接管分開理解。"
+    sources: ["宋史·卷38", "宋史·卷475", "金史·卷12"]
+    status: draft
+
+  - id: cn.1207-xin-qiji-dies
+    type: death
+    title: "辛棄疾病逝"
+    start: "1207-09"
+    place: cn.qianshan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["辛棄疾"]}
+    kid: "辛棄疾從北方來到南宋，做過地方官，也寫了許多詞。他在江西鉛山病逝。"
+    sources: ["宋史·卷401", "稼軒詞·附錄年譜"]
+    status: draft
+
+  - id: cn.1207-han-tuozhou
+    type: death
+    title: "韓侂冑遇害，宋廷改變對金方針"
+    start: "1207-11"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["韓侂冑", "史彌遠"]}
+    kid: "北伐失利後，朝廷有人主張停戰。韓侂冑在臨安遇害，接掌政務的人繼續和金談判。"
+    sources: ["宋史·卷38", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1208-jiading-peace
+    type: alliance
+    title: "宋金定下嘉定和議"
+    start: "1208-09"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["史彌遠", "趙擴"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏璟"]}
+    kid: "南宋和金再次停戰，仍大致守原來的邊界。這次宋朝答應多送一些銀和絹。"
+    detail: "三月交涉，九月朝廷詔諭和議已成。版圖另按撤軍與交割分段。"
+    sources: ["宋史·卷39", "金史·卷12"]
+    status: draft
+
+  - id: cn.1209-xia-tribute
+    type: battle
+    title: "蒙古軍來到西夏都城附近"
+    start: "~1209-09"
+    end: "1210-01"
+    place: cn.xingqing-xixia
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+      - {polity: cn.dingnan, leaders: ["李安全"]}
+    kid: "蒙古軍沿山口逼近興慶府。西夏守住都城，後來以婚姻和進獻等方式暫時求和。"
+    detail: "《元史》記攻克夷門、進圍中興及引河灌城，月分取秋冬推估。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.heishuicheng, [105.86,39.01], cn.xingqing-xixia]}
+    sources: ["元史·卷1"]
+    status: draft
+
+  - id: cn.1209-lu-you-dies
+    type: death
+    title: "詩人陸游晚年病逝"
+    start: "1209-12"
+    place: cn.yuezhou-kuaiji
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["陸游"]}
+    kid: "陸游寫過鄉村、人情和戰事。他最後仍希望有一天南北能重新統一。"
+    detail: "傳統表作 1210 年一月，史書紀年記嘉定二年十二月。"
+    sources: ["宋史·卷395", "陸游·示兒"]
+    status: draft
