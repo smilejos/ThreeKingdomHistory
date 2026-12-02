@@ -213,8 +213,11 @@ events:
     status: "draft"
   - id: "cn.963-song-penal-code"
     type: "politics"
+    topics: ["power", "thought-arts", "tech"]
+    people: ["趙匡胤", "竇儀", "蘇曉"]
+    evidence: ["record"]
     title: "宋頒布《宋刑統》"
-    start: "963-03"
+    start: "963-07-29"
     place: "cn.dongjing-song"
     importance: 3
     sides:
@@ -223,10 +226,12 @@ events:
           - "趙匡胤"
           - "竇儀"
     kid: "朝廷整理過去的法律，把法院要用的條文編成《宋刑統》，再印成書頒發各地。"
+    detail: "取《續資治通鑑長編》建隆四年七月二十九日奏進、詔頒行。《宋會要》另有八月二日進書之說，二月則為請修刑統。"
     sources:
       - "宋史·卷1"
       - "宋史·刑法志"
       - "續資治通鑑長編·卷4"
+      - "宋會要輯稿·刑法·刑統"
     status: "draft"
   - id: "cn.963-chen-hongjin-governs"
     type: "politics"
@@ -492,6 +497,9 @@ events:
     status: "draft"
   - id: "cn.973-palace-examination"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["趙匡胤", "宋準"]
+    evidence: ["record"]
     title: "皇帝親自考選進士"
     start: "973-03"
     place: "cn.dongjing-song"
@@ -509,6 +517,9 @@ events:
     status: "draft"
   - id: "cn.974-caobin-crosses-yangtze"
     type: "battle"
+    topics: ["power", "tech"]
+    people: ["曹彬", "潘美", "樊若水"]
+    evidence: ["record"]
     title: "宋軍在采石架浮橋"
     start: "974-09"
     end: "974-10"
@@ -597,6 +608,9 @@ events:
     status: "draft"
   - id: "cn.977-taiping-yulan"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["趙光義", "李昉"]
+    evidence: ["record"]
     title: "朝廷編纂大型類書"
     start: "977-03"
     place: "cn.dongjing-song"

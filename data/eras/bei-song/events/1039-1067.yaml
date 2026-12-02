@@ -34,6 +34,9 @@ events:
     status: "draft"
   - id: "cn.1040-fan-northwest"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["范仲淹", "韓琦", "西北修寨工人"]
+    evidence: ["record"]
     title: "范仲淹到西北守邊"
     start: "1040-08"
     place: "cn.yanzhou-song"
@@ -139,6 +142,9 @@ events:
     status: "draft"
   - id: "cn.1042-liao-song-renegotiate"
     type: "alliance"
+    topics: ["power", "thought-arts"]
+    people: ["富弼", "趙禎", "耶律宗真"]
+    evidence: ["record"]
     title: "富弼出使，宋遼維持和平"
     start: "1042-09"
     place: "cn.dongjing-song"
@@ -152,6 +158,7 @@ events:
         leaders:
           - "耶律宗真"
     kid: "遼要求宋割讓關口。富弼來回談判，宋增加每年送給遼的物資，邊界大致照舊。"
+    detail: "《宋史·富弼傳》記往返談判，也記雙方就國書措辭交涉。地圖取東京議定交涉方針的起點。"
     sources:
       - "宋史·卷11"
       - "宋史·富弼傳"
@@ -213,11 +220,14 @@ events:
       - "宋史·范仲淹傳"
     status: "draft"
   - id: "cn.1046-bi-sheng"
-    type: "story"
+    type: "invention"
+    topics: ["tech"]
+    people: ["畢昇", "沈括"]
+    evidence: ["inscription"]
     title: "畢昇用活字印書"
     start: "~1046-01"
     place: "cn.dongjing-song"
-    importance: 2
+    importance: 1
     sides:
       - polity: "cn.song"
         leaders:
@@ -229,18 +239,21 @@ events:
       - "沈括·夢溪筆談卷18·技藝"
     status: "draft"
   - id: "cn.1046-yueyang-essay"
-    type: "story"
+    type: "work"
+    topics: ["thought-arts"]
+    people: ["范仲淹", "滕宗諒"]
+    evidence: ["inscription"]
     title: "范仲淹寫《岳陽樓記》"
     start: "1046-09"
-    place: "cn.yueyang-song"
-    importance: 2
+    place: "cn.rang"
+    importance: 1
     sides:
       - polity: "cn.song"
         leaders:
           - "范仲淹"
           - "滕宗諒"
     kid: "滕宗諒重修洞庭湖邊的岳陽樓，請朋友范仲淹寫文章。范仲淹用樓和湖的景色寫下自己關心的事。"
-    detail: "文章落款慶曆六年九月十五日。地點為文中岳陽樓，作者當時在鄧州任官。"
+    detail: "文章落款慶曆六年九月十五日。范仲淹當時知鄧州，地圖標鄧州州治穰縣。岳陽樓在岳州，是文中描寫的地方。"
     sources:
       - "范仲淹·岳陽樓記"
       - "宋史·范仲淹傳"
@@ -262,7 +275,10 @@ events:
       - "宋史·卷11"
     status: "draft"
   - id: "cn.1048-yellow-river-north"
-    type: "alliance"
+    type: "science"
+    topics: ["power", "tech"]
+    people: ["澶州河工", "宋廷勘河使者"]
+    evidence: ["record"]
     title: "黃河在商胡埽決口"
     start: "1048-06"
     place: "cn.chanzhou-ford"
@@ -270,7 +286,7 @@ events:
     sides:
       - polity: "cn.song"
     kid: "黃河堤防在澶州附近破口，河水改往北流。沿途許多村田淹水，需要重修堤防和安置居民。"
-    detail: "戰略地圖使用現代河道，商胡埽洪水走向見事件說明。"
+    detail: "《宋史·河渠志》記慶曆八年六月決口，朝廷遣人勘察河堤。澶州渡是河段代表點，底圖河線採現代河道。"
     sources:
       - "宋史·卷11"
       - "宋史·河渠志"
@@ -363,7 +379,10 @@ events:
       - "宋史·廣源州蠻傳"
     status: "draft"
   - id: "cn.1054-guest-star"
-    type: "story"
+    type: "science"
+    topics: ["tech"]
+    people: ["楊惟德", "北宋司天監觀星官"]
+    evidence: ["record"]
     title: "北宋觀星官記下客星"
     start: "1054-05"
     place: "cn.dongjing-song"
@@ -371,6 +390,7 @@ events:
     sides:
       - polity: "cn.song"
     kid: "觀星的人在天關附近發現一顆以前沒注意到的亮星。它過了一段時間才暗下去，今天的天文學家把它和蟹狀星雲聯繫起來。"
+    detail: "取《宋史·天文志》至和元年五月己丑，對應公曆 1054 年 7 月 4 日。五月為農曆，地圖標觀測記錄所在的京師。"
     sources:
       - "宋史·卷12"
       - "宋史·天文志"
@@ -408,6 +428,9 @@ events:
     status: "draft"
   - id: "cn.1057-su-brothers-exams"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["歐陽脩", "蘇軾", "蘇轍"]
+    evidence: ["record"]
     title: "蘇軾和蘇轍通過科舉"
     start: "1057-03"
     place: "cn.dongjing-song"
@@ -472,6 +495,9 @@ events:
     status: "draft"
   - id: "cn.1062-fengzhou-restored"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["趙禎", "府州城寨工人"]
+    evidence: ["record"]
     title: "宋重建豐州"
     start: "~1062-07"
     place: "cn.fengzhou-song"
@@ -505,6 +531,9 @@ events:
     status: "draft"
   - id: "cn.1065-pu-ritual"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["趙曙", "韓琦", "歐陽脩", "司馬光"]
+    evidence: ["record"]
     title: "朝廷討論濮王的稱號"
     start: "1065-04"
     place: "cn.dongjing-song"

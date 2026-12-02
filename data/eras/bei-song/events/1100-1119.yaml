@@ -38,6 +38,9 @@ events:
     status: "draft"
   - id: "cn.1101-su-song-dies"
     type: "death"
+    topics: ["power", "tech"]
+    people: ["蘇頌"]
+    evidence: ["record"]
     title: "蘇頌去世"
     start: "1101-05"
     place: "cn.dongjing-song"
@@ -54,6 +57,9 @@ events:
     status: "draft"
   - id: "cn.1101-su-shi-dies"
     type: "death"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾", "蘇轍"]
+    evidence: ["inscription", "record"]
     title: "蘇軾在常州去世"
     start: "1101-07"
     place: "cn.changzhou-song"
@@ -84,20 +90,25 @@ events:
       - "宋史·蔡京傳"
     status: "draft"
   - id: "cn.1102-huizong-painting"
-    type: "story"
-    title: "徽宗重視書法和繪畫"
-    start: "~1102-11"
+    type: "belief"
+    topics: ["thought-arts"]
+    people: ["趙佶", "畫學師生"]
+    evidence: ["record"]
+    title: "宋徽宗在東京設畫學"
+    start: "1104-06"
     place: "cn.dongjing-song"
     importance: 2
     sides:
       - polity: "cn.song"
         leaders:
           - "趙佶"
-    kid: "趙佶喜愛寫字和畫畫。他在宮中收藏書畫，也讓畫家在朝廷裡學習和工作。"
+    kid: "朝廷在東京辦畫學。學生練習畫山水、鳥獸和房屋，官府也用考題來選出會畫畫的人。"
+    detail: "以《宋史·徽宗紀》崇寧三年六月置書、畫、算學為日期。翰林圖畫院早於畫學。"
     sources:
       - "宋史·卷22"
       - "宋史·選舉志·畫學"
       - "宣和畫譜"
+      - "宋史·卷19·崇寧三年"
     status: "draft"
   - id: "cn.1103-huangzhou-recovered"
     type: "battle"
@@ -163,6 +174,9 @@ events:
     status: "draft"
   - id: "cn.1105-suzhou-flower-stones"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["趙佶", "朱勔", "江南運工"]
+    evidence: ["record"]
     title: "朝廷從江南運花石"
     start: "~1105-03"
     place: "cn.wu"
@@ -416,6 +430,9 @@ events:
     status: "draft"
   - id: "cn.1118-envoys-cross-sea"
     type: "alliance"
+    topics: ["power", "tech"]
+    people: ["馬政", "完顏阿骨打"]
+    evidence: ["record"]
     title: "宋使渡海去聯絡金"
     start: "1118-02"
     place: "cn.dengzhou-penglai"
@@ -446,9 +463,13 @@ events:
       - "三朝北盟會編·卷1"
     status: "draft"
   - id: "cn.1118-palace-garden"
-    type: "story"
+    type: "building"
+    topics: ["tech"]
+    people: ["趙佶", "宋廷園林工匠"]
+    evidence: ["inscription", "record"]
     title: "東京興建艮嶽"
-    start: "~1118-10"
+    start: "~1117"
+    end: "~1122"
     place: "cn.dongjing-song"
     importance: 3
     sides:
@@ -457,8 +478,10 @@ events:
           - "趙佶"
           - "童貫"
     kid: "徽宗在京城修建宮廷園林，造山、挖池，還放進運來的花木和石頭。"
+    detail: "《宋史·地理志》記政和七年始作萬歲山，宣和四年徽宗自作〈艮嶽記〉。以此約示營造至記成的時段，月份未據。"
     sources:
       - "宋史·卷85"
       - "宋史·地理志"
       - "宋史·朱勔傳"
+      - "宋徽宗·艮嶽記"
     status: "draft"
