@@ -1,0 +1,894 @@
+events:
+  - id: cn.1865-gaolouzhai
+    type: battle
+    title: "高樓寨之戰"
+    start: "1865-04"
+    place: "cn.gaolouzhai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.nian", leaders: ["賴文光", "張宗禹"]}
+      - {polity: "cn.qing", leaders: ["僧格林沁"]}
+    kid: "清將僧格林沁長途追趕捻軍，在曹州附近被捻軍包圍，最後戰死。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: [[115.42, 35.59], "cn.gaolouzhai-qing"]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·僧格林沁傳"]
+    status: draft
+
+  - id: cn.1865-jiangnan-arsenal
+    type: politics
+    title: "上海設江南製造總局"
+    start: "1865-08"
+    place: "cn.shanghai-jiangnan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章", "曾國藩"]}
+    kid: "清廷在上海把幾處機器工場合併，製造軍需，後來也翻譯科學與技術書籍。"
+    sources: ["李文忠公全集·奏稿", "江南製造局記"]
+    status: draft
+
+  - id: cn.1866-fuzhou-shipyard
+    type: politics
+    title: "清廷在馬尾設船政"
+    start: "1866-05"
+    place: "cn.fuzhou-shipyard-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠", "沈葆楨"]}
+    kid: "福州馬尾有了造船工場和學校。學生一面學外語與數學，一面學造船、開船。"
+    sources: ["左文襄公全集·奏稿", "清史稿·沈葆楨傳"]
+    status: draft
+
+  - id: cn.1867-yaqub-yarkand
+    type: battle
+    title: "阿古柏向南疆各地擴張"
+    start: "~1867-09"
+    place: "cn.yarkand-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.yaqub-beg", leaders: ["阿古柏"]}
+      - {polity: "cn.xinjiang-uprising"}
+    kid: "阿古柏的軍隊從喀什噶爾往南、往東攻城，先後控制葉爾羌、和闐等綠洲。"
+    routes:
+      - {polity: "cn.yaqub-beg", kind: "march", path: ["cn.kashgar-qing", [76.17, 38.93], "cn.yarkand-qing"]}
+    sources: ["清史稿·新疆地理志", "籌辦夷務始末·同治朝"]
+    status: draft
+
+  - id: cn.1868-nian-end
+    type: battle
+    title: "西捻軍在直隸敗散"
+    start: "1868-07"
+    place: "cn.tianjin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章", "左宗棠"]}
+      - {polity: "cn.nian", leaders: ["張宗禹"]}
+    kid: "清軍把西捻軍逼到直隸和山東交界。西捻軍敗散，捻軍的大規模戰事結束。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.tianjin-qing", [116.76, 38.31], [116.63, 37.94]]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·李鴻章傳"]
+    status: draft
+
+  - id: cn.1871-jinjibao
+    type: siege
+    title: "金積堡戰事結束"
+    start: "1871-01"
+    place: "cn.jijibao-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠", "劉松山", "劉錦棠"]}
+      - {polity: "cn.gansu-hui", leaders: ["馬化龍"]}
+    kid: "清軍圍困金積堡很久。馬化龍投降後被處死，清軍重新掌握附近地區。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.ningxia-qing", "cn.ningxia-gongbei-qing", "cn.jijibao-qing"]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·左宗棠傳"]
+    status: draft
+
+  - id: cn.1871-russia-ili
+    type: battle
+    title: "俄軍占領伊犁"
+    start: "1871-05"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.russia", leaders: ["科爾帕科夫斯基"]}
+      - {polity: "cn.xinjiang-uprising", leaders: ["伊犁地方政權"]}
+    kid: "新疆各地戰亂時，俄軍從西面進入伊犁，掌握伊犁河谷和幾座城。"
+    routes:
+      - {polity: "cn.russia", kind: "march", path: [[79.5, 43.97], [80.42, 43.93], "cn.ili-qing"]}
+    sources: ["籌辦夷務始末·同治朝", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1872-dali-end
+    type: siege
+    title: "清軍重新控制大理"
+    start: "1872-11"
+    place: "cn.dali-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["岑毓英"]}
+      - {polity: "cn.du-wenxiu", leaders: ["杜文秀"]}
+    kid: "清軍包圍大理，杜文秀身亡。他所建立的地方政權結束。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.kunming-qing", [101.55, 25.04], [100.23, 25.58], "cn.dali-qing"]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·杜文秀傳"]
+    status: draft
+
+  - id: cn.1873-suzhou-recapture
+    type: siege
+    title: "清軍攻下肅州"
+    start: "1873-08"
+    place: "cn.suzhou-gan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠", "徐占彪"]}
+      - {polity: "cn.gansu-hui", leaders: ["馬文祿"]}
+    kid: "清軍重新掌握河西走廊的肅州，打通向西運送人員、糧食和物資的道路。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.lanquan-song", [102.64, 37.93], [100.46, 38.93], "cn.suzhou-gan-qing"]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·左宗棠傳"]
+    status: draft
+
+  - id: cn.1874-mudan
+    type: battle
+    title: "日本出兵臺灣南部"
+    start: "1874-04"
+    place: "cn.shimen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["西鄉從道"]}
+      - {polity: "cn.taiwan-indigenous", leaders: ["各社守軍"]}
+    kid: "日本派軍隊到臺灣南部，與當地原住民族交戰。後來清廷與日本談判，日軍撤走。"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[120.73, 22.1], "cn.shimen-qing", "cn.mudan-qing"]}
+    sources: ["籌辦夷務始末·同治朝", "中日北京專條"]
+    status: draft
+
+  - id: cn.1874-guangxu-succession
+    type: succession
+    title: "同治帝去世，載湉繼位"
+    start: "1874-12"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["載淳", "載湉"]}
+    kid: "同治帝去世後，朝廷選年幼的載湉繼承皇位，新年起改用光緒年號。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·德宗本紀"]
+    status: draft
+
+  - id: cn.1875-zuo-command
+    type: politics
+    title: "左宗棠受命督辦新疆軍務"
+    start: "1875-03"
+    place: "cn.lanquan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠"]}
+    kid: "清廷派左宗棠處理新疆軍務。他先安排從甘肅向西運糧，再派兵進入天山附近。"
+    sources: ["左文襄公全集·奏稿", "清史稿·左宗棠傳"]
+    status: draft
+
+  - id: cn.1876-urumqi-recovered
+    type: battle
+    title: "清軍收取迪化"
+    start: "1876-07"
+    place: "cn.urumqi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["劉錦棠", "金順"]}
+      - {polity: "cn.xinjiang-uprising"}
+    kid: "清軍從天山北面進入迪化，也就是今天的烏魯木齊，接著攻向瑪納斯。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.hami-qing", "cn.barkul-qing", "cn.gucheng-qing", "cn.urumqi-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·劉錦棠傳"]
+    status: draft
+
+  - id: cn.1877-dabancheng
+    type: battle
+    title: "清軍攻過達坂城"
+    start: "1877-03"
+    place: "cn.dabancheng-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["劉錦棠"]}
+      - {polity: "cn.yaqub-beg", leaders: ["阿古柏軍"]}
+    kid: "清軍越過通往吐魯番的山口，繼續向天山南邊的綠洲進軍。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.urumqi-qing", "cn.dabancheng-qing", "cn.turpan-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·劉錦棠傳"]
+    status: draft
+
+  - id: cn.1877-xinjiang-restored
+    type: battle
+    title: "清軍收復新疆大部分地區"
+    start: "1877-12"
+    place: "cn.khotan-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠", "劉錦棠"]}
+      - {polity: "cn.yaqub-beg", leaders: ["伯克胡里"]}
+    kid: "清軍收回喀什噶爾、葉爾羌與和闐等城。伊犁仍由俄軍占領，清廷後來靠談判取回大部分伊犁。"
+    detail: "西曆1878年初南疆戰事告終，資料按光緒三年十二月登錄。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.aksu-qing", "cn.kashgar-qing", "cn.yarkand-qing", "cn.khotan-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·左宗棠傳", "清史稿·劉錦棠傳"]
+    status: draft
+
+  - id: cn.1881-ili-treaty
+    type: alliance
+    title: "清俄簽訂伊犁條約"
+    start: "1881-01"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["曾紀澤"]}
+      - {polity: "cn.russia", leaders: ["俄國使臣"]}
+    kid: "曾紀澤與俄國談判。俄國同意交還伊犁大部分地區，保留伊犁西境，清廷支付一筆費用。"
+    detail: "光緒七年正月二十六日，西曆1881年2月24日。簽約地為聖彼得堡，地圖標在受影響的伊犁。"
+    sources: ["中俄改訂條約第一、六、七條", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1882-ili-handover
+    type: politics
+    title: "清廷接收伊犁"
+    start: "~1882-02"
+    place: "cn.ili-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["金順"]}
+      - {polity: "cn.russia"}
+    kid: "條約簽訂後，清廷派官員、軍隊前往伊犁交接。西境仍由俄國管理。"
+    detail: "簽約與現地交接分開記。清方於1882年接收，月分及各堡交接次序待核。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·新疆地理志"]
+    status: draft
+
+  - id: cn.1884-hue-treaty
+    type: alliance
+    title: "法國與越南簽訂順化條約"
+    start: "1884-05"
+    place: "cn.hue-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.france", leaders: ["巴德諾"]}
+      - {polity: "cn.dai-viet", leaders: ["阮朝"]}
+    kid: "越南阮朝仍留皇帝，但法國掌握對外事務，並在越南多地駐有官員與軍隊。"
+    sources: ["法越順化條約（1884）", "清史稿·越南傳"]
+    status: draft
+
+  - id: cn.1884-foochow-battle
+    type: battle
+    title: "馬江海戰"
+    start: "1884-07"
+    place: "cn.majiang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.france", leaders: ["孤拔"]}
+      - {polity: "cn.qing", leaders: ["張佩綸"]}
+    kid: "法國艦隊進入福州馬尾，在閩江上與福建水師交戰，船政工場也遭到砲擊。"
+    routes:
+      - {polity: "cn.france", kind: "naval", path: [[119.62, 26.01], [119.51, 26.01], "cn.majiang-qing"]}
+    sources: ["籌辦夷務始末·光緒朝", "清史稿·張佩綸傳"]
+    status: draft
+
+  - id: cn.1884-tamsui-battle
+    type: battle
+    title: "滬尾之役"
+    start: "1884-08"
+    place: "cn.tamsui-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["孫開華"]}
+      - {polity: "cn.france", leaders: ["法軍"]}
+    kid: "法軍在淡水河口一帶登陸。守軍在滬尾抵抗，法軍退出岸上。"
+    routes:
+      - {polity: "cn.france", kind: "naval", path: [[121.26, 25.22], "cn.taipei-km-qing"]}
+      - {polity: "cn.france", kind: "march", path: ["cn.taipei-km-qing", "cn.tamsui-qing"]}
+    sources: ["李文忠公全集·奏稿", "清史稿·孫開華傳"]
+    status: draft
+
+  - id: cn.1884-xinjiang-province
+    type: politics
+    title: "清廷設新疆省"
+    start: "1884-09"
+    place: "cn.urumqi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["左宗棠", "劉錦棠"]}
+    kid: "清廷在新疆設省，開始增設府、州、縣，省會在迪化。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·新疆地理志"]
+    status: draft
+
+  - id: cn.1885-zhennan-battle
+    type: battle
+    title: "鎮南關交戰"
+    start: "1885-02"
+    end: "1885-02"
+    place: "cn.zhennanguan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["馮子材"]}
+      - {polity: "cn.france", leaders: ["尼格里"]}
+    kid: "法軍向關口進兵，馮子材等人守住鎮南關，再往諒山方向反擊。"
+    routes:
+      - {polity: "cn.france", kind: "march", path: ["cn.langson-qing", "cn.zhennanguan-qing"]}
+      - {polity: "cn.qing", kind: "march", path: [[106.82, 22.06], "cn.zhennanguan-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·馮子材傳"]
+    status: draft
+
+  - id: cn.1885-sino-french-treaty
+    type: alliance
+    title: "中法戰爭結束，簽訂中法新約"
+    start: "1885-04"
+    place: "cn.tianjin-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.france", leaders: ["巴德諾"]}
+    kid: "清朝和法國在天津簽約。清廷同意法國與越南訂立的條約，法軍也撤出臺灣和澎湖的據點。"
+    detail: "光緒十一年四月二十七日，西曆1885年6月9日。"
+    sources: ["中法新約", "李文忠公選集·法國議和定約摺"]
+    status: draft
+
+  - id: cn.1885-taiwan-province
+    type: politics
+    title: "清廷決定臺灣建省"
+    start: "1885-09"
+    place: "cn.taipei-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["劉銘傳"]}
+    kid: "清廷決定讓臺灣單獨設省，由劉銘傳任巡撫。之後臺灣增設官署，也開始規劃鐵路與通訊。"
+    detail: "1885年決定建省，1887年調整府縣並落實新行政區。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·劉銘傳傳"]
+    status: draft
+
+  - id: cn.1887-macau-treaty
+    type: alliance
+    title: "中葡簽訂澳門條約"
+    start: "1887-10"
+    place: "cn.macau-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["奕劻"]}
+      - {polity: "cn.portugal", leaders: ["羅沙"]}
+    kid: "清廷與葡萄牙簽約，准許葡萄牙長期管理澳門。澳門的歷史城區用地點標出。"
+    sources: ["中葡和好通商條約第二、三款"]
+    status: draft
+
+  - id: cn.1888-beiyang-fleet
+    type: politics
+    title: "北洋海軍成軍"
+    start: "1888-09"
+    place: "cn.weihai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章", "丁汝昌"]}
+    kid: "軍艦在北方港口訓練，北洋海軍有了正式章程，威海衛是主要基地之一。"
+    sources: ["北洋海軍章程", "清史稿·海軍志"]
+    status: draft
+
+  - id: cn.1894-yellow-sea
+    type: battle
+    title: "黃海海戰"
+    start: "1894-08"
+    place: "cn.yellowsea-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["伊東祐亨"]}
+      - {polity: "cn.qing", leaders: ["丁汝昌"]}
+    kid: "北洋艦隊在鴨綠江口外遇到日本軍艦。交戰後雙方都有損失，清軍多艘軍艦沉沒。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.yalu-qing", [124.09, 39.73], "cn.yellowsea-qing"]}
+      - {polity: "cn.japan", kind: "naval", path: [[123.77, 38.87], "cn.yellowsea-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "日本海軍軍令部《明治二十七八年海戰史》"]
+    status: draft
+
+  - id: cn.1894-xingzhonghui
+    type: founding
+    title: "孫中山在檀香山組織興中會"
+    start: "1894-10"
+    place: "cn.honolulu-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["孫中山"]}
+    kid: "孫中山向海外華人說明改革中國的想法，召集會員，在檀香山成立興中會。"
+    detail: "地點在本圖之外。人物早期組織只見事件卡，軍政府的版圖始於武昌起義。"
+    sources: ["興中會章程", "孫中山《建國方略》"]
+    status: draft
+
+  - id: cn.1894-liaodong-south
+    type: battle
+    title: "日軍攻取大連灣與旅順"
+    start: "1894-10"
+    place: "cn.dalian-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["大山巖"]}
+      - {polity: "cn.qing"}
+    kid: "日軍登上遼東半島，沿岸南下，奪取大連灣和旅順。清軍失去兩個重要港口。"
+    detail: "大連灣與旅順分別在西曆1894年11月7日及21日易手。"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[122.08, 39.29], "cn.dalian-qing", [121.4, 38.97], "cn.port-arthur-qing"]}
+    sources: ["清實錄·德宗景皇帝實錄", "日本參謀本部《明治二十七八年日清戰史》"]
+    status: draft
+
+  - id: cn.1895-weihai-battle
+    type: siege
+    title: "北洋艦隊在威海衛戰敗"
+    start: "1895-01"
+    place: "cn.weihai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["伊東祐亨"]}
+      - {polity: "cn.qing", leaders: ["丁汝昌"]}
+    kid: "日軍從陸上和海上進攻威海衛。北洋艦隊被困在港內，最後交出軍艦。"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: [[122.37, 37.35], [122.29, 37.48], [122.24, 37.5]]}
+    sources: ["清實錄·德宗景皇帝實錄", "日本海軍軍令部《明治二十七八年海戰史》"]
+    status: draft
+
+  - id: cn.1895-shimonoseki
+    type: alliance
+    title: "甲午戰爭結束，簽訂馬關條約"
+    start: "1895-03"
+    place: "cn.shimonoseki-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.japan", leaders: ["伊藤博文"]}
+    kid: "清廷打輸甲午戰爭，與日本簽約，把臺灣和澎湖等地割給日本。臺灣居民有人組織抵抗。"
+    detail: "光緒二十一年三月二十三簽約，四月十四交換批准。條約也割遼東半島，日軍占領與後來歸還的範圍另記。"
+    sources: ["馬關條約第二、十、十一款", "清實錄·德宗景皇帝實錄"]
+    status: draft
+
+  - id: cn.1895-gongche
+    type: politics
+    title: "赴京應試的讀書人上書"
+    start: "1895-04"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["康有為", "梁啟超"]}
+    kid: "北京有不少來參加考試的讀書人。他們聽說割地、賠款的消息，有人寫信請朝廷改變政策。"
+    detail: "各省舉人多次呈文。約千人聯署的那一件是否正式遞入，有不同考證。"
+    sources: ["公車上書", "康南海自編年譜"]
+    status: draft
+
+  - id: cn.1895-taiwan-republic
+    type: founding
+    title: "臺灣民主國成立"
+    start: "1895-05-02"
+    place: "cn.taipei-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiwan-republic", leaders: ["唐景崧"]}
+      - {polity: "cn.japan"}
+    kid: "部分臺灣官民宣布成立臺灣民主國，希望阻止日本接管。日軍隨後在北部登陸。"
+    sources: ["臺灣民主國獨立宣言", "臺灣總督府檔案"]
+    status: draft
+
+  - id: cn.1895-japan-tainan
+    type: battle
+    title: "日本軍隊進入臺南"
+    start: "1895-09"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["北白川宮能久親王"]}
+      - {polity: "cn.taiwan-republic", leaders: ["劉永福"]}
+    kid: "日軍在臺灣北部登陸後向南進兵。臺南失守，臺灣民主國結束。各地後來仍有抵抗。"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.changhua-qing", "cn.chiayi-qing", [120.26, 23.12], "cn.baodao-tainan-qing"]}
+    sources: ["臺灣總督府檔案", "讓臺記"]
+    status: draft
+
+  - id: cn.1895-liaodong-return
+    type: alliance
+    title: "日本同意交還遼東半島"
+    start: "1895-09"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.japan", leaders: ["林董"]}
+    kid: "俄、德、法三國要求日本退還遼東半島。清朝支付費用，日本同意交回這片地方。"
+    sources: ["遼南條約", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1898-jiaozhou-lease
+    type: alliance
+    title: "德國租借膠州灣"
+    start: "1898-02"
+    place: "cn.jiaozhou-bay-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.germany", leaders: ["海靖"]}
+    kid: "清廷與德國簽訂條約，德國在約定期間管理膠州灣及周邊地區。"
+    sources: ["膠澳租界條約"]
+    status: draft
+
+  - id: cn.1898-port-arthur-lease
+    type: alliance
+    title: "俄國租借旅順、大連"
+    start: "1898-03"
+    place: "cn.port-arthur-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.russia", leaders: ["巴布羅福"]}
+    kid: "清廷准許俄國租借遼東半島南端。旅順軍港和大連港依租約交俄方管理。"
+    detail: "旅順和大連各用一個地點呈現。"
+    sources: ["旅大租地條約"]
+    status: draft
+
+  - id: cn.1898-new-territories-lease
+    type: alliance
+    title: "英國租借香港新界"
+    start: "1898-04"
+    place: "cn.newterritories-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.britain", leaders: ["竇納樂"]}
+    kid: "清廷與英國簽約，英國在約定期間租用界限街以北的一些地方和島嶼。"
+    detail: "租借範圍與先前割讓的香港島、九龍南部有別。"
+    sources: ["展拓香港界址專條"]
+    status: draft
+
+  - id: cn.1898-hundred-days
+    type: politics
+    title: "戊戌變法"
+    start: "1898-04"
+    end: "1898-08"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["載湉", "康有為", "梁啟超", "慈禧"]}
+    kid: "光緒帝下令改辦學校、整頓官署，希望國家變強。百多天後慈禧再掌朝政，多項新政停止。"
+    detail: "光緒二十四年四月二十三日頒《明定國是詔》，八月初六日政變。"
+    sources: ["清實錄·德宗景皇帝實錄", "明定國是詔", "清史稿·德宗本紀"]
+    status: draft
+
+  - id: cn.1898-weihai-lease
+    type: alliance
+    title: "英國租借威海衛"
+    start: "1898-05"
+    place: "cn.weihai-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.britain", leaders: ["竇納樂"]}
+    kid: "清廷和英國訂約，英國取得對威海衛和劉公島等地的管理權。"
+    sources: ["訂租威海衛專條"]
+    status: draft
+
+  - id: cn.1899-yihetuan-pingyuan
+    type: battle
+    title: "義和團在山東起事"
+    start: "1899-09"
+    place: "cn.pingyuan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.local", leaders: ["朱紅燈"]}
+      - {polity: "cn.qing", leaders: ["地方官兵"]}
+    kid: "山東的一支義和拳隊伍與地方官兵交戰。隔年義和團活動擴大到北京、天津。"
+    routes:
+      - {polity: "cn.local", kind: "march", path: [[116.3, 37.21], "cn.pingyuan-qing"]}
+    sources: ["義和團檔案史料", "清史稿·袁世凱傳"]
+    status: draft
+
+  - id: cn.1899-kwangchow-lease
+    type: alliance
+    title: "法國租借廣州灣"
+    start: "1899-10"
+    place: "cn.guangzhouwan-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing"}
+    kid: "清廷和法國訂下廣州灣租約。這個海灣在今天的廣東湛江。"
+    sources: ["廣州灣租界條約"]
+    status: draft
+
+  - id: cn.1900-boxers-allies
+    type: battle
+    title: "義和團與八國聯軍"
+    start: "1900-05"
+    end: "1900-07"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["清軍"], team: 1}
+      - {polity: "cn.local", leaders: ["義和團"], team: 1}
+      - {polity: "cn.eight-power-alliance", leaders: ["聯軍"], team: 2}
+    kid: "義和團進入北京等地，攻擊教堂與教民。八國聯軍由天津向北京進兵，攻入北京，清廷往西撤離。"
+    detail: "聯軍包括英、俄、日、法、美、德、義大利與奧匈帝國。前段西摩爾聯軍和八月攻京部隊的路線不同，圖中以天津至北京的通道示意。各地清軍與義和團的關係各異。"
+    routes:
+      - {polity: "cn.eight-power-alliance", kind: "march", path: ["cn.tianjin-qing", "cn.langfang-qing", "cn.tongzhou-qing", "cn.beijing-qing"]}
+      - {polity: "cn.qing", kind: "retreat", path: ["cn.beijing-qing", "cn.zhuozhou-jin", "cn.baoding-qing", "cn.xian-qing"]}
+    sources: ["籌辦夷務始末·光緒朝", "義和團檔案史料", "清史稿·德宗本紀"]
+    status: draft
+
+  - id: cn.1900-new-policies
+    type: politics
+    title: "清廷下詔推動新政"
+    start: "1900-12"
+    place: "cn.xian-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["慈禧", "載湉"]}
+    kid: "清廷請各地官員提出改革辦法，後來陸續改學校、軍隊和官署。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·德宗本紀"]
+    status: draft
+
+  - id: cn.1901-boxer-protocol
+    type: alliance
+    title: "清廷簽訂辛丑條約"
+    start: "1901-07"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章", "奕劻"]}
+      - {polity: "cn.britain", leaders: ["薩道義"]}
+    kid: "清廷同意支付大量賠款，外國軍隊也獲准在一些地方駐守。這筆賠款稱為庚子賠款。"
+    sources: ["辛丑條約第六、七、九款", "清實錄·德宗景皇帝實錄"]
+    status: draft
+
+  - id: cn.1905-mukden
+    type: battle
+    title: "日俄軍隊在奉天交戰"
+    start: "1905-02"
+    place: "cn.mukden-tiexi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["大山巖"]}
+      - {polity: "cn.russia", leaders: ["庫羅帕特金"]}
+    kid: "日本和俄國在中國東北交戰。日軍攻到奉天附近，俄軍後來向北撤退。"
+    routes:
+      - {polity: "cn.russia", kind: "retreat", path: ["cn.mukden-tiexi-qing", [123.84, 42.3], [124.82, 43.17], "cn.changchun-qing"]}
+      - {polity: "cn.japan", kind: "march", path: ["cn.yingkou-qing", [122.84, 40.94], "cn.mukden-tiexi-qing"]}
+    sources: ["朴次茅斯條約", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1905-tongmenghui
+    type: founding
+    title: "同盟會在東京成立"
+    start: "1905-07"
+    place: "cn.tokyo-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["孫中山", "黃興"]}
+    kid: "幾個革命團體在日本東京組成同盟會，推舉孫中山主持，提出建立共和國的目標。"
+    sources: ["中國同盟會總章", "孫中山《建國方略》"]
+    status: draft
+
+  - id: cn.1905-exams-abolished
+    type: politics
+    title: "清廷停止科舉考試"
+    start: "1905-08"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["載湉", "袁世凱"]}
+    kid: "清廷決定從下一次起停辦科舉，鼓勵年輕人到各地的新式學校上學。"
+    sources: ["清實錄·德宗景皇帝實錄", "清史稿·選舉志"]
+    status: draft
+
+  - id: cn.1908-constitution-outline
+    type: politics
+    title: "清廷公布憲法大綱"
+    start: "1908-08"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["載湉", "慈禧"]}
+    kid: "清廷公布籌備立憲的文件，規畫設議院，也保留皇帝很大的權力。"
+    sources: ["欽定憲法大綱", "清實錄·德宗景皇帝實錄"]
+    status: draft
+
+  - id: cn.1908-puyi-succession
+    type: succession
+    title: "光緒帝去世，溥儀被立為帝"
+    start: "1908-10"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["載湉", "溥儀", "載灃"]}
+    kid: "光緒帝去世，年幼的溥儀被立為皇帝，由父親載灃代管政務。慈禧在隔日去世。"
+    sources: ["清實錄·宣統政紀", "清史稿·宣統皇帝本紀"]
+    status: draft
+
+  - id: cn.1910-korea-annexation
+    type: politics
+    title: "日本併吞大韓帝國"
+    start: "1910-07"
+    place: "cn.seoul-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", leaders: ["寺內正毅"]}
+      - {polity: "cn.joseon", leaders: ["純宗"]}
+    kid: "日本公布條約，把朝鮮改由日本管理。大韓帝國的皇帝失去政權。"
+    sources: ["日韓併合條約", "純宗實錄"]
+    status: draft
+
+  - id: cn.1911-huanghuagang
+    type: battle
+    title: "廣州起義與黃花崗"
+    start: "1911-03"
+    place: "cn.huanghuagang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["黃興"]}
+      - {polity: "cn.qing", leaders: ["官兵"]}
+    kid: "黃興帶領革命隊伍在廣州起事。起義失敗，後來有人將犧牲者安葬在黃花崗。"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: [[113.26, 23.128], [113.265, 23.135]]}
+    sources: ["廣州三月二十九革命史", "清實錄·宣統政紀"]
+    status: draft
+
+  - id: cn.1911-railway-protection
+    type: politics
+    title: "四川保路運動擴大"
+    start: "1911-07"
+    place: "cn.sichuan-rail-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["趙爾豐"]}
+      - {polity: "cn.local", leaders: ["四川保路同志會"]}
+    kid: "四川有人反對清廷收回地方鐵路。成都的抗議發生傷亡，各地響應，朝廷從湖北等地調兵入川。"
+    sources: ["清實錄·宣統政紀", "四川保路運動史料"]
+    status: draft
+
+  - id: cn.1911-wuchang-uprising
+    type: battle
+    title: "武昌起義"
+    start: "1911-08-19"
+    place: "cn.chuangyi-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["新軍", "黎元洪"]}
+      - {polity: "cn.qing", leaders: ["瑞澂"]}
+    kid: "武昌的新軍起兵。起義軍攻下城內官署、成立軍政府，其他省很快有了響應。"
+    detail: "宣統三年八月十九日，西曆1911年10月10日。"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: [[114.31, 30.53], "cn.chuangyi-qing", [114.297, 30.551]]}
+    sources: ["武昌開國實錄", "清實錄·宣統政紀"]
+    status: draft
+
+  - id: cn.1911-first-provinces
+    type: politics
+    title: "湖南、陝西響應起義"
+    start: "1911-09"
+    place: "cn.changsha-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["焦達峰", "陳作新", "陝西新軍"]}
+      - {polity: "cn.qing"}
+    kid: "湖南和陝西都成立軍政府，江西九江等地隨後響應。清廷掌握的府城逐漸減少。"
+    sources: ["清實錄·宣統政紀", "武昌開國實錄"]
+    status: draft
+
+  - id: cn.1911-southern-provinces
+    type: politics
+    title: "雲南與南方多省先後獨立"
+    start: "1911-09"
+    place: "cn.kunming-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔡鍔", "唐繼堯"]}
+    kid: "雲南新軍在昆明起事。貴州、浙江、江蘇、廣西、福建和廣東也先後另立軍政府。"
+    sources: ["清實錄·宣統政紀", "雲南光復紀要"]
+    status: draft
+
+  - id: cn.1911-shandong-independence
+    type: politics
+    title: "山東短暫宣布獨立"
+    start: "1911-09-23"
+    end: "1911-10-04"
+    place: "cn.jinan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["孫寶琦"]}
+      - {polity: "cn.qing"}
+    kid: "濟南一度宣布脫離清廷，十一天後取消。山東的地方官署仍由清廷掌握。"
+    detail: "西曆1911年11月13日宣布，11月24日取消。"
+    sources: ["申報1911年12月4日", "孫寶琦九月二十三日致清內閣電"]
+    status: draft
+
+  - id: cn.1911-north-south-talks
+    type: alliance
+    title: "南北代表在上海議和"
+    start: "1911-10"
+    place: "cn.shanghai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["伍廷芳"]}
+      - {polity: "cn.qing", leaders: ["唐紹儀"]}
+    kid: "北京和南方軍政府各派代表到上海，談停火，也商量中國應採用哪一種政體。"
+    sources: ["南北議和史料", "清實錄·宣統政紀"]
+    status: draft
+
+  - id: cn.1911-hanyang-recaptured
+    type: battle
+    title: "清軍重取漢陽"
+    start: "1911-10-07"
+    place: "cn.hanyang-song"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["馮國璋"]}
+      - {polity: "cn.roc", leaders: ["黃興"]}
+    kid: "清軍從漢口過江攻下漢陽，起義軍退守武昌，兩方後來停火談判。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.hankou-qing", [114.27, 30.57], "cn.hanyang-song"]}
+    sources: ["清實錄·宣統政紀", "武昌開國實錄"]
+    status: draft
+
+  - id: cn.1911-nanjing-revolution
+    type: siege
+    title: "革命軍攻下南京"
+    start: "1911-10-12"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["徐紹楨"]}
+      - {polity: "cn.qing", leaders: ["張勳"]}
+    kid: "江浙等地的軍隊共同攻取南京。這座城後來成為臨時政府的所在地。"
+    routes:
+      - {polity: "cn.roc", kind: "naval", path: ["cn.zhenjiang-qing", "cn.baguazhou-qing", "cn.pukou-qing"]}
+      - {polity: "cn.roc", kind: "march", path: [[118.87, 32.06], [118.84, 32.03], "cn.nanjing-qing"]}
+    sources: ["清實錄·宣統政紀", "中華民國開國史"]
+    status: draft
+
+  - id: cn.1911-mongolia-independence
+    type: founding
+    title: "外蒙古擁立博克多汗"
+    start: "1911-11-10"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mongolia-bogd", leaders: ["第八世哲布尊丹巴"]}
+      - {polity: "cn.qing"}
+    kid: "外蒙古王公在庫倫宣布獨立，擁立第八世哲布尊丹巴為博克多汗。"
+    detail: "首都與核心四部換色。科布多到1912年才易手，終點仍保留清色。"
+    sources: ["蒙古獨立宣言", "清史稿·宣統皇帝本紀"]
+    status: draft
+
+  - id: cn.1911-republic
+    type: founding
+    title: "中華民國臨時政府成立"
+    start: "1911-11-13"
+    place: "cn.nanjing-president-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["孫中山", "黎元洪"]}
+    kid: "孫中山在南京就任臨時大總統。臨時政府成立時，北京仍由清廷掌握。"
+    detail: "宣統三年十一月十三日，西曆1912年1月1日。畫面上的年份按紀年年顯示1911。"
+    sources: ["中華民國臨時政府公報", "孫中山臨時大總統就職宣言"]
+    status: draft
+
+  - id: cn.1911-ili-uprising
+    type: politics
+    title: "伊犁成立軍政府"
+    start: "1911-11-19"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["楊纘緒"]}
+      - {polity: "cn.qing", leaders: ["志銳"]}
+    kid: "伊犁的革命軍攻取惠遠城，成立軍政府。新疆省城迪化仍由清廷任命的巡撫管理。"
+    detail: "起義在西曆1912年1月7日，為宣統三年十一月。"
+    sources: ["伊犁辛亥革命史料", "清實錄·宣統政紀"]
+    status: draft
+
+  - id: cn.1911-abdication
+    type: surrender
+    title: "清帝退位"
+    start: "1911-12"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["溥儀", "隆裕皇太后", "袁世凱"]}
+      - {polity: "cn.roc", leaders: ["孫中山"]}
+    kid: "南北談判後，隆裕皇太后代表年幼的溥儀宣布退位。清朝結束，南北政府開始交接。"
+    detail: "宣統三年十二月二十五日，西曆1912年2月12日。地圖保留退位當時南北各自掌握的地方。"
+    sources: ["清帝退位詔書", "中華民國臨時政府公報"]
+    status: draft

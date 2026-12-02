@@ -1,0 +1,693 @@
+events:
+  - id: cn.1690-ulan-butung
+    type: battle
+    title: "烏蘭布通之戰"
+    start: "1690-08"
+    place: "cn.ulanbutung-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["福全"]}
+      - {polity: "cn.dzungar", leaders: ["噶爾丹"]}
+    kid: "噶爾丹帶兵南下。清軍在烏蘭布通和他交戰，準噶爾軍隨後撤走。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.gubeikou", "cn.jehol-qing", "cn.ulanbutung-qing"]}
+      - {polity: "cn.dzungar", kind: "march", path: ["cn.urga-qing", [116.05, 44.15], "cn.ulanbutung-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "親征平定朔漠方略"]
+    status: draft
+
+  - id: cn.1691-dolonnor
+    type: alliance
+    title: "多倫會盟"
+    start: "1691-05"
+    place: "cn.duolun-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+      - {polity: "cn.khalkha", leaders: ["喀爾喀王公"]}
+    kid: "康熙帝和喀爾喀王公在多倫會面。清廷此後按盟旗的方式管理喀爾喀，王公仍管領自己的部眾。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.1696-jaomodo
+    type: battle
+    title: "昭莫多之戰"
+    start: "1696-05"
+    place: "cn.jaomodo-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["費揚古"]}
+      - {polity: "cn.dzungar", leaders: ["噶爾丹"]}
+    kid: "清軍從幾個方向進入草原。噶爾丹的軍隊撤退時，在昭莫多遭到費揚古攔截。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.guihua-route-qing", [105.68, 43.7], [106.61, 46.42], "cn.jaomodo-qing"]}
+      - {polity: "cn.dzungar", kind: "retreat", path: [[110.56, 47.31], "cn.jaomodo-qing"]}
+    sources: ["親征平定朔漠方略", "清實錄·聖祖仁皇帝實錄"]
+    status: draft
+
+  - id: cn.1697-hami-affiliation
+    type: alliance
+    title: "哈密首領歸附清廷"
+    start: "~1697-01"
+    place: "cn.hami-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.hami-khan", leaders: ["額貝都拉"]}
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "哈密首領歸附清廷，得到封號。哈密仍由當地首領治理，並成為清廷往天山的一處據點。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.1697-galdan-death
+    type: death
+    title: "噶爾丹去世"
+    start: "1697-03"
+    place: "cn.uliastai-route-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dzungar", leaders: ["噶爾丹"]}
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "噶爾丹在退往蒙古西部途中去世。準噶爾的權力轉到伊犁一帶的策妄阿喇布坦手中。"
+    detail: "地點取蒙古西部退路，死亡地原文作阿察阿穆塔臺。"
+    sources: ["親征平定朔漠方略", "清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.1708-atlas-survey
+    type: politics
+    title: "各地開始實測地圖"
+    start: "~1708-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁", "雷孝思"]}
+    kid: "清廷派人量各地的位置和距離。這些測量後來用來製作《皇輿全覽圖》。"
+    sources: ["皇輿全覽圖", "清實錄·聖祖仁皇帝實錄"]
+    status: draft
+
+  - id: cn.1712-ding-tax
+    type: politics
+    title: "清廷固定人丁稅額"
+    start: "1712-02"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "康熙帝下令，各地按當時登記的人丁數收稅。此後新增的人口，暫不另加人丁稅。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·食貨志"]
+    status: draft
+
+  - id: cn.1716-kangxi-dict
+    type: politics
+    title: "《康熙字典》編成"
+    start: "~1716-06"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "《康熙字典》按部首排字。讀書人可以比對字音、字義，以及古書怎麼用這個字。"
+    sources: ["康熙字典·御製序"]
+    status: draft
+
+  - id: cn.1717-dzungar-lhasa
+    type: battle
+    title: "準噶爾軍攻入拉薩"
+    start: "1717-11"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dzungar", leaders: ["大策凌敦多布"]}
+      - {polity: "cn.khoshut", leaders: ["拉藏汗"]}
+    kid: "準噶爾軍進入拉薩，和碩特汗拉藏汗身亡。西藏的政局再次變動。"
+    routes:
+      - {polity: "cn.dzungar", kind: "march", path: ["cn.khotan-qing", [83.35, 34.75], [87.25, 31.49], [90.12, 30.47], "cn.lhasa-qing"]}
+    sources: ["清史稿·藩部傳", "衛藏通志"]
+    status: draft
+
+  - id: cn.1720-qing-tibet
+    type: battle
+    title: "清軍入藏"
+    start: "1720-08"
+    place: "cn.lhasa-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["延信", "噶爾弼"]}
+      - {polity: "cn.dzungar", leaders: ["大策凌敦多布"]}
+      - {polity: "cn.ganden", leaders: ["格桑嘉措"]}
+    kid: "清軍從青海和四川進入西藏，準噶爾軍撤走。清廷護送第七世達賴喇嘛到拉薩，地方政府繼續處理日常政事。"
+    detail: "圖上先反映藏政府恢復；1727年起另記清廷常駐辦事大臣，1751年改以清色表示中央監督加深。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.dajianlu-qing", "cn.chamdo-qing", [95.27, 30.74], "cn.lhasa-qing"]}
+      - {polity: "cn.qing", kind: "march", path: ["cn.xining-qing", [97.01, 33.0], [93.5, 31.48], "cn.lhasa-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·西藏傳"]
+    status: draft
+
+  - id: cn.1721-zhu-yigui
+    type: battle
+    title: "朱一貴起事"
+    start: "1721-04"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["藍廷珍", "施世驃"]}
+      - {polity: "cn.local", leaders: ["朱一貴"]}
+    kid: "一支隊伍在臺灣南部起兵，朱一貴一度攻入府城。清廷調福建水師渡海，收回府城。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.xiamen-qing", "cn.penghu-qing", "cn.luermen-qing", "cn.baodao-tainan-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "臺灣外紀"]
+    status: draft
+
+  - id: cn.1722-yongzheng-succession
+    type: succession
+    title: "康熙帝去世，胤禛即位"
+    start: "1722-11"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁", "胤禛"]}
+    kid: "康熙帝在暢春園病逝，皇子胤禛繼位，隔年使用雍正年號。"
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·世宗本紀"]
+    status: draft
+
+  - id: cn.1723-kokonor-revolt
+    type: politics
+    title: "羅卜藏丹津在青海舉兵"
+    start: "1723-08"
+    place: "cn.kokonor-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.khoshut", leaders: ["羅卜藏丹津"]}
+      - {polity: "cn.qing", leaders: ["年羹堯"]}
+    kid: "羅卜藏丹津想重新集合青海的蒙古各部，與山川另一側的清軍對抗。"
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·青海厄魯特傳"]
+    status: draft
+
+  - id: cn.1724-kokonor-qing
+    type: battle
+    title: "清軍控制青海湖一帶"
+    start: "1724-02"
+    place: "cn.kokonor-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["年羹堯", "岳鍾琪"]}
+      - {polity: "cn.khoshut", leaders: ["羅卜藏丹津"]}
+    kid: "清軍攻向青海牧地，羅卜藏丹津逃往準噶爾。清廷後來在西寧派官員管理青海各旗事務。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.xining-qing", [101.1, 36.7], "cn.kokonor-qing"]}
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·岳鍾琪傳"]
+    status: draft
+
+  - id: cn.1726-gaitu-guiliu
+    type: politics
+    title: "西南推行改土歸流"
+    start: "1726-07"
+    place: "cn.kunming-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["鄂爾泰"]}
+    kid: "清廷在西南一些地方撤換世襲首領，改派能調任的官員。各地有的交接，有的抵抗。"
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·鄂爾泰傳"]
+    status: draft
+
+  - id: cn.1727-kyakhta-delineation
+    type: alliance
+    title: "清俄議定蒙古北界"
+    start: "1727-08"
+    place: "cn.kyakhta-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["策凌"]}
+      - {polity: "cn.russia", leaders: ["薩瓦"]}
+    kid: "清朝和俄國的使者勘查蒙古北邊，訂出邊界，並安排交易地點。"
+    sources: ["中俄布連斯奇條約", "中俄恰克圖條約"]
+    status: draft
+
+  - id: cn.1727-tibet-residents
+    type: politics
+    title: "清廷在拉薩設常駐大臣"
+    start: "1727-12"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["僧格", "馬喇"]}
+      - {polity: "cn.ganden"}
+    kid: "清廷向拉薩派大臣常駐，與西藏的地方官員處理軍政事務。此後大臣的職權仍有變化。"
+    detail: "雍正五年因藏內衝突派員入藏，常駐機構逐步建立。"
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·西藏傳"]
+    status: draft
+
+  - id: cn.1729-junji
+    type: politics
+    title: "雍正帝設軍機房"
+    start: "~1729-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["胤禛"]}
+    kid: "西北用兵時，雍正帝讓幾位大臣集中辦理軍事文書。這個機構後來成為軍機處，也處理其他政務。"
+    detail: "軍機房始於雍正年間，設立年與更名年有不同說法。"
+    sources: ["清史稿·軍機大臣年表序", "樞垣記略"]
+    status: draft
+
+  - id: cn.1731-khoton-lake
+    type: battle
+    title: "和通泊之戰"
+    start: "~1731-06"
+    place: "cn.altay-route-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dzungar", leaders: ["大策凌敦多布"]}
+      - {polity: "cn.qing", leaders: ["傅爾丹"]}
+    kid: "清軍從蒙古西部進軍。準噶爾軍在和通泊一帶伏擊，清軍受挫。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.kobdo-qing", [89.06, 48.32], "cn.altay-route-qing"]}
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·傅爾丹傳"]
+    status: draft
+
+  - id: cn.1732-erdene-zuu
+    type: battle
+    title: "額爾德尼昭附近交戰"
+    start: "1732-08"
+    place: "cn.uliastai-route-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["策凌"]}
+      - {polity: "cn.dzungar", leaders: ["小策凌敦多布"]}
+    kid: "準噶爾軍再次東進，喀爾喀將領策凌率清軍反擊，暫時守住蒙古中部。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.urga-qing", [103.85, 47.2], [102.84, 47.2]]}
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·策凌傳"]
+    status: draft
+
+  - id: cn.1735-miao-revolt
+    type: battle
+    title: "黔東南爆發衝突"
+    start: "~1735-04"
+    place: "cn.liping-route-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["張廣泗"]}
+      - {polity: "cn.local", leaders: ["地方各寨"]}
+    kid: "清廷在貴州增設官署後，地方因管地和徵收問題發生衝突，軍隊和一些苗寨交戰。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.zhenyuan-route-qing", [108.61, 26.67], "cn.liping-route-qing"]}
+    sources: ["清實錄·世宗憲皇帝實錄", "清史稿·張廣泗傳"]
+    status: draft
+
+  - id: cn.1735-qianlong-succession
+    type: succession
+    title: "雍正帝去世，弘曆即位"
+    start: "1735-08"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["胤禛", "弘曆"]}
+    kid: "雍正帝去世，皇子弘曆繼位，隔年改元乾隆。"
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·高宗本紀"]
+    status: draft
+
+  - id: cn.1747-jinchuan-first
+    type: siege
+    title: "第一次金川之役"
+    start: "1747-03"
+    end: "1749-02"
+    place: "cn.jinchuan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["張廣泗", "傅恆"]}
+      - {polity: "cn.local", leaders: ["莎羅奔"]}
+    kid: "四川西部兩個土司起爭端，清廷派兵進入金川山谷。清軍難以攻破山地堡壘，最後接受大金川土司投降。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.chengdu", [103.62, 31.01], "cn.maogong-qing", "cn.jinchuan-qing"]}
+    sources: ["清實錄·高宗純皇帝實錄", "平定金川方略"]
+    status: draft
+
+  - id: cn.1750-lhasa-crisis
+    type: politics
+    title: "拉薩發生政治衝突"
+    start: "1750-10"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["傅清", "拉布敦"]}
+      - {polity: "cn.ganden", leaders: ["珠爾默特那木札勒"]}
+    kid: "駐藏大臣與管事的藏方首領發生衝突，雙方都有人遇害。清廷隨後調整西藏的治理制度。"
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·西藏傳"]
+    status: draft
+
+  - id: cn.1751-tibet-regulations
+    type: politics
+    title: "清廷調整西藏辦事制度"
+    start: "1751-04"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["弘曆", "策楞"]}
+      - {polity: "cn.ganden", leaders: ["七世達賴喇嘛"]}
+    kid: "西藏由達賴喇嘛與噶廈議政，駐藏大臣也負責監督。地圖從這次制度調整起，以清色呈現中央監督下的藏區。"
+    sources: ["酌定西藏善後章程十三條", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1755-ili-first
+    type: battle
+    title: "清軍進入伊犁"
+    start: "1755-02"
+    end: "1755-05"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["班第", "阿睦爾撒納"]}
+      - {polity: "cn.dzungar", leaders: ["達瓦齊"]}
+    kid: "準噶爾領袖爭權。阿睦爾撒納投清後，清軍從北面和東面進到伊犁，俘獲達瓦齊。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.uliastai-route-qing", "cn.kobdo-qing", "cn.altay-route-qing", "cn.tarbagatai-qing", "cn.ili-qing"]}
+      - {polity: "cn.qing", kind: "march", path: ["cn.barkul-qing", "cn.urumqi-qing", [85.62, 44.33], "cn.ili-qing"]}
+    sources: ["平定準噶爾方略·正編", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1755-amursana
+    type: politics
+    title: "阿睦爾撒納起兵反清"
+    start: "1755-08"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dzungar", leaders: ["阿睦爾撒納"]}
+      - {polity: "cn.qing", leaders: ["班第"]}
+    kid: "阿睦爾撒納想統領準噶爾各部。清廷打算分開治理，他回到伊犁召集部眾起兵。"
+    sources: ["平定準噶爾方略·正編", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1757-ili-final
+    type: battle
+    title: "清軍再次控制伊犁"
+    start: "~1757-06"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["兆惠"]}
+      - {polity: "cn.dzungar", leaders: ["阿睦爾撒納"]}
+    kid: "清軍重新進入伊犁。阿睦爾撒納向俄國逃走，準噶爾各部遭遇戰爭、遷移和疫病。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.urumqi-qing", [85.62, 44.33], "cn.ili-qing"]}
+    sources: ["平定準噶爾方略·正編", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1758-black-river
+    type: siege
+    title: "葉爾羌黑水營交戰"
+    start: "1758-10"
+    end: "1759-01"
+    place: "cn.yarkand-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.altishahr", leaders: ["霍集占"]}
+      - {polity: "cn.qing", leaders: ["兆惠", "富德"]}
+    kid: "清軍進到葉爾羌附近，被當地軍隊圍住。援軍從阿克蘇一帶趕來解圍。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.aksu-qing", "cn.kashgar-qing", "cn.yarkand-qing"]}
+    sources: ["平定準噶爾方略·正編", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1759-altishahr-fall
+    type: battle
+    title: "清廷控制天山南北"
+    start: "1759-09"
+    place: "cn.yarkand-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["兆惠", "富德"]}
+      - {polity: "cn.altishahr", leaders: ["波羅尼都", "霍集占"]}
+    kid: "準噶爾政權瓦解後，清軍又在南疆與兩名和卓的部隊交戰。清軍最後掌握喀什噶爾和葉爾羌等綠洲。"
+    detail: "南疆各城在夏季至秋季先後易手。此月以兩名和卓於巴達克山身亡、戰事告終呈現。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.aksu-qing", "cn.kashgar-qing", "cn.yarkand-qing"]}
+      - {polity: "cn.altishahr", kind: "retreat", path: ["cn.yarkand-qing", "cn.tashkurgan-qing", [73.66, 37.2]]}
+    sources: ["平定準噶爾方略·正編", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1762-ili-general
+    type: politics
+    title: "清廷設伊犁將軍"
+    start: "1762-10"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["明瑞"]}
+    kid: "清廷派將軍駐守伊犁。各地由不同官員管理，伊犁將軍負責天山南北的軍務與聯絡。"
+    sources: ["清實錄·高宗純皇帝實錄", "嘉慶重修一統志·伊犁"]
+    status: draft
+
+  - id: cn.1765-ush-revolt
+    type: siege
+    title: "烏什居民起事"
+    start: "1765-02"
+    place: "cn.ush-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["明瑞"]}
+      - {polity: "cn.local", leaders: ["賴黑木圖拉"]}
+    kid: "烏什居民因官員的苛待起事。清軍圍攻多月，重新控制城池。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.aksu-qing", "cn.ush-qing"]}
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·新疆地理志"]
+    status: draft
+
+  - id: cn.1767-burma-campaign
+    type: battle
+    title: "清軍從雲南進攻緬甸"
+    start: "~1767-09"
+    end: "1768-02"
+    place: "cn.jinqing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["明瑞"]}
+      - {polity: "cn.local", leaders: ["緬甸貢榜王朝"]}
+    kid: "清軍從雲南南下，深入緬甸後補給困難，最後撤回邊境。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.jinqing-qing", [98.49, 25.02], [97.84, 24.04], [97.33, 23.74], [96.13, 22.09]]}
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·緬甸傳"]
+    status: draft
+
+  - id: cn.1771-torghut
+    type: migration
+    title: "土爾扈特人東返"
+    start: "1771-06"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["弘曆"]}
+      - {polity: "cn.local", leaders: ["渥巴錫"]}
+    kid: "渥巴錫帶土爾扈特人離開伏爾加河流域，經過漫長旅程到達天山附近，清廷安排牧地。"
+    sources: ["清實錄·高宗純皇帝實錄", "土爾扈特全部歸順記"]
+    status: draft
+
+  - id: cn.1771-jinchuan-second
+    type: siege
+    title: "第二次金川之役"
+    start: "1771-07"
+    end: "1776-02"
+    place: "cn.jinchuan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["阿桂"]}
+      - {polity: "cn.local", leaders: ["索諾木", "僧格桑"]}
+    kid: "清軍進入大小金川，花了數年攻下山地堡壘。清廷往後在當地設官和駐軍。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.chengdu", [103.61, 31.01], "cn.maogong-qing", "cn.xiaojinchuan-qing", "cn.jinchuan-qing"]}
+    sources: ["平定兩金川方略", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1772-siku-project
+    type: politics
+    title: "清廷向各地徵書"
+    start: "1772-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["弘曆"]}
+    kid: "乾隆帝命人向各地尋找書籍，希望把它們分門別類整理。有些書獲抄存，有些因朝廷禁令被查禁。"
+    sources: ["清實錄·高宗純皇帝實錄", "四庫全書總目"]
+    status: draft
+
+  - id: cn.1781-salar-revolt
+    type: battle
+    title: "循化起事波及蘭州"
+    start: "1781-03"
+    place: "cn.lanquan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["阿桂"]}
+      - {polity: "cn.local", leaders: ["蘇四十三"]}
+    kid: "循化一帶的衝突擴展到蘭州附近。清廷派兵守城並平定起事。"
+    routes:
+      - {polity: "cn.local", kind: "march", path: ["cn.jishishan-qing", [103.56, 36.1], "cn.lanquan-song"]}
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·阿桂傳"]
+    status: draft
+
+  - id: cn.1786-lin-shuangwen
+    type: battle
+    title: "林爽文事件"
+    start: "1786-11"
+    end: "1788-01"
+    place: "cn.changhua-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["福康安"]}
+      - {polity: "cn.local", leaders: ["林爽文"]}
+    kid: "林爽文等人在臺灣中部起兵，攻下彰化。清廷派兵渡海，解了諸羅的包圍，後來捕獲林爽文。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.quanzhou-tang", "cn.penghu-qing", [119.99, 23.91], "cn.lukang-qing"]}
+      - {polity: "cn.qing", kind: "march", path: ["cn.lukang-qing", "cn.changhua-qing", "cn.chiayi-qing"]}
+    sources: ["欽定平定臺灣紀略", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1788-tay-son
+    type: battle
+    title: "清軍在越南撤退"
+    start: "1788-11"
+    end: "1789-01"
+    place: "cn.hanoi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dai-viet", leaders: ["阮惠"]}
+      - {polity: "cn.qing", leaders: ["孫士毅"]}
+    kid: "清軍應黎氏方面請求進入越南。西山軍在昇龍附近反擊，清軍退回廣西。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.zhennanguan-qing", "cn.langson-qing", [106.17, 21.23], "cn.hanoi-qing"]}
+      - {polity: "cn.dai-viet", kind: "march", path: [[105.89, 20.74], [105.84, 20.96], "cn.hanoi-qing"]}
+    sources: ["清實錄·高宗純皇帝實錄", "清史稿·越南傳"]
+    status: draft
+
+  - id: cn.1791-gurkha
+    type: battle
+    title: "廓爾喀之役"
+    start: "~1791-07"
+    end: "1792-08"
+    place: "cn.shigatse-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["福康安"]}
+      - {polity: "cn.local", leaders: ["廓爾喀軍"]}
+    kid: "廓爾喀軍越過喜馬拉雅山到西藏。清廷派兵反擊，兩方最後議和。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.lhasa-qing", "cn.shigatse-qing", [86.0, 28.2], [85.37, 28.02]]}
+    sources: ["欽定廓爾喀紀略", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1793-tibetan-reform
+    type: politics
+    title: "清廷頒行西藏善後章程"
+    start: "1793-01"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["福康安"]}
+      - {polity: "cn.ganden", leaders: ["八世達賴喇嘛"]}
+    kid: "與廓爾喀議和後，清廷規定駐藏大臣、地方官員如何辦事，也訂出選認轉世靈童的抽籤辦法。"
+    sources: ["欽定藏內善後章程二十九條", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.1793-macartney
+    type: alliance
+    title: "馬戛爾尼使團到熱河"
+    start: "1793-08"
+    place: "cn.jehol-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["弘曆"]}
+      - {polity: "cn.britain", leaders: ["馬戛爾尼"]}
+    kid: "英國使團在熱河見乾隆帝，希望增加貿易口岸。乾隆帝收到禮物，拒絕了英國提出的多項要求。"
+    detail: "乾隆五十八年八月初十覲見，西曆1793年9月14日。"
+    sources: ["清實錄·高宗純皇帝實錄", "乾隆致英王敕書", "馬戛爾尼使團日記"]
+    status: draft
+
+  - id: cn.1796-jiaqing-succession
+    type: succession
+    title: "乾隆帝傳位給嘉慶帝"
+    start: "1796-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["弘曆", "顒琰"]}
+    kid: "乾隆帝把皇位交給兒子顒琰，自己當太上皇。一些重要政務仍由乾隆帝決定。"
+    sources: ["清實錄·仁宗睿皇帝實錄", "清史稿·仁宗本紀"]
+    status: draft
+
+  - id: cn.1796-white-lotus
+    type: battle
+    title: "白蓮教起事"
+    start: "1796-01"
+    end: "1804-09"
+    place: "cn.xiangyang"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["額勒登保", "德楞泰"]}
+      - {polity: "cn.local", leaders: ["白蓮教各隊"]}
+    kid: "湖北、四川和陝西等地有隊伍先後起兵。他們常在山區移動，與清兵交戰多年。"
+    routes:
+      - {polity: "cn.local", kind: "march", path: ["cn.xiangyang", [110.99, 32.81], [109.7, 32.37], [107.73, 32.14], "cn.sichuan-dazhou-qing"]}
+    sources: ["欽定剿平三省邪匪方略", "清實錄·仁宗睿皇帝實錄"]
+    status: draft
+
+  - id: cn.1799-heshen
+    type: politics
+    title: "嘉慶帝查辦和珅"
+    start: "1799-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["顒琰", "和珅"]}
+    kid: "乾隆帝去世後，嘉慶帝開始自己處理政事，下令查辦乾隆年間的權臣和珅。"
+    sources: ["清實錄·仁宗睿皇帝實錄", "清史稿·和珅傳"]
+    status: draft
+
+  - id: cn.1802-nguyen-unify
+    type: founding
+    title: "阮福映建立阮朝"
+    start: "1802-05"
+    place: "cn.hue-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.dai-viet", leaders: ["阮福映"]}
+    kid: "阮福映從越南南部起兵，攻入富春和昇龍，建立阮朝。"
+    sources: ["大南實錄·正編第一紀", "清史稿·越南傳"]
+    status: draft
+
+  - id: cn.1804-vietnam-name
+    type: alliance
+    title: "阮朝使用越南國號"
+    start: "1804-02"
+    place: "cn.hanoi-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.dai-viet", leaders: ["阮福映"]}
+      - {polity: "cn.qing", leaders: ["顒琰"]}
+    kid: "阮朝統一之後，清廷派使者冊封國王，國號定為越南。"
+    sources: ["清實錄·仁宗睿皇帝實錄", "大南實錄"]
+    status: draft
+
+  - id: cn.1813-heavenly-principle
+    type: battle
+    title: "天理教徒攻入宮門"
+    start: "1813-09"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["旻寧"]}
+      - {polity: "cn.local", leaders: ["林清"]}
+    kid: "天理教徒聚集在北京內外，有人衝進皇宮大門。皇子旻寧與守衛抵抗，起事很快被平息。"
+    routes:
+      - {polity: "cn.local", kind: "raid", path: [[116.35, 39.9], [116.39, 39.913], "cn.beijing-qing"]}
+    sources: ["清實錄·仁宗睿皇帝實錄", "清史稿·仁宗本紀"]
+    status: draft
+
+  - id: cn.1820-daoguang-succession
+    type: succession
+    title: "嘉慶帝在熱河去世"
+    start: "1820-07"
+    place: "cn.jehol-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["顒琰", "旻寧"]}
+    kid: "嘉慶帝在熱河行宮去世，旻寧繼位，第二年改元道光。"
+    sources: ["清實錄·宣宗成皇帝實錄", "清史稿·宣宗本紀"]
+    status: draft

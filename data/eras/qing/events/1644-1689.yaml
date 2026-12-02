@@ -1,0 +1,959 @@
+events:
+  - id: cn.1644-dashun-beijing
+    type: battle
+    title: "李自成進北京，崇禎帝自縊"
+    start: "1644-03-19"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.dashun", leaders: ["李自成"]}
+      - {polity: "cn.ming", leaders: ["朱由檢"]}
+    kid: "李自成的軍隊沿著北方道路打進北京。崇禎帝在城北的煤山自縊，明朝失去京城。"
+    detail: "崇禎十七年三月十九，西曆1644年4月25日。"
+    routes:
+      - {polity: "cn.dashun", kind: "march", path: ["cn.yunzhong-datong", "cn.zhangjiakou-qing", "cn.beijing-qing"]}
+    sources: ["明史·莊烈帝本紀", "清實錄·世祖章皇帝實錄卷四"]
+    status: draft
+
+  - id: cn.1644-shanhaiguan
+    type: battle
+    title: "山海關之戰"
+    start: "1644-04"
+    place: "cn.shanhaiguan-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["多爾袞"], team: 1}
+      - {polity: "cn.ming", leaders: ["吳三桂"], team: 1}
+      - {polity: "cn.dashun", leaders: ["李自成"], team: 2}
+    kid: "李自成東進攻打山海關。守關的吳三桂聯合多爾袞，大順軍敗退，清軍得以入關。"
+    detail: "順治元年四月二十二交戰，西曆1644年5月27日。吳三桂原為明將，臨戰歸附清廷。"
+    routes:
+      - {polity: "cn.dashun", kind: "march", path: ["cn.beijing-qing", "cn.shanhaiguan-qing"]}
+      - {polity: "cn.qing", kind: "march", path: ["cn.ningyuan-qing", "cn.shanhaiguan-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄卷四", "明史·流賊傳"]
+    status: draft
+
+  - id: cn.1644-dashun-retreat
+    type: politics
+    title: "李自成撤出北京"
+    start: "1644-04"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dashun", leaders: ["李自成"]}
+    kid: "山海關戰敗後，李自成回到北京，隨即帶大順軍向西撤退。"
+    routes:
+      - {polity: "cn.dashun", kind: "retreat", path: ["cn.beijing-qing", "cn.tongguan", "cn.xian-qing"]}
+    sources: ["明史·流賊傳"]
+    status: draft
+
+  - id: cn.1644-qing-beijing
+    type: politics
+    title: "清軍進北京"
+    start: "1644-05"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["多爾袞"]}
+    kid: "多爾袞進入北京。大順軍已經離城，清廷開始接管京城。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.shanhaiguan-qing", "cn.tongzhou-qing", "cn.beijing-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄卷五"]
+    status: draft
+
+  - id: cn.1644-hongguang
+    type: succession
+    title: "南京立弘光帝"
+    start: "1644-05"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["朱由崧"]}
+    kid: "南方的明朝官員擁立福王朱由崧在南京即位，次年改元弘光。"
+    sources: ["小腆紀年附考", "明史·諸王傳"]
+    status: draft
+
+  - id: cn.1644-daxi
+    type: founding
+    title: "張獻忠進成都，建立大西"
+    start: "1644-08"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - {polity: "cn.zhang-xianzhong", leaders: ["張獻忠"]}
+    kid: "張獻忠打下成都，把這裡當作大本營，後來稱帝，國號大西。"
+    sources: ["明史·流賊傳", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1644-qing-capital
+    type: founding
+    title: "清朝定都北京"
+    start: "1644-10"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["福臨"]}
+    kid: "順治帝在北京再次舉行即位典禮，宣告清朝以北京為都城。"
+    sources: ["清實錄·世祖章皇帝實錄卷十", "清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.1645-tongguan
+    type: battle
+    title: "清軍攻過潼關"
+    start: "1645-01"
+    place: "cn.tongguan"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["多鐸"]}
+      - {polity: "cn.dashun", leaders: ["李自成"]}
+    kid: "清軍從河南攻到潼關。大順退離關口，清軍接著進入西安。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.kaifeng-song", "cn.tongguan", "cn.xian-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄", "明史·流賊傳"]
+    status: draft
+
+  - id: cn.1645-yangzhou
+    type: siege
+    title: "清軍攻下揚州"
+    start: "1645-04"
+    place: "cn.yangzhou-jiangdu"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["多鐸"]}
+      - {polity: "cn.ming", leaders: ["史可法"]}
+    kid: "史可法守揚州。清軍攻下城後，許多居民遇害，史可法也被殺。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.gaoyou-sui", "cn.yangzhou-jiangdu"]}
+    sources: ["揚州十日記", "清實錄·世祖章皇帝實錄", "明史·史可法傳"]
+    status: draft
+
+  - id: cn.1645-nanjing
+    type: surrender
+    title: "清軍渡江，南京失守"
+    start: "1645-05"
+    place: "cn.nanjing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["多鐸"]}
+      - {polity: "cn.ming", leaders: ["朱由崧"]}
+    kid: "清軍從揚州渡過長江。弘光帝離開南京，南京的官員向清軍投降。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.yangzhou-jiangdu", "cn.guazhou-qing", "cn.zhenjiang-qing", "cn.nanjing-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄", "明史·史可法傳"]
+    status: draft
+
+  - id: cn.1645-li-zicheng-end
+    type: death
+    title: "李自成在撤退途中身亡"
+    start: "1645-05"
+    place: "cn.wuchang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dashun", leaders: ["李自成"]}
+    kid: "大順失去西安後南撤。李自成在湖北一帶身亡，有些大順部隊後來與南明合作。"
+    detail: "死亡地點有通山九宮山等說。卡片置於武昌，代表撤退所經的長江中游。"
+    sources: ["明史·流賊傳", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1645-queue
+    type: politics
+    title: "清廷再頒剃髮令"
+    start: "1645-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["多爾袞"]}
+    kid: "清廷要求男子按新規定剃髮、留辮。許多人反對，有些地方因而起兵。"
+    sources: ["清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1645-hangzhou
+    type: surrender
+    title: "杭州潞王開城"
+    start: "1645-06"
+    place: "cn.linan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["博洛"]}
+      - {polity: "cn.ming", leaders: ["朱常淓"]}
+    kid: "南京失守後，杭州一度由潞王朱常淓監國。清軍近城時，他向清軍投降。"
+    sources: ["清實錄·世祖章皇帝實錄", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1645-longwu
+    type: succession
+    title: "朱聿鍵在福州即位"
+    start: "1645-閏06"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.ming-longwu", leaders: ["朱聿鍵", "鄭芝龍"]}
+    kid: "南京失守後，福建的官員和鄭芝龍等人擁護朱聿鍵。他在福州即位，改元隆武。"
+    sources: ["小腆紀年附考", "明史·諸王傳"]
+    status: draft
+
+  - id: cn.1645-lu-regent
+    type: politics
+    title: "魯王在紹興監國"
+    start: "1645-閏06"
+    place: "cn.yuezhou-kuaiji"
+    importance: 2
+    sides:
+      - {polity: "cn.ming-lu", leaders: ["朱以海", "張煌言"]}
+    kid: "浙江的官員和將領請魯王朱以海主持政事。他在紹興組織軍隊守住錢塘江南岸。"
+    sources: ["小腆紀年附考", "明史·諸王傳"]
+    status: draft
+
+  - id: cn.1645-jiading
+    type: siege
+    title: "嘉定守城"
+    start: "1645-閏06"
+    place: "cn.jiading-js-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李成棟"]}
+      - {polity: "cn.ming", leaders: ["侯峒曾", "黃淳耀"]}
+    kid: "嘉定人聚集起來抵抗清軍。城池幾次易手，許多居民在清軍進城後遇害。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.shanghai-qing", "cn.nanxiang-qing", "cn.jiading-js-qing"]}
+    sources: ["嘉定屠城紀略", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1645-jiangyin
+    type: siege
+    title: "江陰抗拒剃髮令"
+    start: "1645-07"
+    place: "cn.jiangyin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["劉良佐"]}
+      - {polity: "cn.ming", leaders: ["閻應元"]}
+    kid: "江陰居民反對剃髮令，組織隊伍守城。清軍圍攻數月，城破後許多居民遇害。"
+    detail: "守城橫跨閏六月至八月。卡片以七月集中圍攻呈現。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.changzhou-song", "cn.jiangyin-qing"]}
+    sources: ["江陰城守紀", "清史稿·劉良佐傳"]
+    status: draft
+
+  - id: cn.1646-qianjiang
+    type: battle
+    title: "清軍渡錢塘江"
+    start: "1646-06"
+    place: "cn.yuezhou-kuaiji"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["博洛"]}
+      - {polity: "cn.ming-lu", leaders: ["朱以海"]}
+    kid: "清軍過江攻向紹興。魯王離開城池，轉往東南沿海繼續抵抗。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.linan-song", [120.24, 30.24], "cn.yuezhou-kuaiji"]}
+    sources: ["清實錄·世祖章皇帝實錄", "明史·諸王傳"]
+    status: draft
+
+  - id: cn.1646-longwu-end
+    type: death
+    title: "隆武朝廷失去福州"
+    start: "1646-08"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["博洛"]}
+      - {polity: "cn.ming-longwu", leaders: ["朱聿鍵"]}
+    kid: "清軍進入福建，隆武帝離開福州，後在汀州被俘身亡。"
+    routes:
+      - {polity: "cn.ming-longwu", kind: "retreat", path: ["cn.fuzhou-tang", "cn.zhangzhou-song", "cn.wuping-qing"]}
+    sources: ["小腆紀年附考", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1646-shaowu
+    type: succession
+    title: "廣州與肇慶各立朝廷"
+    start: "1646-11"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming-shaowu", leaders: ["朱聿鐭"]}
+      - {polity: "cn.ming", leaders: ["朱由榔"]}
+    kid: "朱聿鐭在廣州即位。朱由榔在肇慶也即位，兩個南明朝廷同時存在。"
+    sources: ["小腆紀年附考", "明史·諸王傳"]
+    status: draft
+
+  - id: cn.1646-daxi-end
+    type: battle
+    title: "張獻忠在川北戰死"
+    start: "1646-11"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["豪格"]}
+      - {polity: "cn.zhang-xianzhong", leaders: ["張獻忠"]}
+    kid: "清軍進到四川北部，張獻忠在交戰時身亡。大西的部分將領帶部隊往南。"
+    detail: "清方記載戰地為西充鳳凰山一帶。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.xian-qing", "cn.hanzhong-route-qing", "cn.jianmen-pass", "cn.xichong-qing"]}
+      - {polity: "cn.zhang-xianzhong", kind: "retreat", path: ["cn.xichong-qing", "cn.suining-route-qing", "cn.chongqing-song"]}
+    sources: ["清實錄·世祖章皇帝實錄", "明史·流賊傳"]
+    status: draft
+
+  - id: cn.1646-guangzhou-first
+    type: siege
+    title: "清軍首次攻取廣州"
+    start: "1646-12"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李成棟"]}
+      - {polity: "cn.ming-shaowu", leaders: ["朱聿鐭"]}
+    kid: "李成棟攻進廣州，紹武朝廷結束。永曆朝廷退往廣西。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.zhangzhou-song", [116.75, 23.28], [114.09, 22.16], "cn.guangzhou-qing"]}
+    sources: ["小腆紀年附考", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1648-jin-shenghuan
+    type: politics
+    title: "金聲桓在江西轉投南明"
+    start: "1648-01"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["金聲桓", "王得仁"]}
+      - {polity: "cn.qing"}
+    kid: "原受清廷任用的金聲桓、王得仁在南昌改奉南明，清軍隨後出兵江西。"
+    sources: ["清史稿·世祖本紀", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1648-li-chengdong
+    type: politics
+    title: "李成棟在廣東轉投南明"
+    start: "1648-04"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["李成棟"]}
+      - {polity: "cn.qing"}
+    kid: "李成棟原本替清廷攻打廣東。這一次他宣布效忠永曆帝，後者得以回到肇慶。"
+    sources: ["小腆紀年附考", "清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.1648-jiang-xiang
+    type: siege
+    title: "姜瓖據大同反清"
+    start: "1648-12"
+    place: "cn.yunzhong-datong"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["多爾袞"]}
+      - {polity: "cn.jiang-xiang", leaders: ["姜瓖"]}
+    kid: "姜瓖在大同舉兵。清軍從北方幾處進來，圍困大同直到次年八月。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.beijing-qing", "cn.zhangjiakou-qing", "cn.yunzhong-datong"]}
+    sources: ["清實錄·世祖章皇帝實錄", "清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.1649-nanchang-recaptured
+    type: siege
+    title: "清軍重取南昌"
+    start: "1649-01"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["譚泰"]}
+      - {polity: "cn.ming", leaders: ["金聲桓", "王得仁"]}
+    kid: "清軍長期圍困南昌後攻進城，金聲桓與王得仁的部隊失去江西的主要據點。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.jiujiang-qing", "cn.lukou-qing", [116.13, 28.98], "cn.nanchang"]}
+    sources: ["清實錄·世祖章皇帝實錄", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1649-datong-end
+    type: siege
+    title: "大同開城"
+    start: "1649-08"
+    place: "cn.yunzhong-datong"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["阿濟格"]}
+      - {polity: "cn.jiang-xiang", leaders: ["姜瓖"]}
+    kid: "大同久圍之後，城中的將領殺了姜瓖，開城降清。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.zhangjiakou-qing", "cn.yunzhong-datong"]}
+    sources: ["清實錄·世祖章皇帝實錄", "清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.1650-guangzhou-recaptured
+    type: siege
+    title: "清軍再取廣州"
+    start: "1650-11"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["尚可喜", "耿繼茂"]}
+      - {polity: "cn.ming"}
+    kid: "尚可喜和耿繼茂的軍隊攻下廣州。城破後許多居民遇害，永曆朝廷向西撤退。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.guangzhou-outer-qing", "cn.guangzhou-qing"]}
+    sources: ["小腆紀年附考", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1650-dorgon
+    type: death
+    title: "多爾袞去世"
+    start: "1650-12"
+    place: "cn.jehol-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["多爾袞"]}
+    kid: "多爾袞在塞外去世。隔年順治帝開始自己處理政事。"
+    sources: ["清史稿·世祖本紀", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1651-zhoushan
+    type: siege
+    title: "清軍攻下舟山"
+    start: "1651-08"
+    place: "cn.zhoushan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["陳錦"]}
+      - {polity: "cn.ming-lu", leaders: ["朱以海", "張名振"]}
+    kid: "魯王一方以舟山為海上據點。清軍進攻後，魯王撤向金門。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.ningbo-zhenhai-qing", [121.91, 30.01], "cn.zhoushan-qing"]}
+    sources: ["小腆紀年附考", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.1652-guilin
+    type: battle
+    title: "李定國攻取桂林"
+    start: "1652-07"
+    place: "cn.guilin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["李定國"]}
+      - {polity: "cn.qing", leaders: ["孔有德"]}
+    kid: "南明將領李定國從湖南武岡往南出兵，打下桂林，永曆朝廷一度收回廣西多處。"
+    routes:
+      - {polity: "cn.ming", kind: "march", path: [[110.63, 26.73], [111.07, 25.94], [110.68, 25.61], "cn.guilin-qing"]}
+    sources: ["小腆紀年·卷十八", "清史列傳·卷七十八"]
+    status: draft
+
+  - id: cn.1652-hengzhou
+    type: battle
+    title: "衡州交戰"
+    start: "1652-11"
+    place: "cn.hengzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["李定國"]}
+      - {polity: "cn.qing", leaders: ["尼堪"]}
+    kid: "清軍南下與李定國交戰。李定國在衡州附近取勝，清將尼堪戰死。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.changsha-qing", "cn.xiangtan-qing", "cn.hengzhou-qing"]}
+      - {polity: "cn.ming", kind: "march", path: ["cn.guizi-qing", "cn.mingyuelou-qing", "cn.hengzhou-qing"]}
+    sources: ["小腆紀年附考", "清史稿·宗室尼堪傳"]
+    status: draft
+
+  - id: cn.1654-xinhui
+    type: siege
+    title: "李定國圍新會"
+    start: "1654-06"
+    end: "1654-12"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["尚可喜"]}
+      - {polity: "cn.ming", leaders: ["李定國"]}
+    kid: "李定國打到廣東新會。清朝援軍抵達後，南明軍從新會撤退。"
+    routes:
+      - {polity: "cn.ming", kind: "march", path: ["cn.zhaoqing-qing", [112.73, 22.69], "cn.xinhui-qing"]}
+    sources: ["小腆紀年附考", "清史稿·尚可喜傳"]
+    status: draft
+
+  - id: cn.1656-yongli-kunming
+    type: migration
+    title: "永曆帝移駐昆明"
+    start: "1656-08"
+    place: "cn.kunming-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["朱由榔", "孫可望", "李定國"]}
+    kid: "李定國迎永曆帝到昆明。雲南成為南明最後幾年的主要據點。"
+    sources: ["小腆紀年附考", "明史·流賊傳"]
+    status: draft
+
+  - id: cn.1657-sun-kewang
+    type: politics
+    title: "孫可望投清"
+    start: "1657-11"
+    place: "cn.guiyang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["孫可望"]}
+      - {polity: "cn.ming", leaders: ["李定國"]}
+    kid: "孫可望和李定國爭權，出兵失敗後投靠清廷，告知清軍通往西南的道路。"
+    sources: ["小腆紀年附考", "清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.1658-yunnan-advance
+    type: battle
+    title: "清軍進入雲南"
+    start: "1658-閏11"
+    place: "cn.kunming-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["吳三桂", "多尼"]}
+      - {polity: "cn.ming", leaders: ["李定國"]}
+    kid: "清軍從四川、貴州和廣西三路進雲南。永曆帝離開昆明，向西避走。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.guiyang-qing", "cn.qujing-route-qing", "cn.kunming-qing"]}
+      - {polity: "cn.qing", kind: "march", path: ["cn.chongqing-song", "cn.sichuan-jiading-qing", "cn.shuifu-qing", "cn.zhaotong-route-qing", "cn.kunming-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1659-yongli-burma
+    type: migration
+    title: "永曆帝逃往緬甸"
+    start: "1659-01"
+    place: "cn.jinqing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ming", leaders: ["朱由榔"]}
+    kid: "清軍進逼雲南西部，永曆帝經過永昌府後進入緬甸，南明仍有人在邊境抵抗。"
+    routes:
+      - {polity: "cn.ming", kind: "retreat", path: ["cn.kunming-qing", "cn.dali-qing", "cn.jinqing-qing", [98.55, 25.03], [97.85, 24.02]]}
+    sources: ["小腆紀年附考", "清史稿·吳三桂傳"]
+    status: draft
+
+  - id: cn.1659-zheng-nanjing
+    type: siege
+    title: "鄭成功沿長江攻南京"
+    start: "1659-06"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["管效忠"]}
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭成功"]}
+    kid: "鄭成功和張煌言帶船隊進長江，攻抵南京附近。清軍反擊後，鄭成功退回海上。"
+    detail: "此役的鄭軍是後來渡臺的同一個集團。"
+    routes:
+      - {polity: "cn.zheng-taiwan", kind: "naval", path: ["cn.zhoushan-qing", [122.21, 31.12], "cn.wusongkou-qing", "cn.jiangyin-qing", "cn.zhenjiang-qing", "cn.nanjing-qing"]}
+    sources: ["清實錄·世祖章皇帝實錄", "臺灣外紀", "小腆紀年附考"]
+    status: draft
+
+  - id: cn.1661-shunzhi-end
+    type: succession
+    title: "順治帝去世，玄燁即位"
+    start: "1661-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["福臨", "玄燁"]}
+    kid: "順治帝去世，年幼的玄燁繼位。幾位大臣先替他處理政務，次年改元康熙。"
+    sources: ["清實錄·世祖章皇帝實錄", "清史稿·聖祖本紀"]
+    status: draft
+
+  - id: cn.1661-zheng-crossing
+    type: battle
+    title: "鄭成功渡海到臺灣"
+    start: "1661-03"
+    place: "cn.luermen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭成功"]}
+      - {polity: "cn.dutch-formosa", leaders: ["揆一"]}
+    kid: "鄭成功的船隊從金門出發，經澎湖和鹿耳門進入臺江，接著包圍荷蘭的堡壘。"
+    detail: "三月二十三從料羅灣出發，四月初入鹿耳門。"
+    routes:
+      - {polity: "cn.zheng-taiwan", kind: "naval", path: ["cn.liaoluo-qing", "cn.penghu-qing", "cn.luermen-qing", "cn.baodao-tainan-qing"]}
+    sources: ["熱蘭遮城日誌", "臺灣外紀"]
+    status: draft
+
+  - id: cn.1661-coastal-evacuation
+    type: migration
+    title: "沿海百姓奉令內遷"
+    start: "1661-08"
+    place: "cn.xiamen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["福臨"]}
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭成功"]}
+    kid: "清廷為切斷鄭軍取得糧食和物資的管道，下令部分沿海居民離開家園，搬到內地。"
+    detail: "各省發令和實施有先後，月分採順治十八年詔令。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·王來任傳"]
+    status: draft
+
+  - id: cn.1661-zeelandia
+    type: surrender
+    title: "荷蘭守軍交出熱蘭遮城"
+    start: "1661-12"
+    place: "cn.anping-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭成功"]}
+      - {polity: "cn.dutch-formosa", leaders: ["揆一"]}
+    kid: "鄭成功圍住熱蘭遮城好幾個月。守城的荷蘭長官揆一簽約投降，鄭軍接管堡壘。"
+    detail: "順治十八年、永曆十五年十二月十三日簽約，西曆1662年2月1日。北部和山地各社的控制另有變化。"
+    routes:
+      - {polity: "cn.zheng-taiwan", kind: "march", path: ["cn.baodao-tainan-qing", "cn.anping-qing"]}
+    sources: ["熱蘭遮城日誌", "鄭成功與揆一投降協議"]
+    status: draft
+
+  - id: cn.1662-yongli-end
+    type: death
+    title: "永曆帝遇害，南明朝廷結束"
+    start: "1662-04"
+    place: "cn.kunming-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.ming", leaders: ["朱由榔"]}
+      - {polity: "cn.qing", leaders: ["吳三桂"]}
+    kid: "吳三桂從緬甸帶回永曆帝，在昆明殺害他。這個南明朝廷從此結束，鄭氏仍在臺灣沿用永曆年號。"
+    sources: ["小腆紀年附考", "清史稿·吳三桂傳"]
+    status: draft
+
+  - id: cn.1662-zheng-ching
+    type: succession
+    title: "鄭成功去世，鄭氏由鄭經接掌"
+    start: "1662-05"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭成功", "鄭經"]}
+    kid: "鄭成功病逝。鄭氏集團一度爭權，鄭經從金門渡海，後來掌握臺灣的政權。"
+    sources: ["臺灣外紀", "清史稿·鄭成功傳"]
+    status: draft
+
+  - id: cn.1667-kangxi-direct
+    type: politics
+    title: "康熙帝親政"
+    start: "1667-07"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "康熙帝成年後開始親自主持朝政，輔政大臣仍有很大的權力。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·聖祖本紀"]
+    status: draft
+
+  - id: cn.1669-oboi
+    type: politics
+    title: "康熙帝拘捕鰲拜"
+    start: "1669-05"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁", "鰲拜"]}
+    kid: "鰲拜本來是輔佐幼帝的大臣。康熙帝親政後拘捕他，能更直接下令辦事。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·鰲拜傳"]
+    status: draft
+
+  - id: cn.1673-remove-feudatories
+    type: politics
+    title: "清廷議定撤藩"
+    start: "1673-07"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁", "尚可喜", "吳三桂", "耿精忠"]}
+    kid: "尚可喜想回遼東養老，清廷決定把三位王的軍隊和管理區收回。吳三桂等人不願交出權力。"
+    sources: ["清史稿·聖祖本紀", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1673-three-feudatories
+    type: politics
+    title: "吳三桂起兵，三藩之亂開始"
+    start: "1673-11"
+    place: "cn.kunming-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.wu-zhou", leaders: ["吳三桂"]}
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "原替清廷鎮守雲南的吳三桂起兵。他的軍隊向貴州、湖南進發，福建和廣東後來也有人響應。"
+    detail: "起事自康熙十二年十一月，至二十年十月清軍入昆明。"
+    routes:
+      - {polity: "cn.wu-zhou", kind: "march", path: ["cn.kunming-qing", "cn.qujing-route-qing", "cn.guiyang-qing", "cn.guizi-qing", "cn.hengzhou-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1674-geng-revolt
+    type: politics
+    title: "耿精忠在福建起兵"
+    start: "1674-03"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.geng-jingzhong", leaders: ["耿精忠"]}
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "耿精忠在福州起兵，軍隊進入浙江南部、江西東部，後來遭清軍反擊。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·耿精忠傳"]
+    status: draft
+
+  - id: cn.1674-wu-hunan
+    type: battle
+    title: "吳軍進到洞庭湖"
+    start: "1674-04"
+    place: "cn.yuezhou-wudai"
+    importance: 2
+    sides:
+      - {polity: "cn.wu-zhou", leaders: ["吳三桂"]}
+      - {polity: "cn.qing"}
+    kid: "吳三桂的軍隊由貴州向東，佔據湖南多處，並控制洞庭湖畔的岳州。"
+    routes:
+      - {polity: "cn.wu-zhou", kind: "naval", path: ["cn.changsha-qing", [112.91, 28.83], "cn.yueyang-ford-qing", "cn.yuezhou-wudai"]}
+    sources: ["平定三逆方略", "清史稿·吳三桂傳"]
+    status: draft
+
+  - id: cn.1674-zheng-fujian
+    type: battle
+    title: "鄭經的軍隊返回福建沿海"
+    start: "1674-08"
+    place: "cn.xiamen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭經"]}
+      - {polity: "cn.geng-jingzhong", leaders: ["耿精忠"]}
+    kid: "鄭經從臺灣渡海，重新控制廈門等沿海據點，後來又和耿精忠交戰。"
+    routes:
+      - {polity: "cn.zheng-taiwan", kind: "naval", path: ["cn.baodao-tainan-qing", "cn.penghu-qing", [118.2, 23.97], "cn.xiamen-qing"]}
+    sources: ["臺灣外紀", "清史稿·鄭成功傳"]
+    status: draft
+
+  - id: cn.1675-chahar-revolt
+    type: battle
+    title: "察哈爾布爾尼起兵失敗"
+    start: "1675-04"
+    place: "cn.zhangjiakou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["圖海"]}
+      - {polity: "cn.chahar", leaders: ["布爾尼"]}
+    kid: "察哈爾王公布爾尼起兵，清軍在張家口外擊敗他，察哈爾的旗地由清廷直接管領。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.beijing-qing", "cn.zhangjiakou-qing", [114.9, 41.51]]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·圖海傳"]
+    status: draft
+
+  - id: cn.1676-shang-revolt
+    type: politics
+    title: "尚之信在廣東響應吳三桂"
+    start: "1676-02"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.shang-zhixin", leaders: ["尚之信"]}
+      - {polity: "cn.qing"}
+    kid: "尚之信控制廣東藩兵，加入反清的一方。清廷同時面對雲南、福建和廣東的起兵。"
+    sources: ["清史稿·尚可喜傳", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1676-geng-surrender
+    type: surrender
+    title: "耿精忠向清軍投降"
+    start: "1676-09"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["傑書"]}
+      - {polity: "cn.geng-jingzhong", leaders: ["耿精忠"]}
+    kid: "清軍從浙江南下逼近福州，耿精忠投降。清廷重新控制福建多處。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.jinhua-qing", "cn.chuzhou-wudai", "cn.wenzhou-wudai", [120.24, 27.31], "cn.fuzhou-tang"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·耿精忠傳"]
+    status: draft
+
+  - id: cn.1677-shang-surrender
+    type: surrender
+    title: "尚之信重新歸清"
+    start: "1677-05"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+      - {polity: "cn.shang-zhixin", leaders: ["尚之信"]}
+    kid: "清軍逼近廣東，尚之信接受清廷招降，交回原先掌握的地方。"
+    sources: ["清史稿·尚可喜傳", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1678-wu-emperor
+    type: founding
+    title: "吳三桂在衡州稱帝"
+    start: "1678-03"
+    place: "cn.hengzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wu-zhou", leaders: ["吳三桂"]}
+      - {polity: "cn.qing", leaders: ["玄燁"]}
+    kid: "吳三桂在湖南衡州稱帝，國號周，年號昭武。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·吳三桂傳"]
+    status: draft
+
+  - id: cn.1678-wu-death
+    type: succession
+    title: "吳三桂去世"
+    start: "1678-08"
+    place: "cn.hengzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wu-zhou", leaders: ["吳三桂", "吳世璠"]}
+    kid: "吳三桂在衡州去世。他的孫子吳世璠接掌剩下的軍隊與地盤。"
+    sources: ["平定三逆方略", "清史稿·吳三桂傳"]
+    status: draft
+
+  - id: cn.1679-yuezhou-recovered
+    type: siege
+    title: "清軍重取岳州"
+    start: "1679-01"
+    place: "cn.yuezhou-wudai"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["勒爾錦"]}
+      - {polity: "cn.wu-zhou", leaders: ["吳世璠"]}
+    kid: "清軍水陸並進，吳軍退出岳州。清軍逐步收回洞庭湖以南的城池。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.jingzhou-qing", "cn.honghu-qing", "cn.yueyang-ford-qing", "cn.yuezhou-wudai"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1680-sichuan-qing
+    type: battle
+    title: "清軍再進成都"
+    start: "1680-01"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["趙良棟", "王進寶"]}
+      - {polity: "cn.wu-zhou", leaders: ["吳世璠"]}
+    kid: "清軍從陝南越過秦嶺和川北關道，進入成都平原，打開通往雲南的道路。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.hanzhong-route-qing", "cn.jianmen-pass", "cn.chengdu"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·趙良棟傳"]
+    status: draft
+
+  - id: cn.1681-zheng-ke-shuang
+    type: succession
+    title: "鄭克塽接掌明鄭"
+    start: "1681-01"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭經", "鄭克塽"]}
+    kid: "鄭經去世，鄭家內部發生爭權，年幼的鄭克塽在大臣支持下接掌政權。"
+    sources: ["臺灣外紀", "清史稿·鄭成功傳"]
+    status: draft
+
+  - id: cn.1681-kunming-surrender
+    type: siege
+    title: "清軍攻入昆明，三藩之亂結束"
+    start: "1681-10"
+    place: "cn.kunming-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["趙良棟", "賴塔"]}
+      - {polity: "cn.wu-zhou", leaders: ["吳世璠"]}
+    kid: "清軍包圍昆明，吳世璠身亡，城內的將領投降。歷時八年的戰事告一段落。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.guiyang-qing", "cn.qujing-route-qing", "cn.kunming-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "平定三逆方略"]
+    status: draft
+
+  - id: cn.1683-penghu-battle
+    type: battle
+    title: "施琅在澎湖擊敗明鄭水師"
+    start: "1683-06"
+    place: "cn.penghu-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["施琅"]}
+      - {polity: "cn.zheng-taiwan", leaders: ["劉國軒"]}
+    kid: "施琅率船隊從福建出海，在澎湖打敗守軍。劉國軒撤回臺灣。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.liaoluo-qing", [119.3, 23.67], "cn.penghu-qing"]}
+    sources: ["靖海紀事", "清實錄·聖祖仁皇帝實錄"]
+    status: draft
+
+  - id: cn.1683-taiwan-qing
+    type: surrender
+    title: "清廷接管明鄭在臺灣的據點"
+    start: "1683-08"
+    place: "cn.baodao-tainan-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["施琅"]}
+      - {polity: "cn.zheng-taiwan", leaders: ["鄭克塽"]}
+    kid: "澎湖戰敗後，鄭克塽在七月請降。八月施琅到臺灣府城，接收原由明鄭管理的地方。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.penghu-qing", "cn.luermen-qing", "cn.baodao-tainan-qing"]}
+    sources: ["靖海紀事", "清實錄·聖祖仁皇帝實錄", "臺灣外紀"]
+    status: draft
+
+  - id: cn.1684-taiwan-prefecture
+    type: politics
+    title: "清廷設臺灣府"
+    start: "1684-04"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["玄燁", "施琅"]}
+    kid: "清廷在臺灣設一府三縣，隸屬福建。府城在今天的臺南，澎湖也由臺灣府管理。"
+    sources: ["清實錄·聖祖仁皇帝實錄", "嘉慶重修一統志·臺灣府"]
+    status: draft
+
+  - id: cn.1685-albazin-first
+    type: siege
+    title: "清軍首次攻雅克薩"
+    start: "1685-05"
+    place: "cn.albazin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["彭春"]}
+      - {polity: "cn.russia", leaders: ["托爾布津"]}
+    kid: "清軍順黑龍江到雅克薩，圍攻俄軍建的堡寨。俄軍一度退走，後來回來重建堡寨。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.aigun-qing", [126.05, 51.51], "cn.albazin-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1686-albazin-second
+    type: siege
+    title: "清軍再次圍攻雅克薩"
+    start: "1686-07"
+    place: "cn.albazin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["薩布素"]}
+      - {polity: "cn.russia", leaders: ["托爾布津"]}
+    kid: "清軍再次圍住雅克薩。俄國提出談判，清廷下令撤圍，兩國後來商議邊界。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.aigun-qing", [126.05, 51.51], "cn.albazin-qing"]}
+    sources: ["清實錄·聖祖仁皇帝實錄", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1688-galdan-khalkha
+    type: battle
+    title: "噶爾丹攻入喀爾喀"
+    start: "1688-05"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.dzungar", leaders: ["噶爾丹"]}
+      - {polity: "cn.khalkha", leaders: ["土謝圖汗"]}
+    kid: "噶爾丹從西邊進攻喀爾喀。部分喀爾喀王公和部眾向南遷移，向清廷求援。"
+    routes:
+      - {polity: "cn.dzungar", kind: "march", path: ["cn.kobdo-qing", "cn.uliastai-route-qing", [102.84, 47.2], "cn.urga-qing"]}
+    sources: ["清史稿·藩部傳", "親征平定朔漠方略"]
+    status: draft
+
+  - id: cn.1689-nerchinsk
+    type: alliance
+    title: "尼布楚條約"
+    start: "1689-07"
+    place: "cn.nerchinsk-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["索額圖"]}
+      - {polity: "cn.russia", leaders: ["戈洛文"]}
+    kid: "清朝和俄羅斯的使者在尼布楚談判，決定以額爾古納河等地為界，俄軍撤出雅克薩。"
+    detail: "康熙二十八年七月二十四日。額爾古納河兩岸的歸屬與黑龍江北岸的後續變化分別記錄。"
+    sources: ["中俄尼布楚界約", "清史稿·邦交志"]
+    status: draft
