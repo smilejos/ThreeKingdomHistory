@@ -1,0 +1,395 @@
+polities:
+  - id: cn.mongol
+    name: "大元"
+    flag: "元"
+    color: "#445DA5"
+    kind: court
+    active: {from: "1279-02"}
+    kid: "元朝在崖山海戰後接管南宋最後的地盤。大都的朝廷派官員到各地辦事。"
+    sources: ["元史·卷10","元史·地理志"]
+    status: draft
+    leaders:
+      - {name: "忽必烈", from: "1279-02"}
+      - {name: "鐵穆耳", from: "1294-04"}
+      - {name: "海山", from: "1307-05"}
+      - {name: "愛育黎拔力八達", from: "1311-03"}
+      - {name: "碩德八剌", from: "1320-03"}
+      - {name: "也孫鐵木兒", from: "1323-09"}
+      - {name: "圖帖睦爾", from: "1328-09"}
+      - {name: "和世㻋", from: "1329-01"}
+      - {name: "圖帖睦爾", from: "1329-08"}
+      - {name: "懿璘質班", from: "1332-10"}
+      - {name: "妥懽帖睦爾", from: "1333-06"}
+    capitals:
+      - {place: cn.dadu-yuan, from: "1279-02"}
+
+  - id: cn.goryeo
+    name: "高麗"
+    flag: "麗"
+    color: "#7FA37A"
+    kind: court
+    active: {from: "1279-02"}
+    kid: "高麗的國王住在開京。元朝曾請高麗出船出兵，高麗也有自己的朝廷。"
+    sources: ["高麗史·世家","元史·卷208"]
+    status: draft
+    leaders:
+      - {name: "王昛", from: "1279-02"}
+      - {name: "王璋", from: "1308-08"}
+      - {name: "王燾", from: "1313-03"}
+      - {name: "王禎", from: "1330-02"}
+      - {name: "王燾", from: "1332-02"}
+      - {name: "王禎", from: "1339-閏07"}
+      - {name: "王燾", from: "1344-02"}
+      - {name: "王昕", from: "1344-10"}
+      - {name: "王㫝", from: "1348-12"}
+      - {name: "王祺", from: "1351-10"}
+    capitals:
+      - {place: cn.gaegyeong, from: "1279-02"}
+
+  - id: cn.dai-viet
+    name: "安南"
+    flag: "陳"
+    color: "#8774A7"
+    kind: court
+    active: {from: "1279-02"}
+    kid: "陳氏在昇龍治理大越，元朝的文書多稱它為安南。兩國曾經交戰，也派使者往來。"
+    sources: ["大越史記全書·陳紀","元史·卷209"]
+    status: draft
+    identities:
+      - {from: "1279-02", name: "安南（陳朝）", flag: "陳"}
+    leaders:
+      - {name: "陳昑", from: "1279-02"}
+      - {name: "陳烇", from: "1293-03"}
+      - {name: "陳奣", from: "1314-03"}
+      - {name: "陳旺", from: "1329-02"}
+      - {name: "陳暭", from: "1341-08"}
+    capitals:
+      - {place: cn.thanglong-imperial, from: "1279-02"}
+
+  - id: cn.champa
+    name: "占城"
+    flag: "占"
+    color: "#996438"
+    kind: court
+    active: {from: "1279-02"}
+    kid: "占城位在安南以南的海岸，王都附近有船隻進出的港灣。"
+    sources: ["元史·卷210","大越史記全書·陳紀"]
+    status: draft
+    leaders:
+      - {name: "因陀羅跋摩五世", from: "1279-02"}
+      - {name: "制旻", from: "~1288-01"}
+      - {name: "制至", from: "~1307-06"}
+      - {name: "制能", from: "~1312-05"}
+      - {name: "制阿難", from: "~1318-01"}
+      - {name: "占城王室", from: "1342-05"}
+    capitals:
+      - {place: cn.vijaya, from: "1279-02"}
+
+  - id: cn.local
+    name: "各自為政的州郡"
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "1279-02"}
+    kid: "有些州郡由地方將領和自己的隊伍掌握。"
+    sources: ["元史·順帝本紀"]
+    status: draft
+
+  - id: cn.japan
+    name: "日本"
+    flag: "日"
+    color: "#C24F6A"
+    kind: court
+    active: {from: "1279-02"}
+    kid: "元軍渡海來攻時，日本的鎌倉幕府派兵防守九州沿岸。"
+    sources: ["高麗史·忠烈王世家","蒙古襲來繪詞"]
+    status: draft
+    leaders:
+      - {name: "北條時宗", from: "1279-02", title: "幕府執權"}
+      - {name: "北條貞時", from: "1284-04", title: "幕府執權"}
+
+  - id: cn.qaidu
+    name: "海都"
+    flag: "海"
+    color: "#648B8B"
+    kind: warlord
+    active: {from: "1279-02", to: "~1301-12"}
+    kid: "海都是窩闊臺的孫子。他和都哇聯手，與忽必烈一方在西北打了多年。"
+    sources: ["元史·卷15","元史·卷20","新元史·海都傳"]
+    status: draft
+    leaders:
+      - {name: "海都", from: "1279-02"}
+
+  - id: cn.chagatai
+    name: "察合台汗國"
+    flag: "察"
+    color: "#AA876E"
+    kind: court
+    active: {from: "~1282-01"}
+    kid: "察合台一系的汗國在西北。都哇參與海都的戰事，後來和元朝議和。"
+    sources: ["元史·卷21","元史·卷63西北地附錄"]
+    status: draft
+    leaders:
+      - {name: "都哇", from: "~1282-01"}
+
+  - id: cn.nayan
+    name: "乃顏"
+    flag: "乃"
+    color: "#A36C83"
+    kind: warlord
+    active: {from: "1287-04", to: "1287-08"}
+    kid: "蒙古宗王乃顏在東北起兵。忽必烈出征後，乃顏的主力很快落敗。"
+    sources: ["元史·卷14"]
+    status: draft
+    leaders:
+      - {name: "乃顏", from: "1287-04"}
+    capitals:
+      - {place: cn.neiman-yuan, from: "1287-04"}
+
+  - id: cn.bagan
+    name: "蒲甘"
+    flag: "緬"
+    color: "#B79467"
+    kind: court
+    active: {from: "1279-02", to: "~1297-12"}
+    kid: "蒲甘王朝在伊洛瓦底江河谷建起城鎮和佛塔，曾和元朝在北面的道路上交戰。"
+    sources: ["元史·卷210緬國","琉璃宮史·蒲甘王朝"]
+    status: draft
+    leaders:
+      - {name: "那羅梯訶波帝", from: "1279-02"}
+      - {name: "覺蘇瓦", from: "~1289-01"}
+    capitals:
+      - {place: cn.bagan-yuan, from: "1279-02"}
+
+  - id: cn.myinsaing
+    name: "敏象"
+    flag: "敏"
+    color: "#B79467"
+    kind: court
+    active: {from: "~1297-12"}
+    kid: "蒲甘的王室失勢後，敏象的地方統治者掌握上緬甸。後來河谷又出現彬牙與實皆等政權。"
+    sources: ["元史·卷210緬國","琉璃宮史·敏象王朝"]
+    status: draft
+    identities:
+      - {from: "~1315-01", name: "上緬甸（彬牙、實皆）", flag: "緬"}
+      - {from: "~1365-01", name: "上緬甸（阿瓦）", flag: "緬"}
+    capitals:
+      - {place: cn.myinsaing-yuan, from: "~1297-12"}
+
+  - id: cn.kediri
+    name: "諫義里"
+    flag: "答"
+    color: "#6E8D71"
+    kind: court
+    active: {from: "~1292-06", to: "~1293-04"}
+    kid: "爪哇的諫義里以答哈為中心，元軍到來前曾攻破信訶沙里的王都。"
+    sources: ["元史·卷210爪哇","班吉碑文"]
+    status: draft
+    leaders:
+      - {name: "葛達再也", from: "~1292-06"}
+
+  - id: cn.majapahit
+    name: "滿者伯夷"
+    flag: "滿"
+    color: "#BB855A"
+    kind: court
+    active: {from: "~1293-01"}
+    kid: "羅登·韋查耶先和元軍合攻諫義里，後來擊退元軍，在東爪哇建立滿者伯夷。"
+    sources: ["元史·卷210爪哇","古爪哇史頌《爪哇史頌》"]
+    status: draft
+    leaders:
+      - {name: "羅登·韋查耶", from: "~1293-01"}
+
+  - id: cn.shangdu-court
+    name: "上都朝廷"
+    flag: "順"
+    color: "#AD7549"
+    kind: court
+    active: {from: "1328-08", to: "1328-11"}
+    kid: "泰定帝在上都去世後，上都的大臣擁立他的兒子，與立了另一位皇帝的大都交戰。"
+    sources: ["元史·卷32","元史·卷38"]
+    status: draft
+    leaders:
+      - {name: "阿速吉八", from: "1328-09"}
+    capitals:
+      - {place: cn.kaiping-yuan, from: "1328-08"}
+
+  - id: cn.longfeng-song
+    name: "紅巾軍（劉福通）"
+    flag: "劉"
+    color: "#3D8D65"
+    kind: warlord
+    active: {from: "1351-05", to: "1367-01"}
+    kid: "劉福通等人在潁州起兵，後來推舉韓林兒做皇帝。這支紅巾軍曾占有汴梁。"
+    sources: ["元史·卷42–45","明實錄·太祖實錄卷一、二十"]
+    status: draft
+    identities:
+      - {from: "1351-05", name: "紅巾軍（劉福通）", flag: "劉"}
+      - {from: "1355-02", name: "宋（韓林兒）", flag: "宋"}
+    leaders:
+      - {name: "劉福通", from: "1351-05"}
+      - {name: "韓林兒", from: "1355-02"}
+    capitals:
+      - {place: cn.yingzhou-yuan, from: "1351-05"}
+      - {place: cn.bozhou-yuan, from: "1355-02"}
+      - {place: cn.kaifeng-song, from: "1358-05"}
+      - {place: cn.shouchun, from: "1359-08"}
+      - {place: cn.chuzhou-yuan, from: "1363-03"}
+
+  - id: cn.tianwan-han
+    name: "天完"
+    flag: "完"
+    color: "#60BDAC"
+    kind: warlord
+    active: {from: "1351-09", to: "1364-02"}
+    kid: "徐壽輝的天完一度占有長江中游。陳友諒接手後改號漢，與朱元璋爭奪江上地盤。"
+    sources: ["元史·卷42–47","明史·陳友諒傳"]
+    status: draft
+    identities:
+      - {from: "1351-10", name: "天完", flag: "完"}
+      - {from: "1360-05", name: "漢（陳友諒）", flag: "漢"}
+      - {from: "1363-08", name: "漢（陳理）", flag: "漢"}
+    leaders:
+      - {name: "徐壽輝", from: "1351-10"}
+      - {name: "陳友諒", from: "1360-05"}
+      - {name: "陳理", from: "1363-08"}
+    capitals:
+      - {place: cn.qishui-yuan, from: "1351-10", to: "1353-12"}
+      - {place: cn.ezhou-song, from: "~1352-04", to: "1353-07"}
+      - {place: cn.mianyang-yuan, from: "~1356-01"}
+      - {place: cn.hanyang-yuan, from: "1358-01"}
+      - {place: cn.jiangzhou-yuan, from: "~1359-12"}
+      - {place: cn.ezhou-song, from: "1361-08"}
+
+  - id: cn.zhang-shicheng
+    name: "周（張士誠）"
+    flag: "周"
+    color: "#8A65AE"
+    kind: warlord
+    active: {from: "1353-05", to: "1367-09"}
+    kid: "張士誠從高郵起家，後來以平江為中心，掌握江南許多產糧的地方。"
+    sources: ["元史·卷43–46","明史·張士誠傳"]
+    status: draft
+    identities:
+      - {from: "1354-01", name: "周（張士誠）", flag: "周"}
+      - {from: "1357-08", name: "張士誠", flag: "張"}
+      - {from: "1363-09", name: "吳（張士誠）", flag: "吳"}
+    leaders:
+      - {name: "張士誠", from: "1353-05"}
+    capitals:
+      - {place: cn.gaoyou-sui, from: "1353-05"}
+      - {place: cn.pingjiang-yuan, from: "1356-02"}
+
+  - id: cn.fang-guozhen
+    name: "方國珍"
+    flag: "方"
+    color: "#CFAD76"
+    kind: warlord
+    active: {from: "~1348-11", to: "1367-12"}
+    kid: "方國珍從海上起兵，以慶元為據點，長期掌握浙東的港口和船隊。"
+    sources: ["元史·順帝本紀","明史·方國珍傳","明實錄·太祖實錄卷二十七至二十八"]
+    status: draft
+    leaders:
+      - {name: "方國珍", from: "~1348-11"}
+    capitals:
+      - {place: cn.qingyuan-yuan, from: "1357-08"}
+
+  - id: cn.ming
+    name: "朱元璋"
+    flag: "朱"
+    color: "#B8433A"
+    kind: court
+    active: {from: "1356-03"}
+    kid: "朱元璋以應天為大本營，沿長江逐一擊敗對手，最後在這裡建立明朝。"
+    sources: ["明實錄·太祖實錄卷四、十四、二十九","明史·卷1"]
+    status: draft
+    identities:
+      - {from: "1356-07", name: "吳國公（朱元璋）", flag: "朱"}
+      - {from: "1364-01", name: "吳（朱元璋）", flag: "吳"}
+      - {from: "1368-01", name: "明", flag: "明"}
+    leaders:
+      - {name: "朱元璋", from: "1356-03"}
+    capitals:
+      - {place: cn.yingtian-yuan, from: "1356-03"}
+
+  - id: cn.ming-xia
+    name: "夏（明玉珍）"
+    flag: "夏"
+    color: "#C79A4E"
+    kind: court
+    active: {from: "1360-05"}
+    kid: "明玉珍的隊伍從長江中游進入四川，以重慶為都建立夏。後來由他的兒子明昇接掌。"
+    sources: ["明史·明玉珍傳","玄宮之碑"]
+    status: draft
+    identities:
+      - {from: "1360-05", name: "明玉珍（四川）", flag: "明"}
+      - {from: "1363-01", name: "夏（明玉珍）", flag: "夏"}
+      - {from: "1366-02", name: "夏（明昇）", flag: "夏"}
+    leaders:
+      - {name: "明玉珍", from: "1360-05"}
+      - {name: "明昇", from: "1366-02"}
+    capitals:
+      - {place: cn.chongqing-song, from: "1360-05"}
+
+  - id: cn.chen-youding
+    name: "陳友定（奉元）"
+    flag: "陳"
+    color: "#527D65"
+    kind: warlord
+    active: {from: "~1362-05"}
+    kid: "陳友定管理福建許多州郡，仍奉元朝命令，並從海上向大都運送物資。"
+    sources: ["明史·陳友定傳","國初群雄事略·卷十三"]
+    status: draft
+    identities:
+      - {from: "~1362-05", name: "陳友定（奉元）", flag: "陳"}
+    leaders:
+      - {name: "陳友定", from: "~1362-02"}
+    capitals:
+      - {place: cn.yanping-yuan, from: "~1364-08"}
+
+  - id: cn.he-zhen
+    name: "何真（奉元）"
+    flag: "何"
+    color: "#8D7758"
+    kind: warlord
+    active: {from: "~1363-07"}
+    kid: "何真帶著自己的軍隊控制廣州一帶。當地曾向元朝請命，由他的隊伍守城。"
+    sources: ["明史·何真傳","明實錄·太祖實錄卷三十一"]
+    status: draft
+    identities:
+      - {from: "~1363-07", name: "何真（奉元）", flag: "何"}
+    leaders:
+      - {name: "何真", from: "~1363-01"}
+    capitals:
+      - {place: cn.guangzhou-yuan, from: "~1363-07"}
+
+  - id: cn.li-si-qi
+    name: "李思齊等（奉元）"
+    flag: "李"
+    color: "#9B6D52"
+    kind: warlord
+    active: {from: "~1367-01"}
+    kid: "李思齊以鳳翔為據點，和關中的幾支元軍各自指揮，仍使用元朝的官號。"
+    sources: ["元史·卷47","明史·李思齊傳"]
+    status: draft
+    identities:
+      - {from: "~1367-01", name: "李思齊等（奉元）", flag: "李"}
+    leaders:
+      - {name: "李思齊", from: "~1367-01"}
+    capitals:
+      - {place: cn.fengxiang-yuan, from: "~1367-01"}
+
+  - id: cn.zhang-liangbi
+    name: "張良弼（奉元）"
+    flag: "張"
+    color: "#737D92"
+    kind: warlord
+    active: {from: "~1367-01"}
+    kid: "張良弼的兵馬在櫟陽、奉元一帶活動，元末曾和其他元軍在關中交戰。"
+    sources: ["元史·卷47","明史·李思齊傳"]
+    status: draft
+    identities:
+      - {from: "~1367-01", name: "張良弼（奉元）", flag: "張"}
+    leaders:
+      - {name: "張良弼", from: "~1367-01"}
+    capitals:
+      - {place: cn.fengyuan-yuan, from: "~1367-01"}
