@@ -87,7 +87,10 @@ events:
     status: draft
 
   - id: cn.514-huai-dam
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [蕭衍, 康絢, 李崇]
+    evidence: [record]
     title: "梁軍築浮山堰，淮河兩岸受災"
     start: "514-10"
     end: "516-09"
@@ -97,12 +100,15 @@ events:
       - {polity: "cn.liang-south", leaders: ["蕭衍", "康絢"]}
       - {polity: "cn.tuoba", leaders: ["李崇"]}
     kid: "梁軍想攔住淮水淹壽陽。工人築了很久，堰卻被大水沖垮，兩岸好些村落受了災。"
-    detail: "《通鑑》天監十三年十月記興築，十五年九月潰堰。壽陽仍由北魏守住。"
+    detail: "《通鑑》天監十三年十月記興築，十五年九月潰堰。《梁書》載施工時屢受急流與地基影響。壽陽仍由北魏守住。"
     sources: ["資治通鑑·卷147", "資治通鑑·卷148", "梁書·康絢傳"]
     status: draft
 
   - id: cn.516-yongning-temple
-    type: story
+    type: building
+    topics: [thought-arts, tech]
+    people: [胡太后, 洛陽永寧寺工匠]
+    evidence: [record, archaeology]
     title: "北魏在洛陽建永寧寺"
     start: "~516-06"
     place: cn.yongning-si
@@ -111,11 +117,14 @@ events:
       - {polity: "cn.tuoba", leaders: ["胡太后"]}
     kid: "胡太后讓人在洛陽宮城附近建一座大佛寺。寺裡的高木塔成了城中顯眼的地標。"
     detail: "《洛陽伽藍記》繫熙平元年，起建確月未載。塔後於永熙三年焚毀。"
-    sources: ["魏書·釋老志", "洛陽伽藍記·城內"]
+    sources: [魏書·釋老志, 洛陽伽藍記·卷1·城內, 中國社會科學院考古研究所·北魏洛陽永寧寺]
     status: draft
 
   - id: cn.522-song-yun-returns
-    type: story
+    type: journey
+    topics: [thought-arts, tech]
+    people: [宋雲, 惠生, 胡太后]
+    evidence: [record]
     title: "宋雲和惠生帶佛經回洛陽"
     start: "522-02"
     place: cn.luoyang
@@ -180,7 +189,10 @@ events:
     status: draft
 
   - id: cn.527-liang-tongtai-ritual
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [蕭衍]
+    evidence: [record]
     title: "梁武帝到同泰寺作法會"
     start: "527-03"
     place: cn.tongtai
@@ -193,15 +205,18 @@ events:
     status: draft
 
   - id: cn.527-li-daoyuan-waterways
-    type: story
+    type: science
+    topics: [tech]
+    people: [酈道元]
+    evidence: [record]
     title: "酈道元寫下河流的故事"
     start: "~527-06"
     place: cn.luoyang
-    importance: 2
+    importance: 1
     sides:
       - {polity: "cn.tuoba", leaders: ["酈道元"]}
     kid: "酈道元把河流從哪裡來、經過哪些城都記下來。他也寫了河邊的山、橋和故事，成為《水經注》。"
-    detail: "《魏書》記注《水經》四十卷，成書年月不詳，取 527 卒年前後代表其一生著述。"
+    detail: "《魏書》記酈道元注《水經》四十卷。書中擴錄各地河道、地名和沿岸見聞。約527年為作者卒年的上下文，成書年月未詳，以北魏洛陽朝廷活動區代表全書著述。"
     sources: ["魏書·酈道元傳", "北史·酈道元傳", "水經注"]
     status: draft
 
