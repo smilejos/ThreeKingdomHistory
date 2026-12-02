@@ -1,13 +1,16 @@
 # 成宗至順帝即位，科舉、修書與兩都之戰。
 events:
   - id: cn.1295-huang-daopo
-    type: story
+    type: invention
+    topics: [tech]
+    people: ["黃道婆", "烏泥涇織工"]
+    evidence: [record]
     title: "烏泥涇的棉紡技術"
     start: "~1295-09"
     place: cn.wunijing-yuan
     importance: 2
     kid: "元代的文章記下黃道婆在烏泥涇傳授棉紡技術。鄉里人學會使用工具，把棉花做成紗，再織成布。"
-    detail: "元貞年間的定位據陶宗儀追記，月分無載。她在海南向誰學習以及工具是否全為她發明，資料不足。"
+    detail: "《南村輟耕錄》記元貞年間黃道婆從崖州來到烏泥涇，教人使用整棉、紡織的工具。九月為約略定位。她在海南向誰學習、哪些工具由她首創，史料未能確定。"
     sources: ["陶宗儀《南村輟耕錄》卷24黃道婆","王逢〈梧溪集·黃道婆祠〉"]
     status: draft
 
@@ -26,7 +29,10 @@ events:
     status: draft
 
   - id: cn.1299-tran-nhan-tong-yen-tu
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: ["陳仁宗（陳昑）"]
+    evidence: [record]
     title: "陳仁宗到安子山修行"
     start: "~1299-01"
     place: cn.yen-tu-yuan
@@ -83,6 +89,9 @@ events:
 
   - id: cn.1303-hongtong-earthquake
     type: story
+    topics: [tech]
+    people: ["平陽居民", "元代賑災官員"]
+    evidence: [record]
     title: "平陽一帶大地震"
     start: "1303-08"
     place: cn.hongtong-yuan
@@ -109,6 +118,9 @@ events:
 
   - id: cn.1306-o-ly-marriage
     type: alliance
+    topics: [power, thought-arts]
+    people: ["玄珍公主", "制旻"]
+    evidence: [record]
     title: "安南公主與占城王成婚"
     start: "1306-06"
     place: cn.thien-truong-yuan
@@ -148,6 +160,9 @@ events:
 
   - id: cn.1309-zhida-currency
     type: politics
+    topics: [power, tech]
+    people: ["海山", "印鈔工匠"]
+    evidence: [record]
     title: "元武宗頒新鈔"
     start: "1309-08"
     place: cn.dadu-yuan
@@ -185,7 +200,10 @@ events:
     status: draft
 
   - id: cn.1313-wang-zhen-book
-    type: story
+    type: science
+    topics: [tech]
+    people: ["王禎"]
+    evidence: [inscription]
     title: "王禎把種田知識寫成《農書》"
     start: "~1313-10"
     place: cn.wuping-yuan
@@ -197,6 +215,9 @@ events:
 
   - id: cn.1313-restore-exams
     type: politics
+    topics: [power, thought-arts]
+    people: ["愛育黎拔力八達", "元代應試者"]
+    evidence: [record]
     title: "元朝下詔恢復科舉"
     start: "1313-11"
     place: cn.dadu-yuan
@@ -204,12 +225,15 @@ events:
     sides:
       - {polity: cn.mongol, leaders: ["愛育黎拔力八達"]}
     kid: "元仁宗下令用考試選官，讓各地先選出可以到京城應試的人。朝廷在兩年後舉行了第一場全國考試。"
-    detail: "皇慶二年十一月下詔，延祐元年鄉試，延祐二年會試、廷試。考生按當時的身分類別分組，考題與名額有別。"
+    detail: "皇慶二年十一月下詔，延祐元年鄉試，延祐二年會試、廷試。各身分組的考題與名額有別，四書題的規程列用朱熹章句集注。"
     sources: ["元史·卷24","元史·卷81選舉志"]
     status: draft
 
   - id: cn.1314-xiangshi
     type: politics
+    topics: [power, thought-arts]
+    people: ["各地鄉試考生"]
+    evidence: [record]
     title: "各地先舉行鄉試"
     start: "1314-08"
     place: cn.linan-song
@@ -222,6 +246,9 @@ events:
 
   - id: cn.1315-palace-exam
     type: politics
+    topics: [power, thought-arts]
+    people: ["愛育黎拔力八達", "護都答兒", "張起巖"]
+    evidence: [record]
     title: "元朝恢復科舉後首次廷試"
     start: "1315-03"
     place: cn.dadu-yuan
@@ -233,7 +260,10 @@ events:
     status: draft
 
   - id: cn.1315-lacquer-drama
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: ["關漢卿", "元代雜劇演員"]
+    evidence: [record]
     title: "元代的戲曲在舞臺上演出"
     start: "~1315-12"
     place: cn.dadu-yuan
@@ -245,6 +275,9 @@ events:
 
   - id: cn.1316-guo-shoujing-dies
     type: death
+    topics: [power, tech]
+    people: ["郭守敬"]
+    evidence: [record]
     title: "郭守敬去世"
     start: "~1316-01"
     place: cn.dadu-yuan
@@ -270,6 +303,9 @@ events:
 
   - id: cn.1322-zhao-mengfu-dies
     type: death
+    topics: [power, thought-arts]
+    people: ["趙孟頫"]
+    evidence: [record]
     title: "趙孟頫在家鄉去世"
     start: "1322-06"
     place: cn.huzhou-tang
@@ -282,6 +318,9 @@ events:
 
   - id: cn.1323-dayuan-tongzhi
     type: politics
+    topics: [power, thought-arts]
+    people: ["碩德八剌", "元代編修官"]
+    evidence: [record]
     title: "元朝頒行《大元通制》"
     start: "1323-02"
     place: cn.dadu-yuan
@@ -377,6 +416,9 @@ events:
 
   - id: cn.1329-kuizhang-library
     type: politics
+    topics: [power, thought-arts]
+    people: ["圖帖睦爾", "虞集"]
+    evidence: [record]
     title: "設奎章閣學士院"
     start: "1329-02"
     place: cn.dadu-yuan
@@ -430,14 +472,18 @@ events:
     status: draft
 
   - id: cn.1331-administrative-encyclopedia
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: ["趙世延", "虞集"]
+    evidence: [record]
     title: "《經世大典》編成"
-    start: "1331-03"
+    start: "1331-05"
     place: cn.dadu-yuan
     importance: 2
     sides:
       - {polity: cn.mongol, leaders: ["趙世延","虞集"]}
     kid: "學者和官員把元朝的官署、法令、錢糧制度寫進《經世大典》。這部大書後來只留下部分文字。"
+    detail: "取《元史·文宗本紀》至順二年五月乙未所載《皇朝經世大典》纂成。虞集〈經世大典序錄〉說明編修旨要。"
     sources: ["元史·卷34","元史·卷35","虞集〈經世大典序錄〉"]
     status: draft
 

@@ -1,0 +1,624 @@
+events:
+  - id: cn.1279-dengfeng-observatory
+    type: building
+    topics: [tech]
+    title: "在登封觀星臺量正午的影子"
+    start: "~1279-06"
+    place: cn.dengfeng-observatory-yuan
+    importance: 2
+    people: ["郭守敬", "觀星臺工匠"]
+    evidence: [record, archaeology]
+    kid: "太陽照到臺上的橫梁，影子落在長長的石尺上。人們比較不同日子的影長，用來推算節氣。"
+    detail: "此卡取改曆測候期至元十六年作示意。觀星臺始建繫年有 1276 和 1279 等說，月份取夏季示意。遺址保留高臺和量影用的石圭。"
+    sources: ["元史·卷48·天文志·四海測驗", "中國科技館·登封觀象台", "鄭州市文物局·觀星臺"]
+    status: draft
+
+  - id: cn.1279-four-seas-survey
+    type: science
+    topics: [tech]
+    title: "天文官到各地量日影和星高"
+    start: "~1279-06"
+    end: "~1280-10"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["郭守敬", "元代測候官"]
+    evidence: [record]
+    kid: "在北方和南方看天空，北極星離地平線的高度相同嗎？天文官分頭去量，再把數字帶回來比較。"
+    detail: "《元史》列二十七個測驗點，記夏至日影、北極出地度數和晝夜長短等項目。取至元十六至十七年曆成前的測候階段，兩端月份為約略，大都是組織與彙整地。"
+    sources: ["元史·卷48·天文志·四海測驗", "元史·卷164·郭守敬傳"]
+    status: draft
+
+  - id: cn.1279-miaoying-white-stupa
+    type: building
+    topics: [tech, thought-arts]
+    title: "尼泊爾工匠參與建造大都白塔"
+    start: "~1279-11"
+    place: cn.miaoying-stupa-yuan
+    importance: 2
+    people: ["阿尼哥", "忽必烈", "白塔工匠"]
+    evidence: [record, archaeology]
+    kid: "來自尼泊爾的阿尼哥主持造塔。白塔的塔身像倒扣的大碗，讓人看見藏式佛塔在大都的樣子。"
+    detail: "白塔始建於至元八年，取北京市文物局所繫至元十六年竣工，確月未詳。今在妙應寺內，寺院歷經火災和重建。"
+    sources: ["北京市文物局·白塔寺的故事", "元史·卷203·阿尼哥傳", "程鉅夫·涼國敏慧公神道碑"]
+    status: draft
+
+  - id: cn.1280-phagpa-sakya
+    type: belief
+    topics: [thought-arts]
+    title: "薩迦留下八思巴的教法"
+    start: "1280-11-22"
+    place: cn.sakya-monastery-yuan
+    importance: 2
+    people: ["八思巴", "薩迦僧人"]
+    evidence: [record]
+    kid: "八思巴曾替忽必烈講佛法，也設計新文字。他在薩迦去世後，弟子和後來的帝師繼續傳授藏傳佛教。"
+    detail: "取王磐等所撰〈帝師行狀〉的至元十七年十一月二十二日。《元史》本傳將卒年繫至元十六年，點校記指出行狀與薩迦史料相合。蒙古新字於 1269 年頒行。"
+    sources: ["佛祖歷代通載·卷32·帝師行狀", "元史·卷202·八思巴傳及校勘記"]
+    status: draft
+
+  - id: cn.1281-daoist-books-decree
+    type: politics
+    topics: [power, thought-arts]
+    title: "忽必烈下令焚毀多種道教書"
+    start: "1281-10"
+    place: cn.minzhong-temple-yuan
+    importance: 2
+    people: ["忽必烈", "張易", "祥邁"]
+    evidence: [record]
+    kid: "朝廷召人查閱道教書籍，最後下令留下《道德經》，燒掉多種其他道書。大都憫忠寺留下了這件事的記載。"
+    detail: "《元史》記至元十八年十月張易等上奏及下令。憫忠寺的焚書場地依佛教方面的《辯偽錄》所收碑文，書籍判定與辯論經過有宗派立場。"
+    sources: ["元史·卷11·世祖本紀", "祥邁·辯偽錄·卷5"]
+    status: draft
+
+  - id: cn.1286-guo-astronomy-books
+    type: science
+    topics: [tech]
+    title: "郭守敬整理觀星的數字和工具"
+    start: "~1286-06"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["郭守敬", "太史院曆官"]
+    evidence: [record]
+    kid: "月亮和行星每天走了多少？郭守敬整理多年觀測和推算的成果，把儀器與星空的資料寫成書。"
+    detail: "郭守敬傳在繼任太史令後列其天文曆算著作，含《儀象法式》《五星細行考》等。以至元二十三年接任後作代表，諸書分批編錄，月份未詳。"
+    sources: ["元史·卷164·郭守敬傳"]
+    status: draft
+
+  - id: cn.1287-puning-print
+    type: invention
+    topics: [thought-arts, tech]
+    title: "餘杭大普寧寺印行佛經"
+    start: "~1287-06"
+    place: cn.puning-temple-yuhang-yuan
+    importance: 2
+    people: ["大普寧寺僧人", "雕版工匠"]
+    evidence: [inscription]
+    kid: "寺裡的工匠把經文一頁頁刻在木板上。印出許多卷之後，就能把佛經送到別的地方閱讀。"
+    detail: "大普寧寺自至元十四年起刊刻，部分經卷有至元二十四年印本，取該年為實物節點，月份用代表值。地圖標餘杭南山一帶，刊場確址待考。"
+    sources: ["大普寧寺大藏經目錄", "上海圖書館·元至元間杭州路餘杭大普寧寺刻本", "山東靈巖寺藏至元二十四年普寧藏"]
+    status: draft
+
+  - id: cn.1289-persian-writing-school
+    type: belief
+    topics: [thought-arts]
+    title: "大都官署教讀寫波斯文"
+    start: "~1289-08"
+    place: cn.dadu-yuan
+    importance: 3
+    people: ["翰林國史院教習", "學習波斯文的學生"]
+    evidence: [record]
+    kid: "大都的官署請老師教另一套文字。官員碰到用波斯文寫來的文書時，就有人看得懂。"
+    detail: "《元史·百官志》載至元二十六年置官吏教習亦思替非文字，通常與波斯文的文書用字相聯繫。延祐元年另置回回國子監學。月份未載。"
+    sources: ["元史·卷87·百官志·翰林兼國史院"]
+    status: draft
+
+  - id: cn.1290-dou-e-drama
+    type: work
+    topics: [thought-arts]
+    title: "關漢卿用《竇娥冤》寫一場冤案"
+    start: "~1290-06"
+    place: cn.dadu-yuan
+    importance: 1
+    people: ["關漢卿"]
+    evidence: [record]
+    kid: "戲裡的竇娥被人冤枉。關漢卿讓她用唱詞把委屈說出來，讓坐在臺下的人也能聽見她的心聲。"
+    detail: "《錄鬼簿》著錄劇名。寫作與首演的年月、地點皆不確知，取至元年間代表年及作者活動地大都定位。竇娥與六月飛雪都是戲劇情節。"
+    sources: ["鍾嗣成·錄鬼簿·關漢卿", "元曲選·感天動地竇娥冤"]
+    status: draft
+
+  - id: cn.1292-dadu-city-walls
+    type: building
+    topics: [tech]
+    title: "大都用城牆和街坊規劃一座新城"
+    start: "1292-07-04"
+    place: cn.dadu-yuan
+    importance: 1
+    people: ["劉秉忠", "忽必烈", "大都築城工匠"]
+    evidence: [record, archaeology]
+    kid: "從大都的城門走進去，筆直的街道把城分成一排排街坊。城外還留著元代的土牆，可以看出當時的城有多大。"
+    detail: "新城在 1267 年動工。至元二十年前後城郭已大致形成，居民、官署陸續遷入。此卡取《元史》至元二十九年七月癸亥「完大都城」的整修紀錄，七月朔庚申，癸亥為初四。劉秉忠參與早期規劃。"
+    sources: ["元史·卷17·世祖本紀", "元史·卷58·地理志·大都路", "北京市文物局·元大都城牆遺址", "渡辺健哉·元大都形成過程における至元二十年九月令の意義"]
+    status: draft
+
+  - id: cn.1292-feilai-peak-sculptures
+    type: work
+    topics: [thought-arts]
+    title: "飛來峰的石壁刻上佛像"
+    start: "1292-08"
+    place: cn.feilai-peak-hangzhou-yuan
+    importance: 2
+    people: ["楊璉真伽", "飛來峰石匠"]
+    evidence: [inscription, archaeology]
+    kid: "石匠把岩壁鑿成一個個小龕，再雕出佛像。杭州的飛來峰還留有當年刻下的字，可以順著找年代。"
+    detail: "飛來峰第 98 龕等有至元二十九年題記，其中一方題仲秋。供養人楊氏父子的辨識依題記比對。飛來峰其他雕像跨不同時代。"
+    sources: ["飛來峰第98龕元代造像題記", "謝繼勝·杭州飛來峰元至元二十九年造像題記疏證"]
+    status: draft
+
+  - id: cn.1293-offshore-grain-route
+    type: journey
+    topics: [tech]
+    title: "漕船從劉家港試走更直的海路"
+    start: "~1293-06"
+    place: cn.liujiagang-yuan
+    importance: 2
+    people: ["殷明略", "元代漕船船工"]
+    evidence: [record]
+    kid: "船以前常沿著海岸繞行。殷明略等人試走較直的外海路線，碰上合適的風，江南的糧船就能早些到北方。"
+    detail: "《元史》列前後三條漕路，至元三十年繫殷明略所開新道。取航運季占位，月份未載，海路的實際航時受風候影響。"
+    sources: ["元史·卷93·食貨志·海運"]
+    status: draft
+
+  - id: cn.1294-dayitongzhi
+    type: science
+    topics: [tech]
+    title: "大都編成一部全國地理書"
+    start: "1294-10"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["札馬魯丁", "虞應龍", "廉惠龍", "元代修志官"]
+    evidence: [record]
+    kid: "各地的山、河和城鎮資料被送到京城。修書的人整理這些資料，做成一套可以按地方查找的書。"
+    detail: "據《秘書監志》取至元三十一年十月進呈初編，書名定為《大一統志》。此前已多次搜集各地圖志，其後另有增修與刊刻。"
+    sources: ["王士點、商企翁·秘書監志·纂修之務", "大元大一統志輯本"]
+    status: draft
+
+  - id: cn.1295-qiao-hua-autumn
+    type: work
+    topics: [thought-arts]
+    title: "趙孟頫畫兩座山給朋友看"
+    start: "1295-12"
+    place: cn.huzhou-tang
+    importance: 1
+    people: ["趙孟頫", "周密"]
+    evidence: [inscription]
+    kid: "周密沒見過祖籍濟南的兩座山。趙孟頫就把自己見過的山、村舍和田野畫成一卷，送給朋友。"
+    detail: "畫上題元貞元年十二月，即資料紀年年 1295，換算公曆已在 1296 年初。依南歸後吳興活動取湖州作繪製區代表；畫中所見山川在濟南。"
+    sources: ["國立故宮博物院·元趙孟頫鵲華秋色卷", "陳韻如·趙孟頫乙未自燕回"]
+    status: draft
+
+  - id: cn.1296-zhou-daguan-sails
+    type: journey
+    topics: [thought-arts, tech]
+    title: "周達觀從溫州搭船去真臘"
+    start: "1296-02-20"
+    end: "1296-03-15"
+    place: cn.wenzhou-yuan
+    importance: 2
+    people: ["周達觀", "元代赴真臘使團"]
+    evidence: [inscription]
+    kid: "周達觀從溫州出海，到了今天的柬埔寨。他後來寫下當地的市場、房屋和習俗，讓別人也能讀到。"
+    detail: "《真臘風土記》總敘記元貞二年二月自明州出發，二十日自溫州港開洋，三月十五日抵占城，後達真臘。地圖只畫溫州至占城的約略航向，成書地與日期待考。"
+    routes:
+      - {polity: cn.mongol, kind: journey, path: [cn.wenzhou-yuan, [121.3, 27.8], [120.3, 23], [115, 19.6], cn.qui-nhon-yuan], label: "溫州至占城"}
+    sources: ["周達觀·真臘風土記·總敘"]
+    status: draft
+
+  - id: cn.1298-wooden-movable-type
+    type: invention
+    topics: [tech]
+    title: "王禎用木活字印《旌德縣志》"
+    start: "~1298-06"
+    place: cn.jingde-anhui-yuan
+    importance: 1
+    people: ["王禎", "旌德排印工匠"]
+    evidence: [inscription]
+    kid: "把一個字刻成一小塊木頭，就能排出一頁。印完再拆開，這些木字還能排成別的句子。"
+    detail: "《造活字印書法》追述在旌德任官時，取大德二年試印縣志，月份未見。王禎記錄了木活字排印和輪轉字盤的做法。"
+    sources: ["王禎·農書·造活字印書法", "中國國家博物館·農書"]
+    status: draft
+
+  - id: cn.1298-shangdu-flood-channel
+    type: science
+    topics: [tech]
+    title: "郭守敬在上都提醒要留出排洪水路"
+    start: "~1298-07"
+    place: cn.kaiping-yuan
+    importance: 3
+    people: ["郭守敬", "上都水利官"]
+    evidence: [record]
+    kid: "上都有人想改挖水渠。郭守敬提醒，山裡的雨水來得又快又多，舊水道得留著讓大水流過。"
+    detail: "《元史》繫大德二年召郭守敬議鐵幡竿渠，應召月未詳，取夏季示意。本傳另記次年暴雨，反映當時對河道容量的爭論。"
+    sources: ["元史·卷164·郭守敬傳"]
+    status: draft
+
+  - id: cn.1300-western-chamber
+    type: work
+    topics: [thought-arts]
+    title: "王實甫讓《西廂記》唱起來"
+    start: "~1300-06"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["王實甫"]
+    evidence: [record]
+    kid: "《西廂記》的故事裡，張生和崔鶯鶯想見面，紅娘幫忙傳話。王實甫把他們的對話和心情寫成唱詞。"
+    detail: "《錄鬼簿》著錄王實甫及此劇。作地、寫作和首演年月難定，取元初雜劇活躍的大都為作者活動區代表，1300 為約略繫年。"
+    sources: ["鍾嗣成·錄鬼簿·王實甫", "西廂記"]
+    status: draft
+
+  - id: cn.1302-dadu-confucius-temple
+    type: building
+    topics: [thought-arts, tech]
+    title: "大都修建祭祀孔子的廟"
+    start: "~1302-05"
+    end: "~1306-10"
+    place: cn.confucius-temple-beijing-yuan
+    importance: 2
+    people: ["鐵穆耳", "哈剌哈孫", "孔廟工匠"]
+    evidence: [record, inscription]
+    kid: "朝廷在大都蓋一座孔廟，附近後來又設國子監。祭典和讀書的地方挨著，走幾步就到了。"
+    detail: "北京孔廟據元碑及館方沿革始建於大德六年，大德十年完成。兩端月份用代表值。國子監後續增建，現存格局歷經修繕。"
+    sources: ["北京孔廟·元代孔廟初建", "元史·卷24·仁宗本紀所述京師文宣王廟"]
+    status: draft
+
+  - id: cn.1307-qufu-phagspa-stele
+    type: belief
+    topics: [thought-arts]
+    title: "曲阜孔廟把詔書刻成兩種文字"
+    start: "1307-09"
+    place: cn.qufu-confucius-temple-yuan
+    importance: 2
+    people: ["海山", "曲阜孔廟刻工"]
+    evidence: [inscription, record]
+    kid: "曲阜孔廟裡有一塊元朝的碑。看看漢字旁像方塊的八思巴字，同一件事可以用兩套文字記下來。"
+    detail: "武宗大德十一年七月加封孔子。此卡取九月詔碑拓片所錄紀年，漢文與八思巴字蒙古文同見於碑。蒙古新字首頒於 1269 年。"
+    sources: ["中央研究院史語所·元加封孔子詔碑拓片", "元史·卷22·武宗本紀", "山左金石志·卷22"]
+    status: draft
+
+  - id: cn.1308-wu-cheng-guozijian
+    type: belief
+    topics: [thought-arts]
+    title: "吳澄到大都與學生談讀經的方法"
+    start: "~1308-06"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["吳澄", "國子學學生"]
+    evidence: [record]
+    kid: "吳澄在京城教學生讀古書。他重視先弄懂文章，也想改進學校裡上課和考查功課的方式。"
+    detail: "《元史》繫至大初召為國子監丞，後任司業，教育議論見本傳。以至大元年代表到大都任職，月份未定。"
+    sources: ["元史·卷171·吳澄傳", "元史紀事本末·學校"]
+    status: draft
+
+  - id: cn.1310-qingjing-mosque
+    type: belief
+    topics: [thought-arts]
+    title: "來自波斯的人修繕泉州清淨寺"
+    start: "~1310-08"
+    place: cn.qingjing-mosque-quanzhou-yuan
+    importance: 2
+    people: ["艾哈邁德·本·穆罕默德·賈德斯", "泉州穆斯林"]
+    evidence: [inscription, archaeology]
+    kid: "遠洋商人來到泉州，也把家鄉的信仰帶來。清淨寺的石門上刻有阿拉伯文，留下修寺的線索。"
+    detail: "門樓阿拉伯文記伊斯蘭曆 710 年修繕，跨 1310 至 1311 年。以至大三年作代表，確月未據。此處指塗門街艾蘇哈卜寺。"
+    sources: ["清淨寺門樓阿拉伯文題記", "泉州市文物保護單位·清淨寺", "UNESCO·泉州：宋元中國的世界海洋商貿中心"]
+    status: draft
+
+  - id: cn.1314-huitong-boat-size
+    type: building
+    topics: [tech]
+    title: "會通河的船閘要管船有多大"
+    start: "1314-02-20"
+    place: cn.linqing-ming
+    importance: 3
+    people: ["都水監官員", "會通河船工"]
+    evidence: [record]
+    kid: "船太大，走進水淺的運河可能會堵住後面的船。元朝的管河官員商量用小閘限制大船進出。"
+    detail: "《元史》載延祐元年二月二十日議在沛縣沽頭設小石閘，也派員到臨清相視適合置閘之處，以限制巨舟。地圖沿用臨清運河位置作為其中一個查勘點。"
+    sources: ["元史·卷64·河渠志·會通河"]
+    status: draft
+
+  - id: cn.1314-nongsang-calendar
+    type: science
+    topics: [tech]
+    title: "魯明善把農事排成十二個月"
+    start: "~1314-06"
+    place: cn.shouchun
+    importance: 2
+    people: ["魯明善", "安豐路農民"]
+    evidence: [inscription]
+    kid: "哪個月播種，哪個月收菜，養蠶又該準備什麼？魯明善把農家的事按照一年十二個月排進書裡。"
+    detail: "據張栗序取延祐元年在壽陽（安豐路治壽春）刊刻。原刊確月未據，至順元年另有重刊。"
+    sources: ["魯明善·農桑衣食撮要·張栗序及自序"]
+    status: draft
+
+  - id: cn.1316-danba-calligraphy
+    type: work
+    topics: [thought-arts]
+    title: "趙孟頫為帝師膽巴寫碑文"
+    start: "~1316-06"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["趙孟頫", "膽巴", "愛育黎拔力八達"]
+    evidence: [inscription]
+    kid: "皇帝請趙孟頫寫一篇介紹佛教老師膽巴的文章。他用端正的楷書寫下來，準備交給工匠刻上石碑。"
+    detail: "傳世《帝師膽巴碑》卷記延祐三年奉敕為文及書，擬刻大都一寺，寺名有缺字。取奉敕當年，月份用代表值。"
+    sources: ["故宮博物院·趙孟頫楷書帝師膽巴碑卷"]
+    status: draft
+
+  - id: cn.1323-longquan-celadon
+    type: invention
+    topics: [tech]
+    title: "龍泉窯燒出越海旅行的青瓷"
+    start: "~1323-06"
+    place: cn.longquan-dayao-kiln-yuan
+    importance: 2
+    people: ["龍泉窯工匠", "瓷器商人"]
+    evidence: [archaeology]
+    kid: "龍泉的工匠把釉燒成青綠色。有些盤、瓶和碗被商人裝上船，賣到海的另一邊。"
+    detail: "新安沉船的紀年貨牌和青瓷可為元代外銷斷代，與龍泉大窯窯址出土器物對照。取 1323 年為商品流通節點，月份用代表值。"
+    sources: ["浙江省文物考古研究所·龍泉大窯楓洞岩窯址發掘報告", "國立故宮博物院·元代龍泉窯的分期研究"]
+    status: draft
+
+  - id: cn.1323-sinan-trade-cargo
+    type: journey
+    topics: [tech]
+    title: "一艘從慶元出海的商船沉在新安外海"
+    start: "~1323-07"
+    place: cn.sinan-wreck-korea-yuan
+    importance: 2
+    people: ["遠洋商人", "新安船船員"]
+    evidence: [archaeology, inscription]
+    kid: "船沉在今天韓國的外海，留下好幾箱瓷器、銅錢和木頭貨牌。貨牌像行李標籤，能幫忙找出貨要送給誰。"
+    detail: "船上墨書木牌有至治三年紀年和東福寺名。研究據貨牌、銅權與船貨推定自慶元出航、航向日本，沉沒月未定。"
+    sources: ["韓國國立中央博物館·新安沉船藏品及木簡", "故宮博物院·新安船出水陶瓷器研究述論"]
+    status: draft
+
+  - id: cn.1324-guangsheng-theater-mural
+    type: work
+    topics: [thought-arts]
+    title: "水神廟畫下戲班上臺的模樣"
+    start: "1324-04"
+    place: cn.guangsheng-water-temple-yuan
+    importance: 2
+    people: ["忠都秀", "水神廟畫工"]
+    evidence: [inscription]
+    kid: "牆上畫著一整班演戲的人，有人作勢要唱，有人手裡拿著樂器。就算聽不見聲音，也能看出元代戲班怎麼排場。"
+    detail: "洪洞廣勝寺水神廟明應王殿的演劇壁畫題泰定元年四月，並有忠都秀等文字。壁畫保存的是演出圖像，戲名和實際表演情形仍難復原。"
+    sources: ["水神廟明應王殿演劇壁畫題記", "梁思成·中國建築史·元代實物"]
+    status: draft
+
+  - id: cn.1325-chaoyuan-mural
+    type: work
+    topics: [thought-arts]
+    title: "永樂宮畫出一整隊來朝拜的神仙"
+    start: "1325-06"
+    place: cn.yongle-palace-original-yuan
+    importance: 1
+    people: ["馬君祥", "馬七", "永樂宮畫工"]
+    evidence: [inscription]
+    kid: "站在三清殿裡，四面都有畫。畫工讓不同衣冠、神情的神仙排成長隊，像要走出牆面。"
+    detail: "泰定二年六月是殿內相關壁畫題記的工畢紀年，畫工分組及不同牆面的精確分期仍有討論。地圖標元代永樂鎮原址，宮殿壁畫二十世紀整體搬遷。"
+    sources: ["永樂宮三清殿壁畫題記", "山西省永樂宮壁畫保護研究院·三清殿與純陽殿梁栿彩畫研究"]
+    status: draft
+
+  - id: cn.1328-wu-zhen-twin-trees
+    type: work
+    topics: [thought-arts]
+    title: "吳鎮用水墨畫兩棵大樹"
+    start: "1328-02"
+    place: cn.weitang-jiashan-yuan
+    importance: 2
+    people: ["吳鎮", "雷所尊師"]
+    evidence: [inscription]
+    kid: "兩棵大樹從坡岸往上長，細枝比遠山還清楚。吳鎮把這幅畫送給一位道教老師。"
+    detail: "畫幅題泰定五年春二月清明節，約當致和改元前後，仍保留原款的泰定紀年。畫題稱雙松，館方據形態提出檜樹之說。魏塘是吳鎮活動區，落筆處待考。"
+    sources: ["國立故宮博物院·元吳鎮雙松圖軸"]
+    status: draft
+
+  - id: cn.1330-yinshan
+    type: science
+    topics: [tech]
+    title: "忽思慧寫下元朝宮廷的食譜"
+    start: "1330-05-01"
+    place: cn.dadu-yuan
+    importance: 2
+    people: ["忽思慧", "虞集", "常普蘭奚"]
+    evidence: [inscription]
+    kid: "元朝宮裡吃什麼？忽思慧寫下肉湯、麵食和飲品，也記下當時的人怎麼想飲食和健康。"
+    detail: "進書表繫天曆三年，傳世本虞集序題天曆三年五月朔。時間軸於同月切換至順元年，原刊序使用天曆。內容呈現元代飲食觀念。"
+    sources: ["忽思慧·飲膳正要·進書表及虞集序"]
+    status: draft
+
+  - id: cn.1330-luguibu
+    type: work
+    topics: [thought-arts]
+    title: "鍾嗣成替戲曲作者留下名冊"
+    start: "1330-09"
+    place: cn.linan-song
+    importance: 2
+    people: ["鍾嗣成", "朱凱", "馬致遠"]
+    evidence: [inscription]
+    kid: "戲演過了，誰寫的還會有人記得嗎？鍾嗣成把作者和劇目收進《錄鬼簿》，裡面有馬致遠和他的《漢宮秋》。"
+    detail: "書的自序題至順元年九月，後有增訂。朱凱後序記作者攜書往還東皋、鄮城，地圖取鍾氏寓居杭州為編纂活動區。"
+    sources: ["鍾嗣成·錄鬼簿·自序及馬致遠條", "朱凱·錄鬼簿後序"]
+    status: draft
+
+  - id: cn.1333-zhenjiang-gazetteer
+    type: work
+    topics: [thought-arts]
+    title: "鎮江把地方故事寫進方志"
+    start: "~1333-06"
+    place: cn.zhenjiang-qing
+    importance: 3
+    people: ["脫因", "俞希魯"]
+    evidence: [inscription]
+    kid: "鎮江有哪些橋、寺院和市場？官員和讀書人把地方的事整理成書，讓後人知道一座城以前的樣子。"
+    detail: "《至順鎮江志》在至順年間編成，取 1333 年作至順末期代表，成書確月待考。地圖沿用同一京口古城定位。"
+    sources: ["脫因", "俞希魯·至順鎮江志·序及卷首"]
+    status: draft
+
+  - id: cn.1338-ke-jiusi-ink-bamboo
+    type: work
+    topics: [thought-arts]
+    title: "柯九思在清閟閣畫墨竹"
+    start: "1338-12-13"
+    place: cn.wuxi-wudai
+    importance: 2
+    people: ["柯九思", "倪瓚"]
+    evidence: [inscription]
+    kid: "柯九思只用墨，就畫出彎彎的竹枝和尖尖的葉子。看看每片葉子的落筆，像不像用毛筆寫字？"
+    detail: "畫上自題後至元戊寅十二月十三日，在清閟閣所作。據干支為順帝後至元四年，與同一館方網頁另列的 1336 年解說有出入。清閟閣為倪瓚在無錫的居所，地圖取無錫代表點。"
+    sources: ["故宮博物院·柯九思清閟閣墨竹圖軸"]
+    status: draft
+
+  - id: cn.1342-juyongguan-cloud-platform
+    type: building
+    topics: [thought-arts, tech]
+    title: "居庸關雲臺刻上六種文字"
+    start: "~1342-06"
+    end: "1345-09"
+    place: cn.juyong-cloud-platform-yuan
+    importance: 2
+    people: ["喜幢", "過街塔石匠"]
+    evidence: [inscription, archaeology]
+    kid: "走過居庸關的石門，可以抬頭看浮雕，也能找到六種文字，像在同一面牆上翻開好幾種版本的書。"
+    detail: "過街塔工程一般繫至正二年至五年，開工月以代表值定位。雲臺券洞的〈造塔功德記〉署至正五年九月，另有經咒。塔身後來不存。"
+    sources: ["中央研究院史語所·居庸關雲臺元代石刻拓片", "中國大運河博物館·居庸關雲臺"]
+    status: draft
+
+  - id: cn.1346-ibn-battuta-zaytun
+    type: journey
+    topics: [thought-arts]
+    title: "伊本·白圖泰的遊記寫到刺桐港"
+    start: "~1346-06"
+    place: cn.quanzhou-tang
+    importance: 2
+    people: ["伊本·白圖泰", "伊本·朱宰伊"]
+    evidence: [record]
+    kid: "一部摩洛哥遊記寫到刺桐港的海船、商人和城市。讀這段遊記時，可以拿它和其他資料比一比。"
+    detail: "《遊記》成於返鄉後，由伊本·朱宰伊整理。刺桐一般比定泉州，1346 年是部分研究重排行程的約年，月份無可核定。是否全為親歷、是否到過內地城市仍有爭議。"
+    sources: ["伊本·白圖泰遊記·中國段", "H. A. R. Gibb 等·The Travels of Ibn Battuta·卷4"]
+    status: draft
+
+  - id: cn.1347-fuchun-landscape
+    type: work
+    topics: [thought-arts]
+    title: "黃公望一筆筆添畫〈富春山居圖〉"
+    start: "~1347-06"
+    end: "1350-05-04"
+    place: cn.fuchun-river-fuyang-yuan
+    importance: 1
+    people: ["黃公望", "鄭無用"]
+    evidence: [inscription]
+    kid: "黃公望把富春江的山、水和樹畫在長卷上。他時常出門，回來再添幾筆。攤開長卷，就像跟著他沿江走。"
+    detail: "自題記至正七年歸富春山居後起筆，至正十年端午前一日於雲間題識。地點取起筆的富春山居一帶；1350 年為現存題識節點，當時畫卷可能尚未定稿。"
+    sources: ["國立故宮博物院·元黃公望富春山居圖無用師卷及作者自題"]
+    status: draft
+
+  - id: cn.1349-zhu-danxi-book
+    type: science
+    topics: [tech]
+    title: "朱丹溪把看病時的想法寫成書"
+    start: "~1349-06"
+    place: cn.yiwu-yuan
+    importance: 2
+    people: ["朱震亨"]
+    evidence: [inscription]
+    kid: "朱丹溪覺得，看病要先聽清楚病人的情形，再想怎麼處理。他把讀醫書和行醫時想到的問題整理成書。"
+    detail: "據書前宋濂序所繫的至正九年定位，取義烏行醫區。原稿的確切完成月和書室未見。內容呈現元代醫者的思考。"
+    sources: ["朱震亨·格致餘論·自序及宋濂序", "宋濂·故丹溪先生朱公石表辭"]
+    status: draft
+
+  - id: cn.1349-daoyi-zhilue
+    type: science
+    topics: [tech]
+    title: "汪大淵為海上港口寫一本筆記"
+    start: "~1349-11"
+    place: cn.quanzhou-tang
+    importance: 1
+    people: ["汪大淵", "吳鑒"]
+    evidence: [inscription]
+    kid: "每個港口買賣的東西都不一樣。汪大淵把各地常見的貨物、走哪條海路和人們怎麼生活寫下來。"
+    detail: "據吳鑒序取至正己丑冬，農曆十一月代表冬季。作品先與泉州地方志編纂有關，後有題作《島夷誌略》的單行本。所記各地見聞的來源並不全相同。"
+    sources: ["汪大淵·島夷誌略·吳鑒序及正文"]
+    status: draft
+
+  - id: cn.1351-jingdezhen-blue-and-white
+    type: invention
+    topics: [tech]
+    title: "景德鎮把藍花紋燒進白瓷"
+    start: "~1351-04"
+    place: cn.luomaqiao-kiln-jingdezhen-yuan
+    importance: 1
+    people: ["景德鎮窯工", "張文進"]
+    evidence: [inscription, archaeology]
+    kid: "工匠先在瓷坯上畫出藍色花紋，罩上透明釉再燒。兩只留有日期的大瓶，幫我們看見元代青花有多成熟。"
+    detail: "大維德瓶銘記至正十一年四月，江西玉山人張文進將瓶供奉到興源的道觀。這裡取銘文年作器物斷代，窯址依景德鎮落馬橋元青花發掘定位，兩瓶本身並非該址出土。"
+    sources: ["大英博物館·大維德瓶 PDF,B.613、PDF,B.614", "香港中文大學文物館與景德鎮御窯博物院·元青花考古展"]
+    status: draft
+
+  - id: cn.1358-chunyang-mural
+    type: work
+    topics: [thought-arts]
+    title: "永樂宮用壁畫說呂洞賓的故事"
+    start: "~1358-08"
+    place: cn.yongle-palace-original-yuan
+    importance: 2
+    people: ["張遵禮", "純陽殿畫工"]
+    evidence: [inscription]
+    kid: "畫工把呂洞賓的故事分成一幕一幕。你能從山路、房屋和人物的位置，找出故事是怎麼接下去的嗎？"
+    detail: "純陽殿壁畫題至正十八年，這裡取代表月。呂洞賓故事是畫作題材，壁畫題記提供的是繪製年代與畫工資料。"
+    sources: ["永樂宮純陽殿壁畫題記", "山西省永樂宮壁畫保護研究院·三清殿與純陽殿梁栿彩畫研究"]
+    status: draft
+
+  - id: cn.1364-zhu-derun-studio
+    type: work
+    topics: [thought-arts]
+    title: "朱德潤把一間書房畫進江南山水"
+    start: "1364-04-10"
+    place: cn.pingjiang-yuan
+    importance: 3
+    people: ["朱德潤"]
+    evidence: [inscription]
+    kid: "在朱德潤畫的山水裡，有人坐在樹下的屋裡。把畫卷慢慢打開，還可以找到小橋和走近屋子的人。"
+    detail: "北京故宮藏〈秀野軒圖〉作者自題至正二十四年四月十日。地圖取作者長期寓居的平江一帶，確切執筆處待考。"
+    sources: ["故宮博物院·朱德潤秀野軒圖卷", "朱德潤·存復齋集"]
+    status: draft
+
+  - id: cn.1366-wang-meng-bian-mountain
+    type: work
+    topics: [thought-arts]
+    title: "王蒙把卞山畫得層層疊疊"
+    start: "1366-04"
+    place: cn.huzhou-tang
+    importance: 2
+    people: ["王蒙", "趙麟"]
+    evidence: [inscription]
+    kid: "王蒙用密密的墨線畫出山石和樹林。仔細找，山谷裡有屋子和小路，像是可以一路走進畫裡。"
+    detail: "上海博物館藏〈青卞隱居圖〉題至正二十六年四月，畫所指卞山在吳興，地圖以作品取材地定位。作畫所在沒有定論。"
+    sources: ["上海博物館·王蒙青卞隱居圖軸"]
+    status: draft
+
+  - id: cn.1366-yingtian-palace
+    type: building
+    topics: [power, tech]
+    title: "應天在舊城東面營建新宮城"
+    start: "1366-12"
+    end: "1367-09"
+    place: cn.ming-palace-nanjing-yuan
+    importance: 2
+    people: ["朱元璋", "劉基", "應天築城工匠"]
+    evidence: [record, archaeology]
+    kid: "舊城東面的新宮城在山腳下開工。選址時得安排宮門、道路和河道，讓人能在這座新城裡出入和辦事。"
+    detail: "《明太祖實錄》繫至正二十六年十二月命建宮室，吳元年九月記新內成。此卡取明朝建立前的營建段落，後來仍有擴建。"
+    sources: ["明太祖實錄·卷21及卷26", "南京明故宮遺址"]
+    status: draft
