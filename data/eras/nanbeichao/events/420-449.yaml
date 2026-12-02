@@ -153,6 +153,9 @@ events:
 
   - id: cn.427-goguryeo-pyongyang
     type: migration
+    topics: [power, tech]
+    people: [長壽王]
+    evidence: [record]
     title: "高句麗遷都平壤"
     start: "~427-06"
     place: cn.pyongyang-bei
@@ -330,7 +333,10 @@ events:
     status: draft
 
   - id: cn.438-yuanjia-schools
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [劉義隆, 雷次宗, 何承天, 謝元, 何尚之]
+    evidence: [record]
     title: "元嘉年間開辦四學"
     start: "~438-06"
     place: cn.jiankang-palace
@@ -338,7 +344,7 @@ events:
     sides:
       - {polity: "cn.liu-yu-song", leaders: ["劉義隆", "雷次宗", "何承天"]}
     kid: "建康有了幾處學館。雷次宗教經書，另外有人講歷史、文學和老莊思想，合稱四學。"
-    detail: "《宋書》載元嘉十五年徵雷次宗到京師開館。《通鑑》敘四學，無確月。"
+    detail: "《宋書》載元嘉十五年徵雷次宗到京師開館；《通鑑》另列何尚之的玄學、何承天的史學、謝元的文學。以建康代表數處學館，確月未載。"
     sources: ["資治通鑑·卷123", "宋書·雷次宗傳"]
     status: draft
 
@@ -396,7 +402,10 @@ events:
     status: draft
 
   - id: cn.445-yuanjia-calendar
-    type: story
+    type: science
+    topics: [tech]
+    people: [何承天, 劉義隆]
+    evidence: [record]
     title: "何承天的新曆開始使用"
     start: "445-01"
     place: cn.jiankang-palace
@@ -428,6 +437,9 @@ events:
 
   - id: cn.446-wei-buddhist-persecution
     type: politics
+    topics: [power, thought-arts]
+    people: [拓跋燾, 崔浩]
+    evidence: [record]
     title: "北魏下令禁佛"
     start: "446-03"
     place: cn.changan
