@@ -1,0 +1,721 @@
+events:
+  - id: tw.28051-baxiandong
+    type: story
+    title: "八仙洞留下早期人群的石器"
+    start: "~-28050-01"
+    place: tw.baxiandong
+    importance: 1
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "在臺東海邊的洞穴，人們用敲打過的石頭切割東西。地層裡留有石器和火塘，讓我們知道很早就有人在這裡活動。"
+    detail: "文化部重新公告採距今約 30,000 至 15,000 年的長濱層。起點取有地層及碳十四支持的約 30,000 年；年代再早的舊估值見報告。"
+    sources:
+      - "文化部〈八仙洞考古遺址重新公告〉（2024）"
+      - "陳光祖〈考古學：從調查研究到文化資產保存〉所述八仙洞、南科發掘成果"
+      - "國立自然科學博物館〈再訪八仙洞考古遺址〉"
+    status: draft
+
+  - id: tw.28051-penghu-mandible
+    type: science
+    title: "澎湖水道的古人類下顎骨"
+    start: "~-28050-01"
+    place: tw.penghu-channel
+    importance: 2
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["澎湖水道古人類、化石研究團隊"]
+    kid: "漁船在澎湖外海撈到一塊下顎骨。研究者從骨頭裡的蛋白質認出，這位古人是丹尼索瓦人。他可能活在一萬到七萬年前，也可能更早。"
+    detail: "兩段可能年代約距今 19–13 萬年或 7–1 萬年（Science，2025；非直接測年）。標記借用較晚區間與本時間軸重疊的起點；較晚區間在畫面內落到約西元前 8051 年。點位只代表撈獲海域，無法推知居住地或文化。"
+    sources:
+      - "Takumi Tsutaya 等，A male Denisovan from Pleistocene Taiwan（Science，2025）"
+      - "Chun-Hsiang Chang 等，The first archaic Homo from Taiwan（2015）"
+    status: draft
+
+  - id: tw.10051-wangxing
+    type: invention
+    title: "苗栗臺地留下打製石器"
+    start: "~-10050-01"
+    place: tw.wangxing-site
+    importance: 2
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["苗栗臺地的先民"]
+    kid: "苗栗大湖附近的臺地有打製的石器。研究者從石器的形狀找線索，這些石器是哪一年做的還不知道。"
+    detail: "約 12,000–6,000 年是臺史博列的全臺先陶階段，事件借起點表示階段。網形伯公壠與附近壢西坪採集材料的確切年代、是否單獨成一文化均待研究；不能用跨遺址測年替網形測年。"
+    sources:
+      - "國立臺灣歷史博物館〈臺灣史前文化〉（發現臺灣南島民族）"
+    status: draft
+
+  - id: tw.4251-zhishanyan-preceramic
+    type: story
+    title: "芝山岩有早於陶器的遺留"
+    start: "~-4250-01"
+    place: tw.zhishanyan-site
+    importance: 3
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "在臺北的芝山岩，有些石器埋在早期陶片的下方。地層的上下順序，能幫我們知道這些東西誰比較早。"
+    detail: "臺史博引芝山岩早於或約距今 6,200 年的先陶層；取此時間下限展示其與大坌坑層的先後。"
+    sources:
+      - "國立臺灣歷史博物館〈臺灣史前文化〉（發現臺灣南島民族）"
+    status: draft
+
+  - id: tw.4051-tapenkeng-pottery
+    type: invention
+    title: "大坌坑的陶器與磨製石器"
+    start: "~-4050-01"
+    place: tw.tapenkeng-site
+    importance: 1
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["大坌坑人群"]
+    kid: "八里的早期居民做陶罐，還把石頭磨成工具。有些罐子留下粗粗的繩紋，研究者可以靠花紋辨認它們。"
+    detail: "圓山文資資料列大坌坑層約 6,000–5,000 年前，卑南的地方層位與南科則偏晚。事件用北部約 6,000 年代表各地早期繩紋陶的出現。"
+    sources:
+      - "文化部文化資產局〈大坌坑考古遺址〉"
+      - "文化部文化資產局〈圓山考古遺址〉"
+      - "文化部文化資產局〈卑南考古遺址〉文化層年代"
+    status: draft
+
+  - id: tw.4051-baxian-preceramic
+    type: story
+    title: "八仙洞出現另一層先陶遺留"
+    start: "~-4050-01"
+    place: tw.baxiandong
+    importance: 3
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "後來又有人在八仙洞活動。這些石器和較早的石器隔著好幾層土，顯示現在看到的是不同時期的痕跡。"
+    detail: "重新公告區分約 6,000–5,000 年先陶、約 30,000–15,000 年長濱文化；事件用先陶期早端，並不表示洞內居住連續。"
+    sources:
+      - "文化部〈八仙洞考古遺址重新公告〉（2024）"
+      - "國立自然科學博物館〈再訪八仙洞考古遺址〉"
+    status: draft
+
+  - id: tw.3281-austronesian
+    type: journey
+    title: "南島語怎麼傳到海的另一邊？"
+    start: "~-3280-01"
+    place: tw.tapenkeng-site
+    importance: 1
+    topics: [power, thought-arts]
+    evidence: [archaeology]
+    people: ["早期南島語使用者、語言與考古研究者"]
+    kid: "比對各地的語言後，有些學者推測，早期南島語曾從臺灣往其他島嶼傳開。路上有哪些停留，仍在研究。"
+    detail: "Gray 等語言演化模型估約距今 5,230 年，取約年標出研究假說。考古證據包含陶器與作物相關性，證據類別為支援背景；語言模型的推估不等於已定年的航次、族群或路線。地點只標臺灣西北代表遺址。"
+    sources:
+      - "Gray、Drummond、Greenhill，Language phylogenies reveal expansion pulses and pauses in Pacific settlement（2009）"
+      - "張永利，中央研究院〈從語言證據找出南島語族發源地〉"
+      - "國立臺灣歷史博物館〈臺灣史前文化〉（發現臺灣南島民族）"
+    status: draft
+
+  - id: tw.3051-nanguanli-farming
+    type: science
+    title: "南科的稻米和小米"
+    start: "~-3050-01"
+    place: tw.nanguanli-east
+    importance: 1
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["南關里東聚落居民"]
+    kid: "南關里東的土裡有被火烤黑的稻米、小米和黍。這些小種子讓我們知道，當時臺南已有居民栽種穀物。"
+    detail: "原研究用約 5,000 年說明南關里東文化層，鑑定出粟（小米）、黍，另有稻米；直接或間接年代及臺灣其他遺址應分開看。以論文近似值作節點。"
+    sources:
+      - "臧振華等，Broomcorn and foxtail millet were cultivated in Taiwan about 5000 years ago（2017）"
+      - "Deng 等，Early Austronesians Cultivated Rice and Millet Together（2022）"
+      - "文化部文化資產局〈南關里東遺址暨右先方遺址〉"
+    status: draft
+
+  - id: tw.2951-nanguanli-dogs
+    type: story
+    title: "南關里聚落留下狗骨"
+    start: "~-2950-01"
+    place: tw.nanguanli
+    importance: 2
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "南關里的古聚落裡有狗的骨頭。研究者從埋藏的樣子推測，狗可能已經住在人們身邊。"
+    detail: "南關里屬南科大坌坑文化早期聚落，事件置於距今約 5,000 至 4,200 年框架的早段，約 4,900 年只作展示。南關里與南關里東為相鄰的不同遺址。"
+    sources:
+      - "陳光祖〈考古學：從調查研究到文化資產保存〉所述八仙洞、南科發掘成果"
+      - "國立臺灣史前文化博物館〈南科考古館出土文物藏品查詢資訊系統〉"
+    status: draft
+
+  - id: tw.2851-fengbitou-layers
+    type: story
+    title: "鳳鼻頭的陶片埋了好幾層"
+    start: "~-2850-01"
+    place: tw.fengbitou-site
+    importance: 2
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "同一片臺地出土好幾種陶片。有的有粗繩紋，有的有細繩紋，有的表面很平滑。它們在不同時期埋進土裡。"
+    detail: "鳳鼻頭遺址大坌坑、牛稠子鳳鼻頭型與上層鳳鼻頭文化的序列；取約 4,800 年代表早段，層序延續千年以上。"
+    sources:
+      - "高雄市政府文化局〈牛稠仔文化鳳鼻頭型〉"
+      - "高雄市政府文化局〈鳳鼻頭文化〉"
+      - "國立臺灣史前文化博物館〈新石器時代〉"
+    status: draft
+
+  - id: tw.2551-chimei-basalt
+    type: invention
+    title: "七美製作玄武岩石器"
+    start: "~-2550-01"
+    place: tw.chimei-workshops
+    importance: 1
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["七美史前石器工匠"]
+    kid: "七美島的人挑出堅硬的玄武岩，打成石斧等工具。石頭碎片和半成品，讓研究者認出這裡曾是做石器的地方。"
+    detail: "南港等製造場的伴出陶器及碳十四，公告以鎖港文化期約 4,500 BP 為推估。座標取南港代表點，各製造場不必同時使用。"
+    sources:
+      - "文化部文化資產局〈七美史前石器製造場考古遺址〉"
+    status: draft
+
+  - id: tw.2551-xintangpu-cord
+    type: work
+    title: "淡水河口出現細繩紋陶"
+    start: "~-2550-01"
+    place: tw.xintangpu-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["訊塘埔文化製陶居民"]
+    kid: "八里一帶的居民做陶罐時，在表面壓出一道道細繩紋。不同地方的人，也做出各有特色的花紋。"
+    detail: "依圓山登錄資料中訊塘埔層約 4,500–3,500 年。用早端代表這種陶器在臺北盆地及淡水河口的一個地方發展。"
+    sources:
+      - "文化部文化資產局〈圓山考古遺址〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.2451-niumatou-cord
+    type: work
+    title: "中部聚落的牛罵頭陶器"
+    start: "~-2450-01"
+    place: tw.niumatou-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["牛罵頭文化製陶居民"]
+    kid: "臺中一帶的聚落做出細繩紋陶罐。陶器碎片埋在土裡，讓我們看出古時的製陶方法。"
+    detail: "牛罵頭文化依分期約 4,500–3,500 年，選區間早段 4,400 年作代表點；非直接測得某件陶器的年份。"
+    sources:
+      - "臺中市文化資產處〈牛罵頭考古遺址〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.2351-niuchouzi-local
+    type: work
+    title: "南部陶器出現地方樣式"
+    start: "~-2350-01"
+    place: tw.niuchouzi-site
+    importance: 3
+    evidence: [archaeology]
+    people: ["牛稠子文化製陶居民"]
+    kid: "在臺南和高雄，不同聚落都做細繩紋陶器。仔細一看，罐身、把手和口緣的樣子各有不同。"
+    detail: "高雄鳳鼻頭類型約 4,500–3,400 年，南科牛稠子類型較晚。取總體區間內約 4,300 年表達地方樣式，非仁德命名遺址精確測年。"
+    sources:
+      - "高雄市政府文化局〈牛稠仔文化鳳鼻頭型〉"
+      - "李匡悌等南科發掘成果〈地下的古文明－南科考古搶救計畫〉"
+    status: draft
+
+  - id: tw.2251-hualien-cord
+    type: work
+    title: "花蓮人做出細繩紋紅陶"
+    start: "~-2250-01"
+    place: tw.huagangshan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["花蓮細繩紋陶製作者"]
+    kid: "在花蓮，有些紅色陶罐的碎片還看得出淡淡的繩紋。它們埋在較晚的陶器下面。"
+    detail: "花崗國中發掘報告給早層約 4,500–4,000 BP。取層內約 4,200 BP；東部綜合分期區間較寬。"
+    sources:
+      - "花蓮縣文化局《花崗國中校舍新建工程（第二期）遺址搶救發掘計畫》"
+      - "吳意琳、Laurent Deschodt〈臺灣東部新石器遺址的空間分布及其相關問題〉（2012）"
+    status: draft
+
+  - id: tw.2151-fushan-pottery
+    type: work
+    title: "都蘭灣的陶器花紋改變"
+    start: "~-2150-01"
+    place: tw.fushan-site
+    importance: 3
+    evidence: [archaeology]
+    people: ["富山文化製陶居民"]
+    kid: "都蘭灣地層裡既有帶繩紋的陶片，也有光滑的陶片。一層層比對，能看到製陶習慣慢慢改變。"
+    detail: "卑南富山層約 4,200–3,500 年，取 4,100 為早段展示位置；命名遺址富山的類型與東部其他分類有重疊。"
+    sources:
+      - "文化部文化資產局〈卑南考古遺址〉文化層年代"
+      - "吳意琳、Laurent Deschodt〈臺灣東部新石器遺址的空間分布及其相關問題〉（2012）"
+    status: draft
+
+  - id: tw.2051-fengtian-jade
+    type: invention
+    title: "豐田玉成為玉飾的原料"
+    start: "~-2050-01"
+    place: tw.fengtian-jade
+    importance: 1
+    topics: [tech]
+    evidence: [archaeology]
+    people: ["臺灣東部史前玉器工匠"]
+    kid: "工匠把花蓮一帶的玉磨成耳飾和珠子。研究者比對玉石裡的礦物，能找出一些玉器的原料來自哪裡。"
+    detail: "洪曉純等以礦物組成比對豐田玉與考古玉器；約 4,000 年為臺灣新石器時代玉材流通的粗略展示點，不能據此推定豐田礦區某一採挖面開工日期。"
+    sources:
+      - "洪曉純、飯塚義之等，Ancient jades map 3,000 years of prehistoric exchange in Southeast Asia（PNAS，2007）"
+      - "葉美珍，史前館〈平林遺址的鐵器時代跡證〉"
+    status: draft
+
+  - id: tw.1651-zhishanyan-rice
+    type: science
+    title: "芝山岩留下稻作線索"
+    start: "~-1650-01"
+    place: tw.zhishanyan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["芝山岩聚落居民"]
+    kid: "臺北芝山岩的土層留下古老的植物遺留。仔細採集和比對，可以找出古人栽種稻米的線索。"
+    detail: "以文化資產局所列約 3,600–3,000 年芝山岩階段的早端作展示；不同採樣曾得較窄年代，不能推為臺北最早稻作的確切時間。"
+    sources:
+      - "文化部文化資產局〈圓山考古遺址〉"
+      - "國立臺灣史前文化博物館〈新石器時代〉"
+    status: draft
+
+  - id: tw.1551-beinan-burials
+    type: belief
+    title: "卑南聚落用石板做棺"
+    start: "~-1550-01"
+    place: tw.beinan-site
+    importance: 1
+    topics: [power, thought-arts]
+    evidence: [archaeology]
+    people: ["卑南文化聚落居民"]
+    kid: "臺東的卑南聚落用石板拼成棺，安葬親友。有些墓裡陪放著玉飾，讓我們看到當時的生活和習俗。"
+    detail: "取卑南主要文化層約 3,500–2,300 年的早端。石板棺跨多代累積。考古可觀察棺材、位置、隨葬品，無法直接確認儀式的所有含義。"
+    sources:
+      - "文化部文化資產局〈卑南考古遺址〉文化層年代"
+      - "國立臺灣史前文化博物館卑南文化公園〈遺址內涵簡介〉"
+    status: draft
+
+  - id: tw.1451-qilin-monoliths
+    type: building
+    title: "東海岸立起大石"
+    start: "~-1450-01"
+    place: tw.qilin-site
+    importance: 1
+    topics: [thought-arts]
+    evidence: [archaeology]
+    kid: "東海岸留下立起的大石頭，還有石輪等器物。它們怎麼搬到這裡、原本有什麼用途？有些問題還在研究。"
+    detail: "依八仙洞麒麟層約 3,500–2,000 年取早段約 3,400 年示意；麒麟類型巨石缺少每件直接測年。部分大型石構與其他文化關聯尚待研究。"
+    sources:
+      - "文化部〈八仙洞考古遺址重新公告〉（2024）"
+      - "吳意琳、Laurent Deschodt〈臺灣東部新石器遺址的空間分布及其相關問題〉（2012）"
+    status: draft
+
+  - id: tw.1451-huagangshan-urns
+    type: belief
+    title: "花岡山有陶甕葬"
+    start: "~-1450-01"
+    place: tw.huagangshan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["花岡山文化居民"]
+    kid: "花岡山有居民用陶甕安葬親友。出土的容器和玉器，讓研究者得以比較各地不同的埋葬習俗。"
+    detail: "發掘的花岡山晚期文化層有甕棺，此處用東部晚期約 3,500–2,300 年中的 3,400 年作示意，無法對應某一件甕棺。"
+    sources:
+      - "花蓮縣文化局《花崗國中校舍新建工程（第二期）遺址搶救發掘計畫》"
+      - "葉美珍等花岡山發掘成果，史前館〈花岡山遺址〉"
+      - "吳意琳、Laurent Deschodt〈臺灣東部新石器遺址的空間分布及其相關問題〉（2012）"
+    status: draft
+
+  - id: tw.1351-dahu-pots
+    type: work
+    title: "南部出現大湖文化陶器"
+    start: "~-1350-01"
+    place: tw.dahu-site
+    importance: 3
+    evidence: [archaeology]
+    people: ["大湖文化製陶居民"]
+    kid: "南部平原出土深色陶器，有些陶片上還看得到刻畫的紋路。每個聚落的做法有點不同。"
+    detail: "南科分期約距今 3,300–1,800 年，含大湖、烏山頭、魚寮等期。標記取早端；大湖遺址為命名點。"
+    sources:
+      - "國立臺灣史前文化博物館〈南科考古館出土文物藏品查詢資訊系統〉"
+      - "李匡悌等南科發掘成果〈地下的古文明－南科考古搶救計畫〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.1151-yingpu-pottery
+    type: work
+    title: "大肚溪畔使用灰黑陶器"
+    start: "~-1150-01"
+    place: tw.yingpu-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["營埔文化製陶居民"]
+    kid: "大肚溪附近的居民會做灰黑色陶器。出土的石刀和稻作線索，也留下聚落生活的片段。"
+    detail: "區域分期約 3,500–2,000 年；取約 3,100 年表示營埔典型期，源於大肚溪、濁水溪考古的區域層序。"
+    sources:
+      - "臺中市文化資產處〈營埔考古遺址〉與宋文薰、連照美〈臺灣西海岸中部地區的文化層序〉（1975）"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.1051-zuozhen
+    type: science
+    title: "左鎮人頭骨的年代重新測定"
+    start: "~-1050-01"
+    place: tw.zuozhen-cailiao
+    importance: 1
+    topics: [power]
+    evidence: [archaeology]
+    people: ["左鎮頭骨標本所屬人群、國立臺灣博物館研究團隊"]
+    kid: "臺南左鎮採得一片人的頭骨。研究者用碳十四重新測它的年代，發現這片骨頭距今約三千年，比原來估的年輕許多。"
+    detail: "國立臺灣博物館再研究將曾測為約 2–3 萬年的 AH006672 樣本以 AMS 碳十四複測約 3,000 年，另測標本約 250 年。河谷採集缺少原始層位，不能以單件測年替全部化石定年。"
+    sources:
+      - "國立臺灣博物館《左鎮人再研究與臺灣舊石器時代的新觀察》（2015）；臺南左鎮化石園區〈左鎮人〉"
+    status: draft
+
+  - id: tw.951-fengbitou-shell
+    type: story
+    title: "鳳鼻頭的貝堆變厚了"
+    start: "~-950-01"
+    place: tw.fengbitou-site
+    importance: 2
+    topics: [power, tech]
+    evidence: [archaeology]
+    kid: "鳳鼻頭較晚的土層裡，貝殼比以前多，種類也更多。這讓我們看到，採貝在當時生活中的分量變了。"
+    detail: "高雄市政府文化局列上層早段約 3,400–2,900 年、晚段約 2,900–2,400 年，取晚段起點表示貝類變化。"
+    sources:
+      - "高雄市政府文化局〈鳳鼻頭文化〉"
+    status: draft
+
+  - id: tw.500-jade-sea-trade
+    type: journey
+    title: "臺灣玉流通到東南亞"
+    start: "~-499-01"
+    place: tw.beinan-site
+    importance: 1
+    topics: [power, thought-arts]
+    evidence: [archaeology]
+    people: ["史前玉器工匠與跨海交流者"]
+    kid: "有些在菲律賓、越南等地出土的玉飾，用的是花蓮豐田的玉。這些物品經過海路，到了相隔很遠的地方。"
+    detail: "研究辨識多階段玉材流通；約西元前 500 至西元 500 年間，部分環狀耳飾與玉材可連到臺灣。取此特定網絡早端；卑南為臺灣玉飾代表遺址，不指定船隊、起港或轉手路徑。"
+    sources:
+      - "洪曉純、飯塚義之等，Ancient jades map 3,000 years of prehistoric exchange in Southeast Asia（PNAS，2007）"
+    status: draft
+
+  - id: tw.351-botanical-pottery
+    type: work
+    title: "臺北植物園的陶器有壓印花紋"
+    start: "~-350-01"
+    place: tw.botanical-garden-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["臺北盆地製陶居民"]
+    kid: "臺北植物園附近的古陶片出現不同的壓印花紋。研究者能用花紋和土層，分辨它們大約是哪個時期做的。"
+    detail: "圓山遺址資料列植物園文化約 2,300–1,800 年。用早端，無法為特定花紋定出單一開始年份。"
+    sources:
+      - "文化部文化資產局〈圓山考古遺址〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.251-beiye-interaction
+    type: story
+    title: "屏東山腳出現北葉文化"
+    start: "~-250-01"
+    place: tw.beiye-site
+    importance: 2
+    topics: [power, thought-arts]
+    evidence: [archaeology]
+    kid: "山腳聚落留下陶罐和石板棺。有些做法和東部聚落相似，研究者用這些線索探索彼此的往來。"
+    detail: "郭素秋估 2,300–1,500 年，早段木炭測年相對集中，取約 2,200 年。與南部或東部文化、以及後來排灣族的關係仍待補證。"
+    sources:
+      - "國立自然科學博物館〈北葉 I 遺址考古試掘〉，引郭素秋《屏東縣遺址補遺調查暨數位化保存計畫研究報告》"
+    status: draft
+
+  - id: tw.51-jiuxianglan-metals
+    type: invention
+    title: "東南海岸留下金屬工藝"
+    start: "~-50-01"
+    place: tw.jiuxianglan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["太麻里一帶史前工匠"]
+    kid: "舊香蘭有金屬、玉器和陶片。它們讓我們發現，這處海邊聚落懂得利用多種材料做工具與飾物。"
+    detail: "史前館據舊香蘭約 2,000 至 1,100 BP 的金屬工藝層；時間軸用約 2,000 年的圓整值。三和在各遺址的時間範圍不同。"
+    sources:
+      - "葉美珍，史前館〈平林遺址的鐵器時代跡證〉"
+      - "國立臺灣史前文化博物館卑南文化公園〈遺址內涵簡介〉"
+    status: draft
+
+  - id: tw.51-fanzaiyuan-iron
+    type: invention
+    title: "中部聚落開始留下鐵器"
+    start: "~-50-01"
+    place: tw.fanzaiyuan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["中部番仔園文化居民"]
+    kid: "臺中一帶的聚落出土鐵器。研究者從器物形狀，看出人們用鐵做刀和其他工具。"
+    detail: "依史前館番仔園文化大致分期約 2,000–400 年，取早端。清水中社早期番仔園類型約 1,600–800 年，不能把該點日期當成全區。"
+    sources:
+      - "國立臺灣史前文化博物館〈鐵器時代〉"
+      - "文化部文化資產局〈清水・中社考古遺址〉"
+    status: draft
+
+  - id: tw.1-guishan-fishhooks
+    type: invention
+    title: "龜山居民使用骨製魚鉤"
+    start: "~0-01"
+    place: tw.guishan-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["恆春半島史前居民"]
+    kid: "恆春半島的龜山出土骨製魚鉤，還有許多和捕魚有關的器物。這些線索讓我們看見近海生活。"
+    detail: "龜山類型分期多約距今 2,000 年起；取約 1,950 年在附近排位，不是某件魚鉤的直接測年。上、下層分類有異說。"
+    sources:
+      - "國立臺灣史前文化博物館〈龜山遺址〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.150-shisanhang-smelting
+    type: invention
+    title: "十三行留下煉鐵爐渣"
+    start: "~150-01"
+    place: tw.shisanhang-site
+    importance: 1
+    topics: [power, tech]
+    evidence: [archaeology]
+    people: ["十三行聚落的煉鐵者"]
+    kid: "考古人員在淡水河口找到鐵器和煉鐵留下的爐渣。這些線索讓我們知道，十三行有居民會煉鐵。"
+    detail: "十三行博物館列八里命名遺址主要約距今 1,800–500 年；採早端展示。這個範圍不等於遺址在第一年已具備所有發現的技術。"
+    sources:
+      - "新北市立十三行博物館〈文化背景〉（十三行遺址）"
+      - "國立臺灣史前文化博物館〈鐵器時代〉"
+    status: draft
+
+  - id: tw.150-niaosong-tools
+    type: invention
+    title: "蔦松聚落使用鐵器和陶器"
+    start: "~150-01"
+    place: tw.niaosong-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["蔦松文化聚落居民"]
+    kid: "臺南一帶的聚落出土鐵器、陶片和珠子。人們除了用新材料做工具，也繼續做陶器。"
+    detail: "臺南區域報告常見約 1,800–350 BP；南科各期、命名遺址的年代略有出入。以綜合框架早端示意。"
+    sources:
+      - "國立臺灣史前文化博物館〈鐵器時代〉"
+      - "國立臺灣史前文化博物館〈南科考古館出土文物藏品查詢資訊系統〉"
+      - "李匡悌等南科發掘成果〈地下的古文明－南科考古搶救計畫〉"
+    status: draft
+
+  - id: tw.450-jingpu-pottery
+    type: work
+    title: "東海岸的靜浦陶器"
+    start: "~450-01"
+    place: tw.jingpu-site
+    importance: 2
+    evidence: [archaeology]
+    people: ["東海岸靜浦文化居民"]
+    kid: "秀姑巒溪口附近的聚落做了好幾種陶罐，有些罐子上還有刻出的紋路。"
+    detail: "取東部金屬器綜合分期約 1,500 年為展示早端；八仙洞較晚靜浦層約 800–200 年。與現生族群的關係見文化條目。"
+    sources:
+      - "國立臺灣史前文化博物館〈鐵器時代〉"
+      - "文化部〈八仙洞考古遺址重新公告〉（2024）"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.550-hanben-beads
+    type: journey
+    title: "漢本的玻璃珠與交換"
+    start: "~550-01"
+    place: tw.hanben-site
+    importance: 2
+    topics: [tech, thought-arts]
+    evidence: [archaeology]
+    people: ["漢本聚落居民"]
+    kid: "漢本靠著山和海，出土了玻璃珠、金屬器和很多陶片。這些物件可以幫研究者追查聚落和外界怎麼交換東西。"
+    detail: "蘭陽博物館列金屬器時代遺留約距今 1,800–900 年；取範圍內約 1,400 年作節點。玻璃成分或外來樣式可支持交流，不能直接指出每位交換者的來處。"
+    sources:
+      - "文化部文化資產局〈Blihun 漢本考古遺址〉"
+      - "宜蘭縣立蘭陽博物館〈國定 Blihun 漢本考古遺址〉及所引朱正宜（2017）發掘成果"
+    status: draft
+
+  - id: tw.1000-yeyou-ceramics
+    type: journey
+    title: "蘭嶼留下跨海交流的線索"
+    start: "~1000-01"
+    place: tw.yeyou-site
+    importance: 2
+    topics: [power, thought-arts]
+    evidence: [archaeology]
+    people: ["蘭嶼先民與跨海交流者"]
+    kid: "蘭嶼椰油一帶的古代葬址出土瓷器。研究者發現瓷器來自海的另一邊，可以用它們追查島嶼間的往來。"
+    detail: "研究認為椰油舊採集的三件瓷器屬 10 世紀中後期至 11 世紀初的中國南方窯場，取約 1000 年示意瓷器年代，器物的到達與入葬可能較晚。普查的椰油地表遺址約 600–200 年前，與舊藏所指葬址的時間不宜合併為連續居住期。"
+    sources:
+      - "臧振華〈從考古資料看蘭嶼雅美人的祖源問題〉（2005）"
+      - "國立政治大學《臺灣原住民族事典》〈椰油考古遺址〉"
+      - "謝明良〈有關蘭嶼甕棺葬出土瓷器年代的討論〉（2012）"
+    status: draft
+
+  - id: tw.1225-zhufanzhi-penghu
+    type: work
+    title: "《諸蕃志》寫下澎湖"
+    start: "~1225-01"
+    place: cn.penghu-ming
+    importance: 2
+    topics: [power, thought-arts]
+    evidence: [inscription]
+    people: ["趙汝适"]
+    kid: "趙汝适整理海上貿易的見聞，寫到澎湖是泉州外海的島嶼。這是了解宋代澎湖的一份早期文字。"
+    detail: "寶慶元年（1225）序年作定位；同書流求條對彭湖與流求的區分可與《隋書》對讀，兩書用語和時代有別。點位代表澎湖群島。"
+    sources:
+      - "趙汝适《諸蕃志》卷上〈流求國〉"
+      - "樓鑰《攻媿集》〈汪大猷行狀〉、周必大《文忠集》〈汪大猷神道碑〉"
+    status: draft
+
+  - id: tw.1387-kinmen-defenses
+    type: building
+    title: "金門設巡檢和守備據點"
+    start: "~1387-01"
+    place: cn.jinmen-qing
+    importance: 2
+    topics: [power, tech]
+    evidence: [record]
+    sides:
+      - {polity: cn.ming}
+    kid: "明朝在金門和烈嶼設巡檢司，讓官兵巡查海岸。金門成了福建沿海防守的一環。"
+    detail: "《金門縣志》引洪武二十年周德興置五巡檢司，包括官澳、峰上、田浦、陳坑、烈嶼。本圖取共用金門代表點，非五處合一的署址。"
+    sources:
+      - "《金門縣志》卷九〈兵事志〉所引明代防務文獻"
+    status: draft
+
+  - id: tw.1543-formosa-legend
+    type: story
+    title: "「美麗島」名字的傳說"
+    start: "~1543-01"
+    place: tw.taiwan-strait
+    importance: 3
+    topics: [thought-arts]
+    evidence: [legend]
+    kid: "有個傳說說，葡萄牙水手看見臺灣，喊了一聲「美麗島」。古海圖能證明名稱曾被使用，這句話是誰說的，還沒有找到記錄。"
+    detail: "約 1543 年只是通行故事安放的年代，不是命名或目擊的可證日期。1546 航路記尚用小琉球，1554 海圖可核其近似拼寫；島名的套用也經歷變化。"
+    sources:
+      - "José Manuel Garcia，Portuguese “Discovery” and “Naming” of the Formosa Island（2020）及所引海圖"
+      - "中央研究院臺灣史研究所檔案館〈「福爾摩沙」由來〉"
+    status: draft
+
+  - id: tw.1554-homem-map
+    type: work
+    title: "葡萄牙海圖寫下福爾摩沙"
+    start: "~1554-01"
+    place: tw.taiwan-strait
+    importance: 2
+    topics: [thought-arts, tech]
+    evidence: [inscription]
+    people: ["葡萄牙製圖者洛波・奧孟"]
+    kid: "一張老海圖在臺灣附近的島旁寫了「福爾摩沙」一類的名字，意思是美麗的島。後來這個名字被用來稱呼臺灣。"
+    detail: "Lopo Homem 的 1554 年海圖是可查圖件。16 世紀各圖與航簿也用小琉球、三個島等標示，不能將每個同名標記都直接比定今臺灣本島。圖示在臺灣海峽表示指涉範圍，並非實際製圖地。"
+    sources:
+      - "José Manuel Garcia，Portuguese “Discovery” and “Naming” of the Formosa Island（2020）及所引海圖"
+      - "中央研究院臺灣史研究所檔案館〈「福爾摩沙」由來〉"
+    status: draft
+
+  - id: tw.1582-portuguese-shipwreck
+    type: journey
+    title: "葡萄牙船隊在臺灣遇難"
+    start: "1582-07"
+    place: tw.west-coast-shipwreck
+    importance: 1
+    topics: [power, thought-arts]
+    evidence: [inscription]
+    people: ["葡萄牙船隊、佩德羅・戈梅斯等目擊者"]
+    kid: "從澳門出發的船隊遇到暴風，在臺灣擱淺。生還者後來回到澳門，有人寫下所見。船難發生在哪一段海岸，還在研究。"
+    detail: "目擊文本記 7 月 16 日，當時日曆轉換仍在同一公曆月，畫面取月。早期研究比定北岸或西部，邱馨慧主張西南岸較可能；僅定位西側海域，不畫登岸點或路線。"
+    sources:
+      - "Pedro Gómez 等船難目擊記錄；邱馨慧〈由原住民史料再論一五八二年臺灣船難地點〉"
+      - "中央研究院臺灣史研究所檔案館〈「福爾摩沙」由來〉"
+    status: draft
+
+  - id: tw.1603-dongfan-record
+    type: work
+    title: "陳第留下《東番記》"
+    start: "~1603-02"
+    place: cn.dayuan-voc
+    importance: 1
+    topics: [power, thought-arts]
+    evidence: [inscription]
+    people: ["陳第"]
+    kid: "陳第到臺灣西南，記下他看到和聽到的村落生活，包括種田、住家和交易。這篇文章讓我們認識當時的臺灣。"
+    detail: "萬曆三十年歲末的勘訪實在公曆 1603 年 1 月至 2 月；原行程除夕返航為 2 月 10 日左右。用約 2 月排在勘訪後，成文月不詳。地圖標大員作調查起點，並非斷定寫成地。"
+    sources:
+      - "陳第〈東番記〉（1603），載沈有容輯《閩海贈言》"
+      - "陳第〈舟師客問〉，載沈有容輯《閩海贈言》"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+    status: draft
+
+  - id: tw.1612-beigang-trade
+    type: journey
+    title: "北港成為海商往來的地方"
+    start: "~1612"
+    place: tw.beigang-trade
+    importance: 2
+    topics: [power, thought-arts]
+    evidence: [inscription]
+    people: ["閩南、長崎與馬尼拉的商人"]
+    kid: "福建、日本和馬尼拉的商人把船開到臺灣西岸附近做生意。所稱的古北港，和今天同名的地方未必相同。"
+    detail: "鄭維中據西班牙、荷蘭與中方資料考察約 1610–1624 年的貿易，取約 1612 年作早段節點。古北港／Taccamang 的比定包含魍港等不同解讀，只標雲嘉外海方向。"
+    sources:
+      - "鄭維中〈西班牙人力拓北港貿易及荷蘭東印度公司之反應（1610–1624）〉"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+    status: draft
+
+  - id: tw.1622-dayuan-survey
+    type: journey
+    title: "荷蘭船探查大員外海"
+    start: "1622-07-27"
+    place: cn.dayuan-voc
+    importance: 2
+    topics: [power, tech]
+    evidence: [inscription]
+    people: ["雷爾生、船員與漁人嚮導"]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+    kid: "雷爾生離開澎湖，請熟悉水路的漁人帶船到臺灣西南，查看大員附近的港灣，之後又回澎湖。"
+    detail: "荷方記 7 月 27 日前往，調查約四天，本文不據此給予登陸或佔領標記。大員指今臺南安平一帶。"
+    sources:
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "Ch’en Ching-ho，From Aboriginal Island to Chinese Frontier: The Development of Taiwan before 1683（1980），所考荷蘭原始記錄"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+    status: draft
+
+  - id: tw.1622-fenggui-fort
+    type: building
+    title: "荷蘭東印度公司在風櫃尾築堡"
+    start: "~1622-10"
+    place: tw.fenggui-fort
+    importance: 2
+    topics: [power, tech]
+    evidence: [inscription, archaeology]
+    people: ["荷蘭東印度公司人員、被徵用的工人"]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+    kid: "荷蘭東印度公司在澎湖風櫃尾築堡守港，強迫一些被抓來的人搬石和做工。"
+    detail: "據風櫃尾遺址、VOC 文書、明方奏報。沿名錄築堡置於 1622 年下半年，約 10 月為圖面排位，非完工月；勞役與傷亡數字記載有差異。"
+    sources:
+      - "文化部文化資產局〈風櫃尾荷蘭城堡遺址〉"
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "《明熹宗實錄》天啟二年至三年澎湖條"
+    status: draft
+
+  - id: tw.1623-dutch-map
+    type: work
+    title: "荷蘭海圖標出大員與附近港灣"
+    start: "~1623-12"
+    place: cn.dayuan-voc
+    importance: 3
+    topics: [thought-arts, tech]
+    evidence: [inscription]
+    people: ["荷蘭東印度公司製圖人員"]
+    kid: "荷蘭人的海圖標出臺灣西南的港灣，船員可以靠它辨認航路和停靠點。"
+    detail: "故宮所論 1623 年荷蘭古地圖中包含臺灣西岸航點，圖件月不詳，以約年末排位。地圖圖示標主要描繪港，不表示原圖在港口製成。"
+    sources:
+      - "國立故宮博物院《故宮文物月刊》510 期，1623 年荷蘭海圖相關考察"
+    status: draft

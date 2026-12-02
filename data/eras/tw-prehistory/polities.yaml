@@ -1,0 +1,48 @@
+# active 記此時間軸各勢力有史料可定位的活動時段。未逐年確認澎湖設防。
+# 只有據點可定位時才設旗，不設全區歸屬。
+polities:
+  - id: cn.song
+    name: 南宋
+    flag: 宋
+    color: "#A8423A"
+    kind: court
+    active: {from: "~1171-01", to: "1279-03"}
+    evidence: [inscription]
+    attested: 樓鑰〈汪大猷行狀〉及周必大所作神道碑，記乾道年間澎湖戍守。
+    kid: 泉州知府汪大猷派兵駐守澎湖，保護島上的居民。
+    sources: [樓鑰《攻媿集》〈汪大猷行狀〉, 周必大《文忠集》〈汪大猷神道碑〉, 趙汝适《諸蕃志》]
+  - id: cn.mongol
+    name: 大元
+    flag: 元
+    color: "#445DA5"
+    kind: court
+    active: {from: "~1349-01", to: "1368-01"}
+    evidence: [inscription]
+    attested: 元人汪大淵《島夷誌略》〈彭湖〉載至元年間設巡檢司，設置年份有歧見。
+    kid: 元朝在澎湖設了巡檢司，派官員巡查和守備。
+    sources: [汪大淵《島夷誌略》〈彭湖〉, 吳培基與賴阿蕊〈元代澎湖巡檢司考證〉]
+  - id: cn.ming
+    name: 明
+    flag: 明
+    color: "#B8433A"
+    kind: court
+    active: {from: "~1387-01"}
+    evidence: [record, inscription]
+    attested: 明初澎湖撤設巡檢的記載，以及明代金門設防、澎湖季節戍守文書。
+    kid: 明朝在金門設防，也曾撤掉或恢復澎湖的官署，後來派兵在特定季節守澎湖。
+    sources: [王好〈奏復沿海逃亡軍士剩糧疏〉, 《金門縣志》〈兵事志〉, 《明熹宗實錄》, 方弋民〈荷蘭治臺時期澎湖對外關係之探討〉]
+  - id: cn.dutch-formosa
+    name: 荷蘭（東印度公司）
+    flag: 荷
+    color: "#D08B3A"
+    kind: court
+    active: {from: "1604-08"}
+    capitals:
+      - {place: tw.fenggui-fort, from: "~1622-10"}
+    leaders:
+      - {name: 韋麻郎, from: "1604-08", to: "1605-01", title: 澎湖船隊指揮官}
+      - {name: 雷爾生, from: "1622-06", title: 澎湖艦隊司令}
+    evidence: [inscription, archaeology]
+    attested: 萬曆三十二年明荷交涉文書及諭退碑，1622 年後另有荷方書信與風櫃尾堡址。
+    kid: 公司第一次到澎湖想做買賣，談不成就離開。十八年後又來，並在風櫃尾築堡。
+    sources: [〈沈有容諭退紅毛番韋麻郎等碑〉, 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ, 文化部文化資產局〈風櫃尾荷蘭城堡遺址〉]
