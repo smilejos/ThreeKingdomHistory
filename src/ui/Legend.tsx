@@ -65,7 +65,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
             ...g.list.map((c) => (
               <li key={c.id} title={c.kid}>
                 <span className="lg-flag lg-glow" style={{ background: c.color }} />
-                <span className="lg-name">{c.name}{c.link && <small>{c.link}</small>}</span>
+                <span className="lg-name">{c.name}{c.kind !== 'people' && c.link && <small>{c.link}</small>}</span>
               </li>
             )),
           ])}
