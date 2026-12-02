@@ -306,7 +306,7 @@ events:
     routes:
       - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.09, 22.64], tw.lamay]}
     kid: 先前有船員在小琉球遇害。荷蘭公司出兵報復，許多島民受害或被迫離開家園。
-    detail: 荷方檔案記1636年4至5月的主要攻擊，後續拘押及遷移延續數年。荷方紀錄的傷亡與流放統計有差異。
+    detail: 荷方檔案記1636年4至5月的主要攻擊，6月留兵駐守。其後公司將島地出租，仍持續強制遷移原住民，至1645年最後一批島民被迫離島。荷方紀錄的傷亡與流放統計有差異。
     sources:
       - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
       - 曹永和、包樂史〈小琉球原住民的消失：重拾失落臺灣歷史之一頁〉
@@ -786,6 +786,20 @@ events:
       - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
     status: draft
 
+  - id: tw.1661-dutch-keelung-exit
+    type: politics
+    title: 荷蘭守軍撤出雞籠
+    start: 1661-06
+    place: cn.jilong-san-salvador
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司雞籠守軍]}
+    kid: 荷蘭公司在雞籠的士兵和物資愈來愈少。守軍決定離開堡壘，搭船前往日本。
+    detail: 荷方守軍於6月中旬決定放棄據點，6月19日離開雞籠。淡水守軍到同年11月才撤出，荷蘭公司在1664年再度進駐雞籠。
+    sources:
+      - 國立臺灣圖書館《臺灣學通訊》〈荷蘭東印度公司在雞籠的統治與貿易〉
+    status: draft
+
   - id: tw.1661-zhuzhan-garrison
     type: politics
     title: 鄭氏軍屯向竹塹方向推進
@@ -838,14 +852,14 @@ events:
 
   - id: tw.1661-dutch-north-exit
     type: politics
-    title: 荷蘭軍撤出淡水等北部據點
+    title: 荷蘭軍撤出淡水
     start: 1661-11
     place: cn.danshui-fort
     importance: 2
     sides:
       - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
-    kid: 鄭軍在西南圍城時，荷蘭公司撤走淡水等北部守軍。港口附近的村社繼續由自己管理。
-    detail: 以淡水守軍西曆11月撤出為準。雞籠撤守過程分批，和1664年荷方重新入據分開記。
+    kid: 鄭軍在西南圍城時，荷蘭公司撤走淡水守軍。河口附近的村社繼續由自己管理。
+    detail: 以淡水守軍西曆11月撤出為準。雞籠守軍已於同年6月離開。
     sources:
       - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
       - 《淡水鎮志·政事志、地理志》
@@ -1086,6 +1100,20 @@ events:
     detail: 據西班牙檔案研究，1671年已有記錄，其後多次，西曆7月只是首年排位。
     sources:
       - 《臺灣史研究》〈「臺灣鄭氏招諭呂宋」史事考訂與補充〉
+    status: draft
+
+  - id: tw.1673-keelung-short-garrison
+    type: politics
+    title: 鄭氏一度派兵守雞籠
+    start: ~1673-07
+    place: cn.jilong-san-salvador
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭氏守軍]}
+    kid: 鄭氏派了一些士兵到雞籠守港，過不久又把他們調走。
+    detail: 《淡水鎮志》記1673年曾短期留守，進駐和撤離的月份未詳。以年中排位。
+    sources:
+      - 《淡水鎮志·政事志》
     status: draft
 
   - id: tw.1674-western-campaign
@@ -1337,12 +1365,13 @@ events:
       - {polity: cn.zheng-taiwan, leaders: [鄭克塽]}
     routes:
       - {polity: cn.qing, kind: naval, path: [cn.penghu-ming, [119.92, 23.24], cn.luermen-qing, tw.heliao]}
-    kid: 施琅率清軍到臺灣，接收鄭克塽交出的政權。清軍接管原來由鄭氏管理的據點。
-    detail: 《靖海紀事》記康熙二十二年八月施琅赴臺及受降安輯，八月十一日起航、十三日至鹿耳門、十八日完成受降儀節，對應西曆10月1、3、8日。本卡以10月完成該階段落點，與7月澎湖易手、8至9月求撫及繳冊分開。
+    kid: 施琅率清軍到臺灣，接收鄭克塽交出的政權。清軍從鹿耳門進港，到赤崁接收軍政。
+    detail: 《靖海紀事》記康熙二十二年八月施琅赴臺及受降安輯，八月十一日起航、十三日至鹿耳門、十八日完成受降儀節，對應西曆10月1、3、8日。北路守將何祐亦降，雞籠與淡水的接續常駐另待證實。
     sources:
       - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
       - 《清實錄》世祖、聖祖實錄相關各年月
       - 《靖海志》卷四（臺灣文獻叢刊第35種）
+      - 新北市《淡水紅毛城古蹟區保存計畫》歷史沿革
     status: draft
 
   - id: tw.1683-zheng-leaves
