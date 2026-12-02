@@ -1,139 +1,140 @@
-# 商後期推估版圖：前 1300 年起沿用西周起點的格子歸屬回推；周人約前 1150 年遷到周原以前，關中那幾格標為不清楚。
+# 固定城邑格只表示有材料可定位的勢力活動核心，邊界為推估。
+# 與西周使用同一套 xizhou 單元；商末維持克商以前的格子，以便銜接。
 changes:
-  - {t: "-1299-01", unit: xizhou.beizheng, owner: null}
-  - {t: "-1299-01", unit: xizhou.bin-xizhou, owner: null}
-  - {t: "-1299-01", unit: xizhou.bo-luyi, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.changchun-fuping, owner: null}
-  - {t: "-1299-01", unit: xizhou.changzikou, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.chao, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.chen, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.chencang, owner: null}
-  - {t: "-1299-01", unit: xizhou.chengdu, owner: cn.shu-state}
-  - {t: "-1299-01", unit: xizhou.chenggao, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.chengzhou, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.dayang, owner: cn.yu-state}
-  - {t: "-1299-01", unit: xizhou.deng, owner: cn.deng-state}
-  - {t: "-1299-01", unit: xizhou.du, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.dujiangyan, owner: cn.shu-state}
-  - {t: "-1299-01", unit: xizhou.e-yangzishan, owner: null}
-  - {t: "-1299-01", unit: xizhou.fan-huixian, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.fei-lu, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.fenghao, owner: null}
-  - {t: "-1299-01", unit: xizhou.gaotang, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.ge-ningling, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.geng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.gong, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.gong-huixian, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.guan-xizhou, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.guzhu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.han-hejin, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.hu-tongbai, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.huang, owner: cn.huang-state}
-  - {t: "-1299-01", unit: xizhou.huiji, owner: cn.yue-state}
-  - {t: "-1299-01", unit: xizhou.huo, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.ji-qufu, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.ji-shangqiu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.ji-wen, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.jia-xiangfen, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.jiang-huaibin, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.jiangzhou, owner: cn.ba-state}
-  - {t: "-1299-01", unit: xizhou.jicheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.jing-zheng, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.jitai, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.ju, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.ju-wuxi, owner: cn.baiyue}
-  - {t: "-1299-01", unit: xizhou.juqiao, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.lai, owner: cn.lai-state}
-  - {t: "-1299-01", unit: xizhou.langzhong, owner: cn.ba-state}
-  - {t: "-1299-01", unit: xizhou.liao-gushi, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.linzi, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.liu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.liulihe, owner: null}
-  - {t: "-1299-01", unit: xizhou.liya-qin, owner: cn.rong-west}
-  - {t: "-1299-01", unit: xizhou.lucheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.luo-chu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.luo-sheng, owner: null}
-  - {t: "-1299-01", unit: xizhou.luqi, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.lv-nanyang, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.mao-nanyang, owner: null}
-  - {t: "-1299-01", unit: xizhou.meili, owner: cn.baiyue}
-  - {t: "-1299-01", unit: xizhou.mi-lingtai, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.mianzhu-qin, owner: cn.rong-west}
-  - {t: "-1299-01", unit: xizhou.muye, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.nan-zheng-xizhou, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.peng-jianghan, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.pingyang-jin, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.qi, owner: null}
-  - {t: "-1299-01", unit: xizhou.qin-qingshui, owner: cn.rong-west}
-  - {t: "-1299-01", unit: xizhou.quan-jingmen, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.quanqiu, owner: null}
-  - {t: "-1299-01", unit: xizhou.qufu, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.qunshu, owner: cn.qunshu}
-  - {t: "-1299-01", unit: xizhou.quwo, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.ruo, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.sanmenxia, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.sanxingdui, owner: cn.shu-state}
-  - {t: "-1299-01", unit: xizhou.shangcai, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.shangyong, owner: cn.yong-state}
-  - {t: "-1299-01", unit: xizhou.shaoliang, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.shen, owner: null}
-  - {t: "-1299-01", unit: xizhou.song-liangshan, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.sui, owner: null}
-  - {t: "-1299-01", unit: xizhou.suiyang, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.tancheng, owner: cn.tan-state}
-  - {t: "-1299-01", unit: xizhou.tang-chu, owner: cn.tang-state}
-  - {t: "-1299-01", unit: xizhou.tang-jin, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.taoqiu, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.teng, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.wei-ruicheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.wen, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.xi-xiguo, owner: cn.xi-state}
-  - {t: "-1299-01", unit: xizhou.xiang, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.xianyu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.xiao-zhongguo, owner: null}
-  - {t: "-1299-01", unit: xizhou.xiayang, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.xichui, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.xiguo-baoji, owner: null}
-  - {t: "-1299-01", unit: xizhou.xincai, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.xincun-wei, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.xingtai, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.xiong, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.xu, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.xu-shandong, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.xu-si, owner: cn.xu-huai}
-  - {t: "-1299-01", unit: xizhou.xue, owner: cn.xue-state}
-  - {t: "-1299-01", unit: xizhou.yan-qufu, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.yancun-qi, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.yangshe, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.yanyi-hengbei, owner: null}
-  - {t: "-1299-01", unit: xizhou.yanzhen, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.yaoheyuan, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.yewang, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.yi-dantu, owner: cn.baiyue}
-  - {t: "-1299-01", unit: xizhou.ying-pingdingshan, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.yinxu-zhanghan, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.yu-ruicheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.yuanshi, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.yun-chu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zao-zhaocheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zeng-suizhou, owner: null}
-  - {t: "-1299-01", unit: xizhou.zhai-lucheng, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zhangjiapo, owner: null}
-  - {t: "-1299-01", unit: xizhou.zhaoge, owner: cn.shang-dynasty}
-  - {t: "-1299-01", unit: xizhou.zheng-kan, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zhong-li-jingshan, owner: cn.huaiyi}
-  - {t: "-1299-01", unit: xizhou.zhongli, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zhonglu, owner: cn.small-states}
-  - {t: "-1299-01", unit: xizhou.zhoulai, owner: cn.zhoulai-state}
-  - {t: "-1299-01", unit: xizhou.zhuying, owner: cn.dongyi}
-  - {t: "-1299-01", unit: xizhou.zoucheng, owner: cn.dongyi}
-  - {t: "~-1149-01", unit: xizhou.beizheng, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.bin-xizhou, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.changchun-fuping, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.chencang, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.fenghao, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.qi, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.quanqiu, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.xiao-zhongguo, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.xiguo-baoji, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
-  - {t: "~-1149-01", unit: xizhou.zhangjiapo, owner: cn.zhou, event: cn.shang-gugong-zhouyuan}
+  # 盤庚遷殷。未有可定位的政治歸屬時保留空白。
+  - {t: "~-1299-01", unit: xizhou.xichui, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.mianzhu-qin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chencang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.qi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.quanqiu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.du, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.shaoliang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.beizheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.fenghao, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.tang-jin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.quwo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xiayang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.dayang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.geng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.wei-ruicheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.pingyang-jin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yangshe, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.huo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.liulihe, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jicheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.guzhu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xingtai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhaoge, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.wen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yuanshi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chengzhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.gong, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chenggao, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.sanmenxia, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yewang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jing-zheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xianyu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.lucheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.shangcai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xincai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.suiyang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.taoqiu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.linzi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.lai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jitai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ju, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xiang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.qufu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.fei-lu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xu-shandong, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.luqi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.gaotang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhuying, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.teng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xue, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.tancheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zoucheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xu-si, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhongli, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhoulai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chao, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.liu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.meili, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.huiji, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xiong, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.deng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.sui, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.tang-chu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.shen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.lv-nanyang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.huang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xi-xiguo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.qunshu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ruo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhonglu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yun-chu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.luo-chu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.shangyong, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jiangzhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.dujiangyan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.chengdu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.langzhong, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yinxu-zhanghan, owner: cn.shang-dynasty, event: cn.shang-pangeng, note: "《尚書·盤庚》《史記·殷本紀》與安陽考古，取洹河沿岸商都核心一格。早期城址與遷殷對應有歧說。"}
+  - {t: "~-1299-01", unit: xizhou.muye, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xincun-wei, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.guan-xizhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yan-qufu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.qin-qingshui, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.bin-xizhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.mi-lingtai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xiguo-baoji, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yu-ruicheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ying-pingdingshan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zheng-kan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ji-wen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.fan-huixian, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.gong-huixian, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhai-lucheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.e-yangzishan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.changzikou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.bo-luyi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yanyi-hengbei, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yi-dantu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zao-zhaocheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jiang-huaibin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.liao-gushi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.hu-tongbai, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.jia-xiangfen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.han-hejin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.luo-sheng, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.juqiao, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ju-wuxi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yancun-qi, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ji-qufu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhong-li-jingshan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ge-ningling, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.ji-shangqiu, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zeng-suizhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.song-liangshan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.zhangjiapo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.xiao-zhongguo, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.liya-qin, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.mao-nanyang, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yanzhen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.quan-jingmen, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.peng-jianghan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.sanxingdui, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.nan-zheng-xizhou, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.yaoheyuan, owner: null, note: "商期政治歸屬證據不足"}
+  - {t: "~-1299-01", unit: xizhou.changchun-fuping, owner: null, note: "商期政治歸屬證據不足"}
+
+  # 先周、商晚期的考古與文獻據點。
+  - {t: "~-1149-01", unit: xizhou.qi, owner: cn.zhou, event: cn.shang-gugong-zhouyuan, note: "《詩·緜》記周人遷岐，周原先周建築及商周之際遺存可定位活動核心。周原甲骨不能單獨定遷徙年。"}
+  - {t: "~-1099-01", unit: xizhou.xingtai, owner: cn.shang-dynasty, note: "邢臺周家莊出土晚商貴族墓，配合葛家莊一帶商代聚落及其與冀南商系遺存的關係，取商北部據點示意，器物本身不能定出政治界線。"}
+  - {t: "~-1089-01", unit: xizhou.guzhu, owner: cn.guzhu-state, event: cn.shang-guzhu, note: "遼西喀左北洞出有「孤竹」銘器，傳世文獻將孤竹繫於商周之際。以灤河谷一格表示相鄰的冀東活動區，確址及起年未詳。"}
+  - {t: "~-1054-01", unit: xizhou.fenghao, owner: cn.zhou, event: cn.shang-feng, note: "《詩·文王有聲》《史記·周本紀》及豐鎬遺址支持在灃河兩岸的活動，營建年取約前1055年。"}
+  - {t: "~-1049-01", unit: xizhou.zhaoge, owner: cn.shang-dynasty, event: cn.shang-chaoge, note: "《尚書·酒誥》反映殷民與妹邦，《史記·衛康叔世家》繫朝歌一帶殷墟於克商後封衛。此格為商末殷畿的文獻地望示意，都邑名稱與精確範圍另有異說。"}
+  - {t: "~-1045-01", unit: xizhou.muye, owner: cn.shang-dynasty, event: cn.shang-muye, note: "《尚書·牧誓》《史記·周本紀》所見牧野在殷都南面。以傳統地望代表戰前的商核心南緣。"}
+  - {t: "~-1045-01", unit: xizhou.juqiao, owner: cn.shang-dynasty, event: cn.shang-muye, note: "《史記·周本紀》載克商後發鉅橋粟，取淇水一帶所傳商末糧倉代表格，確址未定。"}

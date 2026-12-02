@@ -4,14 +4,28 @@ polities:
     flag: 夏
     color: "#9C6B4E"
     kind: court
-    active: {from: "-2069-01", to: "~-1599-01"}
-    kid: 史書說的第一個朝代。目前還沒有找到夏朝當時的文字，考古學家還在找證據。
-    sources: [史記·夏本紀]
+    active:
+      from: "~-2069-01"
+    evidence:
+      - legend
+      - record
+    attested: 《尚書》部分篇章、《左傳》及《史記·夏本紀》保存的夏代傳說及後世敘事，無可直接確認夏國名的當時文字
+    kid: 古書裡的夏有大禹、啟等故事。考古學家還在找能和這些故事互相印證的材料。
+    sources:
+      - 尚書·甘誓、湯誓
+      - 左傳
+      - 史記·夏本紀
   - id: cn.shang-dynasty
-    name: 商
+    name: 先商
     flag: 商
     color: "#327984"
     kind: court
-    active: {from: "~-1620-01"}
-    kid: 興起於東方的商族，後來打敗夏桀，建立商朝。
-    sources: [史記·殷本紀]
+    active:
+      from: "~-1619-01"
+    evidence:
+      - record
+    attested: 《史記·殷本紀》追述湯以前的商先公，部分名字可與晚商祭祖卜辭比對
+    kid: 後來的史書說，湯以前已經有商族的首領。
+    sources:
+      - 史記·殷本紀
+      - 殷墟甲骨文·商先公卜辭

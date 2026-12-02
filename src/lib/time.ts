@@ -47,7 +47,8 @@ export function westernLabel(t: number, eras?: Eras) {
 }
 
 /** 是否落在只知道約略年代的時段（meta.approx_until 以前） */
-export const isApprox = (meta: CompiledData['meta'], t: number) => meta.approxUntil !== undefined && t < meta.approxUntil;
+export const isApprox = (meta: CompiledData['meta'], t: number) =>
+  meta.approxUntil !== undefined && (t < meta.approxUntil || meta.approxUntil >= meta.end);
 
 /** 年代線上的年份，例如「約前2070」「前221」「220」 */
 export function yearText({ y, approx }: { y: number; approx: boolean }) {

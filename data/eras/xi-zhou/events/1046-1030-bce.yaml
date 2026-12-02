@@ -14,6 +14,7 @@ events:
     winner: cn.zhou
     kid: 周武王帶領軍隊在牧野打敗商王。商朝結束，周開始掌管中原。
     detail: 武王克商採夏商周斷代工程的前1046年，另有前1044年、前1027年等說。《尚書·牧誓》與利簋銘文均記甲子，月份依《史記·周本紀》載二月甲子；戰址取衛輝西南傳統地望。
+    evidence: [record, inscription]
     sources: [尚書·牧誓, 史記·周本紀, 利簋銘文, 夏商周斷代工程報告]
     routes:
       - {polity: cn.zhou, kind: march, label: 自孟津北進, path: [cn.mengjin, cn.muye]}
@@ -30,6 +31,7 @@ events:
       - {polity: cn.wugeng-alliance, leaders: [武庚]}
     kid: 武王讓商王的兒子武庚留在殷地，派親族在附近看守。這些安排很快就遇到考驗。
     detail: 《史記》記商亡後分封並監殷，清華簡《繫年》稱設三監，成員與傳世說法有異。年代按克商後至成王初年的相對次序，無確月。
+    evidence: [record]
     sources: [史記·周本紀, 史記·管蔡世家, 清華簡·繫年第一章]
 
   - id: cn.-1044-feng-chen
@@ -44,6 +46,7 @@ events:
       - {polity: cn.zhou, leaders: [周武王]}
     kid: 周武王把陳地交給胡公滿治理。陳就在今天的河南淮陽一帶。
     detail: 《陳杞世家》繫於武王克殷後，敘胡公滿奉舜祀；本條採周初約年。
+    evidence: [record]
     sources: [史記·陳杞世家, 左傳·襄公二十五年]
 
   - id: cn.-1044-feng-qi
@@ -58,6 +61,7 @@ events:
       - {polity: cn.zhou, leaders: [周武王]}
     kid: 周武王把東方的齊地交給呂尚治理。呂尚到營丘建立自己的據點。
     detail: 封齊據《史記·齊太公世家》，相傳呂尚初封營丘。此處取臨淄通行比定，實際初封地及與薄姑的先後分期仍有討論。
+    evidence: [record]
     sources: [史記·齊太公世家, 中國歷史地圖集第一冊·西周時期中心區域圖]
 
   - id: cn.-1044-feng-cao
@@ -72,6 +76,7 @@ events:
       - {polity: cn.zhou, leaders: [周成王]}
     kid: 周的親族振鐸受封於曹。曹國所在的陶丘，在今天山東定陶一帶。
     detail: 《管蔡世家》記周初封曹叔振鐸，稱始封於武王，確年月未載。以克商後的周初斷面估置，陶丘以定陶一帶定位。
+    evidence: [record]
     sources: [史記·管蔡世家, 中國歷史地圖集第一冊·西周時期中心區域圖]
 
   - id: cn.-1043-qi-lai
@@ -86,6 +91,7 @@ events:
       - {polity: cn.lai-state}
     kid: 齊剛到營丘立足，附近的萊人也想掌握這塊地方。齊得一邊建國，一邊和鄰居打交道。
     detail: 《齊太公世家》載萊侯來伐、與太公爭營丘，確年和戰地未載。取初封後約年，本條只記衝突。
+    evidence: [record]
     sources: [史記·齊太公世家]
 
   - id: cn.-1041-zhougong
@@ -99,6 +105,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦, 周成王]}
     kid: 成王還年輕，周公先代他處理國事。這種安排叫作攝政。
     detail: 《魯周公世家》載成王少、周公攝政；《金縢》也見管叔等流言。取斷代工程的成王初年。
+    evidence: [record]
     sources: [史記·周本紀, 史記·魯周公世家, 尚書·金縢]
 
   - id: cn.-1041-san-jian
@@ -113,6 +120,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦]}
     kid: 管叔、蔡叔和武庚起兵反抗周公。周剛建立沒多久，就得面對王族內部和商地的反抗。
     detail: 《史記》載管、蔡與武庚作亂，清華簡所見叛亂成員以及「三監」的關係有不同解讀。以成王初年約排。
+    evidence: [record]
     sources: [史記·管蔡世家, 史記·周本紀, 清華簡·繫年第一章]
 
   - id: cn.-1040-dongzheng
@@ -130,6 +138,7 @@ events:
     winner: cn.zhou
     kid: 周公帶兵往東，平定武庚和管叔、蔡叔的反抗。後續又對東方的奄等地用兵，讓周在東方站穩。
     detail: 東征涉及殷及奄等東方據點。《詩·東山》所見三年可與《魯周公世家》對讀，具體戰程與先後有分歧。年段取成王早期，示意線僅畫孟津以東接近殷畿的一段。
+    evidence: [record]
     sources: [史記·魯周公世家, 清華簡·繫年第一章, 詩經·豳風·東山, 尚書·多方]
     routes:
       - {polity: cn.zhou, kind: march, label: 向殷畿東進, path: [cn.mengjin, cn.qishui-huixian, cn.chaoge], start: "~-1040-01", end: "~-1040-01"}
@@ -146,6 +155,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦]}
     kid: 周把商人原來住的一片地方交給康叔治理，這便是衛國。辛村的墓地留下了衛國早期的線索。
     detail: 分封康叔據《衛康叔世家》、清華簡《繫年》。此處接東征而排，西周早期衛的具體都邑和界線仍待考。
+    evidence: [record, archaeology]
     sources: [史記·衛康叔世家, 尚書·康誥, 清華簡·繫年第一章, 浚縣辛村發掘報告]
 
   - id: cn.-1038-feng-song
@@ -160,6 +170,7 @@ events:
       - {polity: cn.zhou, leaders: [周成王]}
     kid: 周把宋地交給商王族的微子。微子的家族能在宋繼續祭拜商的祖先。
     detail: 《宋微子世家》繫於武庚敗後。以商丘作宋都位置，受封年月依周初先後粗定。
+    evidence: [record]
     sources: [史記·宋微子世家, 尚書·微子之命]
 
   - id: cn.-1038-feng-lu
@@ -174,6 +185,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦]}
     kid: 周公的兒子伯禽去曲阜治理魯國。周公則留在王室幫成王。
     detail: 《魯周公世家》載周公封魯而由伯禽代就封。《閟宮》稱建邦於東。就封先後和與奄的關係有歧說，排於東征之後。
+    evidence: [record]
     sources: [史記·魯周公世家, 詩經·魯頌·閟宮]
 
   - id: cn.-1038-feng-yan
@@ -188,6 +200,7 @@ events:
       - {polity: cn.zhou, leaders: [召公奭, 周成王]}
     kid: 周把燕地封給召公家族，克到燕治理。考古學家在今天北京附近找到了早期燕都，還看到刻著冊封經過的青銅器。
     detail: 《史記》稱召公封於北燕。琉璃河克罍、克盉記王命克侯於燕，按西周早期器物與遺址分期置於成王年間，確年未載。
+    evidence: [record, inscription, archaeology]
     sources: [史記·燕召公世家, 琉璃河克罍及克盉銘文]
 
   - id: cn.-1037-feng-tang
@@ -202,6 +215,7 @@ events:
       - {polity: cn.zhou, leaders: [周成王]}
     kid: 周成王把唐地封給弟弟叔虞。叔虞的家族後來建立了晉國。
     detail: 《晉世家》記成王封叔虞於唐，年、月無載。考古取天馬—曲村早期晉人聚落為地圖代表，始封地與後來的故絳關係有歧說。
+    evidence: [record, archaeology]
     sources: [史記·晉世家, 左傳·定公四年, 天馬—曲村遺址發掘報告]
 
   - id: cn.-1036-feng-chu
@@ -216,6 +230,7 @@ events:
       - {polity: cn.zhou, leaders: [周成王]}
     kid: 楚的先君熊繹在南方受封。楚從丹陽這個據點慢慢發展。
     detail: 《楚世家》繫成王時，清華簡《楚居》有熊繹與夷屯的線索。楚初都諸說並存，取宜城西側代表點，非確址。
+    evidence: [record]
     sources: [史記·楚世家, 清華簡·楚居]
 
   - id: cn.-1036-feng-zeng
@@ -229,6 +244,7 @@ events:
       - {polity: cn.sui-state}
     kid: 葉家山的墓葬裡有寫著「曾侯」的青銅器。這些器物讓我們知道，西周早期漢水東邊已有曾國。
     detail: 隨州葉家山出土曾侯銘文器，墓葬分期屬西周早期。以成王年間為展示位置，作器年月、始封人及當時國都確址待考。
+    evidence: [inscription, archaeology]
     sources: [湖北隨州葉家山西周早期曾國墓地發掘簡報, 葉家山曾侯銘文]
 
   - id: cn.-1035-luoyi
@@ -242,6 +258,7 @@ events:
       - {polity: cn.zhou, leaders: [召公奭, 周公旦, 周成王]}
     kid: 召公和周公在洛水旁規劃新城。周人稱這座東方的重鎮為成周。
     detail: 《召誥》載三月相宅，《洛誥》記營洛。約年前1036依成王元年與周公攝政七年的傳統排法，西周成周與東周王城、成周的關係有異說。何尊亦保存周初經營東方中心的記錄。
+    evidence: [record, inscription, archaeology]
     sources: [尚書·召誥, 尚書·洛誥, 史記·周本紀, 何尊銘文]
     routes:
       - {polity: cn.zhou, kind: march, label: 赴洛邑相地, path: [cn.fenghao, cn.taolin, cn.xiao-pass, cn.luoyi-xizhou]}
@@ -258,6 +275,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦, 周成王]}
     kid: 蔡叔起兵失敗後離開封地。他的兒子胡後來受封於蔡，蔡國由這一支延續。
     detail: 《管蔡世家》記蔡叔被放逐、後來周公舉用其子胡，並使成王復封之於蔡。約排於平亂後，確年不載。
+    evidence: [record]
     sources: [史記·管蔡世家, 左傳·定公四年]
 
   - id: cn.-1034-boqin-fei
@@ -273,6 +291,7 @@ events:
       - {polity: cn.xu-huai}
     kid: 魯國準備和南方的徐、淮夷交戰。伯禽叫大家備好糧食和車馬，也要看好自己的牲畜。
     detail: 《費誓》記徐戎與淮夷並興及魯軍出動前的告誡，篇中甲戌是所期行動日，未載月、年。費的地望有費縣、魚臺等說，此以魯都定位文告。
+    evidence: [record]
     sources: [尚書·費誓, 史記·魯周公世家]
 
   - id: cn.-1034-returns-power
@@ -286,6 +305,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦, 周成王]}
     kid: 成王長大後，周公交回治理國家的權力。成王開始自己處理國事。
     detail: 《魯周公世家》據周公攝政七年後還政。《洛誥》的王、周公發話次序及親政斷年仍有討論。按斷代工程成王早年框架安置。
+    evidence: [record]
     sources: [史記·魯周公世家, 尚書·洛誥]
 
   - id: cn.-1034-duoshi
@@ -299,6 +319,7 @@ events:
       - {polity: cn.zhou, leaders: [周公旦, 周成王]}
     kid: 周人把一部分商朝遺民遷到洛邑。由商搬來的人也參與新城的建造。
     detail: 《召誥》有庶殷參與營建，《多士》記成周告殷士。遷徙可能有多批，以營洛前後約段示意，先後與確月未定。
+    evidence: [record]
     sources: [尚書·召誥, 尚書·多士, 史記·周本紀]
 
   - id: cn.-1030-tang-becomes-jin
@@ -312,6 +333,7 @@ events:
       - {polity: cn.jin-state, leaders: [晉侯燮]}
     kid: 唐叔虞的後代改稱晉。「唐」和「晉」是這個家族先後使用的國名。
     detail: 《晉世家》稱唐叔子燮為晉侯，《毛詩正義·唐風譜》以晉水解國名。改稱確年未詳，取周初第二代約段。
+    evidence: [record]
     sources: [史記·晉世家, 毛詩正義·唐風譜]
 
   - id: cn.-1030-he-vessel
@@ -325,4 +347,5 @@ events:
       - {polity: cn.zhou, leaders: [周成王, 何]}
     kid: 一位名叫何的人把周王說過的話刻在青銅器上。上面的「宅茲中國」說的是以這片中央地帶作治理中心。
     detail: 何尊銘文有四月丙戌、王五祀，記王在成周訓誥並追述武王營建中心的意願。「五祀」有成王在位五年、親政五年及康王五年等說，這裡取親政五年約配前1031年。「中國」是銘文所說的中央地帶。
+    evidence: [inscription]
     sources: [何尊銘文, 夏商周斷代工程報告]

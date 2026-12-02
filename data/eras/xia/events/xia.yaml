@@ -1,73 +1,295 @@
 events:
   - id: cn.xia-yu-flood
     type: story
-    title: 大禹治水，傳說中夏朝開始
+    title: 大禹治水的傳說
     start: "~-2069-01"
     place: cn.wangchenggang
     importance: 1
     sides: [{polity: cn.xia, leaders: [禹]}]
-    kid: 傳說洪水到處氾濫，大禹帶大家疏通河道，花了十三年治好水患。這個故事流傳了幾千年，但目前還沒有找到當時的證據。
-    detail: 《史記·夏本紀》《尚書·禹貢》記載大禹治水，寫成時離夏朝已經一千多年。夏商周斷代工程把夏朝開始定在約前 2070 年，是推估。
+    kid: 傳說大禹帶大家挖水道，讓洪水順著河流走，保護住家和田地。
+    detail: 王城崗只是登封一帶的敘事代表點。斷代工程把夏初約置於前2070年。喇家及積石峽的災害研究有不同解讀，不能證實大禹本人或把各地洪災連成同一事件。
     evidence: [legend, record]
-    sources: [史記·夏本紀, 尚書·禹貢]
+    sources: [尚書·禹貢, 史記·夏本紀, 夏商周斷代工程報告]
+
+  - id: cn.xia-wadian
+    type: story
+    title: 禹州瓦店出現大聚落
+    start: "~-2059-01"
+    place: cn.wadian-yuzhou
+    importance: 2
+    kid: 人們在河邊聚居，留下不同形狀的陶器，也有用來聚會的大型建築遺跡。
+    detail: 約前2060年用於呈現龍山晚期遺存。考古分期可以辨認聚落發展，無法為單座建築定出這一年。
+    evidence: [archaeology]
+    sources: [河南省文物考古研究院《瓦店》]
+
+  - id: cn.xia-wangchenggang
+    type: story
+    title: 王城崗築起夯土城
+    start: "~-2049-01"
+    place: cn.wangchenggang
+    importance: 2
+    kid: 人們把泥土一層層夯緊，築成城牆。後來城的範圍也變大了。
+    detail: 龍山晚期大小城址分期以發掘為準。學界有「禹都陽城」等比定，城牆本身無法證明城名或人物。
+    evidence: [archaeology]
+    sources: [《登封王城崗考古發現與研究（2002—2005）》]
+
   - id: cn.xia-taosi-observatory
     type: story
-    title: 陶寺古城的「觀象台」
-    start: "~-2049-01"
+    title: 陶寺的人怎麼觀察日出
+    start: "~-2039-01"
     place: cn.taosi
-    importance: 2
-    kid: 山西陶寺挖到一座很大的古城，還有一圈排列整齊的夯土柱，可能是用來看日出、決定節氣的地方。
-    detail: 陶寺遺址年代約前 2300–前 1900 年。有學者認為和傳說中的堯都平陽有關，但沒有文字可以證明。
+    importance: 1
+    kid: 考古學家發現一座半圓形土臺。有研究者從縫隙看日出，發現它可能幫人們辨認季節。
+    detail: 陶寺中期祭祀區ⅡFJT1。觀象功能來自柱縫方向、地平線和復原觀測的推論，亦有禮儀建築等解讀。
     evidence: [archaeology]
-    sources: [陶寺遺址發掘報告]
+    sources: [中國社會科學院考古研究所等〈陶寺城址祭祀區大型夯土建築基址發掘簡報〉]
+
+  - id: cn.xia-guchengzhai
+    type: story
+    title: 古城寨的土牆和高臺
+    start: "~-2029-01"
+    place: cn.guchengzhai
+    importance: 2
+    kid: 除了土牆，城裡還有把地面墊高再蓋屋的大平臺，要許多人一起合作。
+    detail: 古城寨的晚期龍山城垣及夯土建築基址。年代用遺存期的代表年。
+    evidence: [archaeology]
+    sources: [河南省文物考古研究所等〈河南新密市古城寨龍山文化城址發掘簡報〉]
+
+  - id: cn.xia-tushan
+    type: story
+    title: 塗山相會的故事
+    start: "~-2019-01"
+    place: cn.wangchenggang
+    importance: 2
+    sides: [{polity: cn.xia, leaders: [禹]}]
+    kid: 古書說，大禹請各地首領到塗山相會。大家帶著玉器和布帛來見他。
+    detail: 《左傳》說「執玉帛者萬國」，是形容來者眾多。塗山有安徽懷遠、重慶等候選地，王城崗為敘事代表點。
+    evidence: [legend, record]
+    sources: [左傳·哀公七年]
+
+  - id: cn.xia-shimao
+    type: story
+    title: 石峁築起石頭大城
+    start: "~-2009-01"
+    place: cn.shimao
+    importance: 1
+    kid: 陝北石峁的城牆用石頭疊成。東邊的大門有一層又一層的防護。
+    detail: 外城東門有墩臺和甕城等設施。城址跨多期，約前2010年只用於呈現其發展時段。
+    evidence: [archaeology]
+    sources: [陝西省考古研究院等《神木石峁遺址東門址》, 孫周勇等〈石峁遺址的考古發現與研究綜述〉]
+
+  - id: cn.xia-qijia-bronze
+    type: story
+    title: 齊家聚落留下早期銅器
+    start: "~-1999-01"
+    place: cn.huangniangniangtai
+    importance: 2
+    kid: 甘肅的居民除了做陶器和磨石器，也會用銅做小工具。
+    detail: 皇娘娘臺出土小型銅器。齊家銅器成分及物件分期各異，約前2000年是代表年。
+    evidence: [archaeology]
+    sources: [甘肅省博物館〈甘肅武威皇娘娘臺遺址發掘報告〉]
+
   - id: cn.xia-qi-succession
     type: succession
-    title: 啟接替禹，改成父親傳給兒子
+    title: 傳說中的啟繼位
     start: "~-1979-01"
     place: cn.wangchenggang
     importance: 1
     sides: [{polity: cn.xia, leaders: [啟]}]
-    kid: 傳說禹去世後，兒子啟接下領袖的位子。從這時候起，王位改成在一家人裡傳下去。
-    detail: 《史記·夏本紀》的說法。古本《竹書紀年》另有啟和益爭位的記載。
+    kid: 傳說大禹去世後，兒子啟接下首領的位子。後來夏王的位子多在同一家人裡傳下去。
+    detail: 《史記》說眾人歸啟，古本《竹書紀年》另有啟、益爭位的故事。約前1980年僅為時間軸排序，斷代工程未替啟定出即位年。
     evidence: [legend, record]
-    sources: [史記·夏本紀, 竹書紀年]
-  - id: cn.xia-shimao
+    sources: [史記·夏本紀, 古本竹書紀年輯本]
+
+  - id: cn.xia-gan
     type: story
-    title: 石峁的石頭大城
-    start: "~-1999-01"
+    title: 啟和有扈氏交戰的故事
+    start: "~-1959-01"
+    place: cn.wangchenggang
+    importance: 2
+    sides: [{polity: cn.xia, leaders: [啟]}]
+    kid: 古書說，有扈氏不接受啟的領導，雙方在一個叫「甘」的地方交戰。
+    detail: 《尚書·甘誓》及《史記》的傳世記載。甘常被比定在關中，精確地望與事件年份未定，地圖點沿用夏故事的代表位置。
+    evidence: [legend, record]
+    sources: [尚書·甘誓, 史記·夏本紀]
+
+  - id: cn.xia-shimao-carvings
+    type: story
+    title: 石峁工匠刻出石雕
+    start: "~-1949-01"
     place: cn.shimao
     importance: 2
-    kid: 陝北的石峁有一座用石頭砌成的大城，城門旁還有刻著人臉的石雕。史書完全沒有提到它。
+    kid: 工匠在石頭上刻出人臉和動物。有些石雕被砌進城裡的高臺。
+    detail: 皇城臺大臺基護牆與石雕的製作和安置可有先後。約前1950年是遺存期的示意。
     evidence: [archaeology]
-    sources: [石峁遺址發掘報告]
+    sources: [陝西省考古研究院等〈石峁遺址皇城臺考古新發現〉]
+
+  - id: cn.xia-taikang
+    type: story
+    title: 太康失去王位的傳說
+    start: "~-1939-01"
+    place: cn.wangchenggang
+    importance: 2
+    sides: [{polity: cn.xia, leaders: [太康]}]
+    kid: 古書說，太康一度失去王位，有窮氏的首領后羿掌握了大權。
+    detail: 《史記》寫太康失國，有窮后羿的故事見《左傳》。《尚書·五子之歌》的篇章傳承有爭議。年代和位置只供故事排序。
+    evidence: [legend, record]
+    sources: [史記·夏本紀, 左傳·襄公四年]
+
+  - id: cn.xia-shijiahe-jade
+    type: story
+    title: 石家河工匠琢出小玉器
+    start: "~-1929-01"
+    place: cn.shijiahe
+    importance: 2
+    kid: 有人把小小的玉石琢成鳥、獸和人像，連眼睛和嘴巴都做得很細。
+    detail: 譚家嶺、肖家屋脊玉器多放在石家河晚期及其後續的分期討論，約前1930年是代表年。
+    evidence: [archaeology]
+    sources: [湖北省文物考古研究所等《肖家屋脊》, 〈譚家嶺遺址考古發掘新收穫〉]
+
+  - id: cn.xia-baodun-rice
+    type: story
+    title: 成都平原的稻米和小米
+    start: "~-1909-01"
+    place: cn.baodun-site
+    importance: 2
+    kid: 考古學家從灰土裡找到燒焦的稻米和小米，知道寶墩人種了不同的糧食。
+    detail: 浮選取出的稻與粟等植物遺存支持多樣化生業。這是文化延續中的代表年，不是穀物傳入的首年。
+    evidence: [archaeology]
+    sources: [d’Alpoim Guedes 等〈Site of Baodun yields earliest evidence for the spread of rice and foxtail millet to south-west China〉]
+
+  - id: cn.xia-yueshi
+    type: story
+    title: 海岱地區出現岳石陶器
+    start: "~-1899-01"
+    place: cn.dongyueshi
+    importance: 2
+    kid: 山東一帶的陶器變了樣，考古學家把這群相似的遺物叫作「岳石文化」。
+    detail: 岳石與山東龍山晚期的交替存在區域差異。這裡採約前1900年作大致分界。
+    evidence: [archaeology]
+    sources: [山東省文物考古研究所《東岳石遺址》, 《城子崖》]
+
+  - id: cn.xia-xinzhai
+    type: story
+    title: 新砦陶器接起兩個時期
+    start: "~-1859-01"
+    place: cn.xinzhai
+    importance: 1
+    kid: 新砦的陶器有些像龍山時代，有些像後來的二里頭。考古學家用它們排出先後順序。
+    detail: 新砦期通常置於河南龍山晚期與二里頭文化早期之間，碳十四定年及各遺址分期上下限有差。
+    evidence: [archaeology]
+    sources: [《新密新砦——1999—2000年田野考古發掘報告》, 張雪蓮等新砦 AMS 測年研究]
+
+  - id: cn.xia-dadianzi
+    type: story
+    title: 北方大甸子的彩繪陶器
+    start: "~-1839-01"
+    place: cn.dadianzi
+    importance: 2
+    kid: 大甸子的人在陶器上畫出幾何圖案，留下北方村落生活的一部分。
+    detail: 彩繪陶器見大甸子墓地，年代按夏家店下層文化範圍取代表年。
+    evidence: [archaeology]
+    sources: [中國社會科學院考古研究所《大甸子：夏家店下層文化遺址與墓地發掘報告》]
+
+  - id: cn.xia-shaokang
+    type: story
+    title: 少康找回王位的傳說
+    start: "~-1819-01"
+    place: cn.xinzhai
+    importance: 1
+    sides: [{polity: cn.xia, leaders: [少康]}]
+    kid: 古書說，少康得到有虞氏的幫助，召集支持者，讓夏的王族重新掌權。
+    detail: 《左傳》記述少康奔有虞並收集夏眾。新砦是時間軸的地圖代表點。夏王的個別年份未由斷代工程排出。
+    evidence: [legend, record]
+    sources: [左傳·襄公四年、哀公元年, 史記·夏本紀]
+
+  - id: cn.xia-erlitou-settlement
+    type: story
+    title: 洛陽盆地出現二里頭聚落
+    start: "~-1749-01"
+    place: cn.erlitou
+    importance: 2
+    kid: 人們在洛河附近定居，聚落後來愈來愈大，出現道路和工坊。
+    detail: 採張雪蓮等碳十四研究常用年代框架。不同採樣、分期及模型會改變上下限。
+    evidence: [archaeology]
+    sources: [張雪蓮等〈二里頭遺址的碳十四年代〉, 《二里頭（1999—2006）》]
+
   - id: cn.xia-erlitou-palace
     type: story
     title: 二里頭出現宮殿和大路
     start: "~-1699-01"
     place: cn.erlitou
     importance: 1
-    kid: 洛陽附近的二里頭有大型宮殿、筆直的大路和做青銅器的作坊，是當時最大的都邑。很多學者認為它可能是夏朝的都城。
-    detail: 二里頭沒有發現文字，所以無法直接證明它就是夏。也有學者認為它是早商。
+    kid: 二里頭有寬闊道路和大型宮殿。考古學家沿著路找到了不同的活動區。
+    detail: 二里頭二期以後的道路格網與大型夯土建築。晚夏、夏商相接及早商等分期對應皆有討論，缺少可直接辨認國名的當時文字。
     evidence: [archaeology]
-    sources: [二里頭遺址發掘報告]
+    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
+
+  - id: cn.xia-erlitou-dragon
+    type: story
+    title: 小小綠松石拼成一條龍
+    start: "~-1689-01"
+    place: cn.erlitou
+    importance: 1
+    kid: 工匠把許多小塊綠松石排成有眼睛和長身體的龍，做得像一幅彩色拼圖。
+    detail: 宮殿區二號基址三號墓出土大型綠松石龍形器，通常歸二里頭文化第二期。約前1690年為展演代表年。
+    evidence: [archaeology]
+    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
+
   - id: cn.xia-erlitou-bronze
     type: story
-    title: 二里頭鑄出青銅爵
+    title: 二里頭工匠鑄出青銅爵
     start: "~-1649-01"
     place: cn.erlitou
-    importance: 2
-    kid: 二里頭的工匠用陶範鑄出青銅酒器「爵」，是中國目前發現最早的一批青銅禮器。
+    importance: 1
+    kid: 工匠把熔化的銅合金倒進陶製模子，做出帶三隻腳的青銅酒器「爵」。
+    detail: 二里頭文化早期青銅禮器以爵等為代表，器類和作坊有不同分期，取代表年。
     evidence: [archaeology]
-    sources: [二里頭遺址發掘報告]
+    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
+
+  - id: cn.xia-erlitou-workshop
+    type: story
+    title: 工坊留下製作青銅器的線索
+    start: "~-1629-01"
+    place: cn.erlitou
+    importance: 2
+    kid: 地上留下碎陶模、熔銅的容器和小銅塊。這些東西幫我們想像工匠怎麼工作。
+    detail: 二里頭鑄銅作坊經歷多期，這裡用晚期代表年介紹作坊，工藝形成不繫於某一年。
+    evidence: [archaeology]
+    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
+
+  - id: cn.xia-pre-shang
+    type: story
+    title: 商湯以前的商族
+    start: "~-1619-01"
+    place: cn.zhengzhou-shangcheng
+    importance: 2
+    sides: [{polity: cn.shang-dynasty}]
+    kid: 史書說，湯以前，商族已經有好幾代首領，曾經搬到不同地方居住。
+    detail: 《史記》與殷墟後期卜辭保存部分祖先名字，無法直接證明前1620年的住址。商城定位代表後來早商中心，並非先商都邑確址。
+    evidence: [record]
+    sources: [史記·殷本紀, 殷墟甲骨文·商先公卜辭]
+
+  - id: cn.xia-jie
+    type: story
+    title: 史書中的夏王桀
+    start: "~-1609-01"
+    place: cn.erlitou
+    importance: 2
+    sides: [{polity: cn.xia, leaders: [桀]}]
+    kid: 後來的史書把桀寫成夏的最後一位王，也說商湯在他掌權時逐漸壯大。
+    detail: 後世敘述帶有勸戒意味。二里頭是洛陽盆地的敘事代表點，無法證明桀住在此處。
+    evidence: [record]
+    sources: [史記·夏本紀, 尚書·湯誓]
+
   - id: cn.xia-mingtiao
-    type: battle
-    title: 商湯在鳴條打敗夏桀
+    type: story
+    title: 史書記載商湯在鳴條勝過夏桀
     start: "~-1599-01"
     place: cn.erlitou
     importance: 1
     sides: [{polity: cn.shang-dynasty, leaders: [湯, 伊尹]}, {polity: cn.xia, leaders: [桀]}]
-    winner: cn.shang-dynasty
-    kid: 史書說夏朝最後一位王桀不愛護百姓，商族的領袖湯起兵，在鳴條打敗桀，夏朝結束。
-    detail: 鳴條在哪裡有不同說法。這段記載來自《史記·殷本紀》，目前沒有當時的文字記錄。
+    kid: 史書說，商湯起兵，在一個叫鳴條的地方打敗夏桀，夏朝就此結束。
+    detail: 夏商分界取斷代工程約前1600年。鳴條有晉南、豫北等候選地，二里頭僅為結束夏時間軸的代表點。軍事路線和戰場確址未定。
     evidence: [record]
-    sources: [史記·殷本紀]
+    sources: [史記·夏本紀, 史記·殷本紀, 尚書·湯誓, 夏商周斷代工程報告]

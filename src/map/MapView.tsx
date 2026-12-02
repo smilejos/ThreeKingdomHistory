@@ -437,15 +437,15 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       {hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
-          <div>{ownerText(owners.get(hover.unit.id), polityById, t)}</div>
+          <div>{ownerText(owners.get(hover.unit.id), polityById, t, fuzzy || archaeology)}</div>
         </div>
       )}
     </div>
   );
 }
 
-function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number) {
-  if (o === undefined || o === null) return '沒有人管理（邊疆、外族活動區）';
+function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number, uncertain = false) {
+  if (o === undefined || o === null) return uncertain ? '不清楚（還沒有可靠的證據）' : '沒有人管理（邊疆、外族活動區）';
   const name = (id: string) => {
     const p = polities.get(id);
     return p ? identityAt(p, t).name : id;

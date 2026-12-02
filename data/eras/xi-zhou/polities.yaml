@@ -26,6 +26,8 @@ polities:
     capitals:
       - {place: cn.fenghao, from: "-1045-01", to: "~-770-01"}
     kid: 周人從關中出發，打敗商。周王把土地交給親族和功臣治理，自己掌管王都附近的地方。
+    evidence: [record, inscription, archaeology]
+    attested: 《詩經·緜》追述先周遷岐，周原先周建築與早周甲骨，利簋記武王克商
     sources: [史記·周本紀, 史記·十二諸侯年表, 夏商周斷代工程報告]
 
   - id: cn.qin
@@ -46,6 +48,8 @@ polities:
       - {place: cn.qin-qingshui, from: "~-889-01", to: "~-820-01"}
       - {place: cn.xichui, from: "~-820-01"}
     kid: 秦人早期在今天的甘肅一帶生活。秦替周王養馬、在西部作戰，力量逐漸增強。
+    evidence: [record]
+    attested: 《史記·秦本紀》追述周孝王封非子於秦，秦邑確址有異說
     sources: [史記·秦本紀]
 
   - id: cn.jin-state
@@ -70,6 +74,8 @@ polities:
     capitals:
       - {place: cn.tang-jin, from: "~-1037-01"}
     kid: 周成王把唐封給弟弟叔虞。他的後代稱晉，住在今天山西南部。
+    evidence: [record, inscription, archaeology]
+    attested: 《史記·晉世家》追述唐叔虞受封，天馬—曲村晉侯墓地與銘文可定位晉人在晉南
     sources: [史記·晉世家, 左傳·成公六年]
 
   - id: cn.chu-warring
@@ -82,6 +88,8 @@ polities:
     capitals:
       - {place: cn.xiong, from: "~-1036-01"}
     kid: 楚的早期先君熊繹在南方建立據點。文獻稱他住的地方為丹陽。
+    evidence: [record]
+    attested: 《史記·楚世家》追述熊繹於成王時受封，丹陽確址待考
     sources: [史記·楚世家]
 
   - id: cn.yan-warring
@@ -94,6 +102,8 @@ polities:
     capitals:
       - {place: cn.liulihe, from: "~-1038-01"}
     kid: 燕在今天北京附近。琉璃河遺址的青銅器留下了早期燕國受封的線索。
+    evidence: [inscription, archaeology]
+    attested: 琉璃河燕國墓地出土克罍、克盉，器銘記封克於燕
     sources: [史記·燕召公世家, 中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.qi-warring
@@ -118,6 +128,8 @@ polities:
       - {place: cn.bo-luyi, from: "~-883-01"}
       - {place: cn.linzi, from: "~-858-01"}
     kid: 周武王把齊地交給功臣呂尚。齊靠近海，有魚可捕，也能製鹽。
+    evidence: [record]
+    attested: 《史記·齊太公世家》追述周初封呂尚於齊，營丘地望有異說
     sources: [史記·齊太公世家, 史記·田敬仲完世家]
 
   - id: cn.wei-minor
@@ -135,6 +147,8 @@ polities:
     capitals:
       - {place: cn.chaoge, from: "~-1038-01"}
     kid: 康叔在商人原來住的地方治理衛國。朝歌附近的墓葬讓我們知道當時有人在這裡生活。
+    evidence: [record]
+    attested: 《尚書·康誥》及《史記·衛康叔世家》載封康叔的傳統，辛村衛國墓地多屬較晚時段
     sources: [左傳·閔公二年, 左傳·僖公二年, 左傳·僖公三十一年]
 
   - id: cn.baiyue
@@ -143,7 +157,9 @@ polities:
     color: "#CB875F"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
+    evidence: [record]
+    attested: 《呂氏春秋·恃君覽》可見百越合稱，舊終點合色沿用譚其驤地圖
     sources: [中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.lu-state
@@ -164,6 +180,8 @@ polities:
     capitals:
       - {place: cn.qufu, from: "~-1038-01"}
     kid: 周公留在周王身邊幫忙，他的兒子伯禽到曲阜治理魯國。
+    evidence: [record, inscription, archaeology]
+    attested: 《史記·魯周公世家》追述伯禽封魯，曲阜魯故城與早周禽簋可對照
     sources: [史記·魯周公世家]
 
   - id: cn.song-state
@@ -181,6 +199,8 @@ polities:
     capitals:
       - {place: cn.suiyang, from: "~-1038-01"}
     kid: 商朝王族的微子受封在宋。他的家族能繼續祭祀商的祖先。
+    evidence: [record]
+    attested: 《史記·宋微子世家》追述周初封微子於宋
     sources: [史記·宋微子世家]
 
   - id: cn.zheng-state
@@ -196,6 +216,8 @@ polities:
     capitals:
       - {place: cn.zheng-huazhou, from: "~-805-01"}
     kid: 周宣王封弟弟姬友到鄭。這時的鄭在今天的陝西華州附近。
+    evidence: [record]
+    attested: 《史記·鄭世家》《國語·鄭語》記宣王封鄭桓公及東遷謀劃
     sources: [史記·鄭世家, 國語·鄭語]
 
   - id: cn.yue-state
@@ -204,9 +226,11 @@ polities:
     color: "#4E8E86"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
-      - {place: cn.shanyin, from: "-1045-01"}
+      - {place: cn.shanyin, from: "-840-01"}
+    evidence: [record]
+    attested: 《史記·越王句踐世家》追述會稽越國，西周時本格政治歸屬待考
     sources: [史記·越王句踐世家]
 
   - id: cn.zhongshan
@@ -215,9 +239,11 @@ polities:
     color: "#B76375"
     kind: court
     status: draft
-    active: {from: "~-799-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.xianyu, from: "~-799-01"}
+    evidence: [record]
+    attested: 鮮虞見《左傳·昭公》諸條，是否直接延續為後來中山仍有討論
     sources: [左傳·昭公, 左傳·定公, 史記·趙世家]
 
   - id: cn.wu-state
@@ -229,6 +255,8 @@ polities:
     active: {from: "~-949-01"}
     capitals:
       - {place: cn.meili, from: "~-949-01"}
+    evidence: [record, archaeology]
+    attested: 《史記·吳太伯世家》追述太伯、仲雍及周初封周章，梅里等遺址的早期政治歸屬有異說
     sources: [史記·吳太伯世家]
 
   - id: cn.chen-state
@@ -240,6 +268,8 @@ polities:
     active: {from: "~-1044-01"}
     capitals:
       - {place: cn.chen-qin, from: "~-1044-01"}
+    evidence: [record]
+    attested: 《史記·陳杞世家》《左傳·襄公二十五年》追述周初封胡公滿於陳
     sources: [史記·陳杞世家, 左傳·哀公十七年]
 
   - id: cn.cai-state
@@ -251,6 +281,8 @@ polities:
     active: {from: "~-1034-01"}
     capitals:
       - {place: cn.shangcai, from: "~-1034-01"}
+    evidence: [record]
+    attested: 《史記·管蔡世家》載蔡叔及其子胡的封蔡傳統
     sources: [史記·管蔡世家, 左傳·昭公十一年, 左傳·哀公二年]
 
   - id: cn.ba-state
@@ -259,9 +291,11 @@ polities:
     color: "#506F4A"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.jiangzhou, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·桓公九年》見巴國可繫年的記載，商末周初的族名及政治核心待考
     sources: [華陽國志·巴志, 左傳·桓公九年]
 
   - id: cn.shu-state
@@ -270,10 +304,12 @@ polities:
     color: "#B5835A"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.jinsha-shu, from: "-1045-01"}
     kid: 長江上游的成都平原有古蜀。金沙遺址出土了金器和玉器，讓我們看見當時的手藝。
+    evidence: [record, archaeology]
+    attested: 《尚書·牧誓》列蜀，三星堆與金沙材料顯示成都平原文明延續，無法逐格認定同一政權
     sources: [成都金沙遺址考古發掘報告, 華陽國志·蜀志]
 
   - id: cn.quanrong
@@ -283,6 +319,8 @@ polities:
     kind: people
     status: draft
     active: {from: "~-770-01"}
+    evidence: [record]
+    attested: 《史記·周本紀》《史記·秦本紀》追記犬戎攻周
     sources: [史記·周本紀, 史記·秦本紀]
 
   - id: cn.rong-west
@@ -291,7 +329,9 @@ polities:
     color: "#683C60"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-841-01"}
+    evidence: [record]
+    attested: 《史記·秦本紀》追述西戎與秦先民交往，並記厲王末至宣王時期的戰事
     sources: [史記·秦本紀]
 
   - id: cn.di-red
@@ -300,7 +340,9 @@ polities:
     color: "#AD4834"
     kind: people
     status: draft
-    active: {from: "~-799-01"}
+    active: {from: "-840-01"}
+    evidence: [record]
+    attested: 《左傳·宣公十五至十六年》見潞氏等赤狄，西周晚期歸屬待考
     sources: [左傳·宣公十五至十六年]
 
   - id: cn.huaiyi
@@ -309,7 +351,9 @@ polities:
     color: "#757543"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-1034-01"}
+    evidence: [record, inscription]
+    attested: 《尚書·費誓》記伯禽時的淮夷，禹鼎、兮甲盤有當時的南淮夷用例
     sources: [詩經·魯頌·閟宮, 中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.xu-huai
@@ -318,9 +362,11 @@ polities:
     color: "#547D95"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-1034-01"}
     capitals:
       - {place: cn.xu-si, from: "-1045-01"}
+    evidence: [record, inscription]
+    attested: 《史記·吳太伯世家》追述周初徐國，西周中晚期相關銘文與徐地比定仍待區分
     sources: [左傳·昭公三十年, 史記·吳太伯世家]
 
   - id: cn.qunshu
@@ -329,7 +375,9 @@ polities:
     color: "#7B727F"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
+    evidence: [record]
+    attested: 《左傳·文公》及《襄公二十五年》見群舒，各支的早期範圍待考
     sources: [左傳·文公, 左傳·襄公二十五年]
 
   - id: cn.small-states
@@ -338,7 +386,9 @@ polities:
     color: "#DCD2C2"
     kind: local
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
+    kid: 舊版地圖的接縫用色，各地實際由誰管理仍待考。
+    attested: 舊終點用的版圖相容分類，所含城邑分見文獻，逐格控制者待考
     sources: [左傳, 中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.guo-state
@@ -355,6 +405,8 @@ polities:
       - {place: cn.xiguo-baoji, from: "~-1037-01"}
       - {place: cn.sanmenxia, from: "~-799-01"}
     kid: 虢是周的封國。寶雞和三門峽的墓葬讓我們看到虢國貴族留下的物件。
+    evidence: [record, archaeology]
+    attested: 《左傳·僖公五年》追述西虢系統，寶雞及三門峽虢國墓地提供西周據點
     sources: [左傳·僖公二年及五年]
 
   - id: cn.guo-east
@@ -366,6 +418,8 @@ polities:
     active: {from: "~-1037-01"}
     capitals:
       - {place: cn.hulao, from: "~-1037-01"}
+    evidence: [record]
+    attested: 《國語·鄭語》《左傳·隱公元年》記鄭與虢及虢叔死於制的傳統
     sources: [國語·鄭語, 左傳·隱公元年]
 
   - id: cn.yu-state
@@ -374,9 +428,11 @@ polities:
     color: "#667B68"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.dayang, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·僖公五年》記虞國在晉南，宜侯夨簋的虞侯能否比定為本格尚有異說
     sources: [左傳·僖公五年]
 
   - id: cn.liang-state
@@ -385,9 +441,11 @@ polities:
     color: "#A77C6D"
     kind: court
     status: draft
-    active: {from: "~-794-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.shaoliang, from: "~-794-01"}
+    evidence: [record]
+    attested: 《春秋》《左傳·僖公十九年》載梁亡，西周時始封與確切位置未明
     sources: [左傳·僖公十九年]
 
   - id: cn.xing-state
@@ -399,6 +457,8 @@ polities:
     active: {from: "~-1037-01"}
     capitals:
       - {place: cn.xiangguo, from: "~-1037-01"}
+    evidence: [record, inscription, archaeology]
+    attested: 邢臺一帶西周早期墓葬及西周邢侯銘器，傳世文獻見《左傳·僖公》諸條
     sources: [春秋·僖公元年及二十五年]
 
   - id: cn.wen-state
@@ -410,6 +470,8 @@ polities:
     active: {from: "~-1037-01"}
     capitals:
       - {place: cn.wen, from: "~-1037-01"}
+    evidence: [record]
+    attested: 《左傳·成公十一年》追述周初封蘇忿生於溫，另見《春秋·僖公十年》
     sources: [春秋·僖公十年]
 
   - id: cn.xu-state
@@ -421,6 +483,8 @@ polities:
     active: {from: "~-1038-01"}
     capitals:
       - {place: cn.xu, from: "~-1038-01"}
+    evidence: [record]
+    attested: 《詩經·魯頌·閟宮》及《左傳·隱公十一年》保留許的周代封國傳統
     sources: [左傳·隱公十一年, 春秋·成公十五年, 春秋·昭公九年及十八年]
 
   - id: cn.cao-state
@@ -432,6 +496,8 @@ polities:
     active: {from: "~-1044-01"}
     capitals:
       - {place: cn.dingtao-qin, from: "~-1044-01"}
+    evidence: [record]
+    attested: 《史記·管蔡世家》追述周初封曹叔振鐸於曹
     sources: [春秋·哀公八年, 史記·管蔡世家]
 
   - id: cn.lai-state
@@ -440,9 +506,11 @@ polities:
     color: "#646FA6"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-1043-01"}
     capitals:
       - {place: cn.lai, from: "-1045-01"}
+    evidence: [record]
+    attested: 《史記·齊太公世家》追述萊與齊爭營丘，較晚材料見《左傳·襄公六年》
     sources: [左傳·襄公六年]
 
   - id: cn.ji-state
@@ -454,6 +522,8 @@ polities:
     active: {from: "~-999-01"}
     capitals:
       - {place: cn.jitai, from: "~-999-01"}
+    evidence: [record]
+    attested: 《史記·齊太公世家》敘早期齊紀關係，《春秋·莊公三至四年》記事可配年
     sources: [春秋·莊公三至四年]
 
   - id: cn.ju-state
@@ -465,6 +535,8 @@ polities:
     active: {from: "~-999-01"}
     capitals:
       - {place: cn.ju-county, from: "~-999-01"}
+    evidence: [record]
+    attested: 《左傳·隱公》等篇見莒，西周陶器與聚落難以確認國名及都邑
     sources: [左傳·隱公, 左傳·昭公]
 
   - id: cn.zhu-state
@@ -476,6 +548,8 @@ polities:
     active: {from: "~-999-01"}
     capitals:
       - {place: cn.zhuying, from: "~-999-01"}
+    evidence: [record]
+    attested: 《春秋·隱公元年》及其《左傳》記邾，西周初封地仍待考
     sources: [春秋·隱公元年, 左傳·文公十三年]
 
   - id: cn.teng-state
@@ -487,6 +561,8 @@ polities:
     active: {from: "~-999-01"}
     capitals:
       - {place: cn.teng, from: "~-999-01"}
+    evidence: [record]
+    attested: 《史記·管蔡世家》記滕叔繡始封，《春秋·隱公十一年》載滕侯來朝
     sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.xue-state
@@ -495,9 +571,11 @@ polities:
     color: "#4E6AB6"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.xue, from: "-1045-01"}
+    evidence: [record]
+    attested: 《春秋·隱公十一年》載薛侯來朝，《左傳》記其早期封國傳統
     sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·西周時期全圖]
 
   - id: cn.tan-state
@@ -506,9 +584,11 @@ polities:
     color: "#9C9B66"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.tan, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·宣公四年》見郯，西周時的政權位置未能具體確定
     sources: [左傳·宣公四年, 左傳·昭公十七年]
 
   - id: cn.zhoulai-state
@@ -517,9 +597,11 @@ polities:
     color: "#82824A"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.zhoulai, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·昭公十三年》見州來，西周時點與政治歸屬待考
     sources: [左傳·昭公十三年, 左傳·哀公二年]
 
   - id: cn.deng-state
@@ -528,9 +610,11 @@ polities:
     color: "#757EAA"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.deng, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·桓公七年》記鄧，西周時的政權位置與日期待考
     sources: [左傳·莊公六年及十六年]
 
   - id: cn.sui-state
@@ -543,6 +627,8 @@ polities:
     capitals:
       - {place: cn.zeng-suizhou, from: "~-1036-01"}
     kid: 隨州的墓葬出土了寫著「曾侯」的青銅器，讓我們認識漢水東邊的曾國。
+    evidence: [inscription, record, archaeology]
+    attested: 葉家山西周早期墓地出土曾侯銘器，曾、隨一國兩名是通行解釋
     sources: [左傳·桓公六年, 左傳·定公四年]
 
   - id: cn.tang-state
@@ -551,9 +637,11 @@ polities:
     color: "#C8896A"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.tang-chu, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·定公四至五年》見隨棗走廊的唐，西周政治歸屬待考
     sources: [左傳·定公四年及五年]
 
   - id: cn.shen-state
@@ -566,6 +654,8 @@ polities:
     capitals:
       - {place: cn.shen, from: "~-803-01"}
     kid: 周宣王命申伯去治理南方謝地。西周末年史書還寫到西申，兩處的關係仍有不同說法。
+    evidence: [record]
+    attested: 《詩經·大雅·崧高》載申伯受命於謝，南申位置採南陽約域
     sources: [左傳·莊公六年, 左傳·哀公十七年, 史記·楚世家]
 
   - id: cn.huang-state
@@ -574,9 +664,11 @@ polities:
     color: "#BDAA4C"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.huang, from: "-1045-01"}
+    evidence: [record]
+    attested: 《春秋》《左傳·僖公》見黃，春秋國名與西周各類墓葬之間的對應待考
     sources: [春秋·僖公二年及十二年]
 
   - id: cn.xi-state
@@ -585,9 +677,11 @@ polities:
     color: "#9A7D62"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.xi-xiguo, from: "-1045-01"}
+    evidence: [record]
+    attested: 《左傳·隱公十一年、莊公十四年》見息，始封年代待考
     sources: [左傳·莊公十四年]
 
   - id: cn.yong-state
@@ -596,9 +690,11 @@ polities:
     color: "#B5907D"
     kind: court
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "-840-01"}
     capitals:
       - {place: cn.shangyong, from: "-1045-01"}
+    evidence: [record]
+    attested: 《尚書·牧誓》列庸，《左傳·文公十六年》載楚滅庸，商末上庸格的歸屬待考
     sources: [左傳·文公十六年]
 
   - id: cn.jiangrong
@@ -607,7 +703,9 @@ polities:
     color: "#986E88"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-788-01"}
+    evidence: [record]
+    attested: 《左傳·僖公三十三年、襄公十四年》見姜戎，《國語·周語上》追述宣王與姜戎戰於千畝
     sources: [左傳·僖公三十三年, 左傳·襄公十四年]
 
   - id: cn.shang-dynasty
@@ -622,6 +720,8 @@ polities:
     capitals:
       - {place: cn.yinxu-zhanghan, from: "-1045-01"}
     kid: 商的王都在今天河南安陽一帶。考古學家找到刻了字的龜甲和獸骨。
+    evidence: [inscription, record, archaeology]
+    attested: 商王室的武丁時期殷墟甲骨文與安陽考古，利簋記克商
     sources: [史記·殷本紀, 尚書·牧誓, 利簋銘文]
 
   - id: cn.wugeng-alliance
@@ -636,6 +736,8 @@ polities:
     capitals:
       - {place: cn.chaoge, from: "~-1045-02"}
     kid: 武王讓商王的兒子武庚留在殷地。後來武庚與周的部分封君一起起兵。
+    evidence: [record]
+    attested: 《史記·周本紀》《管蔡世家》及戰國清華簡《繫年》追述武庚及三監
     sources: [史記·周本紀, 史記·管蔡世家, 清華簡·繫年]
 
   - id: cn.dongyi
@@ -644,8 +746,10 @@ polities:
     color: "#3A4958"
     kind: people
     status: draft
-    active: {from: "-1045-01"}
+    active: {from: "~-1041-01"}
     kid: 古書用東夷稱呼東方的多個族群。他們住在不同地方，和周人有往來也有衝突。
+    evidence: [record, inscription]
+    attested: 《尚書·多方》及清華簡《繫年》追述周初東征涉及奄，禹鼎明載東夷
     sources: [尚書·多方, 史記·周本紀]
 
   - id: cn.guifang
@@ -656,6 +760,8 @@ polities:
     status: draft
     active: {from: "~-995-08"}
     kid: 鬼方是西周銘文提到的一個族群。它活動的確切範圍還在考證。
+    evidence: [inscription]
+    attested: 西周小盂鼎銘文見鬼方，通常繫於康王，也有其他繫年說
     sources: [小盂鼎銘文]
 
   - id: cn.xianyun
@@ -666,6 +772,8 @@ polities:
     status: draft
     active: {from: "~-849-10"}
     kid: 玁狁與周人曾在周的西北邊地交戰。多件青銅器留下了記錄。
+    evidence: [record, inscription]
+    attested: 多友鼎銘文記玁狁戰事，器物繫於厲、宣王段有異說
     sources: [多友鼎銘文, 詩經·小雅·六月]
 
   - id: cn.e-hou
@@ -678,4 +786,71 @@ polities:
     capitals:
       - {place: cn.e-yangzishan, from: "~-1036-01"}
     kid: 羊子山墓地出土寫著噩侯的青銅器，證明西周早期已有噩國。
+    evidence: [inscription, archaeology]
+    attested: 隨州羊子山西周早期噩侯墓的銅器銘文
     sources: [羊子山噩侯墓出土銅器銘文, 禹鼎銘文]
+  - id: cn.guzhu-state
+    name: 孤竹
+    flag: 竹
+    color: '#9A5C7D'
+    kind: court
+    active: {from: "~-1045-01", to: "~-770-12"}
+    evidence: [inscription, record, archaeology]
+    attested: 遼寧喀左北洞出土帶「孤竹」銘的商末周初青銅器，另見《史記·伯夷列傳》
+    kid: 古書說，燕山以南、遼西附近有個叫孤竹的勢力。這一帶出土的青銅器也留下它的名字。
+    sources: [喀左北洞青銅器窖藏發掘資料, 遼寧省博物館《遼寧省博物館藏金石文字集萃》, 史記·伯夷列傳]
+
+  - id: cn.yan-east
+    name: 奄
+    flag: 奄
+    color: '#A05B78'
+    kind: court
+    active: {from: "~-1041-01", to: "~-1039-01"}
+    evidence: [record]
+    attested: 清華簡《繫年》《尚書·多方》追述周初東征涉及奄
+    kid: 古書記下周的軍隊曾到東方的奄。
+    sources: [清華簡·繫年, 尚書·多方]
+
+  - id: cn.ying-zhou
+    name: 應
+    flag: 應
+    color: "#B3574D"
+    kind: court
+    active: {from: "~-999-01", to: "~-770-12"}
+    evidence: [inscription, archaeology]
+    attested: 平頂山應國墓地出土應侯銘青銅器及西周墓葬
+    kid: 平頂山的青銅器上留下應國君主的稱號。
+    sources: [河南省文物考古研究所等平頂山應國墓地發掘資料, 應侯青銅器銘文]
+
+  - id: cn.peng-hengbei
+    name: 倗
+    flag: 倗
+    color: '#906E52'
+    kind: court
+    active: {from: "~-949-01", to: "~-770-12"}
+    evidence: [inscription, archaeology]
+    attested: 山西絳縣橫水西周墓地出土倗伯、畢姬銘器
+    kid: 山西橫水的墓地出土有倗國君主名字的銅器。
+    sources: [山西省考古研究院等《絳縣橫水西周墓地》, 倗伯銘器]
+
+  - id: cn.yi-hou
+    name: 宜侯封地
+    flag: 宜
+    color: '#557B91'
+    kind: court
+    active: {from: "~-1006-01", to: "~-770-12"}
+    evidence: [inscription, archaeology]
+    attested: 西周宜侯夨簋銘文記周王命虞侯夨遷於宜，銅器出土於鎮江
+    kid: 王叫虞侯搬到宜，封他做宜侯。這件事刻在青銅器上。
+    sources: [宜侯夨簋銘文, 丹徒煙墩山出土記錄]
+
+  - id: cn.mi-state
+    name: 密
+    flag: 密
+    color: '#757A9C'
+    kind: court
+    active: {from: "~-929-01", to: "~-920-01"}
+    evidence: [record]
+    attested: 《國語·周語上》《史記·周本紀》追述周共王與密康公
+    kid: 古書說周共王曾到密，後來把密納入周王室。
+    sources: [國語·周語上, 史記·周本紀]

@@ -632,3 +632,25 @@ places:
   - {id: cn.sang-gan-sui, name: 桑乾鎮, kind: fort, coord: [112.91, 39.57], tier: 3, modern: "山西山陰及桑乾河上游一帶", conf: low, status: draft}
   - {id: cn.hailing-sui, name: 海陵, kind: city, coord: [119.92, 32.49], tier: 3, modern: "江蘇泰州海陵舊城附近", conf: medium, status: draft}
   - {id: cn.dongping-sui, name: 鄆城, kind: city, coord: [116.04, 35.61], tier: 3, modern: "山東鄆城舊城一帶", conf: medium, status: draft}
+
+# 夏商考古遺址補充（既有共用地點沿用原條目）
+  - {id: cn.wadian-yuzhou, name: 瓦店遺址, kind: site, coord: [113.4, 34.19], tier: 2, modern: 河南許昌禹州火龍鎮瓦店村, exists: {from: "~-2299-01", to: "~-1879-01"}, kid: 龍山晚期的大聚落，出土多種陶器。, conf: high, status: draft}
+  - {id: cn.guchengzhai, name: 古城寨遺址, kind: site, coord: [113.62, 34.47], tier: 2, modern: 河南鄭州新密曲梁鎮古城寨村, exists: {from: "~-2199-01", to: "~-1899-01"}, kid: 還能看到部分夯土城牆。, conf: high, status: draft}
+  - {id: cn.xinzhai, name: 新砦遺址, kind: site, coord: [113.59, 34.37], tier: 2, modern: 河南鄭州新密劉寨鎮新砦村, exists: {from: "~-1869-01", to: "~-1719-01"}, kid: 這裡的陶器連起了龍山晚期與二里頭早期。, conf: high, status: draft}
+  - {id: cn.dongyueshi, name: 東岳石遺址, kind: site, coord: [119.86, 36.93], tier: 2, modern: 山東青島平度大澤山鎮東岳石村, exists: {from: "~-1899-01", to: "~-1499-01"}, kid: 岳石文化的名字就來自這座村子旁的遺址。, conf: high, status: draft}
+  - {id: cn.chengziya, name: 城子崖遺址, kind: site, coord: [117.36, 36.72], tier: 2, modern: 山東濟南章丘龍山街道, exists: {from: "~-2299-01", to: "~-1549-01"}, kid: 同一地點找到龍山文化和後來的岳石文化遺存。, conf: high, status: draft}
+  - {id: cn.dadianzi, name: 大甸子遺址, kind: site, coord: [120.61, 42.30], tier: 2, modern: 內蒙古赤峰敖漢旗寶國吐鄉大甸子村東, exists: {from: "~-1999-01", to: "~-1499-01"}, kid: 墓地裡有色彩鮮明的陶器。, conf: medium, status: draft}
+  - {id: cn.lajia, name: 喇家遺址, kind: site, coord: [102.8, 35.86], tier: 2, modern: 青海海東民和官亭鎮喇家村, exists: {from: "~-2199-01", to: "~-1899-01"}, kid: 土層留下當時住宅與突然災害的線索。, conf: high, status: draft}
+  - {id: cn.huangniangniangtai, name: 皇娘娘臺遺址, kind: site, coord: [102.61, 37.93], tier: 2, modern: 甘肅武威涼州區西郊皇娘娘臺, exists: {from: "~-2199-01", to: "~-1599-01"}, kid: 齊家文化遺址，出土陶器和少量銅器。, conf: high, status: draft}
+  - {id: cn.shijiahe, name: 石家河遺址群, kind: site, coord: [113.1, 30.78], tier: 2, modern: 湖北天門石家河鎮，含譚家嶺、肖家屋脊, exists: {from: "~-2499-01", to: "~-1799-01"}, kid: 一大片相連的聚落，出土了小巧細緻的玉器。, conf: high, status: draft}
+  - {id: cn.baodun-site, name: 寶墩遺址, kind: site, coord: [103.79, 30.4], tier: 2, modern: 四川成都新津寶墩鎮寶墩村, exists: {from: "~-2499-01", to: "~-1699-01"}, kid: 成都平原早期古城之一，找到稻米等植物遺存。, conf: high, status: draft}
+  - {id: cn.huanbei-shangcheng, name: 洹北商城, kind: site, coord: [114.35, 36.15], tier: 2, modern: 河南安陽洹河北岸花園莊一帶, exists: {from: "~-1399-01", to: "~-1249-01"}, kid: 有大型夯土宮殿基址的商代城址。, conf: high, status: draft}
+  - {id: cn.taixi, name: 台西遺址, kind: site, coord: [114.89, 37.99], tier: 2, modern: 河北石家莊藁城梅花鎮台西村, exists: {from: "~-1399-01", to: "~-1099-01"}, kid: 出土陶器、木器和植物遺存。, conf: high, status: draft}
+  - {id: cn.daxinzhuang, name: 大辛莊遺址, kind: site, coord: [117.12, 36.7], tier: 2, modern: 山東濟南歷城王舍人街道大辛莊, exists: {from: "~-1499-01", to: "~-1045-01"}, kid: 濟南附近的商代聚落，出土刻字甲骨。, conf: high, status: draft}
+  - {id: cn.subutun, name: 蘇埠屯墓地, kind: site, coord: [118.57, 36.74], tier: 2, modern: 山東濰坊青州東北蘇埠屯村一帶, exists: {from: "~-1249-01", to: "~-1049-01"}, kid: 青銅器上有像圖案一樣的短銘文。, conf: medium, status: draft}
+  - {id: cn.qianzhangda, name: 前掌大墓地, kind: site, coord: [117.22, 34.99], tier: 2, modern: 山東棗莊滕州官橋鎮前掌大村, exists: {from: "~-1249-01", to: "~-949-01"}, kid: 找到帶有族徽的青銅器。, conf: medium, status: draft}
+  - {id: cn.laoniupo, name: 老牛坡遺址, kind: site, coord: [109.15, 34.36], tier: 2, modern: 陝西西安灞橋洪慶街道燎原村灞河附近, exists: {from: "~-1399-01", to: "~-1049-01"}, kid: 這裡的陶器有關中當地的樣式。, conf: medium, status: draft}
+  - {id: cn.zhouyuan-site, name: 周原遺址, kind: site, coord: [107.69, 34.46], tier: 2, modern: 陝西寶雞岐山、扶風交界，取鳳雛一帶, exists: {from: "~-1199-01", to: "~-770-01"}, kid: 在這裡找到刻字的小甲骨和大型建築。, conf: high, status: draft}
+  - {id: cn.xingan-dayangzhou, name: 新干大洋洲墓, kind: site, coord: [115.41, 27.93], tier: 2, modern: 江西吉安新干大洋洲鎮程家村一帶, exists: {from: "~-1249-01", to: "~-1049-01"}, kid: 出土帶有虎、鳥等裝飾的青銅器。, conf: medium, status: draft}
+  - {id: cn.zhengjiapo, name: 鄭家坡遺址, kind: site, coord: [108.02, 34.31], tier: 2, modern: 陝西咸陽武功鎮鄭家坡一帶, exists: {from: "~-1199-01", to: "~-1045-01"}, kid: 出土的陶器是辨認先周遺存的重要線索。, conf: medium, status: draft}
+  - {id: cn.changzikou-site, name: 長子口遺址, kind: site, coord: [115.56, 33.87], tier: 2, modern: 河南周口鹿邑太清宮鎮隱山附近，商周之際墓址, exists: {from: "~-1049-01", to: "~-999-01"}, kid: 出土的青銅器刻著能辨認古代家族的記號。, conf: medium, status: draft}

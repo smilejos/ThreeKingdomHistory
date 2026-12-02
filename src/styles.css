@@ -233,5 +233,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .legend .ev-legend { color: #D9BDF0; } .legend .ev-record { color: #F0C98C; } .legend .ev-inscription { color: #F2A99C; } .legend .ev-archaeology { color: #B8DDB0; }
 .place-site text { font-weight: 700; }
 .legend li.lg-note { font-size: 13px; color: var(--gold-2); opacity: .9; padding-bottom: 6px; border-bottom: 1px dashed rgba(201,164,92,.4); margin-bottom: 4px; }
-.ev-dot { flex: none; width: 17px; height: 17px; border-radius: 50%; border: 1.5px solid; display: grid; place-items: center; font: 700 10px var(--font-title); cursor: help; }
-.legend .ev-dot + .lg-n, .legend .lg-name + .ev-dot { margin-left: -4px; }
+.ev-dot { flex: none; width: 14px; height: 14px; border-radius: 50%; border: 1.2px solid; display: grid; place-items: center; font: 700 9px var(--font-title); cursor: help; }
+.legend .lg-name + .ev-dot, .legend .ev-dot + .ev-dot { margin-left: -7px; }
+.legend .ev-dot + .lg-n { margin-left: -4px; }
+.legend li:has(.ev-dot) .lg-name { min-width: 3.2em; }

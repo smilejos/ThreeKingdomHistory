@@ -1,172 +1,151 @@
-# 商後期（盤庚遷殷以後）的推估版圖沿用西周的格子與勢力；樣本由西周起點版圖回推，未覆核。
 polities:
-  - id: cn.ba-state
-    name: "巴"
-    flag: "巴"
-    color: "#506F4A"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["華陽國志·巴志", "左傳·桓公九年"]
-  - id: cn.baiyue
-    name: "百越"
-    flag: "越"
-    color: "#CB875F"
-    kind: people
-    active: {from: "-1299-01"}
-    sources: ["中國歷史地圖集第一冊·西周時期全圖"]
-  - id: cn.deng-state
-    name: "鄧"
-    flag: "鄧"
-    color: "#757EAA"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·莊公六年及十六年"]
-  - id: cn.dongyi
-    name: "東夷"
-    flag: "夷"
-    color: "#3A4958"
-    kind: people
-    active: {from: "-1299-01"}
-    kid: 古書用東夷稱呼東方的多個族群。他們住在不同地方，和周人有往來也有衝突。
-    sources: ["尚書·多方", "史記·周本紀"]
-  - id: cn.huaiyi
-    name: "淮夷"
-    flag: "淮"
-    color: "#757543"
-    kind: people
-    active: {from: "-1299-01"}
-    sources: ["詩經·魯頌·閟宮", "中國歷史地圖集第一冊·西周時期全圖"]
-  - id: cn.huang-state
-    name: "黃"
-    flag: "黃"
-    color: "#BDAA4C"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["春秋·僖公二年及十二年"]
-  - id: cn.lai-state
-    name: "萊"
-    flag: "萊"
-    color: "#646FA6"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·襄公六年"]
-  - id: cn.qunshu
-    name: "群舒"
-    flag: "舒"
-    color: "#7B727F"
-    kind: people
-    active: {from: "-1299-01"}
-    sources: ["左傳·文公", "左傳·襄公二十五年"]
-  - id: cn.rong-west
-    name: "西戎"
-    flag: "戎"
-    color: "#683C60"
-    kind: people
-    active: {from: "-1299-01"}
-    sources: ["史記·秦本紀"]
   - id: cn.shang-dynasty
-    name: "商"
-    flag: "商"
+    name: 商
+    flag: 商
     color: "#327984"
     kind: court
-    active: {from: "-1599-01"}
-    leaders:
-      - {name: 商湯, from: "-1599-01"}
-      - {name: 盤庚, from: "~-1299-01"}
-      - {name: 武丁, from: "~-1249-01"}
-      - {name: 帝辛（紂）, from: "~-1074-01"}
+    active:
+      from: "~-1599-01"
+    evidence:
+      - record
+      - inscription
+      - archaeology
+    attested: 早商鄭州商城、偃師商城遺存和傳世記載，武丁時期殷墟卜辭提供商王室的當時文字
+    kid: 商在安陽留下許多甲骨文，我們可以讀到商王問天氣、出征和祭祀的記錄。
+    sources:
+      - 史記·殷本紀
+      - 鄭州商城、偃師商城發掘報告
+      - 殷墟甲骨文
     capitals:
-      - {place: cn.yinxu-site, from: "~-1299-01"}
-    evidence: [inscription, archaeology]
-    attested: 殷墟甲骨文（武丁時期起）、安陽殷墟
-    kid: 商朝留下了甲骨文，是目前有當時文字證明的最早朝代。
-    sources: ["史記·殷本紀", "尚書·牧誓", "利簋銘文"]
-  - id: cn.shu-state
-    name: "蜀"
-    flag: "蜀"
-    color: "#B5835A"
-    kind: court
-    active: {from: "-1299-01"}
-    kid: 長江上游的成都平原有古蜀。金沙遺址出土了金器和玉器，讓我們看見當時的手藝。
-    sources: ["成都金沙遺址考古發掘報告", "華陽國志·蜀志"]
-  - id: cn.small-states
-    name: "地方小國"
-    flag: "邑"
-    color: "#DCD2C2"
-    kind: local
-    active: {from: "-1299-01"}
-    sources: ["左傳", "中國歷史地圖集第一冊·西周時期全圖"]
-  - id: cn.tan-state
-    name: "郯"
-    flag: "郯"
-    color: "#9C9B66"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·宣公四年", "左傳·昭公十七年"]
-  - id: cn.tang-state
-    name: "唐（隨北）"
-    flag: "唐"
-    color: "#C8896A"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·定公四年及五年"]
-  - id: cn.xi-state
-    name: "息"
-    flag: "息"
-    color: "#9A7D62"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·莊公十四年"]
-  - id: cn.xu-huai
-    name: "徐國"
-    flag: "徐"
-    color: "#547D95"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·昭公三十年", "史記·吳太伯世家"]
-  - id: cn.xue-state
-    name: "薛"
-    flag: "薛"
-    color: "#4E6AB6"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["春秋·隱公十一年", "中國歷史地圖集第一冊·西周時期全圖"]
-  - id: cn.yong-state
-    name: "庸"
-    flag: "庸"
-    color: "#B5907D"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·文公十六年"]
-  - id: cn.yu-state
-    name: "虞"
-    flag: "虞"
-    color: "#667B68"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·僖公五年"]
-  - id: cn.yue-state
-    name: "越"
-    flag: "越"
-    color: "#4E8E86"
-    kind: court
-    active: {from: "-1299-01"}
-    sources: ["史記·越王句踐世家"]
+      - place: cn.yinxu-site
+        from: "~-1299-01"
   - id: cn.zhou
-    name: "周王室"
-    flag: "周"
+    name: 周
+    flag: 周
     color: "#D8BA40"
     kind: court
-    active: {from: "~-1149-01"}
-    leaders:
-      - {name: 古公亶父, from: "~-1149-01"}
-      - {name: 周文王, from: "~-1099-01"}
-    kid: 周人從關中出發，打敗商。周王把土地交給親族和功臣治理，自己掌管王都附近的地方。
-    sources: ["史記·周本紀", "史記·十二諸侯年表", "夏商周斷代工程報告"]
-  - id: cn.zhoulai-state
-    name: "州來"
-    flag: "州"
-    color: "#82824A"
+    active:
+      from: "~-1149-01"
+    evidence:
+      - record
+      - inscription
+      - archaeology
+    attested: 《詩經·大雅·緜》《史記·周本紀》追述遷岐，周原商周之際遺存及早周甲骨提供在地證據
+    kid: 古書說，周人搬到岐山下，在那裡慢慢發展，後來到豐邑建新據點。
+    sources:
+      - 詩經·大雅·緜、文王有聲
+      - 史記·周本紀
+      - 周原考古隊《周原甲骨文》
+    capitals:
+      - place: cn.zhouyuan-site
+        from: "~-1149-01"
+      - place: cn.fenghao
+        from: "~-1054-01"
+  - id: cn.tufang
+    name: 土方
+    flag: 土
+    color: "#986C43"
+    kind: people
+    active:
+      from: "~-1249-01"
+    evidence:
+      - inscription
+    attested: 武丁時期甲骨文，《合集》6057正等
+    kid: 甲骨留下土方和商人打交道的記錄。土方住在哪裡，還有不同看法。
+    sources:
+      - 甲骨文合集·6057正
+      - 李發〈有關商與𢀛方關係的甲骨刻辭之整理與研究〉
+  - id: cn.gongfang
+    name: 𢀛方
+    flag: 𢀛
+    color: "#8F638D"
+    kind: people
+    active:
+      from: "~-1249-01"
+    evidence:
+      - inscription
+    attested: 武丁時期甲骨文，《合集》6057正等，個別組別和戰事次序仍有歧說
+    kid: 甲骨上多次出現𢀛方的名字，這個字的讀音也還在研究。
+    sources:
+      - 甲骨文合集·6057正
+      - 李發〈有關商與𢀛方關係的甲骨刻辭之整理與研究〉
+  - id: cn.qiangfang
+    name: 羌方
+    flag: 羌
+    color: "#A67452"
+    kind: people
+    active:
+      from: "~-1249-01"
+    evidence:
+      - inscription
+    attested: 武丁時期殷墟卜辭的「羌」及相關方國用例，如《合集》6480
+    kid: 商王的甲骨提到「羌」，有些記錄和出征有關。
+    sources:
+      - 甲骨文合集·6480
+      - 陳夢家《殷虛卜辭綜述》
+  - id: cn.hufang
+    name: 虎方
+    flag: 虎
+    color: "#986539"
+    kind: people
+    active:
+      from: "~-1249-01"
+    evidence:
+      - inscription
+    attested: 武丁時期殷墟卜辭，如《合集》6669所見的虎方用例
+    kid: 虎方的名字出現在甲骨上。研究者還在找它的地點。
+    sources:
+      - 甲骨文合集·6669
+      - 江柏毅〈甲骨文的「虎」字與瀕危的華南虎〉
+  - id: cn.guifang
+    name: 鬼方
+    flag: 鬼
+    color: "#83725E"
+    kind: people
+    active:
+      from: "~-1204-01"
+    evidence:
+      - record
+    attested: 《周易·既濟》《未濟》記高宗伐鬼方，明確寫出「鬼方」的同時銘文見後來的西周小盂鼎
+    kid: 後來的古書提到鬼方。鬼方在商代的地點和叫法還有疑問。
+    sources:
+      - 周易·既濟、未濟
+      - 小盂鼎銘文
+      - 羅琨〈「高宗伐鬼方」史蹟考辨〉
+  - id: cn.zhaofang
+    name: 召方
+    flag: 召
+    color: "#5E6C8D"
+    kind: people
+    active:
+      from: "~-1099-01"
+    evidence:
+      - inscription
+    attested: 殷墟晚商卜辭可見召方，最早王世待考
+    kid: 商王的甲骨上有出征召方的記錄。
+    sources:
+      - 連劭名〈商代的召方〉
+  - id: cn.renfang
+    name: 人方（夷方）
+    flag: 人
+    color: "#9C8061"
+    kind: people
+    active:
+      from: "~-1099-01"
+    evidence:
+      - inscription
+    attested: 晚商黃組征人方卜辭、小臣艅犀尊，部分材料的帝乙或帝辛分期有異說
+    kid: 商末有許多記錄說到人方，也有人把這個名字讀作夷方。
+    sources:
+      - 殷墟甲骨文·黃組征人方卜辭
+      - 小臣艅犀尊銘文
+  - id: cn.guzhu-state
+    name: 孤竹
+    flag: 竹
+    color: '#9A5C7D'
     kind: court
-    active: {from: "-1299-01"}
-    sources: ["左傳·昭公十三年", "左傳·哀公二年"]
+    active: {from: ~-1089-01}
+    evidence: [inscription, record, archaeology]
+    attested: 遼寧喀左北洞出土帶「孤竹」銘的商末周初青銅器，另見《史記·伯夷列傳》
+    kid: 古書說，燕山以南、遼西附近有個叫孤竹的勢力。這一帶出土的青銅器也留下它的名字。
+    sources: [喀左北洞青銅器窖藏發掘資料, 遼寧省博物館《遼寧省博物館藏金石文字集萃》, 史記·伯夷列傳]

@@ -1,237 +1,283 @@
-# 固定城邑格依事件重播據點控制。周初分封與史料稀疏地帶按約略斷面著色。
-status: draft
+# 固定城邑格依事件重播。西周起點承接商末，依後續文獻或考古材料補入可定位的勢力。
 changes:
-  # 克商前的開場斷面
-  - {t: "-1045-01", unit: xizhou.xichui, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.mianzhu-qin, owner: cn.rong-west, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.chencang, owner: cn.zhou, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.qi, owner: cn.zhou, note: 周人舊都區，早期有效控制範圍不詳}
-  - {t: "-1045-01", unit: xizhou.quanqiu, owner: cn.zhou, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.du, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.shaoliang, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.beizheng, owner: cn.zhou, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.fenghao, owner: cn.zhou, note: 周王已東遷，西周舊都周人殘留勢力以周色示意}
-  - {t: "-1045-01", unit: xizhou.tang-jin, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.quwo, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.xiayang, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.dayang, owner: cn.yu-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.geng, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.wei-ruicheng, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.pingyang-jin, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.yangshe, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.huo, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.liulihe, owner: null, note: 城邑或墓地確見於周代，克商前的控制者缺少可據記載}
-  - {t: "-1045-01", unit: xizhou.jicheng, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.guzhu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.xingtai, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.zhaoge, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.wen, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.yuanshi, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.chengzhou, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.gong, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.chenggao, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.sanmenxia, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.yewang, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.jing-zheng, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.xianyu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.lucheng, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.xu, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.shangcai, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.xincai, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.chen, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.suiyang, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.taoqiu, owner: cn.shang-dynasty, note: 商末中原城邑核心或周邊，控制程度以城邑格概示}
-  - {t: "-1045-01", unit: xizhou.linzi, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.lai, owner: cn.lai-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.jitai, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.ju, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.xiang, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.qufu, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.fei-lu, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.xu-shandong, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.luqi, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.gaotang, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.zhuying, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.teng, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.xue, owner: cn.xue-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.tancheng, owner: cn.tan-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.zoucheng, owner: cn.dongyi, note: 海岱在地族群示意，各邑歸屬及周初易手確年未詳}
-  - {t: "-1045-01", unit: xizhou.xu-si, owner: cn.xu-huai, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.zhongli, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.zhoulai, owner: cn.zhoulai-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.chao, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.liu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.meili, owner: cn.baiyue, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.huiji, owner: cn.yue-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.xiong, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.deng, owner: cn.deng-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.sui, owner: null, note: 城邑或墓地確見於周代，克商前的控制者缺少可據記載}
-  - {t: "-1045-01", unit: xizhou.tang-chu, owner: cn.tang-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.shen, owner: null, note: 城邑或墓地確見於周代，克商前的控制者缺少可據記載}
-  - {t: "-1045-01", unit: xizhou.lv-nanyang, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.huang, owner: cn.huang-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.xi-xiguo, owner: cn.xi-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.qunshu, owner: cn.qunshu, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.ruo, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.zhonglu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.yun-chu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.luo-chu, owner: cn.small-states, note: 取在地舊邑或聚落示意，具體控制者待考}
-  - {t: "-1045-01", unit: xizhou.shangyong, owner: cn.yong-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.jiangzhou, owner: cn.ba-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.dujiangyan, owner: cn.shu-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.chengdu, owner: cn.shu-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.langzhong, owner: cn.ba-state, note: 依所在城邑或遺址周邊示意，克商前的界線未詳}
-  - {t: "-1045-01", unit: xizhou.yinxu-zhanghan, owner: cn.shang-dynasty, note: 商都殷墟}
-  - {t: "-1045-01", unit: xizhou.muye, owner: cn.shang-dynasty, note: 《尚書·牧誓》牧野，取戰場周圍舊聚落示意}
-  - {t: "-1045-01", unit: xizhou.xincun-wei, owner: cn.shang-dynasty, note: 衛墓地所在聚落，本格借殷畿北部示意開場}
-  - {t: "-1045-01", unit: xizhou.guan-xizhou, owner: cn.shang-dynasty, note: 《史記·管蔡世家》管叔所封的一帶}
-  - {t: "-1045-01", unit: xizhou.yan-qufu, owner: cn.dongyi, note: 《尚書·多方》奄地，取曲阜附近代表點}
-  - {t: "-1045-01", unit: xizhou.qin-qingshui, owner: cn.rong-west, note: 《史記·秦本紀》非子始邑於秦，開場以關隴在地勢力近似}
-  - {t: "-1045-01", unit: xizhou.bin-xizhou, owner: cn.zhou, note: 《詩經·大雅·公劉》傳述周人舊居}
-  - {t: "-1045-01", unit: xizhou.mi-lingtai, owner: cn.small-states, note: 《史記·周本紀》所記密國與西周西境舊邑}
-  - {t: "-1045-01", unit: xizhou.xiguo-baoji, owner: cn.zhou, note: 寶雞西周早期墓地與西虢故地}
-  - {t: "-1045-01", unit: xizhou.yu-ruicheng, owner: cn.small-states, note: 取芮的傳統地望，早晚芮國地望有歧說}
-  - {t: "-1045-01", unit: xizhou.ying-pingdingshan, owner: cn.shang-dynasty, note: 應國墓地所在位置，開場按商末中原南緣近似}
-  - {t: "-1045-01", unit: xizhou.zheng-kan, owner: cn.small-states, note: 《國語·鄭語》鄶國故地，早期控制未詳}
-  - {t: "-1045-01", unit: xizhou.ji-wen, owner: cn.shang-dynasty, note: 祭國地望取鄭州祭城一帶}
-  - {t: "-1045-01", unit: xizhou.fan-huixian, owner: cn.shang-dynasty, note: 《左傳·僖公二十四年》列凡為周公之胤，取輝縣地望}
-  - {t: "-1045-01", unit: xizhou.gong-huixian, owner: cn.shang-dynasty, note: 《竹書紀年》共伯和舊地傳說，取輝縣共城地望}
-  - {t: "-1045-01", unit: xizhou.zhai-lucheng, owner: cn.small-states, note: 上黨黎或潞的比定有異說，始末採地方舊邑概示}
-  - {t: "-1045-01", unit: xizhou.e-yangzishan, owner: null, note: 噩侯墓地周邊，創封前權屬未詳}
-  - {t: "-1045-01", unit: xizhou.changzikou, owner: cn.shang-dynasty, note: 鹿邑長子口墓的商周之際地層，起點以商文化近似}
-  - {t: "-1045-01", unit: xizhou.bo-luyi, owner: cn.dongyi, note: 《左傳·昭公二十年》蒲姑氏故地取山東北部地望}
-  - {t: "-1045-01", unit: xizhou.yanyi-hengbei, owner: null, note: 倗國墓地，西周早期以前歸屬未知}
-  - {t: "-1045-01", unit: xizhou.yi-dantu, owner: cn.baiyue, note: 宜侯夨簋出土地周邊，宜的封地及後續沿革待考}
-  - {t: "-1045-01", unit: xizhou.zao-zhaocheng, owner: cn.small-states, note: 《史記·趙世家》趙城地望，先後由小邑色概示}
-  - {t: "-1045-01", unit: xizhou.jiang-huaibin, owner: cn.small-states, note: 《左傳·僖公二十四年》周公之胤蔣國取淮濱地望}
-  - {t: "-1045-01", unit: xizhou.liao-gushi, owner: cn.small-states, note: 固始一帶的古蓼國，精確位置未明}
-  - {t: "-1045-01", unit: xizhou.hu-tongbai, owner: cn.small-states, note: 潁淮間地方胡國的傳統地望}
-  - {t: "-1045-01", unit: xizhou.jia-xiangfen, owner: cn.small-states, note: "《左傳·僖公二十四年》，賈國早段地望取襄汾古城附近"}
-  - {t: "-1045-01", unit: xizhou.han-hejin, owner: cn.small-states, note: 西周韓邑取汾水下游河津地望，與《韓奕》韓國有異說}
-  - {t: "-1045-01", unit: xizhou.luo-sheng, owner: null, note: 元氏西周遺存，開場權屬未詳}
-  - {t: "-1045-01", unit: xizhou.juqiao, owner: cn.shang-dynasty, note: 《史記·周本紀》鉅橋倉地望，取河北南部說}
-  - {t: "-1045-01", unit: xizhou.ju-wuxi, owner: cn.baiyue, note: 《史記·吳太伯世家》句吳，取太湖東岸吳人聚落}
-  - {t: "-1045-01", unit: xizhou.yancun-qi, owner: cn.dongyi, note: 譚圖所標逄及其附近海岱聚落}
-  - {t: "-1045-01", unit: xizhou.ji-qufu, owner: cn.dongyi, note: 譚圖所標郕，開場以海岱在地勢力近似}
-  - {t: "-1045-01", unit: xizhou.zhong-li-jingshan, owner: cn.huaiyi, note: 宿遷鍾吾傳統地望，借淮泗地方聚落示意}
-  - {t: "-1045-01", unit: xizhou.ge-ningling, owner: cn.small-states, note: 《孟子·滕文公下》葛地，取寧陵傳統地望}
-  - {t: "-1045-01", unit: xizhou.ji-shangqiu, owner: cn.small-states, note: 《史記·陳杞世家》杞封地，取河南杞縣說}
-  - {t: "-1045-01", unit: xizhou.zeng-suizhou, owner: null, note: 葉家山曾侯墓地，立國以前的控制者缺少可據記載}
-  - {t: "-1045-01", unit: xizhou.song-liangshan, owner: cn.small-states, note: 梁帶村芮國墓地主要反映西周晚期至春秋早期}
-  - {t: "-1045-01", unit: xizhou.zhangjiapo, owner: cn.zhou, note: 豐鎬都邑的一部分，取張家坡井叔家族墓地一帶}
-  - {t: "-1045-01", unit: xizhou.xiao-zhongguo, owner: cn.zhou, note: 《史記·周本紀》文王伐崇後營豐，西周開場取豐南周人舊地}
-  - {t: "-1045-01", unit: xizhou.liya-qin, owner: cn.rong-west, note: 李崖所見秦文化遺存屬較晚斷面，起點借西戎色示意}
-  - {t: "-1045-01", unit: xizhou.mao-nanyang, owner: null, note: 《詩經·大雅·崧高》申伯所居謝地，早期勢力未詳}
-  - {t: "-1045-01", unit: xizhou.yanzhen, owner: cn.small-states, note: 取隨棗走廊厲國傳統地望}
-  - {t: "-1045-01", unit: xizhou.quan-jingmen, owner: cn.small-states, note: 《左傳·莊公十八年》追記楚武王克權，西周按舊邑概示}
-  - {t: "-1045-01", unit: xizhou.peng-jianghan, owner: cn.small-states, note: 依譚圖及《尚書·牧誓》取彭地假說}
-  - {t: "-1045-01", unit: xizhou.sanxingdui, owner: cn.shu-state, note: 三星堆文化與金沙文化在成都平原的演進}
-  - {t: "-1045-01", unit: xizhou.nan-zheng-xizhou, owner: cn.small-states, note: 漢中盆地西周聚落，採南鄭舊地作中心}
-  - {t: "-1045-01", unit: xizhou.yaoheyuan, owner: cn.small-states, note: 寧夏彭陽姚河塬考古證實有西周早期城址，舊名待考}
-  - {t: "-1045-01", unit: xizhou.changchun-fuping, owner: cn.zhou, note: 富平長春遺址有西周聚落及貴族墓地，按王畿北緣示意}
+  # 武王伐商前的接縫快照。
+  - {t: "~-1045-01", unit: xizhou.xichui, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.mianzhu-qin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chencang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.qi, owner: cn.zhou, note: "《詩·緜》記周人遷岐，周原先周建築及商周之際遺存可定位活動核心。周原甲骨不能單獨定遷徙年。"}
+  - {t: "~-1045-01", unit: xizhou.quanqiu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.du, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.shaoliang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.beizheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.fenghao, owner: cn.zhou, note: "《詩·文王有聲》《史記·周本紀》及豐鎬遺址支持在灃河兩岸的活動，營建年取約前1055年。"}
+  - {t: "~-1045-01", unit: xizhou.tang-jin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.quwo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xiayang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.dayang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.geng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.wei-ruicheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.pingyang-jin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yangshe, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.huo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.liulihe, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.jicheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.guzhu, owner: cn.guzhu-state, note: "遼西喀左北洞出有「孤竹」銘器，傳世文獻將孤竹繫於商周之際。以灤河谷一格表示相鄰的冀東活動區，確址及起年未詳。"}
+  - {t: "~-1045-01", unit: xizhou.xingtai, owner: cn.shang-dynasty, note: "邢臺周家莊出土晚商貴族墓，配合葛家莊一帶商代聚落及其與冀南商系遺存的關係，取商北部據點示意，器物本身不能定出政治界線。"}
+  - {t: "~-1045-01", unit: xizhou.zhaoge, owner: cn.shang-dynasty, note: "《尚書·酒誥》反映殷民與妹邦，《史記·衛康叔世家》繫朝歌一帶殷墟於克商後封衛。此格為商末殷畿的文獻地望示意，都邑名稱與精確範圍另有異說。"}
+  - {t: "~-1045-01", unit: xizhou.wen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yuanshi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chengzhou, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.gong, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chenggao, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.sanmenxia, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yewang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.jing-zheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xianyu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.lucheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.shangcai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xincai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.suiyang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.taoqiu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.linzi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.lai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.jitai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ju, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xiang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.qufu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.fei-lu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xu-shandong, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.luqi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.gaotang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhuying, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.teng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xue, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.tancheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zoucheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xu-si, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhongli, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhoulai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chao, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.liu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.meili, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.huiji, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xiong, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.deng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.sui, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.tang-chu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.shen, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.lv-nanyang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.huang, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xi-xiguo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.qunshu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ruo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhonglu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yun-chu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.luo-chu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.shangyong, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.jiangzhou, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.dujiangyan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.chengdu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.langzhong, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yinxu-zhanghan, owner: cn.shang-dynasty, note: "《尚書·盤庚》《史記·殷本紀》與安陽考古，取洹河沿岸商都核心一格。早期城址與遷殷對應有歧說。"}
+  - {t: "~-1045-01", unit: xizhou.muye, owner: cn.shang-dynasty, note: "《尚書·牧誓》《史記·周本紀》所見牧野在殷都南面。以傳統地望代表戰前的商核心南緣。"}
+  - {t: "~-1045-01", unit: xizhou.xincun-wei, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.guan-xizhou, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yan-qufu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.qin-qingshui, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.bin-xizhou, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.mi-lingtai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xiguo-baoji, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yu-ruicheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ying-pingdingshan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zheng-kan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ji-wen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.fan-huixian, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.gong-huixian, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhai-lucheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.e-yangzishan, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.changzikou, owner: null, note: "鹿邑長子口墓通常定為西周初，商式器物不足以單獨確認本格的商代政治歸屬"}
+  - {t: "~-1045-01", unit: xizhou.bo-luyi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yanyi-hengbei, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.yi-dantu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zao-zhaocheng, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.jiang-huaibin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.liao-gushi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.hu-tongbai, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.jia-xiangfen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.han-hejin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.luo-sheng, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.juqiao, owner: cn.shang-dynasty, note: "《史記·周本紀》載克商後發鉅橋粟，取淇水一帶所傳商末糧倉代表格，確址未定。"}
+  - {t: "~-1045-01", unit: xizhou.ju-wuxi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yancun-qi, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ji-qufu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhong-li-jingshan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ge-ningling, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.ji-shangqiu, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zeng-suizhou, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.song-liangshan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.zhangjiapo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.xiao-zhongguo, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.liya-qin, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.mao-nanyang, owner: null, note: "克商前歸屬待考"}
+  - {t: "~-1045-01", unit: xizhou.yanzhen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.quan-jingmen, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.peng-jianghan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.sanxingdui, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.nan-zheng-xizhou, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.yaoheyuan, owner: null, note: "缺乏可直接繫於商末本格的證據"}
+  - {t: "~-1045-01", unit: xizhou.changchun-fuping, owner: null, note: "缺乏可直接繫於商末本格的證據"}
 
-  # 克商、東征與周初分封後的變化
-  - {t: "~-1045-02", unit: xizhou.yinxu-zhanghan, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: 武王存殷祀，殷畿局部以武庚控制概示}
-  - {t: "~-1045-02", unit: xizhou.muye, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: 武王存殷祀，殷畿局部以武庚控制概示}
-  - {t: "~-1045-02", unit: xizhou.zhaoge, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: 武王存殷祀，殷畿局部以武庚控制概示}
-  - {t: "~-1045-02", unit: xizhou.xincun-wei, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: 武王存殷祀，殷畿局部以武庚控制概示}
-  - {t: "~-1045-02", unit: xizhou.xingtai, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.wen, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.yuanshi, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.chengzhou, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.gong, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.chenggao, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.yewang, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.jing-zheng, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.xu, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.shangcai, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.chen, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.suiyang, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.taoqiu, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.ying-pingdingshan, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.ji-wen, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.fan-huixian, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.gong-huixian, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.changzikou, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.juqiao, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1045-02", unit: xizhou.guan-xizhou, owner: cn.zhou, event: cn.-1045-muye, note: 克商後中原核心及周邊的政治格局轉入周，地方實控採概略斷面}
-  - {t: "~-1044-01", unit: xizhou.chen, owner: cn.chen-state, event: cn.-1044-feng-chen, note: 傳世文獻繫封陳於武王克商後，年與控制範圍概示}
-  - {t: "~-1044-01", unit: xizhou.linzi, owner: cn.qi-warring, event: cn.-1044-feng-qi, note: 太公受封營丘，臨淄取通行地望}
-  - {t: "~-1044-01", unit: xizhou.taoqiu, owner: cn.cao-state, event: cn.-1044-feng-cao, note: 曹叔振鐸受封曹，以陶丘地望示意}
-  - {t: "~-1041-01", unit: xizhou.guan-xizhou, owner: cn.wugeng-alliance, event: cn.-1041-san-jian, note: 三監叛亂之初，分色表示管、蔡及武庚聯合據點}
-  - {t: "~-1041-01", unit: xizhou.shangcai, owner: cn.wugeng-alliance, event: cn.-1041-san-jian, note: 三監叛亂之初，分色表示管、蔡及武庚聯合據點}
-  - {t: "~-1039-01", unit: xizhou.yan-qufu, owner: cn.zhou, event: cn.-1040-dongzheng, note: 奄地在東征後以周色作短期過渡}
-  - {t: "~-1039-01", unit: xizhou.yinxu-zhanghan, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1039-01", unit: xizhou.muye, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1039-01", unit: xizhou.zhaoge, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1039-01", unit: xizhou.xincun-wei, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1039-01", unit: xizhou.guan-xizhou, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1039-01", unit: xizhou.shangcai, owner: cn.zhou, event: cn.-1040-dongzheng, note: 周公東征告一段落，武庚勢力的城邑歸周}
-  - {t: "~-1038-01", unit: xizhou.zhaoge, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: 衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意}
-  - {t: "~-1038-01", unit: xizhou.xincun-wei, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: 衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意}
-  - {t: "~-1038-01", unit: xizhou.yinxu-zhanghan, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: 衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意}
-  - {t: "~-1038-01", unit: xizhou.muye, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: 衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意}
-  - {t: "~-1038-01", unit: xizhou.juqiao, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: 衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意}
-  - {t: "~-1038-01", unit: xizhou.suiyang, owner: cn.song-state, event: cn.-1038-feng-song, note: 商丘封微子，鹿邑商周遺存取宋南側約色}
-  - {t: "~-1038-01", unit: xizhou.changzikou, owner: cn.song-state, event: cn.-1038-feng-song, note: 商丘封微子，鹿邑商周遺存取宋南側約色}
-  - {t: "~-1038-01", unit: xizhou.qufu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: 取曲阜和周邊早期魯人活動示意封魯}
-  - {t: "~-1038-01", unit: xizhou.yan-qufu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: 取曲阜和周邊早期魯人活動示意封魯}
-  - {t: "~-1038-01", unit: xizhou.fei-lu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: 取曲阜和周邊早期魯人活動示意封魯}
-  - {t: "~-1038-01", unit: xizhou.liulihe, owner: cn.yan-warring, event: cn.-1038-feng-yan, note: 以琉璃河城址與出土銘文定位克封於燕}
-  - {t: "~-1038-01", unit: xizhou.xu, owner: cn.xu-state, note: 早期許地分封的年代未詳，取周初斷面}
-  - {t: "~-1037-01", unit: xizhou.tang-jin, owner: cn.jin-state, event: cn.-1037-feng-tang, note: 唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心}
-  - {t: "~-1037-01", unit: xizhou.quwo, owner: cn.jin-state, event: cn.-1037-feng-tang, note: 唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心}
-  - {t: "~-1037-01", unit: xizhou.pingyang-jin, owner: cn.jin-state, event: cn.-1037-feng-tang, note: 唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心}
-  - {t: "~-1037-01", unit: xizhou.xingtai, owner: cn.xing-state, note: 早周邢國依邢臺西周遺存示意}
-  - {t: "~-1037-01", unit: xizhou.chenggao, owner: cn.guo-east, note: 東虢地望取制邑；封國與實控年均未詳}
-  - {t: "~-1037-01", unit: xizhou.jing-zheng, owner: cn.guo-east, note: 東虢地望取制邑；封國與實控年均未詳}
-  - {t: "~-1037-01", unit: xizhou.wen, owner: cn.wen-state, note: 蘇氏封地溫，受封年月待考}
-  - {t: "~-1037-01", unit: xizhou.ying-pingdingshan, owner: cn.small-states, note: 應國墓地代表周初封國；目前用地方小國色}
-  - {t: "~-1037-01", unit: xizhou.xiguo-baoji, owner: cn.guo-state, note: 以寶雞墓地代表西虢，始封日期待考}
-  - {t: "~-1037-01", unit: xizhou.yanyi-hengbei, owner: cn.small-states, note: 以倗國墓地周邊代表在地封邑，確年未詳}
-  - {t: "~-1037-01", unit: xizhou.ji-wen, owner: cn.small-states, note: 祭與凡為周系舊邑，據地望取周初地方斷面}
-  - {t: "~-1037-01", unit: xizhou.fan-huixian, owner: cn.small-states, note: 祭與凡為周系舊邑，據地望取周初地方斷面}
-  - {t: "~-1037-01", unit: xizhou.ji-qufu, owner: cn.small-states, note: 汶水地區郕為周系封國，精確始封年月未載}
-  - {t: "~-1037-01", unit: xizhou.yaoheyuan, owner: cn.zhou, note: 西周早期封國都邑性城址，以周系色示意；封君與疆域未明}
-  - {t: "~-1036-01", unit: xizhou.xiong, owner: cn.chu-warring, event: cn.-1036-feng-chu, note: 楚先君熊繹受封於楚蠻，丹陽地望與年份均為推估}
-  - {t: "~-1036-01", unit: xizhou.sui, owner: cn.sui-state, event: cn.-1036-feng-zeng, note: 葉家山墓葬支持西周早期已見曾，確切始封年代未定}
-  - {t: "~-1036-01", unit: xizhou.zeng-suizhou, owner: cn.sui-state, event: cn.-1036-feng-zeng, note: 葉家山墓葬支持西周早期已見曾，確切始封年代未定}
-  - {t: "~-1036-01", unit: xizhou.e-yangzishan, owner: cn.e-hou, note: 以西周早期噩侯墓地代表噩國據點}
-  - {t: "~-1036-01", unit: xizhou.luo-sheng, owner: cn.small-states, note: 元氏西周青銅器與遺存區，城邑歸屬難考}
-  - {t: "~-1034-01", unit: xizhou.shangcai, owner: cn.cai-state, event: cn.-1034-caishu-descendant, note: 蔡叔死後其子胡受封蔡，回封年代為約段}
+  # 西周各時期：克商、東征與分封，再依銘文、文獻或考古補上據點。
+  - {t: "~-1045-02", unit: xizhou.yinxu-zhanghan, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: "武王存殷祀，殷畿局部以武庚控制概示"}
+  - {t: "~-1045-02", unit: xizhou.muye, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: "武王存殷祀，殷畿局部以武庚控制概示"}
+  - {t: "~-1045-02", unit: xizhou.zhaoge, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: "武王存殷祀，殷畿局部以武庚控制概示"}
+  - {t: "~-1045-02", unit: xizhou.xincun-wei, owner: cn.wugeng-alliance, event: cn.-1045-muye, note: "武王存殷祀，殷畿局部以武庚控制概示"}
+  - {t: "~-1045-02", unit: xizhou.xingtai, owner: cn.zhou, event: cn.-1045-muye, note: "邢臺晚商貴族墓及周初邢侯材料提供商周交替的地方線索，克商後短期取周系過渡，實控時點待考。"}
+  - {t: "~-1045-02", unit: xizhou.shangcai, owner: cn.zhou, event: cn.-1045-muye, note: "據《史記·管蔡世家》克商後封蔡叔，先以周朝據點概示。"}
+  - {t: "~-1045-02", unit: xizhou.juqiao, owner: cn.zhou, event: cn.-1045-muye, note: "《史記·周本紀》載武王克商後發鉅橋糧倉，僅以殷畿內的代表格表示剛易手。"}
+  - {t: "~-1045-02", unit: xizhou.guan-xizhou, owner: cn.zhou, event: cn.-1045-muye, note: "據《史記·管蔡世家》克商後以管叔監殷，先以周朝據點概示。"}
+  - {t: "~-1044-01", unit: xizhou.chen, owner: cn.chen-state, event: cn.-1044-feng-chen, note: "傳世文獻繫封陳於武王克商後，年與控制範圍概示"}
+  - {t: "~-1044-01", unit: xizhou.linzi, owner: cn.qi-warring, event: cn.-1044-feng-qi, note: "太公受封營丘，臨淄取通行地望"}
+  - {t: "~-1044-01", unit: xizhou.taoqiu, owner: cn.cao-state, event: cn.-1044-feng-cao, note: "曹叔振鐸受封曹，以陶丘地望示意"}
+  - {t: "~-1043-01", unit: xizhou.lai, owner: cn.lai-state, event: cn.-1043-qi-lai, note: "《史記·齊太公世家》追述萊與齊爭營丘。取膠東萊國傳統地望作區域代表，萊都及確年待考。"}
+  - {t: "~-1041-01", unit: xizhou.guan-xizhou, owner: cn.wugeng-alliance, event: cn.-1041-san-jian, note: "三監叛亂之初，分色表示管、蔡及武庚聯合據點"}
+  - {t: "~-1041-01", unit: xizhou.shangcai, owner: cn.wugeng-alliance, event: cn.-1041-san-jian, note: "三監叛亂之初，分色表示管、蔡及武庚聯合據點"}
+  - {t: "~-1041-01", unit: xizhou.yan-qufu, owner: cn.yan-east, event: cn.-1041-san-jian, note: "清華簡《繫年》及《尚書·多方》的周初征奄記錄，依曲阜傳統地望定位。約年為東征前的敘事位置。"}
+  - {t: "~-1039-01", unit: xizhou.yan-qufu, owner: cn.zhou, event: cn.-1040-dongzheng, note: "奄地在東征後以周色作短期過渡"}
+  - {t: "~-1039-01", unit: xizhou.yinxu-zhanghan, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1039-01", unit: xizhou.muye, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1039-01", unit: xizhou.zhaoge, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1039-01", unit: xizhou.xincun-wei, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1039-01", unit: xizhou.guan-xizhou, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1039-01", unit: xizhou.shangcai, owner: cn.zhou, event: cn.-1040-dongzheng, note: "周公東征告一段落，武庚勢力的城邑歸周"}
+  - {t: "~-1038-01", unit: xizhou.zhaoge, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: "衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意"}
+  - {t: "~-1038-01", unit: xizhou.xincun-wei, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: "衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意"}
+  - {t: "~-1038-01", unit: xizhou.yinxu-zhanghan, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: "衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意"}
+  - {t: "~-1038-01", unit: xizhou.muye, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: "衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意"}
+  - {t: "~-1038-01", unit: xizhou.juqiao, owner: cn.wei-minor, event: cn.-1038-feng-wei, note: "衛在殷墟周圍立足，疆界依聚落分布和春秋起點示意"}
+  - {t: "~-1038-01", unit: xizhou.suiyang, owner: cn.song-state, event: cn.-1038-feng-song, note: "商丘封微子，鹿邑商周遺存取宋南側約色"}
+  - {t: "~-1038-01", unit: xizhou.changzikou, owner: cn.song-state, event: cn.-1038-feng-song, note: "商丘封微子，鹿邑商周遺存取宋南側約色"}
+  - {t: "~-1038-01", unit: xizhou.qufu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: "取曲阜和周邊早期魯人活動示意封魯"}
+  - {t: "~-1038-01", unit: xizhou.yan-qufu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: "取曲阜和周邊早期魯人活動示意封魯"}
+  - {t: "~-1038-01", unit: xizhou.fei-lu, owner: cn.lu-state, event: cn.-1038-feng-lu, note: "取曲阜和周邊早期魯人活動示意封魯"}
+  - {t: "~-1038-01", unit: xizhou.liulihe, owner: cn.yan-warring, event: cn.-1038-feng-yan, note: "以琉璃河城址與出土銘文定位克封於燕"}
+  - {t: "~-1038-01", unit: xizhou.xu, owner: cn.xu-state, note: "《詩·魯頌·閟宮》以許為周之支輔，《左傳·隱公十一年》記許為太嶽後。始封年月未詳，以周初推估，許都有不同地望討論。"}
+  - {t: "~-1037-01", unit: xizhou.tang-jin, owner: cn.jin-state, event: cn.-1037-feng-tang, note: "唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心"}
+  - {t: "~-1037-01", unit: xizhou.quwo, owner: cn.jin-state, event: cn.-1037-feng-tang, note: "唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心"}
+  - {t: "~-1037-01", unit: xizhou.pingyang-jin, owner: cn.jin-state, event: cn.-1037-feng-tang, note: "唐叔虞封唐，取晉南遺址群示意最早的唐、晉核心"}
+  - {t: "~-1037-01", unit: xizhou.xingtai, owner: cn.xing-state, note: "早周邢國依邢臺西周遺存示意"}
+  - {t: "~-1037-01", unit: xizhou.chenggao, owner: cn.guo-east, note: "東虢地望取制邑；封國與實控年均未詳"}
+  - {t: "~-1037-01", unit: xizhou.jing-zheng, owner: cn.guo-east, note: "東虢地望取制邑；封國與實控年均未詳"}
+  - {t: "~-1037-01", unit: xizhou.wen, owner: cn.wen-state, note: "蘇氏封地溫，受封年月待考"}
+  - {t: "~-1037-01", unit: xizhou.xiguo-baoji, owner: cn.guo-state, note: "以寶雞墓地代表西虢，始封日期待考"}
+  - {t: "~-1037-01", unit: xizhou.yaoheyuan, owner: cn.zhou, note: "姚河塬城址出土西周甲骨、鑄銅作坊與高等級墓葬，作西周早期周系據點代表；封國及君名待考。"}
+  - {t: "~-1036-01", unit: xizhou.xiong, owner: cn.chu-warring, event: cn.-1036-feng-chu, note: "楚先君熊繹受封於楚蠻，丹陽地望與年份均為推估"}
+  - {t: "~-1036-01", unit: xizhou.sui, owner: cn.sui-state, event: cn.-1036-feng-zeng, note: "葉家山墓葬支持西周早期已見曾，確切始封年代未定"}
+  - {t: "~-1036-01", unit: xizhou.zeng-suizhou, owner: cn.sui-state, event: cn.-1036-feng-zeng, note: "葉家山墓葬支持西周早期已見曾，確切始封年代未定"}
+  - {t: "~-1036-01", unit: xizhou.e-yangzishan, owner: cn.e-hou, note: "以西周早期噩侯墓地代表噩國據點"}
+  - {t: "~-1035-01", unit: xizhou.chengzhou, owner: cn.zhou, event: cn.-1035-luoyi, note: "據《尚書·洛誥》及何尊銘文，取周初成周營建事件的約年。"}
+  - {t: "~-1034-01", unit: xizhou.shangcai, owner: cn.cai-state, event: cn.-1034-caishu-descendant, note: "蔡叔死後其子胡受封蔡，回封年代為約段"}
+  - {t: "~-1006-01", unit: xizhou.yi-dantu, owner: cn.yi-hou, event: cn.-1006-yi-grant, note: "宜侯夨簋銘載周王改封虞侯夨於宜。據丹徒煙墩山出土地作代表點，地望及成、康王等繫年有異說。"}
+  - {t: "~-999-01", unit: xizhou.ying-pingdingshan, owner: cn.ying-zhou, note: "平頂山應國墓地的應侯見於周代銘器與墓葬。採西周早期代表年，始封確年未詳。"}
+  - {t: "~-949-01", unit: xizhou.yanyi-hengbei, owner: cn.peng-hengbei, note: "絳縣橫水倗國墓地見倗伯銘文，取西周中期代表年，墓葬年代與始封年有別。"}
+  - {t: "~-949-01", unit: xizhou.meili, owner: cn.wu-state, note: "《史記·吳太伯世家》把吳的封建傳統追溯到周初，太湖聚落提供區域背景。梅里的早期歸屬、句吳中心及進展年份均待考"}
+  - {t: "~-949-01", unit: xizhou.ju-wuxi, owner: cn.wu-state, note: "太湖地區吳的發展以傳世記載和聚落近似，梅里都址未定"}
+  - {t: "~-949-01", unit: xizhou.zhangjiapo, owner: cn.zhou, note: "豐西張家坡西周墓地與井叔家族銘文顯示宗周附近的活動，以西周中期約年顯示。"}
+  - {t: "~-929-01", unit: xizhou.mi-lingtai, owner: cn.mi-state, note: "《國語·周語上》《史記·周本紀》追述共王與密康公，取滅密前的西周中期代表年，密地按靈臺的傳統地望。"}
+  - {t: "~-920-01", unit: xizhou.mi-lingtai, owner: cn.zhou, event: cn.-920-mi-ends, note: "周共王滅密，按密的傳統地望取色"}
+  - {t: "~-889-01", unit: xizhou.qin-qingshui, owner: cn.qin, event: cn.-889-feizi, note: "非子受封為附庸，秦邑取清水說"}
+  - {t: "~-883-01", unit: xizhou.bo-luyi, owner: cn.qi-warring, event: cn.-883-qi-bogu, note: "《齊太公世家》載齊胡公徙薄姑，納入齊的時點以此約示"}
+  - {t: "~-841-01", unit: xizhou.xichui, owner: cn.rong-west, event: cn.-841-li-exile, note: "《史記·秦本紀》載西戎滅大駱犬丘之族，日期取厲王末年概估"}
+  - {t: "~-822-01", unit: xizhou.zhong-li-jingshan, owner: cn.huaiyi, event: cn.-822-xi-jia, note: "兮甲盤明記南淮夷，取淮泗交會地區代表格。銘文沒有點名鍾吾，僅示族群的大致活動區。"}
+  - {t: "~-820-01", unit: xizhou.xichui, owner: cn.qin, event: cn.-821-zhuang-returns, note: "秦莊公兄弟破西戎後受還西犬丘，取莊公元年初作再取得據點的穩定斷面"}
+  - {t: "~-820-01", unit: xizhou.e-yangzishan, owner: cn.small-states, note: "禹鼎記周征噩，舊版採西周晚段代表年；戰事後噩國衰落，本格改以地方小國示意（春秋初年仍屬地方小國）。"}
+  - {t: "~-805-01", unit: xizhou.beizheng, owner: cn.zheng-state, event: cn.-805-feng-zheng, note: "周宣王封其弟姬友，華州取鄭的西周舊地"}
+  - {t: "~-803-01", unit: xizhou.shen, owner: cn.shen-state, event: cn.-803-shen-xie, note: "《崧高》述申伯受命於謝，取宣王年間約段示意南申"}
+  - {t: "~-803-01", unit: xizhou.mao-nanyang, owner: cn.shen-state, event: cn.-803-shen-xie, note: "《崧高》述申伯受命於謝，取宣王年間約段示意南申"}
+  - {t: "~-799-01", unit: xizhou.sanmenxia, owner: cn.guo-state, note: "三門峽虢國墓地及下陽代表西周晚期南虢據點，起始年待考"}
+  - {t: "~-799-01", unit: xizhou.xiayang, owner: cn.guo-state, note: "三門峽虢國墓地及下陽代表西周晚期南虢據點，起始年待考"}
+  - {t: "~-799-01", unit: xizhou.xiguo-baoji, owner: cn.zhou, note: "三門峽虢國據點成形後，寶雞原據點按宗周周邊勢力作概略著色"}
+  - {t: "~-770-01", unit: xizhou.quanqiu, owner: cn.quanrong, event: cn.-770-you-falls, note: "犬戎攻周後關中西段若干據點失守，取春秋起點的局部態勢近似"}
+  - {t: "~-770-01", unit: xizhou.chencang, owner: cn.quanrong, event: cn.-770-you-falls, note: "犬戎攻周後關中西段若干據點失守，取春秋起點的局部態勢近似"}
 
-  # 康王以後的封邑、遷治與兼併
-  - {t: "~-1006-01", unit: xizhou.yi-dantu, owner: cn.small-states, event: cn.-1006-yi-grant, note: 宜侯夨簋的分封以出土地附近一格概示，確址存疑}
-  - {t: "~-999-01", unit: xizhou.yancun-qi, owner: cn.qi-warring, note: 以營丘及濟水東側逐步形成的齊地近似，早期各邑歸屬待考}
-  - {t: "~-999-01", unit: xizhou.luqi, owner: cn.qi-warring, note: 以營丘及濟水東側逐步形成的齊地近似，早期各邑歸屬待考}
-  - {t: "~-999-01", unit: xizhou.gaotang, owner: cn.qi-warring, note: 以營丘及濟水東側逐步形成的齊地近似，早期各邑歸屬待考}
-  - {t: "~-999-01", unit: xizhou.jitai, owner: cn.ji-state, note: 《世家》所見齊紀相鄰格局向前僅推到西周早段}
-  - {t: "~-999-01", unit: xizhou.ju, owner: cn.ju-state, note: 莒都與前身聚落有歧說，按西周海岱地方勢力概示}
-  - {t: "~-999-01", unit: xizhou.xiang, owner: cn.small-states, note: 向、須句及郳地的早期沿革難明，歸在地小邑色}
-  - {t: "~-999-01", unit: xizhou.xu-shandong, owner: cn.small-states, note: 向、須句及郳地的早期沿革難明，歸在地小邑色}
-  - {t: "~-999-01", unit: xizhou.zoucheng, owner: cn.small-states, note: 向、須句及郳地的早期沿革難明，歸在地小邑色}
-  - {t: "~-999-01", unit: xizhou.teng, owner: cn.teng-state, note: 以西周時滕國故地及考古所見近似}
-  - {t: "~-999-01", unit: xizhou.zhuying, owner: cn.zhu-state, note: 取西周早期邾地概略斷面，始封及都址待考}
-  - {t: "~-949-01", unit: xizhou.meili, owner: cn.wu-state, note: 太湖地區吳的發展以傳世記載和聚落近似，梅里都址未定}
-  - {t: "~-949-01", unit: xizhou.ju-wuxi, owner: cn.wu-state, note: 太湖地區吳的發展以傳世記載和聚落近似，梅里都址未定}
-  - {t: "~-920-01", unit: xizhou.mi-lingtai, owner: cn.zhou, event: cn.-920-mi-ends, note: 周共王滅密，按密的傳統地望取色}
-
-  # 西周中晚期的秦附庸與關隴局勢
-  - {t: "~-889-01", unit: xizhou.qin-qingshui, owner: cn.qin, event: cn.-889-feizi, note: 非子受封為附庸，秦邑取清水說}
-  - {t: "~-883-01", unit: xizhou.bo-luyi, owner: cn.qi-warring, event: cn.-883-qi-bogu, note: 《齊太公世家》載齊胡公徙薄姑，納入齊的時點以此約示}
-  - {t: "~-841-01", unit: xizhou.xichui, owner: cn.rong-west, event: cn.-841-li-exile, note: 《史記·秦本紀》載西戎滅大駱犬丘之族，日期取厲王末年概估}
-
-  # 宣王以後的諸侯與宗周變化
-  - {t: "~-820-01", unit: xizhou.xichui, owner: cn.qin, event: cn.-821-zhuang-returns, note: 秦莊公兄弟破西戎後受還西犬丘，取莊公元年初作再取得據點的穩定斷面}
-  - {t: "~-820-01", unit: xizhou.e-yangzishan, owner: cn.small-states, note: 禹鼎載周大舉征噩，器繫厲王或宣王有異，取西周晚段示意其後在地聚落}
-  - {t: "~-805-01", unit: xizhou.beizheng, owner: cn.zheng-state, event: cn.-805-feng-zheng, note: 周宣王封其弟姬友，華州取鄭的西周舊地}
-  - {t: "~-803-01", unit: xizhou.shen, owner: cn.shen-state, event: cn.-803-shen-xie, note: 《崧高》述申伯受命於謝，取宣王年間約段示意南申}
-  - {t: "~-803-01", unit: xizhou.mao-nanyang, owner: cn.shen-state, event: cn.-803-shen-xie, note: 《崧高》述申伯受命於謝，取宣王年間約段示意南申}
-  - {t: "~-799-01", unit: xizhou.sanmenxia, owner: cn.guo-state, note: 三門峽虢國墓地及下陽代表西周晚期南虢據點，起始年待考}
-  - {t: "~-799-01", unit: xizhou.xiayang, owner: cn.guo-state, note: 三門峽虢國墓地及下陽代表西周晚期南虢據點，起始年待考}
-  - {t: "~-799-01", unit: xizhou.xiguo-baoji, owner: cn.zhou, note: 三門峽虢國據點成形後，寶雞原據點按宗周周邊勢力作概略著色}
-  - {t: "~-799-01", unit: xizhou.lucheng, owner: cn.di-red, note: 上黨東部春秋初見狄人活動，西周晚段按潞地所在區域近似}
-  - {t: "~-799-01", unit: xizhou.xianyu, owner: cn.zhongshan, note: 太行山東早期文獻間接可見鮮虞，起點前的精確成國年代待考}
-  - {t: "~-794-01", unit: xizhou.shaoliang, owner: cn.liang-state, note: 早期秦系梁國的傳世起年未明，取西周晚段示意}
-  - {t: "~-770-01", unit: xizhou.quanqiu, owner: cn.quanrong, event: cn.-770-you-falls, note: 犬戎攻周後關中西段若干據點失守，取春秋起點的局部態勢近似}
-  - {t: "~-770-01", unit: xizhou.chencang, owner: cn.quanrong, event: cn.-770-you-falls, note: 犬戎攻周後關中西段若干據點失守，取春秋起點的局部態勢近似}
+  # 西周終點相容紀錄（不代表這個月發生易主）。保留既有春秋接縫。
+  - {t: "-840-01", unit: xizhou.mianzhu-qin, owner: cn.rong-west, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.du, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.shaoliang, owner: cn.liang-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.dayang, owner: cn.yu-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.geng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.wei-ruicheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yangshe, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.huo, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.jicheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.guzhu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yuanshi, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.gong, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yewang, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xianyu, owner: cn.zhongshan, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.lucheng, owner: cn.di-red, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xincai, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.jitai, owner: cn.ji-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ju, owner: cn.ju-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xiang, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xu-shandong, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.luqi, owner: cn.qi-warring, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.gaotang, owner: cn.qi-warring, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zhuying, owner: cn.zhu-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.teng, owner: cn.teng-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xue, owner: cn.xue-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.tancheng, owner: cn.tan-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zoucheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xu-si, owner: cn.xu-huai, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zhongli, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zhoulai, owner: cn.zhoulai-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.chao, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.liu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.huiji, owner: cn.yue-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.deng, owner: cn.deng-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.tang-chu, owner: cn.tang-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.lv-nanyang, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.huang, owner: cn.huang-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xi-xiguo, owner: cn.xi-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.qunshu, owner: cn.qunshu, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ruo, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zhonglu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yun-chu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.luo-chu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.shangyong, owner: cn.yong-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.jiangzhou, owner: cn.ba-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.dujiangyan, owner: cn.shu-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.chengdu, owner: cn.shu-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.langzhong, owner: cn.ba-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.bin-xizhou, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yu-ruicheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ying-pingdingshan, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zheng-kan, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ji-wen, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.fan-huixian, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.gong-huixian, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zhai-lucheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yanyi-hengbei, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yi-dantu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.zao-zhaocheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.jiang-huaibin, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.liao-gushi, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.hu-tongbai, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.jia-xiangfen, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.han-hejin, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.luo-sheng, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yancun-qi, owner: cn.qi-warring, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ji-qufu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ge-ningling, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.ji-shangqiu, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.song-liangshan, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.xiao-zhongguo, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.liya-qin, owner: cn.rong-west, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.yanzhen, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.quan-jingmen, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.peng-jianghan, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.sanxingdui, owner: cn.shu-state, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.nan-zheng-xizhou, owner: cn.small-states, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
+  - {t: "-840-01", unit: xizhou.changchun-fuping, owner: cn.zhou, note: "共和元年起《史記·十二諸侯年表》逐年記載各國，版圖從推估改為清楚呈現；本格以春秋初年所見歸屬示意，確切形成時間待考。"}
