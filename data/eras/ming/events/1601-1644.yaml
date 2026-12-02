@@ -1,0 +1,1169 @@
+events:
+  - id: cn.1601-ricci-beijing
+    type: story
+    title: "利瑪竇留在北京"
+    start: "1601-01"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["利瑪竇"]}
+    kid: "利瑪竇獲准留在北京。他和當地學者交流地圖、天文與數學。"
+    sources: ["明史·卷326", "利瑪竇中國札記·第四卷"]
+    status: draft
+
+  - id: cn.1601-crown-prince
+    type: politics
+    title: "朱常洛被立為太子"
+    start: "1601-10"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱翊鈞", "朱常洛"]}
+    kid: "明廷討論多年後，終於立朱常洛為太子。他是萬曆皇帝的長子。"
+    sources: ["明史·卷21", "明史·卷114"]
+    status: draft
+
+  - id: cn.1602-world-map
+    type: story
+    title: "《坤輿萬國全圖》刊印"
+    start: "~1602-08"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["利瑪竇", "李之藻"]}
+    kid: "利瑪竇和李之藻等人印出《坤輿萬國全圖》。讀者可以在同一張圖上看到各大洲和大洋。"
+    sources: ["坤輿萬國全圖·萬曆三十年刊本", "利瑪竇中國札記·第四卷"]
+    status: draft
+
+  - id: cn.1604-donglin
+    type: story
+    title: "顧憲成等人重修東林書院"
+    start: "~1604-01"
+    place: cn.wuxi-donglin
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["顧憲成", "高攀龍"]}
+    kid: "顧憲成等人在無錫重修東林書院，聚在一起講學、討論政事。"
+    sources: ["明史·卷231·顧憲成傳", "東林會約"]
+    status: draft
+
+  - id: cn.1607-euclid
+    type: story
+    title: "徐光啟與利瑪竇合譯《幾何原本》"
+    start: "~1607-06"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐光啟", "利瑪竇"]}
+    kid: "徐光啟與利瑪竇把《幾何原本》的前六卷譯成中文，介紹怎麼一步步證明數學道理。"
+    sources: ["幾何原本·萬曆三十五年初刻本", "明史·卷251"]
+    status: draft
+
+  - id: cn.1615-palace-stick
+    type: politics
+    title: "太子宮中發生梃擊案"
+    start: "1615-05"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張差", "朱常洛"]}
+    kid: "有人拿木棍闖入太子住處。朝廷審問來人，官員對幕後原因有不同看法。"
+    sources: ["明史·卷21", "明史·卷114"]
+    status: draft
+
+  - id: cn.1616-later-jin
+    type: founding
+    title: "努爾哈赤建立後金"
+    start: "1616-01"
+    place: cn.hetu-ala-jin
+    importance: 1
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+    kid: "努爾哈赤在赫圖阿拉即汗位，定國號為金。歷史上常用「後金」稱呼這個政權。"
+    sources: ["清太祖實錄·卷4", "滿文老檔·天命元年正月"]
+    status: draft
+
+  - id: cn.1618-fushun
+    type: siege
+    title: "後金攻下撫順"
+    start: "1618-04"
+    place: cn.fushun-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.ming, leaders: ["李永芳"]}
+    winner: cn.qing
+    kid: "努爾哈赤率軍攻下撫順，守將李永芳投降。明朝在遼東東部少了一處據點。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.hetu-ala-jin, cn.sarhu-ming, cn.fushun-ming]}
+    sources: ["明史·卷21", "清太祖實錄·天命三年四月", "滿文老檔·天命三年"]
+    status: draft
+
+  - id: cn.1618-qinghe
+    type: siege
+    title: "後金攻下清河堡"
+    start: "1618-07"
+    place: cn.qinghe-fort-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.ming}
+    winner: cn.qing
+    kid: "後金又攻下清河堡。遼東城與建州之間的守軍更難互相支援。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.hetu-ala-jin, cn.qinghe-fort-ming]}
+    sources: ["明史·卷21", "滿文老檔·天命三年七月"]
+    status: draft
+
+  - id: cn.1619-saarhu
+    type: battle
+    title: "薩爾滸之戰"
+    start: "1619-03"
+    place: cn.sarhu-ming
+    importance: 1
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"], team: 1}
+      - {polity: cn.ming, leaders: ["杜松", "馬林", "劉綎"], team: 2}
+      - {polity: cn.joseon, leaders: ["姜弘立"], team: 2}
+    winner: cn.qing
+    kid: "明軍從幾路進攻後金。努爾哈赤先集中兵力迎擊一路，再轉向其他軍隊，明軍失利。"
+    detail: "明軍四路進兵，圖上畫西路、東路和後金會戰方向。朝鮮派軍隨東路劉綎，朝鮮與明軍同隊。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.shenyang-ming, cn.fushun-ming, cn.sarhu-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.zhenjiang-liao-ming, cn.qinghe-fort-ming, cn.hetu-ala-jin]}
+      - {polity: cn.qing, kind: march, path: [cn.hetu-ala-jin, cn.sarhu-ming]}
+    sources: ["明史·卷21", "明史·卷238", "滿文老檔·天命四年三月", "清太祖實錄·卷6"]
+    status: draft
+
+  - id: cn.1619-kaiyuan-falls
+    type: siege
+    title: "後金攻下開原"
+    start: "1619-06"
+    place: cn.kaiyuan-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.ming, leaders: ["馬林"]}
+    winner: cn.qing
+    kid: "後金軍攻下開原。明軍在遼東北部的防線逐步後退。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.fushun-ming, cn.tieling-ming, cn.kaiyuan-ming]}
+    sources: ["明史·卷21", "滿文老檔·天命四年六月"]
+    status: draft
+
+  - id: cn.1619-yehe-falls
+    type: siege
+    title: "後金攻下葉赫"
+    start: "1619-08"
+    place: cn.yehe-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.local, leaders: ["金台石"]}
+    winner: cn.qing
+    kid: "後金打下葉赫。海西女真最後一支主要勢力也被併入後金。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.kaiyuan-ming, cn.yehe-ming]}
+    sources: ["清太祖實錄·天命四年八月", "滿文老檔·天命四年"]
+    status: draft
+
+  - id: cn.1620-taichang-accession
+    type: succession
+    title: "朱常洛即位"
+    start: "1620-08"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱常洛"]}
+    kid: "朱常洛登上皇位，親政時間很短。後來朝廷把這年八月起追記為泰昌元年。"
+    sources: ["明史·卷21", "明史·卷22"]
+    status: draft
+
+  - id: cn.1620-taichang-dies
+    type: death
+    title: "朱常洛去世，朱由校繼位"
+    start: "1620-09"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱常洛", "朱由校"]}
+    kid: "朱常洛生病去世，服藥經過引起朝中爭論。他的兒子朱由校隨後即位。"
+    sources: ["明史·卷21", "明史·卷22"]
+    status: draft
+
+  - id: cn.1621-liaoshen
+    type: battle
+    title: "後金攻下瀋陽和遼陽"
+    start: "1621-03"
+    place: cn.shenyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.ming, leaders: ["賀世賢", "袁應泰"]}
+    winner: cn.qing
+    kid: "後金軍先攻下瀋陽，再拿下遼陽。努爾哈赤把朝廷移到遼陽。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.fushun-ming, cn.shenyang-ming, cn.liaoyang-wudai]}
+    sources: ["明史·卷22", "滿文老檔·天命六年三月"]
+    status: draft
+
+  - id: cn.1621-east-river
+    type: battle
+    title: "毛文龍突襲鎮江堡"
+    start: "1621-07"
+    place: cn.zhenjiang-liao-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["毛文龍"]}
+      - {polity: cn.qing}
+    winner: cn.ming
+    kid: "毛文龍夜襲鎮江堡，短暫奪回一處據點。明軍隨後在海島建立新的基地。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.pidiao-ming, [124.26, 39.87], cn.zhenjiang-liao-ming]}
+    sources: ["明史·卷22", "明史·卷259"]
+    status: draft
+
+  - id: cn.1621-she-revolt
+    type: siege
+    title: "奢崇明起兵並圍攻成都"
+    start: "1621-09"
+    end: "1622-01"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["奢崇明"]}
+      - {polity: cn.ming, leaders: ["朱燮元"]}
+    winner: cn.ming
+    kid: "永寧的奢崇明起兵，進攻重慶後包圍成都。成都守軍撐到明軍援兵到來。"
+    routes:
+      - {polity: cn.local, kind: march, path: [cn.yongning-she-ming, cn.luzhou-ming, cn.chongqing-ming, cn.chengdu]}
+    sources: ["明史·卷22", "明史·卷312"]
+    status: draft
+
+  - id: cn.1622-guangning-falls
+    type: battle
+    title: "後金攻入廣寧"
+    start: "1622-01"
+    place: cn.guangning-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+      - {polity: cn.ming, leaders: ["熊廷弼", "王化貞"]}
+    winner: cn.qing
+    kid: "後金軍攻下廣寧。許多明軍和居民往山海關方向撤退。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.liaoyang-wudai, cn.liao-river-ford-ming, cn.guangning-ming]}
+      - {polity: cn.ming, kind: retreat, path: [cn.guangning-ming, cn.jinzhou-ming, cn.ningyuan-ming, cn.shanhaiguan-ming]}
+    sources: ["明史·卷22", "明史·卷259", "滿文老檔·天命七年正月"]
+    status: draft
+
+  - id: cn.1622-guiyang-siege
+    type: siege
+    title: "安邦彥圍攻貴陽"
+    start: "1622-02"
+    end: "1622-11"
+    place: cn.guiyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["安邦彥"]}
+      - {polity: cn.ming}
+    winner: cn.ming
+    kid: "水西首領安邦彥的隊伍包圍貴陽。守軍持續抵抗，城內的糧食一度不足。"
+    routes:
+      - {polity: cn.local, kind: march, path: [cn.shuixi-ming, cn.yachi-guizhou-ming, cn.guiyang-ming]}
+    sources: ["明史·卷22", "明史·卷316"]
+    status: draft
+
+  - id: cn.1622-voc-penghu
+    type: battle
+    title: "荷蘭人在澎湖築堡"
+    start: "1622-06"
+    place: cn.penghu-ming
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa}
+      - {polity: cn.ming}
+    kid: "荷蘭東印度公司在澎湖築堡，想取得與明朝商人交易的港口。明廷要求他們退出。"
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [[119.31, 23.56], cn.penghu-ming]}
+    sources: ["明熹宗實錄·天啟二年", "巴達維亞城日誌·1622年"]
+    status: draft
+
+  - id: cn.1624-wei-and-yang
+    type: politics
+    title: "楊漣上書彈劾魏忠賢"
+    start: "1624-06"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["楊漣", "魏忠賢"]}
+    kid: "楊漣上書列舉魏忠賢的過失。皇帝仍信任魏忠賢，朝中反對他的人陸續被處分。"
+    sources: ["明史·卷22", "明史·卷244", "明史·卷305"]
+    status: draft
+
+  - id: cn.1624-voc-dayuan
+    type: founding
+    title: "荷蘭人佔據臺灣西南的大員"
+    start: "1624-07"
+    place: cn.dayuan-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa}
+      - {polity: cn.ming}
+    kid: "荷蘭東印度公司撤出澎湖，轉往臺灣西南的大員築堡、設商館。附近各社仍有各自的首領。"
+    detail: "用天啟四年七月末的澎湖撤堡、轉入大員為節點。熱蘭遮城日誌現存主體起於 1629 年，前期與巴達維亞日誌和公司書信對讀。"
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.penghu-ming, [119.75, 23.39], cn.dayuan-voc]}
+    sources: ["明熹宗實錄·天啟四年", "巴達維亞城日誌·1624年及1625年", "荷蘭東印度公司大員長官書信"]
+    status: draft
+
+  - id: cn.1625-jin-capital-shenyang
+    type: migration
+    title: "後金遷都瀋陽"
+    start: "1625-03"
+    place: cn.shenyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+    kid: "努爾哈赤把後金的朝廷從遼陽移到瀋陽。瀋陽後來也叫盛京。"
+    routes:
+      - {polity: cn.qing, kind: migration, path: [cn.liaoyang-wudai, cn.shenyang-ming]}
+    sources: ["清太祖實錄·卷9", "滿文老檔·天命十年三月"]
+    status: draft
+
+  - id: cn.1626-ningyuan
+    type: siege
+    title: "寧遠之戰"
+    start: "1626-01"
+    place: cn.ningyuan-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["袁崇煥", "滿桂"]}
+      - {polity: cn.qing, leaders: ["努爾哈赤"]}
+    winner: cn.ming
+    kid: "後金軍包圍寧遠，袁崇煥和滿桂守著城牆，用火砲抵擋。後金沒有攻下城。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.guangning-ming, cn.jinzhou-ming, cn.ningyuan-ming]}
+    sources: ["明史·卷22", "明史·卷259", "清太祖實錄·天命十一年正月", "滿文老檔·天命十一年"]
+    status: draft
+
+  - id: cn.1626-spanish-jilong
+    type: founding
+    title: "西班牙人在雞籠築堡"
+    start: "1626-04"
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.spanish-formosa}
+    kid: "西班牙人從馬尼拉航向臺灣北部，在雞籠的島上築堡。"
+    routes:
+      - {polity: cn.spanish-formosa, kind: naval, path: [[121.15, 21.8], [122.11, 23.9], cn.jilong-san-salvador]}
+    sources: ["西班牙時代臺灣相關文獻·1626年5月"]
+    status: draft
+
+  - id: cn.1626-beijing-explosion
+    type: story
+    title: "北京王恭廠大爆炸"
+    start: "1626-05"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+    kid: "北京城西南發生大爆炸，許多民宅受損。當時人的記錄對現場有不同描述，確切起因仍有疑問。"
+    sources: ["明史·卷22", "天變邸抄"]
+    status: draft
+
+  - id: cn.1626-nurhaci-dies
+    type: death
+    title: "努爾哈赤去世"
+    start: "1626-08"
+    place: cn.shenyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["努爾哈赤", "皇太極"]}
+    kid: "努爾哈赤去世，後金的貝勒們隨後推舉皇太極接掌政權。"
+    sources: ["清太祖實錄·卷10", "滿文老檔·天命十一年八月"]
+    status: draft
+
+  - id: cn.1627-jeongmyo
+    type: battle
+    title: "後金第一次攻入朝鮮"
+    start: "1627-01"
+    end: "1627-03"
+    place: cn.pyongyang-goryeo
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["阿敏"]}
+      - {polity: cn.joseon, leaders: ["李倧"]}
+    kid: "後金軍跨過鴨綠江攻入朝鮮。朝鮮和後金談成和約後，軍隊撤回。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.liaoyang-wudai, cn.zhenjiang-liao-ming, cn.yalu-ferry-ming, cn.uiju-joseon, cn.pyongyang-goryeo]}
+    sources: ["清太宗實錄·天聰元年", "朝鮮仁祖實錄·仁祖五年"]
+    status: draft
+
+  - id: cn.1627-ningjin
+    type: siege
+    title: "明軍守住寧遠和錦州"
+    start: "1627-05"
+    end: "1627-06"
+    place: cn.jinzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["袁崇煥", "趙率教"]}
+      - {polity: cn.qing, leaders: ["皇太極"]}
+    winner: cn.ming
+    kid: "皇太極攻打錦州和寧遠。明軍守住兩處，後金軍撤退。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.guangning-ming, cn.jinzhou-ming, cn.ningyuan-ming]}
+    sources: ["明史·卷22", "明史·卷259", "清太宗實錄·天聰元年"]
+    status: draft
+
+  - id: cn.1627-chongzhen-accession
+    type: succession
+    title: "朱由檢即位"
+    start: "1627-08"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱由校", "朱由檢"]}
+    kid: "朱由校去世，弟弟朱由檢即位。朱由檢隔年開始用崇禎年號。"
+    sources: ["明史·卷22", "明史·卷23"]
+    status: draft
+
+  - id: cn.1627-wei-falls
+    type: politics
+    title: "魏忠賢失勢"
+    start: "1627-11"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱由檢", "魏忠賢"]}
+    kid: "朱由檢將魏忠賢調離北京。魏忠賢在途中自盡，朝廷後來追查同黨。"
+    sources: ["明史·卷23", "明史·卷305"]
+    status: draft
+
+  - id: cn.1627-shaanxi-uprisings
+    type: story
+    title: "陝北災荒與民變"
+    start: "~1627-12"
+    place: cn.yanan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.local, leaders: ["王二"]}
+    kid: "陝北許多人遇到旱災，生活艱難，一些人聚集起來和官軍對抗。"
+    sources: ["明史·卷23", "明史·卷309", "國榷·崇禎初年"]
+    status: draft
+
+  - id: cn.1628-yuan-director
+    type: politics
+    title: "袁崇煥受命統管薊遼軍務"
+    start: "1628-04"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["袁崇煥"]}
+    kid: "明廷任命袁崇煥統管薊鎮和遼東的軍務，希望穩住京師東北的防線。"
+    sources: ["明史·卷23", "明史·卷259"]
+    status: draft
+
+  - id: cn.1628-zheng-zhi-long
+    type: surrender
+    title: "鄭芝龍接受明廷招撫"
+    start: "1628-07"
+    place: cn.yuegang-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["鄭芝龍"]}
+    kid: "長期在福建外海活動的鄭芝龍接受明廷招撫，後來替明朝帶領水軍。"
+    sources: ["明史·卷23", "崇禎長編·崇禎元年七月"]
+    status: draft
+
+  - id: cn.1628-ligdan-west
+    type: migration
+    title: "林丹汗率察哈爾西移"
+    start: "~1628-09"
+    place: cn.guihua-ming
+    importance: 2
+    sides:
+      - {polity: cn.chahar, leaders: ["林丹汗"]}
+      - {polity: cn.tumed}
+      - {polity: cn.ordos}
+    kid: "林丹汗率察哈爾軍西移，與土默特、鄂爾多斯等部交戰。"
+    routes:
+      - {polity: cn.chahar, kind: march, path: [[118.60, 43.30], [114.93, 41.95], cn.guihua-ming]}
+    sources: ["明史·卷327", "清太宗實錄·天聰二年"]
+    status: draft
+
+  - id: cn.1629-she-an-ends
+    type: battle
+    title: "奢安之亂平息"
+    start: "1629-08"
+    place: cn.shuixi-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱燮元"]}
+      - {polity: cn.local, leaders: ["奢崇明", "安邦彥"]}
+    winner: cn.ming
+    kid: "明軍在水西一帶打敗奢崇明與安邦彥。持續多年的西南戰事漸告結束。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.guiyang-ming, cn.yachi-guizhou-ming, cn.shuixi-ming]}
+    sources: ["明史·卷23", "明史·卷312", "明史·卷316"]
+    status: draft
+
+  - id: cn.1629-jisi-raids
+    type: battle
+    title: "後金入關，京師戒嚴"
+    start: "1629-10"
+    end: "1629-12"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+      - {polity: cn.ming, leaders: ["袁崇煥"]}
+    kid: "皇太極的軍隊繞過山海關，從長城其他關口入內地。袁崇煥等趕回北京支援。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.daning-ming, cn.xifengkou-ming, cn.tongzhou-ming, cn.beijing-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.ningyuan-ming, cn.shanhaiguan-ming, cn.yongping-ming, cn.beijing-ming]}
+    sources: ["明史·卷23", "明史·卷259", "清太宗實錄·天聰三年"]
+    status: draft
+
+  - id: cn.1630-yuan-execution
+    type: death
+    title: "袁崇煥遇害"
+    start: "1630-08"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["袁崇煥"]}
+    kid: "袁崇煥在京師解圍後被捕，隔年被處死。當時指控甚多，後世對決定有不同看法。"
+    sources: ["明史·卷23", "明史·卷259"]
+    status: draft
+
+  - id: cn.1631-dalinghe
+    type: siege
+    title: "大凌河城之圍"
+    start: "1631-08"
+    end: "1631-10"
+    place: cn.dalinghe-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+      - {polity: cn.ming, leaders: ["祖大壽"]}
+    winner: cn.qing
+    kid: "後金軍圍住大凌河城，切斷補給。明將祖大壽在城中缺糧時投降，後來又回到錦州。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.guangning-ming, cn.dalinghe-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.ningyuan-ming, cn.jinzhou-ming, cn.dalinghe-ming]}
+    sources: ["明史·卷23", "明史·卷271", "清太宗實錄·天聰五年"]
+    status: draft
+
+  - id: cn.1632-dengzhou-mutiny
+    type: battle
+    title: "孔有德的部隊攻下登州"
+    start: "1632-01"
+    place: cn.dengzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["孔有德"]}
+      - {polity: cn.ming}
+    winner: cn.local
+    kid: "孔有德的部隊反叛，攻入登州。沿海一處重要的軍港因此失守。"
+    routes:
+      - {polity: cn.local, kind: march, path: [cn.wuqiao-ming, cn.dezhou-ming, cn.dengzhou-ming]}
+    sources: ["明史·卷23", "明史·卷248", "清太宗實錄·天聰六年"]
+    status: draft
+
+  - id: cn.1633-lvshun-falls
+    type: battle
+    title: "後金攻下旅順口"
+    start: "1633-07"
+    place: cn.lvsun-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["黃龍"]}
+    winner: cn.qing
+    kid: "後金取得旅順口。明朝在遼東半島海路上的重要據點再次縮小。"
+    routes:
+      - {polity: cn.qing, kind: naval, path: [[121.02, 39.26], cn.lvsun-ming]}
+    sources: ["明史·卷23", "清太宗實錄·天聰七年"]
+    status: draft
+
+  - id: cn.1633-liaoluo-battle
+    type: battle
+    title: "金門料羅灣海戰"
+    start: "1633-09"
+    place: cn.liaoluo-bay
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["鄭芝龍"]}
+      - {polity: cn.dutch-formosa}
+    winner: cn.ming
+    kid: "鄭芝龍率明朝船隊，在金門料羅灣擊敗荷蘭東印度公司的船隊。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.yuegang-ming, cn.liaoluo-bay]}
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.penghu-ming, cn.liaoluo-bay]}
+    sources: ["熱蘭遮城日誌·1633年10月", "巴達維亞城日誌·1633年"]
+    status: draft
+
+  - id: cn.1635-chahar-surrenders
+    type: surrender
+    title: "察哈爾額哲歸降後金"
+    start: "1635-04"
+    place: cn.guihua-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["多爾袞"]}
+      - {polity: cn.chahar, leaders: ["額哲"]}
+    winner: cn.qing
+    kid: "林丹汗死後，他的兒子額哲向後金投降。察哈爾不再由原來的汗獨立帶領。"
+    sources: ["清太宗實錄·天聰九年四月", "滿文老檔·天聰九年"]
+    status: draft
+
+  - id: cn.1635-voc-mattau
+    type: battle
+    title: "荷蘭東印度公司攻打麻豆社"
+    start: "1635-10"
+    place: cn.mattau-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa}
+      - {polity: cn.local}
+    kid: "荷蘭東印度公司聯合一些村社，出兵攻打麻豆社，擴張大員以北的控制。"
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [cn.dayuan-voc, cn.chikan-voc, cn.mattau-voc]}
+    sources: ["熱蘭遮城日誌·1635年11月"]
+    status: draft
+
+  - id: cn.1636-qing-founded
+    type: founding
+    title: "皇太極稱帝，改國號為清"
+    start: "1636-04"
+    place: cn.shenyang-ming
+    importance: 1
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+    kid: "皇太極在盛京稱帝，把國號從金改成清，開始用崇德年號。"
+    sources: ["清太宗實錄·卷28", "滿文老檔·天聰十年四月"]
+    status: draft
+
+  - id: cn.1636-gao-captured
+    type: battle
+    title: "孫傳庭在黑水峪抓到高迎祥"
+    start: "1636-07"
+    place: cn.heishuiyu-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["孫傳庭"]}
+      - {polity: cn.local, leaders: ["高迎祥"]}
+    winner: cn.ming
+    kid: "孫傳庭的軍隊在盩厔山道抓到高迎祥。李自成繼續帶領其中一支隊伍。"
+    routes:
+      - {polity: cn.local, kind: march, path: [cn.hanzhong-ming, cn.luogu-pass-ming, cn.heishuiyu-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.xian-ming, cn.heishuiyu-ming]}
+    sources: ["明史·卷23", "明史·卷309"]
+    status: draft
+
+  - id: cn.1636-byeongja
+    type: battle
+    title: "清軍圍攻朝鮮南漢山城"
+    start: "1636-12"
+    end: "1637-01"
+    place: cn.namhansanseong-joseon
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+      - {polity: cn.joseon, leaders: ["李倧"]}
+    winner: cn.qing
+    kid: "清軍再度進入朝鮮。朝鮮國王退到南漢山城，靠城牆和山勢防守。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.zhenjiang-liao-ming, cn.yalu-ferry-ming, cn.uiju-joseon, cn.pyongyang-goryeo, cn.hanyang-joseon, cn.namhansanseong-joseon]}
+    sources: ["清太宗實錄·崇德元年十二月", "朝鮮仁祖實錄·卷33–34"]
+    status: draft
+
+  - id: cn.1637-samjeondo
+    type: surrender
+    title: "朝鮮與清朝在三田渡議和"
+    start: "1637-01"
+    place: cn.sanjeondo-joseon
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+      - {polity: cn.joseon, leaders: ["李倧"]}
+    kid: "朝鮮國王在三田渡與清軍議和。朝鮮保留自己的朝廷，往後對清稱臣。"
+    sources: ["清太宗實錄·崇德二年正月", "朝鮮仁祖實錄·卷34"]
+    status: draft
+
+  - id: cn.1637-pidiao-falls
+    type: battle
+    title: "清軍攻下皮島"
+    start: "1637-04"
+    place: cn.pidiao-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming}
+    winner: cn.qing
+    kid: "清朝水軍打下皮島，明朝在鴨綠江附近海上的軍鎮失去主要據點。"
+    routes:
+      - {polity: cn.qing, kind: naval, path: [[124.26, 39.87], cn.pidiao-ming]}
+    sources: ["清太宗實錄·崇德二年四月"]
+    status: draft
+
+  - id: cn.1637-tiangong-kaiwu
+    type: story
+    title: "宋應星刊行《天工開物》"
+    start: "~1637-09"
+    place: cn.fenyi-song-yingxing
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["宋應星"]}
+    kid: "宋應星寫下農作、織布、製鹽和冶金等技術，讓讀者知道日用品怎麼做出來。"
+    sources: ["天工開物·崇禎十年序及初刊本"]
+    status: draft
+
+  - id: cn.1638-zhang-surrenders
+    type: surrender
+    title: "張獻忠在穀城請降"
+    start: "1638-04"
+    place: cn.gucheng-ming
+    importance: 3
+    sides:
+      - {polity: cn.local, leaders: ["張獻忠"]}
+      - {polity: cn.ming, leaders: ["熊文燦"]}
+    kid: "張獻忠到穀城向明朝官員請降。他和部下仍留在當地。"
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1638-spanish-danshui-ends
+    type: politics
+    title: "西班牙人撤出淡水堡"
+    start: "~1638-06"
+    place: cn.danshui-fort
+    importance: 3
+    sides:
+      - {polity: cn.spanish-formosa}
+    kid: "西班牙人撤出淡水堡，把剩下的軍力留在雞籠一帶。當地人繼續在自己的聚落生活。"
+    sources: ["西班牙時代臺灣相關文獻·1638年", "熱蘭遮城日誌·1638年"]
+    status: draft
+
+  - id: cn.1638-qing-coastal-raid
+    type: battle
+    title: "清軍從牆子嶺入關"
+    start: "1638-09"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["吳阿衡"]}
+    kid: "清軍從長城牆子嶺入內地，京師戒嚴。軍隊之後往河北、山東行進。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.daning-ming, cn.gubeikou-ming, cn.qiangziling-ming, cn.tongzhou-ming]}
+    sources: ["明史·卷24", "清太宗實錄·崇德三年"]
+    status: draft
+
+  - id: cn.1638-tongguan-escape
+    type: battle
+    title: "李自成在潼關失利後撤走"
+    start: "1638-10"
+    place: cn.tongguan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["洪承疇", "曹變蛟"]}
+      - {polity: cn.local, leaders: ["李自成"]}
+    winner: cn.ming
+    kid: "洪承疇、曹變蛟在潼關以南擊潰李自成的隊伍。李自成帶少數人離開，日後重新召集人馬。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.xian-ming, cn.huazhou-ming, cn.tongguan]}
+      - {polity: cn.local, kind: retreat, path: [cn.tongguan, cn.shangzhou-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1638-lu-xiangsheng
+    type: battle
+    title: "盧象昇在鉅鹿戰死"
+    start: "1638-12"
+    place: cn.julu-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["盧象昇"]}
+    winner: cn.qing
+    kid: "盧象昇率明軍在鉅鹿附近與清軍作戰，兵力不足，最後戰死。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.zhending-ming, cn.julu-ming]}
+      - {polity: cn.qing, kind: march, path: [cn.hejian-ming, cn.julu-ming]}
+    sources: ["明史·卷24", "明史·卷261"]
+    status: draft
+
+  - id: cn.1639-qing-jinan
+    type: battle
+    title: "清軍攻入濟南後撤出"
+    start: "1639-01"
+    place: cn.jinan-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["張秉文"]}
+    winner: cn.qing
+    kid: "清軍進入濟南。軍隊之後撤回關外，沒有在山東長期駐守。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.dezhou-ming, cn.jinan-ming]}
+      - {polity: cn.qing, kind: retreat, path: [cn.jinan-ming, cn.dezhou-ming, cn.gubeikou-ming]}
+    sources: ["明史·卷24", "清太宗實錄·崇德四年正月"]
+    status: draft
+
+  - id: cn.1639-zhang-restarts
+    type: battle
+    title: "張獻忠在穀城再起兵"
+    start: "1639-05"
+    place: cn.gucheng-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["張獻忠", "羅汝才"]}
+      - {polity: cn.ming}
+    kid: "張獻忠在穀城重新帶部下起事。羅汝才等隊伍也加入作戰。"
+    routes:
+      - {polity: cn.local, kind: raid, path: [cn.gucheng-ming, cn.fangxian-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1641-luoyang-falls
+    type: battle
+    title: "李自成攻下洛陽"
+    start: "1641-01"
+    place: cn.luoyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming}
+    winner: cn.dashun
+    kid: "李自成攻進洛陽，官軍失守。這讓他能向河南更多地方進軍。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.ruzhou-ming, cn.yiyang-henan-ming, cn.luoyang-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1641-zhang-xiangyang
+    type: battle
+    title: "張獻忠一度攻下襄陽"
+    start: "1641-02"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.zhang-xianzhong, leaders: ["張獻忠"]}
+      - {polity: cn.ming}
+    winner: cn.zhang-xianzhong
+    kid: "張獻忠的軍隊攻下襄陽，後來撤出。明軍和其他隊伍繼續在當地交戰。"
+    routes:
+      - {polity: cn.zhang-xianzhong, kind: march, path: [cn.kuizhou-ming, cn.xingshan-ming, cn.gucheng-ming, cn.xiangyang]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1641-jinzhou-siege
+    type: siege
+    title: "清軍圍攻錦州"
+    start: "1641-04"
+    end: "1642-03"
+    place: cn.jinzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["祖大壽", "洪承疇"]}
+    kid: "清軍圍攻錦州。城裡的祖大壽等候救援，洪承疇率軍從南邊趕來。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.guangning-ming, cn.dalinghe-ming, cn.jinzhou-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.ningyuan-ming, cn.songshan-ming, cn.jinzhou-ming]}
+    sources: ["明史·卷24", "清太宗實錄·崇德六年"]
+    status: draft
+
+  - id: cn.1641-songshan
+    type: battle
+    title: "松錦之戰"
+    start: "1641-08"
+    end: "1642-02"
+    place: cn.songshan-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: ["皇太極"]}
+      - {polity: cn.ming, leaders: ["洪承疇"]}
+    winner: cn.qing
+    kid: "明軍想從松山解救錦州，但清軍切斷退路。明軍有些部隊退走，洪承疇留守松山。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.ningyuan-ming, cn.songshan-ming]}
+      - {polity: cn.qing, kind: march, path: [cn.dalinghe-ming, cn.jinzhou-ming, cn.songshan-ming]}
+    sources: ["明史·卷24", "明史·卷260", "清太宗實錄·崇德六年八月"]
+    status: draft
+
+  - id: cn.1642-songshan-falls
+    type: siege
+    title: "清軍攻下松山"
+    start: "1642-02"
+    place: cn.songshan-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["洪承疇"]}
+    winner: cn.qing
+    kid: "清軍攻進松山，洪承疇被俘。這時錦州已很難再得到明軍增援。"
+    routes:
+      - {polity: cn.qing, kind: march, path: [cn.jinzhou-ming, cn.songshan-ming]}
+    sources: ["明史·卷24", "明史·卷260", "清太宗實錄·崇德七年二月"]
+    status: draft
+
+  - id: cn.1642-jinzhou-surrenders
+    type: surrender
+    title: "祖大壽在錦州投降"
+    start: "1642-03"
+    place: cn.jinzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {polity: cn.ming, leaders: ["祖大壽"]}
+    winner: cn.qing
+    kid: "祖大壽在錦州向清軍投降。關外從錦州到寧遠一帶的防線又後退了一段。"
+    sources: ["明史·卷24", "明史·卷271", "清太宗實錄·崇德七年三月"]
+    status: draft
+
+  - id: cn.1642-zhuxian
+    type: battle
+    title: "朱仙鎮之戰"
+    start: "1642-05"
+    place: cn.zhuxianzhen-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["丁啟睿"]}
+    winner: cn.dashun
+    kid: "李自成的軍隊在開封近郊擊退前來救援的明軍，再次圍攻開封。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.ruzhou-ming, cn.zhuxianzhen-ming, cn.kaifeng-song]}
+      - {polity: cn.ming, kind: retreat, path: [cn.zhuxianzhen-ming, cn.runing-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1642-jilong-falls
+    type: siege
+    title: "荷蘭軍攻下雞籠"
+    start: "1642-07"
+    end: "1642-08"
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa}
+      - {polity: cn.spanish-formosa}
+    winner: cn.dutch-formosa
+    kid: "荷蘭東印度公司的船隊攻擊雞籠。西班牙守軍投降，北部據點隨後由荷蘭接手。"
+    detail: "荷方通見接收日為西曆八月二十六日，換算農曆八月初二。西方記載另有西曆八月二十四日開城說，早於農曆八月。"
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.61, 24.91], cn.danshui-fort, cn.jilong-san-salvador]}
+    sources: ["熱蘭遮城日誌·1642年8月", "西班牙時代臺灣相關文獻·1642年"]
+    status: draft
+
+  - id: cn.1642-kaifeng-flood
+    type: story
+    title: "黃河決堤，開封受淹"
+    start: "1642-09"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming}
+    kid: "開封被圍時，城外黃河堤防破裂，洪水淹進城裡。許多居民失去家園。"
+    detail: "誰先掘堤與各部是否都動過堤，有不同記載。"
+    sources: ["明史·卷24", "明史·卷309", "國榷·崇禎十五年九月"]
+    status: draft
+
+  - id: cn.1642-runing-falls
+    type: battle
+    title: "李自成攻下汝寧"
+    start: "1642-11"
+    place: cn.runing-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming}
+    winner: cn.dashun
+    kid: "李自成的隊伍攻下汝寧府，進一步控制河南南部。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.jiaxian-henan-ming, cn.runing-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1642-li-xiangyang
+    type: battle
+    title: "李自成取得襄陽"
+    start: "1642-12"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming}
+    winner: cn.dashun
+    kid: "李自成攻下襄陽並留下守軍，部隊再往德安和荊門等地推進。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.nanyang-ming, cn.zaoyang-ming, cn.xiangyang]}
+      - {polity: cn.dashun, kind: march, path: [cn.xiangyang, cn.jingmen-ming, cn.jiangling]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1643-chengtian-falls
+    type: battle
+    title: "李自成攻下承天府"
+    start: "1643-01"
+    place: cn.chengtian-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming}
+    winner: cn.dashun
+    kid: "李自成軍取得承天府，控制漢江下游的一處重鎮。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.xiangyang, cn.jingmen-ming, cn.chengtian-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1643-wuchang-falls
+    type: battle
+    title: "張獻忠攻下武昌"
+    start: "1643-05"
+    place: cn.wuchang-ming
+    importance: 2
+    sides:
+      - {polity: cn.zhang-xianzhong, leaders: ["張獻忠"]}
+      - {polity: cn.ming}
+    winner: cn.zhang-xianzhong
+    kid: "張獻忠從長江沿線攻下武昌，一度在那裡設官。明軍幾個月後收復武昌。"
+    routes:
+      - {polity: cn.zhang-xianzhong, kind: march, path: [cn.qizhou-ming, cn.wuchang-ford-ming, cn.wuchang-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1643-zhang-changsha
+    type: battle
+    title: "張獻忠取得長沙等地"
+    start: "1643-08"
+    place: cn.changsha-ming
+    importance: 2
+    sides:
+      - {polity: cn.zhang-xianzhong, leaders: ["張獻忠"]}
+      - {polity: cn.ming, leaders: ["左良玉"]}
+    winner: cn.zhang-xianzhong
+    kid: "明軍收回武昌後，張獻忠沿洞庭湖往南，攻下岳州、長沙和衡州。"
+    routes:
+      - {polity: cn.zhang-xianzhong, kind: naval, path: [cn.wuchang-ming, cn.yuezhou-ming, [112.85, 28.96], cn.changsha-ming, cn.hengzhou-ming]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1643-jiaxian
+    type: battle
+    title: "李自成在郟縣擊敗孫傳庭"
+    start: "1643-09"
+    place: cn.jiaxian-henan-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["孫傳庭"]}
+    winner: cn.dashun
+    kid: "孫傳庭出關與李自成交戰，在郟縣附近失利，明軍往潼關退。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.tongguan, cn.luoyang-ming, cn.ruzhou-ming, cn.jiaxian-henan-ming]}
+      - {polity: cn.ming, kind: retreat, path: [cn.jiaxian-henan-ming, cn.ruzhou-ming, cn.luoyang-ming, cn.tongguan]}
+    sources: ["明史·卷24", "明史·卷262", "明史·卷309"]
+    status: draft
+
+  - id: cn.1643-xian-falls
+    type: battle
+    title: "李自成進入西安"
+    start: "1643-10"
+    place: cn.xian-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["孫傳庭"]}
+    winner: cn.dashun
+    kid: "李自成軍攻過潼關，進入西安。李自成把西安當作新的大本營。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.luoyang-ming, cn.tongguan, cn.huazhou-ming, cn.xian-ming]}
+    sources: ["明史·卷24", "明史·卷262", "明史·卷309"]
+    status: draft
+
+  - id: cn.1644-dashun-founds
+    type: founding
+    title: "李自成在西安建立大順"
+    start: "1644-01"
+    place: cn.xian-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+    kid: "李自成在西安建立大順，改用永昌年號。他的軍隊接著向山西進發。"
+    sources: ["明史·卷24", "明史·卷309", "國榷·崇禎十七年正月"]
+    status: draft
+
+  - id: cn.1644-zhang-kuizhou
+    type: battle
+    title: "張獻忠攻入四川東部"
+    start: "1644-01"
+    place: cn.kuizhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.zhang-xianzhong, leaders: ["張獻忠"]}
+      - {polity: cn.ming}
+    winner: cn.zhang-xianzhong
+    kid: "張獻忠離開湖南，沿長江西上，攻進四川東部的夔州。"
+    detail: "這時張獻忠還沒有打到重慶與成都，潛在推進線落在明、清兩段的接縫之後。"
+    routes:
+      - {polity: cn.zhang-xianzhong, kind: naval, path: [cn.yuezhou-ming, cn.jiangling, cn.yiling-ming, cn.qutang-ming, cn.kuizhou-ming]}
+    sources: ["明史·卷24", "明史·卷309", "綏寇紀略·卷9"]
+    status: draft
+
+  - id: cn.1644-shun-taiyuan
+    type: battle
+    title: "大順軍進入太原"
+    start: "1644-02"
+    place: cn.taiyuan-song
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["蔡懋德"]}
+    winner: cn.dashun
+    kid: "大順軍渡過黃河進入山西，先拿下汾州，再攻入太原。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.xian-ming, cn.puzhou-yellow-river-ford, cn.puzhou-ming, cn.fenyang-ming, cn.taiyuan-song]}
+    sources: ["明史·卷24", "明史·卷309"]
+    status: draft
+
+  - id: cn.1644-northern-passes
+    type: surrender
+    title: "大順軍通過大同和宣府"
+    start: "1644-03"
+    place: cn.xuanfu-ming
+    importance: 2
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["姜瓖", "唐通"]}
+    winner: cn.dashun
+    kid: "大同與宣府部分官兵向大順歸降。大順軍接著進入居庸關，逼近京師。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.ningwu-ming, cn.yunzhong-datong, cn.xuanfu-ming, cn.tumu-ming, cn.juyong-pass]}
+    sources: ["明史·卷24", "國榷·崇禎十七年三月"]
+    status: draft
+
+  - id: cn.1644-beijing-falls
+    type: siege
+    title: "大順軍進入北京，崇禎帝去世"
+    start: "1644-03"
+    place: cn.beijing-ming
+    importance: 1
+    sides:
+      - {polity: cn.dashun, leaders: ["李自成"]}
+      - {polity: cn.ming, leaders: ["朱由檢"]}
+    winner: cn.dashun
+    kid: "大順軍進入北京。崇禎皇帝在煤山自盡，南方不少州府仍由明朝官員和軍隊管轄。"
+    detail: "崇禎十七年三月十九日北京失守。資料把三月份當作同一時間格，接續清時間軸用當月末的接管結果。"
+    routes:
+      - {polity: cn.dashun, kind: march, path: [cn.xuanfu-ming, cn.tumu-ming, cn.juyong-pass, cn.beijing-ming]}
+      - {polity: cn.dashun, kind: march, path: [cn.baoding-ming, cn.zhuozhou-ming, cn.beijing-ming]}
+    sources: ["明史·卷24", "明史·卷309", "國榷·崇禎十七年三月", "甲申傳信錄"]
+    status: draft

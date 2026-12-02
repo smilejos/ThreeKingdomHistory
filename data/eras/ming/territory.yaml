@@ -1,0 +1,680 @@
+# 起點逐格實控。府州名稱依萬曆十年單元集。
+changes:
+  - {t: "1368-01", unit: ming1582.shuntian, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.baoding, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.hejian, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.zhending, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.shunde, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guangping, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.daming, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yongping, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yanqing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.baoan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yangzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.huaian, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.fengyang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.luzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.chuzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.hezhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.xuzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yingtian, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.suzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.songjiang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.changzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.zhenjiang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.ningguo, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.huizhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.chizhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.taiping, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.anqing, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.guangde, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jinan, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.qingzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yanzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.dongchang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.dengzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.laizhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.taiyuan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.datong, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.pingyang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.luzhou-shanxi, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.qinzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.zezhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liaozhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.kaifeng, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guide, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.henan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.runing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.nanyang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.weihui, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.huaiqing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.zhangde, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.ruzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.xian, owner: cn.zhang-liangbi}
+  - {t: "1368-01", unit: ming1582.fengxiang, owner: cn.li-si-qi}
+  - {t: "1368-01", unit: ming1582.hanzhong, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.gongchang, owner: cn.li-si-qi}
+  - {t: "1368-01", unit: ming1582.lintao, owner: cn.li-si-qi}
+  - {t: "1368-01", unit: ming1582.pingliang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.qingyang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yanan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.nanchang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.ruizhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yuanzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.linjiang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jian, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jizhou-fu, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jianchang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.guangxin, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.rao, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.nankang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jiujiang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.ganzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.nanan, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.wuchang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.hanyang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.huangzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.dean, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.chengtian, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jingzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.xiangyang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yunyang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.shinan, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.changsha, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yuezhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.changde, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.hengzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yongzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.baoqing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.chenzhou-huguang, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.chenzhou-hunan, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jingzhou-hunan, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yongshun, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.baojing, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.hangzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jiaxing, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.huzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.yanzhou-zj, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.jinhua, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.quzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.shaoxing, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.ningbo, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.taizhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.wenzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.chuzhou-zj, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.fuzhou, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.xinghua, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.quanzhou, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.zhangzhou, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.jianning, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.yanping, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.shaowu, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.tingzhou, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.funing, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.guangzhou, owner: cn.he-zhen}
+  - {t: "1368-01", unit: ming1582.shaoguan, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.nanxiong, owner: cn.ming}
+  - {t: "1368-01", unit: ming1582.huizhou-gd, owner: cn.he-zhen}
+  - {t: "1368-01", unit: ming1582.chaozhou, owner: cn.chen-youding}
+  - {t: "1368-01", unit: ming1582.zhaoqing, owner: cn.he-zhen}
+  - {t: "1368-01", unit: ming1582.gaozhou, owner: cn.he-zhen}
+  - {t: "1368-01", unit: ming1582.leizhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.lianzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.luoding, owner: cn.he-zhen}
+  - {t: "1368-01", unit: ming1582.qiongzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guilin, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.pingle, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.wuzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.xunzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liuzhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.qingyuan-gx, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.nanning, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.taiping-gx, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.siming, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.zhenan, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.sien, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.tianzhou, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.taiping-sizhou, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.longzhou-gx, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.zhenan-gx, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.chengdu, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.chongqing, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.shunqing, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.baoning, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.kuizhou, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.xuzhou-sc, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.jiading, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.luzhou-sc, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.meizhou, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.qiongzhou-sc, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.yazhou, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.tongchuan, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.longan, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.jianchang-sc, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.songpan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.tianquan, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.lizhou-sc, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.mabian, owner: cn.ming-xia}
+  - {t: "1368-01", unit: ming1582.wusa, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.wumeng, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.dongchuan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.mangbu, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guiyang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.anshun, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.pingyue, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.duyun, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.sinan, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.shiqian, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.tongren, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.sizhou-qz, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.liping, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.zunyi-east, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.bozhou, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.shuixi, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.puding, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.yunnan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.dali, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.chuxiong, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.qujing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yaoan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.wuding, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.linan-yunnan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.chengjiang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guangnan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guangxi-yunnan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.shunning, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.jingdong, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yuanjiang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yongchang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.menghua, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.heqing, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.lijiang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.beisheng, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.zhenyuan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yongning, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liaoxi, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.jinzhou-corridor, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.ningyuan-corridor, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liaoyang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liaonan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.liaodong-east, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.xuanfu, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.jizhen, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.datong-zhen, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.taiyuan-zhen, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yansui, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.ningxia, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.gansu, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.guyuan, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.kaiping, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.daning, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.yingchang, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.ordos, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.ordos-east, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.tumed, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.chahar, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.khalkha, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.oirat, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.karakorum, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.naha, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.jianzhou, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.haixi, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.udige, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.ningguta, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.nurgan, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.hami, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.shazhou, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.handong, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.turfan, owner: cn.east-chagatai}
+  - {t: "1368-01", unit: ming1582.beshbalik, owner: cn.east-chagatai}
+  - {t: "1368-01", unit: ming1582.yarqand, owner: cn.east-chagatai}
+  - {t: "1368-01", unit: ming1582.xining, owner: cn.mongol}
+  - {t: "1368-01", unit: ming1582.kokonor, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.utsang, owner: cn.utsang}
+  - {t: "1368-01", unit: ming1582.dokham, owner: cn.utsang}
+  - {t: "1368-01", unit: ming1582.korea-n, owner: cn.goryeo}
+  - {t: "1368-01", unit: ming1582.korea-c, owner: cn.goryeo}
+  - {t: "1368-01", unit: ming1582.korea-s, owner: cn.goryeo}
+  - {t: "1368-01", unit: ming1582.jiaozhou, owner: cn.dai-viet}
+  - {t: "1368-01", unit: ming1582.jiaozhou-w, owner: cn.dai-viet}
+  - {t: "1368-01", unit: ming1582.thanhhoa, owner: cn.dai-viet}
+  - {t: "1368-01", unit: ming1582.nghean, owner: cn.dai-viet}
+  - {t: "1368-01", unit: ming1582.vijaya, owner: cn.champa}
+  - {t: "1368-01", unit: ming1582.panduranga, owner: cn.champa}
+  - {t: "1368-01", unit: ming1582.taiwan-sw, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.taiwan-s, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.taiwan-n, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.taiwan-central, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.taiwan-east, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.luchuan, owner: cn.luchuan}
+  - {t: "1368-01", unit: ming1582.xishuangbanna, owner: cn.local}
+  - {t: "1368-01", unit: ming1582.mu-bang, owner: cn.local}
+
+# 1368 年
+  - {t: "~1368-01-22", unit: ming1582.jianning, owner: cn.ming, event: cn.1368-fujian, note: "正月進取建寧、延平，陳友定被俘，兩城各有先後。日為推估。"}
+  - {t: "~1368-01-22", unit: ming1582.yanping, owner: cn.ming, event: cn.1368-fujian, note: "正月進取建寧、延平，陳友定被俘，兩城各有先後。日為推估。"}
+  - {t: "~1368-02", unit: ming1582.xinghua, owner: cn.ming, event: cn.1368-fujian, note: "用正月平延平後的接收期表示沿海各府。"}
+  - {t: "~1368-02", unit: ming1582.quanzhou, owner: cn.ming, event: cn.1368-fujian, note: "用正月平延平後的接收期表示沿海各府。"}
+  - {t: "~1368-02", unit: ming1582.zhangzhou, owner: cn.ming, event: cn.1368-fujian, note: "用正月平延平後的接收期表示沿海各府。"}
+  - {t: "~1368-02", unit: ming1582.tingzhou, owner: cn.ming, event: cn.1368-fujian, note: "用正月平延平後的接收期表示沿海各府。"}
+  - {t: "~1368-02", unit: ming1582.funing, owner: cn.ming, event: cn.1368-fujian, note: "用正月平延平後的接收期表示沿海各府。"}
+  - {t: "~1368-02", unit: ming1582.chaozhou, owner: cn.local, event: cn.1368-fujian, note: "陳友定戰敗後潮州的地方駐軍仍在，實控先後待校。"}
+  - {t: "1368-02", unit: ming1582.dongchang, owner: cn.ming, event: cn.1368-dongchang}
+  - {t: "~1368-02", unit: ming1582.dengzhou, owner: cn.ming, event: cn.1368-dongchang, note: "東昌既克，山東平。半島各地接收未必同月。"}
+  - {t: "1368-02", unit: ming1582.baoqing, owner: cn.ming, note: "楊璟克寶慶。"}
+  - {t: "1368-03", unit: ming1582.kaifeng, owner: cn.ming, event: cn.1368-bianliang}
+  - {t: "1368-03", unit: ming1582.nanyang, owner: cn.ming, note: "鄧愈克南陽。"}
+  - {t: "~1368-03", unit: ming1582.guide, owner: cn.ming, note: "沿淮與豫東的州縣接收，月份推估。"}
+  - {t: "~1368-03", unit: ming1582.runing, owner: cn.ming, note: "沿淮與豫東的州縣接收，月份推估。"}
+  - {t: "~1368-04", unit: ming1582.chaozhou, owner: cn.ming, event: cn.1368-guangzhou, note: "閩粵之間的潮州據廣東平節點推估，各縣接管時間不一。"}
+  - {t: "1368-04", unit: ming1582.henan, owner: cn.ming, event: cn.1368-henan}
+  - {t: "~1368-04", unit: ming1582.weihui, owner: cn.ming, event: cn.1368-henan, note: "豫北及汝州各城分批接收，依河南府交接與北伐漸進推估。"}
+  - {t: "~1368-04", unit: ming1582.huaiqing, owner: cn.ming, event: cn.1368-henan, note: "豫北及汝州各城分批接收，依河南府交接與北伐漸進推估。"}
+  - {t: "~1368-04", unit: ming1582.zhangde, owner: cn.ming, event: cn.1368-henan, note: "豫北及汝州各城分批接收，依河南府交接與北伐漸進推估。"}
+  - {t: "~1368-04", unit: ming1582.ruzhou, owner: cn.ming, event: cn.1368-henan, note: "豫北及汝州各城分批接收，依河南府交接與北伐漸進推估。"}
+  - {t: "1368-04", unit: ming1582.guangzhou, owner: cn.ming, event: cn.1368-guangzhou}
+  - {t: "~1368-04", unit: ming1582.huizhou-gd, owner: cn.ming, event: cn.1368-guangzhou, note: "依何真降、廣東平表示珠江和北江等府級接管。"}
+  - {t: "~1368-04", unit: ming1582.zhaoqing, owner: cn.ming, event: cn.1368-guangzhou, note: "依何真降、廣東平表示珠江和北江等府級接管。"}
+  - {t: "~1368-04", unit: ming1582.gaozhou, owner: cn.ming, event: cn.1368-guangzhou, note: "依何真降、廣東平表示珠江和北江等府級接管。"}
+  - {t: "~1368-04", unit: ming1582.luoding, owner: cn.ming, event: cn.1368-guangzhou, note: "依何真降、廣東平表示珠江和北江等府級接管。"}
+  - {t: "1368-04", unit: ming1582.yongzhou, owner: cn.ming, note: "楊璟克永州。"}
+  - {t: "1368-05", unit: ming1582.wuzhou, owner: cn.ming, event: cn.1368-wuzhou}
+  - {t: "1368-05", unit: ming1582.xunzhou, owner: cn.ming, event: cn.1368-wuzhou}
+  - {t: "1368-06", unit: ming1582.qiongzhou, owner: cn.ming, note: "海南、海北諸道降。"}
+  - {t: "1368-06", unit: ming1582.leizhou, owner: cn.ming, note: "海南、海北諸道降。"}
+  - {t: "1368-06", unit: ming1582.lianzhou, owner: cn.ming, note: "海南、海北諸道降。"}
+  - {t: "1368-06", unit: ming1582.guilin, owner: cn.ming, event: cn.1368-guilin}
+  - {t: "~1368-07", unit: ming1582.pingle, owner: cn.ming, event: cn.1368-guilin, note: "由桂北、桂中往邕州等地推展。左江土司部分留地方色。"}
+  - {t: "~1368-07", unit: ming1582.liuzhou, owner: cn.ming, event: cn.1368-guilin, note: "由桂北、桂中往邕州等地推展。左江土司部分留地方色。"}
+  - {t: "~1368-07", unit: ming1582.qingyuan-gx, owner: cn.ming, event: cn.1368-guilin, note: "由桂北、桂中往邕州等地推展。左江土司部分留地方色。"}
+  - {t: "~1368-07", unit: ming1582.nanning, owner: cn.ming, event: cn.1368-guilin, note: "由桂北、桂中往邕州等地推展。左江土司部分留地方色。"}
+  - {t: "~1368-07", unit: ming1582.taiping-gx, owner: cn.ming, event: cn.1368-guilin, note: "由桂北、桂中往邕州等地推展。左江土司部分留地方色。"}
+  - {t: "1368-閏07", unit: ming1582.hejian, owner: cn.ming, note: "明軍趨通州前經直沽、河西務等北運河要點。"}
+  - {t: "1368-08", unit: ming1582.shuntian, owner: cn.ming, event: cn.1368-takes-dadu}
+  - {t: "~1368-08", unit: ming1582.yongping, owner: cn.ming, event: cn.1368-takes-dadu, note: "元都衞畿和燕山東麓於北平接收前後改隸，實際逐堡的日期待校。"}
+  - {t: "~1368-08", unit: ming1582.jizhen, owner: cn.ming, event: cn.1368-takes-dadu, note: "元都衞畿和燕山東麓於北平接收前後改隸，實際逐堡的日期待校。"}
+  - {t: "~1368-09", unit: ming1582.zhending, owner: cn.ming, note: "徐達定燕南，北平以南各府接收。"}
+  - {t: "~1368-09", unit: ming1582.baoding, owner: cn.ming, note: "徐達定燕南，北平以南各府接收。"}
+  - {t: "~1368-09", unit: ming1582.shunde, owner: cn.ming, note: "徐達定燕南，北平以南各府接收。"}
+  - {t: "~1368-09", unit: ming1582.guangping, owner: cn.ming, note: "徐達定燕南，北平以南各府接收。"}
+  - {t: "~1368-09", unit: ming1582.daming, owner: cn.ming, note: "徐達定燕南，北平以南各府接收。"}
+  - {t: "1368-12", unit: ming1582.taiyuan, owner: cn.ming, event: cn.1368-taiyuan}
+  - {t: "~1368-12", unit: ming1582.pingyang, owner: cn.ming, note: "河東軍政要點漸入明制。"}
+  - {t: "~1368-12", unit: ming1582.qinzhou, owner: cn.ming, note: "河東軍政要點漸入明制。"}
+  - {t: "~1368-12", unit: ming1582.zezhou, owner: cn.ming, note: "河東軍政要點漸入明制。"}
+  - {t: "~1368-12", unit: ming1582.liaozhou, owner: cn.ming, note: "河東軍政要點漸入明制。"}
+  - {t: "~1368-12", unit: ming1582.luzhou-shanxi, owner: cn.ming, note: "河東軍政要點漸入明制。"}
+
+# 1369 年
+  - {t: "1369-01", unit: ming1582.datong, owner: cn.ming, event: cn.1369-datong}
+  - {t: "~1369-01", unit: ming1582.datong-zhen, owner: cn.ming, event: cn.1369-datong, note: "據大同與雁門諸口；九邊的正式建置較晚。"}
+  - {t: "~1369-01", unit: ming1582.taiyuan-zhen, owner: cn.ming, event: cn.1369-datong, note: "據大同與雁門諸口；九邊的正式建置較晚。"}
+  - {t: "1369-03", unit: ming1582.xian, owner: cn.ming, event: cn.1369-xian}
+  - {t: "1369-03", unit: ming1582.fengxiang, owner: cn.ming, event: cn.1369-xian}
+  - {t: "1369-04", unit: ming1582.lintao, owner: cn.ming, event: cn.1369-lintao}
+  - {t: "1369-04", unit: ming1582.gongchang, owner: cn.ming, event: cn.1369-lintao}
+  - {t: "1369-05", unit: ming1582.pingliang, owner: cn.ming}
+  - {t: "1369-05", unit: ming1582.yanan, owner: cn.ming}
+  - {t: "~1369-05", unit: ming1582.guyuan, owner: cn.ming, note: "治所代表明代固原、延綏邊防，早期據軍路推估。"}
+  - {t: "~1369-05", unit: ming1582.yansui, owner: cn.ming, note: "治所代表明代固原、延綏邊防，早期據軍路推估。"}
+  - {t: "1369-06", unit: ming1582.kaiping, owner: cn.ming, event: cn.1369-takes-shangdu}
+  - {t: "~1369-06", unit: ming1582.xuanfu, owner: cn.ming, event: cn.1369-takes-shangdu, note: "明軍控制北平到上都的要道，州衛置廢後見地理志。"}
+  - {t: "~1369-06", unit: ming1582.yanqing, owner: cn.ming, event: cn.1369-takes-shangdu, note: "明軍控制北平到上都的要道，州衛置廢後見地理志。"}
+  - {t: "~1369-06", unit: ming1582.baoan, owner: cn.ming, event: cn.1369-takes-shangdu, note: "明軍控制北平到上都的要道，州衛置廢後見地理志。"}
+  - {t: "1369-08", unit: ming1582.qingyang, owner: cn.ming, event: cn.1369-qingyang}
+
+# 1370 年
+  - {t: "1370-05", unit: ming1582.hanzhong, owner: cn.ming, note: "徐達下興元。"}
+  - {t: "1370-05", unit: ming1582.yingchang, owner: cn.ming, event: cn.1370-takes-yingchang}
+  - {t: "~1370-06", unit: ming1582.yingchang, owner: cn.mongol, event: cn.1370-takes-yingchang, note: "明軍出塞追擊後班師，僅用一期表示佔城。"}
+
+# 1371 年
+  - {t: "1371-02", unit: ming1582.liaoyang, owner: cn.ming, event: cn.1371-liu-yi}
+  - {t: "1371-02", unit: ming1582.liaonan, owner: cn.ming, event: cn.1371-liu-yi}
+  - {t: "~1371-04", unit: ming1582.longan, owner: cn.ming, event: cn.1371-conquers-xia, note: "傅友德取階、文、隆、綿諸州，龍州實控用同階段呈現。"}
+  - {t: "1371-06", unit: ming1582.chongqing, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-06", unit: ming1582.kuizhou, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "~1371-07", unit: ming1582.liaoxi, owner: cn.ming, event: cn.1371-liu-yi, note: "劉益歸明後明廷逐步設衛，廣寧等處用推估接管期。"}
+  - {t: "~1371-07", unit: ming1582.jinzhou-corridor, owner: cn.ming, event: cn.1371-liu-yi, note: "劉益歸明後明廷逐步設衛，廣寧等處用推估接管期。"}
+  - {t: "~1371-07", unit: ming1582.ningyuan-corridor, owner: cn.ming, event: cn.1371-liu-yi, note: "劉益歸明後明廷逐步設衛，廣寧等處用推估接管期。"}
+  - {t: "~1371-07", unit: ming1582.liaodong-east, owner: cn.ming, event: cn.1371-liu-yi, note: "劉益歸明後明廷逐步設衛，廣寧等處用推估接管期。"}
+  - {t: "1371-07", unit: ming1582.chengdu, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.shunqing, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.baoning, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.xuzhou-sc, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.jiading, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.luzhou-sc, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.meizhou, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.qiongzhou-sc, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.yazhou, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.tongchuan, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.tianquan, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.lizhou-sc, owner: cn.ming, event: cn.1371-conquers-xia}
+  - {t: "1371-07", unit: ming1582.mabian, owner: cn.ming, event: cn.1371-conquers-xia}
+
+# 1372 年
+  - {t: "~1372-08", unit: ming1582.ningxia, owner: cn.ming, note: "洪武初明軍取甘肅、河西，衛鎮的形成較晚。"}
+  - {t: "~1372-08", unit: ming1582.gansu, owner: cn.ming, note: "洪武初明軍取甘肅、河西，衛鎮的形成較晚。"}
+
+# 1373 年
+  - {t: "~1373-03", unit: ming1582.xining, owner: cn.ming, note: "河湟地區先後設西寧等衛。"}
+
+# 1375 年
+  - {t: "~1375-06", unit: ming1582.guiyang, owner: cn.ming, note: "貴州宣慰使司與內地交通點先有歸附，其後置衛與府。"}
+  - {t: "~1375-06", unit: ming1582.pingyue, owner: cn.ming, note: "貴州宣慰使司與內地交通點先有歸附，其後置衛與府。"}
+  - {t: "~1375-06", unit: ming1582.duyun, owner: cn.ming, note: "貴州宣慰使司與內地交通點先有歸附，其後置衛與府。"}
+
+# 1377 年
+  - {t: "~1377-06", unit: ming1582.daning, owner: cn.ming, note: "洪武十年李文忠破元軍於大寧附近。初期建衛及實控變動仍待覆核。"}
+
+# 1381 年
+  - {t: "1381-12", unit: ming1582.qujing, owner: cn.ming, event: cn.1381-baishijiang}
+
+# 1382 年
+  - {t: "1382-01", unit: ming1582.yunnan, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "《明史》本紀正月記中慶、澄江、武定等降。"}
+  - {t: "1382-01", unit: ming1582.chuxiong, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "《明史》本紀正月記中慶、澄江、武定等降。"}
+  - {t: "1382-01", unit: ming1582.chengjiang, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "《明史》本紀正月記中慶、澄江、武定等降。"}
+  - {t: "1382-01", unit: ming1582.wuding, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "《明史》本紀正月記中慶、澄江、武定等降。"}
+  - {t: "1382-02", unit: ming1582.linan-yunnan, owner: cn.ming, event: cn.1382-pacifies-yunnan}
+  - {t: "1382-02", unit: ming1582.yaoan, owner: cn.ming, event: cn.1382-pacifies-yunnan}
+  - {t: "1382-02", unit: ming1582.guangxi-yunnan, owner: cn.ming, event: cn.1382-pacifies-yunnan}
+  - {t: "1382-02", unit: ming1582.guangnan, owner: cn.ming, event: cn.1382-pacifies-yunnan}
+  - {t: "1382-閏02", unit: ming1582.dali, owner: cn.ming, event: cn.1382-dali}
+  - {t: "1382-閏02", unit: ming1582.yongchang, owner: cn.ming, event: cn.1382-dali}
+  - {t: "1382-閏02", unit: ming1582.heqing, owner: cn.ming, event: cn.1382-dali}
+  - {t: "1382-閏02", unit: ming1582.lijiang, owner: cn.ming, event: cn.1382-dali}
+  - {t: "~1382-04", unit: ming1582.shunning, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.jingdong, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.yuanjiang, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.menghua, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.beisheng, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.mangbu, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.wusa, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.wumeng, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.dongchuan, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.zhenyuan, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-04", unit: ming1582.yongning, owner: cn.ming, event: cn.1382-pacifies-yunnan, note: "外圍府州先後接管或受封，取進軍、設官階段統一表示。"}
+  - {t: "~1382-05", unit: ming1582.jianchang-sc, owner: cn.ming, note: "取西南代表軍鎮，與府州的置廢分開。"}
+  - {t: "~1382-05", unit: ming1582.songpan, owner: cn.ming, note: "取西南代表軍鎮，與府州的置廢分開。"}
+  - {t: "~1382-06", unit: ming1582.anshun, owner: cn.ming, note: "普定府衛改置，按黔中控制展開表示。"}
+  - {t: "~1382-06", unit: ming1582.puding, owner: cn.ming, note: "普定府衛改置，按黔中控制展開表示。"}
+
+# 1387 年
+  - {t: "1387-06", unit: ming1582.naha, owner: cn.ming, event: cn.1387-naha-surrenders, note: "納哈出投降後以開原一帶主要軍事地盤表示，金山地望有歧說。"}
+
+# 1390 年
+  - {t: "~1390-04", unit: ming1582.hami, owner: cn.hami, note: "哈密改以當地王系有效控制，與北元汗廷關係逐步鬆開。"}
+
+# 1392 年
+  - {t: "1392-07", unit: ming1582.korea-n, owner: cn.joseon, event: cn.1392-yi-seong-gye}
+  - {t: "1392-07", unit: ming1582.korea-c, owner: cn.joseon, event: cn.1392-yi-seong-gye}
+  - {t: "1392-07", unit: ming1582.korea-s, owner: cn.joseon, event: cn.1392-yi-seong-gye}
+
+# 1399 年
+  - {t: "1399-07", unit: ming1582.shuntian, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕軍先控制北平治所，府內拒守或未定處仍有。"}
+  - {t: "~1399-08", unit: ming1582.yongping, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕山以北及北平周圍燕軍控制據點，以地方主導方表示。"}
+  - {t: "~1399-08", unit: ming1582.jizhen, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕山以北及北平周圍燕軍控制據點，以地方主導方表示。"}
+  - {t: "~1399-08", unit: ming1582.yanqing, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕山以北及北平周圍燕軍控制據點，以地方主導方表示。"}
+  - {t: "~1399-08", unit: ming1582.baoan, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕山以北及北平周圍燕軍控制據點，以地方主導方表示。"}
+  - {t: "~1399-08", unit: ming1582.xuanfu, owner: cn.yan-ming, event: cn.1399-jingnan, note: "燕山以北及北平周圍燕軍控制據點，以地方主導方表示。"}
+  - {t: "1399-10", unit: ming1582.daning, owner: cn.yan-ming, event: cn.1399-daning-jingnan, note: "朱棣用原守軍，按軍事控制階段換色。"}
+  - {t: "~1399-11", unit: ming1582.shuntian, owner: [cn.ming, cn.yan-ming], event: cn.1399-jingnan, note: "李景隆圍北平，城中仍由燕軍防守。"}
+  - {t: "1399-12", unit: ming1582.shuntian, owner: cn.yan-ming, event: cn.1399-jingnan}
+
+# 1400 年
+  - {t: "1400-05", unit: ming1582.jinan, owner: [cn.ming, cn.yan-ming], event: cn.1400-jinan-siege, note: "城中明守，燕軍長期圍攻。"}
+  - {t: "1400-08", unit: ming1582.jinan, owner: cn.ming, event: cn.1400-jinan-siege}
+
+# 1402 年
+  - {t: "~1402-05", unit: ming1582.xuzhou, owner: cn.yan-ming, event: cn.1402-lingbi, note: "表示燕軍控制府治及交通線，漸次推到瓜洲渡。"}
+  - {t: "~1402-05", unit: ming1582.yangzhou, owner: cn.yan-ming, event: cn.1402-lingbi, note: "表示燕軍控制府治及交通線，漸次推到瓜洲渡。"}
+  - {t: "1402-06", unit: ming1582.shuntian, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.yongping, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.jizhen, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.yanqing, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.baoan, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.xuanfu, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.daning, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.xuzhou, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+  - {t: "1402-06", unit: ming1582.yangzhou, owner: cn.ming, event: cn.1402-yongle-accession, note: "朱棣即位，兩支明軍不再分色。"}
+
+# 1403 年
+  - {t: "~1403-02", unit: ming1582.daning, owner: cn.mongol, note: "永樂朝移大寧都司於保定，塞外大寧故地由蒙古部眾活動。"}
+  - {t: "~1403-11", unit: ming1582.jianzhou, owner: cn.jianzhou, note: "設建州衛，按本地女真首領管理。額外土官任命不等同明軍直接控制。"}
+
+# 1407 年
+  - {t: "1407-06", unit: ming1582.jiaozhou, owner: cn.ming, event: cn.1407-jiaozhi}
+  - {t: "1407-06", unit: ming1582.jiaozhou-w, owner: cn.ming, event: cn.1407-jiaozhi}
+  - {t: "1407-06", unit: ming1582.thanhhoa, owner: cn.ming, event: cn.1407-jiaozhi}
+  - {t: "1407-06", unit: ming1582.nghean, owner: cn.ming, event: cn.1407-jiaozhi}
+
+# 1409 年
+  - {t: "1409-閏04", unit: ming1582.nurgan, owner: cn.ming, event: cn.1409-nurgan-office, note: "僅代表特林都司據點及黑龍江下游聯繫，周邊女真各部沿用其管理色。"}
+
+# 1410 年
+  - {t: "~1410-02", unit: ming1582.oirat, owner: cn.oirat, note: "瓦剌諸部獨立軍事活動，以漠西代表格顯示。"}
+
+# 1413 年
+  - {t: "1413-02", unit: ming1582.sinan, owner: cn.ming, event: cn.1413-guizhou-province, note: "思州與思南改設流官府，具體設官時間延續至次年。"}
+  - {t: "1413-02", unit: ming1582.shiqian, owner: cn.ming, event: cn.1413-guizhou-province, note: "思州與思南改設流官府，具體設官時間延續至次年。"}
+  - {t: "1413-02", unit: ming1582.tongren, owner: cn.ming, event: cn.1413-guizhou-province, note: "思州與思南改設流官府，具體設官時間延續至次年。"}
+  - {t: "1413-02", unit: ming1582.sizhou-qz, owner: cn.ming, event: cn.1413-guizhou-province, note: "思州與思南改設流官府，具體設官時間延續至次年。"}
+  - {t: "1413-02", unit: ming1582.liping, owner: cn.ming, event: cn.1413-guizhou-province, note: "思州與思南改設流官府，具體設官時間延續至次年。"}
+
+# 1424 年
+  - {t: "~1424-10", unit: ming1582.nghean, owner: cn.dai-viet, note: "黎利向乂安發展並建立根據地，城市圍守時程另有差異。"}
+
+# 1425 年
+  - {t: "~1425-06", unit: ming1582.thanhhoa, owner: cn.dai-viet, note: "藍山軍逐步控制清化附近，部分城寨仍守。"}
+
+# 1426 年
+  - {t: "1426-11", unit: ming1582.jiaozhou, owner: [cn.ming, cn.dai-viet], event: cn.1426-tot-dong, note: "交趾東都周邊長期圍城，明軍守城。"}
+
+# 1427 年
+  - {t: "1427-12", unit: ming1582.jiaozhou, owner: cn.dai-viet, event: cn.1427-withdraw-jiaozhi}
+  - {t: "1427-12", unit: ming1582.jiaozhou-w, owner: cn.dai-viet, event: cn.1427-withdraw-jiaozhi}
+
+# 1430 年
+  - {t: "~1430-09", unit: ming1582.kaiping, owner: cn.mongol, note: "開平衛所遷獨石口。元上都故址所在格回到蒙古草原。"}
+
+# 1435 年
+  - {t: "~1435-01", unit: ming1582.nurgan, owner: cn.local, note: "末期碑刻可見官軍往來。明廷常設官署不再可考，撤點月份為示意。"}
+
+# 1449 年
+  - {t: "1449-02", unit: ming1582.luchuan, owner: cn.local, event: cn.1449-luchuan-end, note: "明軍圍剿後由地方首領分理，格色不延伸到整個滇緬邊地。"}
+  - {t: "~1449-08", unit: ming1582.karakorum, owner: cn.oirat, note: "也先勢大時北方蒙古諸部暫處其控制之下，按漫長分期的代表時點。"}
+  - {t: "~1449-08", unit: ming1582.khalkha, owner: cn.oirat, note: "也先勢大時北方蒙古諸部暫處其控制之下，按漫長分期的代表時點。"}
+
+# 1455 年
+  - {t: "~1455-01", unit: ming1582.karakorum, owner: cn.mongol, note: "也先死後草原各部重組，未細分短期擁立。"}
+  - {t: "~1455-01", unit: ming1582.khalkha, owner: cn.mongol, note: "也先死後草原各部重組，未細分短期擁立。"}
+
+# 1471 年
+  - {t: "1471-03", unit: ming1582.vijaya, owner: cn.dai-viet, event: cn.1471-vijaya-falls}
+
+# 1493 年
+  - {t: "~1493-04", unit: ming1582.hami, owner: cn.turfan, event: cn.1493-hami-crisis}
+
+# 1497 年
+  - {t: "~1497-12", unit: ming1582.hami, owner: cn.hami, event: cn.1497-hami-restored}
+
+# 1514 年
+  - {t: "~1514-07", unit: ming1582.yarqand, owner: cn.yarqand, event: cn.1514-yarqand-khanate}
+  - {t: "~1514-09", unit: ming1582.hami, owner: cn.turfan, note: "此後哈密長期失去獨立政權，各部遷徙與明、吐魯番往來仍繼續。"}
+
+# 1517 年
+  - {t: "~1517-12", unit: ming1582.tumed, owner: cn.tumed, note: "達延汗諸子封部與後來活動區大致形成。"}
+  - {t: "~1517-12", unit: ming1582.ordos, owner: cn.ordos, note: "河套內蒙古各部長期活動，明延綏寧夏等鎮仍在南沿。"}
+  - {t: "~1517-12", unit: ming1582.ordos-east, owner: cn.ordos, note: "河套內蒙古各部長期活動，明延綏寧夏等鎮仍在南沿。"}
+  - {t: "~1517-12", unit: ming1582.chahar, owner: cn.chahar, note: "東部蒙古察哈爾及其汗系的代表範圍。"}
+  - {t: "~1517-12", unit: ming1582.yingchang, owner: cn.chahar, note: "東部蒙古察哈爾及其汗系的代表範圍。"}
+  - {t: "~1517-12", unit: ming1582.kaiping, owner: cn.chahar, note: "東部蒙古察哈爾及其汗系的代表範圍。"}
+  - {t: "~1517-12", unit: ming1582.daning, owner: cn.chahar, note: "東部蒙古察哈爾及其汗系的代表範圍。"}
+  - {t: "~1517-12", unit: ming1582.khalkha, owner: cn.khalkha, note: "漠北喀爾喀活動範圍，分期按蒙古源流和圖集。"}
+  - {t: "~1517-12", unit: ming1582.karakorum, owner: cn.khalkha, note: "漠北喀爾喀活動範圍，分期按蒙古源流和圖集。"}
+
+# 1527 年
+  - {t: "~1527-08", unit: ming1582.sien, owner: cn.ming, event: cn.1528-tianzhou-settlement, note: "土官之爭另記事件，思恩、田州的實控改置逐步展開。"}
+  - {t: "~1527-08", unit: ming1582.tianzhou, owner: cn.ming, event: cn.1528-tianzhou-settlement, note: "土官之爭另記事件，思恩、田州的實控改置逐步展開。"}
+
+# 1533 年
+  - {t: "~1533-01", unit: ming1582.thanhhoa, owner: cn.dai-viet-southern-le, event: cn.1533-le-restoration}
+  - {t: "~1533-01", unit: ming1582.nghean, owner: cn.dai-viet-southern-le, event: cn.1533-le-restoration}
+
+# 1562 年
+  - {t: "~1562-12", unit: ming1582.luchuan, owner: cn.burma, note: "東吁勢力向撣邦及滇緬谷地擴張，土司與明廷亦往來。"}
+  - {t: "~1562-12", unit: ming1582.mu-bang, owner: cn.burma, note: "東吁勢力向撣邦及滇緬谷地擴張，土司與明廷亦往來。"}
+
+# 1582 年
+  - {t: "~1582-08", unit: ming1582.xishuangbanna, owner: cn.burma, note: "車里地帶與東吁關係以勢力範圍示意，實控先後及留存明封有待分辨。"}
+
+# 1592 年
+  - {t: "1592-02", unit: ming1582.ningxia, owner: cn.local, event: cn.1592-ningxia-mutiny, note: "寧夏鎮城軍變而失守，短期控制府級軍政中心。"}
+  - {t: "1592-04", unit: ming1582.korea-s, owner: [cn.japan, cn.joseon], event: cn.1592-imjin-war, note: "釜山港、慶尚若干城失守，全羅仍有朝鮮官軍。"}
+  - {t: "1592-05", unit: ming1582.korea-c, owner: [cn.japan, cn.joseon], event: cn.1592-imjin-war, note: "漢城失守，周圍各道仍有朝鮮官軍和地方義兵。"}
+  - {t: "1592-06", unit: ming1582.korea-n, owner: [cn.japan, cn.joseon], event: cn.1592-pyongyang-lost, note: "日軍至平壤、咸鏡局部，義州等地仍由朝鮮管理。"}
+  - {t: "1592-09", unit: ming1582.ningxia, owner: cn.ming, event: cn.1592-ningxia-recovered}
+  - {t: "~1592-12", unit: ming1582.thanhhoa, owner: cn.dai-viet, event: cn.1533-le-restoration, note: "後黎重取東都，南北兩個控制區復合；北部高平仍有莫氏殘部。"}
+  - {t: "~1592-12", unit: ming1582.nghean, owner: cn.dai-viet, event: cn.1533-le-restoration, note: "後黎重取東都，南北兩個控制區復合；北部高平仍有莫氏殘部。"}
+
+# 1593 年
+  - {t: "1593-01", unit: ming1582.korea-n, owner: cn.joseon, event: cn.1593-pyongyang-recovered}
+  - {t: "1593-04", unit: ming1582.korea-c, owner: cn.joseon, event: cn.1593-hanseong-returned}
+
+# 1598 年
+  - {t: "1598-11", unit: ming1582.korea-s, owner: cn.joseon, event: cn.1598-noryang}
+
+# 1600 年
+  - {t: "~1600-07", unit: ming1582.bozhou, owner: cn.ming, event: cn.1600-hailongtun-falls, note: "破播州後改土歸流，府制設置在次年。"}
+  - {t: "~1600-07", unit: ming1582.zunyi-east, owner: cn.ming, event: cn.1600-hailongtun-falls, note: "破播州後改土歸流，府制設置在次年。"}
+
+# 1616 年
+  - {t: "1616-01", unit: ming1582.jianzhou, owner: cn.qing, event: cn.1616-later-jin}
+
+# 1619 年
+  - {t: "1619-06", unit: ming1582.naha, owner: cn.qing, event: cn.1619-kaiyuan-falls}
+  - {t: "1619-08", unit: ming1582.haixi, owner: cn.qing, event: cn.1619-yehe-falls}
+
+# 1620 年
+  - {t: "~1620-03", unit: ming1582.ningguta, owner: cn.qing, note: "後金東北諸部的合併日期分散，先取寧古塔附近為代表。"}
+
+# 1621 年
+  - {t: "1621-03", unit: ming1582.liaoyang, owner: cn.qing, event: cn.1621-liaoshen, note: "遼沈失守後遼南、鴨綠江一帶明軍多撤，部分港堡另有收復。"}
+  - {t: "1621-03", unit: ming1582.liaonan, owner: cn.qing, event: cn.1621-liaoshen, note: "遼沈失守後遼南、鴨綠江一帶明軍多撤，部分港堡另有收復。"}
+  - {t: "1621-03", unit: ming1582.liaodong-east, owner: cn.qing, event: cn.1621-liaoshen, note: "遼沈失守後遼南、鴨綠江一帶明軍多撤，部分港堡另有收復。"}
+  - {t: "1621-09", unit: ming1582.chongqing, owner: cn.local, event: cn.1621-she-revolt}
+
+# 1622 年
+  - {t: "1622-01", unit: ming1582.liaoxi, owner: cn.qing, event: cn.1622-guangning-falls, note: "廣寧失守，寧遠與錦州方向之棄守、再設防以兩個格表示。"}
+  - {t: "~1622-01", unit: ming1582.jinzhou-corridor, owner: cn.qing, event: cn.1622-guangning-falls, note: "明軍退入關，後金進出走廊。"}
+  - {t: "~1622-01", unit: ming1582.ningyuan-corridor, owner: cn.qing, event: cn.1622-guangning-falls, note: "明軍退入關，後金進出走廊。"}
+  - {t: "~1622-02", unit: ming1582.chongqing, owner: cn.ming, event: cn.1621-she-revolt}
+
+# 1623 年
+  - {t: "~1623-09", unit: ming1582.jinzhou-corridor, owner: cn.ming, note: "孫承宗和袁崇煥依次復設寧遠、錦州及沿線防線；按復防期近似。"}
+  - {t: "~1623-09", unit: ming1582.ningyuan-corridor, owner: cn.ming, note: "孫承宗和袁崇煥依次復設寧遠、錦州及沿線防線；按復防期近似。"}
+
+# 1624 年
+  - {t: "1624-07", unit: ming1582.taiwan-sw, owner: cn.dutch-formosa, event: cn.1624-voc-dayuan}
+
+# 1626 年
+  - {t: "1626-04", unit: ming1582.taiwan-n, owner: cn.spanish-formosa, event: cn.1626-spanish-jilong}
+
+# 1628 年
+  - {t: "~1628-09", unit: ming1582.tumed, owner: cn.chahar, event: cn.1628-ligdan-west, note: "林丹汗西移，控制部分土默川。其餘部眾分散。"}
+  - {t: "~1628-12", unit: ming1582.ordos-east, owner: cn.chahar, event: cn.1628-ligdan-west, note: "河套各部與林丹汗互有攻守，只畫主要活動區。"}
+
+# 1630 年
+  - {t: "~1630-01", unit: ming1582.yongping, owner: cn.qing, event: cn.1629-jisi-raids, note: "後金留守永平，四城的周邊仍有明軍。"}
+  - {t: "1630-05", unit: ming1582.yongping, owner: cn.ming, event: cn.1629-jisi-raids, note: "明軍收復永平等城。"}
+
+# 1632 年
+  - {t: "1632-01", unit: ming1582.dengzhou, owner: cn.local, event: cn.1632-dengzhou-mutiny}
+  - {t: "~1632-05", unit: ming1582.tumed, owner: cn.qing, event: cn.1628-ligdan-west, note: "後金西征，林丹汗退走。留守和正式歸附分次完成。"}
+  - {t: "~1632-05", unit: ming1582.ordos-east, owner: cn.qing, event: cn.1628-ligdan-west, note: "後金西征，林丹汗退走。留守和正式歸附分次完成。"}
+
+# 1633 年
+  - {t: "1633-02", unit: ming1582.dengzhou, owner: cn.ming, note: "明軍收復登州。"}
+
+# 1635 年
+  - {t: "1635-04", unit: ming1582.chahar, owner: cn.qing, event: cn.1635-chahar-surrenders, note: "額哲降後金，漠南納入軍政體系。原漠北喀爾喀地維持其色。"}
+  - {t: "1635-04", unit: ming1582.yingchang, owner: cn.qing, event: cn.1635-chahar-surrenders, note: "額哲降後金，漠南納入軍政體系。原漠北喀爾喀地維持其色。"}
+  - {t: "1635-04", unit: ming1582.kaiping, owner: cn.qing, event: cn.1635-chahar-surrenders, note: "額哲降後金，漠南納入軍政體系。原漠北喀爾喀地維持其色。"}
+  - {t: "1635-04", unit: ming1582.daning, owner: cn.qing, event: cn.1635-chahar-surrenders, note: "額哲降後金，漠南納入軍政體系。原漠北喀爾喀地維持其色。"}
+  - {t: "1635-04", unit: ming1582.ordos, owner: cn.qing, event: cn.1635-chahar-surrenders, note: "額哲降後金，漠南納入軍政體系。原漠北喀爾喀地維持其色。"}
+  - {t: "~1635-08", unit: ming1582.udige, owner: cn.qing, note: "後金連年征收東海女真部，僅畫綏芬河與松花江下游代表點。"}
+
+# 1636 年
+  - {t: "~1636-01", unit: ming1582.taiwan-s, owner: cn.dutch-formosa, event: cn.1635-voc-mattau, note: "荷蘭勢力進入大員以南的西南平原，格界含更南部的社群，實控有差異。"}
+
+# 1641 年
+  - {t: "1641-01", unit: ming1582.henan, owner: cn.dashun, event: cn.1641-luoyang-falls}
+  - {t: "1641-02", unit: ming1582.xiangyang, owner: cn.zhang-xianzhong, event: cn.1641-zhang-xiangyang}
+  - {t: "~1641-03", unit: ming1582.xiangyang, owner: cn.ming, event: cn.1641-zhang-xiangyang, note: "張獻忠離城後未在襄陽建立長期根據地。"}
+  - {t: "1641-04", unit: ming1582.jinzhou-corridor, owner: [cn.ming, cn.qing], event: cn.1641-jinzhou-siege}
+
+# 1642 年
+  - {t: "1642-03", unit: ming1582.jinzhou-corridor, owner: cn.qing, event: cn.1642-jinzhou-surrenders}
+  - {t: "1642-03", unit: ming1582.guide, owner: cn.dashun, note: "按本紀，李自成陷歸德。"}
+  - {t: "1642-08", unit: ming1582.taiwan-n, owner: cn.dutch-formosa, event: cn.1642-jilong-falls}
+  - {t: "1642-09", unit: ming1582.kaifeng, owner: null, event: cn.1642-kaifeng-flood, note: "府城受淹、守軍失去有效治理，洪水後由李自成支配近郊。"}
+  - {t: "~1642-10", unit: ming1582.kaifeng, owner: cn.dashun, event: cn.1642-kaifeng-flood, note: "治所及周圍縣控制變化，城市復建較晚。"}
+  - {t: "~1642-10", unit: ming1582.ruzhou, owner: cn.dashun, event: cn.1642-kaifeng-flood, note: "治所及周圍縣控制變化，城市復建較晚。"}
+  - {t: "1642-11", unit: ming1582.runing, owner: cn.dashun, event: cn.1642-runing-falls}
+  - {t: "1642-12", unit: ming1582.xiangyang, owner: cn.dashun, event: cn.1642-li-xiangyang}
+  - {t: "1642-12", unit: ming1582.dean, owner: cn.dashun, event: cn.1642-li-xiangyang}
+  - {t: "1642-12", unit: ming1582.jingzhou, owner: cn.dashun, event: cn.1642-li-xiangyang}
+  - {t: "~1642-12", unit: ming1582.nanyang, owner: cn.dashun, event: cn.1642-li-xiangyang, note: "南陽及襄陽北方要道，大順此時進軍所經。"}
+
+# 1643 年
+  - {t: "1643-01", unit: ming1582.chengtian, owner: cn.dashun, event: cn.1643-chengtian-falls}
+  - {t: "1643-05", unit: ming1582.wuchang, owner: cn.zhang-xianzhong, event: cn.1643-wuchang-falls}
+  - {t: "1643-05", unit: ming1582.hanyang, owner: cn.zhang-xianzhong, event: cn.1643-wuchang-falls}
+  - {t: "1643-08", unit: ming1582.wuchang, owner: cn.ming, event: cn.1643-zhang-changsha, note: "左良玉復武昌、漢陽。"}
+  - {t: "1643-08", unit: ming1582.hanyang, owner: cn.ming, event: cn.1643-zhang-changsha, note: "左良玉復武昌、漢陽。"}
+  - {t: "1643-08", unit: ming1582.yuezhou, owner: cn.zhang-xianzhong, event: cn.1643-zhang-changsha}
+  - {t: "1643-08", unit: ming1582.changsha, owner: cn.zhang-xianzhong, event: cn.1643-zhang-changsha}
+  - {t: "1643-08", unit: ming1582.hengzhou, owner: cn.zhang-xianzhong, event: cn.1643-zhang-changsha}
+  - {t: "1643-09", unit: ming1582.baoqing, owner: cn.zhang-xianzhong, event: cn.1643-zhang-changsha, note: "《明史》本紀九月記陷寶慶。"}
+  - {t: "1643-10", unit: ming1582.xian, owner: cn.dashun, event: cn.1643-xian-falls}
+  - {t: "~1643-10", unit: ming1582.fengxiang, owner: cn.dashun, event: cn.1643-xian-falls, note: "陝西內地各州陸續接收。"}
+  - {t: "~1643-10", unit: ming1582.yanan, owner: cn.dashun, event: cn.1643-xian-falls, note: "陝西內地各州陸續接收。"}
+  - {t: "~1643-10", unit: ming1582.yansui, owner: cn.dashun, event: cn.1643-xian-falls, note: "陝西內地各州陸續接收。"}
+  - {t: "~1643-11", unit: ming1582.pingliang, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.qingyang, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.guyuan, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.gongchang, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.lintao, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.ningxia, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.gansu, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-11", unit: ming1582.xining, owner: cn.dashun, event: cn.1643-xian-falls, note: "大順分兵向陝甘、寧夏推進，各地交接月份推估。"}
+  - {t: "~1643-12", unit: ming1582.hanzhong, owner: cn.dashun, event: cn.1643-xian-falls, note: "漢中、興安等原陝西明軍政據點，實控先後仍待細查。"}
+  - {t: "~1643-12", unit: ming1582.yuezhou, owner: cn.ming, event: cn.1643-zhang-changsha, note: "張獻忠撤離湖南入蜀，明軍或地方官陸續恢復。"}
+  - {t: "~1643-12", unit: ming1582.changsha, owner: cn.ming, event: cn.1643-zhang-changsha, note: "張獻忠撤離湖南入蜀，明軍或地方官陸續恢復。"}
+  - {t: "~1643-12", unit: ming1582.hengzhou, owner: cn.ming, event: cn.1643-zhang-changsha, note: "張獻忠撤離湖南入蜀，明軍或地方官陸續恢復。"}
+  - {t: "~1643-12", unit: ming1582.baoqing, owner: cn.ming, event: cn.1643-zhang-changsha, note: "張獻忠撤離湖南入蜀，明軍或地方官陸續恢復。"}
+
+# 1644 年
+  - {t: "1644-01", unit: ming1582.kuizhou, owner: cn.zhang-xianzhong, event: cn.1644-zhang-kuizhou}
+  - {t: "1644-02", unit: ming1582.huaiqing, owner: cn.dashun, event: cn.1644-shun-taiyuan}
+  - {t: "1644-02", unit: ming1582.taiyuan, owner: cn.dashun, event: cn.1644-shun-taiyuan}
+  - {t: "1644-02", unit: ming1582.pingyang, owner: cn.dashun, event: cn.1644-shun-taiyuan}
+  - {t: "1644-02", unit: ming1582.luzhou-shanxi, owner: cn.dashun, event: cn.1644-shun-taiyuan}
+  - {t: "~1644-02", unit: ming1582.qinzhou, owner: cn.dashun, event: cn.1644-shun-taiyuan, note: "本紀記汾、太原、潞安、寧武先後失守，附近州格逐步交接。"}
+  - {t: "~1644-02", unit: ming1582.zezhou, owner: cn.dashun, event: cn.1644-shun-taiyuan, note: "本紀記汾、太原、潞安、寧武先後失守，附近州格逐步交接。"}
+  - {t: "~1644-02", unit: ming1582.liaozhou, owner: cn.dashun, event: cn.1644-shun-taiyuan, note: "本紀記汾、太原、潞安、寧武先後失守，附近州格逐步交接。"}
+  - {t: "~1644-02", unit: ming1582.taiyuan-zhen, owner: cn.dashun, event: cn.1644-shun-taiyuan, note: "本紀記汾、太原、潞安、寧武先後失守，附近州格逐步交接。"}
+  - {t: "1644-03", unit: ming1582.shuntian, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.datong, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.datong-zhen, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.xuanfu, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.baoan, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.yanqing, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.baoding, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.zhending, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.shunde, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.guangping, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.daming, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "1644-03", unit: ming1582.hejian, owner: cn.dashun, event: cn.1644-beijing-falls, note: "主路經大同、宣府、居庸進京，旁路沿府州接管畿南。各地投降日先後不一。"}
+  - {t: "~1644-03", unit: ming1582.weihui, owner: cn.dashun, event: cn.1644-beijing-falls, note: "豫北通往畿南的府州據大順軍勢推估。"}
+  - {t: "~1644-03", unit: ming1582.zhangde, owner: cn.dashun, event: cn.1644-beijing-falls, note: "豫北通往畿南的府州據大順軍勢推估。"}
