@@ -178,8 +178,8 @@ tools/build-relief.ts            產生地形圖 → public/data/geo/<單元集>
 ```
 
 ### 主題 `topics`、文化類事件（2026-12-02 起）
-畫面可以切換四個主題：勢力更迭 `power`、思想與文藝 `thought-arts`、文明科技 `tech`、重大事件（各主題 importance 1 的總和，不是標籤）。
-- 時代 `meta.yaml` 寫 `topics: [thought-arts, tech]`，宣告已收集這兩個主題；沒寫的時代只有勢力更迭與重大事件可選，輸出與以前相同。
+畫面可以切換三個主題：勢力更迭 `power`、思想與文藝 `thought-arts`、文明科技 `tech`。另外觀眾可在朝代頁選「要看多少事件」（詳盡／適中／重要＝顯示到 importance 3／2／1），所以每個主題的 importance 都要分級得當。
+- 時代 `meta.yaml` 寫 `topics: [thought-arts, tech]`，宣告已收集這兩個主題；沒寫的時代只有勢力更迭可選，輸出與以前相同。
 - 事件 `topics`（可多選）省略時依 `type` 推定：`work`、`belief` → 思想與文藝；`invention`、`building`、`science` → 文明科技；戰役、政事等 → 勢力更迭。**`story`、`journey` 一定要寫 `topics`**。同時有政治與文化意義的事件（文成公主和親、玄奘取經）保留原 `type`，`topics` 寫多個。
 - 文化類 `type`（決定地圖圖示）：`work` 作品（詩文、典籍、書畫、音樂）、`belief` 思想與宗教、`invention` 發明與技術（含工藝）、`building` 工程與建築、`science` 天文曆法醫學地理、`journey` 交流與旅行。
 - `people`：相關人物（作者、發明者、旅行者），事件卡顯示；文化類事件沒寫會警告。
@@ -229,7 +229,7 @@ routes:
   ```yaml
   title: 東漢歷史地圖
   parts: [han-early, han-end]   # 依時間順序
-  detail: 3                     # 選填
+  detail: 3                     # 選填：「事件多寡」的預設等級（觀眾選過就沿用觀眾的選擇）
   ```
   編譯時依序接成一條：年號、版圖、事件、軌跡串接；同 ID 的勢力合併（存在時間取頭尾、在位者與據點依序串接，後段名稱或旗字不同會自動加 identities，名稱與 kid 以前段為準）。規則：
   - 分段要用同一套單元集，且時間相接：後段 `start` 是前段 `end` 的下一個月。

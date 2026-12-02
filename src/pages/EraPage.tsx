@@ -8,7 +8,7 @@ import { href, useDocTitle } from '../lib/route';
 import { themeColor } from '../theme';
 import type { WorldData } from '../data/schema';
 import { LensTabs } from './RegionPage';
-import { eventsForLens, isCultureLens, lensAvailable, rememberLens, type Lens } from '../lib/lens';
+import { DETAILS, eventsForLens, initialDetail, isCultureLens, lensAvailable, rememberDetail, rememberLens, type Detail, type Lens } from '../lib/lens';
 
 /** 速度 1 時，每秒前進的月數 */
 const BASE_RATE = 1.0;
@@ -50,8 +50,10 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
   data: Data; geo: Geo; start: number; title: string; note?: string; back: { href: string; label: string };
   lens: Lens; onLens: (l: Lens) => void;
 }) {
-  // 依主題篩選事件；呈現的顆粒度：只顯示重要度在 meta.detail 以內的事件（版圖照常變化）
-  const data = useMemo(() => ({ ...full, events: eventsForLens(full.events, lens, full.meta.topics, full.meta.detail) }), [full, lens]);
+  // 依主題篩選事件；事件多寡由孩子自己選（預設 meta.detail），只影響事件，版圖照常變化
+  const [detail, setDetail] = useState<Detail>(() => initialDetail(full.meta.detail));
+  const pickDetail = (d: Detail) => { rememberDetail(d); setDetail(d); };
+  const data = useMemo(() => ({ ...full, events: eventsForLens(full.events, lens, full.meta.topics, detail) }), [full, lens, detail]);
   const [t, setT] = useState(start);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -60,8 +62,8 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
   const [dismissed, setDismissed] = useState<string>();
   const [highlight, setHighlight] = useState<string>();
   const tRef = useRef(t);
-  // 換主題時，原本開著的事件卡可能不屬於新主題
-  useEffect(() => { setSelected(undefined); setDismissed(undefined); }, [lens]);
+  // 換主題或事件多寡時，原本開著的事件卡可能已經不顯示
+  useEffect(() => { setSelected(undefined); setDismissed(undefined); }, [lens, detail]);
 
   // 播放迴圈
   useEffect(() => {
@@ -102,6 +104,7 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
       <header className="title">
         <h1>{title}{note && <small>（{note}）</small>}</h1>
         <LensTabs lens={lens} onPick={onLens} available={(l) => lensAvailable(l, full.meta.topics)} />
+        <DetailTabs detail={detail} onPick={pickDetail} />
       </header>
 
       <Legend data={data} t={t} highlight={highlight} onHighlight={setHighlight} lens={lens} />
@@ -115,6 +118,17 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
         onStep={stepEvent}
         onFollow={setFollow}
         onSelectEvent={(e) => { seek(e.t0 + 0.02); setSelected(e); setPlaying(false); }} />
+    </div>
+  );
+}
+
+/** 要看多少事件：詳盡／適中／重要（說明只在滑鼠移上去時出現；只影響事件，版圖照常變化） */
+function DetailTabs({ detail, onPick }: { detail: Detail; onPick: (d: Detail) => void }) {
+  return (
+    <div className="detail-tabs seg" role="group" aria-label="要看多少事件" title="要看多少事件">
+      {DETAILS.map((d) => (
+        <button key={d.id} className={detail === d.id ? 'on' : ''} title={`要看多少事件：${d.hint}`} onClick={() => onPick(d.id)}>{d.name}</button>
+      ))}
     </div>
   );
 }

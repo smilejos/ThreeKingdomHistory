@@ -213,9 +213,8 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [owners, unitFeatures]);
 
   const activeEvents = useMemo(() => data.events.filter((e) => { const w = eventWindow(e); return t >= w.t0 && t < w.t1; }), [data, Math.floor(t * 4)]);
-  // 主題鏡頭的事件圖示：文化類留 CULTURE_KEEP_MONTHS 個月（縮小變淡），重大事件照一般時間窗
-  const keep = culture ? CULTURE_KEEP_MONTHS : 1.5;
-  const markerEvents = useMemo(() => lens === 'power' ? [] : data.events.filter((e) => t >= e.t0 && t < e.t1 + 1 + keep), [data, lens, keep, Math.floor(t * 4)]);
+  // 文化主題的事件圖示留 CULTURE_KEEP_MONTHS 個月（縮小變淡）
+  const markerEvents = useMemo(() => culture ? data.events.filter((e) => t >= e.t0 && t < e.t1 + 1 + CULTURE_KEEP_MONTHS) : [], [data, culture, Math.floor(t * 4)]);
   const activePlaceIds = useMemo(() => {
     const s = new Set<string>();
     for (const e of activeEvents) { s.add(e.place); e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && s.add(w))); }

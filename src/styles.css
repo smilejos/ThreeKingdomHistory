@@ -208,7 +208,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .period { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 14px; align-items: center; height: 100%; padding: 8px 16px;
   border-radius: 4px; text-decoration: none; border: 1px solid var(--gold); box-shadow: var(--panel-frame); background: var(--panel-bg); }
 .pd-name { font: 900 25px var(--font-title); color: var(--gold-2); letter-spacing: 3px; white-space: nowrap; }
-.pd-years { font: 700 15px var(--font-title); color: var(--on-dark); white-space: nowrap; }
+.pd-years { font: 700 15px var(--font-title); color: var(--on-dark); }
 .pd-info { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .pd-note { font-size: 14px; color: var(--on-dark-soft); }
 .pd-go, .pd-soon { font: 700 14px var(--font-title); white-space: nowrap; border-radius: 2px; padding: 2px 10px; }
@@ -261,3 +261,6 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .card-people span { display: inline-block; font-size: 12px; font-weight: 700; padding: 1px 6px; margin-right: 6px; border-radius: 2px; background: #1C1712; color: #F4E9CC; }
 .title { display: flex; flex-direction: column; align-items: center; }
 .title .lens-tab:disabled { opacity: 0.55; background: rgba(28, 23, 18, 0.75); }
+/* 要看多少事件：主題鍵下方小一號的第二列 */
+.detail-tabs { margin-top: 5px; pointer-events: auto; background: rgba(28, 23, 18, 0.72); }
+.detail-tabs button { font: 700 12px var(--font-title); padding: 2px 10px; white-space: nowrap; cursor: pointer; }

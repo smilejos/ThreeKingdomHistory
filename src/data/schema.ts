@@ -58,14 +58,14 @@ export const TerritoryChange = z.object({
   note: z.string().optional(),
 });
 
-/** 主題：勢力更迭／思想與文藝／文明科技（「重大事件」不是標籤，是各主題 importance 1 的總和） */
+/** 主題：勢力更迭／思想與文藝／文明科技 */
 export const TOPICS = ['power', 'thought-arts', 'tech'] as const;
 export const Topic = z.enum(TOPICS);
 export type TopicT = z.infer<typeof Topic>;
-/** 畫面上的主題鏡頭（多一個「重大事件」） */
-export type Lens = TopicT | 'major';
+/** 畫面上的主題鏡頭 */
+export type Lens = TopicT;
 export const LENSES: { id: Lens; name: string }[] = [
-  { id: 'power', name: '勢力更迭' }, { id: 'thought-arts', name: '思想與文藝' }, { id: 'tech', name: '文明科技' }, { id: 'major', name: '重大事件' },
+  { id: 'power', name: '勢力更迭' }, { id: 'thought-arts', name: '思想與文藝' }, { id: 'tech', name: '文明科技' },
 ];
 /** 文化類事件類型（決定地圖圖示） */
 export const CULTURE_TYPES = ['work', 'belief', 'invention', 'building', 'science', 'journey'] as const;
@@ -212,7 +212,7 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 
 /** 編譯後輸出給前端的資料 */
 export type CompiledData = {
-  /** detail：顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；版圖變更不受影響 */
+  /** detail：預設顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；畫面上可由「事件多寡」切換；版圖變更不受影響 */
   /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
   meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
