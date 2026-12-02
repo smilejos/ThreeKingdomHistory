@@ -419,7 +419,7 @@ events:
     winner: cn.mongol
     kid: "四川的宋軍已抵抗多年。元軍攻下長江和嘉陵江交會處的重慶，附近其他城寨陸續改由元接管。"
     routes:
-      - {polity: cn.mongol, kind: march, path: [cn.hezhou-song, [106.43,29.82], cn.chongqing-song]}
+      - {polity: cn.mongol, kind: march, path: [cn.hezhou-chongqing-song, [106.43,29.82], cn.chongqing-song]}
     sources: ["元史·卷10", "宋史·張珏傳"]
     status: draft
 

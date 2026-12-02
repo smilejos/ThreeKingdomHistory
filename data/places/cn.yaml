@@ -1087,3 +1087,6 @@ places:
   - {id: cn.huazhou-henan, name: "滑州", kind: city, coord: [114.543, 35.564], tier: 3, modern: "河南滑縣道口以東、宋金白馬故治一帶", conf: medium, status: draft}
   - {id: cn.sakya, name: "薩迦", kind: city, coord: [88.02, 28.9], tier: 3, modern: "西藏薩迦寺與薩迦河谷", conf: high, status: draft}
   - {id: cn.luzhou-song, name: "瀘州", kind: city, coord: [105.448, 28.888], tier: 3, modern: "四川瀘州長江、沱江會合處宋代州城一帶", conf: medium, status: draft}
+# 南宋與北宋同 ID 的不同地點，改名後補入
+  - {id: cn.fengzhou-shaanxi-song, name: "鳳州", kind: city, coord: [106.623, 33.945], tier: 3, modern: "陝西鳳縣鳳州鎮舊城", conf: high, status: draft}
+  - {id: cn.hezhou-chongqing-song, name: "合州", kind: city, coord: [106.26, 30.004], tier: 3, modern: "重慶合川嘉陵江與涪江之會", conf: medium, status: draft}

@@ -36,7 +36,7 @@ events:
     winner: cn.mongol
     kid: "曹友聞在漢中西面的山口抵抗，宋軍戰敗。蒙古軍接著從山路向成都平原推進。"
     routes:
-      - {polity: cn.mongol, kind: march, path: [cn.fengzhou-song, cn.xingzhou-han, cn.yangpingguan]}
+      - {polity: cn.mongol, kind: march, path: [cn.fengzhou-shaanxi-song, cn.xingzhou-han, cn.yangpingguan]}
     sources: ["宋史·卷42", "元史·卷2"]
     status: draft
 
@@ -265,7 +265,7 @@ events:
     title: "蒙哥率蒙古軍進入四川"
     start: "1258-04"
     end: "1259-02"
-    place: cn.hezhou-song
+    place: cn.hezhou-chongqing-song
     importance: 2
     sides:
       - {polity: cn.mongol, leaders: ["蒙哥"]}
@@ -273,7 +273,7 @@ events:
     winner: cn.mongol
     kid: "蒙哥帶兵沿嘉陵江方向南下。許多城寨相繼受到攻擊，合州的釣魚城成了重要守地。"
     routes:
-      - {polity: cn.mongol, kind: march, path: [cn.xingyuan-song, cn.yangpingguan, cn.jianmen-pass, cn.langzhou-song, cn.hezhou-song]}
+      - {polity: cn.mongol, kind: march, path: [cn.xingyuan-song, cn.yangpingguan, cn.jianmen-pass, cn.langzhou-song, cn.hezhou-chongqing-song]}
     sources: ["元史·卷3", "宋史·卷44"]
     status: draft
 
@@ -291,7 +291,7 @@ events:
     kid: "蒙古大汗蒙哥進攻四川。王堅等人在山上的釣魚城守了幾個月，蒙古軍最後撤離。"
     detail: "《元史·憲宗紀》記二月軍至合州、七月蒙哥去世。釣魚城維持宋守，部分外城另有戰事。"
     routes:
-      - {polity: cn.mongol, kind: march, path: [cn.langzhou-song, cn.hezhou-song, cn.diaoyu-fort]}
+      - {polity: cn.mongol, kind: march, path: [cn.langzhou-song, cn.hezhou-chongqing-song, cn.diaoyu-fort]}
     sources: ["元史·卷3", "宋史·卷44", "宋史·王堅傳"]
     status: draft
 
