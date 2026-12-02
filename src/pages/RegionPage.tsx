@@ -27,7 +27,7 @@ export function RegionPage({ region, periods, lens }: { region: Region; periods:
               <b className="pd-name">{p.name}</b>
               <span className="pd-info">
                 <span className="pd-years">{years}</span>
-                {p.note && <span className="pd-note">{p.note}</span>}
+                {p.note && <span className="pd-note" title={p.note}>{p.note}</span>}
               </span>
               {ready ? <span className="pd-go">進入 ▶</span> : <span className="pd-soon">製作中</span>}
             </>
