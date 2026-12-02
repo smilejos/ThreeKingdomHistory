@@ -3,6 +3,9 @@ status: draft
 events:
   - id: cn.-499-jiagu
     type: politics
+    topics: [power, thought-arts]
+    people: [孔子, 魯定公, 齊景公]
+    evidence: [record]
     title: 孔子陪魯君在夾谷會齊
     start: "~-499-05"
     place: cn.jiagu
@@ -12,11 +15,14 @@ events:
       - {polity: cn.lu-state, leaders: [魯定公, 孔子]}
       - {polity: cn.qi-warring, leaders: [齊景公]}
     kid: 孔子陪魯定公去和齊景公會面。會後，齊把一些先前占去的田地還給魯。
-    detail: 《春秋》《左傳》魯定公十年夏書會夾谷，確月未定，周正，取約五月。經載齊歸鄆、讙、龜陰田。夾谷地望多說，取萊蕪北境。
+    detail: 《春秋》《左傳》魯定公十年夏書會夾谷，確月未定，周正，取約五月。經載齊歸鄆、讙、龜陰田。夾谷地望多說，取萊蕪北境。《左傳》另寫孔子在會場以禮節處理爭議。
     sources: [春秋·定公十年, 左傳·定公十年, 史記·孔子世家]
 
   - id: cn.-496-confucius-travels
-    type: story
+    type: journey
+    topics: [thought-arts]
+    people: [孔子, 隨行孔門弟子]
+    evidence: [record]
     title: 孔子離開魯國，周遊列國
     start: "~-496-06"
     place: cn.qufu
@@ -100,10 +106,13 @@ events:
 
   - id: cn.-485-wu-han-canal
     type: politics
+    topics: [power, tech]
+    people: [吳王夫差, 吳國開渠與築城工匠]
+    evidence: [record]
     title: 吳築邗城，開水道通江淮
     start: "~-485-09"
     place: cn.guangling-city
-    importance: 2
+    importance: 1
     status: draft
     sides:
       - {polity: cn.wu-state, leaders: [吳王夫差]}
@@ -131,7 +140,10 @@ events:
       - {polity: cn.qi-warring, kind: march, label: 齊軍赴艾陵, path: [cn.linzi, [118.01, 36.59], cn.ailing]}
 
   - id: cn.-483-confucius-returns
-    type: story
+    type: journey
+    topics: [thought-arts]
+    people: [孔子, 冉求, 季康子]
+    evidence: [record]
     title: 孔子回到魯國
     start: "~-483-10"
     place: cn.qufu
@@ -177,6 +189,9 @@ events:
 
   - id: cn.-478-confucius-death
     type: death
+    topics: [power, thought-arts]
+    people: [孔子, 魯哀公, 子貢]
+    evidence: [record]
     title: 孔子在魯國去世
     start: "-478-04"
     place: cn.qufu
@@ -185,7 +200,7 @@ events:
     sides:
       - {polity: cn.lu-state, leaders: [孔子]}
     kid: 孔子在魯國去世。他的學生繼續傳講他的想法，後來的人從《論語》讀到他和學生的問答。
-    detail: 《春秋》《左傳》魯哀公十六年夏四月己丑記孔丘卒，周正。《史記·孔子世家》另作己丑四月。
+    detail: 《春秋》《左傳》魯哀公十六年夏四月己丑記孔丘卒，周正。《史記·孔子世家》另作己丑四月。《左傳》同條另記魯哀公作誄追悼、子貢評論其禮。
     sources: [春秋·哀公十六年, 左傳·哀公十六年, 史記·孔子世家]
 
   - id: cn.-477-juze
