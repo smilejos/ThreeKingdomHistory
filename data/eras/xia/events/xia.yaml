@@ -1,18 +1,22 @@
 events:
   - id: cn.xia-yu-flood
-    type: story
-    title: 大禹治水的傳說
+    type: belief
+    topics: [power, thought-arts]
+    people: [禹]
+    title: 大禹治水與九州的傳說
     start: "~-2069-01"
     place: cn.wangchenggang
     importance: 1
     sides: [{polity: cn.xia, leaders: [禹]}]
-    kid: 傳說大禹帶大家挖水道，讓洪水順著河流走，保護住家和田地。
-    detail: 王城崗只是登封一帶的敘事代表點。斷代工程把夏初約置於前2070年。喇家及積石峽的災害研究有不同解讀，不能證實大禹本人或把各地洪災連成同一事件。
+    kid: 傳說大禹帶大家疏通河道，保護住家和田地。古書還用「九州」來說明故事裡各地的山河和土地。
+    detail: 《尚書·禹貢》按九州描述山川、田土和貢物，反映後世如何想像禹和天下秩序。王城崗是登封一帶的敘事定位，斷代工程所列約前2070年是夏初的時間軸定位。喇家及積石峽的災害研究有不同解讀，目前也缺乏可把這些遺跡與治水傳說相連的證據。
     evidence: [legend, record]
     sources: [尚書·禹貢, 史記·夏本紀, 夏商周斷代工程報告]
 
   - id: cn.xia-wadian
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [瓦店居民]
     title: 禹州瓦店出現大聚落
     start: "~-2059-01"
     place: cn.wadian-yuzhou
@@ -23,7 +27,9 @@ events:
     sources: [河南省文物考古研究院《瓦店》]
 
   - id: cn.xia-wangchenggang
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [王城崗築城者]
     title: 王城崗築起夯土城
     start: "~-2049-01"
     place: cn.wangchenggang
@@ -34,7 +40,9 @@ events:
     sources: [《登封王城崗考古發現與研究（2002—2005）》]
 
   - id: cn.xia-taosi-observatory
-    type: story
+    type: science
+    topics: [power, tech]
+    people: [陶寺居民]
     title: 陶寺的人怎麼觀察日出
     start: "~-2039-01"
     place: cn.taosi
@@ -45,7 +53,9 @@ events:
     sources: [中國社會科學院考古研究所等〈陶寺城址祭祀區大型夯土建築基址發掘簡報〉]
 
   - id: cn.xia-guchengzhai
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [古城寨築城者]
     title: 古城寨的土牆和高臺
     start: "~-2029-01"
     place: cn.guchengzhai
@@ -57,18 +67,22 @@ events:
 
   - id: cn.xia-tushan
     type: story
-    title: 塗山相會的故事
+    topics: [power, thought-arts]
+    people: [禹, 各地首領]
+    title: 塗山相會的傳說
     start: "~-2019-01"
-    place: cn.wangchenggang
+    place: cn.tushan-bengbu
     importance: 2
     sides: [{polity: cn.xia, leaders: [禹]}]
-    kid: 古書說，大禹請各地首領到塗山相會。大家帶著玉器和布帛來見他。
-    detail: 《左傳》說「執玉帛者萬國」，是形容來者眾多。塗山有安徽懷遠、重慶等候選地，王城崗為敘事代表點。
+    kid: 傳說大禹請各地首領到塗山相會。古書說，大家帶著玉器和布帛來見他。
+    detail: 《左傳》說「執玉帛者萬國」，是形容來者眾多。約前2020年供傳說排序。此處標示《水經注》所記淮水旁塗山，今屬安徽蚌埠市禹會區，鄰近懷遠。古書另有重慶等不同的塗山傳統，相會的確切地點仍有爭議。
     evidence: [legend, record]
-    sources: [左傳·哀公七年]
+    sources: [左傳·哀公七年, 水經注·卷30·淮水]
 
   - id: cn.xia-shimao
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [石峁築城者]
     title: 石峁築起石頭大城
     start: "~-2009-01"
     place: cn.shimao
@@ -79,7 +93,9 @@ events:
     sources: [陝西省考古研究院等《神木石峁遺址東門址》, 孫周勇等〈石峁遺址的考古發現與研究綜述〉]
 
   - id: cn.xia-qijia-bronze
-    type: story
+    type: invention
+    topics: [power, tech]
+    people: [齊家文化工匠]
     title: 齊家聚落留下早期銅器
     start: "~-1999-01"
     place: cn.huangniangniangtai
@@ -91,6 +107,8 @@ events:
 
   - id: cn.xia-qi-succession
     type: succession
+    topics: [power]
+    people: [禹, 啟, 益]
     title: 傳說中的啟繼位
     start: "~-1979-01"
     place: cn.wangchenggang
@@ -103,18 +121,22 @@ events:
 
   - id: cn.xia-gan
     type: story
+    topics: [power]
+    people: [啟, 有扈氏]
     title: 啟和有扈氏交戰的故事
     start: "~-1959-01"
     place: cn.wangchenggang
     importance: 2
     sides: [{polity: cn.xia, leaders: [啟]}]
-    kid: 古書說，有扈氏不接受啟的領導，雙方在一個叫「甘」的地方交戰。
+    kid: 傳說有扈氏不接受啟的領導，雙方在一個叫「甘」的地方交戰。
     detail: 《尚書·甘誓》及《史記》的傳世記載。甘常被比定在關中，精確地望與事件年份未定，地圖點沿用夏故事的代表位置。
     evidence: [legend, record]
     sources: [尚書·甘誓, 史記·夏本紀]
 
   - id: cn.xia-shimao-carvings
-    type: story
+    type: work
+    topics: [power, thought-arts]
+    people: [石峁石雕工匠]
     title: 石峁工匠刻出石雕
     start: "~-1949-01"
     place: cn.shimao
@@ -126,18 +148,22 @@ events:
 
   - id: cn.xia-taikang
     type: story
+    topics: [power]
+    people: [太康, 有窮后羿]
     title: 太康失去王位的傳說
     start: "~-1939-01"
     place: cn.wangchenggang
     importance: 2
     sides: [{polity: cn.xia, leaders: [太康]}]
-    kid: 古書說，太康一度失去王位，有窮氏的首領后羿掌握了大權。
+    kid: 傳說太康一度失去王位，有窮氏的首領后羿掌握了大權。
     detail: 《史記》寫太康失國，有窮后羿的故事見《左傳》。《尚書·五子之歌》的篇章傳承有爭議。年代和位置只供故事排序。
     evidence: [legend, record]
     sources: [史記·夏本紀, 左傳·襄公四年]
 
   - id: cn.xia-shijiahe-jade
-    type: story
+    type: work
+    topics: [power, thought-arts, tech]
+    people: [石家河玉工]
     title: 石家河工匠琢出小玉器
     start: "~-1929-01"
     place: cn.shijiahe
@@ -148,7 +174,9 @@ events:
     sources: [湖北省文物考古研究所等《肖家屋脊》, 〈譚家嶺遺址考古發掘新收穫〉]
 
   - id: cn.xia-baodun-rice
-    type: story
+    type: invention
+    topics: [power, tech]
+    people: [寶墩農人]
     title: 成都平原的稻米和小米
     start: "~-1909-01"
     place: cn.baodun-site
@@ -159,7 +187,9 @@ events:
     sources: [d’Alpoim Guedes 等〈Site of Baodun yields earliest evidence for the spread of rice and foxtail millet to south-west China〉]
 
   - id: cn.xia-yueshi
-    type: story
+    type: invention
+    topics: [power, tech]
+    people: [岳石文化陶工]
     title: 海岱地區出現岳石陶器
     start: "~-1899-01"
     place: cn.dongyueshi
@@ -170,7 +200,9 @@ events:
     sources: [山東省文物考古研究所《東岳石遺址》, 《城子崖》]
 
   - id: cn.xia-xinzhai
-    type: story
+    type: invention
+    topics: [power, tech]
+    people: [新砦陶工]
     title: 新砦陶器接起兩個時期
     start: "~-1859-01"
     place: cn.xinzhai
@@ -181,7 +213,9 @@ events:
     sources: [《新密新砦——1999—2000年田野考古發掘報告》, 張雪蓮等新砦 AMS 測年研究]
 
   - id: cn.xia-dadianzi
-    type: story
+    type: work
+    topics: [power, thought-arts, tech]
+    people: [大甸子陶工]
     title: 北方大甸子的彩繪陶器
     start: "~-1839-01"
     place: cn.dadianzi
@@ -193,18 +227,22 @@ events:
 
   - id: cn.xia-shaokang
     type: story
+    topics: [power]
+    people: [少康, 有虞氏]
     title: 少康找回王位的傳說
     start: "~-1819-01"
     place: cn.xinzhai
     importance: 1
     sides: [{polity: cn.xia, leaders: [少康]}]
-    kid: 古書說，少康得到有虞氏的幫助，召集支持者，讓夏的王族重新掌權。
+    kid: 傳說少康得到有虞氏的幫助，召集支持者，讓夏的王族重新掌權。
     detail: 《左傳》記述少康奔有虞並收集夏眾。新砦是時間軸的地圖代表點。夏王的個別年份未由斷代工程排出。
     evidence: [legend, record]
     sources: [左傳·襄公四年、哀公元年, 史記·夏本紀]
 
   - id: cn.xia-erlitou-settlement
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [二里頭居民]
     title: 洛陽盆地出現二里頭聚落
     start: "~-1749-01"
     place: cn.erlitou
@@ -215,40 +253,48 @@ events:
     sources: [張雪蓮等〈二里頭遺址的碳十四年代〉, 《二里頭（1999—2006）》]
 
   - id: cn.xia-erlitou-palace
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [二里頭築城者]
     title: 二里頭出現宮殿和大路
     start: "~-1699-01"
     place: cn.erlitou
     importance: 1
     kid: 二里頭有寬闊道路和大型宮殿。考古學家沿著路找到了不同的活動區。
-    detail: 二里頭二期以後的道路格網與大型夯土建築。晚夏、夏商相接及早商等分期對應皆有討論，缺少可直接辨認國名的當時文字。
+    detail: 二里頭二期以後的道路格網與大型夯土建築。約前1700年取自二期開始年代的較早估計，用來代表宮殿區成形。晚夏、夏商相接及早商等分期對應皆有討論，缺少可直接辨認國名的當時文字。
     evidence: [archaeology]
     sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
 
   - id: cn.xia-erlitou-dragon
-    type: story
+    type: work
+    topics: [power, thought-arts]
+    people: [二里頭綠松石工匠]
     title: 小小綠松石拼成一條龍
     start: "~-1689-01"
     place: cn.erlitou
     importance: 1
-    kid: 工匠把許多小塊綠松石排成有眼睛和長身體的龍，做得像一幅彩色拼圖。
-    detail: 宮殿區二號基址三號墓出土大型綠松石龍形器，通常歸二里頭文化第二期。約前1690年為展演代表年。
+    kid: 工匠用許多小塊綠松石拼出長身體的大龍。這條龍陪著人下葬，旁邊還有一個小銅鈴。
+    detail: 二里頭宮殿區三號基址院內的墓葬2002VM3出土大型綠松石龍形器及銅鈴，通常歸二里頭文化第二期，約前1690年為代表年。墓葬位置和隨葬品顯示墓主地位較高，龍的確切寓意仍有不同解讀。
     evidence: [archaeology]
     sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
 
   - id: cn.xia-erlitou-bronze
-    type: story
+    type: invention
+    topics: [power, tech, thought-arts]
+    people: [二里頭鑄銅工匠]
     title: 二里頭工匠鑄出青銅爵
     start: "~-1649-01"
     place: cn.erlitou
     importance: 1
-    kid: 工匠把熔化的銅合金倒進陶製模子，做出帶三隻腳的青銅酒器「爵」。
-    detail: 二里頭文化早期青銅禮器以爵等為代表，器類和作坊有不同分期，取代表年。
+    kid: 工匠用陶模鑄出三隻腳的青銅酒器「爵」。青銅爵是重要的禮器，有些人還把它放進墓裡。
+    detail: 二里頭青銅禮容器主要見於三、四期墓葬，爵是其中較早出現的器類。約前1650年沿用三期起點較早的分期方案作代表，其他測年方案將三期起點推得較晚。
     evidence: [archaeology]
-    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》]
+    sources: [中國社會科學院考古研究所《二里頭（1999—2006）》, 許宏、趙海濤〈二里頭都邑的兩次禮制大變革〉, "Wood、Liu〈A Multivariate Approach to Investigate Metallurgical Technology: The Case of the Chinese Ritual Bronzes〉"]
 
   - id: cn.xia-erlitou-workshop
-    type: story
+    type: invention
+    topics: [power, tech]
+    people: [二里頭鑄銅工匠]
     title: 工坊留下製作青銅器的線索
     start: "~-1629-01"
     place: cn.erlitou
@@ -260,6 +306,8 @@ events:
 
   - id: cn.xia-pre-shang
     type: story
+    topics: [power]
+    people: [商族先公]
     title: 商湯以前的商族
     start: "~-1619-01"
     place: cn.zhengzhou-shangcheng
@@ -272,6 +320,8 @@ events:
 
   - id: cn.xia-jie
     type: story
+    topics: [power]
+    people: [桀, 湯]
     title: 史書中的夏王桀
     start: "~-1609-01"
     place: cn.erlitou
@@ -284,6 +334,8 @@ events:
 
   - id: cn.xia-mingtiao
     type: story
+    topics: [power]
+    people: [湯, 伊尹, 桀]
     title: 史書記載商湯在鳴條勝過夏桀
     start: "~-1599-01"
     place: cn.erlitou

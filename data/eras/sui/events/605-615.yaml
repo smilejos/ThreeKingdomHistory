@@ -19,27 +19,33 @@ events:
 
   - id: cn.605-build-eastern-capital
     type: politics
+    topics: [power, tech]
     title: "隋煬帝下令新建東都洛陽"
     start: "605-03"
-    place: cn.luoyang
+    place: cn.dongdu
     importance: 1
+    people: [楊廣, 楊素, 楊達, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣, 楊素, 楊達, 宇文愷]}
     kid: "楊廣在洛水兩岸建一座新都城，請宇文愷等人主持工程。許多工人和居民從各地來到新城。"
     detail: "三月丁未詔營東京，城址在漢魏洛陽城以西。大業二年正月記東京成，五年正月改稱東都。"
-    sources: [資治通鑑·卷180, 資治通鑑·卷181, 隋書·卷30]
+    sources: [隋書·卷3, 隋書·卷30, 隋書·卷68·宇文愷傳, 資治通鑑·卷180, 資治通鑑·卷181]
     status: draft
 
   - id: cn.605-tongji-canal
     type: politics
+    topics: [power, tech]
     title: "通濟渠和邗溝串起大運河"
     start: "605-03"
-    place: cn.luoyang
+    place: cn.xiyuan-dongdu
     importance: 1
+    people: [楊廣, 皇甫議, 河南及江淮役夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣, 皇甫議]}
     kid: "隋開通濟渠，又整修邗溝，把黃河、淮水和長江連起來。糧船能走得更遠，挖渠也徵用了許多百姓。"
-    detail: "三月辛亥詔開通濟渠，自洛水至黃河，經滎澤、汴水入淮，另修邗溝從山陽至揚子。路線取古水運走廊。"
+    detail: "三月辛亥詔自東京西苑引穀、洛二水通黃河，又從板渚引河水經汴、泗入淮；並整修山陽至揚子的邗溝。地圖標西苑渠首所在區域，路線取古水運走廊。"
     routes:
       - {polity: cn.sui, kind: naval, path: [cn.dongdu, cn.luokou-granary, [114.34, 34.80], [116.45, 33.50], cn.shanyang-canal, cn.guangling-city]}
     sources: [資治通鑑·卷180, 隋書·煬帝紀上]
@@ -47,10 +53,13 @@ events:
 
   - id: cn.605-first-jiangdu-tour
     type: politics
+    topics: [power, tech]
     title: "隋煬帝乘船巡行江都"
     start: "605-08"
     place: cn.guangling-city
     importance: 2
+    people: [楊廣, 王弘, 江淮船工與挽夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
     kid: "楊廣從洛陽乘船到江都。船隊載著官員、士兵和物資，沿新修的水道南下。"
@@ -62,10 +71,13 @@ events:
 
   - id: cn.606-eastern-capital-ready
     type: politics
+    topics: [power, tech]
     title: "洛水兩岸的新都城建成"
     start: "606-01"
     place: cn.dongdu
     importance: 2
+    people: [楊廣, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣, 宇文愷]}
     kid: "東京主要城區建好了，官署和居民陸續進駐。設計都城的宇文愷也因此升官。"
@@ -75,10 +87,13 @@ events:
 
   - id: cn.606-luokou-granary
     type: politics
+    topics: [power, tech]
     title: "洛口倉挖了許多儲糧窖"
     start: "~606-11"
     place: cn.luokou-granary
     importance: 2
+    people: [楊廣, 洛口倉工匠與役夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
     kid: "隋在鞏縣一帶築起大糧倉，把糧食存進地下的窖。隋末，各路隊伍都想拿到這裡的糧食。"
@@ -88,10 +103,13 @@ events:
 
   - id: cn.607-zhu-kuan-sails
     type: politics
+    topics: [power, tech]
     title: "朱寬出海尋訪流求"
     start: "607-03"
     place: cn.fuqing-coast
     importance: 3
+    people: [朱寬, 楊廣]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [朱寬]}
     kid: "隋派朱寬出海，訪問一個史書稱作流求的地方。他回來後，隋還派人再次前往。"
@@ -101,28 +119,34 @@ events:
 
   - id: cn.607-daye-code-and-commanderies
     type: politics
+    topics: [power, thought-arts, tech]
     title: "隋改州為郡，頒行大業律"
     start: "607-04"
     place: cn.daxing
     importance: 2
+    people: [楊廣, 牛弘]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣, 牛弘]}
-    kid: "楊廣把地方的州改稱郡，也請牛弘等人修訂法律。這張地圖使用大業年間的郡格。"
+    kid: "楊廣把地方的州改稱郡，也請官員修訂法律。朝廷還調整了量長短、容量和重量的共同標準。"
     detail: "四月甲申頒行《大業律》，壬辰改州為郡，並改官制與度量權衡。"
-    sources: [資治通鑑·卷180, 隋書·卷29, 隋書·刑法志]
+    sources: [隋書·卷3, 隋書·卷16·律曆志, 隋書·卷29, 隋書·刑法志, 資治通鑑·卷180]
     status: draft
 
   - id: cn.607-jinshi-record
     type: politics
+    topics: [power, thought-arts]
     title: "隋按十科舉薦，史書另記進士科"
     start: "607-04"
-    place: cn.dongdu
-    importance: 2
+    place: cn.daxing
+    importance: 1
+    people: [楊廣]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
-    kid: "隋朝有好幾種挑選官員的辦法。後來的書提到，大業年間有選進士的一科。它怎麼發展成後來的科舉，還要靠史料慢慢拼起來。"
-    detail: "四月甲午，詔五品以上文武官按十科舉人，詔中未列進士科名。《唐摭言》追述進士科始於大業中。進士科確立的年月及科舉起點仍有討論。"
-    sources: [隋書·煬帝紀上, 唐摭言·卷1, 通典·選舉]
+    kid: "隋朝請官員按不同本領舉薦人才。後來的書提到，大業年間有「進士科」。從推薦到考試選官，是一步步發展出來的。"
+    detail: "四月甲午詔五品以上文武官按十科舉人，詔中未列進士科名。《通典》、《唐摭言》把進士科追溯至煬帝時期，後者稱大業中。研究者對進士科創設的確切年份、科舉的判準及起點各有不同看法。三月帝已由江都還長安，五月始鑿太行馳道。"
+    sources: [隋書·卷3·煬帝紀上, 資治通鑑·卷180, 唐摭言·卷1, 通典·卷15·選舉三]
     status: draft
 
   - id: cn.607-northern-tour
@@ -143,10 +167,13 @@ events:
 
   - id: cn.607-pei-ju-maps-west
     type: politics
+    topics: [power, tech]
     title: "裴矩向商人打聽西域路線"
     start: "~607-10"
     place: cn.zhangye-seat
     importance: 2
+    people: [裴矩, 張掖互市的西域商人]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [裴矩]}
     kid: "西域商人常到張掖做生意。裴矩向他們問路、問各地風俗，整理成書和地圖，記下經敦煌西去的幾條路。"
@@ -156,10 +183,13 @@ events:
 
   - id: cn.608-yongji-canal
     type: politics
+    topics: [power, tech]
     title: "永濟渠讓船隊通向涿郡"
     start: "608-01"
     place: cn.yongji-canal
     importance: 1
+    people: [楊廣, 河北開渠役夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
     kid: "隋開挖永濟渠，把水路向北接到涿郡。丁男不夠時，朝廷也徵調了婦女來挖渠。"
@@ -171,15 +201,18 @@ events:
 
   - id: cn.608-wa-envoy
     type: alliance
+    topics: [power, thought-arts]
     title: "倭國使者帶國書來到隋"
     start: "608-03"
     place: cn.dongdu
     importance: 3
+    people: [小野妹子, 裴世清, 楊廣]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
-    kid: "海東的倭國派使者帶來國書。隋後來也派裴世清渡海回訪。"
-    detail: "三月壬戌倭使入貢。《隋書·倭國傳》寫裴清，《通鑑》用裴世清。"
-    sources: [資治通鑑·卷181, 隋書·卷81]
+    kid: "今天的日本當時在隋書裡稱為倭國。使者帶來國書，隋也派人回訪，日本後來又遣使並派學生、僧人來學習。"
+    detail: "《通鑑》三月壬戌記倭使入貢。《隋書·倭國傳》寫隋使裴清，《日本書紀》稱裴世清，並記推古十六年（608）小野妹子等再度出使時，有學生及學問僧同往。"
+    sources: [資治通鑑·卷181, 隋書·卷81·倭國傳, 日本書紀·卷22·推古天皇紀]
     status: draft
 
   - id: cn.608-yiwu-garrison
@@ -218,14 +251,17 @@ events:
 
   - id: cn.609-western-courts-meet
     type: alliance
+    topics: [power, thought-arts]
     title: "西域多國使者在燕支山相會"
     start: "609-06"
     place: cn.yan-zhi-shan
     importance: 2
+    people: [楊廣, 裴矩, 麴伯雅, 伊吾吐屯設]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣, 裴矩]}
     kid: "楊廣西巡到燕支山，高昌王和伊吾等地的使者來見他。張掖附近也接待了這些遠來的客人。"
-    detail: "六月壬子至燕支山，西域多國使者來見。丙辰在張掖觀風殿宴使節。"
+    detail: "六月壬子至燕支山，西域多國使者來見，史載在道旁奏樂歌舞。丙辰在張掖觀風殿宴使節，又演出九部樂與魚龍戲。"
     sources: [資治通鑑·卷181, 隋書·煬帝紀上]
     status: draft
 
@@ -246,30 +282,37 @@ events:
 
   - id: cn.610-jiangnan-canal
     type: politics
+    topics: [power, tech]
     title: "江南河從京口通到餘杭"
-    start: "~610-12"
+    start: "610-12"
     place: cn.qiantang-sui
     importance: 1
+    people: [楊廣, 江南開渠役夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
     kid: "隋把長江南岸的水路接到餘杭。從京口經江南的城鎮，船可以繼續往南走。"
-    detail: "《通鑑》大業六年末記敕穿江南河，京口至餘杭，確月未詳。路線取太湖東側水運走廊。"
+    detail: "《通鑑》繫大業六年十二月敕穿江南河，自京口至餘杭。此日期記下令，竣工月未載。路線取太湖東側水運走廊。"
     routes:
       - {polity: cn.sui, kind: naval, path: [cn.jingkou, cn.piling-sui, cn.wu, [120.75, 30.76], cn.qiantang-sui]}
-    sources: [資治通鑑·卷181, 隋書·煬帝紀上]
+    sources: [資治通鑑·卷181]
     status: draft
 
   - id: cn.611-zhaozhou-bridge
-    type: story
+    type: building
+    topics: [tech]
     title: "李春造的趙州橋"
-    start: "~611-02"
+    start: "~594"
+    end: "~606"
     place: cn.zhaozhou-bridge
-    importance: 2
+    importance: 1
+    people: [李春, 造橋石工]
+    evidence: [record, archaeology]
     sides:
       - {polity: cn.sui, leaders: [李春]}
     kid: "大石拱跨過洨河，橋面能讓人車通過。大拱兩邊的小拱，也能讓漲水時的河水流過去。"
-    detail: "唐人張嘉貞〈石橋銘序〉記洨河石橋為隋匠李春所造。建造起訖年與月份無明文，常見推估約開皇末至大業初段，暫置 611 年示意。"
-    sources: [全唐文·張嘉貞〈石橋銘序〉]
+    detail: "唐人張嘉貞〈石橋銘序〉記洨河石橋為隋匠李春所造，未載起訖年。採約 594 至 606 年的推估作時間軸範圍。橋形仍可辨識大拱與四個小拱，石橋後世曾整修。"
+    sources: [全唐文·張嘉貞·石橋銘序, 林樹涵·趙州橋建造年代考, 吳靜波·趙州橋建造年代再探討]
     status: draft
 
   - id: cn.611-journey-north
@@ -290,14 +333,17 @@ events:
 
   - id: cn.611-wang-bo-song
     type: story
+    topics: [power, thought-arts]
     title: "王薄在長白山聚眾"
     start: "~611-11"
     place: cn.changbai-qi
     importance: 2
+    people: [王薄]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊廣]}
       - {polity: cn.local, leaders: [王薄]}
-    kid: "許多人害怕被徵去打仗。王薄到山東的長白山聚眾，還用歌勸人不要遠赴遼東。"
+    kid: "許多人害怕被徵去打仗。王薄在山東的長白山聚眾，還編了一首歌，勸人別遠赴遼東。"
     detail: "《通鑑》在大業七年徵遼與水患之後敘王薄作〈無向遼東浪死歌〉，確月無載。"
     sources: [資治通鑑·卷181]
     status: draft

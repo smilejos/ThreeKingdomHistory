@@ -73,6 +73,9 @@ events:
 
   - id: cn.1708-atlas-survey
     type: politics
+    topics: [power, tech]
+    people: ["康熙帝", "雷孝思", "杜德美", "白晉"]
+    evidence: [record]
     title: "各地開始實測地圖"
     start: "~1708-06"
     place: "cn.beijing-qing"
@@ -80,6 +83,7 @@ events:
     sides:
       - {polity: "cn.qing", leaders: ["玄燁", "雷孝思"]}
     kid: "清廷派人量各地的位置和距離。這些測量後來用來製作《皇輿全覽圖》。"
+    detail: "康熙四十七年起展開較大範圍的實地測繪，承接先前的局部測量。六月為原資料的約略起點，地圖取委辦地。"
     sources: ["皇輿全覽圖", "清實錄·聖祖仁皇帝實錄"]
     status: draft
 
@@ -96,14 +100,18 @@ events:
     status: draft
 
   - id: cn.1716-kangxi-dict
-    type: politics
+    type: work
+    topics: [thought-arts]
+    people: ["康熙帝", "張玉書", "陳廷敬"]
+    evidence: [inscription]
     title: "《康熙字典》編成"
-    start: "~1716-06"
+    start: "1716-閏03"
     place: "cn.beijing-qing"
     importance: 3
     sides:
       - {polity: "cn.qing", leaders: ["玄燁"]}
     kid: "《康熙字典》按部首排字。讀書人可以比對字音、字義，以及古書怎麼用這個字。"
+    detail: "御製序署康熙五十五年閏三月十九日，以此繫編成。張玉書、陳廷敬先後主持，編纂經多年完成。"
     sources: ["康熙字典·御製序"]
     status: draft
 
@@ -209,6 +217,9 @@ events:
 
   - id: cn.1727-kyakhta-delineation
     type: alliance
+    topics: [power, tech]
+    people: ["策凌", "薩瓦·弗拉季斯拉維奇", "中俄勘界人員"]
+    evidence: [record]
     title: "清俄議定蒙古北界"
     start: "1727-08"
     place: "cn.kyakhta-qing"
@@ -499,6 +510,9 @@ events:
 
   - id: cn.1772-siku-project
     type: politics
+    topics: [power, thought-arts]
+    people: ["乾隆帝", "各省徵書官員"]
+    evidence: [record]
     title: "清廷向各地徵書"
     start: "1772-01"
     place: "cn.beijing-qing"
@@ -589,6 +603,9 @@ events:
 
   - id: cn.1793-macartney
     type: alliance
+    topics: [power, thought-arts]
+    people: ["乾隆帝", "馬戛爾尼", "斯當東"]
+    evidence: [record]
     title: "馬戛爾尼使團到熱河"
     start: "1793-08"
     place: "cn.jehol-qing"
@@ -629,6 +646,9 @@ events:
 
   - id: cn.1796-white-lotus
     type: battle
+    topics: [power, thought-arts]
+    people: ["王聰兒", "姚之富", "白蓮教各地起事者"]
+    evidence: [record]
     title: "白蓮教起事"
     start: "1796-01"
     end: "1804-09"
@@ -640,6 +660,7 @@ events:
     kid: "湖北、四川和陝西等地有隊伍先後起兵。他們常在山區移動，與清兵交戰多年。"
     routes:
       - {polity: "cn.local", kind: "march", path: ["cn.xiangyang", [110.99, 32.81], [109.7, 32.37], [107.73, 32.14], "cn.sichuan-dazhou-qing"]}
+    detail: "「白蓮教」在清廷史料中可指多個地方教派。王聰兒、姚之富所屬是其中一支。"
     sources: ["欽定剿平三省邪匪方略", "清實錄·仁宗睿皇帝實錄"]
     status: draft
 
@@ -682,6 +703,9 @@ events:
 
   - id: cn.1813-heavenly-principle
     type: battle
+    topics: [power, thought-arts]
+    people: ["林清", "天理教信眾"]
+    evidence: [record]
     title: "天理教徒攻入宮門"
     start: "1813-09"
     place: "cn.beijing-qing"

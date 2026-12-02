@@ -61,6 +61,8 @@ events:
 
   - id: cn.-822-xi-jia
     type: story
+    topics: [power, thought-arts]
+    people: [兮甲, 周宣王]
     title: 兮甲盤記下周王出兵和賞賜
     start: "~-822-03"
     place: cn.fenghao
@@ -76,6 +78,8 @@ events:
 
   - id: cn.-822-rong-june
     type: battle
+    topics: [power, thought-arts]
+    people: [尹吉甫, 周軍]
     title: 尹吉甫出征抵擋玁狁
     start: "~-822-06"
     place: cn.bin-xizhou
@@ -181,6 +185,8 @@ events:
 
   - id: cn.-803-shen-xie
     type: founding
+    topics: [power, thought-arts, tech]
+    people: [申伯, 召伯, 周宣王]
     title: 申伯到南方的謝地建城
     start: "~-803-01"
     place: cn.mao-nanyang
@@ -242,6 +248,8 @@ events:
 
   - id: cn.-787-counts-men
     type: politics
+    topics: [power, tech]
+    people: [周宣王, 仲山甫]
     title: 宣王派人到太原清點人口
     start: "~-787-01"
     place: cn.qianmu-jiangrong
@@ -297,7 +305,9 @@ events:
     sources: [史記·晉世家, 史記·十二諸侯年表]
 
   - id: cn.-779-earthquake
-    type: story
+    type: science
+    topics: [tech]
+    people: [伯陽父, 周幽王]
     title: 周都附近發生地震
     start: "~-779-01"
     place: cn.qi
@@ -305,8 +315,8 @@ events:
     status: draft
     sides:
       - {polity: cn.zhou, leaders: [周幽王]}
-    kid: 古書記載，西周王都附近發生地震，岐山也出現崩塌。
-    detail: 《周本紀》《國語》載幽王二年三川震及岐山崩，《十二諸侯年表》對應前780年。三川通常解作涇、渭、洛，確月及震央未詳。
+    kid: 古書記載周都附近發生地震，岐山也有崩塌。當時有人試著用自己的方式解釋大地為什麼會震動。
+    detail: 《周本紀》《國語》載幽王二年三川震及岐山崩，《十二諸侯年表》對應前780年。三川通常解作涇、渭、洛，確月與震央未詳。伯陽父以陰陽解釋地震，反映當時的自然觀。地圖標岐山地區。
     evidence: [record]
     sources: [史記·周本紀, 史記·十二諸侯年表, 國語·周語上]
 
@@ -355,6 +365,8 @@ events:
 
   - id: cn.-773-zheng-consults
     type: politics
+    topics: [power, thought-arts]
+    people: [鄭桓公, 史伯]
     title: 鄭桓公和史伯商量東方出路
     start: "~-773-01"
     place: cn.zheng-huazhou
@@ -362,8 +374,8 @@ events:
     status: draft
     sides:
       - {polity: cn.zheng-state, leaders: [鄭桓公, 史伯]}
-    kid: 鄭桓公擔心周王室的爭端會波及鄭國。他和史伯商量，打算在東方預備一處落腳的地方。
-    detail: 《鄭世家》《國語·鄭語》載鄭桓公與史伯商議並寄帑與賄於虢、鄶，時間難精定；《繫年》所述東方拓展次序有別。西周內只收籌畫，東方實控留後代播放。
+    kid: 鄭桓公問史伯，鄭國可以往哪裡發展。古書還寫了史伯的一個想法：把不同的聲音配在一起，才能奏成音樂。
+    detail: 《鄭世家》《國語·鄭語》載鄭桓公與史伯商議東遷。《鄭語》借這段談話說明「和實生物，同則不繼」，以五聲協調等為例。時間、談話地點均難精定，取原鄭邑為代表。《繫年》記東方拓展的先後有別。
     evidence: [record]
     sources: [史記·鄭世家, 國語·鄭語, 清華簡·繫年]
 

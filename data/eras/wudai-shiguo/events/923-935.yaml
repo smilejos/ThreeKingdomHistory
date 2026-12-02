@@ -210,14 +210,18 @@ events:
 
   - id: cn.928-dongdan-move
     type: migration
+    topics: [power, thought-arts]
     title: "契丹把東丹治所遷往遼陽"
     start: "928-12"
     place: cn.liaoyang-wudai
     importance: 2
+    people: [耶律德光, 耶律倍, 耶律羽之, 渤海移民]
+    evidence: [record]
     sides:
       - {polity: cn.liao, leaders: ["耶律德光"]}
       - {polity: cn.dongdan, leaders: ["耶律倍"]}
     kid: "契丹把東丹的治所移到遼陽，許多渤海舊民也被遷往遼東。"
+    detail: "《遼史》記天顯三年十二月命耶律羽之遷東丹人口以充實東平。東丹沿用渤海的部分官制，治所與人口的遷移把這段制度傳承帶到遼東。地圖路線為遷移方向示意。"
     routes:
       - {polity: cn.dongdan, kind: migration, path: [cn.balhae-sanggyeong, cn.jilin-wudai, cn.liaoyang-wudai]}
     sources: ["遼史·太宗本紀、義宗倍傳"]
@@ -309,15 +313,19 @@ events:
     status: draft
 
   - id: cn.932-nine-classics-start
-    type: story
+    type: invention
+    topics: [tech, thought-arts]
     title: "馮道等奏請雕印《九經》"
     start: "932-02"
     place: cn.dongdu
     importance: 2
+    people: [馮道, 李愚, 國子監校書人員]
+    evidence: [record]
     sides:
       - {polity: cn.li-keyong, leaders: ["馮道", "李愚"]}
     kid: "馮道等請朝廷校對經書，再把字刻到木板上印。這樣就能讓更多人讀到同一套書。"
-    sources: ["資治通鑑·卷277", "資治通鑑·卷291"]
+    detail: "後唐長興三年二月，中書門下奏請以西京石經為校印依據。這一筆記立項，後周廣順三年才由田敏進呈印板。"
+    sources: ["五代會要·卷8·經籍", "資治通鑑·卷277、卷291"]
     status: draft
 
   - id: cn.932-two-sichuan

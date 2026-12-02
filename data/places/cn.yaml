@@ -1726,3 +1726,305 @@ places:
   - {id: cn.foguang-temple, name: 佛光寺, kind: site, coord: [113.39, 38.87], tier: 3, modern: "山西五臺縣豆村鎮", conf: high, status: draft}
   - {id: cn.famen-temple, name: 法門寺, kind: site, coord: [107.9, 34.44], tier: 3, modern: "陝西寶雞扶風縣法門鎮", conf: high, status: draft}
   - {id: cn.shanglinhu-kiln, name: 上林湖越窯遺址, kind: site, coord: [121.31, 30.1], tier: 3, modern: "浙江慈溪市上林湖一帶", conf: high, status: draft}
+
+  - {id: cn.tushan-bengbu, name: 蚌埠塗山, kind: mountain, coord: [117.22, 32.94], tier: 3, modern: 安徽蚌埠市禹會區近懷遠縣的淮河東岸, kid: 淮河旁的塗山是大禹相會傳說的一個候選地。, conf: low, status: draft}
+# 商代文化事件使用的遺址點
+  - {id: cn.xiaoshuangqiao-shang-site, name: 小雙橋遺址, kind: site, coord: [113.558, 34.853], tier: 3, modern: 河南鄭州市石佛鎮小雙橋村一帶, exists: {from: "~-1449", to: "~-1349"}, conf: high, status: draft}
+  - {id: cn.taixi-shang-site, name: 藁城台西商代遺址, kind: site, coord: [114.718, 38.044], tier: 3, modern: 河北石家莊藁城區崗上鎮台西村東北, exists: {from: "~-1399", to: "~-1249"}, conf: high, status: draft}
+  - {id: cn.yinxu-xibeigang-site, name: 殷墟西北岡王陵區, kind: site, coord: [114.313, 36.137], tier: 3, modern: 河南安陽洹河北岸侯家莊至武官村北的高地, exists: {from: "~-1249"}, conf: high, status: draft}
+# 西周文化事件新增地點
+  - {id: cn.lingkou-xiduan-site, name: 零口西段遺址, kind: site, coord: [109.35, 34.48], tier: 3, modern: "陝西西安臨潼零口街西北，西段村東至南羅村南的利簋窖藏區", conf: medium, status: draft}
+  - {id: cn.zhangjiapo-fengjing-site, name: 張家坡西周墓地, kind: site, coord: [108.71, 34.21], tier: 3, modern: "陝西西安灃河西岸馬王街道張家坡村附近，豐京遺址內的井叔家族墓地一帶", conf: medium, status: draft}
+  - {id: cn.beizhao-jinhou-site, name: 北趙晉侯墓地, kind: site, coord: [111.56, 35.74], tier: 3, modern: "山西臨汾曲沃北趙村，天馬—曲村遺址的晉侯墓區", conf: high, status: draft}
+  - {id: cn.yangjiacun-meixian-site, name: 眉縣楊家村窖藏, kind: site, coord: [107.83, 34.27], tier: 3, modern: "陝西寶雞眉縣常興鎮楊家村，取常興一帶的出土區代表點", conf: medium, status: draft}
+  - {id: cn.guo-shangcunling-site, name: 上村嶺虢國墓地, kind: site, coord: [111.21, 34.79], tier: 3, modern: "河南三門峽湖濱區上村嶺，今虢國博物館一帶", conf: high, status: draft}
+  # 春秋文化事件的考古遺址
+  - {id: cn.huoshaoshan-deqing-site, name: 火燒山窯址, kind: site, coord: [119.94, 30.55], tier: 3, modern: "浙江湖州德清縣武康龍山村火燒山窯址一帶", conf: medium, status: draft}
+  - {id: cn.liangdaicun-hancheng-site, name: 梁帶村墓地, kind: site, coord: [110.49, 35.52], tier: 3, modern: "陝西韓城梁帶村兩周墓地一帶", conf: medium, status: draft}
+  - {id: cn.baoxiangsi-huang-tombs-site, name: 寶相寺黃國墓地, kind: site, coord: [114.92, 32.01], tier: 3, modern: "河南信陽光山縣城郊寶相寺北側", conf: medium, status: draft}
+  - {id: cn.lijialou-zheng-tomb-site, name: 李家樓鄭公大墓, kind: site, coord: [113.73, 34.38], tier: 3, modern: "河南鄭州新鄭舊城南門外李家樓", conf: medium, status: draft}
+  - {id: cn.xiasi-xichuan-tombs-site, name: 淅川下寺楚墓, kind: site, coord: [111.49, 32.84], tier: 3, modern: "河南南陽淅川丹江口庫區下寺東溝村一帶，取舊墓區代表點", conf: low, status: draft}
+  - {id: cn.qin-jinggong-mausoleum-site, name: 秦公一號大墓, kind: site, coord: [107.36, 34.46], tier: 3, modern: "陝西寶雞鳳翔雍城以南南指揮村秦公陵園", conf: medium, status: draft}
+  - {id: cn.yinshan-shaoxing-tomb-site, name: 印山越王陵, kind: site, coord: [120.52, 29.93], tier: 3, modern: "浙江紹興柯橋區蘭亭木柵村印山山頂", conf: high, status: draft}
+  - {id: cn.chengqiao-liuhe-tombs-site, name: 六合程橋東周墓, kind: site, coord: [118.78, 32.41], tier: 3, modern: "江蘇南京六合區程橋街道出土區一帶，取代表點", conf: low, status: draft}
+  - {id: cn.niucun-houma-foundry-site, name: 侯馬牛村鑄銅遺址, kind: site, coord: [111.34, 35.61], tier: 3, modern: "山西臨汾侯馬晉國遺址牛村古城南側", conf: medium, status: draft}
+  - {id: cn.houma-covenant-site, name: 侯馬盟誓遺址, kind: site, coord: [111.38, 35.60], tier: 3, modern: "山西臨汾侯馬晉國新田遺址東南的祭祀坑出土區一帶", conf: medium, status: draft}
+  - {id: cn.zhangji-wenxian-covenant-site, name: 溫縣西張計盟誓遺址, kind: site, coord: [113.12, 35.01], tier: 3, modern: "河南焦作溫縣武德鎮西張計村州城舊址東垣外一帶", conf: medium, status: draft}
+  - {id: cn.leigudun-zengyi-tomb-site, name: 擂鼓墩曾侯乙墓, kind: site, coord: [113.35, 31.71], tier: 3, modern: "湖北隨州城西擂鼓墩東團坡一號墓", conf: high, status: draft}
+  # ── 戰國思想與文藝、文明科技 ──
+  - {id: cn.majia-xindu-site, name: 新都馬家木槨墓, kind: site, coord: [104.06, 30.88], tier: 3, modern: "四川成都新都區原馬家鄉普東村，取村落一帶", conf: medium, status: draft}
+  - {id: cn.changtaiguan-xinyang-site, name: 長臺關楚墓, kind: site, coord: [114.02, 32.37], tier: 3, modern: "河南信陽平橋區長臺關鄉小劉莊一帶", conf: medium, status: draft}
+  - {id: cn.jixia-linzi-site, name: 稷下學宮遺址, kind: site, coord: [118.29, 36.85], tier: 3, modern: "山東淄博臨淄區齊故城小城西門外，取學宮推定區", conf: medium, status: draft}
+  - {id: cn.wangshan-jiangling-site, name: 望山楚墓, kind: site, coord: [112.06, 30.45], tier: 3, modern: "湖北荊州荊州區八嶺山一帶望山墓地", conf: medium, status: draft}
+  - {id: cn.pushui-song, name: 濮水故道, kind: ford, coord: [115.29, 35.63], tier: 3, modern: "河南濮陽至山東鄄城一帶的古濮水流域示意", conf: low, status: draft}
+  - {id: cn.baoshan-jingmen-site, name: 包山楚墓, kind: site, coord: [112.18, 30.66], tier: 3, modern: "湖北荊門沙洋縣十里鋪鎮王場村包山崗地", conf: medium, status: draft}
+  - {id: cn.nanyaozhuang-xuyi-site, name: 南窯莊窖藏, kind: site, coord: [118.50, 33.00], tier: 3, modern: "江蘇淮安盱眙縣南窯莊，取盱眙城郊代表位置", conf: low, status: draft}
+  - {id: cn.zhongshan-king-pingshan-site, name: 平山中山王陵, kind: site, coord: [114.14, 38.32], tier: 3, modern: "河北石家莊平山縣三汲鄉，靈壽故城以西的西靈山麓", conf: medium, status: draft}
+  - {id: cn.mashan-jiangling-site, name: 馬山楚墓, kind: site, coord: [112.11, 30.49], tier: 3, modern: "湖北荊州荊州區馬山鎮沙塚村一帶", conf: medium, status: draft}
+  - {id: cn.wenfengta-suizhou-site, name: 文峰塔曾國墓地, kind: site, coord: [113.38, 31.71], tier: 3, modern: "湖北隨州曾都區文峰塔一帶", conf: medium, status: draft}
+  - {id: cn.guodian-jingmen-site, name: 郭店楚墓, kind: site, coord: [112.19, 30.50], tier: 3, modern: "湖北荊門沙洋縣紀山鎮郭店村", conf: medium, status: draft}
+  - {id: cn.jiuliandun-zaoyang-site, name: 九連墩楚墓, kind: site, coord: [112.84, 31.99], tier: 3, modern: "湖北襄陽棗陽市吳店鎮東趙湖村以西", conf: high, status: draft}
+  - {id: cn.lanling-chu, name: 蘭陵, kind: city, coord: [117.88, 34.74], tier: 3, modern: "山東臨沂蘭陵縣蘭陵鎮古城一帶", conf: medium, status: draft}
+  - {id: cn.tingziqiao-deqing-kiln, name: 亭子橋窯址, kind: site, coord: [119.95, 30.58], tier: 3, modern: "浙江湖州德清縣東苕溪流域亭子橋窯址一帶", conf: medium, status: draft}
+  - {id: cn.dali-wei-wall-site, name: 魏長城大荔段, kind: site, coord: [110.04, 34.89], tier: 3, modern: "陝西渭南大荔縣北部許莊一帶，取調查段代表點", conf: medium, status: draft}
+  - {id: cn.guangli-qi-wall-site, name: 齊長城廣里段, kind: site, coord: [116.68, 36.54], tier: 3, modern: "山東濟南長清區廣里村南的齊長城西段", conf: medium, status: draft}
+  - {id: cn.chongquan-qin, name: 重泉, kind: city, coord: [109.70, 34.87], tier: 3, modern: "陝西渭南蒲城縣東南，取秦重泉縣地望", conf: medium, status: draft}
+  - {id: cn.qiujia-shouxian-site, name: 邱家花園出土地, kind: site, coord: [116.79, 32.58], tier: 3, modern: "安徽淮南壽縣邱家花園一帶，鄂君啟節出土地", conf: medium, status: draft}
+  - {id: cn.guwei-huixian-site, name: 固圍村魏墓, kind: site, coord: [113.79, 35.44], tier: 3, modern: "河南新鄉輝縣市固圍村一帶", conf: medium, status: draft}
+  - {id: cn.haojiaping-qingchuan-site, name: 郝家坪墓地, kind: site, coord: [105.24, 32.58], tier: 3, modern: "四川廣元青川縣喬莊鎮郝家坪一帶", conf: medium, status: draft}
+  - {id: cn.yan-wall-chifeng-site, name: 燕長城赤峰段, kind: site, coord: [118.89, 42.18], tier: 3, modern: "內蒙古赤峰市南部，取當地調查的燕長城山地段代表點", conf: low, status: draft}
+  - {id: cn.houduanwan-xinzheng-site, name: 後端灣鑄鐵遺址, kind: site, coord: [113.73, 34.38], tier: 3, modern: "河南鄭州新鄭市倉城村南、雙洎河東岸", conf: medium, status: draft}
+  - {id: cn.guyuan-qin-wall-site, name: 秦長城固原段, kind: site, coord: [106.28, 36.08], tier: 3, modern: "寧夏固原市原州區北部的戰國秦長城調查段代表點", conf: medium, status: draft}
+  - {id: cn.dujiangyan-minjiang-site, name: 都江堰渠首, kind: site, coord: [103.61, 31.00], tier: 3, modern: "四川成都都江堰市岷江出山處的渠首水利遺存", conf: high, status: draft}
+  # 秦的思想與文藝、文明科技地點
+  - {id: cn.yingcheng-nanjun-site, name: 南郡郢城遺址, kind: site, coord: [112.20, 30.39], tier: 3, modern: 湖北荊州紀南文旅區郢城村，秦南郡郡治的考古比定, conf: medium, status: draft}
+  - {id: cn.liye-qianling-site, name: 遷陵（里耶古城）, kind: site, coord: [109.295, 28.789], tier: 3, modern: 湖南湘西龍山縣里耶鎮里耶古城遺址, conf: high, status: draft}
+  - {id: cn.shuihudi-yunmeng-site, name: 睡虎地秦墓, kind: site, coord: [113.733, 31.025], tier: 3, modern: 湖北孝感雲夢縣城關鎮西郊舊火車站北側, conf: high, status: draft}
+  - {id: cn.zhoujiatai-shashi-site, name: 周家臺秦墓, kind: site, coord: [112.22, 30.39], tier: 3, modern: 湖北荊州沙市區關沮鎮清河村一帶，取墓群區域代表點, conf: low, status: draft}
+  - {id: cn.terracotta-pits-lintong, name: 秦陵兵馬俑坑, kind: site, coord: [109.273, 34.385], tier: 3, modern: 陝西西安臨潼區秦始皇陵東側的兵馬俑坑, conf: high, status: draft}
+  - {id: cn.acrobat-pit-lintong, name: 秦陵百戲俑坑, kind: site, coord: [109.2582, 34.3779], tier: 3, modern: 陝西西安臨潼區秦始皇陵東南陪葬坑 K9901, conf: high, status: draft}
+  - {id: cn.chariot-pit-lintong, name: 秦陵銅車馬坑, kind: site, coord: [109.2534, 34.3814], tier: 3, modern: 陝西西安臨潼區秦始皇陵封土西側的銅車馬出土區, conf: medium, status: draft}
+  - {id: cn.stone-armor-pit-lintong, name: 秦陵石鎧甲坑, kind: site, coord: [109.2577, 34.3786], tier: 3, modern: 陝西西安臨潼區秦始皇陵東南陪葬坑 K9801, conf: high, status: draft}
+  - {id: cn.kuaiji-mountain-shaoxing, name: 會稽山, kind: mountain, coord: [120.58, 29.88], tier: 3, modern: 浙江紹興會稽山區，取秦望山為區域代表, conf: medium, status: draft}
+  # 西漢文化事件地點
+  - {id: cn.weiyang-han-palace, name: 未央宮遺址, kind: site, coord: [108.86, 34.30], tier: 3, modern: 陝西西安未央區漢長安城西南部，取未央宮前殿及周邊, conf: high, status: draft}
+  - {id: cn.zhangjiashan-jiangling, name: 江陵張家山漢墓, kind: site, coord: [112.18, 30.37], tier: 3, modern: 湖北荊州荊州區舊江陵磚瓦廠張家山一帶, conf: medium, status: draft}
+  - {id: cn.mawangdui-changsha, name: 馬王堆漢墓, kind: site, coord: [113.02, 28.21], tier: 3, modern: 湖南長沙芙蓉區馬王堆, conf: high, status: draft}
+  - {id: cn.shuanghudui-fuyang, name: 阜陽雙古堆漢墓, kind: site, coord: [115.78, 32.89], tier: 3, modern: 安徽阜陽潁州區阜陽師範大學西湖校區七漁河東側, conf: medium, status: draft}
+  - {id: cn.fangmatan-maiji, name: 放馬灘墓群, kind: site, coord: [106.04, 34.39], tier: 3, modern: 甘肅天水麥積區黨川鎮小隴山放馬灘一帶，取墓區近似點, conf: low, status: draft}
+  - {id: cn.yinqueshan-linyi, name: 銀雀山漢墓, kind: site, coord: [118.35, 35.06], tier: 3, modern: 山東臨沂蘭山區銀雀山西南麓, conf: high, status: draft}
+  - {id: cn.laoguanshan-chengdu, name: 成都老官山漢墓, kind: site, coord: [104.11, 30.75], tier: 3, modern: 四川成都金牛區天回鎮土門社區一帶, conf: medium, status: draft}
+  - {id: cn.huo-qubing-tomb, name: 霍去病墓, kind: site, coord: [108.58, 34.34], tier: 3, modern: 陝西興平南位鎮茂陵東側, conf: high, status: draft}
+  - {id: cn.maoling-settlement, name: 茂陵邑, kind: city, coord: [108.61, 34.35], tier: 3, modern: 陝西興平南位鎮道常村及茂陵陵園以東, conf: medium, status: draft}
+  - {id: cn.nanyue-king-tomb, name: 南越文王墓, kind: site, coord: [113.26, 23.14], tier: 3, modern: 廣東廣州越秀區象崗山, conf: high, status: draft}
+  - {id: cn.mancheng-han-tombs, name: 滿城漢墓, kind: site, coord: [115.30, 38.95], tier: 3, modern: 河北保定滿城區陵山，劉勝與竇綰墓, conf: high, status: draft}
+  - {id: cn.kunming-pool-han, name: 漢昆明池遺址, kind: site, coord: [108.75, 34.18], tier: 3, modern: 陝西西安長安區斗門鎮、石匣口村至南豐村一帶, conf: medium, status: draft}
+  - {id: cn.longshou-canal-pucheng, name: 龍首渠井渠遺址, kind: site, coord: [109.83, 34.99], tier: 3, modern: 陝西渭南蒲城縣永豐鎮河城塬北洛河沿岸一帶, conf: medium, status: draft}
+  - {id: cn.xuanquan-dunhuang, name: 懸泉置遺址, kind: site, coord: [95.33, 40.26], tier: 3, modern: 甘肅敦煌城東、瓜州交界的河西走廊, conf: high, status: draft}
+  - {id: cn.gu-kou-jinghe, name: 白渠渠首遺址, kind: site, coord: [108.60, 34.62], tier: 3, modern: 陝西咸陽涇陽王橋鎮張家山涇河谷口，渠首確址有多說, conf: medium, status: draft}
+  - {id: cn.haihun-hou-tomb, name: 海昏侯劉賀墓, kind: site, coord: [115.94, 29.03], tier: 3, modern: 江西南昌新建區大塘坪鄉觀西村墎墩山, conf: high, status: draft}
+  - {id: cn.bajiaolang-dingzhou, name: 定州八角廊漢墓, kind: site, coord: [114.96, 38.49], tier: 3, modern: 河北定州舊城西南八角廊村南一帶, conf: medium, status: draft}
+  - {id: cn.mingtang-han-changan, name: 漢長安城南郊禮制建築遺址, kind: site, coord: [108.88, 34.25], tier: 3, modern: 陝西西安大土門村及西郊禮制建築群一帶, conf: medium, status: draft}
+  - {id: cn.yuancheng-wei-han, name: 魏郡元城一帶, kind: city, coord: [115.23, 36.28], tier: 3, modern: 河北大名東部至河南南樂西部的漢魏郡河段代表點，決口確址待考, conf: low, status: draft}
+  # 東漢及三國文化事件用地點
+  - {id: cn.baima-temple-luoyang, name: 白馬寺, kind: site, coord: [112.6, 34.72], tier: 3, modern: "河南洛陽白馬寺鎮，取今寺院位置", conf: high, status: draft}
+  - {id: cn.le-cheng-hejian, name: 樂成, kind: city, coord: [116.21, 38.15], tier: 3, modern: "河北獻縣東、河間國治一帶", conf: medium, status: draft}
+  - {id: cn.heming-mountain-han, name: 鶴鳴山, kind: mountain, coord: [103.45, 30.65], tier: 3, modern: "四川大邑鶴鳴鎮近山，張陵所至山址採傳統比定", conf: low, status: draft}
+  - {id: cn.wushi-shrines-jiaxiang, name: 武氏祠, kind: site, coord: [116.39, 35.29], tier: 3, modern: "山東濟寧嘉祥武翟山村北的武氏墓群石刻", conf: high, status: draft}
+  - {id: cn.cangshan-tomb-lanling, name: 蒼山畫像石墓, kind: site, coord: [117.91, 34.85], tier: 3, modern: "山東臨沂蘭陵縣城前村一帶，取出土區近似點", conf: medium, status: draft}
+  - {id: cn.ku-laozi-han, name: 苦縣, kind: city, coord: [115.59, 33.87], tier: 3, modern: "河南鹿邑太清宮鎮一帶，古苦縣與祠址的地望有不同說法", conf: low, status: draft}
+  - {id: cn.heyang-zuofengyi, name: 郃陽, kind: city, coord: [110.15, 35.24], tier: 3, modern: "陝西渭南合陽縣城及近郊，曹全碑原立處未詳", conf: medium, status: draft}
+  - {id: cn.wuyan-dongping-han, name: 無鹽, kind: city, coord: [116.5, 35.91], tier: 3, modern: "山東泰安東平縣無鹽故城一帶，作出土區域代表", conf: medium, status: draft}
+  - {id: cn.jieshi-coast-han, name: 碣石, kind: mountain, coord: [119.16, 39.74], tier: 3, modern: "河北昌黎縣北的碣石山，古碣石地望有異說", conf: low, status: draft}
+  - {id: cn.tongque-terrace-ye, name: 銅雀臺, kind: site, coord: [114.33, 36.33], tier: 3, modern: "河北臨漳鄴北城遺址西側三臺區", conf: medium, status: draft}
+  - {id: cn.zhuran-tomb-maanshan, name: 朱然墓, kind: site, coord: [118.49, 31.67], tier: 3, modern: "安徽馬鞍山雨山區安民村朱然家族墓地", conf: high, status: draft}
+  - {id: cn.shanyang-henei-han, name: 山陽, kind: city, coord: [113.31, 35.23], tier: 3, modern: "河南焦作山陽古城至其東北活動區，聚會地未定", conf: medium, status: draft}
+  - {id: cn.hunu-yuyang-han, name: 狐奴, kind: city, coord: [116.7, 40.18], tier: 3, modern: "北京順義東北至密雲西南潮白河一帶，漢縣地望近似", conf: medium, status: draft}
+  - {id: cn.juyan-han, name: 居延邊塞, kind: city, coord: [101.16, 41.84], tier: 3, modern: "內蒙古額濟納旗額濟納河下游，取居延防線範圍代表", conf: low, status: draft}
+  - {id: cn.xiaoxiantan-kiln-shangyu, name: 小仙壇窯址, kind: site, coord: [120.8, 29.94], tier: 3, modern: "浙江紹興上虞上浦鎮石浦村、四峰山窯址區", conf: medium, status: draft}
+  - {id: cn.leitai-tomb-wuwei, name: 雷臺漢墓, kind: site, coord: [102.64, 37.94], tier: 3, modern: "甘肅武威市涼州區雷臺墓址", conf: high, status: draft}
+  - {id: cn.quan-zhou-han, name: 泉州（漁陽）, kind: city, coord: [116.72, 39.45], tier: 3, modern: "天津武清西南一帶，取漢泉州縣比定點", conf: low, status: draft}
+# 西晉文化事件地點
+  - {id: cn.qinglongshan-yixing-jin-tomb, name: 宜興青龍山晉墓, kind: site, coord: [119.85, 31.26], tier: 3, modern: "江蘇宜興市丁蜀鎮青龍山南麓陶都小學舊址一帶", conf: medium, status: draft}
+  - {id: cn.xinan-yima, name: 新安, kind: city, coord: [111.89, 34.71], tier: 3, modern: "河南義馬石河村新安故城一帶，秦漢至魏晉縣治地望", conf: medium, status: draft}
+  - {id: cn.jinshan-shangyu-kiln, name: 上虞禁山窯址, kind: site, coord: [120.82, 29.92], tier: 3, modern: "浙江紹興市上虞區上浦鎮大善村北禁山南麓", conf: medium, status: draft}
+  - {id: cn.cangyuan-shuinan-temple, name: 倉垣水南寺, kind: site, coord: [114.55, 34.91], tier: 3, modern: "河南開封市祥符區袁坊鄉倉垣城遺址一帶，確切寺址待考", conf: low, status: draft}
+  - {id: cn.jingu-garden-luoyang, name: 金谷園, kind: site, coord: [112.47, 34.76], tier: 3, modern: "河南洛陽市瀍河北部劉家坡至金谷澗一帶，園址界線待考", conf: low, status: draft}
+  - {id: cn.zuo-fen-caizhuang-tomb, name: 左棻墓址所在區, kind: site, coord: [112.69, 34.76], tier: 3, modern: "河南洛陽偃師區首陽山蔡莊一帶，取墓誌出土區域", conf: low, status: draft}
+  - {id: cn.jinpenling-changsha-tombs, name: 長沙金盆嶺晉墓, kind: site, coord: [112.98, 28.17], tier: 3, modern: "湖南長沙市天心區金盆嶺一帶，取墓群出土區域", conf: medium, status: draft}
+  # 南北朝思想與文藝、文明科技事件
+  - {id: cn.chicheng-wei, name: 赤城, kind: city, coord: [115.83, 40.91], tier: 3, modern: "河北張家口赤城縣一帶，北魏長城東端的代表點", conf: low, status: draft}
+  - {id: cn.yongjia-liusong, name: 永嘉, kind: city, coord: [120.65, 28.02], tier: 3, modern: "浙江溫州鹿城區舊城，劉宋永嘉郡治一帶", conf: medium, status: draft}
+  - {id: cn.shaling-tomb-datong, name: 沙嶺壁畫墓, kind: site, coord: [113.41, 40.06], tier: 3, modern: "山西大同市東南沙嶺村一帶", conf: medium, status: draft}
+  - {id: cn.song-shaozu-tomb-datong, name: 宋紹祖墓, kind: site, coord: [113.30, 40.10], tier: 3, modern: "山西大同城北原雁北師範學院施工區所出，座標為近似點", conf: medium, status: draft}
+  - {id: cn.qixia-grottoes-nanjing, name: 棲霞山石窟, kind: site, coord: [118.97, 32.15], tier: 3, modern: "江蘇南京棲霞山中峰西麓千佛巖", conf: high, status: draft}
+  - {id: cn.sima-jinlong-tomb-datong, name: 司馬金龍墓, kind: site, coord: [113.40, 40.04], tier: 3, modern: "山西大同市東南石家寨村一帶", conf: medium, status: draft}
+  - {id: cn.shaolin-temple-songshan, name: 少林寺, kind: site, coord: [112.94, 34.51], tier: 3, modern: "河南登封少室山北麓少林寺", conf: high, status: draft}
+  - {id: cn.maoshan-jurong, name: 茅山, kind: mountain, coord: [119.31, 31.79], tier: 3, modern: "江蘇句容、金壇交界茅山，古稱句曲山", conf: medium, status: draft}
+  - {id: cn.yunfeng-inscriptions-laizhou, name: 雲峰山摩崖石刻, kind: site, coord: [119.99, 37.12], tier: 3, modern: "山東萊州城東南雲峰山，取鄭文公下碑所在山區", conf: medium, status: draft}
+  - {id: cn.kuaiji-nanbei, name: 會稽, kind: city, coord: [120.58, 30.00], tier: 3, modern: "浙江紹興會稽山北古城一帶，會稽郡治，嘉祥寺確址待考", conf: medium, status: draft}
+  - {id: cn.feng-clan-tombs-jingxian, name: 封氏墓群, kind: site, coord: [116.33, 37.63], tier: 3, modern: "河北衡水景縣東南安陵鎮後村一帶", conf: medium, status: draft}
+  - {id: cn.muryeong-tomb-gongju, name: 武寧王陵, kind: site, coord: [127.11, 36.46], tier: 3, modern: "韓國忠清南道公州市宋山里古墳群，百濟熊津時期王陵", conf: high, status: draft}
+  - {id: cn.jinjiacun-tomb-danyang, name: 金家村南朝墓, kind: site, coord: [119.65, 32.04], tier: 3, modern: "江蘇丹陽市建山金家村一帶", conf: medium, status: draft}
+  - {id: cn.gaoyang-qingzhou, name: 高陽郡（青州）, kind: city, coord: [118.20, 36.97], tier: 3, modern: "山東淄博桓臺東部一帶，青州高陽郡治代表點", conf: low, status: draft}
+  - {id: cn.lingshan-tomb-nanjing, name: 靈山南朝墓, kind: site, coord: [118.98, 32.07], tier: 3, modern: "江蘇南京江寧區麒麟門外靈山南麓古墓區", conf: medium, status: draft}
+  - {id: cn.maijishan-grottoes-qinzhou, name: 麥積山石窟, kind: site, coord: [106.00, 34.35], tier: 3, modern: "甘肅天水市麥積區麥積山崖壁", conf: high, status: draft}
+  - {id: cn.guangxiao-temple-guangzhou, name: 制旨寺, kind: site, coord: [113.25, 23.13], tier: 3, modern: "廣東廣州越秀區今光孝寺一帶", conf: high, status: draft}
+  - {id: cn.north-xiangtang-grottoes-handan, name: 北響堂山石窟, kind: site, coord: [114.16, 36.55], tier: 3, modern: "河北邯鄲峰峰礦區鼓山西麓，取北響堂南洞所在區", conf: high, status: draft}
+  - {id: cn.li-xian-tomb-guyuan, name: 李賢夫婦墓, kind: site, coord: [106.24, 36.01], tier: 3, modern: "寧夏固原市原州區西郊深溝村一帶", conf: medium, status: draft}
+  - {id: cn.xu-xianxiu-tomb-taiyuan, name: 徐顯秀墓, kind: site, coord: [112.63, 37.85], tier: 3, modern: "山西太原迎澤區王家峰，北齊壁畫博物館原址", conf: high, status: draft}
+  - {id: cn.fan-cui-tomb-anyang, name: 范粹墓, kind: site, coord: [114.31, 36.22], tier: 3, modern: "河南安陽市區偏北洪河屯村一帶", conf: medium, status: draft}
+  - {id: cn.tiantai-mountain-zhejiang, name: 天台山佛隴, kind: mountain, coord: [121.04, 29.19], tier: 3, modern: "浙江台州天台縣北部天台山，取佛隴修行區", conf: medium, status: draft}
+  - {id: cn.shi-jun-tomb-xian, name: 史君墓, kind: site, coord: [108.99, 34.33], tier: 3, modern: "陝西西安未央區大明宮一帶井上村東，發掘區代表點", conf: medium, status: draft}
+  # ── 東晉十六國的文化事件 ──
+  - {id: cn.jurong-dong-jin, name: 句容, kind: city, coord: [119.17, 31.95], tier: 3, modern: "江蘇句容縣域代表點，葛洪執筆處未詳", conf: low, status: draft}
+  - {id: cn.luofu-ge-hong, name: 羅浮山, kind: mountain, coord: [114.04, 23.27], tier: 3, modern: "廣東博羅羅浮山南麓，取葛洪著述活動區", conf: medium, status: draft}
+  - {id: cn.xiangshan-wang-tombs, name: 象山王氏墓地, kind: site, coord: [118.76, 32.10], tier: 3, modern: "江蘇南京鼓樓區幕府山西南象山", conf: high, status: draft}
+  - {id: cn.beiyuan-jin-tomb-nanjing, name: 北園東晉墓, kind: site, coord: [118.78, 32.06], tier: 3, modern: "江蘇南京大學鼓樓校區北園北大樓後", conf: high, status: draft}
+  - {id: cn.waguan-temple-jiankang, name: 瓦官寺遺址, kind: site, coord: [118.77, 32.02], tier: 3, modern: "江蘇南京秦淮區花露北崗附近", conf: medium, status: draft}
+  - {id: cn.maoshan-shangqing, name: 茅山, kind: mountain, coord: [119.30, 31.79], tier: 3, modern: "江蘇句容與金壇交界，取茅山西側楊、許活動區", conf: medium, status: draft}
+  - {id: cn.juye-canal-dong-jin, name: 巨野水道, kind: ford, coord: [116.19, 35.40], tier: 3, modern: "山東巨野、金鄉間的古巨野澤走廊代表點，水道線位待考", conf: low, status: draft}
+  - {id: cn.gungnae-goguryeo, name: 國內城, kind: capital, coord: [126.19, 41.12], tier: 3, modern: "吉林集安市區高句麗國內城遺址，與丸都山城分列", conf: high, status: draft}
+  - {id: cn.donglin-lushan, name: 廬山東林寺, kind: site, coord: [115.94, 29.60], tier: 3, modern: "江西九江市廬山西北麓，取東林寺祖庭", conf: high, status: draft}
+  - {id: cn.dingjiazha-tomb-5, name: 丁家閘五號墓, kind: site, coord: [98.44, 39.85], tier: 3, modern: "甘肅酒泉肅州區果園鎮丁家閘壁畫墓", conf: high, status: draft}
+  - {id: cn.laoshan-faxian, name: 牢山南岸, kind: ford, coord: [120.67, 36.07], tier: 3, modern: "山東青島嶗山南側海岸一帶，登陸點未定", conf: low, status: draft}
+  - {id: cn.gwanggaeto-stele-jian, name: 好太王碑, kind: site, coord: [126.21, 41.14], tier: 3, modern: "吉林集安市太王一帶，好太王陵東側", conf: high, status: draft}
+  - {id: cn.feng-sufu-tomb-beipiao, name: 馮素弗墓, kind: site, coord: [120.57, 41.88], tier: 3, modern: "遼寧朝陽北票市西官營子一帶", conf: high, status: draft}
+  - {id: cn.bingling-grottoes-yongjing, name: 炳靈寺石窟, kind: site, coord: [103.05, 35.81], tier: 3, modern: "甘肅臨夏永靖縣大寺溝，取石窟群北段", conf: high, status: draft}
+  # 五代十國的文化事件地點（tier 3，只在引用時載入）
+  - {id: cn.qian-seawall-hangzhou, name: 錢氏捍海塘遺址, kind: site, coord: [120.18, 30.22], tier: 3, modern: "浙江杭州上城區南星橋、江城路一帶的吳越海塘遺址", conf: medium, status: draft}
+  - {id: cn.wang-jian-yongling-chengdu, name: 前蜀永陵, kind: site, coord: [104.045, 30.676], tier: 3, modern: "四川成都市金牛區永陵路成都永陵博物館", conf: high, status: draft}
+  - {id: cn.honggu-south-taihang, name: 南太行洪谷一帶, kind: mountain, coord: [112.50, 35.23], tier: 3, modern: "河南濟源以北南太行山區的代表點，洪谷確址未定", conf: low, status: draft}
+  - {id: cn.yaozhou-kiln-huangbao, name: 黃堡耀州窯遺址, kind: site, coord: [109.01, 34.99], tier: 3, modern: "陝西銅川市王益區黃堡鎮南的古窯址", conf: medium, status: draft}
+  - {id: cn.wuta-fuzhou, name: 福州烏塔, aliases: [崇妙保聖堅牢塔], kind: site, coord: [119.30, 26.08], tier: 3, modern: "福建福州市鼓樓區烏石山東麓", conf: high, status: draft}
+  - {id: cn.qingliang-temple-nanjing, name: 清涼道場, aliases: [清涼院], kind: site, coord: [118.76, 32.05], tier: 3, modern: "江蘇南京市鼓樓區清涼山今清涼寺一帶", conf: medium, status: draft}
+  - {id: cn.yunyan-pagoda-suzhou, name: 雲巖寺塔, aliases: [虎丘塔], kind: site, coord: [120.58, 31.34], tier: 3, modern: "江蘇蘇州市姑蘇區虎丘山頂", conf: high, status: draft}
+# 隋的文化事件用地點
+  - {id: cn.longcang-temple-zhengding, name: 龍藏寺, aliases: [隆興寺], kind: site, coord: [114.59, 38.14], tier: 3, modern: "河北石家莊正定縣隆興寺，龍藏寺碑現存處", conf: high, status: draft}
+  - {id: cn.yuhong-tomb-jinyuan, name: 虞弘墓, kind: site, coord: [112.43, 37.68], tier: 3, modern: "山西太原晉源區王郭村南", conf: high, status: draft}
+  - {id: cn.yuquan-temple-dangyang, name: 玉泉寺, kind: site, coord: [111.68, 30.75], tier: 3, modern: "湖北宜昌當陽市玉泉山", conf: high, status: draft}
+  - {id: cn.daxing-shan-temple, name: 大興善寺, kind: site, coord: [108.94, 34.23], tier: 3, modern: "陝西西安市雁塔區，隋唐城靖善坊一帶", conf: high, status: draft}
+  - {id: cn.xiyuan-dongdu, name: 洛陽西苑一帶, kind: site, coord: [112.37, 34.65], tier: 3, modern: "河南洛陽隋唐城西、洛河與澗河以西的皇家園苑區，取苑區代表點", conf: medium, status: draft}
+  - {id: cn.luoshui-mouth-gongyi, name: 洛口（洛水入河處）, kind: ford, coord: [113.09, 34.84], tier: 3, modern: "河南鄭州鞏義河洛鎮附近，古河口帶為代表位置", conf: medium, status: draft}
+  - {id: cn.huiluo-granary-site, name: 回洛倉遺址, kind: site, coord: [112.49, 34.71], tier: 3, modern: "河南洛陽瀍河回族區小李村一帶", conf: high, status: draft}
+  # 北宋思想與文藝、文明科技
+  - {id: cn.yuelu-academy-song, name: "嶽麓書院", kind: site, coord: [112.94, 28.18], tier: 3, modern: "湖南長沙嶽麓山東麓書院", conf: high, status: draft}
+  - {id: cn.songyang-academy-song, name: "嵩陽書院", kind: site, coord: [113.03, 34.48], tier: 3, modern: "河南登封嵩山太室山南麓書院", conf: high, status: draft}
+  - {id: cn.linchuan-fuzhou-song, name: "撫州臨川", kind: city, coord: [116.36, 28.00], tier: 3, modern: "江西撫州臨川區舊城，供州學與墨池地望定位", conf: medium, status: draft}
+  - {id: cn.baochan-mountain-song, name: "褒禪山", kind: mountain, coord: [118.16, 31.78], tier: 3, modern: "安徽馬鞍山含山縣環峰鎮褒禪山華陽洞一帶", conf: medium, status: draft}
+  - {id: cn.lianxi-lushan-song, name: "廬山濂溪書堂", kind: site, coord: [116.01, 29.63], tier: 3, modern: "江西九江廬山北麓蓮花峰一帶，周敦頤晚年濂溪書堂地望", conf: medium, status: draft}
+  - {id: cn.west-lake-hangzhou-song, name: "西湖", kind: ford, coord: [120.14, 30.24], tier: 3, modern: "浙江杭州西湖，蘇堤一帶湖面", conf: high, status: draft}
+  - {id: cn.mizhou-zhucheng-song, name: "密州", kind: city, coord: [119.40, 35.99], tier: 3, modern: "山東諸城舊城，北宋密州治所", conf: high, status: draft}
+  - {id: cn.hengqu-meixian-song, name: "橫渠", kind: city, coord: [107.93, 34.23], tier: 3, modern: "陝西寶雞眉縣橫渠鎮張載講學一帶", conf: medium, status: draft}
+  - {id: cn.shizhong-mountain-hukou, name: "石鐘山", kind: mountain, coord: [116.21, 29.75], tier: 3, modern: "江西九江湖口縣鄱陽湖入江處石鐘山", conf: high, status: draft}
+  - {id: cn.fuzhou-chengyi-song, name: "涪州", kind: city, coord: [107.40, 29.71], tier: 3, modern: "重慶涪陵烏江與長江交會附近宋代州城區", conf: medium, status: draft}
+  - {id: cn.liuhe-pagoda-hangzhou-song, name: "六和塔", kind: site, coord: [120.13, 30.20], tier: 3, modern: "浙江杭州錢塘江北岸月輪山六和塔", conf: high, status: draft}
+  - {id: cn.dule-temple-jizhou-liao, name: "獨樂寺", kind: site, coord: [117.40, 40.05], tier: 3, modern: "天津薊州區漁陽古城獨樂寺", conf: high, status: draft}
+  - {id: cn.ding-kiln-jianci-song, name: "定窯遺址", kind: site, coord: [114.64, 38.70], tier: 3, modern: "河北保定曲陽縣澗磁村至燕山村窯址一帶", conf: medium, status: draft}
+  - {id: cn.qingjing-mosque-quanzhou-song, name: "清淨寺", kind: site, coord: [118.59, 24.91], tier: 3, modern: "福建泉州鯉城區涂門街清淨寺", conf: high, status: draft}
+  - {id: cn.fengguo-temple-yixian-liao, name: "奉國寺", kind: site, coord: [121.24, 41.54], tier: 3, modern: "遼寧錦州義縣舊城東北奉國寺", conf: high, status: draft}
+  - {id: cn.huayan-temple-datong-liao, name: "大同華嚴寺", kind: site, coord: [113.29, 40.09], tier: 3, modern: "山西大同平城區古城內薄伽教藏殿", conf: high, status: draft}
+  - {id: cn.iron-pagoda-kaifeng-song, name: "開封鐵塔", kind: site, coord: [114.37, 34.82], tier: 3, modern: "河南開封鐵塔公園原開寶寺塔", conf: high, status: draft}
+  - {id: cn.longxing-temple-zhengding-song, name: "隆興寺", kind: site, coord: [114.58, 38.15], tier: 3, modern: "河北石家莊正定古城隆興寺摩尼殿", conf: high, status: draft}
+  - {id: cn.luoyang-bridge-quanzhou-song, name: "泉州洛陽橋", kind: site, coord: [118.68, 24.97], tier: 3, modern: "福建泉州洛陽江入海段洛陽橋", conf: high, status: draft}
+  - {id: cn.fogong-pagoda-yingxian-liao, name: "應縣木塔", kind: site, coord: [113.18, 39.57], tier: 3, modern: "山西朔州應縣佛宮寺釋迦塔", conf: high, status: draft}
+  - {id: cn.cizhou-kiln-guantai-song, name: "磁州窯觀臺窯址", kind: site, coord: [114.17, 36.34], tier: 3, modern: "河北邯鄲磁縣觀臺鎮漳河北岸窯址一帶", conf: medium, status: draft}
+  - {id: cn.yaozhou-kiln-huangbao-song, name: "耀州窯黃堡窯址", kind: site, coord: [109.00, 35.00], tier: 3, modern: "陝西銅川王益區黃堡鎮耀州窯遺址", conf: medium, status: draft}
+  - {id: cn.ru-kiln-qingliangsi-song, name: "汝窯清涼寺窯址", kind: site, coord: [113.05, 33.99], tier: 3, modern: "河南平頂山寶豐縣清涼寺村汝窯遺址", conf: medium, status: draft}
+  # 南宋主題事件補用地點
+  - {id: cn.tianning-jiezhou-jin, name: 解州天寧寺, kind: site, coord: [110.85, 34.91], tier: 3, modern: "山西運城鹽湖區解州鎮古城一帶，取寺址地望", conf: medium, status: draft}
+  - {id: cn.jingshan-temple-song, name: 徑山寺, kind: site, coord: [119.70, 30.37], tier: 3, modern: "浙江杭州餘杭區徑山鎮徑山峰上", conf: high, status: draft}
+  - {id: cn.ninghai-muping-jin, name: 寧海軍, kind: city, coord: [121.60, 37.39], tier: 3, modern: "山東煙臺牟平區寧海街道一帶，金代寧海州治", conf: medium, status: draft}
+  - {id: cn.hanquan-academy-jianyang, name: 寒泉精舍, kind: site, coord: [117.95, 27.38], tier: 3, modern: "福建南平建陽區莒口鎮馬伏村寒泉坞一帶", conf: medium, status: draft}
+  - {id: cn.wuyi-academy-yinping, name: 武夷精舍, kind: site, coord: [117.94, 27.64], tier: 3, modern: "福建武夷山九曲溪第五曲隱屏峰下", conf: high, status: draft}
+  - {id: cn.shihu-suzhou, name: 石湖, kind: ford, coord: [120.58, 31.23], tier: 3, modern: "江蘇蘇州城西南石湖，取湖西北范成大別業一帶", conf: medium, status: draft}
+  - {id: cn.xiangshan-academy-guixi, name: 象山精舍, kind: site, coord: [117.04, 28.02], tier: 3, modern: "江西貴溪南部應天山一帶，為陸九淵原講學區的代表點", conf: low, status: draft}
+  - {id: cn.huangsha-shangrao-song, name: 黃沙道, kind: city, coord: [117.81, 28.30], tier: 3, modern: "江西上饒廣信區西南黃沙嶺一帶，道路及詩中茅店確址未定", conf: low, status: draft}
+  - {id: cn.kaoting-academy-jianyang, name: 考亭精舍, kind: site, coord: [118.10, 27.31], tier: 3, modern: "福建南平建陽考亭村，滄洲精舍舊址一帶", conf: medium, status: draft}
+  - {id: cn.sanxiang-yiyang-jin, name: 三鄉, kind: city, coord: [111.98, 34.44], tier: 3, modern: "河南洛陽宜陽縣三鄉鎮一帶", conf: medium, status: draft}
+  - {id: cn.tiantong-temple-song, name: 天童寺, kind: site, coord: [121.78, 29.80], tier: 3, modern: "浙江寧波鄞州區東吳鎮太白山下", conf: high, status: draft}
+  - {id: cn.lingding-estuary-song, name: 零丁洋, kind: ford, coord: [113.67, 22.30], tier: 3, modern: "珠江口零丁洋水域，取內伶仃島西南代表點", conf: medium, status: draft}
+  - {id: cn.anping-bridge-quanzhou, name: 安平橋, kind: site, coord: [118.46, 24.71], tier: 3, modern: "福建泉州晉江安海與南安水頭之間，取橋身中段", conf: high, status: draft}
+  - {id: cn.liuhe-pagoda-qiantang, name: 六和塔, kind: site, coord: [120.13, 30.20], tier: 3, modern: "浙江杭州錢塘江北岸月輪山", conf: high, status: draft}
+  - {id: cn.deshou-palace-linan, name: 德壽宮遺址, kind: site, coord: [120.17, 30.23], tier: 3, modern: "浙江杭州上城區中河路與望江路交叉口東北側", conf: high, status: draft}
+  - {id: cn.wufu-chongan-song, name: 五夫里, kind: city, coord: [118.17, 27.49], tier: 3, modern: "福建武夷山市五夫鎮歷史街區一帶", conf: medium, status: draft}
+  - {id: cn.jiurishan-wind-quanzhou, name: 九日山祈風石刻, kind: site, coord: [118.50, 24.96], tier: 3, modern: "福建泉州南安豐州鎮九日山摩崖題刻區", conf: high, status: draft}
+  - {id: cn.baodingshan-dazu-song, name: 寶頂山石刻, kind: site, coord: [105.79, 29.70], tier: 3, modern: "重慶大足寶頂鎮大佛灣", conf: high, status: draft}
+  - {id: cn.nanhai-one-chuanshan, name: 南海一號沉船水域, kind: site, coord: [112.05, 21.37], tier: 3, modern: "廣東臺山川山群島以西、與陽江相鄰外海的代表點", conf: low, status: draft}
+  - {id: cn.shufang-jianyang-song, name: 建陽書坊, kind: city, coord: [117.96, 27.44], tier: 3, modern: "福建南平建陽區書坊鄉，南宋崇化里刻書聚落", conf: medium, status: draft}
+  - {id: cn.hutian-kiln-jingdezhen, name: 湖田窯址, kind: site, coord: [117.25, 29.26], tier: 3, modern: "江西景德鎮珠山區湖田村一帶", conf: high, status: draft}
+  - {id: cn.dayao-kilns-longquan, name: 大窯龍泉窯址, kind: site, coord: [118.99, 27.88], tier: 3, modern: "浙江龍泉小梅鎮大窯村古窯址群", conf: medium, status: draft}
+  - {id: cn.kaiyuan-temple-quanzhou, name: 泉州開元寺, kind: site, coord: [118.58, 24.92], tier: 3, modern: "福建泉州鯉城區西街，東西石塔所在", conf: high, status: draft}
+  - {id: cn.suzhou-confucian-site-song, name: 平江府學, kind: site, coord: [120.63, 31.30], tier: 3, modern: "江蘇蘇州人民路南段蘇州文廟，現為碑刻博物館", conf: high, status: draft}
+  - {id: cn.houzhu-ship-quanzhou, name: 泉州後渚古船出土地, kind: site, coord: [118.69, 24.89], tier: 3, modern: "福建泉州豐澤區後渚港歷史泊區代表點", conf: medium, status: draft}
+  - {id: cn.parwan-hindu-kush-qiu, name: 興都庫什山南麓, kind: mountain, coord: [69.10, 35.03], tier: 3, modern: "阿富汗帕爾旺省一帶，取長春真人西遊記所載行宮地望的區域代表點", conf: low, status: draft}
+  - {id: cn.baisigou-pagoda-xixia, name: 拜寺溝方塔遺址, kind: site, coord: [105.90, 38.70], tier: 3, modern: "寧夏賀蘭縣洪廣鎮金山村賀蘭山拜寺溝內", conf: medium, status: draft}
+  # 元代文化事件地點
+  - {id: cn.dengfeng-observatory-yuan, name: 登封觀星臺, kind: site, coord: [113.14, 34.43], tier: 3, modern: "河南登封告成鎮周公廟旁", conf: high, status: draft}
+  - {id: cn.miaoying-stupa-yuan, name: 大都白塔, kind: site, coord: [116.36, 39.92], tier: 3, modern: "北京西城區妙應寺白塔", conf: high, status: draft}
+  - {id: cn.sakya-monastery-yuan, name: 薩迦寺, kind: site, coord: [88.02, 28.90], tier: 3, modern: "西藏日喀則薩迦縣薩迦寺院群", conf: high, status: draft}
+  - {id: cn.minzhong-temple-yuan, name: 憫忠寺, kind: site, coord: [116.37, 39.88], tier: 3, modern: "北京西城區法源寺一帶", conf: high, status: draft}
+  - {id: cn.luqiao-jizhou-canal-yuan, name: 濟州河魯橋, kind: ford, coord: [116.67, 35.17], tier: 3, modern: "山東濟寧市微山縣魯橋鎮一帶，元代濟州河沿線", conf: medium, status: draft}
+  - {id: cn.puning-temple-yuhang-yuan, name: 大普寧寺刊經地, kind: site, coord: [119.91, 30.23], tier: 3, modern: "浙江杭州餘杭南山一帶，取餘杭舊治南側示意，元代刊場確址待考", conf: low, status: draft}
+  - {id: cn.feilai-peak-hangzhou-yuan, name: 飛來峰石刻, kind: site, coord: [120.10, 30.24], tier: 3, modern: "浙江杭州靈隱寺前飛來峰岩壁", conf: high, status: draft}
+  - {id: cn.jingde-anhui-yuan, name: 旌德, kind: city, coord: [118.54, 30.29], tier: 3, modern: "安徽宣城旌德縣旌陽鎮舊城", conf: medium, status: draft}
+  - {id: cn.confucius-temple-beijing-yuan, name: 大都孔廟, kind: site, coord: [116.41, 39.95], tier: 3, modern: "北京東城區國子監街北京孔廟", conf: high, status: draft}
+  - {id: cn.qufu-confucius-temple-yuan, name: 曲阜孔廟, kind: site, coord: [116.99, 35.60], tier: 3, modern: "山東曲阜孔廟十三碑亭一帶", conf: high, status: draft}
+  - {id: cn.qingjing-mosque-quanzhou-yuan, name: 泉州清淨寺, kind: site, coord: [118.60, 24.90], tier: 3, modern: "福建泉州鯉城區塗門街艾蘇哈卜寺", conf: high, status: draft}
+  - {id: cn.sinan-wreck-korea-yuan, name: 新安沉船遺址, kind: site, coord: [126.085, 35.021], tier: 3, modern: "韓國全羅南道新安郡道德島外海", conf: high, status: draft}
+  - {id: cn.longquan-dayao-kiln-yuan, name: 龍泉大窯窯址, kind: site, coord: [119.002, 27.938], tier: 3, modern: "浙江麗水龍泉市小梅鎮大窯窯址群中心點", conf: medium, status: draft}
+  - {id: cn.guangsheng-water-temple-yuan, name: 廣勝寺水神廟, kind: site, coord: [111.81, 36.35], tier: 3, modern: "山西臨汾洪洞縣霍泉旁明應王殿", conf: high, status: draft}
+  - {id: cn.yongle-palace-original-yuan, name: 永樂宮原址, kind: site, coord: [110.50, 34.61], tier: 3, modern: "山西芮城永樂鎮黃河北岸，取招賢村舊址一帶的代表點", conf: medium, status: draft}
+  - {id: cn.weitang-jiashan-yuan, name: 魏塘, kind: city, coord: [120.92, 30.85], tier: 3, modern: "浙江嘉興嘉善魏塘舊鎮一帶", conf: medium, status: draft}
+  - {id: cn.juyong-cloud-platform-yuan, name: 居庸關雲臺, kind: site, coord: [116.07, 40.29], tier: 3, modern: "北京昌平區居庸關關城內過街塔基座", conf: high, status: draft}
+  - {id: cn.fuchun-river-fuyang-yuan, name: 富春江富陽段, kind: ford, coord: [119.93, 30.05], tier: 3, modern: "浙江杭州富陽區富春江岸，黃公望活動區代表點", conf: medium, status: draft}
+  - {id: cn.yiwu-yuan, name: 義烏, kind: city, coord: [120.07, 29.31], tier: 3, modern: "浙江金華義烏舊縣城一帶", conf: medium, status: draft}
+  - {id: cn.luomaqiao-kiln-jingdezhen-yuan, name: 景德鎮落馬橋窯址, kind: site, coord: [117.20, 29.29], tier: 3, modern: "江西景德鎮珠山區昌江東岸落馬橋一帶", conf: medium, status: draft}
+  - {id: cn.ming-palace-nanjing-yuan, name: 應天新宮城遺址, kind: site, coord: [118.82, 32.04], tier: 3, modern: "江蘇南京玄武區明故宮午門、奉天殿遺址一帶", conf: high, status: draft}
+# 明的思想與文藝、文明科技事件定位
+  - {id: cn.yuhuatai-nanjing, name: 雨花臺, kind: mountain, coord: [118.78, 32.00], tier: 3, modern: "南京雨花臺區中華門外丘陵", conf: high, status: draft}
+  - {id: cn.baisha-xinhui, name: 白沙村, kind: city, coord: [113.08, 22.58], tier: 3, modern: "廣東江門蓬江區白沙，陳獻章講學地望", conf: medium, status: draft}
+  - {id: cn.huishan-wuxi, name: 惠山, kind: mountain, coord: [120.27, 31.58], tier: 3, modern: "江蘇無錫惠山，取惠山泉一帶", conf: high, status: draft}
+  - {id: cn.kunshan-ming, name: 崑山, kind: city, coord: [120.95, 31.39], tier: 3, modern: "江蘇崑山玉山舊城", conf: high, status: draft}
+  - {id: cn.zhuozheng-garden-suzhou, name: 拙政園, kind: site, coord: [120.63, 31.32], tier: 3, modern: "蘇州姑蘇區東北街拙政園，園景經後世重修", conf: high, status: draft}
+  - {id: cn.taicang-ming, name: 太倉, kind: city, coord: [121.10, 31.45], tier: 3, modern: "江蘇太倉城廂舊州城，與下游劉家港區分", conf: high, status: draft}
+  - {id: cn.songjiang-huating, name: 松江府, kind: city, coord: [121.24, 31.01], tier: 3, modern: "上海松江區華亭縣舊城一帶", conf: high, status: draft}
+  - {id: cn.yunqi-temple-hangzhou, name: 雲棲寺, kind: site, coord: [120.08, 30.18], tier: 3, modern: "杭州西湖區五雲山南麓雲棲塢", conf: high, status: draft}
+  - {id: cn.macheng-ming, name: 麻城, kind: city, coord: [115.00, 31.17], tier: 3, modern: "湖北麻城舊城及龍湖活動區代表點", conf: medium, status: draft}
+  - {id: cn.linchuan-ming, name: 臨川, kind: city, coord: [116.36, 27.99], tier: 3, modern: "江西撫州臨川區文昌里附近，湯顯祖晚年活動區", conf: high, status: draft}
+  - {id: cn.nanhua-temple-caoxi, name: 曹溪南華寺, kind: site, coord: [113.65, 24.65], tier: 3, modern: "廣東韶關曲江區馬壩以東曹溪南華寺", conf: high, status: draft}
+  - {id: cn.shexian-huizhou, name: 徽州府歙縣, kind: city, coord: [118.44, 29.87], tier: 3, modern: "安徽歙縣徽城鎮徽州府城一帶", conf: high, status: draft}
+  - {id: cn.changxing-huzhou, name: 長興, kind: city, coord: [119.91, 31.01], tier: 3, modern: "浙江湖州長興雉城老城，臧氏活動區代表點", conf: medium, status: draft}
+  - {id: cn.zhonghuamen-nanjing, name: 南京聚寶門, kind: site, coord: [118.78, 32.01], tier: 3, modern: "南京秦淮區中華門甕城與明城牆", conf: high, status: draft}
+  - {id: cn.zhongdu-fengyang, name: 鳳陽明中都, kind: site, coord: [117.55, 32.86], tier: 3, modern: "安徽鳳陽府城鎮明中都皇故城，取宮城午門", conf: high, status: draft}
+  - {id: cn.imperial-kiln-jingdezhen, name: 景德鎮御窯遺址, kind: site, coord: [117.21, 29.30], tier: 3, modern: "江西景德鎮珠山區珠山南麓御窯廠遺址", conf: high, status: draft}
+  - {id: cn.fengdongyan-longquan, name: 龍泉楓洞岩窯址, kind: site, coord: [119.00, 27.92], tier: 3, modern: "浙江龍泉小梅鎮大窯村楓洞岩窯址一帶", conf: medium, status: draft}
+  - {id: cn.galle-port-srilanka, name: 加勒港, kind: ford, coord: [80.22, 6.03], tier: 3, modern: "斯里蘭卡南部加勒港，取三語碑發現地所在城區", conf: medium, status: draft}
+  - {id: cn.nanwang-wenshang, name: 南旺分水樞紐, kind: site, coord: [116.42, 35.71], tier: 3, modern: "山東濟寧汶上縣南旺鎮，小汶河匯入會通河一帶", conf: high, status: draft}
+  - {id: cn.wudang-mountains-ming, name: 武當山金殿, kind: site, coord: [111.00, 32.40], tier: 3, modern: "湖北丹江口武當山，取天柱峰金殿", conf: high, status: draft}
+  - {id: cn.baoen-temple-nanjing, name: 南京大報恩寺遺址, kind: site, coord: [118.78, 32.00], tier: 3, modern: "南京中華門外長干里大報恩寺遺址，取塔基", conf: high, status: draft}
+  - {id: cn.qingjiangpu-huaian, name: 清江浦, kind: ford, coord: [119.02, 33.59], tier: 3, modern: "江蘇淮安里運河清江浦段西端，取舊水道方向", conf: medium, status: draft}
+  - {id: cn.tiantan-beijing, name: 北京天壇, kind: site, coord: [116.41, 39.88], tier: 3, modern: "北京東城區天壇公園，取祭壇建築群中部", conf: high, status: draft}
+  - {id: cn.old-observatory-beijing, name: 北京古觀象臺, kind: site, coord: [116.43, 39.91], tier: 3, modern: "北京建國門立交橋西南古觀象臺", conf: high, status: draft}
+  - {id: cn.jiayuguan-hexi, name: 嘉峪關, kind: pass, coord: [98.22, 39.80], tier: 3, modern: "甘肅嘉峪關市西部嘉峪關明代關城", conf: high, status: draft}
+  - {id: cn.yongdingmen-beijing, name: 北京永定門, kind: site, coord: [116.40, 39.87], tier: 3, modern: "北京南中軸原永定門址，今城樓為重建", conf: high, status: draft}
+  - {id: cn.longjiang-shipyard-nanjing, name: 南京龍江關, kind: ford, coord: [118.74, 32.08], tier: 3, modern: "南京西北明龍江關及船廠活動地望", conf: medium, status: draft}
+  - {id: cn.huaiqing-henei, name: 懷慶府, kind: city, coord: [112.95, 35.09], tier: 3, modern: "河南沁陽舊城，明代懷慶府治與鄭王府一帶", conf: high, status: draft}
+  - {id: cn.hangzhou-ming, name: 杭州府, kind: city, coord: [120.16, 30.25], tier: 3, modern: "浙江杭州上城區府治及明城商業區代表點", conf: medium, status: draft}
+  - {id: cn.jizu-mountain-yunnan, name: 雞足山, kind: mountain, coord: [100.38, 25.96], tier: 3, modern: "雲南大理州賓川縣雞足山", conf: high, status: draft}
+# 清代思想與文藝、文明科技事件用地點
+  - {id: cn.badaling-qing, name: 八達嶺, kind: pass, coord: [116.01, 40.36], tier: 3, modern: "北京延慶八達嶺關溝，京張鐵路八達嶺隧道一帶", conf: high, status: draft}
+  - {id: cn.beijing-observatory-qing, name: 北京古觀象臺, kind: site, coord: [116.43, 39.91], tier: 3, modern: "北京東城建國門立交橋西南明清觀象臺", conf: high, status: draft}
+  - {id: cn.feixiang-qing, name: 肥鄉, kind: city, coord: [114.80, 36.56], tier: 3, modern: "河北邯鄲肥鄉舊城一帶，供漳南書院事件定位", conf: medium, status: draft}
+  - {id: cn.hongkou-arsenal-qing, name: 虹口機器局舊址一帶, kind: site, coord: [121.49, 31.25], tier: 3, modern: "上海蘇州河口以北的虹口沿江地帶，初設江南製造局位置示意", conf: low, status: draft}
+  - {id: cn.jingdezhen-imperial-kiln-site, name: 景德鎮御窯廠遺址, kind: site, coord: [117.21, 29.29], tier: 3, modern: "江西景德鎮珠山御窯廠遺址", conf: high, status: draft}
+  - {id: cn.kaiping-tangshan-qing, name: 開平煤礦（唐山）, kind: site, coord: [118.19, 39.63], tier: 3, modern: "河北唐山市路南、路北交界開灤唐山礦老礦區", conf: high, status: draft}
+  - {id: cn.potala-palace-qing, name: 布達拉宮, kind: site, coord: [91.12, 29.66], tier: 3, modern: "西藏拉薩紅山，清代紅宮增建於宮堡上部", conf: high, status: draft}
+  - {id: cn.qufu-kongmiao-qing, name: 曲阜孔廟, kind: site, coord: [116.99, 35.60], tier: 3, modern: "山東曲阜明故城內孔廟，與春秋魯國故城中心分列", conf: high, status: draft}
+  - {id: cn.shichuanshan-qing, name: 石船山湘西草堂, kind: site, coord: [112.20, 27.20], tier: 3, modern: "湖南衡陽縣曲蘭鎮湘西村，取曲蘭一帶代表座標", conf: low, status: draft}
+  - {id: cn.tainan-confucian-temple-qing, name: 臺南孔廟, kind: site, coord: [120.20, 22.99], tier: 3, modern: "臺南市中西區南門路孔子廟", conf: high, status: draft}
+  - {id: cn.xujiahui-qing, name: 徐家匯, kind: city, coord: [121.44, 31.20], tier: 3, modern: "上海徐匯華山路一帶，南洋公學早期校址", conf: high, status: draft}
+  - {id: cn.yokohama-qing, name: 橫濱, kind: city, coord: [139.65, 35.45], tier: 3, modern: "日本神奈川縣橫濱港關內一帶", conf: high, status: draft}
+  - {id: cn.yonghe-temple-qing, name: 雍和宮, kind: site, coord: [116.42, 39.95], tier: 3, modern: "北京東城雍和宮", conf: high, status: draft}
+  - {id: cn.zichuan-qing, name: 淄川, kind: city, coord: [117.99, 36.64], tier: 3, modern: "山東淄博淄川蒲家莊及其附近，蒲松齡著述地代表點", conf: medium, status: draft}
+  # 中華民國思想與文藝、文明科技事件
+  - {id: cn.beijing-city-roc, name: "北京（北平）", kind: city, coord: [116.41, 39.91], tier: 3, modern: "北京市東城區舊市區代表點", conf: medium, status: draft}
+  - {id: cn.beijige-nanjing-roc, name: "北極閣氣象臺舊址", kind: site, coord: [118.782, 32.053], tier: 3, modern: "南京玄武區北極閣，據《氣象季刊》臺址換算", conf: high, status: draft}
+  - {id: cn.beihekou-waterworks-nanjing-roc, name: "北河口首都水廠", kind: city, coord: [118.73, 32.02], tier: 3, modern: "南京建鄴區北河口水廠一帶，取最早供水廠區方向", conf: medium, status: draft}
+  - {id: cn.dingjiaqiao-nanjing-roc, name: "南京丁家橋", kind: city, coord: [118.78, 32.08], tier: 3, modern: "南京鼓樓區丁家橋，原國民黨中央黨部附近", conf: medium, status: draft}
+  - {id: cn.gushan-westlake-roc, name: "西湖孤山", kind: city, coord: [120.14, 30.25], tier: 3, modern: "浙江杭州西湖孤山，國立藝術院初期校址一帶", conf: medium, status: draft}
+  - {id: cn.haizhu-bridge-guangzhou-roc, name: "海珠橋", kind: ford, coord: [113.27, 23.11], tier: 3, modern: "廣東廣州越秀與海珠之間珠江橋址", conf: high, status: draft}
+  - {id: cn.jianyang-sichuan-roc, name: "簡陽", kind: city, coord: [104.55, 30.39], tier: 3, modern: "四川簡陽市沱江東西兩岸城區，成渝舊公路沿線", conf: medium, status: draft}
+  - {id: cn.jinghui-headworks-jingyang-roc, name: "涇惠渠渠首", kind: ford, coord: [108.58, 34.63], tier: 3, modern: "陝西咸陽涇陽縣王橋鎮張家山下，涇河引水段", conf: medium, status: draft}
+  - {id: cn.jingxiu-dadaocheng-roc, name: "大稻埕靜修女學校", kind: city, coord: [121.52, 25.06], tier: 3, modern: "臺北大同區寧夏路靜修中學校地", conf: high, status: draft}
+  - {id: cn.keelung-port-roc, name: "基隆港", kind: ford, coord: [121.74, 25.14], tier: 3, modern: "臺灣基隆內港碼頭一帶", conf: high, status: draft}
+  - {id: cn.laijinyuxuan-beijing-roc, name: "來今雨軒", kind: city, coord: [116.39, 39.91], tier: 3, modern: "北京市東城區中山公園內的茶室", conf: high, status: draft}
+  - {id: cn.lushan-geology-roc, name: "廬山", kind: mountain, coord: [115.98, 29.56], tier: 3, modern: "江西九江廬山牯嶺一帶，野外調查的代表點", conf: medium, status: draft}
+  - {id: cn.luxun-residence-shanghai-roc, name: "魯迅上海故居", kind: site, coord: [121.48, 31.268], tier: 3, modern: "上海虹口區山陰路大陸新村 9 號", conf: high, status: draft}
+  - {id: cn.menpaitan-shuili-roc, name: "門牌潭發電所", kind: city, coord: [120.871, 23.854], tier: 3, modern: "臺灣南投水里鄉，今大觀發電廠大觀一廠", conf: high, status: draft}
+  - {id: cn.wushantou-tainan-roc, name: "烏山頭水庫", kind: ford, coord: [120.39, 23.20], tier: 3, modern: "臺灣臺南官田區烏山頭水庫壩址", conf: high, status: draft}
+  - {id: cn.wutongqiao-leshan-roc, name: "五通橋", kind: city, coord: [103.82, 29.41], tier: 3, modern: "四川樂山市五通橋區，永利川廠所在一帶", conf: medium, status: draft}
+  - {id: cn.xiaozhuang-nanjing-roc, name: "南京曉莊", kind: city, coord: [118.81, 32.12], tier: 3, modern: "南京棲霞區曉莊、勞山腳下", conf: high, status: draft}
+  - {id: cn.yantang-guangzhou-roc, name: "廣州燕塘", kind: city, coord: [113.33, 23.16], tier: 3, modern: "廣東廣州天河區沙河燕塘，早期飛行場一帶", conf: medium, status: draft}
+  - {id: cn.zhongshanling-nanjing-roc, name: "南京中山陵", kind: site, coord: [118.85, 32.06], tier: 3, modern: "南京玄武區紫金山南麓中山陵祭堂", conf: high, status: draft}
+  - {id: cn.zijinshan-observatory-nanjing-roc, name: "紫金山天文臺舊址", kind: site, coord: [118.83, 32.065], tier: 3, modern: "南京玄武區紫金山天堡峰", conf: high, status: draft}

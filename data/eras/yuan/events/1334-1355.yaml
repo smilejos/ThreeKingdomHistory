@@ -25,7 +25,10 @@ events:
     status: draft
 
   - id: cn.1343-three-histories
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: ["脫脫", "歐陽玄"]
+    evidence: [record]
     title: "元朝動手編修遼、金、宋三史"
     start: "1343-03"
     place: cn.dadu-yuan
@@ -38,19 +41,25 @@ events:
 
   - id: cn.1344-yellow-river-flood
     type: story
+    topics: [tech]
+    people: ["曹州居民", "元代治河官員"]
+    evidence: [record]
     title: "黃河在曹州一帶決口"
-    start: "~1344-05"
+    start: "1344-05"
     place: cn.huanglinggang-yuan
     importance: 2
     sides:
       - {polity: cn.mongol}
     kid: "黃河決口後，洪水流進附近州縣、淹了田地，也讓運糧更困難。朝廷開始商議要不要改回舊河道。"
-    detail: "至正四年的白茅、金堤等決口歷月發展，本卡取河患擴大的階段。"
+    detail: "取《元史·順帝本紀》至正四年五月白茅堤和金堤決口的記載。標點為曹州河患區的代表位置，河道與各決口確址仍有不確定性。"
     sources: ["元史·卷41","元史·卷66河渠志"]
     status: draft
 
   - id: cn.1345-song-history
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: ["脫脫", "阿魯圖", "歐陽玄"]
+    evidence: [record]
     title: "《宋史》編成"
     start: "1345-10"
     place: cn.dadu-yuan
@@ -77,6 +86,9 @@ events:
 
   - id: cn.1351-yellow-river-works
     type: politics
+    topics: [power, tech]
+    people: ["賈魯", "脫脫", "治河役夫"]
+    evidence: [record]
     title: "賈魯治黃河，紅巾軍起事"
     start: "1351-04"
     end: "1351-05"
@@ -118,6 +130,9 @@ events:
 
   - id: cn.1351-yellow-river-dike
     type: politics
+    topics: [power, tech]
+    people: ["賈魯", "脫脫", "治河役夫"]
+    evidence: [record]
     title: "賈魯主持的黃河堤防完工"
     start: "1351-11"
     place: cn.huanglinggang-yuan

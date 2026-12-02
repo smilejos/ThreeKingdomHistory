@@ -26,10 +26,13 @@ events:
 
   - id: cn.-80-salt-iron
     type: politics
+    topics: [power, tech]
     title: 朝廷辯論鹽和鐵該怎麼賣
     start: "-80-02"
     place: cn.changan
     importance: 1
+    people: [劉弗陵, 霍光, 桑弘羊, 賢良文學]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉弗陵, 霍光, 桑弘羊]}]
     kid: 朝廷把賣鹽、賣鐵的收入拿來支應軍費。有人說這樣讓百姓買得貴，朝廷便請各地來的人一起辯論。
     detail: 昭帝始元六年二月問民疾苦。《鹽鐵論》記辯論，鹽鐵官營大致維持，後罷酒榷。
@@ -62,14 +65,17 @@ events:
 
   - id: cn.-59-protectorate
     type: founding
+    topics: [power, tech]
     title: 鄭吉出任西域都護
     start: "~-59-06"
     place: cn.wulei
     importance: 1
+    people: [鄭吉, 劉詢, 西域諸國使者]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [鄭吉]}]
     kid: 漢朝派鄭吉在烏壘做都護。他負責跟西域各國聯絡，也照看使者往來的道路。沙漠邊的綠洲仍由各國各自管理。
-    detail: 《漢書》以鄭吉並護南北道為都護之始，通常繫神爵三年，確月待考。西域諸國留在郡國著色網之外。
-    sources: [漢書·西域傳上, 漢書·傅常鄭甘陳段傳]
+    detail: 《宣帝紀》繫鄭吉迎日逐王於神爵二年秋，《資治通鑑》繫神爵三年。此處沿用對應前60年的推估日期，六月為約略定位。《西域傳》以兼護南北道為都護之始，並記都護督察道路。西域諸國留在郡國著色網之外。
+    sources: [漢書·西域傳上, 漢書·傅常鄭甘陳段傳, 漢書·宣帝紀, 資治通鑑·卷26]
     status: draft
 
   - id: cn.-50-huhanye
@@ -115,24 +121,30 @@ events:
 
   - id: cn.-32-zhaojun
     type: alliance
+    topics: [power, thought-arts]
     title: 王昭君出塞，漢與匈奴通婚
     start: "-32-01"
     place: cn.changan
     importance: 1
+    people: [王昭君, 劉奭, 呼韓邪單于]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉奭, 王昭君]}, {polity: cn.xiongnu, leaders: [呼韓邪單于]}]
     kid: 呼韓邪又到漢朝來。王昭君嫁到匈奴，住在塞外。兩邊來往更密切，邊境有一段比較平靜的日子。
-    detail: 竟寧元年正月單于入朝，元帝允婚。出塞確日及行程不詳，地圖取長安經蕭關到朔方、沿黃河進入河套的走向示意。
+    detail: 《漢書》繫竟寧元年正月呼韓邪入朝、元帝允婚。出塞確日及行程未詳，線條示意河套方向。後世落雁、畫工等故事各有流傳。
     routes:
-      - {polity: cn.han, kind: migration, path: [cn.changan, cn.xiaoguan, [106.20, 38.05], [106.76, 39.29], [107.06, 40.35], cn.shuofang-seat], label: 出塞示意}
+      - {polity: cn.han, kind: journey, path: [cn.changan, cn.xiaoguan, [106.20, 38.05], [106.76, 39.29], [107.06, 40.35], cn.shuofang-seat], label: 出塞示意}
     sources: [漢書·元帝紀, 漢書·匈奴傳下]
     status: draft
 
   - id: cn.2-geography
-    type: story
+    type: science
+    topics: [power, tech]
     title: 從元始二年的戶口看西漢
     start: "~2-06"
     place: cn.changan
     importance: 2
+    people: [劉衎, 西漢戶籍吏, 班固]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉衎]}]
     kid: 漢朝會清點各地有多少戶人家。後來班固把元始二年的戶口和各郡資料寫進《漢書》，我們可以照著看當時有哪些郡國。
     detail: 地理志以元始二年戶口為主要統計斷代，傳世名錄有後出層次。六月只是時間軸的展示落點。

@@ -1,6 +1,9 @@
 events:
   - id: cn.1601-ricci-beijing
-    type: story
+    type: journey
+    topics: ["thought-arts", "tech"]
+    people: ["利瑪竇", "龐迪我"]
+    evidence: ["record"]
     title: "利瑪竇留在北京"
     start: "1601-01"
     place: cn.beijing-ming
@@ -8,6 +11,7 @@ events:
     sides:
       - {polity: cn.ming, leaders: ["利瑪竇"]}
     kid: "利瑪竇獲准留在北京。他和當地學者交流地圖、天文與數學。"
+    detail: "標萬曆二十九年初在京居留的階段。利瑪竇和龐迪我於公曆 1601 年 1 月抵京，抵達與獲准居留是不同節點。"
     sources: ["明史·卷326", "利瑪竇中國札記·第四卷"]
     status: draft
 
@@ -24,31 +28,42 @@ events:
     status: draft
 
   - id: cn.1602-world-map
-    type: story
+    type: science
+    topics: ["tech"]
+    people: ["利瑪竇", "李之藻"]
+    evidence: ["inscription"]
     title: "《坤輿萬國全圖》刊印"
     start: "~1602-08"
     place: cn.beijing-ming
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.ming, leaders: ["利瑪竇", "李之藻"]}
     kid: "利瑪竇和李之藻等人印出《坤輿萬國全圖》。讀者可以在同一張圖上看到各大洲和大洋。"
-    sources: ["坤輿萬國全圖·萬曆三十年刊本", "利瑪竇中國札記·第四卷"]
+    detail: "傳世圖有萬曆壬寅年題序。八月是沿用原資料的約略定位；北京李之藻主持刊印，利瑪竇此前已在其他城市繪製不同版本。"
+    sources: ["坤輿萬國全圖·萬曆三十年刊本", "利瑪竇中國札記·第四卷", "美國國會圖書館·1602年《坤輿萬國全圖》"]
     status: draft
 
   - id: cn.1604-donglin
-    type: story
+    type: belief
+    topics: ["thought-arts"]
+    people: ["顧憲成", "高攀龍", "歐陽東鳳"]
+    evidence: ["record"]
     title: "顧憲成等人重修東林書院"
     start: "~1604-01"
     place: cn.wuxi-donglin
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.ming, leaders: ["顧憲成", "高攀龍"]}
     kid: "顧憲成等人在無錫重修東林書院，聚在一起講學、討論政事。"
-    sources: ["明史·卷231·顧憲成傳", "東林會約"]
+    detail: "顧憲成〈會講東林書院公啟〉繫萬曆甲辰。原正月是時間軸的約略定位；復建、定會約與實際聚講分階段進行。"
+    sources: ["明史·卷231·顧憲成傳", "東林會約", "顧憲成·會講東林書院公啟"]
     status: draft
 
   - id: cn.1607-euclid
-    type: story
+    type: science
+    topics: ["tech"]
+    people: ["徐光啟", "利瑪竇"]
+    evidence: ["inscription", "record"]
     title: "徐光啟與利瑪竇合譯《幾何原本》"
     start: "~1607-06"
     place: cn.beijing-ming
@@ -56,6 +71,7 @@ events:
     sides:
       - {polity: cn.ming, leaders: ["徐光啟", "利瑪竇"]}
     kid: "徐光啟與利瑪竇把《幾何原本》的前六卷譯成中文，介紹怎麼一步步證明數學道理。"
+    detail: "據萬曆丁未刊本及徐光啟序，譯出前六卷。原六月為約略定位。底本經克拉維烏斯編註，翻譯保留了定義、命題與證明的安排。"
     sources: ["幾何原本·萬曆三十五年初刻本", "明史·卷251"]
     status: draft
 
@@ -276,6 +292,9 @@ events:
 
   - id: cn.1622-voc-penghu
     type: battle
+    topics: ["power", "tech"]
+    people: ["荷蘭東印度公司人員", "澎湖居民"]
+    evidence: ["record", "archaeology"]
     title: "荷蘭人在澎湖築堡"
     start: "1622-06"
     place: cn.penghu-ming
@@ -286,7 +305,7 @@ events:
     kid: "荷蘭東印度公司在澎湖築堡，想取得與明朝商人交易的港口。明廷要求他們退出。"
     routes:
       - {polity: cn.dutch-formosa, kind: naval, path: [[119.31, 23.56], cn.penghu-ming]}
-    sources: ["明熹宗實錄·天啟二年", "巴達維亞城日誌·1622年"]
+    sources: ["明熹宗實錄·天啟二年", "巴達維亞城日誌·1622年", "澎湖縣文化資產·風櫃尾荷蘭城堡遺址"]
     status: draft
 
   - id: cn.1624-wei-and-yang
@@ -349,6 +368,9 @@ events:
 
   - id: cn.1626-spanish-jilong
     type: founding
+    topics: ["power", "tech"]
+    people: ["西班牙築堡人員", "雞籠居民"]
+    evidence: ["record", "archaeology"]
     title: "西班牙人在雞籠築堡"
     start: "1626-04"
     place: cn.jilong-san-salvador
@@ -358,11 +380,14 @@ events:
     kid: "西班牙人從馬尼拉航向臺灣北部，在雞籠的島上築堡。"
     routes:
       - {polity: cn.spanish-formosa, kind: naval, path: [[121.15, 21.8], [122.11, 23.9], cn.jilong-san-salvador]}
-    sources: ["西班牙時代臺灣相關文獻·1626年5月"]
+    sources: ["西班牙時代臺灣相關文獻·1626年5月", "中央研究院歷史語言研究所·和平島考古計畫"]
     status: draft
 
   - id: cn.1626-beijing-explosion
     type: story
+    topics: ["power"]
+    people: ["北京居民", "明廷賑災官員"]
+    evidence: ["record"]
     title: "北京王恭廠大爆炸"
     start: "1626-05"
     place: cn.beijing-ming
@@ -444,6 +469,9 @@ events:
 
   - id: cn.1627-shaanxi-uprisings
     type: story
+    topics: ["power"]
+    people: ["陝北居民", "王二"]
+    evidence: ["record"]
     title: "陝北災荒與民變"
     start: "~1627-12"
     place: cn.yanan-ming
@@ -712,14 +740,18 @@ events:
     status: draft
 
   - id: cn.1637-tiangong-kaiwu
-    type: story
-    title: "宋應星刊行《天工開物》"
-    start: "~1637-09"
+    type: science
+    topics: ["tech"]
+    people: ["宋應星", "涂紹煃"]
+    evidence: ["inscription"]
+    title: "宋應星為《天工開物》寫序"
+    start: "1637-04"
     place: cn.fenyi-song-yingxing
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.ming, leaders: ["宋應星"]}
     kid: "宋應星寫下農作、織布、製鹽和冶金等技術，讓讀者知道日用品怎麼做出來。"
+    detail: "自序署崇禎丁丑孟夏，初刊由涂紹煃資助。以農曆四月自序為紀年節點，序署家食之問堂。地點取原有的分宜任教撰述地，撰序與印製的確切地址未定。"
     sources: ["天工開物·崇禎十年序及初刊本"]
     status: draft
 
@@ -963,6 +995,9 @@ events:
 
   - id: cn.1642-kaifeng-flood
     type: story
+    topics: ["power"]
+    people: ["開封居民", "李自成", "明朝守軍"]
+    evidence: ["record"]
     title: "黃河決堤，開封受淹"
     start: "1642-09"
     place: cn.kaifeng-song

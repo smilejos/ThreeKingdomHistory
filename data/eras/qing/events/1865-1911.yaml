@@ -16,18 +16,25 @@ events:
 
   - id: cn.1865-jiangnan-arsenal
     type: politics
+    topics: [power, tech]
+    people: ["李鴻章", "曾國藩", "丁日昌"]
+    evidence: [record]
     title: "上海設江南製造總局"
     start: "1865-08"
-    place: "cn.shanghai-jiangnan-qing"
+    place: "cn.hongkou-arsenal-qing"
     importance: 2
     sides:
       - {polity: "cn.qing", leaders: ["李鴻章", "曾國藩"]}
     kid: "清廷在上海把幾處機器工場合併，製造軍需，後來也翻譯科學與技術書籍。"
+    detail: "同治四年在上海虹口購廠並合併機器工場，八月有李鴻章設局奏。六年夏遷至城南高昌廟。"
     sources: ["李文忠公全集·奏稿", "江南製造局記"]
     status: draft
 
   - id: cn.1866-fuzhou-shipyard
     type: politics
+    topics: [power, tech]
+    people: ["左宗棠", "沈葆楨", "日意格"]
+    evidence: [record]
     title: "清廷在馬尾設船政"
     start: "1866-05"
     place: "cn.fuzhou-shipyard-qing"
@@ -356,6 +363,9 @@ events:
 
   - id: cn.1888-beiyang-fleet
     type: politics
+    topics: [power, tech]
+    people: ["李鴻章", "丁汝昌"]
+    evidence: [record]
     title: "北洋海軍成軍"
     start: "1888-09"
     place: "cn.weihai-qing"
@@ -363,6 +373,7 @@ events:
     sides:
       - {polity: "cn.qing", leaders: ["李鴻章", "丁汝昌"]}
     kid: "軍艦在北方港口訓練，北洋海軍有了正式章程，威海衛是主要基地之一。"
+    detail: "以《北洋海軍章程》與成軍節點繫年。章程涉及船械管養與人員職掌。"
     sources: ["北洋海軍章程", "清史稿·海軍志"]
     status: draft
 
@@ -442,6 +453,9 @@ events:
 
   - id: cn.1895-gongche
     type: politics
+    topics: [power, thought-arts]
+    people: ["康有為", "梁啟超", "各省應試舉人"]
+    evidence: [record]
     title: "赴京應試的讀書人上書"
     start: "1895-04"
     place: "cn.beijing-qing"
@@ -537,6 +551,9 @@ events:
 
   - id: cn.1898-hundred-days
     type: politics
+    topics: [power, thought-arts]
+    people: ["光緒帝", "康有為", "梁啟超", "慈禧"]
+    evidence: [record]
     title: "戊戌變法"
     start: "1898-04"
     end: "1898-08"
@@ -610,6 +627,9 @@ events:
 
   - id: cn.1900-new-policies
     type: politics
+    topics: [power, thought-arts]
+    people: ["慈禧", "光緒帝"]
+    evidence: [record]
     title: "清廷下詔推動新政"
     start: "1900-12"
     place: "cn.xian-qing"
@@ -663,6 +683,9 @@ events:
 
   - id: cn.1905-exams-abolished
     type: politics
+    topics: [power, thought-arts]
+    people: ["光緒帝", "袁世凱", "張之洞"]
+    evidence: [record]
     title: "清廷停止科舉考試"
     start: "1905-08"
     place: "cn.beijing-qing"

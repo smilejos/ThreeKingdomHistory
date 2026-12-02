@@ -17,6 +17,9 @@ events:
 
   - id: cn.403-wei-reform
     type: politics
+    topics: [power, tech]
+    people: [李悝, 魏文侯, 魏國農人]
+    evidence: [record]
     title: 魏文侯用李悝改革
     start: ~-402-06
     place: cn.anyi
@@ -103,32 +106,38 @@ events:
 
   - id: cn.386-zhao-handan-capital
     type: migration
+    topics: [power, tech]
+    people: [趙敬侯, 邯鄲居民]
+    evidence: [record, archaeology]
     title: 趙國把都城搬到邯鄲
     start: ~-385-08
     place: cn.handan
     importance: 2
     kid: 趙國把都城從中牟搬到邯鄲。邯鄲就在太行山東邊，連著北方與中原的道路。
-    detail: 《趙世家》記敬侯元年始都邯鄲，月不詳。中牟取鶴壁、湯陰一帶說，也有今河南中牟等說。
+    detail: 《趙世家》記敬侯元年始都邯鄲，月不詳。中牟取鶴壁、湯陰一帶說，也有今河南中牟等說。遷都後形成趙邯鄲故城，考古可辨作坊聚集的邯鄲大北城和王城區。
     sides:
       - {polity: cn.zhao-warring, leaders: [趙敬侯]}
     routes:
       - {polity: cn.zhao-warring, kind: migration, path: [cn.zhongmou-zhao, cn.handan]}
-    sources: [史記·趙世家, 資治通鑑·卷1]
+    sources: [史記·趙世家, 資治通鑑·卷1, 河北省文物考古研究院·趙邯鄲故城]
     status: draft
 
   - id: cn.383-qin-yueyang-capital
     type: migration
+    topics: [power, tech]
+    people: [秦獻公, 秦國築城工匠]
+    evidence: [record, archaeology]
     title: 秦獻公遷都櫟陽
     start: ~-382-06
     place: cn.yueyang
     importance: 2
     kid: 秦獻公把大本營搬到更靠東的櫟陽。這裡離秦、魏爭奪的黃河西岸近了些。
-    detail: 《秦本紀》獻公二年城櫟陽，《通鑑》卷二回述徙治櫟陽。以築城年示意遷治，月不詳。
+    detail: 《秦本紀》獻公二年城櫟陽，《通鑑》卷二回述徙治櫟陽。以築城年示意遷治，月不詳。今西安市閻良區的櫟陽城考古發現戰國至秦漢的建築遺存。
     sides:
       - {polity: cn.qin, leaders: [秦獻公]}
     routes:
       - {polity: cn.qin, kind: migration, path: [cn.yong-qin, cn.yueyang]}
-    sources: [史記·秦本紀, 資治通鑑·卷2]
+    sources: [史記·秦本紀, 資治通鑑·卷2, 中國社會科學院考古研究所等·秦漢櫟陽城遺址考古發掘]
     status: draft
 
   - id: cn.381-wu-qi-reform

@@ -1,6 +1,9 @@
 events:
   - id: cn.221-empire
     type: founding
+    topics: [power, thought-arts, tech]
+    people: [嬴政, 李斯, 王綰]
+    evidence: [record, inscription]
     title: 秦王政稱始皇帝，推行統一制度
     start: "~-220-09"
     place: cn.xianyang-qin
@@ -9,11 +12,14 @@ events:
       - {polity: cn.qin, leaders: [嬴政, 李斯]}
     kid: 秦王政統一六國，改稱皇帝，派官員管理各郡縣。他也統一寫字、量長短和秤重量的規格，讓公文和買賣有共同標準。
     detail: 本紀在二十六年敘述稱帝和分為三十六郡，也記統一文字、車軌與度量衡。〈平準書〉記秦錢制。法令推廣逐步進行，事件採統一當年示意。
-    sources: [史記·秦始皇本紀, 史記·平準書, 資治通鑑·卷7]
+    sources: [史記·秦始皇本紀, 史記·平準書, 資治通鑑·卷7, 中國國家博物館藏·秦始皇、秦二世雙詔版]
     status: draft
 
   - id: cn.219-taishan
     type: politics
+    topics: [power, thought-arts]
+    people: [嬴政]
+    evidence: [record]
     title: 始皇到泰山祭告天地
     start: "~-218-04"
     place: cn.taishan-qin
@@ -26,15 +32,18 @@ events:
     status: draft
 
   - id: cn.219-xufu
-    type: story
+    type: journey
+    topics: [thought-arts]
+    people: [徐巿, 嬴政]
+    evidence: [record, legend]
     title: 徐巿出海尋藥
     start: "~-218-07"
     place: cn.langya-terrace
     importance: 2
     sides:
       - {polity: cn.qin, leaders: [徐巿]}
-    kid: 秦始皇巡到海邊，徐巿說海上有仙山。始皇讓他帶人出海尋找，史書沒有記載找到仙山。
-    detail: 本紀繫二十八年琅邪之行，未載月。徐巿另作徐福。
+    kid: 《史記》說，徐巿把海上仙山的傳說講給秦始皇聽，始皇便派他帶人出海尋找。他最後到了哪裡，至今還不知道。
+    detail: 《秦始皇本紀》繫二十八年琅邪之行，未載月與航線。徐巿又作徐福。出航據史書，海上仙山屬傳說，赴日定居等後世說法缺少同時代證據。
     sources: [史記·秦始皇本紀]
     status: draft
 
@@ -70,15 +79,18 @@ events:
 
   - id: cn.214-lingqu
     type: politics
+    topics: [power, tech]
+    people: [監祿, 靈渠工匠]
+    evidence: [record, archaeology]
     title: 靈渠把兩條河接起來
     start: "~-213-03"
     place: cn.lingqu
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.qin}
     kid: 秦人挖渠，讓湘江和灕江水系接通。補給可以改用船運，從長江水系送到嶺南。
     detail: 《淮南子·人間訓》記使監祿鑿渠通糧道，未記開鑿及通航確年。依同一南征工程，將通糧示意排在三十三年置郡之前。
-    sources: [淮南子·人間訓, 史記·秦始皇本紀]
+    sources: [淮南子·人間訓, 史記·秦始皇本紀, 國際灌溉排水委員會·靈渠]
     status: draft
 
   - id: cn.214-yue
@@ -101,6 +113,9 @@ events:
 
   - id: cn.213-wall
     type: politics
+    topics: [power, tech]
+    people: [蒙恬, 北邊築城工役]
+    evidence: [record]
     title: 秦在北方修築長城
     start: "~-212-03"
     place: cn.gaoque-qin
@@ -114,6 +129,9 @@ events:
 
   - id: cn.213-book-ban
     type: politics
+    topics: [power, thought-arts]
+    people: [嬴政, 李斯, 淳于越]
+    evidence: [record]
     title: 始皇批准焚書令
     start: "~-212-07"
     place: cn.xianyang-qin
@@ -121,12 +139,15 @@ events:
     sides:
       - {polity: cn.qin, leaders: [李斯, 淳于越]}
     kid: 大臣爭論該怎麼治理天下。秦始皇聽從李斯的建議，命地方官收繳並燒毀特定書籍。
-    detail: 本紀三十四年，未載月。秦史、博士官藏及醫藥、占卜、種樹等書有例外。
+    detail: 本紀繫三十四年，未載月。據《史記》，焚毀的範圍包括秦以外的國史及民間所藏《詩》《書》、諸子著作等，博士官掌管的書籍及醫藥、占卜、種植等書有例外。各地實施程度難考。後世合稱「焚書坑儒」，咸陽案見次年事件。
     sources: [史記·秦始皇本紀, 史記·李斯列傳]
     status: draft
 
   - id: cn.212-afang
     type: politics
+    topics: [power, tech]
+    people: [嬴政, 胡亥, 阿房宮工匠]
+    evidence: [record, archaeology]
     title: 秦開始建阿房宮
     start: "~-211-04"
     place: cn.afang
@@ -134,33 +155,39 @@ events:
     sides:
       - {polity: cn.qin, leaders: [嬴政]}
     kid: 咸陽的宮殿不夠用，秦始皇讓工人在渭水南邊興建新宮殿。秦朝結束時，工程還沒完成。
-    detail: 本紀三十五年記建前殿，月未載。二世元年四月還咸陽後續建。前殿臺基已有考古發掘。
-    sources: [史記·秦始皇本紀]
+    detail: 本紀三十五年記建前殿，月未載。始皇去世後工程暫停，二世元年四月續建。考古發現夯土臺基及部分牆體，未見前殿大規模火燒的痕跡。《項羽本紀》只說項羽燒秦宮室，杜牧〈阿房宮賦〉則是後世文學創作。
+    sources: [史記·秦始皇本紀, 史記·項羽本紀, 阿房宮工作考古隊·阿房宮前殿遺址的考古勘探與發掘]
     status: draft
 
   - id: cn.212-zhidao
     type: politics
+    topics: [power, tech]
+    people: [嬴政, 蒙恬, 直道工役]
+    evidence: [record, archaeology]
     title: 秦修直道通往九原
     start: "~-211-06"
     place: cn.yunyang-qin
     importance: 2
     sides:
       - {polity: cn.qin, leaders: [蒙恬]}
-    kid: 秦想讓關中到北方的交通更快，就從雲陽往九原修路，開闢了一條穿過山地和山谷的通道。
-    detail: 本紀繫三十五年，未載月。〈蒙恬列傳〉記修路而未成，其線位也有考古歧說。
-    sources: [史記·秦始皇本紀, 史記·蒙恬列傳]
+    kid: 秦想讓關中到北方的交通更快，就從雲陽往九原修路。工人得沿著山脊、穿過山谷，把路一段段接起來。
+    detail: 本紀繫三十五年，未載月。南起雲陽附近的甘泉，北到九原。〈蒙恬列傳〉記為修路而未成。今陝北富縣、甘泉縣有考古調查及發掘，部分路段仍有不同判定。
+    sources: [史記·秦始皇本紀, 史記·蒙恬列傳, 陝西省考古研究院·秦直道樺溝口發掘資料]
     status: draft
 
   - id: cn.212-fusu
     type: politics
+    topics: [power, thought-arts]
+    people: [扶蘇, 嬴政, 侯生, 盧生]
+    evidence: [record]
     title: 扶蘇勸父親減輕刑罰
     start: "~-211-09"
     place: cn.xianyang-qin
     importance: 2
     sides:
       - {polity: cn.qin, leaders: [扶蘇, 嬴政]}
-    kid: 秦始皇下令審問咸陽一批人，許多人因此被處死。扶蘇勸父親別處罰得太重，後來被派去北方。
-    detail: 本紀三十五年記方士離去及咸陽案。後稱「坑儒」，被害者的身分、數量及案情有不同解讀。月未載。
+    kid: 《史記》說，秦始皇下令審問咸陽一批人，許多人被處死。扶蘇勸父親別罰得太重，後來被派去北方。
+    detail: 本紀三十五年記侯生、盧生等方士離去後，御史審問咸陽諸生，四百六十餘人被處死。史書在同段提到方士、諸生與扶蘇所說的孔子學說，受害者身分、數字和案情均難獨立查證。後世稱為「坑儒」。月未載。
     sources: [史記·秦始皇本紀]
     status: draft
 
@@ -179,6 +206,9 @@ events:
 
   - id: cn.210-lishan
     type: politics
+    topics: [power, thought-arts, tech]
+    people: [嬴政, 胡亥, 陵園工匠]
+    evidence: [record, archaeology]
     title: 秦始皇葬在驪山
     start: "-209-09"
     place: cn.lishan-qin
@@ -187,6 +217,6 @@ events:
       - {polity: cn.qin, leaders: [胡亥]}
     kid: 胡亥下令把秦始皇葬在驪山北邊。這座陵墓早在嬴政當秦王時就開始修築，做了許多年。
     detail: 本紀記三十七年九月下葬。今天看到的兵馬俑是後世在陵園附近發現的陪葬坑。
-    sources: [史記·秦始皇本紀]
+    sources: [史記·秦始皇本紀, 聯合國教科文組織·秦始皇陵]
     status: draft
 

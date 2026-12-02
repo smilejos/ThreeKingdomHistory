@@ -30,6 +30,9 @@ events:
 
   - id: cn.-684-qi-huan-guan-zhong
     type: succession
+    topics: [power, thought-arts]
+    people: [齊桓公, 管仲, 鮑叔牙]
+    evidence: [record]
     title: 齊桓公回國，任用管仲
     start: "~-684-06"
     place: cn.linzi
@@ -39,7 +42,7 @@ events:
       - {polity: cn.qi-warring, leaders: [齊桓公, 管仲, 鮑叔牙]}
       - {polity: cn.lu-state, leaders: [魯莊公]}
     kid: 齊國兩位公子爭著回去做國君。小白先回國，成了齊桓公，後來還請曾經幫對手的管仲來治理齊國。
-    detail: 《春秋》《左傳》魯莊公九年夏記小白入齊，未記入城確月，取約六月。管仲回齊在秋日乾時之戰後，月份按周正。
+    detail: 《春秋》《左傳》魯莊公九年夏記小白入齊，未記入城確月，取約六月。管仲回齊在秋日乾時之戰後，月份按周正。《國語·齊語》以桓公、管仲問答敘述地方編組與理政辦法，提供後世理解管仲治國的材料。
     sources: [春秋·莊公九年, 左傳·莊公九年, 史記·齊太公世家, 國語·齊語]
 
   - id: cn.-683-changshao
@@ -193,6 +196,9 @@ events:
 
   - id: cn.-658-qi-rescues-xing
     type: migration
+    topics: [power, tech]
+    people: [齊桓公, 齊宋曹與邢的築城人員]
+    evidence: [record]
     title: 諸侯救邢，邢遷夷儀
     start: "-658-06"
     place: cn.yi-xing
@@ -211,6 +217,9 @@ events:
 
   - id: cn.-657-wei-chuqiu
     type: migration
+    topics: [power, thought-arts, tech]
+    people: [衛文公, 齊桓公, 諸侯築城人員]
+    evidence: [record]
     title: 諸侯幫衛在楚丘築城
     start: "-657-01"
     place: cn.chuqiu-wei
@@ -220,8 +229,8 @@ events:
       - {polity: cn.wei-minor}
       - {polity: cn.qi-warring, leaders: [齊桓公]}
     kid: 衛人在漕安頓了一陣子，齊桓公召集諸侯幫忙在楚丘築城，衛國有了新的都城。
-    detail: 《春秋·僖公二年》春王正月城楚丘，《左傳》敘諸侯遷衛於此，周正。取滑縣一帶地望。
-    sources: [春秋·僖公二年, 左傳·僖公二年]
+    detail: 《春秋·僖公二年》春王正月城楚丘，《左傳》敘諸侯遷衛於此，周正。取滑縣一帶地望。《詩經·鄘風·定之方中》寫量日影相地與建楚宮，傳統繫於衛文公營楚丘。
+    sources: [春秋·僖公二年, 左傳·僖公二年, 詩經·鄘風·定之方中]
     routes:
       - {polity: cn.wei-minor, kind: migration, label: 衛遷楚丘, path: [cn.cao-wei, cn.chuqiu-wei]}
 

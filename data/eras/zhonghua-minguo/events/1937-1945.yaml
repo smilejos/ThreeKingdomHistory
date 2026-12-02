@@ -68,15 +68,6 @@ events:
       - {polity: "cn.japan", kind: "naval", path: [[122.01, 31.33], "cn.wusongkou-qing", "cn.luodian-roc"], start: "1937-08", end: "1937-10", label: "長江口登陸"}
       - {polity: "cn.japan", kind: "naval", path: [[121.69, 30.51], "cn.jinshanwei-roc", [121.17, 30.89]], start: "1937-11", end: "1937-11", label: "杭州灣登陸"}
       - {polity: "cn.roc", kind: "retreat", path: ["cn.shanghai-roc", [121.12, 31.3], "cn.suzhou-qing", [120.26, 31.58], "cn.zhenjiang-qing"], start: "1937-11", end: "1937-11"}
-  - id: "cn.1937-qiantang-bridge"
-    type: "story"
-    title: "錢塘江大橋通車"
-    start: "1937-09"
-    place: "cn.qianjiang-bridge-roc"
-    importance: 2
-    kid: "茅以升等人設計和建造一座跨過錢塘江的橋，讓火車、車輛和行人可以過江。"
-    sources: ["茅以升《錢塘江橋工程紀要》", "交通部《交通年鑑》"]
-    status: "draft"
   - id: "cn.1937-pingxingguan"
     type: "battle"
     title: "平型關戰事"
@@ -234,17 +225,6 @@ events:
     status: "draft"
     routes:
       - {polity: "cn.japan", kind: "naval", path: [[118.31, 24.35], [118.21, 24.46], [118.12, 24.47], "cn.xiamen-qing"]}
-  - id: "cn.1938-southwest-university"
-    type: "story"
-    title: "西南聯大在昆明開課"
-    start: "1938-05"
-    place: "cn.kunming-univ-roc"
-    importance: 2
-    sides:
-      - {polity: "cn.roc"}
-    kid: "北京大學、清華大學和南開大學的師生來到昆明，在戰爭中組成一所大學，繼續上課和做研究。"
-    sources: ["西南聯大紀念館校史與校務檔案", "三校《國立西南聯合大學校史資料》"]
-    status: "draft"
   - id: "cn.1938-wuhan"
     type: "battle"
     title: "武漢會戰"
@@ -288,17 +268,6 @@ events:
     status: "draft"
     routes:
       - {polity: "cn.japan", kind: "march", path: ["cn.daya-bay-roc", "cn.huizhou-song", [113.84, 23.17], "cn.guangzhou-qing"]}
-  - id: "cn.1938-burma-road"
-    type: "story"
-    title: "滇緬公路投入戰時運輸"
-    start: "1938-12"
-    place: "cn.wanting-roc"
-    importance: 2
-    sides:
-      - {polity: "cn.roc"}
-    kid: "工人修建一條從雲南通往緬甸的山路。戰爭期間，卡車沿這條路運送物資到中國。"
-    sources: ["交通部《交通年鑑》・滇緬運輸", "《滇緬公路施工檔案》"]
-    status: "draft"
   - id: "cn.1939-hainan"
     type: "battle"
     title: "日軍登陸海南島"
@@ -427,15 +396,6 @@ events:
     routes:
       - {polity: "cn.ccp", kind: "raid", path: [[115.07, 38.84], "cn.shijiazhuang-roc", "cn.shanxi-pass-roc", [113.57, 37.86]]}
       - {polity: "cn.ccp", kind: "raid", path: ["cn.taihang-roc", [114.32, 35.74], "cn.anyang-roc"]}
-  - id: "cn.1940-lizhuang"
-    type: "story"
-    title: "史語所等研究機構遷到四川李莊"
-    start: "1940-12"
-    place: "cn.lizhuang-roc"
-    importance: 2
-    kid: "研究人員把書籍、標本和資料帶到長江邊的小鎮。當地居民提供教室和住處，讓研究能繼續。"
-    sources: ["中研院史語所李莊時期檔案", "中研院史語所《歷史文物陳列館大事紀》"]
-    status: "draft"
   - id: "cn.1941-new-fourth-incident"
     type: "battle"
     title: "皖南事變"
@@ -709,15 +669,6 @@ events:
     kid: "伊犁起事的隊伍控制當地並成立新政府，後來影響到塔城和阿山，形成三區。"
     detail: "文獻分用「東突厥斯坦共和國」和「三區」等名稱，此處按政權自稱及和談後的行政稱呼分期。"
     sources: ["美國國務院《美國對外關係文件》（FRUS）・1944–1946 年新疆條目", "郭廷以《中華民國史事日誌》・1944-11 相關條目"]
-    status: "draft"
-  - id: "cn.1945-ledo-road"
-    type: "story"
-    title: "中印公路通車"
-    start: "1945-01"
-    place: "cn.wanting-roc"
-    importance: 2
-    kid: "從印度、緬甸通往中國的公路接通。第一批車隊沿新路運送物資到雲南。"
-    sources: ["交通部《交通年鑑》・中印公路通車紀錄", "美國陸軍中緬印戰區工程報告"]
     status: "draft"
   - id: "cn.1945-yalta"
     type: "alliance"

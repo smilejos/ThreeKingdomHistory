@@ -12,7 +12,10 @@ events:
     status: draft
 
   - id: cn.1170-lu-you-diary
-    type: story
+    type: journey
+    topics: [thought-arts, tech]
+    people: [陸游]
+    evidence: [inscription]
     title: "陸游沿長江入蜀"
     start: "1170-閏05"
     end: "1170-10"
@@ -22,12 +25,15 @@ events:
       - {polity: cn.song, leaders: ["陸游"]}
     kid: "陸游從家鄉出發，經過長江上的城鎮、渡口和山峽，一邊走一邊寫下日記。"
     routes:
-      - {polity: cn.song, kind: naval, path: [cn.yuezhou-kuaiji, cn.jingkou, cn.ezhou-song, cn.jiangling, cn.xiling-gorge, cn.kuizhou-song]}
+      - {polity: cn.song, kind: journey, path: [cn.yuezhou-kuaiji, cn.jingkou, cn.ezhou-song, cn.jiangling, cn.xiling-gorge, cn.kuizhou-song]}
     sources: ["陸游·入蜀記"]
     status: draft
 
   - id: cn.1172-lu-you-hanzhong
     type: story
+    topics: [power]
+    people: [陸游, 王炎]
+    evidence: [record]
     title: "陸游到漢中軍中任職"
     start: "~1172-03"
     place: cn.xingyuan-song
@@ -39,7 +45,10 @@ events:
     status: draft
 
   - id: cn.1175-ehu-meeting
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [朱熹, 陸九淵, 陸九齡, 呂祖謙]
+    evidence: [record, inscription]
     title: "朱熹和陸九淵在鵝湖討論讀書"
     start: "1175-06"
     place: cn.ehu-academy
@@ -52,6 +61,9 @@ events:
 
   - id: cn.1178-zhu-xi-nankang
     type: politics
+    topics: [power, thought-arts]
+    people: [朱熹]
+    evidence: [record]
     title: "朱熹受命治理南康軍"
     start: "1178-12"
     place: cn.nankang-song
@@ -63,7 +75,10 @@ events:
     status: draft
 
   - id: cn.1180-bailudong
-    type: story
+    type: belief
+    topics: [thought-arts, tech]
+    people: [朱熹, 楊大法, 王仲傑]
+    evidence: [inscription, record]
     title: "朱熹恢復白鹿洞書院"
     start: "~1180-03"
     place: cn.bailudong
@@ -71,8 +86,8 @@ events:
     sides:
       - {polity: cn.song, leaders: ["朱熹"]}
     kid: "朱熹整修廬山旁的書院，請人來讀書講學，還寫下怎樣學習和相處的規矩。"
-    detail: "書院修復與講學有先後，取淳熙年間代表月。"
-    sources: ["宋史·卷429", "晦庵集·白鹿洞書院揭示"]
+    detail: "據呂祖謙〈白鹿洞書院記〉與《朱子年譜》，淳熙六年秋訪得廢址並開始復建，次年三月工程告成。此卡以修成並恢復講學的階段定位。"
+    sources: ["宋史·卷429", "晦庵集·白鹿洞書院揭示", "呂祖謙·白鹿洞書院記", "王懋竑·朱子年譜"]
     status: draft
 
   - id: cn.1181-xin-qiji-army
@@ -126,6 +141,9 @@ events:
 
   - id: cn.1190-zhu-ximeng
     type: story
+    topics: [power, thought-arts]
+    people: [朱熹]
+    evidence: [record, inscription]
     title: "朱熹治漳州，推廣讀書"
     start: "~1190-03"
     place: cn.zhangzhou-song
@@ -133,7 +151,8 @@ events:
     sides:
       - {polity: cn.song, leaders: ["朱熹"]}
     kid: "朱熹在漳州做地方官。他鼓勵讀書，也整理地方的治理辦法。"
-    sources: ["宋史·卷429"]
+    detail: "《宋史》載朱熹知漳州時推行教化，〈漳州諭學者〉保存對州學士人的勸諭。三月沿用原資料的約略定位，具體宣講日在史料中未定。"
+    sources: ["宋史·卷429", "晦庵集·漳州諭學者"]
     status: draft
 
   - id: cn.1194-xiaozong-dies
@@ -174,6 +193,9 @@ events:
 
   - id: cn.1196-qingyuan-ban
     type: politics
+    topics: [power, thought-arts]
+    people: [朱熹, 韓侂冑]
+    evidence: [record]
     title: "一些講學和任官受到限制"
     start: "1196-12"
     place: cn.linan-song
@@ -186,6 +208,9 @@ events:
 
   - id: cn.1200-zhu-xi-dies
     type: death
+    topics: [power, thought-arts]
+    people: [朱熹]
+    evidence: [record]
     title: "朱熹在建陽病逝"
     start: "1200-03"
     place: cn.jianyang-song
@@ -210,15 +235,18 @@ events:
 
   - id: cn.1204-xin-qiji-jingkou
     type: story
+    topics: [power, thought-arts]
+    people: [辛棄疾]
+    evidence: [record, inscription]
     title: "辛棄疾到鎮江任職"
-    start: "1204-01"
+    start: "1204-03"
     place: cn.jingkou
     importance: 3
     sides:
       - {polity: cn.song, leaders: ["辛棄疾"]}
-    kid: "辛棄疾來到鎮江。他登上北固亭，在詞中想起過去的戰事，也寫下對北方的牽掛。"
-    detail: "任命載於嘉泰四年，詞的具體作月沒有定論。"
-    sources: ["宋史·卷38", "宋史·卷401", "辛棄疾·永遇樂京口北固亭懷古"]
+    kid: "辛棄疾來到長江邊的鎮江任職。這裡的北固亭能望見大江，也是他後來寫詞的地方。"
+    detail: "《嘉定鎮江志》卷十五載辛棄疾嘉泰四年三月到任。北固亭詞另取開禧元年前後，編年與到任月份分開。"
+    sources: ["宋史·卷38", "宋史·卷401", "辛棄疾·永遇樂京口北固亭懷古", "嘉定鎮江志·卷15·官吏"]
     status: draft
 
   - id: cn.1206-mongol-founded
@@ -284,6 +312,9 @@ events:
 
   - id: cn.1207-xin-qiji-dies
     type: death
+    topics: [power, thought-arts]
+    people: [辛棄疾]
+    evidence: [record]
     title: "辛棄疾病逝"
     start: "1207-09"
     place: cn.qianshan-song
@@ -339,6 +370,9 @@ events:
 
   - id: cn.1209-lu-you-dies
     type: death
+    topics: [power, thought-arts]
+    people: [陸游]
+    evidence: [record]
     title: "詩人陸游晚年病逝"
     start: "1209-12"
     place: cn.yuezhou-kuaiji

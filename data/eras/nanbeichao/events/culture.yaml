@@ -1,0 +1,903 @@
+events:
+  - id: cn.421-dharmaksema-nirvana
+    type: belief
+    topics: [thought-arts]
+    title: "河西有了長篇漢譯《涅槃經》"
+    start: "~421"
+    place: cn.guzang
+    importance: 2
+    people: [曇無讖, 沮渠蒙遜]
+    evidence: [record]
+    kid: "曇無讖在河西把一部佛經譯成漢文。這個譯本後來也傳到南方，人們可以讀到更多篇章。"
+    detail: "《出三藏記集》經記稱玄始十年十月二十三日出訖。不同記載對前後各部分何時譯成有異，取姑臧譯事的代表年。"
+    sources: [出三藏記集·卷8·大涅槃經記, 高僧傳·卷2·曇無讖]
+    status: draft
+
+  - id: cn.423-xie-lingyun-pool
+    type: work
+    topics: [thought-arts]
+    title: "謝靈運寫下〈登池上樓〉"
+    start: "~423"
+    place: cn.yongjia-liusong
+    importance: 1
+    people: [謝靈運]
+    evidence: [record]
+    kid: "謝靈運在永嘉登樓，看到池邊長出新草，聽見柳樹上的鳥聲變了。他用幾句詩把春天留了下來。"
+    detail: "《宋書》載謝靈運出任永嘉太守，約一年後離任。依詩中的初春景物繫於景平元年前後，樓址未確，以郡治示意。"
+    sources: [宋書·卷67·謝靈運傳, 文選·卷22·登池上樓]
+    status: draft
+
+  - id: cn.423-northern-wei-wall
+    type: building
+    topics: [tech]
+    title: "北魏從赤城向西修長城"
+    start: "423-02"
+    place: cn.chicheng-wei
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [拓跋嗣, 北魏築城工匠]
+    evidence: [record]
+    kid: "北魏在北方修起一道很長的牆，沿途安排人守望。赤城是史書記下的東端。"
+    detail: "《魏書》繫泰常八年二月戊辰，稱自赤城西至五原。以赤城一帶示意東端，各段牆線及端點仍有考證差異。"
+    sources: [魏書·卷3·太宗紀, 北史·卷1·魏本紀]
+    status: draft
+
+  - id: cn.427-tao-self-elegy
+    type: work
+    topics: [thought-arts]
+    title: "陶淵明寫文章告別自己"
+    start: "~427-09"
+    place: cn.chaisang
+    importance: 2
+    people: [陶淵明]
+    evidence: [record]
+    kid: "秋天來了，陶淵明寫了一篇給自己的告別文，回想讀書、種田，也談到他怎麼看人生的終點。"
+    detail: "〈自祭文〉首記丁卯九月，對應元嘉四年。以本傳所載柴桑生活區定位，月份為作品自記時點。"
+    sources: [陶淵明集·自祭文, 宋書·卷93·陶潛傳]
+    status: draft
+
+  - id: cn.429-pei-songzhi-annotation
+    type: work
+    topics: [thought-arts]
+    title: "裴松之替《三國志》加註"
+    start: "429-07-24"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [裴松之, 陳壽, 劉義隆]
+    evidence: [record]
+    kid: "讀到兩本書把同一件事說得不一樣，怎麼辦？裴松之把不同說法放在一起，讓讀者有資料可以比對。"
+    detail: "裴松之〈上三國志注表〉署元嘉六年七月二十四日。地圖標呈書的劉宋朝廷。"
+    sources: [三國志·上三國志注表, 宋書·卷64·裴松之傳]
+    status: draft
+
+  - id: cn.432-fan-ye-houhanshu
+    type: work
+    topics: [thought-arts]
+    title: "范曄編寫《後漢書》"
+    start: "~432"
+    place: cn.xuanzhou-tang
+    importance: 2
+    people: [范曄]
+    evidence: [record]
+    kid: "范曄把東漢許多人的故事整理成書，還把皇帝、學者和女性分成不同篇章，讓讀者從各個角度看歷史。"
+    detail: "元嘉九年范曄出任宣城太守，《宋書》記及此後整理諸家後漢史，取宣城任上開始撰述作定位。今本《志》後合司馬彪舊作。"
+    sources: [宋書·卷69·范曄傳, 范曄·後漢書]
+    status: draft
+
+  - id: cn.432-southern-nirvana
+    type: work
+    topics: [thought-arts]
+    title: "江南學者編出南本《涅槃經》"
+    start: "~432"
+    place: cn.jiankang-palace
+    importance: 3
+    people: [慧嚴, 慧觀, 謝靈運]
+    evidence: [record]
+    kid: "同一部佛經有長短不同的漢譯。慧嚴等人整理譯文、重分篇章，後來的讀者把他們的版本稱作南本。"
+    detail: "《高僧傳》記元嘉中譯本到建康，慧嚴等依舊本增改。謝靈運卒於433年，故依諸人會合時段取約432年，確切定稿年月未詳。"
+    sources: [高僧傳·卷7·慧嚴, 大般涅槃經·南本]
+    status: draft
+
+  - id: cn.435-shaling-murals
+    type: work
+    topics: [thought-arts]
+    title: "大同墓壁畫留下北魏生活"
+    start: "~435-08"
+    place: cn.shaling-tomb-datong
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [北魏壁畫畫工, 破多羅太夫人]
+    evidence: [inscription, archaeology]
+    kid: "宴席上有人奏樂，車馬隊伍穿過牆面。一座北魏墓留下的圖畫，讓我們看見當時人怎麼畫生活。"
+    detail: "沙嶺墓出土漆皮墨書，記太延元年仲秋合葬。以葬期為紀年，壁畫可能更早完成。"
+    sources: [大同市考古研究所·山西大同沙嶺北魏壁畫墓發掘簡報, 林聖智·北魏沙嶺壁畫墓研究]
+    status: draft
+
+  - id: cn.439-shishuo-xinyu
+    type: work
+    topics: [thought-arts]
+    title: "劉義慶編《世說新語》"
+    start: "~439"
+    place: cn.jiangzhou-yuan
+    importance: 1
+    people: [劉義慶, 劉義慶幕府文士]
+    evidence: [record]
+    kid: "短短幾句話，也能看出一個人的脾氣。傳下來的《世說新語》把前代人物的軼事分成不同主題。這部書流傳在劉義慶名下。"
+    detail: "傳本題臨川王劉義慶撰。《宋書》記元嘉十六年出任江州刺史，任內延攬袁淑等文士，依江州編纂說定位。成書是否跨任所、幕僚如何分工，仍有不同意見。"
+    sources: [世說新語·宋本卷首, 宋書·卷51·臨川烈武王道規附劉義慶, 隋書·經籍志]
+    status: draft
+
+  - id: cn.440-pingcheng-glass
+    type: invention
+    topics: [tech]
+    title: "西來商人在平城製作彩色玻璃"
+    start: "~440"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [大月氏商人, 平城工匠]
+    evidence: [record]
+    kid: "有商人從西方來到平城，說自己會用礦物做有顏色的玻璃。他們在京城做給人看，還有人把玻璃用在殿堂上。"
+    detail: "《魏書·西域傳》繫北魏太武帝時，取約440年示意。史籍所稱「五色」泛指多色，具體成分與工場位置未明。"
+    sources: [魏書·卷102·西域傳·大月氏, 北史·卷97·西域傳]
+    status: draft
+
+  - id: cn.442-kou-qianzhi-rites
+    type: belief
+    topics: [thought-arts]
+    title: "北魏太武帝到道壇受籙"
+    start: "~442"
+    place: cn.pingcheng-han
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [寇謙之, 拓跋燾]
+    evidence: [record]
+    kid: "寇謙之在北魏推廣道教。皇帝到京城的道壇領受寫有道教名號和規矩的文書，後來的皇帝也照辦。"
+    detail: "《魏書·釋老志》載世祖親至道壇受符籙，後來成為慣例，《通鑑》繫太平真君三年。地圖取平城道壇所在的京城。"
+    sources: [魏書·卷114·釋老志, 資治通鑑·卷124]
+    status: draft
+
+  - id: cn.443-lankavatara-translation
+    type: work
+    topics: [thought-arts]
+    title: "《楞伽經》譯成漢文"
+    start: "~443"
+    place: cn.jiankang-palace
+    importance: 3
+    people: [求那跋陀羅, 慧觀]
+    evidence: [record]
+    kid: "從印度來的求那跋陀羅和同伴分工，把佛經意思一段段譯成漢文。這部譯本後來在禪門流傳。"
+    detail: "《開元釋教錄》通常校作元嘉二十年於道場寺譯、慧觀筆受，並引《高僧傳》稱丹陽郡出。均屬建康譯經區，地圖取都城。"
+    sources: [開元釋教錄·卷5, 高僧傳·卷3·求那跋陀羅, 楞伽阿跋多羅寶經·卷1]
+    status: draft
+
+  - id: cn.459-bao-zhao-wucheng
+    type: work
+    topics: [thought-arts]
+    title: "鮑照用〈蕪城賦〉寫廣陵"
+    start: "~459"
+    place: cn.guangling-city
+    importance: 2
+    people: [鮑照]
+    evidence: [record]
+    kid: "鮑照把從前熱鬧的廣陵和後來長滿野草的廣陵寫在一起。讀著讀著，眼前像換了一座城。"
+    detail: "賦以廣陵為題材地。通常聯繫元嘉北伐和竟陵王劉誕之亂後的殘破景象，取大明三年為背景錨點，實際作年、執筆處未定。"
+    sources: [文選·卷11·蕪城賦, 宋書·卷79·文五王傳, 南史·卷13·鮑照]
+    status: draft
+
+  - id: cn.461-jiankang-avenue
+    type: building
+    topics: [tech]
+    title: "建康修起通往朱雀門的大路"
+    start: "~461"
+    place: cn.zhuque-heng
+    importance: 2
+    people: [劉駿, 建康築路工匠]
+    evidence: [record]
+    kid: "走出建康宮往南，有一條大路通往秦淮河邊的朱雀門。南朝人整修大路，也整修渡河用的浮橋。"
+    detail: "《建康實錄》地理注繫南馳道於宋大明五年，次年新作大航。地圖取南端朱雀門與浮橋相接的秦淮河區域，詳址未定。"
+    sources: [建康實錄·朱雀門條, 景定建康志·城闕志]
+    status: draft
+
+  - id: cn.477-datong-stone-chamber
+    type: building
+    topics: [tech]
+    title: "北魏工匠把石室做成木屋模樣"
+    start: "~477"
+    place: cn.song-shaozu-tomb-datong
+    importance: 3
+    sides:
+      - {polity: cn.tuoba}
+    people: [宋紹祖, 平城石工]
+    evidence: [inscription, archaeology]
+    kid: "這間小房子的樑、柱和屋頂看起來像木造，走近一看，原來是工匠用石頭做的。"
+    detail: "出土題刻紀太和元年。以該年及大同雁北師院出土地表示仿木構石槨的使用。"
+    sources: [大同市考古研究所·山西大同北魏宋紹祖墓發掘簡報, 宋紹祖墓石槨題刻]
+    status: draft
+
+  - id: cn.478-zu-compass-chariot
+    type: invention
+    topics: [tech]
+    title: "祖沖之重做指南車"
+    start: "~478"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [祖沖之, 蕭道成, 索馭驎]
+    evidence: [record]
+    kid: "車子轉彎時，車上的小人還能指著同一方向嗎？祖沖之改做車內的零件，朝廷把兩位工匠造的車拉去比試。"
+    detail: "《南齊書》繫重作於劉宋昇明中，並記樂遊苑試車。取昇明二年及建康苑囿所在都城為代表，機構細節不可復原。"
+    sources: [南齊書·卷52·祖沖之傳]
+    status: draft
+
+  - id: cn.484-qixia-carving
+    type: belief
+    topics: [thought-arts, tech]
+    title: "棲霞山石壁上鑿出佛像"
+    start: "~484"
+    place: cn.qixia-grottoes-nanjing
+    importance: 2
+    people: [明僧紹, 明仲璋, 法度]
+    evidence: [record, archaeology]
+    kid: "建康東邊有一座山，工匠在石壁上刻出佛像。後來更多人出力，山壁上有了大大小小的石窟。"
+    detail: "南齊永明年間，明仲璋與法度在攝山造像。部分研究把初鑿繫於484年前後，江總碑文另記489年營寺。寺院與洞窟分期興建。"
+    sources: [攝山棲霞寺明徵君碑, 高僧傳·法度, 棲霞寺千佛岩石窟調查]
+    status: draft
+
+  - id: cn.484-sima-jinlong-screen
+    type: work
+    topics: [thought-arts, tech]
+    title: "平城漆屏用亮色畫人物故事"
+    start: "~484"
+    place: cn.sima-jinlong-tomb-datong
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [北魏漆畫工匠, 司馬金龍]
+    evidence: [inscription, archaeology]
+    kid: "一塊塊彩色漆板接起來就是屏風。上面畫著人物，旁邊還寫了字，站在近處可以一邊看圖一邊讀故事。"
+    detail: "墓誌繫司馬金龍卒葬於太和八年，漆屏見人物圖與榜題。地圖為墓葬發現地，作坊位置與屏風製作年份未定。"
+    sources: [大同市博物館、山西省文物工作委員會·山西大同石家寨北魏司馬金龍墓, 陳葆真·北魏司馬金龍墓的漆畫屏風試析]
+    status: draft
+
+  - id: cn.488-shen-yue-songshu
+    type: work
+    topics: [thought-arts]
+    title: "沈約進呈《宋書》紀傳"
+    start: "488-02"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [沈約, 蕭賾]
+    evidence: [record]
+    kid: "南齊朝廷想知道前一個朝代發生了什麼，請沈約整理舊資料，把劉宋的人物和大事編成一部書。"
+    detail: "宋書自序載永明五年春受詔，六年二月奏上本紀、列傳七十卷，諸志續修。本卡以紀傳奏進為時間錨點。"
+    sources: [宋書·卷100·自序, 梁書·卷13·沈約傳]
+    status: draft
+
+  - id: cn.490-yongming-prosody
+    type: work
+    topics: [thought-arts]
+    title: "詩人開始細聽詩句的聲調"
+    start: "~490"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [周顒, 沈約, 謝朓, 王融]
+    evidence: [record]
+    kid: "同一句詩，讀出來有高低轉折。沈約、謝朓等人試著安排字的聲調，讓詩句念起來更有節奏。"
+    detail: "《南齊書》稱永明體，並記周顒辨聲韻及沈約等以宮商作韻。取永明中後期建康詩人活動作代表，避免指定單一發明者或確月。"
+    sources: [南齊書·卷52·陸厥傳, 梁書·卷13·沈約傳]
+    status: draft
+
+  - id: cn.495-xie-tiao-xuancheng
+    type: work
+    topics: [thought-arts]
+    title: "謝朓登高寫下宣城的風景"
+    start: "~495"
+    place: cn.xuanzhou-tang
+    importance: 2
+    people: [謝朓]
+    evidence: [record]
+    kid: "謝朓在宣城推窗望出去。山上還有雪，霧慢慢散開，江邊的村子露了出來。他把這些景色寫進詩裡。"
+    detail: "〈高齋視事〉寫郡署高齋的所見；與〈宣城郡內登望〉同為宣城任上作品。以建武初出守宣城推年，齋址不詳。"
+    sources: [南齊書·卷47·謝朓傳, 謝宣城集·高齋視事、宣城郡內登望]
+    status: draft
+
+  - id: cn.496-shaolin-founds
+    type: belief
+    topics: [thought-arts, tech]
+    title: "北魏在嵩山為跋陀建少林寺"
+    start: "~496"
+    place: cn.shaolin-temple-songshan
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [跋陀, 拓跋宏]
+    evidence: [record]
+    kid: "從印度來的僧人跋陀喜歡在山裡修行。北魏在少室山建寺，他和弟子便有了住下來學佛的地方。"
+    detail: "《魏書》與《續高僧傳》記孝文帝時跋陀居少林。後出的建寺繫年有495、496等說，取太和末年代表年。"
+    sources: [魏書·卷114·釋老志, 續高僧傳·卷16·佛陀傳]
+    status: draft
+
+  - id: cn.498-shiping-calligraphy
+    type: work
+    topics: [thought-arts]
+    title: "龍門工匠刻下〈始平公造像記〉"
+    start: "498-09-14"
+    place: cn.longmen-grottoes
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [慧成, 孟達, 朱義章]
+    evidence: [inscription]
+    kid: "石壁上有一篇字，每個筆畫像從石頭上凸出來。這些字記下僧人慧成為什麼替父親造佛像。"
+    detail: "古陽洞北壁題記末署太和二十二年九月十四日。孟達撰文、朱義章書，字用少見的陽刻。"
+    sources: [始平公造像記, 中央研究院傅斯年圖書館·比丘慧成造像記拓本]
+    status: draft
+
+  - id: cn.499-tao-hongjing-zhengao
+    type: work
+    topics: [thought-arts]
+    title: "陶弘景整理上清道教文書"
+    start: "~499"
+    place: cn.maoshan-jurong
+    importance: 2
+    people: [陶弘景, 楊羲, 許謐]
+    evidence: [record]
+    kid: "茅山上，陶弘景把前人留下的道教書信和筆記整理成《真誥》，也記下他找到這些文字的經過。"
+    detail: "陶弘景於南齊永明十年退居句曲山。據《真誥》末卷敘錄及校理行實，約繫南齊末，其內容有道教宗教敘事。"
+    sources: [真誥·卷19、20·敘錄, 梁書·卷51·陶弘景傳]
+    status: draft
+
+  - id: cn.500-danyang-brick-relief
+    type: work
+    topics: [thought-arts, tech]
+    title: "工匠把人物畫拼進磚牆"
+    start: "~500"
+    place: cn.jinjiacun-tomb-danyang
+    importance: 2
+    people: [南朝磚匠, 南朝畫工]
+    evidence: [archaeology]
+    kid: "工匠先把人物和樹木的圖樣留在一塊塊磚上，再像拼圖一樣砌起來，拼出坐著撫琴或聊天的人。"
+    detail: "取丹陽建山金家村墓磚印畫，年代一般納入南齊陵墓研究。不同墓間有共模與補制的跡象，取南齊末代表年，墓主與精確年月待考。"
+    sources: [丹陽建山金家村南朝墓發掘資料, 故宮博物院院刊·論丹陽金家村南朝墓竹林七賢壁畫的承前啟後]
+    status: draft
+
+  - id: cn.500-tao-materia-medica
+    type: science
+    topics: [tech]
+    title: "陶弘景替藥物分門別類"
+    start: "~500"
+    place: cn.maoshan-jurong
+    importance: 2
+    people: [陶弘景]
+    evidence: [record]
+    kid: "陶弘景把前人認識的藥物重新整理，分出草木、石頭等不同種類，還寫下怎麼辨認它們。"
+    detail: "一般約繫公元500年前後。陶弘景自永明十年在句曲山著述，作編纂區域代表。敦煌等地留有後抄殘卷。"
+    sources: [本草經集注·序錄, 梁書·卷51·陶弘景傳, 國際敦煌計畫·本草集注殘卷]
+    status: draft
+
+  - id: cn.501-liu-xie-wenxin
+    type: work
+    topics: [thought-arts]
+    title: "劉勰寫《文心雕龍》談怎麼寫文章"
+    start: "~501"
+    place: cn.jiankang-palace
+    importance: 1
+    people: [劉勰, 僧祐, 沈約]
+    evidence: [record]
+    kid: "寫一篇好文章，要怎麼選字、安排順序？劉勰讀了許多古文，寫成五十篇，把自己的想法一一說清楚。"
+    detail: "《梁書》記其著五十篇並向沈約請教。常依南齊末寓建康定林寺的階段繫於501至502年前後，具體執筆處及完成月未明。"
+    sources: [文心雕龍·序志, 梁書·卷50·劉勰傳]
+    status: draft
+
+  - id: cn.501-luoyang-city-wards
+    type: building
+    topics: [tech]
+    title: "北魏把洛陽外城劃成街坊"
+    start: "501-09"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: cn.tuoba}
+    people: [元恪, 廣陽王元嘉, 洛陽築城工匠]
+    evidence: [record, archaeology]
+    kid: "從洛陽大街轉進小路，會走到用牆和門分出的街坊。北魏在舊城外修出許多這樣的住家區。"
+    detail: "景明二年九月徵工築坊。史籍有三百二十、三百二十三等異文；城址考古可辨宮城、內城與外郭。"
+    sources: [魏書·卷8·世宗紀, 魏書·卷18·廣陽王嘉傳, 宿白·北魏洛陽城和北邙陵墓]
+    status: draft
+
+  - id: cn.507-fan-zhen-debate
+    type: belief
+    topics: [thought-arts]
+    title: "《神滅論》引起一場大辯論"
+    start: "~507"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [范縝, 蕭衍, 法雲]
+    evidence: [record]
+    kid: "人的身體和心能分開嗎？范縝認為兩者分不開。梁武帝和一些僧人不同意，也寫文章回答他。"
+    detail: "《梁書》記南齊時在蕭子良座中已有辯論；本卡取梁天監六年前後再辯，以《弘明集》所收敕答與法雲書為據，月未詳。"
+    sources: [梁書·卷48·范縝傳, 弘明集·卷9、10]
+    status: draft
+
+  - id: cn.510-liang-adopts-daming
+    type: science
+    topics: [tech]
+    title: "梁朝採用祖沖之的曆法"
+    start: "510-01"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [祖暅, 祖沖之, 蕭衍]
+    evidence: [record]
+    kid: "祖沖之提出的新曆過了好多年才派上用場。他的兒子祖暅繼續推動，梁朝這才用它安排月份和節氣。"
+    detail: "《隋書》記梁天監九年正月改用祖沖之甲子元曆，即《大明曆》。本卡記頒行，與462年奏呈是不同階段。"
+    sources: [隋書·卷17·律曆志中, 宋書·卷13·律曆志下]
+    status: draft
+
+  - id: cn.511-zheng-daozhao-inscriptions
+    type: work
+    topics: [thought-arts]
+    title: "鄭道昭把大字留在雲峰山"
+    start: "~511"
+    place: cn.yunfeng-inscriptions-laizhou
+    importance: 2
+    sides:
+      - {polity: cn.tuoba}
+    people: [鄭道昭, 北魏刻石工匠]
+    evidence: [inscription]
+    kid: "鄭道昭把父親的故事寫成大字，請人刻在山崖。現在還能看出，有些字方方正正，有些筆畫像往外伸。"
+    detail: "北魏永平四年前後的刻石活動包括天柱山上碑、雲峰山下碑及附近題記。此取下碑位置，無可靠月日。"
+    sources: [鄭文公下碑, 雲峰山北魏摩崖題刻, 金石錄·後魏鄭文公碑]
+    status: draft
+
+  - id: cn.515-sengyou-scripture-catalogue
+    type: work
+    topics: [thought-arts]
+    title: "僧祐替佛經做了一本目錄"
+    start: "~515"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [僧祐, 劉勰]
+    evidence: [record]
+    kid: "一本佛經可能有好幾個譯本。僧祐把經名、譯者和各種版本整理成目錄，讓後人知道手上讀的是哪一本。"
+    detail: "《出三藏記集》收錄南齊和梁初的文獻，約在天監後期編定。僧祐主要在建康一帶活動，確月未明。"
+    sources: [出三藏記集·卷1·序及卷2, 高僧傳·卷11·僧祐]
+    status: draft
+
+  - id: cn.516-zhong-rong-shipin
+    type: work
+    topics: [thought-arts]
+    title: "鍾嶸用《詩品》談五言詩"
+    start: "~516"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [鍾嶸]
+    evidence: [record]
+    kid: "同樣是五個字一句，有的詩像在唱歌，有的讀起來像在說話。鍾嶸挑出不同詩人，說說他喜歡哪些寫法。"
+    detail: "取梁天監後期、作者卒前的代表年。《梁書》記鍾嶸著《詩評》，通稱《詩品》。主要仕履在南朝京畿，確切作地與年月未明。"
+    sources: [詩品·序, 梁書·卷49·鍾嶸傳]
+    status: draft
+
+  - id: cn.519-huijiao-gaoseng
+    type: work
+    topics: [thought-arts]
+    title: "慧皎編《高僧傳》"
+    start: "~519"
+    place: cn.kuaiji-nanbei
+    importance: 2
+    people: [慧皎]
+    evidence: [record]
+    kid: "有人擅長翻經書，有人擅長講課，也有人修造佛寺。慧皎把這些僧人的事分門別類記下來。"
+    detail: "卷末自序記收錄範圍截至梁天監十八年。以此作成書的約略年代，地圖取慧皎居住、著述的會稽，作書月份未詳。"
+    sources: [高僧傳·卷14·序錄, 續高僧傳·卷6·慧皎]
+    status: draft
+
+  - id: cn.520-qianziwen
+    type: work
+    topics: [thought-arts]
+    title: "周興嗣把一千個字編成韻文"
+    start: "~520"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [周興嗣, 蕭衍]
+    evidence: [record]
+    kid: "把一千個不同的字排成四字一句，還要讀來有韻。周興嗣把它們編成《千字文》，後來許多人拿它練字。"
+    detail: "《梁書》記奉梁武帝命次韻王羲之書千字。取作者在梁武帝朝供職期間的代表年，沒有可確考的作月。「一夜完成而白頭」屬後世敘事。"
+    sources: [梁書·卷49·周興嗣傳, 周興嗣·千字文]
+    status: draft
+
+  - id: cn.521-feng-monu-copper
+    type: invention
+    topics: [tech]
+    title: "景縣北魏墓留下多種銅器"
+    start: "~521"
+    place: cn.feng-clan-tombs-jingxian
+    importance: 3
+    sides:
+      - {polity: cn.tuoba}
+    people: [封魔奴, 北朝金工]
+    evidence: [inscription, archaeology]
+    kid: "長頸瓶、帶把的香爐和有托盤的杯子各有用途。工匠用銅合金做出不同形狀，有些還能敲出響亮的聲音。"
+    detail: "以封魔奴墓誌所繫正光二年作器物使用下限。墓群出土一批金屬器，部分納入響銅工藝研究，實際產地未明。"
+    sources: [河北景縣封氏墓群發掘資料, 國立故宮博物院·鍮石再考：南北朝響銅及其源流]
+    status: draft
+
+  - id: cn.525-muryeong-brick-tomb
+    type: building
+    topics: [tech]
+    title: "百濟用磚砌出拱頂王陵"
+    start: "~525"
+    place: cn.muryeong-tomb-gongju
+    importance: 2
+    people: [武寧王, 百濟磚作工匠]
+    evidence: [inscription, archaeology]
+    kid: "在今天的韓國公州，工匠用帶蓮花花紋的磚砌出一座拱頂墓室。這種造法和南朝的磚墓很相像。"
+    detail: "武寧王誌石紀525年入葬，王妃529年合葬。公州宋山里是當時百濟熊津一帶；磚室和隨葬瓷器反映雙方交流。"
+    sources: [武寧王陵誌石, 國立公州博物館·武寧王陵, 國立故宮博物院·韓國百濟武寧王陵出土南朝瓷器的產地與功用]
+    status: draft
+
+  - id: cn.526-liang-foreign-envoys-painting
+    type: work
+    topics: [thought-arts]
+    title: "蕭繹畫下各地使者的衣著"
+    start: "~526"
+    end: "~539"
+    place: cn.jiangling
+    importance: 2
+    people: [蕭繹, 各地使者]
+    evidence: [record]
+    kid: "使者來到荊州，衣帽各不相同。蕭繹把見到的人畫下來，後來的摹本還留著一些人物和文字說明。"
+    detail: "據後世畫史所述蕭繹荊州任內作使節圖及《梁書》仕履，標第一段荊州活動。傳世宋摹本與原作關係仍有研究，起迄是取材期。"
+    sources: [梁書·卷5·元帝紀, 歷代名畫記·卷7, 中國國家博物館·梁職貢圖宋摹本]
+    status: draft
+
+  - id: cn.526-xiao-tong-wenxuan
+    type: work
+    topics: [thought-arts]
+    title: "蕭統帶東宮文士編《文選》"
+    start: "~526"
+    place: cn.jiankang-palace
+    importance: 1
+    people: [蕭統, 劉孝綽等東宮文士]
+    evidence: [record]
+    kid: "好文章太多，從哪一篇開始讀？蕭統和文士一起挑選前人的詩和文章，再按體裁分組。"
+    detail: "《梁書》載蕭統編《文選》三十卷。以卒於531年與東宮文學活動定範圍，普通末為代表年，無可靠定稿月。"
+    sources: [梁書·卷8·昭明太子傳, 蕭統·文選序]
+    status: draft
+
+  - id: cn.528-bodhidharma-luoyang
+    type: belief
+    topics: [thought-arts]
+    title: "達摩與洛陽永寧寺的傳說"
+    start: "~528"
+    place: cn.yongning-si
+    importance: 3
+    sides:
+      - {polity: cn.tuoba}
+    people: [菩提達摩]
+    evidence: [legend, record]
+    kid: "傳說達摩看見洛陽的永寧寺木塔，連聲讚嘆。古書對他從哪裡來、走過哪些地方，有不同記載。"
+    detail: "《洛陽伽藍記》稱西域沙門菩提達摩曾見此寺，《續高僧傳》則稱南天竺人、先到南方。用木塔存續期間的代表年。渡江、面壁等後起故事未作行程。"
+    sources: [洛陽伽藍記·卷1·永寧寺, 續高僧傳·卷16·菩提達摩]
+    status: draft
+
+  - id: cn.533-jia-sixie-qimin
+    type: science
+    topics: [tech]
+    title: "賈思勰把種田經驗編成《齊民要術》"
+    start: "~533"
+    end: "~544"
+    place: cn.gaoyang-qingzhou
+    importance: 1
+    sides:
+      - {polity: cn.tuoba}
+    people: [賈思勰, 北方農戶]
+    evidence: [record]
+    kid: "什麼時候播種？糧食怎麼存？賈思勰整理農家的經驗，還把養羊、種果樹和做食物的方法寫進書裡。"
+    detail: "書首題後魏高陽太守賈思勰撰。據引書與農事地名取533至544年的推定成書期，實際執筆地及所任高陽郡均有異說，以青州高陽郡說示意。"
+    sources: [齊民要術·自序及卷1、6, 中國科學院自然科學史研究所·中國農學史·賈思勰與《齊民要術》寫作的若干問題]
+    status: draft
+
+  - id: cn.535-ye-south-city
+    type: building
+    topics: [tech]
+    title: "東魏營建鄴南城"
+    start: "~535"
+    end: "~540"
+    place: cn.ye-south
+    importance: 2
+    sides:
+      - {polity: cn.dong-wei}
+    people: [高歡, 高隆之, 辛術]
+    evidence: [record, archaeology]
+    kid: "鄴城往南擴建。工匠蓋宮殿，也修堤、開渠，把漳水引進城裡，還可以用水力碾磨。"
+    detail: "東魏遷鄴後營宮室城郭，《北齊書》高隆之、辛術傳載分工與水利；各部件興工年代不一，取535至540年前後。"
+    sources: [北齊書·卷18·高隆之傳, 北齊書·卷38·辛術傳, 鄴城考古隊·鄴南城考古發掘資料]
+    status: draft
+
+  - id: cn.538-mogao-285
+    type: building
+    topics: [thought-arts, tech]
+    title: "莫高窟的牆上留下兩個年份"
+    start: "~538"
+    end: "~539"
+    place: cn.mogao-caves
+    importance: 2
+    sides:
+      - {polity: cn.xi-wei}
+    people: [敦煌石窟工匠, 敦煌供養人]
+    evidence: [inscription, archaeology]
+    kid: "仔細看敦煌第285窟的牆壁，可以找到古人寫的年份。旁邊的壁畫還畫了山林、飛天和修行的人。"
+    detail: "窟內北壁發願文有西魏大統四、五年紀年。用題記代表早期工程和壁畫年代，後世仍有重修。"
+    sources: [莫高窟第285窟發願文, 敦煌研究院·數字敦煌·莫高窟第285窟]
+    status: draft
+
+  - id: cn.540-eastern-wei-xinghe-calendar
+    type: science
+    topics: [tech]
+    title: "東魏在鄴城換用《興和曆》"
+    start: "~540"
+    place: cn.ye-south
+    importance: 3
+    sides:
+      - {polity: cn.dong-wei}
+    people: [李業興, 高歡, 信都芳]
+    evidence: [record]
+    kid: "李業興重新計算月亮的圓缺和星星的位置。信都芳也來核對，兩人對星星該怎麼算有不同看法。"
+    detail: "《魏書》在539年改曆敘事下記委李業興重算，取540年行用為錨點。原文繫興和元年十月，與現有年號表十一月起有出入，本卡定位次年。"
+    sources: [魏書·卷107下·律曆志, 北齊書·卷49·信都芳傳]
+    status: draft
+
+  - id: cn.543-gu-yewang-yupian
+    type: work
+    topics: [thought-arts]
+    title: "顧野王編《玉篇》給人查字"
+    start: "~543"
+    place: cn.jiankang-palace
+    importance: 2
+    people: [顧野王, 蕭綱]
+    evidence: [record]
+    kid: "遇到一個生字，可以先找字的部首，再查讀音和意思。顧野王把許多漢字照部首編進《玉篇》。"
+    detail: "原本卷首題梁大同九年，梁陳間史籍著錄顧野王著《玉篇》三十卷。晚出增訂本與梁原本有別，建康取其在梁東宮任職的活動地。"
+    sources: [原本玉篇殘卷·卷首, 陳書·卷30·顧野王傳]
+    status: draft
+
+  - id: cn.546-huaiwen-steel
+    type: invention
+    topics: [tech]
+    title: "北方工匠把不同的鐵合在一起做鋼"
+    start: "~546"
+    place: cn.jinyang
+    importance: 2
+    sides:
+      - {polity: cn.dong-wei}
+    people: [綦毋懷文, 北方冶鐵工匠]
+    evidence: [record]
+    kid: "不同種類的鐵，硬度也不一樣。綦毋懷文把不同的鐵合煉成鋼，讓後人知道北朝工匠怎麼選擇材料。"
+    detail: "《北齊書》記綦毋懷文所用合煉法，後世科技史常歸入灌鋼法。取其事高歡時期及高歡軍府所在晉陽作代表，實際工場、首創者及年月無定論。"
+    sources: [北齊書·卷49·綦毋懷文傳, 北史·卷89·藝術傳]
+    status: draft
+
+  - id: cn.547-yang-xuanzhi-luoyang
+    type: work
+    topics: [thought-arts]
+    title: "楊衒之重遊洛陽，記下佛寺和街坊"
+    start: "~547"
+    place: cn.luoyang
+    importance: 2
+    sides:
+      - {polity: cn.dong-wei}
+    people: [楊衒之]
+    evidence: [record]
+    kid: "洛陽失去都城地位後，楊衒之回到這裡。他把還看得到的街道和記憶中的佛寺寫進《洛陽伽藍記》。"
+    detail: "書序自記武定五年因行役重覽洛陽，選此可定位的回訪節點。寫作、定稿時地不能精確考定。"
+    sources: [洛陽伽藍記·序及卷1]
+    status: draft
+
+  - id: cn.550-nanjing-lotus-celadon
+    type: invention
+    topics: [tech]
+    title: "南朝青瓷做出一層層蓮花"
+    start: "~550"
+    place: cn.lingshan-tomb-nanjing
+    importance: 2
+    people: [南朝青瓷工匠]
+    evidence: [archaeology]
+    kid: "仔細看這件青瓷，上面一層層突起的花瓣像一朵蓮花。燒過以後，表面有一層青綠色的光澤。"
+    detail: "南京靈山南朝墓出土青瓷蓮花尊，展藏資料列梁代或六世紀，約取梁末。墓為出土地，窯口與確切燒造年未明。"
+    sources: [南京市博物館·靈山南朝墓青瓷蓮花尊, 東京國立博物館·中國王朝之至寶展品目錄]
+    status: draft
+
+  - id: cn.554-wei-shou-weishu
+    type: work
+    topics: [thought-arts]
+    title: "魏收把北魏的歷史編成《魏書》"
+    start: "~554"
+    place: cn.ye-south
+    importance: 2
+    sides:
+      - {polity: cn.bei-qi}
+    people: [魏收, 高洋]
+    evidence: [record]
+    kid: "北齊請魏收整理北魏留下的資料，寫進紀事和人物傳。書才進呈，就有人對其中的寫法提出異議。"
+    detail: "《北齊書》記天保五年奏紀傳，次年諸志成，且有覆審、修改。以鄴城朝廷進書地定位，取紀傳首次奏進年。"
+    sources: [北齊書·卷37·魏收傳, 魏書·序紀]
+    status: draft
+
+  - id: cn.560-maijishan-seven-buddhas
+    type: building
+    topics: [thought-arts, tech]
+    title: "麥積山崖上有了七佛閣"
+    start: "~560"
+    place: cn.maijishan-grottoes-qinzhou
+    importance: 2
+    sides:
+      - {polity: cn.bei-zhou}
+    people: [李允信, 庾信, 秦州石窟工匠]
+    evidence: [record, archaeology]
+    kid: "工匠在高高的石壁上造出像木造屋簷的外形，裡面再塑佛像。從棧道走過去，才看得到它們。"
+    detail: "庾信〈秦州天水郡麥積崖佛龕銘〉記秦州大都督李允信造龕，通常與北周時期第4窟相繫。取北周初代表年，確切工程年份未定。"
+    sources: [庾子山集·秦州天水郡麥積崖佛龕銘, 麥積山石窟藝術研究所·第4窟]
+    status: draft
+
+  - id: cn.563-paramartha-mahayana
+    type: work
+    topics: [thought-arts]
+    title: "真諦在廣州翻譯《攝大乘論》"
+    start: "563-03"
+    end: "564-07"
+    place: cn.guangxiao-temple-guangzhou
+    importance: 2
+    people: [真諦, 慧愷]
+    evidence: [record]
+    kid: "真諦把印度佛教的論書講給同伴聽。慧愷等人一邊記成漢文，一邊和原文對照，反覆校訂。"
+    detail: "依慧愷序，陳天嘉四年三月開譯，十月初成，次年七月對校竟。制旨寺以今光孝寺一帶定位。"
+    sources: [攝大乘論釋·慧愷序, 續高僧傳·卷1·真諦]
+    status: draft
+
+  - id: cn.566-zhen-luan-tianhe-calendar
+    type: science
+    topics: [tech]
+    title: "甄鸞為北周制定《天和曆》"
+    start: "~566"
+    place: cn.changan-palace
+    importance: 3
+    sides:
+      - {polity: cn.bei-zhou}
+    people: [甄鸞, 宇文邕]
+    evidence: [record]
+    kid: "北周也有自己的曆書。甄鸞把月份和季節分開計算，再把它們合在一份曆表裡。"
+    detail: "《隋書》記周武帝時甄鸞造《天和曆》，書中以天和元年為曆算節點，當年確切造曆月未見。"
+    sources: [隋書·卷17·律曆志中, 隋書·卷34·經籍志]
+    status: draft
+
+  - id: cn.568-xiangtangshan-sutras
+    type: work
+    topics: [thought-arts, tech]
+    title: "北齊把一段段佛經刻進山壁"
+    start: "~568"
+    end: "~572"
+    place: cn.north-xiangtang-grottoes-handan
+    importance: 2
+    sides:
+      - {polity: cn.bei-qi}
+    people: [唐邕, 北齊刻經工匠]
+    evidence: [inscription, archaeology]
+    kid: "有些佛經寫在紙上，響堂山的工匠卻把整排文字刻上了石壁。這些字今天還能看到。"
+    detail: "北響堂南洞〈唐邕刻經記〉繫天統四年至武平三年。這段是唐邕主持刻經的時期，洞窟主體開鑿更早。"
+    sources: [響堂山南洞·唐邕刻經記, 國立故宮博物院·北齊唐邕刻經記拓本]
+    status: draft
+
+  - id: cn.569-li-xian-glass
+    type: invention
+    topics: [tech]
+    title: "固原有一只遠方來的玻璃碗"
+    start: "~569"
+    place: cn.li-xian-tomb-guyuan
+    importance: 2
+    sides:
+      - {polity: cn.bei-zhou}
+    people: [李賢, 吳輝, 西亞玻璃工匠]
+    evidence: [inscription, archaeology]
+    kid: "這只玻璃碗摸起來有一圈圈凸點。它在固原的墓裡被找到，做法和西亞的玻璃器很相像。"
+    detail: "出土墓誌紀二人於北周天和四年合葬。玻璃碗一般歸於西亞薩珊時期工藝，具體產地與傳入路線未定。"
+    sources: [李賢夫婦墓誌, 寧夏文物考古研究所·固原北周李賢夫婦墓發掘資料, 安家瑤·北周李賢墓出土玻璃碗]
+    status: draft
+
+  - id: cn.571-xu-xianxiu-murals
+    type: work
+    topics: [thought-arts]
+    title: "北齊畫工把宴席和樂隊畫上牆"
+    start: "~571"
+    place: cn.xu-xianxiu-tomb-taiyuan
+    importance: 2
+    sides:
+      - {polity: cn.bei-qi}
+    people: [徐顯秀, 北齊壁畫畫工]
+    evidence: [inscription, archaeology]
+    kid: "走進墓室，壁畫上有人彈樂器、拉開帳幕，還有穿著花紋衣服的客人。它留下了北齊人想像中的宴會。"
+    detail: "依墓誌繫武平二年，以墓葬年代作壁畫年代錨點。畫面是墓葬圖像，可觀察服飾、樂器與用筆。"
+    sources: [太原王家峰北齊徐顯秀墓發掘資料, 耿朔·太原北齊徐顯秀墓圖像改動現象探析]
+    status: draft
+
+  - id: cn.572-yan-zhi-tui-wenlin
+    type: work
+    topics: [thought-arts]
+    title: "顏之推和同伴在文林館編書"
+    start: "572-02"
+    end: "572-08"
+    place: cn.ye-south
+    importance: 2
+    sides:
+      - {polity: cn.bei-qi}
+    people: [顏之推, 陽休之, 祖珽]
+    evidence: [record]
+    kid: "北齊把熟悉各種書的文士召到一起。顏之推和同伴把舊書裡同類的材料編在一處，讓人比較容易找。"
+    detail: "《北齊書》載武平三年二月詔編御覽，八月成書。顏之推在〈觀我生賦〉自注記文林館工作。《顏氏家訓》一般繫於隋初定稿。"
+    sources: [北齊書·卷8·後主紀、卷45·顏之推傳, 隋書·卷34·經籍志]
+    status: draft
+
+  - id: cn.575-early-white-wares
+    type: invention
+    topics: [tech]
+    title: "北齊墓裡留下淺色釉的小瓷罐"
+    start: "~575"
+    place: cn.fan-cui-tomb-anyang
+    importance: 2
+    sides:
+      - {polity: cn.bei-qi}
+    people: [范粹, 北朝製瓷工匠]
+    evidence: [inscription, archaeology]
+    kid: "有些北齊瓷器底色很淺，上面再點幾塊綠釉。想把釉面燒得淺而均勻，工匠得仔細挑選用料。"
+    detail: "安陽范粹墓誌繫武平六年。出土器有白釉綠彩，是否屬成熟白瓷仍有不同分類；地圖是出土地，窯口未定。"
+    sources: [安陽北齊范粹墓發掘簡報, 河南博物院·白釉綠彩三系瓷罐, 故宮博物院·隋代白瓷的生產、流通與消費]
+    status: draft
+
+  - id: cn.575-zhiyi-tiantai
+    type: belief
+    topics: [thought-arts]
+    title: "智顗到天台山修行和講學"
+    start: "575-09"
+    place: cn.tiantai-mountain-zhejiang
+    importance: 2
+    people: [智顗, 慧思, 灌頂]
+    evidence: [record]
+    kid: "智顗從建康來到天台山。他和同伴在山裡修行，也教人怎麼讀佛經、靜下心來，後來形成天台宗的傳承。"
+    detail: "取太建七年九月初入天台的傳記繫年，地圖以早期活動區佛隴為代表。今天所見國清寺的建置在隋代。"
+    sources: [灌頂·隋天台智者大師別傳, 續高僧傳·卷17·智顗, 佛祖統紀·卷6]
+    status: draft
+
+  - id: cn.578-yu-xin-ai-jiangnan
+    type: work
+    topics: [thought-arts]
+    title: "庾信在北方寫〈哀江南賦〉"
+    start: "~578"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: cn.bei-zhou}
+    people: [庾信]
+    evidence: [record]
+    kid: "庾信留在北方，想起江南的家和戰亂中失散的人。他把想念和親身見聞寫進一篇長賦。"
+    detail: "《周書》記庾信入西魏後歷仕北周、常懷鄉關之思。作年有557及578前後等說，本卡取晚年說與長安活動區，執筆地和月未定。"
+    sources: [庾子山集·哀江南賦並序, 周書·卷41·庾信傳]
+    status: draft
+
+  - id: cn.580-sogdian-shi-jun-tomb
+    type: work
+    topics: [thought-arts, tech]
+    title: "長安的史君墓刻著兩種文字"
+    start: "~580"
+    place: cn.shi-jun-tomb-xian
+    importance: 2
+    sides:
+      - {polity: cn.bei-zhou}
+    people: [史君, 康氏, 長安石工]
+    evidence: [inscription, archaeology]
+    kid: "史君一家來自中亞。墓裡的一塊石板同時刻了漢字和粟特文字，石屋外側也刻下人物和旅行的圖像。"
+    detail: "墓誌雙語記其夫婦及葬期；史君卒於大象元年，次年葬。採葬年標示石堂與題刻的物證節點。"
+    sources: [西安北周涼州薩保史君墓發掘簡報, 西安市文物保護考古研究院·北周史君墓, 史君墓雙語墓誌]
+    status: draft

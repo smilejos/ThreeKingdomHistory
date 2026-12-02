@@ -26,25 +26,31 @@ events:
 
   - id: cn.9-wang-tian
     type: politics
+    topics: [power, thought-arts]
     title: 王莽推行王田等新規定
     start: "~9-06"
     place: cn.changan
     importance: 2
+    people: [王莽]
+    evidence: [record]
     sides: [{polity: cn.wang-mang, leaders: [王莽]}]
     kid: 王莽想限制大地主買更多田，也想改變人口買賣。新規定推行起來很困難，過了幾年又放寬。
-    detail: 始建國元年改田為王田、奴婢為私屬，禁買賣；始建國四年解禁。頒令確月暫用推估。
+    detail: 始建國元年改田為王田、奴婢為私屬，限制買賣，始建國四年解禁。王莽借用他理解的古代井田理想。確切頒令月待考。
     sources: [漢書·王莽傳中, 漢書·食貨志]
     status: draft
 
   - id: cn.11-yellow-river-flood
     type: story
+    topics: [power]
     title: 黃河決口，農田和聚落被淹
     start: "~11-07"
-    place: cn.puyang
+    place: cn.yuancheng-wei-han
     importance: 2
+    people: [魏郡與清河等地居民, 王莽]
+    evidence: [record]
     sides: [{polity: cn.wang-mang, leaders: [王莽]}]
     kid: 黃河沖破堤岸，把水引進農田和聚落。許多人得離開家鄉。天災和其他困難加在一起，地方更不安定。
-    detail: 《王莽傳》記始建國三年黃河決魏郡，泛清河以東數郡。用濮陽作下游附近地標，月份依夏秋汛期近似。現代底圖河道與當時不同。
+    detail: 《王莽傳》記始建國三年黃河決魏郡，泛清河以東數郡。標魏郡元城附近河段，確切決口未明。月份依夏秋汛期近似，現代底圖河道與當時不同。
     sources: [漢書·王莽傳中, 漢書·溝洫志]
     status: draft
 
@@ -136,10 +142,13 @@ events:
 
   - id: cn.24-gengshi-capital
     type: migration
+    topics: [power, tech]
     title: 更始帝從雒陽遷到長安
     start: "24-02"
     place: cn.changan
     importance: 2
+    people: [劉玄]
+    evidence: [record]
     sides: [{polity: cn.liu-xuan, leaders: [劉玄]}]
     kid: 劉玄在宛起家，接著到雒陽。奪下長安後，他把朝廷搬進先前的漢朝首都。
     detail: 更始二年二月自雒陽至長安，部隊沿關中東口通道示意。

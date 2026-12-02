@@ -58,6 +58,9 @@ events:
 
   - id: cn.452-wencheng-restores-order
     type: succession
+    topics: [power, thought-arts]
+    people: [拓跋濬, 劉尼]
+    evidence: [record]
     title: "文成帝繼位"
     start: "452-10"
     place: cn.pingcheng-han
@@ -124,28 +127,35 @@ events:
     status: draft
 
   - id: cn.460-yungang-five-caves
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [曇曜, 拓跋濬, 雲岡石窟工匠]
+    evidence: [record, archaeology]
     title: "工匠在雲岡鑿出大佛"
     start: "~460-12"
+    end: "~465"
     place: cn.yungang
-    importance: 2
+    importance: 1
     sides:
       - {polity: "cn.tuoba", leaders: ["曇曜", "拓跋濬"]}
     kid: "僧人曇曜得到北魏朝廷支持，請工匠在平城附近的山壁上造出五座石窟。今天還能看到其中的大佛。"
-    detail: "《魏書》繫和平初，通常以和平元年起工；確月未載。五窟即今雲岡第十六至二十窟。"
-    sources: ["魏書·釋老志", "魏書·高宗紀"]
+    detail: "《魏書》繫和平初；通說繫於460至465年前後。五窟為今雲岡第十六至二十窟，各窟施工時間不一。"
+    sources: [魏書·釋老志, 魏書·高宗紀, 雲岡研究院·曇曜五窟]
     status: draft
 
   - id: cn.462-zu-chongzhi-calendar
-    type: story
+    type: science
+    topics: [tech]
+    people: [祖沖之, 戴法興, 劉駿]
+    evidence: [record]
     title: "祖沖之把新曆呈給朝廷"
     start: "~462-10"
     place: cn.jiankang-palace
-    importance: 2
+    importance: 1
     sides:
       - {polity: "cn.liu-yu-song", leaders: ["祖沖之"]}
     kid: "祖沖之發現舊曆的冬至會慢慢算偏。他提出新算法，希望過了很多年，曆書和天空的變化還能對得上。"
-    detail: "《通鑑》繫十月條後。祖沖之提出《大明曆》，戴法興反對，生前未施行。"
+    detail: "《通鑑》繫大明六年十月條後。祖沖之提出《大明曆》，戴法興反對，祖沖之生前未施行，至梁天監九年才頒用。"
     sources: ["資治通鑑·卷129", "宋書·律曆志下"]
     status: draft
 
@@ -321,6 +331,9 @@ events:
 
   - id: cn.493-xiaowen-moves-capital
     type: migration
+    topics: [power, tech]
+    people: [拓跋宏]
+    evidence: [record]
     title: "孝文帝把都城搬到洛陽"
     start: "493-09"
     end: "494-10"
@@ -331,7 +344,7 @@ events:
     routes:
       - {polity: "cn.tuoba", kind: "migration", path: ["cn.pingcheng-han", "cn.jinyang", "cn.queshu-gu", "cn.pingyang-zhou", "cn.heqiao-nanbei", "cn.luoyang"]}
     kid: "孝文帝從平城南下，宣布把都城搬到洛陽。官員和家人跟著搬來，朝廷從北方山地移到黃河流域。"
-    detail: "493 九月抵洛並定遷都之議，494 年車駕南移，十月置平城留守。遷移按太行以西、汾河谷與黃河渡口表示。"
+    detail: "493年九月抵洛並定遷都之議，十月命穆亮等營建洛陽宮室。494年車駕南移，十月置平城留守。路線按太行以西、汾河谷與黃河渡口表示。"
     sources: ["資治通鑑·卷138", "資治通鑑·卷139", "魏書·高祖紀下"]
     status: draft
 
@@ -350,6 +363,9 @@ events:
 
   - id: cn.495-xiaowen-reforms
     type: politics
+    topics: [power, thought-arts]
+    people: [拓跋宏]
+    evidence: [record]
     title: "北魏朝廷改語言，也改姓氏"
     start: "495-06"
     end: "496-01"
@@ -363,7 +379,10 @@ events:
     status: draft
 
   - id: cn.495-longmen-carving
-    type: story
+    type: belief
+    topics: [thought-arts, tech]
+    people: [拓跋宏, 龍門石窟工匠]
+    evidence: [record, inscription, archaeology]
     title: "洛陽南邊開始鑿龍門石窟"
     start: "~495-12"
     place: cn.longmen-grottoes
@@ -371,8 +390,8 @@ events:
     sides:
       - {polity: "cn.tuoba", leaders: ["拓跋宏"]}
     kid: "北魏遷都後，工匠在洛陽南邊的伊河兩岸鑿佛像。那些刻在山壁上的洞窟，後來成了龍門石窟的一部分。"
-    detail: "古陽洞等早期洞窟常繫遷洛前後，《魏書》可確定宣武、孝明期間伊闕大窟工程，495 的初鑿年月仍待覆核。"
-    sources: ["魏書·釋老志", "資治通鑑·卷149"]
+    detail: "古陽洞等早期洞窟多繫於北魏遷洛前後。古陽洞的造像記可證太和年間已有開鑿活動。495年是代表年，確切起工年月未定。"
+    sources: [魏書·釋老志, 龍門石窟古陽洞北魏造像記, UNESCO·龍門石窟]
     status: draft
 
   - id: cn.497-wei-takes-wan
@@ -412,14 +431,17 @@ events:
     status: draft
 
   - id: cn.500-zu-chongzhi-pi
-    type: story
+    type: science
+    topics: [tech]
+    people: [祖沖之]
+    evidence: [record]
     title: "祖沖之算出圓周率的範圍"
     start: "~500-06"
     place: cn.jiankang-palace
-    importance: 2
+    importance: 1
     sides:
       - {polity: "cn.nan-qi", leaders: ["祖沖之"]}
     kid: "圓的周長大約是直徑的三倍多一點。祖沖之把那「一點」算得很準，知道圓周率落在兩個很接近的數字中間。"
-    detail: "《隋書》記圓周率在 3.1415926 和 3.1415927 之間；成果沒有可確定年月，以《南齊書》所載卒年 500 年附近提示其生涯，非成書年。"
+    detail: "《隋書》記圓周率在 3.1415926 與 3.1415927 之間，另載近似分數 355/113。以《南齊書》所載卒年作成果的最遲界線，計算年月及地點未詳，地圖取建康活動區。"
     sources: ["南齊書·祖沖之傳", "隋書·律曆志上"]
     status: draft

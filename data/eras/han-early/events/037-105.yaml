@@ -87,6 +87,9 @@ events:
 
   - id: cn.69-bian-canal
     type: politics
+    topics: [power, tech]
+    people: [王景, 王吳, 劉莊]
+    evidence: [record]
     title: 王景和王吳修好汴渠
     start: "69-04"
     end: "70-04"
@@ -99,6 +102,9 @@ events:
 
   - id: cn.73-ban-chao-west
     type: alliance
+    topics: [power]
+    people: [班超, 郭恂, 鄯善王廣]
+    evidence: [record]
     title: 班超出使西域
     start: "~73-08"
     place: cn.shanshan
@@ -109,7 +115,10 @@ events:
     sources: [後漢書·班超列傳, 後漢書·顯宗孝明帝紀, 後漢書·西域列傳]
 
   - id: cn.79-baihu
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [劉炟, 班固, 魏應, 淳于恭]
+    evidence: [record]
     title: 雒陽白虎觀討論經典
     start: "79-11"
     place: cn.luoyang
@@ -121,6 +130,9 @@ events:
 
   - id: cn.89-yanran
     type: battle
+    topics: [power, thought-arts]
+    people: [竇憲, 耿秉, 班固]
+    evidence: [record, inscription]
     title: 竇憲北征，燕然山刻石
     start: "89-06"
     place: cn.yanran
@@ -129,7 +141,7 @@ events:
     winner: cn.han
     kid: 竇憲和南匈奴的軍隊合力出塞，打敗北匈奴一支軍隊。回程時，他們把班固寫的文章刻在燕然山的岩壁上。
     detail: 永元元年六月，漢與南匈奴於稽落山破北單于軍，追擊後登燕然山刻石。地點標在今蒙古國的勒石處，戰場稽落山另在別處，本次未改郡級版圖。
-    sources: [後漢書·孝和孝殤帝紀, 後漢書·竇憲列傳]
+    sources: [後漢書·孝和孝殤帝紀, 後漢書·竇憲列傳, 後漢書·班固列傳, 燕然山摩崖刻石]
 
   - id: cn.91-western-protectorate
     type: politics
@@ -143,7 +155,10 @@ events:
     sources: [後漢書·孝和孝殤帝紀, 後漢書·班超列傳]
 
   - id: cn.105-cai-lun-paper
-    type: story
+    type: invention
+    topics: [tech]
+    people: [蔡倫, 劉肇, 宮廷造紙工匠]
+    evidence: [record]
     title: 蔡倫把改良的紙送給皇帝
     start: "~105-06"
     place: cn.luoyang

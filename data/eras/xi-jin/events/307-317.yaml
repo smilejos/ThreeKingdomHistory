@@ -175,14 +175,17 @@ events:
 
   - id: cn.311-southward-refugees
     type: migration
+    topics: [power, thought-arts]
     title: "北方百姓與士人渡江避難"
     start: "~311-07"
     place: cn.jingkou
     importance: 1
+    people: [各地避難百姓與士人]
+    evidence: [record]
     sides:
       - {polity: cn.jin, leaders: [各地避難百姓, 王導]}
-    kid: "洛陽失守前後，許多人帶著家人南下。有人過了淮河，再渡過長江，到江南找地方住下。人們常把這一波遷徙叫作衣冠南渡。"
-    detail: "遷徙延續多年，各家各自取道。《通鑑》在洛陽失守後概述士民渡江，七月作呈現用的代表時點。"
+    kid: "洛陽失守前後，許多家庭渡過長江，到江南找地方住下。他們也把家鄉的語言和習慣帶了過去。這波遷徙常叫作衣冠南渡。"
+    detail: "遷徙延續多年，各家各自取道。《通鑑》在洛陽失守後概述士民渡江，七月是代表時點。《晉書·地理志》另記南下的幽、冀、青、并、兗及徐州淮北士民，江南後來設僑州郡縣安置部分渡江者。"
     routes:
       - {polity: cn.jin, kind: migration, path: [cn.pengcheng, cn.huaiyin, cn.guangling-city, [119.38, 32.27], cn.jingkou], label: 由淮河渡江}
       - {polity: cn.jin, kind: migration, path: [cn.xu, [115.94, 32.91], cn.shouchun, cn.liyang, cn.moling], label: 沿淮河轉往建鄴}

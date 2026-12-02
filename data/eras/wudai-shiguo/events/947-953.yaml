@@ -294,14 +294,17 @@ events:
     status: draft
 
   - id: cn.953-nine-classics
-    type: story
+    type: invention
+    topics: [tech, thought-arts]
     title: "雕版《九經》印成"
     start: "953-06"
     place: cn.yanchang-fank
-    importance: 2
+    importance: 1
+    people: [田敏, 馮道, 國子監刻印工匠]
+    evidence: [record]
     sides:
       - {polity: cn.hou-zhou, leaders: ["田敏", "馮道"]}
     kid: "工匠把校過的經書一頁頁刻在木板上。馮道等推動的《九經》印好後，更多人有機會讀到它。"
-    detail: "從後唐長興三年下令，到後周廣順三年完成。"
-    sources: ["資治通鑑·卷291", "舊五代史·馮道傳"]
+    detail: "後周廣順三年六月，田敏進呈《九經》印板和用以校字的典籍。從後唐長興三年立項到此已有二十一年。"
+    sources: ["資治通鑑·卷291", "冊府元龜·邦計部·經籍", "舊五代史·馮道傳"]
     status: draft

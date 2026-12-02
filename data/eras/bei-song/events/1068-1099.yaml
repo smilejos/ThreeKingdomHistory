@@ -69,6 +69,9 @@ events:
     status: "draft"
   - id: "cn.1071-exams-reformed"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["趙頊", "王安石"]
+    evidence: ["record"]
     title: "科舉改考經義和策論"
     start: "1071-02"
     place: "cn.dongjing-song"
@@ -85,6 +88,9 @@ events:
     status: "draft"
   - id: "cn.1071-su-hangzhou"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾"]
+    evidence: ["inscription", "record"]
     title: "蘇軾到杭州任官"
     start: "1071-11"
     place: "cn.qiantang-sui"
@@ -314,6 +320,9 @@ events:
     status: "draft"
   - id: "cn.1079-su-poetry-trial"
     type: "politics"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾", "宋廷御史"]
+    evidence: ["record"]
     title: "蘇軾因詩文被問罪"
     start: "1079-07"
     end: "1079-12"
@@ -331,9 +340,12 @@ events:
     status: "draft"
   - id: "cn.1080-su-huangzhou"
     type: "migration"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾"]
+    evidence: ["inscription", "record"]
     title: "蘇軾到黃州"
     start: "1080-02"
-    place: "cn.yunhe-huangzhou"
+    place: "cn.huangzhou-song"
     importance: 2
     sides:
       - polity: "cn.song"
@@ -402,7 +414,10 @@ events:
       - "宋史·種諤傳"
     status: "draft"
   - id: "cn.1082-su-red-cliff"
-    type: "story"
+    type: "work"
+    topics: ["thought-arts"]
+    people: ["蘇軾"]
+    evidence: ["inscription"]
     title: "蘇軾在黃州寫《赤壁賦》"
     start: "1082-07"
     place: "cn.yunhe-huangzhou"
@@ -453,18 +468,21 @@ events:
       - "續資治通鑑長編·卷328"
     status: "draft"
   - id: "cn.1084-zizhi-tongjian"
-    type: "story"
+    type: "work"
+    topics: ["thought-arts"]
+    people: ["司馬光", "劉攽", "劉恕", "范祖禹"]
+    evidence: ["inscription", "record"]
     title: "《資治通鑑》完成"
     start: "1084-11"
     place: "cn.dongjing-song"
-    importance: 2
+    importance: 1
     sides:
       - polity: "cn.song"
         leaders:
           - "司馬光"
           - "趙頊"
     kid: "司馬光和同伴花了多年，把上千年的大事按年排好。他們把這部可以順著時間讀的史書交給皇帝。"
-    detail: "司馬光《進資治通鑑表》署元豐七年十一月，依落款繫月。"
+    detail: "《進資治通鑑表》署元豐七年十一月，地圖標進呈地東京。司馬光與同伴此前亦長期在洛陽等處編修。"
     sources:
       - "宋史·司馬光傳"
       - "司馬光·進資治通鑑表"
@@ -519,6 +537,9 @@ events:
     status: "draft"
   - id: "cn.1089-su-governs-hangzhou"
     type: "politics"
+    topics: ["power", "tech"]
+    people: ["蘇軾", "杭州治水工人"]
+    evidence: ["inscription", "record"]
     title: "蘇軾再到杭州"
     start: "1089-07"
     place: "cn.qiantang-sui"
@@ -533,7 +554,10 @@ events:
       - "蘇軾·乞開杭州西湖狀"
     status: "draft"
   - id: "cn.1090-mengxi-notes"
-    type: "story"
+    type: "science"
+    topics: ["tech", "thought-arts"]
+    people: ["沈括"]
+    evidence: ["inscription", "record"]
     title: "沈括整理《夢溪筆談》"
     start: "~1090-06"
     place: "cn.mengxi-garden"
@@ -543,6 +567,7 @@ events:
         leaders:
           - "沈括"
     kid: "沈括在潤州的夢溪園整理一生的見聞。他寫到怎麼印書、怎麼觀星，也記下山裡發現貝殼的事情。"
+    detail: "據《宋史·沈括傳》晚年居潤州及自序的著述背景，取約 1090 年作編纂代表，六月是時間軸定位，完稿與後來編刊年月另有差異。"
     sources:
       - "沈括·夢溪筆談"
       - "宋史·沈括傳"
@@ -581,6 +606,9 @@ events:
     status: "draft"
   - id: "cn.1094-su-huizhou"
     type: "migration"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾"]
+    evidence: ["inscription", "record"]
     title: "蘇軾到惠州"
     start: "1094-10"
     place: "cn.huizhou-song"
@@ -596,6 +624,9 @@ events:
     status: "draft"
   - id: "cn.1097-su-danzhou"
     type: "migration"
+    topics: ["power", "thought-arts"]
+    people: ["蘇軾"]
+    evidence: ["inscription", "record"]
     title: "蘇軾渡海到儋州"
     start: "1097-07"
     place: "cn.danzhou-song"

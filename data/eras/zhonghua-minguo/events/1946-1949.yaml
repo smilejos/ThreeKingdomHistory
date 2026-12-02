@@ -97,10 +97,13 @@ events:
       - {polity: "cn.roc", kind: "march", path: ["cn.guisui-roc", [113.17, 40.76], [113.91, 40.76], "cn.zhangjiakou-qing"]}
   - id: "cn.1946-constitution-passed"
     type: "politics"
+    topics: [power, thought-arts]
     title: "制憲國民大會通過《中華民國憲法》"
     start: "1946-12-25"
     place: "cn.nanjing-president-qing"
     importance: 2
+    people: ["制憲國民大會代表"]
+    evidence: [inscription]
     sides:
       - {polity: "cn.roc"}
     kid: "代表在南京通過憲法，寫明人民的權利和政府如何運作。一年後，憲法開始施行。"
@@ -279,20 +282,6 @@ events:
       - {polity: "cn.ccp", kind: "march", path: ["cn.bozhou-qing", [116.11, 33.74], "cn.suxian-roc", "cn.shuangduiji-roc"], start: "1948-11", end: "1948-12"}
       - {polity: "cn.roc", kind: "march", path: ["cn.mengcheng-qing", [116.7, 33.25], "cn.shuangduiji-roc"], start: "1948-11", end: "1948-11"}
       - {polity: "cn.roc", kind: "retreat", path: ["cn.xuzhou-ming", [116.71, 34.18], "cn.chen-guanzhuang-roc"], start: "1948-11", end: "1948-12"}
-  - id: "cn.1948-palace-to-taiwan"
-    type: "story"
-    title: "故宮等館部分文物運往臺灣"
-    start: "1948-12"
-    end: "1949-02"
-    place: "cn.zhongshan-dock-roc"
-    importance: 2
-    sides:
-      - {polity: "cn.roc"}
-    kid: "戰事接近南京，故宮等館把部分文物分三批裝船運到臺灣，後來在臺中附近保管和整理。"
-    sources: ["國立故宮博物院院史及典藏檔案", "國史館《革命文獻・故宮文物遷臺》"]
-    status: "draft"
-    routes:
-      - {polity: "cn.roc", kind: "naval", path: ["cn.zhongshan-dock-roc", "cn.jiangyin-qing", "cn.wusongkou-qing", [122.95, 29.22], [121.9, 26.57], [121.73, 25.15]], start: "1948-12", end: "1949-02", label: "文物海運"}
   - id: "cn.1949-li-acting"
     type: "succession"
     title: "蔣中正引退，李宗仁代理總統"
