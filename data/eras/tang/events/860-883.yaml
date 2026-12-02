@@ -1,0 +1,224 @@
+events:
+  - id: cn.860-nanzhao-annam-first
+    type: siege
+    title: "南詔軍第一次攻入交州"
+    start: "860-12"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [世隆]}
+      - {polity: cn.tang, leaders: [李鄠]}
+    winner: cn.nanzhao
+    kid: "從雲南南下的南詔軍攻入交州。唐軍後來回到城裡，但交州還會再被攻打。"
+    routes:
+      - {polity: cn.nanzhao, kind: march, path: [cn.shanchan-kunming, cn.van-nam-tang, [105.35, 21.29], cn.songping]}
+    sources: [資治通鑑·卷250, 舊唐書·卷19, 舊唐書·卷197]
+    status: draft
+
+  - id: cn.861-liangzhou-recovered
+    type: battle
+    title: "張議潮收回涼州"
+    start: "861-03"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [張議潮]}
+      - {polity: cn.local}
+    winner: cn.tang
+    kid: "張議潮沿河西走廊東進，把涼州也收回唐手中。河西軍隊重新連上更多城池。"
+    detail: "大中年間收復十一州後，涼州於咸通二年始回到歸義軍控制。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.dunhuang-city, cn.liangzhou-west, cn.jiuquan-pass, cn.zhangye-seat, cn.guzang]}
+    sources: [資治通鑑·卷250, 舊唐書·卷19, 敦煌文書·張議潮變文]
+    status: draft
+
+  - id: cn.863-nanzhao-annam
+    type: siege
+    title: "南詔軍再次攻下安南宋平"
+    start: "863-02"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [世隆]}
+      - {polity: cn.tang, leaders: [蔡襲]}
+    winner: cn.nanzhao
+    kid: "南詔沿紅河方向南下，再次攻下宋平。唐朝守軍敗退，城池換了主人。"
+    detail: "《通鑑》繫咸通四年春，南詔占守至咸通七年。"
+    routes:
+      - {polity: cn.nanzhao, kind: march, path: [cn.shanchan-kunming, cn.van-nam-tang, [105.35, 21.29], cn.songping]}
+    sources: [資治通鑑·卷250, 舊唐書·卷19, 舊唐書·卷197]
+    status: draft
+
+  - id: cn.866-gao-pian-annam
+    type: siege
+    title: "高駢收復安南"
+    start: "866-10"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [高駢]}
+      - {polity: cn.nanzhao}
+    winner: cn.tang
+    kid: "高駢率軍再進安南，收回宋平。唐在這裡設置靜海軍，讓軍隊駐守。"
+    detail: "同年先命高駢回朝，捷報後復任。路線取紅河下游近似。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.bachdang, [106.11, 21.04], cn.songping]}
+    sources: [資治通鑑·卷250, 舊唐書·卷19, 舊唐書·卷182]
+    status: draft
+
+  - id: cn.868-pang-xun
+    type: battle
+    title: "龐勛率戍卒從桂州北返"
+    start: "868-07"
+    end: "868-10"
+    place: cn.pengcheng
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: [龐勛]}
+      - {polity: cn.tang}
+    kid: "戍守桂州的士兵遲遲不能回家，便推龐勛帶隊北返。後來他們占領徐州，朝廷出兵平亂。"
+    routes:
+      - {polity: cn.local, kind: march, path: [cn.guiyang-tang, cn.ganshui-pass, cn.linxiang, cn.xunyang-tang, cn.guangling-city, cn.pengcheng]}
+    sources: [資治通鑑·卷251, 舊唐書·卷19]
+    status: draft
+
+  - id: cn.869-pang-xun-defeat
+    type: battle
+    title: "徐州兵變平定"
+    start: "869-09"
+    place: cn.pengcheng
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [康承訓, 朱邪赤心]}
+      - {polity: cn.local, leaders: [龐勛]}
+    winner: cn.tang
+    kid: "朝廷調動多路軍隊收回徐州。協助唐作戰的沙陀首領朱邪赤心獲賜李姓。 "
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.suiyang, cn.mandang-tang, cn.pengcheng]}
+    sources: [資治通鑑·卷251, 舊唐書·卷19]
+    status: draft
+
+  - id: cn.874-wang-xianzhi
+    type: founding
+    title: "王仙芝在長垣一帶起事"
+    start: "874-12"
+    place: cn.fengqiu-tang
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: [王仙芝]}
+    kid: "王仙芝在黃河邊召集人馬，隊伍向山東一帶擴大。"
+    detail: "《通鑑》繫乾符元年末。《舊唐書》本傳繫乾符二年，圖取《通鑑》。"
+    sources: [資治通鑑·卷252, 舊唐書·卷19, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.875-huang-chao-rises
+    type: founding
+    title: "黃巢起兵響應王仙芝"
+    start: "~875-06"
+    place: cn.caozhou-tang
+    importance: 1
+    sides:
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+      - {polity: cn.local, leaders: [王仙芝]}
+    kid: "黃巢在曹州附近召集隊伍，加入王仙芝起事。兩支隊伍後來會合，也曾各自行動。"
+    detail: "乾符二年五月王仙芝攻曹、濮二州，《通鑑》接敘黃巢起兵，確定月份待考。"
+    sources: [資治通鑑·卷252, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.878-wang-xianzhi-defeat
+    type: battle
+    title: "王仙芝戰敗，餘部投奔黃巢"
+    start: "878-02"
+    place: cn.huangmei-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [曾元裕]}
+      - {polity: cn.local, leaders: [王仙芝]}
+    winner: cn.tang
+    kid: "唐軍在黃梅一帶打敗王仙芝。他的部分部下轉去跟隨黃巢，起事繼續擴大。"
+    detail: "《通鑑》二月曾元裕破王仙芝於黃梅。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.xiakou, [114.61, 30.72], cn.huangmei-tang]}
+    sources: [資治通鑑·卷253, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.879-huang-chao-guangzhou
+    type: siege
+    title: "黃巢軍攻進廣州"
+    start: "879-09"
+    place: cn.panyu
+    importance: 2
+    sides:
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+      - {polity: cn.tang, leaders: [李迢]}
+    winner: cn.huang-chao
+    kid: "黃巢的隊伍一路走到廣州，攻下城池。之後他們從嶺南再向北方移動。"
+    detail: "九月克廣州。沿海與山地之間的行軍取交通走廊。"
+    routes:
+      - {polity: cn.huang-chao, kind: march, path: [cn.yuezhou-kuaiji, cn.wuzhou-jinhua, cn.fuzhou-tang, cn.quanzhou-tang, cn.yian-port, cn.panyu]}
+    sources: [資治通鑑·卷253, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.880-huang-chao-crosses-river
+    type: battle
+    title: "黃巢渡過長江往北"
+    start: "880-07"
+    place: cn.caishiji
+    importance: 2
+    sides:
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+      - {polity: cn.tang, leaders: [高駢]}
+    kid: "黃巢從采石渡過長江。淮南守軍沒有攔住他，隊伍往北推進得更快。"
+    routes:
+      - {polity: cn.huang-chao, kind: march, path: [cn.xuanzhou-tang, cn.caishiji, cn.liyang, [118.99, 32.35]]}
+    sources: [資治通鑑·卷253, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.880-huang-chao-changan
+    type: siege
+    title: "黃巢進長安，建立齊"
+    start: "880-12"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+      - {polity: cn.tang, leaders: [李儇]}
+    winner: cn.huang-chao
+    kid: "黃巢軍越過潼關，攻進長安。唐僖宗往四川避難，黃巢在長安稱帝，國號齊。"
+    detail: "十二月克長安、即帝位，改元金統。 "
+    routes:
+      - {polity: cn.huang-chao, kind: march, path: [cn.dongdu, cn.hangu, cn.shanzhou-tang, cn.tongguan, cn.daxing]}
+      - {polity: cn.tang, kind: retreat, path: [cn.daxing, cn.mawei, cn.sanguan, cn.liangzhou-tong, cn.jiange, cn.chengdu]}
+    sources: [資治通鑑·卷254, 舊唐書·卷19, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.882-zhu-wen-defects
+    type: surrender
+    title: "守同州的朱溫歸唐"
+    start: "882-09"
+    place: cn.dali
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [王重榮, 朱溫]}
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+    winner: cn.tang
+    kid: "朱溫原先在黃巢軍中，後來帶著同州的部隊投向唐朝。唐廷賜他新名朱全忠。"
+    sources: [資治通鑑·卷255, 舊五代史·卷1]
+    status: draft
+
+  - id: cn.883-li-keyong-retakes-changan
+    type: battle
+    title: "李克用等人搶回長安"
+    start: "883-04"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李克用, 王重榮]}
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+    winner: cn.tang
+    kid: "李克用帶沙陀騎兵和其他唐軍一起進攻。黃巢離開長安，唐軍重回京城。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.jinyang, cn.queshu-gu, cn.pubanjin, cn.dali, cn.xin-feng, cn.daxing]}
+      - {polity: cn.huang-chao, kind: retreat, path: [cn.daxing, cn.lantian-qin, cn.wuguan]}
+    sources: [資治通鑑·卷255, 舊唐書·卷19, 舊五代史·卷25]
+    status: draft

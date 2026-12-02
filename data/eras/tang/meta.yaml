@@ -1,0 +1,102 @@
+title: 唐歷史地圖
+unit_set: tang741
+start: "618-05"
+end: "907-04"
+status: draft
+referenced_places_only: true
+
+# 主軸取唐廷及武周。周正的建子月仍寫在夏曆十一月的位置，便於按月排列。
+eras:
+  - {name: 武德, start: "618-05", year1: 618}
+  - {name: 貞觀, start: "627-01", year1: 627}
+  - {name: 永徽, start: "650-01", year1: 650}
+  - {name: 顯慶, start: "656-01", year1: 656}
+  - {name: 龍朔, start: "661-03", year1: 661}
+  - {name: 麟德, start: "664-01", year1: 664}
+  - {name: 乾封, start: "666-01", year1: 666}
+  - {name: 總章, start: "668-02", year1: 668}
+  - {name: 咸亨, start: "670-03", year1: 670}
+  - {name: 上元, start: "674-08", year1: 674}
+  - {name: 儀鳳, start: "676-11", year1: 676}
+  - {name: 調露, start: "679-06", year1: 679}
+  - {name: 永隆, start: "680-08", year1: 680}
+  - {name: 開耀, start: "681-09", year1: 681}
+  - {name: 永淳, start: "682-02", year1: 682}
+  - {name: 弘道, start: "683-12", year1: 683}
+  - {name: 嗣聖, start: "684-01", year1: 684}
+  - {name: 文明, start: "684-02", year1: 684}
+  - {name: 光宅, start: "684-09", year1: 684}
+  - {name: 垂拱, start: "685-01", year1: 685}
+  - {name: 永昌, start: "689-01", year1: 689}
+  - {name: 載初, start: "689-11", year1: 690, yearStartMonth: 11}
+  - {name: 天授, start: "690-09", year1: 690, yearStartMonth: 11}
+  - {name: 如意, start: "692-04", year1: 692, yearStartMonth: 11}
+  - {name: 長壽, start: "692-09", year1: 692, yearStartMonth: 11}
+  - {name: 延載, start: "694-05", year1: 694, yearStartMonth: 11}
+  - {name: 證聖, start: "694-11", year1: 695, yearStartMonth: 11}
+  - {name: 天冊萬歲, start: "695-09", year1: 695, yearStartMonth: 11}
+  - {name: 萬歲登封, start: "695-12", year1: 696, yearStartMonth: 11}
+  - {name: 萬歲通天, start: "696-03", year1: 696, yearStartMonth: 11}
+  - {name: 神功, start: "697-09", year1: 697, yearStartMonth: 11}
+  - {name: 聖曆, start: "697-11", year1: 698, yearStartMonth: 11}
+  - {name: 久視, start: "700-05", year1: 700, yearStartMonth: 11}
+  - {name: 久視, start: "700-10", year1: 700}
+  - {name: 大足, start: "701-01", year1: 701}
+  - {name: 長安, start: "701-10", year1: 701}
+  - {name: 神龍, start: "705-01", year1: 705}
+  - {name: 景龍, start: "707-09", year1: 707}
+  - {name: 唐隆, start: "710-06", year1: 710}
+  - {name: 景雲, start: "710-07", year1: 710}
+  - {name: 太極, start: "712-01", year1: 712}
+  - {name: 延和, start: "712-05", year1: 712}
+  - {name: 先天, start: "712-08", year1: 712}
+  - {name: 開元, start: "713-12", year1: 713}
+  - {name: 天寶, start: "742-01", year1: 742}
+  - {name: 至德, start: "756-07", year1: 756}
+  - {name: 乾元, start: "758-02", year1: 758}
+  - {name: 上元, start: "760-04", year1: 760}
+  # 肅宗去年號，九、十月仍屬第一次「元年」，建子月另起一個「元年」。
+  - {name: "", start: "761-09", year1: 761}
+  - {name: "", start: "761-11", year1: 762, yearStartMonth: 11}
+  - {name: 寶應, start: "762-04", year1: 762}
+  - {name: 廣德, start: "763-07", year1: 763}
+  - {name: 永泰, start: "765-01", year1: 765}
+  - {name: 大曆, start: "766-11", year1: 766}
+  - {name: 建中, start: "780-01", year1: 780}
+  - {name: 興元, start: "784-01", year1: 784}
+  - {name: 貞元, start: "785-01", year1: 785}
+  - {name: 永貞, start: "805-08", year1: 805}
+  - {name: 元和, start: "806-01", year1: 806}
+  - {name: 長慶, start: "821-01", year1: 821}
+  - {name: 寶曆, start: "825-01", year1: 825}
+  - {name: 大和, start: "827-02", year1: 827}
+  - {name: 開成, start: "836-01", year1: 836}
+  - {name: 會昌, start: "841-01", year1: 841}
+  - {name: 大中, start: "847-01", year1: 847}
+  - {name: 咸通, start: "860-11", year1: 860}
+  - {name: 乾符, start: "874-11", year1: 874}
+  - {name: 廣明, start: "880-01", year1: 880}
+  - {name: 中和, start: "881-07", year1: 881}
+  - {name: 光啟, start: "885-03", year1: 885}
+  - {name: 文德, start: "888-02", year1: 888}
+  - {name: 龍紀, start: "889-01", year1: 889}
+  - {name: 大順, start: "890-01", year1: 890}
+  - {name: 景福, start: "892-01", year1: 892}
+  - {name: 乾寧, start: "894-01", year1: 894}
+  - {name: 光化, start: "898-08", year1: 898}
+  - {name: 天復, start: "901-04", year1: 901}
+  - {name: 天祐, start: "904-04", year1: 904}
+  - {name: 皇泰, start: "618-05", year1: 618, polity: cn.wang-shichong, to: "619-04"}
+  - {name: 開明, start: "619-04", year1: 619, polity: cn.wang-shichong, to: "621-05"}
+  - {name: 五鳳, start: "618-11", year1: 618, polity: cn.dou-jiande, to: "621-05"}
+  - {name: 秦興, start: "617-04", year1: 617, polity: cn.xue-ju, to: "618-11"}
+  - {name: 鳴鳳, start: "617-10", year1: 617, polity: cn.xiao-xian, to: "621-10"}
+  - {name: 天興, start: "617-03", year1: 617, polity: cn.liu-wuzhou, to: "620-04"}
+  - {name: 永隆, start: "617-03", year1: 617, polity: cn.liang-shidu, to: "628-04"}
+  - {name: 天造, start: "622-01", year1: 622, polity: cn.liu-heita, to: "623-01"}
+  - {name: 聖武, start: "756-01", year1: 756, polity: cn.an-yan, to: "757-01"}
+  - {name: 載初, start: "757-01", year1: 757, polity: cn.an-yan, to: "759-04"}
+  - {name: 順天, start: "759-04", year1: 759, polity: cn.an-yan, to: "761-03"}
+  - {name: 顯聖, start: "761-03", year1: 761, polity: cn.an-yan, to: "763-01"}
+  - {name: 金統, start: "880-12", year1: 880, polity: cn.huang-chao, to: "884-06"}
+  - {name: 開平, start: "907-04", year1: 907, polity: cn.zhu-wen}

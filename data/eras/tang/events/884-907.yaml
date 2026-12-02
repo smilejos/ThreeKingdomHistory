@@ -1,0 +1,372 @@
+events:
+  - id: cn.884-shangyuan-post
+    type: politics
+    title: "李克用在汴州遇襲"
+    start: "884-05"
+    place: cn.yanchang-fank
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李克用, 朱全忠]}
+    kid: "李克用到汴州作客，夜裡住宿的驛站被襲擊。他逃走後，和朱全忠的關係急轉直下。"
+    sources: [資治通鑑·卷255, 舊五代史·卷1, 舊五代史·卷25]
+    status: draft
+
+  - id: cn.884-huang-chao-falls
+    type: battle
+    title: "黃巢兵敗，起事結束"
+    start: "884-06"
+    place: cn.langhu-gu
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [時溥, 李克用]}
+      - {polity: cn.huang-chao, leaders: [黃巢]}
+    winner: cn.tang
+    kid: "黃巢撤出長安後仍在各地作戰。最後他的軍隊在山東一帶潰散，黃巢也在這時去世。"
+    detail: "據《通鑑》六月，林言殺黃巢及其親屬，另有自殺說。狼虎谷地望待考。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.pengcheng, [118.05, 35.59], cn.langhu-gu]}
+      - {polity: cn.huang-chao, kind: retreat, path: [cn.changshe, cn.dongping-sui, cn.langhu-gu]}
+    sources: [資治通鑑·卷255, 資治通鑑·卷256, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.885-xizong-returns
+    type: migration
+    title: "唐僖宗從成都回京"
+    start: "885-03"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李儇]}
+    kid: "唐軍收復長安後，唐僖宗沿山路回京。這趟避亂一共走了好幾年。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.chengdu, cn.jiange, cn.nanzheng, cn.liangzhou-tong, cn.sanguan, cn.daming-palace]}
+    sources: [資治通鑑·卷256, 舊唐書·卷19]
+    status: draft
+
+  - id: cn.887-li-maozhen-fengxiang
+    type: politics
+    title: "李茂貞在鳳翔掌軍"
+    start: "887-09"
+    place: cn.fengxiang-city
+    importance: 2
+    sides:
+      - {polity: cn.li-maozhen, leaders: [李茂貞]}
+      - {polity: cn.tang}
+    kid: "李茂貞取得鳳翔軍的指揮權。他可以從這裡控制通往關中西邊的道路。"
+    detail: "光啟三年九月軍士推留後，朝廷再授節鉞，先由岐、隴兩州格呈現。"
+    sources: [資治通鑑·卷257, 舊五代史·卷132]
+    status: draft
+
+  - id: cn.891-wang-jian-chengdu
+    type: siege
+    title: "王建進成都，掌握西川"
+    start: "891-08"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: [王建]}
+      - {polity: cn.local, leaders: [陳敬瑄]}
+    winner: cn.wang-jian
+    kid: "王建打下成都，以四川西部為根據地。他又設法接管周圍的州。"
+    routes:
+      - {polity: cn.wang-jian, kind: march, path: [[104.13, 30.95], [104.25, 30.7], cn.chengdu]}
+    sources: [資治通鑑·卷258, 新五代史·卷63]
+    status: draft
+
+  - id: cn.892-yang-xingmi-huainan
+    type: battle
+    title: "楊行密掌握淮南"
+    start: "892-09"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: [楊行密]}
+      - {polity: cn.local, leaders: [孫儒]}
+    winner: cn.yang-xingmi
+    kid: "楊行密打敗孫儒，回到揚州。淮南在多年的爭戰後有了新的首領。"
+    detail: "孫儒敗於六月，九月朝廷正式命楊行密領淮南。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: march, path: [cn.xuanzhou-tang, cn.wuhu, cn.niuzhu, cn.guangling-city]}
+    sources: [資治通鑑·卷259, 新五代史·卷61]
+    status: draft
+
+  - id: cn.893-wang-fujian
+    type: siege
+    title: "王潮與王審知攻下福州"
+    start: "893-05"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.wang-shenzhi, leaders: [王潮, 王審知]}
+      - {polity: cn.local, leaders: [范暉]}
+    winner: cn.wang-shenzhi
+    kid: "王潮兄弟已經守住泉州，又從南面攻進福州。他們後來管理福建多州。 "
+    routes:
+      - {polity: cn.wang-shenzhi, kind: march, path: [cn.quanzhou-tang, [119.01, 25.44], cn.fuzhou-tang]}
+    sources: [資治通鑑·卷259, 新五代史·卷68]
+    status: draft
+
+  - id: cn.896-ma-yin-hunan
+    type: politics
+    title: "馬殷在潭州接掌湖南軍"
+    start: "896-04"
+    place: cn.linxiang
+    importance: 2
+    sides:
+      - {polity: cn.ma-yin, leaders: [馬殷]}
+      - {polity: cn.local, leaders: [劉建鋒]}
+    kid: "潭州的軍士推馬殷當首領。他以長沙為據點，接著把勢力擴到湖南南部。"
+    sources: [資治通鑑·卷260, 新五代史·卷66]
+    status: draft
+
+  - id: cn.896-qian-liu-dong-chang
+    type: battle
+    title: "錢鏐攻入越州，掌握兩浙"
+    start: "896-05"
+    place: cn.yuezhou-kuaiji
+    importance: 2
+    sides:
+      - {polity: cn.qian-liu, leaders: [錢鏐, 顧全武]}
+      - {polity: cn.local, leaders: [董昌]}
+    winner: cn.qian-liu
+    kid: "越州的董昌稱帝，錢鏐派兵攻下越州。後來杭州和越州附近都由錢鏐管理。"
+    detail: "五月越州陷，九月兼鎮海、鎮東兩鎮。"
+    routes:
+      - {polity: cn.qian-liu, kind: march, path: [cn.qiantang-sui, [120.27, 30.2], cn.yuezhou-kuaiji]}
+    sources: [資治通鑑·卷260, 新五代史·卷67]
+    status: draft
+
+  - id: cn.897-zhu-wen-yan-yun
+    type: battle
+    title: "朱全忠奪取鄆州與兗州"
+    start: "897-01"
+    place: cn.dongping-sui
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: [朱全忠, 葛從周]}
+      - {polity: cn.zhu-xuan, leaders: [朱瑄]}
+      - {polity: cn.zhu-jin, leaders: [朱瑾]}
+    winner: cn.zhu-wen
+    kid: "朱全忠打敗原本相互支援的朱瑄和朱瑾，取得山東西部幾座州城。"
+    routes:
+      - {polity: cn.zhu-wen, kind: march, path: [cn.yanchang-fank, cn.caozhou-tang, cn.dongping-sui, cn.qufu]}
+    sources: [資治通鑑·卷261, 舊五代史·卷2]
+    status: draft
+
+  - id: cn.897-liu-rengong-breaks
+    type: battle
+    title: "劉仁恭守住幽州"
+    start: "897-09"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.liu-rengong, leaders: [劉仁恭]}
+      - {polity: cn.li-keyong, leaders: [李克用]}
+    winner: cn.liu-rengong
+    kid: "劉仁恭原先靠李克用掌管幽州。兩方後來翻臉，李克用出兵沒能奪回幽州。"
+    detail: "九月李克用兵敗於安塞。圖線取太行山井陘至河北通道。"
+    routes:
+      - {polity: cn.li-keyong, kind: march, path: [cn.jinyang, cn.jingxing, cn.zhending, cn.dingzhou-tang, cn.ji-yan]}
+    sources: [資治通鑑·卷261, 新五代史·卷39]
+    status: draft
+
+  - id: cn.897-wang-jian-takes-dongchuan
+    type: siege
+    title: "王建攻取梓州，兼有東川"
+    start: "897-10"
+    place: cn.zi-qixian-place
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: [王建, 王宗滌]}
+      - {polity: cn.local, leaders: [顧彥暉]}
+    winner: cn.wang-jian
+    kid: "成都的王建和東川的顧彥暉打了幾年。梓州失守後，王建控制了四川大部分地方。"
+    routes:
+      - {polity: cn.wang-jian, kind: march, path: [cn.chengdu, [104.56, 30.84], cn.zi-qixian-place]}
+    sources: [資治通鑑·卷261, 新五代史·卷63]
+    status: draft
+
+  - id: cn.901-zhu-wen-hezong
+    type: siege
+    title: "朱全忠的軍隊攻取河中"
+    start: "901-02"
+    place: cn.puzhou
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: [張存敬]}
+      - {polity: cn.local, leaders: [王珂]}
+      - {polity: cn.li-keyong, leaders: [李克用]}
+    winner: cn.zhu-wen
+    kid: "汴州軍先切斷太原和河中的聯絡，再沿汾河到河中。王珂等不到援兵，只能投降。"
+    routes:
+      - {polity: cn.zhu-wen, kind: march, path: [cn.pingyang-zhou, cn.quwo-yicheng, cn.puzhou]}
+    sources: [資治通鑑·卷262, 舊五代史·卷2]
+    status: draft
+
+  - id: cn.901-zhaozong-fengxiang
+    type: migration
+    title: "唐昭宗離開長安，到了鳳翔"
+    start: "901-11"
+    end: "903-01"
+    place: cn.fengxiang-city
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李曄]}
+      - {polity: cn.li-maozhen, leaders: [李茂貞]}
+      - {polity: cn.zhu-wen, leaders: [朱全忠]}
+    kid: "宮中掌兵的人把唐昭宗帶到鳳翔。朱全忠圍住鳳翔，唐廷的行動越來越受限制。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.daming-palace, cn.mawei, cn.fengxiang-city]}
+    sources: [資治通鑑·卷262, 舊唐書·卷20]
+    status: draft
+
+  - id: cn.902-wang-jian-hanzhong
+    type: battle
+    title: "王建的軍隊打進漢中"
+    start: "902-02"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: cn.wang-jian, leaders: [王宗滌]}
+      - {polity: cn.li-maozhen, leaders: [李繼密]}
+    winner: cn.wang-jian
+    kid: "王建派兵走山道，打進李繼密守的漢中。連接四川和關中的要路也跟著易手。"
+    detail: "《通鑑》卷263 天復二年二月，取三泉、入興元分段。"
+    routes:
+      - {polity: cn.wang-jian, kind: march, path: [cn.chengdu, cn.jiange, cn.jiameng, cn.biannong-shu, cn.nanzheng]}
+    sources: [資治通鑑·卷263, 新五代史·卷63]
+    status: draft
+
+  - id: cn.903-zhaozong-returns
+    type: politics
+    title: "鳳翔解圍，昭宗回長安"
+    start: "903-01"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李曄]}
+      - {polity: cn.zhu-wen, leaders: [朱全忠]}
+      - {polity: cn.li-maozhen, leaders: [李茂貞]}
+    kid: "李茂貞和朱全忠議和，昭宗回到長安。接下來，朱全忠掌握了朝廷的軍隊和人事。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.fengxiang-city, cn.mawei, cn.daming-palace]}
+    sources: [資治通鑑·卷263, 舊唐書·卷20]
+    status: draft
+
+  - id: cn.904-court-luoyang
+    type: migration
+    title: "朱全忠迫使唐廷遷往洛陽"
+    start: "904-04"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李曄]}
+      - {polity: cn.zhu-wen, leaders: [朱全忠]}
+    kid: "朱全忠要求昭宗離開長安，沿黃河方向搬到洛陽。許多官員與居民也被迫同行。"
+    detail: "正月出長安，二月至陝，四月到洛陽。 "
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.daming-palace, cn.tongguan, cn.shanzhou-tang, cn.hangu, cn.dongdu]}
+    sources: [資治通鑑·卷264, 舊唐書·卷20]
+    status: draft
+
+  - id: cn.904-zhaozong-death
+    type: succession
+    title: "唐昭宗遇害，李柷即位"
+    start: "904-08"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李曄, 李柷]}
+      - {polity: cn.zhu-wen, leaders: [朱全忠]}
+    kid: "昭宗在洛陽遇害，兒子李柷接掌皇位。朝廷的大事已大多由朱全忠決定。"
+    sources: [資治通鑑·卷265, 舊唐書·卷20]
+    status: draft
+
+  - id: cn.905-baima-post
+    type: politics
+    title: "白馬驛事件"
+    start: "905-06"
+    place: cn.yan-baima-post
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: [朱全忠, 李振]}
+      - {polity: cn.tang, leaders: [裴樞]}
+    kid: "多名被貶的唐朝官員被召到白馬驛，後來遇害。朝中反對朱全忠的力量更弱了。"
+    sources: [資治通鑑·卷265, 舊唐書·卷20]
+    status: draft
+
+  - id: cn.905-zhu-wen-takes-xiangyang
+    type: battle
+    title: "朱全忠南取襄州與荊南"
+    start: "905-09"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: [朱全忠, 楊師厚]}
+      - {polity: cn.local, leaders: [趙匡凝]}
+    winner: cn.zhu-wen
+    kid: "朱全忠的軍隊渡過漢水，攻進襄陽。趙匡凝退到淮南，荊州也歸了朱全忠。"
+    routes:
+      - {polity: cn.zhu-wen, kind: march, path: [cn.rang, [112.12, 32.22], cn.xiangyang, cn.xiangyang-lumeng, cn.jiangling]}
+    sources: [資治通鑑·卷265, 舊五代史·卷2]
+    status: draft
+
+  - id: cn.906-weibo-ya-army
+    type: politics
+    title: "羅紹威借朱全忠軍控制魏博"
+    start: "906-01"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.zhu-wen, leaders: [朱全忠]}
+      - {polity: cn.weibo, leaders: [羅紹威]}
+    kid: "魏博主帥羅紹威害怕牙軍反對自己，請朱全忠帶兵來幫忙。從此魏博受朱全忠牽制。"
+    sources: [資治通鑑·卷265, 新五代史·卷39]
+    status: draft
+
+  - id: cn.906-huainan-jiangxi
+    type: battle
+    title: "楊氏淮南軍奪取江西"
+    start: "906-09"
+    place: cn.nanchang
+    importance: 2
+    sides:
+      - {polity: cn.yang-xingmi, leaders: [楊渥, 秦裴]}
+      - {polity: cn.zhong-chuan, leaders: [鍾匡時]}
+    winner: cn.yang-xingmi
+    kid: "楊行密的兒子楊渥派兵到江西，打敗鍾家，淮南的地盤擴到南昌一帶。"
+    detail: "九月攻克洪州、俘鍾匡時。"
+    routes:
+      - {polity: cn.yang-xingmi, kind: naval, path: [cn.xunyang-tang, [116.12, 29.14], cn.nanchang]}
+    sources: [資治通鑑·卷265, 新五代史·卷61]
+    status: draft
+
+  - id: cn.907-youzhou-liu-shouguang
+    type: battle
+    title: "劉守光守住幽州，接掌盧龍"
+    start: "907-04"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.liu-rengong, leaders: [劉守光]}
+      - {polity: cn.zhu-wen, leaders: [李思安]}
+    winner: cn.liu-rengong
+    kid: "朱全忠的軍隊來攻幽州。劉守光守住城，接著從父親劉仁恭手中取得兵權。 "
+    routes:
+      - {polity: cn.zhu-wen, kind: march, path: [cn.weizhou-tang, cn.cangzhou-tang, cn.ji-yan]}
+    sources: [資治通鑑·卷266, 新五代史·卷39]
+    status: draft
+
+  - id: cn.907-zhu-wen-usurps
+    type: founding
+    title: "朱溫取代唐朝，建立梁"
+    start: "907-04"
+    place: cn.yanchang-fank
+    importance: 1
+    sides:
+      - {polity: cn.zhu-wen, leaders: [朱晃]}
+      - {polity: cn.tang, leaders: [李柷]}
+    kid: "唐哀帝把皇位交給朱溫。朱溫在汴州稱帝，國號梁。許多地方仍由各自的首領統治。"
+    detail: "四月甲子即皇帝位，同月戊辰改元開平。王建稱帝在同年九月，吳越王冊封在五月，均留給下一段。"
+    sources: [資治通鑑·卷266, 舊唐書·卷20, 舊五代史·卷3]
+    status: draft

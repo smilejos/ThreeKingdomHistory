@@ -1,0 +1,588 @@
+events:
+  - id: cn.756-yan-founding
+    type: founding
+    title: "安祿山在洛陽稱帝，號燕"
+    start: "756-01"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.an-yan, leaders: [安祿山]}
+    kid: "安祿山占領洛陽後，自己稱帝，把這個政權叫作燕。唐軍仍據守潼關。"
+    sources: [資治通鑑·卷218, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.756-hebei-counterattack
+    type: battle
+    title: "顏真卿和河北各城抵抗燕軍"
+    start: "756-01"
+    end: "756-06"
+    place: cn.pingyuan
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [顏真卿, 顏杲卿]}
+      - {polity: cn.an-yan, leaders: [史思明]}
+    kid: "顏真卿在平原守城，顏杲卿在常山響應。河北有些城池加入抵抗，也有些重新被燕軍拿下。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.pingyuan, [115.56, 37.56], cn.zhending]}
+      - {polity: cn.an-yan, kind: march, path: [cn.weizhou-tang, cn.qinghe-tang, cn.zhending]}
+    sources: [資治通鑑·卷218, 舊唐書·卷128]
+    status: draft
+
+  - id: cn.756-yongqiu
+    type: siege
+    title: "張巡在雍丘守城"
+    start: "756-02"
+    end: "756-11"
+    place: cn.yongqiu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [張巡]}
+      - {polity: cn.an-yan, leaders: [令狐潮]}
+    winner: cn.tang
+    kid: "燕軍來攻雍丘，張巡和士兵守住城池。後來他們退往睢陽，繼續保護通向江淮的道路。"
+    routes:
+      - {polity: cn.an-yan, kind: march, path: [cn.yanchang-fank, cn.yongqiu]}
+    sources: [資治通鑑·卷218, 舊唐書·卷187下]
+    status: draft
+
+  - id: cn.756-tongguan-mawei
+    type: battle
+    title: "潼關失守，玄宗出奔"
+    start: "756-06"
+    end: "756-07"
+    place: cn.tongguan
+    importance: 1
+    sides:
+      - {polity: cn.an-yan, leaders: [崔乾祐]}
+      - {polity: cn.tang, leaders: [哥舒翰, 李隆基, 楊玉環]}
+    winner: cn.an-yan
+    kid: "潼關失守後，玄宗離開長安。在馬嵬驛，護衛軍要求處置楊氏家族，楊貴妃在那裡去世。"
+    detail: "潼關在六月失守，玄宗同月離京，馬嵬事件先於入蜀。路線合畫靈寶敗退、燕軍入京與玄宗南行。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.tongguan, [110.57, 34.61], cn.kangdu-tang]}
+      - {polity: cn.an-yan, kind: march, path: [cn.shanzhou-tang, cn.kangdu-tang, cn.tongguan, cn.daxing]}
+      - {polity: cn.tang, kind: retreat, path: [cn.daxing, cn.mawei, cn.sanguan, cn.liangzhou-tong, cn.jiange, cn.chengdu], label: 玄宗避亂, start: 756-06, end: 756-07}
+    sources: [資治通鑑·卷218, 舊唐書·卷9, 舊唐書·卷104]
+    status: draft
+
+  - id: cn.756-suzong-lingwu
+    type: succession
+    title: "太子李亨在靈武即位"
+    start: "756-07"
+    place: cn.lingwu-city
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李亨]}
+    kid: "李亨和玄宗分開行動，到了靈武即位。他召集各路軍隊，希望搶回長安。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.mawei, [108.44, 34.76], [107.9, 35.54], [107.38, 37.79], cn.lingwu-city]}
+    sources: [資治通鑑·卷218, 資治通鑑·卷219, 舊唐書·卷10]
+    status: draft
+
+  - id: cn.757-an-qingxu
+    type: succession
+    title: "燕軍中安慶緒接位"
+    start: "757-01"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.an-yan, leaders: [安慶緒, 安祿山]}
+    kid: "安祿山被身邊人殺害，兒子安慶緒接掌燕軍。叛軍內部的爭鬥還會繼續。"
+    sources: [資治通鑑·卷219, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.757-suiyang-siege
+    type: siege
+    title: "張巡與許遠守睢陽"
+    start: "757-02"
+    end: "757-10"
+    place: cn.suiyang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [張巡, 許遠]}
+      - {polity: cn.an-yan, leaders: [尹子奇]}
+    winner: cn.an-yan
+    kid: "睢陽守軍一直等不到足夠援兵，也缺少糧食。苦守多月後，城終於失陷。"
+    detail: "睢陽之圍分多次，唐軍守城至十月。"
+    routes:
+      - {polity: cn.an-yan, kind: march, path: [cn.yanchang-fank, cn.xiangyi, cn.suiyang]}
+      - {polity: cn.tang, kind: march, path: [cn.yongqiu, cn.xiangyi, cn.suiyang]}
+    sources: [資治通鑑·卷219, 資治通鑑·卷220, 舊唐書·卷187下]
+    status: draft
+
+  - id: cn.757-changan-recovered
+    type: battle
+    title: "郭子儀與回紇援軍收復長安"
+    start: "757-09"
+    place: cn.xiangji-temple
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [郭子儀, 李俶], team: 1}
+      - {polity: cn.uyghur, leaders: [葉護], team: 1}
+      - {polity: cn.an-yan, leaders: [安守忠], team: 2}
+    winner: cn.tang
+    kid: "唐軍和回紇援軍在香積寺附近擊敗燕軍，接著進入長安。"
+    detail: "九月克西京，十月克東京。 "
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.fengxiang-city, cn.mawei, cn.xiangji-temple, cn.daxing]}
+      - {polity: cn.uyghur, kind: march, path: [[107.84, 34.94], [108.46, 34.18], cn.xiangji-temple]}
+    sources: [資治通鑑·卷220, 舊唐書·卷10, 舊唐書·卷120]
+    status: draft
+
+  - id: cn.757-luoyang-recovered
+    type: battle
+    title: "唐和回紇收復東都"
+    start: "757-10"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [郭子儀, 李俶], team: 1}
+      - {polity: cn.uyghur, leaders: [葉護], team: 1}
+      - {polity: cn.an-yan, leaders: [安慶緒], team: 2}
+    winner: cn.tang
+    kid: "唐軍繼續往東打下洛陽。安慶緒撤到河北，戰事還沒結束。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.daxing, cn.tongguan, cn.shanzhou-tang, cn.hangu, cn.dongdu]}
+      - {polity: cn.an-yan, kind: retreat, path: [cn.dongdu, cn.mengjin, cn.yexian-tang]}
+    sources: [資治通鑑·卷220, 舊唐書·卷10, 舊唐書·卷120]
+    status: draft
+
+  - id: cn.758-qianyuan-zhou
+    type: politics
+    title: "各郡恢復稱州"
+    start: "758-02"
+    place: cn.daming-palace
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李亨]}
+    kid: "唐把地方的「郡」改回「州」，也換了年號。"
+    detail: "乾元元年二月改元，州郡改名見地理志。"
+    sources: [資治通鑑·卷220, 舊唐書·卷10, 新唐書·卷37]
+    status: draft
+
+  - id: cn.759-xiangzhou-defeat
+    type: battle
+    title: "相州圍城，唐軍撤退"
+    start: "759-03"
+    place: cn.yexian-tang
+    importance: 2
+    sides:
+      - {polity: cn.an-yan, leaders: [史思明]}
+      - {polity: cn.tang, leaders: [郭子儀, 李光弼]}
+    winner: cn.an-yan
+    kid: "幾路唐軍圍攻相州。史思明帶兵來救，唐軍在混戰中分頭撤離。"
+    detail: "史思明後兼併安慶緒部，並再取洛陽。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.mengjin, cn.huatai, cn.yexian-tang]}
+      - {polity: cn.an-yan, kind: march, path: [cn.ji-yan, cn.weizhou-tang, cn.yexian-tang]}
+    sources: [資治通鑑·卷221, 舊唐書·卷10, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.759-shi-luoyang
+    type: siege
+    title: "史思明再占洛陽"
+    start: "759-09"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.an-yan, leaders: [史思明]}
+      - {polity: cn.tang, leaders: [李光弼]}
+    winner: cn.an-yan
+    kid: "史思明的燕軍再次進入洛陽。李光弼轉守黃河渡口，保護通向關中的道路。"
+    routes:
+      - {polity: cn.an-yan, kind: march, path: [cn.yexian-tang, cn.huatai, cn.hulao, cn.dongdu]}
+      - {polity: cn.tang, kind: retreat, path: [cn.dongdu, cn.mengjin]}
+    sources: [資治通鑑·卷221, 舊唐書·卷10, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.760-du-fu-chengdu
+    type: story
+    title: "杜甫在成都浣花溪旁安家"
+    start: "~760-03"
+    place: cn.huanhuaxi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [杜甫]}
+    kid: "杜甫為躲避戰亂來到成都，在浣花溪旁搭起草堂。他用詩記下附近的樹木與飛鳥。"
+    detail: "759年末到成都，草堂次年營成，取早春為近似。"
+    sources: [舊唐書·卷190下, 杜工部集·堂成]
+    status: draft
+
+  - id: cn.760-yangzhou-liu-zhan
+    type: battle
+    title: "唐軍平定劉展的江淮兵變"
+    start: "760-11"
+    end: "761-01"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [田神功]}
+      - {polity: cn.local, leaders: [劉展]}
+    winner: cn.tang
+    kid: "一支唐軍在江淮起兵，揚州附近受戰事波及。朝廷調兵後，平定了這場兵變。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.shanyang-canal, cn.gaoyou-sui, cn.guangling-city]}
+      - {polity: cn.local, kind: naval, path: [cn.guangling-city, cn.jingkou]}
+    sources: [資治通鑑·卷221, 資治通鑑·卷222, 舊唐書·卷124]
+    status: draft
+
+  - id: cn.761-suzong-calendar
+    type: politics
+    title: "肅宗停用上元年號"
+    start: "761-09"
+    place: cn.daming-palace
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李亨]}
+    kid: "肅宗下令停用年號，改用「元年」，還把新年改在冬天開始。"
+    detail: "九月壬寅發詔。以建子月（夏曆十一月）為歲首，月份按地支另命名。"
+    sources: [資治通鑑·卷222, 舊唐書·卷10]
+    status: draft
+
+  - id: cn.761-jianzi-calendar
+    type: politics
+    title: "肅宗的曆法到了建子月"
+    start: "761-11"
+    place: cn.daming-palace
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李亨]}
+    kid: "照肅宗的規定，到了這個月，就又從「元年」開始數。"
+    detail: "建子月即夏曆十一月，紀年對應西元762年。此卡用來保留改曆分界。"
+    sources: [資治通鑑·卷222, 舊唐書·卷10]
+    status: draft
+
+  - id: cn.762-daizong
+    type: succession
+    title: "唐代宗即位，恢復正月歲首"
+    start: "762-04"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李豫, 李亨]}
+    kid: "肅宗去世後，李豫接掌唐朝。這個月朝廷改元寶應，也把正月恢復為新年開頭。"
+    detail: "建巳月等於夏曆四月。寶應改元在肅宗去世與代宗即位之前。"
+    sources: [資治通鑑·卷222, 舊唐書·卷10, 舊唐書·卷11]
+    status: draft
+
+  - id: cn.762-luoyang-retaken
+    type: battle
+    title: "唐、回紇再度收復洛陽"
+    start: "762-10"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [僕固懷恩, 李適], team: 1}
+      - {polity: cn.uyghur, leaders: [牟羽可汗], team: 1}
+      - {polity: cn.an-yan, leaders: [史朝義], team: 2}
+    winner: cn.tang
+    kid: "唐再和回紇合兵，擊敗史朝義，洛陽回到唐手中。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.shanzhou-tang, cn.hangu, cn.dongdu]}
+      - {polity: cn.uyghur, kind: march, path: [cn.lingwu-city, [107.38, 37.79], cn.tongwan, cn.huatai, cn.dongdu]}
+    sources: [資治通鑑·卷222, 舊唐書·卷11, 舊唐書·卷121]
+    status: draft
+
+  - id: cn.763-rebellion-ends
+    type: surrender
+    title: "安史之亂平定"
+    start: "763-01"
+    place: cn.ji-yan
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [僕固懷恩]}
+      - {polity: cn.an-yan, leaders: [史朝義]}
+    winner: cn.tang
+    kid: "史朝義逃到幽州附近，沒有得到援助。燕軍瓦解，唐朝結束了這場打了多年的大亂。"
+    routes:
+      - {polity: cn.an-yan, kind: retreat, path: [cn.dongdu, cn.huatai, cn.weizhou-tang, cn.ji-yan, cn.lulong-pass-tang]}
+      - {polity: cn.tang, kind: march, path: [cn.weizhou-tang, [119.01, 39.95], cn.ji-yan]}
+    sources: [資治通鑑·卷222, 舊唐書·卷11, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.763-heshuo-three
+    type: politics
+    title: "河北形成魏博、成德、盧龍三鎮"
+    start: "763-01"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李豫]}
+      - {polity: cn.weibo, leaders: [田承嗣]}
+      - {polity: cn.chengde, leaders: [李寶臣]}
+      - {polity: cn.lulong, leaders: [李懷仙]}
+    kid: "唐讓幾位投降的燕軍將領管領原來的軍隊和州城。他們的兒子或部下後來常接著掌權。"
+    detail: "正式軍額與所領支郡分年形成。圖自降將接受任命的階段著色。"
+    sources: [資治通鑑·卷222, 舊唐書·卷141, 舊唐書·卷142, 舊唐書·卷143]
+    status: draft
+
+  - id: cn.763-tubo-changan
+    type: battle
+    title: "吐蕃軍一度進入長安"
+    start: "763-10"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tubo}
+      - {polity: cn.tang, leaders: [李豫, 郭子儀]}
+    kid: "吐蕃軍越過唐西邊的防線，短暫進入長安。唐代宗退到陝州，不久長安又回到唐手中。"
+    detail: "十月吐蕃入京並在同月退走，皇帝十二月返京。以同月上下旬表示短暫變色。"
+    routes:
+      - {polity: cn.tubo, kind: march, path: [cn.linjing, cn.jingyuan-tang, [107.89, 35.04], cn.fengtian-tang, cn.daxing]}
+      - {polity: cn.tang, kind: retreat, path: [cn.daxing, cn.tongguan, cn.shanzhou-tang]}
+    sources: [資治通鑑·卷223, 舊唐書·卷11, 舊唐書·卷120, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.764-pugu-invasion
+    type: battle
+    title: "郭子儀守住涇陽一帶"
+    start: "764-10"
+    place: cn.jingyang-jin
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [郭子儀]}
+      - {polity: cn.tubo}
+      - {polity: cn.uyghur}
+    kid: "僕固懷恩請吐蕃和回紇到關中。郭子儀率軍守住唐都北邊的道路。"
+    detail: "本年吐蕃先退。郭子儀與回紇單騎相見的故事繫次年。"
+    routes:
+      - {polity: cn.tubo, kind: march, path: [cn.lingwu-city, [107.39, 36.06], cn.jingyuan-tang, cn.jingyang-jin]}
+    sources: [資治通鑑·卷223, 舊唐書·卷120, 舊唐書·卷121]
+    status: draft
+
+  - id: cn.766-hexi-corridor-lost
+    type: battle
+    title: "吐蕃接連攻占河西走廊"
+    start: "~766-04"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.tubo}
+      - {polity: cn.tang}
+    winner: cn.tubo
+    kid: "吐蕃接連進入涼州、甘州和肅州一帶。唐在西域的軍隊越來越難與長安聯絡。"
+    detail: "各城失守分年推移，涼州常繫廣德二年，甘、肅州常繫永泰二年。"
+    routes:
+      - {polity: cn.tubo, kind: march, path: [cn.chishui-tang, cn.ledu, [101.85, 37.29], cn.guzang, cn.zhangye-seat, cn.jiuquan-pass]}
+    sources: [舊唐書·卷11, 舊唐書·卷196上, 新唐書·卷40]
+    status: draft
+
+  - id: cn.779-dezong
+    type: succession
+    title: "唐德宗接掌朝政"
+    start: "779-05"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李适]}
+    kid: "唐代宗病逝後，太子李适成為唐德宗。他要面對地方軍隊、戰後開支和稅收問題。"
+    sources: [資治通鑑·卷225, 舊唐書·卷12]
+    status: draft
+
+  - id: cn.780-two-tax
+    type: politics
+    title: "唐用兩稅法整理稅收"
+    start: "780-01"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [楊炎, 李适]}
+    kid: "唐廷採用楊炎的辦法，按住戶的土地和財產分等，在夏、秋收稅。"
+    detail: "各地實施有差異。租庸調及其他課役改併到兩稅體系。"
+    sources: [資治通鑑·卷226, 舊唐書·卷12, 舊唐書·卷48]
+    status: draft
+
+  - id: cn.781-chengde-succession
+    type: politics
+    title: "成德要求由李惟岳接掌"
+    start: "781-01"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李适]}
+      - {polity: cn.chengde, leaders: [李惟岳]}
+      - {polity: cn.weibo, leaders: [田悅]}
+    kid: "李寶臣去世後，兒子想接手成德軍。朝廷不答應，幾個北方軍鎮因而聯手。"
+    detail: "鎮內先由李惟岳掌權，次年王武俊取代他。"
+    sources: [資治通鑑·卷226, 資治通鑑·卷227, 舊唐書·卷142]
+    status: draft
+
+  - id: cn.782-four-kings
+    type: politics
+    title: "河北與淄青將領自行稱王"
+    start: "782-11"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.weibo, leaders: [田悅]}
+      - {polity: cn.chengde, leaders: [王武俊]}
+      - {polity: cn.lulong, leaders: [朱滔]}
+      - {polity: cn.tang}
+    kid: "幾個地方將領自行選了王號、互相支援，朝廷難以指揮他們。"
+    detail: "朱滔稱冀王，田悅稱魏王，王武俊稱趙王，李納稱齊王。淄青僅在事件中說明。"
+    sources: [資治通鑑·卷227, 舊唐書·卷141, 舊唐書·卷142, 舊唐書·卷143]
+    status: draft
+
+  - id: cn.783-jingyuan-mutiny
+    type: battle
+    title: "涇原軍在長安兵變"
+    start: "783-10"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.zhu-ci, leaders: [朱泚]}
+      - {polity: cn.tang, leaders: [李适]}
+    kid: "從涇原來的士兵在長安兵變，推朱泚作首領。唐德宗出城，到奉天躲避。"
+    detail: "朱泚稱帝，先號秦、後改漢，並占據京師數月。"
+    routes:
+      - {polity: cn.zhu-ci, kind: march, path: [cn.jingyuan-tang, cn.fengtian-tang, cn.daxing]}
+      - {polity: cn.tang, kind: retreat, path: [cn.daxing, cn.fengtian-tang]}
+    sources: [資治通鑑·卷229, 舊唐書·卷12, 舊唐書·卷200下]
+    status: draft
+
+  - id: cn.783-fengtian-defense
+    type: siege
+    title: "奉天守軍擋住朱泚"
+    start: "783-10"
+    end: "783-11"
+    place: cn.fengtian-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [渾瑊]}
+      - {polity: cn.zhu-ci, leaders: [朱泚]}
+    winner: cn.tang
+    kid: "朱泚率軍攻打奉天。守軍撐到援兵抵達，終於讓包圍解除。"
+    routes:
+      - {polity: cn.zhu-ci, kind: march, path: [cn.daxing, cn.fengtian-tang]}
+      - {polity: cn.tang, kind: march, path: [[106.28, 38.02], cn.jingyuan-tang, cn.fengtian-tang], label: 援兵到來}
+    sources: [資治通鑑·卷229, 舊唐書·卷12, 舊唐書·卷134]
+    status: draft
+
+  - id: cn.784-retake-changan
+    type: battle
+    title: "唐軍擊敗朱泚，收復長安"
+    start: "784-05"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李晟]}
+      - {polity: cn.zhu-ci, leaders: [朱泚]}
+    winner: cn.tang
+    kid: "李晟收復長安，朱泚逃走後被部下殺害。唐德宗接著從梁州回到京城。"
+    detail: "《通鑑》五月庚申克長安，六月朱泚敗亡。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [[109.12, 34.4], cn.weishui-bianqiao, cn.daxing]}
+      - {polity: cn.zhu-ci, kind: retreat, path: [cn.daxing, cn.jingyuan-tang]}
+    sources: [資治通鑑·卷231, 舊唐書·卷13, 舊唐書·卷133]
+    status: draft
+
+  - id: cn.787-pingliang-ambush
+    type: alliance
+    title: "平涼議盟破裂"
+    start: "787-05"
+    place: cn.pingliang-xia
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [渾瑊]}
+      - {polity: cn.tubo, leaders: [尚結贊]}
+    kid: "唐和吐蕃約好在平涼附近會面。吐蕃軍忽然包圍會場，唐使渾瑊逃回來，議和失敗。"
+    routes:
+      - {polity: cn.tang, kind: retreat, path: [cn.pingliang-xia, [107.11, 35.39], cn.jingyuan-tang]}
+    sources: [資治通鑑·卷232, 舊唐書·卷13, 舊唐書·卷196下]
+    status: draft
+
+  - id: cn.787-shazhou-lost
+    type: surrender
+    title: "沙州守軍向吐蕃開城"
+    start: "787-閏05"
+    place: cn.dunhuang-city
+    importance: 2
+    sides:
+      - {polity: cn.tubo}
+      - {polity: cn.tang, leaders: [閻朝]}
+    winner: cn.tubo
+    kid: "沙州孤立多年，和唐的聯繫斷了。守城人商定條件後，沙州轉由吐蕃管理。"
+    detail: "《通鑑》閏五月條追敘沙州陷落，城中實際嚴守的年數另見敦煌文書。"
+    sources: [資治通鑑·卷233, 舊唐書·卷196下, 敦煌文書·沙州史事]
+    status: draft
+
+  - id: cn.790-beiting-falls
+    type: battle
+    title: "北庭失守，通往西域的路更難走"
+    start: "~790-01"
+    place: cn.beiting
+    importance: 2
+    sides:
+      - {polity: cn.tubo}
+      - {polity: cn.uyghur}
+      - {polity: cn.tang, leaders: [楊襲古]}
+    winner: cn.tubo
+    kid: "吐蕃和回鶻都想控制天山北面的道路。北庭守不住，唐與西域的聯絡更少了。"
+    detail: "貞元六年失守，具月待考。回鶻後取北庭的年份、守將遇害先後有異說。"
+    routes:
+      - {polity: cn.tubo, kind: march, path: [[88.02, 43.34], cn.beiting]}
+      - {polity: cn.uyghur, kind: march, path: [[86.01, 44.2], [88.29, 44.09], cn.beiting]}
+    sources: [資治通鑑·卷233, 舊唐書·卷195, 新唐書·卷40]
+    status: draft
+
+  - id: cn.794-diancang-alliance
+    type: alliance
+    title: "南詔在點蒼山與唐結盟"
+    start: "794-01"
+    place: cn.taihe-dali
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [異牟尋]}
+      - {polity: cn.tang, leaders: [崔佐時]}
+    kid: "南詔以前多和吐蕃聯手，現在改與唐往來。兩邊的使者在洱海旁立下約定。"
+    detail: "盟約據《通鑑》貞元十年正月。792–793年已交換書信。"
+    sources: [資治通鑑·卷234, 舊唐書·卷197]
+    status: draft
+
+  - id: cn.801-jian-nan-counterattack
+    type: battle
+    title: "唐和南詔合作擊退吐蕃"
+    start: "801-12"
+    place: cn.qingxi-pass-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [韋皋], team: 1}
+      - {polity: cn.nanzhao, leaders: [異牟尋], team: 1}
+      - {polity: cn.tubo, leaders: ["2"]}
+    winner: cn.tang
+    kid: "唐和南詔從不同方向對付吐蕃。吐蕃在四川西邊的攻勢受到阻擋。"
+    detail: "多路戰事，圖取劍南山口方向。 "
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.chengdu, [103, 29.99], cn.qingxi-pass-tang]}
+      - {polity: cn.nanzhao, kind: march, path: [cn.yaocheng-tang, cn.xizhou-yuexi, cn.qingxi-pass-tang]}
+    sources: [資治通鑑·卷236, 舊唐書·卷140, 舊唐書·卷197]
+    status: draft
+
+  - id: cn.805-xianzong-accession
+    type: succession
+    title: "唐憲宗即位"
+    start: "805-08"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李誦, 李純]}
+    kid: "順宗身體不好，當了幾個月皇帝便交出皇位。接任的唐憲宗開始整頓地方軍鎮。"
+    sources: [資治通鑑·卷236, 舊唐書·卷14]
+    status: draft
+
+  - id: cn.806-xichuan-liu-pi
+    type: battle
+    title: "唐軍進成都，平定劉闢"
+    start: "806-09"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [高崇文]}
+      - {polity: cn.local, leaders: [劉闢]}
+    winner: cn.tang
+    kid: "劉闢想多掌管一些州，拒絕唐廷調派。朝廷從北邊山道入蜀，打下成都。"
+    detail: "同年九月克成都，十月獻俘。 "
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.nanzheng, cn.jiameng, cn.jiange, cn.chengdu]}
+    sources: [資治通鑑·卷237, 舊唐書·卷14, 舊唐書·卷151]
+    status: draft

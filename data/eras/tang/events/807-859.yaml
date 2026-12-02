@@ -1,0 +1,262 @@
+events:
+  - id: cn.812-weibo-returns
+    type: politics
+    title: "魏博田弘正接受朝廷調度"
+    start: "812-10"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李純]}
+      - {polity: cn.weibo, leaders: [田弘正]}
+    kid: "魏博推田弘正為首領。他交出州縣名冊，接受唐廷任命，和朝廷重新合作。"
+    sources: [資治通鑑·卷239, 舊唐書·卷15, 舊唐書·卷141]
+    status: draft
+
+  - id: cn.815-wu-yuanheng
+    type: death
+    title: "宰相武元衡遇害"
+    start: "815-06"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [武元衡, 裴度]}
+    kid: "朝廷要處理淮西的兵事，主張出兵的宰相武元衡遇害。皇帝讓裴度接著處理。"
+    sources: [資治通鑑·卷239, 舊唐書·卷15, 舊唐書·卷158]
+    status: draft
+
+  - id: cn.817-snowy-caizhou
+    type: siege
+    title: "李愬雪夜進蔡州"
+    start: "817-10"
+    place: cn.xuanhu
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李愬, 裴度]}
+      - {polity: cn.local, leaders: [吳元濟]}
+    winner: cn.tang
+    kid: "李愬帶部隊在風雪中走小路，出其不意地進入蔡州。吳元濟投降，淮西恢復由朝廷管理。"
+    detail: "十月辛未夜，李愬由文城柵出發，取張柴村後入蔡州。柵與村路徑僅示意。"
+    routes:
+      - {polity: cn.tang, kind: raid, path: [cn.wencheng-zha, [114.12, 32.69], [114.29, 32.85], cn.xuanhu], label: 雪夜入城}
+    sources: [資治通鑑·卷240, 舊唐書·卷15, 舊唐書·卷133]
+    status: draft
+
+  - id: cn.819-han-yu-buddha-relic
+    type: politics
+    title: "韓愈上書勸皇帝改變主意"
+    start: "819-01"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李純, 韓愈]}
+    kid: "唐憲宗派人把佛骨迎進宮中。韓愈上書勸阻，後來被調到很遠的潮州。 "
+    sources: [資治通鑑·卷241, 舊唐書·卷15, 舊唐書·卷160]
+    status: draft
+
+  - id: cn.819-pinglu-yuanhe
+    type: battle
+    title: "淄青平定，元和年間多鎮回歸"
+    start: "819-02"
+    place: cn.linzi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李愬, 李師道部將劉悟]}
+      - {polity: cn.local, leaders: [李師道]}
+    winner: cn.tang
+    kid: "淮西平定後，唐又出兵對付淄青。李師道的部下投降，朝廷重新任命幾個州的官員。"
+    detail: "820年以後，河北局勢再次變動。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.weizhou-tang, [115.7, 35.94], cn.dongping-sui, cn.linzi]}
+    sources: [資治通鑑·卷240, 資治通鑑·卷241, 舊唐書·卷15, 舊唐書·卷124]
+    status: draft
+
+  - id: cn.820-xianzong-death
+    type: succession
+    title: "憲宗去世，穆宗即位"
+    start: "820-01"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李純, 李恆]}
+    kid: "唐憲宗去世後，太子李恆即位。河北一些軍鎮很快又自行推舉首領。"
+    sources: [資治通鑑·卷241, 舊唐書·卷16]
+    status: draft
+
+  - id: cn.820-chengde-temporary-return
+    type: politics
+    title: "成德暫由朝廷調派主帥"
+    start: "820-10"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [田弘正]}
+      - {polity: cn.chengde, leaders: [王承元]}
+    kid: "王承元不願直接接掌軍鎮。朝廷派田弘正去成德，局勢暫時改變。"
+    sources: [資治通鑑·卷241, 舊唐書·卷16, 舊唐書·卷142]
+    status: draft
+
+  - id: cn.821-lulong-court-rule
+    type: politics
+    title: "盧龍劉總交出兵權"
+    start: "821-03"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [張弘靖]}
+      - {polity: cn.lulong, leaders: [劉總]}
+    kid: "劉總交出兵權，朝廷派張弘靖到幽州。一段時間裡，盧龍接受朝廷調派。"
+    sources: [資治通鑑·卷242, 舊唐書·卷16, 舊唐書·卷143]
+    status: draft
+
+  - id: cn.821-heshuo-revolt
+    type: battle
+    title: "河北軍鎮再次自行選主帥"
+    start: "821-07"
+    end: "822-02"
+    place: cn.zhending
+    importance: 2
+    sides:
+      - {polity: cn.chengde, leaders: [王廷湊]}
+      - {polity: cn.lulong, leaders: [朱克融]}
+      - {polity: cn.tang, leaders: [田弘正]}
+    kid: "成德和盧龍的士兵各自擁立新主帥，朝廷派軍也難以恢復原來安排。魏博後來也發生兵變。"
+    routes:
+      - {polity: cn.chengde, kind: raid, path: [cn.pingshan-tang, cn.zhending]}
+      - {polity: cn.tang, kind: march, path: [cn.weizhou-tang, [115.15, 37], cn.zhending]}
+    sources: [資治通鑑·卷242, 舊唐書·卷16, 舊唐書·卷142, 舊唐書·卷143]
+    status: draft
+
+  - id: cn.822-tubo-treaty
+    type: alliance
+    title: "唐蕃在邏些再次盟誓"
+    start: "822-05"
+    place: cn.lhasa
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [劉元鼎]}
+      - {polity: cn.tubo, leaders: [赤祖德贊]}
+    kid: "唐和吐蕃約定各守疆界、互派使者，並留下刻著盟約的石碑。"
+    detail: "長慶元年十月先在長安盟，二年在邏些盟。碑記夏五月，確月另據碑文與傳記校核。"
+    sources: [資治通鑑·卷242, 舊唐書·卷196下, 唐蕃會盟碑]
+    status: draft
+
+  - id: cn.829-nanzhao-chengdu
+    type: battle
+    title: "南詔打到成都城外"
+    start: "829-11"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [勸豐祐]}
+      - {polity: cn.tang, leaders: [杜元穎]}
+    winner: cn.nanzhao
+    kid: "南詔軍從南邊山路攻進四川。到了成都外城後撤走，也帶走了一些工匠。"
+    detail: "此次進兵和短期攻下外郭，成都內城仍守，成都格不換色。"
+    routes:
+      - {polity: cn.nanzhao, kind: march, path: [cn.taihe-dali, cn.yaocheng-tang, cn.xizhou-yuexi, cn.qingxi-pass-tang, cn.chengdu]}
+    sources: [資治通鑑·卷244, 舊唐書·卷17, 舊唐書·卷197]
+    status: draft
+
+  - id: cn.835-sweet-dew
+    type: politics
+    title: "甘露之變"
+    start: "835-11"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李昂, 李訓, 鄭注, 仇士良]}
+    kid: "唐文宗身邊的官員想奪回宮中兵權。他們的計畫敗露，許多人因此被牽連。"
+    sources: [資治通鑑·卷245, 舊唐書·卷17]
+    status: draft
+
+  - id: cn.840-uyghur-collapse
+    type: migration
+    title: "回鶻汗國瓦解，部眾西遷"
+    start: "~840-02"
+    place: cn.ordu-baliq
+    importance: 2
+    sides:
+      - {polity: cn.uyghur}
+      - {polity: cn.tang}
+    kid: "黠戛斯攻破回鶻牙帳，回鶻人分頭遷移。一些向南找糧，另一些往西域和河西走。"
+    detail: "840年月份各書繫法有異，先以部族轉移的代表月呈現。"
+    routes:
+      - {polity: cn.uyghur, kind: migration, path: [cn.ordu-baliq, [101, 45.8], [95.2, 43.8], cn.beiting]}
+    sources: [資治通鑑·卷246, 舊唐書·卷195]
+    status: draft
+
+  - id: cn.843-shahu
+    type: battle
+    title: "唐軍在殺胡山迎擊回鶻餘部"
+    start: "843-01"
+    place: cn.dingxiang-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [石雄, 劉沔]}
+      - {polity: cn.uyghur, leaders: [烏介可汗]}
+    winner: cn.tang
+    kid: "回鶻部眾南下時，唐軍出兵迎擊，把先前嫁給可汗的太和公主接回。"
+    detail: "回鶻汗國已瓦解，此處為餘部。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.jinyang, cn.yanmen-pass-tang, cn.dingxiang-tang, [112.1, 40.8]]}
+    sources: [資治通鑑·卷247, 舊唐書·卷18, 舊唐書·卷161]
+    status: draft
+
+  - id: cn.845-huichang-buddhism
+    type: politics
+    title: "會昌年間，朝廷下令拆併佛寺"
+    start: "845-07"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李炎]}
+    kid: "唐武宗下令關閉許多佛寺，讓不少僧尼返家。過了幾年，部分寺院重新開放。"
+    sources: [資治通鑑·卷248, 舊唐書·卷18]
+    status: draft
+
+  - id: cn.848-zhang-shazhou
+    type: battle
+    title: "張議潮在沙州起兵，收復敦煌"
+    start: "~848-08"
+    place: cn.dunhuang-city
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [張議潮]}
+      - {polity: cn.tubo}
+    winner: cn.tang
+    kid: "張議潮和沙州居民趕走吐蕃守軍。他派人穿過河西和沙漠，往長安報信。"
+    detail: "848年據敦煌文書常見繫年，月未詳。正史及《通鑑》繫大中五年朝廷收到消息，兩者分開。"
+    routes:
+      - {polity: cn.tang, kind: raid, path: [[94.86, 40.09], cn.dunhuang-city]}
+      - {polity: cn.tubo, kind: retreat, path: [cn.dunhuang-city, cn.liangzhou-west]}
+    sources: [舊唐書·卷196下, 資治通鑑·卷249, 敦煌文書·張議潮變文]
+    status: draft
+
+  - id: cn.849-three-prefectures
+    type: surrender
+    title: "秦州等地重新歸唐"
+    start: "849-02"
+    place: cn.shanggui
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李忱]}
+      - {polity: cn.tubo}
+    kid: "吐蕃內亂後，秦州等西邊的守軍交回城池。唐恢復了一部分山口和河谷的管領。"
+    detail: "《通鑑》大中三年吐蕃以秦、原、安樂三州及七關來降。"
+    sources: [資治通鑑·卷248, 舊唐書·卷18, 舊唐書·卷196下]
+    status: draft
+
+  - id: cn.851-guiyijun-maps
+    type: politics
+    title: "張議潮送來河西十一州圖籍"
+    start: "851-11"
+    place: cn.daming-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [張議潮, 張議澤, 李忱]}
+    kid: "張議潮派哥哥帶著地圖和戶籍到長安。唐把他所領的軍隊叫作歸義軍。"
+    detail: "同年正月（異本二月）軍使報沙州歸唐，十一月授歸義節度。圖籍列十一州，部分州屬實控仍有討論。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.dunhuang-city, cn.liangzhou-west, cn.jiuquan-pass, cn.zhangye-seat, cn.lingwu-city, cn.daming-palace]}
+    sources: [資治通鑑·卷249, 舊唐書·卷196下]
+    status: draft

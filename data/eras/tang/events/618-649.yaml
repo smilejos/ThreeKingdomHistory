@@ -1,0 +1,777 @@
+events:
+  - id: cn.618-founding
+    type: founding
+    title: "李淵在長安稱帝"
+    start: "618-05"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李淵]}
+      - {polity: cn.sui, leaders: [楊侑]}
+    kid: "李淵在長安建立唐朝。他掌握了關中，但其他地方還有許多軍隊各自守著城池。"
+    detail: "五月甲子即位，改元武德。東都同月另立楊侗。"
+    sources: [資治通鑑·卷185, 舊唐書·卷1]
+    status: draft
+
+  - id: cn.618-huangtai
+    type: succession
+    title: "東都擁立楊侗"
+    start: "618-05"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.wang-shichong, leaders: [楊侗, 王世充]}
+    kid: "洛陽的官員另立楊侗為帝。這時長安和洛陽，各有一個朝廷。"
+    detail: "戊辰，楊侗即帝位，改元皇泰。"
+    sources: [資治通鑑·卷185, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.618-liyang
+    type: battle
+    title: "瓦崗軍迎戰宇文化及"
+    start: "618-07"
+    place: cn.liyang-ford
+    importance: 2
+    sides:
+      - {polity: cn.li-mi, leaders: [李密]}
+      - {polity: cn.yuwen-huaji, leaders: [宇文化及]}
+    winner: cn.li-mi
+    kid: "宇文化及帶軍隊往北走。李密守住有糧食的黎陽，又在童山打退了他。"
+    detail: "以黎陽倉為事件定位，交戰主場為童山。"
+    routes:
+      - {polity: cn.li-mi, kind: march, path: [cn.jinyong, cn.hulao, cn.luokou-granary, cn.liyang-ford]}
+      - {polity: cn.yuwen-huaji, kind: march, path: [cn.pengcheng, cn.dongwuyang, cn.linqing-tang, cn.liyang-ford]}
+    sources: [資治通鑑·卷186, 舊唐書·卷53]
+    status: draft
+
+  - id: cn.618-yansi
+    type: battle
+    title: "王世充在偃師打敗李密"
+    start: "618-09"
+    place: cn.jinyong
+    importance: 2
+    sides:
+      - {polity: cn.wang-shichong, leaders: [王世充]}
+      - {polity: cn.li-mi, leaders: [李密]}
+    winner: cn.wang-shichong
+    kid: "王世充的軍隊從洛陽出來，在偃師打敗李密。李密守不住據點，只好投奔唐朝。"
+    detail: "偃師在金墉以東，事件標金墉以呈現洛陽一帶易手。路線標出李密向唐歸附方向。"
+    routes:
+      - {polity: cn.wang-shichong, kind: raid, path: [cn.dongdu, [112.77, 34.72], cn.jinyong]}
+      - {polity: cn.li-mi, kind: retreat, path: [cn.jinyong, cn.luokou-granary, cn.hulao, cn.tongguan, cn.daxing]}
+    sources: [資治通鑑·卷186, 舊唐書·卷53, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.618-qianshuiyuan
+    type: battle
+    title: "李世民平定西秦"
+    start: "618-11"
+    place: cn.qianshuiyuan
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+      - {polity: cn.xue-ju, leaders: [薛仁杲]}
+    winner: cn.tang
+    kid: "李世民在淺水原打敗西秦軍，再追到他們的城下。薛仁杲投降，關中西邊的局勢穩定下來。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.xinping, cn.qianshuiyuan, [107.64, 35.3]]}
+    sources: [資治通鑑·卷187, 舊唐書·卷2, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.618-xia-reform
+    type: founding
+    title: "竇建德在河北建立夏"
+    start: "618-11"
+    place: cn.guangzong-han
+    importance: 3
+    sides:
+      - {polity: cn.dou-jiande, leaders: [竇建德]}
+    kid: "竇建德在河北建立夏政權，接著把據點轉到洺州。"
+    detail: "《舊唐書》本傳記稱夏王、改元五鳳。起點仍以樂壽為據點，洺州治永年一帶。"
+    sources: [資治通鑑·卷187, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.618-li-mi-death
+    type: death
+    title: "李密離開長安後兵敗"
+    start: "618-12"
+    place: cn.shang
+    importance: 3
+    sides:
+      - {polity: cn.li-mi, leaders: [李密]}
+      - {polity: cn.tang, leaders: [盛彥師]}
+    kid: "李密降唐後又帶人離開長安。唐軍在山道上截住了他。"
+    detail: "盛彥師伏兵熊耳山，定位取商洛西行通道，李密未重新取得州治。"
+    sources: [資治通鑑·卷187, 舊唐書·卷53]
+    status: draft
+
+  - id: cn.619-liaocheng
+    type: siege
+    title: "竇建德攻下聊城"
+    start: "619-02"
+    place: cn.dongwuyang
+    importance: 2
+    sides:
+      - {polity: cn.dou-jiande, leaders: [竇建德]}
+      - {polity: cn.yuwen-huaji, leaders: [宇文化及]}
+    winner: cn.dou-jiande
+    kid: "竇建德圍攻聊城。宇文化及的軍隊終於撐不住，原先跟著他北上的部隊解散了。"
+    detail: "事件標聊城近旁郡格，終點使用今聊城近似點。"
+    routes:
+      - {polity: cn.dou-jiande, kind: march, path: [cn.leshou, cn.gaojibo, [116.04, 36.53]]}
+      - {polity: cn.yuwen-huaji, kind: retreat, path: [cn.linqing-tang, [116.04, 36.53]]}
+    sources: [資治通鑑·卷187, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.619-zheng-founded
+    type: founding
+    title: "王世充稱帝，國號鄭"
+    start: "619-04"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.wang-shichong, leaders: [王世充]}
+    kid: "王世充掌握洛陽軍隊，逼楊侗交出皇位，自己建立了鄭。"
+    sources: [資治通鑑·卷187, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.619-hexi-li-gui
+    type: surrender
+    title: "李軌失去武威，河西歸唐"
+    start: "619-05"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [安興貴, 安修仁]}
+      - {polity: cn.li-gui, leaders: [李軌]}
+    winner: cn.tang
+    kid: "安興貴和安修仁在武威起兵，李軌投降。唐朝從此可以沿著河西走廊與西域往來。"
+    sources: [資治通鑑·卷187, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.619-jiangdu-li
+    type: siege
+    title: "李子通攻下江都"
+    start: "619-09"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.li-zitong, leaders: [李子通]}
+      - {polity: cn.chen-leng, leaders: [陳稜]}
+      - {polity: cn.du-fuwei, leaders: [杜伏威]}
+    winner: cn.li-zitong
+    kid: "李子通從海陵攻進江都。原本守城的陳稜離開，江都換了主人。"
+    routes:
+      - {polity: cn.li-zitong, kind: march, path: [cn.hailing-sui, cn.guangling-city]}
+      - {polity: cn.chen-leng, kind: retreat, path: [cn.guangling-city, cn.niuzhu, cn.liyang]}
+    sources: [資治通鑑·卷188, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.619-fen-valley
+    type: battle
+    title: "劉武周的軍隊打進晉陽"
+    start: "619-09"
+    place: cn.jinyang
+    importance: 2
+    sides:
+      - {polity: cn.liu-wuzhou, leaders: [劉武周, 宋金剛]}
+      - {polity: cn.tang, leaders: [李元吉]}
+    winner: cn.liu-wuzhou
+    kid: "劉武周的軍隊從北邊攻來。唐軍撤出晉陽，汾河沿線也守不住了。"
+    routes:
+      - {polity: cn.liu-wuzhou, kind: march, path: [cn.shanyang-sui, cn.yanmen-pass-tang, cn.xin-kou, cn.jinyang]}
+      - {polity: cn.tang, kind: retreat, path: [cn.jinyang, cn.queshu-gu, cn.quwo-yicheng, cn.pubanjin]}
+    sources: [資治通鑑·卷188, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.619-luo-yi-submits
+    type: surrender
+    title: "幽州羅藝歸唐"
+    start: "619-10"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李淵]}
+      - {polity: cn.luo-yi, leaders: [羅藝]}
+    kid: "羅藝原先自己調動幽州的軍隊。接受唐的任命後，他拿到新的官職和李姓。"
+    detail: "唐廷封燕王、賜姓李，仍令其管領幽州。"
+    sources: [資治通鑑·卷188, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.620-meiliang
+    type: battle
+    title: "李世民搶回汾河沿線"
+    start: "620-04"
+    place: cn.queshu-gu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民, 尉遲敬德]}
+      - {polity: cn.liu-wuzhou, leaders: [宋金剛, 劉武周]}
+    winner: cn.tang
+    kid: "李世民守住陣地，等宋金剛缺糧撤退，再沿汾河追擊。劉武周離開馬邑，投奔突厥。"
+    detail: "尉遲敬德於此役後歸唐。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.longmen-sui, cn.huoyi, cn.queshu-gu, cn.jinyang]}
+      - {polity: cn.liu-wuzhou, kind: retreat, path: [cn.jinyang, cn.xin-kou, cn.yanmen-pass-tang, cn.shanyang-sui]}
+    sources: [資治通鑑·卷188, 舊唐書·卷2, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.620-luoyang-siege
+    type: siege
+    title: "唐軍從關中進逼洛陽"
+    start: "620-07"
+    end: "621-05"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+      - {polity: cn.wang-shichong, leaders: [王世充]}
+    kid: "李世民率軍從關中向東，逐步包圍洛陽。王世充向河北的竇建德求援。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.daxing, cn.tongguan, cn.shanzhou-tang, cn.hangu, cn.dongdu]}
+    sources: [資治通鑑·卷188, 資治通鑑·卷189, 舊唐書·卷2]
+    status: draft
+
+  - id: cn.620-shen-defeat
+    type: battle
+    title: "李子通奪取錢唐，沈法興敗亡"
+    start: "620-12"
+    place: cn.qiantang-sui
+    importance: 2
+    sides:
+      - {polity: cn.li-zitong, leaders: [李子通]}
+      - {polity: cn.shen-faxing, leaders: [沈法興]}
+      - {polity: cn.du-fuwei, leaders: [杜伏威]}
+    winner: cn.li-zitong
+    kid: "李子通的軍隊到了江南，沈法興失去根據地。杜伏威的部隊也開始從長江向東推進。"
+    detail: "沈法興敗亡與李子通遷錢唐分屬同一段戰事，確切交接月用近似。"
+    routes:
+      - {polity: cn.li-zitong, kind: naval, path: [cn.jingkou, cn.piling-sui, [120.06, 31.42], cn.qiantang-sui]}
+      - {polity: cn.du-fuwei, kind: naval, path: [cn.liyang, cn.niuzhu, cn.jingkou]}
+    sources: [資治通鑑·卷188, 資治通鑑·卷189, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.621-hulao
+    type: battle
+    title: "虎牢之戰，洛陽歸唐"
+    start: "621-05"
+    place: cn.hulao
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+      - {polity: cn.dou-jiande, leaders: [竇建德]}
+      - {polity: cn.wang-shichong, leaders: [王世充]}
+    winner: cn.tang
+    kid: "竇建德來救洛陽，李世民先在虎牢關打敗並俘虜他。洛陽等不到援軍，王世充也投降了。"
+    detail: "唐軍仍留一部圍洛陽，李世民以部分兵力先赴虎牢。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.dongdu, cn.hulao]}
+      - {polity: cn.dou-jiande, kind: march, path: [cn.liyang-ford, cn.baima, cn.hulao]}
+    sources: [資治通鑑·卷189, 舊唐書·卷2, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.621-liu-heita-rises
+    type: founding
+    title: "劉黑闥召集夏的舊部"
+    start: "621-07"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.liu-heita, leaders: [劉黑闥]}
+      - {polity: cn.tang, leaders: [李神通]}
+    kid: "竇建德死後，從前跟著他的軍隊重新集合，由劉黑闥帶領，再次和唐作戰。"
+    sources: [資治通鑑·卷189, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.621-jiangling-falls
+    type: siege
+    title: "李靖順江而下，蕭銑投降"
+    start: "621-10"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李孝恭, 李靖]}
+      - {polity: cn.xiao-xian, leaders: [蕭銑]}
+    winner: cn.tang
+    kid: "江水上漲時，李靖帶船隊從三峽往下游走，很快到了江陵。蕭銑為保住城中百姓，決定投降。"
+    routes:
+      - {polity: cn.tang, kind: naval, path: [cn.yongan, cn.wu-gorge, cn.zigui, cn.yiling, cn.jiangling]}
+    sources: [資治通鑑·卷189, 舊唐書·卷56, 舊唐書·卷67]
+    status: draft
+
+  - id: cn.621-li-zitong-down
+    type: surrender
+    title: "李子通投降，江南諸城易手"
+    start: "621-11"
+    place: cn.qiantang-sui
+    importance: 2
+    sides:
+      - {polity: cn.du-fuwei, leaders: [王雄誕]}
+      - {polity: cn.li-zitong, leaders: [李子通]}
+    winner: cn.du-fuwei
+    kid: "杜伏威派王雄誕攻打李子通。錢唐失守後，李子通交出軍隊。"
+    sources: [資治通鑑·卷189, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.622-mingshui
+    type: battle
+    title: "李世民在洺水擊退劉黑闥"
+    start: "622-03"
+    place: cn.fuyang-xiang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+      - {polity: cn.liu-heita, leaders: [劉黑闥]}
+    winner: cn.tang
+    kid: "兩軍在洺水相持。唐軍趁劉黑闥過河時反攻，他只好逃向北方。"
+    detail: "同年夏秋劉得突厥援，返回河北。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.ye, [114.63, 36.7], cn.fuyang-xiang]}
+      - {polity: cn.liu-heita, kind: retreat, path: [cn.fuyang-xiang, cn.weizhou-tang, cn.ji-yan]}
+    sources: [資治通鑑·卷190, 舊唐書·卷2, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.622-du-enters-court
+    type: politics
+    title: "杜伏威入朝"
+    start: "622-07"
+    place: cn.daxing
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李淵]}
+      - {polity: cn.du-fuwei, leaders: [杜伏威]}
+    kid: "杜伏威到長安做官。他原本在江淮的部隊，交給手下管理。"
+    sources: [資治通鑑·卷190, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.622-lin-falls
+    type: surrender
+    title: "林士弘死後，豫章歸唐"
+    start: "~622-12"
+    place: cn.nanchang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [王戎]}
+      - {polity: cn.lin-shihong, leaders: [林士弘]}
+    kid: "林士弘的勢力縮小，到他病逝後，南方又有一批州縣歸唐。"
+    detail: "《舊唐書》本傳繫武德五年十月林士弘求降，後聚餘部，旋病卒。月份為分期近似。"
+    sources: [資治通鑑·卷190, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.622-liu-heita-defeated
+    type: battle
+    title: "李建成在館陶擊敗劉黑闥"
+    start: "622-12"
+    end: "623-01"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李建成]}
+      - {polity: cn.liu-heita, leaders: [劉黑闥]}
+    winner: cn.tang
+    kid: "唐軍放回俘虜、讓他們回家，劉黑闥的部下越來越少。最後他在館陶附近戰敗。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.weizhou-tang, [115.27, 36.55], cn.linqing-tang]}
+    sources: [資治通鑑·卷190, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.623-xu-yuanlang-falls
+    type: death
+    title: "徐圓朗敗亡，兗鄆歸唐"
+    start: "623-02"
+    place: cn.dongping-sui
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世勣]}
+      - {polity: cn.xu-yuanlang, leaders: [徐圓朗]}
+    kid: "徐圓朗守不住城，逃走後被殺。唐取得兗州與鄆州一帶。"
+    sources: [資治通鑑·卷190, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.623-fu-gongshi
+    type: founding
+    title: "輔公祏在江南起兵"
+    start: "623-08"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    sides:
+      - {polity: cn.fu-gongshi, leaders: [輔公祏]}
+      - {polity: cn.tang, leaders: [李淵]}
+    kid: "杜伏威去了長安，輔公祏接住部分江淮軍隊，在丹陽稱帝、國號宋。"
+    sources: [資治通鑑·卷190, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.624-gao-falls
+    type: death
+    title: "漁陽的高開道敗亡"
+    start: "624-02"
+    place: cn.yuyang-mi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李藝]}
+      - {polity: cn.gao-kaidao, leaders: [高開道]}
+    kid: "高開道的部將轉而反對他。高開道死後，漁陽重新歸唐。"
+    sources: [資治通鑑·卷190, 舊唐書·卷55]
+    status: draft
+
+  - id: cn.624-danyang-campaign
+    type: battle
+    title: "唐軍平定輔公祏"
+    start: "624-03"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李孝恭, 李靖]}
+      - {polity: cn.fu-gongshi, leaders: [輔公祏]}
+    winner: cn.tang
+    kid: "唐軍沿長江而下。輔公祏守不住丹陽，逃往東邊時被追上。江淮大致平定。"
+    routes:
+      - {polity: cn.tang, kind: naval, path: [cn.jiangling, cn.baling, cn.xiakou, cn.xunyang-tang, cn.niuzhu, cn.xuanwu-lake-jinling]}
+      - {polity: cn.fu-gongshi, kind: retreat, path: [cn.xuanwu-lake-jinling, cn.huzhou-tang]}
+    sources: [資治通鑑·卷190, 舊唐書·卷56, 舊唐書·卷67]
+    status: draft
+
+  - id: cn.624-wude-laws
+    type: politics
+    title: "唐廷頒行武德律令"
+    start: "624-04"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李淵]}
+    kid: "唐朝頒布一套全國適用的法律和規矩，地方官有了共同的辦事依據。"
+    sources: [資治通鑑·卷190, 舊唐書·卷1, 舊唐書·刑法志]
+    status: draft
+
+  - id: cn.626-xuanwu
+    type: politics
+    title: "玄武門之變"
+    start: "626-06"
+    place: cn.xuanwu-gate-tang
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李世民, 李建成, 李元吉]}
+    kid: "李世民和兩位兄弟爭奪皇位。他在宮城北門設伏，李建成和李元吉被殺。"
+    detail: "六月庚申。八月李淵傳位，次年改元貞觀。"
+    sources: [資治通鑑·卷191, 舊唐書·卷2]
+    status: draft
+
+  - id: cn.626-taizong-throne
+    type: succession
+    title: "李世民即位"
+    start: "626-08"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民, 李淵]}
+    kid: "李淵交出皇位，李世民成為皇帝，也就是後來的唐太宗。"
+    sources: [資治通鑑·卷192, 舊唐書·卷2]
+    status: draft
+
+  - id: cn.626-wei-river
+    type: alliance
+    title: "唐與東突厥在渭水議和"
+    start: "626-08"
+    place: cn.weishui-bianqiao
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+      - {polity: cn.tujue, leaders: [頡利可汗]}
+    kid: "東突厥軍到了長安附近。李世民在渭水邊和頡利可汗議和，對方退兵。"
+    detail: "路線取南下通道示意，非逐日行軍復原。"
+    routes:
+      - {polity: cn.tujue, kind: march, path: [cn.dingxiang-tang, cn.yanmen-pass-tang, cn.longmen-sui, cn.weishui-bianqiao]}
+    sources: [資治通鑑·卷192, 舊唐書·卷2, 舊唐書·卷194上]
+    status: draft
+
+  - id: cn.628-shuofang
+    type: siege
+    title: "朔方最後一個隋末勢力投降"
+    start: "628-04"
+    place: cn.tongwan
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [柴紹, 薛萬均]}
+      - {polity: cn.liang-shidu, leaders: [梁師都]}
+    winner: cn.tang
+    kid: "梁師都守在朔方，唐軍圍城後，他的部下開城投降。隋末各方爭戰到此大致告終。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.lingwu-city, [107.38, 37.79], cn.tongwan]}
+    sources: [資治通鑑·卷193, 舊唐書·卷2, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.629-xuanzang-departs
+    type: story
+    title: "玄奘踏上西行求法路"
+    start: "~629-08"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [玄奘]}
+    kid: "玄奘想弄清楚佛經裡的難題，便從長安出發，沿綠洲道路向西走。"
+    detail: "通常據《慈恩傳》繫貞觀三年，另有貞觀元年等說，出發月取約略。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.daxing, cn.guzang, cn.dunhuang-city, cn.yiwu-sui, cn.gaochang]}
+    sources: [大慈恩寺三藏法師傳·卷1, 大唐西域記·卷1]
+    status: draft
+
+  - id: cn.629-li-jing-north
+    type: battle
+    title: "李靖出兵漠南"
+    start: "629-11"
+    end: "630-02"
+    place: cn.dingxiang-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李靖, 李世勣]}
+      - {polity: cn.tujue, leaders: [頡利可汗]}
+    kid: "唐軍從幾條北方要道出兵，李靖一路向定襄進發。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.jinyang, cn.yanmen-pass-tang, cn.shanyang-sui, cn.dingxiang-tang]}
+    sources: [資治通鑑·卷193, 舊唐書·卷67]
+    status: draft
+
+  - id: cn.630-eastern-turks
+    type: battle
+    title: "東突厥瓦解，太宗受稱天可汗"
+    start: "630-01"
+    end: "630-03"
+    place: cn.yinshan-tang
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李靖, 李世勣]}
+      - {polity: cn.tujue, leaders: [頡利可汗]}
+    winner: cn.tang
+    kid: "唐軍從定襄追到陰山，最後俘虜頡利可汗。幾個北方部族尊唐太宗為「天可汗」。"
+    detail: "正月定襄、二月陰山、三月俘頡利並請上天可汗稱號。"
+    routes:
+      - {polity: cn.tang, kind: raid, path: [cn.shanyang-sui, cn.dingxiang-tang, cn.baidao, cn.yinshan-tang]}
+      - {polity: cn.tujue, kind: retreat, path: [cn.dingxiang-tang, cn.yinshan-tang, [106.9, 42.15]]}
+    sources: [資治通鑑·卷193, 舊唐書·卷2, 舊唐書·卷194上]
+    status: draft
+
+  - id: cn.634-tuyuhun-campaign
+    type: battle
+    title: "李靖出兵吐谷渾"
+    start: "634-12"
+    end: "635-05"
+    place: cn.fusi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李靖, 侯君集]}
+      - {polity: cn.tuyuhun, leaders: [伏允]}
+    winner: cn.tang
+    kid: "李靖的部隊分路進青海，越過山谷與草原。伏允敗走，唐扶立新的吐谷渾君主。"
+    detail: "貞觀八年十二月任命主帥，次年四、五月分路進軍。盟附之後仍由吐谷渾部眾管領。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.ledu, cn.chishui-tang, cn.fusi, cn.dafeichuan-west]}
+      - {polity: cn.tang, kind: march, path: [cn.fuhan, cn.linjin-pass-sui, [99.8, 35.5]]}
+    sources: [資治通鑑·卷194, 舊唐書·卷67, 舊唐書·卷198]
+    status: draft
+
+  - id: cn.638-songzhou
+    type: battle
+    title: "唐與吐蕃在松州交戰"
+    start: "638-08"
+    place: cn.songzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [侯君集, 牛進達]}
+      - {polity: cn.tubo, leaders: [松贊干布]}
+    winner: cn.tang
+    kid: "吐蕃軍到松州城外，唐派軍隊解圍。松贊干布後來退兵，繼續派人和唐談判。"
+    routes:
+      - {polity: cn.tubo, kind: march, path: [[101.88, 33.6], [102.83, 32.82], cn.songzhou-tang]}
+      - {polity: cn.tang, kind: march, path: [cn.chengdu, [103.75, 31.37], cn.songzhou-tang]}
+    sources: [資治通鑑·卷195, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.640-gaochang-conquest
+    type: surrender
+    title: "唐軍攻下高昌，設安西都護府"
+    start: "640-08"
+    place: cn.gaochang
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [侯君集]}
+      - {polity: cn.gao-chang, leaders: [麴智盛]}
+    winner: cn.tang
+    kid: "唐軍穿過沙漠到高昌。高昌投降後，唐設安西都護府，管理往西域的交通和軍務。"
+    detail: "《通鑑》八月記麴智盛出降，九月記以高昌地置西州；安西初治交河。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.dunhuang-city, cn.yumen-pass, cn.yiwu-sui, cn.gaochang]}
+    sources: [資治通鑑·卷195, 舊唐書·卷3, 舊唐書·卷69, 舊唐書·卷198]
+    status: draft
+
+  - id: cn.641-wencheng
+    type: alliance
+    title: "文成公主出發去吐蕃"
+    start: "641-01"
+    place: cn.lhasa
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [文成公主, 李道宗]}
+      - {polity: cn.tubo, leaders: [松贊干布]}
+    kid: "文成公主從長安出發，遠到高原與松贊干布成婚。這是唐和吐蕃和好的安排。"
+    detail: "正月詔李道宗護送。唐蕃古道多段路徑有異說，圖取河湟上高原的走廊。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.daxing, cn.guzang, cn.ledu, cn.chishui-tang, cn.lhasa]}
+    sources: [資治通鑑·卷196, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.641-nuozhen
+    type: battle
+    title: "唐軍在諾真水擊退薛延陀"
+    start: "641-12"
+    place: cn.yinshan-yungzhong
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世勣]}
+      - {polity: cn.xueyantuo, leaders: [大度設]}
+    winner: cn.tang
+    kid: "薛延陀軍到了長城附近，李世勣沿山道北進。交戰後，薛延陀退向漠北。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [[113.3, 40.1], cn.baidao, cn.yinshan-yungzhong]}
+      - {polity: cn.xueyantuo, kind: retreat, path: [cn.yinshan-yungzhong, cn.mobei-xueyantuo]}
+    sources: [資治通鑑·卷196, 舊唐書·卷199下]
+    status: draft
+
+  - id: cn.643-lingyan
+    type: story
+    title: "凌煙閣畫下二十四位功臣"
+    start: "643-02"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+    kid: "李世民讓人在宮中的凌煙閣畫下二十四位功臣，記住他們曾為唐朝做過的事。"
+    sources: [資治通鑑·卷196, 舊唐書·卷3]
+    status: draft
+
+  - id: cn.644-yanqi-first
+    type: battle
+    title: "郭孝恪奪取焉耆"
+    start: "644-08"
+    place: cn.karashahr
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [郭孝恪]}
+      - {polity: cn.karashahr-kingdom, leaders: [龍突騎支]}
+      - {polity: cn.tujue-west}
+    winner: cn.tang
+    kid: "唐軍趁夜接近焉耆，接著攻進城裡。焉耆仍有不同勢力爭奪。"
+    detail: "首次攻入後並未穩定控制，圖格在648年再轉唐。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.gaochang, [87.57, 42.12], cn.karashahr]}
+    sources: [資治通鑑·卷197, 舊唐書·卷198]
+    status: draft
+
+  - id: cn.645-xuanzang-returns
+    type: story
+    title: "玄奘帶著佛經回到長安"
+    start: "645-01"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [玄奘]}
+    kid: "玄奘走過許多國家，帶回佛經和沿途見聞。回到長安後，他和同伴一起翻譯經書。"
+    detail: "貞觀十九年正月到長安。還程走于闐與塔里木盆地南線。 "
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.kashgar, cn.khotan, cn.yutian-route, cn.dunhuang-city, cn.guzang, cn.daxing]}
+    sources: [舊唐書·卷191, 大慈恩寺三藏法師傳·卷5, 續高僧傳·卷4]
+    status: draft
+
+  - id: cn.645-ansi
+    type: siege
+    title: "唐太宗圍攻安市城"
+    start: "645-06"
+    end: "645-09"
+    place: cn.ansin-fort
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李世民, 李世勣, 薛仁貴]}
+      - {polity: cn.goguryeo}
+    kid: "唐先攻下遼東城，再圍安市城。守軍抵抗，天氣也轉冷，唐太宗決定撤軍。"
+    detail: "六月進至安市，九月班師。守將姓名正史未載。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.ji-yan, cn.lulong-pass-tang, cn.liaoshui-ford, cn.xiangping, cn.ansin-fort]}
+      - {polity: cn.tang, kind: retreat, path: [cn.ansin-fort, cn.xiangping, cn.liaoshui-ford, cn.liucheng], label: 入秋撤軍, start: 645-09, end: 645-09}
+    sources: [資治通鑑·卷197, 資治通鑑·卷198, 舊唐書·卷3, 舊唐書·卷199上]
+    status: draft
+
+  - id: cn.646-xueyantuo-collapse
+    type: battle
+    title: "薛延陀瓦解"
+    start: "646-08"
+    place: cn.mobei-xueyantuo
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李道宗, 李世勣]}
+      - {polity: cn.xueyantuo, leaders: [拔灼]}
+    winner: cn.tang
+    kid: "草原上多個部族離開薛延陀，唐軍也出兵。薛延陀的部眾隨後各自歸附。"
+    detail: "拔灼為回紇所殺；唐接受餘部歸附，地圖在漠北用據點。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.yinshan-yungzhong, [107.4, 44.3], cn.mobei-xueyantuo]}
+    sources: [資治通鑑·卷198, 舊唐書·卷199下]
+    status: draft
+
+  - id: cn.647-yanran-office
+    type: politics
+    title: "唐設燕然都護府"
+    start: "647-01"
+    place: cn.yinshan-yungzhong
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+    kid: "薛延陀瓦解後，唐設燕然都護府與北方各部來往。各部仍有自己的首領。"
+    detail: "設在沿河走廊，後更名瀚海、安北。 "
+    sources: [資治通鑑·卷198, 舊唐書·卷3, 新唐書·卷37]
+    status: draft
+
+  - id: cn.648-wang-xuance
+    type: battle
+    title: "王玄策借兵回應天竺襲擊"
+    start: "~648-06"
+    place: cn.tianzhu-north
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [王玄策, 蔣師仁]}
+      - {polity: cn.tubo}
+    winner: cn.tang
+    kid: "唐使王玄策在天竺遇襲，借到吐蕃和泥婆羅的兵馬，打敗襲擊使團的軍隊。"
+    detail: "僅知大致行軍地區，取尼泊爾通往恆河平原的交通方向，圖標取天竺北部。 "
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.lhasa, [86, 28.4], [85.3, 27.7], [85.15, 26.15]]}
+    sources: [資治通鑑·卷198, 舊唐書·卷198, 新唐書·卷221上]
+    status: draft
+
+  - id: cn.648-kucha-conquest
+    type: battle
+    title: "唐軍攻入龜茲"
+    start: "648-12"
+    place: cn.qiuci
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [阿史那社爾]}
+      - {polity: cn.kucha-kingdom, leaders: [白訶黎布失畢]}
+    winner: cn.tang
+    kid: "阿史那社爾率軍進入龜茲，追擊逃走的國王。唐開始在更多西域綠洲設置軍政據點。"
+    detail: "十二月為獻俘及戰役收束，出征路線取天山南麓通道近似。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.gaochang, cn.karashahr, cn.qiuci]}
+      - {polity: cn.tang, kind: march, path: [cn.qiuci, [81.95, 41.35], cn.kashgar]}
+    sources: [資治通鑑·卷199, 舊唐書·卷198]
+    status: draft
+
+  - id: cn.649-gaozong
+    type: succession
+    title: "李治接掌唐朝"
+    start: "649-06"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李治, 李世民]}
+    kid: "唐太宗病逝後，太子李治繼位。他後來在長安和洛陽都處理政務。"
+    sources: [資治通鑑·卷199, 舊唐書·卷4]
+    status: draft
