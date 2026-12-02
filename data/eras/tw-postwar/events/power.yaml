@@ -570,9 +570,9 @@ events:
     place: cn.liaoluo-qing
     importance: 1
     sides:
-      - {polity: "cn.ccp"}
-      - {polity: "cn.roc"}
-      - {polity: "cn.us"}
+      - {polity: "cn.ccp", team: 1}
+      - {polity: "cn.roc", team: 2}
+      - {polity: "cn.us", team: 2}
     kid: "解放軍砲擊金門，海上運補也受到阻礙。中華民國軍隊守住金門，美軍協助護送補給船。密集砲擊過後，零星砲擊仍持續多年。"
     detail: "8 月 23 日開砲，10 月 6 日對岸公告暫停砲擊一週，後續仍有砲擊。路線示意海上運補方向。"
     routes:
