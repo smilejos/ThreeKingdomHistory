@@ -1,6 +1,9 @@
 events:
   - id: cn.383-lu-guang-marches-west
     type: migration
+    topics: [power, thought-arts]
+    people: [苻堅, 呂光, 鳩摩羅什]
+    evidence: [record]
     title: "呂光帶兵走向西域"
     start: "383-01"
     end: "384-08"
@@ -9,10 +12,10 @@ events:
     sides:
       - {polity: cn.fu-jian, leaders: [呂光]}
     kid: "苻堅派呂光從長安向西。隊伍走過河西走廊，再穿過綠洲，到達龜茲一帶。"
-    detail: "《資治通鑑》卷105，383 正月發長安，384 年入龜茲，385 年返回河西。河西以西採綠洲走廊概略線。"
+    detail: "《資治通鑑》卷105 記 383 年正月發長安，384 年入龜茲，385 年返回河西。《高僧傳》記龜茲僧人鳩摩羅什隨呂光留在河西，後來進入長安譯經。河西以西採綠洲走廊概略線。"
     routes:
       - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.guzang, cn.jiuquan-pass, cn.dunhuang-city, cn.gaochang, cn.qiuci], start: "383-01", end: "384-08"}
-    sources: [晉書·呂光載記, 資治通鑑·卷105]
+    sources: [晉書·呂光載記, 資治通鑑·卷105, 高僧傳·卷2·鳩摩羅什傳]
     status: draft
 
   - id: cn.383-fei-river
