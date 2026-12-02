@@ -3,7 +3,7 @@
  * t 為月序數（year*12 + month-1），可帶小數。
  */
 import type { CompiledData } from '../data/schema';
-import { DEEP_YEARS } from '../ui/timeScale';
+import { DEEP_C, DEEP_YEARS } from '../ui/timeScale';
 
 export type Owner = string | string[] | null;
 export type Data = CompiledData;
@@ -69,8 +69,9 @@ export const FAST_MAX = 12;
 /** 空檔快轉時，大約幾秒抵達下一個錨點（事件或版圖變化）；越大，減速越早開始 */
 export const ARRIVE_SECONDS = 1;
 
-/** 數萬年的史前時間軸：每段空檔大約幾秒走完 */
-export const DEEP_ARRIVE_SECONDS = 2.5;
+/** 數萬年的史前時間軸：整條（不計事件停頓）大約幾秒播完；接近下一個停靠點時的減速時間常數 */
+export const DEEP_SWEEP_SECONDS = 60;
+export const DEEP_ARRIVE_SECONDS = 0.4;
 /** 考古模式且長度超過 DEEP_YEARS（臺灣史前）：時間軸用對數比例尺、空檔快轉不設上限 */
 export const isDeepTime = (data: Data) => data.meta.mode === 'archaeology' && data.meta.end - data.meta.start > DEEP_YEARS * 12;
 
@@ -98,7 +99,10 @@ export function pace(data: Data, t: number, power = true) {
   // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年；
   // 數萬年的史前時間軸（對數比例尺）不設上限，每段空檔約 DEEP_ARRIVE_SECONDS 秒走完，考古文化出現時也停靠
   const deep = isDeepTime(data);
-  const max = deep ? Infinity : data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
+  // 對數比例尺上等速前進：速度和「離終點的年數」成正比，整條（不計停頓）約 DEEP_SWEEP_SECONDS 秒
+  const yearsLeft = (data.meta.end - t) / 12 + DEEP_C;
+  const sweep = Math.log(((data.meta.end - data.meta.start) / 12 + DEEP_C) / DEEP_C) / DEEP_SWEEP_SECONDS;
+  const max = deep ? sweep * yearsLeft * 12 : data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
   const arrive = deep ? DEEP_ARRIVE_SECONDS : ARRIVE_SECONDS;
   const approach = (gap: number) => Math.max(1, Math.min(max, gap / arrive));
   let fast = max;
