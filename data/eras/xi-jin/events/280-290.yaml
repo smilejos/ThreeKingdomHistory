@@ -27,41 +27,50 @@ events:
     status: draft
 
   - id: cn.281-bamboo-books
-    type: story
-    title: "學者整理汲郡出土的竹書"
+    type: work
+    topics: [thought-arts]
+    title: "汲郡古墓裡的竹書重見天日"
     start: "~281-09"
     place: cn.jixian-wei
     importance: 2
+    people: [不準, 荀勗, 和嶠, 束皙]
+    evidence: [record]
     sides:
       - {polity: cn.jin, leaders: [束皙]}
-    kid: "有人從汲郡一座古墓中發現許多寫著古文字的竹片。學者一片片辨認，讀出了早先各國的歷史和故事。"
-    detail: "武帝紀記咸寧五年，束皙傳與太公碑記太康二年，另有出土在前、入藏校理在後的解釋。本卡取太康二年一說，月份未詳。"
-    sources: [晉書·束皙傳, 晉書·武帝紀, 金石錄·晉太公碑]
+    kid: "汲郡一座古墓裡有好多寫了字的竹片。這些竹簡送進洛陽後，學者一片片辨讀，找回了《竹書紀年》等古書。"
+    detail: "《武帝紀》繫出土於咸寧五年（279），《束皙傳》與《穆天子傳》荀勗序作太康二年（281）。另有出土在前、收書校理在後的解釋。本卡沿用太康二年說及約略月份，汲縣標出土地，宮廷校讀在洛陽。原簡已佚，墓主也有異說。"
+    sources: [晉書·卷3·武帝紀, 晉書·卷51·束皙傳, 荀勗·穆天子傳序]
     status: draft
 
   - id: cn.282-competing-in-luxury
     type: story
-    title: "石崇和王愷比誰更有錢"
+    topics: [thought-arts]
+    title: "珊瑚樹的故事：石崇與王愷比排場"
     start: "~282-02"
     place: cn.luoyang
     importance: 2
+    people: [石崇, 王愷]
+    evidence: [record, legend]
     sides:
       - {polity: cn.jin, leaders: [石崇, 王愷]}
-    kid: "王愷拿出一株漂亮的珊瑚樹，石崇卻把它敲碎，叫人搬出好幾株更大的給他看。這則故事在當時流傳很廣。"
-    detail: "《通鑑》把兩人爭奢繫在太康三年事後，未標確月。《世說新語》是軼事集，也收珊瑚樹故事，細節用來理解當時人如何談論豪門生活。"
+    kid: "傳說王愷拿出一株漂亮的珊瑚樹，石崇卻敲碎它，又叫人搬來好幾株更大的。後人用這個故事說洛陽豪門怎麼比排場。"
+    detail: "《晉書》和《世說新語》都載兩人爭奢的軼事，珊瑚樹的細節缺乏獨立旁證。《通鑑》繫於太康三年事中，約略月份沿用原資料。"
     sources: [晉書·石崇傳, 資治通鑑·卷81, 世說新語·汰侈]
     status: draft
 
   - id: cn.284-lam-ap-envoys
     type: alliance
+    topics: [power, tech]
     title: "林邑使者來到洛陽"
     start: "284-12"
     place: cn.luoyang
     importance: 2
+    people: [林邑使者, 司馬炎]
+    evidence: [record]
     sides:
       - {polity: cn.jin, leaders: [司馬炎]}
     kid: "南邊的林邑派使者帶著禮物來到西晉。林邑在今天的越南中部，離洛陽有很長一段路。"
-    detail: "武帝紀同條還記大秦遣使。《晉書·四夷傳》另把林邑初次入貢列在太康六年。此處採帝紀日期。"
+    detail: "武帝紀繫太康五年十二月，同條還記大秦遣使。《晉書·林邑傳》另把林邑第一次入貢列在太康六年。此處採帝紀，洛陽標接待地，沿途走法未詳。"
     sources: [晉書·武帝紀, 晉書·林邑傳]
     status: draft
 
@@ -83,16 +92,19 @@ events:
     status: draft
 
   - id: cn.288-three-capitals-rhapsody
-    type: story
-    title: "左思的〈三都賦〉讓洛陽紙貴"
+    type: work
+    topics: [thought-arts]
+    title: "左思的〈三都賦〉在洛陽傳開"
     start: "~288-06"
     place: cn.luoyang
-    importance: 2
+    importance: 1
+    people: [左思, 張華]
+    evidence: [record, legend]
     sides:
       - {polity: cn.jin, leaders: [左思]}
     kid: "左思花了很久，寫下魏、蜀、吳三座都城的山川和物產。大家搶著拿紙來抄寫，傳說洛陽的紙都變貴了。"
-    detail: "《左思傳》記構思十年，皇甫謐為序，後經張華推許而廣傳。卡片用太康後期代表傳抄盛況，成篇、作序、流傳各有時間，確年確月待考。"
-    sources: [晉書·左思傳]
+    detail: "《左思傳》記左思構思十年、皇甫謐作序、張華推許及豪貴競相傳抄。《世說新語》注引《左思別傳》對序注歸屬有異說。皇甫謐於 282 年去世，此處的太康後期是傳讀的約略定位，紙價沒有獨立記錄。"
+    sources: [文選·卷4至6·三都賦, 晉書·卷92·左思傳, 世說新語·文學及注引左思別傳]
     status: draft
 
   - id: cn.290-hui-succeeds
@@ -109,13 +121,16 @@ events:
 
   - id: cn.289-zu-ti-and-liu-kun
     type: story
+    topics: [thought-arts]
     title: "祖逖和劉琨聞雞起舞"
     start: "~294-09"
     place: cn.luoyang
     importance: 3
+    people: [祖逖, 劉琨]
+    evidence: [record, legend]
     sides:
       - {polity: cn.jin, leaders: [祖逖, 劉琨]}
-    kid: "祖逖和劉琨年輕時一起做官。有一次半夜聽見雞叫，兩人起身練習。後來人用「聞雞起舞」形容勤奮自勵。"
-    detail: "見祖逖列傳和《通鑑》回述。兩人同任司州主簿時所居何處與年月未詳，取惠帝元康年間作插圖時點。"
+    kid: "傳說祖逖和劉琨半夜聽到雞叫，就起身練習。後來人用「聞雞起舞」形容勤奮自勵。"
+    detail: "《晉書》和《通鑑》回述兩人同任司州主簿及聞雞起舞，未寫舞劍。確年、確月及所在未詳，取元康年間和司州治所洛陽作代表。"
     sources: [晉書·祖逖傳, 資治通鑑·卷88]
     status: draft
