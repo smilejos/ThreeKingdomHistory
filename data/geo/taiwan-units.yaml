@@ -1,6 +1,8 @@
-# 臺灣地理單元（臺灣地區所有時期共用一套，2026-12-02 使用者同意，為「一個朝代一套單元集」的例外）。
-# 以平原、河谷、丘陵、山區、離島切分，不跟行政區；歷代行政區只出現在事件與滑鼠提示。
-# ※ 目前是 Claude 建的測試骨架，正式單元（約 80 格）由 Codex 依 TAIWAN-UNITS-TASK.md 建立。
+# 臺灣地區史前到戰後共用。依平原、河谷、丘陵、山地與離島切分。
+# 平地、山腳與主稜分別設點，便於顯示由海岸及盆地向淺山推進的歷史。
+# 地形：行政院〈地形〉、國土測繪中心臺灣通用電子地圖。
+# 古今地望：中研院臺灣歷史文化地圖、臺灣百年歷史地圖、內政部臺灣地區地名資料。
+# 行政舊稱只供事件卡與地名對照，註記涵蓋部分地區者以當時範圍為準。
 unit_set: taiwan
 map:
   projection: {parallels: [22.5, 25], center: 120.9}
@@ -8,18 +10,608 @@ map:
   units_lat: 23.8
   base_bbox: [115.2, 20.2, 125.0, 27.8]
   relief_bbox: [115.2, 20.2, 125.0, 27.8]
-  view: [119.2, 21.8, 122.2, 25.4]
-  land: [ne10m, tw-moi]
-  seed_radius: 0.35
-  min_area: 0.0002
+  view: [118.08, 21.74, 122.24, 26.5]
+  land: [tw-moi]
+  seed_radius: 0.17
+  min_area: 0.000012
   relief_z: 2.5
 units:
-  - {id: taiwan.tainan, name: 臺南平原, zhou: 西南, seat: 赤崁, anchors: [新港]}
-  - {id: taiwan.jianan-n, name: 嘉義平原, zhou: 西南, seat: 諸羅山}
-  - {id: taiwan.kaohsiung, name: 打狗與鳳山, zhou: 南部, seat: 打狗}
-  - {id: taiwan.taipei, name: 臺北盆地, zhou: 北部, seat: 艋舺}
-  - {id: taiwan.keelung, name: 雞籠, zhou: 北部, seat: 雞籠}
-  - {id: taiwan.central-mtn, name: 中央山地, zhou: 山地, seat: 玉山, anchors: [合歡山, 大武山]}
-  - {id: taiwan.penghu, name: 澎湖, zhou: 離島, seat: 馬公, frontier: true}
-  - {id: taiwan.kinmen, name: 金門, zhou: 離島, seat: 金城, frontier: true}
-  - {id: taiwan.lanyu, name: 蘭嶼, zhou: 離島, seat: 蘭嶼, frontier: true}
+  # 臺北與北海岸
+  - id: taiwan.north-coast
+    name: 北海岸
+    zhou: 臺北與北海岸
+    seat: 石門
+    anchors: [富貴角, 麟山鼻, 金山, 野柳]
+    aliases: [{name: "淡水廳"}, {name: "基隆郡", note: "日本統治時期，東段"}]
+  - id: taiwan.tamsui
+    name: 淡水河口北岸
+    zhou: 臺北與北海岸
+    seat: 紅毛城
+    anchors: [沙崙, 竹圍, 三芝, 小坪頂, 水碓]
+    aliases: [{name: "淡水廳", note: "1723 年設"}, {name: "淡水縣", note: "1875 年改制"}, {name: "淡水郡"}]
+  - id: taiwan.bali
+    name: 淡水河口南岸
+    zhou: 臺北與北海岸
+    seat: 八里渡船頭
+    anchors: [十三行遺址, 下罟子, 龍形]
+    aliases: [{name: "淡水廳"}, {name: "新莊郡"}]
+  - id: taiwan.taipei
+    name: 臺北盆地東側
+    zhou: 臺北與北海岸
+    seat: 艋舺
+    anchors: [大稻埕, 芝山岩, 北投, 松山, 關渡, 南港]
+    aliases: [{name: "淡水縣", note: "1875 年設"}, {name: "臺北府", note: "1875 年設"}, {name: "臺北州臺北市"}]
+  - id: taiwan.xinzhuang
+    name: 臺北盆地西側
+    zhou: 臺北與北海岸
+    seat: 新莊老街
+    anchors: [蘆洲, 五股, 三重, 泰山, 塔寮坑, 板橋林家花園, 江子翠, 土城, 中和, 溪洲, 永和]
+    aliases: [{name: "淡水廳"}, {name: "新莊郡"}, {name: "淡水縣"}, {name: "海山郡"}]
+  - id: taiwan.taipei-foothills
+    name: 臺北南側淺山
+    zhou: 臺北與北海岸
+    seat: 指南宮
+    anchors: [二格山西麓, 烘爐地, 清水大尖山北麓, 樹林大同山, 五城山]
+    aliases: [{name: "文山郡"}, {name: "海山郡", note: "西側一帶"}]
+  - id: taiwan.xindian
+    name: 新店溪河谷
+    zhou: 臺北與北海岸
+    seat: 碧潭
+    anchors: [屈尺, 龜山里, 大坪林, 烏來, 翡翠水庫壩址]
+    aliases: [{name: "淡水廳"}, {name: "文山郡"}]
+  - id: taiwan.yangming
+    name: 陽明山地
+    zhou: 臺北與北海岸
+    seat: 七星山
+    anchors: [大屯山, 竹子山, 磺嘴山, 竹篙山, 小觀音山]
+    aliases: [{name: "淡水廳"}, {name: "七星郡", note: "日本統治時期，南麓"}]
+  - id: taiwan.keelung
+    name: 基隆港與和平島
+    zhou: 臺北與北海岸
+    seat: 和平島考古遺址
+    anchors: [基隆港, 獅球嶺, 外木山, 八斗子, 深澳坑]
+    aliases: [{name: "雞籠廳", note: "1875 年設，後稱基隆廳"}, {name: "臺北州基隆市"}]
+  - id: taiwan.keelung-valley
+    name: 基隆河谷
+    zhou: 臺北與北海岸
+    seat: 汐止
+    anchors: [五堵, 暖暖, 七堵, 百福, 五分山北麓]
+    aliases: [{name: "七星郡"}, {name: "基隆郡", note: "暖暖一帶"}]
+  - id: taiwan.northeast
+    name: 東北角海岸與淺山
+    zhou: 臺北與北海岸
+    seat: 瑞芳
+    anchors: [九份, 鼻頭角, 雙溪, 福隆, 三貂角, 平溪, 草嶺古道]
+    aliases: [{name: "基隆郡"}]
+  # 宜蘭
+  - id: taiwan.yilan-n
+    name: 蘭陽平原北段
+    zhou: 宜蘭
+    seat: 宜蘭舊城
+    anchors: [礁溪, 頭城, 竹安, 永鎮海濱, 大福, 龍潭湖東側, 七張]
+    aliases: [{name: "噶瑪蘭廳", note: "1812 年設治"}, {name: "宜蘭縣", note: "1875 年改制"}, {name: "宜蘭郡"}]
+  - id: taiwan.yilan-s
+    name: 蘭陽平原南段
+    zhou: 宜蘭
+    seat: 羅東
+    anchors: [五結, 壯圍東港, 利澤簡, 冬山, 三星, 大隱, 行健, 尾塹, 大義, 拱照河階, 大洲, 清水大閘門]
+    aliases: [{name: "噶瑪蘭廳"}, {name: "宜蘭縣"}, {name: "羅東郡"}]
+  - id: taiwan.yilan-foothills
+    name: 蘭陽淺山
+    zhou: 宜蘭
+    seat: 員山內城
+    anchors: [大湖, 匏崙, 後湖, 枕山, 二結山東麓, 林美石磐步道, 跑馬古道南口, 太平山麓牛鬥, 清水村, 長埤湖, 拱照山腳, 九芎湖, 梅洲堤外山側, 寒溪, 梅花湖]
+    aliases: [{name: "宜蘭縣"}, {name: "宜蘭郡與羅東郡山側"}]
+  - id: taiwan.suao
+    name: 蘇澳與南方澳
+    zhou: 宜蘭
+    seat: 蘇澳港
+    anchors: [南方澳, 東澳, 蘇澳新城, 砲臺山]
+    aliases: [{name: "噶瑪蘭廳"}, {name: "蘇澳郡"}]
+  - id: taiwan.guishan
+    name: 龜山島
+    zhou: 宜蘭
+    seat: 龜山島四〇一高地
+    anchors: [龜尾湖畔]
+    frontier: true
+    aliases: [{name: "頭圍庄", note: "日本統治時期"}]
+  # 桃竹苗
+  - id: taiwan.taoyuan-coast
+    name: 桃園海岸
+    zhou: 桃竹苗
+    seat: 竹圍漁港
+    anchors: [大園, 草漯, 觀音海岸, 永安漁港, 海湖, 許厝港南側]
+    aliases: [{name: "淡水廳"}, {name: "桃園郡", note: "大園一帶"}, {name: "中壢郡", note: "觀音、新屋一帶"}]
+  - id: taiwan.taoyuan
+    name: 桃園台地
+    zhou: 桃竹苗
+    seat: 中壢
+    anchors: [桃園老城, 八德, 平鎮, 過嶺, 林口頂福, 龜山, 龍潭]
+    aliases: [{name: "淡水廳"}, {name: "桃澗堡"}, {name: "桃園郡"}, {name: "中壢郡"}]
+  - id: taiwan.daxi
+    name: 大漢溪丘陵與河谷
+    zhou: 桃竹苗
+    seat: 大溪老街
+    anchors: [三峽老街, 石門水庫壩址, 角板山, 大豹溪口, 金敏, 東眼山西麓]
+    aliases: [{name: "大嵙崁支廳"}, {name: "大溪郡"}]
+  - id: taiwan.hsinchu-coast
+    name: 新竹海岸平原
+    zhou: 桃竹苗
+    seat: 新竹舊城
+    anchors: [南寮, 竹北, 新豐紅毛港, 鳳山溪口南岸, 香山濕地岸, 湖口老街, 青草湖]
+    aliases: [{name: "淡水廳", note: "廳治在竹塹"}, {name: "新竹縣", note: "1875 年設"}, {name: "新竹州新竹市"}]
+  - id: taiwan.hsinchu-foothills
+    name: 新竹淺山
+    zhou: 桃竹苗
+    seat: 北埔
+    anchors: [寶山, 新埔, 關西, 竹東, 峨眉, 芎林, 橫山]
+    aliases: [{name: "竹北一堡"}, {name: "竹東郡"}, {name: "新竹郡", note: "新埔、關西一帶"}]
+  - id: taiwan.hsinchu-valleys
+    name: 尖石與五峰山谷
+    zhou: 桃竹苗
+    seat: 內灣
+    anchors: [尖石嘉樂, 那羅, 梅花, 五峰大隘, 清泉, 玉峰, 司馬庫斯]
+    aliases: [{name: "竹東郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.miaoli-coast
+    name: 苗栗海岸平原
+    zhou: 桃竹苗
+    seat: 後龍
+    anchors: [竹南中港, 龍鳳漁港內側, 外埔漁港內側, 白沙屯, 頭份, 崎頂, 苑裡, 通霄, 新埔漁港, 房裡, 山腳]
+    aliases: [{name: "淡水廳"}, {name: "苗栗縣", note: "清末設縣"}, {name: "竹南郡"}, {name: "苗栗縣"}, {name: "苗栗郡"}]
+  - id: taiwan.miaoli-foothills
+    name: 苗栗淺山
+    zhou: 桃竹苗
+    seat: 苗栗舊城
+    anchors: [公館, 西湖, 銅鑼, 三義, 頭屋, 獅潭, 造橋]
+    aliases: [{name: "苗栗縣"}, {name: "苗栗郡"}]
+  - id: taiwan.miaoli-valleys
+    name: 南庄與大湖山谷
+    zhou: 桃竹苗
+    seat: 大湖
+    anchors: [南庄, 獅頭山, 泰安汶水, 象鼻, 卓蘭, 三灣, 鹿場, 士林壩]
+    aliases: [{name: "苗栗縣"}, {name: "竹南郡", note: "南庄一帶"}, {name: "大湖郡"}]
+  # 中部平原
+  - id: taiwan.dajia
+    name: 大甲溪與大安溪下游
+    zhou: 中部平原
+    seat: 大甲
+    anchors: [日南, 大安海口, 外埔, 土城里]
+    aliases: [{name: "彰化縣", note: "清代前期"}, {name: "苗栗縣", note: "清末，大甲一帶"}, {name: "大甲郡"}]
+  - id: taiwan.shalu
+    name: 清水與沙鹿海岸
+    zhou: 中部平原
+    seat: 沙鹿
+    anchors: [清水, 牛罵頭遺址, 梧棲, 高美, 龍井海線]
+    aliases: [{name: "彰化縣"}, {name: "大甲郡"}]
+  - id: taiwan.dadu
+    name: 大肚台地
+    zhou: 中部平原
+    seat: 大肚山萬里長城
+    anchors: [瑞井, 東海大學鐘樓, 都會公園, 清泉崗東側, 知高圳步道]
+    aliases: [{name: "彰化縣", note: "清代前期"}, {name: "大屯郡", note: "南側一帶"}]
+  - id: taiwan.taichung
+    name: 臺中盆地
+    zhou: 中部平原
+    seat: 臺中舊城
+    anchors: [豐原, 社口, 潭子, 烏日, 南屯犁頭店, 大里, 北屯, 霧峰]
+    aliases: [{name: "彰化縣", note: "清代前期"}, {name: "臺灣縣", note: "1887 年設"}, {name: "臺中州臺中市"}]
+  - id: taiwan.taichung-foothills
+    name: 臺中東側淺山
+    zhou: 中部平原
+    seat: 太平頭汴坑
+    anchors: [大坑, 新社, 石岡, 東勢, 中埔里, 萬豐, 車籠埔]
+    aliases: [{name: "臺灣縣", note: "清末"}, {name: "大屯郡"}, {name: "東勢郡", note: "東勢、新社一帶"}]
+  - id: taiwan.changhua-coast
+    name: 鹿港與彰化海岸
+    zhou: 中部平原
+    seat: 鹿港老街
+    anchors: [線西, 伸港, 福寶濕地岸, 福興, 漢寶]
+    aliases: [{name: "彰化縣", note: "1723 年設"}, {name: "鹿港廳", note: "1895 年設，1897 年裁"}, {name: "彰化郡"}]
+  - id: taiwan.changhua
+    name: 彰化平原北段
+    zhou: 中部平原
+    seat: 彰化舊城
+    anchors: [和美, 秀水, 花壇, 埔鹽, 快官西側]
+    aliases: [{name: "彰化縣"}, {name: "彰化郡"}]
+  - id: taiwan.changhua-s
+    name: 彰化平原南段
+    zhou: 中部平原
+    seat: 二林
+    anchors: [芳苑, 王功, 溪湖, 田尾, 竹塘, 大城, 員林, 社頭, 北斗]
+    aliases: [{name: "彰化縣"}, {name: "北斗郡"}, {name: "員林郡"}]
+  - id: taiwan.bagua
+    name: 八卦台地
+    zhou: 中部平原
+    seat: 松柏嶺
+    anchors: [八卦山大佛, 石牌坑, 挑水古道, 百果山, 清水岩, 鳳山寺]
+    aliases: [{name: "彰化縣"}, {name: "南投郡", note: "東側一帶"}]
+  - id: taiwan.nantou
+    name: 南投與草屯低地
+    zhou: 中部平原
+    seat: 南投舊城
+    anchors: [草屯, 中興新村, 舊正, 名間, 濁水聚落, 新街]
+    aliases: [{name: "南投廳", note: "1901 年設"}, {name: "南投郡"}]
+  - id: taiwan.puli
+    name: 埔里盆地與日月潭
+    zhou: 中部平原
+    seat: 埔里
+    anchors: [魚池, 日月潭水社, 桃米, 愛蘭, 守城, 鎮寶]
+    aliases: [{name: "埔里社廳", note: "1875 年設"}, {name: "埔里街", note: "日本統治時期"}]
+  - id: taiwan.nantou-foothills
+    name: 南投淺山與濁水溪谷
+    zhou: 中部平原
+    seat: 竹山
+    anchors: [鹿谷, 集集, 水里, 中寮, 國姓, 柑仔林, 九份二山北麓, 澀水, 車埕]
+    aliases: [{name: "雲林縣", note: "清末，竹山一帶"}, {name: "竹山郡"}, {name: "新高郡", note: "集集、水里一帶"}]
+  # 雲林與嘉義
+  - id: taiwan.yunlin-coast
+    name: 雲林海岸
+    zhou: 雲林與嘉義
+    seat: 臺西
+    anchors: [麥寮, 崙豐, 四湖三條崙, 口湖, 箔子寮, 東勢, 海豐]
+    aliases: [{name: "彰化縣", note: "清代前期"}, {name: "雲林縣", note: "1887 年設"}, {name: "虎尾郡"}, {name: "北港郡", note: "南段"}]
+  - id: taiwan.yunlin-n
+    name: 雲林北側平原
+    zhou: 雲林與嘉義
+    seat: 西螺
+    anchors: [二崙, 崙背, 莿桐, 土庫, 虎尾, 元長, 大埤]
+    aliases: [{name: "雲林縣"}, {name: "虎尾郡"}, {name: "斗六郡", note: "莿桐一帶"}]
+  - id: taiwan.bengang
+    name: 笨港與北港溪下游
+    zhou: 雲林與嘉義
+    seat: 北港朝天宮
+    anchors: [新港奉天宮, 板頭村, 水林, 六腳, 溪口]
+    aliases: [{name: "諸羅縣", note: "早期"}, {name: "北港郡"}, {name: "嘉義郡", note: "新港、六腳一帶"}]
+  - id: taiwan.douliu
+    name: 斗六與斗南平原
+    zhou: 雲林與嘉義
+    seat: 斗六舊城
+    anchors: [斗南, 石龜, 梅林, 林內, 九芎]
+    aliases: [{name: "雲林縣"}, {name: "斗六郡"}]
+  - id: taiwan.yunlin-foothills
+    name: 古坑與梅山淺山
+    zhou: 雲林與嘉義
+    seat: 古坑
+    anchors: [荷苞, 華山, 梅山, 樟湖, 草嶺, 坪頂, 湖本]
+    aliases: [{name: "雲林縣"}, {name: "斗六郡"}, {name: "嘉義郡", note: "梅山一帶"}]
+  - id: taiwan.chiayi-coast
+    name: 布袋與東石海岸
+    zhou: 雲林與嘉義
+    seat: 布袋
+    anchors: [東石, 好美里, 魍港地望, 過溝, 塭港, 朴子, 新塭]
+    aliases: [{name: "諸羅縣"}, {name: "嘉義縣"}, {name: "東石郡"}]
+  - id: taiwan.chiayi
+    name: 嘉義平原
+    zhou: 雲林與嘉義
+    seat: 嘉義舊城
+    anchors: [民雄, 水上, 太保, 朴子溪上埤, 鹿草, 後壁, 菁寮]
+    aliases: [{name: "諸羅縣", note: "1684 年設"}, {name: "嘉義縣", note: "1787 年改名"}, {name: "臺南州嘉義市"}]
+  - id: taiwan.chiayi-foothills
+    name: 嘉義淺山
+    zhou: 雲林與嘉義
+    seat: 番路
+    anchors: [中埔, 竹崎, 大埔美, 仁義潭東岸, 觸口, 中崙]
+    aliases: [{name: "嘉義縣"}, {name: "嘉義郡"}]
+  - id: taiwan.alishan
+    name: 阿里山山地
+    zhou: 雲林與嘉義
+    seat: 阿里山沼平
+    anchors: [奮起湖, 瑞里, 達邦, 里佳, 茶山, 來吉, 山美]
+    frontier: true
+    aliases: [{name: "嘉義郡蕃地", note: "日本統治時期制度用語"}]
+  # 臺南平原
+  - id: taiwan.dayuan
+    name: 大員沙洲（安平）
+    zhou: 臺南平原
+    seat: 安平古堡
+    anchors: [億載金城, 安平港南岸, 漁光島中段, 安平港北岸]
+    aliases: [{name: "承天府", note: "鄭氏時期"}, {name: "臺灣府臺灣縣"}, {name: "臺南州臺南市"}]
+  - id: taiwan.taijiang
+    name: 鹿耳門與臺江沿岸
+    zhou: 臺南平原
+    seat: 鹿耳門溪北岸
+    anchors: [土城正統鹿耳門聖母廟, 四草砲臺, 青草崙, 海尾寮, 四草大眾廟, 北線尾地望, 顯宮里, 城西里]
+    aliases: [{name: "臺灣縣", note: "安南一帶海埔地"}, {name: "臺南州北門郡安順庄"}]
+  - id: taiwan.chihkan
+    name: 赤崁與臺南台地
+    zhou: 臺南平原
+    seat: 赤崁樓
+    anchors: [臺南孔廟, 開元寺, 鯤鯓, 竹溪寺, 大林, 大同路南段, 水交社]
+    aliases: [{name: "承天府", note: "鄭氏時期"}, {name: "臺灣府", note: "1684 年設"}, {name: "臺南州臺南市"}]
+  - id: taiwan.xinkang
+    name: 新港平原（新市）
+    zhou: 臺南平原
+    seat: 新市舊街
+    anchors: [南科新港堂, 大社, 潭頂, 大營, 烏竹里]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "新化郡新市庄"}]
+  - id: taiwan.baccluan
+    name: 目加溜灣平原（善化）
+    zhou: 臺南平原
+    seat: 善化慶安宮
+    anchors: [胡厝寮, 什乃, 蘇厝, 茄拔, 小新營]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "新化郡善化街"}]
+  - id: taiwan.madou
+    name: 麻豆平原
+    zhou: 臺南平原
+    seat: 麻豆代天府
+    anchors: [麻豆老街, 麻豆水堀頭, 總爺糖廠, 下營, 茅港尾, 官田, 渡頭]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "曾文郡"}]
+  - id: taiwan.soulang
+    name: 蕭壠平原（佳里）
+    zhou: 臺南平原
+    seat: 佳里金唐殿
+    anchors: [營頂, 西港, 番子寮, 佳里興, 漚汪, 七股聚落, 竹橋, 七股鹽山, 將軍漁港]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "北門郡", note: "佳里等地"}]
+  - id: taiwan.daofeng
+    name: 倒風內海沿岸（學甲與北門）
+    zhou: 臺南平原
+    seat: 學甲慈濟宮
+    anchors: [北門, 井仔腳, 將軍溪北岸, 中洲, 渡仔頭, 雙春]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "北門郡"}]
+  - id: taiwan.yenshui
+    name: 鹽水與新營平原
+    zhou: 臺南平原
+    seat: 鹽水八角樓
+    anchors: [新營, 鐵線橋, 柳營, 南港里, 義竹]
+    aliases: [{name: "諸羅縣", note: "清代早期"}, {name: "鹽水港廳", note: "1901 年設"}, {name: "新營郡"}]
+  - id: taiwan.tainan-foothills
+    name: 臺南北側淺山
+    zhou: 臺南平原
+    seat: 白河
+    anchors: [林初埤, 關子嶺, 東山, 六甲, 烏山頭水庫壩址, 大內頭社, 東原, 楠西, 曾文水庫壩址]
+    aliases: [{name: "嘉義縣", note: "清代後期，部分"}, {name: "新營郡"}, {name: "曾文郡", note: "大內一帶"}]
+  - id: taiwan.tainan-s-foothills
+    name: 臺南南側淺山
+    zhou: 臺南平原
+    seat: 新化老街
+    anchors: [龍崎, 關廟, 左鎮, 南化, 玉井, 草山月世界, 虎頭埤]
+    aliases: [{name: "新化里", note: "清代"}, {name: "新化郡"}]
+  - id: taiwan.tainan-s-plain
+    name: 永康與仁德平原
+    zhou: 臺南平原
+    seat: 永康
+    anchors: [鹽行, 仁德, 保安, 二層行, 歸仁, 大灣, 太子廟, 湖內大湖]
+    aliases: [{name: "臺灣縣", note: "清代"}, {name: "新豐郡"}]
+  # 高屏
+  - id: taiwan.gangshan
+    name: 高雄北側沿海平原
+    zhou: 高屏
+    seat: 岡山
+    anchors: [路竹, 阿蓮, 橋頭, 楠梓, 燕巢西側, 仁武, 茄萣, 興達港北岸, 永安, 彌陀, 梓官, 蚵仔寮, 援中港]
+    aliases: [{name: "鳳山縣"}, {name: "岡山郡"}, {name: "鳳山縣"}, {name: "岡山郡"}]
+  - id: taiwan.kaohsiung
+    name: 高雄港與鳳山平原
+    zhou: 高屏
+    seat: 旗津天后宮
+    anchors: [打狗英國領事館園區, 左營舊城, 鳳山, 苓雅寮, 小港, 前鎮, 林園海墘, 大寮, 鳳鼻頭遺址]
+    aliases: [{name: "鳳山縣", note: "1684 年設"}, {name: "高雄州高雄市"}, {name: "鳳山郡"}]
+  - id: taiwan.kaohsiung-foothills
+    name: 高雄淺山
+    zhou: 高屏
+    seat: 田寮月世界
+    anchors: [古亭坑, 大社觀音山, 大樹, 旗山, 美濃, 內門, 佛光山, 手巾寮, 杉林月眉, 甲仙, 六龜老街]
+    aliases: [{name: "鳳山縣"}, {name: "蕃薯寮廳"}, {name: "旗山郡"}]
+  - id: taiwan.pingtung-n
+    name: 屏東平原北段
+    zhou: 高屏
+    seat: 屏東舊城
+    anchors: [九如, 里港, 鹽埔, 長治, 麟洛, 內埔, 萬丹, 載興]
+    aliases: [{name: "鳳山縣", note: "清代早期"}, {name: "阿猴廳", note: "1901 年設"}, {name: "高雄州屏東市"}]
+  - id: taiwan.pingtung-s
+    name: 屏東平原南段
+    zhou: 高屏
+    seat: 潮州
+    anchors: [竹田, 萬巒, 南州, 新埤, 佳冬, 枋寮, 新開]
+    aliases: [{name: "鳳山縣", note: "清代早期"}, {name: "潮州郡"}]
+  - id: taiwan.donggang
+    name: 東港與林邊海岸
+    zhou: 高屏
+    seat: 東港
+    anchors: [大鵬灣崎峰, 林邊, 塭豐, 新園鹽埔, 烏龍]
+    aliases: [{name: "鳳山縣"}, {name: "東港郡"}]
+  - id: taiwan.pingtung-foothills
+    name: 屏東淺山
+    zhou: 高屏
+    seat: 三地門
+    anchors: [高樹, 沿山公路口社, 瑪家, 水門, 泰武吾拉魯滋, 來義, 丹林, 春日, 力里, 大津, 新威]
+    aliases: [{name: "鳳山縣", note: "清代，部分山麓"}, {name: "屏東郡與潮州郡山側"}]
+  - id: taiwan.liuqiu
+    name: 小琉球
+    zhou: 高屏
+    seat: 白沙尾漁港
+    anchors: [山豬溝, 大福]
+    frontier: true
+    aliases: [{name: "鳳山縣"}, {name: "東港郡琉球庄"}]
+  # 恆春半島
+  - id: taiwan.fangshan
+    name: 枋山海岸與河谷
+    zhou: 恆春半島
+    seat: 枋山
+    anchors: [加祿, 枋山溪山腳, 楓港, 獅子, 枋野]
+    aliases: [{name: "恆春縣", note: "清末，楓港一帶"}, {name: "恆春郡", note: "南段"}]
+  - id: taiwan.hengchun
+    name: 恆春谷地與南端海岸
+    zhou: 恆春半島
+    seat: 恆春古城
+    anchors: [車城, 保力, 後灣, 海口, 山海, 南灣, 鵝鑾鼻, 墾丁, 龍磐草原]
+    aliases: [{name: "恆春縣", note: "1875 年設"}, {name: "恆春郡"}]
+  - id: taiwan.mudan
+    name: 牡丹與滿州淺山
+    zhou: 恆春半島
+    seat: 牡丹
+    anchors: [石門古戰場, 四重溪, 滿州, 旭海, 九棚, 高士, 港口, 大梅山, 出風鼻]
+    aliases: [{name: "恆春縣"}, {name: "恆春郡", note: "滿州與蕃地，當時制度用語"}]
+  # 花蓮與臺東
+  - id: taiwan.suhua
+    name: 蘇花海岸
+    zhou: 花蓮與臺東
+    seat: 南澳
+    anchors: [武塔, 和平, 和仁, 清水斷崖匯德步道, 崇德, 南澳北溪口, 澳花]
+    aliases: [{name: "蘇澳郡蕃地", note: "北段，日本統治時期制度用語"}, {name: "花蓮港廳", note: "南段"}]
+  - id: taiwan.hualien
+    name: 花蓮平原
+    zhou: 花蓮與臺東
+    seat: 花蓮舊街
+    anchors: [北埔, 新城, 七星潭, 加灣, 康樂, 新城順安, 大漢技術學院, 草林, 北三棧南側, 北三棧溪口南側, 三棧河岸, 北三棧北側, 吉安, 壽豐, 志學, 花蓮溪口北岸, 月眉]
+    aliases: [{name: "臺東直隸州", note: "清末"}, {name: "花蓮港廳", note: "1909 年設"}, {name: "花蓮港市"}]
+  - id: taiwan.hualien-foothills
+    name: 花蓮西側淺山
+    zhou: 花蓮與臺東
+    seat: 銅門
+    anchors: [砂婆礑, 水源, 文蘭, 池南, 溪口山腳, 秀林山腳, 佳民, 西林, 見晴]
+    aliases: [{name: "花蓮郡"}, {name: "花蓮港廳秀林一帶"}]
+  - id: taiwan.fenglin
+    name: 花東縱谷北段
+    zhou: 花蓮與臺東
+    seat: 鳳林
+    anchors: [萬榮, 光復, 大富, 大興, 瑞北, 林田山口, 富田, 瑞穗]
+    aliases: [{name: "臺東直隸州", note: "清末"}, {name: "花蓮港廳鳳林郡"}]
+  - id: taiwan.yuli
+    name: 花東縱谷中段
+    zhou: 花蓮與臺東
+    seat: 玉里
+    anchors: [三民, 東里, 富里, 東竹, 樂合, 長良, 瑞穗舞鶴]
+    aliases: [{name: "臺東直隸州", note: "清末"}, {name: "花蓮港廳玉里郡"}]
+  - id: taiwan.hualien-valley-foothills
+    name: 花蓮縱谷西側淺山
+    zhou: 花蓮與臺東
+    seat: 卓溪
+    anchors: [南安, 古風, 崙山, 紅葉, 萬榮明利, 馬遠, 丹大林道東側山腳, 加蜜山東麓]
+    aliases: [{name: "鳳林郡與玉里郡山側"}]
+  - id: taiwan.beinan
+    name: 卑南平原與臺東海岸
+    zhou: 花蓮與臺東
+    seat: 卑南遺址
+    anchors: [臺東舊站, 寶桑, 加路蘭, 富岡, 知本, 太麻里, 華源, 初鹿牧場口, 利嘉]
+    aliases: [{name: "卑南廳", note: "1875 年設"}, {name: "臺東直隸州", note: "1887 年改制"}, {name: "臺東廳臺東街"}]
+  - id: taiwan.taitung-valley
+    name: 花東縱谷南段
+    zhou: 花蓮與臺東
+    seat: 關山
+    anchors: [池上, 鹿野, 瑞源, 瑞豐, 關山月眉, 德高, 德高橋東, 萬安, 親水公園, 武陵, 龍田, 大坡池]
+    aliases: [{name: "臺東直隸州", note: "清末"}, {name: "臺東廳關山郡"}]
+  - id: taiwan.taitung-foothills
+    name: 臺東縱谷西側淺山
+    zhou: 花蓮與臺東
+    seat: 延平桃源
+    anchors: [延平紅葉, 大埔, 海端, 初來, 知本溫泉, 建和山側, 卡地布山側, 美和山側, 太麻里金針山東側, 大王山側, 太平, 賓朗, 利嘉林道口, 嘉蘭, 金峰新興, 金峰賓茂, 介達]
+    aliases: [{name: "臺東廳", note: "卑南、關山郡的山側"}]
+  - id: taiwan.east-coast-n
+    name: 花蓮海岸與海岸山脈
+    zhou: 花蓮與臺東
+    seat: 磯崎
+    anchors: [鹽寮, 蕃薯寮, 牛山呼庭入口, 石梯坪, 大港口, 月眉山, 八里灣山, 水璉, 奇美, 豐濱]
+    aliases: [{name: "臺東直隸州", note: "清末"}, {name: "花蓮港廳豐濱一帶"}]
+  - id: taiwan.east-coast-s
+    name: 臺東海岸與海岸山脈
+    zhou: 花蓮與臺東
+    seat: 成功
+    anchors: [長濱, 八仙洞, 都蘭山, 都蘭, 東河, 泰源, 成廣澳, 新港山, 大港口山側, 石雨傘北側, 猴子山, 花東縣界北側港口, 小馬]
+    aliases: [{name: "臺東廳", note: "1909 年分廳後"}, {name: "臺東廳新港郡"}]
+  - id: taiwan.dawu-coast
+    name: 大武與達仁海岸
+    zhou: 花蓮與臺東
+    seat: 大武
+    anchors: [尚武, 南田, 安朔, 大鳥, 多良, 大溪, 金崙溪口]
+    aliases: [{name: "恆春縣", note: "清末，部分南段"}, {name: "臺東廳臺東郡", note: "大武一帶"}]
+  - id: taiwan.ludao
+    name: 綠島
+    zhou: 花蓮與臺東
+    seat: 南寮
+    anchors: [綠島燈塔, 大白沙, 火燒山]
+    frontier: true
+    aliases: [{name: "臺東廳火燒島"}, {name: "綠島鄉", note: "1949 年改名"}]
+  - id: taiwan.lanyu
+    name: 蘭嶼
+    zhou: 花蓮與臺東
+    seat: 椰油
+    anchors: [紅頭, 朗島, 東清, 小蘭嶼]
+    frontier: true
+    aliases: [{name: "臺東廳紅頭嶼"}, {name: "蘭嶼鄉", note: "1947 年改名"}]
+  # 中央山地
+  - id: taiwan.north-ridges
+    name: 北部雪山山脈
+    zhou: 中央山地
+    seat: 拉拉山
+    anchors: [插天山, 巴博庫魯山, 棲蘭神木園, 南勢溪上游, 松羅湖, 巴福越嶺鞍部, 阿玉山, 粗坑山, 牛鬥山, 大同松羅村山側, 羅馬縱走馬武佐野郡山]
+    frontier: true
+    aliases: [{name: "大溪郡蕃地"}, {name: "文山郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.xueshan
+    name: 雪山與大霸尖山
+    zhou: 中央山地
+    seat: 雪山主峰
+    anchors: [大霸尖山, 品田山, 樂山, 大雪山, 小雪山, 桃山, 司界蘭溪上游, 雪山隧道以南之雪白山, 松茂, 白姑大山北稜]
+    frontier: true
+    aliases: [{name: "東勢郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.nanhu
+    name: 南湖大山與太魯閣山地
+    zhou: 中央山地
+    seat: 南湖大山
+    anchors: [中央尖山, 審馬陣山, 多加屯山, 南山村山側, 梨山, 武陵農場, 福壽山農場, 大禹嶺, 天祥, 立霧溪谷錐麓, 和平南溪中段, 羅葉尾山]
+    frontier: true
+    aliases: [{name: "臺中州東勢郡蕃地"}, {name: "花蓮郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.hehuan
+    name: 合歡山與霧社山地
+    zhou: 中央山地
+    seat: 合歡山主峰
+    anchors: [奇萊北峰, 奇萊主峰, 能高主峰, 霧社, 清境, 廬山溫泉, 翠峰, 萬大水庫, 奧萬大, 眉溪口, 天池山莊, 初音山西稜, 磐石山, 白姑大山, 惠蓀林場]
+    frontier: true
+    aliases: [{name: "能高郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.yushan
+    name: 玉山與八通關山地
+    zhou: 中央山地
+    seat: 玉山主峰
+    anchors: [八通關草原, 東埔, 郡大山, 西巒大山, 塔塔加, 東埔山, 草坪頭, 望鄉, 信義羅娜, 東埔蚋溪上游, 溪頭, 杉林溪]
+    frontier: true
+    aliases: [{name: "新高郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.danda
+    name: 丹大與中央山地中段
+    zhou: 中央山地
+    seat: 丹大山
+    anchors: [白石山, 安東軍山, 七彩湖, 六順山, 無雙山, 秀姑巒山, 大水窟山, 太平溪上游, 馬博拉斯山, 大分, 大石公山, 丹大溪西段]
+    frontier: true
+    aliases: [{name: "能高郡、新高郡與玉里郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.nanbu
+    name: 南部中央山地
+    zhou: 中央山地
+    seat: 關山
+    anchors: [向陽山, 三叉山, 塔關山, 庫哈諾辛山, 梅山, 藤枝, 寶來, 小關山, 海諾南山, 向陽國家森林遊樂區, 石山, 拉庫音溪山屋, 嘉明湖東稜, 雲水山, 南玉山, 出雲山, 茂林多納]
+    frontier: true
+    aliases: [{name: "旗山郡與關山郡蕃地", note: "日本統治時期制度用語"}]
+  - id: taiwan.dawu-mtn
+    name: 北大武山與南段山地
+    zhou: 中央山地
+    seat: 北大武山
+    anchors: [南大武山, 日湯真山, 霧頭山, 知本主山, 井步山, 茶茶牙賴山, 大武溪上游, 太麻里溪上游, 浸水營古道鞍部, 姑子崙山, 女仍山, 巴塱衛山, 大漢山, 古華林道山側, 北太麻里溪上游, 衣丁山, 三和溪上游]
+    frontier: true
+    aliases: [{name: "潮州郡與臺東郡蕃地", note: "日本統治時期制度用語"}]
+  # 澎湖
+  - id: taiwan.penghu
+    name: 澎湖本島與北群島
+    zhou: 澎湖
+    seat: 馬公
+    anchors: [白沙, 西嶼, 吉貝, 湖西, 湖西東石, 林投, 風櫃, 目斗嶼, 員貝, 鳥嶼, 大倉, 桶盤, 虎井]
+    frontier: true
+    aliases: [{name: "澎湖巡檢司", note: "元、明時期"}, {name: "澎湖廳", note: "清代"}, {name: "澎湖廳", note: "日本統治時期"}]
+  - id: taiwan.penghu-s
+    name: 澎湖南群島
+    zhou: 澎湖
+    seat: 望安聚落
+    anchors: [七美, 將軍澳嶼, 東吉嶼, 西吉嶼, 東嶼坪, 西嶼坪, 花嶼, 鋤頭嶼]
+    frontier: true
+    aliases: [{name: "澎湖廳", note: "清代"}, {name: "澎湖廳望安庄", note: "日本統治時期"}]
+  # 金門與馬祖
+  - id: taiwan.kinmen
+    name: 金門與烈嶼
+    zhou: 金門與馬祖
+    seat: 金城莒光樓
+    anchors: [金湖, 金沙, 古寧頭, 烈嶼, 田埔, 大膽島, 料羅灣岸, 后嶼]
+    frontier: true
+    aliases: [{name: "同安縣", note: "清代"}, {name: "金門縣", note: "1915 年設"}]
+  - id: taiwan.matsu
+    name: 馬祖群島
+    zhou: 金門與馬祖
+    seat: 南竿
+    anchors: [北竿, 東引, 西引, 東莒, 西莒, 高登, 亮島, 大坵]
+    frontier: true
+    aliases: [{name: "連江縣", note: "南北竿"}, {name: "長樂縣", note: "舊稱白犬，莒光一帶"}, {name: "羅源縣", note: "舊稱東湧，東引一帶"}]
