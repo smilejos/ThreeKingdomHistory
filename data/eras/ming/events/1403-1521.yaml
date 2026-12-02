@@ -1,6 +1,9 @@
 events:
   - id: cn.1405-zheng-he-first
-    type: migration
+    type: journey
+    topics: ["power", "tech"]
+    people: ["鄭和", "王景弘", "遠航船員"]
+    evidence: ["record", "inscription"]
     title: "鄭和第一次下西洋"
     start: "1405-06"
     end: "1407-09"
@@ -9,10 +12,10 @@ events:
     sides:
       - {polity: cn.ming, leaders: ["鄭和", "王景弘"]}
     kid: "鄭和帶船隊從中國海岸出發，穿過南海，最遠到印度西南的古里。他們到各港口和當地人往來。"
-    detail: "航海碑記永樂三年奉使。兩段航線串接可確認的港口，遠洋段只畫通行水道概要。"
+    detail: "六月是朝廷遣使月份，九月是返朝月份。以劉家港標船隊集結區，航線為南海到印度的主要節點示意。"
     routes:
-      - {polity: cn.ming, kind: naval, path: [cn.liujia-port-ming, cn.changle-ming, cn.champa-port-ming, cn.malacca-ming]}
-      - {polity: cn.ming, kind: naval, path: [cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
+      - {polity: cn.ming, kind: journey, path: [cn.liujia-port-ming, [121.90, 31.28], [122.40, 29.65], cn.changle-ming, cn.champa-port-ming, cn.malacca-ming]}
+      - {polity: cn.ming, kind: journey, path: [cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
     sources: ["明史·卷6", "明史·卷304", "婁東劉家港天妃宮石刻通番事蹟記"]
     status: draft
 
@@ -32,6 +35,9 @@ events:
 
   - id: cn.1406-builds-beijing
     type: politics
+    topics: ["power", "tech"]
+    people: ["朱棣", "營建官員"]
+    evidence: ["record"]
     title: "明廷下令營建北京宮殿"
     start: "1406-閏07"
     place: cn.beijing-ming
@@ -39,6 +45,7 @@ events:
     sides:
       - {polity: cn.ming, leaders: ["朱棣"]}
     kid: "朱棣下令營建北京宮殿。工程需要從多地運來木材和磚石。"
+    detail: "《明史·成祖紀》記永樂四年閏七月下詔，次年起營北京宮殿；大規模宮城施工另見永樂十五年以後的記載。"
     sources: ["明史·卷6", "明史·卷40"]
     status: draft
 
@@ -77,14 +84,18 @@ events:
 
   - id: cn.1407-yongle-encyclopedia
     type: politics
-    title: "《永樂大典》完成"
+    topics: ["power", "thought-arts"]
+    people: ["解縉", "姚廣孝", "朱棣"]
+    evidence: ["record", "inscription"]
+    title: "《永樂大典》定稿進呈"
     start: "1407-11"
     place: cn.yingtian-ming
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.ming, leaders: ["解縉", "姚廣孝"]}
     kid: "解縉、姚廣孝等人把許多書的內容分條整理，編成一部很大的書，叫《永樂大典》。"
-    sources: ["明史·卷6", "明史·卷147", "永樂大典·序"]
+    detail: "《明史·成祖紀》記永樂五年十一月書成，賜今名；國立故宮博物院以永樂六年為全書竣工年。此卡標定稿進呈，南京文淵閣是編纂所在。傳世原件多為嘉靖朝重錄的副本。"
+    sources: ["明史·卷6", "明史·卷147", "永樂大典·序", "國立故宮博物院·《永樂大典》存一百十五卷"]
     status: draft
 
   - id: cn.1409-nurgan-office
@@ -120,6 +131,9 @@ events:
 
   - id: cn.1411-huitong-canal
     type: politics
+    topics: ["power", "tech"]
+    people: ["宋禮", "白英", "治河工匠"]
+    evidence: ["record"]
     title: "宋禮疏通會通河"
     start: "1411-02"
     place: cn.dongping-ming
@@ -144,29 +158,38 @@ events:
 
   - id: cn.1413-yongning-stele
     type: politics
+    topics: ["power", "thought-arts"]
+    people: ["亦失哈", "立碑工匠"]
+    evidence: ["inscription"]
     title: "亦失哈在特林立碑"
     start: "1413-09"
     place: cn.nurgan-yongning
     importance: 3
     sides:
       - {polity: cn.ming, leaders: ["亦失哈"]}
-    kid: "亦失哈在特林建永寧寺，立了一塊石碑，記下船隊來這裡的經過。"
+    kid: "亦失哈在特林建永寧寺，又立石碑記下船隊的來歷。碑上除了漢字，還能看到其他文字。"
+    detail: "《永寧寺記》有漢文碑文及蒙古文、女真文等刻文，反映黑龍江下游的出使與交流。"
     sources: ["永寧寺記"]
     status: draft
 
   - id: cn.1413-zheng-he-fourth
-    type: migration
-    title: "鄭和船隊到忽魯謨斯"
-    start: "1413-11"
+    type: journey
+    topics: ["power", "tech"]
+    people: ["鄭和", "王景弘", "馬歡"]
+    evidence: ["record", "inscription"]
+    title: "鄭和船隊第四航遠至忽魯謨斯"
+    start: "~1413-11"
+    end: "1415-07"
     place: cn.changle-ming
     importance: 2
     sides:
       - {polity: cn.ming, leaders: ["鄭和"]}
     kid: "第四次出航，鄭和船隊越過印度洋，抵達波斯灣口的忽魯謨斯。"
+    detail: "長樂碑繫第四航於永樂十一年，《明太宗實錄》記永樂十三年七月返國。起月沿用原資料作準備、啟程的時間軸定位，海上各站實際抵達月份不一。"
     routes:
-      - {polity: cn.ming, kind: naval, path: [cn.changle-ming, cn.champa-port-ming, cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
-      - {polity: cn.ming, kind: naval, path: [cn.calicut-ming, [64.2, 18.8], cn.hormuz-ming]}
-    sources: ["明史·卷304", "長樂南山寺天妃靈應之記碑"]
+      - {polity: cn.ming, kind: journey, path: [cn.changle-ming, cn.champa-port-ming, cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
+      - {polity: cn.ming, kind: journey, path: [cn.calicut-ming, [64.2, 18.8], cn.hormuz-ming]}
+    sources: ["明史·卷304", "長樂南山寺天妃靈應之記碑", "明太宗實錄·永樂十三年七月"]
     status: draft
 
   - id: cn.1414-tula-oirat
@@ -200,14 +223,18 @@ events:
 
   - id: cn.1420-forbidden-city
     type: politics
-    title: "紫禁城工程大致完成"
-    start: "1420-12"
+    topics: ["power", "tech"]
+    people: ["朱棣", "北京宮城工匠"]
+    evidence: ["record", "archaeology"]
+    title: "紫禁城宮殿告成"
+    start: "1420-11"
     place: cn.beijing-ming
     importance: 2
     sides:
       - {polity: cn.ming, leaders: ["朱棣"]}
-    kid: "北京的宮殿和城牆工程大致完成，皇帝和各部官員準備在這裡辦公。"
-    sources: ["明史·卷7", "明史·卷40"]
+    kid: "北京的新宮殿蓋好了。從午門往北走，沿著一條直線可以依次到達幾座重要的大殿。"
+    detail: "《明史·成祖紀》記永樂十八年十一月北京郊廟宮殿成。明初宮殿曾多次重建，現存建築所見年代各異。"
+    sources: ["明史·卷7", "明史·卷40", "故宮博物院·紫禁城建成"]
     status: draft
 
   - id: cn.1421-capital-beijing
@@ -332,6 +359,9 @@ events:
 
   - id: cn.1430-zheng-he-seventh
     type: migration
+    topics: ["power", "tech"]
+    people: ["鄭和", "王景弘", "遠航船員"]
+    evidence: ["record", "inscription"]
     title: "明廷命鄭和第七次出航"
     start: "1430-06"
     end: "1433-07"
@@ -342,7 +372,7 @@ events:
     kid: "宣德皇帝再命鄭和等人出航。這是鄭和第七次下西洋的出使任命。"
     detail: "1430 年六月奉命，1431 年從太倉和福建一帶開船，歷時到 1433 年；年月上限以該航次返朝為準。"
     routes:
-      - {polity: cn.ming, kind: naval, path: [cn.liujia-port-ming, cn.changle-ming, cn.champa-port-ming, cn.malacca-ming]}
+      - {polity: cn.ming, kind: journey, path: [cn.liujia-port-ming, [121.90, 31.28], [122.40, 29.65], cn.changle-ming, cn.champa-port-ming, cn.malacca-ming], start: "~1431-02", end: "~1432-02", label: "第七次航行"}
     sources: ["明史·卷9", "明史·卷304", "長樂南山寺天妃靈應之記碑"]
     status: draft
 
@@ -472,7 +502,10 @@ events:
     status: draft
 
   - id: cn.1465-jingxiang-displaced
-    type: story
+    type: migration
+    topics: ["power"]
+    people: ["荊襄開墾家庭", "劉通"]
+    evidence: ["record"]
     title: "荊襄山區聚集開墾者"
     start: "1465-05"
     place: cn.yunyang-ming
@@ -615,15 +648,19 @@ events:
     status: draft
 
   - id: cn.1508-longchang
-    type: story
+    type: belief
+    topics: ["thought-arts"]
+    people: ["王守仁"]
+    evidence: ["record"]
     title: "王守仁在龍場講學"
     start: "~1508-03"
     place: cn.longchang-yangming
-    importance: 3
+    importance: 1
     sides:
       - {polity: cn.ming, leaders: ["王守仁"]}
-    kid: "王守仁在龍場講學，逐漸整理出他對學習和行動的想法，後來稱為「知行合一」。"
-    sources: ["明史·卷195"]
+    kid: "住在貴州龍場時，王守仁想了很多怎麼學、怎麼做的問題。他後來教學生，懂道理和做出來要放在一起。"
+    detail: "《年譜》繫龍場悟道於正德三年，並載其後在貴陽講知行合一。龍場活動月份未詳，原三月為約略定位；心學經多年講授逐步形成。"
+    sources: ["明史·卷195", "王文成公全書·卷33·年譜一"]
     status: draft
 
   - id: cn.1510-anhua-revolt
