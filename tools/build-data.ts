@@ -198,6 +198,8 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
       detail: meta.detail,
       referenced_places_only: meta.referenced_places_only,
       approx_until: meta.approx_until ?? parts[0].meta.approx_until,
+      // 主題寫在組合時間軸的 meta.yaml；文化事件可放在任一分段的 events/
+      topics: meta.topics,
     },
     label: `${dir}（組合）`,
     polities,
