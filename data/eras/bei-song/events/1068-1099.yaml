@@ -1,0 +1,674 @@
+events:
+  - id: "cn.1068-wang-in-capital"
+    type: "politics"
+    title: "王安石到開封任職"
+    start: "1068-04"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "王安石來到開封向神宗說明自己的治國想法，兩人談到錢糧、官吏和百姓生活。"
+    sources:
+      - "宋史·卷14"
+      - "宋史·王安石傳"
+      - "續資治通鑑長編·卷213"
+    status: "draft"
+  - id: "cn.1069-wang-reforms"
+    type: "politics"
+    title: "神宗起用王安石變法"
+    start: "1069-02"
+    place: "cn.dongjing-song"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙頊"
+          - "王安石"
+    kid: "神宗請王安石和其他官員推動新法，希望讓國庫有足夠的錢，也讓農家借錢、地方防守有新的辦法。"
+    sources:
+      - "宋史·卷14"
+      - "宋史·王安石傳"
+      - "續資治通鑑長編·熙寧二年"
+    status: "draft"
+  - id: "cn.1069-green-sprouts"
+    type: "politics"
+    title: "青苗法開始施行"
+    start: "1069-09"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "在糧食還沒收成時，農家可向官府借錢或糧，等收成後再還。各地執行不同，有些家庭也覺得負擔變重。"
+    sources:
+      - "宋史·卷14"
+      - "宋史·食貨志"
+      - "續資治通鑑長編·熙寧二年"
+    status: "draft"
+  - id: "cn.1070-bao-jia"
+    type: "politics"
+    title: "宋把鄉里編成保甲"
+    start: "1070-12"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "官府把鄰近的住家編成小組，讓住戶輪流巡邏。後來一些保甲還練習使用器械和防守。"
+    detail: "熙寧三年頒定畿縣保甲條制，月份在後續覆核中與行法奏議分開。"
+    sources:
+      - "宋史·卷14"
+      - "宋史·兵志·保甲"
+    status: "draft"
+  - id: "cn.1071-exams-reformed"
+    type: "politics"
+    title: "科舉改考經義和策論"
+    start: "1071-02"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "北宋改了進士考試的科目。考生要說明經書的意思，也要寫出自己怎麼處理實際問題。"
+    sources:
+      - "宋史·卷14"
+      - "宋史·選舉志"
+    status: "draft"
+  - id: "cn.1071-su-hangzhou"
+    type: "politics"
+    title: "蘇軾到杭州任官"
+    start: "1071-11"
+    place: "cn.qiantang-sui"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾從開封到杭州，當通判，和地方官一起管理城裡的事。他也把西湖景色寫進詩裡。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇軾·初到杭州寄子由二絕"
+    status: "draft"
+  - id: "cn.1072-wang-shao-wusheng"
+    type: "battle"
+    title: "王韶取得武勝，設熙州"
+    start: "1072-08"
+    place: "cn.wusheng"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王韶"
+      - polity: "cn.lanzhou-local"
+    winner: "cn.song"
+    kid: "王韶沿著山谷向西進兵，拿下武勝，把它改成熙州。宋開始在洮河與黃河上游增設城寨。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.qinzhou-song"
+          - "cn.tongyuan-gong"
+          - "cn.wusheng"
+    sources:
+      - "宋史·卷15"
+      - "宋史·王韶傳"
+      - "續資治通鑑長編·熙寧五年"
+    status: "draft"
+  - id: "cn.1073-xihai-opening"
+    type: "battle"
+    title: "熙河開邊，宋進河州"
+    start: "1073-07"
+    end: "1073-09"
+    place: "cn.hezhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王韶"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "董氈"
+      - polity: "cn.lanzhou-local"
+        leaders:
+          - "木征"
+    winner: "cn.song"
+    kid: "王韶進兵河州一帶，宋的防線向西延伸。當地各部有的交戰，有的向宋交出城寨。"
+    detail: "《地理志》說最初把洮州列入熙河路，當時還沒取得州治，本初稿不在此月轉洮州。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.wusheng"
+          - "cn.taohe-ford-song"
+          - "cn.hezhou-song"
+    sources:
+      - "宋史·卷15"
+      - "宋史·卷87"
+      - "宋史·王韶傳"
+    status: "draft"
+  - id: "cn.1074-wang-first-resigns"
+    type: "politics"
+    title: "王安石第一次離開宰相職位"
+    start: "1074-04"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "遇到旱災和新法爭論，王安石離開開封到江寧任官。朝廷仍繼續推行一些新法。"
+    sources:
+      - "宋史·卷15"
+      - "宋史·王安石傳"
+    status: "draft"
+  - id: "cn.1074-muzheng-surrenders"
+    type: "surrender"
+    title: "木征向宋交出據點"
+    start: "1074-05"
+    place: "cn.hezhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王韶"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "董氈"
+      - polity: "cn.lanzhou-local"
+        leaders:
+          - "木征"
+    kid: "木征在河州附近抵抗宋軍，後來歸附宋朝。宋在河州一帶繼續設官和布置守軍。"
+    sources:
+      - "宋史·卷15"
+      - "宋史·王韶傳"
+    status: "draft"
+  - id: "cn.1075-wang-returns"
+    type: "politics"
+    title: "王安石回朝主政"
+    start: "1075-02"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+          - "趙頊"
+    kid: "宋神宗又召王安石回開封。王安石回到朝廷，繼續推行新法。"
+    sources:
+      - "宋史·卷15"
+      - "宋史·王安石傳"
+    status: "draft"
+  - id: "cn.1075-dai-viet-yongzhou"
+    type: "siege"
+    title: "大越軍攻欽、廉與邕州"
+    start: "1075-11"
+    end: "1076-01"
+    place: "cn.yongzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李常傑"
+          - "宗亶"
+      - polity: "cn.song"
+        leaders:
+          - "蘇緘"
+    winner: "cn.dai-viet"
+    kid: "大越分兩路進兵，一路走海岸，另一路經山口。欽州、廉州先失守，宋將蘇緘守的邕州最後也被攻下。"
+    detail: "宋史熙寧八年十一月記欽、廉受攻，九年正月邕州失守。"
+    routes:
+      - polity: "cn.dai-viet"
+        kind: "march"
+        path:
+          - "cn.songping"
+          - "cn.zhinanguan-song"
+          - "cn.yongzhou-song"
+      - polity: "cn.dai-viet"
+        kind: "naval"
+        path:
+          - "cn.songping"
+          - "cn.lianzhou-song"
+          - "cn.qinzhou-guangnan"
+    sources:
+      - "宋史·卷15"
+      - "宋史·蘇緘傳"
+      - "大越史記全書·本紀卷3"
+    status: "draft"
+  - id: "cn.1076-wang-retirement"
+    type: "politics"
+    title: "王安石離開開封"
+    start: "1076-10"
+    place: "cn.xuanwu-lake-jinling"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安石"
+    kid: "王安石第二次辭去宰相職位，到江寧生活。新法由留在開封的官員繼續處理。"
+    sources:
+      - "宋史·卷15"
+      - "宋史·王安石傳"
+    status: "draft"
+  - id: "cn.1076-song-viet-counterattack"
+    type: "battle"
+    title: "宋越兩軍在如月江相持"
+    start: "1076-12"
+    end: "1077-02"
+    place: "cn.borsh-quyet"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "郭逵"
+          - "趙卨"
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李常傑"
+    kid: "宋軍進到交趾北部，大越軍守住如月江一帶。兩方都受了損失，最後談和，宋軍撤回邊境。"
+    detail: "如月江為今梂江一段。北江格代表沿線拉鋸地帶，昇龍沒有失守。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yongzhou-song"
+          - "cn.zhinanguan-song"
+          - "cn.ning-chi-lang"
+          - "cn.borsh-quyet"
+      - polity: "cn.dai-viet"
+        kind: "march"
+        path:
+          - "cn.songping"
+          - "cn.borsh-quyet"
+    sources:
+      - "宋史·卷15"
+      - "宋史·交阯傳"
+      - "大越史記全書·本紀卷3"
+    status: "draft"
+  - id: "cn.1077-song-viet-exchange"
+    type: "alliance"
+    title: "宋與大越交換俘虜和州地"
+    start: "1077-10"
+    place: "cn.yongzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙頊"
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李乾德"
+    kid: "大越遣還先前帶走的宋民，宋把順州交回。兩邊後來又派人談邊界。"
+    sources:
+      - "宋史·卷15"
+      - "宋史·交阯傳"
+    status: "draft"
+  - id: "cn.1079-su-poetry-trial"
+    type: "politics"
+    title: "蘇軾因詩文被問罪"
+    start: "1079-07"
+    end: "1079-12"
+    place: "cn.wutai-bianjing"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "有人把蘇軾的詩文拿去告他，御史臺因此審問他。他出獄後被派到黃州，無法照常辦理政務。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "宋史·卷16"
+      - "續資治通鑑長編·元豐二年"
+    status: "draft"
+  - id: "cn.1080-su-huangzhou"
+    type: "migration"
+    title: "蘇軾到黃州"
+    start: "1080-02"
+    place: "cn.yunhe-huangzhou"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾到長江邊的黃州後，在城東的坡地耕種，也寫文章和詩詞。後來大家常稱他「蘇東坡」。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇軾·東坡八首序"
+    status: "draft"
+  - id: "cn.1080-yuanfeng-agencies"
+    type: "politics"
+    title: "神宗調整中央官署"
+    start: "1080-09"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙頊"
+    kid: "神宗重新安排中央各官署的工作，讓掌管錢糧、任用官員和辦理法律的官員各有較明確的職責。"
+    sources:
+      - "宋史·卷16"
+      - "宋史·職官志"
+    status: "draft"
+  - id: "cn.1081-five-roads-to-xia"
+    type: "battle"
+    title: "宋五路出兵，未能攻下靈州"
+    start: "1081-07"
+    end: "1081-11"
+    place: "cn.lingwu-city"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "李憲"
+          - "種諤"
+          - "高遵裕"
+      - polity: "cn.dingnan"
+        leaders:
+          - "李秉常"
+    kid: "宋分幾路攻西夏，有的攻到靈州附近。部隊補給不夠，也沒能及時會合，最後撤兵。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yanzhou-song"
+          - "cn.mezhi"
+          - "cn.yongle-hengshan"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhenrong"
+          - "cn.shimen-pass"
+          - "cn.tian-du"
+          - "cn.lingwu-city"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.wusheng"
+          - "cn.lanquan-song"
+          - "cn.lingwu-city"
+    sources:
+      - "宋史·卷16"
+      - "宋史·夏國傳"
+      - "宋史·種諤傳"
+    status: "draft"
+  - id: "cn.1082-su-red-cliff"
+    type: "story"
+    title: "蘇軾在黃州寫《赤壁賦》"
+    start: "1082-07"
+    place: "cn.yunhe-huangzhou"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾和朋友在黃州乘船遊江。他把月光、江水和朋友的對話寫進《赤壁賦》。"
+    detail: "取賦中壬戌年秋七月既望。黃州赤壁是蘇軾出遊地。"
+    sources:
+      - "蘇軾·前赤壁賦"
+      - "宋史·蘇軾傳"
+    status: "draft"
+  - id: "cn.1082-yongle-battle"
+    type: "siege"
+    title: "永樂城失守"
+    start: "1082-09"
+    place: "cn.yongle-hengshan"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李秉常"
+      - polity: "cn.song"
+        leaders:
+          - "徐禧"
+          - "沈括"
+          - "种諤"
+    winner: "cn.dingnan"
+    kid: "宋在橫山旁新築永樂城。西夏軍圍城，守軍缺水、援軍也沒趕到，永樂城最後失守。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.xiazhou-song"
+          - "cn.yongle-hengshan"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yanzhou-song"
+          - "cn.song-gewu"
+          - "cn.yongle-hengshan"
+    sources:
+      - "宋史·卷16"
+      - "宋史·徐禧傳"
+      - "宋史·夏國傳"
+      - "續資治通鑑長編·卷328"
+    status: "draft"
+  - id: "cn.1084-zizhi-tongjian"
+    type: "story"
+    title: "《資治通鑑》完成"
+    start: "1084-11"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "司馬光"
+          - "趙頊"
+    kid: "司馬光和同伴花了多年，把上千年的大事按年排好。他們把這部可以順著時間讀的史書交給皇帝。"
+    detail: "司馬光《進資治通鑑表》署元豐七年十一月，依落款繫月。"
+    sources:
+      - "宋史·司馬光傳"
+      - "司馬光·進資治通鑑表"
+      - "續資治通鑑長編·元豐七年"
+    status: "draft"
+  - id: "cn.1085-young-zhezong"
+    type: "succession"
+    title: "宋哲宗即位，高太后聽政"
+    start: "1085-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙煦"
+          - "高太皇太后"
+    kid: "神宗去世，年幼的趙煦成為皇帝。高太皇太后和大臣一起處理朝政。"
+    sources:
+      - "宋史·卷17"
+      - "宋史·宣仁聖烈高皇后傳"
+    status: "draft"
+  - id: "cn.1086-yuanyou-reversal"
+    type: "politics"
+    title: "元祐更化，朝廷調整新法"
+    start: "1086-02"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "司馬光"
+          - "高太皇太后"
+    kid: "司馬光主持政事，高太皇太后支持他改回多項舊制度。朝廷對哪一些新法值得保留還有不同意見。"
+    sources:
+      - "宋史·卷17"
+      - "宋史·司馬光傳"
+    status: "draft"
+  - id: "cn.1086-sima-guang-dies"
+    type: "death"
+    title: "司馬光去世"
+    start: "1086-09"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "司馬光"
+    kid: "司馬光去世時，《資治通鑑》已完成，朝廷也正在調整神宗時期的制度。"
+    sources:
+      - "宋史·卷17"
+      - "宋史·司馬光傳"
+    status: "draft"
+  - id: "cn.1089-su-governs-hangzhou"
+    type: "politics"
+    title: "蘇軾再到杭州"
+    start: "1089-07"
+    place: "cn.qiantang-sui"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾回到杭州主持地方政務。他請人清理西湖的淤泥，讓更多人有水可用。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇軾·乞開杭州西湖狀"
+    status: "draft"
+  - id: "cn.1090-mengxi-notes"
+    type: "story"
+    title: "沈括整理《夢溪筆談》"
+    start: "~1090-06"
+    place: "cn.mengxi-garden"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "沈括"
+    kid: "沈括在潤州的夢溪園整理一生的見聞。他寫到怎麼印書、怎麼觀星，也記下山裡發現貝殼的事情。"
+    sources:
+      - "沈括·夢溪筆談"
+      - "宋史·沈括傳"
+    status: "draft"
+  - id: "cn.1093-gao-dies"
+    type: "death"
+    title: "高太后去世，哲宗親政"
+    start: "1093-09"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "高太皇太后"
+          - "趙煦"
+    kid: "高太皇太后去世，哲宗開始自己決定朝政。朝廷逐步改回宋神宗推過的部分政策。"
+    sources:
+      - "宋史·卷17"
+      - "宋史·卷18"
+    status: "draft"
+  - id: "cn.1094-shaosheng-government"
+    type: "politics"
+    title: "章惇主政，再推行部分新法"
+    start: "1094-04"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙煦"
+          - "章惇"
+    kid: "哲宗任用章惇主持朝政，恢復一些新法。蘇軾等曾在元祐年間任官的人被調往遠地。"
+    sources:
+      - "宋史·卷18"
+      - "宋史·章惇傳"
+    status: "draft"
+  - id: "cn.1094-su-huizhou"
+    type: "migration"
+    title: "蘇軾到惠州"
+    start: "1094-10"
+    place: "cn.huizhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾離開原來的職務，到嶺南惠州居住。他在這裡寫詩，也和當地人往來。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇軾·十月二日初到惠州"
+    status: "draft"
+  - id: "cn.1097-su-danzhou"
+    type: "migration"
+    title: "蘇軾渡海到儋州"
+    start: "1097-07"
+    place: "cn.danzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "朝廷又把蘇軾調到海南。島上生活和他熟悉的地方不同，他在儋州住了三年左右。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇軾·渡海帖"
+    status: "draft"
+  - id: "cn.1098-pingxia-defense"
+    type: "siege"
+    title: "平夏城守住了"
+    start: "1098-10"
+    place: "cn.pingxia"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李乾順"
+      - polity: "cn.song"
+        leaders:
+          - "章楶"
+    winner: "cn.song"
+    kid: "西夏軍圍攻新建的平夏城，宋守軍撐住了。之後宋在這一帶增修城寨，西夏往南出兵更難。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.lingwu-city"
+          - "cn.shimen-pass"
+          - "cn.pingxia"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhenrong"
+          - "cn.pingxia"
+    sources:
+      - "宋史·卷18"
+      - "宋史·章楶傳"
+      - "宋史·卷87"
+    status: "draft"
+  - id: "cn.1099-song-takes-qingtang"
+    type: "battle"
+    title: "宋一度取得湟州與青唐"
+    start: "1099-08"
+    end: "1099-09"
+    place: "cn.qingtang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王贍"
+          - "王厚"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "瞎征"
+          - "隴拶"
+    winner: "cn.song"
+    kid: "宋軍沿湟水進到邈川和青唐，先後設湟州、鄯州。這些新設的州距離原來的宋邊界很遠。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.lanquan-song"
+          - "cn.huangzhou-huangshui"
+          - "cn.jianshui-pass-song"
+          - "cn.qingtang"
+    sources:
+      - "宋史·卷18"
+      - "宋史·卷87"
+      - "宋史·吐蕃傳"
+    status: "draft"

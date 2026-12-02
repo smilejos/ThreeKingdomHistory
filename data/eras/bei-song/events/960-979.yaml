@@ -1,0 +1,778 @@
+events:
+  - id: "cn.960-chenqiao"
+    type: "founding"
+    title: "陳橋兵變，趙匡胤建立宋朝"
+    start: "960-01"
+    place: "cn.chenqiao"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙匡胤"
+    kid: "趙匡胤帶兵走到陳橋驛，軍士擁戴他當皇帝。他回到開封，接下後周的政權，建立宋朝。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.chenqiao"
+          - "cn.dongjing-song"
+    sources:
+      - "宋史·卷1"
+      - "續資治通鑑長編·卷1"
+    status: "draft"
+  - id: "cn.960-li-yun"
+    type: "battle"
+    title: "長平交戰，李筠兵敗"
+    start: "960-05"
+    end: "960-06"
+    place: "cn.changping-ze"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "石守信"
+          - "高懷德"
+      - polity: "cn.bei-han"
+        leaders:
+          - "劉鈞"
+    winner: "cn.song"
+    kid: "後周將領李筠在潞州起兵，向北漢求援。石守信等人在長平擊敗他，宋軍接著攻下澤州。"
+    detail: "四月李筠起兵，五月長平交戰，六月澤州城破。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.huang-he-heyang"
+          - "cn.changping-ze"
+      - polity: "cn.bei-han"
+        kind: "march"
+        path:
+          - "cn.jinyang"
+          - "cn.changping-ze"
+    sources:
+      - "宋史·卷1"
+      - "續資治通鑑長編·卷1"
+    status: "draft"
+  - id: "cn.960-li-chongjin"
+    type: "siege"
+    title: "宋軍打下揚州"
+    start: "960-09"
+    end: "960-11"
+    place: "cn.yangzhou-jiangdu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "石守信"
+          - "李重進"
+    winner: "cn.song"
+    kid: "後周將領李重進在揚州起兵。趙匡胤派兵南下，十一月拿下揚州。"
+    detail: "揚州軍短期據城，版圖保留宋色。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.zhuzhou-huai"
+          - "cn.yangzhou-jiangdu"
+    sources:
+      - "宋史·卷1"
+      - "續資治通鑑長編·卷1"
+    status: "draft"
+  - id: "cn.961-li-yu"
+    type: "succession"
+    title: "李煜繼位為南唐國主"
+    start: "961-06"
+    place: "cn.xuanwu-lake-jinling"
+    importance: 2
+    sides:
+      - polity: "cn.nan-tang"
+        leaders:
+          - "李煜"
+    kid: "李璟去世後，李煜在金陵接掌南唐。他寫了不少詞，也要面對北方愈來愈強的宋朝。"
+    sources:
+      - "新五代史·南唐世家"
+      - "宋史·卷478"
+      - "續資治通鑑長編·卷2"
+    status: "draft"
+  - id: "cn.961-cup-releases-command"
+    type: "politics"
+    title: "杯酒釋兵權"
+    start: "961-07"
+    place: "cn.dongjing-song"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙匡胤"
+          - "石守信"
+          - "王審琦"
+    kid: "後來的史書說，趙匡胤請幾位大將喝酒，勸他們交出調動京城軍隊的權力。史書也記下將領換職，但對酒席細節的說法有差異。"
+    detail: "《長編》繫建隆二年七月，參考王曾《筆錄》、丁謂《談錄》與司馬光《記聞》。傳世文字對交兵權日期、席間人物及說話有異；可確定的是禁軍高層分批調整，石守信曾留都指揮使銜。"
+    sources:
+      - "續資治通鑑長編·卷2"
+      - "宋史·石守信傳"
+      - "司馬光·涑水記聞卷1"
+    status: "draft"
+  - id: "cn.962-zhou-succession"
+    type: "succession"
+    title: "周保權接掌湖南"
+    start: "962-09"
+    place: "cn.langzhou-tang"
+    importance: 3
+    sides:
+      - polity: "cn.zhou-xingfeng"
+        leaders:
+          - "周保權"
+          - "周行逢"
+    kid: "周行逢病逝，年少的周保權接掌湖南。部將張文表起兵，湖南的守軍開始互相交戰。"
+    sources:
+      - "續資治通鑑長編·卷3"
+      - "宋史·周保權傳"
+    status: "draft"
+  - id: "cn.963-song-army-south"
+    type: "politics"
+    title: "宋軍在襄陽集合"
+    start: "963-01"
+    place: "cn.xiangyang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "慕容延釗"
+          - "李處耘"
+      - polity: "cn.zhou-xingfeng"
+        leaders:
+          - "周保權"
+    kid: "湖南的周家向宋求援。宋派慕容延釗和李處耘在襄陽集兵，向長江邊的荊南進發。"
+    sources:
+      - "續資治通鑑長編·卷4"
+      - "宋史·卷1"
+    status: "draft"
+  - id: "cn.963-jingnan-surrenders"
+    type: "surrender"
+    title: "宋進江陵，荊南交出州縣"
+    start: "963-02"
+    place: "cn.jiangling"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "慕容延釗"
+          - "李處耘"
+      - polity: "cn.jingnan"
+        leaders:
+          - "高繼沖"
+    kid: "宋軍往湖南去，途中進入江陵。荊南首領高繼沖交出三州，宋取得長江中游的重要據點。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.xiangyang"
+          - "cn.xiangyang-lumeng"
+          - "cn.jiangling"
+    sources:
+      - "續資治通鑑長編·卷4"
+      - "宋史·卷1"
+    status: "draft"
+  - id: "cn.963-hunan-falls"
+    type: "battle"
+    title: "宋取得湖南"
+    start: "963-02"
+    end: "963-03"
+    place: "cn.langzhou-tang"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "慕容延釗"
+          - "李處耘"
+      - polity: "cn.zhou-xingfeng"
+        leaders:
+          - "周保權"
+    winner: "cn.song"
+    kid: "宋軍從長江進到洞庭湖一帶，先攻潭州，接著拿下岳州和朗州。湖南的周家交出了地盤。"
+    detail: "二月潭州入宋，三月破三江口、下岳州與朗州。路線取洞庭湖與沅水水道。"
+    routes:
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.jiangling"
+          - "cn.shishou-jiang"
+          - "cn.yueyang-song"
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.yueyang-song"
+          - "cn.dongting-entrance"
+          - "cn.langzhou-tang"
+    sources:
+      - "續資治通鑑長編·卷4"
+      - "宋史·卷1"
+    status: "draft"
+  - id: "cn.963-song-penal-code"
+    type: "politics"
+    title: "宋頒布《宋刑統》"
+    start: "963-03"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙匡胤"
+          - "竇儀"
+    kid: "朝廷整理過去的法律，把法院要用的條文編成《宋刑統》，再印成書頒發各地。"
+    sources:
+      - "宋史·卷1"
+      - "宋史·刑法志"
+      - "續資治通鑑長編·卷4"
+    status: "draft"
+  - id: "cn.963-chen-hongjin-governs"
+    type: "politics"
+    title: "陳洪進接掌泉州"
+    start: "963-04"
+    place: "cn.quanzhou-tang"
+    importance: 3
+    sides:
+      - polity: "cn.qingyuan"
+        leaders:
+          - "陳洪進"
+    kid: "陳洪進接掌清源軍，管著泉州和漳州。這兩州面向大海，經常有商船往來。"
+    sources:
+      - "宋史·陳洪進傳"
+      - "續資治通鑑長編·卷4"
+    status: "draft"
+  - id: "cn.964-two-roads-to-shu"
+    type: "battle"
+    title: "宋軍分兩路入蜀"
+    start: "964-11"
+    end: "965-01"
+    place: "cn.jiange"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王全斌"
+          - "劉光義"
+      - polity: "cn.hou-shu"
+        leaders:
+          - "王昭遠"
+    winner: "cn.song"
+    kid: "王全斌從秦嶺的山路向南，劉光義從長江向西。後蜀要同時守住劍門和三峽。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.fengxiang-city"
+          - "cn.sanguan"
+          - "cn.liangzhou-tong"
+          - "cn.biannong-shu"
+          - "cn.jiange"
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.jiangling"
+          - "cn.yiling"
+          - "cn.kuizhou-song"
+    sources:
+      - "續資治通鑑長編·卷5"
+      - "續資治通鑑長編·卷6"
+      - "宋史·卷2"
+    status: "draft"
+  - id: "cn.965-later-shu-surrenders"
+    type: "surrender"
+    title: "後蜀投降，成都歸宋"
+    start: "965-01"
+    place: "cn.chengdu"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王全斌"
+          - "劉光義"
+      - polity: "cn.hou-shu"
+        leaders:
+          - "孟昶"
+    kid: "宋軍越過劍門，進到成都平原。後蜀國主孟昶投降，蜀地的許多州縣歸宋。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.jiange"
+          - "cn.jianzhou-fort-song"
+          - "cn.luo-yi"
+          - "cn.chengdu"
+    sources:
+      - "續資治通鑑長編·卷6"
+      - "宋史·卷2"
+      - "新五代史·後蜀世家"
+    status: "draft"
+  - id: "cn.965-twelve-warlords"
+    type: "politics"
+    title: "交趾出現十二使君割據"
+    start: "~965-01"
+    place: "cn.co-loa"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "吳昌文"
+          - "丁部領"
+    kid: "吳昌文戰死後，交趾各地的首領各自管領軍隊。丁部領逐步把分散的勢力聯合或打敗。"
+    sources:
+      - "大越史記全書·外紀卷5"
+    status: "draft"
+  - id: "cn.965-shu-revolt-after-conquest"
+    type: "battle"
+    title: "蜀地多處再起戰事"
+    start: "965-02"
+    end: "966-02"
+    place: "cn.yunjin-guankou"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王全斌"
+          - "全師雄"
+    kid: "後蜀投降後，宋軍的處置引起不滿。原來的蜀軍推全師雄為首領，戰事在成都平原和鄰近州縣延續。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.chengdu"
+          - "cn.yunjin-guankou"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.luo-yi"
+          - "cn.puzhou-anyang"
+    sources:
+      - "宋史·卷2"
+      - "續資治通鑑長編·卷6"
+      - "宋史·王全斌傳"
+    status: "draft"
+  - id: "cn.968-dinh-founds-dai-co-viet"
+    type: "founding"
+    title: "丁部領建立大瞿越"
+    start: "~968-01"
+    place: "cn.hoalu"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "丁部領"
+    kid: "丁部領結束各地首領的爭戰，在群山包圍的華閭建立政權，稱國號大瞿越。"
+    sources:
+      - "大越史記全書·本紀卷1"
+      - "宋史·卷488"
+    status: "draft"
+  - id: "cn.968-bei-han-liu"
+    type: "succession"
+    title: "劉繼元成為北漢國主"
+    start: "968-09"
+    place: "cn.jinyang-palace"
+    importance: 3
+    sides:
+      - polity: "cn.bei-han"
+        leaders:
+          - "劉繼元"
+          - "劉繼恩"
+    kid: "北漢接連更換國君。劉繼元掌權後繼續守太原，也向遼尋求援助。"
+    sources:
+      - "宋史·卷2"
+      - "新五代史·東漢世家"
+    status: "draft"
+  - id: "cn.969-liao-jingzong"
+    type: "succession"
+    title: "遼景宗耶律賢即位"
+    start: "969-02"
+    place: "cn.liao-shangjing"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律賢"
+          - "蕭綽"
+    kid: "遼穆宗去世，耶律賢繼位。他與皇后蕭綽逐步整頓遼的朝政。"
+    sources:
+      - "遼史·卷7"
+      - "遼史·卷71"
+    status: "draft"
+  - id: "cn.969-taizu-sieges-taiyuan"
+    type: "siege"
+    title: "宋太祖圍晉陽"
+    start: "969-02"
+    end: "969-06"
+    place: "cn.jinyang-palace"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙匡胤"
+      - polity: "cn.bei-han"
+        leaders:
+          - "劉繼元"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律賢"
+    kid: "趙匡胤親自帶兵圍住北漢都城。城裡守得很牢，遼又派兵來援，宋軍六月撤走。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.huang-he-heyang"
+          - "cn.changping-ze"
+          - "cn.jinyang-palace"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.yunzhong-datong"
+          - "cn.yanmen-pass-tang"
+          - "cn.jinyang-palace"
+    sources:
+      - "宋史·卷2"
+      - "續資治通鑑長編·卷10"
+    status: "draft"
+  - id: "cn.970-hezhou-south"
+    type: "siege"
+    title: "潘美軍攻下賀州"
+    start: "970-09"
+    place: "cn.hezhou-guangnan"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "潘美"
+          - "尹崇珂"
+      - polity: "cn.liu-yin"
+        leaders:
+          - "劉鋹"
+    winner: "cn.song"
+    kid: "宋軍從湖南往南，先攻下南漢的賀州，又沿山間通道往廣州方向前進。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.linxiang"
+          - "cn.wuning-hunan"
+          - "cn.hezhou-guangnan"
+    sources:
+      - "宋史·卷2"
+      - "續資治通鑑長編·卷11"
+    status: "draft"
+  - id: "cn.971-southern-han-falls"
+    type: "battle"
+    title: "宋軍攻進廣州，南漢結束"
+    start: "971-01"
+    end: "971-02"
+    place: "cn.panyu"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "潘美"
+      - polity: "cn.liu-yin"
+        leaders:
+          - "劉鋹"
+    winner: "cn.song"
+    kid: "宋軍一路走到廣州附近，擊敗南漢的守軍。國主劉鋹投降，廣南多地歸宋。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.hezhou-guangnan"
+          - "cn.lianzhou-hunan"
+          - "cn.shaoguan"
+          - "cn.panyu"
+    sources:
+      - "宋史·卷2"
+      - "續資治通鑑長編·卷12"
+      - "宋史·南漢世家"
+    status: "draft"
+  - id: "cn.973-palace-examination"
+    type: "politics"
+    title: "皇帝親自考選進士"
+    start: "973-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙匡胤"
+          - "宋準"
+    kid: "有人請朝廷重查科舉結果。趙匡胤在宮中再考一次，後來皇帝主持的這場考試成了正式制度。"
+    sources:
+      - "宋史·卷2"
+      - "宋史·選舉志"
+      - "續資治通鑑長編·卷14"
+    status: "draft"
+  - id: "cn.974-caobin-crosses-yangtze"
+    type: "battle"
+    title: "宋軍在采石架浮橋"
+    start: "974-09"
+    end: "974-10"
+    place: "cn.caishiji"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "曹彬"
+          - "潘美"
+      - polity: "cn.nan-tang"
+        leaders:
+          - "李煜"
+    winner: "cn.song"
+    kid: "曹彬率軍沿長江東進，在采石用船接成橋，讓士兵可以往返兩岸，繼續向南唐都城前進。"
+    detail: "《長編》卷15記開寶七年十月進屯采石、造浮梁，路線從九月出師起。"
+    routes:
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.jiangling"
+          - "cn.nan-wa"
+          - "cn.xunyang-tang"
+          - "cn.wuhu"
+          - "cn.caishiji"
+    sources:
+      - "宋史·卷3"
+      - "續資治通鑑長編·卷15"
+      - "續資治通鑑長編·卷16"
+    status: "draft"
+  - id: "cn.975-nan-tang-falls"
+    type: "siege"
+    title: "金陵失守，南唐投降"
+    start: "975-02"
+    end: "975-11"
+    place: "cn.xuanwu-lake-jinling"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "曹彬"
+          - "潘美"
+      - polity: "cn.nan-tang"
+        leaders:
+          - "李煜"
+      - polity: "cn.qian-liu"
+        leaders:
+          - "錢俶"
+    winner: "cn.song"
+    kid: "宋軍包圍金陵，吳越也派兵攻打南唐東面。到了十一月，李煜開城投降。"
+    detail: "吳越配合宋軍進攻南唐的常州；江邊交通點採采石與金陵舊城。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.caishiji"
+          - "cn.xuanwu-lake-jinling"
+      - polity: "cn.qian-liu"
+        kind: "march"
+        path:
+          - "cn.qiantang-sui"
+          - "cn.huzhou-tang"
+          - "cn.changzhou-song"
+    sources:
+      - "續資治通鑑長編·卷16"
+      - "宋史·卷3"
+      - "宋史·南唐世家"
+    status: "draft"
+  - id: "cn.976-taizong"
+    type: "succession"
+    title: "趙光義成為宋太宗"
+    start: "976-10"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+          - "趙匡胤"
+    kid: "宋太祖去世後，弟弟趙光義接掌皇位。他繼續接收南方各國，並準備攻打北漢。"
+    detail: "正史本紀記十月癸丑太祖崩、太宗即位，宮廷傳聞無法確證。"
+    sources:
+      - "宋史·卷3"
+      - "宋史·卷4"
+      - "續資治通鑑長編·卷17"
+    status: "draft"
+  - id: "cn.977-taiping-yulan"
+    type: "politics"
+    title: "朝廷編纂大型類書"
+    start: "977-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+          - "李昉"
+    kid: "李昉等人把許多舊書按題目分類，讓讀書人更容易找資料。後來編成的書叫《太平御覽》。"
+    sources:
+      - "宋史·卷4"
+      - "宋史·李昉傳"
+    status: "draft"
+  - id: "cn.978-qingyuan-surrenders"
+    type: "surrender"
+    title: "清源軍交出漳泉兩州"
+    start: "978-04"
+    place: "cn.quanzhou-tang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+      - polity: "cn.qingyuan"
+        leaders:
+          - "陳洪進"
+    kid: "陳洪進把漳州和泉州的戶口與州縣名冊交給宋。這兩州改由宋朝管理。"
+    sources:
+      - "宋史·卷4"
+      - "宋史·陳洪進傳"
+    status: "draft"
+  - id: "cn.978-wuyue-surrenders"
+    type: "surrender"
+    title: "錢俶納土，吳越歸宋"
+    start: "978-05"
+    place: "cn.qiantang-sui"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+      - polity: "cn.qian-liu"
+        leaders:
+          - "錢俶"
+    kid: "錢俶把吳越的州縣交給宋。兩浙的杭州、越州和其他城鎮改由宋朝管理。"
+    sources:
+      - "宋史·卷4"
+      - "宋史·吳越世家"
+      - "續資治通鑑長編·卷19"
+    status: "draft"
+  - id: "cn.979-northern-han-falls"
+    type: "siege"
+    title: "晉陽開城，北漢歸宋"
+    start: "979-01"
+    end: "979-05"
+    place: "cn.jinyang-palace"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+          - "潘美"
+      - polity: "cn.bei-han"
+        leaders:
+          - "劉繼元"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律沙"
+    winner: "cn.song"
+    kid: "趙光義帶兵圍住晉陽。遼的援軍沒能解圍，北漢國主劉繼元五月投降。五代十國最後一個割據政權結束。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.huang-he-heyang"
+          - "cn.changping-ze"
+          - "cn.jinyang-palace"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.yunzhong-datong"
+          - "cn.yanmen-pass-tang"
+          - "cn.jinyang-palace"
+    sources:
+      - "宋史·卷4"
+      - "續資治通鑑長編·卷20"
+      - "遼史·卷9"
+    status: "draft"
+  - id: "cn.979-gaoliang-river"
+    type: "battle"
+    title: "高梁河之戰"
+    start: "979-06"
+    end: "979-07"
+    place: "cn.gaoliang"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律休哥"
+          - "耶律斜軫"
+    winner: "cn.liao"
+    kid: "宋軍打下北漢後接著圍攻遼的南京。遼軍趕到高梁河，擊退宋軍，保住了這座城。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhending"
+          - "cn.dingzhou-tang"
+          - "cn.xiongzhou"
+          - "cn.zhuo"
+          - "cn.jialiang-liao"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.gubeikou"
+          - "cn.jialiang-liao"
+          - "cn.gaoliang"
+    sources:
+      - "宋史·卷4"
+      - "續資治通鑑長編·卷20"
+      - "遼史·卷9"
+    status: "draft"
+  - id: "cn.979-mancheng"
+    type: "battle"
+    title: "宋遼在滿城交戰"
+    start: "979-09"
+    end: "979-10"
+    place: "cn.mancheng"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "韓匡嗣"
+          - "耶律休哥"
+      - polity: "cn.song"
+        leaders:
+          - "崔彥進"
+          - "李漢瓊"
+    winner: "cn.song"
+    kid: "遼軍南下到滿城，和宋軍交手。宋軍改變排隊的方法，在這一仗擊退遼軍。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.zhuo"
+          - "cn.mancheng"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dingzhou-tang"
+          - "cn.mancheng"
+    sources:
+      - "宋史·卷4"
+      - "遼史·卷9"
+      - "續資治通鑑長編·卷20"
+    status: "draft"
+  - id: "cn.979-dinh-succession"
+    type: "succession"
+    title: "丁璿年幼繼位"
+    start: "979-10"
+    place: "cn.hoalu"
+    importance: 3
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "丁璿"
+          - "丁部領"
+          - "黎桓"
+    kid: "丁部領與長子去世，年幼的丁璿繼位。大將黎桓開始主持軍政。"
+    sources:
+      - "大越史記全書·本紀卷1"
+      - "宋史·交阯傳"
+    status: "draft"

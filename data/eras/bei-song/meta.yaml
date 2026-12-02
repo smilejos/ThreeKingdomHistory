@@ -1,0 +1,53 @@
+title: 北宋歷史地圖
+unit_set: beisong1111
+start: "960-01"
+end: "1127-05"
+status: draft
+referenced_places_only: true
+detail: 3
+# 年號交替採實際改元月。月內改元時，以生效當月呈現。
+eras:
+  - {name: 建隆, start: "960-01", year1: 960}
+  - {name: 乾德, start: "963-11", year1: 963}
+  - {name: 開寶, start: "968-11", year1: 968}
+  - {name: 太平興國, start: "976-12", year1: 976}
+  - {name: 雍熙, start: "984-11", year1: 984}
+  - {name: 端拱, start: "988-01", year1: 988}
+  - {name: 淳化, start: "990-01", year1: 990}
+  - {name: 至道, start: "995-01", year1: 995}
+  - {name: 咸平, start: "998-01", year1: 998}
+  - {name: 景德, start: "1004-01", year1: 1004}
+  - {name: 大中祥符, start: "1008-01", year1: 1008}
+  - {name: 天禧, start: "1017-01", year1: 1017}
+  - {name: 乾興, start: "1022-01", year1: 1022}
+  - {name: 天聖, start: "1023-01", year1: 1023}
+  - {name: 明道, start: "1032-11", year1: 1032}
+  - {name: 景祐, start: "1034-01", year1: 1034}
+  - {name: 寶元, start: "1038-11", year1: 1038}
+  - {name: 康定, start: "1040-02", year1: 1040}
+  - {name: 慶曆, start: "1041-11", year1: 1041}
+  - {name: 皇祐, start: "1049-01", year1: 1049}
+  - {name: 至和, start: "1054-03", year1: 1054}
+  - {name: 嘉祐, start: "1056-09", year1: 1056}
+  - {name: 治平, start: "1064-01", year1: 1064}
+  - {name: 熙寧, start: "1068-01", year1: 1068}
+  - {name: 元豐, start: "1078-01", year1: 1078}
+  - {name: 元祐, start: "1086-01", year1: 1086}
+  - {name: 紹聖, start: "1094-04", year1: 1094}
+  - {name: 元符, start: "1098-06", year1: 1098}
+  - {name: 建中靖國, start: "1101-01", year1: 1101}
+  - {name: 崇寧, start: "1102-01", year1: 1102}
+  - {name: 大觀, start: "1107-01", year1: 1107}
+  - {name: 政和, start: "1111-01", year1: 1111}
+  - {name: 重和, start: "1118-11", year1: 1118}
+  - {name: 宣和, start: "1119-02", year1: 1119}
+  - {name: 靖康, start: "1126-01", year1: 1126}
+  - {name: 建炎, start: "1127-05", year1: 1127}
+  - {name: 乾亨, start: "979-11", year1: 979, polity: cn.liao, to: "983-06"}
+  - {name: 統和, start: "983-06", year1: 983, polity: cn.liao, to: "1012-11"}
+  - {name: 天慶, start: "1111-01", year1: 1111, polity: cn.liao, to: "1121-01"}
+  - {name: 保大, start: "1121-01", year1: 1121, polity: cn.liao, to: "1125-02"}
+  - {name: 天授禮法延祚, start: "1038-10", year1: 1038, polity: cn.dingnan, to: "1049-01"}
+  - {name: 收國, start: "1115-01", year1: 1115, polity: cn.jurchen-jin, to: "1117-01"}
+  - {name: 天輔, start: "1117-01", year1: 1117, polity: cn.jurchen-jin, to: "1123-09"}
+  - {name: 天會, start: "1123-09", year1: 1123, polity: cn.jurchen-jin}

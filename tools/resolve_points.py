@@ -15,7 +15,7 @@ import subprocess
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DBF = os.path.join(ROOT, 'raw/chgis-cnty/v6_time_cnty_pts_utf_wgs84.dbf')
-TARGETS = {'han140': (184, 220), 'xihan2': (2, 2), 'qin': (-221, -207), 'jin281': (280, 282), 'dongjin382': (382, 382), 'nanbei497': (497, 497), 'sui609': (609, 609)}
+TARGETS = {'han140': (184, 220), 'xihan2': (2, 2), 'qin': (-221, -207), 'jin281': (280, 282), 'dongjin382': (382, 382), 'nanbei497': (497, 497), 'sui609': (609, 609), 'beisong1111': (1111, 1111)}
 
 
 def read_dbf(path):

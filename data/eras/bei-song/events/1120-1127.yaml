@@ -1,0 +1,808 @@
+events:
+  - id: "cn.1120-maritime-alliance"
+    type: "alliance"
+    title: "宋金約定合攻遼"
+    start: "1120-02"
+    end: "1120-10"
+    place: "cn.dengzhou-penglai"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙良嗣"
+          - "馬政"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    kid: "宋使從海上往返，和金談成聯盟。兩邊打算分頭攻遼，也談到燕京等地方日後由誰管理。"
+    detail: "海上交涉跨數年，宣和二年宋使與金正式議約。協約的履行情形另看1122–1123條。"
+    routes:
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.dengzhou-penglai"
+          - - 121
+            - 38.36
+          - - 121.2
+            - 38.84
+          - "cn.liaodong-port"
+    sources:
+      - "三朝北盟會編·卷3"
+      - "金史·卷2"
+      - "宋史·卷22"
+    status: "draft"
+  - id: "cn.1120-liao-shangjing-falls"
+    type: "siege"
+    title: "金軍攻下遼上京"
+    start: "1120-05"
+    place: "cn.liao-shangjing"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-jin"
+    kid: "金軍向臨潢府進攻，取得遼的上京。這是遼很早就建立的一座大城。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.changchun-liao"
+          - "cn.liao-shangjing"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷29"
+      - "宋史·卷22"
+    status: "draft"
+  - id: "cn.1120-fang-la-revolt"
+    type: "battle"
+    title: "方臘在清溪起事"
+    start: "1120-10"
+    end: "1121-04"
+    place: "cn.bangyuandong"
+    importance: 2
+    sides:
+      - polity: "cn.fang-la"
+        leaders:
+          - "方臘"
+      - polity: "cn.song"
+        leaders:
+          - "童貫"
+    kid: "方臘在清溪山區召集人馬，攻下江南幾座州城。朝廷調兵反攻，隔年在山區找到並抓住他。"
+    detail: "杭州十二月失守，宣和三年二月收復；睦、歙等州治有一段時間由起事軍隊實際控制。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.qiantang-sui"
+          - "cn.mu-zhou-song"
+          - "cn.qutan"
+          - "cn.bangyuandong"
+    sources:
+      - "宋史·卷22"
+      - "宋史·童貫傳"
+      - "三朝北盟會編"
+    status: "draft"
+  - id: "cn.1120-fang-la-muzhou"
+    type: "siege"
+    title: "方臘軍取得睦州"
+    start: "1120-12"
+    place: "cn.mu-zhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.fang-la"
+        leaders:
+          - "方臘"
+      - polity: "cn.song"
+    winner: "cn.fang-la"
+    kid: "方臘的部隊離開清溪山區，拿下睦州城。附近的歙州和杭州也先後受攻。"
+    routes:
+      - polity: "cn.fang-la"
+        kind: "march"
+        path:
+          - "cn.bangyuandong"
+          - "cn.qutan"
+          - "cn.mu-zhou-song"
+    sources:
+      - "宋史·卷22"
+      - "宋史·童貫傳"
+    status: "draft"
+  - id: "cn.1121-song-jiang"
+    type: "surrender"
+    title: "張叔夜在海州招降宋江"
+    start: "1121-02"
+    place: "cn.haizhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "張叔夜"
+          - "宋江"
+    kid: "史書記載，宋江帶人到海州附近。知州張叔夜領兵攔截，宋江最後投降。"
+    detail: "《徽宗紀》宣和三年二月記命張叔夜招降；《張叔夜傳》敘海濱交戰及投降經過，未記精確日月，採本紀繫月。"
+    sources:
+      - "宋史·卷22"
+      - "宋史·張叔夜傳"
+    status: "draft"
+  - id: "cn.1121-hangzhou-recovered"
+    type: "battle"
+    title: "宋軍收回杭州與睦州"
+    start: "1121-02"
+    end: "1121-04"
+    place: "cn.qiantang-sui"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王稟"
+          - "童貫"
+      - polity: "cn.fang-la"
+        leaders:
+          - "方臘"
+    winner: "cn.song"
+    kid: "宋援軍從北面進杭州，方臘的部隊退向睦州山區。官軍後來在幫源洞一帶抓到方臘。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.wu"
+          - "cn.huzhou-tang"
+          - "cn.qiantang-sui"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.qiantang-sui"
+          - "cn.mu-zhou-song"
+          - "cn.bangyuandong"
+    sources:
+      - "宋史·卷22"
+      - "宋史·童貫傳"
+    status: "draft"
+  - id: "cn.1122-jin-takes-central-capital"
+    type: "siege"
+    title: "金軍拿下遼中京"
+    start: "1122-01"
+    place: "cn.liao-dading"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗翰"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律延禧"
+    winner: "cn.jurchen-jin"
+    kid: "金軍攻進大定府，遼失去中京。遼皇帝退到山地，別的將領還在西面與南面守城。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.liao-shangjing"
+          - "cn.liao-dading"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷29"
+    status: "draft"
+  - id: "cn.1122-liao-western-capital"
+    type: "battle"
+    title: "遼天祚帝往夾山避兵"
+    start: "1122-03"
+    end: "1122-05"
+    place: "cn.yunzhong-datong"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗翰"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律延禧"
+    winner: "cn.jurchen-jin"
+    kid: "天祚帝向西退到夾山一帶，金軍取得遼的西京大同府。遼南京另有人擁立皇帝，繼續抵抗。"
+    detail: "中京到西京的路線取河北北緣山道的示意；天祚帝行在多次移動。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.liao-dading"
+          - "cn.gubeikou"
+          - "cn.juyongguan"
+          - "cn.yunzhong-datong"
+      - polity: "cn.liao"
+        kind: "retreat"
+        path:
+          - "cn.yunzhong-datong"
+          - "cn.jiashan-liao"
+    sources:
+      - "遼史·卷29"
+      - "宋史·卷22"
+      - "金史·卷2"
+    status: "draft"
+  - id: "cn.1122-first-attack-yan"
+    type: "battle"
+    title: "宣和攻燕，宋軍第一次受阻"
+    start: "1122-05"
+    end: "1122-06"
+    place: "cn.jialiang-liao"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "童貫"
+          - "種師道"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律大石"
+          - "蕭幹"
+    winner: "cn.liao"
+    kid: "宋從雄州北進，想拿下遼南京。耶律大石和蕭幹守住城南交通要地，宋軍只好退回。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.xiongzhou"
+          - "cn.huangjia"
+          - "cn.jialiang-liao"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.huangjia"
+    sources:
+      - "宋史·卷22"
+      - "三朝北盟會編·宣和四年"
+      - "遼史·卷29"
+    status: "draft"
+  - id: "cn.1122-second-attack-yan"
+    type: "siege"
+    title: "宋軍再次進攻燕京"
+    start: "1122-09"
+    end: "1122-10"
+    place: "cn.jialiang-liao"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "童貫"
+          - "劉延慶"
+      - polity: "cn.liao"
+        leaders:
+          - "蕭幹"
+    winner: "cn.liao"
+    kid: "宋軍再次朝燕京進發，有一隊進到城裡。遼軍反擊，宋的主力沒能接應，最後又撤走。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.xiongzhou"
+          - "cn.zhuo"
+          - "cn.huangjia"
+          - "cn.jialiang-liao"
+      - polity: "cn.song"
+        kind: "retreat"
+        path:
+          - "cn.huangjia"
+          - "cn.zhuo"
+          - "cn.xiongzhou"
+    sources:
+      - "宋史·卷22"
+      - "三朝北盟會編·宣和四年"
+    status: "draft"
+  - id: "cn.1122-jin-enters-yanshan"
+    type: "siege"
+    title: "金軍攻進遼南京"
+    start: "1122-12"
+    place: "cn.jialiang-liao"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+        leaders:
+          - "蕭普賢女"
+          - "蕭幹"
+    winner: "cn.jurchen-jin"
+    kid: "金軍翻過燕山，逼近燕京。留在城中的守臣投降，城先由金接管。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.liao-dading"
+          - "cn.gubeikou"
+          - "cn.jialiang-liao"
+    sources:
+      - "宋史·卷22"
+      - "遼史·卷29"
+      - "金史·卷2"
+    status: "draft"
+  - id: "cn.1123-yan-returned"
+    type: "surrender"
+    title: "宋暫時取得燕京"
+    start: "1123-04"
+    place: "cn.jialiang-liao"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "童貫"
+          - "王安中"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    kid: "宋和金交涉後，接收燕京和附近數州。許多住戶已經被金遷走，宋要重新安排守備。"
+    detail: "《宋史》四月記童貫等入燕山，金所交六州一般指涿、易、檀、順、薊、景，營、平、灤未隨交割。"
+    sources:
+      - "宋史·卷22"
+      - "金史·卷2"
+      - "三朝北盟會編·宣和五年"
+    status: "draft"
+  - id: "cn.1123-zhang-jue"
+    type: "politics"
+    title: "平州張覺投宋，金宋交惡"
+    start: "~1123-06"
+    end: "1123-11"
+    place: "cn.pingzhou-lulong"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王安中"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+          - "張覺"
+    kid: "平州的張覺轉向宋。金軍追打他，宋廷在金的要求下交出他，兩國的關係也更緊張。"
+    detail: "張覺向宋請降與金奪回平州和宋交人相隔數月。平州格短期顯示宋金對峙。"
+    sources:
+      - "宋史·卷22"
+      - "金史·卷3"
+      - "三朝北盟會編·宣和五年"
+    status: "draft"
+  - id: "cn.1123-aguda-dies"
+    type: "death"
+    title: "阿骨打去世，金太宗繼位"
+    start: "1123-08"
+    place: "cn.huining"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+          - "完顏吳乞買"
+    kid: "阿骨打去世時，遼還有一支隊伍跟著天祚帝。弟弟吳乞買繼位，繼續追擊遼軍。"
+    sources:
+      - "金史·卷2"
+      - "金史·卷3"
+    status: "draft"
+  - id: "cn.1124-yelu-dashi-west"
+    type: "migration"
+    title: "耶律大石帶部眾西行"
+    start: "~1124-07"
+    place: "cn.jiashan-liao"
+    importance: 2
+    sides:
+      - polity: "cn.qara-khitai"
+        leaders:
+          - "耶律大石"
+    kid: "遼的將領耶律大石帶部眾離開天祚帝，先去草原召集人馬。後來他們在中亞建立西遼。"
+    detail: "起行取保大四年約月。西遼在中亞立足在本時段之後，初稿用草原據點與遷徙線表示。"
+    routes:
+      - polity: "cn.qara-khitai"
+        kind: "migration"
+        path:
+          - "cn.jiashan-liao"
+          - "cn.ordu-baliq"
+          - "cn.tieshan-liao"
+    sources:
+      - "遼史·卷30"
+      - "遼史·天祚皇帝紀"
+    status: "draft"
+  - id: "cn.1125-liao-falls"
+    type: "surrender"
+    title: "天祚帝被俘，遼朝結束"
+    start: "1125-02"
+    place: "cn.yingzhou-capture"
+    importance: 1
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏婁室"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律延禧"
+    kid: "金軍抓到遼最後一位皇帝耶律延禧，遼朝結束。從此宋的北面有了新的強大鄰國。"
+    detail: "遼保大五年二月，天祚帝在應州新城東六十里被俘，北遷前曾活動於夾山和東勝州一帶。"
+    routes:
+      - polity: "cn.liao"
+        kind: "retreat"
+        path:
+          - "cn.jiashan-liao"
+          - "cn.yunzhong-datong"
+          - "cn.xixia-yingzhou"
+          - "cn.yingzhou-capture"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.xixia-yingzhou"
+          - "cn.yingzhou-capture"
+    sources:
+      - "遼史·卷30"
+      - "金史·卷3"
+      - "宋史·卷22"
+    status: "draft"
+  - id: "cn.1125-first-jin-invasion"
+    type: "battle"
+    title: "金分東西兩路攻宋"
+    start: "1125-10"
+    end: "1125-12"
+    place: "cn.jialiang-liao"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+          - "完顏宗翰"
+      - polity: "cn.song"
+        leaders:
+          - "郭藥師"
+    winner: "cn.jurchen-jin"
+    kid: "金從燕山南下，又從大同越過雁門。守燕京的郭藥師投降，宋才接收不久的燕京又易手。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.pingzhou-lulong"
+          - "cn.jialiang-liao"
+          - "cn.xiongzhou"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.yunzhong-datong"
+          - "cn.yanmen-pass-tang"
+          - "cn.taiyuan-song"
+    sources:
+      - "宋史·卷22"
+      - "宋史·卷23"
+      - "金史·卷3"
+    status: "draft"
+  - id: "cn.1125-taiyuan-besieged"
+    type: "siege"
+    title: "太原長期被圍"
+    start: "1125-12"
+    end: "1126-09"
+    place: "cn.taiyuan-song"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗翰"
+      - polity: "cn.song"
+        leaders:
+          - "王稟"
+          - "張孝純"
+    winner: "cn.jurchen-jin"
+    kid: "西路金軍圍住太原。城中靠存糧撐了好幾個月，朝廷派去的援軍沒能打開包圍，城最後失守。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.yunzhong-datong"
+          - "cn.yanmen-pass-tang"
+          - "cn.taiyuan-song"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.changping-ze"
+          - "cn.jingxing"
+          - "cn.taiyuan-song"
+    sources:
+      - "宋史·卷23"
+      - "金史·卷3"
+      - "宋史·張孝純傳"
+      - "宋史·王稟傳"
+    status: "draft"
+  - id: "cn.1125-qinzong-succeeds"
+    type: "succession"
+    title: "徽宗把皇位交給欽宗"
+    start: "1125-12"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "趙桓"
+    kid: "金軍接近開封時，宋徽宗把皇位傳給太子趙桓。欽宗即位後接手都城的防務。"
+    sources:
+      - "宋史·卷22"
+      - "宋史·卷23"
+    status: "draft"
+  - id: "cn.1126-first-kaifeng-siege"
+    type: "siege"
+    title: "金軍第一次包圍開封"
+    start: "1126-01"
+    end: "1126-02"
+    place: "cn.dongjing-song"
+    importance: 1
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+      - polity: "cn.song"
+        leaders:
+          - "李綱"
+          - "趙桓"
+    kid: "金軍渡過黃河，來到開封城外。李綱組織守城，朝廷一路談判，金軍最後暫時退去。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.xiongzhou"
+          - "cn.chanzhou"
+          - "cn.chanzhou-ford"
+          - "cn.jingkang-liugu"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.jingkang-liugu"
+    sources:
+      - "宋史·卷23"
+      - "金史·宗望傳"
+      - "宋史·李綱傳"
+    status: "draft"
+  - id: "cn.1126-li-gang-defends"
+    type: "battle"
+    title: "李綱組織開封守備"
+    start: "1126-01"
+    place: "cn.jingkang-liugu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "李綱"
+          - "種師道"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+    kid: "金兵進到城外時，李綱安排守軍分守城門、修好器械。遠處的宋軍也趕來幫忙。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.jingkang-liugu"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.chanzhou-ford"
+          - "cn.jingkang-liugu"
+    sources:
+      - "宋史·卷23"
+      - "宋史·李綱傳"
+    status: "draft"
+  - id: "cn.1126-three-prefectures"
+    type: "alliance"
+    title: "宋金談判涉及三鎮"
+    start: "1126-02"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙桓"
+          - "李棁"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+    kid: "宋廷答應把太原、中山、河間交給金。當地守軍仍有人繼續抵抗，盟約寫下的地界沒有立刻變成實際控制。"
+    sources:
+      - "宋史·卷23"
+      - "宋史·卷24"
+      - "金史·卷3"
+    status: "draft"
+  - id: "cn.1126-relief-taiyuan-fails"
+    type: "battle"
+    title: "救太原的宋軍受阻"
+    start: "1126-05"
+    place: "cn.taiyuan-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "種師中"
+          - "姚古"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗翰"
+    winner: "cn.jurchen-jin"
+    kid: "宋派幾支隊伍沿不同的山路去解太原之圍。種師中的部隊在山谷受阻，援軍沒能救出守城軍。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhending"
+          - "cn.pingshan-tang"
+          - "cn.jingxing"
+          - "cn.taiyuan-song"
+    sources:
+      - "宋史·卷23"
+      - "宋史·種師中傳"
+      - "金史·卷3"
+    status: "draft"
+  - id: "cn.1126-second-jin-invasion"
+    type: "battle"
+    title: "金再次分路南下"
+    start: "1126-09"
+    end: "1126-11"
+    place: "cn.zhending"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+          - "完顏宗翰"
+      - polity: "cn.song"
+        leaders:
+          - "李邈"
+    winner: "cn.jurchen-jin"
+    kid: "太原失守後，西路金軍越過山西南部。東路軍攻下真定，兩路都往黃河邊前進。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.xiongzhou"
+          - "cn.dingzhou-tang"
+          - "cn.zhending"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.taiyuan-song"
+          - "cn.changping-ze"
+          - "cn.huang-he-heyang"
+    sources:
+      - "宋史·卷23"
+      - "金史·卷3"
+      - "宋史·李邈傳"
+    status: "draft"
+  - id: "cn.1126-second-kaifeng-siege"
+    type: "siege"
+    title: "金軍第二次圍開封，外城失守"
+    start: "1126-11"
+    end: "1126-閏11"
+    place: "cn.dongjing-song"
+    importance: 1
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+          - "完顏宗翰"
+      - polity: "cn.song"
+        leaders:
+          - "趙桓"
+          - "孫傅"
+    winner: "cn.jurchen-jin"
+    kid: "金的兩路軍渡過黃河，在開封會合。這次攻破外城，宋廷又派人到金營交涉。"
+    detail: "外城陷於靖康元年閏十一月；金營以青城、劉家寺兩方向表示。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.zhending"
+          - "cn.liyang-jin"
+          - "cn.baima"
+          - "cn.jingkang-liugu"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.changping-ze"
+          - "cn.huang-he-heyang"
+          - "cn.zhengzhou-song"
+          - "cn.jin-qingcheng"
+    sources:
+      - "宋史·卷23"
+      - "金史·卷3"
+      - "三朝北盟會編·靖康元年"
+    status: "draft"
+  - id: "cn.1126-kang-wang-army"
+    type: "politics"
+    title: "康王趙構在河北召集援軍"
+    start: "1126-12"
+    place: "cn.yexian-tang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙構"
+          - "宗澤"
+          - "汪伯彥"
+    kid: "朝廷讓康王趙構在外地召集宋軍。他和宗澤、汪伯彥等人在河北和山東一帶找兵、籌糧。"
+    sources:
+      - "宋史·卷24"
+      - "宋史·宗澤傳"
+    status: "draft"
+  - id: "cn.1127-jingkang"
+    type: "politics"
+    title: "靖康之變"
+    start: "1127-02"
+    end: "1127-04"
+    place: "cn.jin-qingcheng"
+    importance: 1
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗望"
+          - "完顏宗翰"
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "趙桓"
+    kid: "金軍扣留徽宗和欽宗，後來把兩人和許多宮中人員帶往北方。宋的朝廷失去兩位皇帝與開封。"
+    detail: "二月金廢宋帝，四月大軍北還。開封在金撤軍前後先後受張邦昌、孟太后與趙構朝廷控制。"
+    sources:
+      - "宋史·卷23"
+      - "宋史·卷24"
+      - "金史·卷3"
+      - "建炎以來繫年要錄·卷1"
+    status: "draft"
+  - id: "cn.1127-zhang-bangchang"
+    type: "founding"
+    title: "張邦昌在開封被立為楚帝"
+    start: "1127-03"
+    end: "1127-04"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.wei-chu"
+        leaders:
+          - "張邦昌"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏宗翰"
+    kid: "金要離開開封時，立張邦昌做楚的皇帝。他只掌管朝政約一個月，金軍北撤後就把權力交還宋朝。"
+    sources:
+      - "宋史·卷23"
+      - "宋史·卷24"
+      - "宋史·卷475"
+    status: "draft"
+  - id: "cn.1127-empress-meng-regency"
+    type: "politics"
+    title: "孟太后主持宋朝政務"
+    start: "1127-04"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "孟太后"
+          - "趙構"
+      - polity: "cn.wei-chu"
+        leaders:
+          - "張邦昌"
+    kid: "金軍走後，張邦昌請宋朝的孟太后出面。她在開封暫時主持政務，派人迎請在外的康王趙構。"
+    sources:
+      - "宋史·卷24"
+      - "宋史·卷475"
+      - "建炎以來繫年要錄·卷1"
+    status: "draft"
+  - id: "cn.1127-gaozong-nanjing"
+    type: "succession"
+    title: "宋高宗在南京應天府即位"
+    start: "1127-05"
+    place: "cn.suiyang"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙構"
+          - "宗澤"
+          - "孟太后"
+    kid: "趙構在南京應天府登上皇位，改年號為建炎。宋保有南方多地，也還有一些北方城池繼續抵抗金軍。"
+    sources:
+      - "宋史·卷24"
+      - "建炎以來繫年要錄·卷1"
+    status: "draft"
