@@ -1,0 +1,495 @@
+events:
+  - id: tw.1684-prefecture
+    type: "founding"
+    title: "清廷設臺灣府與三縣"
+    start: "1684-05-27"
+    place: "cn.baodao-tainan-qing"
+    importance: 1
+    kid: "鄭氏投降後，清廷在臺灣設一個府、三個縣，派官員來管理。府城就在今天的臺南。"
+    detail: "康熙二十三年四月十四日（西曆 1684 年 5 月 27 日），清廷設臺灣府及臺灣、鳳山、諸羅三縣。名義轄區廣於實際治理。"
+    sources: ["《清聖祖實錄選輯》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1684-crossing-rules
+    type: "politics"
+    title: "渡臺要領憑照"
+    start: "~1684-07"
+    place: "cn.luermen-qing"
+    importance: 1
+    kid: "清廷慢慢開放海上貿易，但到臺灣仍要領憑照，渡海和帶家人都曾受限制。有人走官府規定的港口，也有人私下渡海。"
+    detail: "康熙二十三年開海後逐步形成稽查、給照及攜眷限制；取開海當年年中定位。常見的「施琅渡臺三禁」並無同時頒布三條的原件，勿把後出文本當成一道敕令。"
+    sources: ["《清聖祖實錄選輯》","蔣師轍、薛紹元《清光緒臺灣通志》","李文良《清代南臺灣的移墾與「客家」社會（1680–1790）》"]
+    status: draft
+
+  - id: tw.1684-taiwan-garrisons
+    type: "politics"
+    title: "清軍在臺澎部署守備"
+    start: "~1684-07"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    kid: "清軍在府城和澎湖分設軍隊，派兵守城、港口和海路，兵員由福建各地輪調。"
+    detail: "康熙二十三年初設軍制，年中排位。府志的營汛表記有後續調整。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","《臺灣府志·武備志》"]
+    status: draft
+
+  - id: tw.1684-prefecture-circuit
+    type: "politics"
+    title: "臺灣府由福建管轄"
+    start: "~1684-07"
+    place: "cn.baodao-tainan-qing"
+    importance: 3
+    kid: "清廷把臺灣府交給福建的官員管理，另外派巡道到府城，巡察官吏和海防。"
+    detail: "康熙二十三年設臺廈道，取當年年中。臺廈道轄區包括福建沿海部分地方。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1685-kinmen-garrison
+    type: "politics"
+    title: "金門的清軍守備"
+    start: "~1685-07"
+    place: "cn.jinmen-qing"
+    importance: 3
+    kid: "金門是福建沿海的守備據點。清軍在島上安排兵船和守軍，照看往來航道。"
+    detail: "《金門志》卷七記康熙年間鎮標、水師與移駐的沿革。以康熙二十四年前後的金門總兵建置定位，確月待考。"
+    sources: ["《清聖祖實錄選輯》","林焜熿、林豪《金門志·兵制略》"]
+    status: draft
+
+  - id: tw.1696-western-settlement
+    type: "migration"
+    title: "南部墾地延伸到諸羅"
+    start: "~1696-07"
+    place: "cn.chiayi-qing"
+    importance: 2
+    kid: "官府在南部已有城鎮和田地，沿海和河邊的村莊也逐漸連成一片，向諸羅附近延伸。"
+    detail: "康熙三十五年《臺灣府志》的街里、營汛與康熙五十六年《諸羅縣志》互核。用前者成書年份作第一個可靠截面，月份採年中，非一次開墾。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","周鍾瑄修、陳夢林纂《諸羅縣志》"]
+    status: draft
+
+  - id: tw.1704-chiayi-seat
+    type: "politics"
+    title: "諸羅縣官移到諸羅山"
+    start: "~1704-07"
+    place: "cn.chiayi-qing"
+    importance: 2
+    kid: "早期諸羅縣借用府城辦公。縣治移到諸羅山後，官員更靠近當地的市街和村莊。"
+    detail: "康熙四十三年移治諸羅山，取年中；諸羅縣舊治佳里興與官員實際僑治府城的說法需區分。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1709-chenlai-company
+    type: "migration"
+    title: "陳賴章墾號取得墾照"
+    start: "~1709-07"
+    place: "tw.mengjia"
+    importance: 2
+    kid: "陳賴章墾號向官府申請開墾臺北盆地的土地。當地本來就有原住民族的村社，土地權利也因此改變。"
+    detail: "康熙四十八年陳賴章墾號墾照。以給照年年中排序；墾照是申請與准許的證據，格色另待聚落證據。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》","《淡水廳志·沿革》陳賴章招墾條及清代大加蚋墾照記錄"]
+    status: draft
+
+  - id: tw.1715-liudui-settlements
+    type: "migration"
+    title: "屏東平原的村莊逐漸連成片"
+    start: "~1715-07"
+    place: "tw.pingtung"
+    importance: 2
+    kid: "住到屏東平原的移民沿河流開墾，村落越來越多。他們也和原已在這裡生活的村社接觸。"
+    detail: "康熙末《鳳山縣志》列港東里、港西里及其庄社，與《臺灣府志》對照。取約康熙末的 1715 年中作初步估計。"
+    sources: ["陳文達《鳳山縣志》","李文良《清代南臺灣的移墾與「客家」社會（1680–1790）》"]
+    status: draft
+
+  - id: tw.1717-north-plain-settlement
+    type: "migration"
+    title: "竹塹到後壠的沿海聚落"
+    start: "~1717-07"
+    place: "tw.zhuzhan"
+    importance: 2
+    kid: "從竹塹往南，出現更多移民開墾的田地和村落。道卡斯族人在同一片平原也有自己的村社。"
+    detail: "康熙五十六年《諸羅縣志》辨認竹塹、中港、後壠一線的社與街庄；用成書年年中定位聚落擴張。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》","施添福《清代臺灣的地域社會》竹塹研究及所引地契"]
+    status: draft
+
+  - id: tw.1721-zhu-uprising
+    type: "battle"
+    title: "朱一貴事件"
+    start: "1721-05"
+    end: "1721-07"
+    place: "tw.neimen"
+    importance: 1
+    kid: "臺灣南部有些人不滿官府搜捕和徵收，跟著朱一貴等人起兵。他們的隊伍很快往府城移動。"
+    detail: "藍鼎元記康熙六十年四月十九日岡山一帶聚眾。官府文書與事後記述對導火線的側重不同。"
+    sides:
+      - {polity: "tw.zhu-yigui", leaders: ["朱一貴","杜君英"]}
+      - {polity: "cn.qing"}
+    routes:
+      - {polity: "tw.zhu-yigui", kind: "march", start: "1721-05", end: "1721-06", label: "南路北上", path: ["tw.neimen",[120.34,22.88],"tw.erzan","cn.baodao-tainan-qing"]}
+    sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
+    status: draft
+
+  - id: tw.1721-zhu-takes-prefecture
+    type: "battle"
+    title: "朱一貴攻入府城"
+    start: "1721-06"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    kid: "朱一貴一方攻入府城，清朝官兵離開。起事者中有些人對如何分配指揮權意見不同。"
+    detail: "康熙六十年五月初克府城，農曆五月跨西曆五月下旬至六月；版圖採六月月格近似。"
+    sides:
+      - {polity: "tw.zhu-yigui", leaders: ["朱一貴"]}
+      - {polity: "cn.qing"}
+    sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
+    status: draft
+
+  - id: tw.1721-liudui-defense
+    type: "alliance"
+    title: "屏東平原村莊聯防"
+    start: "1721-06"
+    place: "tw.zhutian"
+    importance: 2
+    kid: "屏東平原有些客家村莊擔心家園受到波及，互相派人守望。這些村莊後來發展出六堆的組織。"
+    detail: "康熙六十年五月前後，史料所見為鄉勇聯防；「六堆」各堆名稱和編制後續才逐步定型。"
+    sources: ["藍鼎元《東征集·平臺紀略》","李文良《清代南臺灣的移墾與「客家」社會（1680–1790）》"]
+    status: draft
+
+  - id: tw.1721-zhu-prefecture-retaken
+    type: "battle"
+    title: "清軍從鹿耳門收回府城"
+    start: "1721-07"
+    place: "cn.luermen-qing"
+    importance: 2
+    kid: "清軍從福建搭船到臺灣，在鹿耳門一帶登岸，接著收回府城。"
+    detail: "康熙六十年六月十六日官軍進鹿耳門，十八日前後取府治。以西曆七月呈現。"
+    sides:
+      - {polity: "cn.qing", leaders: ["施世驃","藍廷珍"]}
+      - {polity: "tw.zhu-yigui", leaders: ["朱一貴"]}
+    routes:
+      - {polity: "cn.qing", kind: "naval", start: "1721-07", end: "1721-07", label: "福建渡海", path: ["cn.xiamen-qing",[119.05,24.01],"cn.luermen-qing"]}
+      - {polity: "cn.qing", kind: "march", start: "1721-07", end: "1721-07", label: "進入府城", path: ["cn.luermen-qing",[120.145,23.045],"cn.baodao-tainan-qing"]}
+    sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
+    status: draft
+
+  - id: tw.1721-zhu-captured
+    type: "surrender"
+    title: "朱一貴在溝仔尾被捕"
+    start: "1721-07"
+    place: "tw.gougou"
+    importance: 3
+    kid: "失去府城後，朱一貴逃到北邊的村莊，後來被拘捕。清廷繼續追查其他起事者。"
+    detail: "康熙六十年六月下旬。溝仔尾地望取今義竹一帶，扣留確點待考。"
+    sides:
+      - {polity: "cn.qing"}
+      - {polity: "tw.zhu-yigui", leaders: ["朱一貴"]}
+    sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
+    status: draft
+
+  - id: tw.1723-changhua-tamsui
+    type: "founding"
+    title: "增設彰化縣與淡水同知"
+    start: "~1723-07"
+    place: "cn.changhua-qing"
+    importance: 1
+    kid: "清廷在半線設彰化縣，也讓淡水同知負責北部事務。官府從府城往北增加了管理的地方。"
+    detail: "雍正元年議設彰化縣、淡水海防同知。取年中，次年縣官到任。淡水廳官署早期駐彰化，竹塹長期辦公另見 1756。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》","陳培桂《淡水廳志》","《清世宗實錄》臺灣相關條"]
+    status: draft
+
+  - id: tw.1727-penghu-subprefecture
+    type: "founding"
+    title: "澎湖設通判"
+    start: "~1727-07"
+    place: "cn.penghu-ming"
+    importance: 2
+    kid: "澎湖原本已有清軍駐守。清廷再設通判，讓島上有專門辦理民政的官員。"
+    detail: "雍正五年增置澎湖通判於媽宮，取設官年年中。兩個澎湖格早已有軍政管理。"
+    sources: ["胡建偉《澎湖紀略》、林豪《澎湖廳志》","《清世宗實錄》臺灣相關條"]
+    status: draft
+
+  - id: tw.1731-dajia-boundary-admin
+    type: "politics"
+    title: "淡水同知管理大甲溪以北"
+    start: "~1731-07"
+    place: "tw.dajia"
+    importance: 3
+    kid: "彰化北邊的地方離縣城很遠。清廷讓淡水同知管理大甲溪北側一帶，分擔查案和巡查。"
+    detail: "雍正九年規劃大甲溪以北由淡水同知經理，取年中。界河與各地實際設官不可混用。"
+    sources: ["陳培桂《淡水廳志》","《清世宗實錄》臺灣相關條"]
+    status: draft
+
+  - id: tw.1732-dajia-incident
+    type: "battle"
+    title: "大甲西社事件"
+    start: "~1732-01"
+    end: "~1732-05"
+    place: "tw.dajia"
+    importance: 1
+    kid: "大甲西社等村社不滿官府差役和徵收，聯合起來反抗。清軍派兵鎮壓，村社的生活也受到影響。"
+    detail: "文獻館所據清代碑文以雍正九年十二月起事，該月跨西曆 1731 年十二月底至 1732 年一月。取主要交戰月排位；慣稱 1731–32 年，常以農曆年對應西元年。"
+    sources: ["《清世宗實錄》臺灣相關條","國史館臺灣文獻館藏〈大甲德化社徵租碑記〉拓本"]
+    status: draft
+
+  - id: tw.1732-shalu-office-attack
+    type: "battle"
+    title: "沙轆官署遭攻擊"
+    start: "~1732-02"
+    place: "tw.shalu"
+    importance: 3
+    kid: "反抗官府的隊伍到沙轆一帶，攻擊淡水同知所在的官署。官府後來加派軍隊。"
+    detail: "雍正九年十二月到次年春的戰事，取 1732 年二月近似；沙轆官署精確地點待考。"
+    sources: ["《清世宗實錄》臺灣相關條","國史館臺灣文獻館藏〈大甲德化社徵租碑記〉拓本"]
+    status: draft
+
+  - id: tw.1732-dajia-dehua
+    type: "politics"
+    title: "大甲西社改名德化社"
+    start: "~1732-05"
+    place: "tw.dajia"
+    importance: 2
+    kid: "清軍鎮壓以後，官府將大甲西社改名德化社，日後仍向村社收租。"
+    detail: "文獻館以雍正十年四月為平定，按農曆換算約 1732 年四月底至五月。改名確月未見。"
+    sources: ["《清世宗實錄》臺灣相關條","國史館臺灣文獻館藏〈大甲德化社徵租碑記〉拓本"]
+    status: draft
+
+  - id: tw.1745-frontier-buffer
+    type: "politics"
+    title: "清廷規劃界間村社"
+    start: "~1745-07"
+    place: "cn.baodao-tainan-qing"
+    importance: 3
+    kid: "官府打算在移民村莊與山區部落之間留一帶土地，由已和官府往來的村社居住。"
+    detail: "乾隆九年十二月高山上奏，西曆翌年初。乾隆十年部議覆准，取年中；清代官稱見原文。"
+    sources: ["《清高宗實錄選輯》","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1750-red-line
+    type: "politics"
+    title: "立碑劃定紅線番界"
+    start: "1750-08"
+    place: "tw.tuniu"
+    importance: 2
+    kid: "清廷立石碑來標出開墾界線。後來的地圖用紅線畫出這一階段的界線，線外許多地方仍由原住民族生活。"
+    detail: "乾隆十五年七月初二戶部議准，西曆八月。喀爾吉善勘定，現存藍線圖以紅線追記舊界。"
+    sources: ["《清高宗實錄選輯》","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1754-matsu-coastal-defense
+    type: "politics"
+    title: "福建水師守備馬祖群島"
+    start: "~1754-07"
+    place: "tw.matsu"
+    importance: 3
+    kid: "馬祖群島在福建外海。清代府志把南竿、北竿一帶列入沿海守備，居民和沿岸各地往來。"
+    detail: "乾隆十九年前後《福州府志·兵制》南北竿塘所見，取修志年年中當可證截面。島上逐一復居和各塘設立的確月未明，馬祖以南、北竿居民點與汛防代表。"
+    sources: ["乾隆《福州府志·兵制》南北竿塘條、連江縣志與島嶼聚落調查"]
+    status: draft
+
+  - id: tw.1756-zhuzhan-office
+    type: "politics"
+    title: "淡水廳官署常駐竹塹"
+    start: "~1756-07"
+    place: "tw.hsinchu"
+    importance: 2
+    kid: "掌管北部的淡水同知原先常在彰化辦公。官署逐步在竹塹安定下來，辦案和管理北部更方便。"
+    detail: "乾隆二十一年是官署開始穩定設在竹塹的時間，取年中。雍正十一年曾有移駐的命令。"
+    sources: ["陳培桂《淡水廳志》","張勝彥〈清代台灣之廳制：以淡水廳為例〉"]
+    status: draft
+
+  - id: tw.1760-blue-line
+    type: "politics"
+    title: "藍線重新畫番界"
+    start: "~1760-07"
+    place: "tw.tuniu"
+    importance: 2
+    kid: "官員重新勘查界線，地圖用藍線畫新界。部分地方向山邊移了，新的界線仍限制人們往山裡開墾。"
+    detail: "乾隆二十五年《臺灣民番界址圖》繪成，年中排位。藍線與紅線不全重合，且圖中有範圍缺漏。"
+    sources: ["中央研究院歷史語言研究所藏〈臺灣民番界址圖〉（1760）","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1768-huang-jiao
+    type: "battle"
+    title: "黃教事件"
+    start: "~1768-07"
+    place: "tw.yanshui"
+    importance: 2
+    kid: "諸羅一帶有人因地方糾紛與官府查辦組織隊伍，黃教帶人抗官。清廷調兵查捕，地方的村莊也受到波及。"
+    detail: "乾隆三十三年《高宗實錄》多次記黃教案奏報，用該年年中；起事確日未取。"
+    sources: ["《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1784-purple-line
+    type: "politics"
+    title: "番界紫線圖記下沿山田園"
+    start: "~1784-07"
+    place: "tw.tuniu"
+    importance: 2
+    kid: "官員把山腳的田地和村莊畫進地圖，用紫線提議新的界線。這張圖留下許多誰在哪裡耕作的線索。"
+    detail: "乾隆四十九年楊廷樺清釐案；紫線沒有定案施行，取製圖年年中。與同年鹿港開放對渡是兩件事。"
+    sources: ["北京故宮博物院藏〈臺灣田園分別墾禁圖說〉（1784）","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1784-lukang-crossing
+    type: "politics"
+    title: "鹿港開放與泉州對渡"
+    start: "1784-09"
+    place: "cn.lukang-qing"
+    importance: 2
+    kid: "清廷准許鹿港和福建蚶江的船直接往來。中部商人和旅客不用先繞去臺南，就能走官府認可的航路。"
+    detail: "乾隆四十九年農曆八月廈道及海防議辦對渡，西曆九月前後；通商街市早於官方對渡。"
+    sources: ["《清高宗實錄選輯》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1786-lin-uprising
+    type: "battle"
+    title: "林爽文事件"
+    start: "~1786-12"
+    end: "1788-03"
+    place: "tw.dali"
+    importance: 1
+    kid: "清朝官差到大里杙查捕，林爽文等人集合抵抗。土地、生計和地方人群的衝突，讓戰事很快擴大。"
+    detail: "乾隆五十一年十一月下旬的衝突跨 1786 年末至 1787 年一月；不同年表有以十二月起端或一月豎旗為始。取西曆十二月標示起端，不把攻城併入這個日期。"
+    sides:
+      - {polity: "tw.lin-shuangwen", leaders: ["林爽文"]}
+      - {polity: "cn.qing"}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1787-lin-changhua
+    type: "battle"
+    title: "林爽文攻下彰化"
+    start: "1787-01"
+    place: "cn.changhua-qing"
+    importance: 2
+    kid: "林爽文的隊伍從大里杙攻下彰化縣城。縣城短時間由起事者掌握，附近許多村莊也被捲進戰事。"
+    detail: "據《欽定平定臺灣紀略》卷一，乾隆五十一年十一月二十九日攻陷彰化。該農曆日為西曆 1787 年一月。"
+    sides:
+      - {polity: "tw.lin-shuangwen", leaders: ["林爽文"]}
+      - {polity: "cn.qing", leaders: ["孫景燧","俞峻"]}
+    routes:
+      - {polity: "tw.lin-shuangwen", kind: "march", start: "1787-01", end: "1787-01", label: "攻入彰化", path: ["tw.dali",[120.598,24.086],"cn.changhua-qing"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1787-zhuang-fengshan
+    type: "battle"
+    title: "莊大田攻入鳳山舊城"
+    start: "1787-01"
+    place: "tw.zuoying"
+    importance: 2
+    kid: "南部莊大田的隊伍響應起事，攻入鳳山縣城。後來官兵與各地鄉勇在南部多次交戰。"
+    detail: "乾隆五十一年十二月前段，西曆一月下旬。鳳山縣城當時在興隆莊，今左營。"
+    sides:
+      - {polity: "tw.lin-shuangwen", leaders: ["莊大田"]}
+      - {polity: "cn.qing"}
+    sources: ["《欽定平定臺灣紀略》","陳文達《鳳山縣志》"]
+    status: draft
+
+  - id: tw.1787-lin-zhuzhan
+    type: "battle"
+    title: "起事隊伍攻到竹塹"
+    start: "1787-01"
+    place: "tw.hsinchu"
+    importance: 2
+    kid: "起事的隊伍北上到竹塹，官員和地方守衛受到衝擊。往後官軍又回到這一帶。"
+    detail: "乾隆五十一年十二月初六前後，折入 1787 年一月。官署失守及反覆控制的範圍有限。"
+    sides:
+      - {polity: "tw.lin-shuangwen"}
+      - {polity: "cn.qing"}
+    sources: ["《欽定平定臺灣紀略》","陳培桂《淡水廳志》"]
+    status: draft
+
+  - id: tw.1787-early-qing-reinforcements
+    type: "politics"
+    title: "福建兩路清軍增援"
+    start: "1787-02"
+    place: "cn.luermen-qing"
+    importance: 3
+    kid: "清廷先派黃仕簡和任承恩從福建帶兵渡過海峽，一路往南，一路往中部增援。"
+    detail: "乾隆五十二年正月初奏報兩路提督已帶兵渡臺。取西曆二月呈現，兩軍登岸日與清廷收到奏報日各異。"
+    sides:
+      - {polity: "cn.qing", leaders: ["黃仕簡","任承恩"]}
+      - {polity: "tw.lin-shuangwen"}
+    routes:
+      - {polity: "cn.qing", kind: "naval", start: "1787-02", end: "1787-02", label: "渡海增援", path: ["cn.xiamen-qing",[119.18,23.99],"cn.luermen-qing"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1787-zhuluo-siege
+    type: "siege"
+    title: "諸羅被圍"
+    start: "~1787-07"
+    end: "1787-12"
+    place: "cn.chiayi-qing"
+    importance: 2
+    kid: "林爽文一方包圍諸羅，城內糧食越來越少。守城的軍民等了幾個月，才等到清軍援兵。"
+    detail: "乾隆五十二年夏秋間圍城，取西曆七月排位；戰事有不同階段。"
+    sides:
+      - {polity: "tw.lin-shuangwen", leaders: ["林爽文"]}
+      - {polity: "cn.qing", leaders: ["柴大紀"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1787-fukangan-arrival
+    type: "battle"
+    title: "福康安從鹿港登陸"
+    start: "1787-12"
+    place: "cn.lukang-qing"
+    importance: 2
+    kid: "清廷改派福康安率軍到鹿港。他帶兵經彰化南下，替被圍多時的諸羅解圍。"
+    detail: "乾隆五十二年十一月初一至初八一帶，從鹿港登陸到解圍。按西曆十二月呈現。"
+    sides:
+      - {polity: "cn.qing", leaders: ["福康安","海蘭察"]}
+      - {polity: "tw.lin-shuangwen"}
+    routes:
+      - {polity: "cn.qing", kind: "naval", start: "1787-12", end: "1787-12", label: "援軍渡海", path: ["cn.xiamen-qing",[119.42,24.18],"cn.lukang-qing"]}
+      - {polity: "cn.qing", kind: "march", start: "1787-12", end: "1787-12", label: "南下解圍", path: ["cn.lukang-qing","cn.changhua-qing",[120.471,23.826],"tw.douliu","cn.chiayi-qing"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1787-chiayi-name
+    type: "politics"
+    title: "諸羅縣改名嘉義縣"
+    start: "1787-12"
+    place: "cn.chiayi-qing"
+    importance: 2
+    kid: "諸羅解圍後，乾隆皇帝把諸羅縣改名嘉義縣，表達對守城軍民的嘉許。"
+    detail: "乾隆五十二年十一月改名之諭，西曆十二月。改名、解圍、消息抵臺各有時間。"
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1788-lin-captured
+    type: "surrender"
+    title: "林爽文在山邊被捕"
+    start: "1788-02"
+    place: "tw.dongshi-miaoli"
+    importance: 2
+    kid: "清軍追捕往北山區移動的林爽文，最後在淡水廳的山邊擒獲他。"
+    detail: "乾隆五十三年正月，西曆二月；官方記作老衢崎附近，地望有歧說，地圖點僅示意苗栗北部山側方向。"
+    sides:
+      - {polity: "cn.qing", leaders: ["福康安"]}
+      - {polity: "tw.lin-shuangwen", leaders: ["林爽文"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1788-zhuang-captured
+    type: "surrender"
+    title: "莊大田在瑯嶠被捕"
+    start: "1788-03"
+    place: "tw.lonkiao"
+    importance: 2
+    kid: "清軍繼續追捕南部的莊大田，在瑯嶠一帶擒獲他。這場延續一年多的戰事接近尾聲。"
+    detail: "乾隆五十三年二月，主要捕獲日期落於西曆三月。"
+    sides:
+      - {polity: "cn.qing"}
+      - {polity: "tw.lin-shuangwen", leaders: ["莊大田"]}
+    sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
+    status: draft
+
+  - id: tw.1788-fengshan-seat
+    type: "politics"
+    title: "鳳山縣治移到埤頭"
+    start: "~1788-07"
+    place: "tw.fengshan"
+    importance: 3
+    kid: "鳳山縣城在戰事中受損，官府把縣治搬到埤頭街。今天高雄的鳳山老街一帶，就是新縣城所在。"
+    detail: "乾隆五十三年改治埤頭。取同年年中；興隆莊在道光年間重修石城，縣治仍在埤頭。"
+    sources: ["陳文達《鳳山縣志》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
