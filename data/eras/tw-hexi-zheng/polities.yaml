@@ -1,0 +1,139 @@
+# active 為時間軸內與臺灣海峽相關的活動時段，to 是排除端點。
+polities:
+  - id: cn.dutch-formosa
+    name: 荷蘭（東印度公司）
+    flag: 荷
+    color: "#D08B3A"
+    kind: court
+    active: {from: "1624-01", to: "1668-11"}
+    capitals:
+      - {from: "1624-01", place: tw.fenggui-fort, to: "1624-08"}
+      - {from: "1624-08", place: cn.dayuan-voc, to: "1662-02-09"}
+      - {from: "1664-08", place: cn.jilong-san-salvador, to: "1668-10-18"}
+    leaders:
+      - {name: 雷爾松, from: "1624-01", title: 澎湖艦隊司令}
+      - {name: 宋克, from: "1624-08", title: 大員長官}
+      - {name: 德・韋特, from: "1625-09", title: 代理大員長官}
+      - {name: 奴易茲, from: "1627-06", title: 大員長官}
+      - {name: 普特曼斯, from: "1629-06-21", title: 大員長官}
+      - {name: 范德堡, from: "1636-11-01", title: 大員長官}
+      - {name: 特勞牛斯, from: "1640-03-11", title: 大員長官}
+      - {name: 拉梅爾, from: "1643-02-25", title: 代理大員長官}
+      - {name: 卡隆, from: "1644-08-11", title: 大員長官}
+      - {name: 歐發瓦特, from: "1646-11-05", title: 代理大員長官}
+      - {name: 費爾勃格, from: "1649-06", title: 大員長官}
+      - {name: 凱薩, from: "1653-07-18", title: 大員長官}
+      - {name: 揆一, from: "1656-12-26", to: "1662-02-09", title: 大員長官}
+      - {name: 尼可拉斯・德・麥爾, from: "1664-08", to: "1665-10", title: 雞籠駐軍指揮官}
+      - {name: 諾貝爾, from: "1665-10", to: "1668-10", title: 雞籠商務員}
+    kid: 荷蘭東印度公司在港口築堡、做買賣，先在澎湖，再以大員為中心，最後一度回到雞籠。
+    sources: [荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集, 熱蘭遮城日誌, 曾華璧〈釋析十七世紀荷蘭人在臺灣的活動〉附表, 國家圖書館《臺灣歷史人物小傳》]
+  - id: cn.spanish-formosa
+    name: 西班牙（北臺灣）
+    flag: 西
+    color: "#C46B6B"
+    kind: court
+    active: {from: "1626-05", to: "1642-09"}
+    capitals:
+      - {place: cn.jilong-san-salvador, from: "1626-05", to: "1642-08-26"}
+    leaders:
+      - {name: 卡黎尼奧, from: "1626-05", to: "~1629-07", title: 北臺長官}
+      # 西班牙長官交接月份多未查定，約略以年中排位。
+      - {name: 阿爾卡拉索, from: "~1629-07", title: 雞籠長官}
+      - {name: 迪亞斯・巴雷拉, from: "~1632-07", title: 雞籠長官}
+      - {name: 加西亞・羅美羅, from: "~1634-07", title: 雞籠長官}
+      - {name: 赫南德斯, from: "~1635-07", title: 雞籠長官}
+      - {name: 帕洛米諾, from: "~1637-07", title: 雞籠長官}
+      - {name: 馬爾克斯, from: "~1639-07", title: 雞籠長官}
+      - {name: 波提羅, from: "~1640-07", to: "1642-08-26", title: 北臺末任長官}
+    kid: 西班牙從馬尼拉派船到雞籠和淡水守港，也有道明會士在附近傳教。
+    sources: [鮑曉鷗編《Spaniards in Taiwan》, 國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》, 國立臺灣歷史博物館海外史料〈福爾摩沙詳盡的地理與歷史〉第二冊, 熱蘭遮城日誌·1642年8月]
+  - id: cn.zheng-taiwan
+    name: 鄭氏
+    flag: 鄭
+    color: "#B0565E"
+    kind: warlord
+    active: {from: "~1646-12", to: "1683-10-08"}
+    identities:
+      - {from: "~1664-09", name: 東寧（鄭氏）, flag: 鄭}
+    capitals:
+      - {place: cn.xiamen-qing, from: "~1650-10", to: "1661-05"}
+      - {place: cn.chikan-voc, from: "1661-05", to: "1662-02-09"}
+      - {place: cn.dayuan-voc, from: "1662-02-09"}
+    leaders:
+      - {name: 鄭成功, from: "~1646-12", to: "1662-06-23"}
+      - {name: 鄭襲, from: "1662-06-23", to: "~1662-12", title: 臺灣暫掌軍政}
+      - {name: 鄭經, from: "~1662-12", to: "1681-03", title: 延平王}
+      - {name: 鄭克塽, from: "1681-03", title: 延平王}
+    kid: 鄭成功帶船隊來臺，鄭氏家族隨後在西南平原和澎湖駐兵、治理，也與海外做買賣。
+    sources: [楊英《從征實錄》, 江日昇《臺灣外記》, 《靖海紀事》, 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉]
+  - id: cn.ming
+    name: 明
+    flag: 明
+    color: "#B8433A"
+    kind: court
+    active: {from: "1624-01", to: "1662-06"}
+    identities:
+      - {from: "1644-06", name: 南明, flag: 明}
+    capitals:
+      - {place: cn.jinmen-qing, from: "1624-01", to: "~1646-12"}
+    leaders:
+      - {name: 朱由校, from: "1624-01", title: 天啟帝}
+      - {name: 朱由檢, from: "1627-10", to: "1644-04", title: 崇禎帝}
+      - {name: 明廷諸部, from: "1644-04", to: "1644-06", title: 北京與南京朝廷交替}
+      - {name: 朱由崧, from: "1644-06", to: "1645-06", title: 弘光帝}
+      - {name: 南明各部, from: "1645-06", to: "1645-08", title: 南明朝廷交替}
+      - {name: 朱聿鍵, from: "1645-08", to: "1646-10", title: 隆武帝}
+      - {name: 南明各部, from: "1646-10", to: "1646-12", title: 南明朝廷交替}
+      - {name: 朱由榔, from: "1646-12", to: "1662-06", title: 永曆帝}
+    kid: 明朝從福建派兵收回澎湖港口，也在金門等島駐守。明末起戰亂，南方另有南明朝廷。
+    sources: [明熹宗實錄·天啟四年, 明史·熹宗本紀與莊烈帝本紀, 小腆紀年附考, 國史館臺灣文獻館〈荷蘭治臺時期澎湖對外關係之探討〉]
+  - id: cn.qing
+    name: 清
+    flag: 清
+    color: "#3498AC"
+    kind: court
+    active: {from: "1636-05"}
+    capitals:
+      - {place: cn.penghu-ming, from: "1683-07", to: "1683-10"}
+      - {place: cn.chikan-voc, from: "1683-10"}
+    leaders:
+      - {name: 皇太極, from: "1636-05", to: "1643-09"}
+      - {name: 福臨, from: "1643-10", to: "1661-02", title: 順治帝}
+      - {name: 玄燁, from: "1661-02", title: 康熙帝}
+    kid: 清廷從福建派出船隊，先在澎湖打敗鄭氏，後來接管鄭氏在臺灣治理的地方。
+    sources: [清實錄·太宗、世祖與聖祖實錄, 施琅《靖海紀事》]
+  - id: tw.dadu
+    name: 大肚王國
+    flag: 肚
+    color: "#718B5D"
+    kind: people
+    active: {from: "~1640-12"}
+    capitals:
+      - {place: tw.dadu, from: "~1640-12", to: "~1670-07"}
+    leaders:
+      - {name: 甘仔轄・阿拉米, from: "~1640-12", to: "~1648-04", title: 大肚王}
+      - {name: 甘仔轄・馬祿, from: "~1648-04", to: "~1657-01", title: 荷方選定的繼承人}
+      - {name: 大肚各社頭人, from: "~1657-01", title: 村社領袖}
+    kid: 大肚溪附近有好幾個村社，部分村社共同推大肚王作首領，也各有自己的頭人。
+    sources: [熱蘭遮城日誌·1645年南路地方會議, 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉, 臺灣文獻〈大肚王轄下村社的糧荒危機及其繼承人選任〉]
+  - id: tw.lonkiao
+    name: 瑯嶠領主
+    flag: 瑯
+    color: "#6F87A1"
+    kind: people
+    active: {from: "~1636-07"}
+    capitals:
+      - {place: tw.lonkiao, from: "~1636-07", to: "~1642-12"}
+    kid: 臺灣南端有多個村社，瑯嶠的領主能號召其中一些村社，有時也和鄰近村社或荷蘭公司合作。
+    sources: [熱蘭遮城日誌·1642至1643年, 康培德〈荷蘭時期涉外事件〉]
+  - id: tw.beinan-alliance
+    name: 卑南覓村社聯盟
+    flag: 卑
+    color: "#8073A2"
+    kind: people
+    active: {from: "~1638-02"}
+    capitals:
+      - {place: tw.beinan, from: "~1638-02"}
+    kid: 卑南覓頭人能召集附近一些村社一起交涉，村社之間也各有自己的首領。
+    sources: [熱蘭遮城日誌·東部記事, 政治大學《臺灣原住民族事典》〈瑯嶠十八社〉, 康培德〈荷蘭時期涉外事件〉]

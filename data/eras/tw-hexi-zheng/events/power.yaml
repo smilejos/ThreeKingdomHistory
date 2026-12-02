@@ -1,0 +1,1361 @@
+events:
+  - id: tw.1624-ming-penghu
+    type: siege
+    title: 明軍渡海圍攻澎湖荷蘭堡
+    start: 1624-02
+    end: 1624-08
+    place: tw.fenggui-fort
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: [王夢熊]}
+      - {polity: cn.dutch-formosa, leaders: [雷爾松]}
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.jinmen-qing, tw.zhenhai-fort], start: 1624-02, end: 1624-02}
+    kid: 明朝派王夢熊帶兵到澎湖，築營準備逼退佔住港口的荷蘭東印度公司。
+    detail: 《明熹宗實錄》繫天啟四年正月明軍進兵，正月初二約當西曆2月20日。此處標風櫃尾荷堡，明軍立足點另在講美一帶。
+    sources:
+      - 《明熹宗實錄》天啟四年澎湖條
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）
+      - 國史館臺灣文獻館〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉
+    status: draft
+
+  - id: tw.1624-dutch-leave-penghu
+    type: surrender
+    title: 荷蘭人開始撤出澎湖
+    start: 1624-08
+    end: 1624-09
+    place: tw.fenggui-fort
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: [南居益]}
+      - {polity: cn.dutch-formosa, leaders: [宋克]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: retreat, path: [cn.penghu-ming, [119.79, 23.36], cn.dayuan-voc], start: 1624-08, end: 1624-09}
+    kid: 明軍包圍荷蘭人的堡壘。談判後，荷蘭人同意拆堡，另去大員設據點，明朝重新掌握澎湖港口。
+    detail: 天啟四年七月末的明荷交涉，對應西曆8月。荷方8月下旬開始拆堡及轉移，部分人員待到9月才離開。
+    sources:
+      - 《明熹宗實錄》天啟四年澎湖條
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）
+      - 國史館臺灣文獻館〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉
+    status: draft
+
+  - id: tw.1624-dutch-dayuan
+    type: founding
+    title: 荷蘭人到大員築城
+    start: 1624-08
+    place: cn.dayuan-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [宋克]}
+    kid: 荷蘭東印度公司把主要據點移到大員，築起堡壘，在這裡和來自各地的商人做買賣。
+    detail: 西曆8月起轉進大員，以這次開始經營永久據點為節點。之前已有臨時據點，築城經過多年，早期稱奧倫治城。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）
+      - 國史館臺灣文獻館〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉
+      - 文化部國家文化資產資料庫〈熱蘭遮堡遺構〉
+    status: draft
+
+  - id: tw.1625-chikan-land
+    type: politics
+    title: 公司與新港社交涉取得赤崁土地
+    start: 1625-01
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [宋克]}
+    kid: 新港社的頭人和荷蘭人商量土地的用途。公司用布匹取得一塊地，後來在那裡設倉庫。
+    detail: 宋克書信記西曆1月20日會面。公司文書使用購買語彙。這筆交易的地點與用途不可視為整個赤崁或新港社主權的移交。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1626-spanish-jilong
+    type: founding
+    title: 西班牙在雞籠築聖薩爾瓦多城
+    start: 1626-05
+    place: cn.jilong-san-salvador
+    importance: 1
+    sides:
+      - {polity: cn.spanish-formosa, leaders: [卡黎尼奧]}
+    routes:
+      - {polity: cn.spanish-formosa, kind: naval, path: [tw.manila, [122.25, 22.04], [122.2, 24.57], cn.jilong-san-salvador]}
+    kid: 西班牙船隊從馬尼拉開到雞籠，在港口的小島築城，想守住北上的航線。
+    detail: 5月進入雞籠港，5月16日在社寮島舉行佔領儀式。據點在今和平島，沿途經臺灣東岸。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 〈The Church of Todos los Santos in Kelang (Keelung, Taiwan)〉所整理的和平島發掘與文書
+    status: draft
+
+  - id: tw.1627-sinkang-japan
+    type: politics
+    title: 新港社有人隨日本商船赴日
+    start: ~1627-06
+    place: tw.sinkang
+    importance: 2
+    kid: 日本商人和公司爭吵時，帶幾位新港社居民到日本，讓幕府聽到另一方的說法。
+    detail: 1627年夏，暫以6月排位。新港社代表隨日方赴日。日商以新港社名義向幕府交涉。現存文字主要出自日、荷兩方，無法確知全社的授權與立場。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅱ（1627–1629）
+      - 日本國土交通省觀光廳〈濱田彌兵衛碑〉及荷蘭公司書信所見的朱印船交涉
+    status: draft
+
+  - id: tw.1628-hamada
+    type: politics
+    title: 濱田彌兵衛事件
+    start: 1628-06
+    end: 1628-07
+    place: cn.dayuan-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [奴易茲]}
+    people:
+      - 濱田彌兵衛
+      - 奴易茲
+    kid: 日本商人濱田彌兵衛不滿荷蘭公司阻撓交易，扣住長官奴易茲。雙方談妥交換人質，濱田才離開。
+    detail: 6月29日在大員爆發挾持，7月4日達成和解。日、荷兩方對責任說法不同，交涉重點包括通商規則、貨物與人員。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅱ（1627–1629）
+      - 日本國土交通省觀光廳〈濱田彌兵衛碑〉及荷蘭公司書信所見的朱印船交涉
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1628-spanish-tamsui
+    type: founding
+    title: 西班牙在淡水河口設據點
+    start: ~1628-12
+    place: cn.danshui-fort
+    importance: 2
+    sides:
+      - {polity: cn.spanish-formosa, leaders: [西班牙北臺守軍]}
+    kid: 西班牙人到淡水河口設下守港據點。這裡可以停船和交易，也能沿河和附近村社往來。
+    detail: 以1628年末代表進駐階段，確月未定。《淡水鎮志》區分1628年登陸與1629年築成聖多明哥城。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 《淡水鎮志·政事志、地理志》
+    status: draft
+
+  - id: tw.1629-mattau-river
+    type: battle
+    title: 麻豆社與荷軍在溪邊交戰
+    start: 1629-06
+    place: cn.mattau-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司士兵]}
+    people:
+      - 麻豆社居民
+    routes:
+      - {polity: cn.dutch-formosa, kind: retreat, path: [cn.mattau-voc, cn.chikan-voc]}
+    kid: 荷蘭軍隊到麻豆一帶活動，返程時遇上麻豆社人攻擊，許多士兵沒能回去。雙方的關係更緊張了。
+    detail: 日誌回述麻豆社在渡溪時伏擊荷方部隊。兵數與渡溪點有不同說法。路線只顯示荷軍從麻豆方向撤向赤崁，不標推測的渡口。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1630-sinkang-relocation
+    type: migration
+    title: 新港社居民曾暫離村落
+    start: ~1630-01
+    place: tw.sinkang
+    importance: 3
+    kid: 鄰近村社的衝突讓新港社一些人暫時離家，在靠近荷蘭據點的地方避難，之後又陸續返回。
+    detail: 日誌1629年末至1630年初記錄新港社避難及交涉。以兩年之交作代表月，避難時程因人而異。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1630-baccluan-truce
+    type: alliance
+    title: 目加溜灣社和麻豆社與公司暫時停戰
+    start: 1630-02
+    place: tw.baccluan
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    kid: 先前的衝突讓附近幾個村社很不安。麻豆社和目加溜灣社的頭人與荷蘭公司交涉，約定暫時停戰。
+    detail: 《熱蘭遮城日誌》記1630年2月談妥限期和約。1629年末也已有停火交涉，本卡以正式約定的月份排位。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 政治大學《臺灣原住民族事典》〈麻豆事件〉
+    status: draft
+
+  - id: tw.1632-nuyts-japan
+    type: politics
+    title: 荷蘭公司把奴易茲交給日本
+    start: ~1632-12
+    place: tw.nagasaki
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [奴易茲]}
+    kid: 大員的衝突讓荷蘭公司在日本的生意受阻。公司把前長官奴易茲送交日方，希望重開商路。
+    detail: 以1632年底代表交接階段，確月未採。日方其後恢復荷商活動，奴易茲到1636年才獲釋。
+    sources:
+      - 日本國土交通省觀光廳〈濱田彌兵衛碑〉及荷蘭公司書信所見的朱印船交涉
+      - 程紹剛譯《荷蘭人在福爾摩莎（1624–1662）》所收東印度事務報告
+    status: draft
+
+  - id: tw.1633-liaoluo
+    type: battle
+    title: 鄭芝龍在料羅灣打敗荷蘭船隊
+    start: 1633-10
+    place: cn.liaoluo-bay
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: [鄭芝龍]}
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    winner: cn.ming
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.penghu-ming, [118.7, 23.99], cn.liaoluo-bay]}
+    kid: 荷蘭船隊想迫使明朝開放貿易。鄭芝龍帶領明軍出海，在金門附近擊退了荷蘭船隊。
+    detail: 明方記崇禎六年九月二十，與荷方西曆10月22日相對。荷船在戰前多次活動，航線只取澎湖至金門外海方向。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+      - 國立臺灣圖書館《臺灣學通訊》〈崇禎明荷海戰〉及1633年荷方日誌
+    status: draft
+
+  - id: tw.1635-mattau
+    type: battle
+    title: 荷蘭公司攻打麻豆社
+    start: 1635-11
+    place: cn.mattau-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    winner: cn.dutch-formosa
+    people:
+      - 麻豆社居民
+      - 新港社盟友
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [cn.chikan-voc, tw.sinkang, cn.mattau-voc]}
+    kid: 公司和新港社等盟友出兵，想為先前的衝突報復，也想擴大勢力。麻豆社戰敗，和公司談和。
+    detail: 荷方西曆11月23日出兵。荷方寫作征討，本卡同時交代1629年衝突和公司推進統治的背景。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1635-mattau-agreement
+    type: alliance
+    title: 麻豆社長老與荷蘭公司議和
+    start: 1635-12
+    place: cn.dayuan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    kid: 麻豆社長老到大員談和。公司要求麻豆社遵守和約，之後也拿類似條件向其他村社交涉。
+    detail: 西曆12月18日的麻豆協約是荷方留下的文本。和約顯示公司索求的權力，村社實際能作的決定仍需逐社觀察。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+    status: draft
+
+  - id: tw.1635-taccarian
+    type: battle
+    title: 荷蘭軍向搭加里揚社用兵
+    start: 1635-12
+    place: tw.taccarian
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    people:
+      - 搭加里揚社居民
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [cn.chikan-voc, [120.34, 22.83], [120.48, 22.69], tw.taccarian]}
+    kid: 荷蘭公司出兵到屏東平原，和搭加里揚社交戰。附近的村社後來也面對公司要求談和的壓力。
+    detail: 荷方在麻豆行動後轉向南部，日誌記西曆12月的搭加里揚戰事。搭加里揚社只取東港溪中下游的代表點。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1636-peace-assembly
+    type: alliance
+    title: 荷蘭公司召集村社舉行和會
+    start: 1636-02
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    kid: 不同村社的頭人到赤崁和公司見面、確認和約。這場聚會成了日後地方會議的先例。
+    detail: 西曆2月歸順集會。與1641年較制度化的首次地方會議及1644年南北分日會議分開。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 〈荷蘭時代嘉義地區二三事〉所引地方會議出席記錄
+    status: draft
+
+  - id: tw.1636-lamay
+    type: battle
+    title: 小琉球事件
+    start: 1636-04
+    end: 1636-05
+    place: tw.lamay
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+    people:
+      - 小琉球島民
+      - 荷蘭公司軍隊
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.09, 22.64], tw.lamay]}
+    kid: 先前有船員在小琉球遇害。荷蘭公司出兵報復，許多島民受害或被迫離開家園。
+    detail: 荷方檔案記1636年4至5月的主要攻擊，後續拘押及遷移延續數年。荷方紀錄的傷亡與流放統計有差異。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 曹永和、包樂史〈小琉球原住民的消失：重拾失落臺灣歷史之一頁〉
+    status: draft
+
+  - id: tw.1636-tamsui-resistance
+    type: siege
+    title: 淡水河口村社反抗西班牙守軍
+    start: ~1636-09
+    place: cn.danshui-fort
+    importance: 2
+    sides:
+      - {polity: cn.spanish-formosa, leaders: [淡水守軍]}
+    kid: 有些淡水居民反對西班牙守軍徵收的負擔，聯手攻打堡壘。西班牙守軍仍留在淡水。
+    detail: 西班牙報告記1636年的反抗。本卡以秋季排位，確月及參加村社範圍仍需對讀各份報告。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 《淡水鎮志·政事志、地理志》
+    status: draft
+
+  - id: tw.1638-beinan-gold-contact
+    type: politics
+    title: 荷蘭公司到卑南覓打聽金礦
+    start: ~1638-02
+    place: tw.beinan
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭探勘人員]}
+      - {polity: tw.beinan-alliance, leaders: [卑南覓頭人]}
+    kid: 公司聽說東部有黃金，派人到卑南覓詢問。當地的村社本來就有人往來和交易。
+    detail: 康培德根據荷方檔案繫於1638年初，2月作排位。卑南覓是地方政治中心，探問不構成管轄。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 國史館臺灣文獻館〈東臺灣歷史與原住民文化研習營〉，卑南探金及移墾資料
+      - 政治大學《臺灣原住民族事典》〈瑯嶠十八社〉所述卑南覓村社聯盟
+    status: draft
+
+  - id: tw.1638-spanish-leave-tamsui
+    type: politics
+    title: 西班牙撤出淡水堡
+    start: ~1638-07
+    place: cn.danshui-fort
+    importance: 2
+    sides:
+      - {polity: cn.spanish-formosa, leaders: [西班牙淡水守軍]}
+    kid: 馬尼拉方面想節省駐軍，把剩下的兵力集中到雞籠。淡水堡撤去，河口村社仍在原地生活。
+    detail: 1637年有裁撤決定，1638年為執行年。資料以年中排位，未取傳抄資料的某一日。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 《淡水鎮志·政事志、地理志》
+    status: draft
+
+  - id: tw.1641-first-landdag
+    type: politics
+    title: 公司把各社聚會辦成地方會議
+    start: 1641-04
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [特勞牛斯]}
+    kid: 公司邀各社頭人到赤崁，讓他們代表自己的村社。來開會的也包括諸羅山社的人。
+    detail: 荷方常以1641年為第一屆正式地方會議，與1636年歸順集會、1644年分區制度區別。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 〈荷蘭時代嘉義地區二三事〉所引地方會議出席記錄
+    status: draft
+
+  - id: tw.1641-first-keelung-attack
+    type: siege
+    title: 荷蘭船隊第一次攻雞籠未成
+    start: 1641-08
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭遠征船隊]}
+      - {polity: cn.spanish-formosa, leaders: [西班牙雞籠守軍]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.45, 24.88], [121.27, 25.32], [121.79, 25.2], cn.jilong-san-salvador]}
+    kid: 荷蘭公司派船到雞籠，想迫使西班牙守軍離開。守軍拒絕，這回船隊空手而返。
+    detail: 西曆1641年8月行動先於翌年的攻城。北上路線僅示意外海抵達雞籠。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 鮑曉鷗〈十七世紀西班牙文獻資料中的台灣北部原住民〉及其整理的西班牙史料
+    status: draft
+
+  - id: tw.1642-keelung-falls
+    type: siege
+    title: 荷蘭攻下雞籠，西班牙退出
+    start: 1642-08
+    place: cn.jilong-san-salvador
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭遠征船隊]}
+      - {polity: cn.spanish-formosa, leaders: [波提羅]}
+    winner: cn.dutch-formosa
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.45, 24.88], [121.24, 25.3], [121.79, 25.2], cn.jilong-san-salvador]}
+    kid: 荷蘭公司攻下雞籠港的堡壘，西班牙守軍投降離開。兩國在臺灣的爭奪告一段落。
+    detail: 荷、西檔案記西曆8月下旬攻守及交城。淡水先前已被西班牙撤空，荷方在這次行動後設據點。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 鮑曉鷗〈十七世紀西班牙文獻資料中的台灣北部原住民〉及其整理的西班牙史料
+    status: draft
+
+  - id: tw.1642-favorlang-agreement
+    type: alliance
+    title: 虎尾壟與荷蘭公司停止交戰
+    start: 1642-12
+    place: tw.favorlang
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    kid: 荷蘭公司與虎尾壟一帶的村社反覆交戰。雙方談和後，公司往中部更容易了，村社也仍由各自的頭人管理。
+    detail: 荷方材料傳世有缺，參康培德所考1642年底公司與虎尾壟交涉。今虎尾壟社地望僅取彰雲交界的代表點。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1642-lonkiao-conflict
+    type: battle
+    title: 荷蘭公司與瑯嶠領主交戰
+    start: ~1642-12
+    place: tw.lonkiao
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+      - {polity: tw.lonkiao, leaders: [瑯嶠領主]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [cn.chikan-voc, [120.47, 22.51], [120.64, 22.24], tw.lonkiao]}
+    kid: 瑯嶠領主曾和荷蘭人合作，雙方後來發生衝突。公司派兵到南端一帶，附近村社也受到波及。
+    detail: 研究據檔案繫於1642年底。確日與進兵道路不明，路線只示西南平原至恆春半島的大方向。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1642-beinan-expedition
+    type: battle
+    title: 荷蘭公司出兵卑南附近
+    start: ~1642-12
+    place: tw.beinan
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [tw.beinan, tw.likavung, tw.tamalrakaw]}
+    kid: 公司有人在卑南駐地遇害，便派兵攻打附近村社。軍隊其後又向北尋找黃金。
+    detail: 東部征戰繫於1642年，與瑯嶠領主衝突後續的確切先後仍須對讀。路線示卑南覓至呂家、大巴六九的區域方向。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1642-dutch-tamsui-post
+    type: politics
+    title: 荷蘭公司在淡水河口設駐點
+    start: ~1642-12
+    place: cn.danshui-fort
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭淡水守軍]}
+    kid: 打下雞籠後，荷蘭公司又派人到淡水河口看守港道。河口附近仍有不少各自生活的村社。
+    detail: 以1642年後段北部駐地開始運作為節點，取年底，現存安東尼堡營造另列。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 《淡水鎮志·政事志、地理志》
+      - 新北市立淡水古蹟博物館《「紅毛城與淡水發展歷史」資料盤點回顧》
+    status: draft
+
+  - id: tw.1643-vadan-expedition
+    type: battle
+    title: 荷蘭尋金隊與馬太鞍社交戰
+    start: 1643-05
+    place: tw.vadan
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    people:
+      - 馬太鞍社居民
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [tw.beinan, [121.24, 23.1], [121.38, 23.42], tw.vadan]}
+    kid: 公司尋找金礦的隊伍北上，在馬太鞍一帶與村社交戰。居民各自守護自己的土地。
+    detail: 康培德據荷方材料繫於1643年5月。路線示由卑南往花東縱谷北行，途經點為方向示意。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉
+    status: draft
+
+  - id: tw.1644-lanyu-landfall
+    type: politics
+    title: 荷蘭船隊到蘭嶼
+    start: 1644-02
+    place: tw.lanyu
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    kid: 公司派船到蘭嶼，留下外來者到訪的記錄。達悟族祖先仍在島上維持自己的生活。
+    detail: 康培德據荷方文書繫西曆1644年2月，只標島嶼代表點，登岸確點未定。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉
+      - 《原住民族文獻》蘭嶼—巴丹考古與達悟口述歷史研究
+    status: draft
+
+  - id: tw.1644-district-landdag
+    type: politics
+    title: 地方會議分南北舉行
+    start: 1644-03
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    kid: 到會的村社變多了。公司讓南部與北部村社的頭人分開開會，藉此傳達命令、維持和約。
+    detail: 1644年3月已有分日記錄，如3月21日的會議與出席社。東部、淡水另設會議的形成有先後，可依實際出席社名追查。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 〈荷蘭時代嘉義地區二三事〉所引地方會議出席記錄
+    status: draft
+
+  - id: tw.1644-shuili-dadu
+    type: battle
+    title: 荷蘭公司攻打大肚溪附近的水裡社
+    start: 1644-10
+    place: tw.shuili-dadu
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [公司遠征軍]}
+      - {polity: tw.dadu, leaders: [水裡社]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [[120.69, 24.42], [120.58, 24.27], tw.shuili-dadu]}
+    kid: 荷蘭軍隊攻打大肚王國旗下的水裡社。這一帶有好幾個村社，它們後來各自面對公司的要求。
+    detail: 康培德引荷方日誌繫西曆1644年10月，帶隊者為 Pieter Boon。河口古道與舊水裡社位置未確，路線依文獻所記，由北方越過大甲溪、大安溪向南，僅示區域方向。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉
+    status: draft
+
+  - id: tw.1645-dadu-agreement
+    type: alliance
+    title: 大肚王在地方會議與公司訂約
+    start: 1645-04
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+      - {polity: tw.dadu, leaders: [甘仔轄・阿拉米]}
+    kid: 大肚王帶著旗下村社的代表參加會議，同意一部分公司要求。大肚王及各社仍保有自己的頭人與地方事務。
+    detail: 1645年4月南路地方會議的歸順儀式見荷方記載。十五社分布跨溪兩岸，政治網絡不等於後世族群界線。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1645-sapat-post
+    type: politics
+    title: 荷蘭人在掃叭社一帶設駐點
+    start: ~1645-12
+    place: tw.sapat
+    importance: 2
+    kid: 幾次尋金和交戰後，公司的人到了花東縱谷的掃叭社附近，在當地停駐。許多村社仍由自己的頭人管理。
+    detail: 研究將這一波行動繫於1645至1646年。以兩年之交排位，確切駐地與有效管理範圍存疑。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1646-zheng-bases
+    type: founding
+    title: 鄭氏軍隊逐漸以金廈為基地
+    start: ~1646-12
+    place: cn.jinmen-qing
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功, 鄭彩, 鄭聯]}
+    kid: 清軍進入福建後，鄭氏不同支系先後在金門、廈門立足。鄭成功稍後掌握這些基地，用來招兵、調船和運糧。
+    detail: 南明隆武二年鄭芝龍降清後的變局。金廈最初有鄭彩、鄭聯等支系，鄭成功至永曆四年（1650）進一步收攏。此取1646年底代表鄭氏集團形成，非兩島同日換手。
+    sources:
+      - 江日昇《臺灣外記》
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 金門縣文化局《金門城》與金門地方文化館研究
+    status: draft
+
+  - id: tw.1650-zheng-unifies-bases
+    type: politics
+    title: 鄭成功掌握廈門基地
+    start: ~1650-10
+    place: cn.xiamen-qing
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    kid: 廈門原由鄭氏家族的另一支掌管。鄭成功取得廈門，把它變成自己出海和運糧的重要基地。
+    detail: 永曆四年秋鄭成功取得廈門，按西曆秋季暫列10月。這筆寫鄭氏內部分支權力集中。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 金門縣文化局《金門城》與金門地方文化館研究
+    status: draft
+
+  - id: tw.1652-guo-huaiyi
+    type: battle
+    title: 郭懷一事件
+    start: 1652-09
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [費爾勃格]}
+    people:
+      - 郭懷一
+      - 反抗的漢人農民
+      - 參戰的村社居民
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.dayuan-voc, [120.176, 23.01], cn.chikan-voc]}
+    kid: 郭懷一和一些漢人農民不滿重稅，起來反抗荷蘭公司。公司聯合部分原住民村社出兵，反抗很快被壓下。
+    detail: 事件發於西曆9月上旬，當時荷方報告與其他文書可補日誌缺頁。重稅、徵收方式及地方關係皆是背景，傷亡數字各記載不同。路線取赤崁至大員外堡方向。
+    sources:
+      - 〈中國移民對抗荷蘭東印度公司：1652年臺灣的郭懷一事件〉，《臺灣文獻》
+      - 程紹剛譯《荷蘭人在福爾摩莎（1624–1662）》所收公司報告
+    status: draft
+
+  - id: tw.1654-village-lease
+    type: politics
+    title: 公司用競標交出村社交易權
+    start: ~1654-08
+    place: cn.chikan-voc
+    importance: 3
+    kid: 商人向荷蘭公司出價，得標的人才能到指定村社做生意。這讓公司收得到錢，也影響居民可以和誰交易。
+    detail: 贌社制度在1640年代已形成。以1654年恢復保存的日誌所見運作期代表，8月僅供排位，非制度創始月。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第三冊（1648–1655）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1655-tamsui-villages
+    type: battle
+    title: 淡水附近村社起而反抗公司
+    start: ~1655-07
+    place: cn.danshui-fort
+    importance: 3
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [淡水守軍]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [cn.danshui-fort, [121.46, 25.12]]}
+    kid: 淡水一帶有些村社反抗荷蘭東印度公司。堡壘和河岸的村社從來都要靠交涉或武力維持關係。
+    detail: 《淡水鎮志》以1655年繫反抗，起訖月和道路未確。用河口堡與下游河域示意事件所在，不指定交戰部落界線。
+    sources:
+      - 《淡水鎮志·政事志、地理志》
+      - 江樹生譯註《熱蘭遮城日誌》第三冊（1648–1655）
+    status: draft
+
+  - id: tw.1657-ho-pin-envoy
+    type: politics
+    title: 荷蘭公司請何斌赴廈門談通商
+    start: ~1657-07
+    place: cn.xiamen-qing
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [揆一, 何斌]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    kid: 海上的買賣受戰事影響，荷蘭長官派熟悉兩方語言的何斌去廈門，和鄭成功交涉。
+    detail: 1657年何斌出使、取得通商告示。不同階段月分有別，取年中作代表。何斌後來轉投鄭方。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 江樹生譯註《熱蘭遮城日誌》相關貿易條與陳國棟研究〈鄭經時代的東亞海域〉
+    status: draft
+
+  - id: tw.1659-zheng-nanjing
+    type: siege
+    title: 鄭成功北攻南京失利
+    start: 1659-07
+    end: 1659-08
+    place: cn.nanjing-qing
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.qing, leaders: [南京清軍]}
+    winner: cn.qing
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.wusongkou-qing, cn.jiangyin-qing, cn.zhenjiang-qing, cn.nanjing-qing]}
+    kid: 鄭成功從海上進入長江，帶兵逼近南京。清軍反擊，鄭軍只好退回東南沿海。
+    detail: 永曆十三年六月至七月的長江戰事，南京附近決戰在西曆夏季。月序以七月南京圍攻為起點。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 《清實錄》世祖、聖祖實錄相關各年月
+    status: draft
+
+  - id: tw.1661-luermen
+    type: battle
+    title: 鄭成功由鹿耳門進入臺江
+    start: 1661-04
+    place: cn.luermen-qing
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.dutch-formosa, leaders: [揆一]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.liaoluo-bay, cn.penghu-ming, [119.93, 23.21], cn.luermen-qing, tw.heliao]}
+    kid: 鄭成功的船隊從金門出發，經過澎湖，趁漲潮通過鹿耳門，再到禾寮港上岸。
+    detail: 《從征實錄》記永曆十五年三月二十三發料羅、四月初一進鹿耳門泊禾寮港，中研院曆表折4月29日，荷方記4月30日。潮水有兩方記載，確切登岸區域取代表點。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 中研院臺灣歷史文化地圖〈鄭成功登臺路線〉
+    status: draft
+
+  - id: tw.1661-beishanwei
+    type: battle
+    title: 鄭軍與荷軍在北汕尾交戰
+    start: 1661-04
+    place: tw.beishanwei
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [陳澤]}
+      - {polity: cn.dutch-formosa, leaders: [貝德爾]}
+    winner: cn.zheng-taiwan
+    routes:
+      - {polity: cn.dutch-formosa, kind: march, path: [cn.dayuan-voc, [120.14, 23.025], tw.beishanwei]}
+    kid: 鄭軍登岸後，荷蘭軍隊出來阻擋。雙方在沙洲附近交戰，荷軍退回堡壘。
+    detail: 荷方日誌和鄭方《從征實錄》都記登陸當日（西曆4月30日，鄭方永曆十五年四月初一）的交戰，雙方對經過的敘述有差。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+    status: draft
+
+  - id: tw.1661-provintia-surrenders
+    type: surrender
+    title: 赤崁的普羅民遮城先投降
+    start: 1661-05
+    place: tw.provintia
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.dutch-formosa, leaders: [毛士]}
+    kid: 鄭軍包圍赤崁的普羅民遮城。守軍缺少水和外援，決定交城。海那頭的熱蘭遮城仍繼續抵抗。
+    detail: 荷日誌記5月4日交城。鄭方記事在永曆十五年四月初。兩城隔著當時的臺江內海。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+    status: draft
+
+  - id: tw.1661-zeelandia-siege
+    type: siege
+    title: 鄭軍圍住熱蘭遮城
+    start: 1661-05
+    end: 1662-02
+    place: cn.dayuan-voc
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.dutch-formosa, leaders: [揆一]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.chikan-voc, [120.18, 23.027], cn.dayuan-voc], start: 1661-05, end: 1661-05}
+    kid: 大員的堡壘守得很牢，鄭成功改用長期包圍，讓城內難以取得糧食。守軍等了好幾個月的援船。
+    detail: 圍城由永曆十五年四月、約西曆5月初逐步成形，翌年2月議降，烏特勒支堡失守另有事件。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+    status: draft
+
+  - id: tw.1661-chengtian
+    type: politics
+    title: 鄭成功設承天府與天興、萬年兩縣
+    start: 1661-05
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    kid: 鄭成功讓赤崁成為辦事中心，設承天府管理附近地方，再用天興、萬年兩縣分理南北。
+    detail: 《從征實錄》將設東都明京、承天府和兩縣繫永曆十五年四月，西曆5月為施政的代表月。縣名管轄與軍隊實際所到範圍分開。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
+    status: draft
+
+  - id: tw.1661-zhuzhan-garrison
+    type: politics
+    title: 鄭氏軍屯向竹塹方向推進
+    start: ~1661-07
+    place: tw.zhuzhan
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [左先鋒鎮, 援剿後鎮]}
+    kid: 鄭成功派各鎮到南北開墾。派往北路的軍隊到了新港仔與竹塹附近，當地的道卡斯村社仍有自己的頭人。
+    detail: 《從征實錄》繫永曆十五年六月左先鋒鎮等駐北路新港仔與竹塹，西曆6月26日起至7月下旬，取7月排位。各鎮營地點和長期駐守範圍仍未確定。
+    sources:
+      - 《新竹市志·清代之農墾組織》明鄭段
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 中研院臺灣歷史文化地圖〈明鄭屯墾地區分布圖〉及所引營盤田研究
+    status: draft
+
+  - id: tw.1661-batavia-relief
+    type: battle
+    title: 巴達維亞援船抵達大員
+    start: 1661-08
+    end: 1661-09
+    place: cn.dayuan-voc
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [揆一, 考烏]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    routes:
+      - {polity: cn.dutch-formosa, kind: naval, path: [[119.92, 22.82], [120.09, 22.95], cn.dayuan-voc], start: 1661-08, end: 1661-08}
+    kid: 守軍等到巴達維亞來的船隊，有些人和物資進了城。援船仍未能替熱蘭遮城解圍。
+    detail: 荷方援軍8月抵達，受風浪影響後陸續進入。路線只畫大員近海，戰鬥與交涉延續到下一月。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+    status: draft
+
+  - id: tw.1661-coastal-evacuation
+    type: migration
+    title: 清廷下令沿海居民內遷
+    start: 1661-09
+    place: cn.xiamen-qing
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: [清廷]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    kid: 清廷想截斷鄭軍取得糧食的管道，命部分沿海居民離開家園。福建等地的人被迫搬到內地。
+    detail: 《清實錄》與清方文獻繫順治十八年八月發令，折合西曆9月前後。各省與各縣實施期不同。
+    sources:
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 金門縣文化局《金門城》與金門地方文化館研究
+    status: draft
+
+  - id: tw.1661-dutch-north-exit
+    type: politics
+    title: 荷蘭軍撤出淡水等北部據點
+    start: 1661-11
+    place: cn.danshui-fort
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    kid: 鄭軍在西南圍城時，荷蘭公司撤走淡水等北部守軍。港口附近的村社繼續由自己管理。
+    detail: 以淡水守軍西曆11月撤出為準。雞籠撤守過程分批，和1664年荷方重新入據分開記。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 《淡水鎮志·政事志、地理志》
+      - 國立臺灣圖書館《臺灣學通訊》〈荷蘭東印度公司在雞籠的統治與貿易〉
+    status: draft
+
+  - id: tw.1662-utrecht
+    type: battle
+    title: 鄭軍攻下烏特勒支堡
+    start: 1662-01
+    place: tw.utrecht
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.dutch-formosa, leaders: [揆一]}
+    winner: cn.zheng-taiwan
+    routes:
+      - {polity: cn.zheng-taiwan, kind: march, path: [[120.162, 22.995], tw.utrecht]}
+    kid: 小堡在熱蘭遮城旁較高的沙丘上。鄭軍攻下它之後，城裡的守軍更難繼續守下去。
+    detail: 西曆1月25日為主要戰鬥，約當永曆十五年十二月初，遺址只標大員沙丘代表點。路線為相鄰兩處的攻城方向。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+    status: draft
+
+  - id: tw.1662-zeelandia-surrenders
+    type: surrender
+    title: 荷蘭守軍投降，交出熱蘭遮城
+    start: 1662-02
+    place: cn.dayuan-voc
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+      - {polity: cn.dutch-formosa, leaders: [揆一]}
+    kid: 圍城持續大約九個月，荷蘭長官揆一終於和鄭成功簽約。守軍撤離，鄭軍接管熱蘭遮城。
+    detail: 西曆2月1日簽約，2月9日交鑰匙，艦隊其後離港。鄭方繫永曆十五年十二月，日數有十二、十三日等記法，採荷方合約與日誌定西曆節點。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 1662年2月1日鄭成功與揆一議和條約，收於《熱蘭遮城日誌》第四冊
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+    status: draft
+
+  - id: tw.1662-yongli-death
+    type: death
+    title: 永曆帝遇害，鄭氏沿用年號
+    start: 1662-05
+    place: cn.kunming-qing
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: [朱由榔]}
+      - {polity: cn.qing, leaders: [吳三桂]}
+    kid: 南明的永曆帝在昆明遇害。鄭氏在臺灣還是沿用永曆年號，表明自己仍支持明朝。
+    detail: 清方文獻繫康熙元年四月，常見四月十五、二十五兩說，換算均在西曆5月。
+    sources:
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 徐鼒《小腆紀年附考》永曆十六年條
+    status: draft
+
+  - id: tw.1662-koxinga-death
+    type: death
+    title: 鄭成功在臺灣去世
+    start: 1662-06
+    place: cn.dayuan-voc
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭成功]}
+    kid: 接管熱蘭遮城幾個月後，鄭成功病逝。誰要接掌鄭氏政權，臺灣和金門的將領各有主張。
+    detail: 《從征實錄》終於永曆十六年五月鄭成功去世。通行日期為西曆6月23日，死因說法不一，兒童說明採病逝。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 江日昇《臺灣外記》
+    status: draft
+
+  - id: tw.1662-zheng-jing-succeeds
+    type: succession
+    title: 鄭經渡海接掌臺灣
+    start: ~1662-11
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經, 鄭襲]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.liaoluo-bay, [119.72, 23.34], cn.luermen-qing, tw.heliao]}
+    kid: 一部分將領推舉鄭成功的弟弟鄭襲。鄭成功的兒子鄭經從金門渡海，最後接掌臺灣的政權。
+    detail: 以永曆十六年十月渡臺為節點（西曆11至12月），11月作排位。鄭襲此前在臺主持政務。另有敘事繫決戰及會面於農曆十一月。
+    sources:
+      - 江日昇《臺灣外記》
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 《臺灣鄭氏紀事》卷中、《續明紀事本末》卷七所記爭位
+    status: draft
+
+  - id: tw.1663-qing-voc-jinxia
+    type: battle
+    title: 清軍與荷蘭船隊攻入金廈
+    start: 1663-11
+    place: cn.liaoluo-bay
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: [耿繼茂, 施琅]}
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭經, 周全斌]}
+    winner: cn.qing
+    routes:
+      - {polity: cn.qing, kind: naval, path: [cn.quanzhou-tang, [118.82, 24.54], [118.52, 24.33], cn.liaoluo-bay]}
+    kid: 清軍聯合荷蘭船隊，向鄭經的金門、廈門基地進攻。鄭軍後來離開兩島，轉守其他港口。
+    detail: 清史繫康熙二年十月，進攻與撤出換算為西曆11月。路線示清荷由福建沿海到金門水域。
+    sources:
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 賴永祥〈清荷征鄭始末〉，《臺灣風物》4卷2、3期
+      - 金門縣文化局《金門城》與金門地方文化館研究
+    status: draft
+
+  - id: tw.1664-dutch-return-keelung
+    type: politics
+    title: 荷蘭人回到雞籠港設據點
+    start: 1664-08
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [尼可拉斯・德・麥爾]}
+    kid: 公司在大員失去基地後，又派船到雞籠。這次主要利用雞籠港守堡、做貿易。
+    detail: 西曆8月27日重新入據。荷方駐地局限雞籠港及近處，與清軍合作經過、對臺西南的企圖另見荷方文書。
+    sources:
+      - 國立臺灣圖書館《臺灣學通訊》〈荷蘭東印度公司在雞籠的統治與貿易〉
+      - 賴永祥〈清荷征鄭始末〉，《臺灣風物》4卷2、3期
+    status: draft
+
+  - id: tw.1664-dongning
+    type: politics
+    title: 鄭經把東都改稱東寧
+    start: ~1664-09
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經]}
+    kid: 鄭經把東都改稱東寧，天興、萬年由縣升為州。他也設官員管理南路、北路和澎湖。
+    detail: 《臺灣通史》繫永曆十八年八月，無日，橫跨西曆9月至10月。以9月排位。史料稱東寧、東寧省等，採常用簡稱。
+    sources:
+      - 江日昇《臺灣外記》
+      - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+    status: draft
+
+  - id: tw.1665-keelung-zheng-raid
+    type: battle
+    title: 鄭軍與荷蘭守軍在雞籠交戰
+    start: ~1665-07
+    place: cn.jilong-san-salvador
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭氏軍隊]}
+      - {polity: cn.dutch-formosa, leaders: [雞籠守軍]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [[121.82, 25.24], cn.jilong-san-salvador]}
+    kid: 荷蘭人返回雞籠後，鄭氏曾派兵到港口一帶交戰。荷蘭守軍仍留在堡裡，幾年後才撤走。
+    detail: 文化記憶庫人物與港口記憶有1665年交戰記載，但日期和所經水道需再考。只畫外海進港方向。
+    sources:
+      - 賴永祥〈清荷征鄭始末〉，《臺灣風物》4卷2、3期
+      - 國立臺灣圖書館《臺灣學通訊》〈荷蘭東印度公司在雞籠的統治與貿易〉
+    status: draft
+
+  - id: tw.1666-banxian-garrison
+    type: politics
+    title: 鄭軍在半線一帶設屯墾據點
+    start: ~1666-07
+    place: tw.banxian
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [劉國軒]}
+    kid: 鄭氏派軍隊到半線一帶駐守、種糧。軍營逐漸靠近大肚王國各社的活動範圍，後來起了衝突。
+    detail: 《臺灣通史·撫墾志》回述劉國軒駐半線，中部研究將軍屯繫鄭經時。暫以1666年中示早期推進，確年、營址與控制範圍待查。
+    sources:
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+      - 《臺中清水地區發展史》與《臺灣文獻》所載臺灣中部屯墾研究
+    status: draft
+
+  - id: tw.1668-shuilishan
+    type: battle
+    title: 水沙連各社與鄭軍起衝突
+    start: ~1668-07
+    place: tw.shalian
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [林圯]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: march, path: [tw.zhushan, tw.shalian]}
+    kid: 鄭軍往水沙連一帶拓墾，與當地村社起了衝突。將領林圯和一些部下在衝突中遇害。
+    detail: 《臺灣通史·撫墾志》繫永曆二十二年（1668），無月，以年中排位。林圯事蹟在地方記憶有異文。路線以竹圍（竹山）及濁水溪上游方向示意，交戰確點待考。
+    sources:
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+      - 原住民族委員會《原住民傳統土地與傳統領域調查》水沙連及邵族段
+    status: draft
+
+  - id: tw.1668-last-dutch-exit
+    type: politics
+    title: 荷蘭公司撤出雞籠
+    start: 1668-10
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+    kid: 荷蘭公司在雞籠的交易沒有達到期望，又要花錢養守軍，最後決定撤走。
+    detail: 荷方撤守紀錄繫西曆1668年10月。這是最終退出雞籠，和1662年離開大員分列。
+    sources:
+      - 國立臺灣圖書館《臺灣學通訊》〈荷蘭東印度公司在雞籠的統治與貿易〉
+      - 賴永祥〈清荷征鄭始末〉，《臺灣風物》4卷2、3期
+    status: draft
+
+  - id: tw.1670-shalu
+    type: battle
+    title: 鄭軍攻打大肚王國的沙轆社
+    start: ~1670-07
+    place: tw.shalu
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經, 劉國軒]}
+      - {polity: tw.dadu, leaders: [沙轆社]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: march, path: [tw.banxian, [120.57, 24.1], tw.dadu, tw.shalu]}
+    kid: 鄭軍往中部屯墾，和大肚王國的村社起了衝突。鄭經派兵攻打沙轆社，許多居民受害或離開。
+    detail: 以永曆二十四年（1670）地方志與研究繫年，無可靠確月，取年中。書中另見稍後征蓬山的敘事，不能把多次用兵視為同一天或斷定聯盟當即消失。
+    sources:
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+      - 《臺中清水地區發展史》與《臺灣文獻》所載臺灣中部屯墾研究
+      - 康培德〈環境、空間與區域：地理學觀點下十七世紀中葉「大肚王」統治的消長〉
+    status: draft
+
+  - id: tw.1671-luzon-embassy
+    type: politics
+    title: 鄭經派人到馬尼拉交涉
+    start: ~1671-07
+    place: tw.manila
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經]}
+    kid: 鄭經幾次派人到馬尼拉，希望建立往來，也向西班牙當局提出要求。雙方沒有因此爆發遠征戰爭。
+    detail: 據西班牙檔案研究，1671年已有記錄，其後多次，西曆7月只是首年排位。
+    sources:
+      - 《臺灣史研究》〈「臺灣鄭氏招諭呂宋」史事考訂與補充〉
+    status: draft
+
+  - id: tw.1674-western-campaign
+    type: battle
+    title: 鄭經西征，重入金廈
+    start: ~1674-06
+    place: cn.xiamen-qing
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.dayuan-voc, [119.79, 23.19], cn.penghu-ming, [118.54, 24.12], cn.xiamen-qing]}
+    kid: 福建的耿精忠起兵反清，鄭經趁機從臺灣渡海，重回金門、廈門。兩方後來又為地盤起衝突。
+    detail: 《泉州府志》繫康熙十三年五月鄭經復據廈門，換算約西曆6月4日至7月初，無日，取六月排位，後續交戰另有月次。路線取安平至金廈方向，海上轉折只供示意。
+    sources:
+      - 江日昇《臺灣外記》
+      - 同治《泉州府志》卷73〈紀兵〉康熙十三年條
+      - 金門縣文化局《金門城》與金門地方文化館研究
+    status: draft
+
+  - id: tw.1674-chen-stewardship
+    type: politics
+    title: 陳永華留在臺灣主持政務
+    start: ~1674-06
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [陳永華]}
+    kid: 鄭經帶軍西征時，把臺灣的政務交給陳永華等人。他們留在臺灣處理糧食、官務和守備。
+    detail: 以永曆二十八年五月西征換算的西曆6月為代表，留守任命的確日未詳。
+    sources:
+      - 江日昇《臺灣外記》
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+    status: draft
+
+  - id: tw.1676-geng-surrender
+    type: surrender
+    title: 耿精忠降清，鄭經繼續作戰
+    start: ~1676-10
+    place: cn.fuzhou-tang
+    importance: 3
+    sides:
+      - {polity: cn.qing, leaders: [清軍, 耿精忠]}
+    kid: 福建的耿精忠向清朝投降。鄭經失去可能的合作對象，但仍留在海邊的一些城港。
+    detail: 康熙十五年九月耿精忠降，無日，取西曆10月排位。這一改變影響金廈防線，但兩島此時仍在鄭軍手中。
+    sources:
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 江日昇《臺灣外記》
+    status: draft
+
+  - id: tw.1678-haicheng
+    type: siege
+    title: 劉國軒攻下海澄
+    start: 1678-07
+    place: tw.haicheng
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [劉國軒]}
+      - {polity: cn.qing, leaders: [海澄清軍]}
+    winner: cn.zheng-taiwan
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.xiamen-qing, [117.99, 24.37], tw.haicheng]}
+    kid: 鄭經西征時，派劉國軒進攻福建海澄。鄭軍拿下城池，一時擴大了沿岸據點。
+    detail: 永曆三十二年六月初十為攻下海澄節點，折合西曆7月。路線由廈門近海至海澄港方向。
+    sources:
+      - 江日昇《臺灣外記》
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+    status: draft
+
+  - id: tw.1680-retreat
+    type: politics
+    title: 鄭經撤離金廈，退回臺灣
+    start: 1680-03
+    end: ~1680-04
+    place: cn.xiamen-qing
+    importance: 2
+    sides:
+      - {polity: cn.qing, leaders: [姚啟聖, 吳興祚]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭經]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: retreat, path: [cn.xiamen-qing, [118.36, 24.13], cn.penghu-ming, [119.81, 23.19], cn.dayuan-voc]}
+    kid: 清軍逼近金門、廈門，鄭經帶軍隊和部分居民渡海退回臺灣。西征到這時告一段落。
+    detail: 中文史料常以康熙十九年二至三月記金廈失守及退臺，相當西曆3至4月。軍事史研究據康熙十九年二月，取西曆3月為撤退起月。
+    sources:
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 江日昇《臺灣外記》
+      - 陳國棟〈鄭經時代的東亞海域〉，英國東印度公司及荷蘭公司帳簿研究
+      - 金門縣文化局《金門城》與金門地方文化館研究
+      - 《歷史學報》〈三藩之亂期間鄭經在東南沿海的軍事活動〉
+    status: draft
+
+  - id: tw.1681-zheng-jing-death
+    type: death
+    title: 鄭經去世
+    start: 1681-03
+    place: cn.chikan-voc
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭經, 鄭克臧]}
+    kid: 鄭經在臺灣去世，原本由長子鄭克臧主持政務。鄭氏家族和將領為了由誰接掌，起了爭執。
+    detail: 永曆三十五年正月二十七日常見於相關史料，對應西曆3月中旬。死亡與繼承風波分列。
+    sources:
+      - 江日昇《臺灣外記》
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+    status: draft
+
+  - id: tw.1681-zheng-keshuang
+    type: succession
+    title: 鄭克塽接掌鄭氏政權
+    start: 1681-03
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭克臧, 鄭克塽, 馮錫範]}
+    kid: 鄭經去世後，鄭克臧被殺害。馮錫範等人擁立年幼的鄭克塽，大臣和將領替他處理軍政。
+    detail: 《靖海志》繫康熙二十年正月末、二月初的交替，下承西曆3月。施琅次年奏疏亦指出馮錫範、劉國軒掌握軍政。
+    sources:
+      - 江日昇《臺灣外記》
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+    status: draft
+
+  - id: tw.1681-north-garrisons
+    type: politics
+    title: 鄭氏派兵守雞籠和淡水
+    start: ~1681-07
+    place: cn.jilong-san-salvador
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [何祐]}
+    kid: 鄭氏擔心清軍從北邊登岸，派將領何祐去守雞籠港和淡水河口。駐軍主要守港口和舊堡。
+    detail: 《淡水鎮志》據《臺灣外記》等繫於永曆三十五年（1681），以年中為代表。相關著作另以1683年修築淡水城為增防節點。
+    sources:
+      - 《淡水鎮志·政事志、地理志》
+      - 江日昇《臺灣外記》
+      - 新北市《淡水紅毛城古蹟區保存計畫》歷史沿革
+    status: draft
+
+  - id: tw.1681-shi-returns
+    type: politics
+    title: 施琅再任福建水師提督
+    start: 1681-11
+    place: cn.jinmen-qing
+    importance: 3
+    sides:
+      - {polity: cn.qing, leaders: [施琅]}
+    kid: 清廷讓熟悉臺灣海峽的施琅再管福建水師，準備對鄭氏出兵。他開始整備船隻和人員。
+    detail: 施琅自述康熙二十年十月初六抵任，折合西曆11月。此以到任為標記，任命與後來獲准專征各在不同時間。金門為近海備戰區的代表點。
+    sources:
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+      - 《清實錄》世祖、聖祖實錄相關各年月
+    status: draft
+
+  - id: tw.1682-penghu-defenses
+    type: politics
+    title: 劉國軒往來澎湖加強守備
+    start: ~1682-09
+    place: cn.penghu-ming
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [劉國軒]}
+    kid: 鄭氏知道清軍可能從海上進攻，派劉國軒調船和士兵去守澎湖，也在其他港口布防。
+    detail: 《靖海志》記康熙二十一年春、夏以後多次調守，取秋季為代表月，防務規劃跨年。
+    sources:
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+    status: draft
+
+  - id: tw.1683-tamsui-defenses
+    type: politics
+    title: 鄭氏再加強淡水河口守備
+    start: ~1683-04
+    place: cn.danshui-fort
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [何祐]}
+    kid: 清軍準備攻臺時，鄭氏在淡水加派兵力，也整修原有的防務據點。
+    detail: 《淡水紅毛城古蹟區保存計畫》引康熙二十二年三月命何祐增戍、築淡水城，約西曆3月底至4月，取4月。工事範圍仍有不同說法。
+    sources:
+      - 新北市《淡水紅毛城古蹟區保存計畫》歷史沿革
+      - 《淡水鎮志·政事志、地理志》
+      - 江日昇《臺灣外記》
+    status: draft
+
+  - id: tw.1683-penghu
+    type: battle
+    title: 澎湖海戰
+    start: 1683-07
+    place: cn.penghu-ming
+    importance: 1
+    sides:
+      - {polity: cn.qing, leaders: [施琅]}
+      - {polity: cn.zheng-taiwan, leaders: [劉國軒]}
+    winner: cn.qing
+    routes:
+      - {polity: cn.qing, kind: naval, path: [tw.tongshan, [118.43, 23.61], [119.24, 23.65], cn.penghu-ming]}
+    kid: 施琅帶清朝船隊從福建出海，兩次在澎湖和劉國軒的船隊交戰。清軍獲勝，鄭軍退回臺灣。
+    detail: 施琅奏報康熙二十二年六月十四日從銅山開船，十六及二十二日交戰，西曆約7月8日出航、10日及16日兩戰。馬公港是代表點。
+    sources:
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+    status: draft
+
+  - id: tw.1683-peace-envoys
+    type: politics
+    title: 鄭氏派使者去澎湖談投降
+    start: 1683-07
+    end: 1683-08
+    place: cn.penghu-ming
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭克塽, 劉國軒]}
+      - {polity: cn.qing, leaders: [施琅]}
+    routes:
+      - {polity: cn.zheng-taiwan, kind: naval, path: [cn.dayuan-voc, [119.91, 23.22], cn.penghu-ming]}
+    kid: 澎湖戰敗後，鄭克塽派使者帶信找施琅，希望談好投降的條件，讓臺灣少打一場仗。
+    detail: 《靖海紀事》記康熙二十二年閏六月至七月陸續有求撫書、使者往來，部分記載延至9月。《靖海志》閏六月初八使者抵軍前，為西曆7月31日。此以7月底為起點。
+    sources:
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+      - 阮旻錫《海上見聞錄》、佚名《海濱大事記》
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+    status: draft
+
+  - id: tw.1683-surrender-documents
+    type: surrender
+    title: 鄭克塽送交降表與印冊
+    start: 1683-09
+    place: cn.penghu-ming
+    importance: 2
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭克塽]}
+      - {polity: cn.qing, leaders: [施琅]}
+    kid: 鄭克塽派人把降表和印冊交給清軍。清軍這時已守住澎湖，接著準備到臺灣接收。
+    detail: 《靖海紀事》七月廿九日奏報已繳一批印冊，折合西曆9月19日。初步求撫、繳印與施琅抵臺日期各異，採9月為書冊移交節點。
+    sources:
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+    status: draft
+
+  - id: tw.1683-zheng-surrenders
+    type: surrender
+    title: 鄭克塽降清，鄭氏時期結束
+    start: 1683-10
+    place: cn.chikan-voc
+    importance: 1
+    sides:
+      - {polity: cn.qing, leaders: [施琅]}
+      - {polity: cn.zheng-taiwan, leaders: [鄭克塽]}
+    routes:
+      - {polity: cn.qing, kind: naval, path: [cn.penghu-ming, [119.92, 23.24], cn.luermen-qing, tw.heliao]}
+    kid: 施琅率清軍到臺灣，接收鄭克塽交出的政權。清軍接管原來由鄭氏管理的據點。
+    detail: 《靖海紀事》記康熙二十二年八月施琅赴臺及受降安輯，八月十一日起航、十三日至鹿耳門、十八日完成受降儀節，對應西曆10月1、3、8日。本卡以10月完成該階段落點，與7月澎湖易手、8至9月求撫及繳冊分開。
+    sources:
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+      - 《清實錄》世祖、聖祖實錄相關各年月
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+    status: draft
+
+  - id: tw.1683-zheng-leaves
+    type: migration
+    title: 鄭克塽與舊部從安平離臺
+    start: 1683-11
+    place: cn.dayuan-voc
+    importance: 3
+    sides:
+      - {polity: cn.zheng-taiwan, leaders: [鄭克塽, 馮錫範, 劉國軒]}
+    kid: 清軍接收後，鄭克塽、家人和幾位原來的將領搭船去福建。也有一些舊部留在臺灣生活。
+    detail: 《靖海志》記康熙二十二年十月初六鄭克塽等登舟，換算為西曆11月23日。地方軍民有去留與安置的不同情形。
+    sources:
+      - 《靖海志》卷四（臺灣文獻叢刊第35種）
+      - 施琅《靖海紀事》（臺灣文獻叢刊第13種）
+    status: draft
