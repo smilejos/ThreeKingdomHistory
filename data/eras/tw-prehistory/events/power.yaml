@@ -1,0 +1,328 @@
+events:
+  - id: tw.1251-yuanshan-shell-midden
+    type: story
+    title: "圓山貝塚保存生活線索"
+    start: "~-1250-01"
+    place: tw.yuanshan-site
+    importance: 1
+    topics: [power]
+    evidence: [archaeology]
+    kid: "圓山的居民從附近採貝來吃，留下很多貝殼。研究者從貝殼和工具，能認識他們怎麼生活。"
+    detail: "圓山遺址有多層，以典型圓山層約 3,200–2,200 年估計的早端放卡；相關遺址及圓山文化廣義年代另有較寬分期。"
+    sources:
+      - "文化部文化資產局〈圓山考古遺址〉"
+      - "劉益昌〈台灣史前文化層序研究〉（政大課程講義，頁 18–19 所列時空架構）"
+    status: draft
+
+  - id: tw.607-zhukuan-liuqiu
+    type: politics
+    title: "隋朝派朱寬尋訪流求"
+    start: "~607-01"
+    place: cn.fuqing-coast
+    importance: 2
+    topics: [power]
+    evidence: [record]
+    kid: "史書記載，隋朝派朱寬出海，到一個叫作流求的地方。它究竟是臺灣還是琉球群島，學者有不同看法。"
+    detail: "《隋書·流求傳》大業三年令朱寬訪察，同書載隔年續訪；《資治通鑑》大業三年三月記遣使。本表只取確知年次，以海上點示大致方向，不定位登陸處。"
+    sources:
+      - "《隋書》卷三、卷八十一〈流求國〉；《資治通鑑》卷一八〇"
+      - "賴福順〈流中航線研究（上）〉（《臺灣文獻》54 卷 1 期）"
+    status: draft
+
+  - id: tw.610-chen-leng-liuqiu
+    type: battle
+    title: "隋軍和流求居民交戰"
+    start: "~610-01"
+    place: cn.fuqing-coast
+    importance: 2
+    sides:
+      - {name: 隋軍, leaders: [陳稜, 張鎮周]}
+      - {name: 流求守軍, leaders: [歡斯渴剌兜]}
+    evidence: [record]
+    kid: "史書說，隋朝派軍到流求，要當地服從隋朝。雙方交戰，一些居民被帶走。學者對流求在哪裡有不同看法。"
+    detail: "《隋書·煬帝紀》大業六年二月記隋軍擊敗流求，《資治通鑑》同月記二將回報俘獲。本表只按年展示，未把回報月當成戰鬥月，無從定位臺灣本島軍事行動。"
+    sources:
+      - "《隋書》卷三、卷八十一〈流求國〉；《資治通鑑》卷一八〇"
+      - "賴福順〈流中航線研究（上）〉（《臺灣文獻》54 卷 1 期）"
+    status: draft
+
+  - id: tw.1171-song-penghu
+    type: politics
+    title: "南宋派兵駐守澎湖"
+    start: "~1171-01"
+    place: cn.penghu-ming
+    importance: 1
+    evidence: [inscription, record]
+    sides:
+      - {polity: cn.song, leaders: ["汪大猷"]}
+    kid: "沿海遇到襲擾後，泉州知府汪大猷派兵到澎湖，並蓋屋讓守兵住下，保護島上居民。"
+    detail: "以乾道七年（1171）為派兵節點，據行狀、神道碑並參照後來《宋史》。另有說以 1172 年定位後續事件。媽宮只代指澎湖，原駐屯點不詳，海上來者的身分也未定。"
+    sources:
+      - "樓鑰《攻媿集》卷八十八〈敷文閣學士宣奉大夫致仕贈特進汪公行狀〉"
+      - "樓鑰《攻媿集》〈汪大猷行狀〉、周必大《文忠集》〈汪大猷神道碑〉"
+    status: draft
+
+  - id: tw.1349-yuan-inspector
+    type: politics
+    title: "《島夷誌略》記下澎湖巡檢司"
+    start: "~1349-01"
+    place: cn.penghu-ming
+    importance: 1
+    evidence: [inscription]
+    sides:
+      - {polity: cn.mongol}
+    kid: "元朝在澎湖設巡檢司，派官員管理巡防。旅行家汪大淵把這件事寫下來，官署是哪年最早設立，現在還有不同說法。"
+    detail: "取《島夷誌略》成書常見紀年 1349 年代表官署已見於文獻，並非設司日期。書稱至元年間，前至元有 1281、1292–1294 等推說，吳培基、賴阿蕊主張後至元（1335–1340）。司址不詳，媽宮為群島代表點。"
+    sources:
+      - "汪大淵《島夷誌略》〈彭湖〉"
+      - "吳培基、賴阿蕊〈元代澎湖巡檢司考證〉（2009）"
+    status: draft
+
+  - id: tw.1387-penghu-office-lifted
+    type: politics
+    title: "明朝撤澎湖巡檢司並遷民"
+    start: "~1387-01"
+    place: cn.penghu-ming
+    importance: 1
+    evidence: [record]
+    sides:
+      - {polity: cn.ming}
+    kid: "明朝為了海防，撤去澎湖的巡檢司，要求居民搬到福建。官署撤掉後，澎湖仍有人來往。"
+    detail: "依洪武二十年（1387）說排入；另有洪武二十一年（1388）說或以兩年分指決策與遷民。執行程度、居民移出後活動及較早明代設官的連續性皆不可由一條記載反推。"
+    sources:
+      - "方弋民〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉及所引明代史料"
+      - "澎湖縣政府〈歷史沿革〉"
+    status: draft
+
+  - id: tw.1563-penghu-inspector-resumed
+    type: politics
+    title: "明朝短暫恢復澎湖巡檢"
+    start: "~1563-01"
+    place: cn.penghu-ming
+    importance: 2
+    evidence: [inscription, record]
+    sides:
+      - {polity: cn.ming}
+    kid: "明朝為了巡防，在澎湖短暫恢復巡檢司。官署過了不久又撤掉。"
+    detail: "王好奏疏等見嘉靖四十二年，公曆以約 1563 年表示。也有以同年或相鄰年份的海防措施概稱復設；不立精確撤署月。"
+    sources:
+      - "方弋民〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉及所引明代史料"
+    status: draft
+
+  - id: tw.1567-yuegang
+    type: politics
+    title: "福建月港開放部分海外貿易"
+    start: "~1567-01"
+    place: cn.yuegang-ming
+    importance: 2
+    evidence: [inscription, record]
+    sides:
+      - {polity: cn.ming}
+    kid: "明朝准許福建商船從月港出發，到一些海外港口做買賣。臺灣附近的海上交通也越來越忙碌。"
+    detail: "隆慶元年（1567）福建開海，月港發引及貿易範圍仍受限制。僅說明臺灣周邊航運的背景。"
+    sources:
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "鄭維中〈西班牙人力拓北港貿易及荷蘭東印度公司之反應（1610–1624）〉"
+    status: draft
+
+  - id: tw.1592-penghu-patrol
+    type: politics
+    title: "明朝增派澎湖遊兵"
+    start: "~1592"
+    place: cn.penghu-ming
+    importance: 2
+    evidence: [record]
+    sides:
+      - {polity: cn.ming}
+    kid: "明朝在日本出兵朝鮮後加強沿海防務，派船隊在一些季節守澎湖。汛期過後，常會撤回福建。"
+    detail: "方弋民據史料列萬曆二十年（1592）增遊兵；也有以萬曆二十五年（1597）為設置節點的說法，與警報、增兵及編制時序可能不同。無可信月份，按年展示。"
+    sources:
+      - "方弋民〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉及所引明代史料"
+      - "國史館臺灣文獻館〈論明萬曆澎湖裁軍和「沈有容退荷事件」之關係〉"
+      - "澎湖縣政府〈歷史沿革〉"
+    status: draft
+
+  - id: tw.1593-hideyoshi-letter
+    type: politics
+    title: "豐臣秀吉寫信給「高山國」"
+    start: "~1593-12"
+    place: tw.taiwan-strait
+    importance: 1
+    evidence: [inscription]
+    kid: "日本的豐臣秀吉派人帶信，要他稱為「高山國」的地方服從。研究者多認為指臺灣，信有沒有送到仍不清楚。"
+    detail: "國書署文祿二年十一月，換算約 1593 年 12 月起，可能跨入隔年，日期取始月。高山國一般比定臺灣，無法指定送達地或成立統治。"
+    sources:
+      - "豐臣秀吉致高山國國書，見周婉窈〈明人對臺灣的認識〉附錄"
+      - "Tonio Andrade，Onward, Christian Samurai! The Japanese Expeditions to Taiwan in 1609 and 1616（2010）"
+    status: draft
+
+  - id: tw.1603-shen-dayuan
+    type: battle
+    title: "沈有容到大員追剿海盜"
+    start: "1603-01"
+    place: cn.dayuan-voc
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.ming, leaders: ["沈有容"]}
+      - {name: 大員一帶的海盜}
+    kid: "接到海盜在沿海襲擾的消息後，明朝的沈有容帶船到大員，和海盜交戰。同行的陳第也記下了當地見聞。"
+    detail: "《閩海贈言》系萬曆三十年十二月七日出海、十日前後抵達，公曆約 1603 年 1 月 18 至 21 日。農曆年末換成公曆已跨 1603 年。此役是短期出動，沒有後續常駐的證據。"
+    sources:
+      - "陳第〈舟師客問〉，載沈有容輯《閩海贈言》"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "陳第〈東番記〉（1603），載沈有容輯《閩海贈言》"
+    status: draft
+
+  - id: tw.1604-warwijck-arrival
+    type: politics
+    title: "韋麻郎到澎湖尋求通商"
+    start: "1604-08"
+    place: cn.penghu-ming
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["韋麻郎"]}
+    kid: "荷蘭東印度公司的船到澎湖停靠，韋麻郎想和福建做買賣，請人帶信前去交涉。"
+    detail: "荷方航行資料記公曆 1604 年 8 月 7 日抵達，對照萬曆三十二年七月十二日。這次停泊與 1622 年築堡屬不同事件。"
+    sources:
+      - "國史館臺灣文獻館藏〈沈有容諭退紅毛番韋麻郎等碑拓本〉"
+      - "陳怡行〈從荷蘭東印度公司與華商的互動談臺灣貿易據點的形成〉所考 1604 年澎湖交涉"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+    status: draft
+
+  - id: tw.1604-shen-warwijck
+    type: politics
+    title: "沈有容請荷蘭船隊離開澎湖"
+    start: "1604-11"
+    place: cn.penghu-ming
+    importance: 1
+    evidence: [inscription]
+    sides:
+      - {polity: cn.ming, leaders: ["沈有容"]}
+      - {polity: cn.dutch-formosa, leaders: ["韋麻郎"]}
+    kid: "明朝派沈有容帶船來交涉，要求荷蘭船隊離開。韋麻郎等不到同意通商的答覆，後來撤走。"
+    detail: "交涉採公曆 11 月。文獻有閏九月廿七與十月廿五等紀日，不同研究也列 11 月 8 與 18 日一類不同記日。碑只證明交涉曾被紀念；立碑、交涉、撤離三者各有時間。"
+    sources:
+      - "國史館臺灣文獻館藏〈沈有容諭退紅毛番韋麻郎等碑拓本〉"
+      - "陳怡行〈從荷蘭東印度公司與華商的互動談臺灣貿易據點的形成〉所考 1604 年澎湖交涉"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "澎湖縣政府〈歷史沿革〉"
+    status: draft
+
+  - id: tw.1609-arima
+    type: politics
+    title: "有馬晴信派人探查臺灣"
+    start: "~1609-03"
+    place: tw.taiwan-strait
+    importance: 2
+    evidence: [inscription, record]
+    kid: "日本的有馬晴信派部下出海，探查他們稱為「高山國」的地方。史料留下了這趟行動，但到過哪些海岸仍不清楚。"
+    detail: "慶長十四年二月奉命，按日本當時陰陽曆約落在公曆 1609 年 3 月起。部分敘述以 1610 年記後續海上行動；區分派遣與活動，未設政權或登陸點。"
+    sources:
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "Tonio Andrade，Onward, Christian Samurai! The Japanese Expeditions to Taiwan in 1609 and 1616（2010）"
+    status: draft
+
+  - id: tw.1616-murayama-expedition
+    type: politics
+    title: "村山等安派船往臺灣"
+    start: "1616-05"
+    place: tw.nagasaki
+    importance: 1
+    evidence: [inscription, record]
+    kid: "長崎的村山等安派出船隊，想在臺灣取得據點。船隊在海上遇風分散，有些船接近臺灣，沒有建立據點。"
+    detail: "以元和二年自長崎出航為節點，研究常換算到 1616 年 5 月。船隊指揮及不同船的去向須分開，日、中、歐洲資料對臺灣沿岸衝突的細節記述不同。"
+    sources:
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "Tonio Andrade，Onward, Christian Samurai! The Japanese Expeditions to Taiwan in 1609 and 1616（2010）"
+    status: draft
+
+  - id: tw.1622-voc-macao
+    type: battle
+    title: "荷蘭東印度公司攻打澳門失利"
+    start: "1622-06"
+    place: cn.macao-ming
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+      - {name: 澳門葡萄牙守軍}
+    kid: "荷蘭東印度公司想找通商港口，派船攻打澳門。攻勢被守軍擋下後，船隊轉向澎湖。"
+    detail: "用 1622 年 6 月澳門一役的西曆月份。葡方守軍在澳門行動，與澎湖在地勢力不同，因此在文字說明。"
+    sources:
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "方弋民〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉及所引明代史料"
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+    status: draft
+
+  - id: tw.1622-voc-penghu-arrives
+    type: politics
+    title: "荷蘭東印度公司佔住澎湖港口"
+    start: "1622-07-11"
+    place: cn.penghu-ming
+    importance: 1
+    evidence: [inscription]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+    kid: "雷爾生帶船隊進入澎湖港口，打算在這裡留下來，要求明朝開放貿易。居民曾抵抗，荷方仍控制了港口。"
+    detail: "採荷方文獻公曆 7 月 11 日。地方沿革另列 7 月 1 日。佔港、勘探、築城分列，無從推作澎湖全群島由荷方持續治理。"
+    sources:
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "Ch’en Ching-ho，From Aboriginal Island to Chinese Frontier: The Development of Taiwan before 1683（1980），所考荷蘭原始記錄"
+      - "文化部文化資產局〈風櫃尾荷蘭城堡遺址〉"
+      - "《明熹宗實錄》天啟二年至三年澎湖條"
+      - "澎湖縣政府〈歷史沿革〉"
+    status: draft
+
+  - id: tw.1623-penghu-negotiation
+    type: politics
+    title: "明朝和荷蘭公司繼續談判"
+    start: "~1623-06"
+    place: cn.penghu-ming
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+    kid: "明朝要求荷蘭公司離開澎湖，雙方也在談到哪裡可以做買賣。談判僵住，荷蘭人仍留在澎湖。"
+    detail: "天啟三年中荷往返多輪；約 6 月是依荷方文書所見交涉轉折取代表月，不綁定某位代表的會晤。談判涉及尚周佐、謝弘儀等人及不同版本的通商條件。"
+    sources:
+      - "《明熹宗實錄》天啟二年至三年澎湖條"
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "〈Relations with Maritime Europeans, 1514–1662〉，《劍橋中國史》，明荷澎湖交涉段"
+      - "方弋民〈荷蘭治臺時期澎湖對外關係之探討（1624–1661）〉及所引明代史料"
+    status: draft
+
+  - id: tw.1623-nan-juyi
+    type: politics
+    title: "南居益準備派兵到澎湖"
+    start: "~1623-09"
+    place: cn.penghu-ming
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.ming, leaders: ["南居益"]}
+    kid: "明朝和荷方一直談不成，福建巡撫南居益於是著手調兵，準備讓荷蘭公司離開澎湖。"
+    detail: "《明熹宗實錄》天啟三年八月丁亥載南居益奏請籌備軍餉及出兵，約在公曆 9 月。福建巡撫易人、議兵和渡海各有時間。1624 年明軍渡澎的圍攻接大航海時代時間軸。"
+    sources:
+      - "《明熹宗實錄》天啟二年至三年澎湖條"
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+      - "〈Relations with Maritime Europeans, 1514–1662〉，《劍橋中國史》，明荷澎湖交涉段"
+    status: draft
+
+  - id: tw.1623-dayuan-outpost
+    type: politics
+    title: "荷蘭公司在大員留下小據點"
+    start: "1623-11-28"
+    place: cn.dayuan-voc
+    importance: 2
+    evidence: [inscription]
+    sides:
+      - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+    kid: "荷蘭東印度公司的雷爾生回澎湖時，在大員留下一小隊人。當時公司的主要基地還在澎湖。"
+    detail: "周婉窈引荷方材料記 1623 年 11 月 28 日留下小型駐點。連續駐守的分期需另考，1624 年自澎湖撤軍後才轉到大員建立主要基地；此處只標事件，據點不足以代表地圖一格。"
+    sources:
+      - "周婉窈〈明人對臺灣的認識〉（2007），含明代史料及日本文書相關考證"
+      - "《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）"
+    status: draft

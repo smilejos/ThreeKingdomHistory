@@ -1,0 +1,701 @@
+events:
+  - id: tw.1625-zeelandia-design
+    type: building
+    title: 大員沙洲上的熱蘭遮城
+    start: ~1625-03
+    end: ~1634-12
+    place: cn.dayuan-voc
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 宋克
+      - 荷蘭與漢人工匠
+    evidence:
+      - record
+      - archaeology
+    kid: 工匠在沙洲上蓋城。凸出來的城角可以照看城牆兩側，堡壘也能守住通往臺江內海的水道。
+    detail: 以1625年2月命名奧倫治堡之後的早期工事排位，約至1634年外城建成。堡名改為熱蘭遮另有1627、1628年之說。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅰ（1622–1626）
+      - 文化部國家文化資產資料庫〈熱蘭遮堡遺構〉
+    status: draft
+
+  - id: tw.1625-tayouan-chart
+    type: science
+    title: 海圖畫出大員的沙洲與港道
+    start: ~1625-07
+    place: cn.dayuan-voc
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 荷蘭公司測量與製圖人員
+    evidence:
+      - record
+    kid: 船員把大員附近的沙洲、城堡和水道畫在圖上。這可以幫其他船找到入口，避開淺灘。
+    detail: 以1620年代中期公司早期大員圖為代表，圖稿與傳世抄本不一定同年，作圖月份未詳。
+    sources:
+      - 呂理政、魏德文編《經緯福爾摩沙：16–19世紀西方人繪製臺灣相關地圖》所收大員、雞籠圖
+      - 文化部國家文化資產資料庫〈熱蘭遮堡遺構〉
+    status: draft
+
+  - id: tw.1626-dominic-keelung
+    type: belief
+    title: 道明會士到雞籠傳教
+    start: 1626-05
+    place: cn.jilong-san-salvador
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 馬地涅
+      - 道明會士
+      - 雞籠港居民
+    evidence:
+      - record
+      - archaeology
+    kid: 跟船抵達雞籠的道明會士在港邊傳天主教，設教堂，也到附近村社和居民來往。
+    detail: 1626年5月西班牙遠征與道明會同至，雞籠各宗教建築隨後分期出現。和平島考古發現支持教堂及墓葬的存在。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 〈The Church of Todos los Santos in Kelang (Keelung, Taiwan)〉所整理的和平島發掘與文書
+      - 鮑曉鷗〈十七世紀西班牙文獻資料中的台灣北部原住民〉及其整理的西班牙史料
+    status: draft
+
+  - id: tw.1627-candidius-sinkang
+    type: belief
+    title: 甘治士到新港社傳教
+    start: ~1627-07
+    place: tw.sinkang
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 甘治士
+      - 新港社居民
+    evidence:
+      - record
+    kid: 甘治士到新港社住下，學習人們說的話，再用當地語言和居民談基督教。
+    detail: 以1627年荷蘭改革宗教士來臺派駐為代表，月分未取。甘治士1628年報告留下對居民生活與信仰的殖民觀察。
+    sources:
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅱ（1627–1629）
+      - 甘治士〈福爾摩沙島報告〉（1628），收《荷蘭時代的福爾摩沙》
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1628-deerskin-route
+    type: journey
+    title: 臺灣鹿皮從大員運到日本
+    start: ~1628-07
+    end: ~1632-12
+    place: cn.dayuan-voc
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 原住民族獵人
+      - 漢人商人
+      - 日本商人
+    evidence:
+      - record
+    routes:
+      - {polity: cn.dutch-formosa, kind: journey, path: [cn.dayuan-voc, [121.07, 25.22], [124.02, 26.66], [127.42, 30.97], tw.nagasaki]}
+    kid: 獵人和商人把鹿皮送到大員，商船再運到日本。日本工匠會用鹿皮做皮件，也用在盔甲上。
+    detail: 鄭維中據公司與日方帳冊區分1624–1628、1628–1632等階段。以年中代表轉銷成長階段，航線只示長崎方向（早期日本港口亦含平戶）。
+    sources:
+      - 鄭維中〈十七世紀前半荷蘭東印度公司的東亞鹿皮貿易〉，《臺灣史研究》24卷3期
+      - 江樹生譯註《熱蘭遮城日誌》相關貿易條與陳國棟研究〈鄭經時代的東亞海域〉
+    status: draft
+
+  - id: tw.1629-santo-domingo-fort
+    type: building
+    title: 西班牙人在淡水築木堡
+    start: ~1629-07
+    place: cn.danshui-fort
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 西班牙守軍
+      - 築城工匠
+    evidence:
+      - record
+    kid: 西班牙人在高地上搭木堡守住淡水河口。站在那裡，可以看船隻從海上進河。
+    detail: 1628年建堡說與1628年登陸、1629年建成說並存。以1629年年中示早期木堡階段。今紅毛城保留的是後來的城堡。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 《淡水鎮志·政事志、地理志》
+      - 國立臺灣歷史博物館《帝國相接之界：西班牙時期臺灣相關文獻及圖像論文集》
+    status: draft
+
+  - id: tw.1632-esquivel-language
+    type: work
+    title: 道明會士學習淡水居民的語言
+    start: ~1632-07
+    place: cn.danshui-fort
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 艾斯基維
+      - 淡水河口居民
+    evidence:
+      - record
+    kid: 道明會士艾斯基維學淡水一帶的語言，試著把教理和常用字寫下來，方便跟居民溝通。
+    detail: 艾斯基維1631–1633年間在臺。以1632年的報告所見事工為代表，無編寫各文本的確月，相關文字的傳存亦有缺。
+    sources:
+      - 鮑曉鷗編《Spaniards in Taiwan》及國史館臺灣文獻館《西班牙人在臺灣（1626–1642）》所收檔案
+      - 鮑曉鷗〈十七世紀西班牙文獻資料中的台灣北部原住民〉及其整理的西班牙史料
+      - 國立臺灣歷史博物館《帝國相接之界：西班牙時期臺灣相關文獻及圖像論文集》
+    status: draft
+
+  - id: tw.1635-sinkang-school
+    type: belief
+    title: 新港社開始有荷蘭教會的教學
+    start: ~1635-07
+    end: ~1636-07
+    place: tw.sinkang
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 尤紐斯
+      - 新港社學生
+      - 教會教師
+    evidence:
+      - record
+    kid: 教士在新港社教孩子認字，也教基督教。孩子練習用羅馬字寫下自己熟悉的語言。
+    detail: 1635年可見學校準備與教學記錄，檔案館以1636年為正式設校。起始以1635年年中排位，終點以翌年年中標制度形成。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1636-coast-survey
+    type: science
+    title: 公司記錄臺灣兩側的航路
+    start: ~1636-07
+    end: ~1637-12
+    place: cn.dayuan-voc
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 普特曼斯
+      - 公司船員
+    evidence:
+      - record
+    kid: 船員出海記下港口、水深和可以停船的地方。這些資料讓後來的船員更熟悉臺灣附近的海域。
+    detail: 據鄭維中所考，普特曼斯於1636至1637年間彙整臺海兩岸的〈海岸描述〉，以1636年中作代表起點。
+    sources:
+      - 鄭維中據荷蘭公司航路檔案所作研究，《人文及社會科學集刊》33卷1期
+      - 《荷蘭聯合東印度公司臺灣長官致巴達維亞總督書信集》Ⅲ（1629–1636）
+    status: draft
+
+  - id: tw.1637-damo-conversion
+    type: belief
+    title: 大目降社一部分人接受基督教
+    start: ~1637-07
+    place: tw.damoujiang
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 尤紐斯
+      - 大目降社居民
+    evidence:
+      - record
+    kid: 荷蘭教士到大目降社，有些居民選擇加入教會。公司也利用傳教和周邊村社建立關係。
+    detail: 《熱蘭遮城日誌》與傳教史研究記載1637年村社整併及改宗活動，年中作排位，不能由教士報告推論所有居民的信仰。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第一冊（1629–1641）
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 李瑞源《由單社到社群：十七世紀Sideia之形成》
+    status: draft
+
+  - id: tw.1643-fort-antonio
+    type: building
+    title: 荷蘭人修築淡水的安東尼堡
+    start: ~1643-07
+    end: ~1644-12
+    place: cn.danshui-fort
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 荷蘭淡水守軍
+      - 築城工匠
+    evidence:
+      - record
+      - archaeology
+    kid: 荷蘭公司在淡水河口築新堡，把港口和船隻的動靜看得更清楚。今天的紅毛城保留了這座堡的部分樣貌。
+    detail: 1642年荷方開始經營河口，現存堡通常繫於1644年左右。以1643年中代表營建期，舊西班牙木堡與荷堡址不可視為同一構造。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 《淡水鎮志·政事志、地理志》
+      - 新北市立淡水古蹟博物館《「紅毛城與淡水發展歷史」資料盤點回顧》
+    status: draft
+
+  - id: tw.1644-village-counts
+    type: science
+    title: 荷蘭文書記下村社與戶口
+    start: ~1644-07
+    place: cn.chikan-voc
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 公司文書人員
+      - 各社頭人
+    evidence:
+      - record
+    kid: 公司辦會議時記下村社名稱和戶口，方便辦事。留下的表格也讓後人知道一些舊村社的名字。
+    detail: 1640年代多見戶口統計，調查並非全島同步。取有地方會議資料的1644年中代表，表格有缺漏和殖民分類。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 〈荷蘭時代嘉義地區二三事〉所引地方會議出席記錄
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+    status: draft
+
+  - id: tw.1645-sugar-export
+    type: invention
+    title: 甘蔗變成賣到海外的糖
+    start: ~1645-07
+    end: ~1655-12
+    place: cn.chikan-voc
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 西南平原蔗農
+      - 糖工
+      - 荷蘭及漢人商人
+    evidence:
+      - record
+    kid: 農人種甘蔗，工匠榨出汁，再把汁熬成糖。商船把這些糖和其他貨物一起運到外地。
+    detail: 西南平原糖業在1640年代隨移墾與市場擴大。日期以年中表示典型發展階段，至1650年代仍持續。
+    sources:
+      - 中研院臺史所檔案館〈島嶼臺灣特有種：南方島嶼物產〉
+      - 江樹生譯註《熱蘭遮城日誌》相關貿易條與陳國棟研究〈鄭經時代的東亞海域〉
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1646-east-gold-survey
+    type: journey
+    title: 尋金隊踏查花東縱谷
+    start: ~1646-07
+    place: tw.sapat
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 荷蘭探勘人員
+      - 花東村社居民
+    evidence:
+      - record
+    routes:
+      - {polity: cn.dutch-formosa, kind: journey, path: [tw.beinan, [121.24, 23.12], tw.sapat]}
+    kid: 公司聽說東部有黃金，派人到山溪和村社附近找。隊伍沒找到足以開採的大金礦。
+    detail: 1645–1646年為第三波大規模探索。以1646年中排位。此卡著重踏查，與軍事衝突分開，路線只示卑南至掃叭的河谷走向。
+    sources:
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1648-school-books
+    type: work
+    title: 村社教師用羅馬字教讀寫
+    start: ~1648-07
+    place: cn.mattau-voc
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 村社教師
+      - 教會教士
+      - 麻豆社學生
+    evidence:
+      - record
+    kid: 一些老師用羅馬字教孩子讀當地話。除了來臺的教士，也有原住民族人在學校幫忙教書。
+    detail: 荷方改革宗教會在1640年代擴張各村社學校。以1648年中代表，教材與教師名單各社不同。
+    sources:
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+      - 康培德〈荷蘭時期涉外事件〉，《原住民族文獻》21
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+    status: draft
+
+  - id: tw.1648-channel-markers
+    type: invention
+    title: 領港人員移動沙洲水道的航標
+    start: 1648-07
+    place: cn.luermen-qing
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 大員領港人員
+      - 公司船員
+    evidence:
+      - record
+    kid: 沙子和海水會改變港道。領港人員把航標移到新位置，讓後來的船知道可以從哪裡走。
+    detail: 《熱蘭遮城日誌》1648年7月記中段港道北移與重新設標。標點取鹿耳門古水道一帶，航標位置會隨水文變化。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第二冊（1641–1648）
+      - 鄭維中據荷蘭公司航路檔案所作研究，《人文及社會科學集刊》33卷1期
+    status: draft
+
+  - id: tw.1650-village-sinkang-docs
+    type: work
+    title: 新港文書留下原住民族的文字
+    start: ~1650-07
+    place: tw.sinkang
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 西拉雅書寫者
+      - 村社通事
+    evidence:
+      - record
+    kid: 西拉雅人把自己的話寫成羅馬字。後來有人用這套文字寫地契和其他文書，留下了自己的記錄。
+    detail: 17世紀中葉羅馬字已用於村社。1650年中只代表文字運用的發展，最早存件與原件斷代有不同考證，傳世契字多屬後期。
+    sources:
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+      - 中研院民族所數位典藏〈新港文書〉
+    status: draft
+
+  - id: tw.1653-provintia-fort
+    type: building
+    title: 荷蘭人在赤崁築普羅民遮城
+    start: ~1653-07
+    place: tw.provintia
+    importance: 1
+    topics:
+      - power
+      - tech
+    people:
+      - 荷蘭公司
+      - 築城工匠
+    evidence:
+      - record
+      - archaeology
+    kid: 郭懷一事件後，公司在赤崁加蓋一座堡壘。大員和赤崁兩座堡隔著臺江內海，都能看守船隻。
+    detail: 文化資產與建築研究一般繫築城於1653年，確月待考，取年中。1625年是赤崁土地交易及市街經營的早期階段。
+    sources:
+      - 國立臺灣歷史博物館典藏〈赤崁樓〉及普羅民遮堡說明
+      - 文化部國家文化資產資料庫〈熱蘭遮堡遺構〉
+      - 〈中國移民對抗荷蘭東印度公司：1652年臺灣的郭懷一事件〉，《臺灣文獻》
+    status: draft
+
+  - id: tw.1654-keelung-map
+    type: science
+    title: 地圖留下雞籠舊堡和港灣
+    start: ~1654-07
+    place: cn.jilong-san-salvador
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 荷蘭製圖人員
+      - 雞籠港居民
+    evidence:
+      - record
+    kid: 畫圖的人把海灣、堡壘和附近居民活動的地方畫下來。這些圖今天能幫人認識早期的雞籠。
+    detail: 1654年為傳世荷方雞籠地圖的繫年，月分未詳。以圖為事件，圖上也可能保留西班牙時期的堡址資訊。
+    sources:
+      - 鮑曉鷗〈十七世紀西班牙文獻資料中的台灣北部原住民〉及其整理的西班牙史料
+      - 呂理政、魏德文編《經緯福爾摩沙：16–19世紀西方人繪製臺灣相關地圖》所收大員、雞籠圖
+    status: draft
+
+  - id: tw.1656-gravius-catechism
+    type: work
+    title: 荷蘭教士印行西拉雅語教理
+    start: ~1656-07
+    place: cn.mattau-voc
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 倪但理
+      - 麻豆社語言協助者
+    evidence:
+      - record
+    kid: 教士和懂西拉雅語的人合作，把教會要教的內容寫成西拉雅語，再印成書。
+    detail: 1656年有荷蘭語和西拉雅語對照的教理文本印行，以年中排位，信眾與通事的協作與姓名保存情形不一。
+    sources:
+      - 倪但理刊本《Formulier des Christendoms》（1656）、《Het Heylige Euangelium Matthei en Johannis》（1661）
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+    status: draft
+
+  - id: tw.1657-zeelandia-smallpox
+    type: science
+    title: 日誌記下天花流行
+    start: ~1657-07
+    place: cn.chikan-voc
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 村社居民
+      - 公司文書人員
+    evidence:
+      - record
+    kid: 一些村社出現天花，聚會受到影響。荷蘭日誌記下這些變化，留下當時疫病的線索。
+    detail: 1657年的疫病和地方會議停辦見荷治研究，年中為排位，流行並非只限赤崁或該月。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 李瑞源《由單社到社群：十七世紀Sideia之形成》
+    status: draft
+
+  - id: tw.1659-soulang-seminary
+    type: belief
+    title: 荷蘭教會在蕭壠社培訓教師
+    start: ~1659-07
+    place: tw.soulang
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 蕭壠社學生
+      - 荷蘭教士
+    evidence:
+      - record
+    kid: 教會在蕭壠社設學校，培養能教讀寫和基督教的人。村社學校需要懂當地語言的老師。
+    detail: 1659年設神學教育機構，確月未詳。以年中排位，與新港社早期兒童學校分開。
+    sources:
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+      - 李瑞源《由單社到社群：十七世紀Sideia之形成》
+    status: draft
+
+  - id: tw.1661-luermen-tide-legend
+    type: story
+    title: 鹿耳門的漲潮傳說
+    start: ~1661-04
+    place: cn.luermen-qing
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 鄭成功
+      - 鹿耳門地方居民
+    evidence:
+      - legend
+      - record
+    kid: 鹿耳門流傳著媽祖幫鄭成功的船隊渡過淺水的故事。史料記得見的是，船隊入港時確實遇上漲潮。
+    detail: 傳說繫於1661年登陸場景，成說年代未定。鄭方《從征實錄》記永曆十五年四月初一水漲數尺，荷方記西曆4月30日潮高，換算鄭方紀日落在西曆4月29日。神助屬信仰敘事。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 江樹生譯註《熱蘭遮城日誌》第四冊（1655–1662）
+      - 鹿耳門天后宮〈鄭成功從鹿耳門登陸〉地方信仰說明
+    status: draft
+
+  - id: tw.1661-military-fields
+    type: invention
+    title: 鄭成功分派軍隊屯田
+    start: 1661-06
+    place: tw.damoujiang
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 鄭成功
+      - 屯田軍民
+      - 當地村社
+    evidence:
+      - record
+    kid: 軍隊除了守衛，也要種糧。鄭成功把隊伍分派到不同地方耕作，附近村社和農民的土地也受到影響。
+    detail: 《從征實錄》記永曆十五年五月十八日諭令開墾（西曆6月14日），農曆六月分派實施。地點取新化一帶的屯墾區示意，各鎮開墾分期。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+      - 中研院臺灣歷史文化地圖〈明鄭屯墾地區分布圖〉及所引營盤田研究
+    status: draft
+
+  - id: tw.1661-roman-script-gospels
+    type: work
+    title: 西拉雅語福音書印成雙語本
+    start: ~1661-07
+    place: cn.mattau-voc
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 倪但理
+      - 西拉雅語協助者
+    evidence:
+      - record
+    kid: 倪但理把《馬太福音》和《約翰福音》譯成西拉雅語。書裡並排印了兩種語言，讓人可以對照著讀。
+    detail: 1661年阿姆斯特丹刊印，月分未查定。畫面定位在倪但理學習和使用語言的麻豆社，並在此註明印刷地。
+    sources:
+      - 倪但理刊本《Formulier des Christendoms》（1656）、《Het Heylige Euangelium Matthei en Johannis》（1661）
+      - 中央研究院臺史所檔案館〈新港文書研究成果問與答〉
+    status: draft
+
+  - id: tw.1663-water-fields
+    type: invention
+    title: 屯田軍民整地，引水種糧
+    start: ~1663-07
+    place: tw.erzan
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 屯田軍民
+      - 西南平原的農人
+    evidence:
+      - record
+    kid: 西南平原的軍民要照看田裡的水。有些地方利用低地與水道種稻，讓駐地有糧可用。
+    detail: 依鄭氏屯田與臺南平原舊聚落研究推估，以1660年代前段為代表，未指定某一水圳為陳永華所築或宣稱完工月。
+    sources:
+      - 楊英《從征實錄》（臺灣文獻叢刊第32種）
+      - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
+      - 臺南市仁德區公所〈萬年縣治紀念碑記〉及所引當地行政區、港口與聚落研究
+    status: draft
+
+  - id: tw.1665-laikou-salt
+    type: invention
+    title: 瀨口鹽田用太陽曬出鹽
+    start: ~1665-07
+    place: tw.laikou
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 陳永華
+      - 瀨口製鹽工人
+    evidence:
+      - record
+    kid: 陳永華讓人在瀨口整理鹽田。把海水引進鹽田，等陽光曬走水分，就能收下鹽。
+    detail: 《臺灣通史·商務志》與檔案管理局系於永曆十九年（1665），確月未詳，以年中排位。淋鹵法另有先取濃鹵的步驟。
+    sources:
+      - 國家發展委員會檔案管理局〈探索臺灣鹽業發展四百年〉
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+    status: draft
+
+  - id: tw.1666-confucius-temple
+    type: belief
+    title: 臺南孔廟啟用，後稱全臺首學
+    start: ~1666-02
+    place: cn.tainan-confucian-temple-qing
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 陳永華
+      - 鄭經
+      - 孔廟師生
+    evidence:
+      - record
+      - archaeology
+    kid: 陳永華建議蓋孔廟、辦學。鄭經和官員來祭孔，學生也在這裡跟老師學習。
+    detail: 採永曆二十年正月（約西曆2月）首次祭孔啟用，初建一般繫1665年。全臺首學指儒學官學的傳統，早期另有教會學校。
+    sources:
+      - 內政部臺灣宗教文化地圖〈臺南孔子廟〉
+      - 江日昇《臺灣外記》
+    status: draft
+
+  - id: tw.1666-schools-exams
+    type: belief
+    title: 鄭氏用讀書與考試培養人才
+    start: ~1666-07
+    place: cn.tainan-confucian-temple-qing
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 陳永華
+      - 教師
+      - 應試學生
+    evidence:
+      - record
+    kid: 孔廟辦學後，陳永華推動各地辦學，讀書的人也能用考試爭取做事的機會。
+    detail: 《臺灣外記》與通史記立學及按等考選。以1666年中代表制度建立後的活動，縣州各學規模、首次考試月未詳。
+    sources:
+      - 江日昇《臺灣外記》
+      - 內政部臺灣宗教文化地圖〈臺南孔子廟〉
+      - 連橫《臺灣通史》建國紀、撫墾志、教育志或商務志相關條
+    status: draft
+
+  - id: tw.1669-dongning-letter
+    type: work
+    title: 鄭經在回信中使用「東寧」
+    start: ~1669-07
+    place: cn.chikan-voc
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 鄭經
+      - 明珠
+    evidence:
+      - record
+    kid: 鄭經回信給清廷來使，提到自己在海外經營東寧。這封信留下了當時使用這個名字的例子。
+    detail: 採1669年〈復明珠書〉繫年，確月未詳，年中作排位。書信用語可支持東寧之名，與現代國際法地位無涉。
+    sources:
+      - 江日昇《臺灣外記》
+      - 中研院臺灣歷史文化地圖〈明鄭時期臺灣行政疆域圖〉
+      - 鄭經〈復明珠書〉，收《臺灣外記》相關交涉記載
+    status: draft
+
+  - id: tw.1670-zeelandia-engraving
+    type: work
+    title: 歐洲出版物刊出熱蘭遮城圖像
+    start: ~1670-07
+    place: cn.dayuan-voc
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 奧爾費特・達波
+      - 版畫工匠
+    evidence:
+      - record
+    kid: 海上的人把大員城堡和街道畫下來，書商把圖印進書裡，遠在歐洲的人也能看見。
+    detail: 1670年達波著作印出熱蘭遮城圖，刊印月份未採。讀圖地點在歐洲，地圖卡定位於圖中所描繪的城堡。
+    sources:
+      - 奧爾費特・達波1670年荷蘭公司使節記所刊熱蘭遮城圖，參國立故宮博物院《故宮文物月刊》第502期
+      - 呂理政、魏德文編《經緯福爾摩沙：16–19世紀西方人繪製臺灣相關地圖》所收大員、雞籠圖
+    status: draft
+
+  - id: tw.1670-english-trade
+    type: journey
+    title: 英國東印度公司的船到安平談貿易
+    start: ~1670-09
+    end: ~1672-10
+    place: cn.dayuan-voc
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 鄭經
+      - 英國東印度公司商人
+    evidence:
+      - record
+    kid: 英國東印度公司的商船到安平，和鄭經的人商談交易。後來公司在安平安排人員照看貨物。
+    detail: 英方萬丹商館檔案以1670–1672年為早期交涉期，英方原用儒略曆（比格里曆慢10日）。以1670年9月代表初期往來。
+    sources:
+      - 陳國棟〈鄭經時代的東亞海域〉，英國東印度公司及荷蘭公司帳簿研究
+    status: draft
+
+  - id: tw.1673-sea-trade-dongning
+    type: journey
+    title: 東寧商船往來日本與東南亞
+    start: ~1673-07
+    place: cn.dayuan-voc
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 鄭氏海商
+      - 日本與東南亞商人
+    evidence:
+      - record
+    kid: 鄭氏派商船到海外，船上載著糖、鹿皮等貨物，也帶回銀、銅和其他臺灣需要的物品。
+    detail: 據鄭經時期貿易帳冊與研究，1660年代中期到1670年代仍有海貿。取1673年中作代表，不把許多航次合成一條確定航線。
+    sources:
+      - 江樹生譯註《熱蘭遮城日誌》相關貿易條與陳國棟研究〈鄭經時代的東亞海域〉
+      - 陳國棟〈鄭經時代的東亞海域〉，英國東印度公司及荷蘭公司帳簿研究
+    status: draft

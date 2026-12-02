@@ -1,0 +1,69 @@
+# 本時期新增地點。事件使用既有地點時沿用其共用 ID。
+places:
+  - {id: tw.aodi, name: 澳底登陸地, aliases: [鹽寮], kind: battlefield, coord: [121.916, 25.05], tier: 3, modern: 新北市貢寮區鹽寮海濱，澳底一帶, conf: high, status: draft}
+  - {id: tw.baguashan, name: 八卦山古戰場, kind: battlefield, coord: [120.55, 24.078], tier: 3, modern: 彰化縣彰化市八卦山西側古戰場, conf: high, status: draft}
+  - {id: tw.baleng, name: 巴陵, kind: city, coord: [121.389, 24.676], tier: 2, modern: 桃園市復興區巴陵聚落, conf: medium, status: draft}
+  - {id: tw.beipu, name: 北埔, kind: city, coord: [121.057, 24.7], tier: 2, modern: 新竹縣北埔鄉北埔老街、慈天宮一帶, conf: high, status: draft}
+  - {id: tw.botanical-garden, name: 臺北植物園, kind: site, coord: [121.508, 25.031], tier: 3, modern: 臺北市中正區南海路臺北植物園, exists: {from: "1921-11"}, conf: high, status: draft}
+  - {id: tw.budai, name: 布袋嘴, aliases: [布袋港], kind: ford, coord: [120.162, 23.379], tier: 3, modern: 嘉義縣布袋鎮布袋港與舊聚落一帶, conf: medium, status: draft}
+  - {id: tw.dafen, name: 大分駐在所（第一代）, kind: fort, coord: [121.13, 23.376], tier: 3, modern: 花蓮縣卓溪鄉拉庫拉庫溪大分駐在所遺址一帶, exists: {from: "~1911-12", to: "~1915-06"}, conf: medium, status: draft}
+  - {id: tw.dagou, name: 打狗港, aliases: [高雄港], kind: ford, coord: [120.273, 22.616], tier: 3, modern: 高雄市鼓山區哈瑪星、哨船頭與內港一帶, exists: {to: "1920-10"}, conf: medium, status: draft}
+  - {id: tw.kaohsiung-port, name: 高雄港, kind: ford, coord: [120.273, 22.616], tier: 3, modern: 高雄市鼓山區哈瑪星與內港一帶, exists: {from: "1920-10"}, conf: high, status: draft}
+  - {id: tw.dahu, name: 大湖, kind: city, coord: [120.868, 24.424], tier: 2, modern: 苗栗縣大湖鄉大湖老街一帶, conf: high, status: draft}
+  - {id: tw.danda, name: 丹大溪谷, kind: battlefield, coord: [121.209, 23.708], tier: 3, modern: 南投縣信義鄉丹大溪流域的區域代表點，交戰處待細查, conf: low, status: draft}
+  - {id: tw.donggang, name: 東港, kind: ford, coord: [120.445, 22.465], tier: 3, modern: 屏東縣東港鎮東港溪口與舊市街, conf: medium, status: draft}
+  - {id: tw.douliu, name: 斗六, kind: city, coord: [120.542, 23.709], tier: 2, modern: 雲林縣斗六市太平路舊街一帶, conf: high, status: draft}
+  - {id: tw.ermenping, name: 二萬平, kind: site, coord: [120.796, 23.511], tier: 3, modern: 嘉義縣阿里山鄉林鐵二萬平車站, exists: {from: "1912-12"}, conf: high, status: draft}
+  - {id: tw.fengshan, name: 鳳山, kind: city, coord: [120.359, 22.628], tier: 2, modern: 高雄市鳳山區鳳山縣新城舊街一帶, conf: high, status: draft}
+  - {id: tw.fangshan, name: 枋山, kind: city, coord: [120.655, 22.262], tier: 3, modern: 屏東縣枋山鄉枋山村與枋山溪出海一帶的代表點, conf: medium, status: draft}
+  - {id: tw.fuzhou, name: 福州, kind: city, coord: [119.301, 26.085], tier: 2, modern: 福建省福州市鼓樓區舊城一帶, conf: medium, status: draft}
+  - {id: tw.gluban, name: 川中島, aliases: [清流部落], kind: city, coord: [121.046, 24.078], tier: 2, modern: 南投縣仁愛鄉互助村清流部落, exists: {from: "1931-05-06"}, conf: high, status: draft}
+  - {id: tw.governor-general, name: 臺灣總督府, kind: capital, coord: [121.512, 25.04], tier: 1, modern: 臺北市中正區重慶南路總統府, exists: {from: "1919-03", to: "1945-10-25"}, conf: high, status: draft}
+  - {id: tw.guanshan-pass, name: 關山埡口, aliases: [大關山], kind: pass, coord: [120.916, 23.267], tier: 3, modern: 臺東縣海端鄉與高雄市桃源區交界，關山越道路高處, conf: medium, status: draft}
+  - {id: tw.guishan-power, name: 龜山發電所, kind: site, coord: [121.545, 24.919], tier: 3, modern: 新北市新店區龜山及新店溪上游舊電廠區, exists: {from: "~1905-08"}, conf: medium, status: draft}
+  - {id: tw.hengchun, name: 恆春古城, kind: city, coord: [120.745, 22.004], tier: 2, modern: 屏東縣恆春鎮恆春古城、猴洞山一帶, conf: high, status: draft}
+  - {id: tw.hsinchu, name: 新竹城, aliases: [竹塹城], kind: city, coord: [120.971, 24.805], tier: 2, modern: 新竹市東區迎曦門至城隍廟舊城一帶, conf: high, status: draft}
+  - {id: tw.hualien, name: 花蓮港舊街, aliases: [奇萊], kind: city, coord: [121.608, 23.946], tier: 2, modern: 花蓮縣吉安鄉與花蓮市交界舊花蓮溪口北側，原守備據點一帶, exists: {from: "~1857", to: "~1900-09"}, conf: medium, status: draft}
+  - {id: tw.hualien-new-street, name: 花蓮港市街, aliases: [新港街], kind: city, coord: [121.611, 23.975], tier: 2, modern: 花蓮縣花蓮市舊站與花崗山附近的街區代表點, exists: {from: "~1900-09", to: "~1946"}, conf: medium, status: draft}
+  - {id: tw.jianbishan, name: 尖筆山, kind: battlefield, coord: [120.91, 24.69], tier: 3, modern: 苗栗縣造橋鄉尖筆山與山腳攻防帶代表點, conf: low, status: draft}
+  - {id: tw.jiji, name: 集集, kind: city, coord: [120.785, 23.826], tier: 2, modern: 南投縣集集鎮集集車站與舊聚落, conf: high, status: draft}
+  - {id: tw.laipunuk, name: 內本鹿, kind: fort, coord: [120.988, 22.949], tier: 3, modern: 臺東縣延平鄉鹿野溪上游日治警備道路的區域代表點, conf: low, status: draft}
+  - {id: tw.lidongshan, name: 李崠山, kind: fort, coord: [121.303, 24.67], tier: 3, modern: 新竹縣尖石鄉、桃園市復興區交界李崠山古堡一帶, conf: high, status: draft}
+  - {id: tw.meishan, name: 梅仔坑, aliases: [梅山], kind: city, coord: [120.555, 23.585], tier: 2, modern: 嘉義縣梅山鄉梅山舊市街, conf: high, status: draft}
+  - {id: tw.miaoli, name: 苗栗, kind: city, coord: [120.822, 24.558], tier: 2, modern: 苗栗縣苗栗市舊縣城與街區一帶, conf: medium, status: draft}
+  - {id: tw.mudan, name: 牡丹社, kind: city, coord: [120.814, 22.127], tier: 2, modern: 屏東縣牡丹鄉牡丹村舊社至今聚落一帶, conf: medium, status: draft}
+  - {id: tw.museum-building, name: 臺灣總督府博物館, kind: site, coord: [121.515, 25.043], tier: 3, modern: 臺北市中正區二二八和平公園內國立臺灣博物館, exists: {from: "1915-04", to: "~1945-12"}, conf: high, status: draft}
+  - {id: tw.nangan, name: 南竿, kind: city, coord: [119.921, 26.159], tier: 2, modern: 連江縣南竿鄉馬祖村馬祖澳一帶, conf: medium, status: draft}
+  - {id: tw.nanzhuang, name: 南庄, kind: city, coord: [121, 24.601], tier: 2, modern: 苗栗縣南庄鄉老街與日治舊市街, conf: high, status: draft}
+  - {id: tw.pingzhen, name: 平鎮戰地, aliases: [安平鎮], kind: battlefield, coord: [121.213, 24.929], tier: 3, modern: 桃園市平鎮區平鎮舊聚落附近，交戰地帶代表點, conf: low, status: draft}
+  - {id: tw.qiaotou, name: 橋仔頭糖廠, kind: site, coord: [120.315, 22.754], tier: 3, modern: 高雄市橋頭區原臺灣製糖株式會社橋仔頭工場, exists: {from: "~1901"}, conf: high, status: draft}
+  - {id: tw.radio-taipei, name: 臺北放送局, kind: site, coord: [121.516, 25.041], tier: 3, modern: 臺北市中正區二二八和平公園內臺北二二八紀念館, exists: {from: "~1930-12"}, conf: high, status: draft}
+  - {id: tw.taipei-telegraph, name: 臺灣總督府遞信部, kind: site, coord: [121.51, 25.041], tier: 3, modern: 臺北市中正區長沙街一段與博愛路附近的舊電信行政區代表點, conf: medium, status: draft}
+  - {id: tw.renzhiguan, name: 人止關, kind: pass, coord: [121.127, 24.005], tier: 3, modern: 南投縣仁愛鄉眉溪上游人止關峽谷與古道口, conf: medium, status: draft}
+  - {id: tw.ruifang, name: 瑞芳, kind: city, coord: [121.805, 25.108], tier: 2, modern: 新北市瑞芳區龍潭堵與瑞芳舊聚落一帶, conf: medium, status: draft}
+  - {id: tw.sanxing, name: 叭哩沙, aliases: [三星], kind: city, coord: [121.653, 24.667], tier: 2, modern: 宜蘭縣三星鄉三星市街與古撫墾署周邊的代表點, exists: {to: "1920-10"}, conf: medium, status: draft}
+  - {id: tw.sanyi, name: 三叉, aliases: [三義], kind: city, coord: [120.77, 24.41], tier: 2, modern: 苗栗縣三義鄉三義舊市街與震災地帶, conf: medium, status: draft}
+  - {id: tw.shiqiuling, name: 獅球嶺, kind: battlefield, coord: [121.737, 25.117], tier: 3, modern: 基隆市仁愛區獅球嶺砲臺, conf: high, status: draft}
+  - {id: tw.siyuan, name: 思源埡口, kind: pass, coord: [121.349, 24.397], tier: 3, modern: 臺中市和平區與宜蘭縣大同鄉交界思源埡口, conf: high, status: draft}
+  - {id: tw.sun-moon-lake, name: 日月潭, kind: site, coord: [120.914, 23.862], tier: 3, modern: 南投縣魚池鄉日月潭水社及水社壩一帶，工程區代表點, conf: high, status: draft}
+  - {id: tw.taichung-hall, name: 臺中市街, kind: city, coord: [120.682, 24.139], tier: 2, modern: 臺中市中區與西區相接的日本時代街區，行政與集會代表點, exists: {from: "1896-03"}, conf: medium, status: draft}
+  - {id: tw.taichung-park, name: 臺中公園, kind: site, coord: [120.685, 24.144], tier: 3, modern: 臺中市北區臺中公園、湖心亭一帶, exists: {from: "1903-10"}, conf: high, status: draft}
+  - {id: tw.taihoku-university, name: 臺北帝國大學, kind: site, coord: [121.538, 25.016], tier: 3, modern: 臺北市大安區國立臺灣大學校總區, exists: {from: "1928-03-17", to: "1945-11-15"}, conf: high, status: draft}
+  - {id: tw.taipei-hospital, name: 臺北病院大稻埕舊址, kind: site, coord: [121.508, 25.056], tier: 3, modern: 臺北市大同區迪化街南段一帶，大稻埕早期院址代表點, exists: {from: "1895-06-20", to: "1898-07"}, conf: low, status: draft}
+  - {id: tw.taipei-hospital-changde, name: 臺北病院常德街院址, kind: site, coord: [121.518, 25.041], tier: 3, modern: 臺北市中正區臺大醫院西址, exists: {from: "1898-07", to: "~1938"}, conf: high, status: draft}
+  - {id: tw.taipei-water, name: 臺北水道水源地, kind: site, coord: [121.528, 25.011], tier: 3, modern: 臺北市中正區公館自來水園區及觀音山蓄水設施, exists: {from: "~1907"}, conf: high, status: draft}
+  - {id: tw.taitung, name: 卑南新街, aliases: [臺東街, 寶桑新街], kind: city, coord: [121.151, 22.754], tier: 2, modern: 臺東縣臺東市寶桑舊街、海濱與早期臺東街的代表點, exists: {from: "~1894"}, conf: medium, status: draft}
+  - {id: tw.taroko, name: 太魯閣口, kind: pass, coord: [121.623, 24.156], tier: 3, modern: 花蓮縣秀林鄉立霧溪出峽谷處, conf: high, status: draft}
+  - {id: tw.tiansongpi, name: 天送埤, kind: city, coord: [121.619, 24.668], tier: 2, modern: 宜蘭縣三星鄉天送埤聚落與林鐵車站一帶, exists: {from: "~1885"}, conf: high, status: draft}
+  - {id: tw.wanluan, name: 萬巒, kind: city, coord: [120.569, 22.574], tier: 2, modern: 屏東縣萬巒鄉萬巒聚落、五溝水周邊代表點, conf: medium, status: draft}
+  - {id: tw.widi, name: 威里社, aliases: [佳民], kind: city, coord: [121.597, 24.037], tier: 2, modern: 花蓮縣秀林鄉佳民村威里社一帶, conf: medium, status: draft}
+  - {id: tw.wujie, name: 姊妹原, aliases: [姐妹原], kind: battlefield, coord: [121.044, 23.918], tier: 3, modern: 南投縣仁愛鄉武界水壩附近濁水溪谷，交戰點採區域代表, conf: low, status: draft}
+  - {id: tw.wushe, name: 霧社, kind: city, coord: [121.131, 24.023], tier: 2, modern: 南投縣仁愛鄉霧社街區及舊霧社公學校一帶, conf: high, status: draft}
+  - {id: tw.xiluo, name: 西螺, kind: city, coord: [120.461, 23.801], tier: 2, modern: 雲林縣西螺鎮延平老街與濁水溪南岸, conf: high, status: draft}
+  - {id: tw.xinbeitou, name: 新北投, kind: city, coord: [121.5, 25.137], tier: 2, modern: 臺北市北投區新北投溫泉聚落周邊, exists: {from: "1916-04"}, conf: medium, status: draft}
+  - {id: tw.beitou-spa, name: 北投溫泉區, kind: site, coord: [121.506, 25.136], tier: 3, modern: 臺北市北投區北投溪與溫泉博物館一帶, conf: high, status: draft}
+  - {id: tw.xincheng, name: 新城, kind: city, coord: [121.651, 24.127], tier: 2, modern: 花蓮縣新城鄉新城舊街與新城監視哨所在區, conf: medium, status: draft}
+  - {id: tw.yuanshan, name: 臺灣神社舊址, kind: site, coord: [121.526, 25.078], tier: 3, modern: 臺北市中山區圓山大飯店基地與前方舊參道一帶, exists: {from: "1901-10-27", to: "~1944-10"}, conf: high, status: draft}
+  - {id: tw.yujing, name: 噍吧哖, aliases: [玉井], kind: city, coord: [120.46, 23.123], tier: 2, modern: 臺南市玉井區舊街、噍吧哖事件紀念園區一帶, exists: {to: "1920-10"}, conf: high, status: draft}
+  - {id: tw.zhishanyan, name: 芝山巖學堂, kind: site, coord: [121.532, 25.103], tier: 3, modern: 臺北市士林區芝山巖惠濟宮, exists: {from: "1895-06-26", to: "1896-04"}, conf: high, status: draft}
+  - {id: tw.zhuzihu, name: 竹子湖, kind: site, coord: [121.539, 25.175], tier: 3, modern: 臺北市北投區竹子湖盆地與蓬萊米原種田一帶, conf: high, status: draft}

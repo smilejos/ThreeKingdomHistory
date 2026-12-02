@@ -1,0 +1,10 @@
+# 臺灣年代線（世界地圖 → 臺灣 → 這份清單 → 各時期時間軸）。
+# 分期與名稱依 108 課綱（2026-12-02 使用者決定）。地圖單元全部時期共用 data/geo/taiwan-units.yaml。
+#   start / end：天文紀年；沒有 end 顯示「至今」；era：可進入的時間軸；from：進入時從哪個月開始播
+periods:
+  - {id: tw-prehistory, name: 史前時代, start: "~-28050-01", end: "1623-12", note: 從八仙洞到早期文字記載, era: tw-prehistory}
+  - {id: tw-hexi, name: 大航海時代, start: "1624", end: "1662", note: 荷蘭、西班牙, era: tw-hexi-zheng}
+  - {id: tw-zheng, name: 鄭氏時期, start: "1661", end: "1683", note: 東寧, era: tw-hexi-zheng, from: "1661-04"}
+  - {id: tw-qing, name: 清帝國時期, start: "1684-01", end: "1895-05", era: tw-qing}
+  - {id: tw-japan, name: 日本統治時期, start: "1895-05", end: "1945-10-30", era: tw-japan}
+  - {id: tw-postwar, name: 戰後, start: "1945", era: tw-postwar}

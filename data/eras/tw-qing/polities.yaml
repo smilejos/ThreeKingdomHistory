@@ -1,0 +1,87 @@
+polities:
+  - id: cn.qing
+    name: 清
+    flag: 清
+    color: "#3498AC"
+    kind: court
+    active: {from: "1684-01"}
+    capitals:
+      - {from: "1684-01", place: cn.baodao-tainan-qing, to: "1721-06"}
+      - {from: "1721-07", place: cn.baodao-tainan-qing}
+      - {from: "1885-10", place: cn.taipei-qing, to: "1895-05-25"}
+    kid: 清廷在臺灣設官、駐軍。隨著平原陸續開墾，府縣越來越多，各地受官府管理的程度也不同。
+    sources: [《清實錄》, 《清光緒臺灣通志》]
+    status: draft
+  - id: tw.zhu-yigui
+    name: 朱一貴勢力
+    flag: 朱
+    color: "#A95B3D"
+    kind: warlord
+    active: {from: "1721-05", to: "1721-08"}
+    capitals:
+      - {from: "1721-06", place: cn.baodao-tainan-qing, to: "1721-07"}
+    kid: 朱一貴等人在臺灣南部起兵，短時間進入府城。清廷後來從福建派兵收回府城。
+    sources: [藍鼎元《東征集》, 《清聖祖實錄選輯》]
+    status: draft
+  - id: tw.lin-shuangwen
+    name: 林爽文勢力
+    flag: 林
+    color: "#99674F"
+    kind: warlord
+    active: {from: "1787-01", to: "1788-04"}
+    capitals:
+      - {from: "1787-01", place: tw.dali}
+    kid: 林爽文等人在中部起兵，攻下彰化。清廷從海上派兵來臺，戰事持續了一年多。
+    sources: [《欽定平定臺灣紀略》]
+    status: draft
+  - id: tw.dai-chaochun
+    name: 戴潮春勢力
+    flag: 戴
+    color: "#A8743C"
+    kind: warlord
+    active: {from: "1862-04", to: "1864-01"}
+    capitals:
+      - {from: "1862-04", place: cn.changhua-qing, to: "1863-12"}
+    kid: 戴潮春的隊伍一度占領彰化縣城。中部不同村莊各有選擇，戰事持續到官兵收回主要據點。
+    sources: [吳德功《戴案紀略》, 林豪《東瀛紀事》]
+    status: draft
+  - id: cn.us
+    name: 美國
+    flag: 美
+    color: "#638B9D"
+    kind: court
+    active: {from: "1867-03"}
+    kid: 美國商船羅妹號在臺灣南方遇難，之後美國派兵登岸，美國領事也到半島和部落交涉。
+    sources: [美國國務院《美國外交文件》1867–1868 年卷]
+    status: draft
+  - id: cn.japan
+    name: 日本
+    flag: 日
+    color: "#C24F6A"
+    kind: court
+    active: {from: "1871-12"}
+    kid: 日本在牡丹社事件中出兵恆春半島。二十多年後，清日戰爭讓澎湖和臺灣再度面臨戰事。
+    sources: [《北京專條》, 《馬關條約》, 日本外務省《日本外交文書》明治七年與二十八年]
+    status: draft
+  - id: cn.france
+    name: 法國
+    flag: 法
+    color: "#4A9A95"
+    kind: court
+    active: {from: "1884-08", to: "1885-08"}
+    kid: 法國和清帝國為越南而開戰，法軍一度占領基隆港和澎湖的主要據點。
+    sources: [《中法新約》, Maurice Loir《L’Escadre de l’amiral Courbet》]
+    status: draft
+  - id: cn.taiwan-republic
+    name: 臺灣民主國
+    flag: 臺
+    color: "#5F8860"
+    kind: court
+    active: {from: "1895-05-25"}
+    capitals:
+      - {from: "1895-05-25", place: cn.taipei-qing}
+    leaders:
+      - {from: "1895-05-25", name: 唐景崧, title: 總統}
+    kid: 馬關條約簽訂後，臺灣一些官員和民間人士組織臺灣民主國，希望阻止日本接收。
+    sources: [《臺灣民主國公告》, 《臺灣民主國獨立宣言》]
+    status: draft

@@ -53,7 +53,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const autoMove = useRef(false);
   const archaeology = data.meta.mode === 'archaeology';
   // 上古時代（考古模式或有考古文化光暈）：遺址依 exists 自己出現；其他時代的遺址照 tier 顯示、被事件引用後才出現
-  const ancient = archaeology || (data.cultures?.length ?? 0) > 0;
+  const ancient = archaeology || (data.cultures ?? []).some((c) => c.kind === 'archaeology');
   // 上古時代：territoryFrom 之前不畫版圖；之後版圖在約 50 年間慢慢浮現
   const tFrom = data.meta.territoryFrom;
   const showUnits = !archaeology || (tFrom !== undefined && t >= tFrom);
@@ -110,6 +110,11 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     ring.reverse();
     return { c, d: path({ type: 'Polygon', coordinates: [ring] } as GeoJSON.Polygon) ?? '' };
   }), [data, path]);
+  // 古海岸：古今海岸不同的水域（例如臺江內海），依年代出現，前後一年淡入淡出
+  const coastShapes = useMemo(() => (data.coast ?? []).map((w) => ({
+    w, d: path({ type: 'Polygon', coordinates: w.rings.map(clockwise) } as GeoJSON.Polygon) ?? '',
+  })), [data, path]);
+  const coastNow = coastShapes.map(({ w, d }) => ({ w, d, o: Math.max(0, Math.min(1, (t - w.t0) / 12 + 1, (w.t1 - t) / 12)) })).filter((x) => x.o > 0);
   const cultureFade = (c: { t0: number; t1: number }) => {
     if (t < c.t0 || t >= c.t1) return 0;
     const f = Math.min(240, (c.t1 - c.t0) * 0.15);
@@ -167,7 +172,8 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [owners, polityById]);
 
   const fillOf = (o: Owner | undefined) => {
-    if (o === undefined || o === null) return 'url(#unruled)';
+    // 有 meta.unowned（例如臺灣「原住民族的土地」）時不畫斜紋，只露出底圖的地色，讓族群光暈當主角
+    if (o === undefined || o === null) return data.meta.unowned ? 'transparent' : 'url(#unruled)';
     if (Array.isArray(o)) {
       const a = polityById.get(o[0])?.color ?? '#ccc', b = polityById.get(o[1])?.color ?? '#ccc';
       return `url(#${stripeId(a, b)})`;
@@ -253,6 +259,31 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [focus?.id, follow, size]);
 
   const k = tf.k;
+  const zhouShown = showUnits && !archaeology && k < 3.2;
+  // 文化／族群名稱：大的光暈先放；族群名稱和已放的名稱或大區名重疊時，改放光暈內其他位置，
+  // 都放不下就先不標（放大地圖後名稱分開，就會出現）。臺灣的族群光暈小而密，靠這個避免名稱疊在一起。
+  const cultureLabels = (() => {
+    type Box = [number, number, number, number];
+    const hit = (a: Box, b: Box) => a[0] < b[2] && b[0] < a[2] && a[1] < b[3] && b[1] < a[3];
+    const box = (x: number, y: number, text: string, size: number, gap: number): Box => {
+      const w = [...text].length * (size + gap) / 2;
+      return [x - w, y - size, x + w, y + 5];
+    };
+    const taken: Box[] = zhouShown ? zhouLabels.map(({ z, c }) => box(tf.applyX(c[0]), tf.applyY(c[1]), z, 23, 8)) : [];
+    const out: { c: (typeof cultureShapes)[number]['c']; o: number; x: number; y: number }[] = [];
+    const live = cultureShapes.map(({ c }) => ({ c, o: cultureFade(c) })).filter((l) => l.o > 0).sort((a, b) => b.c.rx * b.c.ry - a.c.rx * a.c.ry);
+    for (const { c, o } of live) {
+      const folk = c.kind === 'people';
+      const spots: [number, number][] = folk ? [[0, 0], [0, 0.45], [0, -0.45], [0.45, 0], [-0.45, 0]] : [[0, 0.62]];
+      for (const [fx, fy] of spots) {
+        const [x, y] = S([c.at[0] + c.rx * fx, c.at[1] + c.ry * fy]);
+        const b = folk ? box(x, y, c.name, 17, 2) : box(x, y, c.name, 22, 4);
+        if (folk && taken.some((a) => hit(a, b))) continue;
+        taken.push(b); out.push({ c, o, x, y }); break;
+      }
+    }
+    return out;
+  })();
   const placeVisible = (tier: number, id: string) => tier === 1 || (tier === 2 && k >= 1.8) || k >= 3 || activePlaceIds.has(id);
 
   // 旗幟避讓：太近的往上疊
@@ -341,6 +372,16 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
               })}
             </g>
           )}
+          {coastNow.length > 0 && <g className="paleo-coast" pointerEvents="none">
+            {coastNow.map(({ w, d, o }) => (
+              <g key={w.id} opacity={o}>
+                <clipPath id={`coast-${w.id}`}><path d={d} /></clipPath>
+                <image href={`./data/geo/${geo.set}-relief-sea.jpg`} {...relief} preserveAspectRatio="none" clipPath={`url(#coast-${w.id})`} />
+                <rect {...relief} fill="url(#waves)" clipPath={`url(#coast-${w.id})`} />
+                <path d={d} fill="none" stroke={M.coast} strokeWidth={1.2 / k} strokeDasharray={`${4 / k} ${3 / k}`} />
+              </g>
+            ))}
+          </g>}
           {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
           <image href={`./data/geo/${geo.set}-relief-shade.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
             opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
@@ -366,12 +407,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
           {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
           {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
-          {cultureShapes.map(({ c }) => {
-            const o = cultureFade(c); if (o <= 0) return null;
-            const [x, y] = S([c.at[0], c.at[1] + c.ry * 0.62]);
-            return <text key={c.id} x={x} y={y} className="lbl-culture" opacity={Math.min(1, o + 0.2)} fill={shade(c.color, -0.45)}>{c.name}</text>;
-          })}
-          {showUnits && !archaeology && k < 3.2 && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
+          {cultureLabels.map(({ c, o, x, y }) => (
+            <text key={c.id} x={x} y={y} className={c.kind === 'people' ? 'lbl-culture lbl-folk' : 'lbl-culture'} opacity={Math.min(1, o + 0.2)} fill={shade(c.color, -0.45)}>{c.name}</text>
+          ))}
+          {zhouShown && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
           {layout.units.map((u) => <text key={u.id} x={u.x} y={u.y + 22} className="lbl-unit">{u.name}</text>)}
         </g>
 
@@ -449,21 +488,28 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       {hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
-          <div>{ownerText(owners.get(hover.unit.id), polityById, t, fuzzy || archaeology)}</div>
+          <div>{ownerText(owners.get(hover.unit.id), polityById, t, fuzzy || archaeology, data.meta.unowned)}</div>
         </div>
       )}
     </div>
   );
 }
 
-function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number, uncertain = false) {
-  if (o === undefined || o === null) return uncertain ? '不清楚（還沒有可靠的證據）' : '沒有人管理（邊疆、外族活動區）';
+function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number, uncertain = false, unowned?: string) {
+  if (o === undefined || o === null) return uncertain ? '不清楚（還沒有可靠的證據）' : unowned ?? '沒有人管理（邊疆、外族活動區）';
   const name = (id: string) => {
     const p = polities.get(id);
     return p ? identityAt(p, t).name : id;
   };
   if (Array.isArray(o)) return `${o.map(name).join(' 和 ')} 正在爭奪`;
   return `屬於：${name(o)}`;
+}
+
+/** d3-geo 的外環要順時針（經緯度平面上的有號面積為負），否則會被當成「整個地球減去這塊」；資料檔不必在意方向 */
+function clockwise(r: [number, number][]): [number, number][] {
+  let a = 0;
+  for (let i = 0; i < r.length - 1; i++) a += r[i][0] * r[i + 1][1] - r[i + 1][0] * r[i][1];
+  return a > 0 ? [...r].reverse() : r;
 }
 
 /** 日期字串 → 月序數（支援西元前的負數年，例如 "-1749"、"~-1299-03"） */

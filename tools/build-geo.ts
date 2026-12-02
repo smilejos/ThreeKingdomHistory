@@ -11,7 +11,8 @@
  *
  * 用法： npm run geo            全部單元集
  *       npm run geo -- han140  只做指定的單元集
- *   （需要 raw/ne 下的 Natural Earth 檔案：bash tools/fetch-raw.sh）
+ *   （需要 raw/ 下的原始資料：bash tools/fetch-raw.sh）
+ *   map: 可調 land（陸地來源）、seed_radius（種子點半徑）、min_area（碎塊下限），見 src/data/schema.ts 的 UnitSetMap
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -20,13 +21,15 @@ import { Delaunay } from 'd3-delaunay';
 import polygonClipping, { type MultiPolygon, type Polygon, type Ring } from 'polygon-clipping';
 import { topology } from 'topojson-server';
 import { presimplify, simplify, quantile } from 'topojson-simplify';
+import { feature } from 'topojson-client';
+import type { Topology } from 'topojson-specification';
 import { ROOT, unitSetMap, unitSetsFromArgs } from './unit-sets';
 
 type BBox = [number, number, number, number];
 let BBOX: BBox; // Voronoi 範圍（map.units_bbox）
 let LAND_BBOX: BBox; // 底圖範圍（map.base_bbox）
 let KX: number; // 經度壓縮，讓 Voronoi 在 map.units_lat 附近近似等距
-const RADIUS = 1.15; // 度，種子點的影響半徑
+let RADIUS = 1.15; // 度，種子點的影響半徑（map.seed_radius）
 
 type Pt = { coord: [number, number]; conf?: string; src?: string };
 type Unit = {
@@ -49,18 +52,65 @@ function bboxPolygon([x0, y0, x1, y1]: number[]): Polygon {
   return [[[x0, y0], [x1, y0], [x1, y1], [x0, y1], [x0, y0]]];
 }
 
-function landInBbox(file: string): MultiPolygon {
-  const gj = JSON.parse(fs.readFileSync(path.join(ROOT, file), 'utf8'));
-  const polys: MultiPolygon = [];
-  for (const f of gj.features) {
-    const g = f.geometry;
-    const list: Polygon[] = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+/** 陸地來源（map.land）：檔案都由 tools/fetch-raw.sh 下載到 raw/ */
+const LAND_SOURCES: Record<string, () => GeoJSON.Feature[]> = {
+  ne50m: () => JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_50m_land.geojson'), 'utf8')).features,
+  ne10m: () => JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_10m_land.geojson'), 'utf8')).features,
+  // 內政部縣市界（taiwan-atlas 轉成的 TopoJSON），合併成臺灣、澎湖、金門、馬祖等島的輪廓
+  'tw-moi': () => {
+    const topo = JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/tw/nation-10t.json'), 'utf8')) as Topology;
+    const fc = feature(topo, topo.objects.nation) as unknown as GeoJSON.FeatureCollection;
+    return fc.features;
+  },
+};
+
+function polygonsInBbox(features: GeoJSON.Feature[]): Polygon[] {
+  const polys: Polygon[] = [];
+  for (const f of features) {
+    const g = f.geometry as GeoJSON.Polygon | GeoJSON.MultiPolygon;
+    if (!g) continue;
+    const list = (g.type === 'Polygon' ? [g.coordinates] : g.coordinates) as Polygon[];
     for (const p of list) {
       const xs = p[0].map((c) => c[0]);
       const ys = p[0].map((c) => c[1]);
       if (Math.max(...xs) < LAND_BBOX[0] || Math.min(...xs) > LAND_BBOX[2] || Math.max(...ys) < LAND_BBOX[1] || Math.min(...ys) > LAND_BBOX[3]) continue;
       polys.push(p);
     }
+  }
+  return polys;
+}
+
+/** 點是否在多邊形（只看外環）內 */
+function inRing([x, y]: [number, number], ring: Ring) {
+  let inside = false;
+  for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
+    const [xi, yi] = ring[i], [xj, yj] = ring[j];
+    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) inside = !inside;
+  }
+  return inside;
+}
+const ringCenter = (r: Ring): [number, number] => {
+  let x0 = Infinity, y0 = Infinity, x1 = -Infinity, y1 = -Infinity;
+  for (const [x, y] of r) { x0 = Math.min(x0, x); x1 = Math.max(x1, x); y0 = Math.min(y0, y); y1 = Math.max(y1, y); }
+  return [(x0 + x1) / 2, (y0 + y1) / 2];
+};
+
+/**
+ * 依序疊加陸地來源：後面的來源取代前面來源裡「中心落在它的島上，或它的島中心落在裡面」的島塊
+ * （例如 ['ne10m', 'tw-moi']：福建沿海用 Natural Earth，臺灣、金門、馬祖改用內政部的細輪廓）
+ */
+function landInBbox(sources: string[]): MultiPolygon {
+  let polys: Polygon[] = [];
+  for (const src of sources) {
+    const next = polygonsInBbox(LAND_SOURCES[src]());
+    if (polys.length) {
+      const nextCenters = next.map((p) => ringCenter(p[0]));
+      polys = polys.filter((p) => {
+        const c = ringCenter(p[0]);
+        return !next.some((q) => inRing(c, q[0])) && !nextCenters.some((nc) => inRing(nc, p[0]) && ringArea(p[0]) < 5);
+      });
+    }
+    polys.push(...next);
   }
   return polygonClipping.intersection(polys, bboxPolygon(LAND_BBOX));
 }
@@ -75,6 +125,7 @@ function buildUnitSet(set: string) {
   BBOX = cfg.units_bbox;
   LAND_BBOX = cfg.base_bbox;
   KX = Math.cos((cfg.units_lat * Math.PI) / 180);
+  RADIUS = cfg.seed_radius;
   const unitsDoc = readYaml<{ units: Unit[] }>(`data/geo/${set}-units.yaml`);
   const auto = readYaml<{ points: Record<string, Pt> }>(`data/geo/${set}-points.yaml`).points;
   const manualFile = `data/geo/${set}-points-manual.yaml`;
@@ -101,7 +152,7 @@ function buildUnitSet(set: string) {
       const p = lookup(u.zhou, a);
       if (!p) { warnings.push(`略過屬縣（無座標）：${u.name} ${a}`); continue; }
       const d = Math.hypot((p.coord[0] - seat.coord[0]) * KX, p.coord[1] - seat.coord[1]);
-      if (d > 4.5) warnings.push(`屬縣距治所過遠（${d.toFixed(1)}°），可能消歧義錯誤：${u.name} ${a}`);
+      if (d > RADIUS * 4) warnings.push(`屬縣距治所過遠（${d.toFixed(1)}°），可能消歧義錯誤：${u.name} ${a}`);
       seeds.push({ unit: u.id, coord: p.coord, isSeat: false });
     }
   }
@@ -133,15 +184,16 @@ function buildUnitSet(set: string) {
 
   // 4. 陸地
   console.log('clipping land…');
-  const land = landInBbox('raw/ne/ne_50m_land.geojson');
+  const land = landInBbox(cfg.land);
+  const unitLand = cfg.units_land ? landInBbox(cfg.units_land) : land;
   const features: GeoJSON.Feature[] = [];
   for (const u of unitsDoc.units) {
     const parts = byUnit.get(u.id);
     if (!parts?.length) continue;
     const merged = polygonClipping.union(parts[0], ...parts.slice(1));
-    const onLand = polygonClipping.intersection(merged, land);
+    const onLand = polygonClipping.intersection(merged, unitLand);
     // 去掉碎片（< 0.02 平方度）
-    const kept = onLand.filter((p) => Math.abs(ringArea(p[0])) > 0.02);
+    const kept = onLand.filter((p) => Math.abs(ringArea(p[0])) > cfg.min_area);
     if (!kept.length) { warnings.push(`郡在陸地上沒有面積：${u.name}`); continue; }
     features.push({
       type: 'Feature',
@@ -159,6 +211,7 @@ function buildUnitSet(set: string) {
   // 5. 底圖：陸地、湖泊、河流
   const lakes = filterLakes();
   const rivers = filterRivers();
+  rivers.features.push(...manualRivers(set));
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let baseTopo: any = topology({
     land: { type: 'Feature', properties: {}, geometry: { type: 'MultiPolygon', coordinates: forD3(land) } },
@@ -241,6 +294,20 @@ function filterRivers(): GeoJSON.FeatureCollection {
     return { type: 'Feature', properties: { name: RIVERS[name].zh, rank: RIVERS[name].rank }, geometry: f.geometry };
   });
   return { type: 'FeatureCollection', features };
+}
+
+/**
+ * 手繪河道（data/geo/<單元集>-rivers.yaml，選填）：Natural Earth 沒有的河（例如臺灣各溪）。
+ *   rivers: [{ name, rank: 1 大河 | 2 支流 | 3 小河, coords: [[經, 緯], …], sources }]
+ */
+function manualRivers(set: string): GeoJSON.Feature[] {
+  const rel = `data/geo/${set}-rivers.yaml`;
+  if (!fs.existsSync(path.join(ROOT, rel))) return [];
+  const doc = readYaml<{ rivers?: { name: string; rank?: number; coords: [number, number][] }[] }>(rel);
+  return (doc.rivers ?? []).map((r) => {
+    if (!Array.isArray(r.coords) || r.coords.length < 2) throw new Error(`${rel} ${r.name}: coords 至少要兩個點`);
+    return { type: 'Feature', properties: { name: r.name, rank: r.rank ?? 2 }, geometry: { type: 'LineString', coordinates: r.coords } };
+  });
 }
 
 function filterLakes(): GeoJSON.FeatureCollection {

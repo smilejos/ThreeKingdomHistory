@@ -1,0 +1,41 @@
+# 資料來源：畫面右上角「資料來源」按鈕的內容。新增底圖、座標或其他外部資料時，在這裡加一筆。
+#   use：用在哪裡（孩子也看得懂）；regions：只和哪些地區有關（省略 = 全部）
+sources:
+  - id: natural-earth
+    name: Natural Earth
+    use: 世界地圖和中國地圖的陸地、河流、湖泊輪廓
+    license: 公有領域
+    url: https://www.naturalearthdata.com/
+  - id: etopo-2022
+    name: ETOPO 2022（美國國家海洋暨大氣總署 NOAA NCEI）
+    use: 地圖上的山地高低和海底深淺
+    license: 公有領域
+    url: https://www.ncei.noaa.gov/products/etopo-global-relief-model
+  - id: chgis
+    name: 中國歷史地理信息系統 CHGIS V6（哈佛大學、復旦大學）
+    use: 中國各朝代縣治的位置，用來推算郡、州、府的範圍
+    license: 依 CHGIS 使用條款
+    url: https://chgis.fas.harvard.edu/
+    regions: [cn]
+  - id: moi-boundaries
+    name: 內政部「直轄市、縣市界線（TWD97 經緯度）」
+    use: 臺灣、澎湖、金門、馬祖的海岸線
+    license: 政府資料開放授權條款第 1 版
+    url: https://data.gov.tw/dataset/7442
+    regions: [tw]
+    note: 經 taiwan-atlas（MIT 授權）轉成 TopoJSON 並簡化
+  - id: openstreetmap-rivers
+    name: OpenStreetMap 貢獻者
+    use: 臺灣主要河川的走向（從水道中心線取樣簡化）
+    license: ODbL 1.0
+    url: https://www.openstreetmap.org/copyright
+    regions: [tw]
+  - id: history-sources
+    name: 史書、考古報告與研究
+    use: 每個事件的出處，寫在事件卡「給大人看的補充」裡
+    license: 各書引用
+  - id: fonts
+    name: Noto Serif TC、霞鶩文楷 LXGW WenKai TC
+    use: 畫面上的字型
+    license: SIL Open Font License
+    url: https://fonts.google.com/

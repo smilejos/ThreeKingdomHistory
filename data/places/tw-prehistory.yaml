@@ -1,0 +1,318 @@
+# 座標取現地遺址或已註明的區域代表點。存在期依相關考古層位約略設定。
+places:
+  - id: tw.baxiandong
+    name: "八仙洞考古遺址"
+    kind: site
+    coord: [121.479, 23.397]
+    tier: 2
+    modern: "臺東縣長濱鄉三間村八仙洞洞群"
+    conf: high
+    exists: {from: "~-28050-01"}
+    kid: "這裡的地層保存了臺灣早期人群的石器和火塘。"
+
+  - id: tw.penghu-channel
+    name: "澎湖水道（化石撈獲海域）"
+    kind: ford
+    coord: [119.61, 23.04]
+    tier: 3
+    modern: "臺灣海峽澎湖群島與臺灣西南外海之間，採示意點"
+    conf: low
+    kid: "漁船從這片海域撈到一塊古人的下顎骨。"
+
+  - id: tw.wangxing-site
+    name: "網形伯公壠遺址"
+    kind: site
+    coord: [120.86, 24.39]
+    tier: 2
+    modern: "苗栗縣大湖鄉網形伯公壠一帶，取區域代表點"
+    conf: low
+    exists: {from: "~-10050-01", to: "~-4050-01"}
+    kid: "臺地上發現一批打製的石器。"
+
+  - id: tw.tapenkeng-site
+    name: "大坌坑考古遺址"
+    kind: site
+    coord: [121.4149, 25.1515]
+    tier: 2
+    modern: "新北市八里區大崁里臺地"
+    conf: high
+    exists: {from: "~-4050-01", to: "~-2250-01"}
+    kid: "這個遺址的名字也用來稱呼一群早期陶器和石器。"
+
+  - id: tw.nanguanli
+    name: "南關里遺址"
+    kind: site
+    coord: [120.2764, 23.1161]
+    tier: 2
+    modern: "臺南市新市區南部科學園區原專四用地西南側"
+    conf: high
+    exists: {from: "~-3050-01", to: "~-2250-01"}
+    kid: "這裡出土了早期聚落的生活遺留和狗骨。"
+
+  - id: tw.nanguanli-east
+    name: "南關里東考古遺址"
+    kind: site
+    coord: [120.28, 23.115]
+    tier: 2
+    modern: "臺南市新市區南部科學園區道爺遺址東側"
+    conf: high
+    exists: {from: "~-3050-01", to: "~-2250-01"}
+    kid: "這裡出土了炭化的米粒和小米。"
+
+  - id: tw.xintangpu-site
+    name: "訊塘埔遺址"
+    kind: site
+    coord: [121.402, 25.150]
+    tier: 3
+    modern: "新北市八里區訊塘埔一帶"
+    conf: medium
+    exists: {from: "~-2550-01", to: "~-1550-01"}
+
+  - id: tw.niumatou-site
+    name: "牛罵頭考古遺址"
+    kind: site
+    coord: [120.583, 24.274]
+    tier: 2
+    modern: "臺中市清水區鰲峰山牛罵頭遺址文化園區"
+    conf: high
+    exists: {from: "~-2550-01", to: "~-1550-01"}
+
+  - id: tw.niuchouzi-site
+    name: "牛稠子遺址"
+    kind: site
+    coord: [120.219, 22.944]
+    tier: 3
+    modern: "臺南市仁德區虎山、牛稠子一帶"
+    conf: medium
+    exists: {from: "~-2550-01", to: "~-1350-01"}
+
+  - id: tw.fengbitou-site
+    name: "鳳鼻頭考古遺址"
+    kind: site
+    coord: [120.382, 22.503]
+    tier: 2
+    modern: "高雄市林園區中門里鳳鼻頭臺地"
+    conf: high
+    exists: {from: "~-3050-01", to: "~-450-01"}
+    kid: "不同深度的陶片和貝殼，留下海邊聚落變化的線索。"
+
+  - id: tw.chimei-workshops
+    name: "七美史前石器製造場"
+    kind: site
+    coord: [119.421, 23.195]
+    tier: 2
+    modern: "澎湖縣七美鄉，取南港製造場代表點"
+    conf: high
+    exists: {from: "~-2550-01", to: "~-2050-01"}
+    kid: "島上留有好幾處打製玄武岩石器的地方。"
+
+  - id: tw.fushan-site
+    name: "富山遺址"
+    kind: site
+    coord: [121.195, 22.836]
+    tier: 2
+    modern: "臺東縣卑南鄉富山村都蘭灣南側海岸"
+    conf: medium
+    exists: {from: "~-2250-01", to: "~-1550-01"}
+
+  - id: tw.huagangshan-site
+    name: "花岡山遺址"
+    kind: site
+    coord: [121.618, 23.977]
+    tier: 2
+    modern: "花蓮縣花蓮市花崗國中及花岡山臺地"
+    conf: high
+    exists: {from: "~-2550-01", to: "~1650-01"}
+    kid: "土裡有不同時期的陶器、玉器和玻璃珠。"
+
+  - id: tw.fengtian-jade
+    name: "豐田玉礦區"
+    kind: site
+    coord: [121.475, 23.840]
+    tier: 3
+    modern: "花蓮縣壽豐鄉豐田至西側山麓的玉礦區，座標為代表點"
+    conf: medium
+    exists: {from: "~-2050-01", to: "~500-01"}
+    kid: "研究者比對這一帶的玉石和古人做成的玉飾。"
+
+  - id: tw.zhishanyan-site
+    name: "芝山岩考古遺址"
+    kind: site
+    coord: [121.532, 25.103]
+    tier: 2
+    modern: "臺北市士林區雨聲街芝山岩小山"
+    conf: high
+    exists: {from: "~-4250-01", to: "~-1050-01"}
+
+  - id: tw.yuanshan-site
+    name: "圓山考古遺址"
+    kind: site
+    coord: [121.521, 25.070]
+    tier: 2
+    modern: "臺北市中山區圓山公園與兒童育樂中心舊址一帶"
+    conf: high
+    exists: {from: "~-4050-01", to: "~1600-01"}
+    kid: "古人居住過的地點留下多層陶片、石器和貝殼。"
+
+  - id: tw.yingpu-site
+    name: "營埔考古遺址"
+    kind: site
+    coord: [120.550, 24.123]
+    tier: 2
+    modern: "臺中市大肚區營埔里、大肚溪北岸"
+    conf: medium
+    exists: {from: "~-1550-01", to: "~-50-01"}
+
+  - id: tw.dahu-site
+    name: "大湖遺址"
+    kind: site
+    coord: [120.239, 22.893]
+    tier: 3
+    modern: "高雄市湖內區大湖聚落周圍"
+    conf: medium
+    exists: {from: "~-1350-01", to: "~150-01"}
+
+  - id: tw.beinan-site
+    name: "卑南考古遺址"
+    kind: site
+    coord: [121.120, 22.800]
+    tier: 2
+    modern: "臺東縣臺東市卑南文化公園，鄰臺東車站"
+    conf: high
+    exists: {from: "~-3350-01", to: "~50-01"}
+    kid: "古人居住的房屋和埋葬親友的石棺都留在這裡。"
+
+  - id: tw.qilin-site
+    name: "麒麟遺址"
+    kind: site
+    coord: [121.355, 23.103]
+    tier: 2
+    modern: "臺東縣成功鎮麒麟一帶東海岸臺地"
+    conf: medium
+    exists: {from: "~-1550-01", to: "~-50-01"}
+
+  - id: tw.botanical-garden-site
+    name: "植物園遺址"
+    kind: site
+    coord: [121.508, 25.032]
+    tier: 2
+    modern: "臺北市中正區臺北植物園及南海路一帶"
+    conf: high
+    exists: {from: "~-350-01", to: "~150-01"}
+
+  - id: tw.jiuxianglan-site
+    name: "舊香蘭遺址"
+    kind: site
+    coord: [120.980, 22.588]
+    tier: 2
+    modern: "臺東縣太麻里鄉香蘭村近海臺地"
+    conf: medium
+    exists: {from: "~-350-01", to: "~850-01"}
+
+  - id: tw.beiye-site
+    name: "北葉考古遺址"
+    kind: site
+    coord: [120.651, 22.704]
+    tier: 2
+    modern: "屏東縣瑪家鄉北葉聚落旁河階"
+    conf: medium
+    exists: {from: "~-350-01", to: "~450-01"}
+
+  - id: tw.guishan-site
+    name: "龜山考古遺址"
+    kind: site
+    coord: [120.699, 22.052]
+    tier: 2
+    modern: "屏東縣車城鄉射寮村與後灣村間，保力溪口南側龜山小丘"
+    conf: high
+    exists: {from: "~-50-01", to: "~1450-01"}
+
+  - id: tw.shisanhang-site
+    name: "十三行考古遺址"
+    kind: site
+    coord: [121.405, 25.161]
+    tier: 2
+    modern: "新北市八里區頂罟里，淡水河口南岸"
+    conf: high
+    exists: {from: "~150-01", to: "~1450-01"}
+    kid: "這裡的爐渣和鐵器留下煉鐵的線索。"
+
+  - id: tw.niaosong-site
+    name: "蔦松遺址"
+    kind: site
+    coord: [120.256, 23.040]
+    tier: 2
+    modern: "臺南市永康區蔦松聚落一帶"
+    conf: medium
+    exists: {from: "~150-01", to: "~1600-01"}
+
+  - id: tw.fanzaiyuan-site
+    name: "番仔園遺址"
+    kind: site
+    coord: [120.63, 24.36]
+    tier: 3
+    modern: "臺中市大甲區近海遺址帶，取區域代表點"
+    conf: low
+    exists: {from: "~-50-01", to: "~1550-01"}
+
+  - id: tw.jingpu-site
+    name: "靜浦遺址"
+    kind: site
+    coord: [121.492, 23.456]
+    tier: 2
+    modern: "花蓮縣豐濱鄉靜浦村，秀姑巒溪口南岸"
+    conf: medium
+    exists: {from: "~450-01", to: "~1750-01"}
+
+  - id: tw.hanben-site
+    name: "Blihun 漢本考古遺址"
+    kind: site
+    coord: [121.752, 24.334]
+    tier: 2
+    modern: "宜蘭縣南澳鄉澳花村，漢本車站周邊海階"
+    conf: high
+    exists: {from: "~150-01", to: "~1050-01"}
+
+  - id: tw.yeyou-site
+    name: "椰油考古遺址"
+    kind: site
+    coord: [121.519, 22.058]
+    tier: 2
+    modern: "臺東縣蘭嶼鄉椰油村周邊，取遺址區代表點"
+    conf: medium
+    exists: {from: "~1000-01", to: "~1750-01"}
+
+  - id: tw.west-coast-shipwreck
+    name: "臺灣海峽（船難位置未定）"
+    kind: ford
+    coord: [119.95, 24.10]
+    tier: 3
+    modern: "臺灣西側海域示意，無法定位確切岸段"
+    conf: low
+    kid: "船難確有文字記載。學者對船在哪一段海岸擱淺有不同看法。"
+
+  - id: tw.taiwan-strait
+    name: "臺灣海峽"
+    kind: ford
+    coord: [119.79, 24.43]
+    tier: 3
+    modern: "臺灣與福建之間水域，圖示取海域代表點"
+    conf: medium
+
+  - id: tw.beigang-trade
+    name: "北港（古貿易海域）"
+    kind: ford
+    coord: [120.10, 23.44]
+    tier: 3
+    modern: "臺灣西部沿海古港範圍未定，取雲嘉外海示意點"
+    conf: low
+    kid: "史料裡的古港，位置仍有爭議。"
+
+  - id: tw.zuozhen-cailiao
+    name: "菜寮溪（左鎮頭骨採集區）"
+    kind: site
+    coord: [120.410, 23.044]
+    tier: 3
+    modern: "臺南市左鎮區菜寮溪臭堀一帶為代表點，頭骨缺少原位地層"
+    conf: low
+    exists: {from: "~-1150-01", to: "~-950-01"}

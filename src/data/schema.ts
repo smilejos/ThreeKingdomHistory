@@ -6,7 +6,7 @@ import { z } from 'zod';
 
 /** 日期字串：[~]YYYY[-MM[-DD]]，月份為史書紀月（農曆月），年為該年號年對應的西元年。
  *  "~" 表示推估。負數年為西元前（天文紀年：-1 = 西元前 2 年）。 */
-export const DateStr = z.string().regex(/^~?-?\d{1,4}(-(0[1-9]|1[0-2]|閏(0[1-9]|1[0-2])))?(-(0[1-9]|[12]\d|30))?$/, '日期格式應為 [~]YYYY[-MM[-DD]]');
+export const DateStr = z.string().regex(/^~?-?\d{1,5}(-(0[1-9]|1[0-2]|閏(0[1-9]|1[0-2])))?(-(0[1-9]|[12]\d|30))?$/, '日期格式應為 [~]YYYY[-MM[-DD]]');
 export const Id = z.string().regex(/^[a-z0-9]+(\.[a-z0-9-]+)+$/, 'id 格式：<命名空間>.<slug>，小寫英數與連字號');
 export const Coord = z.tuple([z.number().min(-180).max(180), z.number().min(-90).max(90)]);
 export const Status = z.enum(['draft', 'reviewed']);
@@ -98,9 +98,12 @@ export const Event = z.object({
   place: Id,
   /** 1 = 重大（自動播放會停下來講解）；2 = 一般（顯示卡片）；3 = 次要（只在地圖上標記） */
   importance: z.number().int().min(1).max(3),
-  /** team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
-  sides: z.array(z.object({ polity: Id, leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })).default([]),
-  winner: Id.optional(),
+  /** polity：地圖上的勢力；不是勢力的一方（族群、部落、民眾隊伍）改寫 name，例如「賽德克族」，兩者擇一。
+   *  team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
+  sides: z.array(z.object({ polity: Id.optional(), name: z.string().min(1).max(14).optional(), leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })
+    .refine((s) => !s.polity !== !s.name, 'sides 的每一方要寫 polity 或 name，擇一')).default([]),
+  /** 勝方：勢力 ID，或 sides 裡某一方的 name */
+  winner: z.string().optional(),
   /** 給國小學童看的說明，80 字以內，口語、正向、避免血腥細節 */
   kid: z.string().max(120),
   /** 進階補充（家長、老師） */
@@ -128,6 +131,8 @@ export const Culture = z.object({
   rx: z.number().positive(),
   ry: z.number().positive(),
   angle: z.number().default(0),
+  /** archaeology：考古學文化（預設）；people：族群分布（例如臺灣原住民族），圖例分開列 */
+  kind: z.enum(['archaeology', 'people']).default('archaeology'),
   kid: z.string().max(120),
   /** 和史書中的朝代有什麼關係（例如「可能是夏」），沒有就省略 */
   link: z.string().optional(),
@@ -148,6 +153,18 @@ export const Track = z.object({
 // ── 入口：世界地圖、地區年代線 ──
 export const Slug = z.string().regex(/^[a-z0-9]+(-[a-z0-9]+)*$/, 'id 格式：小寫英數與連字號');
 export const Region = z.object({ id: Slug, name: z.string(), at: Coord, label: Coord });
+/** 資料來源（data/world/sources.yaml）：畫面右上角「資料來源」面板依此產生 */
+export const DataSource = z.object({
+  id: Slug,
+  name: z.string(),
+  /** 用在哪裡（孩子也看得懂的一句話） */
+  use: z.string(),
+  license: z.string(),
+  url: z.string().url().optional(),
+  /** 只和哪些地區有關（省略＝全部）；面板會把目前地區的放前面 */
+  regions: z.array(Slug).optional(),
+  note: z.string().optional(),
+});
 export const Civilization = z.object({
   id: Slug, name: z.string(), where: z.string(), since: DateStr, at: Coord,
   r: z.number().positive().max(15), side: z.enum(['n', 's', 'e', 'w']).default('s'),
@@ -164,6 +181,7 @@ export const toYear = (d: string): Year => ({ y: Math.floor(toT(d) / 12), approx
 /** 編譯後的入口資料 public/data/world.json */
 export type WorldData = {
   regions: (z.infer<typeof Region> & { ready: boolean })[];
+  sources: z.infer<typeof DataSource>[];
   civilizations: (Omit<z.infer<typeof Civilization>, 'since'> & { since: Year })[];
   timelines: Record<string, {
     id: string; name: string; note?: string; start: Year; end?: Year;
@@ -200,6 +218,19 @@ export const UnitSetMap = z.object({
   projection: z.object({ parallels: z.tuple([z.number(), z.number()]), center: z.number() }),
   units_bbox: BBox,
   units_lat: z.number(),
+  /** 陸地輪廓來源，依序疊加；後面的來源會取代前面來源中「中心落在它裡面」的島塊（例如用內政部的臺灣取代 Natural Earth 的臺灣） */
+  land: z.array(z.enum(['ne50m', 'ne10m', 'tw-moi'])).default(['ne50m']),
+  /** 郡格只裁切到這些陸地來源（省略＝同 land）；例如臺灣的格子只留在內政部的島上，不會長到福建沿岸，底圖仍畫福建 */
+  units_land: z.array(z.enum(['ne50m', 'ne10m', 'tw-moi'])).optional(),
+  /** 郡界演算法中種子點的影響半徑（度）；範圍小的地圖（臺灣）要調小 */
+  seed_radius: z.number().positive().default(1.15),
+  /** 小於這個面積（平方度）的碎塊捨去；有小島要獨立成格時調小 */
+  min_area: z.number().positive().default(0.02),
+  /** 地形陰影的誇張倍率；範圍小的地圖要調小，否則山勢太重 */
+  relief_z: z.number().positive().default(7),
+  /** 地形資料解析度：60s＝ETOPO 1 弧分（約 1.8 公里，全國尺度夠用）；15s＝ETOPO 15 弧秒（約 450 公尺，
+   *  範圍小的地圖用，例如臺灣），只在 relief_bbox 內使用，需先由 tools/fetch-raw.sh 下載對應圖塊 */
+  relief_dem: z.enum(['60s', '15s']).default('60s'),
   base_bbox: BBox,
   relief_bbox: BBox,
   view: BBox,
@@ -214,7 +245,7 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 export type CompiledData = {
   /** detail：預設顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；畫面上可由「事件多寡」切換；版圖變更不受影響 */
   /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
-  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; generated: string };
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; /** 沒有勢力統治的格子怎麼稱呼（預設「沒有人管理」） */ unowned?: string; /** 圖例數格子的單位（預設「郡」） */ unitNoun?: string; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
@@ -225,6 +256,8 @@ export type CompiledData = {
   decor: Decor;
   /** 考古學文化光暈（上古時代） */
   cultures?: (z.infer<typeof Culture> & { t0: number; t1: number })[];
+  /** 古今海岸不同處的水域（data/geo/<單元集>-coast.yaml），只留和這條時間軸重疊的 */
+  coast?: { id: string; name?: string; t0: number; t1: number; rings: [number, number][][] }[];
 };
 
 type LL = [number, number];

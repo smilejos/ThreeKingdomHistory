@@ -1,0 +1,159 @@
+# 西曆。格色依可定位的常駐、設官或成片軍屯，港防格以主要堡港代表。
+# 無法對應整格的據點與推估依據見 TW-TERRITORY-REPORT.md。
+changes:
+  # 1624 年 1 月起點｜臺北與北海岸
+  - {t: "1624-01", unit: taiwan.north-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.tamsui, owner: null}
+  - {t: "1624-01", unit: taiwan.bali, owner: null}
+  - {t: "1624-01", unit: taiwan.taipei, owner: null}
+  - {t: "1624-01", unit: taiwan.xinzhuang, owner: null}
+  - {t: "1624-01", unit: taiwan.taipei-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.xindian, owner: null}
+  - {t: "1624-01", unit: taiwan.yangming, owner: null}
+  - {t: "1624-01", unit: taiwan.keelung, owner: null}
+  - {t: "1624-01", unit: taiwan.keelung-valley, owner: null}
+  - {t: "1624-01", unit: taiwan.northeast, owner: null}
+  # 1624 年 1 月起點｜宜蘭
+  - {t: "1624-01", unit: taiwan.yilan-n, owner: null}
+  - {t: "1624-01", unit: taiwan.yilan-s, owner: null}
+  - {t: "1624-01", unit: taiwan.yilan-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.suao, owner: null}
+  - {t: "1624-01", unit: taiwan.guishan, owner: null}
+  # 1624 年 1 月起點｜桃竹苗
+  - {t: "1624-01", unit: taiwan.taoyuan-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.taoyuan, owner: null}
+  - {t: "1624-01", unit: taiwan.daxi, owner: null}
+  - {t: "1624-01", unit: taiwan.hsinchu-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.hsinchu-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.hsinchu-valleys, owner: null}
+  - {t: "1624-01", unit: taiwan.miaoli-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.miaoli-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.miaoli-valleys, owner: null}
+  # 1624 年 1 月起點｜中部平原
+  - {t: "1624-01", unit: taiwan.dajia, owner: null}
+  - {t: "1624-01", unit: taiwan.shalu, owner: null}
+  - {t: "1624-01", unit: taiwan.dadu, owner: null}
+  - {t: "1624-01", unit: taiwan.taichung, owner: null}
+  - {t: "1624-01", unit: taiwan.taichung-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.changhua-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.changhua, owner: null}
+  - {t: "1624-01", unit: taiwan.changhua-s, owner: null}
+  - {t: "1624-01", unit: taiwan.bagua, owner: null}
+  - {t: "1624-01", unit: taiwan.nantou, owner: null}
+  - {t: "1624-01", unit: taiwan.puli, owner: null}
+  - {t: "1624-01", unit: taiwan.nantou-foothills, owner: null}
+  # 1624 年 1 月起點｜雲林與嘉義
+  - {t: "1624-01", unit: taiwan.yunlin-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.yunlin-n, owner: null}
+  - {t: "1624-01", unit: taiwan.bengang, owner: null}
+  - {t: "1624-01", unit: taiwan.douliu, owner: null}
+  - {t: "1624-01", unit: taiwan.yunlin-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.chiayi-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.chiayi, owner: null}
+  - {t: "1624-01", unit: taiwan.chiayi-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.alishan, owner: null}
+  # 1624 年 1 月起點｜臺南平原
+  - {t: "1624-01", unit: taiwan.dayuan, owner: null}
+  - {t: "1624-01", unit: taiwan.taijiang, owner: null}
+  - {t: "1624-01", unit: taiwan.chihkan, owner: null}
+  - {t: "1624-01", unit: taiwan.xinkang, owner: null}
+  - {t: "1624-01", unit: taiwan.baccluan, owner: null}
+  - {t: "1624-01", unit: taiwan.madou, owner: null}
+  - {t: "1624-01", unit: taiwan.soulang, owner: null}
+  - {t: "1624-01", unit: taiwan.daofeng, owner: null}
+  - {t: "1624-01", unit: taiwan.yenshui, owner: null}
+  - {t: "1624-01", unit: taiwan.tainan-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.tainan-s-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.tainan-s-plain, owner: null}
+  # 1624 年 1 月起點｜高屏
+  - {t: "1624-01", unit: taiwan.gangshan, owner: null}
+  - {t: "1624-01", unit: taiwan.kaohsiung, owner: null}
+  - {t: "1624-01", unit: taiwan.kaohsiung-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.pingtung-n, owner: null}
+  - {t: "1624-01", unit: taiwan.pingtung-s, owner: null}
+  - {t: "1624-01", unit: taiwan.donggang, owner: null}
+  - {t: "1624-01", unit: taiwan.pingtung-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.liuqiu, owner: null}
+  # 1624 年 1 月起點｜恆春半島
+  - {t: "1624-01", unit: taiwan.fangshan, owner: null}
+  - {t: "1624-01", unit: taiwan.hengchun, owner: null}
+  - {t: "1624-01", unit: taiwan.mudan, owner: null}
+  # 1624 年 1 月起點｜花蓮與臺東
+  - {t: "1624-01", unit: taiwan.suhua, owner: null}
+  - {t: "1624-01", unit: taiwan.hualien, owner: null}
+  - {t: "1624-01", unit: taiwan.hualien-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.fenglin, owner: null}
+  - {t: "1624-01", unit: taiwan.yuli, owner: null}
+  - {t: "1624-01", unit: taiwan.hualien-valley-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.beinan, owner: null}
+  - {t: "1624-01", unit: taiwan.taitung-valley, owner: null}
+  - {t: "1624-01", unit: taiwan.taitung-foothills, owner: null}
+  - {t: "1624-01", unit: taiwan.east-coast-n, owner: null}
+  - {t: "1624-01", unit: taiwan.east-coast-s, owner: null}
+  - {t: "1624-01", unit: taiwan.dawu-coast, owner: null}
+  - {t: "1624-01", unit: taiwan.ludao, owner: null}
+  - {t: "1624-01", unit: taiwan.lanyu, owner: null}
+  # 1624 年 1 月起點｜中央山地
+  - {t: "1624-01", unit: taiwan.north-ridges, owner: null}
+  - {t: "1624-01", unit: taiwan.xueshan, owner: null}
+  - {t: "1624-01", unit: taiwan.nanhu, owner: null}
+  - {t: "1624-01", unit: taiwan.hehuan, owner: null}
+  - {t: "1624-01", unit: taiwan.yushan, owner: null}
+  - {t: "1624-01", unit: taiwan.danda, owner: null}
+  - {t: "1624-01", unit: taiwan.nanbu, owner: null}
+  - {t: "1624-01", unit: taiwan.dawu-mtn, owner: null}
+  # 1624 年 1 月起點｜澎湖
+  - {t: "1624-01", unit: taiwan.penghu, owner: cn.dutch-formosa, note: 以風櫃尾駐軍及媽宮港防為代表。北群島各島的駐軍資料不一。}
+  - {t: "1624-01", unit: taiwan.penghu-s, owner: null, note: 望安與七美等島有地方聚落，尚無足以著色的荷方駐防記錄。}
+  # 1624 年 1 月起點｜金門與馬祖
+  - {t: "1624-01", unit: taiwan.kinmen, owner: cn.ming, note: 以金門守禦千戶所與金烈沿岸守區為代表。}
+  - {t: "1624-01", unit: taiwan.matsu, owner: null, note: 馬祖是福建小埕水寨的海上巡哨範圍，諸島常駐證據不足。}
+
+  # 1624–1660 年｜澎湖、大員、赤崁與北部港防
+  - {t: "1624-08", unit: taiwan.penghu, owner: cn.ming, event: tw.1624-dutch-leave-penghu, note: 以荷方拆堡及明軍接收港防的起月表示。撤離過程延至九月。}
+  - {t: "1624-08", unit: taiwan.dayuan, owner: cn.dutch-formosa, event: tw.1624-dutch-dayuan, note: 大員沙洲的堡壘及相連港街形成常駐據點。}
+  - {t: "1626-05", unit: taiwan.keelung, owner: cn.spanish-formosa, event: tw.1626-spanish-jilong, note: 以和平島守軍及相連港防為代表。}
+  - {t: "~1628-12", unit: taiwan.tamsui, owner: cn.spanish-formosa, event: tw.1628-spanish-tamsui, note: 以河口北岸滬尾堡與守港據點為代表。確月未詳。}
+  - {t: "1636-06", unit: taiwan.liuqiu, owner: cn.dutch-formosa, event: tw.1636-lamay, note: 主要攻擊後留兵駐守，其後公司出租島地並持續強制遷移原住民。}
+  - {t: "~1638-07", unit: taiwan.tamsui, owner: null, event: tw.1638-spanish-leave-tamsui, note: 西班牙撤兵，確月未詳。}
+  - {t: "1642-08", unit: taiwan.keelung, owner: cn.dutch-formosa, event: tw.1642-keelung-falls, note: 荷方接收和平島堡壘及雞籠港防。}
+  - {t: "~1642-12", unit: taiwan.tamsui, owner: cn.dutch-formosa, event: tw.1642-dutch-tamsui-post, note: 先駐守滬尾高地，後建安東尼堡。}
+  - {t: "~1646-12", unit: taiwan.kinmen, owner: cn.zheng-taiwan, event: tw.1646-zheng-bases, note: 以鄭氏支系據金門所城與港口的過渡期為代表。}
+  - {t: "~1647-12", unit: taiwan.penghu, owner: null, note: 明末清初汛防逐漸中斷。以代表月排位，港口聚落及海商往來持續。}
+  - {t: "~1653-07", unit: taiwan.chihkan, owner: cn.dutch-formosa, event: tw.1653-provintia-fort, note: 普羅民遮堡與赤崁港街為臺南台地格的常駐核心，築堡確月待考。}
+
+  # 1661–1668 年｜鄭氏接掌西南，荷方撤離及重返雞籠
+  - {t: "1661-04", unit: taiwan.penghu, owner: cn.zheng-taiwan, event: tw.1661-luermen, note: 以鄭軍進駐媽宮港區及後續駐守為代表。}
+  - {t: "1661-05", unit: taiwan.chihkan, owner: cn.zheng-taiwan, event: tw.1661-provintia-surrenders, note: 鄭軍接管普羅民遮堡及赤崁市街，承天府設於此。}
+  - {t: "1661-06", unit: taiwan.keelung, owner: null, event: tw.1661-dutch-keelung-exit, note: 和平島荷軍六月十九日撤往日本。}
+  - {t: "~1661-07", unit: taiwan.tainan-s-plain, owner: cn.zheng-taiwan, event: tw.1661-military-fields, note: 以府城東側永康開墾與二贊行港街為核心，取各鎮分派的代表月。}
+  - {t: "~1661-07", unit: taiwan.kaohsiung, owner: cn.zheng-taiwan, event: tw.1661-military-fields, note: 左營、前鋒等營盤與萬丹港周邊形成軍屯群，取分派的代表月。}
+  - {t: "~1661-07", unit: taiwan.gangshan, owner: cn.zheng-taiwan, event: tw.1661-military-fields, note: 岡山中衝、路竹三鎮與楠梓後勁等沿平原分布，取分派的代表月。}
+  - {t: "1661-11", unit: taiwan.tamsui, owner: null, event: tw.1661-dutch-north-exit, note: 荷方撤淡水守軍，滬尾附近各社仍各自管理。}
+  - {t: "1662-02", unit: taiwan.dayuan, owner: cn.zheng-taiwan, event: tw.1662-zeelandia-surrenders, note: 鄭氏接管熱蘭遮堡及大員港街。}
+  - {t: "~1662-02", unit: taiwan.liuqiu, owner: null, event: tw.1662-zeelandia-surrenders, note: 以公司撤離大員作為包租治理終點的代表月。島上接管經過待考。}
+  - {t: "1663-11", unit: taiwan.kinmen, owner: cn.qing, event: tw.1663-qing-voc-jinxia, note: 鄭軍撤出，清軍接收金門守區。}
+  - {t: "1664-08", unit: taiwan.keelung, owner: cn.dutch-formosa, event: tw.1664-dutch-return-keelung, note: 荷方重駐雞籠港與和平島。}
+  - {t: "~1664-09", unit: taiwan.madou, owner: cn.zheng-taiwan, event: tw.1664-dongning, note: 以茅港尾、下營、中營及官田屯墾群為代表。麻豆社仍有自己的生活領域。}
+  - {t: "~1664-09", unit: taiwan.soulang, owner: cn.zheng-taiwan, event: tw.1664-dongning, note: 以佳里興州治地望及周邊屯墾為代表。時點取改制作排位，格內仍有自主村社。}
+  - {t: "~1666-07", unit: taiwan.yenshui, owner: cn.zheng-taiwan, note: 鹽水港及新營、柳營、護鎮等營盤相連。取有繫年記載的年中。}
+  - {t: "1668-10", unit: taiwan.keelung, owner: null, event: tw.1668-last-dutch-exit, note: 荷方十月十八日撤離雞籠，港防終止。}
+
+  # 1674–1683 年｜金門再次易手、北部增防及清軍接收
+  - {t: "~1674-06", unit: taiwan.kinmen, owner: cn.zheng-taiwan, event: tw.1674-western-campaign, note: 鄭經西征後重據金門及其港口，確月待考。}
+  - {t: "1680-03", unit: taiwan.kinmen, owner: cn.qing, event: tw.1680-retreat, note: 以鄭氏撤守期起月為代表。}
+  - {t: "~1681-07", unit: taiwan.keelung, owner: cn.zheng-taiwan, event: tw.1681-north-garrisons, note: 以何祐所部駐防、增築的雞籠堡及港防為代表。}
+  - {t: "~1681-07", unit: taiwan.tamsui, owner: cn.zheng-taiwan, event: tw.1681-north-garrisons, note: 鄭氏在淡水北岸滬尾舊堡駐兵，其後於一六八三年再增防。}
+  - {t: "~1682-09", unit: taiwan.penghu-s, owner: cn.zheng-taiwan, event: tw.1682-penghu-defenses, note: 以望安水垵、潭門及將軍澳的砲臺與八罩哨船代表南群島防線。築臺確月待考。}
+  - {t: "1683-07", unit: taiwan.penghu, owner: cn.qing, event: tw.1683-penghu, note: 清軍在海戰後接收媽宮及原鄭軍主要守地。}
+  - {t: "1683-07", unit: taiwan.penghu-s, owner: cn.qing, event: tw.1683-penghu, note: 清軍以八罩水垵為泊地，派船兵管控將軍澳及南群島要道。}
+  - {t: "1683-10", unit: taiwan.dayuan, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 清軍接收安平堡及港防。}
+  - {t: "1683-10", unit: taiwan.chihkan, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 清軍在赤崁接收鄭氏軍政，次年才建府。}
+  - {t: "1683-10", unit: taiwan.tainan-s-plain, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 隨府城及南路接收承續原有港街與墾地，逐地交接日待考。}
+  - {t: "1683-10", unit: taiwan.madou, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 以北路既有墾地隨鄭氏軍政交接近似。}
+  - {t: "1683-10", unit: taiwan.soulang, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 以北路既有行政與屯墾核心隨鄭氏軍政交接近似。}
+  - {t: "1683-10", unit: taiwan.yenshui, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 以鹽水港及既有軍屯聚落隨北路交接近似。}
+  - {t: "1683-10", unit: taiwan.kaohsiung, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 以左營一帶既有南路營盤的接收近似，鳳山設縣在次年。}
+  - {t: "1683-10", unit: taiwan.gangshan, owner: cn.qing, event: tw.1683-zheng-surrenders, note: 以岡山至楠梓既有軍屯聚落隨南路交接近似。}
+  - {t: "1683-10", unit: taiwan.keelung, owner: null, event: tw.1683-zheng-surrenders, note: 何祐隨鄭氏降清。期末缺乏清軍接續常駐雞籠堡的證據。}
+  - {t: "1683-10", unit: taiwan.tamsui, owner: null, event: tw.1683-zheng-surrenders, note: 何祐隨鄭氏降清。清初淡水北岸堡壘荒置，期末無接續常駐可證。}

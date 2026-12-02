@@ -1,0 +1,894 @@
+# 日期皆為西曆。
+events:
+  - id: tw.1895-zhishanyan-school
+    type: belief
+    title: 芝山巖學堂開辦
+    start: "1895-06-26"
+    place: tw.zhishanyan
+    importance: 2
+    people:
+      - 伊澤修二
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 伊澤修二等人借用芝山巖的廟地教日語。當時官員與居民語言不通，這是總督府早期的日語教學實驗。
+    detail: 文獻有6月設學堂與9月招生的不同節點。本筆取文獻館所列設學堂日。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（芝山巖學堂）
+      - 國史館臺灣文獻館〈以培養通譯為目的而設立之國語傳習所〉檔案（國語傳習所）
+    status: draft
+  - id: tw.1896-language-schools
+    type: belief
+    title: 各地開辦日語傳習所
+    start: 1896-03
+    place: cn.taipei-qing
+    importance: 3
+    people:
+      - 伊澤修二
+      - 總督府學務部
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府成立日語傳習所，教學生聽說讀寫日語，也培養能在政府和居民之間翻譯的人。
+    sources:
+      - 國史館臺灣文獻館〈以培養通譯為目的而設立之國語傳習所〉檔案（國語傳習所規則）
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（傳習所分布）
+    status: draft
+  - id: tw.1896-plague-prevention
+    type: science
+    title: 鼠疫進入臺灣後的防疫
+    start: ~1896-12
+    place: tw.dagou
+    importance: 2
+    people:
+      - 總督府衛生人員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 鼠疫在港口一帶發生。接下來幾年，地方當局查訪病人、隔離並清理街道，也要求住戶配合。
+    detail: 史料按1896年的疫情起始與翌年擴散分記，取年末示意。
+    sources:
+      - 臺灣醫學會〈臺灣醫學發展史料〉早期年表（鼠疫及防疫年表）
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（人口動態統計）
+    status: draft
+  - id: tw.1897-ino-survey
+    type: science
+    title: 伊能嘉矩調查各地部落
+    start: 1897-05
+    place: tw.taitung
+    importance: 2
+    people:
+      - 伊能嘉矩
+      - 粟野傳之丞
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 伊能嘉矩等人走訪臺灣不同部落，記錄語言、生活和村社。他們的筆記保留不少資料，也反映了殖民政府當時的分類。
+    detail: 踏查自1897年5月開始，地點取其中的臺東一站。
+    sources:
+      - 伊能嘉矩全臺踏查日誌、地圖及《臺灣蕃人事情》（全臺踏查）
+      - 移川子之藏、宮本延人、馬淵東一《臺灣高砂族系統所屬の研究》及伊能嘉矩等《臺灣蕃人事情》（田野調查記錄）
+    status: draft
+  - id: tw.1898-public-schools
+    type: belief
+    title: 公學校制度建立
+    start: 1898-07
+    place: cn.taipei-qing
+    importance: 1
+    people:
+      - 臺灣總督府
+      - 各地公學校教師
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府設公學校，臺灣孩子在這裡學日語、算術等課程。日本籍孩子多讀小學校，兩類學校的條件有差別。
+    detail: 7月公布公學校制度，具體組織與各校開辦各有日期。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（明治三十一年公學校制度）
+      - 國史館臺灣文獻館〈以培養通譯為目的而設立之國語傳習所〉檔案（國語傳習所的改制）
+    status: draft
+  - id: tw.1898-land-survey
+    type: science
+    title: 後藤新平推動土地調查
+    start: 1898-09
+    place: cn.taipei-qing
+    importance: 1
+    people:
+      - 後藤新平
+      - 土地調查局測量員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 政府請人測量土地、畫成地圖，並登記誰可以使用土地。總督府用這些資料管地和收稅，也改變了舊有的土地權利。
+    detail: 調查自1898年展開，成果包括地籍資料及《臺灣堡圖》，相關權利調整延續至1905年前後。
+    sources:
+      - 《臨時臺灣土地調查局事業報告》及地籍圖（臨時臺灣土地調查局事業報告）
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（土地調查統計）
+    status: draft
+  - id: tw.1899-medical-school
+    type: belief
+    title: 總督府醫學校設立
+    start: 1899-03
+    place: tw.taipei-hospital-changde
+    importance: 2
+    people:
+      - 臺灣總督府醫學校教師
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 醫學校訓練在臺灣看病的醫師。學生上課也在醫院實習，有些人後來到各地開診所。
+    sources:
+      - 臺灣醫學會〈臺灣醫學發展史料〉早期年表（總督府醫學校）
+      - 臺灣大學醫學院附設醫院〈婦產部沿革〉（臺北病院與醫學校）
+    status: draft
+  - id: tw.1899-keelung-harbor-works
+    type: building
+    title: 基隆港開始第一期築港
+    start: ~1899-12
+    place: cn.keelung-port-roc
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 工程人員挖深港池、整理碼頭，讓船舶更容易停靠。基隆也成為臺灣通往日本的重要港口。
+    detail: 第一期工程自1899年開始，僅依年份標年末。
+    sources:
+      - 檔案管理局〈臺灣啟航：南北雙港百年進展〉檔案與築港工程圖（基隆港第一期工程）
+    status: draft
+  - id: tw.1901-taiwan-shrine
+    type: building
+    title: 臺灣神社舉行鎮座式
+    start: "1901-10-27"
+    place: tw.yuanshan
+    importance: 3
+    people:
+      - 總督府
+      - 臺灣神社祭典人員
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府在圓山設臺灣神社，也舉行日本式祭典。後來，學校和各地機關常帶人參加參拜。
+    detail: 以鎮座典禮定位，古蹟基址今圓山大飯店一帶。
+    sources:
+      - 國史館臺灣文獻館臺灣神社捐獻、鎮座式檔案（臺灣神社鎮座式）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（神社官制）
+    status: draft
+  - id: tw.1902-qiaotou-sugar
+    type: invention
+    title: 橋仔頭糖廠用機器製糖
+    start: 1902-01
+    place: tw.qiaotou
+    importance: 2
+    people:
+      - 臺灣製糖株式會社技師
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 糖廠用機器壓甘蔗、煮糖汁，能一次處理更多甘蔗。附近農人的種植和運輸也跟著改變。
+    detail: 1901年建廠，首期製糖集中在1902年初。
+    sources:
+      - 高雄市立歷史博物館臺灣製糖株式會社相關館藏（臺灣製糖株式會社及橋仔頭）
+      - 檔案管理局〈臺灣啟航：南北雙港百年進展〉檔案與築港工程圖（糖業運輸）
+    status: draft
+  - id: tw.1905-guishan-power
+    type: building
+    title: 龜山水力發電所送電到臺北
+    start: ~1905-12
+    place: tw.guishan-power
+    importance: 2
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 工程人員用新店溪的水帶動機器，把電送到臺北。街燈和一些用電設備開始使用這股電力。
+    detail: 發電所位於新店溪水系的南勢溪附近。臺電文物記1905年商轉，月份取年末示意。
+    sources:
+      - 臺電典藏龜山水力發電所史料與《臺灣電力株式會社》水力事業資料（龜山水力發電所）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（臺北電氣作業所）
+    status: draft
+  - id: tw.1906-meishan-earthquake
+    type: science
+    title: 梅山地震後展開調查
+    start: "1906-03-17"
+    place: tw.meishan
+    importance: 2
+    people:
+      - 總督府地震調查人員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 嘉義梅山發生大地震，許多屋舍倒塌。調查人員記下地面的裂動和受損狀況，留下研究地震的資料。
+    sources:
+      - 中央氣象署歷史地震資料及總督府震災檔案（1906年梅山地震與斷層）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（震災調查報告）
+    status: draft
+  - id: tw.1908-trunk-railway
+    type: building
+    title: 縱貫鐵路全線通車
+    start: "1908-04-20"
+    place: tw.taichung-park
+    importance: 1
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 基隆到打狗的鐵路連成一線。人和貨物可以搭火車往來西部各地，車站附近也更熱鬧。
+    detail: 4月20日全線完工，10月24日於臺中公園舉行全通式。地點取典禮會場。
+    sources:
+      - 國史館臺灣文獻館《臺灣鐵道讀本》及鐵道部年報（縱貫鐵道全通）
+      - 檔案管理局〈臺灣啟航：南北雙港百年進展〉檔案與築港工程圖（雙港及鐵道運輸）
+    status: draft
+  - id: tw.1908-museum-founding
+    type: belief
+    title: 總督府博物館開始收藏與展示
+    start: 1908-10
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 總督府博物館調查人員
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 博物館收集動植物、礦物和各族群的文物，讓人看到臺灣各地的自然與生活。後來博物館搬入新公園的館舍。
+    detail: 初設於彩票局舊址，今館舍1915年啟用。為區別兩處，地圖用早期館址所在的臺北城代表。
+    sources:
+      - 國立臺灣博物館相關史料及古蹟沿革（博物館創設與遷館）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（博物館規則）
+    status: draft
+  - id: tw.1909-taipei-waterworks
+    type: building
+    title: 臺北水道開始供水
+    start: 1909-04
+    place: tw.taipei-water
+    importance: 2
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 臺北用管線把處理過的水送到市區。居民逐步有了較穩定的用水，減少喝到不乾淨的水。
+    sources:
+      - 臺灣大學圖書館藏〈臺北水道水源地〉照片及水道史料（臺北水道水源地照片及啟用沿革）
+    status: draft
+  - id: tw.1912-alishan-railway
+    type: building
+    title: 阿里山森林鐵路通到二萬平
+    start: 1912-12
+    place: tw.ermenping
+    importance: 2
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 小火車沿山坡把山裡的木材運往嘉義。鐵路後來再往山上延伸，也讓上下山的交通有新選擇。
+    sources:
+      - 林業及自然保育署阿里山林業鐵路及文化資產管理處沿革（嘉義至二萬平通車）
+    status: draft
+  - id: tw.1913-malaria-control
+    type: science
+    title: 總督府增加瘧疾防治區
+    start: 1913-05
+    place: tw.beitou-spa
+    importance: 2
+    people:
+      - 醫務人員
+      - 地方衛生組織
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 瘧疾靠蚊子傳播。總督府在北投等地檢查居民、給帶有病原的人用藥，也加強衛生管理。
+    detail: 此前已有防治區。5月取主要法規施行時點，政策面向與地方措施並不一致。
+    sources:
+      - 臺灣醫學會〈臺灣醫學發展史料〉早期年表（瘧疾防遏施行規則）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（防瘴法令）
+    status: draft
+  - id: tw.1915-museum-building
+    type: building
+    title: 博物館新館舍啟用
+    start: 1915-04
+    place: tw.museum-building
+    importance: 3
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府把博物館遷到臺北新公園的新館。市民在這裡看動植物標本和文物，這座建築後來成為臺灣博物館。
+    sources:
+      - 國立臺灣博物館相關史料及古蹟沿革（1915年新館啟用）
+    status: draft
+  - id: tw.1919-education-order
+    type: belief
+    title: 第一部臺灣教育令公布
+    start: 1919-01
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 臺灣總督府學務部門
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 新法整理臺灣學生從小學到師範、實業等學校的制度。臺灣人與日本人當時多在不同的學校裡讀書。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（第一次臺灣教育令）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（大正八年敕令）
+    status: draft
+  - id: tw.1919-governor-office-building
+    type: building
+    title: 總督府新廳舍落成
+    start: 1919-03
+    place: tw.governor-general
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 總督府蓋好一座有高塔的紅磚辦公樓。在日本統治時期，它是臺灣行政的中心，今天是總統府。
+    sources:
+      - 總統府《總統府建築》沿革及原總督府廳舍工程（總統府建築沿革）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（新廳舍工程）
+    status: draft
+  - id: tw.1920-taiwan-youth
+    type: work
+    title: 《臺灣青年》創刊
+    start: "1920-07-16"
+    place: cn.tokyo-qing
+    importance: 2
+    people:
+      - 林獻堂
+      - 蔡培火
+      - 林呈祿
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 留學日本的臺灣學生和地方人士在東京出版《臺灣青年》，談臺灣的生活、教育和政治問題。
+    detail: 雜誌使用漢文和日文，出版地在臺灣地圖視野外。
+    sources:
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣青年》創刊號）
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（留學生文書）
+    status: draft
+  - id: tw.1920-jianan-construction
+    type: building
+    title: 嘉南大圳動工
+    start: 1920-09
+    place: cn.wushantou-tainan-roc
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 為了讓嘉南平原的田地有水可用，工程隊開始建水庫和水道。整個工程做了約十年。
+    sources:
+      - 國史館臺灣文獻館嘉南大圳工程檔案與臺史博烏山頭水庫築堤照片（烏山頭水庫與嘉南大圳工程）
+    status: draft
+  - id: tw.1921-piyanan-road
+    type: building
+    title: 山區道路與駐在所串成網絡
+    start: 1921-03
+    place: tw.siyuan
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 日方在山區修路，沿途放了常駐警察。山路讓官方更容易到達部落，部落的往來也受到管制。
+    detail: 取1921年霧社至比亞南警備道路竣工階段，實際標點另依此線的思源埡口。
+    sources:
+      - 國立臺灣圖書館〈日治時期修築理蕃道路〉及古道調查（霧社與蘭陽間越嶺道路）
+      - 林一宏《日本時代臺灣蕃地駐在所建築之體制與實務》及駐在所圖錄（駐在所配置）
+    status: draft
+  - id: tw.1921-botanical-garden
+    type: science
+    title: 臺北植物園成立
+    start: 1921-11
+    place: tw.botanical-garden
+    importance: 3
+    people:
+      - 總督府中央研究所林業部人員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 調查人員把不同地方的植物帶到臺北栽培，記錄哪些能適應當地環境。植物園也讓民眾能近距離觀察植物。
+    sources:
+      - 林業試驗所《臺北植物園》沿革及總督府中央研究所資料（臺北植物園沿革）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（林業試驗機構）
+    status: draft
+  - id: tw.1922-revised-education-order
+    type: belief
+    title: 新臺灣教育令調整學制
+    start: 1922-02
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 田健治郎
+      - 總督府學務部門
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 新規定讓部分中等以上學校能一起招收臺灣和日本學生。初等學校仍按平常使用的語言分班就學。
+    detail: 規定依是否常用日語分小學校、公學校，升學仍受名額等條件限制。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（1922年修訂教育令）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（大正十一年敕令）
+    status: draft
+  - id: tw.1922-jiji-railway
+    type: building
+    title: 集集線開始載客
+    start: 1922-04
+    place: tw.jiji
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 火車沿濁水溪一帶往來，接送居民，也運送工程材料。新鐵路讓集集和西部幹線連得更緊。
+    detail: 工程運輸與正式客運的起始日期不同，本筆取鐵路營業時點。
+    sources:
+      - 國史館臺灣文獻館《臺灣鐵道讀本》及鐵道部年報（集集線營業）
+      - 國家檔案〈臺灣鐵道線路圖〉及《臺灣總督府交通局鐵道第三十二年報》（1931年鐵道線路圖）
+    status: draft
+  - id: tw.1923-taiwan-minpao
+    type: work
+    title: 《臺灣民報》創刊
+    start: "1923-04-15"
+    place: cn.tokyo-qing
+    importance: 1
+    people:
+      - 林獻堂
+      - 林呈祿
+      - 蔡培火
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 臺灣人在東京出版以白話中文為主的報紙，讓更多讀者知道臺灣的消息，也能討論生活和政治。
+    detail: 創刊地在東京。1927年才獲准移到臺灣發行。
+    sources:
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣民報》創刊號）
+      - 中央研究院臺灣史研究所檔案館《臺灣近代政治社會運動》檔案（臺灣民報檔案）
+    status: draft
+  - id: tw.1926-lai-he-steelyard
+    type: work
+    title: 賴和發表〈一桿稱仔〉
+    start: 1926-02
+    place: cn.changhua-qing
+    importance: 1
+    people:
+      - 賴和
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 住在彰化的醫師賴和寫了一篇小說，透過一位小販的遭遇，讓讀者想一想殖民時代的生活和公平。
+    detail: 地點取寫作活動所在彰化，小說故事當作作品內容。
+    sources:
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣民報》第86號）
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（賴和作品）
+    status: draft
+  - id: tw.1926-ponlai-rice
+    type: science
+    title: 蓬萊米有了名字
+    start: "1926-04-24"
+    place: tw.zhuzihu
+    importance: 2
+    people:
+      - 磯永吉
+      - 末永仁
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 研究者在臺灣試種並選出較能適應環境的稻種。這類米取名蓬萊米，後來成為臺灣重要的稻米。
+    detail: 1926年4月24日於臺北米穀大會命名。標點取試驗栽培的北投一帶。
+    sources:
+      - 國史館臺灣文獻館〈蓬萊米〉檔案及1926年日本米穀大會記錄（蓬萊米育成與命名）
+      - 總督府土地、戶口、國勢及農業統計（國立臺灣大學經濟系數位化）（農業統計）
+    status: draft
+  - id: tw.1927-first-taiten
+    type: work
+    title: 第一回臺灣美術展覽會
+    start: 1927-10
+    place: cn.taipei-qing
+    importance: 1
+    people:
+      - 鄉原古統
+      - 石川欽一郎
+      - 臺灣參展畫家
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 畫家把作品送去參展。觀眾在展場看到用不同方法畫出的臺灣風景和人物，更多創作者也有機會被看見。
+    sources:
+      - 中研院臺史所檔案館〈日治臺灣美術界盛事〉及歷屆臺展、府展圖錄（第一回臺展圖錄及展覽沿革）
+    status: draft
+  - id: tw.1928-taihoku-university
+    type: belief
+    title: 臺北帝國大學設立
+    start: "1928-03-17"
+    place: tw.taihoku-university
+    importance: 1
+    people:
+      - 幣原坦
+      - 臺北帝國大學教師
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 日本在臺北開辦大學，設文政和理農兩個學部。學校進行許多研究，當時能進去讀書的臺灣人仍很少。
+    sources:
+      - 國立臺灣大學校史〈臺北帝國大學〉與大學官制（臺北帝國大學設立官制）
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（高等教育）
+    status: draft
+  - id: tw.1928-radio-trials
+    type: invention
+    title: 臺北放送局試播廣播
+    start: 1928-10
+    place: tw.taipei-telegraph
+    importance: 2
+    people:
+      - 總督府遞信部
+      - 臺北放送局人員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 播音員試著把聲音送進有收音機的家裡。最早主要是北部聽得到，後來擴大到更多地方。
+    detail: 地圖點位取後來的臺北放送局新公園播音設施所在區，試播在交通局遞信部廳舍進行。
+    sources:
+      - 日本放送協會《昭和六年年鑑》、國立臺灣圖書館日治廣播研究（臺北放送局試播及機關沿革）
+    status: draft
+  - id: tw.1928-festival-south-street
+    type: work
+    title: 郭雪湖作品入選臺展
+    start: 1928-10
+    place: tw.dadaocheng
+    importance: 2
+    people:
+      - 郭雪湖
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 郭雪湖用細緻的筆法畫臺灣的植物和景物，作品獲得臺展肯定。他後來也畫下大稻埕熱鬧的街道。
+    detail: 本筆事件是1928年第二回臺展〈圓山附近〉入選並獲獎。大稻埕是畫家成長和生活所在，〈南街殷賑〉另為1930年作品。
+    sources:
+      - 中研院臺史所檔案館〈日治臺灣美術界盛事〉及歷屆臺展、府展圖錄（第二回臺展圖錄〈圓山附近〉）
+      - 國立臺灣美術館臺灣美術知識庫郭雪湖作品資料及臺展圖錄（郭雪湖作品）
+    status: draft
+  - id: tw.1930-jianan-canal
+    type: building
+    title: 嘉南大圳完工
+    start: "1930-04-10"
+    place: cn.wushantou-tainan-roc
+    importance: 1
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 八田與一和許多工人建成水庫與水道，把水引到嘉南平原的田裡。農人能輪流用水，也要依制度分配作物和水量。
+    sources:
+      - 國史館臺灣文獻館嘉南大圳工程檔案與臺史博烏山頭水庫築堤照片（1930年嘉南大圳完工）
+      - 國家檔案〈臺灣鐵道線路圖〉及《臺灣總督府交通局鐵道第三十二年報》（烏山頭工程線）
+    status: draft
+  - id: tw.1930-south-street-painting
+    type: work
+    title: 郭雪湖畫出〈南街殷賑〉
+    start: 1930-10
+    place: tw.dadaocheng
+    importance: 2
+    people:
+      - 郭雪湖
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 郭雪湖把大稻埕的招牌、店鋪和節慶人潮畫進作品。讀畫時，可以找找畫家留下哪些街道細節。
+    sources:
+      - 中研院臺史所檔案館〈日治臺灣美術界盛事〉及歷屆臺展、府展圖錄（第四回臺展圖錄）
+      - 國立臺灣美術館臺灣美術知識庫郭雪湖作品資料及臺展圖錄（〈南街殷賑〉）
+    status: draft
+  - id: tw.1931-broadcast-service
+    type: invention
+    title: 臺灣放送協會開始正式廣播
+    start: 1931-02
+    place: tw.radio-taipei
+    importance: 2
+    people:
+      - 臺灣放送協會
+      - 地方播音員
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 收音機可以聽到新聞、音樂和其他節目。廣播範圍逐漸擴大，總督府也透過廣播傳遞政策。
+    sources:
+      - 日本放送協會《昭和六年年鑑》、國立臺灣圖書館日治廣播研究（《昭和六年年鑑》及正式廣播史料）
+    status: draft
+  - id: tw.1931-guanshan-road
+    type: building
+    title: 關山越道路全線通行
+    start: 1931-10
+    place: tw.guanshan-pass
+    importance: 3
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 修路人員在中央山脈開出東西相通的路。道路旁的警察據點也讓日本當局更容易管制布農族部落。
+    detail: 全線工程1931年完工，竣工、通行及典禮時點各有記錄，本筆以秋季竣工斷面表現。
+    sources:
+      - 國立臺灣圖書館〈日治時期修築理蕃道路〉及古道調查（關山越道路）
+      - 政大原民中心《臺灣原住民族事典》布農族事件條目及所引檔案（大關山事件）
+    status: draft
+  - id: tw.1932-nanyin
+    type: work
+    title: 《南音》開闢臺灣話文討論
+    start: "1932-01-01"
+    place: tw.dadaocheng
+    importance: 2
+    people:
+      - 郭秋生
+      - 賴和
+      - 葉榮鐘
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 《南音》雜誌邀讀者和作家一起想，平常說的臺灣話可以怎麼寫下來、用來寫故事。
+    detail: 地點取雜誌發行地臺北永樂町。
+    sources:
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《南音》創刊號）
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（臺灣話文討論欄）
+    status: draft
+  - id: tw.1932-suhua-road
+    type: building
+    title: 蘇澳到花蓮的沿海道路可通汽車
+    start: ~1932-12
+    place: tw.suao
+    importance: 2
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 工人沿著有峭壁的東海岸修路。道路開放後，蘇澳與花蓮之間可以通行汽車，行車仍要避開落石和風雨。
+    detail: 1932年全線通車，取年末作正式通車斷面。更早有徒步道路，與公路開通分開表現。
+    sources:
+      - 太魯閣國家公園〈蘇花古道的前世今生〉所引臺東廳、花蓮港資料（臨海道路改築）
+      - 國立臺灣圖書館〈日治時期修築理蕃道路〉及古道調查（蘇花線）
+    status: draft
+  - id: tw.1933-longing-for-spring
+    type: work
+    title: 唱片《望春風》發行
+    start: ~1933-12
+    place: tw.dadaocheng
+    importance: 2
+    people:
+      - 鄧雨賢
+      - 李臨秋
+      - 純純
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 李臨秋寫詞、鄧雨賢作曲，歌手純純把〈望春風〉唱進唱片。臺灣話的流行歌透過唱片傳到各地。
+    detail: 現存唱片可確認1933年發行，畫面用年末定位。標點以臺北唱片業及作詞、演唱活動一帶表示。
+    sources:
+      - 國家文化記憶庫〈望春風〉樂譜及古倫美亞唱片資料（古倫美亞唱片〈望春風〉）
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（臺語流行歌曲）
+    status: draft
+  - id: tw.1934-arts-league
+    type: founding
+    title: 臺灣文藝聯盟成立
+    start: "1934-05-06"
+    place: tw.taichung-hall
+    importance: 2
+    people:
+      - 張深切
+      - 賴明弘
+      - 楊逵
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 張深切等作家在臺中組成文藝團體，希望各地的作者能合作，讓更多人看見臺灣的文學作品。
+    sources:
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（全島文藝大會）
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣文藝》創刊號）
+    status: draft
+  - id: tw.1934-sun-moon-lake-power
+    type: building
+    title: 日月潭水力發電
+    start: 1934-09
+    place: tw.sun-moon-lake
+    importance: 1
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 工程人員用水道把水引到日月潭，再讓水流到較低的發電所推動機器。電力送到其他地方供工廠和居民使用。
+    detail: 1934年先完成發電所，後續通水與工程啟用另有日期。此處取9月作主要工程啟用斷面。
+    sources:
+      - 臺電典藏龜山水力發電所史料與《臺灣電力株式會社》水力事業資料（日月潭第一發電所）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（日月潭水力事業）
+    status: draft
+  - id: tw.1934-taiwan-literature-reporter
+    type: work
+    title: 楊逵的〈送報伕〉在日本獲獎
+    start: 1934-11
+    place: cn.tokyo-qing
+    importance: 2
+    people:
+      - 楊逵
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 楊逵用日文寫送報員的故事，讓讀者看到工人被欺負的處境。作品在臺灣連載受阻，後來在日本刊登並獲獎。
+    detail: 1932年《臺灣新民報》刊上半篇，1934年東京《文學評論》評為第二獎，第一獎從缺。
+    sources:
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（楊逵與〈送報伕〉）
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《文學評論》得獎作）
+    status: draft
+  - id: tw.1935-hsmc-earthquake
+    type: science
+    title: 新竹臺中大地震
+    start: "1935-04-21"
+    place: tw.sanyi
+    importance: 2
+    people:
+      - 地震調查人員
+      - 救援隊伍
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 新竹、臺中一帶發生大地震，屋子、鐵路和道路受損。人們展開救援，調查隊記下災情，為重建找辦法。
+    detail: 地圖點位取三義震災範圍代表點。
+    sources:
+      - 中央氣象署歷史地震資料及總督府震災檔案（1935年新竹臺中地震）
+      - 國史館臺灣文獻館《臺灣總督府檔案》（震災應急及復舊資料）
+    status: draft
+  - id: tw.1935-taiwan-expo
+    type: building
+    title: 始政四十週年臺灣博覽會
+    start: "1935-10-10"
+    place: cn.taipei-hall-roc
+    importance: 1
+    topics:
+      - tech
+    evidence:
+      - record
+    kid: 總督府用展覽介紹工業、交通、農作和各地物產，也宣揚日本統治的成果。很多人到臺北參觀。
+    detail: 主會場包括臺北公會堂與新公園區等地，公會堂當時已供博覽會使用，正式竣工另見1936年事件。
+    sources:
+      - 國立臺灣歷史博物館〈始政四十周年記念台灣博覽會〉館藏及會場文物（臺灣博覽會會場圖及紀念寫真帖）
+    status: draft
+  - id: tw.1935-taiwan-new-literature
+    type: work
+    title: 《臺灣新文學》創刊
+    start: 1935-12
+    place: tw.taichung-hall
+    importance: 2
+    people:
+      - 楊逵
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 楊逵在臺中辦文學雜誌，刊登描寫農人和工人生活的作品。雜誌讓不同語言的作家有機會一起發表。
+    sources:
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣新文學》創刊號）
+      - 國立臺灣文學館藏日治期文學文物；國史館臺灣文獻館楊逵研究（楊逵編輯工作）
+    status: draft
+  - id: tw.1936-taipei-public-hall
+    type: building
+    title: 臺北公會堂正式落成
+    start: "1936-12-26"
+    place: cn.taipei-hall-roc
+    importance: 3
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 臺北有了一座大會堂，市民能在這裡聽演講、看表演或參加集會。它後來改名中山堂。
+    detail: 中山堂中文沿革記12月26日正式落成啟用，英文沿革另列11月26日為工程完成。
+    sources:
+      - 臺北市中山堂管理所〈中山堂大事記年表〉（臺北公會堂建築沿革）
+    status: draft
+  - id: tw.1937-chinese-news-columns
+    type: politics
+    title: 主要報紙停止刊登漢文欄
+    start: 1937-04
+    place: tw.dadaocheng
+    importance: 2
+    people:
+      - 《臺灣新民報》編輯群
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府推行日語，主要報紙的漢文欄陸續停刊。習慣讀中文的人，能用中文讀到的報紙內容變少了。
+    detail: 報紙與雜誌受影響時日不一。
+    sources:
+      - 國史館臺灣文獻館總督府公文類纂〈姓名變更ニ關スル件〉及皇民化專題（報刊漢文欄廢止）
+      - 國立臺灣圖書館等藏《臺灣青年》《臺灣民報》《南音》及各期刊原刊（《臺灣新民報》1937年漢文欄）
+    status: draft
+  - id: tw.1938-first-futen
+    type: work
+    title: 第一回府展舉行
+    start: 1938-10
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 臺灣總督府展覽主辦人員
+      - 參展畫家
+    topics:
+      - thought-arts
+    evidence:
+      - record
+      - inscription
+    kid: 總督府接辦美術展覽。畫家仍能展出作品，但展覽的主辦與宣傳也帶有當時殖民治理的影響。
+    sources:
+      - 中研院臺史所檔案館〈日治臺灣美術界盛事〉及歷屆臺展、府展圖錄（第一回府展圖錄及展覽沿革）
+    status: draft
+  - id: tw.1941-national-schools
+    type: belief
+    title: 小學校與公學校改稱國民學校
+    start: 1941-04
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 國民學校教師
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 總督府把初等學校改稱國民學校。孩子在課堂上使用日語，也受到戰時教育和皇民化的影響。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（昭和十六年初等教育改制）
+      - 國史館臺灣文獻館總督府公文類纂〈姓名變更ニ關スル件〉及皇民化專題（皇民化教育）
+    status: draft
+  - id: tw.1943-compulsory-education
+    type: belief
+    title: 義務教育開始實施
+    start: 1943-04
+    place: cn.taipei-qing
+    importance: 2
+    people:
+      - 總督府學務部門
+      - 各地教師
+    topics:
+      - thought-arts
+    evidence:
+      - record
+    kid: 日本當局開始實施六年義務教育，更多孩子有機會上學。當時戰爭正在進行，學校也受到動員影響。
+    sources:
+      - 臺灣教育會《臺灣教育沿革誌》、中研院臺史所初等教育史料（昭和十八年義務教育）
+      - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（國民學校義務制）
+    status: draft

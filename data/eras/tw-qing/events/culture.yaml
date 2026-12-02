@@ -1,0 +1,636 @@
+events:
+  - id: tw.1684-prefectural-school
+    type: "belief"
+    title: "孔廟旁的府學"
+    start: "~1684-07"
+    place: "cn.tainan-confucian-temple-qing"
+    importance: 1
+    people: ["清代臺灣府學生","教官"]
+    evidence: ["record"]
+    kid: "清廷在臺南孔廟旁設府學。想考取功名的學生在這裡讀書，也學習孔廟的祭禮。"
+    detail: "府學承接鄭氏時期的文廟，康熙二十三年改制，取年中排位。縣學與府學後續各有整建。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1684-grand-mazu-temple
+    type: "belief"
+    title: "府城的大天后宮"
+    start: "~1684-07"
+    place: "tw.datianhougong"
+    importance: 2
+    people: ["施琅","臺灣府祭祀人員"]
+    evidence: ["record"]
+    kid: "府城有一座供奉媽祖的廟，出海人和商人會來祈求平安。清廷也在這裡舉行祭祀。"
+    detail: "康熙年間寧靖王府改作天妃廟的改建與敕封有時間差。取康熙二十三年年中作改建傳統年代的排位。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","國家文化資產網「臺南大天后宮」古蹟調查"]
+    status: draft
+
+  - id: tw.1696-gao-gazetteer
+    type: "work"
+    title: "高拱乾編《臺灣府志》"
+    start: "~1696-07"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    people: ["高拱乾","府志編纂者"]
+    evidence: ["record"]
+    kid: "高拱乾等人把臺灣的河流、港口、村莊和生活記成一本書。今天還能從書裡查到當時的地名。"
+    detail: "康熙三十五年成書，取年中。蔣毓英等較早的府志另有傳本。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1697-yu-yonghe
+    type: "journey"
+    title: "郁永河到北投採硫"
+    start: "~1697-07"
+    place: "tw.beitou"
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["郁永河","採硫人員"]
+    evidence: ["record"]
+    kid: "郁永河從府城到北投一帶採硫，也把途中看到的河流、村莊和生活寫成遊記。"
+    detail: "康熙三十六年旅程，取夏季採硫階段。原書對地方社群的描述是作者觀察。"
+    routes:
+      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.zhuzhan","tw.xinzhuang","tw.beitou"]}
+    sources: ["郁永河《裨海紀遊》"]
+    status: draft
+
+  - id: tw.1700-bengang-mazu
+    type: "belief"
+    title: "笨港的媽祖廟"
+    start: "~1700-07"
+    place: "tw.beigang-chaotian"
+    importance: 1
+    people: ["笨港香客","船商"]
+    evidence: ["record"]
+    kid: "笨港靠水路進出。人們出海、做買賣前會到媽祖廟祈求平安，廟也成為大家聚會的地方。"
+    detail: "清初笨港天妃信仰可考；始建有 1694、1700 等說，採約 1700 年年中表示形成期。1730 年設渡捐資一事有碑文可對讀。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","北港朝天宮歷史碑記、內政部宗教文化資產調查"]
+    status: draft
+
+  - id: tw.1716-bengang-market
+    type: "journey"
+    title: "船和貨物聚到笨港"
+    start: "~1716-07"
+    place: "tw.bengang"
+    importance: 3
+    topics: ["tech"]
+    people: ["笨港船戶","市集商人"]
+    evidence: ["record"]
+    kid: "笨港溪附近有市街，船載來日用品，也帶走米和糖。住在附近的人會到街上買賣。"
+    detail: "康熙五十五至五十六年《諸羅縣志》調查與成書，取約 1716 年年中；點位採笨港溪南北兩岸交流中心。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》"]
+    status: draft
+
+  - id: tw.1717-zhuluo-gazetteer
+    type: "work"
+    title: "《諸羅縣志》記下北路村社"
+    start: "~1717-07"
+    place: "cn.chiayi-qing"
+    importance: 2
+    people: ["周鍾瑄","陳夢林"]
+    evidence: ["record"]
+    kid: "縣志記下諸羅縣的道路、河流和不少原住民族村社。這些記錄讓人知道當時北路有哪些聚落。"
+    detail: "康熙五十六年成書，取年中。書中族群稱呼依清代官書慣例。"
+    sources: ["周鍾瑄修、陳夢林纂《諸羅縣志》"]
+    status: draft
+
+  - id: tw.1718-caogong-early-irrigation
+    type: "invention"
+    title: "屏東平原引水入田"
+    start: "~1718-07"
+    place: "tw.pingtung"
+    importance: 3
+    people: ["鳳山縣沿河農民"]
+    evidence: ["record"]
+    kid: "人們從溪流引水，讓離河較遠的田也能種水稻。一起挖水路的村民還要商量誰何時可以用水。"
+    detail: "《鳳山縣志》的陂圳與庄社作康熙末開墾的截面，1718 年年中為估算排位；此處為早期陂圳通例。"
+    sources: ["陳文達《鳳山縣志》","李文良《清代南臺灣的移墾與「客家」社會（1680–1790）》"]
+    status: draft
+
+  - id: tw.1726-changhua-confucian-temple
+    type: "building"
+    title: "彰化縣興建孔廟"
+    start: "~1726-07"
+    place: "tw.changhua-confucian-temple"
+    importance: 2
+    people: ["張鎬","彰化縣學生"]
+    evidence: ["record"]
+    kid: "彰化設縣後，官員在縣城建孔廟和縣學。學生開始有就近讀書和參加祭禮的地方。"
+    detail: "始建於雍正四年，取年中。後來整修多次。"
+    sources: ["周璽《彰化縣志》","國家文化資產網「彰化孔子廟」古蹟調查"]
+    status: draft
+
+  - id: tw.1730-dajia-jenlan-origins
+    type: "belief"
+    title: "大甲街上的媽祖信仰"
+    start: "~1730-07"
+    place: "tw.dajia"
+    importance: 3
+    people: ["大甲居民","進香居民"]
+    evidence: ["record"]
+    kid: "大甲的居民往海港或市街來往，也在當地的廟裡供奉媽祖。廟和市街後來一起成長。"
+    detail: "廟方把奉祀源流繫於雍正年間，創廟另有 1730 年代說法。此卡以雍正年間前後的證據定位。"
+    sources: ["國家文化資產網「大甲鎮瀾宮」資產調查及廟誌"]
+    status: draft
+
+  - id: tw.1738-mengjia-longshan
+    type: "belief"
+    title: "艋舺人興建龍山寺"
+    start: "~1738-07"
+    place: "tw.mengjia-longshan"
+    importance: 1
+    people: ["艋舺三邑移民","廟宇建造者"]
+    evidence: ["record"]
+    kid: "從福建來艋舺定居的居民一起建廟，供奉觀音。廟也成了街坊相聚與商量事情的地方。"
+    detail: "乾隆三年起建、五年告成，取 1738 年年中作開工排位；現存主體經後世重建。"
+    sources: ["國家文化資產網「艋舺龍山寺」古蹟調查及寺史"]
+    status: draft
+
+  - id: tw.1738-haitung-academy
+    type: "belief"
+    title: "府城的海東書院"
+    start: "~1738-08"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    people: ["白起圖","清代臺灣學生"]
+    evidence: ["record"]
+    kid: "府城有了新的書院。學生在這裡讀書、寫文章，也為考試做準備。"
+    detail: "乾隆三年海東書院創設，取年中稍後排位。後來遷建，課程與經費曾變動。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1740-huludun-irrigation
+    type: "invention"
+    title: "葫蘆墩引來大甲溪的水"
+    start: "~1740-07"
+    place: "tw.fengyuan"
+    importance: 2
+    people: ["張達京等墾戶","葫蘆墩水戶"]
+    evidence: ["record"]
+    kid: "在臺中盆地北面，人們把大甲溪的水引到田裡。水圳帶來稻田，也改變了原住民族村社原有的土地利用。"
+    detail: "清代相關土地契約和地方志見 18 世紀前半拓築事蹟。用約 1740 年年中代表主幹逐漸成形，非唯一完工年。"
+    sources: ["施添福《清代臺灣的地域社會》竹塹研究及所引地契","《臺灣縣采訪冊》葫蘆墩陂圳及張達京墾契"]
+    status: draft
+
+  - id: tw.1750-beipu-irrigation
+    type: "invention"
+    title: "竹塹的田和水圳"
+    start: "~1750-07"
+    place: "tw.hsinchu-qing"
+    importance: 3
+    people: ["竹塹平原墾戶","水戶"]
+    evidence: ["record"]
+    kid: "竹塹的田地越來越多，幾個聚落合作開水圳，再按約定輪流引水灌田。"
+    detail: "乾隆中葉《淡水廳志》回記水圳以及竹塹開墾契約可對讀。取約 1750 年年中作截面。"
+    sources: ["施添福《清代臺灣的地域社會》竹塹研究及所引地契","陳培桂《淡水廳志》"]
+    status: draft
+
+  - id: tw.1761-tuniu-engineering
+    type: "building"
+    title: "用土堆和溝標出界線"
+    start: "~1761-07"
+    place: "tw.tuniu"
+    importance: 2
+    topics: ["power","tech"]
+    people: ["楊景素","挑溝築界工人"]
+    evidence: ["record"]
+    kid: "有些地方靠河當分界，有些地方得靠人挖溝、堆土。土堆一眼看得見，官府稱它們為土牛。"
+    detail: "乾隆二十六年正式完成部分土牛溝工程，取年中。與 1760 年藍線繪圖分開。"
+    sources: ["中央研究院歷史語言研究所藏〈臺灣民番界址圖〉（1760）","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1767-wenshi-academy
+    type: "belief"
+    title: "澎湖有了文石書院"
+    start: "~1767-07"
+    place: "cn.penghu-ming"
+    importance: 2
+    people: ["胡建偉","澎湖學生"]
+    evidence: ["record"]
+    kid: "澎湖通判請人興建書院。住在島上的學生有了讀書和準備考試的地方。"
+    detail: "乾隆三十一年倡建、三十二年夏落成，取落成年西曆七月近似。"
+    sources: ["胡建偉《澎湖紀略》、林豪《澎湖廳志》"]
+    status: draft
+
+  - id: tw.1767-penghu-gazetteer
+    type: "work"
+    title: "胡建偉編《澎湖紀略》"
+    start: "~1767-08"
+    place: "cn.penghu-ming"
+    importance: 3
+    people: ["胡建偉","澎湖紀略編纂人員"]
+    evidence: ["record"]
+    kid: "《澎湖紀略》寫到島嶼、物產和船隻往來，讓後來的人知道當時的澎湖怎麼生活。"
+    detail: "乾隆三十二年成書，取年中稍後排位，與文石書院無先後推論。"
+    sources: ["胡建偉《澎湖紀略》、林豪《澎湖廳志》"]
+    status: draft
+
+  - id: tw.1779-xiyu-beacon
+    type: "building"
+    title: "西嶼的船路有了燈塔"
+    start: "~1779-07"
+    place: "tw.xiyu-lighthouse"
+    importance: 2
+    people: ["謝維祺","澎湖航海人員"]
+    evidence: ["record"]
+    kid: "船航向澎湖時，夜裡可以靠西嶼燈塔辨認方向。燈光讓船員較容易避開岸邊。"
+    detail: "乾隆四十三年興工、四十四年完成，取落成年年中。現存漁翁島燈塔屬 1875 年重建。"
+    sources: ["胡建偉《澎湖紀略》、林豪《澎湖廳志》","國家文化資產網「漁翁島燈塔」古蹟調查及海關報告"]
+    status: draft
+
+  - id: tw.1784-lukang-port-street
+    type: "journey"
+    title: "鹿港的店家沿港口成長"
+    start: "~1784-07"
+    place: "cn.lukang-qing"
+    importance: 2
+    topics: ["tech"]
+    people: ["鹿港港商","船戶"]
+    evidence: ["record"]
+    kid: "船來到鹿港時，帶來布料和生活用品，也載走米和糖。商店和倉庫沿著港邊街道發展。"
+    detail: "乾隆四十九年官定對渡，取同年年中代表通商街市；市街與郊商早於正式對渡。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","國立臺灣歷史博物館常設展「商業市鎮」展品及研究"]
+    status: draft
+
+  - id: tw.1786-lukang-longshan
+    type: "belief"
+    title: "鹿港龍山寺遷到新址"
+    start: "~1786-07"
+    place: "tw.lukang-longshan"
+    importance: 2
+    people: ["鹿港居民","寺廟工匠"]
+    evidence: ["record"]
+    kid: "鹿港居民把信仰中心移到城街附近。後來工匠重修，留下能看到的木作、石雕和院落。"
+    detail: "文化資產資料常以乾隆五十一年為遷建，取年中；關於最初建廟年尚有不同說法。現貌由後續重修逐步形成。"
+    sources: ["國家文化資產網「鹿港龍山寺」古蹟調查"]
+    status: draft
+
+  - id: tw.1816-zhou21-academy
+    type: "belief"
+    title: "蘭陽平原有了仰山書院"
+    start: "~1816-07"
+    place: "tw.yilan"
+    importance: 3
+    people: ["楊廷理等噶瑪蘭廳官員","蘭陽學生"]
+    evidence: ["record"]
+    kid: "設廳後，官員在宜蘭辦書院，學生可以在本地讀書，也有老師指導寫文章。"
+    detail: "仰山書院開辦一般繫嘉慶十七至二十一年間：有先設教、後籌置館舍之別，取嘉慶二十一年年中。"
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》"]
+    status: draft
+
+  - id: tw.1822-nankunshen-relocation
+    type: "belief"
+    title: "濱海居民重建王爺廟"
+    start: "~1822-07"
+    place: "tw.nankunshen"
+    importance: 2
+    people: ["濱海居民","王爺信眾"]
+    evidence: ["record"]
+    kid: "海岸和水道變了，信眾把香火移到新的地方，重建南鯤鯓的王爺廟。"
+    detail: "嘉慶二十二年起遷建，道光二年前後完成，取 1822 年年中。王爺漂流來臺的說法屬信仰傳述。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","國家文化資產網「南鯤鯓代天府」古蹟調查"]
+    status: draft
+
+  - id: tw.1823-taijiang-silting
+    type: "science"
+    title: "大風雨改變臺江內海"
+    start: "~1823-07"
+    place: "cn.luermen-qing"
+    importance: 1
+    people: ["臺江沿岸居民","船戶"]
+    evidence: ["record"]
+    kid: "臺江原是一大片淺水。泥沙多年堆積，1823 年的大風雨又帶來更多泥沙，水道變淺，港口與村莊受到影響。"
+    detail: "道光三年夏季大風雨，部分記農曆七月，確月及淤積階段仍有差別；以夏季近似，非一場風雨填平全部內海。"
+    sources: ["《臺灣縣志》臺江港道與臺江國家公園歷史地理調查","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1827-wenkai
+    type: "belief"
+    title: "鹿港商人出錢辦文開書院"
+    start: "~1827-07"
+    place: "tw.wenkai-academy"
+    importance: 2
+    people: ["鄧傳安","鹿港地方士紳"]
+    evidence: ["record"]
+    kid: "鹿港商人和地方人士出錢辦書院。孩子有地方讀書，長大後也可以準備考試。"
+    detail: "道光七年建文開書院，取年中；同地兼有文祠與武廟。"
+    sources: ["周璽《彰化縣志》","國家文化資產網「文開書院」古蹟調查"]
+    status: draft
+
+  - id: tw.1842-xinzhuang-market
+    type: "journey"
+    title: "河道搬動了商街的重心"
+    start: "~1842-07"
+    place: "tw.xinzhuang"
+    importance: 3
+    topics: ["tech"]
+    people: ["新莊商戶","淡水河船戶"]
+    evidence: ["record"]
+    kid: "新莊曾是淡水河的熱鬧商街。水道變淺，加上其他街市興起，貨船漸漸轉到別的碼頭。"
+    detail: "《淡水廳志》港澳、街市與地圖可對讀。以道光中後期近似，河道及碼頭改變歷時數十年。"
+    sources: ["陳培桂《淡水廳志》","國立臺灣歷史博物館常設展「商業市鎮」展品及研究"]
+    status: draft
+
+  - id: tw.1844-caogong-canal
+    type: "invention"
+    title: "曹公圳把河水送到稻田"
+    start: "~1844-07"
+    place: "tw.fengshan-qing"
+    importance: 2
+    people: ["曹謹","鳳山平原水戶"]
+    evidence: ["record"]
+    kid: "鳳山平原雨少時，農人需要穩定的水。官民開圳引高屏溪的水，讓灌溉的田地變多。"
+    detail: "道光十七年起建舊圳，後續開新圳；取 1844 年年中表示新舊系統擴充完成的階段。"
+    sources: ["盧德嘉《鳳山縣采訪冊》","國家文化資產網「曹公圳」與鳳山縣陂圳調查"]
+    status: draft
+
+  - id: tw.1853-dadaocheng-market
+    type: "journey"
+    title: "新的商店聚到大稻埕"
+    start: "~1853-09"
+    place: "tw.dadaocheng"
+    importance: 2
+    topics: ["tech"]
+    people: ["大稻埕商戶","搬遷居民"]
+    evidence: ["record"]
+    kid: "艋舺械鬥後，有居民搬到大稻埕。靠著淡水河運貨，新街市後來吸引更多茶商和其他店家。"
+    detail: "咸豐三年械鬥後漸成商街，取秋季標示轉折；「一府二鹿三艋舺」是概稱不同階段的港市繁盛，非精確排名。"
+    sources: ["陳培桂《淡水廳志》","國立臺灣歷史博物館常設展「商業市鎮」展品及研究"]
+    status: draft
+
+  - id: tw.1865-maxwell-medicine
+    type: "science"
+    title: "馬雅各在府城看病"
+    start: "1865-06"
+    place: "cn.baodao-tainan-qing"
+    importance: 1
+    people: ["馬雅各","求診居民"]
+    evidence: ["record"]
+    kid: "醫師馬雅各從海外來到臺南，替居民看病，也在臺灣傳教。幾次搬遷後，南部有了持續服務的診療場所。"
+    detail: "同治四年五月，西曆六月，府城看西街醫療布道；初設受阻，後移打狗，1868 年回府城。"
+    sources: ["馬雅各差會報告、太平境馬雅各紀念教會沿革"]
+    status: draft
+
+  - id: tw.1866-takao-consulate
+    type: "journey"
+    title: "港邊有了外國領事"
+    start: "~1866-07"
+    place: "tw.takao"
+    importance: 3
+    topics: ["tech"]
+    people: ["英國領事","打狗港商"]
+    evidence: ["record"]
+    kid: "開港後，外國在打狗安排領事，協助處理商人、船隻與港口官員之間的事務。"
+    detail: "同治年間領事業務由代理到常設。取約 1866 年年中；今日古蹟與早期臨時辦公地點不同。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期","打狗英國領事報告與領事館官邸調查"]
+    status: draft
+
+  - id: tw.1869-formosa-oolong
+    type: "invention"
+    title: "臺灣烏龍茶坐船遠行"
+    start: "~1869-06"
+    place: "tw.dadaocheng"
+    importance: 1
+    people: ["約翰・陶德","臺灣茶農與製茶工"]
+    evidence: ["record"]
+    kid: "臺北附近種的茶，在大稻埕一帶加工、包裝，從淡水河口裝船。臺灣烏龍茶開始賣到很遠的地方。"
+    detail: "同治八年外銷美國；西曆年中為代表，首批裝運細節多據關務與外商資料，時間標為約略。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期","John Dodd《Journal of a Blockaded Resident in North Formosa》及其臺灣茶貿易記述"]
+    status: draft
+
+  - id: tw.1870-sugar-export
+    type: "invention"
+    title: "甘蔗做成糖，從打狗出口"
+    start: "~1870-07"
+    place: "tw.takao"
+    importance: 2
+    people: ["南部蔗農","糖廍工人","港商"]
+    evidence: ["record"]
+    kid: "工人先把甘蔗壓出汁，再煮成糖。南部做好的糖會運到打狗，由商船載走。"
+    detail: "同治九年海關貿易報告可見出口糖，以報告年度年中作截面。開港前已有海運糖貿易。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期","國立臺灣歷史博物館常設展「商業市鎮」展品及研究"]
+    status: draft
+
+  - id: tw.1870-camphor-export
+    type: "invention"
+    title: "樟木製成樟腦，從淡水出口"
+    start: "~1870-08"
+    place: "cn.tamsui-qing"
+    importance: 2
+    people: ["臺灣樟腦工人","淡水關商戶"]
+    evidence: ["record"]
+    kid: "工人把樟木加熱，收集冷卻後留下的樟腦，再運到港口出售。山邊伐木也影響原住民族的生活。"
+    detail: "同治年間淡水海關樟腦統計及官辦、民營爭議，以 1870 年度作截面、取年中稍後排位。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期","陳培桂《淡水廳志》"]
+    status: draft
+
+  - id: tw.1872-mackay-tamsui
+    type: "journey"
+    title: "馬偕從淡水往各地走訪"
+    start: "1872-03"
+    place: "cn.tamsui-qing"
+    importance: 1
+    topics: ["thought-arts"]
+    people: ["馬偕","地方教友"]
+    evidence: ["record"]
+    kid: "加拿大來的馬偕到淡水傳教，也替人看病、拔牙。他和本地同伴走到北部許多村莊。"
+    detail: "馬偕日記記 1872 年 3 月 9 日在淡水落腳；後續巡訪各有日期。"
+    routes:
+      - {polity: "cn.qing", kind: "journey", start: "1872-03", end: "1872-03", label: "從海上到淡水", path: [[121.23,25.195],"cn.taipei-km-qing","cn.tamsui-qing"]}
+    sources: ["馬偕日記、George Leslie Mackay《From Far Formosa》"]
+    status: draft
+
+  - id: tw.1874-eternal-golden-castle
+    type: "building"
+    title: "安平港旁興建億載金城"
+    start: "~1874-07"
+    place: "tw.yizai-fort"
+    importance: 2
+    people: ["沈葆楨","工程人員"]
+    evidence: ["archaeology"]
+    kid: "清廷為加強安平海防，在港邊築了新式炮臺，設計有厚土牆和壕溝。"
+    detail: "同治十三年籌建，光緒二年完工；取動工階段年中排位。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","國家文化資產網「億載金城」古蹟調查"]
+    status: draft
+
+  - id: tw.1875-xiyu-lighthouse-rebuild
+    type: "building"
+    title: "西嶼換成新式燈塔"
+    start: "~1875-07"
+    place: "tw.xiyu-lighthouse"
+    importance: 2
+    people: ["海關工務人員","燈塔守燈員"]
+    evidence: ["record"]
+    kid: "海關在西嶼改建燈塔，換上較容易被遠方船隻看見的燈。"
+    detail: "光緒元年現存西嶼燈塔新造，取安裝年份年中。"
+    sources: ["國家文化資產網「漁翁島燈塔」古蹟調查及海關報告","清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期"]
+    status: draft
+
+  - id: tw.1877-first-telegraph
+    type: "invention"
+    title: "第一條電報線通過南部"
+    start: "1877-11"
+    place: "cn.baodao-tainan-qing"
+    importance: 1
+    people: ["丁日昌","蘇汝灼","臺灣電報線施工人員"]
+    evidence: ["record"]
+    kid: "臺南、安平和打狗用電報線連起來。以前要派人送的消息，現在可以用電訊號送到另一站。"
+    detail: "光緒三年九月完工通訊，西曆十一月前後。規劃、動工、正式通報日期不同。"
+    sources: ["國立科學工藝博物館電信典藏、丁日昌電報建設記錄","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1879-hengchun-city
+    type: "building"
+    title: "恆春縣城完工"
+    start: "~1879-07"
+    place: "tw.hengchun-qing"
+    importance: 2
+    people: ["周有基","恆春縣築城工人"]
+    evidence: ["archaeology"]
+    kid: "工人用石頭和磚築起城牆，再修四座城門。城裡有官署，城外道路則通往附近村莊。"
+    detail: "光緒元年秋冬動工、五年完工，取 1879 年年中；城門與城牆實物可對照。"
+    sources: ["屠繼善《恆春縣志》","國家文化資產網「恆春古城」古蹟調查"]
+    status: draft
+
+  - id: tw.1882-oxford-college
+    type: "building"
+    title: "淡水的理學堂大書院"
+    start: "1882-07"
+    place: "tw.oxford-college"
+    importance: 2
+    people: ["馬偕","在地學生"]
+    evidence: ["record"]
+    kid: "馬偕在淡水辦學，學生在這裡讀書，學習宗教、地理和醫療等知識。"
+    detail: "光緒八年西曆七月落成啟用。校名常作牛津學堂，與現代大學制度不同。"
+    sources: ["馬偕日記、George Leslie Mackay《From Far Formosa》","國家文化資產網「理學堂大書院」古蹟調查"]
+    status: draft
+
+  - id: tw.1883-eluanbi-lighthouse
+    type: "building"
+    title: "鵝鑾鼻燈塔點亮"
+    start: "1883-04"
+    place: "tw.eluanbi"
+    importance: 2
+    people: ["清代海關工程人員","守燈員"]
+    evidence: ["record"]
+    kid: "臺灣最南端的海岸有礁石。鵝鑾鼻燈塔點亮後，夜裡通過的船可以用燈光辨認方向。"
+    detail: "光緒九年三月啟用，取西曆四月。部分資料以 1882 年為竣工年。"
+    sources: ["國家文化資產網「鵝鑾鼻燈塔」古蹟調查及海關報告","清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期"]
+    status: draft
+
+  - id: tw.1884-taipei-walls
+    type: "building"
+    title: "臺北府城築起城牆"
+    start: "~1884-07"
+    place: "cn.taipei-qing"
+    importance: 2
+    people: ["陳星聚","臺北府工匠"]
+    evidence: ["archaeology"]
+    kid: "臺北府蓋起城牆和城門，城內有官署，城外有艋舺和大稻埕兩個熱鬧的市街。"
+    detail: "光緒十年（1884）取年中代表城牆主要工程完成。不少資料按各項工程分 1882–84 年。"
+    sources: ["國家文化資產網「臺北府城—北門、東門、南門、小南門」古蹟調查","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1885-taiwan-church-news
+    type: "work"
+    title: "府城印出白話字報紙"
+    start: "1885-07"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    people: ["巴克禮","臺南印刷工人與教友"]
+    evidence: ["inscription"]
+    kid: "巴克禮等人在臺南用白話字印教會報。讀者可以用熟悉的口語，讀到教會和各地的消息。"
+    detail: "光緒十一年西曆七月《臺灣府城教會報》第一號創刊。白話字以羅馬字母拼寫臺灣閩南語。"
+    sources: ["《臺灣府城教會報》第 1 號（1885 年 7 月）、文化部世界記憶所藏巴克禮文物"]
+    status: draft
+
+  - id: tw.1886-hobe-fort
+    type: "building"
+    title: "淡水河口增建新砲臺"
+    start: "~1886-07"
+    place: "tw.hobe-fort"
+    importance: 3
+    people: ["劉銘傳","滬尾礮臺工人"]
+    evidence: ["archaeology"]
+    kid: "法軍撤走後，清廷在淡水河口增建防守工事。滬尾礮臺的位置可以看守進出河口的船。"
+    detail: "光緒十二年籌建、十五年前後完工，取動工年年中。"
+    sources: ["國家文化資產網「滬尾礮臺」古蹟調查","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1887-submarine-cables
+    type: "invention"
+    title: "電報線沉入海底"
+    start: "1887-10"
+    place: "cn.tamsui-qing"
+    importance: 2
+    people: ["劉銘傳","電纜施工人員"]
+    evidence: ["record"]
+    kid: "人們把包覆好的電纜沉到海底。淡水可以和福建發電報，安平也能和澎湖更快交換消息。"
+    detail: "光緒十三年西曆十月兩線完工，海纜各路施工、測通日不同。"
+    sources: ["國立科學工藝博物館電信典藏、丁日昌電報建設記錄","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1888-postal-service
+    type: "invention"
+    title: "在郵局寄信到別的城鎮"
+    start: "1888-02-21"
+    place: "cn.taipei-qing"
+    importance: 2
+    people: ["劉銘傳","郵務人員"]
+    evidence: ["record"]
+    kid: "劉銘傳設郵政機構，人們買郵票，把信交給郵差送往其他城鎮。"
+    detail: "光緒十四年正月三十日公布《臺灣郵政條款》，西曆二月二十一日。清初遞送官文的驛站制度早已存在。"
+    sources: ["《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》","《臺灣郵政條款》、郵政博物館《臺灣郵政史》"]
+    status: draft
+
+  - id: tw.1888-taipei-electric-light
+    type: "invention"
+    title: "臺北一些街道亮起電燈"
+    start: "~1888-07"
+    place: "cn.taipei-qing"
+    importance: 2
+    people: ["劉銘傳","臺北城電燈工人"]
+    evidence: ["record"]
+    kid: "臺北府城有些衙門和街道裝上電燈，晚上辦公和走路方便了一些。"
+    detail: "光緒十四年安設機器與電線，取該年年中。初期照明範圍、持續時間依記錄而異。"
+    sources: ["《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》","《劉壯肅公奏議》臺北機器局資料及《臺灣鐵道史》清代機器局紀錄"]
+    status: draft
+
+  - id: tw.1889-taichung-city-works
+    type: "building"
+    title: "臺灣府新城開始興建"
+    start: "~1889-09"
+    place: "tw.taichung-qing"
+    importance: 3
+    people: ["劉銘傳","築城工人"]
+    evidence: ["record"]
+    kid: "清廷在今天的臺中興建新城，原先想把省會設在這裡。工程還沒全部完成，後來省會定在臺北。"
+    detail: "臺中地方檔案記光緒十五年農曆八月動工，約在西曆九月。工程1892年停辦，臺灣府仍設於中部。"
+    sources: ["臺中市東區區公所「東區歲月・黑手記憶檔案展」","行政院公報《臺中縣（市）合併改制計畫》"]
+    status: draft
+
+  - id: tw.1891-taipei-keelung-railway
+    type: "building"
+    title: "火車往來臺北和基隆"
+    start: "1891-10"
+    place: "tw.shiqiu-tunnel"
+    importance: 1
+    people: ["劉銘傳","邵友濂","臺灣鐵路工人"]
+    evidence: ["archaeology"]
+    kid: "清廷在臺北和基隆間修鐵路，工人還在獅球嶺挖隧道。通車後，人和貨可以搭火車往來。"
+    detail: "光緒十七年秋，取西曆十月為通車月份；工程初始為 1887 年。"
+    sources: ["臺灣總督府鐵道部《臺灣鐵道史》上卷清國時代之鐵道","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1893-hsinchu-railway
+    type: "building"
+    title: "鐵路從臺北延伸到新竹"
+    start: "~1893-10"
+    place: "tw.hsinchu-qing"
+    importance: 2
+    people: ["邵友濂","臺灣鐵路工人"]
+    evidence: ["record"]
+    kid: "火車沿著臺北盆地和桃竹平原向南跑到新竹，運人，也運貨。"
+    detail: "光緒十九年延伸至新竹。工程完工、試車與載客日期不同，取西曆秋季排位。"
+    sources: ["臺灣總督府鐵道部《臺灣鐵道史》上卷清國時代之鐵道"]
+    status: draft

@@ -1,0 +1,1037 @@
+events:
+  - id: tw.1945-japan-announces-surrender
+    type: surrender
+    title: "日本宣布接受投降條件"
+    start: "1945-08-15"
+    place: cn.taipei-hall-roc
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+    kid: "日本天皇透過廣播宣布接受盟軍的投降條件。臺灣的居民聽到戰爭將結束的消息，政府機關的交接則在兩個月後開始。"
+    detail: "史料也稱這段轉折為「終戰」。日本於 9 月 2 日在東京灣正式簽署投降書。地圖以臺北代表臺灣接收消息的地區。"
+    sources: ["日本《終戰詔書》","國家檔案管理局〈臺灣接收工作〉"]
+    status: draft
+
+  - id: tw.1945-matsu-return
+    type: politics
+    title: "馬祖開始恢復地方行政"
+    start: "1945-09"
+    place: tw.beigan
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "戰時，日軍和受日方扶植的武裝控制馬祖幾座島。日本投降後，福建地方政府在南竿、北竿重新整理戶口和鄉村組織。"
+    detail: "北竿鄉志記 1945 年 9 月開始重整保甲，約 1946 年初完成。東引另有 1946 年初福建保安隊進駐記載，群島各處時間不同。"
+    sources: ["《北竿鄉志》政事篇〈北竿鄉公所〉","連江縣政府文化處〈日軍曾經駐紮馬祖〉","《東引鄉志》政事篇"]
+    status: draft
+
+  - id: tw.1945-general-order-one
+    type: surrender
+    title: "日本簽署投降書"
+    start: "1945-09-02"
+    place: tw.tokyo-bay
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.us"}
+    kid: "日本代表在東京灣簽署投降書。盟軍發出命令，指定各地日本部隊向誰投降，臺灣的日軍也在安排之內。"
+    detail: "盟軍命令指定臺灣等處日軍向蔣中正投降。簽字地在美國軍艦密蘇里號。"
+    sources: ["日本《降伏文書》","盟軍《一般命令第一號》","美國國家檔案館〈Surrender of Japan〉"]
+    status: draft
+
+  - id: tw.1945-kinmen-return
+    type: surrender
+    title: "中華民國接收金門"
+    start: "1945-10-03"
+    place: tw.kinmen-liuao
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "日本投降後，金門縣長葉維奏和部隊在金門登岸接收。隔天，軍方接受日軍投降，縣政府開始恢復運作。"
+    detail: "縣志記載 10 月 3 日在西園、浦邊一帶登岸，10 月 4 日日軍舉行投降儀式。金門按福建的受降與接收安排辦理。"
+    sources: ["金門縣文化局《清邊何德寺古厝修復及再利用計畫》","《金門縣志》大事記"]
+    status: draft
+
+  - id: tw.1945-taiwan-surrender
+    type: surrender
+    title: "臺北受降與中華民國接收臺灣"
+    start: "1945-10-25"
+    place: cn.taipei-hall-roc
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["陳儀"]}
+      - {polity: "cn.japan", leaders: ["安藤利吉"]}
+    kid: "第二次世界大戰結束後，日本代表在臺北向中華民國代表投降。中華民國政府開始接手臺灣和澎湖的行政工作。"
+    detail: "陳儀與安藤利吉在臺北公會堂辦理受降。官方紀念曾用「臺灣光復」，「終戰」常指戰爭結束。戰後條約與法律解讀另見舊金山和約與中日和約。"
+    sources: ["臺灣受降典禮《降書》及《第一號命令》","盟軍《一般命令第一號》","國家檔案管理局〈臺灣接收工作〉"]
+    status: draft
+
+  - id: tw.1945-county-city-reorg
+    type: politics
+    title: "臺灣改設縣市"
+    start: "1945-12"
+    place: tw.executive-office-1945
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "接收後，臺灣省行政長官公署重畫地方行政區，設八個縣和九個省轄市，讓新的縣市政府接手地方工作。"
+    detail: "12 月 6 日公布省轄市組織暫行規程，12 月 11 日公布縣政府組織規程。地方行政區的改變與本圖的地理格不同。"
+    sources: ["國家檔案管理局〈戰後初期的行政措施與政治事件〉","《臺灣省行政長官公署公報》"]
+    status: draft
+
+  - id: tw.1946-japanese-repatriation
+    type: migration
+    title: "在臺日籍居民陸續返日"
+    start: "1946-02-15"
+    place: cn.keelung-port-roc
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "戰後，許多住在臺灣的日本人搭船回日本。政府讓部分醫師、工程師等暫時留下，協助維持醫院、工廠和公共服務。"
+    detail: "此日為注意事項公告日。日籍平民、戰俘的遣返安排各異，另有徵用與留用措施。基隆港為遣返港口之一。"
+    sources: ["臺灣省行政長官公署〈臺灣省日僑遣送應行注意事項〉","國家檔案管理局〈日僑遣送與日俘遣返〉"]
+    status: draft
+
+  - id: tw.1946-provincial-consultative
+    type: founding
+    title: "臺灣省參議會選舉"
+    start: "1946-04-15"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "各地縣市參議員投票選出省參議員。省參議員可以在會議上提出地方的需要，也可以對省政府的工作提出質疑。"
+    detail: "4 月 15 日為間接選舉，5 月 1 日成立。省參議會是 1951 年成立臺灣省臨時省議會之前的諮詢民意機關。"
+    sources: ["國家檔案管理局〈臺灣省參議會與省政〉","《臺灣省參議會議事錄》"]
+    status: draft
+
+  - id: tw.1946-constitution-adopted
+    type: politics
+    title: "制憲國民大會通過憲法"
+    start: "1946-12-25"
+    place: tw.constitution-hall
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國民大會在南京通過《中華民國憲法》，寫下政府怎麼組成和人民有哪些權利。這部憲法在一年後開始施行。"
+    detail: "1946 年 12 月 25 日通過，1947 年 1 月 1 日公布，12 月 25 日施行。臺灣選出的代表參與制憲國民大會。"
+    sources: ["《制憲國民大會實錄》","總統府〈中華民國憲法〉"]
+    status: draft
+
+  - id: tw.1947-february-28
+    type: politics
+    title: "二二八事件"
+    start: "1947-02-27"
+    place: tw.tobacco-228
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臺北查緝私菸時，有人受傷、有人死亡。對物價和政府施政的不滿已累積一段時間，抗議很快傳到各地。政府派兵鎮壓，許多人傷亡、失蹤或被捕。"
+    detail: "2 月 27 日天馬茶房附近查緝引起衝突，2 月 28 日抗議擴大。各地發展不同。日後政府道歉、立法補償，並設和平紀念日與紀念館。"
+    sources: ["行政院《二二八事件研究報告》","國家檔案管理局〈戰後初期的行政措施與政治事件〉","二二八事件紀念基金會〈二二八事件大事紀〉"]
+    status: draft
+
+  - id: tw.1947-february-28-committee
+    type: politics
+    title: "二二八事件處理委員會成立"
+    start: "1947-03-02"
+    place: cn.taipei-hall-roc
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臺北的民意代表和地方人士成立處理委員會，希望停下衝突，也提出改進政府的要求。許多地方也成立了自己的委員會。"
+    detail: "3 月 2 日成立。各地處委會組成、主張與行動有差異，臺北處委會 3 月 7 日提出處理大綱。"
+    sources: ["二二八事件紀念基金會〈二二八事件大事紀〉","行政院《二二八事件研究報告》"]
+    status: draft
+
+  - id: tw.1947-kaohsiung-february-28
+    type: politics
+    title: "二二八事件中的高雄市政府"
+    start: "1947-03-06"
+    place: tw.kaohsiung-city-hall-old
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "高雄市民和學生參與抗議，也有人前往與軍方談判。3 月 6 日，軍隊進入市區，在當時的市政府等地開槍，造成傷亡。"
+    detail: "高雄市役所舊址在 1947 年為高雄市政府。地方鎮壓時間早於 3 月 8 日增援部隊抵達基隆。"
+    sources: ["行政院《二二八事件研究報告》高雄地區","高雄市立歷史博物館〈二二八・0306〉"]
+    status: draft
+
+  - id: tw.1947-march-deployment
+    type: politics
+    title: "增援部隊抵臺，鎮壓擴大"
+    start: "1947-03-08"
+    place: cn.keelung-port-roc
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "中央政府派來的部隊到達基隆，接著在臺北及各地出動。後來政府又在各地搜查和逮捕，許多家庭因此失去親人。"
+    detail: "3 月 8 日首批增援抵基隆。不同地區的用兵、清查與逮捕時序有差異。"
+    sources: ["行政院《二二八事件研究報告》","國家檔案管理局〈戰後初期的行政措施與政治事件〉"]
+    status: draft
+
+  - id: tw.1947-provincial-government
+    type: politics
+    title: "臺灣省政府成立"
+    start: "1947-05-16"
+    place: tw.executive-office-1945
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["魏道明"]}
+    kid: "二二八事件後，中央政府撤銷行政長官公署，改設臺灣省政府，由省政府主席和各部門接手行政。"
+    detail: "魏道明出任首任省政府主席。"
+    sources: ["國家檔案管理局〈從臺灣省行政長官公署到臺灣省政府的建立〉","《臺灣省政府組織規程》"]
+    status: draft
+
+  - id: tw.1948-temporary-provisions
+    type: politics
+    title: "動員戡亂時期臨時條款公布"
+    start: "1948-05-10"
+    place: tw.constitution-hall
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國共內戰打得激烈，政府公布臨時條款，讓總統可以在緊急情況下行使更多權力。後來這些規定也在臺灣長期使用。"
+    detail: "國民大會 4 月 18 日通過，國民政府 5 月 10 日公布。其後數次增修，1991 年廢止。"
+    sources: ["《國民政府公報》〈動員戡亂時期臨時條款〉","國家檔案管理局〈戒嚴體制的建立〉"]
+    status: draft
+
+  - id: tw.1949-rent-reduction
+    type: politics
+    title: "推行三七五減租"
+    start: "1949-04"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["陳誠"]}
+    kid: "向地主租田的農家，原本要把一大部分收成交作租金。政府規定地租上限是主要作物收穫量的三成七五，讓農家能多留一些收成。"
+    detail: "1949 年春實施減租，1951 年公布《耕地三七五減租條例》。以 1949 年 4 月政策推行起點入軸。"
+    sources: ["臺灣省政府〈臺灣省私有耕地租用辦法〉","國家檔案管理局〈土地改革〉","《耕地三七五減租條例》"]
+    status: draft
+
+  - id: tw.1949-april-six
+    type: politics
+    title: "四六事件"
+    start: "1949-04-06"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "學生因為警民衝突而抗議。軍警在 4 月 6 日進入臺大和省立師範學院的宿舍，逮捕學生，校園裡的政治活動也受到限制。"
+    detail: "省立師範學院今國立臺灣師範大學。事件發生在 1949 年全臺戒嚴生效前。地點標記代表臺北兩校所在城市。"
+    sources: ["國家人權博物館〈四六事件〉","國家檔案管理局〈白色恐怖時期政治案件〉"]
+    status: draft
+
+  - id: tw.1949-martial-law
+    type: politics
+    title: "臺灣實施戒嚴"
+    start: "1949-05-20"
+    end: "1987-07-15"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["陳誠"]}
+    kid: "國共內戰期間，政府在臺灣實施戒嚴。集會和出版受到限制，一些平民的案件也由軍事法庭審理。這些規定影響生活將近四十年。"
+    detail: "5 月 19 日發布，5 月 20 日生效，1987 年 7 月 15 日解除。令的範圍是當時的臺灣省，含澎湖。金門、馬祖的戒嚴另有時序。"
+    sources: ["《臺灣省警備總司令部戒嚴令》","國家檔案管理局〈戒嚴體制的建立〉","1987 年 7 月 14 日總統解嚴令"]
+    status: draft
+
+  - id: tw.1949-new-taiwan-dollar
+    type: politics
+    title: "新臺幣發行"
+    start: "1949-06-15"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "物價漲得很快，政府發行新臺幣，四萬元舊臺幣換一元新臺幣。換幣是穩定物價的一項措施。"
+    detail: "另有財政緊縮、供應調整等措施，幣值穩定與多種條件有關。"
+    sources: ["《新臺幣發行辦法》","國家檔案管理局〈民國34年至70年臺灣經濟發展〉","中央銀行〈新臺幣之發行與流通〉"]
+    status: draft
+
+  - id: tw.1949-punishment-of-rebellion
+    type: politics
+    title: "《懲治叛亂條例》公布"
+    start: "1949-06-21"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "內戰期間，政府訂出處罰叛亂的法律。之後許多人因被指涉入政治組織或發表言論而遭逮捕、受審，有人被長期監禁或判處死刑。"
+    detail: "條例數度修訂，並與刑法及檢肅匪諜法規等並用。1991 年廢止。"
+    sources: ["《總統府公報》〈懲治叛亂條例〉","國家檔案管理局〈戒嚴體制的建立〉","國家人權博物館白色恐怖歷史資料"]
+    status: draft
+
+  - id: tw.1949-matsu-garrison
+    type: politics
+    title: "國軍在馬祖調整駐防"
+    start: "1949-09"
+    place: tw.matsu
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國共內戰擴及福建沿海，國軍和海上保安部隊在馬祖駐守。漁村附近開始增設防禦據點，居民的生活也受到軍事管制影響。"
+    detail: "各島駐防時點不同，南竿與北竿用 9 月接防表示。1956 年金馬才正式實施戰地政務實驗。"
+    sources: ["《北竿鄉志》政事篇","連江縣政府〈馬祖戰地文化景觀〉","《莒光鄉志》〈莒光鄉行政沿革〉"]
+    status: draft
+
+  - id: tw.1949-prc-established
+    type: founding
+    title: "中華人民共和國成立"
+    start: "1949-10-01"
+    place: cn.tiananmen-roc
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "國共內戰接近尾聲時，毛澤東在北京宣布成立中華人民共和國。中國大部分地區由新政府控制，沿海一些地方還在交戰。"
+    detail: "中華人民共和國成立日也是本圖勢力名稱切換日。金門、馬祖及臺澎在兩岸分治中由中華民國管治。"
+    sources: ["《中華人民共和國中央人民政府公告》","郭廷以《中華民國史事日誌》1949 年 10 月"]
+    status: draft
+
+  - id: tw.1949-guningtou
+    type: battle
+    title: "古寧頭戰役"
+    start: "1949-10-25"
+    end: "1949-10-27"
+    place: cn.guningtou-roc
+    importance: 1
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    winner: cn.roc
+    kid: "解放軍搭船登上金門北岸。國軍反擊，雙方交戰數日後，國軍守住金門。島上的居民也受到戰事波及。"
+    detail: "10 月 25 日凌晨，解放軍在金門西北多處登陸。路線示意渡海和登陸方向。"
+    routes:
+      - {polity: "cn.ccp", kind: "naval", path: [[118.35,24.56],[118.34,24.51],"cn.guningtou-roc"], label: "渡海登陸"}
+      - {polity: "cn.roc", kind: "march", path: [[118.34,24.44],[118.32,24.46],"cn.guningtou-roc"], label: "島上反擊"}
+    sources: ["國史館《金門古寧頭、舟山登步島之戰史料初輯》","國家檔案管理局〈金門古寧頭戰役〉","國家檔案《保衛金門之役戰鬥詳報》"]
+    status: draft
+
+  - id: tw.1949-central-government-relocation
+    type: migration
+    title: "中華民國中央政府遷臺"
+    start: "1949-12-07"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["閻錫山"]}
+    kid: "國共內戰後期，中華民國中央政府決定移到臺北辦公。政府人員、軍人和眷屬先後來到臺灣，不少家庭在這裡重新安家。"
+    detail: "12 月 7 日行政院決議，國家檔案教案以 12 月 9 日記政府遷臺。中央機關和民眾遷移延續一段時間。"
+    routes:
+      - {polity: "cn.roc", kind: "migration", path: [[119.35,25.34],"cn.songshan-air-roc"], label: "飛抵臺北"}
+    sources: ["國史館《事略稿本》1949 年 12 月 7 日","國家檔案〈中央政府遷臺〉","國家檔案管理局〈民國38年以後臺灣政治發展〉"]
+    status: draft
+
+  - id: tw.1950-chiang-resumes
+    type: succession
+    title: "蔣中正恢復總統職務"
+    start: "1950-03-01"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正"]}
+    kid: "中央政府遷到臺北後，先前宣布引退的蔣中正恢復行使總統職務。當時代行總統職務的李宗仁已在美國。"
+    detail: "史料常用「復行視事」。蔣中正 1949 年 1 月引退，由副總統李宗仁代行職權。"
+    sources: ["總統府〈行憲後歷任總統與副總統〉","國史館《蔣中正總統文物》1950 年 3 月","國家檔案管理局〈民國38年以後臺灣政治發展〉"]
+    status: draft
+
+  - id: tw.1950-seventh-fleet
+    type: alliance
+    title: "韓戰爆發後美國派艦隊到臺海"
+    start: "1950-06-27"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.us", leaders: ["杜魯門"]}
+      - {polity: "cn.roc"}
+    kid: "韓戰爆發後，美國總統杜魯門命令第七艦隊到臺灣海峽，阻止對臺灣的攻擊，也要求臺灣的部隊停止對中國沿海的攻擊。"
+    detail: "命令由杜魯門於 6 月 27 日在華盛頓發布。朝鮮半島戰事於 6 月 25 日爆發。地圖定位在受協防安排影響的臺北。"
+    sources: ["杜魯門〈1950 年 6 月 27 日韓戰聲明〉","美國國務院《FRUS》1950 年第七卷","國家檔案管理局〈民國38年以後臺灣政治發展〉"]
+    status: draft
+
+  - id: tw.1950-dadan-battle
+    type: battle
+    title: "大二膽戰役"
+    start: "1950-07-26"
+    end: "1950-07-27"
+    place: tw.dadan
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    winner: cn.roc
+    kid: "解放軍從廈門附近渡海，登上金門外海的大膽島。守軍抵抗，戰後大膽、二膽仍由中華民國控制。"
+    detail: "二膽與大膽同在金門地理格，主要登陸作戰在大膽島。"
+    routes:
+      - {polity: "cn.ccp", kind: "naval", path: ["cn.xiamen-qing",[118.14,24.42],"tw.dadan"], label: "渡海登陸"}
+    sources: ["國防部《大二膽戰役戰鬥詳報》","金門縣政府〈大二膽戰役〉","《金門縣志》兵事志"]
+    status: draft
+
+  - id: tw.1950-local-elections
+    type: politics
+    title: "臺灣各縣市陸續選出地方首長"
+    start: "1950-10"
+    end: "1951-07"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "政府推行地方自治，各地陸續舉行縣市長選舉。居民可以投票選出管理地方事務的人。"
+    detail: "第一屆縣市長選舉分期舉辦。時間自 1950 年 10 月至 1951 年 7 月，地方首長與民意代表選舉安排不一。"
+    sources: ["《臺灣省各縣市實施地方自治綱要》","國家檔案管理局〈選舉與地方自治〉","中央選舉委員會選舉資料"]
+    status: draft
+
+  - id: tw.1950-matsu-administration
+    type: founding
+    title: "馬祖行政公署成立"
+    start: "1950-12-15"
+    place: tw.matsu
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "馬祖行政公署在南竿開始辦事。當時管轄的地方包含幾座後來撤守的島，各區多以島嶼分設。"
+    detail: "公署分八區。1953 年改制為閩東北行署後，再由縣政機關分掌各島。"
+    sources: ["《北竿鄉志》政事篇","連江縣政府《續修連江縣志》地理志"]
+    status: draft
+
+  - id: tw.1951-green-island-prison
+    type: politics
+    title: "政治受難者被送到綠島"
+    start: "1951-05"
+    place: tw.green-island-new-life
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "戒嚴期間，一批政治案件的受刑人被送往綠島，受到監管，也被安排勞動和上課。今天，人們可以在島上參觀當時留下的場所。"
+    detail: "1951 年 5 月起，政治犯分批抵達綠島新生訓導處。島上後來另有國防部綠島感訓監獄，俗稱「綠洲山莊」。"
+    sources: ["國家人權博物館〈白色恐怖綠島紀念園區〉","《臺灣省保安司令部新生訓導處》相關檔案"]
+    status: draft
+
+  - id: tw.1951-public-land-transfer
+    type: politics
+    title: "政府推動公地放領"
+    start: "1951-05-30"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "政府把部分公有農地分期賣給租種的農民，讓他們有機會成為自己的田主。這是戰後土地改革的一步。"
+    detail: "早期曾有分期措施。此處以 1951 年 5 月 30 日立法院通過放領公有耕地、扶植自耕農的實施辦法為起點。"
+    sources: ["國家檔案管理局〈公地放領政策〉","《臺灣省放領公有耕地扶植自耕農實施辦法》"]
+    status: draft
+
+  - id: tw.1951-san-francisco-treaty
+    type: alliance
+    title: "舊金山和約簽署"
+    start: "1951-09-08"
+    place: tw.san-francisco
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.us"}
+    kid: "日本和多個曾經交戰的國家簽了和約，同意放棄對臺灣和澎湖的權利。和約沒有寫明由誰取得這些權利。"
+    detail: "1951 年 9 月 8 日簽署，1952 年 4 月 28 日生效。中華民國與中華人民共和國均未簽署。條約法律意義的不同解釋見報告。"
+    sources: ["《舊金山和約》第 2 條（b）款及簽署頁","國家檔案管理局〈舊金山和約〉"]
+    status: draft
+
+  - id: tw.1952-treaty-of-taipei
+    type: alliance
+    title: "中華民國與日本簽署中日和約"
+    start: "1952-04-28"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "中華民國和日本在臺北簽訂和約，結束雙方的戰爭狀態。兩國也在和約裡處理戰後的財產與其他問題。"
+    detail: "和約於 8 月 5 日生效。第 2 條承認日本已依舊金山和約放棄臺灣、澎湖等地權利。"
+    sources: ["《中華民國與日本國間和平條約》第 1、2 條","外交部條約協定查詢","國家檔案管理局〈臺灣國際地位的確立〉"]
+    status: draft
+
+  - id: tw.1952-luku-incident
+    type: politics
+    title: "鹿窟事件"
+    start: "1952-12-29"
+    place: tw.luku
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "軍警在鹿窟一帶搜查地下組織，逮捕了許多居民。軍事法庭判了一些人死刑或徒刑，政府日後為部分受難者平反。"
+    detail: "中共在臺地下組織曾在此活動。安全機關的指控、住民的經歷及日後的平反，應按個案檔案區分。"
+    sources: ["國家人權博物館〈鹿窟事件〉","《臺灣省保安司令部判決》鹿窟案相關檔案","國家檔案管理局〈戒嚴體制下的白色恐怖〉"]
+    status: draft
+
+  - id: tw.1953-land-to-the-tiller
+    type: politics
+    title: "公布耕者有其田條例"
+    start: "1953-01-26"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["陳誠"]}
+    kid: "政府收購地主出租的一部分土地，再賣給原本租種的農民。農民分期付地價，地主則領到土地債券和公營企業股票。"
+    detail: "此次改革以超過保留限額的出租耕地為主。農家成為自耕農的情形、地主得到的補償及後續結果各異。"
+    sources: ["《實施耕者有其田條例》","國家檔案管理局〈民國34年至70年臺灣經濟發展〉土地改革"]
+    status: draft
+
+  - id: tw.1954-kao-yisheng
+    type: politics
+    title: "高一生、湯守仁等鄒族人受難"
+    start: "1954-04-17"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "戒嚴期間，鄒族的高一生、湯守仁等人被軍事法庭判有罪，失去了生命。多年以後，這些判決獲得平反。"
+    detail: "相關案件牽涉地方自治構想、政治接觸和情治指控，檢視時應分辨不同史料。政府當時以叛亂罪判處死刑，在臺北馬場町執行。"
+    sources: ["國家人權博物館白色恐怖受難者〈高一生〉〈湯守仁〉","促進轉型正義委員會撤銷有罪判決公告"]
+    status: draft
+
+  - id: tw.1954-mutual-defense-treaty
+    type: alliance
+    title: "簽署《中美共同防禦條約》"
+    start: "1954-12-02"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["葉公超"]}
+      - {polity: "cn.us", leaders: ["杜勒斯"]}
+    kid: "臺海局勢緊張，中華民國和美國簽訂防禦條約。臺灣和澎湖遭到武裝攻擊時，雙方會依約處理共同的危險。"
+    detail: "1954 年在華盛頓簽署，1955 年 3 月 3 日生效。第 6 條列舉臺灣、澎湖。地圖標記在臺北的中華民國政府所在城市。"
+    sources: ["《中美共同防禦條約》第 5、6 條","美國國務院《FRUS》1952–1954 年第十四卷","國家檔案管理局〈外交關係（國際關係）〉"]
+    status: draft
+
+  - id: tw.1955-yijiangshan
+    type: battle
+    title: "一江山島戰役"
+    start: "1955-01-18"
+    place: tw.yijiangshan
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    winner: cn.ccp
+    kid: "解放軍在浙江外海進攻一江山島，取得島上的控制。附近大陳群島的軍民不久後撤離到臺灣。"
+    detail: "一江山島在臺灣共用地理單元之外，事件標記使用實地座標。"
+    routes:
+      - {polity: "cn.ccp", kind: "naval", path: [[121.76,28.72],[121.8,28.65],"tw.yijiangshan"], label: "登陸方向"}
+    sources: ["國家檔案管理局〈一江山戰役與大陳撤退〉","國史館《一江山戰役與大陳撤退》相關史料"]
+    status: draft
+
+  - id: tw.1955-dachen-evacuation
+    type: migration
+    title: "大陳軍民撤至臺灣"
+    start: "1955-02"
+    place: tw.dachen
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+    kid: "一江山島失守後，中華民國政府決定撤離大陳等島。美國艦隊協助運送，許多居民在臺灣各地的大陳新村安家。"
+    detail: "主要撤運在 1955 年 2 月，行動涵蓋大陳及附近島嶼。路線取臺灣接運港之一作示意。"
+    routes:
+      - {polity: "cn.roc", kind: "retreat", path: ["tw.dachen",[121.81,26.2],"cn.keelung-port-roc"], label: "軍民撤離"}
+    sources: ["國家檔案管理局〈一江山戰役與大陳撤退〉","美國國務院《FRUS》1955–1957 年第二卷臺海危機"]
+    status: draft
+
+  - id: tw.1956-kinmen-matsu-military-administration
+    type: politics
+    title: "金門、馬祖實施戰地政務"
+    start: "1956-07-16"
+    place: tw.matsu
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "金門和馬祖靠近軍事前線，政府讓軍方統籌許多地方事務。人員出入、漁船作業和夜間活動都受到管理。"
+    detail: "金馬各成立戰地政務委員會。1956 年 7 月 16 日為馬祖委員會成立日，兩地具體措施不盡相同。"
+    sources: ["《金門馬祖地區戰地政務實驗辦法》","連江縣政府〈馬祖戰地文化景觀〉","金門縣文化局《補給與供應》"]
+    status: draft
+
+  - id: tw.1957-provincial-office-relocation
+    type: migration
+    title: "臺灣省政府移往中興新村"
+    start: "1957-06"
+    place: tw.zhongxing-new-village
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臺灣省政府把主要辦公室從臺北搬到南投的中興新村。附近也蓋了宿舍，讓搬來辦公的人和家人住下來。"
+    detail: "省府機關分批遷入。以 1957 年 6 月省政府開始在中興新村辦公的月份入軸。"
+    sources: ["國史館臺灣文獻館〈中興新村的規劃與建設〉","國家檔案《臺灣省政府遷建中部》"]
+    status: draft
+
+  - id: tw.1958-second-strait-crisis
+    type: battle
+    title: "八二三砲戰"
+    start: "1958-08-23"
+    end: "1958-10-06"
+    place: cn.liaoluo-qing
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", team: 1}
+      - {polity: "cn.roc", team: 2}
+      - {polity: "cn.us", team: 2}
+    kid: "解放軍砲擊金門，海上運補也受到阻礙。中華民國軍隊守住金門，美軍協助護送補給船。密集砲擊過後，零星砲擊仍持續多年。"
+    detail: "8 月 23 日開砲，10 月 6 日對岸公告暫停砲擊一週，後續仍有砲擊。路線示意海上運補方向。"
+    routes:
+      - {polity: "cn.roc", kind: "naval", path: ["cn.penghu-ming",[119.4,23.77],[118.65,24.14],"cn.liaoluo-qing"], start: "1958-09", end: "1958-09", label: "運補金門"}
+    sources: ["國家檔案管理局〈八二三砲戰〉","國防部《金門八二三砲戰戰鬥詳報》","美國國務院《FRUS》1958–1960 年第十九卷"]
+    status: draft
+
+  - id: tw.1960-gaodeng-shelling
+    type: battle
+    title: "高登島遭砲擊"
+    start: "1960-02-06"
+    place: tw.gaodeng
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "解放軍從福建沿岸向馬祖的高登島開砲。島上的守軍繼續駐守。八二三砲戰之後，馬祖附近仍有砲擊和對峙。"
+    detail: "日期依次日報紙回述。路線僅示意福建沿岸與高登的位置關係。"
+    routes:
+      - {polity: "cn.ccp", kind: "raid", path: [[119.94,26.35],"tw.gaodeng"], label: "砲擊方向"}
+    sources: ["《馬祖日報》1960 年 2 月 7 日報導（連江縣政府文化處典藏）","連江縣政府〈馬祖戰地文化景觀〉"]
+    status: draft
+
+  - id: tw.1960-lei-chen
+    type: politics
+    title: "《自由中國》雷震案"
+    start: "1960-09-04"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "雷震在《自由中國》雜誌談民主，也和其他人準備組新政黨。政府逮捕他並由軍事法庭判刑，雜誌隨後停刊。"
+    detail: "雷震案涉及政府對反對運動的壓制，軍法指控及日後撤銷的紀錄可分別查證。"
+    sources: ["國家人權博物館〈雷震〉","國家檔案管理局〈戒嚴體制下的白色恐怖〉","《自由中國》館藏"]
+    status: draft
+
+  - id: tw.1969-first-supplementary-election
+    type: politics
+    title: "首次中央民意代表增補選"
+    start: "1969-12-20"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "遷臺後，許多原先選出的中央民意代表一直留任。政府讓選民投票補選或增選一部分席次，國會開始有新的民意代表加入。"
+    detail: "1969 年為首度增補選；1972 年起有定期增額選舉制度。原有席次仍有不少留任。"
+    sources: ["中央選舉委員會選舉資料","國家檔案管理局〈選舉與地方自治〉","《動員戡亂時期自由地區中央公職人員增補選辦法》"]
+    status: draft
+
+  - id: tw.1971-un-seat
+    type: politics
+    title: "中華民國退出聯合國"
+    start: "1971-10-25"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp"}
+    kid: "聯合國大會表決，由中華人民共和國代表中國。中華民國代表團在表決前宣布退出，之後失去在聯合國的席次。"
+    detail: "大會表決在美國紐約舉行。決議處理中國在聯合國的代表權，地圖標記在臺北的中華民國政府所在城市。決議的不同解讀列於報告。"
+    sources: ["聯合國大會第 2758 號決議 A/RES/2758(XXVI)","聯合國大會 A/PV.1976 會議紀錄","國家檔案管理局〈外交關係（國際關係）〉"]
+    status: draft
+
+  - id: tw.1972-japan-roc-diplomatic-change
+    type: alliance
+    title: "日本與中華民國斷交"
+    start: "1972-09-29"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+      - {polity: "cn.ccp"}
+    kid: "日本和中華人民共和國建立外交關係，中華民國與日本的正式外交關係結束。後來雙方以另外設立的辦事機構維持往來。"
+    detail: "以臺北標示受到斷交影響的一地。聯合聲明於北京公布。"
+    sources: ["《日本國政府與中華人民共和國政府聯合聲明》","國家檔案管理局〈外交關係（國際關係）〉","日本台灣交流協會沿革"]
+    status: draft
+
+  - id: tw.1975-yen-succeeds
+    type: succession
+    title: "嚴家淦接任總統"
+    start: "1975-04-06"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["嚴家淦"]}
+    kid: "蔣中正於 4 月 5 日病逝。依照憲法規定，原任副總統的嚴家淦在隔天接任總統。"
+    detail: "嚴家淦繼任至第 5 任任期屆滿。"
+    sources: ["總統府〈第 5 任嚴總統家淦先生〉","《中華民國憲法》第 49 條"]
+    status: draft
+
+  - id: tw.1977-zhongli-incident
+    type: politics
+    title: "中壢事件"
+    start: "1977-11-19"
+    place: tw.zhongli
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "地方選舉當天，中壢有選民懷疑工作人員動了選票。人群到警察分局前抗議，衝突擴大，造成傷亡。"
+    detail: "投票爭議與後續警民衝突分開敘述。許信良在該次選舉當選桃園縣長。"
+    sources: ["國史館《中壢事件》相關檔案","國家檔案管理局〈民主運動與憲政改革〉","桃園市政府〈中壢事件〉"]
+    status: draft
+
+  - id: tw.1978-chiang-chingkuo
+    type: succession
+    title: "蔣經國就任總統"
+    start: "1978-05-20"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣經國"]}
+    kid: "國民大會選出蔣經國為總統、謝東閔為副總統。他們在 5 月 20 日宣誓就職。"
+    detail: "當時總統、副總統由國民大會選出，1996 年開始由選民直接選舉。"
+    sources: ["總統府〈第 6、7 任蔣總統經國先生〉","第六任總統副總統選舉紀錄"]
+    status: draft
+
+  - id: tw.1979-us-roc-diplomatic-change
+    type: alliance
+    title: "臺美正式外交關係結束"
+    start: "1979-01-01"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+      - {polity: "cn.ccp"}
+    kid: "美國和中華人民共和國建交，與中華民國的正式外交關係結束。後來，臺灣與美國透過雙方設立的辦事機構繼續往來。"
+    detail: "美國於 1978 年 12 月宣布，1979 年 1 月 1 日生效。《中美共同防禦條約》於 1980 年 1 月 1 日終止。"
+    sources: ["《美國與中華人民共和國建交公報》","國家檔案管理局〈與美國斷交〉","美國《臺灣關係法》"]
+    status: draft
+
+  - id: tw.1979-taiwan-relations-act
+    type: alliance
+    title: "美國制定《臺灣關係法》"
+    start: "1979-04-10"
+    place: tw.washington-dc
+    importance: 2
+    sides:
+      - {polity: "cn.us", leaders: ["卡特"]}
+      - {polity: "cn.roc"}
+    kid: "臺美斷交後，美國制定法律，讓雙方仍能處理經貿和民間往來，也寫下美國對提供臺灣自衛物資的規定。"
+    detail: "4 月 10 日簽署成法，適用自 1 月 1 日起。屬美國國內法。"
+    sources: ["美國《臺灣關係法》Public Law 96-8","國家檔案管理局〈外交關係（國際關係）〉"]
+    status: draft
+
+  - id: tw.1979-kaohsiung-incident
+    type: politics
+    title: "美麗島事件"
+    start: "1979-12-10"
+    place: tw.kaohsiung-incident
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "《美麗島》雜誌社在高雄辦人權日集會。參與者和軍警發生衝突，政府之後逮捕多人、交付審判，引起社會關注。"
+    detail: "也稱「高雄事件」。翌年分別由軍法和司法機關審判。辯護人和受審者中，多人日後投入民主政治。"
+    sources: ["國家人權博物館〈美麗島事件〉","國家檔案《美麗島事件相關檔案》","國家檔案管理局〈民主運動與憲政改革〉"]
+    status: draft
+
+  - id: tw.1980-lin-family-case
+    type: politics
+    title: "林宅血案"
+    start: "1980-02-28"
+    place: tw.lin-family-home
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "美麗島事件後，林義雄仍被關押。他的母親和兩個女兒在家中遇害，另一個女兒受傷。調查至今仍有未解的問題。"
+    detail: "調查機關檢視當時監控與辦案疑點。案情與涉案人身分仍有未確認之處。"
+    sources: ["監察院〈林宅血案、陳文成案專案調查報告〉","國家人權博物館相關政治事件資料"]
+    status: draft
+
+  - id: tw.1981-chen-wen-chen
+    type: death
+    title: "陳文成事件"
+    start: "1981-07-03"
+    place: tw.ntu
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "在美國教書的陳文成回臺探親，被警備總部約談。隔天，他被發現死在臺大校園內。調查機關後來重新檢查當年的資料。"
+    detail: "逝世經過有待釐清。以發現日期入軸，約談在前一日。"
+    sources: ["監察院〈林宅血案、陳文成案專案調查報告〉","國家人權博物館〈陳文成事件〉"]
+    status: draft
+
+  - id: tw.1986-dpp-founded
+    type: founding
+    title: "民主進步黨成立"
+    start: "1986-09-28"
+    place: tw.grand-hotel
+    importance: 2
+    kid: "還在戒嚴時，一群黨外人士聚在臺北，宣布成立民主進步黨。後來新政黨陸續成立，選民有了更多提名人選可以選擇。"
+    detail: "在圓山大飯店舉行的黨外選舉後援會議中決議組黨。"
+    sources: ["國家檔案管理局〈民主運動與憲政改革〉","民主進步黨〈創黨歷程〉"]
+    status: draft
+
+  - id: tw.1987-taiwan-lifts-martial-law
+    type: politics
+    title: "臺灣解除戒嚴"
+    start: "1987-07-15"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣經國"]}
+    kid: "實施三十八年的臺灣戒嚴令結束。人民辦活動、組政黨和出版報紙的空間逐步擴大，其他相關限制也陸續調整。"
+    detail: "7 月 14 日發布，15 日零時生效。《動員戡亂時期國家安全法》等規定仍適用，報禁另於 1988 年放寬。"
+    sources: ["1987 年 7 月 14 日總統解嚴令","國家檔案管理局〈戒嚴令〉","總統府〈戒嚴58周年感言〉"]
+    status: draft
+
+  - id: tw.1987-family-visits
+    type: politics
+    title: "開放赴中國大陸探親"
+    start: "1987-11-02"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "兩岸分隔多年後，政府開放符合條件的民眾登記，到中國大陸探望親人。許多家庭隔了幾十年才又見面。"
+    detail: "10 月宣布政策，11 月 2 日紅十字會開始受理登記。早期多經香港等地轉往，兩岸直接通航晚於本稿。"
+    sources: ["國家檔案管理局〈兩岸關係〉","《臺灣地區民眾赴大陸探親辦法》相關檔案"]
+    status: draft
+
+  - id: tw.1988-newspaper-restrictions-lifted
+    type: politics
+    title: "報紙登記與版張限制放寬"
+    start: "1988-01-01"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "政府開始接受新報紙登記，也放寬報紙的頁數限制。讀者逐漸可以從更多報紙讀到新聞和不同意見。"
+    detail: "「解除報禁」指開放新報登記及放寬版張等限制，戒嚴期間的出版管制另見相關事件。"
+    sources: ["國家檔案管理局〈解除報禁〉","行政院新聞局開放報禁相關文書"]
+    status: draft
+
+  - id: tw.1988-lee-succeeds
+    type: succession
+    title: "李登輝接任總統"
+    start: "1988-01-13"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["李登輝"]}
+    kid: "蔣經國病逝後，副總統李登輝依憲法接任總統。此後，政府和社會陸續討論國會改選與總統直選。"
+    detail: "接任第 7 任總統。1990 年經國民大會選出為第 8 任總統。"
+    sources: ["總統府〈第 7 至 9 任李總統登輝先生〉","《中華民國憲法》第 49 條"]
+    status: draft
+
+  - id: tw.1990-wild-lily
+    type: politics
+    title: "野百合學運"
+    start: "1990-03-16"
+    end: "1990-03-22"
+    place: tw.liberty-square
+    importance: 2
+    kid: "學生聚在中正紀念堂廣場，要求改選國會、廢除臨時條款。總統與學生代表會面，後來政府召開國是會議商討改革。"
+    detail: "地點當時為中正紀念堂廣場，今自由廣場。學運訴求另包括召開國是會議及提出政治改革時間表。"
+    sources: ["國家檔案管理局〈民主運動與憲政改革〉","國立臺灣大學野百合學運史料","國史館《李登輝總統文物》"]
+    status: draft
+
+  - id: tw.1990-kinmen-agreement
+    type: alliance
+    title: "兩岸紅十字組織簽署金門協議"
+    start: "1990-09-12"
+    place: cn.jinmen-qing
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp"}
+    kid: "兩岸的紅十字組織在金門商量如何把偷渡者和嫌疑人送回原居地，約定交接的方式和安全原則。"
+    detail: "協議先於海基會、海協會制度化協商，由紅十字組織辦理。"
+    sources: ["《金門協議》","大陸委員會兩岸交流大事紀","中華民國紅十字會會史"]
+    status: draft
+
+  - id: tw.1991-temporary-provisions-ended
+    type: politics
+    title: "終止動員戡亂時期"
+    start: "1991-05-01"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["李登輝"]}
+    kid: "政府宣布結束動員戡亂時期，廢止曾讓總統擁有額外緊急權力的臨時條款，並公布第一批憲法增修條文。"
+    detail: "4 月 30 日總統令宣告自 5 月 1 日終止，國民大會已議決廢止臨時條款。"
+    sources: ["《總統府公報》終止動員戡亂時期令及憲法增修條文","國家檔案管理局〈民主運動與憲政改革〉"]
+    status: draft
+
+  - id: tw.1991-independent-taiwan-association
+    type: politics
+    title: "獨立臺灣會案與抗議"
+    start: "1991-05-09"
+    place: tw.taipei
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "調查人員到清華大學逮捕學生，也逮捕其他與獨立臺灣會有關的人。學生和民間團體抗議，要求政府保障言論自由。"
+    detail: "逮捕發生在新竹等地，臺北為後續抗議的地點之一。5 月 22 日公布廢止《懲治叛亂條例》，刑法第 100 條則於翌年修正。"
+    sources: ["國家檔案管理局〈戒嚴體制的建立〉","國家人權博物館〈獨立臺灣會案〉"]
+    status: draft
+
+  - id: tw.1991-full-parliament-elections
+    type: politics
+    title: "國會全面改選"
+    start: "1991-12-21"
+    end: "1992-12-19"
+    place: tw.legislative-yuan
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "第一屆資深中央民意代表陸續退職。選民先選出新的國民大會代表，隔年再選出新一屆立法委員，讓國會有了定期改選。"
+    detail: "第二屆國大代表於 1991 年 12 月 21 日選出，資深代表在年底前退職。立委於 1992 年 12 月 19 日全面改選。監察院改為由總統提名、國大同意任命，並非在此次由全民改選。"
+    sources: ["司法院釋字第 261 號","中央選舉委員會第二屆國民大會代表、立法委員選舉紀錄","國家檔案管理局〈民主運動與憲政改革〉"]
+    status: draft
+
+  - id: tw.1992-criminal-code-100
+    type: politics
+    title: "刑法第 100 條修正公布"
+    start: "1992-05-16"
+    place: tw.legislative-yuan
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "民間團體要求保障發表政治意見的自由。修法後，適用這條內亂罪需要有強暴或脅迫的行為，發表意見本身可受到更多保障。"
+    detail: "保留法條「強暴或脅迫」用語。1991 年的廢除《懲治叛亂條例》和這次修法分屬不同程序。"
+    sources: ["《總統府公報》中華民國刑法第 100 條修正案","國家檔案管理局〈白色恐怖時期政治案件〉"]
+    status: draft
+
+  - id: tw.1992-kinmen-matsu-end-military-rule
+    type: politics
+    title: "金門、馬祖結束戰地政務"
+    start: "1992-11-07"
+    place: tw.matsu
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "金門和馬祖結束戰地政務，戰時的管制陸續調整。這兩地的行政事務逐步回到一般地方政府，居民也逐漸恢復日常出入與往來。"
+    detail: "1992 年 11 月 7 日起終止戰地政務並停止臨時戒嚴。不同資料會按命令發布或生效日期記載。"
+    sources: ["連江縣政府〈馬祖戰地文化景觀〉","國防部金馬終止戰地政務相關命令","金門縣議會議會沿革"]
+    status: draft
+
+  - id: tw.1993-koo-wang-talks
+    type: alliance
+    title: "辜汪會談"
+    start: "1993-04-27"
+    end: "1993-04-29"
+    place: tw.singapore
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["辜振甫"]}
+      - {polity: "cn.ccp", leaders: ["汪道涵"]}
+    kid: "海基會的辜振甫和海協會的汪道涵在新加坡見面。雙方簽下協議，處理文件驗證、掛號信查詢等民眾往來的問題。"
+    detail: "4 月 27 日會談開始，29 日簽署四項協議。兩會分別受雙方委託處理相關事務。"
+    sources: ["大陸委員會〈辜汪會談〉","海峽交流基金會〈辜汪會談共同協議〉"]
+    status: draft
+
+  - id: tw.1994-popular-local-executive-election
+    type: politics
+    title: "首次民選臺灣省長與北高市長"
+    start: "1994-12-03"
+    place: tw.zhongxing-new-village
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臺灣省、臺北市和高雄市的選民，第一次在這次改制後自己選出省長或直轄市市長。"
+    detail: "臺北、高雄在升格直轄市以前已曾民選市長。這裡的「首次」指省長民選與兩個直轄市市長的首次民選。"
+    sources: ["中央選舉委員會第一屆省長、直轄市市長選舉資料","《中華民國憲法增修條文》1992 年增修"]
+    status: draft
+
+  - id: tw.1995-228-apology
+    type: politics
+    title: "政府向二二八受難者道歉"
+    start: "1995-02-28"
+    place: tw.taipei-new-park
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["李登輝"]}
+    kid: "李登輝總統在二二八紀念碑落成時，代表政府向受難者和家屬道歉。同年公布處理和補償條例。"
+    detail: "地點為臺北新公園，今二二八和平紀念公園。當時法規名稱為《二二八事件處理及補償條例》，後修名為《二二八事件處理及賠償條例》。"
+    sources: ["總統府〈二二八紀念碑落成典禮〉致詞","《二二八事件處理及補償條例》","二二八事件紀念基金會大事紀"]
+    status: draft
+
+  - id: tw.1995-third-strait-crisis
+    type: politics
+    title: "臺灣海峽飛彈危機"
+    start: "1995-07"
+    end: "1996-03"
+    place: cn.keelung-port-roc
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.us"}
+      - {polity: "cn.roc"}
+    kid: "臺灣首次總統直選前，中華人民共和國軍方在鄰近海域試射飛彈並舉行軍演。美國派航艦到附近，臺灣的選舉照常進行。"
+    detail: "1995 年 7 月起分數波演訓，1996 年 3 月在基隆及高雄外海劃設演訓區。地點取基隆港代表受影響海域附近地區。"
+    sources: ["國家檔案管理局〈兩岸關係〉","國史館《李登輝總統文物》1995–1996 年臺海事件","美國國防部有關 1996 年航艦部署資料"]
+    status: draft
+
+  - id: tw.1996-first-direct-presidential-election
+    type: politics
+    title: "首次總統直選"
+    start: "1996-03-23"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "選民第一次可以自己投票選總統和副總統。這次由李登輝和連戰當選，他們在 5 月就職。"
+    detail: "依 1994 年公布的憲法增修條文，改由自由地區全體人民直接選舉。"
+    sources: ["中央選舉委員會第 9 任總統副總統選舉結果","總統府〈第 7 至 9 任李總統登輝先生〉"]
+    status: draft
+
+  - id: tw.1997-228-memorial-day
+    type: politics
+    title: "二二八和平紀念日與紀念館"
+    start: "1997-02-28"
+    place: tw.peace-park
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "二二八事件五十年後，政府把 2 月 28 日定為和平紀念日。臺北的二二八紀念館也在這一天開館，保存史料和受難家庭的故事。"
+    detail: "日期取首度以國定紀念日舉辦五十週年紀念及臺北紀念館開館日。"
+    sources: ["二二八事件紀念基金會大事紀","臺北二二八紀念館〈本館沿革〉","《二二八事件處理及補償條例》"]
+    status: draft
+
+  - id: tw.1998-martial-law-compensation
+    type: politics
+    title: "戒嚴時期不當審判補償立法"
+    start: "1998-06-17"
+    place: tw.legislative-yuan
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "政府公布補償條例，讓戒嚴時期一些不當軍事審判的受難者或家屬可以申請補償，並有機會恢復名譽。"
+    detail: "條例適用的裁判類型、資格及期間依原法規。較後的撤銷判決與權利回復制度另見報告。"
+    sources: ["《戒嚴時期不當叛亂暨匪諜審判案件補償條例》","國家人權博物館白色恐怖平反與補償資料"]
+    status: draft
+
+  - id: tw.1998-province-streamlined
+    type: politics
+    title: "臺灣省政府精簡"
+    start: "1998-12-21"
+    place: tw.zhongxing-new-village
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "修憲後，臺灣省政府的許多工作和人員改由中央或縣市接手。臺灣省政府繼續設在中興新村，職務和規模縮小。"
+    detail: "通稱「精省」。1997 年修憲後分步調整，省政府功能與業務自 1998 年 12 月開始移轉。"
+    sources: ["《臺灣省政府功能業務與組織調整暫行條例》","國家發展委員會精省檔案","國家檔案管理局〈民主運動與憲政改革〉"]
+    status: draft
+
+  - id: tw.2000-first-party-alternation
+    type: succession
+    title: "首次政黨輪替"
+    start: "2000-03-18"
+    end: "2000-05-20"
+    place: tw.taipei
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "總統選舉由民主進步黨提名的陳水扁、呂秀蓮當選。兩人在 5 月就職，總統職務首次由國民黨移交給另一個政黨的候選人。"
+    detail: "3 月 18 日投票，5 月 20 日宣誓就職，起訖分別反映兩個時點。"
+    sources: ["中央選舉委員會第 10 任總統副總統選舉結果","總統府〈第 10、11 任陳總統水扁先生〉"]
+    status: draft
