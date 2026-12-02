@@ -7,7 +7,8 @@
  *   public/data/geo/<單元集>-relief.json       圖片在「scale=1、translate=[0,0]」投影座標中的範圍
  *
  * 前端放置：x = translate[0] + scale * x0，寬 = scale * w（y 同理）。
- * 來源：ETOPO 2022 1 弧分（NOAA NCEI，公有領域），由 tools/fetch-raw.sh 下載到 raw/etopo。
+ * 來源：ETOPO 2022 1 弧分（NOAA NCEI，公有領域），由 tools/fetch-raw.sh 下載到 raw/etopo；
+ * map.relief_dem: 15s 的單元集在 relief_bbox 內改用 ETOPO 2022 15 弧秒（raw/etopo15）。
  * 用法： npm run relief            全部單元集
  *       npm run relief -- han140  只做指定的單元集
  */
@@ -15,6 +16,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { geoConicEqualArea } from 'd3-geo';
 import jpeg from 'jpeg-js';
+import { fromFile } from 'geotiff';
 import { ROOT, unitSetMap, unitSetsFromArgs } from './unit-sets';
 
 const OUT = path.join(ROOT, 'public/data/geo');
@@ -52,6 +54,40 @@ function sampler(z: Float32Array) {
   };
 }
 
+// ── 15 弧秒（map.relief_dem: 15s）：ETOPO 2022 15s GeoTIFF 圖塊，每塊 15°×15°、3600×3600，
+// 以左上角命名（N30E120＝北緯 15–30°、東經 120–135°），由 tools/fetch-raw.sh 下載到 raw/etopo15。
+// 只讀 relief_bbox 的範圍；範圍外或缺值時退回 1 弧分。
+const FINE = 240; // 每度幾格
+async function fineSampler(bbox: [number, number, number, number], coarse: (lon: number, lat: number) => number) {
+  const [w, s, e, n] = bbox;
+  const j0 = Math.floor((w + 180) * FINE), j1 = Math.ceil((e + 180) * FINE);
+  const i0 = Math.floor((90 - n) * FINE), i1 = Math.ceil((90 - s) * FINE);
+  const W = j1 - j0, H = i1 - i0;
+  const z = new Float32Array(W * H).fill(NaN);
+  const pad = (v: number, k: number) => String(Math.abs(v)).padStart(k, '0');
+  for (let top = Math.ceil(n / 15) * 15; top > s; top -= 15) for (let left = Math.floor(w / 15) * 15; left < e; left += 15) {
+    const name = `${top >= 0 ? 'N' : 'S'}${pad(top, 2)}${left >= 0 ? 'E' : 'W'}${pad(left, 3)}`;
+    const file = path.join(ROOT, `raw/etopo15/${name}.tif`);
+    if (!fs.existsSync(file)) throw new Error(`缺少 15 弧秒地形圖塊 raw/etopo15/${name}.tif：請在 tools/fetch-raw.sh 加上這一塊再下載`);
+    const ti = (90 - top) * FINE, tj = (left + 180) * FINE;
+    const gi0 = Math.max(i0, ti), gi1 = Math.min(i1, ti + 3600), gj0 = Math.max(j0, tj), gj1 = Math.min(j1, tj + 3600);
+    if (gi0 >= gi1 || gj0 >= gj1) continue;
+    const img = await (await fromFile(file)).getImage();
+    const [band] = await img.readRasters({ window: [gj0 - tj, gi0 - ti, gj1 - tj, gi1 - ti] }) as unknown as [Float32Array];
+    const bw = gj1 - gj0;
+    for (let i = gi0; i < gi1; i++) for (let j = gj0; j < gj1; j++) z[(i - i0) * W + (j - j0)] = band[(i - gi0) * bw + (j - gj0)];
+    console.log(`  15 弧秒 ${name}：${bw}×${gi1 - gi0}`);
+  }
+  return (lon: number, lat: number) => {
+    const fi = (90 - lat) * FINE - 0.5 - i0, fj = (lon + 180) * FINE - 0.5 - j0;
+    if (fi < 0 || fj < 0 || fi > H - 1 || fj > W - 1) return coarse(lon, lat);
+    const i = Math.min(H - 2, Math.floor(fi)), j = Math.min(W - 2, Math.floor(fj)), di = fi - i, dj = fj - j;
+    const a = z[i * W + j], b = z[i * W + j + 1], c = z[(i + 1) * W + j], d = z[(i + 1) * W + j + 1];
+    const v = (a * (1 - dj) + b * dj) * (1 - di) + (c * (1 - dj) + d * dj) * di;
+    return Number.isNaN(v) ? coarse(lon, lat) : v;
+  };
+}
+
 type Stop = [number, string];
 const LAND: Stop[] = [
   [0, '#DED0AA'], [150, '#D9CAA1'], [400, '#D1C096'], [800, '#C8B489'],
@@ -84,7 +120,7 @@ function writeJpeg(file: string, w: number, h: number, px: (x: number, y: number
   console.log(`  ${file} ${w}×${h} ${(fs.statSync(path.join(OUT, file)).size / 1024).toFixed(0)} KB`);
 }
 
-function main() {
+async function main() {
   const sets = unitSetsFromArgs();
   const cfgs = sets.map((id) => {
     const cfg = unitSetMap(id);
@@ -96,11 +132,13 @@ function main() {
   });
   console.log('讀取 ETOPO…');
   const sample = sampler(readDem());
-  for (const { id, cfg } of cfgs) buildRelief(id, cfg, sample);
+  for (const { id, cfg } of cfgs) {
+    buildRelief(id, cfg, cfg.relief_dem === '15s' ? await fineSampler(cfg.relief_bbox, sample) : sample);
+  }
   console.log('完成');
 }
 
-function buildRelief(set: string, cfg: ReturnType<typeof unitSetMap>, sample: ReturnType<typeof sampler>) {
+function buildRelief(set: string, cfg: ReturnType<typeof unitSetMap>, sample: (lon: number, lat: number) => number) {
   console.log(`\n── ${set} ──`);
   const b = cfg.relief_bbox;
   const REGION = { w: b[0], s: b[1], e: b[2], n: b[3] };
@@ -168,10 +206,10 @@ function buildRelief(set: string, cfg: ReturnType<typeof unitSetMap>, sample: Re
   writeJpeg(`${set}-relief-sea.jpg`, w2, h2, (x, y) => ramp(SEA, Math.min(0, E2(x, y))), 85);
 
   fs.writeFileSync(path.join(OUT, `${set}-relief.json`), JSON.stringify({
-    source: 'ETOPO 2022 v1 60s surface (NOAA NCEI, public domain)',
+    source: `ETOPO 2022 v1 ${cfg.relief_dem} surface (NOAA NCEI, public domain)`,
     projection: `geoConicEqualArea parallels [${parallels}] rotate [${-center},0] scale 1 translate [0,0]`,
     x0, y0, w: x1 - x0, h: y1 - y0,
   }, null, 1) + '\n');
 }
 
-main();
+main().catch((e) => { console.error(e); process.exit(1); });

@@ -16,7 +16,7 @@ const BASE_RATE = 1.0;
 type Region = WorldData['regions'][number];
 type Period = WorldData['timelines'][string][number];
 
-export function EraPage({ region, period, lens: wanted }: { region: Region; period: Period; lens: Lens }) {
+export function EraPage({ region, period, siblings, lens: wanted }: { region: Region; period: Period; siblings: Period[]; lens: Lens }) {
   const [data, setData] = useState<Data>();
   const [geo, setGeo] = useState<Geo>();
   const [err, setErr] = useState<string>();
@@ -43,11 +43,11 @@ export function EraPage({ region, period, lens: wanted }: { region: Region; peri
   const lens = lensAvailable(wanted, data.meta.topics) ? wanted : 'power';
   const pick = (l: Lens) => { rememberLens(l); history.replaceState(null, '', href(region.id, period.id, ...(l === 'power' ? [] : [l]))); window.dispatchEvent(new HashChangeEvent('hashchange')); };
   return <Player data={data} geo={geo} start={period.from ?? data.meta.start} lens={lens} onLens={pick}
-    title={period.name} note={period.note} back={{ href: href(region.id, ...(lens === 'power' ? [] : [lens])), label: `${region.name}年代` }} />;
+    periods={siblings.length > 1 ? siblings : [period]} back={{ href: href(region.id, ...(lens === 'power' ? [] : [lens])), label: `${region.name}年代` }} />;
 }
 
-function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
-  data: Data; geo: Geo; start: number; title: string; note?: string; back: { href: string; label: string };
+function Player({ data: full, geo, start, periods, back, lens, onLens }: {
+  data: Data; geo: Geo; start: number; periods: Period[]; back: { href: string; label: string };
   lens: Lens; onLens: (l: Lens) => void;
 }) {
   // 依主題篩選事件；事件多寡由孩子自己選（預設 meta.detail），只影響事件，版圖照常變化
@@ -81,6 +81,11 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
   }, [playing, speed, data, lens]);
+
+  // 同一條時間軸掛在年代線的好幾格（例如大航海時代與鄭氏時期）：標題跟著播放時間換成當下那一格
+  const begin = (p: Period) => p.from ?? p.start.y * 12;
+  const now = [...periods].sort((a, b) => begin(a) - begin(b)).filter((p) => begin(p) <= t).pop() ?? periods[0];
+  const { name: title, note } = now;
 
   const seek = (nt: number) => { tRef.current = nt; setT(nt); setSelected(undefined); };
   const auto = focusEvent(data, t, lens === 'power');
