@@ -1,0 +1,466 @@
+events:
+  - id: cn.shang-yanshi-waterways
+    type: building
+    topics: [tech]
+    title: "偃師商城把水引進池子、排出宮城"
+    start: "~-1569"
+    end: "~-1499"
+    place: cn.yanshi-shangcheng
+    importance: 2
+    people: [偃師商城營城工匠]
+    evidence: [archaeology]
+    kid: "宮殿附近有池子，也有把雨水送出去的水道。考古人員沿著溝找，發現城裡有些水道彼此相通。"
+    detail: "偃師商城宮殿區發現池苑和排水遺跡，部分水道互通。取商城早期約前1570至1500年呈現水系的營建及使用，確切開鑿時間及各段用途仍待考。"
+    sources:
+      - "中國社會科學院考古研究所《偃師商城》"
+      - "陳國梁〈都與邑——多重視角下偃師商城遺址的探究〉"
+    status: draft
+
+  - id: cn.shang-yanshi-palace-offerings
+    type: belief
+    topics: [thought-arts]
+    title: "偃師商城在宮城裡留下祭祀坑"
+    start: "~-1559"
+    place: cn.yanshi-shangcheng
+    importance: 2
+    people: [偃師商城祭祀者]
+    evidence: [archaeology]
+    kid: "宮殿和池子之間，有些坑裡的動物骨頭擺得很整齊。這些坑的位置和排列，是考古人員推想古人如何祭祀的線索。"
+    detail: "宮室與池苑之間的「大灰溝」及鄰近區域見成組祭祀遺存。取約前1560年代表早商城址的祭祀活動，個別坑的年月、儀式對象和程序均待考。"
+    sources:
+      - "中國社會科學院考古研究所《偃師商城》"
+      - "陳國梁〈都與邑——多重視角下偃師商城遺址的探究〉"
+    status: draft
+
+  - id: cn.shang-zhengzhou-bone-workshops
+    type: invention
+    topics: [tech]
+    title: "鄭州商城的工匠把獸骨磨成用具"
+    start: "~-1539"
+    place: cn.zhengzhou-shangcheng
+    importance: 2
+    people: [鄭州商城製骨工匠]
+    evidence: [archaeology]
+    kid: "一塊獸骨可以切成好幾個小骨片，再磨成細長的用具。商代的作坊留下半成品、做好的骨器和切剩的碎骨。"
+    detail: "鄭州商城有多處製骨作業遺存。取約前1540年代表早商城市手工業，具體工坊各有分期。"
+    sources:
+      - "河南省文物考古研究所《鄭州商城：1953—1985年考古發掘報告》"
+      - "河南省文物考古研究院〈鄭州商城考古新成果 新認識〉"
+    status: draft
+
+  - id: cn.shang-duling-ding-patterns
+    type: work
+    topics: [thought-arts]
+    title: "杜嶺方鼎的角上有成對大眼睛"
+    start: "~-1509"
+    place: cn.zhengzhou-shangcheng
+    importance: 2
+    people: [鄭州商城青銅禮器工匠]
+    evidence: [archaeology]
+    kid: "從方鼎的轉角看，可以找到像動物臉的大眼睛。旁邊一顆顆凸起的小圓點，也排成整齊的圖案。"
+    detail: "河南博物院藏杜嶺二號方鼎出土於鄭州張寨南街，器上見獸面及乳釘紋。約前1510年為館藏所定商代早期的代表年。紋樣的象徵有多種說法。"
+    sources:
+      - "河南博物院「杜嶺方鼎」藏品"
+      - "河南省文物考古研究所《鄭州商城：1953—1985年考古發掘報告》"
+    status: draft
+
+  - id: cn.shang-zhengzhou-proto-porcelain
+    type: invention
+    topics: [tech]
+    title: "鄭州商城的人使用帶釉的硬器皿"
+    start: "~-1499"
+    place: cn.zhengzhou-shangcheng
+    importance: 3
+    people: [商代窯工]
+    evidence: [archaeology]
+    kid: "有種罐子敲起來聲音清脆，外面還帶一層薄薄的釉。鄭州出土的這件器皿，讓我們看到早期瓷器的一種樣子。"
+    detail: "河南博物院藏原始瓷尊出土於鄭州人民公園。取約前1500年代表商代早段使用原始瓷的情況。鄭州為可核實的使用與出土地，該器燒造地及原始瓷產地問題仍有討論。"
+    sources:
+      - "河南博物院「商代原始瓷尊」藏品"
+      - "河南省文物考古研究所《鄭州商城：1953—1985年考古發掘報告》"
+    status: draft
+
+  - id: cn.shang-panlongcheng-metal-working
+    type: invention
+    topics: [tech]
+    title: "盤龍城的小嘴有人加工金屬"
+    start: "~-1469"
+    place: cn.panlongcheng
+    importance: 2
+    people: [盤龍城小嘴冶金工匠]
+    evidence: [archaeology]
+    kid: "盤龍城的小嘴留下小銅塊和熔金屬時留下的渣。研究者分析這些碎屑，就能知道當地有人做過金屬加工。"
+    detail: "小嘴出土冶金遺物並經成分分析。取約前1470年代表小嘴所見盤龍城四、五期（二里崗上層）的冶金活動，供料來源和盤龍城與鄭州的生產關係仍在研究。"
+    sources:
+      - "劉思然等〈盤龍城遺址小嘴商代冶金遺物的分析與研究〉"
+    status: draft
+
+  - id: cn.shang-panlongcheng-gold-turquoise
+    type: work
+    topics: [thought-arts, tech]
+    title: "盤龍城的飾件用金片拼出眼睛"
+    start: "~-1409"
+    place: cn.panlongcheng
+    importance: 2
+    people: [製作盤龍城鑲嵌飾件的工匠]
+    evidence: [archaeology]
+    kid: "有件飾物像一張動物的臉。工匠用許多小片綠松石拼出輪廓，再用閃亮的金片做眼睛和牙齒。"
+    detail: "金片綠松石鑲嵌獸面形器出於楊家灣M17。約前1410年代表盤龍城相對較晚的墓葬階段。零件有移位，所見完整圖樣由發掘者依殘件復原，製作工坊未定。"
+    sources:
+      - "盤龍城遺址博物院「綠松石鑲金飾件」藏品"
+      - "武漢大學等《盤龍城（1995～2019）（一）田野考古工作報告》"
+    status: draft
+
+  - id: cn.shang-xiaoshuangqiao-red-writing
+    type: work
+    topics: [thought-arts]
+    title: "小雙橋有人用紅色在陶缸上寫字"
+    start: "~-1399"
+    place: cn.xiaoshuangqiao-shang-site
+    importance: 1
+    people: [小雙橋朱書書寫者]
+    evidence: [inscription, archaeology]
+    kid: "陶缸上有一道道像繩印的紋路，紅色筆畫就寫在紋路之間。安陽的大批刻字甲骨出現以前，鄭州一帶已留下這樣的筆跡。"
+    detail: "小雙橋遺址朱書出在陶缸碎片上，與二里崗上層二期白家莊期遺存同出。取約前1400年代表該期。各片字形和用途的判讀未盡一致。"
+    sources:
+      - "河南省文物考古研究所《鄭州小雙橋：1990—2000年考古發掘報告》"
+      - "鄭州市文物局「小雙橋遺址」"
+    status: draft
+
+  - id: cn.shang-xiaoshuangqiao-stone-chime
+    type: work
+    topics: [thought-arts]
+    title: "小雙橋留下一件敲奏的石磬"
+    start: "~-1379"
+    place: cn.xiaoshuangqiao-shang-site
+    importance: 3
+    people: [小雙橋祭祀者, 石器工匠]
+    evidence: [archaeology]
+    kid: "小雙橋出土一塊近似三角形的石磬。石磬是用敲打發聲的樂器，告訴我們商代祭祀也可能有音樂。"
+    detail: "發掘者從祭祀遺物中辨認出石磬。取約前1380年代表小雙橋的二里崗上層晚段祭祀遺存，演奏方式與曲調無從確知。"
+    sources:
+      - "發掘者研究〈商代中期祭祀禮儀考——從鄭州小雙橋遺址的祭祀遺存談起〉"
+      - "鄭州市文物局「小雙橋遺址」"
+    status: draft
+
+  - id: cn.shang-taixi-textiles
+    type: invention
+    topics: [tech]
+    title: "台西的一件銅器留住了絲布的紋路"
+    start: "~-1339"
+    place: cn.taixi-shang-site
+    importance: 2
+    people: [台西居民, 商代紡織工匠]
+    evidence: [archaeology]
+    kid: "絲布埋久了容易爛掉，卻有一小片痕跡留在青銅器上。放大來看，還能分辨哪些線交叉、哪些地方刻意留空。"
+    detail: "藁城台西商代墓葬銅觚上留有絲織物痕跡，另有麻織物遺存。取約前1340年代表台西商代中期出土材料，織機形制與實際製作地仍待考。"
+    sources:
+      - "河北省文物研究所《藁城台西商代遺址》"
+      - "河北省文物局「台西遺址」"
+    status: draft
+
+  - id: cn.shang-wucheng-kilns
+    type: invention
+    topics: [tech]
+    title: "吳城的窯工燒製帶釉器物"
+    start: "~-1309"
+    end: "~-1219"
+    place: cn.wucheng
+    importance: 2
+    people: [吳城窯工]
+    evidence: [archaeology]
+    kid: "江西吳城的工匠用窯燒陶器，還做出表面帶釉的硬器皿。窯裡留下的碎片，讓研究者知道有些器皿就在當地燒成。"
+    detail: "吳城第二期有窯及原始瓷片等材料，支持部分器物本地燒造。前1310至1220年為吳城二期製陶活動在商代時間軸的概略區間，窯的確切使用年不明。"
+    sources:
+      - "江西省文物考古研究所、樟樹市博物館《吳城：1973—2002年考古發掘報告》"
+    status: draft
+
+  - id: cn.shang-yinxu-palace-foundations
+    type: building
+    topics: [tech]
+    title: "小屯的宮殿與宗廟蓋在夯土臺上"
+    start: "~-1289"
+    end: "~-1045"
+    place: cn.yinxu-site
+    importance: 2
+    people: [商王室, 小屯營建工匠]
+    evidence: [archaeology]
+    kid: "殷墟大屋的木頭幾乎都不見了，地下卻留著一層層打實的土。研究者沿土臺和柱腳找，能看出房屋原來有多大。"
+    detail: "安陽小屯宮殿宗廟區基址分多組，使用跨殷墟各期。以約前1290至1046年呈現晚商城址的營建與使用，起迄是大致時間窗，單一建物的年代各異。"
+    sources:
+      - "中央研究院歷史語言研究所「殷墟文化」"
+      - "聯合國教科文組織殷墟世界遺產申報文件"
+    status: draft
+
+  - id: cn.shang-jinsha-riverside-offerings
+    type: belief
+    topics: [thought-arts]
+    title: "金沙人在河邊留下象牙祭品"
+    start: "~-1279"
+    end: "~-1099"
+    place: cn.jinsha-shu
+    importance: 2
+    people: [金沙梅苑祭祀者]
+    evidence: [archaeology]
+    kid: "成都金沙的古河岸上，有人把象牙和石器留在土裡。考古人員找到好幾層遺存，推想去河邊祭祀的習慣延續了很久。"
+    detail: "金沙遺址博物館依堆積與器物比較，將象牙和石器居多的第一階段約繫前1300至1100年。取約前1280至1100年呈現該階段；金沙出土金器跨商周，個別名器沒有可定到晚商某年的依據。"
+    sources:
+      - "成都金沙遺址博物館「梅苑祭祀區」"
+      - "成都金沙遺址博物館「遺跡館」"
+    status: draft
+
+  - id: cn.shang-yinxu-sexagenary-days
+    type: science
+    topics: [tech]
+    title: "商人用甲子、乙丑一天天排日期"
+    start: "~-1249"
+    end: "~-1045"
+    place: cn.yinxu-site
+    importance: 1
+    people: [商王室卜人, 記日者]
+    evidence: [inscription]
+    kid: "把甲、乙、丙和子、丑、寅按順序配成一對，一天用一個名字。配了六十天，又從甲子開始。甲骨上還留著這樣的表。"
+    detail: "晚商卜辭用干支紀日，《合集》37986為殷墟著名干支表材料。取約前1250至1046年呈現晚商卜辭中的使用時段，起點與發明者未定，這裡說的是紀日。"
+    sources:
+      - "《甲骨文合集》37986"
+      - "中央研究院歷史語言研究所「何謂記事刻辭？」"
+    status: draft
+
+  - id: cn.shang-yinxu-rain-rites
+    type: belief
+    topics: [thought-arts]
+    title: "商人在甲骨上問能不能求到雨"
+    start: "~-1244"
+    place: cn.yinxu-site
+    importance: 2
+    people: [武丁, 商王室祭祀者]
+    evidence: [inscription]
+    kid: "一陣子沒下雨，田裡需要水。商人把求雨的問題刻在龜甲上，有些還問要不要向祖先祭告，或用舞蹈來求雨。"
+    detail: "小屯YH127所出武丁期刻辭有向上甲禱雨及舞的卜問。約前1245年為武丁時段的代表年，刻辭可見祈求及選擇的過程。"
+    sources:
+      - "《甲骨文合集》672正、1140正、4141"
+      - "張惟捷〈般商武丁時期人物「雀」史跡研究〉"
+    status: draft
+
+  - id: cn.shang-yinxu-royal-tomb-ramps
+    type: building
+    topics: [tech]
+    title: "殷墟王陵用長墓道通往地下"
+    start: "~-1239"
+    end: "~-1045"
+    place: cn.yinxu-xibeigang-site
+    importance: 2
+    people: [商王室, 西北岡營造工匠]
+    evidence: [archaeology]
+    kid: "洹河另一邊有深深的王室墓穴。有些墓穴四個方向都有長長的墓道，順著斜坡就能走到地下的墓室。"
+    detail: "西北岡王陵有一至四墓道等形制。呈現約前1240至1046年殷墟王陵群的晚商營造，分屬不同分期，各大墓的墓主和確年有異說。"
+    sources:
+      - "中央研究院歷史語言研究所「殷墟文化」"
+      - "聯合國教科文組織殷墟世界遺產申報文件"
+    status: draft
+
+  - id: cn.shang-huayuanzhuang-household-oracles
+    type: belief
+    topics: [thought-arts]
+    title: "花園莊有貴族留下自己的占卜"
+    start: "~-1234"
+    place: cn.yinxu-site
+    importance: 2
+    people: [花園莊東地卜問者「子」, 貴族占卜者]
+    evidence: [inscription, archaeology]
+    kid: "花園莊的一批甲骨一直提到一位叫「子」的人。他也會占卜，問出門、打獵和祭拜祖先的事。"
+    detail: "花園莊東地H3出土的非王卜辭多繫武丁時期，以約前1235年代表。「子」的身分有不同說法。地圖使用包含花園莊一帶的殷墟點。"
+    sources:
+      - "中國社會科學院考古研究所《殷墟花園莊東地甲骨》"
+      - "姚萱《殷墟花園莊東地甲骨卜辭的初步研究》"
+    status: draft
+
+  - id: cn.shang-yinxu-lunar-eclipse
+    type: science
+    topics: [tech]
+    title: "商人把月食刻上龜甲"
+    start: "~-1229"
+    place: cn.yinxu-site
+    importance: 2
+    people: [貞人爭, 殷墟月食記錄者]
+    evidence: [inscription]
+    kid: "有天傍晚月亮升起時，月面有一部分暗了下來。商人把這場月食和當天的日名「甲申」刻在龜甲上。"
+    detail: "小屯YH127龜甲殘片拼合後見甲申夕月食記錄，貞人「爭」屬武丁時期。無月、年可直接對到西元，前1230年僅為該時段的代表年。"
+    sources:
+      - "《殷虛文字乙編》1115、1868、1952、1959拼合"
+      - "張秉權〈卜辭甲申月食券〉"
+    status: draft
+
+  - id: cn.shang-xiaotun-brush-writing
+    type: work
+    topics: [thought-arts]
+    title: "殷墟商人在龜甲上留下紅字"
+    start: "~-1226"
+    place: cn.yinxu-site
+    importance: 2
+    people: [小屯卜辭書寫者]
+    evidence: [inscription, archaeology]
+    kid: "龜甲上除了刻痕，也留得住紅色筆畫。殷墟有一片寫了占卜的問題，連商人當年落筆的痕跡也保留下來。"
+    detail: "中研院史語所藏《殷虛文字乙編》0778（R026893）出自小屯YH127坑，保留問雨的硃書。約前1227年代表該坑以武丁時期為主的占卜材料。"
+    sources:
+      - "中央研究院歷史語言研究所「帶硃書龜甲卜辭《乙》0778」"
+    status: draft
+
+  - id: cn.shang-yinxu-stone-tiger-sculpture
+    type: work
+    topics: [thought-arts]
+    title: "西北岡的石雕長著虎頭和人的身體"
+    start: "~-1224"
+    place: cn.yinxu-xibeigang-site
+    importance: 2
+    people: [西北岡石雕工匠]
+    evidence: [archaeology]
+    kid: "石匠用大理石雕出一個跪坐的身影。它有老虎的頭和爪，手臂上還刻了細細的龍紋。你看得見哪幾種動物的特徵？"
+    detail: "中研院史語所藏虎首人身立雕出自西北岡1001號大墓，取約前1225年代表殷墟早段的墓葬石雕。底部和背面有槽，可能是嵌入其他構件之用。"
+    sources:
+      - "中央研究院歷史語言研究所「大理石虎首人身立雕」藏品"
+    status: draft
+
+  - id: cn.shang-fuhao-owl-vessels
+    type: work
+    topics: [thought-arts]
+    title: "婦好的銅尊做成貓頭鷹的樣子"
+    start: "~-1217"
+    place: cn.yinxu-site
+    importance: 2
+    people: [婦好, 晚商禮器工匠]
+    evidence: [inscription, archaeology]
+    kid: "婦好墓裡有兩件像貓頭鷹的青銅酒器。仔細看，鳥兒站得穩穩的，背上有提手，器裡還鑄著「婦好」兩字。"
+    detail: "兩件鴞尊皆出殷墟小屯婦好墓M5。墓屬殷墟二期前段，置約前1218年代表武丁時期作品。鴞形的具體寓意仍有多說。"
+    sources:
+      - "中國社會科學院考古研究所《殷墟婦好墓》"
+      - "河南博物院「婦好鴞尊」藏品"
+    status: draft
+
+  - id: cn.shang-fuhao-jade-carving
+    type: invention
+    topics: [thought-arts, tech]
+    title: "工匠把玉琢磨成鳥、獸和人"
+    start: "~-1214"
+    place: cn.yinxu-site
+    importance: 2
+    people: [婦好, 琢玉工匠]
+    evidence: [archaeology]
+    kid: "婦好墓裡的玉器，有的像鳥，有的像蹲著的人。有些從薄玉片雕出兩面花紋，還磨出小孔，好把它們穿起來。"
+    detail: "婦好墓M5的玉器有圓雕、片雕和穿孔實物，部分器物用舊玉片改作。取約前1215年代表殷墟二期的隨葬組合，各件製作年代與工坊有別。"
+    sources:
+      - "中國社會科學院考古研究所《殷墟婦好墓》"
+      - "故宮博物院「商代王室秘藏——婦好玉器」"
+    status: draft
+
+  - id: cn.shang-fuhao-bronze-bells
+    type: work
+    topics: [thought-arts]
+    title: "大小不同的銅鐃能敲出不同聲音"
+    start: "~-1211"
+    place: cn.yinxu-site
+    importance: 2
+    people: [婦好, 晚商樂器工匠]
+    evidence: [archaeology]
+    kid: "婦好墓裡有一組五件大小不同的青銅樂器，叫作鐃。敲敲看這種樂器，就能聽見高低不同的聲音。"
+    detail: "殷墟小屯婦好墓出土五件編鐃，屬殷墟二期前段。約前1212年代表這組器物所在時期，單件鑄成年份與所奏曲調無法確定。"
+    sources:
+      - "中國社會科學院考古研究所《殷墟婦好墓》·銅樂器"
+    status: draft
+
+  - id: cn.shang-yinxu-horse-chariots
+    type: invention
+    topics: [tech]
+    title: "殷墟出現兩匹馬拉的車"
+    start: "~-1199"
+    place: cn.yinxu-site
+    importance: 1
+    people: [殷墟造車工匠, 馭手]
+    evidence: [archaeology]
+    kid: "商代造車人用會轉的輪子撐起車身，前面套上兩匹馬。有時木頭已經爛掉，考古人員還能從泥土看出輪子的形狀。"
+    detail: "小屯40號車馬坑等遺跡保存兩輪車與成組馬匹的線索。約前1200年為殷墟早期車馬遺存的代表年，馬車技術的來源和傳入過程仍有討論。"
+    sources:
+      - "中央研究院歷史語言研究所〈小屯第四十墓的整理與殷代第一類甲種車的初步復原〉"
+      - "Jessica Rawson 等〈Chariotry and Prone Burials〉"
+    status: draft
+
+  - id: cn.shang-yinxu-grain-crops
+    type: science
+    topics: [tech]
+    title: "殷墟居民種粟、黍，也種小麥"
+    start: "~-1169"
+    place: cn.yinxu-site
+    importance: 2
+    people: [殷墟農人]
+    evidence: [archaeology]
+    kid: "幾粒燒焦的種子留在土裡，放大還看得出是哪種穀物。殷墟有粟、黍和小麥，家裡的糧食有好幾種。"
+    detail: "考古浮選在殷墟晚商層位取得炭化粟、黍、小麥等植物遺存。約前1170年代表殷墟晚商農業，材料分屬多個層位，耕地位置無從一一定位。"
+    sources:
+      - "王郁等〈安陽殷墟劉家莊北地、大司空村、新安莊三個遺址出土晚商植物遺存研究〉"
+      - "王寧等〈晚商中國（1250～1046 BC）農業制度的優越性研究〉表2"
+    status: draft
+
+  - id: cn.shang-xiaomintun-bronze-moulds
+    type: invention
+    topics: [tech]
+    title: "孝民屯用一片片陶範拼成鑄模"
+    start: "~-1139"
+    end: "~-1045"
+    place: cn.yinxu-site
+    importance: 2
+    people: [孝民屯鑄銅工匠]
+    evidence: [archaeology]
+    kid: "要做出帶花紋的青銅器，可以先把花紋做在陶模上，再用一片片陶範合起來鑄造。作坊裡還留下沒帶走的碎陶範。"
+    detail: "孝民屯出土大量陶範、陶模等鑄銅遺物。用約前1140至1046年呈現殷墟三、四期的工藝，部分作業延續到商周之際的可能仍在研究。孝民屯位於殷墟範圍內，地圖取殷墟點。"
+    sources:
+      - "殷墟孝民屯考古隊〈河南安陽市孝民屯商代鑄銅遺址2003—2004年的發掘〉"
+      - "中央研究院歷史語言研究所「小屯陶範的進化」"
+    status: draft
+
+  - id: cn.shang-sanxingdui-kneeling-figures
+    type: work
+    topics: [thought-arts]
+    title: "三星堆的小銅人扭頭跪坐"
+    start: "~-1129"
+    place: cn.sanxingdui
+    importance: 2
+    people: [三星堆青銅工匠]
+    evidence: [archaeology]
+    kid: "三個小小的青銅人跪坐著，頭轉到一側，衣服上還有像羽毛的花紋。它們的手抬得這麼高，考古人員正在研究原來可能托著什麼。"
+    detail: "四號坑發掘出三件造型近似的銅扭頭跪坐人像。前1130年為坑中炭樣測年範圍內的代表年，能估埋藏時段，造像年代和作用仍待考。"
+    sources:
+      - "四川省文物考古研究院〈三星堆遺址四號祭祀坑出土銅扭頭跪坐人像〉"
+      - "Ran Honglin 等〈New discoveries at the Sanxingdui Bronze Age site〉"
+    status: draft
+
+  - id: cn.shang-sanxingdui-bronze-tree-joins
+    type: invention
+    topics: [tech]
+    title: "工匠分段組出比人高的青銅樹"
+    start: "~-1114"
+    place: cn.sanxingdui
+    importance: 2
+    people: [三星堆鑄銅工匠]
+    evidence: [archaeology]
+    kid: "一棵將近四公尺高的青銅樹，上面還站著鳥。工匠先分段鑄出樹身和底座，再把大大小小的零件接起來。"
+    detail: "一號青銅神樹出於三星堆二號坑，分底座、樹、龍等部分，使用多種接合工藝。約前1115年代表晚商製作時段，各零件的確切鑄造年無法確定。"
+    sources:
+      - "三星堆博物館「Ⅰ號大型銅神樹」藏品"
+      - "四川省文物考古研究院《三星堆祭祀坑》"
+    status: draft
+
+  - id: cn.shang-sanxingdui-standing-figure
+    type: work
+    topics: [thought-arts]
+    title: "三星堆有一尊比人還高的立像"
+    start: "~-1099"
+    place: cn.sanxingdui
+    importance: 2
+    people: [三星堆青銅造像工匠]
+    evidence: [archaeology]
+    kid: "一尊青銅人站在方形底座上，身上有層層衣紋，兩隻手好像握著東西。你能從空空的手勢猜出他原本拿著什麼嗎？"
+    detail: "青銅大立人出於三星堆二號坑。約前1100年代表晚商到商周之際相關器物的展演時點。人物身分和手中原來是否有物件，仍有多種解讀。"
+    sources:
+      - "四川省文物考古研究院《三星堆祭祀坑》"
+      - "三星堆博物館「青銅大立人像」藏品"
+    status: draft

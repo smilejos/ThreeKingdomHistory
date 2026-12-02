@@ -12,13 +12,15 @@ events:
     sources: [史記·殷本紀, 尚書·湯誓, 夏商周斷代工程報告]
 
   - id: cn.shang-yanshi
-    type: story
+    type: building
+    topics: [tech]
+    people: [偃師商城居民, 營城工匠]
     title: 二里頭旁邊出現偃師商城
     start: "~-1589-01"
     place: cn.yanshi-shangcheng
     importance: 2
     kid: 二里頭旁邊出現另一座大城，裡面有城牆、道路和大型建築。
-    detail: 偃師商城分期顯示城址經過擴建。和二里頭末期的先後、重疊程度，以及是否為商湯的亳仍有不同看法。
+    detail: 約前1590年用於代表商城早期。考古分期顯示城址經過擴建。它與二里頭末期的先後、重疊程度，以及是否為商湯的亳，都有不同看法。
     evidence: [archaeology]
     sources: [中國社會科學院考古研究所《偃師商城》]
 
@@ -35,7 +37,9 @@ events:
     sources: [史記·殷本紀, 孟子·萬章上, 殷墟甲骨文·伊尹祭祀卜辭]
 
   - id: cn.shang-zhengzhou-wall
-    type: story
+    type: building
+    topics: [tech]
+    people: [鄭州商城築城工匠]
     title: 鄭州商城築起大城牆
     start: "~-1549-01"
     place: cn.zhengzhou-shangcheng
@@ -47,12 +51,14 @@ events:
 
   - id: cn.shang-erlitou-tail
     type: story
+    topics: [tech]
+    people: [二里頭居民]
     title: 二里頭和早商城址先後變化
     start: "~-1544-01"
     place: cn.erlitou
     importance: 2
     kid: 附近已出現新的城址，二里頭仍留下最後一段時期的陶器和舊建築。
-    detail: 取二里頭停止主要都邑活動前的晚段。測年模型常用約前1530年作文化下限，個別晚期遺存界線仍有差異。
+    detail: 約前1545年取二里頭停止主要都邑活動前的晚段作代表。測年模型常用約前1530年作文化下限，個別晚期遺存界線仍有差異。
     evidence: [archaeology]
     sources: [中國社會科學院考古研究所《二里頭（1999—2006）》, 張雪蓮等〈二里頭遺址的碳十四年代〉]
 
@@ -69,29 +75,35 @@ events:
     sources: [史記·殷本紀, 古本竹書紀年輯本]
 
   - id: cn.shang-erligang-foundries
-    type: story
+    type: invention
+    topics: [tech]
+    people: [鄭州商城鑄銅工匠]
     title: 鄭州工坊大量鑄造青銅器
     start: "~-1529-01"
     place: cn.zhengzhou-shangcheng
     importance: 2
     kid: 工匠分工做陶模、熔金屬，再把金屬倒入模子裡，做出青銅器。
-    detail: 鄭州商城有多處鑄銅遺址，陶範與爐渣能辨認生產活動，分期不盡相同。
+    detail: 鄭州商城多處鑄銅遺址留下陶範與爐渣，分期不盡相同。約前1530年代表早商城址有成規模的鑄銅活動。
     evidence: [archaeology]
     sources: [河南省文物考古研究所《鄭州商城：1953—1985年考古發掘報告》]
 
   - id: cn.shang-panlongcheng
     type: story
+    topics: [tech]
+    people: [盤龍城居民, 青銅器工匠]
     title: 長江邊出現盤龍城
     start: "~-1499-01"
     place: cn.panlongcheng
     importance: 1
-    kid: 武漢附近的盤龍城出土了和鄭州相似的青銅器，讓我們看見南北之間有密切往來。
-    detail: 城址與江漢水路相連，是否為直接管轄的取銅據點，以及當地金屬來源，仍有不同解釋。
+    kid: 武漢附近的盤龍城依水而建，出土的青銅器和鄭州的很像。這些相似之處，是南北往來的線索。
+    detail: 盤龍城城址與江漢水路相連。約前1500年代表二里崗文化影響下城址發展的時段。是否由商王室直接管轄，以及當地金屬來源，仍有不同解釋。
     evidence: [archaeology]
     sources: [湖北省文物考古研究所《盤龍城：1963—1994年考古發掘報告》]
 
   - id: cn.shang-daxinzhuang-early
     type: story
+    topics: [tech]
+    people: [大辛莊居民, 陶工]
     title: 商式陶器在濟南附近出現
     start: "~-1489-01"
     place: cn.daxinzhuang
@@ -138,18 +150,22 @@ events:
     sources: [史記·殷本紀, 王國維〈殷卜辭中所見先公先王考〉]
 
   - id: cn.shang-wucheng
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [吳城居民]
     title: 江西吳城留下陶文符號
     start: "~-1389-01"
     place: cn.wucheng
     importance: 2
     kid: 江西吳城的陶器上刻有不同符號。有人試著讀懂它們，目前還有很多疑問。
-    detail: 劃刻符號是否構成文字、與中原文字的關係均有討論。器物相似可說明交流，無法直接指認政權。
+    detail: 約前1390年代表吳城文化商代遺存。劃刻符號是否構成文字、與中原文字的關係都有討論。
     evidence: [archaeology]
     sources: [江西省文物考古研究所等《吳城：1973—2002年考古發掘報告》]
 
   - id: cn.shang-huanbei
-    type: story
+    type: building
+    topics: [tech]
+    people: [洹北商城營建工匠]
     title: 洹北古城有大型宮殿基址
     start: "~-1369-01"
     place: cn.huanbei-shangcheng
@@ -161,20 +177,24 @@ events:
 
   - id: cn.shang-laoniupo
     type: story
+    topics: [tech]
+    people: [老牛坡居民, 陶工]
     title: 灞河旁的老牛坡聚落
     start: "~-1349-01"
     place: cn.laoniupo
     importance: 2
     kid: 關中也有商時期的聚落。老牛坡出土的陶器同時有當地和中原的特色。
-    detail: 早、中、晚商遺存有不同分期。用局部光暈表示混合風格，族名和政治歸屬未定。
+    detail: 約前1350年代表老牛坡商代遺存，早、中、晚商遺存有不同分期。陶器可用來比較風格，族名與政治歸屬未定。
     evidence: [archaeology]
     sources: [西北大學考古專業《老牛坡》]
 
   - id: cn.shang-taixi
     type: story
+    topics: [tech]
+    people: [台西居民]
     title: 台西村落留下日常器物
     start: "~-1329-01"
-    place: cn.taixi
+    place: cn.taixi-shang-site
     importance: 2
     kid: 河北台西留下陶器、植物和木器痕跡，讓人知道當時村裡用哪些材料過生活。
     detail: 器物保存狀況、年代與使用功能各異，約前1330年用於顯示台西商代遺存。
@@ -183,6 +203,8 @@ events:
 
   - id: cn.shang-pangeng
     type: migration
+    topics: [power, tech]
+    people: [盤庚]
     title: 史書中的盤庚遷殷
     start: "~-1299-01"
     place: cn.yinxu-site
@@ -207,6 +229,8 @@ events:
 
   - id: cn.shang-wuding
     type: succession
+    topics: [power, thought-arts]
+    people: [武丁, 商王室卜人]
     title: 武丁時期留下大量記錄
     start: "~-1249-01"
     place: cn.yinxu-site
@@ -218,7 +242,9 @@ events:
     sources: [史記·殷本紀, 夏商周斷代工程報告, 中國社會科學院考古研究所《殷墟的發現與研究》]
 
   - id: cn.shang-oracle-bones
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [武丁, 商王室卜人]
     title: 商人把問題刻在甲骨上
     start: "~-1247-01"
     place: cn.yinxu-site
@@ -231,54 +257,64 @@ events:
 
   - id: cn.shang-tufang
     type: story
+    topics: [power, thought-arts]
+    people: [武丁, 商王室卜人]
     title: 土方出現在商王的卜辭裡
     start: "~-1239-01"
     place: cn.yinxu-site
     importance: 2
     sides: [{polity: cn.shang-dynasty, leaders: [武丁]}, {polity: cn.tufang}]
     kid: 有人向商王報告土方侵擾邊地。這則消息被刻在一塊甲骨上。
-    detail: 《合集》6057 正為武丁時期記錄。土方地望有晉陝北部、太行山兩側等說。卜辭只給相對方向與行動，地圖點是出土地。
+    detail: 《合集》6057 正為武丁時期記錄，前1240年為代表年。土方地望有晉陝北部、太行山兩側等說。卜辭只給相對方向與行動，地圖點是甲骨出土地。
     evidence: [inscription]
     sources: [甲骨文合集·6057正, 李發〈有關商與𢀛方關係的甲骨刻辭之整理與研究〉]
 
   - id: cn.shang-gongfang
     type: story
+    topics: [power, thought-arts]
+    people: [武丁, 商王室卜人]
     title: 商王多次卜問𢀛方
     start: "~-1229-01"
     place: cn.yinxu-site
     importance: 2
     sides: [{polity: cn.shang-dynasty, leaders: [武丁]}, {polity: cn.gongfang}]
     kid: 商人的甲骨多次提到一個叫𢀛方的勢力，記下商王派人出征的問題。
-    detail: 《合集》6057 正等為武丁時期材料。此字有邛、工口合文等釋法，李發推測在陝甘一帶，另有異說。不能直接和傳世鬼方等同。
+    detail: 《合集》6057 正等為武丁時期材料，前1230年為代表年。此字有邛、工口合文等釋法，李發推測在陝甘一帶，另有異說。𢀛方與傳世鬼方能否相合仍待考。
     evidence: [inscription]
     sources: [甲骨文合集·6057正, 李發〈有關商與𢀛方關係的甲骨刻辭之整理與研究〉]
 
   - id: cn.shang-fuhao
     type: story
+    topics: [power, thought-arts]
+    people: [婦好, 武丁]
     title: 婦好帶兵出征
     start: "~-1219-01"
     place: cn.yinxu-site
     importance: 1
     sides: [{polity: cn.shang-dynasty, leaders: [婦好]}]
-    kid: 甲骨文記載武丁的妻子婦好帶兵出征。她的墓裡出土了刻著名字的青銅器、玉器和兵器。
-    detail: 殷墟婦好墓於1976年在小屯發掘。《合集》6480等載婦好及出征，約前1220年代表武丁期。
+    kid: 商王室的甲骨把婦好和帶兵出征的事記了下來。她的墓裡也有鑄著她名字的青銅器。
+    detail: 殷墟婦好墓於1976年在小屯發掘，墓中有具名銅器。《合集》6480是徵調婦好出征的卜問之一，約前1220年代表武丁期，並非該次卜問的確年。
     evidence: [inscription, archaeology]
     sources: [中國社會科學院考古研究所《殷墟婦好墓》, 甲骨文合集·6480]
 
   - id: cn.shang-qiangfang
     type: story
+    topics: [power, thought-arts]
+    people: [婦好, 武丁, 商王室卜人]
     title: 商王問要不要出征羌方
     start: "~-1214-01"
     place: cn.yinxu-site
     importance: 2
     sides: [{polity: cn.shang-dynasty, leaders: [婦好]}, {polity: cn.qiangfang}]
     kid: 有一塊甲骨問商王要不要派婦好帶兵攻打羌方，還留下準備派兵的人數。
-    detail: 《合集》6480有婦好與「羌」的徵調卜問，不能把「羌」的每一用法合成單一政權，也無法在西部精確圈畫。
+    detail: 《合集》6480有婦好與「羌」的徵調卜問，約前1215年為武丁時期的代表年。「羌」在卜辭中有多種用法，其分布不能在地圖上精確圈定。
     evidence: [inscription]
     sources: [甲骨文合集·6480, 陳夢家《殷虛卜辭綜述》]
 
   - id: cn.shang-hufang
     type: story
+    topics: [power, thought-arts]
+    people: [武丁, 商王室卜人]
     title: 卜辭留下虎方的名字
     start: "~-1209-01"
     place: cn.yinxu-site
@@ -291,13 +327,15 @@ events:
 
   - id: cn.shang-wuding-guifang
     type: story
+    topics: [power]
+    people: [高宗（多釋為武丁）]
     title: 古書裡的高宗伐鬼方
     start: "~-1204-01"
     place: cn.yinxu-site
     importance: 2
     sides: [{polity: cn.shang-dynasty, leaders: [武丁]}, {polity: cn.guifang}]
     kid: 後來的《周易》提到高宗與鬼方交戰。人們常把高宗理解成商王武丁。
-    detail: 《周易·既濟》有「高宗伐鬼方」，《未濟》也提「伐鬼方」。是否與武丁卜辭的𢀛方同一，古文字學界沒有定論。鬼方有確字的同時材料採西周小盂鼎，本段只呈現後世記載。
+    detail: 《周易·既濟》有「高宗伐鬼方」，《未濟》也提「伐鬼方」。約前1205年代表武丁時期，對應為武丁及是否與武丁卜辭的𢀛方同一，仍有討論。西周小盂鼎也見鬼方，屬較晚的一筆材料。
     evidence: [record]
     sources: [周易·既濟、未濟, 李發〈有關商與𢀛方關係的甲骨刻辭之整理與研究〉, 小盂鼎銘文]
 
@@ -314,7 +352,9 @@ events:
     sources: [史記·殷本紀, 夏商周斷代工程報告, 殷墟甲骨文·先王祭祀]
 
   - id: cn.shang-ancestral-cycle
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [商王, 商王室卜人]
     title: 商人排出祭祀祖先的日程
     start: "~-1179-01"
     place: cn.yinxu-site
@@ -325,7 +365,9 @@ events:
     sources: [殷墟甲骨文·周祭卜辭, 常玉芝《商代周祭制度》]
 
   - id: cn.shang-houmuwu
-    type: story
+    type: invention
+    topics: [tech]
+    people: [晚商鑄銅工匠]
     title: 工匠鑄成巨大的后母戊鼎
     start: "~-1169-01"
     place: cn.yinxu-site
@@ -336,13 +378,15 @@ events:
     sources: [中國國家博物館藏「后母戊」青銅方鼎, 殷墟孝民屯出土記錄]
 
   - id: cn.shang-daxinzhuang-script
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [大辛莊占卜者]
     title: 大辛莊也留下刻字甲骨
     start: "~-1159-01"
     place: cn.daxinzhuang
     importance: 2
     kid: 在離安陽很遠的濟南，考古學家也找到刻字的龜甲，上面有占卜用的文字。
-    detail: 2003年大辛莊出土有字卜甲。甲骨與殷墟材料可比較，分期與書寫者的政治身分仍待研究。
+    detail: 2003年大辛莊出土有字卜甲，約前1160年代表其晚商時段。這些文字可與殷墟材料比較，細部斷代與書寫者身分仍待研究。
     evidence: [inscription, archaeology]
     sources: [山東大學東方考古研究中心等〈濟南大辛莊商代甲骨文的發現與研究〉]
 
@@ -372,35 +416,41 @@ events:
 
   - id: cn.shang-zhoufang
     type: story
+    topics: [power, thought-arts]
+    people: [商王室卜人]
     title: 甲骨上出現「周」的一種讀法
     start: "~-1144-01"
     place: cn.yinxu-site
     importance: 2
     sides: [{polity: cn.zhou}]
     kid: 有些甲骨字被研究者讀成「周」。他們還在研究，這個名字是不是指岐山下的周人。
-    detail: 殷墟卜辭「周」有族名、地名等釋讀，存在同名、異釋和組別差異。本事件按商晚期展示，不用來認定武丁時周原的政治歸屬或另設周方格。
+    detail: 殷墟卜辭「周」有族名、地名等釋讀，存在同名、異釋和組別差異。前1145年代表晚商展示時點；這些字例所指是否為岐山下的周人，仍有歧說。
     evidence: [inscription]
     sources: [殷墟甲骨文·周字相關卜辭, 陳夢家《殷虛卜辭綜述》, 李學勤《殷代地理簡論》]
 
   - id: cn.shang-subutun
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [亞醜銘器鑄匠]
     title: 蘇埠屯青銅器留下族徽
     start: "~-1134-01"
     place: cn.subutun
     importance: 2
     kid: 山東蘇埠屯的青銅器上，有像圖案一樣的短銘文。研究者把它們當成辨認古代家族的線索。
-    detail: 墓地銅器可見「亞醜」銘。亞醜與商權力的關係以及家族活動範圍仍有爭論，西周單元集也沒有相應確址格。
+    detail: 蘇埠屯晚商墓地銅器可見「亞醜」銘，約前1135年代表其年代。亞醜與商王室的關係及家族活動範圍仍有爭論。
     evidence: [inscription, archaeology]
     sources: [山東省博物館〈山東益都蘇埠屯商代墓葬〉, 中國國家博物館藏亞醜銅鉞]
 
   - id: cn.shang-qianzhangda
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [史族銘器鑄匠]
     title: 前掌大墓地出土帶字銅器
     start: "~-1129-01"
     place: cn.qianzhangda
     importance: 2
     kid: 滕州前掌大的銅器上有簡短銘文，讓我們看見商周時期這裡也有自己的家族。
-    detail: 史字或史族銘的器物分布跨晚商至西周。把前掌大直接等同薛國的解讀尚未定論，晚商不據此填薛格。
+    detail: 帶「史」字或史族銘的器物分布跨晚商至西周，約前1130年代表晚商階段。前掌大是否能與薛國相配仍有歧說。
     evidence: [inscription, archaeology]
     sources: [中國社會科學院考古研究所《滕州前掌大墓地》]
 
@@ -417,7 +467,9 @@ events:
     sources: [史記·周本紀, 古本竹書紀年輯本]
 
   - id: cn.shang-sanxingdui
-    type: story
+    type: belief
+    topics: [thought-arts]
+    people: [三星堆祭祀者]
     title: 三星堆埋下青銅面具和神樹
     start: "~-1104-01"
     place: cn.sanxingdui
@@ -440,18 +492,22 @@ events:
     sources: [史記·周本紀, 詩經·大雅·文王]
 
   - id: cn.shang-xingan
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [贛江流域青銅器工匠]
     title: 贛江旁的青銅器有老虎造型
     start: "~-1094-01"
     place: cn.xingan-dayangzhou
     importance: 2
     kid: 江西新干出土的青銅器有伏在提手上的老虎，也有和中原相似的器形。
-    detail: 新干大洋洲墓年代及墓主仍有不同解讀。銅器可與吳城文化材料比較，不能據虎形紋飾比定虎方。
+    detail: 新干大洋洲墓年代及墓主仍有不同解讀。約前1095年沿用晚商代表點。銅器可與吳城文化材料比較，虎紋的意義和所屬族群仍待考。
     evidence: [archaeology]
     sources: [江西省文物考古研究所等《新干商代大墓》]
 
   - id: cn.shang-zhaofang
     type: story
+    topics: [power, thought-arts]
+    people: [商王, 商王室卜人]
     title: 商王出征召方
     start: "~-1089-01"
     place: cn.yinxu-site
@@ -464,7 +520,9 @@ events:
 
   - id: cn.shang-guzhu
     type: story
-    title: 青銅器上留下孤竹的名字
+    topics: [power, thought-arts]
+    people: [孤竹銘器鑄匠]
+    title: 古書與銅器都留下孤竹的名字
     start: "~-1089-01"
     place: cn.guzhu
     importance: 2
@@ -476,6 +534,8 @@ events:
 
   - id: cn.shang-diyi
     type: story
+    topics: [power, thought-arts]
+    people: [帝乙, 商王室卜人]
     title: 帝乙時的商王室
     start: "~-1084-01"
     place: cn.yinxu-site
@@ -500,36 +560,42 @@ events:
 
   - id: cn.shang-renfang
     type: story
+    topics: [power, thought-arts]
+    people: [商王, 商王室卜人]
     title: 商末卜辭記下征人方
     start: "~-1064-01"
     place: cn.yinxu-site
     importance: 1
     sides: [{polity: cn.shang-dynasty, leaders: [帝辛]}, {polity: cn.renfang}]
     kid: 商人在甲骨上記下遠方的戰事，有些記錄還寫了商王一路經過的地方。
-    detail: 商末黃組卜辭有征人方長時段記錄，王世有帝乙、帝辛及個別刻辭分期之議。「人方」也讀「夷方」或「尸方」，地望有淮泗與海岱等說。
+    detail: 商末黃組卜辭有征人方長時段記錄，約前1065年代表這組材料。王世有帝乙、帝辛及個別刻辭分期之議。「人方」也讀「夷方」或「尸方」，地望有淮泗與海岱等說。
     evidence: [inscription]
     sources: [甲骨文合集·黃組征人方卜辭, 小臣艅犀尊銘文, 陳夢家《殷虛卜辭綜述》]
 
   - id: cn.shang-feng
     type: migration
+    topics: [power, tech]
+    people: [周文王, 周人營建工匠]
     title: 古書記載文王營建豐邑
     start: "~-1054-01"
     place: cn.fenghao
     importance: 2
     sides: [{polity: cn.zhou, leaders: [周文王]}]
     kid: 古書說周人在關中修建豐邑。考古學家也在西安附近找到豐鎬遺址。
-    detail: 《詩經·文王有聲》與《史記》有營豐記載。豐鎬考古與周人的活動關係較明確，具體營建年有歧說。
+    detail: 《詩經·文王有聲》與《史記》有營豐記載。豐鎬遺址支持周人在灃河西岸的活動，約前1055年為營建代表年，確年有歧說。
     evidence: [record, archaeology]
     sources: [詩經·大雅·文王有聲, 史記·周本紀, 中國社會科學院考古研究所豐鎬遺址發掘報告]
 
   - id: cn.shang-changzikou
-    type: story
-    title: 鹿邑銅器留下「長子」的名字
+    type: work
+    topics: [thought-arts]
+    people: [長子銘器鑄匠]
+    title: 晚商風格的銅器上有「長子」銘
     start: "~-1049-01"
     place: cn.changzikou-site
     importance: 2
     sides: [{polity: cn.shang-dynasty}]
-    kid: 河南鹿邑出土的銅器，有些刻著相同的名字。研究者用它們追查這群人和商人的關係。
+    kid: 河南鹿邑出土的銅器上，有幾件鑄了相同的字。這些短短的銘文，讓研究者能追查器物和人群的關係。
     detail: 太清宮長子口墓出土青銅器和帶族名銘器，墓葬多繫於西周初年，內有具晚商風格的青銅器。前1050年用於呈現器物風格，並非下葬紀年。墓主與商王室的關係有不同說法。
     evidence: [archaeology, inscription]
     sources: [河南省文物考古研究所等《鹿邑太清宮長子口墓》]
@@ -548,13 +614,15 @@ events:
 
   - id: cn.shang-chaoge
     type: story
+    topics: [power]
+    people: [商末殷民]
     title: 古書裡的朝歌一帶
     start: "~-1049-01"
-    place: cn.yinxu-site
+    place: cn.chaoge
     importance: 2
     sides: [{polity: cn.shang-dynasty}]
     kid: 後來的史書把今天淇縣一帶和商末、周初的故事聯在一起。它離安陽殷墟並不遠。
-    detail: 《尚書·酒誥》提到妹邦。《史記·衛康叔世家》說周在殷墟之地封衛。後世常用朝歌稱淇縣一帶。本卡以安陽殷墟為區域定位。遷都朝歌的說法仍有歧見。
+    detail: 《尚書·酒誥》提到妹邦，《史記·衛康叔世家》提到周在殷墟之地封衛。後世所稱的朝歌取今河南淇縣定位。約前1050年代表商末脈絡，商末是否遷都朝歌仍有歧見。
     evidence: [record]
     sources: [尚書·酒誥, 史記·衛康叔世家]
 

@@ -1578,3 +1578,7 @@ places:
   - {id: cn.foguang-temple, name: 佛光寺, kind: site, coord: [113.39, 38.87], tier: 3, modern: "山西五臺縣豆村鎮", conf: high, status: draft}
   - {id: cn.famen-temple, name: 法門寺, kind: site, coord: [107.9, 34.44], tier: 3, modern: "陝西寶雞扶風縣法門鎮", conf: high, status: draft}
   - {id: cn.shanglinhu-kiln, name: 上林湖越窯遺址, kind: site, coord: [121.31, 30.1], tier: 3, modern: "浙江慈溪市上林湖一帶", conf: high, status: draft}
+# 商代文化事件使用的遺址點
+  - {id: cn.xiaoshuangqiao-shang-site, name: 小雙橋遺址, kind: site, coord: [113.558, 34.853], tier: 3, modern: 河南鄭州市石佛鎮小雙橋村一帶, exists: {from: "~-1449", to: "~-1349"}, conf: high, status: draft}
+  - {id: cn.taixi-shang-site, name: 藁城台西商代遺址, kind: site, coord: [114.718, 38.044], tier: 3, modern: 河北石家莊藁城區崗上鎮台西村東北, exists: {from: "~-1399", to: "~-1249"}, conf: high, status: draft}
+  - {id: cn.yinxu-xibeigang-site, name: 殷墟西北岡王陵區, kind: site, coord: [114.313, 36.137], tier: 3, modern: 河南安陽洹河北岸侯家莊至武官村北的高地, exists: {from: "~-1249"}, conf: high, status: draft}
