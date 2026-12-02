@@ -880,7 +880,7 @@ polities:
     flag: "折"
     color: "#88A675"
     kind: warlord
-    active: {from: "949-01"}
+    active: {from: "949-01", to: "960-01"}
     leaders:
       - {name: "折從阮", from: "949-01"}
       - {name: "折德扆", from: "951-01"}
@@ -888,4 +888,16 @@ polities:
       - {place: cn.fugu-wudai, from: "949-01"}
     kid: "折家在黃河轉彎處守府州，也幫後周抵擋北漢。"
     sources: ["宋史·折德扆傳"]
+    status: draft
+
+  - id: cn.kara-khanid
+    name: "喀喇汗"
+    flag: 汗
+    color: "#557D54"
+    kind: court
+    active: {from: "~955-01"}
+    capitals:
+      - {place: cn.kashgar, from: "~955-01"}
+    kid: "喀喇汗的領袖以喀什等綠洲為據點，掌握了通往中亞的商路。"
+    sources: ["提斯克拉·布格拉汗", "譚其驤《中國歷史地圖集》第六冊·西域諸國"]
     status: draft

@@ -248,7 +248,7 @@ changes:
   - {t: "907-04", unit: wudai943.fu-shu, owner: cn.wang-jian}
   - {t: "907-04", unit: wudai943.qian-shu, owner: cn.local}
   - {t: "907-04", unit: wudai943.shi-shu, owner: cn.local}
-  - {t: "907-04", unit: wudai943.bo-shu, owner: cn.local}
+  - {t: "907-04", unit: wudai943.bo-shu, owner: cn.local, note: "《宋史》卷89記播州後由楊氏獻地設官；五代已有地方首領活動，按州治地方管領。"}
   - {t: "907-04", unit: wudai943.yin-shu, owner: cn.wang-jian}
   - {t: "907-04", unit: wudai943.guang-south, owner: cn.liu-yin}
   - {t: "907-04", unit: wudai943.shao-south, owner: cn.liu-yin}
@@ -710,7 +710,6 @@ changes:
   - {t: "930-12", unit: wudai943.ling-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
   - {t: "930-12", unit: wudai943.qian-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
   - {t: "930-12", unit: wudai943.shi-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
-  - {t: "930-12", unit: wudai943.bo-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
   - {t: "930-12", unit: wudai943.yin-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
   - {t: "930-12", unit: wudai943.zi-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
   - {t: "930-12", unit: wudai943.mian, owner: cn.dong-zhang, event: cn.930-shu-campaign}
@@ -781,7 +780,7 @@ changes:
   - {t: "934-01", unit: wudai943.mei, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.jia, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.ya, owner: cn.hou-shu, event: cn.934-later-shu}
-  - {t: "934-01", unit: wudai943.li-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.li-shu, owner: cn.hou-shu, event: cn.934-later-shu, note: "《新五代史》卷60列黎州為後蜀所有，《宋史》卷272記宋平蜀後再定沈黎；本格取漢源州治。"}
   - {t: "934-01", unit: wudai943.mao, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.wei-shu, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.zi-shu, owner: cn.hou-shu, event: cn.934-later-shu}
@@ -815,7 +814,6 @@ changes:
   - {t: "934-01", unit: wudai943.fu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.qian-shu, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.shi-shu, owner: cn.hou-shu, event: cn.934-later-shu}
-  - {t: "934-01", unit: wudai943.bo-shu, owner: cn.hou-shu, event: cn.934-later-shu}
   - {t: "934-01", unit: wudai943.yin-shu, owner: cn.hou-shu, event: cn.934-later-shu}
 
   # 934-04
@@ -1014,6 +1012,7 @@ changes:
   - {t: "937-10", unit: wudai943.yuan-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
   - {t: "937-10", unit: wudai943.qian, owner: cn.nan-tang, event: cn.937-southern-tang}
 
+  - {t: "~938-01", unit: wudai943.su-hex, owner: cn.local, note: "《新五代史》卷74高居誨西行經肅州；敦煌P.2155v2見肅州家與甘州、沙州各有交涉，天福年間起按地方管領回推。"}
   # 938-11
   - {t: "938-11", unit: wudai943.sheng-hetao, owner: cn.liao, event: cn.938-sixteen-prefectures}
   - {t: "938-11", unit: wudai943.you, owner: cn.liao, event: cn.938-sixteen-prefectures}
@@ -1484,11 +1483,11 @@ changes:
   - {t: "952-10", unit: wudai943.dao, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
   - {t: "952-10", unit: wudai943.chuan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
   - {t: "952-10", unit: wudai943.shao, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
-  - {t: "952-10", unit: wudai943.chen-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.chen-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns, note: "《宋朝事實類苑》卷56記周行逢時辰州遭溪峒進攻、本地將秦再雄有戰功；沅陵州治按湖南防區。"}
   - {t: "952-10", unit: wudai943.jin-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
   - {t: "952-10", unit: wudai943.xi-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
   - {t: "952-10", unit: wudai943.ye, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
-  - {t: "952-10", unit: wudai943.wu-hu, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "~952-10", unit: wudai943.wu-hu, owner: cn.local, note: "《長編》卷4記敘州於湖南平定後另納牌印；據南唐退出後推估龍標由地方管領。"}
 
   # 953-06
 
@@ -1498,6 +1497,7 @@ changes:
   # 954-06
   - {t: "954-06", unit: wudai943.dai, owner: cn.bei-han, event: cn.954-taiyuan}
 
+  - {t: "~955-01", unit: wudai943.kashgar, owner: cn.kara-khanid, note: "《提斯克拉·布格拉汗》載薩圖克據喀什；以其約955年去世作家族已掌喀什的估點。"}
   # 955-10
   - {t: "955-10", unit: wudai943.qin, owner: cn.hou-zhou, event: cn.955-four-prefectures}
   - {t: "955-10", unit: wudai943.cheng, owner: cn.hou-zhou, event: cn.955-four-prefectures}
@@ -1670,6 +1670,7 @@ changes:
   - {t: "960-01", unit: wudai943.deng-han, owner: cn.song, event: cn.960-chenqiao}
   - {t: "960-01", unit: wudai943.tang-han, owner: cn.song, event: cn.960-chenqiao}
   - {t: "960-01", unit: wudai943.shen-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fu-hetao, owner: cn.song, event: cn.960-chenqiao, note: "《宋史》卷1、253記折德扆沿領永安節鎮，建隆元年以宋方邊將攻北漢；保留世守背景，州治自宋立國以宋色表示。"}
   - {t: "960-01", unit: wudai943.an, owner: cn.song, event: cn.960-chenqiao}
   - {t: "960-01", unit: wudai943.sui, owner: cn.song, event: cn.960-chenqiao}
   - {t: "960-01", unit: wudai943.ying-han, owner: cn.song, event: cn.960-chenqiao}

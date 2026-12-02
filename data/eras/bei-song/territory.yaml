@@ -88,14 +88,14 @@ changes:
   - {t: "960-01", unit: beisong1111.xizhou, owner: cn.song}
   - {t: "960-01", unit: beisong1111.cizhou-hedonglu, owner: cn.song}
   - {t: "960-01", unit: beisong1111.linzhou, owner: cn.song}
-  - {t: "960-01", unit: beisong1111.fuzhou, owner: cn.song}
-  - {t: "960-01", unit: beisong1111.fengzhou, owner: cn.song}
+  - {t: "960-01", unit: beisong1111.fuzhou, owner: cn.song, note: "《宋史》卷1、253記折德扆建隆元年以永安軍節度使攻北漢；按宋方世守邊鎮著色。"}
+  - {t: "960-01", unit: beisong1111.fengzhou, owner: cn.song, note: "《宋史》卷86載本格取嘉祐七年復置的蘿泊川，960年按府州邊地。舊豐州的王氏在開寶間另歸宋。"}
   - {t: "960-01", unit: beisong1111.weishengjun, owner: cn.song}
   - {t: "960-01", unit: beisong1111.pingdingjun, owner: cn.bei-han}
   - {t: "960-01", unit: beisong1111.kelanjun, owner: cn.bei-han}
   - {t: "960-01", unit: beisong1111.ninghuajun, owner: cn.bei-han}
-  - {t: "960-01", unit: beisong1111.huoshanjun, owner: cn.song}
-  - {t: "960-01", unit: beisong1111.baodejun, owner: cn.song}
+  - {t: "960-01", unit: beisong1111.huoshanjun, owner: cn.bei-han, note: "《宋史》卷86本嵐州地，《讀史方輿紀要》卷7記本北漢雄勇鎮，960年按北漢嵐州東岸防區。"}
+  - {t: "960-01", unit: beisong1111.baodejun, owner: cn.bei-han, note: "《宋史》卷86載定羌軍析嵐州地置，960年按北漢實守嵐州的黃河東岸回推。"}
   - {t: "960-01", unit: beisong1111.jinningjun, owner: cn.dingnan}
   - {t: "960-01", unit: beisong1111.jingzhaofu, owner: cn.song}
   - {t: "960-01", unit: beisong1111.hezhongfu, owner: cn.song}
@@ -206,7 +206,7 @@ changes:
   - {t: "960-01", unit: beisong1111.xiazhou, owner: cn.jingnan}
   - {t: "960-01", unit: beisong1111.yuezhou-jinghubeilu, owner: cn.zhou-xingfeng}
   - {t: "960-01", unit: beisong1111.guizhou, owner: cn.jingnan}
-  - {t: "960-01", unit: beisong1111.chenzhou-jinghubeilu, owner: cn.local}
+  - {t: "960-01", unit: beisong1111.chenzhou-jinghubeilu, owner: cn.zhou-xingfeng, note: "《宋朝事實類苑》卷56記周行逢時辰州守邊、秦再雄有戰功；《長編》卷4記建隆四年另納牌印。"}
   - {t: "960-01", unit: beisong1111.yuanzhou-jinghubeilu, owner: cn.local}
   - {t: "960-01", unit: beisong1111.jingzhou-jinghubeilu, owner: cn.local}
   - {t: "960-01", unit: beisong1111.jingmenjun, owner: cn.jingnan}
@@ -237,7 +237,7 @@ changes:
   - {t: "960-01", unit: beisong1111.jiazhou, owner: cn.hou-shu}
   - {t: "960-01", unit: beisong1111.qiongzhou, owner: cn.hou-shu}
   - {t: "960-01", unit: beisong1111.jianzhou-chengdoufulu, owner: cn.hou-shu}
-  - {t: "960-01", unit: beisong1111.lizhou-chengdoufulu, owner: cn.local}
+  - {t: "960-01", unit: beisong1111.lizhou-chengdoufulu, owner: cn.hou-shu, note: "《新五代史》卷60列黎州為後蜀所有；按漢源州治著色，周圍部落仍有自治。"}
   - {t: "960-01", unit: beisong1111.yazhou, owner: cn.hou-shu}
   - {t: "960-01", unit: beisong1111.maozhou, owner: cn.hou-shu}
   - {t: "960-01", unit: beisong1111.weizhou-chengdoufulu, owner: cn.hou-shu}
@@ -342,7 +342,7 @@ changes:
   - {t: "960-01", unit: beisong1111.hongzhou-liaoxijingdao, owner: cn.liao}
   - {t: "960-01", unit: beisong1111.dezhou-liaoxijingdao, owner: cn.liao}
   - {t: "960-01", unit: beisong1111.yunneizhou, owner: cn.liao}
-  - {t: "960-01", unit: beisong1111.ningbianzhou, owner: cn.liao}
+  - {t: "960-01", unit: beisong1111.ningbianzhou, owner: cn.liao, note: "《金史》卷24金因西京道寧邊舊地置鎮西軍，本格指河東岸遼宋邊帶；五代府州格覆至其點。"}
   - {t: "960-01", unit: beisong1111.weizhou-liaoxijingdao, owner: cn.liao}
   - {t: "960-01", unit: beisong1111.shuozhou, owner: cn.liao}
   - {t: "960-01", unit: beisong1111.yingzhou-liaoxijingdao, owner: cn.liao}
@@ -373,14 +373,14 @@ changes:
   - {t: "960-01", unit: beisong1111.yinzhou, owner: cn.dingnan}
   - {t: "960-01", unit: beisong1111.liangzhou, owner: cn.lanzhou-local}
   - {t: "960-01", unit: beisong1111.ganzhou, owner: cn.ganzhou-uyghur}
-  - {t: "960-01", unit: beisong1111.suzhou-hexi, owner: cn.ganzhou-uyghur}
+  - {t: "960-01", unit: beisong1111.suzhou-hexi, owner: cn.local, note: "敦煌P.2155v2記肅州家與沙州歸義、甘州回鶻各自交涉；宋初酒泉按肅州家等地方勢力。"}
   - {t: "960-01", unit: beisong1111.guasha, owner: cn.guiyijun}
   - {t: "960-01", unit: beisong1111.xizhou-xiyu, owner: cn.qocho-uyghur}
   - {t: "960-01", unit: beisong1111.beiting, owner: cn.qocho-uyghur}
   - {t: "960-01", unit: beisong1111.yutian, owner: cn.khotan-kingdom}
   - {t: "960-01", unit: beisong1111.kashen, owner: cn.kara-khanid}
   - {t: "960-01", unit: beisong1111.chuhe, owner: cn.kara-khanid}
-  - {t: "960-01", unit: beisong1111.yanqi, owner: cn.qocho-uyghur}
+  - {t: "960-01", unit: beisong1111.yanqi, owner: cn.local, note: "《宋史》卷490乾德四年西行詔分列焉耆、龜茲及甘沙諸地；960年按焉耆地方綠洲，西州回鶻直接管領確期未詳。"}
   - {t: "960-01", unit: beisong1111.luoxie, owner: cn.tubo}
   - {t: "960-01", unit: beisong1111.qinghaihupan, owner: cn.tubo}
   - {t: "960-01", unit: beisong1111.heyuan, owner: cn.tubo}
@@ -414,7 +414,8 @@ changes:
   - {t: "963-03", unit: beisong1111.shaozhou, owner: cn.song, event: cn.963-hunan-falls, note: "岳州與朗州控制權移交，湖南其餘州格於此月合記。"}
   - {t: "963-03", unit: beisong1111.quanzhou, owner: cn.song, event: cn.963-hunan-falls, note: "岳州與朗州控制權移交，湖南其餘州格於此月合記。"}
   - {t: "963-03", unit: beisong1111.wugangjun, owner: cn.song, event: cn.963-hunan-falls, note: "岳州與朗州控制權移交，湖南其餘州格於此月合記。"}
-  - {t: "963-04", unit: beisong1111.chenzhou-jinghubeilu, owner: cn.song, note: "《宋史·太祖紀》記辰、錦、敘等州歸順，辰州按州治回推。"}
+  - {t: "~963-03", unit: beisong1111.chenzhou-jinghubeilu, owner: cn.local, note: "《長編》卷4記周氏覆亡後辰州另納牌印；三月至四月間以地方軍暫守表示。"}
+  - {t: "963-04", unit: beisong1111.chenzhou-jinghubeilu, owner: cn.song, note: "《宋史》卷1、《長編》卷4記辰州等地四月納牌印，州治轉入宋方。"}
   - {t: "964-02", unit: beisong1111.liaozhou, owner: cn.song, note: "《宋史·太祖紀》載杜延韜以遼州降；州治到平定軍仍分別表示。"}
   - {t: "965-01", unit: beisong1111.chengdoufu, owner: cn.song, event: cn.965-later-shu-surrenders, note: "孟昶投降，後蜀諸州以正月主要交割為準。"}
   - {t: "965-01", unit: beisong1111.meizhou, owner: cn.song, event: cn.965-later-shu-surrenders, note: "孟昶投降，後蜀諸州以正月主要交割為準。"}
@@ -469,7 +470,8 @@ changes:
   - {t: "965-01", unit: beisong1111.nanpingjun, owner: cn.song, event: cn.965-later-shu-surrenders, note: "孟昶投降，後蜀諸州以正月主要交割為準。"}
   - {t: "965-01", unit: beisong1111.daningjian, owner: cn.song, event: cn.965-later-shu-surrenders, note: "孟昶投降，後蜀諸州以正月主要交割為準。"}
   - {t: "965-07", unit: beisong1111.zhenzhou-kuizhoulu, owner: cn.song, note: "《宋史·太祖紀》記珍州田景遷內附，宋於邊州以土官管領；1121 年撤流官回地方。"}
-  - {t: "~966-01", unit: beisong1111.lizhou-chengdoufulu, owner: cn.song, note: "《宋史·地理志》黎州始置乾德四年，按州治接管表示；西山部族仍在外。"}
+  - {t: "~965-01", unit: beisong1111.lizhou-chengdoufulu, owner: cn.local, note: "《宋史》卷272記後蜀覆亡後，沈黎仍由地方武力據守，至曹光實平定始納宋。"}
+  - {t: "~966-01", unit: beisong1111.lizhou-chengdoufulu, owner: cn.song, note: "《宋史》卷272曹光實平沈黎後領黎、雅，時在宋平蜀後、乾德六年入貢前；取乾德四年推估。"}
   - {t: "970-09", unit: beisong1111.hezhou-guangnandonglu, owner: cn.song, event: cn.970-hezhou-south, note: "潘美攻下南漢賀州；《長編》開寶三年。"}
   - {t: "970-10", unit: beisong1111.zhaozhou-guangnanxilu, owner: cn.song, note: "《宋史·太祖紀》開寶三年十月宋軍下昭、桂州。"}
   - {t: "970-10", unit: beisong1111.guizhou-guangnanxilu, owner: cn.song, note: "《宋史·太祖紀》開寶三年十月宋軍下昭、桂州。"}
@@ -565,6 +567,8 @@ changes:
   - {t: "979-05", unit: beisong1111.pingdingjun, owner: cn.song, event: cn.979-northern-han-falls, note: "晉陽受降，太原周邊州格同月歸宋。"}
   - {t: "979-05", unit: beisong1111.kelanjun, owner: cn.song, event: cn.979-northern-han-falls, note: "晉陽受降，太原周邊州格同月歸宋。"}
   - {t: "979-05", unit: beisong1111.ninghuajun, owner: cn.song, event: cn.979-northern-han-falls, note: "晉陽受降，太原周邊州格同月歸宋。"}
+  - {t: "979-02", unit: beisong1111.huoshanjun, owner: cn.song, note: "《宋史》卷4、253記伐北漢克嵐、憲；雄勇鎮屬嵐州，按嵐州同步改色。"}
+  - {t: "979-02", unit: beisong1111.baodejun, owner: cn.song, note: "《宋史》卷4、86、253記宋克嵐州，本格為嵐州析出，按同時接防。"}
   # 982–1053 年，宋遼攻守、定難及河西易手、廣南戰事。
   - {t: "982-05", unit: beisong1111.xiazhou-xixiahetao, owner: cn.song, event: cn.982-dingnan-court, note: "李繼捧交夏、綏、銀、宥等地；橫山附格同批近似，葭蘆寨仍依邊部實控。"}
   - {t: "982-05", unit: beisong1111.suidejun, owner: cn.song, event: cn.982-dingnan-court, note: "李繼捧交夏、綏、銀、宥等地；橫山附格同批近似，葭蘆寨仍依邊部實控。"}
@@ -597,7 +601,6 @@ changes:
   - {t: "~1006-01", unit: beisong1111.yutian, owner: cn.kara-khanid, event: cn.1006-khotan-khanid, note: "于闐主要綠洲為喀喇汗取得。"}
   - {t: "~1028-12", unit: beisong1111.ganzhou, owner: cn.dingnan, event: cn.1028-ganzhou-falls, note: "李德明與元昊先後據涼、甘，兩格取甘州戰事約年。"}
   - {t: "~1028-12", unit: beisong1111.liangzhou, owner: cn.dingnan, event: cn.1028-ganzhou-falls, note: "李德明與元昊先後據涼、甘，兩格取甘州戰事約年。"}
-  - {t: "~1028-12", unit: beisong1111.suzhou-hexi, owner: cn.local, note: "肅州軍政在甘州易手後另行處理，西夏取得肅州以前暫以地方回鶻管領。"}
   - {t: "~1032-01", unit: beisong1111.xiningzhou, owner: cn.gusiluo, event: cn.1032-qingtang-gathers, note: "唃廝囉據青唐，沿湟水與黃河北岸的核心城寨同批。"}
   - {t: "~1032-01", unit: beisong1111.huangzhou, owner: cn.gusiluo, event: cn.1032-qingtang-gathers, note: "唃廝囉據青唐，沿湟水與黃河北岸的核心城寨同批。"}
   - {t: "~1032-01", unit: beisong1111.kuozhou, owner: cn.gusiluo, event: cn.1032-qingtang-gathers, note: "唃廝囉據青唐，沿湟水與黃河北岸的核心城寨同批。"}
@@ -645,6 +648,7 @@ changes:
   - {t: "~1100-01", unit: beisong1111.taozhou, owner: cn.lanzhou-local, note: "宋未能長期維持臨洮城的守備，城寨仍由當地部族掌握。"}
   - {t: "~1100-12", unit: beisong1111.xiningzhou, owner: cn.gusiluo, event: cn.1100-huangshan-relinquished, note: "《宋史·地理志》元符三年廢鄯州。"}
   - {t: "~1101-04", unit: beisong1111.huangzhou, owner: cn.gusiluo, event: cn.1100-huangshan-relinquished, note: "《宋史·地理志》建中靖國元年撤湟州。"}
+  - {t: "~1103-01", unit: beisong1111.jingzhou-jinghubeilu, owner: cn.song, note: "《宋史》卷88記渠陽一帶元祐五年復置誠州，崇寧二年改靖州；取改名年作確立宋州治的斷點。"}
   - {t: "1103-05", unit: beisong1111.huangzhou, owner: cn.song, event: cn.1103-huangzhou-recovered, note: "崇寧二年宋再得邈川。"}
   - {t: "1104-04", unit: beisong1111.xiningzhou, owner: cn.song, event: cn.1104-xining-kokonor, note: "宋控制青唐、廓州與積石沿黃河城寨，相關州軍實置有先後。"}
   - {t: "1104-04", unit: beisong1111.kuozhou, owner: cn.song, event: cn.1104-xining-kokonor, note: "宋控制青唐、廓州與積石沿黃河城寨，相關州軍實置有先後。"}
@@ -729,8 +733,6 @@ changes:
   - {t: "1125-12", unit: beisong1111.jizhou-liaonanjingdao, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
   - {t: "1125-12", unit: beisong1111.jingzhou-liaonanjingdao, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
   - {t: "1125-12", unit: beisong1111.yizhou-liaonanjingdao, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
-  - {t: "1125-12", unit: beisong1111.mozhou, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
-  - {t: "1125-12", unit: beisong1111.xiongzhou, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
   - {t: "1125-12", unit: beisong1111.daizhou, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
   - {t: "1125-12", unit: beisong1111.xinzhou, owner: cn.jurchen-jin, event: cn.1125-first-jin-invasion, note: "郭藥師以燕山降金，金繼續取得前遼六州及宋北邊部分據點。"}
   - {t: "1125-12", unit: beisong1111.taiyuanfu, owner: [cn.song, cn.jurchen-jin], event: cn.1125-taiyuan-besieged, note: "太原入圍，宋軍仍守府城。"}
@@ -739,6 +741,7 @@ changes:
   - {t: "1126-09", unit: beisong1111.taiyuanfu, owner: cn.jurchen-jin, event: cn.1125-taiyuan-besieged, note: "太原府九月失守。"}
   - {t: "1126-10", unit: beisong1111.zhendingfu, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "《宋史·欽宗紀》十月真定、汾州陷；隨後平定軍方向也有金軍。"}
   - {t: "1126-10", unit: beisong1111.fenzhou, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "《宋史·欽宗紀》十月真定、汾州陷；隨後平定軍方向也有金軍。"}
+  - {t: "1126-10", unit: beisong1111.liaozhou, owner: cn.jurchen-jin, note: "《金史》卷3、卷72記天會四年十月平定軍失陷、蒲察招降遼州及其屬縣。"}
   - {t: "~1126-11", unit: beisong1111.longdefu, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "金軍取得潞、澤等太行山西麓州治，周邊縣堡控制依驛道先後，先按主要州城表現。"}
   - {t: "~1126-11", unit: beisong1111.jinzhou-hedonglu, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "金軍取得潞、澤等太行山西麓州治，周邊縣堡控制依驛道先後，先按主要州城表現。"}
   - {t: "~1126-11", unit: beisong1111.zezhou, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "金軍取得潞、澤等太行山西麓州治，周邊縣堡控制依驛道先後，先按主要州城表現。"}
@@ -746,9 +749,11 @@ changes:
   - {t: "~1126-11", unit: beisong1111.weishengjun, owner: cn.jurchen-jin, event: cn.1126-second-jin-invasion, note: "金軍取得潞、澤等太行山西麓州治，周邊縣堡控制依驛道先後，先按主要州城表現。"}
   - {t: "1126-11", unit: beisong1111.huaidejun, owner: cn.dingnan, note: "《宋史·欽宗紀》十一月夏人陷懷德軍。"}
   - {t: "1126-11", unit: beisong1111.kaifengfu, owner: [cn.song, cn.jurchen-jin], event: cn.1126-second-kaifeng-siege, note: "金兩路軍再次會師開封城外。"}
+  - {t: "1126-11", unit: beisong1111.huaizhou, owner: cn.jurchen-jin, note: "《宋史》卷23、卷447與《金史》卷3、卷74均記靖康元年冬懷州陷，霍安國死守。"}
+  - {t: "1126-11", unit: beisong1111.mengzhou, owner: cn.jurchen-jin, note: "《金史》卷74記撒剌荅等破天井關後迫河陽、降其城，取河陽治所。"}
   - {t: "1126-閏11", unit: beisong1111.kaifengfu, owner: cn.jurchen-jin, event: cn.1126-second-kaifeng-siege, note: "金軍攻破開封外城並控制京師。"}
   - {t: "1127-01", unit: beisong1111.shizhou, owner: cn.jurchen-jin, note: "《宋史·欽宗紀》靖康二年正月金使割兩河，當時實際所得為石州。"}
   - {t: "1127-03", unit: beisong1111.kaifengfu, owner: cn.wei-chu, event: cn.1127-zhang-bangchang, note: "張邦昌在開封受金擁立，遠地雖收到文書，稿圖只著色京師實控格。"}
   - {t: "1127-04", unit: beisong1111.kaifengfu, owner: cn.song, event: cn.1127-empress-meng-regency, note: "張邦昌退位，孟太后開封聽政，準備迎康王。"}
-  - {t: "~1127-04", unit: beisong1111.cizhou, owner: cn.jurchen-jin, note: "據《宋史紀事本末》卷62，金軍北歸後分留守兵，完顏蒙哥據磁與相；河間尚圍、至建炎元年十一月始陷。"}
-  - {t: "~1127-04", unit: beisong1111.xiangzhou-hebeixilu, owner: cn.jurchen-jin, note: "據《宋史紀事本末》卷62，金軍北歸後分留守兵，完顏蒙哥據磁與相；河間尚圍、至建炎元年十一月始陷。"}
+  - {t: "~1127-04", unit: beisong1111.lanzhou, owner: cn.jurchen-jin, note: "《金史》卷72銀朮可傳記汴京戰後還師拔嵐州；據四月金師北還估月。"}
+  - {t: "~1127-04", unit: beisong1111.xianzhou, owner: cn.jurchen-jin, note: "《三朝北盟會編》卷111七月列嵐、憲同一金軍屯防區；按銀朮可北還拔嵐州推估靜樂同期轉金。"}
