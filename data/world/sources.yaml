@@ -24,6 +24,12 @@ sources:
     url: https://data.gov.tw/dataset/7442
     regions: [tw]
     note: 經 taiwan-atlas（MIT 授權）轉成 TopoJSON 並簡化
+  - id: openstreetmap-rivers
+    name: OpenStreetMap 貢獻者
+    use: 臺灣主要河川的走向（從水道中心線取樣簡化）
+    license: ODbL 1.0
+    url: https://www.openstreetmap.org/copyright
+    regions: [tw]
   - id: history-sources
     name: 史書、考古報告與研究
     use: 每個事件的出處，寫在事件卡「給大人看的補充」裡
