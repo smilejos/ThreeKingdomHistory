@@ -1,0 +1,940 @@
+events:
+  - id: "cn.980-yanmen-defense"
+    type: "battle"
+    title: "雁門關守住了"
+    start: "980-03"
+    place: "cn.yanmen-pass-tang"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "蕭咄李"
+      - polity: "cn.song"
+        leaders:
+          - "潘美"
+          - "楊業"
+    winner: "cn.song"
+    kid: "遼軍往南越過山口。潘美和楊業等人迎戰，宋保住雁門一帶的防線。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.xixia-yingzhou"
+          - "cn.yanmen-pass-tang"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yanmen-sui"
+          - "cn.yanmen-pass-tang"
+    sources:
+      - "宋史·卷4"
+      - "宋史·楊業傳"
+    status: "draft"
+  - id: "cn.980-le-hoan"
+    type: "succession"
+    title: "黎桓接掌大瞿越"
+    start: "980-07"
+    place: "cn.hoalu"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "黎桓"
+          - "丁璿"
+    kid: "宋準備出兵，丁璿還年幼。大將黎桓在軍中被擁戴為君主，接下指揮與治理的責任。"
+    sources:
+      - "大越史記全書·本紀卷1"
+      - "宋史·交阯傳"
+    status: "draft"
+  - id: "cn.980-song-le-981"
+    type: "battle"
+    title: "宋軍進攻交趾，黎桓守住要地"
+    start: "980-12"
+    end: "981-03"
+    place: "cn.bachdang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "侯仁寶"
+          - "孫全興"
+      - polity: "cn.dai-viet"
+        leaders:
+          - "黎桓"
+    winner: "cn.dai-viet"
+    kid: "宋從陸路和海路進兵。黎桓守住交趾要地，宋軍沒有留下來。後來兩邊恢復使者往來。"
+    detail: "《宋史》與越方史籍對各路戰地、勝敗先後有差異，圖線取海陸進兵方向。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yongzhou-song"
+          - "cn.zhinanguan-song"
+          - "cn.ning-chi-lang"
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.lianzhou-song"
+          - "cn.bachdang"
+    sources:
+      - "宋史·卷4"
+      - "宋史·交阯傳"
+      - "大越史記全書·本紀卷1"
+    status: "draft"
+  - id: "cn.982-dingnan-court"
+    type: "surrender"
+    title: "李繼捧交出定難軍州地"
+    start: "982-05"
+    place: "cn.xiazhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+      - polity: "cn.dingnan"
+        leaders:
+          - "李繼捧"
+          - "李繼遷"
+    kid: "李繼捧把夏州等地交給宋。族人李繼遷離開夏州，召集各部，繼續跟宋爭奪這一帶。"
+    sources:
+      - "宋史·卷4"
+      - "宋史·夏國傳"
+      - "續資治通鑑長編·卷23"
+    status: "draft"
+  - id: "cn.982-liao-shengzong"
+    type: "succession"
+    title: "遼聖宗即位，蕭綽掌朝政"
+    start: "982-09"
+    place: "cn.liao-shangjing"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+          - "蕭綽"
+    kid: "遼聖宗耶律隆緒年幼即位，由母親蕭綽和臣子一起處理政務。"
+    sources:
+      - "遼史·卷10"
+      - "遼史·卷71"
+    status: "draft"
+  - id: "cn.983-khitan-name"
+    type: "politics"
+    title: "遼改稱大契丹"
+    start: "983-06"
+    place: "cn.liao-shangjing"
+    importance: 3
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+          - "蕭綽"
+    kid: "遼朝改用大契丹作國號。地圖上的這個政權仍由同一朝廷管理，只換旗號。"
+    sources:
+      - "遼史·卷10"
+    status: "draft"
+  - id: "cn.986-yongxi-northern-campaign"
+    type: "battle"
+    title: "雍熙北伐"
+    start: "986-01"
+    end: "986-05"
+    place: "cn.qigou"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "曹彬"
+          - "田重進"
+          - "潘美"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律休哥"
+          - "蕭綽"
+    winner: "cn.liao"
+    kid: "宋分三路向遼進兵，一度拿下幾座城。東路在岐溝關吃敗仗，其他兩路也不得不撤退。"
+    detail: "宋本紀在正月下詔，三月記曹彬下涿州，五月岐溝關敗；西線的撤守延至七月。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.xiongzhou"
+          - "cn.zhuo"
+          - "cn.qigou"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dingzhou-tang"
+          - "cn.feihu-pass"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yanmen-sui"
+          - "cn.yanmen-pass-tang"
+          - "cn.shuozhou-song"
+          - "cn.yunzhong-datong"
+    sources:
+      - "宋史·卷5"
+      - "遼史·卷11"
+      - "宋史·曹彬傳"
+      - "宋史·楊業傳"
+    status: "draft"
+  - id: "cn.986-yang-ye-dies"
+    type: "battle"
+    title: "楊業在陳家谷兵敗"
+    start: "986-07"
+    place: "cn.chenjiagu"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律斜軫"
+      - polity: "cn.song"
+        leaders:
+          - "楊業"
+          - "潘美"
+          - "王侁"
+    winner: "cn.liao"
+    kid: "宋軍撤走時，楊業在朔州附近被遼軍包圍。他在陳家谷沒有等到接應，被俘後去世。"
+    detail: "《宋史·楊業傳》記被俘後絕食三日而死。陳家谷確址仍有異說。"
+    routes:
+      - polity: "cn.song"
+        kind: "retreat"
+        path:
+          - "cn.shuozhou-song"
+          - "cn.chenjiagu"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.huanzhou-liao"
+          - "cn.shuozhou-song"
+          - "cn.chenjiagu"
+    sources:
+      - "宋史·卷5"
+      - "宋史·楊業傳"
+      - "遼史·卷11"
+    status: "draft"
+  - id: "cn.986-junziguan"
+    type: "battle"
+    title: "君子館交戰"
+    start: "986-12"
+    place: "cn.junziguan"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律休哥"
+      - polity: "cn.song"
+        leaders:
+          - "劉廷讓"
+    winner: "cn.liao"
+    kid: "遼軍又進到河北。宋將劉廷讓在君子館迎戰，因援軍未能到達而敗退。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.xiongzhou"
+          - "cn.junziguan"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yingzhou-hejian"
+          - "cn.junziguan"
+    sources:
+      - "宋史·卷5"
+      - "遼史·卷11"
+      - "宋史·劉廷讓傳"
+    status: "draft"
+  - id: "cn.989-liao-takes-yizhou"
+    type: "siege"
+    title: "遼軍取回易州"
+    start: "989-01"
+    place: "cn.liao-yi-west"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+          - "耶律休哥"
+      - polity: "cn.song"
+        leaders:
+          - "劉墀"
+    winner: "cn.liao"
+    kid: "遼軍攻下易州，接管城裡的守備。從後周時起，這一帶曾由後周和宋接續管領。"
+    detail: "取《遼史》統和七年正月。此處易州格是今易縣的西易州，與979年宋軍所過東易州不同。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.zhuo"
+          - "cn.liao-yi-west"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dingzhou-tang"
+          - "cn.mancheng"
+          - "cn.liao-yi-west"
+    sources:
+      - "遼史·卷12"
+      - "宋史·卷5"
+    status: "draft"
+  - id: "cn.990-chunhua-letters"
+    type: "story"
+    title: "《淳化閣帖》收錄歷代書法"
+    start: "~990-09"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙光義"
+          - "王著"
+    kid: "朝廷把歷代書法的範本刻下來，再拓印成帖，讓人可以照著練字。"
+    sources:
+      - "宋史·藝文志"
+      - "淳化閣帖題記"
+    status: "draft"
+  - id: "cn.993-wang-xiaobo"
+    type: "battle"
+    title: "王小波在蜀地起事"
+    start: "993-02"
+    end: "993-12"
+    place: "cn.qingcheng-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王小波"
+          - "張玘"
+    kid: "青城人王小波聚集人馬，希望改變貧富不均的處境。他在江原與官軍交戰後去世，同伴推李順為首領。"
+    detail: "路線連結起事與史載交戰地點，未逐日重構。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.qingcheng-song"
+          - "cn.chuchuan"
+          - "cn.pengshan-song"
+    sources:
+      - "宋史·卷5"
+      - "續資治通鑑長編·卷34"
+    status: "draft"
+  - id: "cn.993-goryeo-liao-negotiation"
+    type: "alliance"
+    title: "徐熙與遼談判"
+    start: "993-10"
+    place: "cn.kaegyong"
+    importance: 2
+    sides:
+      - polity: "cn.goryeo"
+        leaders:
+          - "徐熙"
+          - "王治"
+      - polity: "cn.liao"
+        leaders:
+          - "蕭遜寧"
+    kid: "遼軍進入高麗北境後，徐熙去和遼將談判。高麗逐步在鴨綠江東南建立據點。"
+    detail: "《高麗史》繫成宗十二年冬十月，遼方接戰、納貢紀年有差。此取《高麗史》；鴨綠江以東的北境據點按實際設置逐步到位。"
+    sources:
+      - "高麗史·成宗世家"
+      - "遼史·聖宗紀"
+    status: "draft"
+  - id: "cn.994-li-shun-chengdu"
+    type: "siege"
+    title: "李順進入成都"
+    start: "994-01"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "李順"
+          - "郭載"
+    kid: "李順帶隊進了成都，原來的地方長官退到梓州。幾個月後，宋朝又派兵進城。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.luo-yi"
+          - "cn.chengdu"
+    sources:
+      - "宋史·卷5"
+      - "續資治通鑑長編·卷35"
+    status: "draft"
+  - id: "cn.994-song-retakes-chengdu"
+    type: "siege"
+    title: "宋軍收回成都"
+    start: "994-02"
+    end: "994-05"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王繼恩"
+          - "李順"
+    kid: "宋廷派王繼恩入蜀，五月收回成都。張餘等人還在長江上游與宋軍交戰。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.jiange"
+          - "cn.jianzhou-fort-song"
+          - "cn.luo-yi"
+          - "cn.chengdu"
+    sources:
+      - "宋史·卷5"
+      - "續資治通鑑長編·卷35"
+    status: "draft"
+  - id: "cn.994-xiazhou-loses-lijipeng"
+    type: "politics"
+    title: "夏州再生變局"
+    start: "994-05"
+    place: "cn.xiazhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "李繼隆"
+          - "李繼捧"
+      - polity: "cn.dingnan"
+        leaders:
+          - "李繼遷"
+    kid: "李繼捧與李繼遷的關係反覆。宋軍把李繼捧帶到開封，後來一度下令平毀夏州城。"
+    sources:
+      - "宋史·卷5"
+      - "宋史·夏國傳"
+    status: "draft"
+  - id: "cn.997-zhenzong"
+    type: "succession"
+    title: "宋真宗即位"
+    start: "997-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+          - "趙光義"
+    kid: "宋太宗去世，兒子趙恆接掌朝廷。幾年後，他面對遼軍大舉南下。"
+    sources:
+      - "宋史·卷5"
+      - "宋史·卷6"
+    status: "draft"
+  - id: "cn.997-fifteen-circuits"
+    type: "politics"
+    title: "宋分全國為十五路"
+    start: "997-12"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+    kid: "宋朝把許多州縣分成十五個大區，叫做「路」。各路的官員要管錢糧、運輸等事。"
+    sources:
+      - "宋史·卷85"
+      - "宋史·卷6"
+    status: "draft"
+  - id: "cn.1002-dingnan-takes-lingzhou"
+    type: "siege"
+    title: "李繼遷攻下靈州"
+    start: "1002-03"
+    place: "cn.lingwu-city"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李繼遷"
+      - polity: "cn.song"
+        leaders:
+          - "裴濟"
+    winner: "cn.dingnan"
+    kid: "李繼遷攻下黃河邊的靈州，把它作為新的大本營。這一帶可以灌溉，也方便往河西走。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.xiazhou-song"
+          - "cn.lingwu-city"
+    sources:
+      - "宋史·卷6"
+      - "宋史·夏國傳"
+    status: "draft"
+  - id: "cn.1004-li-demingsuccession"
+    type: "succession"
+    title: "李德明接掌党項各部"
+    start: "1004-01"
+    place: "cn.lingwu-city"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李德明"
+          - "李繼遷"
+    kid: "李繼遷在與涼州吐蕃交戰後去世。兒子李德明接下他的地盤，與宋、遼保持往來。"
+    sources:
+      - "宋史·卷7"
+      - "宋史·夏國傳"
+    status: "draft"
+  - id: "cn.1004-kou-zhun-minister"
+    type: "politics"
+    title: "寇準和畢士安成為宰相"
+    start: "1004-08"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "寇準"
+          - "畢士安"
+    kid: "北邊軍情緊張，宋真宗請畢士安、寇準一起主持朝政。不久，寇準勸真宗到澶州鼓舞守軍。"
+    sources:
+      - "宋史·卷7"
+      - "宋史·寇準傳"
+    status: "draft"
+  - id: "cn.1004-liao-besieges-yingzhou"
+    type: "siege"
+    title: "遼軍圍瀛州"
+    start: "1004-11"
+    place: "cn.yingzhou-hejian"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+          - "蕭綽"
+      - polity: "cn.song"
+        leaders:
+          - "李延渥"
+    winner: "cn.song"
+    kid: "遼軍南下圍住瀛州，李延渥率城中守軍抵擋。遼軍沒有攻下城，接著往澶州前進。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.jialiang-liao"
+          - "cn.xiongzhou"
+          - "cn.gaoyangguan"
+          - "cn.yingzhou-hejian"
+    sources:
+      - "宋史·卷7"
+      - "遼史·卷14"
+    status: "draft"
+  - id: "cn.1004-chanzhou-field"
+    type: "battle"
+    title: "宋真宗到澶州前線"
+    start: "1004-11"
+    place: "cn.chanzhou"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "蕭撻凜"
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+          - "李繼隆"
+          - "寇準"
+    kid: "遼軍到澶州北邊時，大將蕭撻凜受傷去世。真宗渡過黃河登上北城，和前線守軍會合。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.yingzhou-hejian"
+          - "cn.chanzhou"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.dongjing-song"
+          - "cn.yan-baima-post"
+          - "cn.chanzhou-ford"
+          - "cn.chanzhou"
+    sources:
+      - "宋史·卷7"
+      - "遼史·卷14"
+      - "續資治通鑑長編·卷58"
+    status: "draft"
+  - id: "cn.1004-chanyuan-treaty"
+    type: "alliance"
+    title: "澶淵之盟"
+    start: "1004-12"
+    place: "cn.chanzhou"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+          - "曹利用"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+          - "蕭綽"
+    kid: "宋和遼在澶州附近談成和約，答應各守原有地界。宋每年送給遼銀和絹，兩邊迎來很長一段和平。"
+    detail: "宋景德元年十二月換誓書，換算公曆為1005年初。宋史載歲輸銀十萬兩、絹二十萬匹，保留農曆年標。"
+    sources:
+      - "宋史·卷7"
+      - "遼史·卷14"
+      - "續資治通鑑長編·卷58"
+    status: "draft"
+  - id: "cn.1006-khotan-khanid"
+    type: "politics"
+    title: "喀喇汗控制于闐"
+    start: "~1006-01"
+    place: "cn.khotan"
+    importance: 2
+    sides:
+      - polity: "cn.kara-khanid"
+      - polity: "cn.khotan-kingdom"
+    kid: "喀喇汗的軍隊取得于闐一帶，這個綠洲從此由新的政權管理。"
+    detail: "西域文獻對征服年有歧異，取常用約年。"
+    sources:
+      - "宋史·于闐傳"
+      - "譚其驤圖集第六冊·西域諸國"
+    status: "draft"
+  - id: "cn.1007-liao-central-capital"
+    type: "politics"
+    title: "遼在大定府建中京"
+    start: "~1007-11"
+    place: "cn.liao-dading"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+    kid: "遼在老哈河流域蓋城，設為中京。它在北方草原與燕山以南之間，方便南北往來。"
+    sources:
+      - "遼史·地理志中京道"
+      - "遼史·卷14"
+    status: "draft"
+  - id: "cn.1008-taishan"
+    type: "migration"
+    title: "宋真宗到泰山祭祀"
+    start: "1008-10"
+    place: "cn.tai-shan-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+    kid: "宋真宗帶著大隊人馬到泰山，在山上和山下舉行祭典。史書把這種典禮叫作「封禪」。"
+    routes:
+      - polity: "cn.song"
+        kind: "migration"
+        path:
+          - "cn.dongjing-song"
+          - "cn.chanzhou"
+          - "cn.shan-yun"
+          - "cn.tai-shan-song"
+    sources:
+      - "宋史·卷7"
+      - "續資治通鑑長編·卷70"
+    status: "draft"
+  - id: "cn.1009-ly-founded"
+    type: "succession"
+    title: "李公蘊接掌大瞿越"
+    start: "1009-11"
+    place: "cn.hoalu"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李公蘊"
+          - "黎龍鋌"
+    kid: "黎龍鋌去世後，官員擁立李公蘊，開始了李朝。新君不久就決定搬離華閭。"
+    sources:
+      - "大越史記全書·本紀卷2"
+      - "宋史·交阯傳"
+    status: "draft"
+  - id: "cn.1010-thang-long"
+    type: "migration"
+    title: "李朝遷都昇龍"
+    start: "1010-07"
+    place: "cn.songping"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李公蘊"
+    kid: "李公蘊把都城從華閭搬到紅河邊的大羅城，改名昇龍。這座城就是今天的河內。"
+    routes:
+      - polity: "cn.dai-viet"
+        kind: "migration"
+        path:
+          - "cn.hoalu"
+          - "cn.songping"
+    sources:
+      - "大越史記全書·本紀卷2"
+    status: "draft"
+  - id: "cn.1010-liao-invades-goryeo"
+    type: "battle"
+    title: "遼軍進入高麗開京"
+    start: "1010-11"
+    end: "1011-01"
+    place: "cn.kaegyong"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律隆緒"
+      - polity: "cn.goryeo"
+        leaders:
+          - "王詢"
+          - "康兆"
+    winner: "cn.liao"
+    kid: "遼軍越過鴨綠江，一路到了高麗都城。高麗國王南撤，遼軍後來也離開開京。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.koryo-boju"
+          - "cn.koryo-guiju"
+          - "cn.pyongyang-sui"
+          - "cn.koryo-dae"
+          - "cn.kaegyong"
+    sources:
+      - "遼史·卷15"
+      - "高麗史·顯宗世家"
+    status: "draft"
+  - id: "cn.1012-champ-rice-seeds"
+    type: "politics"
+    title: "宋把早稻種子分給各地"
+    start: "1012-05"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+    kid: "江淮和兩浙遇到旱情，朝廷從福建調來占城稻的種子，教農民怎麼試種這種早熟稻。"
+    sources:
+      - "宋史·卷8"
+      - "宋會要輯稿·食貨·農田"
+    status: "draft"
+  - id: "cn.1014-southern-capital"
+    type: "politics"
+    title: "應天府成為南京"
+    start: "1014-01"
+    place: "cn.suiyang"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙恆"
+    kid: "原本的宋州改作應天府，又有了「南京」的稱號。百多年後，趙構在這裡接掌宋朝。"
+    sources:
+      - "宋史·卷8"
+      - "宋史·卷85"
+    status: "draft"
+  - id: "cn.1018-goryeo-guiju"
+    type: "battle"
+    title: "高麗在龜州擊退遼軍"
+    start: "1018-12"
+    end: "1019-02"
+    place: "cn.koryo-guiju"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "蕭排押"
+      - polity: "cn.goryeo"
+        leaders:
+          - "姜邯贊"
+    winner: "cn.goryeo"
+    kid: "契丹軍再次進入高麗，撤退時在龜州遇到姜邯贊指揮的高麗軍。這次交戰後，雙方逐步恢復和平。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.koryo-boju"
+          - "cn.koryo-guiju"
+          - "cn.pyongyang-sui"
+      - polity: "cn.goryeo"
+        kind: "march"
+        path:
+          - "cn.pyongyang-sui"
+          - "cn.koryo-guiju"
+    sources:
+      - "高麗史·顯宗世家"
+      - "遼史·卷16"
+    status: "draft"
+  - id: "cn.1020-dingnan-moves-east"
+    type: "migration"
+    title: "李德明在懷遠鎮設府"
+    start: "~1020-01"
+    place: "cn.xingqing-song"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李德明"
+    kid: "李德明把統治中心移到黃河西岸的懷遠鎮，建立興州。後來這裡成了西夏的興慶府。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "migration"
+        path:
+          - "cn.lingwu-city"
+          - "cn.xingqing-song"
+    sources:
+      - "宋史·夏國傳"
+      - "宋史·地理志"
+    status: "draft"
+  - id: "cn.1022-renzong-liu"
+    type: "succession"
+    title: "宋仁宗即位，劉太后主持朝政"
+    start: "1022-02"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙禎"
+          - "劉太后"
+    kid: "趙禎還小就當上皇帝，劉太后和大臣先一起處理朝政。他長大後才自己主持政務。"
+    sources:
+      - "宋史·卷9"
+      - "宋史·章獻明肅劉皇后傳"
+    status: "draft"
+  - id: "cn.1023-jiaozhi-paper-money"
+    type: "politics"
+    title: "成都設交子務"
+    start: "1023-11"
+    place: "cn.chengdu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙禎"
+    kid: "四川人原先用商號發的「交子」換錢。朝廷在成都設交子務，後來由官府發行交子。"
+    detail: "官交子的首界發行通常系於天聖二年，設務與發行分開。"
+    sources:
+      - "宋史·食貨志·會子"
+      - "續資治通鑑長編·天聖元年"
+    status: "draft"
+  - id: "cn.1028-ganzhou-falls"
+    type: "battle"
+    title: "党項軍取得甘州"
+    start: "~1028-12"
+    place: "cn.nairi-uyghur"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李德明"
+          - "李元昊"
+      - polity: "cn.ganzhou-uyghur"
+    winner: "cn.dingnan"
+    kid: "李德明派李元昊在河西走廊用兵，甘州回鶻失去張掖。党項政權擴展到河西中段。"
+    detail: "用1028年末約值顯示河西易手，甘州戰事起訖有異說。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.xingqing-song"
+          - "cn.hezhuang"
+          - "cn.wuwei-song"
+          - "cn.nairi-uyghur"
+    sources:
+      - "宋史·夏國傳"
+      - "宋史·回鶻傳"
+    status: "draft"
+  - id: "cn.1032-qingtang-gathers"
+    type: "founding"
+    title: "唃廝囉立足青唐"
+    start: "~1032-01"
+    place: "cn.qingtang"
+    importance: 2
+    sides:
+      - polity: "cn.gusiluo"
+        leaders:
+          - "唃廝囉"
+    kid: "青唐的首領唃廝囉召集河湟的部族，讓這一帶的城寨有了較穩定的統治中心。"
+    sources:
+      - "宋史·吐蕃傳"
+      - "譚其驤圖集第六冊·吐蕃諸部"
+    status: "draft"
+  - id: "cn.1032-yuanhao-takes-power"
+    type: "succession"
+    title: "李元昊接掌定難軍"
+    start: "1032-11"
+    place: "cn.xingqing-song"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+          - "李德明"
+    kid: "李德明去世，兒子李元昊接掌軍隊與城鎮。他陸續制定自己政權的制度。"
+    sources:
+      - "宋史·卷10"
+      - "宋史·夏國傳"
+    status: "draft"
+  - id: "cn.1033-empress-liu"
+    type: "death"
+    title: "劉太后去世"
+    start: "1033-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "劉太后"
+          - "趙禎"
+    kid: "劉太后去世後，宋仁宗開始自己主持政事。他也在這時知道自己的生母是李宸妃。"
+    sources:
+      - "宋史·卷10"
+      - "宋史·后妃傳"
+    status: "draft"
+  - id: "cn.1036-tangut-writing"
+    type: "politics"
+    title: "党項人制定西夏文字"
+    start: "~1036-01"
+    place: "cn.xingqing-song"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+          - "野利仁榮"
+    kid: "李元昊讓人整理和推行一套文字來記錄党項語。官府和寺院後來都用這套文字寫書。"
+    sources:
+      - "宋史·夏國傳"
+      - "西夏文《番漢合時掌中珠》"
+    status: "draft"
+  - id: "cn.1036-hexi-to-xixia"
+    type: "politics"
+    title: "李元昊把勢力推到瓜沙"
+    start: "~1036-12"
+    place: "cn.liangzhou-west"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+      - polity: "cn.guiyijun"
+        leaders:
+          - "曹賢順"
+    kid: "党項軍取得肅州和瓜、沙州一帶。控制這些綠洲後，李元昊能掌握更多通往西域的道路。"
+    detail: "歸義軍末年與瓜、沙易手年月不確，初稿用約值。"
+    sources:
+      - "宋史·夏國傳"
+      - "遼史·興宗紀"
+      - "敦煌文書"
+    status: "draft"
+  - id: "cn.1038-western-xia-founded"
+    type: "founding"
+    title: "李元昊建立西夏"
+    start: "1038-10"
+    place: "cn.xingqing-song"
+    importance: 1
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+    kid: "李元昊在興慶府稱帝，建立大夏，後人常叫它「西夏」。從這時起，宋、遼、西夏三個政權並立。"
+    detail: "西夏稱天授禮法延祚元年十月，宋十一月始改寶元，次年正月宋廷收到西夏表文。"
+    sources:
+      - "宋史·夏國傳"
+      - "宋史·卷10"
+      - "遼史·興宗紀"
+    status: "draft"

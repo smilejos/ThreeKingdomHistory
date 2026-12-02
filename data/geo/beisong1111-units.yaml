@@ -1,0 +1,480 @@
+# 譚其驤《中國歷史地圖集》第六冊，北宋政和元年、遼天慶元年（1111）分幅。
+# 宋對讀《宋史·地理志》卷85–90，燕雲對讀《遼史·地理志》卷40–41。
+# 共 398 格，含宋境 325 個府州軍監、銀川城邊防附格，以及遼與周邊格。
+# 府州軍監按斷面名稱，屬縣選樣。部分邊疆格依治所與河谷近似。
+unit_set: beisong1111
+map:
+  projection: {parallels: [25, 45], center: 110}
+  units_bbox: [73, 16, 134, 49]
+  units_lat: 34
+  base_bbox: [70, 12, 138, 53]
+  relief_bbox: [70, 12, 138, 53]
+  view: [96, 19, 130, 44]
+zhou_bbox:
+  京畿路: [113.4, 33.3, 115.7, 35.6]
+  京東東路: [117.0, 34.0, 123.1, 38.4]
+  京東西路: [114.7, 33.3, 118.6, 37.1]
+  京西南路: [107.8, 30.5, 114.7, 33.9]
+  京西北路: [110.3, 32.0, 115.9, 35.5]
+  河北東路: [114.5, 35.5, 118.6, 39.5]
+  河北西路: [113.5, 34.9, 116.9, 39.5]
+  河東路: [109.6, 35.0, 114.8, 40.1]
+  永興軍路: [106.3, 33.1, 111.6, 38.8]
+  秦鳳路: [99.8, 33.0, 108.5, 37.4]
+  淮南東路: [115.4, 31.8, 122.2, 35.3]
+  淮南西路: [114.9, 29.4, 118.6, 33.6]
+  兩浙路: [118.1, 27.3, 123.1, 32.1]
+  江南東路: [116.0, 28.3, 120.0, 32.4]
+  江南西路: [113.5, 24.4, 118.1, 30.6]
+  荊湖北路: [108.0, 25.6, 115.6, 32.0]
+  荊湖南路: [109.0, 24.4, 114.6, 29.5]
+  福建路: [115.7, 23.4, 120.6, 28.5]
+  成都府路: [101.7, 28.9, 105.5, 33.1]
+  梓州路: [103.5, 27.7, 107.8, 31.8]
+  利州路: [104.0, 30.6, 109.1, 34.5]
+  夔州路: [105.7, 27.6, 111.4, 32.3]
+  廣南東路: [110.8, 21.3, 117.7, 25.6]
+  廣南西路: [106.2, 17.8, 112.4, 26.4]
+  遼南京道: [114.4, 38.7, 120.1, 41.6]
+  遼西京道: [110.5, 38.6, 116.6, 41.9]
+  遼東北與漠南: [107.8, 39.4, 132.5, 48.5]
+  西夏河套: [103.0, 36.5, 111.1, 42.3]
+  河西: [93.5, 36.2, 103.5, 42.5]
+  西域: [71.0, 35.5, 97.0, 46.0]
+  高原: [86.0, 26.5, 103.0, 37.5]
+  大理與西南: [98.0, 22.1, 108.4, 28.7]
+  安南: [103.5, 17.0, 110.5, 23.9]
+  高麗: [124.0, 33.0, 131.0, 43.8]
+units:
+  # 京畿路
+  - {id: "beisong1111.kaifengfu", name: "開封府", zhou: "京畿路", seat: "祥符", anchors: ["陳留", "雍丘", "封丘", "中牟", "陽武", "長垣", "東明", "扶溝", "考城", "咸平"]}
+  # 京東東路
+  - {id: "beisong1111.qingzhou", name: "青州", zhou: "京東東路", seat: "益都", anchors: ["壽光", "臨朐", "博興", "千乘", "臨淄"]}
+  - {id: "beisong1111.mizhou", name: "密州", zhou: "京東東路", seat: "諸城", anchors: ["安丘", "莒", "高密", "膠西"]}
+  - {id: "beisong1111.qizhou", name: "齊州", zhou: "京東東路", seat: "歷城", anchors: ["禹城", "章丘", "臨邑"], aliases: [{name: "濟南府"}]}
+  - {id: "beisong1111.yizhou", name: "沂州", zhou: "京東東路", seat: "臨沂", anchors: ["承", "沂水", "費", "新泰"]}
+  - {id: "beisong1111.dengzhou", name: "登州", zhou: "京東東路", seat: "蓬萊", anchors: ["文登", "黃", "牟平"]}
+  - {id: "beisong1111.laizhou", name: "萊州", zhou: "京東東路", seat: "掖", anchors: ["萊陽", "膠水", "即墨"]}
+  - {id: "beisong1111.weizhou", name: "濰州", zhou: "京東東路", seat: "北海", anchors: ["昌樂"]}
+  - {id: "beisong1111.zizhou", name: "淄州", zhou: "京東東路", seat: "淄川", anchors: ["長山", "鄒平", "高苑"]}
+  - {id: "beisong1111.huaiyangjun", name: "淮陽軍", zhou: "京東東路", seat: "下邳", anchors: ["宿遷"]}
+  # 京東西路
+  - {id: "beisong1111.yingtianfu", name: "應天府", zhou: "京東西路", seat: "宋城", anchors: ["寧陵", "穀熟", "下邑", "虞城", "楚丘"]}
+  - {id: "beisong1111.yanzhou", name: "兗州", zhou: "京東西路", seat: "瑕", anchors: ["奉符", "泗水", "龔", "仙源", "鄒"], aliases: [{name: "襲慶府"}]}
+  - {id: "beisong1111.xuzhou", name: "徐州", zhou: "京東西路", seat: "彭城", anchors: ["沛", "蕭", "滕", "豐"]}
+  - {id: "beisong1111.xingrenfu", name: "興仁府", zhou: "京東西路", seat: "濟陰", anchors: ["乘氏", "南華"]}
+  - {id: "beisong1111.yunzhou", name: "鄆州", zhou: "京東西路", seat: "須城", anchors: ["中都", "壽張", "東阿", "平陰"], aliases: [{name: "東平府"}]}
+  - {id: "beisong1111.jizhou", name: "濟州", zhou: "京東西路", seat: "鉅野", anchors: ["任城", "金鄉", "鄆城"]}
+  - {id: "beisong1111.danzhou", name: "單州", zhou: "京東西路", seat: "單父", anchors: ["碭山", "成武"]}
+  - {id: "beisong1111.puzhou", name: "濮州", zhou: "京東西路", seat: "鄄城", anchors: ["雷澤", "臨濮"]}
+  - {id: "beisong1111.guangjijun", name: "廣濟軍", zhou: "京東西路", seat: "定陶"}
+  # 京西南路
+  - {id: "beisong1111.xiangzhou", name: "襄州", zhou: "京西南路", seat: "襄陽", anchors: ["鄧城", "宜城", "南漳"], aliases: [{name: "襄陽府"}]}
+  - {id: "beisong1111.dengzhou-jingxinanlu", name: "鄧州", zhou: "京西南路", seat: "穰", anchors: ["南陽", "內鄉"]}
+  - {id: "beisong1111.suizhou", name: "隨州", zhou: "京西南路", seat: "隨", anchors: ["唐城", "棗陽"]}
+  - {id: "beisong1111.jinzhou", name: "金州", zhou: "京西南路", seat: "西城", anchors: ["洵陽", "漢陰", "石泉", "平利"]}
+  - {id: "beisong1111.fangzhou", name: "房州", zhou: "京西南路", seat: "房陵", anchors: ["竹山"]}
+  - {id: "beisong1111.junzhou", name: "均州", zhou: "京西南路", seat: "武當", anchors: ["鄖鄉"]}
+  - {id: "beisong1111.yingzhou", name: "郢州", zhou: "京西南路", seat: "長壽", anchors: ["京山"]}
+  - {id: "beisong1111.tangzhou", name: "唐州", zhou: "京西南路", seat: "泌陽", anchors: ["湖陽", "比陽", "桐柏", "方城"]}
+  - {id: "beisong1111.guanghuajun", name: "光化軍", zhou: "京西南路", seat: "乾德"}
+  # 京西北路
+  - {id: "beisong1111.henanfu", name: "河南府", zhou: "京西北路", seat: "洛陽", anchors: ["潁陽", "新安", "伊陽", "澠池", "永寧", "長水", "河清", "登封"]}
+  - {id: "beisong1111.yingchangfu", name: "潁昌府", zhou: "京西北路", seat: "長社", anchors: ["郾城", "陽翟", "長葛", "臨潁", "舞陽", "郟"]}
+  - {id: "beisong1111.zhengzhou", name: "鄭州", zhou: "京西北路", seat: "管城", anchors: ["滎澤", "原武", "新鄭", "滎陽"]}
+  - {id: "beisong1111.huazhou", name: "滑州", zhou: "京西北路", seat: "白馬", anchors: ["韋城", "胙城"]}
+  - {id: "beisong1111.mengzhou", name: "孟州", zhou: "京西北路", seat: "河陽", anchors: ["溫", "汜水", "王屋"]}
+  - {id: "beisong1111.caizhou", name: "蔡州", zhou: "京西北路", seat: "汝陽", anchors: ["上蔡", "新蔡", "褒信", "遂平", "新息", "確山", "真陽", "西平", "平輿"]}
+  - {id: "beisong1111.chenzhou", name: "陳州", zhou: "京西北路", seat: "宛丘", anchors: ["項城", "商水", "西華"], aliases: [{name: "淮寧府"}]}
+  - {id: "beisong1111.yingzhou-jingxibeilu", name: "潁州", zhou: "京西北路", seat: "汝陰", anchors: ["潁上", "沈丘"], aliases: [{name: "順昌府"}]}
+  - {id: "beisong1111.ruzhou", name: "汝州", zhou: "京西北路", seat: "梁", anchors: ["襄城", "葉", "魯山"]}
+  - {id: "beisong1111.xinyangjun", name: "信陽軍", zhou: "京西北路", seat: "信陽", anchors: ["羅山"]}
+  # 河北東路
+  - {id: "beisong1111.damingfu", name: "大名府", zhou: "河北東路", seat: "元城", anchors: ["莘", "大名", "內黃", "成安", "魏", "館陶", "冠氏"]}
+  - {id: "beisong1111.kaidefu", name: "開德府", zhou: "河北東路", seat: "濮陽", anchors: ["觀城", "臨河", "清豐", "衛南", "朝城", "南樂"]}
+  - {id: "beisong1111.cangzhou", name: "滄州", zhou: "河北東路", seat: "清池", anchors: ["無棣", "鹽山", "樂陵", "南皮"]}
+  - {id: "beisong1111.jizhou-hebeidonglu", name: "冀州", zhou: "河北東路", seat: "信都", anchors: ["南宮", "棗強", "武邑", "衡水"]}
+  - {id: "beisong1111.hejianfu", name: "河間府", zhou: "河北東路", seat: "河間", anchors: ["樂壽", "束城"]}
+  - {id: "beisong1111.bozhou", name: "博州", zhou: "河北東路", seat: "聊城", anchors: ["堂邑", "博平"]}
+  - {id: "beisong1111.dizhou", name: "棣州", zhou: "河北東路", seat: "厭次", anchors: ["陽信"]}
+  - {id: "beisong1111.mozhou", name: "莫州", zhou: "河北東路", seat: "任丘"}
+  - {id: "beisong1111.xiongzhou", name: "雄州", zhou: "河北東路", seat: "歸信", anchors: ["容城"]}
+  - {id: "beisong1111.bazhou", name: "霸州", zhou: "河北東路", seat: "文安", anchors: ["大城"]}
+  - {id: "beisong1111.dezhou", name: "德州", zhou: "河北東路", seat: "安德", anchors: ["平原"]}
+  - {id: "beisong1111.binzhou", name: "濱州", zhou: "河北東路", seat: "渤海", anchors: ["招安"]}
+  - {id: "beisong1111.enzhou", name: "恩州", zhou: "河北東路", seat: "清河", anchors: ["武城"]}
+  - {id: "beisong1111.yongjingjun", name: "永靜軍", zhou: "河北東路", seat: "東光", anchors: ["將陵", "阜城"]}
+  - {id: "beisong1111.qingzhou-hebeidonglu", name: "清州", zhou: "河北東路", seat: "乾寧"}
+  - {id: "beisong1111.xinanjun", name: "信安軍", zhou: "河北東路", seat: "渦口城"}
+  - {id: "beisong1111.baodingjun", name: "保定軍", zhou: "河北東路", seat: "貌州城"}
+  # 河北西路
+  - {id: "beisong1111.zhendingfu", name: "真定府", zhou: "河北西路", seat: "真定", anchors: ["欒城", "元氏", "井陘", "獲鹿", "平山", "行唐", "靈壽"]}
+  - {id: "beisong1111.xiangzhou-hebeixilu", name: "相州", zhou: "河北西路", seat: "安陽", anchors: ["湯陰", "臨漳", "林慮"]}
+  - {id: "beisong1111.zhongshanfu", name: "中山府", zhou: "河北西路", seat: "安喜", anchors: ["無極", "唐", "望都", "新樂", "北平"]}
+  - {id: "beisong1111.xingzhou", name: "邢州", zhou: "河北西路", seat: "龍岡", anchors: ["沙河", "任", "堯山", "平鄉", "內丘", "南和"], aliases: [{name: "信德府"}]}
+  - {id: "beisong1111.anlijun", name: "安利軍", zhou: "河北西路", seat: "黎陽", anchors: ["衛"], aliases: [{name: "濬州"}]}
+  - {id: "beisong1111.huaizhou", name: "懷州", zhou: "河北西路", seat: "河內", anchors: ["修武"]}
+  - {id: "beisong1111.weizhou-hebeixilu", name: "衛州", zhou: "河北西路", seat: "汲", anchors: ["共城"]}
+  - {id: "beisong1111.mingzhou", name: "洺州", zhou: "河北西路", seat: "永年", anchors: ["肥鄉", "平恩", "曲周"]}
+  - {id: "beisong1111.shenzhou", name: "深州", zhou: "河北西路", seat: "靜安", anchors: ["束鹿", "安平", "饒陽"]}
+  - {id: "beisong1111.cizhou", name: "磁州", zhou: "河北西路", seat: "滏陽", anchors: ["邯鄲", "武安"]}
+  - {id: "beisong1111.qizhou-hebeixilu", name: "祁州", zhou: "河北西路", seat: "蒲陰", anchors: ["鼓城", "深澤"]}
+  - {id: "beisong1111.zhaozhou", name: "趙州", zhou: "河北西路", seat: "平棘", anchors: ["甯晉", "臨城", "高邑", "隆平", "柏鄉", "贊皇"], aliases: [{name: "慶源府"}]}
+  - {id: "beisong1111.baozhou", name: "保州", zhou: "河北西路", seat: "保塞"}
+  - {id: "beisong1111.ansujun", name: "安肅軍", zhou: "河北西路", seat: "安肅"}
+  - {id: "beisong1111.yongningjun", name: "永寧軍", zhou: "河北西路", seat: "博野"}
+  - {id: "beisong1111.guangxinjun", name: "廣信軍", zhou: "河北西路", seat: "遂城"}
+  - {id: "beisong1111.shunanjun", name: "順安軍", zhou: "河北西路", seat: "高陽"}
+  # 河東路
+  - {id: "beisong1111.taiyuanfu", name: "太原府", zhou: "河東路", seat: "陽曲", anchors: ["太谷", "榆次", "交城", "文水", "祁"]}
+  - {id: "beisong1111.longdefu", name: "隆德府", zhou: "河東路", seat: "上黨", anchors: ["屯留", "潞城", "壺關", "長子", "黎城"], aliases: [{name: "潞州"}]}
+  - {id: "beisong1111.jinzhou-hedonglu", name: "晉州", zhou: "河東路", seat: "臨汾", anchors: ["洪洞", "襄陵", "趙城", "汾西", "霍邑", "冀氏", "岳陽", "和川"], aliases: [{name: "平陽府"}]}
+  - {id: "beisong1111.jiangzhou", name: "絳州", zhou: "河東路", seat: "正平", anchors: ["曲沃", "太平", "稷山", "絳", "垣曲"]}
+  - {id: "beisong1111.zezhou", name: "澤州", zhou: "河東路", seat: "晉城", anchors: ["高平", "陽城", "端氏", "沁水"]}
+  - {id: "beisong1111.daizhou", name: "代州", zhou: "河東路", seat: "雁門", anchors: ["崞", "五臺", "繁畤"]}
+  - {id: "beisong1111.xinzhou", name: "忻州", zhou: "河東路", seat: "秀容", anchors: ["定襄"]}
+  - {id: "beisong1111.fenzhou", name: "汾州", zhou: "河東路", seat: "西河", anchors: ["平遙", "介休", "靈石", "孝義"]}
+  - {id: "beisong1111.liaozhou", name: "遼州", zhou: "河東路", seat: "遼山", anchors: ["和順", "榆社", "平城"]}
+  - {id: "beisong1111.xianzhou", name: "憲州", zhou: "河東路", seat: "靜樂"}
+  - {id: "beisong1111.lanzhou", name: "嵐州", zhou: "河東路", seat: "宜芳", anchors: ["樓煩"]}
+  - {id: "beisong1111.shizhou", name: "石州", zhou: "河東路", seat: "離石", anchors: ["平夷", "方山"]}
+  - {id: "beisong1111.xizhou", name: "隰州", zhou: "河東路", seat: "隰川", anchors: ["溫泉", "蒲", "石樓", "永和"]}
+  - {id: "beisong1111.cizhou-hedonglu", name: "慈州", zhou: "河東路", seat: "吉鄉"}
+  - {id: "beisong1111.linzhou", name: "麟州", zhou: "河東路", seat: "新秦"}
+  - {id: "beisong1111.fuzhou", name: "府州", zhou: "河東路", seat: "府谷"}
+  - {id: "beisong1111.fengzhou", name: "豐州", zhou: "河東路", seat: "豐州故城"}
+  - {id: "beisong1111.weishengjun", name: "威勝軍", zhou: "河東路", seat: "銅鞮", anchors: ["武鄉", "沁源", "綿上"]}
+  - {id: "beisong1111.pingdingjun", name: "平定軍", zhou: "河東路", seat: "平定", anchors: ["樂平"]}
+  - {id: "beisong1111.kelanjun", name: "岢嵐軍", zhou: "河東路", seat: "嵐谷"}
+  - {id: "beisong1111.ninghuajun", name: "寧化軍", zhou: "河東路", seat: "寧化"}
+  - {id: "beisong1111.huoshanjun", name: "火山軍", zhou: "河東路", seat: "火山軍城"}
+  - {id: "beisong1111.baodejun", name: "保德軍", zhou: "河東路", seat: "保德軍城"}
+  - {id: "beisong1111.jinningjun", name: "晉寧軍", zhou: "河東路", seat: "葭蘆寨", anchors: ["定胡", "臨泉"]}
+  # 永興軍路
+  - {id: "beisong1111.jingzhaofu", name: "京兆府", zhou: "永興軍路", seat: "長安", anchors: ["鄠", "藍田", "涇陽", "櫟陽", "興平", "臨潼", "醴泉", "武功", "乾祐"]}
+  - {id: "beisong1111.hezhongfu", name: "河中府", zhou: "永興軍路", seat: "河東", anchors: ["臨晉", "猗氏", "虞鄉", "萬泉", "榮河"]}
+  - {id: "beisong1111.jiezhou", name: "解州", zhou: "永興軍路", seat: "解", anchors: ["聞喜", "安邑"]}
+  - {id: "beisong1111.shanzhou", name: "陝州", zhou: "永興軍路", seat: "陝", anchors: ["平陸", "夏", "靈寶", "芮城", "閿鄉"]}
+  - {id: "beisong1111.shangzhou", name: "商州", zhou: "永興軍路", seat: "上洛", anchors: ["商洛", "洛南", "豐陽", "上津"]}
+  - {id: "beisong1111.guozhou", name: "虢州", zhou: "永興軍路", seat: "虢略", anchors: ["盧氏", "朱陽", "欒川"]}
+  - {id: "beisong1111.tongzhou", name: "同州", zhou: "永興軍路", seat: "馮翊", anchors: ["澄城", "朝邑", "郃陽", "白水", "韓城"]}
+  - {id: "beisong1111.huazhou-yongxingjunlu", name: "華州", zhou: "永興軍路", seat: "鄭", anchors: ["下邽", "蒲城", "華陰", "渭南"]}
+  - {id: "beisong1111.yaozhou", name: "耀州", zhou: "永興軍路", seat: "華原", anchors: ["富平", "三原", "雲陽"]}
+  - {id: "beisong1111.yananfu", name: "延安府", zhou: "永興軍路", seat: "膚施", anchors: ["甘泉"]}
+  - {id: "beisong1111.fuzhou-yongxingjunlu", name: "鄜州", zhou: "永興軍路", seat: "洛交"}
+  - {id: "beisong1111.danzhou-yongxingjunlu", name: "丹州", zhou: "永興軍路", seat: "宜川"}
+  - {id: "beisong1111.fangzhou-yongxingjunlu", name: "坊州", zhou: "永興軍路", seat: "中部", anchors: ["宜君"]}
+  - {id: "beisong1111.baoanjun", name: "保安軍", zhou: "永興軍路", seat: "保安軍城"}
+  - {id: "beisong1111.suidejun", name: "綏德軍", zhou: "永興軍路", seat: "綏德城", anchors: ["米脂寨", "義合寨"]}
+  - {id: "beisong1111.yinchuancheng", name: "銀川城", zhou: "永興軍路", seat: "永樂城", frontier: true}
+  - {id: "beisong1111.qingzhou-yongxingjunlu", name: "慶州", zhou: "永興軍路", seat: "安化", aliases: [{name: "慶陽府"}]}
+  - {id: "beisong1111.huanzhou", name: "環州", zhou: "永興軍路", seat: "通遠"}
+  - {id: "beisong1111.binzhou-yongxingjunlu", name: "邠州", zhou: "永興軍路", seat: "新平", anchors: ["宜祿", "三水", "淳化"]}
+  - {id: "beisong1111.ningzhou", name: "寧州", zhou: "永興軍路", seat: "定安"}
+  - {id: "beisong1111.dingbianjun", name: "定邊軍", zhou: "永興軍路", seat: "定邊軍城"}
+  # 秦鳳路
+  - {id: "beisong1111.qinzhou", name: "秦州", zhou: "秦鳳路", seat: "成紀"}
+  - {id: "beisong1111.fengxiangfu", name: "鳳翔府", zhou: "秦鳳路", seat: "天興", anchors: ["岐山", "盩厔", "郿", "麟遊"]}
+  - {id: "beisong1111.longzhou", name: "隴州", zhou: "秦鳳路", seat: "汧源", anchors: ["汧陽", "吳山"]}
+  - {id: "beisong1111.chengzhou", name: "成州", zhou: "秦鳳路", seat: "同谷"}
+  - {id: "beisong1111.fengzhou-qinfenglu", name: "鳳州", zhou: "秦鳳路", seat: "梁泉"}
+  - {id: "beisong1111.jiezhou-qinfenglu", name: "階州", zhou: "秦鳳路", seat: "福津"}
+  - {id: "beisong1111.weizhou-qinfenglu", name: "渭州", zhou: "秦鳳路", seat: "平涼", anchors: ["華亭"]}
+  - {id: "beisong1111.jingzhou", name: "涇州", zhou: "秦鳳路", seat: "保定"}
+  - {id: "beisong1111.yuanzhou", name: "原州", zhou: "秦鳳路", seat: "臨涇"}
+  - {id: "beisong1111.deshunjun", name: "德順軍", zhou: "秦鳳路", seat: "隴幹"}
+  - {id: "beisong1111.zhenrongjun", name: "鎮戎軍", zhou: "秦鳳路", seat: "鎮戎軍城"}
+  - {id: "beisong1111.huizhou", name: "會州", zhou: "秦鳳路", seat: "敷文"}
+  - {id: "beisong1111.huaidejun", name: "懷德軍", zhou: "秦鳳路", seat: "平夏城"}
+  - {id: "beisong1111.xianzhou-qinfenglu", name: "西安州", zhou: "秦鳳路", seat: "西安州城"}
+  - {id: "beisong1111.xizhou-qinfenglu", name: "熙州", zhou: "秦鳳路", seat: "狄道"}
+  - {id: "beisong1111.hezhou", name: "河州", zhou: "秦鳳路", seat: "河州故城"}
+  - {id: "beisong1111.gongzhou", name: "鞏州", zhou: "秦鳳路", seat: "隴西"}
+  - {id: "beisong1111.minzhou", name: "岷州", zhou: "秦鳳路", seat: "岷州城", anchors: ["祐川"]}
+  - {id: "beisong1111.lanzhou-qinfenglu", name: "蘭州", zhou: "秦鳳路", seat: "蘭泉"}
+  - {id: "beisong1111.taozhou", name: "洮州", zhou: "秦鳳路", seat: "洮州故城"}
+  - {id: "beisong1111.kuozhou", name: "廓州", zhou: "秦鳳路", seat: "寧塞城"}
+  - {id: "beisong1111.huangzhou", name: "湟州", zhou: "秦鳳路", seat: "邈川", aliases: [{name: "樂州"}]}
+  - {id: "beisong1111.xiningzhou", name: "西寧州", zhou: "秦鳳路", seat: "青唐城"}
+  - {id: "beisong1111.jishijun", name: "積石軍", zhou: "秦鳳路", seat: "溪哥城"}
+  # 淮南東路
+  - {id: "beisong1111.yangzhou", name: "揚州", zhou: "淮南東路", seat: "江都", anchors: ["泰興"]}
+  - {id: "beisong1111.bozhou-huainandonglu", name: "亳州", zhou: "淮南東路", seat: "譙", anchors: ["城父", "酇", "鹿邑", "蒙城"]}
+  - {id: "beisong1111.suzhou", name: "宿州", zhou: "淮南東路", seat: "符離", anchors: ["蘄", "臨渙"]}
+  - {id: "beisong1111.chuzhou", name: "楚州", zhou: "淮南東路", seat: "山陽", anchors: ["鹽城", "淮陰", "寶應"]}
+  - {id: "beisong1111.haizhou", name: "海州", zhou: "淮南東路", seat: "朐山", anchors: ["懷仁", "東海"]}
+  - {id: "beisong1111.taizhou", name: "泰州", zhou: "淮南東路", seat: "海陵", anchors: ["如皋"]}
+  - {id: "beisong1111.sizhou", name: "泗州", zhou: "淮南東路", seat: "臨淮"}
+  - {id: "beisong1111.chuzhou-huainandonglu", name: "滁州", zhou: "淮南東路", seat: "清流", anchors: ["全椒", "來安"]}
+  - {id: "beisong1111.zhenzhou", name: "真州", zhou: "淮南東路", seat: "揚子", anchors: ["六合"]}
+  - {id: "beisong1111.tongzhou-huainandonglu", name: "通州", zhou: "淮南東路", seat: "靜海", anchors: ["海門"]}
+  - {id: "beisong1111.gaoyoujun", name: "高郵軍", zhou: "淮南東路", seat: "高郵", anchors: ["興化"]}
+  - {id: "beisong1111.lianshuijun", name: "漣水軍", zhou: "淮南東路", seat: "漣水", aliases: [{name: "安東州"}]}
+  # 淮南西路
+  - {id: "beisong1111.shouchunfu", name: "壽春府", zhou: "淮南西路", seat: "下蔡", anchors: ["安豐", "壽春"]}
+  - {id: "beisong1111.luzhou", name: "廬州", zhou: "淮南西路", seat: "合肥", anchors: ["舒城"]}
+  - {id: "beisong1111.qizhou-huainanxilu", name: "蘄州", zhou: "淮南西路", seat: "蘄春", anchors: ["蘄水", "廣濟", "黃梅", "羅田"]}
+  - {id: "beisong1111.hezhou-huainanxilu", name: "和州", zhou: "淮南西路", seat: "歷陽", anchors: ["含山", "烏江"]}
+  - {id: "beisong1111.shuzhou", name: "舒州", zhou: "淮南西路", seat: "懷寧", anchors: ["桐城", "宿松", "望江", "太湖"], aliases: [{name: "安慶府"}]}
+  - {id: "beisong1111.haozhou", name: "濠州", zhou: "淮南西路", seat: "鍾離", anchors: ["定遠"]}
+  - {id: "beisong1111.guangzhou", name: "光州", zhou: "淮南西路", seat: "定城", anchors: ["固始", "光山", "仙居"]}
+  - {id: "beisong1111.huangzhou-huainanxilu", name: "黃州", zhou: "淮南西路", seat: "黃岡", anchors: ["黃陂", "麻城"]}
+  - {id: "beisong1111.wuweijun", name: "無為軍", zhou: "淮南西路", seat: "無為", anchors: ["廬江"]}
+  # 兩浙路
+  - {id: "beisong1111.hangzhou", name: "杭州", zhou: "兩浙路", seat: "錢塘", anchors: ["臨安", "富陽", "於潛", "新城", "鹽官", "昌化"], aliases: [{name: "臨安府"}]}
+  - {id: "beisong1111.yuezhou", name: "越州", zhou: "兩浙路", seat: "會稽", anchors: ["諸暨", "餘姚", "上虞", "蕭山", "新昌"], aliases: [{name: "紹興府"}]}
+  - {id: "beisong1111.pingjiangfu", name: "平江府", zhou: "兩浙路", seat: "吳", anchors: ["常熟", "吳江"]}
+  - {id: "beisong1111.zhenjiangfu", name: "鎮江府", zhou: "兩浙路", seat: "丹徒", anchors: ["丹陽"]}
+  - {id: "beisong1111.huzhou", name: "湖州", zhou: "兩浙路", seat: "烏程", anchors: ["安吉", "長興", "德清", "武康"]}
+  - {id: "beisong1111.wuzhou", name: "婺州", zhou: "兩浙路", seat: "金華", anchors: ["義烏", "永康", "武義", "浦江", "蘭溪", "東陽"]}
+  - {id: "beisong1111.mingzhou-liangzhelu", name: "明州", zhou: "兩浙路", seat: "鄞", anchors: ["奉化", "定海", "昌國"], aliases: [{name: "慶元府"}]}
+  - {id: "beisong1111.changzhou", name: "常州", zhou: "兩浙路", seat: "晉陵", anchors: ["宜興", "無錫"]}
+  - {id: "beisong1111.wenzhou", name: "溫州", zhou: "兩浙路", seat: "永嘉", aliases: [{name: "瑞安府"}]}
+  - {id: "beisong1111.taizhou-liangzhelu", name: "台州", zhou: "兩浙路", seat: "臨海", anchors: ["寧海", "天台", "仙居"]}
+  - {id: "beisong1111.chuzhou-liangzhelu", name: "處州", zhou: "兩浙路", seat: "麗水", anchors: ["松陽", "遂昌", "縉雲", "青田"]}
+  - {id: "beisong1111.quzhou", name: "衢州", zhou: "兩浙路", seat: "西安", anchors: ["開化"]}
+  - {id: "beisong1111.muzhou", name: "睦州", zhou: "兩浙路", seat: "建德", anchors: ["分水", "遂安", "壽昌"], aliases: [{name: "建德府"}]}
+  - {id: "beisong1111.xiuzhou", name: "秀州", zhou: "兩浙路", seat: "嘉興", anchors: ["華亭", "海鹽", "崇德"], aliases: [{name: "嘉興府"}]}
+  # 江南東路
+  - {id: "beisong1111.jiangningfu", name: "江寧府", zhou: "江南東路", seat: "上元", anchors: ["句容", "溧水", "溧陽"]}
+  - {id: "beisong1111.xuanzhou", name: "宣州", zhou: "江南東路", seat: "宣城", anchors: ["南陵", "寧國", "旌德", "太平", "涇"], aliases: [{name: "寧國府"}]}
+  - {id: "beisong1111.shezhou", name: "歙州", zhou: "江南東路", seat: "歙", anchors: ["祁門", "婺源", "黟"], aliases: [{name: "徽州"}]}
+  - {id: "beisong1111.chizhou", name: "池州", zhou: "江南東路", seat: "貴池", anchors: ["青陽", "石埭", "東流"]}
+  - {id: "beisong1111.raozhou", name: "饒州", zhou: "江南東路", seat: "鄱陽", anchors: ["浮梁", "樂平", "德興", "安仁"]}
+  - {id: "beisong1111.xinzhou-jiangnandonglu", name: "信州", zhou: "江南東路", seat: "上饒", anchors: ["玉山", "弋陽", "貴溪", "鉛山", "永豐"]}
+  - {id: "beisong1111.taipingzhou", name: "太平州", zhou: "江南東路", seat: "當塗", anchors: ["蕪湖"]}
+  - {id: "beisong1111.nankangjun", name: "南康軍", zhou: "江南東路", seat: "星子", anchors: ["都昌"]}
+  - {id: "beisong1111.guangdejun", name: "廣德軍", zhou: "江南東路", seat: "廣德", anchors: ["建平"]}
+  # 江南西路
+  - {id: "beisong1111.hongzhou", name: "洪州", zhou: "江南西路", seat: "南昌", anchors: ["奉新", "豐城", "分寧", "武寧", "靖安", "進賢"], aliases: [{name: "隆興府"}]}
+  - {id: "beisong1111.jiangzhou-jiangnanxilu", name: "江州", zhou: "江南西路", seat: "德化", anchors: ["德安", "瑞昌", "湖口", "彭澤"]}
+  - {id: "beisong1111.qianzhou", name: "虔州", zhou: "江南西路", seat: "贛", anchors: ["虔化", "興國", "信豐", "雩都", "會昌", "安遠", "龍南"], aliases: [{name: "贛州"}]}
+  - {id: "beisong1111.jizhou-jiangnanxilu", name: "吉州", zhou: "江南西路", seat: "廬陵", anchors: ["吉水", "安福", "太和", "龍泉", "永新", "永豐", "萬安"]}
+  - {id: "beisong1111.yuanzhou-jiangnanxilu", name: "袁州", zhou: "江南西路", seat: "宜春", anchors: ["分宜", "萍鄉", "萬載"]}
+  - {id: "beisong1111.fuzhou-jiangnanxilu", name: "撫州", zhou: "江南西路", seat: "臨川", anchors: ["崇仁", "宜黃", "金溪"]}
+  - {id: "beisong1111.yunzhou-jiangnanxilu", name: "筠州", zhou: "江南西路", seat: "高安", anchors: ["上高", "新昌"], aliases: [{name: "瑞州"}]}
+  - {id: "beisong1111.xingguojun", name: "興國軍", zhou: "江南西路", seat: "永興", anchors: ["大冶", "通山"]}
+  - {id: "beisong1111.nananjun", name: "南安軍", zhou: "江南西路", seat: "大庾", anchors: ["南康", "上猶"]}
+  - {id: "beisong1111.linjiangjun", name: "臨江軍", zhou: "江南西路", seat: "清江", anchors: ["新淦"]}
+  - {id: "beisong1111.jianchangjun", name: "建昌軍", zhou: "江南西路", seat: "南城", anchors: ["南豐"]}
+  # 荊湖北路
+  - {id: "beisong1111.jianglingfu", name: "江陵府", zhou: "荊湖北路", seat: "江陵", anchors: ["公安", "潛江", "監利", "松滋", "石首", "枝江", "建寧"]}
+  - {id: "beisong1111.ezhou", name: "鄂州", zhou: "荊湖北路", seat: "江夏", anchors: ["崇陽", "蒲圻", "咸寧", "通城", "嘉魚"]}
+  - {id: "beisong1111.deanfu", name: "德安府", zhou: "荊湖北路", seat: "安陸", anchors: ["應城", "孝感", "應山", "雲夢"]}
+  - {id: "beisong1111.fuzhou-jinghubeilu", name: "復州", zhou: "荊湖北路", seat: "景陵", anchors: ["玉沙"]}
+  - {id: "beisong1111.dingzhou", name: "鼎州", zhou: "荊湖北路", seat: "武陵", anchors: ["桃源", "沅江"], aliases: [{name: "常德府"}]}
+  - {id: "beisong1111.lizhou", name: "澧州", zhou: "荊湖北路", seat: "澧陽", anchors: ["安鄉", "石門", "慈利"]}
+  - {id: "beisong1111.xiazhou", name: "峽州", zhou: "荊湖北路", seat: "夷陵", anchors: ["宜都", "遠安"]}
+  - {id: "beisong1111.yuezhou-jinghubeilu", name: "岳州", zhou: "荊湖北路", seat: "巴陵", anchors: ["華容", "平江", "臨湘"]}
+  - {id: "beisong1111.guizhou", name: "歸州", zhou: "荊湖北路", seat: "秭歸", anchors: ["巴東", "興山"]}
+  - {id: "beisong1111.chenzhou-jinghubeilu", name: "辰州", zhou: "荊湖北路", seat: "沅陵", anchors: ["辰溪", "盧溪"]}
+  - {id: "beisong1111.yuanzhou-jinghubeilu", name: "沅州", zhou: "荊湖北路", seat: "盧陽", anchors: ["麻陽", "黔陽"]}
+  - {id: "beisong1111.jingzhou-jinghubeilu", name: "靖州", zhou: "荊湖北路", seat: "永平", anchors: ["會同"]}
+  - {id: "beisong1111.jingmenjun", name: "荊門軍", zhou: "荊湖北路", seat: "長林", anchors: ["當陽"]}
+  - {id: "beisong1111.hanyangjun", name: "漢陽軍", zhou: "荊湖北路", seat: "漢陽", anchors: ["漢川"]}
+  # 荊湖南路
+  - {id: "beisong1111.tanzhou", name: "潭州", zhou: "荊湖南路", seat: "長沙", anchors: ["衡山", "安化", "醴陵", "攸", "湘鄉", "湘潭", "益陽", "瀏陽", "湘陰", "寧鄉"]}
+  - {id: "beisong1111.hengzhou", name: "衡州", zhou: "荊湖南路", seat: "衡陽", anchors: ["耒陽", "常寧", "安仁"]}
+  - {id: "beisong1111.daozhou", name: "道州", zhou: "荊湖南路", seat: "營道", anchors: ["江華", "寧遠", "永明"]}
+  - {id: "beisong1111.yongzhou", name: "永州", zhou: "荊湖南路", seat: "零陵", anchors: ["祁陽", "東安"]}
+  - {id: "beisong1111.chenzhou-jinghunanlu", name: "郴州", zhou: "荊湖南路", seat: "郴", anchors: ["桂陽", "宜章"]}
+  - {id: "beisong1111.shaozhou", name: "邵州", zhou: "荊湖南路", seat: "邵陽", anchors: ["新化"], aliases: [{name: "寶慶府"}]}
+  - {id: "beisong1111.quanzhou", name: "全州", zhou: "荊湖南路", seat: "清湘", anchors: ["灌陽"]}
+  - {id: "beisong1111.guiyangjian", name: "桂陽監", zhou: "荊湖南路", seat: "平陽", anchors: ["藍山"], aliases: [{name: "桂陽軍"}]}
+  - {id: "beisong1111.wugangjun", name: "武岡軍", zhou: "荊湖南路", seat: "武岡", anchors: ["綏寧", "臨岡"]}
+  # 福建路
+  - {id: "beisong1111.fuzhou-fujianlu", name: "福州", zhou: "福建路", seat: "閩", anchors: ["福清", "古田", "永福", "長溪", "長樂", "羅源", "閩清", "寧德", "懷安", "連江"]}
+  - {id: "beisong1111.jianzhou", name: "建州", zhou: "福建路", seat: "建安", anchors: ["浦城", "松溪", "崇安"], aliases: [{name: "建寧府"}]}
+  - {id: "beisong1111.quanzhou-fujianlu", name: "泉州", zhou: "福建路", seat: "晉江", anchors: ["南安", "同安", "惠安", "永春", "德化"]}
+  - {id: "beisong1111.nanjianzhou", name: "南劍州", zhou: "福建路", seat: "劍浦", anchors: ["將樂", "順昌", "沙"]}
+  - {id: "beisong1111.zhangzhou", name: "漳州", zhou: "福建路", seat: "龍溪", anchors: ["漳浦", "長泰"]}
+  - {id: "beisong1111.tingzhou", name: "汀州", zhou: "福建路", seat: "長汀", anchors: ["寧化", "上杭", "武平", "清流"]}
+  - {id: "beisong1111.shaowujun", name: "邵武軍", zhou: "福建路", seat: "邵武", anchors: ["光澤", "泰寧", "建寧"]}
+  - {id: "beisong1111.xinghuajun", name: "興化軍", zhou: "福建路", seat: "莆田", anchors: ["興化"]}
+  # 成都府路
+  - {id: "beisong1111.chengdoufu", name: "成都府", zhou: "成都府路", seat: "成都", anchors: ["新都", "郫", "雙流", "溫江", "新繁", "廣都", "靈泉"]}
+  - {id: "beisong1111.meizhou", name: "眉州", zhou: "成都府路", seat: "眉山", anchors: ["彭山", "青神"]}
+  - {id: "beisong1111.shuzhou-chengdoufulu", name: "蜀州", zhou: "成都府路", seat: "晉原", anchors: ["新津", "永康"], aliases: [{name: "崇慶府"}]}
+  - {id: "beisong1111.pengzhou", name: "彭州", zhou: "成都府路", seat: "九隴"}
+  - {id: "beisong1111.mianzhou", name: "綿州", zhou: "成都府路", seat: "巴西", anchors: ["彰明", "魏城", "羅江", "鹽泉"]}
+  - {id: "beisong1111.hanzhou", name: "漢州", zhou: "成都府路", seat: "雒", anchors: ["什邡", "德陽"]}
+  - {id: "beisong1111.jiazhou", name: "嘉州", zhou: "成都府路", seat: "龍遊", anchors: ["峨眉", "犍為"], aliases: [{name: "嘉定府"}]}
+  - {id: "beisong1111.qiongzhou", name: "邛州", zhou: "成都府路", seat: "臨邛", anchors: ["依政", "安仁", "大邑", "蒲江", "火井"]}
+  - {id: "beisong1111.jianzhou-chengdoufulu", name: "簡州", zhou: "成都府路", seat: "陽安", anchors: ["平泉"]}
+  - {id: "beisong1111.lizhou-chengdoufulu", name: "黎州", zhou: "成都府路", seat: "漢源"}
+  - {id: "beisong1111.yazhou", name: "雅州", zhou: "成都府路", seat: "嚴道", anchors: ["盧山", "名山", "榮經", "百丈"]}
+  - {id: "beisong1111.maozhou", name: "茂州", zhou: "成都府路", seat: "汶山", anchors: ["汶川"]}
+  - {id: "beisong1111.weizhou-chengdoufulu", name: "威州", zhou: "成都府路", seat: "保寧"}
+  - {id: "beisong1111.yongkangjun", name: "永康軍", zhou: "成都府路", seat: "導江"}
+  - {id: "beisong1111.lingjingjian", name: "陵井監", zhou: "成都府路", seat: "陵井城", anchors: ["仁壽", "井研"], aliases: [{name: "仙井監"}]}
+  - {id: "beisong1111.shiquanjun", name: "石泉軍", zhou: "成都府路", seat: "石泉", anchors: ["龍安"]}
+  # 梓州路
+  - {id: "beisong1111.zizhou-zizhoulu", name: "梓州", zhou: "梓州路", seat: "郪", anchors: ["中江", "涪城", "射洪", "鹽亭", "通泉", "飛烏", "銅山", "東關"], aliases: [{name: "潼川府"}]}
+  - {id: "beisong1111.suizhou-zizhoulu", name: "遂州", zhou: "梓州路", seat: "小溪", anchors: ["蓬溪", "長江", "青石", "遂寧"], aliases: [{name: "遂寧府"}]}
+  - {id: "beisong1111.guozhou-zizhoulu", name: "果州", zhou: "梓州路", seat: "南充", anchors: ["西充"], aliases: [{name: "順慶府"}]}
+  - {id: "beisong1111.zizhou-zizhoulu-panshi", name: "資州", zhou: "梓州路", seat: "磐石", anchors: ["資陽", "龍水"]}
+  - {id: "beisong1111.puzhou-zizhoulu", name: "普州", zhou: "梓州路", seat: "安岳", anchors: ["安居", "樂至"]}
+  - {id: "beisong1111.changzhou-zizhoulu", name: "昌州", zhou: "梓州路", seat: "大足", anchors: ["昌元", "永川"]}
+  - {id: "beisong1111.rongzhou", name: "戎州", zhou: "梓州路", seat: "僰道", anchors: ["南溪"], aliases: [{name: "敘州"}]}
+  - {id: "beisong1111.luzhou-zizhoulu", name: "瀘州", zhou: "梓州路", seat: "瀘川", anchors: ["江安"]}
+  - {id: "beisong1111.hezhou-zizhoulu", name: "合州", zhou: "梓州路", seat: "石照", anchors: ["巴川", "赤水", "銅梁"]}
+  - {id: "beisong1111.rongzhou-zizhoulu", name: "榮州", zhou: "梓州路", seat: "榮德", anchors: ["威遠", "資官", "應靈"]}
+  - {id: "beisong1111.quzhou-zizhoulu", name: "渠州", zhou: "梓州路", seat: "流江", anchors: ["鄰水", "鄰山"]}
+  - {id: "beisong1111.huaianjun", name: "懷安軍", zhou: "梓州路", seat: "金水", anchors: ["金堂"]}
+  - {id: "beisong1111.guanganjun", name: "廣安軍", zhou: "梓州路", seat: "渠江", anchors: ["岳池", "新明"], aliases: [{name: "寧西軍"}]}
+  - {id: "beisong1111.fushunjian", name: "富順監", zhou: "梓州路", seat: "富順監城"}
+  - {id: "beisong1111.chunzhou", name: "純州", zhou: "梓州路", seat: "九支城"}
+  - {id: "beisong1111.zizhou-zizhoulu-wudoucheng", name: "滋州", zhou: "梓州路", seat: "武都城"}
+  # 利州路
+  - {id: "beisong1111.xingyuanfu", name: "興元府", zhou: "利州路", seat: "南鄭", anchors: ["城固", "褒城", "西"]}
+  - {id: "beisong1111.lizhou-lizhoulu", name: "利州", zhou: "利州路", seat: "綿谷", anchors: ["葭萌", "嘉川", "昭化"]}
+  - {id: "beisong1111.yangzhou-lizhoulu", name: "洋州", zhou: "利州路", seat: "興道", anchors: ["西鄉"]}
+  - {id: "beisong1111.langzhou", name: "閬州", zhou: "利州路", seat: "閬中", anchors: ["蒼溪", "南部", "新井", "奉國", "新政", "西水"]}
+  - {id: "beisong1111.jianzhou-lizhoulu", name: "劍州", zhou: "利州路", seat: "普安", anchors: ["梓潼", "武連", "普成", "劍門"], aliases: [{name: "隆慶府"}]}
+  - {id: "beisong1111.bazhou-lizhoulu", name: "巴州", zhou: "利州路", seat: "化城", anchors: ["難江", "曾口", "通江"]}
+  - {id: "beisong1111.wenzhou-lizhoulu", name: "文州", zhou: "利州路", seat: "曲水"}
+  - {id: "beisong1111.xingzhou-lizhoulu", name: "興州", zhou: "利州路", seat: "順政", anchors: ["長舉"], aliases: [{name: "沔州"}]}
+  - {id: "beisong1111.pengzhou-lizhoulu", name: "蓬州", zhou: "利州路", seat: "蓬池", anchors: ["營山", "伏虞", "相如"]}
+  - {id: "beisong1111.longzhou-lizhoulu", name: "龍州", zhou: "利州路", seat: "江油", anchors: ["清川"], aliases: [{name: "政州"}]}
+  # 夔州路
+  - {id: "beisong1111.kuizhou", name: "夔州", zhou: "夔州路", seat: "奉節", anchors: ["巫山"]}
+  - {id: "beisong1111.qianzhou-kuizhoulu", name: "黔州", zhou: "夔州路", seat: "彭水", anchors: ["黔江"], aliases: [{name: "紹慶府"}]}
+  - {id: "beisong1111.shizhou-kuizhoulu", name: "施州", zhou: "夔州路", seat: "清江", anchors: ["建始"]}
+  - {id: "beisong1111.zhongzhou", name: "忠州", zhou: "夔州路", seat: "臨江", anchors: ["墊江", "南賓"], aliases: [{name: "咸淳府"}]}
+  - {id: "beisong1111.wanzhou", name: "萬州", zhou: "夔州路", seat: "南浦", anchors: ["武寧"]}
+  - {id: "beisong1111.kaizhou", name: "開州", zhou: "夔州路", seat: "開江", anchors: ["清水"]}
+  - {id: "beisong1111.dazhou", name: "達州", zhou: "夔州路", seat: "通川", anchors: ["永睦", "新寧", "東鄉"]}
+  - {id: "beisong1111.fuzhou-kuizhoulu", name: "涪州", zhou: "夔州路", seat: "涪陵", anchors: ["樂溫", "武龍"]}
+  - {id: "beisong1111.gongzhou-kuizhoulu", name: "恭州", zhou: "夔州路", seat: "巴", anchors: ["江津", "壁山"], aliases: [{name: "重慶府"}, {name: "渝州"}]}
+  - {id: "beisong1111.yunanjun", name: "雲安軍", zhou: "夔州路", seat: "雲安"}
+  - {id: "beisong1111.liangshanjun", name: "梁山軍", zhou: "夔州路", seat: "梁山"}
+  - {id: "beisong1111.nanpingjun", name: "南平軍", zhou: "夔州路", seat: "南川", anchors: ["隆化"]}
+  - {id: "beisong1111.daningjian", name: "大寧監", zhou: "夔州路", seat: "大昌"}
+  - {id: "beisong1111.zhenzhou-kuizhoulu", name: "珍州", zhou: "夔州路", seat: "樂源城"}
+  - {id: "beisong1111.bozhou-kuizhoulu", name: "播州", zhou: "夔州路", seat: "播州城"}
+  - {id: "beisong1111.zunyijun", name: "遵義軍", zhou: "夔州路", seat: "遵義軍城"}
+  - {id: "beisong1111.chengzhou-kuizhoulu", name: "承州", zhou: "夔州路", seat: "都上城"}
+  - {id: "beisong1111.qinzhou-kuizhoulu", name: "溱州", zhou: "夔州路", seat: "溱溪城"}
+  # 廣南東路
+  - {id: "beisong1111.guangzhou-guangnandonglu", name: "廣州", zhou: "廣南東路", seat: "南海", anchors: ["增城", "清遠", "懷集", "新會", "信安"]}
+  - {id: "beisong1111.shaozhou-guangnandonglu", name: "韶州", zhou: "廣南東路", seat: "曲江", anchors: ["翁源", "樂昌", "建福"]}
+  - {id: "beisong1111.xunzhou", name: "循州", zhou: "廣南東路", seat: "龍川", anchors: ["興寧", "長樂"]}
+  - {id: "beisong1111.chaozhou", name: "潮州", zhou: "廣南東路", seat: "海陽", anchors: ["潮陽"]}
+  - {id: "beisong1111.lianzhou", name: "連州", zhou: "廣南東路", seat: "桂陽", anchors: ["陽山", "連山"]}
+  - {id: "beisong1111.meizhou-guangnandonglu", name: "梅州", zhou: "廣南東路", seat: "程鄉"}
+  - {id: "beisong1111.xiongzhou-guangnandonglu", name: "雄州", zhou: "廣南東路", seat: "保昌", anchors: ["始興"], aliases: [{name: "南雄州"}]}
+  - {id: "beisong1111.yingzhou-guangnandonglu", name: "英州", zhou: "廣南東路", seat: "真陽", anchors: ["浛光"], aliases: [{name: "英德府"}]}
+  - {id: "beisong1111.hezhou-guangnandonglu", name: "賀州", zhou: "廣南東路", seat: "臨賀", anchors: ["富川", "桂嶺"]}
+  - {id: "beisong1111.fengzhou-guangnandonglu", name: "封州", zhou: "廣南東路", seat: "封川", anchors: ["開建"]}
+  - {id: "beisong1111.duanzhou", name: "端州", zhou: "廣南東路", seat: "高要", anchors: ["四會"], aliases: [{name: "肇慶府"}]}
+  - {id: "beisong1111.xinzhou-guangnandonglu", name: "新州", zhou: "廣南東路", seat: "新興"}
+  - {id: "beisong1111.kangzhou", name: "康州", zhou: "廣南東路", seat: "端溪", anchors: ["瀧水"], aliases: [{name: "德慶府"}]}
+  - {id: "beisong1111.enzhou-guangnandonglu", name: "恩州", zhou: "廣南東路", seat: "陽江", anchors: ["陽春"], aliases: [{name: "南恩州"}]}
+  - {id: "beisong1111.huizhou-guangnandonglu", name: "惠州", zhou: "廣南東路", seat: "歸善", anchors: ["海豐", "河源", "博羅"]}
+  # 廣南西路
+  - {id: "beisong1111.guizhou-guangnanxilu", name: "桂州", zhou: "廣南西路", seat: "臨桂", anchors: ["興安", "靈川", "永福", "修仁", "義寧", "古", "永寧"], aliases: [{name: "靜江府"}]}
+  - {id: "beisong1111.rongzhou-guangnanxilu", name: "容州", zhou: "廣南西路", seat: "普寧", anchors: ["陸川", "北流"]}
+  - {id: "beisong1111.yongzhou-guangnanxilu", name: "邕州", zhou: "廣南西路", seat: "宣化", anchors: ["武緣"]}
+  - {id: "beisong1111.rongzhou-guangnanxilu-rongshui", name: "融州", zhou: "廣南西路", seat: "融水", anchors: ["懷遠"]}
+  - {id: "beisong1111.xiangzhou-guangnanxilu", name: "象州", zhou: "廣南西路", seat: "陽壽", anchors: ["來賓", "武化", "武仙"]}
+  - {id: "beisong1111.zhaozhou-guangnanxilu", name: "昭州", zhou: "廣南西路", seat: "平樂", anchors: ["立山", "龍平", "恭城"]}
+  - {id: "beisong1111.wuzhou-guangnanxilu", name: "梧州", zhou: "廣南西路", seat: "蒼梧"}
+  - {id: "beisong1111.tengzhou", name: "藤州", zhou: "廣南西路", seat: "鐔津", anchors: ["岑溪"]}
+  - {id: "beisong1111.xunzhou-guangnanxilu", name: "潯州", zhou: "廣南西路", seat: "桂平"}
+  - {id: "beisong1111.liuzhou", name: "柳州", zhou: "廣南西路", seat: "馬平", anchors: ["洛容", "柳城"]}
+  - {id: "beisong1111.guizhou-guangnanxilu-yulin", name: "貴州", zhou: "廣南西路", seat: "鬱林"}
+  - {id: "beisong1111.yizhou-guangnanxilu", name: "宜州", zhou: "廣南西路", seat: "龍水", anchors: ["天河", "忻城", "思恩", "河池"], aliases: [{name: "慶遠府"}]}
+  - {id: "beisong1111.binzhou-guangnanxilu", name: "賓州", zhou: "廣南西路", seat: "嶺方", anchors: ["遷江", "上林"]}
+  - {id: "beisong1111.hengzhou-guangnanxilu", name: "橫州", zhou: "廣南西路", seat: "寧浦"}
+  - {id: "beisong1111.huazhou-guangnanxilu", name: "化州", zhou: "廣南西路", seat: "石龍", anchors: ["吳川"]}
+  - {id: "beisong1111.gaozhou", name: "高州", zhou: "廣南西路", seat: "電白", anchors: ["信宜", "茂名"]}
+  - {id: "beisong1111.leizhou", name: "雷州", zhou: "廣南西路", seat: "海康"}
+  - {id: "beisong1111.qinzhou-guangnanxilu", name: "欽州", zhou: "廣南西路", seat: "安遠"}
+  - {id: "beisong1111.yulinzhou", name: "鬱林州", zhou: "廣南西路", seat: "南流", anchors: ["興業"]}
+  - {id: "beisong1111.lianzhou-guangnanxilu", name: "廉州", zhou: "廣南西路", seat: "合浦", anchors: ["石康"]}
+  - {id: "beisong1111.qiongzhou-guangnanxilu", name: "瓊州", zhou: "廣南西路", seat: "瓊山", anchors: ["澄邁", "文昌", "臨高", "樂會"]}
+  - {id: "beisong1111.changhuajun", name: "昌化軍", zhou: "廣南西路", seat: "宜倫", anchors: ["昌化"], aliases: [{name: "南寧軍"}]}
+  - {id: "beisong1111.wananjun", name: "萬安軍", zhou: "廣南西路", seat: "萬寧", anchors: ["陵水"]}
+  - {id: "beisong1111.zhuyajun", name: "朱崖軍", zhou: "廣南西路", seat: "崖城", aliases: [{name: "吉陽軍"}]}
+  # 遼南京道
+  - {id: "beisong1111.xijinfu", name: "析津府", zhou: "遼南京道", seat: "宛平", anchors: ["安次", "昌平", "玉河", "良鄉"]}
+  - {id: "beisong1111.zhuozhou", name: "涿州", zhou: "遼南京道", seat: "范陽", anchors: ["固安", "新城"]}
+  - {id: "beisong1111.tanzhou-liaonanjingdao", name: "檀州", zhou: "遼南京道", seat: "密雲", anchors: ["古北口"]}
+  - {id: "beisong1111.shunzhou", name: "順州", zhou: "遼南京道", seat: "懷柔"}
+  - {id: "beisong1111.jizhou-liaonanjingdao", name: "薊州", zhou: "遼南京道", seat: "漁陽", anchors: ["三河", "玉田"]}
+  - {id: "beisong1111.pingzhou", name: "平州", zhou: "遼南京道", seat: "盧龍", anchors: ["馬城"]}
+  - {id: "beisong1111.jingzhou-liaonanjingdao", name: "景州", zhou: "遼南京道", seat: "遵化"}
+  - {id: "beisong1111.yizhou-liaonanjingdao", name: "易州", zhou: "遼南京道", seat: "易縣"}
+  - {id: "beisong1111.luanzhou", name: "灤州", zhou: "遼南京道", seat: "義豐"}
+  - {id: "beisong1111.yingzhou-liaonanjingdao", name: "營州", zhou: "遼南京道", seat: "廣寧"}
+  # 遼西京道
+  - {id: "beisong1111.datongfu", name: "大同府", zhou: "遼西京道", seat: "大同", anchors: ["懷仁", "雲中"]}
+  - {id: "beisong1111.ruzhou-liaoxijingdao", name: "儒州", zhou: "遼西京道", seat: "縉山"}
+  - {id: "beisong1111.hongzhou-liaoxijingdao", name: "弘州", zhou: "遼西京道", seat: "永寧"}
+  - {id: "beisong1111.dezhou-liaoxijingdao", name: "德州", zhou: "遼西京道", seat: "宣德"}
+  - {id: "beisong1111.yunneizhou", name: "雲內州", zhou: "遼西京道", seat: "雲內"}
+  - {id: "beisong1111.ningbianzhou", name: "寧邊州", zhou: "遼西京道", seat: "寧邊城"}
+  - {id: "beisong1111.weizhou-liaoxijingdao", name: "蔚州", zhou: "遼西京道", seat: "靈仙", anchors: ["靈丘", "飛狐"]}
+  - {id: "beisong1111.shuozhou", name: "朔州", zhou: "遼西京道", seat: "鄯陽"}
+  - {id: "beisong1111.yingzhou-liaoxijingdao", name: "應州", zhou: "遼西京道", seat: "金城"}
+  - {id: "beisong1111.wuzhou-liaoxijingdao", name: "武州", zhou: "遼西京道", seat: "神武"}
+  - {id: "beisong1111.huanzhou-liaoxijingdao", name: "寰州", zhou: "遼西京道", seat: "寰州故城"}
+  - {id: "beisong1111.fengshengzhou", name: "奉聖州", zhou: "遼西京道", seat: "永興"}
+  - {id: "beisong1111.guihuazhou", name: "歸化州", zhou: "遼西京道", seat: "文德"}
+  - {id: "beisong1111.shengzhou", name: "勝州", zhou: "遼西京道", seat: "東勝州城"}
+  - {id: "beisong1111.tiandejun", name: "天德軍", zhou: "遼西京道", seat: "天德軍城"}
+  - {id: "beisong1111.liaofengzhou", name: "遼豐州", zhou: "遼西京道", seat: "富民"}
+  # 遼東北與漠南
+  - {id: "beisong1111.zhongjingdading", name: "中京大定", zhou: "遼東北與漠南", seat: "大定城", anchors: ["北安州", "松山州"], frontier: true}
+  - {id: "beisong1111.shangjinglinhuang", name: "上京臨潢", zhou: "遼東北與漠南", seat: "臨潢城", anchors: ["祖州", "饒州"], frontier: true}
+  - {id: "beisong1111.liaoxijinzhou", name: "遼西錦州", zhou: "遼東北與漠南", seat: "永樂鎮", anchors: ["來州", "義州", "顯州"], frontier: true}
+  - {id: "beisong1111.dongjingliaoyang", name: "東京遼陽", zhou: "遼東北與漠南", seat: "遼陽城", anchors: ["瀋州", "蘇州關", "辰州"], frontier: true}
+  - {id: "beisong1111.liaodonghoufang", name: "遼東後方", zhou: "遼東北與漠南", seat: "銀州遼城", anchors: ["咸州", "通州安遠"], frontier: true}
+  - {id: "beisong1111.zhangchunzhou", name: "長春州", zhou: "遼東北與漠南", seat: "長春州城", anchors: ["魚兒濼"], frontier: true}
+  - {id: "beisong1111.huanglongfu", name: "黃龍府", zhou: "遼東北與漠南", seat: "龍州城", anchors: ["達魯古城"], frontier: true}
+  - {id: "beisong1111.ningjiangzhou", name: "寧江州", zhou: "遼東北與漠南", seat: "寧江州城", frontier: true}
+  - {id: "beisong1111.bohaishangjing", name: "渤海上京", zhou: "遼東北與漠南", seat: "龍泉府故城", anchors: ["率賓"], frontier: true}
+  - {id: "beisong1111.huiningfu", name: "會寧府", zhou: "遼東北與漠南", seat: "金上京城", anchors: ["按出虎水"], frontier: true}
+  - {id: "beisong1111.yalujiangdong", name: "鴨綠江東", zhou: "遼東北與漠南", seat: "保州城", anchors: ["桓州"], frontier: true}
+  # 西夏河套
+  - {id: "beisong1111.xiazhou-xixiahetao", name: "夏州", zhou: "西夏河套", seat: "朔方", anchors: ["白城子北"], frontier: true}
+  - {id: "beisong1111.youzhou", name: "宥州", zhou: "西夏河套", seat: "宥州城", anchors: ["洪州"], frontier: true}
+  - {id: "beisong1111.yanzhou-xixiahetao", name: "鹽州", zhou: "西夏河套", seat: "五原", anchors: ["花馬池"], frontier: true}
+  - {id: "beisong1111.lingzhou", name: "靈州", zhou: "西夏河套", seat: "回樂", anchors: ["韋州"], frontier: true}
+  - {id: "beisong1111.xingqingfu", name: "興慶府", zhou: "西夏河套", seat: "懷遠鎮", anchors: ["定州", "懷州", "賀蘭山口"], frontier: true}
+  - {id: "beisong1111.shizhouxiajing", name: "石州夏境", zhou: "西夏河套", seat: "石州城", frontier: true}
+  - {id: "beisong1111.yinzhou", name: "銀州", zhou: "西夏河套", seat: "銀州城", frontier: true}
+  # 河西
+  - {id: "beisong1111.liangzhou", name: "涼州", zhou: "河西", seat: "姑臧", anchors: ["古浪", "昌松"], frontier: true}
+  - {id: "beisong1111.ganzhou", name: "甘州", zhou: "河西", seat: "張掖", anchors: ["刪丹", "黑水河谷"], frontier: true}
+  - {id: "beisong1111.suzhou-hexi", name: "肅州", zhou: "河西", seat: "酒泉", anchors: ["嘉峪關谷", "高臺"], frontier: true}
+  - {id: "beisong1111.guasha", name: "瓜沙", zhou: "河西", seat: "瓜州城", anchors: ["敦煌", "玉門"], frontier: true}
+  # 西域
+  - {id: "beisong1111.xizhou-xiyu", name: "西州", zhou: "西域", seat: "高昌城", frontier: true}
+  - {id: "beisong1111.beiting", name: "北庭", zhou: "西域", seat: "金滿城", anchors: ["伊州", "柳中"], frontier: true}
+  - {id: "beisong1111.yutian", name: "于闐", zhou: "西域", seat: "和田綠洲", anchors: ["于闐東"], frontier: true}
+  - {id: "beisong1111.kashen", name: "喀什", zhou: "西域", seat: "噶什噶爾", frontier: true}
+  - {id: "beisong1111.chuhe", name: "楚河", zhou: "西域", seat: "八剌沙袞", anchors: ["碎葉"], frontier: true}
+  - {id: "beisong1111.yanqi", name: "焉耆", zhou: "西域", seat: "焉耆綠洲", anchors: ["龜茲"], frontier: true}
+  # 高原
+  - {id: "beisong1111.luoxie", name: "邏些", zhou: "高原", seat: "拉薩河谷", frontier: true}
+  - {id: "beisong1111.qinghaihupan", name: "青海湖畔", zhou: "高原", seat: "伏俟城", frontier: true}
+  - {id: "beisong1111.heyuan", name: "河源", zhou: "高原", seat: "黃河谷", frontier: true}
+  # 大理與西南
+  - {id: "beisong1111.erhai", name: "洱海", zhou: "大理與西南", seat: "羊苴咩城", anchors: ["太和", "會川西"], frontier: true}
+  - {id: "beisong1111.dianchi", name: "滇池", zhou: "大理與西南", seat: "鄯闡城", anchors: ["晉寧", "石城"], frontier: true}
+  - {id: "beisong1111.nongdong", name: "弄棟", zhou: "大理與西南", seat: "姚州城", anchors: ["楚雄"], frontier: true}
+  - {id: "beisong1111.jianchang", name: "建昌", zhou: "大理與西南", seat: "邛都城", anchors: ["會川"], frontier: true}
+  - {id: "beisong1111.ziqi", name: "自杞", zhou: "大理與西南", seat: "彌勒谷", frontier: true}
+  - {id: "beisong1111.luoshiguiguo", name: "羅氏鬼國", zhou: "大理與西南", seat: "水西谷", frontier: true}
+  # 安南
+  - {id: "beisong1111.shenglong", name: "升龍", zhou: "安南", seat: "大羅城", anchors: ["紅河口", "華閭"], frontier: true}
+  - {id: "beisong1111.beijiang", name: "北江", zhou: "安南", seat: "北江古城", anchors: ["諒山"], frontier: true}
+  - {id: "beisong1111.aizhou", name: "愛州", zhou: "安南", seat: "清化城", anchors: ["九真山麓"], frontier: true}
+  - {id: "beisong1111.huanzhou-annan", name: "驩州", zhou: "安南", seat: "乂安古城", frontier: true}
+  - {id: "beisong1111.zhanchengbeijing", name: "占城北境", zhou: "安南", seat: "地哩州城", frontier: true}
+  # 高麗
+  - {id: "beisong1111.kaijing", name: "開京", zhou: "高麗", seat: "開城", anchors: ["全州", "南京漢陽", "楊廣道南"], frontier: true}
+  - {id: "beisong1111.xijingpingrang", name: "西京平壤", zhou: "高麗", seat: "平壤城", anchors: ["安北府"], frontier: true}
+  - {id: "beisong1111.yalujiangnan", name: "鴨綠江南", zhou: "高麗", seat: "義州城", anchors: ["龜州"], frontier: true}
+  - {id: "beisong1111.xinluogudou", name: "新羅故都", zhou: "高麗", seat: "慶州", anchors: ["晉州", "東萊"], frontier: true}

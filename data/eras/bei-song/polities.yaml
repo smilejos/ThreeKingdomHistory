@@ -1,0 +1,496 @@
+polities:
+  - id: cn.song
+    name: "宋"
+    flag: 宋
+    color: "#A8423A"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.dongjing-song, from: "960-01"}
+      - {place: cn.suiyang, from: "1127-05"}
+    leaders:
+      - {name: "趙匡胤", from: "960-01"}
+      - {name: "趙光義", from: "976-10"}
+      - {name: "趙恆", from: "997-03"}
+      - {name: "趙禎", from: "1022-02"}
+      - {name: "趙曙", from: "1063-03"}
+      - {name: "趙頊", from: "1067-01"}
+      - {name: "趙煦", from: "1085-03"}
+      - {name: "趙佶", from: "1100-01"}
+      - {name: "趙桓", from: "1125-12"}
+      - {name: "趙構", from: "1127-05"}
+    kid: "趙匡胤建立宋朝。北宋的都城在開封，當時叫東京。"
+    sources: ["宋史·太祖本紀", "宋史·欽宗本紀"]
+    status: draft
+
+  - id: cn.liao
+    name: "遼"
+    flag: 遼
+    color: "#5E7F99"
+    kind: court
+    active: {from: "960-01", to: "1125-02"}
+    capitals:
+      - {place: cn.liao-shangjing, from: "960-01"}
+      - {place: cn.liao-dading, from: "~1007-11"}
+      - {place: cn.jiashan-liao, from: "1122-03"}
+    leaders:
+      - {name: "耶律璟", from: "960-01"}
+      - {name: "耶律賢", from: "969-02"}
+      - {name: "耶律隆緒", from: "982-09"}
+      - {name: "耶律宗真", from: "1031-06"}
+      - {name: "耶律洪基", from: "1055-08"}
+      - {name: "耶律延禧", from: "1101-01"}
+    identities:
+      - {name: "契丹", from: "983-06", flag: "契"}
+      - {name: "遼", from: "1066-11", flag: "遼"}
+    kid: "契丹人建立的王朝，有五座稱作「京」的大城，皇帝也常隨季節移動。"
+    sources: ["遼史·本紀", "遼史·地理志"]
+    status: draft
+
+  - id: cn.bei-han
+    name: "北漢"
+    flag: 漢
+    color: "#EB833B"
+    kind: court
+    active: {from: "960-01", to: "979-05"}
+    capitals:
+      - {place: cn.jinyang-palace, from: "960-01"}
+    leaders:
+      - {name: "劉鈞", from: "960-01"}
+      - {name: "劉繼恩", from: "968-07"}
+      - {name: "劉繼元", from: "968-09"}
+    kid: "北漢的都城在晉陽，靠遼的援助抵擋宋軍。"
+    sources: ["宋史·太宗本紀", "新五代史·東漢世家"]
+    status: draft
+
+  - id: cn.nan-tang
+    name: "南唐"
+    flag: 唐
+    color: "#54AA70"
+    kind: court
+    active: {from: "960-01", to: "975-11"}
+    capitals:
+      - {place: cn.xuanwu-lake-jinling, from: "960-01"}
+    leaders:
+      - {name: "李璟", from: "960-01"}
+      - {name: "李煜", from: "961-06"}
+    kid: "南唐的地盤主要在長江以南。李煜是南唐最後一位國君。"
+    sources: ["新五代史·南唐世家", "宋史·南唐世家"]
+    status: draft
+
+  - id: cn.hou-shu
+    name: "後蜀"
+    flag: 蜀
+    color: "#C49A55"
+    kind: court
+    active: {from: "960-01", to: "965-01"}
+    capitals:
+      - {place: cn.chengdu, from: "960-01"}
+    leaders:
+      - {name: "孟昶", from: "960-01"}
+    kid: "後蜀依靠蜀道上的高山與關口防守，成都則是盆地裡的大城。"
+    sources: ["新五代史·後蜀世家", "宋史·西蜀世家"]
+    status: draft
+
+  - id: cn.jingnan
+    name: "荊南"
+    flag: 荊
+    color: "#5D6535"
+    kind: warlord
+    active: {from: "960-01", to: "963-02"}
+    capitals:
+      - {place: cn.jiangling, from: "960-01"}
+    leaders:
+      - {name: "高保勗", from: "960-01"}
+      - {name: "高繼沖", from: "962-11"}
+    kid: "荊南的江陵在長江邊，船可以從這裡往東或往西走。"
+    sources: ["續資治通鑑長編·卷4"]
+    status: draft
+
+  - id: cn.zhou-xingfeng
+    name: "湖南（周氏）"
+    flag: 周
+    color: "#D69BBF"
+    kind: warlord
+    active: {from: "960-01", to: "963-03"}
+    capitals:
+      - {place: cn.langzhou-tang, from: "960-01"}
+    leaders:
+      - {name: "周行逢", from: "960-01"}
+      - {name: "周保權", from: "962-09"}
+    kid: "周家管著湖南多座城，首領年幼時，將領之間起了衝突。"
+    sources: ["續資治通鑑長編·卷4", "宋史·周保權傳"]
+    status: draft
+
+  - id: cn.qingyuan
+    name: "清源軍"
+    flag: 泉
+    color: "#B07A66"
+    kind: warlord
+    active: {from: "960-01", to: "978-04"}
+    capitals:
+      - {place: cn.quanzhou-tang, from: "960-01"}
+    leaders:
+      - {name: "留從效", from: "960-01"}
+      - {name: "留紹鎡", from: "962-02"}
+      - {name: "張漢思", from: "962-03"}
+      - {name: "陳洪進", from: "963-04"}
+    kid: "清源軍控制泉州和漳州。後來陳洪進把地盤交給宋。"
+    sources: ["宋史·陳洪進傳"]
+    status: draft
+
+  - id: cn.qian-liu
+    name: "吳越"
+    flag: 越
+    color: "#8375BA"
+    kind: court
+    active: {from: "960-01", to: "978-05"}
+    capitals:
+      - {place: cn.qiantang-sui, from: "960-01"}
+    leaders:
+      - {name: "錢俶", from: "960-01"}
+    kid: "錢家統治兩浙多座城，錢俶最後把州縣交給宋。"
+    sources: ["宋史·吳越世家"]
+    status: draft
+
+  - id: cn.liu-yin
+    name: "南漢"
+    flag: 漢
+    color: "#43538D"
+    kind: court
+    active: {from: "960-01", to: "971-02"}
+    capitals:
+      - {place: cn.panyu, from: "960-01"}
+    leaders:
+      - {name: "劉鋹", from: "960-01"}
+    kid: "南漢的國都在今天的廣州，是往來海外的重要港口。"
+    sources: ["宋史·南漢世家"]
+    status: draft
+
+  - id: cn.dingnan
+    name: "定難軍"
+    flag: 夏
+    color: "#AE9B68"
+    kind: warlord
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.xiazhou-song, from: "960-01"}
+      - {place: cn.xingqing-song, from: "~1020-01"}
+    leaders:
+      - {name: "李彝興", from: "960-01"}
+      - {name: "李克睿", from: "967-08"}
+      - {name: "李繼筠", from: "978-08"}
+      - {name: "李繼捧", from: "980-01"}
+      - {name: "李繼遷", from: "982-05"}
+      - {name: "李德明", from: "1004-01"}
+      - {name: "李元昊", from: "1032-11"}
+      - {name: "李諒祚", from: "1048-01"}
+      - {name: "李秉常", from: "1067-12"}
+      - {name: "李乾順", from: "1086-07"}
+    identities:
+      - {name: "西夏", from: "1038-10", flag: "夏"}
+    kid: "党項的李家先以夏州為據點，後來以興慶府為中心建立西夏。"
+    sources: ["宋史·夏國傳"]
+    status: draft
+
+  - id: cn.guiyijun
+    name: "歸義軍"
+    flag: 曹
+    color: "#B09246"
+    kind: warlord
+    active: {from: "960-01", to: "~1036-12"}
+    capitals:
+      - {place: cn.dunhuang-city, from: "960-01"}
+    leaders:
+      - {name: "曹元忠", from: "960-01"}
+      - {name: "曹延恭", from: "~974-06"}
+      - {name: "曹延祿", from: "~976-01"}
+      - {name: "曹宗壽", from: "~1002-01"}
+      - {name: "曹賢順", from: "~1014-01"}
+    kid: "敦煌的曹家管理通往西域的綠洲，常派人到宋朝往來。"
+    sources: ["宋史·沙州傳", "敦煌文書"]
+    status: draft
+
+  - id: cn.ganzhou-uyghur
+    name: "甘州回鶻"
+    flag: 甘
+    color: "#6C82A7"
+    kind: court
+    active: {from: "960-01", to: "~1028-12"}
+    capitals:
+      - {place: cn.nairi-uyghur, from: "960-01"}
+    kid: "以張掖為中心的回鶻人政權，控制河西走廊的一段。"
+    sources: ["宋史·回鶻傳", "宋史·夏國傳"]
+    status: draft
+
+  - id: cn.qocho-uyghur
+    name: "西州回鶻"
+    flag: 回
+    color: "#6897AF"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.gaochang, from: "960-01"}
+    kid: "高昌和北庭是西州回鶻的重要城市，商旅經由天山南北來往。"
+    sources: ["宋史·高昌傳"]
+    status: draft
+
+  - id: cn.khotan-kingdom
+    name: "于闐"
+    flag: 于
+    color: "#AC6F43"
+    kind: court
+    active: {from: "960-01", to: "~1006-01"}
+    capitals:
+      - {place: cn.khotan, from: "960-01"}
+    kid: "于闐是塔里木盆地南緣的綠洲國家。"
+    sources: ["宋史·于闐傳"]
+    status: draft
+
+  - id: cn.kara-khanid
+    name: "喀喇汗"
+    flag: 汗
+    color: "#557D54"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.kashgar, from: "960-01"}
+    kid: "這個汗國的城鎮分布在喀什與中亞，與于闐爭奪商路。"
+    sources: ["宋史·于闐傳", "譚其驤圖集第六冊西域諸國"]
+    status: draft
+
+  - id: cn.tubo
+    name: "吐蕃諸部"
+    flag: 蕃
+    color: "#A66B95"
+    kind: people
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.lhasa, from: "960-01"}
+    kid: "吐蕃王朝分裂以後，高原上有許多各自管領的部族。"
+    sources: ["宋史·吐蕃傳"]
+    status: draft
+
+  - id: cn.lanzhou-local
+    name: "河湟與隴右諸部"
+    flag: 隴
+    color: "#B1A7A3"
+    kind: people
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.wuwei-song, from: "960-01", to: "~1028-12"}
+    kid: "在河西東端和黃河上游，原來有許多各自管領的部族與城寨。"
+    sources: ["宋史·吐蕃傳", "宋史·地理志"]
+    status: draft
+
+  - id: cn.gusiluo
+    name: "青唐吐蕃"
+    flag: 青
+    color: "#843E74"
+    kind: court
+    active: {from: "~1032-01", to: "1104-04"}
+    capitals:
+      - {place: cn.qingtang, from: "~1032-01"}
+    leaders:
+      - {name: "唃廝囉", from: "~1032-01"}
+      - {name: "董氈", from: "1065-10"}
+      - {name: "阿里骨", from: "~1086-01"}
+      - {name: "瞎征", from: "~1096-01"}
+      - {name: "隴拶", from: "1099-09"}
+      - {name: "溪巴溫", from: "~1101-01"}
+      - {name: "溪賒羅撒", from: "~1102-01"}
+    kid: "唃廝囉和後來的首領以青唐為中心，與宋、西夏都有往來。"
+    sources: ["宋史·吐蕃傳"]
+    status: draft
+
+  - id: cn.dali
+    name: "大理"
+    flag: 理
+    color: "#9C6BA8"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.dali-yangjumie, from: "960-01"}
+    leaders:
+      - {name: "段思聰", from: "960-01"}
+      - {name: "段素順", from: "~969-01"}
+      - {name: "段素英", from: "~985-01"}
+      - {name: "段素廉", from: "~1009-01"}
+      - {name: "段素隆", from: "~1022-01"}
+      - {name: "段素真", from: "~1026-01"}
+      - {name: "段素興", from: "~1041-01"}
+      - {name: "段思廉", from: "~1044-01"}
+      - {name: "段廉義", from: "~1075-01"}
+      - {name: "段壽輝", from: "~1080-01"}
+      - {name: "段正明", from: "~1081-01"}
+      - {name: "高昇泰", from: "~1094-01"}
+      - {name: "段正淳", from: "~1096-01"}
+      - {name: "段正嚴", from: "~1108-01"}
+    identities:
+      - {name: "大中", from: "~1094-01", flag: "中"}
+      - {name: "大理", from: "~1096-01", flag: "理"}
+    kid: "大理以洱海為中心，城鎮沿著雲南山間河谷與湖泊分布。"
+    sources: ["宋史·大理國傳", "元史·地理志"]
+    status: draft
+
+  - id: cn.dai-viet
+    name: "吳朝（交趾）"
+    flag: 吳
+    color: "#8774A7"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.co-loa, from: "960-01"}
+      - {place: cn.hoalu, from: "~968-01"}
+      - {place: cn.songping, from: "1010-07"}
+    leaders:
+      - {name: "吳昌文", from: "960-01"}
+      - {name: "丁部領", from: "~968-01"}
+      - {name: "丁璿", from: "979-10"}
+      - {name: "黎桓", from: "980-07"}
+      - {name: "黎龍鉞", from: "1005-10"}
+      - {name: "黎龍鋌", from: "1005-10"}
+      - {name: "李公蘊", from: "1009-11"}
+      - {name: "李佛瑪", from: "1028-03"}
+      - {name: "李日尊", from: "1054-10"}
+      - {name: "李乾德", from: "1072-01"}
+    identities:
+      - {name: "十二使君割據", from: "~965-01", flag: "交"}
+      - {name: "大瞿越（丁朝）", from: "~968-01", flag: "丁"}
+      - {name: "大瞿越（前黎）", from: "980-07", flag: "黎"}
+      - {name: "大瞿越（李朝）", from: "1009-11", flag: "李"}
+      - {name: "大越", from: "1054-10", flag: "越"}
+    kid: "交趾在紅河流域。李朝把都城搬到昇龍，就是今天的河內。"
+    sources: ["大越史記全書·外紀與本紀", "宋史·交阯傳"]
+    status: draft
+
+  - id: cn.goryeo
+    name: "高麗"
+    flag: 麗
+    color: "#7FA37A"
+    kind: court
+    active: {from: "960-01"}
+    capitals:
+      - {place: cn.kaegyong, from: "960-01"}
+    leaders:
+      - {name: "王昭", from: "960-01"}
+      - {name: "王伷", from: "975-05"}
+      - {name: "王治", from: "981-07"}
+      - {name: "王誦", from: "997-10"}
+      - {name: "王詢", from: "1009-02"}
+      - {name: "王欽", from: "1031-05"}
+      - {name: "王亨", from: "1034-09"}
+      - {name: "王徽", from: "1046-05"}
+      - {name: "王勳", from: "1083-07"}
+      - {name: "王運", from: "1083-10"}
+      - {name: "王昱", from: "1094-05"}
+      - {name: "王顒", from: "1095-10"}
+      - {name: "王俁", from: "1105-10"}
+      - {name: "王楷", from: "1122-05"}
+    kid: "高麗管理朝鮮半島大部分地區，都城是開京。"
+    sources: ["高麗史·世家", "宋史·高麗傳"]
+    status: draft
+
+  - id: cn.champa
+    name: "占城"
+    flag: 占
+    color: "#C18456"
+    kind: court
+    active: {from: "960-01"}
+    kid: "占城在越南中南部沿海，和北邊的交趾有往來，也曾交戰。"
+    sources: ["宋史·占城傳", "大越史記全書·李聖宗紀"]
+    status: draft
+
+  - id: cn.jurchen-jin
+    name: "金"
+    flag: 金
+    color: "#2F6F5E"
+    kind: court
+    active: {from: "1115-01"}
+    capitals:
+      - {place: cn.huining, from: "1115-01"}
+    leaders:
+      - {name: "完顏阿骨打", from: "1115-01"}
+      - {name: "完顏吳乞買", from: "1123-09"}
+    kid: "女真首領阿骨打建立金，部隊先攻打遼，後來又南下攻宋。"
+    sources: ["金史·太祖本紀", "金史·太宗本紀"]
+    status: draft
+
+  - id: cn.jurchen-wanyan
+    name: "完顏部"
+    flag: 完顏
+    color: "#427E64"
+    kind: people
+    active: {from: "~1094-01", to: "1115-01"}
+    capitals:
+      - {place: cn.huining, from: "~1094-01"}
+    leaders:
+      - {name: "完顏盈歌", from: "~1094-01"}
+      - {name: "完顏烏雅束", from: "~1103-01"}
+      - {name: "完顏阿骨打", from: "1113-10"}
+    kid: "女真各部住在東北。金建立之前，完顏部逐步把一些部族聯合起來。"
+    sources: ["金史·世紀", "金史·太祖本紀"]
+    status: draft
+
+  - id: cn.qara-khitai
+    name: "西遼"
+    flag: 遼
+    color: "#7D8FB0"
+    kind: court
+    active: {from: "~1124-07"}
+    capitals:
+      - {place: cn.tieshan-liao, from: "~1124-07"}
+    leaders:
+      - {name: "耶律大石", from: "~1124-07"}
+    kid: "耶律大石帶領遼的部眾向西走，後來在中亞建立西遼。"
+    sources: ["遼史·天祚皇帝紀"]
+    status: draft
+
+  - id: cn.wei-chu
+    name: "楚（張邦昌）"
+    flag: 楚
+    color: "#D1AD53"
+    kind: court
+    active: {from: "1127-03", to: "1127-04"}
+    capitals:
+      - {place: cn.dongjing-song, from: "1127-03"}
+    leaders:
+      - {name: "張邦昌", from: "1127-03"}
+    kid: "金軍在開封擁立張邦昌。他在位約一個月，就把朝政交還宋朝。"
+    sources: ["宋史·欽宗本紀", "宋史·張邦昌傳"]
+    status: draft
+
+  - id: cn.nong-zhigao
+    name: "儂智高軍"
+    flag: 儂
+    color: "#528AA2"
+    kind: warlord
+    active: {from: "1052-04", to: "1053-01"}
+    leaders:
+      - {name: "儂智高", from: "1052-04"}
+    kid: "儂智高從廣源州起兵，兩次進到邕州，後來被狄青的軍隊擊敗。"
+    sources: ["宋史·仁宗本紀", "宋史·廣源州蠻傳"]
+    status: draft
+
+  - id: cn.local
+    name: "各自為政的州郡"
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "960-01"}
+    kid: "有些山區與邊地由當地首領管領。"
+    sources: ["宋史·地理志"]
+    status: draft
+
+  - id: cn.fang-la
+    name: "方臘軍"
+    flag: 方
+    color: "#D68240"
+    kind: warlord
+    active: {from: "1120-10", to: "1121-04"}
+    capitals:
+      - {place: cn.mu-zhou-song, from: "1120-12", to: "1121-02"}
+    leaders:
+      - {name: "方臘", from: "1120-10"}
+    kid: "方臘在清溪山區起兵，曾取得睦州和杭州等地。"
+    sources: ["宋史·徽宗本紀", "宋史·童貫傳"]
+    status: draft

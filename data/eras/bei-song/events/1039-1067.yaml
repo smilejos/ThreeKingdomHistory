@@ -1,0 +1,552 @@
+events:
+  - id: "cn.1040-sanchuankou"
+    type: "battle"
+    title: "三川口之戰"
+    start: "1040-01"
+    place: "cn.sanchuankou"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+      - polity: "cn.song"
+        leaders:
+          - "劉平"
+          - "石元孫"
+    winner: "cn.dingnan"
+    kid: "西夏軍到延州附近，宋將劉平、石元孫趕來救援。宋軍在三川口敗北，兩名將領被俘。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.xiazhou-song"
+          - "cn.qilin-pass-song"
+          - "cn.sanchuankou"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.yanzhou-song"
+          - "cn.sanchuankou"
+    sources:
+      - "宋史·卷10"
+      - "宋史·劉平傳"
+      - "續資治通鑑長編·卷126"
+    status: "draft"
+  - id: "cn.1040-fan-northwest"
+    type: "politics"
+    title: "范仲淹到西北守邊"
+    start: "1040-08"
+    place: "cn.yanzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "范仲淹"
+          - "韓琦"
+    kid: "宋派范仲淹和韓琦處理西北軍務。范仲淹修寨、安排守軍，也讓商人能送物資進到邊地。"
+    sources:
+      - "宋史·卷10"
+      - "宋史·范仲淹傳"
+    status: "draft"
+  - id: "cn.1041-haoshuichuan"
+    type: "battle"
+    title: "好水川之戰"
+    start: "1041-02"
+    place: "cn.haoshuichuan"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+      - polity: "cn.song"
+        leaders:
+          - "任福"
+          - "韓琦"
+    winner: "cn.dingnan"
+    kid: "西夏軍和宋軍在好水川谷地交戰。宋將任福率軍追擊時遇到埋伏，宋軍戰敗。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhenrong"
+          - "cn.shimen-pass"
+          - "cn.haoshuichuan"
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.pingxia"
+          - "cn.haoshuichuan"
+    sources:
+      - "宋史·卷10"
+      - "宋史·任福傳"
+      - "續資治通鑑長編·卷131"
+    status: "draft"
+  - id: "cn.1041-xia-takes-fengzhou"
+    type: "battle"
+    title: "西夏攻陷宋豐州"
+    start: "~1041-09"
+    place: "cn.fengzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+      - polity: "cn.song"
+    winner: "cn.dingnan"
+    kid: "西夏從河套東部進兵，取得豐州。宋後來在靠近府州、較便於運糧的地方重建豐州。"
+    detail: "攻陷月待覆核，以年末附近表示；嘉祐七年復置的新舊州治不同。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.xiazhou-song"
+          - "cn.shenmu-song"
+          - "cn.fengzhou-song"
+    sources:
+      - "宋史·卷86"
+      - "宋史·夏國傳"
+    status: "draft"
+  - id: "cn.1042-dingchuan"
+    type: "battle"
+    title: "定川寨之戰"
+    start: "1042-09"
+    place: "cn.dingchuanzhai"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+      - polity: "cn.song"
+        leaders:
+          - "葛懷敏"
+    winner: "cn.dingnan"
+    kid: "西夏再攻鎮戎軍附近。宋將葛懷敏退到定川寨，部隊在這裡戰敗。"
+    routes:
+      - polity: "cn.dingnan"
+        kind: "march"
+        path:
+          - "cn.shimen-pass"
+          - "cn.dingchuanzhai"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.zhenrong"
+          - "cn.dingchuanzhai"
+    sources:
+      - "宋史·卷11"
+      - "宋史·葛懷敏傳"
+      - "續資治通鑑長編·卷138"
+    status: "draft"
+  - id: "cn.1042-liao-song-renegotiate"
+    type: "alliance"
+    title: "富弼出使，宋遼維持和平"
+    start: "1042-09"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "富弼"
+          - "趙禎"
+      - polity: "cn.liao"
+        leaders:
+          - "耶律宗真"
+    kid: "遼要求宋割讓關口。富弼來回談判，宋增加每年送給遼的物資，邊界大致照舊。"
+    sources:
+      - "宋史·卷11"
+      - "宋史·富弼傳"
+      - "遼史·興宗紀"
+    status: "draft"
+  - id: "cn.1043-qingli-reforms"
+    type: "politics"
+    title: "范仲淹提出慶曆新政"
+    start: "1043-09"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "范仲淹"
+          - "韓琦"
+          - "富弼"
+    kid: "范仲淹把十項建議交給仁宗，希望官府先選好官員、辦好學校，也讓百姓的負擔輕一些。"
+    sources:
+      - "宋史·卷11"
+      - "宋史·范仲淹傳"
+      - "續資治通鑑長編·卷143"
+    status: "draft"
+  - id: "cn.1044-qingli-peace"
+    type: "alliance"
+    title: "宋與西夏達成慶曆和議"
+    start: "1044-10"
+    end: "1044-12"
+    place: "cn.dongjing-song"
+    importance: 1
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙禎"
+      - polity: "cn.dingnan"
+        leaders:
+          - "李元昊"
+    kid: "打了幾年仗後，宋和西夏談成和議。宋給西夏銀、絹和茶，兩邊也恢復邊境的交易。"
+    detail: "《宋史·仁宗紀》十月賜誓詔，十二月冊封夏國主並設榷場。西夏境內仍用皇帝名號。"
+    sources:
+      - "宋史·卷11"
+      - "宋史·夏國傳"
+      - "續資治通鑑長編·慶曆四年"
+    status: "draft"
+  - id: "cn.1045-qingli-ministers-leave"
+    type: "politics"
+    title: "慶曆新政逐步停止"
+    start: "1045-01"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "范仲淹"
+          - "富弼"
+    kid: "朝廷對新規定爭論很多。范仲淹離開京城，後來幾項辦法被撤銷。"
+    sources:
+      - "宋史·卷11"
+      - "宋史·范仲淹傳"
+    status: "draft"
+  - id: "cn.1046-bi-sheng"
+    type: "story"
+    title: "畢昇用活字印書"
+    start: "~1046-01"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "畢昇"
+          - "沈括"
+    kid: "畢昇把字刻在一小塊一小塊的泥上，排好才印。印完可以拆開，下一頁再把這些字重新排列。"
+    detail: "《夢溪筆談》記為慶曆中，未載年、月或畢昇操作所在。東京只作宋代刊印環境的代表點。"
+    sources:
+      - "沈括·夢溪筆談卷18·技藝"
+    status: "draft"
+  - id: "cn.1046-yueyang-essay"
+    type: "story"
+    title: "范仲淹寫《岳陽樓記》"
+    start: "1046-09"
+    place: "cn.yueyang-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "范仲淹"
+          - "滕宗諒"
+    kid: "滕宗諒重修洞庭湖邊的岳陽樓，請朋友范仲淹寫文章。范仲淹用樓和湖的景色寫下自己關心的事。"
+    detail: "文章落款慶曆六年九月十五日。地點為文中岳陽樓，作者當時在鄧州任官。"
+    sources:
+      - "范仲淹·岳陽樓記"
+      - "宋史·范仲淹傳"
+    status: "draft"
+  - id: "cn.1048-li-liangzuo"
+    type: "succession"
+    title: "李諒祚繼任西夏國主"
+    start: "1048-01"
+    place: "cn.xingqing-song"
+    importance: 2
+    sides:
+      - polity: "cn.dingnan"
+        leaders:
+          - "李諒祚"
+          - "李元昊"
+    kid: "李元昊去世後，年幼的李諒祚繼位。太后及其家族一度掌握西夏的軍政。"
+    sources:
+      - "宋史·夏國傳"
+      - "宋史·卷11"
+    status: "draft"
+  - id: "cn.1048-yellow-river-north"
+    type: "alliance"
+    title: "黃河在商胡埽決口"
+    start: "1048-06"
+    place: "cn.chanzhou-ford"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+    kid: "黃河堤防在澶州附近破口，河水改往北流。沿途許多村田淹水，需要重修堤防和安置居民。"
+    detail: "戰略地圖使用現代河道，商胡埽洪水走向見事件說明。"
+    sources:
+      - "宋史·卷11"
+      - "宋史·河渠志"
+    status: "draft"
+  - id: "cn.1052-nong-yongzhou"
+    type: "siege"
+    title: "儂智高起兵攻入邕州"
+    start: "1052-04"
+    end: "1052-05"
+    place: "cn.yongzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.nong-zhigao"
+        leaders:
+          - "儂智高"
+      - polity: "cn.song"
+    winner: "cn.nong-zhigao"
+    kid: "儂智高從廣源州一帶出兵，在五月拿下邕州。他接著沿著江河往廣州前進。"
+    routes:
+      - polity: "cn.nong-zhigao"
+        kind: "march"
+        path:
+          - "cn.guangyuan-song"
+          - "cn.zhinanguan-song"
+          - "cn.yongzhou-song"
+    sources:
+      - "宋史·卷12"
+      - "宋史·廣源州蠻傳"
+    status: "draft"
+  - id: "cn.1052-guangzhou-resists"
+    type: "siege"
+    title: "廣州守住城池"
+    start: "1052-05"
+    end: "1052-07"
+    place: "cn.panyu"
+    importance: 2
+    sides:
+      - polity: "cn.nong-zhigao"
+        leaders:
+          - "儂智高"
+      - polity: "cn.song"
+        leaders:
+          - "仲簡"
+    kid: "儂智高率軍圍住廣州，城裡堅守。過了兩個多月，他撤圍，沿西江向西退走。"
+    routes:
+      - polity: "cn.nong-zhigao"
+        kind: "naval"
+        path:
+          - "cn.yongzhou-song"
+          - "cn.guiping-song"
+          - "cn.zhaoqing-song"
+          - "cn.panyu"
+    sources:
+      - "宋史·卷12"
+      - "宋史·廣源州蠻傳"
+    status: "draft"
+  - id: "cn.1053-di-qing-guiren"
+    type: "battle"
+    title: "狄青越崑崙關，在歸仁鋪得勝"
+    start: "1053-01"
+    place: "cn.guirenpu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "狄青"
+          - "孫沔"
+          - "余靖"
+      - polity: "cn.nong-zhigao"
+        leaders:
+          - "儂智高"
+    winner: "cn.song"
+    kid: "狄青率宋軍越過崑崙關，在邕州東北遇到儂智高的部隊。儂智高敗走，宋軍收回邕州。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.guiyang-tang"
+          - "cn.bagui-yong"
+          - "cn.kunlunguan-song"
+          - "cn.guirenpu"
+      - polity: "cn.nong-zhigao"
+        kind: "march"
+        path:
+          - "cn.yongzhou-song"
+          - "cn.guirenpu"
+    sources:
+      - "宋史·卷12"
+      - "宋史·狄青傳"
+      - "宋史·廣源州蠻傳"
+    status: "draft"
+  - id: "cn.1054-guest-star"
+    type: "story"
+    title: "北宋觀星官記下客星"
+    start: "1054-05"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+    kid: "觀星的人在天關附近發現一顆以前沒注意到的亮星。它過了一段時間才暗下去，今天的天文學家把它和蟹狀星雲聯繫起來。"
+    sources:
+      - "宋史·卷12"
+      - "宋史·天文志"
+      - "宋會要輯稿·瑞異"
+    status: "draft"
+  - id: "cn.1054-dai-viet-name"
+    type: "succession"
+    title: "李日尊即位，國號大越"
+    start: "1054-10"
+    place: "cn.songping"
+    importance: 2
+    sides:
+      - polity: "cn.dai-viet"
+        leaders:
+          - "李日尊"
+          - "李佛瑪"
+    kid: "李日尊接掌李朝，把國號改作大越。都城仍在昇龍。"
+    sources:
+      - "大越史記全書·本紀卷3"
+    status: "draft"
+  - id: "cn.1055-liao-daozong"
+    type: "succession"
+    title: "遼道宗即位"
+    start: "1055-08"
+    place: "cn.liao-dading"
+    importance: 3
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律洪基"
+          - "耶律宗真"
+    kid: "遼興宗去世，兒子耶律洪基繼位。他在位期間，與宋大致維持和約。"
+    sources:
+      - "遼史·卷21"
+    status: "draft"
+  - id: "cn.1057-su-brothers-exams"
+    type: "politics"
+    title: "蘇軾和蘇轍通過科舉"
+    start: "1057-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "歐陽脩"
+          - "蘇軾"
+          - "蘇轍"
+    kid: "兄弟倆從四川到開封考試，都考上了進士。主持考試的歐陽脩很看重他們的文章。"
+    sources:
+      - "宋史·卷12"
+      - "宋史·蘇軾傳"
+      - "宋史·蘇轍傳"
+    status: "draft"
+  - id: "cn.1057-di-qing-death"
+    type: "death"
+    title: "狄青在陳州去世"
+    start: "1057-03"
+    place: "cn.qingli-zheng"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "狄青"
+    kid: "狄青從士兵做到掌管軍務的大臣。他後來離開京城到陳州任官，病逝在任上。"
+    sources:
+      - "宋史·卷12"
+      - "宋史·狄青傳"
+    status: "draft"
+  - id: "cn.1057-bao-kaifeng"
+    type: "politics"
+    title: "包拯管理開封府"
+    start: "~1057-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "包拯"
+    kid: "包拯到開封府任職。《宋史》記載，他讓申訴的人可以直接到大堂，較容易把自己的情況說清楚。"
+    detail: "開始知府的精確月份繫於知權開封府詔命，以嘉祐二年春呈現，待覆核。"
+    sources:
+      - "宋史·包拯傳"
+      - "續資治通鑑長編·嘉祐二年"
+    status: "draft"
+  - id: "cn.1062-bao-dies"
+    type: "death"
+    title: "包拯去世"
+    start: "1062-05"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "包拯"
+    kid: "包拯做過地方官，也在朝廷當過勸諫皇帝的大臣。他去世後，朝廷給他「孝肅」的諡號。"
+    sources:
+      - "宋史·卷12"
+      - "宋史·包拯傳"
+    status: "draft"
+  - id: "cn.1062-fengzhou-restored"
+    type: "politics"
+    title: "宋重建豐州"
+    start: "~1062-07"
+    place: "cn.fengzhou-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙禎"
+    kid: "宋在府州附近重建豐州，用山谷裡的城寨保護黃河西岸的聚落。"
+    detail: "新治在府州蘿泊川，初稿把新舊豐州的控制變化畫在同一格。"
+    sources:
+      - "宋史·卷86"
+      - "續資治通鑑長編·嘉祐七年"
+    status: "draft"
+  - id: "cn.1063-yingzong"
+    type: "succession"
+    title: "宋英宗即位"
+    start: "1063-03"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙曙"
+          - "趙禎"
+          - "曹太后"
+    kid: "仁宗去世後，養子趙曙接掌皇位。他一度生病，由曹太后和大臣代為處理朝政。"
+    sources:
+      - "宋史·卷12"
+      - "宋史·卷13"
+    status: "draft"
+  - id: "cn.1065-pu-ritual"
+    type: "politics"
+    title: "朝廷討論濮王的稱號"
+    start: "1065-04"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙曙"
+          - "韓琦"
+          - "歐陽脩"
+    kid: "英宗的生父是濮王，養父是仁宗。大臣討論他該怎麼稱呼、祭祀兩位父親，意見爭了很久。"
+    sources:
+      - "宋史·卷13"
+      - "宋史·禮志"
+    status: "draft"
+  - id: "cn.1065-dong-zhan"
+    type: "succession"
+    title: "董氈接掌青唐"
+    start: "1065-10"
+    place: "cn.qingtang"
+    importance: 3
+    sides:
+      - polity: "cn.gusiluo"
+        leaders:
+          - "董氈"
+          - "唃廝囉"
+    kid: "唃廝囉去世後，兒子董氈接管青唐，維持和宋的使者往來。"
+    sources:
+      - "宋史·吐蕃傳"
+    status: "draft"
+  - id: "cn.1067-shenzong"
+    type: "succession"
+    title: "宋神宗即位"
+    start: "1067-01"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙頊"
+          - "趙曙"
+    kid: "英宗去世，兒子趙頊成為皇帝。神宗想改進財政與軍隊，後來請王安石主持改革。"
+    sources:
+      - "宋史·卷14"
+    status: "draft"

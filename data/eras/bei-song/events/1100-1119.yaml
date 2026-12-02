@@ -1,0 +1,464 @@
+events:
+  - id: "cn.1100-huizong"
+    type: "succession"
+    title: "宋徽宗即位"
+    start: "1100-01"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "趙煦"
+          - "向太后"
+    kid: "哲宗去世後沒有兒子繼位。向太后和大臣商議，擁立哲宗的弟弟趙佶。"
+    sources:
+      - "宋史·卷19"
+    status: "draft"
+  - id: "cn.1100-huangshan-relinquished"
+    type: "politics"
+    title: "宋撤出鄯州與湟州"
+    start: "~1100-12"
+    end: "1101-04"
+    place: "cn.qingtang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "溪巴溫"
+          - "溪賒羅撒"
+    kid: "宋軍很難把人和糧送到遠處的新州，朝廷先後撤出鄯州、湟州。青唐的地方首領又回到湟水一帶。"
+    sources:
+      - "宋史·卷19"
+      - "宋史·卷87"
+      - "宋史·吐蕃傳"
+    status: "draft"
+  - id: "cn.1101-su-song-dies"
+    type: "death"
+    title: "蘇頌去世"
+    start: "1101-05"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇頌"
+    kid: "蘇頌曾主持建造水運儀象臺，讓水力推動機械，幫助報時和觀察天象。"
+    sources:
+      - "宋史·卷19"
+      - "宋史·蘇頌傳"
+      - "蘇頌·新儀象法要"
+    status: "draft"
+  - id: "cn.1101-su-shi-dies"
+    type: "death"
+    title: "蘇軾在常州去世"
+    start: "1101-07"
+    place: "cn.changzhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蘇軾"
+    kid: "蘇軾離開海南北返，途中在常州生病去世。他留下的詩、詞、文章和書法流傳至今。"
+    sources:
+      - "宋史·蘇軾傳"
+      - "蘇轍·亡兄子瞻端明墓誌銘"
+    status: "draft"
+  - id: "cn.1102-cai-jing-in-office"
+    type: "politics"
+    title: "蔡京開始主持朝政"
+    start: "1102-07"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "蔡京"
+          - "趙佶"
+    kid: "徽宗任用蔡京，朝廷恢復一些神宗時代的制度，也把反對新法的一些人列入名冊。"
+    sources:
+      - "宋史·卷19"
+      - "宋史·蔡京傳"
+    status: "draft"
+  - id: "cn.1102-huizong-painting"
+    type: "story"
+    title: "徽宗重視書法和繪畫"
+    start: "~1102-11"
+    place: "cn.dongjing-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+    kid: "趙佶喜愛寫字和畫畫。他在宮中收藏書畫，也讓畫家在朝廷裡學習和工作。"
+    sources:
+      - "宋史·卷22"
+      - "宋史·選舉志·畫學"
+      - "宣和畫譜"
+    status: "draft"
+  - id: "cn.1103-huangzhou-recovered"
+    type: "battle"
+    title: "宋再取湟州"
+    start: "1103-05"
+    place: "cn.huangzhou-huangshui"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王厚"
+          - "童貫"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "溪賒羅撒"
+    winner: "cn.song"
+    kid: "宋軍再次沿湟水西進，取得邈川。朝廷重新在這裡設置湟州。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.lanquan-song"
+          - "cn.huangzhou-huangshui"
+    sources:
+      - "宋史·卷19"
+      - "宋史·卷87"
+      - "宋史·吐蕃傳"
+    status: "draft"
+  - id: "cn.1104-xining-kokonor"
+    type: "battle"
+    title: "宋取得青唐與廓州"
+    start: "1104-03"
+    end: "1104-04"
+    place: "cn.qingtang"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "王厚"
+          - "童貫"
+      - polity: "cn.gusiluo"
+        leaders:
+          - "溪賒羅撒"
+    winner: "cn.song"
+    kid: "宋軍又拿下青唐，設西寧州，並控制黃河附近的廓州。青唐地方政權失去了主要城寨。"
+    detail: "積石軍另依地理志崇寧三年置于溪哥城；河谷邊界用州治與堡寨代表。"
+    routes:
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.huangzhou-huangshui"
+          - "cn.jianshui-pass-song"
+          - "cn.qingtang"
+      - polity: "cn.song"
+        kind: "march"
+        path:
+          - "cn.hezhou-song"
+          - "cn.kuozhou-tsong"
+    sources:
+      - "宋史·卷20"
+      - "宋史·卷87"
+      - "宋史·吐蕃傳"
+    status: "draft"
+  - id: "cn.1105-suzhou-flower-stones"
+    type: "politics"
+    title: "朝廷從江南運花石"
+    start: "~1105-03"
+    place: "cn.wu"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "朱勔"
+    kid: "徽宗的宮苑需要奇石和花木。朱勔在東南徵集這些東西，安排船隊運到開封，使沿途居民和漕運承受壓力。"
+    sources:
+      - "宋史·朱勔傳"
+      - "宋史·食貨志"
+    status: "draft"
+  - id: "cn.1108-southwest-zhou-expansion"
+    type: "politics"
+    title: "宋在西南新設州軍"
+    start: "~1108-04"
+    place: "cn.bozhou-song"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "楊文貴"
+    kid: "西南一些地方首領交出城寨，宋廷在播州、珍州一帶設置官署。山谷裡仍有不少聚落由本地首領管領。"
+    sources:
+      - "宋史·卷20"
+      - "宋史·卷89"
+    status: "draft"
+  - id: "cn.1112-fish-feast"
+    type: "alliance"
+    title: "遼主在魚兒濼會見諸部"
+    start: "1112-02"
+    place: "cn.yuer-luo"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律延禧"
+      - polity: "cn.jurchen-wanyan"
+        leaders:
+          - "完顏阿骨打"
+    kid: "遼皇帝到魚兒濼看捕魚，召女真各部首領來聚會。阿骨打也到場，女真和遼的關係日益緊張。"
+    sources:
+      - "遼史·卷27"
+      - "金史·卷2"
+    status: "draft"
+  - id: "cn.1113-aguda-leads"
+    type: "succession"
+    title: "阿骨打接掌完顏部"
+    start: "1113-10"
+    place: "cn.huining"
+    importance: 3
+    sides:
+      - polity: "cn.jurchen-wanyan"
+        leaders:
+          - "完顏阿骨打"
+          - "完顏烏雅束"
+    kid: "烏雅束去世，阿骨打接掌部眾。他把一些女真部落聯合起來，準備和遼作戰。"
+    sources:
+      - "金史·卷2"
+      - "金史·世紀"
+    status: "draft"
+  - id: "cn.1114-ningjiang-taken"
+    type: "battle"
+    title: "阿骨打攻下寧江州"
+    start: "1114-09"
+    place: "cn.ningjiang"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-wanyan"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-wanyan"
+    kid: "阿骨打在松花江一帶起兵，取得遼的寧江州。女真各部接連投入這場戰爭。"
+    routes:
+      - polity: "cn.jurchen-wanyan"
+        kind: "march"
+        path:
+          - "cn.huining"
+          - "cn.ningjiang"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷27"
+    status: "draft"
+  - id: "cn.1114-chuhe-dian"
+    type: "battle"
+    title: "出河店之戰"
+    start: "1114-11"
+    place: "cn.chuhu"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-wanyan"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-wanyan"
+    kid: "遼派軍沿江迎戰阿骨打。女真部隊渡過松花江，在出河店打敗遼的援軍。"
+    routes:
+      - polity: "cn.jurchen-wanyan"
+        kind: "march"
+        path:
+          - "cn.ningjiang"
+          - "cn.songhua-ford"
+          - "cn.chuhu"
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.changchun-liao"
+          - "cn.chuhu"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷27"
+    status: "draft"
+  - id: "cn.1115-jin-founded"
+    type: "founding"
+    title: "阿骨打建金"
+    start: "1115-01"
+    place: "cn.huining"
+    importance: 1
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    kid: "阿骨打在女真部眾的擁戴下稱帝，國號叫金。金軍接著向遼的城池進兵。"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷27"
+    status: "draft"
+  - id: "cn.1115-huanglong-taken"
+    type: "siege"
+    title: "金軍取得黃龍府"
+    start: "1115-09"
+    place: "cn.huanglong"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-jin"
+    kid: "黃龍府是遼在東北的重要城池。金軍攻下它後，通往遼的其他據點更方便。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.ningjiang"
+          - "cn.huanglong"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷27"
+    status: "draft"
+  - id: "cn.1115-hubudagang"
+    type: "battle"
+    title: "護步答岡之戰"
+    start: "1115-11"
+    place: "cn.hubudagang"
+    importance: 2
+    sides:
+      - polity: "cn.liao"
+        leaders:
+          - "耶律延禧"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    winner: "cn.jurchen-jin"
+    kid: "遼皇帝帶兵反攻，後方卻發生變亂。阿骨打的部隊追上遼軍，在護步答岡取勝。"
+    routes:
+      - polity: "cn.liao"
+        kind: "march"
+        path:
+          - "cn.changchun-liao"
+          - "cn.hubudagang"
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.huanglong"
+          - "cn.hubudagang"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷27"
+    status: "draft"
+  - id: "cn.1116-jin-eastern-capital"
+    type: "siege"
+    title: "遼東京改由金軍控制"
+    start: "1116-閏01"
+    end: "1116-05"
+    place: "cn.liaoyang-song"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏斡魯"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-jin"
+    kid: "高永昌率部在遼陽反抗遼，曾與金商量結盟。金派兵打敗他。金取得這座城，在遼河以東有了重要據點。"
+    detail: "《金史》紀渤海高永昌五月敗亡，起兵與平定分月。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.huanglong"
+          - "cn.kaifeng-liaobei"
+          - "cn.liaoyang-song"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷28"
+    status: "draft"
+  - id: "cn.1117-jin-tsaozhou"
+    type: "battle"
+    title: "金軍進入遼的長春一帶"
+    start: "~1117-02"
+    place: "cn.changchun-liao"
+    importance: 2
+    sides:
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+      - polity: "cn.liao"
+    winner: "cn.jurchen-jin"
+    kid: "金軍繼續向西進，接連拿下遼在松嫩平原的據點。遼的上京也受到威脅。"
+    routes:
+      - polity: "cn.jurchen-jin"
+        kind: "march"
+        path:
+          - "cn.huanglong"
+          - "cn.changchun-liao"
+    sources:
+      - "金史·卷2"
+      - "遼史·卷28"
+    status: "draft"
+  - id: "cn.1117-boju-to-goryeo"
+    type: "politics"
+    title: "高麗接管鴨綠江畔保州"
+    start: "1117-03"
+    place: "cn.koryo-boju"
+    importance: 3
+    sides:
+      - polity: "cn.goryeo"
+        leaders:
+          - "王俁"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    kid: "金遼爭戰時，高麗接管保州並改名義州，成了高麗北邊的重要關口。"
+    sources:
+      - "高麗史·睿宗世家"
+      - "金史·高麗傳"
+    status: "draft"
+  - id: "cn.1118-envoys-cross-sea"
+    type: "alliance"
+    title: "宋使渡海去聯絡金"
+    start: "1118-02"
+    place: "cn.dengzhou-penglai"
+    importance: 2
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "馬政"
+      - polity: "cn.jurchen-jin"
+        leaders:
+          - "完顏阿骨打"
+    kid: "宋朝派使者從登州乘船，從渤海去聯絡金。兩國開始討論怎麼一起攻遼。"
+    routes:
+      - polity: "cn.song"
+        kind: "naval"
+        path:
+          - "cn.dengzhou-penglai"
+          - - 121
+            - 38.36
+          - - 121.2
+            - 38.84
+          - - 121.65
+            - 39.1
+          - "cn.liaodong-port"
+    sources:
+      - "宋史·卷21"
+      - "金史·卷2"
+      - "三朝北盟會編·卷1"
+    status: "draft"
+  - id: "cn.1118-palace-garden"
+    type: "story"
+    title: "東京興建艮嶽"
+    start: "~1118-10"
+    place: "cn.dongjing-song"
+    importance: 3
+    sides:
+      - polity: "cn.song"
+        leaders:
+          - "趙佶"
+          - "童貫"
+    kid: "徽宗在京城修建宮廷園林，造山、挖池，還放進運來的花木和石頭。"
+    sources:
+      - "宋史·卷85"
+      - "宋史·地理志"
+      - "宋史·朱勔傳"
+    status: "draft"
