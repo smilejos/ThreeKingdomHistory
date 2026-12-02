@@ -1,0 +1,462 @@
+# 譚其驤《中國歷史地圖集》第六冊，南宋嘉定元年／金泰和八年（1208）全圖，頁44–45。
+# 南宋參照嘉定元年分幅。金的分幅主要採大定二十九年，另對讀泰和全圖和《金史·地理志》卷24–26。
+# 南宋參校《宋史·地理志》卷85–90，回置嘉定初的州級建制。府、州、軍、監同級。
+# 共 372 格，含 338 個州級格、34 個邊疆／長期分治格。屬縣為選樣。
+unit_set: nansong1208
+map:
+  projection: {parallels: [23, 43], center: 113}
+  units_bbox: [88.2, 12.7, 133.8, 49]
+  units_lat: 32
+  base_bbox: [72, 10, 140, 53]
+  relief_bbox: [72, 10, 140, 53]
+  view: [98, 18.4, 129.6, 44.4]
+zhou_bbox:
+  兩浙西路: [118.0, 29.0, 122.0, 32.0]
+  兩浙東路: [118.0, 27.0, 123.0, 31.0]
+  淮南東路: [117.3, 31.0, 121.5, 34.5]
+  淮南西路: [114.8, 30.0, 118.8, 34.0]
+  江南東路: [116.3, 28.0, 120.0, 32.5]
+  江南西路: [113.8, 24.5, 118.3, 30.3]
+  荊湖北路: [108.5, 28.5, 115.6, 33.2]
+  荊湖南路: [109.8, 24.8, 115.1, 30.0]
+  京西南路: [110.0, 30.9, 114.4, 34.2]
+  福建路: [115.6, 23.5, 121.0, 29.0]
+  成都府路: [101.8, 28.1, 105.7, 32.9]
+  潼川府路: [103.8, 27.5, 107.2, 32.5]
+  利州路: [103.5, 30.3, 109.7, 34.6]
+  夔州路: [106.0, 27.1, 112.0, 32.6]
+  廣南東路: [111.3, 20.1, 117.8, 25.9]
+  廣南西路: [105.5, 17.3, 112.5, 26.4]
+  中都路: [114.2, 38.4, 119.8, 41.8]
+  河北西路: [112.8, 35.3, 116.6, 39.5]
+  河北東路: [114.5, 36.5, 118.7, 40.3]
+  大名府路: [113.6, 35.2, 117.4, 37.8]
+  山東東路: [117.0, 34.8, 123.0, 38.5]
+  山東西路: [115.3, 33.0, 120.3, 37.8]
+  南京路: [110.1, 31.7, 118.6, 36.3]
+  河東北路: [110.4, 36.0, 114.3, 40.3]
+  河東南路: [110.1, 34.6, 114.0, 37.9]
+  京兆府路: [107.4, 33.3, 111.1, 35.9]
+  鳳翔路: [105.1, 33.5, 109.4, 36.0]
+  鄜延路: [107.1, 35.0, 111.0, 38.4]
+  慶原路: [105.2, 34.4, 109.4, 37.8]
+  臨洮路: [102.4, 33.7, 106.5, 37.2]
+  西京路: [109.3, 38.0, 116.4, 42.0]
+  東北與漠南: [114.0, 38.8, 133.8, 48.2]
+  河西與河套: [93.6, 34.8, 111.0, 41.0]
+  大理: [97.2, 22.0, 105.8, 28.6]
+  河湟及吐蕃: [88.0, 29.0, 104.7, 38.0]
+  海東: [124.0, 33.5, 130.3, 40.8]
+  安南: [102.2, 18.0, 108.4, 23.0]
+  占城: [106.5, 13.0, 110.4, 18.3]
+units:
+  # 兩浙西路
+  - {id: nansong1208.linan, name: 臨安府, zhou: 兩浙西路, seat: 錢塘, anchors: ["臨安", "富陽", "於潛", "新城"]}
+  - {id: nansong1208.pingjiang, name: 平江府, zhou: 兩浙西路, seat: 吳縣, anchors: ["常熟", "吳江"]}
+  - {id: nansong1208.zhenjiang, name: 鎮江府, zhou: 兩浙西路, seat: 丹徒, anchors: ["丹陽"]}
+  - {id: nansong1208.huzhou, name: 湖州, zhou: 兩浙西路, seat: 烏程, anchors: ["長興", "德清", "武康", "安吉"]}
+  - {id: nansong1208.changzhou, name: 常州, zhou: 兩浙西路, seat: 晉陵, anchors: ["無錫", "宜興", "武進"]}
+  - {id: nansong1208.jiangyin, name: 江陰軍, zhou: 兩浙西路, seat: 江陰}
+  - {id: nansong1208.xiuzhou, name: 嘉興府, zhou: 兩浙西路, seat: 嘉興, anchors: ["華亭", "海鹽", "崇德"]}
+  - {id: nansong1208.yanzhou-zhe, name: 嚴州, zhou: 兩浙西路, seat: 建德, anchors: ["淳安", "遂安", "分水"]}
+  # 兩浙東路
+  - {id: nansong1208.shaoxing, name: 紹興府, zhou: 兩浙東路, seat: 山陰, anchors: ["諸暨", "上虞", "餘姚", "嵊"]}
+  - {id: nansong1208.qingyuan-zhe, name: 慶元府, zhou: 兩浙東路, seat: 鄞, anchors: ["奉化", "象山", "定海"]}
+  - {id: nansong1208.ruian, name: 溫州, zhou: 兩浙東路, seat: 永嘉, anchors: ["樂清", "平陽"]}
+  - {id: nansong1208.wuzhou-zhe, name: 婺州, zhou: 兩浙東路, seat: 金華, anchors: ["義烏", "東陽", "永康", "浦江", "武義"]}
+  - {id: nansong1208.taizhou-zhe, name: 台州, zhou: 兩浙東路, seat: 臨海, anchors: ["黃巖", "天台", "仙居", "寧海"]}
+  - {id: nansong1208.chuzhou-zhe, name: 處州, zhou: 兩浙東路, seat: 麗水, anchors: ["龍泉", "松陽", "青田", "縉雲"]}
+  - {id: nansong1208.quzhou-zhe, name: 衢州, zhou: 兩浙東路, seat: 西安, anchors: ["龍游", "江山", "常山", "開化"]}
+  # 淮南東路
+  - {id: nansong1208.yangzhou, name: 揚州, zhou: 淮南東路, seat: 江都, anchors: ["天長", "瓜洲"]}
+  - {id: nansong1208.chuzhou-huai, name: 楚州, zhou: 淮南東路, seat: 山陽, anchors: ["寶應", "鹽城"]}
+  - {id: nansong1208.taizhou-huai, name: 泰州, zhou: 淮南東路, seat: 海陵, anchors: ["如皋"]}
+  - {id: nansong1208.tongzhou-huai, name: 通州, zhou: 淮南東路, seat: 靜海, anchors: ["海門"]}
+  - {id: nansong1208.zhenzhou, name: 真州, zhou: 淮南東路, seat: 揚子}
+  - {id: nansong1208.lianshui, name: 漣水軍, zhou: 淮南東路, seat: 漣水}
+  - {id: nansong1208.chuzhou, name: 滁州, zhou: 淮南東路, seat: 清流, anchors: ["來安", "全椒"]}
+  - {id: nansong1208.gaoyou, name: 高郵軍, zhou: 淮南東路, seat: 高郵}
+  - {id: nansong1208.xuyi, name: 盱眙軍, zhou: 淮南東路, seat: 盱眙, anchors: ["淮河山南"]}
+  # 淮南西路
+  - {id: nansong1208.luzhou, name: 廬州, zhou: 淮南西路, seat: 合肥, anchors: ["舒城", "廬江", "巢"]}
+  - {id: nansong1208.anfeng, name: 安豐軍, zhou: 淮南西路, seat: 壽春, anchors: ["安豐", "霍丘", "東淝"]}
+  - {id: nansong1208.haozhou, name: 濠州, zhou: 淮南西路, seat: 鍾離, anchors: ["定遠"]}
+  - {id: nansong1208.guangzhou-huai, name: 光州, zhou: 淮南西路, seat: 定城, anchors: ["光山", "固始"]}
+  - {id: nansong1208.shuzhou, name: 安慶府, zhou: 淮南西路, seat: 懷寧, anchors: ["桐城", "太湖", "宿松", "望江"]}
+  - {id: nansong1208.hezhou, name: 和州, zhou: 淮南西路, seat: 歷陽, anchors: ["含山", "烏江"]}
+  - {id: nansong1208.wuwei, name: 無為軍, zhou: 淮南西路, seat: 無為}
+  - {id: nansong1208.luan, name: 六安軍, zhou: 淮南西路, seat: 六安}
+  # 江南東路
+  - {id: nansong1208.jiankang, name: 建康府, zhou: 江南東路, seat: 上元, anchors: ["句容", "溧水", "江寧", "溧陽"]}
+  - {id: nansong1208.ningguo, name: 寧國府, zhou: 江南東路, seat: 宣城, anchors: ["南陵", "涇", "寧國", "旌德", "太平"]}
+  - {id: nansong1208.huizhou, name: 徽州, zhou: 江南東路, seat: 歙, anchors: ["黟", "祁門", "婺源"]}
+  - {id: nansong1208.chizhou, name: 池州, zhou: 江南東路, seat: 貴池, anchors: ["青陽", "石埭", "東流"]}
+  - {id: nansong1208.raozhou, name: 饒州, zhou: 江南東路, seat: 鄱陽, anchors: ["樂平", "浮梁", "德興"]}
+  - {id: nansong1208.xinzhou-jiang, name: 信州, zhou: 江南東路, seat: 上饒, anchors: ["玉山", "弋陽", "鉛山", "貴溪"]}
+  - {id: nansong1208.taiping, name: 太平州, zhou: 江南東路, seat: 當塗, anchors: ["蕪湖", "繁昌"]}
+  - {id: nansong1208.guangde, name: 廣德軍, zhou: 江南東路, seat: 廣德, anchors: ["建平"]}
+  - {id: nansong1208.nankang, name: 南康軍, zhou: 江南東路, seat: 星子, anchors: ["都昌", "建昌"]}
+  # 江南西路
+  - {id: nansong1208.longxing, name: 隆興府, zhou: 江南西路, seat: 南昌, anchors: ["奉新", "豐城", "進賢", "武寧", "靖安"]}
+  - {id: nansong1208.jiangzhou-xunyang, name: 江州, zhou: 江南西路, seat: 德化江, anchors: ["彭澤", "湖口", "瑞昌", "德安"]}
+  - {id: nansong1208.junzhou-jiang, name: 筠州, zhou: 江南西路, seat: 高安, anchors: ["上高"]}
+  - {id: nansong1208.yuanzhou-jiang, name: 袁州, zhou: 江南西路, seat: 宜春, anchors: ["萍鄉", "分宜", "萬載"]}
+  - {id: nansong1208.jizhou-jiang, name: 吉州, zhou: 江南西路, seat: 廬陵, anchors: ["吉水", "安福", "太和", "永新", "永豐"]}
+  - {id: nansong1208.fuzhou-jiang, name: 撫州, zhou: 江南西路, seat: 臨川, anchors: ["崇仁", "宜黃", "金谿", "樂安"]}
+  - {id: nansong1208.jianchang, name: 建昌軍, zhou: 江南西路, seat: 南城, anchors: ["南豐"]}
+  - {id: nansong1208.linjiang, name: 臨江軍, zhou: 江南西路, seat: 清江, anchors: ["新淦", "新喻"]}
+  - {id: nansong1208.ganzhou-jiang, name: 贛州, zhou: 江南西路, seat: 贛, anchors: ["雩都", "信豐", "興國", "寧都", "石城"]}
+  - {id: nansong1208.nanan-jiang, name: 南安軍, zhou: 江南西路, seat: 大庾, anchors: ["南康", "上猶"]}
+  - {id: nansong1208.xingguo, name: 興國軍, zhou: 江南西路, seat: 永興鄂, anchors: ["大冶", "通山"]}
+  # 荊湖北路
+  - {id: nansong1208.jiangling, name: 江陵府, zhou: 荊湖北路, seat: 江陵, anchors: ["公安", "石首", "松滋", "監利", "潛江"]}
+  - {id: nansong1208.ezhou, name: 鄂州, zhou: 荊湖北路, seat: 江夏, anchors: ["武昌", "嘉魚", "崇陽", "通城"]}
+  - {id: nansong1208.fuzhou-jing, name: 復州, zhou: 荊湖北路, seat: 景陵, anchors: ["玉沙"]}
+  - {id: nansong1208.dean, name: 德安府, zhou: 荊湖北路, seat: 安陸, anchors: ["應城", "雲夢", "應山"]}
+  - {id: nansong1208.yuezhou, name: 岳州, zhou: 荊湖北路, seat: 巴陵, anchors: ["華容", "平江", "臨湘"]}
+  - {id: nansong1208.hanyang, name: 漢陽軍, zhou: 荊湖北路, seat: 漢陽, anchors: ["漢川"]}
+  - {id: nansong1208.huangzhou, name: 黃州, zhou: 荊湖北路, seat: 黃岡, anchors: ["麻城", "黃陂"]}
+  - {id: nansong1208.qizhou-jing, name: 蘄州, zhou: 荊湖北路, seat: 蘄春, anchors: ["廣濟", "黃梅", "蘄水"]}
+  - {id: nansong1208.xiazhou-jing, name: 峽州, zhou: 荊湖北路, seat: 夷陵, anchors: ["宜都", "長陽", "遠安"]}
+  - {id: nansong1208.guizhou-jing, name: 歸州, zhou: 荊湖北路, seat: 秭歸, anchors: ["巴東", "興山"]}
+  - {id: nansong1208.jingmen, name: 荊門軍, zhou: 荊湖北路, seat: 長林, anchors: ["當陽"]}
+  - {id: nansong1208.lizhou-hu, name: 澧州, zhou: 荊湖北路, seat: 澧陽}
+  - {id: nansong1208.changde, name: 常德府, zhou: 荊湖北路, seat: 武陵, anchors: ["桃源", "龍陽", "沅江"]}
+  - {id: nansong1208.chenzhou-jing, name: 辰州, zhou: 荊湖北路, seat: 沅陵, anchors: ["辰溪"]}
+  - {id: nansong1208.yuanzhou-jing, name: 沅州, zhou: 荊湖北路, seat: 盧陽, anchors: ["麻陽"]}
+  - {id: nansong1208.jingzhou-hunan, name: 靖州, zhou: 荊湖北路, seat: 永平靖}
+  # 荊湖南路
+  - {id: nansong1208.tanzhou, name: 潭州, zhou: 荊湖南路, seat: 長沙, anchors: ["湘潭", "寧鄉", "瀏陽", "醴陵", "湘鄉", "益陽", "攸"]}
+  - {id: nansong1208.hengzhou, name: 衡州, zhou: 荊湖南路, seat: 衡陽, anchors: ["衡山", "耒陽", "常寧", "安仁"]}
+  - {id: nansong1208.daozhou, name: 道州, zhou: 荊湖南路, seat: 營道, anchors: ["寧遠", "江華", "永明"]}
+  - {id: nansong1208.yongzhou, name: 永州, zhou: 荊湖南路, seat: 零陵, anchors: ["祁陽", "東安"]}
+  - {id: nansong1208.shaozhou, name: 邵州, zhou: 荊湖南路, seat: 邵陽, anchors: ["新化"]}
+  - {id: nansong1208.chenzhou, name: 郴州, zhou: 荊湖南路, seat: 郴, anchors: ["資興", "宜章", "永興"]}
+  - {id: nansong1208.guiyang, name: 桂陽軍, zhou: 荊湖南路, seat: 平陽桂, anchors: ["臨武", "藍山"]}
+  - {id: nansong1208.wugang, name: 武岡軍, zhou: 荊湖南路, seat: 武岡, anchors: ["綏寧"]}
+  - {id: nansong1208.chaling, name: 茶陵軍, zhou: 荊湖南路, seat: 茶陵}
+  # 京西南路
+  - {id: nansong1208.xiangyang, name: 襄陽府, zhou: 京西南路, seat: 襄陽, anchors: ["宜城", "穀城", "中廬"]}
+  - {id: nansong1208.suizhou, name: 隨州, zhou: 京西南路, seat: 隨, anchors: ["唐城"]}
+  - {id: nansong1208.yingzhou-jing, name: 郢州, zhou: 京西南路, seat: 長壽, anchors: ["京山"]}
+  - {id: nansong1208.junzhou-han, name: 均州, zhou: 京西南路, seat: 武當, anchors: ["鄖鄉"]}
+  - {id: nansong1208.fangzhou, name: 房州, zhou: 京西南路, seat: 房陵, anchors: ["竹山"]}
+  - {id: nansong1208.guanghua, name: 光化軍, zhou: 京西南路, seat: 乾德}
+  # 福建路
+  - {id: nansong1208.fuzhou, name: 福州, zhou: 福建路, seat: 閩縣, anchors: ["侯官", "長樂", "福清", "連江", "羅源", "古田", "閩清", "永福"]}
+  - {id: nansong1208.jianning, name: 建寧府, zhou: 福建路, seat: 建安, anchors: ["建陽", "崇安", "浦城", "松溪"]}
+  - {id: nansong1208.nanjian, name: 南劍州, zhou: 福建路, seat: 劍浦, anchors: ["沙縣", "尤溪", "將樂", "順昌"]}
+  - {id: nansong1208.shaowu, name: 邵武軍, zhou: 福建路, seat: 邵武, anchors: ["光澤", "建寧", "泰寧"]}
+  - {id: nansong1208.xinghua, name: 興化軍, zhou: 福建路, seat: 莆田}
+  - {id: nansong1208.quanzhou, name: 泉州, zhou: 福建路, seat: 晉江, anchors: ["南安", "惠安", "同安", "永春", "安溪", "德化"]}
+  - {id: nansong1208.zhangzhou, name: 漳州, zhou: 福建路, seat: 龍溪, anchors: ["漳浦", "長泰"]}
+  - {id: nansong1208.tingzhou, name: 汀州, zhou: 福建路, seat: 長汀, anchors: ["寧化", "上杭", "武平", "清流", "蓮城"]}
+  # 成都府路
+  - {id: nansong1208.chengdu, name: 成都府, zhou: 成都府路, seat: 成都, anchors: ["華陽", "新都", "郫", "新繁", "溫江", "廣都", "雙流"]}
+  - {id: nansong1208.mianzhou, name: 綿州, zhou: 成都府路, seat: 巴西, anchors: ["魏城", "彰明", "羅江"]}
+  - {id: nansong1208.hanzhou, name: 漢州, zhou: 成都府路, seat: 雒, anchors: ["什邡", "綿竹", "德陽"]}
+  - {id: nansong1208.pengzhou, name: 彭州, zhou: 成都府路, seat: 九隴}
+  - {id: nansong1208.shuzhou-shu, name: 崇慶府, zhou: 成都府路, seat: 晉源, anchors: ["新津"]}
+  - {id: nansong1208.qiongzhou, name: 邛州, zhou: 成都府路, seat: 臨邛, anchors: ["蒲江", "依政", "火井"]}
+  - {id: nansong1208.meizhou, name: 眉州, zhou: 成都府路, seat: 眉山, anchors: ["彭山", "丹稜", "青神"]}
+  - {id: nansong1208.longzhou-shu, name: 隆州, zhou: 成都府路, seat: 仁壽, anchors: ["井研", "貴平", "籍"]}
+  - {id: nansong1208.jianzhou-jian, name: 簡州, zhou: 成都府路, seat: 陽安, anchors: ["平泉"]}
+  - {id: nansong1208.jiading, name: 嘉定府, zhou: 成都府路, seat: 龍遊, anchors: ["峨眉", "犍為"]}
+  - {id: nansong1208.yazhou, name: 雅州, zhou: 成都府路, seat: 嚴道, anchors: ["名山", "百丈"]}
+  - {id: nansong1208.lizhou-li, name: 黎州, zhou: 成都府路, seat: 漢源}
+  - {id: nansong1208.weizhou-shu, name: 威州, zhou: 成都府路, seat: 保寧威}
+  - {id: nansong1208.maozhou, name: 茂州, zhou: 成都府路, seat: 汶山茂, anchors: ["汶川", "石泉"]}
+  - {id: nansong1208.yongkang, name: 永康軍, zhou: 成都府路, seat: 導江, anchors: ["青城"]}
+  - {id: nansong1208.shiquan, name: 石泉軍, zhou: 成都府路, seat: 石泉軍治}
+  # 潼川府路
+  - {id: nansong1208.tongchuan, name: 潼川府, zhou: 潼川府路, seat: 郪, anchors: ["中江", "鹽亭", "通泉", "射洪"]}
+  - {id: nansong1208.suining, name: 遂寧府, zhou: 潼川府路, seat: 小溪, anchors: ["蓬溪", "青石", "遂寧縣"]}
+  - {id: nansong1208.zizhou, name: 資州, zhou: 潼川府路, seat: 盤石, anchors: ["資陽", "內江"]}
+  - {id: nansong1208.puzhou-shu, name: 普州, zhou: 潼川府路, seat: 安岳, anchors: ["安居", "樂至"]}
+  - {id: nansong1208.rongzhou-shu, name: 榮州, zhou: 潼川府路, seat: 旭川, anchors: ["應靈"]}
+  - {id: nansong1208.changzhou-shu, name: 昌州, zhou: 潼川府路, seat: 大足, anchors: ["昌元", "永川"]}
+  - {id: nansong1208.xuzhou-shu, name: 敘州, zhou: 潼川府路, seat: 宜賓, anchors: ["南溪", "慶符"]}
+  - {id: nansong1208.luzhou-shu, name: 瀘州, zhou: 潼川府路, seat: 瀘川, anchors: ["江安", "合江", "納溪"]}
+  - {id: nansong1208.hezhou-shu, name: 合州, zhou: 潼川府路, seat: 石照, anchors: ["銅梁", "赤水"]}
+  - {id: nansong1208.quzhou-shu, name: 渠州, zhou: 潼川府路, seat: 流江, anchors: ["鄰水", "渠江"]}
+  - {id: nansong1208.guozhou, name: 果州, zhou: 潼川府路, seat: 南充, anchors: ["西充", "流溪"]}
+  - {id: nansong1208.guangan, name: 廣安軍, zhou: 潼川府路, seat: 渠江廣}
+  - {id: nansong1208.huaian-shu, name: 懷安軍, zhou: 潼川府路, seat: 金水, anchors: ["金堂"]}
+  - {id: nansong1208.fushun, name: 富順監, zhou: 潼川府路, seat: 富順}
+  - {id: nansong1208.changning, name: 長寧軍, zhou: 潼川府路, seat: 長寧軍治}
+  # 利州路
+  - {id: nansong1208.xingyuan, name: 興元府, zhou: 利州路, seat: 南鄭, anchors: ["褒城", "城固"]}
+  - {id: nansong1208.lizhou, name: 利州, zhou: 利州路, seat: 綿谷, anchors: ["葭萌", "昭化"]}
+  - {id: nansong1208.langzhou, name: 閬州, zhou: 利州路, seat: 閬中, anchors: ["南部", "新井", "蒼溪"]}
+  - {id: nansong1208.jianzhou-shu, name: 隆慶府, zhou: 利州路, seat: 普安, anchors: ["劍門", "武連", "梓潼"]}
+  - {id: nansong1208.bazhou-shu, name: 巴州, zhou: 利州路, seat: 化城, anchors: ["恩陽", "曾口"]}
+  - {id: nansong1208.pengzhou-shu, name: 蓬州, zhou: 利州路, seat: 蓬池, anchors: ["營山"]}
+  - {id: nansong1208.yangzhou-han, name: 洋州, zhou: 利州路, seat: 興道, anchors: ["西鄉"]}
+  - {id: nansong1208.xingzhou-han, name: 沔州, zhou: 利州路, seat: 順政, anchors: ["長舉"]}
+  - {id: nansong1208.xihezhou, name: 西和州, zhou: 利州路, seat: 白石, anchors: ["長道", "大潭"]}
+  - {id: nansong1208.chengzhou, name: 成州, zhou: 利州路, seat: 同谷}
+  - {id: nansong1208.jiezhou, name: 階州, zhou: 利州路, seat: 福津}
+  - {id: nansong1208.fengzhou, name: 鳳州, zhou: 利州路, seat: 梁泉}
+  - {id: nansong1208.daan, name: 大安軍, zhou: 利州路, seat: 三泉}
+  - {id: nansong1208.jinzhou-han, name: 金州, zhou: 利州路, seat: 西城, anchors: ["漢陰", "石泉漢", "上津"]}
+  - {id: nansong1208.wenzhou, name: 文州, zhou: 利州路, seat: 曲水}
+  - {id: nansong1208.longzhou-long, name: 龍州, zhou: 利州路, seat: 江油龍, anchors: ["清川龍"]}
+  - {id: nansong1208.tianshui, name: 天水軍, zhou: 利州路, seat: 天水軍治}
+  # 夔州路
+  - {id: nansong1208.kuizhou, name: 夔州, zhou: 夔州路, seat: 奉節, anchors: ["巫山", "大昌"]}
+  - {id: nansong1208.chongqing, name: 重慶府, zhou: 夔州路, seat: 巴縣, anchors: ["江津"]}
+  - {id: nansong1208.fuzhou-shu, name: 涪州, zhou: 夔州路, seat: 涪陵, anchors: ["樂溫", "武龍"]}
+  - {id: nansong1208.wanzhou, name: 萬州, zhou: 夔州路, seat: 南浦}
+  - {id: nansong1208.zhongzhou, name: 忠州, zhou: 夔州路, seat: 臨江, anchors: ["墊江", "豐都"]}
+  - {id: nansong1208.qianzhou-shu, name: 黔州, zhou: 夔州路, seat: 彭水}
+  - {id: nansong1208.shizhou, name: 施州, zhou: 夔州路, seat: 清江施, anchors: ["建始"]}
+  - {id: nansong1208.dazhou, name: 達州, zhou: 夔州路, seat: 通川, anchors: ["永睦", "東鄉"]}
+  - {id: nansong1208.kaizhou, name: 開州, zhou: 夔州路, seat: 開江, anchors: ["清水"]}
+  - {id: nansong1208.liangshan, name: 梁山軍, zhou: 夔州路, seat: 梁山軍治}
+  - {id: nansong1208.nanping-shu, name: 南平軍, zhou: 夔州路, seat: 南川, anchors: ["隆化"]}
+  - {id: nansong1208.daning, name: 大寧監, zhou: 夔州路, seat: 大昌鹽井}
+  - {id: nansong1208.yunan, name: 雲安軍, zhou: 夔州路, seat: 雲安}
+  - {id: nansong1208.sizhou-qian, name: 思州, zhou: 夔州路, seat: 務川}
+  - {id: nansong1208.zhenzhou-qian, name: 珍州, zhou: 夔州路, seat: 樂源}
+  # 廣南東路
+  - {id: nansong1208.guangzhou, name: 廣州, zhou: 廣南東路, seat: 南海, anchors: ["番禺", "東莞", "新會", "增城", "清遠"]}
+  - {id: nansong1208.shaozhou-yue, name: 韶州, zhou: 廣南東路, seat: 曲江, anchors: ["樂昌", "仁化"]}
+  - {id: nansong1208.nanxiong, name: 南雄州, zhou: 廣南東路, seat: 保昌, anchors: ["始興"]}
+  - {id: nansong1208.yingzhou-yue, name: 英德府, zhou: 廣南東路, seat: 真陽}
+  - {id: nansong1208.lianzhou, name: 連州, zhou: 廣南東路, seat: 桂陽連, anchors: ["陽山", "連山"]}
+  - {id: nansong1208.fengzhou-yue, name: 封州, zhou: 廣南東路, seat: 封川, anchors: ["開建"]}
+  - {id: nansong1208.deqing, name: 德慶府, zhou: 廣南東路, seat: 端溪德慶, anchors: ["瀧水"]}
+  - {id: nansong1208.zhaoqing, name: 肇慶府, zhou: 廣南東路, seat: 高要, anchors: ["四會"]}
+  - {id: nansong1208.xinzhou-yue, name: 新州, zhou: 廣南東路, seat: 新興}
+  - {id: nansong1208.nanen, name: 南恩州, zhou: 廣南東路, seat: 陽江, anchors: ["陽春"]}
+  - {id: nansong1208.huizhou-yue, name: 惠州, zhou: 廣南東路, seat: 歸善, anchors: ["博羅", "海豐", "河源"]}
+  - {id: nansong1208.xunzhou, name: 循州, zhou: 廣南東路, seat: 龍川循, anchors: ["興寧"]}
+  - {id: nansong1208.meizhou-yue, name: 梅州, zhou: 廣南東路, seat: 程鄉}
+  - {id: nansong1208.chaozhou, name: 潮州, zhou: 廣南東路, seat: 海陽, anchors: ["潮陽", "揭陽"]}
+  # 廣南西路
+  - {id: nansong1208.jingjiang, name: 靜江府, zhou: 廣南西路, seat: 臨桂, anchors: ["靈川", "興安", "義寧", "荔浦", "修仁", "陽朔"]}
+  - {id: nansong1208.quanzhou-gui, name: 全州, zhou: 廣南西路, seat: 清湘, anchors: ["灌陽"]}
+  - {id: nansong1208.hezhou-gui, name: 賀州, zhou: 廣南西路, seat: 臨賀, anchors: ["富川", "桂嶺"]}
+  - {id: nansong1208.zhaozhou-gui, name: 昭州, zhou: 廣南西路, seat: 平樂, anchors: ["恭城"]}
+  - {id: nansong1208.wuzhou-gui, name: 梧州, zhou: 廣南西路, seat: 蒼梧}
+  - {id: nansong1208.tengzhou-gui, name: 藤州, zhou: 廣南西路, seat: 鐔津}
+  - {id: nansong1208.xunzhou-gui, name: 潯州, zhou: 廣南西路, seat: 桂平, anchors: ["平南"]}
+  - {id: nansong1208.yulin, name: 鬱林州, zhou: 廣南西路, seat: 南流, anchors: ["興業"]}
+  - {id: nansong1208.guizhou-gui, name: 貴州, zhou: 廣南西路, seat: 鬱平}
+  - {id: nansong1208.binzhou-gui, name: 賓州, zhou: 廣南西路, seat: 嶺方, anchors: ["上林"]}
+  - {id: nansong1208.liuzhou, name: 柳州, zhou: 廣南西路, seat: 馬平, anchors: ["柳城", "洛容"]}
+  - {id: nansong1208.xiangzhou-gui, name: 象州, zhou: 廣南西路, seat: 陽壽}
+  - {id: nansong1208.rongzhou-gui, name: 融州, zhou: 廣南西路, seat: 融水, anchors: ["懷遠"]}
+  - {id: nansong1208.yongzhou-gui, name: 邕州, zhou: 廣南西路, seat: 宣化, anchors: ["武緣"]}
+  - {id: nansong1208.hengzhou-gui, name: 橫州, zhou: 廣南西路, seat: 寧浦, anchors: ["永淳"]}
+  - {id: nansong1208.qinzhou-gui, name: 欽州, zhou: 廣南西路, seat: 安遠, anchors: ["靈山"]}
+  - {id: nansong1208.lianzhou-gui, name: 廉州, zhou: 廣南西路, seat: 合浦, anchors: ["石康"]}
+  - {id: nansong1208.leizhou, name: 雷州, zhou: 廣南西路, seat: 海康, anchors: ["遂溪", "徐聞"]}
+  - {id: nansong1208.huazhou-yue, name: 化州, zhou: 廣南西路, seat: 石龍, anchors: ["吳川"]}
+  - {id: nansong1208.gaozhou, name: 高州, zhou: 廣南西路, seat: 電白, anchors: ["茂名", "信宜"]}
+  - {id: nansong1208.rongzhou, name: 容州, zhou: 廣南西路, seat: 普寧, anchors: ["陸川", "北流"]}
+  - {id: nansong1208.baizhou-gui, name: 白州, zhou: 廣南西路, seat: 博白}
+  - {id: nansong1208.qiongzhou-hai, name: 瓊州, zhou: 廣南西路, seat: 瓊山, anchors: ["澄邁", "臨高", "文昌"]}
+  - {id: nansong1208.wanan, name: 萬安軍, zhou: 廣南西路, seat: 萬寧, anchors: ["陵水"]}
+  - {id: nansong1208.changhua, name: 昌化軍, zhou: 廣南西路, seat: 宜倫}
+  - {id: nansong1208.jiyang, name: 吉陽軍, zhou: 廣南西路, seat: 寧遠吉陽}
+  - {id: nansong1208.yizhou-gui, name: 宜州, zhou: 廣南西路, seat: 龍水, anchors: ["忻城", "天河"]}
+  # 中都路
+  - {id: nansong1208.zhongdu, name: 中都大興府, zhou: 中都路, seat: 大興, anchors: ["宛平", "良鄉", "固安", "漷陰", "香河"]}
+  - {id: nansong1208.tongzhou-yan, name: 通州, zhou: 中都路, seat: 潞, anchors: ["三河"]}
+  - {id: nansong1208.jizhou-yan, name: 薊州, zhou: 中都路, seat: 漁陽, anchors: ["遵化", "玉田"]}
+  - {id: nansong1208.shunzhou, name: 順州, zhou: 中都路, seat: 溫陽}
+  - {id: nansong1208.tanzhou-yan, name: 檀州, zhou: 中都路, seat: 密雲}
+  - {id: nansong1208.zhuozhou, name: 涿州, zhou: 中都路, seat: 范陽}
+  - {id: nansong1208.yizhou-yan, name: 易州, zhou: 中都路, seat: 易, anchors: ["淶水"]}
+  - {id: nansong1208.baozhou, name: 保州, zhou: 中都路, seat: 清苑, anchors: ["滿城"]}
+  - {id: nansong1208.xiongzhou, name: 雄州, zhou: 中都路, seat: 歸信, anchors: ["容城"]}
+  - {id: nansong1208.bazhou, name: 霸州, zhou: 中都路, seat: 益津, anchors: ["文安", "大城"]}
+  - {id: nansong1208.ansu, name: 安肅州, zhou: 中都路, seat: 安肅}
+  - {id: nansong1208.suizhou-yan, name: 遂州, zhou: 中都路, seat: 遂城}
+  # 河北西路
+  - {id: nansong1208.zhending, name: 真定府, zhou: 河北西路, seat: 真定, anchors: ["獲鹿", "欒城", "靈壽", "平山", "行唐", "元氏"]}
+  - {id: nansong1208.zhongshan, name: 中山府, zhou: 河北西路, seat: 安喜, anchors: ["唐縣", "曲陽", "新樂", "無極"]}
+  - {id: nansong1208.wozhou, name: 沃州, zhou: 河北西路, seat: 贊皇, anchors: ["臨城"]}
+  - {id: nansong1208.xingzhou, name: 邢州, zhou: 河北西路, seat: 邢臺, anchors: ["沙河", "內丘", "任縣"]}
+  - {id: nansong1208.mingzhou, name: 洺州, zhou: 河北西路, seat: 永年, anchors: ["廣平", "肥鄉", "雞澤", "邯鄲"]}
+  - {id: nansong1208.cizhou, name: 磁州, zhou: 河北西路, seat: 滏陽, anchors: ["武安", "涉"]}
+  - {id: nansong1208.weizhou-hebei, name: 威州, zhou: 河北西路, seat: 洺水}
+  - {id: nansong1208.qizhou-hebei, name: 祁州, zhou: 河北西路, seat: 蒲陰, anchors: ["鼓城", "深澤"]}
+  - {id: nansong1208.lizhou-hebei, name: 蠡州, zhou: 河北西路, seat: 蠡}
+  # 河北東路
+  - {id: nansong1208.hejian, name: 河間府, zhou: 河北東路, seat: 河間, anchors: ["束城", "肅寧"]}
+  - {id: nansong1208.cangzhou, name: 滄州, zhou: 河北東路, seat: 清池, anchors: ["鹽山", "南皮", "樂陵"]}
+  - {id: nansong1208.jingzhou-hebei, name: 景州, zhou: 河北東路, seat: 東光, anchors: ["吳橋", "阜城"]}
+  - {id: nansong1208.xianzhou, name: 獻州, zhou: 河北東路, seat: 樂壽獻}
+  - {id: nansong1208.shenzhou, name: 深州, zhou: 河北東路, seat: 靜安, anchors: ["饒陽", "安平", "武強"]}
+  - {id: nansong1208.jizhou-hebei, name: 冀州, zhou: 河北東路, seat: 信都, anchors: ["南宮", "棗強", "武邑", "衡水", "新河"]}
+  - {id: nansong1208.qingzhou-hebei, name: 清州, zhou: 河北東路, seat: 會川, anchors: ["靖海"]}
+  - {id: nansong1208.mozhou, name: 莫州, zhou: 河北東路, seat: 莫, anchors: ["任丘"]}
+  # 大名府路
+  - {id: nansong1208.daming, name: 大名府, zhou: 大名府路, seat: 元城, anchors: ["館陶", "大名", "內黃", "清豐"]}
+  - {id: nansong1208.enzhou, name: 恩州, zhou: 大名府路, seat: 清河, anchors: ["武城"]}
+  - {id: nansong1208.puzhou, name: 濮州, zhou: 大名府路, seat: 鄄城, anchors: ["觀城", "朝城"]}
+  - {id: nansong1208.kaizhou-hebei, name: 開州, zhou: 大名府路, seat: 濮陽}
+  - {id: nansong1208.huazhou-hebei, name: 滑州, zhou: 大名府路, seat: 白馬, anchors: ["胙城"]}
+  - {id: nansong1208.junzhou-hebei, name: 浚州, zhou: 大名府路, seat: 黎陽, anchors: ["衛"]}
+  - {id: nansong1208.xiangzhou, name: 相州, zhou: 大名府路, seat: 安陽, anchors: ["湯陰", "林慮", "臨漳"]}
+  # 山東東路
+  - {id: nansong1208.yidu, name: 益都府, zhou: 山東東路, seat: 益都, anchors: ["臨朐", "壽光", "博興", "臨淄", "樂安"]}
+  - {id: nansong1208.jinan, name: 濟南府, zhou: 山東東路, seat: 歷城, anchors: ["章丘", "鄒平", "濟陽", "臨邑", "長清", "禹城"]}
+  - {id: nansong1208.zizhou-qi, name: 淄州, zhou: 山東東路, seat: 淄川, anchors: ["長山", "萊蕪"]}
+  - {id: nansong1208.weizhou, name: 濰州, zhou: 山東東路, seat: 北海, anchors: ["昌樂"]}
+  - {id: nansong1208.mizhou, name: 密州, zhou: 山東東路, seat: 諸城, anchors: ["安丘"]}
+  - {id: nansong1208.juzhou, name: 莒州, zhou: 山東東路, seat: 莒, anchors: ["沂水", "日照"]}
+  - {id: nansong1208.dengzhou, name: 登州, zhou: 山東東路, seat: 蓬萊, anchors: ["福山", "黃縣"]}
+  - {id: nansong1208.laizhou, name: 萊州, zhou: 山東東路, seat: 掖, anchors: ["萊陽", "即墨", "膠水"]}
+  - {id: nansong1208.ninghai, name: 寧海州, zhou: 山東東路, seat: 牟平寧, anchors: ["文登寧"]}
+  # 山東西路
+  - {id: nansong1208.dongping, name: 東平府, zhou: 山東西路, seat: 須城, anchors: ["陽穀", "平陰", "東阿", "汶上"]}
+  - {id: nansong1208.taian, name: 泰安州, zhou: 山東西路, seat: 奉符, anchors: ["新泰"]}
+  - {id: nansong1208.yanzhou, name: 兗州, zhou: 山東西路, seat: 嵫陽, anchors: ["曲阜", "泗水", "鄒"]}
+  - {id: nansong1208.jizhou-qi, name: 濟州, zhou: 山東西路, seat: 任城, anchors: ["金鄉", "嘉祥", "鉅野"]}
+  - {id: nansong1208.tengzhou, name: 滕州, zhou: 山東西路, seat: 滕陽}
+  - {id: nansong1208.dezhou, name: 德州, zhou: 山東西路, seat: 安德, anchors: ["平原", "德平"]}
+  - {id: nansong1208.bozhou-qi, name: 博州, zhou: 山東西路, seat: 聊城, anchors: ["堂邑", "茌平"]}
+  - {id: nansong1208.dizhou, name: 棣州, zhou: 山東西路, seat: 厭次, anchors: ["陽信"]}
+  - {id: nansong1208.binzhou, name: 濱州, zhou: 山東西路, seat: 渤海, anchors: ["利津"]}
+  - {id: nansong1208.yizhou-qi, name: 沂州, zhou: 山東西路, seat: 臨沂, anchors: ["費"]}
+  - {id: nansong1208.xuzhou, name: 徐州, zhou: 山東西路, seat: 彭城, anchors: ["蕭縣", "沛", "豐"]}
+  - {id: nansong1208.pizhou, name: 邳州, zhou: 山東西路, seat: 下邳, anchors: ["睢寧", "宿遷"]}
+  - {id: nansong1208.haizhou, name: 海州, zhou: 山東西路, seat: 朐山, anchors: ["懷仁", "東海", "沭陽"]}
+  # 南京路
+  - {id: nansong1208.kaifeng, name: 南京開封府, zhou: 南京路, seat: 開封, anchors: ["祥符", "陳留", "杞", "通許", "封丘"]}
+  - {id: nansong1208.guide, name: 歸德府, zhou: 南京路, seat: 宋城, anchors: ["寧陵", "虞城", "穀熟"]}
+  - {id: nansong1208.henanfu, name: 河南府, zhou: 南京路, seat: 洛陽, anchors: ["偃師", "鞏", "盧氏", "新安", "澠池", "伊陽"]}
+  - {id: nansong1208.xuzhou-henan, name: 許州, zhou: 南京路, seat: 長社, anchors: ["長葛", "臨潁", "郾城", "襄城"]}
+  - {id: nansong1208.chenzhou-henan, name: 陳州, zhou: 南京路, seat: 宛丘, anchors: ["西華", "商水", "項城", "沈丘"]}
+  - {id: nansong1208.caizhou, name: 蔡州, zhou: 南京路, seat: 汝陽, anchors: ["上蔡", "遂平", "新蔡"]}
+  - {id: nansong1208.ruzhou, name: 汝州, zhou: 南京路, seat: 梁縣, anchors: ["魯山", "郟", "寶豐"]}
+  - {id: nansong1208.zhengzhou, name: 鄭州, zhou: 南京路, seat: 管城, anchors: ["滎陽", "滎澤", "河陰"]}
+  - {id: nansong1208.bozhou, name: 亳州, zhou: 南京路, seat: 譙縣, anchors: ["鹿邑", "城父"]}
+  - {id: nansong1208.suzhou-huai, name: 宿州, zhou: 南京路, seat: 符離, anchors: ["蘄縣", "虹", "臨渙"]}
+  - {id: nansong1208.sizhou, name: 泗州, zhou: 南京路, seat: 臨淮, anchors: ["泗州北岸", "泗州汴渠"]}
+  - {id: nansong1208.shanzhou-song, name: 單州, zhou: 南京路, seat: 單父, anchors: ["成武"]}
+  - {id: nansong1208.caozhou, name: 曹州, zhou: 南京路, seat: 濟陰, anchors: ["定陶"]}
+  - {id: nansong1208.yingzhou-huai, name: 潁州, zhou: 南京路, seat: 汝陰, anchors: ["潁上", "泰和"]}
+  - {id: nansong1208.shouzhou-north, name: 壽州北境, zhou: 南京路, seat: 下蔡, anchors: ["蒙城"], frontier: true}
+  - {id: nansong1208.tangzhou, name: 唐州, zhou: 南京路, seat: 泌陽, anchors: ["湖陽", "比陽"]}
+  - {id: nansong1208.yuzhou-henan, name: 裕州, zhou: 南京路, seat: 方城, anchors: ["舞陽", "葉縣"]}
+  - {id: nansong1208.dengzhou-henan, name: 鄧州, zhou: 南京路, seat: 穰, anchors: ["內鄉"]}
+  - {id: nansong1208.shenzhou-huai, name: 申州, zhou: 南京路, seat: 信陽, anchors: ["羅山"]}
+  - {id: nansong1208.shanzhou, name: 陝州, zhou: 南京路, seat: 陝縣, anchors: ["靈寶", "閿鄉"]}
+  - {id: nansong1208.songzhou-henan, name: 嵩州, zhou: 南京路, seat: 嵩縣}
+  - {id: nansong1208.xizhou-huai, name: 息州, zhou: 南京路, seat: 新息, anchors: ["褒信"]}
+  - {id: nansong1208.suizhou-henan, name: 睢州, zhou: 南京路, seat: 襄邑, anchors: ["柘城"]}
+  # 河東北路
+  - {id: nansong1208.taiyuan, name: 太原府, zhou: 河東北路, seat: 陽曲, anchors: ["榆次", "太谷", "祁縣", "清源", "徐溝", "平晉", "交城"]}
+  - {id: nansong1208.fenzhou, name: 汾州, zhou: 河東北路, seat: 西河, anchors: ["介休", "孝義", "平遙"]}
+  - {id: nansong1208.shizhou-jin, name: 石州, zhou: 河東北路, seat: 離石, anchors: ["方山", "臨泉"]}
+  - {id: nansong1208.xinzhou, name: 忻州, zhou: 河東北路, seat: 秀容, anchors: ["定襄"]}
+  - {id: nansong1208.daizhou, name: 代州, zhou: 河東北路, seat: 雁門, anchors: ["繁畤", "崞", "五臺"]}
+  - {id: nansong1208.lanzhou-he, name: 嵐州, zhou: 河東北路, seat: 嵐谷, anchors: ["合河"]}
+  - {id: nansong1208.baode, name: 保德州, zhou: 河東北路, seat: 保德}
+  - {id: nansong1208.guanzhou, name: 管州, zhou: 河東北路, seat: 靜樂}
+  - {id: nansong1208.jianzhou-jin, name: 堅州, zhou: 河東北路, seat: 寧化堅}
+  # 河東南路
+  - {id: nansong1208.pingyang, name: 平陽府, zhou: 河東南路, seat: 臨汾, anchors: ["洪洞", "襄陵", "浮山"]}
+  - {id: nansong1208.luzhou-jin, name: 潞州, zhou: 河東南路, seat: 上黨, anchors: ["長子", "壺關", "屯留", "襄垣", "黎城", "潞城"]}
+  - {id: nansong1208.xizhou-shanxi, name: 隰州, zhou: 河東南路, seat: 隰川, anchors: ["永和", "蒲縣"]}
+  - {id: nansong1208.jizhou-shanxi, name: 吉州, zhou: 河東南路, seat: 吉鄉, anchors: ["鄉寧"]}
+  - {id: nansong1208.jiezhou-jin, name: 解州, zhou: 河東南路, seat: 解, anchors: ["安邑", "夏縣", "平陸"]}
+  - {id: nansong1208.jiangzhou-shanxi, name: 絳州, zhou: 河東南路, seat: 正平, anchors: ["曲沃", "稷山", "絳縣", "垣曲"]}
+  - {id: nansong1208.zezhou, name: 澤州, zhou: 河東南路, seat: 晉城, anchors: ["高平", "陵川", "陽城"]}
+  - {id: nansong1208.qinzhou-shanxi, name: 沁州, zhou: 河東南路, seat: 沁源, anchors: ["武鄉", "綿上"]}
+  - {id: nansong1208.liaozhou, name: 遼州, zhou: 河東南路, seat: 遼山, anchors: ["榆社", "和順"]}
+  - {id: nansong1208.huozhou, name: 霍州, zhou: 河東南路, seat: 霍邑, anchors: ["靈石"]}
+  - {id: nansong1208.hezhong, name: 河中府, zhou: 河東南路, seat: 河東蒲, anchors: ["猗氏", "臨晉", "榮河", "萬泉"]}
+  - {id: nansong1208.mengzhou, name: 孟州, zhou: 河東南路, seat: 河陽, anchors: ["溫縣", "汜水"]}
+  - {id: nansong1208.huaizhou, name: 懷州, zhou: 河東南路, seat: 河內, anchors: ["修武"]}
+  - {id: nansong1208.weizhou-henan, name: 衛州, zhou: 河東南路, seat: 汲, anchors: ["共城", "獲嘉"]}
+  # 京兆府路
+  - {id: nansong1208.jingzhao, name: 京兆府, zhou: 京兆府路, seat: 長安, anchors: ["鄠", "藍田", "高陵", "涇陽", "臨潼", "武功"]}
+  - {id: nansong1208.tongzhou-qin, name: 同州, zhou: 京兆府路, seat: 馮翊, anchors: ["郃陽", "韓城", "澄城", "白水", "朝邑"]}
+  - {id: nansong1208.huazhou-qin, name: 華州, zhou: 京兆府路, seat: 鄭, anchors: ["渭南", "下邽", "華陰"]}
+  - {id: nansong1208.yaozhou, name: 耀州, zhou: 京兆府路, seat: 華原, anchors: ["富平", "三原"]}
+  - {id: nansong1208.shangzhou, name: 商州, zhou: 京兆府路, seat: 上洛, anchors: ["洛南", "商洛"]}
+  - {id: nansong1208.qianzhou, name: 乾州, zhou: 京兆府路, seat: 奉天, anchors: ["醴泉", "永壽"]}
+  # 鳳翔路
+  - {id: nansong1208.fengxiang, name: 鳳翔府, zhou: 鳳翔路, seat: 天興, anchors: ["寶雞", "岐山", "郿", "麟遊"]}
+  - {id: nansong1208.longzhou, name: 隴州, zhou: 鳳翔路, seat: 汧源, anchors: ["汧陽", "吳山"]}
+  - {id: nansong1208.qinzhou, name: 秦州, zhou: 鳳翔路, seat: 成紀}
+  - {id: nansong1208.deshun, name: 德順州, zhou: 鳳翔路, seat: 隴干}
+  # 鄜延路
+  - {id: nansong1208.yanan, name: 延安府, zhou: 鄜延路, seat: 膚施}
+  - {id: nansong1208.fuzhou-qin, name: 鄜州, zhou: 鄜延路, seat: 洛交, anchors: ["洛川", "直羅"]}
+  - {id: nansong1208.danzhou, name: 丹州, zhou: 鄜延路, seat: 宜川}
+  - {id: nansong1208.fangzhou-qin, name: 坊州, zhou: 鄜延路, seat: 中部, anchors: ["宜君"]}
+  - {id: nansong1208.suide, name: 綏德州, zhou: 鄜延路, seat: 綏德, anchors: ["米脂", "義合"]}
+  - {id: nansong1208.jiazhou, name: 葭州, zhou: 鄜延路, seat: 晉寧, anchors: ["吳堡", "神木"]}
+  # 慶原路
+  - {id: nansong1208.qingyang, name: 慶陽府, zhou: 慶原路, seat: 安化}
+  - {id: nansong1208.binzhou-qin, name: 邠州, zhou: 慶原路, seat: 新平, anchors: ["三水", "淳化", "宜祿"]}
+  - {id: nansong1208.jingzhou-gan, name: 涇州, zhou: 慶原路, seat: 涇川}
+  - {id: nansong1208.yuanzhou-gan, name: 原州, zhou: 慶原路, seat: 臨涇}
+  - {id: nansong1208.huanzhou, name: 環州, zhou: 慶原路, seat: 通遠}
+  - {id: nansong1208.ningzhou-qin, name: 寧州, zhou: 慶原路, seat: 定安}
+  # 臨洮路
+  - {id: nansong1208.lintao, name: 臨洮府, zhou: 臨洮路, seat: 狄道}
+  - {id: nansong1208.gongzhou, name: 鞏州, zhou: 臨洮路, seat: 隴西, anchors: ["通渭"]}
+  - {id: nansong1208.dingxi, name: 定西州, zhou: 臨洮路, seat: 安西定}
+  - {id: nansong1208.lanzhou, name: 蘭州, zhou: 臨洮路, seat: 蘭泉}
+  - {id: nansong1208.huizhou-gan, name: 會州, zhou: 臨洮路, seat: 敷川}
+  - {id: nansong1208.hezhou-gan, name: 河州, zhou: 臨洮路, seat: 枹罕}
+  - {id: nansong1208.jishi, name: 積石州, zhou: 臨洮路, seat: 積石州治}
+  - {id: nansong1208.taozhou, name: 洮州, zhou: 臨洮路, seat: 洮州治}
+  # 西京路
+  - {id: nansong1208.datong, name: 西京大同府, zhou: 西京路, seat: 大同, anchors: ["雲中", "白登", "天成"]}
+  - {id: nansong1208.hongzhou-yan, name: 弘州, zhou: 西京路, seat: 襄陰}
+  - {id: nansong1208.yuzhou-yan, name: 蔚州, zhou: 西京路, seat: 靈仙, anchors: ["靈丘", "飛狐", "廣靈"]}
+  - {id: nansong1208.yingzhou-yan, name: 應州, zhou: 西京路, seat: 金城, anchors: ["渾源"]}
+  - {id: nansong1208.shuozhou, name: 朔州, zhou: 西京路, seat: 鄯陽, anchors: ["馬邑"]}
+  - {id: nansong1208.wuzhou-yan, name: 武州, zhou: 西京路, seat: 寧遠武州}
+  - {id: nansong1208.fengzhou-steppe, name: 豐州, zhou: 西京路, seat: 富民}
+  - {id: nansong1208.dongsheng, name: 東勝州, zhou: 西京路, seat: 東勝州治}
+  - {id: nansong1208.xuande, name: 宣德州, zhou: 西京路, seat: 宣德}
+  - {id: nansong1208.fengsheng, name: 奉聖州, zhou: 西京路, seat: 永興}
+  # 東北與漠南
+  - {id: nansong1208.dading, name: 北京大定府, zhou: 東北與漠南, seat: 大定故城, anchors: ["富庶松山"], frontier: true}
+  - {id: nansong1208.linhuang, name: 臨潢府, zhou: 東北與漠南, seat: 臨潢故城, anchors: ["饒州遺址", "慶州遺址", "界壕東段"], frontier: true}
+  - {id: nansong1208.liaoxi, name: 遼西, zhou: 東北與漠南, seat: 興中故城, anchors: ["錦州故城", "義州故城"], frontier: true}
+  - {id: nansong1208.liaoyang, name: 東京遼陽府, zhou: 東北與漠南, seat: 遼陽故城, anchors: ["瀋州故城", "蓋州故城", "復州故城"], frontier: true}
+  - {id: nansong1208.xianping, name: 咸平府與遼東北部, zhou: 東北與漠南, seat: 咸平故城, anchors: ["韓州故城", "貴德州故城"], frontier: true}
+  - {id: nansong1208.huining, name: 上京會寧府, zhou: 東北與漠南, seat: 會寧故城, anchors: ["肇州故城", "濟州故城"], frontier: true}
+  - {id: nansong1208.helan-jin, name: 曷懶路, zhou: 東北與漠南, seat: 曷懶, anchors: ["速頻南緣"], frontier: true}
+  - {id: nansong1208.supin, name: 速頻路, zhou: 東北與漠南, seat: 恤品古城, frontier: true}
+  - {id: nansong1208.fuzhou-steppe, name: 撫州與金西北邊堡, zhou: 東北與漠南, seat: 撫州故城, anchors: ["野狐嶺"], frontier: true}
+  # 河西與河套
+  - {id: nansong1208.xingqing, name: 興慶府, zhou: 河西與河套, seat: 興慶故城, anchors: ["賀蘭山東", "鹽州西"], frontier: true}
+  - {id: nansong1208.lingzhou, name: 靈州與韋州, zhou: 河西與河套, seat: 靈州故城, anchors: ["韋州故城"], frontier: true}
+  - {id: nansong1208.xiazhou, name: 夏州、銀州與宥州, zhou: 河西與河套, seat: 統萬城, anchors: ["銀州故城", "宥州故城", "洪州故城"], frontier: true}
+  - {id: nansong1208.liangzhou, name: 西涼府, zhou: 河西與河套, seat: 涼州故城, anchors: ["永昌", "古浪峽"], frontier: true}
+  - {id: nansong1208.ganzhou, name: 甘州, zhou: 河西與河套, seat: 甘州故城, anchors: ["山丹", "臨澤"], frontier: true}
+  - {id: nansong1208.suzhou-hexi, name: 肅州, zhou: 河西與河套, seat: 肅州故城, anchors: ["高臺玉門道"], frontier: true}
+  - {id: nansong1208.guasha, name: 瓜州、沙州, zhou: 河西與河套, seat: 瓜州鎖陽城, anchors: ["沙州敦煌城"], frontier: true}
+  - {id: nansong1208.heishuicheng, name: 黑水城, zhou: 河西與河套, seat: 黑水城遺址, frontier: true}
+  # 大理
+  - {id: nansong1208.dali, name: 大理都城及洱海, zhou: 大理, seat: 羊苴咩城, anchors: ["鄧川", "趙州白崖", "雲南驛", "劍川"], frontier: true}
+  - {id: nansong1208.shanchan, name: 鄯闡府與滇池, zhou: 大理, seat: 鄯闡城, anchors: ["晉寧", "安寧", "羅次"], frontier: true}
+  - {id: nansong1208.weichu, name: 威楚府, zhou: 大理, seat: 威楚古城, anchors: ["祿豐", "弄棟"], frontier: true}
+  - {id: nansong1208.sanju, name: 善巨郡與金沙江, zhou: 大理, seat: 善巨, anchors: ["巨津", "石門大理"], frontier: true}
+  - {id: nansong1208.huichuan, name: 會川與建昌, zhou: 大理, seat: 會川古城, anchors: ["建昌城"], frontier: true}
+  - {id: nansong1208.tengchong, name: 騰衝府與永昌, zhou: 大理, seat: 永昌城, anchors: ["騰衝古城"], frontier: true}
+  - {id: nansong1208.shicheng, name: 石城郡及滇東諸部, zhou: 大理, seat: 石城郡, anchors: ["彌勒道", "羅雄"], frontier: true}
+  # 河湟及吐蕃
+  - {id: nansong1208.hehuang, name: 湟水與宗哥, zhou: 河湟及吐蕃, seat: 宗哥宋城, anchors: ["青唐城", "邈川"], frontier: true}
+  - {id: nansong1208.qinghai, name: 青海湖與河源, zhou: 河湟及吐蕃, seat: 青海湖北岸, anchors: ["青海湖南岸", "河源道"], frontier: true}
+  - {id: nansong1208.usi, name: 烏思藏, zhou: 河湟及吐蕃, seat: 拉薩舊城, anchors: ["薩迦寺", "日喀則谷地"], frontier: true}
+  # 海東
+  - {id: nansong1208.gaegyeong, name: 高麗開京與西京, zhou: 海東, seat: 高麗開京, anchors: ["平壤", "江華", "李城", "東北面"], frontier: true}
+  - {id: nansong1208.goryeo-south, name: 高麗南部, zhou: 海東, seat: 慶州王京, anchors: ["全州", "羅州"], frontier: true}
+  # 安南
+  - {id: nansong1208.thanglong, name: 安南昇龍與紅河, zhou: 安南, seat: 昇龍城, anchors: ["富良江", "白藤江"], frontier: true}
+  - {id: nansong1208.nghean, name: 乂安, zhou: 安南, seat: 乂安府治, anchors: ["驩州谷地", "清化"], frontier: true}
+  # 占城
+  - {id: nansong1208.champa-north, name: 占城北部, zhou: 占城, seat: 因陀羅補羅, anchors: ["占城北谷"], frontier: true}
+  - {id: nansong1208.champa, name: 占城王都, zhou: 占城, seat: 毗闍耶, anchors: ["南占城沿岸"], frontier: true}

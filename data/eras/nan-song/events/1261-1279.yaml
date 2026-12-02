@@ -1,0 +1,508 @@
+events:
+  - id: cn.1261-liu-zheng
+    type: politics
+    title: "瀘州守將劉整降蒙古"
+    start: "1261-06"
+    place: cn.luzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["劉整"]}
+      - {polity: cn.song}
+    kid: "南宋守將劉整帶著瀘州投向蒙古。他熟悉四川和宋軍，後來也參與進攻襄陽。"
+    detail: "宋、元兩書用瀘州與瀘南等名，取瀘州治及控制核心。"
+    sources: ["宋史·卷45", "元史·劉整傳"]
+    status: draft
+
+  - id: cn.1262-li-tan
+    type: siege
+    title: "李璮在山東起兵，後被平定"
+    start: "1262-02"
+    end: "1262-07"
+    place: cn.jinan-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["史天澤", "阿朮", "李璮"]}
+      - {polity: cn.song}
+    winner: cn.mongol
+    kid: "李璮離開蒙古朝廷，想依靠山東的軍隊自保。他接受宋朝的官職，但蒙古軍圍住濟南，起事結束。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.yidu-song, [117.77,36.87], cn.jinan-song]}
+    sources: ["元史·卷5", "元史·卷155", "宋史·李全傳"]
+    status: draft
+
+  - id: cn.1263-gongtian
+    type: politics
+    title: "南宋推行公田法"
+    start: "1263-02"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["賈似道"]}
+    kid: "朝廷想籌到軍糧，出錢買下一些大戶的土地，交給官府收租。這個做法讓一些人不滿。"
+    sources: ["宋史·卷45", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1264-ariq-surrenders
+    type: surrender
+    title: "阿里不哥向忽必烈投降"
+    start: "1264-07"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈", "阿里不哥"]}
+    kid: "蒙古兩位爭奪汗位的人先後打了幾年。阿里不哥投降後，忽必烈在東部的地位更穩。"
+    sources: ["元史·卷5"]
+    status: draft
+
+  - id: cn.1264-duzong
+    type: succession
+    title: "宋度宗即位"
+    start: "1264-10"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙禥"]}
+    kid: "理宗去世後，趙禥接任皇帝。這時宋朝還要出兵、籌糧來守北邊的城。"
+    sources: ["宋史·卷45", "宋史·卷46"]
+    status: draft
+
+  - id: cn.1267-dadu-build
+    type: politics
+    title: "忽必烈在舊中都以北營建新城"
+    start: "1267-閏01"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "忽必烈讓人修築一座新城。新城後來叫大都，成為元朝處理國事的地方。"
+    detail: "中都舊城與元大都位置不同。至元九年定名大都。"
+    sources: ["元史·卷6", "元史·地理志"]
+    status: draft
+
+  - id: cn.1268-xiangyang-siege
+    type: siege
+    title: "蒙古軍開始長期圍攻襄陽"
+    start: "1268-09"
+    end: "1273-02"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿朮", "劉整"]}
+      - {polity: cn.song, leaders: ["呂文煥"]}
+    kid: "蒙古軍在襄陽附近築堡，想截斷進城的補給。守軍繼續守城，宋廷也多次派船接應。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.rang, cn.fancheng, cn.xiangyang]}
+    sources: ["元史·卷6", "元史·卷8", "元史·阿朮傳"]
+    status: draft
+
+  - id: cn.1270-goryeo-return
+    type: migration
+    title: "高麗朝廷回到開京"
+    start: "1270-06"
+    place: cn.gaegyeong
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王禃"]}
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "高麗朝廷離開江華島，回到開京。部分軍隊不接受這個安排，抵抗還持續了一段時間。"
+    routes:
+      - {polity: cn.goryeo, kind: naval, path: [cn.ganghwa, [126.48,37.85], cn.gaegyeong]}
+    sources: ["高麗史·元宗世家", "元史·卷208"]
+    status: draft
+
+  - id: cn.1271-yuan-founded
+    type: founding
+    title: "忽必烈定國號為大元"
+    start: "1271-11"
+    place: cn.dadu-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "忽必烈公布國家的新名字，叫「大元」。原來由他統領的土地和軍隊，接著用這個新國號。"
+    detail: "《元史·世祖紀》至元八年十一月建國號大元。"
+    sources: ["元史·卷7"]
+    status: draft
+
+  - id: cn.1272-river-aid-xiangyang
+    type: battle
+    title: "宋軍乘船送援兵進襄陽"
+    start: "1272-05"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["張順", "張貴"]}
+      - {polity: cn.mongol, leaders: ["阿朮"]}
+    kid: "襄陽被圍很久，張順和張貴從漢水乘船送援兵。有人到達城中，補給仍然十分困難。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.yingzhou-jing, [112.34,31.63], cn.xiangyang]}
+    sources: ["宋史·卷46", "宋史·張順張貴傳"]
+    status: draft
+
+  - id: cn.1273-fancheng-falls
+    type: siege
+    title: "元軍攻下樊城"
+    start: "1273-01"
+    place: cn.fancheng
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿朮", "阿里海牙"]}
+      - {polity: cn.song, leaders: ["范天順", "牛富"]}
+    winner: cn.mongol
+    kid: "樊城在襄陽的對岸。元軍攻下樊城後，襄陽失去可以互相支援的鄰城。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[112.24,32.13], cn.fancheng]}
+    sources: ["宋史·卷46", "元史·卷8"]
+    status: draft
+
+  - id: cn.1273-xiangyang-falls
+    type: surrender
+    title: "襄陽失守，元軍打開漢水通道"
+    start: "1273-02"
+    place: cn.xiangyang
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["阿里海牙"]}
+      - {polity: cn.song, leaders: ["呂文煥"]}
+    kid: "樊城失守後，襄陽守將呂文煥交出城池。元軍接下來能順著漢水走向長江。"
+    detail: "二月呂文煥降。圍城和樊城易手分列。"
+    sources: ["宋史·卷46", "元史·卷8", "元史·阿朮傳"]
+    status: draft
+
+  - id: cn.1274-gongdi
+    type: succession
+    title: "年幼的宋恭帝繼位"
+    start: "1274-07"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙禥", "趙㬎", "謝太皇太后"]}
+    kid: "宋度宗去世時，繼位的趙㬎年紀還小。他的祖母謝太皇太后和大臣一同處理國事。"
+    sources: ["宋史·卷46", "宋史·卷47"]
+    status: draft
+
+  - id: cn.1274-bayan-marches
+    type: battle
+    title: "伯顏率元軍從漢水向南"
+    start: "1274-09"
+    place: cn.yingzhou-jing
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏", "阿朮", "呂文煥"]}
+      - {polity: cn.song}
+    winner: cn.mongol
+    kid: "元軍從襄陽沿漢水南下，攻取沿路要地，準備渡過長江。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.xiangyang, [112.27,31.65], cn.yingzhou-jing, [112.95,30.40], cn.hanyang-song]}
+    sources: ["元史·卷8", "元史·伯顏傳"]
+    status: draft
+
+  - id: cn.1274-yangluo
+    type: battle
+    title: "元軍在陽邏堡一帶渡江"
+    start: "1274-12"
+    place: cn.yangluo-fort
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏", "阿朮"]}
+      - {polity: cn.song, leaders: ["夏貴"]}
+    winner: cn.mongol
+    kid: "宋軍守著長江北岸的陽邏堡，元軍另找渡口過江再來進攻。長江中游的防線隨後鬆動。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.hanyang-song, [114.50,30.60], cn.yangluo-fort]}
+    sources: ["宋史·卷47", "元史·卷8", "元史·伯顏傳"]
+    status: draft
+
+  - id: cn.1274-ezhou-falls
+    type: surrender
+    title: "鄂州轉入元軍控制"
+    start: "1274-12"
+    place: cn.ezhou-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏"]}
+      - {polity: cn.song, leaders: ["張晏然"]}
+    kid: "陽邏一帶防線失守後，鄂州交給元軍。元軍有了沿長江向東前進的據點。"
+    sources: ["宋史·卷47", "元史·卷8"]
+    status: draft
+
+  - id: cn.1275-dingjiazhou
+    type: battle
+    title: "宋軍在丁家洲失利"
+    start: "1275-02"
+    place: cn.dingjiazhou
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏", "阿朮"]}
+      - {polity: cn.song, leaders: ["賈似道", "孫虎臣", "夏貴"]}
+    winner: cn.mongol
+    kid: "賈似道帶軍到長江下游迎戰。宋軍失利後，元軍繼續向建康、鎮江方向推進。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.ezhou-song, [116.14,29.78], cn.chizhou, cn.dingjiazhou]}
+      - {polity: cn.song, kind: naval, path: [cn.xuanwu-lake-jinling, [118.30,31.40], cn.dingjiazhou]}
+    sources: ["宋史·卷47", "元史·卷8", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1275-jiankang-yuan
+    type: surrender
+    title: "元軍到達建康"
+    start: "1275-03"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏"]}
+      - {polity: cn.song, leaders: ["趙溍"]}
+    kid: "宋軍沿江失利後，建康也落入元軍手裡。元軍離臨安更近了。"
+    sources: ["元史·卷8", "元史·伯顏傳"]
+    status: draft
+
+  - id: cn.1275-wen-tianxiang-recruits
+    type: politics
+    title: "文天祥募兵到臨安"
+    start: "1275-08"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["文天祥"]}
+    kid: "文天祥從江西召集隊伍，帶到臨安幫助守城。他後來還在東南各地繼續抵抗。"
+    sources: ["宋史·文天祥傳", "宋史·卷47"]
+    status: draft
+
+  - id: cn.1275-jia-dies
+    type: death
+    title: "賈似道在被貶途中遇害"
+    start: "1275-10"
+    place: cn.zhangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["賈似道", "鄭虎臣"]}
+    kid: "丁家洲戰敗後，賈似道被朝廷貶到南方。他在途中被押送的人殺害。"
+    sources: ["宋史·卷47", "宋史·卷474"]
+    status: draft
+
+  - id: cn.1276-gong-surrenders
+    type: surrender
+    title: "臨安宋廷交出印璽"
+    start: "1276-01"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙㬎", "謝太皇太后"]}
+      - {polity: cn.mongol, leaders: ["伯顏"]}
+    kid: "元軍到了臨安城外。謝太皇太后和宋恭帝送出國家的印璽與降表，向元投降。"
+    sources: ["宋史·卷47", "元史·卷9"]
+    status: draft
+
+  - id: cn.1276-linan-falls
+    type: surrender
+    title: "元軍進入臨安"
+    start: "1276-02"
+    place: cn.linan-song
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["伯顏", "阿剌罕"]}
+      - {polity: cn.song, leaders: ["趙㬎", "謝太皇太后"]}
+    kid: "宋廷投降後，元軍進城接管官府。另有宋臣護送兩位年幼的皇子向南，繼續抵抗。"
+    detail: "正月奉表納璽，二月使者入城、封府庫。至元十三年三月伯顏本人入城籍冊，與二月開始接管分列理解。"
+    sources: ["宋史·卷47", "元史·卷9"]
+    status: draft
+
+  - id: cn.1276-wen-escape
+    type: story
+    title: "文天祥從鎮江逃出"
+    start: "1276-03"
+    place: cn.zhenzhou-huai
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["文天祥"]}
+    kid: "文天祥去元軍營中談判，被留在軍中。他在鎮江逃出，轉往真州，再輾轉南行。"
+    detail: "據《指南錄後序》，至京口後得間奔真州。三月晦逃出，閏月南行。"
+    sources: ["宋史·文天祥傳", "文天祥·指南錄後序"]
+    status: draft
+
+  - id: cn.1276-duanzong
+    type: succession
+    title: "趙昰在福州接掌宋廷"
+    start: "1276-05"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昰", "陳宜中", "張世傑"]}
+    kid: "臨安已由元軍接管。宋臣在福州奉趙昰為帝，改用景炎年號，許多人跟著隊伍沿海移動。"
+    sources: ["宋史·卷47"]
+    status: draft
+
+  - id: cn.1276-yangzhou-falls
+    type: siege
+    title: "守了很久的揚州被元軍攻下"
+    start: "1276-07"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿朮"]}
+      - {polity: cn.song, leaders: ["李庭芝", "姜才"]}
+    winner: cn.mongol
+    kid: "臨安投降後，李庭芝等仍在揚州抵抗。他們離城向東後，元軍接管揚州。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.zhenzhou-huai, cn.guazhou-ford, cn.guangling-city]}
+      - {polity: cn.song, kind: retreat, path: [cn.guangling-city, cn.hailing-sui]}
+    sources: ["宋史·卷47", "元史·卷9", "元史·阿朮傳"]
+    status: draft
+
+  - id: cn.1276-fuzhou-yuan
+    type: surrender
+    title: "福州失守，宋廷轉往海上"
+    start: "1276-11"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["唆都"]}
+      - {polity: cn.song, leaders: ["王剛中", "趙昰"]}
+    kid: "元軍進入福建時，趙昰和大臣離開福州。宋廷接下來多在沿海南移的船隊上活動。"
+    sources: ["宋史·卷47", "元史·卷9"]
+    status: draft
+
+  - id: cn.1277-quanzhou-resists-court
+    type: politics
+    title: "泉州交元，宋船隊向南"
+    start: "1277-03"
+    place: cn.quanzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["張世傑", "趙昰"]}
+      - {polity: cn.mongol, leaders: ["蒲壽庚"]}
+    kid: "泉州負責海上貿易的蒲壽庚投向元。宋廷的船隊沒能在泉州久留，接著沿海向南。"
+    detail: "蒲壽庚降元見景炎元年冬。此列取宋軍隔年對泉州行動，版圖按降元時間。"
+    sources: ["宋史·卷47", "元史·卷9"]
+    status: draft
+
+  - id: cn.1277-wen-jiangxi
+    type: battle
+    title: "文天祥的隊伍在江西反攻"
+    start: "1277-07"
+    place: cn.qianzhou-gan
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["文天祥"]}
+      - {polity: cn.mongol}
+    winner: cn.song
+    kid: "文天祥回到江西，招集各地仍願意幫忙的人。他一度取回一些城鎮，但元軍很快調兵反攻。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.tingzhou-song, [115.42,25.90], cn.qianzhou-gan]}
+    sources: ["宋史·卷47", "宋史·文天祥傳"]
+    status: draft
+
+  - id: cn.1277-kongkeng
+    type: battle
+    title: "文天祥在空坑戰敗"
+    start: "1277-08"
+    place: cn.kongkeng
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["李恆"]}
+      - {polity: cn.song, leaders: ["文天祥"]}
+    winner: cn.mongol
+    kid: "元將李恆趕到江西反擊，文天祥的隊伍在山地失散。他離開江西，到廣東繼續活動。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.jizhou-jiang, [115.01,26.72], cn.kongkeng]}
+    sources: ["宋史·卷47", "宋史·文天祥傳"]
+    status: draft
+
+  - id: cn.1278-chongqing-falls
+    type: siege
+    title: "重慶落入元軍手中"
+    start: "1278-02"
+    place: cn.chongqing-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["也速答兒"]}
+      - {polity: cn.song, leaders: ["張珏"]}
+    winner: cn.mongol
+    kid: "四川的宋軍已抵抗多年。元軍攻下長江和嘉陵江交會處的重慶，附近其他城寨陸續改由元接管。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.hezhou-song, [106.43,29.82], cn.chongqing-song]}
+    sources: ["元史·卷10", "宋史·張珏傳"]
+    status: draft
+
+  - id: cn.1278-duanzong-dies
+    type: death
+    title: "端宗去世，弟弟趙昺接位"
+    start: "1278-04"
+    place: cn.gangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昰", "趙昺", "陸秀夫"]}
+    kid: "宋廷在海邊遷移時，年幼的端宗去世。大臣推他的弟弟趙昺接任。"
+    detail: "《宋史》記殂於碙洲，今地多取雷州灣硇洲一帶。"
+    sources: ["宋史·卷47"]
+    status: draft
+
+  - id: cn.1278-xiangxing
+    type: politics
+    title: "海上的宋廷改用祥興年號"
+    start: "1278-05"
+    place: cn.gangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昺", "陸秀夫"]}
+    kid: "趙昺接位後，宋廷改用祥興年號。朝廷和軍隊當時仍在沿海和船隊中。"
+    sources: ["宋史·卷47"]
+    status: draft
+
+  - id: cn.1278-court-yashan
+    type: migration
+    title: "宋廷移到崖山"
+    start: "1278-06"
+    place: cn.yashan
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昺", "張世傑", "陸秀夫"]}
+    kid: "宋廷的船隊到了崖山，在海灣附近停下。張世傑安排船隊守衛年幼的皇帝。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.gangzhou-song, [111.65,21.39], [112.96,21.82], cn.yashan]}
+    sources: ["宋史·卷47"]
+    status: draft
+
+  - id: cn.1278-wen-captured
+    type: politics
+    title: "文天祥在五坡嶺被俘"
+    start: "1278-12"
+    place: cn.wupoling
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["張弘範"]}
+      - {polity: cn.song, leaders: ["文天祥"]}
+    kid: "文天祥在廣東行軍時被元軍抓住。張弘範接著帶船隊前往崖山。"
+    sources: ["宋史·卷47", "元史·卷10", "宋史·文天祥傳"]
+    status: draft
+
+  - id: cn.1279-yashan-blockade
+    type: siege
+    title: "元軍船隊抵達崖山"
+    start: "1279-01"
+    place: cn.yashan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["張弘範", "李恆"]}
+      - {polity: cn.song, leaders: ["張世傑"]}
+    kid: "元軍分兩路到達崖山附近，宋船隊停在海灣迎戰。雙方的船在狹窄水道對峙。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [[113.96,22.15], [113.67,22.12], [113.30,22.05], cn.yashan]}
+    sources: ["宋史·卷47", "元史·卷10", "元史·張弘範傳"]
+    status: draft
+
+  - id: cn.1279-yashan
+    type: battle
+    title: "崖山海戰，南宋結束"
+    start: "1279-02"
+    place: cn.yashan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["張弘範", "李恆"]}
+      - {polity: cn.song, leaders: ["張世傑", "陸秀夫", "趙昺"]}
+    winner: cn.mongol
+    kid: "元軍在崖山打敗宋朝最後的船隊。趙昺和陸秀夫都在這一戰中去世，南宋到此結束。"
+    detail: "祥興二年二月，月解析度取最後一格為崖山結局。宋方最後據點同期統一轉為大元。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [[113.19,22.12], [113.13,22.20], cn.yashan]}
+    sources: ["宋史·卷47", "元史·卷10", "元史·張弘範傳"]
+    status: draft

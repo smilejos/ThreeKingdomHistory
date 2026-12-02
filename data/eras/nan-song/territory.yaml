@@ -1,0 +1,1298 @@
+# 斷面為 1208 州格。起點與歷次易手以州治、多數屬縣和據點為準。
+# 史料只見元年或軍隊行經時，以 ~ 標示區域易手月份推估。分格與不確定處見報告。
+changes:
+  # 建炎元年五月。金軍已撤出東京，宋府衙先由孟太后主持，宗澤後續接掌守備。
+  # 兩浙西路
+  - {t: "1127-05", unit: nansong1208.linan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.pingjiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhenjiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.changzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jiangyin, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xiuzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yanzhou-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 兩浙東路
+  - {t: "1127-05", unit: nansong1208.shaoxing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qingyuan-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.ruian, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wuzhou-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.taizhou-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chuzhou-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.quzhou-zhe, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 淮南東路
+  - {t: "1127-05", unit: nansong1208.yangzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chuzhou-huai, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.taizhou-huai, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.tongzhou-huai, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhenzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lianshui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chuzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.gaoyou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xuyi, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 淮南西路
+  - {t: "1127-05", unit: nansong1208.luzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.anfeng, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.haozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guangzhou-huai, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shuzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hezhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wuwei, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.luan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 江南東路
+  - {t: "1127-05", unit: nansong1208.jiankang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.ningguo, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.raozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xinzhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.taiping, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guangde, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nankang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 江南西路
+  - {t: "1127-05", unit: nansong1208.longxing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jiangzhou-xunyang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.junzhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yuanzhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jizhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fuzhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jianchang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.linjiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.ganzhou-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nanan-jiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xingguo, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 荊湖北路
+  - {t: "1127-05", unit: nansong1208.jiangling, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.ezhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fuzhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.dean, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yuezhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hanyang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huangzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qizhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xiazhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guizhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jingmen, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lizhou-hu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.changde, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chenzhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yuanzhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jingzhou-hunan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 荊湖南路
+  - {t: "1127-05", unit: nansong1208.tanzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hengzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.daozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yongzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shaozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chenzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guiyang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wugang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chaling, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 京西南路
+  - {t: "1127-05", unit: nansong1208.xiangyang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.suizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yingzhou-jing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.junzhou-han, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fangzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guanghua, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 福建路
+  - {t: "1127-05", unit: nansong1208.fuzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jianning, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nanjian, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shaowu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xinghua, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.quanzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhangzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.tingzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 成都府路
+  - {t: "1127-05", unit: nansong1208.chengdu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.mianzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hanzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.pengzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shuzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qiongzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.meizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.longzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jianzhou-jian, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jiading, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yazhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lizhou-li, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.weizhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.maozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yongkang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shiquan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 潼川府路
+  - {t: "1127-05", unit: nansong1208.tongchuan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.suining, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.puzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.rongzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.changzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xuzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.luzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hezhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.quzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guangan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huaian-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fushun, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.changning, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 利州路
+  - {t: "1127-05", unit: nansong1208.xingyuan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.langzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jianzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.bazhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.pengzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yangzhou-han, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xingzhou-han, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xihezhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chengzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jiezhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fengzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.daan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jinzhou-han, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wenzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.longzhou-long, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.tianshui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 夔州路
+  - {t: "1127-05", unit: nansong1208.kuizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chongqing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fuzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wanzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhongzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qianzhou-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.dazhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.kaizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.liangshan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nanping-shu, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.daning, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yunan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.sizhou-qian, owner: cn.local, note: "《宋史·地理志》思州於宣和四年廢，珍州山地多由酋帥實管，按州城外接的長期自治地望處理"}
+  - {t: "1127-05", unit: nansong1208.zhenzhou-qian, owner: cn.local, note: "《宋史·地理志》思州於宣和四年廢，珍州山地多由酋帥實管，按州城外接的長期自治地望處理"}
+  # 廣南東路
+  - {t: "1127-05", unit: nansong1208.guangzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.shaozhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nanxiong, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yingzhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lianzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.fengzhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.deqing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhaoqing, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xinzhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.nanen, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huizhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xunzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.meizhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.chaozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 廣南西路
+  - {t: "1127-05", unit: nansong1208.jingjiang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.quanzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hezhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.zhaozhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wuzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.tengzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xunzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yulin, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.guizhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.binzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.liuzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.xiangzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.rongzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yongzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.hengzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qinzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.lianzhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.leizhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.huazhou-yue, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.gaozhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.rongzhou, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.baizhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.qiongzhou-hai, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.wanan, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.changhua, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.jiyang, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  - {t: "1127-05", unit: nansong1208.yizhou-gui, owner: cn.song, note: "原宋州軍在建炎初仍由宋廷、州官與駐軍維持"}
+  # 中都路
+  - {t: "1127-05", unit: nansong1208.zhongdu, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.tongzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jizhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.shunzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.tanzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.zhuozhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.yizhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.baozhou, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.xiongzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.bazhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.ansu, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.suizhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 河北西路
+  - {t: "1127-05", unit: nansong1208.zhending, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.zhongshan, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.wozhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xingzhou, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.mingzhou, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.cizhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.weizhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.qizhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.lizhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 河北東路
+  - {t: "1127-05", unit: nansong1208.hejian, owner: cn.song, note: "《宋史紀事本末》卷62，河中於五月陷，河間十一月陷；五月起點取登極時，後設獻州格按河間地方守備"}
+  - {t: "1127-05", unit: nansong1208.cangzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jingzhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xianzhou, owner: cn.song, note: "《宋史紀事本末》卷62，河中於五月陷，河間十一月陷；五月起點取登極時，後設獻州格按河間地方守備"}
+  - {t: "1127-05", unit: nansong1208.shenzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jizhou-hebei, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.qingzhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.mozhou, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  # 大名府路
+  - {t: "1127-05", unit: nansong1208.daming, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.enzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.puzhou, owner: cn.song, note: "《建炎以來繫年要錄》卷18，濮州與開德府在建炎二年冬仍有宋軍民守備"}
+  - {t: "1127-05", unit: nansong1208.kaizhou-hebei, owner: cn.song, note: "《建炎以來繫年要錄》卷18，濮州與開德府在建炎二年冬仍有宋軍民守備"}
+  - {t: "1127-05", unit: nansong1208.huazhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.junzhou-hebei, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xiangzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 山東東路
+  - {t: "1127-05", unit: nansong1208.yidu, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.jinan, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.zizhou-qi, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.weizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.mizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.juzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.dengzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.laizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.ninghai, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  # 山東西路
+  - {t: "1127-05", unit: nansong1208.dongping, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.taian, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.yanzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.jizhou-qi, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.tengzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.dezhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.bozhou-qi, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.dizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.binzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.yizhou-qi, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.xuzhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.pizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  - {t: "1127-05", unit: nansong1208.haizhou, owner: cn.song, note: "山東多數州治在建炎元年五月仍由宋官及地方守臣掌管"}
+  # 南京路
+  - {t: "1127-05", unit: nansong1208.kaifeng, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.guide, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.henanfu, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.xuzhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.chenzhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.caizhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.ruzhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.zhengzhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.bozhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.suzhou-huai, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.sizhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.shanzhou-song, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.caozhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.yingzhou-huai, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.shouzhou-north, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.tangzhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.yuzhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.dengzhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.shenzhou-huai, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.shanzhou, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.songzhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.xizhou-huai, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  - {t: "1127-05", unit: nansong1208.suizhou-henan, owner: cn.song, note: "舊宋京東、京西與淮北多數州治仍可奉宋，開封由元祐皇后還政後的宋官與守軍掌握"}
+  # 河東北路
+  - {t: "1127-05", unit: nansong1208.taiyuan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.fenzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.shizhou-jin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xinzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.daizhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.lanzhou-he, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.baode, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.guanzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jianzhou-jin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 河東南路
+  - {t: "1127-05", unit: nansong1208.pingyang, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.luzhou-jin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xizhou-shanxi, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jizhou-shanxi, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jiezhou-jin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.jiangzhou-shanxi, owner: cn.song, note: "金軍尚未完全控制的河北、河東南緣城池；建炎元年後續數月多處轉手"}
+  - {t: "1127-05", unit: nansong1208.zezhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.qinzhou-shanxi, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.liaozhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.huozhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.hezhong, owner: cn.song, note: "《宋史紀事本末》卷62，河中於五月陷，河間十一月陷；五月起點取登極時，後設獻州格按河間地方守備"}
+  - {t: "1127-05", unit: nansong1208.mengzhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.huaizhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.weizhou-henan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 京兆府路
+  - {t: "1127-05", unit: nansong1208.jingzhao, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.tongzhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.huazhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.yaozhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.shangzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.qianzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  # 鳳翔路
+  - {t: "1127-05", unit: nansong1208.fengxiang, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.longzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.qinzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.deshun, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  # 鄜延路
+  - {t: "1127-05", unit: nansong1208.yanan, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.fuzhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.danzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.fangzhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.suide, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.jiazhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  # 慶原路
+  - {t: "1127-05", unit: nansong1208.qingyang, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.binzhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.jingzhou-gan, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.yuanzhou-gan, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.huanzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.ningzhou-qin, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  # 臨洮路
+  - {t: "1127-05", unit: nansong1208.lintao, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.gongzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.dingxi, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.lanzhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.huizhou-gan, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.hezhou-gan, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.jishi, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.taozhou, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  # 西京路
+  - {t: "1127-05", unit: nansong1208.datong, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.hongzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.yuzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.yingzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.shuozhou, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.wuzhou-yan, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.fengzhou-steppe, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.dongsheng, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xuande, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.fengsheng, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 東北與漠南
+  - {t: "1127-05", unit: nansong1208.dading, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.linhuang, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.liaoxi, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.liaoyang, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.xianping, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.huining, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.helan-jin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.supin, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  - {t: "1127-05", unit: nansong1208.fuzhou-steppe, owner: cn.jurchen-jin, note: "金軍已控制此區主要州治，個別州寨仍可能有宋方抵抗"}
+  # 河西與河套
+  - {t: "1127-05", unit: nansong1208.xingqing, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.lingzhou, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.xiazhou, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.liangzhou, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.ganzhou, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.suzhou-hexi, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.guasha, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  - {t: "1127-05", unit: nansong1208.heishuicheng, owner: cn.dingnan, note: "西夏代表格，按興慶府、黃河與河西各城"}
+  # 大理
+  - {t: "1127-05", unit: nansong1208.dali, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.shanchan, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.weichu, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.sanju, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.huichuan, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.tengchong, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  - {t: "1127-05", unit: nansong1208.shicheng, owner: cn.dali, note: "大理國的州府、城鎮及所屬山區代表格"}
+  # 河湟及吐蕃
+  - {t: "1127-05", unit: nansong1208.hehuang, owner: cn.song, note: "關陝以宋各路為主，西部各州在後續戰事才分段易手"}
+  - {t: "1127-05", unit: nansong1208.qinghai, owner: cn.tubo, note: "河湟或高原部眾的代表格"}
+  - {t: "1127-05", unit: nansong1208.usi, owner: cn.tubo, note: "河湟或高原部眾的代表格"}
+  # 海東
+  - {t: "1127-05", unit: nansong1208.gaegyeong, owner: cn.goryeo, note: "高麗地區代表格"}
+  - {t: "1127-05", unit: nansong1208.goryeo-south, owner: cn.goryeo, note: "高麗地區代表格"}
+  # 安南
+  - {t: "1127-05", unit: nansong1208.thanglong, owner: cn.dai-viet, note: "大越李朝紅河及南部代表格"}
+  - {t: "1127-05", unit: nansong1208.nghean, owner: cn.dai-viet, note: "大越李朝紅河及南部代表格"}
+  # 占城
+  - {t: "1127-05", unit: nansong1208.champa-north, owner: cn.lam-ap, note: "占城各河谷代表格"}
+  - {t: "1127-05", unit: nansong1208.champa, owner: cn.lam-ap, note: "占城各河谷代表格"}
+
+  # 1127 年
+  - {t: "1127-05-17", unit: nansong1208.hezhong, owner: cn.jurchen-jin, note: "《宋史》卷24繫河中府陷於建炎元年五月丙午，據庚寅朔推為十七日"}
+  - {t: "~1127-09", unit: nansong1208.zhongshan, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.baozhou, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.ansu, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.mozhou, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.xingzhou, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.mingzhou, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.jizhou-hebei, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "~1127-09", unit: nansong1208.jiangzhou-shanxi, owner: cn.jurchen-jin, note: "《宋史》卷24記中山、保莫、邢洺、冀磁與相州多於建炎元年秋後陸續陷；分格日期推估"}
+  - {t: "1127-11", unit: nansong1208.hejian, owner: cn.jurchen-jin, note: "《宋史紀事本末》卷62及《建炎以來繫年要錄》卷10，金陷河間，後設獻州隨治所"}
+  - {t: "1127-11", unit: nansong1208.xianzhou, owner: cn.jurchen-jin, note: "《宋史紀事本末》卷62及《建炎以來繫年要錄》卷10，金陷河間，後設獻州隨治所"}
+
+  # 1128 年
+  - {t: "~1128-02", unit: nansong1208.henanfu, owner: cn.jurchen-jin, note: "《宋史》卷25所載西京、京西受兵區，以州治與通道推估"}
+  - {t: "~1128-02", unit: nansong1208.zhengzhou, owner: cn.jurchen-jin, note: "《宋史》卷25所載西京、京西受兵區，以州治與通道推估"}
+  - {t: "~1128-02", unit: nansong1208.shanzhou, owner: cn.jurchen-jin, note: "《宋史》卷25所載西京、京西受兵區，以州治與通道推估"}
+  - {t: "~1128-02", unit: nansong1208.songzhou-henan, owner: cn.jurchen-jin, note: "《宋史》卷25所載西京、京西受兵區，以州治與通道推估"}
+  - {t: "1128-11", unit: nansong1208.daming, owner: cn.jurchen-jin, event: cn.1128-daming, note: "《宋史》卷25繫大名府陷於建炎二年十一月"}
+  - {t: "1128-11", unit: nansong1208.puzhou, owner: cn.jurchen-jin, note: "《建炎以來繫年要錄》卷18十一月乙未，金軍攻陷濮州"}
+  - {t: "1128-12", unit: nansong1208.kaizhou-hebei, owner: cn.jurchen-jin, note: "《建炎以來繫年要錄》卷18引《日曆》所錄狀，開德府十二月陷"}
+  - {t: "~1128-12", unit: nansong1208.jinan, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.yidu, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.zizhou-qi, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.weizhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.mizhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.juzhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.dongping, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.yanzhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.taian, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.jizhou-qi, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.tengzhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.bozhou-qi, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.dizhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.binzhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.dezhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·劉豫傳》記劉豫在濟南降金及山東擾動；山東內陸多城逐步轉手"}
+  - {t: "~1128-12", unit: nansong1208.hehuang, owner: cn.jurchen-jin, note: "《宋史·地理志》河湟諸州在建炎初失守，取湟水谷地易手階段"}
+
+  # 1129 年
+  - {t: "~1129-01", unit: nansong1208.yanan, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·宗弼傳》所載北陝受兵及鄜延逐州失守，確月有異"}
+  - {t: "~1129-01", unit: nansong1208.suide, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·宗弼傳》所載北陝受兵及鄜延逐州失守，確月有異"}
+  - {t: "~1129-01", unit: nansong1208.jiazhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·宗弼傳》所載北陝受兵及鄜延逐州失守，確月有異"}
+  - {t: "~1129-01", unit: nansong1208.danzhou, owner: cn.jurchen-jin, note: "《宋史》卷25及《金史·宗弼傳》所載北陝受兵及鄜延逐州失守，確月有異"}
+  - {t: "1129-02", unit: nansong1208.yangzhou, owner: cn.jurchen-jin, event: cn.1129-flight-from-yangzhou, note: "完顏宗翰兵至，高宗渡江"}
+  - {t: "~1129-03", unit: nansong1208.yangzhou, owner: cn.song, note: "金主力撤離淮東，宋方回駐"}
+  - {t: "~1129-05", unit: nansong1208.kaifeng, owner: cn.jurchen-jin, note: "杜充南撤，東京留守不再維持實控；《宋史·高宗紀》《金史·宗弼傳》"}
+  - {t: "~1129-07", unit: nansong1208.dengzhou, owner: cn.jurchen-jin, note: "《金史·地理志》與山東降附進程，沿海諸城易手月份推估"}
+  - {t: "~1129-07", unit: nansong1208.laizhou, owner: cn.jurchen-jin, note: "《金史·地理志》與山東降附進程，沿海諸城易手月份推估"}
+  - {t: "~1129-07", unit: nansong1208.ninghai, owner: cn.jurchen-jin, note: "《金史·地理志》與山東降附進程，沿海諸城易手月份推估"}
+  - {t: "1129-11", unit: nansong1208.jiankang, owner: cn.jurchen-jin, event: cn.1129-jin-south, note: "馬家渡失守後金入建康"}
+  - {t: "~1129-12", unit: nansong1208.linan, owner: cn.jurchen-jin, event: cn.1129-jin-south, note: "金兵短暫進入杭州及越州，按州治易手畫色"}
+  - {t: "~1129-12", unit: nansong1208.shaoxing, owner: cn.jurchen-jin, event: cn.1129-jin-south, note: "金兵短暫進入杭州及越州，按州治易手畫色"}
+
+  # 1130 年
+  - {t: "1130-01", unit: nansong1208.qingyuan-zhe, owner: cn.jurchen-jin, event: cn.1130-mingzhou, note: "張俊撤後金軍入明州"}
+  - {t: "~1130-02", unit: nansong1208.longxing, owner: cn.jurchen-jin, note: "《宋史》卷26金軍入江西，取主要州治短期陷落"}
+  - {t: "~1130-02", unit: nansong1208.jiangzhou-xunyang, owner: cn.jurchen-jin, note: "《宋史》卷26金軍入江西，取主要州治短期陷落"}
+  - {t: "~1130-02", unit: nansong1208.shaoxing, owner: cn.song, event: cn.1129-jin-south, note: "金軍更向明州，越州宋兵回駐"}
+  - {t: "~1130-03", unit: nansong1208.linan, owner: cn.song, event: cn.1129-jin-south, note: "金軍自浙東撤向建康，原州治由宋軍恢復"}
+  - {t: "~1130-03", unit: nansong1208.qingyuan-zhe, owner: cn.song, event: cn.1129-jin-south, note: "金軍自浙東撤向建康，原州治由宋軍恢復"}
+  - {t: "~1130-04", unit: nansong1208.longxing, owner: cn.song, note: "金兵自江西退去後宋方恢復地方，多處另有地方部隊衝突"}
+  - {t: "~1130-04", unit: nansong1208.jiangzhou-xunyang, owner: cn.song, note: "金兵自江西退去後宋方恢復地方，多處另有地方部隊衝突"}
+  - {t: "1130-05", unit: nansong1208.jiankang, owner: cn.song, event: cn.1130-jiankang-recovered, note: "宋軍重新駐守建康"}
+  - {t: "1130-09", unit: nansong1208.chuzhou-huai, owner: cn.jurchen-jin, event: cn.1130-chuzhou-siege, note: "趙立戰死，金軍入楚州"}
+  - {t: "~1130-09", unit: nansong1208.jingzhao, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.tongzhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.huazhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.yaozhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.shangzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.qianzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.fengxiang, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.longzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.qinzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.deshun, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.fuzhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.fangzhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.qingyang, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.binzhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.jingzhou-gan, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.yuanzhou-gan, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.huanzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.ningzhou-qin, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.lanzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.huizhou-gan, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.lintao, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.gongzhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.dingxi, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.hezhou-gan, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.jishi, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.taozhou, owner: cn.jurchen-jin, event: cn.1130-fuping, note: "富平敗後關中多處陸續陷；川口各軍有反覆，後面另列"}
+  - {t: "~1130-09", unit: nansong1208.daming, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.kaifeng, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.guide, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.henanfu, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.zhengzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.xuzhou-henan, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.caizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.ruzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.bozhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.shanzhou-song, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.caozhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.suzhou-huai, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.xuzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.pizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.sizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.yidu, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.jinan, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.zizhou-qi, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.weizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.mizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.juzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.dengzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.laizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.ninghai, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.dongping, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.yanzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.taian, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.jizhou-qi, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.tengzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.bozhou-qi, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.dizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.binzhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.haizhou, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.yizhou-qi, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-09", unit: nansong1208.shouzhou-north, owner: cn.wei-qi, event: cn.1130-qi-founded, note: "齊以大名立朝，陸續接管金所授河南與山東州城；《金史·劉豫傳》。按起始階段概畫"}
+  - {t: "~1130-10", unit: nansong1208.chenzhou-henan, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.yingzhou-huai, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.tangzhou, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.dengzhou-henan, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.yuzhou-henan, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.xizhou-huai, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.shenzhou-huai, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.suizhou-henan, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+  - {t: "~1130-10", unit: nansong1208.songzhou-henan, owner: cn.wei-qi, note: "淮寧陷後，齊的南線伸到淮北、京西，州城易手日期多為推估"}
+
+  # 1131 年
+  - {t: "~1131-01", unit: nansong1208.sizhou-qian, owner: cn.song, note: "《宋史·地理志》思州於紹興元年復置，本稿州治由宋復掌"}
+  - {t: "~1131-03", unit: nansong1208.jiezhou, owner: cn.jurchen-jin, note: "《宋史》卷26記金破階州"}
+  - {t: "~1131-10", unit: nansong1208.qinzhou, owner: cn.song, note: "《宋史》卷26關師古復秦州"}
+  - {t: "~1131-12", unit: nansong1208.taozhou, owner: cn.song, note: "《宋史》卷26孫注復洮州、薛安靖以海州來歸；海州後續反覆"}
+  - {t: "~1131-12", unit: nansong1208.haizhou, owner: cn.song, note: "《宋史》卷26孫注復洮州、薛安靖以海州來歸；海州後續反覆"}
+
+  # 1132 年
+  - {t: "~1132-02", unit: nansong1208.haizhou, owner: cn.wei-qi, note: "海州有反覆，稍後另列回宋"}
+  - {t: "~1132-04", unit: nansong1208.daming, owner: cn.jurchen-jin, event: cn.1132-qi-bian, note: "齊移都後，大名回歸金河北行政體系；實控交割月約略"}
+
+  # 1133 年
+  - {t: "~1133-02", unit: nansong1208.xiangyang, owner: [cn.song, cn.wei-qi], event: cn.1134-recover-xiangyang, note: "《宋史》卷27、岳飛傳載李橫失襄陽、李成攻取，宋齊反覆爭奪"}
+  - {t: "~1133-04", unit: nansong1208.xiangyang, owner: cn.wei-qi, note: "李成軍據襄陽，齊方勢力伸到漢水諸州，按治所示意"}
+  - {t: "~1133-04", unit: nansong1208.suizhou, owner: cn.wei-qi, note: "李成軍據襄陽，齊方勢力伸到漢水諸州，按治所示意"}
+  - {t: "~1133-04", unit: nansong1208.yingzhou-jing, owner: cn.wei-qi, note: "李成軍據襄陽，齊方勢力伸到漢水諸州，按治所示意"}
+  - {t: "~1133-04", unit: nansong1208.guanghua, owner: cn.wei-qi, note: "李成軍據襄陽，齊方勢力伸到漢水諸州，按治所示意"}
+  - {t: "~1133-05", unit: nansong1208.qinzhou, owner: cn.jurchen-jin, note: "《宋史·吳玠傳》及《金史·地理志》，西部戰局反覆，留和尚原以南的長期防地給宋"}
+  - {t: "~1133-05", unit: nansong1208.taozhou, owner: cn.jurchen-jin, note: "《宋史·吳玠傳》及《金史·地理志》，西部戰局反覆，留和尚原以南的長期防地給宋"}
+
+  # 1134 年
+  - {t: "1134-05", unit: nansong1208.xiangyang, owner: cn.song, event: cn.1134-recover-xiangyang, note: "《宋史》卷27郢州、襄陽收復"}
+  - {t: "1134-05", unit: nansong1208.yingzhou-jing, owner: cn.song, event: cn.1134-recover-xiangyang, note: "《宋史》卷27郢州、襄陽收復"}
+  - {t: "~1134-07", unit: nansong1208.dengzhou-henan, owner: cn.song, event: cn.1134-recover-xiangyang, note: "宋軍續復鄧、隨、唐以及信陽軍，卷27與岳飛傳諸地先後略異"}
+  - {t: "~1134-07", unit: nansong1208.suizhou, owner: cn.song, event: cn.1134-recover-xiangyang, note: "宋軍續復鄧、隨、唐以及信陽軍，卷27與岳飛傳諸地先後略異"}
+  - {t: "~1134-07", unit: nansong1208.tangzhou, owner: cn.song, event: cn.1134-recover-xiangyang, note: "宋軍續復鄧、隨、唐以及信陽軍，卷27與岳飛傳諸地先後略異"}
+  - {t: "~1134-07", unit: nansong1208.shenzhou-huai, owner: cn.song, event: cn.1134-recover-xiangyang, note: "宋軍續復鄧、隨、唐以及信陽軍，卷27與岳飛傳諸地先後略異"}
+  - {t: "~1134-08", unit: nansong1208.guanghua, owner: cn.song, event: cn.1134-recover-xiangyang, note: "襄陽周邊州軍重入宋守備區"}
+
+  # 1135 年
+
+  # 1136 年
+  - {t: "~1136-07", unit: nansong1208.shangzhou, owner: cn.song, event: cn.1136-yue-west, note: "岳飛軍由漢水、武關進商州，先後收回一些城"}
+
+  # 1137 年
+  - {t: "1137-11", unit: nansong1208.yidu, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.jinan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.zizhou-qi, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.weizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.mizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.juzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.dengzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.laizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.ninghai, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.dongping, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.taian, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.yanzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.jizhou-qi, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.tengzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.bozhou-qi, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.dizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.binzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.yizhou-qi, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.xuzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.pizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.haizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.kaifeng, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.guide, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.henanfu, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.xuzhou-henan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.chenzhou-henan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.caizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.ruzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.zhengzhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.bozhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.suzhou-huai, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.sizhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.shanzhou-song, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.caozhou, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.yingzhou-huai, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.shouzhou-north, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.yuzhou-henan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.songzhou-henan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.xizhou-huai, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "1137-11", unit: nansong1208.suizhou-henan, owner: cn.jurchen-jin, event: cn.1137-qi-abolished, note: "廢齊，齊據守諸城由金接管"}
+  - {t: "~1137-12", unit: nansong1208.haizhou, owner: cn.song, note: "《宋史·地理志》海州紹興七年復，港岸區劃推估"}
+
+  # 1139 年
+  - {t: "1139-01", unit: nansong1208.kaifeng, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.henanfu, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.zhengzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.xuzhou-henan, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.chenzhou-henan, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.caizhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.ruzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.bozhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.caozhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.guide, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.suizhou-henan, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.songzhou-henan, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.shanzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.yingzhou-huai, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.xizhou-huai, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.shouzhou-north, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.xuzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.pizhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.suzhou-huai, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "1139-01", unit: nansong1208.sizhou, owner: cn.song, event: cn.1139-take-over-henan, note: "金遣使交還河南地；各州實際接收先後以月級示意"}
+  - {t: "~1139-03", unit: nansong1208.jingzhao, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.tongzhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.huazhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.yaozhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.qianzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.fengxiang, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.longzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.qinzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.deshun, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.yanan, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.fuzhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.danzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.fangzhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.suide, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.jiazhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.qingyang, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.binzhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.jingzhou-gan, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.yuanzhou-gan, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.huanzhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.ningzhou-qin, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+  - {t: "~1139-03", unit: nansong1208.jiezhou, owner: cn.song, event: cn.1139-take-over-henan, note: "《宋史》卷29與《金史·宗弼傳》記還陝西，陝路交割各月推估"}
+
+  # 1140 年
+  - {t: "1140-05", unit: nansong1208.kaifeng, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.henanfu, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.zhengzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.xuzhou-henan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.caizhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.ruzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.bozhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.caozhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.guide, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.suizhou-henan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.songzhou-henan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.shanzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.xizhou-huai, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.shouzhou-north, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.xuzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.pizhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.suzhou-huai, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "1140-05", unit: nansong1208.sizhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "宗弼破和復河南，潁、陳另列"}
+  - {t: "~1140-06", unit: nansong1208.jingzhao, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.tongzhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.huazhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.yaozhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.qianzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.fengxiang, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.longzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.qinzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.deshun, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.yanan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.fuzhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.danzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.fangzhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.suide, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.jiazhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.qingyang, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.binzhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.jingzhou-gan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.yuanzhou-gan, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.huanzhou, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "~1140-06", unit: nansong1208.ningzhou-qin, owner: cn.jurchen-jin, event: cn.1140-jin-breaks-peace, note: "金在陝右用兵，宋撤離多處；確月不一"}
+  - {t: "1140-07", unit: nansong1208.xuzhou-henan, owner: [cn.jurchen-jin, cn.song], event: cn.1140-yingchang, note: "許昌地區兩軍持續爭奪"}
+  - {t: "~1140-07", unit: nansong1208.caizhou, owner: cn.song, event: cn.1140-yancheng, note: "《宋史》卷29，岳飛諸軍一度收復蔡州、鄭州"}
+  - {t: "~1140-07", unit: nansong1208.zhengzhou, owner: cn.song, event: cn.1140-yancheng, note: "《宋史》卷29，岳飛諸軍一度收復蔡州、鄭州"}
+  - {t: "1140-07-20", unit: nansong1208.xuzhou-henan, owner: cn.jurchen-jin, event: cn.1140-recall-yue, note: "宋軍奉詔撤離，潁昌、蔡、鄭再入金；按《宋史》卷29所記班師日及當月朔換算"}
+  - {t: "1140-07-20", unit: nansong1208.caizhou, owner: cn.jurchen-jin, event: cn.1140-recall-yue, note: "宋軍奉詔撤離，潁昌、蔡、鄭再入金；按《宋史》卷29所記班師日及當月朔換算"}
+  - {t: "1140-07-20", unit: nansong1208.zhengzhou, owner: cn.jurchen-jin, event: cn.1140-recall-yue, note: "宋軍奉詔撤離，潁昌、蔡、鄭再入金；按《宋史》卷29所記班師日及當月朔換算"}
+  - {t: "1140-07-23", unit: nansong1208.chenzhou-henan, owner: cn.jurchen-jin, event: cn.1140-recall-yue, note: "金軍圍淮寧，趙秉淵離城"}
+  - {t: "~1140-11", unit: nansong1208.chuzhou-huai, owner: cn.song, note: "紹興初楚州反覆爭奪，和議前宋廷恢復淮南多數州治"}
+
+  # 1141 年
+  - {t: "1141-09", unit: nansong1208.qinzhou, owner: cn.song, event: cn.1141-wulin-qinzhou, note: "宋軍在秦州與德順附近取利，和議後退出"}
+  - {t: "1141-09", unit: nansong1208.deshun, owner: cn.song, event: cn.1141-wulin-qinzhou, note: "宋軍在秦州與德順附近取利，和議後退出"}
+
+  # 1142 年
+  - {t: "1142-03", unit: nansong1208.tangzhou, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.dengzhou-henan, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.shenzhou-huai, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.qinzhou, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.deshun, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.shangzhou, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+  - {t: "1142-03", unit: nansong1208.yingzhou-huai, owner: cn.jurchen-jin, event: cn.1142-border-handover, note: "《宋史》卷29–30、《金史》卷4，按淮水和大散關界代表性落實；商州南部上津、豐陽入宋金州"}
+
+  # 1161 年
+  - {t: "~1161-09", unit: nansong1208.anfeng, owner: cn.jurchen-jin, event: cn.1161-hailing-south, note: "完顏亮軍暫入壽春與廬州，逐地實控待查"}
+  - {t: "~1161-09", unit: nansong1208.luzhou, owner: cn.jurchen-jin, event: cn.1161-hailing-south, note: "完顏亮軍暫入壽春與廬州，逐地實控待查"}
+  - {t: "~1161-11", unit: nansong1208.luzhou, owner: cn.song, event: cn.1161-caishi, note: "宋軍續守合肥以東與沿江，金撤"}
+  - {t: "~1161-12", unit: nansong1208.anfeng, owner: cn.song, event: cn.1161-hailing-killed, note: "淮西金軍退去，宋重新守壽春"}
+
+  # 1163 年
+  - {t: "1163-05", unit: nansong1208.suzhou-huai, owner: cn.song, event: cn.1163-fuli, note: "李顯忠入宿州"}
+  - {t: "~1163-05-25", unit: nansong1208.suzhou-huai, owner: cn.jurchen-jin, event: cn.1163-fuli, note: "《宋史》卷33記宋軍於五月甲寅在符離潰退，以月後段呈現"}
+
+  # 1164 年
+  - {t: "~1164-12", unit: nansong1208.haizhou, owner: cn.jurchen-jin, event: cn.1164-longxing-peace, note: "隆興和議處置淮北邊界，海州轉金、漣水以南由宋"}
+
+  # 1206 年
+  - {t: "~1206-05", unit: nansong1208.sizhou, owner: cn.song, event: cn.1206-kaixi-expedition, note: "開禧宋軍一度攻入泗州"}
+  - {t: "~1206-07", unit: nansong1208.sizhou, owner: cn.jurchen-jin, event: cn.1206-kaixi-expedition, note: "宋軍主力失利並退，金恢復北岸駐防"}
+  - {t: "~1206-11", unit: nansong1208.zhenzhou, owner: cn.jurchen-jin, event: cn.1206-jin-retaliates, note: "《金史》卷12金軍入淮、克真州等；先取少數可能控制治所的格"}
+  - {t: "~1206-11", unit: nansong1208.xuyi, owner: cn.jurchen-jin, event: cn.1206-jin-retaliates, note: "《金史》卷12金軍入淮、克真州等；先取少數可能控制治所的格"}
+  - {t: "~1206-11", unit: nansong1208.anfeng, owner: cn.jurchen-jin, event: cn.1206-jin-retaliates, note: "《金史》卷12金軍入淮、克真州等；先取少數可能控制治所的格"}
+  - {t: "~1206-11", unit: nansong1208.hezhou, owner: cn.jurchen-jin, event: cn.1206-jin-retaliates, note: "《金史》卷12金軍入淮、克真州等；先取少數可能控制治所的格"}
+  - {t: "1206-12", unit: nansong1208.xihezhou, owner: cn.jurchen-jin, event: cn.1206-wu-xi, note: "吳曦獻關外地，金軍過大散關、攻成州等處"}
+  - {t: "1206-12", unit: nansong1208.chengzhou, owner: cn.jurchen-jin, event: cn.1206-wu-xi, note: "吳曦獻關外地，金軍過大散關、攻成州等處"}
+  - {t: "1206-12", unit: nansong1208.jiezhou, owner: cn.jurchen-jin, event: cn.1206-wu-xi, note: "吳曦獻關外地，金軍過大散關、攻成州等處"}
+  - {t: "1206-12", unit: nansong1208.fengzhou, owner: cn.jurchen-jin, event: cn.1206-wu-xi, note: "吳曦獻關外地，金軍過大散關、攻成州等處"}
+  - {t: "1206-12", unit: nansong1208.tianshui, owner: cn.jurchen-jin, event: cn.1206-wu-xi, note: "吳曦獻關外地，金軍過大散關、攻成州等處"}
+
+  # 1207 年
+  - {t: "~1207-03", unit: nansong1208.xihezhou, owner: cn.song, event: cn.1206-wu-xi, note: "安丙後分派部將收回關外州城"}
+  - {t: "~1207-03", unit: nansong1208.chengzhou, owner: cn.song, event: cn.1206-wu-xi, note: "安丙後分派部將收回關外州城"}
+  - {t: "~1207-03", unit: nansong1208.jiezhou, owner: cn.song, event: cn.1206-wu-xi, note: "安丙後分派部將收回關外州城"}
+  - {t: "~1207-03", unit: nansong1208.fengzhou, owner: cn.song, event: cn.1206-wu-xi, note: "安丙後分派部將收回關外州城"}
+  - {t: "~1207-03", unit: nansong1208.tianshui, owner: cn.song, event: cn.1206-wu-xi, note: "安丙後分派部將收回關外州城"}
+
+  # 1208 年
+  - {t: "~1208-06", unit: nansong1208.zhenzhou, owner: cn.song, event: cn.1208-jiading-peace, note: "金撤出淮南，邊界大致恢復"}
+  - {t: "~1208-06", unit: nansong1208.xuyi, owner: cn.song, event: cn.1208-jiading-peace, note: "金撤出淮南，邊界大致恢復"}
+  - {t: "~1208-06", unit: nansong1208.anfeng, owner: cn.song, event: cn.1208-jiading-peace, note: "金撤出淮南，邊界大致恢復"}
+  - {t: "~1208-06", unit: nansong1208.hezhou, owner: cn.song, event: cn.1208-jiading-peace, note: "金撤出淮南，邊界大致恢復"}
+
+  # 1211 年
+  - {t: "1211-08", unit: nansong1208.fuzhou-steppe, owner: cn.mongol, event: cn.1211-yehuling, note: "《元史·太祖紀》與《金史》卷13，野狐嶺敗後蒙古控撫州與北口"}
+  - {t: "1211-08", unit: nansong1208.xuande, owner: cn.mongol, event: cn.1211-yehuling, note: "《元史·太祖紀》與《金史》卷13，野狐嶺敗後蒙古控撫州與北口"}
+
+  # 1212 年
+  - {t: "~1212-12", unit: nansong1208.linhuang, owner: cn.mongol, note: "契丹軍起兵、歸向蒙古，遼西漠南代表格取蒙古方軍政控制"}
+  - {t: "~1212-12", unit: nansong1208.dading, owner: cn.mongol, note: "契丹軍起兵、歸向蒙古，遼西漠南代表格取蒙古方軍政控制"}
+
+  # 1213 年
+  - {t: "~1213-09", unit: nansong1208.fengsheng, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+  - {t: "~1213-09", unit: nansong1208.hongzhou-yan, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+  - {t: "~1213-09", unit: nansong1208.yuzhou-yan, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+  - {t: "~1213-09", unit: nansong1208.zhuozhou, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+  - {t: "~1213-09", unit: nansong1208.yizhou-yan, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+  - {t: "~1213-09", unit: nansong1208.datong, owner: cn.mongol, event: cn.1213-mongol-three-columns, note: "蒙古多路突入金境，沙陀諸城先後易手，暫以戰線後方作推估"}
+
+  # 1214 年
+  - {t: "~1214-05", unit: nansong1208.shunzhou, owner: cn.mongol, event: cn.1214-jin-moves-kaifeng, note: "金南遷後，中都周邊多數州縣落入蒙古軍；薊州等州另有拉鋸"}
+  - {t: "~1214-05", unit: nansong1208.tanzhou-yan, owner: cn.mongol, event: cn.1214-jin-moves-kaifeng, note: "金南遷後，中都周邊多數州縣落入蒙古軍；薊州等州另有拉鋸"}
+  - {t: "~1214-05", unit: nansong1208.jizhou-yan, owner: cn.mongol, event: cn.1214-jin-moves-kaifeng, note: "金南遷後，中都周邊多數州縣落入蒙古軍；薊州等州另有拉鋸"}
+  - {t: "~1214-05", unit: nansong1208.tongzhou-yan, owner: cn.mongol, event: cn.1214-jin-moves-kaifeng, note: "金南遷後，中都周邊多數州縣落入蒙古軍；薊州等州另有拉鋸"}
+
+  # 1215 年
+  - {t: "1215-05", unit: nansong1208.zhongdu, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "蒙古占中都"}
+  - {t: "~1215-06", unit: nansong1208.bazhou, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "~1215-06", unit: nansong1208.xiongzhou, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "~1215-06", unit: nansong1208.ansu, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "~1215-06", unit: nansong1208.baozhou, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "~1215-06", unit: nansong1208.suizhou-yan, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "~1215-06", unit: nansong1208.mozhou, owner: cn.mongol, event: cn.1215-zhongdu-falls, note: "中都陷後燕南州治失去金朝穩定控制"}
+  - {t: "1215-10", unit: nansong1208.liaoyang, owner: cn.east-xia, event: cn.1215-east-xia, note: "以蒲鮮萬奴起兵與東北據地畫東夏，地望及時點約略"}
+  - {t: "1215-10", unit: nansong1208.xianping, owner: cn.east-xia, event: cn.1215-east-xia, note: "以蒲鮮萬奴起兵與東北據地畫東夏，地望及時點約略"}
+  - {t: "1215-10", unit: nansong1208.helan-jin, owner: cn.east-xia, event: cn.1215-east-xia, note: "以蒲鮮萬奴起兵與東北據地畫東夏，地望及時點約略"}
+  - {t: "1215-10", unit: nansong1208.supin, owner: cn.east-xia, event: cn.1215-east-xia, note: "以蒲鮮萬奴起兵與東北據地畫東夏，地望及時點約略"}
+
+  # 1216 年
+  - {t: "~1216-05", unit: nansong1208.liaoxi, owner: cn.mongol, note: "契丹軍及蒙古部將推進東北，遼西與松花江代表格易手"}
+  - {t: "~1216-05", unit: nansong1208.huining, owner: cn.mongol, note: "契丹軍及蒙古部將推進東北，遼西與松花江代表格易手"}
+  - {t: "~1216-11", unit: nansong1208.liaoyang, owner: cn.mongol, note: "蒲鮮萬奴轉往東北，遼陽周邊由蒙古方及其附屬勢力掌握"}
+  - {t: "~1216-11", unit: nansong1208.xianping, owner: cn.mongol, note: "蒲鮮萬奴轉往東北，遼陽周邊由蒙古方及其附屬勢力掌握"}
+
+  # 1217 年
+  - {t: "~1217-09", unit: nansong1208.zhending, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.zhongshan, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.wozhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.qizhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.lizhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.shenzhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.xingzhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.mingzhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.cizhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.hejian, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.qingzhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.cangzhou, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-09", unit: nansong1208.jizhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "木華黎攻河北路，金仍有屢次收復的局部州城"}
+  - {t: "~1217-10", unit: nansong1208.fengzhou-steppe, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+  - {t: "~1217-10", unit: nansong1208.dongsheng, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+  - {t: "~1217-10", unit: nansong1208.guanzhou, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+  - {t: "~1217-10", unit: nansong1208.baode, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+  - {t: "~1217-10", unit: nansong1208.jianzhou-jin, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+  - {t: "~1217-10", unit: nansong1208.lanzhou-he, owner: cn.mongol, event: cn.1217-muqali, note: "太行以北及晉北邊地逐步轉入蒙古控制，月份推估"}
+
+  # 1218 年
+  - {t: "~1218-08", unit: nansong1208.taiyuan, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.fenzhou, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.shizhou-jin, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.xinzhou, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.daizhou, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.shuozhou, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.yingzhou-yan, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-08", unit: nansong1208.wuzhou-yan, owner: cn.mongol, event: cn.1217-muqali, note: "《元史·木華黎傳》蒙古下太原等地；以主要州治作顯示"}
+  - {t: "~1218-09", unit: nansong1208.dezhou, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.dizhou, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.binzhou, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.bozhou-qi, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.jingzhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.xianzhou, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.enzhou, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+  - {t: "~1218-09", unit: nansong1208.weizhou-hebei, owner: cn.mongol, event: cn.1217-muqali, note: "河北與山東北部州城, 《元史·木華黎傳》與《金史·宣宗紀》；金仍有收復"}
+
+  # 1219 年
+  - {t: "~1219-06", unit: nansong1208.haizhou, owner: cn.song, note: "《宋史·地理志》海州嘉定十二年復，此期與李全勢力往來"}
+
+  # 1220 年
+  - {t: "~1220-03", unit: nansong1208.pingyang, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.huozhou, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.xizhou-shanxi, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.jizhou-shanxi, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.jiezhou-jin, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.jiangzhou-shanxi, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.zezhou, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.qinzhou-shanxi, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-03", unit: nansong1208.liaozhou, owner: cn.mongol, note: "《元史·木華黎傳》，河東多州入蒙古，平陽反覆抵抗"}
+  - {t: "~1220-07", unit: nansong1208.daming, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+  - {t: "~1220-07", unit: nansong1208.puzhou, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+  - {t: "~1220-07", unit: nansong1208.kaizhou-hebei, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+  - {t: "~1220-07", unit: nansong1208.junzhou-hebei, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+  - {t: "~1220-07", unit: nansong1208.huazhou-hebei, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+  - {t: "~1220-07", unit: nansong1208.xiangzhou, owner: cn.mongol, note: "金設九公分地以守，華北州城權力破碎，蒙古以主要軍政控制看"}
+
+  # 1221 年
+  - {t: "~1221-02", unit: nansong1208.dongping, owner: cn.mongol, note: "山東北部至泰山州城，蒙古招降部分地方部隊，控治時點推估"}
+  - {t: "~1221-02", unit: nansong1208.taian, owner: cn.mongol, note: "山東北部至泰山州城，蒙古招降部分地方部隊，控治時點推估"}
+  - {t: "~1221-02", unit: nansong1208.yanzhou, owner: cn.mongol, note: "山東北部至泰山州城，蒙古招降部分地方部隊，控治時點推估"}
+  - {t: "~1221-02", unit: nansong1208.zizhou-qi, owner: cn.mongol, note: "山東北部至泰山州城，蒙古招降部分地方部隊，控治時點推估"}
+  - {t: "~1221-02", unit: nansong1208.weizhou, owner: cn.mongol, note: "山東北部至泰山州城，蒙古招降部分地方部隊，控治時點推估"}
+
+  # 1222 年
+  - {t: "~1222-08", unit: nansong1208.hejian, owner: cn.jurchen-jin, note: "《金史》卷16載金方河間公與高陽公復河間"}
+
+  # 1223 年
+  - {t: "~1223-03", unit: nansong1208.hezhong, owner: cn.mongol, note: "《元史·木華黎傳》河中、鳳翔等先後爭奪，以木華黎晚年戰區呈現"}
+  - {t: "~1223-03", unit: nansong1208.fengxiang, owner: cn.mongol, note: "《元史·木華黎傳》河中、鳳翔等先後爭奪，以木華黎晚年戰區呈現"}
+  - {t: "~1223-03", unit: nansong1208.longzhou, owner: cn.mongol, note: "《元史·木華黎傳》河中、鳳翔等先後爭奪，以木華黎晚年戰區呈現"}
+
+  # 1224 年
+
+  # 1226 年
+  - {t: "1226-02", unit: nansong1208.heishuicheng, owner: cn.mongol, event: cn.1226-xia-invasion, note: "攻西夏前鋒取黑水城"}
+  - {t: "~1226-06", unit: nansong1208.ganzhou, owner: cn.mongol, event: cn.1226-xia-invasion, note: "蒙古在河西走廊東進，多處易手月份推估"}
+  - {t: "~1226-06", unit: nansong1208.suzhou-hexi, owner: cn.mongol, event: cn.1226-xia-invasion, note: "蒙古在河西走廊東進，多處易手月份推估"}
+  - {t: "~1226-06", unit: nansong1208.guasha, owner: cn.mongol, event: cn.1226-xia-invasion, note: "蒙古在河西走廊東進，多處易手月份推估"}
+  - {t: "~1226-08", unit: nansong1208.liangzhou, owner: cn.mongol, event: cn.1226-xia-invasion, note: "涼州及西夏東境逐步失守"}
+  - {t: "~1226-08", unit: nansong1208.xiazhou, owner: cn.mongol, event: cn.1226-xia-invasion, note: "涼州及西夏東境逐步失守"}
+  - {t: "1226-11", unit: nansong1208.lingzhou, owner: cn.mongol, event: cn.1226-xia-invasion, note: "《元史·太祖紀》擊敗西夏援軍，靈州逐步失守"}
+
+  # 1227 年
+  - {t: "1227-02", unit: nansong1208.yidu, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.jinan, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.mizhou, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.juzhou, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.dengzhou, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.laizhou, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-02", unit: nansong1208.ninghai, owner: cn.mongol, event: cn.1227-li-quan-switches, note: "李全在益都降後，山東東部蒙古方陸續控制，邊垂暫戰比例另待查"}
+  - {t: "1227-07", unit: nansong1208.xingqing, owner: cn.mongol, event: cn.1227-xia-falls, note: "興慶府終降，西夏滅亡"}
+  - {t: "~1227-07", unit: nansong1208.lintao, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.dingxi, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.gongzhou, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.lanzhou, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.huizhou-gan, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.hezhou-gan, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.taozhou, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.jishi, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+  - {t: "~1227-07", unit: nansong1208.hehuang, owner: cn.mongol, event: cn.1227-xia-falls, note: "據《元史·太祖紀》洮、河、西寧等地接連易手；河湟實控以代表點處理"}
+
+  # 1231 年
+  - {t: "1231-08", unit: nansong1208.qinzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.deshun, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.binzhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.qingyang, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.jingzhou-gan, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.yuanzhou-gan, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.huanzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.ningzhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.yanan, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.fuzhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.danzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.fangzhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.suide, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "1231-08", unit: nansong1208.jiazhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關陝金軍在蒙古西路攻勢下陸續退守，按地理區合併呈現"}
+  - {t: "~1231-12", unit: nansong1208.jingzhao, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.tongzhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.huazhou-qin, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.yaozhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.qianzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.shangzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+  - {t: "~1231-12", unit: nansong1208.shanzhou, owner: cn.mongol, event: cn.1231-tolui-han, note: "關中及黃河西路北面先後被蒙古控制，過路地治所仍在宋的單元保留宋色"}
+
+  # 1232 年
+  - {t: "1232-01", unit: nansong1208.xuzhou-henan, owner: cn.mongol, event: cn.1232-sanfengshan, note: "金的援軍敗後許州等處易手，《金史》卷17"}
+  - {t: "1232-01", unit: nansong1208.ruzhou, owner: cn.mongol, event: cn.1232-sanfengshan, note: "金的援軍敗後許州等處易手，《金史》卷17"}
+  - {t: "1232-01", unit: nansong1208.songzhou-henan, owner: cn.mongol, event: cn.1232-sanfengshan, note: "金的援軍敗後許州等處易手，《金史》卷17"}
+  - {t: "1232-03", unit: nansong1208.kaifeng, owner: [cn.jurchen-jin, cn.mongol], event: cn.1232-kaifeng-siege, note: "蒙古軍圍汴京"}
+  - {t: "~1232-08", unit: nansong1208.hejian, owner: cn.mongol, note: "金末河北殘部再失河間"}
+
+  # 1233 年
+  - {t: "1233-03", unit: nansong1208.kaifeng, owner: cn.mongol, event: cn.1233-kaifeng-falls, note: "金留守交城"}
+  - {t: "~1233-05", unit: nansong1208.henanfu, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.zhengzhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.chenzhou-henan, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.bozhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.caozhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.suizhou-henan, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.suzhou-huai, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.xuzhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.pizhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.jizhou-qi, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.tengzhou, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-05", unit: nansong1208.yizhou-qi, owner: cn.mongol, note: "金遷蔡州前河南、徐泗和山東諸州餘部陸續失守"}
+  - {t: "~1233-06", unit: nansong1208.guide, owner: cn.mongol, event: cn.1233-jin-caizhou, note: "金哀宗離歸德赴蔡州，歸德治所此後不再視作金廷實控"}
+  - {t: "1233-08", unit: nansong1208.helan-jin, owner: cn.mongol, event: cn.1233-east-xia-ends, note: "蒙古軍攻滅東夏後接管其據地"}
+  - {t: "1233-08", unit: nansong1208.supin, owner: cn.mongol, event: cn.1233-east-xia-ends, note: "蒙古軍攻滅東夏後接管其據地"}
+  - {t: "1233-10", unit: nansong1208.caizhou, owner: [cn.jurchen-jin, cn.mongol], event: cn.1233-caizhou, note: "蔡州被宋蒙聯軍長期圍困；雙色格以兩主方標示"}
+
+  # 1234 年
+  - {t: "1234-01", unit: nansong1208.caizhou, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.sizhou, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.shanzhou-song, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.yingzhou-huai, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.shouzhou-north, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.tangzhou, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.yuzhou-henan, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.dengzhou-henan, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.shenzhou-huai, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.xizhou-huai, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.luzhou-jin, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.mengzhou, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.huaizhou, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "1234-01", unit: nansong1208.weizhou-henan, owner: cn.mongol, event: cn.1233-caizhou, note: "金亡，河南、京西及淮北尚存的金方據地入蒙古；少數宋方進軍等後續分列"}
+  - {t: "~1234-02", unit: nansong1208.caizhou, owner: cn.song, event: cn.1233-caizhou, note: "蔡州破後宋軍暫接收京西戰區若干州城，當地實控具爭議"}
+  - {t: "~1234-02", unit: nansong1208.tangzhou, owner: cn.song, event: cn.1233-caizhou, note: "蔡州破後宋軍暫接收京西戰區若干州城，當地實控具爭議"}
+  - {t: "~1234-02", unit: nansong1208.dengzhou-henan, owner: cn.song, event: cn.1233-caizhou, note: "蔡州破後宋軍暫接收京西戰區若干州城，當地實控具爭議"}
+  - {t: "~1234-02", unit: nansong1208.shenzhou-huai, owner: cn.song, event: cn.1233-caizhou, note: "蔡州破後宋軍暫接收京西戰區若干州城，當地實控具爭議"}
+  - {t: "1234-06", unit: nansong1208.kaifeng, owner: cn.song, event: cn.1234-duanping, note: "宋軍端平入洛前先進入開封、歸德"}
+  - {t: "1234-06", unit: nansong1208.guide, owner: cn.song, event: cn.1234-duanping, note: "宋軍端平入洛前先進入開封、歸德"}
+  - {t: "1234-07", unit: nansong1208.henanfu, owner: cn.song, event: cn.1234-duanping, note: "宋軍入洛陽"}
+  - {t: "1234-08", unit: nansong1208.kaifeng, owner: cn.mongol, event: cn.1234-duanping, note: "宋軍撤退，三京等城由蒙古方重掌"}
+  - {t: "1234-08", unit: nansong1208.guide, owner: cn.mongol, event: cn.1234-duanping, note: "宋軍撤退，三京等城由蒙古方重掌"}
+  - {t: "1234-08", unit: nansong1208.henanfu, owner: cn.mongol, event: cn.1234-duanping, note: "宋軍撤退，三京等城由蒙古方重掌"}
+
+  # 1235 年
+  - {t: "~1235-10", unit: nansong1208.caizhou, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.tangzhou, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.dengzhou-henan, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.shenzhou-huai, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.xihezhou, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.chengzhou, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.jiezhou, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+  - {t: "~1235-10", unit: nansong1208.tianshui, owner: cn.mongol, event: cn.1235-mongols-south, note: "蒙古初攻宋，京西與秦嶺外圍多處轉手"}
+
+  # 1236 年
+  - {t: "1236-09", unit: nansong1208.daan, owner: cn.mongol, event: cn.1236-yangping, note: "《宋史》卷42陽平失守，通往利州的山路受蒙古控制；漢中各城有反覆"}
+  - {t: "1236-09", unit: nansong1208.xingzhou-han, owner: cn.mongol, event: cn.1236-yangping, note: "《宋史》卷42陽平失守，通往利州的山路受蒙古控制；漢中各城有反覆"}
+  - {t: "1236-09", unit: nansong1208.lizhou, owner: cn.mongol, event: cn.1236-yangping, note: "《宋史》卷42陽平失守，通往利州的山路受蒙古控制；漢中各城有反覆"}
+  - {t: "1236-09", unit: nansong1208.fengzhou, owner: cn.mongol, event: cn.1236-yangping, note: "《宋史》卷42陽平失守，通往利州的山路受蒙古控制；漢中各城有反覆"}
+  - {t: "1236-09", unit: nansong1208.xingyuan, owner: cn.mongol, event: cn.1236-yangping, note: "《宋史》卷42陽平失守，通往利州的山路受蒙古控制；漢中各城有反覆"}
+  - {t: "1236-10", unit: nansong1208.chengdu, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.mianzhou, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.jianzhou-shu, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.pengzhou, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.hanzhou, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.wenzhou, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "1236-10", unit: nansong1208.longzhou-long, owner: cn.mongol, event: cn.1236-chengdu-attacked, note: "闊端攻入成都，川北山口同時被攻"}
+  - {t: "~1236-10", unit: nansong1208.xiangyang, owner: cn.mongol, note: "南宋守軍潰散，蒙古一度據襄陽，《宋史·孟珙傳》"}
+  - {t: "~1236-11", unit: nansong1208.chengdu, owner: cn.song, event: cn.1236-chengdu-attacked, note: "闊端主力離蜀，宋方逐步回駐成都平原"}
+  - {t: "~1236-11", unit: nansong1208.mianzhou, owner: cn.song, event: cn.1236-chengdu-attacked, note: "闊端主力離蜀，宋方逐步回駐成都平原"}
+  - {t: "~1236-11", unit: nansong1208.hanzhou, owner: cn.song, event: cn.1236-chengdu-attacked, note: "闊端主力離蜀，宋方逐步回駐成都平原"}
+  - {t: "~1236-11", unit: nansong1208.pengzhou, owner: cn.song, event: cn.1236-chengdu-attacked, note: "闊端主力離蜀，宋方逐步回駐成都平原"}
+
+  # 1237 年
+  - {t: "~1237-07", unit: nansong1208.wenzhou, owner: cn.song, note: "《宋史》卷42所稱蜀地漸復；此批州城有反覆"}
+  - {t: "~1237-07", unit: nansong1208.longzhou-long, owner: cn.song, note: "《宋史》卷42所稱蜀地漸復；此批州城有反覆"}
+
+  # 1238 年
+  - {t: "1238-10", unit: nansong1208.xiangyang, owner: cn.song, event: cn.1238-meng-gong-xiangyang, note: "宋軍回守襄陽並整修周圍據點"}
+
+  # 1241 年
+  - {t: "~1241-10", unit: nansong1208.yangzhou-han, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.chengdu, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.mianzhou, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.hanzhou, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.pengzhou, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.shuzhou-shu, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.yongkang, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.jianzhou-jian, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+  - {t: "~1241-10", unit: nansong1208.longzhou-shu, owner: cn.mongol, note: "《宋史》卷43蒙古再入成都，成都府治一帶成為反覆爭奪地，初稿以蒙古北路駐軍控制呈現"}
+
+  # 1242 年
+  - {t: "~1242-06", unit: nansong1208.yangzhou-han, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+  - {t: "~1242-06", unit: nansong1208.chengdu, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+  - {t: "~1242-06", unit: nansong1208.shuzhou-shu, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+  - {t: "~1242-06", unit: nansong1208.yongkang, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+  - {t: "~1242-06", unit: nansong1208.jianzhou-jian, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+  - {t: "~1242-06", unit: nansong1208.longzhou-shu, owner: cn.song, event: cn.1242-yu-jie-sichuan, note: "余玠經營四川，成都周邊宋方仍有修復與回駐；月份推估"}
+
+  # 1243 年
+
+  # 1250 年
+  - {t: "~1250-09", unit: nansong1208.langzhou, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.bazhou-shu, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.pengzhou-shu, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.longzhou-long, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.wenzhou, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.shiquan, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.maozhou, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+  - {t: "~1250-09", unit: nansong1208.weizhou-shu, owner: cn.mongol, note: "《元史·憲宗紀》與川北屯守、招撫記載，城寨先後降附日期推估"}
+
+  # 1252 年
+  - {t: "~1252-11", unit: nansong1208.chengdu, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+  - {t: "~1252-11", unit: nansong1208.qiongzhou, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+  - {t: "~1252-11", unit: nansong1208.shuzhou-shu, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+  - {t: "~1252-11", unit: nansong1208.yongkang, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+  - {t: "~1252-11", unit: nansong1208.jianzhou-jian, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+  - {t: "~1252-11", unit: nansong1208.longzhou-shu, owner: cn.mongol, note: "元方控制成都府平原北部及相近州軍，多州易手月份推估"}
+
+  # 1253 年
+  - {t: "1253-12", unit: nansong1208.dali, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.shanchan, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.weichu, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.sanju, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.huichuan, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.tengchong, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+  - {t: "1253-12", unit: nansong1208.shicheng, owner: cn.mongol, event: cn.1253-dali-falls, note: "蒙古破大理都城。滇東各部的實控較晚建立，同色表示此後進入蒙古軍政控制，細節另見報告"}
+
+  # 1258 年
+  - {t: "1258-04", unit: nansong1208.yangzhou-han, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "《元史》卷3記蒙古修治金州、諸王由洋州入米倉關，取此為西路兩州受控制的代表月"}
+  - {t: "1258-04", unit: nansong1208.jinzhou-han, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "《元史》卷3記蒙古修治金州、諸王由洋州入米倉關，取此為西路兩州受控制的代表月"}
+  - {t: "~1258-10", unit: nansong1208.tongchuan, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.suining, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.guozhou, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.quzhou-shu, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.guangan, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.puzhou-shu, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.huaian-shu, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.zizhou, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+  - {t: "~1258-10", unit: nansong1208.rongzhou-shu, owner: cn.mongol, event: cn.1258-mongke-sichuan, note: "蒙哥入蜀，川北諸山城在秋冬間先後易手"}
+
+  # 1259 年
+  - {t: "1259-02", unit: nansong1208.hezhou-shu, owner: [cn.song, cn.mongol], event: cn.1259-diaoyu, note: "治所在釣魚山，歷經數月圍城"}
+  - {t: "1259-07", unit: nansong1208.hezhou-shu, owner: cn.song, event: cn.1259-mongke-dies, note: "蒙哥死後蒙古撤離釣魚城，宋方續守"}
+
+  # 1261 年
+  - {t: "1261-06", unit: nansong1208.luzhou-shu, owner: cn.mongol, event: cn.1261-liu-zheng, note: "瀘州守將劉整降蒙古"}
+  - {t: "~1261-06", unit: nansong1208.haizhou, owner: cn.mongol, note: "李璮的勢力控制淮北與山東邊地，宋方保有淮河南面"}
+
+  # 1262 年
+  - {t: "1262-02", unit: nansong1208.jinan, owner: [cn.song, cn.mongol], event: cn.1262-li-tan, note: "李璮自蒙古分出並依宋，濟南與益都作爭奪表示"}
+  - {t: "1262-02", unit: nansong1208.yidu, owner: [cn.song, cn.mongol], event: cn.1262-li-tan, note: "李璮自蒙古分出並依宋，濟南與益都作爭奪表示"}
+  - {t: "1262-07", unit: nansong1208.jinan, owner: cn.mongol, event: cn.1262-li-tan, note: "李璮兵敗，蒙古恢復直接控制"}
+  - {t: "1262-07", unit: nansong1208.yidu, owner: cn.mongol, event: cn.1262-li-tan, note: "李璮兵敗，蒙古恢復直接控制"}
+
+  # 1268 年
+  - {t: "~1268-01", unit: nansong1208.qinghai, owner: cn.mongol, event: cn.1247-sakya-meeting, note: "以至元年間設置管理機制及戶口查核呈現河湟、高原代表地進入蒙古統轄"}
+  - {t: "~1268-01", unit: nansong1208.usi, owner: cn.mongol, event: cn.1247-sakya-meeting, note: "以至元年間設置管理機制及戶口查核呈現河湟、高原代表地進入蒙古統轄"}
+  - {t: "1268-09", unit: nansong1208.xiangyang, owner: [cn.song, cn.mongol], event: cn.1268-xiangyang-siege, note: "襄陽長期被包圍，仍由宋守治所"}
+
+  # 1273 年
+  - {t: "1273-02", unit: nansong1208.xiangyang, owner: cn.mongol, event: cn.1273-xiangyang-falls, note: "呂文煥降，襄陽入元"}
+
+  # 1274 年
+  - {t: "~1274-09", unit: nansong1208.guanghua, owner: cn.mongol, event: cn.1274-bayan-marches, note: "伯顏由襄陽沿漢水進軍，京西州治先後歸元"}
+  - {t: "~1274-09", unit: nansong1208.junzhou-han, owner: cn.mongol, event: cn.1274-bayan-marches, note: "伯顏由襄陽沿漢水進軍，京西州治先後歸元"}
+  - {t: "~1274-09", unit: nansong1208.fangzhou, owner: cn.mongol, event: cn.1274-bayan-marches, note: "伯顏由襄陽沿漢水進軍，京西州治先後歸元"}
+  - {t: "~1274-12", unit: nansong1208.yingzhou-jing, owner: cn.mongol, event: cn.1274-yangluo, note: "元軍過漢水、長江中游，陽邏之後北岸守備瓦解"}
+  - {t: "~1274-12", unit: nansong1208.hanyang, owner: cn.mongol, event: cn.1274-yangluo, note: "元軍過漢水、長江中游，陽邏之後北岸守備瓦解"}
+  - {t: "~1274-12", unit: nansong1208.huangzhou, owner: cn.mongol, event: cn.1274-yangluo, note: "元軍過漢水、長江中游，陽邏之後北岸守備瓦解"}
+  - {t: "1274-12", unit: nansong1208.ezhou, owner: cn.mongol, event: cn.1274-ezhou-falls, note: "鄂州投降，長江中游入元"}
+
+  # 1275 年
+  - {t: "~1275-01", unit: nansong1208.qizhou-jing, owner: cn.mongol, note: "《宋史》卷47及《元史》卷8，元軍自鄂州順江東下，江沿多處先後歸附"}
+  - {t: "~1275-01", unit: nansong1208.jiangzhou-xunyang, owner: cn.mongol, note: "《宋史》卷47及《元史》卷8，元軍自鄂州順江東下，江沿多處先後歸附"}
+  - {t: "~1275-01", unit: nansong1208.xingguo, owner: cn.mongol, note: "《宋史》卷47及《元史》卷8，元軍自鄂州順江東下，江沿多處先後歸附"}
+  - {t: "~1275-01", unit: nansong1208.shuzhou, owner: cn.mongol, note: "《宋史》卷47及《元史》卷8，元軍自鄂州順江東下，江沿多處先後歸附"}
+  - {t: "1275-02", unit: nansong1208.chizhou, owner: cn.mongol, event: cn.1275-dingjiazhou, note: "丁家洲敗後江東長江上多座城失守"}
+  - {t: "1275-02", unit: nansong1208.taiping, owner: cn.mongol, event: cn.1275-dingjiazhou, note: "丁家洲敗後江東長江上多座城失守"}
+  - {t: "1275-02", unit: nansong1208.wuwei, owner: cn.mongol, event: cn.1275-dingjiazhou, note: "丁家洲敗後江東長江上多座城失守"}
+  - {t: "1275-02", unit: nansong1208.hezhou, owner: cn.mongol, event: cn.1275-dingjiazhou, note: "丁家洲敗後江東長江上多座城失守"}
+  - {t: "1275-03", unit: nansong1208.jiankang, owner: cn.mongol, event: cn.1275-jiankang-yuan, note: "元軍入建康，鎮江側的渡口處置在同一階段"}
+  - {t: "1275-03", unit: nansong1208.zhenjiang, owner: cn.mongol, event: cn.1275-jiankang-yuan, note: "元軍入建康，鎮江側的渡口處置在同一階段"}
+  - {t: "~1275-04", unit: nansong1208.ningguo, owner: cn.mongol, note: "建康以東與太湖周邊，宋元逐城爭守，元軍已入江南"}
+  - {t: "~1275-04", unit: nansong1208.guangde, owner: cn.mongol, note: "建康以東與太湖周邊，宋元逐城爭守，元軍已入江南"}
+  - {t: "~1275-04", unit: nansong1208.jiangyin, owner: cn.mongol, note: "建康以東與太湖周邊，宋元逐城爭守，元軍已入江南"}
+  - {t: "~1275-04", unit: nansong1208.pingjiang, owner: cn.mongol, note: "建康以東與太湖周邊，宋元逐城爭守，元軍已入江南"}
+  - {t: "~1275-05", unit: nansong1208.changzhou, owner: [cn.mongol, cn.song], note: "常州州城幾次歸附、反抗，元軍至冬攻下，大部分月份以爭奪中呈現"}
+  - {t: "~1275-10", unit: nansong1208.xuyi, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.lianshui, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.gaoyou, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.chuzhou, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.haozhou, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.dean, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.suizhou, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.luzhou, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.anfeng, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.luan, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "~1275-10", unit: nansong1208.guangzhou-huai, owner: cn.mongol, note: "阿朮等在淮東、西各將進逼，揚州與通、泰核心部分仍由宋守"}
+  - {t: "1275-11", unit: nansong1208.changzhou, owner: cn.mongol, note: "《元史》卷8攻破再起兵抵抗的常州"}
+
+  # 1276 年
+  - {t: "~1276-01", unit: nansong1208.huzhou, owner: cn.mongol, event: cn.1276-gong-surrenders, note: "元軍近臨安，江南西路多處州城先後降附"}
+  - {t: "~1276-01", unit: nansong1208.xiuzhou, owner: cn.mongol, event: cn.1276-gong-surrenders, note: "元軍近臨安，江南西路多處州城先後降附"}
+  - {t: "~1276-01", unit: nansong1208.longxing, owner: cn.mongol, event: cn.1276-gong-surrenders, note: "元軍近臨安，江南西路多處州城先後降附"}
+  - {t: "~1276-01", unit: nansong1208.junzhou-jiang, owner: cn.mongol, event: cn.1276-gong-surrenders, note: "元軍近臨安，江南西路多處州城先後降附"}
+  - {t: "~1276-01", unit: nansong1208.raozhou, owner: cn.mongol, event: cn.1276-gong-surrenders, note: "元軍近臨安，江南西路多處州城先後降附"}
+  - {t: "1276-02", unit: nansong1208.linan, owner: cn.mongol, event: cn.1276-linan-falls, note: "臨安朝廷投降後元官軍正式接管"}
+  - {t: "~1276-02", unit: nansong1208.yanzhou-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.shaoxing, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.qingyuan-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.ruian, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.wuzhou-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.taizhou-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.chuzhou-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.quzhou-zhe, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.huizhou, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.xinzhou-jiang, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.nankang, owner: cn.mongol, event: cn.1276-linan-falls, note: "元朝接收兩浙與江東的大部分舊官署，後續有地方短暫再起"}
+  - {t: "~1276-02", unit: nansong1208.jingmen, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.jiangling, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.yuezhou, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.fuzhou-jing, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.lizhou-hu, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.changde, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.chenzhou-jing, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.yuanzhou-jing, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.jingzhou-hunan, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.xiazhou-jing, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-02", unit: nansong1208.guizhou-jing, owner: cn.mongol, note: "阿里海牙等招降荊湖，路內各州實際接收時點不齊，月級推估"}
+  - {t: "~1276-03", unit: nansong1208.wuzhou-zhe, owner: cn.song, note: "宋宗室南撤經婺、溫，城中仍有短期支持的兵民"}
+  - {t: "~1276-03", unit: nansong1208.ruian, owner: cn.song, note: "宋宗室南撤經婺、溫，城中仍有短期支持的兵民"}
+  - {t: "~1276-03", unit: nansong1208.jizhou-jiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.yuanzhou-jiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.fuzhou-jiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.jianchang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.linjiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.ganzhou-jiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-03", unit: nansong1208.nanan-jiang, owner: cn.mongol, note: "江西諸城由元軍分路接管；江南地方短期抵抗續記"}
+  - {t: "~1276-04", unit: nansong1208.tanzhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.hengzhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.daozhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.yongzhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.shaozhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.chenzhou, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.guiyang, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.wugang, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "~1276-04", unit: nansong1208.chaling, owner: cn.mongol, note: "荊湖南路的宋軍在潭州等地繼續抵抗；湖南諸城易手落差約數月"}
+  - {t: "1276-07", unit: nansong1208.yangzhou, owner: cn.mongol, event: cn.1276-yangzhou-falls, note: "李庭芝離開揚州，後赴泰州；元接管兩城"}
+  - {t: "1276-07", unit: nansong1208.taizhou-huai, owner: cn.mongol, event: cn.1276-yangzhou-falls, note: "李庭芝離開揚州，後赴泰州；元接管兩城"}
+  - {t: "~1276-08", unit: nansong1208.tongzhou-huai, owner: cn.mongol, event: cn.1276-yangzhou-falls, note: "淮東餘下宋守州城易手，各軍縣月份約略"}
+  - {t: "~1276-08", unit: nansong1208.zhenzhou, owner: cn.mongol, event: cn.1276-yangzhou-falls, note: "淮東餘下宋守州城易手，各軍縣月份約略"}
+  - {t: "~1276-08", unit: nansong1208.chuzhou-huai, owner: cn.mongol, event: cn.1276-yangzhou-falls, note: "淮東餘下宋守州城易手，各軍縣月份約略"}
+  - {t: "~1276-09", unit: nansong1208.wuzhou-zhe, owner: cn.mongol, note: "宋廷由溫州入閩後浙東復歸元"}
+  - {t: "~1276-09", unit: nansong1208.ruian, owner: cn.mongol, note: "宋廷由溫州入閩後浙東復歸元"}
+  - {t: "~1276-11", unit: nansong1208.fuzhou, owner: cn.mongol, event: cn.1276-fuzhou-yuan, note: "元軍進入閩地，宋廷出海，山區城寨陸續易手"}
+  - {t: "~1276-11", unit: nansong1208.jianning, owner: cn.mongol, event: cn.1276-fuzhou-yuan, note: "元軍進入閩地，宋廷出海，山區城寨陸續易手"}
+  - {t: "~1276-11", unit: nansong1208.nanjian, owner: cn.mongol, event: cn.1276-fuzhou-yuan, note: "元軍進入閩地，宋廷出海，山區城寨陸續易手"}
+  - {t: "~1276-11", unit: nansong1208.shaowu, owner: cn.mongol, event: cn.1276-fuzhou-yuan, note: "元軍進入閩地，宋廷出海，山區城寨陸續易手"}
+  - {t: "~1276-11", unit: nansong1208.xinghua, owner: cn.mongol, event: cn.1276-fuzhou-yuan, note: "元軍進入閩地，宋廷出海，山區城寨陸續易手"}
+  - {t: "~1276-12", unit: nansong1208.quanzhou, owner: cn.mongol, event: cn.1277-quanzhou-resists-court, note: "蒲壽庚等降元，汀州及漳州一帶實際攻守反覆"}
+  - {t: "~1276-12", unit: nansong1208.zhangzhou, owner: cn.mongol, event: cn.1277-quanzhou-resists-court, note: "蒲壽庚等降元，汀州及漳州一帶實際攻守反覆"}
+  - {t: "~1276-12", unit: nansong1208.tingzhou, owner: cn.mongol, event: cn.1277-quanzhou-resists-court, note: "蒲壽庚等降元，汀州及漳州一帶實際攻守反覆"}
+
+  # 1277 年
+  - {t: "1277-01", unit: nansong1208.meizhou-yue, owner: cn.mongol, note: "《宋史》卷47、《元史》卷9記錢榮之以梅州城降"}
+  - {t: "~1277-02", unit: nansong1208.guangzhou, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.yingzhou-yue, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.shaozhou-yue, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.nanxiong, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.huizhou-yue, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.xunzhou, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.chaozhou, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.deqing, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "~1277-02", unit: nansong1208.zhaoqing, owner: cn.mongol, note: "元將呂師夔等分路進入廣東，暫取廣州，周邊按州治分批"}
+  - {t: "1277-03", unit: nansong1208.meizhou-yue, owner: cn.song, note: "文天祥取梅州，陳瓚回據興化軍"}
+  - {t: "1277-03", unit: nansong1208.xinghua, owner: cn.song, note: "文天祥取梅州，陳瓚回據興化軍"}
+  - {t: "~1277-04", unit: nansong1208.guangzhou, owner: cn.song, note: "宋軍在海岸與汀州一帶反攻，廣州曾在宋元間反覆"}
+  - {t: "~1277-04", unit: nansong1208.huizhou-yue, owner: cn.song, note: "宋軍在海岸與汀州一帶反攻，廣州曾在宋元間反覆"}
+  - {t: "~1277-04", unit: nansong1208.tingzhou, owner: cn.song, note: "宋軍在海岸與汀州一帶反攻，廣州曾在宋元間反覆"}
+  - {t: "~1277-05", unit: nansong1208.jingjiang, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.quanzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.hezhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.zhaozhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.wuzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.tengzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.xunzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.yulin, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.guizhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.binzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.liuzhou, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.xiangzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.rongzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.yongzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.hengzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.qinzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.lianzhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.leizhou, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.huazhou-yue, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.gaozhou, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.rongzhou, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.baizhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-05", unit: nansong1208.yizhou-gui, owner: cn.mongol, note: "阿里海牙取桂林後分路經營廣西，海南緩到宋端宗死後"}
+  - {t: "~1277-07", unit: nansong1208.jizhou-jiang, owner: cn.song, event: cn.1277-wen-jiangxi, note: "文天祥出江西，部分府縣響應，取短期控制核心"}
+  - {t: "~1277-07", unit: nansong1208.ganzhou-jiang, owner: cn.song, event: cn.1277-wen-jiangxi, note: "文天祥出江西，部分府縣響應，取短期控制核心"}
+  - {t: "~1277-07", unit: nansong1208.nanan-jiang, owner: cn.song, event: cn.1277-wen-jiangxi, note: "文天祥出江西，部分府縣響應，取短期控制核心"}
+  - {t: "~1277-08", unit: nansong1208.jizhou-jiang, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.ganzhou-jiang, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.nanan-jiang, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.tingzhou, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.huizhou-yue, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.meizhou-yue, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-08", unit: nansong1208.xinghua, owner: cn.mongol, event: cn.1277-kongkeng, note: "空坑失利後，江西抵抗據地轉移，元軍待穩定接管"}
+  - {t: "~1277-12", unit: nansong1208.fuzhou-shu, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.kuizhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.yunan, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.daning, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.wanzhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.zhongzhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.kaizhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.dazhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.qianzhou-shu, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.shizhou, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.sizhou-qian, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+  - {t: "~1277-12", unit: nansong1208.zhenzhou-qian, owner: cn.mongol, note: "夔、涪等川東州治逐步入元，地方山城與土司地分期，月份為推估"}
+
+  # 1278 年
+  - {t: "1278-02", unit: nansong1208.chongqing, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "也速答兒攻入重慶"}
+  - {t: "~1278-03", unit: nansong1208.liangshan, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.nanping-shu, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.xuzhou-shu, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.changning, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.fushun, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.changzhou-shu, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.jiading, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.yazhou, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.lizhou-li, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-03", unit: nansong1208.meizhou, owner: cn.mongol, event: cn.1278-chongqing-falls, note: "重慶失守前後，川東南與四川西部剩餘主要州治入元，日期推估"}
+  - {t: "~1278-06", unit: nansong1208.lianzhou, owner: cn.mongol, note: "宋廷退往崖山，廣南西側沿海守軍先後降元"}
+  - {t: "~1278-06", unit: nansong1208.fengzhou-yue, owner: cn.mongol, note: "宋廷退往崖山，廣南西側沿海守軍先後降元"}
+  - {t: "~1278-06", unit: nansong1208.nanen, owner: cn.mongol, note: "宋廷退往崖山，廣南西側沿海守軍先後降元"}
+  - {t: "~1278-06", unit: nansong1208.xinzhou-yue, owner: cn.mongol, note: "宋廷退往崖山，廣南西側沿海守軍先後降元"}
+  - {t: "1278-11", unit: nansong1208.qiongzhou-hai, owner: cn.mongol, note: "《宋史》卷47趙與珞在瓊州敗亡，海南主要州軍轉元"}
+  - {t: "1278-11", unit: nansong1208.wanan, owner: cn.mongol, note: "《宋史》卷47趙與珞在瓊州敗亡，海南主要州軍轉元"}
+  - {t: "1278-11", unit: nansong1208.changhua, owner: cn.mongol, note: "《宋史》卷47趙與珞在瓊州敗亡，海南主要州軍轉元"}
+  - {t: "1278-11", unit: nansong1208.jiyang, owner: cn.mongol, note: "《宋史》卷47趙與珞在瓊州敗亡，海南主要州軍轉元"}
+  - {t: "1278-\u958f11", unit: nansong1208.guangzhou, owner: cn.mongol, note: "《宋史》卷47王道夫棄廣州，末段宋廷留崖山船隊"}
+
+  # 1279 年
+  - {t: "1279-01", unit: nansong1208.hezhou-shu, owner: cn.mongol, note: "《元史·世祖紀》至元十六年正月辛酉，合州安撫使王立以城降"}

@@ -1,0 +1,252 @@
+polities:
+  - id: cn.song
+    name: "宋"
+    flag: 宋
+    color: "#A8423A"
+    kind: court
+    active: {from: "960-01", to: "1279-02"}
+    kid: "宋廷南渡後長期在臨安處理國事。臨安失守後，宋臣仍在福建和廣東沿海抵抗。"
+    sources: ["宋史·卷24", "宋史·卷33", "宋史·卷47"]
+    status: draft
+    leaders:
+      - {from: "1127-05", name: "趙構"}
+      - {from: "1162-06", name: "趙昚"}
+      - {from: "1189-02", name: "趙惇"}
+      - {from: "1194-07", name: "趙擴"}
+      - {from: "1224-08", name: "趙昀"}
+      - {from: "1264-10", name: "趙禥"}
+      - {from: "1274-07", name: "趙㬎"}
+      - {from: "1276-05", name: "趙昰"}
+      - {from: "1278-04", name: "趙昺"}
+
+    capitals:
+      - {from: "1127-05", place: cn.suiyang}
+      - {from: "1127-10", place: cn.guangling-city}
+      - {from: "1129-02", place: cn.linan-song}
+      - {from: "1129-05", place: cn.xuanwu-lake-jinling}
+      - {from: "1129-09", place: cn.linan-song}
+      - {from: "1129-12", place: cn.mingzhou-song}
+      - {from: "1130-04", place: cn.yuezhou-kuaiji}
+      - {from: "1132-01", place: cn.linan-song}
+      - {from: "1137-02", place: cn.xuanwu-lake-jinling}
+      - {from: "1138-02", place: cn.linan-song, to: "1276-02"}
+      - {from: "1276-05", place: cn.fuzhou-tang, to: "1276-11"}
+      - {from: "1276-12", place: cn.quanzhou-tang, to: "1277-01"}
+      - {from: "~1277-02", place: cn.gangzhou-song, to: "1277-04"}
+      - {from: "1278-04", place: cn.gangzhou-song}
+      - {from: "1278-06", place: cn.yashan}
+
+  - id: cn.jurchen-jin
+    name: "金"
+    flag: 金
+    color: "#2F6F5E"
+    kind: court
+    active: {from: "1115-01", to: "1234-01"}
+    kid: "女真人建立金，後來以中都和開封為首都。金與宋在淮河一帶對峙了多年。"
+    sources: ["金史·卷2", "金史·卷5", "金史·卷14", "金史·卷18"]
+    status: draft
+    leaders:
+      - {from: "1123-09", name: "完顏晟"}
+      - {from: "1135-01", name: "完顏亶"}
+      - {from: "1149-12", name: "完顏亮"}
+      - {from: "1161-10", name: "完顏雍"}
+      - {from: "1189-01", name: "完顏璟"}
+      - {from: "1208-11", name: "完顏永濟"}
+      - {from: "1213-08", name: "完顏珣"}
+      - {from: "1223-12", name: "完顏守緒"}
+
+    capitals:
+      - {from: "~1123-09", place: cn.huining-jin}
+      - {from: "1153-03", place: cn.zhongdu-jin}
+      - {from: "1214-05", place: cn.kaifeng-song}
+      - {from: "1232-12", place: cn.suiyang}
+      - {from: "1233-06", place: cn.xuanhu}
+
+  - id: cn.wei-qi
+    name: "齊（劉豫）"
+    flag: 齊
+    color: "#A47FB7"
+    kind: court
+    active: {from: "1130-09", to: "1137-11"}
+    kid: "金讓劉豫在中原建立齊，協助管理一些州城和對宋出兵。幾年後金廢掉了齊。"
+    sources: ["宋史·卷26", "金史·卷77"]
+    status: draft
+    leaders:
+      - {from: "1130-09", name: "劉豫"}
+
+    capitals:
+      - {from: "1130-09", place: cn.weizhou-tang}
+      - {from: "1132-04", place: cn.kaifeng-song}
+
+  - id: cn.dingnan
+    name: "定難軍"
+    flag: 夏
+    color: "#AE9B68"
+    kind: court
+    active: {from: "~890-01", to: "1227-07"}
+    kid: "黨項人以黃河上游與河西走廊為家，建立後來稱為西夏的國家。"
+    sources: ["宋史·卷485", "宋史·卷486", "元史·卷1"]
+    status: draft
+    identities:
+      - {from: "1038-10", name: "西夏", flag: 夏}
+
+    leaders:
+      - {from: "1127-05", name: "李乾順"}
+      - {from: "1139-06", name: "李仁孝"}
+      - {from: "1193-09", name: "李純祐"}
+      - {from: "1206-07", name: "李安全"}
+      - {from: "1211-08", name: "李遵頊"}
+      - {from: "1223-12", name: "李德旺"}
+      - {from: "1226-07", name: "李睍"}
+
+    capitals:
+      - {from: "1127-05", place: cn.xingqing-xixia}
+
+  - id: cn.mongol
+    name: "大蒙古國"
+    flag: 蒙
+    color: "#445DA5"
+    kind: court
+    active: {from: "~1206-03"}
+    kid: "蒙古諸部合成大蒙古國，後來向各方擴張。忽必烈在 1271 年定國號為大元。"
+    sources: ["元史·卷1", "元史·卷2", "元史·卷3", "元史·卷7"]
+    status: draft
+    identities:
+      - {from: "1271-11", name: "大元", flag: 元}
+
+    leaders:
+      - {from: "~1206-03", name: "鐵木真", to: "1227-07"}
+      - {from: "1229-08", name: "窩闊台", to: "1241-11"}
+      - {from: "1241-11", name: "脫列哥那（攝政）", to: "1246-08"}
+      - {from: "1246-08", name: "貴由", to: "1248-03"}
+      - {from: "1248-03", name: "海迷失（攝政）", to: "1251-06"}
+      - {from: "1251-06", name: "蒙哥", to: "1259-07"}
+      - {from: "1260-03", name: "忽必烈"}
+
+    capitals:
+      - {from: "~1206-03", place: cn.onon-headwaters}
+      - {from: "~1235-01", place: cn.karakorum}
+      - {from: "1260-03", place: cn.kaiping-yuan}
+      - {from: "1272-02", place: cn.dadu-yuan}
+
+  - id: cn.dali
+    name: "大理"
+    flag: 理
+    color: "#9C6BA8"
+    kind: court
+    active: {from: "~937-01", to: "1253-12"}
+    kid: "大理的都城在洱海旁。段氏統領滇地各地，蒙古攻下都城後，段家仍有人管理地方。"
+    sources: ["元史·卷3", "元史·卷4", "圖集第六冊·大理"]
+    status: draft
+    capitals:
+      - {from: "1127-05", place: cn.dali-kingdom}
+
+  - id: cn.qara-khitai
+    name: "西遼"
+    flag: 遼
+    color: "#7D8FB0"
+    kind: court
+    active: {from: "~1124-01", to: "~1218-03"}
+    kid: "遼國宗室耶律大石帶著部眾向西，在中亞建立西遼。"
+    sources: ["遼史·天祚皇帝紀", "元史·卷1"]
+    status: draft
+    leaders:
+      - {from: "~1124-01", name: "耶律大石"}
+
+    capitals:
+      - {from: "~1124-01", place: cn.orkhon-turk}
+      - {from: "~1134-01", place: cn.balasagun}
+
+  - id: cn.goryeo
+    name: "高麗"
+    flag: 麗
+    color: "#7FA37A"
+    kind: court
+    active: {from: "~918-01"}
+    kid: "高麗以開京為都。受蒙古攻擊時，朝廷一度搬到江華島，後來又回到開京。"
+    sources: ["高麗史·世家", "元史·卷208"]
+    status: draft
+    leaders:
+      - {from: "1127-05", name: "王楷"}
+      - {from: "~1146-03", name: "王晛"}
+      - {from: "~1170-09", name: "王晧"}
+      - {from: "~1197-09", name: "王晫"}
+      - {from: "~1204-01", name: "王韺"}
+      - {from: "~1211-01", name: "王祦"}
+      - {from: "~1213-01", name: "王皞"}
+      - {from: "~1259-06", name: "王禃"}
+      - {from: "~1274-06", name: "王昛"}
+
+    capitals:
+      - {from: "1127-05", place: cn.gaegyeong}
+      - {from: "1232-06", place: cn.ganghwa}
+      - {from: "1270-06", place: cn.gaegyeong}
+
+  - id: cn.dai-viet
+    name: "安南"
+    flag: 越
+    color: "#8774A7"
+    kind: court
+    active: {from: "~939-01"}
+    kid: "安南的大越以紅河流域為中心。李氏與陳氏先後在昇龍管理國事。"
+    sources: ["大越史記全書·本紀", "宋史·交阯傳", "元史·卷209"]
+    status: draft
+    identities:
+      - {from: "~1009-11", name: "安南（李朝）", flag: 李}
+      - {from: "~1225-12", name: "安南（陳朝）", flag: 陳}
+
+    capitals:
+      - {from: "1127-05", place: cn.songping}
+
+  - id: cn.lam-ap
+    name: "林邑"
+    flag: 林
+    color: "#996438"
+    kind: court
+    active: {from: "~192-01"}
+    kid: "占城是安南以南沿海的王國。人們在河谷和海邊建立城鎮，也做海上貿易。"
+    sources: ["宋史·占城傳", "元史·卷210"]
+    status: draft
+    identities:
+      - {from: "~758-01", name: "環王", flag: 環}
+      - {from: "~970-01", name: "占城", flag: 占}
+
+    capitals:
+      - {from: "1127-05", place: cn.vijaya}
+
+  - id: cn.east-xia
+    name: "大真（東夏）"
+    flag: 真
+    color: "#C47F8D"
+    kind: court
+    active: {from: "1215-10", to: "1233-08"}
+    kid: "蒲鮮萬奴從金分出，在東北建立自己的政權。蒙古後來派兵攻下東夏。"
+    sources: ["金史·卷14", "元史·卷2"]
+    status: draft
+    leaders:
+      - {from: "1215-10", name: "蒲鮮萬奴"}
+
+    capitals:
+      - {from: "1215-10", place: cn.liaoyang-jin}
+      - {from: "~1217-01", place: cn.kuobai-ebuli}
+
+  - id: cn.tubo
+    name: "吐蕃諸部"
+    flag: 蕃
+    color: "#A66B95"
+    kind: people
+    active: {from: "1127-05", to: "1268-01"}
+    kid: "青藏高原有許多部眾和宗教中心。蒙古逐漸透過地方首領和寺院管理這一帶。"
+    sources: ["元史·卷3", "元史·卷87", "元史·卷202"]
+    status: draft
+    capitals:
+      - {from: "~1247-01", place: cn.sakya}
+
+  - id: cn.local
+    name: "各自為政的州郡"
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "1127-05"}
+    kid: "有些地方短時間由地方將領或各自組成的隊伍掌握。"
+    sources: ["宋史·卷25", "宋史·卷26", "宋史·卷42"]
+    status: draft

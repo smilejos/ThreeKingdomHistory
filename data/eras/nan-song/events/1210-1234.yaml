@@ -1,0 +1,524 @@
+events:
+  - id: cn.1211-yehuling
+    type: battle
+    title: "蒙古在野狐嶺擊敗金軍"
+    start: "1211-08"
+    place: cn.yehuling
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真", "木華黎"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏承裕"]}
+    winner: cn.mongol
+    kid: "蒙古軍從北方攻入金地，在野狐嶺一帶打敗金軍。金的北方城池接連受到威脅。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.fuzhou-jin, cn.yehuling, [114.88,40.83], cn.xuande-jin]}
+    sources: ["金史·卷13", "元史·卷1", "元史·卷119"]
+    status: draft
+
+  - id: cn.1212-datong-first
+    type: siege
+    title: "蒙古第一次圍攻大同"
+    start: "1212-09"
+    place: cn.datong-jin
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+      - {polity: cn.jurchen-jin}
+    kid: "蒙古軍圍攻金的西京大同。成吉思汗受傷，軍隊先離開，金軍仍控制大同。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.yehuling, [114.41,40.43], cn.datong-jin]}
+    sources: ["金史·卷13", "元史·卷1"]
+    status: draft
+
+  - id: cn.1213-jin-xuanzong
+    type: succession
+    title: "金朝換了皇帝"
+    start: "1213-08"
+    place: cn.zhongdu-jin
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏珣", "紇石烈執中"]}
+    kid: "蒙古軍逼近時，金朝宮廷也發生變動，完顏珣接任。後來人稱他為金宣宗。"
+    sources: ["金史·卷13", "金史·卷14"]
+    status: draft
+
+  - id: cn.1213-mongol-three-columns
+    type: battle
+    title: "蒙古軍分路進入華北"
+    start: "1213-09"
+    end: "1214-03"
+    place: cn.zhuozhou-jin
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏珣"]}
+    winner: cn.mongol
+    kid: "蒙古軍從中都南面分路進兵，有的往山西，有的進入河北和山東。金仍守著一些重要城池。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.xuande-jin, [115.74,40.35], cn.juyong-pass, cn.zhongdu-jin, cn.zhuozhou-jin]}
+    sources: ["金史·卷14", "元史·卷1"]
+    status: draft
+
+  - id: cn.1214-jin-moves-kaifeng
+    type: migration
+    title: "金宣宗從中都遷往開封"
+    start: "1214-05"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏珣"]}
+    kid: "中都附近屢有戰事。金宣宗把朝廷遷到較南的開封，留下官員守中都。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: migration, path: [cn.zhongdu-jin, cn.zhending, cn.weizhou-tang, cn.huazhou-henan, cn.kaifeng-song]}
+    sources: ["金史·卷14", "元史·卷1"]
+    status: draft
+
+  - id: cn.1215-zhongdu-falls
+    type: siege
+    title: "蒙古軍攻下金中都"
+    start: "1215-05"
+    place: cn.zhongdu-jin
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["三摸合拔都", "石抹明安"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏承暉"]}
+    winner: cn.mongol
+    kid: "金遷都後，留守中都的軍隊又被包圍。蒙古軍進城，金朝仍在開封抵抗。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.zhuozhou-jin, [116.05,39.80], cn.zhongdu-jin]}
+    sources: ["金史·卷14", "元史·卷1", "元史·卷150"]
+    status: draft
+
+  - id: cn.1215-east-xia
+    type: founding
+    title: "蒲鮮萬奴建立東夏"
+    start: "1215-10"
+    place: cn.liaoyang-jin
+    importance: 2
+    sides:
+      - {polity: cn.east-xia, leaders: ["蒲鮮萬奴"]}
+      - {polity: cn.jurchen-jin}
+    kid: "原來的金將蒲鮮萬奴帶兵割據東北，自立國號大真，後來的史書也稱這個政權為東夏。"
+    detail: "各書稱呼有異。遼陽附近是起兵地望，後逐步轉至東北。"
+    sources: ["金史·卷14", "元史·卷2"]
+    status: draft
+
+  - id: cn.1217-muqali
+    type: politics
+    title: "木華黎在華北主持戰事"
+    start: "1217-08"
+    place: cn.zhongdu-jin
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["木華黎", "鐵木真"]}
+    kid: "成吉思汗把對金的戰事交給木華黎。從此蒙古能一面向西行，一面繼續在華北作戰。"
+    sources: ["元史·卷1", "元史·卷119"]
+    status: draft
+
+  - id: cn.1217-jin-fights-song
+    type: battle
+    title: "金把戰事擴到宋的北邊"
+    start: "1217-11"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏賽不"]}
+      - {polity: cn.song}
+    kid: "金在北方與蒙古作戰，又派兵向南。兩淮和襄陽附近的宋軍也得準備抵擋。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.xuanhu, cn.rang, cn.xiangyang]}
+    sources: ["宋史·卷39", "金史·卷15"]
+    status: draft
+
+  - id: cn.1218-qara-khitai-falls
+    type: surrender
+    title: "蒙古取西遼地區"
+    start: "~1218-03"
+    place: cn.kashgar
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["哲別"]}
+      - {polity: cn.qara-khitai, leaders: ["屈出律"]}
+    kid: "蒙古將領哲別追擊掌權的屈出律。屈出律死後，西遼原來的地區轉入蒙古勢力之下。"
+    detail: "本圖只用據點表示西遼，未給中亞畫實色疆界。月份推估。"
+    sources: ["元史·卷1", "蒙古祕史·第237節"]
+    status: draft
+
+  - id: cn.1218-li-quan-song
+    type: politics
+    title: "李全的隊伍接受宋廷招納"
+    start: "1218-07"
+    place: cn.chuzhou-huai
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["李全", "楊妙真"]}
+    kid: "李全帶著在山東活動的隊伍來到淮河一帶。宋廷給他官職，希望借他的力量守邊。"
+    sources: ["宋史·卷39", "宋史·卷476"]
+    status: draft
+
+  - id: cn.1219-zaoyang
+    type: siege
+    title: "孟宗政守住棗陽"
+    start: "1219-04"
+    place: cn.zaoyang-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["孟宗政"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏訛可"]}
+    winner: cn.song
+    kid: "金軍圍攻棗陽，孟宗政與守軍撐了下來。這座城守住了襄陽東面的道路。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.rang, cn.tangzhou-song, cn.zaoyang-song]}
+    sources: ["宋史·卷39", "宋史·卷403", "金史·卷15"]
+    status: draft
+
+  - id: cn.1219-first-western-expedition
+    type: story
+    title: "成吉思汗第一次西征"
+    start: "~1219-06"
+    place: cn.yili-valley
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+    kid: "成吉思汗率軍向中亞出發，華北則由木華黎繼續攻金。蒙古的軍隊因此分在東西兩處。"
+    detail: "元史以歲次紀事，西行起月推估。地點為伊犁河谷方向。"
+    sources: ["元史·卷1", "蒙古祕史·第257節"]
+    status: draft
+
+  - id: cn.1220-qiu-chuji-summons
+    type: story
+    title: "丘處機應召向西行"
+    start: "1220-02"
+    place: cn.laizhou-song
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+    kid: "成吉思汗派人邀丘處機見面。丘處機從山東出發，越過草原和山地，走了很遠的路。"
+    sources: ["元史·卷202", "長春真人西遊記·卷上"]
+    status: draft
+
+  - id: cn.1220-dengzhou-song
+    type: battle
+    title: "宋軍在鄧州一帶反擊"
+    start: "1220-06"
+    place: cn.rang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙方", "孟宗政"]}
+      - {polity: cn.jurchen-jin}
+    winner: cn.song
+    kid: "宋軍從襄陽附近向北打到鄧州。這次行動發生在金、宋邊境多次攻守之間。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xiangyang, cn.rang]}
+    sources: ["宋史·卷39", "宋史·卷403"]
+    status: draft
+
+  - id: cn.1222-qiu-chuji-meets-khan
+    type: story
+    title: "丘處機在西方見到成吉思汗"
+    start: "~1222-04"
+    place: cn.central-asia-road
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真", "丘處機"]}
+    kid: "丘處機走了很遠才見到成吉思汗。他和大汗談養生與治理，後來回到華北。"
+    detail: "會見地在今日阿富汗附近，地圖取西南方向；以歲次紀年，月份約略。"
+    sources: ["元史·卷202", "長春真人西遊記·卷下"]
+    status: draft
+
+  - id: cn.1223-muqali-dies
+    type: death
+    title: "帶兵攻金的木華黎病逝"
+    start: "1223-03"
+    place: cn.puzhou
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["木華黎"]}
+    kid: "木華黎多年指揮蒙古軍進攻金地。他病逝後，蒙古仍派其他將領留在華北。"
+    sources: ["元史·卷119"]
+    status: draft
+
+  - id: cn.1223-jin-aizong
+    type: succession
+    title: "金哀宗在開封即位"
+    start: "1223-12"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏守緒", "完顏珣"]}
+    kid: "金宣宗去世後，由完顏守緒接任。此時金在南北兩面都面對軍事壓力。"
+    sources: ["金史·卷16", "金史·卷17"]
+    status: draft
+
+  - id: cn.1224-lizong
+    type: succession
+    title: "理宗接任宋朝皇帝"
+    start: "1224-08"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昀", "史彌遠"]}
+    kid: "寧宗病逝，史彌遠等人迎趙昀入宮。趙昀即位後，就是宋理宗。"
+    sources: ["宋史·卷40", "宋史·卷41"]
+    status: draft
+
+  - id: cn.1225-tran-dynasty
+    type: succession
+    title: "安南的陳朝開始"
+    start: "~1225-12"
+    place: cn.songping
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳煚"]}
+    kid: "在越南北部，李朝的皇位轉到陳氏手中。昇龍仍是處理政務的中心。"
+    detail: "依《大越史記全書》乙酉冬十二月建立。按西曆跨入 1226 年。"
+    sources: ["大越史記全書·本紀卷5", "元史·安南傳"]
+    status: draft
+
+  - id: cn.1226-xia-invasion
+    type: battle
+    title: "蒙古軍從河西攻西夏"
+    start: "1226-02"
+    end: "1226-12"
+    place: cn.zhangye-seat
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+      - {polity: cn.dingnan, leaders: ["李德旺"]}
+    winner: cn.mongol
+    kid: "成吉思汗再次攻打西夏。蒙古軍先攻下河西一帶的城，接著向靈州和都城方向推進。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.heishuicheng, cn.zhangye-seat, cn.guzang, cn.xingqing-xixia]}
+      - {polity: cn.mongol, kind: march, path: [cn.lingwu-city, cn.xingqing-xixia]}
+    sources: ["元史·卷1"]
+    status: draft
+
+  - id: cn.1227-li-quan-switches
+    type: politics
+    title: "被圍的李全投向蒙古"
+    start: "1227-02"
+    place: cn.yidu-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["孛魯"]}
+      - {polity: cn.song, leaders: ["李全"]}
+    kid: "李全的軍隊在益都被圍，糧食漸少。他最終向蒙古投降，淮河和山東的局勢更加複雜。"
+    sources: ["宋史·卷41", "宋史·卷476", "宋史·卷477", "元史·卷119"]
+    status: draft
+
+  - id: cn.1227-genghis-dies
+    type: death
+    title: "成吉思汗在西夏戰事中去世"
+    start: "1227-07"
+    place: cn.liupanshan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+    kid: "成吉思汗在攻打西夏的途中去世。軍隊繼續行動，蒙古的首領們後來再選大汗。"
+    detail: "《元史》記七月在清水縣西江一帶去世，地圖以六盤山附近行軍區表示。"
+    sources: ["元史·卷1"]
+    status: draft
+
+  - id: cn.1227-xia-falls
+    type: surrender
+    title: "蒙古滅西夏"
+    start: "1227-07"
+    place: cn.xingqing-xixia
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵木真"]}
+      - {polity: cn.dingnan, leaders: ["李睍"]}
+    kid: "蒙古軍圍住西夏的都城。西夏最後一位皇帝投降，河西走廊和黃河上游的西夏城池逐步改由蒙古管。"
+    detail: "《元史》記末主李睍先請降、成吉思汗七月去世，各地先後易手。此節點取七月作國亡的代表月份。"
+    sources: ["元史·卷1", "蒙古祕史·第268節"]
+    status: draft
+
+  - id: cn.1229-ogedei
+    type: succession
+    title: "窩闊台成為蒙古大汗"
+    start: "1229-08"
+    place: cn.kerulen-camp
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["窩闊台"]}
+    kid: "成吉思汗去世後，蒙古諸王開會，推他的兒子窩闊台主持國事。攻金的軍隊也重新集合。"
+    sources: ["元史·卷2", "蒙古祕史·第269節"]
+    status: draft
+
+  - id: cn.1231-li-quan-dies
+    type: death
+    title: "李全在揚州附近敗亡"
+    start: "1231-01"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙范", "趙葵", "李全"]}
+      - {polity: cn.mongol}
+    kid: "李全南下攻揚州，宋軍抵抗。他在城外戰敗身亡，原來的部眾有些退到淮北。"
+    sources: ["宋史·卷41", "宋史·卷476", "宋史·卷477"]
+    status: draft
+
+  - id: cn.1231-goryeo-invaded
+    type: battle
+    title: "蒙古軍進入高麗"
+    start: "1231-08"
+    place: cn.gaegyeong
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["撒禮塔"]}
+      - {polity: cn.goryeo, leaders: ["高宗"]}
+    winner: cn.mongol
+    kid: "蒙古軍越過鴨綠江進入高麗。高麗城池接連受到威脅，朝廷一度答應議和。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.liaoyang-jin, [124.39,40.1], [125.17,39.79], cn.pyongyang-goryeo, cn.gaegyeong]}
+    sources: ["元史·卷2", "元史·卷208", "高麗史·高宗世家"]
+    status: draft
+
+  - id: cn.1231-tolui-han
+    type: battle
+    title: "拖雷繞道漢水進攻金朝"
+    start: "1231-08"
+    end: "1232-01"
+    place: cn.rang
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["拖雷"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏合達"]}
+      - {polity: cn.song}
+    winner: cn.mongol
+    kid: "拖雷帶兵走秦嶺南面的山路，沿漢水轉到金軍背後。路線經過宋地，宋的西北也受到波及。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.fengxiang-city, cn.dasan-pass, cn.xingyuan-song, cn.raofeng-pass, cn.jinzhou-han, cn.rang]}
+    sources: ["金史·卷17", "元史·卷2", "元史·卷115"]
+    status: draft
+
+  - id: cn.1232-sanfengshan
+    type: battle
+    title: "蒙古在三峰山打敗金軍"
+    start: "1232-01"
+    place: cn.sanfengshan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["拖雷", "窩闊台"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏合達", "移剌蒲阿"]}
+    winner: cn.mongol
+    kid: "金軍在三峰山附近被蒙古軍圍住。這一仗打完，開封少了能從外地前來解圍的大軍。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.rang, [112.48,33.68], cn.sanfengshan]}
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.yingchang-song, cn.sanfengshan]}
+    sources: ["金史·卷17", "元史·卷2", "元史·卷115"]
+    status: draft
+
+  - id: cn.1232-kaifeng-siege
+    type: siege
+    title: "蒙古軍圍住開封"
+    start: "1232-03"
+    end: "1233-03"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["速不臺"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏守緒"]}
+    winner: cn.mongol
+    kid: "蒙古軍包圍開封，城內缺糧，還遇到疾病。金哀宗離開後，守城官員最終交出城池。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.sanfengshan, cn.yingchang-song, cn.kaifeng-song]}
+    sources: ["金史·卷17", "元史·卷2", "元史·卷121"]
+    status: draft
+
+  - id: cn.1232-goryeo-ganghwa
+    type: migration
+    title: "高麗朝廷移到江華島"
+    start: "1232-06"
+    place: cn.ganghwa
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["崔瑀", "高宗"]}
+    kid: "高麗朝廷從開京渡水到江華島，希望靠水道保護自己。半島上仍有人守城和作戰。"
+    routes:
+      - {polity: cn.goryeo, kind: naval, path: [cn.gaegyeong, [126.48,37.85], cn.ganghwa]}
+    sources: ["高麗史·高宗世家", "元史·卷208"]
+    status: draft
+
+  - id: cn.1233-kaifeng-falls
+    type: surrender
+    title: "開封交到蒙古手中"
+    start: "1233-03"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["速不臺"]}
+      - {polity: cn.jurchen-jin, leaders: ["崔立"]}
+    kid: "金哀宗離開開封後，留守將領交出城池。金的朝廷接著在蔡州繼續抵抗。"
+    sources: ["金史·卷17", "元史·卷2"]
+    status: draft
+
+  - id: cn.1233-jin-caizhou
+    type: migration
+    title: "金哀宗退到蔡州"
+    start: "1233-06"
+    place: cn.xuanhu
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏守緒"]}
+    kid: "開封失守後，金哀宗經過歸德府，再到蔡州。這裡成了金朝最後的據點。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: migration, path: [cn.kaifeng-song, cn.suiyang, cn.chenzhou-song, cn.xuanhu]}
+    sources: ["金史·卷18"]
+    status: draft
+
+  - id: cn.1233-east-xia-ends
+    type: siege
+    title: "蒙古軍攻滅東夏"
+    start: "1233-08"
+    place: cn.supin-jin
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["貴由"]}
+      - {polity: cn.east-xia, leaders: ["蒲鮮萬奴"]}
+    winner: cn.mongol
+    kid: "蒙古軍向東北進兵，抓住蒲鮮萬奴。東夏掌管的城池改由蒙古控制。"
+    detail: "《元史·太宗紀》繫癸巳年。八月出師，首領被俘時間按戰役始末處理。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.huining-jin, cn.wuguocheng, [129.51,44.58], cn.supin-jin]}
+    sources: ["元史·卷2"]
+    status: draft
+
+  - id: cn.1233-caizhou
+    type: siege
+    title: "宋與蒙古聯軍攻破蔡州，金亡"
+    start: "1233-10"
+    end: "1234-01"
+    place: cn.xuanhu
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["塔察兒"], team: 1}
+      - {polity: cn.song, leaders: ["孟珙", "江海"], team: 1}
+      - {polity: cn.jurchen-jin, leaders: ["完顏守緒", "完顏承麟"]}
+    winner: cn.mongol
+    kid: "宋和蒙古軍一同包圍蔡州。城破後，金的朝廷結束，宋與蒙古成了直接相鄰的對手。"
+    detail: "事件從圍城播到正月破城。金末帝在城破當日接位。聯軍以同一陣營顯示。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xiangyang, cn.tangzhou-song, cn.xuanhu]}
+      - {polity: cn.mongol, kind: march, path: [cn.kaifeng-song, cn.chenzhou-song, cn.xuanhu]}
+    sources: ["宋史·卷41", "宋史·卷412", "金史·卷18", "元史·卷2"]
+    status: draft
+
+  - id: cn.1234-duanping
+    type: battle
+    title: "宋軍端平入洛，隨後撤出"
+    start: "1234-06"
+    end: "1234-08"
+    place: cn.dongdu
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["趙葵", "全子才"]}
+      - {polity: cn.mongol, leaders: ["塔察兒"]}
+    winner: cn.mongol
+    kid: "金亡後，宋軍向開封和洛陽前進。糧食沒有跟上，又遇到蒙古軍反擊，最後退回南方。"
+    detail: "宋在三京的駐守短暫，洛陽按端平元年七月入城、八月各軍退還處理。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.shouchun, cn.shunchang-huai, cn.chenzhou-song, cn.kaifeng-song, cn.dongdu]}
+      - {polity: cn.mongol, kind: march, path: [cn.heyang-ford, [112.55,34.77], cn.dongdu]}
+    sources: ["宋史·卷41", "元史·卷2", "宋史·趙葵傳"]
+    status: draft

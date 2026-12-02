@@ -1,0 +1,951 @@
+events:
+  - id: cn.1127-gao-zong
+    type: founding
+    title: "趙構在應天府即位"
+    start: "1127-05"
+    place: cn.suiyang
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "金兵帶走了兩位宋朝皇帝。趙構在應天府接任，把散在各地的宋軍和官員重新組織起來。這是南宋的開始。"
+    detail: "五月朔即位。這裡的南京應天府在今河南商丘。"
+    sources: ["宋史·卷24"]
+    status: draft
+
+  - id: cn.1127-li-gang
+    type: politics
+    title: "李綱向朝廷提出十項建議"
+    start: "1127-06"
+    place: cn.suiyang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["李綱"]}
+    kid: "李綱說，朝廷應修城、整頓軍隊，還要想辦法守住北方。他把要做的事分成十項。"
+    sources: ["宋史·卷24"]
+    status: draft
+
+  - id: cn.1127-zong-ze
+    type: politics
+    title: "宗澤接掌開封防務"
+    start: "1127-06"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["宗澤"]}
+    kid: "宗澤到開封收攏士兵、修補城防，並和黃河以北抵抗金軍的隊伍聯絡。"
+    sources: ["宋史·卷24", "宋史·卷360"]
+    status: draft
+
+  - id: cn.1127-wang-yan
+    type: battle
+    title: "王彥渡黃河收復新鄉"
+    start: "1127-09"
+    place: cn.xinxiang-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["王彥", "岳飛"]}
+      - {polity: cn.jurchen-jin}
+    winner: cn.song
+    kid: "王彥帶兵過河，曾收復新鄉。金軍反攻後，他轉入太行山繼續抵抗。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.huazhou-henan, cn.liyang-ford, cn.xinxiang-song]}
+    sources: ["宋史·卷24", "宋史·卷368"]
+    status: draft
+
+  - id: cn.1127-court-yangzhou
+    type: migration
+    title: "宋廷移到揚州"
+    start: "1127-10"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "開封附近仍有戰事。趙構從應天府南下，沿運河到揚州處理朝政。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.suiyang, cn.sizhou-huai, cn.chuzhou-huai, cn.guangling-city]}
+    sources: ["宋史·卷24"]
+    status: draft
+
+  - id: cn.1128-zong-ze-dies
+    type: death
+    title: "守開封的宗澤病逝"
+    start: "1128-07"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["宗澤"]}
+    kid: "宗澤希望宋廷回開封，生前多次上書。病逝後，朝廷讓杜充接任。"
+    sources: ["宋史·卷25", "宋史·卷360"]
+    status: draft
+
+  - id: cn.1128-daming
+    type: siege
+    title: "金軍攻下大名府"
+    start: "1128-11"
+    place: cn.weizhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗翰"]}
+      - {polity: cn.song, leaders: ["杜充"]}
+    winner: cn.jurchen-jin
+    kid: "宋將杜充從大名府撤出。金軍占據這座城後，更容易從河北向南進軍。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.zhending, cn.weizhou-tang]}
+    sources: ["宋史·卷25", "金史·卷3"]
+    status: draft
+
+  - id: cn.1128-yellow-river-breach
+    type: story
+    title: "黃河決堤後改向淮河流域"
+    start: "1128-11"
+    place: cn.huazhou-henan
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["杜充"]}
+    kid: "守開封的杜充想拖慢金軍，命人挖開黃河的堤。河水往東南流，淮河流域後來多次受水患。"
+    detail: "李心傳記杜充決河入清河。初次分流與後來河道逐步變遷分開理解。底圖沿用現代水系。"
+    sources: ["建炎以來繫年要錄·卷18"]
+    status: draft
+
+  - id: cn.1129-flight-from-yangzhou
+    type: migration
+    title: "金軍逼近揚州，宋廷渡江"
+    start: "1129-02"
+    place: cn.jingkou
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗翰"]}
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "金軍趕到揚州附近。趙構急忙從瓜洲渡江，到鎮江後再往南。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.guangling-city, cn.guazhou-ford, cn.jingkou]}
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.chuzhou-huai, cn.guangling-city]}
+    sources: ["宋史·卷25"]
+    status: draft
+
+  - id: cn.1129-miao-liu
+    type: politics
+    title: "苗傅、劉正彥逼高宗退位"
+    start: "1129-03"
+    end: "1129-04"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["苗傅", "劉正彥", "趙構"]}
+    kid: "兩位將領在杭州逼趙構退位，讓他年幼的兒子接任。其他宋將趕來後，趙構於四月復位。"
+    detail: "幼主趙旉即位後改元明受，四月復建炎。短暫改元列入主軸。"
+    sources: ["宋史·卷25"]
+    status: draft
+
+  - id: cn.1129-qinzhou
+    type: battle
+    title: "金兵向秦州推進"
+    start: "1129-04"
+    place: cn.shanggui
+    importance: 3
+    sides:
+      - {polity: cn.jurchen-jin}
+      - {polity: cn.song, leaders: ["曲端"]}
+    kid: "金兵從關中向西進入秦州一帶。宋軍退到更靠近秦嶺的地方繼續守備。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.fengxiang-city, cn.shanggui]}
+    sources: ["宋史·卷25"]
+    status: draft
+
+  - id: cn.1129-zhang-jun-west
+    type: politics
+    title: "張浚部署川陝防務"
+    start: "1129-07"
+    place: cn.xingyuan-song
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["張浚"]}
+    kid: "四川的東北面有山路通往關中。宋廷派張浚到西邊，把各支守軍交給他調度。"
+    sources: ["宋史·卷25", "宋史·卷361"]
+    status: draft
+
+  - id: cn.1129-jin-south
+    type: battle
+    title: "金軍渡江追擊宋廷"
+    start: "1129-10"
+    end: "1130-03"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+      - {polity: cn.song, leaders: ["杜充", "趙構"]}
+    winner: cn.jurchen-jin
+    kid: "金軍過了長江，先到建康，再向浙東追趕。趙構一路退到海上，金軍沒有追上他。"
+    detail: "宋廷史書以「搜山檢海」形容追擊。路線分別示意金軍主攻方向及宋廷入海。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.liyang, cn.majia-ford, cn.xuanwu-lake-jinling, cn.linan-song, cn.yuezhou-kuaiji, cn.mingzhou-song]}
+      - {polity: cn.song, kind: naval, path: [cn.yuezhou-kuaiji, cn.mingzhou-song, [122.15,29.85], cn.zhoushan]}
+    sources: ["宋史·卷25", "宋史·卷26", "金史·卷77"]
+    status: draft
+
+  - id: cn.1129-yuanzhou-empress
+    type: migration
+    title: "宋太后沿贛江向南避兵"
+    start: "1129-12"
+    place: cn.qianzhou-gan
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["孟太后"]}
+    kid: "金兵進入江西時，孟太后從洪州沿水道到吉州，再往虔州避兵。"
+    routes:
+      - {polity: cn.song, kind: migration, path: [cn.nanchang, cn.jizhou-jiang, cn.qianzhou-gan]}
+    sources: ["宋史·卷25"]
+    status: draft
+
+  - id: cn.1130-mingzhou
+    type: battle
+    title: "張俊在明州迎戰金軍"
+    start: "1130-01"
+    place: cn.mingzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["張俊"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    kid: "宋將張俊在明州迎戰。打過幾回後，宋軍撤出城去，金軍追到海邊。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.yuezhou-kuaiji, cn.mingzhou-song]}
+    sources: ["宋史·卷26", "宋史·卷369"]
+    status: draft
+
+  - id: cn.1130-zhong-xiang
+    type: politics
+    title: "鍾相在洞庭湖西起事"
+    start: "1130-02"
+    place: cn.dingzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["鍾相", "孔彥舟"]}
+    kid: "戰亂讓很多人過得很辛苦。鍾相在鼎州起事，有人跟隨他，後來楊么繼續在湖區活動。"
+    detail: "活動範圍多變。以洞庭湖西代表地點顯示，不把整州視作長期易手。"
+    sources: ["宋史·卷26"]
+    status: draft
+
+  - id: cn.1130-huangtiandang
+    type: battle
+    title: "韓世忠在長江攔金軍"
+    start: "1130-03"
+    end: "1130-04"
+    place: cn.huangtiandang
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["韓世忠", "梁氏"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    kid: "韓世忠帶船隊堵住金軍回北方的路。史書說，他的妻子梁氏也在軍中擊鼓。兩軍交鋒多次，金軍最後渡回北岸。"
+    detail: "《宋史·韓世忠傳》記梁氏執桴鼓。通稱梁紅玉；本紀與本傳對戰事有不同敘述。用三月至四月呈現，不判全段唯一勝方。"
+    routes:
+      - {polity: cn.song, kind: naval, path: [cn.jingkou, cn.guazhou-ford, [119.23,32.25], cn.huangtiandang]}
+      - {polity: cn.jurchen-jin, kind: retreat, path: [cn.huangtiandang, [118.86,32.22], cn.liuhe-song]}
+    sources: ["宋史·卷26", "宋史·卷364", "金史·卷77"]
+    status: draft
+
+  - id: cn.1130-jiankang-recovered
+    type: battle
+    title: "岳飛進入建康"
+    start: "1130-05"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "金軍北撤時，岳飛在建康附近出兵。宋軍回到城內，長江南岸重新由宋軍駐守。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.niutoushan, cn.xuanwu-lake-jinling]}
+      - {polity: cn.jurchen-jin, kind: retreat, path: [cn.xuanwu-lake-jinling, cn.majia-ford, cn.liyang]}
+    sources: ["宋史·卷26", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1130-qi-founded
+    type: founding
+    title: "金立劉豫為齊帝"
+    start: "1130-09"
+    place: cn.weizhou-tang
+    importance: 1
+    sides:
+      - {polity: cn.wei-qi, leaders: ["劉豫"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏晟"]}
+    kid: "金把一部分已占據的地方交給劉豫，讓他建立齊國。齊協助金和南宋作戰，後來的人也叫它「偽齊」。"
+    detail: "先以大名府為都，後徙汴京。實控包括黃河以南與山東若干地區，大名作受立及早期首都據點。"
+    sources: ["宋史·卷26", "金史·卷3", "金史·卷77"]
+    status: draft
+
+  - id: cn.1130-fuping
+    type: battle
+    title: "宋金在富平交戰"
+    start: "1130-09"
+    place: cn.fuping-shaanxi
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏婁室", "完顏宗弼"]}
+      - {polity: cn.song, leaders: ["張浚"]}
+    winner: cn.jurchen-jin
+    kid: "張浚集結西北宋軍出戰。金軍打贏後，宋軍退向秦嶺，關中多處落入金軍手中。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.tongguan, cn.zheng-huazhou, cn.fuping-shaanxi]}
+      - {polity: cn.song, kind: march, path: [cn.fengxiang-city, cn.daxing, cn.fuping-shaanxi]}
+    sources: ["宋史·卷26", "金史·卷77"]
+    status: draft
+
+  - id: cn.1130-chuzhou-siege
+    type: siege
+    title: "金軍攻下楚州"
+    start: "1130-09"
+    place: cn.chuzhou-huai
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏昌"]}
+      - {polity: cn.song, leaders: ["趙立"]}
+    winner: cn.jurchen-jin
+    kid: "趙立守楚州多月，等不到足夠援軍。金軍攻下這座淮河邊的城，揚州北方的壓力更大了。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.sizhou-huai, [118.82,33.64], cn.chuzhou-huai]}
+    sources: ["宋史·卷26", "宋史·卷448"]
+    status: draft
+
+  - id: cn.1130-qin-hui-returns
+    type: politics
+    title: "秦檜從金軍中回到宋地"
+    start: "1130-10"
+    place: cn.ding-si-water-fort
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["秦檜"]}
+    kid: "秦檜被帶往北方後，從金軍營中回到南方。他後來成為大臣，長期主張跟金議和。"
+    sources: ["宋史·卷26", "宋史·卷473"]
+    status: draft
+
+  - id: cn.1131-heshangyuan-first
+    type: battle
+    title: "吳玠在和尚原第一次擋住金兵"
+    start: "1131-05"
+    place: cn.heshangyuan
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["吳玠"]}
+      - {polity: cn.jurchen-jin}
+    winner: cn.song
+    kid: "吳玠守著大散關南邊的和尚原。金軍到了山路上，遇到宋軍阻擊，只好退走。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.fengxiang-city, cn.dasan-pass, cn.heshangyuan]}
+    sources: ["宋史·卷26", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1131-heshangyuan
+    type: battle
+    title: "吳玠兄弟守住和尚原"
+    start: "1131-10"
+    place: cn.heshangyuan
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳玠", "吳璘"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "金軍再攻和尚原，吳玠和弟弟吳璘守住山地，阻止金軍沿山道進入漢中。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.fengxiang-city, cn.dasan-pass, cn.heshangyuan]}
+    sources: ["宋史·卷26", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1131-guanzi
+    type: politics
+    title: "朝廷用關子籌辦軍糧"
+    start: "1131-10"
+    place: cn.yuezhou-kuaiji
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "朝廷發出可以用來領錢或交納的憑據，叫作關子，想用這個辦法籌集軍隊需要的糧食。"
+    sources: ["宋史·卷26", "宋史·卷181"]
+    status: draft
+
+  - id: cn.1132-court-linan
+    type: migration
+    title: "高宗從越州再到臨安"
+    start: "1132-01"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "戰事稍緩，趙構從紹興府回到臨安。臨安從此更常成為南宋處理朝政的地方。"
+    routes:
+      - {polity: cn.song, kind: migration, path: [cn.yuezhou-kuaiji, cn.qiantang-ford, cn.linan-song]}
+    sources: ["宋史·卷27"]
+    status: draft
+
+  - id: cn.1132-qi-bian
+    type: migration
+    title: "劉豫移都開封"
+    start: "1132-04"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.wei-qi, leaders: ["劉豫"]}
+    kid: "劉豫把朝廷移到開封。開封原是北宋都城，此時由齊掌管。"
+    routes:
+      - {polity: cn.wei-qi, kind: migration, path: [cn.weizhou-tang, cn.huazhou-henan, cn.kaifeng-song]}
+    sources: ["金史·卷77", "宋史·卷475"]
+    status: draft
+
+  - id: cn.1132-cao-cheng
+    type: politics
+    title: "岳飛奉命處理曹成軍"
+    start: "1132-04"
+    place: cn.daozhou
+    importance: 3
+    sides:
+      - {polity: cn.song, leaders: ["曹成", "岳飛"]}
+    kid: "曹成的部隊在湖南、廣西之間活動。宋廷派岳飛前往，道州附近的戰事逐漸平息。"
+    sources: ["宋史·卷27", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1133-raofeng
+    type: battle
+    title: "金兵一度突破饒風關"
+    start: "1133-02"
+    place: cn.raofeng-pass
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏撒離喝"]}
+      - {polity: cn.song, leaders: ["吳玠"]}
+    winner: cn.jurchen-jin
+    kid: "金軍從商州方向深入，越過饒風關進到漢中。山路難走，金軍後來退出，宋軍重新駐守。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.shangzhou-song, cn.jinzhou-han, cn.raofeng-pass, cn.xingyuan-song]}
+    sources: ["宋史·卷27", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1134-xianrenguan
+    type: battle
+    title: "吳玠、吳璘守住仙人關"
+    start: "1134-02"
+    place: cn.xianren-pass
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳玠", "吳璘"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "金軍再次走秦嶺南麓攻宋。吳玠兄弟在仙人關攔住進軍，保住往四川的山路。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.fengzhou-song, [106.13,33.81], cn.xianren-pass]}
+    sources: ["宋史·卷27", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1134-recover-xiangyang
+    type: battle
+    title: "岳飛收復襄陽等六處"
+    start: "1134-05"
+    end: "1134-08"
+    place: cn.xiangyang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛"]}
+      - {polity: cn.wei-qi, leaders: ["李成"]}
+    winner: cn.song
+    kid: "宋軍沿漢水向北，拿回襄陽、郢州等地方。襄陽守在漢水邊，能保護通往長江的水路。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.ezhou-song, [113.17,30.65], cn.yingzhou-jing, cn.xiangyang, cn.rang]}
+    sources: ["宋史·卷27", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1134-qi-jin-huai
+    type: battle
+    title: "宋軍在淮東抵擋金、齊聯軍"
+    start: "1134-10"
+    place: cn.guangling-city
+    importance: 2
+    sides:
+      - {polity: cn.wei-qi, leaders: ["劉麟"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+      - {polity: cn.song, leaders: ["韓世忠"]}
+    kid: "金與齊一同從淮河一帶南下。韓世忠在揚州西北截擊，聯軍未能長久留在淮南。"
+    routes:
+      - {polity: cn.wei-qi, kind: march, path: [cn.chuzhou-huai, cn.dayi-yangzhou, cn.guangling-city]}
+      - {polity: cn.song, kind: march, path: [cn.guangling-city, cn.dayi-yangzhou]}
+    sources: ["宋史·卷27", "宋史·卷364"]
+    status: draft
+
+  - id: cn.1135-hui-zong-dies
+    type: death
+    title: "宋徽宗在北方去世"
+    start: "1135-05"
+    place: cn.wuguocheng
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙佶"]}
+      - {polity: cn.jurchen-jin}
+    kid: "徽宗被帶到北方多年，最後在五國城去世。南宋朝廷一開始還不知道消息。"
+    sources: ["宋史·卷28", "宋史·卷22"]
+    status: draft
+
+  - id: cn.1135-yang-yao
+    type: politics
+    title: "洞庭湖一帶的起事平息"
+    start: "1135-06"
+    place: cn.dongting-lake
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛", "楊么"]}
+    kid: "楊么和跟隨他的人以洞庭湖為據點。岳飛領軍到湖區，有人投降，起事隨後結束。"
+    sources: ["宋史·卷28", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1136-yue-west
+    type: battle
+    title: "岳飛的軍隊向商州推進"
+    start: "1136-07"
+    place: cn.shangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛"]}
+      - {polity: cn.wei-qi}
+    winner: cn.song
+    kid: "岳飛派王貴等將領從襄陽向西北出兵，一度拿下商州一帶，威脅關中的東南道路。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xiangyang, cn.rang, cn.wuguan, cn.shangzhou-song]}
+    sources: ["宋史·卷28", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1136-outang
+    type: battle
+    title: "宋軍在藕塘擋下齊軍"
+    start: "1136-09"
+    end: "1136-11"
+    place: cn.outang
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["楊沂中", "張俊"]}
+      - {polity: cn.wei-qi, leaders: ["劉猊", "劉麟"]}
+    winner: cn.song
+    kid: "劉豫的軍隊分路南下。楊沂中等在藕塘迎戰，使齊軍退回北方。"
+    routes:
+      - {polity: cn.wei-qi, kind: march, path: [cn.zhongli, cn.outang]}
+      - {polity: cn.song, kind: march, path: [cn.chuzhou-huai, cn.guangling-city, cn.outang]}
+    sources: ["宋史·卷28", "宋史·卷367"]
+    status: draft
+
+  - id: cn.1137-qi-abolished
+    type: surrender
+    title: "金廢除劉豫的齊國"
+    start: "1137-11"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏昌"]}
+      - {polity: cn.wei-qi, leaders: ["劉豫"]}
+    kid: "金撤掉劉豫的皇帝身分，把齊的城池交回金軍和官員管理。開封再次由金直接掌管。"
+    sources: ["宋史·卷28", "金史·卷4", "金史·卷77"]
+    status: draft
+
+  - id: cn.1138-linan-capital
+    type: politics
+    title: "宋廷長期駐在臨安"
+    start: "1138-02"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙構"]}
+    kid: "趙構從建康回到臨安。此後朝廷多數時候在這裡處理政務，臨安成了南宋的首都。"
+    detail: "宋廷常稱臨安為「行在」。"
+    sources: ["宋史·卷29"]
+    status: draft
+
+  - id: cn.1138-qin-hui-chancellor
+    type: politics
+    title: "秦檜再任宰相"
+    start: "1138-03"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["秦檜"]}
+    kid: "秦檜再做宰相。他主張和金談判，朝廷接著派人往返兩國商量。"
+    sources: ["宋史·卷29", "宋史·卷473"]
+    status: draft
+
+  - id: cn.1138-return-treaty
+    type: alliance
+    title: "金提出交還河南、陝西部分地方"
+    start: "1138-12"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["王倫", "趙構"]}
+      - {polity: cn.jurchen-jin, leaders: ["張通古", "蕭哲"]}
+    kid: "金使到臨安談和，答應歸還河南和陝西的一些州城。宋開始派人接管，但這場和平維持得不久。"
+    sources: ["宋史·卷29", "金史·卷4"]
+    status: draft
+
+  - id: cn.1139-take-over-henan
+    type: politics
+    title: "宋廷派官接收故地"
+    start: "1139-01"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["王倫"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏昌"]}
+    kid: "開封和洛陽等地暫時由宋接管。金國大臣對交還土地有分歧，形勢很快又變了。"
+    detail: "郡格按接收區域估畫。陝西接收與再失的地點、日期並不完全同步。"
+    sources: ["宋史·卷29", "金史·卷4"]
+    status: draft
+
+  - id: cn.1139-wu-jie-dies
+    type: death
+    title: "守四川山口的吳玠病逝"
+    start: "1139-06"
+    place: cn.xianren-pass
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳玠"]}
+    kid: "吳玠多年守在四川北面的山路。病逝後，他弟弟吳璘和其他將領繼續守這一帶。"
+    sources: ["宋史·卷29", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1140-jin-breaks-peace
+    type: battle
+    title: "金再次占領開封等地"
+    start: "1140-05"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+      - {polity: cn.song, leaders: ["孟庾"]}
+    winner: cn.jurchen-jin
+    kid: "金軍打破前一次約定，再次占領開封，另一支軍隊也從西面攻入陝西。宋軍在河南和陝西同時作戰。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.weizhou-tang, cn.huazhou-henan, cn.kaifeng-song]}
+    sources: ["宋史·卷29", "金史·卷4", "金史·卷77"]
+    status: draft
+
+  - id: cn.1140-shunchang
+    type: battle
+    title: "劉錡守住順昌"
+    start: "1140-05"
+    end: "1140-06"
+    place: cn.shunchang-huai
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["劉錡"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "金軍圍了順昌。劉錡和守軍守住城池，金軍後來退走。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.kaifeng-song, cn.chenzhou-song, cn.shunchang-huai]}
+    sources: ["宋史·卷29", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1140-yancheng
+    type: battle
+    title: "岳飛在郾城迎戰金軍"
+    start: "1140-07"
+    place: cn.yancheng-song
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["岳飛", "岳雲"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "岳飛的部隊打到郾城，迎戰來攻的金軍。宋軍這一仗打贏了，後來奉朝廷的命令南撤。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xuanhu, cn.xiaoshang-ford, cn.yancheng-song]}
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.yingchang-song, cn.yancheng-song]}
+    sources: ["宋史·卷29", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1140-yingchang
+    type: battle
+    title: "王貴等守住潁昌"
+    start: "1140-07"
+    place: cn.yingchang-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["王貴", "岳雲"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "郾城交戰後，金軍又攻潁昌。岳飛派王貴等迎戰，宋軍暫時守住這座城。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.kaifeng-song, cn.yingchang-song]}
+      - {polity: cn.song, kind: march, path: [cn.yancheng-song, cn.yingchang-song]}
+    sources: ["宋史·卷29", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1140-recall-yue
+    type: politics
+    title: "岳飛奉命撤軍"
+    start: "1140-07"
+    place: cn.yancheng-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛", "趙構"]}
+    kid: "朝廷多次催岳飛撤回。宋軍離開後，先前收回的潁昌、蔡州、鄭州等地又被金占據。"
+    detail: "不採傳說中催軍的金牌數目。"
+    sources: ["宋史·卷29", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1141-zhegao
+    type: battle
+    title: "宋軍在柘皋迎戰"
+    start: "1141-02"
+    end: "1141-03"
+    place: cn.zhegao
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["劉錡", "張俊", "楊沂中"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏宗弼"]}
+    winner: cn.song
+    kid: "金軍又到淮南。宋將劉錡等在柘皋合力迎戰，守住了合肥以東的一帶。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.shouchun, cn.hefei, cn.zhegao]}
+      - {polity: cn.song, kind: march, path: [cn.liyang, cn.zhegao]}
+    sources: ["宋史·卷29", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1141-wulin-qinzhou
+    type: battle
+    title: "吳璘在秦州附近取勝"
+    start: "1141-09"
+    place: cn.shanggui
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["吳璘"]}
+      - {polity: cn.jurchen-jin}
+    winner: cn.song
+    kid: "西邊的宋軍仍在作戰。吳璘打退金軍，暫時控制秦州一帶，和議後才按新邊界退出。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.xianren-pass, cn.tianshui-army, cn.shanggui]}
+    sources: ["宋史·卷29", "宋史·卷366"]
+    status: draft
+
+  - id: cn.1141-yue-fei-prison
+    type: politics
+    title: "岳飛被關進大理寺"
+    start: "1141-10"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["岳飛", "何鑄", "万俟卨"]}
+    kid: "朝廷把岳飛和一些部屬交給大理寺審理。最先主持審問的是何鑄，後來又換了人。"
+    sources: ["宋史·卷29", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1141-shaoxing-peace
+    type: alliance
+    title: "紹興和議畫下宋金邊界"
+    start: "1141-11"
+    place: cn.linan-song
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["趙構", "秦檜"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏亶"]}
+    kid: "宋和金訂了停戰約定。東邊大致以淮河為界，西邊到大散關一帶。宋每年還要交給金銀兩和絹。"
+    detail: "十一月議定盟誓。翌年交割，西段分畫與唐、鄧移交另列。"
+    sources: ["宋史·卷29", "金史·卷4"]
+    status: draft
+
+  - id: cn.1141-yue-fei-executed
+    type: death
+    title: "岳飛在臨安遇害"
+    start: "1141-12"
+    place: cn.linan-song
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["岳飛", "岳雲", "張憲", "秦檜"]}
+    kid: "朝廷下令處死岳飛，岳雲和張憲也遇害。後來宋孝宗讓岳飛的家人回來，恢復他的官銜。"
+    detail: "《宋史·高宗紀》載紹興十一年十二月癸巳賜死，按西曆落在 1142 年一月。岳飛傳載何鑄查問未得實據、改由万俟卨鞫治。故事不採刑場傳說。"
+    sources: ["宋史·卷29", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1142-border-handover
+    type: politics
+    title: "宋金依約交割邊地"
+    start: "1142-03"
+    place: cn.dasan-pass
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["鄭剛中"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏亶"]}
+    kid: "停戰談妥後，雙方派人確認邊界。唐州、鄧州等地交給金，宋在較南的山口繼續守備。"
+    detail: "此列取金冊封與落實盟約的代表月份。各地移交並非同一天。"
+    sources: ["宋史·卷30", "金史·卷4"]
+    status: draft
+
+  - id: cn.1142-wei-empress-returns
+    type: migration
+    title: "韋太后回到南宋"
+    start: "1142-08"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["韋太后", "趙構"]}
+      - {polity: cn.jurchen-jin}
+    kid: "和議之後，高宗的母親韋太后回到臨安。她離開宋地已經多年。"
+    sources: ["宋史·卷30"]
+    status: draft
+
+  - id: cn.1149-hailing-coup
+    type: succession
+    title: "完顏亮奪取金的皇位"
+    start: "1149-12"
+    place: cn.huining-jin
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏亮", "完顏亶"]}
+    kid: "完顏亮發動宮廷政變，成了金的新皇帝。那時金的都城還在上京。"
+    sources: ["金史·卷5"]
+    status: draft
+
+  - id: cn.1153-jin-capital-zhongdu
+    type: migration
+    title: "金把都城遷到中都"
+    start: "1153-03"
+    place: cn.zhongdu-jin
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏亮"]}
+    kid: "完顏亮將金朝都城搬到燕京，改名中都。中都在今天北京西南一帶。"
+    detail: "本紀三月車駕至燕京，改中都。"
+    sources: ["金史·卷5", "金史·卷24"]
+    status: draft
+
+  - id: cn.1155-qin-hui-dies
+    type: death
+    title: "宰相秦檜病逝"
+    start: "1155-10"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["秦檜", "趙構"]}
+    kid: "秦檜長期主持南宋政務。病逝前，朝廷讓他離開宰相職位。"
+    sources: ["宋史·卷31", "宋史·卷473"]
+    status: draft
+
+  - id: cn.1156-qin-zong-dies
+    type: death
+    title: "宋欽宗在北方去世"
+    start: "1156-06"
+    place: cn.wuguocheng
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙桓"]}
+      - {polity: cn.jurchen-jin}
+    kid: "欽宗被帶往北方後，一直未回宋地。他去世的消息後來才傳到臨安。"
+    detail: "《宋史·欽宗紀》作紹興二十六年六月。"
+    sources: ["宋史·卷23", "宋史·卷32"]
+    status: draft
+
+  - id: cn.1161-hailing-south
+    type: battle
+    title: "完顏亮出兵南下"
+    start: "1161-09"
+    end: "1161-10"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏亮"]}
+      - {polity: cn.song, leaders: ["劉錡"]}
+    kid: "完顏亮率兵離開北方，從淮河往長江推進。宋軍守住沿江城池和渡口，準備迎戰。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.kaifeng-song, cn.shunchang-huai, cn.shouchun, cn.hefei, cn.caishiji]}
+    sources: ["宋史·卷32", "金史·卷5"]
+    status: draft
+
+  - id: cn.1161-shizong
+    type: succession
+    title: "完顏雍在遼陽即位"
+    start: "1161-10"
+    place: cn.liaoyang-jin
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏雍", "完顏亮"]}
+    kid: "完顏亮正帶兵向南，留在遼陽的完顏雍另立朝廷。金軍內部對繼續打仗的意見分裂了。"
+    sources: ["宋史·卷32", "金史·卷6"]
+    status: draft
+
+  - id: cn.1161-caishi
+    type: battle
+    title: "虞允文在采石守住長江"
+    start: "1161-11"
+    place: cn.caishiji
+    importance: 1
+    sides:
+      - {polity: cn.song, leaders: ["虞允文"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏亮"]}
+    winner: cn.song
+    kid: "金軍想從采石附近渡江。虞允文趕到前線，宋軍用船阻止金軍上岸，守住了渡口。"
+    detail: "十一月宋金兩軍在采石附近隔江交戰。北岸渡江點取西采石、和州長江沿線代表點。"
+    routes:
+      - {polity: cn.jurchen-jin, kind: naval, path: [[118.37,31.68], cn.caishiji]}
+      - {polity: cn.song, kind: naval, path: [[118.43,31.60], cn.caishiji, [118.46,31.75]]}
+    sources: ["宋史·卷32", "宋史·卷383", "金史·卷5"]
+    status: draft
+
+  - id: cn.1161-hailing-killed
+    type: death
+    title: "完顏亮遇害，金軍北撤"
+    start: "1161-11"
+    place: cn.guazhou-ford
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["完顏亮"]}
+      - {polity: cn.song}
+    kid: "采石打不過去後，完顏亮移兵到揚州附近。他被部下殺死，南下的金軍開始撤退。"
+    sources: ["宋史·卷32", "金史·卷5"]
+    status: draft
+
+  - id: cn.1162-xiaozong
+    type: succession
+    title: "高宗讓位給孝宗"
+    start: "1162-06"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙構", "趙昚"]}
+    kid: "趙構把皇位交給趙昚，自己成了太上皇。新皇帝就是宋孝宗。"
+    sources: ["宋史·卷33"]
+    status: draft
+
+  - id: cn.1162-yue-fei-restored
+    type: politics
+    title: "孝宗恢復岳飛的官銜"
+    start: "1162-07"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昚", "岳飛"]}
+    kid: "孝宗下令恢復岳飛的官銜，讓岳家人回到南方，還安排重新安葬岳飛。"
+    sources: ["宋史·卷33", "宋史·卷365"]
+    status: draft
+
+  - id: cn.1163-fuli
+    type: battle
+    title: "宋軍在符離失利"
+    start: "1163-05"
+    place: cn.fuli
+    importance: 2
+    sides:
+      - {polity: cn.jurchen-jin, leaders: ["紇石烈志寧"]}
+      - {polity: cn.song, leaders: ["張浚", "李顯忠", "邵宏淵"]}
+    winner: cn.jurchen-jin
+    kid: "孝宗派軍向北。宋軍一度拿下宿州，後來在符離附近被金軍打退。"
+    routes:
+      - {polity: cn.song, kind: march, path: [cn.zhongli, cn.lingbi-song, cn.fuli]}
+      - {polity: cn.jurchen-jin, kind: march, path: [cn.pengcheng, cn.fuli]}
+    sources: ["宋史·卷33", "宋史·卷361", "金史·卷6"]
+    status: draft
+
+  - id: cn.1164-longxing-peace
+    type: alliance
+    title: "宋金再議和"
+    start: "1164-12"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.song, leaders: ["趙昚"]}
+      - {polity: cn.jurchen-jin, leaders: ["完顏雍"]}
+    kid: "符離失利後，宋和金又談成和約。兩軍大致回到原先的邊界，宋每年送去的銀絹也比從前少。"
+    detail: "隆興二年年末議成，乾道初使節往返落實。由君臣名分改為叔姪，歲幣減為銀、絹各二十萬。"
+    sources: ["宋史·卷33", "金史·卷6"]
+    status: draft
