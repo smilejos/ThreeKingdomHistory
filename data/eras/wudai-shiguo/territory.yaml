@@ -1,0 +1,1681 @@
+# 起點依唐末的實際控制回推。州治與選樣屬縣使用 wudai943。
+status: draft
+changes:
+  # 907 年四月，唐梁交接
+  - {t: "907-04", unit: wudai943.kaifeng, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.song, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.bo, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.chen, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ying-he, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.cai, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xu-henan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ru, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.zheng, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.hua-he, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.pu, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.cao, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.shan-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xu, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.su-huai, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ji-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.luoyang, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.shan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.guo, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.heyang, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.huai, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jingzhao, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.hua-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.tong, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.yao, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.qian-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.shang, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.fengxiang, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.bin, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.long, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.jing, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.yuan, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.wei-guan, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.wei-ping, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.yi-guan, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.qing, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.ning-guan, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.fu-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.fang-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.dan-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.yan-guan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.wei-north, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.xing-zhi, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.qin, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.cheng, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.jie, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.feng, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.wen-shu, owner: cn.li-maozhen}
+  - {t: "907-04", unit: wudai943.taiyuan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.fen, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.shi, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.lan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.xin-hedong, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.dai, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.lu, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.ze, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.qin-hedong, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.liao, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.jin, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jiang-he, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jie-hedong, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ci, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xi-hedong, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.hezhong, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.fu-hetao, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.lin-hetao, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.sheng-hetao, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.wei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.bo-hebei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xiang-hebei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.wei-hebei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.chan, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.bei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xing, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ming, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ci-hebei, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.heng, owner: cn.chengde}
+  - {t: "907-04", unit: wudai943.ji-hebei, owner: cn.chengde}
+  - {t: "907-04", unit: wudai943.shen, owner: cn.chengde}
+  - {t: "907-04", unit: wudai943.zhao, owner: cn.chengde}
+  - {t: "907-04", unit: wudai943.ding, owner: cn.yiwu}
+  - {t: "907-04", unit: wudai943.yi-hebei, owner: cn.yiwu}
+  - {t: "907-04", unit: wudai943.cang, owner: cn.liu-shouwen}
+  - {t: "907-04", unit: wudai943.de, owner: cn.liu-shouwen}
+  - {t: "907-04", unit: wudai943.jing-hebei, owner: cn.liu-shouwen}
+  - {t: "907-04", unit: wudai943.you, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ji-yan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.zhuo, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.tan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.shun, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.xin-yan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.gui-yan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ru-yan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.wu-yan, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.yun-yan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.ying-yan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.huan-yan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.shuo-yan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.wei-yan, owner: cn.li-keyong}
+  - {t: "907-04", unit: wudai943.ying-n, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.mo, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ning-n, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.xiong, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ba, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ping, owner: cn.liu-rengong}
+  - {t: "907-04", unit: wudai943.ying-ne, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yun-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.qi, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.zi, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.qing-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.deng, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.lai, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.mi, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.yi-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.yan-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.di, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.bin-east, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.hai, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jiangdu, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.tai-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.tong-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.chu-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.si, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.hao, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.shou, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.lu-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.shu-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.qi-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.huang-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.guang-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.chu-east, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.he-huai, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.jianwu, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.jiangning, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.run, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.chang-wu, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.jiangyin, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.xiang, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.deng-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.tang-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.shen-han, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.an, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.sui, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.ying-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.fu-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jun, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.fang, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jin-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jiangling, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.xia-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.gui-han, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.jingmen, owner: cn.zhu-wen}
+  - {t: "907-04", unit: wudai943.e, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.xingyuan, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.yang-han, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.xing-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.xuan, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.chi, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.she, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.hong, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.jun-jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.rao, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.xin-jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.fu-jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.ji-jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.yuan-jiang, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.qian, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.su-wuyue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.xiu, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.hu, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.hang, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.yijin, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.mu, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.ming-yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.tai-yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.wu-yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.qu-yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.chu-yue, owner: cn.local}
+  - {t: "907-04", unit: wudai943.wen-yue, owner: cn.qian-liu}
+  - {t: "907-04", unit: wudai943.fu-min, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.jian-min, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.quan, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.zhang, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.ting, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.jianpu, owner: cn.wang-shenzhi}
+  - {t: "907-04", unit: wudai943.changsha, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.lang, owner: cn.lei-man}
+  - {t: "907-04", unit: wudai943.li-hunan, owner: cn.lei-man}
+  - {t: "907-04", unit: wudai943.yue-hu, owner: cn.yang-xingmi}
+  - {t: "907-04", unit: wudai943.heng-hunan, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.yong, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.dao, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.chuan, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.shao, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.chen-hunan, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.jin-hunan, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.xi-hunan, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.chen-south, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.guiyang, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.ye, owner: cn.local}
+  - {t: "907-04", unit: wudai943.wu-hu, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.chengdu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.han-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.peng, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.guan-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.qiong-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.mei, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.jia, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.ya, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.li-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.mao, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.wei-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.zi-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.mian, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.long-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.jian-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.li-north, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.ba-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.bi, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.ji-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.lang-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.guo-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.peng-east, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.tong-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.qu-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.sui-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.pu-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.jian-south, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.ling-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.zi-south, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.rong-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.chang-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.he-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.yu-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.lu-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.rong-shu-south, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.wan, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.kai, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.kui, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.zhong, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.fu-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.qian-shu, owner: cn.local}
+  - {t: "907-04", unit: wudai943.shi-shu, owner: cn.local}
+  - {t: "907-04", unit: wudai943.bo-shu, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yin-shu, owner: cn.wang-jian}
+  - {t: "907-04", unit: wudai943.guang-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.shao-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.ying-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.xun, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.zhen-east, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.chao, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.qichang, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.jing-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.duan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.xin-lingnan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.kang, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.long-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.feng-lingnan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.chun, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.qin-lingnan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.en, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.gao, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.pan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.bian, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.luo-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.lei, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.lian-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.chang-le, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.ya-hainan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.qiong-hainan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.dan-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.wanan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.zhen-hainan, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.wu-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.teng, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.he-south, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.gui-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.zhao-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.meng, owner: cn.local}
+  - {t: "907-04", unit: wudai943.fu-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.liu-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.xiang-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.rong-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yi-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yan-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.gui-xun, owner: cn.local}
+  - {t: "907-04", unit: wudai943.gong, owner: cn.local}
+  - {t: "907-04", unit: wudai943.xun-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yong-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.cheng-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.bin-gui, owner: cn.local}
+  - {t: "907-04", unit: wudai943.heng-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.luan, owner: cn.local}
+  - {t: "907-04", unit: wudai943.qin-coast, owner: cn.local}
+  - {t: "907-04", unit: wudai943.rong-yulin, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yu-lin, owner: cn.local}
+  - {t: "907-04", unit: wudai943.bai, owner: cn.local}
+  - {t: "907-04", unit: wudai943.lao, owner: cn.local}
+  - {t: "907-04", unit: wudai943.xiu-yulin, owner: cn.local}
+  - {t: "907-04", unit: wudai943.yi-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.dou, owner: cn.liu-yin}
+  - {t: "907-04", unit: wudai943.lian-kuang, owner: cn.ma-yin}
+  - {t: "907-04", unit: wudai943.ling, owner: cn.han-xun}
+  - {t: "907-04", unit: wudai943.yan-north, owner: cn.han-xun}
+  - {t: "907-04", unit: wudai943.xia, owner: cn.dingnan}
+  - {t: "907-04", unit: wudai943.you-ordos, owner: cn.dingnan}
+  - {t: "907-04", unit: wudai943.yin, owner: cn.dingnan}
+  - {t: "907-04", unit: wudai943.sui-north, owner: cn.dingnan}
+  - {t: "907-04", unit: wudai943.liang, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.gan, owner: cn.ganzhou-uyghur}
+  - {t: "907-04", unit: wudai943.su-hex, owner: cn.guiyijun}
+  - {t: "907-04", unit: wudai943.gua, owner: cn.guiyijun}
+  - {t: "907-04", unit: wudai943.sha, owner: cn.guiyijun}
+  - {t: "907-04", unit: wudai943.lan-west, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.he-west, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.shan-west, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.tao-west, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.min-west, owner: cn.lanzhou-local}
+  - {t: "907-04", unit: wudai943.liao-core, owner: cn.liao}
+  - {t: "907-04", unit: wudai943.liao-south, owner: cn.local}
+  - {t: "907-04", unit: wudai943.liao-east, owner: cn.local}
+  - {t: "907-04", unit: wudai943.balhae-south, owner: cn.balhae}
+  - {t: "907-04", unit: wudai943.balhae-upper, owner: cn.balhae}
+  - {t: "907-04", unit: wudai943.balhae-east, owner: cn.balhae}
+  - {t: "907-04", unit: wudai943.gaeseong, owner: cn.hou-goguryeo}
+  - {t: "907-04", unit: wudai943.cheorwon, owner: cn.hou-goguryeo}
+  - {t: "907-04", unit: wudai943.jeonju, owner: cn.hu-baekje}
+  - {t: "907-04", unit: wudai943.gyeongju, owner: cn.silla}
+  - {t: "907-04", unit: wudai943.kocho, owner: cn.qocho-uyghur}
+  - {t: "907-04", unit: wudai943.kucha, owner: cn.local}
+  - {t: "907-04", unit: wudai943.khotan, owner: cn.khotan-kingdom}
+  - {t: "907-04", unit: wudai943.kashgar, owner: cn.karluk}
+  - {t: "907-04", unit: wudai943.talas, owner: cn.samani}
+  - {t: "907-04", unit: wudai943.tubo, owner: cn.tubo}
+  - {t: "907-04", unit: wudai943.kokonor, owner: cn.tubo}
+  - {t: "907-04", unit: wudai943.dali, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.kunming, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.yao-yun, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.yongchang, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.yinsheng, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.jianchang, owner: cn.dachanghe}
+  - {t: "907-04", unit: wudai943.luocheng, owner: cn.khuc}
+  - {t: "907-04", unit: wudai943.feng-viet, owner: cn.khuc}
+  - {t: "907-04", unit: wudai943.ai-viet, owner: cn.khuc}
+  - {t: "907-04", unit: wudai943.huan-viet, owner: cn.khuc}
+  - {t: "907-04", unit: wudai943.cham, owner: cn.lam-ap}
+
+  # 907-05
+  - {t: "907-05", unit: wudai943.jiangling, owner: cn.jingnan, event: cn.907-gao-jixing}
+  - {t: "907-05", unit: wudai943.jingmen, owner: cn.jingnan, event: cn.907-gao-jixing}
+  - {t: "907-05", unit: wudai943.chu-yue, owner: cn.qian-liu, event: cn.907-chuzhou}
+
+  # 907-06
+  - {t: "907-06", unit: wudai943.yue-hu, owner: cn.ma-yin, event: cn.907-hunan-navy}
+
+  # 908-05
+  - {t: "908-05", unit: wudai943.lang, owner: cn.ma-yin, event: cn.908-langzhou}
+  - {t: "908-05", unit: wudai943.li-hunan, owner: cn.ma-yin, event: cn.908-langzhou}
+
+  # 909-06
+  - {t: "909-06", unit: wudai943.yan-guan, owner: cn.li-maozhen, event: cn.909-liu-zhijun}
+  - {t: "909-06", unit: wudai943.dan-guan, owner: cn.li-maozhen, event: cn.909-liu-zhijun}
+
+  # 909-08
+  - {t: "909-08", unit: wudai943.yan-guan, owner: cn.zhu-wen, event: cn.909-liu-zhijun}
+  - {t: "909-08", unit: wudai943.dan-guan, owner: cn.zhu-wen, event: cn.909-liu-zhijun}
+
+  # 910-01
+  - {t: "910-01", unit: wudai943.cang, owner: cn.liu-rengong, event: cn.910-yichang}
+  - {t: "910-01", unit: wudai943.de, owner: cn.liu-rengong, event: cn.910-yichang}
+  - {t: "910-01", unit: wudai943.jing-hebei, owner: cn.liu-rengong, event: cn.910-yichang}
+
+  # 910-11
+  - {t: "910-11", unit: wudai943.shen, owner: cn.zhu-wen, note: "劉鄩與杜廷隱等進據深、冀，《通鑑》卷267"}
+  - {t: "910-11", unit: wudai943.ji-hebei, owner: cn.zhu-wen, note: "劉鄩與杜廷隱等進據深、冀，《通鑑》卷267"}
+
+  # 911-01
+  - {t: "911-01", unit: wudai943.shen, owner: cn.chengde, event: cn.911-baixiang}
+  - {t: "911-01", unit: wudai943.ji-hebei, owner: cn.chengde, event: cn.911-baixiang}
+
+  # 911-08
+  - {t: "911-08", unit: wudai943.ping, owner: cn.liao, event: cn.911-yan-founded}
+
+  # 911-11
+  - {t: "911-11", unit: wudai943.qin, owner: cn.wang-jian, event: cn.911-qingshan}
+  - {t: "911-11", unit: wudai943.cheng, owner: cn.wang-jian, event: cn.911-qingshan}
+  - {t: "911-11", unit: wudai943.jie, owner: cn.wang-jian, event: cn.911-qingshan}
+  - {t: "911-11", unit: wudai943.wen-shu, owner: cn.wang-jian, event: cn.911-qingshan}
+
+  # 912-03
+  - {t: "912-03", unit: wudai943.zhuo, owner: cn.li-keyong, event: cn.912-qigou}
+
+  # 913-01
+  - {t: "913-01", unit: wudai943.shun, owner: cn.li-keyong, note: "正月周德威拔順州，《通鑑》卷268"}
+
+  # 913-04
+  - {t: "913-04", unit: wudai943.ping, owner: cn.li-keyong, event: cn.913-pingzhou}
+  - {t: "913-04", unit: wudai943.cang, owner: cn.zhu-wen, note: "梁將楊師厚渡御河、張萬進求移鎮，《通鑑》卷268"}
+  - {t: "913-04", unit: wudai943.de, owner: cn.zhu-wen, note: "梁將楊師厚渡御河、張萬進求移鎮，《通鑑》卷268"}
+  - {t: "913-04", unit: wudai943.jing-hebei, owner: cn.zhu-wen, note: "梁將楊師厚渡御河、張萬進求移鎮，《通鑑》卷268"}
+
+  # 913-05
+  - {t: "913-05", unit: wudai943.ying-ne, owner: cn.li-keyong, note: "營州楊靖降晉，《通鑑》卷268"}
+  - {t: "913-05", unit: wudai943.xin-yan, owner: cn.li-keyong, note: "營州楊靖降晉，《通鑑》卷268"}
+  - {t: "913-05", unit: wudai943.wu-yan, owner: cn.li-keyong, note: "營州楊靖降晉，《通鑑》卷268"}
+
+  # 913-11
+  - {t: "913-11", unit: wudai943.you, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.ji-yan, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.tan, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.gui-yan, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.ru-yan, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.ying-n, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.mo, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.ning-n, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.xiong, owner: cn.li-keyong, event: cn.913-yan-falls}
+  - {t: "913-11", unit: wudai943.ba, owner: cn.li-keyong, event: cn.913-yan-falls}
+
+  # 915-03
+  - {t: "915-03", unit: wudai943.wei, owner: cn.li-keyong, event: cn.915-weibo}
+  - {t: "915-03", unit: wudai943.bo-hebei, owner: cn.li-keyong, event: cn.915-weibo}
+  - {t: "915-03", unit: wudai943.xiang-hebei, owner: cn.li-keyong, event: cn.915-weibo}
+  - {t: "915-03", unit: wudai943.wei-hebei, owner: cn.li-keyong, event: cn.915-weibo}
+  - {t: "915-03", unit: wudai943.chan, owner: cn.li-keyong, event: cn.915-weibo}
+  - {t: "915-03", unit: wudai943.bei, owner: cn.li-keyong, event: cn.915-weibo}
+
+  # ~916-01
+  - {t: "~916-01", unit: wudai943.xing, owner: cn.li-keyong, note: "邢洺磁歸晉，以梁晉魏博戰後收定節點估計"}
+  - {t: "~916-01", unit: wudai943.ming, owner: cn.li-keyong, note: "邢洺磁歸晉，以梁晉魏博戰後收定節點估計"}
+  - {t: "~916-01", unit: wudai943.ci-hebei, owner: cn.li-keyong, note: "邢洺磁歸晉，以梁晉魏博戰後收定節點估計"}
+
+  # 917-02
+  - {t: "917-02", unit: wudai943.ping, owner: cn.liao, event: cn.917-youzhou}
+  - {t: "917-02", unit: wudai943.ying-ne, owner: cn.liao, event: cn.917-youzhou}
+  - {t: "917-02", unit: wudai943.liao-south, owner: cn.liao, event: cn.917-youzhou}
+
+  # ~918-01
+  - {t: "~918-01", unit: wudai943.liao-east, owner: cn.liao, note: "遼東移民與遼河據點控制擴張，以神冊年間代表"}
+
+  # 918-06
+  - {t: "918-06", unit: wudai943.gaeseong, owner: cn.goryeo, event: cn.918-goryeo}
+  - {t: "918-06", unit: wudai943.cheorwon, owner: cn.goryeo, event: cn.918-goryeo}
+
+  # ~919-01
+  - {t: "~919-01", unit: wudai943.gui-south, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.zhao-south, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.meng, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.fu-gui, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.liu-south, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.xiang-south, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.rong-gui, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.yi-gui, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.yan-gui, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+  - {t: "~919-01", unit: wudai943.he-south, owner: cn.ma-yin, note: "楚據桂管靜江軍；自唐末分鎮至馬氏實控的逐州日期待核"}
+
+  # ~919-02
+  - {t: "~919-02", unit: wudai943.gui-xun, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.gong, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.xun-gui, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.yong-south, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.cheng-gui, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.bin-gui, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.heng-south, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.luan, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.qin-coast, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.rong-yulin, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.yu-lin, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.bai, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.lao, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.xiu-yulin, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+  - {t: "~919-02", unit: wudai943.yi-south, owner: cn.liu-yin, note: "南漢控制邕管及容管，以容邕歸劉氏後代表"}
+
+  # ~919-11
+  - {t: "~919-11", unit: wudai943.an, owner: cn.zhu-wen, note: "安州、申州在梁末至晉為中原軍鎮，入梁取代表年月"}
+  - {t: "~919-11", unit: wudai943.shen-han, owner: cn.zhu-wen, note: "安州、申州在梁末至晉為中原軍鎮，入梁取代表年月"}
+
+  # 920-01
+  - {t: "920-01", unit: wudai943.jin-han, owner: cn.wang-jian, event: cn.920-jinzhou}
+
+  # 920-04
+  - {t: "920-04", unit: wudai943.hezhong, owner: cn.li-keyong, event: cn.920-hezhong}
+  - {t: "920-04", unit: wudai943.jie-hedong, owner: cn.li-keyong, event: cn.920-hezhong}
+
+  # 921-02
+  - {t: "921-02", unit: wudai943.heng, owner: cn.zhang-wenli, event: cn.921-zhao-coup}
+  - {t: "921-02", unit: wudai943.ji-hebei, owner: cn.zhang-wenli, event: cn.921-zhao-coup}
+  - {t: "921-02", unit: wudai943.shen, owner: cn.zhang-wenli, event: cn.921-zhao-coup}
+  - {t: "921-02", unit: wudai943.zhao, owner: cn.zhang-wenli, event: cn.921-zhao-coup}
+
+  # 922-09
+  - {t: "922-09", unit: wudai943.heng, owner: cn.li-keyong, event: cn.922-chengde}
+  - {t: "922-09", unit: wudai943.ji-hebei, owner: cn.li-keyong, event: cn.922-chengde}
+  - {t: "922-09", unit: wudai943.shen, owner: cn.li-keyong, event: cn.922-chengde}
+  - {t: "922-09", unit: wudai943.zhao, owner: cn.li-keyong, event: cn.922-chengde}
+
+  # 923-04
+  - {t: "923-04", unit: wudai943.yun-east, owner: cn.li-keyong, event: cn.923-yunzhou}
+
+  # 923-10
+  - {t: "923-10", unit: wudai943.kaifeng, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.song, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.bo, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.chen, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ying-he, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.cai, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.xu-henan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ru, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.zheng, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.hua-he, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.pu, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.cao, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.shan-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.xu, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.su-huai, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ji-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.luoyang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.shan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.guo, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.heyang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.huai, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.jingzhao, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.hua-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.tong, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.yao, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.qian-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.shang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.fu-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.fang-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.dan-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.yan-guan, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ze, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.jin, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.jiang-he, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ci, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.xi-hedong, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.cang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.de, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.jing-hebei, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.qi, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.zi, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.qing-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.deng, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.lai, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.mi, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.yi-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.yan-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.di, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.bin-east, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.hai, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.si, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.xiang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.deng-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.tang-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.shen-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.an, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.sui, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.ying-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.fu-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.jun, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.fang, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.xia-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+  - {t: "923-10", unit: wudai943.gui-han, owner: cn.li-keyong, event: cn.923-liang-falls}
+
+  # 924-04
+  - {t: "924-04", unit: wudai943.fengxiang, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.bin, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.long, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.jing, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.yuan, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.wei-guan, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.wei-ping, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.yi-guan, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.qing, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.ning-guan, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.wei-north, owner: cn.li-keyong, event: cn.924-qi-submits}
+  - {t: "924-04", unit: wudai943.xing-zhi, owner: cn.li-keyong, event: cn.924-qi-submits}
+
+  # ~924-05
+  - {t: "~924-05", unit: wudai943.wei-guan, owner: cn.lanzhou-local, note: "後唐接鳳翔後，隴西故渭州仍依河湟諸部作近似，《宋史》卷87記古渭寨後為宋取"}
+
+  # 925-11
+  - {t: "925-11", unit: wudai943.qin, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.cheng, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.jie, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.feng, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.wen-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.jin-han, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.xingyuan, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.yang-han, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.xing-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.chengdu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.han-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.peng, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.guan-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.qiong-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.mei, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.jia, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.ya, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.li-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.mao, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.wei-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.zi-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.mian, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.long-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.jian-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.li-north, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.ba-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.bi, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.ji-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.lang-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.guo-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.peng-east, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.tong-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.qu-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.sui-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.pu-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.jian-south, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.ling-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.zi-south, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.rong-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.chang-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.he-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.yu-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.lu-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.rong-shu-south, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.wan, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.kai, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.kui, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.zhong, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.fu-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+  - {t: "925-11", unit: wudai943.yin-shu, owner: cn.li-keyong, event: cn.925-shu-falls}
+
+  # 926-01
+  - {t: "926-01", unit: wudai943.balhae-south, owner: cn.liao, event: cn.926-balhae}
+  - {t: "926-01", unit: wudai943.balhae-upper, owner: cn.liao, event: cn.926-balhae}
+  - {t: "926-01", unit: wudai943.balhae-east, owner: cn.liao, event: cn.926-balhae}
+
+  # 926-02
+  - {t: "926-02", unit: wudai943.balhae-south, owner: cn.dongdan, event: cn.926-dongdan}
+  - {t: "926-02", unit: wudai943.balhae-upper, owner: cn.dongdan, event: cn.926-dongdan}
+  - {t: "926-02", unit: wudai943.balhae-east, owner: cn.dongdan, event: cn.926-dongdan}
+
+  # 926-05
+  - {t: "926-05", unit: wudai943.kui, owner: cn.jingnan, event: cn.926-three-prefectures}
+  - {t: "926-05", unit: wudai943.zhong, owner: cn.jingnan, event: cn.926-three-prefectures}
+  - {t: "926-05", unit: wudai943.wan, owner: cn.jingnan, event: cn.926-three-prefectures}
+
+  # 926-10
+  - {t: "926-10", unit: wudai943.ping, owner: cn.li-keyong, note: "盧文進率所部歸唐；州格以此次易手代表，見《通鑑》卷275"}
+
+  # 927-01
+  - {t: "927-01", unit: wudai943.kui, owner: cn.li-keyong, note: "高季興襲取夔州未久即由後唐取回，三州入後唐日期按易手期間簡化"}
+  - {t: "927-01", unit: wudai943.zhong, owner: cn.li-keyong, note: "高季興襲取夔州未久即由後唐取回，三州入後唐日期按易手期間簡化"}
+  - {t: "927-01", unit: wudai943.wan, owner: cn.li-keyong, note: "高季興襲取夔州未久即由後唐取回，三州入後唐日期按易手期間簡化"}
+
+  # 927-03
+
+  # ~927-08
+  - {t: "~927-08", unit: wudai943.xia-han, owner: cn.jingnan, note: "荊南取得峽、歸兩州，依《南平世家》與943分幅回推"}
+  - {t: "~927-08", unit: wudai943.gui-han, owner: cn.jingnan, note: "荊南取得峽、歸兩州，依《南平世家》與943分幅回推"}
+
+  # 928-01
+  - {t: "928-01", unit: wudai943.ping, owner: cn.liao, note: "契丹陷平州，《通鑑》卷276"}
+  - {t: "928-01", unit: wudai943.dali, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+  - {t: "928-01", unit: wudai943.kunming, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+  - {t: "928-01", unit: wudai943.yao-yun, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+  - {t: "928-01", unit: wudai943.yongchang, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+  - {t: "928-01", unit: wudai943.yinsheng, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+  - {t: "928-01", unit: wudai943.jianchang, owner: cn.dachanghe-successors, event: cn.928-dachanghe}
+
+  # 928-12
+  - {t: "928-12", unit: wudai943.liao-east, owner: cn.dongdan, event: cn.928-dongdan-move}
+
+  # 929-02
+  - {t: "929-02", unit: wudai943.ding, owner: cn.li-keyong, event: cn.929-dingzhou}
+  - {t: "929-02", unit: wudai943.yi-hebei, owner: cn.li-keyong, event: cn.929-dingzhou}
+
+  # 929-10
+  - {t: "929-10", unit: wudai943.ling, owner: cn.li-keyong, note: "韓澄請朝廷命帥，康福接朔方，《通鑑》卷276"}
+  - {t: "929-10", unit: wudai943.yan-north, owner: cn.li-keyong, note: "韓澄請朝廷命帥，康福接朔方，《通鑑》卷276"}
+
+  # 930-09
+  - {t: "930-09", unit: wudai943.luocheng, owner: cn.liu-yin, event: cn.930-south-han-jiaozhou}
+  - {t: "930-09", unit: wudai943.feng-viet, owner: cn.liu-yin, event: cn.930-south-han-jiaozhou}
+  - {t: "930-09", unit: wudai943.ai-viet, owner: cn.liu-yin, event: cn.930-south-han-jiaozhou}
+  - {t: "930-09", unit: wudai943.huan-viet, owner: cn.liu-yin, event: cn.930-south-han-jiaozhou}
+
+  # 930-12
+  - {t: "930-12", unit: wudai943.chengdu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.han-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.peng, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.guan-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.qiong-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.mei, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.jia, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.ya, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.li-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.mao, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.wei-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.jian-south, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.ling-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.qian-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.shi-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.bo-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.yin-shu, owner: cn.meng-zhixiang-shu, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.zi-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.mian, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.long-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.jian-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.ba-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.bi, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.lang-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.guo-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.peng-east, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.tong-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.qu-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.pu-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.zi-south, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.rong-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.chang-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.he-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.yu-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.lu-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.rong-shu-south, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+  - {t: "930-12", unit: wudai943.fu-shu, owner: cn.dong-zhang, event: cn.930-shu-campaign}
+
+  # 931-01
+  - {t: "931-01", unit: wudai943.sui-shu, owner: cn.dong-zhang, event: cn.931-suizhou}
+  - {t: "931-01", unit: wudai943.luocheng, owner: cn.khuc, event: cn.931-yang-jiaozhou}
+  - {t: "931-01", unit: wudai943.feng-viet, owner: cn.khuc, event: cn.931-yang-jiaozhou}
+  - {t: "931-01", unit: wudai943.ai-viet, owner: cn.khuc, event: cn.931-yang-jiaozhou}
+  - {t: "931-01", unit: wudai943.huan-viet, owner: cn.khuc, event: cn.931-yang-jiaozhou}
+
+  # 932-06
+  - {t: "932-06", unit: wudai943.zi-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.mian, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.long-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.jian-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.ba-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.bi, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.lang-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.guo-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.peng-east, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.tong-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.qu-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.sui-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.pu-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.zi-south, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.rong-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.chang-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.he-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.yu-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.lu-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.rong-shu-south, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+  - {t: "932-06", unit: wudai943.fu-shu, owner: cn.meng-zhixiang-shu, event: cn.932-two-sichuan}
+
+  # 933-03
+  - {t: "933-03", unit: wudai943.li-north, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+  - {t: "933-03", unit: wudai943.ji-shu, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+  - {t: "933-03", unit: wudai943.kui, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+  - {t: "933-03", unit: wudai943.zhong, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+  - {t: "933-03", unit: wudai943.wan, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+  - {t: "933-03", unit: wudai943.kai, owner: cn.meng-zhixiang-shu, note: "《舊五代史·唐明宗紀》授孟氏部將夔、利等軍鎮，以五州授命節點為準"}
+
+  # 934-01
+  - {t: "934-01", unit: wudai943.chengdu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.han-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.peng, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.guan-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.qiong-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.mei, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.jia, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.ya, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.li-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.mao, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.wei-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.zi-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.mian, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.long-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.jian-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.li-north, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.ba-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.bi, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.ji-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.lang-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.guo-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.peng-east, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.tong-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.qu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.sui-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.pu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.jian-south, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.ling-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.zi-south, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.rong-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.chang-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.he-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.yu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.lu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.rong-shu-south, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.wan, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.kai, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.kui, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.zhong, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.fu-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.qian-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.shi-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.bo-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+  - {t: "934-01", unit: wudai943.yin-shu, owner: cn.hou-shu, event: cn.934-later-shu}
+
+  # 934-04
+  - {t: "934-04", unit: wudai943.xingyuan, owner: cn.hou-shu, event: cn.934-hanzhong}
+  - {t: "934-04", unit: wudai943.yang-han, owner: cn.hou-shu, event: cn.934-hanzhong}
+
+  # 934-05
+  - {t: "934-05", unit: wudai943.xing-shu, owner: cn.hou-shu, note: "後唐興州賴張業、孫漢韶之兵改隸後蜀；見蜀世家"}
+
+  # 934-06
+  - {t: "934-06", unit: wudai943.wen-shu, owner: cn.hou-shu, note: "六月成延龜舉文州附蜀，《通鑑》卷279"}
+
+  # 935-11
+  - {t: "935-11", unit: wudai943.gyeongju, owner: cn.goryeo, event: cn.935-silla}
+
+  # 936-05
+  - {t: "936-05", unit: wudai943.taiyuan, owner: cn.shi-jingtang-taiyuan, event: cn.936-shi-uprising}
+
+  # 936-09
+  - {t: "936-09", unit: wudai943.jeonju, owner: cn.goryeo, event: cn.936-goryeo-unification}
+
+  # 936-11
+  - {t: "936-11", unit: wudai943.taiyuan, owner: cn.hou-jin-wudai, event: cn.936-later-jin}
+  - {t: "936-11", unit: wudai943.liao-east, owner: cn.liao, note: "東丹王耶律倍在後唐遇害，遼陽等地依契丹實統合色"}
+  - {t: "936-11", unit: wudai943.balhae-south, owner: cn.liao, note: "東丹王耶律倍在後唐遇害，遼陽等地依契丹實統合色"}
+  - {t: "936-11", unit: wudai943.balhae-upper, owner: cn.liao, note: "東丹王耶律倍在後唐遇害，遼陽等地依契丹實統合色"}
+  - {t: "936-11", unit: wudai943.balhae-east, owner: cn.liao, note: "東丹王耶律倍在後唐遇害，遼陽等地依契丹實統合色"}
+
+  # 936-閏11
+  - {t: "936-閏11", unit: wudai943.kaifeng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.song, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.bo, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.chen, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ying-he, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.cai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xu-henan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ru, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.zheng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.hua-he, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.pu, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.cao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shan-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xu, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.su-huai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ji-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.luoyang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.guo, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.heyang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.huai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jingzhao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.hua-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.tong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qian-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fengxiang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.bin, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.long, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jing, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yuan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wei-ping, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yi-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qing, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ning-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fu-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fang-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.dan-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yan-guan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wei-north, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xing-zhi, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qin, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.cheng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jie, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.feng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fen, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shi, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.lan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xin-hedong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.dai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.lu, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ze, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qin-hedong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.liao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jin, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jiang-he, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jie-hedong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ci, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xi-hedong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.hezhong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fu-hetao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.lin-hetao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.sheng-hetao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.bo-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xiang-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wei-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.chan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.bei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xing, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ming, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ci-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.heng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ji-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shen, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.zhao, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ding, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yi-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.cang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.de, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jing-hebei, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.you, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ji-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.zhuo, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.tan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shun, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xin-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.gui-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ru-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wu-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yun-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ying-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.huan-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shuo-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.wei-yan, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ying-n, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.mo, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ning-n, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xiong, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ba, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yun-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qi, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.zi, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.qing-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.deng, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.lai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.mi, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yi-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yan-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.di, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.bin-east, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.hai, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.si, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.xiang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.deng-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.tang-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.shen-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.an, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.sui, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ying-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fu-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jun, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.fang, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.jin-han, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.ling, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+  - {t: "936-閏11", unit: wudai943.yan-north, owner: cn.hou-jin-wudai, event: cn.936-later-tang-falls}
+
+  # ~937-01
+  - {t: "~937-01", unit: wudai943.dali, owner: cn.dali, event: cn.937-dali}
+  - {t: "~937-01", unit: wudai943.kunming, owner: cn.dali, event: cn.937-dali}
+  - {t: "~937-01", unit: wudai943.yao-yun, owner: cn.dali, event: cn.937-dali}
+  - {t: "~937-01", unit: wudai943.yongchang, owner: cn.dali, event: cn.937-dali}
+  - {t: "~937-01", unit: wudai943.yinsheng, owner: cn.dali, event: cn.937-dali}
+  - {t: "~937-01", unit: wudai943.jianchang, owner: cn.dali, event: cn.937-dali}
+
+  # 937-10
+  - {t: "937-10", unit: wudai943.jiangdu, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.tai-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.tong-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.chu-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.hao, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.shou, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.lu-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.shu-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.qi-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.huang-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.guang-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.chu-east, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.he-huai, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.jianwu, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.jiangning, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.run, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.chang-wu, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.jiangyin, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.e, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.xuan, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.chi, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.she, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.hong, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.jun-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.rao, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.xin-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.fu-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.ji-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.yuan-jiang, owner: cn.nan-tang, event: cn.937-southern-tang}
+  - {t: "937-10", unit: wudai943.qian, owner: cn.nan-tang, event: cn.937-southern-tang}
+
+  # 938-11
+  - {t: "938-11", unit: wudai943.sheng-hetao, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.you, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ji-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.zhuo, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.tan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.shun, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.xin-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.gui-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ru-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.wu-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.yun-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ying-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.huan-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.shuo-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.wei-yan, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ying-n, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.mo, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ning-n, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.xiong, owner: cn.liao, event: cn.938-sixteen-prefectures}
+  - {t: "938-11", unit: wudai943.ba, owner: cn.liao, event: cn.938-sixteen-prefectures}
+
+  # 939-01
+  - {t: "939-01", unit: wudai943.luocheng, owner: cn.dai-viet, event: cn.939-ngo}
+  - {t: "939-01", unit: wudai943.feng-viet, owner: cn.dai-viet, event: cn.939-ngo}
+  - {t: "939-01", unit: wudai943.ai-viet, owner: cn.dai-viet, event: cn.939-ngo}
+  - {t: "939-01", unit: wudai943.huan-viet, owner: cn.dai-viet, event: cn.939-ngo}
+
+  # 941-12
+  - {t: "941-12", unit: wudai943.heng, owner: cn.an-chongrong, event: cn.941-an-chongrong}
+  - {t: "941-12", unit: wudai943.shen, owner: cn.an-chongrong, event: cn.941-an-chongrong}
+  - {t: "941-12", unit: wudai943.zhao, owner: cn.an-chongrong, event: cn.941-an-chongrong}
+  - {t: "941-12", unit: wudai943.ji-hebei, owner: cn.an-chongrong, event: cn.941-an-chongrong}
+
+  # 942-01
+  - {t: "942-01", unit: wudai943.heng, owner: cn.hou-jin-wudai, event: cn.942-zhending}
+  - {t: "942-01", unit: wudai943.ji-hebei, owner: cn.hou-jin-wudai, event: cn.942-zhending}
+  - {t: "942-01", unit: wudai943.shen, owner: cn.hou-jin-wudai, event: cn.942-zhending}
+  - {t: "942-01", unit: wudai943.zhao, owner: cn.hou-jin-wudai, event: cn.942-zhending}
+
+  # 943-02
+  - {t: "943-02", unit: wudai943.jian-min, owner: cn.wang-yan-zheng, event: cn.943-yin}
+  - {t: "943-02", unit: wudai943.jianpu, owner: cn.wang-yan-zheng, event: cn.943-yin}
+
+  # 943-12
+  - {t: "943-12", unit: wudai943.qing-east, owner: cn.local, note: "青州楊光遠起兵，拘淄州刺史，《通鑑》卷283、284"}
+  - {t: "943-12", unit: wudai943.zi, owner: cn.local, note: "青州楊光遠起兵，拘淄州刺史，《通鑑》卷283、284"}
+
+  # 944-12
+  - {t: "944-12", unit: wudai943.qing-east, owner: cn.hou-jin-wudai, event: cn.944-qingzhou}
+  - {t: "944-12", unit: wudai943.zi, owner: cn.hou-jin-wudai, event: cn.944-qingzhou}
+
+  # 945-02
+  - {t: "945-02", unit: wudai943.fu-min, owner: cn.wang-yan-zheng, event: cn.945-fuzhou-coup}
+  - {t: "945-02", unit: wudai943.quan, owner: cn.wang-yan-zheng, event: cn.945-fuzhou-coup}
+  - {t: "945-02", unit: wudai943.zhang, owner: cn.wang-yan-zheng, event: cn.945-fuzhou-coup}
+  - {t: "945-02", unit: wudai943.ting, owner: cn.wang-yan-zheng, event: cn.945-fuzhou-coup}
+
+  # 945-03
+  - {t: "945-03", unit: wudai943.fu-min, owner: cn.local, note: "李仁達據福州，此後直至吳越守福州採地方軍實控"}
+
+  # 945-08
+  - {t: "945-08", unit: wudai943.jian-min, owner: cn.nan-tang, event: cn.945-min-falls}
+  - {t: "945-08", unit: wudai943.jianpu, owner: cn.nan-tang, event: cn.945-min-falls}
+
+  # 945-09
+  - {t: "945-09", unit: wudai943.quan, owner: cn.nan-tang, event: cn.945-min-pacified}
+  - {t: "945-09", unit: wudai943.zhang, owner: cn.nan-tang, event: cn.945-min-pacified}
+  - {t: "945-09", unit: wudai943.ting, owner: cn.nan-tang, event: cn.945-min-pacified}
+
+  # 946-04
+  - {t: "946-04", unit: wudai943.quan, owner: cn.qingyuan, event: cn.946-liu-congxiao}
+
+  # 946-10
+  - {t: "946-10", unit: wudai943.zhang, owner: cn.qingyuan, event: cn.946-zhangzhou}
+
+  # 947-01
+  - {t: "947-01", unit: wudai943.kaifeng, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.luoyang, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.zheng, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.hua-he, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.chan, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.xiang-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.wei-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.wei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.bei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.xing, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ming, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ci-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.heng, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.shen, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.zhao, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ji-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.cang, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.de, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.jing-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ding, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.yi-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.bo-hebei, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.xu-henan, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.song, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.cai, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.chen, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.bo, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ying-he, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.pu, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.cao, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.shan-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.xu, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.su-huai, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.yun-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.qi, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.zi, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.qing-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.deng, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.lai, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.mi, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.yi-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.yan-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.di, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.hai, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.bin-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.ji-east, owner: cn.liao, event: cn.947-liao-kaifeng}
+  - {t: "947-01", unit: wudai943.qin, owner: cn.hou-shu, event: cn.947-shu-four-prefectures}
+  - {t: "947-01", unit: wudai943.cheng, owner: cn.hou-shu, event: cn.947-shu-four-prefectures}
+  - {t: "947-01", unit: wudai943.jie, owner: cn.hou-shu, event: cn.947-shu-four-prefectures}
+  - {t: "947-01", unit: wudai943.ru, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.shan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.guo, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.heyang, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.huai, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jingzhao, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.hua-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.tong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.yao, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.qian-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.shang, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fengxiang, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.bin, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.long, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jing, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.yuan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.wei-ping, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.yi-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.qing, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.ning-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fu-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fang-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.dan-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.yan-guan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.wei-north, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.xing-zhi, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.feng, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.taiyuan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fen, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.shi, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.lan, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.xin-hedong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.dai, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.lu, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.ze, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.qin-hedong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.liao, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jin, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jiang-he, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jie-hedong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.ci, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.xi-hedong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.hezhong, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fu-hetao, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.lin-hetao, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.si, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.xiang, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.deng-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.tang-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.shen-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.an, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.sui, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.ying-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fu-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jun, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.fang, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.jin-han, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.ling, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+  - {t: "947-01", unit: wudai943.yan-north, owner: cn.local, note: "後晉亡，各州尚未向新君交接，援《通鑑》卷286分批處理"}
+
+  # 947-02
+  - {t: "947-02", unit: wudai943.feng, owner: cn.hou-shu, note: "後蜀出兵扼散關取鳳州，見《通鑑》卷286"}
+  - {t: "947-02", unit: wudai943.taiyuan, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.fen, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.shi, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.lan, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.xin-hedong, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.dai, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.lu, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.ze, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.qin-hedong, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.liao, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.jin, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.jiang-he, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.jie-hedong, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.ci, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.xi-hedong, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.fu-hetao, owner: cn.hou-han-wudai, event: cn.947-later-han}
+  - {t: "947-02", unit: wudai943.lin-hetao, owner: cn.hou-han-wudai, event: cn.947-later-han}
+
+  # 947-03
+  - {t: "947-03", unit: wudai943.fu-min, owner: cn.qian-liu, event: cn.947-fuzhou-relief}
+
+  # 947-04
+  - {t: "947-04", unit: wudai943.luoyang, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.xu-henan, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.zheng, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.shan, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.guo, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.heyang, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.huai, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+  - {t: "947-04", unit: wudai943.ru, owner: cn.hou-han-wudai, note: "遼軍撤北前後伊洛地方兵改附，詳《通鑑》卷286、287"}
+
+  # 947-05
+  - {t: "947-05", unit: wudai943.hua-he, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.chan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.xiang-hebei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.wei-hebei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.bei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.xing, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.ming, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.ci-hebei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.cang, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.de, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.jing-hebei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.bo-hebei, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.song, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.cai, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.chen, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.bo, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.ying-he, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.pu, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.cao, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.shan-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.xu, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.su-huai, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.yun-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.qi, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.zi, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.qing-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.deng, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.lai, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.mi, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.yi-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.yan-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.di, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.hai, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.bin-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-05", unit: wudai943.ji-east, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+
+  # 947-06
+  - {t: "947-06", unit: wudai943.kaifeng, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.wei, owner: cn.du-chongwei, event: cn.947-ye-siege}
+  - {t: "947-06", unit: wudai943.jingzhao, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.hua-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.tong, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.yao, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.qian-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.shang, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.fengxiang, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.bin, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.long, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.jing, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.yuan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.wei-ping, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.yi-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.qing, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.ning-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.fu-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.fang-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.dan-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.yan-guan, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.wei-north, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.xing-zhi, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.ling, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.yan-north, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.xiang, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.deng-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.tang-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.shen-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.an, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.sui, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.ying-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.fu-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.jun, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.fang, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.jin-han, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+  - {t: "947-06", unit: wudai943.hezhong, owner: cn.hou-han-wudai, event: cn.947-central-plains}
+
+  # 947-07
+  - {t: "947-07", unit: wudai943.heng, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+  - {t: "947-07", unit: wudai943.shen, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+  - {t: "947-07", unit: wudai943.zhao, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+  - {t: "947-07", unit: wudai943.ji-hebei, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+  - {t: "947-07", unit: wudai943.ding, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+  - {t: "947-07", unit: wudai943.yi-hebei, owner: cn.hou-han-wudai, event: cn.947-hengzhou}
+
+  # 947-11
+  - {t: "947-11", unit: wudai943.wei, owner: cn.hou-han-wudai, event: cn.947-ye-siege}
+
+  # 948-04
+  - {t: "948-04", unit: wudai943.hezhong, owner: cn.li-shouzhen, event: cn.948-three-revolts}
+  - {t: "948-04", unit: wudai943.jingzhao, owner: cn.local, note: "趙思綰、王景崇各據一府，另見事件"}
+  - {t: "948-04", unit: wudai943.fengxiang, owner: cn.local, note: "趙思綰、王景崇各據一府，另見事件"}
+
+  # ~949-01
+  - {t: "~949-01", unit: wudai943.fu-hetao, owner: cn.zhe-congruan, note: "府麟折氏經略黃河東西兩岸；州治實領起年取約年"}
+
+  # 949-07
+  - {t: "949-07", unit: wudai943.hezhong, owner: cn.hou-han-wudai, event: cn.949-hezhong}
+  - {t: "949-07", unit: wudai943.jingzhao, owner: cn.hou-han-wudai, event: cn.949-hezhong}
+
+  # 949-12
+  - {t: "949-12", unit: wudai943.fengxiang, owner: cn.hou-han-wudai, note: "趙暉取鳳翔，王景崇敗亡，《通鑑》卷288"}
+
+  # 951-01
+  - {t: "951-01", unit: wudai943.taiyuan, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.fen, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.shi, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.lan, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.xin-hedong, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.dai, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.qin-hedong, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.liao, owner: cn.bei-han, event: cn.951-northern-han}
+  - {t: "951-01", unit: wudai943.lin-hetao, owner: cn.bei-han, note: "北漢初控麟州，957年楊重訓以州來降"}
+  - {t: "951-01", unit: wudai943.kaifeng, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.song, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.bo, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.chen, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ying-he, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.cai, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xu-henan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ru, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.zheng, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.hua-he, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.pu, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.cao, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.shan-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xu, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.su-huai, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ji-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.luoyang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.shan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.guo, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.heyang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.huai, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jingzhao, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.hua-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.tong, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yao, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.qian-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.shang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.fengxiang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.bin, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.long, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jing, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yuan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.wei-ping, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yi-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.qing, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ning-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.fu-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.fang-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.dan-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yan-guan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.wei-north, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xing-zhi, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.lu, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ze, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jin, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jiang-he, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jie-hedong, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ci, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xi-hedong, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.hezhong, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.wei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.bo-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xiang-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.wei-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.chan, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.bei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xing, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ming, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ci-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.heng, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ji-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.shen, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.zhao, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ding, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yi-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.cang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.de, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jing-hebei, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yun-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.qi, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.zi, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.qing-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.deng, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.lai, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.mi, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yi-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yan-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.di, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.bin-east, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.hai, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.xiang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.deng-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.tang-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.shen-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.an, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.sui, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ying-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.fu-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jun, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.fang, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.jin-han, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.ling, owner: cn.hou-zhou, event: cn.951-later-zhou}
+  - {t: "951-01", unit: wudai943.yan-north, owner: cn.hou-zhou, event: cn.951-later-zhou}
+
+  # 951-08
+  - {t: "951-08", unit: wudai943.lang, owner: cn.zhou-xingfeng, note: "朗州將領推劉言權武平留後，《通鑑》卷290"}
+  - {t: "951-08", unit: wudai943.li-hunan, owner: cn.zhou-xingfeng, note: "朗州將領推劉言權武平留後，《通鑑》卷290"}
+
+  # 951-10
+  - {t: "951-10", unit: wudai943.changsha, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.yue-hu, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.heng-hunan, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.yong, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.dao, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.chuan, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.shao, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.chen-hunan, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.jin-hunan, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.xi-hunan, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.ye, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.wu-hu, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.chen-south, owner: cn.nan-tang, event: cn.951-chu-falls}
+  - {t: "951-10", unit: wudai943.guiyang, owner: cn.nan-tang, event: cn.951-chu-falls}
+
+  # 951-11
+  - {t: "951-11", unit: wudai943.gui-south, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.zhao-south, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.meng, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.fu-gui, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.liu-south, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.xiang-south, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.rong-gui, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.yi-gui, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.yan-gui, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.he-south, owner: cn.liu-yin, event: cn.951-south-han-gui}
+  - {t: "951-11", unit: wudai943.lian-kuang, owner: cn.liu-yin, event: cn.951-south-han-gui}
+
+  # 951-12
+  - {t: "951-12", unit: wudai943.chen-south, owner: cn.liu-yin, note: "南漢潘崇徹取郴州，桂陽監依郴州同移，《通鑑》卷290"}
+  - {t: "951-12", unit: wudai943.guiyang, owner: cn.liu-yin, note: "南漢潘崇徹取郴州，桂陽監依郴州同移，《通鑑》卷290"}
+
+  # 952-10
+  - {t: "952-10", unit: wudai943.changsha, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.yue-hu, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.heng-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.yong, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.dao, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.chuan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.shao, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.chen-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.jin-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.xi-hunan, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.ye, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+  - {t: "952-10", unit: wudai943.wu-hu, owner: cn.zhou-xingfeng, event: cn.952-hunan-returns}
+
+  # 953-06
+
+  # 954-05
+  - {t: "954-05", unit: wudai943.dai, owner: [cn.bei-han, cn.hou-zhou], event: cn.954-taiyuan}
+
+  # 954-06
+  - {t: "954-06", unit: wudai943.dai, owner: cn.bei-han, event: cn.954-taiyuan}
+
+  # 955-10
+  - {t: "955-10", unit: wudai943.qin, owner: cn.hou-zhou, event: cn.955-four-prefectures}
+  - {t: "955-10", unit: wudai943.cheng, owner: cn.hou-zhou, event: cn.955-four-prefectures}
+  - {t: "955-10", unit: wudai943.jie, owner: cn.hou-zhou, event: cn.955-four-prefectures}
+  - {t: "955-10", unit: wudai943.feng, owner: cn.hou-zhou, event: cn.955-four-prefectures}
+
+  # 955-11
+  - {t: "955-11", unit: wudai943.shou, owner: [cn.hou-zhou, cn.nan-tang], event: cn.955-huainan}
+
+  # 956-02
+  - {t: "956-02", unit: wudai943.chu-east, owner: cn.hou-zhou, event: cn.956-chuzhou}
+  - {t: "956-02", unit: wudai943.jiangdu, owner: cn.hou-zhou, event: cn.956-yangzhou}
+  - {t: "956-02", unit: wudai943.jianwu, owner: cn.hou-zhou, event: cn.956-yangzhou}
+  - {t: "956-02", unit: wudai943.tai-huai, owner: cn.hou-zhou, event: cn.956-yangzhou}
+
+  # 956-03
+  - {t: "956-03", unit: wudai943.he-huai, owner: cn.hou-zhou, event: cn.955-huainan}
+  - {t: "956-03", unit: wudai943.guang-huai, owner: cn.hou-zhou, event: cn.955-huainan}
+  - {t: "956-03", unit: wudai943.shu-huai, owner: cn.hou-zhou, event: cn.955-huainan}
+  - {t: "956-03", unit: wudai943.qi-huai, owner: cn.hou-zhou, event: cn.955-huainan}
+
+  # 956-07
+  - {t: "956-07", unit: wudai943.jiangdu, owner: cn.nan-tang, event: cn.956-zhou-withdraws}
+  - {t: "956-07", unit: wudai943.jianwu, owner: cn.nan-tang, event: cn.956-zhou-withdraws}
+  - {t: "956-07", unit: wudai943.tai-huai, owner: cn.nan-tang, event: cn.956-zhou-withdraws}
+  - {t: "956-07", unit: wudai943.shu-huai, owner: cn.nan-tang, event: cn.956-zhou-withdraws}
+  - {t: "956-07", unit: wudai943.qi-huai, owner: cn.nan-tang, event: cn.956-zhou-withdraws}
+
+  # 957-03
+  - {t: "957-03", unit: wudai943.shou, owner: cn.hou-zhou, event: cn.957-shouzhou}
+
+  # 957-11
+  - {t: "957-11", unit: wudai943.lin-hetao, owner: cn.hou-zhou, note: "楊重訓以麟州降後周，《通鑑》卷293"}
+
+  # 957-12
+  - {t: "957-12", unit: wudai943.si, owner: cn.hou-zhou, event: cn.957-sihao}
+  - {t: "957-12", unit: wudai943.hao, owner: cn.hou-zhou, event: cn.957-sihao}
+
+  # 958-01
+  - {t: "958-01", unit: wudai943.chu-huai, owner: cn.hou-zhou, event: cn.958-chu-hai}
+  - {t: "958-01", unit: wudai943.tong-huai, owner: cn.hou-zhou, event: cn.958-chu-hai}
+
+  # 958-02
+  - {t: "958-02", unit: wudai943.jianwu, owner: cn.hou-zhou, event: cn.958-yangzhou}
+  - {t: "958-02", unit: wudai943.tai-huai, owner: cn.hou-zhou, event: cn.958-yangzhou}
+  - {t: "958-02", unit: wudai943.jiangdu, owner: cn.hou-zhou, event: cn.958-yangzhou}
+
+  # 958-03
+  - {t: "958-03", unit: wudai943.lu-huai, owner: cn.hou-zhou, event: cn.958-huainan-peace}
+  - {t: "958-03", unit: wudai943.shu-huai, owner: cn.hou-zhou, event: cn.958-huainan-peace}
+  - {t: "958-03", unit: wudai943.qi-huai, owner: cn.hou-zhou, event: cn.958-huainan-peace}
+  - {t: "958-03", unit: wudai943.huang-huai, owner: cn.hou-zhou, event: cn.958-huainan-peace}
+
+  # 959-04
+  - {t: "959-04", unit: wudai943.ning-n, owner: cn.hou-zhou, event: cn.959-northern-expedition}
+  - {t: "959-04", unit: wudai943.ba, owner: cn.hou-zhou, event: cn.959-northern-expedition}
+  - {t: "959-04", unit: wudai943.xiong, owner: cn.hou-zhou, event: cn.959-northern-expedition}
+  - {t: "959-04", unit: wudai943.mo, owner: cn.hou-zhou, event: cn.959-northern-expedition}
+
+  # 959-05
+  - {t: "959-05", unit: wudai943.ying-n, owner: cn.hou-zhou, event: cn.959-yingzhou}
+
+  # 960-01
+  - {t: "960-01", unit: wudai943.kaifeng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.song, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.bo, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.chen, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ying-he, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.cai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xu-henan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ru, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.zheng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.hua-he, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.pu, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.cao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shan-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xu, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.su-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ji-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.luoyang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.guo, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.heyang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jingzhao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.hua-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.tong, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qian-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fengxiang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.bin, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.long, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jing, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yuan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.wei-ping, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yi-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qing, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ning-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fu-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fang-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.dan-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yan-guan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.wei-north, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xing-zhi, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qin, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.cheng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jie, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.feng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.lu, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ze, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jin, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jiang-he, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jie-hedong, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ci, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xi-hedong, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.hezhong, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.lin-hetao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.wei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.bo-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xiang-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.wei-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.chan, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.bei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xing, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ming, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ci-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.heng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ji-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shen, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.zhao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ding, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yi-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.cang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.de, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jing-hebei, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ying-n, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.mo, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ning-n, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xiong, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ba, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yun-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qi, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.zi, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qing-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.deng, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.lai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.mi, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yi-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yan-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.di, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.bin-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.hai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jiangdu, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.tai-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.tong-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.chu-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.si, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.hao, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shou, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.lu-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shu-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.qi-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.huang-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.guang-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.chu-east, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.he-huai, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jianwu, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.xiang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.deng-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.tang-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.shen-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.an, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.sui, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ying-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fu-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jun, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.fang, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.jin-han, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.ling, owner: cn.song, event: cn.960-chenqiao}
+  - {t: "960-01", unit: wudai943.yan-north, owner: cn.song, event: cn.960-chenqiao}

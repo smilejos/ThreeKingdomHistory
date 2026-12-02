@@ -1,0 +1,59 @@
+title: 五代十國歷史地圖
+unit_set: wudai943
+start: "907-04"
+end: "960-01"
+detail: 3
+status: draft
+referenced_places_only: true
+# 中原主軸按改元月份。後漢天福續用 936 為元年。
+eras:
+  - {name: 開平, start: "907-04", year1: 907}
+  - {name: 乾化, start: "911-05", year1: 911}
+  - {name: 鳳歷, start: "913-01", year1: 913}
+  - {name: 乾化, start: "913-02", year1: 911}
+  - {name: 貞明, start: "915-11", year1: 915}
+  - {name: 龍德, start: "921-05", year1: 921}
+  - {name: 同光, start: "923-04", year1: 923}
+  - {name: 天成, start: "926-04", year1: 926}
+  - {name: 長興, start: "930-02", year1: 930}
+  - {name: 應順, start: "934-01", year1: 934}
+  - {name: 清泰, start: "934-04", year1: 934}
+  - {name: 天福, start: "936-11", year1: 936}
+  - {name: 開運, start: "944-07", year1: 944}
+  - {name: 天福, start: "947-02", year1: 936}
+  - {name: 乾祐, start: "948-01", year1: 948}
+  - {name: 廣順, start: "951-01", year1: 951}
+  - {name: 顯德, start: "954-01", year1: 954}
+  - {name: 建隆, start: "960-01", year1: 960}
+  # 地方紀年供相關事件卡使用。
+  - {name: 天祐, start: "907-04", year1: 904, polity: cn.li-keyong, to: "923-04"}
+  - {name: 應天, start: "911-08", year1: 911, polity: cn.liu-rengong, to: "913-12"}
+  - {name: 神冊, start: "916-02", year1: 916, polity: cn.liao, to: "922-02"}
+  - {name: 天贊, start: "922-02", year1: 922, polity: cn.liao, to: "926-02"}
+  - {name: 天顯, start: "926-02", year1: 926, polity: cn.liao, to: "938-11"}
+  - {name: 會同, start: "938-11", year1: 938, polity: cn.liao, to: "947-02"}
+  - {name: 大同, start: "947-02", year1: 947, polity: cn.liao, to: "947-09"}
+  - {name: 天祿, start: "947-09", year1: 947, polity: cn.liao, to: "951-09"}
+  - {name: 應歷, start: "951-09", year1: 951, polity: cn.liao}
+  - {name: 武成, start: "908-01", year1: 908, polity: cn.wang-jian, to: "910-01"}
+  - {name: 乾德, start: "919-01", year1: 919, polity: cn.wang-jian, to: "924-01"}
+  - {name: 咸康, start: "925-01", year1: 925, polity: cn.wang-jian, to: "925-12"}
+  - {name: 武義, start: "919-04", year1: 919, polity: cn.yang-xingmi, to: "921-02"}
+  - {name: 順義, start: "921-02", year1: 921, polity: cn.yang-xingmi, to: "927-11"}
+  - {name: 乾貞, start: "927-11", year1: 927, polity: cn.yang-xingmi, to: "929-10"}
+  - {name: 大和, start: "929-10", year1: 929, polity: cn.yang-xingmi, to: "935-09"}
+  - {name: 天祚, start: "935-09", year1: 935, polity: cn.yang-xingmi, to: "937-10"}
+  - {name: 升元, start: "937-10", year1: 937, polity: cn.nan-tang, to: "943-03"}
+  - {name: 保大, start: "943-03", year1: 943, polity: cn.nan-tang, to: "958-01"}
+  - {name: 中興, start: "958-01", year1: 958, polity: cn.nan-tang, to: "958-03"}
+  - {name: 交泰, start: "958-03", year1: 958, polity: cn.nan-tang, to: "958-04"}
+  - {name: 明德, start: "934-04", year1: 934, polity: cn.hou-shu, to: "937-01"}
+  - {name: 廣政, start: "938-01", year1: 938, polity: cn.hou-shu}
+  - {name: 乾亨, start: "917-08", year1: 917, polity: cn.liu-yin, to: "925-01"}
+  - {name: 大有, start: "928-03", year1: 928, polity: cn.liu-yin, to: "942-04"}
+  - {name: 乾和, start: "943-04", year1: 943, polity: cn.liu-yin, to: "958-08"}
+  - {name: 大寶, start: "958-08", year1: 958, polity: cn.liu-yin}
+  - {name: 龍啟, start: "933-01", year1: 933, polity: cn.wang-shenzhi, to: "934-01"}
+  - {name: 天德, start: "943-02", year1: 943, polity: cn.wang-yan-zheng, to: "945-09"}
+  - {name: 乾祐, start: "951-01", year1: 948, polity: cn.bei-han, to: "954-01"}
+  - {name: 乾祐, start: "955-01", year1: 948, polity: cn.bei-han}
