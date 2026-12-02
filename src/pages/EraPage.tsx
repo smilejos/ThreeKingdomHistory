@@ -70,7 +70,7 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
     const step = (now: number) => {
       const dt = Math.min(0.1, (now - last) / 1000);
       last = now;
-      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current);
+      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current, lens === 'power');
       if (nt >= data.meta.end) { nt = data.meta.end; setPlaying(false); }
       tRef.current = nt;
       setT(nt);
@@ -78,7 +78,7 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [playing, speed, data]);
+  }, [playing, speed, data, lens]);
 
   const seek = (nt: number) => { tRef.current = nt; setT(nt); setSelected(undefined); };
   const auto = focusEvent(data, t);

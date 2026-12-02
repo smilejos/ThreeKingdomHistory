@@ -65,13 +65,18 @@ export function eventWindow(e: EventC, linger = 1.5) {
 /** 空檔快轉的上限：速度「中」時每秒最多前進幾個月 */
 export const FAST_MAX = 12;
 
+/** 空檔快轉時，大約幾秒抵達下一個錨點（事件或版圖變化）；越大，減速越早開始 */
+export const ARRIVE_SECONDS = 1.5;
+
 /**
- * 播放速度倍率：
- * - 重大／一般事件開始（與長期事件結局）的那個月放慢，好讓小朋友看清楚
- * - 事件卡還在畫面上時用正常速度
- * - 其餘的空檔依「離下一個事件／版圖變更多遠」快轉，越接近越慢，所以事件稀疏的朝代會自動播得快
+ * 播放速度倍率（乘上「速度」按鈕；中＝每秒 1 個月）：
+ * 1. 重大事件開始（與長期事件結局）的那個月：0.12（約停 9 秒）；一般事件：0.35（約停 2.3 秒）
+ * 2. 事件卡還在畫面上：1（正常速度）
+ * 3. 其餘空檔：速度 = 離下一個錨點的月數 ÷ ARRIVE_SECONDS，介於 1 與 FAST_MAX 之間。
+ *    也就是不管空檔多長，都在大約 1.5 秒內平順減速抵達下一個錨點。
+ *    錨點：下一個事件；只有勢力更迭（withTerritory）時，版圖變化也算錨點。
  */
-export function pace(data: Data, t: number) {
+export function pace(data: Data, t: number, withTerritory = true) {
   let rate = 1;
   for (const e of data.events) {
     if (e.t0 > t + 0.01) break;
@@ -83,15 +88,16 @@ export function pace(data: Data, t: number) {
   }
   if (rate < 1 || focusEvent(data, t)) return rate;
 
-  // gap：距離下一個錨點幾個月；lead：提前幾個月回到正常速度
   // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年
   const max = data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
-  const ramp = (gap: number, lead: number) => Math.max(1, Math.min(max, 1 + (gap - lead) / 4));
+  const approach = (gap: number) => Math.max(1, Math.min(max, gap / ARRIVE_SECONDS));
   let fast = max;
   const nextEvent = data.events.find((e) => e.t0 > t);
-  if (nextEvent) fast = Math.min(fast, ramp(nextEvent.t0 - t, 6));
-  const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
-  if (nextChange) fast = Math.min(fast, ramp(effectiveT(nextChange.t, data) - t, 1.5));
+  if (nextEvent) fast = Math.min(fast, approach(nextEvent.t0 - t));
+  if (withTerritory) {
+    const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
+    if (nextChange) fast = Math.min(fast, approach(effectiveT(nextChange.t, data) - t));
+  }
   return fast;
 }
 
