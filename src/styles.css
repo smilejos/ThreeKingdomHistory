@@ -77,6 +77,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .legend li { display: flex; align-items: center; gap: 9px; padding: 3px 6px; border-radius: 2px; font-size: 15px; cursor: default; }
 .legend li:hover, .legend li.on { background: rgba(201,164,92,.16); }
 .lg-flag { width: 24px; height: 24px; flex: none; border-radius: 2px; border: 1.5px solid #0E0B08; box-shadow: 0 0 0 1px rgba(201,164,92,.55); display: grid; place-items: center; color: #FBF3DC; font: 900 13px var(--font-title); text-shadow: 0 1px 1px rgba(0,0,0,.6); }
+.lg-flag.plain { background: #DED0AA; }
 .lg-flag.hatch { background: repeating-linear-gradient(35deg, #CDBE97 0 4px, #B5A47B 4px 7px); }
 .lg-name { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .lg-n { font-size: 12px; color: var(--on-dark-soft); }
