@@ -185,12 +185,13 @@ function buildUnitSet(set: string) {
   // 4. 陸地
   console.log('clipping land…');
   const land = landInBbox(cfg.land);
+  const unitLand = cfg.units_land ? landInBbox(cfg.units_land) : land;
   const features: GeoJSON.Feature[] = [];
   for (const u of unitsDoc.units) {
     const parts = byUnit.get(u.id);
     if (!parts?.length) continue;
     const merged = polygonClipping.union(parts[0], ...parts.slice(1));
-    const onLand = polygonClipping.intersection(merged, land);
+    const onLand = polygonClipping.intersection(merged, unitLand);
     // 去掉碎片（< 0.02 平方度）
     const kept = onLand.filter((p) => Math.abs(ringArea(p[0])) > cfg.min_area);
     if (!kept.length) { warnings.push(`郡在陸地上沒有面積：${u.name}`); continue; }

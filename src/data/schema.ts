@@ -217,6 +217,8 @@ export const UnitSetMap = z.object({
   units_lat: z.number(),
   /** 陸地輪廓來源，依序疊加；後面的來源會取代前面來源中「中心落在它裡面」的島塊（例如用內政部的臺灣取代 Natural Earth 的臺灣） */
   land: z.array(z.enum(['ne50m', 'ne10m', 'tw-moi'])).default(['ne50m']),
+  /** 郡格只裁切到這些陸地來源（省略＝同 land）；例如臺灣的格子只留在內政部的島上，不會長到福建沿岸，底圖仍畫福建 */
+  units_land: z.array(z.enum(['ne50m', 'ne10m', 'tw-moi'])).optional(),
   /** 郡界演算法中種子點的影響半徑（度）；範圍小的地圖（臺灣）要調小 */
   seed_radius: z.number().positive().default(1.15),
   /** 小於這個面積（平方度）的碎塊捨去；有小島要獨立成格時調小 */
