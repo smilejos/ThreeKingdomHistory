@@ -54,8 +54,16 @@ export function capitalAt(p: PolityC, t: number) {
   return p.capitalsT.find((c) => t >= c.t0 && t < c.t1);
 }
 
+/** t 時的領袖；剛好在兩任之間（或資料缺漏）時用最近的前一任，還沒有任何一任時用第一任 */
 export function leaderAt(p: PolityC, t: number) {
-  return p.leadersT.find((l) => t >= l.t0 && t < l.t1) ?? p.leadersT[p.leadersT.length - 1];
+  const hit = p.leadersT.find((l) => t >= l.t0 && t < l.t1);
+  if (hit) return hit;
+  let prev: PolityC['leadersT'][number] | undefined, first: PolityC['leadersT'][number] | undefined;
+  for (const l of p.leadersT) {
+    if (l.t0 <= t && (!prev || l.t0 >= prev.t0)) prev = l;
+    if (!first || l.t0 < first.t0) first = l;
+  }
+  return prev ?? first;
 }
 
 /** 事件「在場」的時間窗：從開始到結束月底，再延長 linger 個月淡出 */
