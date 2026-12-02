@@ -1,0 +1,464 @@
+events:
+  - id: "cn.1946-recognize-mongolia"
+    type: "alliance"
+    title: "中華民國政府承認外蒙古獨立"
+    start: "1946-01-05"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.mongolia-bogd"}
+    kid: "外蒙古投票後，中華民國政府公布承認獨立的決定。地圖上，蒙古的管理範圍早已分開。"
+    sources: ["外交部承認外蒙古獨立布告", "《中蘇友好同盟條約》換文", "郭廷以《中華民國史事日誌》・1946-01 相關條目"]
+    status: "draft"
+  - id: "cn.1946-political-consultative"
+    type: "alliance"
+    title: "政治協商會議在重慶開會"
+    start: "1946-01-10"
+    end: "1946-01-30"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp"}
+    kid: "國民黨、共產黨和其他代表討論停戰、軍隊整編和政府如何組成。會後，協議沒有全部實行。"
+    sources: ["《政治協商會議紀實》", "美國國務院《美國對外關係文件》（FRUS）・1946 年中國卷", "國史館《蔣中正總統文物・事略稿本》・1946-01 相關條目"]
+    status: "draft"
+  - id: "cn.1946-siping"
+    type: "battle"
+    title: "國共兩軍在四平交戰"
+    start: "1946-03"
+    end: "1946-05"
+    place: "cn.siping-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["杜聿明"]}
+      - {polity: "cn.ccp", leaders: ["林彪"]}
+    kid: "蘇軍撤離一些東北城市後，國共兩軍爭奪鐵路和城市。四平的中共守軍抵抗後撤出，國軍沿鐵路北上。"
+    sources: ["國史館《蔣中正總統文物》東北作戰文電", "美國國務院《美國對外關係文件》（FRUS）・1946 年中國卷東北", "郭廷以《中華民國史事日誌》・1946-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.shengjing-qing", [123.84, 42.3], [124.04, 42.55], "cn.siping-roc"], start: "1946-04", end: "1946-05"}
+      - {polity: "cn.ccp", kind: "retreat", path: ["cn.siping-roc", "cn.changchun-qing", [125.7, 44.51], "cn.harbin-roc"], start: "1946-05", end: "1946-05"}
+  - id: "cn.1946-return-to-nanjing"
+    type: "migration"
+    title: "國民政府還都南京"
+    start: "1946-05-05"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "抗戰結束後，在重慶辦公的國民政府正式回到南京。部分機關和人員分批沿長江移動。"
+    sources: ["《國民政府公報》・國民政府還都文告", "國史館《蔣中正總統文物・事略稿本》・1946-05 相關條目", "郭廷以《中華民國史事日誌》・1946-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "migration", path: ["cn.chongqing-roc", [108.4, 30.81], [109.64, 31.05], "cn.yichang-roc", "cn.hankou-qing", "cn.zhongshan-dock-roc"], start: "1946-05", end: "1946-05"}
+  - id: "cn.1946-civil-war"
+    type: "battle"
+    title: "國共內戰全面爆發"
+    start: "1946-06-26"
+    place: "cn.xuanhuadian-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp", leaders: ["李先念"]}
+    kid: "國共談不成停戰和整軍安排。六月，國軍與中共部隊在中原大規模交戰，戰火逐漸擴大。"
+    detail: "抗戰後東北等地已多次交戰。以六月下旬中原戰事重開為全面內戰的常用起點。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1946 年中國卷停戰與中原戰事", "國史館《蔣中正總統文物・事略稿本》・民國三十五年六月", "《中共中央文件選集》・中原部隊文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "retreat", path: ["cn.xuanhuadian-roc", [114.08, 31.79], [113.29, 31.95], [112.18, 32.31], [111.69, 32.57]], start: "1946-06", end: "1946-07", label: "中原部隊西移"}
+  - id: "cn.1946-xinjiang-coalition"
+    type: "alliance"
+    title: "新疆成立聯合省政府"
+    start: "1946-07"
+    place: "cn.urumqi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-provincial", leaders: ["張治中"]}
+      - {polity: "cn.ili-republic"}
+    kid: "新疆省政府與伊犁方面的代表談成協議，一起組成省政府。伊犁、塔城、阿山仍保留自己的兵力。"
+    sources: ["《新疆和平條款》", "美國國務院《美國對外關係文件》（FRUS）・1946 年中國卷新疆", "郭廷以《中華民國史事日誌》・1946-07 相關條目"]
+    status: "draft"
+  - id: "cn.1946-kalgan"
+    type: "battle"
+    title: "國軍攻取張家口"
+    start: "1946-10"
+    place: "cn.zhangjiakou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["傅作義"]}
+      - {polity: "cn.ccp"}
+    kid: "國軍沿北平到張家口的鐵路，以及綏遠方面的通道進軍。中共部隊撤出張家口。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國三十五年十月", "美國國務院《美國對外關係文件》（FRUS）・1946 年中國卷停戰與張家口"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.beijing-qing", "cn.kalgan-pass-roc", [115.52, 40.35], "cn.zhangjiakou-qing"]}
+      - {polity: "cn.roc", kind: "march", path: ["cn.guisui-roc", [113.17, 40.76], [113.91, 40.76], "cn.zhangjiakou-qing"]}
+  - id: "cn.1946-constitution-passed"
+    type: "politics"
+    title: "制憲國民大會通過《中華民國憲法》"
+    start: "1946-12-25"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "代表在南京通過憲法，寫明人民的權利和政府如何運作。一年後，憲法開始施行。"
+    detail: "中國共產黨及中國民主同盟未參加制憲國民大會。通過、公布和施行日期分別為 1946 年 12 月 25 日、1947 年 1 月 1 日、1947 年 12 月 25 日。"
+    sources: ["《制憲國民大會實錄》", "《中華民國憲法》"]
+    status: "draft"
+  - id: "cn.1947-february-28"
+    type: "politics"
+    title: "二二八事件"
+    start: "1947-02-28"
+    place: "cn.taipei-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臺北查緝私菸引發抗議，之後各地也出現抗議與衝突。軍隊來臺鎮壓，許多人受到傷害。"
+    detail: "查緝衝突始於 2 月 27 日晚。受害人數因統計期間、資料缺漏和定義差異而有不同估計。"
+    sources: ["國史館與檔案管理局《二二八事件檔案》", "《行政院二二八事件研究報告》"]
+    status: "draft"
+  - id: "cn.1947-yenan-fall"
+    type: "battle"
+    title: "國軍進入延安"
+    start: "1947-03"
+    place: "cn.yanan-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["胡宗南"]}
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "胡宗南率國軍向延安推進，中共機關和部隊撤出城區，繼續在陝北不同地方活動。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國三十六年三月", "《中共中央文件選集》・延安撤離前後紀錄"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.xian-qing", [108.94, 34.59], [109.12, 35.28], [109.39, 35.82], "cn.yanan-roc"]}
+      - {polity: "cn.ccp", kind: "retreat", path: ["cn.yanan-roc", [109.42, 36.77], [109.1, 36.97], "cn.wuqi-roc"]}
+  - id: "cn.1947-dabie"
+    type: "battle"
+    title: "劉伯承、鄧小平部進入大別山"
+    start: "1947-06"
+    end: "1947-08"
+    place: "cn.dabie-pass-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["劉伯承", "鄧小平"]}
+      - {polity: "cn.roc"}
+    kid: "中共部隊從黃河以北往南走，跨過多條河，進入大別山，在鄂豫皖交界建立新的活動據點。"
+    sources: ["《中共中央文件選集》・劉鄧大軍渡黃河及挺進大別山文電", "國史館《蔣中正總統文物・事略稿本》・民國三十六年夏"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[115.45, 35.58], [115.08, 35.32], [115.03, 33.18], [115.34, 32.19], [115.64, 31.76], "cn.dabie-pass-roc"]}
+  - id: "cn.1947-shijiazhuang"
+    type: "battle"
+    title: "中共部隊攻下石家莊"
+    start: "1947-11"
+    place: "cn.shijiazhuang-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["聶榮臻"]}
+      - {polity: "cn.roc"}
+    kid: "中共部隊控制石家莊這座鐵路交會的城市，華北原本分開的幾處根據地更容易連接。"
+    sources: ["《中共中央文件選集》・石家莊戰役文電", "國史館《蔣中正總統文物・事略稿本》・1947-11 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.xibaipo-roc", [114.2, 38.26], [114.33, 38.13], "cn.shijiazhuang-roc"]}
+  - id: "cn.1947-constitution-effect"
+    type: "politics"
+    title: "《中華民國憲法》開始施行"
+    start: "1947-12-25"
+    place: "cn.nanjing-president-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "憲法開始施行，規定人民有什麼權利，以及政府各機關怎麼分工。隔年，第一任總統依憲法就職。"
+    sources: ["《中華民國憲法》", "總統府《憲法簡介》", "《制憲國民大會實錄》"]
+    status: "draft"
+  - id: "cn.1948-yenen-recovered"
+    type: "battle"
+    title: "中共部隊重新進入延安"
+    start: "1948-04"
+    place: "cn.yanan-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "國軍離開延安後，中共部隊重新進城。之前離開的中共中央已轉往華北。"
+    sources: ["《中共中央文件選集》・陝北及西柏坡文電", "國史館《蔣中正總統文物・事略稿本》・1948-04 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.yanan-roc", [109.37, 35.82], [109.11, 35.27], "cn.xian-qing"]}
+  - id: "cn.1948-presidential-inauguration"
+    type: "succession"
+    title: "行憲後第一任總統就職"
+    start: "1948-05-20"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正", "李宗仁"]}
+    kid: "國民大會選出蔣中正為總統、李宗仁為副總統。兩人在南京就職，中央政府改按憲法運作。"
+    sources: ["《第一屆國民大會第一次會議實錄》", "《總統府公報》"]
+    status: "draft"
+  - id: "cn.1948-gold-yuan"
+    type: "politics"
+    title: "政府發行金圓券"
+    start: "1948-08"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國民政府改發新的鈔票，希望讓物價穩定。戰爭消耗大量物資，錢後來仍愈來愈不值錢。"
+    sources: ["《財政經濟緊急處分令》", "中央銀行金圓券檔案", "國史館《蔣中正總統文物・事略稿本》・1948-08 相關條目"]
+    status: "draft"
+  - id: "cn.1948-liaoshen"
+    type: "battle"
+    title: "遼瀋戰役"
+    start: "1948-09"
+    end: "1948-11-02"
+    place: "cn.jinzhou-ming"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["林彪", "羅榮桓"]}
+      - {polity: "cn.roc", leaders: ["衛立煌", "廖耀湘"]}
+    kid: "中共東北部隊先攻錦州，切斷國軍與關內的陸路。長春和瀋陽相繼易手，中共取得東北大部。"
+    detail: "長春長期圍困期間，平民遭遇嚴重饑餓。對死難人數、統計對象及責任有不同記述。"
+    sources: ["國史館《事略稿本》民國三十七年九至十一月", "《中共中央文件選集》・遼瀋戰役文電", "郭廷以《中華民國史事日誌》・1948-09 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.chifeng-roc", "cn.fuxin-roc", [121.39, 41.44], "cn.jinzhou-ming"], start: "1948-09", end: "1948-10", label: "沿遼西分進"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.jinzhou-ming", [122.1, 41.45], [122.71, 41.51], "cn.shengjing-qing"], start: "1948-10", end: "1948-11"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.shanhaiguan-qing", [120.34, 40.79], "cn.liaoxi-corridor-roc"], start: "1948-10", end: "1948-10", label: "遼西援軍"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.shengjing-qing", "cn.liaoyang-yuan", "cn.yingkou-qing"], start: "1948-10", end: "1948-11"}
+  - id: "cn.1948-jinan-fall"
+    type: "battle"
+    title: "濟南易手"
+    start: "1948-09"
+    place: "cn.jinan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["許世友"]}
+      - {polity: "cn.roc", leaders: ["王耀武"]}
+    kid: "中共部隊從幾個方向攻進濟南，國軍失去山東省會。接下來，兩軍在更大的徐蚌地區集結。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・1948-09 相關條目", "《中共中央文件選集》・濟南戰役文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[117.39, 36.71], [117.14, 36.72], "cn.jinan-qing"]}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.taian-roc-route-roc", [116.95, 36.54], "cn.jinan-qing"]}
+  - id: "cn.1948-pingjin"
+    type: "battle"
+    title: "平津戰役"
+    start: "1948-11"
+    end: "1949-01"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["林彪", "聶榮臻"]}
+      - {polity: "cn.roc", leaders: ["傅作義"]}
+    kid: "中共部隊先後控制張家口與天津。傅作義和中共談成協議後，北平的國軍撤出城內，中共部隊在一月底進城。"
+    sources: ["《關於和平解決北平問題的協議書》", "國史館《蔣中正總統文物・事略稿本》・民國三十七年十一月至三十八年一月", "《中共中央文件選集》・平津戰役文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.jinzhou-ming", "cn.shanhaiguan-qing", [118.14, 39.62], "cn.tianjin-qing"], start: "1948-11", end: "1949-01"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.shijiazhuang-roc", [115.45, 38.9], [115.7, 39.53], "cn.kalgan-pass-roc", "cn.zhangjiakou-qing"], start: "1948-11", end: "1948-12"}
+  - id: "cn.1948-huaihai"
+    type: "battle"
+    title: "淮海戰役（徐蚌會戰）"
+    start: "1948-11-06"
+    end: "1949-01-10"
+    place: "cn.xuzhou-ming"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["劉伯承", "鄧小平", "粟裕"]}
+      - {polity: "cn.roc", leaders: ["劉峙", "杜聿明"]}
+    kid: "國共兩軍在徐州、蚌埠附近大規模交戰。徐州守軍撤離後，國軍多支部隊被包圍，中共取得長江以北的大片地區。"
+    detail: "中共方面稱淮海戰役，國民政府方面稱徐蚌會戰。雙方戰報對傷亡、投降和被俘分項口徑不同。"
+    sources: ["國史館《事略稿本》民國三十七年十一月至三十八年一月", "《中共中央文件選集》・淮海戰役文電", "郭廷以《中華民國史事日誌》・1948-11 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.linyi-roc", [118.35, 34.75], [118.2, 34.33], "cn.nianzhuang-roc"], start: "1948-11", end: "1948-11"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.bozhou-qing", [116.11, 33.74], "cn.suxian-roc", "cn.shuangduiji-roc"], start: "1948-11", end: "1948-12"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.mengcheng-qing", [116.7, 33.25], "cn.shuangduiji-roc"], start: "1948-11", end: "1948-11"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.xuzhou-ming", [116.71, 34.18], "cn.chen-guanzhuang-roc"], start: "1948-11", end: "1948-12"}
+  - id: "cn.1948-palace-to-taiwan"
+    type: "story"
+    title: "故宮等館部分文物運往臺灣"
+    start: "1948-12"
+    end: "1949-02"
+    place: "cn.zhongshan-dock-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "戰事接近南京，故宮等館把部分文物分三批裝船運到臺灣，後來在臺中附近保管和整理。"
+    sources: ["國立故宮博物院院史及典藏檔案", "國史館《革命文獻・故宮文物遷臺》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "naval", path: ["cn.zhongshan-dock-roc", "cn.jiangyin-qing", "cn.wusongkou-qing", [122.95, 29.22], [121.9, 26.57], [121.73, 25.15]], start: "1948-12", end: "1949-02", label: "文物海運"}
+  - id: "cn.1949-li-acting"
+    type: "succession"
+    title: "蔣中正引退，李宗仁代理總統"
+    start: "1949-01-21"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["李宗仁"]}
+    kid: "戰局改變後，蔣中正宣布引退。副總統李宗仁代理總統，準備派代表跟中共和談。"
+    sources: ["《總統府公報》引退文告", "國史館《蔣中正總統文物・事略稿本》・1949-01 相關條目", "郭廷以《中華民國史事日誌》・1949-01 相關條目"]
+    status: "draft"
+  - id: "cn.1949-yangtze-crossing"
+    type: "battle"
+    title: "解放軍渡江，進入南京"
+    start: "1949-04"
+    end: "1949-05"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["劉伯承", "鄧小平"]}
+      - {polity: "cn.roc"}
+    kid: "國共和談沒有達成協議。解放軍分路渡過長江，進入南京，之後繼續向上海和其他地方前進。"
+    detail: "起渡多取 4 月 20 日，南京於 4 月 23 日易手。兩地的守軍並非同時撤離。"
+    sources: ["國史館《革命文獻・京滬撤守前後》", "《中共中央文件選集》・渡江戰役文電", "郭廷以《中華民國史事日誌》・1949-04 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[114.94, 30.07], [115.08, 30.17], [116.33, 30.24], "cn.anqing-qing"], start: "1949-04", end: "1949-04"}
+      - {polity: "cn.ccp", kind: "march", path: [[117.65, 31.1], "cn.tongling-roc", [118.01, 30.96], "cn.wuhu"], start: "1949-04", end: "1949-04"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.pukou-qing", "cn.nanjing-river-roc", "cn.nanjing-president-qing"], start: "1949-04", end: "1949-04"}
+  - id: "cn.1949-taiyuan-fall"
+    type: "battle"
+    title: "太原易手"
+    start: "1949-04"
+    place: "cn.taiyuan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["徐向前"]}
+      - {polity: "cn.shanxi-clique", leaders: ["閻錫山"]}
+      - {polity: "cn.roc"}
+    kid: "中共部隊圍住太原多月後攻入市區。山西長期由閻錫山等部掌握的軍政局面結束。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・1949-04 相關條目", "《中共中央文件選集》・太原戰役文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[112.73, 37.94], [112.62, 37.89], "cn.taiyuan-song"]}
+  - id: "cn.1949-martial-law"
+    type: "politics"
+    title: "臺灣省宣布戒嚴"
+    start: "1949-05"
+    place: "cn.taipei-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "隨著內戰擴大，臺灣省政府與警備司令部宣布戒嚴。政府可以用戰時規則限制集會和部分活動。"
+    detail: "5 月 19 日發布，20 日起施行。"
+    sources: ["《臺灣省政府公報》戒嚴令", "國家檔案《臺灣省戒嚴令》"]
+    status: "draft"
+  - id: "cn.1949-shanghai-fall"
+    type: "battle"
+    title: "上海易手"
+    start: "1949-05"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["陳毅", "粟裕"]}
+      - {polity: "cn.roc", leaders: ["湯恩伯"]}
+    kid: "解放軍從上海外圍推進。國軍分批從吳淞等地撤走，解放軍進入上海市區。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・京滬撤守前後》", "《中共中央文件選集》・上海戰役文電", "郭廷以《中華民國史事日誌》・1949-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.suzhou-qing", [121.17, 31.3], "cn.luodian-roc", "cn.wusongkou-qing"]}
+      - {polity: "cn.roc", kind: "naval", path: ["cn.wusongkou-qing", [122.15, 31.2], [122.65, 30.87], "cn.zhoushan-roc"]}
+  - id: "cn.1949-lanzhou-fall"
+    type: "battle"
+    title: "蘭州易手"
+    start: "1949-08"
+    place: "cn.lanquan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["彭德懷"]}
+      - {polity: "cn.ma-qinghai", leaders: ["馬步芳"]}
+      - {polity: "cn.roc"}
+    kid: "解放軍攻入蘭州，馬家軍部分兵力向青海、寧夏撤退。解放軍接著向西北推進。"
+    sources: ["國史館《革命文獻》西北戰事", "《中共中央文件選集》・蘭州戰役文電", "郭廷以《中華民國史事日誌》・1949-08 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.tianshui-roc", [104.63, 35.58], [104.12, 35.87], "cn.lanquan-song"]}
+  - id: "cn.1949-xinjiang-transfer"
+    type: "politics"
+    title: "新疆軍政當局轉向中共"
+    start: "1949-09"
+    place: "cn.urumqi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-provincial", leaders: ["包爾漢"]}
+      - {polity: "cn.ccp"}
+    kid: "新疆的軍隊與省政府先後宣布接受中共領導。解放軍後來分批進入新疆，逐步接管行政。"
+    sources: ["陶峙岳、包爾漢通電", "美國國務院《美國對外關係文件》（FRUS）・1949 年中國卷新疆", "郭廷以《中華民國史事日誌》・1949-09 相關條目"]
+    status: "draft"
+  - id: "cn.1949-prc"
+    type: "founding"
+    title: "中華人民共和國成立"
+    start: "1949-10-01"
+    place: "cn.tiananmen-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "毛澤東在北京宣布中華人民共和國成立。當時解放軍已掌握大部分地區，西南與沿海仍有交戰。"
+    sources: ["《中華人民共和國中央人民政府公告》", "中國人民政治協商會議《共同綱領》", "郭廷以《中華民國史事日誌》・1949-10 相關條目"]
+    status: "draft"
+  - id: "cn.1949-guangzhou-fall"
+    type: "battle"
+    title: "廣州易手，中央機關移往重慶"
+    start: "1949-10-14"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "解放軍進入廣州。中央政府機關已開始向重慶移動，國軍有些部隊往廣西和沿海撤走。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・京滬撤守前後》", "國史館《蔣中正總統文物・事略稿本》・民國三十八年十月", "郭廷以《中華民國史事日誌》・1949-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.shaoguan-roc", [113.59, 24.19], [113.58, 23.54], "cn.guangzhou-qing"]}
+  - id: "cn.1949-guningtou"
+    type: "battle"
+    title: "金門古寧頭戰役"
+    start: "1949-10-25"
+    end: "1949-10-27"
+    place: "cn.guningtou-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc", leaders: ["湯恩伯", "胡璉"]}
+    kid: "解放軍乘船登陸金門北岸。國軍反擊後守住金門，島上仍由中華民國管理。"
+    sources: ["國史館《金門古寧頭、舟山登步島之戰史料初輯》", "國家檔案《保衛金門之役戰鬥詳報》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "naval", path: [[118.38, 24.65], [118.35, 24.53], "cn.guningtou-roc"]}
+      - {polity: "cn.roc", kind: "march", path: [[118.37, 24.45], [118.32, 24.46], "cn.guningtou-roc"]}
+  - id: "cn.1949-dengbu"
+    type: "battle"
+    title: "舟山登步島戰役"
+    start: "1949-11"
+    place: "cn.dengbu-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "解放軍從附近島嶼登上登步島。國軍派兵增援，守住登步島及舟山本島等地。"
+    sources: ["國史館《金門古寧頭、舟山登步島之戰史料初輯》", "《舟山登步島戰鬥詳報》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "naval", path: [[122.29, 29.77], "cn.dengbu-roc"]}
+      - {polity: "cn.roc", kind: "naval", path: ["cn.zhoushan-zhujiajian-roc", [122.3, 29.88], "cn.dengbu-roc"]}
+  - id: "cn.1949-roc-relocation"
+    type: "migration"
+    title: "中華民國中央政府遷臺"
+    start: "1949-12"
+    place: "cn.taipei-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["閻錫山"]}
+    kid: "內戰後期，中央政府從大陸搬到臺北。臺灣與若干沿海島嶼仍由中華民國管理，西南部分部隊也還留在原地。"
+    detail: "12 月 7 日行政院決議遷設臺北，命令另在西昌設大本營。代總統李宗仁當時人在美國，臺北旗標用行政院院長閻錫山。圖上以十二月底為斷面，含海南、舟山、金門、馬祖和西昌等主要殘餘控制區。"
+    sources: ["國史館《事略稿本》民國三十八年十二月七日", "國史館《革命文獻・京滬撤守前後》", "國家檔案《中央政府遷臺》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "migration", path: ["cn.chengdu", "cn.songshan-air-roc"], start: "1949-12", end: "1949-12", label: "成都飛臺北"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.chengdu", [103.02, 30.01], [102.4, 29.34], [102.17, 28.54], "cn.xichang-roc"], start: "1949-12", end: "1949-12", label: "向川西南撤退"}

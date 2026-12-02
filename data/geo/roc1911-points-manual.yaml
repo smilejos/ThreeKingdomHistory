@@ -1,0 +1,385 @@
+# 手定座標。邊疆與島嶼用歷史地圖、舊治所與今地對照點，並用 CHGIS 1911 斷面核對府廳地望。
+points:
+  "吉林/伊通州": {coord: [125.298, 43.345], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/依蘭府": {coord: [129.556, 46.313], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/吉林": {coord: [126.565, 43.907], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/密山府": {coord: [131.987, 45.525], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/寧安府": {coord: [129.477, 44.344], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/延吉府": {coord: [129.509, 42.91], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/新城府": {coord: [124.821, 45.172], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/臨江府": {coord: [132.514, 47.654], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/賓州府": {coord: [127.474, 45.753], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "吉林/長春": {coord: [125.308, 43.884], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "周邊/亞歷山德羅夫斯克": {coord: [142.15, 50.9], src: "manual", conf: "medium", note: "樸次茅斯和約以北緯五十度劃分庫頁島。"}
+  "周邊/仁川": {coord: [126.62, 37.47], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/伊犁西境": {coord: [79.5, 43.97], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/伊犁西境附點1": {coord: [79.09, 43.23], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/伊犁西境附點2": {coord: [79.92, 44.89], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/元山": {coord: [127.45, 39.15], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/全州": {coord: [127.15, 35.82], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/北界南側": {coord: [142.14, 49.84], src: "manual", conf: "medium", note: "豐原今南薩哈林斯克，1905–1945 年日本管理南樺太。"}
+  "周邊/咸興": {coord: [127.54, 39.92], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/大泊": {coord: [142.78, 46.63], src: "manual", conf: "medium", note: "豐原今南薩哈林斯克，1905–1945 年日本管理南樺太。"}
+  "周邊/大田": {coord: [127.42, 36.33], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/大邱": {coord: [128.6, 35.87], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/奧哈": {coord: [142.94, 53.58], src: "manual", conf: "medium", note: "樸次茅斯和約以北緯五十度劃分庫頁島。"}
+  "周邊/季莫夫斯克": {coord: [142.67, 50.85], src: "manual", conf: "medium", note: "樸次茅斯和約以北緯五十度劃分庫頁島。"}
+  "周邊/尼布楚": {coord: [116.59, 51.99], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/尼布楚附點1": {coord: [117.75, 52.36], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/尼布楚附點2": {coord: [118.64, 51.62], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/巴爾喀什湖東南": {coord: [77.68, 44.58], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/巴爾喀什湖東南附點1": {coord: [76.95, 43.91], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/巴爾喀什湖東南附點2": {coord: [78.14, 45.22], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/巴爾喀什湖東南附點3": {coord: [79.52, 45.72], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/平壤": {coord: [125.75, 39.03], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/惠須取": {coord: [142.15, 49.08], src: "manual", conf: "medium", note: "豐原今南薩哈林斯克，1905–1945 年日本管理南樺太。"}
+  "周邊/新義州": {coord: [124.4, 40.1], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/春川": {coord: [127.73, 37.88], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/木浦": {coord: [126.39, 34.8], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/東京與紅河平原": {coord: [105.84, 21.03], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/東京與紅河平原附點1": {coord: [106.33, 21.16], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/東京與紅河平原附點2": {coord: [105.93, 20.44], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/江陵": {coord: [128.9, 37.76], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/沙里院": {coord: [125.76, 38.51], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/波羅奈河上游": {coord: [142.83, 50.27], src: "manual", conf: "medium", note: "樸次茅斯和約以北緯五十度劃分庫頁島。"}
+  "周邊/清津": {coord: [129.78, 41.78], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/漢城": {coord: [126.98, 37.57], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/濟州": {coord: [126.53, 33.5], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/烏蘇里江以東": {coord: [134.28, 45.87], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/烏蘇里江以東附點1": {coord: [132.08, 43.14], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/烏蘇里江以東附點2": {coord: [134.36, 44.15], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/烏蘇里江以東附點3": {coord: [135.24, 47.23], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/烏蘇里江以東附點4": {coord: [135.7, 48.29], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/烏蘇里江以東附點5": {coord: [137, 46.56], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/豐原": {coord: [142.74, 46.96], src: "manual", conf: "medium", note: "豐原今南薩哈林斯克，1905–1945 年日本管理南樺太。"}
+  "周邊/釜山": {coord: [129.06, 35.13], src: "manual", conf: "medium", note: "用地理代表點示意，1945 年以北緯三十八度線分區受降。"}
+  "周邊/順化與廣南": {coord: [107.58, 16.47], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/順化與廣南附點1": {coord: [108.21, 16.06], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/順化與廣南附點2": {coord: [108.04, 16.71], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/額爾古納東岸": {coord: [120.36, 51.22], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/額爾古納東岸附點1": {coord: [119.58, 50.57], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/額爾古納東岸附點2": {coord: [121.57, 52.4], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江下游北岸": {coord: [133.82, 51.49], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江下游北岸附點1": {coord: [130.27, 51.5], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江下游北岸附點2": {coord: [131.91, 52.13], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江下游北岸附點3": {coord: [135.61, 52.19], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江下游北岸附點4": {coord: [136.91, 51.17], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江北岸": {coord: [126.81, 51.72], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江北岸附點1": {coord: [125.36, 51.42], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江北岸附點2": {coord: [127.39, 50.81], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江北岸附點3": {coord: [129.76, 51.2], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江北岸附點4": {coord: [127.2, 53], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江口東岸": {coord: [139.15, 51.46], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江口東岸附點1": {coord: [138.19, 49.41], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江口東岸附點2": {coord: [140.43, 53.1], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "周邊/黑龍江口東岸附點3": {coord: [137.86, 50.44], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "四川/巴安府": {coord: [99.113, 30.01], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/忠州": {coord: [108.03, 30.297], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/懋功廳": {coord: [102.354, 30.992], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/明正司": {coord: [101.957, 30.051], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/春科司": {coord: [97.998, 32.46], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/松潘廳": {coord: [103.591, 32.647], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/永寧州": {coord: [105.441, 28.18], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/瀘州": {coord: [105.436, 28.883], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/理番直隸廳": {coord: [103.309, 31.548], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/眉州": {coord: [103.83, 30.049], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/石砫廳": {coord: [108.117, 29.991], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/綿州": {coord: [104.748, 31.458], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/茂州": {coord: [103.852, 31.688], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/資州": {coord: [104.847, 29.783], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/邛州": {coord: [103.455, 30.415], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "四川/酉陽州": {coord: [108.765, 28.84], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/奉天府": {coord: [123.419, 41.788], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/新民府": {coord: [122.822, 41.991], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/昌圖府": {coord: [123.995, 42.784], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/洮南府": {coord: [122.773, 45.337], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/海龍府": {coord: [125.852, 42.649], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/營口廳": {coord: [122.227, 40.668], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/興京府": {coord: [125.033, 41.722], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/莊河廳": {coord: [122.978, 39.697], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/錦州府": {coord: [121.134, 41.112], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/長白府": {coord: [128.192, 41.42], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "奉天/鳳凰廳": {coord: [124.065, 40.455], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/六安州": {coord: [116.494, 31.755], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/和州": {coord: [118.361, 31.714], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/廣德州": {coord: [119.42, 30.895], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/泗州": {coord: [117.879, 33.478], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/滁州": {coord: [118.304, 32.317], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "安徽/當涂縣": {coord: [118.483, 31.556], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山東/歷城": {coord: [117.001, 36.65], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山東/濟寧州": {coord: [116.578, 35.41], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山東/膠州": {coord: [120.007, 36.3], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山東/臨清州": {coord: [115.702, 36.846], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山東/荷澤縣": {coord: [115.444, 35.25], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/代州": {coord: [112.949, 39.06], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/壽陽縣": {coord: [113.169, 37.887], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "山西/平定州": {coord: [113.622, 37.802], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/忻州": {coord: [112.731, 38.399], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/沁州": {coord: [112.699, 36.757], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/絳州": {coord: [111.216, 35.616], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/解州": {coord: [110.855, 34.912], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/遼州": {coord: [113.368, 37.074], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/隰州": {coord: [110.931, 36.688], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "山西/霍州": {coord: [111.728, 36.564], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/佛岡廳": {coord: [113.531, 23.872], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/南澳廳": {coord: [117.096, 23.456], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/南雄州": {coord: [114.302, 25.119], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/嘉應州": {coord: [116.11, 24.316], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/欽州": {coord: [108.614, 21.951], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/羅定州": {coord: [111.57, 22.767], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/赤溪廳": {coord: [112.99, 21.996], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/連山廳": {coord: [112.198, 24.697], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/連州": {coord: [112.378, 24.78], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣東/陽江廳": {coord: [111.959, 21.845], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣西/上思廳": {coord: [107.979, 22.153], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣西/思恩府": {coord: [108.201, 23.428], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣西/泗城府": {coord: [106.576, 24.349], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣西/潯州府": {coord: [110.072, 23.395], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "廣西/郁林州": {coord: [110.146, 22.632], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "新疆/伽師縣": {coord: [76.74, 39.494], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/吐魯番廳": {coord: [89.181, 42.94], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/和闐州": {coord: [79.928, 37.106], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/哈密廳": {coord: [93.519, 42.819], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/塔爾巴哈臺廳": {coord: [82.985, 46.748], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/奇臺縣": {coord: [89.582, 44.019], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/婼羌縣": {coord: [88.17, 39.021], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/孚遠縣": {coord: [89.177, 43.996], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/富蘊": {coord: [89.53, 47.0], src: "manual", conf: "medium", note: "阿爾泰辦事大臣駐承化寺，1919 年併入新疆。"}
+  "新疆/寧遠縣": {coord: [81.32, 43.915], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/巴楚州": {coord: [78.563, 39.787], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/布爾津": {coord: [86.86, 47.7], src: "manual", conf: "medium", note: "阿爾泰辦事大臣駐承化寺，1919 年併入新疆。"}
+  "新疆/庫爾喀喇烏蘇廳": {coord: [84.683, 44.425], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/庫車州": {coord: [82.965, 41.716], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/承化寺": {coord: [88.13, 47.85], src: "manual", conf: "medium", note: "阿爾泰辦事大臣駐承化寺，1919 年併入新疆。"}
+  "新疆/拜城縣": {coord: [81.867, 41.793], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/新平縣": {coord: [86.264, 41.332], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/昌吉縣": {coord: [87.307, 44.018], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/溫宿縣": {coord: [80.261, 41.167], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/烏什廳": {coord: [79.23, 41.213], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/焉耆府": {coord: [86.561, 42.059], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/疏附縣": {coord: [75.987, 39.466], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/皮山縣": {coord: [78.279, 37.613], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/精河廳": {coord: [82.883, 44.609], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/綏來縣": {coord: [86.214, 44.296], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/綏定縣": {coord: [80.868, 44.052], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/英吉沙爾廳": {coord: [76.173, 38.927], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/莎車府": {coord: [77.252, 38.414], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/葉城縣": {coord: [77.417, 37.885], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/蒲犁廳": {coord: [75.226, 37.776], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/輪臺縣": {coord: [84.251, 41.774], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/迪化縣": {coord: [87.604, 43.791], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/鎮西廳": {coord: [93.014, 43.593], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "新疆/阜康縣": {coord: [87.97, 44.161], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "江蘇/海州": {coord: [119.126, 34.582], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "江蘇/海門廳": {coord: [121.168, 31.894], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "江蘇/通州": {coord: [120.855, 32.01], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "江西/寧都州": {coord: [116.01, 26.467], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "江西/德化縣": {coord: [115.986, 29.722], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "河南/汝州": {coord: [112.837, 34.162], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "河南/淮寧縣": {coord: [114.882, 33.734], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "河南/許州": {coord: [113.82, 34.031], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "河南/陜州": {coord: [111.149, 34.794], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "浙江/定海廳": {coord: [122.101, 30.015], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖北/宜昌府": {coord: [111.287, 30.704], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖北/施南府": {coord: [109.479, 30.272], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖北/荊門州": {coord: [112.198, 31.029], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/乾州廳": {coord: [109.692, 28.258], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/晃州廳": {coord: [109.19, 27.382], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/桂陽州": {coord: [112.726, 25.742], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/永綏廳": {coord: [109.488, 28.588], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/澧州": {coord: [111.757, 29.64], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/郴州": {coord: [113.025, 25.803], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/靖州": {coord: [109.695, 26.576], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "湖南/鳳凰廳": {coord: [109.599, 27.952], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "漠北/三音諾顏部": {coord: [102.84, 47.2], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/三音諾顏部附點1": {coord: [102.42, 48.67], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/三音諾顏部附點2": {coord: [100.55, 47.37], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/唐努烏梁海": {coord: [94.43, 51.72], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/唐努烏梁海附點1": {coord: [92, 51.45], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/唐努烏梁海附點2": {coord: [96, 51.39], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/唐努烏梁海附點3": {coord: [94.1, 50.76], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/土謝圖汗部": {coord: [106.91, 47.92], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/土謝圖汗部附點1": {coord: [106.48, 46.08], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/土謝圖汗部附點2": {coord: [106.44, 49.34], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/土謝圖汗部附點3": {coord: [105, 48.62], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/札薩克圖汗部": {coord: [96.88, 46.37], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/札薩克圖汗部附點1": {coord: [97.66, 47.91], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/札薩克圖汗部附點2": {coord: [98.73, 46.13], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/烏里雅蘇臺": {coord: [96.84, 47.74], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/烏里雅蘇臺附點1": {coord: [95.78, 48.43], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/科布多": {coord: [91.64, 48.01], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/科布多附點1": {coord: [91.17, 49.16], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/科布多附點2": {coord: [90.01, 47.37], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/科布多附點3": {coord: [93.38, 47.52], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/車臣汗部": {coord: [110.56, 47.31], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/車臣汗部附點1": {coord: [112.09, 47.36], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/車臣汗部附點2": {coord: [113.28, 48.02], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠北/車臣汗部附點3": {coord: [114.44, 47.72], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/五原": {coord: [108.26, 41.09], src: "manual", conf: "medium", note: "五原廳治與後套灌區代表點。"}
+  "漠南/伊克昭盟": {coord: [109.27, 39.26], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/伊克昭盟附點1": {coord: [108.1, 39.62], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/伊克昭盟附點2": {coord: [107.44, 38.28], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/伊克昭盟附點3": {coord: [110.32, 38.59], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/卓索圖盟": {coord: [120.44, 41.58], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/卓索圖盟附點1": {coord: [119.68, 41.26], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/卓索圖盟附點2": {coord: [121.21, 42.34], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/和林格爾": {coord: [111.82, 40.37], src: "manual", conf: "medium", note: "歸化城、綏遠城同在今呼和浩特。"}
+  "漠南/哲里木盟": {coord: [122.05, 44.4], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/哲里木盟附點1": {coord: [122.27, 43.62], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/哲里木盟附點2": {coord: [124, 45.5], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/哲里木盟附點3": {coord: [121, 46.06], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/土默特": {coord: [110.52, 40.57], src: "manual", conf: "medium", note: "歸化城、綏遠城同在今呼和浩特。"}
+  "漠南/察哈爾": {coord: [113.69, 42.99], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/察哈爾附點1": {coord: [114.42, 41.72], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/察哈爾附點2": {coord: [112.1, 41.96], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/張家口廳": {coord: [114.886, 40.791], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "漠南/昭烏達盟": {coord: [118.85, 42.94], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/昭烏達盟附點1": {coord: [118.69, 43.97], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/昭烏達盟附點2": {coord: [120.09, 43.62], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/朝陽府": {coord: [120.451, 41.58], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "漠南/杭錦後旗": {coord: [107.15, 40.89], src: "manual", conf: "medium", note: "五原廳治與後套灌區代表點。"}
+  "漠南/武川": {coord: [111.45, 41.1], src: "manual", conf: "medium", note: "歸化城、綏遠城同在今呼和浩特。"}
+  "漠南/歸化城": {coord: [111.67, 40.81], src: "manual", conf: "medium", note: "歸化城、綏遠城同在今呼和浩特。"}
+  "漠南/烏蘭察布盟": {coord: [111.12, 42.41], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/烏蘭察布盟附點1": {coord: [109.6, 41.79], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/烏蘭察布盟附點2": {coord: [110.42, 43.52], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/烏蘭察布盟附點3": {coord: [113.31, 43.77], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/獨石口廳": {coord: [115.711, 41.314], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "漠南/臨河": {coord: [107.4, 40.75], src: "manual", conf: "medium", note: "五原廳治與後套灌區代表點。"}
+  "漠南/豐鎮": {coord: [113.16, 40.44], src: "manual", conf: "medium", note: "豐鎮、陶林廳與集寧聚落地望。"}
+  "漠南/赤峰州": {coord: [118.952, 42.269], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "漠南/錫林郭勒盟": {coord: [116.05, 44.15], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/錫林郭勒盟附點1": {coord: [115.05, 44.6], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/錫林郭勒盟附點2": {coord: [117.58, 45.45], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/開魯縣": {coord: [121.307, 43.599], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "漠南/阿拉善": {coord: [105.68, 38.83], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/阿拉善附點1": {coord: [104.2, 39.46], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/阿拉善附點2": {coord: [104, 41.05], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/陶林": {coord: [112.63, 41.26], src: "manual", conf: "medium", note: "豐鎮、陶林廳與集寧聚落地望。"}
+  "漠南/集寧": {coord: [113.1, 41.03], src: "manual", conf: "medium", note: "豐鎮、陶林廳與集寧聚落地望。"}
+  "漠南/額濟納": {coord: [101.07, 41.96], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/額濟納附點1": {coord: [100.45, 41.69], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "漠南/額濟納附點2": {coord: [102.15, 41.13], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "甘肅/化平川廳": {coord: [106.427, 35.456], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/安化縣": {coord: [107.876, 36.005], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/安西州": {coord: [95.789, 40.534], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/武威縣": {coord: [102.635, 37.927], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/涇州": {coord: [107.363, 35.329], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/環縣": {coord: [107.304, 36.573], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "甘肅/秦州": {coord: [105.717, 34.585], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/肅州": {coord: [98.511, 39.745], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/臯蘭縣": {coord: [103.847, 36.047], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "甘肅/階州": {coord: [104.929, 33.395], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/大興": {coord: [116.368, 39.931], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/定州": {coord: [114.975, 38.52], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/易州": {coord: [115.493, 39.349], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/深州": {coord: [115.549, 38.012], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/趙州": {coord: [114.772, 37.753], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "直隸/遵化州": {coord: [117.958, 40.184], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "福建/北竿": {coord: [119.992, 26.225], src: "manual", conf: "medium", note: "清末屬連江、羅源一帶；以南竿及列島取樣。"}
+  "福建/南竿": {coord: [119.932, 26.153], src: "manual", conf: "medium", note: "清末屬連江、羅源一帶；以南竿及列島取樣。"}
+  "福建/金門島": {coord: [118.34, 24.43], src: "manual", conf: "medium", note: "金門縣於1915年成立，按金門本島取格。"}
+  "福建/金門東部": {coord: [118.44, 24.45], src: "manual", conf: "medium", note: "金門縣於1915年成立，按金門本島取格。"}
+  "福建/龍巖州": {coord: [117.029, 25.104], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "臺灣/澎湖": {coord: [119.57, 23.57], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣中部": {coord: [120.54, 24.08], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣中部附點1": {coord: [120.53, 23.81], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣中部附點2": {coord: [120.67, 24.26], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣北部": {coord: [121.52, 25.03], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣北部附點1": {coord: [120.97, 24.81], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣北部附點2": {coord: [121.05, 24.56], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣北部附點3": {coord: [121.76, 24.74], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣山地與東部": {coord: [121.36, 23.1], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣山地與東部附點1": {coord: [121.58, 23.78], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣山地與東部附點2": {coord: [121.39, 24.25], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣山地與東部附點3": {coord: [120.87, 22.32], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣府城及南部": {coord: [120.2, 23], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣府城及南部附點1": {coord: [120.29, 22.61], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣府城及南部附點2": {coord: [120.49, 22.68], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "臺灣/臺灣府城及南部附點3": {coord: [120.45, 23.48], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "貴州/大定府": {coord: [105.605, 27.146], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/平越州": {coord: [107.511, 26.7], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/思南府": {coord: [108.241, 27.939], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/松桃廳": {coord: [109.193, 28.167], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/石阡府": {coord: [108.231, 27.521], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/興義府": {coord: [105.465, 25.114], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/貴築縣": {coord: [106.708, 26.579], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/銅仁縣": {coord: [109.191, 27.721], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/鎮遠縣": {coord: [108.417, 27.053], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "貴州/青溪縣": {coord: [108.738, 27.215], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "陝西/乾州": {coord: [108.236, 34.53], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "陝西/商州": {coord: [109.932, 33.87], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "陝西/綏德州": {coord: [110.254, 37.501], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "陝西/邠州": {coord: [108.078, 35.04], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "陝西/鄜州": {coord: [109.367, 35.996], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/丘北縣": {coord: [104.192, 24.049], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/元江州": {coord: [102.006, 23.604], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/南寧縣": {coord: [103.797, 25.496], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/安平廳": {coord: [104.388, 23.013], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/宣威州": {coord: [104.106, 26.219], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/富州": {coord: [105.612, 23.631], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/寧洱縣": {coord: [101.037, 23.067], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/寶寧縣": {coord: [104.668, 23.997], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/廣西州": {coord: [103.763, 24.532], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/恩安縣": {coord: [103.715, 27.343], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/文山縣": {coord: [104.236, 23.376], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/新平縣": {coord: [101.99, 24.076], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/新興州": {coord: [102.537, 24.356], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/昆明": {coord: [102.71, 25.046], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/易門縣": {coord: [102.15, 24.673], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/景東廳": {coord: [100.836, 24.452], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/永北廳": {coord: [100.748, 26.689], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/河陽縣": {coord: [102.911, 24.673], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/華坪縣": {coord: [101.264, 26.63], src: "manual", conf: "medium", note: "1911 斷面縣治地望，補單獨一個可辨識的屬縣。"}
+  "雲南/蒙化廳": {coord: [100.309, 25.23], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/鎮沅廳": {coord: [100.885, 23.872], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/鎮邊廳": {coord: [99.93, 22.565], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/鎮雄州": {coord: [104.87, 27.441], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "雲南/順寧府": {coord: [99.911, 24.592], src: "manual", conf: "medium", note: "1911 斷面府廳與附郭縣治地望，覆核同名或缺錄。"}
+  "青藏/前藏": {coord: [91.13, 29.65], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/前藏附點1": {coord: [90.14, 30.48], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/前藏附點2": {coord: [91.77, 29.26], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/前藏附點3": {coord: [92.47, 29.21], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/前藏附點4": {coord: [92.35, 30.61], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/康區西部": {coord: [97.18, 31.14], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/康區西部附點1": {coord: [96.48, 30.64], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/康區西部附點2": {coord: [98.13, 30.98], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/後藏": {coord: [88.88, 29.27], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/後藏附點1": {coord: [89.62, 28.94], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/後藏附點2": {coord: [87.63, 28.65], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/後藏附點3": {coord: [87.51, 29.55], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/果洛河源": {coord: [99.76, 34.47], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/果洛河源附點1": {coord: [100.23, 34.32], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/果洛河源附點2": {coord: [98.67, 34.92], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/玉樹": {coord: [97.01, 33], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/玉樹附點1": {coord: [96.53, 32.2], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/玉樹附點2": {coord: [97.7, 33.46], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/阿里": {coord: [81.17, 31.77], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/阿里附點1": {coord: [79.81, 32.5], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/阿里附點2": {coord: [81.28, 30.39], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/阿里附點3": {coord: [82.16, 31.47], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/青海湖周邊": {coord: [100.9, 36.58], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/青海湖周邊附點1": {coord: [100.68, 37.43], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/青海湖周邊附點2": {coord: [99.74, 37.22], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "青藏/青海湖周邊附點3": {coord: [99.7, 36.12], src: "manual", conf: "medium", note: "沿歷時接縫的代表點，核對今地的城鎮、河流與山地。"}
+  "黑龍江/余慶縣": {coord: [127.499, 46.879], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/呼倫廳": {coord: [119.73, 49.206], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/呼蘭府": {coord: [126.597, 45.98], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/大賚廳": {coord: [124.286, 45.5], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/嫩江府": {coord: [125.213, 49.166], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/安達廳": {coord: [125.543, 46.633], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/巴彥州": {coord: [127.395, 46.074], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/木蘭縣": {coord: [128.033, 45.946], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/海倫府": {coord: [126.965, 47.461], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/璦琿廳": {coord: [127.475, 49.972], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/綏化府": {coord: [126.981, 46.637], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/肇州廳": {coord: [125.081, 45.511], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/臚濱府": {coord: [117.442, 49.578], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/蘭西縣": {coord: [126.281, 46.256], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/訥河直隸廳": {coord: [124.876, 48.47], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/黑河府": {coord: [127.482, 50.242], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "黑龍江/龍江府": {coord: [123.963, 47.345], src: "manual", conf: "medium", note: "依清末府廳治所與歷史地圖的綠洲、河谷地望定位。"}
+  "漠南/承德府城": {coord: [117.92, 40.966], src: "manual", conf: "high", note: "熱河承德府治在承德城，灤平縣是屬縣。座標依宣統三年斷面核對舊府治。"}
+  "直隸/冀州": {coord: [115.564, 37.566], src: "manual", conf: "high", note: "冀直隸州以今衡水市冀州區舊城定位，棗強是屬縣。"}
+  "福建/永春州": {coord: [118.287, 25.326], src: "manual", conf: "high", note: "永春直隸州治在今泉州永春縣舊城。德化是屬縣。"}
+  "河南/鄭州": {coord: [113.641, 34.758], src: "manual", conf: "high", note: "鄭直隸州治以清末鄭州城定位，滎澤仍作屬縣附點。"}

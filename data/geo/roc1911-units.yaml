@@ -1,0 +1,461 @@
+# 宣統三年（1911）府、直隸州、直隸廳。建置據 CHGIS 1911 斷面與《清史稿・地理志》。
+# 舊府格供 1912–1949 年控制權動畫使用。東北、西部邊疆採代表據點，另分臺灣、海南和沿海島嶼。
+unit_set: roc1911
+map:
+  projection: {parallels: [24, 46], center: 108}
+  units_bbox: [72, 16, 145, 55.5]
+  units_lat: 35
+  base_bbox: [67, 10, 148, 59]
+  relief_bbox: [67, 10, 148, 59]
+  view: [97, 18.1, 128.8, 43.2]
+  label_groups:
+    "華北": ["直隸", "山西"]
+    "山東": ["山東"]
+    "河南": ["河南"]
+    "陝西": ["陝西"]
+    "甘肅與寧夏": ["甘肅"]
+    "江淮": ["江蘇", "安徽"]
+    "浙江": ["浙江"]
+    "江西與福建": ["江西", "福建"]
+    "湖北與湖南": ["湖北", "湖南"]
+    "四川": ["四川"]
+    "廣東": ["廣東", "海南"]
+    "廣西": ["廣西"]
+    "雲南與貴州": ["雲南", "貴州"]
+    "東北": ["奉天", "吉林", "黑龍江"]
+    "內蒙古": ["漠南"]
+    "外蒙古": ["漠北"]
+    "新疆": ["新疆"]
+    "青藏高原": ["青藏"]
+    "臺灣": ["臺灣"]
+    "": ["周邊"]
+zhou_bbox:
+  直隸: [113, 35, 120.5, 42.6]
+  山東: [114.5, 34, 123, 39]
+  山西: [109.8, 34.4, 114.7, 41.8]
+  河南: [109.5, 31.1, 117, 37]
+  陝西: [105, 31.5, 112, 40.5]
+  甘肅: [93, 32, 109, 42]
+  江蘇: [116, 30.5, 122.5, 35.7]
+  安徽: [115, 29, 119.8, 35]
+  浙江: [117.5, 26.5, 123, 31.8]
+  江西: [113.5, 24.5, 118.8, 30.5]
+  湖北: [108, 28.5, 117, 33.8]
+  湖南: [108, 24, 115, 31]
+  四川: [97.5, 25.5, 110, 34]
+  福建: [115.5, 22.5, 121, 28.5]
+  廣東: [108.5, 18, 118, 26]
+  廣西: [104, 21, 112.7, 27]
+  雲南: [97, 21, 106, 29]
+  貴州: [103, 24, 110.3, 30]
+  漠南: [68, 14, 144, 56]
+  漠北: [68, 14, 144, 56]
+  青藏: [68, 14, 144, 56]
+  臺灣: [68, 14, 144, 56]
+  周邊: [68, 14, 144, 56]
+  奉天: [117, 38, 130, 46]
+  吉林: [123, 41, 135, 49]
+  黑龍江: [116, 44, 136, 54]
+  新疆: [73, 34, 97, 50]
+  海南: [108, 17, 112, 21]
+units:
+  # 直隸
+  - {id: "roc1911.baoding", name: "保定府", zhou: "直隸", seat: "清苑縣", anchors: ["滿城縣", "安肅縣", "安州", "高陽縣", "完縣", "望都縣", "容城縣", "蠡縣", "博野縣", "唐縣", "祁州", "定興縣", "雄縣", "新城縣", "束鹿縣"]}
+  - {id: "roc1911.daming", name: "大名府", zhou: "直隸", seat: "元城", anchors: ["南樂縣", "清豐縣", "開州", "東明縣", "長垣縣"]}
+  - {id: "roc1911.ding", name: "定直隸州", zhou: "直隸", seat: "定州", anchors: ["曲陽縣", "深澤縣"]}
+  - {id: "roc1911.guangping", name: "廣平府", zhou: "直隸", seat: "永年縣", anchors: ["肥鄉縣", "曲周縣", "邯鄲縣", "雞澤縣", "成安縣", "廣平縣", "磁州", "威縣", "清河縣"]}
+  - {id: "roc1911.hejian", name: "河間府", zhou: "直隸", seat: "河間縣", anchors: ["肅寧縣", "獻縣", "任丘縣", "交河縣", "阜城縣", "東光縣", "景州", "吳橋縣", "寧津縣", "故城縣"]}
+  - {id: "roc1911.ji", name: "冀直隸州", zhou: "直隸", seat: "冀州", anchors: ["棗強縣", "衡水縣", "南宮縣", "新河縣", "武邑縣"]}
+  - {id: "roc1911.shen", name: "深直隸州", zhou: "直隸", seat: "深州", anchors: ["安平縣", "武強縣", "饒陽縣"]}
+  - {id: "roc1911.shunde", name: "順德府", zhou: "直隸", seat: "邢臺", anchors: ["沙河縣", "任縣", "南和縣", "唐山縣", "平鄉縣", "巨鹿縣", "廣宗縣"]}
+  - {id: "roc1911.shuntian", name: "順天府", zhou: "直隸", seat: "大興", anchors: ["固安縣", "香河縣", "涿州", "東安縣", "武清縣", "三河縣", "永清縣", "寶坻縣", "霸州", "薊州", "保定縣", "文安縣", "大城縣"]}
+  - {id: "roc1911.tianjin", name: "天津府", zhou: "直隸", seat: "天津縣", anchors: ["靜海縣", "青縣", "滄州", "鹽山縣", "南皮縣"]}
+  - {id: "roc1911.xuanhua", name: "宣化府", zhou: "直隸", seat: "宣化縣", anchors: ["保安州", "萬全縣", "龍門縣", "懷來縣", "赤城縣", "蔚州", "西寧縣"]}
+  - {id: "roc1911.yi", name: "易直隸州", zhou: "直隸", seat: "易州", anchors: ["淶水縣", "廣昌縣"]}
+  - {id: "roc1911.yongping", name: "永平府", zhou: "直隸", seat: "盧龍縣", anchors: ["灤州", "遷安縣", "撫寧縣", "昌黎縣", "樂亭縣", "臨榆縣"]}
+  - {id: "roc1911.zhao", name: "趙直隸州", zhou: "直隸", seat: "趙州", anchors: ["高邑縣", "柏鄉縣", "臨城縣", "隆平縣"]}
+  - {id: "roc1911.zhengding", name: "正定府", zhou: "直隸", seat: "正定縣", anchors: ["獲鹿縣", "靈壽縣", "欒城縣", "行唐縣", "新樂縣", "平山縣", "無極縣", "元氏縣", "晉州", "井陘縣", "贊皇縣", "阜平縣"]}
+  - {id: "roc1911.zunhua", name: "遵化直隸州", zhou: "直隸", seat: "遵化州", anchors: ["玉田縣", "豐潤縣"]}
+  # 山東
+  - {id: "roc1911.caozhou", name: "曹州府", zhou: "山東", seat: "荷澤縣", anchors: ["定陶縣", "曹縣", "城武縣", "濮州", "鄆城縣", "巨野縣", "單縣", "觀城縣", "朝城縣"]}
+  - {id: "roc1911.dengzhou", name: "登州府", zhou: "山東", seat: "蓬萊縣", anchors: ["黃縣", "棲霞縣", "福山縣", "招遠縣", "寧海州", "萊陽縣", "海陽縣", "文登縣", "榮成縣"]}
+  - {id: "roc1911.dongchang", name: "東昌府", zhou: "山東", seat: "聊城縣", anchors: ["博平縣", "堂邑縣", "茌平縣", "清平縣", "莘縣", "冠縣", "高唐州", "館陶縣"]}
+  - {id: "roc1911.jiao", name: "膠直隸州", zhou: "山東", seat: "膠州", anchors: ["高密縣", "即墨縣"]}
+  - {id: "roc1911.jinan", name: "濟南府", zhou: "山東", seat: "歷城", anchors: ["齊河縣", "長清縣", "濟陽縣", "禹城縣", "章丘縣", "臨邑縣", "齊東縣", "鄒平縣", "平原縣", "長山縣", "陵縣", "淄川縣", "德平縣", "德州"]}
+  - {id: "roc1911.jining", name: "濟寧直隸州", zhou: "山東", seat: "濟寧州", anchors: ["嘉祥縣", "金鄉縣"]}
+  - {id: "roc1911.laizhou", name: "萊州府", zhou: "山東", seat: "掖縣", anchors: ["平度州", "濰縣"]}
+  - {id: "roc1911.linqing", name: "臨清直隸州", zhou: "山東", seat: "臨清州", anchors: ["夏津縣", "武城縣", "丘縣"]}
+  - {id: "roc1911.qingzhou", name: "青州府", zhou: "山東", seat: "益都縣", anchors: ["臨朐縣", "臨淄縣", "壽光縣", "昌樂縣", "樂安縣", "博興縣", "博山縣", "高苑縣", "安丘縣", "諸城縣"]}
+  - {id: "roc1911.taian", name: "泰安府", zhou: "山東", seat: "泰安縣", anchors: ["肥城縣", "萊蕪縣", "平陰縣", "新泰縣", "東阿縣", "東平州"]}
+  - {id: "roc1911.wuding-sd", name: "武定府", zhou: "山東", seat: "惠民縣", anchors: ["陽信縣", "海豐縣", "青城縣", "樂陵縣", "利津縣"]}
+  - {id: "roc1911.yanzhou-sd", name: "兗州府", zhou: "山東", seat: "滋陽縣", anchors: ["曲阜縣", "鄒縣", "汶上縣", "泗水縣", "滕縣", "壽張縣", "嶧縣"]}
+  - {id: "roc1911.yizhou", name: "沂州府", zhou: "山東", seat: "蘭山縣", anchors: ["費縣", "蒙陰縣", "沂水縣", "日照縣"]}
+  # 山西
+  - {id: "roc1911.baode", name: "保德直隸州", zhou: "山西", seat: "保德州", anchors: ["河曲縣"]}
+  - {id: "roc1911.dai", name: "代直隸州", zhou: "山西", seat: "代州", anchors: ["崞縣", "繁峙縣", "五臺縣"]}
+  - {id: "roc1911.datong", name: "大同府", zhou: "山西", seat: "大同縣", anchors: ["懷仁縣", "陽高縣", "渾源州", "應州", "山陰縣", "天鎮縣", "廣靈縣", "靈丘縣"]}
+  - {id: "roc1911.fenzhou", name: "汾州府", zhou: "山西", seat: "汾陽縣", anchors: ["孝義縣", "介休縣", "平遙縣", "寧鄉縣", "永寧州", "石樓縣", "臨縣"]}
+  - {id: "roc1911.huo", name: "霍直隸州", zhou: "山西", seat: "霍州", anchors: ["靈石縣"]}
+  - {id: "roc1911.jiang", name: "絳直隸州", zhou: "山西", seat: "絳州", anchors: ["稷山縣", "聞喜縣", "絳縣", "河津縣", "垣曲縣"]}
+  - {id: "roc1911.jie-sx", name: "解直隸州", zhou: "山西", seat: "解州", anchors: ["安邑縣", "平陸縣", "芮城縣", "夏縣"]}
+  - {id: "roc1911.liao", name: "遼直隸州", zhou: "山西", seat: "遼州", anchors: ["和順縣", "榆社縣"]}
+  - {id: "roc1911.luan", name: "潞安府", zhou: "山西", seat: "長治縣", anchors: ["壺關縣", "潞城縣", "長子縣", "屯留縣", "襄垣縣", "黎城縣"]}
+  - {id: "roc1911.ningwu", name: "寧武府", zhou: "山西", seat: "寧武縣", anchors: ["神池縣", "五寨縣", "偏關縣"]}
+  - {id: "roc1911.pingding", name: "平定直隸州", zhou: "山西", seat: "平定州", anchors: ["壽陽縣"]}
+  - {id: "roc1911.pingyang", name: "平陽府", zhou: "山西", seat: "臨汾縣", anchors: ["襄陵縣", "洪洞縣", "浮山縣", "太平縣", "翼城縣", "岳陽縣", "曲沃縣", "鄉寧縣", "汾西縣"]}
+  - {id: "roc1911.puzhou", name: "蒲州府", zhou: "山西", seat: "永濟縣", anchors: ["虞鄉縣", "臨晉縣", "猗氏縣", "榮河縣", "萬泉縣"]}
+  - {id: "roc1911.qin", name: "沁直隸州", zhou: "山西", seat: "沁州", anchors: ["武鄉縣", "沁源縣"]}
+  - {id: "roc1911.shuoping", name: "朔平府", zhou: "山西", seat: "右玉縣", anchors: ["左云縣", "平魯縣", "朔州"]}
+  - {id: "roc1911.taiyuan", name: "太原府", zhou: "山西", seat: "陽曲縣", anchors: ["榆次縣", "徐溝縣", "太谷縣", "交城縣", "祁縣", "文水縣", "岢嵐州", "興縣"]}
+  - {id: "roc1911.xi", name: "隰直隸州", zhou: "山西", seat: "隰州", anchors: ["永和縣", "蒲縣"]}
+  - {id: "roc1911.xin", name: "忻直隸州", zhou: "山西", seat: "忻州", anchors: ["定襄縣", "靜樂縣"]}
+  - {id: "roc1911.zezhou", name: "澤州府", zhou: "山西", seat: "鳳臺縣", anchors: ["高平縣", "陽城縣", "陵川縣", "沁水縣"]}
+  # 河南
+  - {id: "roc1911.chenzhou-he", name: "陳州府", zhou: "河南", seat: "淮寧縣", anchors: ["西華縣", "商水縣", "太康縣", "扶溝縣", "項城縣", "沈丘縣"]}
+  - {id: "roc1911.guang", name: "光直隸州", zhou: "河南", seat: "光州", anchors: ["光山縣", "息縣", "商城縣", "固始縣"]}
+  - {id: "roc1911.guide", name: "歸德府", zhou: "河南", seat: "商丘縣", anchors: ["寧陵縣", "虞城縣", "柘城縣", "睢州", "夏邑縣", "鹿邑縣", "考城縣"]}
+  - {id: "roc1911.henan", name: "河南府", zhou: "河南", seat: "洛陽縣", anchors: ["孟津縣", "新安縣", "宜陽縣", "偃師縣", "鞏縣", "登封縣", "澠池縣", "嵩縣", "永寧縣"]}
+  - {id: "roc1911.huaiqing", name: "懷慶府", zhou: "河南", seat: "河內縣", anchors: ["溫縣", "孟縣", "修武縣", "原武縣", "陽武縣"]}
+  - {id: "roc1911.kaifeng", name: "開封府", zhou: "河南", seat: "祥符", anchors: ["陳留縣", "中牟縣", "通許縣", "杞縣", "洧川縣", "新鄭縣", "鄢陵縣"]}
+  - {id: "roc1911.nanyang", name: "南陽府", zhou: "河南", seat: "南陽縣", anchors: ["唐縣", "南召縣", "新野縣", "內鄉縣", "泌陽縣", "葉縣", "桐柏縣", "舞陽縣"]}
+  - {id: "roc1911.ru", name: "汝直隸州", zhou: "河南", seat: "汝州", anchors: ["寶豐縣", "郟縣", "魯山縣"]}
+  - {id: "roc1911.runing", name: "汝寧府", zhou: "河南", seat: "汝陽縣", anchors: ["上蔡縣", "遂平縣", "確山縣", "正陽縣", "西平縣", "新蔡縣", "羅山縣", "信陽州"]}
+  - {id: "roc1911.shanzhou", name: "陝直隸州", zhou: "河南", seat: "陜州", anchors: ["靈寶縣", "閿鄉縣", "盧氏縣"]}
+  - {id: "roc1911.weihui", name: "衛輝府", zhou: "河南", seat: "汲縣", anchors: ["輝縣", "延津縣", "獲嘉縣", "滑縣", "封丘縣", "浚縣"]}
+  - {id: "roc1911.xichuan", name: "淅川直隸廳", zhou: "河南", seat: "淅川廳"}
+  - {id: "roc1911.xu", name: "許直隸州", zhou: "河南", seat: "許州", anchors: ["長葛縣", "襄城縣", "郾城縣"]}
+  - {id: "roc1911.zhangde", name: "彰德府", zhou: "河南", seat: "安陽縣", anchors: ["湯陰縣", "臨漳縣", "林縣", "內黃縣", "武安縣"]}
+  - {id: "roc1911.zheng", name: "鄭直隸州", zhou: "河南", seat: "鄭州", anchors: ["滎澤縣", "滎陽縣", "汜水縣"]}
+  # 陝西
+  - {id: "roc1911.bin", name: "邠直隸州", zhou: "陝西", seat: "邠州", anchors: ["三水縣", "長武縣", "淳化縣"]}
+  - {id: "roc1911.fengxiang", name: "鳳翔府", zhou: "陝西", seat: "鳳翔縣", anchors: ["岐山縣", "汧陽縣", "寶雞縣", "郿縣"]}
+  - {id: "roc1911.fu", name: "鄜直隸州", zhou: "陝西", seat: "鄜州", anchors: ["洛川縣", "中部縣", "宜君縣"]}
+  - {id: "roc1911.hanzhong", name: "漢中府", zhou: "陝西", seat: "南鄭縣", anchors: ["褒城縣", "城固縣", "沔縣", "洋縣", "留壩廳", "西鄉縣", "寧羌州", "略陽縣", "定遠廳", "鳳縣"]}
+  - {id: "roc1911.qian", name: "乾直隸州", zhou: "陝西", seat: "乾州", anchors: ["武功縣", "永壽縣"]}
+  - {id: "roc1911.shang", name: "商直隸州", zhou: "陝西", seat: "商州", anchors: ["山陽縣", "鎮安縣", "商南縣"]}
+  - {id: "roc1911.suide", name: "綏德直隸州", zhou: "陝西", seat: "綏德州", anchors: ["米脂縣", "吳堡縣", "清澗縣"]}
+  - {id: "roc1911.tongzhou-sn", name: "同州府", zhou: "陝西", seat: "大荔縣", anchors: ["朝邑縣", "華陰縣", "華州", "蒲城縣", "潼關廳", "澄城縣", "郃陽縣", "白水縣", "韓城縣"]}
+  - {id: "roc1911.xian", name: "西安府", zhou: "陝西", seat: "長安縣", anchors: ["臨潼縣", "涇陽縣", "高陵縣", "鄠縣", "藍田縣", "三原縣", "興平縣", "醴泉縣", "渭南縣", "富平縣", "孝義廳", "盩厔縣"]}
+  - {id: "roc1911.xingan", name: "興安府", zhou: "陝西", seat: "安康縣", anchors: ["洵陽縣", "平利縣", "紫陽縣", "漢陰廳", "石泉縣", "白河縣"]}
+  - {id: "roc1911.yanan", name: "延安府", zhou: "陝西", seat: "膚施縣", anchors: ["安塞縣", "甘泉縣", "安定縣", "宜川縣", "定邊縣"]}
+  - {id: "roc1911.yulin", name: "榆林府", zhou: "陝西", seat: "榆林縣", anchors: ["懷遠縣", "葭州", "神木縣"]}
+  # 甘肅
+  - {id: "roc1911.anxi", name: "安西直隸州", zhou: "甘肅", seat: "安西州"}
+  - {id: "roc1911.ganzhou-gs", name: "甘州府", zhou: "甘肅", seat: "張掖縣", anchors: ["山丹縣"]}
+  - {id: "roc1911.gongchang", name: "鞏昌府", zhou: "甘肅", seat: "隴西縣", anchors: ["寧遠縣", "伏羌縣", "岷州", "會寧縣", "洮州廳", "西和縣"]}
+  - {id: "roc1911.guyuan", name: "固原直隸州", zhou: "甘肅", seat: "固原州"}
+  - {id: "roc1911.huapingchuan", name: "化平川直隸廳", zhou: "甘肅", seat: "化平川廳"}
+  - {id: "roc1911.jie-gs", name: "階直隸州", zhou: "甘肅", seat: "階州"}
+  - {id: "roc1911.jing-gs", name: "涇直隸州", zhou: "甘肅", seat: "涇州"}
+  - {id: "roc1911.lanzhou", name: "蘭州府", zhou: "甘肅", seat: "臯蘭縣", anchors: ["金縣", "狄道州", "靖遠縣", "渭源縣"]}
+  - {id: "roc1911.liangzhou", name: "涼州府", zhou: "甘肅", seat: "武威縣", anchors: ["永昌縣"]}
+  - {id: "roc1911.ningxia", name: "寧夏府", zhou: "甘肅", seat: "寧夏縣", anchors: ["寧朔縣", "靈州", "平羅縣"]}
+  - {id: "roc1911.pingliang", name: "平涼府", zhou: "甘肅", seat: "平涼縣", anchors: ["華亭縣"]}
+  - {id: "roc1911.qingyang", name: "慶陽府", zhou: "甘肅", seat: "安化縣", anchors: ["環縣"]}
+  - {id: "roc1911.qinzhou-gs", name: "秦直隸州", zhou: "甘肅", seat: "秦州"}
+  - {id: "roc1911.su", name: "肅直隸州", zhou: "甘肅", seat: "肅州"}
+  - {id: "roc1911.xining", name: "西寧府", zhou: "甘肅", seat: "西寧縣", anchors: ["大通縣", "碾伯縣", "巴燕戎格廳", "循化廳"]}
+  # 江蘇
+  - {id: "roc1911.changzhou", name: "常州府", zhou: "江蘇", seat: "武進縣", anchors: ["江陰縣", "靖江縣", "無錫縣", "金匱縣", "宜興縣", "荊溪縣"]}
+  - {id: "roc1911.hai", name: "海直隸州", zhou: "江蘇", seat: "海州", anchors: ["贛榆縣", "沭陽縣"]}
+  - {id: "roc1911.haimen", name: "海門直隸廳", zhou: "江蘇", seat: "海門廳"}
+  - {id: "roc1911.huaian", name: "淮安府", zhou: "江蘇", seat: "山陽縣", anchors: ["清河縣", "安東縣", "桃源縣", "阜寧縣", "鹽城縣"]}
+  - {id: "roc1911.jiangning", name: "江寧府", zhou: "江蘇", seat: "上元", anchors: ["江浦縣", "六合縣", "句容縣", "溧水縣", "高淳縣"]}
+  - {id: "roc1911.songjiang", name: "松江府", zhou: "江蘇", seat: "婁縣", anchors: ["金山縣", "青浦縣", "上海縣", "奉賢縣", "川沙廳", "南匯縣"]}
+  - {id: "roc1911.suzhou", name: "蘇州府", zhou: "江蘇", seat: "吳縣", anchors: ["吳江縣", "震澤縣", "昆山縣", "新陽縣", "太湖廳", "靖湖廳", "常熟縣", "昭文縣"]}
+  - {id: "roc1911.taicang", name: "太倉直隸州", zhou: "江蘇", seat: "鎮洋縣", anchors: ["嘉定縣", "崇明縣", "寶山縣"]}
+  - {id: "roc1911.tongzhou-js", name: "通直隸州", zhou: "江蘇", seat: "通州", anchors: ["如皋縣", "泰興縣"]}
+  - {id: "roc1911.xuzhou", name: "徐州府", zhou: "江蘇", seat: "銅山", anchors: ["蕭縣", "沛縣", "豐縣", "邳州", "碭山縣", "睢寧縣", "宿遷縣"]}
+  - {id: "roc1911.yangzhou", name: "揚州府", zhou: "江蘇", seat: "江都縣", anchors: ["揚子縣", "高郵州", "泰州", "興化縣", "東臺縣", "寶應縣"]}
+  - {id: "roc1911.zhenjiang", name: "鎮江府", zhou: "江蘇", seat: "丹徒縣", anchors: ["丹陽縣", "太平廳", "金墰縣", "溧陽縣"]}
+  # 安徽
+  - {id: "roc1911.anqing", name: "安慶府", zhou: "安徽", seat: "懷寧縣", anchors: ["潛山縣", "望江縣", "桐城縣", "太湖縣", "宿松縣"]}
+  - {id: "roc1911.chizhou", name: "池州府", zhou: "安徽", seat: "貴池縣", anchors: ["青陽縣", "銅陵縣", "石埭縣", "東流縣"]}
+  - {id: "roc1911.chu", name: "滁直隸州", zhou: "安徽", seat: "滁州", anchors: ["來安縣", "全椒縣"]}
+  - {id: "roc1911.fengyang", name: "鳳陽府", zhou: "安徽", seat: "鳳陽縣", anchors: ["懷遠縣", "定遠縣", "靈壁縣", "壽州", "鳳臺縣", "宿州"]}
+  - {id: "roc1911.guangde", name: "廣德直隸州", zhou: "安徽", seat: "廣德州", anchors: ["建平縣"]}
+  - {id: "roc1911.he", name: "和直隸州", zhou: "安徽", seat: "和州", anchors: ["含山縣"]}
+  - {id: "roc1911.huizhou-ah", name: "徽州府", zhou: "安徽", seat: "歙縣", anchors: ["黟縣", "祁門縣", "婺源縣"]}
+  - {id: "roc1911.liuan", name: "六安直隸州", zhou: "安徽", seat: "六安州", anchors: ["霍山縣", "英山縣"]}
+  - {id: "roc1911.luzhou", name: "廬州府", zhou: "安徽", seat: "合肥縣", anchors: ["舒城縣", "巢縣", "廬江縣", "無為州"]}
+  - {id: "roc1911.ningguo", name: "寧國府", zhou: "安徽", seat: "宣城縣", anchors: ["南陵縣", "涇縣", "寧國縣", "旌德縣", "太平縣"]}
+  - {id: "roc1911.si", name: "泗直隸州", zhou: "安徽", seat: "泗州", anchors: ["五河縣", "盱眙縣", "天長縣"]}
+  - {id: "roc1911.taiping-ah", name: "太平府", zhou: "安徽", seat: "當涂縣", anchors: ["蕪湖縣", "繁昌縣"]}
+  - {id: "roc1911.yingzhou-ah", name: "潁州府", zhou: "安徽", seat: "阜陽縣", anchors: ["太和縣", "潁上縣", "渦陽縣", "蒙城縣", "亳州"]}
+  # 浙江
+  - {id: "roc1911.chuzhou", name: "處州府", zhou: "浙江", seat: "麗水縣", anchors: ["宣平縣", "松陽縣", "青田縣", "景寧縣", "遂昌縣", "龍泉縣", "慶元縣"]}
+  - {id: "roc1911.hangzhou", name: "杭州府", zhou: "浙江", seat: "錢塘縣", anchors: ["余杭縣", "富陽縣", "海寧州", "臨安縣", "新城縣", "於潛縣", "昌化縣"]}
+  - {id: "roc1911.huzhou", name: "湖州府", zhou: "浙江", seat: "烏程縣", anchors: ["長興縣", "德清縣", "武康縣", "安吉縣", "孝豐縣"]}
+  - {id: "roc1911.jiaxing", name: "嘉興府", zhou: "浙江", seat: "嘉興縣", anchors: ["嘉善縣", "桐鄉縣", "平湖縣", "海鹽縣", "石門縣"]}
+  - {id: "roc1911.jinhua", name: "金華府", zhou: "浙江", seat: "金華縣", anchors: ["蘭溪縣", "湯溪縣", "武義縣", "永康縣", "義烏縣", "浦江縣", "東陽縣"]}
+  - {id: "roc1911.ningbo", name: "寧波府", zhou: "浙江", seat: "鄞縣", anchors: ["鎮海縣", "奉化縣", "象山縣", "南田廳"]}
+  - {id: "roc1911.quzhou", name: "衢州府", zhou: "浙江", seat: "西安縣", anchors: ["龍游縣", "江山縣", "常山縣", "開化縣"]}
+  - {id: "roc1911.shaoxing", name: "紹興府", zhou: "浙江", seat: "會稽縣", anchors: ["蕭山縣", "上虞縣", "諸暨縣", "嵊縣", "新昌縣"]}
+  - {id: "roc1911.taizhou", name: "臺州府", zhou: "浙江", seat: "臨海縣", anchors: ["黃巖縣", "仙居縣", "寧海縣", "太平縣"]}
+  - {id: "roc1911.wenzhou", name: "溫州府", zhou: "浙江", seat: "永嘉縣", anchors: ["瑞安縣", "樂清縣", "平陽縣", "玉環廳", "泰順縣"]}
+  - {id: "roc1911.yanzhou-zj", name: "嚴州府", zhou: "浙江", seat: "建德縣", anchors: ["壽昌縣", "桐盧縣", "分水縣", "淳安縣", "遂安縣"]}
+  - {id: "roc1911.zhoushan", name: "定海直隸廳", zhou: "浙江", seat: "定海廳"}
+  # 江西
+  - {id: "roc1911.fuzhou-jx", name: "撫州府", zhou: "江西", seat: "臨川縣", anchors: ["東鄉縣", "崇仁縣", "金溪縣", "宜黃縣", "樂安縣"]}
+  - {id: "roc1911.ganzhou-jx", name: "贛州府", zhou: "江西", seat: "贛縣", anchors: ["雩都縣", "信豐縣", "興國縣", "會昌縣", "安遠縣", "龍南縣", "長寧縣", "定南廳"]}
+  - {id: "roc1911.guangxin", name: "廣信府", zhou: "江西", seat: "上饒縣", anchors: ["廣豐縣", "鉛山縣", "興安縣", "玉山縣", "弋陽縣", "貴溪縣"]}
+  - {id: "roc1911.jian", name: "吉安府", zhou: "江西", seat: "廬陵縣", anchors: ["吉水縣", "安福縣", "永豐縣", "永新縣", "萬安縣", "蓮花廳", "永寧縣"]}
+  - {id: "roc1911.jianchang-jx", name: "建昌府", zhou: "江西", seat: "南城縣", anchors: ["南豐縣", "瀘溪縣", "廣昌縣"]}
+  - {id: "roc1911.jiujiang", name: "九江府", zhou: "江西", seat: "德化縣", anchors: ["湖口縣", "瑞昌縣", "德安縣", "彭澤縣"]}
+  - {id: "roc1911.linjiang-jx", name: "臨江府", zhou: "江西", seat: "清江縣", anchors: ["新淦縣", "新喻縣", "峽江縣"]}
+  - {id: "roc1911.nanan", name: "南安府", zhou: "江西", seat: "大庾縣", anchors: ["崇義縣", "南康縣", "上猶縣"]}
+  - {id: "roc1911.nanchang", name: "南昌府", zhou: "江西", seat: "南昌縣", anchors: ["奉新縣", "進賢縣", "靖安縣", "豐城縣", "武寧縣", "義寧州", "銅鼓廳"]}
+  - {id: "roc1911.nankang", name: "南康府", zhou: "江西", seat: "星子縣", anchors: ["都昌縣", "建昌縣", "安義縣"]}
+  - {id: "roc1911.ningdu", name: "寧都直隸州", zhou: "江西", seat: "寧都州", anchors: ["石城縣"]}
+  - {id: "roc1911.raozhou", name: "饒州府", zhou: "江西", seat: "鄱陽縣", anchors: ["余干縣", "樂平縣", "萬年縣", "浮梁縣", "安仁縣", "德興縣"]}
+  - {id: "roc1911.ruijin", name: "瑞金（寧都州南部）", zhou: "江西", seat: "瑞金縣", aliases: [{"name": "寧都直隸州屬瑞金縣", "note": "中央蘇區與寧都州治分治"}]}
+  - {id: "roc1911.ruizhou", name: "瑞州府", zhou: "江西", seat: "高安縣", anchors: ["上高縣", "新昌縣"]}
+  - {id: "roc1911.yuanzhou-jx", name: "袁州府", zhou: "江西", seat: "宜春縣", anchors: ["分宜縣", "萬載縣", "萍鄉縣"]}
+  # 福建
+  - {id: "roc1911.funing", name: "福寧府", zhou: "福建", seat: "霞浦縣", anchors: ["福安縣", "寧德縣", "福鼎縣", "壽寧縣"]}
+  - {id: "roc1911.fuzhou", name: "福州府", zhou: "福建", seat: "閩縣", anchors: ["長樂縣", "連江縣", "福清縣", "永福縣", "閩清縣", "羅源縣", "古田縣", "屏南縣"]}
+  - {id: "roc1911.jianning", name: "建寧府", zhou: "福建", seat: "建安縣", anchors: ["建陽縣", "政和縣", "松溪縣", "崇安縣", "浦城縣"]}
+  - {id: "roc1911.jinmen", name: "金門", zhou: "福建", seat: "金門島", anchors: ["金門東部"], frontier: true}
+  - {id: "roc1911.longyan", name: "龍巖直隸州", zhou: "福建", seat: "龍巖州", anchors: ["漳平縣", "寧洋縣"]}
+  - {id: "roc1911.matsu", name: "馬祖列島", zhou: "福建", seat: "南竿", anchors: ["北竿"], frontier: true}
+  - {id: "roc1911.quanzhou", name: "泉州府", zhou: "福建", seat: "晉江縣", anchors: ["南安縣", "惠安縣", "安溪縣", "馬巷廳", "同安縣"]}
+  - {id: "roc1911.shaowu", name: "邵武府", zhou: "福建", seat: "邵武縣", anchors: ["光澤縣", "泰寧縣", "建寧縣"]}
+  - {id: "roc1911.tingzhou", name: "汀州府", zhou: "福建", seat: "長汀縣", anchors: ["連城縣", "寧化縣", "清流縣", "武平縣", "上杭縣", "歸化縣", "永定縣"]}
+  - {id: "roc1911.xinghua-fj", name: "興化府", zhou: "福建", seat: "莆田縣", anchors: ["仙游縣"]}
+  - {id: "roc1911.yanping", name: "延平府", zhou: "福建", seat: "南平縣", anchors: ["順昌縣", "沙縣", "尤溪縣", "將樂縣", "永安縣"]}
+  - {id: "roc1911.yongchun", name: "永春直隸州", zhou: "福建", seat: "永春州", anchors: ["德化縣", "大田縣"]}
+  - {id: "roc1911.zhangzhou", name: "漳州府", zhou: "福建", seat: "龍溪縣", anchors: ["長泰縣", "南靖縣", "海澄縣", "漳浦縣", "平和縣", "詔安縣"]}
+  # 湖北
+  - {id: "roc1911.anlu", name: "安陸府", zhou: "湖北", seat: "鐘祥縣", anchors: ["京山縣", "天門縣", "潛江縣"]}
+  - {id: "roc1911.dean", name: "德安府", zhou: "湖北", seat: "安陸縣", anchors: ["應城縣", "應山縣", "隨州"]}
+  - {id: "roc1911.hanyang", name: "漢陽府", zhou: "湖北", seat: "漢陽縣", anchors: ["黃陂縣", "漢川縣", "孝感縣", "沔陽州"]}
+  - {id: "roc1911.huangzhou-hb2", name: "黃州府", zhou: "湖北", seat: "黃岡縣", anchors: ["蘄水縣", "蘄州", "羅田縣", "廣濟縣", "麻城縣", "黃安縣", "黃梅縣"]}
+  - {id: "roc1911.jingmen", name: "荊門直隸州", zhou: "湖北", seat: "荊門州", anchors: ["當陽縣", "遠安縣"]}
+  - {id: "roc1911.jingzhou", name: "荊州府", zhou: "湖北", seat: "江陵縣", anchors: ["松滋縣", "公安縣", "枝江縣", "宜都縣", "石首縣", "監利縣"]}
+  - {id: "roc1911.shinan", name: "施南府", zhou: "湖北", seat: "施南府", anchors: ["宣恩縣", "建始縣", "利川縣", "咸豐縣", "來鳳縣"]}
+  - {id: "roc1911.wuchang", name: "武昌府", zhou: "湖北", seat: "江夏", anchors: ["武昌縣", "咸寧縣", "嘉魚縣", "大冶縣", "蒲圻縣", "通山縣", "崇陽縣", "興國州", "通城縣"]}
+  - {id: "roc1911.xiangyang", name: "襄陽府", zhou: "湖北", seat: "襄陽縣", anchors: ["宜城縣", "南漳縣", "棗陽縣", "光化縣", "均州"]}
+  - {id: "roc1911.yichang", name: "宜昌府", zhou: "湖北", seat: "宜昌府", anchors: ["長陽縣", "歸州", "興山縣", "長樂縣", "巴東縣", "鶴峰州", "恩施縣"]}
+  - {id: "roc1911.yunyang", name: "鄖陽府", zhou: "湖北", seat: "鄖縣", anchors: ["鄖西縣", "竹山縣", "房縣", "保康縣", "竹溪縣"]}
+  # 湖南
+  - {id: "roc1911.baoqing", name: "寶慶府", zhou: "湖南", seat: "邵陽縣", anchors: ["新化縣", "武岡州", "城步縣"]}
+  - {id: "roc1911.changde", name: "常德府", zhou: "湖南", seat: "武陵縣", anchors: ["桃源縣", "龍陽縣", "沅江縣"]}
+  - {id: "roc1911.changsha", name: "長沙府", zhou: "湖南", seat: "長沙", anchors: ["湘潭縣", "寧鄉縣", "湘陰縣", "瀏陽縣", "湘鄉縣", "益陽縣", "醴陵縣", "攸縣", "茶陵州"]}
+  - {id: "roc1911.chen", name: "郴直隸州", zhou: "湖南", seat: "郴州", anchors: ["永興縣", "興寧縣", "宜章縣", "桂陽縣", "桂東縣"]}
+  - {id: "roc1911.chenzhou-hn", name: "辰州府", zhou: "湖南", seat: "沅陵縣", anchors: ["瀘溪縣", "辰溪縣", "溆浦縣"]}
+  - {id: "roc1911.fenghuang-hn", name: "鳳凰直隸廳", zhou: "湖南", seat: "鳳凰廳"}
+  - {id: "roc1911.guiyang-hn", name: "桂陽直隸州", zhou: "湖南", seat: "桂陽州", anchors: ["嘉禾縣", "臨武縣", "藍山縣"]}
+  - {id: "roc1911.hengzhou", name: "衡州府", zhou: "湖南", seat: "清泉縣", anchors: ["衡山縣", "常寧縣", "耒陽縣", "安仁縣", "酃縣"]}
+  - {id: "roc1911.huangzhou-hn", name: "晃州直隸廳", zhou: "湖南", seat: "晃州廳"}
+  - {id: "roc1911.jing-hn", name: "靖直隸州", zhou: "湖南", seat: "靖州", anchors: ["通道縣", "綏寧縣", "會同縣"]}
+  - {id: "roc1911.li", name: "澧直隸州", zhou: "湖南", seat: "澧州", anchors: ["石門縣", "安鄉縣", "慈利縣", "永定縣"]}
+  - {id: "roc1911.qianzhou", name: "乾州直隸廳", zhou: "湖南", seat: "乾州廳"}
+  - {id: "roc1911.yongshunxian", name: "永順府", zhou: "湖南", seat: "永順縣", anchors: ["保靖縣", "桑植縣", "龍山縣"]}
+  - {id: "roc1911.yongsui", name: "永綏直隸廳", zhou: "湖南", seat: "永綏廳"}
+  - {id: "roc1911.yongzhou", name: "永州府", zhou: "湖南", seat: "零陵縣", anchors: ["東安縣", "祁陽縣", "新田縣", "寧遠縣", "道州", "永明縣", "江華縣"]}
+  - {id: "roc1911.yuanzhou-hn", name: "沅州府", zhou: "湖南", seat: "芷江縣", anchors: ["黔陽縣", "麻陽縣"]}
+  - {id: "roc1911.yuezhou", name: "岳州府", zhou: "湖南", seat: "巴陵縣", anchors: ["臨湘縣", "華容縣", "平江縣"]}
+  # 四川
+  - {id: "roc1911.baan", name: "巴安府", zhou: "四川", seat: "巴安府", anchors: ["三壩廳", "鹽井縣", "定鄉縣"]}
+  - {id: "roc1911.baoning", name: "保寧府", zhou: "四川", seat: "閬中縣", anchors: ["蒼溪縣", "南部縣", "昭化縣", "廣元縣", "南江縣", "通江縣"]}
+  - {id: "roc1911.chengdu", name: "成都府", zhou: "四川", seat: "成都", anchors: ["雙流縣", "新都縣", "溫江縣", "郫縣", "新繁縣", "金堂縣", "新津縣", "彭縣", "簡州", "什邡縣"]}
+  - {id: "roc1911.chongqing", name: "重慶府", zhou: "四川", seat: "巴縣", anchors: ["江津縣", "銅梁縣", "永川縣", "南川縣", "大足縣", "定遠縣", "榮昌縣"]}
+  - {id: "roc1911.dengke", name: "登科府", zhou: "四川", seat: "春科司", anchors: ["德化州", "同普縣", "白玉州", "甘孜委員", "瞻對委員", "章谷委員", "江卡委員", "桑昂委員"]}
+  - {id: "roc1911.jiading", name: "嘉定府", zhou: "四川", seat: "樂山縣", anchors: ["峨眉縣", "犍為縣", "洪雅縣", "榮縣", "威遠縣"]}
+  - {id: "roc1911.kangding", name: "康定府", zhou: "四川", seat: "明正司", anchors: ["瀘定橋委員", "河口縣", "稻成縣"]}
+  - {id: "roc1911.kuizhou", name: "夔州府", zhou: "四川", seat: "奉節縣", anchors: ["巫山縣", "大寧縣", "雲陽縣", "開縣", "萬縣"]}
+  - {id: "roc1911.lifan", name: "理番直隸廳", zhou: "四川", seat: "理番直隸廳"}
+  - {id: "roc1911.longan", name: "龍安府", zhou: "四川", seat: "平武縣", anchors: ["江油縣", "彰明縣"]}
+  - {id: "roc1911.lu", name: "瀘直隸州", zhou: "四川", seat: "瀘州"}
+  - {id: "roc1911.mao", name: "茂直隸州", zhou: "四川", seat: "茂州"}
+  - {id: "roc1911.maogong", name: "懋功直隸廳", zhou: "四川", seat: "懋功廳"}
+  - {id: "roc1911.mei", name: "眉直隸州", zhou: "四川", seat: "眉州"}
+  - {id: "roc1911.mian", name: "綿直隸州", zhou: "四川", seat: "綿州"}
+  - {id: "roc1911.ningyuan", name: "寧遠府", zhou: "四川", seat: "西昌縣", anchors: ["昭覺縣", "冕寧縣", "鹽源縣", "越嶲廳", "會理州"], aliases: [{"name": "西昌", "note": "府治，1949 年底國軍駐守"}]}
+  - {id: "roc1911.qiong", name: "邛直隸州", zhou: "四川", seat: "邛州"}
+  - {id: "roc1911.shizhu", name: "石砫直隸廳", zhou: "四川", seat: "石砫廳"}
+  - {id: "roc1911.shunqing", name: "順慶府", zhou: "四川", seat: "南充縣", anchors: ["西充縣", "岳池縣", "營山縣", "廣安州", "鄰水縣"]}
+  - {id: "roc1911.songpan", name: "松潘直隸廳", zhou: "四川", seat: "松潘廳"}
+  - {id: "roc1911.suiding", name: "綏定府", zhou: "四川", seat: "達縣", anchors: ["東鄉縣", "新寧縣", "大竹縣", "渠縣", "太平縣", "城口廳"]}
+  - {id: "roc1911.tongchuan", name: "潼川府", zhou: "四川", seat: "三臺縣|三台縣", anchors: ["射洪縣", "鹽亭縣", "中江縣", "蓬溪縣", "樂至縣", "安嶽縣"]}
+  - {id: "roc1911.xuzhou-sc", name: "敘州府", zhou: "四川", seat: "宜賓縣", anchors: ["南溪縣", "慶符縣", "高縣", "屏山縣", "珙縣", "長寧縣", "富順縣", "筠連縣", "隆昌縣", "馬邊廳", "雷波廳"]}
+  - {id: "roc1911.yazhou", name: "雅州府", zhou: "四川", seat: "雅安縣", anchors: ["名山縣", "天全州", "清溪縣"]}
+  - {id: "roc1911.yongning", name: "永寧直隸州", zhou: "四川", seat: "永寧州"}
+  - {id: "roc1911.youyang", name: "酉陽直隸州", zhou: "四川", seat: "酉陽州"}
+  - {id: "roc1911.zhong", name: "忠直隸州", zhou: "四川", seat: "忠州"}
+  - {id: "roc1911.zi", name: "資直隸州", zhou: "四川", seat: "資州"}
+  # 廣東
+  - {id: "roc1911.chaozhou", name: "潮州府", zhou: "廣東", seat: "海陽縣", anchors: ["澄海縣", "揭陽縣", "饒平縣", "潮陽縣", "普寧縣", "豐順縣", "惠來縣", "大埔縣"]}
+  - {id: "roc1911.chixi", name: "赤溪直隸廳", zhou: "廣東", seat: "赤溪廳"}
+  - {id: "roc1911.fogang", name: "佛岡直隸廳", zhou: "廣東", seat: "佛岡廳"}
+  - {id: "roc1911.gaozhou", name: "高州府", zhou: "廣東", seat: "茂名縣", anchors: ["信宜縣", "化州", "電白縣", "吳川縣"]}
+  - {id: "roc1911.guangzhou", name: "廣州府", zhou: "廣東", seat: "番禺", anchors: ["順德縣", "三水縣", "花縣", "東莞縣", "增城縣", "從化縣", "香山縣", "清遠縣", "新會縣", "新安縣", "龍門縣"]}
+  - {id: "roc1911.huizhou-gd", name: "惠州府", zhou: "廣東", seat: "歸善縣", anchors: ["博羅縣", "河源縣", "海豐縣", "陸豐縣", "龍川縣", "連平州", "和平縣"]}
+  - {id: "roc1911.jiaying", name: "嘉應直隸州", zhou: "廣東", seat: "嘉應州", anchors: ["鎮平縣", "長樂縣", "平遠縣"]}
+  - {id: "roc1911.leizhou", name: "雷州府", zhou: "廣東", seat: "海康縣", anchors: ["遂溪縣", "徐聞縣"]}
+  - {id: "roc1911.lian", name: "連直隸州", zhou: "廣東", seat: "連州", anchors: ["陽山縣"]}
+  - {id: "roc1911.lianshan", name: "連山直隸廳", zhou: "廣東", seat: "連山廳"}
+  - {id: "roc1911.lianzhou", name: "廉州府", zhou: "廣東", seat: "合浦縣", anchors: ["靈山縣"]}
+  - {id: "roc1911.luoding", name: "羅定直隸州", zhou: "廣東", seat: "羅定州", anchors: ["西寧縣"]}
+  - {id: "roc1911.nanao", name: "南澳直隸廳", zhou: "廣東", seat: "南澳廳"}
+  - {id: "roc1911.nanxiong", name: "南雄直隸州", zhou: "廣東", seat: "南雄州", anchors: ["始興縣"]}
+  - {id: "roc1911.qinzhou-gd", name: "欽直隸州", zhou: "廣東", seat: "欽州", anchors: ["防城縣"]}
+  - {id: "roc1911.shaozhou", name: "韶州府", zhou: "廣東", seat: "曲江縣", anchors: ["乳源縣", "仁化縣", "樂昌縣", "翁源縣", "英德縣"]}
+  - {id: "roc1911.yangjiang", name: "陽江直隸廳", zhou: "廣東", seat: "陽江廳"}
+  - {id: "roc1911.zhaoqing", name: "肇慶府", zhou: "廣東", seat: "高要縣", anchors: ["高明縣", "四會縣", "新興縣", "鶴山縣", "德慶州", "開平縣", "廣寧縣", "封川縣", "恩平縣", "開建縣"]}
+  # 海南
+  - {id: "roc1911.hainan", name: "瓊州府", zhou: "海南", seat: "瓊山縣", anchors: ["澄邁縣", "文昌縣", "臨高縣", "會同縣", "樂會縣", "儋州", "萬州", "陵水縣", "昌化縣"]}
+  # 廣西
+  - {id: "roc1911.baise", name: "百色直隸廳", zhou: "廣西", seat: "百色廳"}
+  - {id: "roc1911.guilin", name: "桂林府", zhou: "廣西", seat: "臨桂", anchors: ["靈川縣", "義寧縣", "永福縣", "興安縣", "陽朔縣", "龍勝廳", "灌陽縣", "中渡廳", "全州"]}
+  - {id: "roc1911.guishun", name: "歸順直隸州", zhou: "廣西", seat: "歸順州"}
+  - {id: "roc1911.liuzhou", name: "柳州府", zhou: "廣西", seat: "馬平縣", anchors: ["雒容縣", "柳城縣", "象州", "來賓縣", "羅城縣", "融縣", "懷遠縣"]}
+  - {id: "roc1911.nanning", name: "南寧府", zhou: "廣西", seat: "宣化縣", anchors: ["新寧州", "永淳縣", "隆安縣", "忠州土州", "橫州", "果化土州"]}
+  - {id: "roc1911.pingle", name: "平樂府", zhou: "廣西", seat: "平樂縣", anchors: ["恭城縣", "荔浦縣", "修仁縣", "永安州", "昭平縣", "富川縣", "賀縣", "信都廳"]}
+  - {id: "roc1911.qingyuan", name: "慶遠府", zhou: "廣西", seat: "宜山縣", anchors: ["天河縣", "思恩縣", "河池州", "東蘭州"]}
+  - {id: "roc1911.shangsi", name: "上思直隸廳", zhou: "廣西", seat: "上思廳"}
+  - {id: "roc1911.sicheng", name: "泗城府", zhou: "廣西", seat: "泗城府"}
+  - {id: "roc1911.sien", name: "思恩府", zhou: "廣西", seat: "思恩府", anchors: ["武緣縣", "上林縣", "賓州", "遷江縣"]}
+  - {id: "roc1911.taiping-gx", name: "太平府", zhou: "廣西", seat: "江州", anchors: ["左州", "寧明州", "龍州廳", "養利州", "永康州"]}
+  - {id: "roc1911.wuzhou", name: "梧州府", zhou: "廣西", seat: "蒼梧縣", anchors: ["藤縣", "岑溪縣", "懷集縣", "容縣"]}
+  - {id: "roc1911.xunzhou", name: "潯州府", zhou: "廣西", seat: "潯州府"}
+  - {id: "roc1911.yulinzhili", name: "郁林直隸州", zhou: "廣西", seat: "郁林州", anchors: ["北流縣", "興業縣", "陸川縣", "博白縣"]}
+  - {id: "roc1911.zhenan", name: "鎮安府", zhou: "廣西", seat: "天保縣", anchors: ["向武土州", "都康土州", "奉議州"]}
+  # 雲南
+  - {id: "roc1911.chengjiang", name: "澄江府", zhou: "雲南", seat: "河陽縣", anchors: ["新興州"]}
+  - {id: "roc1911.chuxiong", name: "楚雄府", zhou: "雲南", seat: "楚雄縣", anchors: ["廣通縣", "鎮南州", "定遠縣", "南安州", "大姚縣"]}
+  - {id: "roc1911.dali", name: "大理府", zhou: "雲南", seat: "太和縣", anchors: ["趙州", "鄧川州", "賓川州", "雲南縣", "浪穹縣", "雲龍州"]}
+  - {id: "roc1911.dongchuan", name: "東川府", zhou: "雲南", seat: "會澤縣", anchors: ["巧家廳"]}
+  - {id: "roc1911.guangnan", name: "廣南府", zhou: "雲南", seat: "寶寧縣", anchors: ["富州"]}
+  - {id: "roc1911.guangxi", name: "廣西直隸州", zhou: "雲南", seat: "廣西州", anchors: ["丘北縣"]}
+  - {id: "roc1911.jingdong", name: "景東直隸廳", zhou: "雲南", seat: "景東廳"}
+  - {id: "roc1911.kaihua", name: "開化府", zhou: "雲南", seat: "文山縣", anchors: ["安平廳"]}
+  - {id: "roc1911.lijiang", name: "麗江府", zhou: "雲南", seat: "麗江縣", anchors: ["鶴慶州", "劍川州", "維西廳", "中甸廳"]}
+  - {id: "roc1911.linan", name: "臨安府", zhou: "雲南", seat: "建水縣", anchors: ["石屏州", "通海縣", "蒙自縣", "河西縣", "寧州", "嶍峨縣"]}
+  - {id: "roc1911.menghua", name: "蒙化直隸廳", zhou: "雲南", seat: "蒙化廳"}
+  - {id: "roc1911.puer", name: "普洱府", zhou: "雲南", seat: "寧洱縣", anchors: ["威遠廳"]}
+  - {id: "roc1911.qujing", name: "曲靖府", zhou: "雲南", seat: "南寧縣", anchors: ["宣威州"]}
+  - {id: "roc1911.shunning", name: "順寧府", zhou: "雲南", seat: "順寧府"}
+  - {id: "roc1911.wuding-yn", name: "武定直隸州", zhou: "雲南", seat: "祿勸縣", anchors: ["元謀縣"]}
+  - {id: "roc1911.yongbei", name: "永北直隸廳", zhou: "雲南", seat: "永北廳", anchors: ["華坪縣"]}
+  - {id: "roc1911.yongchang", name: "永昌府", zhou: "雲南", seat: "保山縣", anchors: ["永平縣", "騰越廳", "龍陵廳", "永康州"]}
+  - {id: "roc1911.yuanjiang", name: "元江直隸州", zhou: "雲南", seat: "元江州", anchors: ["新平縣"]}
+  - {id: "roc1911.yunnan", name: "雲南府", zhou: "雲南", seat: "昆明", anchors: ["易門縣"]}
+  - {id: "roc1911.zhaotong", name: "昭通府", zhou: "雲南", seat: "恩安縣", anchors: ["綏江縣"]}
+  - {id: "roc1911.zhenbian", name: "鎮邊直隸廳", zhou: "雲南", seat: "鎮邊廳"}
+  - {id: "roc1911.zhenxiong", name: "鎮雄直隸州", zhou: "雲南", seat: "鎮雄州"}
+  - {id: "roc1911.zhenyuan-yn", name: "鎮沅直隸廳", zhou: "雲南", seat: "鎮沅廳"}
+  # 貴州
+  - {id: "roc1911.anshun", name: "安順府", zhou: "貴州", seat: "普定縣", anchors: ["鎮寧州", "安平縣", "永寧州", "郎岱廳", "歸化廳", "清鎮縣"]}
+  - {id: "roc1911.dading", name: "大定府", zhou: "貴州", seat: "大定府", anchors: ["畢節縣", "黔西州", "平遠州", "水城廳", "威寧州"]}
+  - {id: "roc1911.duyun", name: "都勻府", zhou: "貴州", seat: "都勻縣", anchors: ["八寨廳", "麻哈州", "獨山州", "清平縣", "丹江廳", "都江廳", "荔波縣"]}
+  - {id: "roc1911.guiyang-gz", name: "貴陽府", zhou: "貴州", seat: "貴築縣", anchors: ["龍裏縣", "修文縣", "貴定縣", "定番州", "廣順州", "開州", "羅斛廳"]}
+  - {id: "roc1911.liping", name: "黎平府", zhou: "貴州", seat: "開泰縣", anchors: ["永從縣", "古州廳", "下江廳"]}
+  - {id: "roc1911.pingyue", name: "平越直隸州", zhou: "貴州", seat: "平越州"}
+  - {id: "roc1911.shiqian", name: "石阡府", zhou: "貴州", seat: "石阡府"}
+  - {id: "roc1911.sinan", name: "思南府", zhou: "貴州", seat: "思南府"}
+  - {id: "roc1911.sizhou", name: "思州府", zhou: "貴州", seat: "青溪縣", anchors: ["玉屏縣"]}
+  - {id: "roc1911.songtao", name: "松桃直隸廳", zhou: "貴州", seat: "松桃廳"}
+  - {id: "roc1911.tongren", name: "銅仁府", zhou: "貴州", seat: "銅仁縣"}
+  - {id: "roc1911.xingyi", name: "興義府", zhou: "貴州", seat: "興義府", anchors: ["貞豐州", "興義縣", "安南縣", "普安縣", "盤州廳"]}
+  - {id: "roc1911.zhenyuan-gz", name: "鎮遠府", zhou: "貴州", seat: "鎮遠縣", anchors: ["施秉縣", "臺拱廳|台拱廳", "清江廳", "黃平州", "天柱縣"]}
+  - {id: "roc1911.zunyi", name: "遵義府", zhou: "貴州", seat: "遵義縣", anchors: ["綏陽縣", "仁懷縣", "正安州", "赤水廳"]}
+  # 奉天
+  - {id: "roc1911.changbai", name: "長白府", zhou: "奉天", seat: "長白府", anchors: ["安圖縣", "撫松縣"]}
+  - {id: "roc1911.changtu", name: "昌圖府", zhou: "奉天", seat: "昌圖府", anchors: ["康平縣", "奉化縣", "懷德縣"]}
+  - {id: "roc1911.fenghuang-ft", name: "鳳凰直隸廳", zhou: "奉天", seat: "鳳凰廳"}
+  - {id: "roc1911.hailong", name: "海龍府", zhou: "奉天", seat: "海龍府", anchors: ["東平縣", "柳河縣", "西安縣", "西豐縣"], aliases: [{"name": "輝南直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.jinzhou", name: "錦州府", zhou: "奉天", seat: "錦州府", anchors: ["義州", "錦西廳", "寧遠州", "廣寧縣", "盤山廳", "綏中縣"]}
+  - {id: "roc1911.shenyang", name: "奉天府", zhou: "奉天", seat: "奉天府", anchors: ["撫順縣", "遼陽州", "本溪縣", "鐵嶺縣", "遼中縣", "開原縣", "海城縣", "蓋平縣", "金州廳"]}
+  - {id: "roc1911.taonan", name: "洮南府", zhou: "奉天", seat: "洮南府", anchors: ["靖安縣", "開通縣", "鎮東縣", "安廣縣"]}
+  - {id: "roc1911.xingjing", name: "興京府", zhou: "奉天", seat: "興京府", anchors: ["懷仁縣", "通化縣", "輯安縣", "臨江縣"]}
+  - {id: "roc1911.xinmin", name: "新民府", zhou: "奉天", seat: "新民府", anchors: ["彰武縣", "鎮安縣"], aliases: [{"name": "法庫門直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.yingkou", name: "營口直隸廳", zhou: "奉天", seat: "營口廳"}
+  - {id: "roc1911.zhuanghe", name: "莊河直隸廳", zhou: "奉天", seat: "莊河廳"}
+  # 吉林
+  - {id: "roc1911.binzhou", name: "賓州府", zhou: "吉林", seat: "賓州府", frontier: true}
+  - {id: "roc1911.changchun", name: "長春府", zhou: "吉林", seat: "長春", frontier: true}
+  - {id: "roc1911.jilin", name: "吉林府", zhou: "吉林", seat: "吉林", frontier: true}
+  - {id: "roc1911.linjiang-ne", name: "臨江府", zhou: "吉林", seat: "臨江府", frontier: true}
+  - {id: "roc1911.mishan", name: "密山府", zhou: "吉林", seat: "密山府", frontier: true}
+  - {id: "roc1911.ningan", name: "寧安府", zhou: "吉林", seat: "寧安府", frontier: true}
+  - {id: "roc1911.xincheng", name: "新城府", zhou: "吉林", seat: "新城府", frontier: true}
+  - {id: "roc1911.yanji", name: "延吉府", zhou: "吉林", seat: "延吉府", frontier: true}
+  - {id: "roc1911.yilan", name: "依蘭府", zhou: "吉林", seat: "依蘭府", frontier: true}
+  - {id: "roc1911.yitong", name: "伊通直隸州", zhou: "吉林", seat: "伊通州", frontier: true}
+  # 黑龍江
+  - {id: "roc1911.heihe", name: "黑河府", zhou: "黑龍江", seat: "黑河府", anchors: ["璦琿廳"], frontier: true, aliases: [{"name": "璦琿直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.hulan", name: "呼蘭府", zhou: "黑龍江", seat: "呼蘭府", anchors: ["蘭西縣", "巴彥州", "木蘭縣"], frontier: true}
+  - {id: "roc1911.hulunbuir", name: "呼倫貝爾", zhou: "黑龍江", seat: "呼倫廳", anchors: ["臚濱府"], frontier: true, aliases: [{"name": "臚濱府", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.nenjiang", name: "嫩江府", zhou: "黑龍江", seat: "嫩江府", anchors: ["訥河直隸廳"], frontier: true, aliases: [{"name": "訥河直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.qigihar", name: "龍江府", zhou: "黑龍江", seat: "龍江府", anchors: ["安達廳", "大賚廳", "肇州廳"], frontier: true, aliases: [{"name": "安達直隸廳", "note": "邊疆大格併入"}, {"name": "大賚直隸廳", "note": "邊疆大格併入"}, {"name": "肇州直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.suihua", name: "綏化府", zhou: "黑龍江", seat: "綏化府", anchors: ["余慶縣", "海倫府"], frontier: true, aliases: [{"name": "海倫府", "note": "邊疆大格併入"}]}
+  # 漠南
+  - {id: "roc1911.alashan", name: "阿拉善", zhou: "漠南", seat: "阿拉善", anchors: ["阿拉善附點1", "阿拉善附點2"], frontier: true}
+  - {id: "roc1911.chahar", name: "察哈爾", zhou: "漠南", seat: "察哈爾", anchors: ["察哈爾附點1", "察哈爾附點2"], frontier: true}
+  - {id: "roc1911.chaoyang", name: "朝陽府", zhou: "漠南", seat: "朝陽府", anchors: ["建昌縣"]}
+  - {id: "roc1911.chengde", name: "承德府", zhou: "漠南", seat: "承德府城", anchors: ["灤平縣", "平泉州", "豐寧縣"]}
+  - {id: "roc1911.chifeng", name: "赤峰直隸州", zhou: "漠南", seat: "赤峰州", anchors: ["開魯縣"]}
+  - {id: "roc1911.duolunnuoer", name: "多倫諾爾直隸廳", zhou: "漠南", seat: "多倫諾爾廳"}
+  - {id: "roc1911.dushikou", name: "獨石口直隸廳", zhou: "漠南", seat: "獨石口廳"}
+  - {id: "roc1911.ejin", name: "額濟納", zhou: "漠南", seat: "額濟納", anchors: ["額濟納附點1", "額濟納附點2"], frontier: true}
+  - {id: "roc1911.fengzhen", name: "豐鎮與集寧", zhou: "漠南", seat: "豐鎮", anchors: ["集寧", "陶林"], frontier: true}
+  - {id: "roc1911.guihua", name: "歸化城與綏遠城", zhou: "漠南", seat: "歸化城", anchors: ["土默特", "武川", "和林格爾"], frontier: true}
+  - {id: "roc1911.jerim", name: "哲里木盟", zhou: "漠南", seat: "哲里木盟", anchors: ["哲里木盟附點1", "哲里木盟附點2", "哲里木盟附點3"], frontier: true}
+  - {id: "roc1911.josotu", name: "卓索圖盟", zhou: "漠南", seat: "卓索圖盟", anchors: ["卓索圖盟附點1", "卓索圖盟附點2"], frontier: true}
+  - {id: "roc1911.juuda", name: "昭烏達盟", zhou: "漠南", seat: "昭烏達盟", anchors: ["昭烏達盟附點1", "昭烏達盟附點2"], frontier: true}
+  - {id: "roc1911.ordos", name: "伊克昭盟", zhou: "漠南", seat: "伊克昭盟", anchors: ["伊克昭盟附點1", "伊克昭盟附點2", "伊克昭盟附點3"], frontier: true}
+  - {id: "roc1911.shilingol", name: "錫林郭勒盟", zhou: "漠南", seat: "錫林郭勒盟", anchors: ["錫林郭勒盟附點1", "錫林郭勒盟附點2"], frontier: true}
+  - {id: "roc1911.ulanqab", name: "烏蘭察布盟", zhou: "漠南", seat: "烏蘭察布盟", anchors: ["烏蘭察布盟附點1", "烏蘭察布盟附點2", "烏蘭察布盟附點3"], frontier: true}
+  - {id: "roc1911.wuyuan", name: "五原與河套", zhou: "漠南", seat: "五原", anchors: ["臨河", "杭錦後旗"], frontier: true}
+  - {id: "roc1911.zhangjiakou", name: "張家口直隸廳", zhou: "漠南", seat: "張家口廳"}
+  # 漠北
+  - {id: "roc1911.jasagtu", name: "札薩克圖汗部", zhou: "漠北", seat: "札薩克圖汗部", anchors: ["札薩克圖汗部附點1", "札薩克圖汗部附點2"], frontier: true}
+  - {id: "roc1911.kobdo", name: "科布多", zhou: "漠北", seat: "科布多", anchors: ["科布多附點1", "科布多附點2", "科布多附點3"], frontier: true}
+  - {id: "roc1911.sain-noyan", name: "三音諾顏部", zhou: "漠北", seat: "三音諾顏部", anchors: ["三音諾顏部附點1", "三音諾顏部附點2"], frontier: true}
+  - {id: "roc1911.setsen", name: "車臣汗部", zhou: "漠北", seat: "車臣汗部", anchors: ["車臣汗部附點1", "車臣汗部附點2", "車臣汗部附點3"], frontier: true}
+  - {id: "roc1911.tannu", name: "唐努烏梁海", zhou: "漠北", seat: "唐努烏梁海", anchors: ["唐努烏梁海附點1", "唐努烏梁海附點2", "唐努烏梁海附點3"], frontier: true}
+  - {id: "roc1911.tushetu", name: "土謝圖汗部", zhou: "漠北", seat: "土謝圖汗部", anchors: ["土謝圖汗部附點1", "土謝圖汗部附點2", "土謝圖汗部附點3"], frontier: true}
+  - {id: "roc1911.uliastai", name: "烏里雅蘇臺", zhou: "漠北", seat: "烏里雅蘇臺", anchors: ["烏里雅蘇臺附點1"], frontier: true}
+  # 新疆
+  - {id: "roc1911.aksu", name: "溫宿府", zhou: "新疆", seat: "溫宿縣", anchors: ["拜城縣", "烏什廳"], frontier: true, aliases: [{"name": "烏什直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.altay", name: "阿爾泰", zhou: "新疆", seat: "承化寺", anchors: ["布爾津", "富蘊"], frontier: true}
+  - {id: "roc1911.hami", name: "哈密直隸廳", zhou: "新疆", seat: "哈密廳", anchors: ["鎮西廳"], frontier: true, aliases: [{"name": "鎮西直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.kashgar", name: "疏勒府", zhou: "新疆", seat: "疏附縣", anchors: ["伽師縣", "英吉沙爾廳"], frontier: true, aliases: [{"name": "英吉沙爾直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.khotan", name: "和闐直隸州", zhou: "新疆", seat: "和闐州", frontier: true}
+  - {id: "roc1911.kuche", name: "庫車直隸州", zhou: "新疆", seat: "庫車州", frontier: true}
+  - {id: "roc1911.tarbagatai", name: "塔爾巴哈臺直隸廳", zhou: "新疆", seat: "塔爾巴哈臺廳", frontier: true}
+  - {id: "roc1911.tulufan", name: "吐魯番直隸廳", zhou: "新疆", seat: "吐魯番廳", frontier: true}
+  - {id: "roc1911.urumqi", name: "迪化府", zhou: "新疆", seat: "迪化縣", anchors: ["昌吉縣", "阜康縣", "綏來縣", "孚遠縣", "奇臺縣", "庫爾喀喇烏蘇廳"], frontier: true, aliases: [{"name": "庫爾喀喇烏蘇直隸廳", "note": "邊疆大格併入"}]}
+  - {id: "roc1911.yanqi", name: "焉耆府", zhou: "新疆", seat: "焉耆府", anchors: ["新平縣", "輪臺縣", "婼羌縣"], frontier: true}
+  - {id: "roc1911.yarkand", name: "莎車府", zhou: "新疆", seat: "莎車府", anchors: ["葉城縣", "皮山縣", "巴楚州", "蒲犁廳"], frontier: true}
+  - {id: "roc1911.yili", name: "伊犁府", zhou: "新疆", seat: "綏定縣", anchors: ["寧遠縣", "精河廳"], frontier: true, aliases: [{"name": "精河直隸廳", "note": "邊疆大格併入"}]}
+  # 青藏
+  - {id: "roc1911.golok", name: "果洛河源", zhou: "青藏", seat: "果洛河源", anchors: ["果洛河源附點1", "果洛河源附點2"], frontier: true}
+  - {id: "roc1911.kham", name: "康區西部", zhou: "青藏", seat: "康區西部", anchors: ["康區西部附點1", "康區西部附點2"], frontier: true}
+  - {id: "roc1911.kokonor", name: "青海湖周邊", zhou: "青藏", seat: "青海湖周邊", anchors: ["青海湖周邊附點1", "青海湖周邊附點2", "青海湖周邊附點3"], frontier: true}
+  - {id: "roc1911.ngari", name: "阿里", zhou: "青藏", seat: "阿里", anchors: ["阿里附點1", "阿里附點2", "阿里附點3"], frontier: true}
+  - {id: "roc1911.u-tsang-east", name: "前藏", zhou: "青藏", seat: "前藏", anchors: ["前藏附點1", "前藏附點2", "前藏附點3", "前藏附點4"], frontier: true}
+  - {id: "roc1911.u-tsang-west", name: "後藏", zhou: "青藏", seat: "後藏", anchors: ["後藏附點1", "後藏附點2", "後藏附點3"], frontier: true}
+  - {id: "roc1911.yushu", name: "玉樹", zhou: "青藏", seat: "玉樹", anchors: ["玉樹附點1", "玉樹附點2"], frontier: true}
+  # 臺灣
+  - {id: "roc1911.penghu", name: "澎湖", zhou: "臺灣", seat: "澎湖", frontier: true}
+  - {id: "roc1911.taiwan-central", name: "臺灣中部", zhou: "臺灣", seat: "臺灣中部", anchors: ["臺灣中部附點1", "臺灣中部附點2"], frontier: true}
+  - {id: "roc1911.taiwan-east", name: "臺灣山地與東部", zhou: "臺灣", seat: "臺灣山地與東部", anchors: ["臺灣山地與東部附點1", "臺灣山地與東部附點2", "臺灣山地與東部附點3"], frontier: true}
+  - {id: "roc1911.taiwan-north", name: "臺灣北部", zhou: "臺灣", seat: "臺灣北部", anchors: ["臺灣北部附點1", "臺灣北部附點2", "臺灣北部附點3"], frontier: true}
+  - {id: "roc1911.taiwan-tainan", name: "臺灣府城及南部", zhou: "臺灣", seat: "臺灣府城及南部", anchors: ["臺灣府城及南部附點1", "臺灣府城及南部附點2", "臺灣府城及南部附點3"], frontier: true}
+  # 周邊
+  - {id: "roc1911.amur-coast", name: "黑龍江口東岸", zhou: "周邊", seat: "黑龍江口東岸", anchors: ["黑龍江口東岸附點1", "黑龍江口東岸附點2", "黑龍江口東岸附點3"], frontier: true}
+  - {id: "roc1911.amur-lower", name: "黑龍江下游北岸", zhou: "周邊", seat: "黑龍江下游北岸", anchors: ["黑龍江下游北岸附點1", "黑龍江下游北岸附點2", "黑龍江下游北岸附點3", "黑龍江下游北岸附點4"], frontier: true}
+  - {id: "roc1911.amur-north", name: "黑龍江北岸", zhou: "周邊", seat: "黑龍江北岸", anchors: ["黑龍江北岸附點1", "黑龍江北岸附點2", "黑龍江北岸附點3", "黑龍江北岸附點4"], frontier: true}
+  - {id: "roc1911.argun", name: "額爾古納東岸", zhou: "周邊", seat: "額爾古納東岸", anchors: ["額爾古納東岸附點1", "額爾古納東岸附點2"], frontier: true}
+  - {id: "roc1911.balkhash", name: "巴爾喀什湖東南", zhou: "周邊", seat: "巴爾喀什湖東南", anchors: ["巴爾喀什湖東南附點1", "巴爾喀什湖東南附點2", "巴爾喀什湖東南附點3"], frontier: true}
+  - {id: "roc1911.ili-west", name: "伊犁西境", zhou: "周邊", seat: "伊犁西境", anchors: ["伊犁西境附點1", "伊犁西境附點2"], frontier: true}
+  - {id: "roc1911.korea", name: "朝鮮半島南部", zhou: "周邊", seat: "漢城", anchors: ["仁川", "釜山", "大邱", "大田", "全州", "木浦", "江陵", "春川", "濟州"], frontier: true}
+  - {id: "roc1911.korea-n", name: "朝鮮半島北部", zhou: "周邊", seat: "平壤", anchors: ["新義州", "咸興", "清津", "元山", "沙里院"], frontier: true}
+  - {id: "roc1911.nerchinsk", name: "尼布楚", zhou: "周邊", seat: "尼布楚", anchors: ["尼布楚附點1", "尼布楚附點2"], frontier: true}
+  - {id: "roc1911.sakhalin-n", name: "庫頁島北部", zhou: "周邊", seat: "亞歷山德羅夫斯克", anchors: ["奧哈", "季莫夫斯克", "波羅奈河上游"], frontier: true}
+  - {id: "roc1911.sakhalin-s", name: "庫頁島南部", zhou: "周邊", seat: "豐原", anchors: ["大泊", "惠須取", "北界南側"], frontier: true}
+  - {id: "roc1911.ussuri", name: "烏蘇里江以東", zhou: "周邊", seat: "烏蘇里江以東", anchors: ["烏蘇里江以東附點1", "烏蘇里江以東附點2", "烏蘇里江以東附點3", "烏蘇里江以東附點4", "烏蘇里江以東附點5"], frontier: true}
+  - {id: "roc1911.vietnam-hue", name: "順化與廣南", zhou: "周邊", seat: "順化與廣南", anchors: ["順化與廣南附點1", "順化與廣南附點2"], frontier: true}
+  - {id: "roc1911.vietnam-tongking", name: "東京與紅河平原", zhou: "周邊", seat: "東京與紅河平原", anchors: ["東京與紅河平原附點1", "東京與紅河平原附點2"], frontier: true}

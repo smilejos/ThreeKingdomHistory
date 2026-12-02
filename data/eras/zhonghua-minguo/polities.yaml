@@ -1,0 +1,667 @@
+polities:
+  - id: "cn.roc"
+    name: "中華民國臨時政府"
+    flag: "民"
+    color: "#297961"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "由各省代表在南京建立臨時政府，後來先後在北京、南京、重慶等地辦公。"
+    sources: ["《臨時政府公報》", "《國民政府公報》", "國史館《蔣中正總統文物・革命文獻・京滬撤守前後》"]
+    status: "draft"
+    capitals:
+      - {from: "1912-01", place: "cn.nanjing-president-qing"}
+      - {from: "1912-03", place: "cn.beijing-government-roc"}
+      - {from: "1928-06", place: "cn.nanjing-president-qing"}
+      - {from: "1937-11", place: "cn.chongqing-roc"}
+      - {from: "1946-05", place: "cn.nanjing-president-qing"}
+      - {from: "1949-02", place: "cn.guangzhou-qing"}
+      - {from: "1949-10", place: "cn.chongqing-roc"}
+      - {from: "1949-11", place: "cn.chengdu"}
+      - {from: "1949-12", place: "cn.taipei-qing"}
+    leaders:
+      - {from: "1912-01", name: "孫中山"}
+      - {from: "1912-03", name: "袁世凱"}
+      - {from: "1916-06", name: "黎元洪"}
+      - {from: "1917-07", name: "馮國璋"}
+      - {from: "1918-10", name: "徐世昌"}
+      - {from: "1922-06", name: "黎元洪"}
+      - {from: "1923-10", name: "曹錕"}
+      - {from: "1924-11", name: "段祺瑞"}
+      - {from: "1926-04", name: "顏惠慶"}
+      - {from: "1926-06", name: "杜錫珪"}
+      - {from: "1926-10", name: "顧維鈞"}
+      - {from: "1927-06", name: "張作霖"}
+      - {from: "1928-06", name: "蔣中正"}
+      - {from: "1931-12", name: "林森"}
+      - {from: "1943-08", name: "蔣中正"}
+      - {from: "1949-01", name: "李宗仁", title: "代總統"}
+      - {from: "1949-12", name: "閻錫山", title: "行政院院長"}
+    identities:
+      - {from: "1912-03", name: "中華民國（北京政府）", flag: "民"}
+      - {from: "1916-01", name: "中華帝國（洪憲帝制）", flag: "袁"}
+      - {from: "1916-03-22", name: "中華民國（北京政府）", flag: "民"}
+      - {from: "1917-07-12", name: "中華民國（北京政府）", flag: "民"}
+      - {from: "1928-06", name: "中華民國（國民政府）", flag: "民"}
+      - {from: "1948-05", name: "中華民國", flag: "民"}
+  - id: "cn.qing"
+    name: "清"
+    flag: "清"
+    color: "#3498AC"
+    kind: "court"
+    active: {"from": "1912-01", "to": "1912-03"}
+    kid: "溥儀是清朝最後一位皇帝。他還年幼，由隆裕皇太后代表他宣布退位。"
+    sources: ["清帝退位詔書"]
+    status: "draft"
+    capitals:
+      - {from: "1912-01", place: "cn.beijing-qing"}
+    leaders:
+      - {from: "1912-01", name: "溥儀"}
+  - id: "cn.russia"
+    name: "俄羅斯"
+    flag: "俄"
+    color: "#695275"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "俄羅斯在革命後建立新政府，並和其他蘇維埃共和國組成蘇聯。"
+    sources: ["俄日樸次茅斯和約", "蘇聯成立宣言", "美國國務院《美國對外關係文件》（FRUS）・1912 年中國卷"]
+    status: "draft"
+    leaders:
+      - {from: "1912-01", name: "俄羅斯"}
+      - {from: "1917-11", name: "蘇維埃俄羅斯"}
+      - {from: "1922-12", name: "蘇聯"}
+    identities:
+      - {from: "1917-11", name: "蘇維埃俄羅斯", flag: "俄"}
+      - {from: "1922-12", name: "蘇聯", flag: "蘇"}
+  - id: "cn.japan"
+    name: "日本"
+    flag: "日"
+    color: "#C24F6A"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "日本在這段時期統治臺灣和朝鮮，後來在東亞多處開戰。第二次世界大戰結束後，日本交出在這些地方的控制。"
+    sources: ["馬關條約", "日韓合併條約", "日本投降文書"]
+    status: "draft"
+  - id: "cn.mongolia-bogd"
+    name: "外蒙古（博克多汗）"
+    flag: "蒙"
+    color: "#967646"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "庫倫的蒙古王公在清朝結束前擁立博克多汗。幾年後，蒙古成立人民共和國。"
+    sources: ["1915 年恰克圖協約", "蒙古人民共和國憲法"]
+    status: "draft"
+    capitals:
+      - {from: "1912-01", place: "cn.urga-qing"}
+    leaders:
+      - {from: "1912-01", name: "第八世哲布尊丹巴"}
+      - {from: "1924-05-20", name: "蒙古政府"}
+      - {from: "1924-11-26", name: "國家小呼拉爾"}
+    identities:
+      - {from: "1924-11-26", name: "蒙古人民共和國", flag: "蒙"}
+  - id: "cn.france"
+    name: "法屬印度支那"
+    flag: "法"
+    color: "#4A9A95"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "法國在越南、寮國和柬埔寨建立殖民政府。二戰期間日本軍進入，戰後法國又與越南方面交戰。"
+    sources: ["中法新約", "1946 年法越初步協定"]
+    status: "draft"
+  - id: "cn.ganden"
+    name: "西藏甘丹頗章（噶廈）"
+    flag: "藏"
+    color: "#75834D"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "達賴喇嘛和噶廈在拉薩管理西藏。當時，西藏政府和鄰近各地常為邊界交涉。"
+    sources: ["《清史稿・西藏傳》", "1914 年西姆拉會議文件", "英國印度事務部西藏檔案", "英國駐印官員《Who’s Who in Tibet》熱振條", "達賴喇嘛辦公室《Chronology of Events》"]
+    status: "draft"
+    capitals:
+      - {from: "1912-01", place: "cn.lhasa-qing"}
+    leaders:
+      - {from: "1912-01", name: "第十三世達賴喇嘛"}
+      - {from: "1933-12-17", name: "噶廈"}
+      - {from: "1934-02", name: "熱振活佛", title: "攝政"}
+      - {from: "1941-02", name: "達札活佛", title: "攝政"}
+  - id: "cn.anhui-clique"
+    name: "皖系"
+    flag: "皖"
+    color: "#BA9F38"
+    kind: "warlord"
+    active: {"from": "1916-06", "to": "1922-03"}
+    kid: "段祺瑞身邊的將領組成皖系。這批軍隊在北方有地盤，也曾掌握北京政府。"
+    sources: ["郭廷以《中華民國史事日誌》・民國五年至九年"]
+    status: "draft"
+    capitals:
+      - {from: "1917-05", place: "cn.beijing-qing", to: "1920-07"}
+    leaders:
+      - {from: "1916-06", name: "段祺瑞"}
+      - {from: "1920-07", name: "盧永祥"}
+  - id: "cn.zhili-clique"
+    name: "直系"
+    flag: "直"
+    color: "#4375CB"
+    kind: "warlord"
+    active: {"from": "1916-06", "to": "1928-06"}
+    kid: "馮國璋、曹錕和吳佩孚都是直系將領。他們的軍隊在華北、長江中游等地作戰。"
+    sources: ["郭廷以《中華民國史事日誌》・民國五年至十六年", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+    leaders:
+      - {from: "1916-06", name: "馮國璋"}
+      - {from: "1919-12", name: "曹錕"}
+      - {from: "1924-10", name: "吳佩孚"}
+      - {from: "1926-10", name: "孫傳芳"}
+  - id: "cn.fengtian-clique"
+    name: "奉系"
+    flag: "奉"
+    color: "#AE753C"
+    kind: "warlord"
+    active: {"from": "1916-04", "to": "1928-12"}
+    kid: "張作霖在東北組建自己的軍隊。張學良接手後，在東北換掛國民政府使用的旗幟。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國五年至十七年"]
+    status: "draft"
+    capitals:
+      - {from: "1916-04", place: "cn.shenyang-hq-roc"}
+    leaders:
+      - {from: "1916-04", name: "張作霖"}
+      - {from: "1928-06", name: "張學良"}
+  - id: "cn.shanxi-clique"
+    name: "晉系"
+    flag: "晉"
+    color: "#7951B5"
+    kind: "warlord"
+    active: {"from": "1916-06", "to": "1949-04"}
+    kid: "閻錫山長期在山西掌握省政與軍隊，也曾帶兵離開山西與其他軍隊交戰。"
+    sources: ["郭廷以《中華民國史事日誌》・民國五年至三十八年山西軍政"]
+    status: "draft"
+    leaders:
+      - {from: "1916-06", name: "閻錫山"}
+  - id: "cn.old-guangxi"
+    name: "舊桂系"
+    flag: "桂"
+    color: "#CA735B"
+    kind: "warlord"
+    active: {"from": "1916-03", "to": "1925-07"}
+    kid: "陸榮廷在廣西帶領軍隊，有一段時間也控制廣東。"
+    sources: ["郭廷以《中華民國史事日誌》・民國五年至十四年粵桂軍事"]
+    status: "draft"
+    capitals:
+      - {from: "1916-03", place: "cn.nanning-qing"}
+    leaders:
+      - {from: "1916-03", name: "陸榮廷"}
+  - id: "cn.new-guangxi"
+    name: "新桂系"
+    flag: "桂"
+    color: "#7CB16C"
+    kind: "warlord"
+    active: {"from": "1925-03", "to": "1949-12"}
+    kid: "李宗仁、白崇禧等人在廣西建立軍隊。加入北伐後，這支部隊仍保有自己的指揮系統。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・粵桂與廣西各年條目"]
+    status: "draft"
+    capitals:
+      - {from: "1925-03", place: "cn.nanning-qing", to: "1926-03"}
+    leaders:
+      - {from: "1925-03", name: "李宗仁"}
+      - {from: "1949-01", name: "白崇禧"}
+  - id: "cn.yunnan-clique"
+    name: "滇軍"
+    flag: "滇"
+    color: "#B25DAE"
+    kind: "warlord"
+    active: {"from": "1915-12", "to": "1949-12"}
+    kid: "蔡鍔、唐繼堯在雲南組織護國軍。此後雲南長期由本地軍政領袖掌握，龍雲曾任省主席多年。"
+    sources: ["郭廷以《中華民國史事日誌》・雲南軍政各年條目"]
+    status: "draft"
+    capitals:
+      - {from: "1915-12", place: "cn.kunming-qing", to: "1945-10"}
+    leaders:
+      - {from: "1915-12", name: "唐繼堯"}
+      - {from: "1927-02", name: "龍雲"}
+  - id: "cn.northwest-army"
+    name: "國民軍（西北軍）"
+    flag: "馮"
+    color: "#49A5AF"
+    kind: "warlord"
+    active: {"from": "1924-10", "to": "1930-11"}
+    kid: "馮玉祥率部脫離直系，軍隊轉往西北。這支部隊曾參加北伐，後又和南京政府交戰。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十三年至十九年", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+    leaders:
+      - {from: "1924-10", name: "馮玉祥"}
+  - id: "cn.guangzhou-gov"
+    name: "廣州護法軍政府"
+    flag: "護"
+    color: "#B45D96"
+    kind: "court"
+    active: {"from": "1917-09", "to": "1928-06"}
+    kid: "孫中山和部分國會議員在廣州組織軍政府。後來國民政府從廣州出發北伐。"
+    sources: ["郭廷以《中華民國史事日誌》・民國六年至十七年", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+    capitals:
+      - {from: "1917-09", place: "cn.guangzhou-qing", to: "1918-05"}
+      - {from: "1920-11", place: "cn.guangzhou-qing", to: "1922-06"}
+      - {from: "1923-03", place: "cn.guangzhou-qing"}
+      - {from: "1927-04", place: "cn.nanjing-president-qing"}
+    leaders:
+      - {from: "1917-09", name: "孫中山", to: "1918-05"}
+      - {from: "1920-11", name: "孫中山", to: "1922-06"}
+      - {from: "1923-03", name: "孫中山"}
+      - {from: "1925-07", name: "汪精衛"}
+      - {from: "1927-04", name: "蔣中正"}
+    identities:
+      - {from: "1921-05", name: "廣州政府", flag: "粵"}
+      - {from: "1923-03", name: "廣州大元帥大本營", flag: "粵"}
+      - {from: "1925-07", name: "國民政府（廣州）", flag: "國"}
+      - {from: "1927-04", name: "國民政府（南京）", flag: "寧"}
+  - id: "cn.wuhan-gov"
+    name: "國民政府（武漢）"
+    flag: "漢"
+    color: "#DDAB68"
+    kind: "court"
+    active: {"from": "1927-01", "to": "1927-09"}
+    kid: "北伐軍到武漢後，一部分國民政府委員在這裡辦公，後來和南京方面再度合在一起。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十六年寧漢分合"]
+    status: "draft"
+    capitals:
+      - {from: "1927-01", place: "cn.hankou-qing"}
+    leaders:
+      - {from: "1927-01", name: "汪精衛"}
+  - id: "cn.chen-jiongming"
+    name: "陳炯明部"
+    flag: "陳"
+    color: "#B4AF6D"
+    kind: "warlord"
+    active: {"from": "1920-08", "to": "1925-11"}
+    kid: "陳炯明帶粵軍回廣東，後來與孫中山分道。他在惠州等粵東地區保有軍隊。"
+    sources: ["郭廷以《中華民國史事日誌》・民國九年至十四年粵軍"]
+    status: "draft"
+    capitals:
+      - {from: "1922-06", place: "cn.guangzhou-qing"}
+      - {from: "1923-03", place: "cn.huizhou-song"}
+    leaders:
+      - {from: "1920-08", name: "陳炯明"}
+  - id: "cn.sichuan-armies-roc"
+    name: "四川地方軍"
+    flag: "川"
+    color: "#934B54"
+    kind: "warlord"
+    active: {"from": "1917-07", "to": "1935-02"}
+    kid: "四川幾支地方軍各有防區，彼此有時合作、有時交戰。"
+    sources: ["郭廷以《中華民國史事日誌》・四川軍政各年條目"]
+    status: "draft"
+    leaders:
+      - {from: "1917-07", name: "四川各部"}
+  - id: "cn.guizhou-army-roc"
+    name: "黔軍"
+    flag: "黔"
+    color: "#5E90B4"
+    kind: "warlord"
+    active: {"from": "1916-06", "to": "1935-05"}
+    kid: "貴州幾支本地軍隊長期掌握省城與周邊，後來相繼加入國民政府的軍隊。"
+    sources: ["郭廷以《中華民國史事日誌》・貴州軍政各年條目"]
+    status: "draft"
+    leaders:
+      - {from: "1916-06", name: "黔軍各部"}
+      - {from: "1925-01", name: "周西成"}
+      - {from: "1931-01", name: "王家烈"}
+  - id: "cn.ma-qinghai"
+    name: "青海馬家軍"
+    flag: "馬"
+    color: "#AE933F"
+    kind: "warlord"
+    active: {"from": "1928-10", "to": "1949-09"}
+    kid: "馬麒、馬步芳先後掌握西寧附近的軍隊，後來出任青海省政府主席。"
+    sources: ["郭廷以《中華民國史事日誌》・青海軍政各年條目"]
+    status: "draft"
+    capitals:
+      - {from: "1928-10", place: "cn.xining-qing"}
+    leaders:
+      - {from: "1928-10", name: "馬麒"}
+      - {from: "1931-08", name: "馬麟"}
+      - {from: "1938-03", name: "馬步芳"}
+  - id: "cn.ma-ningxia"
+    name: "寧夏馬家軍"
+    flag: "寧"
+    color: "#A778A4"
+    kind: "warlord"
+    active: {"from": "1933-03", "to": "1949-09"}
+    kid: "馬鴻逵在寧夏掌握軍隊和省政，直到國共內戰末期。"
+    sources: ["郭廷以《中華民國史事日誌》・寧夏軍政各年條目"]
+    status: "draft"
+    capitals:
+      - {from: "1933-03", place: "cn.yinchuan-roc"}
+    leaders:
+      - {from: "1933-03", name: "馬鴻逵"}
+  - id: "cn.ccp"
+    name: "中國共產黨"
+    flag: "共"
+    color: "#DB502B"
+    kind: "court"
+    active: {"from": "1921-07"}
+    kid: "中國共產黨先後在鄉村建立根據地。國共內戰後期，它掌握了中國大部分地區，建立中華人民共和國。"
+    sources: ["《中共中央文件選集》", "《中華人民共和國中央人民政府公告》"]
+    status: "draft"
+    capitals:
+      - {from: "1931-11", place: "cn.ruijin-roc", to: "1934-10"}
+      - {from: "1937-01", place: "cn.yanan-roc", to: "1947-03"}
+      - {from: "1948-05", place: "cn.shijiazhuang-roc", to: "1949-03"}
+      - {from: "1949-03", place: "cn.beijing-qing"}
+    leaders:
+      - {from: "1931-11", name: "毛澤東"}
+    identities:
+      - {from: "1931-11", name: "中國共產黨（蘇區）", flag: "共"}
+      - {from: "1937-09", name: "中國共產黨（抗日根據地）", flag: "共"}
+      - {from: "1945-08", name: "中國共產黨（解放區）", flag: "共"}
+      - {from: "1949-10", name: "中華人民共和國", flag: "中"}
+  - id: "cn.manchukuo"
+    name: "滿洲國"
+    flag: "滿"
+    color: "#B5A84D"
+    kind: "court"
+    active: {"from": "1932-03", "to": "1945-08"}
+    kid: "日本扶植溥儀在中國東北成立滿洲國。日本投降時，這個政權也結束。"
+    sources: ["國際聯盟《李頓調查團報告》", "《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    capitals:
+      - {from: "1932-03", place: "cn.changchun-qing"}
+    leaders:
+      - {from: "1932-03", name: "溥儀"}
+  - id: "cn.east-hebei"
+    name: "冀東防共自治政府"
+    flag: "冀"
+    color: "#B996C5"
+    kind: "local"
+    active: {"from": "1935-11", "to": "1938-02"}
+    kid: "殷汝耕在日本支持下，在冀東建立地方政府，後來併入北京的臨時政府。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    leaders:
+      - {from: "1935-11", name: "殷汝耕"}
+  - id: "cn.north-china-provisional"
+    name: "中華民國臨時政府（北京）"
+    flag: "北"
+    color: "#D58C49"
+    kind: "court"
+    active: {"from": "1937-12", "to": "1940-03"}
+    kid: "王克敏在日本支持下，在北京設立臨時政府，管理部分華北佔領區。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    capitals:
+      - {from: "1937-12", place: "cn.beijing-qing"}
+    leaders:
+      - {from: "1937-12", name: "王克敏"}
+  - id: "cn.reformed-gov"
+    name: "中華民國維新政府"
+    flag: "維"
+    color: "#A276A7"
+    kind: "court"
+    active: {"from": "1938-03", "to": "1940-03"}
+    kid: "梁鴻志在日本支持下在南京組織維新政府，管轄部分長江下游的佔領區。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    capitals:
+      - {from: "1938-03", place: "cn.nanjing-president-qing"}
+    leaders:
+      - {from: "1938-03", name: "梁鴻志"}
+  - id: "cn.wang-jingwei"
+    name: "汪精衛政權（南京國民政府）"
+    flag: "汪"
+    color: "#A2AFD7"
+    kind: "court"
+    active: {"from": "1940-03", "to": "1945-08"}
+    kid: "汪精衛在日本支持下在南京成立政府，幾個先前由日本扶植的政府併入。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    capitals:
+      - {from: "1940-03", place: "cn.nanjing-president-qing"}
+    leaders:
+      - {from: "1940-03", name: "汪精衛"}
+      - {from: "1944-11", name: "陳公博"}
+  - id: "cn.mengjiang"
+    name: "蒙疆政權"
+    flag: "疆"
+    color: "#975983"
+    kind: "local"
+    active: {"from": "1936-05", "to": "1945-08"}
+    kid: "德穆楚克棟魯普接受日本支持，在內蒙古部分地區組織政權，後來稱為蒙疆聯合自治政府。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    capitals:
+      - {from: "1936-05", place: "cn.bailingmiao-roc", to: "1936-11"}
+      - {from: "1937-10", place: "cn.zhangjiakou-qing"}
+    leaders:
+      - {from: "1936-05", name: "德穆楚克棟魯普"}
+    identities:
+      - {from: "1936-05", name: "蒙古軍政府", flag: "蒙"}
+      - {from: "1937-10", name: "蒙古聯盟自治政府", flag: "蒙"}
+      - {from: "1939-09", name: "蒙疆聯合自治政府", flag: "疆"}
+  - id: "cn.xinjiang-provincial"
+    name: "新疆省政府"
+    flag: "新"
+    color: "#518CC2"
+    kind: "local"
+    active: {"from": "1912-07", "to": "1949-09"}
+    kid: "新疆在民國時期由省政府管理。楊增新、金樹仁和盛世才先後掌握省政。"
+    sources: ["郭廷以《中華民國史事日誌》・新疆軍政各年條目", "美國國務院《美國對外關係文件》（FRUS）・1912 年中國卷"]
+    status: "draft"
+    capitals:
+      - {from: "1912-07", place: "cn.urumqi-roc"}
+    leaders:
+      - {from: "1912-07", name: "楊增新"}
+      - {from: "1928-07", name: "金樹仁"}
+      - {from: "1933-04", name: "盛世才"}
+      - {from: "1944-08", name: "吳忠信"}
+      - {from: "1946-04", name: "張治中"}
+      - {from: "1947-05", name: "麥斯武德"}
+      - {from: "1949-01", name: "包爾漢"}
+  - id: "cn.kashgar-republic"
+    name: "東突厥斯坦伊斯蘭共和國"
+    flag: "東"
+    color: "#B2A74E"
+    kind: "local"
+    active: {"from": "1933-11", "to": "1934-02"}
+    kid: "喀什有一批地方領袖宣布成立政府，控制範圍集中在南疆一些城市。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1933–1934 年中國卷", "郭廷以《中華民國史事日誌》・民國二十二年至二十三年新疆"]
+    status: "draft"
+    capitals:
+      - {from: "1933-11", place: "cn.kashgar-qing"}
+    leaders:
+      - {from: "1933-11", name: "和加尼牙孜"}
+  - id: "cn.ili-republic"
+    name: "伊犁政權（東突厥斯坦共和國）"
+    flag: "伊"
+    color: "#9B5C98"
+    kind: "local"
+    active: {"from": "1944-11", "to": "1949-09"}
+    kid: "伊犁、塔城、阿山三區形成另一個地方政權，1946 年與新疆省政府談成協議，三區仍保有自己的力量。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1945、1946 年中國卷", "新疆和平條款"]
+    status: "draft"
+    capitals:
+      - {from: "1944-11", place: "cn.ili-qing"}
+    leaders:
+      - {from: "1944-11", name: "艾力汗・吐烈"}
+      - {from: "1946-06", name: "阿合買提江・哈斯木"}
+    identities:
+      - {from: "1946-06", name: "伊犁三區", flag: "伊"}
+  - id: "cn.mongolia-beijing"
+    name: "北京政府駐庫倫軍"
+    flag: "北"
+    color: "#557DAD"
+    kind: "warlord"
+    active: {"from": "1919-11", "to": "1921-02"}
+    kid: "徐樹錚帶兵進入庫倫，博克多汗政府一度失去自治。"
+    sources: ["郭廷以《中華民國史事日誌》・民國八年至十年外蒙古"]
+    status: "draft"
+    capitals:
+      - {from: "1919-11", place: "cn.urga-qing"}
+    leaders:
+      - {from: "1919-11", name: "徐樹錚"}
+  - id: "cn.ungern"
+    name: "恩琴部"
+    flag: "恩"
+    color: "#C66F3A"
+    kind: "warlord"
+    active: {"from": "1921-02", "to": "1921-07"}
+    kid: "俄國內戰中的恩琴率軍占領庫倫，又讓博克多汗回到原來的位置。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十年庫倫", "美國國務院《美國對外關係文件》（FRUS）・1921 年中國卷"]
+    status: "draft"
+    capitals:
+      - {from: "1921-02", place: "cn.urga-qing"}
+    leaders:
+      - {from: "1921-02", name: "恩琴"}
+  - id: "cn.tannu-tuva"
+    name: "唐努烏梁海各部"
+    flag: "圖"
+    color: "#72A99B"
+    kind: "court"
+    active: {"from": "1912-02", "to": "1944-10"}
+    kid: "清朝結束後，唐努烏梁海各部曾在俄方保護下。圖瓦建立共和國後，在 1944 年併入蘇聯。"
+    sources: ["圖瓦人民共和國成立宣言", "蘇聯最高蘇維埃主席團 1944 年 10 月令"]
+    status: "draft"
+    identities:
+      - {from: "1921-08", name: "圖瓦人民共和國", flag: "圖"}
+  - id: "cn.soviet-occupation"
+    name: "蘇軍接收區"
+    flag: "蘇"
+    color: "#8C9FBD"
+    kind: "local"
+    active: {"from": "1945-08", "to": "1946-05"}
+    kid: "日本投降前後，蘇軍進入中國東北，隔年陸續撤離。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1945–1946 年中國卷"]
+    status: "draft"
+  - id: "cn.us"
+    name: "美國"
+    flag: "美"
+    color: "#638B9D"
+    kind: "court"
+    active: {"from": "1941-12"}
+    kid: "美國在珍珠港遭攻擊後對日宣戰。日本投降後，美軍在朝鮮半島南部受降。"
+    sources: ["美國對日宣戰決議", "盟軍《一般命令第一號》"]
+    status: "draft"
+  - id: "cn.south-korea"
+    name: "大韓民國"
+    flag: "韓"
+    color: "#8C70B2"
+    kind: "court"
+    active: {"from": "1948-08"}
+    kid: "朝鮮半島南部在戰後建立大韓民國。"
+    sources: ["大韓民國憲法（1948 年）"]
+    status: "draft"
+  - id: "cn.north-korea"
+    name: "朝鮮民主主義人民共和國"
+    flag: "朝"
+    color: "#AB8240"
+    kind: "court"
+    active: {"from": "1948-09"}
+    kid: "朝鮮半島北部在戰後建立朝鮮民主主義人民共和國。"
+    sources: ["朝鮮民主主義人民共和國憲法（1948 年）"]
+    status: "draft"
+  - id: "cn.vietnam-dr"
+    name: "越南民主共和國"
+    flag: "越"
+    color: "#A35F3D"
+    kind: "court"
+    active: {"from": "1945-08"}
+    kid: "日本投降後，越盟在河內接管政權，胡志明宣布成立新政府。"
+    sources: ["《越南獨立宣言》", "1946 年法越初步協定"]
+    status: "draft"
+    leaders:
+      - {from: "1945-08", name: "胡志明"}
+  - id: "cn.vietnam-empire"
+    name: "越南帝國"
+    flag: "越"
+    color: "#A3935B"
+    kind: "court"
+    active: {"from": "1945-03", "to": "1945-08"}
+    kid: "日軍解除法國駐軍武裝後，保大宣布越南獨立，政府存續數月。"
+    sources: ["1945 年越南獨立宣言", "美國國務院《美國對外關係文件》（FRUS）・1945 年印度支那條目"]
+    status: "draft"
+  - id: "cn.fujian-revolt"
+    name: "中華共和國（福建人民政府）"
+    flag: "閩"
+    color: "#A45BBD"
+    kind: "court"
+    active: {"from": "1933-11", "to": "1934-01"}
+    kid: "蔡廷鍇等十九路軍將領與李濟深在福州另立政府。南京政府的部隊很快收回福州。"
+    sources: ["郭廷以《中華民國史事日誌》・民國二十二年至二十三年閩變", "《人民革命政府宣言》"]
+    status: "draft"
+    capitals:
+      - {from: "1933-11", place: "cn.fuzhou-tang"}
+    leaders:
+      - {from: "1933-11", name: "李濟深"}
+  - id: "cn.zhang-xun"
+    name: "清室復辟"
+    flag: "清"
+    color: "#3498AC"
+    kind: "court"
+    active: {"from": "1917-07-01", "to": "1917-08"}
+    kid: "張勳帶兵進京，擁溥儀再登皇位。十多天後，北京回到共和政府控制。"
+    sources: ["郭廷以《中華民國史事日誌》・民國六年七月", "《政府公報》復刊號"]
+    status: "draft"
+    capitals:
+      - {from: "1917-07-01", place: "cn.beijing-qing", to: "1917-07-12"}
+    leaders:
+      - {from: "1917-07-01", name: "溥儀", to: "1917-07-12"}
+  - id: "cn.britain"
+    name: "英國"
+    flag: "英"
+    color: "#B17D95"
+    kind: "court"
+    active: {"from": "1912-01"}
+    kid: "英國在這段時期管理香港。二戰期間日軍占領香港，英國在日本投降後恢復管理。"
+    sources: ["《展拓香港界址專條》", "香港政府檔案處香港重光檔案"]
+    status: "draft"
+  - id: "cn.germany"
+    name: "德國"
+    flag: "德"
+    color: "#8375A2"
+    kind: "court"
+    active: {"from": "1912-01", "to": "1914-11"}
+    kid: "德國在第一次世界大戰前租借膠州灣，日本在戰爭中攻取青島。"
+    sources: ["《膠澳租借條約》", "郭廷以《中華民國史事日誌》・民國三年十一月"]
+    status: "draft"
+  - id: "cn.second-revolution-armies"
+    name: "二次革命各省討袁軍"
+    flag: "討"
+    color: "#C28752"
+    kind: "warlord"
+    active: {"from": "1913-07", "to": "1913-09"}
+    kid: "李烈鈞等人率兵反對袁世凱。江西、江蘇等地曾各自宣布獨立。"
+    sources: ["郭廷以《中華民國史事日誌》・民國二年二次革命"]
+    status: "draft"
+  - id: "cn.anhui-zhejiang"
+    name: "浙江盧永祥部"
+    flag: "盧"
+    color: "#CA7D5B"
+    kind: "warlord"
+    active: {"from": "1920-07", "to": "1924-10"}
+    kid: "直皖戰爭後，盧永祥仍控制浙江，後在江浙戰爭中戰敗。"
+    sources: ["郭廷以《中華民國史事日誌》・民國九年至十三年浙江"]
+    status: "draft"
+  - id: "cn.wushe-community"
+    name: "霧社起事各社"
+    flag: "社"
+    color: "#D8A146"
+    kind: "local"
+    active: {"from": "1930-10", "to": "1930-12"}
+    kid: "莫那・魯道等賽德克族人在霧社起事，反抗臺灣總督府。"
+    sources: ["國史館臺灣文獻館霧社事件檔案"]
+    status: "draft"
+  - id: "cn.ma-zhongying"
+    name: "馬仲英部"
+    flag: "馬"
+    color: "#BE7853"
+    kind: "warlord"
+    active: {"from": "1931-04", "to": "1934-07"}
+    kid: "馬仲英帶兵從甘肅進入新疆，與省軍及南疆數支軍隊交戰。"
+    sources: ["郭廷以《中華民國史事日誌》・新疆 1931–1934 年條目", "美國國務院《美國對外關係文件》（FRUS）・1931 年中國卷"]
+    status: "draft"
+  - id: "cn.vietnam-state"
+    name: "越南國（法蘭西聯盟）"
+    flag: "越"
+    color: "#8E683F"
+    kind: "court"
+    active: {"from": "1949-06"}
+    kid: "保大在法蘭西聯盟架構內建立越南國。此時許多鄉間地區仍由越盟管理。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1949 年遠東卷，第32及94件"]
+    status: "draft"
