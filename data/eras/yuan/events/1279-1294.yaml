@@ -1,7 +1,10 @@
 # 忽必烈末年，海上交通與對外遠征。
 events:
   - id: cn.1279-yashan-yuan
-    type: story
+    type: politics
+    topics: [power]
+    people: ["張弘範", "忽必烈"]
+    evidence: [record]
     title: "崖山之後，元朝接管南方"
     start: "1279-02"
     place: cn.yashan
@@ -27,6 +30,9 @@ events:
 
   - id: cn.1280-du-shi-river
     type: politics
+    topics: [power, tech]
+    people: ["忽必烈", "都實"]
+    evidence: [record]
     title: "派人探查黃河河源"
     start: "1280-10"
     place: cn.dadu-yuan
@@ -39,19 +45,26 @@ events:
     status: draft
 
   - id: cn.1280-shoushi-completion
-    type: story
+    type: science
+    topics: [tech]
+    people: ["許衡", "王恂", "郭守敬"]
+    evidence: [record]
     title: "新曆編成，取名《授時曆》"
-    start: "~1280-11"
+    start: "1280-11"
     place: cn.dadu-yuan
     importance: 2
     sides:
       - {polity: cn.mongol, leaders: ["許衡","王恂","郭守敬"]}
     kid: "許衡、王恂和郭守敬等人完成了新曆。天文觀測的結果可以用來推算節氣和日月的運行。"
+    detail: "《元史·曆志》稱至元十七年冬至曆成並獲賜名，世祖本紀十一月甲子載詔頒。隔年為新曆正式使用的起年。"
     sources: ["元史·卷11","元史·卷52","元史·卷158許衡傳","元史·卷164郭守敬傳"]
     status: draft
 
   - id: cn.1281-shoushi-calendar
     type: politics
+    topics: [power, tech]
+    people: ["郭守敬", "許衡", "王恂"]
+    evidence: [record]
     title: "《授時曆》開始使用"
     start: "1281-01"
     place: cn.dadu-yuan
@@ -97,14 +110,17 @@ events:
 
   - id: cn.1282-sea-grain
     type: migration
+    topics: [power, tech]
+    people: ["羅璧", "朱清", "張瑄"]
+    evidence: [record]
     title: "江南的糧船改走海路"
-    start: "1282-11"
-    place: cn.shanghai-yuan
+    start: "~1282-11"
+    place: "cn.liujiagang-yuan"
     importance: 2
     sides:
       - {polity: cn.mongol, leaders: ["朱清","張瑄"]}
     kid: "朱清、張瑄等人把江南的糧食裝船，沿海運到北方。船可以直接運更多糧，但遇風浪時也有風險。"
-    detail: "《元史·食貨志》記至元十九年試運。早期港口有劉家港、直沽等，路線取江口與渤海接續方向。"
+    detail: "《元史·食貨志》繫至元十九年試運，次年才抵直沽，出航月份未載。地圖以食貨志所載早期航線的出海口劉家港為代表。"
     routes:
       - {polity: cn.mongol, kind: naval, path: [cn.liujiagang-yuan, cn.panshan-yuan, [122.85, 35.1], [121.38, 38.40], [118.65, 38.70], cn.sanshan-yuan], label: "運糧北上"}
     sources: ["元史·卷12","元史·卷93海運","元史·卷165朱清等傳"]
@@ -143,14 +159,18 @@ events:
 
   - id: cn.1283-jizhou-canal
     type: politics
+    topics: [power, tech]
+    people: ["姚演", "奧魯赤", "濟州河工"]
+    evidence: [record]
     title: "濟州新河完工"
     start: "1283-08"
-    place: cn.huaitang-gate
+    place: "cn.luqiao-jizhou-canal-yuan"
     importance: 2
     sides:
       - {polity: cn.mongol}
     kid: "朝廷在山東開出一段新運河，讓運糧船少走一些彎路，再派官員管理。"
-    sources: ["元史·卷12","元史·卷64河渠志"]
+    detail: "世祖本紀記至元二十年八月濟州新開河成、十月遷驛到魯橋。取位於濟州河沿線的魯橋標示，會通河為後續的另一段工程。"
+    sources: ["元史·卷12·世祖本紀", "元史·卷65·河渠志·濟州河"]
     status: draft
 
   - id: cn.1283-yuan-burma-invasion
@@ -295,15 +315,18 @@ events:
 
   - id: cn.1287-zhiyuan-paper
     type: politics
+    topics: [power, tech]
+    people: ["忽必烈", "印鈔工匠"]
+    evidence: [record]
     title: "朝廷發行新的元鈔"
-    start: "~1287-06"
+    start: "1287-03"
     place: cn.dadu-yuan
     importance: 2
     sides:
       - {polity: cn.mongol}
     kid: "忽必烈時，朝廷發行稱作至元鈔的紙幣。政府用法令訂下新鈔和原來鈔票的換算方法。"
-    detail: "至元二十四年開始行用，六月用作播放時間，月份待對讀鈔法詔書。"
-    sources: ["元史·卷14","元史·卷93鈔法"]
+    detail: "取《元史·世祖本紀》三月甲午頒行至元寶鈔的紀錄。《元典章》所收改鈔聖旨署閏二月，中統鈔也繼續流通。"
+    sources: ["元史·卷14·世祖本紀", "元史·卷93·食貨志·鈔法", "元典章·卷1·頒至元鈔"]
     status: draft
 
   - id: cn.1287-third-vietnam-invasion
@@ -361,6 +384,9 @@ events:
 
   - id: cn.1288-xuanzhengyuan
     type: politics
+    topics: [power, thought-arts]
+    people: ["忽必烈", "桑哥"]
+    evidence: [record]
     title: "總制院改名宣政院"
     start: "1288-11"
     place: cn.dadu-yuan
@@ -385,6 +411,9 @@ events:
 
   - id: cn.1289-huitong-opening
     type: politics
+    topics: [power, tech]
+    people: ["韓仲暉", "邊源", "張孔孫", "李處巽"]
+    evidence: [record]
     title: "會通河通航"
     start: "1289-07"
     place: cn.huaitang-gate
@@ -392,6 +421,7 @@ events:
     sides:
       - {polity: cn.mongol}
     kid: "山東的會通河挖成了，連接濟州河與北方水路。南來的糧船又少走了一段陸路。"
+    detail: "《河渠志》繫六月河工告成，本紀七月記河渠告成、賜名會通河及置提舉司。此卡取七月朝廷命名及管理節點。"
     sources: ["元史·卷15","元史·卷64河渠志"]
     status: draft
 
@@ -451,15 +481,18 @@ events:
     status: draft
 
   - id: cn.1291-marco-polo
-    type: story
+    type: journey
+    topics: [thought-arts, tech]
+    people: ["馬可·波羅", "魯斯蒂謙"]
+    evidence: [record]
     title: "《馬可·波羅遊記》描述泉州"
     start: "~1291-09"
     end: "~1292-12"
     place: cn.quanzhou-tang
     importance: 2
     kid: "《馬可·波羅遊記》把泉州寫成許多船買賣貨物的大港。學者用其他史料來比對書中記下的行程。"
-    detail: "遊記談到刺桐的港口、香料和商人，也敘述護送闊闊真航向伊兒汗國。出發月待考。學界對個別地點、旅程和任官敘述有討論，卡片只以遊記記載為主。"
-    sources: ["馬可·波羅遊記·刺桐及返航段","元史·卷17海舶條"]
+    detail: "遊記描寫刺桐（一般比定泉州）的商船與貨物，並敘述由此出海護送闊闊真。時間為遊記所述返航階段的約略定位，起迄月皆待考。另有文獻記使團赴伊兒汗國，但旅程細節與在元任官之說有爭議。"
+    sources: ["馬可·波羅遊記·刺桐及返航段", "拉施特·史集·伊兒汗國記載", "劉迎勝·馬可·波羅回程經波斯行蹤"]
     status: draft
 
   - id: cn.1292-java-orders
@@ -475,7 +508,10 @@ events:
     status: draft
 
   - id: cn.1292-crop-rules
-    type: story
+    type: politics
+    topics: [power]
+    people: ["忽必烈", "種田與放牧的居民"]
+    evidence: [record]
     title: "法令提醒牧人照看牛馬"
     start: "1292-07"
     place: cn.dadu-yuan
@@ -487,6 +523,9 @@ events:
 
   - id: cn.1292-tonghui-project
     type: politics
+    topics: [power, tech]
+    people: ["郭守敬", "通惠河工"]
+    evidence: [record]
     title: "郭守敬主持開通惠河"
     start: "1292-08"
     end: "1293-07"
@@ -495,8 +534,8 @@ events:
     sides:
       - {polity: cn.mongol, leaders: ["郭守敬"]}
     kid: "郭守敬建議修整通州到大都的水路。朝廷派人開河修閘，讓運糧船能靠近京城。"
-    detail: "開工與告成見世祖本紀，工程跨兩個年號年。"
-    sources: ["元史·卷17","元史·卷64","元史·卷164郭守敬傳"]
+    detail: "《析津志》河閘橋梁條記至元二十九年八月得下興工，次年七月工畢。《元史·河渠志》另繫首事於二十九年春，此卡取《析津志》的興工紀年。"
+    sources: ["析津志輯佚·河閘橋梁", "元史·卷17·世祖本紀", "元史·卷64·河渠志", "元史·卷164·郭守敬傳"]
     status: draft
 
   - id: cn.1292-java-sailing
@@ -536,6 +575,9 @@ events:
 
   - id: cn.1293-tonghui-complete
     type: politics
+    topics: [power, tech]
+    people: ["忽必烈", "郭守敬"]
+    evidence: [record]
     title: "船從通州駛進大都"
     start: "1293-07"
     place: cn.dadu-yuan
@@ -548,6 +590,9 @@ events:
 
   - id: cn.1293-annan-embassy
     type: alliance
+    topics: [power, thought-arts]
+    people: ["梁曾", "陳孚", "陶子奇", "梁文藻"]
+    evidence: [record]
     title: "安南使者來到大都"
     start: "1293-08"
     place: cn.dadu-yuan
@@ -556,7 +601,8 @@ events:
       - {polity: cn.mongol, leaders: ["梁曾","陳孚"]}
       - {polity: cn.dai-viet, leaders: ["陶子奇","梁文藻"]}
     kid: "元朝的梁曾、陳孚出使安南後，和安南派來的使者一起回到大都。戰事之後，兩地重新靠使者交談。"
-    sources: ["元史·卷17","元史·卷209安南傳"]
+    detail: "梁曾、陳孚使安南後護送安南使者返元。陳孚另留〈安南即事〉等詩，記下鄉土見聞。"
+    sources: ["元史·卷17·世祖本紀", "元史·卷209·安南傳", "陳孚·安南即事"]
     status: draft
 
   - id: cn.1294-khubilai-dies
