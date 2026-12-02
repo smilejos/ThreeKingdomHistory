@@ -958,9 +958,9 @@ events:
     place: cn.liaoluo-bay
     importance: 2
     sides:
-      - {polity: cn.qing, leaders: [耿繼茂, 施琅]}
-      - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
-      - {polity: cn.zheng-taiwan, leaders: [鄭經, 周全斌]}
+      - {polity: cn.qing, team: 1, leaders: [耿繼茂, 施琅]}
+      - {polity: cn.dutch-formosa, team: 1, leaders: [荷蘭東印度公司]}
+      - {polity: cn.zheng-taiwan, team: 2, leaders: [鄭經, 周全斌]}
     winner: cn.qing
     routes:
       - {polity: cn.qing, kind: naval, path: [cn.quanzhou-tang, [118.82, 24.54], [118.52, 24.33], cn.liaoluo-bay]}
