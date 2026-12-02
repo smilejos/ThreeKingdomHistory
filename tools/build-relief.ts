@@ -24,7 +24,7 @@ const LAT0 = 5160, LON0 = 14760, ROWS = 3840, COLS = 5400;
 // 下載範圍（經緯度）；各單元集的 map.relief_bbox 必須在這之內，否則要先擴充 fetch-raw.sh 與上面的格網常數
 const DEM = { w: 66, s: -4, e: 156, n: 60 };
 const SHADE_W = 3600; // 陰影圖寬度（像素）；色圖用一半解析度
-const Z_FACTOR = 7; // 地形誇張倍率（全國尺度下山勢才看得出來）
+// 地形誇張倍率：預設 7（全國尺度下山勢才看得出來），各單元集可用 map.relief_z 調整
 const EARTH_R = 6371008.8;
 
 // ── 讀 ETOPO（OPeNDAP .dods：文字 DDS + "Data:\n" + 兩個長度 + float32 big-endian）──
@@ -137,8 +137,8 @@ function buildRelief(set: string, cfg: ReturnType<typeof unitSetMap>, sample: Re
     if (E(x, y) <= 0) return 1;
     // Horn 法求坡度與坡向（陸地以外的鄰格視為海平面，避免海岸出現假崖）
     const e = (dx: number, dy: number) => Math.max(0, E(x + dx, y + dy));
-    const dzdx = ((e(1, -1) + 2 * e(1, 0) + e(1, 1)) - (e(-1, -1) + 2 * e(-1, 0) + e(-1, 1))) / (8 * cell) * Z_FACTOR;
-    const dzdy = ((e(-1, 1) + 2 * e(0, 1) + e(1, 1)) - (e(-1, -1) + 2 * e(0, -1) + e(1, -1))) / (8 * cell) * Z_FACTOR;
+    const dzdx = ((e(1, -1) + 2 * e(1, 0) + e(1, 1)) - (e(-1, -1) + 2 * e(-1, 0) + e(-1, 1))) / (8 * cell) * cfg.relief_z;
+    const dzdy = ((e(-1, 1) + 2 * e(0, 1) + e(1, 1)) - (e(-1, -1) + 2 * e(0, -1) + e(1, -1))) / (8 * cell) * cfg.relief_z;
     const slope = Math.atan(Math.hypot(dzdx, dzdy));
     const aspect = Math.atan2(dzdy, -dzdx);
     let s = 0;

@@ -85,7 +85,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .legend ul::-webkit-scrollbar-thumb { background: rgba(201,164,92,.4); border-radius: 3px; }
 
 /* ── 事件卡：黑漆框裡的古紙 ── */
-.event-card { position: absolute; top: 14px; right: 14px; width: 350px; max-height: calc(100% - 210px); overflow-y: auto; color: var(--ink);
+.event-card { position: absolute; top: 58px; right: 14px; width: 350px; max-height: calc(100% - 254px); overflow-y: auto; color: var(--ink);
   background: linear-gradient(180deg, var(--parchment), var(--parchment-2)); border: 1px solid var(--gold); border-radius: 3px; padding: 18px 20px 16px;
   box-shadow: 0 0 0 5px var(--lacquer), 0 0 0 6px var(--gold), 0 12px 28px rgba(0,0,0,.55); animation: unroll .45s ease-out; }
 @keyframes unroll { from { clip-path: inset(0 0 100% 0); opacity: .4; } to { clip-path: inset(0 0 0 0); opacity: 1; } }
@@ -264,3 +264,18 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 /* 要看多少事件：主題鍵下方小一號的第二列 */
 .detail-tabs { margin-top: 5px; pointer-events: auto; background: rgba(28, 23, 18, 0.72); }
 .detail-tabs button { font: 700 12px var(--font-title); padding: 2px 10px; white-space: nowrap; cursor: pointer; }
+
+/* ── 資料來源（右上角，每頁都有）── */
+.sources { position: fixed; top: 14px; right: 14px; z-index: 30; }
+.sources-btn { font: 700 14px var(--font-title); letter-spacing: 1px; padding: 6px 12px; border-radius: 3px; cursor: pointer;
+  color: var(--gold-2); background: var(--panel-bg); border: 1px solid var(--gold); box-shadow: var(--panel-frame); }
+.sources-btn:hover { background: #3A2F22; }
+.sources-panel { position: absolute; top: 40px; right: 0; width: 380px; max-height: calc(100vh - 80px); overflow-y: auto; padding: 16px 20px 12px;
+  color: var(--ink); background: #F4E9CC; border: 1px solid var(--gold); border-radius: 4px; box-shadow: 0 8px 24px rgba(0,0,0,.5); }
+.sources-panel h2 { margin: 0 0 8px; font: 900 20px var(--font-title); letter-spacing: 2px; }
+.sources-panel ul { list-style: none; margin: 0; padding: 0; }
+.sources-panel li { display: flex; flex-direction: column; gap: 2px; padding: 8px 0; border-top: 1px dashed rgba(90,74,50,.35); }
+.sources-panel b { font: 700 15px var(--font-title); }
+.sources-panel a { color: inherit; }
+.src-use { font-size: 14px; line-height: 1.55; }
+.src-license { font-size: 12px; color: var(--ink-soft); }

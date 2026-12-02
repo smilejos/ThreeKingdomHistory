@@ -14,7 +14,7 @@ import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
 import { z } from 'zod';
 import {
-  Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, Topic, eventTopics, toT, toYear,
+  Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, Topic, DataSource, Slug, DateStr, Coord, eventTopics, toT, toYear,
   type CompiledData, type PlaceT, type WorldData,
 } from '../src/data/schema';
 import { unitSetMap } from './unit-sets';
@@ -91,6 +91,10 @@ type EraMeta = {
   parts?: string[];
   /** 除勢力更迭外，這個時間軸已收集資料、可以切換的主題（thought-arts、tech） */
   topics?: string[];
+  /** 沒有勢力統治的格子怎麼稱呼，例如臺灣的「原住民族的土地」（預設「沒有人管理」） */
+  unowned?: string;
+  /** 勢力一覽數格子用的單位，例如臺灣用「區」（預設「郡」） */
+  unit_noun?: string;
 };
 type EraSource = {
   meta: EraMeta;
@@ -375,13 +379,14 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   tracksOut.forEach((t) => t.points.forEach((p) => used.add(p.place)));
   // 上古時代：考古遺址依 exists 自己出現，不必被事件引用
   // 考古遺址只在上古時代（mode: archaeology 或有考古文化光暈）自動出現，其他時代要被引用才畫
-  const ancient = archaeology || cultures.length > 0;
+  const ancient = archaeology || cultures.some((c) => c.kind === 'archaeology');
   // 上古時代自動出現的只限 tier 1–2 的遺址；tier 3 遺址（例如唐的石窟、窯址）要被引用才畫
   const placesOut = allPlaces.filter((p) => p.kind === 'site'
     ? (ancient && p.tier <= 2) || used.has(p.id)
     : used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
+  const coast = compileCoast(meta.unit_set, T0, T1);
   let map: CompiledData['meta']['map'] = { parallels: [25, 45], center: 112, view: [101, 22.5, 124.5, 41.5] };
   try {
     const m = unitSetMap(meta.unit_set);
@@ -399,13 +404,14 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, unowned: meta.unowned, unitNoun: meta.unit_noun, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,
     territory: territoryOut,
     events: eventsOut,
     tracks: tracksOut,
+    ...(coast.length ? { coast } : {}),
     ...(cultures.length ? { cultures: cultures.map((c) => ({ ...c, t0: safeT(c.from, c.id, T0), t1: safeT(c.to, c.id, T1) })) } : {}),
   };
 
@@ -420,10 +426,42 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   return [T0, T1, eraTopicList];
 }
 
+/**
+ * 古海岸（data/geo/<單元集>-coast.yaml，選填）：古今海岸不同的地方（例如臺江內海），
+ * 每筆是一段時間內的水域範圍；同一片水域在不同年代的大小寫成多筆。只輸出和時間軸重疊的。
+ */
+const CoastWater = z.object({
+  id: Slug,
+  name: z.string().optional(),
+  from: DateStr,
+  to: DateStr,
+  /** 外環（經緯度）；可多個環 */
+  rings: z.array(z.array(Coord).min(4)).min(1),
+  conf: z.enum(['high', 'medium', 'low']).default('low'),
+  sources: z.array(z.string()).default([]),
+  note: z.string().optional(),
+});
+const coastCache = new Map<string, z.infer<typeof CoastWater>[]>();
+function compileCoast(unitSet: string, T0: number, T1: number): NonNullable<CompiledData['coast']> {
+  const rel = `data/geo/${unitSet}-coast.yaml`;
+  if (!coastCache.has(unitSet)) {
+    const raw = fs.existsSync(path.join(ROOT, rel)) ? ((load(rel) as { waters?: unknown[] })?.waters ?? []) : [];
+    const list = parseList(CoastWater, raw, rel);
+    dupCheck(list.map((w) => w.id), `${rel} water`);
+    for (const w of list) if (toT(w.to) <= toT(w.from)) errors.push(`${rel} ${w.id}: to 要晚於 from`);
+    coastCache.set(unitSet, list);
+  }
+  return coastCache.get(unitSet)!
+    .map((w) => ({ id: w.id, name: w.name, t0: toT(w.from), t1: toT(w.to), rings: w.rings as [number, number][][] }))
+    .filter((w) => w.t1 > T0 && w.t0 < T1);
+}
+
 /** 入口資料：世界地圖的地區與古文明、各地區的年代線 → public/data/world.json */
 function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<string, string>, eraTopics: Map<string, z.infer<typeof Topic>[]>) {
   const regions = parseList(Region, (load('data/world/regions.yaml') as { regions: unknown[] }).regions, 'data/world/regions.yaml');
   const civs = parseList(Civilization, (load('data/world/civilizations.yaml') as { civilizations: unknown[] }).civilizations, 'data/world/civilizations.yaml');
+  const sources = parseList(DataSource, (load('data/world/sources.yaml') as { sources: unknown[] }).sources, 'data/world/sources.yaml');
+  dupCheck(sources.map((s) => s.id), 'source');
   dupCheck(regions.map((r) => r.id), 'region');
   dupCheck(civs.map((c) => c.id), 'civilization');
   const regionIds = new Set(regions.map((r) => r.id));
@@ -456,6 +494,7 @@ function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<strin
 
   const out: WorldData = {
     regions: regions.map((r) => ({ ...r, ready: (timelines[r.id] ?? []).some((p) => p.era) })),
+    sources,
     civilizations: civs.map((c) => ({ ...c, since: toYear(c.since) })),
     timelines,
   };

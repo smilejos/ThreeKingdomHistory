@@ -1,0 +1,25 @@
+# 臺灣地理單元（臺灣地區所有時期共用一套，2026-12-02 使用者同意，為「一個朝代一套單元集」的例外）。
+# 以平原、河谷、丘陵、山區、離島切分，不跟行政區；歷代行政區只出現在事件與滑鼠提示。
+# ※ 目前是 Claude 建的測試骨架，正式單元（約 80 格）由 Codex 依 TAIWAN-UNITS-TASK.md 建立。
+unit_set: taiwan
+map:
+  projection: {parallels: [22.5, 25], center: 120.9}
+  units_bbox: [118.0, 21.7, 122.3, 26.5]
+  units_lat: 23.8
+  base_bbox: [115.2, 20.2, 125.0, 27.8]
+  relief_bbox: [115.2, 20.2, 125.0, 27.8]
+  view: [119.2, 21.8, 122.2, 25.4]
+  land: [ne10m, tw-moi]
+  seed_radius: 0.35
+  min_area: 0.0002
+  relief_z: 2.5
+units:
+  - {id: taiwan.tainan, name: 臺南平原, zhou: 西南, seat: 赤崁, anchors: [新港]}
+  - {id: taiwan.jianan-n, name: 嘉義平原, zhou: 西南, seat: 諸羅山}
+  - {id: taiwan.kaohsiung, name: 打狗與鳳山, zhou: 南部, seat: 打狗}
+  - {id: taiwan.taipei, name: 臺北盆地, zhou: 北部, seat: 艋舺}
+  - {id: taiwan.keelung, name: 雞籠, zhou: 北部, seat: 雞籠}
+  - {id: taiwan.central-mtn, name: 中央山地, zhou: 山地, seat: 玉山, anchors: [合歡山, 大武山]}
+  - {id: taiwan.penghu, name: 澎湖, zhou: 離島, seat: 馬公, frontier: true}
+  - {id: taiwan.kinmen, name: 金門, zhou: 離島, seat: 金城, frontier: true}
+  - {id: taiwan.lanyu, name: 蘭嶼, zhou: 離島, seat: 蘭嶼, frontier: true}
