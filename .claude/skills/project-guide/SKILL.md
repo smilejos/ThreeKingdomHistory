@@ -233,7 +233,7 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
   | `data/geo/<單元集>-decor.yaml` | 插畫裝飾：該朝的山、周邊民族、海、河名 |
   | `public/data/geo/<單元集>.json`、`-base.json`、`-relief*.{jpg,json}` | `npm run geo -- <單元集>`、`npm run relief -- <單元集>` 產生，進版控（每套約 2 MB） |
 - `map:` 欄位：`projection`（`parallels` 兩條標準緯線、`center` 中央經線，取疆域中央）、`units_bbox`（郡界計算範圍）、`units_lat`（約疆域中心緯度）、`base_bbox`（陸地輪廓範圍，比疆域大一圈）、`relief_bbox`（地形圖範圍，須在 ETOPO 下載範圍內）、`view`（進入時的預設視野）。格式錯誤 `npm run check` 會報錯。
-- `map:` 選填 `land`（陸地來源，依序疊加，後者取代前者同位置的島：`ne50m` 預設、`ne10m`、`tw-moi`）、`seed_radius`（種子點半徑，預設 1.15 度；臺灣 0.35）、`min_area`（碎塊下限，預設 0.02 平方度；臺灣 0.0002 才留得住小島）、`relief_z`（地形陰影誇張倍率，預設 7；臺灣 2.5）。預設值和改版前完全相同，既有單元集重建結果逐位元組不變。
+- `map:` 選填 `land`（陸地來源，依序疊加，後者取代前者同位置的島：`ne50m` 預設、`ne10m`、`tw-moi`）、`units_land`（郡格只裁切到這些來源，例如臺灣用 `[tw-moi]`，金門、馬祖的格子不會長到福建沿岸）、`seed_radius`（種子點半徑，預設 1.15 度；臺灣 0.35）、`min_area`（碎塊下限，預設 0.02 平方度；臺灣 0.0002 才留得住小島）、`relief_z`（地形陰影誇張倍率，預設 7；臺灣 2.5）。預設值和改版前完全相同，既有單元集重建結果逐位元組不變。
 - `map:` 選填 `label_groups`（大區名稱 → 該大區包含的 `zhou` 清單）：只影響地圖上的大區標籤（滑鼠提示仍顯示原 `zhou`），用在路、府名太密的單元集（北宋、南宋起）。大區名稱用孩子看得懂的地理名稱，全圖約 12–20 個；列了不存在的 `zhou` 或重複列入，`npm run check` 會報錯。
 - 已建立的單元集不要為了別的朝代改動；朝代內長期分治的切分見 history-data §9。
 - **產生的幾何檔不可手改**：`public/data/geo/<單元集>*.json` 與地形圖只能由 `npm run geo`／`npm run relief` 從 `data/geo/` 產生。手動補進去的形狀，下次有人重跑工具就會被無聲蓋掉。`npm run geo` 出現「郡在陸地上沒有面積」（小島常見：底圖用 Natural Earth 50m，沒有金門、馬祖這類小島）時：先確認是否真的需要獨立成一格（能併入鄰近陸地單元就併），需要的話**停下來在報告說明**，由主 session 決定是否擴充工具，不要自己改 JSON。
