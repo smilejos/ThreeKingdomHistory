@@ -10,6 +10,8 @@ import { Defs, stripeId } from './Defs';
 import { M } from '../theme';
 import { smooth, partial, toPath, type XY } from './route';
 import { isApprox } from '../lib/time';
+import { CULTURE_KEEP_MONTHS, eventIcon, isCultureLens, type Lens } from '../lib/lens';
+import { eventTopics } from '../data/schema';
 import {
   ownershipAt, ownershipKey, capitalAt, identityAt, leaderAt, eventWindow, trackAt,
   type Data, type EventC, type Owner, type PolityC,
@@ -30,6 +32,8 @@ type Props = {
   onUserMove: () => void;
   onSelectEvent: (e: EventC) => void;
   highlight?: string;
+  /** 主題鏡頭：文化類主題調淡底圖、縮小旗幟、事件以圖示標在地點上 */
+  lens?: Lens;
 };
 
 const up = (g: { properties?: unknown }) => g.properties as UnitProps;
@@ -39,7 +43,8 @@ const MARGIN = { top: 74, right: 24, bottom: 176, left: 24 };
 /** 因某段史事才有名的地點：第一次被事件或勢力引用之前不畫 */
 const LATE_KINDS = new Set(['battlefield', 'fort', 'hometown']);
 
-export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight }: Props) {
+export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight, lens = 'power' }: Props) {
+  const culture = isCultureLens(lens);
   const svgRef = useRef<SVGSVGElement>(null);
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
   const [tf, setTf] = useState<ZoomTransform>(zoomIdentity);
@@ -206,6 +211,9 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [owners, unitFeatures]);
 
   const activeEvents = useMemo(() => data.events.filter((e) => { const w = eventWindow(e); return t >= w.t0 && t < w.t1; }), [data, Math.floor(t * 4)]);
+  // 主題鏡頭的事件圖示：文化類留 CULTURE_KEEP_MONTHS 個月（縮小變淡），重大事件照一般時間窗
+  const keep = culture ? CULTURE_KEEP_MONTHS : 1.5;
+  const markerEvents = useMemo(() => lens === 'power' ? [] : data.events.filter((e) => t >= e.t0 && t < e.t1 + 1 + keep), [data, lens, keep, Math.floor(t * 4)]);
   const activePlaceIds = useMemo(() => {
     const s = new Set<string>();
     for (const e of activeEvents) { s.add(e.place); e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && s.add(w))); }
@@ -318,7 +326,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
             <g className="units">
               {unitPaths.map((u) => (
                 <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
-                  opacity={highlight && owners.get(u.id) !== highlight ? 0.3 : fuzzy ? (u.props.frontier ? 0.4 : 0.5) : u.props.frontier ? 0.68 : 0.8}
+                  opacity={(highlight && owners.get(u.id) !== highlight ? 0.3 : fuzzy ? (u.props.frontier ? 0.4 : 0.5) : u.props.frontier ? 0.68 : 0.8) * (culture ? 0.45 : 1)}
                   onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
               ))}
             </g>
@@ -380,9 +388,9 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           })}
         </g>
 
-        <Routes data={data} t={t} events={activeEvents} S={S} polityById={polityById} />
+        <Routes data={data} t={t} events={activeEvents} S={S} polityById={polityById} onlyJourney={culture} />
 
-        <g className="contested">
+        <g className="contested" display={culture ? 'none' : undefined}>
           {contested.map(({ unit, owners: os }) => {
             const [x, y] = S(unit.seat);
             return (
@@ -399,7 +407,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
         <g className="flags">
           {flagPos.map(({ p, sx, sy, guest }) => (
-            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} />
+            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} small={culture} />
           ))}
         </g>
 
@@ -414,7 +422,9 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           );
         })()}
 
-        <g className="event-markers">
+        {lens !== 'power' && <TopicMarkers events={markerEvents} t={t} S={S} placeById={placeById} lens={lens} onSelect={onSelectEvent} focusId={focus?.id} />}
+
+        <g className="event-markers" display={lens === 'power' ? undefined : 'none'}>
           {activeEvents.filter(isFight).map((e) => {
             const pl = placeById.get(e.place); if (!pl) return null;
             const [x, y] = S(pl.coord);
@@ -458,10 +468,10 @@ function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: numb
 /** 日期字串 → 月序數（支援西元前的負數年，例如 "-1749"、"~-1299-03"） */
 const toMonth = (d: string) => { const [, y, m] = /^~?(-?\d+)(?:-(\d+))?/.exec(d)!; return Number(y) * 12 + (m ? Number(m) - 1 : 0); };
 
-function Flag({ p, identity, x, y, guest, leader, dim }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean }) {
+function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean; small?: boolean }) {
   const dark = shade(p.color, -0.5);
   return (
-    <g transform={`translate(${x},${y})`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : 1}>
+    <g transform={`translate(${x},${y})${small ? ' scale(0.6)' : ''}`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : small ? 0.75 : 1}>
       <title>{p.kid ? `${identity.name}：${p.kid}` : identity.name}</title>
       <line x1={0} y1={6} x2={0} y2={-41} stroke={M.wood} strokeWidth={3} />
       <path d="M0 -49 L2.6 -41 H-2.6 Z" fill={M.gold} stroke={M.goldDark} strokeWidth={0.8} strokeLinejoin="round" />
@@ -491,14 +501,14 @@ function MiniFlag({ p, flag, x, lean }: { p: PolityC; flag?: string; x: number; 
   );
 }
 
-function Routes({ data, t, events, S, polityById }: {
-  data: Data; t: number; events: EventC[]; S: (c: [number, number]) => XY; polityById: Map<string, PolityC>;
+function Routes({ data, t, events, S, polityById, onlyJourney }: {
+  data: Data; t: number; events: EventC[]; S: (c: [number, number]) => XY; polityById: Map<string, PolityC>; onlyJourney?: boolean;
 }) {
   void data;
   return (
     <g className="routes" pointerEvents="none">
       {events.flatMap((e) => e.routesT.map((r, i) => {
-        if (t < r.t0) return null;
+        if (t < r.t0 || (onlyJourney && r.kind !== 'journey')) return null;
         const span = Math.max(1, r.t1 + 1 - r.t0);
         const prog = Math.min(1, (t - r.t0) / span);
         const fadeStart = r.t1 + 1 + 0.6;
@@ -509,7 +519,7 @@ function Routes({ data, t, events, S, polityById }: {
         const p = polityById.get(r.polity);
         const color = p?.color ?? '#888';
         const light = shade(color, 0.25);
-        const dash = r.kind === 'raid' ? '1 9' : r.kind === 'retreat' ? '9 7' : r.kind === 'migration' ? '14 6' : undefined;
+        const dash = r.kind === 'raid' ? '1 9' : r.kind === 'retreat' ? '9 7' : r.kind === 'migration' ? '14 6' : r.kind === 'journey' ? '2 8' : undefined;
         const w = r.kind === 'raid' ? 6 : 7;
         const d = toPath(drawn);
         const deg = (angle * 180) / Math.PI;
@@ -537,6 +547,47 @@ function Routes({ data, t, events, S, polityById }: {
           </g>
         );
       }))}
+    </g>
+  );
+}
+
+/**
+ * 主題鏡頭的事件圖示：圓形底章＋類型圖示。剛發生（或正在進行）時大、亮、附標題；
+ * 之後縮小變淡，留在地圖上一段時間，讓文化重鎮看得出來。同一地點的多個圖示稍微錯開。
+ */
+function TopicMarkers({ events, t, S, placeById, lens, onSelect, focusId }: {
+  events: EventC[]; t: number; S: (c: [number, number]) => XY; placeById: Map<string, Data['places'][number]>;
+  lens: Lens; onSelect: (e: EventC) => void; focusId?: string;
+}) {
+  const keep = isCultureLens(lens) ? CULTURE_KEEP_MONTHS : 1.5;
+  const perPlace = new Map<string, number>();
+  const items = events.map((e) => {
+    const pl = placeById.get(e.place); if (!pl) return null;
+    const live = t < e.t1 + 1 + 1.5;            // 剛發生或進行中
+    const age = Math.max(0, t - (e.t1 + 1));
+    const fade = live ? 1 : Math.max(0.25, 0.7 * (1 - age / keep));
+    const n = perPlace.get(e.place) ?? 0; perPlace.set(e.place, n + 1);
+    return { e, pl, live, fade, n };
+  }).filter((x) => x !== null);
+  // 舊的先畫、新的疊在上面
+  items.sort((a, b) => Number(a.live) - Number(b.live) || a.e.t0 - b.e.t0);
+  return (
+    <g className="topic-markers">
+      {items.map(({ e, pl, live, fade, n }) => {
+        const [x0, y0] = S(pl.coord);
+        const off = n ? [Math.cos(n * 2.1) * 14, Math.sin(n * 2.1) * 14] : [0, 0];
+        const r = (live ? (e.importance === 1 ? 16 : e.importance === 2 ? 13 : 10) : 7) * (e.id === focusId ? 1.15 : 1);
+        const topic = eventTopics(e).find((tp) => tp === lens) ?? eventTopics(e)[0] ?? 'power';
+        return (
+          <g key={e.id} transform={`translate(${x0 + off[0]},${y0 + off[1] - (live ? r + 8 : 0)})`} opacity={fade}
+            className={`topic-marker tm-${topic}${live ? ' live' : ''}`} onClick={() => onSelect(e)}>
+            <circle r={r + 3} className="tm-disc" />
+            <use href={`#${eventIcon(e)}`} x={-r} y={-r} width={r * 2} height={r * 2} />
+            {live && e.importance <= 2 && <text y={r + 17} className="lbl-topic">{e.title.length > 12 ? e.title.slice(0, 11) + '…' : e.title}</text>}
+            <title>{e.title}</title>
+          </g>
+        );
+      })}
     </g>
   );
 }
