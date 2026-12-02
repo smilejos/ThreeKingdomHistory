@@ -68,6 +68,9 @@ events:
 
   - id: cn.1267-dadu-build
     type: politics
+    topics: [power, tech]
+    people: [忽必烈, 劉秉忠, 大都工匠]
+    evidence: [record, archaeology]
     title: "忽必烈在舊中都以北營建新城"
     start: "1267-閏01"
     place: cn.dadu-yuan
@@ -75,8 +78,8 @@ events:
     sides:
       - {polity: cn.mongol, leaders: ["忽必烈"]}
     kid: "忽必烈讓人修築一座新城。新城後來叫大都，成為元朝處理國事的地方。"
-    detail: "中都舊城與元大都位置不同。至元九年定名大都。"
-    sources: ["元史·卷6", "元史·地理志"]
+    detail: "中都舊城與元大都位置不同。至元九年定名大都。新城營建涉及道路、宮城與水系，工程歷時多年。"
+    sources: ["元史·卷6", "元史·地理志", "元史·卷157·劉秉忠傳", "元大都城遺址考古資料"]
     status: draft
 
   - id: cn.1268-xiangyang-siege
@@ -308,15 +311,18 @@ events:
 
   - id: cn.1276-wen-escape
     type: story
+    topics: [power, thought-arts]
+    people: [文天祥]
+    evidence: [inscription, record]
     title: "文天祥從鎮江逃出"
-    start: "1276-03"
-    place: cn.zhenzhou-huai
+    start: "1276-02-29"
+    place: cn.jingkou
     importance: 2
     sides:
       - {polity: cn.song, leaders: ["文天祥"]}
     kid: "文天祥去元軍營中談判，被留在軍中。他在鎮江逃出，轉往真州，再輾轉南行。"
-    detail: "據《指南錄後序》，至京口後得間奔真州。三月晦逃出，閏月南行。"
-    sources: ["宋史·文天祥傳", "文天祥·指南錄後序"]
+    detail: "文天祥〈自序〉載二月晦夜離京口，〈真州雜賦〉小序繫二月二十九，詩注記三月朔時已在真州。地圖取脫身處京口。"
+    sources: ["宋史·文天祥傳", "文天祥·指南錄後序", "文天祥·指南錄自序、走真州", "新刊指南錄宋版·真州雜賦"]
     status: draft
 
   - id: cn.1276-duanzong

@@ -13,6 +13,9 @@ events:
 
   - id: cn.1236-second-western-expedition
     type: story
+    topics: [power]
+    people: [拔都, 速不臺, 窩闊台]
+    evidence: [record]
     title: "拔都等率軍第二次西征"
     start: "~1236-02"
     place: cn.karakorum
@@ -114,6 +117,9 @@ events:
 
   - id: cn.1243-diaoyu-built
     type: story
+    topics: [power, tech]
+    people: [余玠, 冉璡, 冉璞, 釣魚城工匠]
+    evidence: [record, archaeology]
     title: "釣魚山上修築城寨"
     start: "~1243-04"
     place: cn.diaoyu-fort
@@ -122,7 +128,7 @@ events:
       - {polity: cn.song, leaders: ["余玠", "冉璡", "冉璞"]}
     kid: "冉氏兄弟建議選擇靠近幾條河的釣魚山。余玠採納了建議，後來合州和守軍都搬到山上。"
     detail: "建城過程跨時，取淳祐三年代表月。"
-    sources: ["宋史·余玠傳", "宋史·卷43"]
+    sources: ["宋史·余玠傳", "宋史·卷43", "重慶市文物考古研究院·釣魚城遺址發掘"]
     status: draft
 
   - id: cn.1246-meng-gong-dies
@@ -151,6 +157,9 @@ events:
 
   - id: cn.1247-sakya-meeting
     type: politics
+    topics: [power, thought-arts]
+    people: [薩迦班智達, 闊端]
+    evidence: [record, inscription]
     title: "薩迦班智達到涼州和闊端會面"
     start: "~1247-03"
     place: cn.guzang
@@ -233,6 +242,9 @@ events:
 
   - id: cn.1255-third-western-expedition
     type: story
+    topics: [power]
+    people: [旭烈兀, 蒙哥]
+    evidence: [record]
     title: "旭烈兀率軍繼續西行"
     start: "~1255-01"
     place: cn.central-asia-road
