@@ -95,6 +95,8 @@ type EraMeta = {
   unowned?: string;
   /** 勢力一覽數格子用的單位，例如臺灣用「區」（預設「郡」） */
   unit_noun?: string;
+  /** 屬於哪個地區（預設 cn）；沒被引用的地點只自動載入同地區命名空間的（cn.…、tw.…） */
+  region?: string;
 };
 type EraSource = {
   meta: EraMeta;
@@ -381,9 +383,11 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   // 考古遺址只在上古時代（mode: archaeology 或有考古文化光暈）自動出現，其他時代要被引用才畫
   const ancient = archaeology || cultures.some((c) => c.kind === 'archaeology');
   // 上古時代自動出現的只限 tier 1–2 的遺址；tier 3 遺址（例如唐的石窟、窯址）要被引用才畫
-  const placesOut = allPlaces.filter((p) => p.kind === 'site'
-    ? (ancient && p.tier <= 2) || used.has(p.id)
-    : used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
+  // 沒被引用的地點只自動載入同地區的（東漢地圖不會冒出臺灣的地點，反之亦然）
+  const sameRegion = (p: PlaceT) => p.id.startsWith(`${meta.region ?? 'cn'}.`);
+  const placesOut = allPlaces.filter((p) => used.has(p.id) || (sameRegion(p) && (p.kind === 'site'
+    ? ancient && p.tier <= 2
+    : !meta.referenced_places_only && p.tier <= 2)));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
   const coast = compileCoast(meta.unit_set, T0, T1);
