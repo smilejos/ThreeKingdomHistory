@@ -349,8 +349,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   const eventsOut = events.map((e) => {
     const where = `event ${e.id}`;
     needPlace(e.place, where);
-    e.sides.forEach((s) => needPolity(s.polity, where));
-    if (e.winner) needPolity(e.winner, where);
+    e.sides.forEach((s) => { if (s.polity) needPolity(s.polity, where); });
+    if (e.winner && !e.sides.some((s) => s.name === e.winner)) needPolity(e.winner, where);
     const t0 = safeT(e.start, where, T0), t1 = safeT(e.end, where, t0);
     if (t1 < t0) errors.push(`${where}: end 早於 start`);
     if (t0 < T0 || t0 > T1) warns.push(`${where}: 在時間軸範圍外`);

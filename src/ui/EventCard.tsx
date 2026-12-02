@@ -13,7 +13,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
   const [more, setMore] = useState(false);
   const polity = new Map(data.polities.map((p) => [p.id, p]));
   const globalEra = eraLabel(data.eras, event.t0);
-  const participants = [...new Set(event.sides.map((side) => side.polity))];
+  const participants = [...new Set(event.sides.flatMap((side) => side.polity ?? []))];
   const eras = participants.flatMap((id) => {
     const p = polity.get(id);
     const era = eraLabel(data.eras, event.t0, id);
@@ -26,7 +26,9 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
     : globalEra
       ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
       : `${westernLabel(event.t0, data.eras)}${month}${eras.length ? `（${eras.join('、')}）` : ''}`;
-  const winner = event.winner && polity.get(event.winner);
+  const winSide = event.sides.find((s) => event.winner !== undefined && (s.polity ?? s.name) === event.winner);
+  // 不是勢力的一方（族群、部落、民眾）：顏色用地圖上同名族群的光暈色，沒有就用中性色
+  const folkColor = (name?: string) => data.cultures?.find((c) => c.name === name)?.color ?? '#7A6A52';
   const isFight = event.type === 'battle' || event.type === 'siege';
 
   return (
@@ -44,18 +46,19 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       {event.sides.length > 0 && (
         <div className={`card-sides ${isFight && event.sides.length >= 2 ? 'versus' : ''}`}>
           {event.sides.map((s, i) => {
-            const p = polity.get(s.polity);
+            const p = s.polity ? polity.get(s.polity) : undefined;
             const identity = p && identityAt(p, event.t0);
             return (
               <div key={i} className="side">
                 {isFight && i > 0 && (s.team ?? `#${i}`) !== (event.sides[i - 1].team ?? `#${i - 1}`) && <div className="vs">VS</div>}
                 {isFight && i > 0 && s.team !== undefined && s.team === event.sides[i - 1].team && <div className="vs ally">＋</div>}
-                <div className="side-flag" style={{ background: p?.color }}>{identity?.flag ?? '　'}</div>
+                <div className="side-flag" style={{ background: p?.color ?? folkColor(s.name) }}>{identity?.flag ?? s.name?.[0] ?? '　'}</div>
                 <div className="side-text">
-                  <b>{s.leaders.join('、') || identity?.name}</b>
+                  <b>{s.name ?? (s.leaders.join('、') || identity?.name)}</b>
+                  {s.name && s.leaders.length > 0 && <small>{s.leaders.join('、')}</small>}
                   {s.troops && <small>{s.troops}</small>}
                 </div>
-                {winner && (winner.id === s.polity || (s.team !== undefined && s.team === event.sides.find((x) => x.polity === winner.id)?.team)) && <div className="win">勝</div>}
+                {winSide && (winSide === s || (s.team !== undefined && s.team === winSide.team)) && <div className="win">勝</div>}
               </div>
             );
           })}
