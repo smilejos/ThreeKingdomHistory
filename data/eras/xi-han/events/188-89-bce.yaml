@@ -28,10 +28,13 @@ events:
 
   - id: cn.-166-punishment
     type: politics
+    topics: [power, thought-arts]
     title: 緹縈上書，文帝下令改刑
     start: "-166-05"
     place: cn.changan
     importance: 2
+    people: [淳于緹縈, 淳于意, 劉恆]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉恆, 緹縈]}]
     kid: 緹縈的父親要受傷害身體的刑罰。她寫信求皇帝給父親改過機會。文帝讀了，下令廢除幾種肉刑。
     detail: 漢文帝十三年五月，詳《史記·扁鵲倉公列傳》。代用的杖刑仍很嚴厲，文帝的制度後由景帝再修。
@@ -52,10 +55,13 @@ events:
 
   - id: cn.-158-xiliu
     type: story
+    topics: [power]
     title: 周亞夫守細柳營
     start: "~-158-11"
     place: cn.xiliu-camp
     importance: 3
+    people: [周亞夫, 劉恆, 軍臣單于]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉恆, 周亞夫]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
     kid: 匈奴來到邊境，周亞夫到京城西邊守營。連文帝來看，守營的人也先問清楚才放行，文帝稱讚他帶兵有規矩。
     detail: 文帝後六年冬，匈奴大入上郡、雲中。細柳營今址有多說，圖上取咸陽西南一帶示意。
@@ -94,17 +100,20 @@ events:
 
   - id: cn.-138-zhang-qian
     type: migration
+    topics: [power, tech]
     title: 張騫第一次出使西域
     start: "~-138-06"
     end: "~-125-06"
     place: cn.changan
     importance: 1
+    people: [張騫, 甘父, 劉徹, 軍臣單于]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [張騫]}, {polity: cn.xiongnu, leaders: [軍臣單于]}]
     kid: 張騫出發尋找大月氏。他被匈奴扣留多年，逃出後繼續走到遠方。回來時，他把沿路見到的國家告訴漢朝。
-    detail: 《大宛列傳》敘建元中出使，歷十三歲回漢。出發與歸抵月只作近似，沿途按大致廊道示意。
+    detail: 《大宛列傳》記張騫與甘父從隴西出塞，經大宛、康居至大月氏，也到過大夏，前後約十三年。建元中出發有多種繫年，取前139年前後。史書未載每站的路徑，線條只示意廊道。這趟出使讓漢廷更熟悉中亞，也是後來絲綢之路往來的重要節點。
     routes:
-      - {polity: cn.han, kind: migration, path: [cn.changan, [107.15, 34.35], [105.73, 34.58], [104.22, 35.14], cn.longxi-frontier, [103.73, 36.08]], label: 初出隴西, start: "~-138-06", end: "~-138-09"}
-      - {polity: cn.han, kind: migration, path: [[99.8, 40.2], [91.0, 42.2], [81.8, 41.3], [74.70, 41.05], [72.08, 40.38], cn.yuezhi-daxia], label: 逃出後西行, start: "~-128-06", end: "~-127-06"}
+      - {polity: cn.han, kind: journey, path: [cn.changan, [107.15, 34.35], [105.73, 34.58], [104.22, 35.14], cn.longxi-frontier, [103.73, 36.08]], label: 初出隴西, start: "~-138-06", end: "~-138-09"}
+      - {polity: cn.han, kind: journey, path: [[99.8, 40.2], [91.0, 42.2], [81.8, 41.3], [74.70, 41.05], [72.08, 40.38], cn.yuezhi-daxia], label: 逃出後西行, start: "~-128-06", end: "~-127-06"}
     sources: [史記·大宛列傳, 漢書·張騫李廣利傳]
     status: draft
 
@@ -124,10 +133,13 @@ events:
 
   - id: cn.-134-xiaolian
     type: politics
+    topics: [power, thought-arts]
     title: 武帝請郡國推薦孝廉
     start: "-134-11"
     place: cn.changan
     importance: 2
+    people: [劉徹, 郡國薦舉官員]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉徹]}]
     kid: 武帝請各郡推舉被認為孝順又廉潔的人。推薦到了朝廷，地方的人也有機會做官。
     detail: 元光元年冬十一月初令郡國舉孝廉各一人。另有元光元年五月策問賢良。
@@ -241,28 +253,34 @@ events:
 
   - id: cn.-117-wuzhu
     type: politics
+    topics: [power, tech]
     title: 漢朝鑄行五銖錢
     start: "~-117-06"
     place: cn.changan
     importance: 2
+    people: [劉徹, 郡國鑄錢工匠]
+    evidence: [record, inscription]
     sides: [{polity: cn.han, leaders: [劉徹]}]
     kid: 市面上原本有好幾種錢。漢朝開始鑄五銖錢，讓各地買賣時更容易認得同一種錢。
     detail: 元狩五年始行五銖，月分待考。元鼎年間才收歸上林三官專鑄。
-    sources: [漢書·武帝紀, 漢書·食貨志]
+    sources: [漢書·武帝紀, 漢書·食貨志, 中國國家博物館·五銖銅錢]
     status: draft
 
   - id: cn.-114-wusun
     type: alliance
+    topics: [power, tech]
     title: 張騫再往西域，拜訪烏孫
     start: "~-114-06"
     end: "~-111-06"
     place: cn.wusun
     importance: 2
+    people: [張騫, 烏孫昆莫, 漢使]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [張騫]}]
     kid: 張騫第二次往西走，拜訪烏孫，還派助手去其他國家。後來有些西域國家的使者也來到漢朝。
     detail: 第二次通使常繫於元鼎初年，王庭位置有多說。路徑取河西和天山北麓大略方向。
     routes:
-      - {polity: cn.han, kind: migration, path: [cn.changan, cn.jiuquan-pass, cn.dunhuang-city, [87.80, 43.64], [80.42, 43.94], cn.wusun], label: 出使烏孫}
+      - {polity: cn.han, kind: journey, path: [cn.changan, cn.jiuquan-pass, cn.dunhuang-city, [87.80, 43.64], [80.42, 43.94], cn.wusun], label: 出使烏孫}
     sources: [史記·大宛列傳, 漢書·張騫李廣利傳]
     status: draft
 
@@ -329,17 +347,20 @@ events:
 
   - id: cn.-108-dian
     type: surrender
+    topics: [power, tech]
     title: 滇王受印，漢置益州郡
     start: "~-108-09"
     place: cn.dian-wang
     importance: 2
+    people: [劉徹, 郭昌, 衛廣, 滇王]
+    evidence: [record, archaeology, inscription]
     sides: [{polity: cn.han, leaders: [郭昌, 衛廣]}, {polity: cn.dian, leaders: [滇王]}]
     winner: cn.han
     kid: 漢軍進入西南山地，滇王歸附漢朝。朝廷在滇池附近設益州郡，滇王仍能管領自己的部眾。
     detail: 《武帝紀》繫元封二年秋與朝鮮用兵同段，月份取九月近似。石寨山出土滇王之印。
     routes:
       - {polity: cn.han, kind: march, path: [cn.chengdu, [103.77, 29.57], [104.60, 28.76], [103.72, 27.35], cn.dian-wang], label: 沿河谷入滇}
-    sources: [漢書·武帝紀, 史記·西南夷列傳]
+    sources: [漢書·武帝紀, 史記·西南夷列傳, 雲南省博物館編·雲南晉寧石寨山古墓群發掘報告]
     status: draft
 
   - id: cn.-108-korea
@@ -361,10 +382,13 @@ events:
 
   - id: cn.-103-taichu
     type: politics
+    topics: [power, tech]
     title: 太初曆改用正月當歲首
     start: "-103-05"
     place: cn.changan
     importance: 1
+    people: [劉徹, 司馬遷, 落下閎, 鄧平, 唐都]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉徹, 司馬遷, 落下閎]}]
     kid: 以前漢朝把十月當作一年的開始。武帝時，朝廷重新訂曆法，改用正月開始新的一年。
     detail: 太初元年五月改曆，該年之前的十至十二月仍依舊歲首。制曆分工見《史記·曆書》與《漢書·律曆志》。
@@ -401,11 +425,14 @@ events:
     status: draft
 
   - id: cn.-90-shiji
-    type: story
+    type: work
+    topics: [thought-arts]
     title: 司馬遷寫成《史記》
     start: "~-90-12"
     place: cn.changan
     importance: 1
+    people: [司馬遷, 司馬談]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [司馬遷]}]
     kid: 司馬遷讀舊書、走訪各地，把許多人物和大事寫進《史記》。我們今天知道楚漢相爭的很多故事，就靠這本書留下來。
     detail: 《報任安書》與《太史公自序》可見寫作過程，成書確年、確月都有歧說，約繫征和二年後。
@@ -414,12 +441,15 @@ events:
 
   - id: cn.-88-luntai
     type: politics
+    topics: [power, tech]
     title: 武帝下詔停止新開輪臺屯田
     start: "~-88-06"
     place: cn.changan
     importance: 2
+    people: [劉徹, 桑弘羊]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉徹, 桑弘羊]}]
     kid: 有人建議在很遠的輪臺開田駐軍。武帝想到百姓已經很辛苦，決定不派人去開新田。
-    detail: 輪臺詔常繫征和四年，確月待考。《西域傳》把詔書接在李廣利降匈奴後敘述。
+    detail: 輪臺詔常繫征和四年，確月待考。《西域傳》接於李廣利降匈奴後，詔中反對遠地新開屯田，同時提到務農及養馬。
     sources: [漢書·西域傳上, 資治通鑑·卷22]
     status: draft
