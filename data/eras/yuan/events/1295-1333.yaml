@@ -1,0 +1,468 @@
+# 成宗至順帝即位，科舉、修書與兩都之戰。
+events:
+  - id: cn.1295-huang-daopo
+    type: story
+    title: "烏泥涇的棉紡技術"
+    start: "~1295-09"
+    place: cn.wunijing-yuan
+    importance: 2
+    kid: "元代的文章記下黃道婆在烏泥涇傳授棉紡技術。鄉里人學會使用工具，把棉花做成紗，再織成布。"
+    detail: "元貞年間的定位據陶宗儀追記，月分無載。她在海南向誰學習以及工具是否全為她發明，資料不足。"
+    sources: ["陶宗儀《南村輟耕錄》卷24黃道婆","王逢〈梧溪集·黃道婆祠〉"]
+    status: draft
+
+  - id: cn.1297-myinsaing
+    type: succession
+    title: "敏象掌握上緬甸"
+    start: "~1297-12"
+    place: cn.myinsaing-yuan
+    importance: 2
+    sides:
+      - {polity: cn.bagan}
+      - {polity: cn.myinsaing}
+    kid: "蒲甘的王室失去許多權力。以敏象為據點的幾位地方首領接手管理上緬甸，元朝使者也和他們往來。"
+    detail: "以蒲甘格的主要河谷實控代表改色，敏象後來分出彬牙、實皆。"
+    sources: ["元史·卷210緬國傳","琉璃宮史·敏象王朝"]
+    status: draft
+
+  - id: cn.1299-tran-nhan-tong-yen-tu
+    type: story
+    title: "陳仁宗到安子山修行"
+    start: "~1299-01"
+    place: cn.yen-tu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳昑"]}
+    kid: "安南的陳仁宗交出王位以後，到了安子山修行。他在越南佛教史上很重要。"
+    detail: "《大越史記全書》及宗門傳記的措辭不同，場景取安子山，月份待考。"
+    sources: ["大越史記全書·本紀卷六","三祖實錄·竹林大頭陀行狀"]
+    status: draft
+
+  - id: cn.1300-tran-hung-dao-dies
+    type: death
+    title: "陳興道去世"
+    start: "1300-08"
+    place: cn.thanglong-imperial
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳興道"]}
+    kid: "安南的陳興道曾帶軍守住紅河平原，在白藤江擊敗元軍。大越的史書記下他的去世和朝廷對他的追念。"
+    sources: ["大越史記全書·本紀卷六"]
+    status: draft
+
+  - id: cn.1301-myinsaing-retreat
+    type: politics
+    title: "元軍從敏象附近退回"
+    start: "1301-03"
+    place: cn.tagaung-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+      - {polity: cn.myinsaing}
+    kid: "元軍圍攻敏象一帶的城寨，最後和當地首領議和撤兵。伊洛瓦底江中游仍由當地政權管理。"
+    detail: "中、緬記載對撤兵緣由說法不同。此處以大德五年春退軍表示。"
+    sources: ["元史·卷20","元史·卷210緬國傳","琉璃宮史·敏象王朝"]
+    status: draft
+
+  - id: cn.1301-qaidu-last-battle
+    type: battle
+    title: "海都最後一次與元軍大戰"
+    start: "1301-08"
+    place: cn.altai-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["海山"]}
+      - {polity: cn.qaidu, leaders: ["海都"]}
+      - {polity: cn.chagatai, leaders: ["都哇"]}
+    kid: "海都帶兵跨過阿爾泰山附近的通道，和元軍交戰。這場戰爭不久後，他就去世了。"
+    detail: "《元史·武宗本紀》載大德五年八月與海都戰。海都戰場與死因細節在漢文、波斯文史料中有差異。"
+    routes:
+      - {polity: cn.qaidu, kind: march, path: [[86.79, 47.08], cn.altai-yuan, [88.87, 48.76]], label: "越阿爾泰山"}
+    sources: ["元史·卷22武宗本紀","史集·窩闊臺系紀"]
+    status: draft
+
+  - id: cn.1303-hongtong-earthquake
+    type: story
+    title: "平陽一帶大地震"
+    start: "1303-08"
+    place: cn.hongtong-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "山西平陽附近發生大地震，許多屋舍倒塌，百姓急需糧食和安身之處。朝廷派人賑濟。"
+    sources: ["元史·卷21","元史·卷50五行志"]
+    status: draft
+
+  - id: cn.1304-mongol-peace
+    type: alliance
+    title: "都哇等西北諸王與元朝議和"
+    start: "1304-01"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵穆耳"]}
+      - {polity: cn.chagatai, leaders: ["都哇"]}
+    kid: "西北打了多年仗，都哇等人派使者到元朝求和。使者和商人往返時，部分道路又能使用。"
+    detail: "元史使節記事連續於大德七至八年，1304 代表和議通行的階段。"
+    sources: ["元史·卷21","史集·合贊汗紀"]
+    status: draft
+
+  - id: cn.1306-o-ly-marriage
+    type: alliance
+    title: "安南公主與占城王成婚"
+    start: "1306-06"
+    place: cn.thien-truong-yuan
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["玄珍公主"]}
+      - {polity: cn.champa, leaders: ["制旻"]}
+    kid: "安南的玄珍公主和占城王成婚。占城把北邊的烏、里兩州交給安南，隔年改用新地名。"
+    detail: "烏、里州交割及置順化由史書分年記，版圖用 1307 年正月。北部格只取烏、里核心。"
+    sources: ["大越史記全書·本紀卷六"]
+    status: draft
+
+  - id: cn.1307-o-ly-transfer
+    type: politics
+    title: "烏、里改為順州、化州"
+    start: "1307-01"
+    place: cn.champa-north-yuan
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["段汝諧"]}
+      - {polity: cn.champa}
+    kid: "安南把此前從占城取得的烏、里兩州改名順州和化州，派官員前去辦事。"
+    sources: ["大越史記全書·本紀卷六"]
+    status: draft
+
+  - id: cn.1307-khayishan
+    type: succession
+    title: "海山即位"
+    start: "1307-05"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["海山","愛育黎拔力八達"]}
+    kid: "海山由北方回到上都即位，後來稱元武宗。他立弟弟愛育黎拔力八達為皇太子。"
+    sources: ["元史·卷22"]
+    status: draft
+
+  - id: cn.1309-zhida-currency
+    type: politics
+    title: "元武宗頒新鈔"
+    start: "1309-08"
+    place: cn.dadu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["海山"]}
+    kid: "朝廷推出另一種紙幣，叫至大銀鈔，重新定下它和舊鈔的換算。後來元仁宗停止使用它。"
+    sources: ["元史·卷22","元史·卷93鈔法"]
+    status: draft
+
+  - id: cn.1311-ayurbarwada
+    type: succession
+    title: "愛育黎拔力八達即位"
+    start: "1311-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["愛育黎拔力八達"]}
+    kid: "武宗的弟弟愛育黎拔力八達成為皇帝，後來稱元仁宗。他整頓官署和鈔法，也為科舉做準備。"
+    sources: ["元史·卷24"]
+    status: draft
+
+  - id: cn.1312-tran-champa-campaign
+    type: politics
+    title: "安南軍隊攻入占城"
+    start: "1312-02"
+    place: cn.vijaya
+    importance: 3
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳烇"]}
+      - {polity: cn.champa, leaders: ["制至"]}
+    kid: "安南與占城再起戰事。越南史書記陳英宗到占城交戰，帶走了占城的國王。"
+    detail: "越史記二月出兵及五月還軍。本卡按出兵月展示。"
+    sources: ["大越史記全書·本紀卷六","元史·卷210占城傳"]
+    status: draft
+
+  - id: cn.1313-wang-zhen-book
+    type: story
+    title: "王禎把種田知識寫成《農書》"
+    start: "~1313-10"
+    place: cn.wuping-yuan
+    importance: 3
+    kid: "元代官員王禎曾把農具畫下來，寫成《農書》。畫裡有水車、犁和其他工具，讓人知道怎麼用。"
+    detail: "《農書》自序作於皇慶二年，確月待考。王禎時任信州路永豐縣尹，地圖取永豐治所。"
+    sources: ["王禎《農書·自序、農器圖譜》"]
+    status: draft
+
+  - id: cn.1313-restore-exams
+    type: politics
+    title: "元朝下詔恢復科舉"
+    start: "1313-11"
+    place: cn.dadu-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["愛育黎拔力八達"]}
+    kid: "元仁宗下令用考試選官，讓各地先選出可以到京城應試的人。朝廷在兩年後舉行了第一場全國考試。"
+    detail: "皇慶二年十一月下詔，延祐元年鄉試，延祐二年會試、廷試。考生按當時的身分類別分組，考題與名額有別。"
+    sources: ["元史·卷24","元史·卷81選舉志"]
+    status: draft
+
+  - id: cn.1314-xiangshi
+    type: politics
+    title: "各地先舉行鄉試"
+    start: "1314-08"
+    place: cn.linan-song
+    importance: 3
+    sides:
+      - {polity: cn.mongol}
+    kid: "元朝恢復考試取士後，地方先辦鄉試，把合格的人送到大都參加下一場考試。"
+    sources: ["元史·卷24","元史·卷81選舉志"]
+    status: draft
+
+  - id: cn.1315-palace-exam
+    type: politics
+    title: "元朝恢復科舉後首次廷試"
+    start: "1315-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["護都答兒","張起巖"]}
+    kid: "從各地來的考生先在京城考試，入選的人再參加皇帝主持的廷試。護都答兒、張起巖等人取得名次。"
+    sources: ["元史·卷25","元史·卷81選舉志"]
+    status: draft
+
+  - id: cn.1315-lacquer-drama
+    type: story
+    title: "元代的戲曲在舞臺上演出"
+    start: "~1315-12"
+    place: cn.dadu-yuan
+    importance: 3
+    kid: "元代有一種戲叫雜劇。關漢卿寫的劇本，讓觀眾透過唱詞、說話和動作聽故事。"
+    detail: "關漢卿作品歸屬參考《錄鬼簿》和元刊劇本。個人出生、去世、各劇首演年月未詳，日期是展示期而非寫定年。"
+    sources: ["鍾嗣成《錄鬼簿》關漢卿條","《元刊雜劇三十種》"]
+    status: draft
+
+  - id: cn.1316-guo-shoujing-dies
+    type: death
+    title: "郭守敬去世"
+    start: "~1316-01"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["郭守敬"]}
+    kid: "郭守敬在元朝負責天文觀測，也幫忙修水路。他留下測量日影、觀察星星的方法和儀器。"
+    detail: "本傳記延祐三年卒，月份無確證，畫面用該年年初約略標出。"
+    sources: ["元史·卷164郭守敬傳","元史·卷26仁宗本紀"]
+    status: draft
+
+  - id: cn.1320-gegeen
+    type: succession
+    title: "碩德八剌即位"
+    start: "1320-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["碩德八剌","拜住"]}
+    kid: "元仁宗的兒子碩德八剌登基，後來稱元英宗。他重用丞相拜住，嘗試整頓朝廷。"
+    sources: ["元史·卷27"]
+    status: draft
+
+  - id: cn.1322-zhao-mengfu-dies
+    type: death
+    title: "趙孟頫在家鄉去世"
+    start: "1322-06"
+    place: cn.huzhou-tang
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["趙孟頫"]}
+    kid: "留下許多書畫的趙孟頫在湖州去世。他的畫有馬、山水與人物，也留有楷書和行書。"
+    sources: ["元史·卷172趙孟頫傳","楊載〈趙文敏公行狀〉"]
+    status: draft
+
+  - id: cn.1323-dayuan-tongzhi
+    type: politics
+    title: "元朝頒行《大元通制》"
+    start: "1323-02"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["碩德八剌","拜住"]}
+    kid: "英宗命官員整理各地辦事要用的規矩。編成的《大元通制》成了當時官府的一部重要法書。"
+    sources: ["元史·卷28","元史·卷102刑法志"]
+    status: draft
+
+  - id: cn.1323-nanpo
+    type: death
+    title: "南坡之變"
+    start: "1323-08"
+    place: cn.nanpo-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["碩德八剌","拜住","鐵失"]}
+    kid: "元英宗從上都回大都，途中在南坡被鐵失等人殺害，丞相拜住也遇害。"
+    detail: "南坡取上都返大都途中位置，精確地望待考。"
+    sources: ["元史·卷28","元史·卷136拜住傳"]
+    status: draft
+
+  - id: cn.1323-yesun-temur
+    type: succession
+    title: "也孫鐵木兒登基"
+    start: "1323-09"
+    place: cn.kerulen-camp
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["也孫鐵木兒"]}
+    kid: "南坡之變後，也孫鐵木兒在北方登基。他後來使用泰定年號，史書常稱他為泰定帝。"
+    detail: "《元史》記即位於龍居河，地圖另用草原河谷代表點。"
+    sources: ["元史·卷29"]
+    status: draft
+
+  - id: cn.1328-yesun-temur-dies
+    type: death
+    title: "泰定帝在上都去世"
+    start: "1328-07"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["也孫鐵木兒"]}
+    kid: "泰定帝在上都去世。上都的官員打算推舉他的兒子，大都的燕鐵木兒則另有選擇。"
+    sources: ["元史·卷31","元史·卷32"]
+    status: draft
+
+  - id: cn.1328-two-capitals
+    type: battle
+    title: "兩都之戰"
+    start: "1328-09"
+    end: "1328-11"
+    place: cn.juyongguan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["圖帖睦爾","燕鐵木兒"]}
+      - {polity: cn.shangdu-court, leaders: ["阿速吉八","倒剌沙"]}
+    winner: cn.mongol
+    kid: "大都擁立圖帖睦爾，上都擁立阿速吉八。兩邊的軍隊爭奪山口和通道，最後上都一方投降。"
+    detail: "燕鐵木兒八月先控制大都，兩方九月各立皇帝。上都走通州、居庸等線，十月／十一月前後的受降與處置見文宗本紀。"
+    routes:
+      - {polity: cn.shangdu-court, kind: march, path: [cn.kaiping-yuan, [115.62, 41.40], [115.53, 40.39], cn.juyongguan], start: "1328-09", end: "1328-09", label: "上都軍南下"}
+      - {polity: cn.mongol, kind: march, path: [cn.dadu-yuan, [116.19, 40.22], cn.juyongguan], start: "1328-09", end: "1328-10", label: "大都軍迎戰"}
+      - {polity: cn.shangdu-court, kind: march, path: [cn.liaoyang-yuan, [121.13, 41.09], [119.45, 40.02], cn.yongping-yuan, cn.tongzhou-yuan], start: "1328-09", end: "1328-10", label: "遼東軍西進"}
+    sources: ["元史·卷32","元史·卷33文宗本紀二","元史·卷38順帝本紀一追述"]
+    status: draft
+
+  - id: cn.1328-tian-shun
+    type: succession
+    title: "上都擁立阿速吉八"
+    start: "1328-09"
+    place: cn.kaiping-yuan
+    importance: 3
+    sides:
+      - {polity: cn.shangdu-court, leaders: ["阿速吉八","倒剌沙"]}
+    kid: "倒剌沙等人在上都擁立泰定帝的兒子阿速吉八，使用天順年號。"
+    sources: ["元史·卷32","元史·卷38"]
+    status: draft
+
+  - id: cn.1329-kusala
+    type: succession
+    title: "和世㻋在漠北即位"
+    start: "1329-01"
+    place: cn.north-karakorum-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["和世㻋","圖帖睦爾"]}
+    kid: "圖帖睦爾把皇位讓給哥哥和世㻋。和世㻋在漠北即位，後來稱元明宗。"
+    detail: "《明宗本紀》記在和寧以北，不在和寧城中。專用點以漠北代表位置。"
+    sources: ["元史·卷35明宗本紀","元史·卷33文宗本紀"]
+    status: draft
+
+  - id: cn.1329-kuizhang-library
+    type: politics
+    title: "設奎章閣學士院"
+    start: "1329-02"
+    place: cn.dadu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["圖帖睦爾"]}
+    kid: "元朝在宮中設奎章閣，讓學士講書、整理古書和書畫。它也是元文宗和學者來往的地方。"
+    sources: ["元史·卷31明宗本紀","元史·卷33文宗本紀","元史·卷87百官志"]
+    status: draft
+
+  - id: cn.1329-tugh-temur-restored
+    type: succession
+    title: "元明宗去世，文宗復位"
+    start: "1329-08"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["和世㻋","圖帖睦爾"]}
+    kid: "明宗南下和弟弟會面，幾天後去世。圖帖睦爾再即位，仍使用天曆年號。"
+    detail: "《元史》記明宗在王忽察都去世。死因說法不一。"
+    sources: ["元史·卷35明宗本紀","元史·卷33文宗本紀"]
+    status: draft
+
+  - id: cn.1330-yunnan-tujian
+    type: siege
+    title: "禿堅等人攻下中慶"
+    start: "1330-01"
+    end: "1330-02"
+    place: cn.zhongqing-yuan
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["禿堅","伯忽"]}
+      - {polity: cn.mongol}
+    winner: cn.local
+    kid: "雲南諸王禿堅和幾位將領起兵，占領雲南行省的中慶路。元廷從其他地方調軍前往。"
+    routes:
+      - {polity: cn.local, kind: march, path: [[102.84, 25.54], [102.75, 25.20], cn.zhongqing-yuan], label: "進攻中慶"}
+    sources: ["元史·卷34","元史·卷35"]
+    status: draft
+
+  - id: cn.1330-zhishun
+    type: politics
+    title: "元文宗改元至順"
+    start: "1330-05"
+    place: cn.dadu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["圖帖睦爾"]}
+    kid: "元文宗開始用至順年號。這年也是這套地圖選取各路、府位置的基準年。"
+    sources: ["元史·卷34","譚其驤《中國歷史地圖集》第七冊「元時期全圖（二）」"]
+    status: draft
+
+  - id: cn.1331-administrative-encyclopedia
+    type: story
+    title: "《經世大典》編成"
+    start: "1331-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["趙世延","虞集"]}
+    kid: "學者和官員把元朝的官署、法令、錢糧制度寫進《經世大典》。這部大書後來只留下部分文字。"
+    sources: ["元史·卷34","元史·卷35","虞集〈經世大典序錄〉"]
+    status: draft
+
+  - id: cn.1332-yunnan-settlement
+    type: politics
+    title: "雲南叛軍陸續瓦解"
+    start: "1332-02"
+    place: cn.zhongqing-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+      - {polity: cn.local, leaders: ["禿堅","伯忽"]}
+    kid: "元廷調軍入雲南後，禿堅、伯忽一方的隊伍逐漸散去。雲南行省恢復原有官府的管理。"
+    detail: "元史分載投降、追捕與逃亡，多年戰事分地結束。"
+    sources: ["元史·卷35","元史·卷36"]
+    status: draft
+
+  - id: cn.1333-toghon-temur
+    type: succession
+    title: "元順帝即位"
+    start: "1333-06"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["妥懽帖睦爾"]}
+    kid: "明宗的長子妥懽帖睦爾在上都即位。此後三十多年，他一直是元朝的皇帝。"
+    sources: ["元史·卷38"]
+    status: draft

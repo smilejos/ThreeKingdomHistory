@@ -1,0 +1,770 @@
+# 元末群雄擴張、應天稱帝。
+events:
+  - id: cn.1356-zhang-pingjiang
+    type: battle
+    title: "張士誠從高郵進到平江"
+    start: "1356-02"
+    place: cn.pingjiang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士德"]}
+      - {polity: cn.mongol}
+    winner: cn.zhang-shicheng
+    kid: "張士誠的隊伍渡過長江，占領平江。他把主要據點搬到這裡，進一步控制太湖周圍的城鎮。"
+    routes:
+      - {polity: cn.zhang-shicheng, kind: naval, path: [cn.gaoyou-sui, cn.tongzhou-jiang, [121.01, 31.91], [120.97, 31.59], cn.pingjiang-yuan], label: "下江至平江"}
+    sources: ["元史·卷44","明實錄·太祖實錄卷4","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1356-jiqing
+    type: siege
+    title: "朱元璋攻下集慶，改名應天"
+    start: "1356-03"
+    place: cn.yingtian-yuan
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","徐達","常遇春"]}
+      - {polity: cn.mongol, leaders: ["福壽"]}
+    winner: cn.ming
+    kid: "朱元璋從太平帶兵攻下集慶，並改名應天府。這座長江邊的大城，成為他日後建立明朝的基地。"
+    detail: "龍鳳二年三月攻取集慶後改應天府。七月諸將奉朱元璋為吳國公，仍使用龍鳳年號。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.taiping-yuan, cn.caishiji, [118.57, 31.87], [118.61, 32.01], cn.longwan-yuan], label: "太平順江而下"}
+      - {polity: cn.ming, kind: march, path: [cn.taiping-yuan, [118.60, 31.86], [118.72, 32.00], cn.yingtian-yuan], label: "經江寧鎮入城"}
+    sources: ["明實錄·太祖實錄卷4","明史·卷1","元史·卷44"]
+    status: draft
+
+  - id: cn.1356-goryeo-king-domains
+    type: battle
+    title: "高麗收回雙城"
+    start: "1356-05"
+    place: cn.ssangseong-yuan
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王祺","柳仁雨"]}
+      - {polity: cn.mongol}
+    winner: cn.goryeo
+    kid: "高麗恭愍王派兵進入雙城，接收元朝總管府原來管理的地方。高麗在半島東北的控制範圍擴大了。"
+    detail: "高麗史記恭愍王五年夏命取雙城，地圖在五月表示發兵與接收。"
+    routes:
+      - {polity: cn.goryeo, kind: march, path: [[127.06, 38.32], [127.26, 38.70], [127.45, 39.19], cn.ssangseong-yuan], label: "向東北進軍"}
+    sources: ["高麗史·恭愍王世家","元史·卷208高麗傳"]
+    status: draft
+
+  - id: cn.1356-zhu-wu-duke
+    type: politics
+    title: "朱元璋成為吳國公"
+    start: "1356-07"
+    place: cn.yingtian-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","李善長"]}
+    kid: "朱元璋的將領推舉他做吳國公。他在應天設官署，管理自己的地盤，公文多仍用小明王的龍鳳年號。"
+    sources: ["明實錄·太祖實錄卷4","明史·卷1"]
+    status: draft
+
+  - id: cn.1356-hangzhou-recovered
+    type: battle
+    title: "張士誠與元軍爭杭州"
+    start: "1356-07"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+      - {polity: cn.mongol, leaders: ["楊完者"]}
+    winner: cn.mongol
+    kid: "張士誠的隊伍曾進入杭州，元將楊完者又把他們打退。杭州在很短的時間內兩度易手。"
+    detail: "兩方在七月攻入、收回；短期攻守集中在路治，以卡片交代。"
+    routes:
+      - {polity: cn.zhang-shicheng, kind: march, path: [cn.pingjiang-yuan, [120.54, 30.83], [120.34, 30.56], cn.linan-song], label: "由浙西逼杭州"}
+    sources: ["元史·卷44","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1357-longfeng-mao-gui
+    type: politics
+    title: "毛貴的紅巾軍進入山東"
+    start: "1357-02"
+    place: cn.yidu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["毛貴"]}
+      - {polity: cn.mongol}
+    kid: "毛貴領紅巾軍攻取山東一些州城，又設法在當地耕種、籌糧。他的軍隊後來向大都方向進逼。"
+    detail: "各城逐步易手，軍事活動不等於占有所有路府。"
+    sources: ["元史·卷44","元史·卷45","續資治通鑑·卷213"]
+    status: draft
+
+  - id: cn.1357-xu-changzhou
+    type: siege
+    title: "徐達攻下常州"
+    start: "1357-03"
+    place: cn.changzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","常遇春"]}
+      - {polity: cn.zhang-shicheng, leaders: ["呂珍"]}
+    winner: cn.ming
+    kid: "徐達等人從鎮江往常州推進。圍城持續幾個月，張士誠的守軍離開後，常州由朱元璋的部隊接管。"
+    detail: "起於龍鳳二年；同一個月的入城卡從龍鳳三年三月播放。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.jingkou, [119.57, 32.00], [119.72, 31.87], cn.changzhou-yuan], label: "由鎮江攻常州"}
+    sources: ["明實錄·太祖實錄卷4","明實錄·太祖實錄卷5"]
+    status: draft
+
+  - id: cn.1357-xu-jiangyin
+    type: battle
+    title: "朱元璋的軍隊取得江陰"
+    start: "1357-06"
+    place: cn.jiangyin-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["趙繼祖","吳良"]}
+      - {polity: cn.zhang-shicheng}
+    winner: cn.ming
+    kid: "江陰在長江南岸。攻下這座城後，朱元璋的一方能守住往長江上游走的水路。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.changzhou-yuan, [120.11, 31.87], cn.jiangyin-yuan], label: "常州至江陰"}
+    sources: ["明實錄·太祖實錄卷5"]
+    status: draft
+
+  - id: cn.1357-ming-yuzhen-chongqing
+    type: politics
+    title: "明玉珍進入四川"
+    start: "~1357-07"
+    end: "~1357-08"
+    place: cn.chongqing-song
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["明玉珍"]}
+    kid: "明玉珍帶著天完一支隊伍沿長江上行，進到重慶。這個沿江據點後來成了夏的都城。"
+    detail: "碑文載丁酉秋得重慶，起始月取秋首；早期仍奉徐壽輝。"
+    sources: ["玄宮之碑","明史·卷123明玉珍傳","元史·卷46"]
+    status: draft
+
+  - id: cn.1357-zhang-yuan-accord
+    type: alliance
+    title: "張士誠接受元朝招安"
+    start: "1357-08"
+    place: cn.pingjiang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+      - {polity: cn.mongol}
+    kid: "張士誠接受元朝給的官位。他仍有自己的軍隊和地盤，也曾把江南的糧食運到元朝京城。"
+    sources: ["元史·卷44","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1357-fang-three-coastal-routes
+    type: politics
+    title: "方國珍以慶元為大本營"
+    start: "1357-08"
+    place: cn.qingyuan-yuan
+    importance: 2
+    sides:
+      - {polity: cn.fang-guozhen, leaders: ["方國珍","方國璋"]}
+    kid: "方國珍的船隊掌握浙東沿海。他把據點設在慶元，家族成員分頭管理台州和溫州。"
+    detail: "以至正十七年招撫及其後的實控為代表；溫州分鎮另有繫於十八年之說。"
+    sources: ["元史·卷44","元史·卷45","明史·卷123方國珍傳","明實錄·太祖實錄卷6"]
+    status: draft
+
+  - id: cn.1357-chen-replaces-ni
+    type: politics
+    title: "陳友諒接過倪文俊的軍隊"
+    start: "1357-09"
+    place: cn.huangzhou-song
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["陳友諒","倪文俊"]}
+    kid: "天完內部發生爭執。陳友諒殺了原來的長官倪文俊，接管他的軍隊，之後在長江沿岸擴張。"
+    sources: ["元史·卷44","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1357-qing-army-yangzhou
+    type: surrender
+    title: "揚州的青軍向朱元璋降服"
+    start: "1357-10"
+    place: cn.yangzhou-jiangdu
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["繆大亨"]}
+      - {polity: cn.local, leaders: ["張明鑑"]}
+    kid: "張明鑑帶青軍守揚州。朱元璋派繆大亨來攻時，青軍降服，朱元璋接管這座運河重鎮。"
+    sources: ["明實錄·太祖實錄卷5","明史·卷1"]
+    status: draft
+
+  - id: cn.1358-tianwan-hanyang
+    type: politics
+    title: "天完把都城移到漢陽"
+    start: "~1358-01"
+    place: cn.hanyang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["徐壽輝","陳友諒"]}
+    kid: "徐壽輝的朝廷到了漢陽。將領在長江沿岸分頭作戰，其中陳友諒向江西擴張。"
+    detail: "至正十七至十八年間漢陽成為天完中心，月份待考。"
+    sources: ["元史·卷44","元史·卷45","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1358-longfeng-bianliang
+    type: battle
+    title: "紅巾軍把都城搬到汴梁"
+    start: "1358-05"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["劉福通","韓林兒"]}
+      - {polity: cn.mongol}
+    winner: cn.longfeng-song
+    kid: "劉福通攻入汴梁，把韓林兒接到這座老城。汴梁一度成為龍鳳宋的都城。"
+    routes:
+      - {polity: cn.longfeng-song, kind: march, path: [cn.bozhou-yuan, [115.31, 34.02], [114.95, 34.48], cn.kaifeng-song], label: "由亳州向汴梁"}
+    sources: ["元史·卷45","明史·卷122韓林兒傳"]
+    status: draft
+
+  - id: cn.1358-chen-longxing
+    type: battle
+    title: "陳友諒攻進江西"
+    start: "1358-閏06"
+    place: cn.hongdu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["陳友諒"]}
+      - {polity: cn.mongol}
+    winner: cn.tianwan-han
+    kid: "陳友諒的部隊攻下龍興，繼續進入江西的多處城鎮。長江與鄱陽湖附近，出現了新的交戰地帶。"
+    detail: "龍興、瑞州先後易手，吉安、邵武等按本紀及本傳分期。"
+    routes:
+      - {polity: cn.tianwan-han, kind: naval, path: [cn.jiangzhou-yuan, cn.hukou-yuan, [116.11, 29.21], [116.02, 28.94], cn.hongdu-yuan], label: "經贛江入城"}
+    sources: ["元史·卷45","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1358-red-turbans-shangdu
+    type: battle
+    title: "北路紅巾進入上都"
+    start: "1358-12"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["關先生","破頭潘"]}
+      - {polity: cn.mongol}
+    winner: cn.longfeng-song
+    kid: "關先生、破頭潘等人北上攻入上都。這支紅巾軍沒有長期留下，後來向遼陽方向移動。"
+    routes:
+      - {polity: cn.longfeng-song, kind: march, path: [[114.34, 42.50], [115.59, 42.43], cn.kaiping-yuan], label: "塞外進上都"}
+    sources: ["元史·卷45","高麗史·恭愍王世家"]
+    status: draft
+
+  - id: cn.1358-ming-wuzhou
+    type: siege
+    title: "朱元璋取得婺州"
+    start: "1358-12"
+    place: cn.wuzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","胡大海"]}
+      - {polity: cn.mongol}
+    winner: cn.ming
+    kid: "朱元璋的軍隊攻進婺州，婺州成為向浙東進軍的據點。後來這裡改稱金華。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.jiande-yuan, [119.46, 29.45], [119.66, 29.28], cn.wuzhou-yuan], label: "沿富春江上游"}
+    sources: ["明實錄·太祖實錄卷6","明史·卷1"]
+    status: draft
+
+  - id: cn.1359-red-turbans-liaoyang
+    type: politics
+    title: "北路紅巾攻入遼陽"
+    start: "1359-01"
+    place: cn.liaoyang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["關先生","破頭潘"]}
+      - {polity: cn.mongol}
+    kid: "從上都轉向東北的紅巾軍攻入遼陽。在元軍追擊下，有些部隊後來越過鴨綠江。"
+    sources: ["元史·卷45","高麗史·恭愍王世家"]
+    status: draft
+
+  - id: cn.1359-yuan-retakes-bianliang
+    type: siege
+    title: "察罕帖木兒收回汴梁"
+    start: "1359-08"
+    place: cn.kaifeng-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["察罕帖木兒"]}
+      - {polity: cn.longfeng-song, leaders: ["劉福通","韓林兒"]}
+    winner: cn.mongol
+    kid: "元軍包圍汴梁後攻進城。劉福通帶著韓林兒逃到安豐，龍鳳宋失去了原先的都城。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[114.55, 35.03], [114.50, 34.92], cn.kaifeng-song], label: "合兵圍汴梁"}
+    sources: ["元史·卷45","元史·卷141察罕帖木兒傳","明史·卷122韓林兒傳"]
+    status: draft
+
+  - id: cn.1359-ming-chuzhou
+    type: politics
+    title: "朱元璋的一方取得處州"
+    start: "1359-11"
+    place: cn.chuzhou-zhe-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["胡大海"]}
+      - {polity: cn.mongol}
+    kid: "朱元璋的部隊往兩浙山區推進，先後取得衢州、處州。他也開始請來熟悉當地的讀書人幫忙。"
+    sources: ["元史·卷45","明實錄·太祖實錄卷7","明史·卷1"]
+    status: draft
+
+  - id: cn.1359-chen-jiangzhou-court
+    type: politics
+    title: "陳友諒迎徐壽輝到江州"
+    start: "~1359-12"
+    place: cn.jiangzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["陳友諒","徐壽輝"]}
+    kid: "陳友諒把徐壽輝接到江州。天完的朝廷搬了家，而軍隊逐漸由陳友諒指揮。"
+    detail: "《元史》以是歲附記江州設都，月份暫取歲末。"
+    sources: ["元史·卷45","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1360-chen-han
+    type: founding
+    title: "陳友諒稱帝，改國號為漢"
+    start: "1360-05"
+    place: cn.caishiji
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["陳友諒","徐壽輝"]}
+      - {polity: cn.ming-xia, leaders: ["明玉珍"]}
+    kid: "陳友諒攻到太平後殺害徐壽輝，接過朝廷的權力。他把國號改為漢，年號大義。帶兵入四川的明玉珍和他分開了。"
+    sources: ["元史·卷45","明實錄·太祖實錄卷8","明史·卷123陳友諒傳、明玉珍傳","玄宮之碑"]
+    status: draft
+
+  - id: cn.1360-longwan
+    type: battle
+    title: "朱元璋在龍灣擊退陳友諒"
+    start: "1360-06"
+    place: cn.longwan-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","康茂才"]}
+      - {polity: cn.tianwan-han, leaders: ["陳友諒"]}
+    winner: cn.ming
+    kid: "陳友諒的船隊順著長江逼近應天。朱元璋派兵在龍灣迎戰，漢軍敗退，太平也被朱元璋收回。"
+    detail: "龍灣在元末江面，現代江岸位置有變。"
+    routes:
+      - {polity: cn.tianwan-han, kind: naval, path: [cn.taiping-yuan, cn.caishiji, [118.58, 31.90], [118.63, 32.04], cn.longwan-yuan], label: "東下逼應天"}
+      - {polity: cn.ming, kind: naval, path: [[118.73, 32.15], cn.longwan-yuan], label: "應天出船"}
+    sources: ["元史·卷45","明實錄·太祖實錄卷8","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1361-ming-jiangzhou
+    type: battle
+    title: "朱元璋沿長江攻取江州"
+    start: "1361-08"
+    place: cn.jiangzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","徐達"]}
+      - {polity: cn.tianwan-han, leaders: ["陳友諒"]}
+    winner: cn.ming
+    kid: "朱元璋的船隊向長江上游推進，攻取江州。陳友諒失去這個大本營，轉往武昌。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.chizhou, [116.99, 30.58], [116.62, 30.08], cn.hukou-yuan, cn.jiangzhou-yuan], label: "上行攻江州"}
+      - {polity: cn.tianwan-han, kind: retreat, path: [cn.jiangzhou-yuan, [115.85, 29.76], [115.38, 29.86], [114.95, 30.20], cn.ezhou-song], label: "退往武昌"}
+    sources: ["元史·卷46","明實錄·太祖實錄卷9","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1361-red-turbans-gaegyeong
+    type: battle
+    title: "紅巾軍進入高麗開京"
+    start: "1361-11"
+    end: "1362-01"
+    place: cn.gaegyeong
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["關先生","破頭潘"]}
+      - {polity: cn.goryeo, leaders: ["王祺","鄭世雲"]}
+    winner: cn.goryeo
+    kid: "部分紅巾軍越過鴨綠江，進入高麗的都城開京。高麗王暫時離開，隔年高麗軍才收回開京。"
+    detail: "第一波越境記於 1359 年，這裡畫第二波入開京及其收復。開京格短暫對峙，半島南部仍歸高麗。"
+    routes:
+      - {polity: cn.longfeng-song, kind: march, path: [[124.45, 40.06], cn.pyongyang-goryeo, [125.94, 38.51], cn.gaegyeong], label: "沿半島西面南下"}
+    sources: ["高麗史·恭愍王世家","元史·卷46"]
+    status: draft
+
+  - id: cn.1362-hongdu-surrenders
+    type: surrender
+    title: "胡廷瑞交出龍興等地"
+    start: "1362-01"
+    place: cn.hongdu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋"]}
+      - {polity: cn.tianwan-han, leaders: ["胡廷瑞"]}
+    kid: "原先跟隨陳友諒的胡廷瑞把龍興等地交給朱元璋。朱元璋派人接管這座城，改稱洪都府。"
+    sources: ["元史·卷46","明實錄·太祖實錄卷10","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1362-capture-yidu
+    type: siege
+    title: "擴廓帖木兒攻回益都"
+    start: "1362-11"
+    place: cn.yidu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["擴廓帖木兒"]}
+      - {polity: cn.longfeng-song, leaders: ["田豐","王士誠"]}
+    winner: cn.mongol
+    kid: "擴廓帖木兒繼續圍攻益都，最後進入城中。元軍又控制了山東各處的重要州城。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.jinan-song, [117.70, 36.74], [118.29, 36.80], cn.yidu-yuan], label: "進圍益都"}
+    sources: ["元史·卷46","明史·卷124擴廓帖木兒傳"]
+    status: draft
+
+  - id: cn.1363-ming-xia-founding
+    type: founding
+    title: "明玉珍在重慶建立夏"
+    start: "1363-01"
+    place: cn.chongqing-song
+    importance: 2
+    sides:
+      - {polity: cn.ming-xia, leaders: ["明玉珍"]}
+    kid: "明玉珍以重慶為都，正式建立夏，改用天統年號。他帶領的軍隊此前已控制四川許多地方。"
+    detail: "出土碑文記癸卯歲正月朔建大夏，即 1363 年。《明史》以壬寅年（1362）記稱帝，採碑文與元史本紀。"
+    sources: ["玄宮之碑","元史·卷46","明史·卷123明玉珍傳"]
+    status: draft
+
+  - id: cn.1363-an-feng-rescue
+    type: battle
+    title: "安豐被圍，朱元璋接走韓林兒"
+    start: "1363-02"
+    end: "1363-03"
+    place: cn.shouchun
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋"]}
+      - {polity: cn.zhang-shicheng, leaders: ["呂珍"]}
+      - {polity: cn.longfeng-song, leaders: ["韓林兒","劉福通"]}
+    winner: cn.ming
+    kid: "張士誠的將領呂珍攻到安豐。朱元璋率軍救援，把韓林兒接到滁州。"
+    detail: "劉福通是否死於此役，各書說法有別。安豐陷落與解圍後的地方實控分開表示。"
+    routes:
+      - {polity: cn.zhang-shicheng, kind: march, path: [cn.gaoyou-sui, [118.33, 32.84], cn.haozhou-yuan, cn.shouchun], start: "1363-02", end: "1363-02", label: "沿淮河南岸西進"}
+      - {polity: cn.ming, kind: march, path: [cn.chuzhou-yuan, [117.62, 32.46], cn.shouchun], start: "1363-03", end: "1363-03", label: "往安豐救援"}
+    sources: ["明實錄·太祖實錄卷12","明史·卷1","明史·卷122韓林兒傳"]
+    status: draft
+
+  - id: cn.1363-hongdu-siege
+    type: siege
+    title: "陳友諒圍攻洪都"
+    start: "1363-04"
+    end: "1363-07"
+    place: cn.hongdu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["陳友諒"]}
+      - {polity: cn.ming, leaders: ["朱文正","鄧愈"]}
+    winner: cn.ming
+    kid: "陳友諒用船把大軍帶到洪都城外。朱文正、鄧愈等人守城，直到朱元璋率軍來援。"
+    routes:
+      - {polity: cn.tianwan-han, kind: naval, path: [cn.ezhou-song, [115.86, 29.70], cn.hukou-yuan, [116.14, 29.18], [116.05, 28.90], cn.hongdu-yuan], start: "1363-04", end: "1363-04", label: "由武昌入贛江"}
+    sources: ["明實錄·太祖實錄卷12","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1363-poyang
+    type: battle
+    title: "鄱陽湖之戰"
+    start: "1363-07"
+    end: "1363-08"
+    place: cn.poyang-lake-yuan
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","俞通海","常遇春"]}
+      - {polity: cn.tianwan-han, leaders: ["陳友諒","張定邊"]}
+    winner: cn.ming
+    kid: "朱元璋的船隊在鄱陽湖與陳友諒交戰。兩軍打了一個多月，陳友諒戰死，漢軍退回武昌。"
+    detail: "龍鳳九年七月湖上交戰，八月漢軍往湖口方向突圍時陳友諒死。康郎山及湖口通道畫作近似，湖岸變遷有影響。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.hukou-yuan, [116.16, 29.54], [116.29, 29.35], cn.poyang-lake-yuan], start: "1363-07", end: "1363-07", label: "由湖口進湖"}
+      - {polity: cn.tianwan-han, kind: naval, path: [cn.hongdu-yuan, [115.95, 28.86], [116.18, 29.04], cn.poyang-lake-yuan], start: "1363-07", end: "1363-07", label: "由洪都向湖中"}
+      - {polity: cn.tianwan-han, kind: retreat, path: [cn.poyang-lake-yuan, [116.27, 29.43], [116.18, 29.62], cn.hukou-yuan], start: "1363-08", end: "1363-08", label: "往湖口退船"}
+    sources: ["明實錄·太祖實錄卷12","明實錄·太祖實錄卷13","元史·卷46","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1363-he-zhen-guangzhou
+    type: politics
+    title: "何真守住廣州一帶"
+    start: "~1363-07"
+    place: cn.guangzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.he-zhen, leaders: ["何真"]}
+    kid: "何真帶著自己招募的軍隊，擊敗另一支爭奪廣州的隊伍。他仍向元朝報告地方事務。"
+    detail: "何真早年控制東莞等地。廣州主城先後由八撒剌不花、邵宗愚等掌握，何真接管路治的月分待考。"
+    sources: ["元史·卷46","明史·卷130何真傳","大明太祖實錄卷31"]
+    status: draft
+
+  - id: cn.1363-zhang-wu-king
+    type: founding
+    title: "張士誠自稱吳王"
+    start: "1363-09"
+    place: cn.pingjiang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+    kid: "張士誠在平江自稱吳王，手下各自管理江南、江北的州縣。那時元朝還能從他這裡取得一部分糧食。"
+    detail: "至正二十三年自稱吳王，月份以《元史》秋季記事為準。"
+    sources: ["元史·卷46","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1364-zhu-wu-king
+    type: founding
+    title: "朱元璋在應天稱吳王"
+    start: "1364-01"
+    place: cn.yingtian-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋","李善長"]}
+    kid: "群臣推舉朱元璋為吳王。他設立辦理政事的官署，和以平江為中心的張士誠各有地盤。"
+    detail: "正月丙寅，仍奉龍鳳年號。吳元年是 1367 年。"
+    sources: ["明實錄·太祖實錄卷14","明史·卷1"]
+    status: draft
+
+  - id: cn.1364-chen-li-surrenders
+    type: surrender
+    title: "陳理交出武昌，漢結束"
+    start: "1364-02"
+    place: cn.ezhou-song
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋"]}
+      - {polity: cn.tianwan-han, leaders: ["陳理"]}
+    kid: "陳友諒的兒子陳理守在武昌。朱元璋親自來到城下後，陳理出城降服，漢的地盤併入朱元璋一方。"
+    sources: ["明實錄·太祖實錄卷14","元史·卷46","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1364-bolod-enters-dadu
+    type: politics
+    title: "孛羅帖木兒帶兵進大都"
+    start: "1364-07"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["孛羅帖木兒","愛猷識理達臘","擴廓帖木兒"]}
+    kid: "元將孛羅帖木兒率兵進入大都。皇太子離京尋求擴廓帖木兒的支持，元朝內部又起紛爭。"
+    sources: ["元史·卷46","元史·卷207孛羅帖木兒傳"]
+    status: draft
+
+  - id: cn.1364-chen-youding-fujian
+    type: politics
+    title: "陳友定在延平統領元軍"
+    start: "~1364-08"
+    place: cn.yanping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.chen-youding, leaders: ["陳友定"]}
+    kid: "陳友定在延平設官署，統領福建不少州城。他仍奉元朝，派船把物資送到大都。"
+    detail: "《實錄》記甲辰年置延平分省，月未載。泉州當時仍有自己的地方軍隊。"
+    sources: ["明實錄·太祖實錄卷29","明史·卷124陳友定傳","元史·卷47"]
+    status: draft
+
+  - id: cn.1365-taizhou-jiangbei
+    type: battle
+    title: "朱元璋先攻張士誠的江北地盤"
+    start: "1365-閏10"
+    place: cn.taizhou-huai-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達"]}
+      - {polity: cn.zhang-shicheng}
+    winner: cn.ming
+    kid: "徐達等人進攻江北的泰州。朱元璋先打算拿下大運河旁的幾座城，再從多路接近平江。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.yangzhou-jiangdu, [119.65, 32.42], cn.taizhou-huai-yuan], label: "由淮南東進"}
+    sources: ["元史·卷46","明實錄·太祖實錄卷18","明史·卷1"]
+    status: draft
+
+  - id: cn.1366-ming-yuzhen-dies
+    type: succession
+    title: "明玉珍去世，明昇繼位"
+    start: "1366-02"
+    place: cn.chongqing-song
+    importance: 2
+    sides:
+      - {polity: cn.ming-xia, leaders: ["明玉珍","明昇"]}
+    kid: "夏的皇帝明玉珍去世，由兒子明昇接掌朝廷。夏仍以重慶為中心，管理四川許多州城。"
+    detail: "《玄宮之碑》記天統四年二月六日明玉珍去世。明昇次年改元開熙。"
+    sources: ["玄宮之碑","明史·卷123明玉珍傳","明實錄·太祖實錄卷19"]
+    status: draft
+
+  - id: cn.1366-jiangbei-falls
+    type: battle
+    title: "徐達等人攻下淮安和徐州"
+    start: "1366-04"
+    place: cn.chuzhou-huai
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","常遇春"]}
+      - {polity: cn.zhang-shicheng}
+    winner: cn.ming
+    kid: "徐達等人沿著江北水陸道路接連攻下高郵、淮安和徐州等地。張士誠失去運河沿途的重要州城。"
+    detail: "各城先後易手，二月至四月只上色已控制的路治。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.gaoyou-sui, [119.42, 33.11], cn.chuzhou-huai], label: "沿運河入淮安"}
+      - {polity: cn.ming, kind: march, path: [cn.qing-pu-yuan, [118.42, 33.98], [117.94, 34.16], cn.xuzhou-yuan], label: "向徐州推進"}
+    sources: ["元史·卷47","明實錄·太祖實錄卷19","明實錄·太祖實錄卷20","明史·卷1"]
+    status: draft
+
+  - id: cn.1366-advance-pingjiang
+    type: battle
+    title: "朱元璋的軍隊開始進攻浙西"
+    start: "1366-08"
+    end: "1366-11"
+    place: cn.huzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","常遇春"]}
+      - {polity: cn.zhang-shicheng}
+    winner: cn.ming
+    kid: "朱元璋派徐達、常遇春等人由太湖西面進軍。他們先打湖州等地，再轉向平江。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.guangde-yuan, [119.67, 30.84], [119.92, 30.92], cn.huzhou-tang], start: "1366-08", end: "1366-11", label: "廣德往湖州"}
+    sources: ["元史·卷47","明實錄·太祖實錄卷21","明史·卷1"]
+    status: draft
+
+  - id: cn.1366-hangzhou-huzhou-transfer
+    type: surrender
+    title: "張士誠失去湖州與杭州"
+    start: "1366-11"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","李文忠"]}
+      - {polity: cn.zhang-shicheng, leaders: ["潘元紹"]}
+    kid: "朱元璋的一方先取得湖州，杭州、紹興等地也陸續易手。平江留下的外援愈來愈少。"
+    sources: ["元史·卷47","明實錄·太祖實錄卷21","明史·卷1"]
+    status: draft
+
+  - id: cn.1366-pingjiang-siege
+    type: siege
+    title: "徐達等人圍住平江"
+    start: "1366-11"
+    end: "1367-09"
+    place: cn.pingjiang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","常遇春"]}
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+    winner: cn.ming
+    kid: "周圍多座城易手後，徐達等人進到平江城外。張士誠仍在城內堅守，圍城持續到隔年秋天。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.huzhou-tang, [120.31, 30.91], [120.64, 31.17], cn.pingjiang-yuan], start: "1366-11", end: "1366-12", label: "由湖州北上"}
+    sources: ["元史·卷47","明實錄·太祖實錄卷21","明實錄·太祖實錄卷25","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1366-han-liner-dies
+    type: death
+    title: "韓林兒渡江時去世"
+    start: "1366-12"
+    place: cn.guabu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["韓林兒"]}
+      - {polity: cn.ming, leaders: ["廖永忠"]}
+    kid: "小明王韓林兒被接往應天，途中乘的船沉了。此後朱元璋開始用自己的紀年。"
+    detail: "《明史》記渡江舟覆，沉船原因在不同史書中說法不一。"
+    sources: ["明史·卷1","明史·卷122韓林兒傳","明實錄·太祖實錄卷21"]
+    status: draft
+
+  - id: cn.1367-wu-first-year
+    type: politics
+    title: "朱元璋開始用吳元年"
+    start: "1367-01"
+    place: cn.yingtian-yuan
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋"]}
+    kid: "小明王去世後，朱元璋改用吳元年來記日子。在下一年稱帝之前，官署仍以吳王名義辦事。"
+    sources: ["明實錄·太祖實錄卷22","明史·卷1"]
+    status: draft
+
+  - id: cn.1367-pingjiang-and-north
+    type: battle
+    title: "朱元璋平定張士誠，發兵北伐"
+    start: "1367-09"
+    end: "1367-10"
+    place: cn.pingjiang-yuan
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["徐達","常遇春","朱元璋"]}
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+      - {polity: cn.mongol}
+    winner: cn.ming
+    kid: "平江被圍了好幾個月，最後由朱元璋的軍隊攻下。隔月，朱元璋又派徐達和常遇春向北進軍。"
+    detail: "九月平江陷落，十月命徐達、常遇春北伐。大都在這段時間軸終點仍由元廷掌握。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [[120.54, 31.30], cn.pingjiang-yuan], start: "1367-09", end: "1367-09", label: "攻入平江"}
+      - {polity: cn.ming, kind: naval, path: [cn.yingtian-yuan, [118.77, 32.17], cn.yangzhou-jiangdu, cn.gaoyou-sui, cn.chuzhou-huai], start: "1367-10", end: "1367-10", label: "沿運河北上"}
+    sources: ["明實錄·太祖實錄卷25","明實錄·太祖實錄卷26","元史·卷47","明史·卷1"]
+    status: draft
+
+  - id: cn.1367-qingyuan-capitulates
+    type: battle
+    title: "湯和攻入慶元"
+    start: "1367-11"
+    end: "1367-12"
+    place: cn.qingyuan-yuan
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["湯和"]}
+      - {polity: cn.fang-guozhen, leaders: ["方國珍"]}
+    winner: cn.ming
+    kid: "湯和帶兵攻下慶元。方國珍離開城池，退到海上，隔月向朱元璋降服。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.shaoxing-yuan, [121.15, 30.05], [121.28, 29.99], cn.qingyuan-yuan], start: "1367-11", end: "1367-11", label: "由紹興進慶元"}
+      - {polity: cn.fang-guozhen, kind: retreat, path: [cn.qingyuan-yuan, [121.88, 29.96], [122.14, 29.91]], start: "1367-11", end: "1367-12", label: "船隊出海"}
+    sources: ["元史·卷47","明實錄·太祖實錄卷27","明實錄·太祖實錄卷28","明史·卷123方國珍傳"]
+    status: draft
+
+  - id: cn.1367-shandong-route
+    type: politics
+    title: "北伐軍取得濟南、東平等地"
+    start: "1367-12"
+    place: cn.jinan-song
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["徐達"]}
+      - {polity: cn.mongol, leaders: ["陳秉直"]}
+    kid: "徐達的軍隊又攻下濟寧、濟南和東平。山東的許多要城已經換手，元朝仍守著大都和北方其他地區。"
+    sources: ["元史·卷47","明實錄·太祖實錄卷28"]
+    status: draft
+
+  - id: cn.1367-arrival-fujian
+    type: battle
+    title: "兩路軍隊攻入福建"
+    start: "1367-12"
+    place: cn.fuzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["湯和","胡廷瑞"]}
+      - {polity: cn.chen-youding, leaders: ["陳友定"]}
+    winner: cn.ming
+    kid: "朱元璋的軍隊一支由海上到福州，另一支走杉關取邵武。陳友定仍守著延平，福建各州分批易手。"
+    detail: "兩路十二月先抵福州、邵武，正月續攻建寧、延平。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.wenzhou-yuan, [121.1, 27.88], [120.63, 26.89], [119.8, 26.07], [119.49, 25.97], cn.fuzhou-tang], label: "自溫州入閩江"}
+      - {polity: cn.ming, kind: march, path: [cn.nancheng-yuan, [116.84, 27.35], cn.shanguan-yuan, cn.shaowu-yuan], label: "由杉關入閩"}
+    sources: ["元史·卷47","明實錄·太祖實錄卷28","明史·卷124陳友定傳","國初群雄事略·卷13"]
+    status: draft
+
+  - id: cn.1368-hongwu-founding
+    type: founding
+    title: "朱元璋稱帝，建立明朝"
+    start: "1368-01"
+    place: cn.yingtian-yuan
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["朱元璋"]}
+    kid: "朱元璋在應天即位，定國號為明，年號洪武。北方還有元朝，四川的夏也仍有自己的朝廷。"
+    detail: "《太祖實錄》記正月初四在應天南郊即位。本片終點取即位時，建寧、延平同月稍後易手，接續留給明時間軸。"
+    sources: ["明實錄·太祖實錄卷29","明史·卷2","元史·卷47"]
+    status: draft

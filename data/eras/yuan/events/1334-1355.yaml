@@ -1,0 +1,308 @@
+# 順帝前期、治河與紅巾軍起事。
+events:
+  - id: cn.1340-bayan-dismissed
+    type: politics
+    title: "順帝罷免伯顏"
+    start: "1340-02"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["妥懽帖睦爾","伯顏","脫脫"]}
+    kid: "丞相伯顏掌權多年。順帝和脫脫等官員安排讓伯顏離開大都，重新分配朝廷的權力。"
+    sources: ["元史·卷39","元史·卷138伯顏傳","元史·卷138脫脫傳"]
+    status: draft
+
+  - id: cn.1340-toghto-chancellor
+    type: politics
+    title: "脫脫出任右丞相"
+    start: "1340-10"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫脫"]}
+    kid: "脫脫成為右丞相，開始主持朝政。他提出恢復科舉，後來也主持修史和治河。"
+    sources: ["元史·卷39","元史·卷138脫脫傳"]
+    status: draft
+
+  - id: cn.1343-three-histories
+    type: story
+    title: "元朝動手編修遼、金、宋三史"
+    start: "1343-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫脫","歐陽玄"]}
+    kid: "脫脫主持修史。史官找出前朝文書，分別編纂遼、金、宋三朝的歷史。"
+    sources: ["元史·卷40","宋史·進宋史表","元史·卷138脫脫傳"]
+    status: draft
+
+  - id: cn.1344-yellow-river-flood
+    type: story
+    title: "黃河在曹州一帶決口"
+    start: "~1344-05"
+    place: cn.huanglinggang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "黃河決口後，洪水流進附近州縣、淹了田地，也讓運糧更困難。朝廷開始商議要不要改回舊河道。"
+    detail: "至正四年的白茅、金堤等決口歷月發展，本卡取河患擴大的階段。"
+    sources: ["元史·卷41","元史·卷66河渠志"]
+    status: draft
+
+  - id: cn.1345-song-history
+    type: story
+    title: "《宋史》編成"
+    start: "1345-10"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫脫","阿魯圖","歐陽玄"]}
+    kid: "史官把北宋、南宋的事編成《宋史》。它篇幅很長，除了皇帝，也寫官員、天文、河道和各地制度。"
+    sources: ["元史·卷41","宋史·進宋史表"]
+    status: draft
+
+  - id: cn.1348-fang-at-sea
+    type: politics
+    title: "方國珍在浙東海上起事"
+    start: "1348-11"
+    place: cn.taizhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+      - {polity: cn.fang-guozhen, leaders: ["方國珍"]}
+    kid: "方國珍和兄弟在浙東海上召集隊伍，靠船往來。起初他的活動在沿海，後來才控制城市。"
+    detail: "《元史》記至正八年十一月起事，明史敘其家與事件起因。初期不改任何路級格。"
+    sources: ["元史·卷41","明史·方國珍傳"]
+    status: draft
+
+  - id: cn.1351-yellow-river-works
+    type: politics
+    title: "賈魯治黃河，紅巾軍起事"
+    start: "1351-04"
+    end: "1351-05"
+    place: cn.huanglinggang-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["賈魯","脫脫"]}
+      - {polity: cn.longfeng-song, leaders: ["劉福通"]}
+    kid: "賈魯帶人修堤、疏通黃河河道。就在治河那年，劉福通等人在潁州起兵，用紅巾作記號。"
+    detail: "至正十一年四月下令開河，五月起事，十一月堤成。工程與起事發生於同一時段，參加起事者有不同來歷。"
+    sources: ["元史·卷42","元史·卷66河渠志","元史·卷187賈魯傳"]
+    status: draft
+
+  - id: cn.1351-yingzhou-red-turbans
+    type: politics
+    title: "劉福通攻下潁州"
+    start: "1351-05"
+    place: cn.yingzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["劉福通","韓山童"]}
+      - {polity: cn.mongol}
+    kid: "起事的消息傳到官府後，韓山童被捕。劉福通帶著頭戴紅巾的人打下潁州，隊伍繼續壯大。"
+    sources: ["元史·卷42","明史·卷122韓林兒傳"]
+    status: draft
+
+  - id: cn.1351-tianwan
+    type: founding
+    title: "徐壽輝建立天完"
+    start: "1351-10"
+    place: cn.qishui-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["徐壽輝","鄒普勝"]}
+    kid: "徐壽輝和鄒普勝等人攻到蘄水，建立天完。這支隊伍也以紅巾為記號，從長江中游往外發展。"
+    detail: "蘄水縣是蘄州路屬縣。初期以蘄州格代表蘄水和屬州的控制範圍。"
+    sources: ["元史·卷42","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1351-yellow-river-dike
+    type: politics
+    title: "賈魯主持的黃河堤防完工"
+    start: "1351-11"
+    place: cn.huanglinggang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["賈魯","脫脫"]}
+    kid: "賈魯讓河水沿疏通的河道流走，再堵住決口。十一月堤防完工，官府讓參加工程的人回家。"
+    sources: ["元史·卷42","元史·卷66河渠志"]
+    status: draft
+
+  - id: cn.1352-tianwan-jiangzhou
+    type: battle
+    title: "天完攻下江州和南康"
+    start: "1352-02"
+    place: cn.jiangzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["徐壽輝"]}
+      - {polity: cn.mongol, leaders: ["李黼"]}
+    winner: cn.tianwan-han
+    kid: "徐壽輝的部隊順著長江到江州，再拿下鄱陽湖旁的南康。沿河的州城接連易手。"
+    routes:
+      - {polity: cn.tianwan-han, kind: naval, path: [cn.qizhou-yuan, [115.62, 29.86], [115.84, 29.76], cn.jiangzhou-yuan], label: "順江向東"}
+    sources: ["元史·卷42","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1352-guo-zixing-haozhou
+    type: politics
+    title: "郭子興等攻下濠州"
+    start: "1352-02"
+    place: cn.haozhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["郭子興","朱元璋"]}
+      - {polity: cn.mongol}
+    kid: "郭子興和其他將領在濠州起事，朱元璋加入郭子興的隊伍。從此，他開始在淮河一帶帶兵。"
+    detail: "元末各支紅巾軍指揮各自獨立。這裡以紅巾軍色表示濠州起事者，朱元璋占集慶後另用獨立 ID。"
+    sources: ["明實錄·太祖實錄卷1","明史·卷1","明史·卷122郭子興傳"]
+    status: draft
+
+  - id: cn.1352-tianwan-wuchang
+    type: politics
+    title: "天完軍進入武昌"
+    start: "~1352-04"
+    place: cn.ezhou-song
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["徐壽輝"]}
+      - {polity: cn.mongol}
+    kid: "天完的部隊沿江占領武昌、漢陽等地。元朝的官員一時離開省城，隔年才打回來。"
+    detail: "武昌、漢陽、興國、沔陽等分階段陷落，未能定月的格用推估期。"
+    sources: ["元史·卷42","元史·卷43","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1352-toghto-xuzhou
+    type: siege
+    title: "脫脫攻回徐州"
+    start: "1352-09"
+    place: cn.xuzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫脫"]}
+      - {polity: cn.longfeng-song, leaders: ["芝麻李"]}
+    winner: cn.mongol
+    kid: "芝麻李等紅巾軍曾掌握徐州。脫脫率軍進攻，元軍重新進入城中。"
+    detail: "徐州紅巾以芝麻李等為首，初稿以同色顯示，與劉福通軍的指揮分立。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[117.36, 34.72], [117.33, 34.54], cn.xuzhou-yuan], label: "進逼徐州"}
+    sources: ["元史·卷42","元史·卷138脫脫傳"]
+    status: draft
+
+  - id: cn.1353-zhang-gaoyou
+    type: politics
+    title: "張士誠攻下高郵"
+    start: "1353-05"
+    place: cn.gaoyou-sui
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+      - {polity: cn.mongol}
+    kid: "張士誠原先從事運鹽，後來召集人手起兵。他們攻下高郵，掌握了運河旁的一個大據點。"
+    detail: "本傳記至正十三年五月陷泰州、高郵一帶。下一年正月建號大周。"
+    sources: ["元史·卷43","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1353-yuan-regains-wuchang
+    type: battle
+    title: "元軍收回武昌和漢陽"
+    start: "1353-07"
+    place: cn.hanyang-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿魯輝"]}
+      - {polity: cn.tianwan-han}
+    winner: cn.mongol
+    kid: "阿魯輝帶領元軍攻回武昌、漢陽。天完地盤縮小，徐壽輝的軍隊往其他州郡退。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [[114.57, 30.61], [114.32, 30.62], cn.ezhou-song, cn.hanyang-yuan], label: "長江進兵"}
+    sources: ["元史·卷43"]
+    status: draft
+
+  - id: cn.1353-yuans-suppress-qishui
+    type: battle
+    title: "元軍攻回蘄水"
+    start: "1353-12"
+    place: cn.qishui-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["卜顏帖木兒","蠻子海牙"]}
+      - {polity: cn.tianwan-han, leaders: ["徐壽輝"]}
+    winner: cn.mongol
+    kid: "幾路元軍合攻蘄水。徐壽輝離開原來的都城，天完失去了許多起初占下的地方。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.huangzhou-song, [115.05, 30.46], cn.qishui-yuan], label: "進逼蘄水"}
+    sources: ["元史·卷43","明史·卷123陳友諒傳"]
+    status: draft
+
+  - id: cn.1354-zhou-gaoyou
+    type: founding
+    title: "張士誠在高郵建立周"
+    start: "1354-01"
+    place: cn.gaoyou-sui
+    importance: 2
+    sides:
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+    kid: "張士誠以高郵為大本營，自稱誠王，國號周，年號天祐。元軍隨後派兵攻高郵。"
+    sources: ["元史·卷43","明史·卷123張士誠傳"]
+    status: draft
+
+  - id: cn.1354-gaoyou-siege
+    type: siege
+    title: "脫脫率軍圍高郵"
+    start: "1354-11"
+    end: "1354-12"
+    place: cn.gaoyou-sui
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫脫"]}
+      - {polity: cn.zhang-shicheng, leaders: ["張士誠"]}
+    winner: cn.zhang-shicheng
+    kid: "脫脫帶元軍圍住高郵。攻城還在進行時，朝廷下令撤去脫脫的職位，圍城也沒有打下去。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[119.53, 33.02], cn.gaoyou-sui], label: "沿運河逼城"}
+    sources: ["元史·卷43","元史·卷44","元史·卷138脫脫傳"]
+    status: draft
+
+  - id: cn.1355-longfeng-song
+    type: founding
+    title: "小明王在亳州建立宋"
+    start: "1355-02"
+    place: cn.bozhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["韓林兒","劉福通"]}
+    kid: "劉福通等人推舉韓林兒做皇帝，稱他為小明王。他們定國號為宋，年號龍鳳，以亳州為都。"
+    detail: "此宋為元末紅巾軍政權。"
+    sources: ["元史·卷44","明實錄·太祖實錄卷2","明史·卷122韓林兒傳"]
+    status: draft
+
+  - id: cn.1355-ni-zhongxing
+    type: politics
+    title: "天完的倪文俊攻下中興"
+    start: "1355-05"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.tianwan-han, leaders: ["倪文俊"]}
+      - {polity: cn.mongol, leaders: ["朵兒只班"]}
+    kid: "天完將領倪文俊從沔陽出兵，奪下長江邊的中興路。徐壽輝的勢力又向上游伸展。"
+    sources: ["元史·卷44"]
+    status: draft
+
+  - id: cn.1355-caishi-crossing
+    type: battle
+    title: "朱元璋渡江取太平"
+    start: "1355-06"
+    place: cn.caishiji
+    importance: 2
+    sides:
+      - {polity: cn.longfeng-song, leaders: ["朱元璋","常遇春","廖永安"]}
+      - {polity: cn.mongol}
+    winner: cn.longfeng-song
+    kid: "朱元璋的隊伍從和州過江，在采石登岸，攻下太平。從這裡出發，就能朝集慶進軍。"
+    detail: "此時朱元璋隊伍仍奉小明王，尚未在集慶另開色。"
+    routes:
+      - {polity: cn.longfeng-song, kind: naval, path: [cn.hezhou-yuan, [118.47, 31.72], cn.caishiji, cn.taiping-yuan], label: "和州渡江"}
+    sources: ["明實錄·太祖實錄卷3","明史·卷1"]
+    status: draft

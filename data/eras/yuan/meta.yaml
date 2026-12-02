@@ -1,0 +1,37 @@
+title: 元歷史地圖
+unit_set: yuan1330
+start: "1279-02"
+end: "1368-01"
+referenced_places_only: true
+status: draft
+
+# 史書農曆月，正月為歲首。兩都並立時，大都用天曆，上都用天順。
+eras:
+  - {name: 至元, start: "1264-08", year1: 1264}
+  - {name: 元貞, start: "1295-01", year1: 1295}
+  - {name: 大德, start: "1297-02", year1: 1297}
+  - {name: 至大, start: "1308-01", year1: 1308}
+  - {name: 皇慶, start: "1312-01", year1: 1312}
+  - {name: 延祐, start: "1314-01", year1: 1314}
+  - {name: 至治, start: "1321-01", year1: 1321}
+  - {name: 泰定, start: "1324-01", year1: 1324}
+  - {name: 致和, start: "1328-02", year1: 1328}
+  - {name: 天曆, start: "1328-09", year1: 1328}
+  - {name: 至順, start: "1330-05", year1: 1330}
+  - {name: 元統, start: "1333-10", year1: 1333}
+  - {name: 至元, start: "1335-11", year1: 1335}
+  - {name: 至正, start: "1341-01", year1: 1341}
+  - {name: 洪武, start: "1368-01", year1: 1368}
+  - {name: 天順, start: "1328-09", year1: 1328, polity: cn.shangdu-court, to: "1328-11"}
+  - {name: 治平, start: "1351-10", year1: 1351, polity: cn.tianwan-han, to: "1355-01"}
+  - {name: 太平, start: "~1356-01", year1: 1356, polity: cn.tianwan-han, to: "~1358-01"}
+  - {name: 天啟, start: "~1358-01", year1: 1358, polity: cn.tianwan-han, to: "~1359-01"}
+  - {name: 天定, start: "~1359-01", year1: 1359, polity: cn.tianwan-han, to: "1360-05"}
+  - {name: 大義, start: "1360-05", year1: 1360, polity: cn.tianwan-han, to: "1364-02"}
+  - {name: 龍鳳, start: "1355-02", year1: 1355, polity: cn.longfeng-song, to: "1367-01"}
+  # 朱元璋在奉韓林兒、改用吳元年時的紀年。
+  - {name: 龍鳳, start: "1356-03", year1: 1355, polity: cn.ming, to: "1367-01"}
+  - {name: 吳, start: "1367-01", year1: 1367, polity: cn.ming, to: "1368-01"}
+  - {name: 天祐, start: "1354-01", year1: 1354, polity: cn.zhang-shicheng, to: "1357-08"}
+  - {name: 天統, start: "1363-01", year1: 1363, polity: cn.ming-xia, to: "1367-01"}
+  - {name: 開熙, start: "1367-01", year1: 1367, polity: cn.ming-xia}

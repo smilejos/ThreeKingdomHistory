@@ -1,0 +1,612 @@
+# 至元十六年二月以崖山海戰結束後為起點。1330 年行政斷面回推至當月。
+# 元以路府實控為準；雙城由元設總管府，西京另作東寧路格，高麗朝廷保有開京和半島南部。
+changes:
+  # 漠南諸路
+  - {t: "1279-02", unit: yuan1330.shangdu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xinghe, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dening, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jingzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jining-north, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yingchang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.quanning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ningchang, owner: cn.mongol}
+  # 中書省北直隸
+  - {t: "1279-02", unit: yuan1330.dadu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yongping, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.baoding, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhending, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shunde, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangping, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hejian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.daming, owner: cn.mongol}
+  # 中書省河東
+  - {t: "1279-02", unit: yuan1330.datong, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jining-jin, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jinning, owner: cn.mongol}
+  # 中書省南部
+  - {t: "1279-02", unit: yuan1330.zhangde, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huaiqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.weihui, owner: cn.mongol}
+  # 中書省山東
+  - {t: "1279-02", unit: yuan1330.dongping, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dongchang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jining, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.caozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.puzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.gaotang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.taian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dezhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.enzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guanzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yidu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jinan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.banyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ninghai, owner: cn.mongol}
+  # 遼陽行省
+  - {t: "1279-02", unit: yuan1330.liaoyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.taining, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.daning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shenyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.kaiyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hailan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nurgan, owner: cn.mongol}
+  # 河南江北行省北部
+  - {t: "1279-02", unit: yuan1330.bianliang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.henan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.runing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ruzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yuzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guide, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.bozhou, owner: cn.mongol}
+  # 河南江北行省東部
+  - {t: "1279-02", unit: yuan1330.xuzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.suzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.pizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.luzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.anfeng, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.anqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huaian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.gaoyou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yingzhou, owner: cn.mongol}
+  # 河南江北行省南部
+  - {t: "1279-02", unit: yuan1330.xiangyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhongxing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xiazhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.anlu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.mianyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jingmen, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dean, owner: cn.mongol}
+  # 陝西行省東部
+  - {t: "1279-02", unit: yuan1330.fengyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yanan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xingyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.fengxiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.binzhou, owner: cn.mongol}
+  # 鞏昌總帥府及陝西西部
+  - {t: "1279-02", unit: yuan1330.jingzhou-gan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.kaicheng, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.gongchang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.pingliang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lintao, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qingyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qinzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.longzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ningzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dingxi, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhenyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xihe, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huanzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jinzhou-gan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jingning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lanzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huizhou-gan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huizhou-long, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiezhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chengzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hezhou, owner: cn.mongol}
+  # 四川行省
+  - {t: "1279-02", unit: yuan1330.chengdu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiading, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.meizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qiongzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.baoning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shunqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.tongchuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yongning-sichuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chongqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shaoqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.kui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xuzhou-sichuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.mahu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.bozhou-sichuan, owner: cn.mongol}
+  # 甘肅行省
+  - {t: "1279-02", unit: yuan1330.ganzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yongchang-gan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.suzhou-gan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shazhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ejina, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ningxia, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xining, owner: cn.mongol}
+  # 雲南行省東部
+  - {t: "1279-02", unit: yuan1330.zhongqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wuding, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qujing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chengjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.linan-yun, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangxi-yun, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yuanjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ren-de, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.puding, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dongchuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wumeng, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wusa, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.mangbu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.puan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangnan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shunyuan, owner: cn.mongol}
+  # 雲南行省西部
+  - {t: "1279-02", unit: yuan1330.dali, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.weichu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.heqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lijiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yongchang-yun, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.tengchong, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jianchang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.dechang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huichuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.baixing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.cheli, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.mangshi, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhenkang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhenxi, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.pingmian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.luchuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.muding, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.mu-bang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.meng-lian, owner: cn.mongol}
+  # 江浙行省北部
+  - {t: "1279-02", unit: yuan1330.jiqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.taiping, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ningguo, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guangde, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.raozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xinzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qianshan, owner: cn.mongol}
+  # 江浙行省兩浙
+  - {t: "1279-02", unit: yuan1330.hangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiaxing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.pingjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.changzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhenjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiande, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.songjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiangyin, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qingyuan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.quzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wuzhou-zhe, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shaoxing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wenzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.taizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chuzhou-zhe, owner: cn.mongol}
+  # 福建道宣慰司
+  - {t: "1279-02", unit: yuan1330.fuzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.funing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jianning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.quanzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xinghua, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shaowu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yanping, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.tingzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhangzhou, owner: cn.mongol}
+  # 江西行省北部
+  - {t: "1279-02", unit: yuan1330.longxing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ruizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yuanzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.linjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.fuzhou-jiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nankang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.ganzhou-jiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jianchang-jiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanan-jiang, owner: cn.mongol}
+  # 廣東道宣慰司
+  - {t: "1279-02", unit: yuan1330.guangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.shaozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huizhou-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanxiong, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chaozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.deqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhaoqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yingde, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.meizhou-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanen, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.fengzhou-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xinzhou-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guiyang-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lianzhou-yue, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xunzhou-yue, owner: cn.mongol}
+  # 湖廣行省北部
+  - {t: "1279-02", unit: yuan1330.wuchang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yuezhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.changde, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chenzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yuanzhou-hu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xingguo, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hanyang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guizhou-e, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jingzhou-hu, owner: cn.mongol}
+  # 湖廣行省湖南
+  - {t: "1279-02", unit: yuan1330.tianlin, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hengzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.daozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yongzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chenzhou-hu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.quanzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.baoqing, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wugang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guiyang-hu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.chaling, owner: cn.mongol}
+  # 廣西兩江道宣慰司
+  - {t: "1279-02", unit: yuan1330.jingjiang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wuzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xunzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.liuzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qingyuan-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.pingle, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.yulin, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.rongzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.xiangzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.binzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hengzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.rongzhou-liu, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.tengzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hezhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.guizhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.siming, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.taiping-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.tianzhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.laian, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.zhenan, owner: cn.mongol}
+  # 海北海南道宣慰司
+  - {t: "1279-02", unit: yuan1330.leizhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.huazhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.gaozhou, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qinzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.lianzhou-gui, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.qianning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.nanning-hai, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.wanan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.jiyang, owner: cn.mongol}
+  # 宣政院轄地
+  - {t: "1279-02", unit: yuan1330.us-tsang, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.duogan, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.duosima, owner: cn.mongol}
+  # 嶺北行省
+  - {t: "1279-02", unit: yuan1330.he-ning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.beiting, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.hamil, owner: cn.mongol}
+  # 征東行省
+  - {t: "1279-02", unit: yuan1330.goryeo, owner: cn.goryeo}
+  - {t: "1279-02", unit: yuan1330.dongning, owner: cn.mongol}
+  - {t: "1279-02", unit: yuan1330.goryeo-south, owner: cn.goryeo}
+  - {t: "1279-02", unit: yuan1330.ssangseong, owner: cn.mongol}
+  # 安南
+  - {t: "1279-02", unit: yuan1330.dai-viet, owner: cn.dai-viet}
+  - {t: "1279-02", unit: yuan1330.nghean, owner: cn.dai-viet}
+  # 占城
+  - {t: "1279-02", unit: yuan1330.champa-north, owner: cn.champa}
+  - {t: "1279-02", unit: yuan1330.champa, owner: cn.champa}
+  # 緬國
+  - {t: "1279-02", unit: yuan1330.bagan, owner: cn.bagan}
+
+  # 至元、西北與周邊，沿岸短期登陸在事件卡表示
+  # 1286
+  - {t: "~1286-07", unit: yuan1330.beiting, owner: [cn.mongol, cn.chagatai], event: cn.1286-beiting-duwa, note: "都哇襲別失八里，此後各次屯駐和易手的月份未詳，以反覆爭奪表示"}
+  # 1290
+  - {t: "1290-10", unit: yuan1330.dongning, owner: cn.goryeo, event: cn.1290-pyongyang-return, note: "高麗史忠烈王十六年十月，元還西京諸城"}
+  # 1295
+  - {t: "~1295-01", unit: yuan1330.beiting, owner: cn.mongol, note: "元貞元年前後重置北庭都元帥府，見元史成宗紀及分幅"}
+  # 1297
+  - {t: "~1297-12", unit: yuan1330.bagan, owner: cn.myinsaing, event: cn.1297-myinsaing, note: "蒲甘王室衰落，敏象的地方首領實掌伊洛瓦底江中游。以主河谷控制代表"}
+  # 1298
+  - {t: "~1298-08", unit: yuan1330.beiting, owner: [cn.mongol, cn.chagatai], note: "大德初西北諸王反覆爭奪。元史武宗紀、新元史海都傳，年代概括"}
+  # 1304
+  - {t: "~1304-01", unit: yuan1330.beiting, owner: cn.mongol, event: cn.1304-mongol-peace, note: "採圖集 1330 元北庭都元帥府的歸屬，和議後元軍恢復據點的精確年月待核"}
+  # 1307
+  - {t: "1307-01", unit: yuan1330.champa-north, owner: cn.dai-viet, event: cn.1307-o-ly-transfer, note: "大越史記全書本紀五，置順州、化州"}
+
+  # 兩都爭位與雲南起事
+  # 1328
+  - {t: "1328-08", unit: yuan1330.shangdu, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "上都勢力在上都及相鄰東路據點動員。推估著色"}
+  - {t: "1328-08", unit: yuan1330.xinghe, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "上都勢力在上都及相鄰東路據點動員。推估著色"}
+  - {t: "1328-08", unit: yuan1330.yingchang, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "上都勢力在上都及相鄰東路據點動員。推估著色"}
+  - {t: "1328-08", unit: yuan1330.quanning, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "上都勢力在上都及相鄰東路據點動員。推估著色"}
+  - {t: "1328-09", unit: yuan1330.liaoyang, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "遼東軍應上都向大都進兵。元史卷32，沿軍政據點表示"}
+  - {t: "1328-09", unit: yuan1330.daning, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "遼東軍應上都向大都進兵。元史卷32，沿軍政據點表示"}
+  - {t: "1328-09", unit: yuan1330.shenyang, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "遼東軍應上都向大都進兵。元史卷32，沿軍政據點表示"}
+  - {t: "1328-09", unit: yuan1330.guangning, owner: cn.shangdu-court, event: cn.1328-two-capitals, note: "遼東軍應上都向大都進兵。元史卷32，沿軍政據點表示"}
+  - {t: "1328-10", unit: yuan1330.shangdu, owner: cn.mongol, event: cn.1328-two-capitals, note: "元史卷32、33，上都交出印信，遼東軍餘部後續降服"}
+  - {t: "1328-10", unit: yuan1330.xinghe, owner: cn.mongol, event: cn.1328-two-capitals, note: "元史卷32、33，上都交出印信，遼東軍餘部後續降服"}
+  - {t: "1328-10", unit: yuan1330.yingchang, owner: cn.mongol, event: cn.1328-two-capitals, note: "元史卷32、33，上都交出印信，遼東軍餘部後續降服"}
+  - {t: "1328-10", unit: yuan1330.quanning, owner: cn.mongol, event: cn.1328-two-capitals, note: "元史卷32、33，上都交出印信，遼東軍餘部後續降服"}
+  - {t: "1328-11", unit: yuan1330.liaoyang, owner: cn.mongol, event: cn.1328-two-capitals, note: "遼東一方收束，以倒剌沙受處置後恢復大都統領"}
+  - {t: "1328-11", unit: yuan1330.daning, owner: cn.mongol, event: cn.1328-two-capitals, note: "遼東一方收束，以倒剌沙受處置後恢復大都統領"}
+  - {t: "1328-11", unit: yuan1330.shenyang, owner: cn.mongol, event: cn.1328-two-capitals, note: "遼東一方收束，以倒剌沙受處置後恢復大都統領"}
+  - {t: "1328-11", unit: yuan1330.guangning, owner: cn.mongol, event: cn.1328-two-capitals, note: "遼東一方收束，以倒剌沙受處置後恢復大都統領"}
+  # 1330
+  - {t: "1330-01", unit: yuan1330.zhongqing, owner: cn.local, event: cn.1330-yunnan-tujian, note: "禿堅、伯忽等攻陷中慶，元史卷34"}
+  # 1332
+  - {t: "~1332-02", unit: yuan1330.zhongqing, owner: cn.mongol, event: cn.1332-yunnan-settlement, note: "雲南分期平定；以至順三年平亂階段恢復元色"}
+
+  # 紅巾軍與地方起事
+  # 1351
+  - {t: "1351-05", unit: yuan1330.yingzhou, owner: cn.longfeng-song, event: cn.1351-yingzhou-red-turbans, note: "劉福通取得潁州"}
+  - {t: "1351-08", unit: yuan1330.xuzhou, owner: cn.longfeng-song, note: "芝麻李等進入徐州，元史順帝紀、脫脫傳。以紅巾軍色表示"}
+  - {t: "1351-09", unit: yuan1330.runing, owner: cn.longfeng-song, note: "劉福通攻汝寧及息、光等州，元史卷42"}
+  - {t: "1351-09", unit: yuan1330.huangzhou, owner: cn.tianwan-han, event: cn.1351-tianwan, note: "九月徐壽輝攻陷黃州路，元史卷42"}
+  - {t: "1351-10", unit: yuan1330.qizhou, owner: cn.tianwan-han, event: cn.1351-tianwan, note: "據蘄水建天完。蘄水是蘄州路的屬縣"}
+  # 1352
+  - {t: "1352-01", unit: yuan1330.xiangyang, owner: cn.local, note: "竹山等地方軍隊陷襄陽、荊門，元史卷42"}
+  - {t: "1352-01", unit: yuan1330.jingmen, owner: cn.local, note: "竹山等地方軍隊陷襄陽、荊門，元史卷42"}
+  - {t: "1352-02", unit: yuan1330.jiangzhou, owner: cn.tianwan-han, event: cn.1352-tianwan-jiangzhou, note: "徐壽輝部攻陷江州、南康和岳州，元史卷42"}
+  - {t: "1352-02", unit: yuan1330.nankang, owner: cn.tianwan-han, event: cn.1352-tianwan-jiangzhou, note: "徐壽輝部攻陷江州、南康和岳州，元史卷42"}
+  - {t: "1352-02", unit: yuan1330.yuezhou, owner: cn.tianwan-han, event: cn.1352-tianwan-jiangzhou, note: "徐壽輝部攻陷江州、南康和岳州，元史卷42"}
+  - {t: "1352-02", unit: yuan1330.anfeng, owner: cn.longfeng-song, event: cn.1352-guo-zixing-haozhou, note: "以濠州據點代表郭子興等紅巾在濠泗的控制；安豐路治壽春此後另有易手"}
+  - {t: "~1352-03", unit: yuan1330.raozhou, owner: cn.tianwan-han, note: "元史卷42、43及明史陳友諒傳，按取得府治的先後取近似月"}
+  - {t: "~1352-03", unit: yuan1330.xinzhou, owner: cn.tianwan-han, note: "元史卷42、43及明史陳友諒傳，按取得府治的先後取近似月"}
+  - {t: "~1352-03", unit: yuan1330.ruizhou, owner: cn.tianwan-han, note: "元史卷42、43及明史陳友諒傳，按取得府治的先後取近似月"}
+  - {t: "~1352-04", unit: yuan1330.wuchang, owner: cn.tianwan-han, event: cn.1352-tianwan-wuchang, note: "天完在鄂東、武昌與江漢平原核心"}
+  - {t: "~1352-04", unit: yuan1330.hanyang, owner: cn.tianwan-han, event: cn.1352-tianwan-wuchang, note: "天完在鄂東、武昌與江漢平原核心"}
+  - {t: "~1352-04", unit: yuan1330.xingguo, owner: cn.tianwan-han, event: cn.1352-tianwan-wuchang, note: "天完在鄂東、武昌與江漢平原核心"}
+  - {t: "~1352-04", unit: yuan1330.mianyang, owner: cn.tianwan-han, event: cn.1352-tianwan-wuchang, note: "天完在鄂東、武昌與江漢平原核心"}
+  - {t: "1352-07", unit: yuan1330.hangzhou, owner: cn.tianwan-han, note: "饒、徽軍越昱嶺關入杭州。元史卷42"}
+  - {t: "~1352-08", unit: yuan1330.hangzhou, owner: cn.mongol, note: "元廷次月調兵恢復省城，據地方短期易手推估"}
+  - {t: "1352-09", unit: yuan1330.xuzhou, owner: cn.mongol, event: cn.1352-toghto-xuzhou, note: "脫脫攻回徐州"}
+  # 1353
+  - {t: "1353-05", unit: yuan1330.gaoyou, owner: cn.zhang-shicheng, event: cn.1353-zhang-gaoyou, note: "張士誠攻取高郵，以府治實控著色"}
+  - {t: "1353-05", unit: yuan1330.raozhou, owner: cn.mongol, note: "元軍攻回饒州，本紀五月條及支郡聯絡取近似"}
+  - {t: "1353-05", unit: yuan1330.xinzhou, owner: cn.mongol, note: "元軍攻回饒州，本紀五月條及支郡聯絡取近似"}
+  - {t: "1353-07", unit: yuan1330.wuchang, owner: cn.mongol, event: cn.1353-yuan-regains-wuchang, note: "元史卷43七月，阿魯輝收復武昌及漢陽府"}
+  - {t: "1353-07", unit: yuan1330.hanyang, owner: cn.mongol, event: cn.1353-yuan-regains-wuchang, note: "元史卷43七月，阿魯輝收復武昌及漢陽府"}
+  - {t: "1353-08", unit: yuan1330.jiangzhou, owner: cn.mongol, note: "脫火赤收復江州路，元史卷43"}
+  - {t: "~1353-09", unit: yuan1330.runing, owner: cn.mongol, note: "元軍反攻河南南部，汝寧諸州復歸元的確月待核"}
+  - {t: "1353-11", unit: yuan1330.ruizhou, owner: cn.mongol, note: "火你赤取回瑞州，元史卷43"}
+  - {t: "1353-12", unit: yuan1330.qizhou, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "元軍合兵擊敗徐壽輝，收回蘄黃據點"}
+  - {t: "1353-12", unit: yuan1330.huangzhou, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "元軍合兵擊敗徐壽輝，收回蘄黃據點"}
+  - {t: "~1353-12", unit: yuan1330.yuezhou, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "天完第一波擴張結束，按長江中游與湖口諸府收束推估"}
+  - {t: "~1353-12", unit: yuan1330.xingguo, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "天完第一波擴張結束，按長江中游與湖口諸府收束推估"}
+  - {t: "~1353-12", unit: yuan1330.mianyang, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "天完第一波擴張結束，按長江中游與湖口諸府收束推估"}
+  - {t: "~1353-12", unit: yuan1330.nankang, owner: cn.mongol, event: cn.1353-yuans-suppress-qishui, note: "天完第一波擴張結束，按長江中游與湖口諸府收束推估"}
+  # 1354
+  - {t: "~1354-05", unit: yuan1330.xiangyang, owner: cn.mongol, note: "元軍分路在荊襄活動，分格時點按元史卷43近似"}
+  - {t: "~1354-05", unit: yuan1330.jingmen, owner: cn.mongol, note: "元軍分路在荊襄活動，分格時點按元史卷43近似"}
+  - {t: "1354-11", unit: yuan1330.gaoyou, owner: [cn.zhang-shicheng, cn.mongol], event: cn.1354-gaoyou-siege, note: "脫脫率軍圍高郵"}
+  - {t: "1354-12", unit: yuan1330.gaoyou, owner: cn.zhang-shicheng, event: cn.1354-gaoyou-siege, note: "脫脫被撤，元軍退去"}
+  # 1355
+  - {t: "1355-02", unit: yuan1330.bozhou, owner: cn.longfeng-song, event: cn.1355-longfeng-song, note: "以亳州為都"}
+  - {t: "1355-05", unit: yuan1330.zhongxing, owner: cn.tianwan-han, event: cn.1355-ni-zhongxing, note: "倪文俊由沔陽攻陷中興路，元史卷44"}
+  - {t: "1355-05", unit: yuan1330.mianyang, owner: cn.tianwan-han, event: cn.1355-ni-zhongxing, note: "倪文俊由沔陽攻陷中興路，元史卷44"}
+  - {t: "1355-06", unit: yuan1330.taiping, owner: cn.longfeng-song, event: cn.1355-caishi-crossing, note: "朱元璋取得太平，這時仍奉龍鳳紀年"}
+  - {t: "~1355-12", unit: yuan1330.wuchang, owner: cn.tianwan-han, note: "天完復據漢陽並擴展鄂、湘北部，推估到路治的時間"}
+  - {t: "~1355-12", unit: yuan1330.hanyang, owner: cn.tianwan-han, note: "天完復據漢陽並擴展鄂、湘北部，推估到路治的時間"}
+  - {t: "~1355-12", unit: yuan1330.yuezhou, owner: cn.tianwan-han, note: "天完復據漢陽並擴展鄂、湘北部，推估到路治的時間"}
+
+  # 朱元璋取得集慶至鄱陽湖
+  # 1356
+  - {t: "1356-02", unit: yuan1330.pingjiang, owner: cn.zhang-shicheng, event: cn.1356-zhang-pingjiang, note: "入平江後另以平江為據點"}
+  - {t: "~1356-03", unit: yuan1330.songjiang, owner: cn.zhang-shicheng, event: cn.1356-zhang-pingjiang, note: "張士德等分徇太湖周圍，早期長興等地反覆爭奪，以路治取色"}
+  - {t: "~1356-03", unit: yuan1330.changzhou, owner: cn.zhang-shicheng, event: cn.1356-zhang-pingjiang, note: "張士德等分徇太湖周圍，早期長興等地反覆爭奪，以路治取色"}
+  - {t: "~1356-03", unit: yuan1330.jiangyin, owner: cn.zhang-shicheng, event: cn.1356-zhang-pingjiang, note: "張士德等分徇太湖周圍，早期長興等地反覆爭奪，以路治取色"}
+  - {t: "~1356-03", unit: yuan1330.huzhou, owner: cn.zhang-shicheng, event: cn.1356-zhang-pingjiang, note: "張士德等分徇太湖周圍，早期長興等地反覆爭奪，以路治取色"}
+  - {t: "1356-03", unit: yuan1330.jiqing, owner: cn.ming, event: cn.1356-jiqing, note: "朱元璋取集慶，先前控制的太平納入應天勢力"}
+  - {t: "1356-03", unit: yuan1330.taiping, owner: cn.ming, event: cn.1356-jiqing, note: "朱元璋取集慶，先前控制的太平納入應天勢力"}
+  - {t: "1356-03", unit: yuan1330.zhenjiang, owner: cn.ming, note: "徐達取鎮江，太祖實錄卷四"}
+  - {t: "1356-05", unit: yuan1330.ssangseong, owner: cn.goryeo, event: cn.1356-goryeo-king-domains, note: "高麗恭愍王派柳仁雨接收雙城"}
+  - {t: "1356-06", unit: yuan1330.guangde, owner: cn.ming, note: "元史卷44，鄧愈取廣德"}
+  - {t: "~1356-07", unit: yuan1330.yangzhou, owner: cn.local, note: "青軍張明鑑據揚州治所，實錄卷五追記其於三月起事"}
+  - {t: "1356-07", unit: yuan1330.hangzhou, owner: [cn.mongol, cn.zhang-shicheng], event: cn.1356-hangzhou-recovered, note: "張軍一度陷杭州，其月楊完者復城"}
+  - {t: "1356-08", unit: yuan1330.hangzhou, owner: cn.mongol, event: cn.1356-hangzhou-recovered, note: "以元軍復城結束短期對峙"}
+  - {t: "1356-10", unit: yuan1330.changzhou, owner: [cn.ming, cn.zhang-shicheng], event: cn.1357-xu-changzhou, note: "應天軍反覆圍攻常州，實錄卷四"}
+  # 1357
+  - {t: "1357-02", unit: yuan1330.yidu, owner: cn.longfeng-song, event: cn.1357-longfeng-mao-gui, note: "毛貴攻入益都，元史卷44、45"}
+  - {t: "~1357-03", unit: yuan1330.jinan, owner: cn.longfeng-song, event: cn.1357-longfeng-mao-gui, note: "山東紅巾控制區逐步展開，按毛貴軍政據點推估"}
+  - {t: "~1357-03", unit: yuan1330.banyang, owner: cn.longfeng-song, event: cn.1357-longfeng-mao-gui, note: "山東紅巾控制區逐步展開，按毛貴軍政據點推估"}
+  - {t: "~1357-03", unit: yuan1330.taian, owner: cn.longfeng-song, event: cn.1357-longfeng-mao-gui, note: "山東紅巾控制區逐步展開，按毛貴軍政據點推估"}
+  - {t: "1357-03", unit: yuan1330.changzhou, owner: cn.ming, event: cn.1357-xu-changzhou, note: "徐達取常州"}
+  - {t: "1357-04", unit: yuan1330.ningguo, owner: cn.ming, note: "徐達、常遇春取寧國，太祖實錄卷五"}
+  - {t: "1357-06", unit: yuan1330.jiangyin, owner: cn.ming, event: cn.1357-xu-jiangyin, note: "江陰由吳良鎮守"}
+  - {t: "1357-07", unit: yuan1330.huizhou, owner: cn.ming, note: "胡大海取徽州，太祖實錄卷五"}
+  - {t: "~1357-07", unit: yuan1330.chongqing, owner: cn.tianwan-han, event: cn.1357-ming-yuzhen-chongqing, note: "玄宮之碑載丁酉秋得重慶。明玉珍仍奉天完，已自領征蜀軍"}
+  - {t: "1357-08", unit: yuan1330.qingyuan, owner: cn.fang-guozhen, event: cn.1357-fang-three-coastal-routes, note: "方氏控制港口及州城，按明史方國珍傳等時序"}
+  - {t: "1357-08", unit: yuan1330.taizhou, owner: cn.fang-guozhen, event: cn.1357-fang-three-coastal-routes, note: "方氏控制港口及州城，按明史方國珍傳等時序"}
+  - {t: "~1357-09", unit: yuan1330.huangzhou, owner: cn.tianwan-han, event: cn.1357-chen-replaces-ni, note: "陳友諒殺倪文俊並其軍，黃州城轉為陳軍據點"}
+  - {t: "1357-10", unit: yuan1330.yangzhou, owner: cn.ming, event: cn.1357-qing-army-yangzhou, note: "繆大亨取揚州，青軍張明鑑降"}
+  # 1358
+  - {t: "~1358-01", unit: yuan1330.wenzhou, owner: cn.fang-guozhen, event: cn.1357-fang-three-coastal-routes, note: "方明善守溫州，採至正十八年分鎮"}
+  - {t: "1358-01", unit: yuan1330.anqing, owner: cn.tianwan-han, note: "安慶成為天完東面據點，元史卷45、明史陳友諒傳"}
+  - {t: "~1358-03", unit: yuan1330.dongping, owner: cn.longfeng-song, note: "北路紅巾在魯西、運河沿岸擴張，逐城年月待考"}
+  - {t: "~1358-03", unit: yuan1330.jining, owner: cn.longfeng-song, note: "北路紅巾在魯西、運河沿岸擴張，逐城年月待考"}
+  - {t: "~1358-03", unit: yuan1330.dongchang, owner: cn.longfeng-song, note: "北路紅巾在魯西、運河沿岸擴張，逐城年月待考"}
+  - {t: "1358-05", unit: yuan1330.bianliang, owner: cn.longfeng-song, event: cn.1358-longfeng-bianliang, note: "劉福通入汴梁"}
+  - {t: "1358-閏06", unit: yuan1330.longxing, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "陳軍進入江西，龍興、瑞州先後易手"}
+  - {t: "1358-閏06", unit: yuan1330.ruizhou, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "陳軍進入江西，龍興、瑞州先後易手"}
+  - {t: "~1358-07", unit: yuan1330.jian, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "明史陳友諒傳記分兵取吉安，月次取近似"}
+  - {t: "~1358-07", unit: yuan1330.fuzhou-jiang, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "依元史卷45與明史陳友諒傳所載路治相繼易手，月份近似"}
+  - {t: "~1358-07", unit: yuan1330.linjiang, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "依元史卷45與明史陳友諒傳所載路治相繼易手，月份近似"}
+  - {t: "~1358-07", unit: yuan1330.yuanzhou, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "依元史卷45與明史陳友諒傳所載路治相繼易手，月份近似"}
+  - {t: "~1358-07", unit: yuan1330.shaowu, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "依元史卷45與明史陳友諒傳所載路治相繼易手，月份近似"}
+  - {t: "~1358-08", unit: yuan1330.hangzhou, owner: cn.zhang-shicheng, note: "楊完者失勢，江浙行省由張氏控制，取至正十八年為代表"}
+  - {t: "~1358-08", unit: yuan1330.jiaxing, owner: cn.zhang-shicheng, note: "楊完者失勢，江浙行省由張氏控制，取至正十八年為代表"}
+  - {t: "~1358-08", unit: yuan1330.shaoxing, owner: cn.zhang-shicheng, note: "楊完者失勢，江浙行省由張氏控制，取至正十八年為代表"}
+  - {t: "1358-08", unit: yuan1330.jiande, owner: cn.ming, note: "鄧愈、胡大海等取建德，太祖實錄卷六"}
+  - {t: "1358-08", unit: yuan1330.jianchang-jiang, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "元史卷45八月陳友諒兵陷建昌"}
+  - {t: "~1358-09", unit: yuan1330.kui, owner: cn.tianwan-han, note: "明玉珍以重慶為據點，推估川東各路的控制"}
+  - {t: "~1358-09", unit: yuan1330.shaoqing, owner: cn.tianwan-han, note: "明玉珍以重慶為據點，推估川東各路的控制"}
+  - {t: "1358-11", unit: yuan1330.tingzhou, owner: cn.tianwan-han, event: cn.1358-chen-longxing, note: "元史卷45十一月陳軍陷汀州路"}
+  - {t: "1358-11", unit: yuan1330.shunde, owner: cn.longfeng-song, note: "田豐陷順德路，元史卷45"}
+  - {t: "1358-12", unit: yuan1330.shangdu, owner: cn.longfeng-song, event: cn.1358-red-turbans-shangdu, note: "關先生等攻入上都"}
+  - {t: "1358-12", unit: yuan1330.wuzhou-zhe, owner: cn.ming, event: cn.1358-ming-wuzhou, note: "朱元璋等取婺州"}
+  # 1359
+  - {t: "1359-01", unit: yuan1330.xinzhou, owner: cn.tianwan-han, note: "元史卷45，陳軍陷信州"}
+  - {t: "1359-01", unit: yuan1330.liaoyang, owner: cn.longfeng-song, event: cn.1359-red-turbans-liaoyang, note: "元史卷45正月遼陽行省治陷"}
+  - {t: "~1359-01", unit: yuan1330.shangdu, owner: cn.mongol, note: "上都遭破壞，紅巾轉往遼陽。元方持續保有周邊交通"}
+  - {t: "1359-03", unit: yuan1330.xiangyang, owner: cn.tianwan-han, note: "元史卷45三月陳友諒遣兵陷襄陽"}
+  - {t: "1359-08", unit: yuan1330.bianliang, owner: cn.mongol, event: cn.1359-yuan-retakes-bianliang, note: "察罕帖木兒入汴，韓林兒轉據安豐，亳州舊據點以復歸元軍計"}
+  - {t: "1359-08", unit: yuan1330.bozhou, owner: cn.mongol, event: cn.1359-yuan-retakes-bianliang, note: "察罕帖木兒入汴，韓林兒轉據安豐，亳州舊據點以復歸元軍計"}
+  - {t: "1359-09", unit: yuan1330.quzhou, owner: cn.ming, event: cn.1359-ming-chuzhou, note: "先取衢州，元史卷45九月"}
+  - {t: "1359-11", unit: yuan1330.chuzhou-zhe, owner: cn.ming, event: cn.1359-ming-chuzhou, note: "元史卷45十一月取處州"}
+  - {t: "~1359-12", unit: yuan1330.liaoyang, owner: cn.mongol, note: "北路紅巾繼續東去高麗，遼陽恢復元官軍的具體月待核"}
+  - {t: "~1359-12", unit: yuan1330.jiangzhou, owner: cn.tianwan-han, event: cn.1359-chen-jiangzhou-court, note: "陳友諒以江州為中心，贛州等在其將領手中"}
+  - {t: "~1359-12", unit: yuan1330.ganzhou-jiang, owner: cn.tianwan-han, event: cn.1359-chen-jiangzhou-court, note: "陳友諒以江州為中心，贛州等在其將領手中"}
+  # 1360
+  - {t: "1360-05", unit: yuan1330.taiping, owner: cn.tianwan-han, event: cn.1360-chen-han, note: "陳友諒陷太平並稱帝。同月羅忠顯陷辰州，元史卷45"}
+  - {t: "1360-05", unit: yuan1330.chenzhou, owner: cn.tianwan-han, event: cn.1360-chen-han, note: "陳友諒陷太平並稱帝。同月羅忠顯陷辰州，元史卷45"}
+  - {t: "1360-05", unit: yuan1330.chongqing, owner: cn.ming-xia, event: cn.1360-chen-han, note: "明玉珍聞徐壽輝死後與陳友諒斷絕往來，依玄宮之碑及明史明玉珍傳"}
+  - {t: "1360-05", unit: yuan1330.kui, owner: cn.ming-xia, event: cn.1360-chen-han, note: "明玉珍聞徐壽輝死後與陳友諒斷絕往來，依玄宮之碑及明史明玉珍傳"}
+  - {t: "1360-05", unit: yuan1330.shaoqing, owner: cn.ming-xia, event: cn.1360-chen-han, note: "明玉珍聞徐壽輝死後與陳友諒斷絕往來，依玄宮之碑及明史明玉珍傳"}
+  - {t: "1360-06", unit: yuan1330.taiping, owner: cn.ming, event: cn.1360-longwan, note: "龍灣戰後收回太平"}
+  - {t: "~1360-08", unit: yuan1330.anqing, owner: cn.ming, event: cn.1360-longwan, note: "陳友諒退回，朱元璋軍取得安慶，翌年漢軍一度復入"}
+  - {t: "~1360-10", unit: yuan1330.chizhou, owner: cn.ming, note: "朱元璋與陳友諒在池州反覆爭奪。依明史陳傳及實錄近似"}
+  # 1361
+  - {t: "~1361-02", unit: yuan1330.anqing, owner: cn.tianwan-han, note: "明史陳友諒傳，翌年安慶復陷"}
+  - {t: "1361-02", unit: yuan1330.guangzhou, owner: cn.local, note: "廣州路治由八撒剌不花據守，次年十月邵宗愚攻入，見元史卷46"}
+  - {t: "1361-05", unit: yuan1330.jiading, owner: cn.ming-xia, note: "元史卷46五月明玉珍初取嘉定，旋遇反攻"}
+  - {t: "1361-06", unit: yuan1330.jiading, owner: cn.mongol, note: "李思齊反擊，夏軍再取的月份待考"}
+  - {t: "1361-08", unit: yuan1330.jiangzhou, owner: cn.ming, event: cn.1361-ming-jiangzhou, note: "西進取江州，復安慶"}
+  - {t: "1361-08", unit: yuan1330.anqing, owner: cn.ming, event: cn.1361-ming-jiangzhou, note: "西進取江州，復安慶"}
+  - {t: "~1361-09", unit: yuan1330.raozhou, owner: cn.ming, event: cn.1361-ming-jiangzhou, note: "江州失守後，吳宏、王溥先後以饒州、建昌歸朱元璋"}
+  - {t: "~1361-09", unit: yuan1330.jianchang-jiang, owner: cn.ming, event: cn.1361-ming-jiangzhou, note: "江州失守後，吳宏、王溥先後以饒州、建昌歸朱元璋"}
+  - {t: "1361-11", unit: yuan1330.goryeo, owner: [cn.goryeo, cn.longfeng-song], event: cn.1361-red-turbans-gaegyeong, note: "紅巾短據開京，高麗仍動員部隊反攻。用對峙表示"}
+  # 1362
+  - {t: "1362-01", unit: yuan1330.goryeo, owner: cn.goryeo, event: cn.1361-red-turbans-gaegyeong, note: "高麗收回開京"}
+  - {t: "1362-01", unit: yuan1330.longxing, owner: cn.ming, event: cn.1362-hongdu-surrenders, note: "太祖實錄、明史記龍興降後各路相繼下"}
+  - {t: "1362-01", unit: yuan1330.ruizhou, owner: cn.ming, event: cn.1362-hongdu-surrenders, note: "太祖實錄、明史記龍興降後各路相繼下"}
+  - {t: "1362-01", unit: yuan1330.jian, owner: cn.ming, event: cn.1362-hongdu-surrenders, note: "太祖實錄、明史記龍興降後各路相繼下"}
+  - {t: "1362-01", unit: yuan1330.linjiang, owner: cn.ming, event: cn.1362-hongdu-surrenders, note: "太祖實錄、明史記龍興降後各路相繼下"}
+  - {t: "1362-01", unit: yuan1330.yuanzhou, owner: cn.ming, event: cn.1362-hongdu-surrenders, note: "太祖實錄、明史記龍興降後各路相繼下"}
+  - {t: "1362-03", unit: yuan1330.longxing, owner: cn.local, note: "祝宗、康泰反叛入洪都，明史太祖本紀"}
+  - {t: "1362-03", unit: yuan1330.zhongqing, owner: [cn.mongol, cn.ming-xia], note: "元史卷46記明玉珍軍一度陷中慶，隨後由元軍擊退"}
+  - {t: "1362-04", unit: yuan1330.longxing, owner: cn.ming, note: "徐達收回洪都"}
+  - {t: "1362-04", unit: yuan1330.zhongqing, owner: cn.mongol, note: "以次月代表元軍恢復中慶"}
+  - {t: "1362-05", unit: yuan1330.chengdu, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.jiading, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.meizhou, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.qiongzhou, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.tongchuan, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.shunqing, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.guangan, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.xuzhou-sichuan, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.mahu, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.yongning-sichuan, owner: cn.ming-xia, note: "元史卷46五月據成都，其他盆地路治實控時間近似"}
+  - {t: "1362-05", unit: yuan1330.tingzhou, owner: cn.chen-youding, note: "元史卷46五月陳友定復汀州"}
+  - {t: "~1362-07", unit: yuan1330.shunde, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.dongping, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.jining, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.dongchang, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.taian, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.jinan, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "~1362-07", unit: yuan1330.banyang, owner: cn.mongol, note: "察罕、擴廓取回山東、河北部分城鎮。田豐等復叛後敵我沿路府多次轉換"}
+  - {t: "1362-11", unit: yuan1330.yidu, owner: cn.mongol, event: cn.1362-capture-yidu, note: "擴廓復取益都"}
+  # 1363
+  - {t: "1363-02", unit: yuan1330.anfeng, owner: cn.zhang-shicheng, event: cn.1363-an-feng-rescue, note: "呂珍攻陷安豐"}
+  - {t: "1363-03", unit: yuan1330.anfeng, owner: cn.ming, event: cn.1363-an-feng-rescue, note: "呂珍離開。韓林兒由朱軍保護，移住滁州"}
+  - {t: "1363-04", unit: yuan1330.longxing, owner: [cn.ming, cn.tianwan-han], event: cn.1363-hongdu-siege, note: "洪都被圍，城內朱文正守住"}
+  - {t: "1363-05", unit: yuan1330.jian, owner: cn.tianwan-han, note: "漢軍攻陷吉安、臨江，見明史太祖本紀"}
+  - {t: "1363-05", unit: yuan1330.linjiang, owner: cn.tianwan-han, note: "漢軍攻陷吉安、臨江，見明史太祖本紀"}
+  - {t: "1363-07", unit: yuan1330.longxing, owner: cn.ming, event: cn.1363-poyang, note: "漢軍從洪都撤圍，調往鄱陽湖"}
+  - {t: "~1363-07", unit: yuan1330.guangzhou, owner: cn.he-zhen, event: cn.1363-he-zhen-guangzhou, note: "何真擊敗邵宗愚等後掌握廣州。實控月份待核"}
+
+  # 漢結束到朱元璋即位
+  # 1364
+  - {t: "1364-02", unit: yuan1330.wuchang, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.hanyang, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.mianyang, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.yuezhou, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.xingguo, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.qizhou, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.huangzhou, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "陳理降後武昌、漢陽、沔陽等地易手"}
+  - {t: "1364-02", unit: yuan1330.linjiang, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "江西原漢軍據點隨解體轉入應天。"}
+  - {t: "1364-02", unit: yuan1330.xinzhou, owner: cn.ming, event: cn.1364-chen-li-surrenders, note: "江西原漢軍據點隨解體轉入應天。"}
+  - {t: "1364-02", unit: yuan1330.xiangyang, owner: cn.mongol, event: cn.1364-chen-li-surrenders, note: "陳漢解體後仍由元軍或地方守將掌握。襄陽等至明軍直接取得才轉紅"}
+  - {t: "1364-02", unit: yuan1330.shaowu, owner: cn.mongol, event: cn.1364-chen-li-surrenders, note: "陳漢解體後仍由元軍或地方守將掌握。襄陽等至明軍直接取得才轉紅"}
+  - {t: "1364-02", unit: yuan1330.chenzhou, owner: cn.mongol, event: cn.1364-chen-li-surrenders, note: "陳漢解體後仍由元軍或地方守將掌握。襄陽等至明軍直接取得才轉紅"}
+  - {t: "1364-02", unit: yuan1330.zhongxing, owner: cn.mongol, event: cn.1364-chen-li-surrenders, note: "陳漢解體後仍由元軍或地方守將掌握。襄陽等至明軍直接取得才轉紅"}
+  - {t: "1364-02", unit: yuan1330.ganzhou-jiang, owner: cn.local, event: cn.1364-chen-li-surrenders, note: "漢亡後，贛州熊天瑞等仍自領地方隊伍，至朱元璋軍各路接管為止"}
+  - {t: "1364-02", unit: yuan1330.fuzhou-jiang, owner: cn.local, event: cn.1364-chen-li-surrenders, note: "漢亡後，贛州熊天瑞等仍自領地方隊伍，至朱元璋軍各路接管為止"}
+  - {t: "1364-02", unit: yuan1330.jian, owner: cn.local, event: cn.1364-chen-li-surrenders, note: "漢亡後，贛州熊天瑞等仍自領地方隊伍，至朱元璋軍各路接管為止"}
+  - {t: "1364-07", unit: yuan1330.luzhou, owner: cn.ming, note: "徐達攻下廬州，明史太祖本紀"}
+  - {t: "1364-08", unit: yuan1330.jian, owner: cn.ming, note: "明史太祖本紀，常遇春復吉安"}
+  - {t: "~1364-08", unit: yuan1330.fuzhou, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "~1364-08", unit: yuan1330.yanping, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "~1364-08", unit: yuan1330.shaowu, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "~1364-08", unit: yuan1330.jianning, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "~1364-08", unit: yuan1330.funing, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "~1364-08", unit: yuan1330.xinghua, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "陳友定設延平分省後的主要治理區，時點據實錄卷29推估"}
+  - {t: "1364-08", unit: yuan1330.fuzhou-jiang, owner: cn.ming, note: "朱軍再取江西諸路。撫州易手月份近似"}
+  - {t: "1364-09", unit: yuan1330.zhongxing, owner: cn.ming, note: "明史太祖本紀，攻下江陵，夷陵、潭、歸俱降"}
+  - {t: "1364-09", unit: yuan1330.xiazhou, owner: cn.ming, note: "明史太祖本紀，攻下江陵，夷陵、潭、歸俱降"}
+  - {t: "1364-09", unit: yuan1330.guizhou-e, owner: cn.ming, note: "明史太祖本紀，攻下江陵，夷陵、潭、歸俱降"}
+  - {t: "1364-09", unit: yuan1330.tianlin, owner: cn.ming, note: "明史太祖本紀，攻下江陵，夷陵、潭、歸俱降"}
+  - {t: "1364-12", unit: yuan1330.chenzhou, owner: cn.ming, note: "明史太祖本紀，徐達取辰州及衡州"}
+  - {t: "1364-12", unit: yuan1330.hengzhou, owner: cn.ming, note: "明史太祖本紀，徐達取辰州及衡州"}
+  # 1365
+  - {t: "1365-01", unit: yuan1330.baoqing, owner: cn.ming, note: "常遇春取贛州，熊天瑞歸附，韶州南雄相繼下，徐達取寶慶"}
+  - {t: "1365-01", unit: yuan1330.ganzhou-jiang, owner: cn.ming, note: "常遇春取贛州，熊天瑞歸附，韶州南雄相繼下，徐達取寶慶"}
+  - {t: "1365-01", unit: yuan1330.nanan-jiang, owner: cn.ming, note: "常遇春取贛州，熊天瑞歸附，韶州南雄相繼下，徐達取寶慶"}
+  - {t: "1365-01", unit: yuan1330.shaozhou, owner: cn.ming, note: "常遇春取贛州，熊天瑞歸附，韶州南雄相繼下，徐達取寶慶"}
+  - {t: "1365-01", unit: yuan1330.nanxiong, owner: cn.ming, note: "常遇春取贛州，熊天瑞歸附，韶州南雄相繼下，徐達取寶慶"}
+  - {t: "1365-05", unit: yuan1330.anlu, owner: cn.ming, note: "明史太祖本紀，安陸、襄陽易手"}
+  - {t: "1365-05", unit: yuan1330.xiangyang, owner: cn.ming, note: "明史太祖本紀，安陸、襄陽易手"}
+  - {t: "~1365-06", unit: yuan1330.anfeng, owner: cn.zhang-shicheng, note: "至正二十五年時張有江北諸郡，部分路格易手待核，見元史卷46"}
+  - {t: "~1365-06", unit: yuan1330.huaian, owner: cn.zhang-shicheng, note: "至正二十五年時張有江北諸郡，部分路格易手待核，見元史卷46"}
+  - {t: "~1365-06", unit: yuan1330.xuzhou, owner: cn.zhang-shicheng, note: "至正二十五年時張有江北諸郡，部分路格易手待核，見元史卷46"}
+  - {t: "~1365-06", unit: yuan1330.suzhou, owner: cn.zhang-shicheng, note: "至正二十五年時張有江北諸郡，部分路格易手待核，見元史卷46"}
+  - {t: "~1365-06", unit: yuan1330.pizhou, owner: cn.zhang-shicheng, note: "至正二十五年時張有江北諸郡，部分路格易手待核，見元史卷46"}
+  # 1366
+  - {t: "1366-03", unit: yuan1330.gaoyou, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達克高郵"}
+  - {t: "1366-04", unit: yuan1330.huaian, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-04", unit: yuan1330.xuzhou, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-04", unit: yuan1330.suzhou, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-04", unit: yuan1330.anfeng, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-04", unit: yuan1330.pizhou, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-04", unit: yuan1330.yingzhou, owner: cn.ming, event: cn.1366-jiangbei-falls, note: "徐達取淮安至宿州、徐州等，元史卷47及明史太祖本紀"}
+  - {t: "1366-11", unit: yuan1330.huzhou, owner: cn.ming, event: cn.1366-hangzhou-huzhou-transfer, note: "湖、杭、紹、嘉相繼易手，元史卷47"}
+  - {t: "1366-11", unit: yuan1330.hangzhou, owner: cn.ming, event: cn.1366-hangzhou-huzhou-transfer, note: "湖、杭、紹、嘉相繼易手，元史卷47"}
+  - {t: "1366-11", unit: yuan1330.shaoxing, owner: cn.ming, event: cn.1366-hangzhou-huzhou-transfer, note: "湖、杭、紹、嘉相繼易手，元史卷47"}
+  - {t: "1366-11", unit: yuan1330.jiaxing, owner: cn.ming, event: cn.1366-hangzhou-huzhou-transfer, note: "湖、杭、紹、嘉相繼易手，元史卷47"}
+  - {t: "1366-11", unit: yuan1330.pingjiang, owner: [cn.ming, cn.zhang-shicheng], event: cn.1366-pingjiang-siege, note: "徐達、常遇春進圍平江"}
+  - {t: "~1366-12", unit: yuan1330.quanzhou, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "亦思巴奚兵亂後，陳友定一方接管泉漳和潮州，元史卷47終局追敘"}
+  - {t: "~1366-12", unit: yuan1330.zhangzhou, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "亦思巴奚兵亂後，陳友定一方接管泉漳和潮州，元史卷47終局追敘"}
+  - {t: "~1366-12", unit: yuan1330.chaozhou, owner: cn.chen-youding, event: cn.1364-chen-youding-fujian, note: "亦思巴奚兵亂後，陳友定一方接管泉漳和潮州，元史卷47終局追敘"}
+  # 1367
+  - {t: "~1367-01", unit: yuan1330.fengxiang, owner: cn.li-si-qi, note: "鳳翔及附近據點以李思齊調度為主，邊界取區域近似"}
+  - {t: "~1367-01", unit: yuan1330.gongchang, owner: cn.li-si-qi, note: "鳳翔及附近據點以李思齊調度為主，邊界取區域近似"}
+  - {t: "~1367-01", unit: yuan1330.longzhou, owner: cn.li-si-qi, note: "鳳翔及附近據點以李思齊調度為主，邊界取區域近似"}
+  - {t: "~1367-01", unit: yuan1330.binzhou, owner: cn.li-si-qi, note: "鳳翔及附近據點以李思齊調度為主，邊界取區域近似"}
+  - {t: "~1367-01", unit: yuan1330.fengyuan, owner: cn.zhang-liangbi, note: "治所在元方的地方軍控制，取張良弼在關中軍力的代表，與官署分合情形待核"}
+  - {t: "1367-09", unit: yuan1330.pingjiang, owner: cn.ming, event: cn.1367-pingjiang-and-north, note: "平江陷後滬蘇地盤轉入朱方"}
+  - {t: "1367-09", unit: yuan1330.songjiang, owner: cn.ming, event: cn.1367-pingjiang-and-north, note: "平江陷後滬蘇地盤轉入朱方"}
+  - {t: "1367-09", unit: yuan1330.taizhou, owner: cn.ming, event: cn.1367-qingyuan-capitulates, note: "明史太祖本紀九月朱亮祖取台州"}
+  - {t: "1367-10", unit: yuan1330.wenzhou, owner: cn.ming, event: cn.1367-qingyuan-capitulates, note: "明史太祖本紀十月朱亮祖取溫州"}
+  - {t: "1367-11", unit: yuan1330.qingyuan, owner: cn.ming, event: cn.1367-qingyuan-capitulates, note: "十一月湯和克慶元，方國珍退往海上"}
+  - {t: "1367-11", unit: yuan1330.yidu, owner: cn.ming, note: "十一月益都路治歸朱元璋，元史卷47"}
+  - {t: "1367-12", unit: yuan1330.banyang, owner: cn.ming, event: cn.1367-shandong-route, note: "元史卷47十二月及明史太祖本紀，般陽、濟寧、濟南、東平和相鄰路治易手"}
+  - {t: "1367-12", unit: yuan1330.jining, owner: cn.ming, event: cn.1367-shandong-route, note: "元史卷47十二月及明史太祖本紀，般陽、濟寧、濟南、東平和相鄰路治易手"}
+  - {t: "1367-12", unit: yuan1330.jinan, owner: cn.ming, event: cn.1367-shandong-route, note: "元史卷47十二月及明史太祖本紀，般陽、濟寧、濟南、東平和相鄰路治易手"}
+  - {t: "1367-12", unit: yuan1330.dongping, owner: cn.ming, event: cn.1367-shandong-route, note: "元史卷47十二月及明史太祖本紀，般陽、濟寧、濟南、東平和相鄰路治易手"}
+  - {t: "1367-12", unit: yuan1330.taian, owner: cn.ming, event: cn.1367-shandong-route, note: "元史卷47十二月及明史太祖本紀，般陽、濟寧、濟南、東平和相鄰路治易手"}
+  - {t: "1367-12", unit: yuan1330.fuzhou, owner: cn.ming, event: cn.1367-arrival-fujian, note: "兩路先取福州、邵武。建寧、延平的正月戰事在即位後，交明接續"}
+  - {t: "1367-12", unit: yuan1330.shaowu, owner: cn.ming, event: cn.1367-arrival-fujian, note: "兩路先取福州、邵武。建寧、延平的正月戰事在即位後，交明接續"}

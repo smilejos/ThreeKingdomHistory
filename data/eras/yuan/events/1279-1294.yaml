@@ -1,0 +1,584 @@
+# 忽必烈末年，海上交通與對外遠征。
+events:
+  - id: cn.1279-yashan-yuan
+    type: story
+    title: "崖山之後，元朝接管南方"
+    start: "1279-02"
+    place: cn.yashan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["張弘範"]}
+    kid: "元軍在崖山海戰中擊敗南宋最後的船隊。南宋結束後，元朝接管長江以南的州縣。"
+    detail: "時間軸從崖山海戰結束後開始。釣魚城在同年正月已歸元。"
+    sources: ["元史·卷10","宋史·卷47"]
+    status: draft
+
+  - id: cn.1280-beiting-guard
+    type: politics
+    title: "元朝派兵守別失八里"
+    start: "1280-01"
+    place: cn.beiting-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["綦公直"]}
+    kid: "忽必烈命綦公直守別失八里。這座城靠近天山，是元朝通往西域的一處據點。"
+    sources: ["元史·卷11"]
+    status: draft
+
+  - id: cn.1280-du-shi-river
+    type: politics
+    title: "派人探查黃河河源"
+    start: "1280-10"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["都實"]}
+    kid: "忽必烈命都實到高原尋找黃河上游。他回來後把沿途見到的湖泊、山川報給朝廷。"
+    detail: "探查起於至元十七年。河源附錄的地理描述是當時的認識。"
+    sources: ["元史·卷11","元史·卷63河源附錄"]
+    status: draft
+
+  - id: cn.1280-shoushi-completion
+    type: story
+    title: "新曆編成，取名《授時曆》"
+    start: "~1280-11"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["許衡","王恂","郭守敬"]}
+    kid: "許衡、王恂和郭守敬等人完成了新曆。天文觀測的結果可以用來推算節氣和日月的運行。"
+    sources: ["元史·卷11","元史·卷52","元史·卷158許衡傳","元史·卷164郭守敬傳"]
+    status: draft
+
+  - id: cn.1281-shoushi-calendar
+    type: politics
+    title: "《授時曆》開始使用"
+    start: "1281-01"
+    place: cn.dadu-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["郭守敬","許衡","王恂"]}
+    kid: "郭守敬和同伴觀察日月星辰，編出《授時曆》。元朝從這年用新曆推算節氣，安排日子。"
+    detail: "《元史》卷52及郭守敬傳把曆成奏進繫於至元十七年（1280），以十八年（1281）為用曆的起年。本卡採使用年。郭守敬後續整理曆書並提出多種天文儀器。"
+    sources: ["元史·卷11","元史·卷52","元史·卷164郭守敬傳"]
+    status: draft
+
+  - id: cn.1281-japan-expedition
+    type: battle
+    title: "元軍第二次東征日本失敗"
+    start: "1281-02"
+    end: "1281-閏07"
+    place: cn.takashima-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["范文虎","忻都"], team: 1}
+      - {polity: cn.goryeo, leaders: ["金方慶"], team: 1}
+      - {polity: cn.japan, leaders: ["北條時宗"], team: 2}
+    winner: cn.japan
+    kid: "元軍分兩路渡海，在九州遭到抵抗。留在海上的船隊又遇到大風，這次遠征以失敗告終。"
+    detail: "至元十八年春出師，高麗東路與江南軍分航。日本繪卷可見交戰，也有鷹島沉船考古。風災在弘安四年閏七月前後，各地用曆及敗報時間不盡一致，圖上採閏七月表現主要戰局結束。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.qingyuan-yuan, [123.1, 30.8], [127.7, 32.6], cn.yashima-japan, cn.takashima-yuan], start: "1281-05", end: "1281-閏07", label: "江南軍渡海"}
+      - {polity: cn.goryeo, kind: naval, path: [cn.happo-yuan, cn.tsushima-yuan, cn.iki-yuan, cn.hakata-yuan], start: "1281-05", end: "1281-06", label: "高麗東路軍"}
+    sources: ["元史·卷11","元史·卷208高麗傳","高麗史·忠烈王世家","蒙古襲來繪詞"]
+    status: draft
+
+  - id: cn.1282-ahmad
+    type: death
+    title: "阿合馬在大都遇害"
+    start: "1282-03"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿合馬","王著"]}
+    kid: "掌管錢糧的阿合馬在大都被王著等人殺害。忽必烈下令審查這件事，也追查阿合馬理財時的問題。"
+    sources: ["元史·卷12","元史·卷205阿合馬傳"]
+    status: draft
+
+  - id: cn.1282-sea-grain
+    type: migration
+    title: "江南的糧船改走海路"
+    start: "1282-11"
+    place: cn.shanghai-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["朱清","張瑄"]}
+    kid: "朱清、張瑄等人把江南的糧食裝船，沿海運到北方。船可以直接運更多糧，但遇風浪時也有風險。"
+    detail: "《元史·食貨志》記至元十九年試運。早期港口有劉家港、直沽等，路線取江口與渤海接續方向。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.liujiagang-yuan, cn.panshan-yuan, [122.85, 35.1], [121.38, 38.40], [118.65, 38.70], cn.sanshan-yuan], label: "運糧北上"}
+    sources: ["元史·卷12","元史·卷93海運","元史·卷165朱清等傳"]
+    status: draft
+
+  - id: cn.1282-sogetu-champa
+    type: battle
+    title: "元軍遠征占城"
+    start: "1282-12"
+    end: "1283-02"
+    place: cn.qui-nhon-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["唆都"]}
+      - {polity: cn.champa, leaders: ["因陀羅跋摩五世","王子補的"]}
+    kid: "唆都帶船隊到占城，攻下一些靠海的據點。占城軍退到山裡，元軍很難控制內陸。"
+    detail: "《占城傳》記十九年十一月離廣州，十二月抵占城港。此卡從抵達占城港起算，沿岸一時易手仍以格內王都周邊的長期控制為準。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.guangzhou-yuan, [113.78, 22.16], [112.27, 18.63], [109.91, 15.37], cn.qui-nhon-yuan], label: "廣州出海"}
+      - {polity: cn.champa, kind: retreat, path: [cn.qui-nhon-yuan, cn.vijaya, [108.78, 14.03]], label: "退守內陸"}
+    sources: ["元史·卷12","元史·卷210占城傳"]
+    status: draft
+
+  - id: cn.1283-eastern-secretariat
+    type: politics
+    title: "再設征東行省"
+    start: "1283-05"
+    place: cn.gaegyeong
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["阿塔海"]}
+      - {polity: cn.goryeo, leaders: ["王昛"]}
+    kid: "元朝準備再次攻日本，讓高麗王參與管理征東行省。開京的高麗朝廷繼續處理國內政事。"
+    sources: ["元史·卷12","元史·卷63征東行省","高麗史·忠烈王世家"]
+    status: draft
+
+  - id: cn.1283-jizhou-canal
+    type: politics
+    title: "濟州新河完工"
+    start: "1283-08"
+    place: cn.huaitang-gate
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "朝廷在山東開出一段新運河，讓運糧船少走一些彎路，再派官員管理。"
+    sources: ["元史·卷12","元史·卷64河渠志"]
+    status: draft
+
+  - id: cn.1283-yuan-burma-invasion
+    type: battle
+    title: "元軍沿滇西道路向蒲甘進軍"
+    start: "1283-10"
+    end: "~1284-02"
+    place: cn.ngasaunggyan-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["相吾答兒"]}
+      - {polity: cn.bagan, leaders: ["那羅梯訶波帝"]}
+    winner: cn.mongol
+    kid: "雲南出發的元軍打到伊洛瓦底江上游。戰事影響北方城寨，蒲甘王朝仍在南面的河谷。"
+    detail: "《緬國傳》記入征、江頭城失守及設官。江頭城確址有異說，地圖只畫上游河谷方向。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.tengchong-yuan, [98.26, 24.93], [97.69, 24.50], cn.ngasaunggyan-yuan], label: "沿河谷入緬"}
+    sources: ["元史·卷12","元史·卷210緬國傳"]
+    status: draft
+
+  - id: cn.1284-zhen-nan-expedition
+    type: battle
+    title: "脫歡率元軍進入安南"
+    start: "1284-12"
+    end: "1285-02"
+    place: cn.lang-son-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫歡","阿里海牙"]}
+      - {polity: cn.dai-viet, leaders: ["陳興道"]}
+    winner: cn.mongol
+    kid: "脫歡率軍翻過安南北邊的山口。陳朝一度撤出昇龍，保存軍力，準備反攻。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[106.75, 22.10], cn.lang-son-yuan, [106.35, 21.49], cn.thanglong-imperial], label: "由山口南下"}
+    sources: ["元史·卷13","元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1285-chuong-duong
+    type: battle
+    title: "陳朝軍隊反攻章陽渡"
+    start: "1285-05"
+    end: "1285-06"
+    place: cn.chuong-duong-yuan
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳光啟"]}
+      - {polity: cn.mongol, leaders: ["脫歡"]}
+    winner: cn.dai-viet
+    kid: "陳朝軍隊在紅河一帶反攻，奪回章陽渡等據點。元軍沒能長期守住昇龍。"
+    detail: "《大越史記全書》記重興元年五月開始反攻，章陽渡、昇龍城及向北撤退為不同階段。"
+    routes:
+      - {polity: cn.dai-viet, kind: naval, path: [cn.thien-truong-yuan, [106.08, 20.70], cn.chuong-duong-yuan, cn.thanglong-imperial], label: "沿紅河北上"}
+    sources: ["元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1285-tay-ket
+    type: battle
+    title: "唆都在西結戰敗"
+    start: "1285-05"
+    place: cn.tay-ket-yuan
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳興道"]}
+      - {polity: cn.mongol, leaders: ["唆都"]}
+    winner: cn.dai-viet
+    kid: "從南面回援的唆都來到紅河沿岸，陳朝軍隊在西結擊敗了他。脫歡也帶部隊向北撤退。"
+    detail: "越方史書分記兩次西結交戰，本卡採唆都戰敗的一次。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.thien-truong-yuan, [106.10, 20.64], cn.tay-ket-yuan], label: "唆都北上"}
+    sources: ["元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1285-zhenjin
+    type: death
+    title: "皇太子真金去世"
+    start: "1285-12"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["真金"]}
+    kid: "忽必烈原本選真金接班。真金先去世，後來繼位的是他的兒子鐵穆耳。"
+    sources: ["元史·卷13","元史·卷115裕宗傳"]
+    status: draft
+
+  - id: cn.1286-japan-expedition-cancelled
+    type: politics
+    title: "忽必烈叫停下一次東征"
+    start: "1286-01"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "為了再攻日本，元朝曾徵集船隻和人手。忽必烈下令停止這次準備，放還徵來的民船。"
+    sources: ["元史·卷14"]
+    status: draft
+
+  - id: cn.1286-sichuan-province
+    type: politics
+    title: "西川行省分管四川"
+    start: "~1286-02"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "朝廷調整陝西與四川的管理區，讓西川行省處理四川的事。四川與陝西重分還經過多次調整。"
+    detail: "《元史·地理志》記至元二十三年四川另置行省，分置月份待考。"
+    sources: ["元史·卷14","元史·卷60"]
+    status: draft
+
+  - id: cn.1286-beiting-duwa
+    type: politics
+    title: "別失八里成為西北戰區"
+    start: "~1286-07"
+    place: cn.beiting-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["綦公直"]}
+      - {polity: cn.chagatai, leaders: ["都哇"]}
+    kid: "都哇一方攻打別失八里。這一帶的據點離元朝內地很遠，兩邊只能靠幾條山路運送糧食。"
+    detail: "綦公直被俘的月份未明，這裡按至元二十三年夏秋近似標示。為反映反覆爭奪，疆界只著色綠洲核心。"
+    sources: ["元史·卷165綦公直傳","新元史·海都傳"]
+    status: draft
+
+  - id: cn.1287-nayan-revolt
+    type: battle
+    title: "乃顏起兵，忽必烈出征"
+    start: "1287-04"
+    end: "1287-07"
+    place: cn.sardulu-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+      - {polity: cn.nayan, leaders: ["乃顏"]}
+    winner: cn.mongol
+    kid: "蒙古宗王乃顏在東北起兵。忽必烈親自帶兵出征，元軍在夏天擊敗了乃顏的主力。"
+    detail: "《元史》載四月起兵，六月忽必烈到撒兒都魯等地，七月續平乃顏餘部。代表點據西遼河至東蒙古一帶，不能定位戰場。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [cn.kaiping-yuan, [118.68, 43.10], [120.80, 43.55], cn.sardulu-yuan], start: "1287-05", end: "1287-06", label: "由上都東進"}
+      - {polity: cn.nayan, kind: march, path: [cn.neiman-yuan, cn.sardulu-yuan], start: "1287-06", end: "1287-06", label: "東路出兵"}
+    sources: ["元史·卷14","元史·卷129玉昔帖木兒傳"]
+    status: draft
+
+  - id: cn.1287-zhiyuan-paper
+    type: politics
+    title: "朝廷發行新的元鈔"
+    start: "~1287-06"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "忽必烈時，朝廷發行稱作至元鈔的紙幣。政府用法令訂下新鈔和原來鈔票的換算方法。"
+    detail: "至元二十四年開始行用，六月用作播放時間，月份待對讀鈔法詔書。"
+    sources: ["元史·卷14","元史·卷93鈔法"]
+    status: draft
+
+  - id: cn.1287-third-vietnam-invasion
+    type: battle
+    title: "元軍再次進入安南"
+    start: "1287-11"
+    end: "1288-01"
+    place: cn.lang-son-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["脫歡"]}
+      - {polity: cn.dai-viet, leaders: ["陳興道"]}
+    kid: "脫歡再次領兵南下，船隊與糧船也從海上出發。陳朝軍隊準備阻截他們。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[106.75, 22.10], cn.lang-son-yuan, [106.35, 21.49], cn.thanglong-imperial], start: "1287-11", end: "1287-12", label: "脫歡南下"}
+      - {polity: cn.mongol, kind: naval, path: [cn.gaoli-jinju, [108.61, 21.10], cn.van-don-yuan, [107.15, 20.77], cn.bachdang], start: "1287-11", end: "1288-01", label: "船隊南下"}
+    sources: ["元史·卷14","元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1287-van-don-grain
+    type: battle
+    title: "安南軍在雲屯截下糧船"
+    start: "~1287-12"
+    place: cn.van-don-yuan
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳慶餘"]}
+      - {polity: cn.mongol, leaders: ["張文虎"]}
+    winner: cn.dai-viet
+    kid: "陳慶餘帶水軍攔住元軍的運糧船。前線的元軍等不到糧食，處境變得更困難。"
+    detail: "越史將雲屯事繫於重興三年冬，元史按運糧失利與各將抵達紀事。這裡用冬季末月作示意。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.gaoli-jinju, [108.62, 21.16], cn.van-don-yuan], label: "運糧南下"}
+      - {polity: cn.dai-viet, kind: naval, path: [[107.28, 20.94], cn.van-don-yuan], label: "水軍攔截"}
+    sources: ["元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1288-bach-dang-yuan
+    type: battle
+    title: "白藤江之戰"
+    start: "1288-03"
+    place: cn.bachdang
+    importance: 1
+    sides:
+      - {polity: cn.dai-viet, leaders: ["陳興道"]}
+      - {polity: cn.mongol, leaders: ["烏馬兒","樊楫"]}
+    winner: cn.dai-viet
+    kid: "元軍準備從水路退回。陳興道帶領安南水軍在白藤江攔截，打敗了烏馬兒的船隊。"
+    detail: "越史記三月八日、木樁與潮汐。元史亦記退軍經白藤江、水軍受阻及烏馬兒被擒。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [[106.65, 21.05], [106.70, 20.994], cn.bachdang, [106.81, 20.83]], label: "元軍撤船"}
+      - {polity: cn.dai-viet, kind: naval, path: [[106.76, 20.98], cn.bachdang], label: "安南軍迎戰"}
+    sources: ["元史·卷15","元史·卷209安南傳","大越史記全書·本紀卷五"]
+    status: draft
+
+  - id: cn.1288-xuanzhengyuan
+    type: politics
+    title: "總制院改名宣政院"
+    start: "1288-11"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "元朝把處理佛教事務和管理吐蕃地區的機關改名宣政院。它的官員在大都辦事，也與高原上的官員和寺院往來。"
+    sources: ["元史·卷15","元史·卷87百官志"]
+    status: draft
+
+  - id: cn.1289-jiangzhe-hangzhou
+    type: politics
+    title: "江淮行省遷往杭州"
+    start: "1289-02"
+    place: cn.linan-song
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "元朝把江淮行省的辦公地點搬到杭州。此後這個行省逐步成為管理江浙各地的行省。"
+    sources: ["元史·卷15","元史·卷62"]
+    status: draft
+
+  - id: cn.1289-huitong-opening
+    type: politics
+    title: "會通河通航"
+    start: "1289-07"
+    place: cn.huaitang-gate
+    importance: 2
+    sides:
+      - {polity: cn.mongol}
+    kid: "山東的會通河挖成了，連接濟州河與北方水路。南來的糧船又少走了一段陸路。"
+    sources: ["元史·卷15","元史·卷64河渠志"]
+    status: draft
+
+  - id: cn.1289-qaidu-khubilai
+    type: battle
+    title: "忽必烈到北方迎戰海都"
+    start: "1289-07"
+    place: cn.karakorum
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+      - {polity: cn.qaidu, leaders: ["海都"]}
+    kid: "海都的軍隊再度進入元朝北邊，忽必烈親自出征。這場交鋒後，西北仍然沒有完全平靜。"
+    detail: "史書記親征與退兵，地圖以和林附近表示戰區。"
+    routes:
+      - {polity: cn.mongol, kind: march, path: [[103.48, 45.88], [103.30, 46.61], cn.karakorum], label: "北上和林"}
+    sources: ["元史·卷15","新元史·海都傳"]
+    status: draft
+
+  - id: cn.1290-pyongyang-return
+    type: politics
+    title: "高麗收回西京一帶"
+    start: "1290-10"
+    place: cn.pyongyang-goryeo
+    importance: 2
+    sides:
+      - {polity: cn.goryeo, leaders: ["王昛"]}
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "元朝撤去在高麗西北設的東寧路，高麗重新管理西京等城。東北的雙城仍由元軍一方掌握。"
+    sources: ["高麗史·忠烈王世家","元史·卷59","新元史·卷47"]
+    status: draft
+
+  - id: cn.1291-sangha-falls
+    type: politics
+    title: "桑哥失勢"
+    start: "1291-02"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["桑哥"]}
+    kid: "管錢糧的桑哥一度主持尚書省。官員上奏批評他，忽必烈把他交付查辦，後來撤去尚書省。"
+    detail: "桑哥二月下獄，後續處置另見七月紀事。"
+    sources: ["元史·卷16世祖本紀十三","元史·卷205桑哥傳"]
+    status: draft
+
+  - id: cn.1291-shanghai-county
+    type: founding
+    title: "在海邊設上海縣"
+    start: "1291-閏08"
+    place: cn.shanghai-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol}
+    kid: "華亭縣東面有幾個沿海鄉，元朝把它們劃出來設上海縣。縣裡的居民靠近海港和江口。"
+    detail: "《元史》卷16明載閏八月立上海縣，《地理志》記從華亭析置。"
+    sources: ["元史·卷16世祖本紀十三","元史·卷62松江府"]
+    status: draft
+
+  - id: cn.1291-marco-polo
+    type: story
+    title: "《馬可·波羅遊記》描述泉州"
+    start: "~1291-09"
+    end: "~1292-12"
+    place: cn.quanzhou-tang
+    importance: 2
+    kid: "《馬可·波羅遊記》把泉州寫成許多船買賣貨物的大港。學者用其他史料來比對書中記下的行程。"
+    detail: "遊記談到刺桐的港口、香料和商人，也敘述護送闊闊真航向伊兒汗國。出發月待考。學界對個別地點、旅程和任官敘述有討論，卡片只以遊記記載為主。"
+    sources: ["馬可·波羅遊記·刺桐及返航段","元史·卷17海舶條"]
+    status: draft
+
+  - id: cn.1292-java-orders
+    type: politics
+    title: "元朝下令遠征爪哇"
+    start: "1292-07"
+    place: cn.dadu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["史弼","高興","亦黑迷失"]}
+    kid: "忽必烈調史弼等人領船出征。他們從中國東南的海港準備出發。"
+    sources: ["元史·卷17","元史·卷210爪哇傳"]
+    status: draft
+
+  - id: cn.1292-crop-rules
+    type: story
+    title: "法令提醒牧人照看牛馬"
+    start: "1292-07"
+    place: cn.dadu-yuan
+    importance: 3
+    kid: "農田旁有人養牛養馬。官府訂下規矩，牛馬如果踩壞莊稼，飼主要賠償損失。"
+    detail: "《元典章》收錄相關法令，至元時也有禁牛馬踐稼的詔令。本卡日期取至元二十九年七月本紀的禁令。"
+    sources: ["元典章·戶部·農桑","元史·卷17"]
+    status: draft
+
+  - id: cn.1292-tonghui-project
+    type: politics
+    title: "郭守敬主持開通惠河"
+    start: "1292-08"
+    end: "1293-07"
+    place: cn.tongzhou-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["郭守敬"]}
+    kid: "郭守敬建議修整通州到大都的水路。朝廷派人開河修閘，讓運糧船能靠近京城。"
+    detail: "開工與告成見世祖本紀，工程跨兩個年號年。"
+    sources: ["元史·卷17","元史·卷64","元史·卷164郭守敬傳"]
+    status: draft
+
+  - id: cn.1292-java-sailing
+    type: migration
+    title: "爪哇遠征船隊由泉州出海"
+    start: "1292-12"
+    end: "1293-02"
+    place: cn.quanzhou-tang
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["史弼","高興","亦黑迷失"]}
+    kid: "元軍在泉州整隊後出發，沿南海航行，再向爪哇北岸前進。"
+    detail: "《元史·史弼傳》記十二月由泉州後渚啟航。離岸轉折點表示大致海道。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.quanzhou-tang, [119.05, 24.55], [113.13, 15.15], [110.0, 3.0], [111.82, -4.9], cn.java-offshore-yuan], label: "泉州至爪哇"}
+    sources: ["元史·卷17","元史·卷210爪哇傳","元史·卷162史弼傳"]
+    status: draft
+
+  - id: cn.1293-java-expedition
+    type: battle
+    title: "元軍遠征爪哇"
+    start: "1293-03"
+    end: "1293-04"
+    place: cn.daha-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["史弼","高興","亦黑迷失"], team: 1}
+      - {polity: cn.majapahit, leaders: ["羅登·韋查耶"], team: 1}
+      - {polity: cn.kediri, leaders: ["葛達再也"], team: 2}
+    kid: "元軍到了爪哇，和韋查耶合力擊敗諫義里。韋查耶隨後轉而攻打元軍，元軍只好乘船離開。"
+    detail: "《爪哇傳》三月記攻答哈，四月記元軍啟航。勢力一欄借用韋查耶後來建立的滿者伯夷 ID。此戰不把爪哇畫成元朝領土。"
+    routes:
+      - {polity: cn.mongol, kind: naval, path: [cn.java-offshore-yuan, [112.72, -7.24], [112.53, -7.39], [112.43, -7.5], [112.05, -7.62], cn.daha-yuan], label: "循河向答哈"}
+      - {polity: cn.majapahit, kind: march, path: [cn.majapahit-yuan, [112.22, -7.61], cn.daha-yuan], label: "韋查耶進軍"}
+    sources: ["元史·卷17","元史·卷210爪哇傳","元史·卷162史弼傳","班吉碑文"]
+    status: draft
+
+  - id: cn.1293-tonghui-complete
+    type: politics
+    title: "船從通州駛進大都"
+    start: "1293-07"
+    place: cn.dadu-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["郭守敬"]}
+    kid: "通惠河完工後，載糧的船可以從通州進到大都積水潭附近。這樣進城的最後一段少了車運。"
+    sources: ["元史·卷17","元史·卷64","元史·卷164郭守敬傳"]
+    status: draft
+
+  - id: cn.1293-annan-embassy
+    type: alliance
+    title: "安南使者來到大都"
+    start: "1293-08"
+    place: cn.dadu-yuan
+    importance: 3
+    sides:
+      - {polity: cn.mongol, leaders: ["梁曾","陳孚"]}
+      - {polity: cn.dai-viet, leaders: ["陶子奇","梁文藻"]}
+    kid: "元朝的梁曾、陳孚出使安南後，和安南派來的使者一起回到大都。戰事之後，兩地重新靠使者交談。"
+    sources: ["元史·卷17","元史·卷209安南傳"]
+    status: draft
+
+  - id: cn.1294-khubilai-dies
+    type: death
+    title: "忽必烈去世"
+    start: "1294-01"
+    place: cn.dadu-yuan
+    importance: 1
+    sides:
+      - {polity: cn.mongol, leaders: ["忽必烈"]}
+    kid: "忽必烈在大都去世。他曾建立大元，並在崖山海戰後接管南宋最後的地盤。"
+    sources: ["元史·卷17"]
+    status: draft
+
+  - id: cn.1294-temur
+    type: succession
+    title: "鐵穆耳在上都即位"
+    start: "1294-04"
+    place: cn.kaiping-yuan
+    importance: 2
+    sides:
+      - {polity: cn.mongol, leaders: ["鐵穆耳"]}
+    kid: "忽必烈去世後，諸王、大臣會聚上都。忽必烈的孫子鐵穆耳在那裡即位，後來稱元成宗。"
+    sources: ["元史·卷18","元史·卷127伯顏傳"]
+    status: draft

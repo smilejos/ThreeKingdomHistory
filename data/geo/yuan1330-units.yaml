@@ -1,0 +1,375 @@
+# 譚其驤主編《中國歷史地圖集》第七冊「元時期全圖（二）」至順元年（1330），頁5–6及分幅。
+# 路、直隸府州與宣慰司下重要府州對讀《元史·地理志》卷58–63；屬縣選樣。
+# 共 280 格，257 個內地與漠南代表格、23 個邊疆及周鄰格。
+# 斷面用於全時段回放。地圖邊界由治所與屬縣推估，海域與稀疏地帶保留空白。
+unit_set: yuan1330
+map:
+  projection: {parallels: [24, 45], center: 111}
+  units_bbox: [86, 12, 143, 55]
+  units_lat: 32
+  base_bbox: [70, -10, 146, 57]
+  relief_bbox: [70, -4, 146, 57]
+  view: [98.5, 14, 126.8, 45.5]
+  # 大字採孩子熟悉的區域名。滑鼠指到格子仍可看所屬行省或宣慰司。
+  label_groups:
+    北方草原: [漠南諸路, 嶺北行省]
+    河北: [中書省北直隸]
+    山西: [中書省河東]
+    中原: [中書省南部, 河南江北行省北部]
+    山東: [中書省山東]
+    東北: [遼陽行省]
+    江淮: [河南江北行省東部]
+    兩湖: [河南江北行省南部, 湖廣行省北部, 湖廣行省湖南]
+    西北: [陝西行省東部, 鞏昌總帥府及陝西西部, 甘肅行省]
+    四川: [四川行省]
+    雲貴: [雲南行省東部, 雲南行省西部]
+    江南: [江浙行省北部, 江浙行省兩浙]
+    東南山地: [福建道宣慰司, 江西行省北部]
+    嶺南: [廣東道宣慰司, 廣西兩江道宣慰司, 海北海南道宣慰司]
+    青藏高原: [宣政院轄地]
+    朝鮮半島: [征東行省]
+    安南: [安南]
+    占城: [占城]
+    緬甸: [緬國]
+zhou_bbox:
+  漠南諸路: [108,39,121,45]
+  中書省北直隸: [113.6,36.6,121,41.7]
+  中書省河東: [108.5,34.2,115.7,40.9]
+  中書省南部: [111.5,34.8,115.5,37.0]
+  中書省山東: [114.3,34.7,123.0,38.4]
+  遼陽行省: [117,38.0,141,56.5]
+  河南江北行省北部: [110.0,32.0,117.8,35.9]
+  河南江北行省東部: [114.8,29.5,122.0,35.1]
+  河南江北行省南部: [109.4,29.5,116.6,33.4]
+  陝西行省東部: [105.8,31.8,111.4,39.2]
+  鞏昌總帥府及陝西西部: [102.8,32.1,108.7,38.2]
+  四川行省: [102.2,27.7,110.4,33.5]
+  甘肅行省: [94,35.0,107.5,42.5]
+  雲南行省東部: [101.0,22.0,106.9,29.1]
+  雲南行省西部: [96.0,20.5,103.1,29.1]
+  江浙行省北部: [115.8,27.2,122,33.0]
+  江浙行省兩浙: [117.6,26.9,123,32.6]
+  福建道宣慰司: [115.5,23.4,121,28.8]
+  江西行省北部: [113.5,24.4,118.4,30.1]
+  廣東道宣慰司: [110.9,21.4,117.5,26]
+  湖廣行省北部: [108.8,26.4,116.6,32.0]
+  湖廣行省湖南: [109.5,24.9,114.5,29.6]
+  廣西兩江道宣慰司: [104.9,21.6,112.9,26.6]
+  海北海南道宣慰司: [107.7,17.7,112.8,23.0]
+  宣政院轄地: [75,26,105,38]
+  嶺北行省: [87,42,120,55]
+  征東行省: [123,33,131,43]
+  安南: [102,17,108,24]
+  占城: [106,11,110,18]
+  緬國: [92,18,99,24]
+units:
+  # 漠南諸路
+  - {id: yuan1330.shangdu, name: 上都路, zhou: 漠南諸路, seat: "上都城", anchors: ["宣德", "永興"]}
+  - {id: yuan1330.xinghe, name: 興和路, zhou: 漠南諸路, seat: "高原"}
+  - {id: yuan1330.dening, name: 德寧路, zhou: 漠南諸路, seat: "德寧城"}
+  - {id: yuan1330.jingzhou, name: 淨州路, zhou: 漠南諸路, seat: "天山城"}
+  - {id: yuan1330.jining-north, name: 集寧路, zhou: 漠南諸路, seat: "集寧古城"}
+  - {id: yuan1330.yingchang, name: 應昌路, zhou: 漠南諸路, seat: "應昌城"}
+  - {id: yuan1330.quanning, name: 全寧路, zhou: 漠南諸路, seat: "全寧城"}
+  - {id: yuan1330.ningchang, name: 寧昌路, zhou: 漠南諸路, seat: "寧昌城"}
+  # 中書省北直隸
+  - {id: yuan1330.dadu, name: 大都路, zhou: 中書省北直隸, seat: "大興", anchors: ["宛平", "昌平", "順州", "良鄉", "通州", "薊州", "固安", "涿州"]}
+  - {id: yuan1330.yongping, name: 永平路, zhou: 中書省北直隸, seat: "盧龍", anchors: ["灤州", "撫寧"]}
+  - {id: yuan1330.baoding, name: 保定路, zhou: 中書省北直隸, seat: "清苑", anchors: ["滿城", "莫州", "安肅"]}
+  - {id: yuan1330.zhending, name: 真定路, zhou: 中書省北直隸, seat: "真定", anchors: ["藁城", "欒城", "趙州", "晉州", "冀州", "深州"]}
+  - {id: yuan1330.shunde, name: 順德路, zhou: 中書省北直隸, seat: "邢臺", anchors: ["沙河", "南和", "內丘"]}
+  - {id: yuan1330.guangping, name: 廣平路, zhou: 中書省北直隸, seat: "永年", anchors: ["曲周", "肥鄉", "磁州"]}
+  - {id: yuan1330.hejian, name: 河間路, zhou: 中書省北直隸, seat: "河間", anchors: ["肅寧", "景州", "滄州", "清州"]}
+  - {id: yuan1330.daming, name: 大名路, zhou: 中書省北直隸, seat: "元城|大名", anchors: ["南樂", "清豐", "開州", "滑州"]}
+  # 中書省河東
+  - {id: yuan1330.datong, name: 大同路, zhou: 中書省河東, seat: "大同", anchors: ["弘州", "應州", "豐州"]}
+  - {id: yuan1330.jining-jin, name: 冀寧路, zhou: 中書省河東, seat: "陽曲", anchors: ["交城", "石州", "汾州", "忻州", "代州", "平定"]}
+  - {id: yuan1330.jinning, name: 晉寧路, zhou: 中書省河東, seat: "臨汾", anchors: ["洪洞", "霍州", "解州", "絳州", "澤州", "潞州", "隰州"]}
+  # 中書省南部
+  - {id: yuan1330.zhangde, name: 彰德路, zhou: 中書省南部, seat: "安陽", anchors: ["臨漳", "林州"]}
+  - {id: yuan1330.huaiqing, name: 懷慶路, zhou: 中書省南部, seat: "河內", anchors: ["修武", "濟源", "武陟"]}
+  - {id: yuan1330.weihui, name: 衛輝路, zhou: 中書省南部, seat: "汲", anchors: ["新鄉", "輝州"]}
+  # 中書省山東
+  - {id: yuan1330.dongping, name: 東平路, zhou: 中書省山東, seat: "須城", anchors: ["東阿", "平陰", "汶上"]}
+  - {id: yuan1330.dongchang, name: 東昌路, zhou: 中書省山東, seat: "聊城", anchors: ["博平", "茌平"]}
+  - {id: yuan1330.jining, name: 濟寧路, zhou: 中書省山東, seat: "巨野", anchors: ["濟州", "單州", "鄆城"]}
+  - {id: yuan1330.caozhou, name: 曹州, zhou: 中書省山東, seat: "濟陰", anchors: ["定陶"]}
+  - {id: yuan1330.puzhou, name: 濮州, zhou: 中書省山東, seat: "鄄城", anchors: ["范縣"]}
+  - {id: yuan1330.gaotang, name: 高唐州, zhou: 中書省山東, seat: "高唐", anchors: ["夏津"]}
+  - {id: yuan1330.taian, name: 泰安州, zhou: 中書省山東, seat: "奉符", anchors: ["萊蕪"]}
+  - {id: yuan1330.dezhou, name: 德州, zhou: 中書省山東, seat: "安德", anchors: ["德平"]}
+  - {id: yuan1330.enzhou, name: 恩州, zhou: 中書省山東, seat: "歷亭", anchors: ["武城"]}
+  - {id: yuan1330.guanzhou, name: 冠州, zhou: 中書省山東, seat: "館陶", anchors: ["冠氏"]}
+  - {id: yuan1330.yidu, name: 益都路, zhou: 中書省山東, seat: "益都", anchors: ["臨淄", "高密", "沂州", "密州", "萊州", "莒州"]}
+  - {id: yuan1330.jinan, name: 濟南路, zhou: 中書省山東, seat: "歷城", anchors: ["章丘", "齊河", "棣州", "濱州"]}
+  - {id: yuan1330.banyang, name: 般陽府路, zhou: 中書省山東, seat: "淄川", anchors: ["長山", "新城"]}
+  - {id: yuan1330.ninghai, name: 寧海州, zhou: 中書省山東, seat: "牟平", anchors: ["文登"]}
+  # 遼陽行省
+  - {id: yuan1330.liaoyang, name: 遼陽路, zhou: 遼陽行省, seat: "遼陽城", anchors: ["蓋州城", "懿州城"], frontier: true}
+  - {id: yuan1330.guangning, name: 廣寧府路, zhou: 遼陽行省, seat: "廣寧城", frontier: true}
+  - {id: yuan1330.taining, name: 泰寧路, zhou: 遼陽行省, seat: "泰寧城", frontier: true}
+  - {id: yuan1330.daning, name: 大寧路, zhou: 遼陽行省, seat: "大寧城", anchors: ["興中城", "錦州城"], frontier: true}
+  - {id: yuan1330.shenyang, name: 瀋陽路, zhou: 遼陽行省, seat: "瀋陽城", frontier: true}
+  - {id: yuan1330.kaiyuan, name: 開元路, zhou: 遼陽行省, seat: "開元城", anchors: ["咸平城", "肇州遺址"], frontier: true}
+  - {id: yuan1330.hailan, name: 合蘭府水達達等路, zhou: 遼陽行省, seat: "依蘭", anchors: ["胡里改"], frontier: true}
+  - {id: yuan1330.nurgan, name: 黑龍江下游, zhou: 遼陽行省, seat: "奴兒干", frontier: true}
+  # 河南江北行省北部
+  - {id: yuan1330.bianliang, name: 汴梁路, zhou: 河南江北行省北部, seat: "開封", anchors: ["陳留", "鄭州", "許州", "陳州", "睢州", "鈞州"]}
+  - {id: yuan1330.henan, name: 河南府路, zhou: 河南江北行省北部, seat: "洛陽", anchors: ["偃師", "孟津", "陝州", "嵩州"]}
+  - {id: yuan1330.nanyang, name: 南陽府, zhou: 河南江北行省北部, seat: "南陽", anchors: ["鄧州", "唐州"]}
+  - {id: yuan1330.runing, name: 汝寧府, zhou: 河南江北行省北部, seat: "汝陽", anchors: ["息州", "光州", "信陽"]}
+  - {id: yuan1330.ruzhou, name: 汝州, zhou: 河南江北行省北部, seat: "梁|梁縣", anchors: ["郟縣"]}
+  - {id: yuan1330.yuzhou, name: 裕州, zhou: 河南江北行省北部, seat: "方城", anchors: ["葉縣"]}
+  - {id: yuan1330.guide, name: 歸德府, zhou: 河南江北行省北部, seat: "睢陽", anchors: ["夏邑", "永城"]}
+  - {id: yuan1330.bozhou, name: 亳州, zhou: 河南江北行省北部, seat: "譙縣", anchors: ["鹿邑"]}
+  # 河南江北行省東部
+  - {id: yuan1330.xuzhou, name: 徐州, zhou: 河南江北行省東部, seat: "彭城", anchors: ["蕭縣"]}
+  - {id: yuan1330.suzhou, name: 宿州, zhou: 河南江北行省東部, seat: "符離", anchors: ["靈璧"]}
+  - {id: yuan1330.pizhou, name: 邳州, zhou: 河南江北行省東部, seat: "下邳", anchors: ["宿遷"]}
+  - {id: yuan1330.luzhou, name: 廬州路, zhou: 河南江北行省東部, seat: "合肥", anchors: ["舒城", "六安", "無為", "和州"]}
+  - {id: yuan1330.anfeng, name: 安豐路, zhou: 河南江北行省東部, seat: "壽春", anchors: ["安豐", "濠州", "霍邱"]}
+  - {id: yuan1330.anqing, name: 安慶路, zhou: 河南江北行省東部, seat: "懷寧|安慶", anchors: ["桐城", "太湖", "宿松"]}
+  - {id: yuan1330.yangzhou, name: 揚州路, zhou: 河南江北行省東部, seat: "江都", anchors: ["泰州", "真州", "滁州", "通州"]}
+  - {id: yuan1330.huaian, name: 淮安路, zhou: 河南江北行省東部, seat: "山陽", anchors: ["海寧州", "泗州", "安東"]}
+  - {id: yuan1330.gaoyou, name: 高郵府, zhou: 河南江北行省東部, seat: "高郵", anchors: ["寶應", "興化"]}
+  - {id: yuan1330.yingzhou, name: 潁州, zhou: 河南江北行省東部, seat: "汝陰|阜陽", anchors: ["潁上"]}
+  # 河南江北行省南部
+  - {id: yuan1330.xiangyang, name: 襄陽路, zhou: 河南江北行省南部, seat: "襄陽", anchors: ["宜城", "南漳", "均州", "房州"]}
+  - {id: yuan1330.qizhou, name: 蘄州路, zhou: 河南江北行省南部, seat: "蘄春", anchors: ["廣濟"]}
+  - {id: yuan1330.huangzhou, name: 黃州路, zhou: 河南江北行省南部, seat: "黃岡", anchors: ["麻城", "黃陂"]}
+  - {id: yuan1330.zhongxing, name: 中興路, zhou: 河南江北行省南部, seat: "江陵", anchors: ["公安", "石首", "監利"], aliases: [{name: 江陵, note: 元中興路，明初稱荊州府}]}
+  - {id: yuan1330.xiazhou, name: 峽州路, zhou: 河南江北行省南部, seat: "夷陵", anchors: ["宜都", "長陽"]}
+  - {id: yuan1330.anlu, name: 安陸府, zhou: 河南江北行省南部, seat: "長壽", anchors: ["京山"]}
+  - {id: yuan1330.mianyang, name: 沔陽府, zhou: 河南江北行省南部, seat: "玉沙", anchors: ["景陵"]}
+  - {id: yuan1330.jingmen, name: 荊門州, zhou: 河南江北行省南部, seat: "荊門", anchors: ["當陽"]}
+  - {id: yuan1330.dean, name: 德安府, zhou: 河南江北行省南部, seat: "安陸", anchors: ["應城", "隨州"]}
+  # 陝西行省東部
+  - {id: yuan1330.fengyuan, name: 奉元路, zhou: 陝西行省東部, seat: "長安", anchors: ["咸寧", "咸陽", "臨潼", "同州", "華州", "耀州", "乾州", "商州"]}
+  - {id: yuan1330.yanan, name: 延安路, zhou: 陝西行省東部, seat: "膚施", anchors: ["延長", "鄜州", "綏德", "葭州"]}
+  - {id: yuan1330.xingyuan, name: 興元路, zhou: 陝西行省東部, seat: "南鄭", anchors: ["城固", "西鄉", "洋州", "鳳州", "金州"]}
+  - {id: yuan1330.fengxiang, name: 鳳翔府, zhou: 陝西行省東部, seat: "鳳翔", anchors: ["岐山", "扶風", "寶雞"]}
+  - {id: yuan1330.binzhou, name: 邠州, zhou: 陝西行省東部, seat: "新平", anchors: ["三水"]}
+  # 鞏昌總帥府及陝西西部
+  - {id: yuan1330.jingzhou-gan, name: 涇州, zhou: 鞏昌總帥府及陝西西部, seat: "安定|保定", anchors: ["靈臺"]}
+  - {id: yuan1330.kaicheng, name: 開成州, zhou: 鞏昌總帥府及陝西西部, seat: "固原城"}
+  - {id: yuan1330.gongchang, name: 鞏昌府, zhou: 鞏昌總帥府及陝西西部, seat: "隴西", anchors: ["寧遠", "伏羌"]}
+  - {id: yuan1330.pingliang, name: 平涼府, zhou: 鞏昌總帥府及陝西西部, seat: "平涼", anchors: ["華亭"]}
+  - {id: yuan1330.lintao, name: 臨洮府, zhou: 鞏昌總帥府及陝西西部, seat: "狄道", anchors: ["渭源"]}
+  - {id: yuan1330.qingyang, name: 慶陽府, zhou: 鞏昌總帥府及陝西西部, seat: "安化", anchors: ["合水"]}
+  - {id: yuan1330.qinzhou, name: 秦州, zhou: 鞏昌總帥府及陝西西部, seat: "成紀|天水", anchors: ["秦安"]}
+  - {id: yuan1330.longzhou, name: 隴州, zhou: 鞏昌總帥府及陝西西部, seat: "汧源|隴縣"}
+  - {id: yuan1330.ningzhou, name: 寧州, zhou: 鞏昌總帥府及陝西西部, seat: "定安", anchors: ["真寧"]}
+  - {id: yuan1330.dingxi, name: 定西州, zhou: 鞏昌總帥府及陝西西部, seat: "安西"}
+  - {id: yuan1330.zhenyuan, name: 鎮原州, zhou: 鞏昌總帥府及陝西西部, seat: "臨涇"}
+  - {id: yuan1330.xihe, name: 西和州, zhou: 鞏昌總帥府及陝西西部, seat: "長道", anchors: ["西和城"]}
+  - {id: yuan1330.huanzhou, name: 環州, zhou: 鞏昌總帥府及陝西西部, seat: "通遠"}
+  - {id: yuan1330.jinzhou-gan, name: 金州, zhou: 鞏昌總帥府及陝西西部, seat: "榆中城"}
+  - {id: yuan1330.jingning, name: 靜寧州, zhou: 鞏昌總帥府及陝西西部, seat: "靜寧城"}
+  - {id: yuan1330.lanzhou, name: 蘭州, zhou: 鞏昌總帥府及陝西西部, seat: "蘭州城"}
+  - {id: yuan1330.huizhou-gan, name: 會州, zhou: 鞏昌總帥府及陝西西部, seat: "會州城"}
+  - {id: yuan1330.huizhou-long, name: 徽州, zhou: 鞏昌總帥府及陝西西部, seat: "河池", anchors: ["永寧|兩當"]}
+  - {id: yuan1330.jiezhou, name: 階州, zhou: 鞏昌總帥府及陝西西部, seat: "福津"}
+  - {id: yuan1330.chengzhou, name: 成州, zhou: 鞏昌總帥府及陝西西部, seat: "同谷"}
+  - {id: yuan1330.hezhou, name: 河州路, zhou: 鞏昌總帥府及陝西西部, seat: "河州城"}
+  # 四川行省
+  - {id: yuan1330.chengdu, name: 成都路, zhou: 四川行省, seat: "成都", anchors: ["華陽", "郫縣", "新都", "彭州", "漢州", "崇慶", "簡州", "灌州"], aliases: [{name: 成都府, note: 夏並四川後以成都為重鎮}]}
+  - {id: yuan1330.jiading, name: 嘉定府路, zhou: 四川行省, seat: "龍游", anchors: ["夾江", "洪雅", "犍為"]}
+  - {id: yuan1330.meizhou, name: 眉州, zhou: 四川行省, seat: "眉山", anchors: ["彭山", "丹稜"]}
+  - {id: yuan1330.qiongzhou, name: 邛州, zhou: 四川行省, seat: "臨邛", anchors: ["大邑", "蒲江"]}
+  - {id: yuan1330.guangyuan, name: 廣元路, zhou: 四川行省, seat: "綿谷", anchors: ["昭化", "劍州", "沔州"]}
+  - {id: yuan1330.baoning, name: 保寧府, zhou: 四川行省, seat: "閬中", anchors: ["蒼溪"]}
+  - {id: yuan1330.shunqing, name: 順慶路, zhou: 四川行省, seat: "南充", anchors: ["西充", "蓬州", "渠州"]}
+  - {id: yuan1330.guangan, name: 廣安府, zhou: 四川行省, seat: "渠江", anchors: ["新明"]}
+  - {id: yuan1330.tongchuan, name: 潼川府, zhou: 四川行省, seat: "郪縣|三臺", anchors: ["射洪", "鹽亭", "遂寧", "綿州"]}
+  - {id: yuan1330.yongning-sichuan, name: 永寧路, zhou: 四川行省, seat: "永寧城", anchors: ["筠連城"]}
+  - {id: yuan1330.chongqing, name: 重慶路, zhou: 四川行省, seat: "巴縣", anchors: ["江津", "涪州", "合州", "瀘州", "忠州"]}
+  - {id: yuan1330.shaoqing, name: 紹慶府, zhou: 四川行省, seat: "彭水", anchors: ["黔江", "酉陽"]}
+  - {id: yuan1330.kui, name: 夔路, zhou: 四川行省, seat: "奉節", anchors: ["巫山", "雲陽", "萬州", "達州", "梁山"]}
+  - {id: yuan1330.xuzhou-sichuan, name: 敘州路, zhou: 四川行省, seat: "宜賓", anchors: ["南溪", "富順"]}
+  - {id: yuan1330.mahu, name: 馬湖路, zhou: 四川行省, seat: "屏山城"}
+  - {id: yuan1330.bozhou-sichuan, name: 播州軍民安撫司, zhou: 四川行省, seat: "播州海龍屯"}
+  # 甘肅行省
+  - {id: yuan1330.ganzhou, name: 甘州路, zhou: 甘肅行省, seat: "張掖", anchors: ["山丹"]}
+  - {id: yuan1330.yongchang-gan, name: 永昌路, zhou: 甘肅行省, seat: "永昌城", anchors: ["武威"]}
+  - {id: yuan1330.suzhou-gan, name: 肅州路, zhou: 甘肅行省, seat: "酒泉"}
+  - {id: yuan1330.shazhou, name: 沙州路, zhou: 甘肅行省, seat: "沙州城", anchors: ["瓜州城"]}
+  - {id: yuan1330.ejina, name: 亦集乃路, zhou: 甘肅行省, seat: "黑水城"}
+  - {id: yuan1330.ningxia, name: 寧夏府路, zhou: 甘肅行省, seat: "興慶|懷遠", anchors: ["靈州", "應理"]}
+  - {id: yuan1330.xining, name: 西寧州, zhou: 甘肅行省, seat: "西寧城"}
+  # 雲南行省東部
+  - {id: yuan1330.zhongqing, name: 中慶路, zhou: 雲南行省東部, seat: "昆明", anchors: ["晉寧", "安寧", "富民", "嵩明", "昆陽"]}
+  - {id: yuan1330.wuding, name: 武定路, zhou: 雲南行省東部, seat: "武定城", anchors: ["祿勸"]}
+  - {id: yuan1330.qujing, name: 曲靖路, zhou: 雲南行省東部, seat: "南寧|曲靖", anchors: ["陸涼", "羅雄", "馬龍", "霑益"]}
+  - {id: yuan1330.chengjiang, name: 澂江路, zhou: 雲南行省東部, seat: "河陽|澂江", anchors: ["新興州", "路南"]}
+  - {id: yuan1330.linan-yun, name: 臨安路, zhou: 雲南行省東部, seat: "通海", anchors: ["河西|河西縣", "建水", "石屏"]}
+  - {id: yuan1330.guangxi-yun, name: 廣西路, zhou: 雲南行省東部, seat: "彌勒", anchors: ["師宗"]}
+  - {id: yuan1330.yuanjiang, name: 元江路, zhou: 雲南行省東部, seat: "因遠", anchors: ["元江"]}
+  - {id: yuan1330.ren-de, name: 仁德府, zhou: 雲南行省東部, seat: "仁德|尋甸", anchors: ["倘甸"]}
+  - {id: yuan1330.puding, name: 普定路, zhou: 雲南行省東部, seat: "普定城"}
+  - {id: yuan1330.dongchuan, name: 東川路, zhou: 雲南行省東部, seat: "東川城"}
+  - {id: yuan1330.wumeng, name: 烏蒙路, zhou: 雲南行省東部, seat: "烏蒙城"}
+  - {id: yuan1330.wusa, name: 烏撒路, zhou: 雲南行省東部, seat: "烏撒城"}
+  - {id: yuan1330.mangbu, name: 茫部路, zhou: 雲南行省東部, seat: "茫部城"}
+  - {id: yuan1330.puan, name: 普安路, zhou: 雲南行省東部, seat: "普安城"}
+  - {id: yuan1330.guangnan, name: 廣南西路, zhou: 雲南行省東部, seat: "廣南城"}
+  - {id: yuan1330.shunyuan, name: 順元路, zhou: 雲南行省東部, seat: "順元城"}
+  # 雲南行省西部
+  - {id: yuan1330.dali, name: 大理路, zhou: 雲南行省西部, seat: "太和|太和縣", anchors: ["鄧川", "趙州", "蒙化", "姚州", "雲南州"]}
+  - {id: yuan1330.weichu, name: 威楚開南等路, zhou: 雲南行省西部, seat: "威楚|楚雄", anchors: ["南安|南安州", "鎮南", "開南|景東"]}
+  - {id: yuan1330.heqing, name: 鶴慶路, zhou: 雲南行省西部, seat: "鶴慶城"}
+  - {id: yuan1330.lijiang, name: 麗江路, zhou: 雲南行省西部, seat: "通安|麗江", anchors: ["寶山", "永寧", "北勝"]}
+  - {id: yuan1330.yongchang-yun, name: 永昌府, zhou: 雲南行省西部, seat: "永昌城"}
+  - {id: yuan1330.tengchong, name: 騰衝府, zhou: 雲南行省西部, seat: "騰衝城"}
+  - {id: yuan1330.jianchang, name: 建昌路, zhou: 雲南行省西部, seat: "建昌城"}
+  - {id: yuan1330.dechang, name: 德昌路, zhou: 雲南行省西部, seat: "德昌城"}
+  - {id: yuan1330.huichuan, name: 會川路, zhou: 雲南行省西部, seat: "會川城"}
+  - {id: yuan1330.baixing, name: 柏興府, zhou: 雲南行省西部, seat: "柏興城"}
+  - {id: yuan1330.cheli, name: 徹里軍民總管府, zhou: 雲南行省西部, seat: "車里"}
+  - {id: yuan1330.mangshi, name: 茫施路, zhou: 雲南行省西部, seat: "茫施城"}
+  - {id: yuan1330.zhenkang, name: 鎮康路, zhou: 雲南行省西部, seat: "鎮康城"}
+  - {id: yuan1330.zhenxi, name: 鎮西路, zhou: 雲南行省西部, seat: "鎮西城"}
+  - {id: yuan1330.pingmian, name: 平緬路, zhou: 雲南行省西部, seat: "平緬城"}
+  - {id: yuan1330.luchuan, name: 麓川路, zhou: 雲南行省西部, seat: "麓川城"}
+  - {id: yuan1330.muding, name: 孟定路, zhou: 雲南行省西部, seat: "孟定城"}
+  - {id: yuan1330.mu-bang, name: 木邦路, zhou: 雲南行省西部, seat: "木邦城"}
+  - {id: yuan1330.meng-lian, name: 孟憐路, zhou: 雲南行省西部, seat: "孟憐城"}
+  # 江浙行省北部
+  - {id: yuan1330.jiqing, name: 集慶路, zhou: 江浙行省北部, seat: "上元", anchors: ["江寧", "句容", "溧水", "溧陽"], aliases: [{name: 集慶、建康、應天, note: 元集慶路即朱元璋改置的應天府}]}
+  - {id: yuan1330.taiping, name: 太平路, zhou: 江浙行省北部, seat: "當塗", anchors: ["蕪湖", "繁昌"]}
+  - {id: yuan1330.ningguo, name: 寧國路, zhou: 江浙行省北部, seat: "宣城", anchors: ["南陵", "涇縣", "寧國"]}
+  - {id: yuan1330.huizhou, name: 徽州路, zhou: 江浙行省北部, seat: "歙縣", anchors: ["休寧", "黟縣", "祁門", "婺源"]}
+  - {id: yuan1330.chizhou, name: 池州路, zhou: 江浙行省北部, seat: "貴池", anchors: ["青陽", "石埭", "東流"]}
+  - {id: yuan1330.guangde, name: 廣德路, zhou: 江浙行省北部, seat: "廣德|廣德縣", anchors: ["建平"]}
+  - {id: yuan1330.raozhou, name: 饒州路, zhou: 江浙行省北部, seat: "鄱陽", anchors: ["浮梁", "餘干", "樂平"]}
+  - {id: yuan1330.xinzhou, name: 信州路, zhou: 江浙行省北部, seat: "上饒", anchors: ["玉山", "弋陽", "貴溪"]}
+  - {id: yuan1330.qianshan, name: 鉛山州, zhou: 江浙行省北部, seat: "鉛山"}
+  # 江浙行省兩浙
+  - {id: yuan1330.hangzhou, name: 杭州路, zhou: 江浙行省兩浙, seat: "錢塘", anchors: ["仁和", "富陽", "臨安", "海寧"]}
+  - {id: yuan1330.huzhou, name: 湖州路, zhou: 江浙行省兩浙, seat: "烏程", anchors: ["歸安", "德清", "長興", "安吉"]}
+  - {id: yuan1330.jiaxing, name: 嘉興路, zhou: 江浙行省兩浙, seat: "嘉興", anchors: ["海鹽", "崇德"]}
+  - {id: yuan1330.pingjiang, name: 平江路, zhou: 江浙行省兩浙, seat: "吳縣|吳", anchors: ["常熟", "崑山", "吳江"]}
+  - {id: yuan1330.changzhou, name: 常州路, zhou: 江浙行省兩浙, seat: "武進|晉陵", anchors: ["無錫", "宜興"]}
+  - {id: yuan1330.zhenjiang, name: 鎮江路, zhou: 江浙行省兩浙, seat: "丹徒", anchors: ["丹陽", "金壇"]}
+  - {id: yuan1330.jiande, name: 建德路, zhou: 江浙行省兩浙, seat: "建德", anchors: ["淳安", "遂安"]}
+  - {id: yuan1330.songjiang, name: 松江府, zhou: 江浙行省兩浙, seat: "華亭", anchors: ["上海"]}
+  - {id: yuan1330.jiangyin, name: 江陰州, zhou: 江浙行省兩浙, seat: "江陰"}
+  - {id: yuan1330.qingyuan, name: 慶元路, zhou: 江浙行省兩浙, seat: "鄞縣|鄞", anchors: ["慈溪", "定海", "奉化", "昌國"]}
+  - {id: yuan1330.quzhou, name: 衢州路, zhou: 江浙行省兩浙, seat: "西安|衢", anchors: ["江山", "常山", "開化"]}
+  - {id: yuan1330.wuzhou-zhe, name: 婺州路, zhou: 江浙行省兩浙, seat: "金華", anchors: ["義烏", "蘭溪", "東陽"]}
+  - {id: yuan1330.shaoxing, name: 紹興路, zhou: 江浙行省兩浙, seat: "山陰", anchors: ["會稽", "餘姚", "諸暨", "上虞"]}
+  - {id: yuan1330.wenzhou, name: 溫州路, zhou: 江浙行省兩浙, seat: "永嘉", anchors: ["瑞安", "平陽", "樂清"]}
+  - {id: yuan1330.taizhou, name: 台州路, zhou: 江浙行省兩浙, seat: "臨海", anchors: ["黃巖", "天台|天臺", "寧海"]}
+  - {id: yuan1330.chuzhou-zhe, name: 處州路, zhou: 江浙行省兩浙, seat: "麗水|括蒼", anchors: ["青田", "龍泉"]}
+  # 福建道宣慰司
+  - {id: yuan1330.fuzhou, name: 福州路, zhou: 福建道宣慰司, seat: "閩縣", anchors: ["侯官", "福清", "長樂"]}
+  - {id: yuan1330.funing, name: 福寧州, zhou: 福建道宣慰司, seat: "長溪", anchors: ["福安"]}
+  - {id: yuan1330.jianning, name: 建寧路, zhou: 福建道宣慰司, seat: "建安", anchors: ["建陽", "浦城"]}
+  - {id: yuan1330.quanzhou, name: 泉州路, zhou: 福建道宣慰司, seat: "晉江", anchors: ["南安|南安縣", "德化", "同安"]}
+  - {id: yuan1330.xinghua, name: 興化路, zhou: 福建道宣慰司, seat: "莆田", anchors: ["仙游"]}
+  - {id: yuan1330.shaowu, name: 邵武路, zhou: 福建道宣慰司, seat: "邵武", anchors: ["光澤", "泰寧"]}
+  - {id: yuan1330.yanping, name: 延平路, zhou: 福建道宣慰司, seat: "南平", anchors: ["將樂", "尤溪"]}
+  - {id: yuan1330.tingzhou, name: 汀州路, zhou: 福建道宣慰司, seat: "長汀", anchors: ["寧化", "上杭", "連城"]}
+  - {id: yuan1330.zhangzhou, name: 漳州路, zhou: 福建道宣慰司, seat: "龍溪", anchors: ["漳浦", "南靖"]}
+  # 江西行省北部
+  - {id: yuan1330.longxing, name: 龍興路, zhou: 江西行省北部, seat: "南昌", anchors: ["新建", "進賢", "富州", "寧州"], aliases: [{name: 洪都、南昌, note: 江西行省治所}]}
+  - {id: yuan1330.jian, name: 吉安路, zhou: 江西行省北部, seat: "廬陵", anchors: ["吉水", "安福", "永新", "太和"]}
+  - {id: yuan1330.ruizhou, name: 瑞州路, zhou: 江西行省北部, seat: "高安", anchors: ["新昌", "上高"]}
+  - {id: yuan1330.yuanzhou, name: 袁州路, zhou: 江西行省北部, seat: "宜春|宜春縣", anchors: ["分宜", "萍鄉"]}
+  - {id: yuan1330.linjiang, name: 臨江路, zhou: 江西行省北部, seat: "清江", anchors: ["新淦", "新喻"]}
+  - {id: yuan1330.fuzhou-jiang, name: 撫州路, zhou: 江西行省北部, seat: "臨川", anchors: ["宜黃", "崇仁", "金谿|金溪"]}
+  - {id: yuan1330.jiangzhou, name: 江州路, zhou: 江西行省北部, seat: "德化|潯陽", anchors: ["湖口", "彭澤", "瑞昌"]}
+  - {id: yuan1330.nankang, name: 南康路, zhou: 江西行省北部, seat: "星子", anchors: ["都昌", "建昌州"]}
+  - {id: yuan1330.ganzhou-jiang, name: 贛州路, zhou: 江西行省北部, seat: "贛縣", anchors: ["寧都", "瑞金", "雩都", "會昌"]}
+  - {id: yuan1330.jianchang-jiang, name: 建昌路, zhou: 江西行省北部, seat: "南城", anchors: ["南豐", "新城"]}
+  - {id: yuan1330.nanan-jiang, name: 南安路, zhou: 江西行省北部, seat: "大庾", anchors: ["上猶", "南康"]}
+  # 廣東道宣慰司
+  - {id: yuan1330.guangzhou, name: 廣州路, zhou: 廣東道宣慰司, seat: "番禺", anchors: ["南海", "東莞", "新會", "清遠"]}
+  - {id: yuan1330.shaozhou, name: 韶州路, zhou: 廣東道宣慰司, seat: "曲江", anchors: ["樂昌", "仁化"]}
+  - {id: yuan1330.huizhou-yue, name: 惠州路, zhou: 廣東道宣慰司, seat: "歸善", anchors: ["博羅", "海豐"]}
+  - {id: yuan1330.nanxiong, name: 南雄路, zhou: 廣東道宣慰司, seat: "保昌", anchors: ["始興"]}
+  - {id: yuan1330.chaozhou, name: 潮州路, zhou: 廣東道宣慰司, seat: "海陽", anchors: ["潮陽", "揭陽"]}
+  - {id: yuan1330.deqing, name: 德慶路, zhou: 廣東道宣慰司, seat: "端溪", anchors: ["瀧水"]}
+  - {id: yuan1330.zhaoqing, name: 肇慶路, zhou: 廣東道宣慰司, seat: "高要", anchors: ["四會"]}
+  - {id: yuan1330.yingde, name: 英德州, zhou: 廣東道宣慰司, seat: "英德"}
+  - {id: yuan1330.meizhou-yue, name: 梅州, zhou: 廣東道宣慰司, seat: "程鄉"}
+  - {id: yuan1330.nanen, name: 南恩州, zhou: 廣東道宣慰司, seat: "陽江", anchors: ["陽春"]}
+  - {id: yuan1330.fengzhou-yue, name: 封州, zhou: 廣東道宣慰司, seat: "封川", anchors: ["開建"]}
+  - {id: yuan1330.xinzhou-yue, name: 新州, zhou: 廣東道宣慰司, seat: "新興"}
+  - {id: yuan1330.guiyang-yue, name: 桂陽州, zhou: 廣東道宣慰司, seat: "陽山城"}
+  - {id: yuan1330.lianzhou-yue, name: 連州, zhou: 廣東道宣慰司, seat: "桂陽|連州", anchors: ["連山"]}
+  - {id: yuan1330.xunzhou-yue, name: 循州, zhou: 廣東道宣慰司, seat: "龍川", anchors: ["興寧"]}
+  # 湖廣行省北部
+  - {id: yuan1330.wuchang, name: 武昌路, zhou: 湖廣行省北部, seat: "江夏", anchors: ["武昌", "嘉魚"]}
+  - {id: yuan1330.yuezhou, name: 岳州路, zhou: 湖廣行省北部, seat: "巴陵", anchors: ["臨湘", "平江", "華容"]}
+  - {id: yuan1330.changde, name: 常德路, zhou: 湖廣行省北部, seat: "武陵", anchors: ["桃源", "龍陽", "沅江"]}
+  - {id: yuan1330.lizhou, name: 澧州路, zhou: 湖廣行省北部, seat: "澧陽|澧縣", anchors: ["石門", "慈利"]}
+  - {id: yuan1330.chenzhou, name: 辰州路, zhou: 湖廣行省北部, seat: "沅陵", anchors: ["瀘溪", "辰溪"]}
+  - {id: yuan1330.yuanzhou-hu, name: 沅州路, zhou: 湖廣行省北部, seat: "盧陽|芷江", anchors: ["黔陽"]}
+  - {id: yuan1330.xingguo, name: 興國路, zhou: 湖廣行省北部, seat: "永興|陽新", anchors: ["大冶"]}
+  - {id: yuan1330.hanyang, name: 漢陽府, zhou: 湖廣行省北部, seat: "漢陽", anchors: ["漢川"]}
+  - {id: yuan1330.guizhou-e, name: 歸州, zhou: 湖廣行省北部, seat: "秭歸", anchors: ["巴東"]}
+  - {id: yuan1330.jingzhou-hu, name: 靖州路, zhou: 湖廣行省北部, seat: "永平|靖州", anchors: ["會同", "通道"]}
+  # 湖廣行省湖南
+  - {id: yuan1330.tianlin, name: 天臨路, zhou: 湖廣行省湖南, seat: "長沙", anchors: ["善化", "醴陵", "湘潭", "益陽", "瀏陽"]}
+  - {id: yuan1330.hengzhou, name: 衡州路, zhou: 湖廣行省湖南, seat: "衡陽", anchors: ["衡山", "安仁", "耒陽", "常寧"]}
+  - {id: yuan1330.daozhou, name: 道州路, zhou: 湖廣行省湖南, seat: "營道", anchors: ["寧遠", "江華"]}
+  - {id: yuan1330.yongzhou, name: 永州路, zhou: 湖廣行省湖南, seat: "零陵", anchors: ["祁陽", "東安"]}
+  - {id: yuan1330.chenzhou-hu, name: 郴州路, zhou: 湖廣行省湖南, seat: "郴縣", anchors: ["宜章", "永興", "桂東"]}
+  - {id: yuan1330.quanzhou-gui, name: 全州路, zhou: 湖廣行省湖南, seat: "清湘", anchors: ["灌陽"]}
+  - {id: yuan1330.baoqing, name: 寶慶路, zhou: 湖廣行省湖南, seat: "邵陽", anchors: ["新化"]}
+  - {id: yuan1330.wugang, name: 武岡路, zhou: 湖廣行省湖南, seat: "武岡", anchors: ["綏寧"]}
+  - {id: yuan1330.guiyang-hu, name: 桂陽路, zhou: 湖廣行省湖南, seat: "平陽|桂陽縣", anchors: ["臨武", "藍山"]}
+  - {id: yuan1330.chaling, name: 茶陵州, zhou: 湖廣行省湖南, seat: "茶陵"}
+  # 廣西兩江道宣慰司
+  - {id: yuan1330.jingjiang, name: 靜江路, zhou: 廣西兩江道宣慰司, seat: "臨桂", anchors: ["靈川", "興安", "永福", "陽朔"]}
+  - {id: yuan1330.nanning, name: 南寧路, zhou: 廣西兩江道宣慰司, seat: "宣化|南寧", anchors: ["武緣"]}
+  - {id: yuan1330.wuzhou-gui, name: 梧州路, zhou: 廣西兩江道宣慰司, seat: "蒼梧"}
+  - {id: yuan1330.xunzhou-gui, name: 潯州路, zhou: 廣西兩江道宣慰司, seat: "桂平", anchors: ["平南"]}
+  - {id: yuan1330.liuzhou, name: 柳州路, zhou: 廣西兩江道宣慰司, seat: "馬平", anchors: ["柳城", "洛容"]}
+  - {id: yuan1330.qingyuan-gui, name: 慶遠南丹溪洞安撫司, zhou: 廣西兩江道宣慰司, seat: "宜山", anchors: ["南丹郡治"]}
+  - {id: yuan1330.pingle, name: 平樂府, zhou: 廣西兩江道宣慰司, seat: "平樂", anchors: ["恭城"]}
+  - {id: yuan1330.yulin, name: 鬱林州, zhou: 廣西兩江道宣慰司, seat: "南流", anchors: ["北流"]}
+  - {id: yuan1330.rongzhou, name: 容州, zhou: 廣西兩江道宣慰司, seat: "普寧|容縣", anchors: ["陸川"]}
+  - {id: yuan1330.xiangzhou, name: 象州, zhou: 廣西兩江道宣慰司, seat: "陽壽", anchors: ["武宣"]}
+  - {id: yuan1330.binzhou-gui, name: 賓州, zhou: 廣西兩江道宣慰司, seat: "嶺方|賓陽", anchors: ["上林"]}
+  - {id: yuan1330.hengzhou-gui, name: 橫州, zhou: 廣西兩江道宣慰司, seat: "寧浦|橫州", anchors: ["永淳"]}
+  - {id: yuan1330.rongzhou-liu, name: 融州, zhou: 廣西兩江道宣慰司, seat: "融水"}
+  - {id: yuan1330.tengzhou, name: 藤州, zhou: 廣西兩江道宣慰司, seat: "鐔津|藤縣"}
+  - {id: yuan1330.hezhou-gui, name: 賀州, zhou: 廣西兩江道宣慰司, seat: "臨賀|賀縣"}
+  - {id: yuan1330.guizhou-gui, name: 貴州, zhou: 廣西兩江道宣慰司, seat: "鬱平|貴縣"}
+  - {id: yuan1330.siming, name: 思明路, zhou: 廣西兩江道宣慰司, seat: "思明州治"}
+  - {id: yuan1330.taiping-gui, name: 太平路, zhou: 廣西兩江道宣慰司, seat: "崇善城"}
+  - {id: yuan1330.tianzhou, name: 田州路, zhou: 廣西兩江道宣慰司, seat: "田州城"}
+  - {id: yuan1330.laian, name: 來安路, zhou: 廣西兩江道宣慰司, seat: "來安城"}
+  - {id: yuan1330.zhenan, name: 鎮安路, zhou: 廣西兩江道宣慰司, seat: "鎮安城"}
+  # 海北海南道宣慰司
+  - {id: yuan1330.leizhou, name: 雷州路, zhou: 海北海南道宣慰司, seat: "海康", anchors: ["遂溪", "徐聞"]}
+  - {id: yuan1330.huazhou, name: 化州路, zhou: 海北海南道宣慰司, seat: "石龍|化州", anchors: ["茂名"]}
+  - {id: yuan1330.gaozhou, name: 高州路, zhou: 海北海南道宣慰司, seat: "電白", anchors: ["信宜"]}
+  - {id: yuan1330.qinzhou-gui, name: 欽州路, zhou: 海北海南道宣慰司, seat: "安遠|欽州", anchors: ["靈山"]}
+  - {id: yuan1330.lianzhou-gui, name: 廉州路, zhou: 海北海南道宣慰司, seat: "合浦", anchors: ["石康"]}
+  - {id: yuan1330.qianning, name: 乾寧軍民安撫司, zhou: 海北海南道宣慰司, seat: "瓊山", anchors: ["澄邁", "文昌", "定安"]}
+  - {id: yuan1330.nanning-hai, name: 南寧軍, zhou: 海北海南道宣慰司, seat: "宜倫|儋縣", anchors: ["臨高"]}
+  - {id: yuan1330.wanan, name: 萬安軍, zhou: 海北海南道宣慰司, seat: "萬寧|萬州", anchors: ["陵水"]}
+  - {id: yuan1330.jiyang, name: 吉陽軍, zhou: 海北海南道宣慰司, seat: "寧遠|崖縣"}
+  # 宣政院轄地
+  - {id: yuan1330.us-tsang, name: 烏思藏, zhou: 宣政院轄地, seat: "薩迦", anchors: ["拉薩", "江孜"], frontier: true}
+  - {id: yuan1330.duogan, name: 朵甘思都元帥府, zhou: 宣政院轄地, seat: "昌都", anchors: ["類烏齊"], frontier: true}
+  - {id: yuan1330.duosima, name: 脫思麻, zhou: 宣政院轄地, seat: "河湟與高原東北", anchors: ["貴德"], frontier: true}
+  # 嶺北行省
+  - {id: yuan1330.he-ning, name: 和寧路, zhou: 嶺北行省, seat: "和林城", frontier: true}
+  - {id: yuan1330.beiting, name: 北庭都元帥府, zhou: 嶺北行省, seat: "別失八里", anchors: ["哈剌火州"], frontier: true}
+  - {id: yuan1330.hamil, name: 哈密力, zhou: 嶺北行省, seat: "哈密力城", frontier: true}
+  # 征東行省
+  - {id: yuan1330.goryeo, name: 高麗開京, zhou: 征東行省, seat: "開京", anchors: ["安岳"], frontier: true}
+  - {id: yuan1330.dongning, name: 西京（東寧路）, zhou: 征東行省, seat: "西京", anchors: ["肅州"], frontier: true}
+  - {id: yuan1330.goryeo-south, name: 高麗南部, zhou: 征東行省, seat: "慶州", anchors: ["全州"], frontier: true}
+  - {id: yuan1330.ssangseong, name: 雙城總管府, zhou: 征東行省, seat: "雙城", frontier: true}
+  # 安南
+  - {id: yuan1330.dai-viet, name: 安南昇龍與紅河, zhou: 安南, seat: "昇龍", anchors: ["天長"], frontier: true}
+  - {id: yuan1330.nghean, name: 安南南部, zhou: 安南, seat: "清化", anchors: ["乂安"], frontier: true}
+  # 占城
+  - {id: yuan1330.champa-north, name: 占城北部, zhou: 占城, seat: "烏里", frontier: true}
+  - {id: yuan1330.champa, name: 占城王都, zhou: 占城, seat: "毗闍耶", anchors: ["意羅"], frontier: true}
+  # 緬國
+  - {id: yuan1330.bagan, name: 蒲甘, zhou: 緬國, seat: "蒲甘城", anchors: ["彬牙", "實皆"], frontier: true}
