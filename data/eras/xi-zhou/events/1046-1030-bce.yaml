@@ -36,6 +36,8 @@ events:
 
   - id: cn.-1044-feng-chen
     type: founding
+    topics: [power, thought-arts]
+    people: [周武王, 胡公滿]
     title: 胡公滿受封於陳
     start: "~-1044-01"
     place: cn.chen-qin
@@ -44,7 +46,7 @@ events:
     sides:
       - {polity: cn.chen-state, leaders: [胡公滿]}
       - {polity: cn.zhou, leaders: [周武王]}
-    kid: 周武王把陳地交給胡公滿治理。陳就在今天的河南淮陽一帶。
+    kid: 周武王把陳地交給胡公滿治理。古書說，胡公滿一家也在陳繼續祭拜祖先舜。
     detail: 《陳杞世家》繫於武王克殷後，敘胡公滿奉舜祀；本條採周初約年。
     evidence: [record]
     sources: [史記·陳杞世家, 左傳·襄公二十五年]
@@ -160,6 +162,8 @@ events:
 
   - id: cn.-1038-feng-song
     type: founding
+    topics: [power, thought-arts]
+    people: [微子啟, 周成王]
     title: 微子受封於宋
     start: "~-1038-01"
     place: cn.suiyang
@@ -249,6 +253,8 @@ events:
 
   - id: cn.-1035-luoyi
     type: founding
+    topics: [power, tech]
+    people: [召公奭, 周公旦, 周成王, 營城工匠]
     title: 周人營建成周洛邑
     start: "~-1035-03"
     place: cn.luoyi-xizhou
@@ -256,7 +262,7 @@ events:
     status: draft
     sides:
       - {polity: cn.zhou, leaders: [召公奭, 周公旦, 周成王]}
-    kid: 召公和周公在洛水旁規劃新城。周人稱這座東方的重鎮為成周。
+    kid: 召公和周公在洛水旁勘查、規劃新城。從古書的記載，可以看到周人怎麼選地、分工，蓋起東方的成周。
     detail: 《召誥》載三月相宅，《洛誥》記營洛。約年前1036依成王元年與周公攝政七年的傳統排法，西周成周與東周王城、成周的關係有異說。何尊亦保存周初經營東方中心的記錄。
     evidence: [record, inscription, archaeology]
     sources: [尚書·召誥, 尚書·洛誥, 史記·周本紀, 何尊銘文]
@@ -280,6 +286,8 @@ events:
 
   - id: cn.-1034-boqin-fei
     type: politics
+    topics: [power, thought-arts]
+    people: [伯禽, 魯國出征人員]
     title: 伯禽召集魯軍準備出征
     start: "~-1034-01"
     place: cn.qufu
@@ -310,6 +318,8 @@ events:
 
   - id: cn.-1034-duoshi
     type: migration
+    topics: [power, tech]
+    people: [周公旦, 商遺民]
     title: 商遺民來到洛邑
     start: "~-1034-03"
     place: cn.luoyi-xizhou
@@ -337,15 +347,17 @@ events:
     sources: [史記·晉世家, 毛詩正義·唐風譜]
 
   - id: cn.-1030-he-vessel
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [何, 周成王, 周武王]
     title: 何尊留下「宅茲中國」的記錄
     start: "~-1030-04"
     place: cn.luoyi-xizhou
-    importance: 2
+    importance: 1
     status: draft
     sides:
       - {polity: cn.zhou, leaders: [周成王, 何]}
-    kid: 一位名叫何的人把周王說過的話刻在青銅器上。上面的「宅茲中國」說的是以這片中央地帶作治理中心。
+    kid: 一位名叫何的人把周王的話鑄在青銅器上。「宅茲中國」說的是在中央地帶住下來，從這裡治理人民。
     detail: 何尊銘文有四月丙戌、王五祀，記王在成周訓誥並追述武王營建中心的意願。「五祀」有成王在位五年、親政五年及康王五年等說，這裡取親政五年約配前1031年。「中國」是銘文所說的中央地帶。
     evidence: [inscription]
     sources: [何尊銘文, 夏商周斷代工程報告]
