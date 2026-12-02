@@ -90,14 +90,17 @@ events:
 
   - id: cn.299-meat-porridge
     type: story
+    topics: [power, thought-arts]
     title: "「何不食肉糜」的故事"
     start: "~299-08"
     place: cn.luoyang
     importance: 3
+    people: [司馬衷]
+    evidence: [record, legend]
     sides:
       - {polity: cn.jin, leaders: [司馬衷]}
-    kid: "史書說，有人告訴晉惠帝，百姓鬧饑荒、沒有糧食。惠帝問，為什麼不吃肉粥呢？這句話顯出宮裡和百姓的生活相差很遠。"
-    detail: "《晉書》在惠帝紀末回述此事，無年、月。《通鑑》敘在元康九年事中，月份取八月示意。"
+    kid: "傳說有人向晉惠帝報告，百姓沒糧食吃，惠帝卻問為何不吃肉粥。後來人用這句話形容不了解別人的處境。"
+    detail: "《晉書》在惠帝紀末回述這則軼事，無年、月，話語無獨立旁證。《通鑑》敘在元康九年事中，月份取八月示意。"
     sources: [晉書·惠帝紀, 資治通鑑·卷83]
     status: draft
 
