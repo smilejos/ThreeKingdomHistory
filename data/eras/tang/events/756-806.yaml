@@ -195,19 +195,6 @@ events:
     sources: [資治通鑑·卷221, 舊唐書·卷10, 舊唐書·卷200上]
     status: draft
 
-  - id: cn.760-du-fu-chengdu
-    type: story
-    title: "杜甫在成都浣花溪旁安家"
-    start: "~760-03"
-    place: cn.huanhuaxi
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [杜甫]}
-    kid: "杜甫為躲避戰亂來到成都，在浣花溪旁搭起草堂。他用詩記下附近的樹木與飛鳥。"
-    detail: "759年末到成都，草堂次年營成，取早春為近似。"
-    sources: [舊唐書·卷190下, 杜工部集·堂成]
-    status: draft
-
   - id: cn.760-yangzhou-liu-zhan
     type: battle
     title: "唐軍平定劉展的江淮兵變"
@@ -228,6 +215,9 @@ events:
 
   - id: cn.761-suzong-calendar
     type: politics
+    topics: [power, tech]
+    people: [李亨]
+    evidence: [record]
     title: "肅宗停用上元年號"
     start: "761-09"
     place: cn.daming-palace
@@ -241,6 +231,9 @@ events:
 
   - id: cn.761-jianzi-calendar
     type: politics
+    topics: [power, tech]
+    people: [李亨]
+    evidence: [record]
     title: "肅宗的曆法到了建子月"
     start: "761-11"
     place: cn.daming-palace
@@ -254,6 +247,9 @@ events:
 
   - id: cn.762-daizong
     type: succession
+    topics: [power, tech]
+    people: [李豫]
+    evidence: [record]
     title: "唐代宗即位，恢復正月歲首"
     start: "762-04"
     place: cn.daming-palace

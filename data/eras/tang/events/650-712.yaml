@@ -1,19 +1,9 @@
 events:
-  - id: cn.652-dayan-pagoda
-    type: story
-    title: "大雁塔開始收藏經書"
-    start: "652-03"
-    place: cn.dayan-pagoda
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [玄奘]}
-    kid: "玄奘請大家建塔，保存從西域帶回的佛經和佛像。這座塔後來叫大雁塔。"
-    detail: "《慈恩傳》繫永徽三年三月，今塔曾多次重建。"
-    sources: [大慈恩寺三藏法師傳·卷7, 舊唐書·卷191]
-    status: draft
-
   - id: cn.653-tang-code
     type: politics
+    topics: [power, thought-arts]
+    people: [長孫無忌, 李治]
+    evidence: [record, inscription]
     title: "《唐律疏議》說清楚法律怎麼用"
     start: "653-10"
     place: cn.daxing
@@ -127,19 +117,25 @@ events:
 
   - id: cn.664-xuanzang-death
     type: death
+    topics: [power, thought-arts]
+    people: [玄奘]
+    evidence: [record]
     title: "玄奘在玉華寺去世"
     start: "664-02"
-    place: cn.dayan-pagoda
+    place: cn.yuhua-village
     importance: 3
     sides:
       - {polity: cn.tang, leaders: [玄奘]}
-    kid: "玄奘在長安附近譯經多年，去世前還和弟子談到經書。翻譯成果後來傳到許多地方。"
-    detail: "玄奘卒於玉華寺（今陝西銅川西北），地圖保留大慈恩寺作長安譯經紀念點。"
+    kid: "玄奘晚年在玉華寺和弟子翻譯佛經。他去世後，這些經書還傳到許多地方。"
+    detail: "《大慈恩寺三藏法師傳》記玄奘於麟德元年二月卒於玉華寺，即今陝西銅川玉華村附近的玉華宮遺址。"
     sources: [舊唐書·卷191, 大慈恩寺三藏法師傳·卷10]
     status: draft
 
   - id: cn.666-fengshan
     type: politics
+    topics: [power, thought-arts]
+    people: [李治, 武則天]
+    evidence: [record]
     title: "唐高宗與武后到泰山祭祀"
     start: "666-01"
     place: cn.taishan-qin
@@ -299,6 +295,9 @@ events:
 
   - id: cn.689-zhou-new-year
     type: politics
+    topics: [power, tech]
+    people: [武則天]
+    evidence: [record]
     title: "武太后改用周正"
     start: "689-11"
     place: cn.dongdu
@@ -389,6 +388,9 @@ events:
 
   - id: cn.700-xia-calendar
     type: politics
+    topics: [power, tech]
+    people: [武則天]
+    evidence: [record]
     title: "武周恢復唐朝原來的歲首"
     start: "700-10"
     place: cn.dongdu
@@ -427,21 +429,11 @@ events:
     sources: [資治通鑑·卷208, 舊唐書·卷6, 舊唐書·卷7]
     status: draft
 
-  - id: cn.708-yijing-translations
-    type: story
-    title: "義淨在長安翻譯佛經"
-    start: "~708-01"
-    place: cn.dajian-fu
-    importance: 3
-    sides:
-      - {polity: cn.tang, leaders: [義淨]}
-    kid: "義淨曾搭海船去南亞。他回國後在長安翻譯佛經，也寫下出海求學的見聞。"
-    detail: "大薦福寺譯場作代表，繫景龍年間。"
-    sources: [舊唐書·卷191, 大唐西域求法高僧傳]
-    status: draft
-
   - id: cn.710-jincheng
     type: alliance
+    topics: [power, thought-arts]
+    people: [金城公主, 李顯, 赤德祖贊]
+    evidence: [record]
     title: "金城公主前往吐蕃"
     start: "710-01"
     place: cn.lhasa
