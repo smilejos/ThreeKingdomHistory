@@ -283,10 +283,13 @@ events:
 
   - id: cn.-201-changan
     type: politics
+    topics: [power, tech]
     title: 劉邦把朝廷搬進關中
     start: "-201-05"
     place: cn.changan
     importance: 2
+    people: [劉邦, 婁敬, 張良]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [劉邦, 婁敬, 張良]}]
     kid: 劉邦原本住在雒陽。張良和婁敬說，關中有山河保護，又有地方種糧。劉邦決定把國都放在關中。
     detail: 《漢書》繫五月先都關中，長樂宮及未央宮隨後建成，圖上從決定定都起顯示長安。
@@ -329,10 +332,13 @@ events:
 
   - id: cn.-195-lu-jia
     type: alliance
+    topics: [power, tech]
     title: 陸賈到番禺會趙佗
     start: "~-195-06"
     place: cn.panyu
     importance: 2
+    people: [陸賈, 趙佗]
+    evidence: [record]
     sides: [{polity: cn.han, leaders: [陸賈]}, {polity: cn.nanyue, leaders: [趙佗]}]
     kid: 漢使陸賈到南越見趙佗。趙佗接受南越王的封號，兩邊暫時維持和平。
     detail: 漢高帝十一年的冊封見《史記·南越列傳》，月份待考。受封後南越仍自行治理。
