@@ -1,0 +1,35 @@
+title: 明歷史地圖
+unit_set: ming1582
+start: "1368-01"
+end: "1644-03"
+detail: 3
+referenced_places_only: true
+status: draft
+# year1 為紀年正月所屬的西元年。即位日與次年改元分開。
+eras:
+  - {name: 洪武, start: "1368-01", year1: 1368}
+  - {name: 建文, start: "1399-01", year1: 1399}
+  - {name: 永樂, start: "1403-01", year1: 1403}
+  - {name: 洪熙, start: "1425-01", year1: 1425}
+  - {name: 宣德, start: "1426-01", year1: 1426}
+  - {name: 正統, start: "1436-01", year1: 1436}
+  - {name: 景泰, start: "1450-01", year1: 1450}
+  - {name: 天順, start: "1457-01-17", year1: 1457}
+  - {name: 成化, start: "1465-01", year1: 1465}
+  - {name: 弘治, start: "1488-01", year1: 1488}
+  - {name: 正德, start: "1506-01", year1: 1506}
+  - {name: 嘉靖, start: "1522-01", year1: 1522}
+  - {name: 隆慶, start: "1567-01", year1: 1567}
+  - {name: 萬曆, start: "1573-01", year1: 1573}
+  # 光宗大統後，熹宗朝廷追改萬曆四十八年八月後為泰昌元年。
+  - {name: 泰昌, start: "1620-08", year1: 1620}
+  - {name: 天啟, start: "1621-01", year1: 1621}
+  - {name: 崇禎, start: "1628-01", year1: 1628}
+  - {name: 至正, start: "1341-01", year1: 1341, polity: cn.mongol}
+  - {name: 宣光, start: "1371-01", year1: 1371, polity: cn.mongol}
+  - {name: 天元, start: "1379-01", year1: 1379, to: "~1388-10", polity: cn.mongol}
+  - {name: 天命, start: "1616-01", year1: 1616, polity: cn.qing}
+  - {name: 天聰, start: "1627-01", year1: 1627, polity: cn.qing}
+  - {name: 崇德, start: "1636-04", year1: 1636, polity: cn.qing}
+  - {name: 順治, start: "1644-01", year1: 1644, polity: cn.qing}
+  - {name: 永昌, start: "1644-01", year1: 1644, polity: cn.dashun}

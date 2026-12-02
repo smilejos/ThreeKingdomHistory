@@ -1,0 +1,646 @@
+events:
+  - id: cn.1523-ningbo-incident
+    type: battle
+    title: "寧波爭貢衝突"
+    start: "1523-05"
+    place: cn.ningbo-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["宗設謙道", "宋素卿"]}
+      - {polity: cn.ming}
+    kid: "兩支日本使團在寧波爭執，衝突波及沿途居民。此後官方的海上往來受到影響。"
+    routes:
+      - {polity: cn.local, kind: raid, path: [cn.ningbo-ming, cn.yuyao-ming, cn.shaoxing-ming]}
+    sources: ["明史·卷17", "明史·卷322", "明史紀事本末·卷55"]
+    status: draft
+
+  - id: cn.1524-great-rites
+    type: politics
+    title: "大禮議引發宮門爭執"
+    start: "1524-07"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱厚熜", "楊慎"]}
+    kid: "官員在宮門前請求朱厚熜改變追尊父親的決定。皇帝仍維持原意，並處分反對的人。"
+    sources: ["明史·卷17", "明史·卷190"]
+    status: draft
+
+  - id: cn.1527-mac-dynasty
+    type: founding
+    title: "莫登庸建立莫朝"
+    start: "~1527-06"
+    place: cn.dongdo-le
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["莫登庸"]}
+    kid: "莫登庸取代後黎朝君主，在東都建立莫朝。仍有官員擁護黎氏。"
+    sources: ["明史·卷321", "大越史記全書·本紀續編卷15·恭皇"]
+    status: draft
+
+  - id: cn.1528-tianzhou-settlement
+    type: surrender
+    title: "王守仁處理田州和思恩爭端"
+    start: "1528-01"
+    place: cn.tianzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王守仁"]}
+      - {polity: cn.local, leaders: ["盧蘇", "王受"]}
+    kid: "田州與思恩的地方首領歸順。王守仁調整兩地由誰管理和如何分工。"
+    sources: ["明史·卷195", "明史·卷318"]
+    status: draft
+
+  - id: cn.1533-le-restoration
+    type: founding
+    title: "後黎朝在安南南部復立"
+    start: "~1533-01"
+    place: cn.thanhhoa-ming
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet-southern-le, leaders: ["黎寧", "阮淦"]}
+      - {polity: cn.dai-viet}
+    kid: "擁護黎氏的人在南方重新建立後黎朝。莫朝仍守著北方的東都。"
+    detail: "後黎控制清化一帶，莫氏仍據東都。地圖只在有長期分治的區域分色。"
+    sources: ["明史·卷321", "大越史記全書·本紀續編卷16·莊宗"]
+    status: draft
+
+  - id: cn.1540-mac-frontier
+    type: politics
+    title: "莫登庸到明朝邊關交涉"
+    start: "~1540-09"
+    place: cn.zhennanguan-ming
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["莫登庸"]}
+      - {polity: cn.ming, leaders: ["毛伯溫"]}
+    kid: "明軍集結在廣西邊境。莫登庸到關口交涉，向明廷呈交文書。"
+    sources: ["明史·卷17", "明史·卷321"]
+    status: draft
+
+  - id: cn.1542-palace-incident
+    type: politics
+    title: "嘉靖皇帝在宮中遇襲"
+    start: "1542-10"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱厚熜"]}
+    kid: "嘉靖皇帝在宮中遇襲，隨後獲救。朝廷追查並處罰了涉事者。"
+    sources: ["明史·卷17", "明史·卷114"]
+    status: draft
+
+  - id: cn.1548-shuangyu
+    type: battle
+    title: "明軍攻下雙嶼港"
+    start: "1548-04"
+    place: cn.shuangyu-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱紈", "盧鏜"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "朱紈派官軍攻下雙嶼港。這個港口原有許多民間商船與走私船來往。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.ningbo-ming, [121.73, 29.96], cn.shuangyu-ming]}
+    sources: ["明史·卷205", "明史·卷322", "明世宗實錄·嘉靖二十七年"]
+    status: draft
+
+  - id: cn.1550-gengxu-raids
+    type: battle
+    title: "庚戌之變，俺答抵達北京城外"
+    start: "1550-08"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.tumed, leaders: ["俺答"]}
+      - {polity: cn.ming}
+    kid: "俺答的隊伍從古北口一帶入關，抵達北京城外，後來帶兵退出。"
+    routes:
+      - {polity: cn.tumed, kind: march, path: [cn.guihua-ming, [114.93, 41.95], cn.gubeikou-ming, cn.tongzhou-ming, cn.beijing-ming]}
+      - {polity: cn.tumed, kind: retreat, path: [cn.beijing-ming, cn.gubeikou-ming, [114.93, 41.95]]}
+    sources: ["明史·卷18", "明史·卷327"]
+    status: draft
+
+  - id: cn.1551-horse-market
+    type: politics
+    title: "大同開設馬市"
+    start: "1551-03"
+    place: cn.yunzhong-datong
+    importance: 3
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.tumed, leaders: ["俺答"]}
+    kid: "明廷在大同一帶和蒙古商隊交換馬匹與物資，邊境仍時有衝突。"
+    sources: ["明史·卷18", "明史·卷327"]
+    status: draft
+
+  - id: cn.1553-wokou-coast
+    type: battle
+    title: "沿海多地遭海上武裝襲擊"
+    start: "1553-03"
+    place: cn.linhai-lingjiang-ming
+    importance: 2
+    sides:
+      - {polity: cn.wokou-ming}
+      - {polity: cn.ming}
+    kid: "明代史書記下浙江和附近沿海多地遭海上武裝攻擊。地方官把兵力調到港口和河口附近。"
+    routes:
+      - {polity: cn.wokou-ming, kind: naval, path: [[121.63, 28.65], cn.linhai-lingjiang-ming]}
+    sources: ["明史·卷18", "明史·卷322"]
+    status: draft
+
+  - id: cn.1555-wangjiangjing
+    type: battle
+    title: "王江涇之戰"
+    start: "1555-05"
+    place: cn.wangjiangjing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張經", "俞大猷"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "張經、俞大猷等人在嘉興北邊的王江涇打敗一支沿海武裝。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.jiaxing-ming, cn.wangjiangjing-ming]}
+    sources: ["明史·卷18", "明史·卷205", "明史·卷212"]
+    status: draft
+
+  - id: cn.1555-huaxian-earthquake
+    type: story
+    title: "關中大地震"
+    start: "1555-12"
+    place: cn.huazhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+    kid: "關中發生大地震，山西、河南也有災情。許多房屋倒塌，官府後來賑濟災民。"
+    detail: "《明史》記嘉靖三十四年十二月，這天在西曆已是 1556 年。災情記載嚴重，原書總數需另辨統計範圍。"
+    sources: ["明史·卷18", "明史·卷30"]
+    status: draft
+
+  - id: cn.1557-macao-portuguese
+    type: politics
+    title: "葡萄牙商人居留澳門"
+    start: "~1557-06"
+    place: cn.macao-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming}
+    kid: "葡萄牙商人在澳門逐漸定居，開展海上貿易。明朝官府仍管轄這一帶。"
+    detail: "1557 是常用的居留節點，早期交易、居留和後來繳租的日期各異，沒有可據以定月的正式割讓文書。"
+    sources: ["明史·卷325·佛郎機傳", "廣東通志·澳門", "澳門記略"]
+    status: draft
+
+  - id: cn.1561-qi-taizhou
+    type: battle
+    title: "戚繼光在台州抗倭"
+    start: "1561-04"
+    end: "1561-05"
+    place: cn.taizhou-huajie
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["戚繼光"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "戚繼光帶兵急行回到台州，在花街和附近多次擊敗攻城的隊伍。"
+    detail: "正史列傳繫於嘉靖四十年，四月至五月是這輪台州各場戰事的範圍。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.ninghai-ming, cn.linhai-lingjiang-ming, cn.taizhou-huajie]}
+      - {polity: cn.wokou-ming, kind: raid, path: [[121.63, 28.65], cn.linhai-lingjiang-ming, cn.taizhou-huajie]}
+    sources: ["明史·卷212·戚繼光傳", "明世宗實錄·嘉靖四十年四月至五月"]
+    status: draft
+
+  - id: cn.1562-hengyu
+    type: battle
+    title: "戚繼光攻下橫嶼"
+    start: "1562-08"
+    place: cn.hengyu-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["戚繼光"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "戚繼光率隊在低潮時接近橫嶼，攻下島上據點。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.ningde-ming, cn.hengyu-ming]}
+    sources: ["明史·卷212·戚繼光傳", "明世宗實錄·嘉靖四十一年"]
+    status: draft
+
+  - id: cn.1563-pinghai
+    type: battle
+    title: "明軍在平海衛合力迎戰"
+    start: "1563-04"
+    place: cn.pinghai-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["戚繼光", "俞大猷", "劉顯"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "戚繼光、俞大猷等人到平海衛，合力打敗守著石城的沿海武裝。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.putian-ming, cn.pinghai-ming]}
+    sources: ["明史·卷18", "明史·卷212"]
+    status: draft
+
+  - id: cn.1564-xianyou
+    type: battle
+    title: "戚繼光解仙遊之圍"
+    start: "1564-02"
+    place: cn.xianyou-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["戚繼光"]}
+      - {polity: cn.wokou-ming}
+    winner: cn.ming
+    kid: "仙遊受到圍攻，戚繼光帶兵迎戰。圍城的隊伍被擊退。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.putian-ming, cn.xianyou-ming]}
+    sources: ["明史·卷18", "明史·卷212"]
+    status: draft
+
+  - id: cn.1566-hai-rui
+    type: politics
+    title: "海瑞上書後被下獄"
+    start: "1566-02"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["海瑞", "朱厚熜"]}
+    kid: "海瑞上書批評皇帝怠於政務，結果被關進監獄。嘉靖皇帝去世後他獲釋。"
+    sources: ["明史·卷18", "明史·卷226"]
+    status: draft
+
+  - id: cn.1567-yuegang-opens
+    type: politics
+    title: "月港開放部分海外貿易"
+    start: "~1567-06"
+    place: cn.yuegang-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+    kid: "明廷准許商人從福建月港出海，到若干海外港口買賣貨物。"
+    sources: ["明穆宗實錄·隆慶元年", "東西洋考·卷7"]
+    status: draft
+
+  - id: cn.1568-qi-garrisons
+    type: politics
+    title: "戚繼光加強北方邊防"
+    start: "1568-05"
+    place: cn.shanhaiguan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["戚繼光"]}
+    kid: "戚繼光開始整頓北方邊防，訓練守軍，也在長城沿線加強防備。"
+    sources: ["明史·卷19", "明史·卷212"]
+    status: draft
+
+  - id: cn.1571-altan-treaty
+    type: alliance
+    title: "俺答封貢，明蒙開市"
+    start: "1571-03"
+    place: cn.yunzhong-datong
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["王崇古"]}
+      - {polity: cn.tumed, leaders: ["俺答"]}
+    kid: "明廷封俺答為順義王，雙方開放邊市。牧民和商人可以在指定地點交易。"
+    detail: "隆慶五年春完成封貢主要安排。大同、宣府等處實際開市的時間各有先後。"
+    sources: ["明史·卷19", "明史·卷222", "明史·卷327"]
+    status: draft
+
+  - id: cn.1572-wanli-accession
+    type: succession
+    title: "朱翊鈞即位"
+    start: "1572-06"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱翊鈞", "張居正"]}
+    kid: "朱翊鈞年紀還小就即位。張居正和其他大臣協助他處理國事。"
+    sources: ["明史·卷19", "明史·卷20", "明史·卷213"]
+    status: draft
+
+  - id: cn.1573-performance-registers
+    type: politics
+    title: "張居正推行考成法"
+    start: "1573-11"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張居正"]}
+    kid: "張居正要求各衙門按期限辦事，用簿冊查核事情有沒有做完。"
+    sources: ["明史·卷213", "明神宗實錄·萬曆元年"]
+    status: draft
+
+  - id: cn.1580-land-survey
+    type: politics
+    title: "張居正推動清丈土地"
+    start: "~1580-11"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張居正"]}
+    kid: "張居正推動各地丈量田地。知道各戶有多少土地，官府才能按冊收稅。"
+    sources: ["明史·卷77", "明史·卷213"]
+    status: draft
+
+  - id: cn.1581-single-whip
+    type: politics
+    title: "一條鞭法推行各地"
+    start: "~1581-06"
+    place: cn.beijing-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["張居正"]}
+    kid: "朝廷推廣「一條鞭法」，把多種稅和差役合在一起算，許多地方改用銀兩繳納。"
+    detail: "《明史·食貨志》以萬曆九年記其廣行。各地先前試行、實際施行和徵銀比例有差別，月為推估。"
+    sources: ["明史·卷78", "明史·卷213"]
+    status: draft
+
+  - id: cn.1582-zhang-juzheng-dies
+    type: death
+    title: "張居正去世"
+    start: "1582-06"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張居正", "朱翊鈞"]}
+    kid: "張居正去世。萬曆皇帝開始更多地親自處理政事，朝廷後來查辦張家。"
+    sources: ["明史·卷20", "明史·卷213"]
+    status: draft
+
+  - id: cn.1583-nurhaci-rises
+    type: battle
+    title: "努爾哈赤在建州起兵"
+    start: "1583-05"
+    place: cn.hetu-ala-jin
+    importance: 2
+    sides:
+      - {polity: cn.jianzhou, leaders: ["努爾哈赤"]}
+      - {polity: cn.local, leaders: ["尼堪外蘭"]}
+    winner: cn.jianzhou
+    kid: "努爾哈赤在建州起兵。他從附近城寨開始擴張，逐步聯合各部。"
+    routes:
+      - {polity: cn.jianzhou, kind: march, path: [cn.hetu-ala-jin, cn.turun-ming]}
+    sources: ["清太祖實錄·卷1", "明史·卷238"]
+    status: draft
+
+  - id: cn.1583-ricci-zhaoqing
+    type: story
+    title: "利瑪竇在肇慶居住"
+    start: "~1583-09"
+    place: cn.zhaoqing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["利瑪竇", "羅明堅"]}
+    kid: "利瑪竇和同伴在肇慶居住，學習中文，和當地官員交流。"
+    sources: ["明史·卷326", "利瑪竇中國札記·第二卷"]
+    status: draft
+
+  - id: cn.1589-yang-yinglong-conflict
+    type: politics
+    title: "播州的紛爭加劇"
+    start: "~1589-01"
+    place: cn.bozhou-ming
+    importance: 3
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.local, leaders: ["楊應龍"]}
+    kid: "播州由楊家世代管理。地方上對楊應龍的指控越來越多，後來演成戰事。"
+    sources: ["明史·卷312·四川土司傳", "明神宗實錄·萬曆十七年"]
+    status: draft
+
+  - id: cn.1592-ningxia-mutiny
+    type: battle
+    title: "寧夏守軍發生兵變"
+    start: "1592-02"
+    end: "1592-09"
+    place: cn.ningxia-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["哱拜"]}
+      - {polity: cn.ming, leaders: ["魏學曾", "李如松"]}
+    kid: "寧夏發生兵變，哱拜的部隊控制鎮城。明廷派軍前往收復。"
+    routes:
+      - {polity: cn.local, kind: raid, path: [[106.20, 38.47], cn.ningxia-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.guyuan-ming, cn.ningxia-ming]}
+    sources: ["明史·卷20", "明史·卷228"]
+    status: draft
+
+  - id: cn.1592-imjin-war
+    type: battle
+    title: "萬曆朝鮮之役"
+    start: "1592-04"
+    end: "1598-11"
+    place: cn.busan-imjin
+    importance: 1
+    sides:
+      - {polity: cn.japan, leaders: ["豐臣秀吉", "小西行長"]}
+      - {polity: cn.joseon, leaders: ["李昖"], team: 1}
+      - {polity: cn.ming, leaders: ["李如松"], team: 1}
+    kid: "日本軍從海上攻入朝鮮，朝鮮和明朝聯合抵抗。這場戰爭前後打了七年。"
+    detail: "日本軍於萬曆二十年四月登陸，次月進漢城，六月進平壤。萬曆二十六年日本撤兵。"
+    routes:
+      - {polity: cn.japan, kind: naval, path: [cn.tsushima-imjin, cn.busan-imjin]}
+      - {polity: cn.japan, kind: march, path: [cn.busan-imjin, cn.chungju-imjin, cn.hanyang-joseon, cn.pyongyang-goryeo]}
+      - {polity: cn.ming, kind: march, path: [cn.liaoyang-wudai, cn.zhenjiang-liao-ming, cn.yalu-ferry-ming, cn.uiju-joseon, cn.pyongyang-goryeo]}
+    sources: ["明史·卷20", "明史·卷320", "朝鮮宣祖實錄·卷26至卷106"]
+    status: draft
+
+  - id: cn.1592-chungju
+    type: battle
+    title: "忠州之戰"
+    start: "1592-04"
+    place: cn.chungju-imjin
+    importance: 2
+    sides:
+      - {polity: cn.japan, leaders: ["小西行長"]}
+      - {polity: cn.joseon, leaders: ["申砬"]}
+    winner: cn.japan
+    kid: "日軍在忠州擊敗申砬的軍隊，北上通往漢城的路打開了。"
+    routes:
+      - {polity: cn.japan, kind: march, path: [cn.busan-imjin, cn.mungyeong-imjin, cn.chungju-imjin]}
+    sources: ["朝鮮宣祖實錄·宣祖二十五年四月與五月"]
+    status: draft
+
+  - id: cn.1592-pyongyang-lost
+    type: battle
+    title: "日軍進入平壤"
+    start: "1592-06"
+    place: cn.pyongyang-goryeo
+    importance: 2
+    sides:
+      - {polity: cn.japan, leaders: ["小西行長"]}
+      - {polity: cn.joseon, leaders: ["李昖"]}
+    winner: cn.japan
+    kid: "日軍進入平壤。朝鮮國王退到靠近鴨綠江的義州，向明朝請求援助。"
+    routes:
+      - {polity: cn.japan, kind: march, path: [cn.hanyang-joseon, cn.kaegyong, cn.pyongyang-goryeo]}
+      - {polity: cn.joseon, kind: retreat, path: [cn.pyongyang-goryeo, cn.uiju-joseon]}
+    sources: ["明史·卷20", "明史·卷320", "朝鮮宣祖實錄·宣祖二十五年六月"]
+    status: draft
+
+  - id: cn.1592-hansan
+    type: battle
+    title: "李舜臣在閑山島迎戰"
+    start: "1592-07"
+    place: cn.hansan-imjin
+    importance: 2
+    sides:
+      - {polity: cn.joseon, leaders: ["李舜臣"]}
+      - {polity: cn.japan, leaders: ["脇坂安治"]}
+    winner: cn.joseon
+    kid: "李舜臣率朝鮮水軍在閑山島附近擊敗日本船隊，阻止它繼續向西。"
+    routes:
+      - {polity: cn.joseon, kind: naval, path: [cn.yeosu-imjin, [128.57, 34.77], cn.hansan-imjin]}
+    sources: ["亂中日記·壬辰年", "朝鮮宣祖實錄·宣祖二十五年"]
+    status: draft
+
+  - id: cn.1592-ningxia-recovered
+    type: battle
+    title: "明軍收復寧夏"
+    start: "1592-09"
+    place: cn.ningxia-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["李如松", "葉夢熊"]}
+      - {polity: cn.local, leaders: ["哱拜"]}
+    winner: cn.ming
+    kid: "明軍包圍寧夏城，最後接管了鎮城。西北的守軍隨後重新部署。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.guyuan-ming, cn.ningxia-ming]}
+    sources: ["明史·卷20", "明史·卷228"]
+    status: draft
+
+  - id: cn.1593-pyongyang-recovered
+    type: battle
+    title: "明與朝鮮聯軍奪回平壤"
+    start: "1593-01"
+    place: cn.pyongyang-goryeo
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["李如松"], team: 1}
+      - {polity: cn.joseon, leaders: ["李鎰"], team: 1}
+      - {polity: cn.japan, leaders: ["小西行長"]}
+    winner: cn.ming
+    kid: "李如松率領的明軍和朝鮮軍奪回平壤。日軍往漢城方向撤走。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.uiju-joseon, cn.pyongyang-goryeo]}
+      - {polity: cn.japan, kind: retreat, path: [cn.pyongyang-goryeo, cn.kaegyong, cn.hanyang-joseon]}
+    sources: ["明史·卷20", "明史·卷238", "明史·卷320", "朝鮮宣祖實錄·卷34"]
+    status: draft
+
+  - id: cn.1593-byeokje
+    type: battle
+    title: "碧蹄館之戰"
+    start: "1593-01"
+    place: cn.byeokje-imjin
+    importance: 2
+    sides:
+      - {polity: cn.japan, leaders: ["小早川隆景"]}
+      - {polity: cn.ming, leaders: ["李如松"]}
+    winner: cn.japan
+    kid: "明軍向漢城推進時，在碧蹄館遇到日軍，交戰後向北退回。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.kaegyong, cn.byeokje-imjin]}
+      - {polity: cn.ming, kind: retreat, path: [cn.byeokje-imjin, cn.kaegyong]}
+    sources: ["明史·卷20", "明史·卷238", "朝鮮宣祖實錄·卷34"]
+    status: draft
+
+  - id: cn.1593-hanseong-returned
+    type: surrender
+    title: "朝鮮收回漢城"
+    start: "1593-04"
+    place: cn.hanyang-joseon
+    importance: 2
+    sides:
+      - {polity: cn.japan}
+      - {polity: cn.joseon}
+      - {polity: cn.ming}
+    kid: "日軍撤離漢城後南下。朝鮮朝廷逐步恢復漢城及周邊控制。"
+    routes:
+      - {polity: cn.japan, kind: retreat, path: [cn.hanyang-joseon, cn.chungju-imjin, cn.mungyeong-imjin, cn.busan-imjin]}
+    sources: ["明史·卷20", "明史·卷320", "朝鮮宣祖實錄·宣祖二十六年四月"]
+    status: draft
+
+  - id: cn.1597-chilcheollyang
+    type: battle
+    title: "漆川梁海戰"
+    start: "1597-07"
+    place: cn.chilcheollyang-imjin
+    importance: 2
+    sides:
+      - {polity: cn.japan}
+      - {polity: cn.joseon, leaders: ["元均"]}
+    winner: cn.japan
+    kid: "第二次攻勢中，日本船隊在漆川梁擊敗朝鮮水軍，朝鮮只剩少量戰船。"
+    routes:
+      - {polity: cn.japan, kind: naval, path: [cn.busan-imjin, [128.57, 34.77], cn.chilcheollyang-imjin]}
+    sources: ["朝鮮宣祖實錄·宣祖三十年七月", "亂中日記·丁酉年"]
+    status: draft
+
+  - id: cn.1597-myeongnyang
+    type: battle
+    title: "李舜臣守住鳴梁海峽"
+    start: "1597-09"
+    place: cn.myeongnyang-imjin
+    importance: 2
+    sides:
+      - {polity: cn.joseon, leaders: ["李舜臣"]}
+      - {polity: cn.japan}
+    winner: cn.joseon
+    kid: "李舜臣帶著剩下的船在鳴梁海峽守住航道，朝鮮水軍得以繼續作戰。"
+    routes:
+      - {polity: cn.joseon, kind: naval, path: [[126.37, 34.49], cn.myeongnyang-imjin]}
+    sources: ["亂中日記·丁酉年九月十六日", "朝鮮宣祖實錄·宣祖三十年"]
+    status: draft
+
+  - id: cn.1598-noryang
+    type: battle
+    title: "露梁海戰，日本撤兵"
+    start: "1598-11"
+    place: cn.noryang-imjin
+    importance: 2
+    sides:
+      - {polity: cn.joseon, leaders: ["李舜臣"], team: 1}
+      - {polity: cn.ming, leaders: ["陳璘", "鄧子龍"], team: 1}
+      - {polity: cn.japan, leaders: ["島津義弘"]}
+    winner: cn.joseon
+    kid: "明與朝鮮的船隊在露梁攔截撤退的日本船隊。李舜臣在交戰中去世，戰爭隨後結束。"
+    routes:
+      - {polity: cn.joseon, kind: naval, path: [cn.yeosu-imjin, cn.noryang-imjin]}
+      - {polity: cn.ming, kind: naval, path: [cn.yeosu-imjin, cn.noryang-imjin]}
+      - {polity: cn.japan, kind: naval, path: [[128.57, 34.77], cn.noryang-imjin]}
+    sources: ["明史·卷21", "明史·卷320", "朝鮮宣祖實錄·宣祖三十一年十一月"]
+    status: draft
+
+  - id: cn.1599-bozhou-expedition
+    type: politics
+    title: "明廷派兵平定播州"
+    start: "1599-12"
+    place: cn.chongqing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["李化龍"]}
+      - {polity: cn.local, leaders: ["楊應龍"]}
+    kid: "明廷命李化龍統領多路軍隊往播州，討伐楊應龍。"
+    sources: ["明史·卷21", "明史·卷312"]
+    status: draft
+
+  - id: cn.1600-hailongtun-falls
+    type: siege
+    title: "明軍攻下播州海龍屯"
+    start: "1600-06"
+    place: cn.hailongtun-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["李化龍", "劉綎"]}
+      - {polity: cn.local, leaders: ["楊應龍"]}
+    winner: cn.ming
+    kid: "明軍從多路進入播州，最後攻下海龍屯。朝廷後來把原有土司轄地改由官員管理。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.chongqing-ming, cn.qijiang-ming, cn.loushanguan-ming, cn.bozhou-ming, cn.hailongtun-ming]}
+      - {polity: cn.ming, kind: march, path: [cn.guiyang-ming, cn.bozhou-ming, cn.hailongtun-ming]}
+    sources: ["明史·卷21", "明史·卷312"]
+    status: draft

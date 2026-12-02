@@ -1,0 +1,716 @@
+events:
+  - id: cn.1405-zheng-he-first
+    type: migration
+    title: "鄭和第一次下西洋"
+    start: "1405-06"
+    end: "1407-09"
+    place: cn.liujia-port-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["鄭和", "王景弘"]}
+    kid: "鄭和帶船隊從中國海岸出發，穿過南海，最遠到印度西南的古里。他們到各港口和當地人往來。"
+    detail: "航海碑記永樂三年奉使。兩段航線串接可確認的港口，遠洋段只畫通行水道概要。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.liujia-port-ming, cn.changle-ming, cn.champa-port-ming, cn.malacca-ming]}
+      - {polity: cn.ming, kind: naval, path: [cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
+    sources: ["明史·卷6", "明史·卷304", "婁東劉家港天妃宮石刻通番事蹟記"]
+    status: draft
+
+  - id: cn.1406-hami-guard
+    type: politics
+    title: "明廷在哈密設衛"
+    start: "1406-03"
+    place: cn.hami-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.hami}
+    kid: "明廷在哈密設衛，由當地首領管理。來往河西和天山的使節常經過這裡。"
+    detail: "《明史·哈密傳》記永樂二年封忠順王，四年三月立衛。《明史紀事本末》將封王、置衛合記二年。關西七衛另有安定、阿端、曲先、赤斤蒙古、罕東、罕東左。沙州衛較早設，後來廢置。"
+    sources: ["明史·卷329·哈密傳", "明史·卷6"]
+    status: draft
+
+  - id: cn.1406-builds-beijing
+    type: politics
+    title: "明廷下令營建北京宮殿"
+    start: "1406-閏07"
+    place: cn.beijing-ming
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣"]}
+    kid: "朱棣下令營建北京宮殿。工程需要從多地運來木材和磚石。"
+    sources: ["明史·卷6", "明史·卷40"]
+    status: draft
+
+  - id: cn.1406-ho-invasion
+    type: battle
+    title: "明軍從兩路攻入安南"
+    start: "1406-10"
+    place: cn.zhennanguan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["張輔", "沐晟"]}
+      - {polity: cn.dai-viet, leaders: ["胡季犛", "胡漢蒼"]}
+    winner: cn.ming
+    kid: "明軍一支由廣西、一支由雲南進入安南，越過山口向紅河一帶前進。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.zhennanguan-ming, cn.ailuu-ming, cn.dongdo-le]}
+      - {polity: cn.ming, kind: march, path: [cn.kunming-ming, cn.linan-yunnan-ming, cn.kaihua-river-ming, cn.xuanguang-ming, cn.dongdo-le]}
+    sources: ["明史·卷6", "明史·卷154", "明史·卷321"]
+    status: draft
+
+  - id: cn.1407-jiaozhi
+    type: surrender
+    title: "明朝取安南，設交趾布政司"
+    start: "1407-06"
+    end: "1407-06"
+    place: cn.dongdo-le
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["張輔", "沐晟"]}
+      - {polity: cn.dai-viet, leaders: ["胡季犛", "胡漢蒼"]}
+    winner: cn.ming
+    kid: "明軍擊敗胡朝。明廷設交趾布政司，把府、州、縣設到安南，統治延續了約二十年。"
+    detail: "五月擒獲胡氏父子，六月置交趾布政司。這裡用六月開啟交趾行政區。"
+    sources: ["明史·卷6", "明史·卷154", "明史·卷321", "大越史記全書·本紀全書卷9"]
+    status: draft
+
+  - id: cn.1407-yongle-encyclopedia
+    type: politics
+    title: "《永樂大典》完成"
+    start: "1407-11"
+    place: cn.yingtian-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["解縉", "姚廣孝"]}
+    kid: "解縉、姚廣孝等人把許多書的內容分條整理，編成一部很大的書，叫《永樂大典》。"
+    sources: ["明史·卷6", "明史·卷147", "永樂大典·序"]
+    status: draft
+
+  - id: cn.1409-nurgan-office
+    type: politics
+    title: "明廷設奴兒干都司"
+    start: "1409-閏04"
+    place: cn.nurgan-yongning
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["亦失哈"]}
+    kid: "明廷在黑龍江下游設奴兒干都司。船隊沿江往來，與各部首領聯繫。"
+    detail: "地圖以特林據點表示都司活動，附近衛所各由本地首領管理。1409 年是設司，亦失哈見於碑文的遠行較晚。"
+    sources: ["明史·卷6", "明史·卷90", "永寧寺記"]
+    status: draft
+
+  - id: cn.1410-yongle-first-north
+    type: battle
+    title: "永樂第一次北征"
+    start: "1410-02"
+    end: "1410-07"
+    place: cn.kerulen-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣"]}
+      - {polity: cn.mongol, leaders: ["本雅失里", "阿魯台"]}
+    winner: cn.ming
+    kid: "朱棣率軍從北京出發，越過草原追擊北元首領，之後回到邊關。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.beiping-ming, cn.gubeikou-ming, cn.kaiping-yuan, cn.kerulen-ming, cn.onon-headwaters]}
+      - {polity: cn.ming, kind: retreat, path: [cn.onon-headwaters, cn.kerulen-ming, cn.kaiping-yuan, cn.beiping-ming]}
+    sources: ["明史·卷6", "明史·卷327", "明太宗實錄·永樂八年"]
+    status: draft
+
+  - id: cn.1411-huitong-canal
+    type: politics
+    title: "宋禮疏通會通河"
+    start: "1411-02"
+    place: cn.dongping-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["宋禮", "白英"]}
+    kid: "宋禮帶人疏通會通河，讓從南方運到北方的糧船更容易通行。"
+    sources: ["明史·卷85", "明史·卷153"]
+    status: draft
+
+  - id: cn.1413-guizhou-province
+    type: politics
+    title: "明廷設貴州布政司"
+    start: "1413-02"
+    place: cn.guiyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming}
+    kid: "思州和思南等地改設府，朝廷在貴州設布政司，讓官府分管軍務、民政與司法。"
+    sources: ["明史·卷6", "明史·卷46", "明史紀事本末·卷19"]
+    status: draft
+
+  - id: cn.1413-yongning-stele
+    type: politics
+    title: "亦失哈在特林立碑"
+    start: "1413-09"
+    place: cn.nurgan-yongning
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["亦失哈"]}
+    kid: "亦失哈在特林建永寧寺，立了一塊石碑，記下船隊來這裡的經過。"
+    sources: ["永寧寺記"]
+    status: draft
+
+  - id: cn.1413-zheng-he-fourth
+    type: migration
+    title: "鄭和船隊到忽魯謨斯"
+    start: "1413-11"
+    place: cn.changle-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["鄭和"]}
+    kid: "第四次出航，鄭和船隊越過印度洋，抵達波斯灣口的忽魯謨斯。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.changle-ming, cn.champa-port-ming, cn.malacca-ming, [94.5, 6.1], cn.calicut-ming]}
+      - {polity: cn.ming, kind: naval, path: [cn.calicut-ming, [64.2, 18.8], cn.hormuz-ming]}
+    sources: ["明史·卷304", "長樂南山寺天妃靈應之記碑"]
+    status: draft
+
+  - id: cn.1414-tula-oirat
+    type: battle
+    title: "永樂北征與瓦剌交戰"
+    start: "1414-06"
+    place: cn.tula-river-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣"]}
+      - {polity: cn.oirat, leaders: ["馬哈木"]}
+    winner: cn.ming
+    kid: "朱棣北征，在忽蘭忽失溫與瓦剌交戰，勝後返師。瓦剌各部仍在草原活動。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.beiping-ming, cn.kaiping-yuan, cn.steppe-mid-ming, cn.tula-river-ming]}
+    sources: ["明史·卷7", "明史·卷328"]
+    status: draft
+
+  - id: cn.1418-lam-son-starts
+    type: founding
+    title: "黎利在藍山起兵"
+    start: "1418-01"
+    place: cn.lamson-le
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎利"]}
+      - {polity: cn.ming}
+    kid: "黎利在清化藍山召集隊伍，要把明軍趕出安南。"
+    sources: ["明史·卷321", "大越史記全書·本紀實錄卷10·黎太祖"]
+    status: draft
+
+  - id: cn.1420-forbidden-city
+    type: politics
+    title: "紫禁城工程大致完成"
+    start: "1420-12"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣"]}
+    kid: "北京的宮殿和城牆工程大致完成，皇帝和各部官員準備在這裡辦公。"
+    sources: ["明史·卷7", "明史·卷40"]
+    status: draft
+
+  - id: cn.1421-capital-beijing
+    type: migration
+    title: "明朝遷都北京"
+    start: "1421-01"
+    place: cn.beijing-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣"]}
+    kid: "明朝正式把北京作為京師。朝廷搬到北方，南京仍留下許多原有的官署。"
+    detail: "《明史·成祖紀》記永樂十八年公布改京師，十九年正月在北京宮殿受朝。洪熙後一度復稱行在，正統六年十一月再定京師。"
+    routes:
+      - {polity: cn.ming, kind: migration, path: [cn.yingtian-ming, cn.guazhou-ford, cn.yangzhou-jiangdu, cn.linqing-ming, cn.dezhou-ming, cn.beijing-ming]}
+    sources: ["明史·卷7", "明史·卷40"]
+    status: draft
+
+  - id: cn.1424-yongle-dies
+    type: death
+    title: "朱棣死於北征回程"
+    start: "1424-07"
+    place: cn.yumuchuan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱棣", "朱高熾"]}
+    kid: "朱棣在北征回程中於榆木川去世。他的兒子朱高熾回京接下皇位。"
+    sources: ["明史·卷7", "明史·卷8"]
+    status: draft
+
+  - id: cn.1425-xuande-accession
+    type: succession
+    title: "朱瞻基即位"
+    start: "1425-06"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱瞻基"]}
+    kid: "朱瞻基即位。後來人常把他和父親在位期間並稱為「仁宣之治」。"
+    sources: ["明史·卷9"]
+    status: draft
+
+  - id: cn.1426-han-prince
+    type: battle
+    title: "朱瞻基平定漢王兵變"
+    start: "1426-08"
+    place: cn.lean-jinghai-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱瞻基"]}
+      - {polity: cn.local, leaders: ["朱高煦"]}
+    winner: cn.ming
+    kid: "漢王朱高煦在樂安起兵。朱瞻基帶軍隊到城外，漢王最後投降。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.beijing-ming, cn.tongzhou-ming, cn.dezhou-ming, cn.lean-jinghai-ming]}
+    sources: ["明史·卷9", "明史·卷118"]
+    status: draft
+
+  - id: cn.1426-tot-dong
+    type: battle
+    title: "崒洞、祝洞之戰"
+    start: "1426-11"
+    place: cn.totdong-ming
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎利"]}
+      - {polity: cn.ming, leaders: ["王通"]}
+    winner: cn.dai-viet
+    kid: "黎利部隊在東都城外伏擊王通的明軍。王通退入城裡防守。"
+    detail: "《大越史記全書》繫於十月，明本紀繫於十一月，這裡從明方紀月。"
+    routes:
+      - {polity: cn.dai-viet, kind: raid, path: [cn.thanhhoa-ming, cn.totdong-ming]}
+      - {polity: cn.ming, kind: retreat, path: [cn.totdong-ming, cn.dongdo-le]}
+    sources: ["明史·卷9", "明史·卷321", "大越史記全書·本紀實錄卷10·黎太祖"]
+    status: draft
+
+  - id: cn.1427-chi-lang-pass
+    type: battle
+    title: "安南軍在支棱隘阻擊明軍"
+    start: "1427-09"
+    place: cn.ailuu-ming
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎利"]}
+      - {polity: cn.ming, leaders: ["柳升"]}
+    winner: cn.dai-viet
+    kid: "明軍從廣西前來增援，在支棱隘被黎利部隊阻截，沒能救到東都。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.pingxiang-ming, cn.zhennanguan-ming, cn.ailuu-ming]}
+      - {polity: cn.dai-viet, kind: raid, path: [cn.dongdo-le, cn.ailuu-ming]}
+    sources: ["明史·卷9", "大越史記全書·本紀實錄卷10·黎太祖"]
+    status: draft
+
+  - id: cn.1427-withdraw-jiaozhi
+    type: surrender
+    title: "明朝撤出交趾"
+    start: "1427-11"
+    end: "1427-12"
+    place: cn.dongdo-le
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎利"]}
+      - {polity: cn.ming, leaders: ["王通"]}
+    winner: cn.dai-viet
+    kid: "東都的明軍與黎利議和，朝廷決定撤兵。黎利重新控制了這一帶。"
+    detail: "王通十月與黎利議和，明廷於十一月決定撤出交趾，撤兵延續到歲末，西曆跨到 1428 年。"
+    routes:
+      - {polity: cn.ming, kind: retreat, path: [cn.dongdo-le, cn.ailuu-ming, cn.zhennanguan-ming, cn.pingxiang-ming]}
+    sources: ["明史·卷9", "明史·卷321", "大越史記全書·本紀實錄卷10·黎太祖"]
+    status: draft
+
+  - id: cn.1428-le-loi
+    type: founding
+    title: "黎利建立後黎朝"
+    start: "1428-04"
+    place: cn.dongdo-le
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎利"]}
+    kid: "黎利在東都即位，恢復大越國號，建立後黎朝。"
+    sources: ["明史·卷321", "大越史記全書·本紀實錄卷10·黎太祖"]
+    status: draft
+
+  - id: cn.1430-zheng-he-seventh
+    type: migration
+    title: "明廷命鄭和第七次出航"
+    start: "1430-06"
+    end: "1433-07"
+    place: cn.liujia-port-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["鄭和", "王景弘"]}
+    kid: "宣德皇帝再命鄭和等人出航。這是鄭和第七次下西洋的出使任命。"
+    detail: "1430 年六月奉命，1431 年從太倉和福建一帶開船，歷時到 1433 年；年月上限以該航次返朝為準。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.liujia-port-ming, cn.changle-ming, cn.champa-port-ming, cn.malacca-ming]}
+    sources: ["明史·卷9", "明史·卷304", "長樂南山寺天妃靈應之記碑"]
+    status: draft
+
+  - id: cn.1435-zhengtong-accession
+    type: succession
+    title: "朱祁鎮即位"
+    start: "1435-01"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱瞻基", "朱祁鎮"]}
+    kid: "朱瞻基去世，皇太子朱祁鎮年紀還小，朝廷重臣協助處理國事。"
+    sources: ["明史·卷9", "明史·卷10"]
+    status: draft
+
+  - id: cn.1441-luchuan-first
+    type: battle
+    title: "明軍攻入麓川"
+    start: "1441-11"
+    place: cn.luchuan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王驥"]}
+      - {polity: cn.luchuan, leaders: ["思任發"]}
+    winner: cn.ming
+    kid: "王驥率軍渡過瀾滄江後攻打麓川。麓川首領思任發逃往西邊。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.yongchang-yunnan-ming, cn.lancang-ferry-ming, cn.ganai-yunnan-ming, cn.luchuan-ming]}
+    sources: ["明史·卷10", "明史·卷171", "明史·卷314"]
+    status: draft
+
+  - id: cn.1449-luchuan-end
+    type: surrender
+    title: "明朝結束大規模征麓川"
+    start: "1449-02"
+    place: cn.luchuan-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王驥"]}
+      - {polity: cn.luchuan, leaders: ["思機發"]}
+    winner: cn.ming
+    kid: "明軍再次進入麓川一帶。後來軍隊撤回，邊地仍有各土司和鄰國首領。"
+    sources: ["明史·卷10", "明史·卷171", "明史·卷314"]
+    status: draft
+
+  - id: cn.1449-tumu
+    type: battle
+    title: "土木堡之變"
+    start: "1449-08"
+    place: cn.tumu-ming
+    importance: 1
+    sides:
+      - {polity: cn.oirat, leaders: ["也先"]}
+      - {polity: cn.ming, leaders: ["朱祁鎮", "王振"]}
+    winner: cn.oirat
+    kid: "朱祁鎮帶兵出塞，回程到土木堡時被瓦剌軍截住。明軍失利，皇帝被俘。"
+    detail: "土木堡在宣府與居庸關之間。此役後，明廷仍守住多數州府。"
+    routes:
+      - {polity: cn.ming, kind: retreat, path: [cn.yunzhong-datong, cn.xuanfu-ming, cn.tumu-ming]}
+      - {polity: cn.oirat, kind: march, path: [[114.93, 41.95], cn.xuanfu-ming, cn.tumu-ming]}
+    sources: ["明史·卷10", "明史·卷328"]
+    status: draft
+
+  - id: cn.1449-jingtai-accession
+    type: succession
+    title: "朱祁鈺在北京即位"
+    start: "1449-09"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱祁鈺", "于謙"]}
+    kid: "朱祁鎮被俘後，弟弟朱祁鈺在北京即位，明廷開始加強護城。"
+    sources: ["明史·卷11", "明史·卷170"]
+    status: draft
+
+  - id: cn.1449-defends-beijing
+    type: battle
+    title: "于謙帶領明軍守住北京"
+    start: "1449-10"
+    place: cn.beijing-ming
+    importance: 1
+    sides:
+      - {polity: cn.ming, leaders: ["于謙", "石亨"]}
+      - {polity: cn.oirat, leaders: ["也先"]}
+    winner: cn.ming
+    kid: "也先的軍隊打到北京城外。于謙安排各城門的守軍，明軍守住北京，瓦剌退走。"
+    routes:
+      - {polity: cn.oirat, kind: march, path: [cn.xuanfu-ming, cn.zijingguan-ming, cn.zhuozhou-ming, cn.beijing-ming]}
+      - {polity: cn.oirat, kind: retreat, path: [cn.beijing-ming, cn.gubeikou-ming, cn.steppe-mid-ming]}
+    sources: ["明史·卷11", "明史·卷170", "明史·卷328"]
+    status: draft
+
+  - id: cn.1457-gate-coup
+    type: succession
+    title: "奪門之變，朱祁鎮復位"
+    start: "1457-01-17"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱祁鎮", "石亨"]}
+    kid: "朱祁鈺生病時，一些官員和將領把朱祁鎮接回宮中。朱祁鎮重新即位，改元天順。"
+    sources: ["明史·卷12", "明史·卷170"]
+    status: draft
+
+  - id: cn.1457-yu-qian-dies
+    type: death
+    title: "于謙遇害"
+    start: "1457-01-22"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["于謙"]}
+    kid: "朱祁鎮復位後，于謙被處死。後來明廷替他恢復了名譽。"
+    sources: ["明史·卷12", "明史·卷170"]
+    status: draft
+
+  - id: cn.1464-chenghua-accession
+    type: succession
+    title: "朱見深即位"
+    start: "1464-01"
+    place: cn.beijing-ming
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["朱祁鎮", "朱見深"]}
+    kid: "明英宗朱祁鎮去世，皇太子朱見深接下皇位。隔年改元成化。"
+    sources: ["明史·卷12", "明史·卷13"]
+    status: draft
+
+  - id: cn.1465-jingxiang-displaced
+    type: story
+    title: "荊襄山區聚集開墾者"
+    start: "1465-05"
+    place: cn.yunyang-ming
+    importance: 3
+    sides:
+      - {polity: cn.ming}
+      - {polity: cn.local, leaders: ["劉通"]}
+    kid: "不少家庭搬到荊襄山區開荒。朝廷與當地開墾者的衝突逐漸加深。"
+    sources: ["明史·卷13", "明史·卷177"]
+    status: draft
+
+  - id: cn.1467-jianzhou-raid
+    type: battle
+    title: "明軍與朝鮮軍出兵建州"
+    start: "1467-09"
+    place: cn.hetu-ala-jin
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["趙輔"], team: 1}
+      - {polity: cn.joseon, leaders: ["康純"], team: 1}
+      - {polity: cn.jianzhou, leaders: ["李滿住"]}
+    winner: cn.ming
+    kid: "明軍和朝鮮軍分道攻入建州各部的活動地區，戰後都撤回。"
+    detail: "建州女真勢力的地圖筆起自永樂通使與授衛，1467 年主要首領與聚落續存情況另待細分。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.liaoyang-wudai, cn.fushun-ming, cn.hetu-ala-jin]}
+      - {polity: cn.joseon, kind: march, path: [cn.uiju-joseon, cn.yalu-ferry-ming, cn.zhenjiang-liao-ming, cn.hetu-ala-jin]}
+    sources: ["明史·卷13", "朝鮮世祖實錄·卷43"]
+    status: draft
+
+  - id: cn.1471-vijaya-falls
+    type: battle
+    title: "大越攻下占城北部"
+    start: "1471-03"
+    place: cn.vijaya-champa
+    importance: 2
+    sides:
+      - {polity: cn.dai-viet, leaders: ["黎聖宗"]}
+      - {polity: cn.champa, leaders: ["槃羅茶全"]}
+    winner: cn.dai-viet
+    kid: "大越軍攻下占城北部的闍槃。占城的政權此後主要留在更南邊。"
+    routes:
+      - {polity: cn.dai-viet, kind: march, path: [cn.thanhhoa-ming, cn.nghean-ming, cn.thuanhoa-ming, cn.vijaya-champa]}
+    sources: ["大越史記全書·本紀實錄卷12·黎聖宗", "明史·卷324"]
+    status: draft
+
+  - id: cn.1473-het-ao-raid
+    type: battle
+    title: "明軍出延綏突襲紅鹽池"
+    start: "1473-09"
+    place: cn.yulin-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王越"]}
+      - {polity: cn.mongol}
+    winner: cn.ming
+    kid: "王越從延綏出兵，在紅鹽池襲擊蒙古軍營，邊防軍繼續在榆林一帶設防。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.yulin-ming, cn.hongyanchi-ming]}
+    sources: ["明史·卷13", "明史·卷173"]
+    status: draft
+
+  - id: cn.1476-yunyang-office
+    type: politics
+    title: "明廷在荊襄設鄖陽府"
+    start: "1476-12"
+    place: cn.yunyang-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["原傑"]}
+    kid: "明廷在荊襄山區設鄖陽府，把長年住在這裡的開墾家庭登記在冊。"
+    sources: ["明史·卷14", "明史·卷44", "明史·卷177"]
+    status: draft
+
+  - id: cn.1493-hami-crisis
+    type: battle
+    title: "吐魯番攻入哈密"
+    start: "1493-04"
+    place: cn.hami-ming
+    importance: 2
+    sides:
+      - {polity: cn.turfan, leaders: ["阿黑麻"]}
+      - {polity: cn.hami}
+      - {polity: cn.ming}
+    winner: cn.turfan
+    kid: "吐魯番軍攻入哈密。明廷一面調兵，一面限制經河西通商來應對。"
+    routes:
+      - {polity: cn.turfan, kind: march, path: [cn.turfan-ming, cn.hami-ming]}
+    sources: ["明史·卷15", "明史·卷329"]
+    status: draft
+
+  - id: cn.1497-hami-restored
+    type: politics
+    title: "哈密恢復受封王系"
+    start: "~1497-12"
+    place: cn.hami-ming
+    importance: 2
+    sides:
+      - {polity: cn.hami, leaders: ["陝巴"]}
+      - {polity: cn.ming}
+      - {polity: cn.turfan}
+    kid: "明朝與吐魯番交涉，哈密重新有了受冊封的統治者。雙方在多年內反覆爭奪。"
+    sources: ["明史·卷15", "明史·卷329"]
+    status: draft
+
+  - id: cn.1505-zhengde-accession
+    type: succession
+    title: "朱厚照即位"
+    start: "1505-05"
+    place: cn.beijing-ming
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["朱厚照"]}
+    kid: "朱祐樘去世，朱厚照即位，翌年改元正德。"
+    sources: ["明史·卷15", "明史·卷16"]
+    status: draft
+
+  - id: cn.1506-liu-jin
+    type: politics
+    title: "劉瑾掌握朝政"
+    start: "1506-10"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["劉瑾", "朱厚照"]}
+    kid: "宦官劉瑾得到皇帝信任，在朝中掌握大權，幾位大臣因此離任。"
+    sources: ["明史·卷16", "明史·卷304"]
+    status: draft
+
+  - id: cn.1506-wang-guard
+    type: politics
+    title: "王守仁被貶到貴州"
+    start: "~1506-12"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王守仁"]}
+    kid: "王守仁為受罰的官員上書，被貶到貴州龍場。他在當地繼續思考怎麼學習和做事。"
+    sources: ["明史·卷195"]
+    status: draft
+
+  - id: cn.1508-longchang
+    type: story
+    title: "王守仁在龍場講學"
+    start: "~1508-03"
+    place: cn.longchang-yangming
+    importance: 3
+    sides:
+      - {polity: cn.ming, leaders: ["王守仁"]}
+    kid: "王守仁在龍場講學，逐漸整理出他對學習和行動的想法，後來稱為「知行合一」。"
+    sources: ["明史·卷195"]
+    status: draft
+
+  - id: cn.1510-anhua-revolt
+    type: battle
+    title: "安化王在寧夏起兵"
+    start: "1510-04"
+    place: cn.ningxia-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["朱寘鐇"]}
+      - {polity: cn.ming, leaders: ["仇鉞"]}
+    winner: cn.ming
+    kid: "安化王朱寘鐇在寧夏起兵。當地官軍很快恢復控制。"
+    routes:
+      - {polity: cn.local, kind: raid, path: [cn.ningxia-ming, [106.20, 38.47]]}
+      - {polity: cn.ming, kind: march, path: [[106.20, 38.47], cn.ningxia-ming]}
+    sources: ["明史·卷16", "明史·卷174"]
+    status: draft
+
+  - id: cn.1514-yarqand-khanate
+    type: founding
+    title: "葉爾羌汗國建立"
+    start: "~1514-07"
+    place: cn.yarqand-ming
+    importance: 2
+    sides:
+      - {polity: cn.yarqand, leaders: ["賽德汗"]}
+      - {polity: cn.east-chagatai}
+    kid: "賽德汗取得葉爾羌，以此為中心統治塔里木盆地西部的綠洲。"
+    sources: ["拉失德史·第二篇", "明史·卷329"]
+    status: draft
+
+  - id: cn.1517-yingzhou-fight
+    type: battle
+    title: "明軍在應州交戰"
+    start: "1517-10"
+    end: "1517-10"
+    place: cn.yingzhou-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱厚照"]}
+      - {polity: cn.mongol}
+    winner: cn.ming
+    kid: "朱厚照到北邊，明軍在應州與蒙古騎兵交戰，對方撤出。"
+    detail: "八月皇帝離京，十月應州交戰。"
+    routes:
+      - {polity: cn.ming, kind: march, path: [cn.xuanfu-ming, cn.yunzhong-datong, cn.yingzhou-ming]}
+    sources: ["明史·卷16", "明武宗實錄·正德十二年"]
+    status: draft
+
+  - id: cn.1519-ning-prince-revolt
+    type: politics
+    title: "寧王在南昌起兵"
+    start: "1519-06"
+    place: cn.nanchang-ming
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["朱宸濠"]}
+      - {polity: cn.ming}
+    kid: "寧王朱宸濠在南昌起兵，也派人向長江一帶推進。"
+    sources: ["明史·卷16", "明史·卷117", "明史·卷195"]
+    status: draft
+
+  - id: cn.1519-wang-ning-prince
+    type: battle
+    title: "王守仁平定寧王兵變"
+    start: "1519-07"
+    place: cn.nanchang-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["王守仁"]}
+      - {polity: cn.local, leaders: ["朱宸濠"]}
+    winner: cn.ming
+    kid: "王守仁趁寧王離開南昌時攻回城裡，又在水上擊敗他的軍隊。"
+    routes:
+      - {polity: cn.ming, kind: naval, path: [cn.jishui-ming, cn.nanchang-ming, cn.poyang-water-ming]}
+    sources: ["明史·卷16", "明史·卷195"]
+    status: draft
+
+  - id: cn.1521-jiajing-accession
+    type: succession
+    title: "朱厚熜即位"
+    start: "1521-04"
+    place: cn.beijing-ming
+    importance: 2
+    sides:
+      - {polity: cn.ming, leaders: ["朱厚熜"]}
+    kid: "朱厚照去世後，由堂弟朱厚熜繼位。新皇帝隔年改元嘉靖。"
+    sources: ["明史·卷16", "明史·卷17"]
+    status: draft

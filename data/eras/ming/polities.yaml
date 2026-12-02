@@ -1,0 +1,481 @@
+# 跨朝代共用勢力沿用指定 ID。
+polities:
+  - id: cn.ming
+    name: "明"
+    flag: 明
+    color: "#B8433A"
+    kind: court
+    active: {from: "1368-01"}
+    capitals:
+      - {from: "1368-01", place: cn.yingtian-ming}
+      - {from: "1421-01", place: cn.beijing-ming}
+    leaders:
+      - {from: "1368-01", name: "朱元璋"}
+      - {from: "1398-閏05", name: "朱允炆"}
+      - {from: "1402-06", name: "朱棣"}
+      - {from: "1424-08", name: "朱高熾"}
+      - {from: "1425-06", name: "朱瞻基"}
+      - {from: "1435-01", name: "朱祁鎮"}
+      - {from: "1449-09", name: "朱祁鈺"}
+      - {from: "1457-01-17", name: "朱祁鎮"}
+      - {from: "1464-01", name: "朱見深"}
+      - {from: "1487-09", name: "朱祐樘"}
+      - {from: "1505-05", name: "朱厚照"}
+      - {from: "1521-04", name: "朱厚熜"}
+      - {from: "1566-12", name: "朱載垕"}
+      - {from: "1572-06", name: "朱翊鈞"}
+      - {from: "1620-08", name: "朱常洛"}
+      - {from: "1620-09", name: "朱由校"}
+      - {from: "1627-08", name: "朱由檢", to: "1644-03"}
+    kid: "應天和北京先後是明朝的首都。明朝用府、州、縣來管理各地。"
+    sources: ["明史·卷2、5–24"]
+    status: draft
+
+  - id: cn.mongol
+    name: "大元"
+    flag: 元
+    color: "#445DA5"
+    kind: court
+    active: {from: "1271-11"}
+    identities:
+      - {from: "1368-08", name: "北元", flag: 元}
+      - {from: "~1388-10", name: "蒙古", flag: 蒙}
+    capitals:
+      - {from: "1272-02", place: cn.dadu-yuan}
+      - {from: "~1368-08", place: cn.kaiping-yuan}
+      - {from: "1369-06", place: cn.yingchang-yuan}
+      - {from: "1370-05", place: cn.karakorum, to: "~1388-10"}
+    leaders:
+      - {from: "1333-06", name: "妥懽帖睦爾"}
+      - {from: "1370-04", name: "愛猷識理達臘"}
+      - {from: "~1378-05", name: "脫古思帖木兒", to: "~1388-10"}
+      - {from: "~1480-02", name: "達延汗", to: "~1517-12"}
+    kid: "元順帝離開大都後，蒙古的朝廷仍在北方活動。後來草原上有好幾個各自帶兵的集團。"
+    sources: ["元史·卷47", "明史·卷2、3、327、328"]
+    status: draft
+
+  - id: cn.ming-xia
+    name: "夏（明氏）"
+    flag: 夏
+    color: "#C79A4E"
+    kind: court
+    active: {from: "1362-01", to: "1371-07"}
+    capitals:
+      - {from: "1362-01", place: cn.chongqing-ming}
+    leaders:
+      - {from: "1362-01", name: "明玉珍"}
+      - {from: "1366-02", name: "明昇"}
+    kid: "明玉珍在四川建立夏國，重慶是它的都城。"
+    sources: ["明史·卷123·明玉珍傳及卷2"]
+    status: draft
+
+  - id: cn.goryeo
+    name: "高麗"
+    flag: 麗
+    color: "#7FA37A"
+    kind: court
+    active: {from: "~918-01", to: "1392-07"}
+    capitals:
+      - {from: "1368-01", place: cn.kaegyong}
+    kid: "高麗都城是開京。李成桂成為國王後，隔年選定朝鮮這個國號。"
+    sources: ["高麗史·世家", "朝鮮太祖實錄·卷1"]
+    status: draft
+
+  - id: cn.joseon
+    name: "李成桂政權"
+    flag: 朝
+    color: "#7FA37A"
+    kind: court
+    active: {from: "1392-07"}
+    identities:
+      - {from: "1393-02", name: "朝鮮", flag: 朝}
+    capitals:
+      - {from: "1392-07", place: cn.kaegyong}
+      - {from: "1394-10", place: cn.hanyang-joseon}
+    leaders:
+      - {from: "1392-07", name: "李成桂"}
+      - {from: "~1592-01", name: "李昖", to: "~1608-02"}
+    kid: "李成桂建立新王朝。首都後來搬到漢城，也就是今天的首爾。"
+    sources: ["朝鮮太祖實錄·卷1、3、6", "宣祖實錄"]
+    status: draft
+
+  - id: cn.dai-viet
+    name: "安南（陳朝）"
+    flag: 越
+    color: "#8774A7"
+    kind: court
+    active: {from: "~939-01"}
+    identities:
+      - {from: "1400-02", name: "大虞（胡朝）", flag: 胡}
+      - {from: "1407-06", name: "安南復國軍", flag: 越}
+      - {from: "1428-04", name: "大越（後黎）", flag: 黎}
+      - {from: "~1527-06", name: "大越（莫朝）", flag: 莫}
+      - {from: "~1592-12", name: "大越（後黎）", flag: 黎}
+    capitals:
+      - {from: "1368-01", place: cn.dongdo-le}
+      - {from: "1397-11", place: cn.tay-do-ho, to: "1407-05"}
+      - {from: "1428-04", place: cn.dongdo-le}
+    leaders:
+      - {from: "1400-02", name: "胡季犛", to: "1401-01"}
+      - {from: "1428-04", name: "黎利", to: "1433-08"}
+      - {from: "~1527-06", name: "莫登庸", to: "~1529-12"}
+    kid: "紅河三角洲是大越的重要地區。陳氏、胡氏、後黎與莫氏先後在安南掌權。"
+    sources: ["大越史記全書·本紀", "明史·卷6、9、321"]
+    status: draft
+
+  - id: cn.champa
+    name: "占城"
+    flag: 占
+    color: "#C18456"
+    kind: court
+    active: {from: "1368-01"}
+    capitals:
+      - {from: "1368-01", place: cn.vijaya-champa, to: "~1471-03"}
+      - {from: "~1471-03", place: cn.panduranga-champa}
+    kid: "占城的居民在海灣和河谷建城，也與遠方商人來往。"
+    sources: ["大越史記全書·本紀", "明史·卷324"]
+    status: draft
+
+  - id: cn.local
+    name: "各自為政的州郡"
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "1368-01"}
+    kid: "有些地方由各部首領或地方軍隊自行管理。"
+    sources: ["明史·地理志", "明史·卷327–332"]
+    status: draft
+
+  - id: cn.oirat
+    name: "瓦剌"
+    flag: 瓦
+    color: "#7C8C6A"
+    kind: people
+    active: {from: "~1399-01"}
+    leaders:
+      - {from: "~1439-01", name: "也先", to: "~1455-01"}
+    kid: "瓦剌是蒙古草原西部的部族聯盟。也先曾率軍南下。"
+    sources: ["明史·卷10、328"]
+    status: draft
+
+  - id: cn.chahar
+    name: "察哈爾"
+    flag: 察
+    color: "#A4A8C8"
+    kind: people
+    active: {from: "~1517-12", to: "1635-04"}
+    capitals:
+      - {from: "~1604-06", place: cn.yingchang-yuan, to: "~1628-09"}
+    leaders:
+      - {from: "~1604-06", name: "林丹汗", to: "~1634-08"}
+    kid: "察哈爾是蒙古草原東部的一支。林丹汗曾率部西移。"
+    sources: ["明史·卷327", "清太宗實錄"]
+    status: draft
+
+  - id: cn.khalkha
+    name: "喀爾喀"
+    flag: 喀
+    color: "#8A7F5E"
+    kind: people
+    active: {from: "~1517-12"}
+    kid: "喀爾喀諸部有許多牧民，活動於戈壁沙漠以北的草原。"
+    sources: ["明史·卷327", "蒙古源流"]
+    status: draft
+
+  - id: cn.tumed
+    name: "土默特"
+    flag: 土
+    color: "#507E83"
+    kind: people
+    active: {from: "~1517-12"}
+    capitals:
+      - {from: "~1575-06", place: cn.guihua-ming, to: "~1628-09"}
+    leaders:
+      - {from: "~1540-01", name: "俺答", to: "~1582-01"}
+    kid: "俺答帶領的土默特部在陰山南麓活動，後來與明朝開市交易。"
+    sources: ["明史·卷19、327"]
+    status: draft
+
+  - id: cn.ordos
+    name: "鄂爾多斯"
+    flag: 鄂
+    color: "#A3975B"
+    kind: people
+    active: {from: "~1517-12"}
+    kid: "鄂爾多斯部在黃河環繞的河套一帶放牧。"
+    sources: ["明史·卷327"]
+    status: draft
+
+  - id: cn.qing
+    name: "金（後金）"
+    flag: 金
+    color: "#3E6FA8"
+    kind: court
+    active: {from: "1616-01"}
+    identities:
+      - {from: "1636-04", name: "清", flag: 清}
+    capitals:
+      - {from: "1616-01", place: cn.hetu-ala-jin}
+      - {from: "1621-03", place: cn.liaoyang-wudai}
+      - {from: "1625-03", place: cn.shenyang-ming}
+    leaders:
+      - {from: "1616-01", name: "努爾哈赤"}
+      - {from: "1626-09", name: "皇太極"}
+      - {from: "1643-08", name: "福臨"}
+    kid: "努爾哈赤在關外建立金國，史家也稱後金。皇太極後來改國號為清。"
+    sources: ["滿文老檔·太祖朝與太宗朝", "清太祖實錄", "清太宗實錄"]
+    status: draft
+
+  - id: cn.jianzhou
+    name: "建州女真"
+    flag: 建
+    color: "#8AB297"
+    kind: people
+    active: {from: "~1403-11", to: "1616-01"}
+    capitals:
+      - {from: "~1603-01", place: cn.hetu-ala-jin}
+    leaders:
+      - {from: "1583-05", name: "努爾哈赤"}
+    kid: "建州各部住在山地和河谷，努爾哈赤逐步把不同部落聯合起來。"
+    sources: ["明太宗實錄", "清太祖實錄"]
+    status: draft
+
+  - id: cn.dashun
+    name: "李自成軍"
+    flag: 闖
+    color: "#C9822E"
+    kind: warlord
+    active: {from: "1641-01"}
+    identities:
+      - {from: "1644-01", name: "大順", flag: 順}
+    capitals:
+      - {from: "1642-12", place: cn.xiangyang}
+      - {from: "1643-10", place: cn.xian-ming}
+      - {from: "1644-03", place: cn.beijing-ming}
+    leaders:
+      - {from: "1641-01", name: "李自成"}
+    kid: "李自成從陝北出發，後來取得襄陽、西安等城，在西安建立大順。"
+    sources: ["明史·卷24、309", "國榷·崇禎十六、十七年"]
+    status: draft
+
+  - id: cn.zhang-xianzhong
+    name: "張獻忠軍"
+    flag: 張
+    color: "#8E5A9A"
+    kind: warlord
+    active: {from: "1641-02"}
+    capitals:
+      - {from: "1641-02", place: cn.xiangyang, to: "~1641-03"}
+      - {from: "1643-05", place: cn.wuchang-ming, to: "1643-08"}
+      - {from: "1643-08", place: cn.changsha-ming, to: "~1643-12"}
+      - {from: "1644-01", place: cn.kuizhou-ming}
+    leaders:
+      - {from: "1641-02", name: "張獻忠"}
+    kid: "張獻忠的軍隊在湖廣和四川活動，先後攻下襄陽、武昌等城。"
+    sources: ["明史·卷24、309"]
+    status: draft
+
+  - id: cn.dutch-formosa
+    name: "荷蘭（臺灣）"
+    flag: 荷
+    color: "#D08B3A"
+    kind: court
+    active: {from: "1624-07"}
+    capitals:
+      - {from: "1624-07", place: cn.dayuan-voc}
+    kid: "荷蘭東印度公司在臺灣西南設商館和堡壘，經營海上貿易。"
+    sources: ["熱蘭遮城日誌", "荷蘭東印度公司大員長官書信"]
+    status: draft
+
+  - id: cn.spanish-formosa
+    name: "西班牙（北臺灣）"
+    flag: 西
+    color: "#C46B6B"
+    kind: court
+    active: {from: "1626-04", to: "1642-08"}
+    capitals:
+      - {from: "1626-04", place: cn.jilong-san-salvador}
+    kid: "西班牙人從馬尼拉到臺灣北部，在雞籠和淡水修築堡壘。"
+    sources: ["西班牙時代臺灣相關文獻", "熱蘭遮城日誌·1642年8月"]
+    status: draft
+
+  - id: cn.hami
+    name: "哈密"
+    flag: 哈
+    color: "#8FBA9A"
+    kind: court
+    active: {from: "1368-01", to: "~1514-09"}
+    capitals:
+      - {from: "~1390-04", place: cn.hami-ming}
+    kid: "哈密是絲路上的綠洲。明朝與哈密王室合作，在這裡設哈密衛。"
+    sources: ["明史·卷329·哈密傳"]
+    status: draft
+
+  - id: cn.east-chagatai
+    name: "東察合台汗國"
+    flag: 察
+    color: "#809D6C"
+    kind: court
+    active: {from: "1368-01"}
+    identities:
+      - {from: "~1418-07", name: "亦力把里", flag: 亦}
+    capitals:
+      - {from: "1368-01", place: cn.beshbalik-ming}
+      - {from: "~1418-07", place: cn.ili-ming}
+    kid: "從天山到伊犁河谷有綠洲與草地，汗國各支家族長期在這裡活動。"
+    sources: ["明史·卷329·別失八里傳、亦力把里傳"]
+    status: draft
+
+  - id: cn.turfan
+    name: "吐魯番"
+    flag: 吐
+    color: "#976A79"
+    kind: court
+    active: {from: "~1465-01"}
+    capitals:
+      - {from: "~1465-01", place: cn.turfan-ming}
+    kid: "吐魯番有可以種田的綠洲。當地政權向東擴張，多次與哈密交戰。"
+    sources: ["明史·卷329·土魯番傳"]
+    status: draft
+
+  - id: cn.yarqand
+    name: "葉爾羌"
+    flag: 葉
+    color: "#A48D47"
+    kind: court
+    active: {from: "~1514-07"}
+    capitals:
+      - {from: "~1514-07", place: cn.yarqand-ming}
+    kid: "葉爾羌汗國管理塔里木盆地西部的多個綠洲。"
+    sources: ["拉失德史·第二篇", "明史·卷329"]
+    status: draft
+
+  - id: cn.utsang
+    name: "烏思藏諸部"
+    flag: 藏
+    color: "#8D748F"
+    kind: people
+    active: {from: "1368-01"}
+    kid: "青藏高原上有各自管理地方的首領。明廷會給部分首領與僧人封號。"
+    sources: ["明史·卷331·西域三", "圖集第七冊烏斯藏都司朵甘都司幅"]
+    status: draft
+
+  - id: cn.luchuan
+    name: "麓川"
+    flag: 麓
+    color: "#7C9C62"
+    kind: court
+    active: {from: "1368-01", to: "1449-02"}
+    capitals:
+      - {from: "1368-01", place: cn.luchuan-ming}
+    kid: "麓川政權領有瑞麗江流域，曾與明朝軍隊交戰。"
+    sources: ["明史·卷10、314·麓川思氏傳"]
+    status: draft
+
+  - id: cn.burma
+    name: "緬甸東吁"
+    flag: 緬
+    color: "#647A4D"
+    kind: court
+    active: {from: "~1531-01"}
+    kid: "東吁王朝從緬甸南部往北擴張，後來與明朝雲南邊地接壤。"
+    sources: ["明史·卷315·緬甸", "琉璃宮史"]
+    status: draft
+
+  - id: cn.japan
+    name: "日本軍"
+    flag: 日
+    color: "#C24F6A"
+    kind: court
+    active: {from: "~1590-07", to: "1598-11"}
+    kid: "豐臣秀吉派軍隊出海攻打朝鮮。朝鮮與明朝聯合抵抗。"
+    sources: ["朝鮮宣祖實錄", "明史·卷320"]
+    status: draft
+
+  - id: cn.wokou-ming
+    name: "沿海海上武裝"
+    flag: 倭
+    color: "#A38F70"
+    kind: warlord
+    active: {from: "~1523-05", to: "~1567-01"}
+    kid: "明代史書把一些海上武裝稱為倭寇，其中有來自不同地方的人。"
+    sources: ["明史·卷205、212、322"]
+    status: draft
+
+  - id: cn.yan-ming
+    name: "燕王軍"
+    flag: 燕
+    color: "#CDA647"
+    kind: warlord
+    active: {from: "1399-07", to: "1402-06"}
+    capitals:
+      - {from: "1399-07", place: cn.beiping-ming}
+    leaders:
+      - {from: "1399-07", name: "朱棣"}
+    kid: "燕王朱棣從北平起兵，與建文朝廷交戰。"
+    sources: ["明史·卷4–5"]
+    status: draft
+
+  - id: cn.dai-viet-southern-le
+    name: "後黎（安南南朝）"
+    flag: 黎
+    color: "#439681"
+    kind: court
+    active: {from: "~1533-01", to: "~1592-12"}
+    capitals:
+      - {from: "~1533-01", place: cn.thanhhoa-ming}
+    kid: "莫氏在北方掌權期間，支持黎氏的人在清化一帶建立另一個朝廷。"
+    sources: ["大越史記全書·本紀續編卷16、17", "明史·卷321"]
+    status: draft
+
+  - id: cn.chen-youding
+    name: "陳友定（奉元）"
+    flag: 陳
+    color: "#527D65"
+    kind: warlord
+    active: {from: "~1362-05", to: "~1368-03"}
+    capitals:
+      - {from: "~1364-08", place: cn.nanping-ming, to: "~1368-02"}
+    leaders:
+      - {from: "~1362-05", name: "陳友定", to: "~1368-02"}
+    kid: "陳友定帶兵守著福建多地，仍奉元朝。明軍拿下延平後，他的隊伍失去主要據點。"
+    sources: ["明史·卷2、45、124", "國初群雄事略·卷13"]
+    status: draft
+
+  - id: cn.he-zhen
+    name: "何真（奉元）"
+    flag: 何
+    color: "#8D7758"
+    kind: warlord
+    active: {from: "~1363-07", to: "1368-05"}
+    capitals:
+      - {from: "~1363-07", place: cn.panyu, to: "1368-04"}
+    leaders:
+      - {from: "~1363-07", name: "何真", to: "1368-04"}
+    kid: "何真以廣州為主要據點。明軍沿海路抵達廣州後，他交出管轄的地方。"
+    sources: ["明史·卷2、130", "明太祖實錄·洪武元年四月"]
+    status: draft
+
+  - id: cn.li-si-qi
+    name: "李思齊等（奉元）"
+    flag: 李
+    color: "#9B8241"
+    kind: warlord
+    active: {from: "~1367-01", to: "1369-04"}
+    capitals:
+      - {from: "~1367-01", place: cn.fengxiang-city, to: "1369-03"}
+      - {from: "1369-03", place: cn.lintao-ming}
+    kid: "李思齊等元將在鳳翔、鞏昌等地掌兵，明軍入陝後李思齊退往臨洮。"
+    sources: ["元史·卷47", "明史·卷2、124"]
+    status: draft
+
+  - id: cn.zhang-liangbi
+    name: "張良弼（奉元）"
+    flag: 張
+    color: "#737D92"
+    kind: warlord
+    active: {from: "~1367-01", to: "1369-03"}
+    capitals:
+      - {from: "~1367-01", place: cn.xian-ming}
+    kid: "張良弼等元將在奉元周圍活動。明軍推進到奉元時，張氏軍隊撤出。"
+    sources: ["元史·卷47", "明史·卷2、124"]
+    status: draft

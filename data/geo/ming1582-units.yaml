@@ -1,0 +1,317 @@
+# 譚其驤《中國歷史地圖集》第七冊〈明時期全圖（二）〉頁42–43，萬曆十年（1582），及各省分幅。
+# 對讀《明史·地理志》卷40–46。按府與直隸州分格，西南土司和邊防另取代表單元。
+# 共 249 格，含 192 個府州與西南軍政格、57 個邊疆格。屬縣為選樣。
+unit_set: ming1582
+map:
+  projection: {parallels: [24, 43], center: 111}
+  units_bbox: [73, 10, 140, 55]
+  units_lat: 32
+  base_bbox: [69, 8, 146, 58]
+  relief_bbox: [69, 8, 146, 58]
+  view: [96.7, 18.4, 130.6, 43.6]
+  label_groups:
+    河北與京師: [北直隸]
+    江淮: [南直隸江北]
+    江南與浙江: [南直隸江南, 浙江]
+    山東: [山東]
+    山西: [山西]
+    中原: [河南]
+    關中: [陝西關中]
+    隴右與河西: [陝西隴右, 河西關外]
+    陝北與長城: [陝西陝北, 明北邊]
+    江西: [江西]
+    湖廣: [湖廣江北, 湖廣江南]
+    福建: [福建]
+    嶺南: [廣東, 瓊州, 廣西東部, 廣西西部]
+    四川: [四川]
+    青藏與川西: [川西川南, 藏地與青海]
+    雲貴: [貴州, 雲南, 滇南邊地]
+    東北: [遼東都司, 女真諸部]
+    蒙古草原: [蒙古草原]
+    朝鮮半島: [朝鮮]
+    紅河與越南北部: [安南, 占城]
+    臺灣: [臺灣]
+zhou_bbox:
+  北直隸: [113, 35, 120, 42]
+  南直隸江北: [115, 30, 122, 35.5]
+  南直隸江南: [115.5, 28.8, 122.5, 34]
+  山東: [114.5, 34, 123, 39]
+  山西: [110, 34, 115.2, 41]
+  河南: [110, 31.5, 117, 36.5]
+  陝西關中: [105.5, 32.4, 111, 36.2]
+  陝西隴右: [101.2, 33, 107.7, 37.9]
+  陝西陝北: [106, 35.3, 111.6, 39.8]
+  江西: [113.2, 24.2, 119, 30.3]
+  湖廣江北: [108.5, 28.5, 116.3, 33.5]
+  湖廣江南: [108, 24, 115, 31]
+  浙江: [117.4, 26.8, 123, 32]
+  福建: [115.5, 23.4, 121, 28.5]
+  廣東: [108.5, 19, 118, 26.5]
+  瓊州: [108.3, 17.8, 111.4, 20.4]
+  廣西東部: [108.2, 22, 112.1, 27]
+  廣西西部: [104.2, 21.5, 109.7, 26]
+  四川: [101, 27, 110, 33.5]
+  川西川南: [99.5, 25.5, 105, 33.7]
+  貴州: [103, 24.5, 110, 30]
+  雲南: [97, 21, 106, 29]
+  遼東都司: [119, 38, 125.7, 43.4]
+  明北邊: [95, 36, 120, 43]
+  蒙古草原: [97, 38, 121, 49.5]
+  女真諸部: [120, 39, 139, 55]
+  河西關外: [88, 36, 101, 43.7]
+  藏地與青海: [87, 26, 103, 38]
+  朝鮮: [124, 33.1, 131, 44]
+  安南: [102, 17, 109, 24]
+  占城: [106.5, 10, 109.8, 16.5]
+  臺灣: [119.7, 21.8, 122.3, 25.5]
+  滇南邊地: [95, 18, 101.2, 25.8]
+units:
+  - {id: ming1582.shuntian, name: 順天府, zhou: 北直隸, seat: 大興, anchors: [通州, 昌平, 密雲, 薊州, 遵化]}
+  - {id: ming1582.baoding, name: 保定府, zhou: 北直隸, seat: 清苑, anchors: [安肅, 完, 唐, 易州]}
+  - {id: ming1582.hejian, name: 河間府, zhou: 北直隸, seat: 河間, anchors: [滄州, 交河, 景州]}
+  - {id: ming1582.zhending, name: 真定府, zhou: 北直隸, seat: 真定, anchors: [藁城, 阜平, 冀州, 趙州, 晉州]}
+  - {id: ming1582.shunde, name: 順德府, zhou: 北直隸, seat: 邢臺, anchors: [沙河, 南和, 任]}
+  - {id: ming1582.guangping, name: 廣平府, zhou: 北直隸, seat: 永年, anchors: [曲周, 肥鄉, 廣平, 雞澤]}
+  - {id: ming1582.daming, name: 大名府, zhou: 北直隸, seat: 元城, anchors: [魏, 大名, 南樂, 東明, 開州]}
+  - {id: ming1582.yongping, name: 永平府, zhou: 北直隸, seat: 盧龍, anchors: [灤州, 昌黎, 撫寧, 遷安]}
+  - {id: ming1582.yanqing, name: 延慶州, zhou: 北直隸, seat: 延慶}
+  - {id: ming1582.baoan, name: 保安州, zhou: 北直隸, seat: 保安州}
+  - {id: ming1582.yangzhou, name: 揚州府, zhou: 南直隸江北, seat: 江都, anchors: [泰州, 如皋, 高郵, 興化, 寶應, 通州, 海門]}
+  - {id: ming1582.huaian, name: 淮安府, zhou: 南直隸江北, seat: 山陽, anchors: [鹽城, 安東, 海州, 贛榆, 桃源]}
+  - {id: ming1582.fengyang, name: 鳳陽府, zhou: 南直隸江北, seat: 鳳陽, anchors: [定遠, 臨淮, 壽州, 蒙城, 潁州, 霍丘, 亳州, 宿州, 靈璧, 泗州, 盱眙, 天長, 五河]}
+  - {id: ming1582.luzhou, name: 廬州府, zhou: 南直隸江北, seat: 合肥, anchors: [舒城, 廬江, 六安, 巢, 無為州]}
+  - {id: ming1582.chuzhou, name: 滁州, zhou: 南直隸江北, seat: 滁州, anchors: [全椒, 來安]}
+  - {id: ming1582.hezhou, name: 和州, zhou: 南直隸江北, seat: 和州, anchors: [含山]}
+  - {id: ming1582.xuzhou, name: 徐州, zhou: 南直隸江北, seat: 徐州, anchors: [蕭, 沛, 豐, 碭山]}
+  - {id: ming1582.yingtian, name: 應天府, zhou: 南直隸江南, seat: 上元, anchors: [溧水, 高淳, 江浦, 六合, 句容]}
+  - {id: ming1582.suzhou, name: 蘇州府, zhou: 南直隸江南, seat: 吳, anchors: [吳江, 常熟, 崑山, 太倉州, 嘉定]}
+  - {id: ming1582.songjiang, name: 松江府, zhou: 南直隸江南, seat: 華亭, anchors: [上海, 青浦]}
+  - {id: ming1582.changzhou, name: 常州府, zhou: 南直隸江南, seat: 武進, anchors: [無錫, 江陰, 宜興, 靖江]}
+  - {id: ming1582.zhenjiang, name: 鎮江府, zhou: 南直隸江南, seat: 丹徒, anchors: [丹陽]}
+  - {id: ming1582.ningguo, name: 寧國府, zhou: 南直隸江南, seat: 宣城, anchors: [寧國, 旌德, 太平, 涇]}
+  - {id: ming1582.huizhou, name: 徽州府, zhou: 南直隸江南, seat: 歙, anchors: [休寧, 婺源, 祁門]}
+  - {id: ming1582.chizhou, name: 池州府, zhou: 南直隸江南, seat: 貴池, anchors: [青陽, 銅陵, 石埭, 建德, 東流]}
+  - {id: ming1582.taiping, name: 太平府, zhou: 南直隸江南, seat: 當塗, anchors: [蕪湖, 繁昌]}
+  - {id: ming1582.anqing, name: 安慶府, zhou: 南直隸江南, seat: 懷寧, anchors: [桐城, 潛山, 太湖, 望江, 宿松]}
+  - {id: ming1582.guangde, name: 廣德州, zhou: 南直隸江南, seat: 廣德, anchors: [建平]}
+  - {id: ming1582.jinan, name: 濟南府, zhou: 山東, seat: 歷城, anchors: [章丘, 德州, 武定州, 濱州, 利津, 泰安州, 肥城]}
+  - {id: ming1582.qingzhou, name: 青州府, zhou: 山東, seat: 益都, anchors: [臨淄, 博興, 壽光, 臨朐, 諸城, 莒州]}
+  - {id: ming1582.yanzhou, name: 兗州府, zhou: 山東, seat: 滋陽, anchors: [曲阜, 鄒, 濟寧州, 單, 曹州, 沂州, 郯城]}
+  - {id: ming1582.dongchang, name: 東昌府, zhou: 山東, seat: 聊城, anchors: [茌平, 莘, 高唐州, 夏津, 臨清州]}
+  - {id: ming1582.dengzhou, name: 登州府, zhou: 山東, seat: 蓬萊, anchors: [黃, 福山, 文登, 寧海州]}
+  - {id: ming1582.laizhou, name: 萊州府, zhou: 山東, seat: 掖, anchors: [即墨, 平度州, 濰, 膠州, 高密]}
+  - {id: ming1582.taiyuan, name: 太原府, zhou: 山西, seat: 陽曲, anchors: [榆次, 交城, 汾州, 孝義, 祁, 忻州, 定襄, 代州, 五臺, 岢嵐州]}
+  - {id: ming1582.datong, name: 大同府, zhou: 山西, seat: 大同, anchors: [懷仁, 應州, 渾源州, 朔州, 馬邑, 蔚州, 靈丘]}
+  - {id: ming1582.pingyang, name: 平陽府, zhou: 山西, seat: 臨汾, anchors: [洪洞, 絳州, 河津, 蒲州, 臨晉, 解州, 安邑, 吉州, 隰州]}
+  - {id: ming1582.luzhou-shanxi, name: 潞安府, zhou: 山西, seat: 長治, anchors: [長子, 屯留, 平順, 襄垣, 黎城]}
+  - {id: ming1582.qinzhou, name: 沁州, zhou: 山西, seat: 沁州, anchors: [沁源, 武鄉]}
+  - {id: ming1582.zezhou, name: 澤州, zhou: 山西, seat: 澤州, anchors: [高平, 陽城, 陵川, 沁水]}
+  - {id: ming1582.liaozhou, name: 遼州, zhou: 山西, seat: 遼州, anchors: [榆社, 和順]}
+  - {id: ming1582.kaifeng, name: 開封府, zhou: 河南, seat: 祥符, anchors: [陳留, 杞, 中牟, 鄭州, 滎陽, 禹州, 陳州, 太康]}
+  - {id: ming1582.guide, name: 歸德府, zhou: 河南, seat: 商丘, anchors: [永城, 夏邑, 虞城, 睢州, 柘城]}
+  - {id: ming1582.henan, name: 河南府, zhou: 河南, seat: 洛陽, anchors: [偃師, 新安, 宜陽, 陝州, 靈寶, 盧氏]}
+  - {id: ming1582.runing, name: 汝寧府, zhou: 河南, seat: 汝陽, anchors: [上蔡, 遂平, 信陽州, 羅山, 光州, 光山, 固始]}
+  - {id: ming1582.nanyang, name: 南陽府, zhou: 河南, seat: 南陽, anchors: [鎮平, 桐柏, 唐, 鄧州, 新野, 裕州, 葉]}
+  - {id: ming1582.weihui, name: 衛輝府, zhou: 河南, seat: 汲, anchors: [輝, 獲嘉]}
+  - {id: ming1582.huaiqing, name: 懷慶府, zhou: 河南, seat: 河內, anchors: [濟源, 溫]}
+  - {id: ming1582.zhangde, name: 彰德府, zhou: 河南, seat: 安陽, anchors: [臨漳, 湯陰, 磁州, 涉, 林]}
+  - {id: ming1582.ruzhou, name: 汝州, zhou: 河南, seat: 汝州, anchors: [寶豐, 魯山]}
+  - {id: ming1582.xian, name: 西安府, zhou: 陝西關中, seat: 長安, anchors: [咸寧, 咸陽, 渭南, 華州, 華陰, 同州, 朝邑, 韓城, 三原, 耀州, 盩厔, 商州, 商南, 邠州, 乾州]}
+  - {id: ming1582.fengxiang, name: 鳳翔府, zhou: 陝西關中, seat: 鳳翔, anchors: [岐山, 寶雞, 郿, 隴州]}
+  - {id: ming1582.hanzhong, name: 漢中府, zhou: 陝西關中, seat: 南鄭, anchors: [城固, 西鄉, 沔, 寧羌州, 略陽, 洋, 金州, 漢陰, 石泉, 紫陽, 平利]}
+  - {id: ming1582.gongchang, name: 鞏昌府, zhou: 陝西隴右, seat: 隴西, anchors: [秦州, 成, 西和, 岷州衛, 洮州衛]}
+  - {id: ming1582.lintao, name: 臨洮府, zhou: 陝西隴右, seat: 狄道, anchors: [蘭州, 金, 渭源, 河州衛]}
+  - {id: ming1582.pingliang, name: 平涼府, zhou: 陝西隴右, seat: 平涼, anchors: [華亭, 涇州, 固原州, 靜寧州]}
+  - {id: ming1582.qingyang, name: 慶陽府, zhou: 陝西隴右, seat: 安化, anchors: [環, 寧州]}
+  - {id: ming1582.yanan, name: 延安府, zhou: 陝西陝北, seat: 膚施, anchors: [安塞, 延長, 保安, 甘泉, 綏德州, 米脂, 清澗, 鄜州, 洛川, 葭州, 神木, 府谷]}
+  - {id: ming1582.nanchang, name: 南昌府, zhou: 江西, seat: 南昌, anchors: [新建, 進賢, 奉新, 靖安, 寧州]}
+  - {id: ming1582.ruizhou, name: 瑞州府, zhou: 江西, seat: 高安, anchors: [上高, 新昌]}
+  - {id: ming1582.yuanzhou, name: 袁州府, zhou: 江西, seat: 宜春, anchors: [分宜, 萍鄉, 萬載]}
+  - {id: ming1582.linjiang, name: 臨江府, zhou: 江西, seat: 清江, anchors: [新淦, 峽江, 新喻]}
+  - {id: ming1582.jian, name: 吉安府, zhou: 江西, seat: 廬陵, anchors: [吉水, 泰和, 安福, 永新, 萬安]}
+  - {id: ming1582.jizhou-fu, name: 撫州府, zhou: 江西, seat: 臨川, anchors: [東鄉, 崇仁, 宜黃, 樂安, 金谿]}
+  - {id: ming1582.jianchang, name: 建昌府, zhou: 江西, seat: 南城, anchors: [南豐, 新城, 廣昌]}
+  - {id: ming1582.guangxin, name: 廣信府, zhou: 江西, seat: 上饒, anchors: [玉山, 弋陽, 鉛山, 永豐, 貴溪]}
+  - {id: ming1582.rao, name: 饒州府, zhou: 江西, seat: 鄱陽, anchors: [餘干, 浮梁, 樂平, 德興]}
+  - {id: ming1582.nankang, name: 南康府, zhou: 江西, seat: 星子, anchors: [都昌, 建昌, 安義]}
+  - {id: ming1582.jiujiang, name: 九江府, zhou: 江西, seat: 德化, anchors: [瑞昌, 德安, 湖口, 彭澤]}
+  - {id: ming1582.ganzhou, name: 贛州府, zhou: 江西, seat: 贛, anchors: [雩都, 興國, 信豐, 龍南, 瑞金]}
+  - {id: ming1582.nanan, name: 南安府, zhou: 江西, seat: 大庾, anchors: [南康, 上猶, 崇義]}
+  - {id: ming1582.wuchang, name: 武昌府, zhou: 湖廣江北, seat: 江夏, anchors: [咸寧, 嘉魚, 蒲圻, 興國州, 大冶]}
+  - {id: ming1582.hanyang, name: 漢陽府, zhou: 湖廣江北, seat: 漢陽, anchors: [漢川]}
+  - {id: ming1582.huangzhou, name: 黃州府, zhou: 湖廣江北, seat: 黃岡, anchors: [麻城, 黃安, 蘄州, 黃梅, 廣濟]}
+  - {id: ming1582.dean, name: 德安府, zhou: 湖廣江北, seat: 安陸, anchors: [雲夢, 應城, 隨州]}
+  - {id: ming1582.chengtian, name: 承天府, zhou: 湖廣江北, seat: 鍾祥, anchors: [京山, 潛江, 沔陽州]}
+  - {id: ming1582.jingzhou, name: 荊州府, zhou: 湖廣江北, seat: 江陵, anchors: [公安, 松滋, 宜都, 夷陵州, 歸州, 長陽, 石首, 監利]}
+  - {id: ming1582.xiangyang, name: 襄陽府, zhou: 湖廣江北, seat: 襄陽, anchors: [宜城, 南漳, 棗陽, 光化, 穀城, 均州]}
+  - {id: ming1582.yunyang, name: 鄖陽府, zhou: 湖廣江北, seat: 鄖, anchors: [鄖西, 房, 竹山, 竹溪, 上津]}
+  - {id: ming1582.shinan, name: 施南宣撫司, zhou: 湖廣江北, seat: 施南司, anchors: [忠路司]}
+  - {id: ming1582.changsha, name: 長沙府, zhou: 湖廣江南, seat: 善化, anchors: [湘潭, 瀏陽, 寧鄉, 益陽, 醴陵, 湘鄉, 茶陵州]}
+  - {id: ming1582.yuezhou, name: 岳州府, zhou: 湖廣江南, seat: 巴陵, anchors: [臨湘, 華容, 平江, 澧州, 石門, 慈利, 安鄉]}
+  - {id: ming1582.changde, name: 常德府, zhou: 湖廣江南, seat: 武陵, anchors: [桃源, 龍陽, 沅江]}
+  - {id: ming1582.hengzhou, name: 衡州府, zhou: 湖廣江南, seat: 衡陽, anchors: [衡山, 耒陽, 常寧, 安仁, 桂陽州, 臨武]}
+  - {id: ming1582.yongzhou, name: 永州府, zhou: 湖廣江南, seat: 零陵, anchors: [祁陽, 東安, 道州, 寧遠, 江華, 永明]}
+  - {id: ming1582.baoqing, name: 寶慶府, zhou: 湖廣江南, seat: 邵陽, anchors: [新化, 新寧, 武岡州, 城步]}
+  - {id: ming1582.chenzhou-huguang, name: 辰州府, zhou: 湖廣江南, seat: 沅陵, anchors: [瀘溪, 辰溪, 漵浦, 沅州, 黔陽, 麻陽]}
+  - {id: ming1582.chenzhou-hunan, name: 郴州, zhou: 湖廣江南, seat: 郴州, anchors: [永興, 宜章, 興寧, 桂東]}
+  - {id: ming1582.jingzhou-hunan, name: 靖州, zhou: 湖廣江南, seat: 靖州, anchors: [會同, 通道, 綏寧]}
+  - {id: ming1582.yongshun, name: 永順宣慰司, zhou: 湖廣江南, seat: 永順司}
+  - {id: ming1582.baojing, name: 保靖宣慰司, zhou: 湖廣江南, seat: 保靖司}
+  - {id: ming1582.hangzhou, name: 杭州府, zhou: 浙江, seat: 錢塘, anchors: [仁和, 海寧, 富陽, 餘杭, 於潛, 昌化]}
+  - {id: ming1582.jiaxing, name: 嘉興府, zhou: 浙江, seat: 嘉興, anchors: [秀水, 嘉善, 平湖, 海鹽, 桐鄉]}
+  - {id: ming1582.huzhou, name: 湖州府, zhou: 浙江, seat: 烏程, anchors: [長興, 武康, 安吉州, 德清]}
+  - {id: ming1582.yanzhou-zj, name: 嚴州府, zhou: 浙江, seat: 建德, anchors: [淳安, 遂安, 壽昌, 桐廬, 分水]}
+  - {id: ming1582.jinhua, name: 金華府, zhou: 浙江, seat: 金華, anchors: [蘭溪, 義烏, 東陽, 永康, 武義, 浦江]}
+  - {id: ming1582.quzhou, name: 衢州府, zhou: 浙江, seat: 西安, anchors: [龍游, 江山, 常山, 開化]}
+  - {id: ming1582.shaoxing, name: 紹興府, zhou: 浙江, seat: 山陰, anchors: [會稽, 蕭山, 諸暨, 上虞, 餘姚, 嵊, 新昌]}
+  - {id: ming1582.ningbo, name: 寧波府, zhou: 浙江, seat: 鄞, anchors: [慈谿, 象山, 奉化, 定海]}
+  - {id: ming1582.taizhou, name: 台州府, zhou: 浙江, seat: 臨海, anchors: [黃巖, 天台, 仙居, 太平, 寧海]}
+  - {id: ming1582.wenzhou, name: 溫州府, zhou: 浙江, seat: 永嘉, anchors: [樂清, 瑞安, 平陽, 泰順]}
+  - {id: ming1582.chuzhou-zj, name: 處州府, zhou: 浙江, seat: 麗水, anchors: [青田, 縉雲, 松陽, 遂昌, 慶元, 雲和, 景寧]}
+  - {id: ming1582.fuzhou, name: 福州府, zhou: 福建, seat: 閩, anchors: [侯官, 長樂, 連江, 羅源, 閩清, 永福, 福清, 古田]}
+  - {id: ming1582.xinghua, name: 興化府, zhou: 福建, seat: 莆田, anchors: [仙遊]}
+  - {id: ming1582.quanzhou, name: 泉州府, zhou: 福建, seat: 晉江, anchors: [南安, 同安, 惠安, 安溪, 永春, 德化]}
+  - {id: ming1582.zhangzhou, name: 漳州府, zhou: 福建, seat: 龍溪, anchors: [漳浦, 南靖, 長泰, 詔安, 海澄, 平和]}
+  - {id: ming1582.jianning, name: 建寧府, zhou: 福建, seat: 建安, anchors: [甌寧, 建陽, 浦城, 崇安, 政和, 松溪]}
+  - {id: ming1582.yanping, name: 延平府, zhou: 福建, seat: 南平, anchors: [沙, 尤溪, 永安, 將樂, 順昌]}
+  - {id: ming1582.shaowu, name: 邵武府, zhou: 福建, seat: 邵武, anchors: [光澤, 建寧, 泰寧]}
+  - {id: ming1582.tingzhou, name: 汀州府, zhou: 福建, seat: 長汀, anchors: [清流, 寧化, 上杭, 武平, 連城, 永定, 歸化]}
+  - {id: ming1582.funing, name: 福寧州, zhou: 福建, seat: 福寧州, anchors: [福安, 寧德]}
+  - {id: ming1582.guangzhou, name: 廣州府, zhou: 廣東, seat: 番禺, anchors: [香山, 新會, 東莞, 新安, 從化, 增城, 三水, 清遠]}
+  - {id: ming1582.shaoguan, name: 韶州府, zhou: 廣東, seat: 曲江, anchors: [乳源, 樂昌, 仁化, 英德, 翁源]}
+  - {id: ming1582.nanxiong, name: 南雄府, zhou: 廣東, seat: 保昌, anchors: [始興]}
+  - {id: ming1582.huizhou-gd, name: 惠州府, zhou: 廣東, seat: 歸善, anchors: [博羅, 海豐, 河源, 興寧, 長樂, 和平]}
+  - {id: ming1582.chaozhou, name: 潮州府, zhou: 廣東, seat: 海陽, anchors: [潮陽, 揭陽, 饒平, 程鄉, 大埔, 惠來]}
+  - {id: ming1582.zhaoqing, name: 肇慶府, zhou: 廣東, seat: 高要, anchors: [新興, 四會, 高明, 德慶州, 封川]}
+  - {id: ming1582.gaozhou, name: 高州府, zhou: 廣東, seat: 茂名, anchors: [電白, 信宜, 化州, 吳川]}
+  - {id: ming1582.leizhou, name: 雷州府, zhou: 廣東, seat: 海康, anchors: [遂溪, 徐聞]}
+  - {id: ming1582.lianzhou, name: 廉州府, zhou: 廣東, seat: 合浦, anchors: [靈山, 欽州]}
+  - {id: ming1582.luoding, name: 羅定州, zhou: 廣東, seat: 羅定州, anchors: [東安, 西寧]}
+  - {id: ming1582.qiongzhou, name: 瓊州府, zhou: 瓊州, seat: 瓊山, anchors: [澄邁, 文昌, 萬州, 陵水, 崖州, 儋州, 感恩]}
+  - {id: ming1582.guilin, name: 桂林府, zhou: 廣西東部, seat: 臨桂, anchors: [靈川, 興安, 陽朔, 全州, 灌陽, 永福, 荔浦]}
+  - {id: ming1582.pingle, name: 平樂府, zhou: 廣西東部, seat: 平樂, anchors: [恭城, 富川, 賀, 荔浦東|修仁]}
+  - {id: ming1582.wuzhou, name: 梧州府, zhou: 廣西東部, seat: 蒼梧, anchors: [藤, 容, 岑溪, 懷集]}
+  - {id: ming1582.xunzhou, name: 潯州府, zhou: 廣西東部, seat: 桂平, anchors: [平南, 貴]}
+  - {id: ming1582.liuzhou, name: 柳州府, zhou: 廣西東部, seat: 馬平, anchors: [柳城, 羅城, 懷遠, 來賓, 象州, 武宣]}
+  - {id: ming1582.qingyuan-gx, name: 慶遠府, zhou: 廣西東部, seat: 宜山, anchors: [天河, 河池州, 思恩]}
+  - {id: ming1582.nanning, name: 南寧府, zhou: 廣西西部, seat: 宣化, anchors: [武緣, 橫州, 永淳]}
+  - {id: ming1582.taiping-gx, name: 太平府, zhou: 廣西西部, seat: 崇善, anchors: [養利州, 左州, 太平州]}
+  - {id: ming1582.siming, name: 思明府, zhou: 廣西西部, seat: 思明府}
+  - {id: ming1582.zhenan, name: 鎮安府, zhou: 廣西西部, seat: 鎮安府}
+  - {id: ming1582.sien, name: 思恩軍民府, zhou: 廣西西部, seat: 思恩府}
+  - {id: ming1582.tianzhou, name: 田州, zhou: 廣西西部, seat: 田州}
+  - {id: ming1582.taiping-sizhou, name: 泗城州, zhou: 廣西西部, seat: 泗城州}
+  - {id: ming1582.longzhou-gx, name: 龍州, zhou: 廣西西部, seat: 龍州}
+  - {id: ming1582.zhenan-gx, name: 歸順土司地, zhou: 廣西西部, seat: 歸順州}
+  - {id: ming1582.chengdu, name: 成都府, zhou: 四川, seat: 成都, anchors: [新都, 灌, 什邡, 新津, 崇慶州, 雙流, 彭, 溫江, 綿州, 彰明, 羅江, 茂州, 汶川, 威州, 保]}
+  - {id: ming1582.chongqing, name: 重慶府, zhou: 四川, seat: 巴, anchors: [江津, 綦江, 合州, 永川, 榮昌, 銅梁, 涪州]}
+  - {id: ming1582.shunqing, name: 順慶府, zhou: 四川, seat: 南充, anchors: [西充, 廣安州, 渠, 大竹]}
+  - {id: ming1582.baoning, name: 保寧府, zhou: 四川, seat: 閬中, anchors: [蒼溪, 南部, 廣元, 昭化, 巴州, 通江]}
+  - {id: ming1582.kuizhou, name: 夔州府, zhou: 四川, seat: 奉節, anchors: [巫山, 大昌, 雲陽, 萬, 梁山, 開, 達州, 東鄉]}
+  - {id: ming1582.xuzhou-sc, name: 敘州府, zhou: 四川, seat: 宜賓, anchors: [南溪, 慶符, 高, 富順]}
+  - {id: ming1582.jiading, name: 嘉定州, zhou: 四川, seat: 嘉定州, anchors: [峨眉, 夾江, 洪雅, 犍為]}
+  - {id: ming1582.luzhou-sc, name: 瀘州, zhou: 四川, seat: 瀘州, anchors: [江安, 納谿, 合江]}
+  - {id: ming1582.meizhou, name: 眉州, zhou: 四川, seat: 眉州, anchors: [丹稜, 彭山, 青神]}
+  - {id: ming1582.qiongzhou-sc, name: 邛州, zhou: 四川, seat: 邛州, anchors: [大邑, 蒲江]}
+  - {id: ming1582.yazhou, name: 雅州, zhou: 四川, seat: 雅州, anchors: [名山, 滎經]}
+  - {id: ming1582.tongchuan, name: 潼川州, zhou: 四川, seat: 潼川州, anchors: [射洪, 鹽亭, 中江, 遂寧]}
+  - {id: ming1582.longan, name: 龍安府, zhou: 四川, seat: 平武, anchors: [江油, 石泉]}
+  - {id: ming1582.jianchang-sc, name: 建昌衛, zhou: 川西川南, seat: 建昌衛, anchors: [德昌, 會理, 鹽井]}
+  - {id: ming1582.songpan, name: 松潘衛, zhou: 川西川南, seat: 松潘衛, anchors: [疊溪, 黃勝關]}
+  - {id: ming1582.tianquan, name: 天全招討司, zhou: 川西川南, seat: 天全司}
+  - {id: ming1582.lizhou-sc, name: 黎州安撫司, zhou: 川西川南, seat: 黎州司}
+  - {id: ming1582.mabian, name: 馬湖府, zhou: 川西川南, seat: 馬湖府, anchors: [沐川]}
+  - {id: ming1582.wusa, name: 烏撒軍民府, zhou: 川西川南, seat: 烏撒府}
+  - {id: ming1582.wumeng, name: 烏蒙軍民府, zhou: 川西川南, seat: 烏蒙府}
+  - {id: ming1582.dongchuan, name: 東川軍民府, zhou: 川西川南, seat: 東川府}
+  - {id: ming1582.mangbu, name: 鎮雄軍民府, zhou: 川西川南, seat: 鎮雄府}
+  - {id: ming1582.guiyang, name: 貴陽府, zhou: 貴州, seat: 貴陽府, anchors: [龍里]}
+  - {id: ming1582.anshun, name: 安順州, zhou: 貴州, seat: 安順州, anchors: [普安州]}
+  - {id: ming1582.pingyue, name: 平越衛, zhou: 貴州, seat: 平越衛, anchors: [黃平]}
+  - {id: ming1582.duyun, name: 都勻府, zhou: 貴州, seat: 都勻衛, anchors: [獨山州, 麻哈州]}
+  - {id: ming1582.sinan, name: 思南府, zhou: 貴州, seat: 水德江司, anchors: [安化]}
+  - {id: ming1582.shiqian, name: 石阡府, zhou: 貴州, seat: 石阡司}
+  - {id: ming1582.tongren, name: 銅仁府, zhou: 貴州, seat: 銅仁司}
+  - {id: ming1582.sizhou-qz, name: 思州府, zhou: 貴州, seat: 思州府, anchors: [玉屏]}
+  - {id: ming1582.liping, name: 黎平府, zhou: 貴州, seat: 五開衛, anchors: [新化司]}
+  - {id: ming1582.zunyi-east, name: 甕水與餘慶土司, zhou: 貴州, seat: 甕水司, anchors: [餘慶司]}
+  - {id: ming1582.bozhou, name: 播州宣慰司, zhou: 貴州, seat: 播州司, anchors: [桐梓, 綏陽, 仁懷]}
+  - {id: ming1582.shuixi, name: 水西宣慰司, zhou: 貴州, seat: 水西, anchors: [安順西境]}
+  - {id: ming1582.puding, name: 普定衛與鎮寧州, zhou: 貴州, seat: 鎮寧州, anchors: [永寧州]}
+  - {id: ming1582.yunnan, name: 雲南府, zhou: 雲南, seat: 昆明, anchors: [宜良, 安寧州, 晉寧州, 呈貢]}
+  - {id: ming1582.dali, name: 大理府, zhou: 雲南, seat: 太和, anchors: [趙州, 鄧川, 賓川州, 浪穹, 雲南]}
+  - {id: ming1582.chuxiong, name: 楚雄府, zhou: 雲南, seat: 楚雄, anchors: [廣通, 定遠, 南安州, 鎮南州]}
+  - {id: ming1582.qujing, name: 曲靖軍民府, zhou: 雲南, seat: 南寧, anchors: [沾益州, 陸涼州, 馬龍州]}
+  - {id: ming1582.yaoan, name: 姚安軍民府, zhou: 雲南, seat: 姚州, anchors: [大姚]}
+  - {id: ming1582.wuding, name: 武定軍民府, zhou: 雲南, seat: 和曲州, anchors: [元謀, 祿勸州]}
+  - {id: ming1582.linan-yunnan, name: 臨安府, zhou: 雲南, seat: 建水州, anchors: [石屏州, 河西, 嶍峨, 阿迷州]}
+  - {id: ming1582.chengjiang, name: 澂江府, zhou: 雲南, seat: 河陽, anchors: [江川, 新興州, 陽宗]}
+  - {id: ming1582.guangnan, name: 廣南府, zhou: 雲南, seat: 廣南府}
+  - {id: ming1582.guangxi-yunnan, name: 廣西府, zhou: 雲南, seat: 師宗州, anchors: [彌勒州, 維摩州]}
+  - {id: ming1582.shunning, name: 順寧府, zhou: 雲南, seat: 順寧府}
+  - {id: ming1582.jingdong, name: 景東府, zhou: 雲南, seat: 景東府}
+  - {id: ming1582.yuanjiang, name: 元江軍民府, zhou: 雲南, seat: 元江府}
+  - {id: ming1582.yongchang, name: 永昌軍民府, zhou: 雲南, seat: 保山, anchors: [騰越州]}
+  - {id: ming1582.menghua, name: 蒙化府, zhou: 雲南, seat: 蒙化府}
+  - {id: ming1582.heqing, name: 鶴慶軍民府, zhou: 雲南, seat: 鶴慶府, anchors: [劍川州]}
+  - {id: ming1582.lijiang, name: 麗江軍民府, zhou: 雲南, seat: 麗江府, anchors: [通安州]}
+  - {id: ming1582.beisheng, name: 北勝州, zhou: 雲南, seat: 北勝州}
+  - {id: ming1582.zhenyuan, name: 鎮沅府, zhou: 雲南, seat: 鎮沅府}
+  - {id: ming1582.yongning, name: 永寧府, zhou: 雲南, seat: 永寧府}
+  - {id: ming1582.liaoxi, name: 遼西廣寧諸衛, zhou: 遼東都司, seat: 廣寧衛, anchors: [義州衛], frontier: true}
+  - {id: ming1582.jinzhou-corridor, name: 錦州與松山, zhou: 遼東都司, seat: 錦州衛, anchors: [松山堡, 大凌河], frontier: true}
+  - {id: ming1582.ningyuan-corridor, name: 寧遠與前屯, zhou: 遼東都司, seat: 寧遠衛, anchors: [前屯衛, 中前所], frontier: true}
+  - {id: ming1582.liaoyang, name: 遼陽諸衛, zhou: 遼東都司, seat: 遼陽, anchors: [瀋陽衛, 海州衛, 蓋州衛], frontier: true}
+  - {id: ming1582.liaonan, name: 遼南諸衛, zhou: 遼東都司, seat: 金州衛, anchors: [復州衛, 旅順口], frontier: true}
+  - {id: ming1582.liaodong-east, name: 遼東東部, zhou: 遼東都司, seat: 定遼右衛, anchors: [鎮江堡, 寬奠], frontier: true}
+  - {id: ming1582.xuanfu, name: 宣府鎮, zhou: 明北邊, seat: 宣府鎮, anchors: [獨石口, 懷來衛, 萬全衛], frontier: true}
+  - {id: ming1582.jizhen, name: 薊鎮, zhou: 明北邊, seat: 三屯營, anchors: [山海關, 喜峰口, 古北口], frontier: true}
+  - {id: ming1582.datong-zhen, name: 大同鎮, zhou: 明北邊, seat: 大同外邊, anchors: [陽和衛, 平虜衛], frontier: true}
+  - {id: ming1582.taiyuan-zhen, name: 山西鎮, zhou: 明北邊, seat: 偏頭關, anchors: [寧武關, 雁門關], frontier: true}
+  - {id: ming1582.yansui, name: 延綏鎮, zhou: 明北邊, seat: 榆林衛, anchors: [靖邊營, 定邊營], frontier: true}
+  - {id: ming1582.ningxia, name: 寧夏鎮, zhou: 明北邊, seat: 寧夏城, anchors: [靈州衛, 中衛], frontier: true}
+  - {id: ming1582.gansu, name: 甘肅鎮, zhou: 明北邊, seat: 甘州衛, anchors: [涼州衛, 永昌衛, 肅州衛, 山丹衛], frontier: true}
+  - {id: ming1582.guyuan, name: 固原鎮, zhou: 明北邊, seat: 固原邊堡, anchors: [清水營], frontier: true}
+  - {id: ming1582.kaiping, name: 開平衛, zhou: 明北邊, seat: 開平城, anchors: [灤河上游], frontier: true}
+  - {id: ming1582.daning, name: 大寧衛, zhou: 明北邊, seat: 大寧城, anchors: [富峪衛], frontier: true}
+  - {id: ming1582.yingchang, name: 應昌, zhou: 蒙古草原, seat: 應昌城, anchors: [達里諾爾西], frontier: true}
+  - {id: ming1582.ordos, name: 河套西部, zhou: 蒙古草原, seat: 鄂爾多斯西, anchors: [河套北沿], frontier: true}
+  - {id: ming1582.ordos-east, name: 河套東部, zhou: 蒙古草原, seat: 鄂爾多斯東, anchors: [東勝衛故地], frontier: true}
+  - {id: ming1582.tumed, name: 土默川, zhou: 蒙古草原, seat: 歸化城, anchors: [豐州灘], frontier: true}
+  - {id: ming1582.chahar, name: 察哈爾活動地, zhou: 蒙古草原, seat: 西拉木倫, anchors: [察地西緣], frontier: true}
+  - {id: ming1582.khalkha, name: 漠北東部, zhou: 蒙古草原, seat: 克魯倫中游, anchors: [呼倫西草原], frontier: true}
+  - {id: ming1582.oirat, name: 漠西草原, zhou: 蒙古草原, seat: 科布多, anchors: [阿爾泰南麓], frontier: true}
+  - {id: ming1582.karakorum, name: 和林近地, zhou: 蒙古草原, seat: 和林, anchors: [鄂爾渾河], frontier: true}
+  - {id: ming1582.naha, name: 納哈出故地, zhou: 女真諸部, seat: 金山, anchors: [開原衛], frontier: true}
+  - {id: ming1582.jianzhou, name: 建州, zhou: 女真諸部, seat: 赫圖阿拉, anchors: [桓仁], frontier: true}
+  - {id: ming1582.haixi, name: 海西女真, zhou: 女真諸部, seat: 扈倫, anchors: [葉赫, 哈達], frontier: true}
+  - {id: ming1582.udige, name: 東海女真, zhou: 女真諸部, seat: 綏芬河, anchors: [東海北], frontier: true}
+  - {id: ming1582.ningguta, name: 寧古塔, zhou: 女真諸部, seat: 寧古塔, anchors: [牡丹江中游], frontier: true}
+  - {id: ming1582.nurgan, name: 奴兒干, zhou: 女真諸部, seat: 特林, anchors: [黑龍江下游], frontier: true}
+  - {id: ming1582.hami, name: 哈密衛, zhou: 河西關外, seat: 哈密, anchors: [哈密東的綠洲], frontier: true}
+  - {id: ming1582.shazhou, name: 沙州、赤斤與罕東諸衛, zhou: 河西關外, seat: 沙州, anchors: [赤斤蒙古, 苦峪, 罕東西], frontier: true}
+  - {id: ming1582.handong, name: 安定、阿端、曲先, zhou: 河西關外, seat: 柴達木西北, anchors: [曲先, 安定草地], frontier: true}
+  - {id: ming1582.turfan, name: 吐魯番, zhou: 河西關外, seat: 吐魯番, anchors: [交河, 叉力失], frontier: true}
+  - {id: ming1582.beshbalik, name: 天山北麓, zhou: 河西關外, seat: 別失八里, anchors: [烏魯木齊], frontier: true}
+  - {id: ming1582.yarqand, name: 塔里木西部, zhou: 河西關外, seat: 葉爾羌, anchors: [疏勒, 于闐, 阿克蘇], frontier: true}
+  - {id: ming1582.xining, name: 西寧衛, zhou: 藏地與青海, seat: 西寧, anchors: [碾伯東], frontier: true}
+  - {id: ming1582.kokonor, name: 青海湖與河湟, zhou: 藏地與青海, seat: 青海湖東, anchors: [河湟上游], frontier: true}
+  - {id: ming1582.utsang, name: 烏思藏, zhou: 藏地與青海, seat: 拉薩, anchors: [日喀則, 澤當], frontier: true}
+  - {id: ming1582.dokham, name: 朵甘, zhou: 藏地與青海, seat: 昌都, anchors: [一道河谷, 理塘], frontier: true}
+  - {id: ming1582.korea-n, name: 平安、咸鏡, zhou: 朝鮮, seat: 平壤, anchors: [義州, 咸興, 咸鏡中段, 惠山], frontier: true}
+  - {id: ming1582.korea-c, name: 京畿、黃海、江原, zhou: 朝鮮, seat: 漢城, anchors: [開京, 海州東, 原州, 江陵府], frontier: true}
+  - {id: ming1582.korea-s, name: 忠清、全羅、慶尚, zhou: 朝鮮, seat: 全州, anchors: [公州, 慶州, 釜山, 晉州, 順天], frontier: true}
+  - {id: ming1582.jiaozhou, name: 東都與紅河三角洲, zhou: 安南, seat: 東都, anchors: [北江, 建昌, 新安], frontier: true}
+  - {id: ming1582.jiaozhou-w, name: 宣化與歸化, zhou: 安南, seat: 宣化, anchors: [歸化, 嘉興], frontier: true}
+  - {id: ming1582.thanhhoa, name: 清化, zhou: 安南, seat: 清化, anchors: [藍山], frontier: true}
+  - {id: ming1582.nghean, name: 乂安與順化, zhou: 安南, seat: 乂安, anchors: [順化], frontier: true}
+  - {id: ming1582.vijaya, name: 毘闍耶, zhou: 占城, seat: 毘闍耶, anchors: [因陀羅補羅], frontier: true}
+  - {id: ming1582.panduranga, name: 賓童龍, zhou: 占城, seat: 賓童龍, anchors: [古笪羅], frontier: true}
+  - {id: ming1582.taiwan-sw, name: 大員與西南沿海, zhou: 臺灣, seat: 大員, anchors: [赤崁, 諸羅山], frontier: true}
+  - {id: ming1582.taiwan-s, name: 臺灣南部, zhou: 臺灣, seat: 打狗, anchors: [鳳山南, 海岸溪口], frontier: true}
+  - {id: ming1582.taiwan-n, name: 雞籠與淡水, zhou: 臺灣, seat: 雞籠, anchors: [淡水, 大臺北平原], frontier: true}
+  - {id: ming1582.taiwan-central, name: 臺灣中部, zhou: 臺灣, seat: 大肚社, anchors: [彰化平原], frontier: true}
+  - {id: ming1582.taiwan-east, name: 臺灣東部, zhou: 臺灣, seat: 洄瀾, anchors: [大南溪口], frontier: true}
+  - {id: ming1582.luchuan, name: 麓川, zhou: 滇南邊地, seat: 允姐, anchors: [勐卯], frontier: true}
+  - {id: ming1582.xishuangbanna, name: 車里, zhou: 滇南邊地, seat: 車里, anchors: [景洪南], frontier: true}
+  - {id: ming1582.mu-bang, name: 木邦, zhou: 滇南邊地, seat: 木邦, anchors: [孟艮], frontier: true}
