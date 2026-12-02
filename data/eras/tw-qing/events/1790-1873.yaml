@@ -1,0 +1,396 @@
+events:
+  - id: tw.1790-green-line-tun
+    type: "politics"
+    title: "番界調整與屯地"
+    start: "1790-12"
+    place: "tw.tuniu"
+    importance: 2
+    kid: "清廷把部分界外土地分給協助官府守備的原住民族村社。後來研究者用綠線稱呼這次調整的界線。"
+    detail: "乾隆五十五年十一月議准歸屯劃界，西曆十二月前後。原綠線圖未見，依奏摺復原。分屯地不等於所有沿山地都由官府管理。"
+    sources: ["《清高宗實錄選輯》","柯志明〈乾隆臺灣沿邊官民關係與邊界政策的演變〉及其引用清代奏摺"]
+    status: draft
+
+  - id: tw.1796-wusha-yilan
+    type: "migration"
+    title: "吳沙等人入墾蘭陽"
+    start: "~1796-10"
+    place: "tw.toucheng"
+    importance: 2
+    kid: "吳沙等人從頭城方向進入蘭陽平原，組織移民開墾。這片平原上已有噶瑪蘭族的村落，雙方因土地而有紛爭。"
+    detail: "嘉慶元年秋稟墾；取十月排位。後出的開蘭敘事常把進入蘭陽說成開創無人之地，方志已有社名可對讀。"
+    routes:
+      - {polity: "cn.qing", kind: "migration", start: "~1796-10", end: "~1796-10", label: "入墾蘭陽", path: ["tw.aodi",[121.941,25.023],[121.892,24.971],[121.85,24.888],"tw.toucheng"]}
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》"]
+    status: draft
+
+  - id: tw.1804-western-peoples-yilan
+    type: "migration"
+    title: "西部原住民族移住蘭陽"
+    start: "~1804-10"
+    end: "~1810-07"
+    place: "tw.sanxing"
+    importance: 2
+    kid: "來自西部的一些原住民族村社也搬到蘭陽平原，在新的地方耕作，和噶瑪蘭族及其他移民來往。"
+    detail: "《東槎紀略》與《噶瑪蘭廳志》記嘉慶九年至十五年間的移住，取起始年秋季作順序定位。"
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》","潘繼道〈十九世紀後半期花蓮地區的加禮宛人〉及其引用《臺灣海防並開山日記》"]
+    status: draft
+
+  - id: tw.1806-bali-inspector
+    type: "politics"
+    title: "八里坌設巡檢"
+    start: "~1806-07"
+    place: "tw.bali"
+    importance: 3
+    kid: "淡水河口的八里坌有船隻和貨物往來。清廷派巡檢到這裡，辦理查驗與治安。"
+    detail: "《淡水廳志》記嘉慶年間巡檢移駐、增駐與港務，取嘉慶十一年年中作港防常設的保守定位。官署後來移駐滬尾。"
+    sources: ["陳培桂《淡水廳志》"]
+    status: draft
+
+  - id: tw.1810-yilan-proposal
+    type: "politics"
+    title: "楊廷理調查噶瑪蘭"
+    start: "~1810-07"
+    place: "tw.yilan"
+    importance: 2
+    kid: "蘭陽平原已有許多村莊。清廷派楊廷理去調查，準備派官辦理土地、稅收和治安。"
+    detail: "嘉慶十五年方維甸奏請，十六年農曆十月核准，十七年設官。奏請年取年中。"
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》","《清仁宗實錄》方維甸奏噶瑪蘭設治相關條"]
+    status: draft
+
+  - id: tw.1812-yilan-subprefecture
+    type: "founding"
+    title: "噶瑪蘭正式設廳"
+    start: "1812-09"
+    place: "tw.yilan"
+    importance: 1
+    kid: "清廷正式在蘭陽平原設噶瑪蘭廳，廳治在今天的宜蘭市。山邊和海岸各處仍有不同的治理情形。"
+    detail: "嘉慶十七年八月設官，西曆約九月至十月，取起月。此時北、南平原已有可辨聚落。"
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》","《清仁宗實錄》方維甸奏噶瑪蘭設治相關條"]
+    status: draft
+
+  - id: tw.1823-puli-migrations
+    type: "migration"
+    title: "西部原住民族遷往埔里"
+    start: "~1823-07"
+    end: "~1825-07"
+    place: "tw.puli"
+    importance: 2
+    kid: "西部平原的一些原住民族村社搬到埔里盆地，分別建立村落，也訂下互相合作的約定。"
+    detail: "道光三年起有一波明確可考的移住；取 1823 年年中代表起點，延續多年。各村社並非同年出發。"
+    routes:
+      - {polity: "cn.qing", kind: "migration", start: "~1823-07", end: "~1825-07", label: "西部遷埔里", path: ["cn.changhua-qing",[120.684,23.977],[120.796,23.979],[120.883,23.998],"tw.puli"]}
+    sources: ["烏牛欄「公議同立合約字」、文化部烏牛欄遺址與地方研究","陳培桂《淡水廳志》"]
+    status: draft
+
+  - id: tw.1826-zhangzhou-quanzhou-conflict
+    type: "battle"
+    title: "北部庄頭發生分類械鬥"
+    start: "~1826-07"
+    place: "tw.dadaocheng"
+    importance: 2
+    kid: "北部有些庄頭因土地、用水和地方利益聚眾械鬥。人們按村莊和祖籍拉人合作，官府派員查辦。"
+    detail: "道光六年淡水廳多地分類械鬥，取該年年中。點位指臺北盆地觀察點，並非全案起火處。"
+    sources: ["陳培桂《淡水廳志》","《淡新檔案》分類械鬥及地方糾紛文書"]
+    status: draft
+
+  - id: tw.1832-zhang-bing
+    type: "battle"
+    title: "張丙、許成事件"
+    start: "~1832-12"
+    place: "cn.chiayi-qing"
+    importance: 2
+    kid: "嘉義附近的張丙、許成等人起兵，官府調兵應對。民間各村莊的處境不同，有人加入，也有人協助守城。"
+    detail: "道光十二年農曆十月前後爆發，約西曆十一月至十二月，取十二月為主要交戰期。"
+    sources: ["《清宣宗實錄選輯》張丙案奏報"]
+    status: draft
+
+  - id: tw.1837-suao-guard
+    type: "politics"
+    title: "清軍在蘇澳港駐守"
+    start: "~1837-07"
+    place: "tw.suao"
+    importance: 3
+    kid: "蘇澳有通往外海的港灣，官府派兵查守。附近其他山谷的部落仍自己管理日常生活。"
+    detail: "道光十七年《噶瑪蘭廳志》前身《噶瑪蘭志略》所記蘇澳港防作截面，年中排位。"
+    sources: ["姚瑩《東槎紀略》、柯培元《噶瑪蘭志略》、陳淑均《噶瑪蘭廳志》"]
+    status: draft
+
+  - id: tw.1840-kavalan-hualien
+    type: "migration"
+    title: "噶瑪蘭族人移居花蓮"
+    start: "~1840-07"
+    end: "~1840-08"
+    place: "tw.jiali"
+    importance: 2
+    kid: "一些噶瑪蘭族人因原鄉土地越來越難保有，從蘭陽平原乘船往南，在花蓮平原建立新的村社。"
+    detail: "道光年間分批移住。研究所取起點從十九世紀初到 1840 年代不等；以約 1840 年定位花蓮加禮宛社群形成。"
+    routes:
+      - {polity: "cn.qing", kind: "migration", start: "~1840-07", end: "~1840-08", label: "乘船往花蓮", path: ["tw.suao",[121.886,24.463],[121.772,24.182],"tw.jiali"]}
+    sources: ["潘繼道〈十九世紀後半期花蓮地區的加禮宛人〉及其引用《臺灣海防並開山日記》","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1841-opium-war-keelung
+    type: "battle"
+    title: "鴉片戰爭波及雞籠"
+    start: "~1841-10"
+    place: "cn.keelung-port-roc"
+    importance: 2
+    kid: "清朝和英國打仗時，英國船隻來到雞籠附近，有船遇難。官府把部分船員拘捕，事情後來引起交涉。"
+    detail: "道光二十一年八至九月間，包含英船 Nerbudda 雞籠附近擱淺及官方回報。清、英記錄對交火和原因的敘述不同。"
+    sources: ["《籌辦夷務始末·道光朝》與英國國會《Correspondence Relative to the Executions at Formosa》"]
+    status: draft
+
+  - id: tw.1842-opium-war-captives
+    type: "death"
+    title: "清方處決被拘留的英船船員"
+    start: "~1842-08"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    kid: "另一艘英國船在臺灣附近出事後，也有船員被扣留。戰爭快結束時，清方處決了多名被拘留的人，英方提出抗議。"
+    detail: "道光二十二年七月初，西曆八月，涉及 Nerbudda 與 Ann 的被俘船員。清廷其後調查臺灣官員的呈報。"
+    sources: ["《籌辦夷務始末·道光朝》與英國國會《Correspondence Relative to the Executions at Formosa》"]
+    status: draft
+
+  - id: tw.1850-ludao-settlement
+    type: "migration"
+    title: "火燒島形成漁村"
+    start: "~1850-07"
+    place: "tw.ludao"
+    importance: 3
+    kid: "來自東港和小琉球的一些居民搬到火燒島。人們在島上種植作物，也出海捕魚，逐漸形成固定聚落。"
+    detail: "道光年間有來自西南沿岸的移居，以 1850 年年中作該時期末的排位；1897 年禮密臣航海紀錄可回證島上漁村。島名火燒是否源於大火有不同傳說。"
+    sources: ["禮密臣《重返臺灣》1897-03-12 火燒島紀錄及國家文化記憶庫聚落考證","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1853-lin-gong
+    type: "battle"
+    title: "林恭事件"
+    start: "~1853-07"
+    place: "tw.fengshan"
+    importance: 2
+    kid: "南部林恭等人起兵，攻入鳳山縣城。官兵後來收回縣城，並追查參與的人。"
+    detail: "咸豐三年春夏的事件，折入西曆年中作排位，未為短暫進出另改格色。"
+    sources: ["《清文宗實錄》林恭案奏報"]
+    status: draft
+
+  - id: tw.1853-mengjia-conflict
+    type: "battle"
+    title: "艋舺的頂下郊拚"
+    start: "~1853-09"
+    place: "tw.mengjia"
+    importance: 2
+    kid: "艋舺的不同商戶和居民因街市利益與地方勢力爆發械鬥。部分居民搬到大稻埕，新的商街逐漸形成。"
+    detail: "咸豐三年頂下郊拚，取秋季近似，並非大稻埕一夕形成。頂郊與下郊是當地商業群體的稱呼。"
+    sources: ["陳培桂《淡水廳志》","《淡新檔案》分類械鬥及地方糾紛文書"]
+    status: draft
+
+  - id: tw.1858-tianjin
+    type: "alliance"
+    title: "天津條約與臺灣開港"
+    start: "1858-06"
+    place: "cn.tamsui-qing"
+    importance: 1
+    kid: "清廷和外國簽訂天津條約，答應增加通商口岸。臺灣的港口後來陸續有外國商船、海關和領事。"
+    detail: "咸豐八年五月，英清天津條約六月二十六日簽，明列臺灣、淡水等口；打狗、雞籠後作附屬口。"
+    sources: ["《中英天津條約》及《中英北京條約》"]
+    status: draft
+
+  - id: tw.1860-beijing-ratification
+    type: "alliance"
+    title: "換約後逐步開港"
+    start: "1860-10"
+    place: "cn.baodao-tainan-qing"
+    importance: 2
+    kid: "條約換過批准文件後，臺灣開港逐步實行。船商可以在指定港口報關交易。"
+    detail: "咸豐十年九月換約，西曆十月。換約、外商先行停泊及海關正式開辦日期分開處理。"
+    sources: ["《中英天津條約》及《中英北京條約》"]
+    status: draft
+
+  - id: tw.1862-dai-uprising
+    type: "battle"
+    title: "戴潮春事件"
+    start: "1862-04"
+    end: "1864-04"
+    place: "cn.changhua-qing"
+    importance: 1
+    kid: "彰化一帶官府查辦地方會黨，引發武力衝突。戴潮春等人攻下縣城，各地村莊有人參戰，也有人守自己的庄。"
+    detail: "同治元年三月十七日衝突、十九日彰化陷落，西曆四月十五至十七日。事件餘波見 1864 年條目。"
+    sides:
+      - {polity: "tw.dai-chaochun", leaders: ["戴潮春"]}
+      - {polity: "cn.qing"}
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》"]
+    status: draft
+
+  - id: tw.1862-dai-dajia
+    type: "siege"
+    title: "大甲圍城與解圍"
+    start: "1862-06"
+    place: "tw.dajia"
+    importance: 2
+    kid: "戴潮春一方包圍大甲，守城的人等到鄰庄和竹塹援軍，才解開這次包圍。"
+    detail: "同治元年五月解圍，西曆約六月至七月。這是前一階段圍城，冬季還有戰事。"
+    sides:
+      - {polity: "tw.dai-chaochun"}
+      - {polity: "cn.qing", leaders: ["張世英"]}
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","國立故宮博物院〈故宮館藏羅冠英家族文物〉所引林豪、吳德功"]
+    status: draft
+
+  - id: tw.1862-tamsui-customs
+    type: "politics"
+    title: "淡水海關開始辦理關務"
+    start: "1862-07-18"
+    place: "cn.tamsui-qing"
+    importance: 2
+    kid: "淡水開始由海關記錄進出的船和貨物。從臺北盆地來的貨物可沿淡水河運到這裡。"
+    detail: "同治元年六月前後滬尾海關開辦，西曆七月。條約指定開港與海關開辦分開。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期","《中英天津條約》及《中英北京條約》"]
+    status: draft
+
+  - id: tw.1862-huludun-recaptured
+    type: "battle"
+    title: "官軍和鄉勇收回葫蘆墩"
+    start: "~1862-10"
+    place: "tw.fengyuan"
+    importance: 3
+    kid: "羅冠英等協助官兵奪回葫蘆墩附近的村莊和駐防據點，守住通往北部的一段路。"
+    detail: "同治元年閏八月，跨西曆九月底至十月。葫蘆墩汛與同名庄在史冊中宜分辨。"
+    sides:
+      - {polity: "cn.qing", leaders: ["羅冠英"]}
+      - {polity: "tw.dai-chaochun"}
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","國立故宮博物院〈故宮館藏羅冠英家族文物〉所引林豪、吳德功"]
+    status: draft
+
+  - id: tw.1863-keelung-customs
+    type: "politics"
+    title: "雞籠成為附屬通商口"
+    start: "1863-01"
+    place: "cn.keelung-port-roc"
+    importance: 3
+    kid: "雞籠成為淡水的附屬通商口，貨船可以報關。附近的煤礦也讓港口成為補給船隻的地方。"
+    detail: "同治元年年底至二年初，西曆 1863 年前後，淡水海關報告有雞籠貿易分項。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期"]
+    status: draft
+
+  - id: tw.1863-dai-changhua-retaken
+    type: "battle"
+    title: "清軍收回彰化"
+    start: "1863-12"
+    place: "cn.changhua-qing"
+    importance: 2
+    kid: "清軍和地方鄉勇收回彰化縣城，戴潮春的隊伍失去原來的主要據點。"
+    detail: "同治二年十一月初（西曆十二月）丁曰健等取彰化；仍有四塊厝、小埔心等戰鬥。"
+    sides:
+      - {polity: "cn.qing", leaders: ["丁曰健","林文察"]}
+      - {polity: "tw.dai-chaochun"}
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》"]
+    status: draft
+
+  - id: tw.1863-dai-captured
+    type: "surrender"
+    title: "戴潮春在斗六被捕"
+    start: "~1863-12"
+    place: "tw.douliu"
+    importance: 2
+    kid: "失去彰化後，戴潮春在斗六一帶被捕。各地助戰者並沒有同時停手，幾處戰事延續到隔年。"
+    detail: "同治二年十一月間的俘獲、送審與處決，在文獻有分期。同治三年仍有其他隊伍戰鬥；以西曆十二月示主要崩解階段。"
+    sides:
+      - {polity: "cn.qing"}
+      - {polity: "tw.dai-chaochun", leaders: ["戴潮春"]}
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》"]
+    status: draft
+
+  - id: tw.1864-dai-last-resistance
+    type: "battle"
+    title: "小埔心戰事"
+    start: "~1864-04"
+    place: "tw.puxin"
+    importance: 3
+    kid: "即使彰化已被收回，小埔心附近仍有戰事。官兵和鄉勇進攻陳弄的隊伍，戰事才逐漸平息。"
+    detail: "同治三年三月，跨西曆四月至五月。取農曆月起始所在的西曆月。"
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","國立故宮博物院〈故宮館藏羅冠英家族文物〉所引林豪、吳德功"]
+    status: draft
+
+  - id: tw.1864-takao-customs
+    type: "politics"
+    title: "打狗開辦海關業務"
+    start: "1864-05"
+    place: "tw.takao"
+    importance: 2
+    kid: "打狗的海關開始辦理報關，糖等貨物從港口裝船運出。外國商人也在港邊設立商行。"
+    detail: "同治三年，打狗洋關通行開辦日為西曆五月五日。關務與領事館為不同機構。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期"]
+    status: draft
+
+  - id: tw.1865-anping-customs
+    type: "politics"
+    title: "安平開辦海關業務"
+    start: "~1865-07"
+    place: "cn.anping-qing"
+    importance: 2
+    kid: "臺南的貨物可以在安平報關。安平港水不深，大船常在外海等小船把貨載過來。"
+    detail: "同治年間安平開始辦理外籍海關業務。安平、打狗的正口與附屬口、關員辦公及正式設關各書用年不同，取 1865 年年中作早期已見時點。"
+    sources: ["清代中國海關《Returns of Trade at the Treaty Ports in China》淡水、臺灣關各期"]
+    status: draft
+
+  - id: tw.1867-rover
+    type: "death"
+    title: "羅妹號船難"
+    start: "1867-03"
+    place: "tw.qixingyan"
+    importance: 2
+    kid: "美國商船羅妹號在臺灣南方觸礁，部分船員登上岸。船員與當地部落發生衝突，多人遇害。"
+    detail: "同治六年二月初，西曆三月十二日遇難。美方倖存者及領事報告與後來部落採錄各有觀點。"
+    sides:
+      - {polity: "cn.us"}
+    sources: ["美國國務院《Foreign Relations of the United States》1867、1868 年卷羅妹號往返公文"]
+    status: draft
+
+  - id: tw.1867-rover-expedition
+    type: "battle"
+    title: "美軍登岸後撤離"
+    start: "1867-06"
+    place: "tw.lonkiao"
+    importance: 2
+    kid: "美國軍艦派人到恆春半島登岸，與當地部落交戰，後來退回船上。這次行動沒有讓美軍留下駐守。"
+    detail: "西曆六月十三日；美方軍報詳載。地點取瑯嶠區域代表點，未作整格占領。"
+    sides:
+      - {polity: "cn.us", leaders: ["貝爾"]}
+    routes:
+      - {polity: "cn.us", kind: "naval", start: "1867-06", end: "1867-06", label: "美艦到南端", path: ["tw.takao",[120.29,22.25],[120.54,21.98],[120.69,21.92]]}
+    sources: ["美國國務院《Foreign Relations of the United States》1867、1868 年卷羅妹號往返公文","原民會《牡丹社事件》歷史踏查及口述採錄"]
+    status: draft
+
+  - id: tw.1867-south-cape-understanding
+    type: "alliance"
+    title: "南岬的口頭協議"
+    start: "1867-10"
+    place: "tw.lonkiao"
+    importance: 2
+    kid: "美國領事李仙得到恆春半島和卓杞篤商談，希望日後遇到船難的人能得到協助。"
+    detail: "西曆十月李仙得與卓杞篤等協商，為口頭承諾；1869 年再協商。通稱南岬之盟，雙方理解與適用範圍應尊重史料限制。"
+    sides:
+      - {polity: "cn.us", leaders: ["李仙得"]}
+    sources: ["美國國務院《Foreign Relations of the United States》1867、1868 年卷羅妹號往返公文","原民會《牡丹社事件》歷史踏查及口述採錄"]
+    status: draft
+
+  - id: tw.1869-dehua-rent
+    type: "politics"
+    title: "德化社租收刻成石碑"
+    start: "1869-10"
+    place: "tw.dajia"
+    importance: 3
+    kid: "官府下令規範德化社的租收，還把內容刻在石碑上。這塊碑留下大甲西社後來如何與官府往來的記錄。"
+    detail: "同治八年九月，西曆十月前後，由淡水同知富樂賀頒諭。"
+    sources: ["國史館臺灣文獻館藏〈大甲德化社徵租碑記〉拓本"]
+    status: draft
+
+  - id: tw.1871-ryukyu-shipwreck
+    type: "death"
+    title: "琉球漂流者在臺灣南部遇害"
+    start: "1871-12"
+    place: "tw.bayao"
+    importance: 2
+    kid: "琉球船在臺灣南部遇難。許多漂流者在上岸後的衝突中遇害，生還的人得到居民和官府協助，後來回到琉球。"
+    detail: "西曆十二月初（同治十年十月下旬）。漂流、接觸、遇害與轉送各有日期；日方與部落傳述對衝突過程著眼不同。"
+    sources: ["原民會《牡丹社事件》歷史踏查及口述採錄","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft

@@ -1,0 +1,642 @@
+events:
+  - id: tw.1874-mudan-expedition
+    type: "battle"
+    title: "牡丹社事件"
+    start: "1874-05"
+    end: "1874-12"
+    place: "tw.sheliao"
+    importance: 1
+    kid: "日本以琉球船民遇害為由派兵到臺灣，在恆春半島設營，與牡丹社、高士佛社等排灣族部落交戰。"
+    detail: "同治十三年四月，西曆五月，日軍於射寮、龜山一帶駐紮。版圖取半島西側營地與沿海交通所及。"
+    sides:
+      - {polity: "cn.japan", leaders: ["西鄉從道"]}
+    routes:
+      - {polity: "cn.japan", kind: "naval", start: "1874-05", end: "1874-05", label: "從外海登岸", path: [[120.5,21.92],[120.66,22.01],"tw.sheliao"]}
+    sources: ["原民會《牡丹社事件》歷史踏查及口述採錄","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1874-shimen
+    type: "battle"
+    title: "石門交戰"
+    start: "1874-05-22"
+    place: "tw.shimen"
+    importance: 2
+    kid: "牡丹社和高士佛社的人在石門抵抗日軍。戰鬥造成雙方傷亡，日軍後來繼續往山區村社推進。"
+    detail: "同治十三年四月，主要石門交戰為西曆五月二十二日。短暫進入牡丹淺山不代表接管整格。"
+    sides:
+      - {polity: "cn.japan", leaders: ["佐久間左馬太"]}
+    routes:
+      - {polity: "cn.japan", kind: "march", start: "1874-05-22", end: "1874-05-22", label: "前往石門", path: ["tw.sheliao",[120.714,22.071],[120.742,22.091],"tw.shimen"]}
+    sources: ["原民會《牡丹社事件》歷史踏查及口述採錄","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1874-shen-arrival
+    type: "politics"
+    title: "沈葆楨到臺灣"
+    start: "1874-06"
+    place: "cn.anping-qing"
+    importance: 1
+    kid: "為處理日軍出兵的危機，清廷派沈葆楨到臺灣。他安排海防，後來也推動在山區和東部修路、設官。"
+    detail: "同治十三年四月末至五月初，沈葆楨抵臺為西曆六月。開山與設官分多年展開。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1874-beinan-camp
+    type: "politics"
+    title: "清軍在卑南增派駐防"
+    start: "1874-07"
+    place: "tw.beinan"
+    importance: 2
+    kid: "清廷派兵到卑南一帶駐守，設立處理招墾和軍務的據點。卑南族村社仍在原地生活。"
+    detail: "同治十三年六月前後，清軍增派後山兵力。卑南廳到隔年才議設，此處取軍政據點形成月份。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1874-beijing-japan
+    type: "alliance"
+    title: "清日簽訂北京專條"
+    start: "1874-10-30"
+    place: "tw.sheliao"
+    importance: 2
+    kid: "清廷和日本在北京達成協議，約定給付款項和撤軍。半島上的部落仍繼續生活在原來的地方。"
+    detail: "同治十三年九月二十二日；各版本採西曆十月三十日簽訂、翌日前後辦理換約。款項含撫卹及日方修築費，條文對日後琉球處境另有影響。"
+    sides:
+      - {polity: "cn.qing", leaders: ["奕訢"]}
+      - {polity: "cn.japan", leaders: ["大久保利通"]}
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1874-japan-withdraws
+    type: "politics"
+    title: "日軍撤離恆春半島"
+    start: "1874-12"
+    place: "tw.sheliao"
+    importance: 2
+    kid: "日本軍隊撤出恆春半島。清廷後來在附近設縣、築城，駐軍才逐步變成常設。"
+    detail: "同治十三年十月末至十一月，西曆十二月。恆春格在日軍撤離至清方設治間暫回 null。"
+    sides:
+      - {polity: "cn.japan", leaders: ["西鄉從道"]}
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1875-hengchun-county
+    type: "founding"
+    title: "恆春設縣"
+    start: "~1875-04"
+    place: "tw.hengchun"
+    importance: 2
+    kid: "清廷在瑯嶠設恆春縣，新縣治選在猴洞。城、官署和道路後來逐步修好。"
+    detail: "光緒元年二月到三月奏辦，取西曆四月為設治階段；建城於同年十月動工，1879 年完工。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","屠繼善《恆春縣志》"]
+    status: draft
+
+  - id: tw.1875-beinan-subprefecture
+    type: "founding"
+    title: "卑南設廳"
+    start: "~1875-05"
+    place: "tw.beinan"
+    importance: 2
+    kid: "清廷在卑南設廳，官員負責軍務與拓墾的事。在更北的縱谷和海岸，管理仍集中在少數據點。"
+    detail: "光緒元年春，沈葆楨奏設卑南廳。採西曆五月作設廳月格，卑南不是所有後山村社的實控代表。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1875-three-mountain-roads
+    type: "politics"
+    title: "中央山脈開路"
+    start: "1875-06"
+    place: "tw.batongguan"
+    importance: 2
+    kid: "清軍從西部、東部開闢幾條山路，想讓人員和物資往來山脈兩側。沿途部落因道路和駐兵受到影響。"
+    detail: "同治十三年至光緒元年分段開闢北、中、南路。取西曆 1875 年六月標示主要工程，路徑由古道調查重建。"
+    routes:
+      - {polity: "cn.qing", kind: "march", start: "1875-06", end: "1875-06", label: "八通關古道", path: ["tw.zhushan","tw.shuili-nantou",[120.93,23.594],"tw.batongguan",[121.163,23.412],"tw.yuli"]}
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","羅大春《臺灣海防並開山日記》及文化部古道踏查資料"]
+    status: draft
+
+  - id: tw.1875-taipei-prefecture
+    type: "founding"
+    title: "北部增設臺北府"
+    start: "~1875-12"
+    place: "cn.taipei-qing"
+    importance: 1
+    kid: "北部人口和商業發展後，清廷決定增設臺北府。淡水縣、新竹縣、宜蘭縣由臺北府管理。"
+    detail: "光緒元年奏議設臺北府，設置與正式分府辦事橫跨 1875、1876 年；依年末奏辦時點排位。基隆廳的設官和析地另見後續。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1875-taipei-county-reorganization
+    type: "politics"
+    title: "淡水、新竹與宜蘭設縣"
+    start: "~1875-12"
+    place: "tw.hsinchu"
+    importance: 2
+    kid: "原本的淡水廳分成新的淡水縣和新竹縣，噶瑪蘭廳改稱宜蘭縣。各地的官署也逐步調整。"
+    detail: "光緒元年議定，取西曆年底，建署及首任到任多在此後。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","高拱乾等《臺灣府志》及其清代續修各本"]
+    status: draft
+
+  - id: tw.1875-shitou-incident
+    type: "battle"
+    title: "獅頭社事件"
+    start: "1875-12"
+    place: "tw.fangliao"
+    importance: 2
+    kid: "清軍在屏東南部要開路、駐兵，獅頭社等排灣族部落抵抗。雙方交戰後，軍營仍集中在山邊少數地方。"
+    detail: "光緒元年十一月左右，主要交戰在西曆十二月。據點用事件呈現，屏東淺山與枋山大格不因一役著色。"
+    sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","屠繼善《恆春縣志》"]
+    status: draft
+
+  - id: tw.1876-east-recruitment
+    type: "politics"
+    title: "清廷在東部設招墾據點"
+    start: "~1876-07"
+    place: "tw.yuli"
+    importance: 2
+    kid: "清廷在花東設立招墾據點，招人前往耕種，也安排兵力。各據點相隔很遠，中間仍有許多部落自己管理。"
+    detail: "光緒二年前後設卑南、璞石閣、奇萊招墾機構，以年中定位。撤局後部分事務由防營兼辦。"
+    sources: ["胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》","羅大春《臺灣海防並開山日記》及文化部古道踏查資料"]
+    status: draft
+
+  - id: tw.1876-keelung-subprefecture
+    type: "founding"
+    title: "基隆港增設通判"
+    start: "~1876-07"
+    place: "cn.keelung-port-roc"
+    importance: 2
+    kid: "臺北府在基隆安排通判管理港口一帶。後來官府還另外訂定這個廳管哪些村鎮。"
+    detail: "光緒元年議設臺北府，光緒二年置臺北分府通判，取年中。四堡正式析隸至光緒十四年。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","《基隆廳志》與清代〈基隆廳、淡水縣輿圖〉"]
+    status: draft
+
+  - id: tw.1877-cepo-battle
+    type: "battle"
+    title: "Cepo’ 戰役（大港口事件）"
+    start: "~1877-07"
+    end: "~1878-07"
+    place: "tw.cepo"
+    importance: 2
+    kid: "清軍在秀姑巒溪口附近強化駐防，阿美族部分村社為保護生活空間而抵抗。交戰延續到隔年。"
+    detail: "光緒三年至四年大港口事件，阿美族社群稱 Cepo’ 戰役。取首年年中排位；主要事件的日期、在場者和起因在官書與部落口述各有記述。"
+    sources: ["阿美族部落口述踏查《大港口事件（1877–1878）》及《臺灣海防並開山日記》相關材料","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1878-takubuwan
+    type: "battle"
+    title: "達固湖灣事件（加禮宛事件）"
+    start: "1878-10"
+    place: "tw.jiali"
+    importance: 2
+    kid: "清軍進入花蓮平原後，噶瑪蘭族和撒奇萊雅族部分村社因土地和駐軍問題聯合抗爭。戰後有些家庭搬往別處。"
+    detail: "光緒四年達固湖灣／加禮宛事件主要攻勢起於農曆九月初六，即西曆十月一日。官書與部落口述對起因、交戰細節和事件命名有不同立場。"
+    sources: ["胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》","潘繼道〈十九世紀後半期花蓮地區的加禮宛人〉及其引用《臺灣海防並開山日記》","潘朝成〈從掠奪、離散、認同、復名到主體建構〉及原住民族文獻採錄"]
+    status: draft
+
+  - id: tw.1878-kavalan-coastal-dispersal
+    type: "migration"
+    title: "加禮宛居民向東海岸移住"
+    start: "1878-11"
+    end: "~1888-07"
+    place: "tw.xinshe-hualien"
+    importance: 2
+    kid: "花蓮戰事過後，有些噶瑪蘭族人離開加禮宛，搬到東海岸，也有部分族人留在原來的地方。"
+    detail: "西曆 1878 年十月後陸續離散。以十一月接續戰後，未斷定逐村遷居的月份。"
+    routes:
+      - {polity: "cn.qing", kind: "migration", start: "1878-11", end: "~1880-07", label: "一支遷新社", path: ["tw.jiali",[121.624,23.961],[121.606,23.828],"tw.xinshe-hualien"]}
+    sources: ["潘繼道〈十九世紀後半期花蓮地區的加禮宛人〉及其引用《臺灣海防並開山日記》","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》","潘朝成〈從掠奪、離散、認同、復名到主體建構〉及原住民族文獻採錄"]
+    status: draft
+
+  - id: tw.1879-east-offices-consolidated
+    type: "politics"
+    title: "清廷裁撤後山招墾局"
+    start: "~1879-11"
+    place: "tw.rueisuei"
+    importance: 3
+    kid: "東部設的招墾局開支大，招到的人也有限。清廷裁撤招墾局，改由部分駐軍與官署處理原有事務。"
+    detail: "光緒五年十月，跨西曆十一至十二月，取起月。"
+    sources: ["胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》","羅大春《臺灣海防並開山日記》及文化部古道踏查資料"]
+    status: draft
+
+  - id: tw.1884-puli-subprefecture
+    type: "founding"
+    title: "埔里社設廳"
+    start: "~1884-07"
+    place: "tw.puli"
+    importance: 2
+    kid: "清廷在埔里設廳，讓官員在盆地辦事。附近的日月潭和山區仍有許多原來的村社。"
+    detail: "光緒十年添設埔里社撫民通判，取年中。此前光緒元年議派中路理番官，與正式設廳有別。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","蔣師轍、薛紹元《清光緒臺灣通志》","烏牛欄「公議同立合約字」、文化部烏牛欄遺址與地方研究"]
+    status: draft
+
+  - id: tw.1884-first-keelung
+    type: "battle"
+    title: "清法戰爭波及基隆"
+    start: "1884-08-05"
+    end: "1884-08-06"
+    place: "cn.keelung-port-roc"
+    importance: 1
+    kid: "法國和清帝國為越南開戰，戰火來到臺灣。法國軍艦先砲擊基隆，但這次沒能在港口留下駐軍。"
+    detail: "光緒十年六月十五日。法方第一次進攻與十月占領分開。"
+    sides:
+      - {polity: "cn.france", leaders: ["利士比"]}
+      - {polity: "cn.qing", leaders: ["劉銘傳"]}
+    routes:
+      - {polity: "cn.france", kind: "naval", start: "1884-08-05", end: "1884-08-05", label: "進入基隆外海", path: [[121.91,25.28],[121.79,25.174],"cn.keelung-port-roc"]}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1884-french-blockade
+    type: "politics"
+    title: "法軍封鎖臺灣外海"
+    start: "1884-10"
+    end: "1885-04"
+    place: "cn.tamsui-qing"
+    importance: 2
+    kid: "法國軍艦在臺灣外海攔查船隻。商船和運送物資的船變少，有些人改走別的港灣。"
+    detail: "西曆十月下旬宣布封鎖；英法對中立船及封鎖有效性的交涉日期不同。"
+    sides:
+      - {polity: "cn.france", leaders: ["孤拔"]}
+      - {polity: "cn.qing"}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1884-keelung-occupation
+    type: "battle"
+    title: "法軍占領基隆港"
+    start: "1884-10-01"
+    place: "cn.keelung-port-roc"
+    importance: 2
+    kid: "法軍再度到基隆登陸，取得港口，清軍退到附近山谷一帶。港外和往臺北的路仍有清軍守備。"
+    detail: "光緒十年八月十三日。港防格由主要港區近似，基隆河谷未改法國。"
+    sides:
+      - {polity: "cn.france", leaders: ["孤拔"]}
+      - {polity: "cn.qing", leaders: ["劉銘傳"]}
+    routes:
+      - {polity: "cn.france", kind: "naval", start: "1884-10-01", end: "1884-10-01", label: "登陸基隆", path: [[121.84,25.215],[121.77,25.168],"cn.keelung-port-roc"]}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1884-tamsui-battle
+    type: "battle"
+    title: "滬尾之役（淡水）"
+    start: "1884-10-08"
+    place: "cn.taipei-km-qing"
+    importance: 2
+    kid: "法軍在淡水登岸，清軍和地方守衛擋下進攻。法軍撤回船上，淡水仍由清方守住。"
+    detail: "光緒十年八月二十日，淡水滬尾之役。登岸曾短暫交火，沒有持續占港。"
+    sides:
+      - {polity: "cn.france", leaders: ["利士比"]}
+      - {polity: "cn.qing", leaders: ["孫開華"]}
+    routes:
+      - {polity: "cn.france", kind: "naval", start: "1884-10-08", end: "1884-10-08", label: "登岸後撤離", path: [[121.29,25.209],[121.38,25.197],"cn.taipei-km-qing"]}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-keelung-hills
+    type: "battle"
+    title: "基隆港周山區交戰"
+    start: "1885-03-04"
+    end: "1885-03-07"
+    place: "tw.yuemei-keelung"
+    importance: 3
+    kid: "駐在基隆的法軍向港邊山區推進，清軍守在通往臺北的河谷。雙方在山地多次交戰。"
+    detail: "西曆三月四至七日的月眉山等地攻防。涉及港周山地，河谷格不改色。"
+    sides:
+      - {polity: "cn.france"}
+      - {polity: "cn.qing"}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-french-penghu
+    type: "battle"
+    title: "法軍進攻澎湖"
+    start: "1885-03-29"
+    end: "~1885-03-30"
+    place: "cn.penghu-ming"
+    importance: 2
+    kid: "法國軍艦在澎湖進攻，清軍撤退。法軍控制媽宮港及附近主要據點，一直駐紮到議和後。"
+    detail: "光緒十一年二月十三至十五日。西曆三月二十九至三十一日。北群島以媽宮和炮臺線為代表，南群島只有航道與海上行動可考。"
+    sides:
+      - {polity: "cn.france", leaders: ["孤拔"]}
+      - {polity: "cn.qing", leaders: ["周善初"]}
+    routes:
+      - {polity: "cn.france", kind: "naval", start: "1885-03-29", end: "1885-03-30", label: "進入澎湖港", path: [[119.25,23.36],[119.52,23.4],[119.59,23.475],"cn.penghu-ming"]}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-french-armistice
+    type: "alliance"
+    title: "清法停戰"
+    start: "1885-04"
+    place: "cn.penghu-ming"
+    importance: 3
+    kid: "清、法開始停戰，海上的封鎖逐步解除。基隆和澎湖還有法軍駐守，要等議和後才撤離。"
+    detail: "西曆四月初停戰，與六月九日正式簽約有別。撤離另列。"
+    sides:
+      - {polity: "cn.france"}
+      - {polity: "cn.qing"}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-french-peace
+    type: "alliance"
+    title: "清法簽訂和約"
+    start: "1885-06-09"
+    place: "cn.penghu-ming"
+    importance: 2
+    kid: "清廷和法國在天津簽下和約。基隆和澎湖的法軍在接到消息後，分別撤離。"
+    detail: "光緒十一年四月二十七日《中法新約》，又稱《中法會訂越南條約》。地點取受和約影響的澎湖。"
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.france", leaders: ["巴德諾"]}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-french-keelung-exit
+    type: "politics"
+    title: "法軍撤離基隆"
+    start: "1885-06-21"
+    place: "cn.keelung-port-roc"
+    importance: 2
+    kid: "法軍離開基隆，港口回到清軍手中。法軍在澎湖的駐軍還留了一段時間。"
+    detail: "光緒十一年五月初九，西曆六月二十一日降旗撤出。"
+    sides:
+      - {polity: "cn.france"}
+      - {polity: "cn.qing"}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-french-penghu-exit
+    type: "politics"
+    title: "法軍撤離澎湖"
+    start: "1885-07-22"
+    place: "cn.penghu-ming"
+    importance: 2
+    kid: "法軍從澎湖撤離，清方重新接手媽宮和附近炮臺。"
+    detail: "光緒十一年六月十一日，西曆七月二十二日。"
+    sides:
+      - {polity: "cn.france"}
+      - {polity: "cn.qing"}
+    sources: ["Maurice Loir《L’Escadre de l’amiral Courbet》、臺史博清法戰爭法軍日記與圖像","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1885-taiwan-province
+    type: "founding"
+    title: "臺灣建省"
+    start: "1885-10"
+    place: "cn.taipei-qing"
+    importance: 1
+    kid: "清廷決定把臺灣從福建分出，設為一省，派巡撫辦理防務和建設。島上各府縣的分工後來也重新調整。"
+    detail: "光緒十一年九月初五（西曆十月十二日）上諭。1887 年省制與府縣改組另列。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1886-lin-hao-yuan
+    type: "battle"
+    title: "大嵙崁山區衝突"
+    start: "1886-06"
+    place: "tw.daxi"
+    importance: 2
+    kid: "清軍要在大嵙崁山邊推進駐防，泰雅族部分部落抵抗。清軍在交戰中損失人員，只能重新部署。"
+    detail: "光緒十二年初夏大嵙崁戰事；以西曆六月主戰期排位。泰雅範圍不因這一場戰事整片著色。"
+    sources: ["《劉壯肅公奏議》撫墾軍務奏摺及大溪地方年表","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
+    status: draft
+
+  - id: tw.1886-land-survey
+    type: "politics"
+    title: "劉銘傳推動土地清丈"
+    start: "~1886-07"
+    end: "~1889-07"
+    place: "cn.taipei-qing"
+    importance: 2
+    kid: "巡撫劉銘傳派人清查田地：量出大小、記下由誰使用，再按田地收稅。許多原來沒入冊的田也被登記。"
+    detail: "光緒十二年清賦開始至光緒十五年逐步完成，取施行年年中。各縣清丈時間不一。"
+    sources: ["《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1887-province-reorganization
+    type: "politics"
+    title: "清廷調整臺灣省的行政區"
+    start: "1887-09"
+    place: "tw.taichung"
+    importance: 2
+    kid: "清廷分設臺北、臺灣、臺南三府，東部設臺東直隸州。當時很多新官署還要找地方、蓋房子和安排人手。"
+    detail: "光緒十三年農曆八月省制議定，約西曆九月至十月，取起月。地方官署實設另依府縣志。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1887-miaoli-county
+    type: "founding"
+    title: "苗栗設縣"
+    start: "~1887-10"
+    place: "tw.miaoli"
+    importance: 2
+    kid: "新竹與彰化之間增設苗栗縣，縣治定在貓裏。附近山區有賽夏族和泰雅族等村社，治理集中在平原和部分山麓。"
+    detail: "光緒十三年議設，取西曆十月近似。知縣入駐、新城營建較晚。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","沈茂蔭《苗栗縣志》"]
+    status: draft
+
+  - id: tw.1887-yunlin-county
+    type: "founding"
+    title: "雲林設縣"
+    start: "~1887-10"
+    place: "tw.zhushan"
+    importance: 2
+    kid: "清廷在濁水溪附近增設雲林縣，縣治先設在林圯埔。後來從山邊搬到交通更方便的斗六。"
+    detail: "光緒十三年議設，取西曆十月排位。光緒十九年正式移治斗六，見《雲林縣采訪冊》。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","倪贊元《雲林縣采訪冊》","《雲林縣采訪冊》、國史館臺灣文獻館〈清代濁水溪中游漢「番」勢力的消長與漢人社會的建立〉"]
+    status: draft
+
+  - id: tw.1887-taitung-department
+    type: "founding"
+    title: "東部改設臺東直隸州"
+    start: "~1887-10"
+    place: "tw.rueisuei"
+    importance: 2
+    kid: "卑南廳改成臺東直隸州。原先打算把州治放在水尾，並設官到花蓮港和卑南，東部各處的管理仍不一樣。"
+    detail: "光緒十三年奏改；取西曆十月排位。水尾為方案，州務後來在卑南一帶辦理。胡傳記各營及準備遷治的落差。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
+    status: draft
+
+  - id: tw.1887-tainan-renamed
+    type: "politics"
+    title: "臺灣府改稱臺南府"
+    start: "~1887-10"
+    place: "cn.baodao-tainan-qing"
+    importance: 3
+    kid: "南部原來的臺灣府改叫臺南府，府城附屬的臺灣縣改名安平縣。臺南府仍管理南部幾個縣和澎湖。"
+    detail: "光緒十三年省制改組，取十月排位。安平縣的縣名與安平港位置不是同一件事。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1887-new-taiwan-county
+    type: "founding"
+    title: "中部新設臺灣府與臺灣縣"
+    start: "~1887-10"
+    place: "tw.taichung"
+    importance: 3
+    kid: "中部新設臺灣府和臺灣縣。清廷希望在靠近南北交通的地方安排府城，也準備讓省級官員到這裡辦公。"
+    detail: "光緒十三年省制改組，取十月排位。臺灣縣治在橋孜圖，省級官署暫留臺北。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1887-lukang-subprefecture
+    type: "founding"
+    title: "鹿港議設廳"
+    start: "~1887-10"
+    place: "cn.lukang-qing"
+    importance: 3
+    kid: "清廷打算在鹿港增設一個廳，讓地方事務有人就近處理。幾年後這項安排又有變動。"
+    detail: "光緒十三年議設鹿港廳，與調駐鹿港的撫民理番同知區分。以十月排位；後復併彰化。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","周璽《彰化縣志》"]
+    status: draft
+
+  - id: tw.1888-keelung-jurisdiction
+    type: "politics"
+    title: "基隆廳確定管轄範圍"
+    start: "~1888-07"
+    place: "cn.keelung-port-roc"
+    importance: 2
+    kid: "基隆廳有了明確的行政範圍，附近四個堡改由基隆官員管。新廳界裡的山林仍有不同的管理情形。"
+    detail: "光緒十三年議定、十四年正式析地，以後者年中排位。不要把四堡全部轉成新的格色。"
+    sources: ["高拱乾等《臺灣府志》及其清代續修各本","《清德宗實錄選輯》建省及省制各條"]
+    status: draft
+
+  - id: tw.1888-guishan-residents
+    type: "migration"
+    title: "馬偕探訪龜山島漁村"
+    start: "~1888-07"
+    place: "tw.guishan"
+    importance: 3
+    kid: "馬偕探訪龜山島時，那裡已經住著三百多人。村民在島上生活，其中許多人靠捕魚維生。"
+    detail: "光緒十四年馬偕訪島，確月待考，取年中。居民由先前陸續移入，取訪查年為可確認的居住截面。"
+    sources: ["蘭陽博物館龜山島人口與聚落調查所引馬偕 1888 年紀錄","馬偕日記、George Leslie Mackay《From Far Formosa》"]
+    status: draft
+
+  - id: tw.1888-shi-jiuduan
+    type: "battle"
+    title: "施九緞事件"
+    start: "~1888-10"
+    place: "cn.changhua-qing"
+    importance: 2
+    kid: "彰化一帶居民不滿清查土地時的稅額、費用和官差做法。施九緞等人聚眾圍城，官府派兵解圍，也更換了官員。"
+    detail: "光緒十四年八至九月，約西曆九月至十月。取主要圍城期；清方奏摺與吳德功分別記不同當事人的說法。"
+    sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]
+    status: draft
+
+  - id: tw.1889-lukang-admin-returns
+    type: "politics"
+    title: "鹿港復歸彰化縣"
+    start: "~1889-07"
+    place: "cn.lukang-qing"
+    importance: 3
+    kid: "鹿港後來仍回到彰化縣辦理地方事務。鹿港的港口和商街在這次改制前後仍然運作。"
+    detail: "光緒十五年鹿港廳復併彰化，取年中作順序定位。部分資料著重設官與轄區是否完成，故不據其改色。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","周璽《彰化縣志》"]
+    status: draft
+
+  - id: tw.1893-yunlin-seat-douliu
+    type: "politics"
+    title: "雲林縣治遷往斗六"
+    start: "~1893-07"
+    place: "tw.douliu"
+    importance: 3
+    kid: "雲林縣治搬到斗六。這裡靠近平原的市街和往來道路，方便官員辦事和人們交易。"
+    detail: "光緒十九年遷治斗六，確月待考，取年中。"
+    sources: ["倪贊元《雲林縣采訪冊》","《清德宗實錄選輯》建省及省制各條"]
+    status: draft
+
+  - id: tw.1894-taipei-provincial-seat
+    type: "politics"
+    title: "臺北正式成為省城"
+    start: "~1894-07"
+    place: "cn.taipei-qing"
+    importance: 2
+    kid: "原先規劃在中部設省城，巡撫等省級官員一段時間在臺北辦公。清廷後來正式確定臺北為省城。"
+    detail: "光緒二十年改定，以年中定位；臺灣府仍在中部，因此府治、巡撫駐地、省城不可混稱。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","蔣師轍、薛紹元《清光緒臺灣通志》"]
+    status: draft
+
+  - id: tw.1894-nanya-subprefecture
+    type: "founding"
+    title: "清廷籌設南雅廳"
+    start: "~1894-07"
+    place: "tw.zhongli"
+    importance: 3
+    kid: "清廷準備在新竹縣北邊的中壢一帶設南雅廳，讓附近的庄頭就近辦事。"
+    detail: "光緒二十年析新竹縣北部擬置南雅廳，取年中；設官、劃區和建署進度不同，清末無可證新增實控格。"
+    sources: ["《清德宗實錄選輯》建省及省制各條","《臺灣府輿圖纂要》及《重修臺灣省通志·建置沿革篇》南雅廳條"]
+    status: draft
+
+  - id: tw.1895-japan-penghu
+    type: "battle"
+    title: "日軍攻下澎湖"
+    start: "1895-03-23"
+    end: "1895-03-25"
+    place: "cn.penghu-ming"
+    importance: 2
+    kid: "清日戰爭還在打，日本軍隊登上澎湖，隨後控制媽宮港。馬關條約簽訂前，澎湖就已經易手。"
+    detail: "光緒二十一年二月下旬。三月二十三日登陸，二十四至二十五日媽宮易手，全群島控制採行政廳接管和軍港制海的近似。"
+    sides:
+      - {polity: "cn.japan", leaders: ["比志島義輝","伊東祐亨"]}
+      - {polity: "cn.qing"}
+    routes:
+      - {polity: "cn.japan", kind: "naval", start: "1895-03-23", end: "1895-03-23", label: "將軍澳到龍門", path: ["tw.jiangjun-penghu",[119.72,23.403],[119.744,23.54],"tw.longmen-penghu"]}
+      - {polity: "cn.japan", kind: "march", start: "1895-03-23", end: "1895-03-25", label: "向媽宮推進", path: ["tw.longmen-penghu",[119.617,23.574],"cn.penghu-ming"]}
+    sources: ["日本亞洲歷史資料中心《描かれた日清戦争》檔案 B03030208000 等","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
+
+  - id: tw.1895-shimonoseki
+    type: "alliance"
+    title: "馬關條約割讓臺灣與澎湖"
+    start: "1895-04-17"
+    place: "cn.taipei-qing"
+    importance: 1
+    kid: "清朝打輸清日戰爭，和日本在馬關簽約，把臺灣與澎湖交給日本。許多臺灣人聽到消息後反對接收。"
+    detail: "光緒二十一年三月二十三日，西曆四月十七日，於日本下關春帆樓簽約，本卡定位受條約影響的臺北。條約第二款列臺灣全島及附屬島嶼、澎湖列島。沿海福建的金門、馬祖不在割讓項目。"
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+      - {polity: "cn.japan", leaders: ["伊藤博文","陸奧宗光"]}
+    sources: ["《馬關條約》第二、五款及換約記錄","日本亞洲歷史資料中心《描かれた日清戦争》檔案 B03030208000 等"]
+    status: draft
+
+  - id: tw.1895-shimonoseki-ratified
+    type: "alliance"
+    title: "清日交換馬關條約批准文件"
+    start: "1895-05-08"
+    place: "cn.taipei-qing"
+    importance: 2
+    kid: "清、日兩國交換批准條約的文件。臺灣一些官員和居民知道交接即將開始，商量如何抵抗。"
+    detail: "光緒二十一年四月十四日，換約在煙臺。本卡定位消息發布及影響的臺北，未將換約直接視為實控易手。"
+    sides:
+      - {polity: "cn.qing"}
+      - {polity: "cn.japan"}
+    sources: ["《馬關條約》第二、五款及換約記錄","日本亞洲歷史資料中心《描かれた日清戦争》檔案 B03030208000 等"]
+    status: draft
+
+  - id: tw.1895-taiwan-republic
+    type: "founding"
+    title: "臺灣民主國成立"
+    start: "1895-05-25"
+    place: "cn.taipei-qing"
+    importance: 1
+    kid: "一些臺灣官員和民間人士宣布成立臺灣民主國，推唐景崧做總統，希望阻止日本接收臺灣。"
+    detail: "光緒二十一年五月初二，西曆五月二十五日；二十三日前後有先行公告及對外交涉。格色沿清廷本島實控的代理範圍。"
+    sides:
+      - {polity: "cn.taiwan-republic", leaders: ["唐景崧"]}
+    sources: ["國史館臺灣文獻館藏《臺灣民主國公告》、獨立宣言","日本亞洲歷史資料中心《描かれた日清戦争》檔案 B03030208000 等"]
+    status: draft
+
+  - id: tw.1895-japan-northeast-landing
+    type: "battle"
+    title: "日軍在臺灣東北角登岸"
+    start: "1895-05-29"
+    place: "tw.aodi"
+    importance: 2
+    kid: "日軍在臺灣東北角附近登岸，接著往北部的主要城鎮前進。接下來的戰事在日本統治時期時間軸展開。"
+    detail: "光緒二十一年五月初六。史料稱澳底或三貂灣，點位示意今貢寮澳底，登岸時未推定已控制整個東北角山海格。"
+    sides:
+      - {polity: "cn.japan", leaders: ["北白川宮能久親王"]}
+      - {polity: "cn.taiwan-republic"}
+    sources: ["日本亞洲歷史資料中心《描かれた日清戦争》檔案 B03030208000 等","日本外務省《日本外交文書》明治七年、二十八年"]
+    status: draft
