@@ -1,0 +1,87 @@
+polities:
+  - id: cn.qing
+    name: 清
+    flag: 清
+    color: "#3498AC"
+    kind: court
+    active: {from: "1895-05", to: "1912-02-12"}
+    kid: 清朝把臺灣和澎湖割讓給日本。金門和馬祖屬福建，起初仍由清朝管理。
+    sources: [《馬關條約》第二條, 《金門縣志》沿革, 《連江縣志》沿革, 《清帝退位詔書》]
+    status: draft
+  - id: cn.taiwan-republic
+    name: 臺灣民主國
+    flag: 臺
+    color: "#5F8860"
+    kind: court
+    # 五月斷面以成立後為準，實際成立日由事件標出。
+    active: {from: "1895-05", to: "1895-10-21"}
+    leaders:
+      - {from: "1895-05-25", to: "1895-06-04", name: 唐景崧, title: 總統}
+      - {from: "1895-06-04", to: "1895-10-20", name: 劉永福, title: 南部軍政主事}
+    capitals:
+      - {from: "1895-05", to: "1895-06-07", place: cn.taipei-qing}
+      - {from: "1895-06-07", place: cn.baodao-tainan-qing}
+    kid: 一些臺灣官員和地方人士成立臺灣民主國，想阻止日本接管。日軍進入臺南後，這個政權結束。
+    sources: [《臺灣民主國獨立宣言》, 吳德功《讓臺記》, 中研院臺史所《乙未之役隨軍見聞錄》]
+    status: draft
+  - id: cn.japan
+    name: 日本
+    flag: 日
+    color: "#C24F6A"
+    kind: court
+    active: {from: "1895-03"}
+    capitals:
+      - {from: "1895-06-17", to: "1919-03", place: cn.taipei-qing}
+      - {from: "1919-03", to: "1945-10-25", place: tw.governor-general}
+    leaders:
+      - {from: "1895-05-10", to: "1896-06-02", name: 樺山資紀, title: 臺灣總督}
+      - {from: "1896-06-02", to: "1896-10-14", name: 桂太郎, title: 臺灣總督}
+      - {from: "1896-10-14", to: "1898-02-26", name: 乃木希典, title: 臺灣總督}
+      - {from: "1898-02-26", to: "1906-04-11", name: 兒玉源太郎, title: 臺灣總督}
+      - {from: "1906-04-11", to: "1915-05-01", name: 佐久間左馬太, title: 臺灣總督}
+      - {from: "1915-05-01", to: "1918-06-06", name: 安東貞美, title: 臺灣總督}
+      - {from: "1918-06-06", to: "1919-10-25", name: 明石元二郎, title: 臺灣總督}
+      - {from: "1919-10-29", to: "1923-09-06", name: 田健治郎, title: 臺灣總督}
+      - {from: "1923-09-06", to: "1924-09-01", name: 內田嘉吉, title: 臺灣總督}
+      - {from: "1924-09-01", to: "1926-07-16", name: 伊澤多喜男, title: 臺灣總督}
+      - {from: "1926-07-16", to: "1928-06-16", name: 上山滿之進, title: 臺灣總督}
+      - {from: "1928-06-16", to: "1929-07-30", name: 川村竹治, title: 臺灣總督}
+      - {from: "1929-07-30", to: "1931-01-16", name: 石塚英藏, title: 臺灣總督}
+      - {from: "1931-01-16", to: "1932-03-02", name: 太田政弘, title: 臺灣總督}
+      - {from: "1932-03-02", to: "1932-05-26", name: 南弘, title: 臺灣總督}
+      - {from: "1932-05-26", to: "1936-09-02", name: 中川健藏, title: 臺灣總督}
+      - {from: "1936-09-02", to: "1940-11-27", name: 小林躋造, title: 臺灣總督}
+      - {from: "1940-11-27", to: "1944-12-30", name: 長谷川清, title: 臺灣總督}
+      - {from: "1944-12-30", to: "1945-10-25", name: 安藤利吉, title: 臺灣總督}
+    kid: 日本在臺灣設總督府，建立殖民統治。日本在1945年投降，臺灣與澎湖在同年10月交接。
+    sources: [《馬關條約》, 《臺灣總督府官報》歷任總督任免文書, 臺灣省受降典禮《降書》]
+    status: draft
+  - id: cn.roc
+    name: 中華民國
+    flag: 民
+    color: "#297961"
+    kind: court
+    active: {from: "1912-01-01"}
+    capitals:
+      - {from: "1945-10-25", place: tw.governor-general}
+    kid: 中華民國成立後管轄福建的金門和馬祖。1945年，中華民國代表接收臺灣與澎湖。
+    sources: [《臨時大總統宣告各友邦書》, 《金門縣志》, 《連江縣志》, 臺灣省受降典禮《降書》及《第一號命令》]
+    status: draft
+  - id: cn.us
+    name: 美國
+    flag: 美
+    color: "#638B9D"
+    kind: court
+    active: {from: "1895-05"}
+    kid: 太平洋戰爭中，美軍空襲臺灣的港口和機場，城裡的居民也受到波及。
+    sources: [美國國家檔案館 RG 38 美國海軍戰時行動報告, RG 18 美國陸軍航空軍任務報告]
+    status: draft
+  - id: tw.matsu-forces
+    name: 馬祖地方武裝
+    flag: 馬
+    color: "#A5793D"
+    kind: local
+    active: {from: "~1939-10", to: "1945-09"}
+    kid: 戰爭中，林義和等地方武裝得到日方支援，在南竿、北竿等島控制港口和聚落。
+    sources: [《連江縣志》兵事志〈復員與緊張時期〉, 北竿鄉公所〈歷史沿革〉, 莒光鄉公所〈鄉史〉]
+    status: draft
