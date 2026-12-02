@@ -150,7 +150,7 @@ polities:
     flag: 瓦
     color: "#7C8C6A"
     kind: people
-    active: {from: "~1399-01"}
+    active: {from: "~1399-01", to: "~1635-01"}
     leaders:
       - {from: "~1439-01", name: "也先", to: "~1455-01"}
     kid: "瓦剌是蒙古草原西部的部族聯盟。也先曾率軍南下。"
@@ -208,7 +208,7 @@ polities:
   - id: cn.qing
     name: "金（後金）"
     flag: 金
-    color: "#3E6FA8"
+    color: "#3498AC"
     kind: court
     active: {from: "1616-01"}
     identities:
@@ -315,7 +315,7 @@ polities:
     flag: 察
     color: "#809D6C"
     kind: court
-    active: {from: "1368-01"}
+    active: {from: "~1363-01", to: "~1638-11"}
     identities:
       - {from: "~1418-07", name: "亦力把里", flag: 亦}
     capitals:
@@ -328,7 +328,7 @@ polities:
   - id: cn.turfan
     name: "吐魯番"
     flag: 吐
-    color: "#976A79"
+    color: "#986C8C"
     kind: court
     active: {from: "~1465-01"}
     capitals:
@@ -340,7 +340,7 @@ polities:
   - id: cn.yarqand
     name: "葉爾羌"
     flag: 葉
-    color: "#A48D47"
+    color: "#739A5C"
     kind: court
     active: {from: "~1514-07"}
     capitals:
@@ -354,7 +354,7 @@ polities:
     flag: 藏
     color: "#8D748F"
     kind: people
-    active: {from: "1368-01"}
+    active: {from: "1368-08", to: "~1642-06"}
     kid: "青藏高原上有各自管理地方的首領。明廷會給部分首領與僧人封號。"
     sources: ["明史·卷331·西域三", "圖集第七冊烏斯藏都司朵甘都司幅"]
     status: draft
@@ -478,4 +478,73 @@ polities:
       - {from: "~1367-01", place: cn.xian-ming}
     kid: "張良弼等元將在奉元周圍活動。明軍推進到奉元時，張氏軍隊撤出。"
     sources: ["元史·卷47", "明史·卷2、124"]
+    status: draft
+
+  - id: cn.dzungar
+    name: "準噶爾"
+    flag: "準"
+    color: "#9B6B4E"
+    kind: "court"
+    active: {from: "~1635-01"}
+    leaders:
+      - {from: "~1635-01", name: "巴圖爾琿台吉"}
+    kid: "準噶爾以伊犁和天山北面為中心，能在草原與綠洲之間調動軍隊。"
+    sources: ["清史稿·藩部傳", "平定準噶爾方略"]
+    status: draft
+
+  - id: cn.khoshut
+    name: "和碩特汗國"
+    flag: "和"
+    color: "#A681BC"
+    kind: "court"
+    active: {from: "~1637-06"}
+    leaders:
+      - {from: "~1637-06", name: "固始汗"}
+    kid: "固始汗和他的部眾以青海和西藏為重心。和碩特首領與達賴喇嘛共同影響西藏政事。"
+    sources: ["清史稿·藩部傳", "衛藏通志"]
+    status: draft
+
+  - id: cn.ganden
+    name: "西藏甘丹頗章"
+    flag: "藏"
+    color: "#75834D"
+    kind: "court"
+    active: {from: "~1642-06"}
+    capitals:
+      - {from: "~1642-06", place: "cn.lhasa-qing"}
+    kid: "五世達賴喇嘛建立的甘丹頗章，是西藏重要的地方政府。"
+    sources: ["衛藏通志", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.hami-khan
+    name: "哈密回王"
+    flag: "哈"
+    color: "#859D67"
+    kind: "local"
+    active: {from: "~1638-11"}
+    capitals:
+      - {from: "~1638-11", place: "cn.hami-qing"}
+    kid: "哈密的綠洲是往來甘肅和天山的重要一站。哈密首領後來歸附清廷。"
+    sources: ["清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.nguyen-lords
+    name: "廣南阮氏"
+    flag: "阮"
+    color: "#B27A61"
+    kind: "warlord"
+    active: {from: "1600-05"}
+    capitals:
+      - {from: "1600-05", place: "cn.thuanhoa-ming"}
+    kid: "阮氏長期經營富春和廣南，與北方的鄭氏和黎朝對峙。"
+    sources: ["大南實錄·前編"]
+    status: draft
+
+  - id: cn.taiwan-indigenous
+    name: "臺灣原住民族各社"
+    color: "#6D9B83"
+    kind: "people"
+    active: {from: "1368-01"}
+    kid: "臺灣各地原住民族有各自的社群與生活範圍。各地和外來政權的關係不同。"
+    sources: ["熱蘭遮城日誌", "嘉慶重修一統志·臺灣府"]
     status: draft

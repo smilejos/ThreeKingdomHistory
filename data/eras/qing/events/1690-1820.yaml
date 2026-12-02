@@ -287,6 +287,7 @@ events:
       - {polity: "cn.qing", leaders: ["張廣泗"]}
       - {polity: "cn.local", leaders: ["地方各寨"]}
     kid: "清廷在貴州增設官署後，地方因管地和徵收問題發生衝突，軍隊和一些苗寨交戰。"
+    detail: "戰事集中在古州、台拱和清水江各寨。清段的黎平府格取開泰府治，保留其清色。參照《清史稿》卷三〇八及五一五。"
     routes:
       - {polity: "cn.qing", kind: "march", path: ["cn.zhenyuan-route-qing", [108.61, 26.67], "cn.liping-route-qing"]}
     sources: ["清實錄·世宗憲皇帝實錄", "清史稿·張廣泗傳"]
@@ -598,6 +599,20 @@ events:
     kid: "英國使團在熱河見乾隆帝，希望增加貿易口岸。乾隆帝收到禮物，拒絕了英國提出的多項要求。"
     detail: "乾隆五十八年八月初十覲見，西曆1793年9月14日。"
     sources: ["清實錄·高宗純皇帝實錄", "乾隆致英王敕書", "馬戛爾尼使團日記"]
+    status: draft
+
+  - id: cn.1795-miao-qianzhou
+    type: politics
+    title: "湘黔苗民起事，攻下乾州"
+    start: "~1795-02"
+    place: cn.qianzhou-hunan
+    importance: 2
+    sides:
+      - {polity: cn.local, leaders: ["石柳鄧", "石三保", "吳八月"]}
+      - {polity: cn.qing, leaders: ["福康安"]}
+    kid: "湖南和貴州的一些苗族村寨因土地紛爭起兵。他們一度攻下乾州城，清軍後來收回城池。"
+    detail: "《永綏廳志》記乾隆六十年正月各寨起事，並記乾州城陷、永綏及鎮筸仍守。乾州陷、復確月待核，圖用二月、四月作約期。"
+    sources: ["永綏廳志·卷十九", "清史稿·額勒登保傳、楊遇春傳", "清代前期苗民起義檔案史料·乾隆六十年三月二十日上諭"]
     status: draft
 
   - id: cn.1796-jiaqing-succession

@@ -19,7 +19,7 @@ changes:
   - {t: "1644-03", unit: qing1820.zhaozhou, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.shenzhou, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.dingzhou, owner: cn.dashun}
-  - {t: "1644-03", unit: qing1820.zunhua, owner: cn.ming}
+  - {t: "1644-03", unit: qing1820.zunhua, owner: cn.ming, note: "《清世祖實錄》卷四及山海關戰事，順天京城已陷，但遵化、薊東至山海關仍有明方守軍。"}
   - {t: "1644-03", unit: qing1820.zhangjiakou, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.duolun, owner: cn.qing}
   - {t: "1644-03", unit: qing1820.dushikou, owner: cn.dashun}
@@ -44,7 +44,7 @@ changes:
   - {t: "1644-03", unit: qing1820.zezhou, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.fenzhou, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.datong, owner: cn.dashun}
-  - {t: "1644-03", unit: qing1820.shuoping, owner: cn.dashun}
+  - {t: "1644-03", unit: qing1820.shuoping, owner: cn.dashun, note: "《明史》卷二十四大同降順。朔平治所右玉在長城內，按大順晉北驛路推估；土默川在關外。"}
   - {t: "1644-03", unit: qing1820.ningwu, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.xinzhou-sx, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.daizhou, owner: cn.dashun}
@@ -59,8 +59,8 @@ changes:
   - {t: "1644-03", unit: qing1820.salaqi, owner: cn.qing}
   - {t: "1644-03", unit: qing1820.tuoketuo, owner: cn.qing}
   - {t: "1644-03", unit: qing1820.helingeer, owner: cn.qing}
-  - {t: "1644-03", unit: qing1820.qingshuihe, owner: cn.qing}
-  - {t: "1644-03", unit: qing1820.xinghe, owner: cn.qing}
+  - {t: "1644-03", unit: qing1820.qingshuihe, owner: cn.qing, note: "《清史稿》地理志、藩部傳，清水河取歸化城南口外河谷，按漠南旗部；明山西鎮較大。"}
+  - {t: "1644-03", unit: qing1820.xinghe, owner: cn.qing, note: "《清史稿》地理志、藩部傳，興和取大同北的口外旗地，與大順進駐大同城分開。"}
   - {t: "1644-03", unit: qing1820.huozhou, owner: cn.dashun}
   # 河南
   - {t: "1644-03", unit: qing1820.kaifeng, owner: cn.dashun}
@@ -171,8 +171,8 @@ changes:
   - {t: "1644-03", unit: qing1820.yunyang, owner: cn.ming}
   - {t: "1644-03", unit: qing1820.anjing, owner: cn.dashun}
   - {t: "1644-03", unit: qing1820.jingzhou, owner: cn.dashun}
-  - {t: "1644-03", unit: qing1820.yichang, owner: cn.zhang-xianzhong}
-  - {t: "1644-03", unit: qing1820.shinan, owner: cn.local}
+  - {t: "1644-03", unit: qing1820.yichang, owner: cn.zhang-xianzhong, note: "《蜀碧》與崇禎十七年入蜀記錄顯示沿長江西進；宜昌按張軍通道暫估，荊州府城仍屬大順。"}
+  - {t: "1644-03", unit: qing1820.shinan, owner: cn.ming, note: "《明史》卷四十四、三一〇，施南宣撫司隸湖廣施州衛，明清交替時土司仍管地方，按明制著色。"}
   - {t: "1644-03", unit: qing1820.jingmen, owner: cn.dashun}
   # 湖南
   - {t: "1644-03", unit: qing1820.changsha, owner: cn.ming}
@@ -329,7 +329,7 @@ changes:
   - {t: "1644-03", unit: qing1820.chahar, owner: cn.chahar}
   - {t: "1644-03", unit: qing1820.ulanqab, owner: cn.qing}
   - {t: "1644-03", unit: qing1820.ordos, owner: cn.qing}
-  - {t: "1644-03", unit: qing1820.alashan, owner: cn.local}
+  - {t: "1644-03", unit: qing1820.alashan, owner: cn.local, note: "《清史稿》藩部世表，阿拉善康熙時才編旗；1644 年賀蘭以西取地方部眾，大順據寧夏鎮城。"}
   - {t: "1644-03", unit: qing1820.ejin, owner: cn.local}
   # 漠北
   - {t: "1644-03", unit: qing1820.tushetu, owner: cn.khalkha}
@@ -1102,6 +1102,8 @@ changes:
   - {t: "~1775-01", unit: qing1820.vietnam-hue, owner: cn.dai-viet, note: "鄭軍入富春，之後西山軍、阮氏與黎氏更替見事件。"}
   - {t: "~1786-11", unit: qing1820.taiwan-central, owner: cn.local, event: cn.1786-lin-shuangwen}
   - {t: "~1787-11", unit: qing1820.taiwan-central, owner: cn.qing, note: "清軍收復彰化，林爽文轉入山區。"}
+  - {t: "~1795-02", unit: qing1820.qianzhou-hn, owner: cn.local, event: cn.1795-miao-qianzhou, note: "《永綏廳志》卷十九、《清史稿》額勒登保傳記乾州城陷。廳城易手月推估，松桃、永綏、鳳凰據守的廳城仍用清色。"}
+  - {t: "~1795-04", unit: qing1820.qianzhou-hn, owner: cn.qing, event: cn.1795-miao-qianzhou, note: "《清史稿》楊遇春傳載清軍復乾州，《清代前期苗民起義檔案史料》三月仍問收復進展，暫估四月。"}
   - {t: "~1796-04", unit: qing1820.sichuan-sha, owner: cn.local, note: "白蓮教諸軍曾攻據達州治所附近，控制邊界為約估。"}
   - {t: "~1797-02", unit: qing1820.sichuan-sha, owner: cn.qing, note: "清軍重新控制主要駐地。"}
 

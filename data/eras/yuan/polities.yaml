@@ -69,7 +69,7 @@ polities:
   - id: cn.champa
     name: "占城"
     flag: "占"
-    color: "#996438"
+    color: "#C18456"
     kind: court
     active: {from: "1279-02"}
     kid: "占城位在安南以南的海岸，王都附近有船隻進出的港灣。"
@@ -365,7 +365,7 @@ polities:
   - id: cn.li-si-qi
     name: "李思齊等（奉元）"
     flag: "李"
-    color: "#9B6D52"
+    color: "#9B8241"
     kind: warlord
     active: {from: "~1367-01"}
     kid: "李思齊以鳳翔為據點，和關中的幾支元軍各自指揮，仍使用元朝的官號。"
@@ -393,3 +393,27 @@ polities:
       - {name: "張良弼", from: "~1367-01"}
     capitals:
       - {place: cn.fengyuan-yuan, from: "~1367-01"}
+
+  - id: cn.east-chagatai
+    name: "東察合台汗國"
+    flag: 察
+    color: "#809D6C"
+    kind: court
+    active: {from: "~1363-01", to: "~1638-11"}
+    capitals:
+      - {from: "~1363-01", place: cn.beshbalik-ming}
+    kid: "從天山到伊犁河谷有綠洲與草地，汗國各支家族長期在這裡活動。"
+    sources: ["明史·卷329·別失八里傳、亦力把里傳"]
+    status: draft
+
+  - id: cn.luchuan
+    name: "麓川"
+    flag: 麓
+    color: "#7C9C62"
+    kind: court
+    active: {from: "~1348-01"}
+    capitals:
+      - {from: "~1348-01", place: cn.luchuan-ming}
+    kid: "麓川政權領有瑞麗江流域，曾與明朝軍隊交戰。"
+    sources: ["明史·卷10、314·麓川思氏傳"]
+    status: draft
