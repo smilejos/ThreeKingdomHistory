@@ -52,6 +52,8 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
   const autoMove = useRef(false);
   const archaeology = data.meta.mode === 'archaeology';
+  // 上古時代（考古模式或有考古文化光暈）：遺址依 exists 自己出現；其他時代的遺址照 tier 顯示、被事件引用後才出現
+  const ancient = archaeology || (data.cultures?.length ?? 0) > 0;
   // 上古時代：territoryFrom 之前不畫版圖；之後版圖在約 50 年間慢慢浮現
   const tFrom = data.meta.territoryFrom;
   const showUnits = !archaeology || (tFrom !== undefined && t >= tFrom);
@@ -144,7 +146,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [data]);
   /** 時刻 t 時這個地點要怎麼畫：null＝還沒登場；capital 在當上都城前降為 city */
   const placeKindAt = (p: Data['places'][number], t: number): Data['places'][number]['kind'] | null => {
-    if (LATE_KINDS.has(p.kind) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
+    if ((LATE_KINDS.has(p.kind) || (p.kind === 'site' && !ancient)) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
     if (p.kind === 'capital' && t < (capitalSince.get(p.id) ?? -Infinity)) return 'city';
     return p.kind;
   };
@@ -274,7 +276,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
     const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
     const list = data.places
-      .filter((p) => (placeVisible(p.tier, p.id) || p.kind === 'site') && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
+      .filter((p) => (placeVisible(p.tier, p.id) || (p.kind === 'site' && ancient)) && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
       .map((p) => ({ p, kind: placeKindAt(p, t) }))
       .filter((x): x is { p: Data['places'][number]; kind: NonNullable<typeof x.kind> } => x.kind !== null)
       .map((x) => ({ ...x, prio: activePlaceIds.has(x.p.id) ? 0 : x.kind === 'capital' ? 0.5 : x.p.tier }))
@@ -583,7 +585,7 @@ function TopicMarkers({ events, t, S, placeById, lens, onSelect, focusId }: {
             className={`topic-marker tm-${topic}${live ? ' live' : ''}`} onClick={() => onSelect(e)}>
             <circle r={r + 3} className="tm-disc" />
             <use href={`#${eventIcon(e)}`} x={-r} y={-r} width={r * 2} height={r * 2} />
-            {live && e.importance <= 2 && <text y={r + 17} className="lbl-topic">{e.title.length > 12 ? e.title.slice(0, 11) + '…' : e.title}</text>}
+            {live && e.importance <= 2 && <text y={-r - 9} className="lbl-topic">{e.title.length > 12 ? e.title.slice(0, 11) + '…' : e.title}</text>}
             <title>{e.title}</title>
           </g>
         );

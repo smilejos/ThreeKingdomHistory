@@ -374,8 +374,9 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   // 上古時代：考古遺址依 exists 自己出現，不必被事件引用
   // 考古遺址只在上古時代（mode: archaeology 或有考古文化光暈）自動出現，其他時代要被引用才畫
   const ancient = archaeology || cultures.length > 0;
+  // 上古時代自動出現的只限 tier 1–2 的遺址；tier 3 遺址（例如唐的石窟、窯址）要被引用才畫
   const placesOut = allPlaces.filter((p) => p.kind === 'site'
-    ? ancient || used.has(p.id)
+    ? (ancient && p.tier <= 2) || used.has(p.id)
     : used.has(p.id) || (!meta.referenced_places_only && p.tier <= 2));
 
   const decor = load(`data/geo/${meta.unit_set}-decor.yaml`) as CompiledData['decor'];
