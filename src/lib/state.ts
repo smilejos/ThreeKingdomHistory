@@ -70,23 +70,24 @@ export const ARRIVE_SECONDS = 1;
 
 /**
  * 播放速度倍率（乘上「速度」按鈕；中＝每秒 1 個月）：
- * 1. 重大事件開始（與長期事件結局）的那個月：0.12（約停 9 秒）；一般事件：0.35（約停 2.3 秒）
+ * 1. 重大事件開始（與勢力更迭裡長期事件結局）的那個月：0.12（約停 9 秒）；一般事件：0.35（約停 2.3 秒）
  * 2. 事件卡還在畫面上：1（正常速度）
  * 3. 其餘空檔：速度 = 離下一個錨點的月數 ÷ ARRIVE_SECONDS，介於 1 與 FAST_MAX 之間。
  *    也就是不管空檔多長，都在大約 ARRIVE_SECONDS 秒內平順減速抵達下一個錨點。
- *    錨點：下一個事件；只有勢力更迭（withTerritory）時，版圖變化也算錨點。
+ *    錨點：下一個事件；只有勢力更迭（power）時，版圖變化也算錨點。
+ * power：勢力更迭主題。文化主題沒有「結局」，長期事件（如稷下學宮）結束時不放慢、不跳卡。
  */
-export function pace(data: Data, t: number, withTerritory = true) {
+export function pace(data: Data, t: number, power = true) {
   let rate = 1;
   for (const e of data.events) {
     if (e.t0 > t + 0.01) break;
     // 開始的那個月放慢；長期事件（如官渡）在結局那個月再放慢一次
     const atStart = t < e.t0 + (e.importance === 1 ? 1.1 : 0.8);
-    const atEnd = e.t1 > e.t0 && t >= e.t1 && t < e.t1 + 1;
+    const atEnd = power && e.t1 > e.t0 && t >= e.t1 && t < e.t1 + 1;
     if (e.importance === 1 && (atStart || atEnd)) rate = Math.min(rate, 0.12);
     else if (e.importance === 2 && (atStart || atEnd)) rate = Math.min(rate, 0.35);
   }
-  if (rate < 1 || focusEvent(data, t)) return rate;
+  if (rate < 1 || focusEvent(data, t, power)) return rate;
 
   // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年
   const max = data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
@@ -94,7 +95,7 @@ export function pace(data: Data, t: number, withTerritory = true) {
   let fast = max;
   const nextEvent = data.events.find((e) => e.t0 > t);
   if (nextEvent) fast = Math.min(fast, approach(nextEvent.t0 - t));
-  if (withTerritory) {
+  if (power) {
     const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
     if (nextChange) fast = Math.min(fast, approach(effectiveT(nextChange.t, data) - t));
   }
@@ -102,14 +103,14 @@ export function pace(data: Data, t: number, withTerritory = true) {
 }
 
 /** 目前應該顯示卡片的事件：最近開始、仍在時間窗內、重要度最高者 */
-export function focusEvent(data: Data, t: number): EventC | undefined {
+export function focusEvent(data: Data, t: number, endings = true): EventC | undefined {
   let best: EventC | undefined;
   for (const e of data.events) {
     if (e.t0 > t) break;
     if (e.importance > 2) continue;
     const head = e.t0 + (e.importance === 1 ? 2.5 : 1.6);
     const inHead = t < head;
-    const inEnd = t >= e.t1 && t < e.t1 + 1.3; // 長期事件的結局
+    const inEnd = endings && t >= e.t1 && t < e.t1 + 1.3; // 長期事件的結局（只有勢力更迭）
     if (!inHead && !inEnd) continue;
     if (!best || e.importance < best.importance || (e.importance === best.importance && e.t0 >= best.t0)) best = e;
   }

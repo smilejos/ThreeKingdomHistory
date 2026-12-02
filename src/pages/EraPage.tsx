@@ -83,7 +83,7 @@ function Player({ data: full, geo, start, title, note, back, lens, onLens }: {
   }, [playing, speed, data, lens]);
 
   const seek = (nt: number) => { tRef.current = nt; setT(nt); setSelected(undefined); };
-  const auto = focusEvent(data, t);
+  const auto = focusEvent(data, t, lens === 'power');
   const shown = selected ?? (auto && auto.id !== dismissed ? auto : undefined);
 
   const stepEvent = (dir: 1 | -1) => {

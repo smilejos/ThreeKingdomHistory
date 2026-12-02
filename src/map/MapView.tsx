@@ -556,6 +556,21 @@ function Routes({ data, t, events, S, polityById, onlyJourney }: {
  * 主題鏡頭的事件圖示：圓形底章＋類型圖示。剛發生（或正在進行）時大、亮、附標題；
  * 之後縮小變淡，留在地圖上一段時間，讓文化重鎮看得出來。同一地點的多個圖示稍微錯開。
  */
+/**
+ * 文化事件圖示的狀態：剛發生（live）時大且附標題，之後縮小變淡，keep 個月後消失。
+ * 進行很久的事件（超過 keep 個月，例如延續幾十年的學宮、窯址）只在開始時出現一次，
+ * 免得同一個圖示在地圖上停幾十年。
+ */
+function markerPhase(e: EventC, t: number, keep: number): { live: boolean; fade: number } | undefined {
+  const HEAD = 2.5;                                   // 和 focusEvent 的重大事件開頭一樣長
+  const long = e.t1 - e.t0 > keep;
+  // 短事件：從頭到結束後都算「剛發生」；長事件只看開頭
+  const live = long ? t < e.t0 + HEAD : t < e.t1 + HEAD;
+  const age = Math.max(0, t - ((long ? e.t0 : e.t1) + 1));
+  if (!live && age > keep) return undefined;
+  return { live, fade: live ? 1 : Math.max(0.25, 0.7 * (1 - age / keep)) };
+}
+
 function TopicMarkers({ events, t, S, placeById, lens, onSelect, focusId }: {
   events: EventC[]; t: number; S: (c: [number, number]) => XY; placeById: Map<string, Data['places'][number]>;
   lens: Lens; onSelect: (e: EventC) => void; focusId?: string;
@@ -564,9 +579,8 @@ function TopicMarkers({ events, t, S, placeById, lens, onSelect, focusId }: {
   const perPlace = new Map<string, number>();
   const items = events.map((e) => {
     const pl = placeById.get(e.place); if (!pl) return null;
-    const live = t < e.t1 + 1 + 1.5;            // 剛發生或進行中
-    const age = Math.max(0, t - (e.t1 + 1));
-    const fade = live ? 1 : Math.max(0.25, 0.7 * (1 - age / keep));
+    const ph = markerPhase(e, t, keep); if (!ph) return null;
+    const { live, fade } = ph;
     const n = perPlace.get(e.place) ?? 0; perPlace.set(e.place, n + 1);
     return { e, pl, live, fade, n };
   }).filter((x) => x !== null);
