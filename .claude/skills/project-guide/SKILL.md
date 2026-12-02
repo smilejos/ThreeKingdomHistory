@@ -28,6 +28,9 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
   - 南北朝 `nanbeichao`（單元集 `nanbei497`，譚其驤圖集齊魏斷面 220 郡）：420 年 6 月（劉裕稱帝）至 581 年 2 月（楊堅建隋）；年代線的南北朝改為 420–581，隋滅陳（589）放在隋。
   - 隋 `sui`（單元集 `sui609`，《隋書·地理志》大業五年 190 郡）：581 年 2 月至 618 年 5 月（李淵稱帝），終點的群雄與唐 `cn.tang` 留給唐接續。南北朝、隋共用北周 `cn.bei-zhou`、隋 `cn.sui`、陳 `cn.chen-south`、後梁 `cn.hou-liang`、突厥 `cn.tujue`、吐谷渾 `cn.tuyuhun`、交州 `cn.ly-bi` 等 ID 與顏色。
   - 唐 `tang`（單元集 `tang741`，譚其驤圖集開元二十九年斷面，320 州府＋34 邊疆格）：618 年 5 月（李淵稱帝）至 907 年 4 月（朱溫篡唐）。河朔三鎮（魏博 `cn.weibo`、成德 `cn.chengde`、盧龍 `cn.lulong`）763 年起各自成勢力，其他藩鎮只寫事件；武周沿用 `cn.tang`，以 `identities` 顯示「周」。武周、肅宗以十一月為歲首的年號用 `yearStartMonth: 11`。終點的梁 `cn.zhu-wen`（不是隋代西梁 `cn.hou-liang`）、晉 `cn.li-keyong`、吳 `cn.yang-xingmi`、蜀 `cn.wang-jian`、吳越 `cn.qian-liu` 等割據勢力留給五代十國接續。
+  - 五代十國 `wudai-shiguo`（單元集 `wudai943`，譚其驤圖集後晉天福八年斷面，349 格）：907 年 4 月（朱溫篡唐）至 960 年 1 月（陳橋兵變）。沿用唐終點的割據 ID（梁 `cn.zhu-wen`、晉→後唐 `cn.li-keyong`、吳 `cn.yang-xingmi` 等以 `identities` 改國號）；後晉 `cn.hou-jin-wudai`、後漢 `cn.hou-han-wudai`、後周 `cn.hou-zhou`、遼 `cn.liao`（國號契丹／遼以 `identities` 交替）。
+  - 北宋 `bei-song`（單元集 `beisong1111`，譚其驤圖集政和元年斷面，398 格）：960 年 1 月至 1127 年 5 月（宋高宗即位）。宋 `cn.song` 北宋、南宋共用；西夏是定難軍 `cn.dingnan` 於 1038 年改名；金 `cn.jurchen-jin`（`cn.jin` 是兩晉）。
+  - 南宋 `nan-song`（單元集 `nansong1208`，譚其驤圖集嘉定元年／金泰和八年斷面，372 格）：1127 年 5 月至 1279 年 2 月（崖山海戰）。蒙古 `cn.mongol` 1271-11 以 `identities` 改名大元，終點全境歸元。1127 年五月朔河北、河東 22 州仍屬宋，之後陸續陷金（2026-12-02 接縫整合逐州判定）。
 - **長期目標**：全中國、全朝代（遠古～民國初年），再擴展到歐洲、北美洲。資料格式從一開始就為此設計，但**功能只做眼前需要的**。
 - 線上網址：https://smilejos.github.io/ThreeKingdomHistory/
 - Repo：https://github.com/smilejos/ThreeKingdomHistory （公開）
@@ -172,6 +175,7 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
 3. 覆核西周 `xi-zhou`（codex 子代理初稿，2026-12-02 上線；共和以前的年代都是推估；和春秋接縫在薊、漢中保留差異；127 格手定座標）。
 3. 覆核南北朝 `nanbeichao`、隋 `sui`（codex 子代理初稿，2026-12-02 上線；581 年接縫中河套北部（南北朝畫北周、隋畫突厥）待查；隋末群雄 618 年五月的版圖為推估）。
 3. 覆核唐 `tang`（codex 子代理初稿，2026-12-02 上線；741 年州府 320 格，比史載 328 少 8 格；18 筆 `~` 事件日期、557 筆 `~` 版圖變更；唐末各州實控、河西與西域分期、安東與渤海地望為推估；年號「總章」起月待核（初稿 668-02，疑為三月））。
+3. 覆核五代十國 `wudai-shiguo`、北宋 `bei-song`、南宋 `nan-song`（codex 子代理初稿＋接縫整合，2026-12-02 上線；960、1127 接縫剩下的差異都是格子切法或格外；北宋 23 筆、南宋與五代若干 `~` 推估日期；邊疆格（河湟、西域、西南溪峒、東北）的歸屬較粗略；1127 年後河北諸州陷金月份多為推估）。
 3. 覆核東晉 `dong-jin`（codex 子代理初稿，2026-12-02 上線；428 筆 `~` 郡格變更、十六國更迭的郡級版圖推估、新增地點中的 `conf: low`）。
 4. 全朝代、全中國 → 每代一個單元集與資料夾；地點檔共用。做法見 §10。
 5. 歐洲、北美洲 → 座標、ID 命名空間（`eu.`、`na.`）、多語名稱已預留概念，尚未實作。
@@ -211,6 +215,7 @@ bash tools/fetch-raw.sh && npm run world   # 只有改了世界地圖底圖（�
   | `data/geo/<單元集>-decor.yaml` | 插畫裝飾：該朝的山、周邊民族、海、河名 |
   | `public/data/geo/<單元集>.json`、`-base.json`、`-relief*.{jpg,json}` | `npm run geo -- <單元集>`、`npm run relief -- <單元集>` 產生，進版控（每套約 2 MB） |
 - `map:` 欄位：`projection`（`parallels` 兩條標準緯線、`center` 中央經線，取疆域中央）、`units_bbox`（郡界計算範圍）、`units_lat`（約疆域中心緯度）、`base_bbox`（陸地輪廓範圍，比疆域大一圈）、`relief_bbox`（地形圖範圍，須在 ETOPO 下載範圍內）、`view`（進入時的預設視野）。格式錯誤 `npm run check` 會報錯。
+- `map:` 選填 `label_groups`（大區名稱 → 該大區包含的 `zhou` 清單）：只影響地圖上的大區標籤（滑鼠提示仍顯示原 `zhou`），用在路、府名太密的單元集（北宋、南宋起）。大區名稱用孩子看得懂的地理名稱，全圖約 12–20 個；列了不存在的 `zhou` 或重複列入，`npm run check` 會報錯。
 - 已建立的單元集不要為了別的朝代改動；朝代內長期分治的切分見 history-data §9。
 
 ### 10.3 每個朝代的步驟
