@@ -96,6 +96,9 @@ events:
 
   - id: cn.1128-yellow-river-breach
     type: story
+    topics: [power, tech]
+    people: [杜充]
+    evidence: [record]
     title: "黃河決堤後改向淮河流域"
     start: "1128-11"
     place: cn.huazhou-henan
@@ -353,6 +356,9 @@ events:
 
   - id: cn.1131-guanzi
     type: politics
+    topics: [power, tech]
+    people: [趙構]
+    evidence: [record]
     title: "朝廷用關子籌辦軍糧"
     start: "1131-10"
     place: cn.yuezhou-kuaiji
@@ -543,6 +549,9 @@ events:
 
   - id: cn.1138-linan-capital
     type: politics
+    topics: [power, tech]
+    people: [趙構]
+    evidence: [record, archaeology]
     title: "宋廷長期駐在臨安"
     start: "1138-02"
     place: cn.linan-song
@@ -550,8 +559,8 @@ events:
     sides:
       - {polity: cn.song, leaders: ["趙構"]}
     kid: "趙構從建康回到臨安。此後朝廷多數時候在這裡處理政務，臨安成了南宋的首都。"
-    detail: "宋廷常稱臨安為「行在」。"
-    sources: ["宋史·卷29"]
+    detail: "宋廷常稱臨安為「行在」。長期駐蹕帶動官署與城市設施的增建。營建歷程另見府志與皇城考古。"
+    sources: ["宋史·卷29", "咸淳臨安志·行在錄", "杭州市文物考古研究所·南宋臨安城考古"]
     status: draft
 
   - id: cn.1138-qin-hui-chancellor
@@ -799,6 +808,9 @@ events:
 
   - id: cn.1153-jin-capital-zhongdu
     type: migration
+    topics: [power, tech]
+    people: [完顏亮, 金中都工匠]
+    evidence: [record, archaeology]
     title: "金把都城遷到中都"
     start: "1153-03"
     place: cn.zhongdu-jin
@@ -806,8 +818,8 @@ events:
     sides:
       - {polity: cn.jurchen-jin, leaders: ["完顏亮"]}
     kid: "完顏亮將金朝都城搬到燕京，改名中都。中都在今天北京西南一帶。"
-    detail: "本紀三月車駕至燕京，改中都。"
-    sources: ["金史·卷5", "金史·卷24"]
+    detail: "《金史》本紀載貞元元年三月車駕至燕京，改中都。此前擴建城郭與宮室，開掘水道。金中都遺址在今北京西南，與元大都新城分開。"
+    sources: ["金史·卷5", "金史·卷24", "北京市考古研究院·金中都城牆遺址考古發掘"]
     status: draft
 
   - id: cn.1155-qin-hui-dies

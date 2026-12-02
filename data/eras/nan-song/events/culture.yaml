@@ -1,0 +1,989 @@
+events:
+  - id: cn.1127-li-qingzhao-crossing
+    type: journey
+    topics: [thought-arts]
+    title: "李清照帶著書和文物南渡"
+    start: "~1127-12"
+    end: "~1128-03"
+    place: cn.xuanwu-lake-jinling
+    importance: 2
+    people: [李清照, 趙明誠]
+    evidence: [inscription]
+    kid: "戰亂中，李清照帶著一批書、字畫和古物往南走。她後來把一路上怎麼搬、怎麼丟失這些珍藏，都寫了下來。"
+    detail: "《金石錄後序》自述靖康末聞開封遇兵，建炎丁未南來，又記載渡淮、渡江及抵達建康。依年譜取建炎元年冬至二年春，兩端的月份均為季節代表。地圖標建康城區，共用點名江寧。"
+    sources: ["李清照·金石錄後序", "王仲聞·李清照集校注·李清照事跡編年"]
+    status: draft
+
+  - id: cn.1132-yuyao-tongjian-print
+    type: invention
+    topics: [tech]
+    title: "餘姚刻板重印《資治通鑑》"
+    start: "~1132"
+    end: "~1133"
+    place: cn.yuyao-ming
+    importance: 2
+    people: [兩浙東路茶鹽司, 餘姚刻書工匠]
+    evidence: [inscription]
+    kid: "這套史書有好幾百卷。餘姚的工匠把字一頁頁刻上木板，一副木板就能刷印出許多套。"
+    detail: "國家圖書館著錄兩浙東路茶鹽司公使庫紹興二至三年刻本，傳世本有後續補版。地圖取版刻所繫的餘姚，未據確切開工及終了月份。"
+    sources: ["國家圖書館·資治通鑑宋兩浙東路茶鹽司公使庫刻宋元遞修本", "孫應時·資治通鑑刊記"]
+    status: draft
+
+  - id: cn.1134-li-qingzhao-dama
+    type: work
+    topics: [thought-arts]
+    title: "李清照在金華寫遊戲規則"
+    start: "1134-11-24"
+    place: cn.wuzhou-jinhua
+    importance: 1
+    people: [李清照]
+    evidence: [inscription]
+    kid: "李清照避難到了金華。她把自己愛玩的「打馬」寫成一本書，讓別人也能看圖學會怎麼下棋。"
+    detail: "自序記紹興四年冬十月因警報離臨安溯流到金華，寄居陳氏第，序末署同年十一月二十四日。"
+    sources: ["李清照·打馬圖經序"]
+    status: draft
+
+  - id: cn.1135-li-qingzhao-wuling
+    type: work
+    topics: [thought-arts]
+    title: "李清照寫小船載不動的愁"
+    start: "~1135-03"
+    place: cn.wuzhou-jinhua
+    importance: 2
+    people: [李清照]
+    evidence: [inscription]
+    kid: "李清照聽說雙溪春光正好，想去划船。她在詞裡想像，自己的愁太重，連小船都載不動。"
+    detail: "從通行編年繫紹興五年春在金華，三月為暮春景物的代表月。另有研究據她赴越行程和詞境推為紹興元年，詞本身沒有年款。"
+    sources: ["李清照·武陵春", "王仲聞·李清照集校注", "戴偉華·李清照〈武陵春〉詞應作於紹興元年考"]
+    status: draft
+
+  - id: cn.1138-anping-bridge
+    type: building
+    topics: [tech]
+    title: "泉州人把長長的石橋架過海灣"
+    start: "~1138"
+    end: "~1152"
+    place: cn.anping-bridge-quanzhou
+    importance: 1
+    people: [祖派, 趙令衿, 安海商民與工匠]
+    evidence: [record, archaeology]
+    kid: "海灣兩岸的人原本得等船過水。僧人、商人、官員和居民一起出力，把一條很長的石橋架了起來。"
+    detail: "據橋史、志書及泉州世遺申報資料，始於紹興八年，續建後於二十二年完工。兩端記年，工地取橋身中段。"
+    sources: ["泉州府志·水利橋渡·安平橋", "UNESCO·泉州：宋元中國的世界海洋商貿中心·安平橋申遺檔案"]
+    status: draft
+
+  - id: cn.1140-li-tang-court
+    type: work
+    topics: [thought-arts]
+    title: "李唐把北方畫法帶到南宋畫院"
+    start: "~1140"
+    place: cn.linan-song
+    importance: 2
+    people: [李唐]
+    evidence: [record, inscription]
+    kid: "畫家李唐來到南方。他畫石頭時，筆痕看起來像斧頭劈過，後來南宋的畫家也學這種畫法。"
+    detail: "南渡後復入畫院見《圖繪寶鑑》，有不同的入院年代推論。取紹興前期臨安宮廷活動為代表。《採薇圖》有李唐名款而無紀年，供對照畫法。"
+    sources: ["夏文彥·圖繪寶鑑·李唐", "故宮博物院·李唐採薇圖卷"]
+    status: draft
+
+  - id: cn.1143-linan-stone-classics
+    type: work
+    topics: [thought-arts]
+    title: "臨安太學把經書刻在石上"
+    start: "1143-11"
+    place: cn.linan-song
+    importance: 2
+    people: [趙構, 太學刻石工匠]
+    evidence: [record, inscription]
+    kid: "皇帝把經書抄出來，工匠再把字刻上石碑。太學的學生有了一套可以對著讀的經書。"
+    detail: "紹興十三年十一月下令在太學刻御書經文。後續多次增刻，現存石經也有吳皇后手書部分。本卡記初刻命令，地點取臨安城。"
+    sources: ["宋會要輯稿·崇儒·太學", "咸淳臨安志·太學", "杭州孔廟·南宋太學石經"]
+    status: draft
+
+  - id: cn.1145-yingzao-fashi-reprint
+    type: invention
+    topics: [tech]
+    title: "平江重印一本蓋房子的手冊"
+    start: "1145-05-11"
+    place: cn.pingjiang-yuan
+    importance: 2
+    people: [王晚, 陳綱, 平江刻書工匠]
+    evidence: [inscription, record]
+    kid: "屋頂該用多大的木料？做一扇門要花多少工？平江重印這本書，讓官府和工匠查得到各種做法。"
+    detail: "傳世本留平江府重刊題記，署紹興十五年五月十一日。李誡編著及初刊在北宋，本卡記南宋校勘重刊。"
+    sources: ["李誡·營造法式·平江府重刊題記", "國立故宮博物院·營造法式"]
+    status: draft
+
+  - id: cn.1149-zhaocheng-canon
+    type: work
+    topics: [thought-arts, tech]
+    title: "金朝民間募錢刻印佛經"
+    start: "~1149"
+    end: "~1173"
+    place: cn.tianning-jiezhou-jin
+    importance: 2
+    people: [崔法珍, 解州刻經工匠]
+    evidence: [inscription, record]
+    kid: "崔法珍奔走募款，請工匠把佛經刻在木板上。刻好的木板能印出許多套，讓經書分送到各地。"
+    detail: "據卷末題記與藏本研究，金藏約在皇統末至大定十三年雕造，以解州天寧寺為刻板地。趙城廣勝寺是近代發現重要印本的地方。各卷刊刻日期不一。"
+    sources: ["趙城金藏·卷末刊記", "國家圖書館·趙城金藏", "李富華、何梅·漢文佛教大藏經研究"]
+    status: draft
+
+  - id: cn.1154-jin-jiaochao
+    type: invention
+    topics: [tech]
+    title: "金朝在中都設交鈔庫"
+    start: "1154-05"
+    place: cn.zhongdu-jin
+    importance: 2
+    people: [完顏亮, 蔡松年, 金朝交鈔庫官吏]
+    evidence: [record]
+    kid: "買很多東西時，背一大串銅錢很重。金朝印出叫「交鈔」的紙錢，印上不同面額，讓人和銅錢搭配使用。"
+    detail: "《金史·海陵紀》記貞元二年五月置交鈔庫，七月置印造鈔引庫官。《食貨志》記遷都後蔡松年復鈔引法，交鈔與銅錢並用。此卡記設交鈔庫，首批紙鈔發行日未定。"
+    sources: ["金史·卷5·海陵紀", "金史·卷48·食貨志三"]
+    status: draft
+
+  - id: cn.1156-liuhe-pagoda
+    type: building
+    topics: [tech]
+    title: "錢塘江邊重建六和塔"
+    start: "~1156"
+    end: "~1165"
+    place: cn.liuhe-pagoda-qiantang
+    importance: 2
+    people: [智曇, 月輪山造塔工匠]
+    evidence: [record, archaeology]
+    kid: "工匠在江邊把磚一層層往上砌，重建了六和塔。它的塔心留到今天，外面的木簷是後來修的。"
+    detail: "紹興二十六年起重建，隆興元年有竣工說，乾道元年仍見續辦的文書，取至 1165 年的重建階段，兩端月份存疑。現存宋代主要是磚構塔身。"
+    sources: ["咸淳臨安志·開化寺六和塔", "萬曆杭州府志·開化寺六和塔", "杭州西湖博物館總館·六和塔"]
+    status: draft
+
+  - id: cn.1158-dahui-jingshan
+    type: belief
+    topics: [thought-arts]
+    title: "大慧回到徑山寺教人參禪"
+    start: "1158-03-09"
+    place: cn.jingshan-temple-song
+    importance: 2
+    people: [大慧宗杲]
+    evidence: [record, inscription]
+    kid: "大慧宗杲教學生把注意力放在一句短短的問答上。遇到想不通的地方，就帶著那個疑問繼續想。"
+    detail: "《年譜》紹興二十八年記宗杲正月奉旨遷住徑山，三月初九入院坐夏。語錄及書信保存了他提倡的看話禪。"
+    sources: ["大慧普覺禪師年譜", "大慧普覺禪師語錄"]
+    status: draft
+
+  - id: cn.1160-huizi-paper-currency
+    type: invention
+    topics: [tech]
+    title: "臨安開始用官印的紙錢「會子」"
+    start: "~1160"
+    place: cn.linan-song
+    importance: 1
+    people: [錢端禮, 臨安印鈔工匠]
+    evidence: [record]
+    kid: "帶著紙錢出門比背一串銅錢輕。臨安官府印的紙錢叫「會子」，一開始可和銅錢一起使用。"
+    detail: "《宋史·食貨志》載紹興三十年錢端禮奉旨造會子，許於臨安城內外流轉，翌年置會子務。取官辦發行的年份，確切月未據。"
+    sources: ["宋史·卷181·食貨志下三", "宋會要輯稿·食貨·會子"]
+    status: draft
+
+  - id: cn.1160-zhu-xi-li-tong
+    type: belief
+    topics: [thought-arts]
+    title: "朱熹到延平向李侗問學"
+    start: "~1160-10"
+    place: cn.nanping-ming
+    importance: 3
+    people: [朱熹, 李侗]
+    evidence: [inscription]
+    kid: "朱熹讀經書時有不少問題，就去向李侗請教。他們也寫信來回討論，這些問答後來留下了一本書。"
+    detail: "據《延平答問》及年譜，朱熹紹興三十年秋冬再訪延平，編年有十、十一月之差。地圖沿用延平治所所在的今南平城點。"
+    sources: ["朱熹·延平答問", "王懋竑·朱子年譜"]
+    status: draft
+
+  - id: cn.1162-deshou-palace
+    type: building
+    topics: [tech]
+    title: "臨安蓋好德壽宮"
+    start: "1162-06"
+    place: cn.deshou-palace-linan
+    importance: 2
+    people: [趙構, 德壽宮工匠]
+    evidence: [record, archaeology]
+    kid: "宋高宗交出皇位後搬進新宮。考古人員在宮殿遺址裡找到磚地和水道，也看到園林留下的痕跡。"
+    detail: "紹興三十二年六月新宮定名德壽宮，高宗隨即移居。南宋以後地上建築多已不存，遺址揭露宮殿、園林水系與不同時期的地層。"
+    sources: ["宋史·卷32·高宗本紀九", "咸淳臨安志·宮闕·德壽宮", "杭州市文物考古研究所·南宋德壽宮遺址發掘"]
+    status: draft
+
+  - id: cn.1167-armillary-observatory
+    type: science
+    topics: [tech]
+    title: "臨安的天文官用環形儀器量星位"
+    start: "1167-01"
+    place: cn.linan-song
+    importance: 2
+    people: [趙昚, 太史局天文官]
+    evidence: [record]
+    kid: "好幾個刻了刻度的圓環套在一起。天文官用它量太陽、月亮和星星的位置，再用觀測結果改曆法。"
+    detail: "《宋史·天文志》載乾道三年正月詔太史局置臺設渾儀，測日月五星行度以修曆。標朝廷及太史局所在的臨安。"
+    sources: ["宋史·天文志·儀象", "宋會要輯稿·運曆·渾儀"]
+    status: draft
+
+  - id: cn.1167-wang-chongyang-ninghai
+    type: belief
+    topics: [thought-arts]
+    title: "王重陽到山東傳全真道"
+    start: "~1167"
+    place: cn.ninghai-muping-jin
+    importance: 2
+    people: [王重陽, 馬鈺, 孫不二, 丘處機]
+    evidence: [record, inscription]
+    kid: "王重陽來到山東，教人過簡樸的生活、練習讓心安定。馬鈺、孫不二等人陸續成了他的弟子。"
+    detail: "金大定七年王重陽由關中赴山東寧海軍，寄居馬鈺家。諸弟子加入時間各異，本卡以到達寧海的年份為據，月份未定。"
+    sources: ["王重陽·重陽全真集", "秦志安·金蓮正宗記·卷2"]
+    status: draft
+
+  - id: cn.1167-gaoli-tujing-compass
+    type: invention
+    topics: [tech]
+    title: "江陰刊出用指南針航海的記錄"
+    start: "~1167-05"
+    place: cn.jiangyin-yuan
+    importance: 2
+    people: [徐兢, 徐蕆, 宋朝舟師]
+    evidence: [inscription]
+    kid: "大晴天能看太陽，夜裡能看星。徐兢的書還記下，天太暗看不見星時，船員會用浮在水上的指南針找方向。"
+    detail: "傳本徐蕆序署乾道三年夏至，澂江郡齋在江陰。《海道》記的是宣和五年北宋的航海經驗，本卡日期是南宋刊本的夏季節點，五月為序文位置。"
+    sources: ["徐兢·宣和奉使高麗圖經·徐蕆序、海道", "國家圖書館·宣和奉使高麗圖經宋乾道三年澂江郡齋刊本"]
+    status: draft
+
+  - id: cn.1167-yuelu-debate
+    type: belief
+    topics: [thought-arts]
+    title: "朱熹到岳麓書院和張栻討論"
+    start: "~1167-09"
+    place: cn.yuelu-academy-song
+    importance: 2
+    people: [張栻, 朱熹]
+    evidence: [record, inscription]
+    kid: "朱熹到長沙拜訪張栻，兩位老師一起討論讀過的經書，也讓學生聽到不同的解法。"
+    detail: "湖湘學者張栻在岳麓書院講學，朱熹乾道三年八月自福建啟程，九月到訪長沙。以會講起始月定位，討論涉及《中庸》等義理。"
+    sources: ["張栻·岳麓書院記", "王懋竑·朱子年譜", "湖南大學岳麓書院·歷史沿革"]
+    status: draft
+
+  - id: cn.1170-fan-chengda-bianjing
+    type: work
+    topics: [thought-arts]
+    title: "范成大出使金朝，寫下汴京見聞"
+    start: "~1170-08"
+    place: cn.kaifeng-song
+    importance: 2
+    people: [范成大]
+    evidence: [inscription, record]
+    kid: "范成大出使金朝，經過從前的宋朝都城汴京。他把沿途看見的街道和城門寫進遊記，也在州橋寫詩。"
+    detail: "《攬轡錄》記乾道六年使金行程，〈州橋〉是同程詩作。八月為北行經過汴京的季節位置。宋使所赴金朝都城在中都。"
+    sources: ["范成大·攬轡錄", "石湖居士詩集·州橋", "宋史·卷386·范成大傳"]
+    status: draft
+
+  - id: cn.1171-wufu-granary
+    type: building
+    topics: [tech]
+    title: "五夫里設米倉，在青黃不接時借糧"
+    start: "~1171-05"
+    place: cn.wufu-chongan-song
+    importance: 2
+    people: [朱熹, 劉珙, 五夫里鄉民]
+    evidence: [inscription, record]
+    kid: "新稻子還沒收成，家裡的米快吃完了怎麼辦？五夫里把米存進倉裡，讓需要的人先借糧，收成後再歸還。"
+    detail: "淳熙八年《五夫社倉記》追記乾道年間饑荒、借官米與建倉的不同階段，取乾道七年夏設倉的常見繫年。"
+    sources: ["朱熹·建寧府崇安縣五夫社倉記", "宋史·卷429·朱熹傳"]
+    status: draft
+
+  - id: cn.1172-lu-you-jianmen
+    type: work
+    topics: [thought-arts]
+    title: "陸游冒雨騎驢過劍門"
+    start: "~1172-11"
+    place: cn.jianmen-pass
+    importance: 2
+    people: [陸游]
+    evidence: [inscription]
+    kid: "細雨打濕了衣服，陸游還騎著驢穿過山口。他把自己這副模樣寫進詩裡，問自己是不是天生就該做詩人。"
+    detail: "依《劍南詩稿》編次與陸游離開南鄭、赴成都的行程繫乾道八年冬，十一月為冬季代表。詩題明記劍門，未記過關日。"
+    sources: ["陸游·劍南詩稿·劍門道中遇微雨", "宋史·卷395·陸游傳"]
+    status: draft
+
+  - id: cn.1174-jiuri-monsoon
+    type: journey
+    topics: [tech, thought-arts]
+    title: "泉州人等季風，也在山上刻字"
+    start: "~1174"
+    place: cn.jiurishan-wind-quanzhou
+    importance: 2
+    people: [泉州市舶司官員, 遠洋商人]
+    evidence: [inscription]
+    kid: "海船得等風朝對的方向吹。泉州官員到九日山替航海的人祈求好風，把參加的人和日期刻在山石上。"
+    detail: "九日山現存紀年祈風刻石最早為淳熙元年，活動早於或延續至其他刻石年代。以最早現存紀年為節點，整組刻石記錄冬遣舶及夏回舶。"
+    sources: ["九日山祈風石刻·淳熙元年題記", "UNESCO·泉州：宋元中國的世界海洋商貿中心·九日山祈風石刻申遺檔案"]
+    status: draft
+
+  - id: cn.1175-yuan-shu-history
+    type: work
+    topics: [thought-arts]
+    title: "袁樞把史書按一件件事重編"
+    start: "~1175"
+    place: cn.jiande-yuan
+    importance: 2
+    people: [袁樞, 嚴州刻書工匠]
+    evidence: [inscription, record]
+    kid: "同一件大事的開頭和結局，原來可能分在好幾頁。袁樞把它們重新排在一起，讀者可以一口氣讀完。"
+    detail: "據傳本序跋，《通鑑紀事本末》編成於乾道末，淳熙二年在嚴州郡學初刊，月未載。本卡取首刊地及年。"
+    sources: ["袁樞·通鑑紀事本末·楊萬里序", "章大醇·重刻通鑑紀事本末序", "宋史·卷389·袁樞傳"]
+    status: draft
+
+  - id: cn.1175-jinsi-lu
+    type: belief
+    topics: [thought-arts]
+    title: "朱熹和呂祖謙編一本理學入門書"
+    start: "~1175-05"
+    place: cn.hanquan-academy-jianyang
+    importance: 1
+    people: [朱熹, 呂祖謙]
+    evidence: [inscription]
+    kid: "古人的書太多，初學的人從哪裡讀起？朱熹和呂祖謙挑出容易入手的段落，把想問題、待人做事的道理編成《近思錄》。"
+    detail: "朱熹序署淳熙二年夏，記呂祖謙來寒泉精舍，同讀周敦頤、張載、程顥、程頤的書。五月為夏季代表，後續仍有書信商訂。"
+    sources: ["朱熹、呂祖謙·近思錄·朱熹序", "晦庵集·答呂伯恭"]
+    status: draft
+
+  - id: cn.1176-jiang-kui-yangzhou
+    type: work
+    topics: [thought-arts]
+    title: "姜夔替戰後的揚州寫一首詞"
+    start: "1176-11"
+    place: cn.guangling-city
+    importance: 2
+    people: [姜夔]
+    evidence: [inscription]
+    kid: "姜夔冒著寒氣來到揚州。眼前是空城和野草，他把一路聽到的角聲、看到的景色寫進〈揚州慢〉。"
+    detail: "詞序自署淳熙丙申至日，對應淳熙三年農曆十一月冬至。作者自編詞集還保存了譜字。"
+    sources: ["姜夔·白石道人歌曲·揚州慢並序"]
+    status: draft
+
+  - id: cn.1178-lingwai-daida
+    type: science
+    topics: [tech]
+    title: "周去非把嶺南見聞編成書"
+    start: "1178-11"
+    place: cn.wenzhou-wudai
+    importance: 2
+    people: [周去非]
+    evidence: [inscription]
+    kid: "山那邊怎麼去？海上有哪些地方？周去非把在廣西任官時的見聞、聽來的風俗與物產寫在一起。"
+    detail: "自序署淳熙戊戌長至日，對應淳熙五年冬至。任官桂林、欽州時隨事筆記，東歸編成，地圖取歸居永嘉的溫州，序未署具體作處。"
+    sources: ["周去非·嶺外代答·自序、地理門"]
+    status: draft
+
+  - id: cn.1180-dazu-baodingshan
+    type: building
+    topics: [tech, thought-arts]
+    title: "大足工匠把整排故事刻進石壁"
+    start: "~1180"
+    end: "~1250"
+    place: cn.baodingshan-dazu-song
+    importance: 2
+    people: [趙智鳳, 寶頂山石雕工匠]
+    evidence: [archaeology, inscription]
+    kid: "在寶頂山，工匠把佛像和一幕幕故事刻進崖壁。你沿著石壁走，就像在看一幅幅連起來的大圖。"
+    detail: "大足石刻申遺資料將寶頂山主要營造繫於南宋晚期，以十二世紀末至十三世紀中葉作約略區間。趙智鳳主持，石刻分階段完成。"
+    sources: ["UNESCO·大足石刻申遺檔案·寶頂山", "大足石刻研究院·寶頂山石窟題刻與調查資料"]
+    status: draft
+
+  - id: cn.1181-lu-jiuyuan-bailudong
+    type: belief
+    topics: [thought-arts]
+    title: "陸九淵到白鹿洞書院講義和利"
+    start: "1181-02"
+    place: cn.bailudong
+    importance: 2
+    people: [陸九淵, 朱熹]
+    evidence: [inscription, record]
+    kid: "陸九淵請學生想想，做一件事時，心裡先想的是應不應該，還是對自己有沒有好處。朱熹把這篇講義留下來。"
+    detail: "《陸九淵集》收〈白鹿洞書院講義〉和年譜。淳熙八年二月到南康拜訪朱熹，講《論語》義利章，與鵝湖之會為不同會面。"
+    sources: ["陸九淵集·白鹿洞書院講義、年譜", "晦庵集·跋陸子靜白鹿洞書堂講義"]
+    status: draft
+
+  - id: cn.1182-fuzhou-sanshan-zhi
+    type: science
+    topics: [tech]
+    title: "福州把城門、橋梁和渡口寫進地志"
+    start: "~1182"
+    place: cn.fuzhou-tang
+    importance: 3
+    people: [梁克家, 福州修志者]
+    evidence: [inscription]
+    kid: "福州人把城裡的路、城門和橋一一記下，還寫了江水怎麼漲落。今天讀這本書，還能找出許多老地名。"
+    detail: "梁克家序繫淳熙九年，取初成書年份；今本有後續增補。卷四至卷六記坊巷、橋渡、驛路和江潮海道。"
+    sources: ["梁克家·三山志·自序、地理類"]
+    status: draft
+
+  - id: cn.1183-nanhai-shipwreck
+    type: journey
+    topics: [tech]
+    title: "南海一號把一船宋代貨物留在海底"
+    start: "~1183"
+    place: cn.nanhai-one-chuanshan
+    importance: 1
+    people: [南海一號船員, 遠洋商人]
+    evidence: [archaeology, inscription]
+    kid: "一艘載著瓷碗、罐子和其他貨物的船沉在海裡。考古人員找到刻著年份的罐子，才知道船在那一年或之後沉沒。"
+    detail: "川山群島海域出水醬釉罐有淳熙十年印文，並見癸卯墨書，提供出航和沉沒不早於 1183 年的線索。此年為下限及地圖代表，沉沒確日與原訂目的港未定。"
+    sources: ["南海Ⅰ號沉船考古報告之一·1989～2004年調查", "廣東省文物考古研究院·南海Ⅰ號沉船年代研究"]
+    status: draft
+
+  - id: cn.1183-wuyi-academy
+    type: belief
+    topics: [thought-arts]
+    title: "朱熹在武夷山有了講學的地方"
+    start: "1183-04-16"
+    place: cn.wuyi-academy-yinping
+    importance: 2
+    people: [朱熹, 武夷精舍學生]
+    evidence: [inscription, record]
+    kid: "朱熹在溪邊山腳蓋了幾間房。有地方讀書講課，也有地方讓遠道來的學生和朋友住下。"
+    detail: "朱熹《武夷精舍雜詠》序記隱屏峰下精舍於淳熙十年四月既望落成，隨即遷居，後續多年於此講學。"
+    sources: ["晦庵集·武夷精舍雜詠並序", "韓元吉·武夷精舍記"]
+    status: draft
+
+  - id: cn.1186-fan-farm-poems
+    type: work
+    topics: [thought-arts]
+    title: "范成大把一年的農村生活寫進詩"
+    start: "~1186"
+    place: cn.shihu-suzhou
+    importance: 2
+    people: [范成大]
+    evidence: [inscription]
+    kid: "有人白天除草、晚上搓麻線，孩子也學著在樹蔭下種瓜。范成大把四季看到的這些小事寫成六十首詩。"
+    detail: "《四時田園雜興》自序稱歸石湖後終歲得六十篇。據晚年行跡常繫淳熙十三年前後，確切起訖未詳。"
+    sources: ["范成大·石湖居士詩集·四時田園雜興並序", "宋史·卷386·范成大傳"]
+    status: draft
+
+  - id: cn.1186-lu-you-shufen
+    type: work
+    topics: [thought-arts]
+    title: "陸游在〈書憤〉裡想起從軍時光"
+    start: "~1186-02"
+    place: cn.shanyin
+    importance: 2
+    people: [陸游]
+    evidence: [inscription]
+    kid: "陸游在家鄉回想從前。他把雪夜裡的戰船、秋風裡的騎兵寫進詩，還想著自己能為國家做些什麼。"
+    detail: "據《劍南詩稿》編次繫淳熙十三年春山陰閒居，二月作春季代表。詩裡的瓜洲、大散關是回顧的地名。"
+    sources: ["陸游·劍南詩稿·書憤", "宋史·卷395·陸游傳"]
+    status: draft
+
+  - id: cn.1187-lu-xiangshan
+    type: belief
+    topics: [thought-arts]
+    title: "陸九淵在象山教學生自己想"
+    start: "~1187"
+    end: "~1191"
+    place: cn.xiangshan-academy-guixi
+    importance: 2
+    people: [陸九淵, 彭世昌]
+    evidence: [record, inscription]
+    kid: "山上有個講學的地方，陸九淵常用問答帶學生思考。他希望學生回頭看看自己心裡的想法，也把道理用在生活裡。"
+    detail: "年譜繫淳熙十四年起於貴溪應天山講學，至紹熙二年赴荊門。講席形成有過程，月份未據，以應天山的象山精舍一帶定位。"
+    sources: ["陸九淵集·語錄、年譜", "宋史·卷434·陸九淵傳"]
+    status: draft
+
+  - id: cn.1188-xin-qiji-huangsha
+    type: work
+    topics: [thought-arts]
+    title: "辛棄疾把青蛙聲寫進夜行詞"
+    start: "~1188-06"
+    place: cn.huangsha-shangrao-song
+    importance: 2
+    people: [辛棄疾]
+    evidence: [inscription]
+    kid: "月光下，辛棄疾經過黃沙道，聞到稻花香，還聽見一片蛙叫。這一夜的鄉村聲音，都進了他的詞。"
+    detail: "詞題明記黃沙道中。取淳熙末期上饒閒居年份和詩境所示夏季作代表，無法從詞確定作年與具體行走路段。"
+    sources: ["辛棄疾·稼軒長短句·西江月夜行黃沙道中", "鄧廣銘·稼軒詞編年箋注"]
+    status: draft
+
+  - id: cn.1189-zhu-xi-daxue
+    type: work
+    topics: [thought-arts]
+    title: "朱熹把《大學》分章寫註解"
+    start: "1189-02"
+    place: cn.wuyi-academy-yinping
+    importance: 1
+    people: [朱熹]
+    evidence: [inscription]
+    kid: "朱熹替《大學》分章，還在古文旁寫下自己的解說。後來讀「四書」的人，常會一起讀這些註解。"
+    detail: "〈大學章句序〉署淳熙己酉二月甲子。以當時武夷講學地定位，序文未署執筆處。《四書章句集注》各書成稿和修訂時間不一。"
+    sources: ["朱熹·四書章句集注·大學章句序", "王懋竑·朱子年譜"]
+    status: draft
+
+  - id: cn.1189-yang-wanli-huai
+    type: work
+    topics: [thought-arts]
+    title: "楊萬里寫淮河兩岸的船"
+    start: "~1189-12"
+    place: cn.sizhou-huai
+    importance: 2
+    people: [楊萬里]
+    evidence: [inscription, record]
+    kid: "楊萬里坐船來到宋、金交界的淮河。他看見兩岸船隻少有往來，水鳥卻能自在飛過，於是把這個畫面寫進詩裡。"
+    detail: "據《朝天續集》詩作編次與接伴金國賀正使的行程繫淳熙十六年冬。地圖取詩中洪澤、淮河兩段附近的泗州水陸節點，確切泊處不詳。"
+    sources: ["楊萬里·誠齋集·朝天續集·初入淮河四絕句", "宋史·卷433·楊萬里傳"]
+    status: draft
+
+  - id: cn.1191-jianyang-printing
+    type: invention
+    topics: [tech]
+    title: "建陽書坊刻印字小又清楚的書"
+    start: "~1191"
+    place: cn.shufang-jianyang-song
+    importance: 2
+    people: [余仁仲, 建陽刻書工匠]
+    evidence: [inscription]
+    kid: "余仁仲的書坊把經書和註解刻在同一頁。大字是正文，小字是解說，讀的人可以一邊看一邊查。"
+    detail: "取傳世紹熙二年萬卷堂家塾刊《春秋公羊經傳解詁》的版本年，月未據。地圖用建陽崇化里書坊聚落定位。"
+    sources: ["國家圖書館·春秋公羊經傳解詁宋紹熙二年余仁仲萬卷堂刻本", "國家圖書館·宋余仁仲萬卷堂家塾刻本禮記"]
+    status: draft
+
+  - id: cn.1191-jiang-kui-plum-songs
+    type: work
+    topics: [thought-arts]
+    title: "姜夔在石湖寫兩首梅花曲"
+    start: "~1191-11"
+    place: cn.shihu-suzhou
+    importance: 2
+    people: [姜夔, 范成大]
+    evidence: [inscription]
+    kid: "姜夔冒雪來訪范成大，寫了〈暗香〉和〈疏影〉。范成大喜歡這兩支曲子，還請樂工唱給大家聽。"
+    detail: "兩曲共同小序稱辛亥之冬來石湖，對應紹熙二年，十一月作冬季代表。詞譜與詞句同存，後世關於歌者姓名的故事另有來源。"
+    sources: ["姜夔·白石道人歌曲·暗香、疏影並序"]
+    status: draft
+
+  - id: cn.1194-zhu-xi-kaoting
+    type: belief
+    topics: [thought-arts]
+    title: "朱熹在考亭增設講學的房舍"
+    start: "~1194"
+    place: cn.kaoting-academy-jianyang
+    importance: 2
+    people: [朱熹, 考亭門人]
+    evidence: [record, inscription]
+    kid: "來向朱熹請教的人漸漸多了。他在考亭增設能聚在一起讀書、發問的房舍，學生也把聽到的話記下來。"
+    detail: "據年譜及同時期文集，朱熹在考亭定居後，紹熙五年增建竹林精舍，後名滄洲精舍。以設置年份定位，月份未據。"
+    sources: ["王懋竑·朱子年譜", "晦庵集·滄洲精舍告先聖文", "朱子語類"]
+    status: draft
+
+  - id: cn.1197-li-di-flowers
+    type: work
+    topics: [thought-arts]
+    title: "李迪畫下從白變紅的芙蓉"
+    start: "~1197"
+    place: cn.linan-song
+    importance: 2
+    people: [李迪]
+    evidence: [inscription]
+    kid: "這種芙蓉早上開時是白的，晚些時候會泛紅。李迪畫了兩張，把同一種花不同時候的樣子留下來。"
+    detail: "東京國立博物館藏兩幅均有慶元丁巳年款，無月。地圖取李迪供職的臨安宮廷，畫作未題確切執筆處。"
+    sources: ["東京國立博物館·李迪紅白芙蓉圖", "夏文彥·圖繪寶鑑·李迪"]
+    status: draft
+
+  - id: cn.1200-xixia-wooden-type
+    type: invention
+    topics: [tech, thought-arts]
+    title: "西夏工匠用一個個木字印佛經"
+    start: "~1200"
+    place: cn.baisigou-pagoda-xixia
+    importance: 2
+    people: [西夏譯經者, 西夏印書工匠]
+    evidence: [archaeology, inscription]
+    kid: "工匠把一個個木字排在一起印一頁。印完可以把字拆下，再排成另外一頁。賀蘭山出土的西夏文佛經留下了這種做法的線索。"
+    detail: "《吉祥遍至口和本續》出土於拜寺溝方塔，研究據字形、行列及版面特徵判定為木活字本。取十二世紀晚期至十三世紀初的代表年。地圖標出土地，刻印作坊與確年未定。"
+    sources: ["寧夏回族自治區文物考古研究所·拜寺溝西夏方塔", "牛達生·西夏文佛經《吉祥遍至口和本續》木活字印本研究"]
+    status: draft
+
+  - id: cn.1200-hutian-qingbai
+    type: invention
+    topics: [tech]
+    title: "景德鎮窯工燒出透亮的青白瓷"
+    start: "~1200"
+    place: cn.hutian-kiln-jingdezhen
+    importance: 2
+    people: [湖田窯工匠]
+    evidence: [archaeology]
+    kid: "在景德鎮，窯工把碗做得很薄，加上一層淡淡的青白釉。光照過來時，薄的地方有點透亮。"
+    detail: "依湖田窯址宋代地層所見青白釉瓷、窯具與裝燒痕跡，約取十二、十三世紀之交。青白瓷早已燒造，這裡呈現南宋的製作。"
+    sources: ["江西省文物考古研究所、景德鎮民窯博物館·景德鎮湖田窯址：1988～1999年考古發掘報告"]
+    status: draft
+
+  - id: cn.1205-ma-yuan-stamping-song
+    type: work
+    topics: [thought-arts]
+    title: "馬遠畫農人踏著拍子唱歌"
+    start: "~1205"
+    place: cn.linan-song
+    importance: 2
+    people: [馬遠, 趙擴]
+    evidence: [inscription]
+    kid: "山腳下，幾個人邊走邊唱，腳步像在打拍子。畫的上方還有宋寧宗抄的一首詩，寫雨後田裡的好光景。"
+    detail: "《踏歌圖》有馬遠款及寧宗題詩。取寧宗朝宮廷作畫時段的代表年，確切年、月及執筆地無款，地圖取宮廷所在。"
+    sources: ["故宮博物院·馬遠踏歌圖軸"]
+    status: draft
+
+  - id: cn.1205-xin-qiji-beigu
+    type: work
+    topics: [thought-arts]
+    title: "辛棄疾登北固亭，寫下京口懷古"
+    start: "~1205"
+    place: cn.jingkou
+    importance: 1
+    people: [辛棄疾]
+    evidence: [inscription, record]
+    kid: "辛棄疾登上亭子，望著眼前的長江。他想到以前在這裡起家的英雄，也想起自己年輕時見過的戰火。"
+    detail: "詞題明記京口北固亭，通常繫鎮江任內的開禧元年前後，作月無定論。既有任命事件另記嘉泰四年。"
+    sources: ["辛棄疾·稼軒長短句·永遇樂京口北固亭懷古", "宋史·卷401·辛棄疾傳"]
+    status: draft
+
+  - id: cn.1209-lu-you-shier
+    type: work
+    topics: [thought-arts]
+    title: "陸游用〈示兒〉留下最後的心願"
+    start: "~1209-12"
+    place: cn.shanyin
+    importance: 1
+    people: [陸游]
+    evidence: [inscription, record]
+    kid: "陸游年老時寫一首詩給兒子們。他盼望南北有一天能重歸一個朝廷，那天到了，請家人把消息告訴他。"
+    detail: "〈示兒〉在《劍南詩稿》末卷，繫嘉定二年臘月山陰病中。詩無確日，對讀陸游卒年與詩稿編次，當年臘月部分落在西曆 1210 年。"
+    sources: ["陸游·劍南詩稿·卷85·示兒", "宋史·卷395·陸游傳"]
+    status: draft
+
+  - id: cn.1210-li-song-vendor
+    type: work
+    topics: [thought-arts]
+    title: "李嵩畫出提著百貨上門的貨郎"
+    start: "~1210"
+    place: cn.linan-song
+    importance: 2
+    people: [李嵩]
+    evidence: [inscription]
+    kid: "一個貨郎挑來滿滿兩擔貨，孩子都湊過來看。仔細找，還能在樹幹上看到小小的「三百件」。"
+    detail: "臺北故宮藏〈市擔嬰戲〉有嘉定庚午名款，與北京故宮所藏嘉定四年〈貨郎圖〉之作年不同。臨安為其畫院活動的代表點。"
+    sources: ["國立故宮博物院·名賢妙蹟冊·宋李嵩市擔嬰戲"]
+    status: draft
+
+  - id: cn.1215-xia-gui-landscape
+    type: work
+    topics: [thought-arts]
+    title: "展開夏珪的畫卷，沿江看山"
+    start: "~1215"
+    place: cn.linan-song
+    importance: 2
+    people: [夏珪]
+    evidence: [inscription, record]
+    kid: "畫卷一段段打開，近處是濃墨畫的石頭，遠處只剩淡淡的山。大片留白讓人好像在看江面的霧。"
+    detail: "國立故宮將無作者年款的《溪山清遠》列為夏珪作品，作者判斷主要依風格，確年和作地未定。取寧宗朝畫院活動的代表年及臨安定位。"
+    sources: ["國立故宮博物院·宋夏珪溪山清遠卷", "夏文彥·圖繪寶鑑·夏珪"]
+    status: draft
+
+  - id: cn.1217-yuan-haowen-poetry
+    type: work
+    topics: [thought-arts]
+    title: "元好問用三十首小詩談怎樣寫詩"
+    start: "~1217"
+    place: cn.sanxiang-yiyang-jin
+    importance: 2
+    people: [元好問]
+    evidence: [inscription]
+    kid: "元好問讀過許多人的詩。他用自己的小詩來評別人的詩，談哪些句子自然，哪些寫法值得學。"
+    detail: "《遺山集》題下自記丁丑歲三鄉作，對應金貞祐五年或改元後興定元年，月份未詳。三鄉在今河南宜陽。"
+    sources: ["元好問·遺山集·論詩三十首"]
+    status: draft
+
+  - id: cn.1220-longquan-celadon
+    type: invention
+    topics: [tech]
+    title: "龍泉窯把瓷器燒成像玉的青色"
+    start: "~1220"
+    place: cn.dayao-kilns-longquan
+    importance: 2
+    people: [龍泉大窯工匠]
+    evidence: [archaeology]
+    kid: "龍泉窯工讓瓷器表面覆上一層青釉。燒好後，有的淡青，有的濃綠，摸起來光滑得像玉。"
+    detail: "大窯窯址考古及胎釉檢測見南宋青瓷工藝發展，粉青、梅子青等樣品的分期各異。取十三世紀前期代表窯業發展，非某一種釉的初燒日。"
+    sources: ["浙江省文物考古研究所·龍泉大窯楓洞岩窯址考古發掘報告", "龍泉窯青瓷胎釉的無損分析研究"]
+    status: draft
+
+  - id: cn.1225-dogen-tiantong
+    type: journey
+    topics: [thought-arts]
+    title: "日本僧人道元在天童寺向如淨學禪"
+    start: "~1225"
+    place: cn.tiantong-temple-song
+    importance: 2
+    people: [道元, 如淨]
+    evidence: [inscription, record]
+    kid: "日本來的道元走訪宋朝寺院，到了天童寺就跟如淨打坐、問問題。他回日本後也用這些方法教人學禪。"
+    detail: "《寶慶記》保存道元在宋與如淨的問答。寶慶元年道元至天童山見如淨，兩人往來延續至道元返日，初見月不確定。"
+    sources: ["道元·寶慶記", "如淨·天童如淨禪師語錄", "大本山永平寺·道元禪師"]
+    status: draft
+
+  - id: cn.1225-zhu-fan-zhi
+    type: science
+    topics: [tech]
+    title: "泉州官員向海商打聽遠方港口"
+    start: "1225-09"
+    place: cn.quanzhou-tang
+    importance: 1
+    people: [趙汝适, 泉州海商]
+    evidence: [inscription, record]
+    kid: "趙汝适請遠航的商人講各地的故事，再把港口、航程和香料等貨物編進《諸蕃志》。"
+    detail: "趙汝适任福建路市舶提舉時在泉州訪問商旅，並參考《嶺外代答》等舊書。《諸蕃志》自序署寶慶元年九月。"
+    sources: ["趙汝适·諸蕃志·自序、志國、志物", "泉州海外交通史博物館·泉州市舶司遺址"]
+    status: draft
+
+  - id: cn.1228-kaiyuan-twin-pagodas
+    type: building
+    topics: [tech]
+    title: "泉州開元寺把兩座塔改成石塔"
+    start: "~1228"
+    end: "~1250"
+    place: cn.kaiyuan-temple-quanzhou
+    importance: 2
+    people: [泉州開元寺工匠, 僧人與施主]
+    evidence: [record, inscription, archaeology]
+    kid: "木塔會在火災中燒壞。工匠把一塊塊石頭搭起來，做出像木樓一樣有屋簷、有窗洞的石塔。"
+    detail: "開元寺西塔仁壽塔約在紹定元年至嘉熙元年改石構，東塔鎮國塔自嘉熙二年開工，常繫淳祐十年竣工，亦有較早完成的口徑。此處涵蓋前後兩塔改石構的工程。"
+    sources: ["泉州開元寺志·東西塔", "UNESCO·泉州：宋元中國的世界海洋商貿中心·開元寺申遺檔案"]
+    status: draft
+
+  - id: cn.1229-pingjiang-map
+    type: science
+    topics: [tech]
+    title: "平江人把一整座城刻上石碑"
+    start: "~1229"
+    place: cn.pingjiang-yuan
+    importance: 2
+    people: [李壽朋, 平江繪圖與刻碑工匠]
+    evidence: [inscription, record]
+    kid: "在地圖上能找到水道、橋、城門和街巷。平江人把它刻在石碑上，今天還能拿來比對蘇州的老街。"
+    detail: "《平江圖》碑以紹定二年李壽朋任內重修坊市的文獻繫年，月未明。現存圖碑後世曾重剔，地圖取南宋平江城。"
+    sources: ["平江圖碑", "范成大·吳郡志·官宇及趙汝談序", "蘇州碑刻博物館·平江圖"]
+    status: draft
+
+  - id: cn.1237-goryeo-tripitaka-woodblocks
+    type: invention
+    topics: [tech, thought-arts]
+    title: "高麗工匠用木板重刻佛經"
+    start: "~1237"
+    end: "~1248"
+    place: cn.ganghwa
+    importance: 2
+    people: [高麗高宗, 大藏都監工匠]
+    evidence: [inscription, record]
+    kid: "舊經版在戰爭中毀了，高麗人重新在木板上刻字。每塊板都能一印再印，許多木板一直保存到今天。"
+    detail: "據《高麗史》及刊記，重刻工程約在 1237 至 1248 年，也有以發願或完成儀式繫 1236 至 1251 年的口徑。江華島是大藏都監的朝廷據點，另有分司，經板今藏海印寺。"
+    sources: ["高麗史·高宗世家", "大藏都監·大藏目錄·1248年刊記", "UNESCO·海印寺大藏經板與藏經板庫"]
+    status: draft
+
+  - id: cn.1241-lizong-confucian-temple
+    type: belief
+    topics: [thought-arts]
+    title: "宋理宗下令把朱熹等五人列入孔廟祭祀"
+    start: "1241-01"
+    place: cn.linan-song
+    importance: 2
+    people: [趙昀, 周敦頤, 程顥, 程頤, 張載, 朱熹]
+    evidence: [record]
+    kid: "孔廟祭祀孔子，也紀念一些後來的老師。宋理宗下令把朱熹和四位北宋學者一起列入，讀書人也更常讀他們的書。"
+    detail: "《宋史·理宗紀》淳祐元年正月載詔令，以周敦頤、張載、程顥、程頤、朱熹從祀，後又黜王安石。此點是出令的臨安。"
+    sources: ["宋史·卷43·理宗本紀三", "王應麟·玉海·淳祐御製道統十三贊"]
+    status: draft
+
+  - id: cn.1243-wuzhun-wood-letter
+    type: work
+    topics: [thought-arts]
+    title: "徑山僧人寫信謝日本送來木板"
+    start: "~1243"
+    place: cn.jingshan-temple-song
+    importance: 2
+    people: [無準師範, 圓爾]
+    evidence: [inscription]
+    kid: "徑山寺失火後，日本僧人圓爾送來木板幫忙重建。無準師範寫信道謝，這封信後來也在日本保存下來。"
+    detail: "東京國立博物館藏〈板渡墨蹟〉內容關乎淳祐二年徑山火災後圓爾贈板，原件無年款，取次年作為重建往還的代表年。"
+    sources: ["東京國立博物館·無準師範墨蹟尺牘（板渡墨蹟）", "徑山志"]
+    status: draft
+
+  - id: cn.1247-suzhou-star-stele
+    type: science
+    topics: [tech]
+    title: "蘇州人把星空刻上石碑"
+    start: "~1247"
+    place: cn.suzhou-confucian-site-song
+    importance: 2
+    people: [黃裳, 王致遠, 刻碑工匠]
+    evidence: [inscription]
+    kid: "抬頭看夜空，星星多得數不清。蘇州的一塊石碑把星星和星群刻下來，讓人白天也能對著圖學。"
+    detail: "圖依黃裳約紹熙元年所繪，王致遠於淳祐七年在平江府學刻石，月份未詳，與地理圖、帝王紹運圖為同年刻成。"
+    sources: ["蘇州天文圖碑·題識", "中央研究院·天文圖拓片", "蘇州碑刻博物館·宋代石刻"]
+    status: draft
+
+  - id: cn.1247-qin-jiushao-math
+    type: science
+    topics: [tech]
+    title: "秦九韶用算術解測地、量雨的問題"
+    start: "1247-09"
+    place: cn.huzhou-tang
+    importance: 1
+    people: [秦九韶]
+    evidence: [inscription, record]
+    kid: "一塊田有多大？幾場雨各下了多少？秦九韶把不同的難題和解法寫進《數書九章》，一步步給讀者看。"
+    detail: "自序署淳祐七年九月。據秦九韶行跡研究，取其在湖州居喪時期編成的說法，序文未署執筆地。書中還有大衍求一和高次方程數值解法。"
+    sources: ["秦九韶·數書九章·自序、田域類、天時類", "嚴敦傑·秦九韶年譜"]
+    status: draft
+
+  - id: cn.1247-song-ci-xiyuan
+    type: science
+    topics: [tech]
+    title: "宋慈寫書教官員查驗線索"
+    start: "~1247-12"
+    place: cn.tanzhou-song
+    importance: 1
+    people: [宋慈]
+    evidence: [inscription]
+    kid: "遇到疑難案件，宋慈提醒官員要到現場仔細查看，還要對照幾種線索。他把查驗方法寫成《洗冤集錄》。"
+    detail: "宋慈序署淳祐丁未嘉平節前十日，記刊於湖南憲治。地圖取潭州湖南提刑活動地，十二月作冬末位置。今存早期版本為元刻。"
+    sources: ["宋慈·洗冤集錄·自序", "北京大學圖書館·元刊宋提刑洗冤集錄"]
+    status: draft
+
+  - id: cn.1249-yuan-haowen-zhongzhou
+    type: work
+    topics: [thought-arts]
+    title: "元好問把金朝人的詩和生平編成書"
+    start: "~1249"
+    place: cn.shan-yun
+    importance: 2
+    people: [元好問, 嚴忠濟]
+    evidence: [inscription, record]
+    kid: "金朝滅亡後，元好問到處收集前人的詩，還替一些作者寫小傳。後來的人讀這本書，就能知道詩是誰寫的。"
+    detail: "《中州集》元好問引繫己酉，取 1249 年東平刊刻階段。編纂橫跨多地，東平標印行節點，月份未詳。"
+    sources: ["元好問·中州集·引", "郝經·遺山先生墓銘"]
+    status: draft
+
+  - id: cn.1256-wen-tianxiang-examination
+    type: work
+    topics: [thought-arts]
+    title: "文天祥在殿試寫下治國的想法"
+    start: "~1256-05"
+    place: cn.linan-song
+    importance: 3
+    people: [文天祥, 趙昀]
+    evidence: [inscription, record]
+    kid: "文天祥到臨安參加由皇帝主持的考試。他寫出自己認為朝廷該做的事，最後拿到第一名。"
+    detail: "《宋史》文天祥傳稱對策萬餘言，理宗親擢第一。以寶祐四年五月該科授第為代表，御試策寫作日未定。"
+    sources: ["文天祥·御試策", "宋史·卷44·理宗本紀四", "宋史·卷418·文天祥傳"]
+    status: draft
+
+  - id: cn.1261-yang-hui-jiuzhang
+    type: science
+    topics: [tech]
+    title: "楊輝用圖解說算術題"
+    start: "~1261"
+    place: cn.linan-song
+    importance: 2
+    people: [楊輝, 賈憲]
+    evidence: [inscription]
+    kid: "看不懂一長串算式時，看看圖也許就懂了。楊輝替古老的算術書加上解題方法，還畫出像三角形的數字排列。"
+    detail: "《詳解九章算法》著錄成於景定二年，書引賈憲增乘開方圖。年月取年，臨安為錢塘人楊輝的活動代表地，書未署確切編寫地。"
+    sources: ["楊輝·詳解九章算法·纂類", "永樂大典·引詳解九章算法"]
+    status: draft
+
+  - id: cn.1268-linan-gazetteer
+    type: science
+    topics: [tech]
+    title: "臨安把宮殿、橋和街道編進地方志"
+    start: "~1268"
+    place: cn.linan-song
+    importance: 2
+    people: [潛說友, 臨安修志者]
+    evidence: [inscription, record]
+    kid: "想知道城門開在哪裡、橋有幾座，可以翻臨安的地方志。這本書還記下街巷、水道和城外的山。"
+    detail: "以潛說友咸淳四年任知臨安府時主持纂修之繫年定位，約值任內，確切成書月未據。書中行在錄與府志合編，保存都城及附近地理。"
+    sources: ["潛說友·咸淳臨安志·序、行在錄、府志"]
+    status: draft
+
+  - id: cn.1271-quanzhou-ship-compartments
+    type: invention
+    topics: [tech]
+    title: "泉州灣的宋船有十三個船艙"
+    start: "~1271"
+    place: cn.houzhu-ship-quanzhou
+    importance: 2
+    people: [泉州船匠, 泉州灣海船船員]
+    evidence: [archaeology, inscription]
+    kid: "工匠在船裡裝上隔板，像給貨物分成十三間房。海船回到泉州灣，船艙裡還留著香料和其他貨品。"
+    detail: "後渚出土船體有十二道隔艙板，分十三艙。以船上晚期咸淳元寶作年代線索，取 1270 年代初的代表位置，擱淺或沉埋確年存疑。"
+    sources: ["泉州灣宋代海船發掘與研究", "泉州海外交通史博物館·泉州灣宋代海船"]
+    status: draft
+
+  - id: cn.1275-yang-hui-magic-squares
+    type: science
+    topics: [tech]
+    title: "楊輝把數字排成加起來一樣的方陣"
+    start: "~1275"
+    place: cn.linan-song
+    importance: 2
+    people: [楊輝]
+    evidence: [inscription]
+    kid: "把一到九放進九格，能讓每一排加起來都一樣嗎？楊輝的書畫了這樣的數字方陣，還有格子更多的版本。"
+    detail: "《續古摘奇算法》自序傳本繫德祐乙亥元年。楊輝自署錢塘，臨安為區域代表，月份未據。"
+    sources: ["楊輝·續古摘奇算法·縱橫圖", "聽春笑·楊輝的六階幻方"]
+    status: draft
+
+  - id: cn.1276-yuan-calendar-project
+    type: science
+    topics: [tech]
+    title: "元朝召集學者重算曆法"
+    start: "~1276"
+    place: cn.dadu-yuan
+    importance: 2
+    people: [忽必烈, 許衡, 王恂, 郭守敬]
+    evidence: [record]
+    kid: "舊曆用久了，算出的節氣開始和觀測不合。元朝找來懂算術和看星的人，重新測量、計算。"
+    detail: "《元史·曆志》繫至元十三年詔改曆，命許衡、王恂、郭守敬等參修。取新曆計畫啟動年，月份未據，後來《授時曆》頒行已超出南宋時間軸。"
+    sources: ["元史·曆志·授時曆議", "元史·卷164·郭守敬傳"]
+    status: draft
+
+  - id: cn.1276-wen-guide-book
+    type: work
+    topics: [thought-arts]
+    title: "文天祥把一路寫的詩編成《指南錄》"
+    start: "1276-05"
+    place: cn.fuzhou-tang
+    importance: 2
+    people: [文天祥]
+    evidence: [inscription]
+    kid: "從江邊逃到海上，文天祥一路把見聞寫成詩。到了福州，他整理這些詩，好讓家人以後知道他走過哪裡。"
+    detail: "《指南錄後序》以來三山結束行程分卷，自署夏五月改元景炎。地圖取福州，三山是福州別稱，確切執筆處無詳址。"
+    sources: ["文天祥·指南錄後序"]
+    status: draft
+
+  - id: cn.1279-wen-lingding-poem
+    type: work
+    topics: [thought-arts]
+    title: "文天祥在船上寫〈過零丁洋〉"
+    start: "1279-01-12"
+    place: cn.lingding-estuary-song
+    importance: 2
+    people: [文天祥]
+    evidence: [inscription, record]
+    kid: "文天祥被俘後，船經過零丁洋。他寫下一首詩，回想自己走過的路，也寫下想讓後人記住的心意。"
+    detail: "《指南後錄》卷三題下自述第一卷起正月十二日賦〈零丁洋〉。《宋史》載張弘範索招降書時文天祥以該詩相示。地圖標洋面代表點。"
+    sources: ["文天祥·指南後錄·過零丁洋、卷三題記", "宋史·卷418·文天祥傳"]
+    status: draft

@@ -174,6 +174,9 @@ events:
 
   - id: cn.1219-first-western-expedition
     type: story
+    topics: [power]
+    people: [鐵木真, 木華黎]
+    evidence: [record]
     title: "成吉思汗第一次西征"
     start: "~1219-06"
     place: cn.yili-valley
@@ -186,14 +189,20 @@ events:
     status: draft
 
   - id: cn.1220-qiu-chuji-summons
-    type: story
+    type: journey
+    topics: [thought-arts, tech]
+    people: [丘處機, 劉仲祿, 李志常]
+    evidence: [inscription, record]
     title: "丘處機應召向西行"
-    start: "1220-02"
+    start: "1220-01-18"
     place: cn.laizhou-song
     importance: 3
     sides:
       - {polity: cn.mongol, leaders: ["鐵木真"]}
     kid: "成吉思汗派人邀丘處機見面。丘處機從山東出發，越過草原和山地，走了很遠的路。"
+    detail: "李志常記宣使先至東萊傳旨，丘處機待上元醮後離萊，二月初已到濟陽，二月二十二日抵燕京。圖示旅行路線的華北首段。"
+    routes:
+      - {polity: cn.mongol, kind: journey, path: [cn.laizhou-song, cn.yidu-song, [117.22, 36.98], [116.30, 37.45], cn.zhongdu-jin], end: "1220-02-22", label: 入燕京}
     sources: ["元史·卷202", "長春真人西遊記·卷上"]
     status: draft
 
@@ -215,15 +224,18 @@ events:
 
   - id: cn.1222-qiu-chuji-meets-khan
     type: story
+    topics: [power, thought-arts]
+    people: [丘處機, 鐵木真, 李志常]
+    evidence: [inscription, record]
     title: "丘處機在西方見到成吉思汗"
-    start: "~1222-04"
-    place: cn.central-asia-road
+    start: "1222-04-05"
+    place: cn.parwan-hindu-kush-qiu
     importance: 3
     sides:
       - {polity: cn.mongol, leaders: ["鐵木真", "丘處機"]}
     kid: "丘處機走了很遠才見到成吉思汗。他和大汗談養生與治理，後來回到華北。"
-    detail: "會見地在今日阿富汗附近，地圖取西南方向；以歲次紀年，月份約略。"
-    sources: ["元史·卷202", "長春真人西遊記·卷下"]
+    detail: "《長春真人西遊記》卷上記壬午四月初五在行宮初見，卷下另載秋季數次談道。初會地取今阿富汗帕爾旺、興都庫什山南麓地望，行宮確址未定。"
+    sources: ["元史·卷202", "長春真人西遊記·卷下", "長春真人西遊記·卷上"]
     status: draft
 
   - id: cn.1223-muqali-dies
