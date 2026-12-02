@@ -1,0 +1,707 @@
+events:
+  - id: tw.1945-ntu-established
+    type: founding
+    title: "國立臺灣大學成立"
+    start: "1945-11-15"
+    place: tw.ntu
+    importance: 2
+    topics: ["tech"]
+    people: ["羅宗洛"]
+    evidence: ["record"]
+    kid: "戰後，臺北帝國大學由中華民國政府接收並改名為國立臺灣大學。原有的校舍、藏書和研究設備繼續供師生使用。"
+    detail: "接收與改名之後，各學院的人員和課程也陸續調整。"
+    sources: ["國立臺灣大學〈臺大校史〉","國家檔案管理局〈臺灣接收工作〉"]
+    status: draft
+
+  - id: tw.1946-mandarin-promotion
+    type: politics
+    title: "戰後推行國語"
+    start: "1946-04-02"
+    place: tw.taipei
+    importance: 1
+    topics: ["power","thought-arts"]
+    people: ["魏建功"]
+    evidence: ["record"]
+    kid: "政府成立國語推行委員會，透過學校和廣播教大家說國語。後來部分學校限制學生說自己的母語，不同語言在公共場合出現的機會也變少。"
+    detail: "以臺灣省國語推行委員會成立日入軸。初期推廣也曾利用本地語言教國語，後來學校和廣電陸續加強國語使用的要求。"
+    sources: ["國家檔案管理局〈推行國語〉","國家檔案管理局〈官方宣傳與文化活動〉"]
+    status: draft
+
+  - id: tw.1948-palace-collections-shipped
+    type: migration
+    title: "故宮等機構的部分藏品運到臺灣"
+    start: "1948-12"
+    end: "1949-02"
+    place: cn.keelung-port-roc
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["杭立武"]
+    evidence: ["record","inscription"]
+    kid: "國共內戰期間，故宮博物院等機構把部分文物、古書和檔案分批裝船運到臺灣。後來人們可以在臺灣的博物館看見一部分藏品。"
+    detail: "三批故宮文物從南京或上海出航，抵達基隆。其後暫存臺中糖廠倉庫，再移存霧峰北溝。"
+    routes:
+      - {polity: "cn.roc", kind: "migration", path: ["cn.zhongshan-dock-roc",[120.34,32.04],[122.36,31.16],[122.51,29.93],"cn.keelung-port-roc"], label: "文物海運"}
+    sources: ["國立故宮博物院〈本院沿革〉","國家檔案《中央博物院文物遷臺》相關檔案"]
+    status: draft
+
+  - id: tw.1955-tunghai-university
+    type: founding
+    title: "東海大學開學"
+    start: "1955-11"
+    place: tw.dadu-ntus
+    importance: 2
+    topics: ["tech"]
+    people: ["曾約農"]
+    evidence: ["record"]
+    kid: "東海大學在臺中的大肚臺地開始上課。這時臺灣陸續有新的大學，讓更多人有機會繼續求學。"
+    detail: "學校籌備、入學與典禮有不同時間，以創校首年開始上課的月份入軸。"
+    sources: ["東海大學〈創校歷史〉","教育部部史網站〈高等教育〉"]
+    status: draft
+
+  - id: tw.1956-taiwanese-language-film
+    type: work
+    title: "臺語電影《薛平貴與王寶釧》上映"
+    start: "1956-01-04"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["何基明","陳澄三","劉梅英"]
+    evidence: ["record"]
+    kid: "有人把歌仔戲《薛平貴與王寶釧》拍成電影。觀眾可以在戲院聽見熟悉的臺語唱腔，後來更多人投入拍攝臺語片。"
+    detail: "國家影視聽中心依當年報紙記載，1956 年 1 月 4 日在臺北的中央、大觀戲院首映。本片推動了後續臺語片拍攝。"
+    sources: ["國家電影及視聽文化中心臺語片資料《薛平貴與王寶釧》","國立臺灣歷史博物館臺語片相關典藏"]
+    status: draft
+
+  - id: tw.1956-central-cross-island-highway-start
+    type: building
+    title: "中部橫貫公路開工"
+    start: "1956-08"
+    place: tw.lishan
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "工程人員從東、西兩邊修築公路，穿過山脈和河谷。高山岩壁讓施工很辛苦，通車後，有些山區居民往返更方便了。"
+    detail: "1956 年 8 月動工，1960 年 5 月 9 日全線通車。以沿線梨山表現穿越山區。"
+    sources: ["公路局〈中橫公路〉","國家檔案管理局〈公路建設與交通〉"]
+    status: draft
+
+  - id: tw.1957-fifth-moon-first-show
+    type: work
+    title: "五月畫會首次展覽"
+    start: "1957-05"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["劉國松","郭東榮"]
+    evidence: ["record"]
+    kid: "一群年輕畫家在臺北辦展。他們試著用抽象形狀、色塊和新的筆法來表現想法，讓觀眾看到不同的畫法。"
+    detail: "日期取第一屆五月畫展。各成員風格不同，抽象表現是其中一條發展路線。"
+    sources: ["國立臺灣美術館〈五月畫會〉館藏研究","國立歷史博物館五月畫會展覽史料"]
+    status: draft
+
+  - id: tw.1957-nthu-restoration
+    type: founding
+    title: "清華大學在新竹校區開始上課"
+    start: "1957-09"
+    place: tw.nthu
+    importance: 3
+    topics: ["tech"]
+    people: ["梅貽琦"]
+    evidence: ["record"]
+    kid: "清華大學的原子科學研究所在新竹開始上課，早期先借用臺灣大學的教室。後來清大增加科系，培養了不同領域的科技人才。"
+    detail: "清華大學於 1956 年正式運作，9 月首批研究生在臺北上課。1957 年 9 月研究所遷入新竹校區。"
+    sources: ["國立清華大學〈校史〉","教育部部史網站高等教育資料"]
+    status: draft
+
+  - id: tw.1957-ton-fan-first-show
+    type: work
+    title: "東方畫會首次展覽"
+    start: "1957-11"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["蕭勤","李元佳","霍剛"]
+    evidence: ["record"]
+    kid: "跟李仲生學畫的一群年輕藝術家舉辦展覽，試著把水墨的線條、留白和新的造形方法放在同一幅畫裡。"
+    detail: "1957 年首展。作品題材與媒材並不一致，內容概述現代繪畫的探索。"
+    sources: ["國立臺灣美術館〈東方畫會〉館藏研究","李仲生及東方畫會展覽文獻"]
+    status: draft
+
+  - id: tw.1959-august-flood
+    type: science
+    title: "八七水災"
+    start: "1959-08-07"
+    place: tw.taichung
+    importance: 2
+    topics: ["tech"]
+    people: ["中南部居民","救援人員"]
+    evidence: ["record"]
+    kid: "臺灣中南部下了好幾天大雨，河水淹進許多聚落和農田。居民與救援人員合作，之後各地開始修復堤防和房屋。"
+    detail: "受災跨數縣市，以臺中作中部災區代表點。名稱指 8 月 7 日起的重大水災。"
+    sources: ["中央氣象署〈八七水災〉氣象史料","國史館臺灣文獻館〈颱風災後臺灣省政府的救濟措施〉"]
+    status: draft
+
+  - id: tw.1960-modern-literature
+    type: work
+    title: "《現代文學》創刊"
+    start: "1960-03"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["白先勇","王文興","陳若曦","歐陽子"]
+    evidence: ["inscription"]
+    kid: "白先勇等學生創辦《現代文學》。他們介紹國外作品，也刊登自己的小說，嘗試用新的方式寫人的記憶和心情。"
+    detail: "以創刊號時間記錄，創刊者多為當時臺大外文系學生。"
+    sources: ["國立臺灣文學館臺灣文學網〈現代文學〉","《現代文學》創刊號"]
+    status: draft
+
+  - id: tw.1961-first-research-reactor
+    type: science
+    title: "清華游泳池式反應器達到臨界"
+    start: "1961-04-13"
+    place: tw.nthu
+    importance: 3
+    topics: ["tech"]
+    people: ["國立清華大學原子科學研究人員"]
+    evidence: ["record"]
+    kid: "清華大學的研究反應器成功維持反應。研究人員可以用它做實驗、訓練學生，研究原子能與放射性物質。"
+    detail: "1961 年 4 月 13 日首度達到臨界，表示鏈式反應能穩定持續。12 月 2 日另舉行落成典禮。"
+    sources: ["國立清華大學數位校史館〈清華時期校史大事記〉","國立清華大學《反應器運轉記錄》"]
+    status: draft
+
+  - id: tw.1962-television-begins
+    type: invention
+    title: "臺灣電視公司開播"
+    start: "1962-10-10"
+    place: tw.taiwan-tv
+    importance: 2
+    topics: ["tech","thought-arts"]
+    people: ["臺灣電視公司節目與工程人員"]
+    evidence: ["record"]
+    kid: "臺灣開始有電視頻道。家裡有電視的人可以在螢幕上看新聞、戲劇和表演，節目逐漸成為大家聊天的話題。"
+    detail: "1962 年 10 月 10 日臺視正式開播，初期播放黑白畫面。"
+    sources: ["國家檔案管理局〈電視臺的出現〉","臺灣電視公司〈公司沿革〉"]
+    status: draft
+
+  - id: tw.1964-shimen-reservoir-completed
+    type: building
+    title: "石門水庫完工"
+    start: "1964-06"
+    place: tw.shimen-reservoir
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "石門水庫攔下大漢溪的水，可以提供農田和居民用水，也用來發電和調節洪水。部分聚落的居民因工程需要搬家。"
+    detail: "1964 年 6 月舉行竣工典禮，後續用途與調度逐步發展。"
+    sources: ["經濟部水利署北區水資源分署〈石門水庫沿革〉","國家檔案石門水庫工程與移民資料"]
+    status: draft
+
+  - id: tw.1964-li-poetry
+    type: work
+    title: "《笠》詩刊創刊"
+    start: "1964-06"
+    place: tw.taipei
+    importance: 3
+    topics: ["thought-arts"]
+    people: ["林亨泰","陳千武","白萩"]
+    evidence: ["inscription"]
+    kid: "一群詩人合辦《笠》詩刊，寫下農村、城市和生活裡看到的事，讓讀者從詩裡認識不同人的日常。"
+    detail: "《笠》1964 年 6 月創刊，詩人的語言背景和作品風格各不相同。"
+    sources: ["國立臺灣文學館臺灣文學網〈笠詩社〉","《笠》詩刊創刊號"]
+    status: draft
+
+  - id: tw.1965-palace-museum-opens
+    type: building
+    title: "國立故宮博物院外雙溪院區啟用"
+    start: "1965-11-12"
+    place: tw.gugong
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["王雲五","蔣復璁"]
+    evidence: ["record"]
+    kid: "博物館在臺北外雙溪重新開館。人們可以在展場看到從不同時代留下的書畫、器物和古書。"
+    detail: "故宮與中央博物院聯合管理的部分藏品在新館展出。"
+    sources: ["國立故宮博物院〈本院沿革〉","國立故宮博物院外雙溪新館開幕檔案"]
+    status: draft
+
+  - id: tw.1966-tzu-chi-founded
+    type: belief
+    title: "花蓮成立佛教克難慈濟功德會"
+    start: "1966-04-14"
+    place: tw.tzu-chi
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["證嚴法師"]
+    evidence: ["record"]
+    kid: "證嚴法師和支持她的人在花蓮成立慈善團體。大家捐出零用錢和物資，幫助生病或生活有困難的人。"
+    detail: "慈濟創會檔案記 1966 年 4 月 14 日，農曆三月二十四。地圖以後來的靜思精舍作花蓮團體據點代表，創會活動早於精舍落成。"
+    sources: ["佛教慈濟慈善事業基金會〈慈濟緣起〉","慈濟基金會創會大事紀"]
+    status: draft
+
+  - id: tw.1966-export-processing-zone
+    type: building
+    title: "高雄加工出口區啟用"
+    start: "1966-12-03"
+    place: tw.kaohsiung-export-zone
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "工廠在同一個園區做零件、衣服等商品，再從港口運到國外。園區提供工作，外銷生產也成為臺灣經濟成長的一部分。"
+    detail: "高雄加工出口區先於楠梓與臺中加工出口區成立。60 至 70 年代經濟成長也受美援、土地改革、教育與民間投資等因素影響。"
+    sources: ["經濟部產業園區管理局〈高雄加工出口區〉園區沿革","國家檔案管理局〈第一次進口替代與出口擴張時期〉"]
+    status: draft
+
+  - id: tw.1967-fo-guang-shan
+    type: belief
+    title: "佛光山在高雄建寺"
+    start: "1967-05"
+    place: tw.foguangshan
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["星雲法師"]
+    evidence: ["record"]
+    kid: "星雲法師等人在高雄大樹開始興建佛光山。寺院除了舉辦宗教活動，後來也開辦教育、出版等事業。"
+    detail: "以 1967 年 5 月開始開山建寺記錄。"
+    sources: ["佛光山全球資訊網〈佛光山開山歷史〉","佛光山開山沿革資料"]
+    status: draft
+
+  - id: tw.1968-hongye-baseball
+    type: journey
+    title: "紅葉少棒隊與日本球隊交流"
+    start: "1968-08-25"
+    place: tw.taipei-municipal-ballpark
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["紅葉國小少棒隊","邱慶成"]
+    evidence: ["record"]
+    kid: "臺東紅葉國小的球隊到臺北比賽，擊敗來訪的日本少棒隊。很多人因此注意到少棒，也有更多孩子開始打球。"
+    detail: "8 月 25 日在臺北市立棒球場舉行。影像及球史研究指出來訪的是關西選拔隊。參賽資格爭議另見報告。"
+    routes:
+      - {polity: "cn.roc", kind: "journey", path: ["tw.hongye",[121.25,23.12],[121.58,23.97],[121.81,24.62],"tw.taipei-municipal-ballpark"], label: "北上比賽"}
+    sources: ["國立臺灣歷史博物館典藏影像〈中日少年棒球賽〉","國史館臺灣文獻館〈棒球如何成為國球：再探紅葉少棒隊〉"]
+    status: draft
+
+  - id: tw.1968-nine-year-education
+    type: politics
+    title: "實施九年國民義務教育"
+    start: "1968-09"
+    place: tw.taipei
+    importance: 1
+    topics: ["power","tech"]
+    evidence: ["record"]
+    kid: "以前，小學畢業後得考試才能進初中。政府把國民教育延長到九年，增設國中，讓更多孩子能在小學畢業後接著上學。"
+    detail: "1968 學年度開始。政府同步增建學校、培養師資，並調整初中及國中的制度。"
+    sources: ["教育部部史網站〈九年國民教育〉","《九年國民教育實施綱要》","國家檔案《九年國民教育》"]
+    status: draft
+
+  - id: tw.1969-golden-dragon-little-league
+    type: journey
+    title: "金龍少棒隊贏得世界少棒冠軍"
+    start: "1969-08-23"
+    place: tw.williamsport
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["金龍少棒隊","謝國城"]
+    evidence: ["record"]
+    kid: "以臺中小球員為主的金龍少棒隊，到美國威廉波特參加世界少棒賽並奪冠。臺灣有許多球迷守著收音機聽比賽。"
+    detail: "金龍代表隊與 1968 年紅葉隊是兩支不同的球隊。日期按賽會所在地日期。"
+    sources: ["Little League World Series〈1969 Tournament〉","國家文化記憶庫金龍少棒隊紀錄","臺中市政府金龍少棒相關資料"]
+    status: draft
+
+  - id: tw.1970-glove-puppetry-on-tv
+    type: work
+    title: "布袋戲《雲州大儒俠》登上電視"
+    start: "1970-03-02"
+    place: tw.taiwan-tv
+    importance: 1
+    topics: ["thought-arts"]
+    people: ["黃俊雄"]
+    evidence: ["record"]
+    kid: "黃俊雄用不同聲音替布袋戲偶說話。這齣戲搬上電視後，許多人在家等著看史艷文的故事，布袋戲也有了新的表演方式。"
+    detail: "故事人物及情節屬戲劇創作。此處收錄播映與表演媒介轉變。"
+    sources: ["臺灣電視公司《雲州大儒俠史艷文》節目史料","國立臺灣歷史博物館電視布袋戲館藏"]
+    status: draft
+
+  - id: tw.1973-itri-founded
+    type: founding
+    title: "工業技術研究院成立"
+    start: "1973-07-05"
+    place: tw.itri
+    importance: 2
+    topics: ["tech"]
+    people: ["孫運璿","工業技術研究院研究人員"]
+    evidence: ["record"]
+    kid: "政府把幾個工業研究單位合在一起成立工研院。研究團隊試做材料和電子零件，也把技術交給工廠使用。"
+    detail: "成立初期合併聯合工業研究所、聯合礦業研究所及金屬工業研究所。"
+    sources: ["工業技術研究院〈大事紀〉","工研院 50 週年院史"]
+    status: draft
+
+  - id: tw.1973-cloud-gate-founded
+    type: work
+    title: "雲門舞集成立並在臺北演出"
+    start: "1973-09"
+    place: tw.taipei
+    importance: 1
+    topics: ["thought-arts"]
+    people: ["林懷民","雲門舞集舞者"]
+    evidence: ["record"]
+    kid: "林懷民和舞者組成雲門舞集，在臺北演出。他們用現代舞說故事，往後也取材自臺灣生活和亞洲的藝術傳統。"
+    detail: "1973 年成立，9 月在臺北舉行首演。舞名取自古代樂舞名稱。"
+    sources: ["雲門舞集〈雲門舞集〉","雲門舞集〈雲門五十〉"]
+    status: draft
+
+  - id: tw.1974-ten-major-projects
+    type: politics
+    title: "政府推動十大建設"
+    start: "~1974-01"
+    place: tw.taipei
+    importance: 1
+    topics: ["power","tech"]
+    people: ["蔣經國","孫運璿"]
+    evidence: ["record"]
+    kid: "政府把高速公路、港口、機場等工程列為重要建設。這些工程陸續完工，讓運貨和旅行更方便，也改變了工業生產。"
+    detail: "政府在 1973 年底到 1974 年間提出並推動這批大型工程，先列九項，後加核能發電工程。以 1974 年初作時間軸代表點。部分工程在整體建設計畫之前已動工。"
+    sources: ["國家檔案管理局〈十大建設：鐵路與公路〉","國家檔案管理局〈產業轉型〉","《行政院院會議事錄》1973 年 12 月相關報告"]
+    status: draft
+
+  - id: tw.1976-rca-technology-transfer
+    type: invention
+    title: "工研院引進積體電路技術"
+    start: "1976-04"
+    place: tw.itri
+    importance: 2
+    topics: ["tech"]
+    people: ["潘文淵","胡定華","工研院赴美受訓團隊"]
+    evidence: ["record"]
+    kid: "工研院和美國 RCA 公司簽約，派工程師去學做晶片。回來後，他們在新竹試著用學到的方法生產，並訓練更多人。"
+    detail: "1976 年 4 月簽約，技術學習包含設計、製程和測試等工作。"
+    sources: ["工研院院史〈向RCA取經　發展臺灣積體電路〉","工研院史料文物館〈RCA積體電路技術移轉〉"]
+    status: draft
+
+  - id: tw.1977-native-literature-debate
+    type: belief
+    title: "鄉土文學論戰"
+    start: "1977-04"
+    end: "1978-01"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["王拓","陳映真","尉天驄","葉石濤"]
+    evidence: ["record"]
+    kid: "作家和評論者在報紙、雜誌上討論，小說應該怎麼寫農村、工人和城市變化。這場討論讓更多讀者注意臺灣的生活故事。"
+    detail: "以 1977 年春天論戰升高、至隔年初為呈現區間，相關創作與討論延續更久。"
+    sources: ["國立臺灣文學館臺灣文學網〈鄉土文學論戰〉","尉天驄編《鄉土文學討論集》"]
+    status: draft
+
+  - id: tw.1977-ic-demonstration-factory
+    type: invention
+    title: "積體電路示範工廠啟用"
+    start: "1977-10"
+    place: tw.itri
+    importance: 3
+    topics: ["tech"]
+    people: ["工研院電子工業研究團隊"]
+    evidence: ["record"]
+    kid: "工程師在新竹把晶片的做法試成一條生產線，學習怎麼做出更多品質穩定的晶片。試驗留下了設備、技術和一批人才。"
+    detail: "示範工廠建置、試車與量產各有時間，以 1977 年 10 月正式落成啟用為準。"
+    sources: ["工研院 50 週年院史〈向RCA取經　發展臺灣積體電路〉","工研院史料文物館〈積體電路示範工廠〉"]
+    status: draft
+
+  - id: tw.1978-freeway-completed
+    type: building
+    title: "南北高速公路全線通車"
+    start: "1978-10"
+    place: tw.taichung
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "從基隆到高雄的高速公路全線開放。客運巴士和貨車可以沿這條路往來，帶動交流，也改變沿線的生活。"
+    detail: "1978 年 10 月底全線通車。後命名為中山高速公路。以沿線的臺中代表整段工程。"
+    sources: ["高速公路局〈國道 1 號沿革〉","國家檔案管理局〈十大建設：鐵路與公路〉"]
+    status: draft
+
+  - id: tw.1978-legacy-dance-premiere
+    type: work
+    title: "雲門舞作《薪傳》在嘉義首演"
+    start: "1978-12-16"
+    place: tw.jiayi
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["林懷民","雲門舞集舞者"]
+    evidence: ["record"]
+    kid: "《薪傳》用舞蹈呈現人們渡海、開墾和在新地方生活的故事。舞者用身體動作表現著力、等候和合作。"
+    detail: "這是編舞作品。舞臺上的移民情節是藝術表現，並非某一次渡海的史料紀錄。"
+    sources: ["雲門舞集〈薪傳〉","雲門舞集〈雲門五十〉"]
+    status: draft
+
+  - id: tw.1979-international-airport
+    type: building
+    title: "中正國際機場啟用"
+    start: "1979-02-26"
+    place: tw.chiang-kai-shek-airport
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "臺灣在桃園開設新的國際機場，可接待更多旅客和貨機。原本由松山機場服務的主要國際航線，逐步移到桃園。"
+    detail: "開航日為 1979 年 2 月 26 日，2006 年更名為臺灣桃園國際機場。"
+    sources: ["國家檔案管理局〈中正（桃園）國際機場〉","桃園國際機場股份有限公司機場沿革"]
+    status: draft
+
+  - id: tw.1979-west-coast-rail-electric
+    type: building
+    title: "西部縱貫鐵路完成電氣化"
+    start: "1979-07"
+    place: tw.taichung
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "西部鐵道架設電線，列車可以用取電設備行駛。改用電力後，臺鐵能調整列車速度和班次，運送更多旅客。"
+    detail: "1979 年 7 月基隆至高雄的縱貫線電氣化完成。以西部幹線沿線臺中為代表點。"
+    sources: ["國家檔案管理局〈十大建設：鐵路與公路〉","臺灣鐵路公司鐵路電氣化史料"]
+    status: draft
+
+  - id: tw.1980-north-link-railway
+    type: building
+    title: "北迴鐵路通車"
+    start: "1980-02-01"
+    place: tw.hualien-station
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "鐵路沿東北部山海之間修起，連接宜蘭與花蓮。原本要走彎曲公路的一些行程，可以改搭火車。"
+    detail: "1979 年 12 月 25 日竣工，依檔案管理局所列通車典禮日期取 1980 年 2 月 1 日。通車區段連結蘇澳新站和花蓮。"
+    sources: ["國家檔案管理局〈北迴鐵路：串聯臺灣東部交通的動脈〉","臺灣鐵路公司北迴鐵路史料"]
+    status: draft
+
+  - id: tw.1980-umc-founded
+    type: founding
+    title: "聯華電子成立"
+    start: "1980-05"
+    place: tw.erchongpu
+    importance: 2
+    topics: ["tech"]
+    people: ["曹興誠","工研院電子研究團隊"]
+    evidence: ["record"]
+    kid: "工研院把研製積體電路的成果和部分團隊移轉出去，成立聯華電子。晶片技術開始從試驗工廠走向民間公司。"
+    detail: "成立與園區工廠投產有時間差，地圖用工研院早期技術移轉地附近作示意。"
+    sources: ["工業技術研究院院史〈從0到1發展半導體〉","聯華電子〈公司沿革〉"]
+    status: draft
+
+  - id: tw.1980-hsinchu-science-park
+    type: building
+    title: "新竹科學園區開幕"
+    start: "1980-12-15"
+    place: tw.hsinchu-science-park
+    importance: 1
+    topics: ["power","tech"]
+    people: ["李國鼎","徐賢修","孫運璿"]
+    evidence: ["record"]
+    kid: "政府在新竹開設科學園區，讓科技公司、工廠與研究機構有機會互相合作。後來有更多做電腦、晶片和零件的公司進駐。"
+    detail: "12 月 15 日正式開幕。園區成立前，政府已成立工研院並推動積體電路研究。"
+    sources: ["新竹科學園區管理局《109 年科學園區年報》園區大事記","工研院院史","國家檔案管理局〈產業轉型〉"]
+    status: draft
+
+  - id: tw.1982-in-our-time
+    type: work
+    title: "電影《光陰的故事》上映"
+    start: "1982-08"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["陶德辰","楊德昌","柯一正","張毅"]
+    evidence: ["record"]
+    kid: "四位導演各拍一段故事，描寫不同年紀的人如何生活。有些電影工作者也開始用實景和比較自然的表演拍臺灣的日常。"
+    detail: "常列作臺灣新電影運動的早期作品。片中人物和情節是創作。"
+    sources: ["國家電影及視聽文化中心《光陰的故事》影像與影片資料","中央電影公司製作資料"]
+    status: draft
+
+  - id: tw.1984-kenting-national-park
+    type: building
+    title: "成立墾丁國家公園管理處"
+    start: "1984-01-01"
+    place: tw.kenting
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "政府在恆春半島設立國家公園管理處，照顧珊瑚礁、森林與各種動物，也讓遊客有機會認識這些環境。"
+    detail: "國家公園計畫先於 1982 年公告，管理處 1984 年 1 月正式成立。"
+    sources: ["墾丁國家公園管理處〈大事紀〉","國家公園署國家公園沿革"]
+    status: draft
+
+  - id: tw.1984-indigenous-rights-association
+    type: founding
+    title: "臺灣原住民權利促進會成立"
+    start: "1984-12-29"
+    place: tw.taipei
+    importance: 2
+    topics: ["power","thought-arts"]
+    people: ["夷將・拔路兒","瓦歷斯・諾幹","原權會成員"]
+    evidence: ["record"]
+    kid: "一些原住民族青年和關心族人生活的人組織起來，要求政府尊重族名、土地與語言。之後，他們也參與推動正名和土地運動。"
+    detail: "當時團體名稱用「原住民」。其主張涉及不同族群，各族的正名與權利保障各有歷程。"
+    sources: ["原住民族委員會《史料導讀：臺灣原住民族抗爭運動史》","《臺灣原住民權利促進會章程》"]
+    status: draft
+
+  - id: tw.1985-renjian-magazine
+    type: work
+    title: "《人間》雜誌創刊"
+    start: "1985-11"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["陳映真","雜誌採訪攝影團隊"]
+    evidence: ["inscription"]
+    kid: "《人間》雜誌用照片和報導，記錄工人、農村和社會角落的生活。讀者可以看到平常比較少出現在報紙上的故事。"
+    detail: "陳映真等人創辦，以報導文學和攝影為主。"
+    sources: ["國立臺灣文學館臺灣文學網〈人間雜誌〉","《人間》雜誌創刊號"]
+    status: draft
+
+  - id: tw.1986-science-museum
+    type: building
+    title: "國立自然科學博物館開館"
+    start: "1986-01-01"
+    place: tw.nmns
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "臺中的科學博物館開門迎接觀眾。人們可以參加展示和活動，從動植物、地球和太空認識身邊的科學。"
+    detail: "第一期設施啟用日。往後陸續增加展示場館。"
+    sources: ["國立自然科學博物館〈本館簡介與沿革〉","國家檔案《國立自然科學博物館籌建》"]
+    status: draft
+
+  - id: tw.1987-tsmc-founded
+    type: invention
+    title: "臺積電成立"
+    start: "1987-02-21"
+    place: tw.hsinchu-science-park
+    importance: 1
+    topics: ["tech"]
+    people: ["張忠謀","工研院半導體團隊"]
+    evidence: ["record"]
+    kid: "有些公司會畫晶片設計圖，自己沒有工廠。臺積電接下這些設計，專門替別人製造晶片。後來，這種合作方式在許多國家都有人採用。"
+    detail: "1987 年 2 月 21 日成立，由公司年報確認。臺積電的業務是專業晶圓代工。"
+    sources: ["台灣積體電路製造股份有限公司《2006 年年報》公司沿革","工研院院史〈從0到1發展半導體〉"]
+    status: draft
+
+  - id: tw.1988-return-our-land-march
+    type: politics
+    title: "原住民族第一次「還我土地」遊行"
+    start: "1988-08-25"
+    place: tw.taipei
+    importance: 2
+    topics: ["power","thought-arts"]
+    people: ["原權會","各族參與者"]
+    evidence: ["record"]
+    kid: "來自不同地方的原住民族人到臺北遊行，要求政府重視傳統土地和族人耕作、生活的需要。後來團體也繼續提出土地訴求。"
+    detail: "主要訴求包含承認傳統土地權利、回應保留地制度等。後續還有數次土地運動。"
+    sources: ["原住民族委員會《史料導讀：臺灣原住民族抗爭運動史》","原權會第一次還我土地運動文宣"]
+    status: draft
+
+  - id: tw.1989-a-city-of-sadness
+    type: work
+    title: "電影《悲情城市》讓更多人談起二二八"
+    start: "1989-09"
+    place: tw.jiufen
+    importance: 1
+    topics: ["thought-arts"]
+    people: ["侯孝賢","吳念真","朱天文"]
+    evidence: ["record"]
+    kid: "侯孝賢的電影從一戶家庭的故事，描寫戰後政局對普通人的影響。影片在國外得獎，也讓更多觀眾談起二二八事件。"
+    detail: "1989 年 9 月於威尼斯影展獲金獅獎，隨後在臺灣上映。九份為主要取景地之一。片中林家是創作角色。"
+    sources: ["國家電影及視聽文化中心《悲情城市》館藏","威尼斯影展 1989 年得獎紀錄"]
+    status: draft
+
+  - id: tw.1994-indigenous-name-constitution
+    type: politics
+    title: "憲法增修條文採用「原住民」"
+    start: "1994-08-01"
+    place: tw.taipei
+    importance: 1
+    topics: ["power","thought-arts"]
+    people: ["原住民族正名運動參與者","國民大會代表"]
+    evidence: ["record"]
+    kid: "族人推動正名，希望政府用他們認同的稱呼。憲法增修條文把「山胞」改為「原住民」，後來又寫入「原住民族」。"
+    detail: "1994 年 8 月 1 日公布的條文改用「原住民」，1997 年增修條文進一步使用「原住民族」。各族獲單獨認定的時程不同。"
+    sources: ["《中華民國憲法增修條文》1994、1997 年版本","原住民族委員會《史料導讀：臺灣原住民族抗爭運動史》"]
+    status: draft
+
+  - id: tw.1995-national-health-insurance
+    type: politics
+    title: "全民健康保險開辦"
+    start: "1995-03-01"
+    place: tw.taipei
+    importance: 1
+    topics: ["power","tech"]
+    evidence: ["record"]
+    kid: "全民健保開辦後，許多以前沒有醫療保險的人也能加入。大家依規定繳保費，看病時由保險分擔一部分費用。"
+    detail: "1994 年公布《全民健康保險法》，1995 年 3 月 1 日正式開辦。"
+    sources: ["衛生福利部中央健康保險署《全民健康保險簡介》","《全民健康保險法》1994 年制定沿革"]
+    status: draft
+
+  - id: tw.1996-taipei-metro-first-line
+    type: building
+    title: "臺北捷運第一條路線通車"
+    start: "1996-03-28"
+    place: tw.taipei
+    importance: 2
+    topics: ["tech"]
+    evidence: ["record"]
+    kid: "捷運木柵線開始載客。人們可以搭電車往返市區與木柵，之後又有淡水線等路線加入，形成更大的交通網。"
+    detail: "當時路線名為木柵線，今屬文湖線。此處以臺北市作沿線代表點。"
+    sources: ["臺北大眾捷運股份有限公司〈捷運大事紀〉"]
+    status: draft
+
+  - id: tw.1996-indigenous-affairs-council
+    type: founding
+    title: "行政院設立原住民委員會"
+    start: "1996-12-10"
+    place: tw.taipei
+    importance: 2
+    topics: ["power","thought-arts"]
+    people: ["華加志","原住民族團體"]
+    evidence: ["record"]
+    kid: "政府設立專門辦理原住民事務的機關，負責文化、教育、土地與福利等工作。族人有了可以提出這些問題的政府窗口。"
+    detail: "創立時名為「行政院原住民委員會」，後改稱「行政院原住民族委員會」。"
+    sources: ["原住民族委員會〈本會組織沿革〉","《行政院原住民委員會組織條例》"]
+    status: draft
+
+  - id: tw.1998-public-television-launch
+    type: founding
+    title: "公共電視開播"
+    start: "1998-07-01"
+    place: tw.taipei
+    importance: 2
+    topics: ["thought-arts"]
+    people: ["公共電視節目與工程人員"]
+    evidence: ["record"]
+    kid: "公共電視開始播出新聞、紀錄片和兒童節目。公共電視法規定它要服務不同觀眾，也讓較少被其他頻道照顧的聲音有出現的空間。"
+    detail: "1998 年 7 月 1 日正式開播，地點取臺北市作製播城市代表點。"
+    sources: ["公共電視文化事業基金會〈公視大事紀〉","《公共電視法》"]
+    status: draft
+
+  - id: tw.1999-jiji-earthquake
+    type: science
+    title: "九二一大地震"
+    start: "1999-09-21"
+    place: tw.jiji
+    importance: 1
+    topics: ["power","tech"]
+    people: ["災區居民","救難人員"]
+    evidence: ["record"]
+    kid: "凌晨，臺灣中部發生強烈地震，許多房屋、道路和學校受損。救援隊和居民一起搶救，災區後來展開長時間的重建。"
+    detail: "地點用集集鎮表示震央附近。車籠埔斷層地表變形橫跨多地，霧峰光復國中遺址後保存為地震教育園區。"
+    sources: ["中央氣象署〈921 集集大地震〉","國立自然科學博物館九二一地震教育園區","行政院九二一震災災後重建相關檔案"]
+    status: draft
+
+  - id: tw.2000-earthquake-reconstruction-law
+    type: politics
+    title: "公布九二一震災重建暫行條例"
+    start: "2000-02-03"
+    place: tw.wufeng
+    importance: 2
+    topics: ["power","tech"]
+    evidence: ["record"]
+    kid: "九二一地震後，政府公布重建規定，讓受災居民申請協助，也安排修復公共設施和重建家園的工作。"
+    detail: "以公布日記錄。霧峰的受災校園是眾多受影響地點之一。"
+    sources: ["《九二一震災重建暫行條例》","行政院九二一震災災後重建推動委員會相關檔案"]
+    status: draft
