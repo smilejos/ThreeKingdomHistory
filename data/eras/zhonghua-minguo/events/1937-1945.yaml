@@ -1,0 +1,892 @@
+events:
+  - id: "cn.1937-yanan"
+    type: "migration"
+    title: "中共機關進駐延安"
+    start: "1937-01"
+    place: "cn.yanan-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+    kid: "西安事變後，紅軍進駐延安。延安後來成為中共領導抗日根據地的重要地方。"
+    sources: ["《中共中央文件選集》・民國二十六年一月文件", "郭廷以《中華民國史事日誌》・1937-01 相關條目"]
+    status: "draft"
+  - id: "cn.1937-beijing-tianjin"
+    type: "battle"
+    title: "北平與天津失守"
+    start: "1937-07"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["宋哲元"]}
+    kid: "盧溝橋交火後，日軍增兵攻打北平和天津。中國守軍撤出，兩座城市先後陷入日軍控制。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第86卷", "郭廷以《中華民國史事日誌》・1937-07 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.tanggu-roc", "cn.tianjin-qing", "cn.langfang-qing", "cn.beijing-qing"], start: "1937-07", end: "1937-07"}
+  - id: "cn.1937-marco-polo"
+    type: "battle"
+    title: "盧溝橋事變"
+    start: "1937-07-07"
+    place: "cn.marco-polo-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["宋哲元"]}
+      - {polity: "cn.japan"}
+    kid: "日軍在北平附近演習時，與守衛宛平城的中國軍隊交火。衝突擴大後，中日進入全面戰爭。"
+    detail: "一名日軍士兵短暫失聯，日方要求入城搜索。最先開火者與交戰細節，各方當時記述有異。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "國史館《蔣中正總統文物・事略稿本》・民國二十六年七月", "日本防衛研究所《戰史叢書》第86卷"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[116.21, 39.83], "cn.marco-polo-roc", "cn.wanping-roc"]}
+  - id: "cn.1937-eighth-route"
+    type: "alliance"
+    title: "紅軍部分部隊改編為八路軍"
+    start: "1937-08"
+    place: "cn.yanan-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp", leaders: ["朱德", "彭德懷"]}
+    kid: "國共兩方重新合作抗日。紅軍的一部分改稱第八路軍，仍由原來的幹部帶隊，到華北作戰。"
+    sources: ["《國民政府公報》・第八路軍任命令", "《中共中央文件選集》"]
+    status: "draft"
+  - id: "cn.1937-shanghai"
+    type: "battle"
+    title: "淞滬會戰"
+    start: "1937-08-13"
+    end: "1937-11"
+    place: "cn.wusongkou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["張治中"]}
+      - {polity: "cn.japan"}
+    kid: "國軍和日軍在上海交戰數月。日軍從長江口與杭州灣增兵，國軍後來撤向南京一帶。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第86卷", "國史館《蔣中正總統文物・事略稿本》・民國二十六年八至十一月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: [[122.01, 31.33], "cn.wusongkou-qing", "cn.luodian-roc"], start: "1937-08", end: "1937-10", label: "長江口登陸"}
+      - {polity: "cn.japan", kind: "naval", path: [[121.69, 30.51], "cn.jinshanwei-roc", [121.17, 30.89]], start: "1937-11", end: "1937-11", label: "杭州灣登陸"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.shanghai-roc", [121.12, 31.3], "cn.suzhou-qing", [120.26, 31.58], "cn.zhenjiang-qing"], start: "1937-11", end: "1937-11"}
+  - id: "cn.1937-qiantang-bridge"
+    type: "story"
+    title: "錢塘江大橋通車"
+    start: "1937-09"
+    place: "cn.qianjiang-bridge-roc"
+    importance: 2
+    kid: "茅以升等人設計和建造一座跨過錢塘江的橋，讓火車、車輛和行人可以過江。"
+    sources: ["茅以升《錢塘江橋工程紀要》", "交通部《交通年鑑》"]
+    status: "draft"
+  - id: "cn.1937-pingxingguan"
+    type: "battle"
+    title: "平型關戰事"
+    start: "1937-09-25"
+    place: "cn.pingxingguan-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", team: 1, leaders: ["林彪"]}
+      - {polity: "cn.roc", team: 1, leaders: [""]}
+      - {polity: "cn.japan", team: 2, leaders: [""]}
+    kid: "日軍往山西推進，八路軍在平型關附近攻擊日軍運輸隊。山西其他守軍也在沿線抵抗。"
+    detail: "八路軍伏擊與國軍守關行動屬於較大的平型關戰事。雙方記錄對日軍損失數目不同。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "《中共中央文件選集》・平型關前後戰報", "日本防衛研究所《戰史叢書》第86卷"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[114.08, 39.27], [114.04, 39.3], "cn.pingxingguan-roc"]}
+  - id: "cn.1937-taiyuan"
+    type: "battle"
+    title: "忻口防守與太原失守"
+    start: "1937-10"
+    end: "1937-11"
+    place: "cn.taiyuan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.shanxi-clique", leaders: ["閻錫山"]}
+      - {polity: "cn.roc", leaders: ["衛立煌"]}
+    kid: "閻錫山等部在太原以北抵抗日軍。日軍又從東側山口進入，太原在十一月失守。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第86卷", "郭廷以《中華民國史事日誌》・1937-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.yunzhong-datong", "cn.yuanping-roc", "cn.xin-kou", "cn.taiyuan-song"]}
+      - {polity: "cn.japan", kind: "march", path: ["cn.shijiazhuang-roc", "cn.shanxi-pass-roc", [113.6, 37.85], "cn.taiyuan-song"]}
+  - id: "cn.1937-wartime-capital"
+    type: "migration"
+    title: "國民政府宣布移駐重慶"
+    start: "1937-11-20"
+    end: "1938-10"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "日軍向南京推進，國民政府宣布往長江上游的重慶搬遷。武漢在一段時間內仍是重要作戰與辦公中心。"
+    sources: ["《國民政府公報》・國民政府移駐重慶宣言", "國史館《蔣中正總統文物・事略稿本》・1937-11 相關條目", "郭廷以《中華民國史事日誌》・1937-11 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "migration", path: ["cn.nanjing-president-qing", "cn.wuhu", "cn.anqing-qing", [116.32, 29.77], "cn.jiujiang-qing", "cn.hankou-qing"], start: "1937-11", end: "1938-01", label: "沿江撤離"}
+      - {polity: "cn.roc", kind: "migration", path: ["cn.hankou-qing", "cn.shashi-roc", "cn.yichang-roc", [110.77, 30.99], [108.99, 31.03], "cn.chongqing-roc"], start: "1938-01", end: "1938-10", label: "轉往重慶"}
+  - id: "cn.1937-nanjing-safety"
+    type: "politics"
+    title: "南京安全區繼續救助難民"
+    start: "1937-12"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    kid: "南京失守時，部分居民躲進安全區。中外工作人員籌糧、辦醫療，盡力保護難民。"
+    sources: ["南京安全區國際委員會文書", "《拉貝日記》", "耶魯大學神學圖書館南京大屠殺檔案"]
+    status: "draft"
+  - id: "cn.1937-nanjing-fall"
+    type: "battle"
+    title: "南京淪陷與南京大屠殺"
+    start: "1937-12-13"
+    place: "cn.nanjing-president-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["唐生智"]}
+    kid: "日軍攻入南京。佔領後，日軍殺害許多平民和已放下武器的士兵。安全區的工作人員設法保護城內居民。"
+    detail: "遠東國際軍事法庭及南京審判戰犯軍事法庭使用不同的地域、時段與證據口徑。日記、難民記錄、埋葬資料和法庭檔案相互印證日軍大規模殺害平民與戰俘，本卡省略各口徑估計數。"
+    sources: ["《拉貝日記》", "遠東國際軍事法庭判決書第八章", "南京審判戰犯軍事法庭《谷壽夫判決書》", "《中華民國重要史料初編・對日抗戰時期・作戰經過》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.suzhou-qing", [119.95, 31.73], [119.43, 31.89], "cn.zhenjiang-qing", "cn.nanjing-president-qing"], start: "1937-11", end: "1937-12"}
+      - {polity: "cn.japan", kind: "march", path: ["cn.jinshanwei-roc", "cn.jiaxing-wudai", [119.97, 31.35], [119.17, 31.97], "cn.nanjing-gate-roc"], start: "1937-11", end: "1937-12"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.nanjing-president-qing", "cn.nanjing-river-roc", "cn.pukou-qing"], start: "1937-12", end: "1937-12"}
+  - id: "cn.1937-beijing-provisional"
+    type: "founding"
+    title: "華北成立日本扶植的臨時政府"
+    start: "1937-12-14"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.north-china-provisional", leaders: ["王克敏"]}
+      - {polity: "cn.japan"}
+    kid: "王克敏等人在日軍控制下，在北平成立臨時政府。它主要管理日軍已佔領的華北城市和交通線。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "美國國務院《美國對外關係文件》（FRUS）・1937 年中國卷"]
+    status: "draft"
+  - id: "cn.1938-new-fourth-army"
+    type: "politics"
+    title: "新四軍在中部地區組織抗日"
+    start: "1938-01"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp", leaders: ["葉挺", "項英"]}
+    kid: "中共留在南方的多支游擊隊改編為新四軍，往長江南北活動，與日軍作戰。"
+    sources: ["《中共中央文件選集》・新四軍整編及軍部文件", "郭廷以《中華民國史事日誌》・1938-01 相關條目"]
+    status: "draft"
+  - id: "cn.1938-taierzhuang"
+    type: "battle"
+    title: "台兒莊戰役"
+    start: "1938-03"
+    end: "1938-04-07"
+    place: "cn.taierzhuang-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["李宗仁", "孫連仲"]}
+      - {polity: "cn.japan"}
+    kid: "日軍沿鐵路向徐州靠近。李宗仁指揮的部隊在運河旁的台兒莊抵抗，日軍最後退出鎮區。"
+    detail: "臺兒莊是徐州會戰的一部分。中日戰報對參戰、傷亡、撤退部隊的統計口徑不同，決戰日期取三月底至四月七日的戰事。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第89卷", "郭廷以《中華民國史事日誌》・1938-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.teng-roc", [117.41, 34.87], "cn.taierzhuang-north-roc", "cn.taierzhuang-roc"]}
+      - {polity: "cn.roc", kind: "march", path: ["cn.xuzhou-ming", [117.54, 34.49], "cn.taierzhuang-roc"]}
+  - id: "cn.1938-reformed-government"
+    type: "founding"
+    title: "南京成立日本扶植的維新政府"
+    start: "1938-03-28"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.reformed-gov", leaders: ["梁鴻志"]}
+      - {polity: "cn.japan"}
+    kid: "梁鴻志等人在日軍佔領的南京成立維新政府。它管理長江下游部分日佔城市和周邊。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "《中華民國維新政府成立宣言》"]
+    status: "draft"
+  - id: "cn.1938-xuzhou"
+    type: "battle"
+    title: "徐州會戰後國軍撤出徐州"
+    start: "1938-05"
+    place: "cn.xuzhou-ming"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["李宗仁"]}
+    kid: "日軍從南北兩面往徐州推進。國軍為了避免被包圍，分批撤離，日軍隨後進城。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第89卷", "國史館《蔣中正總統文物・事略稿本》・1938-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.jinan-qing", "cn.teng-roc", "cn.xuzhou-ming"]}
+      - {polity: "cn.japan", kind: "march", path: ["cn.bengbu-roc", "cn.suxian-roc", "cn.xuzhou-ming"]}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.xuzhou-ming", [116.6, 34.27], [115.67, 34.45]]}
+  - id: "cn.1938-xiamen"
+    type: "battle"
+    title: "廈門遭日軍佔領"
+    start: "1938-05"
+    place: "cn.xiamen-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍自海上向廈門登陸，控制港口與市區。福建多數內地城鎮仍由國民政府方面管理。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》中國方面海軍作戰卷", "郭廷以《中華民國史事日誌》・1938-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: [[118.31, 24.35], [118.21, 24.46], [118.12, 24.47], "cn.xiamen-qing"]}
+  - id: "cn.1938-southwest-university"
+    type: "story"
+    title: "西南聯大在昆明開課"
+    start: "1938-05"
+    place: "cn.kunming-univ-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "北京大學、清華大學和南開大學的師生來到昆明，在戰爭中組成一所大學，繼續上課和做研究。"
+    sources: ["西南聯大紀念館校史與校務檔案", "三校《國立西南聯合大學校史資料》"]
+    status: "draft"
+  - id: "cn.1938-wuhan"
+    type: "battle"
+    title: "武漢會戰"
+    start: "1938-06"
+    end: "1938-10"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍沿長江和陸路向武漢推進。守軍抵抗數月後撤出，日軍在十月控制武漢三鎮。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第89卷", "國史館《蔣中正總統文物・事略稿本》・民國二十七年六月至十月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: ["cn.anqing-qing", [116.78, 30.12], [116.55, 29.87], "cn.jiujiang-qing", [115.42, 29.86], "cn.hankou-qing"], start: "1938-06", end: "1938-10"}
+      - {polity: "cn.japan", kind: "march", path: [[114.9, 32.16], [114.64, 31.64], [114.52, 31.34], "cn.hankou-qing"], start: "1938-08", end: "1938-10"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.hankou-qing", [113.39, 30.66], "cn.shashi-roc", "cn.yichang-roc"], start: "1938-10", end: "1938-10"}
+  - id: "cn.1938-yellow-flood"
+    type: "politics"
+    title: "花園口黃河決堤"
+    start: "1938-06-09"
+    place: "cn.huayuankou-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國軍為阻止日軍前進，在花園口挖開黃河堤防。河水改道，許多平民失去家園。"
+    detail: "掘堤及決口形成歷時數日。因統計地區、期間及災民定義不同，死難與流離人口有不同估算。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國二十七年六月", "國史館黃河花園口決堤案", "日本防衛研究所《戰史叢書》第89卷"]
+    status: "draft"
+  - id: "cn.1938-guangzhou-fall"
+    type: "battle"
+    title: "廣州失守"
+    start: "1938-10-21"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍在大亞灣一帶登陸，向廣州推進。廣州被佔領後，廣東內地仍有國軍駐守。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第89卷", "郭廷以《中華民國史事日誌》・1938-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.daya-bay-roc", "cn.huizhou-song", [113.84, 23.17], "cn.guangzhou-qing"]}
+  - id: "cn.1938-burma-road"
+    type: "story"
+    title: "滇緬公路投入戰時運輸"
+    start: "1938-12"
+    place: "cn.wanting-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "工人修建一條從雲南通往緬甸的山路。戰爭期間，卡車沿這條路運送物資到中國。"
+    sources: ["交通部《交通年鑑》・滇緬運輸", "《滇緬公路施工檔案》"]
+    status: "draft"
+  - id: "cn.1939-hainan"
+    type: "battle"
+    title: "日軍登陸海南島"
+    start: "1939-02"
+    place: "cn.haikou-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍從海上登陸海南島，控制海口、三亞等港口。島上仍有中國軍民抵抗。"
+    sources: ["日本防衛研究所《戰史叢書》中國方面海軍作戰卷", "郭廷以《中華民國史事日誌》・1939-02 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: [[110.11, 20.38], [110.09, 20.03], "cn.haikou-roc"]}
+  - id: "cn.1939-nanchang"
+    type: "battle"
+    title: "南昌失守"
+    start: "1939-03"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍從江西北部向南昌推進，攻下城區。國軍試著反攻，未能重回南昌。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第89卷", "郭廷以《中華民國史事日誌》・1939-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.jiujiang-qing", [115.78, 29.41], [115.83, 29.03], "cn.nanchang"]}
+  - id: "cn.1939-chongqing-bombing"
+    type: "politics"
+    title: "重慶遭到大規模空襲"
+    start: "1939-05"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍飛機轟炸重慶市區，許多居民到防空洞或別處避難。政府機關仍在重慶工作。"
+    sources: ["國史館重慶空襲檔案", "重慶市檔案館「五三、五四」大轟炸檔案"]
+    status: "draft"
+  - id: "cn.1939-mengjiang-union"
+    type: "founding"
+    title: "蒙疆聯合自治政府成立"
+    start: "1939-09"
+    place: "cn.zhangjiakou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mengjiang"}
+      - {polity: "cn.japan"}
+    kid: "日軍扶植的幾個地方政權合併，德穆楚克棟魯普等人以張家口作為政務中心。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "蒙疆聯合自治政府公報"]
+    status: "draft"
+  - id: "cn.1939-first-changsha"
+    type: "battle"
+    title: "第一次長沙會戰"
+    start: "1939-09"
+    end: "1939-10"
+    place: "cn.changsha-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["薛岳"]}
+      - {polity: "cn.japan"}
+    kid: "日軍從湘北向長沙推進，國軍在河流和山地抵抗。日軍後來撤回，長沙仍由國民政府管理。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第90卷", "國史館《蔣中正總統文物・事略稿本》・1939-09 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.yueyang-roc", [113.13, 29.06], "cn.miluo", [113.32, 28.59], "cn.changsha-qing"]}
+  - id: "cn.1939-kunlun-pass"
+    type: "battle"
+    title: "桂南會戰與崑崙關戰事"
+    start: "1939-11"
+    end: "1939-12"
+    place: "cn.kunlunguan-song"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["杜聿明"]}
+      - {polity: "cn.japan"}
+    kid: "日軍從廣西南部沿海進入南寧。國軍反攻，重新控制崑崙關，南寧仍一度由日軍掌握。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第90卷", "郭廷以《中華民國史事日誌》・1939-11 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.qinzhou-guangnan", [108.49, 22.49], "cn.nanning-qing", "cn.kunlunguan-song"]}
+      - {polity: "cn.roc", kind: "march", path: [[109.13, 23.72], [108.82, 23.2], "cn.kunlunguan-song"], start: "1939-12", end: "1939-12"}
+  - id: "cn.1940-wang-government"
+    type: "founding"
+    title: "汪精衛在南京成立政府"
+    start: "1940-03-30"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wang-jingwei", leaders: ["汪精衛"]}
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "在日本支持下，汪精衛在南京成立政府，合併幾個較早的政權。重慶的國民政府仍繼續抗日。"
+    detail: "該政權自稱「國民政府」，與重慶國民政府並存。華北政務委員會名義隸屬它，實際仍有日軍指揮和地方運作。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "南京《國民政府公報》政府成立文件", "美國國務院《美國對外關係文件》（FRUS）・1940 年中國卷"]
+    status: "draft"
+  - id: "cn.1940-zaoyang-yichang"
+    type: "battle"
+    title: "棗宜會戰與宜昌失守"
+    start: "1940-05"
+    end: "1940-06"
+    place: "cn.yichang-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["張自忠"]}
+    kid: "日軍在湖北向棗陽和宜昌推進。守軍抵抗後撤退，張自忠在戰鬥中陣亡。日軍佔領宜昌。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第90卷", "國史館《蔣中正總統文物・事略稿本》・1940-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.guangshui-roc", "cn.zaoyang-ming", [112.25, 31.72], "cn.shashi-roc", "cn.yichang-roc"]}
+  - id: "cn.1940-hundred-regiments"
+    type: "battle"
+    title: "百團大戰"
+    start: "1940-08"
+    end: "1940-12"
+    place: "cn.shanxi-pass-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["彭德懷"]}
+      - {polity: "cn.japan"}
+    kid: "八路軍在華北多地攻擊日軍控制的鐵路和據點，運輸一度中斷。日軍之後加強了反擊。"
+    sources: ["《中共中央文件選集》・百團大戰戰報", "日本防衛研究所《戰史叢書》第90卷", "郭廷以《中華民國史事日誌》・1940-08 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "raid", path: [[115.07, 38.84], "cn.shijiazhuang-roc", "cn.shanxi-pass-roc", [113.57, 37.86]]}
+      - {polity: "cn.ccp", kind: "raid", path: ["cn.taihang-roc", [114.32, 35.74], "cn.anyang-roc"]}
+  - id: "cn.1940-lizhuang"
+    type: "story"
+    title: "史語所等研究機構遷到四川李莊"
+    start: "1940-12"
+    place: "cn.lizhuang-roc"
+    importance: 2
+    kid: "研究人員把書籍、標本和資料帶到長江邊的小鎮。當地居民提供教室和住處，讓研究能繼續。"
+    sources: ["中研院史語所李莊時期檔案", "中研院史語所《歷史文物陳列館大事紀》"]
+    status: "draft"
+  - id: "cn.1941-new-fourth-incident"
+    type: "battle"
+    title: "皖南事變"
+    start: "1941-01"
+    place: "cn.maolin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["顧祝同"]}
+      - {polity: "cn.ccp", leaders: ["葉挺", "項英"]}
+    kid: "新四軍一部分部隊離開皖南時，被國軍包圍。事件過後，國共仍都抗日，彼此的衝突卻更深。"
+    detail: "雙方對預定北移路線、責任和傷亡記錄各異，卡片說明雙方文件共同可見的移動、包圍和政治後果。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國三十年一月", "《中共中央文件選集》・皖南事變文件", "郭廷以《中華民國史事日誌》・1941-01 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[118.43, 30.71], [118.4, 30.6], "cn.maolin-roc"]}
+  - id: "cn.1941-shanggao"
+    type: "battle"
+    title: "上高會戰"
+    start: "1941-03"
+    end: "1941-04"
+    place: "cn.shanggao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["羅卓英"]}
+      - {polity: "cn.japan"}
+    kid: "日軍從南昌等地出發攻打上高，國軍在江西西部抵抗，日軍後來撤回原來的防區。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第90卷", "郭廷以《中華民國史事日誌》・1941-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.nanchang", [115.6, 28.44], [115.37, 28.41], "cn.shanggao-roc"]}
+  - id: "cn.1941-third-changsha"
+    type: "battle"
+    title: "第三次長沙會戰"
+    start: "1941-12"
+    end: "1942-01"
+    place: "cn.changsha-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["薛岳"]}
+      - {polity: "cn.japan"}
+    kid: "日軍再度向長沙進攻，國軍守住市區並反擊。日軍撤回，長沙當時未失守。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第47卷", "郭廷以《中華民國史事日誌》・1941-12 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.yueyang-roc", "cn.miluo", [113.2, 28.6], "cn.changsha-qing"]}
+  - id: "cn.1941-pacific-war"
+    type: "politics"
+    title: "太平洋戰爭爆發"
+    start: "1941-12-07"
+    place: "cn.tokyo-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.us"}
+    kid: "日軍突襲美國在夏威夷的珍珠港，也攻打香港和東南亞多處據點。美國等國投入對日作戰。"
+    detail: "珍珠港攻擊在當地時間 12 月 7 日，東亞已是 12 月 8 日。地圖將事件定位在下達戰爭命令的東京，夏威夷在本圖視野外。"
+    sources: ["美國國會對日宣戰決議", "日本戰時開戰詔書", "日本防衛研究所《戰史叢書》開戰卷"]
+    status: "draft"
+  - id: "cn.1941-china-declares-war"
+    type: "politics"
+    title: "中華民國正式對日、德、義宣戰"
+    start: "1941-12-09"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "太平洋戰爭爆發後，重慶的國民政府宣布對日本、德國和義大利宣戰，與其他盟國一起作戰。"
+    sources: ["《國民政府公報》・國民政府對日德義宣戰布告", "美國國務院《美國對外關係文件》（FRUS）・1941 年中國卷"]
+    status: "draft"
+  - id: "cn.1941-hong-kong"
+    type: "surrender"
+    title: "香港英軍投降"
+    start: "1941-12-25"
+    place: "cn.hongkong-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.britain"}
+    kid: "日軍從九龍向香港島進攻。守軍抵抗到十二月下旬，港府向日軍投降。"
+    sources: ["香港政府檔案處香港保衛戰文件", "日本防衛研究所《戰史叢書》第47卷"]
+    status: "draft"
+  - id: "cn.1942-united-nations-declaration"
+    type: "alliance"
+    title: "中華民國簽署《聯合國家宣言》"
+    start: "1942-01-01"
+    place: "cn.washington-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+      - {polity: "cn.britain"}
+      - {polity: "cn.russia"}
+    kid: "中華民國和其他國家在華盛頓簽署宣言，答應一起對抗共同的敵人。"
+    sources: ["《聯合國家宣言》", "美國國務院《美國對外關係文件》（FRUS）・1942 年中國卷"]
+    status: "draft"
+  - id: "cn.1942-burma-expedition"
+    type: "battle"
+    title: "中國遠征軍在緬甸作戰"
+    start: "1942-03"
+    end: "1942-05"
+    place: "cn.toungoo-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["杜聿明", "戴安瀾"]}
+      - {polity: "cn.japan"}
+    kid: "中國遠征軍到緬甸與日軍交戰，試圖保住補給路。戰局不利後，部隊分批撤往印度或雲南。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》緬甸作戰卷", "國史館《蔣中正總統文物・事略稿本》・1942-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.wanting-roc", "cn.lashio-roc", [96.13, 21.97], [96.22, 19.77], "cn.toungoo-roc"], start: "1942-03", end: "1942-03"}
+      - {polity: "cn.roc", kind: "retreat", path: ["cn.toungoo-roc", [96.11, 21.97], [96.22, 23.15], [95.48, 24.27], [94.9, 25.37], "cn.ledo-roc"], start: "1942-04", end: "1942-05"}
+  - id: "cn.1942-zhejiang-jiangxi"
+    type: "battle"
+    title: "浙贛會戰"
+    start: "1942-05"
+    end: "1942-08"
+    place: "cn.jinhua-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍從浙江、江西兩面攻打鐵路沿線與機場。國軍抵抗，日軍在戰後退出部分地區。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第55卷", "郭廷以《中華民國史事日誌》・1942-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.hangzhou-roc", [119.94, 29.97], "cn.lanxi-roc", "cn.jinhua-qing", [118.88, 28.96]]}
+      - {polity: "cn.japan", kind: "march", path: ["cn.nanchang", [116.07, 28.38], [116.99, 28.23], [117.95, 28.46]]}
+  - id: "cn.1942-yunnan-famine-aid"
+    type: "politics"
+    title: "河南大饑荒擴大"
+    start: "1942-10"
+    place: "cn.zhengzhou-song"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "乾旱、蝗災和戰爭打亂糧食供應，河南有許多人缺糧，被迫離家找吃的。"
+    detail: "災荒跨越 1942 至 1943 年，糧食統計、逃荒與死難估計因材料而異。"
+    sources: ["《河南省救災報告》", "白修德 1943 年河南調查報導", "郭廷以《中華民國史事日誌》・民國三十一至三十二年河南災情"]
+    status: "draft"
+  - id: "cn.1943-extraterritoriality"
+    type: "alliance"
+    title: "中美、中英簽訂平等新約"
+    start: "1943-01-11"
+    place: "cn.washington-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+      - {polity: "cn.britain"}
+    kid: "美國和英國分別與中華民國簽約，交還在中國的一些特別權利，讓中國法院能依本國法律管更多案件。"
+    sources: ["《中美新約》", "《中英新約》", "美國國務院《美國對外關係文件》（FRUS）・1943 年中國卷"]
+    status: "draft"
+  - id: "cn.1943-cairo"
+    type: "alliance"
+    title: "開羅會議"
+    start: "1943-11"
+    place: "cn.cairo-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正"]}
+      - {polity: "cn.us", leaders: ["羅斯福"]}
+      - {polity: "cn.britain", leaders: ["邱吉爾"]}
+    kid: "蔣中正和羅斯福、邱吉爾在開羅會面。會後公布宣言，說明打敗日本後如何處理它佔領的一些地方。"
+    sources: ["《開羅公報》", "美國國務院《美國對外關係文件》（FRUS）・開羅與德黑蘭會議卷"]
+    status: "draft"
+  - id: "cn.1943-changde"
+    type: "siege"
+    title: "常德會戰"
+    start: "1943-11"
+    end: "1943-12"
+    place: "cn.changde-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["余程萬"]}
+      - {polity: "cn.japan"}
+    kid: "日軍攻入常德，守軍多日抵抗。國軍後來反攻，日軍撤離，常德回到國民政府手中。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第55卷", "國史館《蔣中正總統文物・事略稿本》・1943-11 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.shashi-roc", [111.82, 29.63], "cn.changde-roc"]}
+      - {polity: "cn.roc", kind: "march", path: ["cn.changsha-qing", [112.35, 28.58], [112.11, 28.87], "cn.changde-roc"]}
+  - id: "cn.1944-operation-ichigo"
+    type: "battle"
+    title: "日軍發動豫湘桂戰役"
+    start: "1944-04"
+    end: "1944-12"
+    place: "cn.zhengzhou-song"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍從河南一路進攻湖南和廣西，想打通陸上交通並奪取機場。國軍失去多座大城。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第4、16、30卷", "國史館《蔣中正總統文物・事略稿本》・民國三十三年作戰文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[113.67, 35.3], [113.7, 34.95], "cn.zhengzhou-song", [113.81, 34.02], [113.98, 33.58], [114.06, 32.13]], start: "1944-04", end: "1944-05", label: "平漢線"}
+      - {polity: "cn.japan", kind: "march", path: ["cn.yueyang-roc", "cn.miluo", "cn.changsha-qing", [113.0, 27.85], "cn.hengyang-roc"], start: "1944-05", end: "1944-08", label: "粵漢線"}
+      - {polity: "cn.japan", kind: "march", path: ["cn.hengyang-roc", [111.6, 26.43], "cn.quanzhou-guangxi-ming", "cn.guilin-qing", "cn.liuzhou-roc", "cn.nanning-qing"], start: "1944-08", end: "1944-12", label: "湘桂線"}
+  - id: "cn.1944-salween"
+    type: "battle"
+    title: "滇西反攻與收復騰衝"
+    start: "1944-05"
+    end: "1944-11"
+    place: "cn.tengchong-yuan"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["衛立煌"]}
+      - {polity: "cn.japan"}
+    kid: "國軍渡過怒江，往西攻打騰衝、龍陵等地。這些城鎮陸續收復，往緬甸的路逐步打通。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "《滇西作戰紀要》", "國史館《蔣中正總統文物・事略稿本》・1944-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.baoshan-roc", "cn.nujin-roc", "cn.longling-roc"], start: "1944-05", end: "1944-11", label: "滇緬公路"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.baoshan-roc", [98.85, 25.41], [98.71, 25.26], "cn.tengchong-yuan"], start: "1944-05", end: "1944-09", label: "渡怒江入滇西"}
+  - id: "cn.1944-luoyang-henan"
+    type: "battle"
+    title: "河南會戰與洛陽失守"
+    start: "1944-05"
+    end: "1944-08"
+    place: "cn.luoyang-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍在河南沿鐵路向南和向西推進，攻下鄭州和洛陽。國軍往河南西部撤退。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第4卷", "郭廷以《中華民國史事日誌》・1944-05 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[113.7, 35.26], [113.68, 34.98], "cn.zhengzhou-song", [113.0, 34.78], "cn.luoyang-roc"]}
+  - id: "cn.1944-hengyang"
+    type: "siege"
+    title: "衡陽守軍抵抗約四十多天"
+    start: "1944-06"
+    end: "1944-08"
+    place: "cn.hengyang-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["方先覺"]}
+    kid: "長沙陷落後，日軍攻打衡陽。方先覺等部守城多日，補給和增援未能趕到，最後日軍進城。"
+    detail: "中日資料對起算日和損失數字各異。城防戰常以六月下旬至八月八日為期。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第16卷", "國史館《蔣中正總統文物・事略稿本》・1944-06 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.changsha-qing", "cn.xiangtan-qing", [112.96, 27.35], "cn.hengyang-roc"]}
+  - id: "cn.1944-guilin-liuzhou"
+    type: "battle"
+    title: "桂柳會戰"
+    start: "1944-09"
+    end: "1944-12"
+    place: "cn.guilin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍向廣西進攻，桂林與柳州先後失守。日軍又沿交通線繼續往西南推進。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第30卷", "國史館《蔣中正總統文物・事略稿本》・1944-09 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.quanzhou-guangxi-ming", "cn.jie-shou-roc", "cn.guilin-qing", [109.93, 24.5], "cn.liuzhou-roc"]}
+  - id: "cn.1944-ili-republic"
+    type: "founding"
+    title: "伊犁成立地方政權"
+    start: "1944-11"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ili-republic", leaders: ["艾力汗・吐烈"]}
+      - {polity: "cn.xinjiang-provincial"}
+    kid: "伊犁起事的隊伍控制當地並成立新政府，後來影響到塔城和阿山，形成三區。"
+    detail: "文獻分用「東突厥斯坦共和國」和「三區」等名稱，此處按政權自稱及和談後的行政稱呼分期。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1944–1946 年新疆條目", "郭廷以《中華民國史事日誌》・1944-11 相關條目"]
+    status: "draft"
+  - id: "cn.1945-ledo-road"
+    type: "story"
+    title: "中印公路通車"
+    start: "1945-01"
+    place: "cn.wanting-roc"
+    importance: 2
+    kid: "從印度、緬甸通往中國的公路接通。第一批車隊沿新路運送物資到雲南。"
+    sources: ["交通部《交通年鑑》・中印公路通車紀錄", "美國陸軍中緬印戰區工程報告"]
+    status: "draft"
+  - id: "cn.1945-yalta"
+    type: "alliance"
+    title: "雅爾達會議與對日密約"
+    start: "1945-02"
+    place: "cn.yalta-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.russia"}
+      - {polity: "cn.us"}
+      - {polity: "cn.britain"}
+    kid: "美國、英國與蘇聯開會談戰後安排。蘇聯答應日後對日作戰，並提出在東亞的條件。"
+    sources: ["《雅爾達協定》對日條款", "美國國務院《美國對外關係文件》（FRUS）・馬爾他與雅爾達會議卷"]
+    status: "draft"
+  - id: "cn.1945-indochina-coup"
+    type: "politics"
+    title: "日軍在印度支那解除法軍武裝"
+    start: "1945-03"
+    place: "cn.hanoi-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.france"}
+      - {polity: "cn.vietnam-empire"}
+    kid: "日本軍隊奪取在越南等地的法國殖民機構。幾天後，保大宣布建立越南帝國。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1945 年印度支那條目", "1945 年越南獨立宣言"]
+    status: "draft"
+  - id: "cn.1945-xuefengshan"
+    type: "battle"
+    title: "湘西會戰"
+    start: "1945-04"
+    end: "1945-06"
+    place: "cn.xuefeng-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["王耀武"]}
+      - {polity: "cn.japan"}
+    kid: "日軍經湖南山地向芷江方向推進。國軍在山間守住通道並反擊，日軍後來退回。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "日本防衛研究所《戰史叢書》第30卷", "國史館《蔣中正總統文物・事略稿本》・1945-04 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.shaoyang-roc", [110.58, 27.1], "cn.xuefeng-roc"]}
+      - {polity: "cn.roc", kind: "march", path: ["cn.zhijiang-roc", [109.99, 27.37], "cn.xuefeng-roc"]}
+  - id: "cn.1945-un-charter"
+    type: "alliance"
+    title: "中華民國簽署《聯合國憲章》"
+    start: "1945-06-26"
+    place: "cn.sf-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "多國代表在舊金山簽署一部新的憲章。中華民國是參與建立聯合國的國家之一。"
+    sources: ["《聯合國憲章》原件", "聯合國舊金山會議紀錄"]
+    status: "draft"
+  - id: "cn.1945-potsdam"
+    type: "alliance"
+    title: "《波茨坦公告》發布"
+    start: "1945-07-26"
+    place: "cn.potsdam-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+      - {polity: "cn.britain"}
+    kid: "美國、英國和中華民國提出日本投降的條件，要求日本軍隊放下武器。"
+    sources: ["《波茨坦公告》", "美國國務院《美國對外關係文件》（FRUS）・柏林會議卷"]
+    status: "draft"
+  - id: "cn.1945-chongqing-negotiations"
+    type: "alliance"
+    title: "國共在重慶談判"
+    start: "1945-08"
+    end: "1945-10"
+    place: "cn.chongqing-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正"]}
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "蔣中正和毛澤東在重慶談戰後如何合作。雙方簽了會談紀要，軍隊與地方政府的爭議仍在。"
+    sources: ["《政府與中共代表會談紀要》", "國史館《蔣中正總統文物・事略稿本》・1945-08 相關條目", "《中共中央文件選集》"]
+    status: "draft"
+  - id: "cn.1945-soviet-entry"
+    type: "battle"
+    title: "蘇軍進入東北"
+    start: "1945-08-09"
+    place: "cn.heihe-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.russia"}
+      - {polity: "cn.japan"}
+      - {polity: "cn.manchukuo"}
+    kid: "蘇聯對日宣戰後，軍隊從東北的幾個方向進入。日本關東軍失去主要城市，滿洲國瓦解。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・蘇聯對日參戰及中國卷", "日本防衛研究所《戰史叢書》關東軍終戰卷", "郭廷以《中華民國史事日誌》・1945-08 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.russia", kind: "march", path: [[117.36, 49.66], [117.49, 49.57], [119.75, 49.21], [122.73, 48.02], "cn.qigihar-roc"]}
+      - {polity: "cn.russia", kind: "march", path: [[127.56, 50.27], "cn.heihe-roc", [126.52, 48.25], [126.96, 47.46], "cn.harbin-roc"]}
+      - {polity: "cn.russia", kind: "march", path: [[131.15, 44.41], [130.94, 44.4], [130.33, 44.56], "cn.harbin-roc", "cn.changchun-qing"]}
+  - id: "cn.1945-sino-soviet-treaty"
+    type: "alliance"
+    title: "中蘇簽訂《友好同盟條約》"
+    start: "1945-08-14"
+    place: "cn.moscow-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.russia"}
+    kid: "中華民國與蘇聯簽約，商定鐵路、大連和旅順的安排，也以公民投票處理外蒙古問題。"
+    sources: ["《中蘇友好同盟條約》及換文", "美國國務院《美國對外關係文件》（FRUS）・1945 年中國卷"]
+    status: "draft"
+  - id: "cn.1945-victory"
+    type: "surrender"
+    title: "日本宣布投降，抗戰勝利"
+    start: "1945-08-15"
+    place: "cn.tokyo-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+      - {polity: "cn.us"}
+    kid: "日本宣布接受盟國的投降條件，中國多年抗戰結束。九月，各地先後辦理正式受降。"
+    detail: "8 月 15 日是日本廣播宣布接受條件，9 月 2 日在東京灣簽署投降文書。中國戰區 9 月 9 日在南京受降。"
+    sources: ["《日本投降文書》", "《終戰詔書》", "盟軍《一般命令第一號》"]
+    status: "draft"
+  - id: "cn.1945-vietnam-independence"
+    type: "founding"
+    title: "越南民主共和國宣布成立"
+    start: "1945-09-02"
+    place: "cn.hanoi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.vietnam-dr"}
+      - {polity: "cn.france"}
+    kid: "日本投降後，越盟在河內接管政權。胡志明宣布越南獨立，法國後來試圖重新控制當地。"
+    sources: ["《越南獨立宣言》", "美國國務院《美國對外關係文件》（FRUS）・1945 年印度支那條目"]
+    status: "draft"
+  - id: "cn.1945-nanjing-surrender"
+    type: "surrender"
+    title: "中國戰區在南京受降"
+    start: "1945-09-09"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["何應欽"]}
+      - {polity: "cn.japan", leaders: ["岡村寧次"]}
+    kid: "日本在中國戰區的代表到南京簽字投降。各地駐軍陸續依照命令交出武器。"
+    sources: ["中國戰區《日本投降書》", "國史館《蔣中正總統文物・事略稿本》・1945-09 相關條目", "郭廷以《中華民國史事日誌》・1945-09 相關條目"]
+    status: "draft"
+  - id: "cn.1945-mongolia-plebiscite"
+    type: "politics"
+    title: "外蒙古舉行公民投票"
+    start: "1945-10"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mongolia-bogd"}
+      - {polity: "cn.roc"}
+    kid: "外蒙古舉行投票，決定是否維持獨立。次年中華民國政府依協議承認投票結果。"
+    sources: ["《中蘇友好同盟條約》外蒙古換文", "《外蒙古公民投票報告》", "美國國務院《美國對外關係文件》（FRUS）・1945 年中國卷"]
+    status: "draft"
+  - id: "cn.1945-taiwan-retrocession"
+    type: "surrender"
+    title: "臺灣光復與臺北受降"
+    start: "1945-10-25"
+    place: "cn.taipei-hall-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["陳儀"]}
+      - {polity: "cn.japan", leaders: ["安藤利吉"]}
+    kid: "日本代表在臺北交出在臺灣和澎湖的管理權。中華民國政府開始在臺灣辦理行政工作。"
+    detail: "本圖以接管行政的實際時間換色。盟軍受降安排、日本放棄臺澎權利及戰後條約的法律解讀，屬不同時間與文件的討論。"
+    sources: ["臺灣受降典禮《降書》及《第一號命令》", "國史館臺灣文獻館《臺灣省行政長官公署檔案》", "盟軍《一般命令第一號》"]
+    status: "draft"

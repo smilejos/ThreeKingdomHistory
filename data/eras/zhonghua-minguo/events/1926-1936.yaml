@@ -1,0 +1,973 @@
+events:
+  - id: "cn.1926-zhongshan-ship"
+    type: "politics"
+    title: "中山艦事件"
+    start: "1926-03-20"
+    place: "cn.shuangshiqiao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["蔣中正"]}
+      - {polity: "cn.ccp"}
+    kid: "廣州方面因為中山艦的調動發生爭執。蔣中正下令戒嚴，此後國民黨和共產黨的合作出現更多限制。"
+    detail: "中山艦為何受調動，後來各方說法不同。卡片以戒嚴、扣人及其政治影響為主。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・1926-03 相關條目"]
+    status: "draft"
+  - id: "cn.1926-kmt-party-adjustment"
+    type: "politics"
+    title: "國民黨通過整理黨務案"
+    start: "1926-05"
+    place: "cn.guangzhou-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.guangzhou-gov"}
+      - {polity: "cn.ccp"}
+    kid: "國民黨訂出新辦法，限制加入國民黨的共產黨員可以擔任哪些職位。"
+    sources: ["《國民黨二屆二中全會紀錄》", "郭廷以《中華民國史事日誌》・1926-05 相關條目"]
+    status: "draft"
+  - id: "cn.1926-northern-expedition"
+    type: "battle"
+    title: "國民革命軍開始北伐"
+    start: "1926-07-09"
+    end: "1926-10"
+    place: "cn.guangzhou-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.guangzhou-gov", team: 1, leaders: ["蔣中正", "李宗仁"]}
+      - {polity: "cn.new-guangxi", team: 1, leaders: ["白崇禧"]}
+      - {polity: "cn.zhili-clique", team: 2, leaders: ["吳佩孚"]}
+    kid: "國民革命軍在廣州誓師，從廣東、廣西出發北上。軍隊先後攻下長沙、武漢等地。"
+    detail: "誓師日期為 7 月 9 日，援湘先遣部隊較早進入湖南。較長的北伐派生進軍見後續戰役。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十五年七月至十月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.guangzhou-qing", [113.35, 24.2], "cn.shaoguan-roc", "cn.yuehan-pass-roc", "cn.hengyang-roc", "cn.changsha-qing"], start: "1926-07", end: "1926-07", label: "粵漢走廊"}
+      - {polity: "cn.new-guangxi", kind: "march", path: ["cn.guilin-qing", "cn.quanzhou-guangxi-ming", [111.1, 26.85], "cn.hengyang-roc"], start: "1926-07", end: "1926-08", label: "湘桂走廊"}
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.changsha-qing", "cn.yueyang-roc", [114.3, 29.84], [114.32, 30.35], "cn.chuangyi-qing"], start: "1926-08", end: "1926-10"}
+  - id: "cn.1926-nankou"
+    type: "battle"
+    title: "南口戰事與國民軍西撤"
+    start: "1926-08"
+    end: "1926-09"
+    place: "cn.kalgan-pass-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.fengtian-clique"}
+      - {polity: "cn.northwest-army"}
+    kid: "奉軍等部攻打南口，國民軍沿山路和鐵路向西北撤退。馮玉祥後來回來重新組織軍隊。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十五年八九月", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.fengtian-clique", kind: "march", path: ["cn.beijing-qing", "cn.kalgan-pass-roc", [115.55, 40.35], "cn.zhangjiakou-qing"]}
+      - {polity: "cn.northwest-army", kind: "retreat", path: ["cn.kalgan-pass-roc", "cn.zhangjiakou-qing", [113.1, 41.03], "cn.guisui-roc"]}
+  - id: "cn.1926-wuhan-campaign"
+    type: "siege"
+    title: "北伐軍進入武漢三鎮"
+    start: "1926-08"
+    end: "1926-10"
+    place: "cn.chuangyi-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["葉挺"]}
+      - {polity: "cn.zhili-clique", leaders: ["吳佩孚"]}
+    kid: "國民革命軍從湖南往北，渡河進入漢口和漢陽。武昌守軍堅持一個多月，十月城門打開。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十五年八至十月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.yueyang-roc", [114.31, 29.85], [114.33, 30.35], "cn.chuangyi-qing"], start: "1926-08", end: "1926-09"}
+      - {polity: "cn.guangzhou-gov", kind: "naval", path: [[114.19, 30.4], "cn.hanyang-yuan", "cn.hankou-qing"], start: "1926-09", end: "1926-09", label: "渡江"}
+  - id: "cn.1926-jiangxi-campaign"
+    type: "battle"
+    title: "北伐軍攻下南昌和九江"
+    start: "1926-09"
+    end: "1926-11"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["蔣中正"]}
+      - {polity: "cn.zhili-clique", leaders: ["孫傳芳"]}
+    kid: "國民革命軍向江西推進，與孫傳芳的軍隊反覆交戰，最後控制南昌、九江等地。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十五年九至十一月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.changsha-qing", "cn.pingxiang-roc", [114.37, 27.81], [115.49, 28.43], "cn.nanchang"]}
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.chuangyi-qing", [114.86, 30.22], [115.42, 29.86], "cn.jiujiang-qing"], start: "1926-10", end: "1926-11"}
+  - id: "cn.1926-wuyuan"
+    type: "politics"
+    title: "馮玉祥在五原誓師"
+    start: "1926-09-17"
+    place: "cn.baotou-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.northwest-army", leaders: ["馮玉祥"]}
+    kid: "馮玉祥在五原重新組織國民軍，宣布和廣州方面合作，後來帶軍隊向河南前進。"
+    sources: ["《馮玉祥日記》", "國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・1926-09 相關條目"]
+    status: "draft"
+  - id: "cn.1926-fujian-campaign"
+    type: "battle"
+    title: "北伐軍沿海進入福建"
+    start: "1926-10"
+    end: "1926-12"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["何應欽"]}
+      - {polity: "cn.zhili-clique"}
+    kid: "國民革命軍從廣東進入福建，地方軍有的撤退，有的加入，福州後來由北伐軍控制。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十五年十至十二月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.chaozhou-roc", [117.12, 23.72], "cn.zhangzhou-song", [118.07, 25.01], "cn.fuzhou-tang"]}
+  - id: "cn.1927-wuhan-government"
+    type: "politics"
+    title: "國民政府委員在武漢辦公"
+    start: "1927-01"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wuhan-gov"}
+    kid: "北伐軍到武漢後，一部分國民政府委員和國民黨領導人到武漢工作。廣州政府的工作逐步北移。"
+    detail: "遷移和正式開會分數階段。以 1927 年初武漢委員辦公代表強化的地方行政。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十六年一月至三月"]
+    status: "draft"
+  - id: "cn.1927-hankou-concession"
+    type: "alliance"
+    title: "英國交還漢口租界管理權"
+    start: "1927-02-19"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wuhan-gov"}
+      - {polity: "cn.britain"}
+    kid: "武漢方面和英國談判，漢口的英租界改由中方管理。城市裡許多工人也參與了這段時期的抗議。"
+    sources: ["《陳友仁與歐瑪利協定》", "美國國務院《美國對外關係文件》（FRUS）・1927 年中國卷"]
+    status: "draft"
+  - id: "cn.1927-shanghai-workers"
+    type: "politics"
+    title: "上海工人第三次起事"
+    start: "1927-03-21"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.guangzhou-gov"}
+    kid: "上海有工人罷工並組織武裝，北伐軍隨後進入市區。不同隊伍對上海由誰管理有爭執。"
+    sources: ["《上海工人第三次武裝起義史料》", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+  - id: "cn.1927-nanjing-incident"
+    type: "politics"
+    title: "北伐軍進南京，發生外交衝突"
+    start: "1927-03-24"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov"}
+      - {polity: "cn.britain"}
+    kid: "北伐軍進入南京時有外國人被攻擊。停在江上的英美軍艦開砲，幾方政府隨後交涉。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1927 年中國卷南京事件", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+  - id: "cn.1927-shanghai-purge"
+    type: "politics"
+    title: "上海國共衝突加劇"
+    start: "1927-04-12"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["蔣中正"]}
+      - {polity: "cn.ccp"}
+    kid: "蔣中正一方的軍警解除工人武裝並逮捕共產黨員，國民黨與共產黨的合作很快瓦解。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "《中共中央文件選集》・1927 年四月文件", "郭廷以《中華民國史事日誌》・1927-04 相關條目"]
+    status: "draft"
+  - id: "cn.1927-nanjing-wuhan-split"
+    type: "politics"
+    title: "寧漢分裂"
+    start: "1927-04-18"
+    place: "cn.nanjing-president-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["蔣中正"]}
+      - {polity: "cn.wuhan-gov", leaders: ["汪精衛"]}
+    kid: "南京成立國民政府，武漢也有一個國民政府。兩地都從北伐隊伍而來，卻對怎麼處理與共產黨的合作看法不同。"
+    sources: ["《國民政府公報》・南京國民政府成立宣言", "國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十六年四月"]
+    status: "draft"
+  - id: "cn.1927-henan-northern-expedition"
+    type: "battle"
+    title: "北伐軍與國民軍在河南會合"
+    start: "1927-05"
+    end: "1927-06"
+    place: "cn.zhengzhou-song"
+    importance: 2
+    sides:
+      - {polity: "cn.wuhan-gov", team: 1, leaders: ["唐生智"]}
+      - {polity: "cn.northwest-army", team: 1, leaders: ["馮玉祥"]}
+      - {polity: "cn.fengtian-clique", team: 2, leaders: [""]}
+    kid: "武漢北伐軍沿京漢鐵路向北，馮玉祥的國民軍從西邊進河南。兩路部隊後來在鄭州會師。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・民國十六年五六月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.wuhan-gov", kind: "march", path: ["cn.hankou-qing", [114.06, 32.13], "cn.zhengzhou-song"]}
+      - {polity: "cn.northwest-army", kind: "march", path: ["cn.xian-qing", "cn.tongguan", "cn.luoyang-roc", "cn.zhengzhou-song"]}
+  - id: "cn.1927-wuhan-break"
+    type: "politics"
+    title: "武漢方面結束與共產黨的合作"
+    start: "1927-07"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.wuhan-gov", leaders: ["汪精衛"]}
+      - {polity: "cn.ccp"}
+    kid: "武漢的國民黨領導人也決定停止與共產黨合作。一些共產黨員離開城市，轉往其他地方活動。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十六年七月", "《中共中央文件選集》"]
+    status: "draft"
+  - id: "cn.1927-nanchang-uprising"
+    type: "battle"
+    title: "南昌起義"
+    start: "1927-08-01"
+    end: "1927-09"
+    place: "cn.nanchang"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["周恩來", "賀龍"]}
+      - {polity: "cn.wuhan-gov"}
+    kid: "周恩來、賀龍等人在南昌帶部隊起事，離開南昌後往廣東走。國民政府軍隊很快回到南昌。"
+    sources: ["《中共中央文件選集》・南昌起義文件", "郭廷以《中華民國史事日誌》・1927-08 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "retreat", path: ["cn.nanchang", [115.38, 28.05], "cn.ruijin-roc", [116.12, 25.04], "cn.chaozhou-roc"], start: "1927-08", end: "1927-09"}
+  - id: "cn.1927-wuhan-nanjing-union"
+    type: "politics"
+    title: "南京與武漢方面合流"
+    start: "1927-09"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov"}
+      - {polity: "cn.wuhan-gov"}
+    kid: "武漢和南京兩邊的國民黨人重新合組中央機構，之後繼續北伐。"
+    sources: ["《國民政府公報》", "郭廷以《中華民國史事日誌》・民國十六年九月"]
+    status: "draft"
+  - id: "cn.1927-autumn-harvest"
+    type: "battle"
+    title: "秋收起義的隊伍轉往井岡山"
+    start: "1927-09"
+    end: "1927-10"
+    place: "cn.jinggangshan-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+      - {polity: "cn.guangzhou-gov"}
+    kid: "原本想進攻長沙的一支隊伍受挫，毛澤東帶一部分人向南走，來到湘贛交界的井岡山。"
+    sources: ["《中共中央文件選集》・秋收起義相關文電", "郭廷以《中華民國史事日誌》・1927-09 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "retreat", path: ["cn.pingxiang-roc", [113.87, 27.13], [114.15, 26.96], "cn.jinggangshan-roc"]}
+  - id: "cn.1927-guangzhou-uprising"
+    type: "battle"
+    title: "廣州起義"
+    start: "1927-12-11"
+    end: "1927-12-13"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["張太雷"]}
+      - {polity: "cn.guangzhou-gov"}
+    kid: "共產黨員組織部分工人和士兵在廣州起事，短暫成立政府。國民政府軍隊隨後重新控制市區。"
+    sources: ["《中共中央文件選集》・廣州起義文件", "郭廷以《中華民國史事日誌》・1927-12 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: [[113.29, 23.127], "cn.guangzhou-qing"]}
+  - id: "cn.1928-jinggangshan-meet"
+    type: "alliance"
+    title: "朱德、毛澤東兩部在井岡山一帶會合"
+    start: "1928-04"
+    place: "cn.jinggangshan-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.ccp", leaders: ["朱德", "毛澤東"]}
+    kid: "幾支從不同地方出發的隊伍在井岡山一帶會合，後來合編，維持山區根據地。"
+    detail: "主要會合與合編取 4 月，部分前衛部隊先行到達。"
+    sources: ["《中共中央文件選集》・井岡山時期文件", "毛澤東〈井岡山的鬥爭〉"]
+    status: "draft"
+  - id: "cn.1928-second-northern-expedition"
+    type: "battle"
+    title: "北伐後期，國民革命軍進入北京"
+    start: "1928-04"
+    end: "1928-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", team: 1, leaders: ["蔣中正"]}
+      - {polity: "cn.northwest-army", team: 1, leaders: ["馮玉祥"]}
+      - {polity: "cn.shanxi-clique", team: 1, leaders: ["閻錫山"]}
+      - {polity: "cn.fengtian-clique", team: 2, leaders: ["張作霖"]}
+    kid: "南京方面和西北、山西等軍再次向北推進。奉系撤出北京，各路國民革命軍先後進城。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "國史館《蔣中正總統文物・事略稿本》・民國十七年北伐文電", "郭廷以《中華民國史事日誌》・1928-04 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.xuzhou-ming", [117.16, 35.09], [116.98, 36.68], [116.3, 37.45], "cn.tianjin-qing"]}
+      - {polity: "cn.shanxi-clique", kind: "march", path: ["cn.taiyuan-song", "cn.yuanping-roc", "cn.yunzhong-datong", "cn.zhangjiakou-qing", "cn.kalgan-pass-roc", "cn.beijing-qing"]}
+      - {polity: "cn.northwest-army", kind: "march", path: ["cn.zhengzhou-song", [113.66, 34.95], "cn.anyang-roc", "cn.xingtai-roc", "cn.shijiazhuang-roc"]}
+  - id: "cn.1928-jinan-incident"
+    type: "battle"
+    title: "濟南事件"
+    start: "1928-05-03"
+    place: "cn.jinan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.guangzhou-gov"}
+    kid: "國民革命軍進濟南後，和當地日軍發生武裝衝突。北伐軍繞道北上，日本駐軍次年撤出濟南。"
+    detail: "各方對直接導火線與傷亡數字記載有異。以衝突、城區控制及北伐軍繞行呈現。"
+    sources: ["國史館《蔣中正總統文物・革命文獻・北伐時期》", "美國國務院《美國對外關係文件》（FRUS）・1928 年中國卷濟南事件", "日本外務省《日本外交文書》濟南事件"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: [[120.3, 36.13], [119.1, 36.71], [118.05, 36.8], "cn.jinan-qing"], start: "1928-04", end: "1928-05", label: "沿膠濟鐵路"}
+  - id: "cn.1928-huanggutun"
+    type: "death"
+    title: "張作霖在皇姑屯遇炸"
+    start: "1928-06-04"
+    place: "cn.huanggu-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.fengtian-clique", leaders: ["張作霖"]}
+      - {polity: "cn.japan"}
+    kid: "張作霖離開北京回東北時，專車在瀋陽附近遭日本關東軍軍官策劃炸毀，他受傷後去世。"
+    sources: ["郭廷以《中華民國史事日誌》・1928-06 相關條目", "日本《田中義一關係文書》", "《張學良口述歷史》"]
+    status: "draft"
+  - id: "cn.1928-sinica"
+    type: "story"
+    title: "中央研究院正式成立"
+    start: "1928-06-09"
+    place: "cn.shanghai-roc"
+    importance: 2
+    kid: "中央研究院第一次召開院務會議。各研究所把天文、化學、歷史等專門研究組織起來。"
+    sources: ["中研院院史", "中研院史語所《歷史文物陳列館大事紀》"]
+    status: "draft"
+  - id: "cn.1928-broadcast"
+    type: "story"
+    title: "中央廣播電臺在南京開播"
+    start: "1928-08-01"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    kid: "南京的電臺開始播送節目。只要有收音機，人們在離電臺很遠的地方也能聽到。"
+    sources: ["中央廣播電臺台史", "郭廷以《中華民國史事日誌》・1928-08 相關條目"]
+    status: "draft"
+  - id: "cn.1928-qinghai"
+    type: "politics"
+    title: "民國政府設立青海省"
+    start: "1928-10"
+    place: "cn.xining-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ma-qinghai"}
+    kid: "原來分由不同地方管理的青海地區改設一省，省會在西寧。省政與當地各族部眾仍有許多交涉。"
+    detail: "1928 年秋公布設省，青海省政府於 1929 年開始運作。"
+    sources: ["《國民政府公報》・青海建省文件", "郭廷以《中華民國史事日誌》・1928-10 相關條目"]
+    status: "draft"
+  - id: "cn.1928-yinxu-dig"
+    type: "story"
+    title: "考古隊第一次發掘殷墟"
+    start: "1928-10-13"
+    place: "cn.yinxu-site"
+    importance: 2
+    kid: "董作賓帶隊在安陽小屯挖掘。他們記下甲骨是在哪一層找到的，幫助人們認識商朝。"
+    sources: ["中研院史語所《歷史文物陳列館大事紀》", "中研院史語所《殷墟發掘照片選輯1928–1937》"]
+    status: "draft"
+  - id: "cn.1928-northeast-flag"
+    type: "politics"
+    title: "東北易幟"
+    start: "1928-12-29"
+    place: "cn.shenyang-hq-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正"]}
+      - {polity: "cn.fengtian-clique", leaders: ["張學良"]}
+    kid: "張學良宣布東北改掛青天白日滿地紅旗，接受南京國民政府。東北原來的軍隊仍由張學良等人帶領。"
+    sources: ["國史館《革命文獻・東北易幟》第048件", "國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・1928-12 相關條目"]
+    status: "draft"
+  - id: "cn.1929-chiang-guangxi"
+    type: "battle"
+    title: "蔣桂戰爭"
+    start: "1929-03"
+    end: "1929-06"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣中正"]}
+      - {polity: "cn.new-guangxi", leaders: ["李宗仁", "白崇禧"]}
+    kid: "南京政府和桂系為軍隊和地盤的安排開戰。桂系一度退離武漢，後來在廣西重新組織。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國十八年蔣桂戰事", "郭廷以《中華民國史事日誌》・1929-03 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.jiujiang-qing", [115.14, 29.85], [114.84, 30.23], "cn.hankou-qing"]}
+  - id: "cn.1929-eastern-railway"
+    type: "battle"
+    title: "中東路事件"
+    start: "1929-07"
+    end: "1929-12"
+    place: "cn.harbin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["張學良"]}
+      - {polity: "cn.russia"}
+    kid: "東北當局想接管中東鐵路，引起和蘇聯的武裝衝突。雙方年底簽協議，恢復共同管理。"
+    sources: ["《伯力議定書》", "美國國務院《美國對外關係文件》（FRUS）・1929 年中國卷中東路", "郭廷以《中華民國史事日誌》・1929-07 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.russia", kind: "march", path: [[129.87, 44.46], [130.67, 44.39], "cn.mishan-roc-route-roc"]}
+      - {polity: "cn.russia", kind: "march", path: [[117.34, 49.65], [117.44, 49.56], [119.73, 49.22]]}
+  - id: "cn.1929-peking-man"
+    type: "story"
+    title: "周口店發現北京人頭蓋骨"
+    start: "1929-12-02"
+    place: "cn.zhoukoudian-roc"
+    importance: 2
+    kid: "裴文中在北京附近的洞穴發現一塊頭骨化石。它讓我們知道，很久以前就有人類祖先在這一帶生活。"
+    sources: ["中國科學院古脊椎動物與古人類研究所周口店發掘史料", "裴文中周口店發掘紀錄"]
+    status: "draft"
+  - id: "cn.1930-central-plains"
+    type: "battle"
+    title: "中原大戰"
+    start: "1930-05"
+    end: "1930-11"
+    place: "cn.zhengzhou-song"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", team: 1, leaders: ["蔣中正"]}
+      - {polity: "cn.shanxi-clique", team: 2, leaders: ["閻錫山"]}
+      - {polity: "cn.northwest-army", team: 2, leaders: ["馮玉祥"]}
+      - {polity: "cn.new-guangxi", team: 2, leaders: ["李宗仁"]}
+    kid: "閻錫山、馮玉祥和桂系聯合反對南京政府。雙方在河南、山東等地打仗，張學良後來支持南京政府，戰局因此改變。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國十九年戰事", "郭廷以《中華民國史事日誌》・民國十九年五月至十一月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.shanxi-clique", kind: "march", path: ["cn.taiyuan-song", "cn.shanxi-pass-roc", "cn.shijiazhuang-roc", "cn.anyang-roc", "cn.huayuankou-roc"], start: "1930-05", end: "1930-09"}
+      - {polity: "cn.northwest-army", kind: "march", path: ["cn.tongguan", "cn.luoyang-roc", "cn.zhengzhou-song", "cn.kaifeng-song"], start: "1930-05", end: "1930-08"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.xuzhou-ming", [115.66, 34.44], "cn.kaifeng-song", "cn.zhengzhou-song"], start: "1930-06", end: "1930-10"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.jinzhou-ming", "cn.shanhaiguan-qing", "cn.tanggu-roc", "cn.beijing-qing"], start: "1930-09", end: "1930-09", label: "東北軍入關"}
+  - id: "cn.1930-zhang-intervention"
+    type: "politics"
+    title: "張學良表態支持南京政府"
+    start: "1930-09-18"
+    place: "cn.shengjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["張學良"]}
+    kid: "張學良公開支持南京一方，東北軍隨後入關，閻錫山和馮玉祥的聯軍逐步撤退。"
+    sources: ["《張學良九一八通電》", "國史館《蔣中正總統文物・事略稿本》・1930-09 相關條目", "郭廷以《中華民國史事日誌》・1930-09 相關條目"]
+    status: "draft"
+  - id: "cn.1930-wushe"
+    type: "battle"
+    title: "霧社事件"
+    start: "1930-10-27"
+    place: "cn.wushe-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.wushe-community", leaders: ["莫那・魯道"]}
+      - {polity: "cn.japan"}
+    kid: "莫那・魯道等賽德克族人反抗日本總督府。總督府派軍警鎮壓，事件後部分族人被迫遷居。"
+    detail: "官方檔案與族人口述對起事原因和經過有不同的敘述重點。"
+    sources: ["臺灣總督府警務局《霧社事件誌》", "國史館臺灣文獻館霧社事件檔案"]
+    status: "draft"
+    routes:
+      - {polity: "cn.wushe-community", kind: "march", path: [[121.142, 24.014], "cn.wushe-roc"], start: "1930-10", end: "1930-10", label: "霧社各社"}
+  - id: "cn.1930-first-soviet-campaign"
+    type: "battle"
+    title: "中央蘇區第一次圍攻與反擊"
+    start: "1930-12"
+    end: "1931-01"
+    place: "cn.ruijin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp", leaders: ["朱德", "毛澤東"]}
+    kid: "南京方面派軍攻打江西根據地。紅軍在山區反擊，國軍未能消滅這個根據地。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國十九年末至二十年初江西戰事", "《中共中央文件選集》・江西蘇區軍事文件"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.ruijin-roc", [115.99, 26.46], [115.47, 26.88], [115.35, 27.11]]}
+  - id: "cn.1931-kumul"
+    type: "battle"
+    title: "哈密起事"
+    start: "1931-04"
+    place: "cn.hami-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-provincial", leaders: ["金樹仁"]}
+      - {polity: "cn.ma-zhongying", leaders: ["馬仲英"]}
+    kid: "哈密王府改制後，有人起兵反抗新疆省政府。馬仲英部後來從甘肅進入新疆，戰事擴大。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1931 年新疆條目", "郭廷以《中華民國史事日誌》・民國二十年新疆"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ma-zhongying", kind: "march", path: ["cn.zhangye-seat", [98.5, 39.73], [95.78, 41.06], "cn.hami-qing"], start: "1931-05", end: "1931-05"}
+  - id: "cn.1931-tutelage"
+    type: "politics"
+    title: "《訓政時期約法》施行"
+    start: "1931-06-01"
+    place: "cn.nanjing-president-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國民政府施行一部過渡時期的約法，說明當時的國家機關和人民權利。"
+    sources: ["《中華民國訓政時期約法》", "《國民政府公報》"]
+    status: "draft"
+  - id: "cn.1931-floods"
+    type: "politics"
+    title: "長江、淮河流域大水災"
+    start: "~1931-07"
+    place: "cn.hankou-qing"
+    importance: 2
+    kid: "連月大雨使長江和淮河多處淹水。許多人離開家園，到較高的地方等候救援。"
+    sources: ["國民政府救濟水災委員會《救災工作報告》", "郭廷以《中華民國史事日誌》・民國二十年水災條目"]
+    status: "draft"
+  - id: "cn.1931-mukden"
+    type: "battle"
+    title: "九一八事變"
+    start: "1931-09-18"
+    place: "cn.mukden-rail-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc", leaders: ["張學良"]}
+    kid: "日本關東軍在瀋陽附近引爆一小段鐵路，並攻打中國軍隊的北大營。瀋陽失守後，日軍繼續擴大控制。"
+    detail: "日本軍方當時指稱中方破壞鐵路。李頓調查團認為日方後續行動並非正當自衛。日本關東軍自行策劃爆破，是本稿採用的考證結論。"
+    sources: ["國際聯盟《李頓調查團報告》第四章", "美國國務院《美國對外關係文件》（FRUS）・1931 年中國卷", "日本防衛研究所《戰史叢書》第27卷"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "raid", path: ["cn.mukden-rail-roc", "cn.beidaying-roc"], start: "1931-09-18", end: "1931-09-19"}
+      - {polity: "cn.japan", kind: "march", path: ["cn.shengjing-qing", [123.84, 42.31], "cn.siping-roc", "cn.changchun-qing"], start: "1931-09", end: "1931-09"}
+  - id: "cn.1931-nenjiang-bridge"
+    type: "battle"
+    title: "黑龍江江橋抗戰"
+    start: "1931-11"
+    place: "cn.jiangqiao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["馬占山"]}
+      - {polity: "cn.japan"}
+    kid: "日本軍隊要跨過嫩江，馬占山率黑龍江守軍抵抗。日軍後來進入齊齊哈爾。"
+    sources: ["國際聯盟《李頓調查團報告》第四章", "郭廷以《中華民國史事日誌》・民國二十年十一月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.siping-roc", [124.3, 45.12], "cn.jiangqiao-roc", "cn.qigihar-roc"]}
+  - id: "cn.1931-soviet-republic"
+    type: "founding"
+    title: "中華蘇維埃共和國在瑞金成立"
+    start: "1931-11-07"
+    place: "cn.ruijin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "共產黨在瑞金開會，成立蘇區的中央政府。江西和附近山區有幾個它能管理的根據地。"
+    sources: ["《中華蘇維埃共和國憲法大綱》", "《中共中央文件選集》"]
+    status: "draft"
+  - id: "cn.1931-ningdu-uprising"
+    type: "politics"
+    title: "寧都起義"
+    start: "1931-12-14"
+    place: "cn.ruijin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "駐寧都的一些官兵脫離國民政府，加入紅軍。蘇區的軍隊因此增加。"
+    sources: ["《中共中央文件選集》・寧都起義文件", "郭廷以《中華民國史事日誌》・1931-12 相關條目"]
+    status: "draft"
+  - id: "cn.1932-shanghai-1932"
+    type: "battle"
+    title: "一二八淞滬抗戰"
+    start: "1932-01-28"
+    end: "1932-03"
+    place: "cn.wusongkou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["蔣光鼐", "蔡廷鍇"]}
+      - {polity: "cn.japan"}
+    kid: "日軍進攻上海，十九路軍在閘北、吳淞等地抵抗。增援的日軍登陸後，守軍撤往上海外圍。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "《淞滬停戰協定》", "郭廷以《中華民國史事日誌》・1932-01 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: ["cn.wusongkou-qing", [121.51, 31.31], [121.48, 31.27]]}
+      - {polity: "cn.roc", kind: "march", path: [[121.3, 31.33], [121.37, 31.35], "cn.wusongkou-qing"]}
+  - id: "cn.1932-harbin-fall"
+    type: "battle"
+    title: "日軍進入哈爾濱"
+    start: "1932-02"
+    place: "cn.harbin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+      - {polity: "cn.roc"}
+    kid: "日軍沿鐵路北上，哈爾濱守軍抵抗後撤離。東北的主要城市大多進入日軍控制。"
+    sources: ["國際聯盟《李頓調查團報告》第四章", "郭廷以《中華民國史事日誌》・1932-02 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.changchun-qing", [125.7, 44.52], [126.22, 45.52], "cn.harbin-roc"]}
+  - id: "cn.1932-manchukuo"
+    type: "founding"
+    title: "滿洲國成立"
+    start: "1932-03-01"
+    place: "cn.changchun-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.manchukuo", leaders: ["溥儀"]}
+      - {polity: "cn.japan"}
+    kid: "日本扶植的新政權在東北宣布成立，讓溥儀出任執政。首都設在長春，改名新京。"
+    detail: "日本承認滿洲國。中華民國與國際聯盟多數會員拒絕承認東北因這次事件而離開中國。"
+    sources: ["《滿洲國建國宣言》", "國際聯盟《李頓調查團報告》", "《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+  - id: "cn.1932-shanghai-truce"
+    type: "alliance"
+    title: "中日簽訂《淞滬停戰協定》"
+    start: "1932-05-05"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "在其他國家居中協調下，中日代表簽協定。上海一帶停戰，並約定調動部分軍隊。"
+    sources: ["《淞滬停戰協定》", "美國國務院《美國對外關係文件》（FRUS）・1932 年中國卷"]
+    status: "draft"
+  - id: "cn.1932-khampa-truce"
+    type: "alliance"
+    title: "金沙江一帶戰事停息"
+    start: "1932-10"
+    place: "cn.luding-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.ganden"}
+      - {polity: "cn.sichuan-armies-roc"}
+      - {polity: "cn.ma-qinghai"}
+    kid: "藏軍和川、青地方軍在康區一帶交戰。戰後部分界線依金沙江等地分開，兩岸有不同的地方管理。"
+    detail: "停戰和劃界安排分階段完成。格界只呈現主要駐地，康區還有地方勢力。"
+    sources: ["《西康通志稿》康藏條目", "英國印度事務部西藏檔案"]
+    status: "draft"
+  - id: "cn.1933-great-wall"
+    type: "battle"
+    title: "長城抗戰"
+    start: "1933-02"
+    end: "1933-05"
+    place: "cn.xifengkou-ming"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", team: 1, leaders: [""]}
+      - {polity: "cn.manchukuo", team: 1, leaders: [""]}
+      - {polity: "cn.roc", team: 2, leaders: ["宋哲元"]}
+    kid: "日軍打下熱河後，沿長城向南攻。中國軍隊在古北口、喜峰口等關隘抵抗，戰線推到華北。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・作戰經過》", "郭廷以《中華民國史事日誌》・民國二十二年熱河及長城戰事", "日本防衛研究所《戰史叢書》第27卷"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "march", path: ["cn.jinzhou-ming", "cn.chaoyang-roc-route-roc", "cn.jehol-qing", "cn.gubeikou"]}
+      - {polity: "cn.roc", kind: "march", path: ["cn.zunhua-roc-route-roc", "cn.xifengkou-ming"], start: "1933-03", end: "1933-03"}
+  - id: "cn.1933-museum-relocation"
+    type: "story"
+    title: "故宮文物開始南遷"
+    start: "1933-02"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "戰火接近北平，故宮人員把重要文物裝箱，用鐵路、輪船分批運到南方。"
+    sources: ["國立故宮博物院院史及典藏檔案"]
+    status: "draft"
+  - id: "cn.1933-league-withdrawal"
+    type: "politics"
+    title: "日本通知退出國際聯盟"
+    start: "1933-03-27"
+    place: "cn.tokyo-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.japan"}
+    kid: "國際聯盟多數會員不承認滿洲國。日本向國際聯盟發出退會通知。"
+    sources: ["《國際聯盟大會紀錄》1933年2月", "日本退出國際聯盟通知"]
+    status: "draft"
+  - id: "cn.1933-sheng-takes-office"
+    type: "succession"
+    title: "盛世才取得新疆軍政權力"
+    start: "1933-04"
+    place: "cn.urumqi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-provincial", leaders: ["盛世才"]}
+    kid: "迪化發生兵變，金樹仁離開。盛世才逐步控制省政府，後來向蘇聯尋求援助。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・1933–1934 年中國卷", "郭廷以《中華民國史事日誌》・1933-04 相關條目"]
+    status: "draft"
+  - id: "cn.1933-tanggu-truce"
+    type: "alliance"
+    title: "中日簽訂《塘沽協定》"
+    start: "1933-05"
+    place: "cn.tanggu-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "中日在塘沽談成停戰協定，華北一帶有些地方不得駐中國軍隊。當地仍有中國官員管理。"
+    detail: "1933 年 5 月 31 日簽署。"
+    sources: ["《塘沽協定》", "美國國務院《美國對外關係文件》（FRUS）・1933 年中國卷"]
+    status: "draft"
+  - id: "cn.1933-civil-aviation"
+    type: "story"
+    title: "上海到成都的航線全線開通"
+    start: "1933-06-01"
+    place: "cn.longhua-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "民航航線從上海一路連到成都。飛機沿線停靠，運送旅客和郵件，跨省往來多了一種選擇。"
+    detail: "這條航線先分段開辦，1933 年 6 月最後一段重慶至成都開通。"
+    sources: ["《申報》1933年5月28日〈滬蓉航空全線開航〉", "交通部《交通史・航政編》"]
+    status: "draft"
+  - id: "cn.1933-fifth-campaign"
+    type: "battle"
+    title: "國軍進逼江西中央蘇區"
+    start: "1933-09"
+    end: "1934-10"
+    place: "cn.ruijin-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ccp"}
+    kid: "國民政府軍隊逐步推進，紅軍失去多處據點，最後主力離開江西，向西移動。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國二十二至二十三年江西戰事", "《中共中央文件選集》・中央蘇區軍事文件"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.nanchang", [116.63, 27.56], [116.33, 27.54], [116.31, 26.83], "cn.ruijin-roc"], start: "1933-09", end: "1934-10"}
+  - id: "cn.1933-kashgar-republic"
+    type: "founding"
+    title: "南疆成立東突厥斯坦伊斯蘭共和國"
+    start: "1933-11"
+    end: "1934-02"
+    place: "cn.kashgar-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.kashgar-republic"}
+      - {polity: "cn.xinjiang-provincial"}
+      - {polity: "cn.ma-zhongying"}
+    kid: "南疆一些領袖在喀什成立政府。幾個月後，敵對軍隊進入喀什，這個政府結束。"
+    sources: ["美國國務院《美國對外關係文件》（FRUS）・新疆條目，1933–1934 年", "郭廷以《中華民國史事日誌》・民國二十二至二十三年南疆"]
+    status: "draft"
+  - id: "cn.1933-fujian-revolt"
+    type: "founding"
+    title: "福建人民政府成立"
+    start: "1933-11-22"
+    end: "1934-01"
+    place: "cn.fuzhou-tang"
+    importance: 2
+    sides:
+      - {polity: "cn.fujian-revolt", leaders: ["李濟深", "蔡廷鍇"]}
+      - {polity: "cn.roc"}
+    kid: "十九路軍領袖等人在福州宣布成立另一個政府。南京政府派軍進福建，兩個月後收回福州。"
+    sources: ["《人民革命政府宣言》", "國史館《蔣中正總統文物・事略稿本》・福州事變", "郭廷以《中華民國史事日誌》・1933-11 相關條目"]
+    status: "draft"
+  - id: "cn.1934-kangde"
+    type: "succession"
+    title: "溥儀成為滿洲國皇帝"
+    start: "1934-03-01"
+    place: "cn.changchun-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.manchukuo", leaders: ["溥儀"]}
+    kid: "溥儀原本是滿洲國執政，這年改稱皇帝。日本仍控制這個政權的重要軍事與政治決定。"
+    sources: ["《滿洲國政府公報》帝制相關詔書", "《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+  - id: "cn.1934-long-march"
+    type: "migration"
+    title: "紅軍長征"
+    start: "1934-10"
+    end: "1936-10"
+    place: "cn.yudu-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["朱德", "毛澤東"]}
+    kid: "紅軍從江西等地分路離開根據地，穿過河流和山地。中央紅軍到陝北，其他隊伍後來在西北會合。"
+    detail: "卡片取中央紅軍 1934 年 10 月由于都出發、各主力 1936 年秋會合的廣義時段。路線示意中央紅軍與紅二方面軍部分行程，經有記錄的渡口和山地通道。"
+    sources: ["《中共中央文件選集》・1934–1936 年紅軍行動文電", "國史館《蔣中正總統文物・事略稿本》・民國二十三至二十五年相關月份", "郭廷以《中華民國史事日誌》・1934-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.yudu-roc", "cn.xin-feng-roc", "cn.daoxian-roc", "cn.quanzhou-guangxi-ming", "cn.jie-shou-roc", "cn.tongdao-roc"], start: "1934-10", end: "1934-12", label: "中央紅軍"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.tongdao-roc", "cn.liping-route-qing", [107.59, 26.66], "cn.wuj-ford-roc", "cn.zunyi-roc", "cn.loushanguan-ming"], start: "1934-12", end: "1935-02"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.zunyi-roc", "cn.maotai-roc", [104.87, 27.43], [103.65, 26.43], "cn.jiaopingdu-roc", "cn.xichang-roc"], start: "1935-03", end: "1935-05"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.xichang-roc", "cn.anshunchang-roc", "cn.luding-roc", "cn.jiatoushan-roc", "cn.maogong-roc"], start: "1935-05", end: "1935-06"}
+  - id: "cn.1934-xiang-river"
+    type: "battle"
+    title: "湘江戰役"
+    start: "1934-11"
+    end: "1934-12"
+    place: "cn.jie-shou-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "長征中的紅軍在廣西渡湘江時遭國軍攔截。過江後，紅軍人數大減，隊伍繼續向西走。"
+    detail: "各書按戰鬥死傷、掉隊與建制減員採不同數字。本卡採渡江及人數顯著減少的共同部分。"
+    sources: ["《中共中央文件選集》・紅軍長征文獻", "國史館《蔣中正總統文物・事略稿本》・民國二十三年十一至十二月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.daoxian-roc", "cn.quanzhou-guangxi-ming", "cn.jie-shou-roc", [110.1, 26.06]]}
+  - id: "cn.1935-chishui"
+    type: "battle"
+    title: "紅軍四渡赤水"
+    start: "1935-01"
+    end: "1935-03"
+    place: "cn.tucheng-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東", "朱德"]}
+      - {polity: "cn.roc"}
+    kid: "紅軍在川、黔、滇交界幾次跨過赤水河，繞過追兵，繼續向西南走。"
+    sources: ["《中共中央文件選集》・長征行軍文電", "國史館《蔣中正總統文物・事略稿本》・民國二十四年川黔戰事"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.loushanguan-ming", "cn.tucheng-roc", [105.83, 28.24], [105.66, 28.04], [106.2, 28.33], "cn.loushanguan-ming"]}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.zunyi-roc", "cn.maotai-roc", [106.01, 27.77], "cn.tucheng-roc", [106.16, 28.3], [106.29, 28.17]]}
+  - id: "cn.1935-zunyi"
+    type: "politics"
+    title: "遵義會議"
+    start: "1935-01-15"
+    end: "1935-01-17"
+    place: "cn.zunyi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp", leaders: ["毛澤東"]}
+    kid: "紅軍走到貴州遵義時，共產黨領導人開會檢討先前的作戰，毛澤東開始在領導層有更大的影響。"
+    sources: ["《中共中央文件選集》・《遵義會議決議》及陳雲傳達提綱"]
+    status: "draft"
+  - id: "cn.1935-dadu-crossing"
+    type: "battle"
+    title: "紅軍渡過大渡河"
+    start: "1935-05"
+    place: "cn.luding-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+      - {polity: "cn.roc"}
+    kid: "一部分紅軍在安順場渡過大渡河，另一批沿河到瀘定橋。隊伍隨後翻越山地。"
+    detail: "不同回憶對橋上守軍及戰鬥程度的說法不同，採安順場和瀘定橋兩處行動的共同部分。"
+    sources: ["《中共中央文件選集》・長征行軍文電", "國史館《蔣中正總統文物・事略稿本》・民國二十四年五月戰事"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.xichang-roc", [102.17, 28.55], "cn.anshunchang-roc", "cn.luding-roc"]}
+  - id: "cn.1935-northern-concessions"
+    type: "alliance"
+    title: "華北交涉擴大"
+    start: "1935-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["何應欽"]}
+      - {polity: "cn.japan", leaders: ["梅津美治郎"]}
+    kid: "日本向南京方面要求撤走河北部分軍政機構。幾個月內，華北面對更大的軍事壓力。"
+    detail: "由日方備忘錄與何應欽覆函等文件構成，簽署形式的說法各異。"
+    sources: ["《何梅協定》來往文件", "美國國務院《美國對外關係文件》（FRUS）・1935 年中國卷"]
+    status: "draft"
+  - id: "cn.1935-red-army-shaanbei"
+    type: "migration"
+    title: "中央紅軍到達陝北吳起鎮"
+    start: "1935-10"
+    place: "cn.wuqi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+    kid: "從江西出發的中央紅軍翻過雪山、走過草地，來到陝北，和當地根據地相連。"
+    sources: ["《中共中央文件選集》・1935 年十月文電", "郭廷以《中華民國史事日誌》・1935-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.maogong-roc", [102.31, 31.48], "cn.ruoergai-roc", "cn.lazikou-roc", "cn.minxian-roc", "cn.wuqi-roc"], start: "1935-06", end: "1935-10"}
+  - id: "cn.1935-east-hebei"
+    type: "founding"
+    title: "冀東自治政府成立"
+    start: "1935-11-25"
+    place: "cn.tanggu-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.east-hebei", leaders: ["殷汝耕"]}
+      - {polity: "cn.japan"}
+    kid: "在日本支持下，殷汝耕在華北東部組織自治政府，管理北平以東的一批縣。"
+    detail: "成立時稱自治委員會，12 月改稱自治政府。圖以冀東主要代表格示意。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "美國國務院《美國對外關係文件》（FRUS）・1935 年中國卷"]
+    status: "draft"
+  - id: "cn.1935-december-ninth"
+    type: "politics"
+    title: "北平學生發起一二九運動"
+    start: "1935-12-09"
+    place: "cn.beida-roc"
+    importance: 2
+    kid: "北平學生走上街頭，反對日本擴大在華北的控制，呼籲各方合作抗日。"
+    sources: ["《一二九運動資料》", "北京大學校史館《北京大學紀事》", "郭廷以《中華民國史事日誌》・1935-12 相關條目"]
+    status: "draft"
+  - id: "cn.1936-inner-mongolia-government"
+    type: "founding"
+    title: "蒙古軍政府成立"
+    start: "1936-05"
+    place: "cn.bailingmiao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.mengjiang", leaders: ["德穆楚克棟魯普"]}
+    kid: "德穆楚克棟魯普在日本支持下組織蒙古軍政府，試圖擴大在察哈爾、綏遠一帶的勢力。"
+    sources: ["《中華民國重要史料初編・對日抗戰時期・傀儡組織》", "美國國務院《美國對外關係文件》（FRUS）・1936 年中國卷"]
+    status: "draft"
+  - id: "cn.1936-liangguang"
+    type: "politics"
+    title: "兩廣與南京政府對峙"
+    start: "1936-06"
+    end: "1936-09"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.new-guangxi", leaders: ["李宗仁", "白崇禧"]}
+    kid: "廣東、廣西的軍政領袖和南京政府對立，後來經過部隊改變立場和談判，沒有打成大規模戰爭。"
+    sources: ["國史館《蔣中正總統文物・事略稿本》・民國二十五年六至九月", "郭廷以《中華民國史事日誌》・1936-06 相關條目"]
+    status: "draft"
+  - id: "cn.1936-huining"
+    type: "alliance"
+    title: "長征各主力在西北會合"
+    start: "1936-10"
+    place: "cn.huining-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.ccp"}
+    kid: "幾支紅軍先後到達甘肅會寧及附近地方，與已到陝北的一方接上。"
+    sources: ["《中共中央文件選集》・1936 年十月會師相關文電", "郭廷以《中華民國史事日誌》・1936-10 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ccp", kind: "march", path: ["cn.zhijiang-roc", [108.42, 27.05], [105.33, 26.21], [104.2, 25.67], "cn.shigu-roc", "cn.zhongdian-roc"], start: "1935-11", end: "1936-05", label: "紅二方面軍"}
+      - {polity: "cn.ccp", kind: "march", path: ["cn.zhongdian-roc", [99.29, 28.48], [99.23, 29.05], [100.27, 30.0], "cn.maogong-roc", [102.07, 31.87]], start: "1936-05", end: "1936-07"}
+      - {polity: "cn.ccp", kind: "march", path: [[102.07, 31.87], "cn.ruoergai-roc", "cn.gannan-roc", "cn.minxian-roc", [104.61, 35.0], "cn.huining-roc"], start: "1936-07", end: "1936-10"}
+  - id: "cn.1936-lu-xun"
+    type: "story"
+    title: "魯迅在上海去世"
+    start: "1936-10-19"
+    place: "cn.hongkou-roc"
+    importance: 2
+    kid: "作家魯迅在上海病逝。許多人去送別他，他用白話寫的小說和雜文繼續被人閱讀。"
+    sources: ["《魯迅日記》及《魯迅年譜》", "上海魯迅紀念館檔案"]
+    status: "draft"
+  - id: "cn.1936-suiyuan"
+    type: "battle"
+    title: "綏遠抗戰與百靈廟之戰"
+    start: "1936-11"
+    place: "cn.bailingmiao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["傅作義"]}
+      - {polity: "cn.mengjiang"}
+    kid: "佔有部分內蒙古地區的軍隊向綏遠推進，傅作義部抵抗並奪取百靈廟。"
+    sources: ["郭廷以《中華民國史事日誌》・民國二十五年十一月綏遠", "國史館《蔣中正總統文物・事略稿本》・1936-11 相關條目", "《中華民國重要史料初編・對日抗戰時期・傀儡組織》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.guisui-roc", [111.43, 41.09], [110.96, 41.53], "cn.bailingmiao-roc"]}
+  - id: "cn.1936-xian-incident"
+    type: "politics"
+    title: "西安事變"
+    start: "1936-12-12"
+    end: "1936-12-25"
+    place: "cn.xian-huaqing-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["張學良", "楊虎城", "蔣中正"]}
+      - {polity: "cn.ccp", leaders: ["周恩來"]}
+    kid: "張學良和楊虎城扣留蔣中正，要求停止內戰、共同抗日。多方談判後，蔣中正離開西安。"
+    detail: "《西安半月記》著重蔣中正拒絕以書面條件交換自由。周恩來電報記述口頭安排，宋子文日記補見談判過程。對承諾內容的還原仍有不同解讀。"
+    sources: ["國史館《蔣中正日記》民國二十五年十二月", "《宋子文西安事變日記》", "《中共中央文件選集》・周恩來十二月會談電報"]
+    status: "draft"

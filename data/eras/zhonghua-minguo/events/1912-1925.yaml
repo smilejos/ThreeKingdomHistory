@@ -1,0 +1,830 @@
+events:
+  - id: "cn.1912-republic"
+    type: "founding"
+    title: "中華民國在南京成立"
+    start: "1912-01-01"
+    place: "cn.nanjing-president-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["孫中山"]}
+    kid: "各省代表在南京成立臨時政府，孫中山就任臨時大總統。北方當時仍有清朝政府。"
+    detail: "南京臨時政府改用西曆，1912 年為民國元年。清時間軸的宣統三年十一月十三日同為這一天。"
+    sources: ["《臨時政府公報》", "郭廷以《中華民國史事日誌》・1912-01 相關條目"]
+    status: "draft"
+  - id: "cn.1912-ili-uprising"
+    type: "politics"
+    title: "伊犁新軍起義"
+    start: "1912-01-07"
+    place: "cn.ili-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.qing"}
+    kid: "駐在伊犁的新軍在惠遠城起事，次日成立軍政府。新疆省城迪化當時仍由清廷任命的官員管理。"
+    detail: "1912 年 1 月 7 日晚發動起義。1 月 8 日，廣福就任臨時都督，軍政府成立。"
+    sources: ["林競《伊犁革命始末記》", "辛亥革命博物院《辛亥革命年表》", "郭廷以《中華民國史事日誌》・1912-01 相關條目"]
+    status: "draft"
+  - id: "cn.1912-senate"
+    type: "politics"
+    title: "臨時參議院在南京開會"
+    start: "1912-01-28"
+    place: "cn.nanjing-president-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "各省派代表到南京，成立臨時參議院。他們商量如何讓新政府按照共同的規則運作。"
+    sources: ["《臨時政府公報》", "郭廷以《中華民國史事日誌》・1912-01 相關條目"]
+    status: "draft"
+  - id: "cn.1912-abdication"
+    type: "surrender"
+    title: "清帝退位"
+    start: "1912-02-12"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["隆裕皇太后", "溥儀"]}
+      - {polity: "cn.roc", leaders: ["孫中山"]}
+    kid: "南北代表談妥交接後，隆裕皇太后代表年幼的溥儀宣布退位。清朝結束，南北政府開始交接。"
+    sources: ["《清帝退位詔書》", "《臨時政府公報》", "郭廷以《中華民國史事日誌》・1912-02 相關條目"]
+    status: "draft"
+  - id: "cn.1912-yuan-inauguration"
+    type: "succession"
+    title: "袁世凱在北京就任"
+    start: "1912-03-10"
+    place: "cn.beijing-government-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["袁世凱"]}
+    kid: "臨時參議院選袁世凱接任臨時大總統，他在北京就職。這時政府的重心由南京移向北京。"
+    sources: ["《臨時政府公報》", "郭廷以《中華民國史事日誌》・1912-03 相關條目"]
+    status: "draft"
+  - id: "cn.1912-provisional-constitution"
+    type: "politics"
+    title: "公布《臨時約法》"
+    start: "1912-03-11"
+    place: "cn.nanjing-president-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "臨時政府公布一套基本規則，寫明人民的權利，以及總統、參議院和法院各做什麼。"
+    sources: ["《中華民國臨時約法》", "《臨時政府公報》"]
+    status: "draft"
+  - id: "cn.1912-xinjiang-provincial"
+    type: "politics"
+    title: "楊增新掌握新疆省政"
+    start: "1912-07"
+    place: "cn.urumqi-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-provincial", leaders: ["楊增新"]}
+    kid: "楊增新在迪化管理新疆，與伊犁的革命軍議和。新疆的主要軍隊與行政由省政府掌握。"
+    sources: ["郭廷以《中華民國史事日誌》・民國元年新疆各條", "《政府公報》"]
+    status: "draft"
+  - id: "cn.1912-lhasa"
+    type: "surrender"
+    title: "清朝駐藏軍隊撤離拉薩"
+    start: "1912-08"
+    place: "cn.lhasa-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ganden"}
+    kid: "清朝結束前後，拉薩的藏軍與清朝駐軍交戰。雙方議定撤軍，噶廈逐步接管主要城鎮。"
+    detail: "把撤軍協議及噶廈恢復城鎮實控畫在夏末，清廷代表、駐軍及眷屬撤離分批完成。"
+    sources: ["英國印度事務部西藏檔案", "郭廷以《中華民國史事日誌》・民國元年蒙藏條目"]
+    status: "draft"
+  - id: "cn.1912-kobdo"
+    type: "battle"
+    title: "蒙古軍進入科布多"
+    start: "1912-08"
+    place: "cn.kobdo-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mongolia-bogd"}
+    kid: "庫倫方面的軍隊到科布多，清朝留下的守軍交出城鎮，博克多汗政府控制此地。"
+    sources: ["郭廷以《中華民國史事日誌》・民國元年科布多條目", "俄羅斯外交檔案外蒙古卷"]
+    status: "draft"
+    routes:
+      - {polity: "cn.mongolia-bogd", kind: "march", path: ["cn.uliastai-route-qing", [95.47, 47.1], "cn.kobdo-qing"]}
+  - id: "cn.1912-kmt"
+    type: "founding"
+    title: "國民黨在北京成立"
+    start: "1912-08-25"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["宋教仁"]}
+    kid: "宋教仁等人把同盟會和其他幾個團體合在一起，組成國民黨，準備參加國會選舉。"
+    sources: ["《國民黨宣言》", "郭廷以《中華民國史事日誌》・1912-08 相關條目"]
+    status: "draft"
+  - id: "cn.1913-reading-sounds"
+    type: "story"
+    title: "讀音統一會在北京開會"
+    start: "1913-02"
+    place: "cn.beijing-qing"
+    importance: 2
+    kid: "各地代表商量漢字怎麼念，還討論用什麼符號記下讀音，讓不同地方的人可以一起學。"
+    sources: ["教育部《讀音統一會議事錄》", "郭廷以《中華民國史事日誌》・1913-02 相關條目"]
+    status: "draft"
+  - id: "cn.1913-song-jiaoren"
+    type: "death"
+    title: "宋教仁在上海車站遇刺"
+    start: "1913-03-20"
+    place: "cn.sun-assassination-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["宋教仁"]}
+    kid: "宋教仁準備搭火車北上時遭槍擊，兩天後去世。這件事使國民黨和袁世凱政府的對立加深。"
+    detail: "案件調查追查到應夔丞與洪述祖。袁世凱是否親自下令，史料與研究仍有不同判讀。"
+    sources: ["《宋教仁集》附年譜", "郭廷以《中華民國史事日誌》・1913-03 相關條目"]
+    status: "draft"
+  - id: "cn.1913-parliament"
+    type: "politics"
+    title: "第一屆國會開會"
+    start: "1913-04-08"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "各地選出的議員到北京開會，國會分成參議院和眾議院，共同討論國家大事。"
+    sources: ["《第一屆國會會議錄》", "郭廷以《中華民國史事日誌》・1913-04 相關條目"]
+    status: "draft"
+  - id: "cn.1913-reorganization-loan"
+    type: "alliance"
+    title: "北京政府簽訂善後大借款"
+    start: "1913-04-26"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "北京政府向外國銀行團借錢支應財政。有人反對這份借款，認為大筆借貸應先交國會討論。"
+    sources: ["《善後借款合同》", "郭廷以《中華民國史事日誌》・1913-04 相關條目"]
+    status: "draft"
+  - id: "cn.1913-second-revolution"
+    type: "battle"
+    title: "二次革命"
+    start: "1913-07-12"
+    end: "1913-09-01"
+    place: "cn.nanchang"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["袁世凱"]}
+      - {polity: "cn.second-revolution-armies", leaders: ["李烈鈞", "黃興"]}
+    kid: "李烈鈞在江西起兵反對袁世凱，南京等地也起而響應。北洋軍先後重新控制這些地方。"
+    sources: ["郭廷以《中華民國史事日誌》・民國二年七月至九月", "《政府公報》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.second-revolution-armies", kind: "march", path: ["cn.nanchang", [115.77, 29.32], "cn.jiujiang-qing"]}
+      - {polity: "cn.roc", kind: "naval", path: ["cn.hankou-qing", [115.16, 29.85], "cn.jiujiang-qing"], start: "1913-07", end: "1913-07", label: "長江進軍"}
+      - {polity: "cn.roc", kind: "march", path: ["cn.xuzhou-ming", "cn.suxian-roc", [117.37, 33.01], "cn.bengbu-roc", "cn.pukou-qing"], start: "1913-07", end: "1913-09", label: "沿津浦路南下"}
+  - id: "cn.1913-russian-declaration"
+    type: "alliance"
+    title: "中俄就外蒙古地位交換聲明"
+    start: "1913-11-05"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.russia"}
+      - {polity: "cn.mongolia-bogd"}
+    kid: "北京政府和俄羅斯簽署文件，對外蒙古的自治和對外關係作出約定。蒙古方面另有自己的主張。"
+    detail: "中俄聲明以中國宗主權和外蒙古自治並列，庫倫方面持獨立立場。地圖以地方政府實控呈現。"
+    sources: ["《中俄聲明文件》", "郭廷以《中華民國史事日誌》・1913-11 相關條目"]
+    status: "draft"
+  - id: "cn.1914-yuan-constitution"
+    type: "politics"
+    title: "公布新《中華民國約法》"
+    start: "1914-05-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["袁世凱"]}
+    kid: "袁世凱政府公布新的約法，給大總統更多權力。早期的《臨時約法》暫停施行。"
+    sources: ["《中華民國約法》", "《政府公報》"]
+    status: "draft"
+  - id: "cn.1914-circuits"
+    type: "politics"
+    title: "政府公布各省的道怎麼分"
+    start: "1914-06-02"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "民初陸續撤掉府和州廳，縣改由省和道管理。政府公布各道分別管哪些縣。"
+    sources: ["《政府公報》・第745號《各省所屬道區域表》"]
+    status: "draft"
+  - id: "cn.1914-simla"
+    type: "alliance"
+    title: "西姆拉會議結束"
+    start: "1914-07-03"
+    place: "cn.simla-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.ganden"}
+      - {polity: "cn.britain"}
+    kid: "中國、英屬印度和西藏代表談判。三方對西藏地位和邊界有分歧，中國政府沒有接受最後的約文。"
+    detail: "中方代表曾草簽草約，政府拒絕正式簽署。英藏代表另簽文件及交換地圖，中方持續不承認相關主張。"
+    sources: ["英國印度事務部西姆拉會議文件", "郭廷以《中華民國史事日誌》・1914-07 相關條目"]
+    status: "draft"
+  - id: "cn.1914-qingdao"
+    type: "siege"
+    title: "日英聯軍攻下青島"
+    start: "1914-08"
+    end: "1914-11-07"
+    place: "cn.qingdao-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.japan", team: 1, leaders: [""]}
+      - {polity: "cn.britain", team: 1, leaders: [""]}
+      - {polity: "cn.germany", team: 2, leaders: [""]}
+    kid: "第一次世界大戰爆發後，日本和英國的軍隊向德軍控制的青島進攻。十一月，德軍投降。"
+    sources: ["《青島戰役德軍投降文件》", "郭廷以《中華民國史事日誌》・1914-08 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.japan", kind: "naval", path: [[122.67, 36.05], "cn.longkou-roc", [120.35, 36.46], "cn.qingdao-roc"], start: "1914-09", end: "1914-11", label: "登陸後南進"}
+  - id: "cn.1915-twenty-one-demands"
+    type: "alliance"
+    title: "北京政府答覆日本最後通牒"
+    start: "1915-05-09"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["袁世凱"]}
+      - {polity: "cn.japan"}
+    kid: "日本向北京政府提出一連串要求。最後通牒到來後，北京政府接受多項要求，後來引發不少人的不滿。"
+    sources: ["《中日關於山東省之條約》", "美國國務院《美國對外關係文件》（FRUS）・1915 年中國卷"]
+    status: "draft"
+  - id: "cn.1915-kyakhta"
+    type: "alliance"
+    title: "中俄蒙簽訂《恰克圖協約》"
+    start: "1915-06-07"
+    place: "cn.kyakhta-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.russia"}
+      - {polity: "cn.mongolia-bogd"}
+    kid: "北京、庫倫和俄國的代表談判後簽約。外蒙古保留自己的政府，文件同時寫入中國的宗主權。"
+    sources: ["《中俄蒙協約》", "郭廷以《中華民國史事日誌》・1915-06 相關條目"]
+    status: "draft"
+  - id: "cn.1915-new-youth"
+    type: "story"
+    title: "《青年雜誌》在上海創刊"
+    start: "1915-09-15"
+    place: "cn.new-youth-roc"
+    importance: 2
+    kid: "陳獨秀在上海辦了一本給青年看的雜誌，和讀者討論科學、社會與新的寫作方式。後來改名《新青年》。"
+    sources: ["《青年雜誌》第一卷第一號"]
+    status: "draft"
+  - id: "cn.1915-hongxian"
+    type: "politics"
+    title: "袁世凱推動洪憲帝制"
+    start: "1915-12-12"
+    end: "1916-03-22"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.roc", leaders: ["袁世凱"]}
+    kid: "袁世凱宣布接受推戴，打算改做皇帝，並準備用「洪憲」紀年。不少省反對，幾個月後他撤銷帝制。"
+    detail: "1915 年 12 月 12 日接受推戴，1916 年初改行洪憲紀年，3 月 22 日撤銷。其間未正式舉行登極大典。"
+    sources: ["《政府公報》・洪憲帝制相關申令", "郭廷以《中華民國史事日誌》・民國四年十二月至民國五年三月"]
+    status: "draft"
+  - id: "cn.1915-national-protection"
+    type: "battle"
+    title: "護國戰爭"
+    start: "1915-12-25"
+    end: "1916-07"
+    place: "cn.kunming-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.yunnan-clique", team: 1, leaders: ["蔡鍔", "唐繼堯"]}
+      - {polity: "cn.old-guangxi", team: 1, leaders: ["陸榮廷"]}
+      - {polity: "cn.roc", team: 2, leaders: ["袁世凱"]}
+    kid: "雲南宣布反對袁世凱稱帝。蔡鍔帶兵進入四川，廣西等地也加入反對一方，袁世凱最後撤銷帝制。"
+    sources: ["《蔡松坡先生遺集》護國文電", "郭廷以《中華民國史事日誌》・民國四年十二月至民國五年七月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.yunnan-clique", kind: "march", path: ["cn.kunming-qing", "cn.qujing-route-qing", "cn.zhaotong-route-qing", "cn.xuyong-roc", "cn.luzhou-ming"], start: "1915-12", end: "1916-03", label: "護國第一軍"}
+  - id: "cn.1916-yuan-dies"
+    type: "death"
+    title: "袁世凱去世，黎元洪接任"
+    start: "1916-06-06"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["黎元洪"]}
+    kid: "袁世凱在北京去世，副總統黎元洪接任。中央政府和各地軍隊仍為權力分配爭執。"
+    sources: ["《政府公報》", "郭廷以《中華民國史事日誌》・1916-06 相關條目"]
+    status: "draft"
+  - id: "cn.1916-cai-yuanpei"
+    type: "story"
+    title: "蔡元培受命主持北京大學"
+    start: "1916-12-26"
+    place: "cn.beida-roc"
+    importance: 2
+    kid: "蔡元培受命做北京大學校長。他讓不同想法的老師到學校教書，鼓勵大家一起討論。"
+    sources: ["《政府公報》", "北京大學校史館《北京大學紀事》"]
+    status: "draft"
+  - id: "cn.1917-hu-shih"
+    type: "story"
+    title: "胡適提倡用白話寫作"
+    start: "1917-01"
+    place: "cn.beida-roc"
+    importance: 2
+    kid: "胡適在《新青年》提出寫文章的八項建議。他主張寫真實的感受，讓文章更接近日常說話。"
+    sources: ["胡適〈文學改良芻議〉，《新青年》第二卷第五號"]
+    status: "draft"
+  - id: "cn.1917-zhang-xun"
+    type: "battle"
+    title: "張勳復辟"
+    start: "1917-07-01"
+    end: "1917-07-12"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.zhang-xun", leaders: ["張勳"]}
+      - {polity: "cn.roc", leaders: ["段祺瑞"]}
+    kid: "張勳帶兵進北京，讓溥儀重新登位。段祺瑞組織軍隊反對，十二天後，北京恢復共和政府。"
+    sources: ["《政府公報》・復刊號", "郭廷以《中華民國史事日誌》・民國六年七月"]
+    status: "draft"
+    routes:
+      - {polity: "cn.roc", kind: "march", path: ["cn.langfang-qing", "cn.beijing-qing"], start: "1917-07", end: "1917-07", label: "討復辟軍"}
+  - id: "cn.1917-world-war-entry"
+    type: "politics"
+    title: "北京政府對德、奧宣戰"
+    start: "1917-08-14"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "第一次世界大戰期間，北京政府對德國和奧匈帝國宣戰。許多華工也到歐洲做運輸、修理等工作。"
+    sources: ["《政府公報》・對德奧宣戰布告", "郭廷以《中華民國史事日誌》・1917-08 相關條目"]
+    status: "draft"
+  - id: "cn.1917-constitutional-protection"
+    type: "politics"
+    title: "孫中山在廣州推動護法運動"
+    start: "1917-09-10"
+    place: "cn.guangzhou-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+    kid: "北京的國會解散後，一些議員到廣州開會，選孫中山主持軍政府，要求恢復《臨時約法》和國會。"
+    detail: "8 月下旬非常國會聚會，9 月 1 日選出大元帥，孫中山 9 月 10 日就職。廣東與西南各部仍有不同的軍事指揮。"
+    sources: ["《孫中山全集》護法時期文電", "郭廷以《中華民國史事日誌》・1917-09 相關條目"]
+    status: "draft"
+  - id: "cn.1918-diary-madman"
+    type: "story"
+    title: "魯迅發表〈狂人日記〉"
+    start: "1918-05"
+    place: "cn.beida-roc"
+    importance: 2
+    kid: "魯迅用白話寫成一篇小說，借一個人的日記，讓讀者重新想想日常生活裡的舊規矩。"
+    sources: ["魯迅〈狂人日記〉，《新青年》第四卷第五號"]
+    status: "draft"
+  - id: "cn.1918-armistice"
+    type: "alliance"
+    title: "第一次世界大戰停戰"
+    start: "1918-11-11"
+    place: "cn.paris-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "第一次世界大戰停火。中國是參戰國之一，接著派代表到巴黎參加和平會議。"
+    sources: ["《康邊停戰協定》", "郭廷以《中華民國史事日誌》・1918-11 相關條目"]
+    status: "draft"
+  - id: "cn.1918-phonetic-symbols"
+    type: "story"
+    title: "教育部公布注音字母"
+    start: "1918-11-23"
+    place: "cn.beijing-qing"
+    importance: 2
+    kid: "教育部公布一套記錄國語讀音的符號。學字的人可以先看符號練習發音。"
+    sources: ["《政府公報》・注音字母布告", "教育部《讀音統一會議事錄》"]
+    status: "draft"
+  - id: "cn.1919-paris"
+    type: "alliance"
+    title: "中國代表出席巴黎和會"
+    start: "1919-01"
+    place: "cn.paris-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc", leaders: ["顧維鈞"]}
+    kid: "中國代表向和會提出山東問題，希望收回德國曾經控制的地方和權利。"
+    sources: ["《巴黎和會中國代表團文電》", "美國國務院《美國對外關係文件》（FRUS）・1919 年中國卷"]
+    status: "draft"
+  - id: "cn.1919-may-fourth"
+    type: "politics"
+    title: "五四運動"
+    start: "1919-05-04"
+    place: "cn.tiananmen-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.roc"}
+    kid: "北京的學生走上街頭，反對巴黎和會把德國在山東的權利交給日本。後來其他城市也有學生與工人響應。"
+    sources: ["郭廷以《中華民國史事日誌》・民國八年五月四日及六月各條", "《北京學生界宣言》"]
+    status: "draft"
+  - id: "cn.1919-versailles"
+    type: "alliance"
+    title: "中國代表團未簽《凡爾賽條約》"
+    start: "1919-06-28"
+    place: "cn.paris-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "巴黎和會把德國在山東的部分權利交給日本。中國代表團最後沒有在和約上簽字。"
+    sources: ["《凡爾賽條約》第156–158條", "《巴黎和會中國代表團文電》"]
+    status: "draft"
+  - id: "cn.1919-mongolian-autonomy"
+    type: "politics"
+    title: "北京政府宣布外蒙古取消自治"
+    start: "1919-11"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mongolia-beijing", leaders: ["徐樹錚"]}
+      - {polity: "cn.mongolia-bogd"}
+    kid: "徐樹錚率兵到庫倫，外蒙古政府在軍事壓力下取消自治。這個局面只維持了一年多。"
+    sources: ["《政府公報》", "郭廷以《中華民國史事日誌》・1919-11 相關條目"]
+    status: "draft"
+  - id: "cn.1920-language-schools"
+    type: "story"
+    title: "小學課本改用白話"
+    start: "1920-04"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+    kid: "教育部要求小學低年級的國文課改用較接近日常說話的白話文，孩子讀書更容易用上口語。"
+    detail: "1920 年的訓令要求自秋季起先改低年級。實施進度因地區而異。"
+    sources: ["教育部訓令：國民學校國文改國語", "郭廷以《中華民國史事日誌》・1920-04 相關條目"]
+    status: "draft"
+  - id: "cn.1920-zhili-anhui"
+    type: "battle"
+    title: "直皖戰爭"
+    start: "1920-07-14"
+    end: "1920-07-23"
+    place: "cn.baoding-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zhili-clique", team: 1, leaders: ["吳佩孚"]}
+      - {polity: "cn.fengtian-clique", team: 1, leaders: ["張作霖"]}
+      - {polity: "cn.anhui-clique", team: 2, leaders: ["段祺瑞"]}
+    kid: "直系與奉系的軍隊和皖系交戰。皖系失利，段祺瑞離開權力中心，直系和奉系影響北京政局。"
+    sources: ["郭廷以《中華民國史事日誌》・民國九年七月直皖戰爭", "《北洋軍閥史料》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.zhili-clique", kind: "march", path: ["cn.baoding-qing", [115.97, 39.48], "cn.beijing-qing"]}
+  - id: "cn.1920-guangdong-guangxi"
+    type: "battle"
+    title: "粵軍從福建回到廣東"
+    start: "1920-08"
+    end: "1920-11"
+    place: "cn.huizhou-song"
+    importance: 2
+    sides:
+      - {polity: "cn.chen-jiongming", leaders: ["陳炯明"]}
+      - {polity: "cn.old-guangxi", leaders: ["陸榮廷"]}
+    kid: "陳炯明帶粵軍由福建向廣東推進，陸榮廷的軍隊撤出廣州，孫中山隨後回到廣州。"
+    sources: ["郭廷以《中華民國史事日誌》・民國九年粵桂戰事", "《孫中山全集》文電"]
+    status: "draft"
+    routes:
+      - {polity: "cn.chen-jiongming", kind: "march", path: ["cn.zhangzhou-song", "cn.chaozhou-roc", "cn.huizhou-song", "cn.guangzhou-qing"]}
+  - id: "cn.1920-haiyuan"
+    type: "story"
+    title: "海原大地震"
+    start: "1920-12-16"
+    place: "cn.guyuan-quake-roc"
+    importance: 2
+    kid: "今天寧夏海原一帶發生大地震，許多城鎮和村子受災。之後人們留下調查報告，研究地震如何改變地表。"
+    sources: ["中國地震局海原地震史料", "郭廷以《中華民國史事日誌》・1920-12 相關條目"]
+    status: "draft"
+  - id: "cn.1921-mongolia-revolution"
+    type: "battle"
+    title: "庫倫易手與蒙古人民革命"
+    start: "1921-02"
+    end: "1921-07"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.ungern", leaders: ["恩琴"]}
+      - {polity: "cn.mongolia-bogd", team: 1, leaders: ["蘇赫巴托爾"]}
+      - {polity: "cn.russia", team: 1, leaders: [""]}
+    kid: "恩琴率軍進入庫倫，後來蒙古人民軍和蘇俄紅軍奪下庫倫，新政府隨之成立。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十年外蒙古各條", "蒙古人民政府成立文件"]
+    status: "draft"
+    routes:
+      - {polity: "cn.ungern", kind: "march", path: ["cn.kyakhta-qing", [107.0, 48.32], "cn.urga-qing"], start: "1921-02", end: "1921-02", label: "恩琴入庫倫"}
+      - {polity: "cn.mongolia-bogd", kind: "march", path: ["cn.kyakhta-qing", [106.11, 49.51], [106.13, 48.42], "cn.urga-qing"], start: "1921-06", end: "1921-07", label: "蒙古人民軍"}
+  - id: "cn.1921-sun-president"
+    type: "succession"
+    title: "孫中山在廣州就任非常大總統"
+    start: "1921-05-05"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+    kid: "到廣州開會的議員選孫中山主持政府。當時北京也有一個中華民國政府，兩邊各有自己的軍隊。"
+    sources: ["《非常國會會議錄》", "郭廷以《中華民國史事日誌》・1921-05 相關條目"]
+    status: "draft"
+  - id: "cn.1921-ccp-founding"
+    type: "founding"
+    title: "中國共產黨成立"
+    start: "1921-07-23"
+    place: "cn.shanghai-ccp-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.ccp", leaders: ["陳獨秀"]}
+    kid: "各地的代表先在上海開會，會議後段移到嘉興的船上。他們決定成立中國共產黨。"
+    detail: "採上海開會日期 7 月 23 日。7 月 1 日是中共後來定的紀念日。南湖最後一次會議的確切日期仍有不同考證。"
+    sources: ["《中國共產黨第一個綱領》", "中共一大紀念館會址及文獻"]
+    status: "draft"
+  - id: "cn.1921-tuva"
+    type: "founding"
+    title: "圖瓦建立共和國"
+    start: "1921-08"
+    place: "cn.tannu-town-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.tannu-tuva"}
+    kid: "俄國內戰期間，唐努烏梁海的地方代表成立共和國，後來稱圖瓦人民共和國。"
+    sources: ["圖瓦人民共和國成立宣言", "俄羅斯外交檔案圖瓦條目"]
+    status: "draft"
+  - id: "cn.1921-union-medical"
+    type: "story"
+    title: "北京協和醫學院舉行開幕典禮"
+    start: "1921-09-19"
+    place: "cn.peking-union-roc"
+    importance: 2
+    kid: "北京協和醫學院舉辦開幕典禮，學生可以一起在醫院和實驗室學醫、做研究。"
+    sources: ["北京協和醫學院院史檔案", "洛克斐勒基金會開校紀錄"]
+    status: "draft"
+  - id: "cn.1922-shandong-treaty"
+    type: "alliance"
+    title: "中日簽訂解決山東問題的條約"
+    start: "1922-02-04"
+    place: "cn.washington-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.japan"}
+    kid: "在華盛頓開會期間，中日代表簽約，日本答應交還膠州灣租借地。年底，中方接管青島。"
+    sources: ["《解決山東懸案條約及附約》", "美國國務院《美國對外關係文件》（FRUS）・1922 年中國卷"]
+    status: "draft"
+  - id: "cn.1922-first-zhili-fengtian"
+    type: "battle"
+    title: "第一次直奉戰爭"
+    start: "1922-04"
+    end: "1922-05"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zhili-clique", leaders: ["吳佩孚"]}
+      - {polity: "cn.fengtian-clique", leaders: ["張作霖"]}
+    kid: "兩批原本合作的北方軍隊在北京附近交戰。直系打退奉系，奉軍退回山海關以東。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十一年四五月", "《北洋軍閥史料》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.fengtian-clique", kind: "retreat", path: ["cn.langfang-qing", [117.14, 39.72], [118.18, 39.63], "cn.shanhaiguan-qing"], start: "1922-05", end: "1922-05"}
+  - id: "cn.1922-chen-sun-split"
+    type: "battle"
+    title: "陳炯明部與孫中山決裂"
+    start: "1922-06-16"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.chen-jiongming", leaders: ["陳炯明"]}
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+    kid: "陳炯明的部隊在廣州與孫中山決裂。孫中山登上「永豐艦」，後來離開廣州去上海。"
+    sources: ["《孫中山全集》民國十一年電文", "郭廷以《中華民國史事日誌》・1922-06 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.chen-jiongming", kind: "march", path: ["cn.huizhou-song", [113.61, 23.15], "cn.guangzhou-qing"], start: "1922-06", end: "1922-06"}
+  - id: "cn.1922-ussr"
+    type: "founding"
+    title: "蘇聯成立"
+    start: "1922-12-30"
+    place: "cn.moscow-roc"
+    importance: 3
+    sides:
+      - {polity: "cn.russia"}
+    kid: "俄羅斯、烏克蘭等蘇維埃共和國組成蘇聯。中國北方從此與蘇聯相鄰。"
+    sources: ["《蘇聯成立宣言與條約》"]
+    status: "draft"
+  - id: "cn.1923-sun-joffe"
+    type: "alliance"
+    title: "孫中山與越飛發表聯合宣言"
+    start: "1923-01-26"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+      - {polity: "cn.russia", leaders: ["越飛"]}
+    kid: "孫中山與蘇俄代表越飛在上海談合作。蘇方之後派顧問協助廣州方面辦軍校和整編軍隊。"
+    sources: ["《孫文越飛聯合宣言》", "郭廷以《中華民國史事日誌》・1923-01 相關條目"]
+    status: "draft"
+  - id: "cn.1923-rail-strike"
+    type: "politics"
+    title: "京漢鐵路工人大罷工"
+    start: "1923-02-07"
+    place: "cn.hankou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.zhili-clique", leaders: ["吳佩孚"]}
+    kid: "京漢鐵路的工人為了成立總工會而罷工。吳佩孚下令鎮壓，工人運動受到打擊。"
+    sources: ["《京漢工人流血記》", "郭廷以《中華民國史事日誌》・1923-02 相關條目"]
+    status: "draft"
+  - id: "cn.1923-guangzhou-marshal"
+    type: "founding"
+    title: "廣州設陸海軍大元帥大本營"
+    start: "1923-03-02"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+    kid: "幾支與孫中山合作的軍隊進入廣州，他回來成立大元帥大本營，重新主持廣州方面的政軍工作。"
+    sources: ["《大本營公報》", "郭廷以《中華民國史事日誌》・1923-03 相關條目"]
+    status: "draft"
+  - id: "cn.1923-constitution"
+    type: "politics"
+    title: "北京政府公布民國十二年憲法"
+    start: "1923-10-10"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "國會完成一部新憲法，北京政府公布施行。這部憲法在軍事衝突中很快失去施行的條件。"
+    sources: ["《中華民國憲法》（1923 年）", "《政府公報》"]
+    status: "draft"
+  - id: "cn.1924-kmt-first-congress"
+    type: "politics"
+    title: "國民黨在廣州舉行第一次全國代表大會"
+    start: "1924-01-20"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+      - {polity: "cn.ccp"}
+    kid: "孫中山主持國民黨全國代表大會。當時部分共產黨員以個人身分參加國民黨，兩黨開始合作。"
+    sources: ["《中國國民黨第一次全國代表大會宣言》", "郭廷以《中華民國史事日誌》・1924-01 相關條目"]
+    status: "draft"
+  - id: "cn.1924-whampoa"
+    type: "founding"
+    title: "黃埔軍校舉行開學典禮"
+    start: "1924-06-16"
+    place: "cn.huangpu-roc"
+    importance: 1
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山", "蔣中正"]}
+    kid: "孫中山在廣州附近的長洲島開辦軍校，請蔣中正當校長。許多學員後來參加北伐。"
+    detail: "籌備及第一期招考早於六月。此處採 6 月 16 日開學典禮。"
+    sources: ["《陸軍軍官學校開學典禮訓詞》", "郭廷以《中華民國史事日誌》・1924-06 相關條目"]
+    status: "draft"
+  - id: "cn.1924-jiangsu-zhejiang"
+    type: "battle"
+    title: "江浙戰爭"
+    start: "1924-09"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.zhili-clique", leaders: ["齊燮元"]}
+      - {polity: "cn.anhui-zhejiang", leaders: ["盧永祥"]}
+    kid: "江蘇和浙江的軍隊為上海周邊交戰。浙江的盧永祥戰敗，上海附近落入直系控制。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十三年九月至十月", "《北洋軍閥史料》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.zhili-clique", kind: "march", path: ["cn.suzhou-qing", [121.12, 31.45], "cn.shanghai-roc"]}
+  - id: "cn.1924-second-zhili-fengtian"
+    type: "battle"
+    title: "第二次直奉戰爭"
+    start: "1924-09"
+    end: "1924-11"
+    place: "cn.shanhaiguan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.fengtian-clique", leaders: ["張作霖"]}
+      - {polity: "cn.zhili-clique", leaders: ["吳佩孚"]}
+      - {polity: "cn.northwest-army", leaders: ["馮玉祥"]}
+    kid: "直系和奉系再度交戰。馮玉祥在北京倒戈後，直系在北方失利，奉系勢力推進到關內。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十三年九月至十一月", "國史館《蔣中正總統文物・革命文獻・北伐時期》"]
+    status: "draft"
+    routes:
+      - {polity: "cn.fengtian-clique", kind: "march", path: ["cn.jinzhou-ming", [120.34, 40.79], "cn.shanhaiguan-qing"]}
+      - {polity: "cn.fengtian-clique", kind: "march", path: ["cn.chaoyang-roc-route-roc", "cn.xifengkou-ming", "cn.jehol-qing"]}
+  - id: "cn.1924-beijing-coup"
+    type: "politics"
+    title: "馮玉祥發動北京政變"
+    start: "1924-10-23"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.northwest-army", leaders: ["馮玉祥"]}
+      - {polity: "cn.roc", leaders: ["曹錕"]}
+    kid: "馮玉祥帶兵回北京，扣住曹錕，另外組成國民軍。北方原本合作的軍隊因此重新分成幾派。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十三年十月", "《馮玉祥日記》"]
+    status: "draft"
+  - id: "cn.1924-puyi-evicted"
+    type: "politics"
+    title: "溥儀離開紫禁城"
+    start: "1924-11-05"
+    place: "cn.beijing-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.roc"}
+    kid: "溥儀退位後曾繼續住在皇宮。北京政變之後，新政府修改原來答應的條件，他搬出了紫禁城。"
+    sources: ["《修正清室優待條件》", "郭廷以《中華民國史事日誌》・1924-11 相關條目"]
+    status: "draft"
+  - id: "cn.1924-mongolian-republic"
+    type: "founding"
+    title: "蒙古人民共和國成立"
+    start: "1924-11-26"
+    place: "cn.urga-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.mongolia-bogd"}
+    kid: "博克多汗去世後，蒙古召開會議，通過憲法，成立蒙古人民共和國。庫倫後來改稱烏蘭巴托。"
+    sources: ["《蒙古人民共和國憲法》（1924 年）", "郭廷以《中華民國史事日誌》・1924-11 相關條目"]
+    status: "draft"
+  - id: "cn.1925-eastern-expeditions"
+    type: "battle"
+    title: "廣州軍隊兩次東征"
+    start: "1925-02"
+    end: "1925-11"
+    place: "cn.huizhou-song"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["蔣中正"]}
+      - {polity: "cn.chen-jiongming", leaders: ["陳炯明"]}
+    kid: "黃埔軍校學生和廣州方面的部隊向粵東出發。兩次東征後，廣州國民政府控制惠州與潮汕等地。"
+    sources: ["《東征戰役史料》", "國史館《蔣中正總統文物・革命文獻・北伐時期》", "郭廷以《中華民國史事日誌》・1925-02 相關條目"]
+    status: "draft"
+    routes:
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.guangzhou-qing", "cn.huizhou-song", "cn.haifeng-roc", "cn.shantou-roc"], start: "1925-02", end: "1925-03"}
+      - {polity: "cn.guangzhou-gov", kind: "march", path: ["cn.huangpu-roc", "cn.huizhou-song", "cn.lufeng-roc", "cn.chaozhou-roc"], start: "1925-10", end: "1925-11"}
+  - id: "cn.1925-sun-dies"
+    type: "death"
+    title: "孫中山在北京去世"
+    start: "1925-03-12"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["孫中山"]}
+    kid: "孫中山北上和各方商量國家的事，在北京病逝。他留下文件，希望支持者繼續推動改革。"
+    sources: ["《孫中山遺囑》", "郭廷以《中華民國史事日誌》・1925-03 相關條目"]
+    status: "draft"
+  - id: "cn.1925-may-thirtieth"
+    type: "politics"
+    title: "上海五卅運動"
+    start: "1925-05-30"
+    place: "cn.shanghai-roc"
+    importance: 2
+    sides:
+      - {polity: "cn.roc"}
+      - {polity: "cn.britain"}
+    kid: "上海工人與學生抗議，租界的警察向人群開槍。消息傳開後，各地出現罷工與集會。"
+    sources: ["《五卅運動史料》", "郭廷以《中華民國史事日誌》・1925-05 相關條目"]
+    status: "draft"
+  - id: "cn.1925-canton-strike"
+    type: "politics"
+    title: "省港大罷工"
+    start: "1925-06-19"
+    end: "1926-10"
+    place: "cn.hongkong-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov"}
+      - {polity: "cn.britain"}
+    kid: "香港和廣州不少工人停止工作，抗議五卅等事件。許多香港工人回到廣州，罷工持續一年多。"
+    sources: ["《省港大罷工資料》", "郭廷以《中華民國史事日誌》・1925-06 相關條目"]
+    status: "draft"
+  - id: "cn.1925-guangxi-united"
+    type: "politics"
+    title: "新桂系在廣西取得優勢"
+    start: "~1925-07"
+    place: "cn.nanning-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.new-guangxi", leaders: ["李宗仁", "白崇禧"]}
+    kid: "李宗仁、白崇禧、黃紹竑等人在廣西組建軍隊，先後擊敗其他隊伍，控制廣西主要城市。"
+    sources: ["郭廷以《中華民國史事日誌》・民國十四年廣西各條", "《李宗仁回憶錄》"]
+    status: "draft"
+  - id: "cn.1925-national-government"
+    type: "founding"
+    title: "廣州國民政府成立"
+    start: "1925-07-01"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.guangzhou-gov", leaders: ["汪精衛"]}
+    kid: "廣州方面把大元帥大本營改組為國民政府，由委員一起決定政務。它後來成為北伐的出發點。"
+    sources: ["《國民政府公報》・國民政府組織法", "郭廷以《中華民國史事日誌》・1925-07 相關條目"]
+    status: "draft"
+  - id: "cn.1925-palace-museum"
+    type: "story"
+    title: "故宮博物院開院"
+    start: "1925-10-10"
+    place: "cn.beijing-qing"
+    importance: 2
+    kid: "原來皇宮裡的古物經清點後，成為博物院的藏品。人們可以進去參觀宮殿和一些收藏。"
+    sources: ["國立故宮博物院院史及典藏檔案"]
+    status: "draft"
