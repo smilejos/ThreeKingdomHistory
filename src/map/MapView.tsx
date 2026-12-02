@@ -172,7 +172,8 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [owners, polityById]);
 
   const fillOf = (o: Owner | undefined) => {
-    if (o === undefined || o === null) return 'url(#unruled)';
+    // 有 meta.unowned（例如臺灣「原住民族的土地」）時不畫斜紋，只露出底圖的地色，讓族群光暈當主角
+    if (o === undefined || o === null) return data.meta.unowned ? 'transparent' : 'url(#unruled)';
     if (Array.isArray(o)) {
       const a = polityById.get(o[0])?.color ?? '#ccc', b = polityById.get(o[1])?.color ?? '#ccc';
       return `url(#${stripeId(a, b)})`;
