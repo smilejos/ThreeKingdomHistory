@@ -1,10 +1,13 @@
 events:
   - id: "cn.1912-republic"
     type: "founding"
+    topics: [power, tech]
     title: "中華民國在南京成立"
     start: "1912-01-01"
     place: "cn.nanjing-president-qing"
     importance: 1
+    people: ["孫中山"]
+    evidence: [inscription]
     sides:
       - {polity: "cn.roc", leaders: ["孫中山"]}
     kid: "各省代表在南京成立臨時政府，孫中山就任臨時大總統。北方當時仍有清朝政府。"
@@ -60,10 +63,13 @@ events:
     status: "draft"
   - id: "cn.1912-provisional-constitution"
     type: "politics"
+    topics: [power, thought-arts]
     title: "公布《臨時約法》"
     start: "1912-03-11"
     place: "cn.nanjing-president-qing"
     importance: 2
+    people: ["孫中山", "臨時參議院議員"]
+    evidence: [inscription]
     sides:
       - {polity: "cn.roc"}
     kid: "臨時政府公布一套基本規則，寫明人民的權利，以及總統、參議院和法院各做什麼。"
@@ -115,15 +121,6 @@ events:
       - {polity: "cn.roc", leaders: ["宋教仁"]}
     kid: "宋教仁等人把同盟會和其他幾個團體合在一起，組成國民黨，準備參加國會選舉。"
     sources: ["《國民黨宣言》", "郭廷以《中華民國史事日誌》・1912-08 相關條目"]
-    status: "draft"
-  - id: "cn.1913-reading-sounds"
-    type: "story"
-    title: "讀音統一會在北京開會"
-    start: "1913-02"
-    place: "cn.beijing-qing"
-    importance: 2
-    kid: "各地代表商量漢字怎麼念，還討論用什麼符號記下讀音，讓不同地方的人可以一起學。"
-    sources: ["教育部《讀音統一會議事錄》", "郭廷以《中華民國史事日誌》・1913-02 相關條目"]
     status: "draft"
   - id: "cn.1913-song-jiaoren"
     type: "death"
@@ -267,15 +264,6 @@ events:
     kid: "北京、庫倫和俄國的代表談判後簽約。外蒙古保留自己的政府，文件同時寫入中國的宗主權。"
     sources: ["《中俄蒙協約》", "郭廷以《中華民國史事日誌》・1915-06 相關條目"]
     status: "draft"
-  - id: "cn.1915-new-youth"
-    type: "story"
-    title: "《青年雜誌》在上海創刊"
-    start: "1915-09-15"
-    place: "cn.new-youth-roc"
-    importance: 2
-    kid: "陳獨秀在上海辦了一本給青年看的雜誌，和讀者討論科學、社會與新的寫作方式。後來改名《新青年》。"
-    sources: ["《青年雜誌》第一卷第一號"]
-    status: "draft"
   - id: "cn.1915-hongxian"
     type: "politics"
     title: "袁世凱推動洪憲帝制"
@@ -316,24 +304,6 @@ events:
     kid: "袁世凱在北京去世，副總統黎元洪接任。中央政府和各地軍隊仍為權力分配爭執。"
     sources: ["《政府公報》", "郭廷以《中華民國史事日誌》・1916-06 相關條目"]
     status: "draft"
-  - id: "cn.1916-cai-yuanpei"
-    type: "story"
-    title: "蔡元培受命主持北京大學"
-    start: "1916-12-26"
-    place: "cn.beida-roc"
-    importance: 2
-    kid: "蔡元培受命做北京大學校長。他讓不同想法的老師到學校教書，鼓勵大家一起討論。"
-    sources: ["《政府公報》", "北京大學校史館《北京大學紀事》"]
-    status: "draft"
-  - id: "cn.1917-hu-shih"
-    type: "story"
-    title: "胡適提倡用白話寫作"
-    start: "1917-01"
-    place: "cn.beida-roc"
-    importance: 2
-    kid: "胡適在《新青年》提出寫文章的八項建議。他主張寫真實的感受，讓文章更接近日常說話。"
-    sources: ["胡適〈文學改良芻議〉，《新青年》第二卷第五號"]
-    status: "draft"
   - id: "cn.1917-zhang-xun"
     type: "battle"
     title: "張勳復辟"
@@ -372,15 +342,6 @@ events:
     detail: "8 月下旬非常國會聚會，9 月 1 日選出大元帥，孫中山 9 月 10 日就職。廣東與西南各部仍有不同的軍事指揮。"
     sources: ["《孫中山全集》護法時期文電", "郭廷以《中華民國史事日誌》・1917-09 相關條目"]
     status: "draft"
-  - id: "cn.1918-diary-madman"
-    type: "story"
-    title: "魯迅發表〈狂人日記〉"
-    start: "1918-05"
-    place: "cn.beida-roc"
-    importance: 2
-    kid: "魯迅用白話寫成一篇小說，借一個人的日記，讓讀者重新想想日常生活裡的舊規矩。"
-    sources: ["魯迅〈狂人日記〉，《新青年》第四卷第五號"]
-    status: "draft"
   - id: "cn.1918-armistice"
     type: "alliance"
     title: "第一次世界大戰停戰"
@@ -391,15 +352,6 @@ events:
       - {polity: "cn.roc"}
     kid: "第一次世界大戰停火。中國是參戰國之一，接著派代表到巴黎參加和平會議。"
     sources: ["《康邊停戰協定》", "郭廷以《中華民國史事日誌》・1918-11 相關條目"]
-    status: "draft"
-  - id: "cn.1918-phonetic-symbols"
-    type: "story"
-    title: "教育部公布注音字母"
-    start: "1918-11-23"
-    place: "cn.beijing-qing"
-    importance: 2
-    kid: "教育部公布一套記錄國語讀音的符號。學字的人可以先看符號練習發音。"
-    sources: ["《政府公報》・注音字母布告", "教育部《讀音統一會議事錄》"]
     status: "draft"
   - id: "cn.1919-paris"
     type: "alliance"
@@ -414,10 +366,13 @@ events:
     status: "draft"
   - id: "cn.1919-may-fourth"
     type: "politics"
+    topics: [power, thought-arts]
     title: "五四運動"
     start: "1919-05-04"
     place: "cn.tiananmen-roc"
     importance: 1
+    people: ["傅斯年", "羅家倫", "北京學生"]
+    evidence: [inscription, record]
     sides:
       - {polity: "cn.roc"}
     kid: "北京的學生走上街頭，反對巴黎和會把德國在山東的權利交給日本。後來其他城市也有學生與工人響應。"
@@ -446,18 +401,6 @@ events:
       - {polity: "cn.mongolia-bogd"}
     kid: "徐樹錚率兵到庫倫，外蒙古政府在軍事壓力下取消自治。這個局面只維持了一年多。"
     sources: ["《政府公報》", "郭廷以《中華民國史事日誌》・1919-11 相關條目"]
-    status: "draft"
-  - id: "cn.1920-language-schools"
-    type: "story"
-    title: "小學課本改用白話"
-    start: "1920-04"
-    place: "cn.beijing-qing"
-    importance: 2
-    sides:
-      - {polity: "cn.roc"}
-    kid: "教育部要求小學低年級的國文課改用較接近日常說話的白話文，孩子讀書更容易用上口語。"
-    detail: "1920 年的訓令要求自秋季起先改低年級。實施進度因地區而異。"
-    sources: ["教育部訓令：國民學校國文改國語", "郭廷以《中華民國史事日誌》・1920-04 相關條目"]
     status: "draft"
   - id: "cn.1920-zhili-anhui"
     type: "battle"
@@ -490,15 +433,6 @@ events:
     status: "draft"
     routes:
       - {polity: "cn.chen-jiongming", kind: "march", path: ["cn.zhangzhou-song", "cn.chaozhou-roc", "cn.huizhou-song", "cn.guangzhou-qing"]}
-  - id: "cn.1920-haiyuan"
-    type: "story"
-    title: "海原大地震"
-    start: "1920-12-16"
-    place: "cn.guyuan-quake-roc"
-    importance: 2
-    kid: "今天寧夏海原一帶發生大地震，許多城鎮和村子受災。之後人們留下調查報告，研究地震如何改變地表。"
-    sources: ["中國地震局海原地震史料", "郭廷以《中華民國史事日誌》・1920-12 相關條目"]
-    status: "draft"
   - id: "cn.1921-mongolia-revolution"
     type: "battle"
     title: "庫倫易手與蒙古人民革命"
@@ -549,15 +483,6 @@ events:
       - {polity: "cn.tannu-tuva"}
     kid: "俄國內戰期間，唐努烏梁海的地方代表成立共和國，後來稱圖瓦人民共和國。"
     sources: ["圖瓦人民共和國成立宣言", "俄羅斯外交檔案圖瓦條目"]
-    status: "draft"
-  - id: "cn.1921-union-medical"
-    type: "story"
-    title: "北京協和醫學院舉行開幕典禮"
-    start: "1921-09-19"
-    place: "cn.peking-union-roc"
-    importance: 2
-    kid: "北京協和醫學院舉辦開幕典禮，學生可以一起在醫院和實驗室學醫、做研究。"
-    sources: ["北京協和醫學院院史檔案", "洛克斐勒基金會開校紀錄"]
     status: "draft"
   - id: "cn.1922-shandong-treaty"
     type: "alliance"
@@ -818,13 +743,4 @@ events:
       - {polity: "cn.guangzhou-gov", leaders: ["汪精衛"]}
     kid: "廣州方面把大元帥大本營改組為國民政府，由委員一起決定政務。它後來成為北伐的出發點。"
     sources: ["《國民政府公報》・國民政府組織法", "郭廷以《中華民國史事日誌》・1925-07 相關條目"]
-    status: "draft"
-  - id: "cn.1925-palace-museum"
-    type: "story"
-    title: "故宮博物院開院"
-    start: "1925-10-10"
-    place: "cn.beijing-qing"
-    importance: 2
-    kid: "原來皇宮裡的古物經清點後，成為博物院的藏品。人們可以進去參觀宮殿和一些收藏。"
-    sources: ["國立故宮博物院院史及典藏檔案"]
     status: "draft"

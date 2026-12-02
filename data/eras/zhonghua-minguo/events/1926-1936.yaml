@@ -333,24 +333,6 @@ events:
     kid: "張作霖離開北京回東北時，專車在瀋陽附近遭日本關東軍軍官策劃炸毀，他受傷後去世。"
     sources: ["郭廷以《中華民國史事日誌》・1928-06 相關條目", "日本《田中義一關係文書》", "《張學良口述歷史》"]
     status: "draft"
-  - id: "cn.1928-sinica"
-    type: "story"
-    title: "中央研究院正式成立"
-    start: "1928-06-09"
-    place: "cn.shanghai-roc"
-    importance: 2
-    kid: "中央研究院第一次召開院務會議。各研究所把天文、化學、歷史等專門研究組織起來。"
-    sources: ["中研院院史", "中研院史語所《歷史文物陳列館大事紀》"]
-    status: "draft"
-  - id: "cn.1928-broadcast"
-    type: "story"
-    title: "中央廣播電臺在南京開播"
-    start: "1928-08-01"
-    place: "cn.nanjing-president-qing"
-    importance: 2
-    kid: "南京的電臺開始播送節目。只要有收音機，人們在離電臺很遠的地方也能聽到。"
-    sources: ["中央廣播電臺台史", "郭廷以《中華民國史事日誌》・1928-08 相關條目"]
-    status: "draft"
   - id: "cn.1928-qinghai"
     type: "politics"
     title: "民國政府設立青海省"
@@ -363,15 +345,6 @@ events:
     kid: "原來分由不同地方管理的青海地區改設一省，省會在西寧。省政與當地各族部眾仍有許多交涉。"
     detail: "1928 年秋公布設省，青海省政府於 1929 年開始運作。"
     sources: ["《國民政府公報》・青海建省文件", "郭廷以《中華民國史事日誌》・1928-10 相關條目"]
-    status: "draft"
-  - id: "cn.1928-yinxu-dig"
-    type: "story"
-    title: "考古隊第一次發掘殷墟"
-    start: "1928-10-13"
-    place: "cn.yinxu-site"
-    importance: 2
-    kid: "董作賓帶隊在安陽小屯挖掘。他們記下甲骨是在哪一層找到的，幫助人們認識商朝。"
-    sources: ["中研院史語所《歷史文物陳列館大事紀》", "中研院史語所《殷墟發掘照片選輯1928–1937》"]
     status: "draft"
   - id: "cn.1928-northeast-flag"
     type: "politics"
@@ -416,15 +389,6 @@ events:
     routes:
       - {polity: "cn.russia", kind: "march", path: [[129.87, 44.46], [130.67, 44.39], "cn.mishan-roc-route-roc"]}
       - {polity: "cn.russia", kind: "march", path: [[117.34, 49.65], [117.44, 49.56], [119.73, 49.22]]}
-  - id: "cn.1929-peking-man"
-    type: "story"
-    title: "周口店發現北京人頭蓋骨"
-    start: "1929-12-02"
-    place: "cn.zhoukoudian-roc"
-    importance: 2
-    kid: "裴文中在北京附近的洞穴發現一塊頭骨化石。它讓我們知道，很久以前就有人類祖先在這一帶生活。"
-    sources: ["中國科學院古脊椎動物與古人類研究所周口店發掘史料", "裴文中周口店發掘紀錄"]
-    status: "draft"
   - id: "cn.1930-central-plains"
     type: "battle"
     title: "中原大戰"
@@ -659,17 +623,6 @@ events:
     routes:
       - {polity: "cn.japan", kind: "march", path: ["cn.jinzhou-ming", "cn.chaoyang-roc-route-roc", "cn.jehol-qing", "cn.gubeikou"]}
       - {polity: "cn.roc", kind: "march", path: ["cn.zunhua-roc-route-roc", "cn.xifengkou-ming"], start: "1933-03", end: "1933-03"}
-  - id: "cn.1933-museum-relocation"
-    type: "story"
-    title: "故宮文物開始南遷"
-    start: "1933-02"
-    place: "cn.beijing-qing"
-    importance: 2
-    sides:
-      - {polity: "cn.roc"}
-    kid: "戰火接近北平，故宮人員把重要文物裝箱，用鐵路、輪船分批運到南方。"
-    sources: ["國立故宮博物院院史及典藏檔案"]
-    status: "draft"
   - id: "cn.1933-league-withdrawal"
     type: "politics"
     title: "日本通知退出國際聯盟"
@@ -704,18 +657,6 @@ events:
     kid: "中日在塘沽談成停戰協定，華北一帶有些地方不得駐中國軍隊。當地仍有中國官員管理。"
     detail: "1933 年 5 月 31 日簽署。"
     sources: ["《塘沽協定》", "美國國務院《美國對外關係文件》（FRUS）・1933 年中國卷"]
-    status: "draft"
-  - id: "cn.1933-civil-aviation"
-    type: "story"
-    title: "上海到成都的航線全線開通"
-    start: "1933-06-01"
-    place: "cn.longhua-roc"
-    importance: 3
-    sides:
-      - {polity: "cn.roc"}
-    kid: "民航航線從上海一路連到成都。飛機沿線停靠，運送旅客和郵件，跨省往來多了一種選擇。"
-    detail: "這條航線先分段開辦，1933 年 6 月最後一段重慶至成都開通。"
-    sources: ["《申報》1933年5月28日〈滬蓉航空全線開航〉", "交通部《交通史・航政編》"]
     status: "draft"
   - id: "cn.1933-fifth-campaign"
     type: "battle"
@@ -934,15 +875,6 @@ events:
       - {polity: "cn.ccp", kind: "march", path: ["cn.zhijiang-roc", [108.42, 27.05], [105.33, 26.21], [104.2, 25.67], "cn.shigu-roc", "cn.zhongdian-roc"], start: "1935-11", end: "1936-05", label: "紅二方面軍"}
       - {polity: "cn.ccp", kind: "march", path: ["cn.zhongdian-roc", [99.29, 28.48], [99.23, 29.05], [100.27, 30.0], "cn.maogong-roc", [102.07, 31.87]], start: "1936-05", end: "1936-07"}
       - {polity: "cn.ccp", kind: "march", path: [[102.07, 31.87], "cn.ruoergai-roc", "cn.gannan-roc", "cn.minxian-roc", [104.61, 35.0], "cn.huining-roc"], start: "1936-07", end: "1936-10"}
-  - id: "cn.1936-lu-xun"
-    type: "story"
-    title: "魯迅在上海去世"
-    start: "1936-10-19"
-    place: "cn.hongkou-roc"
-    importance: 2
-    kid: "作家魯迅在上海病逝。許多人去送別他，他用白話寫的小說和雜文繼續被人閱讀。"
-    sources: ["《魯迅日記》及《魯迅年譜》", "上海魯迅紀念館檔案"]
-    status: "draft"
   - id: "cn.1936-suiyuan"
     type: "battle"
     title: "綏遠抗戰與百靈廟之戰"
