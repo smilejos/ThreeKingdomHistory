@@ -1,0 +1,270 @@
+# 日期以天文紀年編碼，保留史書的月名。
+status: draft
+events:
+  - id: cn.-1019-kang-succeeds
+    type: succession
+    title: 康王接過王位
+    start: "~-1019-01"
+    place: cn.fenghao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周成王, 周康王, 召公奭]}
+    kid: 成王去世後，康王接過王位。成王生前請大臣幫新王接手國事。
+    detail: 《尚書·顧命》《康王之誥》記成王顧命及康王告諸侯。採斷代工程前1020年為康王元年，承接前一年成王末年；篇中干支未在本條換算成固定月份。
+    sources: [尚書·顧命, 尚書·康王之誥, 史記·周本紀, 夏商周斷代工程報告]
+
+  - id: cn.-1017-cheng-kang
+    type: politics
+    title: 成王、康王時期逐漸安定
+    start: "~-1017-01"
+    place: cn.fenghao
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周成王, 周康王]}
+    kid: 成王和康王的時期，周的統治漸漸安定。後世把這一段叫作「成康之治」。
+    detail: 《周本紀》稱成康時天下安寧，所用刑措四十餘年是傳世概括。取斷代工程康王早年作時段提示，起點並非可定年事件。
+    sources: [史記·周本紀, 大盂鼎銘文, 夏商周斷代工程報告]
+
+  - id: cn.-1006-yi-grant
+    type: founding
+    title: 周王把虞侯夨改封到宜
+    start: "~-1006-01"
+    place: cn.yi-dantu
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [虞侯夨]}
+    kid: 一件青銅簋刻著周王授予虞侯夨土地和人民的事。從這件器物，可以看到周人怎麼分封。
+    detail: 宜侯夨簋出於鎮江丹徒煙墩山。王命虞侯夨遷侯於宜，作器年代有成、康王等說，取康王段約年。出土地與封國都址的關係未定。
+    sources: [宜侯夨簋銘文, 丹徒煙墩山出土記錄]
+
+  - id: cn.-997-dayu-ding
+    type: story
+    title: 康王任命盂，大盂鼎記下王命
+    start: "~-997-09"
+    place: cn.fenghao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周康王, 盂]}
+    kid: 周王給盂一項新職責，提醒他要把事情做好。盂把這番話和得到的賞賜鑄進一口大鼎裡。
+    detail: 大盂鼎記王二十三祀九月在宗周冊命盂。從常見康王說，依斷代工程前1020年元年推為約前998年。
+    sources: [大盂鼎銘文, 夏商周斷代工程報告]
+
+  - id: cn.-995-guifang
+    type: story
+    title: 小盂鼎記下鬼方戰事
+    start: "~-995-08"
+    place: cn.fenghao
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [盂]}
+      - {polity: cn.guifang}
+    kid: 一件叫小盂鼎的青銅器記下一場與鬼方的戰事。我們今天還可從拓印讀到部分經過。
+    detail: 小盂鼎已佚，據傳世拓本。銘載王二十五祀八月及獻俘，有康王等繫年說。採康王元年約前1020年回推二十五祀為約前996年，並保留獻俘所記八月，戰區待考。
+    sources: [小盂鼎銘文, 夏商周斷代工程報告]
+
+  - id: cn.-976-zhao-han
+    type: battle
+    title: 昭王南征，沒能回到王都
+    start: "~-976-01"
+    place: cn.deng
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周昭王]}
+    kid: 周昭王領兵往南，最後沒能回到王都。早期記錄把這次重大損失和漢水連在一起。
+    detail: 《周本紀》稱南巡不返，古本《竹書紀年》佚文稱昭王十九年喪六師於漢。採斷代工程約前977年。渡河地、作戰對手與經過均待考，地圖只點漢水走廊。
+    sources: [史記·周本紀, 古本竹書紀年·昭王十九年, 史牆盤銘文, 夏商周斷代工程報告]
+
+  - id: cn.-959-mu-quanrong
+    type: politics
+    title: 祭公勸穆王慎重用兵
+    start: "~-959-01"
+    place: cn.bin-xizhou
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周穆王]}
+      - {polity: cn.quanrong}
+    kid: 古書記載周穆王曾向西方的犬戎出兵。大臣祭公謀父原本勸他先想想這場戰爭值不值得打。
+    detail: 《國語·周語上》保存祭公諫征犬戎，《周本紀》同述其事。穆王年間精確繫年與西征地望皆不定，取穆王早中期約年及涇水上游方向。
+    sources: [國語·周語上, 史記·周本紀]
+
+  - id: cn.-944-zaofu
+    type: politics
+    title: 造父受封於趙城
+    start: "~-944-01"
+    place: cn.zao-zhaocheng
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周穆王, 造父]}
+    kid: 古書說，擅長駕車的造父受封在趙城。後來的趙氏以這個地方為名。
+    detail: 《趙世家》《秦本紀》傳周穆王時封造父趙城。駕車救亂故事帶傳說成分，僅收封趙的傳世說法，確年無載。趙城取洪洞北側常見地望。
+    sources: [史記·趙世家, 史記·秦本紀]
+
+  - id: cn.-939-lv-xing
+    type: story
+    title: 古書留下周人談刑罰的記錄
+    start: "~-939-01"
+    place: cn.fenghao
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周穆王, 呂侯]}
+    kid: 古書裡留下一篇談刑罰的文章，提醒審理案件的人要聽清楚，再作決定。
+    detail: 《尚書·呂刑》傳為穆王時訓示，《周本紀》稱作甫刑。成篇年代與成書層次仍有討論，取穆王時約段。
+    sources: [尚書·呂刑, 史記·周本紀]
+
+  - id: cn.-920-mi-ends
+    type: politics
+    title: 周共王把密國併入王室
+    start: "~-920-01"
+    place: cn.mi-lingtai
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周共王]}
+      - {polity: cn.small-states, leaders: [密康公]}
+    kid: 古書記載，周共王吞併了涇水附近的密國。密國的地方回到周王室手裡。
+    detail: 《周本紀》載共王遊涇及一年後滅密，故事細節與精確年份待考。以共王初年及甘肅靈臺附近的密地代表點示意。
+    sources: [史記·周本紀, 中國歷史地圖集第一冊·西周時期中心區域圖]
+
+  - id: cn.-909-shi-qiang
+    type: story
+    title: 史牆在青銅盤上寫下兩段歷史
+    start: "~-909-01"
+    place: cn.qi
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [史牆]}
+    kid: 史官牆把周王和自己家族幾代的故事刻進青銅盤。這些文字讓今天的人能和古書互相比對。
+    detail: 史牆盤出自扶風莊白一號窖藏，述文、武、成、康、昭、穆及在位王。多繫共王，按斷代工程的共王時段置約年前910年，確年與月份未詳。
+    sources: [史牆盤銘文, 陝西扶風莊白一號西周青銅器窖藏發掘簡報]
+
+  - id: cn.-898-yi-double-dawn
+    type: story
+    title: 古書記下鄭地兩次天亮
+    start: "~-898-01"
+    place: cn.zheng-huazhou
+    importance: 3
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周懿王]}
+    kid: 古書寫懿王元年，鄭這個地方好像天亮了兩次。研究者試著用日食來解釋這句話。
+    detail: 古本《竹書紀年》佚文「懿王元年，天再旦于鄭」。斷代工程採前899年為懿王元年。日食解讀、日期和鄭的地望仍有討論。
+    sources: [古本竹書紀年·懿王元年, 夏商周斷代工程報告]
+
+  - id: cn.-889-feizi
+    type: founding
+    title: 非子養馬有功，受封秦邑
+    start: "~-889-01"
+    place: cn.qin-qingshui
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qin, leaders: [非子]}
+      - {polity: cn.zhou, leaders: [周孝王]}
+    kid: 非子擅長養馬，周孝王請他照顧馬群，後來給他秦這塊地方。這是秦國早期的起點。
+    detail: 《秦本紀》記非子在汧渭間主馬、受邑於秦。取斷代工程孝王時段的約年，秦邑採清水說，天水、張家川及汧渭仍有異說。當時為附庸。
+    sources: [史記·秦本紀, 夏商周斷代工程報告]
+
+  - id: cn.-883-qi-bogu
+    type: migration
+    title: 齊胡公把都城搬到薄姑
+    start: "~-883-01"
+    place: cn.bo-luyi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊胡公]}
+    kid: 齊的國君胡公搬到薄姑。齊國的統治中心一度從營丘移開。
+    detail: 《齊太公世家》在周夷王時記齊胡公徙都薄姑，回遷年份只能依世次回推。本條取夷王初期約年，薄姑取博興至高青一帶。
+    sources: [史記·齊太公世家, 中國歷史地圖集第一冊·西周時期中心區域圖]
+
+  - id: cn.-858-qi-returns
+    type: migration
+    title: 齊獻公把都城搬到臨淄
+    start: "~-858-01"
+    place: cn.linzi
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.qi-warring, leaders: [齊獻公]}
+    kid: 齊獻公取得君位後，把齊的都城搬回臨淄。這裡後來長期是齊國的中心。
+    detail: 《齊太公世家》記齊獻公元年自薄姑徙治臨淄。參其在位九年及《十二諸侯年表》共和元年齊武公十年逆推獻公即位，取約前859年。
+    sources: [史記·齊太公世家, 史記·十二諸侯年表]
+
+  - id: cn.-854-e-bronze
+    type: story
+    title: 青銅鼎留下周王與噩侯的故事
+    start: "~-854-01"
+    place: cn.e-yangzishan
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou}
+      - {polity: cn.e-hou, leaders: [噩侯馭方]}
+    kid: 一件青銅鼎記載周王曾和噩侯見面，一起射箭並給他賞賜。後來的銘文也記下雙方交戰。
+    detail: 噩侯馭方鼎記王與噩侯宴射，禹鼎記噩侯率南淮夷、東夷攻周及周征噩。兩器絕對年代、王世與戰地均有爭論，取厲王時段概示。羊子山是西周早期噩侯墓地，為定位用。
+    sources: [噩侯馭方鼎銘文, 禹鼎銘文, 隨州羊子山西周噩侯墓發掘簡報]
+
+  - id: cn.-849-duoyou
+    type: battle
+    title: 多友帶兵對抗玁狁
+    start: "~-849-10"
+    place: cn.fenghao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [武公, 多友]}
+      - {polity: cn.xianyun}
+    kid: 玁狁來到周的西北邊地。多友帶兵迎戰，後來用一口鼎把這場戰事記下來。
+    detail: 多友鼎記十月玁狁來攻，多友追擊。繫厲王或宣王有異；戰鬥日期在十月記事段，取厲王末期約段。鼎出土於豐鎬一帶，畫面定位在周軍出發一側，諸戰地確址待考。
+    sources: [多友鼎銘文, 長安下泉村西周墓出土記錄]
+
+  - id: cn.-847-li-monopoly
+    type: politics
+    title: 芮良夫勸厲王別獨佔利益
+    start: "~-847-01"
+    place: cn.fenghao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周厲王, 榮夷公, 芮良夫]}
+    kid: 厲王想把一些利益集中到王室。大臣芮良夫勸他別這樣做，厲王仍讓榮夷公掌事。
+    detail: 《周本紀》繫厲王即位三十年，《國語》存芮良夫諫言。按斷代工程厲王元年約前877年換算，確月未詳。專利的具體措施仍有不同理解。
+    sources: [史記·周本紀, 國語·周語上, 夏商周斷代工程報告]
+
+  - id: cn.-843-li-silences
+    type: politics
+    title: 厲王派人監視批評者
+    start: "~-843-01"
+    place: cn.fenghao
+    importance: 2
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周厲王, 召公]}
+    kid: 厲王派人盯著批評他的人。後來，大家在路上見面只敢交換眼色。
+    detail: 《周本紀》以厲王三十四年敘國人莫敢言，與《國語·周語上》所見召公諫言相合，取斷代工程厲王元年回推。
+    sources: [史記·周本紀, 國語·周語上, 夏商周斷代工程報告]
+
+  - id: cn.-841-li-exile
+    type: politics
+    title: 國人反抗，厲王出奔
+    start: "~-841-01"
+    place: cn.fenghao
+    importance: 1
+    status: draft
+    sides:
+      - {polity: cn.zhou, leaders: [周厲王]}
+    kid: 王都的人起而反抗，周厲王逃到彘。周王沒有回到王都主持政事。
+    detail: 《周本紀》以厲王三十四年後三年記出奔，《十二諸侯年表》從共和元年起表。本條沿前842年出奔、前841年共和的排法，亦有同繫前841年說。「國人」通常理解為住在國都一帶的人。彘取山西霍州附近。
+    sources: [史記·周本紀, 史記·秦本紀, 國語·周語上, 史記·十二諸侯年表]
+    routes:
+      - {polity: cn.zhou, kind: retreat, label: 厲王出奔彘, path: [cn.fenghao, [110.29,34.62], cn.puyi, [111.35,35.96], cn.fenzhi]}

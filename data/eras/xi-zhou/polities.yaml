@@ -1,0 +1,681 @@
+# 春秋已見的勢力沿用原 ID 與色碼。早期在位年份採斷代工程的約略框架。
+status: draft
+polities:
+  - id: cn.zhou
+    name: 周王室
+    flag: 周
+    color: "#D8BA40"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    leaders:
+      - {name: 周武王, from: "-1045-01"}
+      - {name: 周成王, from: "~-1041-01"}
+      - {name: 周康王, from: "~-1019-01"}
+      - {name: 周昭王, from: "~-994-01"}
+      - {name: 周穆王, from: "~-975-01"}
+      - {name: 周共王, from: "~-921-01"}
+      - {name: 周懿王, from: "~-898-01"}
+      - {name: 周孝王, from: "~-890-01"}
+      - {name: 周夷王, from: "~-884-01"}
+      - {name: 周厲王, from: "~-876-01", to: "-840-01"}
+      - {name: 共和行政, from: "-840-01", to: "-826-01"}
+      - {name: 周宣王, from: "-826-01"}
+      - {name: 周幽王, from: "-780-01", to: "~-770-01"}
+      - {name: 周王室, from: "~-770-01"}
+    capitals:
+      - {place: cn.fenghao, from: "-1045-01", to: "~-770-01"}
+    kid: 周人從關中出發，打敗商。周王把土地交給親族和功臣治理，自己掌管王都附近的地方。
+    sources: [史記·周本紀, 史記·十二諸侯年表, 夏商周斷代工程報告]
+
+  - id: cn.qin
+    name: 秦
+    flag: 秦
+    color: "#A9AEB2"
+    kind: court
+    status: draft
+    active: {from: "~-889-01"}
+    leaders:
+      - {name: 非子, from: "~-889-01"}
+      - {name: 秦侯, from: "~-856-01"}
+      - {name: 公伯, from: "~-846-01"}
+      - {name: 秦仲, from: "~-843-01"}
+      - {name: 秦莊公, from: "-820-01"}
+      - {name: 秦襄公, from: "-776-01"}
+    capitals:
+      - {place: cn.qin-qingshui, from: "~-889-01", to: "~-820-01"}
+      - {place: cn.xichui, from: "~-820-01"}
+    kid: 秦人早期在今天的甘肅一帶生活。秦替周王養馬、在西部作戰，力量逐漸增強。
+    sources: [史記·秦本紀]
+
+  - id: cn.jin-state
+    name: 唐
+    flag: 唐
+    color: "#7B99CC"
+    kind: court
+    status: draft
+    active: {from: "~-1037-01"}
+    identities:
+      - {from: "~-1030-01", name: 晉, flag: 晉}
+    leaders:
+      - {name: 唐叔虞, from: "~-1037-01"}
+      - {name: 晉侯燮, from: "~-1030-01", to: "~-1019-01"}
+      - {name: 晉, from: "~-1019-01"}
+      - {name: 晉靖侯, from: "-840-01"}
+      - {name: 晉釐侯, from: "-838-01"}
+      - {name: 晉獻侯, from: "-821-01"}
+      - {name: 晉穆侯, from: "-810-01"}
+      - {name: 晉殤叔, from: "-783-01"}
+      - {name: 晉文侯, from: "-779-01"}
+    capitals:
+      - {place: cn.tang-jin, from: "~-1037-01"}
+    kid: 周成王把唐封給弟弟叔虞。他的後代稱晉，住在今天山西南部。
+    sources: [史記·晉世家, 左傳·成公六年]
+
+  - id: cn.chu-warring
+    name: 楚
+    flag: 楚
+    color: "#AB4F53"
+    kind: court
+    status: draft
+    active: {from: "~-1036-01"}
+    capitals:
+      - {place: cn.xiong, from: "~-1036-01"}
+    kid: 楚的早期先君熊繹在南方建立據點。文獻稱他住的地方為丹陽。
+    sources: [史記·楚世家]
+
+  - id: cn.yan-warring
+    name: 燕
+    flag: 燕
+    color: "#628D5B"
+    kind: court
+    status: draft
+    active: {from: "~-1038-01"}
+    capitals:
+      - {place: cn.liulihe, from: "~-1038-01"}
+    kid: 燕在今天北京附近。琉璃河遺址的青銅器留下了早期燕國受封的線索。
+    sources: [史記·燕召公世家, 中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.qi-warring
+    name: 齊
+    flag: 齊
+    color: "#D58E54"
+    kind: court
+    status: draft
+    active: {from: "~-1044-01"}
+    leaders:
+      - {name: 呂尚（齊太公）, from: "~-1044-01", to: "~-1019-01"}
+      - {name: 齊, from: "~-1019-01"}
+      - {name: 齊胡公, from: "~-883-01"}
+      - {name: 齊獻公, from: "~-858-01"}
+      - {name: 齊武公, from: "~-849-01"}
+      - {name: 齊厲公, from: "-823-01"}
+      - {name: 齊文公, from: "-814-01"}
+      - {name: 齊成公, from: "-802-01"}
+      - {name: 齊莊公, from: "-793-01"}
+    capitals:
+      - {place: cn.linzi, from: "~-1044-01"}
+      - {place: cn.bo-luyi, from: "~-883-01"}
+      - {place: cn.linzi, from: "~-858-01"}
+    kid: 周武王把齊地交給功臣呂尚。齊靠近海，有魚可捕，也能製鹽。
+    sources: [史記·齊太公世家, 史記·田敬仲完世家]
+
+  - id: cn.wei-minor
+    name: 衛
+    flag: 衛
+    color: "#63AB79"
+    kind: court
+    status: draft
+    active: {from: "~-1038-01"}
+    leaders:
+      - {name: 康叔, from: "~-1038-01", to: "~-1019-01"}
+      - {name: 衛, from: "~-1019-01"}
+      - {name: 衛釐侯, from: "-840-01"}
+      - {name: 衛武公, from: "-811-01"}
+    capitals:
+      - {place: cn.chaoge, from: "~-1038-01"}
+    kid: 康叔在商人原來住的地方治理衛國。朝歌附近的墓葬讓我們知道當時有人在這裡生活。
+    sources: [左傳·閔公二年, 左傳·僖公二年, 左傳·僖公三十一年]
+
+  - id: cn.baiyue
+    name: 百越
+    flag: 越
+    color: "#CB875F"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.lu-state
+    name: 魯
+    flag: 魯
+    color: "#7F9CC6"
+    kind: court
+    status: draft
+    active: {from: "~-1038-01"}
+    leaders:
+      - {name: 伯禽, from: "~-1038-01", to: "~-999-01"}
+      - {name: 魯, from: "~-999-01"}
+      - {name: 魯真公, from: "-840-01"}
+      - {name: 魯武公, from: "-824-01"}
+      - {name: 魯懿公, from: "-814-01"}
+      - {name: 伯御, from: "-805-01"}
+      - {name: 魯孝公, from: "~-795-01"}
+    capitals:
+      - {place: cn.qufu, from: "~-1038-01"}
+    kid: 周公留在周王身邊幫忙，他的兒子伯禽到曲阜治理魯國。
+    sources: [史記·魯周公世家]
+
+  - id: cn.song-state
+    name: 宋
+    flag: 宋
+    color: "#8A6FC6"
+    kind: court
+    status: draft
+    active: {from: "~-1038-01"}
+    leaders:
+      - {name: 微子啟, from: "~-1038-01", to: "~-1019-01"}
+      - {name: 宋, from: "~-1019-01"}
+      - {name: 宋惠公, from: "-829-01"}
+      - {name: 宋戴公, from: "-798-01"}
+    capitals:
+      - {place: cn.suiyang, from: "~-1038-01"}
+    kid: 商朝王族的微子受封在宋。他的家族能繼續祭祀商的祖先。
+    sources: [史記·宋微子世家]
+
+  - id: cn.zheng-state
+    name: 鄭
+    flag: 鄭
+    color: "#7EB4AB"
+    kind: court
+    status: draft
+    active: {from: "~-805-01"}
+    leaders:
+      - {name: 鄭桓公, from: "~-805-01", to: "~-770-01"}
+      - {name: 鄭, from: "~-770-01"}
+    capitals:
+      - {place: cn.zheng-huazhou, from: "~-805-01"}
+    kid: 周宣王封弟弟姬友到鄭。這時的鄭在今天的陝西華州附近。
+    sources: [史記·鄭世家, 國語·鄭語]
+
+  - id: cn.yue-state
+    name: 越
+    flag: 越
+    color: "#4E8E86"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.shanyin, from: "-1045-01"}
+    sources: [史記·越王句踐世家]
+
+  - id: cn.zhongshan
+    name: 鮮虞
+    flag: 鮮
+    color: "#B76375"
+    kind: court
+    status: draft
+    active: {from: "~-799-01"}
+    capitals:
+      - {place: cn.xianyu, from: "~-799-01"}
+    sources: [左傳·昭公, 左傳·定公, 史記·趙世家]
+
+  - id: cn.wu-state
+    name: 吳
+    flag: 吳
+    color: "#CBB752"
+    kind: court
+    status: draft
+    active: {from: "~-949-01"}
+    capitals:
+      - {place: cn.meili, from: "~-949-01"}
+    sources: [史記·吳太伯世家]
+
+  - id: cn.chen-state
+    name: 陳
+    flag: 陳
+    color: "#8FB36A"
+    kind: court
+    status: draft
+    active: {from: "~-1044-01"}
+    capitals:
+      - {place: cn.chen-qin, from: "~-1044-01"}
+    sources: [史記·陳杞世家, 左傳·哀公十七年]
+
+  - id: cn.cai-state
+    name: 蔡
+    flag: 蔡
+    color: "#B98AA8"
+    kind: court
+    status: draft
+    active: {from: "~-1034-01"}
+    capitals:
+      - {place: cn.shangcai, from: "~-1034-01"}
+    sources: [史記·管蔡世家, 左傳·昭公十一年, 左傳·哀公二年]
+
+  - id: cn.ba-state
+    name: 巴
+    flag: 巴
+    color: "#506F4A"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.jiangzhou, from: "-1045-01"}
+    sources: [華陽國志·巴志, 左傳·桓公九年]
+
+  - id: cn.shu-state
+    name: 蜀
+    flag: 蜀
+    color: "#B5835A"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.jinsha-shu, from: "-1045-01"}
+    kid: 長江上游的成都平原有古蜀。金沙遺址出土了金器和玉器，讓我們看見當時的手藝。
+    sources: [成都金沙遺址考古發掘報告, 華陽國志·蜀志]
+
+  - id: cn.quanrong
+    name: 犬戎
+    flag: 犬
+    color: "#64599B"
+    kind: people
+    status: draft
+    active: {from: "~-770-01"}
+    sources: [史記·周本紀, 史記·秦本紀]
+
+  - id: cn.rong-west
+    name: 西戎
+    flag: 戎
+    color: "#683C60"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [史記·秦本紀]
+
+  - id: cn.di-red
+    name: 赤狄
+    flag: 赤
+    color: "#AD4834"
+    kind: people
+    status: draft
+    active: {from: "~-799-01"}
+    sources: [左傳·宣公十五至十六年]
+
+  - id: cn.huaiyi
+    name: 淮夷
+    flag: 淮
+    color: "#757543"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [詩經·魯頌·閟宮, 中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.xu-huai
+    name: 徐國
+    flag: 徐
+    color: "#547D95"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.xu-si, from: "-1045-01"}
+    sources: [左傳·昭公三十年, 史記·吳太伯世家]
+
+  - id: cn.qunshu
+    name: 群舒
+    flag: 舒
+    color: "#7B727F"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [左傳·文公, 左傳·襄公二十五年]
+
+  - id: cn.small-states
+    name: 地方小國
+    flag: 邑
+    color: "#DCD2C2"
+    kind: local
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [左傳, 中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.guo-state
+    name: 虢
+    flag: 虢
+    color: "#9E654A"
+    kind: court
+    status: draft
+    active: {from: "~-1037-01"}
+    identities:
+      - {from: "~-1037-01", name: 西虢, flag: 虢}
+      - {from: "~-799-01", name: 南虢, flag: 虢}
+    capitals:
+      - {place: cn.xiguo-baoji, from: "~-1037-01"}
+      - {place: cn.sanmenxia, from: "~-799-01"}
+    kid: 虢是周的封國。寶雞和三門峽的墓葬讓我們看到虢國貴族留下的物件。
+    sources: [左傳·僖公二年及五年]
+
+  - id: cn.guo-east
+    name: 東虢
+    flag: 虢
+    color: "#927392"
+    kind: court
+    status: draft
+    active: {from: "~-1037-01"}
+    capitals:
+      - {place: cn.hulao, from: "~-1037-01"}
+    sources: [國語·鄭語, 左傳·隱公元年]
+
+  - id: cn.yu-state
+    name: 虞
+    flag: 虞
+    color: "#667B68"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.dayang, from: "-1045-01"}
+    sources: [左傳·僖公五年]
+
+  - id: cn.liang-state
+    name: 梁
+    flag: 梁
+    color: "#A77C6D"
+    kind: court
+    status: draft
+    active: {from: "~-794-01"}
+    capitals:
+      - {place: cn.shaoliang, from: "~-794-01"}
+    sources: [左傳·僖公十九年]
+
+  - id: cn.xing-state
+    name: 邢
+    flag: 邢
+    color: "#824A66"
+    kind: court
+    status: draft
+    active: {from: "~-1037-01"}
+    capitals:
+      - {place: cn.xiangguo, from: "~-1037-01"}
+    sources: [春秋·僖公元年及二十五年]
+
+  - id: cn.wen-state
+    name: 溫
+    flag: 溫
+    color: "#848E52"
+    kind: court
+    status: draft
+    active: {from: "~-1037-01"}
+    capitals:
+      - {place: cn.wen, from: "~-1037-01"}
+    sources: [春秋·僖公十年]
+
+  - id: cn.xu-state
+    name: 許
+    flag: 許
+    color: "#525C8E"
+    kind: court
+    status: draft
+    active: {from: "~-1038-01"}
+    capitals:
+      - {place: cn.xu, from: "~-1038-01"}
+    sources: [左傳·隱公十一年, 春秋·成公十五年, 春秋·昭公九年及十八年]
+
+  - id: cn.cao-state
+    name: 曹
+    flag: 曹
+    color: "#B88362"
+    kind: court
+    status: draft
+    active: {from: "~-1044-01"}
+    capitals:
+      - {place: cn.dingtao-qin, from: "~-1044-01"}
+    sources: [春秋·哀公八年, 史記·管蔡世家]
+
+  - id: cn.lai-state
+    name: 萊
+    flag: 萊
+    color: "#646FA6"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.lai, from: "-1045-01"}
+    sources: [左傳·襄公六年]
+
+  - id: cn.ji-state
+    name: 紀
+    flag: 紀
+    color: "#9E7284"
+    kind: court
+    status: draft
+    active: {from: "~-999-01"}
+    capitals:
+      - {place: cn.jitai, from: "~-999-01"}
+    sources: [春秋·莊公三至四年]
+
+  - id: cn.ju-state
+    name: 莒
+    flag: 莒
+    color: "#648E72"
+    kind: court
+    status: draft
+    active: {from: "~-999-01"}
+    capitals:
+      - {place: cn.ju-county, from: "~-999-01"}
+    sources: [左傳·隱公, 左傳·昭公]
+
+  - id: cn.zhu-state
+    name: 邾
+    flag: 邾
+    color: "#998A5A"
+    kind: court
+    status: draft
+    active: {from: "~-999-01"}
+    capitals:
+      - {place: cn.zhuying, from: "~-999-01"}
+    sources: [春秋·隱公元年, 左傳·文公十三年]
+
+  - id: cn.teng-state
+    name: 滕
+    flag: 滕
+    color: "#5D824A"
+    kind: court
+    status: draft
+    active: {from: "~-999-01"}
+    capitals:
+      - {place: cn.teng, from: "~-999-01"}
+    sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.xue-state
+    name: 薛
+    flag: 薛
+    color: "#4E6AB6"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.xue, from: "-1045-01"}
+    sources: [春秋·隱公十一年, 中國歷史地圖集第一冊·西周時期全圖]
+
+  - id: cn.tan-state
+    name: 郯
+    flag: 郯
+    color: "#9C9B66"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.tan, from: "-1045-01"}
+    sources: [左傳·宣公四年, 左傳·昭公十七年]
+
+  - id: cn.zhoulai-state
+    name: 州來
+    flag: 州
+    color: "#82824A"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.zhoulai, from: "-1045-01"}
+    sources: [左傳·昭公十三年, 左傳·哀公二年]
+
+  - id: cn.deng-state
+    name: 鄧
+    flag: 鄧
+    color: "#757EAA"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.deng, from: "-1045-01"}
+    sources: [左傳·莊公六年及十六年]
+
+  - id: cn.sui-state
+    name: 曾（隨）
+    flag: 曾
+    color: "#528E7A"
+    kind: court
+    status: draft
+    active: {from: "~-1036-01"}
+    capitals:
+      - {place: cn.zeng-suizhou, from: "~-1036-01"}
+    kid: 隨州的墓葬出土了寫著「曾侯」的青銅器，讓我們認識漢水東邊的曾國。
+    sources: [左傳·桓公六年, 左傳·定公四年]
+
+  - id: cn.tang-state
+    name: 唐（隨北）
+    flag: 唐
+    color: "#C8896A"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.tang-chu, from: "-1045-01"}
+    sources: [左傳·定公四年及五年]
+
+  - id: cn.shen-state
+    name: 申
+    flag: 申
+    color: "#758856"
+    kind: court
+    status: draft
+    active: {from: "~-803-01"}
+    capitals:
+      - {place: cn.shen, from: "~-803-01"}
+    kid: 周宣王命申伯去治理南方謝地。西周末年史書還寫到西申，兩處的關係仍有不同說法。
+    sources: [左傳·莊公六年, 左傳·哀公十七年, 史記·楚世家]
+
+  - id: cn.huang-state
+    name: 黃
+    flag: 黃
+    color: "#BDAA4C"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.huang, from: "-1045-01"}
+    sources: [春秋·僖公二年及十二年]
+
+  - id: cn.xi-state
+    name: 息
+    flag: 息
+    color: "#9A7D62"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.xi-xiguo, from: "-1045-01"}
+    sources: [左傳·莊公十四年]
+
+  - id: cn.yong-state
+    name: 庸
+    flag: 庸
+    color: "#B5907D"
+    kind: court
+    status: draft
+    active: {from: "-1045-01"}
+    capitals:
+      - {place: cn.shangyong, from: "-1045-01"}
+    sources: [左傳·文公十六年]
+
+  - id: cn.jiangrong
+    name: 姜戎
+    flag: 姜
+    color: "#986E88"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    sources: [左傳·僖公三十三年, 左傳·襄公十四年]
+
+  - id: cn.shang-dynasty
+    name: 商
+    flag: 商
+    color: "#327984"
+    kind: court
+    status: draft
+    active: {from: "-1045-01", to: "~-1045-02"}
+    leaders:
+      - {name: 帝辛（商紂王）, from: "-1045-01"}
+    capitals:
+      - {place: cn.yinxu-zhanghan, from: "-1045-01"}
+    kid: 商的王都在今天河南安陽一帶。考古學家找到刻了字的龜甲和獸骨。
+    sources: [史記·殷本紀, 尚書·牧誓, 利簋銘文]
+
+  - id: cn.wugeng-alliance
+    name: 武庚與三監
+    flag: 庚
+    color: "#9B3D65"
+    kind: court
+    status: draft
+    active: {from: "~-1045-02", to: "~-1039-01"}
+    leaders:
+      - {name: 武庚, from: "~-1045-02"}
+    capitals:
+      - {place: cn.chaoge, from: "~-1045-02"}
+    kid: 武王讓商王的兒子武庚留在殷地。後來武庚與周的部分封君一起起兵。
+    sources: [史記·周本紀, 史記·管蔡世家, 清華簡·繫年]
+
+  - id: cn.dongyi
+    name: 東夷
+    flag: 夷
+    color: "#3A4958"
+    kind: people
+    status: draft
+    active: {from: "-1045-01"}
+    kid: 古書用東夷稱呼東方的多個族群。他們住在不同地方，和周人有往來也有衝突。
+    sources: [尚書·多方, 史記·周本紀]
+
+  - id: cn.guifang
+    name: 鬼方
+    flag: 鬼
+    color: "#547A56"
+    kind: people
+    status: draft
+    active: {from: "~-995-08"}
+    kid: 鬼方是西周銘文提到的一個族群。它活動的確切範圍還在考證。
+    sources: [小盂鼎銘文]
+
+  - id: cn.xianyun
+    name: 玁狁
+    flag: 玁
+    color: "#536D96"
+    kind: people
+    status: draft
+    active: {from: "~-849-10"}
+    kid: 玁狁與周人曾在周的西北邊地交戰。多件青銅器留下了記錄。
+    sources: [多友鼎銘文, 詩經·小雅·六月]
+
+  - id: cn.e-hou
+    name: 噩
+    flag: 噩
+    color: "#475171"
+    kind: court
+    status: draft
+    active: {from: "~-1036-01", to: "~-820-01"}
+    capitals:
+      - {place: cn.e-yangzishan, from: "~-1036-01"}
+    kid: 羊子山墓地出土寫著噩侯的青銅器，證明西周早期已有噩國。
+    sources: [羊子山噩侯墓出土銅器銘文, 禹鼎銘文]
