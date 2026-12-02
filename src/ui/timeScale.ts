@@ -108,7 +108,9 @@ export function makeTicks(scale: TimeScale, start: number, end: number, widthPx:
     .sort((a, b) => a[1] - b[1] || a[0] - b[0])
     .map(([y, pr]) => {
       const px = scale.x(y * 12) * widthPx;
-      const label = placed.every((q) => Math.abs(q - px) >= 30);
+      // 對數比例尺的標籤較長（「前10000」），依字數估寬度避讓；其他時間軸維持 30px
+      const gap = scale.deep ? String(y > 0 ? y : 1 - y).length * 9 + (y > 0 ? 0 : 15) + 14 : 30;
+      const label = placed.every((q) => Math.abs(q - px) >= gap);
       if (label) placed.push(px);
       return { y, ctx: pr >= 2, label };
     });
