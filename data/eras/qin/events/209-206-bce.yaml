@@ -383,13 +383,16 @@ events:
 
   - id: cn.206-xianyang
     type: politics
+    topics: [power, thought-arts]
+    people: [劉邦, 蕭何]
+    evidence: [record]
     title: 劉邦入咸陽，封存府庫
     start: "-206-10"
     place: cn.xianyang-qin
     importance: 2
     sides:
       - {polity: cn.han, leaders: [劉邦, 樊噲, 張良, 蕭何]}
-    kid: 劉邦進了咸陽。聽從部下的勸告後，他封存宮中財物，退出城，在霸上駐軍。
+    kid: 劉邦進咸陽後封存宮中財物。蕭何收下秦朝的律令和地圖，這些資料能讓他們知道各地的戶口和地形。
     detail: 月表在子嬰投降同一欄記入咸陽及還軍霸上。保存奏章及地圖典籍另見〈蕭相國世家〉。
     routes:
       - {polity: cn.han, kind: march, path: [cn.zhidao-qin, [109.00, 34.36], cn.xianyang-qin]}
@@ -399,6 +402,9 @@ events:
 
   - id: cn.206-three-rules
     type: politics
+    topics: [power, thought-arts]
+    people: [劉邦, 關中長老]
+    evidence: [record]
     title: 劉邦約法三章
     start: "-206-11"
     place: cn.bashang

@@ -31,6 +31,9 @@ events:
 
   - id: cn.246-zhengguo
     type: politics
+    topics: [power, tech]
+    people: [鄭國]
+    evidence: [record, archaeology]
     title: 鄭國修渠，引涇水灌田
     start: "~-245-06"
     place: cn.zhengguo-canal
@@ -40,7 +43,7 @@ events:
       - {polity: cn.han-warring, leaders: [鄭國]}
     kid: 韓國派擅長治水的鄭國去秦國修渠，想讓秦忙於工程。秦知道了這個計畫，仍讓他把水渠修完，關中的農田因此得到灌溉。
     detail: 《通鑑》把開工繫於元年，未載月。《河渠書》敘說動機、完工與灌田成效，修築跨多年。
-    sources: [資治通鑑·卷6, 史記·河渠書]
+    sources: [資治通鑑·卷6, 史記·河渠書, 國際灌溉排水委員會·鄭國渠]
     status: draft
 
   - id: cn.242-dong-commandery
@@ -99,13 +102,16 @@ events:
 
   - id: cn.241-chu-moves
     type: migration
+    topics: [power, tech]
+    people: [楚考烈王]
+    evidence: [record]
     title: 楚國遷都壽春
     start: "~-240-07"
     place: cn.shouchun
     importance: 3
     sides:
       - {polity: cn.chu-warring, leaders: [楚考烈王]}
-    kid: 楚把都城移到淮河南岸的壽春。秦軍後來攻楚時，壽春仍是重要據點。
+    kid: 楚把都城搬到淮河南岸的壽春。這裡靠近河流，水路能把人和物資運進新的都城。
     detail: 《楚世家》記考烈王二十二年遷都，未載月份。
     routes:
       - {polity: cn.chu-warring, kind: migration, path: [cn.juyang-chu, [116.32, 32.63], cn.shouchun]}
@@ -145,6 +151,9 @@ events:
 
   - id: cn.237-lisi-memorial
     type: politics
+    topics: [power, thought-arts]
+    people: [李斯, 嬴政]
+    evidence: [record]
     title: 李斯勸秦王留下外來人才
     start: "~-236-06"
     place: cn.xianyang-qin
@@ -193,15 +202,18 @@ events:
 
   - id: cn.233-han-fei
     type: death
+    topics: [power, thought-arts]
+    people: [韓非, 嬴政, 李斯]
+    evidence: [record]
     title: 韓非出使秦國
     start: "~-232-07"
-    place: cn.yunyang-qin
+    place: cn.xianyang-qin
     importance: 2
     sides:
       - {polity: cn.qin, leaders: [李斯]}
       - {polity: cn.han-warring, leaders: [韓非]}
     kid: 韓非把治國的想法寫成書。秦王很想見他，可他出使到秦國後被扣留，最後死在獄中。
-    detail: 本紀繫十四年，未載月。列傳所述涉及李斯與姚賈。
+    detail: 本紀繫十四年，未載月。列傳記秦王讀到〈孤憤〉、〈五蠹〉，又記韓非到秦與下獄的經過，未載獄址。地圖取秦廷所在的咸陽，標示出使目的地。
     sources: [史記·秦始皇本紀, 史記·老子韓非列傳]
     status: draft
 
