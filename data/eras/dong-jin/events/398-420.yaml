@@ -17,6 +17,9 @@ events:
 
   - id: cn.398-wei-moves-pingcheng
     type: migration
+    topics: [power, tech]
+    people: [拓跋珪, 北魏工匠]
+    evidence: [record]
     title: "北魏遷都平城"
     start: "398-07"
     place: cn.pingcheng-han
@@ -24,14 +27,17 @@ events:
     sides:
       - {polity: cn.tuoba, leaders: [拓跋珪]}
     kid: "拓跋珪把都城搬到平城，在那裡重建宮室。平城在今天的山西大同一帶。"
-    detail: "《資治通鑑》卷110，七月遷都，十二月即皇帝位，改天興。"
+    detail: "《魏書》記七月遷都後營建宮室、宗廟與社稷，並規劃京畿。《資治通鑑》卷110 記十二月正式即皇帝位，改天興。"
     routes:
       - {polity: cn.tuoba, kind: migration, path: [cn.shengle, [112.47, 40.45], cn.pingcheng-han], start: "398-07", end: "398-07"}
     sources: [魏書·太祖紀, 資治通鑑·卷110]
     status: draft
 
   - id: cn.399-faxian-departs
-    type: migration
+    type: journey
+    topics: [thought-arts, tech]
+    people: [法顯, 慧景, 道整, 慧應, 慧嵬]
+    evidence: [record]
     title: "法顯從長安出發，到遠方求經"
     start: "~399-03"
     place: cn.changan
@@ -40,9 +46,9 @@ events:
       - {polity: cn.jin, leaders: [法顯]}
       - {polity: cn.yao-chang, leaders: [姚興]}
     kid: "法顯想找齊佛教典籍，與同伴從長安出發，走過沙漠和高山。他多年後搭船回到中國。"
-    detail: "法顯《佛國記》自記弘始二年，原文另有歲在己亥的版本傳統。通行繫年取 399，部分整理取 400，起行月份未載； 412 年自海道到青州。卡中東晉年號供跨區比較，旅行起點在後秦。"
+    detail: "《佛國記》傳本有「弘始二年」與「己亥」的紀年差異。採通行的 399 年（東晉隆安三年、後秦弘始元年），另有 400 年說。三月為起行的約略定位，路線只畫出發的河西段。412 年另有法顯從海上返回、在牢山登陸的事件。"
     routes:
-      - {polity: cn.yao-chang, kind: migration, path: [cn.changan, cn.guzang, cn.dunhuang-city, cn.shanshan], start: "~399-03", end: "~399-03"}
+      - {polity: cn.yao-chang, kind: journey, path: [cn.changan, cn.guzang, cn.dunhuang-city, cn.shanshan], label: 西行求法}
     sources: [法顯·佛國記, 高僧傳·法顯傳]
     status: draft
 
@@ -212,11 +218,14 @@ events:
     status: draft
 
   - id: cn.405-tao-returns-to-farm
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [陶淵明]
+    evidence: [record]
     title: "陶淵明辭官回家種田"
     start: "~405-11"
     place: cn.pengze
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.jin, leaders: [陶淵明]}
     kid: "陶淵明當了沒多久的彭澤縣令，就離開官府回家。他把回鄉的心情寫成了〈歸去來兮辭〉。"
@@ -325,15 +334,18 @@ events:
 
   - id: cn.413-tongwan-city-built
     type: politics
+    topics: [power, tech]
+    people: [赫連勃勃, 叱干阿利, 統萬城工匠]
+    evidence: [record, archaeology]
     title: "夏在河套南邊興建統萬城"
     start: "413-03"
     place: cn.tongwan
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.helian-bobo, leaders: [赫連勃勃, 叱干阿利]}
-    kid: "赫連勃勃在沙地和河谷交會處築城，取名統萬城。遺址今天還看得到城牆。"
-    detail: "《資治通鑑》卷116，三月命叱干阿利築城，以統萬為名。《載記》記徵發人力之多。"
-    sources: [晉書·赫連勃勃載記, 資治通鑑·卷116]
+    kid: "赫連勃勃在河谷旁蓋統萬城。工匠把土一層一層壓緊，築成厚厚的城牆，今天還能看到留下的牆。"
+    detail: "《資治通鑑》卷116 記三月命叱干阿利築城。現存城牆可見夯築遺跡。史書另有試驗城牆的敘述，各段牆體的工法以遺址調查為據。此年記開工。"
+    sources: [晉書·赫連勃勃載記, 資治通鑑·卷116, 陝西省考古研究院·統萬城遺址考古調查與勘探]
     status: draft
 
   - id: cn.413-jin-ends-western-shu

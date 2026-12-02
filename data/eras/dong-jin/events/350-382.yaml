@@ -64,16 +64,19 @@ events:
     status: draft
 
   - id: cn.353-orchid-pavilion
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [王羲之, 謝安, 孫綽]
+    evidence: [record]
     title: "王羲之在蘭亭寫下一篇序"
     start: "353-03"
     place: cn.lanting
-    importance: 2
+    importance: 1
     sides:
       - {polity: cn.jin, leaders: [王羲之, 謝安]}
     kid: "王羲之和朋友在會稽的蘭亭聚會。他們沿著彎彎的小溪坐著、作詩，王羲之替這些詩寫了一篇序。"
-    detail: "〈蘭亭集序〉自題永和九年暮春，為三月。依《王羲之傳》所記蘭亭修禊。"
-    sources: [晉書·王羲之傳, 王羲之·蘭亭集序]
+    detail: "〈蘭亭集序〉自題永和九年暮春，為三月。《晉書》記會稽蘭亭修禊。王羲之手寫原卷未存，今見書跡由後世摹本與拓本傳下。南京東晉墓誌出土後，書法史上也有關於傳本與書體的討論。"
+    sources: [晉書·卷80·王羲之傳, 王羲之·蘭亭集序, 故宮博物院·馮承素摹蘭亭序卷]
     status: draft
 
   - id: cn.353-yin-hao-northern-expedition
@@ -147,6 +150,9 @@ events:
 
   - id: cn.360-xie-an-takes-office
     type: story
+    topics: [power, thought-arts]
+    people: [謝安, 桓溫, 高崧]
+    evidence: [record]
     title: "謝安離開山林，出來做官"
     start: "360-08"
     place: cn.shanyin
@@ -328,6 +334,9 @@ events:
 
   - id: cn.378-qin-besieges-xiangyang
     type: siege
+    topics: [power, tech]
+    people: [朱序, 韓氏]
+    evidence: [record]
     title: "襄陽守了一年，還是失守"
     start: "378-02"
     end: "379-02"
@@ -338,7 +347,7 @@ events:
       - {polity: cn.jin, leaders: [朱序, 韓氏]}
     winner: cn.fu-jian
     kid: "前秦幾路兵馬來到襄陽。朱序的母親看出城牆薄弱，帶人加築一道牆，讓守軍多了一處可以退守的地方。"
-    detail: "《資治通鑑》卷104，378 二月起兵、四月渡沔；379 二月城陷。韓氏所築即史書所稱夫人城。"
+    detail: "《資治通鑑》卷104，378 年二月起兵、四月渡沔，379 年二月城陷。《晉書》記朱序母韓氏親自巡視，見西北角薄弱，帶領家中婢女及城內婦女在斜側另築內牆，後稱夫人城。現存城牆歷經後世改築。"
     routes:
       - {polity: cn.fu-jian, kind: march, path: [cn.changan, cn.wuguan, cn.wan, cn.fancheng, cn.xiangyang], start: "378-02", end: "379-02"}
       - {polity: cn.fu-jian, kind: march, path: [cn.wudang-county, cn.xiangyang], start: "378-02", end: "379-02"}
