@@ -21,7 +21,7 @@ export function RegionPage({ region, periods, lens }: { region: Region; periods:
       <ol className="periods">
         {periods.map((p, i) => {
           const ready = !!p.era && lensAvailable(lens, p.topics);
-          const years = `${yearText(p.start)} – ${p.end ? yearText(p.end) : ''}`;
+          const years = `${yearText(p.start)} – ${p.end ? yearText(p.end) : '至今'}`;
           const body = (
             <>
               <b className="pd-name">{p.name}</b>

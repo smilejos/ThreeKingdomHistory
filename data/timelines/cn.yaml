@@ -1,6 +1,6 @@
 # 中國年代線（世界地圖 → 中國 → 這份清單 → 各朝代時間軸）。
 # 用常見的朝代名稱概稱，並立的政權寫在 note（例如三國寫在東漢、金寫在南宋）。
-#   start / end：天文紀年（-220 = 西元前 221 年）；"~" 表示約略
+#   start / end：天文紀年（-220 = 西元前 221 年）；"~" 表示約略；沒有 end 顯示「至今」
 #   era：可進入的時間軸（data/eras/<era>）；沒有 era 的朝代顯示「製作中」
 #   from：進入時從哪個月開始播（省略 = 該時間軸的起點）
 periods:
@@ -23,4 +23,4 @@ periods:
   - {id: yuan, name: 元, start: "1271", end: "1368", era: yuan}
   - {id: ming, name: 明, start: "1368", end: "1644", era: ming}
   - {id: qing, name: 清, start: "1644", end: "1912", era: qing}
-  - {id: zhonghua-minguo, name: 中華民國, start: "1912", end: "1949", era: zhonghua-minguo}
+  - {id: zhonghua-minguo, name: 中華民國, start: "1912", note: 地圖到 1949 年, era: zhonghua-minguo}
