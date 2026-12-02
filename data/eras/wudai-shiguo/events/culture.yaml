@@ -1,0 +1,394 @@
+events:
+  - id: cn.910-qian-seawall
+    type: building
+    topics: [tech]
+    title: "錢鏐在錢塘江邊修捍海塘"
+    start: "910-08"
+    place: cn.qian-seawall-hangzhou
+    importance: 1
+    people: [錢鏐, 築塘工人]
+    evidence: [record, archaeology]
+    kid: "錢塘江漲潮時，江水會往城裡衝。錢鏐請人把木樁打進地裡，再堆上石塊，築堤保護杭州。"
+    detail: "《資治通鑑》繫後梁開平四年八月。杭州南星橋、江城路一帶有吳越海塘遺構，出土的木樁與堆石提供築法線索。"
+    sources: [資治通鑑·卷267, 吳越備史·武肅王, 浙江省文物考古研究所·五代錢氏捍海塘發掘簡報]
+    status: draft
+
+  - id: cn.918-khitan-capital-walls
+    type: building
+    topics: [tech]
+    title: "契丹在草原上築起皇都城牆"
+    start: "918-02"
+    place: cn.huangdu-liao
+    importance: 2
+    people: [耶律阿保機, 康默記]
+    evidence: [record, archaeology]
+    kid: "契丹工人把泥土一層層夯緊，築成皇都的城牆。考古人員還找到了宮城的城門遺跡。"
+    detail: "《遼史》記神冊三年二月築皇都，命康默記主管工程。皇都後稱上京。考古所見城門與大型建築有多個營建階段。"
+    sources: [遼史·卷1·太祖本紀, 中國社會科學院考古研究所與內蒙古文物考古研究院·遼上京皇城發掘]
+    status: draft
+
+  - id: cn.918-wang-jian-yongling
+    type: building
+    topics: [tech]
+    title: "前蜀永陵用石券撐起墓室"
+    start: "918-11-03"
+    place: cn.wang-jian-yongling-chengdu
+    importance: 1
+    people: [王建, 王衍, 永陵工匠]
+    evidence: [inscription, archaeology]
+    kid: "工匠讓石塊一塊接一塊，拱成像橋一樣的墓室屋頂。石棺床旁還刻了二十四位樂手和舞者。"
+    detail: "出土哀冊把王建遷葬永陵繫於光天元年十一月三日。用下葬日期標示已可使用的墓室，工程開工時間未確。"
+    sources: [前蜀王建哀冊, 馮漢驥·前蜀王建墓發掘報告, 成都永陵博物館·王建墓]
+    status: draft
+
+  - id: cn.920-dunhuang-song-lyrics
+    type: work
+    topics: [thought-arts]
+    title: "敦煌寫卷抄下《雲謠集雜曲子》"
+    start: "~920"
+    place: cn.mogao-caves
+    importance: 2
+    people: [敦煌抄寫者]
+    evidence: [inscription]
+    kid: "敦煌的兩件手寫卷子留下了能唱的詞。有些詞就抄在舊文書的背面，兩卷合起來能讀到更多首。"
+    detail: "英藏 S.1441 與法藏 P.2838 的詞文可以互補。後者的正面有 884、886 年文書，提供背面抄寫的年代下限。以唐末五代文書再利用的背景取十世紀初約 920 年，詞的創作、結集和現存寫卷的抄錄可以早晚不同。莫高窟為藏存與發現地。"
+    sources: [大英圖書館·敦煌寫卷 S.1441, 法國國家圖書館·敦煌寫卷 P.2838, 敦煌學·敦煌曲子詞寫本原生態及文本功能析論]
+    status: draft
+
+  - id: cn.920-jing-hao-landscape
+    type: work
+    topics: [thought-arts]
+    title: "荊浩在太行山一帶畫山水"
+    start: "~920"
+    place: cn.honggu-south-taihang
+    importance: 1
+    people: [荊浩, 關仝]
+    evidence: [record]
+    kid: "荊浩從山裡的松樹和岩石找靈感，用墨的濃淡畫出山的遠近。後來，畫家關仝也向他學山水。"
+    detail: "《五代名畫補遺》把荊浩的活動連到太行洪谷，《宣和畫譜》記關仝早年師荊浩。取唐末五代之交的約略活動年，標南太行代表點。洪谷確址、傳為荊浩的《筆法記》成書時間及傳世《匡廬圖》歸屬均有討論。"
+    sources: [劉道醇·五代名畫補遺·荊浩, 宣和畫譜·卷10·荊浩及關仝, 國立故宮博物院·匡廬圖及關山行旅]
+    status: draft
+
+  - id: cn.920-khitan-large-script
+    type: work
+    topics: [thought-arts]
+    title: "契丹製成自己的大字"
+    start: "920-01"
+    end: "920-09"
+    place: cn.huangdu-liao
+    importance: 1
+    people: [耶律阿保機, 突呂不, 魯不古]
+    evidence: [record, inscription]
+    kid: "契丹有了能寫出自己語言的文字。後來人們還用這套字刻碑，有些碑今天仍可以看到。"
+    detail: "《遼史》記神冊五年正月開始製大字，九月詔頒。《遼史》另載突呂不、魯不古參與文字創製。皇都是朝廷所在地的代表點。現存可辨的大字碑刻多屬較晚時期，契丹小字另有創製記載。"
+    sources: [遼史·卷2·太祖本紀及卷75·突呂不與魯不古傳, 遼太祖紀功碑契丹大字殘石]
+    status: draft
+
+  - id: cn.923-chanyue-collection
+    type: work
+    topics: [thought-arts]
+    title: "曇域把貫休留下的詩編成《禪月集》"
+    start: "923-12-15"
+    place: cn.chengdu
+    importance: 2
+    people: [曇域, 貫休, 前蜀刻書工匠]
+    evidence: [inscription]
+    kid: "詩僧貫休留下許多詩。弟子曇域找出散在各處的稿子，編成一本集子，再請人刻版印書。"
+    detail: "據曇域後序，弟子搜集遺稿並雕刻成部。序繫前蜀乾德五年癸未歲十二月十五日，成都為師徒在蜀的活動與刊刻代表地。"
+    sources: [禪月集·曇域後序, 全唐文·卷922·禪月集序]
+    status: draft
+
+  - id: cn.925-luoyang-court-performers
+    type: work
+    topics: [thought-arts]
+    title: "李存勖和宮廷藝人一起演戲"
+    start: "~925"
+    place: cn.dongdu
+    importance: 3
+    people: [李存勖, 敬新磨]
+    evidence: [record]
+    kid: "後唐皇帝李存勖愛聽音樂，也會跟宮廷藝人同台演戲。他給自己取的藝名叫「李天下」。"
+    detail: "《新五代史·伶官傳》記李存勖知音、能作曲，並與伶人同戲。洛陽為後唐莊宗宮廷的活動地，取同光三年代表，個別演出的日期未明。"
+    sources: [新五代史·卷37·伶官傳]
+    status: draft
+
+  - id: cn.935-yaozhou-celadon
+    type: invention
+    topics: [tech]
+    title: "黃堡窯工燒出北方青瓷"
+    start: "~935"
+    place: cn.yaozhou-kiln-huangbao
+    importance: 2
+    people: [黃堡窯工匠]
+    evidence: [archaeology]
+    kid: "黃堡的工匠燒出青色瓷器。有的碗口做成一瓣一瓣，像從上面看一朵花。"
+    detail: "黃堡窯址的五代地層可見青釉器、窯具和燒造遺跡。分期依地層及器形比較，取五代中段約 935 年作工藝節點。"
+    sources: [陝西省考古研究所·五代黃堡窯址, 故宮博物院·耀州窯青釉葵瓣口碗, 故宮博物院·五代至北宋時期耀州窯青瓷分期再研究]
+    status: draft
+
+  - id: cn.938-southern-tang-armillary
+    type: science
+    topics: [tech]
+    title: "南唐製作觀察星空的渾天儀"
+    start: "938-05"
+    place: cn.jinling-wudai
+    importance: 2
+    people: [李昪, 南唐造儀工匠]
+    evidence: [record]
+    kid: "想記下星星出現在天空的哪個方向，可以用幾圈有刻度的圓環。南唐史書記下了製作這種儀器的事。"
+    detail: "陸游《南唐書》在升元二年五月記事中記作渾天儀。以南唐朝廷所在的金陵定位，文獻未記工匠姓名、儀器細部與完工日。"
+    sources: [陸游南唐書·卷1·烈祖本紀]
+    status: draft
+
+  - id: cn.938-southern-tang-academy
+    type: belief
+    topics: [thought-arts]
+    title: "南唐在金陵設立太學"
+    start: "938-10"
+    place: cn.jinling-wudai
+    importance: 2
+    people: [李昪]
+    evidence: [record]
+    kid: "南唐在京城開辦太學，讓學生讀經書。朝廷也派人整理祭禮和儀式用的音樂。"
+    detail: "據陸游《南唐書》，升元二年十月丙子立太學，命刪定禮樂。取金陵城為設學地點，校舍確址未據。"
+    sources: [陸游南唐書·卷1·烈祖本紀]
+    status: draft
+
+  - id: cn.940-huang-quan-birds
+    type: work
+    topics: [thought-arts]
+    title: "黃筌在後蜀畫鳥、昆蟲和龜"
+    start: "~940"
+    place: cn.chengdu
+    importance: 2
+    people: [黃筌, 黃居寶]
+    evidence: [record, inscription]
+    kid: "黃筌把鳥的羽毛、蟲的細腳和小龜畫得很仔細。他還在畫上寫字，說這些畫要交給兒子黃居寶。"
+    detail: "《益州名畫錄》記黃筌曾在前、後蜀任畫職。傳世《寫生珍禽圖》有交付黃居寶的題字，未署畫年。取後蜀廣政初期約 940 年的成都創作活動。"
+    sources: [黃休復·益州名畫錄·卷上·黃筌, 故宮博物院·黃筌寫生珍禽圖卷]
+    status: draft
+
+  - id: cn.941-tang-history
+    type: work
+    topics: [thought-arts]
+    title: "後晉史官編成《舊唐書》"
+    start: "941-02"
+    end: "945-06"
+    place: cn.yanchang-fank
+    importance: 1
+    people: [趙瑩, 張昭遠, 賈緯, 劉昫]
+    evidence: [record]
+    kid: "唐朝結束後，史官找來舊檔案和各家寫的書，把唐代三百年左右的故事整理成一部大書。"
+    detail: "據《舊五代史》繫詔修唐史於後晉天福六年二月，趙瑩前期監修。開運二年六月劉昫、張昭遠等進書。當時題為《唐書》，北宋另修新書後才有今稱。"
+    sources: [舊五代史·晉高祖紀及晉少帝紀, 五代會要·卷18·前代史, 舊唐書]
+    status: draft
+
+  - id: cn.941-fuzhou-wuta
+    type: building
+    topics: [tech]
+    title: "福州建起用石頭疊成的烏塔"
+    start: "~941"
+    place: cn.wuta-fuzhou
+    importance: 2
+    people: [王延羲, 福州造塔工匠]
+    evidence: [inscription, archaeology]
+    kid: "福州的工匠用深色石頭疊成八角塔，還把佛像和文字刻在石上。這些字留下了造塔的線索。"
+    detail: "塔身題記繫閩永隆三年，取約年。閩主王延羲在烏石山麓營造崇妙保聖堅牢塔，俗稱烏塔。與于山的白塔是兩處。"
+    sources: [崇妙保聖堅牢塔塔身題刻, 福州市文物局·崇妙保聖堅牢塔]
+    status: draft
+
+  - id: cn.940-yue-kiln-wuyue
+    type: invention
+    topics: [tech]
+    title: "上林湖越窯為吳越燒製秘色瓷"
+    start: "~940"
+    place: cn.shanglinhu-kiln
+    importance: 1
+    people: [上林湖越窯工匠, 康陵墓主馬氏]
+    evidence: [archaeology]
+    kid: "越窯工匠燒出亮亮的青瓷。吳越王妃的墓裡也有這種瓷，裡頭還有口沿像花瓣的碗。"
+    detail: "上林湖後司岙窯址出土五代秘色瓷標本與窯具，可與吳越康陵出土器物比較。墓誌記錢元瓘妻馬氏葬於 940 年，以此為五代越窯工藝的代表節點，器物確切燒成年月未明。"
+    sources: [浙江省文物考古研究所·上林湖後司岙窯址發掘, 五代吳越國康陵發掘報告, 故宮博物院·秘色重光展]
+    status: draft
+
+  - id: cn.944-qingliang-chan
+    type: belief
+    topics: [thought-arts]
+    title: "清涼道場在金陵開講禪法"
+    start: "~944"
+    place: cn.qingliang-temple-nanjing
+    importance: 2
+    people: [李璟, 休復, 文益]
+    evidence: [record]
+    kid: "想向禪師學習的人會來金陵的清涼道場。在那裡，學生可以聽講，也可以當面發問。"
+    detail: "《景德傳燈錄》休復傳繫清涼大道場於南唐保大二年，月未確。文益亦曾住持金陵清涼院，有弟子從各地參學。"
+    sources: [景德傳燈錄·卷24·休復傳, 宋高僧傳·卷13·文益傳]
+    status: draft
+
+  - id: cn.948-yang-ningshi-calligraphy
+    type: work
+    topics: [thought-arts]
+    title: "楊凝式用行草抄下養生口訣"
+    start: "948-12"
+    place: cn.dongdu
+    importance: 2
+    people: [楊凝式]
+    evidence: [inscription]
+    kid: "楊凝式把一段養生口訣寫成書法。看他的字，有的筆畫連在一起，有的突然停住，再換個方向。"
+    detail: "卷末署乾祐元年冬臘暮，對應後漢 948 年農曆十二月。原卷未署書寫地，依楊凝式晚年在洛陽生活的記載，取洛陽定位。"
+    sources: [故宮博物院·楊凝式草書神仙起居法卷, 舊五代史·楊凝式傳]
+    status: draft
+
+  - id: cn.950-li-jing-ci
+    type: work
+    topics: [thought-arts]
+    title: "李璟把兩闋〈浣溪沙〉送給歌者"
+    start: "~950"
+    place: cn.jinling-wudai
+    importance: 2
+    people: [李璟, 王感化]
+    evidence: [record]
+    kid: "李璟把秋風、荷葉和雨聲寫進詞裡，再親手抄給歌者王感化。詞可以讀，也可以照著曲調唱。"
+    detail: "馬令《南唐書》記李璟手書兩闋〈浣溪沙〉贈王感化，後世也題為〈攤破浣溪沙〉。取保大中期約 950 年的金陵宮廷活動，作年及贈送日期未明。"
+    sources: [馬令南唐書·卷25·王感化傳, 南唐二主詞·中主詞]
+    status: draft
+
+  - id: cn.950-dong-yuan-landscape
+    type: work
+    topics: [thought-arts]
+    title: "董源用墨畫出江南的水岸和山坡"
+    start: "~950"
+    place: cn.jinling-wudai
+    importance: 1
+    people: [董源, 巨然]
+    evidence: [record]
+    kid: "董源筆下的江南，有低低的山坡、寬寬的水面，還有小船。後來，畫家巨然也學了他畫山水的方法。"
+    detail: "畫史記董源在南唐任北苑副使、巨然承其畫法。以李璟保大年間中段、金陵宮廷任職為代表。《瀟湘圖》為傳稱作品，作年、原作歸屬與執筆地未定。"
+    sources: [圖畫見聞志·卷2·董源及巨然, 宣和畫譜·卷11·董源及巨然, 故宮博物院·董源瀟湘圖卷]
+    status: draft
+
+  - id: cn.950-mogao-wutai-mural
+    type: work
+    topics: [thought-arts]
+    title: "敦煌畫工把五臺山畫滿一面牆"
+    start: "~950"
+    place: cn.mogao-caves
+    importance: 2
+    people: [曹元忠, 曹元忠夫人, 敦煌畫工]
+    evidence: [archaeology, inscription]
+    kid: "崖洞裡有一張比教室黑板還大的畫。你可以沿著畫裡的路找寺院、旅人、店鋪和正在推磨的人。"
+    detail: "莫高窟第 61 窟為曹元忠夫婦在十世紀中期營建，西壁《五臺山圖》有地名與建築榜題，也有宗教想像。以約 950 年代表畫窟時段，繪製年月有不同推定。"
+    sources: [莫高窟第61窟·五臺山圖及榜題, 敦煌研究院·數字敦煌·莫高窟第61窟]
+    status: draft
+
+  - id: cn.952-zutang-ji
+    type: work
+    topics: [thought-arts]
+    title: "泉州僧人編成《祖堂集》"
+    start: "~952"
+    place: cn.quanzhou-tang
+    importance: 2
+    people: [靜, 筠, 省僜]
+    evidence: [inscription, record]
+    kid: "兩位僧人把禪師的故事和師徒問答編成書。遠在朝鮮半島留下的刻本，讓今天的人還能讀到它。"
+    detail: "書序和內文可把早期編纂繫於南唐保大十年壬子。編纂在泉州招慶寺，寺址以泉州城內代表點標示。現傳高麗刻本保存了後來擴充的內容。"
+    sources: [祖堂集·序及卷1、卷2, 海東新開印版記, 衣川賢次·泉州千佛新著諸祖師頌與祖堂集]
+    status: draft
+
+  - id: cn.953-shu-school-print
+    type: invention
+    topics: [tech]
+    title: "後蜀也請人雕版印經書給學生讀"
+    start: "953-05"
+    place: cn.chengdu
+    importance: 2
+    people: [毋昭裔, 孟昶, 成都刻書工匠]
+    evidence: [record]
+    kid: "成都重建學校後，毋昭裔提議印《九經》。有了同一套刻版，學生可以讀到文字相同的書。"
+    detail: "《資治通鑑》在後周廣順三年五月條追述毋昭裔出資營學館並請刻印《九經》，孟昶准許。取史書編年的五月作記錄節點，刻印的詳細工期不明。此為後蜀的成都刻書。"
+    sources: [資治通鑑·卷291, 宋史·卷479·西蜀世家]
+    status: draft
+
+  - id: cn.955-zhou-monasteries
+    type: belief
+    topics: [thought-arts]
+    title: "後周下令裁撤許多佛寺"
+    start: "955-05"
+    place: cn.yanchang-fank
+    importance: 2
+    people: [柴榮, 後周僧尼]
+    evidence: [record]
+    kid: "後周改了管理寺院的規矩。許多沒有朝廷核准匾額的寺院被關閉，想出家的人也要符合新的條件。"
+    detail: "後周顯德二年五月公布寺院與僧尼管理法令，保留有敕額的寺院，禁私度。執行範圍是後周所轄地區。"
+    sources: [舊五代史·卷115·周世宗紀, 資治通鑑·卷292]
+    status: draft
+
+  - id: cn.956-wuyue-printed-dharani
+    type: invention
+    topics: [tech]
+    title: "吳越王錢俶印佛經供人奉藏"
+    start: "~956"
+    place: cn.qiantang-sui
+    importance: 2
+    people: [錢俶, 吳越刻印工匠]
+    evidence: [inscription]
+    kid: "吳越的工匠用雕版把小小的佛經印在紙上。人們可以把紙捲起來，放進塔中奉藏。"
+    detail: "湖州出土的《寶篋印陀羅尼經》有顯德三年雕印題記，地圖取吳越王宮廷所在的杭州作發願活動代表點，實際刻印作坊與月份未定。杭州雷峰塔另有所藏的較晚刻本。"
+    sources: [顯德三年刻本·寶篋印陀羅尼經刊記, 國家圖書館·寶藏：國立中央圖書館特藏選錄]
+    status: draft
+
+  - id: cn.957-qintian-calendar
+    type: science
+    topics: [tech]
+    title: "後周從新年開始使用《欽天曆》"
+    start: "957-01-01"
+    place: cn.yanchang-fank
+    importance: 1
+    people: [王朴, 柴榮]
+    evidence: [record]
+    kid: "王朴用天文觀察和計算整理新曆法。從新年開始，後周用它來排月份、推算節氣。"
+    detail: "王朴在顯德三年進《顯德欽天曆》，柴榮命司天監自來年正旦起用。事件取顯德四年正月初一施行。"
+    sources: [舊五代史·卷140·曆志, 新五代史·司天考]
+    status: draft
+
+  - id: cn.957-southern-tang-court-painting
+    type: work
+    topics: [thought-arts]
+    title: "南唐宮廷畫家畫下屏風和棋局"
+    start: "~957"
+    place: cn.jinling-wudai
+    importance: 2
+    people: [周文矩, 李璟]
+    evidence: [record]
+    kid: "畫裡有人下棋，背後還有一扇畫著圖案的屏風。再找找看，屏風的圖裡是不是還藏著一扇屏風？"
+    detail: "《重屏會棋圖》傳為南唐宮廷畫家周文矩作品，故宮藏卷一般視作宋摹本。取原圖繫南唐保大末的研究說法，定位金陵宮廷，另有原本成於北宋初的推測。"
+    sources: [故宮博物院·周文矩重屏會棋圖卷, 余輝·重屏會棋圖背後的政治博弈, 故宮博物院·形式的深意：再讀重屏會棋圖]
+    status: draft
+
+  - id: cn.959-wang-pu-pitch
+    type: invention
+    topics: [thought-arts, tech]
+    title: "王朴用十三根弦校準音高"
+    start: "959-01"
+    place: cn.yanchang-fank
+    importance: 2
+    people: [王朴, 竇儼, 賈峻]
+    evidence: [record]
+    kid: "鐘、磬和管樂要合奏，得先對準音高。王朴做了一件有十三根弦的工具，讓樂工有聲音可以比對。"
+    detail: "《舊五代史》記顯德六年正月王朴進呈律準及十二律定調法。竇儼此前參詳雅樂，太樂令賈峻在太常寺試奏。"
+    sources: [舊五代史·卷145·樂志, 五代會要·樂]
+    status: draft
+
+  - id: cn.959-huqiu-pagoda
+    type: building
+    topics: [tech]
+    title: "蘇州虎丘開建雲巖寺磚塔"
+    start: "~959"
+    place: cn.yunyan-pagoda-suzhou
+    importance: 2
+    people: [吳越雲巖寺造塔工匠]
+    evidence: [record, archaeology]
+    kid: "工匠用磚砌塔，還把外牆做得像木屋一樣有柱子和屋簷。蘇州人今天也叫它虎丘塔。"
+    detail: "現塔一般繫後周顯德六年開建，當地屬吳越。原建月未定，後續完工的紀年已入北宋，本卡記五代時間軸內的開工節點。"
+    sources: [蘇州市園林和綠化管理局·虎丘山風景名勝區, 蘇州雲巖寺塔維修加固工程報告, 蘇州城建大事記]
+    status: draft

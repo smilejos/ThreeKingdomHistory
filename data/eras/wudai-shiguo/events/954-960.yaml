@@ -218,15 +218,19 @@ events:
     status: draft
 
   - id: cn.958-goryeo-exams
-    type: story
+    type: politics
+    topics: [power, thought-arts]
     title: "高麗開始用科舉選人"
-    start: "~958-01"
+    start: "958-05"
     place: cn.gaeseong-wudai
     importance: 2
+    people: [王昭, 雙冀]
+    evidence: [record]
     sides:
       - {polity: cn.goryeo, leaders: ["王昭", "雙冀"]}
     kid: "高麗採用雙冀的建議，辦考試選官。會寫文章、懂經書的人多了一條入仕的路。"
-    sources: ["高麗史·光宗世家", "高麗史·選舉志"]
+    detail: "《高麗史》載光宗九年五月初行科舉，雙冀主持，進士、明經、卜業各有錄取。"
+    sources: ["高麗史·光宗世家", "高麗史·卷73·選舉志"]
     status: draft
 
   - id: cn.958-yangzhou
@@ -263,13 +267,17 @@ events:
   - id: cn.959-canals
     type: politics
     title: "後周整修汴水等運糧水道"
+    topics: [power, tech]
     start: "959-02"
     place: cn.yanchang-fank
     importance: 2
+    people: [柴榮, 王朴, 疏渠工人]
+    evidence: [record]
     sides:
-      - {polity: cn.hou-zhou, leaders: ["柴榮", "王樸"]}
+      - {polity: cn.hou-zhou, leaders: ["柴榮", "王朴"]}
     kid: "後周疏通好幾條河渠。船可以把糧食從不同地方運到開封。"
-    sources: ["資治通鑑·卷294"]
+    detail: "顯德六年二月，朝廷命王朴查勘汴口河堤，設斗門調節水流，並分頭疏浚汴水、蔡河及五丈渠，接通數條漕運路線。"
+    sources: ["資治通鑑·卷294", "舊五代史·卷119·周世宗紀"]
     status: draft
 
   - id: cn.959-northern-expedition

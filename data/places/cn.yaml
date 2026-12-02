@@ -1578,3 +1578,12 @@ places:
   - {id: cn.foguang-temple, name: 佛光寺, kind: site, coord: [113.39, 38.87], tier: 3, modern: "山西五臺縣豆村鎮", conf: high, status: draft}
   - {id: cn.famen-temple, name: 法門寺, kind: site, coord: [107.9, 34.44], tier: 3, modern: "陝西寶雞扶風縣法門鎮", conf: high, status: draft}
   - {id: cn.shanglinhu-kiln, name: 上林湖越窯遺址, kind: site, coord: [121.31, 30.1], tier: 3, modern: "浙江慈溪市上林湖一帶", conf: high, status: draft}
+
+  # 五代十國的文化事件地點（tier 3，只在引用時載入）
+  - {id: cn.qian-seawall-hangzhou, name: 錢氏捍海塘遺址, kind: site, coord: [120.18, 30.22], tier: 3, modern: "浙江杭州上城區南星橋、江城路一帶的吳越海塘遺址", conf: medium, status: draft}
+  - {id: cn.wang-jian-yongling-chengdu, name: 前蜀永陵, kind: site, coord: [104.045, 30.676], tier: 3, modern: "四川成都市金牛區永陵路成都永陵博物館", conf: high, status: draft}
+  - {id: cn.honggu-south-taihang, name: 南太行洪谷一帶, kind: mountain, coord: [112.50, 35.23], tier: 3, modern: "河南濟源以北南太行山區的代表點，洪谷確址未定", conf: low, status: draft}
+  - {id: cn.yaozhou-kiln-huangbao, name: 黃堡耀州窯遺址, kind: site, coord: [109.01, 34.99], tier: 3, modern: "陝西銅川市王益區黃堡鎮南的古窯址", conf: medium, status: draft}
+  - {id: cn.wuta-fuzhou, name: 福州烏塔, aliases: [崇妙保聖堅牢塔], kind: site, coord: [119.30, 26.08], tier: 3, modern: "福建福州市鼓樓區烏石山東麓", conf: high, status: draft}
+  - {id: cn.qingliang-temple-nanjing, name: 清涼道場, aliases: [清涼院], kind: site, coord: [118.76, 32.05], tier: 3, modern: "江蘇南京市鼓樓區清涼山今清涼寺一帶", conf: medium, status: draft}
+  - {id: cn.yunyan-pagoda-suzhou, name: 雲巖寺塔, aliases: [虎丘塔], kind: site, coord: [120.58, 31.34], tier: 3, modern: "江蘇蘇州市姑蘇區虎丘山頂", conf: high, status: draft}
