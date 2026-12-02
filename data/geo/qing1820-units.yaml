@@ -1,0 +1,432 @@
+# 譚其驤《中國歷史地圖集》第八冊，嘉慶二十五年（1820）全圖與分幅。
+# 對照《嘉慶重修一統志》各省條目、《清史稿》地理志。
+# 共 348 格，含內地 280 格、邊疆及歷時附格 68 格。治所與屬縣為選樣。
+unit_set: qing1820
+map:
+  projection: {parallels: [24, 46], center: 105}
+  units_bbox: [71, 14, 145, 55.5]
+  units_lat: 34.5
+  base_bbox: [67, 9, 150, 59]
+  relief_bbox: [67, 9, 150, 59]
+  view: [96.8, 18.6, 128.3, 43.9]
+  label_groups:
+    京畿: [直隸]
+    山東: [山東]
+    山西: [山西]
+    中原: [河南]
+    陝西: [陝西]
+    隴右: [甘肅]
+    江淮: [江蘇, 安徽]
+    兩浙: [浙江]
+    湖廣: [湖北, 湖南]
+    四川: [四川]
+    東南丘陵: [江西, 福建]
+    嶺南: [廣東, 廣西]
+    雲貴: [雲南, 貴州]
+    東北: [關外]
+    漠南: [漠南]
+    漠北: [漠北]
+    天山南北: [天山南北]
+    青藏: [青藏]
+    臺灣: [臺灣]
+    "": [周邊]
+zhou_bbox:
+  直隸: [113.0, 35.0, 120.5, 42.6]
+  山東: [114.5, 34.0, 123.0, 39.0]
+  山西: [109.8, 34.4, 114.7, 41.8]
+  河南: [109.5, 31.1, 117.0, 37.0]
+  陝西: [105.0, 31.5, 112.0, 40.5]
+  甘肅: [93.0, 32.0, 109.0, 42.0]
+  江蘇: [116.0, 30.5, 122.5, 35.7]
+  安徽: [115.0, 29.0, 119.8, 35.0]
+  浙江: [117.5, 26.5, 123.0, 31.8]
+  江西: [113.5, 24.5, 118.8, 30.5]
+  湖北: [108.0, 28.5, 117.0, 33.8]
+  湖南: [108.0, 24.0, 115.0, 31.0]
+  四川: [97.5, 25.5, 110.0, 34.0]
+  福建: [115.5, 22.5, 121.0, 28.5]
+  廣東: [108.5, 18.0, 118.0, 26.0]
+  廣西: [104.0, 21.0, 112.7, 27.0]
+  雲南: [97.0, 21.0, 106.0, 29.0]
+  貴州: [103.0, 24.0, 110.3, 30.0]
+  關外: [68, 14, 144, 56]
+  漠南: [68, 14, 144, 56]
+  漠北: [68, 14, 144, 56]
+  天山南北: [68, 14, 144, 56]
+  青藏: [68, 14, 144, 56]
+  臺灣: [68, 14, 144, 56]
+  周邊: [68, 14, 144, 56]
+units:
+  # 直隸
+  - {id: qing1820.shuntian, name: 順天府, zhou: 直隸, seat: 宛平, anchors: ["薊州", "涿州"]}
+  - {id: qing1820.baoding, name: 保定府, zhou: 直隸, seat: 清苑, anchors: ["滿城", "唐縣", "安州", "定興"]}
+  - {id: qing1820.yongping, name: 永平府, zhou: 直隸, seat: 盧龍, anchors: ["遷安", "撫寧", "昌黎", "樂亭"]}
+  - {id: qing1820.xuanhua, name: 宣化府, zhou: 直隸, seat: 宣化, anchors: ["萬全", "蔚州", "懷來", "赤城"]}
+  - {id: qing1820.chengde, name: 承德府, zhou: 直隸, seat: 承德, anchors: ["灤平", "豐寧"]}
+  - {id: qing1820.tianjin, name: 天津府, zhou: 直隸, seat: 天津, anchors: ["靜海", "青縣", "滄州", "南皮"]}
+  - {id: qing1820.hejian, name: 河間府, zhou: 直隸, seat: 河間, anchors: ["獻縣", "任丘", "肅寧"]}
+  - {id: qing1820.zhengding, name: 正定府, zhou: 直隸, seat: 正定, anchors: ["獲鹿", "平山", "晉州"]}
+  - {id: qing1820.shunde, name: 順德府, zhou: 直隸, seat: 邢臺, anchors: ["沙河", "任縣"]}
+  - {id: qing1820.guangping, name: 廣平府, zhou: 直隸, seat: 永年, anchors: ["邯鄲", "雞澤", "肥鄉"]}
+  - {id: qing1820.daming, name: 大名府, zhou: 直隸, seat: 元城, anchors: ["清豐", "南樂", "開州"]}
+  - {id: qing1820.yizhou, name: 易直隸州, zhou: 直隸, seat: 易州, anchors: ["淶水", "廣昌"]}
+  - {id: qing1820.jizhou, name: 冀直隸州, zhou: 直隸, seat: 冀州, anchors: ["衡水", "南宮"]}
+  - {id: qing1820.zhaozhou, name: 趙直隸州, zhou: 直隸, seat: 趙州, anchors: ["柏鄉", "隆平"]}
+  - {id: qing1820.shenzhou, name: 深直隸州, zhou: 直隸, seat: 深州, anchors: ["武強", "饒陽", "安平"]}
+  - {id: qing1820.dingzhou, name: 定直隸州, zhou: 直隸, seat: 定州, anchors: ["曲陽", "深澤"]}
+  - {id: qing1820.zunhua, name: 遵化直隸州, zhou: 直隸, seat: 遵化, anchors: ["玉田", "豐潤"]}
+  - {id: qing1820.zhangjiakou, name: 張家口直隸廳, zhou: 直隸, seat: 張家口}
+  - {id: qing1820.duolun, name: 多倫諾爾直隸廳, zhou: 直隸, seat: 多倫諾爾}
+  - {id: qing1820.dushikou, name: 獨石口直隸廳, zhou: 直隸, seat: 獨石口}
+  # 山東
+  - {id: qing1820.jinan, name: 濟南府, zhou: 山東, seat: 曆城, anchors: ["章丘", "鄒平", "長清", "德州"]}
+  - {id: qing1820.wuding, name: 武定府, zhou: 山東, seat: 惠民, anchors: ["陽信", "海豐"]}
+  - {id: qing1820.dongchang, name: 東昌府, zhou: 山東, seat: 聊城, anchors: ["堂邑", "冠縣", "莘縣", "博平"]}
+  - {id: qing1820.taian, name: 泰安府, zhou: 山東, seat: 泰安, anchors: ["新泰", "肥城"]}
+  - {id: qing1820.yanzhou, name: 兗州府, zhou: 山東, seat: 滋陽|嵫陽, anchors: ["曲阜", "鄒縣", "滕縣"]}
+  - {id: qing1820.caozhou, name: 曹州府, zhou: 山東, seat: 菏澤, anchors: ["定陶", "曹縣", "單縣", "鄆城"]}
+  - {id: qing1820.qingzhou, name: 青州府, zhou: 山東, seat: 益都, anchors: ["臨淄", "臨朐", "壽光", "博山"]}
+  - {id: qing1820.dengzhou, name: 登州府, zhou: 山東, seat: 蓬萊, anchors: ["黃縣", "福山", "寧海州", "文登", "榮成"]}
+  - {id: qing1820.laizhou, name: 萊州府, zhou: 山東, seat: 掖縣, anchors: ["平度州", "即墨", "濰縣"]}
+  - {id: qing1820.yizhou-sd, name: 沂州府, zhou: 山東, seat: 蘭山, anchors: ["費縣", "蒙陰", "沂水"]}
+  - {id: qing1820.jining, name: 濟寧直隸州, zhou: 山東, seat: 濟寧州, anchors: ["金鄉", "嘉祥", "汶上"]}
+  - {id: qing1820.linqing, name: 臨清直隸州, zhou: 山東, seat: 臨清州, anchors: ["武城", "夏津", "丘縣"]}
+  # 山西
+  - {id: qing1820.taiyuan, name: 太原府, zhou: 山西, seat: 陽曲, anchors: ["交城", "徐溝", "榆次", "太谷", "祁縣"]}
+  - {id: qing1820.pingyang, name: 平陽府, zhou: 山西, seat: 臨汾, anchors: ["洪洞", "浮山", "襄陵"]}
+  - {id: qing1820.puzhou, name: 蒲州府, zhou: 山西, seat: 永濟, anchors: ["臨晉", "猗氏", "榮河"]}
+  - {id: qing1820.luzhou-sx, name: 潞安府, zhou: 山西, seat: 長治, anchors: ["長子", "壺關", "黎城"]}
+  - {id: qing1820.zezhou, name: 澤州府, zhou: 山西, seat: 鳳臺, anchors: ["陽城", "高平", "陵川", "沁水"]}
+  - {id: qing1820.fenzhou, name: 汾州府, zhou: 山西, seat: 汾陽, anchors: ["平遙", "介休", "孝義", "石樓"]}
+  - {id: qing1820.datong, name: 大同府, zhou: 山西, seat: 大同, anchors: ["懷仁", "渾源州", "廣靈"]}
+  - {id: qing1820.shuoping, name: 朔平府, zhou: 山西, seat: 右玉, anchors: ["朔州", "馬邑"]}
+  - {id: qing1820.ningwu, name: 寧武府, zhou: 山西, seat: 寧武, anchors: ["神池", "五寨", "偏關"]}
+  - {id: qing1820.xinzhou-sx, name: 忻直隸州, zhou: 山西, seat: 忻州, anchors: ["定襄", "靜樂"]}
+  - {id: qing1820.daizhou, name: 代直隸州, zhou: 山西, seat: 代州古城, anchors: ["五臺", "繁峙", "崞縣"]}
+  - {id: qing1820.baode, name: 保德直隸州, zhou: 山西, seat: 保德州, anchors: ["河曲"]}
+  - {id: qing1820.pingding, name: 平定直隸州, zhou: 山西, seat: 平定州, anchors: ["樂平"]}
+  - {id: qing1820.liaozhou, name: 遼直隸州, zhou: 山西, seat: 遼州, anchors: ["榆社", "和順"]}
+  - {id: qing1820.qinzhou, name: 沁直隸州, zhou: 山西, seat: 沁州, anchors: ["沁源", "武鄉"]}
+  - {id: qing1820.xizhou-sx, name: 隰直隸州, zhou: 山西, seat: 隰州, anchors: ["永和"]}
+  - {id: qing1820.jiezhou, name: 解直隸州, zhou: 山西, seat: 解州, anchors: ["安邑", "夏縣", "平陸"]}
+  - {id: qing1820.jiangzhou, name: 絳直隸州, zhou: 山西, seat: 絳州, anchors: ["聞喜", "稷山", "垣曲"]}
+  - {id: qing1820.guihua, name: 歸化城直隸廳, zhou: 山西, seat: 歸化城}
+  - {id: qing1820.salaqi, name: 薩拉齊直隸廳, zhou: 山西, seat: 薩拉齊}
+  - {id: qing1820.tuoketuo, name: 托克托直隸廳, zhou: 山西, seat: 托克托}
+  - {id: qing1820.helingeer, name: 和林格爾直隸廳, zhou: 山西, seat: 和林格爾}
+  - {id: qing1820.qingshuihe, name: 清水河直隸廳, zhou: 山西, seat: 清水河}
+  - {id: qing1820.xinghe, name: 興和直隸廳, zhou: 山西, seat: 興和}
+  - {id: qing1820.huozhou, name: 霍直隸州, zhou: 山西, seat: 霍州, anchors: ["趙城", "靈石"]}
+  # 河南
+  - {id: qing1820.kaifeng, name: 開封府, zhou: 河南, seat: 祥符, anchors: ["陳留", "通許"]}
+  - {id: qing1820.henan, name: 河南府, zhou: 河南, seat: 洛陽, anchors: ["偃師", "鞏縣", "新安", "宜陽"]}
+  - {id: qing1820.guide, name: 歸德府, zhou: 河南, seat: 商丘, anchors: ["虞城", "寧陵", "睢州"]}
+  - {id: qing1820.zhangde, name: 彰德府, zhou: 河南, seat: 安陽, anchors: ["林縣", "湯陰", "磁州"]}
+  - {id: qing1820.weihui, name: 衛輝府, zhou: 河南, seat: 汲縣, anchors: ["輝縣", "滑縣"]}
+  - {id: qing1820.huaiqing, name: 懷慶府, zhou: 河南, seat: 河內, anchors: ["溫縣", "修武"]}
+  - {id: qing1820.xuzhou-hen, name: 許州直隸州, zhou: 河南, seat: 許州, anchors: ["長葛", "襄城", "臨潁"]}
+  - {id: qing1820.nanyang, name: 南陽府, zhou: 河南, seat: 南陽, anchors: ["內鄉", "淅川", "新野"]}
+  - {id: qing1820.runing, name: 汝寧府, zhou: 河南, seat: 汝陽, anchors: ["正陽", "上蔡", "確山", "新蔡"]}
+  - {id: qing1820.chenzhou, name: 陳州府, zhou: 河南, seat: 淮寧, anchors: ["項城", "沈丘", "西華", "扶溝"]}
+  - {id: qing1820.guangzhou-hen, name: 光直隸州, zhou: 河南, seat: 光州, anchors: ["光山", "固始", "商城"]}
+  - {id: qing1820.ruzhou, name: 汝直隸州, zhou: 河南, seat: 汝州, anchors: ["郟縣", "寶豐", "魯山"]}
+  - {id: qing1820.shanzhou, name: 陝直隸州, zhou: 河南, seat: 陝州, anchors: ["靈寶", "閿鄉", "盧氏"]}
+  # 陝西
+  - {id: qing1820.xian, name: 西安府, zhou: 陝西, seat: 長安, anchors: ["渭南", "藍田", "臨潼", "鄠縣", "咸陽"]}
+  - {id: qing1820.tongzhou, name: 同州府, zhou: 陝西, seat: 大荔, anchors: ["朝邑", "華州", "蒲城", "韓城", "澄城"]}
+  - {id: qing1820.fengxiang, name: 鳳翔府, zhou: 陝西, seat: 鳳翔, anchors: ["岐山", "寶雞"]}
+  - {id: qing1820.hanzhong, name: 漢中府, zhou: 陝西, seat: 南鄭, anchors: ["城固", "洋縣", "寧羌州"]}
+  - {id: qing1820.xingan-sx, name: 興安府, zhou: 陝西, seat: 安康, anchors: ["漢陰", "石泉", "平利", "紫陽"]}
+  - {id: qing1820.yanan, name: 延安府, zhou: 陝西, seat: 膚施, anchors: ["安塞", "靖邊", "安定", "保安"]}
+  - {id: qing1820.yulin-sx, name: 榆林府, zhou: 陝西, seat: 榆林縣, anchors: ["神木", "定邊"]}
+  - {id: qing1820.qianzhou, name: 乾直隸州, zhou: 陝西, seat: 乾州, anchors: ["武功", "永壽"]}
+  - {id: qing1820.binzhou, name: 邠直隸州, zhou: 陝西, seat: 邠州, anchors: ["長武", "淳化", "三水"]}
+  - {id: qing1820.shangzhou, name: 商直隸州, zhou: 陝西, seat: 商州, anchors: ["山陽", "商南", "鎮安"]}
+  - {id: qing1820.fuzhou-xi, name: 鄜直隸州, zhou: 陝西, seat: 鄜州, anchors: ["洛川", "中部", "宜君"]}
+  - {id: qing1820.liuba, name: 留壩直隸廳, zhou: 陝西, seat: 留壩}
+  - {id: qing1820.dingyuan-sx, name: 定遠直隸廳, zhou: 陝西, seat: 定遠廳}
+  - {id: qing1820.ningshan, name: 寧陝直隸廳, zhou: 陝西, seat: 寧陝}
+  - {id: qing1820.xunyang, name: 孝義直隸廳, zhou: 陝西, seat: 孝義廳}
+  - {id: qing1820.suide, name: 綏德直隸州, zhou: 陝西, seat: 綏德州, anchors: ["米脂", "清澗", "吳堡"]}
+  # 甘肅
+  - {id: qing1820.lanzhou, name: 蘭州府, zhou: 甘肅, seat: 皋蘭, anchors: ["狄道州", "金縣", "渭源"]}
+  - {id: qing1820.gongchang, name: 鞏昌府, zhou: 甘肅, seat: 隴西, anchors: ["安定", "通渭", "寧遠", "漳縣"]}
+  - {id: qing1820.pingliang, name: 平涼府, zhou: 甘肅, seat: 平涼, anchors: ["華亭", "固原州"]}
+  - {id: qing1820.qingyang, name: 慶陽府, zhou: 甘肅, seat: 安化|安化縣}
+  - {id: qing1820.ningxia, name: 寧夏府, zhou: 甘肅, seat: 寧夏, anchors: ["靈州", "平羅", "中衛"]}
+  - {id: qing1820.liangzhou, name: 涼州府, zhou: 甘肅, seat: 武威, anchors: ["永昌"]}
+  - {id: qing1820.ganzhou-gan, name: 甘州府, zhou: 甘肅, seat: 張掖, anchors: ["山丹"]}
+  - {id: qing1820.xining, name: 西寧府, zhou: 甘肅, seat: 西寧, anchors: ["碾伯", "大通", "巴燕戎格"]}
+  - {id: qing1820.jingzhou-gan, name: 涇直隸州, zhou: 甘肅, seat: 涇州}
+  - {id: qing1820.qinzhou-gan, name: 秦直隸州, zhou: 甘肅, seat: 秦州}
+  - {id: qing1820.jiezhou-gan, name: 階直隸州, zhou: 甘肅, seat: 階州}
+  - {id: qing1820.suzhou-gan, name: 肅直隸州, zhou: 甘肅, seat: 肅州}
+  - {id: qing1820.anzhou-gan, name: 安西直隸州, zhou: 甘肅, seat: 安西州, anchors: ["玉門", "燉煌"]}
+  # 江蘇
+  - {id: qing1820.jiangning, name: 江寧府, zhou: 江蘇, seat: 上元, anchors: ["江寧", "句容", "江浦", "溧水", "六合"]}
+  - {id: qing1820.suzhou, name: 蘇州府, zhou: 江蘇, seat: 吳縣, anchors: ["元和", "吳江", "昆山", "常熟", "太湖廳"]}
+  - {id: qing1820.songjiang, name: 松江府, zhou: 江蘇, seat: 華亭, anchors: ["婁縣", "上海", "青浦", "奉賢", "金山"]}
+  - {id: qing1820.changzhou, name: 常州府, zhou: 江蘇, seat: 武進, anchors: ["無錫", "江陰", "宜興", "陽湖"]}
+  - {id: qing1820.zhenjiang, name: 鎮江府, zhou: 江蘇, seat: 丹徒, anchors: ["丹陽", "溧陽"]}
+  - {id: qing1820.yangzhou, name: 揚州府, zhou: 江蘇, seat: 江都, anchors: ["高郵州", "泰州", "興化", "東臺"]}
+  - {id: qing1820.huaian, name: 淮安府, zhou: 江蘇, seat: 山陽, anchors: ["清河", "阜寧", "鹽城", "安東", "桃源"]}
+  - {id: qing1820.xuzhou, name: 徐州府, zhou: 江蘇, seat: 銅山, anchors: ["蕭縣", "豐縣", "沛縣", "睢寧", "宿遷", "邳州"]}
+  - {id: qing1820.taicang, name: 太倉直隸州, zhou: 江蘇, seat: 太倉州, anchors: ["鎮洋", "嘉定", "寶山", "崇明"]}
+  - {id: qing1820.tongzhou-js, name: 通直隸州, zhou: 江蘇, seat: 通州, anchors: ["如皋", "泰興"]}
+  - {id: qing1820.haizhou, name: 海直隸州, zhou: 江蘇, seat: 海州, anchors: ["沭陽", "贛榆"]}
+  - {id: qing1820.haimen, name: 海門直隸廳, zhou: 江蘇, seat: 海門廳城}
+  # 安徽
+  - {id: qing1820.anqing, name: 安慶府, zhou: 安徽, seat: 懷寧, anchors: ["桐城", "潛山", "太湖", "宿松", "望江"]}
+  - {id: qing1820.luzhou, name: 廬州府, zhou: 安徽, seat: 合肥, anchors: ["舒城", "廬江", "巢縣", "無為州"]}
+  - {id: qing1820.fengyang, name: 鳳陽府, zhou: 安徽, seat: 鳳陽, anchors: ["臨淮", "定遠", "懷遠", "宿州"]}
+  - {id: qing1820.yingzhou, name: 潁州府, zhou: 安徽, seat: 阜陽, anchors: ["潁上", "太和", "亳州", "蒙城"]}
+  - {id: qing1820.sizhou-ah, name: 泗直隸州, zhou: 安徽, seat: 泗州, anchors: ["盱眙", "天長", "五河"]}
+  - {id: qing1820.chuzhou, name: 滁直隸州, zhou: 安徽, seat: 滁州, anchors: ["全椒", "來安"]}
+  - {id: qing1820.hezhou, name: 和直隸州, zhou: 安徽, seat: 和州, anchors: ["含山"]}
+  - {id: qing1820.liuan, name: 六安直隸州, zhou: 安徽, seat: 六安州, anchors: ["霍山", "英山"]}
+  - {id: qing1820.guangde, name: 廣德直隸州, zhou: 安徽, seat: 廣德州, anchors: ["建平"]}
+  - {id: qing1820.taiping-ah, name: 太平府, zhou: 安徽, seat: 當塗, anchors: ["蕪湖", "繁昌"]}
+  - {id: qing1820.ningguo, name: 寧國府, zhou: 安徽, seat: 宣城, anchors: ["南陵", "涇縣", "寧國", "旌德"]}
+  - {id: qing1820.chizhou, name: 池州府, zhou: 安徽, seat: 貴池, anchors: ["青陽", "銅陵", "石埭", "東流", "建德"]}
+  - {id: qing1820.huizhou-ah, name: 徽州府, zhou: 安徽, seat: 歙縣, anchors: ["黟縣", "祁門", "婺源"]}
+  # 浙江
+  - {id: qing1820.hangzhou, name: 杭州府, zhou: 浙江, seat: 錢塘, anchors: ["仁和", "富陽", "臨安", "海寧州", "餘杭"]}
+  - {id: qing1820.jiaxing, name: 嘉興府, zhou: 浙江, seat: 嘉興, anchors: ["秀水", "嘉善", "平湖", "桐鄉", "海鹽"]}
+  - {id: qing1820.huzhou, name: 湖州府, zhou: 浙江, seat: 烏程, anchors: ["歸安", "德清", "武康", "長興", "安吉"]}
+  - {id: qing1820.ningbo, name: 寧波府, zhou: 浙江, seat: 鄞縣, anchors: ["慈谿", "奉化", "鎮海", "象山"]}
+  - {id: qing1820.shaoxing, name: 紹興府, zhou: 浙江, seat: 山陰, anchors: ["會稽", "諸暨", "餘姚", "上虞", "嵊縣"]}
+  - {id: qing1820.taizhou-zj, name: 台州府, zhou: 浙江, seat: 臨海, anchors: ["黃巖", "天台", "仙居", "寧海"]}
+  - {id: qing1820.wenzhou, name: 溫州府, zhou: 浙江, seat: 永嘉, anchors: ["瑞安", "平陽", "樂清", "泰順"]}
+  - {id: qing1820.chuzhou-zj, name: 處州府, zhou: 浙江, seat: 麗水, anchors: ["青田", "縉雲", "遂昌", "松陽", "龍泉"]}
+  - {id: qing1820.quzhou, name: 衢州府, zhou: 浙江, seat: 西安, anchors: ["常山", "開化", "江山", "龍游"]}
+  - {id: qing1820.jinhua, name: 金華府, zhou: 浙江, seat: 金華, anchors: ["義烏", "東陽", "永康", "浦江", "武義"]}
+  - {id: qing1820.yanzhou-zj, name: 嚴州府, zhou: 浙江, seat: 建德, anchors: ["淳安", "遂安", "分水"]}
+  - {id: qing1820.zhoushan-hold, name: 定海縣（舟山附格）, zhou: 浙江, seat: 定海}
+  # 江西
+  - {id: qing1820.nanchang, name: 南昌府, zhou: 江西, seat: 南昌, anchors: ["新建", "豐城", "進賢", "奉新", "寧州"]}
+  - {id: qing1820.ruizhou, name: 瑞州府, zhou: 江西, seat: 高安, anchors: ["上高", "新昌"]}
+  - {id: qing1820.linjiang, name: 臨江府, zhou: 江西, seat: 清江, anchors: ["新淦", "新喻", "峽江"]}
+  - {id: qing1820.jian, name: 吉安府, zhou: 江西, seat: 廬陵, anchors: ["吉水", "萬安", "永新", "安福"]}
+  - {id: qing1820.ganzhou, name: 贛州府, zhou: 江西, seat: 贛縣, anchors: ["雩都", "興國", "信豐", "龍南"]}
+  - {id: qing1820.nanan, name: 南安府, zhou: 江西, seat: 大庾, anchors: ["上猶", "崇義", "南康"]}
+  - {id: qing1820.ningdu, name: 寧都直隸州, zhou: 江西, seat: 寧都州, anchors: ["瑞金", "石城"]}
+  - {id: qing1820.yuanzhou-jx, name: 袁州府, zhou: 江西, seat: 宜春, anchors: ["分宜", "萍鄉", "萬載"]}
+  - {id: qing1820.fuzhou-jx, name: 撫州府, zhou: 江西, seat: 臨川, anchors: ["崇仁", "宜黃", "樂安", "金谿", "東鄉"]}
+  - {id: qing1820.jianchang-jx, name: 建昌府, zhou: 江西, seat: 南城, anchors: ["南豐", "廣昌", "新城", "瀘溪"]}
+  - {id: qing1820.raozhou, name: 饒州府, zhou: 江西, seat: 鄱陽, anchors: ["萬年", "樂平", "浮梁", "德興"]}
+  - {id: qing1820.guangxin, name: 廣信府, zhou: 江西, seat: 上饒, anchors: ["玉山", "弋陽", "鉛山", "廣豐", "貴溪"]}
+  - {id: qing1820.jiujiang, name: 九江府, zhou: 江西, seat: 德化, anchors: ["德安", "瑞昌", "湖口", "彭澤"]}
+  - {id: qing1820.nankang, name: 南康府, zhou: 江西, seat: 星子, anchors: ["都昌", "建昌"]}
+  # 湖北
+  - {id: qing1820.wuchang, name: 武昌府, zhou: 湖北, seat: 江夏, anchors: ["武昌", "嘉魚", "蒲圻", "咸寧", "通城", "崇陽"]}
+  - {id: qing1820.hanyang, name: 漢陽府, zhou: 湖北, seat: 漢陽, anchors: ["漢川", "孝感", "沔陽州"]}
+  - {id: qing1820.huangzhou, name: 黃州府, zhou: 湖北, seat: 黃岡, anchors: ["黃陂", "黃安", "麻城", "蘄州", "廣濟", "黃梅"]}
+  - {id: qing1820.dean, name: 德安府, zhou: 湖北, seat: 安陸, anchors: ["雲夢", "應城", "隨州", "應山"]}
+  - {id: qing1820.xiangyang, name: 襄陽府, zhou: 湖北, seat: 襄陽, anchors: ["宜城", "棗陽", "南漳", "穀城"]}
+  - {id: qing1820.yunyang, name: 鄖陽府, zhou: 湖北, seat: 鄖縣, anchors: ["鄖西", "竹山", "竹谿", "房縣"]}
+  - {id: qing1820.anjing, name: 安陸府, zhou: 湖北, seat: 鍾祥, anchors: ["京山", "潛江"]}
+  - {id: qing1820.jingzhou, name: 荊州府, zhou: 湖北, seat: 江陵, anchors: ["公安", "石首", "監利", "松滋"]}
+  - {id: qing1820.yichang, name: 宜昌府, zhou: 湖北, seat: 東湖, anchors: ["宜都", "長陽", "歸州", "巴東"]}
+  - {id: qing1820.shinan, name: 施南府, zhou: 湖北, seat: 恩施, anchors: ["宣恩", "咸豐", "利川", "來鳳", "建始"]}
+  - {id: qing1820.jingmen, name: 荊門直隸州, zhou: 湖北, seat: 荊門州, anchors: ["當陽", "遠安"]}
+  # 湖南
+  - {id: qing1820.changsha, name: 長沙府, zhou: 湖南, seat: 善化, anchors: ["長沙", "湘潭", "湘陰", "寧鄉", "醴陵"]}
+  - {id: qing1820.yuezhou, name: 岳州府, zhou: 湖南, seat: 巴陵, anchors: ["臨湘", "華容", "平江"]}
+  - {id: qing1820.changde, name: 常德府, zhou: 湖南, seat: 武陵, anchors: ["桃源", "龍陽", "沅江"]}
+  - {id: qing1820.hengzhou, name: 衡州府, zhou: 湖南, seat: 衡陽, anchors: ["衡山", "耒陽", "常寧", "安仁"]}
+  - {id: qing1820.yongzhou, name: 永州府, zhou: 湖南, seat: 零陵, anchors: ["東安", "祁陽", "道州"]}
+  - {id: qing1820.baoqing, name: 寶慶府, zhou: 湖南, seat: 邵陽, anchors: ["新化", "武岡州", "新寧", "城步"]}
+  - {id: qing1820.chenzhou-hn, name: 辰州府, zhou: 湖南, seat: 沅陵, anchors: ["瀘溪", "辰谿"]}
+  - {id: qing1820.yuanzhou-hn, name: 沅州府, zhou: 湖南, seat: 芷江, anchors: ["黔陽", "麻陽"]}
+  - {id: qing1820.yongshun, name: 永順府, zhou: 湖南, seat: 永順, anchors: ["龍山", "保靖", "桑植"]}
+  - {id: qing1820.lizhou, name: 澧直隸州, zhou: 湖南, seat: 澧州, anchors: ["石門", "慈利", "安鄉"]}
+  - {id: qing1820.chenzhou-gui, name: 郴直隸州, zhou: 湖南, seat: 郴州, anchors: ["永興", "宜章", "興寧", "桂陽"]}
+  - {id: qing1820.guiyang-hn, name: 桂陽直隸州, zhou: 湖南, seat: 桂陽州, anchors: ["臨武", "藍山", "嘉禾"]}
+  - {id: qing1820.jingzhou-hn, name: 靖直隸州, zhou: 湖南, seat: 靖州, anchors: ["會同", "通道", "綏寧"]}
+  - {id: qing1820.fenghuang-hn, name: 鳳凰直隸廳, zhou: 湖南, seat: 鳳凰廳}
+  - {id: qing1820.qianzhou-hn, name: 乾州直隸廳, zhou: 湖南, seat: 乾州廳}
+  - {id: qing1820.yongsui, name: 永綏直隸廳, zhou: 湖南, seat: 永綏廳}
+  - {id: qing1820.huangzhou-hn, name: 晃州直隸廳, zhou: 湖南, seat: 晃州廳}
+  # 四川
+  - {id: qing1820.chengdu, name: 成都府, zhou: 四川, seat: 成都, anchors: ["華陽", "郫縣", "新都", "溫江", "新津", "金堂"]}
+  - {id: qing1820.longan, name: 龍安府, zhou: 四川, seat: 平武, anchors: ["江油", "石泉"]}
+  - {id: qing1820.baoning, name: 保寧府, zhou: 四川, seat: 閬中, anchors: ["蒼溪", "南部", "廣元"]}
+  - {id: qing1820.shunqing, name: 順慶府, zhou: 四川, seat: 南充, anchors: ["西充", "廣安州", "渠縣"]}
+  - {id: qing1820.suining, name: 潼川府, zhou: 四川, seat: 三臺|三台, anchors: ["射洪", "鹽亭", "安岳"]}
+  - {id: qing1820.chongqing, name: 重慶府, zhou: 四川, seat: 巴縣, anchors: ["江津", "永川", "銅梁"]}
+  - {id: qing1820.kuizhou, name: 夔州府, zhou: 四川, seat: 奉節, anchors: ["雲陽", "萬縣", "巫山", "開縣", "大寧"]}
+  - {id: qing1820.jiading, name: 嘉定府, zhou: 四川, seat: 樂山, anchors: ["峨眉", "洪雅", "犍為"]}
+  - {id: qing1820.xuzhou-sc, name: 敘州府, zhou: 四川, seat: 宜賓, anchors: ["慶符", "南溪", "長寧", "江安"]}
+  - {id: qing1820.xuyong, name: 敘永直隸廳, zhou: 四川, seat: 敘永廳}
+  - {id: qing1820.yaan, name: 雅州府, zhou: 四川, seat: 雅安, anchors: ["名山", "天全州", "清溪"]}
+  - {id: qing1820.ningyuan-sc, name: 寧遠府, zhou: 四川, seat: 西昌, anchors: ["冕寧", "越嶲廳", "鹽源", "會理州"]}
+  - {id: qing1820.sichuan-sha, name: 綏定府, zhou: 四川, seat: 達縣, anchors: ["東鄉", "新寧", "太平"]}
+  - {id: qing1820.luzhou-sc, name: 瀘直隸州, zhou: 四川, seat: 瀘州, anchors: ["納谿", "合江"]}
+  - {id: qing1820.meizhou, name: 眉直隸州, zhou: 四川, seat: 眉州, anchors: ["彭山", "丹稜", "青神"]}
+  - {id: qing1820.qionglai, name: 邛直隸州, zhou: 四川, seat: 邛州, anchors: ["大邑", "蒲江"]}
+  - {id: qing1820.mianzhou, name: 綿直隸州, zhou: 四川, seat: 綿州, anchors: ["彰明", "綿竹", "德陽"]}
+  - {id: qing1820.maozhou, name: 茂直隸州, zhou: 四川, seat: 茂州, anchors: ["汶川"]}
+  - {id: qing1820.zhongzhou, name: 忠直隸州, zhou: 四川, seat: 忠州, anchors: ["酆都", "墊江"]}
+  - {id: qing1820.youyang, name: 酉陽直隸州, zhou: 四川, seat: 酉陽州, anchors: ["秀山", "黔江", "彭水"]}
+  - {id: qing1820.zizhou, name: 資直隸州, zhou: 四川, seat: 資州, anchors: ["內江", "仁壽", "井研"]}
+  - {id: qing1820.shizhu, name: 石砫直隸廳, zhou: 四川, seat: 石砫廳}
+  - {id: qing1820.songpan, name: 松潘直隸廳, zhou: 四川, seat: 松潘廳}
+  - {id: qing1820.lifan, name: 理番直隸廳, zhou: 四川, seat: 理番廳}
+  - {id: qing1820.maogong, name: 懋功直隸廳, zhou: 四川, seat: 懋功廳}
+  - {id: qing1820.kangding, name: 打箭爐直隸廳, zhou: 四川, seat: 打箭爐}
+  # 福建
+  - {id: qing1820.fuzhou, name: 福州府, zhou: 福建, seat: 閩縣, anchors: ["侯官", "長樂", "福清", "連江", "羅源", "永福"]}
+  - {id: qing1820.funing, name: 福寧府, zhou: 福建, seat: 霞浦, anchors: ["寧德", "福安", "福鼎", "壽寧"]}
+  - {id: qing1820.jianning, name: 建寧府, zhou: 福建, seat: 建安, anchors: ["建陽", "崇安", "浦城"]}
+  - {id: qing1820.yanping, name: 延平府, zhou: 福建, seat: 南平, anchors: ["沙縣", "尤溪", "永安", "將樂"]}
+  - {id: qing1820.shaowu, name: 邵武府, zhou: 福建, seat: 邵武, anchors: ["光澤", "泰寧", "建寧"]}
+  - {id: qing1820.tingzhou, name: 汀州府, zhou: 福建, seat: 長汀, anchors: ["寧化", "武平", "上杭", "永定", "連城"]}
+  - {id: qing1820.quanzhou, name: 泉州府, zhou: 福建, seat: 晉江, anchors: ["南安", "惠安", "同安", "安溪"]}
+  - {id: qing1820.zhangzhou, name: 漳州府, zhou: 福建, seat: 龍溪, anchors: ["海澄", "漳浦", "平和", "詔安", "南靖"]}
+  - {id: qing1820.xinghua, name: 興化府, zhou: 福建, seat: 莆田}
+  - {id: qing1820.yongchun, name: 永春直隸州, zhou: 福建, seat: 永春州, anchors: ["德化", "大田"]}
+  - {id: qing1820.longyan, name: 龍巖直隸州, zhou: 福建, seat: 龍巖州, anchors: ["漳平", "寧洋"]}
+  # 廣東
+  - {id: qing1820.guangzhou, name: 廣州府, zhou: 廣東, seat: 南海, anchors: ["番禺", "順德", "三水", "東莞", "增城", "香山", "新會", "新寧"]}
+  - {id: qing1820.zhaoqing, name: 肇慶府, zhou: 廣東, seat: 高要, anchors: ["四會", "新興", "陽江", "開平", "恩平", "高明"]}
+  - {id: qing1820.chaozhou, name: 潮州府, zhou: 廣東, seat: 海陽, anchors: ["潮陽", "揭陽", "饒平", "普寧", "惠來"]}
+  - {id: qing1820.huizhou, name: 惠州府, zhou: 廣東, seat: 歸善, anchors: ["博羅", "海豐", "河源", "龍川", "和平"]}
+  - {id: qing1820.shaozhou, name: 韶州府, zhou: 廣東, seat: 曲江, anchors: ["樂昌", "仁化", "乳源", "翁源"]}
+  - {id: qing1820.nanxiong, name: 南雄直隸州, zhou: 廣東, seat: 南雄州, anchors: ["始興"]}
+  - {id: qing1820.jiaying, name: 嘉應直隸州, zhou: 廣東, seat: 嘉應州, anchors: ["興寧", "長樂", "平遠", "鎮平"]}
+  - {id: qing1820.luoding, name: 羅定直隸州, zhou: 廣東, seat: 羅定州, anchors: ["東安", "西寧"]}
+  - {id: qing1820.gaozhou, name: 高州府, zhou: 廣東, seat: 茂名, anchors: ["電白", "信宜", "化州", "吳川"]}
+  - {id: qing1820.leizhou, name: 雷州府, zhou: 廣東, seat: 海康, anchors: ["遂谿", "徐聞"]}
+  - {id: qing1820.lianzhou-gui, name: 廉州府, zhou: 廣東, seat: 合浦, anchors: ["靈山", "欽州"]}
+  - {id: qing1820.qiongzhou, name: 瓊州府, zhou: 廣東, seat: 瓊山, anchors: ["澄邁", "臨高", "儋州", "萬州", "崖州"]}
+  - {id: qing1820.lianshan, name: 連山直隸廳, zhou: 廣東, seat: 連山廳}
+  - {id: qing1820.lianzhou-yue, name: 連直隸州, zhou: 廣東, seat: 連州, anchors: ["陽山"]}
+  - {id: qing1820.fotang, name: 佛岡直隸廳, zhou: 廣東, seat: 佛岡廳}
+  # 廣西
+  - {id: qing1820.guilin, name: 桂林府, zhou: 廣西, seat: 臨桂, anchors: ["靈川", "興安", "全州", "永福", "陽朔"]}
+  - {id: qing1820.pingle, name: 平樂府, zhou: 廣西, seat: 平樂, anchors: ["恭城", "富川", "賀縣", "昭平"]}
+  - {id: qing1820.wuzhou, name: 梧州府, zhou: 廣西, seat: 蒼梧, anchors: ["藤縣", "岑谿", "容縣", "懷集"]}
+  - {id: qing1820.yulin-gui, name: 鬱林直隸州, zhou: 廣西, seat: 鬱林州, anchors: ["博白", "北流", "陸川", "興業"]}
+  - {id: qing1820.xunzhou, name: 潯州府, zhou: 廣西, seat: 桂平, anchors: ["平南", "貴縣"]}
+  - {id: qing1820.liuzhou, name: 柳州府, zhou: 廣西, seat: 馬平, anchors: ["柳城", "羅城", "雒容", "融縣"]}
+  - {id: qing1820.qingyuan, name: 慶遠府, zhou: 廣西, seat: 宜山, anchors: ["天河", "思恩", "河池州", "南丹州"]}
+  - {id: qing1820.sien, name: 思恩府, zhou: 廣西, seat: 武緣, anchors: ["賓州", "上林", "遷江"]}
+  - {id: qing1820.nanning, name: 南寧府, zhou: 廣西, seat: 宣化, anchors: ["隆安", "橫州", "永淳"]}
+  - {id: qing1820.taiping-gui, name: 太平府, zhou: 廣西, seat: 崇善, anchors: ["左州", "養利州", "永康州", "寧明州"]}
+  - {id: qing1820.zhenan, name: 鎮安府, zhou: 廣西, seat: 天保, anchors: ["歸順州"]}
+  - {id: qing1820.sicheng, name: 泗城府, zhou: 廣西, seat: 凌雲, anchors: ["西林", "西隆州"]}
+  # 雲南
+  - {id: qing1820.yunnan, name: 雲南府, zhou: 雲南, seat: 昆明, anchors: ["晉寧州", "宜良"]}
+  - {id: qing1820.qujing, name: 曲靖府, zhou: 雲南, seat: 南寧}
+  - {id: qing1820.linan, name: 臨安府, zhou: 雲南, seat: 建水, anchors: ["石屏州", "蒙自", "通海"]}
+  - {id: qing1820.chengjiang, name: 澂江府, zhou: 雲南, seat: 河陽}
+  - {id: qing1820.guangnan, name: 廣南府, zhou: 雲南, seat: 寶寧}
+  - {id: qing1820.kaihua, name: 開化府, zhou: 雲南, seat: 文山}
+  - {id: qing1820.puer, name: 普洱府, zhou: 雲南, seat: 寧洱, anchors: ["思茅"]}
+  - {id: qing1820.dali, name: 大理府, zhou: 雲南, seat: 太和, anchors: ["趙州", "鄧川州", "賓川州", "雲南縣"]}
+  - {id: qing1820.yongchang, name: 永昌府, zhou: 雲南, seat: 保山, anchors: ["永平"]}
+  - {id: qing1820.lijiang, name: 麗江府, zhou: 雲南, seat: 麗江, anchors: ["鶴慶州", "劍川州"]}
+  - {id: qing1820.chuxiong, name: 楚雄府, zhou: 雲南, seat: 楚雄, anchors: ["南安州", "廣通", "定遠"]}
+  - {id: qing1820.shunning, name: 順寧府, zhou: 雲南, seat: 順寧|順寕, anchors: ["雲州"]}
+  - {id: qing1820.zhaotong, name: 昭通府, zhou: 雲南, seat: 恩安}
+  - {id: qing1820.dongchuan, name: 東川府, zhou: 雲南, seat: 會澤}
+  - {id: qing1820.wuding-yn, name: 武定直隸州, zhou: 雲南, seat: 武定, anchors: ["元謀", "祿勸"]}
+  - {id: qing1820.yuanmou-yn, name: 元江直隸州, zhou: 雲南, seat: 元江}
+  - {id: qing1820.jingdong, name: 景東直隸廳, zhou: 雲南, seat: 景東廳}
+  - {id: qing1820.zhennan, name: 鎮沅直隸州, zhou: 雲南, seat: 鎮沅古城}
+  - {id: qing1820.menghua, name: 蒙化直隸廳, zhou: 雲南, seat: 蒙化廳}
+  - {id: qing1820.yongbei, name: 永北直隸廳, zhou: 雲南, seat: 永北廳}
+  - {id: qing1820.guangxi-yn, name: 廣西直隸州, zhou: 雲南, seat: 廣西州, anchors: ["彌勒州", "師宗州"]}
+  - {id: qing1820.tengyue, name: 騰越直隸廳, zhou: 雲南, seat: 騰越廳}
+  # 貴州
+  - {id: qing1820.guiyang, name: 貴陽府, zhou: 貴州, seat: 貴築, anchors: ["貴定", "龍里", "開州"]}
+  - {id: qing1820.anshun, name: 安順府, zhou: 貴州, seat: 普定, anchors: ["鎮寧州", "永寧州"]}
+  - {id: qing1820.duyun, name: 都勻府, zhou: 貴州, seat: 都勻, anchors: ["麻哈州", "獨山州", "清平", "荔波"]}
+  - {id: qing1820.pingyue, name: 平越直隸州, zhou: 貴州, seat: 平越州, anchors: ["甕安"]}
+  - {id: qing1820.zunyi, name: 遵義府, zhou: 貴州, seat: 遵義, anchors: ["桐梓", "綏陽", "仁懷"]}
+  - {id: qing1820.sinan, name: 思南府, zhou: 貴州, seat: 安化, anchors: ["印江", "婺川"]}
+  - {id: qing1820.shiqian, name: 石阡府, zhou: 貴州, seat: 石阡}
+  - {id: qing1820.tongren, name: 銅仁府, zhou: 貴州, seat: 銅仁}
+  - {id: qing1820.sizhou-gz, name: 思州府, zhou: 貴州, seat: 玉屏}
+  - {id: qing1820.liping, name: 黎平府, zhou: 貴州, seat: 開泰, anchors: ["永從", "錦屏"]}
+  - {id: qing1820.zhenyuan, name: 鎮遠府, zhou: 貴州, seat: 鎮遠, anchors: ["施秉", "天柱"]}
+  - {id: qing1820.dading, name: 大定府, zhou: 貴州, seat: 大定, anchors: ["黔西州", "威寧州", "畢節"]}
+  - {id: qing1820.xingyi, name: 興義府, zhou: 貴州, seat: 普安縣, anchors: ["安南"]}
+  - {id: qing1820.puan, name: 普安直隸廳, zhou: 貴州, seat: 普安廳}
+  - {id: qing1820.songtao, name: 松桃直隸廳, zhou: 貴州, seat: 松桃廳}
+  - {id: qing1820.renhuai, name: 仁懷直隸廳, zhou: 貴州, seat: 仁懷廳}
+  # 關外
+  - {id: qing1820.shengjing, name: 奉天府, zhou: 關外, seat: 奉天府, anchors: ["奉天府附點1", "奉天府附點2", "奉天府附點3"], frontier: true}
+  - {id: qing1820.jinzhou, name: 錦州府, zhou: 關外, seat: 錦州府, anchors: ["錦州府附點1", "錦州府附點2", "錦州府附點3"], frontier: true}
+  - {id: qing1820.xiongyue, name: 熊岳副都統轄區, zhou: 關外, seat: 熊岳副都統轄區, anchors: ["熊岳副都統轄區附點1", "熊岳副都統轄區附點2", "熊岳副都統轄區附點3"], frontier: true}
+  - {id: qing1820.fenghuang, name: 鳳凰城城守尉轄區, zhou: 關外, seat: 鳳凰城城守尉轄區, anchors: ["鳳凰城城守尉轄區附點1", "鳳凰城城守尉轄區附點2", "鳳凰城城守尉轄區附點3"], frontier: true}
+  - {id: qing1820.jilin, name: 吉林副都統轄區, zhou: 關外, seat: 吉林副都統轄區, anchors: ["吉林副都統轄區附點1", "吉林副都統轄區附點2", "吉林副都統轄區附點3"], frontier: true}
+  - {id: qing1820.ningguta, name: 寧古塔副都統轄區, zhou: 關外, seat: 寧古塔副都統轄區, anchors: ["寧古塔副都統轄區附點1", "寧古塔副都統轄區附點2", "寧古塔副都統轄區附點3"], frontier: true}
+  - {id: qing1820.boduna, name: 伯都訥副都統轄區, zhou: 關外, seat: 伯都訥副都統轄區, anchors: ["伯都訥副都統轄區附點1", "伯都訥副都統轄區附點2", "伯都訥副都統轄區附點3"], frontier: true}
+  - {id: qing1820.alchuka, name: 阿勒楚喀副都統轄區, zhou: 關外, seat: 阿勒楚喀副都統轄區, anchors: ["阿勒楚喀副都統轄區附點1", "阿勒楚喀副都統轄區附點2"], frontier: true}
+  - {id: qing1820.sansing, name: 三姓副都統轄區, zhou: 關外, seat: 三姓副都統轄區, anchors: ["三姓副都統轄區附點1", "三姓副都統轄區附點2", "三姓副都統轄區附點3"], frontier: true}
+  - {id: qing1820.qigihar, name: 齊齊哈爾副都統轄區, zhou: 關外, seat: 齊齊哈爾副都統轄區, anchors: ["齊齊哈爾副都統轄區附點1", "齊齊哈爾副都統轄區附點2", "齊齊哈爾副都統轄區附點3"], frontier: true}
+  - {id: qing1820.mergen, name: 墨爾根副都統轄區, zhou: 關外, seat: 墨爾根副都統轄區, anchors: ["墨爾根副都統轄區附點1", "墨爾根副都統轄區附點2"], frontier: true}
+  - {id: qing1820.aigun, name: 黑龍江副都統轄區, zhou: 關外, seat: 黑龍江副都統轄區, anchors: ["黑龍江副都統轄區附點1", "黑龍江副都統轄區附點2"], frontier: true}
+  - {id: qing1820.hulunbuir, name: 呼倫貝爾總管轄區, zhou: 關外, seat: 呼倫貝爾總管轄區, anchors: ["呼倫貝爾總管轄區附點1", "呼倫貝爾總管轄區附點2", "呼倫貝爾總管轄區附點3"], frontier: true}
+  - {id: qing1820.argun, name: 額爾古納東岸, zhou: 關外, seat: 額爾古納東岸, anchors: ["額爾古納東岸附點1", "額爾古納東岸附點2"], frontier: true}
+  - {id: qing1820.amur-north, name: 黑龍江北岸, zhou: 關外, seat: 黑龍江北岸, anchors: ["黑龍江北岸附點1", "黑龍江北岸附點2", "黑龍江北岸附點3", "黑龍江北岸附點4"], frontier: true}
+  - {id: qing1820.amur-lower, name: 黑龍江下游北岸, zhou: 關外, seat: 黑龍江下游北岸, anchors: ["黑龍江下游北岸附點1", "黑龍江下游北岸附點2", "黑龍江下游北岸附點3", "黑龍江下游北岸附點4"], frontier: true}
+  - {id: qing1820.ussuri, name: 烏蘇里江以東, zhou: 關外, seat: 烏蘇里江以東, anchors: ["烏蘇里江以東附點1", "烏蘇里江以東附點2", "烏蘇里江以東附點3", "烏蘇里江以東附點4", "烏蘇里江以東附點5"], frontier: true}
+  - {id: qing1820.amur-coast, name: 黑龍江口東岸, zhou: 關外, seat: 黑龍江口東岸, anchors: ["黑龍江口東岸附點1", "黑龍江口東岸附點2", "黑龍江口東岸附點3"], frontier: true}
+  - {id: qing1820.sakhalin, name: 庫頁島, zhou: 關外, seat: 庫頁島, anchors: ["庫頁島附點1", "庫頁島附點2", "庫頁島附點3"], frontier: true}
+  - {id: qing1820.nerchinsk, name: 尼布楚, zhou: 關外, seat: 尼布楚, anchors: ["尼布楚附點1", "尼布楚附點2"], frontier: true}
+  # 漠南
+  - {id: qing1820.jerim, name: 哲里木盟, zhou: 漠南, seat: 哲里木盟, anchors: ["哲里木盟附點1", "哲里木盟附點2", "哲里木盟附點3"], frontier: true}
+  - {id: qing1820.josotu, name: 卓索圖盟, zhou: 漠南, seat: 卓索圖盟, anchors: ["卓索圖盟附點1", "卓索圖盟附點2"], frontier: true}
+  - {id: qing1820.juuda, name: 昭烏達盟, zhou: 漠南, seat: 昭烏達盟, anchors: ["昭烏達盟附點1", "昭烏達盟附點2"], frontier: true}
+  - {id: qing1820.shilingol, name: 錫林郭勒盟, zhou: 漠南, seat: 錫林郭勒盟, anchors: ["錫林郭勒盟附點1", "錫林郭勒盟附點2"], frontier: true}
+  - {id: qing1820.chahar, name: 察哈爾, zhou: 漠南, seat: 察哈爾, anchors: ["察哈爾附點1", "察哈爾附點2"], frontier: true}
+  - {id: qing1820.ulanqab, name: 烏蘭察布盟, zhou: 漠南, seat: 烏蘭察布盟, anchors: ["烏蘭察布盟附點1", "烏蘭察布盟附點2", "烏蘭察布盟附點3"], frontier: true}
+  - {id: qing1820.ordos, name: 伊克昭盟, zhou: 漠南, seat: 伊克昭盟, anchors: ["伊克昭盟附點1", "伊克昭盟附點2", "伊克昭盟附點3"], frontier: true}
+  - {id: qing1820.alashan, name: 阿拉善, zhou: 漠南, seat: 阿拉善, anchors: ["阿拉善附點1", "阿拉善附點2"], frontier: true}
+  - {id: qing1820.ejin, name: 額濟納, zhou: 漠南, seat: 額濟納, anchors: ["額濟納附點1", "額濟納附點2"], frontier: true}
+  # 漠北
+  - {id: qing1820.tushetu, name: 土謝圖汗部, zhou: 漠北, seat: 土謝圖汗部, anchors: ["土謝圖汗部附點1", "土謝圖汗部附點2", "土謝圖汗部附點3"], frontier: true}
+  - {id: qing1820.setsen, name: 車臣汗部, zhou: 漠北, seat: 車臣汗部, anchors: ["車臣汗部附點1", "車臣汗部附點2", "車臣汗部附點3"], frontier: true}
+  - {id: qing1820.sain-noyan, name: 三音諾顏部, zhou: 漠北, seat: 三音諾顏部, anchors: ["三音諾顏部附點1", "三音諾顏部附點2"], frontier: true}
+  - {id: qing1820.jasagtu, name: 札薩克圖汗部, zhou: 漠北, seat: 札薩克圖汗部, anchors: ["札薩克圖汗部附點1", "札薩克圖汗部附點2"], frontier: true}
+  - {id: qing1820.uliastai, name: 烏里雅蘇臺, zhou: 漠北, seat: 烏里雅蘇臺, anchors: ["烏里雅蘇臺附點1"], frontier: true}
+  - {id: qing1820.kobdo, name: 科布多, zhou: 漠北, seat: 科布多, anchors: ["科布多附點1", "科布多附點2", "科布多附點3"], frontier: true}
+  - {id: qing1820.tannu, name: 唐努烏梁海, zhou: 漠北, seat: 唐努烏梁海, anchors: ["唐努烏梁海附點1", "唐努烏梁海附點2", "唐努烏梁海附點3"], frontier: true}
+  # 天山南北
+  - {id: qing1820.ili, name: 伊犁, zhou: 天山南北, seat: 伊犁, anchors: ["伊犁附點1", "伊犁附點2", "伊犁附點3"], frontier: true}
+  - {id: qing1820.ili-west, name: 伊犁西境, zhou: 天山南北, seat: 伊犁西境, anchors: ["伊犁西境附點1", "伊犁西境附點2"], frontier: true}
+  - {id: qing1820.balkhash, name: 巴爾喀什湖東南, zhou: 天山南北, seat: 巴爾喀什湖東南, anchors: ["巴爾喀什湖東南附點1", "巴爾喀什湖東南附點2", "巴爾喀什湖東南附點3"], frontier: true}
+  - {id: qing1820.tarbagatai, name: 塔爾巴哈臺, zhou: 天山南北, seat: 塔爾巴哈臺, anchors: ["塔爾巴哈臺附點1", "塔爾巴哈臺附點2"], frontier: true}
+  - {id: qing1820.altay, name: 阿爾泰山南麓, zhou: 天山南北, seat: 阿爾泰山南麓, anchors: ["阿爾泰山南麓附點1", "阿爾泰山南麓附點2"], frontier: true}
+  - {id: qing1820.dzungaria, name: 準噶爾盆地中部, zhou: 天山南北, seat: 準噶爾盆地中部, anchors: ["準噶爾盆地中部附點1", "準噶爾盆地中部附點2", "準噶爾盆地中部附點3"], frontier: true}
+  - {id: qing1820.urumqi, name: 迪化直隸州, zhou: 天山南北, seat: 迪化直隸州, anchors: ["迪化直隸州附點1", "迪化直隸州附點2", "迪化直隸州附點3"], frontier: true}
+  - {id: qing1820.hami, name: 哈密, zhou: 天山南北, seat: 哈密, anchors: ["哈密附點1", "哈密附點2"], frontier: true}
+  - {id: qing1820.barkul, name: 鎮西府巴里坤, zhou: 天山南北, seat: 鎮西府巴里坤, anchors: ["鎮西府巴里坤附點1", "鎮西府巴里坤附點2"], frontier: true}
+  - {id: qing1820.turpan, name: 吐魯番, zhou: 天山南北, seat: 吐魯番, anchors: ["吐魯番附點1", "吐魯番附點2"], frontier: true}
+  - {id: qing1820.karashahr, name: 喀喇沙爾, zhou: 天山南北, seat: 喀喇沙爾, anchors: ["喀喇沙爾附點1", "喀喇沙爾附點2"], frontier: true}
+  - {id: qing1820.kucha, name: 庫車, zhou: 天山南北, seat: 庫車, anchors: ["庫車附點1", "庫車附點2"], frontier: true}
+  - {id: qing1820.aksu, name: 阿克蘇, zhou: 天山南北, seat: 阿克蘇, anchors: ["阿克蘇附點1", "阿克蘇附點2"], frontier: true}
+  - {id: qing1820.kashgar, name: 喀什噶爾, zhou: 天山南北, seat: 喀什噶爾, anchors: ["喀什噶爾附點1", "喀什噶爾附點2", "喀什噶爾附點3"], frontier: true}
+  - {id: qing1820.yarkand, name: 葉爾羌, zhou: 天山南北, seat: 葉爾羌, anchors: ["葉爾羌附點1", "葉爾羌附點2"], frontier: true}
+  - {id: qing1820.khotan, name: 和闐, zhou: 天山南北, seat: 和闐, anchors: ["和闐附點1", "和闐附點2", "和闐附點3"], frontier: true}
+  # 青藏
+  - {id: qing1820.kokonor, name: 青海湖周邊, zhou: 青藏, seat: 青海湖周邊, anchors: ["青海湖周邊附點1", "青海湖周邊附點2", "青海湖周邊附點3"], frontier: true}
+  - {id: qing1820.golok, name: 果洛河源, zhou: 青藏, seat: 果洛河源, anchors: ["果洛河源附點1", "果洛河源附點2"], frontier: true}
+  - {id: qing1820.yushu, name: 玉樹, zhou: 青藏, seat: 玉樹, anchors: ["玉樹附點1", "玉樹附點2"], frontier: true}
+  - {id: qing1820.u-tsang-east, name: 前藏, zhou: 青藏, seat: 前藏, anchors: ["前藏附點1", "前藏附點2", "前藏附點3", "前藏附點4"], frontier: true}
+  - {id: qing1820.u-tsang-west, name: 後藏, zhou: 青藏, seat: 後藏, anchors: ["後藏附點1", "後藏附點2", "後藏附點3"], frontier: true}
+  - {id: qing1820.ngari, name: 阿里, zhou: 青藏, seat: 阿里, anchors: ["阿里附點1", "阿里附點2", "阿里附點3"], frontier: true}
+  - {id: qing1820.kham, name: 康區西部, zhou: 青藏, seat: 康區西部, anchors: ["康區西部附點1", "康區西部附點2"], frontier: true}
+  # 臺灣
+  - {id: qing1820.taiwan-tainan, name: 臺灣府城及南部, zhou: 臺灣, seat: 臺灣府城及南部, anchors: ["臺灣府城及南部附點1", "臺灣府城及南部附點2", "臺灣府城及南部附點3"], frontier: true}
+  - {id: qing1820.taiwan-central, name: 臺灣中部, zhou: 臺灣, seat: 臺灣中部, anchors: ["臺灣中部附點1", "臺灣中部附點2"], frontier: true}
+  - {id: qing1820.taiwan-north, name: 臺灣北部, zhou: 臺灣, seat: 臺灣北部, anchors: ["臺灣北部附點1", "臺灣北部附點2", "臺灣北部附點3"], frontier: true}
+  - {id: qing1820.taiwan-east, name: 臺灣山地與東部, zhou: 臺灣, seat: 臺灣山地與東部, anchors: ["臺灣山地與東部附點1", "臺灣山地與東部附點2", "臺灣山地與東部附點3"], frontier: true}
+  - {id: qing1820.penghu, name: 澎湖, zhou: 臺灣, seat: 澎湖, frontier: true}
+  # 周邊
+  - {id: qing1820.korea, name: 朝鮮半島, zhou: 周邊, seat: 朝鮮半島, anchors: ["朝鮮半島附點1", "朝鮮半島附點2", "朝鮮半島附點3", "朝鮮半島附點4", "朝鮮半島附點5"], frontier: true}
+  - {id: qing1820.korea-n, name: 朝鮮北境, zhou: 周邊, seat: 朝鮮北境, anchors: ["朝鮮北境附點1", "朝鮮北境附點2"], frontier: true}
+  - {id: qing1820.vietnam-tongking, name: 東京與紅河平原, zhou: 周邊, seat: 東京與紅河平原, anchors: ["東京與紅河平原附點1", "東京與紅河平原附點2"], frontier: true}
+  - {id: qing1820.vietnam-hue, name: 順化與廣南, zhou: 周邊, seat: 順化與廣南, anchors: ["順化與廣南附點1", "順化與廣南附點2"], frontier: true}

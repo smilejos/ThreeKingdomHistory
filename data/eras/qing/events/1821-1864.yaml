@@ -1,0 +1,855 @@
+events:
+  - id: cn.1826-jahangir
+    type: battle
+    title: "張格爾進入喀什噶爾"
+    start: "1826-06"
+    end: "1828-02"
+    place: "cn.kashgar-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["長齡"]}
+      - {polity: "cn.local", leaders: ["張格爾"]}
+    kid: "張格爾帶兵進入南疆數城。清廷從天山北面調兵，重新掌握這些綠洲。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.aksu-qing", [77.81, 40.94], "cn.kashgar-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "欽定平定回疆剿擒逆匪方略"]
+    status: draft
+
+  - id: cn.1839-humen-opium
+    type: politics
+    title: "林則徐在虎門銷煙"
+    start: "1839-04"
+    place: "cn.humen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["林則徐", "鄧廷楨"]}
+      - {polity: "cn.britain", leaders: ["義律"]}
+    kid: "林則徐要求外國商人交出鴉片，再把沒收的鴉片在虎門銷毀。鴉片會讓人成癮，也使清朝和英國爭執加劇。"
+    detail: "道光十九年四月二十二日起銷，西曆1839年6月3日。"
+    sources: ["籌辦夷務始末·道光朝", "林文忠公政書"]
+    status: draft
+
+  - id: cn.1839-chuenpi
+    type: battle
+    title: "穿鼻海戰"
+    start: "1839-09"
+    place: "cn.humen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["義律"]}
+      - {polity: "cn.qing", leaders: ["關天培"]}
+    kid: "中英艦船在珠江口穿鼻海面發生交戰。隨後英國派更多軍艦到中國沿海。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.hongkong-qing", [113.8, 22.54], [113.69, 22.72]]}
+    sources: ["籌辦夷務始末·道光朝", "清實錄·宣宗成皇帝實錄"]
+    status: draft
+
+  - id: cn.1840-dinghai-first
+    type: battle
+    title: "英軍第一次攻下定海"
+    start: "1840-06"
+    place: "cn.zhoushan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["伯麥"]}
+      - {polity: "cn.qing", leaders: ["張朝發"]}
+    kid: "英國艦隊北上攻取舟山的定海，將它當成沿海作戰的據點。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: [[121.98, 29.84], [122.11, 29.94], "cn.zhoushan-qing"]}
+    sources: ["籌辦夷務始末·道光朝", "清實錄·宣宗成皇帝實錄"]
+    status: draft
+
+  - id: cn.1841-humen-battle
+    type: battle
+    title: "英軍攻入虎門砲臺"
+    start: "1841-01"
+    place: "cn.humen-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["伯麥"]}
+      - {polity: "cn.qing", leaders: ["關天培"]}
+    kid: "英國軍艦進入珠江口，清軍在砲臺抵抗。守將關天培和許多士兵戰死。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.hongkong-qing", [113.74, 22.53], [113.68, 22.68], "cn.humen-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1841-sanyuanli
+    type: battle
+    title: "三元里居民抵抗英軍"
+    start: "1841-04"
+    place: "cn.sanyuanli-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.local", leaders: ["三元里居民"]}
+      - {polity: "cn.britain", leaders: ["英軍"]}
+    kid: "廣州附近的居民集合起來，與出城的英軍交戰。清朝地方官介入後，隊伍散去。"
+    routes:
+      - {polity: "cn.local", kind: "march", path: [[113.17, 23.2], "cn.sanyuanli-qing"]}
+    sources: ["三元里平夷錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1841-dinghai-second
+    type: battle
+    title: "英軍再攻定海"
+    start: "1841-08"
+    place: "cn.zhoushan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+      - {polity: "cn.qing", leaders: ["葛雲飛", "鄭國鴻", "王錫朋"]}
+    kid: "英軍回到舟山，清軍在定海抵抗。定海再次失守。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: [[122.11, 29.93], [122.1, 30.0], "cn.zhoushan-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1841-zhenhai-british
+    type: battle
+    title: "鎮海砲臺失守"
+    start: "1841-08"
+    place: "cn.ningbo-zhenhai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+      - {polity: "cn.qing", leaders: ["裕謙"]}
+    kid: "英軍攻進甬江口，鎮海失守，英軍後來到了寧波城。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.zhoushan-qing", [121.98, 29.96], "cn.ningbo-zhenhai-qing", "cn.ningbo-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1842-wusong-british
+    type: battle
+    title: "吳淞口交戰"
+    start: "1842-05"
+    place: "cn.wusong-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+      - {polity: "cn.qing", leaders: ["陳化成"]}
+    kid: "英國船隊進入長江口，清軍守吳淞砲臺。砲臺失守後，英軍進到上海。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: [[122.27, 31.29], [121.74, 31.38], "cn.wusong-qing", "cn.shanghai-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1842-zhenjiang-war
+    type: battle
+    title: "英軍攻下鎮江"
+    start: "1842-06"
+    place: "cn.zhenjiang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+      - {polity: "cn.qing", leaders: ["海齡"]}
+    kid: "英軍沿長江西上攻下鎮江，切斷長江和大運河間的重要運輸路線。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.wusong-qing", "cn.jiangyin-qing", "cn.zhenjiang-qing"]}
+    sources: ["清實錄·宣宗成皇帝實錄", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1842-nanking-treaty
+    type: alliance
+    title: "鴉片戰爭結束，簽訂南京條約"
+    start: "1842-07"
+    place: "cn.nanjing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["耆英", "伊里布"]}
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+    kid: "清廷與英國簽約，開放廣州等五個港口，並把香港島割給英國。第一場鴉片戰爭結束。"
+    detail: "道光二十二年七月二十四日，西曆1842年8月29日。香港島為割讓地，依地圖尺度以地點呈現。"
+    sources: ["南京條約", "籌辦夷務始末·道光朝"]
+    status: draft
+
+  - id: cn.1843-hongkong-ratification
+    type: alliance
+    title: "中英在香港交換南京條約批准書"
+    start: "1843-05"
+    place: "cn.hongkong-qing"
+    importance: 3
+    sides:
+      - {polity: "cn.qing", leaders: ["耆英"]}
+      - {polity: "cn.britain", leaders: ["璞鼎查"]}
+    kid: "去年兩國在南京簽下條約。今年，雙方使節在香港交換批准書，實施條約約定。"
+    detail: "道光二十三年五月二十九日，西曆1843年6月26日。"
+    sources: ["南京條約", "虎門條約序文"]
+    status: draft
+
+  - id: cn.1850-xianfeng-succession
+    type: succession
+    title: "道光帝去世，奕詝即位"
+    start: "1850-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["旻寧", "奕詝"]}
+    kid: "道光帝去世，皇子奕詝繼位，隔年使用咸豐年號。"
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·文宗本紀"]
+    status: draft
+
+  - id: cn.1850-jintian
+    type: founding
+    title: "金田起義"
+    start: "1850-12"
+    place: "cn.jingang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清"]}
+    kid: "洪秀全等人在廣西金田集合隊伍，起兵反清，後來建立太平天國。"
+    detail: "道光三十年十二月，西曆已進入1851年。起義起算日有不同記法。"
+    sources: ["清實錄·文宗顯皇帝實錄", "太平天國文書"]
+    status: draft
+
+  - id: cn.1851-yongan-taiping
+    type: siege
+    title: "太平軍攻取永安州"
+    start: "1851-08"
+    place: "cn.yongan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清"]}
+      - {polity: "cn.qing", leaders: ["賽尚阿"]}
+    kid: "太平軍打下永安州，在這裡整編隊伍、封王，還頒行自己的曆法。"
+    detail: "太平天國使用天曆。畫面日期仍用清代約定的農曆月。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.jingang-qing", "cn.lishan-qing", "cn.yongan-qing"]}
+    sources: ["太平天國天曆", "清史稿·洪秀全傳"]
+    status: draft
+
+  - id: cn.1852-yongan-outbreak
+    type: battle
+    title: "太平軍從永安突圍"
+    start: "1852-02"
+    place: "cn.yongan-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清"]}
+      - {polity: "cn.qing", leaders: ["向榮"]}
+    kid: "清軍包圍永安。太平軍離開城池，沿著山谷往桂林、湖南方向走。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.yongan-qing", [110.32, 24.8], "cn.guilin-qing", [111.08, 25.95]]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·洪秀全傳"]
+    status: draft
+
+  - id: cn.1852-changsha-siege
+    type: siege
+    title: "太平軍圍攻長沙"
+    start: "1852-閏08"
+    place: "cn.changsha-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["蕭朝貴"]}
+      - {polity: "cn.qing", leaders: ["向榮"]}
+    kid: "太平軍走到長沙城外，多次攻城。長沙沒有失守，太平軍後來經由洞庭湖繼續北上。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.guizi-qing", "cn.xiangtan-qing", "cn.changsha-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·洪秀全傳"]
+    status: draft
+
+  - id: cn.1852-yuezhou-taiping
+    type: battle
+    title: "太平軍取得岳州船隻"
+    start: "1852-10"
+    place: "cn.yuezhou-wudai"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全"]}
+      - {polity: "cn.qing"}
+    kid: "太平軍走到洞庭湖旁的岳州，取得船隻和軍需，準備沿長江往武昌。"
+    routes:
+      - {polity: "cn.taiping", kind: "naval", path: [[112.33, 28.59], [112.73, 29.03], "cn.yueyang-ford-qing", "cn.yuezhou-wudai"]}
+    sources: ["清史稿·洪秀全傳", "清實錄·文宗顯皇帝實錄"]
+    status: draft
+
+  - id: cn.1852-wuchang-taiping
+    type: siege
+    title: "太平軍第一次攻下武昌"
+    start: "1852-12"
+    place: "cn.wuchang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["楊秀清"]}
+      - {polity: "cn.qing", leaders: ["常大淳"]}
+    kid: "太平軍先進入漢陽、漢口，再渡江攻取武昌。部隊整頓後繼續往長江下游走。"
+    routes:
+      - {polity: "cn.taiping", kind: "naval", path: ["cn.yuezhou-wudai", "cn.honghu-qing", "cn.hanyang-song", "cn.wuchang-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·洪秀全傳"]
+    status: draft
+
+  - id: cn.1853-tianjing-capital
+    type: siege
+    title: "太平天國定都天京"
+    start: "1853-02"
+    place: "cn.nanjing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清"]}
+      - {polity: "cn.qing", leaders: ["陸建瀛"]}
+    kid: "太平軍沿長江攻下南京，改名天京，作為太平天國的都城。"
+    detail: "咸豐三年二月上海沿江各軍先後收到南京失守消息。南京城陷於西曆1853年3月19日。"
+    routes:
+      - {polity: "cn.taiping", kind: "naval", path: ["cn.anqing-qing", "cn.wuhu", "cn.tianjing-taiping-qing", "cn.nanjing-qing"]}
+    sources: ["太平天國文書", "清史稿·洪秀全傳", "清實錄·文宗顯皇帝實錄"]
+    status: draft
+
+  - id: cn.1853-zhenjiang-taiping
+    type: battle
+    title: "太平軍控制鎮江與揚州"
+    start: "1853-02"
+    place: "cn.zhenjiang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["羅大綱"]}
+      - {polity: "cn.qing"}
+    kid: "太平軍攻入南京後，又控制長江下游的鎮江與揚州，著手守住沿江通道。"
+    routes:
+      - {polity: "cn.taiping", kind: "naval", path: ["cn.nanjing-qing", "cn.zhenjiang-qing", "cn.guazhou-qing", "cn.yangzhou-jiangdu"]}
+    sources: ["清史稿·洪秀全傳", "清實錄·文宗顯皇帝實錄"]
+    status: draft
+
+  - id: cn.1853-taiping-north
+    type: battle
+    title: "太平軍北伐"
+    start: "1853-04"
+    end: "1855-05"
+    place: "cn.yangliuqing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["林鳳祥", "李開芳"]}
+      - {polity: "cn.qing", leaders: ["僧格林沁"]}
+    kid: "太平天國派兵北上，一度抵達天津附近。冬天補給困難，北伐軍被清軍擊敗。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.yangzhou-jiangdu", [115.81, 34.41], [112.89, 34.78], [116.28, 38.41], "cn.yangliuqing-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·僧格林沁傳"]
+    status: draft
+
+  - id: cn.1853-small-swords
+    type: siege
+    title: "小刀會進上海縣城"
+    start: "1853-08"
+    place: "cn.shanghai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.local", leaders: ["劉麗川"]}
+      - {polity: "cn.qing"}
+    kid: "小刀會攻入上海縣城，與清軍對峙一年多。上海租界就在縣城外，受到戰事影響。"
+    routes:
+      - {polity: "cn.local", kind: "march", path: ["cn.nanxiang-qing", [121.43, 31.24], "cn.shanghai-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "上海縣志"]
+    status: draft
+
+  - id: cn.1854-xiang-army
+    type: politics
+    title: "湘軍從衡州出發"
+    start: "1854-02"
+    place: "cn.hengzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["曾國藩", "彭玉麟"]}
+    kid: "曾國藩在湖南訓練陸軍和水師。這支隊伍後來稱為湘軍，沿湘江到長江與太平軍交戰。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.hengzhou-qing", "cn.xiangtan-qing", "cn.changsha-qing", "cn.yueyang-ford-qing"]}
+    sources: ["曾文正公全集·奏稿", "清史稿·曾國藩傳"]
+    status: draft
+
+  - id: cn.1855-hukou
+    type: battle
+    title: "鄱陽湖口交戰"
+    start: "1855-01"
+    place: "cn.lukou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["石達開"]}
+      - {polity: "cn.qing", leaders: ["曾國藩", "彭玉麟"]}
+    kid: "湘軍船隊到了鄱陽湖出口。太平軍占住湖口，把進湖的船和留在長江的船隔開。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.jiujiang-qing", "cn.lukou-qing", [116.18, 29.49]]}
+    sources: ["曾文正公全集·奏稿", "清史稿·曾國藩傳"]
+    status: draft
+
+  - id: cn.1855-nian-mengcheng
+    type: alliance
+    title: "捻軍各隊在皖北會合"
+    start: "~1855-08"
+    place: "cn.mengcheng-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.nian", leaders: ["張樂行"]}
+    kid: "淮河以北的捻軍各隊推舉張樂行為首領。他們常在安徽、河南、山東與江蘇交界移動。"
+    detail: "雉河集會盟的具體月分與會盟次序待核。"
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·剿平捻匪"]
+    status: draft
+
+  - id: cn.1856-jiangnan-camp
+    type: battle
+    title: "太平軍攻破第一次江南大營"
+    start: "1856-05"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["秦日綱", "石達開"]}
+      - {polity: "cn.qing", leaders: ["向榮"]}
+    kid: "清軍在天京城外扎營。太平軍從幾路反擊，迫使圍城清軍撤離。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.nanjing-qing", [119.04, 32.08], [119.16, 31.95]]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·向榮傳"]
+    status: draft
+
+  - id: cn.1856-tianjing-incident
+    type: politics
+    title: "天京事變"
+    start: "1856-08"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "楊秀清", "韋昌輝"]}
+    kid: "太平天國的幾位首領爭奪權力。楊秀清和韋昌輝先後被殺，太平天國的力量受到削弱。"
+    sources: ["清史稿·洪秀全傳", "太平天國文書"]
+    status: draft
+
+  - id: cn.1856-du-dali
+    type: founding
+    title: "杜文秀在大理建立政權"
+    start: "1856-08"
+    place: "cn.dali-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.du-wenxiu", leaders: ["杜文秀"]}
+      - {polity: "cn.qing"}
+    kid: "雲南多地發生衝突。杜文秀率軍占住大理，在城裡建立地方政權。"
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·杜文秀傳"]
+    status: draft
+
+  - id: cn.1856-arrow
+    type: politics
+    title: "亞羅號事件"
+    start: "1856-09"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["葉名琛"]}
+      - {polity: "cn.britain", leaders: ["巴夏禮"]}
+    kid: "廣州官員登上亞羅號搜查，英國以此向清廷交涉。爭端隨後演變成第二次鴉片戰爭。"
+    sources: ["籌辦夷務始末·咸豐朝", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1856-wuchang-qing
+    type: siege
+    title: "湘軍收回武昌"
+    start: "1856-11"
+    place: "cn.wuchang-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["胡林翼", "李續賓"]}
+      - {polity: "cn.taiping"}
+    kid: "太平軍和清軍反覆爭奪武昌。湘軍從城外水陸進逼後，太平軍離城撤退。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.yuezhou-wudai", "cn.honghu-qing", "cn.wuchang-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·胡林翼傳"]
+    status: draft
+
+  - id: cn.1857-guangzhou-anglo-french
+    type: battle
+    title: "英法聯軍占領廣州城"
+    start: "1857-11"
+    place: "cn.guangzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["額爾金"], team: 1}
+      - {polity: "cn.france", leaders: ["葛羅"], team: 1}
+      - {polity: "cn.qing", leaders: ["葉名琛"], team: 2}
+    kid: "英國、法國軍隊從珠江口進入廣州，控制城內，將總督葉名琛帶走。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.hongkong-qing", "cn.humen-qing", [113.37, 23.07], "cn.guangzhou-qing"]}
+    sources: ["籌辦夷務始末·咸豐朝", "清實錄·文宗顯皇帝實錄"]
+    status: draft
+
+  - id: cn.1858-aigun-treaty
+    type: alliance
+    title: "中俄簽訂璦琿條約"
+    start: "1858-04"
+    place: "cn.aigun-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["奕山"]}
+      - {polity: "cn.russia", leaders: ["穆拉維約夫"]}
+    kid: "俄方和黑龍江將軍奕山在璦琿簽約。俄方取得黑龍江北岸，烏蘇里江以東的歸屬暫未最後劃定。"
+    detail: "咸豐八年四月十六日，西曆1858年5月28日。清廷當時未批准，1860年中俄北京條約確認。"
+    sources: ["璦琿條約第一條", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1858-tientsin-treaty
+    type: alliance
+    title: "清廷與各國簽訂天津條約"
+    start: "1858-04"
+    place: "cn.tianjin-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["桂良"]}
+      - {polity: "cn.britain", leaders: ["額爾金"]}
+      - {polity: "cn.france", leaders: ["葛羅"]}
+      - {polity: "cn.russia", leaders: ["普提雅廷"]}
+      - {polity: "cn.us", leaders: ["列衛廉"]}
+    kid: "清廷在天津與多國簽約，准許增開通商口岸，並接受外國使節進駐北京等條款。"
+    sources: ["中英天津條約", "中法天津條約", "籌辦夷務始末·咸豐朝"]
+    status: draft
+
+  - id: cn.1858-sanhe-taiping
+    type: battle
+    title: "三河鎮之戰"
+    start: "1858-10"
+    place: "cn.sanhe-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["陳玉成", "李秀成"]}
+      - {polity: "cn.qing", leaders: ["李續賓"]}
+    kid: "湘軍打到安徽三河鎮，太平軍數路來援，在鎮外擊敗湘軍。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.luzhou-qing", "cn.sanhe-qing"]}
+      - {polity: "cn.taiping", kind: "naval", path: ["cn.wuhu", [117.65, 31.53], [117.43, 31.57], "cn.sanhe-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·李續賓傳"]
+    status: draft
+
+  - id: cn.1859-dagu-second
+    type: battle
+    title: "大沽口砲臺打退英法艦隊"
+    start: "1859-05"
+    place: "cn.dagu-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["僧格林沁"]}
+      - {polity: "cn.britain", leaders: ["賀布"]}
+      - {polity: "cn.france", leaders: ["法軍"]}
+    kid: "英法艦船想從海河進天津。清軍守住大沽口，聯軍暫時退出。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.taku-hai-qing", "cn.baihe-qing", "cn.dagu-qing"]}
+    sources: ["籌辦夷務始末·咸豐朝", "清史稿·僧格林沁傳"]
+    status: draft
+
+  - id: cn.1860-jiangnan-camp-second
+    type: battle
+    title: "太平軍再破江南大營"
+    start: "1860-閏03"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["李秀成"]}
+      - {polity: "cn.qing", leaders: ["和春"]}
+    kid: "太平軍先向杭州出兵，清軍分兵救援。太平軍回頭攻向天京，打散第二次江南大營。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.linan-song", [119.42, 30.89], [119.18, 31.71], "cn.nanjing-qing"]}
+    sources: ["清史稿·洪秀全傳", "李秀成自述"]
+    status: draft
+
+  - id: cn.1860-suzhou-taiping
+    type: siege
+    title: "太平軍進入蘇州"
+    start: "1860-04"
+    place: "cn.suzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["李秀成"]}
+      - {polity: "cn.qing", leaders: ["何桂清"]}
+    kid: "太平軍從天京向東攻下蘇州，以蘇州為新據點，管領江南一帶。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.nanjing-qing", "cn.zhenjiang-qing", "cn.changzhou-song", "cn.suzhou-qing"]}
+    sources: ["清實錄·文宗顯皇帝實錄", "李秀成自述"]
+    status: draft
+
+  - id: cn.1860-dagu-third
+    type: battle
+    title: "英法聯軍攻下大沽口"
+    start: "1860-07"
+    place: "cn.dagu-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["額爾金"], team: 1}
+      - {polity: "cn.france", leaders: ["葛羅"], team: 1}
+      - {polity: "cn.qing", leaders: ["僧格林沁"], team: 2}
+    kid: "英法聯軍從北塘登陸，攻下大沽口砲臺，接著沿海河向天津進軍。"
+    routes:
+      - {polity: "cn.britain", kind: "naval", path: ["cn.taku-hai-qing", [117.73, 39.12]]}
+      - {polity: "cn.britain", kind: "march", path: [[117.73, 39.12], "cn.dagu-qing", "cn.tianjin-qing"]}
+    sources: ["籌辦夷務始末·咸豐朝", "清實錄·文宗顯皇帝實錄"]
+    status: draft
+
+  - id: cn.1860-baliqiao
+    type: battle
+    title: "八里橋之戰"
+    start: "1860-08"
+    place: "cn.tongzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.britain", leaders: ["格蘭特"], team: 1}
+      - {polity: "cn.france", leaders: ["孟斗班"], team: 1}
+      - {polity: "cn.qing", leaders: ["僧格林沁"], team: 2}
+    kid: "清軍在通州西面的橋邊迎戰英法聯軍。聯軍取勝後繼續往北京前進。"
+    routes:
+      - {polity: "cn.britain", kind: "march", path: ["cn.tianjin-qing", [116.7, 39.52], "cn.tongzhou-qing", [116.6, 39.91]]}
+    sources: ["清實錄·文宗顯皇帝實錄", "籌辦夷務始末·咸豐朝"]
+    status: draft
+
+  - id: cn.1860-old-summer-palace
+    type: politics
+    title: "英法聯軍劫掠圓明園，英軍焚園"
+    start: "1860-09"
+    place: "cn.yuanmingyuan-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.britain", leaders: ["額爾金"]}
+      - {polity: "cn.france", leaders: ["法軍"]}
+      - {polity: "cn.qing", leaders: ["奕詝"]}
+    kid: "英法軍隊占領圓明園，園中許多物品被帶走。英軍後來縱火，園林大部分被毀。"
+    detail: "焚園主要由額爾金下令、英軍執行。西曆1860年10月18日開始。"
+    sources: ["籌辦夷務始末·咸豐朝", "額爾金致英國外交部報告"]
+    status: draft
+
+  - id: cn.1860-anglo-french-peking
+    type: alliance
+    title: "清廷與英法簽訂北京條約"
+    start: "1860-09"
+    place: "cn.kowloon-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["奕訢"]}
+      - {polity: "cn.britain", leaders: ["額爾金"]}
+      - {polity: "cn.france", leaders: ["葛羅"]}
+    kid: "清廷與英、法簽約，第二次鴉片戰爭結束。清廷將九龍半島南部割給英國，天津也成為通商口岸。"
+    detail: "中英約西曆10月24日，中法約10月25日。條約在北京簽訂，卡片以受影響的九龍南部為地點。"
+    sources: ["中英北京條約", "中法北京條約", "籌辦夷務始末·咸豐朝"]
+    status: draft
+
+  - id: cn.1860-russia-peking
+    type: alliance
+    title: "中俄北京條約"
+    start: "1860-10"
+    place: "cn.beijing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["奕訢"]}
+      - {polity: "cn.russia", leaders: ["伊格那提也夫"]}
+    kid: "清廷與俄國簽約，確認黑龍江以北歸俄，並把烏蘇里江以東劃給俄國。"
+    detail: "咸豐十年十月初二，西曆1860年11月14日。條約本身未明寫庫頁島，島格依後續俄方統治另記。"
+    sources: ["中俄北京條約第一條", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1861-zongli-yamen
+    type: politics
+    title: "清廷設總理衙門"
+    start: "1861-01"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["奕訢"]}
+    kid: "清廷設立專門處理外交與通商的衙門，由恭親王奕訢等大臣負責。"
+    sources: ["籌辦夷務始末·咸豐朝", "清史稿·職官志"]
+    status: draft
+
+  - id: cn.1861-xianfeng-end
+    type: succession
+    title: "咸豐帝去世，載淳繼位"
+    start: "1861-07"
+    place: "cn.jehol-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["奕詝", "載淳"]}
+    kid: "咸豐帝在熱河去世，幼年的載淳接任。兩位皇太后與大臣爭論誰來輔政。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·文宗本紀"]
+    status: draft
+
+  - id: cn.1861-anqing-fall
+    type: siege
+    title: "湘軍攻下安慶"
+    start: "1861-08"
+    place: "cn.anqing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["曾國荃", "曾國藩"]}
+      - {polity: "cn.taiping", leaders: ["陳玉成"]}
+    kid: "湘軍圍住安慶，阻止援軍進城。攻下安慶後，湘軍取得沿江向天京進軍的據點。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.jiujiang-qing", [116.69, 30.12], "cn.anqing-qing"]}
+    sources: ["曾文正公全集·奏稿", "清史稿·曾國荃傳"]
+    status: draft
+
+  - id: cn.1861-xinyou
+    type: politics
+    title: "辛酉政變"
+    start: "1861-09"
+    place: "cn.beijing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["慈禧", "慈安", "奕訢"]}
+    kid: "兩位皇太后與奕訢排除原本掌權的輔政大臣。幼帝改用同治年號，兩位皇太后參與朝政。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·穆宗本紀"]
+    status: draft
+
+  - id: cn.1862-huai-army
+    type: migration
+    title: "淮軍乘船到上海"
+    start: "1862-03"
+    place: "cn.shanghai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章"]}
+    kid: "李鴻章在安徽招募淮軍，借輪船把軍隊運到上海，與太平軍在江南交戰。"
+    routes:
+      - {polity: "cn.qing", kind: "naval", path: ["cn.anqing-qing", "cn.wuhu", "cn.zhenjiang-qing", "cn.wusongkou-qing", "cn.shanghai-qing"]}
+    sources: ["李文忠公全集·奏稿", "清史稿·李鴻章傳"]
+    status: draft
+
+  - id: cn.1862-shaanxi-hui
+    type: politics
+    title: "陝西各地發生回民起事"
+    start: "1862-04"
+    place: "cn.xian-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.shaanxi-hui", leaders: ["陝西各隊"]}
+      - {polity: "cn.qing"}
+    kid: "陝西若干地方因衝突擴大而起兵，多支回民隊伍和清軍交戰，居民乘亂逃離家園。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·左宗棠傳"]
+    status: draft
+
+  - id: cn.1862-gansu-hui
+    type: politics
+    title: "甘肅與寧夏各地起事擴大"
+    start: "~1862-09"
+    place: "cn.ningxia-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.gansu-hui", leaders: ["馬化龍"]}
+      - {polity: "cn.qing"}
+    kid: "金積堡等地聚集多支隊伍。此後數年，清軍在寧夏、河州、西寧和肅州反覆用兵。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·左宗棠傳"]
+    status: draft
+
+  - id: cn.1862-yuhuatai
+    type: siege
+    title: "太平軍反攻雨花臺"
+    start: "1862-09"
+    place: "cn.yuhuatai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["曾國荃"]}
+      - {polity: "cn.taiping", leaders: ["李秀成"]}
+    kid: "李秀成率太平軍回援天京，圍攻雨花臺附近的湘軍營地。湘軍守住了陣地。"
+    routes:
+      - {polity: "cn.taiping", kind: "march", path: ["cn.tianjing-taiping-qing", [118.7, 31.88], "cn.yuhuatai-qing"]}
+    sources: ["李秀成自述", "清史稿·曾國荃傳"]
+    status: draft
+
+  - id: cn.1863-nian-zhang
+    type: death
+    title: "張樂行被俘遇害"
+    start: "1863-02"
+    place: "cn.bozhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.nian", leaders: ["張樂行"]}
+      - {polity: "cn.qing", leaders: ["僧格林沁"]}
+    kid: "清軍攻向皖北，捻軍首領張樂行被俘。他遇害後，其他隊伍仍在各地活動。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·僧格林沁傳"]
+    status: draft
+
+  - id: cn.1863-shi-dakai-dadu
+    type: battle
+    title: "石達開部在大渡河受困"
+    start: "1863-05"
+    place: "cn.dadu-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["駱秉章"]}
+      - {polity: "cn.taiping", leaders: ["石達開"]}
+    kid: "石達開帶兵抵達大渡河，遇到河水上漲和清軍阻截。這支離開天京多年的隊伍最後投降。"
+    routes:
+      - {polity: "cn.taiping", kind: "retreat", path: ["cn.dali-qing", [101.7, 26.59], [102.26, 28.61], "cn.dadu-qing"]}
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·駱秉章傳"]
+    status: draft
+
+  - id: cn.1863-suzhou-fall
+    type: siege
+    title: "清軍重取蘇州"
+    start: "1863-10"
+    place: "cn.suzhou-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["李鴻章", "戈登"]}
+      - {polity: "cn.taiping", leaders: ["譚紹光"]}
+    kid: "淮軍和常勝軍逼近蘇州。城內將領殺死主將後交城，清軍又處死了數名降將。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.shanghai-qing", "cn.qingpu-qing", [120.9, 31.27], "cn.suzhou-qing"]}
+    sources: ["李文忠公全集·奏稿", "清實錄·穆宗毅皇帝實錄"]
+    status: draft
+
+  - id: cn.1864-hong-death
+    type: death
+    title: "洪秀全去世"
+    start: "1864-05"
+    place: "cn.nanjing-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.taiping", leaders: ["洪秀全", "洪天貴福"]}
+    kid: "清軍圍困天京時，洪秀全去世，由兒子洪天貴福繼位。城裡糧食越來越少。"
+    detail: "洪秀全死因各記載有異。此處只記死亡與接位。"
+    sources: ["清史稿·洪秀全傳", "李秀成自述"]
+    status: draft
+
+  - id: cn.1864-tianjing-fall
+    type: siege
+    title: "天京陷落"
+    start: "1864-06"
+    place: "cn.nanjing-qing"
+    importance: 1
+    sides:
+      - {polity: "cn.qing", leaders: ["曾國荃"]}
+      - {polity: "cn.taiping", leaders: ["李秀成", "洪天貴福"]}
+    kid: "湘軍攻進天京，太平天國的都城失守。部分太平軍突圍後仍在其他地方抵抗。"
+    detail: "同治三年六月十六日，西曆1864年7月19日。"
+    routes:
+      - {polity: "cn.qing", kind: "march", path: ["cn.yuhuatai-qing", [118.84, 32.05], "cn.nanjing-qing"]}
+    sources: ["曾文正公全集·奏稿", "清實錄·穆宗毅皇帝實錄", "李秀成自述"]
+    status: draft
+
+  - id: cn.1864-kuqa-revolt
+    type: politics
+    title: "庫車等地先後起事"
+    start: "1864-06"
+    place: "cn.kucha-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.xinjiang-uprising", leaders: ["熱西丁"]}
+      - {polity: "cn.qing"}
+    kid: "庫車發生起事，其他城市也接連出現新的地方隊伍。天山南北的清軍據點愈來愈少。"
+    sources: ["清實錄·穆宗毅皇帝實錄", "清史稿·新疆地理志"]
+    status: draft
+
+  - id: cn.1864-tarbagatai-treaty
+    type: alliance
+    title: "中俄勘分西北界"
+    start: "1864-09"
+    place: "cn.tarbagatai-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.qing", leaders: ["明誼"]}
+      - {polity: "cn.russia", leaders: ["巴布科夫"]}
+    kid: "清朝和俄國在塔城簽約，重新劃定西北邊界。巴爾喀什湖東南的一些地區轉歸俄方。"
+    detail: "同治三年九月初七，西曆1864年10月7日。之後仍陸續勘界。"
+    sources: ["中俄勘分西北界約記", "清史稿·邦交志"]
+    status: draft
+
+  - id: cn.1864-yaqub-arrives
+    type: politics
+    title: "阿古柏進入喀什噶爾"
+    start: "1864-12"
+    place: "cn.kashgar-qing"
+    importance: 2
+    sides:
+      - {polity: "cn.yaqub-beg", leaders: ["阿古柏", "布素魯克"]}
+      - {polity: "cn.xinjiang-uprising"}
+    kid: "浩罕派阿古柏等人到喀什噶爾。他取得軍權後，逐步控制天山南面的城鎮。"
+    detail: "西曆1865年初進入南疆，資料採同治三年十二月。"
+    sources: ["清史稿·左宗棠傳", "清實錄·穆宗毅皇帝實錄"]
+    status: draft

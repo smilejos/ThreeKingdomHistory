@@ -1,0 +1,28 @@
+title: 清歷史地圖
+unit_set: qing1820
+start: "1644-03"
+end: "1911-12"
+status: draft
+referenced_places_only: true
+detail: 3
+# 按紀年年配西元年。宣統三年十一月及十二月含西曆 1912 年年初。
+eras:
+  - {name: 順治, start: "1644-01", year1: 1644}
+  - {name: 康熙, start: "1662-01", year1: 1662}
+  - {name: 雍正, start: "1723-01", year1: 1723}
+  - {name: 乾隆, start: "1736-01", year1: 1736}
+  - {name: 嘉慶, start: "1796-01", year1: 1796}
+  - {name: 道光, start: "1821-01", year1: 1821}
+  - {name: 咸豐, start: "1851-01", year1: 1851}
+  - {name: 同治, start: "1862-01", year1: 1862}
+  - {name: 光緒, start: "1875-01", year1: 1875}
+  - {name: 宣統, start: "1909-01", year1: 1909}
+  - {name: 崇禎, start: "1628-01", to: "1644-05", year1: 1628, polity: cn.ming}
+  - {name: 弘光, start: "1645-01", to: "1645-06", year1: 1645, polity: cn.ming}
+  - {name: 隆武, start: "1645-閏06", to: "1646-08", year1: 1645, polity: cn.ming-longwu}
+  - {name: 紹武, start: "1646-11", to: "1646-12", year1: 1646, polity: cn.ming-shaowu}
+  - {name: 永曆, start: "1647-01", to: "1662-04", year1: 1647, polity: cn.ming}
+  - {name: 永昌, start: "1644-01", to: "1645-05", year1: 1644, polity: cn.dashun}
+  - {name: 大順, start: "1644-08", to: "1646-11", year1: 1644, polity: cn.zhang-xianzhong}
+  - {name: 昭武, start: "1678-03", to: "1678-08", year1: 1678, polity: cn.wu-zhou}
+  - {name: 洪化, start: "1679-01", to: "1681-10", year1: 1679, polity: cn.wu-zhou}

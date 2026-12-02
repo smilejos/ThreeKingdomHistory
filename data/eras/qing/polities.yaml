@@ -1,0 +1,587 @@
+polities:
+  - id: cn.qing
+    name: "金"
+    flag: "金"
+    color: "#3E6FA8"
+    kind: "court"
+    active: {from: "1616-01"}
+    identities:
+      - {from: "1636-04", name: "清", flag: "清"}
+    capitals:
+      - {from: "1644-03", place: "cn.shengjing-qing"}
+      - {from: "1644-10", place: "cn.beijing-qing"}
+    leaders:
+      - {from: "1643-08", name: "福臨"}
+      - {from: "1661-01", name: "玄燁"}
+      - {from: "1722-11", name: "胤禛"}
+      - {from: "1735-08", name: "弘曆"}
+      - {from: "1796-01", name: "顒琰"}
+      - {from: "1820-07", name: "旻寧"}
+      - {from: "1850-01", name: "奕詝"}
+      - {from: "1861-07", name: "載淳"}
+      - {from: "1874-12", name: "載湉"}
+      - {from: "1908-10", name: "溥儀"}
+    kid: "清軍入關後定都北京。此後二百多年，清廷在不同地區設置官員、駐軍，管理各地。"
+    sources: ["清實錄"]
+    status: draft
+
+  - id: cn.ming
+    name: "明"
+    flag: "明"
+    color: "#B8433A"
+    kind: "court"
+    active: {from: "1356-03", to: "1662-04"}
+    identities:
+      - {from: "1644-05", name: "南明", flag: "明"}
+    capitals:
+      - {from: "1644-05", place: "cn.nanjing-qing", to: "1645-05"}
+      - {from: "1646-10", place: "cn.zhaoqing-qing"}
+      - {from: "1647-01", place: "cn.wuzhou-wudai"}
+      - {from: "1648-06", place: "cn.zhaoqing-qing"}
+      - {from: "1650-11", place: "cn.nanning-qing"}
+      - {from: "1656-08", place: "cn.kunming-qing", to: "1658-12"}
+    leaders:
+      - {from: "1627-08", name: "朱由檢", to: "1644-03"}
+      - {from: "1644-05", name: "朱由崧", to: "1645-05"}
+      - {from: "1646-11", name: "朱由榔"}
+    kid: "北京失守後，明朝的宗室、官員和軍隊在南方另立朝廷，後人合稱南明。"
+    sources: ["小腆紀年附考"]
+    status: draft
+
+  - id: cn.dashun
+    name: "大順"
+    flag: "順"
+    color: "#C9822E"
+    kind: "court"
+    active: {from: "1643-10", to: "1645-05"}
+    capitals:
+      - {from: "1644-01", place: "cn.xian-qing", to: "1644-03"}
+      - {from: "1644-03", place: "cn.beijing-qing", to: "1644-04"}
+      - {from: "1644-05", place: "cn.xian-qing", to: "1645-01"}
+    leaders:
+      - {from: "1644-01", name: "李自成"}
+    kid: "李自成帶兵攻下北京。山海關失利後，大順退出北京，向西撤退。"
+    sources: ["清史稿·世祖本紀", "明史·流賊傳"]
+    status: draft
+
+  - id: cn.zhang-xianzhong
+    name: "張獻忠軍"
+    flag: "張"
+    color: "#8E5A9A"
+    kind: "warlord"
+    active: {from: "1643-05", to: "1647-01"}
+    identities:
+      - {from: "1644-08", name: "大西", flag: "西"}
+    capitals:
+      - {from: "1644-08", place: "cn.chengdu", to: "1646-閏06"}
+    leaders:
+      - {from: "1643-05", name: "張獻忠"}
+    kid: "張獻忠在四川建立大西。他去世後，有些部隊後來加入南明。"
+    sources: ["明史·流賊傳", "清實錄·世祖章皇帝實錄"]
+    status: draft
+
+  - id: cn.ming-longwu
+    name: "南明隆武朝廷"
+    flag: "隆武"
+    color: "#BA799C"
+    kind: "court"
+    active: {from: "1645-閏06", to: "1646-08"}
+    capitals:
+      - {from: "1645-閏06", place: "cn.fuzhou-tang"}
+    leaders:
+      - {from: "1645-閏06", name: "朱聿鍵"}
+    kid: "朱聿鍵在福建接續明朝政權，得到鄭芝龍等人支持。"
+    sources: ["小腆紀年附考"]
+    status: draft
+
+  - id: cn.ming-lu
+    name: "魯王監國"
+    flag: "魯"
+    color: "#794B2A"
+    kind: "court"
+    active: {from: "1645-閏06", to: "1653-03"}
+    capitals:
+      - {from: "1645-閏06", place: "cn.yuezhou-kuaiji", to: "1646-06"}
+      - {from: "1649-08", place: "cn.zhoushan-qing", to: "1651-08"}
+      - {from: "1651-08", place: "cn.jinmen-qing"}
+    leaders:
+      - {from: "1645-閏06", name: "朱以海"}
+    kid: "魯王朱以海在浙江主持政事，後來轉到東南沿海各島。"
+    sources: ["小腆紀年附考"]
+    status: draft
+
+  - id: cn.ming-shaowu
+    name: "南明紹武朝廷"
+    flag: "紹武"
+    color: "#AB527F"
+    kind: "court"
+    active: {from: "1646-11", to: "1646-12"}
+    capitals:
+      - {from: "1646-11", place: "cn.guangzhou-qing"}
+    leaders:
+      - {from: "1646-11", name: "朱聿鐭"}
+    kid: "朱聿鐭在廣州即位，與肇慶一帶的永曆朝廷並立。"
+    sources: ["小腆紀年附考"]
+    status: draft
+
+  - id: cn.zheng-taiwan
+    name: "明鄭"
+    flag: "鄭"
+    color: "#B0565E"
+    kind: "warlord"
+    active: {from: "1659-06", to: "1683-08"}
+    capitals:
+      - {from: "1659-06", place: "cn.xiamen-qing"}
+      - {from: "1661-04", place: "cn.baodao-tainan-qing"}
+    leaders:
+      - {from: "1661-03", name: "鄭成功"}
+      - {from: "1662-05", name: "鄭經"}
+      - {from: "1681-01", name: "鄭克塽"}
+    kid: "鄭成功渡海取得臺灣南部，鄭氏家族在臺灣經營了二十多年。"
+    sources: ["臺灣外紀", "熱蘭遮城日誌"]
+    status: draft
+
+  - id: cn.dutch-formosa
+    name: "荷蘭（臺灣）"
+    flag: "荷"
+    color: "#D08B3A"
+    kind: "court"
+    active: {from: "1624-08", to: "1661-12"}
+    capitals:
+      - {from: "1624-08", place: "cn.anping-qing"}
+    kid: "荷蘭東印度公司在臺灣築城、做買賣，主要據點是臺南安平的熱蘭遮城，北部也有淡水、雞籠等堡壘。"
+    sources: ["熱蘭遮城日誌"]
+    status: draft
+
+  - id: cn.taiwan-indigenous
+    name: "臺灣原住民族各社"
+    color: "#6D9B83"
+    kind: "people"
+    active: {from: "1644-03"}
+    kid: "臺灣各地原住民族有各自的社群與生活範圍。各地和外來政權的關係不同。"
+    sources: ["熱蘭遮城日誌", "嘉慶重修一統志·臺灣府"]
+    status: draft
+
+  - id: cn.khalkha
+    name: "喀爾喀"
+    flag: "喀"
+    color: "#8A7F5E"
+    kind: "people"
+    active: {from: "1644-03", to: "1691-05"}
+    kid: "喀爾喀各部在蒙古高原生活。遭到噶爾丹攻擊後，一些人南下向清廷求援。"
+    sources: ["清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.chahar
+    name: "察哈爾"
+    flag: "察"
+    color: "#B18A9D"
+    kind: "people"
+    active: {from: "1644-03", to: "1675-04"}
+    kid: "察哈爾在林丹汗去世後已歸附清廷，王公和旗部仍有自己的駐牧地。"
+    sources: ["清實錄·太宗文皇帝實錄", "清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.dzungar
+    name: "準噶爾"
+    flag: "準"
+    color: "#9B6B4E"
+    kind: "court"
+    active: {from: "1644-03", to: "1758-01"}
+    leaders:
+      - {from: "1671-01", name: "噶爾丹"}
+      - {from: "1697-03", name: "策妄阿喇布坦"}
+      - {from: "1727-01", name: "噶爾丹策零"}
+      - {from: "1753-01", name: "達瓦齊", to: "1755-05"}
+    kid: "準噶爾以伊犁和天山北面為中心，能在草原與綠洲之間調動軍隊。"
+    sources: ["清史稿·藩部傳", "平定準噶爾方略"]
+    status: draft
+
+  - id: cn.khoshut
+    name: "和碩特汗國"
+    flag: "和"
+    color: "#A681BC"
+    kind: "court"
+    active: {from: "1644-03", to: "1724-03"}
+    leaders:
+      - {from: "1644-03", name: "固始汗"}
+    kid: "固始汗和他的部眾以青海和西藏為重心。和碩特首領與達賴喇嘛共同影響西藏政事。"
+    sources: ["清史稿·藩部傳", "衛藏通志"]
+    status: draft
+
+  - id: cn.ganden
+    name: "西藏甘丹頗章"
+    flag: "藏"
+    color: "#75834D"
+    kind: "court"
+    active: {from: "1644-03"}
+    capitals:
+      - {from: "1644-03", place: "cn.lhasa-qing"}
+    kid: "五世達賴喇嘛建立的甘丹頗章，是西藏重要的地方政府。"
+    sources: ["衛藏通志", "清實錄·高宗純皇帝實錄"]
+    status: draft
+
+  - id: cn.yarqand
+    name: "葉爾羌汗國"
+    flag: "葉"
+    color: "#739A5C"
+    kind: "court"
+    active: {from: "1644-03", to: "1680-09"}
+    capitals:
+      - {from: "1644-03", place: "cn.yarkand-qing"}
+    kid: "葉爾羌的汗王治理天山南面的多座綠洲城。"
+    sources: ["清史稿·藩部傳", "平定準噶爾方略"]
+    status: draft
+
+  - id: cn.altishahr
+    name: "南疆和卓"
+    flag: "卓"
+    color: "#D3A63F"
+    kind: "court"
+    active: {from: "1755-07", to: "1759-09"}
+    capitals:
+      - {from: "1755-07", place: "cn.yarkand-qing"}
+    leaders:
+      - {from: "1755-07", name: "波羅尼都與霍集占"}
+    kid: "和卓是當地具有宗教聲望的家族首領。兩名和卓一度控制天山南面的綠洲。"
+    sources: ["平定準噶爾方略·正編"]
+    status: draft
+
+  - id: cn.hami-khan
+    name: "哈密回王"
+    flag: "哈"
+    color: "#859D67"
+    kind: "local"
+    active: {from: "1644-03", to: "1697-01"}
+    capitals:
+      - {from: "1644-03", place: "cn.hami-qing"}
+    kid: "哈密的綠洲是往來甘肅和天山的重要一站。哈密首領後來歸附清廷。"
+    sources: ["清史稿·藩部傳"]
+    status: draft
+
+  - id: cn.joseon
+    name: "朝鮮"
+    flag: "朝"
+    color: "#7FA37A"
+    kind: "court"
+    active: {from: "1392-07", to: "1910-07"}
+    identities:
+      - {from: "1897-09", name: "大韓帝國", flag: "韓"}
+    capitals:
+      - {from: "1644-03", place: "cn.seoul-qing"}
+    kid: "朝鮮以漢城為都。十九世紀末改稱大韓帝國，後來被日本併吞。"
+    sources: ["朝鮮王朝實錄", "高宗實錄"]
+    status: draft
+
+  - id: cn.dai-viet
+    name: "大越"
+    flag: "越"
+    color: "#8774A7"
+    kind: "court"
+    active: {from: "1644-03", to: "1884-05"}
+    identities:
+      - {from: "1804-02", name: "越南", flag: "越"}
+      - {from: "1838-03", name: "大南", flag: "南"}
+    capitals:
+      - {from: "1644-03", place: "cn.hanoi-qing", to: "1788-11"}
+      - {from: "1788-11", place: "cn.hue-qing"}
+    kid: "大越在中國南方。黎朝、阮氏和西山軍先後爭奪這片土地。"
+    sources: ["大越史記全書", "大南實錄"]
+    status: draft
+
+  - id: cn.nguyen-lords
+    name: "廣南阮氏"
+    flag: "阮"
+    color: "#B27A61"
+    kind: "warlord"
+    active: {from: "1644-03", to: "1775-01"}
+    capitals:
+      - {from: "1644-03", place: "cn.hue-qing"}
+    kid: "阮氏長期經營富春和廣南，與北方的鄭氏和黎朝對峙。"
+    sources: ["大南實錄·前編"]
+    status: draft
+
+  - id: cn.russia
+    name: "俄羅斯"
+    flag: "俄"
+    color: "#695275"
+    kind: "court"
+    active: {from: "1644-03"}
+    kid: "俄羅斯人向東到了黑龍江流域。清廷和俄國後來多次訂立邊界條約。"
+    sources: ["尼布楚條約", "璦琿條約", "中俄北京條約"]
+    status: draft
+
+  - id: cn.japan
+    name: "日本"
+    flag: "日"
+    color: "#C24F6A"
+    kind: "court"
+    active: {from: "1644-03"}
+    kid: "十九世紀末，日本打敗清軍，取得臺灣與澎湖。"
+    sources: ["馬關條約"]
+    status: draft
+
+  - id: cn.france
+    name: "法國"
+    flag: "法"
+    color: "#4A9A95"
+    kind: "court"
+    active: {from: "1644-03"}
+    kid: "十九世紀法國逐步控制越南。中法戰爭後，清廷承認法國與越南訂立的條約。"
+    sources: ["中法新約"]
+    status: draft
+
+  - id: cn.britain
+    name: "英國"
+    flag: "英"
+    color: "#B17D95"
+    kind: "court"
+    active: {from: "1644-03"}
+    kid: "英國曾派使團到清朝，後來也和清朝打仗，要求開放通商口岸。"
+    sources: ["南京條約", "中英北京條約"]
+    status: draft
+
+  - id: cn.wu-zhou
+    name: "吳三桂軍"
+    flag: "吳"
+    color: "#C4A04A"
+    kind: "warlord"
+    active: {from: "1673-11", to: "1681-10"}
+    identities:
+      - {from: "1678-03", name: "周（吳三桂）", flag: "周"}
+    capitals:
+      - {from: "1673-11", place: "cn.kunming-qing"}
+      - {from: "1678-03", place: "cn.hengzhou-qing", to: "1678-08"}
+      - {from: "1678-08", place: "cn.kunming-qing"}
+    leaders:
+      - {from: "1673-11", name: "吳三桂"}
+      - {from: "1678-08", name: "吳世璠"}
+    kid: "清廷下令撤藩後，吳三桂起兵，從雲南打到湖南。他去世後，孫子繼續抵抗。"
+    sources: ["清史稿·吳三桂傳", "平定三逆方略"]
+    status: draft
+
+  - id: cn.geng-jingzhong
+    name: "耿精忠軍"
+    flag: "耿"
+    color: "#AF6990"
+    kind: "warlord"
+    active: {from: "1674-03", to: "1676-09"}
+    capitals:
+      - {from: "1674-03", place: "cn.fuzhou-tang"}
+    leaders:
+      - {from: "1674-03", name: "耿精忠"}
+    kid: "耿精忠在福建起兵，後來向清軍投降。"
+    sources: ["清史稿·耿精忠傳"]
+    status: draft
+
+  - id: cn.shang-zhixin
+    name: "尚之信軍"
+    flag: "尚"
+    color: "#8E6D3C"
+    kind: "warlord"
+    active: {from: "1676-02", to: "1677-05"}
+    capitals:
+      - {from: "1676-02", place: "cn.guangzhou-qing"}
+    leaders:
+      - {from: "1676-02", name: "尚之信"}
+    kid: "尚之信掌握廣州一帶兵權，曾響應吳三桂，後來歸降清廷。"
+    sources: ["清史稿·尚可喜傳"]
+    status: draft
+
+  - id: cn.jiang-xiang
+    name: "姜瓖軍"
+    flag: "姜"
+    color: "#948455"
+    kind: "warlord"
+    active: {from: "1648-12", to: "1649-08"}
+    capitals:
+      - {from: "1648-12", place: "cn.yunzhong-datong"}
+    leaders:
+      - {from: "1648-12", name: "姜瓖"}
+    kid: "姜瓖以大同為據點反清，清軍圍城到第二年。"
+    sources: ["清史稿·世祖本紀"]
+    status: draft
+
+  - id: cn.taiping
+    name: "太平天國"
+    flag: "太平"
+    color: "#A54730"
+    kind: "court"
+    active: {from: "1850-12", to: "1864-06"}
+    capitals:
+      - {from: "1851-08", place: "cn.yongan-qing", to: "1852-02"}
+      - {from: "1853-02", place: "cn.nanjing-qing"}
+    leaders:
+      - {from: "1851-01", name: "洪秀全"}
+      - {from: "1864-05", name: "洪天貴福"}
+    kid: "洪秀全等人在廣西起兵，後來攻下南京，將它改稱天京。"
+    sources: ["清史稿·洪秀全傳", "太平天國文書"]
+    status: draft
+
+  - id: cn.nian
+    name: "捻軍"
+    flag: "捻"
+    color: "#AF9866"
+    kind: "warlord"
+    active: {from: "1855-08", to: "1868-08"}
+    leaders:
+      - {from: "1855-08", name: "張樂行"}
+      - {from: "1863-02", name: "張宗禹與賴文光"}
+    kid: "捻軍由多支隊伍組成，在淮河、黃河一帶活動，有時和太平軍合作。"
+    sources: ["清實錄·文宗顯皇帝實錄", "清史稿·剿平捻匪"]
+    status: draft
+
+  - id: cn.du-wenxiu
+    name: "杜文秀軍"
+    flag: "杜"
+    color: "#7C9653"
+    kind: "court"
+    active: {from: "1856-08", to: "1872-11"}
+    capitals:
+      - {from: "1856-08", place: "cn.dali-qing"}
+    leaders:
+      - {from: "1856-08", name: "杜文秀"}
+    kid: "杜文秀以大理為中心建立地方政權，一度掌握雲南西部許多地方。"
+    sources: ["清史稿·杜文秀傳", "清實錄·穆宗毅皇帝實錄"]
+    status: draft
+
+  - id: cn.shaanxi-hui
+    name: "陝西回軍"
+    flag: "陝回"
+    color: "#B47D45"
+    kind: "warlord"
+    active: {from: "1862-04", to: "1864-03"}
+    kid: "同治年間，陝西多地爆發衝突。多支回民隊伍各自活動，有些後來向西退入甘肅。"
+    sources: ["清史稿·左宗棠傳", "清實錄·穆宗毅皇帝實錄"]
+    status: draft
+
+  - id: cn.gansu-hui
+    name: "甘肅回軍"
+    flag: "甘回"
+    color: "#9C5F84"
+    kind: "warlord"
+    active: {from: "1862-09", to: "1873-08"}
+    leaders:
+      - {from: "1862-09", name: "馬化龍與各地首領"}
+    kid: "金積堡、西寧、河州和肅州等地的隊伍各有首領，地圖用同一色標出這些據點。"
+    sources: ["清史稿·左宗棠傳", "清實錄·穆宗毅皇帝實錄"]
+    status: draft
+
+  - id: cn.xinjiang-uprising
+    name: "新疆各城起事軍"
+    flag: "起事"
+    color: "#B29A47"
+    kind: "warlord"
+    active: {from: "1864-06", to: "1876-09"}
+    kid: "新疆多座城在同治年間起事，伊犁、庫車等城各自為政。"
+    sources: ["清史稿·新疆地理志", "清實錄·穆宗毅皇帝實錄"]
+    status: draft
+
+  - id: cn.yaqub-beg
+    name: "阿古柏政權"
+    flag: "阿"
+    color: "#4A946D"
+    kind: "warlord"
+    active: {from: "1864-12", to: "1877-12"}
+    capitals:
+      - {from: "1864-12", place: "cn.kashgar-qing"}
+    leaders:
+      - {from: "1864-12", name: "阿古柏"}
+      - {from: "1877-04", name: "伯克胡里"}
+    kid: "阿古柏從浩罕來到喀什噶爾，後來把勢力擴展到天山以南許多城市。"
+    sources: ["清史稿·左宗棠傳", "清實錄·德宗景皇帝實錄"]
+    status: draft
+
+  - id: cn.taiwan-republic
+    name: "臺灣民主國"
+    flag: "臺"
+    color: "#5F8860"
+    kind: "court"
+    active: {from: "1895-05", to: "1895-09"}
+    capitals:
+      - {from: "1895-05-02", place: "cn.taipei-qing", to: "1895-05-13"}
+      - {from: "1895-05-13", place: "cn.baodao-tainan-qing"}
+    leaders:
+      - {from: "1895-05", name: "唐景崧"}
+      - {from: "1895-05", name: "劉永福"}
+    kid: "馬關條約後，臺灣官民組織短暫的臺灣民主國，試圖抵抗日本接收。"
+    sources: ["臺灣民主國獨立宣言", "臺灣總督府檔案"]
+    status: draft
+
+  - id: cn.mongolia-bogd
+    name: "外蒙古（博克多汗）"
+    flag: "蒙"
+    color: "#967646"
+    kind: "court"
+    active: {from: "1911-11"}
+    capitals:
+      - {from: "1911-11", place: "cn.urga-qing"}
+    leaders:
+      - {from: "1911-11", name: "第八世哲布尊丹巴"}
+    kid: "外蒙古部分王公擁立第八世哲布尊丹巴，在庫倫宣布建立獨立政權。"
+    sources: ["清史稿·宣統皇帝本紀", "蒙古獨立宣言"]
+    status: draft
+
+  - id: cn.roc
+    name: "中華民國"
+    flag: "民"
+    color: "#297961"
+    kind: "court"
+    active: {from: "1911-08"}
+    capitals:
+      - {from: "1911-08-19", place: "cn.chuangyi-qing", to: "1911-11-13"}
+      - {from: "1911-11-13", place: "cn.nanjing-president-qing"}
+    leaders:
+      - {from: "1911-11-13", name: "孫中山"}
+    kid: "武昌起義後，多省先後成立軍政府。各省代表籌組臨時政府，請孫中山在南京就任。"
+    sources: ["中華民國臨時政府公報", "武昌開國實錄"]
+    status: draft
+
+  - id: cn.local
+    name: "各地部眾"
+    color: "#DCD2C2"
+    kind: "local"
+    active: {from: "1644-03"}
+    kid: "有些邊地有自己的社群與首領，和附近政權的關係常會改變。"
+    sources: ["嘉慶重修一統志"]
+    status: draft
+
+  - id: cn.us
+    name: "美國"
+    flag: "美"
+    color: "#638B9D"
+    kind: "court"
+    active: {from: "1776-07"}
+    kid: "美國商船在十九世紀來到中國。清朝和美國也訂立了通商條約。"
+    sources: ["望廈條約", "中美天津條約"]
+    status: draft
+
+  - id: cn.germany
+    name: "德國"
+    flag: "德"
+    color: "#8375A2"
+    kind: "court"
+    active: {from: "1871-01"}
+    kid: "德國在清末與清廷簽訂租約，管理膠州灣。"
+    sources: ["膠澳租界條約"]
+    status: draft
+
+  - id: cn.portugal
+    name: "葡萄牙"
+    flag: "葡"
+    color: "#7E83A1"
+    kind: "court"
+    active: {from: "1644-03"}
+    kid: "葡萄牙人在清朝以前已到澳門。清末兩國簽訂關於澳門管理的條約。"
+    sources: ["中葡和好通商條約"]
+    status: draft
+
+  - id: cn.eight-power-alliance
+    name: "八國聯軍"
+    flag: "聯"
+    color: "#A87891"
+    kind: "warlord"
+    active: {from: "1900-05", to: "1901-08"}
+    kid: "八個國家派兵聯合出戰，後來代表各國和清廷簽訂條約。"
+    sources: ["義和團檔案史料", "辛丑條約"]
+    status: draft
