@@ -327,7 +327,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
               <filter id="culture-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10 / k} /></filter>
               {cultureShapes.map(({ c, d }) => {
                 const o = cultureFade(c);
-                return o > 0 ? <path key={c.id} d={d} fill={c.color} fillOpacity={0.5 * o} stroke={c.color} strokeOpacity={0.9 * o} strokeWidth={3 / k} strokeDasharray={`${8 / k} ${6 / k}`} filter="url(#culture-blur)" /> : null;
+                return o > 0 ? <path key={c.id} d={d} fill={c.color} fillOpacity={(showUnits ? 0.22 : 0.5) * o} stroke={c.color} strokeOpacity={(showUnits ? 0.6 : 0.9) * o} strokeWidth={3 / k} strokeDasharray={`${8 / k} ${6 / k}`} filter="url(#culture-blur)" /> : null;
               })}
             </g>
           )}

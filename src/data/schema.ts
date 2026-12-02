@@ -41,6 +41,9 @@ export const Polity = z.object({
   leaders: z.array(TimedRef.extend({ name: z.string(), title: z.string().optional() })).default([]),
   /** 根據地；沒有領地時也會在此處插旗（例如劉備寄居新野） */
   capitals: z.array(TimedRef.extend({ place: Id })).default([]),
+  /** 上古勢力：我們怎麼知道它存在（同事件的 evidence），attested 寫最早的證據，例如「武丁時期甲骨文」 */
+  evidence: z.array(z.enum(['legend', 'record', 'inscription', 'archaeology'])).optional(),
+  attested: z.string().optional(),
   kid: z.string().optional(),
   sources: Sources,
   status: Status.default('draft'),
