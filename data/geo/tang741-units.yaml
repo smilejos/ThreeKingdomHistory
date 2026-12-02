@@ -1,0 +1,437 @@
+# 譚其驤《中國歷史地圖集》第五冊，開元二十九年（741）十五道分幅及西域分幅；
+# 對讀《舊唐書·地理志》卷38–41、《新唐書·地理志》卷37–43。
+# 正州、府及其直轄都護府 322 格，另附 32 個邊疆／歷時分治格。治所與屬縣為選樣。
+# 州名取開元末稱呼，aliases 保存天寶郡名或後來府名。zhou 是地望分區與底圖標籤。
+unit_set: tang741
+map:
+  projection: {parallels: [24, 44], center: 104}
+  units_bbox: [69, 14, 136, 47.7]
+  units_lat: 34
+  base_bbox: [68, 8, 144, 54]
+  relief_bbox: [68, 8, 144, 54]
+  view: [94.3, 19, 127.2, 44.2]
+zhou_bbox:
+  關內道: [104.58, 33.04, 110.54, 38.91]
+  河套: [107.6, 38, 111.93, 40.78]
+  河南道: [110.34, 32.24, 116.44, 35.77]
+  海岱: [115.95, 32.32, 121.69, 37.91]
+  河東道: [110.23, 34.52, 114.79, 40.19]
+  河北道: [112.84, 34.93, 117.41, 38.96]
+  幽燕: [115.2, 38.86, 120.54, 41.68]
+  荊襄: [109.84, 28.94, 113.57, 33.4]
+  漢中: [104.2, 29.07, 109.99, 34.05]
+  隴右道: [101.9, 33.3, 105.83, 36.59]
+  河西: [94.52, 37.83, 102.74, 40.34]
+  西域: [71.28, 37.02, 93.61, 44.3]
+  淮南道: [102.6, 24.94, 120.23, 33.63]
+  江南東道: [102.6, 24.02, 121.97, 32.59]
+  江南西道: [110.52, 25.01, 117.53, 30.67]
+  黔中道: [106.54, 27.26, 110.7, 30.71]
+  劍南道: [101.01, 25.41, 106.92, 32.74]
+  嶺南道: [111.05, 21.65, 116.74, 25.24]
+  桂邕: [106.14, 18.21, 111.23, 25.56]
+  安南: [105.28, 18.57, 106.78, 21.83]
+  遼東: [122.05, 40.58, 123.27, 41.86]
+  朝鮮半島: [123.92, 35.73, 129.32, 44.21]
+  長白山以東: [123.92, 35.73, 129.32, 44.21]
+  吐蕃與青海: [91.03, 29.56, 101.53, 36.81]
+  滇西: [100.1, 24.94, 120.02, 32.59]
+  林邑: [107.5, 16.36, 107.7, 16.56]
+units:
+  # 關內道
+  - {id: tang741.jingzhao, name: 京兆府, zhou: 關內道, seat: 萬年, anchors: [好畤, 渭南, 三原, 鄠, 醴泉], aliases: [{name: 京兆郡}]}
+  - {id: tang741.hua, name: 華州, zhou: 關內道, seat: 鄭, anchors: [下邽, 華陰], aliases: [{name: 華陰郡}]}
+  - {id: tang741.tong, name: 同州, zhou: 關內道, seat: 馮翊, anchors: [韓城, 白水, 郃陽, 奉先, 澄城], aliases: [{name: 馮翊郡}]}
+  - {id: tang741.shang, name: 商州, zhou: 關內道, seat: 上洛, anchors: [上津, 豐陽, 商洛, 洛南], aliases: [{name: 上洛郡}]}
+  - {id: tang741.qi, name: 岐州, zhou: 關內道, seat: 雍, anchors: [盩厔, 郿, 麟遊], aliases: [{name: 扶風郡}, {name: 鳳翔府}]}
+  - {id: tang741.bin, name: 邠州, zhou: 關內道, seat: 新平, anchors: [宜祿, 三水, 永壽], aliases: [{name: 新平郡}]}
+  - {id: tang741.long, name: 隴州, zhou: 關內道, seat: 汧源, anchors: [汧陽], aliases: [{name: 汧陽郡}]}
+  - {id: tang741.jing, name: 涇州, zhou: 關內道, seat: 保定, aliases: [{name: 保定郡}]}
+  - {id: tang741.yuan, name: 原州, zhou: 關內道, seat: 平高, aliases: [{name: 平涼郡}]}
+  - {id: tang741.ning, name: 寧州, zhou: 關內道, seat: 定安, aliases: [{name: 彭原郡}]}
+  - {id: tang741.qing, name: 慶州, zhou: 關內道, seat: 順化, aliases: [{name: 順化郡}]}
+  - {id: tang741.fu, name: 鄜州, zhou: 關內道, seat: 洛交, anchors: [直羅, 甘泉, 三川, 洛川], aliases: [{name: 洛交郡}]}
+  - {id: tang741.fang, name: 坊州, zhou: 關內道, seat: 中部, anchors: [鄜城, 宜君], aliases: [{name: 中部郡}]}
+  - {id: tang741.dan, name: 丹州, zhou: 關內道, seat: 義川, aliases: [{name: 咸寧郡}]}
+  - {id: tang741.yan, name: 延州, zhou: 關內道, seat: 膚施, anchors: [延水, 延昌, 金明], aliases: [{name: 延安郡}]}
+  - {id: tang741.ling, name: 靈州, zhou: 關內道, seat: 迴樂|回樂, anchors: [靈武, 懷遠], aliases: [{name: 靈武郡}]}
+  - {id: tang741.anle, name: 安樂州, zhou: 關內道, seat: 溫池}
+  - {id: tang741.hui, name: 會州, zhou: 關內道, seat: 會寧, aliases: [{name: 會寧郡}]}
+  - {id: tang741.yan-guannei, name: 鹽州, zhou: 關內道, seat: 五原, aliases: [{name: 五原郡}]}
+  - {id: tang741.xia, name: 夏州, zhou: 關內道, seat: 朔方, anchors: [德靜], aliases: [{name: 朔方郡}]}
+  - {id: tang741.sui, name: 綏州, zhou: 關內道, seat: 上, anchors: [城平], aliases: [{name: 上郡}]}
+  # 河套
+  - {id: tang741.yin, name: 銀州, zhou: 河套, seat: 儒林, anchors: [真鄉, 開光], aliases: [{name: 銀川郡}]}
+  - {id: tang741.you, name: 宥州, zhou: 河套, seat: 延恩, aliases: [{name: 寧朔郡}]}
+  - {id: tang741.sheng, name: 勝州, zhou: 河套, seat: 榆林, aliases: [{name: 榆林郡}]}
+  - {id: tang741.feng, name: 豐州, zhou: 河套, seat: 九原, aliases: [{name: 九原郡}]}
+  # 河南道
+  - {id: tang741.henan, name: 河南府, zhou: 河南道, seat: 河南, anchors: [長水, 鞏, 王屋, 澠池, 陸渾], aliases: [{name: 河南郡}]}
+  - {id: tang741.ru, name: 汝州, zhou: 河南道, seat: 梁, anchors: [葉, 襄城, 龍興], aliases: [{name: 臨汝郡}]}
+  - {id: tang741.shan, name: 陝州, zhou: 河南道, seat: 陝, anchors: [芮城, 夏, 峽石, 靈寶], aliases: [{name: 陝郡}]}
+  - {id: tang741.guo, name: 虢州, zhou: 河南道, seat: 弘農, anchors: [盧氏, 閿鄉, 朱陽, 玉城], aliases: [{name: 弘農郡}]}
+  - {id: tang741.hua-henan, name: 滑州, zhou: 河南道, seat: 白馬, anchors: [酸棗, 匡城, 韋城, 胙城, 靈昌], aliases: [{name: 靈昌郡}]}
+  - {id: tang741.zheng, name: 鄭州, zhou: 河南道, seat: 管城, anchors: [陽武, 新鄭, 滎陽], aliases: [{name: 滎陽郡}]}
+  - {id: tang741.ying, name: 潁州, zhou: 河南道, seat: 汝陰, anchors: [沈丘, 潁上], aliases: [{name: 汝陰郡}]}
+  - {id: tang741.xu, name: 許州, zhou: 河南道, seat: 長社, anchors: [扶溝, 郾城, 臨潁, 許昌], aliases: [{name: 潁川郡}]}
+  - {id: tang741.chen, name: 陳州, zhou: 河南道, seat: 宛丘, anchors: [項城, 太康, 溵水, 西華, 南頓], aliases: [{name: 淮陽郡}]}
+  - {id: tang741.cai, name: 蔡州, zhou: 河南道, seat: 汝陽, anchors: [新息, 西平, 朗山, 褒信, 平輿], aliases: [{name: 汝南郡}]}
+  - {id: tang741.bian, name: 汴州, zhou: 河南道, seat: 浚儀, anchors: [封丘, 陳留], aliases: [{name: 陳留郡}]}
+  - {id: tang741.song, name: 宋州, zhou: 河南道, seat: 宋城, anchors: [碭山, 單父, 寧陵, 楚丘, 虞城], aliases: [{name: 睢陽郡}]}
+  - {id: tang741.bo, name: 亳州, zhou: 河南道, seat: 譙, anchors: [鹿邑, 城父, 真源], aliases: [{name: 譙郡}]}
+  # 海岱
+  - {id: tang741.xu-henan, name: 徐州, zhou: 海岱, seat: 彭城, anchors: [滕, 下邳, 沛, 蕭], aliases: [{name: 彭城郡}]}
+  - {id: tang741.si, name: 泗州, zhou: 海岱, seat: 臨淮, anchors: [漣水, 盱眙], aliases: [{name: 臨淮郡}]}
+  - {id: tang741.hao, name: 濠州, zhou: 海岱, seat: 鍾離, anchors: [定遠], aliases: [{name: 鍾離郡}]}
+  - {id: tang741.yun, name: 鄆州, zhou: 海岱, seat: 須昌, anchors: [鉅野, 盧, 中都, 平陰, 東阿], aliases: [{name: 東平郡}]}
+  - {id: tang741.qi-henan, name: 齊州, zhou: 海岱, seat: 歷城, anchors: [章丘, 長清, 臨邑], aliases: [{name: 濟南郡}]}
+  # 河南道
+  - {id: tang741.cao, name: 曹州, zhou: 河南道, seat: 濟陰, anchors: [成武, 南華, 考城, 乘氏], aliases: [{name: 濟陰郡}]}
+  - {id: tang741.pu, name: 濮州, zhou: 河南道, seat: 鄄城, anchors: [雷澤, 臨濮], aliases: [{name: 濮陽郡}]}
+  # 海岱
+  - {id: tang741.qing-henan, name: 青州, zhou: 海岱, seat: 益都, anchors: [北海, 千乘, 壽光, 臨朐], aliases: [{name: 北海郡}]}
+  - {id: tang741.zi, name: 淄州, zhou: 海岱, seat: 淄川, anchors: [鄒平, 長山], aliases: [{name: 淄川郡}]}
+  - {id: tang741.deng, name: 登州, zhou: 海岱, seat: 蓬萊, anchors: [牟平, 黃], aliases: [{name: 東牟郡}]}
+  - {id: tang741.lai, name: 萊州, zhou: 海岱, seat: 掖, anchors: [即墨, 昌陽, 膠水], aliases: [{name: 東萊郡}]}
+  - {id: tang741.di, name: 棣州, zhou: 海岱, seat: 厭次, anchors: [滳河, 渤海, 陽信], aliases: [{name: 樂安郡}]}
+  - {id: tang741.yan-henan, name: 兗州, zhou: 海岱, seat: 瑕丘, anchors: [萊蕪, 金鄉, 乾封, 泗水, 任城], aliases: [{name: 魯郡}]}
+  - {id: tang741.hai, name: 海州, zhou: 海岱, seat: 朐山, anchors: [沭陽, 懷仁], aliases: [{name: 東海郡}]}
+  - {id: tang741.yi, name: 沂州, zhou: 海岱, seat: 臨沂, anchors: [新泰, 沂水, 費], aliases: [{name: 琅邪郡}]}
+  - {id: tang741.mi, name: 密州, zhou: 海岱, seat: 諸城, anchors: [莒, 高密], aliases: [{name: 高密郡}]}
+  # 河東道
+  - {id: tang741.pu-hedong, name: 蒲州, zhou: 河東道, seat: 河東, anchors: [稷山, 安邑, 寶鼎, 永樂, 萬泉], aliases: [{name: 河東郡}, {name: 河中府}]}
+  - {id: tang741.jin, name: 晉州, zhou: 河東道, seat: 臨汾, anchors: [冀氏, 汾西, 岳陽, 神山, 趙城], aliases: [{name: 平陽郡}]}
+  - {id: tang741.jiang, name: 絳州, zhou: 河東道, seat: 正平, anchors: [垣, 翼城, 絳, 聞喜, 太平], aliases: [{name: 絳郡}]}
+  - {id: tang741.ci, name: 慈州, zhou: 河東道, seat: 吉昌, anchors: [文城, 仵城], aliases: [{name: 文城郡}]}
+  - {id: tang741.xi, name: 隰州, zhou: 河東道, seat: 隰川, anchors: [溫泉, 永和, 石樓], aliases: [{name: 大寧郡}]}
+  - {id: tang741.taiyuan, name: 太原府, zhou: 河東道, seat: 太原, anchors: [樂平, 陽曲, 祁, 交城, 榆次], aliases: [{name: 太原郡}]}
+  - {id: tang741.fen, name: 汾州, zhou: 河東道, seat: 西河, anchors: [平遙, 介休], aliases: [{name: 西河郡}]}
+  - {id: tang741.qin, name: 沁州, zhou: 河東道, seat: 沁源, anchors: [綿上, 和川], aliases: [{name: 陽城郡}]}
+  - {id: tang741.liao, name: 遼州, zhou: 河東道, seat: 遼山, anchors: [平城], aliases: [{name: 樂平郡}]}
+  - {id: tang741.lan, name: 嵐州, zhou: 河東道, seat: 宜芳, anchors: [合河, 靜樂], aliases: [{name: 樓煩郡}]}
+  - {id: tang741.shi, name: 石州, zhou: 河東道, seat: 離石, anchors: [臨泉, 定胡, 方山], aliases: [{name: 昌化郡}]}
+  - {id: tang741.xin, name: 忻州, zhou: 河東道, seat: 秀容, anchors: [定襄], aliases: [{name: 定襄郡}]}
+  - {id: tang741.dai, name: 代州, zhou: 河東道, seat: 雁門|鴈門, anchors: [唐林, 五臺, 繁畤], aliases: [{name: 鴈門郡}]}
+  - {id: tang741.yun-hedong, name: 雲州, zhou: 河東道, seat: 雲中, aliases: [{name: 雲中郡}]}
+  - {id: tang741.shuo, name: 朔州, zhou: 河東道, seat: 善陽, aliases: [{name: 馬邑郡}]}
+  - {id: tang741.wei, name: 蔚州, zhou: 河東道, seat: 靈丘, anchors: [飛狐], aliases: [{name: 興唐郡}]}
+  - {id: tang741.lu, name: 潞州, zhou: 河東道, seat: 上黨, anchors: [武鄉, 涉, 銅鞮, 襄垣, 黎城], aliases: [{name: 上黨郡}]}
+  - {id: tang741.ze, name: 澤州, zhou: 河東道, seat: 晉城, anchors: [沁水, 陵川, 端氏], aliases: [{name: 高平郡}]}
+  # 河北道
+  - {id: tang741.huai, name: 懷州, zhou: 河北道, seat: 河內, anchors: [獲嘉, 武德], aliases: [{name: 河內郡}]}
+  - {id: tang741.wei-hebei, name: 魏州, zhou: 河北道, seat: 貴鄉, anchors: [臨河, 宗城, 成安, 朝城, 冠氏], aliases: [{name: 魏郡}]}
+  - {id: tang741.bo-hebei, name: 博州, zhou: 河北道, seat: 聊城, anchors: [武水, 堂邑], aliases: [{name: 博平郡}]}
+  - {id: tang741.xiang, name: 相州, zhou: 河北道, seat: 安陽, anchors: [林慮, 臨漳, 湯陰], aliases: [{name: 鄴郡}]}
+  - {id: tang741.wei-ji, name: 衛州, zhou: 河北道, seat: 汲, anchors: [黎陽, 共城], aliases: [{name: 汲郡}]}
+  - {id: tang741.bei, name: 貝州, zhou: 河北道, seat: 清河, anchors: [漳南, 夏津, 臨清, 武城], aliases: [{name: 清河郡}]}
+  - {id: tang741.xing, name: 邢州, zhou: 河北道, seat: 龍岡, anchors: [鉅鹿, 堯山, 平鄉, 南和, 內丘], aliases: [{name: 鉅鹿郡}]}
+  - {id: tang741.ming, name: 洺州, zhou: 河北道, seat: 永年, anchors: [曲周, 臨洺, 肥鄉, 雞澤], aliases: [{name: 廣平郡}]}
+  - {id: tang741.heng, name: 恆州, zhou: 河北道, seat: 真定, anchors: [井陘, 鼓城, 行唐, 欒城, 靈壽], aliases: [{name: 常山郡}]}
+  - {id: tang741.ji, name: 冀州, zhou: 河北道, seat: 信都, anchors: [蓨, 堂陽, 南宮, 衡水], aliases: [{name: 信都郡}]}
+  - {id: tang741.shen, name: 深州, zhou: 河北道, seat: 陸澤, anchors: [樂壽, 饒陽, 安平], aliases: [{name: 饒陽郡}]}
+  - {id: tang741.zhao, name: 趙州, zhou: 河北道, seat: 平棘, anchors: [昭慶, 贊皇, 柏鄉], aliases: [{name: 趙郡}]}
+  - {id: tang741.cang, name: 滄州, zhou: 河北道, seat: 清池, anchors: [樂陵, 鹽山, 長蘆], aliases: [{name: 景城郡}]}
+  - {id: tang741.de, name: 德州, zhou: 河北道, seat: 安德, anchors: [平昌, 平原], aliases: [{name: 平原郡}]}
+  - {id: tang741.ding, name: 定州, zhou: 河北道, seat: 安喜, anchors: [深澤, 北平, 義豐, 唐, 新樂], aliases: [{name: 博陵郡}]}
+  # 幽燕
+  - {id: tang741.yi-hebei, name: 易州, zhou: 幽燕, seat: 易, anchors: [滿城, 遂城], aliases: [{name: 上谷郡}]}
+  - {id: tang741.you-hebei, name: 幽州, zhou: 幽燕, seat: 薊, anchors: [武清, 永清], aliases: [{name: 范陽郡}]}
+  # 河北道
+  - {id: tang741.ying-hebei, name: 瀛州, zhou: 河北道, seat: 河間, anchors: [景城, 高陽], aliases: [{name: 河間郡}]}
+  - {id: tang741.mo, name: 鄚州, zhou: 河北道, seat: 鄚|莫, anchors: [清苑], aliases: [{name: 文安郡}, {name: 莫州}]}
+  # 幽燕
+  - {id: tang741.ping, name: 平州, zhou: 幽燕, seat: 盧龍, aliases: [{name: 北平郡}]}
+  - {id: tang741.gui, name: 媯州, zhou: 幽燕, seat: 懷戎, aliases: [{name: 媯川郡}]}
+  - {id: tang741.tan, name: 檀州, zhou: 幽燕, seat: 密雲, aliases: [{name: 密雲郡}]}
+  - {id: tang741.ji-hebei, name: 薊州, zhou: 幽燕, seat: 漁陽, anchors: [三河], aliases: [{name: 漁陽郡}]}
+  - {id: tang741.ying-liaoxi, name: 營州, zhou: 幽燕, seat: 柳城, aliases: [{name: 柳城郡}]}
+  # 荊襄
+  - {id: tang741.jing-shannan, name: 荊州, zhou: 荊襄, seat: 江陵, anchors: [長林, 石首, 枝江, 當陽], aliases: [{name: 江陵郡}, {name: 江陵府}]}
+  - {id: tang741.xia-shannan, name: 峽州, zhou: 荊襄, seat: 夷陵, anchors: [遠安, 宜都, 長陽], aliases: [{name: 夷陵郡}]}
+  - {id: tang741.gui-shannan, name: 歸州, zhou: 荊襄, seat: 秭歸, anchors: [巴東], aliases: [{name: 巴東郡}]}
+  # 漢中
+  - {id: tang741.kui, name: 夔州, zhou: 漢中, seat: 奉節, anchors: [雲安, 大昌, 巫山], aliases: [{name: 雲安郡}]}
+  # 荊襄
+  - {id: tang741.li, name: 澧州, zhou: 荊襄, seat: 澧陽, anchors: [慈利, 安鄉, 石門], aliases: [{name: 澧陽郡}]}
+  - {id: tang741.lang, name: 朗州, zhou: 荊襄, seat: 武陵, aliases: [{name: 武陵郡}]}
+  # 漢中
+  - {id: tang741.zhong, name: 忠州, zhou: 漢中, seat: 臨江, anchors: [墊江, 豐都, 南賓], aliases: [{name: 南賓郡}]}
+  - {id: tang741.fu-shannan, name: 涪州, zhou: 漢中, seat: 涪陵, anchors: [賓化, 武龍, 溫山], aliases: [{name: 涪陵郡}]}
+  - {id: tang741.wan, name: 萬州, zhou: 漢中, seat: 南浦, anchors: [武寧], aliases: [{name: 南浦郡}]}
+  # 荊襄
+  - {id: tang741.xiang-shannan, name: 襄州, zhou: 荊襄, seat: 襄陽, anchors: [樂鄉, 穀城, 南漳, 宜城], aliases: [{name: 襄陽郡}]}
+  - {id: tang741.tang, name: 唐州, zhou: 荊襄, seat: 比陽, anchors: [方城, 湖陽, 泌陽, 慈丘, 平氏], aliases: [{name: 淮安郡}]}
+  - {id: tang741.sui-han, name: 隨州, zhou: 荊襄, seat: 隨, anchors: [唐城], aliases: [{name: 漢東郡}]}
+  - {id: tang741.deng-shannan, name: 鄧州, zhou: 荊襄, seat: 穰, anchors: [內鄉, 南陽, 臨湍, 菊潭], aliases: [{name: 南陽郡}]}
+  - {id: tang741.jun, name: 均州, zhou: 荊襄, seat: 武當, anchors: [豐利, 鄖鄉], aliases: [{name: 武當郡}]}
+  - {id: tang741.fang-shannan, name: 房州, zhou: 荊襄, seat: 房陵, anchors: [上庸, 永清, 竹山], aliases: [{name: 房陵郡}]}
+  - {id: tang741.fu-jingchu, name: 復州, zhou: 荊襄, seat: 沔陽, anchors: [監利], aliases: [{name: 竟陵郡}]}
+  - {id: tang741.ying-shannan, name: 郢州, zhou: 荊襄, seat: 長壽, anchors: [富水, 京山], aliases: [{name: 富水郡}]}
+  # 漢中
+  - {id: tang741.jin-shannan, name: 金州, zhou: 漢中, seat: 西城, anchors: [石泉, 淯陽, 洵陽, 平利], aliases: [{name: 漢陰郡}]}
+  - {id: tang741.liang, name: 梁州, zhou: 漢中, seat: 南鄭, anchors: [三泉, 西], aliases: [{name: 漢中郡}, {name: 興元府}]}
+  - {id: tang741.yang, name: 洋州, zhou: 漢中, seat: 興道, anchors: [黃金, 西鄉], aliases: [{name: 洋川郡}]}
+  - {id: tang741.li-shannan, name: 利州, zhou: 漢中, seat: 綿谷, anchors: [嘉川, 葭萌], aliases: [{name: 益昌郡}]}
+  - {id: tang741.feng-shannan, name: 鳳州, zhou: 漢中, seat: 梁泉, aliases: [{name: 河池郡}]}
+  - {id: tang741.xing-shannan, name: 興州, zhou: 漢中, seat: 順政, anchors: [長舉], aliases: [{name: 順政郡}]}
+  - {id: tang741.cheng, name: 成州, zhou: 漢中, seat: 同谷, aliases: [{name: 同谷郡}]}
+  - {id: tang741.wen, name: 文州, zhou: 漢中, seat: 曲水, aliases: [{name: 陰平郡}]}
+  - {id: tang741.fu-diexi, name: 扶州, zhou: 漢中, seat: 同昌, aliases: [{name: 同昌郡}]}
+  - {id: tang741.ji-shannan, name: 集州, zhou: 漢中, seat: 難江, anchors: [大牟], aliases: [{name: 符陽郡}]}
+  - {id: tang741.bi, name: 壁州, zhou: 漢中, seat: 通江, anchors: [東巴, 白石], aliases: [{name: 始寧郡}]}
+  - {id: tang741.ba, name: 巴州, zhou: 漢中, seat: 化城, anchors: [七盤, 始寧], aliases: [{name: 清化郡}]}
+  - {id: tang741.peng, name: 蓬州, zhou: 漢中, seat: 大寅, anchors: [朗池], aliases: [{name: 蓬山郡}]}
+  - {id: tang741.tong-shannan, name: 通州, zhou: 漢中, seat: 通川, anchors: [宣漢, 新寧, 永穆, 東鄉, 石鼓], aliases: [{name: 通川郡}]}
+  - {id: tang741.kai, name: 開州, zhou: 漢中, seat: 盛山, anchors: [新浦], aliases: [{name: 盛山郡}]}
+  - {id: tang741.lang-shannan, name: 閬州, zhou: 漢中, seat: 閬中, anchors: [新政, 岐坪, 西水, 新井, 蒼溪], aliases: [{name: 閬中郡}]}
+  - {id: tang741.guo-shannan, name: 果州, zhou: 漢中, seat: 南充, anchors: [岳池, 相如, 流溪, 西充], aliases: [{name: 南充郡}]}
+  - {id: tang741.qu, name: 渠州, zhou: 漢中, seat: 流江, anchors: [渠江], aliases: [{name: 潾山郡}]}
+  # 隴右道
+  - {id: tang741.qin-longyou, name: 秦州, zhou: 隴右道, seat: 成紀, anchors: [長道, 伏羌], aliases: [{name: 天水郡}]}
+  - {id: tang741.he, name: 河州, zhou: 隴右道, seat: 枹罕, anchors: [鳳林], aliases: [{name: 安昌郡}]}
+  - {id: tang741.wei-longyou, name: 渭州, zhou: 隴右道, seat: 襄武, anchors: [渭源, 鄣], aliases: [{name: 隴西郡}]}
+  - {id: tang741.shan-longyou, name: 鄯州, zhou: 隴右道, seat: 湟水, aliases: [{name: 西平郡}]}
+  - {id: tang741.lan-longyou, name: 蘭州, zhou: 隴右道, seat: 五泉, aliases: [{name: 金城郡}]}
+  - {id: tang741.lin, name: 臨州, zhou: 隴右道, seat: 狄道, aliases: [{name: 狄道郡}]}
+  - {id: tang741.jie, name: 階州, zhou: 隴右道, seat: 將利, aliases: [{name: 武都郡}]}
+  - {id: tang741.tao, name: 洮州, zhou: 隴右道, seat: 臨潭, aliases: [{name: 臨洮郡}]}
+  - {id: tang741.min, name: 岷州, zhou: 隴右道, seat: 溢樂, anchors: [祐川], aliases: [{name: 和政郡}]}
+  - {id: tang741.kuo, name: 廓州, zhou: 隴右道, seat: 廣威, aliases: [{name: 寧塞郡}]}
+  - {id: tang741.die, name: 疊州, zhou: 隴右道, seat: 合川, aliases: [{name: 合川郡}]}
+  - {id: tang741.dang, name: 宕州, zhou: 隴右道, seat: 懷道, aliases: [{name: 懷道郡}]}
+  # 河西
+  - {id: tang741.liang-longyou, name: 涼州, zhou: 河西, seat: 姑臧, anchors: [天寶], aliases: [{name: 武威郡}]}
+  - {id: tang741.sha, name: 沙州, zhou: 河西, seat: 敦煌|燉煌, aliases: [{name: 燉煌郡}]}
+  - {id: tang741.gua, name: 瓜州, zhou: 河西, seat: 晉昌, aliases: [{name: 晉昌郡}]}
+  - {id: tang741.gan, name: 甘州, zhou: 河西, seat: 張掖, anchors: [刪丹], aliases: [{name: 張掖郡}]}
+  - {id: tang741.su, name: 肅州, zhou: 河西, seat: 酒泉, anchors: [玉門], aliases: [{name: 酒泉郡}]}
+  # 西域
+  - {id: tang741.yi-longyou, name: 伊州, zhou: 西域, seat: 伊吾, aliases: [{name: 伊吾郡}], anchors: [納職, 柔遠]}
+  - {id: tang741.xi-longyou, name: 西州, zhou: 西域, seat: 高昌, aliases: [{name: 交河郡}], anchors: [交河渠北]}
+  - {id: tang741.ting, name: 庭州, zhou: 西域, seat: 金滿, aliases: [{name: 北庭都護府}], anchors: [輪臺]}
+  # 淮南道
+  - {id: tang741.yang-huainan, name: 揚州, zhou: 淮南道, seat: 江都, anchors: [六合, 高郵, 天長], aliases: [{name: 廣陵郡}]}
+  - {id: tang741.chu, name: 楚州, zhou: 淮南道, seat: 山陽, anchors: [鹽城, 淮陰], aliases: [{name: 淮陰郡}]}
+  - {id: tang741.chu-qingliu, name: 滁州, zhou: 淮南道, seat: 清流, anchors: [永陽], aliases: [{name: 永陽郡}]}
+  - {id: tang741.he-huainan, name: 和州, zhou: 淮南道, seat: 歷陽, anchors: [含山, 烏江], aliases: [{name: 歷陽郡}]}
+  - {id: tang741.shou, name: 壽州, zhou: 淮南道, seat: 壽春, anchors: [霍山, 盛唐, 安豐], aliases: [{name: 壽春郡}]}
+  - {id: tang741.lu-huainan, name: 廬州, zhou: 淮南道, seat: 合肥, anchors: [廬江, 巢, 舒城], aliases: [{name: 廬江郡}]}
+  - {id: tang741.shu, name: 舒州, zhou: 淮南道, seat: 懷寧, anchors: [宿松, 望江, 太湖], aliases: [{name: 同安郡}]}
+  - {id: tang741.guang, name: 光州, zhou: 淮南道, seat: 定城, anchors: [固始, 殷城, 仙居], aliases: [{name: 弋陽郡}]}
+  - {id: tang741.qi-huainan, name: 蘄州, zhou: 淮南道, seat: 蘄春, anchors: [黃梅, 蘄水, 廣濟], aliases: [{name: 蘄春郡}]}
+  - {id: tang741.an, name: 安州, zhou: 淮南道, seat: 安陸, anchors: [應山, 應城, 吉陽], aliases: [{name: 安陸郡}]}
+  - {id: tang741.huang, name: 黃州, zhou: 淮南道, seat: 黃岡, anchors: [麻城, 黃陂], aliases: [{name: 齊安郡}]}
+  - {id: tang741.shen-huainan, name: 申州, zhou: 淮南道, seat: 義陽, aliases: [{name: 義陽郡}]}
+  # 江南東道
+  - {id: tang741.run, name: 潤州, zhou: 江南東道, seat: 丹徒, anchors: [延陵], aliases: [{name: 丹楊郡}]}
+  - {id: tang741.chang, name: 常州, zhou: 江南東道, seat: 晉陵, anchors: [義興, 無錫, 江陰], aliases: [{name: 晉陵郡}]}
+  - {id: tang741.su-jiangnan, name: 蘇州, zhou: 江南東道, seat: 吳, anchors: [海鹽, 華亭, 嘉興], aliases: [{name: 吳郡}]}
+  - {id: tang741.hu, name: 湖州, zhou: 江南東道, seat: 烏程, anchors: [武康, 安吉, 長城], aliases: [{name: 吳興郡}]}
+  - {id: tang741.hang, name: 杭州, zhou: 江南東道, seat: 錢塘, anchors: [唐山, 新城, 臨安, 鹽官, 富陽], aliases: [{name: 餘杭郡}]}
+  - {id: tang741.mu, name: 睦州, zhou: 江南東道, seat: 建德, anchors: [遂安, 分水, 壽昌], aliases: [{name: 新定郡}]}
+  - {id: tang741.yue, name: 越州, zhou: 江南東道, seat: 會稽, anchors: [餘姚, 剡, 諸暨, 蕭山], aliases: [{name: 會稽郡}]}
+  - {id: tang741.ming-jiangnan, name: 明州, zhou: 江南東道, seat: 鄮, anchors: [象山, 奉化], aliases: [{name: 餘姚郡}]}
+  - {id: tang741.qu-jiangnan, name: 衢州, zhou: 江南東道, seat: 西安, anchors: [須江, 常山], aliases: [{name: 信安郡}]}
+  - {id: tang741.chu-jiangnan, name: 處州, zhou: 江南東道, seat: 括蒼, anchors: [遂昌, 青田, 縉雲], aliases: [{name: 縉雲郡}]}
+  - {id: tang741.wu, name: 婺州, zhou: 江南東道, seat: 金華, anchors: [東陽, 永康, 蘭溪], aliases: [{name: 東陽郡}]}
+  - {id: tang741.wen-jiangnan, name: 溫州, zhou: 江南東道, seat: 永嘉, anchors: [橫陽, 樂成], aliases: [{name: 永嘉郡}]}
+  - {id: tang741.tai, name: 台州, zhou: 江南東道, seat: 臨海, anchors: [寧海, 樂安, 唐興, 黃巖], aliases: [{name: 臨海郡}]}
+  - {id: tang741.fu-jiangnan, name: 福州, zhou: 江南東道, seat: 閩, anchors: [長溪, 尤溪, 古田, 福唐, 連江], aliases: [{name: 長樂郡}]}
+  - {id: tang741.jian, name: 建州, zhou: 江南東道, seat: 建安, anchors: [浦城, 將樂, 邵武, 建陽], aliases: [{name: 建安郡}]}
+  - {id: tang741.quan, name: 泉州, zhou: 江南東道, seat: 晉江, anchors: [莆田], aliases: [{name: 清源郡}]}
+  # 江南西道
+  - {id: tang741.ting-jiangnan, name: 汀州, zhou: 江南西道, seat: 長汀, anchors: [寧化], aliases: [{name: 臨汀郡}]}
+  # 江南東道
+  - {id: tang741.zhang, name: 漳州, zhou: 江南東道, seat: 龍溪, anchors: [漳浦], aliases: [{name: 漳浦郡}]}
+  - {id: tang741.xuan, name: 宣州, zhou: 江南東道, seat: 宣城, anchors: [太平, 當塗, 涇, 寧國, 南陵], aliases: [{name: 宣城郡}]}
+  - {id: tang741.she, name: 歙州, zhou: 江南東道, seat: 歙, anchors: [婺源], aliases: [{name: 新安郡}]}
+  # 江南西道
+  - {id: tang741.hong, name: 洪州, zhou: 江南西道, seat: 豫章|南昌, anchors: [高安, 建昌, 豐城, 新吳], aliases: [{name: 豫章郡}]}
+  - {id: tang741.jiang-jiangnan, name: 江州, zhou: 江南西道, seat: 潯陽, anchors: [彭澤, 都昌], aliases: [{name: 潯陽郡}]}
+  - {id: tang741.e, name: 鄂州, zhou: 江南西道, seat: 江夏, anchors: [永興, 蒲圻, 武昌, 汊川], aliases: [{name: 江夏郡}]}
+  - {id: tang741.yue-jiangnan, name: 岳州, zhou: 江南西道, seat: 巴陵, anchors: [湘陰, 華容], aliases: [{name: 巴陵郡}]}
+  - {id: tang741.rao, name: 饒州, zhou: 江南西道, seat: 鄱陽, anchors: [樂平, 浮梁], aliases: [{name: 鄱陽郡}]}
+  - {id: tang741.qian, name: 虔州, zhou: 江南西道, seat: 贛|灨, anchors: [大庾, 信豐, 雩都, 南康], aliases: [{name: 南康郡}]}
+  - {id: tang741.ji-jiangnan, name: 吉州, zhou: 江南西道, seat: 廬陵, anchors: [新淦, 安福], aliases: [{name: 廬陵郡}]}
+  - {id: tang741.yuan-jiangnan, name: 袁州, zhou: 江南西道, seat: 宜春, aliases: [{name: 宜春郡}]}
+  - {id: tang741.fu-linchuan, name: 撫州, zhou: 江南西道, seat: 臨川, anchors: [南豐, 南城, 崇仁], aliases: [{name: 臨川郡}]}
+  - {id: tang741.tan-jiangnan, name: 潭州, zhou: 江南西道, seat: 長沙, anchors: [醴陵, 益陽, 湘鄉, 瀏陽, 湘潭], aliases: [{name: 長沙郡}]}
+  - {id: tang741.heng-jiangnan, name: 衡州, zhou: 江南西道, seat: 衡陽, anchors: [茶陵, 耒陽, 衡山, 常寧, 攸], aliases: [{name: 衡陽郡}]}
+  - {id: tang741.yong, name: 永州, zhou: 江南西道, seat: 零陵, anchors: [湘源], aliases: [{name: 零陵郡}]}
+  - {id: tang741.dao, name: 道州, zhou: 江南西道, seat: 弘道, anchors: [江華, 永明, 延唐], aliases: [{name: 江華郡}]}
+  - {id: tang741.chen-jiangnan, name: 郴州, zhou: 江南西道, seat: 郴, anchors: [藍山, 義昌, 義章, 高亭, 平陽], aliases: [{name: 桂陽郡}]}
+  - {id: tang741.shao, name: 邵州, zhou: 江南西道, seat: 邵陽, anchors: [武岡], aliases: [{name: 邵陽郡}]}
+  # 黔中道
+  - {id: tang741.qian-jiangnan, name: 黔州, zhou: 黔中道, seat: 彭水, anchors: [黔江], aliases: [{name: 黔中郡}]}
+  - {id: tang741.chen-yuanling, name: 辰州, zhou: 黔中道, seat: 沅陵, anchors: [麻陽, 溆浦, 辰溪], aliases: [{name: 盧溪郡}]}
+  - {id: tang741.jin-jiangnan, name: 錦州, zhou: 黔中道, seat: 盧陽, anchors: [洛浦, 渭陽], aliases: [{name: 盧陽郡}]}
+  - {id: tang741.shi-jiangnan, name: 施州, zhou: 黔中道, seat: 清江, anchors: [建始], aliases: [{name: 清化郡}]}
+  - {id: tang741.yi-jiangnan, name: 夷州, zhou: 黔中道, seat: 綏陽, anchors: [洋川, 都上], aliases: [{name: 義泉郡}]}
+  - {id: tang741.bo-jiangnan, name: 播州, zhou: 黔中道, seat: 遵義, anchors: [帶水], aliases: [{name: 播川郡}]}
+  - {id: tang741.si-jiangnan, name: 思州, zhou: 黔中道, seat: 務川, anchors: [思王], aliases: [{name: 寧夷郡}]}
+  - {id: tang741.fei, name: 費州, zhou: 黔中道, seat: 涪川, anchors: [扶陽], aliases: [{name: 涪川郡}]}
+  - {id: tang741.nan, name: 南州, zhou: 黔中道, seat: 南川, aliases: [{name: 南川郡}]}
+  - {id: tang741.xi-jiangnan, name: 溪州, zhou: 黔中道, seat: 大鄉, aliases: [{name: 靈溪郡}]}
+  - {id: tang741.zhen, name: 溱州, zhou: 黔中道, seat: 榮懿, aliases: [{name: 溱溪郡}]}
+  # 劍南道
+  - {id: tang741.yi-jiannan, name: 益州, zhou: 劍南道, seat: 成都, anchors: [新繁, 靈池], aliases: [{name: 蜀郡}, {name: 成都府}]}
+  - {id: tang741.peng-jiannan, name: 彭州, zhou: 劍南道, seat: 九隴, anchors: [導江], aliases: [{name: 濛陽郡}]}
+  - {id: tang741.shu-jiannan, name: 蜀州, zhou: 劍南道, seat: 晉原, anchors: [新津], aliases: [{name: 唐安郡}]}
+  - {id: tang741.han, name: 漢州, zhou: 劍南道, seat: 雒, anchors: [綿竹, 德陽, 什邡, 金堂], aliases: [{name: 德陽郡}]}
+  - {id: tang741.jia, name: 嘉州, zhou: 劍南道, seat: 龍遊, anchors: [犍為, 羅目], aliases: [{name: 犍為郡}]}
+  - {id: tang741.mei, name: 眉州, zhou: 劍南道, seat: 通義, anchors: [洪雅, 丹稜, 青神], aliases: [{name: 通義郡}]}
+  - {id: tang741.qiong, name: 邛州, zhou: 劍南道, seat: 臨邛, anchors: [蒲江, 依政, 火井, 大邑], aliases: [{name: 臨邛郡}]}
+  - {id: tang741.jian-jiannan, name: 簡州, zhou: 劍南道, seat: 陽安, anchors: [金水], aliases: [{name: 陽安郡}]}
+  - {id: tang741.zi-jiannan, name: 資州, zhou: 劍南道, seat: 盤石, anchors: [內江, 清溪, 月山, 丹山, 龍水], aliases: [{name: 資陽郡}]}
+  - {id: tang741.xi-jian-nan, name: 嶲州, zhou: 劍南道, seat: 越嶲, anchors: [會川, 昌明], aliases: [{name: 越巂郡}]}
+  - {id: tang741.ya, name: 雅州, zhou: 劍南道, seat: 嚴道, anchors: [百丈, 榮經, 盧山], aliases: [{name: 盧山郡}]}
+  - {id: tang741.li-jiannan, name: 黎州, zhou: 劍南道, seat: 漢源, anchors: [飛越], aliases: [{name: 洪源郡}]}
+  - {id: tang741.mao, name: 茂州, zhou: 劍南道, seat: 汶山, anchors: [石泉, 汶川], aliases: [{name: 通化郡}]}
+  - {id: tang741.yi-min, name: 翼州, zhou: 劍南道, seat: 衞山, anchors: [翼水], aliases: [{name: 臨翼郡}]}
+  - {id: tang741.wei-jiannan, name: 維州, zhou: 劍南道, seat: 薛城, aliases: [{name: 維川郡}]}
+  - {id: tang741.rong, name: 戎州, zhou: 劍南道, seat: 僰道, anchors: [南溪], aliases: [{name: 南溪郡}]}
+  - {id: tang741.yao, name: 姚州, zhou: 劍南道, seat: 姚城, anchors: [瀘南], aliases: [{name: 雲南郡}]}
+  - {id: tang741.song-jiannan, name: 松州, zhou: 劍南道, seat: 嘉誠, anchors: [平康], aliases: [{name: 交川郡}]}
+  - {id: tang741.dang-jiannan, name: 當州, zhou: 劍南道, seat: 通軌, anchors: [利和], aliases: [{name: 江源郡}]}
+  - {id: tang741.xi-jiannan, name: 悉州, zhou: 劍南道, seat: 左封, aliases: [{name: 歸誠郡}]}
+  - {id: tang741.jing-jiannan, name: 靜州, zhou: 劍南道, seat: 悉唐, aliases: [{name: 靜川郡}]}
+  - {id: tang741.zhe, name: 柘州, zhou: 劍南道, seat: 柘, aliases: [{name: 蓬山郡}]}
+  - {id: tang741.gong, name: 恭州, zhou: 劍南道, seat: 廣平, aliases: [{name: 恭化郡}]}
+  - {id: tang741.feng-jiannan, name: 奉州, zhou: 劍南道, seat: 定廉, aliases: [{name: 天保郡}]}
+  - {id: tang741.zi-qixian, name: 梓州, zhou: 劍南道, seat: 郪, anchors: [永泰, 涪城, 玄武, 射洪], aliases: [{name: 梓潼郡}]}
+  - {id: tang741.sui-jiannan, name: 遂州, zhou: 劍南道, seat: 方義, anchors: [蓬溪, 青石, 長江], aliases: [{name: 遂寧郡}]}
+  - {id: tang741.mian, name: 綿州, zhou: 劍南道, seat: 巴西, anchors: [龍安, 鹽泉, 羅江, 魏城], aliases: [{name: 巴西郡}]}
+  - {id: tang741.jian-puan, name: 劍州, zhou: 劍南道, seat: 普安, anchors: [梓潼, 武連], aliases: [{name: 普安郡}]}
+  - {id: tang741.he-jiannan, name: 合州, zhou: 劍南道, seat: 石鏡, aliases: [{name: 巴川郡}]}
+  - {id: tang741.long-jiannan, name: 龍州, zhou: 劍南道, seat: 江油, anchors: [清川], aliases: [{name: 應靈郡}]}
+  - {id: tang741.pu-jiannan, name: 普州, zhou: 劍南道, seat: 安岳, anchors: [安居, 崇龕, 普康, 普慈], aliases: [{name: 安岳郡}]}
+  - {id: tang741.yu, name: 渝州, zhou: 劍南道, seat: 巴, anchors: [江津, 南平], aliases: [{name: 南平郡}]}
+  - {id: tang741.ling-jiannan, name: 陵州, zhou: 劍南道, seat: 仁壽, anchors: [井研, 籍, 貴平], aliases: [{name: 仁壽郡}]}
+  - {id: tang741.rong-jiannan, name: 榮州, zhou: 劍南道, seat: 旭川, anchors: [和義, 應靈, 威遠, 公井], aliases: [{name: 和義郡}]}
+  - {id: tang741.lu-jiannan, name: 瀘州, zhou: 劍南道, seat: 瀘川, anchors: [富義, 合江, 江安], aliases: [{name: 瀘川郡}]}
+  # 嶺南道
+  - {id: tang741.guang-lingnan, name: 廣州, zhou: 嶺南道, seat: 南海, anchors: [懷集, 湞陽, 義寧, 新會, 清遠], aliases: [{name: 南海郡}]}
+  - {id: tang741.shao-lingnan, name: 韶州, zhou: 嶺南道, seat: 曲江, anchors: [湞昌, 樂昌, 仁化, 始興], aliases: [{name: 始興郡}]}
+  - {id: tang741.xun, name: 循州, zhou: 嶺南道, seat: 歸善, anchors: [雷鄉, 海豐, 河源], aliases: [{name: 海豐郡}]}
+  - {id: tang741.chao, name: 潮州, zhou: 嶺南道, seat: 海陽, anchors: [程鄉], aliases: [{name: 潮陽郡}]}
+  - {id: tang741.kang, name: 康州, zhou: 嶺南道, seat: 端溪, anchors: [悅城, 都城], aliases: [{name: 晉康郡}]}
+  - {id: tang741.long-lingnan, name: 瀧州, zhou: 嶺南道, seat: 瀧水, anchors: [建水], aliases: [{name: 開陽郡}]}
+  - {id: tang741.duan, name: 端州, zhou: 嶺南道, seat: 高要, anchors: [平興], aliases: [{name: 高要郡}]}
+  - {id: tang741.xin-lingnan, name: 新州, zhou: 嶺南道, seat: 新興, aliases: [{name: 新興郡}]}
+  - {id: tang741.feng-lingnan, name: 封州, zhou: 嶺南道, seat: 封川, anchors: [開建], aliases: [{name: 臨封郡}]}
+  # 桂邕
+  - {id: tang741.pan, name: 潘州, zhou: 桂邕, seat: 茂名, anchors: [南巴, 潘水], aliases: [{name: 南潘郡}]}
+  # 嶺南道
+  - {id: tang741.chun, name: 春州, zhou: 嶺南道, seat: 陽春, aliases: [{name: 南陵郡}]}
+  - {id: tang741.qin-lingnan, name: 勤州, zhou: 嶺南道, seat: 銅陵, anchors: [富林], aliases: [{name: 雲浮郡}]}
+  # 桂邕
+  - {id: tang741.luo, name: 羅州, zhou: 桂邕, seat: 廉江, anchors: [吳川, 零綠], aliases: [{name: 招義郡}]}
+  - {id: tang741.bian-lingnan, name: 辯州, zhou: 桂邕, seat: 石龍, anchors: [陵羅], aliases: [{name: 陵水郡}]}
+  - {id: tang741.gao, name: 高州, zhou: 桂邕, seat: 良德, aliases: [{name: 高涼郡}]}
+  # 嶺南道
+  - {id: tang741.en, name: 恩州, zhou: 嶺南道, seat: 恩平, anchors: [杜陵, 陽江], aliases: [{name: 恩平郡}]}
+  # 桂邕
+  - {id: tang741.lei, name: 雷州, zhou: 桂邕, seat: 海康, anchors: [徐聞], aliases: [{name: 海康郡}]}
+  - {id: tang741.ya-lingnan, name: 崖州, zhou: 桂邕, seat: 舍城, anchors: [澄邁], aliases: [{name: 珠崖郡}]}
+  - {id: tang741.qiong-lingnan, name: 瓊州, zhou: 桂邕, seat: 瓊山, anchors: [臨高, 曾口], aliases: [{name: 瓊山郡}]}
+  - {id: tang741.zhen-lingnan, name: 振州, zhou: 桂邕, seat: 寧遠, anchors: [吉陽, 延德, 臨川], aliases: [{name: 延德郡}]}
+  - {id: tang741.dan-lingnan, name: 儋州, zhou: 桂邕, seat: 義倫, anchors: [感恩, 昌化, 富羅], aliases: [{name: 昌化郡}]}
+  - {id: tang741.wanan, name: 萬安州, zhou: 桂邕, seat: 萬安, anchors: [陵水], aliases: [{name: 萬安郡}]}
+  - {id: tang741.yong-lingnan, name: 邕州, zhou: 桂邕, seat: 宣化, anchors: [武緣, 如和, 晉興], aliases: [{name: 朗寧郡}]}
+  - {id: tang741.cheng-lingnan, name: 澄州, zhou: 桂邕, seat: 上林, anchors: [賀水], aliases: [{name: 賀水郡}]}
+  - {id: tang741.bin-lingnan, name: 賓州, zhou: 桂邕, seat: 嶺方, aliases: [{name: 嶺方郡}]}
+  - {id: tang741.heng-lingnan, name: 橫州, zhou: 桂邕, seat: 寧浦, aliases: [{name: 寧浦郡}]}
+  - {id: tang741.xun-lingnan, name: 潯州, zhou: 桂邕, seat: 桂平, anchors: [大賓], aliases: [{name: 潯江郡}]}
+  - {id: tang741.luan, name: 巒州, zhou: 桂邕, seat: 永定, anchors: [靈竹], aliases: [{name: 永定郡}]}
+  - {id: tang741.qin-qinjiang, name: 欽州, zhou: 桂邕, seat: 欽江, anchors: [遵化, 內亭], aliases: [{name: 寧越郡}]}
+  - {id: tang741.gui-lingnan, name: 貴州, zhou: 桂邕, seat: 鬱林, anchors: [義山, 潮水], aliases: [{name: 懷澤郡}]}
+  - {id: tang741.gong-lingnan, name: 龔州, zhou: 桂邕, seat: 平南, anchors: [大同, 隋建], aliases: [{name: 臨江郡}]}
+  - {id: tang741.xiang-lingnan, name: 象州, zhou: 桂邕, seat: 陽壽, anchors: [武仙, 武化], aliases: [{name: 象郡}]}
+  - {id: tang741.teng, name: 藤州, zhou: 桂邕, seat: 鐔津, anchors: [寧風, 感義], aliases: [{name: 感義郡}]}
+  - {id: tang741.yan-lingnan, name: 巖州, zhou: 桂邕, seat: 常樂, aliases: [{name: 常樂郡}]}
+  - {id: tang741.yi-lingnan, name: 宜州, zhou: 桂邕, seat: 龍水, anchors: [東璽], aliases: [{name: 龍水郡}]}
+  - {id: tang741.rang, name: 瀼州, zhou: 桂邕, seat: 瀼江, anchors: [鵠山], aliases: [{name: 臨潭郡}]}
+  - {id: tang741.long-yongnan, name: 籠州, zhou: 桂邕, seat: 武勤, aliases: [{name: 扶南郡}]}
+  - {id: tang741.tian, name: 田州, zhou: 桂邕, seat: 橫山, anchors: [如賴], aliases: [{name: 橫山郡}]}
+  - {id: tang741.huan, name: 環州, zhou: 桂邕, seat: 正平, anchors: [歌良], aliases: [{name: 整平郡}]}
+  - {id: tang741.gui-guilin, name: 桂州, zhou: 桂邕, seat: 臨桂|始安, anchors: [荔浦, 陽朔, 永福, 靈川], aliases: [{name: 始安郡}]}
+  # 嶺南道
+  - {id: tang741.wu-lingnan, name: 梧州, zhou: 嶺南道, seat: 蒼梧, anchors: [孟陵], aliases: [{name: 蒼梧郡}]}
+  - {id: tang741.he-lingnan, name: 賀州, zhou: 嶺南道, seat: 臨賀, anchors: [馮乘, 封陽, 富川, 桂嶺], aliases: [{name: 臨賀郡}]}
+  - {id: tang741.lian, name: 連州, zhou: 嶺南道, seat: 桂陽, anchors: [陽山, 連山], aliases: [{name: 連山郡}]}
+  # 桂邕
+  - {id: tang741.liu, name: 柳州, zhou: 桂邕, seat: 馬平, anchors: [龍城, 洛容], aliases: [{name: 龍城郡}]}
+  - {id: tang741.fu-lingnan, name: 富州, zhou: 桂邕, seat: 龍平, anchors: [思勤], aliases: [{name: 開江郡}]}
+  - {id: tang741.zhao-lingnan, name: 昭州, zhou: 桂邕, seat: 平樂, anchors: [恭城, 永平], aliases: [{name: 平樂郡}]}
+  - {id: tang741.meng, name: 蒙州, zhou: 桂邕, seat: 立山, anchors: [東區], aliases: [{name: 蒙山郡}]}
+  - {id: tang741.yanzhou-guanxi, name: 嚴州, zhou: 桂邕, seat: 來賓, anchors: [循德, 歸化], aliases: [{name: 循德郡}]}
+  - {id: tang741.rong-lingnan, name: 融州, zhou: 桂邕, seat: 融水, anchors: [武陽], aliases: [{name: 融水郡}]}
+  - {id: tang741.sitang, name: 思唐州, zhou: 桂邕, seat: 武郎, aliases: [{name: 武郎郡}]}
+  - {id: tang741.gu, name: 古州, zhou: 桂邕, seat: 古書, aliases: [{name: 樂興郡}]}
+  - {id: tang741.rong-puning, name: 容州, zhou: 桂邕, seat: 普寧, anchors: [陸川, 欣道], aliases: [{name: 普寧郡}]}
+  - {id: tang741.lao, name: 牢州, zhou: 桂邕, seat: 南流, aliases: [{name: 定川郡}]}
+  - {id: tang741.bai, name: 白州, zhou: 桂邕, seat: 博白, anchors: [建寧], aliases: [{name: 南昌郡}]}
+  - {id: tang741.xiu, name: 繡州, zhou: 桂邕, seat: 常林, anchors: [阿林], aliases: [{name: 常林郡}]}
+  - {id: tang741.yulin, name: 鬱林州, zhou: 桂邕, seat: 鬱平, anchors: [潭栗], aliases: [{name: 鬱林郡}]}
+  - {id: tang741.dang-lingnan, name: 黨州, zhou: 桂邕, seat: 撫安, anchors: [古符], aliases: [{name: 寧仁郡}]}
+  - {id: tang741.dou, name: 竇州, zhou: 桂邕, seat: 信義, anchors: [特亮, 懷德], aliases: [{name: 懷德郡}]}
+  - {id: tang741.yu-lingnan, name: 禺州, zhou: 桂邕, seat: 峩石, anchors: [宕昌, 羅辯], aliases: [{name: 溫水郡}]}
+  - {id: tang741.lian-lingnan, name: 廉州, zhou: 桂邕, seat: 合浦, anchors: [蔡龍, 封山, 大廉], aliases: [{name: 合浦郡}]}
+  - {id: tang741.yi-cenxi, name: 義州, zhou: 桂邕, seat: 岑溪, anchors: [連城], aliases: [{name: 連城郡}]}
+  # 安南
+  - {id: tang741.jiao-annam, name: 交州, zhou: 安南, seat: 宋平, aliases: [{name: 交趾郡}, {name: 安南都護府}]}
+  # 桂邕
+  - {id: tang741.lu-lingnan, name: 陸州, zhou: 桂邕, seat: 烏雷, aliases: [{name: 玉山郡}]}
+  # 安南
+  - {id: tang741.feng-annam, name: 峰州, zhou: 安南, seat: 嘉寧, aliases: [{name: 承化郡}]}
+  - {id: tang741.ai, name: 愛州, zhou: 安南, seat: 九真, aliases: [{name: 九真郡}]}
+  - {id: tang741.huan-lingnan, name: 驩州, zhou: 安南, seat: 九德, aliases: [{name: 日南郡}]}
+  - {id: tang741.zhang-lingnan, name: 長州, zhou: 安南, seat: 文陽, aliases: [{name: 文楊郡}]}
+  - {id: tang741.fulu, name: 福祿州, zhou: 安南, seat: 福祿, aliases: [{name: 唐林郡}]}
+  - {id: tang741.tang-lingnan, name: 湯州, zhou: 安南, seat: 湯泉, aliases: [{name: 湯泉郡}]}
+  # 桂邕
+  - {id: tang741.zhi, name: 芝州, zhou: 桂邕, seat: 忻城, aliases: [{name: 忻城郡}]}
+  # 安南
+  - {id: tang741.wue, name: 武峨州, zhou: 安南, seat: 武峨, aliases: [{name: 武峩郡}]}
+  - {id: tang741.yan-annam, name: 演州, zhou: 安南, seat: 忠義, aliases: [{name: 龍池郡}]}
+  - {id: tang741.wuan, name: 武安州, zhou: 安南, seat: 武安, aliases: [{name: 武曲郡}]}
+  # 河套
+  - {id: tang741.anbei, name: 安北大都護府, zhou: 河套, seat: 中受降城}
+  - {id: tang741.chanyu, name: 單于大都護府, zhou: 河套, seat: 金河}
+  # 黔中道
+  - {id: tang741.wu-qian, name: 巫州, zhou: 黔中道, seat: 龍標, aliases: [{name: 潭陽郡}]}
+  - {id: tang741.ye, name: 業州, zhou: 黔中道, seat: 清溪, aliases: [{name: 龍溪郡}]}
+  - {id: tang741.zhen-jiangnan, name: 珍州, zhou: 黔中道, seat: 麗皋, aliases: [{name: 夜郎郡}]}
+  # 邊疆與歷時附格
+  - {id: tang741.gaochang, name: 高昌故地, zhou: 西域, seat: 交河城, frontier: true}
+  - {id: tang741.kucha, name: 龜茲鎮, zhou: 西域, seat: 龜茲, frontier: true, anchors: [撥換城]}
+  - {id: tang741.khotan, name: 于闐鎮, zhou: 西域, seat: 于闐, frontier: true, anchors: [鎮守古道, 于闐東境]}
+  - {id: tang741.kashgar, name: 疏勒鎮, zhou: 西域, seat: 疏勒, frontier: true, anchors: [疏勒東境, 蔥嶺東口]}
+  - {id: tang741.karashahr, name: 焉耆鎮, zhou: 西域, seat: 焉耆, frontier: true, anchors: [鐵門關]}
+  - {id: tang741.suyab, name: 碎葉鎮, zhou: 西域, seat: 碎葉, frontier: true, anchors: [楚河古渡]}
+  - {id: tang741.talas, name: 怛羅斯, zhou: 西域, seat: 怛羅斯, frontier: true}
+  - {id: tang741.dzungaria, name: 北庭西境, zhou: 西域, seat: 清海鎮, frontier: true}
+  - {id: tang741.liaodong, name: 遼東城, zhou: 遼東, seat: 遼東城, frontier: true}
+  - {id: tang741.ansin, name: 安市城, zhou: 遼東, seat: 安市城, frontier: true}
+  - {id: tang741.xincheng, name: 遼東新城, zhou: 朝鮮半島, seat: 新城, frontier: true}
+  - {id: tang741.ji-an, name: 國內城, zhou: 長白山以東, seat: 國內城, frontier: true}
+  - {id: tang741.pyongyang, name: 平壤, zhou: 朝鮮半島, seat: 平壤城, frontier: true}
+  - {id: tang741.un-gjin, name: 熊津, zhou: 朝鮮半島, seat: 熊津, frontier: true}
+  - {id: tang741.sabi, name: 泗沘, zhou: 朝鮮半島, seat: 泗沘, frontier: true}
+  - {id: tang741.silla, name: 新羅王京, zhou: 朝鮮半島, seat: 金城, frontier: true}
+  - {id: tang741.balhae, name: 渤海上京, zhou: 長白山以東, seat: 龍泉府, frontier: true}
+  - {id: tang741.balhae-dunhua, name: 東牟山, zhou: 長白山以東, seat: 東牟山, frontier: true}
+  - {id: tang741.lhasa, name: 邏些, zhou: 吐蕃與青海, seat: 邏些, frontier: true}
+  - {id: tang741.fusi, name: 青海湖西, zhou: 吐蕃與青海, seat: 伏俟城, frontier: true}
+  - {id: tang741.heyuan, name: 青海湖南, zhou: 吐蕃與青海, seat: 河源城, frontier: true}
+  - {id: tang741.jiuqu, name: 河源九曲, zhou: 吐蕃與青海, seat: 九曲, frontier: true}
+  - {id: tang741.taihe, name: 洱海, zhou: 滇西, seat: 太和城, frontier: true}
+  - {id: tang741.shanchan, name: 滇池, zhou: 滇西, seat: 善闡, frontier: true}
+  - {id: tang741.nongdong, name: 弄棟, zhou: 滇西, seat: 弄棟, frontier: true}
+  - {id: tang741.champa, name: 林邑北境, zhou: 林邑, seat: 林邑, frontier: true}
+  - {id: tang741.tongding, name: 遼西通定, zhou: 遼東, seat: 通定, frontier: true}
+  - {id: tang741.liaoxi-e, name: 安東遼西故城, zhou: 遼東, seat: 遼西故城, frontier: true}
+  - {id: tang741.jiangdu-hailing, name: 淮東海陵, zhou: 淮南道, seat: 海陵, frontier: true}
+  - {id: tang741.yangzhou-south, name: 江南丹陽, zhou: 江南東道, seat: 丹陽, frontier: true}
+  - {id: tang741.guangzhou-xiang, name: 淮西光山, zhou: 淮南道, seat: 光山, frontier: true}
+  - {id: tang741.hengshan-xia, name: 夏州北境, zhou: 河套, seat: 白城子北, frontier: true}

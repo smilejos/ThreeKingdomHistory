@@ -1,0 +1,366 @@
+events:
+  - id: cn.713-balhae-naming
+    type: alliance
+    title: "唐與渤海建立正式往來"
+    start: "~713-02"
+    place: cn.dongmosan
+    importance: 2
+    sides:
+      - {polity: cn.balhae, leaders: [大祚榮]}
+      - {polity: cn.tang, leaders: [崔忻]}
+    kid: "唐派使者到東北，授大祚榮渤海郡王。渤海後來用這個名字與各國往來。"
+    detail: "《舊唐書》繫先天二年，出使與授封確月未詳。"
+    sources: [舊唐書·卷199下, 新唐書·卷219, 金石萃編·鴻臚井刻石]
+    status: draft
+
+  - id: cn.713-taiping
+    type: politics
+    title: "唐玄宗掌握朝政"
+    start: "713-07"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李隆基, 太平公主]}
+    kid: "李隆基和太平公主的衝突越來越大。宮廷政變後，李隆基親自掌管大事。"
+    sources: [資治通鑑·卷210, 舊唐書·卷8]
+    status: draft
+
+  - id: cn.713-kaiyuan
+    type: politics
+    title: "開元年間整頓政務"
+    start: "713-12"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李隆基, 姚崇]}
+    kid: "唐玄宗任用姚崇等大臣，整理官員與政務。百姓生活逐漸安定，史書稱為開元之治。"
+    detail: "先天二年十二月改元。"
+    sources: [資治通鑑·卷210, 舊唐書·卷8, 舊唐書·卷96]
+    status: draft
+
+  - id: cn.714-lintao-tubo
+    type: battle
+    title: "唐在臨洮一帶擊退吐蕃軍"
+    start: "714-10"
+    place: cn.didao
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [薛訥, 王晙]}
+      - {polity: cn.tubo}
+    winner: cn.tang
+    kid: "吐蕃軍進到臨洮，唐派薛訥和王晙迎戰。吐蕃退回河湟一帶。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.linjing, cn.jincheng-sui, cn.didao]}
+      - {polity: cn.tubo, kind: march, path: [[101.55, 35.96], cn.fuhan, cn.didao]}
+    sources: [資治通鑑·卷211, 舊唐書·卷8, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.721-six-hu
+    type: battle
+    title: "唐軍平定六胡州叛亂"
+    start: "721-07"
+    place: cn.lingwu-city
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [王晙, 張說]}
+      - {polity: cn.local, leaders: [康待賓]}
+    winner: cn.tang
+    kid: "河套南邊一些部眾起兵。唐派軍隊處理，後來把部分居民遷往其他地方。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.lingwu-city, [107.65, 38.53], cn.tongwan]}
+    sources: [資治通鑑·卷212, 舊唐書·卷8, 舊唐書·卷97]
+    status: draft
+
+  - id: cn.725-xuanzong-fengshan
+    type: politics
+    title: "唐玄宗到泰山舉行大典"
+    start: "725-11"
+    place: cn.taishan-qin
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李隆基, 張說]}
+    kid: "唐玄宗帶官員到泰山祭祀，從山東回到京城。沿途有不少人看見這支長隊。"
+    routes:
+      - {polity: cn.tang, kind: migration, path: [cn.dongdu, cn.hulao, cn.yanchang-fank, cn.taishan-qin]}
+    sources: [資治通鑑·卷212, 舊唐書·卷8, 舊唐書·卷97]
+    status: draft
+
+  - id: cn.729-dayu-road
+    type: story
+    title: "大庾嶺道路方便南北通行"
+    start: "~729-03"
+    place: cn.dayu-pass
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [張九齡]}
+    kid: "山路經過修整後，人和貨物更容易在嶺南與江西間往來。"
+    detail: "張九齡主持開路時間有開元四年與開元十七年之別，據新志繫開元十七年，月未詳。"
+    sources: [新唐書·卷43上, 曲江集·開大庾嶺路序]
+    status: draft
+
+  - id: cn.731-tang-tubo-border
+    type: alliance
+    title: "唐和吐蕃商議邊地界線"
+    start: "731-10"
+    place: cn.chishui-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang}
+      - {polity: cn.tubo}
+    kid: "唐和吐蕃交換誓書，想在青海附近定下雙方都認得的界線。"
+    detail: "赤嶺立碑在開元二十二年；731 年取討論和交換誓文的階段。"
+    sources: [資治通鑑·卷213, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.733-fifteen-circuits
+    type: politics
+    title: "唐把州縣分成十五道來巡察"
+    start: "733-03"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "唐朝地方很廣，玄宗把州縣分成十五個區域，派官員巡查地方政務。"
+    sources: [資治通鑑·卷213, 舊唐書·卷38]
+    status: draft
+
+  - id: cn.734-chiling-marker
+    type: alliance
+    title: "唐與吐蕃在赤嶺立界碑"
+    start: "734-06"
+    place: cn.chishui-tang
+    importance: 3
+    sides:
+      - {polity: cn.tang}
+      - {polity: cn.tubo}
+    kid: "唐和吐蕃在青海的山口立碑，為兩邊往來留下可以辨認的地方。"
+    sources: [資治通鑑·卷214, 舊唐書·卷196上]
+    status: draft
+
+  - id: cn.735-silla-recognition
+    type: alliance
+    title: "唐承認新羅管領大同江以南"
+    start: "735-02"
+    place: cn.seorabeol
+    importance: 2
+    sides:
+      - {polity: cn.silla, leaders: [聖德王]}
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "唐送出文書，承認新羅在大同江以南的管領。兩地仍派人往來。"
+    detail: "《三國史記》聖德王三十四年二月唐使來，敕賜浿江以南地。"
+    sources: [舊唐書·卷199上, 三國史記·新羅本紀]
+    status: draft
+
+  - id: cn.738-nanzhao-unifies
+    type: founding
+    title: "皮邏閣聯合洱海六詔"
+    start: "~738-05"
+    place: cn.taihe-dali
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [皮邏閣]}
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "洱海周圍原有幾個小政權。皮邏閣把它們合在一起，南詔逐漸強大。"
+    detail: "開元二十六年唐封皮邏閣為雲南王，統合過程與不同城址日期有先後。"
+    sources: [資治通鑑·卷214, 舊唐書·卷197, 蠻書·卷3]
+    status: draft
+
+  - id: cn.739-suyab-campaign
+    type: battle
+    title: "蓋嘉運從碎葉出擊"
+    start: "739-08"
+    place: cn.suyab
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [蓋嘉運]}
+      - {polity: cn.turgesh, leaders: [吐火仙]}
+    winner: cn.tang
+    kid: "突騎施內部分裂，唐軍分兵到碎葉和怛羅斯。這一帶的力量仍然反覆變化。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.beiting, [86.01, 44.2], [80.33, 43.6], cn.suyab]}
+      - {polity: cn.tang, kind: march, path: [cn.kashgar, [75.09, 39.53], cn.talas]}
+    sources: [資治通鑑·卷214, 舊唐書·卷194下]
+    status: draft
+
+  - id: cn.741-kaiyuan-map
+    type: story
+    title: "開元末年的州府與邊塞"
+    start: "~741-05"
+    place: cn.daxing
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "唐朝在內地設州府，在邊境設軍鎮。沿河西走廊往前，商旅能走到天山旁的綠洲。"
+    detail: "以開元二十九年為圖的行政斷面，五月只作觀看年份的代表。"
+    sources: [舊唐書·卷38, 新唐書·卷37, 中國歷史地圖集·第五冊]
+    status: draft
+
+  - id: cn.742-tianbao-command
+    type: politics
+    title: "唐改州為郡，進入天寶年間"
+    start: "742-01"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "玄宗改年號叫天寶，也把許多地方的「州」改叫「郡」。它們的位置大致沒變。"
+    detail: "天寶元年正月丙寅改元。地圖州名統一用開元末稱呼，郡名見單元 aliases。"
+    sources: [資治通鑑·卷215, 舊唐書·卷9, 舊唐書·卷38]
+    status: draft
+
+  - id: cn.742-li-bai-hanlin
+    type: story
+    title: "李白到長安供奉翰林"
+    start: "~742-09"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李白, 李隆基]}
+    kid: "李白來到長安，受邀替皇帝寫文章和詩。過了不久，他又離開京城繼續旅行。"
+    detail: "供奉翰林繫天寶初，確月不詳。"
+    sources: [舊唐書·卷190下, 新唐書·卷202, 李太白集·代壽山答孟少府移文書]
+    status: draft
+
+  - id: cn.744-uyghur-rise
+    type: founding
+    title: "回紇在漠北興起"
+    start: "744-08"
+    place: cn.ordu-baliq
+    importance: 2
+    sides:
+      - {polity: cn.uyghur, leaders: [骨力裴羅]}
+      - {polity: cn.tujue-later}
+      - {polity: cn.tang}
+    kid: "草原上幾個部族聯手推翻後突厥。回紇首領成為可汗，控制漠北主要草地。"
+    detail: "後突厥最後餘部次年初仍有記載。"
+    sources: [資治通鑑·卷215, 舊唐書·卷195, 舊唐書·卷194上]
+    status: draft
+
+  - id: cn.745-yang-guifei
+    type: politics
+    title: "楊氏被立為貴妃"
+    start: "745-08"
+    place: cn.xingqing-palace
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [楊玉環, 李隆基]}
+    kid: "唐玄宗冊封楊玉環為貴妃。她的家人也受到重用。"
+    detail: "天寶四載八月冊貴妃。"
+    sources: [資治通鑑·卷215, 舊唐書·卷9, 舊唐書·卷51]
+    status: draft
+
+  - id: cn.747-little-bolor
+    type: battle
+    title: "高仙芝翻山進入小勃律"
+    start: "747-07"
+    place: cn.congling-tang
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [高仙芝]}
+      - {polity: cn.tubo}
+    winner: cn.tang
+    kid: "高仙芝率軍穿過高山，進入小勃律。唐和吐蕃都看重這條往中亞的山路。"
+    detail: "主要翻越路線取帕米爾與興都庫什北側通道，坦駒嶺比定有異說。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.qiuci, cn.kashgar, cn.congling-tang, [74.5, 37.4], [74.6, 35.9]]}
+    sources: [資治通鑑·卷215, 資治通鑑·卷216, 舊唐書·卷104]
+    status: draft
+
+  - id: cn.751-nanzhao-first-war
+    type: battle
+    title: "唐軍攻南詔，在洱海戰敗"
+    start: "751-04"
+    place: cn.taihe-dali
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [閣羅鳳]}
+      - {polity: cn.tang, leaders: [鮮于仲通]}
+    winner: cn.nanzhao
+    kid: "唐軍從四川南下，到了洱海附近卻戰敗。南詔隨後向吐蕃靠攏。"
+    detail: "姚州後續由南詔擴張，城池交接月以碑文及地理志估計。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.chengdu, cn.qingxi-pass-tang, cn.xizhou-yuexi, cn.yaocheng-tang, cn.taihe-dali]}
+    sources: [資治通鑑·卷216, 舊唐書·卷197, 南詔德化碑]
+    status: draft
+
+  - id: cn.751-talas
+    type: battle
+    title: "唐與大食在怛羅斯交戰"
+    start: "751-07"
+    place: cn.talas
+    importance: 1
+    sides:
+      - {polity: cn.abbasid, leaders: [齊雅德]}
+      - {polity: cn.tang, leaders: [高仙芝]}
+    winner: cn.abbasid
+    kid: "高仙芝帶兵深入中亞，與大食軍相遇。葛邏祿部轉向大食，唐軍敗退。"
+    detail: "怛羅斯之戰後唐仍在安西駐守。圖線取天山交通方向，不以戰敗直接改四鎮歸屬。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.qiuci, cn.karashahr, [86.01, 44.2], cn.suyab, cn.talas]}
+      - {polity: cn.abbasid, kind: march, path: [cn.balikh, [70.2, 42.32], cn.talas]}
+    sources: [資治通鑑·卷216, 舊唐書·卷104]
+    status: draft
+
+  - id: cn.753-jianzhen
+    type: story
+    title: "鑑真乘船東渡日本"
+    start: "753-10"
+    place: cn.jianzhen-yangzhou
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [鑑真]}
+    kid: "鑑真幾次出海都遇到困難。這一次他搭遣唐使的船到了日本，後來在那裡教佛法。"
+    detail: "十月離揚州，十二月抵薩摩，754 年入平城京。"
+    routes:
+      - {polity: cn.tang, kind: naval, path: [cn.guangling-city, cn.zhoushan, [124.15, 29.14], cn.satsuma, cn.nara]}
+    sources: [唐大和上東征傳, 續日本紀·孝謙天皇紀]
+    status: draft
+
+  - id: cn.754-nanzhao-again
+    type: battle
+    title: "唐再攻南詔，仍未成功"
+    start: "754-06"
+    place: cn.taihe-dali
+    importance: 2
+    sides:
+      - {polity: cn.nanzhao, leaders: [閣羅鳳]}
+      - {polity: cn.tang, leaders: [李宓]}
+    winner: cn.nanzhao
+    kid: "唐再派軍隊過山，想攻下南詔。但部隊缺糧又生病，戰事仍以失敗收場。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.chengdu, cn.qingxi-pass-tang, cn.xizhou-yuexi, cn.yaocheng-tang, cn.taihe-dali]}
+    sources: [資治通鑑·卷217, 舊唐書·卷197, 南詔德化碑]
+    status: draft
+
+  - id: cn.755-an-lushan-rises
+    type: battle
+    title: "安祿山從范陽起兵"
+    start: "755-11"
+    end: "755-12"
+    place: cn.ji-yan
+    importance: 1
+    sides:
+      - {polity: cn.an-yan, leaders: [安祿山]}
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "安祿山掌管北方多支軍隊。他從范陽起兵，很快渡過黃河，唐朝陷入大亂。"
+    routes:
+      - {polity: cn.an-yan, kind: march, path: [cn.ji-yan, [116.05, 38.19], cn.weizhou-tang, cn.liyang-ford, cn.baima, cn.yanchang-fank]}
+    sources: [資治通鑑·卷217, 舊唐書·卷9, 舊唐書·卷200上]
+    status: draft
+
+  - id: cn.755-luoyang-falls
+    type: siege
+    title: "安祿山的軍隊攻進洛陽"
+    start: "755-12"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.an-yan, leaders: [安祿山]}
+      - {polity: cn.tang, leaders: [封常清]}
+    winner: cn.an-yan
+    kid: "安祿山打下東都，唐軍退到潼關。長安東邊只剩這道重要關口。"
+    routes:
+      - {polity: cn.an-yan, kind: march, path: [cn.yanchang-fank, cn.xingyang, cn.hulao, cn.dongdu]}
+      - {polity: cn.tang, kind: retreat, path: [cn.dongdu, cn.hangu, cn.shanzhou-tang, cn.tongguan]}
+    sources: [資治通鑑·卷217, 舊唐書·卷9, 舊唐書·卷200上]
+    status: draft
