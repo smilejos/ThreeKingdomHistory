@@ -1,0 +1,590 @@
+events:
+  - id: cn.29-luoyang-taixue
+    type: belief
+    topics: [thought-arts]
+    title: "雒陽開辦太學"
+    start: "29-10"
+    place: cn.luoyang
+    importance: 2
+    people: [劉秀, 太學博士]
+    evidence: [record]
+    kid: "東漢在首都設學校，請熟悉經典的老師教書。想讀懂古書的學生有了上課的地方。"
+    detail: "《光武帝紀》記建武五年冬十月初起太學。《儒林列傳》記中興後設五經博士，分家教授。"
+    sources: [後漢書·卷1上·光武帝紀, 後漢書·卷79上·儒林列傳]
+    status: draft
+
+  - id: cn.31-du-shi-water-bellows
+    type: invention
+    topics: [tech]
+    title: "杜詩用水力幫冶鐵鼓風"
+    start: "~31"
+    place: cn.wan
+    importance: 2
+    people: [杜詩, 南陽冶工]
+    evidence: [record]
+    kid: "冶鐵爐需要不停送風。杜詩讓流水帶動鼓風的裝置，工人就能省下一些力氣。"
+    detail: "《杜詩傳》記建武七年遷南陽太守而作水排，裝置製成月份未載，以到任年及郡治宛為代表。原文未留完整構造。"
+    sources: [後漢書·卷31·郭杜孔張廉王蘇羊賈陸列傳·杜詩]
+    status: draft
+
+  - id: cn.40-ma-yuan-wuzhu
+    type: invention
+    topics: [tech]
+    title: "東漢恢復鑄用五銖錢"
+    start: "~40"
+    place: cn.luoyang
+    importance: 3
+    people: [馬援, 劉秀, 鑄錢工匠]
+    evidence: [record]
+    kid: "做買賣時，人們可以用圓形中間有方孔的五銖錢付帳。馬援建議恢復鑄錢規矩，朝廷採納了。"
+    detail: "《光武帝紀》記建武十六年始行五銖錢，月份未載。《馬援傳》載馬援曾上書建議恢復鑄造。雒陽是施政地，非所有錢的鑄造地。"
+    sources: [後漢書·卷1下·光武帝紀, 後漢書·卷24·馬援列傳]
+    status: draft
+
+  - id: cn.43-jiaozhi-canals-cities
+    type: building
+    topics: [tech]
+    title: "交趾郡縣整修城郭和水道"
+    start: "~43"
+    place: cn.longbian
+    importance: 3
+    people: [馬援, 交趾築城及治渠工匠]
+    evidence: [record]
+    kid: "馬援在交趾一帶整修城郭，也讓人開水道，把水引去灌溉田地。"
+    detail: "《馬援傳》於征交趾後敘所過郡縣修城郭、穿渠灌溉。以建武十九年和交趾郡治龍編代表，多處工程的起迄及地點細節均未載。"
+    sources: [後漢書·卷24·馬援列傳, 後漢書·郡國志五·交趾郡]
+    status: draft
+
+  - id: cn.45-zhang-kan-rice
+    type: building
+    topics: [tech]
+    title: "狐奴開墾水田種稻"
+    start: "~45"
+    place: cn.hunu-yuyang-han
+    importance: 2
+    people: [張堪, 狐奴農戶]
+    evidence: [record]
+    kid: "漁陽的狐奴一帶開出新水田。張堪勸居民種稻，古書還留下當地人唱豐收的歌。"
+    detail: "《張堪傳》記任漁陽太守時在狐奴開稻田八千餘頃，郡任八年。取建武中期 45 年為代表；開田的確年、月與位置邊界未詳。"
+    sources: [後漢書·卷31·郭杜孔張廉王蘇羊賈陸列傳·張堪, 後漢書·郡國志五·漁陽郡]
+    status: draft
+
+  - id: cn.56-taishan-fengshan
+    type: belief
+    topics: [thought-arts]
+    title: "光武帝到泰山行封禪禮"
+    start: "56-02"
+    place: cn.taishan-qin
+    importance: 2
+    people: [劉秀, 梁松]
+    evidence: [record]
+    kid: "皇帝帶著官員到泰山祭告天地，還把寫著祭告文字的玉片封存起來。這套大典叫封禪。"
+    detail: "《光武帝紀》與《祭祀志》記建武三十二年二月登封泰山，其後禪於梁父。四月才改元中元。"
+    sources: [後漢書·卷1下·光武帝紀, 後漢書·祭祀志上]
+    status: draft
+
+  - id: cn.60-yuntai-portraits
+    type: work
+    topics: [thought-arts]
+    title: "明帝在雲臺留下功臣畫像"
+    start: "~60"
+    place: cn.luoyang
+    importance: 3
+    people: [劉莊, 鄧禹等功臣, 宮廷畫工]
+    evidence: [record]
+    kid: "宮裡的雲臺掛起功臣畫像。看著一張張臉，人們可以想起東漢建立時有哪些人出了力。"
+    detail: "《馬援列傳》記永平初圖畫建武功臣於雲臺，《二十八將傳》列名。60 年為永平初代表，確月及畫工姓名未詳。"
+    sources: [後漢書·卷22·朱景王杜馬劉傅堅馬列傳論, 後漢書·卷24·馬援列傳]
+    status: draft
+
+  - id: cn.64-wang-jing-junyi
+    type: building
+    topics: [tech]
+    title: "王景和王吳先整治浚儀水道"
+    start: "~64"
+    place: cn.yanchang-fank
+    importance: 3
+    people: [王景, 王吳, 水工]
+    evidence: [record]
+    kid: "水多的時候怎麼分流？王景和王吳在浚儀修水道、做攔水的堰，讓水流比較容易控制。"
+    detail: "《王景傳》記任伏恭司空府屬員時受薦，與王吳修浚儀渠，以堰水法減輕水患。取伏恭在任及 69 年大規模治河之前的代表年，月份未載。"
+    sources: [後漢書·卷76·循吏列傳·王景]
+    status: draft
+
+  - id: cn.65-liu-ying-buddhism
+    type: belief
+    topics: [thought-arts]
+    title: "楚王國已有佛教信眾"
+    start: "~65"
+    place: cn.pengcheng
+    importance: 1
+    people: [劉英, 劉莊, 楚地佛教信眾]
+    evidence: [record]
+    kid: "楚王劉英敬奉佛，也尊崇黃老。皇帝的詔書提到楚地有僧人和在家信佛的人，讓我們知道佛教當時已傳到這裡。"
+    detail: "《楚王英傳》在永平八年載詔書，提到伊蒲塞與桑門，月份未載；彭城為楚國都城。此詔是早期佛教活動的明確記錄，佛教起初經何路、何時傳入仍難確定。"
+    sources: [後漢書·卷42·光武十王列傳·楚王英, 後漢書·郡國志三·彭城國]
+    status: draft
+
+  - id: cn.68-white-horse-temple
+    type: belief
+    topics: [thought-arts]
+    title: "白馬寺的傳說"
+    start: "~68"
+    place: cn.baima-temple-luoyang
+    importance: 3
+    people: [劉莊, 攝摩騰, 竺法蘭]
+    evidence: [legend, record]
+    kid: "傳說漢明帝夢見金人，派使者找佛法，後來洛陽有了白馬寺。史書另外記下東漢早期已有人信佛。"
+    detail: "《西域傳》把夢金人開頭寫作「世傳」。南朝《高僧傳》與北魏以後的《洛陽伽藍記》留下建寺與白馬故事，永平十一年是傳統約年。地圖是今寺位置，史載早期寺址及精確年代難以確定。"
+    sources: [後漢書·卷88·西域列傳·天竺, 高僧傳·卷1·攝摩騰, 洛陽伽藍記·卷4·白馬寺]
+    status: draft
+
+  - id: cn.69-chengdu-lacquer-workshop
+    type: invention
+    topics: [tech]
+    title: "蜀郡官營作坊在漆器上留名"
+    start: "~69"
+    place: cn.chengdu
+    importance: 3
+    people: [蜀郡西工漆器工匠]
+    evidence: [inscription]
+    kid: "工匠把漆盤做得光滑，還在盤底寫下年份與作坊。後來這件漆器到了朝鮮半島，讓人看出東西曾經走得很遠。"
+    detail: "樂浪王盱墓出土的三足漆盤有永平十二年、蜀郡西工朱書銘，月未載。標製作來源蜀郡，以郡治成都代表工坊範圍，無法推知運送路徑。"
+    sources: [樂浪王盱墓三足漆盤朱書銘, 國立故宮博物院學術季刊·唐五代宋元出土漆器朱書文字解讀]
+    status: draft
+
+  - id: cn.70-ban-gu-two-capitals
+    type: work
+    topics: [thought-arts]
+    title: "班固用〈兩都賦〉比較長安和雒陽"
+    start: "~70"
+    place: cn.luoyang
+    importance: 3
+    people: [班固]
+    evidence: [record]
+    kid: "班固請兩個人物各談一座城。一個說長安多壯觀，另一個說雒陽有哪些好處，讀起來像在聽一場辯論。"
+    detail: "《班固傳》把此賦放在明帝時的遷都議論中，原篇與傳記均未載成篇年月，取永平中期朝廷活動地雒陽。"
+    sources: [班固·兩都賦序及兩都賦, 後漢書·卷40上·班彪列傳附班固]
+    status: draft
+
+  - id: cn.76-jia-kui-classics
+    type: belief
+    topics: [thought-arts]
+    title: "賈逵向朝廷講《左傳》"
+    start: "~76"
+    place: cn.luoyang
+    importance: 2
+    people: [賈逵, 劉炟, 太學諸儒]
+    evidence: [record]
+    kid: "上課讀《春秋》，可以配著不同的書看。賈逵把《左傳》和別家的說法放在一起，講給皇帝和學者聽。"
+    detail: "《賈逵傳》記建初元年詔賈逵入北宮白虎觀、南宮雲臺講《左氏傳》，月份未載。後又詔選學生跟賈逵學習。"
+    sources: [後漢書·卷36·鄭范陳賈張列傳·賈逵]
+    status: draft
+
+  - id: cn.82-hanshu-ban-gu
+    type: work
+    topics: [thought-arts]
+    title: "班固把西漢寫成《漢書》"
+    start: "~82"
+    place: cn.luoyang
+    importance: 1
+    people: [班彪, 班固]
+    evidence: [record]
+    kid: "想查西漢的皇帝、人物或制度，可以翻《漢書》。班固接著父親的稿子寫，把一個朝代的故事和資料分門別類。"
+    detail: "《班固傳》記明帝許班固續父書，建初中大體完成。82 年是建初中後段的代表，月未詳。八表、天文志仍有未竟，由班昭及馬續等續成。"
+    sources: [後漢書·卷40上·班彪列傳, 後漢書·卷40下·班固傳, 後漢書·卷84·列女傳·班昭, 漢書·敘傳]
+    status: draft
+
+  - id: cn.83-zheng-hong-southern-roads
+    type: building
+    topics: [tech]
+    title: "鄭弘建議打通嶺南運輸道路"
+    start: "~83"
+    place: cn.chen-guiyang
+    importance: 3
+    people: [鄭弘, 南方運貨人員]
+    evidence: [record]
+    kid: "南方的貨以前常要出海運送，會遇上風浪。鄭弘建議開山路，把不同地方的水路和陸路接起來。"
+    detail: "《鄭弘傳》記任大司農時奏開零陵、桂陽嶠道。本卡取建初後期代表年，以桂陽郡治郴代表其中一支道路所經區域，確切路段及開工年月未載。"
+    sources: [後漢書·卷33·朱馮虞鄭周列傳·鄭弘, 後漢書·郡國志四·桂陽郡]
+    status: draft
+
+  - id: cn.85-wang-chong-lunheng
+    type: belief
+    topics: [thought-arts]
+    title: "王充寫《論衡》，追問事情的原因"
+    start: "~85"
+    place: cn.shangyu
+    importance: 2
+    people: [王充]
+    evidence: [record]
+    kid: "聽到大家都相信的說法，王充常問一聲，怎麼知道是真的？他在書裡比較各種解釋，也用日常見聞說明自己的想法。"
+    detail: "《王充傳》載他為會稽上虞人，去官歸鄉閉門著書，〈自紀〉顯示寫作有不同階段。取 80 年代和鄉里作代表，無單一完成年月。"
+    sources: [後漢書·卷49·王充王符仲長統列傳·王充, 論衡·對作篇, 自紀篇]
+    status: draft
+
+  - id: cn.85-sifen-calendar
+    type: science
+    topics: [tech]
+    title: "東漢改用《四分曆》"
+    start: "85-02"
+    place: cn.luoyang
+    importance: 2
+    people: [劉炟, 編曆官員]
+    evidence: [record]
+    kid: "每年差一點點，久了節氣就會和曆書對不上。編曆的人重新計算，讓曆書更接近當時看到的天象。"
+    detail: "《章帝紀》記元和二年二月甲寅行四分曆；以四年合一日的歲餘為名，非到這時才有此類算法。"
+    sources: [後漢書·卷3·肅宗孝章帝紀, 續漢書·律曆志中]
+    status: draft
+
+  - id: cn.87-cao-bao-rituals
+    type: work
+    topics: [thought-arts]
+    title: "曹褒奉命整理朝廷禮儀"
+    start: "87-01"
+    place: cn.luoyang
+    importance: 3
+    people: [曹褒, 劉炟]
+    evidence: [record]
+    kid: "朝廷的大典要穿什麼、怎麼站、依什麼順序做？章帝讓曹褒參照古書和漢朝做法，整理成一套規矩。"
+    detail: "《曹褒傳》記元和二年提出議制，章和元年正月召曹褒，當時仍行元和，七月才改元章和。十二月奏上一百五十篇；事件標在正月受命。"
+    sources: [後漢書·卷35·張曹鄭列傳·曹褒, 後漢書·卷3·肅宗孝章帝紀]
+    status: draft
+
+  - id: cn.93-juyan-equipment-register
+    type: invention
+    topics: [tech]
+    title: "居延守邊的人用木簡清點器材"
+    start: "~93"
+    end: "~95"
+    place: cn.juyan-han
+    importance: 3
+    people: [居延邊塞書吏]
+    evidence: [inscription, archaeology]
+    kid: "官吏把各處的器材一項項寫在木簡上，包括鍋和磨穀用的石磨。把木簡排在一起，就像一份倉庫清單。"
+    detail: "居延出土〈永元器物簿〉各簡有永元五年至七年的器物查核記錄，取有紀年的範圍，未將其中任一月份當作全冊的起迄。居延點代表額濟納河下游出土區。"
+    sources: [中央研究院歷史語言研究所·居延漢簡·永元器物簿]
+    status: draft
+
+  - id: cn.97-gan-ying-west
+    type: journey
+    topics: [tech]
+    title: "班超派甘英向西探路"
+    start: "~97"
+    place: cn.qiuci
+    importance: 2
+    people: [甘英, 班超]
+    evidence: [record]
+    kid: "班超派甘英往更遠的西方走。甘英到了大海旁，向當地人打聽航程，最後帶著沿途的消息回去。"
+    detail: "《西域傳》記永元九年遣甘英使大秦，抵條支或安息西界所臨大海而止。班超時居龜茲，地圖取派遣據點；所臨海域有不同解釋，未畫具體路線。"
+    sources: [後漢書·卷88·西域列傳, 後漢書·卷47·班梁列傳·班超]
+    status: draft
+
+  - id: cn.100-ban-zhao-nujie
+    type: work
+    topics: [thought-arts]
+    title: "班昭寫《女誡》給家中女孩"
+    start: "~100"
+    place: cn.luoyang
+    importance: 2
+    people: [班昭]
+    evidence: [record]
+    kid: "班昭把當時人對女孩的期待寫成《女誡》。她也問：男孩需要讀書，女孩為什麼不也教她們讀書呢？"
+    detail: "書序自言為家中將婚嫁的女孩而作，無成篇年月、執筆地。取班昭和帝時在雒陽活動的代表年與地點。書中教育主張與當時婚姻、性別秩序並存。"
+    sources: [後漢書·卷84·列女傳·班昭, 班昭·女誡]
+    status: draft
+
+  - id: cn.102-ban-zhao-dongguan
+    type: work
+    topics: [thought-arts]
+    title: "班昭到東觀接續《漢書》"
+    start: "~102"
+    place: cn.luoyang
+    importance: 2
+    people: [班昭, 馬續, 劉肇]
+    evidence: [record]
+    kid: "班固去世後，班昭到宮裡收藏圖書的東觀，接著整理哥哥沒寫完的部分。讀這部大書遇到難題的人，也來跟她學。"
+    detail: "《班昭傳》記和帝命其就東觀藏書閣續成八表及天文志，並記馬融受讀。馬續參與後段整理，分工細節有不同理解；取和帝晚期的 102 年為活動代表，並非完書年。"
+    sources: [後漢書·卷84·列女傳·班昭, 隋書·經籍志二·漢書條]
+    status: draft
+
+  - id: cn.117-zhang-heng-huntian
+    type: science
+    topics: [tech]
+    title: "張衡做出旋轉的渾天儀象"
+    start: "~117"
+    place: cn.luoyang
+    importance: 2
+    people: [張衡, 造儀工匠]
+    evidence: [record]
+    kid: "張衡做了一件能轉動的天文模型。看著模型轉，可以想像星星怎麼一顆顆升起、又從另一邊落下。"
+    detail: "《張衡傳》記任太史令時作渾天儀。水運及星象功能見《晉書·天文志》所引說明；取常見元初四年繫年，月份不詳。當時史料對觀測用儀與演示用象的稱呼有重疊。"
+    sources: [後漢書·卷59·張衡列傳, 晉書·卷11·天文志上, 香港教育局·張衡的渾天說及其儀器]
+    status: draft
+
+  - id: cn.118-zhang-heng-lingxian
+    type: science
+    topics: [tech]
+    title: "張衡在《靈憲》裡解說月食"
+    start: "~118"
+    place: cn.luoyang
+    importance: 3
+    people: [張衡]
+    evidence: [record]
+    kid: "月亮有時像被咬掉一塊。張衡寫道，月亮的光來自太陽，地球擋住照向月亮的光時，就會出現月食。"
+    detail: "《張衡傳》著錄《靈憲》，佚文見《續漢書·天文志》注等。取張衡初任太史令期間常見繫年，確切執筆年月未存；全書的宇宙觀還有當時的推想。"
+    sources: [張衡·靈憲（續漢書·天文志上劉昭注引）, 後漢書·卷59·張衡列傳]
+    status: draft
+
+  - id: cn.121-xu-shen-shuowen
+    type: work
+    topics: [thought-arts]
+    title: "許沖替父親呈上《說文解字》"
+    start: "121-09"
+    place: cn.luoyang
+    importance: 2
+    people: [許慎, 許沖]
+    evidence: [record]
+    kid: "不知道一個字怎麼來的嗎？許慎把字照部首分組，再說明字形和意思。許沖替生病的爸爸把這部書送到朝廷。"
+    detail: "據許沖〈上說文解字表〉建光元年九月上書。傳本〈敘〉另署永元十二年，顯示成稿與呈書是不同階段。地點為呈書所在朝廷。"
+    sources: [許沖·上說文解字表, 許慎·說文解字敘, 後漢書·卷79上·儒林列傳·許慎]
+    status: draft
+
+  - id: cn.131-luoyang-taixue-rebuild
+    type: building
+    topics: [tech, thought-arts]
+    title: "東漢在雒陽重修太學"
+    start: "131-09"
+    end: "132-07"
+    place: cn.luoyang
+    importance: 2
+    people: [劉保, 翟酺, 太學建造工匠]
+    evidence: [record]
+    kid: "太學年久失修，朝廷決定重建老師講課和學生讀書的地方。後來來這裡求學的人愈來愈多。"
+    detail: "《順帝紀》記永建六年九月繕起太學，次年陽嘉元年七月以太學新成而增收弟子。此間以兩個記載為起迄，翟酺建議另見本傳。"
+    sources: [後漢書·卷6·孝順孝沖孝質帝紀, 後漢書·卷48·楊李翟應霍爰徐列傳·翟酺]
+    status: draft
+
+  - id: cn.138-zhang-heng-guitian
+    type: work
+    topics: [thought-arts]
+    title: "張衡在〈歸田賦〉裡想像田園生活"
+    start: "~138"
+    place: cn.le-cheng-hejian
+    importance: 2
+    people: [張衡]
+    evidence: [record]
+    kid: "離開忙碌的官府後，想做些什麼？張衡在賦裡寫春天的鳥聲、釣魚和讀書，想像自己回到田野。"
+    detail: "作品年月未署。取常見的永和年間繫年，以張衡曾任國相的河間國都樂成為活動點，確切執筆地及是否作於返京前均難確定。"
+    sources: [張衡·歸田賦（文選卷15）, 後漢書·卷59·張衡列傳, 後漢書·郡國志二·河間國]
+    status: draft
+
+  - id: cn.142-zhang-ling-heming
+    type: belief
+    topics: [thought-arts]
+    title: "鶴鳴山的早期道教故事"
+    start: "~142"
+    place: cn.heming-mountain-han
+    importance: 2
+    people: [張陵（張道陵）]
+    evidence: [legend, record]
+    kid: "史書說張陵在蜀地山中學道。道教傳說說他在這裡遇見太上老君，後人尊稱他為張天師。"
+    detail: "《張魯傳》作「鵠鳴山」，常比定為今大邑鶴鳴山；《後漢書》記山中學道。漢安元年受道是後出道教傳承的繫年，確切山址、年代和傳承細節仍有討論。"
+    sources: [三國志·卷8·張魯傳, 後漢書·卷75·劉焉袁術呂布列傳·劉焉, 陸修靜·道門科略, 元和郡縣圖志·蜀州晉原縣]
+    status: draft
+
+  - id: cn.148-an-shigao-luoyang
+    type: work
+    topics: [thought-arts]
+    title: "安世高到雒陽翻譯佛經"
+    start: "~148"
+    place: cn.luoyang
+    importance: 2
+    people: [安世高]
+    evidence: [record]
+    kid: "安世高來自安息，學會用漢語講佛法。他譯的經書裡，有些教人怎麼安靜坐好、留意自己的呼吸。"
+    detail: "僧祐記桓帝初至中夏並在京師譯經，傳統繫建和二年，月份未詳。歷代經錄所列譯目不一。"
+    sources: [出三藏記集·卷2譯經錄及卷13·安世高傳, 高僧傳·卷1·安清傳]
+    status: draft
+
+  - id: cn.150-wang-fu-qianfulun
+    type: belief
+    topics: [thought-arts]
+    title: "王符在《潛夫論》裡談百姓的日子"
+    start: "~150"
+    place: cn.linjing
+    importance: 3
+    people: [王符]
+    evidence: [record]
+    kid: "有人很有錢，卻把錢都花在排場上。王符在家寫書，說國家應該先關心農事和普通人怎麼生活。"
+    detail: "《王符傳》記其家鄉安定臨涇，不仕而著書；亦記他在皇甫規卸任返鄉時到訪。年代取二世紀中期的代表年，執筆地以鄉里作近似。"
+    sources: [後漢書·卷49·王充王符仲長統列傳·王符, 潛夫論·務本, 浮侈]
+    status: draft
+
+  - id: cn.151-wuliang-shrine-carvings
+    type: work
+    topics: [thought-arts]
+    title: "武梁祠把故事刻成一格格圖畫"
+    start: "~151"
+    place: cn.wushi-shrines-jiaxiang
+    importance: 2
+    people: [武梁家族, 嘉祥石工]
+    evidence: [inscription, archaeology]
+    kid: "石牆像一本打開的圖畫書。工匠把古代人物和傳說刻成一格格，有些圖旁還寫著人名。"
+    detail: "取武梁碑所記元嘉元年卒為祠堂年代錨點，畫像完工年月未詳。武氏墓群西闕另有建和元年銘，各石室、闕與畫像形成於不同時點。"
+    sources: [元嘉元年武梁碑, 國立故宮博物院·圖像中的歷史—院藏武氏祠畫像介紹, 中研院史語所·武氏祠畫像石拓片]
+    status: draft
+
+  - id: cn.151-cangshan-stone-pictures
+    type: work
+    topics: [thought-arts]
+    title: "蒼山石室留下迎客和表演的畫面"
+    start: "151-08-24"
+    place: cn.cangshan-tomb-lanling
+    importance: 3
+    people: [魯南石工]
+    evidence: [inscription, archaeology]
+    kid: "石室牆上可以看到車隊、飲宴和表演。刻圖的人還留下題字，讓我們知道石室是哪一年的事。"
+    detail: "山東蒼山畫像石題記署元嘉元年八月二十四日，記石室完成。早年有南朝劉宋元嘉元年的異說，常依墓形、書體及畫像定為東漢。圖像含墓葬儀禮與表現手法，所畫場景不能逐一當作實際發生的事件。"
+    sources: [山東省博物館等·山東蒼山元嘉元年畫像石墓（考古1975年第2期）, 蒼山石室題記]
+    status: draft
+
+  - id: cn.165-huan-honors-laozi
+    type: belief
+    topics: [thought-arts]
+    title: "桓帝派人到苦縣祭祀老子"
+    start: "165-01"
+    place: cn.ku-laozi-han
+    importance: 3
+    people: [劉志, 左悺]
+    evidence: [record]
+    kid: "老子的想法流傳了很久，東漢朝廷還派人到苦縣祭祀他。後來有人把祭祀和老子的故事寫到石碑上。"
+    detail: "《桓帝紀》延熹八年正月遣左悺祠老子，同年十一月又遣管霸。邊韶〈老子銘〉屬同一時期的追記，其傳本與祠址細節仍須分辨。"
+    sources: [後漢書·卷7·孝桓帝紀, 邊韶·老子銘（隸釋卷3）]
+    status: draft
+
+  - id: cn.166-xiang-kai-letter
+    type: belief
+    topics: [thought-arts]
+    title: "襄楷上書提到宮廷祭祀"
+    start: "~166"
+    place: cn.luoyang
+    importance: 3
+    people: [襄楷, 劉志]
+    evidence: [record]
+    kid: "襄楷寫給皇帝的建議裡，提到宮裡祭祀黃老和佛。讀這封信，可以知道有哪些信仰已走進皇宮。"
+    detail: "《襄楷傳》在延熹九年記兩篇上疏，第二篇提及黃老、浮屠，未明確繫月。"
+    sources: [後漢書·卷30下·郎顗襄楷列傳]
+    status: draft
+
+  - id: cn.175-xiaoxiantan-celadon
+    type: invention
+    topics: [tech]
+    title: "上虞窯工燒出青瓷"
+    start: "~175"
+    place: cn.xiaoxiantan-kiln-shangyu
+    importance: 1
+    people: [上虞小仙壇窯工]
+    evidence: [archaeology]
+    kid: "工匠把薄薄的釉覆在陶土做的器物上，再放進很熱的窯裡。出窯後，青綠的表面會反光，器身也不容易吸水。"
+    detail: "上虞小仙壇窯址的東漢標本經物理與化學測定，提供成熟青瓷的證據。以東漢後期 175 年作示意，無法從標本定出首燒年，青瓷也有多地發展的脈絡。"
+    sources: [李家治·我國瓷器出現時期的研究（矽酸鹽學報1978年第6卷第3期）, 陳昱驍等·東漢至北宋時期上虞青瓷的燒造工藝研究, 國立臺灣大學圖書館·漢代陶器特展]
+    status: draft
+
+  - id: cn.175-zheng-xuan-commentaries
+    type: belief
+    topics: [thought-arts]
+    title: "鄭玄把古書的難字和禮節講清楚"
+    start: "~175"
+    place: cn.gaomi
+    importance: 2
+    people: [鄭玄, 鄭玄門人]
+    evidence: [record]
+    kid: "經典裡有些字很難懂，同一條禮節也有不同解釋。鄭玄邊教學生邊寫註解，把各家的看法拿來比較。"
+    detail: "《鄭玄傳》記黨錮後隱修經業、從學者眾，後來注書多種。以故里高密與 170 年代中期作代表，並非這些注本的共通成書年月。"
+    sources: [後漢書·卷35·張曹鄭列傳·鄭玄, 鄭玄·周禮注, 禮記注]
+    status: draft
+
+  - id: cn.178-hongdu-school
+    type: belief
+    topics: [thought-arts]
+    title: "鴻都門學招收擅長辭賦和書法的人"
+    start: "178-02"
+    place: cn.luoyang
+    importance: 2
+    people: [劉宏, 鴻都門學生]
+    evidence: [record]
+    kid: "在東漢首都，有人因為會寫文章、寫得一手好字，被選進新的學校。其他官員也為這樣的選才方法爭論起來。"
+    detail: "《靈帝紀》記光和元年二月始置鴻都門學生，三月才改元光和。蔡邕上疏談鴻都選才，傳記保存了朝中反對者的意見。"
+    sources: [後漢書·卷8·孝靈帝紀, 後漢書·卷60下·蔡邕列傳]
+    status: draft
+
+  - id: cn.179-lokaksema-daoxing
+    type: work
+    topics: [thought-arts]
+    title: "雒陽譯出《道行般若經》"
+    start: "179-10-08"
+    place: cn.luoyang
+    importance: 2
+    people: [支婁迦讖, 竺佛朔, 孟元士]
+    evidence: [record]
+    kid: "有人念出原來的經文，有人把意思譯成漢語，還有人記下來。一群懂不同語言的人一起把經書帶給新讀者。"
+    detail: "《出三藏記集》卷7〈道行經後記〉記光和二年十月八日雒陽譯事，載竺佛朔、支讖等分工；不同經錄對譯者的著錄不完全相同。"
+    sources: [出三藏記集·卷7·道行經後記, 出三藏記集·卷2譯經錄, CBETA·T55n2145]
+    status: draft
+
+  - id: cn.180-leitai-galloping-horse
+    type: invention
+    topics: [tech, thought-arts]
+    title: "雷臺銅奔馬用一隻腳站穩"
+    start: "~180"
+    place: cn.leitai-tomb-wuwei
+    importance: 2
+    people: [河西青銅工匠]
+    evidence: [archaeology]
+    kid: "這匹銅馬像在半空奔跑，只有一隻腳落在飛鳥身上。工匠讓整匹馬的重量靠這一點支撐。"
+    detail: "甘肅武威雷臺墓出土銅奔馬。一般定為東漢後期，亦有漢晉之際等異說；180 年是常見東漢斷代的代表年。出土地標在墓址，鑄造作坊未能確定。"
+    sources: [甘肅省博物館·銅奔馬, 甘肅省博物館等·武威雷臺漢墓（考古學報1974年第2期）]
+    status: draft
+
+  - id: cn.180-taiping-dao
+    type: belief
+    topics: [thought-arts]
+    title: "太平道的信眾走往各地"
+    start: "~180"
+    place: cn.julu-qin
+    importance: 2
+    people: [張角, 太平道信眾]
+    evidence: [record]
+    kid: "鉅鹿人張角派弟子到各地傳教。他們勸人反省自己的過錯，也用當時的宗教儀式為病人祈求平安。"
+    detail: "東漢末《三國志》裴注所引《典略》稱張角所奉太平道，《後漢書》記分向天下、十餘年間信眾增多。取 180 年的活動節點，鉅鹿為張角出身郡的代表點。符水屬信仰儀式。"
+    sources: [三國志·卷8·張魯傳裴注引典略, 後漢書·卷71·皇甫嵩朱儁列傳]
+    status: draft
+
+  - id: cn.185-cao-quan-stele
+    type: work
+    topics: [thought-arts]
+    title: "郃陽工匠刻下〈曹全碑〉"
+    start: "185-10"
+    place: cn.heyang-zuofengyi
+    importance: 3
+    people: [曹全, 王敞等立碑者, 郃陽石工]
+    evidence: [inscription]
+    kid: "石碑用寬扁的隸書刻字，有些筆畫末端像燕子的尾巴。看看同一個字，會發現和今天的寫法有些不同。"
+    detail: "碑末署中平二年十月，由郃陽吏民為縣令曹全立。碑出土於陝西合陽，現藏西安碑林，確切原立碑地未詳。地圖以郃陽區域定位。"
+    sources: [漢郃陽令曹全碑, 西安碑林博物館·曹全碑]
+    status: draft
+
+  - id: cn.186-zhang-qian-stele
+    type: work
+    topics: [thought-arts]
+    title: "東平留下筆畫方正的〈張遷碑〉"
+    start: "186-02"
+    place: cn.wuyan-dongping-han
+    importance: 3
+    people: [張遷, 韋萌等立碑者, 刻碑工匠]
+    evidence: [inscription]
+    kid: "〈張遷碑〉的字角方方的，刻得很有力。碑正面寫張遷的事，背後還列出出錢立碑的人。"
+    detail: "碑陽末署中平三年二月，並記工匠孫興。碑在東平出土，今藏泰安岱廟；確切原立碑地未明。地圖取東平國無鹽附近的區域點。"
+    sources: [漢故穀城長蕩陰令張君表頌, 泰安岱廟·張遷碑, 國立故宮博物院·漢張遷碑拓本]
+    status: draft

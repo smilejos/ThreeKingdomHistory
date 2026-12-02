@@ -69,25 +69,31 @@ events:
 
   - id: cn.207-three-visits
     type: story
+    topics: [power]
+    people: [劉備, 諸葛亮]
+    evidence: [record]
     title: 三顧茅廬
-    start: "207-11"
+    start: "~207-11"
     place: cn.longzhong
     importance: 1
     sides: [{polity: cn.liu-bei, leaders: [劉備, 諸葛亮]}]
     kid: 劉備聽說隆中住著一位叫「臥龍」的天才諸葛亮，親自去拜訪了三次才見到他。諸葛亮為劉備規劃了「聯合孫權、對抗曹操」的大計畫。
-    detail: 「隆中對」主張據荊、益二州，外結孫權，內修政理，待天下有變再北伐。三顧茅廬確切時間不詳，一般繫於建安十二年。
+    detail: "〈諸葛亮傳〉記劉備三往乃見，〈出師表〉自述三顧。所談涉及荊、益二州、孫權與曹操。一般繫建安十二年，月份無載，十一月只作約略定位。隆中採傳統襄陽定位，躬耕地仍有不同說法。路線表示新野至隆中的方向。"
     routes:
-      - {polity: cn.liu-bei, kind: march, path: [cn.xinye, cn.longzhong], start: "207-11", end: "207-11"}
+      - {polity: cn.liu-bei, kind: march, path: [cn.xinye, cn.longzhong], start: "~207-11", end: "~207-11"}
     sources: [三國志·諸葛亮傳]
 
   - id: cn.208-xuanwuchi
-    type: story
+    type: building
+    topics: [power, tech]
+    people: [曹操, 鄴城水工, 受訓水軍]
+    evidence: [record]
     title: 玄武池練水軍
     start: "208-01"
     place: cn.xuanwuchi
     importance: 3
     sides: [{polity: cn.cao, leaders: [曹操]}]
-    kid: 曹操的士兵大多是北方人，不會坐船打仗。曹操在鄴城挖了一個大水池「玄武池」來練習水戰，準備南下。
+    kid: "曹操讓人在鄴城附近挖了一個大水池，叫玄武池。軍隊可以在池上練習操船。"
     sources: [三國志·武帝紀]
 
   - id: cn.208-huang-zu

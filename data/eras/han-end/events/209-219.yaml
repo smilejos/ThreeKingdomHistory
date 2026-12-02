@@ -72,6 +72,9 @@ events:
 
   - id: cn.212-jianye
     type: migration
+    topics: [power, tech]
+    people: [孫權, 石頭城築城工匠]
+    evidence: [record, archaeology]
     title: 孫權經營建業
     start: "~212-06"
     place: cn.moling
@@ -79,7 +82,7 @@ events:
     sides: [{polity: cn.sun, leaders: [孫權]}]
     kid: 孫權把大本營移到長江邊的秣陵，在那裡築城，將這座城改名為建業。這裡後來成了吳國的都城。
     detail: 《吳主傳》記建安十六年徙治秣陵，隔年築石頭城、改名建業。此事件選在改名之年，月份推估。
-    sources: [三國志·吳主傳]
+    sources: [三國志·吳主傳, 南京大學等·南京清涼山石頭城遺址考古發掘]
 
   - id: cn.214-chengdu
     type: siege
