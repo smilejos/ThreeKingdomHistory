@@ -1,11 +1,11 @@
 places:
-  - {id: tw.fenggui-fort, name: 風櫃尾荷蘭城堡, kind: fort, coord: [119.553, 23.537], tier: 2, modern: 澎湖縣馬公市風櫃里蛇頭山, conf: high}
-  - {id: tw.zhenhai-fort, name: 鎮海城, kind: fort, coord: [119.594, 23.632], tier: 3, modern: 澎湖縣白沙鄉講美村南方城頂一帶, conf: medium}
+  - {id: tw.fenggui-fort, name: 風櫃尾荷蘭城堡, kind: fort, coord: [119.553, 23.537], tier: 2, modern: 澎湖縣馬公市風櫃里蛇頭山, exists: {from: "~1622-10", to: "~1624-09"}, conf: high}
+  - {id: tw.zhenhai-fort, name: 鎮海城, kind: fort, coord: [119.594, 23.632], tier: 3, modern: 澎湖縣白沙鄉講美村南方城頂一帶, exists: {from: "~1624-02"}, conf: medium}
   - {id: tw.sinkang, name: 新港社, kind: city, coord: [120.296, 23.080], tier: 2, modern: 臺南市新市區新市聚落一帶, conf: medium}
   - {id: tw.soulang, name: 蕭壠社, kind: city, coord: [120.176, 23.162], tier: 2, modern: 臺南市佳里區舊街一帶, conf: medium}
   - {id: tw.damoujiang, name: 大目降社, kind: city, coord: [120.307, 23.035], tier: 3, modern: 臺南市新化區新化老街周邊, conf: medium}
   - {id: tw.taccarian, name: 搭加里揚社, kind: city, coord: [120.580, 22.550], tier: 3, modern: 屏東縣東港溪中下游萬巒至新埤一帶的代表點, conf: low}
-  - {id: tw.lamay, name: 小琉球, aliases: [拉美島], kind: city, coord: [120.365, 22.342], tier: 2, modern: 屏東縣琉球鄉島內代表點, conf: high}
+  - {id: tw.lamay, name: 小琉球, aliases: [拉美島], kind: city, coord: [120.365, 22.342], tier: 2, modern: 屏東縣琉球鄉島內代表點, exists: {to: "~1645-12"}, conf: high}
   - {id: tw.favorlang, name: 虎尾壟社, kind: city, coord: [120.359, 23.817], tier: 3, modern: 彰化縣芳苑鄉及濁水溪下游沿海一帶的代表點, conf: low}
   - {id: tw.lonkiao, name: 瑯嶠, kind: city, coord: [120.744, 22.013], tier: 2, modern: 屏東縣恆春半島北部平原代表點, conf: medium}
   - {id: tw.beinan, name: 卑南覓, kind: city, coord: [121.121, 22.787], tier: 2, modern: 臺東市南王部落一帶, conf: medium}
@@ -18,13 +18,13 @@ places:
   - {id: tw.banxian, name: 半線, kind: city, coord: [120.541, 24.080], tier: 2, modern: 彰化市舊城周邊的區域代表點，營址待考, conf: medium}
   - {id: tw.zhuzhan, name: 竹塹社, kind: city, coord: [120.980, 24.808], tier: 2, modern: 新竹市區與頭前溪下游一帶的代表點, conf: low}
   - {id: tw.shalian, name: 水沙連, kind: city, coord: [120.902, 23.846], tier: 2, modern: 南投縣魚池鄉日月潭周邊的區域代表點，交戰確點待考, conf: low}
-  - {id: tw.zhushan, name: 竹圍, kind: city, coord: [120.686, 23.759], tier: 3, modern: 南投縣竹山鎮舊聚落一帶, conf: medium}
+  - {id: tw.zhushan, name: 竹圍, kind: city, coord: [120.686, 23.759], tier: 3, modern: 南投縣竹山鎮舊聚落一帶, exists: {from: "~1668-07"}, conf: medium}
   - {id: tw.heliao, name: 禾寮港, kind: ford, coord: [120.196, 23.011], tier: 2, modern: 臺南市區赤崁北側古港的代表點，港道已變遷, conf: low}
   - {id: tw.beishanwei, name: 北汕尾, kind: battlefield, coord: [120.127, 23.042], tier: 3, modern: 臺南市安南區四草一帶的古沙洲代表點, conf: low}
   - {id: tw.provintia, name: 普羅民遮城, kind: fort, coord: [120.2025, 22.9975], tier: 2, modern: 臺南市中西區赤崁樓荷蘭堡壘遺構, conf: high, exists: {from: "~1653-07"}}
-  - {id: tw.utrecht, name: 烏特勒支堡, kind: fort, coord: [120.159, 22.995], tier: 3, modern: 臺南市安平區安平古堡南方的古沙丘代表點, conf: low}
+  - {id: tw.utrecht, name: 烏特勒支堡, kind: fort, coord: [120.159, 22.995], tier: 3, modern: 臺南市安平區安平古堡南方的古沙丘代表點, exists: {from: "~1639"}, conf: low}
   - {id: tw.laikou, name: 瀨口鹽田, kind: site, coord: [120.181, 22.949], tier: 2, modern: 臺南市南區鹽埕至喜樹間的代表點, conf: low, exists: {from: "~1665-07"}}
-  - {id: tw.erzan, name: 二贊行, kind: city, coord: [120.227, 22.914], tier: 3, modern: 臺南市仁德區二行里與二仁溪北岸一帶, conf: medium}
+  - {id: tw.erzan, name: 二贊行, kind: city, coord: [120.227, 22.914], tier: 3, modern: 臺南市仁德區二行里與二仁溪北岸一帶, exists: {from: "~1660"}, conf: medium}
   - {id: tw.manila, name: 馬尼拉, kind: city, coord: [120.975, 14.594], tier: 3, modern: 菲律賓馬尼拉王城區與帕西格河河口, conf: high}
   - {id: tw.nagasaki, name: 長崎, kind: city, coord: [129.871, 32.744], tier: 3, modern: 日本長崎市長崎港與舊街一帶, conf: high}
   - {id: tw.haicheng, name: 海澄城, kind: fort, coord: [117.832, 24.416], tier: 3, modern: 福建省漳州市龍海區海澄鎮舊城，近月港, conf: medium}

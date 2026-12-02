@@ -50,7 +50,7 @@ events:
     kid: "郁永河從府城到北投一帶採硫，也把途中看到的河流、村莊和生活寫成遊記。"
     detail: "康熙三十六年旅程，取夏季採硫階段。原書對地方社群的描述是作者觀察。"
     routes:
-      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.hsinchu-qing","tw.xinzhuang","tw.beitou"]}
+      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.zhuzhan","tw.xinzhuang","tw.beitou"]}
     sources: ["郁永河《裨海紀遊》"]
     status: draft
 
@@ -594,6 +594,19 @@ events:
     kid: "臺北府城有些衙門和街道裝上電燈，晚上辦公和走路方便了一些。"
     detail: "光緒十四年安設機器與電線，取該年年中。初期照明範圍、持續時間依記錄而異。"
     sources: ["《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》","《劉壯肅公奏議》臺北機器局資料及《臺灣鐵道史》清代機器局紀錄"]
+    status: draft
+
+  - id: tw.1889-taichung-city-works
+    type: "building"
+    title: "臺灣府新城開始興建"
+    start: "~1889-09"
+    place: "tw.taichung-qing"
+    importance: 3
+    people: ["劉銘傳","築城工人"]
+    evidence: ["record"]
+    kid: "清廷在今天的臺中興建新城，原先想把省會設在這裡。工程還沒全部完成，後來省會定在臺北。"
+    detail: "臺中地方檔案記光緒十五年農曆八月動工，約在西曆九月。工程1892年停辦，臺灣府仍設於中部。"
+    sources: ["臺中市東區區公所「東區歲月・黑手記憶檔案展」","行政院公報《臺中縣（市）合併改制計畫》"]
     status: draft
 
   - id: tw.1891-taipei-keelung-railway

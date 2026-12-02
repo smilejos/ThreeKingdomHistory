@@ -143,6 +143,7 @@ events:
     importance: 2
     sides:
       - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司士兵]}
+      - {name: 麻豆社}
     people:
       - 麻豆社居民
     routes:
@@ -225,8 +226,9 @@ events:
     place: cn.mattau-voc
     importance: 1
     sides:
-      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
-    winner: cn.dutch-formosa
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯], team: 1}
+      - {name: 新港社, team: 1}
+      - {name: 麻豆社, team: 2}
     people:
       - 麻豆社居民
       - 新港社盟友
@@ -262,7 +264,9 @@ events:
     place: tw.taccarian
     importance: 2
     sides:
-      - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+      - {polity: cn.dutch-formosa, leaders: [普特曼斯], team: 1}
+      - {name: 新港社, team: 1}
+      - {name: 搭加里揚社, team: 2}
     people:
       - 搭加里揚社居民
     routes:
@@ -300,6 +304,7 @@ events:
     importance: 2
     sides:
       - {polity: cn.dutch-formosa, leaders: [普特曼斯]}
+      - {name: 小琉球原住民}
     people:
       - 小琉球島民
       - 荷蘭公司軍隊
@@ -320,6 +325,7 @@ events:
     importance: 2
     sides:
       - {polity: cn.spanish-formosa, leaders: [淡水守軍]}
+      - {name: 淡水河口的反抗村社}
     kid: 有些淡水居民反對西班牙守軍徵收的負擔，聯手攻打堡壘。西班牙守軍仍留在淡水。
     detail: 西班牙報告記1636年的反抗。本卡以秋季排位，確月及參加村社範圍仍需對讀各份報告。
     sources:
@@ -454,6 +460,7 @@ events:
     importance: 2
     sides:
       - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+      - {name: 呂家社與大巴六九社}
     routes:
       - {polity: cn.dutch-formosa, kind: march, path: [tw.beinan, tw.likavung, tw.tamalrakaw]}
     kid: 公司有人在卑南駐地遇害，便派兵攻打附近村社。軍隊其後又向北尋找黃金。
@@ -487,6 +494,7 @@ events:
     importance: 3
     sides:
       - {polity: cn.dutch-formosa, leaders: [荷蘭東印度公司]}
+      - {name: 馬太鞍社}
     people:
       - 馬太鞍社居民
     routes:
@@ -618,7 +626,9 @@ events:
     place: cn.chikan-voc
     importance: 1
     sides:
-      - {polity: cn.dutch-formosa, leaders: [費爾勃格]}
+      - {polity: cn.dutch-formosa, leaders: [費爾勃格], team: 1}
+      - {name: 協助荷方的原住民村社, team: 1}
+      - {name: 郭懷一等人的隊伍, leaders: [郭懷一], team: 2}
     people:
       - 郭懷一
       - 反抗的漢人農民
@@ -653,6 +663,7 @@ events:
     importance: 3
     sides:
       - {polity: cn.dutch-formosa, leaders: [淡水守軍]}
+      - {name: 淡水一帶的反抗村社}
     routes:
       - {polity: cn.dutch-formosa, kind: naval, path: [cn.danshui-fort, [121.46, 25.12]]}
     kid: 淡水一帶有些村社反抗荷蘭東印度公司。堡壘和河岸的村社從來都要靠交涉或武力維持關係。
@@ -1045,6 +1056,7 @@ events:
     importance: 2
     sides:
       - {polity: cn.zheng-taiwan, leaders: [林圯]}
+      - {name: 水沙連參戰各社}
     routes:
       - {polity: cn.zheng-taiwan, kind: march, path: [tw.zhushan, tw.shalian]}
     kid: 鄭軍往水沙連一帶拓墾，與當地村社起了衝突。將領林圯和一些部下在衝突中遇害。
@@ -1117,7 +1129,7 @@ events:
     status: draft
 
   - id: tw.1674-western-campaign
-    type: battle
+    type: politics
     title: 鄭經西征，重入金廈
     start: ~1674-06
     place: cn.xiamen-qing

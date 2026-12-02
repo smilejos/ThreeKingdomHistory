@@ -569,7 +569,7 @@ events:
       - 《臺灣文獻》73卷第3期研究所引征臺役史料（枋寮登陸）
     status: draft
   - id: tw.1895-tainan-entry
-    type: battle
+    type: politics
     title: 日軍進入臺南
     start: "1895-10-21"
     place: cn.baodao-tainan-qing
@@ -579,7 +579,6 @@ events:
       - polity: cn.taiwan-republic
         leaders:
           - 劉永福
-    winner: cn.japan
     routes:
       - polity: cn.japan
         kind: march
@@ -631,7 +630,7 @@ events:
       - 吳德功《讓臺記》及《臺灣民主國獨立宣言》（府城記事）
     status: draft
   - id: tw.1895-hengchun-entry
-    type: battle
+    type: politics
     title: 日軍進駐恆春城
     start: "1895-11-01"
     place: tw.hengchun
@@ -680,6 +679,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 陳秋菊等地方隊伍, leaders: [陳秋菊, 簡大獅]}
     kid: 陳秋菊、簡大獅等地方隊伍在年底前後攻向北部的日軍據點。日軍守住臺北城，衝突仍延續了一段時間。
     detail: 戰事跨1895年12月31日至1896年元旦，日期欄取起始月且標推估，以免將各地方隊伍的出擊歸為同一時刻。
     sources:
@@ -732,6 +732,7 @@ events:
     importance: 1
     sides:
       - polity: cn.japan
+      - {name: 鐵國山抗日隊伍, leaders: [簡義, 柯鐵]}
     kid: 雲林有人拿起武器反抗日本統治。日軍反擊，附近村莊和平民遭到傷害，衝突後來也引起外國注意。
     detail: 用軍警檔案、報紙與地方材料對讀。聚落受毀與平民傷亡見研究，傷亡總數各來源口徑不同。
     sources:
@@ -773,6 +774,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 外太魯閣參戰部落}
     kid: 日軍進駐新城後，和太魯閣族部落的關係惡化。有些部落出手抵抗，日軍後來一度撤離新城。
     detail: 族人報復日軍侵擾的說法見口述與地方史，檔案所述衝突原因與時間細節有異。事件自1896年11月延續到1897年5月。
     sources:
@@ -850,6 +852,21 @@ events:
       - 國史館臺灣文獻館《日治時期律令輯覽》及公文類纂〈三一法效力延長案說明書〉（匪徒刑罰令）
       - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（司法處理）
     status: draft
+  - id: tw.1898-datun
+    type: battle
+    title: 日方攻打大屯山的抗日隊伍
+    start: "~1898-12"
+    place: tw.zhuzihu
+    importance: 3
+    sides:
+      - {polity: cn.japan}
+      - {name: 簡大獅的隊伍, leaders: [簡大獅]}
+    kid: 簡大獅帶人下山歸順後，雙方仍不信任彼此。日方派軍警攻進大屯山，他離開這片山區，後來去了福建。
+    detail: 1898年9月在芝山岩舉行歸順典禮，日期另有10月之說。進攻月份依地方研究所引憲兵隊通報，離臺時間有1898年底與1899年1月兩說。地圖以竹子湖代表大屯山區。
+    sources:
+      - 國家圖書館《臺灣歷史人物小傳—明清暨日治時期》〈簡大獅〉 https://tm.ncl.edu.tw/article?lang=chn&u=016_002_0000009517
+      - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉（待核對原文月日）
+    status: draft
   - id: tw.1899-camphor-monopoly
     type: politics
     title: 總督府把樟腦納入專賣
@@ -897,6 +914,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 眉溪、史坡與巴蘭部落}
     kid: 日方從埔里方向要進入霧社山區。賽德克族人在山口抵抗，日方一時沒有辦法走進霧社。
     sources:
       - 臺灣原住民族事典〈人止關事件〉及引檔（1902年4月29日）
@@ -910,6 +928,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 林少貓的隊伍, leaders: [林少貓]}
     kid: 林少貓曾在南部組織武裝反抗。日軍和警察出兵包圍他的據點，林少貓死亡，隊伍失去首領。
     sources:
       - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（林少貓討伐）
@@ -923,6 +942,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 日阿拐等人的隊伍, leaders: [日阿拐]}
     kid: 日方擴大採樟，干涉山地交易。日阿拐等人帶領部落反抗，總督府後來用軍警把抵抗壓下去。
     detail: 明治三十五年7月南庄、獅頭山等地的事件涉及賽夏族、泰雅族及地方採樟人員，背景亦包括樟腦利益分配。
     sources:
@@ -937,6 +957,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 馬那邦一帶參戰部落}
     kid: 日方攻入大湖附近的山地，後來有更多採樟工人和其他住戶遷入。總督府再把一部分山地編進普通行政區。
     sources:
       - 國史館臺灣文獻館〈日治時期臺灣總督府將蕃地編入普通行政區域的考量標準〉所錄檔案（苗栗廳南湖、大湖檔案）
@@ -1002,6 +1023,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 太魯閣族參戰各社}
     kid: 日方在威里社附近採樟，部落之間的關係也越來越緊張。威里社的人和日方發生衝突，總督府後來派兵追究。
     detail: 1906年7月31日發生。威里社與日方原有合作，其處境也受其他部落與日方關係所左右。
     sources:
@@ -1016,6 +1038,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 蔡清琳等人的隊伍, leaders: [蔡清琳]}
     kid: 蔡清琳等人與部分賽夏族、泰雅族人聯手，在北埔攻擊日方機關和居民。總督府派軍警鎮壓。
     sources:
       - 《臺灣總督府警察沿革誌》第二編〈領臺以後の治安狀況〉、中卷〈臺灣社會運動史〉（北埔事件）
@@ -1039,7 +1062,7 @@ events:
     type: politics
     title: 臺灣改為十二廳
     start: 1909-10
-    place: tw.hualien
+    place: tw.hualien-new-street
     importance: 2
     sides:
       - polity: cn.japan
@@ -1072,6 +1095,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 泰雅族卡奧灣群}
     kid: 日方沿大漢溪和蘭陽溪上游設置守衛線。泰雅族卡奧灣群抵抗，日方逐步把警察據點推向山裡。
     detail: 取1910年行動結果的年末斷面。以蘭陽淺山至卡奧灣群活動範圍為示意。
     sources:
@@ -1086,6 +1110,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 李崠山泰雅族參戰部落}
     kid: 總督府派軍警把守衛線推向李崠山。當地泰雅族人為了守住生活範圍，與軍警交戰。
     sources:
       - 林一宏、王惠君〈從隘勇線到駐在所：日治時期李崠山地區理蕃設施之變遷〉（第一次李崠山戰役）
@@ -1137,10 +1162,11 @@ events:
     type: battle
     title: 林圯埔事件
     start: "1912-03-23"
-    place: tw.zhushan
+    place: tw.linyipu-town
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 劉乾等人的隊伍, leaders: [劉乾]}
     kid: 劉乾等人試著聯絡村莊反抗日本。他們攻擊頂林警察派出所，日方後來逮捕和審判許多參與者。
     detail: 林圯埔為竹山舊稱。使用偵查起始階段月份，案件經歷不同階段。
     sources:
@@ -1169,6 +1195,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 泰雅族馬里闊丸群}
     kid: 日方的守衛線繼續往玉峰溪推進。泰雅族馬里闊丸群為了守護部落，多次與軍警交戰。
     detail: 事件跨數次行動，以1912年戰事結果的年末作斷面。
     sources:
@@ -1197,6 +1224,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 泰雅族基那吉群}
     kid: 總督府再派軍警進入大漢溪上游。泰雅族基那吉群抵抗，日方後來在山區留下警察據點。
     detail: 以1913年攻勢與後續設點的年底斷面標示。
     sources:
@@ -1214,7 +1242,7 @@ events:
       - polity: cn.japan
         leaders:
           - 佐久間左馬太
-    winner: cn.japan
+      - {name: 太魯閣族各部落}
     routes:
       - polity: cn.japan
         kind: march
@@ -1249,6 +1277,23 @@ events:
       - 原民會《原住民族重大歷史事件系列叢書（九）太魯閣事件》（戰役經過表）
       - 臺灣總督府警務局《理蕃誌稿》（太魯閣討伐）
     status: draft
+  - id: tw.1914-fangshan-south-uprising
+    type: battle
+    title: 枋山溪一帶的排灣族部落抵抗日方
+    start: "1914-10-10"
+    end: "~1915-03"
+    place: tw.fangshan
+    importance: 3
+    sides:
+      - {polity: cn.japan}
+      - {name: 大龜文等排灣族部落}
+    kid: 枋山溪一帶的大龜文等部落反對日方收走槍枝，與軍警交戰。戰事到隔年初才陸續結束。
+    detail: 以枋山海岸至大龜文山區作區域代表點。大龜文戰區的主要交戰至1915年1月，鄰近草埔戰區延續至3月初。
+    sources:
+      - 臺灣總督府警務局《理蕃誌稿》第二卷（南蕃事件）
+      - 臺灣原住民族事典〈內文（大龜文）社事件〉
+      - 《臺灣學研究》第22期〈日本時期排灣族「南蕃事件」之研究〉
+    status: draft
   - id: tw.1915-dafen
     type: battle
     title: 大分事件
@@ -1257,6 +1302,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 拉庫拉庫溪布農族部落}
     kid: 總督府在拉庫拉庫溪一帶收繳槍枝，布農族人擔心無法打獵、也失去自保工具。部落與日本警察爆發衝突。
     detail: 遇襲駐在所及後來的八通關越道路不是同一建置時間。
     sources:
@@ -1272,6 +1318,7 @@ events:
     importance: 1
     sides:
       - polity: cn.japan
+      - {name: 余清芳等人的隊伍, leaders: [余清芳, 江定, 羅俊]}
     kid: 余清芳等人串聯民眾反抗日本統治，在噍吧哖一帶與軍警衝突。日方鎮壓後，大批居民遭到逮捕和審判。
     detail: 西來庵在臺南市區，戰事集中噍吧哖等處，故事件定位玉井。7月起事與8月攻防相接。
     sources:
@@ -1301,6 +1348,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 布農族丹社群}
     kid: 布農族與日方人員在丹大溪附近交戰。附近部落擔心活動範圍越來越小，日方則增派警察看守。
     detail: 大規模的道路及駐在所網是後來的變化。事件結束採2月10日。
     sources:
@@ -1451,6 +1499,7 @@ events:
     importance: 1
     sides:
       - polity: cn.japan
+      - {name: 賽德克族德固達雅六社, leaders: [莫那魯道]}
     kid: 賽德克族一些部落因勞役和長期受警察管制，由莫那魯道等人帶領起事。日本軍警鎮壓，雙方都有許多人死亡。
     detail: 起事六社屬賽德克族德固達雅群。運動會攻擊造成在場民眾與學童傷亡，軍警鎮壓則造成部落大量死傷。
     sources:
@@ -1478,6 +1527,9 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+        team: 1
+      - {name: 道澤群參與者, team: 1}
+      - {name: 霧社起事六社倖存者, team: 2}
     kid: 霧社事件後，起事部落的倖存者被集中看管。其他部落的人在殖民警察的介入下攻擊他們，再次造成傷亡。
     detail: 殖民政府的介入與責任應綜合警務檔案、部落口述及學者研究。
     sources:
@@ -1518,6 +1570,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 大關山一帶布農族人}
     kid: 警察沿新修的山路巡查時遭到攻擊。總督府調查並加強山區的警備，布農族部落受到更多管制。
     sources:
       - 政大原民中心《臺灣原住民族事典》布農族事件條目及所引檔案（大關山事件）
@@ -1644,6 +1697,7 @@ events:
     importance: 2
     sides:
       - polity: cn.japan
+      - {name: 內本鹿的布農族人, leaders: [海蘇]}
     kid: 被迫搬離山區的布農族人想回到舊部落。部分族人與日本警察衝突，後來遭逮捕，更多居民被迫遷走。
     detail: 內本鹿居民分批遷往臺東縱谷附近，族人不同家庭的移動時間各異。
     sources:
@@ -1682,7 +1736,7 @@ events:
     type: politics
     title: 第一批高砂義勇隊赴菲律賓
     start: 1942-03
-    place: tw.dagou
+    place: tw.kaohsiung-port
     importance: 2
     sides:
       - polity: cn.japan
@@ -1743,7 +1797,7 @@ events:
     title: 美日軍機在臺灣周邊交戰
     start: "1944-10-12"
     end: "1944-10-16"
-    place: tw.dagou
+    place: tw.kaohsiung-port
     importance: 1
     sides:
       - polity: cn.us

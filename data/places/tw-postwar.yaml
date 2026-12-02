@@ -1,13 +1,14 @@
 places:
   - {id: tw.taipei, name: "臺北", kind: capital, coord: [121.512,25.04], tier: 1, modern: "臺北市中正區中央政府機關一帶（代表點）", conf: high, status: draft}
-  - {id: tw.tobacco-228, name: "天馬茶房舊址", kind: site, coord: [121.51,25.054], tier: 3, modern: "臺北市大同區南京西路與延平北路交會一帶", conf: high, status: draft}
-  - {id: tw.executive-office-1945, name: "臺灣省行政長官公署舊址", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區今行政院院區", conf: high, status: draft}
-  - {id: tw.legislative-yuan, name: "立法院", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區中山南路立法院院區", conf: high, status: draft}
-  - {id: tw.liberty-square, name: "中正紀念堂廣場", kind: site, coord: [121.518,25.035], tier: 3, modern: "臺北市中正區今自由廣場", conf: high, status: draft}
-  - {id: tw.peace-park, name: "二二八和平紀念公園", kind: site, coord: [121.515,25.042], tier: 3, modern: "臺北市中正區二二八和平紀念公園", conf: high, status: draft}
-  - {id: tw.green-island-new-life, name: "綠島新生訓導處", kind: site, coord: [121.515,22.675], tier: 3, modern: "臺東縣綠島鄉公館村白色恐怖綠島紀念園區", conf: high, status: draft}
+  - {id: tw.tobacco-228, name: "天馬茶房舊址", kind: site, coord: [121.51,25.054], tier: 3, modern: "臺北市大同區南京西路與延平北路交會一帶", exists: {from: "~1939"}, conf: high, status: draft}
+  - {id: tw.executive-office-1945, name: "臺灣省行政長官公署舊址", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區今行政院院區", exists: {from: "1945-10-25", to: "1947-05-17"}, conf: high, status: draft}
+  - {id: tw.legislative-yuan, name: "立法院", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區中山南路立法院院區", exists: {from: "~1960"}, conf: high, status: draft}
+  - {id: tw.liberty-square, name: "中正紀念堂廣場", kind: site, coord: [121.518,25.035], tier: 3, modern: "臺北市中正區今自由廣場", exists: {from: "1980-04", to: "2007-12"}, conf: high, status: draft}
+  - {id: tw.peace-park, name: "二二八和平紀念公園", kind: site, coord: [121.515,25.042], tier: 3, modern: "臺北市中正區二二八和平紀念公園", exists: {from: "1996-02-28"}, conf: high, status: draft}
+  - {id: tw.taipei-new-park, name: "臺北新公園", kind: site, coord: [121.515,25.042], tier: 3, modern: "臺北市中正區二二八和平紀念公園", exists: {to: "1996-02-28"}, conf: high, status: draft}
+  - {id: tw.green-island-new-life, name: "綠島新生訓導處", kind: site, coord: [121.515,22.675], tier: 3, modern: "臺東縣綠島鄉公館村白色恐怖綠島紀念園區", exists: {from: "1951-05", to: "~1970-07"}, conf: high, status: draft}
   - {id: tw.luku, name: "鹿窟", kind: site, coord: [121.645,25.023], tier: 3, modern: "新北市石碇區光明里鹿窟聚落一帶", conf: medium, status: draft}
-  - {id: tw.zhongxing-new-village, name: "中興新村", kind: city, coord: [120.687,23.956], tier: 2, modern: "南投縣南投市中興新村省政機關一帶", conf: high, status: draft}
+  - {id: tw.zhongxing-new-village, name: "中興新村", kind: city, coord: [120.687,23.956], tier: 2, modern: "南投縣南投市中興新村省政機關一帶", exists: {from: "~1955"}, conf: high, status: draft}
   - {id: tw.kinmen-liuao, name: "金門浦邊岸", kind: ford, coord: [118.392,24.514], tier: 3, modern: "金門縣金沙鎮浦邊及西園相鄰岸段，劉澳港登岸說附近", conf: low, status: draft}
   - {id: tw.dadan, name: "大膽島", kind: battlefield, coord: [118.165,24.39], tier: 3, modern: "金門縣烈嶼鄉大膽島", conf: high, status: draft}
   - {id: tw.matsu, name: "馬祖", kind: city, coord: [119.952,26.158], tier: 2, modern: "連江縣南竿鄉山隴一帶（群島代表點）", conf: medium, status: draft}
@@ -15,29 +16,30 @@ places:
   - {id: tw.gaodeng, name: "高登島", kind: battlefield, coord: [120.011,26.28], tier: 3, modern: "連江縣北竿鄉高登島", conf: high, status: draft}
   - {id: tw.dachen, name: "大陳島", kind: city, coord: [121.904,28.454], tier: 3, modern: "浙江省臺州市椒江區大陳群島（上下大陳之間的示意點）", conf: medium, status: draft}
   - {id: tw.yijiangshan, name: "一江山島", kind: battlefield, coord: [121.818,28.608], tier: 3, modern: "浙江省臺州市椒江區一江山島一帶", conf: high, status: draft}
-  - {id: tw.kaohsiung-city-hall-old, name: "高雄市役所舊址", kind: site, coord: [120.287,22.627], tier: 3, modern: "高雄市鹽埕區今高雄市立歷史博物館", conf: high, status: draft}
+  - {id: tw.kaohsiung-city-hall-old, name: "高雄市役所舊址", kind: site, coord: [120.287,22.627], tier: 3, modern: "高雄市鹽埕區今高雄市立歷史博物館", exists: {from: "~1939"}, conf: high, status: draft}
   - {id: tw.kaohsiung-incident, name: "美麗島事件遊行區", kind: site, coord: [120.301,22.631], tier: 3, modern: "高雄市前金、新興區中山路與中正路圓環周邊（示意點）", conf: medium, status: draft}
-  - {id: tw.kaohsiung-export-zone, name: "高雄加工出口區", kind: site, coord: [120.308,22.598], tier: 3, modern: "高雄市前鎮科技產業園區", conf: high, status: draft}
-  - {id: tw.tzu-chi, name: "慈濟靜思精舍", kind: site, coord: [121.59,24.044], tier: 3, modern: "花蓮縣新城鄉康樂村靜思精舍", conf: high, status: draft}
-  - {id: tw.foguangshan, name: "佛光山", kind: site, coord: [120.446,22.751], tier: 3, modern: "高雄市大樹區佛光山寺", conf: high, status: draft}
+  - {id: tw.kaohsiung-export-zone, name: "高雄加工出口區", kind: site, coord: [120.308,22.598], tier: 3, modern: "高雄市前鎮科技產業園區", exists: {from: "1966-12-03"}, conf: high, status: draft}
+  - {id: tw.tzu-chi, name: "慈濟靜思精舍", kind: site, coord: [121.59,24.044], tier: 3, modern: "花蓮縣新城鄉康樂村靜思精舍", exists: {from: "1969-05-10"}, conf: high, status: draft}
+  - {id: tw.puming-temple, name: "普明寺", kind: site, coord: [121.590,24.045], tier: 3, modern: "花蓮縣新城鄉靜思精舍旁普明寺一帶", exists: {from: "~1963"}, conf: medium, status: draft}
+  - {id: tw.foguangshan, name: "佛光山", kind: site, coord: [120.446,22.751], tier: 3, modern: "高雄市大樹區佛光山寺", exists: {from: "1967-05"}, conf: high, status: draft}
   - {id: tw.jiayi, name: "嘉義", kind: city, coord: [120.449,23.48], tier: 2, modern: "嘉義市東區舊市區（代表點）", conf: high, status: draft}
   - {id: tw.taichung, name: "臺中", kind: city, coord: [120.683,24.139], tier: 2, modern: "臺中市中區及鄰近舊市區（代表點）", conf: high, status: draft}
-  - {id: tw.dadu-ntus, name: "東海大學", kind: site, coord: [120.6,24.18], tier: 3, modern: "臺中市西屯區東海大學校園", conf: high, status: draft}
-  - {id: tw.nmns, name: "國立自然科學博物館", kind: site, coord: [120.666,24.157], tier: 3, modern: "臺中市北區國立自然科學博物館", conf: high, status: draft}
-  - {id: tw.hsinchu-science-park, name: "新竹科學園區", kind: site, coord: [121.014,24.778], tier: 3, modern: "新竹市東區科學園區管理局一帶", conf: high, status: draft}
-  - {id: tw.nthu, name: "清華大學", kind: site, coord: [120.993,24.793], tier: 3, modern: "新竹市東區清大光復校區", conf: high, status: draft}
-  - {id: tw.itri, name: "工業技術研究院", kind: site, coord: [121.05,24.773], tier: 3, modern: "新竹縣竹東鎮工研院中興院區", conf: high, status: draft}
+  - {id: tw.dadu-ntus, name: "東海大學", kind: site, coord: [120.6,24.18], tier: 3, modern: "臺中市西屯區東海大學校園", exists: {from: "1955-11"}, conf: high, status: draft}
+  - {id: tw.nmns, name: "國立自然科學博物館", kind: site, coord: [120.666,24.157], tier: 3, modern: "臺中市北區國立自然科學博物館", exists: {from: "1986-01-01"}, conf: high, status: draft}
+  - {id: tw.hsinchu-science-park, name: "新竹科學園區", kind: site, coord: [121.014,24.778], tier: 3, modern: "新竹市東區科學園區管理局一帶", exists: {from: "1980-12-15"}, conf: high, status: draft}
+  - {id: tw.nthu, name: "清華大學", kind: site, coord: [120.993,24.793], tier: 3, modern: "新竹市東區清大光復校區", exists: {from: "~1956"}, conf: high, status: draft}
+  - {id: tw.itri, name: "工業技術研究院", kind: site, coord: [121.05,24.773], tier: 3, modern: "新竹縣竹東鎮工研院中興院區", exists: {from: "1973-07-05"}, conf: high, status: draft}
   - {id: tw.erchongpu, name: "二重埔", kind: site, coord: [121.047,24.776], tier: 3, modern: "新竹縣竹東鎮二重埔聚落一帶", conf: medium, status: draft}
-  - {id: tw.shimen-reservoir, name: "石門水庫", kind: site, coord: [121.245,24.811], tier: 3, modern: "桃園市大溪區、龍潭區交界的石門水庫壩址", conf: high, status: draft}
-  - {id: tw.chiang-kai-shek-airport, name: "中正國際機場", kind: site, coord: [121.232,25.082], tier: 3, modern: "桃園市大園區今桃園國際機場", conf: high, status: draft}
-  - {id: tw.hualien-station, name: "花蓮車站", kind: site, coord: [121.601,23.993], tier: 3, modern: "花蓮縣花蓮市花蓮車站", conf: high, status: draft}
+  - {id: tw.shimen-reservoir, name: "石門水庫", kind: site, coord: [121.245,24.811], tier: 3, modern: "桃園市大溪區、龍潭區交界的石門水庫壩址", exists: {from: "1964-06"}, conf: high, status: draft}
+  - {id: tw.chiang-kai-shek-airport, name: "中正國際機場", kind: site, coord: [121.232,25.082], tier: 3, modern: "桃園市大園區今桃園國際機場", exists: {from: "1979-02-26", to: "2006-09-06"}, conf: high, status: draft}
+  - {id: tw.hualien-station, name: "花蓮車站", kind: site, coord: [121.601,23.993], tier: 3, modern: "花蓮縣花蓮市花蓮車站", exists: {from: "1980-02-01"}, conf: high, status: draft}
   - {id: tw.lishan, name: "梨山", kind: city, coord: [121.254,24.255], tier: 3, modern: "臺中市和平區梨山聚落一帶", conf: high, status: draft}
   - {id: tw.kenting, name: "墾丁", kind: site, coord: [120.795,21.945], tier: 3, modern: "屏東縣恆春鎮墾丁國家公園管理處一帶", conf: high, status: draft}
   - {id: tw.wufeng, name: "霧峰", kind: city, coord: [120.699,24.064], tier: 3, modern: "臺中市霧峰區光復國中舊址、今九二一地震教育園區", conf: high, status: draft}
-  - {id: tw.hongye, name: "紅葉國小", kind: site, coord: [121.077,22.9], tier: 3, modern: "臺東縣延平鄉紅葉國小", conf: high, status: draft}
+  - {id: tw.hongye, name: "紅葉國小", kind: site, coord: [121.077,22.9], tier: 3, modern: "臺東縣延平鄉紅葉國小", exists: {from: "~1946"}, conf: high, status: draft}
   - {id: tw.jiufen, name: "九份", kind: city, coord: [121.844,25.109], tier: 2, modern: "新北市瑞芳區九份聚落", conf: high, status: draft}
-  - {id: tw.gugong, name: "國立故宮博物院", kind: site, coord: [121.549,25.102], tier: 3, modern: "臺北市士林區國立故宮博物院", conf: high, status: draft}
-  - {id: tw.taiwan-tv, name: "臺灣電視公司", kind: site, coord: [121.552,25.047], tier: 3, modern: "臺北市松山區八德路臺視公司", conf: medium, status: draft}
+  - {id: tw.gugong, name: "國立故宮博物院", kind: site, coord: [121.549,25.102], tier: 3, modern: "臺北市士林區國立故宮博物院", exists: {from: "1965-11-12"}, conf: high, status: draft}
+  - {id: tw.taiwan-tv, name: "臺灣電視公司", kind: site, coord: [121.552,25.047], tier: 3, modern: "臺北市松山區八德路臺視公司", exists: {from: "1962-10-10"}, conf: medium, status: draft}
   - {id: tw.constitution-hall, name: "南京國民大會堂", kind: site, coord: [118.799,32.043], tier: 3, modern: "江蘇省南京市玄武區國立美術陳列館旁近代國民大會堂", conf: high, status: draft}
   - {id: tw.san-francisco, name: "舊金山", kind: city, coord: [-122.421,37.779], tier: 3, modern: "美國舊金山戰爭紀念歌劇院與退伍軍人紀念大樓一帶", conf: high, status: draft}
   - {id: tw.washington-dc, name: "華盛頓", kind: city, coord: [-77.039,38.898], tier: 3, modern: "美國華盛頓特區聯邦行政區（代表點）", conf: high, status: draft}
@@ -46,6 +48,6 @@ places:
   - {id: tw.williamsport, name: "威廉波特", kind: city, coord: [-77.001,41.232], tier: 3, modern: "美國賓州南威廉波特世界少棒賽會場一帶", conf: high, status: draft}
   - {id: tw.zhongli, name: "中壢", kind: city, coord: [121.224,24.957], tier: 2, modern: "桃園市中壢區舊城及分局附近（代表點）", conf: high, status: draft}
   - {id: tw.lin-family-home, name: "林義雄故居", kind: site, coord: [121.532,25.034], tier: 3, modern: "臺北市大安區信義路三段，今義光教會", conf: high, status: draft}
-  - {id: tw.ntu, name: "臺灣大學", kind: site, coord: [121.538,25.017], tier: 3, modern: "臺北市大安區臺灣大學校總區", conf: high, status: draft}
-  - {id: tw.grand-hotel, name: "圓山大飯店", kind: site, coord: [121.526,25.079], tier: 3, modern: "臺北市中山區圓山大飯店", conf: high, status: draft}
-  - {id: tw.taipei-municipal-ballpark, name: "臺北市立棒球場舊址", kind: site, coord: [121.55,25.05], tier: 3, modern: "臺北市松山區今臺北小巨蛋場址", conf: high, status: draft}
+  - {id: tw.ntu, name: "臺灣大學", kind: site, coord: [121.538,25.017], tier: 3, modern: "臺北市大安區臺灣大學校總區", exists: {from: "1945-11-15"}, conf: high, status: draft}
+  - {id: tw.grand-hotel, name: "圓山大飯店", kind: site, coord: [121.526,25.079], tier: 3, modern: "臺北市中山區圓山大飯店", exists: {from: "~1952"}, conf: high, status: draft}
+  - {id: tw.taipei-municipal-ballpark, name: "臺北市立棒球場舊址", kind: site, coord: [121.55,25.05], tier: 3, modern: "臺北市松山區今臺北小巨蛋場址", exists: {from: "~1959", to: "~2000"}, conf: high, status: draft}

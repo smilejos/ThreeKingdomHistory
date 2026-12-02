@@ -10,6 +10,7 @@ events:
     detail: "同治十三年四月，西曆五月，日軍於射寮、龜山一帶駐紮。版圖取半島西側營地與沿海交通所及。"
     sides:
       - {polity: "cn.japan", leaders: ["西鄉從道"]}
+      - {name: 牡丹社與高士佛社}
     routes:
       - {polity: "cn.japan", kind: "naval", start: "1874-05", end: "1874-05", label: "從外海登岸", path: [[120.5,21.92],[120.66,22.01],"tw.sheliao"]}
     sources: ["原民會《牡丹社事件》歷史踏查及口述採錄","日本外務省《日本外交文書》明治七年、二十八年"]
@@ -25,6 +26,7 @@ events:
     detail: "同治十三年四月，主要石門交戰為西曆五月二十二日。短暫進入牡丹淺山不代表接管整格。"
     sides:
       - {polity: "cn.japan", leaders: ["佐久間左馬太"]}
+      - {name: 牡丹社與高士佛社}
     routes:
       - {polity: "cn.japan", kind: "march", start: "1874-05-22", end: "1874-05-22", label: "前往石門", path: ["tw.sheliao",[120.714,22.071],[120.742,22.091],"tw.shimen"]}
     sources: ["原民會《牡丹社事件》歷史踏查及口述採錄","日本外務省《日本外交文書》明治七年、二十八年"]
@@ -83,7 +85,7 @@ events:
     type: "founding"
     title: "恆春設縣"
     start: "~1875-04"
-    place: "tw.hengchun-qing"
+    place: "tw.houdong-hengchun"
     importance: 2
     kid: "清廷在瑯嶠設恆春縣，新縣治選在猴洞。城、官署和道路後來逐步修好。"
     detail: "光緒元年二月到三月奏辦，取西曆四月為設治階段；建城於同年十月動工，1879 年完工。"
@@ -110,7 +112,7 @@ events:
     kid: "清軍從西部、東部開闢幾條山路，想讓人員和物資往來山脈兩側。沿途部落因道路和駐兵受到影響。"
     detail: "同治十三年至光緒元年分段開闢北、中、南路。取西曆 1875 年六月標示主要工程，路徑由古道調查重建。"
     routes:
-      - {polity: "cn.qing", kind: "march", start: "1875-06", end: "1875-06", label: "八通關古道", path: ["tw.zhushan","tw.shuili-nantou",[120.93,23.594],"tw.batongguan",[121.163,23.412],"tw.yuli"]}
+      - {polity: "cn.qing", kind: "march", start: "1875-06", end: "1875-06", label: "八通關古道", path: ["tw.linyipu-town","tw.shuili-nantou",[120.93,23.594],"tw.batongguan",[121.163,23.412],"tw.yuli"]}
     sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","羅大春《臺灣海防並開山日記》及文化部古道踏查資料"]
     status: draft
 
@@ -142,6 +144,9 @@ events:
     start: "1875-12"
     place: "tw.fangliao"
     importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {name: 獅頭社等排灣族部落}
     kid: "清軍在屏東南部要開路、駐兵，獅頭社等排灣族部落抵抗。雙方交戰後，軍營仍集中在山邊少數地方。"
     detail: "光緒元年十一月左右，主要交戰在西曆十二月。據點用事件呈現，屏東淺山與枋山大格不因一役著色。"
     sources: ["沈葆楨《福建臺灣奏摺》、羅大春《臺灣海防並開山日記》","屠繼善《恆春縣志》"]
@@ -176,6 +181,9 @@ events:
     end: "~1878-07"
     place: "tw.cepo"
     importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {name: 大港口一帶阿美族各社}
     kid: "清軍在秀姑巒溪口附近強化駐防，阿美族部分村社為保護生活空間而抵抗。交戰延續到隔年。"
     detail: "光緒三年至四年大港口事件，阿美族社群稱 Cepo’ 戰役。取首年年中排位；主要事件的日期、在場者和起因在官書與部落口述各有記述。"
     sources: ["阿美族部落口述踏查《大港口事件（1877–1878）》及《臺灣海防並開山日記》相關材料","胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》"]
@@ -187,6 +195,10 @@ events:
     start: "1878-10"
     place: "tw.jiali"
     importance: 2
+    sides:
+      - {polity: cn.qing, team: 1}
+      - {name: 加禮宛社, team: 2, leaders: [Dafu Wanu]}
+      - {name: 達固湖灣社, team: 2}
     kid: "清軍進入花蓮平原後，噶瑪蘭族和撒奇萊雅族部分村社因土地和駐軍問題聯合抗爭。戰後有些家庭搬往別處。"
     detail: "光緒四年達固湖灣／加禮宛事件主要攻勢起於農曆九月初六，即西曆十月一日。官書與部落口述對起因、交戰細節和事件命名有不同立場。"
     sources: ["胡傳《臺東州采訪冊》、夏獻綸《臺灣輿圖》","潘繼道〈十九世紀後半期花蓮地區的加禮宛人〉及其引用《臺灣海防並開山日記》","潘朝成〈從掠奪、離散、認同、復名到主體建構〉及原住民族文獻採錄"]
@@ -397,6 +409,9 @@ events:
     start: "1886-06"
     place: "tw.daxi"
     importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {name: 大嵙崁泰雅族參戰各社}
     kid: "清軍要在大嵙崁山邊推進駐防，泰雅族部分部落抵抗。清軍在交戰中損失人員，只能重新部署。"
     detail: "光緒十二年初夏大嵙崁戰事；以西曆六月主戰期排位。泰雅範圍不因這一場戰事整片著色。"
     sources: ["《劉壯肅公奏議》撫墾軍務奏摺及大溪地方年表","《清德宗實錄選輯》、劉銘傳《劉壯肅公奏議》清法戰事各摺"]
@@ -418,7 +433,7 @@ events:
     type: "politics"
     title: "清廷調整臺灣省的行政區"
     start: "1887-09"
-    place: "tw.taichung-qing"
+    place: "tw.qiaozitou-qing"
     importance: 2
     kid: "清廷分設臺北、臺灣、臺南三府，東部設臺東直隸州。當時很多新官署還要找地方、蓋房子和安排人手。"
     detail: "光緒十三年農曆八月省制議定，約西曆九月至十月，取起月。地方官署實設另依府縣志。"
@@ -440,7 +455,7 @@ events:
     type: "founding"
     title: "雲林設縣"
     start: "~1887-10"
-    place: "tw.zhushan"
+    place: "tw.linyipu-town"
     importance: 2
     kid: "清廷在濁水溪附近增設雲林縣，縣治先設在林圯埔。後來從山邊搬到交通更方便的斗六。"
     detail: "光緒十三年議設，取西曆十月排位。光緒十九年正式移治斗六，見《雲林縣采訪冊》。"
@@ -473,7 +488,7 @@ events:
     type: "founding"
     title: "中部新設臺灣府與臺灣縣"
     start: "~1887-10"
-    place: "tw.taichung-qing"
+    place: "tw.qiaozitou-qing"
     importance: 3
     kid: "中部新設臺灣府和臺灣縣。清廷希望在靠近南北交通的地方安排府城，也準備讓省級官員到這裡辦公。"
     detail: "光緒十三年省制改組，取十月排位。臺灣縣治在橋孜圖，省級官署暫留臺北。"
@@ -519,6 +534,9 @@ events:
     start: "~1888-10"
     place: "cn.changhua-qing"
     importance: 2
+    sides:
+      - {name: 施九緞等人的隊伍, leaders: [施九緞]}
+      - {polity: cn.qing}
     kid: "彰化一帶居民不滿清查土地時的稅額、費用和官差做法。施九緞等人聚眾圍城，官府派兵解圍，也更換了官員。"
     detail: "光緒十四年八至九月，約西曆九月至十月。取主要圍城期；清方奏摺與吳德功分別記不同當事人的說法。"
     sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","《劉銘傳撫臺前後檔案》、劉銘傳《劉壯肅公奏議》"]

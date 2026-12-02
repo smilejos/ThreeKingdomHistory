@@ -50,7 +50,7 @@ events:
     type: "politics"
     title: "楊廷理調查噶瑪蘭"
     start: "~1810-07"
-    place: "tw.yilan"
+    place: "tw.wuwei-yilan"
     importance: 2
     kid: "蘭陽平原已有許多村莊。清廷派楊廷理去調查，準備派官辦理土地、稅收和治安。"
     detail: "嘉慶十五年方維甸奏請，十六年農曆十月核准，十七年設官。奏請年取年中。"
@@ -86,11 +86,14 @@ events:
     type: "battle"
     title: "北部庄頭發生分類械鬥"
     start: "~1826-07"
-    place: "tw.dadaocheng"
+    place: "tw.xinzhuang"
     importance: 2
+    sides:
+      - {name: 新莊一帶的閩籍庄民}
+      - {name: 新莊一帶的客籍庄民}
     kid: "北部有些庄頭因土地、用水和地方利益聚眾械鬥。人們按村莊和祖籍拉人合作，官府派員查辦。"
-    detail: "道光六年淡水廳多地分類械鬥，取該年年中。點位指臺北盆地觀察點，並非全案起火處。"
-    sources: ["陳培桂《淡水廳志》","《淡新檔案》分類械鬥及地方糾紛文書"]
+    detail: "道光六年淡水廳有多處分類械鬥。採新莊、泰山一帶可考的閩客械鬥為代表，取西曆年中排位。"
+    sources: ["陳培桂《淡水廳志》","《淡新檔案》分類械鬥及地方糾紛文書","文化部國家文化記憶庫〈分類械鬥〉"]
     status: draft
 
   - id: tw.1832-zhang-bing
@@ -99,6 +102,9 @@ events:
     start: "~1832-12"
     place: "cn.chiayi-qing"
     importance: 2
+    sides:
+      - {name: 張丙與許成的隊伍, leaders: [張丙, 許成]}
+      - {polity: cn.qing}
     kid: "嘉義附近的張丙、許成等人起兵，官府調兵應對。民間各村莊的處境不同，有人加入，也有人協助守城。"
     detail: "道光十二年農曆十月前後爆發，約西曆十一月至十二月，取十二月為主要交戰期。"
     sources: ["《清宣宗實錄選輯》張丙案奏報"]
@@ -130,11 +136,14 @@ events:
     status: draft
 
   - id: tw.1841-opium-war-keelung
-    type: "battle"
+    type: "politics"
     title: "鴉片戰爭波及雞籠"
     start: "~1841-10"
     place: "cn.keelung-port-roc"
     importance: 2
+    sides:
+      - {polity: cn.qing}
+      - {name: 英國運輸船船員}
     kid: "清朝和英國打仗時，英國船隻來到雞籠附近，有船遇難。官府把部分船員拘捕，事情後來引起交涉。"
     detail: "道光二十一年八至九月間，包含英船 Nerbudda 雞籠附近擱淺及官方回報。清、英記錄對交火和原因的敘述不同。"
     sources: ["《籌辦夷務始末·道光朝》與英國國會《Correspondence Relative to the Executions at Formosa》"]
@@ -168,6 +177,9 @@ events:
     start: "~1853-07"
     place: "tw.fengshan-qing"
     importance: 2
+    sides:
+      - {name: 林恭等人的隊伍, leaders: [林恭]}
+      - {polity: cn.qing}
     kid: "南部林恭等人起兵，攻入鳳山縣城。官兵後來收回縣城，並追查參與的人。"
     detail: "咸豐三年春夏的事件，折入西曆年中作排位，未為短暫進出另改格色。"
     sources: ["《清文宗實錄》林恭案奏報"]
@@ -179,6 +191,9 @@ events:
     start: "~1853-09"
     place: "tw.mengjia"
     importance: 2
+    sides:
+      - {name: 艋舺頂郊}
+      - {name: 艋舺下郊}
     kid: "艋舺的不同商戶和居民因街市利益與地方勢力爆發械鬥。部分居民搬到大稻埕，新的商街逐漸形成。"
     detail: "咸豐三年頂下郊拚，取秋季近似，並非大稻埕一夕形成。頂郊與下郊是當地商業群體的稱呼。"
     sources: ["陳培桂《淡水廳志》","《淡新檔案》分類械鬥及地方糾紛文書"]
@@ -305,6 +320,9 @@ events:
     start: "~1864-04"
     place: "tw.puxin"
     importance: 3
+    sides:
+      - {polity: cn.qing, leaders: [林文察, 羅冠英]}
+      - {polity: tw.dai-chaochun, leaders: [陳弄]}
     kid: "即使彰化已被收回，小埔心附近仍有戰事。官兵和鄉勇進攻陳弄的隊伍，戰事才逐漸平息。"
     detail: "同治三年三月，跨西曆四月至五月。取農曆月起始所在的西曆月。"
     sources: ["林豪《東瀛紀事》、吳德功《戴施兩案紀略》","國立故宮博物院〈故宮館藏羅冠英家族文物〉所引林豪、吳德功"]
@@ -355,6 +373,7 @@ events:
     detail: "西曆六月十三日；美方軍報詳載。地點取瑯嶠區域代表點，未作整格占領。"
     sides:
       - {polity: "cn.us", leaders: ["貝爾"]}
+      - {name: 龜仔角社}
     routes:
       - {polity: "cn.us", kind: "naval", start: "1867-06", end: "1867-06", label: "美艦到南端", path: ["tw.takao",[120.29,22.25],[120.54,21.98],[120.69,21.92]]}
     sources: ["美國國務院《Foreign Relations of the United States》1867、1868 年卷羅妹號往返公文","原民會《牡丹社事件》歷史踏查及口述採錄"]

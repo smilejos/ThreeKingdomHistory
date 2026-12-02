@@ -35,6 +35,9 @@ events:
     start: "~610-01"
     place: cn.fuqing-coast
     importance: 2
+    sides:
+      - {name: 隋軍, leaders: [陳稜, 張鎮周]}
+      - {name: 流求守軍, leaders: [歡斯渴剌兜]}
     evidence: [record]
     kid: "史書說，隋朝派軍到流求，要當地服從隋朝。雙方交戰，一些居民被帶走。學者對流求在哪裡有不同看法。"
     detail: "《隋書·煬帝紀》大業六年二月記隋軍擊敗流求，《資治通鑑》同月記二將回報俘獲。本表只按年展示，未把回報月當成戰鬥月，無從定位臺灣本島軍事行動。"
@@ -162,6 +165,7 @@ events:
     evidence: [inscription]
     sides:
       - {polity: cn.ming, leaders: ["沈有容"]}
+      - {name: 大員一帶的海盜}
     kid: "接到海盜在沿海襲擾的消息後，明朝的沈有容帶船到大員，和海盜交戰。同行的陳第也記下了當地見聞。"
     detail: "《閩海贈言》系萬曆三十年十二月七日出海、十日前後抵達，公曆約 1603 年 1 月 18 至 21 日。農曆年末換成公曆已跨 1603 年。此役是短期出動，沒有後續常駐的證據。"
     sources:
@@ -243,6 +247,7 @@ events:
     evidence: [inscription]
     sides:
       - {polity: cn.dutch-formosa, leaders: ["雷爾生"]}
+      - {name: 澳門葡萄牙守軍}
     kid: "荷蘭東印度公司想找通商港口，派船攻打澳門。攻勢被守軍擋下後，船隊轉向澎湖。"
     detail: "用 1622 年 6 月澳門一役的西曆月份。葡方守軍在澳門行動，與澎湖在地勢力不同，因此在文字說明。"
     sources:
