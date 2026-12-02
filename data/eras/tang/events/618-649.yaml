@@ -433,6 +433,9 @@ events:
 
   - id: cn.624-wude-laws
     type: politics
+    topics: [power, thought-arts]
+    people: [李淵, 裴寂]
+    evidence: [record]
     title: "唐廷頒行武德律令"
     start: "624-04"
     place: cn.daxing
@@ -498,21 +501,6 @@ events:
     routes:
       - {polity: cn.tang, kind: march, path: [cn.lingwu-city, [107.38, 37.79], cn.tongwan]}
     sources: [資治通鑑·卷193, 舊唐書·卷2, 舊唐書·卷56]
-    status: draft
-
-  - id: cn.629-xuanzang-departs
-    type: story
-    title: "玄奘踏上西行求法路"
-    start: "~629-08"
-    place: cn.daxing
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [玄奘]}
-    kid: "玄奘想弄清楚佛經裡的難題，便從長安出發，沿綠洲道路向西走。"
-    detail: "通常據《慈恩傳》繫貞觀三年，另有貞觀元年等說，出發月取約略。"
-    routes:
-      - {polity: cn.tang, kind: migration, path: [cn.daxing, cn.guzang, cn.dunhuang-city, cn.yiwu-sui, cn.gaochang]}
-    sources: [大慈恩寺三藏法師傳·卷1, 大唐西域記·卷1]
     status: draft
 
   - id: cn.629-li-jing-north
@@ -605,6 +593,9 @@ events:
 
   - id: cn.641-wencheng
     type: alliance
+    topics: [power, thought-arts]
+    people: [文成公主, 李道宗, 松贊干布]
+    evidence: [record]
     title: "文成公主出發去吐蕃"
     start: "641-01"
     place: cn.lhasa
@@ -636,18 +627,6 @@ events:
     sources: [資治通鑑·卷196, 舊唐書·卷199下]
     status: draft
 
-  - id: cn.643-lingyan
-    type: story
-    title: "凌煙閣畫下二十四位功臣"
-    start: "643-02"
-    place: cn.daxing
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [李世民]}
-    kid: "李世民讓人在宮中的凌煙閣畫下二十四位功臣，記住他們曾為唐朝做過的事。"
-    sources: [資治通鑑·卷196, 舊唐書·卷3]
-    status: draft
-
   - id: cn.644-yanqi-first
     type: battle
     title: "郭孝恪奪取焉耆"
@@ -664,21 +643,6 @@ events:
     routes:
       - {polity: cn.tang, kind: march, path: [cn.gaochang, [87.57, 42.12], cn.karashahr]}
     sources: [資治通鑑·卷197, 舊唐書·卷198]
-    status: draft
-
-  - id: cn.645-xuanzang-returns
-    type: story
-    title: "玄奘帶著佛經回到長安"
-    start: "645-01"
-    place: cn.daxing
-    importance: 1
-    sides:
-      - {polity: cn.tang, leaders: [玄奘]}
-    kid: "玄奘走過許多國家，帶回佛經和沿途見聞。回到長安後，他和同伴一起翻譯經書。"
-    detail: "貞觀十九年正月到長安。還程走于闐與塔里木盆地南線。 "
-    routes:
-      - {polity: cn.tang, kind: migration, path: [cn.kashgar, cn.khotan, cn.yutian-route, cn.dunhuang-city, cn.guzang, cn.daxing]}
-    sources: [舊唐書·卷191, 大慈恩寺三藏法師傳·卷5, 續高僧傳·卷4]
     status: draft
 
   - id: cn.645-ansi

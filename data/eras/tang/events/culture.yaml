@@ -1,0 +1,1417 @@
+events:
+  - id: cn.621-changan-zoroastrian-shrine
+    type: belief
+    topics: [thought-arts]
+    title: "西域商民在長安有了祭祀的地方"
+    start: "~621"
+    place: cn.daxing
+    importance: 3
+    people: [長安胡商, 祆教信眾]
+    evidence: [record]
+    kid: "一些從西方來的人把故鄉的信仰帶進長安，城中有了祭祀祆神的地方。"
+    detail: "宋代《長安志》記布政坊胡祆祠武德四年立，月份未詳。坊址只取長安城代表點。"
+    sources: [宋敏求·長安志·卷9·布政坊, 唐會要·卷49·火祆]
+    status: draft
+
+  - id: cn.628-guozijian
+    type: belief
+    topics: [thought-arts]
+    title: "國子監教經書，也教算學"
+    start: "~628"
+    place: cn.daxing
+    importance: 2
+    people: [李世民]
+    evidence: [record]
+    kid: "京城有一套官辦學校。除了讀經書，有些學生還專門學法律、書法或算術。"
+    detail: "《新唐書》繫復稱國子監於貞觀二年，《唐會要》另繫貞觀元年。各科設置有變，這裡以復稱國子監的時期為代表，不定月份。"
+    sources: [新唐書·卷48·百官志三, 唐會要·卷66·國子監, 唐六典·卷21]
+    status: draft
+
+  - id: cn.629-xuanzang-departs
+    type: journey
+    topics: [thought-arts, tech]
+    people: [玄奘]
+    evidence: [record]
+    title: "玄奘踏上西行求法路"
+    start: "~629-08"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [玄奘]}
+    kid: "玄奘想弄清楚佛經裡的難題，便從長安出發，沿綠洲道路向西走。"
+    detail: "通常據《慈恩傳》繫貞觀三年，另有貞觀元年等說，出發月取約略。"
+    routes:
+      - {polity: cn.tang, kind: journey, path: [cn.daxing, cn.guzang, cn.dunhuang-city, cn.yiwu-sui, cn.gaochang]}
+    sources: [大慈恩寺三藏法師傳·卷1, 大唐西域記·卷1]
+    status: draft
+
+  - id: cn.630-kentoshi-inaugural
+    type: journey
+    topics: [tech]
+    title: "日本派犬上御田鍬到唐朝"
+    start: "630-08"
+    place: cn.asuka-yamato
+    importance: 2
+    people: [犬上御田鍬, 惠日, 舒明天皇]
+    evidence: [record]
+    kid: "日本派使者渡海到唐朝。除了見面互通消息，往後的使團還常帶著留學生一起出發。"
+    detail: "《日本書紀》繫舒明二年秋八月遣使，次年唐史記其入朝。地圖取飛鳥而非後來的平城京。"
+    sources: [日本書紀·卷23·舒明天皇二年, 舊唐書·卷199上·倭國]
+    status: draft
+
+  - id: cn.632-jiuchenggong-stele
+    type: work
+    topics: [thought-arts]
+    title: "歐陽詢寫下〈九成宮醴泉銘〉"
+    start: "632-04"
+    place: cn.linyou-tang
+    importance: 2
+    people: [歐陽詢, 魏徵]
+    evidence: [inscription]
+    kid: "宮裡找到泉水，魏徵寫文記下這件事，歐陽詢把字寫得端端正正，再由工匠刻到石碑上。"
+    detail: "碑題貞觀六年四月，魏徵撰、歐陽詢書。碑在今陝西麟遊。"
+    sources: [九成宮醴泉銘碑, 國立故宮博物院·唐歐陽詢九成宮醴泉銘墨拓本]
+    status: draft
+
+  - id: cn.634-daming-palace-start
+    type: building
+    topics: [tech]
+    title: "長安開始營建大明宮"
+    start: "634-10"
+    place: cn.daming-palace
+    importance: 2
+    people: [李世民, 李淵]
+    evidence: [record, archaeology]
+    kid: "長安城北的高地開始蓋新宮殿。後來擴建成大明宮，成了唐朝皇帝辦事的地方。"
+    detail: "貞觀八年十月營永安宮，翌年改名大明宮。高宗在龍朔年間大幅擴建，本卡為初建。"
+    sources: [舊唐書·卷3·太宗本紀下, 唐會要·卷30·大明宮, 大明宮遺址考古資料]
+    status: draft
+
+  - id: cn.635-alopen-changan
+    type: belief
+    topics: [thought-arts]
+    title: "阿羅本把景教經書帶到長安"
+    start: "~635"
+    place: cn.daxing
+    importance: 2
+    people: [阿羅本, 李世民]
+    evidence: [record]
+    kid: "一位來自西方的教士帶著經書到長安。唐人後來把他所傳的基督宗教稱為景教。"
+    detail: "781 年的景教碑回述貞觀九年阿羅本入長安，作為這次活動的追記，原刻只明記年份。"
+    sources: [大秦景教流行中國碑]
+    status: draft
+
+  - id: cn.638-wujing-zhengyi
+    type: work
+    topics: [thought-arts]
+    title: "孔穎達等人校解儒家經書"
+    start: "~638"
+    place: cn.daxing
+    importance: 2
+    people: [孔穎達, 李世民]
+    evidence: [record]
+    kid: "讀同一本古書，老師們可能有不同解法。朝廷請孔穎達等人整理註解，讓學生有一套共同的讀本。"
+    detail: "據太宗朝命孔穎達等修《五經正義》繫貞觀中期。成書、覆校與頒行分屬不同階段，638 年為編纂期的代表年。"
+    sources: [舊唐書·卷73·孔穎達傳, 新唐書·卷198·儒學上]
+    status: draft
+
+  - id: cn.642-mogao-220
+    type: building
+    topics: [tech]
+    title: "敦煌開鑿莫高窟第 220 窟"
+    start: "~642"
+    place: cn.dunhuang-city
+    importance: 2
+    people: [敦煌翟氏, 敦煌石窟工匠]
+    evidence: [inscription]
+    kid: "敦煌的工匠在崖壁上鑿出佛窟，再把樂器、舞者和佛像畫上牆。今天還看得到當年留下的字。"
+    detail: "第 220 窟東壁有貞觀十六年題記，以此作早期洞窟營造和壁畫的紀年，題記未給完工月份。"
+    sources: [莫高窟第220窟貞觀十六年題記, 敦煌研究院·數字敦煌·莫高窟第220窟]
+    status: draft
+
+  - id: cn.643-lingyan
+    type: work
+    topics: [thought-arts]
+    people: [閻立本, 李世民]
+    evidence: [record]
+    title: "凌煙閣畫下二十四位功臣"
+    start: "643-02"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李世民]}
+    kid: "李世民請畫家畫下二十四位功臣。閻立本畫的人像掛在宮中的凌煙閣，讓人想起每個人做過的事。"
+    sources: [資治通鑑·卷196, 舊唐書·卷3, 歷代名畫記·卷9]
+    status: draft
+
+  - id: cn.645-xuanzang-returns
+    type: journey
+    topics: [thought-arts]
+    people: [玄奘]
+    evidence: [record]
+    title: "玄奘帶著佛經回到長安"
+    start: "645-01"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [玄奘]}
+    kid: "玄奘走過許多國家，帶回佛經和沿途見聞。回到長安後，他和同伴一起翻譯經書。"
+    detail: "貞觀十九年正月到長安。還程走于闐與塔里木盆地南線。 "
+    routes:
+      - {polity: cn.tang, kind: journey, path: [cn.kashgar, cn.khotan, cn.yutian-route, cn.dunhuang-city, cn.guzang, cn.daxing]}
+    sources: [舊唐書·卷191, 大慈恩寺三藏法師傳·卷5, 續高僧傳·卷4]
+    status: draft
+
+  - id: cn.646-great-tang-western-regions
+    type: work
+    topics: [thought-arts, tech]
+    title: "玄奘口述《大唐西域記》"
+    start: "646-07"
+    place: cn.daxing
+    importance: 2
+    people: [玄奘, 辯機]
+    evidence: [inscription]
+    kid: "玄奘把一路遇到的山河、城市和生活習慣講給辯機聽。他們做成一本可以跟著地名讀的旅行記。"
+    detail: "據《大慈恩寺三藏法師傳》繫貞觀二十年七月奏上十二卷。玄奘口述，辯機編錄。"
+    sources: [大唐西域記·序, 大慈恩寺三藏法師傳·卷6]
+    status: draft
+
+  - id: cn.648-book-of-jin
+    type: work
+    topics: [thought-arts]
+    title: "唐朝史官編成《晉書》"
+    start: "~648"
+    place: cn.daxing
+    importance: 2
+    people: [房玄齡, 褚遂良, 許敬宗, 李世民]
+    evidence: [record]
+    kid: "史官把各家寫的晉朝故事拿來對讀，編成一部大書，連同一時期其他政權的故事也收了進去。"
+    detail: "貞觀二十年詔修，二十二年成書，月未據。書中另以「載記」記述十六國等政權。"
+    sources: [舊唐書·卷3·太宗本紀下, 舊唐書·卷66·房玄齡傳, 晉書]
+    status: draft
+
+  - id: cn.652-sun-simiao-qianjin
+    type: science
+    topics: [tech]
+    title: "孫思邈編《千金要方》"
+    start: "~652"
+    place: cn.huayuan-tang
+    importance: 1
+    people: [孫思邈]
+    evidence: [record]
+    kid: "孫思邈把看病和照護的經驗整理成書。他還提醒醫者，對每一位來看病的人都要用心。"
+    detail: "《備急千金要方》一般繫永徽年間，約用 652 年。書稿編纂地未詳，以其傳記所載活動地華原為代表。"
+    sources: [孫思邈·備急千金要方·序、大醫精誠, 舊唐書·卷191·孫思邈傳]
+    status: draft
+
+  - id: cn.652-dayan-pagoda
+    type: building
+    topics: [tech, thought-arts]
+    people: [玄奘, 慈恩寺工匠]
+    evidence: [record, inscription]
+    title: "大雁塔開始收藏經書"
+    start: "652-03"
+    place: cn.dayan-pagoda
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [玄奘]}
+    kid: "玄奘請大家建塔，保存從西域帶回的佛經和佛像。這座塔後來叫大雁塔。"
+    detail: "《慈恩傳》繫永徽三年三月，今塔曾多次重建。大慈恩寺現存二聖三藏聖教序碑。"
+    sources: [大慈恩寺三藏法師傳·卷7, 舊唐書·卷191, 大慈恩寺大唐三藏聖教序碑]
+    status: draft
+
+  - id: cn.653-shandao-pure-land
+    type: belief
+    topics: [thought-arts]
+    title: "善導在長安講淨土信仰"
+    start: "~653"
+    place: cn.daxing
+    importance: 2
+    people: [善導]
+    evidence: [inscription]
+    kid: "善導教人念阿彌陀佛，也用文字解說佛經。許多平常在家生活的人也能跟著學。"
+    detail: "善導在唐高宗時期活動於長安，確切開講年月未見。以 650 年代作代表，所引疏文保存其教法。"
+    sources: [善導·觀無量壽佛經疏, 續高僧傳·卷27·善導傳]
+    status: draft
+
+  - id: cn.659-northern-southern-histories
+    type: work
+    topics: [thought-arts]
+    title: "李延壽寫成《南史》和《北史》"
+    start: "~659"
+    place: cn.daxing
+    importance: 2
+    people: [李延壽, 李大師]
+    evidence: [record]
+    kid: "南北朝像兩條同時跑的故事線。李延壽接續父親的工作，把南方和北方各編成一部書。"
+    detail: "據李延壽傳與顯慶年間進書的記載繫 659 年，月份未定。"
+    sources: [舊唐書·卷73·李延壽傳, 北史·卷100·序傳]
+    status: draft
+
+  - id: cn.659-tang-materia-medica
+    type: science
+    topics: [tech]
+    title: "朝廷編成《新修本草》"
+    start: "~659"
+    place: cn.daxing
+    importance: 2
+    people: [蘇敬, 李勣, 唐高宗]
+    evidence: [record]
+    kid: "同一種藥草在各地可能有不同名字。編書的人向各地徵集資料，把藥物的樣子和用法整理成書。"
+    detail: "據高宗朝詔修及蘇敬表序繫顯慶四年。原書有本草、藥圖及圖經，今多散佚。月未確。"
+    sources: [新修本草·序, 新唐書·卷59·藝文志, 唐會要·卷82]
+    status: draft
+
+  - id: cn.663-daming-palace-hanyuan
+    type: building
+    topics: [tech]
+    title: "大明宮含元殿成為朝會大殿"
+    start: "663-04"
+    place: cn.daming-palace
+    importance: 2
+    people: [李治, 武則天, 大明宮工匠]
+    evidence: [record, archaeology]
+    kid: "工匠把大殿蓋在高臺上，官員得走一段坡道才能到達殿前。從高處往外可以看到長安城。"
+    detail: "高宗龍朔年間擴營大明宮，一度稱蓬萊宮，龍朔三年四月徙御。含元殿遺址可見夯土基臺、殿閣及坡道。"
+    sources: [舊唐書·卷4·高宗本紀上, 唐會要·卷30, 中國社會科學院考古研究所·唐大明宮含元殿遺址勘察與發掘]
+    status: draft
+
+  - id: cn.670-dunhuang-star-chart
+    type: science
+    topics: [tech]
+    title: "古人把星空分成一張張圖"
+    start: "~670"
+    place: cn.dunhuang-city
+    importance: 2
+    people: [唐代星圖繪者]
+    evidence: [inscription]
+    kid: "這卷紙把天空分成許多小圖，還另外畫出北極附近的星星。攤開來就能比較各處的星群。"
+    detail: "大英圖書館所藏星圖 Or.8210/S.3326 無確切紀年。研究據文本、避諱及天文資料估 649 至 684 年，館錄亦列八世紀初的可能性。敦煌是保存地。"
+    sources: [大英圖書館·敦煌星圖 Or.8210/S.3326, Bonnet-Bidaud 等·The Dunhuang Chinese Sky]
+    status: draft
+
+  - id: cn.670-lu-zhaolin-changan
+    type: work
+    topics: [thought-arts]
+    title: "盧照鄰筆下的長安街道"
+    start: "~670"
+    place: cn.daxing
+    importance: 3
+    people: [盧照鄰]
+    evidence: [record]
+    kid: "盧照鄰寫長安的街巷、車馬和豪宅。讀詩就像在城裡走了一圈。"
+    detail: "作年、作地無確證。以高宗時期作代表，地圖標詩中所寫的長安。"
+    sources: [全唐詩·盧照鄰·長安古意, 新唐書·卷201·文藝上]
+    status: draft
+
+  - id: cn.671-yijing-nanhai
+    type: journey
+    topics: [tech, thought-arts]
+    title: "義淨從廣州搭船到南海"
+    start: "~671-11"
+    place: cn.panyu
+    importance: 2
+    people: [義淨]
+    evidence: [inscription, record]
+    kid: "義淨從廣州搭船，到今天的東南亞停留學語言，再轉往印度求學。他把出海見聞寫了下來。"
+    detail: "義淨自述咸亨二年自廣府附波斯舶，取冬季出海的農曆十一月為代表。室利佛逝初停泊地取蘇門答臘巨港一帶，連線表示航向。"
+    routes:
+      - {polity: cn.tang, kind: journey, path: [cn.panyu, [113.85, 21.69], [109.45, 13.23], [105.46, 2.33], [105.28, -1.75], [104.76, -2.99]], label: 南海求法}
+    sources: [義淨·大唐西域求法高僧傳·卷下, 義淨·南海寄歸內法傳]
+    status: draft
+
+  - id: cn.672-longmen-fengxian
+    type: work
+    topics: [thought-arts]
+    title: "龍門山壁上的盧舍那佛"
+    start: "672-04-01"
+    end: "675-12-30"
+    place: cn.longmen-grottoes
+    importance: 2
+    people: [武則天, 李治]
+    evidence: [inscription]
+    kid: "工匠直接在山壁上鑿出大佛和兩旁的人像。站在山腳抬頭看，還能看出每張臉的神情。"
+    detail: "結合《大盧舍那像龕記》與石窟研究，取咸亨三年武后捐脂粉錢至上元二年末完工的工程階段。農曆十二月的公曆日期落在 676 年初。"
+    sources: [大盧舍那像龕記, 龍門石窟研究院·奉先寺]
+    status: draft
+
+  - id: cn.675-wang-bo-tengwang
+    type: work
+    topics: [thought-arts]
+    title: "王勃寫〈滕王閣序〉"
+    start: "~675-09"
+    place: cn.nanchang
+    importance: 2
+    people: [王勃]
+    evidence: [record]
+    kid: "王勃登上江邊的滕王閣，把晚霞、飛鳥和水面寫進文章，讓後人也能想像他眼裡的秋天。"
+    detail: "多繫王勃南行探父途中，《唐摭言》作九月九日宴集。寫作年份、生平年譜及席間軼事有不同說法。"
+    sources: [全唐文·王勃·秋日登洪府滕王閣餞別序, 新唐書·卷201·王勃傳, 唐摭言·卷5]
+    status: draft
+
+  - id: cn.681-yang-jiong-cong-jun
+    type: work
+    topics: [thought-arts]
+    title: "楊炯用短詩寫出從軍的心情"
+    start: "~681"
+    place: cn.daxing
+    importance: 3
+    people: [楊炯]
+    evidence: [record]
+    kid: "楊炯寫一個讀書人聽見邊地有急事，想到前線出一份力。幾行詩就把緊張的腳步寫了出來。"
+    detail: "〈從軍行〉的確切作年、作地未詳。據楊炯在高宗朝任校書郎等履歷，以 680 年代初在京活動為代表。"
+    sources: [全唐詩·楊炯·從軍行, 舊唐書·卷190上·楊炯傳]
+    status: draft
+
+  - id: cn.684-luo-binwang-proclamation
+    type: work
+    topics: [thought-arts]
+    title: "駱賓王用文章替徐敬業發聲"
+    start: "684-09"
+    place: cn.guangling-city
+    importance: 2
+    people: [駱賓王, 徐敬業]
+    evidence: [record]
+    kid: "揚州起兵時，駱賓王寫了一篇要公開傳讀的文章，想說服各地的人加入。文章的聲勢就像戰鼓。"
+    detail: "取徐敬業發兵的光宅元年九月。作品見總集，流傳題名互異。"
+    sources: [全唐文·駱賓王·代李敬業傳檄天下文, 舊唐書·卷190上·駱賓王傳, 資治通鑑·卷203]
+    status: draft
+
+  - id: cn.690-wu-examines-candidates
+    type: belief
+    topics: [thought-arts]
+    title: "武則天在洛陽親自考問舉人"
+    start: "690-02"
+    place: cn.dongdu
+    importance: 2
+    people: [武則天]
+    evidence: [record]
+    kid: "考生來到洛陽，有機會當面回答掌權者的問題。古書把這次考問記成一次新的做法。"
+    detail: "《通鑑》繫載初元年二月親策貢士於洛城殿。周正於前一年的夏曆十一月起歲，之後稱十二月為臘月、夏曆正月為一月，故此二月可直接對應資料月序。"
+    sources: [資治通鑑·卷204, 唐會要·卷76·貢舉]
+    status: draft
+
+  - id: cn.692-astana-silk
+    type: invention
+    topics: [tech]
+    title: "吐魯番保留了唐代織錦"
+    start: "~692"
+    place: cn.gaochang
+    importance: 3
+    people: [唐代織工, 高昌居民]
+    evidence: [archaeology]
+    kid: "織工用好幾種顏色的絲線，織出一圈圈對稱的圖案。吐魯番乾燥的墓地留下了這些布。"
+    detail: "阿斯塔那出土唐代織錦有聯珠、對鳥等圖樣。墓群跨多個年代，取七世紀末作代表。出土點可定位，工坊不可確定。"
+    sources: [新疆維吾爾自治區博物館·阿斯塔那出土唐代絲織物, 中國絲綢博物館·唐代聯珠紋織錦]
+    status: draft
+
+  - id: cn.694-manichaeism-text
+    type: belief
+    topics: [thought-arts]
+    title: "摩尼教經書傳進唐廷"
+    start: "~694-06"
+    place: cn.dongdu
+    importance: 3
+    people: [武則天, 拂多誕]
+    evidence: [record]
+    kid: "一位從西方來的教士帶著摩尼教經書到唐朝。長安和洛陽的人接觸到的信仰愈來愈多。"
+    detail: "《佛祖統紀》繫延載元年波斯人拂多誕持《二宗經》入朝。以武周朝廷所在的洛陽定位，月未見，取延載改元後的六月作時間軸位置。"
+    sources: [佛祖統紀·卷39, 唐會要·卷49·摩尼寺]
+    status: draft
+
+  - id: cn.696-chen-ziang-youzhou
+    type: work
+    topics: [thought-arts]
+    title: "陳子昂登上幽州臺"
+    start: "~696-09"
+    place: cn.ji-yan
+    importance: 2
+    people: [陳子昂]
+    evidence: [record]
+    kid: "陳子昂到了北方，登臺想起古人。天地很大，他卻覺得孤單，便把這種心情寫成詩。"
+    detail: "繫武周萬歲通天年間隨武攸宜北征，以約 696 年秋、幽州一帶定位。臺址和作月無定論。"
+    sources: [全唐詩·陳子昂·登幽州臺歌, 陳子昂別傳, 新唐書·卷107]
+    status: draft
+
+  - id: cn.705-huangye-sancai
+    type: invention
+    topics: [tech]
+    title: "鞏義窯燒出流彩的唐三彩"
+    start: "~705"
+    place: cn.gong
+    importance: 2
+    people: [鞏義黃冶窯工匠]
+    evidence: [archaeology]
+    kid: "工匠讓黃、綠、白等釉色在陶器上流在一起。每件燒出來的花紋都不太一樣。"
+    detail: "黃冶窯遺址出土唐代三彩器、窯具及廢品，可知在地燒造。取七、八世紀之交代表成熟期，不定初燒年。"
+    sources: [河南省文物考古研究院等·鞏義黃冶唐三彩窯址發掘資料, 大都會藝術博物館·唐代鞏縣窯三彩藏品]
+    status: draft
+
+  - id: cn.705-huineng-caoxi
+    type: belief
+    topics: [thought-arts]
+    title: "慧能與曹溪的禪宗"
+    start: "~705"
+    place: cn.caoxi-shaoguan
+    importance: 1
+    people: [慧能, 法海]
+    evidence: [record]
+    kid: "慧能在嶺南教人從自己的心開始學佛。弟子和後來的禪門把他的教法編進《壇經》。"
+    detail: "取慧能晚年在曹溪的活動期，705 年作代表。敦煌本《壇經》成於慧能身後，有不同傳本，講法地點與曹溪活動範圍有別。"
+    sources: [敦煌本·六祖壇經（S.5475）, 王維·能禪師碑銘]
+    status: draft
+
+  - id: cn.707-small-wild-goose-pagoda
+    type: building
+    topics: [tech]
+    title: "薦福寺營建小雁塔"
+    start: "~707-10"
+    end: "~709"
+    place: cn.dajian-fu
+    importance: 2
+    people: [唐中宗, 薦福寺工匠]
+    evidence: [record, archaeology]
+    kid: "薦福寺的磚塔一層一層往上收窄，屋簷排得很密。這是唐代磚塔常見的一種造法。"
+    detail: "通常繫景龍年間營建，取 707 至 709 年，707 年以改元後的秋季作代表，確月未定。今塔頂層有後世地震損失。"
+    sources: [絲綢之路長安—天山廊道路網·小雁塔申遺檔案, 西安博物院·小雁塔]
+    status: draft
+
+  - id: cn.708-yijing-translations
+    type: work
+    topics: [thought-arts]
+    people: [義淨]
+    evidence: [record, inscription]
+    title: "義淨在長安翻譯佛經"
+    start: "~708-01"
+    place: cn.dajian-fu
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [義淨]}
+    kid: "義淨曾搭海船去南亞。他回國後在長安翻譯佛經，也寫下出海求學的見聞。"
+    detail: "大薦福寺譯場作代表，繫景龍年間。"
+    sources: [舊唐書·卷191, 大唐西域求法高僧傳, 開元釋教錄·卷9]
+    status: draft
+
+  - id: cn.710-shishuo-shitong
+    type: work
+    topics: [thought-arts]
+    title: "劉知幾教人怎麼讀史書"
+    start: "~710"
+    place: cn.daxing
+    importance: 2
+    people: [劉知幾]
+    evidence: [inscription]
+    kid: "同一件事，不同史書可能寫得很不一樣。劉知幾在《史通》教讀者看看作者用了哪些材料。"
+    detail: "《史通》自序稱起稿於長安二年，景龍四年完成。曾在兩京任史職，地圖以其任職的長安作代表，未定確切執筆地與月。"
+    sources: [劉知幾·史通·序, 舊唐書·卷102·劉知幾傳]
+    status: draft
+
+  - id: cn.713-leshan-buddha
+    type: building
+    topics: [tech]
+    title: "工匠在樂山江邊鑿出大佛"
+    start: "~713"
+    end: "803-11"
+    place: cn.lingyun-mountain-tang
+    importance: 1
+    people: [海通, 章仇兼瓊, 韋皋]
+    evidence: [inscription]
+    kid: "三條江在山腳會合。工匠用了好多年，從崖壁上鑿出一尊坐著的大佛，連耳朵都比人高。"
+    detail: "據韋皋像記及遺產資料，工程通常繫 713 至 803 年，中途曾停工。起始月未定，竣工取貞元十九年十一月像記所繫。後世 713 年常泛稱開元初，當年大部分月序仍是先天。"
+    sources: [韋皋·嘉州凌雲寺大彌勒石像記, UNESCO·峨眉山和樂山大佛]
+    status: draft
+
+  - id: cn.714-imperial-music-schools
+    type: work
+    topics: [thought-arts]
+    title: "長安教坊訓練樂工與舞者"
+    start: "~714"
+    place: cn.daxing
+    importance: 2
+    people: [李隆基, 崔令欽]
+    evidence: [record]
+    kid: "宮廷想看歌舞，可以找教坊的樂工和舞者。他們練曲子、練舞步，也記下許多表演故事。"
+    detail: "《新唐書》記開元二年置左右教坊於蓬萊宮側，另有沿自武德內教坊的建置脈絡。月份用約略年標示。"
+    sources: [新唐書·卷48·百官志三, 崔令欽·教坊記]
+    status: draft
+
+  - id: cn.716-shubhakarasimha
+    type: belief
+    topics: [thought-arts]
+    title: "善無畏帶密教經典入唐"
+    start: "~716"
+    place: cn.daxing
+    importance: 2
+    people: [善無畏, 李隆基]
+    evidence: [record]
+    kid: "善無畏從印度來到長安，帶來佛教的經書與儀式。後來他和一行合作譯經。"
+    detail: "《宋高僧傳》繫開元四年入京，後在東都與一行合作的譯經另屬開元年間。"
+    sources: [宋高僧傳·卷2·善無畏傳, 開元釋教錄·卷9]
+    status: draft
+
+  - id: cn.719-sogdian-silk-road-request
+    type: journey
+    topics: [tech]
+    title: "撒馬爾罕的使者沿絲路到唐"
+    start: "~719"
+    place: cn.daxing
+    importance: 2
+    people: [烏勒伽, 康國使者, 李隆基]
+    evidence: [record]
+    kid: "來自中亞綠洲的使者到唐朝。像這樣一站一站走過綠洲的人，會帶來禮物，也會帶來遠方的消息。"
+    detail: "《冊府元龜》記開元七年康國王烏勒伽遣使獻鎖子甲、水精杯等。起程與沿途站點未詳，標唐廷接待地。"
+    sources: [冊府元龜·卷971·外臣部·朝貢, 新唐書·卷221下·康國]
+    status: draft
+
+  - id: cn.724-yixing-geodetic-survey
+    type: science
+    topics: [tech]
+    title: "一行請人到各地量日影"
+    start: "~724"
+    end: "~725"
+    place: cn.yangcheng
+    importance: 1
+    people: [一行, 南宮說, 李隆基]
+    evidence: [record]
+    kid: "正午把同樣高的竿子立在不同地方，影子會一樣長嗎？一行請人到各地量影子，再把結果放在一起比。"
+    detail: "測量通常繫開元十二至十三年。陽城是其中一個觀測點，河南一線另有浚儀等點，亦觀測北極出地高度。本卡取起始年，月未定。"
+    sources: [舊唐書·卷35·天文志上, 新唐書·卷31·天文志一]
+    status: draft
+
+  - id: cn.725-wu-daozi-temple-murals
+    type: work
+    topics: [thought-arts]
+    title: "吳道子給寺院畫大壁畫"
+    start: "~725"
+    place: cn.dongdu
+    importance: 2
+    people: [吳道子, 張彥遠]
+    evidence: [record]
+    kid: "吳道子用有粗有細的墨線畫人物衣袖。唐代人到洛陽的寺院，能在牆上看見他的畫。"
+    detail: "《歷代名畫記》著錄東都天宮寺等寺壁畫。開元年間僅取代表年，寺址及確月未據。"
+    sources: [張彥遠·歷代名畫記·卷3、卷9, 唐朝名畫錄]
+    status: draft
+
+  - id: cn.725-yixing-water-instrument
+    type: science
+    topics: [tech]
+    title: "一行與梁令瓚造水運天文儀"
+    start: "~725"
+    place: cn.daxing
+    importance: 2
+    people: [一行, 梁令瓚]
+    evidence: [record]
+    kid: "流水讓儀器慢慢轉動，球上畫的星星也跟著轉。古人用這樣的模型看星空怎麼變。"
+    detail: "史籍記水運渾天俯視圖及機輪運轉，後因機件澀滯停用。取開元後期製作階段的代表年，完工月份未定。"
+    sources: [舊唐書·卷35·天文志上, 新唐書·卷31·天文志一]
+    status: draft
+
+  - id: cn.729-dayan-calendar
+    type: science
+    topics: [tech]
+    title: "唐朝開始用《大衍曆》"
+    start: "~729"
+    place: cn.daxing
+    importance: 2
+    people: [一行, 張說, 陳玄景]
+    evidence: [record]
+    kid: "新曆法用觀察和計算安排月份和節氣，還能推算日食、月食大約會在什麼時候發生。"
+    detail: "一行去世後，張說、陳玄景等整理其曆稿。據《新唐書·曆志》開元十七年頒用，月份未確，採年份標示。"
+    sources: [舊唐書·卷34·曆志三, 新唐書·卷27上·曆志三上]
+    status: draft
+
+  - id: cn.729-dayu-road
+    type: building
+    topics: [tech]
+    people: [張九齡]
+    evidence: [record]
+    title: "大庾嶺道路方便南北通行"
+    start: "~729-03"
+    place: cn.dayu-pass
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [張九齡]}
+    kid: "山路經過修整後，人和貨物更容易在嶺南與江西間往來。"
+    detail: "張九齡主持開路時間有開元四年與開元十七年之別，據新志繫開元十七年，月未詳。"
+    sources: [新唐書·卷43上, 曲江集·開大庾嶺路序]
+    status: draft
+
+  - id: cn.730-meng-haoran-jiande
+    type: work
+    topics: [thought-arts]
+    title: "孟浩然把船停在建德江"
+    start: "~730"
+    place: cn.jiande-yuan
+    importance: 2
+    people: [孟浩然]
+    evidence: [record]
+    kid: "天黑了，孟浩然把小船停在沙洲旁。水面平平的，月亮看起來好像靠得很近。"
+    detail: "〈宿建德江〉以建德江為寫景地，通常繫開元年間的吳越之遊，確切年份與泊處未詳。"
+    sources: [全唐詩·孟浩然·宿建德江, 新唐書·卷203·孟浩然傳]
+    status: draft
+
+  - id: cn.730-zhisheng-kaiyuan-catalogue
+    type: work
+    topics: [thought-arts]
+    title: "智昇替佛經編一本找書目錄"
+    start: "~730"
+    place: cn.daxing
+    importance: 3
+    people: [智昇]
+    evidence: [inscription]
+    kid: "唐朝翻譯的佛經愈來愈多。智昇整理書名、譯者和卷數，讓人找經書時有一本目錄可查。"
+    detail: "書中署庚午歲、西崇福寺沙門智昇，對應開元十八年。成書月份未據，地圖取西京長安。"
+    sources: [智昇·開元釋教錄·卷1、卷10]
+    status: draft
+
+  - id: cn.737-wang-wei-frontier
+    type: work
+    topics: [thought-arts]
+    title: "王維寫大漠的長煙和落日"
+    start: "~737"
+    place: cn.guzang
+    importance: 2
+    people: [王維]
+    evidence: [record]
+    kid: "王維出使邊地，寫下沙漠裡直直的煙和河上的圓落日。短短幾句就像一張畫。"
+    detail: "〈使至塞上〉通常繫王維開元二十五年赴河西軍幕，標任使所至涼州，詩內地名與確切觀景點有歧說。"
+    sources: [全唐詩·王維·使至塞上, 舊唐書·卷190下·王維傳]
+    status: draft
+
+  - id: cn.738-changan-wards-markets
+    type: building
+    topics: [tech]
+    title: "長安用坊牆和大路分出街區"
+    start: "~738"
+    place: cn.daxing
+    importance: 2
+    people: [唐長安居民, 東西市商人]
+    evidence: [record, archaeology]
+    kid: "從城門往內走是筆直的大道。住宅分在有門的街區，買賣多在東市和西市，找路就像在看一張方格圖。"
+    detail: "唐沿用隋大興城的街坊格局，非於 738 年始建。以約此年編成的《唐六典》和城址考古說明開元時期的坊市。"
+    sources: [唐六典·卷3、卷20, 中國科學院考古研究所·唐長安城考古資料, 絲綢之路長安—天山廊道路網·唐長安城遺址]
+    status: draft
+
+  - id: cn.740-xing-white-porcelain
+    type: invention
+    topics: [tech]
+    title: "邢窯燒出像雪一樣的白瓷"
+    start: "~740"
+    place: cn.neiqiu-tang
+    importance: 3
+    people: [邢窯工匠]
+    evidence: [archaeology, record]
+    kid: "北方的工匠選用淺色的泥，再罩上亮亮的釉，燒出乾淨的白色。唐人拿這種瓷碗和南方青瓷比較。"
+    detail: "內丘一帶窯址見唐代細白瓷，取盛唐作代表。陸羽曾在《茶經》比較邢瓷和越瓷。"
+    sources: [河北省文物研究所·內丘邢窯遺址發掘資料, 陸羽·茶經·四之器]
+    status: draft
+
+  - id: cn.741-kaiyuan-map
+    type: science
+    topics: [power, tech]
+    people: [李隆基]
+    evidence: [record]
+    title: "開元末年的州府與邊塞"
+    start: "~741-05"
+    place: cn.daxing
+    importance: 3
+    sides:
+      - {polity: cn.tang, leaders: [李隆基]}
+    kid: "唐朝在內地設州府，在邊境設軍鎮。沿河西走廊往前，商旅能走到天山旁的綠洲。"
+    detail: "以開元二十九年為圖的行政斷面，五月只作觀看年份的代表。"
+    sources: [舊唐書·卷38, 新唐書·卷37, 中國歷史地圖集·第五冊]
+    status: draft
+
+  - id: cn.742-li-bai-shudao
+    type: work
+    topics: [thought-arts]
+    title: "李白寫詩說蜀道難走"
+    start: "~742"
+    place: cn.daxing
+    importance: 1
+    people: [李白, 賀知章]
+    evidence: [record]
+    kid: "李白把進四川的山路寫得又高又險，讓人光讀詩就覺得像在爬山。"
+    detail: "作年及寫作地有多說。《本事詩》記賀知章在長安讀到此詩，本卡以天寶初傳讀的長安為代表，不以詩中蜀道作執筆地。"
+    sources: [全唐詩·李白·蜀道難, 孟棨·本事詩·高逸, 河岳英靈集]
+    status: draft
+
+  - id: cn.742-xuanzong-xuanyuan
+    type: belief
+    topics: [thought-arts]
+    title: "唐玄宗到新廟祭祀老子"
+    start: "742-02"
+    place: cn.daxing
+    importance: 3
+    people: [李隆基, 老子]
+    evidence: [record]
+    kid: "唐朝皇室尊老子，稱他是自己的祖先。玄宗到京城的新廟祭祀，人們稱廟裡供奉的老子為玄元皇帝。"
+    detail: "《舊唐書》記天寶元年二月辛卯親享玄元皇帝於新廟。大聖祖尊號為之後另一次尊崇。"
+    sources: [舊唐書·卷9·玄宗本紀下, 唐會要·卷50·尊崇道教]
+    status: draft
+
+  - id: cn.742-li-bai-hanlin
+    type: work
+    topics: [thought-arts]
+    people: [李白, 李隆基]
+    evidence: [record]
+    title: "李白到長安供奉翰林"
+    start: "~742-09"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李白, 李隆基]}
+    kid: "李白來到長安，受邀替皇帝寫文章和詩。過了不久，他又離開京城繼續旅行。"
+    detail: "供奉翰林繫天寶初，確月不詳。"
+    sources: [舊唐書·卷190下, 新唐書·卷202, 李太白集·代壽山答孟少府移文書]
+    status: draft
+
+  - id: cn.750-nishang-court-music
+    type: work
+    topics: [thought-arts]
+    title: "宮中演出〈霓裳羽衣曲〉"
+    start: "~750"
+    place: cn.xingqing-palace
+    importance: 2
+    people: [李隆基, 白居易]
+    evidence: [record]
+    kid: "這套宮廷歌舞先讓樂器奏出慢慢的曲子，再讓舞者上場。白居易後來還把自己看過的舞步寫進詩。"
+    detail: "取天寶年間宮廷曲舞為代表，確月與單次演出所在未定，興慶宮為玄宗宮廷的示意點。曲源有西涼進曲、玄宗潤飾等說。"
+    sources: [新唐書·卷22·禮樂志十二, 白居易·霓裳羽衣歌和微之]
+    status: draft
+
+  - id: cn.752-kentoshi-abe
+    type: journey
+    topics: [tech]
+    title: "阿倍仲麻呂迎接日本使團"
+    start: "~752"
+    place: cn.daxing
+    importance: 2
+    people: [阿倍仲麻呂, 藤原清河, 吉備真備]
+    evidence: [record]
+    kid: "阿倍仲麻呂年輕時到唐朝讀書，後來留在唐朝當官。新的日本使團到了，他能替兩邊的人搭起話來。"
+    detail: "天寶十一載藤原清河等使唐，同期阿倍仲麻呂在唐廷。752 年取遣唐使活動的代表年，陸行、入京與朝見跨年月。"
+    sources: [續日本紀·孝謙天皇紀, 舊唐書·卷199上·日本, 王維·送祕書晁監還日本國序]
+    status: draft
+
+  - id: cn.753-jianzhen
+    type: journey
+    topics: [thought-arts, tech]
+    people: [鑑真, 藤原清河, 大伴古麻呂]
+    evidence: [record]
+    title: "鑑真乘船東渡日本"
+    start: "753-10"
+    place: cn.jianzhen-yangzhou
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [鑑真]}
+    kid: "鑑真幾次出海都遇到困難。這一次他搭遣唐使的船到了日本，後來在那裡教佛法。"
+    detail: "十月離揚州，經蘇州黃泗浦出海，十二月抵薩摩，754 年入平城京。原有路線是大致航向示意。"
+    routes:
+      - {polity: cn.tang, kind: journey, path: [cn.guangling-city, [121.29, 31.92], cn.zhoushan, [126.65, 28.34], cn.satsuma, cn.nara]}
+    sources: [唐大和上東征傳, 續日本紀·孝謙天皇紀]
+    status: draft
+
+  - id: cn.754-ganchin-todaiji
+    type: belief
+    topics: [thought-arts]
+    title: "鑑真在奈良教日本僧人受戒"
+    start: "754-04"
+    place: cn.nara
+    importance: 2
+    people: [鑑真, 聖武太上天皇]
+    evidence: [record]
+    kid: "鑑真到了奈良，教想當僧人的人怎麼遵守佛教規矩，也為他們主持儀式。"
+    detail: "《唐大和上東征傳》記天平勝寶六年四月初於東大寺盧舍那殿前立戒壇。地圖取平城京，紀年對照唐天寶十三載。"
+    sources: [唐大和上東征傳, 續日本紀·孝謙天皇紀]
+    status: draft
+
+  - id: cn.755-hejia-village-hoard
+    type: invention
+    topics: [tech]
+    title: "長安窖藏留下多種做金銀器的手藝"
+    start: "~755"
+    place: cn.daxing
+    importance: 2
+    people: [長安金銀器工匠]
+    evidence: [archaeology]
+    kid: "一批碗、盒子和杯子留在長安地下。看器物上的花紋，可以找出工匠敲打、刻花和鑲飾的痕跡。"
+    detail: "何家村窖藏在長安興化坊範圍出土，以八世紀中葉代表藏品製作及流通時期。藏主及埋藏年代有安史之亂、涇原兵變等說。"
+    sources: [陝西歷史博物館·何家村窖藏出土文物展, 西安南郊何家村發現唐代窖藏文物]
+    status: draft
+
+  - id: cn.757-du-fu-spring-view
+    type: work
+    topics: [thought-arts]
+    title: "杜甫在戰亂中寫下〈春望〉"
+    start: "~757-03"
+    place: cn.daxing
+    importance: 1
+    people: [杜甫]
+    evidence: [record]
+    kid: "春天來了，山河還在，城裡卻是戰亂後的模樣。杜甫看見花鳥，愈想念分開的家人。"
+    detail: "通常繫至德二載春杜甫困於長安時作。取農曆三月作春季代表，確日不詳。"
+    sources: [杜工部集·春望, 舊唐書·卷190下·杜甫傳]
+    status: draft
+
+  - id: cn.758-guangzhou-foreign-shipping
+    type: journey
+    topics: [tech]
+    title: "廣州港往來許多遠洋商船"
+    start: "758-09"
+    place: cn.panyu
+    importance: 2
+    people: [波斯商人, 大食商人, 廣州商民]
+    evidence: [record]
+    kid: "廣州港能遇見從很遠的地方來的人。商船跟著季節的風走，載來貨物，也載走中國的物品。"
+    detail: "《通鑑》乾元元年九月有大食、波斯人涉廣州騷亂並浮海而去的記錄，顯示海上往來。此處以該年作港口往來的證據節點。"
+    sources: [資治通鑑·卷220, 舊唐書·卷10·肅宗本紀]
+    status: draft
+
+  - id: cn.758-yan-jizhi
+    type: work
+    topics: [thought-arts]
+    title: "顏真卿寫〈祭姪文稿〉"
+    start: "758-09-03"
+    place: cn.hezhong-wudai
+    importance: 2
+    people: [顏真卿, 顏季明, 顏杲卿]
+    evidence: [inscription]
+    kid: "顏真卿想起戰亂中去世的姪子，提筆寫下想對他說的話。紙上還看得出他一邊寫、一邊改。"
+    detail: "原稿自署乾元元年九月三日，作於任蒲州刺史時。後世以書法名跡傳藏。"
+    sources: [國立故宮博物院·唐顏真卿祭姪文稿, 舊唐書·卷128·顏真卿傳]
+    status: draft
+
+  - id: cn.760-du-fu-chengdu
+    type: work
+    topics: [thought-arts]
+    people: [杜甫]
+    evidence: [inscription, record]
+    title: "杜甫在成都安家，寫詩記下草堂"
+    start: "~760-03"
+    place: cn.huanhuaxi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [杜甫]}
+    kid: "杜甫為躲避戰亂來到成都，在浣花溪旁搭起草堂。他用詩記下附近的樹木與飛鳥。"
+    detail: "759年末到成都，草堂次年營成，取早春為近似。"
+    sources: [舊唐書·卷190下, 杜工部集·堂成]
+    status: draft
+
+  - id: cn.761-du-fu-thatch-wind
+    type: work
+    topics: [thought-arts]
+    title: "杜甫寫秋風吹壞草堂"
+    start: "~761-08"
+    place: cn.huanhuaxi
+    importance: 2
+    people: [杜甫]
+    evidence: [record]
+    kid: "大風吹走屋頂的茅草，雨也漏了進來。杜甫想到，還有很多人也盼望有一間遮風避雨的房子。"
+    detail: "依〈茅屋為秋風所破歌〉首句及成都生活年譜繫上元二年八月，年月為編年推定。"
+    sources: [杜工部集·茅屋為秋風所破歌]
+    status: draft
+
+  - id: cn.762-du-huan-jingxingji
+    type: journey
+    topics: [tech]
+    title: "杜環搭商船回廣州"
+    start: "~762-06"
+    place: cn.panyu
+    importance: 2
+    people: [杜環, 杜佑]
+    evidence: [record]
+    kid: "杜環在中亞和更西邊住過，後來搭商船回到廣州。他寫下自己看到的城市、工匠和生活習慣。"
+    detail: "杜佑記杜環在怛羅斯戰後入大食，寶應初附商舶至廣州。年內四月改元，取改元後的約略月份與到港地定位。原書失傳，《通典》保有節錄。"
+    sources: [通典·卷193·大食及卷191·拂菻等引杜環經行記]
+    status: draft
+
+  - id: cn.764-liu-yan-grain-transfer
+    type: building
+    topics: [tech]
+    title: "劉晏把漕運拆成幾段接力"
+    start: "~764"
+    place: cn.yangzhou-jiangdu
+    importance: 2
+    people: [劉晏, 江淮船工]
+    evidence: [record]
+    kid: "把江南的糧食運到長安，要過幾條不同的河。劉晏讓各段用合適的船，到了轉運站再換船。"
+    detail: "《舊唐書》記劉晏整頓轉運，在揚州造船並分江、汴、河、渭數段，取廣德年間復興漕運的代表年。"
+    sources: [舊唐書·卷123·劉晏傳, 新唐書·卷149·劉晏傳]
+    status: draft
+
+  - id: cn.767-du-fu-denggao
+    type: work
+    topics: [thought-arts]
+    title: "杜甫登高看夔州秋色"
+    start: "~767-09"
+    place: cn.yongan
+    importance: 2
+    people: [杜甫]
+    evidence: [record]
+    kid: "杜甫登上高處，眼前是秋風落葉和奔流的長江。景色很壯闊，他卻想起自己離家已久。"
+    detail: "〈登高〉一般繫大曆二年秋，常以重陽前後推定。白帝城為夔州生活區代表點，登臨確址未詳。"
+    sources: [杜工部集·登高, 全唐詩·杜甫]
+    status: draft
+
+  - id: cn.777-huaisu-autobiography
+    type: work
+    topics: [thought-arts]
+    title: "懷素用草書寫自己的故事"
+    start: "~777"
+    place: cn.daxing
+    importance: 2
+    people: [懷素]
+    evidence: [inscription]
+    kid: "懷素寫字時，許多筆畫連起來，看起來像一路奔跑。他把人們怎麼看他的字也寫進卷裡。"
+    detail: "傳世《自敘帖》卷末紀大曆十二年，以文中敘述曾遊京師標示長安，篇卷書寫地點及傳世本真偽仍有討論。"
+    sources: [國立故宮博物院·唐懷素自敘帖]
+    status: draft
+
+  - id: cn.780-lu-yu-tea-classic
+    type: science
+    topics: [tech]
+    title: "陸羽用《茶經》教人認識茶"
+    start: "~780"
+    place: cn.huzhou-tang
+    importance: 2
+    people: [陸羽]
+    evidence: [inscription, record]
+    kid: "陸羽把茶樹、做茶和煮茶的方法寫成一本書。原來一杯茶，從山坡上的葉子開始就有好多講究。"
+    detail: "《茶經》經多年撰寫，確切初稿及定稿年有異說。以活動地湖州及建中前後成書說定位。"
+    sources: [陸羽·茶經, 新唐書·卷196·陸羽傳, 封演·封氏聞見記·飲茶]
+    status: draft
+
+  - id: cn.781-nestorian-stele
+    type: belief
+    topics: [thought-arts]
+    title: "景教碑用兩種文字留下見證"
+    start: "781-01"
+    place: cn.daxing
+    importance: 2
+    people: [景淨, 呂秀巖]
+    evidence: [inscription]
+    kid: "長安立了一塊景教石碑。漢字旁還有敘利亞文字，人們能從兩種文字看見當時的交流。"
+    detail: "碑末署建中二年正月七日，景淨撰、呂秀巖書。現藏西安碑林博物館。"
+    sources: [大秦景教流行中國碑, 西安碑林博物館·大秦景教流行中國碑]
+    status: draft
+
+  - id: cn.782-nanchan-hall
+    type: building
+    topics: [tech]
+    title: "五臺山南禪寺留下唐代木殿"
+    start: "~782"
+    place: cn.wutai-tang
+    importance: 2
+    people: [南禪寺工匠]
+    evidence: [inscription]
+    kid: "一根根木材扣在一起，撐起寺廟的大屋頂。南禪寺的這座殿，讓我們還能看到唐代工匠的做法。"
+    detail: "大殿梁架墨書繫建中三年重修。這裡記現存木構的重修紀年，早期建寺年份未定。"
+    sources: [南禪寺大殿梁架唐代題記, UNESCO·五臺山申遺技術評估]
+    status: draft
+
+  - id: cn.790-xue-tao-chengdu
+    type: work
+    topics: [thought-arts]
+    title: "薛濤在成都與人用詩唱和"
+    start: "~790"
+    place: cn.chengdu
+    importance: 2
+    people: [薛濤, 韋皋]
+    evidence: [record]
+    kid: "在成都，薛濤和朋友常把心情寫成詩，再用詩答覆對方。她也會寫池塘、鳥兒和樹。"
+    detail: "韋皋主西川期間薛濤已在成都活動，取貞元年間代表年。此處收錄唱和事跡，紙箋起源與個人傳說另有異說。"
+    sources: [全唐詩·薛濤, 唐才子傳·薛濤, 李肇·唐國史補]
+    status: draft
+
+  - id: cn.801-du-you-tongdian
+    type: work
+    topics: [thought-arts]
+    title: "杜佑編成《通典》"
+    start: "~801"
+    place: cn.guangling-city
+    importance: 2
+    people: [杜佑]
+    evidence: [record]
+    kid: "想知道古人怎麼收稅、辦學或選官？杜佑把同一類事情放在一起，方便從頭查到尾。"
+    detail: "《舊唐書》記貞元十七年自淮南遣人進《通典》二百卷，月份未明。杜佑時鎮淮南，以揚州為進書前編纂活動的標點。"
+    sources: [通典·進通典表, 舊唐書·卷147·杜佑傳]
+    status: draft
+
+  - id: cn.801-jia-dan-map
+    type: science
+    topics: [tech]
+    title: "賈耽進呈《海內華夷圖》"
+    start: "801-10"
+    place: cn.daxing
+    importance: 2
+    people: [賈耽, 李适]
+    evidence: [record]
+    kid: "賈耽把中國和周邊地方畫進同一張大地圖。為了讓不同地方的距離能一起比較，他用了固定的比例。"
+    detail: "《舊唐書》繫貞元十七年十月，上圖及《古今郡國縣道四夷述》。原圖已佚，史書記一寸折百里。"
+    sources: [舊唐書·卷138·賈耽傳, 新唐書·卷166·賈耽傳]
+    status: draft
+
+  - id: cn.802-li-gongzuo-nanke
+    type: work
+    topics: [thought-arts]
+    title: "李公佐寫〈南柯太守傳〉"
+    start: "~802"
+    place: cn.guangling-city
+    importance: 2
+    people: [李公佐]
+    evidence: [inscription]
+    kid: "故事裡，一個人睡在槐樹旁，夢見自己到另一個國家當官。醒來再看，那座國家原來像樹下的螞蟻窩。"
+    detail: "篇末繫貞元十八年，並稱作者遊廣陵時訪問故事。確切執筆地未明，標取材地廣陵。"
+    sources: [李公佐·南柯太守傳, 太平廣記·卷475, 唐國史補]
+    status: draft
+
+  - id: cn.806-bai-everlasting-sorrow
+    type: work
+    topics: [thought-arts]
+    title: "白居易寫下〈長恨歌〉"
+    start: "806-12"
+    place: cn.zhouzhi-tang
+    importance: 2
+    people: [白居易, 陳鴻, 王質夫]
+    evidence: [inscription]
+    kid: "白居易和朋友聊起唐玄宗、楊貴妃，回去寫成一首很長的詩。詩裡還想像有人到仙境去找她。"
+    detail: "陳鴻記元和元年冬十二月與白居易、王質夫遊仙遊寺後作，以盩厔定位。作品後段以想像敘寫。"
+    sources: [白氏長慶集·長恨歌, 陳鴻·長恨歌傳]
+    status: draft
+
+  - id: cn.809-liu-yongzhou-streams
+    type: work
+    topics: [thought-arts]
+    title: "柳宗元寫永州的山和水"
+    start: "~809-09"
+    place: cn.yongzhou-ming
+    importance: 2
+    people: [柳宗元]
+    evidence: [inscription]
+    kid: "柳宗元在永州走進平常少有人去的山水。他把小潭裡的魚寫得好像浮在空中，讓人看見水有多清。"
+    detail: "〈始得西山宴遊記〉自記元和四年九月二十八日。八篇作品完成時間不同，本卡取早期遊記的出遊節點。"
+    sources: [柳河東集·始得西山宴遊記、小石潭記, 舊唐書·卷160·柳宗元傳]
+    status: draft
+
+  - id: cn.813-li-jifu-yuanhe-geography
+    type: science
+    topics: [tech]
+    title: "李吉甫整理各地的山河和道路"
+    start: "~813"
+    place: cn.daxing
+    importance: 2
+    people: [李吉甫]
+    evidence: [record]
+    kid: "李吉甫替唐朝各地做了一本地理手冊，找得到重要山河、道路和州縣相隔多遠。"
+    detail: "宋代洪邁跋繫元和八年進呈，未明月份，書中另有九年續入條目。原書圖文俱有，今多稱《元和郡縣志》，圖已佚。"
+    sources: [舊唐書·卷148·李吉甫傳, 元和郡縣圖志·序及洪邁跋]
+    status: draft
+
+  - id: cn.815-han-yu-yuandao
+    type: belief
+    topics: [thought-arts]
+    title: "韓愈用古文寫〈原道〉"
+    start: "~815"
+    place: cn.daxing
+    importance: 2
+    people: [韓愈]
+    evidence: [record]
+    kid: "韓愈用儒家的想法談人該怎麼相處。他常用口氣直接的文章把理由說清楚，後來有許多寫作者學他的做法。"
+    detail: "〈原道〉的確年、執筆地未定，以元和年間韓愈在京的古文活動為代表。古文運動由多人推進，延續多年。"
+    sources: [韓昌黎集·原道, 舊唐書·卷160·韓愈傳]
+    status: draft
+
+  - id: cn.815-saicho-tea-japan
+    type: journey
+    topics: [tech]
+    title: "日本僧人永忠為天皇煎茶"
+    start: "815-04"
+    place: cn.omi-karasaki
+    importance: 2
+    people: [永忠, 嵯峨天皇]
+    evidence: [record]
+    kid: "年輕時到過唐朝的日本僧人永忠，回國後煎茶給天皇喝。喝茶的習慣也這樣傳到日本。"
+    detail: "《日本後紀》弘仁六年四月條記永忠在近江梵釋寺獻茶，後有命諸國種茶記錄。標近江滋賀郡的行幸區，寺址和茶種來源不確定。"
+    sources: [日本後紀·卷24·嵯峨天皇弘仁六年]
+    status: draft
+
+  - id: cn.816-bai-pipa
+    type: work
+    topics: [thought-arts]
+    title: "白居易在潯陽江邊聽琵琶"
+    start: "~816-08"
+    place: cn.xunyang-tang
+    importance: 1
+    people: [白居易]
+    evidence: [inscription]
+    kid: "白居易在江邊聽見琵琶。樂聲一會兒像急雨，一會兒像小聲說話，他把它寫進〈琵琶行〉。"
+    detail: "詩序稱元和十年左遷，明年秋送客湓浦口。取秋季的八月作代表，樂師姓名未傳。"
+    sources: [白氏長慶集·琵琶行並序]
+    status: draft
+
+  - id: cn.824-yuan-bai-yuezhou
+    type: work
+    topics: [thought-arts]
+    title: "元稹在越州收到白居易的詩"
+    start: "~824"
+    place: cn.yuezhou-kuaiji
+    importance: 3
+    people: [元稹, 白居易]
+    evidence: [inscription]
+    kid: "元稹和白居易住在不同地方，還會寄詩給對方。一首詩就能替遠方的朋友捎來近況。"
+    detail: "取元稹長慶三年後任浙東觀察使時的浙東唱和，代表地點為越州。唱和並非在某一日開始。"
+    sources: [元氏長慶集·酬樂天書懷見寄, 白氏長慶集, 舊唐書·卷166·元稹傳]
+    status: draft
+
+  - id: cn.826-changsha-kiln-wares
+    type: invention
+    topics: [tech]
+    title: "長沙窯把字和花鳥燒進碗裡"
+    start: "826-07-16"
+    place: cn.tongguan-changsha
+    importance: 2
+    people: [長沙窯工匠]
+    evidence: [inscription, archaeology]
+    kid: "有些碗畫著鳥，有些還寫了字。長沙窯工匠把圖案留在釉下，這些碗搭著商船到了很遠的地方。"
+    detail: "勿里洞沉船有一件長沙窯碗題寶曆二年七月十六日，以實物紀年錨定窯場外銷產品，長沙窯源起早於此。"
+    sources: [勿里洞沉船·寶曆二年紀年長沙窯碗, 史密森尼國立亞洲藝術博物館·Shipwrecked, 長沙銅官窯考古資料]
+    status: draft
+
+  - id: cn.830-belitung-cargo
+    type: journey
+    topics: [tech]
+    title: "勿里洞海域留下唐代貨船的線索"
+    start: "~830"
+    place: cn.belitung-offshore
+    importance: 1
+    people: [印度洋商人, 遠航船工]
+    evidence: [archaeology]
+    kid: "一艘商船載了成千上萬件碗和各種器物，沉在今天的印尼附近。船上留下的貨物像一張古代貿易清單。"
+    detail: "船上有 826 年題記長沙窯碗，故沉沒晚於該年，取九世紀前期 830 年為代表。啟航港及原定目的港仍有討論。"
+    sources: [史密森尼國立亞洲藝術博物館·Shipwrecked, Michael Flecker·A Ninth-Century Arab Shipwreck in Indonesia]
+    status: draft
+
+  - id: cn.830-early-printed-texts
+    type: invention
+    topics: [tech]
+    title: "市集有印出來的字書與曆書"
+    start: "~830"
+    place: cn.chengdu
+    importance: 2
+    people: [劍南刻書工匠, 民間書商, 馮宿]
+    evidence: [record]
+    kid: "把一整頁字刻在木板上，就能用同一塊板印出一張又一張。唐代有些地方已經有人在賣印本。"
+    detail: "元稹 824 年序文提到街市繕寫、模勒作品。馮宿奏禁私印曆日的史料繫唐文宗朝，提及劍南、兩川及淮南，取劍南成都作示意，不定雕版起源。"
+    sources: [元稹·白氏長慶集序, 唐會要·卷42·曆, 冊府元龜·卷160]
+    status: draft
+
+  - id: cn.837-du-mu-yangzhou
+    type: work
+    topics: [thought-arts]
+    title: "杜牧用一首詩想念揚州"
+    start: "~837"
+    place: cn.daxing
+    importance: 2
+    people: [杜牧, 韓綽]
+    evidence: [record]
+    kid: "杜牧把江南秋天和月光下的橋寫進詩，寄給揚州的朋友。人已離開，熟悉的景色還留在心裡。"
+    detail: "〈寄揚州韓綽判官〉的年月及寄出地未詳，取杜牧離開淮南幕府後返京的 830 年代中後期為代表。"
+    sources: [樊川文集·寄揚州韓綽判官, 新唐書·卷166·杜牧傳]
+    status: draft
+
+  - id: cn.838-ennin-nittou
+    type: journey
+    topics: [tech]
+    title: "圓仁到唐朝旅行並寫日記"
+    start: "838-07"
+    place: cn.yangzhou-jiangdu
+    importance: 2
+    people: [圓仁, 藤原常嗣]
+    evidence: [inscription]
+    kid: "日本僧人圓仁跟著使團渡海。他寫下沿路的風向、港口、住宿和寺院，就像一本旅行日記。"
+    detail: "日記承和五年七月記在揚州海陵縣沿海登陸並經管內水路至揚州，地圖用揚州城作行程節點。日本承和五年對應唐開成三年。"
+    sources: [圓仁·入唐求法巡禮行記·卷1, 續日本後紀]
+    status: draft
+
+  - id: cn.841-liu-xuanmi-pagoda
+    type: work
+    topics: [thought-arts]
+    title: "柳公權書寫〈玄祕塔碑〉"
+    start: "841-12"
+    place: cn.daxing
+    importance: 2
+    people: [柳公權, 裴休, 端甫]
+    evidence: [inscription]
+    kid: "柳公權把字寫得筆畫分明，再由刻工刻進石頭。後來不少人拿碑的拓本練楷書。"
+    detail: "碑署會昌元年十二月二十八日，裴休撰文、柳公權書，記僧人端甫生平。"
+    sources: [玄祕塔碑, 西安碑林博物館·玄祕塔碑]
+    status: draft
+
+  - id: cn.847-xuanzong-restore-temples
+    type: belief
+    topics: [thought-arts]
+    title: "唐宣宗准許部分佛寺恢復"
+    start: "847-02"
+    place: cn.daming-palace
+    importance: 2
+    people: [李忱]
+    evidence: [record]
+    kid: "幾年前，許多佛寺關了門。新皇帝准許留下的僧人修復一些舊寺院，人們又有地方集會禮佛。"
+    detail: "《通鑑》繫大中元年二月詔令，有能力修葺者可復寺。恢復的步調因地而異。"
+    sources: [資治通鑑·卷248, 舊唐書·卷18下·宣宗本紀]
+    status: draft
+
+  - id: cn.850-alchemy-fire-warning
+    type: science
+    topics: [tech]
+    title: "煉丹書記下容易起火的現象"
+    start: "~850"
+    place: cn.daxing
+    importance: 3
+    people: [唐代煉丹者]
+    evidence: [record]
+    kid: "有人在試驗礦物時，把會突然冒火的情況寫成警告。這給後人留下早期觀察的線索。"
+    detail: "《真元妙道要略》載煉丹材料混合後曾起火的警語。作者與成書地未詳，取唐末成書說和長安作代表。這段敘述有關早期火藥史的討論，成書時間和配方定年均難確證。"
+    sources: [道藏·真元妙道要略]
+    status: draft
+
+  - id: cn.857-foguang-east-hall
+    type: building
+    topics: [tech]
+    title: "佛光寺蓋起木造東大殿"
+    start: "~857"
+    place: cn.wutai-tang
+    importance: 1
+    people: [寧公遇, 願誠, 東大殿工匠]
+    evidence: [inscription]
+    kid: "大屋頂下有一層層交疊的木構件，把屋簷的重量傳到柱子。這座唐代木殿今天還站著。"
+    detail: "殿前經幢及梁架題記可互證大中十一年，未據完工月。寧公遇為主要施主之一。"
+    sources: [佛光寺東大殿梁架題記及經幢, UNESCO·五臺山申遺技術評估]
+    status: draft
+
+  - id: cn.858-li-shangyin-jinse
+    type: work
+    topics: [thought-arts]
+    title: "李商隱用錦瑟和蝴蝶寫回憶"
+    start: "~858"
+    place: cn.daxing
+    importance: 2
+    people: [李商隱]
+    evidence: [record]
+    kid: "李商隱在〈錦瑟〉寫到樂器、蝴蝶和珍珠。讀者可以想想，這些畫面像不像夢裡出現的東西。"
+    detail: "常繫李商隱晚年，確切年地未詳，取大中末其返京任職時期為繫年及地圖代表點。詩意有多種解讀。"
+    sources: [全唐詩·李商隱·錦瑟, 舊唐書·卷190下·李商隱傳]
+    status: draft
+
+  - id: cn.865-mogao-156-travel-scene
+    type: work
+    topics: [thought-arts, tech]
+    title: "敦煌壁畫留下車馬出行的樣子"
+    start: "~865"
+    place: cn.dunhuang-city
+    importance: 3
+    people: [張議潮, 宋氏, 敦煌畫工]
+    evidence: [inscription]
+    kid: "敦煌畫工把一大隊人馬畫上牆。仔細看，能找到樂手、騎馬的人，還有打獵的人。"
+    detail: "莫高窟第 156 窟開鑿在晚唐，南北壁分畫張議潮與宋國夫人宋氏出行。取咸通年間代表年，作品屬實物，但畫中場景由畫工編排。"
+    sources: [敦煌研究院·數字敦煌·莫高窟第156窟, 莫高窟第156窟榜題]
+    status: draft
+
+  - id: cn.868-diamond-sutra-print
+    type: invention
+    topics: [tech]
+    title: "雕版印出有日期的《金剛經》"
+    start: "868-04-15"
+    place: cn.dunhuang-city
+    importance: 1
+    people: [王玠, 刻印工匠]
+    evidence: [inscription]
+    kid: "這卷《金剛經》是目前所知最早留有印刷日期的完整印本。你還能在卷尾找到請人印書的王玠。"
+    detail: "卷末署咸通九年四月十五日，公曆 868 年 5 月 11 日。敦煌莫高窟為藏存與發現地，原刊印地未確定，也無法據此判定雕版印刷發明於何時。"
+    sources: [大英圖書館·雕版金剛經 Or.8210/P.2, International Dunhuang Programme·The Diamond Sutra]
+    status: draft
+
+  - id: cn.873-famen-gold-silver
+    type: invention
+    topics: [tech]
+    title: "金銀工匠在香爐上做出細花紋"
+    start: "~873"
+    place: cn.fufeng-tang
+    importance: 2
+    people: [李漼, 唐代金銀器工匠]
+    evidence: [archaeology, inscription]
+    kid: "法門寺留下了細細刻花的香爐和盒子。工匠把金銀做成各種形狀，連小花瓣都能看清楚。"
+    detail: "咸通十四年迎佛骨之後供養，地宮封藏在翌年。據地宮出土器物與物帳，取 873 年代表供養期，工坊地未盡可辨。"
+    sources: [法門寺地宮及出土文物發掘報告, 法門寺地宮·衣物帳碑, 陝西歷史博物館·唐金銀器]
+    status: draft
+
+  - id: cn.874-yue-mise-celadon
+    type: invention
+    topics: [tech]
+    title: "越窯秘色瓷和法門寺物帳對上名字"
+    start: "~874"
+    place: cn.yuyao-ming
+    importance: 2
+    people: [越窯工匠, 唐廷供養人]
+    evidence: [archaeology, inscription]
+    kid: "越窯燒出帶青色光澤的瓷器。考古人員拿寺院裡的清單對照器物，找到了古人說的「秘色瓷」。"
+    detail: "法門寺地宮封藏年代取咸通十五年，定位於晚唐秘色瓷的主要產地上林湖越窯。清單與窯址考古互證，874 年為物證節點。"
+    sources: [法門寺地宮·衣物帳碑, 浙江省文物考古研究所·上林湖后司岙窯址發掘, 故宮博物院·越窯秘色瓷八棱淨瓶]
+    status: draft
+
+  - id: cn.876-pei-xing-chuanqi
+    type: work
+    topics: [thought-arts]
+    title: "裴鉶用《傳奇》寫奇妙故事"
+    start: "~876"
+    place: cn.chengdu
+    importance: 3
+    people: [裴鉶, 高駢]
+    evidence: [record]
+    kid: "裴鉶收寫了許多奇異故事。有的故事放進真實城市，再讓想像中的人物遇到意外。"
+    detail: "取裴鉶曾隨高駢在蜀任職的背景，以高駢鎮西川期間的 876 年作活動代表，確切編書年月與地點未詳。"
+    sources: [太平廣記·引裴鉶傳奇, 新唐書·卷59·藝文志, 資治通鑑·卷252]
+    status: draft
+
+  - id: cn.880-jiangdong-curved-plow
+    type: invention
+    topics: [tech]
+    title: "陸龜蒙記下江東的曲轅犁"
+    start: "~880"
+    place: cn.wu
+    importance: 2
+    people: [陸龜蒙, 江東農民]
+    evidence: [inscription]
+    kid: "彎彎的犁轅讓牛拉的犁在水田裡更容易轉彎。陸龜蒙把犁的零件一個個寫下來。"
+    detail: "《耒耜經》記江東犁及各部件，取陸龜蒙晚年在蘇州一帶活動的年代。文本提供唐代使用的證據，初創年月未詳。"
+    sources: [陸龜蒙·耒耜經, 新唐書·卷196·陸龜蒙傳]
+    status: draft
+
+  - id: cn.880-samarkand-paper
+    type: invention
+    topics: [tech]
+    title: "中亞逐漸成為造紙與用紙的轉運地"
+    start: "~880"
+    place: cn.samarkand-tang
+    importance: 2
+    people: [中亞紙工, 撒馬爾罕商人]
+    evidence: [record, archaeology]
+    kid: "紙比許多書寫材料輕，適合裝進行李帶上路。中亞的人早已用紙，之後也有了以造紙聞名的城市。"
+    detail: "八世紀初穆格山粟特文書已有紙本，不能以 751 年怛羅斯一役作為中亞第一次出現紙的年份。撒馬爾罕紙見較晚阿拉伯著錄，880 年僅示唐中晚期擴散。"
+    sources: [穆格山粟特文書, 伊本·納迪姆·群書類述（Kitāb al-Fihrist）]
+    status: draft
+
+  - id: cn.883-wei-zhuang-qinfu
+    type: work
+    topics: [thought-arts]
+    title: "韋莊寫〈秦婦吟〉"
+    start: "~883"
+    place: cn.dongdu
+    importance: 2
+    people: [韋莊]
+    evidence: [inscription]
+    kid: "韋莊讓詩中的一位女子講出逃難見聞。讀者可以從她的故事想像，戰亂中的普通人怎麼生活。"
+    detail: "詩首自繫中和癸卯春與洛陽城外，這是敘事時間、地點。一般繫詩作於此時段，寫作地取洛陽代表。敦煌存唐末至五代抄本。"
+    sources: [敦煌寫卷·秦婦吟（P.3381 等）, 韋莊·秦婦吟]
+    status: draft

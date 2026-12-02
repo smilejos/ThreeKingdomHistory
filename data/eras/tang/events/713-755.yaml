@@ -73,6 +73,9 @@ events:
 
   - id: cn.725-xuanzong-fengshan
     type: politics
+    topics: [power, thought-arts]
+    people: [李隆基, 張說]
+    evidence: [record]
     title: "唐玄宗到泰山舉行大典"
     start: "725-11"
     place: cn.taishan-qin
@@ -83,19 +86,6 @@ events:
     routes:
       - {polity: cn.tang, kind: migration, path: [cn.dongdu, cn.hulao, cn.yanchang-fank, cn.taishan-qin]}
     sources: [資治通鑑·卷212, 舊唐書·卷8, 舊唐書·卷97]
-    status: draft
-
-  - id: cn.729-dayu-road
-    type: story
-    title: "大庾嶺道路方便南北通行"
-    start: "~729-03"
-    place: cn.dayu-pass
-    importance: 3
-    sides:
-      - {polity: cn.tang, leaders: [張九齡]}
-    kid: "山路經過修整後，人和貨物更容易在嶺南與江西間往來。"
-    detail: "張九齡主持開路時間有開元四年與開元十七年之別，據新志繫開元十七年，月未詳。"
-    sources: [新唐書·卷43上, 曲江集·開大庾嶺路序]
     status: draft
 
   - id: cn.731-tang-tubo-border
@@ -182,19 +172,6 @@ events:
     sources: [資治通鑑·卷214, 舊唐書·卷194下]
     status: draft
 
-  - id: cn.741-kaiyuan-map
-    type: story
-    title: "開元末年的州府與邊塞"
-    start: "~741-05"
-    place: cn.daxing
-    importance: 3
-    sides:
-      - {polity: cn.tang, leaders: [李隆基]}
-    kid: "唐朝在內地設州府，在邊境設軍鎮。沿河西走廊往前，商旅能走到天山旁的綠洲。"
-    detail: "以開元二十九年為圖的行政斷面，五月只作觀看年份的代表。"
-    sources: [舊唐書·卷38, 新唐書·卷37, 中國歷史地圖集·第五冊]
-    status: draft
-
   - id: cn.742-tianbao-command
     type: politics
     title: "唐改州為郡，進入天寶年間"
@@ -206,19 +183,6 @@ events:
     kid: "玄宗改年號叫天寶，也把許多地方的「州」改叫「郡」。它們的位置大致沒變。"
     detail: "天寶元年正月丙寅改元。地圖州名統一用開元末稱呼，郡名見單元 aliases。"
     sources: [資治通鑑·卷215, 舊唐書·卷9, 舊唐書·卷38]
-    status: draft
-
-  - id: cn.742-li-bai-hanlin
-    type: story
-    title: "李白到長安供奉翰林"
-    start: "~742-09"
-    place: cn.daxing
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [李白, 李隆基]}
-    kid: "李白來到長安，受邀替皇帝寫文章和詩。過了不久，他又離開京城繼續旅行。"
-    detail: "供奉翰林繫天寶初，確月不詳。"
-    sources: [舊唐書·卷190下, 新唐書·卷202, 李太白集·代壽山答孟少府移文書]
     status: draft
 
   - id: cn.744-uyghur-rise
@@ -299,21 +263,6 @@ events:
       - {polity: cn.tang, kind: march, path: [cn.qiuci, cn.karashahr, [86.01, 44.2], cn.suyab, cn.talas]}
       - {polity: cn.abbasid, kind: march, path: [cn.balikh, [70.2, 42.32], cn.talas]}
     sources: [資治通鑑·卷216, 舊唐書·卷104]
-    status: draft
-
-  - id: cn.753-jianzhen
-    type: story
-    title: "鑑真乘船東渡日本"
-    start: "753-10"
-    place: cn.jianzhen-yangzhou
-    importance: 2
-    sides:
-      - {polity: cn.tang, leaders: [鑑真]}
-    kid: "鑑真幾次出海都遇到困難。這一次他搭遣唐使的船到了日本，後來在那裡教佛法。"
-    detail: "十月離揚州，十二月抵薩摩，754 年入平城京。"
-    routes:
-      - {polity: cn.tang, kind: naval, path: [cn.guangling-city, cn.zhoushan, [124.15, 29.14], cn.satsuma, cn.nara]}
-    sources: [唐大和上東征傳, 續日本紀·孝謙天皇紀]
     status: draft
 
   - id: cn.754-nanzhao-again

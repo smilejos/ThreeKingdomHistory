@@ -43,6 +43,9 @@ events:
 
   - id: cn.819-han-yu-buddha-relic
     type: politics
+    topics: [power, thought-arts]
+    people: [韓愈, 李純]
+    evidence: [record, inscription]
     title: "韓愈上書勸皇帝改變主意"
     start: "819-01"
     place: cn.daming-palace
@@ -50,7 +53,7 @@ events:
     sides:
       - {polity: cn.tang, leaders: [李純, 韓愈]}
     kid: "唐憲宗派人把佛骨迎進宮中。韓愈上書勸阻，後來被調到很遠的潮州。 "
-    sources: [資治通鑑·卷241, 舊唐書·卷15, 舊唐書·卷160]
+    sources: [資治通鑑·卷241, 舊唐書·卷15, 舊唐書·卷160, 韓昌黎集·論佛骨表]
     status: draft
 
   - id: cn.819-pinglu-yuanhe
@@ -128,6 +131,9 @@ events:
 
   - id: cn.822-tubo-treaty
     type: alliance
+    topics: [power, thought-arts]
+    people: [劉元鼎, 赤祖德贊]
+    evidence: [record, inscription]
     title: "唐蕃在邏些再次盟誓"
     start: "822-05"
     place: cn.lhasa
@@ -204,6 +210,9 @@ events:
 
   - id: cn.845-huichang-buddhism
     type: politics
+    topics: [power, thought-arts]
+    people: [李炎]
+    evidence: [record]
     title: "會昌年間，朝廷下令拆併佛寺"
     start: "845-07"
     place: cn.daming-palace
