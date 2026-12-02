@@ -1,0 +1,64 @@
+polities:
+  - id: cn.japan
+    name: 日本
+    flag: 日
+    color: "#C24F6A"
+    kind: court
+    active: {from: "1945-08"}
+    kid: 日本宣布投降後，駐臺軍隊及臺灣總督府依受降安排移交武器與行政工作。
+    sources: [日本《終戰詔書》, 盟軍《一般命令第一號》, 臺灣受降典禮《降書》及《第一號命令》]
+    status: draft
+
+  - id: cn.roc
+    name: 中華民國
+    flag: 民
+    color: "#297961"
+    kind: court
+    active: {from: "1945-08"}
+    capitals:
+      - {from: "1949-12-07", place: tw.taipei}
+    leaders:
+      - {from: "1945-08", name: 蔣中正, title: 國民政府主席}
+      - {from: "1948-05-20", name: 蔣中正, title: 總統}
+      - {from: "1949-01-21", name: 李宗仁, title: 代總統}
+      - {from: "1949-12-07", name: 閻錫山, title: 行政院院長}
+      - {from: "1950-03-01", name: 蔣中正, title: 總統}
+      - {from: "1975-04-06", name: 嚴家淦, title: 總統}
+      - {from: "1978-05-20", name: 蔣經國, title: 總統}
+      - {from: "1988-01-13", name: 李登輝, title: 總統}
+      - {from: "2000-05-20", name: 陳水扁, title: 總統}
+    kid: 中華民國政府在二戰後接收臺灣與澎湖，1949 年中央政府移到臺北辦公。
+    sources: [臺灣受降典禮《降書》及《第一號命令》, 國家檔案〈中央政府遷臺〉, 總統府〈行憲後歷任總統與副總統〉]
+    status: draft
+
+  - id: cn.ccp
+    name: 中國共產黨
+    flag: 共
+    color: "#DB502B"
+    kind: court
+    active: {from: "1945-08"}
+    identities:
+      - {from: "1949-10", name: 中華人民共和國, flag: 中}
+    kid: 中國共產黨在國共內戰中取得中國大部分地區，1949 年在北京成立中華人民共和國。
+    sources: [《中華人民共和國中央人民政府公告》, 國家檔案管理局〈金門古寧頭戰役〉]
+    status: draft
+
+  - id: cn.us
+    name: 美國
+    flag: 美
+    color: "#638B9D"
+    kind: court
+    active: {from: "1945-08"}
+    kid: 美國在韓戰爆發後派艦隊到臺灣海峽，後來和中華民國簽署防禦條約。
+    sources: [杜魯門〈1950 年 6 月 27 日韓戰聲明〉, 《中美共同防禦條約》, 美國《臺灣關係法》]
+    status: draft
+
+  - id: tw.matsu-forces
+    name: 馬祖地方武裝
+    flag: 馬
+    color: "#A5793D"
+    kind: local
+    active: {from: "1945-08", to: "1945-09"}
+    kid: 戰爭中，林義和等地方武裝得到日方支援，在南竿、北竿等島控制港口和聚落。
+    sources: [《連江縣志》兵事志〈復員與緊張時期〉, 《北竿鄉志》政事篇〈北竿鄉公所〉, 《莒光鄉志》鄉史]
+    status: draft
