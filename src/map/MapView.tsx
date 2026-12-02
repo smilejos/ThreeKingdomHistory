@@ -112,9 +112,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   // 州名標籤位置
   const zhouLabels = useMemo(() => {
     const groups = new Map<string, typeof unitsObj.geometries>();
-    unitsObj.geometries.forEach((g) => { const z = up(g).zhou; groups.set(z, [...(groups.get(z) ?? []), g]); });
+    const labels = data.meta.map.labels ?? {};
+    unitsObj.geometries.forEach((g) => { const z0 = up(g).zhou; const z = labels[z0] ?? z0; groups.set(z, [...(groups.get(z) ?? []), g]); });
     return [...groups].map(([z, gs]) => ({ z, c: path.centroid(merge(geo.units, gs as never)) as XY }));
-  }, [geo, path]);
+  }, [geo, path, data]);
 
   // ── 依時間變動的狀態 ──
   const okey = ownershipKey(data, t);

@@ -366,6 +366,16 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   try {
     const m = unitSetMap(meta.unit_set);
     map = { parallels: m.projection.parallels, center: m.projection.center, view: m.view };
+    if (m.label_groups) {
+      const zhous = new Set((unitsDoc.units as { zhou?: string }[]).map((u) => u.zhou));
+      const labels: Record<string, string> = {};
+      for (const [label, zs] of Object.entries(m.label_groups)) for (const z of zs) {
+        if (!zhous.has(z)) errors.push(`${meta.unit_set}-units.yaml 的 label_groups.${label} 列了不存在的 zhou：${z}`);
+        else if (labels[z]) errors.push(`${meta.unit_set}-units.yaml 的 label_groups：zhou ${z} 同時列在 ${labels[z]} 與 ${label}`);
+        else labels[z] = label;
+      }
+      map.labels = labels;
+    }
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,

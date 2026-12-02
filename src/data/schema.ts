@@ -176,10 +176,12 @@ export const UnitSetMap = z.object({
   base_bbox: BBox,
   relief_bbox: BBox,
   view: BBox,
+  /** 選填：地圖上的大區名稱 → 合併哪些 zhou（只影響畫面標籤；滑鼠提示仍顯示原 zhou） */
+  label_groups: z.record(z.array(z.string())).optional(),
 });
 export type UnitSetMapT = z.infer<typeof UnitSetMap>;
 /** 前端需要的地圖設定 */
-export type MapMeta = { parallels: [number, number]; center: number; view: [number, number, number, number] };
+export type MapMeta = { parallels: [number, number]; center: number; view: [number, number, number, number]; /** zhou → 畫面上的大區名稱 */ labels?: Record<string, string> };
 
 /** 編譯後輸出給前端的資料 */
 export type CompiledData = {
