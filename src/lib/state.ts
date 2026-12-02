@@ -3,6 +3,7 @@
  * t 為月序數（year*12 + month-1），可帶小數。
  */
 import type { CompiledData } from '../data/schema';
+import { DEEP_YEARS } from '../ui/timeScale';
 
 export type Owner = string | string[] | null;
 export type Data = CompiledData;
@@ -68,6 +69,11 @@ export const FAST_MAX = 12;
 /** 空檔快轉時，大約幾秒抵達下一個錨點（事件或版圖變化）；越大，減速越早開始 */
 export const ARRIVE_SECONDS = 1;
 
+/** 數萬年的史前時間軸：每段空檔大約幾秒走完 */
+export const DEEP_ARRIVE_SECONDS = 2.5;
+/** 考古模式且長度超過 DEEP_YEARS（臺灣史前）：時間軸用對數比例尺、空檔快轉不設上限 */
+export const isDeepTime = (data: Data) => data.meta.mode === 'archaeology' && data.meta.end - data.meta.start > DEEP_YEARS * 12;
+
 /**
  * 播放速度倍率（乘上「速度」按鈕；中＝每秒 1 個月）：
  * 1. 重大事件開始（與勢力更迭裡長期事件結局）的那個月：0.12（約停 9 秒）；一般事件：0.35（約停 2.3 秒）
@@ -89,12 +95,16 @@ export function pace(data: Data, t: number, power = true) {
   }
   if (rate < 1 || focusEvent(data, t, power)) return rate;
 
-  // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年
-  const max = data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
-  const approach = (gap: number) => Math.max(1, Math.min(max, gap / ARRIVE_SECONDS));
+  // 上古時代事件之間常隔幾十年，空檔快轉上限放寬到每秒約 10 年；
+  // 數萬年的史前時間軸（對數比例尺）不設上限，每段空檔約 DEEP_ARRIVE_SECONDS 秒走完，考古文化出現時也停靠
+  const deep = isDeepTime(data);
+  const max = deep ? Infinity : data.meta.mode === 'archaeology' ? FAST_MAX * 10 : FAST_MAX;
+  const arrive = deep ? DEEP_ARRIVE_SECONDS : ARRIVE_SECONDS;
+  const approach = (gap: number) => Math.max(1, Math.min(max, gap / arrive));
   let fast = max;
   const nextEvent = data.events.find((e) => e.t0 > t);
   if (nextEvent) fast = Math.min(fast, approach(nextEvent.t0 - t));
+  if (deep) for (const c of data.cultures ?? []) if (c.t0 > t) fast = Math.min(fast, approach(c.t0 - t));
   if (power) {
     const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
     if (nextChange) fast = Math.min(fast, approach(effectiveT(nextChange.t, data) - t));
