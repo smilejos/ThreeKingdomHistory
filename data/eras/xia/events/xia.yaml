@@ -1,7 +1,7 @@
 events:
   - id: cn.xia-yu-flood
     type: belief
-    topics: [thought-arts]
+    topics: [power, thought-arts]
     people: [禹]
     title: 大禹治水與九州的傳說
     start: "~-2069-01"
@@ -15,7 +15,7 @@ events:
 
   - id: cn.xia-wadian
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [瓦店居民]
     title: 禹州瓦店出現大聚落
     start: "~-2059-01"
@@ -28,7 +28,7 @@ events:
 
   - id: cn.xia-wangchenggang
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [王城崗築城者]
     title: 王城崗築起夯土城
     start: "~-2049-01"
@@ -41,7 +41,7 @@ events:
 
   - id: cn.xia-taosi-observatory
     type: science
-    topics: [tech]
+    topics: [power, tech]
     people: [陶寺居民]
     title: 陶寺的人怎麼觀察日出
     start: "~-2039-01"
@@ -54,7 +54,7 @@ events:
 
   - id: cn.xia-guchengzhai
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [古城寨築城者]
     title: 古城寨的土牆和高臺
     start: "~-2029-01"
@@ -81,7 +81,7 @@ events:
 
   - id: cn.xia-shimao
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [石峁築城者]
     title: 石峁築起石頭大城
     start: "~-2009-01"
@@ -94,7 +94,7 @@ events:
 
   - id: cn.xia-qijia-bronze
     type: invention
-    topics: [tech]
+    topics: [power, tech]
     people: [齊家文化工匠]
     title: 齊家聚落留下早期銅器
     start: "~-1999-01"
@@ -135,7 +135,7 @@ events:
 
   - id: cn.xia-shimao-carvings
     type: work
-    topics: [thought-arts]
+    topics: [power, thought-arts]
     people: [石峁石雕工匠]
     title: 石峁工匠刻出石雕
     start: "~-1949-01"
@@ -162,7 +162,7 @@ events:
 
   - id: cn.xia-shijiahe-jade
     type: work
-    topics: [thought-arts, tech]
+    topics: [power, thought-arts, tech]
     people: [石家河玉工]
     title: 石家河工匠琢出小玉器
     start: "~-1929-01"
@@ -175,7 +175,7 @@ events:
 
   - id: cn.xia-baodun-rice
     type: invention
-    topics: [tech]
+    topics: [power, tech]
     people: [寶墩農人]
     title: 成都平原的稻米和小米
     start: "~-1909-01"
@@ -188,7 +188,7 @@ events:
 
   - id: cn.xia-yueshi
     type: invention
-    topics: [tech]
+    topics: [power, tech]
     people: [岳石文化陶工]
     title: 海岱地區出現岳石陶器
     start: "~-1899-01"
@@ -201,7 +201,7 @@ events:
 
   - id: cn.xia-xinzhai
     type: invention
-    topics: [tech]
+    topics: [power, tech]
     people: [新砦陶工]
     title: 新砦陶器接起兩個時期
     start: "~-1859-01"
@@ -214,7 +214,7 @@ events:
 
   - id: cn.xia-dadianzi
     type: work
-    topics: [thought-arts, tech]
+    topics: [power, thought-arts, tech]
     people: [大甸子陶工]
     title: 北方大甸子的彩繪陶器
     start: "~-1839-01"
@@ -241,7 +241,7 @@ events:
 
   - id: cn.xia-erlitou-settlement
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [二里頭居民]
     title: 洛陽盆地出現二里頭聚落
     start: "~-1749-01"
@@ -254,7 +254,7 @@ events:
 
   - id: cn.xia-erlitou-palace
     type: building
-    topics: [tech]
+    topics: [power, tech]
     people: [二里頭築城者]
     title: 二里頭出現宮殿和大路
     start: "~-1699-01"
@@ -267,7 +267,7 @@ events:
 
   - id: cn.xia-erlitou-dragon
     type: work
-    topics: [thought-arts]
+    topics: [power, thought-arts]
     people: [二里頭綠松石工匠]
     title: 小小綠松石拼成一條龍
     start: "~-1689-01"
@@ -280,7 +280,7 @@ events:
 
   - id: cn.xia-erlitou-bronze
     type: invention
-    topics: [tech, thought-arts]
+    topics: [power, tech, thought-arts]
     people: [二里頭鑄銅工匠]
     title: 二里頭工匠鑄出青銅爵
     start: "~-1649-01"
@@ -293,7 +293,7 @@ events:
 
   - id: cn.xia-erlitou-workshop
     type: invention
-    topics: [tech]
+    topics: [power, tech]
     people: [二里頭鑄銅工匠]
     title: 工坊留下製作青銅器的線索
     start: "~-1629-01"
