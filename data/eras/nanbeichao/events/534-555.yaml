@@ -1,0 +1,431 @@
+events:
+  - id: cn.534-wei-splits
+    type: migration
+    title: "孝武帝西走，北魏分成兩邊"
+    start: "534-07"
+    end: "534-10"
+    place: cn.luoyang
+    importance: 1
+    sides:
+      - {polity: "cn.tuoba", leaders: ["元修"]}
+      - {polity: "cn.xi-wei", leaders: ["宇文泰"]}
+      - {polity: "cn.dong-wei", leaders: ["高歡", "元善見"]}
+    routes:
+      - {polity: "cn.tuoba", kind: "migration", path: ["cn.luoyang", "cn.hangu", [111.34, 34.78], "cn.tongguan", "cn.changan-palace"], start: "534-07", end: "534-08"}
+      - {polity: "cn.dong-wei", kind: "migration", path: ["cn.luoyang", "cn.heqiao-nanbei", "cn.jixian-wei", "cn.liyang-ford", "cn.ye-south"], start: "534-10", end: "534-10"}
+    kid: "北魏皇帝元修離開洛陽，向西到長安。高歡又立一位皇帝，把朝廷遷到鄴，北方於是有了兩個魏。"
+    detail: "七月元修出走，八月至長安。十月元善見在洛陽即位，改天平，旋遷鄴。西遷的魏廷至 535 正月改大統。"
+    sources: ["資治通鑑·卷156", "魏書·出帝紀", "魏書·孝靜紀", "周書·文帝紀上"]
+    status: draft
+
+  - id: cn.535-western-wei-established
+    type: founding
+    title: "西魏在長安立新皇帝"
+    start: "535-01"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["宇文泰", "元寶炬"]}
+    kid: "來到長安的元修去世後，宇文泰擁立元寶炬。西邊朝廷改元大統，史書稱它為西魏。"
+    detail: "534 十二月元修遇害。535 正月元寶炬即位，改元大統。兩個朝廷都沿用魏國號。"
+    sources: ["資治通鑑·卷157", "周書·文帝紀上", "北史·魏本紀"]
+    status: draft
+
+  - id: cn.537-xiaoguan-battle
+    type: battle
+    title: "小關之戰，西魏守住關中"
+    start: "537-01"
+    place: cn.tongguan
+    importance: 2
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["宇文泰"]}
+      - {polity: "cn.dong-wei", leaders: ["竇泰", "高歡"]}
+    winner: cn.xi-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.luoyang", "cn.hangu", "cn.huayin", "cn.tongguan"]}
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.changan", "cn.zheng-huazhou", "cn.huayin", "cn.tongguan"]}
+    kid: "東魏兵分幾路攻關中。宇文泰先迎擊從潼關方向進來的竇泰，讓東魏其他軍隊也撤走了。"
+    detail: "大統三年正月宇文泰進小關，竇泰軍敗。小關取潼關西側關道。"
+    sources: ["資治通鑑·卷157", "周書·文帝紀上", "北齊書·神武帝紀下"]
+    status: draft
+
+  - id: cn.537-shayuan-battle
+    type: battle
+    title: "沙苑之戰"
+    start: "537-10"
+    place: cn.shayuan
+    importance: 2
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["宇文泰", "李弼"]}
+      - {polity: "cn.dong-wei", leaders: ["高歡"]}
+    winner: cn.xi-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.jinyang", "cn.queshu-gu", "cn.pingyang-zhou", "cn.puzhou", "cn.pubanjin", "cn.shayuan"]}
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.changan", "cn.zheng-huazhou", "cn.shayuan"]}
+    kid: "高歡的大軍渡河進入關中。宇文泰帶西魏軍在渭水北邊迎戰，阻住這次進攻。"
+    detail: "十月壬辰至沙苑，隔渭、洛兩水的路線按渡點與河谷取近似。戰後河東數城歸西魏。"
+    sources: ["資治通鑑·卷157", "周書·文帝紀上"]
+    status: draft
+
+  - id: cn.538-heqiao-battle
+    type: battle
+    title: "河橋之戰，兩魏再爭洛陽"
+    start: "538-07"
+    end: "538-08"
+    place: cn.heqiao-nanbei
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["侯景", "高敖曹"]}
+      - {polity: "cn.xi-wei", leaders: ["宇文泰", "獨孤信"]}
+    winner: cn.dong-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.ye", "cn.dangyin", "cn.jixian-wei", "cn.heqiao-nanbei"]}
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.changan", "cn.tongguan", "cn.hangu", "cn.jinyong", "cn.heqiao-nanbei"]}
+    kid: "東魏圍攻洛陽附近的金墉城，西魏前來救援。兩軍在黃河橋和邙山之間大戰，西魏最後撤走。"
+    detail: "七月圍金墉，八月辛卯河橋、邙山交戰。雙方均有勝負與死傷，以西魏撤出洛陽地區作本卡結果。"
+    sources: ["資治通鑑·卷158", "周書·文帝紀上", "北齊書·高昂傳"]
+    status: draft
+
+  - id: cn.541-ly-bi-rises
+    type: founding
+    title: "李賁在交州起兵"
+    start: "541-12"
+    end: "544-01"
+    place: cn.longbian
+    importance: 2
+    sides:
+      - {polity: "cn.ly-bi", leaders: ["李賁"]}
+      - {polity: "cn.liang-south", leaders: ["蕭諮"]}
+    kid: "李賁在交州起兵，迫使梁朝刺史離開。幾年後，他建立自己的政權，梁派軍隊前來爭奪。"
+    detail: "大同七年十二月交州起事；大同十年正月李賁稱帝。史書也寫作李弼，越南史書記國號萬春。"
+    sources: ["資治通鑑·卷158", "陳書·高祖紀上"]
+    status: draft
+
+  - id: cn.543-mangshan-battle
+    type: battle
+    title: "邙山之戰，東魏保住河南據點"
+    start: "543-01"
+    end: "543-05"
+    place: cn.mangshan-nanbei
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["高歡"]}
+      - {polity: "cn.xi-wei", leaders: ["宇文泰", "高仲密"]}
+    winner: cn.dong-wei
+    routes:
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.changan", "cn.tongguan", "cn.hangu", "cn.luoyang", "cn.mangshan-nanbei"]}
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.ye", "cn.liyang-ford", "cn.jixian-wei", "cn.heqiao-nanbei", "cn.mangshan-nanbei"]}
+    kid: "虎牢守將把城交給西魏。兩魏在洛陽北邊大戰，東魏勝出，又拿回虎牢。"
+    detail: "正月高仲密據北豫州降西魏，三月邙山交戰，五月東魏恢復虎牢。"
+    sources: ["資治通鑑·卷158", "周書·文帝紀下", "北齊書·神武帝紀下"]
+    status: draft
+
+  - id: cn.545-chen-ba-xian-jiaozhou
+    type: battle
+    title: "陳霸先進兵交州"
+    start: "545-06"
+    end: "546-01"
+    place: cn.jiaoning
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["陳霸先", "楊㬓"]}
+      - {polity: "cn.ly-bi", leaders: ["李賁"]}
+    winner: cn.liang-south
+    routes:
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.longbian", [105.87, 21.09], "cn.jiaoning"]}
+    kid: "梁軍沿紅河進入交州。李賁退守嘉寧，城失守後退到更西邊的山地，當地戰事還持續了一段時間。"
+    detail: "545 六月進至交州，圍嘉寧；546 正月拔城。梁的控制主要回到城鎮，李賁在山區續抗。"
+    sources: ["資治通鑑·卷159", "陳書·高祖紀上"]
+    status: draft
+
+  - id: cn.546-yubi-holds-out
+    type: siege
+    title: "玉壁之戰，韋孝寬守城"
+    start: "546-09"
+    end: "546-10"
+    place: cn.yubi
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["高歡"]}
+      - {polity: "cn.xi-wei", leaders: ["韋孝寬"]}
+    winner: cn.xi-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.jinyang", "cn.queshu-gu", "cn.pingyang-zhou", "cn.fenshui-ford", "cn.yubi"]}
+    kid: "高歡帶軍圍住玉壁，用土山和地道攻城。韋孝寬帶人守了許多天，東魏軍沒能拿下玉壁。"
+    detail: "九月出師，十月圍攻與撤軍。玉壁戰事標記取稷山汾河南岸的城址範圍。"
+    sources: ["資治通鑑·卷159", "周書·韋孝寬傳", "北齊書·神武帝紀下"]
+    status: draft
+
+  - id: cn.547-hou-jing-defects
+    type: politics
+    title: "侯景離開東魏，向兩邊求援"
+    start: "547-01"
+    end: "547-07"
+    place: cn.xuanhu
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["高澄"]}
+      - {polity: "cn.xi-wei", leaders: ["宇文泰", "王思政"]}
+      - {polity: "cn.liang-south", leaders: ["侯景", "蕭衍", "羊鴉仁"]}
+    kid: "高歡死後，東魏將領侯景帶兵反叛。他先向西魏求助，又投靠梁，河南幾座城於是換了駐軍。"
+    detail: "正月高歡卒，侯景反東魏；梁二月納降。六月西魏王思政據潁川，七月梁羊鴉仁入懸瓠。"
+    sources: ["資治通鑑·卷160", "梁書·侯景傳"]
+    status: draft
+
+  - id: cn.547-hou-jing-flies-shouyang
+    type: battle
+    title: "侯景在渦陽敗走壽陽"
+    start: "547-11"
+    end: "548-01"
+    place: cn.guoyang
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["慕容紹宗"]}
+      - {polity: "cn.liang-south", leaders: ["侯景"]}
+    winner: cn.dong-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.pengcheng", "cn.qiao", "cn.guoyang"]}
+      - {polity: "cn.liang-south", kind: "retreat", path: ["cn.guoyang", [116.62, 32.95], "cn.shouchun"]}
+    kid: "東魏先打敗梁的援軍，再同侯景在渦陽交戰。侯景的部隊缺糧，他帶著剩下的人跑到壽陽。"
+    detail: "十一月梁援軍敗於寒山，十二月渦陽對峙，次年正月侯景敗走壽陽。"
+    sources: ["資治通鑑·卷160", "資治通鑑·卷161", "梁書·侯景傳"]
+    status: draft
+
+  - id: cn.548-houjing-rebellion
+    type: siege
+    title: "侯景起兵，圍住建康"
+    start: "548-08"
+    end: "549-03"
+    place: cn.taicheng
+    importance: 1
+    sides:
+      - {polity: "cn.hou-jing", leaders: ["侯景", "蕭正德"]}
+      - {polity: "cn.liang-south", leaders: ["蕭衍", "羊侃"]}
+    winner: cn.hou-jing
+    routes:
+      - {polity: "cn.hou-jing", kind: "march", path: ["cn.shouchun", "cn.hefei", "cn.liyang", "cn.niuzhu", "cn.zhuque-heng", "cn.taicheng"], start: "548-08", end: "548-10"}
+      - {polity: "cn.liang-south", kind: "naval", path: ["cn.jiangling", "cn.xiakou", "cn.chaisang", "cn.jiankang-palace"], start: "548-12", end: "549-01"}
+    kid: "侯景從壽陽起兵，渡過長江，把梁武帝困在建康宮城。援軍沒有及時解圍，臺城最後失守。"
+    detail: "八月反於壽陽，十月渡江，549 三月臺城陷。梁鄰郡分批受侯景控制，北邊同時數城失於東魏。"
+    sources: ["資治通鑑·卷161", "資治通鑑·卷162", "梁書·侯景傳", "梁書·武帝紀下"]
+    status: draft
+
+  - id: cn.549-liang-wu-dies
+    type: succession
+    title: "梁武帝去世"
+    start: "549-05"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["蕭衍", "蕭綱"]}
+      - {polity: "cn.hou-jing", leaders: ["侯景"]}
+    kid: "宮城失守後，年老的梁武帝在困乏中去世。太子蕭綱繼位，建康的軍政仍由侯景掌握。"
+    detail: "五月梁武帝崩，蕭綱即位，翌年正月改元大寶。"
+    sources: ["資治通鑑·卷162", "梁書·武帝紀下", "梁書·簡文帝紀"]
+    status: draft
+
+  - id: cn.549-yingchuan-falls
+    type: siege
+    title: "潁川失守，東魏重新控制河南數城"
+    start: "549-06"
+    place: cn.xu
+    importance: 2
+    sides:
+      - {polity: "cn.dong-wei", leaders: ["高澄", "慕容紹宗"]}
+      - {polity: "cn.xi-wei", leaders: ["王思政"]}
+    winner: cn.dong-wei
+    routes:
+      - {polity: "cn.dong-wei", kind: "march", path: ["cn.ye", "cn.liyang-ford", "cn.xingyang", [113.76, 34.19]]}
+    kid: "東魏軍引水圍潁川。守了很久的西魏將領王思政最後被俘，西魏在河南的守軍也多半撤走。"
+    detail: "王思政守潁川於長社。六月城陷後，宇文泰召回交通斷絕的外圍守軍。"
+    sources: ["資治通鑑·卷162", "周書·王思政傳", "北齊書·文襄帝紀"]
+    status: draft
+
+  - id: cn.550-northern-qi-established
+    type: founding
+    title: "高洋建立北齊"
+    start: "550-05"
+    place: cn.ye-south
+    importance: 1
+    sides:
+      - {polity: "cn.bei-qi", leaders: ["高洋"]}
+      - {polity: "cn.dong-wei", leaders: ["元善見"]}
+    kid: "掌握東魏兵權的高家接過皇位。高洋在鄴即位，原本東魏的地方成了北齊。"
+    detail: "五月高洋受禪，改元天保。"
+    sources: ["資治通鑑·卷163", "北齊書·文宣帝紀", "魏書·孝靜紀"]
+    status: draft
+
+  - id: cn.551-baling-defended
+    type: siege
+    title: "梁軍在巴陵擋住侯景"
+    start: "551-04"
+    end: "551-06"
+    place: cn.baling
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["王僧辯", "胡僧祐"]}
+      - {polity: "cn.hou-jing", leaders: ["侯景", "任約"]}
+    winner: cn.liang-south
+    routes:
+      - {polity: "cn.hou-jing", kind: "naval", path: ["cn.xiakou", "cn.lukou", "cn.chibi", "cn.baling"]}
+      - {polity: "cn.liang-south", kind: "naval", path: ["cn.jiangling", "cn.gongan", "cn.baling"]}
+    kid: "侯景的軍隊沿長江西進，想一路打到江陵。王僧辯守住巴陵，援兵又擊敗任約，侯景轉身東退。"
+    detail: "四月郢州失守，五月侯景圍巴陵，六月退兵。"
+    sources: ["資治通鑑·卷164", "梁書·王僧辯傳"]
+    status: draft
+
+  - id: cn.551-hou-jing-proclaims-han
+    type: founding
+    title: "侯景在建康稱帝"
+    start: "551-11"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.hou-jing", leaders: ["侯景"]}
+    kid: "侯景逼梁朝的皇帝交出皇位，把國號改成漢。長江上游的梁將仍在集結軍隊。"
+    detail: "十一月己丑蕭棟禪位，侯景即位，改元太始；其實控範圍主要在長江下游。"
+    sources: ["資治通鑑·卷164", "梁書·侯景傳"]
+    status: draft
+
+  - id: cn.552-tujue-defeats-rouran
+    type: founding
+    title: "土門打敗柔然，成為突厥可汗"
+    start: "552-01"
+    place: cn.tujue-court
+    importance: 1
+    sides:
+      - {polity: "cn.tujue", leaders: ["土門"]}
+      - {polity: "cn.rouran", leaders: ["阿那瓌"]}
+    kid: "土門帶突厥人打敗柔然，成了他們的可汗。幾年之內，草原上的許多部落改向突厥靠攏。"
+    detail: "正月擊破柔然，阿那瓌死；仍有殘部，各支或歸北齊或被突厥消滅。王庭用活動區代表點。"
+    sources: ["資治通鑑·卷164", "周書·突厥傳"]
+    status: draft
+
+  - id: cn.552-jiankang-recaptured
+    type: battle
+    title: "王僧辯與陳霸先收回建康"
+    start: "552-02"
+    end: "552-03"
+    place: cn.shitou
+    importance: 1
+    sides:
+      - {polity: "cn.liang-south", leaders: ["王僧辯", "陳霸先"]}
+      - {polity: "cn.hou-jing", leaders: ["侯景"]}
+    winner: cn.liang-south
+    routes:
+      - {polity: "cn.liang-south", kind: "naval", path: ["cn.penkou", "cn.leichi", [117.13, 30.8], "cn.gushu", "cn.niuzhu", "cn.shitou"]}
+      - {polity: "cn.hou-jing", kind: "retreat", path: ["cn.jiankang-palace", "cn.quea", "cn.jingkou", "cn.wu"]}
+    kid: "兩支梁軍合兵順長江而下，在石頭城附近打敗侯景。侯景逃出建康，梁軍重新掌握都城。"
+    detail: "二月從尋陽出發，三月收復建康；侯景四月在逃亡中被部下殺死。吳、會稽各城接管時間略晚。"
+    sources: ["資治通鑑·卷164", "梁書·王僧辯傳", "陳書·高祖紀上"]
+    status: draft
+
+  - id: cn.552-xiao-ji-claims-throne
+    type: founding
+    title: "蕭紀在成都稱帝"
+    start: "552-04"
+    place: cn.chengdu
+    importance: 2
+    sides:
+      - {polity: "cn.xiao-ji", leaders: ["蕭紀"]}
+      - {polity: "cn.liang-south", leaders: ["蕭繹"]}
+    kid: "梁武帝的兒子蕭紀在成都稱帝，想沿長江向東進兵。江陵的蕭繹也正在集結力量。"
+    detail: "四月乙巳蕭紀即位，改元天正。成都為其根據地，沿江進兵在同年稍晚。"
+    sources: ["資治通鑑·卷164", "梁書·武陵王紀傳"]
+    status: draft
+
+  - id: cn.552-western-wei-hanzhong
+    type: surrender
+    title: "西魏接收漢中"
+    start: "552-05"
+    place: cn.nanzheng
+    importance: 2
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["達奚武"]}
+      - {polity: "cn.liang-south", leaders: ["蕭循"]}
+    routes:
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.chencang", "cn.sanguan", [106.4, 33.77], "cn.yangpingguan", "cn.nanzheng"]}
+    kid: "西魏出兵圍住南鄭。守將蕭循等不到援軍，開城投降，西魏控制進出蜀地的一條要道。"
+    detail: "前一年十月宇文泰遣達奚武攻漢中；552 五月蕭循降。"
+    sources: ["資治通鑑·卷164", "周書·達奚武傳"]
+    status: draft
+
+  - id: cn.552-yuan-emperor-jiangling
+    type: succession
+    title: "梁元帝在江陵即位"
+    start: "552-11"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["蕭繹"]}
+    kid: "侯景敗走後，蕭繹在江陵接掌梁的朝廷，成為梁元帝。他把新都設在長江上游。"
+    detail: "十一月丙子即位，改元承聖。建康仍由王僧辯等將領守備。"
+    sources: ["資治通鑑·卷164", "梁書·元帝紀"]
+    status: draft
+
+  - id: cn.553-western-wei-takes-shu
+    type: battle
+    title: "西魏入蜀，成都易手"
+    start: "553-03"
+    end: "553-08"
+    place: cn.chengdu
+    importance: 1
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["尉遲迥"]}
+      - {polity: "cn.xiao-ji", leaders: ["蕭紀"]}
+      - {polity: "cn.liang-south", leaders: ["蕭繹"]}
+    winner: cn.xi-wei
+    routes:
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.chencang", "cn.sanguan", "cn.yangpingguan", "cn.jiameng", "cn.jiange", "cn.chengdu"]}
+      - {polity: "cn.xiao-ji", kind: "naval", path: ["cn.jiangzhou", "cn.yongan", [110.16, 31.06], "cn.zigui"]}
+    kid: "蕭紀帶著軍隊向東，成都的守軍變少。尉遲迥從北邊翻山進蜀，成都落入西魏手中。"
+    detail: "三月遣尉遲迥出散關，取漢中、劍閣至成都。七月蕭紀在三峽一帶敗亡；《南史·梁本紀》繫八月戊戌尉遲迥平蜀。"
+    sources: ["資治通鑑·卷165", "周書·尉遲迥傳", "梁書·武陵王紀傳"]
+    status: draft
+
+  - id: cn.554-jiangling-falls
+    type: siege
+    title: "西魏攻破江陵"
+    start: "554-09"
+    end: "554-11"
+    place: cn.jiangling
+    importance: 1
+    sides:
+      - {polity: "cn.xi-wei", leaders: ["于謹", "宇文護", "蕭詧"]}
+      - {polity: "cn.liang-south", leaders: ["蕭繹"]}
+    winner: cn.xi-wei
+    routes:
+      - {polity: "cn.xi-wei", kind: "march", path: ["cn.changan", "cn.wuguan", "cn.wan", "cn.xiangyang", "cn.jingling", "cn.jiangling"], start: "554-10", end: "554-11"}
+    kid: "西魏軍從北方到江陵，梁元帝的守軍抵擋不住。江陵陷落，許多居民被帶走，梁的朝廷再一次失去都城。"
+    detail: "九月發兵，十月蕭詧在襄陽接應，十一月江陵陷。元帝於十二月遇害，並有焚書記載。"
+    sources: ["資治通鑑·卷165", "梁書·元帝紀", "周書·于謹傳"]
+    status: draft
+
+  - id: cn.555-later-liang-jiangling
+    type: founding
+    title: "蕭詧在江陵建立後梁"
+    start: "555-01"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: "cn.hou-liang", leaders: ["蕭詧"]}
+      - {polity: "cn.xi-wei", leaders: ["宇文泰"]}
+    kid: "得到西魏支援的蕭詧在江陵建立一個小朝廷。蕭家仍用梁的國號，史書常稱它為後梁。"
+    detail: "正月蕭詧即位，改大定。襄陽由西魏接收，江陵周邊仍有北方駐軍。"
+    sources: ["資治通鑑·卷166", "周書·蕭詧傳"]
+    status: draft
+
+  - id: cn.555-chen-overthrows-wang
+    type: succession
+    title: "陳霸先擁立梁敬帝"
+    start: "555-09"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["陳霸先", "王僧辯", "蕭方智"]}
+    routes:
+      - {polity: "cn.liang-south", kind: "naval", path: ["cn.jingkou", [119.13, 32.18], "cn.shitou"]}
+    kid: "王僧辯迎來北齊支持的蕭淵明。陳霸先反對，帶兵進建康，擁立原來的繼承人蕭方智。"
+    detail: "五月蕭淵明即位；九月陳霸先自京口襲石頭城，王僧辯被殺，蕭方智即位改紹泰。"
+    sources: ["資治通鑑·卷166", "陳書·高祖紀下", "梁書·敬帝紀"]
+    status: draft

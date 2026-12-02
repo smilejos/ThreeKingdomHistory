@@ -1,0 +1,364 @@
+events:
+  - id: cn.616-yang-guang-leaves-luoyang
+    type: politics
+    title: "隋煬帝最後一次離開洛陽"
+    start: "616-07"
+    end: "~616-08"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [楊廣, 楊侗]}
+    kid: "各地接連起兵，楊廣仍決定乘船去江都。他讓孫子楊侗和官員留守洛陽，自己後來沒再回來。"
+    detail: "七月甲子幸江都，留楊侗、段達及元文都等總留後事。"
+    routes:
+      - {polity: cn.sui, kind: naval, path: [cn.dongdu, [114.34, 34.80], [116.45, 33.50], cn.shanyang-canal, cn.gaoyou-sui, cn.guangling-city]}
+    sources: [隋書·卷4, 資治通鑑·卷183]
+    status: draft
+
+  - id: cn.616-lin-shihong-chu
+    type: founding
+    title: "林士弘接掌豫章軍，在江西稱楚帝"
+    start: "616-12"
+    place: cn.nanchang
+    importance: 2
+    sides:
+      - {polity: cn.lin-shihong, leaders: [林士弘, 操師乞]}
+      - {polity: cn.sui, leaders: [劉子翊]}
+    kid: "操師乞攻下豫章後戰死。林士弘接掌軍隊，在彭蠡湖打敗隋軍，接著建立楚。"
+    detail: "《通鑑》十二月壬辰稱帝、改太平；《舊唐書》敘徙虔州後稱帝，繫大業十三年。此採《通鑑》紀月。"
+    sources: [資治通鑑·卷183, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.616-luo-yi-seizes-zhuo
+    type: politics
+    title: "羅藝在涿郡掌握兵權"
+    start: "~616-12"
+    place: cn.ji-yan
+    importance: 2
+    sides:
+      - {polity: cn.luo-yi, leaders: [羅藝]}
+      - {polity: cn.sui, leaders: [趙什住]}
+    kid: "涿郡有許多軍糧和器械。羅藝得到部眾擁護後掌控城池，開倉分給士兵和缺糧的人。遼西也有城鎮投靠他。"
+    detail: "《通鑑》列在大業十二年年末，記羅藝收郡丞入城、自稱幽州總管。本傳又記柳城、懷遠歸附。"
+    sources: [資治通鑑·卷183, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.617-dou-jiande-changle
+    type: founding
+    title: "竇建德在樂壽稱長樂王"
+    start: "617-01"
+    place: cn.leshou
+    importance: 2
+    sides:
+      - {polity: cn.dou-jiande, leaders: [竇建德]}
+    kid: "竇建德在河北聚集士兵，在樂壽受推為長樂王，也設立自己的官署。"
+    detail: "正月丙辰於河間樂壽界築壇，改元丁丑。改用五鳳與國號夏的具體繫法另見《舊唐書》本傳。"
+    sources: [資治通鑑·卷183, 舊唐書·卷54]
+    status: draft
+
+  - id: cn.617-du-fuwei-takes-liyang
+    type: battle
+    title: "杜伏威打敗隋軍，據守歷陽"
+    start: "617-01"
+    end: "617-01"
+    place: cn.liyang
+    importance: 2
+    sides:
+      - {polity: cn.du-fuwei, leaders: [杜伏威, 輔公祏]}
+      - {polity: cn.sui, leaders: [陳稜]}
+    winner: cn.du-fuwei
+    kid: "杜伏威打退來討伐的隋軍，接著攻下高郵，把歷陽變成自己的大本營。"
+    detail: "正月擊敗陳稜後破高郵、據歷陽。高郵屬江都郡，杜軍據歷陽的記載較明確。"
+    routes:
+      - {polity: cn.du-fuwei, kind: march, path: [cn.gaoyou-sui, cn.guangling-city, [118.61, 32.20], cn.liyang]}
+    sources: [資治通鑑·卷183, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.617-li-mi-takes-grain
+    type: battle
+    title: "瓦崗軍拿下洛口倉，開倉放糧"
+    start: "617-02"
+    end: "617-02"
+    place: cn.luokou-granary
+    importance: 1
+    sides:
+      - {polity: cn.li-mi, leaders: [李密, 翟讓]}
+      - {polity: cn.sui, leaders: [劉長恭]}
+    winner: cn.li-mi
+    kid: "李密和翟讓打下洛陽附近的大糧倉，把糧食分給挨餓的人。許多人來領糧，也有人加入瓦崗軍。"
+    detail: "二月據洛口倉，擊敗劉長恭於石子河一帶，翟讓推李密為魏公，以元年行文。"
+    routes:
+      - {polity: cn.li-mi, kind: march, path: [cn.wagan, [114.28, 35.10], cn.hulao, cn.luokou-granary]}
+      - {polity: cn.sui, kind: march, path: [cn.dongdu, [112.82, 34.73], cn.luokou-granary]}
+    sources: [資治通鑑·卷183, 舊唐書·李密傳]
+    status: draft
+
+  - id: cn.617-liu-wuzhou-mayi
+    type: founding
+    title: "劉武周在馬邑起兵"
+    start: "617-02"
+    place: cn.shanyang-sui
+    importance: 2
+    sides:
+      - {polity: cn.liu-wuzhou, leaders: [劉武周]}
+      - {polity: cn.sui, leaders: [王仁恭]}
+    kid: "馬邑鬧糧荒時，劉武周奪下郡城，開倉放糧，並向突厥尋求支援。"
+    detail: "二月劉武周殺王仁恭、開倉，自稱太守。三月襲破樓煩，後取定襄、稱帝，改元天興。"
+    sources: [資治通鑑·卷183, 舊唐書·劉武周傳]
+    status: draft
+
+  - id: cn.617-liang-shidu-shuofang
+    type: founding
+    title: "梁師都在朔方起兵"
+    start: "617-02"
+    place: cn.tongwan
+    importance: 2
+    sides:
+      - {polity: cn.liang-shidu, leaders: [梁師都]}
+    kid: "梁師都在朔方奪下郡城，後來攻取周圍一些城縣，並和北方突厥來往。"
+    detail: "二月壬午據朔方，三月前後略雕陰、弘化、延安等郡，稱梁、改永隆。"
+    sources: [資治通鑑·卷183, 舊唐書·梁師都傳]
+    status: draft
+
+  - id: cn.617-guo-zihe-yulin
+    type: founding
+    title: "郭子和占領榆林"
+    start: "617-03"
+    place: cn.yulin-sui
+    importance: 3
+    sides:
+      - {polity: cn.guo-zihe, leaders: [郭子和]}
+    kid: "榆林遇到饑荒，郭子和召集人手奪下郡城，開倉把糧食分給百姓。"
+    detail: "《通鑑》在三月條後記郭子和據榆林、自稱永樂王，與南北兩方聯絡。"
+    sources: [資治通鑑·卷183, 舊唐書·郭子和傳]
+    status: draft
+
+  - id: cn.617-xue-ju-qin
+    type: founding
+    title: "薛舉在金城自稱西秦霸王"
+    start: "617-04"
+    place: cn.jincheng-sui
+    importance: 2
+    sides:
+      - {polity: cn.xue-ju, leaders: [薛舉, 薛仁杲]}
+    kid: "薛舉在金城得到軍隊後，自稱西秦霸王。他的部眾沿隴右擴張，後來進到天水。"
+    detail: "四月癸未據金城並改元秦興。七月稱帝後以天水為據點。"
+    sources: [資治通鑑·卷183, 資治通鑑·卷184, 舊唐書·薛舉傳]
+    status: draft
+
+  - id: cn.617-li-yuan-jinyang
+    type: founding
+    title: "李淵在晉陽起兵"
+    start: "617-05"
+    place: cn.jinyang
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 李建成, 李世民, 裴寂, 劉文靜]}
+    kid: "隋末各地起兵，李淵在晉陽招兵。他讓家人和幕僚分頭準備，打算沿汾水南下去長安。"
+    detail: "五月甲子執王威、高君雅；六月立大將軍府，七月癸丑發晉陽。此處以五月為獨立勢力開端。"
+    sources: [資治通鑑·卷183, 資治通鑑·卷184, 舊唐書·卷1]
+    status: draft
+
+  - id: cn.617-li-gui-wuwei
+    type: founding
+    title: "李軌在姑臧起兵，控制河西"
+    start: "617-07"
+    place: cn.guzang
+    importance: 2
+    sides:
+      - {polity: cn.li-gui, leaders: [李軌]}
+    kid: "李軌和同伴在姑臧起兵，推他做河西大涼王。後來，河西走廊多座郡城都聽他的號令。"
+    detail: "七月據武威，建河西大涼王政權。《舊唐書》敘其攻取張掖、敦煌等，若干郡在 609 版合入相鄰郡格。"
+    sources: [資治通鑑·卷184, 舊唐書·李軌傳]
+    status: draft
+
+  - id: cn.617-wang-shichong-to-dongdu
+    type: politics
+    title: "王世充奉命回援洛陽"
+    start: "617-07"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.sui, leaders: [王世充, 楊侗]}
+      - {polity: cn.li-mi, leaders: [李密]}
+    kid: "瓦崗軍在洛陽附近取得糧倉，隋煬帝調王世充等人帶兵去守東都。"
+    detail: "七月調江都通守王世充及他軍赴東都。九月在洛口與李密夾洛水相持。"
+    sources: [資治通鑑·卷184, 舊唐書·王世充傳]
+    status: draft
+
+  - id: cn.617-li-yuan-at-huoyi
+    type: battle
+    title: "李淵攻下霍邑，打開南下道路"
+    start: "617-08"
+    end: "617-08"
+    place: cn.huoyi
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 李建成, 李世民]}
+      - {polity: cn.sui, leaders: [宋老生]}
+    winner: cn.tang
+    kid: "李淵遇雨一度停軍。天放晴後，他的軍隊打敗守將宋老生，通過霍邑前往臨汾。"
+    detail: "八月辛巳李淵軍克霍邑，丙戌入臨汾。七月經西河入雀鼠谷，沿汾水南進。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.jinyang, [111.76, 37.16], [111.80, 36.88], cn.huoyi], start: "617-07", end: "617-08"}
+    sources: [資治通鑑·卷184, 舊唐書·卷1]
+    status: draft
+
+  - id: cn.617-tang-crosses-yellow-river
+    type: migration
+    title: "李淵渡黃河，進入關中"
+    start: "617-09"
+    end: "617-09"
+    place: cn.pubanjin
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 李建成, 李世民]}
+    kid: "李淵渡過黃河後分兵。一隊去守潼關，另一隊在渭水北岸招集人馬。"
+    detail: "九月庚申諸軍濟河，甲子至朝邑，丙寅分兵屯永豐與徇渭北。蒲坂津作渡河走廊代表點。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.longmen-sui, cn.pubanjin, [110.03, 34.83], cn.tongguan]}
+    sources: [資治通鑑·卷184, 舊唐書·卷1]
+    status: draft
+
+  - id: cn.617-pingyang-raises-troops
+    type: politics
+    title: "李淵的女兒在關中募集軍隊"
+    start: "617-09"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [平陽公主, 馬三寶, 李神通]}
+    kid: "李淵的女兒在關中籌集人手，派馬三寶聯絡鄰近幾支隊伍。她後來率軍和李世民會合。"
+    detail: "《通鑑》九月段記李氏出鄠縣募集，與李神通等聯軍，後率軍與世民會於渭北，號娘子軍。平陽為後來封號。"
+    sources: [資治通鑑·卷184, 新唐書·諸帝公主傳]
+    status: draft
+
+  - id: cn.617-xiao-xian-liang
+    type: founding
+    title: "蕭銑在巴陵建立梁"
+    start: "617-10"
+    place: cn.baling
+    importance: 2
+    sides:
+      - {polity: cn.xiao-xian, leaders: [蕭銑, 董景珍]}
+    kid: "巴陵的將領推蕭銑做首領。蕭銑沿用梁的旗幟，很快有多支地方隊伍加入。"
+    detail: "冬十月前後取巴陵，稱梁王。《舊唐書》記用鳴鳳，翌年稱帝並徙江陵。"
+    sources: [資治通鑑·卷184, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.617-li-yuan-takes-changan
+    type: siege
+    title: "李淵的軍隊攻進長安"
+    start: "617-11"
+    end: "617-11"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 李建成, 李世民]}
+      - {polity: cn.sui, leaders: [陰世師, 骨儀]}
+    winner: cn.tang
+    kid: "李淵的軍隊從不同方向逼近長安。城破後，李淵控制了隋朝的西京。"
+    detail: "十月甲辰命攻城，十一月丙辰雷永吉先登，克長安。兩條路線依關中諸軍將會前的方向。"
+    routes:
+      - {polity: cn.tang, kind: march, path: [cn.tongguan, cn.xin-feng, cn.daxing], start: "617-10", end: "617-11"}
+      - {polity: cn.tang, kind: march, path: [[108.22, 34.16], [108.63, 34.24], cn.daxing], start: "617-10", end: "617-11"}
+    sources: [資治通鑑·卷184, 舊唐書·卷1]
+    status: draft
+
+  - id: cn.617-yang-you-yining
+    type: succession
+    title: "李淵擁立楊侑，長安改元義寧"
+    start: "617-11"
+    place: cn.daxing
+    importance: 2
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 楊侑]}
+    kid: "李淵讓隋朝的代王楊侑在長安當皇帝，改用義寧年號。楊廣此時仍在江都。"
+    detail: "十一月壬戌迎代王即帝位，遙尊煬帝為太上皇。李淵掌軍政，郡格用其軍政府顏色。"
+    sources: [資治通鑑·卷184, 舊唐書·卷1, 隋書·恭帝紀]
+    status: draft
+
+  - id: cn.618-li-mi-gains-jinyong
+    type: battle
+    title: "李密擊退王世充，進據金墉城"
+    start: "618-01"
+    end: "618-01"
+    place: cn.jinyong
+    importance: 2
+    sides:
+      - {polity: cn.li-mi, leaders: [李密, 徐世勣]}
+      - {polity: cn.sui, leaders: [王世充, 王辯]}
+    winner: cn.li-mi
+    kid: "王世充渡洛水攻打瓦崗軍，最後敗退。李密進駐金墉城，離洛陽更近了。"
+    detail: "正月辛酉洛北之敗，李密進據金墉；乙丑東都再敗，偃師、河陽都尉及河內郡丞等降。"
+    routes:
+      - {polity: cn.sui, kind: march, path: [cn.dongdu, [112.72, 34.76], [113.04, 34.81]]}
+      - {polity: cn.li-mi, kind: march, path: [cn.luokou-granary, [112.72, 34.76], cn.jinyong]}
+    sources: [資治通鑑·卷185, 舊唐書·李密傳]
+    status: draft
+
+  - id: cn.618-jiangdu-coup
+    type: death
+    title: "江都兵變，隋煬帝遇害"
+    start: "618-03"
+    place: cn.guangling-city
+    importance: 1
+    sides:
+      - {polity: cn.yuwen-huaji, leaders: [宇文化及, 司馬德戡]}
+      - {polity: cn.sui, leaders: [楊廣]}
+    kid: "守在江都的隋軍有許多人想回關中。將領發動兵變，擁立宇文化及掌兵，隋煬帝在兵變中遇害。"
+    detail: "江都仍用大業十四年。三月乙卯夜兵變，翌日煬帝被弒。宇文化及推秦王楊浩為帝，自己掌軍政，後取彭城水路北上。江都仍有陳稜部。"
+    sources: [隋書·卷4, 隋書·宇文化及傳, 資治通鑑·卷185]
+    status: draft
+
+  - id: cn.618-shen-faxing-rises
+    type: politics
+    title: "沈法興起兵，控制長江下游數郡"
+    start: "~618-04"
+    place: cn.piling-sui
+    importance: 2
+    sides:
+      - {polity: cn.shen-faxing, leaders: [沈法興]}
+    kid: "得知江都兵變後，沈法興募集兵馬，逐步控制餘杭、毗陵和丹陽等地。"
+    detail: "《通鑑》在三月江都兵變後、四月標記前串敘沈氏起兵與得地。各郡易手月未詳，圖上分期估計。"
+    sources: [資治通鑑·卷185, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.618-xiao-xian-jiangling
+    type: founding
+    title: "蕭銑稱帝，把朝廷移到江陵"
+    start: "618-04"
+    place: cn.jiangling
+    importance: 2
+    sides:
+      - {polity: cn.xiao-xian, leaders: [蕭銑, 楊道生]}
+    kid: "蕭銑稱帝後，派兵占領江陵，把朝廷搬到長江中游。嶺南也有地方首領表示歸附。"
+    detail: "《通鑑》四月書即帝位、楊道生取南郡、徙江陵。嶺南歸附多留其地方守官，始安有李襲志守城。"
+    sources: [資治通鑑·卷185, 舊唐書·卷56]
+    status: draft
+
+  - id: cn.618-huangtai-court
+    type: succession
+    title: "洛陽擁立楊侗，改元皇泰"
+    start: "618-05"
+    place: cn.dongdu
+    importance: 2
+    sides:
+      - {polity: cn.wang-shichong, leaders: [楊侗, 王世充, 元文都, 段達]}
+    kid: "江都傳來楊廣遇害的消息。洛陽的官員推楊侗做皇帝，改用皇泰年號。長安的唐朝此時另用武德。"
+    detail: "五月戊辰，東都留守官奉越王即位，改皇泰。《通鑑》列於李淵即位之後，同為農曆五月。"
+    sources: [資治通鑑·卷185, 隋書·恭帝紀]
+    status: draft
+
+  - id: cn.618-tang-founded
+    type: founding
+    title: "李淵在長安稱帝，建立唐朝"
+    start: "618-05"
+    place: cn.daxing
+    importance: 1
+    sides:
+      - {polity: cn.tang, leaders: [李淵, 楊侑]}
+    kid: "楊侑把帝位交給李淵。李淵建立唐朝，把新年號叫作武德。此時各地仍有好幾支軍隊掌握自己的地盤。"
+    detail: "五月戊午隋恭帝楊侑禪位，甲子李淵在長安太極殿即帝位、改元武德。圖按農曆五月末可考實控收尾。"
+    sources: [資治通鑑·卷185, 舊唐書·卷1, 隋書·恭帝紀]
+    status: draft

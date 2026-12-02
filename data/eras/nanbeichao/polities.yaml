@@ -1,0 +1,589 @@
+# 國號更替與分裂用各自的色塊。領袖及都城在同一勢力內依時段接續。
+polities:
+  - id: cn.liu-yu-song
+    name: 劉宋
+    flag: 宋
+    color: "#187F6C"
+    kind: court
+    active: {from: "420-06", to: "479-04"}
+    leaders:
+      - {name: "劉裕", from: "420-06"}
+      - {name: "劉義符", from: "422-05"}
+      - {name: "劉義隆", from: "424-08"}
+      - {name: "劉劭", from: "453-02"}
+      - {name: "劉駿", from: "453-04"}
+      - {name: "劉子業", from: "464-閏05"}
+      - {name: "劉彧", from: "465-12"}
+      - {name: "劉昱", from: "472-04"}
+      - {name: "劉準", from: "477-07"}
+    capitals:
+      - {place: "cn.jiankang-palace", from: "420-06"}
+    kid: "劉裕建立的宋朝，朝廷在長江南岸的建康。"
+    sources: ["宋書·武帝紀", "宋書·文帝紀", "宋書·順帝紀"]
+    status: draft
+
+  - id: cn.tuoba
+    name: 北魏
+    flag: 魏
+    color: "#699747"
+    kind: court
+    active: {from: "420-06", to: "534-10"}
+    leaders:
+      - {name: "拓跋嗣", from: "420-06"}
+      - {name: "拓跋燾", from: "423-11"}
+      - {name: "拓跋余", from: "452-02"}
+      - {name: "拓跋濬", from: "452-10"}
+      - {name: "拓跋弘", from: "465-05"}
+      - {name: "拓跋宏", from: "471-08"}
+      - {name: "元恪", from: "499-04"}
+      - {name: "元詡", from: "515-01"}
+      - {name: "元子攸", from: "528-04"}
+      - {name: "元恭", from: "531-02"}
+      - {name: "元修", from: "532-04"}
+    capitals:
+      - {place: "cn.pingcheng-han", from: "420-06"}
+      - {place: "cn.luoyang", from: "494-10"}
+    kid: "拓跋家建立的魏，先在平城，後來把首都搬到洛陽。"
+    sources: ["魏書·太宗紀", "魏書·世祖紀", "魏書·高祖紀", "魏書·出帝紀"]
+    status: draft
+
+  - id: cn.helian-bobo
+    name: 夏
+    flag: 夏
+    color: "#C44F70"
+    kind: court
+    active: {from: "420-06", to: "431-06"}
+    leaders:
+      - {name: "赫連勃勃", from: "420-06"}
+      - {name: "赫連昌", from: "425-08"}
+      - {name: "赫連定", from: "428-02"}
+    capitals:
+      - {place: "cn.tongwan", from: "420-06"}
+      - {place: "cn.pingliang-xia", from: "427-06"}
+    kid: "赫連家以統萬城為大本營，也曾控制長安。"
+    sources: ["資治通鑑·卷120", "資治通鑑·卷121", "資治通鑑·卷122"]
+    status: draft
+
+  - id: cn.li-gao
+    name: 西涼
+    flag: 李
+    color: "#547F45"
+    kind: court
+    active: {from: "420-06", to: "421-03"}
+    leaders:
+      - {name: "李歆", from: "420-06"}
+      - {name: "李恂", from: "420-10"}
+    capitals:
+      - {place: "cn.jiuquan-pass", from: "420-06"}
+      - {place: "cn.dunhuang-city", from: "420-10"}
+    kid: "李氏以酒泉、敦煌為根據地。"
+    sources: ["資治通鑑·卷119"]
+    status: draft
+
+  - id: cn.ju-qu
+    name: 北涼
+    flag: 涼
+    color: "#D6AB37"
+    kind: court
+    active: {from: "420-06", to: "~460-11"}
+    leaders:
+      - {name: "沮渠蒙遜", from: "420-06"}
+      - {name: "沮渠牧犍", from: "433-04"}
+      - {name: "沮渠無諱", from: "439-09"}
+      - {name: "沮渠安周", from: "444-06"}
+    capitals:
+      - {place: "cn.guzang", from: "420-06", to: "439-09"}
+      - {place: "cn.jiuquan-pass", from: "440-03", to: "441-06"}
+      - {place: "cn.gaochang", from: "442-09"}
+    kid: "沮渠氏先守河西走廊，後來有一支西移到高昌。"
+    sources: ["資治通鑑·卷119", "資治通鑑·卷123", "資治通鑑·卷124", "資治通鑑·卷129"]
+    status: draft
+
+  - id: cn.qi-fu
+    name: 西秦
+    flag: 秦
+    color: "#1E7187"
+    kind: court
+    active: {from: "420-06", to: "431-01"}
+    leaders:
+      - {name: "乞伏熾磐", from: "420-06"}
+      - {name: "乞伏暮末", from: "428-05"}
+    capitals:
+      - {place: "cn.fuhan", from: "420-06"}
+      - {place: "cn.nanan-seat", from: "~430-10"}
+    kid: "乞伏家守著黃河上游和隴右的城鎮。"
+    sources: ["資治通鑑·卷119", "資治通鑑·卷121", "資治通鑑·卷122"]
+    status: draft
+
+  - id: cn.feng-ba
+    name: 北燕
+    flag: 燕
+    color: "#B38133"
+    kind: court
+    active: {from: "420-06", to: "436-05"}
+    leaders:
+      - {name: "馮跋", from: "420-06"}
+      - {name: "馮弘", from: "430-09"}
+    capitals:
+      - {place: "cn.longcheng-yan", from: "420-06"}
+    kid: "北燕把龍城作為都城，常和北魏交戰。"
+    sources: ["資治通鑑·卷121", "資治通鑑·卷123"]
+    status: draft
+
+  - id: cn.yang-maosou
+    name: 仇池氐
+    flag: 楊
+    color: "#B5A45D"
+    kind: local
+    active: {from: "420-06", to: "442-05"}
+    leaders:
+      - {name: "楊盛", from: "420-06"}
+      - {name: "楊玄", from: "425-06"}
+      - {name: "楊難當", from: "429-閏01"}
+    capitals:
+      - {place: "cn.qiuchi", from: "420-06"}
+    kid: "楊家以秦嶺西側的仇池山為據點，和宋、魏都有往來。"
+    sources: ["宋書·氐胡傳", "資治通鑑·卷123", "資治通鑑·卷124"]
+    status: draft
+
+  - id: cn.goguryeo
+    name: 高句麗
+    flag: 高
+    color: "#3E83A1"
+    kind: court
+    active: {from: "420-06"}
+    leaders:
+      - {name: "長壽王", from: "420-06"}
+      - {name: "文咨明王", from: "~491-06"}
+      - {name: "安藏王", from: "~519-06"}
+      - {name: "安原王", from: "~531-06"}
+      - {name: "陽原王", from: "~545-06"}
+      - {name: "平原王", from: "~559-06"}
+    capitals:
+      - {place: "cn.wandu", from: "420-06"}
+      - {place: "cn.pyongyang-bei", from: "~427-06"}
+    kid: "高句麗沿鴨綠江發展。長壽王後來遷都平壤。"
+    sources: ["魏書·高句麗傳", "三國史記·高句麗本紀"]
+    status: draft
+
+  - id: cn.lam-ap
+    name: 林邑
+    flag: 林
+    color: "#996438"
+    kind: court
+    active: {from: "420-06"}
+    leaders:
+      - {name: "范胡達", from: "420-06"}
+      - {name: "范陽邁", from: "~421-06"}
+      - {name: "范陽邁（子）", from: "~431-06"}
+    capitals:
+      - {place: "cn.xianglin", from: "420-06"}
+    kid: "林邑在今天越南中部，和北面的交州有往來也有爭戰。"
+    sources: ["宋書·林邑國傳", "梁書·林邑國傳"]
+    status: draft
+
+  - id: cn.rouran
+    name: 柔然
+    flag: 柔
+    color: "#A578BF"
+    kind: people
+    active: {from: "420-06", to: "~555-06"}
+    leaders:
+      - {name: "大檀", from: "420-06"}
+      - {name: "吳提", from: "~429-09"}
+      - {name: "吐賀真", from: "~444-09"}
+      - {name: "予成", from: "464-07"}
+      - {name: "豆崙", from: "~485-12"}
+      - {name: "那蓋", from: "~492-06"}
+      - {name: "伏圖", from: "~506-06"}
+      - {name: "醜奴", from: "~508-06"}
+      - {name: "阿那瓌", from: "520-08"}
+      - {name: "柔然餘部", from: "552-01"}
+    capitals:
+      - {place: "cn.rou-ran-court", from: "420-06"}
+    kid: "柔然的牧民在北方草原移動，和北魏有交戰，也有和親。"
+    sources: ["魏書·蠕蠕傳", "資治通鑑·卷121", "資治通鑑·卷164"]
+    status: draft
+
+  - id: cn.tuyuhun
+    name: 吐谷渾
+    flag: 吐
+    color: "#7A9A8C"
+    kind: court
+    active: {from: "420-06"}
+    leaders:
+      - {name: "阿柴", from: "420-06"}
+      - {name: "慕璝", from: "~426-06"}
+      - {name: "慕利延", from: "~436-12"}
+      - {name: "拾寅", from: "~452-06"}
+      - {name: "度易侯", from: "481-08"}
+      - {name: "伏連籌", from: "~490-06"}
+      - {name: "夸呂", from: "~535-06"}
+    capitals:
+      - {place: "cn.fuxicheng", from: "~540-06"}
+    kid: "吐谷渾在青海湖和黃河上游建立據點，連著幾條商路。"
+    sources: ["宋書·鮮卑吐谷渾傳", "魏書·吐谷渾傳", "周書·吐谷渾傳"]
+    status: draft
+
+  - id: cn.local
+    name: 各自為政的州郡
+    flag: 地
+    color: "#DCD2C2"
+    kind: local
+    active: {from: "420-06"}
+    kid: "部分城鎮暫由地方自行管理。"
+    sources: ["資治通鑑·卷122", "資治通鑑·卷124"]
+    status: draft
+
+  - id: cn.liu-zixun
+    name: 尋陽劉宋
+    flag: 勳
+    color: "#D4873D"
+    kind: court
+    active: {from: "466-01", to: "466-08"}
+    leaders:
+      - {name: "劉子勳", from: "466-01"}
+    capitals:
+      - {place: "cn.chaisang", from: "466-01"}
+    kid: "劉子勳在尋陽稱帝，和留在建康的劉彧爭皇位。"
+    sources: ["宋書·晉安王子勳傳", "資治通鑑·卷131"]
+    status: draft
+
+  - id: cn.nan-qi
+    name: 南齊
+    flag: 齊
+    color: "#CD7D42"
+    kind: court
+    active: {from: "479-04", to: "502-04"}
+    leaders:
+      - {name: "蕭道成", from: "479-04"}
+      - {name: "蕭賾", from: "482-03"}
+      - {name: "蕭昭業", from: "493-07"}
+      - {name: "蕭昭文", from: "494-07"}
+      - {name: "蕭鸞", from: "494-10"}
+      - {name: "蕭寶卷", from: "498-07"}
+      - {name: "蕭寶融", from: "501-03"}
+    capitals:
+      - {place: "cn.jiankang-palace", from: "479-04"}
+    kid: "蕭道成建立的齊，仍以建康為首都。"
+    sources: ["南齊書·高帝紀", "南齊書·和帝紀"]
+    status: draft
+
+  - id: cn.liang-south
+    name: 梁
+    flag: 梁
+    color: "#45B2C0"
+    kind: court
+    active: {from: "502-04", to: "557-10"}
+    leaders:
+      - {name: "蕭衍", from: "502-04"}
+      - {name: "蕭綱", from: "549-05"}
+      - {name: "蕭棟", from: "551-08"}
+      - {name: "蕭繹", from: "551-11"}
+      - {name: "蕭淵明", from: "555-05"}
+      - {name: "蕭方智", from: "555-09"}
+    capitals:
+      - {place: "cn.jiankang-palace", from: "502-04", to: "549-03"}
+      - {place: "cn.jiangling", from: "549-03", to: "554-11"}
+      - {place: "cn.jiankang-palace", from: "555-05"}
+    kid: "梁武帝蕭衍在建康建立梁。侯景起兵後，各地的梁軍分頭守城。"
+    sources: ["梁書·武帝紀", "梁書·元帝紀", "梁書·敬帝紀"]
+    status: draft
+
+  - id: cn.po-liu-han
+    name: 六鎮起事軍
+    flag: 鎮
+    color: "#BD4F56"
+    kind: warlord
+    active: {from: "523-04", to: "~525-09"}
+    leaders:
+      - {name: "破六韓拔陵", from: "523-04"}
+    capitals:
+      - {place: "cn.woye", from: "523-04"}
+    kid: "北方守邊的人因缺糧和待遇不公起兵，一度佔領多個軍鎮。"
+    sources: ["魏書·肅宗紀", "資治通鑑·卷149", "資治通鑑·卷150"]
+    status: draft
+
+  - id: cn.ge-rong
+    name: 葛榮軍
+    flag: 葛
+    color: "#C98744"
+    kind: warlord
+    active: {from: "526-08", to: "528-09"}
+    leaders:
+      - {name: "葛榮", from: "526-08"}
+    capitals:
+      - {place: "cn.zhongshan", from: "526-08"}
+    kid: "北鎮的動亂到了河北，葛榮聚起大軍。"
+    sources: ["魏書·孝莊紀", "資治通鑑·卷151", "資治通鑑·卷152"]
+    status: draft
+
+  - id: cn.wanqi-chounu
+    name: 萬俟醜奴軍
+    flag: 萬
+    color: "#BA6D92"
+    kind: warlord
+    active: {from: "528-07", to: "530-04"}
+    leaders:
+      - {name: "萬俟醜奴", from: "528-07"}
+    capitals:
+      - {place: "cn.pingliang-xia", from: "528-07"}
+    kid: "萬俟醜奴在關隴起兵，控制平涼一帶。"
+    sources: ["周書·賀拔岳傳", "資治通鑑·卷152", "資治通鑑·卷154"]
+    status: draft
+
+  - id: cn.yuan-hao
+    name: 元顥軍
+    flag: 顥
+    color: "#AF577A"
+    kind: warlord
+    active: {from: "529-04", to: "529-07"}
+    leaders:
+      - {name: "元顥", from: "529-04"}
+    capitals:
+      - {place: "cn.suiyang", from: "529-04"}
+      - {place: "cn.luoyang", from: "529-05"}
+    kid: "元顥在梁軍護送下打進洛陽，短暫取得皇位。"
+    sources: ["梁書·陳慶之傳", "資治通鑑·卷153"]
+    status: draft
+
+  - id: cn.dong-wei
+    name: 東魏
+    flag: 東
+    color: "#A66838"
+    kind: court
+    active: {from: "534-10", to: "550-05"}
+    leaders:
+      - {name: "元善見", from: "534-10"}
+    capitals:
+      - {place: "cn.ye-south", from: "534-10"}
+    kid: "高歡擁立元善見做皇帝，朝廷從洛陽移到鄴城。"
+    sources: ["魏書·孝靜紀", "北齊書·神武帝紀"]
+    status: draft
+
+  - id: cn.xi-wei
+    name: 西魏
+    flag: 西
+    color: "#64438D"
+    kind: court
+    active: {from: "534-07", to: "557-01"}
+    leaders:
+      - {name: "元修", from: "534-07"}
+      - {name: "元寶炬", from: "535-01"}
+      - {name: "元欽", from: "551-03"}
+      - {name: "元廓", from: "554-01"}
+    capitals:
+      - {place: "cn.changan-palace", from: "534-07"}
+    kid: "孝武帝到長安後，宇文泰擁立新皇帝。史書稱這支朝廷為西魏。"
+    sources: ["周書·文帝紀", "資治通鑑·卷156", "資治通鑑·卷157"]
+    status: draft
+
+  - id: cn.bei-qi
+    name: 北齊
+    flag: 齊
+    color: "#C19752"
+    kind: court
+    active: {from: "550-05", to: "577-01"}
+    leaders:
+      - {name: "高洋", from: "550-05"}
+      - {name: "高殷", from: "559-10"}
+      - {name: "高演", from: "560-08"}
+      - {name: "高湛", from: "561-11"}
+      - {name: "高緯", from: "565-04"}
+      - {name: "高恆", from: "577-01"}
+    capitals:
+      - {place: "cn.ye-south", from: "550-05"}
+    kid: "高洋接掌東魏地區，仍以鄴為國都。"
+    sources: ["北齊書·文宣帝紀", "北齊書·後主紀"]
+    status: draft
+
+  - id: cn.hou-jing
+    name: 侯景軍
+    flag: 侯
+    color: "#892146"
+    kind: warlord
+    active: {from: "548-08", to: "552-04"}
+    identities:
+      - {from: "551-11", name: "侯景的漢", flag: "漢"}
+    leaders:
+      - {name: "侯景", from: "548-08"}
+    capitals:
+      - {place: "cn.shouchun", from: "548-08"}
+      - {place: "cn.jiankang-palace", from: "549-03"}
+    kid: "侯景從壽陽起兵，攻下梁的都城，後來在建康稱帝。"
+    sources: ["梁書·侯景傳", "資治通鑑·卷161", "資治通鑑·卷164"]
+    status: draft
+
+  - id: cn.xiao-ji
+    name: 成都梁軍
+    flag: 紀
+    color: "#9760AA"
+    kind: court
+    active: {from: "552-04", to: "553-08"}
+    leaders:
+      - {name: "蕭紀", from: "552-04"}
+    capitals:
+      - {place: "cn.chengdu", from: "552-04"}
+    kid: "蕭紀在成都稱帝，和江陵的梁軍爭奪皇位。"
+    sources: ["梁書·武陵王紀傳", "資治通鑑·卷164", "資治通鑑·卷165"]
+    status: draft
+
+  - id: cn.tujue
+    name: 突厥
+    flag: 突
+    color: "#6F6A4E"
+    kind: people
+    active: {from: "552-01"}
+    leaders:
+      - {name: "土門", from: "552-01"}
+      - {name: "科羅", from: "~552-12"}
+      - {name: "木杆", from: "~553-06"}
+      - {name: "佗鉢", from: "~572-06"}
+    capitals:
+      - {place: "cn.tujue-court", from: "552-01"}
+    kid: "土門打敗柔然後成為可汗，突厥逐步控制草原上的交通和牧地。"
+    sources: ["周書·突厥傳", "資治通鑑·卷164"]
+    status: draft
+
+  - id: cn.hou-liang
+    name: 後梁
+    flag: 蕭
+    color: "#A784C1"
+    kind: court
+    active: {from: "555-01"}
+    leaders:
+      - {name: "蕭詧", from: "555-01"}
+      - {name: "蕭巋", from: "562-02"}
+    capitals:
+      - {place: "cn.jiangling", from: "555-01"}
+    kid: "蕭詧在江陵建立小朝廷，仰靠北方軍隊支援。"
+    sources: ["周書·蕭詧傳", "資治通鑑·卷165", "資治通鑑·卷168"]
+    status: draft
+
+  - id: cn.bei-zhou
+    name: 北周
+    flag: 周
+    color: "#3E67A7"
+    kind: court
+    active: {from: "557-01"}
+    leaders:
+      - {name: "宇文覺", from: "557-01"}
+      - {name: "宇文毓", from: "557-09"}
+      - {name: "宇文邕", from: "560-04"}
+      - {name: "宇文贇", from: "578-06"}
+      - {name: "宇文闡", from: "579-02"}
+    capitals:
+      - {place: "cn.changan-palace", from: "557-01"}
+    kid: "宇文家承接西魏，在長安建立周。周武帝後來打下北齊。"
+    sources: ["周書·孝閔帝紀", "周書·武帝紀", "周書·靜帝紀"]
+    status: draft
+
+  - id: cn.chen-south
+    name: 陳
+    flag: 陳
+    color: "#C04E76"
+    kind: court
+    active: {from: "557-10"}
+    leaders:
+      - {name: "陳霸先", from: "557-10"}
+      - {name: "陳蒨", from: "559-06"}
+      - {name: "陳伯宗", from: "566-04"}
+      - {name: "陳頊", from: "569-01"}
+    capitals:
+      - {place: "cn.jiankang-palace", from: "557-10"}
+    kid: "陳霸先在建康建立陳，長江成為重要的防線。"
+    sources: ["陳書·高祖紀", "陳書·文帝紀", "陳書·宣帝紀"]
+    status: draft
+
+  - id: cn.xiao-zhuang
+    name: 蕭莊梁軍
+    flag: 梁
+    color: "#81AF63"
+    kind: court
+    active: {from: "557-10", to: "560-02"}
+    leaders:
+      - {name: "王琳", from: "557-10"}
+      - {name: "蕭莊", from: "558-03"}
+    capitals:
+      - {place: "cn.wuchang-wu", from: "557-10"}
+    kid: "王琳不服建康的陳朝，另擁立蕭莊做梁帝。"
+    sources: ["陳書·王琳傳", "資治通鑑·卷167", "資治通鑑·卷168"]
+    status: draft
+
+  - id: cn.cuan
+    name: 爨氏
+    flag: 爨
+    color: "#765845"
+    kind: local
+    active: {from: "~550-06"}
+    leaders:
+      - {name: "爨氏", from: "~550-06"}
+    capitals:
+      - {place: "cn.wei-cuan", from: "~550-06"}
+    kid: "南中的爨氏長期掌管地方，和北方、南方朝廷都有往來。"
+    sources: ["周書·辛昂傳", "隋書·梁睿傳", "隋書·地理志"]
+    status: draft
+
+  - id: cn.ly-bi
+    name: 李賁軍
+    flag: 李
+    color: "#5E8F4D"
+    kind: local
+    active: {from: "541-12"}
+    identities:
+      - {from: "544-01", name: "萬春", flag: "萬"}
+    leaders:
+      - {name: "李賁", from: "541-12"}
+      - {name: "趙光復", from: "~548-06"}
+      - {name: "李佛子", from: "~571-06"}
+    capitals:
+      - {place: "cn.longbian", from: "541-12"}
+      - {place: "cn.jiaoning", from: "545-06", to: "546-01"}
+      - {place: "cn.longbian", from: "~571-06"}
+    kid: "李賁在交州起兵。後來由趙光復和李佛子先後接掌。"
+    sources: ["陳書·高祖紀上", "資治通鑑·卷158", "資治通鑑·卷159", "大越史記全書·外紀卷四", "隋書·劉方傳"]
+    status: draft
+
+  - id: cn.gaochang-kingdom
+    name: 高昌
+    flag: 昌
+    color: "#BB8A50"
+    kind: court
+    active: {from: "~460-11"}
+    leaders:
+      - {name: "闞伯周", from: "~460-11"}
+      - {name: "馬儒", from: "~491-06"}
+      - {name: "麴嘉", from: "~501-06"}
+    capitals:
+      - {place: "cn.gaochang", from: "~460-11"}
+    kid: "高昌在吐魯番盆地，絲路商人會在綠洲休息補給。"
+    sources: ["魏書·高昌傳", "資治通鑑·卷129", "資治通鑑·卷140"]
+    status: draft
+
+  - id: cn.yuchi-jiong
+    name: 尉遲迥軍
+    flag: 尉
+    color: "#678548"
+    kind: warlord
+    active: {from: "580-06", to: "580-08"}
+    leaders:
+      - {name: "尉遲迥", from: "580-06"}
+    capitals:
+      - {place: "cn.ye-south", from: "580-06"}
+    kid: "尉遲迥在鄴起兵反對楊堅，河北、山東有一些守軍加入。"
+    sources: ["周書·尉遲迥傳", "資治通鑑·卷174"]
+    status: draft
+
+  - id: cn.gao-baoning
+    name: 營州高氏
+    flag: 高
+    color: "#AB7D4D"
+    kind: local
+    active: {from: "577-01"}
+    leaders:
+      - {name: "高寶寧", from: "577-01"}
+    capitals:
+      - {place: "cn.longcheng-yan", from: "577-01"}
+    kid: "北齊結束後，高寶寧仍控制龍城一帶，一度支持北齊宗室高紹義。"
+    sources: ["資治通鑑·卷173", "資治通鑑·卷176"]
+    status: draft

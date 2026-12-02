@@ -1,0 +1,356 @@
+events:
+  - id: cn.556-chen-repels-qi
+    type: battle
+    title: "陳霸先擊退北齊援兵"
+    start: "556-06"
+    place: cn.taicheng
+    importance: 2
+    sides:
+      - {polity: "cn.liang-south", leaders: ["陳霸先", "侯安都"]}
+      - {polity: "cn.bei-qi", leaders: ["蕭軌", "王敬寶"]}
+    winner: cn.liang-south
+    routes:
+      - {polity: "cn.bei-qi", kind: "march", path: ["cn.guabu", [118.86, 32.16], [118.84, 32.09]]}
+      - {polity: "cn.liang-south", kind: "march", path: ["cn.shitou", "cn.jiankang-palace", [118.84, 32.09]]}
+    kid: "北齊軍越過長江，逼近建康。陳霸先等雨勢稍歇後出兵，打退北齊，建康保在梁軍手中。"
+    detail: "太平改元以前，六月戰於鍾山、玄武湖一帶。北齊仍控制若干江北據點。"
+    sources: ["資治通鑑·卷166", "陳書·高祖紀下"]
+    status: draft
+
+  - id: cn.557-northern-zhou-established
+    type: founding
+    title: "宇文覺建立北周"
+    start: "557-01"
+    place: cn.changan-palace
+    importance: 1
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文覺", "宇文護"]}
+      - {polity: "cn.xi-wei", leaders: ["元廓"]}
+    kid: "宇文家接過西魏的皇位。宇文覺在長安稱天王，改國號為周。史書把這個周稱為北周。"
+    detail: "556 十二月魏恭帝禪位，557 正月辛丑宇文覺即天王位。版圖在正月隨即位轉色。"
+    sources: ["資治通鑑·卷167", "周書·孝閔帝紀"]
+    status: draft
+
+  - id: cn.557-chen-established
+    type: founding
+    title: "陳霸先建立南朝陳"
+    start: "557-10"
+    place: cn.jiankang-palace
+    importance: 1
+    sides:
+      - {polity: "cn.chen-south", leaders: ["陳霸先"]}
+      - {polity: "cn.liang-south", leaders: ["蕭方智"]}
+    kid: "陳霸先在建康即位，改國號為陳。長江上游還有梁的軍隊，並沒有都聽從建康。"
+    detail: "十月辛未蕭方智禪位，乙亥陳霸先即位。江陵後梁及王琳等人的實控區各自處理。"
+    sources: ["資治通鑑·卷167", "陳書·高祖紀下", "梁書·敬帝紀"]
+    status: draft
+
+  - id: cn.558-wang-lin-restores-liang
+    type: founding
+    title: "王琳擁立蕭莊"
+    start: "558-03"
+    place: cn.wuchang-wu
+    importance: 2
+    sides:
+      - {polity: "cn.xiao-zhuang", leaders: ["王琳", "蕭莊"]}
+      - {polity: "cn.chen-south", leaders: ["陳霸先"]}
+    kid: "王琳沒有接受陳朝。他在長江中游擁立梁朝的蕭莊，得到北齊支援，和建康對峙。"
+    detail: "三月北齊送蕭莊還江南，王琳奉即位，改元天啟。卡片取鄂州武昌一帶的軍事據點。"
+    sources: ["資治通鑑·卷167", "陳書·王琳傳"]
+    status: draft
+
+  - id: cn.560-wang-lin-defeated
+    type: battle
+    title: "王琳在長江上敗退"
+    start: "560-02"
+    place: cn.wuhu
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["侯瑱", "侯安都"], team: 1}
+      - {polity: "cn.xiao-zhuang", leaders: ["王琳", "蕭莊"], team: 2}
+      - {polity: "cn.bei-qi", leaders: ["劉轍"], team: 2}
+    winner: cn.chen-south
+    routes:
+      - {polity: "cn.xiao-zhuang", kind: "naval", path: ["cn.wuchang-wu", [115.35, 29.88], "cn.chaisang", "cn.leichi", "cn.wuhu"]}
+      - {polity: "cn.chen-south", kind: "naval", path: ["cn.jiankang-palace", "cn.niuzhu", "cn.wuhu"]}
+    kid: "王琳順長江東下。陳軍在蕪湖附近打敗他的船隊，王琳帶著蕭莊北上投靠北齊。"
+    detail: "二月蕪湖、梁山江面交戰，王琳和蕭莊奔齊。下游至郢州多城歸陳，洞庭湖西、北岸另有北周軍。"
+    sources: ["資治通鑑·卷168", "陳書·王琳傳"]
+    status: draft
+
+  - id: cn.560-xiangzhou-recovered
+    type: battle
+    title: "陳軍保住湘州"
+    start: "560-08"
+    end: "561-02"
+    place: cn.baling
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["侯瑱", "吳明徹"]}
+      - {polity: "cn.bei-zhou", leaders: ["賀若敦", "獨孤盛"]}
+    winner: cn.chen-south
+    routes:
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.jiangling", "cn.gongan", [111.7, 29.63], [111.7, 29.02]]}
+      - {polity: "cn.chen-south", kind: "naval", path: ["cn.xiakou", "cn.lukou", "cn.baling"]}
+    kid: "長江中游戰事過後，北周進到武陵。陳將侯瑱帶兵對峙，北周軍食物不夠，最後同意退兵。"
+    detail: "八月賀若敦入武陵，九月侯瑱等軍守巴丘，翌年二月北周軍渡江而退。"
+    sources: ["資治通鑑·卷168", "陳書·侯瑱傳", "周書·賀若敦傳"]
+    status: draft
+
+  - id: cn.563-zhou-tujue-jinyang
+    type: battle
+    title: "北周和突厥聯手進攻晉陽"
+    start: "563-09"
+    end: "564-01"
+    place: cn.jinyang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.bei-qi", leaders: ["段韶", "高湛"], team: 1}
+      - {polity: "cn.bei-zhou", leaders: ["楊忠"], team: 2}
+      - {polity: "cn.tujue", leaders: ["木杆可汗"], team: 2}
+    winner: cn.bei-qi
+    routes:
+      - {polity: "cn.tujue", kind: "march", path: ["cn.wuchuan-zhen", "cn.pingcheng-han", [112.87, 39.05], "cn.jinyang"]}
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.pingyang-zhou", "cn.queshu-gu", "cn.jinyang"]}
+    kid: "北周軍和突厥騎兵從北邊的山口南下。大雪中，北齊趕來守城，兩支軍隊沒能打下晉陽。"
+    detail: "九月發兵，十二月會於恒州後南下，翌年正月敗退。越山取雁門及滹沱河谷走廊。"
+    sources: ["資治通鑑·卷169", "周書·楊忠傳", "北齊書·武成帝紀"]
+    status: draft
+
+  - id: cn.564-lanling-rescues-luoyang
+    type: battle
+    title: "蘭陵王趕到金墉城"
+    start: "564-11"
+    end: "564-12"
+    place: cn.jinyong
+    importance: 2
+    sides:
+      - {polity: "cn.bei-qi", leaders: ["段韶", "高長恭", "斛律光"]}
+      - {polity: "cn.bei-zhou", leaders: ["尉遲迥", "宇文護"]}
+    winner: cn.bei-qi
+    routes:
+      - {polity: "cn.bei-qi", kind: "march", path: ["cn.ye", "cn.dangyin", "cn.jixian-wei", "cn.heqiao-nanbei", "cn.jinyong"]}
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.changan", "cn.tongguan", "cn.hangu", "cn.mangshan-nanbei", "cn.jinyong"]}
+    kid: "北周軍圍住洛陽附近的城。北齊的蘭陵王高長恭帶騎兵衝到城下，讓城上的守軍認出他，合力解圍。"
+    detail: "十一月尉遲迥軍至洛陽，十二月段韶、長恭等解圍。《通鑑》載「免冑示之面」。"
+    sources: ["資治通鑑·卷169", "北齊書·蘭陵武王長恭傳", "北齊書·段韶傳"]
+    status: draft
+
+  - id: cn.566-chen-wen-dies
+    type: succession
+    title: "陳文帝去世，太子繼位"
+    start: "566-04"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["陳蒨", "陳伯宗"]}
+    kid: "陳蒨去世，太子陳伯宗繼位。年輕的皇帝由幾位大臣協助，他的叔叔陳頊漸漸掌握朝政。"
+    detail: "四月文帝崩，太子當月即位。翌年正月改光大。"
+    sources: ["資治通鑑·卷169", "陳書·文帝紀", "陳書·廢帝紀"]
+    status: draft
+
+  - id: cn.567-huajiao-revolt
+    type: battle
+    title: "沌口之戰，陳軍守住長江中游"
+    start: "567-09"
+    place: cn.dunkou
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["吳明徹", "淳于量"], team: 1}
+      - {polity: "cn.bei-zhou", leaders: ["宇文直"], team: 2}
+      - {polity: "cn.hou-liang", leaders: ["蕭巋"], team: 2}
+    winner: cn.chen-south
+    routes:
+      - {polity: "cn.chen-south", kind: "naval", path: ["cn.xiakou", "cn.dunkou"]}
+      - {polity: "cn.hou-liang", kind: "naval", path: ["cn.jiangling", "cn.gongan", "cn.baling", "cn.lukou", "cn.dunkou"]}
+    kid: "華皎借北周和後梁的兵，沿洞庭湖出口東下，在沌口與陳軍交戰。陳軍打散船隊，華皎逃到江陵。"
+    detail: "春夏雙方集結，九月在沌口交戰，華皎經巴陵奔江陵。"
+    sources: ["資治通鑑·卷170", "陳書·華皎傳", "陳書·吳明徹傳"]
+    status: draft
+
+  - id: cn.568-zhou-tujue-marriage
+    type: alliance
+    title: "突厥公主遠嫁北周"
+    start: "568-03"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文邕"]}
+      - {polity: "cn.tujue", leaders: ["木杆可汗", "阿史那皇后"]}
+    kid: "突厥和北周結成親家。公主從草原來到長安，北周皇帝派官員迎接她。"
+    detail: "二月木杆可汗送女，三月阿史那氏到長安並立為皇后。"
+    sources: ["資治通鑑·卷170", "周書·皇后列傳"]
+    status: draft
+
+  - id: cn.569-chen-xuan-succeeds
+    type: succession
+    title: "陳頊登位，改元太建"
+    start: "569-01"
+    place: cn.jiankang-palace
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["陳頊", "陳伯宗"]}
+    kid: "陳伯宗被廢後，叔父陳頊接過皇位。他就是陳宣帝，使用「太建」年號。"
+    detail: "568 十一月廢陳伯宗，569 正月陳頊即位。"
+    sources: ["資治通鑑·卷170", "陳書·宣帝紀"]
+    status: draft
+
+  - id: cn.571-ly-phat-tu
+    type: politics
+    title: "李佛子在交州建立新局面"
+    start: "~571-06"
+    place: cn.longbian
+    importance: 2
+    sides:
+      - {polity: "cn.ly-bi", leaders: ["李佛子", "趙光復"]}
+    kid: "李佛子打敗趙光復，接掌他的地方。交州幾座城由當地勢力治理，直到後來隋朝派兵南下。"
+    detail: "《大越史記全書》外紀繫辛卯年，未紀月。紅河流域各城控制取近似，《隋書》可證後來李氏據越王故城並控制龍編。"
+    sources: ["大越史記全書·外紀卷四", "隋書·劉方傳"]
+    status: draft
+
+  - id: cn.572-zhou-wu-assumes-power
+    type: politics
+    title: "周武帝自己主持朝政"
+    start: "572-03"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文邕", "宇文護"]}
+    kid: "宇文護多年握有北周大權。宇文邕除掉他後，開始親自處理國事。"
+    detail: "三月誅宇文護，改元建德。自此宇文邕掌政。"
+    sources: ["資治通鑑·卷171", "周書·武帝紀上"]
+    status: draft
+
+  - id: cn.573-chen-takes-huainan
+    type: battle
+    title: "陳軍北伐，取得淮南"
+    start: "573-04"
+    end: "573-10"
+    place: cn.shouchun
+    importance: 1
+    sides:
+      - {polity: "cn.chen-south", leaders: ["吳明徹", "黃法氍"]}
+      - {polity: "cn.bei-qi", leaders: ["王琳", "皮景和"]}
+    winner: cn.chen-south
+    routes:
+      - {polity: "cn.chen-south", kind: "march", path: ["cn.liyang", "cn.hefei", [116.88, 32.27], "cn.shouchun"]}
+      - {polity: "cn.chen-south", kind: "naval", path: ["cn.jingkou", "cn.guangling-city", [118.89, 33.1], "cn.xuyi-cheng"]}
+    kid: "陳軍從長江北岸出兵，打下淮河以南好多城。吳明徹最後取下壽陽，陳的地盤往北擴大。"
+    detail: "四月命諸軍北伐，五月取歷陽、合肥，八月得盱眙，十月克壽陽。"
+    sources: ["資治通鑑·卷171", "陳書·宣帝紀", "陳書·吳明徹傳"]
+    status: draft
+
+  - id: cn.574-zhou-restricts-religions
+    type: politics
+    title: "周武帝下令停辦佛寺和道觀"
+    start: "574-05"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文邕"]}
+    kid: "北周朝廷下令關閉許多寺院和道觀，僧人和道士回到一般家庭生活。這也改變了寺院能管理的土地和人。"
+    detail: "五月丙子禁佛、道二教，令僧、道還俗。《周書》並載罷不在祀典的祭祀。"
+    sources: ["資治通鑑·卷171", "周書·武帝紀上"]
+    status: draft
+
+  - id: cn.576-zhou-conquers-qi
+    type: battle
+    title: "北周攻下晉陽和鄴，北齊結束"
+    start: "576-10"
+    end: "577-01"
+    place: cn.ye-south
+    importance: 1
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文邕", "宇文憲"]}
+      - {polity: "cn.bei-qi", leaders: ["高緯", "高延宗"]}
+    winner: cn.bei-zhou
+    routes:
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.changan", "cn.pubanjin", "cn.pingyang-zhou", "cn.queshu-gu", "cn.jinyang"]}
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.jinyang", [113.03, 37.25], "cn.huguan", "cn.fukou", "cn.ye-south"]}
+      - {polity: "cn.bei-qi", kind: "retreat", path: ["cn.jinyang", "cn.huguan", "cn.fukou", "cn.ye-south"]}
+    kid: "周武帝先從汾河谷攻入晉陽，再帶兵翻過太行山向東。北齊的都城鄴失守，北方大部分地區又歸於一個朝廷。"
+    detail: "576 十月發兵，十二月克晉陽。577 正月攻鄴、擒高緯。營州高寶寧仍拒周。"
+    sources: ["資治通鑑·卷172", "資治通鑑·卷173", "周書·武帝紀下", "北齊書·後主紀"]
+    status: draft
+
+  - id: cn.577-chen-loses-at-luliang
+    type: siege
+    title: "陳軍圍彭城，退路卻被切斷"
+    start: "577-10"
+    end: "578-02"
+    place: cn.luliang-si
+    importance: 2
+    sides:
+      - {polity: "cn.chen-south", leaders: ["吳明徹", "蕭摩訶"]}
+      - {polity: "cn.bei-zhou", leaders: ["王軌", "梁士彥"]}
+    winner: cn.bei-zhou
+    routes:
+      - {polity: "cn.chen-south", kind: "naval", path: ["cn.huaiyin", [118.28, 33.96], "cn.xiapi", "cn.luliang-si", "cn.pengcheng"]}
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.ye", "cn.suiyang", "cn.pengcheng", "cn.luliang-si"]}
+    kid: "吳明徹帶陳軍圍攻彭城。北周堵住船隊退路，陳軍撤出時大敗，吳明徹也被俘。"
+    detail: "577 十月陳據呂梁，578 二月撤軍受挫，北周王軌阻斷清水河道。"
+    sources: ["資治通鑑·卷173", "陳書·吳明徹傳", "周書·王軌傳"]
+    status: draft
+
+  - id: cn.579-zhou-takes-huainan
+    type: battle
+    title: "北周拿下淮南，陳退守長江"
+    start: "579-09"
+    end: "579-12"
+    place: cn.shouchun
+    importance: 1
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["韋孝寬", "梁士彥"]}
+      - {polity: "cn.chen-south", leaders: ["淳于量", "任忠"]}
+    winner: cn.bei-zhou
+    routes:
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.xuanhu", "cn.yingkou", "cn.shouchun"]}
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.pengcheng", "cn.xiapi", "cn.huaiyin", "cn.guangling-city"]}
+    kid: "北周兵分幾路南下，攻下壽陽、廣陵等城。陳軍向南撤走，長江成了雙方的新前線。"
+    detail: "九月命韋孝寬等出兵，十一月取壽陽、廣陵，十二月陳江北諸郡部分軍民退回江南。"
+    sources: ["資治通鑑·卷173", "周書·韋孝寬傳", "陳書·宣帝紀"]
+    status: draft
+
+  - id: cn.580-yang-jian-regent
+    type: politics
+    title: "楊堅掌握北周朝政"
+    start: "580-05"
+    place: cn.changan-palace
+    importance: 2
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["楊堅", "宇文贇", "宇文闡"]}
+    kid: "周宣帝去世，皇帝宇文闡年紀還小。楊堅當上大丞相，負責朝廷的大事。"
+    detail: "五月宣帝病重，劉昉、鄭譯等引楊堅輔政，宣帝崩後楊堅為左大丞相。"
+    sources: ["資治通鑑·卷174", "周書·宣帝紀", "隋書·高祖紀上"]
+    status: draft
+
+  - id: cn.580-yuchi-jiong-defeated
+    type: battle
+    title: "尉遲迥起兵，楊堅掌握北方"
+    start: "580-06"
+    end: "580-08"
+    place: cn.ye-south
+    importance: 2
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["韋孝寬", "高熲"]}
+      - {polity: "cn.yuchi-jiong", leaders: ["尉遲迥"]}
+    winner: cn.bei-zhou
+    routes:
+      - {polity: "cn.bei-zhou", kind: "march", path: ["cn.luoyang", "cn.heqiao-nanbei", "cn.wangye-wei", "cn.jixian-wei", "cn.ye-south"]}
+    kid: "尉遲迥在鄴起兵反對楊堅。韋孝寬率北周軍東進，八月打下鄴，楊堅的地位更穩固。"
+    detail: "六月尉遲迥起兵，七月相持於沁水，八月敗亡。"
+    sources: ["資治通鑑·卷174", "周書·尉遲迥傳", "隋書·高祖紀上"]
+    status: draft
+
+  - id: cn.581-yang-jian-founds-sui
+    type: founding
+    title: "周靜帝禪位，楊堅建立隋"
+    start: "581-02"
+    place: cn.changan-palace
+    importance: 1
+    sides:
+      - {polity: "cn.bei-zhou", leaders: ["宇文闡", "楊堅"]}
+    kid: "周靜帝把皇位交給楊堅，楊堅改國號為隋。長江南邊仍是陳，江陵還有後梁。"
+    detail: "陳太建十三年、北周大定元年二月甲子，靜帝遜位，楊堅即位改元開皇。本段圖格止於交接，沿北周色供接縫。"
+    sources: ["資治通鑑·卷175", "周書·靜帝紀", "隋書·高祖紀上"]
+    status: draft
