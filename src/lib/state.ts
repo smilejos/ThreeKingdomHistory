@@ -66,14 +66,14 @@ export function eventWindow(e: EventC, linger = 1.5) {
 export const FAST_MAX = 12;
 
 /** 空檔快轉時，大約幾秒抵達下一個錨點（事件或版圖變化）；越大，減速越早開始 */
-export const ARRIVE_SECONDS = 1.5;
+export const ARRIVE_SECONDS = 1;
 
 /**
  * 播放速度倍率（乘上「速度」按鈕；中＝每秒 1 個月）：
  * 1. 重大事件開始（與長期事件結局）的那個月：0.12（約停 9 秒）；一般事件：0.35（約停 2.3 秒）
  * 2. 事件卡還在畫面上：1（正常速度）
  * 3. 其餘空檔：速度 = 離下一個錨點的月數 ÷ ARRIVE_SECONDS，介於 1 與 FAST_MAX 之間。
- *    也就是不管空檔多長，都在大約 1.5 秒內平順減速抵達下一個錨點。
+ *    也就是不管空檔多長，都在大約 ARRIVE_SECONDS 秒內平順減速抵達下一個錨點。
  *    錨點：下一個事件；只有勢力更迭（withTerritory）時，版圖變化也算錨點。
  */
 export function pace(data: Data, t: number, withTerritory = true) {
