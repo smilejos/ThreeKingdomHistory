@@ -23,15 +23,18 @@ events:
     sources: [後漢書·孝靈帝紀, 後漢書·黨錮列傳, 資治通鑑·卷56]
 
   - id: cn.175-stone-classics
-    type: story
+    type: work
+    topics: [thought-arts]
+    people: [蔡邕, 堂谿典, 楊賜, 太學刻石工匠]
+    evidence: [record, inscription]
     title: 蔡邕把經典刻上石碑
-    start: "~175-06"
+    start: "175-03"
     place: cn.luoyang
     importance: 1
     sides: [{polity: cn.han, leaders: [蔡邕]}]
     kid: 古書一抄再抄，容易抄出不同的字。蔡邕和同伴校對經典，把定下來的文字刻上石碑，放在太學門外讓大家查對。
-    detail: 熹平四年蔡邕等奏請正定經文，朝廷允准後刻碑，今稱熹平石經。確月未詳，事件以開始校定的年份為準。
-    sources: [後漢書·蔡邕列傳]
+    detail: "熹平四年，蔡邕與堂谿典等奏請正定經文。《靈帝紀》明記三月詔正五經文字、刻石立於太學門外；此處標詔令，並非整批石經的完工月。傳世殘石仍可辨刻字。"
+    sources: [後漢書·卷8·孝靈帝紀, 後漢書·卷60下·蔡邕列傳, 熹平石經殘石]
 
   - id: cn.177-xianbei-campaign
     type: battle
@@ -57,6 +60,9 @@ events:
 
   - id: cn.184-yellow-turbans
     type: politics
+    topics: [power, thought-arts]
+    people: [張角, 張寶, 張梁, 太平道信眾]
+    evidence: [record]
     title: 張角發動黃巾起義
     start: "184-02"
     place: cn.guangzong-han

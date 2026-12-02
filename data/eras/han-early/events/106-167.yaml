@@ -47,6 +47,9 @@ events:
 
   - id: cn.123-ban-yong
     type: alliance
+    topics: [power, tech]
+    people: [班勇, 柳中屯駐吏士]
+    evidence: [record]
     title: 班勇重新聯絡西域各國
     start: "~123-05"
     end: "124-01"
@@ -69,7 +72,10 @@ events:
     sources: [後漢書·孝順孝沖孝質帝紀, 後漢書·虞詡列傳]
 
   - id: cn.132-zhang-heng-seismoscope
-    type: story
+    type: science
+    topics: [tech]
+    people: [張衡, 雒陽造儀工匠]
+    evidence: [record]
     title: 張衡做出候風地動儀
     start: "132-07"
     place: cn.luoyang
@@ -105,6 +111,9 @@ events:
 
   - id: cn.155-cao-cao-born
     type: story
+    topics: [power]
+    people: [曹操, 曹嵩]
+    evidence: [record]
     title: 曹操在譙出生
     start: "~155-06"
     place: cn.qiao
@@ -127,12 +136,15 @@ events:
 
   - id: cn.161-liu-bei-born
     type: story
+    topics: [power]
+    people: [劉備]
+    evidence: [record]
     title: 劉備在涿出生
     start: "~161-06"
     place: cn.zhuo
     importance: 2
     sides: [{polity: cn.han, leaders: [劉備]}]
-    kid: 劉備出生在涿郡涿縣。爸爸很早就過世，他和媽媽靠賣草鞋、編草蓆過日子。家旁邊有棵大桑樹，遠看像車頂的華蓋，他說長大要坐這種華蓋車！
+    kid: "劉備是涿郡涿縣人。史書說，他很早失去父親，小時候和媽媽靠賣草鞋、編草蓆過日子。"
     detail: 《先主傳》記先主少孤，與母販履織席為業；舍東南角籬上桑樹高五丈餘，童童如小車蓋，先主少時在樹下戲言「吾必當乘此羽葆蓋車」（羽葆蓋車為天子所乘），叔父劉子敬斥之。出生年由章武三年四月卒、年六十三推算為延熹四年，月份未詳。「桃園三結義」出自演義，正史只記他與關羽、張飛「寢則同床，恩若兄弟」。
     sources: [三國志·先主傳, 三國志·關羽傳]
 
