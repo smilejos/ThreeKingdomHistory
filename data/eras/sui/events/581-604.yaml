@@ -14,10 +14,13 @@ events:
 
   - id: cn.581-kaihuang-law
     type: politics
+    topics: [power, thought-arts]
     title: "隋頒行開皇新律"
     start: "581-10"
     place: cn.changan
     importance: 2
+    people: [楊堅, 高熲, 裴政]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 高熲, 裴政]}
     kid: "楊堅請官員改寫法律，把一些太重的刑罰拿掉，讓官員有一套共同的規則可用。"
@@ -58,24 +61,30 @@ events:
 
   - id: cn.582-daxing-building
     type: politics
+    topics: [power, tech]
     title: "宇文愷規劃大興新城"
     start: "582-06"
-    place: cn.changan
+    place: cn.daxing
     importance: 2
+    people: [楊堅, 高熲, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
     kid: "用了很久的長安城損壞不少。楊堅下令另建新城，宇文愷參與規劃新的街道、城門和宮殿。"
-    detail: "六月丙申詔營新都，十二月命名大興，次年三月遷入。事件地點採當時仍用的舊都。"
-    sources: [隋書·卷1, 資治通鑑·卷175]
+    detail: "六月丙申詔營新都，高熲總領，宇文愷主營建規劃。十二月命名大興，次年三月遷入。地圖標龍首原的新城工地。"
+    sources: [隋書·卷1, 隋書·卷68·宇文愷傳, 資治通鑑·卷175]
     status: draft
 
   - id: cn.583-move-to-daxing
     type: migration
+    topics: [power, tech]
     title: "隋文帝搬進大興城"
     start: "583-03"
     end: "583-03"
     place: cn.daxing
     importance: 1
+    people: [楊堅, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
     kid: "楊堅把朝廷搬進大興城。新城在漢代長安的東南方，後來唐朝也以這座城為首都。"
@@ -133,17 +142,20 @@ events:
 
   - id: cn.584-guangtong-canal
     type: politics
+    topics: [power, tech]
     title: "廣通渠把糧船引進關中"
     start: "584-06"
     place: cn.daxing
     importance: 2
+    people: [楊堅, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 宇文愷]}
     kid: "渭水泥沙多，載糧的船不容易走。宇文愷帶人開了一條渠，讓糧食從潼關一帶更順利地送到大興。"
     detail: "六月壬子開渠，自大興城東至潼關，連接渭河與黃河的漕路。"
     routes:
       - {polity: cn.sui, kind: naval, path: [cn.tongguan, [109.72, 34.50], cn.xin-feng, cn.daxing]}
-    sources: [隋書·卷1, 資治通鑑·卷176]
+    sources: [隋書·卷1, 隋書·卷68·宇文愷傳, 資治通鑑·卷176]
     status: draft
 
   - id: cn.585-community-granaries
@@ -175,23 +187,29 @@ events:
 
   - id: cn.587-annual-recommendations
     type: politics
+    topics: [power, thought-arts]
     title: "各州每年舉薦人才"
     start: "587-01"
     place: cn.daxing
     importance: 2
+    people: [楊堅]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅]}
     kid: "楊堅請每個州每年舉薦三個人，讓朝廷有機會認識各地的人才。"
-    detail: "正月乙未詔諸州每歲貢三人，屬地方薦舉。進士科制度另見大業年間事件。"
+    detail: "正月乙未詔諸州每歲貢三人。這是地方定期薦舉的記錄，詔文沒有交代是否據考試成績錄取。可與大業三年十科舉人的記載對讀。"
     sources: [隋書·卷1, 通典·選舉]
     status: draft
 
   - id: cn.587-shanyang-ditch
     type: politics
+    topics: [power, tech]
     title: "隋疏通山陽瀆"
     start: "587-04"
     place: cn.shanyang-canal
     importance: 3
+    people: [楊堅, 江淮治渠役夫]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅]}
     kid: "隋在長江和淮水之間疏通水道，讓江淮的船更容易往來。"
@@ -319,15 +337,19 @@ events:
 
   - id: cn.593-renshou-palace
     type: politics
+    topics: [power, tech]
     title: "隋在岐州北面建仁壽宮"
     start: "593-02"
+    end: "595-03"
     place: cn.ren-shou-palace
     importance: 3
+    people: [楊堅, 楊素, 宇文愷]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 楊素, 宇文愷]}
     kid: "隋在岐州北方的山谷建宮殿。工程很趕，許多被徵來工作的人受了苦。"
     detail: "二月丙午詔營仁壽宮，楊素監建，宇文愷參與。開皇十五年三月宮成。"
-    sources: [隋書·卷2, 資治通鑑·卷178]
+    sources: [隋書·卷2, 隋書·卷68·宇文愷傳, 資治通鑑·卷178]
     status: draft
 
   - id: cn.594-famine-relocation
@@ -365,10 +387,13 @@ events:
 
   - id: cn.597-calendar-revised
     type: politics
+    topics: [power, tech]
     title: "張冑玄修訂曆法"
     start: "597-04"
     place: cn.daxing
     importance: 3
+    people: [張冑玄, 楊素, 牛弘]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [張冑玄, 楊素, 牛弘]}
     kid: "人們要知道節氣和日期，才能安排耕作和節日。張冑玄和其他官員比對算法，修成一部新曆。"
@@ -396,15 +421,18 @@ events:
 
   - id: cn.599-qimin-at-dali
     type: alliance
+    topics: [power, tech]
     title: "啟民可汗在大利城安置部眾"
     start: "599-10"
     place: cn.shengle
     importance: 2
+    people: [楊堅, 長孫晟, 啟民可汗]
+    evidence: [record]
     sides:
       - {polity: cn.sui, leaders: [楊堅, 長孫晟]}
       - {polity: cn.tujue, leaders: [啟民可汗]}
     kid: "突利可汗戰敗後投奔隋。楊堅給他啟民可汗的稱號，讓長孫晟建大利城，安置跟著他來的人。"
-    detail: "十月甲午冊啟民，命築大利城。隋治與東突厥內附部落在這一帶並存，圖格取隋設城。"
+    detail: "十月甲午冊啟民，命長孫晟在朔州築大利城安置部眾。此卡沿用盛樂作古城區的區域代表，大利城的確址另待考，不能與盛樂故城直接畫上等號。"
     sources: [隋書·卷2, 隋書·長孫晟傳, 資治通鑑·卷178]
     status: draft
 
