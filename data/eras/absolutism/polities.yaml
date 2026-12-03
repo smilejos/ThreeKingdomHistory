@@ -1,0 +1,1172 @@
+polities:
+  - id: eu.england
+    name: 英格蘭
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1707-05-01'
+    identities:
+      - from: ~0927
+        name: 英格蘭王國
+        flag: 英
+      - from: '1642-08-22'
+        name: 英格蘭國會派
+        flag: 議
+      - from: '1649-05-19'
+        name: 英格蘭共和國
+        flag: 英
+      - from: '1653-12-16'
+        name: 英格蘭護國政體
+        flag: 英
+      - from: '1659-05-07'
+        name: 英格蘭共和國
+        flag: 英
+      - from: '1660-05-29'
+        name: 英格蘭王國
+        flag: 英
+    leaders:
+      - name: 英格蘭國會
+        from: 1648-11
+        title: 國會
+      - name: 奧利佛・克倫威爾
+        from: '1653-12-16'
+        title: 護國公
+      - name: 理查・克倫威爾
+        from: '1658-09-03'
+        title: 護國公
+      - name: 英格蘭國會
+        from: '1659-05-07'
+        title: 國會
+      - name: 查理二世
+        from: '1660-05-29'
+        title: 國王
+      - name: 詹姆斯二世
+        from: '1685-02-06'
+        title: 國王
+      - name: 威廉三世與瑪麗二世
+        from: '1689-02-13'
+        title: 共同君主
+      - name: 威廉三世
+        from: '1694-12-28'
+        title: 國王
+      - name: 安妮
+        from: '1702-03-08'
+        title: 女王
+    capitals:
+      - place: eu.london
+        from: 1648-11
+    status: draft
+  - id: eu.britain
+    name: 英國
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: '1707-05-01'
+    identities:
+      - from: '1707-05-01'
+        name: 大不列顛王國
+        flag: 英
+    leaders:
+      - name: 安妮
+        from: '1707-05-01'
+        title: 女王
+      - name: 喬治一世
+        from: '1714-08-01'
+        title: 國王
+      - name: 喬治二世
+        from: '1727-06-11'
+        title: 國王
+      - name: 喬治三世
+        from: '1760-10-25'
+        title: 國王
+    capitals:
+      - place: eu.london
+        from: '1707-05-01'
+    status: draft
+  - id: eu.scotland
+    name: 蘇格蘭
+    flag: 蘇格
+    color: "#567CC9"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1707-05-01'
+    identities:
+      - from: 1648-11
+        name: 蘇格蘭王國
+        flag: 蘇格
+    capitals:
+      - place: eu.edinburgh
+        from: 1648-11
+        to: '1650-09-07'
+      - place: eu.edinburgh
+        from: '1660-05-29'
+    status: draft
+  - id: eu.english-royalists
+    name: 英格蘭王黨
+    flag: 王黨
+    color: "#6DD5D5"
+    kind: warlord
+    active:
+      from: 1648-11
+      to: '1649-10-16'
+    capitals:
+      - place: eu.cork
+        from: 1648-11
+    status: draft
+  - id: eu.ireland-confederate
+    name: 愛爾蘭天主教邦聯
+    flag: 愛盟
+    color: "#77288A"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1649-01-17'
+    capitals:
+      - place: eu.kilkenny
+        from: 1648-11
+    status: draft
+  - id: eu.man
+    name: 馬恩島領地
+    flag: 馬恩
+    color: "#9BBB86"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1765-06
+    capitals:
+      - place: eu.douglas
+        from: 1648-11
+    status: draft
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: 1648-11
+        name: 丹麥－挪威
+        flag: 丹
+    capitals:
+      - place: eu.copenhagen
+        from: 1648-11
+    status: draft
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: 1648-11
+        name: 瑞典帝國
+        flag: 瑞
+      - from: '1721-08-30'
+        name: 瑞典王國
+        flag: 瑞
+    leaders:
+      - name: 克里斯蒂娜
+        from: 1648-11
+        title: 女王
+      - name: 卡爾十世
+        from: '1654-06-06'
+        title: 國王
+      - name: 卡爾十一世
+        from: '1660-02-13'
+        title: 國王
+      - name: 卡爾十二世
+        from: '1697-04-05'
+        title: 國王
+      - name: 烏爾麗卡・埃莉奧諾拉
+        from: '1718-12-05'
+        title: 女王
+      - name: 腓特烈一世
+        from: '1720-03-24'
+        title: 國王
+      - name: 阿道夫・腓特烈
+        from: '1751-03-25'
+        title: 國王
+      - name: 古斯塔夫三世
+        from: '1771-02-12'
+        title: 國王
+    capitals:
+      - place: eu.stockholm
+        from: 1648-11
+    status: draft
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active:
+      from: 1648-11
+    capitals:
+      - place: eu.lisbon
+        from: 1648-11
+    status: draft
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: 1648-11
+        name: 西班牙哈布斯堡王室
+        flag: 西
+      - from: '1700-11-16'
+        name: 西班牙
+        flag: 西
+    capitals:
+      - place: eu.madrid
+        from: 1648-11
+    status: draft
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: 0843-08
+        name: 法蘭西王國
+        flag: 法
+    leaders:
+      - name: 路易十四
+        from: 1648-11
+        title: 國王
+      - name: 路易十五
+        from: '1715-09-01'
+        title: 國王
+      - name: 路易十六
+        from: '1774-05-10'
+        title: 國王
+    capitals:
+      - place: eu.paris
+        from: 1648-11
+        to: '1682-05-06'
+      - place: eu.versailles
+        from: '1682-05-06'
+        to: '1715-09-01'
+      - place: eu.paris
+        from: '1715-09-01'
+        to: '1722-06-15'
+      - place: eu.versailles
+        from: '1722-06-15'
+    status: draft
+  - id: eu.savoy
+    name: 薩伏依
+    flag: 薩
+    color: "#7D6BCD"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1861-03-17'
+    identities:
+      - from: ~1003
+        name: 薩伏依伯國
+        flag: 薩
+      - from: '1416-02-19'
+        name: 薩伏依公國
+        flag: 薩
+      - from: 1720-08
+        name: 薩丁尼亞王國
+        flag: 薩
+    capitals:
+      - place: eu.turin
+        from: 1648-11
+    status: draft
+  - id: eu.genoa
+    name: 熱那亞共和國
+    flag: 熱
+    color: "#466C3D"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1797-06
+    capitals:
+      - place: eu.genoa
+        from: 1648-11
+    status: draft
+  - id: eu.lorraine
+    name: 洛林公國
+    flag: 洛
+    color: "#3D6C59"
+    kind: court
+    active:
+      from: '1661-02-28'
+      to: '1766-02-23'
+    capitals:
+      - place: eu.nancy
+        from: '1661-02-28'
+        to: 1670-08
+      - place: eu.nancy
+        from: '1697-10-30'
+    status: draft
+  - id: eu.hre
+    name: 神聖羅馬帝國
+    flag: 神
+    color: "#B99F62"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1806-08-06'
+    status: draft
+  - id: eu.austria
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1938-03-13'
+    identities:
+      - from: '1156-09-17'
+        name: 奧地利公國
+        flag: 奧
+      - from: '1453-01-06'
+        name: 奧地利大公國
+        flag: 奧
+      - from: '1526-10-23'
+        name: 哈布斯堡君主國
+        flag: 奧
+    leaders:
+      - name: 斐迪南三世
+        from: 1648-11
+        title: 君主
+      - name: 利奧波德一世
+        from: '1657-04-02'
+        title: 君主
+      - name: 約瑟夫一世
+        from: '1705-05-05'
+        title: 君主
+      - name: 查理六世
+        from: '1711-04-17'
+        title: 君主
+      - name: 瑪麗亞・泰瑞莎
+        from: '1740-10-20'
+        title: 君主
+      - name: 約瑟夫二世
+        from: '1780-11-29'
+        title: 君主
+    capitals:
+      - place: eu.vienna
+        from: 1648-11
+    status: draft
+  - id: eu.bavaria
+    name: 巴伐利亞
+    flag: 巴伐
+    color: "#51AADD"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    identities:
+      - from: ~0555
+        name: 巴伐利亞公國
+        flag: 巴伐
+      - from: '1623-02-25'
+        name: 巴伐利亞選侯國
+        flag: 巴伐
+    capitals:
+      - place: eu.munich
+        from: 1648-11
+    status: draft
+  - id: eu.saxony
+    name: 薩克森
+    flag: 薩克
+    color: "#5AAA31"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    identities:
+      - from: '1423-01-06'
+        name: 薩克森選侯國
+        flag: 薩克
+    capitals:
+      - place: eu.dresden
+        from: 1648-11
+    status: draft
+  - id: eu.prussia
+    name: 布蘭登堡－普魯士
+    flag: 普
+    color: "#28328A"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    identities:
+      - from: 1157-06
+        name: 布蘭登堡侯國
+        flag: 普
+      - from: 1618-08
+        name: 布蘭登堡－普魯士
+        flag: 普
+      - from: '1701-01-18'
+        name: 普魯士王國
+        flag: 普
+    leaders:
+      - name: 腓特烈・威廉
+        from: 1648-11
+        title: 選侯
+      - name: 腓特烈三世
+        from: '1688-05-09'
+        title: 選侯
+      - name: 腓特烈一世
+        from: '1701-01-18'
+        title: 國王
+      - name: 腓特烈・威廉一世
+        from: '1713-02-25'
+        title: 國王
+      - name: 腓特烈二世
+        from: 1740-05
+        title: 國王
+      - name: 腓特烈・威廉二世
+        from: '1786-08-17'
+        title: 國王
+    capitals:
+      - place: eu.berlin
+        from: 1648-11
+    status: draft
+  - id: eu.hanover
+    name: 漢諾威
+    flag: 漢
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1866-09-20'
+    identities:
+      - from: 1635-12
+        name: 卡倫貝格公國
+        flag: 漢
+      - from: '1708'
+        name: 漢諾威選侯國
+        flag: 漢
+    capitals:
+      - place: eu.hanover
+        from: 1648-11
+    status: draft
+  - id: eu.brunswick
+    name: 布倫瑞克
+    flag: 布瑞
+    color: "#6C4F3D"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    status: draft
+  - id: eu.hesse-kassel
+    name: 黑森－卡塞爾
+    flag: 黑卡
+    color: "#AA315A"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1866-09-20'
+    status: draft
+  - id: eu.hesse-darmstadt
+    name: 黑森－達姆施塔特
+    flag: 黑達
+    color: "#96D56D"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    status: draft
+  - id: eu.wurttemberg
+    name: 符騰堡
+    flag: 符
+    color: "#264B82"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1871-01-01'
+    identities:
+      - from: '1083'
+        name: 符騰堡伯國
+        flag: 符
+      - from: '1495-07-21'
+        name: 符騰堡公國
+        flag: 符
+    status: draft
+  - id: eu.palatinate
+    name: 萊茵普法爾茨
+    flag: 普法
+    color: "#4545C9"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1777-12-30'
+    capitals:
+      - place: eu.mannheim
+        from: 1648-11
+    status: draft
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: 1648-11
+        name: 瑞士
+        flag: 瑞士
+    status: draft
+  - id: eu.grisons
+    name: 格勞賓登三同盟
+    flag: 格盟
+    color: "#5B45C9"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1799'
+    status: draft
+  - id: eu.geneva
+    name: 日內瓦共和國
+    flag: 日瓦
+    color: "#31AA31"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1798-04
+    status: draft
+  - id: eu.papal
+    name: 教宗國
+    flag: 教
+    color: "#A16DD5"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1870-09-20'
+    capitals:
+      - place: eu.rome
+        from: 1648-11
+    status: draft
+  - id: eu.venice
+    name: 威尼斯共和國
+    flag: 威
+    color: "#169885"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1797-05-12'
+    capitals:
+      - place: eu.venice
+        from: 1648-11
+    status: draft
+  - id: eu.florence
+    name: 佛羅倫斯－托斯卡尼
+    flag: 托
+    color: "#773131"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1859-04-27'
+    identities:
+      - from: ~1115
+        name: 佛羅倫斯共和國
+        flag: 托
+      - from: '1532-04-27'
+        name: 佛羅倫斯公國
+        flag: 佛羅
+      - from: '1569-08-27'
+        name: 托斯卡尼大公國
+        flag: 托
+    capitals:
+      - place: eu.florence
+        from: 1648-11
+    status: draft
+  - id: eu.lucca
+    name: 盧卡
+    flag: 盧卡
+    color: "#382682"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1847-10-05'
+    identities:
+      - from: ~1160
+        name: 盧卡共和國
+        flag: 盧卡
+    capitals:
+      - place: eu.lucca
+        from: 1648-11
+    status: draft
+  - id: eu.ferrara
+    name: 費拉拉－摩德納
+    flag: 摩德
+    color: "#AA5A31"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1859-06-11'
+    identities:
+      - from: ~1264
+        name: 埃斯特領地
+        flag: 摩德
+      - from: 1598-01
+        name: 摩德納公國
+        flag: 摩德
+    capitals:
+      - place: eu.modena
+        from: 1648-11
+    status: draft
+  - id: eu.mantua
+    name: 曼圖亞
+    flag: 曼
+    color: "#86B1BB"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1708-07-05'
+    capitals:
+      - place: eu.mantua
+        from: 1648-11
+    status: draft
+  - id: eu.parma
+    name: 帕爾馬公國
+    flag: 帕
+    color: "#82265D"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1859-06
+    capitals:
+      - place: eu.parma
+        from: 1648-11
+        to: '1735-10-03'
+      - place: eu.parma
+        from: '1748-10-18'
+    status: draft
+  - id: eu.naples
+    name: 那不勒斯王國
+    flag: 那
+    color: "#C0D56D"
+    kind: court
+    active:
+      from: '1734-05-10'
+      to: '1816-12-08'
+    capitals:
+      - place: eu.neapolis
+        from: '1734-05-10'
+    status: draft
+  - id: eu.sicily
+    name: 西西里王國
+    flag: 西西
+    color: "#3D3D6C"
+    kind: court
+    active:
+      from: 1734-08
+      to: '1816-12-08'
+    capitals:
+      - place: eu.palermo
+        from: 1734-08
+    status: draft
+  - id: eu.transylvania
+    name: 外西凡尼亞
+    flag: 外西
+    color: "#8ACA49"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1711-04-29'
+    identities:
+      - from: 1526-11
+        name: 東匈牙利王國
+        flag: 外西
+      - from: '1570-08-16'
+        name: 外西凡尼亞親王國
+        flag: 外西
+    status: draft
+  - id: eu.commonwealth
+    name: 波蘭立陶宛聯邦
+    flag: 波立
+    color: "#A63F6E"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1795-10-24'
+    capitals:
+      - place: eu.warsaw
+        from: 1648-11
+    status: draft
+  - id: eu.courland
+    name: 庫爾蘭公國
+    flag: 庫
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1795-03-28'
+    status: draft
+  - id: eu.russia
+    name: 俄羅斯
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1917-10-25'
+    identities:
+      - from: ~1263
+        name: 莫斯科大公國
+        flag: 俄
+      - from: '1547-01-16'
+        name: 俄羅斯沙皇國
+        flag: 俄
+      - from: '1721-10-22'
+        name: 俄羅斯帝國
+        flag: 俄
+    leaders:
+      - name: 阿列克謝一世
+        from: 1648-11
+        title: 沙皇
+      - name: 費奧多爾三世
+        from: '1676-01-29'
+        title: 沙皇
+      - name: 伊凡五世與彼得一世
+        from: '1682-05-26'
+        title: 共同沙皇
+      - name: 彼得一世
+        from: '1696-01-29'
+        title: 沙皇
+      - name: 彼得一世
+        from: '1721-10-22'
+        title: 皇帝
+      - name: 葉卡捷琳娜一世
+        from: '1725-01-28'
+        title: 女皇
+      - name: 彼得二世
+        from: '1727-05-06'
+        title: 皇帝
+      - name: 安娜
+        from: '1730-01-19'
+        title: 女皇
+      - name: 伊凡六世
+        from: '1740-10-17'
+        title: 皇帝
+      - name: 伊莉莎白
+        from: '1741-11-25'
+        title: 女皇
+      - name: 彼得三世
+        from: '1761-12-25'
+        title: 皇帝
+      - name: 葉卡捷琳娜二世
+        from: '1762-06-28'
+        title: 女皇
+    capitals:
+      - place: eu.moscow
+        from: 1648-11
+        to: 1712-01
+      - place: eu.saint-petersburg
+        from: 1712-01
+        to: 1728-01
+      - place: eu.moscow
+        from: 1728-01
+        to: 1732-01
+      - place: eu.saint-petersburg
+        from: 1732-01
+    status: draft
+  - id: eu.crimea
+    name: 克里米亞汗國
+    flag: 克汗
+    color: "#34B2B2"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1783-04-08'
+    capitals:
+      - place: eu.bakhchisaray
+        from: 1648-11
+    status: draft
+  - id: eu.nogai-small
+    name: 小諾蓋汗國
+    flag: 小諾
+    color: "#45C945"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1783-04-08'
+    status: draft
+  - id: eu.kalmyk
+    name: 卡爾梅克汗國
+    flag: 卡梅
+    color: "#C9C945"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1771-10
+    status: draft
+  - id: eu.ragusa
+    name: 拉古薩共和國
+    flag: 拉古
+    color: "#D56D96"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1808-01
+    status: draft
+  - id: eu.wallachia
+    name: 瓦拉幾亞
+    flag: 瓦
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1862-02-05'
+    capitals:
+      - place: eu.bucharest
+        from: 1648-11
+    status: draft
+  - id: eu.moldavia
+    name: 摩爾達維亞
+    flag: 摩
+    color: "#4D34B2"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1862-02-05'
+    capitals:
+      - place: eu.iasi
+        from: 1648-11
+    status: draft
+  - id: eu.ottoman
+    name: 鄂圖曼
+    flag: 鄂
+    color: "#8A5428"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1922-11-01'
+    identities:
+      - from: 1648-11
+        name: 鄂圖曼帝國
+        flag: 鄂
+    capitals:
+      - place: eu.constantinople
+        from: 1648-11
+    status: draft
+  - id: eu.hospital
+    name: 醫院騎士團
+    flag: 醫
+    color: "#6D96D5"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1798-06-12'
+    capitals:
+      - place: eu.valletta
+        from: 1648-11
+    status: draft
+  - id: eu.saadi
+    name: 薩阿德王朝
+    flag: 薩阿
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: 1648-11
+      to: ~1659-07
+    capitals:
+      - place: eu.marrakesh
+        from: 1648-11
+    status: draft
+  - id: eu.dila
+    name: 迪拉政權
+    flag: 迪
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: 1648-11
+      to: ~1666-07
+    capitals:
+      - place: eu.fez
+        from: 1648-11
+    status: draft
+  - id: eu.sala
+    name: 薩累共和國
+    flag: 薩累
+    color: "#268226"
+    kind: court
+    active:
+      from: 1648-11
+      to: ~1666-07
+    capitals:
+      - place: eu.rabat
+        from: 1648-11
+    status: draft
+  - id: eu.morocco
+    name: 摩洛哥（阿拉維王朝）
+    flag: 摩國
+    color: "#B97937"
+    kind: court
+    active:
+      from: ~1666-07
+    capitals:
+      - place: eu.fez
+        from: ~1666-07
+    status: draft
+  - id: eu.algiers
+    name: 阿爾及爾攝政領
+    flag: 阿攝
+    color: "#6C3D64"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1830-07-05'
+    capitals:
+      - place: eu.algiers
+        from: 1648-11
+    status: draft
+  - id: eu.tunis
+    name: 突尼斯自治政權
+    flag: 突
+    color: "#D56DAB"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1881-05-12'
+    capitals:
+      - place: eu.tunis
+        from: 1648-11
+    status: draft
+  - id: eu.tripoli
+    name: 的黎波里攝政領
+    flag: 的黎
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: ~1711-07
+      to: 1835-05
+    capitals:
+      - place: eu.tripoli
+        from: ~1711-07
+    status: draft
+  - id: eu.imereti
+    name: 伊梅列季王國
+    flag: 伊梅
+    color: "#4560C9"
+    kind: court
+    active:
+      from: 1770-08
+      to: 1810-02
+    capitals:
+      - place: eu.kutaisi
+        from: 1770-08
+    status: draft
+  - id: eu.kartli-kakheti
+    name: 卡特利－卡赫季王國
+    flag: 卡赫
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: ~1762-07
+      to: 1801-09
+    capitals:
+      - place: eu.tbilisi
+        from: ~1762-07
+    status: draft
+  - id: eu.abkhazia-principality
+    name: 阿布哈茲公國
+    flag: 阿布
+    color: "#966DD5"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1864'
+    status: draft
+  - id: eu.mingrelia
+    name: 明格列利亞公國
+    flag: 明
+    color: "#C94560"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1770-08
+    status: draft
+  - id: eu.safavid
+    name: 薩法維王朝
+    flag: 薩法
+    color: "#D5966D"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1736-03
+    capitals:
+      - place: eu.isfahan
+        from: 1648-11
+        to: '1722-10-23'
+    status: draft
+  - id: eu.erivan
+    name: 葉里溫汗國
+    flag: 葉
+    color: "#623D6C"
+    kind: court
+    active:
+      from: '1747-06-20'
+      to: 1827-10
+    capitals:
+      - place: eu.yerevan
+        from: '1747-06-20'
+    status: draft
+  - id: eu.baku-khanate
+    name: 巴庫汗國
+    flag: 巴庫
+    color: "#268226"
+    kind: court
+    active:
+      from: '1747-06-20'
+      to: '1806'
+    capitals:
+      - place: eu.baku
+        from: '1747-06-20'
+    status: draft
+  - id: eu.derbent-khanate
+    name: 傑爾賓特汗國
+    flag: 傑汗
+    color: "#D5966D"
+    kind: court
+    active:
+      from: '1747-06-20'
+      to: '1806'
+    capitals:
+      - place: eu.derbent
+        from: '1747-06-20'
+    status: draft
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CF6A1A"
+    kind: court
+    active:
+      from: 1648-11
+    identities:
+      - from: '1581-07-26'
+        name: 荷蘭聯省共和國
+        flag: 荷
+    capitals:
+      - place: eu.the-hague
+        from: 1648-11
+    status: draft
+  - id: eu.cossacks
+    name: 哥薩克酋長國
+    flag: 哥酋
+    color: "#8CACD5"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1764-11-10'
+    capitals:
+      - place: eu.baturyn
+        from: 1669-07
+        to: '1708-11-02'
+      - place: eu.hlukhiv
+        from: '1708-11-02'
+    status: draft
+  - id: eu.zaporizhian-sich
+    name: 札波羅熱塞契
+    flag: 札
+    color: "#6DD582"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1775-06-04'
+    capitals:
+      - place: eu.zaporizhzhia
+        from: '1734'
+    status: draft
+  - id: eu.valais
+    name: 瓦萊共和政權
+    flag: 瓦萊
+    color: "#C06DD5"
+    kind: court
+    active:
+      from: 1648-11
+      to: 1815-08
+    status: draft
+  - id: eu.baden
+    name: 巴登
+    flag: 巴登
+    color: "#D56DC0"
+    kind: court
+    active:
+      from: '1771-10-21'
+      to: '1871-01-01'
+    identities:
+      - from: ~1112
+        name: 巴登侯國
+        flag: 巴登
+    capitals:
+      - place: eu.karlsruhe
+        from: '1715-06-17'
+    status: draft
+  - id: eu.schleswig-holstein
+    name: 石勒蘇益格－荷爾斯泰因地方諸領
+    flag: 石荷
+    color: "#5D8226"
+    kind: court
+    active:
+      from: 1648-11
+      to: '1773-06-01'
+    status: draft
+  - id: eu.irish-royalists
+    name: 愛爾蘭王黨聯軍
+    flag: 愛王
+    color: "#434B86"
+    kind: court
+    active:
+      from: '1649-01-17'
+      to: '1652-05-12'
+    capitals:
+      - place: eu.kilkenny
+        from: '1649-01-17'
+        to: '1650-03-28'
+      - place: eu.limerick
+        from: '1650-03-28'
+        to: '1651-10-27'
+      - place: eu.galway
+        from: '1651-10-27'
+    status: draft
+  - id: eu.afshar
+    name: 阿夫沙爾王朝
+    flag: 阿夫
+    color: "#D74797"
+    kind: court
+    active:
+      from: '1736-03-08'
+      to: '1747-06-20'
+    capitals:
+      - place: eu.mashhad
+        from: '1736-03-08'
+    status: draft
+  - id: eu.corsica
+    name: 科西嘉自治政府
+    flag: 科西
+    color: "#4CAD61"
+    kind: court
+    active:
+      from: ~1755-07
+      to: '1769-05-09'
+    status: draft
+  - id: eu.kartli
+    name: 卡特利王國
+    flag: 卡特
+    color: "#C945C9"
+    kind: court
+    active:
+      from: '1747-06-20'
+      to: 1762-07
+    capitals:
+      - place: eu.tbilisi
+        from: '1747-06-20'
+    status: draft

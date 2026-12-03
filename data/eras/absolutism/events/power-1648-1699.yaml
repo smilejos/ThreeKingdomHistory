@@ -1,0 +1,980 @@
+events:
+  - id: eu.1648-fronde
+    type: politics
+    title: 投石黨之亂
+    start: 1648-11
+    end: '1653-08-03'
+    place: eu.paris
+    importance: 1
+    kid: 法國打仗需要錢，法院和貴族卻反對宮廷收稅和集中權力。年幼的路易十四一度逃離巴黎，最後王室重新掌權。
+    detail: 巴黎高等法院在 1648 年夏已反抗。以時間軸開場的 11 月作顯示起點，保留 8 月街壘事件及巴黎圍城先後的區別。結束日期採波爾多投降後王軍入城。
+    sides:
+      - polity: eu.france
+      - name: 巴黎高等法院與投石黨
+    sources:
+      - 拉羅什富科《回憶錄》投石黨之亂各篇
+      - 奧梅松《日記》1648–1653 年條
+    status: draft
+  - id: eu.1649-english-commonwealth
+    type: founding
+    title: 英王查理一世被處決、共和成立
+    start: '1649-01-30'
+    end: '1649-05-19'
+    place: eu.london
+    importance: 1
+    kid: 內戰之後，國會派審判英王查理一世，判他死刑。同年，英格蘭取消王位，改由共和政府管理。
+    detail: 處決日為英格蘭舊曆 1 月 30 日（新曆 2 月 9 日）。部分當時英格蘭文件按 3 月 25 日換年，把處決寫成 1648 年。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 奧利佛・克倫威爾
+      - name: 查理一世的支持者
+    sources:
+      - 英格蘭國會《宣告英格蘭為共和國法》1649 年 5 月 19 日
+      - 英國國家檔案館《查理一世死刑令》
+    status: draft
+  - id: eu.1649-ormond-peace
+    type: alliance
+    title: 愛爾蘭邦聯與王室和解
+    start: '1649-01-17'
+    place: eu.kilkenny
+    importance: 2
+    kid: 愛爾蘭天主教邦聯和國王代表達成協議。雙方暫且合作，希望保住各自的權利並抵抗國會軍。
+    detail: 舊曆。邦聯聯盟併入王黨軍政聯盟，仍有少數人拒絕這份協議。
+    sides:
+      - polity: eu.ireland-confederate
+      - name: 奧蒙德侯爵的王黨
+    sources:
+      - 《愛爾蘭邦聯與奧蒙德侯爵和平條款》1649 年 1 月 17 日
+    status: draft
+  - id: eu.1649-zboriv-treaty
+    type: politics
+    title: 茲博里夫協議確認哥薩克自治
+    start: '1649-08-19'
+    place: eu.zboriv
+    importance: 2
+    kid: 聯邦承認哥薩克首領管理基輔等地，並答應保留一支登記在冊的哥薩克軍隊。各方對農民及地主權利仍有爭執。
+    detail: 公曆 8 月 19 日，部分資料列舊曆 8 月 9 日。
+    sides:
+      - polity: eu.cossacks
+      - polity: eu.commonwealth
+      - polity: eu.crimea
+    sources:
+      - 《茲博里夫協議》1649 年
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》茲博里夫條約條
+    status: draft
+  - id: eu.1649-drogheda
+    type: siege
+    title: 國會軍攻陷德羅赫達
+    start: '1649-09-03'
+    end: '1649-09-11'
+    place: eu.drogheda
+    importance: 2
+    kid: 克倫威爾率國會軍圍攻德羅赫達。城被攻下後，國會軍殺害了許多守軍，也有居民遇害。
+    detail: 採英格蘭舊曆。守軍與平民的死亡人數有爭議。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 奧利佛・克倫威爾
+      - name: 愛爾蘭王黨守軍
+    sources:
+      - 克倫威爾致國會議長倫索爾書，1649 年 9 月 17 日
+    status: draft
+  - id: eu.1650-dunbar
+    type: battle
+    title: 鄧巴戰役
+    start: '1650-09-03'
+    place: eu.dunbar
+    importance: 2
+    winner: eu.england
+    kid: 蘇格蘭軍想把克倫威爾困在鄧巴。國會軍搶先發動攻勢，開出了前往愛丁堡的道路。
+    detail: 英格蘭及蘇格蘭舊曆。愛丁堡市區隨後受國會軍控制，城堡到 12 月投降。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 奧利佛・克倫威爾
+      - polity: eu.scotland
+        leaders:
+          - 大衛・萊斯利
+    sources:
+      - 克倫威爾致國會議長倫索爾書，1650 年 9 月 4 日
+      - 蘇格蘭歷史環境局鄧巴戰場登錄
+    status: draft
+  - id: eu.1651-worcester
+    type: battle
+    title: 伍斯特戰役
+    start: '1651-09-03'
+    place: eu.worcester
+    importance: 2
+    winner: eu.england
+    kid: 查理一世的兒子帶兵到英格蘭，希望奪回王位。國會軍在伍斯特擊敗他，他躲避追捕後逃到海外。
+    detail: 採英格蘭舊曆。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 奧利佛・克倫威爾
+      - polity: eu.scotland
+        leaders:
+          - 查理二世
+    sources:
+      - 克倫威爾致國會議長倫索爾書，1651 年 9 月 4 日
+      - 英國國立陸軍博物館《英國內戰》
+    status: draft
+  - id: eu.1651-navigation-act
+    type: politics
+    title: 英格蘭頒布《航海法》
+    start: '1651-10-09'
+    place: eu.london
+    importance: 2
+    kid: 英格蘭要求許多輸入貨物由本國或產地的船運送，想讓自己的船商分到更多生意。荷蘭船商因此受到影響。
+    detail: 採英格蘭舊曆。不同地區與貨物有不同適用條款。
+    sides:
+      - polity: eu.england
+      - polity: eu.netherlands
+    sources:
+      - 英格蘭國會《促進航運及鼓勵國家航海法》1651 年 10 月，British History Online
+    status: draft
+  - id: eu.1651-limerick
+    type: siege
+    title: 利默里克向國會軍投降
+    start: '1651-10-27'
+    place: eu.limerick
+    importance: 2
+    winner: eu.england
+    kid: 糧食和疾病讓利默里克很難繼續抵抗。守軍投降後，英格蘭國會軍控制了這座香農河港城。
+    detail: 採英格蘭舊曆。
+    sides:
+      - polity: eu.england
+      - name: 愛爾蘭王黨守軍
+    sources:
+      - 英國伍斯特學院《克拉克文書》愛爾蘭軍情報告
+      - 帕德里格・萊尼漢《愛爾蘭天主教邦聯戰史》
+    status: draft
+  - id: eu.1652-galway
+    type: surrender
+    title: 戈爾韋交城
+    start: '1652-05-12'
+    place: eu.galway
+    importance: 2
+    kid: 戈爾韋被包圍多月後交城。英格蘭國會軍已控制多數城鎮，但愛爾蘭仍有零星抵抗。
+    detail: 採舊曆。4 月已有協議，交城和駐軍進入延至 5 月。
+    sides:
+      - polity: eu.england
+      - name: 戈爾韋守軍
+    sources:
+      - 詹姆斯・哈迪曼《戈爾韋城與郡史》戈爾韋圍城與交城條款
+    status: draft
+  - id: eu.1652-ireland-settlement
+    type: politics
+    title: 愛爾蘭土地被重新分配
+    start: '1652-08-12'
+    place: eu.dublin
+    importance: 2
+    kid: 英格蘭國會用法律沒收許多愛爾蘭人的土地，準備分給出資者及士兵。不少原本住在那裡的家庭失去了家園。
+    detail: 採英格蘭舊曆。土地沒收、再分配和遷徙由後續命令陸續執行。
+    sides:
+      - polity: eu.england
+      - name: 愛爾蘭地主與居民
+    sources:
+      - 英格蘭國會《愛爾蘭安置法》1652 年 8 月 12 日，British History Online
+    status: draft
+  - id: eu.1652-barcelona-returns
+    type: surrender
+    title: 西班牙收復巴塞隆納
+    start: '1652-10-13'
+    place: eu.barcelona
+    importance: 2
+    kid: 西班牙軍包圍巴塞隆納。缺糧和疾病使守軍難以撐下去，城市最後回到西班牙王室手中。
+    detail: 赫羅納城市本身於 1653 年抵抗法軍圍城，接縫格改按西班牙恢復對該格核心城市的掌握。
+    sides:
+      - polity: eu.spain
+      - polity: eu.france
+    sources:
+      - 加泰隆尼亞政府《總會日誌》第六冊，1652 年 10 月條
+    status: draft
+  - id: eu.1653-protectorate
+    type: politics
+    title: 克倫威爾成為護國公
+    start: '1653-12-16'
+    place: eu.london
+    importance: 2
+    kid: 軍官和政治人物寫下新的政府規則，由克倫威爾擔任護國公，並設議會和國務會議分擔政務。
+    detail: 採英格蘭舊曆。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 奧利佛・克倫威爾
+    sources:
+      - 《政府約法》1653 年 12 月 16 日
+    status: draft
+  - id: eu.1654-pereiaslav
+    type: alliance
+    title: 佩列亞斯拉夫協議與俄波戰爭
+    start: '1654-01-08'
+    end: '1667-01-30'
+    place: eu.pereiaslav
+    importance: 1
+    kid: 哥薩克首領為了得到援軍，向俄國沙皇宣誓。俄國隨後和波蘭立陶宛交戰。哥薩克仍有自己的首領和軍隊。
+    detail: 會議為舊曆 1 月 8 日、新曆 1 月 18 日。協議的性質和雙方承諾有不同解釋，三月條款另有抄本問題。停戰日採俄方舊曆。
+    sides:
+      - polity: eu.cossacks
+        team: 1
+      - polity: eu.russia
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+    sources:
+      - 《赫梅利尼茨基請願條款》（1654 年三月條款）
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》佩列亞斯拉夫協議條
+    status: draft
+  - id: eu.1654-smolensk
+    type: siege
+    title: 俄軍取得斯摩棱斯克
+    start: '1654-09-23'
+    place: eu.smolensk
+    importance: 2
+    winner: eu.russia
+    kid: 沙皇的軍隊圍攻斯摩棱斯克並接收要塞。這座西部要塞此後成為俄國阻擋西面來敵的據點。
+    detail: 接收日採俄國舊曆，對應新曆 10 月 3 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.commonwealth
+    sources:
+      - 俄國使節衙門《俄羅斯與波蘭關係文書》1654 年斯摩棱斯克投降
+      - 《安德魯索沃停戰協議》
+    status: draft
+  - id: eu.1655-swedish-deluge
+    type: politics
+    title: 瑞典入侵波蘭
+    start: '1655-07-21'
+    end: '1660-05-03'
+    place: eu.ujscie
+    importance: 1
+    kid: 瑞典軍跨過邊界，波蘭立陶宛許多地方一度投降。後來地方抵抗與外國援軍讓瑞典難以守住這些地方。
+    detail: 以瑞軍由波美拉尼亞越界及烏伊希切投降前的軍事行動為起點。主要占領多有撤退與反覆，按後續事件落格。
+    sides:
+      - polity: eu.sweden
+        leaders:
+          - 卡爾十世
+      - polity: eu.commonwealth
+        leaders:
+          - 約翰二世・卡齊米日
+    sources:
+      - 薩穆爾・普芬道夫《卡爾十世事蹟》波蘭戰事
+      - 《奧利瓦條約》1660 年
+    status: draft
+  - id: eu.1655-vilnius-falls
+    type: battle
+    title: 俄軍攻入維爾紐斯
+    start: '1655-08-08'
+    place: eu.vilnius
+    importance: 2
+    winner: eu.russia
+    kid: 俄軍和哥薩克軍攻下立陶宛首府。居民逃離戰事，這座城市直到多年後才回到聯邦手中。
+    detail: 立陶宛公曆 8 月 8 日，俄方舊曆 7 月 29 日。
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.cossacks
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+    sources:
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》俄波戰爭條
+      - 維爾紐斯大學《維爾紐斯史》1655 年條
+    status: draft
+  - id: eu.1655-jasna-gora
+    type: siege
+    title: 光明山修道院抵抗包圍
+    start: '1655-11-18'
+    end: '1655-12-27'
+    place: eu.czestochowa
+    importance: 2
+    winner: 光明山修道院守軍
+    kid: 瑞典軍包圍修道院，但沒能讓守軍投降。之後人們常用這場抵抗鼓舞波蘭各地的守軍。
+    detail: 科爾代茨基是守方當事人。他對宗教與戰事的敘述有立場，神蹟故事不列入史實。
+    sides:
+      - polity: eu.sweden
+      - name: 光明山修道院守軍
+    sources:
+      - 奧古斯丁・科爾代茨基《新巨人之戰》1658 年
+    status: draft
+  - id: eu.1657-wehlau
+    type: politics
+    title: 韋勞條約
+    start: '1657-09-19'
+    place: eu.znamensk
+    importance: 2
+    kid: 為了讓布蘭登堡退出瑞典陣營，波蘭國王放棄對普魯士公國的宗主權。原有領地的統治者因而取得更大的自主權。
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.prussia
+    sources:
+      - 《韋勞條約》1657 年 9 月 19 日及《布龍貝格條約》1657 年 11 月 6 日
+    status: draft
+  - id: eu.1658-roskilde
+    type: politics
+    title: 羅斯基勒條約
+    start: '1658-02-26'
+    place: eu.roskilde
+    importance: 2
+    kid: 瑞典軍越過結冰的海峽，迫使丹麥讓出斯堪尼等地。瑞典從此控制厄勒海峽東岸。
+    detail: 丹麥與瑞典舊曆 2 月 26 日等於公曆 3 月 8 日。特隆赫姆與博恩霍爾姆後來回歸丹麥。
+    sides:
+      - polity: eu.sweden
+      - polity: eu.denmark
+    sources:
+      - 《羅斯基勒條約》1658 年
+      - 丹麥國家檔案館條約正本
+    status: draft
+  - id: eu.1658-hadiach
+    type: alliance
+    title: 哈佳奇協議
+    start: '1658-09-16'
+    place: eu.hadiach
+    importance: 2
+    kid: 哥薩克新首領試著回到聯邦，換取一個地位和波蘭、立陶宛相近的自治區。後來談好的制度沒有真正實行。
+    detail: 波蘭公曆，俄方舊曆為 9 月 6 日。議會批准時修改了原協議。
+    sides:
+      - polity: eu.cossacks
+      - polity: eu.commonwealth
+    sources:
+      - 《哈佳奇協議》1658 年 9 月 16 日及 1659 年議會確認文本
+    status: draft
+  - id: eu.1659-pyrenees
+    type: politics
+    title: 庇里牛斯條約
+    start: '1659-11-07'
+    place: eu.pheasant-island
+    importance: 2
+    kid: 法國與西班牙結束多年戰事。法國取得魯西永和阿圖瓦部分土地，兩國也用王室婚姻來維持和平。
+    detail: 下納瓦拉與上納瓦拉的歸屬另有歷史，地圖上的新約交接聚焦魯西永及北部條款。
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+    sources:
+      - 《庇里牛斯條約》1659 年 11 月 7 日，法國外交檔案館
+    status: draft
+  - id: eu.1660-oliva
+    type: politics
+    title: 奧利瓦條約
+    start: '1660-05-03'
+    place: eu.gdansk
+    importance: 2
+    kid: 波蘭立陶宛與瑞典議和。聯邦國王放棄瑞典王位主張，瑞典保有里加等地，普魯士不再向波蘭國王效忠。
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.sweden
+      - polity: eu.prussia
+      - polity: eu.austria
+    sources:
+      - 《奧利瓦條約》1660 年 5 月 3 日
+    status: draft
+  - id: eu.1660-restoration
+    type: succession
+    title: 英國王政復辟
+    start: '1660-05-29'
+    place: eu.london
+    importance: 1
+    kid: 軍政領袖蒙克與國會請查理二世回國。查理進入倫敦，英格蘭、蘇格蘭和愛爾蘭重新奉同一位國王。
+    detail: 倫敦入城日為英格蘭舊曆 5 月 29 日、新曆 6 月 8 日。三地仍保有不同制度。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 查理二世
+          - 喬治・蒙克
+      - polity: eu.scotland
+    sources:
+      - 查理二世《布雷達宣言》
+      - 塞繆爾・佩皮斯《日記》1660 年 5 月條
+    status: draft
+  - id: eu.1660-copenhagen-peace
+    type: politics
+    title: 哥本哈根條約
+    start: '1660-06-06'
+    place: eu.copenhagen
+    importance: 2
+    kid: 丹麥與瑞典再次議和。丹麥保住首都，取回博恩霍爾姆和特隆赫姆，斯堪尼則留在瑞典。
+    detail: 採公曆 6 月 6 日，舊曆 5 月 27 日。
+    sides:
+      - polity: eu.denmark
+      - polity: eu.sweden
+    sources:
+      - 《哥本哈根條約》1660 年
+      - 丹麥國家檔案館
+    status: draft
+  - id: eu.1661-louis-personal-rule
+    type: politics
+    title: 路易十四親政
+    start: '1661-03-10'
+    place: eu.paris
+    importance: 1
+    kid: 首席大臣馬薩林去世後，路易十四自己主持政務。他仍聽取大臣意見，但由他決定國家要怎麼做。
+    sides:
+      - polity: eu.france
+        leaders:
+          - 路易十四
+    sources:
+      - 路易十四《教導王太子的回憶錄》1661 年條
+      - 凡爾賽宮《路易十四》
+    status: draft
+  - id: eu.1662-tangier-english
+    type: politics
+    title: 英格蘭接管丹吉爾
+    start: '1662-01-30'
+    place: eu.tangier
+    importance: 2
+    kid: 英格蘭艦隊依婚約接管丹吉爾。這座港口位於地中海入口，靠近來往的大西洋航線。
+    detail: 接管以英方舊曆 1 月下旬為準。
+    sides:
+      - polity: eu.england
+      - polity: eu.portugal
+    sources:
+      - 塞繆爾・佩皮斯《丹吉爾文件》
+      - 桑威奇伯爵丹吉爾接收記錄，1662 年
+    status: draft
+  - id: eu.1664-saint-gotthard
+    type: battle
+    title: 聖哥達戰役
+    start: '1664-08-01'
+    place: eu.saint-gotthard
+    importance: 2
+    winner: eu.austria
+    kid: 哈布斯堡與盟軍在拉包河打退鄂圖曼軍。雙方很快議和，但許多匈牙利貴族對停戰條件不滿。
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    sources:
+      - 蒙特庫科利《軍事論集》1664 年戰事
+      - 《沃什堡和約》
+    status: draft
+  - id: eu.1666-alaouite-fez
+    type: politics
+    title: 穆萊・拉希德奪取非斯
+    start: ~1666-07
+    place: eu.fez
+    importance: 2
+    kid: 穆萊・拉希德掌握非斯後，繼續向西南推進，逐步把摩洛哥北部和南部納入阿拉維王朝。
+    detail: 非斯改由阿拉維王朝治理採 1666 年，月份尚未見可互證的記載，7 月作示意。
+    sides:
+      - polity: eu.morocco
+      - polity: eu.dila
+    sources:
+      - 艾哈邁德・納西里《馬格里布諸國史》穆萊・拉希德紀事
+    status: draft
+  - id: eu.1667-andrusovo
+    type: politics
+    title: 安德魯索沃停戰協議
+    start: '1667-01-30'
+    place: eu.andrusovo
+    importance: 2
+    kid: 俄國和波蘭立陶宛停戰。兩國分管第聶伯河兩岸，基輔原說暫交俄國，後來一直留在俄國手中。
+    detail: 俄方舊曆 1 月 30 日，公曆 2 月 9 日。左岸酋長國仍有地方政府，基輔按俄軍駐城處理。
+    sides:
+      - polity: eu.russia
+      - polity: eu.commonwealth
+      - polity: eu.cossacks
+    sources:
+      - 《安德魯索沃停戰協議》1667 年
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》安德魯索沃條
+    status: draft
+  - id: eu.1668-lisbon-peace
+    type: politics
+    title: 西班牙承認葡萄牙獨立
+    start: '1668-02-13'
+    place: eu.lisbon
+    importance: 2
+    kid: 葡萄牙自 1640 年另立國王後，和西班牙打了多年。兩國簽約，西班牙正式承認葡萄牙的王室。
+    detail: 休達留在西班牙，沒有獨立格。
+    sides:
+      - polity: eu.portugal
+      - polity: eu.spain
+    sources:
+      - 《里斯本條約》1668 年 2 月 13 日
+    status: draft
+  - id: eu.1668-aix-la-chapelle
+    type: politics
+    title: 亞琛和約
+    start: '1668-05-02'
+    place: eu.aachen
+    importance: 2
+    kid: 法國退出弗朗什孔泰，卻保留里爾等已攻下的城市。法國因此把北方邊界向前推了一段。
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+    sources:
+      - 《亞琛和約》1668 年 5 月 2 日
+      - 謝潑德《歷史地圖集》1668–1699 年領土調整圖
+    status: draft
+  - id: eu.1669-candia
+    type: surrender
+    title: 坎迪亞投降
+    start: '1669-09-05'
+    place: eu.candia
+    importance: 2
+    kid: 鄂圖曼軍長期圍攻坎迪亞。威尼斯守軍同意交城並撤走，克里特島的大部分地區落入鄂圖曼手中。
+    detail: 威尼斯仍保留三個沿岸要塞一段時間，共用格以坎迪亞主城為準。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.venice
+    sources:
+      - 《坎迪亞投降條款》1669 年 9 月 5 日，收於《歐洲史上的和約與國際法》
+    status: draft
+  - id: eu.1670-lorraine-occupied
+    type: politics
+    title: 法軍再占洛林
+    start: 1670-08
+    place: eu.nancy
+    importance: 3
+    kid: 法王派軍進入洛林，公爵離開。通往帝國邊境的洛林多年受法國軍隊控制。
+    detail: 以 1670 年法軍進占的月份表示軍事接管。
+    sides:
+      - polity: eu.france
+      - polity: eu.lorraine
+    sources:
+      - 謝潑德《歷史地圖集》1668–1699 年領土調整圖
+      - 《里斯維克條約》洛林條款
+    status: draft
+  - id: eu.1672-royal-african-company
+    type: politics
+    title: 皇家非洲公司取得特許
+    start: '1672-09-27'
+    place: eu.london
+    importance: 2
+    kid: 英格蘭王室給公司貿易特權。公司把被奴役的非洲人運往美洲販賣，讓許多家庭失散。
+    detail: 舊曆。航路從英格蘭港口沿西非方向到地圖南界。跨洋路段與美洲港口在圖外。
+    sides:
+      - polity: eu.england
+    routes:
+      - polity: eu.england
+        kind: naval
+        path:
+          - eu.london
+          - - 1.4
+            - 51.47
+          - - 1.64
+            - 50.98
+          - - -5.9
+            - 49.8
+          - - -11
+            - 40.5
+          - - -18.5
+            - 16
+        start: '1672-09-27'
+        end: '1672-09-27'
+    sources:
+      - 英國國家檔案館 T 70，皇家非洲公司 1672 年特許狀
+      - SlaveVoyages 大西洋資料庫
+    status: draft
+  - id: eu.1672-buchach
+    type: politics
+    title: 布恰奇條約
+    start: '1672-10-18'
+    place: eu.buchach
+    importance: 2
+    kid: 鄂圖曼軍贏得戰事，聯邦交出波多利亞。波蘭議會不願承擔條約要求的貢款，兩國再度開戰。
+    detail: 卡緬涅茨有明確鄂圖曼駐軍。捷爾諾波爾主城不等同整個波多利亞。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.commonwealth
+      - polity: eu.cossacks
+    sources:
+      - 《布恰奇條約》1672 年 10 月 18 日
+    status: draft
+  - id: eu.1678-nijmegen-spain
+    type: politics
+    title: 奈梅亨和約：法國取得弗朗什孔泰
+    start: '1678-09-17'
+    place: eu.nijmegen
+    importance: 2
+    kid: 法國在戰後取得弗朗什孔泰，以及北邊幾座要塞。貝桑松從此成為法國往東的重要據點。
+    detail: 格以和約確認日呈現長期交接，法軍早在 1674 年攻下貝桑松。
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+    sources:
+      - 《法國與西班牙奈梅亨和約》1678 年 9 月 17 日
+      - 謝潑德《歷史地圖集》1668–1699 年領土調整圖
+    status: draft
+  - id: eu.1679-nijmegen-emperor
+    type: politics
+    title: 法國和皇帝簽署奈梅亨和約
+    start: '1679-02-05'
+    place: eu.nijmegen
+    importance: 2
+    kid: 皇帝與法國議和，法國保住弗萊堡。這座萊茵河東側的城使法王能在邊境部署軍隊。
+    detail: 法軍於 1677 年奪城，1697 年歸還哈布斯堡。
+    sides:
+      - polity: eu.france
+      - polity: eu.austria
+    sources:
+      - 《法國與神聖羅馬皇帝奈梅亨和約》1679 年 2 月 5 日
+    status: draft
+  - id: eu.1679-saint-germain
+    type: politics
+    title: 布蘭登堡歸還瑞典領地
+    start: '1679-06-29'
+    place: eu.saint-germain-en-laye
+    importance: 2
+    kid: 布蘭登堡軍攻下瑞典在波美拉尼亞的城市。法國施壓後，布蘭登堡在和約中歸還大部分戰果。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.sweden
+      - polity: eu.france
+    sources:
+      - 《聖日耳曼條約》1679 年 6 月 29 日
+      - 謝潑德《歷史地圖集》1668–1699 年領土調整圖
+    status: draft
+  - id: eu.1680-magdeburg
+    type: politics
+    title: 馬德堡移交布蘭登堡
+    start: '1680-06-04'
+    place: eu.magdeburg
+    importance: 2
+    kid: 最後一位地方管理者去世後，布蘭登堡按西發里亞和約接管馬德堡。這場交接比簽約晚了三十多年。
+    detail: 基準取 1680 年最後一位管理者奧古斯特逝世，6 月 4 日舊曆對應新曆 6 月 14 日。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.hre
+    sources:
+      - 《奧斯納布呂克和約》馬德堡相關條款
+      - 馬德堡市檔案館城市年表
+    status: draft
+  - id: eu.1681-strasbourg
+    type: politics
+    title: 法國接管史特拉斯堡
+    start: '1681-09-30'
+    place: eu.strasbourg
+    importance: 2
+    kid: 路易十四的軍隊來到史特拉斯堡城外，城市答應交出軍政控制權，換取部分原有權利。
+    detail: 里斯維克和約確認法國保有此城。
+    sides:
+      - polity: eu.france
+      - polity: eu.hre
+    sources:
+      - 《史特拉斯堡投降條款》1681 年 9 月 30 日
+    status: draft
+  - id: eu.1683-vienna-siege
+    type: siege
+    title: 維也納第二次圍城
+    start: '1683-07-14'
+    end: '1683-09-12'
+    place: eu.vienna
+    importance: 1
+    winner: eu.austria
+    kid: 鄂圖曼軍圍住維也納。波蘭國王索別斯基帶領援軍，和哈布斯堡等地的軍隊會合，突破包圍。
+    detail: 圍城開始和解圍依維也納公曆。
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.commonwealth
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    routes:
+      - polity: eu.commonwealth
+        kind: march
+        path:
+          - - 17.06
+            - 49.6
+          - - 16.6
+            - 48.83
+          - eu.tulln
+          - - 16.34
+            - 48.28
+          - eu.vienna
+        start: '1683-07-14'
+        end: '1683-09-12'
+    sources:
+      - 索別斯基致瑪麗亞・卡齊米拉書信，1683 年 9 月 13 日
+      - 維也納博物館圍城藏品
+    status: draft
+  - id: eu.1684-tangier-evacuation
+    type: politics
+    title: 英軍撤出丹吉爾
+    start: '1684-02-05'
+    place: eu.tangier
+    importance: 2
+    kid: 守衛丹吉爾的費用很高，英軍撤走前拆除港口設施。摩洛哥隨後重新控制這座城。
+    detail: 以英方舊曆撤出日期落格。
+    sides:
+      - polity: eu.england
+      - polity: eu.morocco
+    sources:
+      - 塞繆爾・佩皮斯《丹吉爾日記》1683–1684 年
+      - 英國國家檔案館丹吉爾撤軍文書
+    status: draft
+  - id: eu.1684-ratisbon
+    type: politics
+    title: 雷根斯堡停戰
+    start: '1684-08-15'
+    place: eu.regensburg
+    importance: 2
+    kid: 法國和皇帝、西班牙停戰。法國暫時保住近年取得的城市，包括史特拉斯堡和盧森堡。
+    sides:
+      - polity: eu.france
+      - polity: eu.austria
+      - polity: eu.spain
+    sources:
+      - 《雷根斯堡停戰條約》1684 年 8 月 15 日
+    status: draft
+  - id: eu.1685-fontainebleau
+    type: politics
+    title: 南特詔令被廢
+    start: '1685-10-18'
+    place: eu.fontainebleau
+    importance: 1
+    kid: 路易十四取消法國新教徒原有的宗教保障。許多胡格諾派信徒被迫改信、秘密聚會或冒險離開法國。
+    detail: 登記日期常見 10 月 22 日，本卡採頒布日。
+    sides:
+      - polity: eu.france
+        leaders:
+          - 路易十四
+    sources:
+      - 路易十四《楓丹白露詔令》1685 年 10 月，法國國家檔案館
+    status: draft
+  - id: eu.1686-eternal-peace
+    type: alliance
+    title: 俄波永久和平條約
+    start: '1686-05-06'
+    place: eu.moscow
+    importance: 2
+    kid: 波蘭立陶宛同意俄國保有基輔與第聶伯河左岸。俄國則加入對抗鄂圖曼的同盟。
+    detail: 波蘭公曆 5 月 6 日，俄方舊曆 4 月 26 日。條約承認的宗主權不等於立刻取消酋長國自治。
+    sides:
+      - polity: eu.russia
+      - polity: eu.commonwealth
+    sources:
+      - 《永久和平條約》1686 年
+      - 維拉努夫宮條約研究
+    status: draft
+  - id: eu.1686-buda
+    type: siege
+    title: 哈布斯堡軍攻下布達
+    start: '1686-09-02'
+    place: eu.buda
+    importance: 2
+    winner: eu.austria
+    kid: 哈布斯堡與盟軍圍攻布達成功，重新控制多瑙河邊的這座城市。圍城和攻城也造成居民傷亡。
+    detail: 攻城後含對穆斯林及猶太居民的殺害。
+    sides:
+      - polity: eu.austria
+      - polity: eu.ottoman
+    sources:
+      - 布達圍城當代軍報，維也納戰爭檔案館
+      - 匈牙利國家博物館布達收復藏品
+    status: draft
+  - id: eu.1687-mohacs
+    type: battle
+    title: 第二次莫哈赤戰役
+    start: '1687-08-12'
+    place: eu.mohacs-1687
+    importance: 2
+    winner: eu.austria
+    kid: 哈布斯堡軍打退鄂圖曼軍，打開進入更多匈牙利地區的道路。這場戰役和 1526 年的同名戰役相隔一百多年。
+    detail: 戰場主要位於大豪爾沙尼一帶，因此另有大豪爾沙尼戰役之名。
+    sides:
+      - polity: eu.austria
+      - polity: eu.ottoman
+    sources:
+      - 歐根親王相關戰爭文書，奧地利國家檔案館
+      - 《卡洛維茨條約》奧鄂領土條款
+    status: draft
+  - id: eu.1688-glorious-revolution
+    type: politics
+    title: 光榮革命
+    start: '1688-11-05'
+    end: '1689-12-16'
+    place: eu.london
+    importance: 1
+    kid: 詹姆斯二世和國會的衝突加深。威廉與瑪麗接掌王位並接受新的規則，國王不能自行停止法律或任意收稅。
+    detail: 威廉登陸是英格蘭舊曆 11 月 5 日（荷蘭新曆 11 月 15 日）。稱「光榮」是通稱，蘇格蘭、愛爾蘭仍發生戰事。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 威廉三世
+          - 瑪麗二世
+      - polity: eu.netherlands
+    routes:
+      - polity: eu.netherlands
+        kind: naval
+        path:
+          - eu.the-hague
+          - - 2.3
+            - 51.6
+          - - 0.4
+            - 50.7
+          - - -1.5
+            - 50.25
+          - eu.torbay
+        start: '1688-11-05'
+        end: '1689-12-16'
+    sources:
+      - 《權利法案》1689 年，英國議會檔案館 https://www.legislation.gov.uk/aep/WillandMarSess2/1/2/body/enacted
+      - 威廉《宣言》1688 年
+    status: draft
+  - id: eu.1690-boyne
+    type: battle
+    title: 博因河戰役
+    start: '1690-07-01'
+    place: eu.boyne
+    importance: 2
+    winner: eu.england
+    kid: 威廉率軍渡過博因河，擊退想奪回王位的詹姆斯。愛爾蘭的戰事仍延續到隔年。
+    detail: 愛爾蘭舊曆 7 月 1 日為公曆 7 月 11 日。愛爾蘭戰事涉及王位、信仰和土地權利。
+    sides:
+      - polity: eu.england
+        leaders:
+          - 威廉三世
+      - name: 詹姆斯二世軍
+        leaders:
+          - 詹姆斯二世
+    sources:
+      - 喬治・斯托里《愛爾蘭戰爭實錄》博因河條
+      - 愛爾蘭公共工程局戰場資料
+    status: draft
+  - id: eu.1690-transylvanian-diploma
+    type: politics
+    title: 利奧波德文書規定外西凡尼亞地位
+    start: '1690-12-04'
+    place: eu.vienna
+    importance: 2
+    kid: 哈布斯堡君主承認外西凡尼亞部分法律與地方制度，同時加強對它的軍政控制。
+    detail: 初稿與正式文本分兩階段，版圖以駐軍及地方行政逐步移交表示。
+    sides:
+      - polity: eu.austria
+      - polity: eu.transylvania
+    sources:
+      - 《利奧波德文書》初版 1690 年、修訂文本 1691 年
+    status: draft
+  - id: eu.1691-limerick-treaty
+    type: politics
+    title: 利默里克條約結束愛爾蘭戰事
+    start: '1691-10-03'
+    place: eu.limerick
+    importance: 2
+    kid: 愛爾蘭的詹姆斯派守軍議和。一些士兵獲准離開前往法國，留在愛爾蘭的天主教徒則仍面對後來的法律限制。
+    detail: 愛爾蘭舊曆，對應新曆 10 月 13 日。
+    sides:
+      - polity: eu.england
+      - name: 詹姆斯二世軍
+    sources:
+      - 《利默里克條約》軍事與民事條款，1691 年 10 月 3 日
+    status: draft
+  - id: eu.1696-azov-taken
+    type: siege
+    title: 俄國攻下亞速
+    start: '1696-07-19'
+    place: eu.azov
+    importance: 2
+    winner: eu.russia
+    kid: 彼得用新船隊封住亞速的水路，俄軍才攻下這座要塞，暫時有了通往亞速海的基地。
+    detail: 俄國舊曆 7 月 19 日，公曆 7 月 29 日。共用羅斯托夫格以頓河口要塞控制呈現階段性易手。
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 彼得一世
+      - polity: eu.ottoman
+    sources:
+      - 彼得一世《書信與文書》1696 年亞速戰役書信
+      - 《君士坦丁堡條約》1700 年
+    status: draft
+  - id: eu.1697-zenta
+    type: battle
+    title: 森塔戰役
+    start: '1697-09-11'
+    place: eu.senta
+    importance: 2
+    winner: eu.austria
+    kid: 鄂圖曼軍正在過蒂薩河時，歐根親王率哈布斯堡軍突擊。這場敗仗讓鄂圖曼更難維持匈牙利的領地。
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 歐根親王
+      - polity: eu.ottoman
+    sources:
+      - 歐根親王森塔戰報，1697 年 9 月
+      - 奧地利國家檔案館
+    status: draft
+  - id: eu.1697-ryswick
+    type: politics
+    title: 里斯維克和約
+    start: '1697-09-20'
+    end: '1697-10-30'
+    place: eu.rijswijk
+    importance: 2
+    kid: 法國與各國停止戰爭。法國留下史特拉斯堡，交還盧森堡、弗萊堡等地，也同意洛林公爵回國掌權。
+    detail: 法帝一約簽於 10 月 30 日，弗萊堡與洛林依該約及其後交接落格。
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+      - polity: eu.england
+      - polity: eu.netherlands
+      - polity: eu.austria
+      - polity: eu.lorraine
+    sources:
+      - 《里斯維克和約》法西、法英、法荷及法帝各約，1697 年
+    status: draft
+  - id: eu.1699-karlowitz
+    type: politics
+    title: 卡洛維茨條約
+    start: '1699-01-26'
+    place: eu.sremski-karlovci
+    importance: 1
+    kid: 多場戰事後，鄂圖曼與對手議和。哈布斯堡保有匈牙利大部分地區，威尼斯得到摩里亞，波蘭收回波多利亞。
+    detail: 巴納特仍屬鄂圖曼，俄國的亞速地位由 1700 年另約確認。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.austria
+      - polity: eu.commonwealth
+      - polity: eu.venice
+    sources:
+      - 《卡洛維茨條約》奧地利、波蘭立陶宛、威尼斯各約
+      - 謝潑德《歷史地圖集》1668–1699 年領土調整圖
+    status: draft
+  - id: eu.1653-stettin-recess
+    type: politics
+    title: 瑞典與布蘭登堡劃分波美拉尼亞
+    start: '1653-05-04'
+    place: eu.szczecin
+    importance: 3
+    kid: 兩邊依西發里亞和約談好邊界。布蘭登堡在東邊管理科爾貝格一帶，瑞典保有什切青。
+    sides:
+      - polity: eu.sweden
+      - polity: eu.prussia
+    sources:
+      - 《什切青議定書》1653 年
+      - 沃德《劍橋近代史地圖集》西發里亞和約圖
+    status: draft
+  - id: eu.1654-scottish-union-ordinance
+    type: politics
+    title: 護國政府把蘇格蘭納入共和國
+    start: '1654-04-12'
+    place: eu.edinburgh
+    importance: 2
+    kid: 克倫威爾政府派人管治蘇格蘭，又安排蘇格蘭代表到西敏寺開會。1660 年復辟後，蘇格蘭原有的政府恢復運作。
+    detail: 採英格蘭舊曆。低地多數城市在 1650–1651 年已被占領，北部各地由蒙克後續設駐軍。
+    sides:
+      - polity: eu.england
+      - polity: eu.scotland
+    sources:
+      - 《蘇格蘭與英格蘭合併法令》1654 年 4 月 12 日，British History Online
+    status: draft
+  - id: eu.1685-code-noir
+    type: politics
+    title: 法國王室頒布《黑法典》
+    start: 1685-03
+    place: eu.versailles
+    importance: 2
+    kid: 法王替加勒比海殖民地訂出奴隸制度的規則。這套法律讓殖民地繼續奴役人，遭奴役者連工作和家人團聚也受控制。
+    detail: 1685 年敕令適用於部分法屬島嶼，各殖民地登記與後續法令有別。
+    sides:
+      - polity: eu.france
+      - name: 法屬加勒比居民
+    sources:
+      - 路易十四《關於治理美洲諸島的敕令》，1685 年 3 月，法國海外檔案館
+    status: draft

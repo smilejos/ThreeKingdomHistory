@@ -1,0 +1,644 @@
+events:
+  - id: eu.1755-lisbon-earthquake
+    type: politics
+    title: 里斯本大地震
+    start: '1755-11-01'
+    place: eu.lisbon
+    importance: 1
+    kid: 地震、海嘯和火災重創里斯本。許多人失去家園，政府派人調查各地災情，並規劃重建市中心。
+    detail: 震央位置與死亡人數有不同估算。
+    sides:
+      - polity: eu.portugal
+    sources:
+      - 葡萄牙托雷杜通博國家檔案館《1756 年地震問卷》
+      - 蓬巴爾侯爵重建文件
+    status: draft
+  - id: eu.1756-versailles-alliance
+    type: alliance
+    title: 法國與奧地利締結防禦同盟
+    start: '1756-05-01'
+    place: eu.versailles
+    importance: 2
+    kid: 法國與哈布斯堡以往常打仗，現在卻因歐洲各國重新結盟而互相承諾防衛。英國則轉向和普魯士合作。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.britain
+        team: 2
+      - polity: eu.prussia
+        team: 2
+    sources:
+      - 《第一次凡爾賽條約》1756 年 5 月 1 日
+      - 《西敏寺協定》1756 年
+    status: draft
+  - id: eu.1756-seven-years-war
+    type: politics
+    title: 七年戰爭
+    start: '1756-08-29'
+    end: '1763-02-15'
+    place: eu.dresden
+    importance: 1
+    kid: 普魯士攻進薩克森，英法也在海外爭奪港口與殖民地。戰後普魯士保住西里西亞，英國在北美取得更多領土。
+    detail: 歐洲戰事以普軍進薩克森起算，北美衝突早在 1754 年已開始。各參戰國並非全程採同一陣營。
+    sides:
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.france
+        team: 2
+      - polity: eu.russia
+        team: 2
+      - polity: eu.saxony
+        team: 2
+    sources:
+      - 腓特烈二世《七年戰爭史》開戰章
+      - 《巴黎條約》與《胡貝圖斯堡和約》1763 年
+    status: draft
+  - id: eu.1757-kolin
+    type: battle
+    title: 科林戰役
+    start: '1757-06-18'
+    place: eu.kolin
+    importance: 2
+    winner: eu.austria
+    kid: 哈布斯堡援軍在科林擊敗腓特烈二世。普軍無法再圍住布拉格，只好撤出波希米亞。
+    sides:
+      - polity: eu.austria
+      - polity: eu.prussia
+    sources:
+      - 腓特烈二世《七年戰爭史》科林戰事
+      - 奧地利戰爭檔案館道恩戰報
+    status: draft
+  - id: eu.1758-koenigsberg-occupation
+    type: politics
+    title: 俄軍接管東普魯士
+    start: '1758-01-11'
+    place: eu.konigsberg
+    importance: 2
+    kid: 俄軍進入柯尼斯堡，在東普魯士設立占領政府。當地由俄國管理幾年，直到俄普議和。
+    detail: 俄國舊曆 1 月 11 日等於當地 1 月 22 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.prussia
+    sources:
+      - 俄羅斯國家軍事歷史檔案館東普魯士軍政文件
+      - 克里斯多福・克拉克《鋼鐵王國》七年戰爭章
+    status: draft
+  - id: eu.1759-kunersdorf
+    type: battle
+    title: 庫訥斯多夫戰役
+    start: '1759-08-12'
+    place: eu.kunersdorf
+    importance: 2
+    winner: eu.russia
+    kid: 俄軍和哈布斯堡軍重創普魯士軍，普魯士首都一度告急。聯軍沒有立即繼續向柏林推進。
+    detail: 普魯士公曆 8 月 12 日，俄國舊曆 8 月 1 日。
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.prussia
+        team: 2
+    sources:
+      - 腓特烈二世《七年戰爭史》庫訥斯多夫戰役
+      - 俄國薩爾蒂科夫戰報
+    status: draft
+  - id: eu.1762-petersburg-peace
+    type: politics
+    title: 俄國與普魯士議和
+    start: '1762-04-24'
+    place: eu.saint-petersburg
+    importance: 2
+    kid: 新沙皇彼得三世下令停止對普魯士作戰，把東普魯士等占領地交還。普魯士因此少了一條戰線。
+    detail: 俄國舊曆 4 月 24 日，公曆 5 月 5 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.prussia
+    sources:
+      - 《聖彼得堡和約》1762 年俄普條約
+    status: draft
+  - id: eu.1762-catherine
+    type: succession
+    title: 葉卡捷琳娜二世即位
+    start: '1762-06-28'
+    place: eu.saint-petersburg
+    importance: 1
+    kid: 葉卡捷琳娜得到近衛軍等人的支持，彼得三世失去王位。她成為俄國君主，之後統治三十多年。
+    detail: 俄國舊曆 6 月 28 日、新曆 7 月 9 日。正式加冕在同年 9 月舊曆。
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 葉卡捷琳娜二世
+    sources:
+      - 葉卡捷琳娜二世《即位宣言》1762 年 6 月 28 日
+      - 葉卡捷琳娜《回憶錄》
+    status: draft
+  - id: eu.1763-paris-peace
+    type: politics
+    title: 巴黎條約重分海外領地
+    start: '1763-02-10'
+    place: eu.paris
+    importance: 2
+    kid: 法國把加拿大交給英國，西班牙割讓佛羅里達，英國也退還戰中攻下的一些城市。海外居民和原住民族沒有共同決定這些安排。
+    detail: 米諾卡島歸還英國，歐洲共用單元沒有獨立米諾卡島格。
+    sides:
+      - polity: eu.britain
+      - polity: eu.france
+      - polity: eu.spain
+    sources:
+      - 《巴黎條約》1763 年 2 月 10 日，耶魯法學院條約全文 https://avalon.law.yale.edu/18th_century/paris763.asp
+    status: draft
+  - id: eu.1763-hubertusburg
+    type: politics
+    title: 胡貝圖斯堡和約
+    start: '1763-02-15'
+    place: eu.hubertusburg
+    importance: 2
+    kid: 普魯士、奧地利與薩克森結束戰爭。普魯士保住西里西亞，薩克森恢復自己的政府。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.austria
+      - polity: eu.saxony
+    sources:
+      - 《胡貝圖斯堡和約》1763 年 2 月 15 日
+    status: draft
+  - id: eu.1764-hetmanate-end
+    type: politics
+    title: 俄國取消哥薩克酋長職位
+    start: '1764-11-10'
+    place: eu.hlukhiv
+    importance: 2
+    kid: 葉卡捷琳娜二世撤去哥薩克酋長的職位，改由俄國派出的機構管理。地方軍事與行政制度之後陸續改變。
+    detail: 俄國舊曆 11 月 10 日，新曆 11 月 21 日。地方制度直到 1780 年代才進一步整編。
+    sides:
+      - polity: eu.russia
+      - polity: eu.cossacks
+    sources:
+      - 葉卡捷琳娜二世設第二小俄羅斯院諭令，1764 年
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》酋長國條
+    status: draft
+  - id: eu.1765-man-revestment
+    type: politics
+    title: 英國王室收回馬恩島主要領主權
+    start: '1765-05-10'
+    place: eu.douglas
+    importance: 3
+    kid: 英國國會同意買回馬恩島的主要領主權，以便管理海關。島上仍保有自己的議會。
+    detail: 條款與主要權力交接分期，版圖採共用勢力表 6 月交接，馬恩仍屬王室領地。
+    sides:
+      - polity: eu.britain
+      - polity: eu.man
+    sources:
+      - 英國《馬恩島購買法》1765 年及馬恩島國家遺產館交接文件
+    status: draft
+  - id: eu.1766-lorraine-france
+    type: politics
+    title: 洛林公國歸入法國
+    start: '1766-02-23'
+    place: eu.nancy
+    importance: 2
+    kid: 洛林公爵斯坦尼斯瓦夫去世，法國依先前的協議接管洛林。南錫因此正式由法國治理。
+    sides:
+      - polity: eu.lorraine
+      - polity: eu.france
+    sources:
+      - 《維也納和約》洛林條款
+      - 洛林博物館斯坦尼斯瓦夫紀事
+    status: draft
+  - id: eu.1768-corsica-versailles
+    type: politics
+    title: 熱那亞把科西嘉管理權交給法國
+    start: '1768-05-15'
+    place: eu.versailles
+    importance: 2
+    kid: 熱那亞和法國簽約，把在科西嘉的權利交給法國。島上追求自治的軍隊仍繼續抵抗。
+    detail: 巴斯蒂亞格按沿海主城，島內帕奧利政府的主要地盤和港口不完全重合。
+    sides:
+      - polity: eu.genoa
+      - polity: eu.france
+      - polity: eu.corsica
+    sources:
+      - 《凡爾賽條約》1768 年 5 月 15 日
+      - 法國外交檔案館
+    status: draft
+  - id: eu.1769-ponte-novu
+    type: battle
+    title: 科西嘉軍在蓬特諾武戰敗
+    start: '1769-05-08'
+    end: '1769-05-09'
+    place: eu.ponte-novu
+    importance: 2
+    winner: eu.france
+    kid: 帕奧利的科西嘉軍在橋邊被法軍打敗。法國控制科西嘉島，帕奧利逃往海外。
+    sides:
+      - polity: eu.france
+      - polity: eu.corsica
+    sources:
+      - 帕斯夸萊・帕奧利《書信集》1769 年 5 月
+      - 科西嘉博物館蓬特諾武資料
+    status: draft
+  - id: eu.1770-chesme
+    type: battle
+    title: 切什梅灣海戰
+    start: '1770-06-24'
+    end: '1770-06-26'
+    place: eu.cesme
+    importance: 2
+    winner: eu.russia
+    kid: 俄國艦隊遠航到愛琴海，在切什梅灣擊敗鄂圖曼艦隊。海戰也使鄂圖曼必須在多處調動兵力。
+    detail: 俄國舊曆 6 月 24–26 日，公曆 7 月 5–7 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.ottoman
+    sources:
+      - 阿列克謝・奧爾洛夫切什梅戰報，1770 年
+      - 俄羅斯國家海軍博物館
+    status: draft
+  - id: eu.1771-kalmyk-migration
+    type: migration
+    title: 許多卡爾梅克人離開伏爾加河
+    start: '1771-01-05'
+    place: eu.elista
+    importance: 2
+    kid: 不少卡爾梅克家庭向東遷往準噶爾。路途艱難，許多人未能抵達，留在伏爾加河一帶的人改由俄國直接管治。
+    detail: 起行日期採俄國舊曆 1 月 5 日，公曆 1 月 16 日。汗國撤銷另於秋天。
+    sides:
+      - polity: eu.kalmyk
+      - polity: eu.russia
+    sources:
+      - 彼得・帕拉斯《俄羅斯帝國各省遊記》卡爾梅克篇
+      - 清《土爾扈特全部歸順記》
+    status: draft
+  - id: eu.1772-first-partition
+    type: politics
+    title: 第一次瓜分波蘭
+    start: '1772-08-05'
+    place: eu.saint-petersburg
+    importance: 1
+    kid: 俄國、普魯士與奧地利約定各取波蘭立陶宛一部分領土。聯邦仍然存在，但失去許多土地和居民。
+    detail: 俄國舊曆 7 月 25 日等於公曆 8 月 5 日。以條約承認日一致落格，各國駐軍進駐與 1773 年被迫批准另有日期。
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.russia
+      - polity: eu.prussia
+      - polity: eu.austria
+    sources:
+      - 《第一次瓜分波蘭條約》1772 年 8 月 5 日各約
+      - 華沙中央古文書檔案館割地文件
+    status: draft
+  - id: eu.1773-tsarskoye-selo
+    type: politics
+    title: 丹麥與俄國交換領地
+    start: '1773-08-12'
+    place: eu.saint-petersburg
+    importance: 2
+    kid: 俄國君主放棄哥托普家族在荷爾斯泰因的權利，丹麥王室從而掌握更多地方。這讓兩家長期的領地爭執平息。
+    detail: 哥托普領在年底實際交接，圖依正式交接月換色。
+    sides:
+      - polity: eu.denmark
+      - polity: eu.russia
+      - polity: eu.schleswig-holstein
+    sources:
+      - 《皇村條約》1773 年，丹麥國家檔案館
+    status: draft
+  - id: eu.1773-pugachev
+    type: politics
+    title: 普加喬夫起事
+    start: '1773-09-17'
+    end: '1775-01-10'
+    place: eu.orenburg
+    importance: 2
+    kid: 普加喬夫自稱是前任沙皇，許多哥薩克人、農奴和工人跟隨他反抗。俄國派軍平定，農奴仍受地主約束。
+    detail: 舊曆 9 月 17 日起事，1775 年舊曆 1 月 10 日普加喬夫被處決。
+    sides:
+      - polity: eu.russia
+      - name: 普加喬夫起事軍
+        leaders:
+          - 葉梅利揚・普加喬夫
+    sources:
+      - 普加喬夫《1773 年致雅伊克哥薩克諭令》
+      - 普希金《普加喬夫史》
+    status: draft
+  - id: eu.1774-kucuk-kaynarca
+    type: politics
+    title: 庫楚克開納吉條約
+    start: '1774-07-10'
+    place: eu.kaynarca
+    importance: 2
+    kid: 鄂圖曼戰敗後承認克里米亞汗國從蘇丹的政治管轄脫離，並把刻赤等要塞交給俄國。俄國商船取得更多航行權。
+    detail: 俄國舊曆 7 月 10 日，新曆 7 月 21 日。汗國仍存到 1783 年。
+    sides:
+      - polity: eu.russia
+      - polity: eu.ottoman
+      - polity: eu.crimea
+    sources:
+      - 《庫楚克開納吉條約》1774 年，第三、十一、十九、二十條
+    status: draft
+  - id: eu.1775-sich
+    type: politics
+    title: 俄軍撤除札波羅熱塞契
+    start: '1775-06-04'
+    place: eu.zaporizhzhia
+    importance: 2
+    kid: 俄軍包圍哥薩克人的塞契，要求交出營地。塞契被撤除後，有人留下，也有人遷往多瑙河附近。
+    detail: 俄國舊曆 6 月 4 日至 5 日，公曆 6 月 15 日至 16 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.zaporizhian-sich
+    sources:
+      - 葉卡捷琳娜二世《撤除札波羅熱塞契宣言》1775 年
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》新塞契條
+    status: draft
+  - id: eu.1775-bukovina
+    type: politics
+    title: 奧地利取得布科維納
+    start: '1775-05-07'
+    place: eu.chernivtsi
+    importance: 2
+    kid: 哈布斯堡和鄂圖曼議定，把摩爾達維亞北部交給奧地利，作為連接加利西亞與外西凡尼亞的走廊。
+    detail: 奧地利早在 1774 年派兵進駐，邊界標定尚有後續協議。
+    sides:
+      - polity: eu.austria
+      - polity: eu.ottoman
+      - polity: eu.moldavia
+    sources:
+      - 《奧鄂關於布科維納割讓協定》1775 年 5 月 7 日
+      - 維也納國家檔案館
+    status: draft
+  - id: eu.1778-american-war-europe
+    type: alliance
+    title: 美國獨立戰爭中的歐洲
+    start: '1778-02-06'
+    end: '1783-09-03'
+    place: eu.paris
+    importance: 1
+    kid: 法國和美國結盟，西班牙後來也對英國開戰。英國得同時應付歐洲與海外的戰場，最後承認美國獨立。
+    detail: 航線示意盟約後法國艦隊自土倫出航，至地圖西界為止。其後西班牙、荷蘭分別在 1779、1780 年參戰。
+    sides:
+      - polity: eu.france
+        team: 1
+      - name: 美國
+        team: 1
+      - polity: eu.britain
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: naval
+        path:
+          - eu.toulon
+          - - 6.04
+            - 42.5
+          - - 1.1
+            - 37.7
+          - - -5.58
+            - 35.9
+          - - -30
+            - 29.5
+        start: '1778-04-13'
+        end: 1778-05
+    sources:
+      - 《美法同盟條約》1778 年，美國國家檔案館 https://www.archives.gov/milestone-documents/treaty-of-alliance-with-france
+      - 《巴黎條約》1783 年
+    status: draft
+  - id: eu.1779-teschen
+    type: politics
+    title: 特申和約
+    start: '1779-05-13'
+    place: eu.cesky-tesin
+    importance: 2
+    kid: 普魯士不願奧地利取得大部分巴伐利亞。雙方議和後，奧地利得到因河地區，巴伐利亞的大部分仍由本地選侯治理。
+    detail: 因河地區未獨立成格。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.austria
+      - polity: eu.bavaria
+    sources:
+      - 《特申和約》1779 年 5 月 13 日
+    status: draft
+  - id: eu.1781-toleration
+    type: politics
+    title: 哈布斯堡頒布宗教寬容令
+    start: '1781-10-13'
+    place: eu.vienna
+    importance: 2
+    kid: 約瑟夫二世給部分新教徒和東正教信徒更多信仰自由。他們可以在一定條件下聚會，也更容易從事工作。
+    detail: 各領地公布日期與適用規定不同，猶太居民的相關敕令另頒。
+    sides:
+      - polity: eu.austria
+    sources:
+      - 約瑟夫二世《宗教寬容敕令》1781 年 10 月 13 日 https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/ghdi%3Adocument-3643
+    status: draft
+  - id: eu.1781-serfdom-patent
+    type: politics
+    title: 約瑟夫二世放寬農民人身限制
+    start: '1781-11-01'
+    place: eu.prague
+    importance: 2
+    kid: 領主過去能限制農民搬家、結婚或學手藝。新法讓波希米亞許多農民有更多選擇，原有的租稅和勞役仍須負擔。
+    detail: 各領地推行年月不同。敕令處理人身隸屬，地租或徭役並未同時廢除。
+    sides:
+      - polity: eu.austria
+    sources:
+      - 約瑟夫二世《廢除農奴制敕令》1781 年 11 月 1 日，德國歷史文獻與圖像資料庫 https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/emperor-joseph-ii-s-patent-on-serfdom-leibeigenschaft-november-1-1781.pdf
+    status: draft
+  - id: eu.1782-minorca
+    type: surrender
+    title: 西班牙取得米諾卡島
+    start: '1782-02-05'
+    place: eu.mahon
+    importance: 2
+    kid: 西班牙和法國圍攻島上的英軍要塞。英軍投降後，西班牙控制這個地中海港口。
+    detail: 米諾卡島在圖上無獨立格，帕爾馬格是馬略卡。
+    sides:
+      - polity: eu.spain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 2
+    sources:
+      - 聖費利佩堡投降條約 1782 年 2 月
+      - 《英西凡爾賽條約》1783 年
+    status: draft
+  - id: eu.1783-crimea-annexed
+    type: politics
+    title: 俄國併吞克里米亞
+    start: '1783-04-08'
+    place: eu.bakhchisaray
+    importance: 1
+    kid: 俄國宣布接管克里米亞汗國。原來由汗國治理的地方歸入俄國，克里米亞韃靼人面對新的土地與行政制度。
+    detail: 俄國舊曆 4 月 8 日是公曆 4 月 19 日。公告、各地宣誓與行政設置分期。
+    sides:
+      - polity: eu.russia
+      - polity: eu.crimea
+    sources:
+      - 葉卡捷琳娜二世《納入克里米亞、塔曼和庫班之宣言》1783 年 4 月 8 日
+    status: draft
+  - id: eu.1783-georgievsk
+    type: alliance
+    title: 東喬治亞接受俄國保護
+    start: '1783-07-24'
+    place: eu.georgievsk
+    importance: 2
+    kid: 東喬治亞的國王希望得到俄國的軍事保護，答應把部分外交決定交給俄國。當地仍由自己的國王治理。
+    detail: 俄國舊曆 7 月 24 日，公曆 8 月 4 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.kartli-kakheti
+    sources:
+      - 《格奧爾吉耶夫斯克條約》1783 年，第一、二、六條
+    status: draft
+  - id: eu.1783-paris-american-peace
+    type: politics
+    title: 英國正式承認美國獨立
+    start: '1783-09-03'
+    place: eu.paris
+    importance: 2
+    kid: 英國在巴黎簽約承認美國，並和法國、西班牙另簽和約。西班牙取回佛羅里達，英國保住直布羅陀。
+    sides:
+      - polity: eu.britain
+      - polity: eu.france
+      - polity: eu.spain
+      - name: 美國
+    sources:
+      - 《巴黎條約》1783 年，美國國家檔案館 https://www.archives.gov/milestone-documents/treaty-of-paris
+      - 《英西凡爾賽條約》1783 年
+    status: draft
+  - id: eu.1787-prussian-dutch-intervention
+    type: politics
+    title: 普魯士出兵荷蘭
+    start: '1787-09-13'
+    place: eu.utrecht
+    importance: 2
+    kid: 荷蘭的愛國派和奧蘭治派爭奪權力，普魯士軍跨界支援執政威廉五世。愛國派的許多領袖離開荷蘭。
+    detail: 短期軍事干預，荷蘭政府恢復由奧蘭治派主導，未把各格著成普魯士色。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.netherlands
+      - name: 荷蘭愛國派
+    sources:
+      - 荷蘭國家檔案館愛國派與 1787 年普魯士干預文書
+    status: draft
+  - id: eu.1788-iasi-occupation
+    type: politics
+    title: 俄軍進入雅西
+    start: ~1788-11
+    place: eu.iasi
+    importance: 2
+    kid: 俄國和鄂圖曼再次開戰。俄軍進駐摩爾達維亞首府雅西，附近鄉村和要塞仍由不同軍隊控制。
+    detail: 以外國檔案中的雅西地圖研究所述 1788 年 11 月俄軍就地過冬為主要依據，仍待核軍文書。
+    sides:
+      - polity: eu.russia
+      - polity: eu.moldavia
+      - polity: eu.ottoman
+    sources:
+      - 《外國檔案中的雅西城市圖，1739–1833》戰時駐軍研究
+      - 沃德《劍橋近代史地圖集》圖 105
+    status: draft
+  - id: eu.1788-ochakiv
+    type: siege
+    title: 俄軍攻下奧恰基夫
+    start: '1788-12-06'
+    place: eu.ochakiv
+    importance: 2
+    winner: eu.russia
+    kid: 俄軍在冬天攻下黑海邊的奧恰基夫要塞。鄰近的哈吉貝伊仍由鄂圖曼治理一段時間。
+    detail: 俄國舊曆 12 月 6 日，公曆 12 月 17 日。奧恰基夫未獨立成格。
+    sides:
+      - polity: eu.russia
+      - polity: eu.ottoman
+    sources:
+      - 波坦金奧恰基夫戰報，1788 年 12 月
+      - 《雅西條約》相關條款
+    status: draft
+  - id: eu.1789-estates-summons
+    type: politics
+    title: 路易十六召集三級會議
+    start: '1789-01-24'
+    place: eu.versailles
+    importance: 2
+    kid: 法國政府缺錢。國王請教士、貴族和其餘居民選出代表，帶著各地的意見到凡爾賽開會。
+    detail: 本期終點取三級會議開幕月初，開幕卡交下一期。
+    sides:
+      - polity: eu.france
+        leaders:
+          - 路易十六
+    sources:
+      - 路易十六《召開三級會議敕書與選舉規則》1789 年 1 月 24 日，法國國家檔案館
+    status: draft
+  - id: eu.1762-kartli-kakheti
+    type: founding
+    title: 卡特利與卡赫季共用一位國王
+    start: ~1762-07
+    place: eu.tbilisi
+    importance: 2
+    kid: 赫拉克略二世繼承父親的王位，把東喬治亞的卡特利與卡赫季合在同一王室之下。
+    detail: 合一的月份未查到，取同年年中。
+    sides:
+      - polity: eu.kartli-kakheti
+    sources:
+      - 《格奧爾吉耶夫斯克條約》1783 年赫拉克略國號
+      - 羅納德・蘇尼《喬治亞民族的形成》東部王國章
+    status: draft
+  - id: eu.1770-kutaisi-imereti
+    type: politics
+    title: 伊梅列季恢復庫塔伊西要塞
+    start: 1770-08
+    place: eu.kutaisi
+    importance: 3
+    kid: 伊梅列季國王與俄軍合作，奪回庫塔伊西附近的要塞。這些據點使伊梅列季王國能維持當地的統治。
+    detail: 1648 接縫按西喬治亞勢力範圍把庫塔伊西格歸明格列利亞，史實上應細辨伊梅列季王室、明格列利亞與鄂圖曼要塞興替。
+    sides:
+      - polity: eu.imereti
+      - polity: eu.ottoman
+    sources:
+      - 喬治亞國家圖書館數位典藏《庫塔伊西：十五至十八世紀》相關章
+      - 俄羅斯高加索軍政文書
+    status: draft
+  - id: eu.1777-trento-customs
+    type: politics
+    title: 特倫托與提洛訂立關稅協定
+    start: '1777-07-24'
+    place: eu.trento
+    importance: 3
+    kid: 特倫托主教親王與瑪麗亞・泰瑞莎同意共用部分關稅規定，也交換一些地方管轄權。特倫托仍有自己的親王政府。
+    detail: 終點按共用接縫以奧色代表軍政與關稅聯繫。主教領 1803 年才撤除。
+    sides:
+      - polity: eu.austria
+      - polity: eu.hre
+    sources:
+      - 《特倫托與提洛協定》1777 年 7 月 24 日，特倫托教區檔案館 ADTn ACV 史料第 6 箱
+    status: draft
+  - id: eu.1777-palatinate-bavaria
+    type: succession
+    title: 普法爾茨選侯繼承巴伐利亞
+    start: '1777-12-30'
+    place: eu.mannheim
+    importance: 3
+    kid: 巴伐利亞選侯去世後，普法爾茨選侯卡爾・特奧多爾繼承他的領地。他隨後移居慕尼黑，兩地共由一位選侯治理。
+    sides:
+      - polity: eu.bavaria
+      - polity: eu.palatinate
+    sources:
+      - 維特爾斯巴赫家族繼承議定書
+      - 《特申和約》1779 年
+    status: draft
+  - id: eu.1789-equiano-narrative
+    type: politics
+    title: 艾奎亞諾出版自傳，反對奴隸貿易
+    start: 1789-03
+    place: eu.london
+    importance: 2
+    kid: 艾奎亞諾寫下自己遭奴役、後來買回自由的經歷。他讓讀者明白，奴隸貿易怎樣拆散家庭，也參與爭取廢除這種貿易。
+    detail: 自傳述出生於非洲，部分當時文書另記卡羅來納。卡片保留有見於自傳及當代記錄的親身經歷與反奴隸貿易行動。
+    sides:
+      - name: 英國廢奴運動
+    sources:
+      - 歐勞達・艾奎亞諾《艾奎亞諾生平奇遇記》1789 年倫敦初版
+    status: draft
