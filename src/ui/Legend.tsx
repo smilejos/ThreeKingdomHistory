@@ -4,6 +4,17 @@ import { isApprox } from '../lib/time';
 import { EVIDENCE, type Evidence } from './evidence';
 import { ICON_LEGEND, isCultureLens, type Lens } from '../lib/lens';
 
+type CultureC = NonNullable<Data['cultures']>[number];
+/** 同一族群（文化）分在幾處、各有一筆光暈時（例如遷徙前後的原鄉與新居），圖例只列一次，說明合在一起 */
+function mergeByName(list: CultureC[]) {
+  const m = new Map<string, CultureC>();
+  for (const c of list) {
+    const had = m.get(c.name);
+    m.set(c.name, had ? { ...had, kid: [had.kid, c.kid].filter(Boolean).join('\n') } : c);
+  }
+  return [...m.values()];
+}
+
 export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
   data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void; lens?: Lens;
 }) {
@@ -29,7 +40,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
   const cultures = (data.cultures ?? []).filter((c) => t >= c.t0 && t < c.t1);
   // 考古文化與族群分布分開列（臺灣的原住民族群是 kind: people）
   const groups = ([['archaeology', '考古文化'], ['people', '族群']] as const)
-    .map(([kind, label]) => ({ label, list: cultures.filter((c) => c.kind === kind) })).filter((g) => g.list.length);
+    .map(([kind, label]) => ({ label, list: mergeByName(cultures.filter((c) => c.kind === kind)) })).filter((g) => g.list.length);
   const noun = data.meta.unitNoun ?? '郡';
 
   return (
