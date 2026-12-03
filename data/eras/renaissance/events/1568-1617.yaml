@@ -1,0 +1,469 @@
+events:
+  - id: eu.1568-dutch-revolt
+    type: battle
+    title: 尼德蘭起義
+    start: "1568-05-23"
+    place: eu.heiligerlee
+    importance: 1
+    sides:
+      - name: 奧蘭治派起義軍
+        team: 1
+      - polity: eu.spain
+        team: 2
+    winner: 奧蘭治派起義軍
+    kid: 反對腓力二世的軍隊在海利赫萊打敗王軍。地方權利、稅負和宗教衝突讓戰事延續多年。
+    sources:
+      - 彼得・克里斯蒂安松・博爾《尼德蘭戰爭起源與進程》海利赫萊條；荷蘭史典 https://www.canonvannederland.nl/en/opstand
+    status: draft
+  - id: eu.1568-san-juan-ulua
+    type: battle
+    title: 聖胡安德烏盧阿港衝突
+    start: "1568-09-23"
+    place: eu.plymouth
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - name: 霍金斯船隊
+    kid: 霍金斯先在非洲把人掠去賣為奴，之後船隊在墨西哥港口與西班牙開戰，有些船員死傷或遭俘。
+    detail: 事件地點為船隊出航的普利茅斯，交戰發生在今墨西哥韋拉克魯斯外港。航海者的說法也具有自辯性。
+    sources:
+      - 約翰・霍金斯〈第三次航行〉，理查・哈克盧特《英格蘭航海志》
+    status: draft
+  - id: eu.1569-lublin
+    type: alliance
+    title: 波蘭與立陶宛締結盧布林聯合
+    start: "1569-07-01"
+    place: eu.lublin
+    importance: 2
+    sides:
+      - polity: eu.poland
+      - polity: eu.lithuania
+      - polity: eu.commonwealth
+    kid: 波蘭與立陶宛約定共同推選君主與共開國會，兩地仍各有軍隊、財政和法律。
+    sources:
+      - 《盧布林聯合文書》（1569 年 7 月 1 日），波蘭中央歷史檔案館
+    status: draft
+  - id: eu.1571-moscow-fire
+    type: politics
+    title: 克里米亞汗軍抵達莫斯科
+    start: "1571-05-24"
+    place: eu.moscow
+    importance: 2
+    sides:
+      - polity: eu.crimea
+      - polity: eu.russia
+    kid: 汗軍襲入莫斯科附近，城內大火使居民死傷和流離。汗軍撤回，沒有接管俄羅斯。
+    sources:
+      - 海因里希・馮・施塔登《莫斯科國記》1571 年大火段
+    status: draft
+  - id: eu.1571-famagusta
+    type: siege
+    title: 法馬古斯塔投降
+    start: 1571-08
+    place: eu.famagusta
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.venice
+    kid: 鄂圖曼攻取賽普勒斯最後的威尼斯據點。停戰條件沒有保住所有人的安全，部分守軍與居民被殺或遭俘。
+    sources:
+      - 內斯托雷・馬蒂嫩戈《法馬古斯塔圍城記》（1572 年）
+    status: draft
+  - id: eu.1571-lepanto
+    type: battle
+    title: 勒班陀海戰
+    start: "1571-10-07"
+    place: eu.lepanto
+    importance: 1
+    sides:
+      - polity: eu.spain
+        team: 1
+      - polity: eu.venice
+        team: 1
+      - polity: eu.papal
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.spain
+    kid: 西班牙、威尼斯與教宗等組成的艦隊擊敗鄂圖曼艦隊。許多被迫划船的人獲釋，賽普勒斯仍由鄂圖曼統治。
+    detail: 交戰地在帕特雷灣口附近，地名沿用當時歐洲所稱勒班陀。
+    sources:
+      - 胡安・德・奧地利致腓力二世的勒班陀戰報（1571 年 10 月）
+      - 布里塞尼奧轉寄的戰報（1571 年 10 月 31 日），西蒙・魯伊斯檔案館藏 https://www.museoferias.net/noticias-de-la-victoria-en-lepanto/
+    status: draft
+  - id: eu.1572-brielle
+    type: politics
+    title: 海上反抗軍攻取布里勒
+    start: "1572-04-01"
+    place: eu.brielle
+    importance: 2
+    sides:
+      - polity: eu.dutch-rebels
+      - polity: eu.spain
+    kid: 反抗腓力二世的船隊攻下布里勒。荷蘭和澤蘭一些城鎮跟著加入反抗。
+    sources:
+      - 彼得・克里斯蒂安松・博爾《尼德蘭戰爭起源與進程》布里勒條；荷蘭國家檔案館保盧斯・鮑斯檔案
+    status: draft
+  - id: eu.1572-st-bartholomew
+    type: politics
+    title: 聖巴托洛繆日屠殺
+    start: "1572-08-24"
+    place: eu.paris
+    importance: 1
+    sides:
+      - name: 王室與武裝群眾
+      - name: 胡格諾派信徒
+    kid: 巴黎的胡格諾派領袖與許多新教居民遭到殺害，暴力也傳到其他城市，有人逃亡或被迫改宗。
+    detail: 刺殺領袖的決策、民間攻擊與各地暴力有不同參與者。王室各成員的責任與死者總數仍有爭論。
+    sources:
+      - 納瓦拉的瑪格麗特《回憶錄》1572 年八月段；查理九世 8 月 26 日巴黎高等法院聲明
+    status: draft
+  - id: eu.1576-ghent-pacification
+    type: alliance
+    title: 根特綏靖協定
+    start: "1576-11-08"
+    place: eu.ghent
+    importance: 2
+    sides:
+      - polity: eu.dutch-rebels
+      - polity: eu.spain
+    kid: 西班牙軍搶掠安特衛普後，新教和天主教為主的省分暫時合作，要求外來軍隊撤走。
+    sources:
+      - 《根特綏靖協定》（1576 年 11 月 8 日），荷蘭國家檔案館
+    status: draft
+  - id: eu.1578-alcacer-quibir
+    type: battle
+    title: 三王戰役
+    start: "1578-08-04"
+    place: eu.ksar-el-kebir
+    importance: 2
+    sides:
+      - polity: eu.saadi
+        team: 1
+      - polity: eu.portugal
+        team: 2
+      - name: 穆罕默德・穆塔瓦基勒派
+        team: 2
+    winner: eu.saadi
+    kid: 葡萄牙國王為支持一位摩洛哥王位主張者出兵，戰敗身亡。摩洛哥新王即位，葡萄牙爆發繼承危機。
+    sources:
+      - 迪亞哥・德・托雷斯《謝里夫史》阿爾卡塞爾基比爾戰役
+    status: draft
+  - id: eu.1579-utrecht
+    type: alliance
+    title: 烏特勒支同盟成立
+    start: "1579-01-23"
+    place: eu.utrecht
+    importance: 2
+    sides:
+      - polity: eu.dutch-rebels
+    kid: 若干北部省分約定共同防禦，日常政務仍由各地自己處理。後來更多地區加入。
+    sources:
+      - 《烏特勒支同盟條約》（1579 年 1 月 23 日）；荷蘭國家檔案館 https://www.nationaalarchief.nl/onderzoeken/archief/1.01.01.00/beschrijving/context
+    status: draft
+  - id: eu.1580-alcantara
+    type: battle
+    title: 葡萄牙王位之爭
+    start: "1580-08-25"
+    place: eu.lisbon
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - name: 安東尼奧支持者
+    kid: 腓力二世的軍隊擊敗葡萄牙王位對手。兩國接下來共用一位君主，葡萄牙仍保有法律與海外政府。
+    sources:
+      - 阿爾瓦公爵 1580 年阿爾坎塔拉戰報；1581 年托馬爾議會文書
+    status: draft
+  - id: eu.1581-abjuration
+    type: politics
+    title: 尼德蘭諸省宣布不再效忠腓力二世
+    start: "1581-07-26"
+    place: eu.the-hague
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    kid: 反抗的省分認為腓力沒有履行保護人民的責任，宣布不再承認他為君主。戰爭仍未結束。
+    sources:
+      - 《廢黜法案》（1581 年 7 月 26 日） https://declarationproject.org/?p=1171
+    status: draft
+  - id: eu.1582-jam-zapolski
+    type: alliance
+    title: 波蘭立陶宛與俄國停戰
+    start: "1582-01-05"
+    place: eu.yam-zapolsky
+    importance: 2
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.russia
+    kid: 俄羅斯放棄對利沃尼亞的要求，把已占的波洛茨克還給聯邦。與瑞典的戰事仍在進行。
+    detail: 俄方儒略曆為 1 月 5 日，採俄方日期。
+    sources:
+      - 《亞姆扎波爾斯基停戰協定》（1582 年 1 月 15 日，公曆）
+    status: draft
+  - id: eu.1585-antwerp
+    type: siege
+    title: 安特衛普向西班牙投降
+    start: "1585-08-17"
+    place: eu.antwerp
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - polity: eu.dutch-rebels
+    winner: eu.spain
+    kid: 圍城一年多後，安特衛普交城。許多新教居民和商人離開，部分到北方省分生活。
+    sources:
+      - 《安特衛普投降協議》（1585 年 8 月 17 日）；普蘭坦－莫雷圖斯博物館 1585 年城防文書
+    status: draft
+  - id: eu.1588-armada
+    type: battle
+    title: 西班牙無敵艦隊
+    start: "1588-05-28"
+    end: 1588-09
+    place: eu.gravelines
+    importance: 1
+    sides:
+      - polity: eu.england
+      - polity: eu.spain
+    kid: 西班牙準備渡海攻英，英艦阻止它與陸軍會合。艦隊改向北繞行，許多船在風暴與航行中損失。
+    detail: 事件從五月出航起算。格拉沃利訥海戰是英格蘭儒略曆 7 月 29 日、西班牙公曆 8 月 8 日。
+    routes:
+      - polity: eu.spain
+        kind: naval
+        path:
+          - eu.lisbon
+          - - -10
+            - 40
+          - - -9.6
+            - 43.7
+          - - -6.4
+            - 48.2
+          - - -4.9
+            - 49.7
+          - eu.gravelines
+        start: 1588-05
+        end: 1588-08
+        label: 沿英吉利海峽
+      - polity: eu.spain
+        kind: retreat
+        path:
+          - eu.gravelines
+          - - 2
+            - 53
+          - - -1
+            - 59
+          - - -8
+            - 59
+          - - -13
+            - 54
+          - - -14
+            - 50
+        start: 1588-08
+        end: 1588-09
+        label: 繞過不列顛
+    sources:
+      - 西班牙海軍博物館無敵艦隊航行文件；英國國家檔案館《國務文書》1588 年艦隊戰報
+    status: draft
+  - id: eu.1595-teusina
+    type: alliance
+    title: 泰于西納和約
+    start: "1595-05-18"
+    place: eu.narva
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.russia
+    kid: 瑞典保住愛沙尼亞的領地，俄羅斯收回部分先前失去的城堡。北方邊界也得到劃分。
+    sources:
+      - 《泰于西納和約》（1595 年 5 月 18 日，瑞典儒略曆）
+    status: draft
+  - id: eu.1598-ferrara
+    type: politics
+    title: 教宗接管費拉拉
+    start: 1598-01
+    place: eu.ferrara
+    importance: 3
+    sides:
+      - polity: eu.papal
+      - polity: eu.ferrara
+    kid: 費拉拉公爵無直系繼承人，教宗收回費拉拉。埃斯特家族繼續治理摩德納。
+    sources:
+      - 克雷芒八世收回費拉拉文書（1598 年）；《法恩扎協定》
+    status: draft
+  - id: eu.1598-nantes
+    type: politics
+    title: 南特詔令
+    start: 1598-04
+    place: eu.nantes
+    importance: 1
+    sides:
+      - polity: eu.france
+        team: 1
+      - name: 胡格諾派代表
+        team: 1
+    kid: 亨利四世讓新教徒在指定地方公開禮拜，也給他們一些法律保障。法國多年的宗教內戰漸告結束。
+    detail: 存世正式文本以四月為日期。特別條款、王室擔保書與巴黎高等法院登記的日期不一。
+    sources:
+      - 《南特詔令》（1598 年 4 月），法國國家檔案館 AE/II/763 https://fr.wikisource.org/wiki/Livre:%C3%89dit_de_Nantes_-_Archives_Nationales_-_AE-II-763
+    status: draft
+  - id: eu.1603-crowns
+    type: succession
+    title: 英格蘭與蘇格蘭共君
+    start: "1603-03-24"
+    place: eu.london
+    importance: 2
+    sides:
+      - polity: eu.england
+      - polity: eu.scotland
+    kid: 蘇格蘭國王詹姆士六世繼承英格蘭王位，成為詹姆士一世。兩國仍有不同的法律和國會。
+    detail: 英格蘭當時以 3 月 25 日為歲首，原記 1602 年 3 月 24 日，年號按通行史學年 1603 年記。公曆 4 月 3 日。
+    sources:
+      - 英格蘭王位繼承公告（1603 年 3 月 24 日），英國國家檔案館
+    status: draft
+  - id: eu.1607-jamestown
+    type: founding
+    title: 英格蘭在詹姆斯敦設殖民點
+    start: "1607-05-14"
+    place: eu.london
+    importance: 2
+    sides:
+      - polity: eu.england
+      - name: 波瓦坦諸部族
+    kid: 英格蘭殖民者在波瓦坦人生活的地方建立據點。雙方有過交易，也因糧食與土地發生戰爭。
+    detail: 事件地在美洲維吉尼亞。按英格蘭儒略曆為 5 月 14 日，公曆 5 月 24 日。
+    sources:
+      - 約翰・史密斯《維吉尼亞真實記述》；維吉尼亞公司 1606 年特許狀
+    status: draft
+  - id: eu.1607-flight-earls
+    type: migration
+    title: 愛爾蘭伯爵出走
+    start: "1607-09-14"
+    place: eu.rathmullan
+    importance: 2
+    sides:
+      - polity: eu.tyrconnell
+      - polity: eu.england
+    kid: 阿爾斯特兩位重要伯爵帶親友乘船離開。英格蘭王室趁機接收土地，後來安排移民定居。
+    sources:
+      - 塔格・歐・奇南《伯爵出走日記》1607 年九月條
+    status: draft
+  - id: eu.1608-quebec
+    type: founding
+    title: 尚普蘭建立魁北克據點
+    start: "1608-07-03"
+    place: eu.honfleur
+    importance: 2
+    sides:
+      - polity: eu.france
+    kid: 法國人在聖羅倫斯河建立貿易據點，與部分原住民族交易及結盟，也介入既有的戰事。
+    sources:
+      - 山繆・德・尚普蘭《航海記》（1613 年）魁北克建站段
+    status: draft
+  - id: eu.1609-morisco-expulsion
+    type: migration
+    title: 王室下令驅逐摩里斯科人
+    start: 1609-04
+    place: eu.valencia
+    importance: 2
+    sides:
+      - polity: eu.spain
+    kid: 西班牙王室開始驅逐許多曾被迫改信基督宗教的穆斯林後裔。家庭被拆散，許多人被迫跨海到北非。
+    detail: 四月是決策，九月發布瓦倫西亞敕令並開始外運。各區先後不同。
+    sources:
+      - 《驅逐瓦倫西亞摩里斯科人敕令》（1609 年 9 月 22 日）；腓力三世國務會議 1609 年四月決策
+    status: draft
+  - id: eu.1609-twelve-years-truce
+    type: alliance
+    title: 荷蘭與西班牙十二年停戰
+    start: "1609-04-09"
+    place: eu.antwerp
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    kid: 西班牙與聯省暫停交戰，但國際承認和解還要等到 1648 年。
+    sources:
+      - 《十二年停戰協定》（1609 年 4 月 9 日），荷蘭國家檔案館
+    status: draft
+  - id: eu.1611-smolensk
+    type: siege
+    title: 斯摩棱斯克被聯邦攻下
+    start: "1611-06-13"
+    place: eu.smolensk
+    importance: 2
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.russia
+    winner: eu.commonwealth
+    kid: 長期圍城後，聯邦軍攻下斯摩棱斯克。城的歸屬後來寫進停戰條款。
+    sources:
+      - 《傑烏利諾停戰協定》斯摩棱斯克條；若烏凱夫斯基《莫斯科戰爭的開始與進程》圍城段
+    status: draft
+  - id: eu.1611-novgorod-sweden
+    type: politics
+    title: 瑞典軍進入諾夫哥羅德
+    start: 1611-07
+    place: eu.novgorod
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.russia
+    kid: 俄國爭奪王位時，瑞典軍掌握諾夫哥羅德數年。議和後瑞典歸還城池，並保住靠海的地區。
+    sources:
+      - 彼得・彼得雷尤斯《莫斯科大公國史》諾夫哥羅德段
+    status: draft
+  - id: eu.1612-pendle
+    type: politics
+    title: 彭德爾獵巫審判
+    start: "1612-08-18"
+    place: eu.lancaster
+    importance: 2
+    sides:
+      - name: 蘭開夏法院
+      - name: 被指控施巫術的居民
+    kid: 鄰居的爭執被當成施巫術的案件。法院用指控與口供定罪，多位被告遭處死。
+    detail: 日期採英格蘭當時儒略曆。這本審判記錄反映法庭立場，無法證明被告能施法。
+    sources:
+      - 托馬斯・波茨《蘭開夏女巫的驚人發現》（1613 年），彭德爾審判記錄 https://bair.beatson.gla.ac.uk/myglasgow/archivespecialcollections/digitisedcollections/damnedart/england/
+    status: draft
+  - id: eu.1612-moscow-liberation
+    type: surrender
+    title: 莫斯科民兵收復克里姆林宮
+    start: 1612-10
+    place: eu.moscow
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.commonwealth
+    kid: 米寧和波扎爾斯基組織的民兵迫使駐在克里姆林宮的聯邦軍投降，俄羅斯開始恢復中央政府。
+    detail: 按俄方儒略曆為十月下旬，換算公曆為十一月初。
+    sources:
+      - 阿夫拉阿米・帕利岑《故事集》1612 年莫斯科段
+    status: draft
+  - id: eu.1613-romanov
+    type: succession
+    title: 米哈伊爾當選沙皇
+    start: "1613-02-21"
+    place: eu.moscow
+    importance: 2
+    sides:
+      - polity: eu.russia
+    kid: 戰亂過後，俄羅斯各地代表推選年輕的米哈伊爾・羅曼諾夫為沙皇。
+    detail: 儒略曆 2 月 21 日，公曆 3 月 3 日。
+    sources:
+      - 俄羅斯國家古文書檔案館 1613 年選立米哈伊爾文書
+    status: draft
+  - id: eu.1617-stolbovo
+    type: alliance
+    title: 斯托爾博沃和約
+    start: "1617-02-27"
+    place: eu.stolbovo
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.sweden
+    kid: 俄羅斯收回諾夫哥羅德，瑞典取得英格里亞和部分卡累利阿，掌住通往波羅的海的通道。
+    detail: 公曆為 3 月 9 日。
+    sources:
+      - 《斯托爾博沃和約》（1617 年 2 月 27 日，儒略曆）
+    status: draft

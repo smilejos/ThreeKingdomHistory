@@ -33,7 +33,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
       for (const x of list) count.set(x, (count.get(x) ?? 0) + (Array.isArray(o) ? 0.5 : 1));
     }
     return data.polities
-      .filter((p) => t >= p.t0 && t < p.t1 && (count.get(p.id) || p.capitalsT.some((c) => t >= c.t0 && t < c.t1)))
+      .filter((p) => t >= p.t0 && t < p.t1 && (count.get(p.id) || !data.meta.landOnly && p.capitalsT.some((c) => t >= c.t0 && t < c.t1)))
       .map((p) => ({ p, n: count.get(p.id) ?? 0 }))
       .sort((a, b) => (a.p.kind === 'local' ? 1 : 0) - (b.p.kind === 'local' ? 1 : 0) || b.n - a.n);
   }, [key, data, Math.floor(t)]);

@@ -1,0 +1,631 @@
+events:
+  - id: eu.480-nepos
+    title: 尼波斯在達爾馬提亞遇害
+    type: death
+    start: ~480-05
+    place: eu.salona
+    importance: 2
+    sides:
+      - polity: eu.nepos
+      - polity: eu.odoacer
+    kid: 西羅馬皇帝尼波斯退到達爾馬提亞後仍掌管部分海岸。他遇害後，奧多亞克後來取得這片地區。
+    sources:
+      - 馬爾切利努斯伯爵《編年史》480 年條
+    status: draft
+  - id: eu.482-dalmatia
+    title: 奧多亞克取得達爾馬提亞
+    type: politics
+    start: ~482-07
+    place: eu.salona
+    importance: 3
+    sides:
+      - polity: eu.odoacer
+    kid: 尼波斯死後，奧多亞克打敗當地的軍隊，把亞得里亞海東岸的重要港城納入自己的統治。
+    sources:
+      - 約翰·安條克《歷史》奧多亞克攻打奧維達殘篇
+    status: draft
+  - id: eu.486-soissons
+    title: 蘇瓦松戰役
+    type: battle
+    start: ~486-07
+    place: eu.soissons
+    importance: 2
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 克洛維
+      - polity: eu.soissons
+        leaders:
+          - 敘阿格里烏斯
+    winner: eu.frank
+    kid: 克洛維打敗敘阿格里烏斯。蘇瓦松一帶原由羅馬將領治理，從此歸入法蘭克人的王國。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷二第 27 章
+    status: draft
+  - id: eu.489-isonzo
+    title: 伊松佐河戰役
+    type: battle
+    start: 489-08-28
+    place: eu.isonzo
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+        leaders:
+          - 狄奧多里克
+      - polity: eu.odoacer
+        leaders:
+          - 奧多亞克
+    winner: eu.ostrogoth
+    kid: 狄奧多里克帶東哥德人越過阿爾卑斯山東側，在伊松佐河擊退攔截他的奧多亞克。
+    sources:
+      - 《瓦萊西亞佚名文獻》後篇，狄奧多里克進入義大利
+    status: draft
+    routes:
+      - polity: eu.ostrogoth
+        kind: march
+        path:
+          - - 19.61
+            - 44.97
+          - - 15.62
+            - 45.82
+          - - 14.2
+            - 45.82
+          - eu.isonzo
+        start: 489-08-01
+        end: 489-08-28
+        label: 東部山口
+  - id: eu.489-verona
+    title: 維洛納戰役
+    type: battle
+    start: 489-09-30
+    place: eu.verona
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+      - polity: eu.odoacer
+    winner: eu.ostrogoth
+    kid: 奧多亞克在維洛納再度戰敗，但仍握有部隊，後來退守有水道和沼澤保護的拉溫納。
+    sources:
+      - 《瓦萊西亞佚名文獻》後篇，維洛納之戰
+    status: draft
+    routes:
+      - polity: eu.ostrogoth
+        kind: march
+        path:
+          - eu.isonzo
+          - - 12.29
+            - 45.67
+          - - 11.88
+            - 45.41
+          - eu.verona
+        start: 489-08-28
+        end: 489-09-30
+  - id: eu.493-theodoric
+    title: 東哥德王狄奧多里克入主義大利
+    type: politics
+    start: 493-03-15
+    place: eu.ravenna
+    importance: 1
+    sides:
+      - polity: eu.ostrogoth
+        leaders:
+          - 狄奧多里克
+      - polity: eu.odoacer
+        leaders:
+          - 奧多亞克
+    kid: 圍城多年後，兩位領袖同意共治。狄奧多里克不久殺死奧多亞克，接管義大利，並留下許多羅馬官員治事。
+    detail: 3 月初進城，15 日依《瓦萊西亞佚名文獻》所載日期記兩人共治終止。
+    sources:
+      - 《瓦萊西亞佚名文獻》後篇，拉溫納協議與奧多亞克之死
+    status: draft
+  - id: eu.496-clovis
+    title: 克洛維統一法蘭克並受洗
+    type: politics
+    start: ~496-12
+    end: ~508-07
+    place: eu.reims
+    importance: 1
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 克洛維
+    kid: 克洛維先後擊敗鄰近軍隊和其他法蘭克首領，擴大王國，也接受了基督教洗禮。這些事分好幾年發生。
+    detail: 受洗在聖誕節，年份有 496、498／499 或 508 等說。統一是多年過程，事件的終點以約 508 年代表。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷二第 30–31、37–42 章
+      - 維埃納的阿維圖斯《書信》46
+    status: draft
+  - id: eu.507-vouille
+    title: 武耶戰役
+    type: battle
+    start: ~507-04
+    place: eu.vouille
+    importance: 2
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 克洛維
+      - polity: eu.visigoth
+        leaders:
+          - 阿拉里克二世
+    winner: eu.frank
+    kid: 克洛維在普瓦捷附近打敗西哥德王阿拉里克二世，法蘭克人此後取得高盧西南大部分地區。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷二第 37 章
+    status: draft
+  - id: eu.508-arles
+    title: 東哥德軍解除亞爾勒之圍
+    type: siege
+    start: ~508-10
+    place: eu.arles
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+        team: 1
+      - polity: eu.frank
+        team: 2
+      - polity: eu.burgundy
+        team: 2
+    winner: eu.ostrogoth
+    kid: 法蘭克與勃艮第的軍隊包圍亞爾勒，東哥德援軍趕來解圍，之後治理普羅旺斯。
+    detail: 確切月日不明，學術重建取秋季。
+    sources:
+      - 卡西奧多羅《雜書》卷三高盧諸書
+      - 約爾達尼斯《哥德史》末部狄奧多里克段
+      - 威廉·克林希恩《亞爾勒的凱撒留斯》〈東哥德和平〉
+    status: draft
+  - id: eu.511-clovis-death
+    title: 克洛維死後四子分治
+    type: succession
+    start: 511-11-27
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.frank
+    kid: 克洛維去世後，四個兒子各自分到城鎮和土地。他們同屬一個王族，有時合力作戰，也會爭奪彼此的地盤。
+    detail: 法蘭克分王國的土地常彼此穿插，這一輪分封以事件呈現。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷二第 43 章、卷三第 1 章
+    status: draft
+  - id: eu.524-sigismund
+    title: 勃艮第國王西吉斯蒙德遇害
+    type: death
+    start: ~524-05
+    place: eu.orleans
+    importance: 3
+    sides:
+      - polity: eu.frank
+      - polity: eu.burgundy
+    kid: 法蘭克軍捉到勃艮第國王一家。西吉斯蒙德與家人被殺害，勃艮第仍由他的兄弟繼續抵抗。
+    detail: 多數現代年表採 524 年，另見 523 年。紀念日常見 5 月 1 日，處刑月日保留為推估。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷三第 5–6 章
+    status: draft
+  - id: eu.526-theodoric-death
+    title: 阿塔拉里克繼承東哥德王位
+    type: succession
+    start: 526-08-30
+    place: eu.ravenna
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+    kid: 狄奧多里克去世後，年幼的外孫阿塔拉里克成為國王，由母親阿瑪拉遜莎主持政事。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷五第 2 章
+    status: draft
+  - id: eu.527-justinian
+    title: 查士丁尼成為東羅馬皇帝
+    type: succession
+    start: 527-08-01
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+    kid: 叔父查士丁去世後，查士丁尼獨自掌權。他整編法律，也派軍隊往地中海西部遠征。
+    sources:
+      - 馬爾切利努斯伯爵《編年史》527 年條
+    status: draft
+  - id: eu.531-thuringia
+    title: 法蘭克軍取得圖林根
+    type: battle
+    start: ~531-07
+    place: eu.unstrut
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.thuringia
+    winner: eu.frank
+    kid: 法蘭克國王提烏德里克聯同兄弟進攻圖林根。圖林根王國戰敗，南部逐步納入法蘭克勢力。
+    detail: 主戰地只取溫斯特魯特河中游示意。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷三第 7–8 章
+    status: draft
+  - id: eu.532-nika
+    title: 尼卡起事
+    type: politics
+    start: 532-01-13
+    end: 532-01-18
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - name: 君士坦丁堡起事者
+    kid: 競技場的兩群支持者聯手反對皇帝。起事擴大後，軍隊進入競技場鎮壓，許多居民喪生。
+    detail: 起事約 13 日爆發，18 日遭鎮壓。古代所記死者人數難以核實。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷一第 24 章
+    status: draft
+  - id: eu.532-eternal-peace
+    title: 東羅馬與薩珊波斯講和
+    type: alliance
+    start: 532-09
+    place: eu.constantinople
+    importance: 3
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.sasanian
+    kid: 兩國結束多年交戰，交換部分據點，東羅馬也交付一筆金錢。這段和平讓查士丁尼能出兵北非。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷一第 22 章
+    status: draft
+  - id: eu.533-reconquest
+    title: 查士丁尼收復北非與義大利
+    type: politics
+    start: 533-06
+    end: ~554-10
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - polity: eu.east-rome
+        team: 1
+        leaders:
+          - 查士丁尼
+      - polity: eu.vandal
+        team: 2
+        leaders:
+          - 蓋利默
+      - polity: eu.ostrogoth
+        team: 2
+        leaders:
+          - 托提拉
+    kid: 查士丁尼先派軍打下汪達爾王國，再與東哥德人爭奪義大利。東羅馬擴大了版圖，長年的戰爭也重創當地。
+    detail: 554 年以《國事詔書》和殘部戰事作階段終點，部分據點仍抵抗。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷三至四汪達爾戰爭
+      - 普羅科匹厄斯《戰爭史》卷五至八哥德戰爭
+      - 阿加提亞斯《歷史》卷二法蘭克軍敗退
+    status: draft
+  - id: eu.533-ad-decimum
+    title: 十里地戰役
+    type: battle
+    start: 533-09-13
+    place: eu.ad-decimum
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+        leaders:
+          - 貝利撒留
+      - polity: eu.vandal
+        leaders:
+          - 蓋利默
+    winner: eu.east-rome
+    kid: 貝利撒留從海上抵達北非，向迦太基推進。汪達爾軍在城外分頭攔截，東羅馬軍突破防線。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷三第 17–20 章
+    status: draft
+    routes:
+      - polity: eu.east-rome
+        kind: naval
+        path:
+          - eu.syracuse
+          - - 14.13
+            - 36.31
+          - - 11.76
+            - 36.5
+          - - 11.06
+            - 36.72
+          - - 10.48
+            - 36.73
+          - eu.ad-decimum
+        start: 533-08-01
+        end: 533-09-13
+        label: 渡海至北非
+  - id: eu.533-tricamarum
+    title: 特里卡馬魯姆戰役
+    type: battle
+    start: 533-12-15
+    place: eu.tricamarum
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+        leaders:
+          - 貝利撒留
+      - polity: eu.vandal
+        leaders:
+          - 蓋利默
+    winner: eu.east-rome
+    kid: 汪達爾國王蓋利默試圖奪回迦太基，卻再度敗給貝利撒留，只能向山區退去。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷四第 2–4 章
+    status: draft
+    routes:
+      - polity: eu.east-rome
+        kind: march
+        path:
+          - eu.carthage
+          - - 10.19
+            - 36.83
+          - eu.tricamarum
+        label: 出迦太基
+  - id: eu.534-gelimer
+    title: 蓋利默投降
+    type: surrender
+    start: ~534-03
+    place: eu.carthage
+    importance: 2
+    sides:
+      - polity: eu.vandal
+      - polity: eu.east-rome
+    kid: 蓋利默在山中被包圍，最後向東羅馬投降。汪達爾王國就此結束。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷四第 6–9 章
+    status: draft
+  - id: eu.534-burgundy
+    title: 法蘭克兼併勃艮第王國
+    type: politics
+    start: ~534-07
+    place: eu.lyon
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.burgundy
+    kid: 法蘭克諸王再度合力出兵。勃艮第王貢多馬爾失去王國，法蘭克諸王分掌當地。
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷三第 11 章
+      - 馬里烏斯《編年史》534 年條
+    status: draft
+  - id: eu.535-sicily
+    title: 東羅馬軍登陸西西里
+    type: politics
+    start: ~535-08
+    place: eu.syracuse
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.ostrogoth
+    kid: 東羅馬的貝利撒留渡海進攻西西里。島上多座城鎮相繼歸順，成了進攻義大利本土的起點。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷五第 5 章
+    status: draft
+    routes:
+      - polity: eu.east-rome
+        kind: naval
+        path:
+          - eu.constantinople
+          - - 26.21
+            - 39.71
+          - - 24.7
+            - 36.3
+          - - 22.75
+            - 35.89
+          - - 18.74
+            - 36.09
+          - eu.syracuse
+        start: ~535-07
+        end: ~535-08
+  - id: eu.536-rome
+    title: 貝利撒留進入羅馬
+    type: politics
+    start: 536-12-09
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.ostrogoth
+    kid: 東哥德守軍撤離後，羅馬城讓貝利撒留的部隊入城。東哥德軍隔年回來包圍這座城。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷五第 14 章
+    status: draft
+    routes:
+      - polity: eu.east-rome
+        kind: march
+        path:
+          - eu.neapolis
+          - eu.capua
+          - - 13.6
+            - 41.42
+          - - 12.8
+            - 41.74
+          - eu.rome
+        start: ~536-10
+        end: 536-12-09
+  - id: eu.537-rome-siege
+    title: 東哥德軍圍攻羅馬
+    type: siege
+    start: ~537-03
+    end: ~538-03
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+      - polity: eu.east-rome
+    winner: eu.east-rome
+    kid: 東哥德王維提吉斯圍住羅馬一年多，城內缺糧。貝利撒留守住城牆，東哥德軍最後撤走。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷五第 19–29 章、卷六第 1–10 章
+    status: draft
+  - id: eu.540-ravenna
+    title: 拉溫納向貝利撒留開城
+    type: surrender
+    start: ~540-05
+    place: eu.ravenna
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.ostrogoth
+    kid: 東哥德貴族想請貝利撒留當皇帝，而他讓軍隊進城後把國王送往君士坦丁堡。戰爭仍在其他地方持續。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷六第 29–30 章
+    status: draft
+  - id: eu.540-antioch
+    title: 薩珊軍攻陷安條克
+    type: siege
+    start: ~540-06
+    place: eu.antioch
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - polity: eu.east-rome
+    winner: eu.sasanian
+    kid: 波斯國王霍斯勞一世攻進安條克，許多居民被強迫遷走。東羅馬後來重建這座城。
+    detail: 短期攻占後撤軍，安條克維持東羅馬色。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷二第 8–10、14 章
+    status: draft
+  - id: eu.541-plague
+    title: 查士丁尼大瘟疫
+    type: story
+    start: ~541-07
+    place: eu.pelusium
+    importance: 1
+    kid: 一場大疫病從埃及東部的港城傳往地中海各地，隔年波及帝都。許多人生病或去世，城市生活也受影響。
+    detail: 541 年佩盧西翁起疫的月份未見確證，君士坦丁堡的第一波在 542 年春。人口損失估計分歧。
+    topics:
+      - power
+    evidence:
+      - record
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷二第 22–23 章
+    status: draft
+  - id: eu.546-totila-rome
+    title: 托提拉攻進羅馬
+    type: siege
+    start: 546-12-17
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.ostrogoth
+      - polity: eu.east-rome
+    winner: eu.ostrogoth
+    kid: 東哥德王托提拉趁羅馬缺糧時進城。東羅馬軍之後奪回羅馬，托提拉又在數年後占領它。
+    detail: 第一次占領很短，格色記後來延續逾一年的第二次占領。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷七第 19–24、36–37 章
+    status: draft
+  - id: eu.552-taginae
+    title: 塔吉奈戰役
+    type: battle
+    start: ~552-07
+    place: eu.taginae
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.ostrogoth
+    winner: eu.east-rome
+    kid: 東羅馬將軍納爾塞斯越過義大利北部，擊敗東哥德軍。國王托提拉死後，仍有東哥德軍繼續作戰。
+    detail: 一般定在六月末或七月初，採七月初近似。戰地取瓜爾多塔迪諾附近。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷八第 29–32 章
+    status: draft
+  - id: eu.553-mons-lactarius
+    title: 乳山戰役
+    type: battle
+    start: ~553-03
+    place: eu.mons-lactarius
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.ostrogoth
+    winner: eu.east-rome
+    kid: 東哥德最後一位國王泰亞在維蘇威火山一帶遇到東羅馬軍。他戰死後，不少戰士同意離開義大利。
+    detail: 日期有 552 年秋和 553 年初兩種排列，採 553 年初近似。
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷八第 35 章
+    status: draft
+  - id: eu.554-pragmatic
+    title: 查士丁尼重整義大利政務
+    type: politics
+    start: 554-08-13
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+    kid: 查士丁尼發布詔書，安排戰後的官員、稅收和財產歸還。居民開始在長期戰爭後重建家園。
+    sources:
+      - 查士丁尼《應維吉利烏斯所請國事詔書》554 年
+    status: draft
+  - id: eu.567-gepids
+    title: 格皮德王國瓦解
+    type: battle
+    start: ~567-07
+    place: eu.sirmium
+    importance: 2
+    sides:
+      - polity: eu.lombards
+      - polity: eu.avar
+      - polity: eu.gepid
+    kid: 倫巴底人結盟阿瓦爾人，兩方打敗格皮德王國。東羅馬則取得多瑙河邊的西米烏姆。
+    detail: 各方行動相隔一些時間，戰場未定，地圖取西米烏姆代表。
+    sources:
+      - 保羅執事《倫巴底人史》卷一第 27 章
+      - 米南德《歷史》西米烏姆交涉殘篇
+    status: draft
+  - id: eu.568-lombards
+    title: 倫巴底人進入義大利
+    type: migration
+    start: 568-04-02
+    end: ~572-06
+    place: eu.cividale
+    importance: 1
+    sides:
+      - polity: eu.lombards
+        leaders:
+          - 阿爾博因
+      - polity: eu.east-rome
+    kid: 阿爾博因帶領倫巴底人離開潘諾尼亞，進入義大利東北部。他們往西推進，東羅馬仍守住好幾處沿海城市。
+    detail: 保羅以復活節後離開潘諾尼亞計時。卡片日期是出發，義大利各城陸續易手。
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 7–10、14 章
+    status: draft
+    routes:
+      - polity: eu.lombards
+        kind: migration
+        path:
+          - - 17.28
+            - 46.95
+          - - 15.99
+            - 46.05
+          - - 14.55
+            - 46.05
+          - - 13.68
+            - 46.11
+          - eu.cividale
+        start: 568-04-02
+        end: ~568-07
+        label: 進入北義
+  - id: eu.569-milan
+    title: 倫巴底人進入米蘭
+    type: politics
+    start: 569-09-03
+    place: eu.mediolanum
+    importance: 2
+    sides:
+      - polity: eu.lombards
+      - polity: eu.east-rome
+    kid: 阿爾博因進入米蘭，東羅馬官員先後退往沿岸。附近的帕維亞仍有守軍抵抗。
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 25–27 章
+    status: draft
+    routes:
+      - polity: eu.lombards
+        kind: march
+        path:
+          - eu.cividale
+          - - 12.24
+            - 46.13
+          - eu.verona
+          - - 10.22
+            - 45.54
+          - eu.mediolanum
+        start: ~569-05
+        end: 569-09-03

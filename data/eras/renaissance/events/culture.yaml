@@ -1,0 +1,893 @@
+events:
+  - id: eu.1455-gutenberg
+    type: invention
+    title: 古騰堡印製四十二行聖經
+    start: ~1455-07
+    place: eu.mainz
+    importance: 1
+    people:
+      - 約翰尼斯・古騰堡
+    evidence:
+      - inscription
+    kid: 金屬活字可以一再排成不同頁面。古騰堡的工坊用這種方法印出大部頭的《聖經》。
+    detail: 印製約在 1450 年代中期完成，沒有確切月日。東亞在此之前已有活字印刷。
+    sources:
+      - 美國國會圖書館《古騰堡聖經》館藏 https://www.loc.gov/item/52005702/
+    status: draft
+  - id: eu.1470-paris-print
+    type: invention
+    title: 巴黎出現早期印刷工坊
+    start: ~1470-07
+    place: eu.paris
+    importance: 2
+    people:
+      - 烏爾里希・格林
+      - 米夏埃爾・弗里布格
+      - 馬丁・克蘭茨
+    evidence:
+      - inscription
+    kid: 巴黎大學附近的工坊印出教人寫拉丁文書信的書，學生和學者更容易讀到同一本書。
+    detail: 現存巴黎首批印本通常定為約 1470 年，欠月日。
+    sources:
+      - 加斯帕里諾・巴爾齊扎《書信集》巴黎初版，法國國家圖書館
+    status: draft
+  - id: eu.1474-regiomontanus
+    type: science
+    title: 雷吉奧蒙塔努斯刊印天文曆表
+    start: ~1474-07
+    place: eu.nurnberg
+    importance: 2
+    people:
+      - 雷吉奧蒙塔努斯
+    evidence:
+      - inscription
+    kid: 天文學家用表格列出未來的天體位置。讀者可以用它查行星何時出現在天空。
+    detail: 首版通常歸於 1474 年。
+    sources:
+      - 雷吉奧蒙塔努斯《星曆表》紐倫堡 1474 年印本
+    status: draft
+  - id: eu.1485-birth-of-venus
+    type: work
+    title: 波提切利畫《維納斯的誕生》
+    start: ~1485-07
+    place: eu.florence
+    importance: 1
+    people:
+      - 桑德羅・波提切利
+    evidence:
+      - inscription
+    kid: 波提切利用古代神話畫維納斯乘著貝殼來到岸邊，構圖也借用古代雕像的姿勢。
+    detail: 館方約定 1485 年。
+    sources:
+      - 烏菲茲美術館《維納斯的誕生》 https://www.uffizi.it/en/artworks/birth-of-venus
+    status: draft
+  - id: eu.1495-last-supper
+    type: work
+    title: 達文西在米蘭畫《最後的晚餐》
+    start: ~1495-07
+    place: eu.mediolanum
+    importance: 1
+    people:
+      - 李奧納多・達文西
+    evidence:
+      - inscription
+    kid: 達文西畫出餐桌兩旁人物聽到消息後的表情與動作，讓同一刻有了許多不同反應。
+    detail: 製作期約 1495–1498 年，起作月份未定。
+    sources:
+      - 米蘭《最後的晚餐》博物館，原址壁畫及作品資料 https://cenacolovinciano.org/en/
+    status: draft
+  - id: eu.1498-durer-apocalypse
+    type: work
+    title: 杜勒以木刻印行《啟示錄》
+    start: ~1498-07
+    place: eu.nurnberg
+    importance: 2
+    people:
+      - 阿爾布雷希特・杜勒
+    evidence:
+      - inscription
+    kid: 杜勒把《啟示錄》的場景刻成版畫。印刷讓同一組畫能到許多地方。
+    detail: 初版只取 1498 年。
+    sources:
+      - 杜勒《啟示錄》1498 年德文及拉丁文版，美國大都會藝術博物館館藏
+    status: draft
+  - id: eu.1501-david
+    type: work
+    title: 米開朗基羅受託雕刻《大衛》
+    start: "1501-08-16"
+    place: eu.florence
+    importance: 2
+    people:
+      - 米開朗基羅
+    evidence:
+      - inscription
+    kid: 工匠交給米開朗基羅一塊用過的大理石。他把它雕成準備迎戰的大衛，放到佛羅倫斯公共廣場。
+    sources:
+      - 佛羅倫斯聖母百花大教堂工程處 1501 年 8 月 16 日委託合約；學院美術館《大衛》
+    status: draft
+  - id: eu.1506-st-peters
+    type: building
+    title: 聖彼得大教堂重建奠基
+    start: "1506-04-18"
+    place: eu.rome
+    importance: 2
+    people:
+      - 教宗儒略二世
+      - 多納托・布拉曼特
+    evidence:
+      - archaeology
+    kid: 教宗開始重建大教堂。幾代建築師先後修改設計，最後形成今日可見的大圓頂。
+    sources:
+      - 聖彼得大殿工程處重建紀錄，1506 年 4 月 18 日奠基
+    status: draft
+  - id: eu.1507-waldseemuller
+    type: science
+    title: 瓦爾德澤米勒地圖標出「亞美利加」
+    start: "1507-04-25"
+    place: eu.saint-die
+    importance: 2
+    people:
+      - 馬丁・瓦爾德澤米勒
+      - 馬蒂亞斯・林格曼
+    evidence:
+      - inscription
+    kid: 製圖者把歐洲航海者新取得的地理資訊拼在一起，在地圖一片陸地上印出「亞美利加」。
+    detail: 4 月 25 日屬同套計畫的《宇宙誌導論》初版刊記，地圖本身標 1507 年。
+    sources:
+      - 美國國會圖書館《瓦爾德澤米勒世界地圖》1507 年印本 https://www.loc.gov/item/2003626426/
+    status: draft
+  - id: eu.1509-school-of-athens
+    type: work
+    title: 拉斐爾畫《雅典學院》
+    start: ~1509-07
+    place: eu.rome
+    importance: 2
+    people:
+      - 拉斐爾
+    evidence:
+      - inscription
+    kid: 拉斐爾把不同時代的古代哲學家畫在同一座大廳，用地面和拱門引導觀眾的目光。
+    detail: 畫作常約定 1509–1511 年。
+    sources:
+      - 梵蒂岡博物館拉斐爾房間〈雅典學院〉 https://www.museivaticani.va/content/museivaticani/en/collezioni/musei/stanze-di-raffaello/stanza-della-segnatura/scuola-di-atene.html
+    status: draft
+  - id: eu.1511-folly
+    type: work
+    title: 伊拉斯謨出版《愚人頌》
+    start: ~1511-07
+    place: eu.paris
+    importance: 2
+    people:
+      - 德西德里烏斯・伊拉斯謨
+    evidence:
+      - inscription
+    kid: 伊拉斯謨讓「愚蠢」這個角色自己說話，拿人們的自滿與社會習慣開玩笑。
+    detail: 初版以年記，月份未核定。
+    sources:
+      - 伊拉斯謨《愚人頌》1511 年巴黎印本
+    status: draft
+  - id: eu.1512-sistine-ceiling
+    type: work
+    title: 西斯汀禮拜堂天頂畫揭幕
+    start: "1512-11-01"
+    place: eu.rome
+    importance: 1
+    people:
+      - 米開朗基羅
+      - 教宗儒略二世
+    evidence:
+      - inscription
+    kid: 大家抬頭就能看見米開朗基羅把一幕幕故事排在屋頂，人物看起來像從畫中伸出來。
+    sources:
+      - 梵蒂岡博物館西斯汀禮拜堂天頂畫及 1512 年諸聖節禮儀紀錄
+    status: draft
+  - id: eu.1513-piri-reis
+    type: science
+    title: 皮里・雷斯繪製世界地圖
+    start: ~1513-07
+    place: eu.gallipoli
+    importance: 2
+    people:
+      - 皮里・雷斯
+    evidence:
+      - inscription
+    kid: 鄂圖曼航海家參考多種海圖，拼出大西洋兩岸的海岸線。今天還留著其中一部分。
+    detail: 按圖上紀年記為 1513 年。加利波利取題記所記製圖地。
+    sources:
+      - 托普卡匹宮博物館《皮里・雷斯世界地圖》1513 年，圖上題記
+    status: draft
+  - id: eu.1513-prince
+    type: work
+    title: 馬基維利寫信提到《君主論》
+    start: "1513-12-10"
+    place: eu.san-casciano
+    importance: 2
+    people:
+      - 尼可洛・馬基維利
+    evidence:
+      - inscription
+    kid: 馬基維利離開官職後，研究統治者怎麼得到和維持權力。他在寫給朋友的信裡提到這本書。
+    detail: 1532 年身後印行。
+    sources:
+      - 馬基維利致法蘭切斯科・韋托里書（1513 年 12 月 10 日）
+    status: draft
+  - id: eu.1516-erasmus-new-testament
+    type: work
+    title: 伊拉斯謨刊行希臘文《新約》
+    start: 1516-02
+    place: eu.basel
+    importance: 2
+    people:
+      - 德西德里烏斯・伊拉斯謨
+      - 約翰・弗羅本
+    evidence:
+      - inscription
+    kid: 伊拉斯謨整理希臘文《新約》，也附上新的拉丁文譯本，方便讀者對照。
+    sources:
+      - 《新約全書》（Novum Instrumentum omne）1516 年弗羅本初版刊記
+    status: draft
+  - id: eu.1516-utopia
+    type: work
+    title: 莫爾在低地出版《烏托邦》
+    start: ~1516-12
+    place: eu.leuven
+    importance: 2
+    people:
+      - 湯瑪斯・莫爾
+      - 彼得・吉利斯
+    evidence:
+      - inscription
+    kid: 莫爾想像一座小島，讓讀者比較島上的生活與自己熟悉的社會。
+    detail: 初版約在當年年底。
+    sources:
+      - 湯瑪斯・莫爾《烏托邦》1516 年魯汶初版
+    status: draft
+  - id: eu.1522-september-testament
+    type: work
+    title: 路德的德文《新約》出版
+    start: 1522-09
+    place: eu.wittenberg
+    importance: 2
+    people:
+      - 馬丁路德
+      - 菲利普・梅蘭希通
+    evidence:
+      - inscription
+    kid: 路德把《新約》譯成德文。識字而不懂拉丁文的讀者有了自己讀經的機會。
+    sources:
+      - 《九月新約》（Septembertestament），1522 年維滕貝格初版
+    status: draft
+  - id: eu.1523-zurich-bible
+    type: belief
+    title: 慈運理與蘇黎世的讀經改革
+    start: "1523-01-29"
+    place: eu.zurich
+    importance: 2
+    people:
+      - 烏爾里希・慈運理
+    evidence:
+      - inscription
+    kid: 慈運理鼓勵用眾人熟悉的語言讀經，蘇黎世市議會也改變了城裡的宗教制度。
+    detail: 以首次宗教辯論 1523 年 1 月 29 日呈現。
+    sources:
+      - 慈運理《六十七條論綱》與蘇黎世市議會 1523 年辯論記錄
+    status: draft
+  - id: eu.1525-durer-measurement
+    type: work
+    title: 杜勒出版測量與透視法手冊
+    start: ~1525-07
+    place: eu.nurnberg
+    importance: 2
+    people:
+      - 阿爾布雷希特・杜勒
+    evidence:
+      - inscription
+    kid: 杜勒教讀者用直線、圓規和透視法畫出形狀，讓工匠與畫家能照著步驟練習。
+    detail: 刊記能核定年份。
+    sources:
+      - 杜勒《測量法教程》1525 年紐倫堡首版
+    status: draft
+  - id: eu.1534-luther-bible
+    type: work
+    title: 路德團隊的德文全本《聖經》印行
+    start: ~1534-07
+    place: eu.wittenberg
+    importance: 2
+    people:
+      - 馬丁路德
+      - 菲利普・梅蘭希通
+      - 漢斯・盧夫特
+    evidence:
+      - inscription
+    kid: 路德與其他學者把新舊約合為一套德文《聖經》。印刷者也加上許多插圖。
+    detail: 以首版年度記，欠確定上架日。
+    sources:
+      - 《德文聖經全書》1534 年維滕貝格初版，薩克森邦立暨大學圖書館
+    status: draft
+  - id: eu.1536-calvin-institutes
+    type: belief
+    title: 加爾文初版《基督教要義》
+    start: 1536-03
+    place: eu.basel
+    importance: 2
+    people:
+      - 約翰・加爾文
+    evidence:
+      - inscription
+    kid: 加爾文用一冊書整理他的信仰觀念。後來多次修訂，影響歐洲各地的改革宗。
+    sources:
+      - 加爾文《基督教要義》1536 年巴塞爾初版
+    status: draft
+  - id: eu.1541-last-judgment
+    type: work
+    title: 米開朗基羅完成《最後的審判》
+    start: 1541-10
+    place: eu.rome
+    importance: 2
+    people:
+      - 米開朗基羅
+    evidence:
+      - inscription
+    kid: 米開朗基羅在西斯汀禮拜堂祭壇後方畫了整面牆，讓許多人物一起出現。
+    detail: 常見揭幕日為 1541 年 10 月 31 日。資料格式以十月記。
+    sources:
+      - 梵蒂岡博物館《最後的審判》原址壁畫與館方年代資料
+    status: draft
+  - id: eu.1541-calvin-geneva
+    type: belief
+    title: 加爾文與日內瓦教會制度
+    start: "1541-11-20"
+    place: eu.geneva
+    importance: 2
+    people:
+      - 約翰・加爾文
+      - 日內瓦市議會
+    evidence:
+      - inscription
+    kid: 日內瓦議會採納教會規則，安排牧師、教師和照顧窮人的職責，也監督居民的生活。
+    sources:
+      - 《日內瓦教會規章》（1541 年 11 月 20 日），日內瓦國家檔案館
+    status: draft
+  - id: eu.1542-maize
+    type: science
+    title: 玉米在歐洲植物書裡留下圖像
+    start: ~1542-07
+    place: eu.basel
+    importance: 2
+    people:
+      - 萊昂哈特・福克斯
+    evidence:
+      - inscription
+    kid: 來自美洲的玉米傳入歐洲。植物學家畫下穗和籽粒，讓讀者知道它長什麼樣子。
+    detail: 以首版之年定位。來源記錄的是歐洲描述，栽培源於美洲原住民族。
+    sources:
+      - 福克斯《植物史注釋》1542 年巴塞爾初版玉米插圖
+    status: draft
+  - id: eu.1543-copernicus
+    type: science
+    title: 哥白尼出版《天體運行論》
+    start: 1543-05
+    place: eu.nurnberg
+    importance: 1
+    people:
+      - 尼古拉・哥白尼
+    evidence:
+      - inscription
+    kid: 哥白尼提出地球會自轉，也會繞太陽運行。這和當時很多人對天空的理解不同。
+    sources:
+      - 哥白尼《天體運行論》1543 年紐倫堡版，美國國會圖書館 https://www.loc.gov/exhibits/exploring-the-early-americas/documenting-new-knowledge.html
+    status: draft
+  - id: eu.1543-vesalius
+    type: science
+    title: 維薩里刊印人體解剖圖
+    start: 1543-06
+    place: eu.basel
+    importance: 1
+    people:
+      - 安德烈亞斯・維薩里
+    evidence:
+      - inscription
+    kid: 維薩里觀察人體，畫出骨頭、肌肉和器官的位置。醫學生可以用插圖對照自己看到的構造。
+    sources:
+      - 維薩里《人體構造》1543 年巴塞爾初版刊記
+    status: draft
+  - id: eu.1545-trent
+    type: belief
+    title: 特倫特大公會議開幕
+    start: "1545-12-13"
+    place: eu.trento
+    importance: 1
+    people:
+      - 教宗保祿三世
+      - 會議主教
+    evidence:
+      - inscription
+    kid: 天主教主教聚在特倫特，討論信仰和教會制度，也要求改善神職人員的教育。
+    sources:
+      - 《特倫特大公會議文件》第一會期，1545 年 12 月 13 日
+    status: draft
+  - id: eu.1546-contagion
+    type: science
+    title: 弗拉卡斯托羅提出傳染的解釋
+    start: ~1546-07
+    place: eu.venice
+    importance: 2
+    people:
+      - 吉羅拉莫・弗拉卡斯托羅
+    evidence:
+      - inscription
+    kid: 有些病會在人之間傳開。弗拉卡斯托羅試著比較接觸病人、衣物與距離等不同情形。
+    detail: 以初版年度記，觀念和今日的微生物學仍有差異。
+    sources:
+      - 弗拉卡斯托羅《論傳染、傳染病及其治療》1546 年威尼斯初版
+    status: draft
+  - id: eu.1549-common-prayer
+    type: belief
+    title: 英格蘭導入《公禱書》
+    start: "1549-06-09"
+    place: eu.london
+    importance: 2
+    people:
+      - 湯瑪斯・克蘭麥
+    evidence:
+      - inscription
+    kid: 教堂使用新的英語禮拜書。有人歡迎能聽懂的禮拜，也有人抗議原本的禮儀被改掉。
+    detail: 法律指定自聖靈降臨節使用。
+    sources:
+      - 《公禱書》1549 年初版及《禮拜統一法》（2 & 3 Edward VI c. 1）
+    status: draft
+  - id: eu.1557-equals
+    type: science
+    title: 雷科德印出等號
+    start: ~1557-07
+    place: eu.london
+    importance: 2
+    people:
+      - 羅伯特・雷科德
+    evidence:
+      - inscription
+    kid: 雷科德畫兩條等長的平行線表示相等，寫算式時能少寫幾個字。
+    detail: 年度取初版，欠月份。
+    sources:
+      - 羅伯特・雷科德《智慧之磨刀石》1557 年倫敦初版
+    status: draft
+  - id: eu.1561-st-basil
+    type: building
+    title: 莫斯科紅場旁的代禱大教堂完成
+    start: "1561-07-12"
+    place: eu.moscow
+    importance: 2
+    people:
+      - 伊凡四世
+      - 波斯特尼克與巴爾馬
+    evidence:
+      - archaeology
+    kid: 莫斯科在紅場附近建了數座小教堂，把它們連成一組。大家今天常叫它聖瓦西里大教堂。
+    detail: 當時為代禱大教堂，聖瓦西里小堂於 1588 年增建。盲匠故事缺可靠證據，工匠身分亦有爭議。
+    sources:
+      - 俄羅斯國家歷史博物館代禱大教堂館藏，中央教堂題記
+    status: draft
+  - id: eu.1563-trent-close
+    type: belief
+    title: 特倫特大公會議閉幕
+    start: "1563-12-04"
+    place: eu.trento
+    importance: 2
+    people:
+      - 教宗庇護四世
+      - 會議主教
+    evidence:
+      - inscription
+    kid: 會議結束，天主教會把神職教育與教會管理的新規則帶到各地實行。
+    sources:
+      - 《特倫特大公會議文件》第二十五會期，1563 年 12 月 3–4 日
+    status: draft
+  - id: eu.1569-mercator
+    type: science
+    title: 麥卡托發表航海世界地圖
+    start: 1569-08
+    place: eu.duisburg
+    importance: 2
+    people:
+      - 傑拉杜斯・麥卡托
+    evidence:
+      - inscription
+    kid: 海員可以用這張圖畫出沿固定羅盤方向前進的直線。越靠近兩極，地面在圖上看起來越大。
+    detail: 圖上款記 1569 年 8 月。
+    sources:
+      - 麥卡托《供航海使用的世界新圖》1569 年原圖題記
+    status: draft
+  - id: eu.1570-theatrum
+    type: work
+    title: 奧特里烏斯出版世界地圖集
+    start: 1570-05
+    place: eu.antwerp
+    importance: 2
+    people:
+      - 亞伯拉罕・奧特里烏斯
+    evidence:
+      - inscription
+    kid: 奧特里烏斯把不同作者畫的地圖整理成同一冊，還列出製圖者的姓名。
+    detail: 首版通常以 1570 年五月刊行記，資料採五月。
+    sources:
+      - 《世界舞臺》（Theatrum Orbis Terrarum）1570 年初版序言及刊記
+    status: draft
+  - id: eu.1572-tycho-nova
+    type: science
+    title: 第谷看見一顆新星
+    start: "1572-11-11"
+    place: eu.herrevad
+    importance: 2
+    people:
+      - 第谷・布拉赫
+    evidence:
+      - inscription
+    kid: 第谷仔細測量突然出現的亮星，發現它在很遠的地方。天空也會變化。
+    sources:
+      - 第谷・布拉赫《論新星》（De nova stella，1573 年），1572 年 11 月 11 日條
+    status: draft
+  - id: eu.1573-cartagena-potato
+    type: science
+    title: 帳簿記下馬鈴薯的早期流通
+    start: ~1573-07
+    place: eu.seville
+    importance: 2
+    people:
+      - 塞維亞慈善醫院採買人員
+    evidence:
+      - inscription
+    kid: 從安地斯山區傳來的馬鈴薯出現在塞維亞的帳本裡。這種美洲作物後來慢慢在歐洲種開。
+    detail: 按 1573 年帳目約記，腓力二世以前的傳入路線仍有爭論。
+    sources:
+      - 塞維亞慈善醫院 1573 年採買帳簿，見約翰・霍克斯與弗朗西斯科・奧爾特加〈馬鈴薯引入歐洲〉
+    status: draft
+  - id: eu.1580-montaigne
+    type: work
+    title: 蒙田出版《隨筆集》
+    start: ~1580-07
+    place: eu.bordeaux
+    importance: 2
+    people:
+      - 米歇爾・德・蒙田
+    evidence:
+      - inscription
+    kid: 蒙田從自己做過、讀過和想過的事出發，問人們為什麼相信習以為常的道理。
+    detail: 以初版年度記。
+    sources:
+      - 波爾多市立圖書館藏《隨筆集》1580 年波爾多首版
+    status: draft
+  - id: eu.1582-gregorian
+    type: science
+    title: 教宗格里高利十三世公布公曆改革
+    start: "1582-02-24"
+    place: eu.rome
+    importance: 1
+    people:
+      - 格里高利十三世
+      - 克里斯托弗・克拉維烏斯
+    evidence:
+      - inscription
+    kid: 舊曆法每年差一點點，累積久了會和季節錯開。新曆調整閏年規則，也在部分地方跳過十天。
+    detail: 羅馬等地 10 月 4 日之後接 10 月 15 日。法國等地改曆日不同，新教地區與俄國也沒有同時改曆。
+    sources:
+      - 格里高利十三世《Inter gravissimas》詔書（1582 年 2 月 24 日）
+    status: draft
+  - id: eu.1595-romeo-juliet
+    type: work
+    title: 莎士比亞創作《羅密歐與茱麗葉》
+    start: ~1595-07
+    place: eu.london
+    importance: 2
+    people:
+      - 威廉・莎士比亞
+    evidence:
+      - inscription
+    kid: 兩個家族是仇家，家中的兩名年輕人卻相愛。莎士比亞把這個故事變成舞臺表演。
+    detail: 創作常約定 1594–1596 年，出版另在 1597 年。
+    sources:
+      - 福爾傑莎士比亞圖書館《羅密歐與茱麗葉》1597 年第一四開本
+    status: draft
+  - id: eu.1599-globe
+    type: building
+    title: 環球劇場啟用
+    start: ~1599-07
+    place: eu.london
+    importance: 2
+    people:
+      - 理查・伯比奇
+      - 威廉・莎士比亞
+      - 宮務大臣劇團
+    evidence:
+      - archaeology
+    kid: 劇團在泰晤士河邊設立露天劇場。有人站在舞臺前，有人坐到樓上的座位看戲。
+    detail: 劇場在 1599 年啟用，確切開幕日不詳。
+    sources:
+      - 托馬斯・普拉特《1599 年旅行日記》9 月 21 日看戲條；莎士比亞環球劇場史料
+    status: draft
+  - id: eu.1602-voc
+    type: invention
+    title: 荷蘭東印度公司獲特許
+    start: "1602-03-20"
+    place: eu.the-hague
+    importance: 2
+    people:
+      - 荷蘭聯省議會
+      - 荷蘭商人
+    evidence:
+      - inscription
+    kid: 多家航運商合成一家公司，可以向投資人募錢。特許還讓公司在亞洲用兵，影響當地居民與商人。
+    detail: 主題為商業組織方式。
+    sources:
+      - 《荷蘭東印度公司特許狀》（1602 年 3 月 20 日），荷蘭國家檔案館
+    status: draft
+  - id: eu.1605-don-quixote
+    type: work
+    title: 塞凡提斯出版《唐吉訶德》上部
+    start: 1605-01
+    place: eu.madrid
+    importance: 1
+    people:
+      - 米格爾・德・塞凡提斯
+    evidence:
+      - inscription
+    kid: 唐吉訶德把自己當成古書裡的騎士。他出門闖蕩，常把遇到的日常事物想成大冒險。
+    detail: 書中情節是小說。第一部 1604 年底印刷，標年 1605 年並於年初出售。
+    sources:
+      - 西班牙國家圖書館《唐吉訶德》1605 年馬德里首版
+    status: draft
+  - id: eu.1608-lipperhey
+    type: invention
+    title: 李普希申請望遠鏡專利
+    start: "1608-10-02"
+    place: eu.the-hague
+    importance: 2
+    people:
+      - 漢斯・李普希
+    evidence:
+      - inscription
+    kid: 眼鏡工匠把兩片鏡片裝進管子，遠處的東西就像靠近了一樣。其他人也提出類似做法。
+    sources:
+      - 荷蘭聯省議會 1608 年 10 月 2 日決議，李普希申請書
+    status: draft
+  - id: eu.1609-bank-amsterdam
+    type: invention
+    title: 阿姆斯特丹設立匯兌銀行
+    start: 1609-01
+    place: eu.amsterdam
+    importance: 2
+    people:
+      - 阿姆斯特丹市議會
+    evidence:
+      - inscription
+    kid: 各地帶來的硬幣成色不同，商人可以把錢存進銀行，再用帳簿在彼此之間轉帳。
+    sources:
+      - 阿姆斯特丹市議會《匯兌銀行條例》（1609 年 1 月）
+    status: draft
+  - id: eu.1609-kepler-astronomia
+    type: science
+    title: 克卜勒用橢圓描述行星軌道
+    start: ~1609-07
+    place: eu.prague
+    importance: 2
+    people:
+      - 約翰尼斯・克卜勒
+      - 第谷・布拉赫
+    evidence:
+      - inscription
+    kid: 克卜勒拿第谷留下的數據來算，發現火星走的路更像橢圓，速度也會改變。
+    detail: 寫作在布拉格，印行於海德堡。出版月份缺可靠依據。
+    sources:
+      - 克卜勒《新天文學》1609 年初版
+    status: draft
+  - id: eu.1609-galileo-telescope
+    type: science
+    title: 伽利略向威尼斯展示望遠鏡
+    start: "1609-08-24"
+    place: eu.venice
+    importance: 1
+    people:
+      - 伽利略・伽利萊
+    evidence:
+      - inscription
+    kid: 伽利略做出放大得更多的望遠鏡。後來他用望遠鏡看天空，發現木星旁有小星體繞行。
+    detail: 呈文和多次展示日期不同，卡片採 8 月 24 日呈文。
+    sources:
+      - 伽利略致威尼斯總督呈文（1609 年 8 月 24 日）及展示紀錄；《星際信使》1610 年原刊
+    status: draft
+  - id: eu.1610-sidereus
+    type: science
+    title: 《星際信使》記下木星的四顆衛星
+    start: 1610-03
+    place: eu.venice
+    importance: 2
+    people:
+      - 伽利略・伽利萊
+    evidence:
+      - inscription
+    kid: 伽利略逐夜記下木星旁的亮點，發現它們在繞木星轉。他還畫出月球上不平的表面。
+    sources:
+      - 伽利略《星際信使》1610 年威尼斯初版
+    status: draft
+  - id: eu.1611-amsterdam-exchange
+    type: building
+    title: 阿姆斯特丹交易所建成
+    start: ~1611-07
+    place: eu.amsterdam
+    importance: 2
+    people:
+      - 亨德里克・德・凱澤
+      - 阿姆斯特丹市議會
+    evidence:
+      - archaeology
+    kid: 商人有了一處固定見面談價格、買賣貨物和交易股票的地方。
+    detail: 建築 1611 年啟用，月份採約略。
+    sources:
+      - 阿姆斯特丹市檔案館，亨德里克・德・凱澤交易所圖及市政建造檔
+    status: draft
+  - id: eu.1611-king-james-bible
+    type: work
+    title: 英王詹姆士版《聖經》問世
+    start: ~1611-07
+    place: eu.london
+    importance: 2
+    people:
+      - 詹姆士一世
+      - 英語譯經小組
+    evidence:
+      - inscription
+    kid: 許多學者分工翻譯和校對，印成一套英語《聖經》，後來在英語世界廣泛流傳。
+    detail: 早期印本的先後與精確發行日未定。
+    sources:
+      - 《欽定版聖經》1611 年羅伯特・巴克初版
+    status: draft
+  - id: eu.1614-logarithms
+    type: science
+    title: 納皮爾出版對數表
+    start: 1614-02
+    place: eu.edinburgh
+    importance: 2
+    people:
+      - 約翰・納皮爾
+    evidence:
+      - inscription
+    kid: 納皮爾把一些麻煩的乘除法變成查表和加減，讓天文學家能更快算出結果。
+    detail: 月份按書前獻辭的當年二月，非確切上架日。
+    sources:
+      - 約翰・納皮爾《奇妙對數表的描述》1614 年愛丁堡初版
+    status: draft
+  - id: eu.1620-bacon
+    type: work
+    title: 培根提出有步驟地研究自然
+    start: ~1620-07
+    place: eu.london
+    importance: 2
+    people:
+      - 法蘭西斯・培根
+    evidence:
+      - inscription
+    kid: 培根鼓勵人們先仔細收集觀察與實驗的結果，再用它們來解釋自然現象。
+    detail: 以初版年度記。
+    sources:
+      - 培根《新工具》1620 年倫敦初版
+    status: draft
+  - id: eu.1623-first-folio
+    type: work
+    title: 莎士比亞的劇作結集印行
+    start: "1623-11-08"
+    place: eu.london
+    importance: 1
+    people:
+      - 約翰・海明斯
+      - 亨利・康德爾
+      - 威廉・莎士比亞
+    evidence:
+      - inscription
+    kid: 莎士比亞去世後，劇團同伴把他的三十六部劇本編成一本書。有些劇本因此保存下來。
+    sources:
+      - 《莎士比亞第一對開本》1623 年版；英國書商公會同年 11 月 8 日登記
+    status: draft
+  - id: eu.1628-harvey
+    type: science
+    title: 哈維出版《心血運動論》
+    start: ~1628-07
+    place: eu.frankfurt
+    importance: 1
+    people:
+      - 威廉・哈維
+    evidence:
+      - inscription
+    kid: 哈維用觀察與實驗說明，心臟把血推入血管，血再流回心臟，周而復始地循環。
+    detail: 用初版年度，無可核對上架日。
+    sources:
+      - 威廉・哈維《心血運動論》1628 年法蘭克福初版
+    status: draft
+  - id: eu.1632-galileo-dialogue
+    type: science
+    title: 伽利略出版兩種世界體系的對話
+    start: 1632-02
+    place: eu.florence
+    importance: 2
+    people:
+      - 伽利略・伽利萊
+    evidence:
+      - inscription
+    kid: 伽利略用三個人的對話比較不同的天文說法，讓讀者看見兩邊會提出哪些理由。
+    sources:
+      - 伽利略《關於兩大世界體系的對話》1632 年佛羅倫斯初版
+    status: draft
+  - id: eu.1633-galileo-trial
+    type: belief
+    title: 伽利略在羅馬受審
+    start: "1633-06-22"
+    place: eu.rome
+    importance: 2
+    people:
+      - 伽利略・伽利萊
+      - 羅馬宗教裁判所
+    evidence:
+      - inscription
+    kid: 法庭要求伽利略放棄對地球運動的主張。他在判決後遭到軟禁。
+    detail: 「然而地球仍在轉」的說法沒有可靠當時記錄。
+    sources:
+      - 羅馬宗教裁判所 1633 年 6 月 22 日判決及伽利略聲明
+    status: draft
+  - id: eu.1637-descartes
+    type: work
+    title: 笛卡兒出版《方法談》
+    start: "1637-06-08"
+    place: eu.leiden
+    importance: 2
+    people:
+      - 勒內・笛卡兒
+    evidence:
+      - inscription
+    kid: 笛卡兒想用一步一步的推理處理難題。他還附上幾篇文章，示範怎麼研究光和幾何。
+    sources:
+      - 笛卡兒《方法談》1637 年萊頓初版，附《屈光學》《氣象學》《幾何學》
+    status: draft
+  - id: eu.1638-two-new-sciences
+    type: science
+    title: 伽利略的《兩門新科學》印行
+    start: ~1638-07
+    place: eu.leiden
+    importance: 2
+    people:
+      - 伽利略・伽利萊
+    evidence:
+      - inscription
+    kid: 書中的人物一起研究材料會不會斷，以及物體掉下來時速度怎麼變。
+    detail: 取初版年，荷蘭印行，作者仍在義大利。
+    sources:
+      - 伽利略《兩門新科學》1638 年萊頓初版
+    status: draft
+  - id: eu.1642-pascaline
+    type: invention
+    title: 巴斯卡設計機械算術器
+    start: ~1642-07
+    place: eu.rouen
+    importance: 2
+    people:
+      - 布萊茲・巴斯卡
+    evidence:
+      - inscription
+    kid: 巴斯卡用齒輪傳動來做加減法，想幫父親處理大量帳目。
+    detail: 首批模型約在 1642 年起研製，保存實物製作較晚。
+    sources:
+      - 巴斯卡《獻給塞吉耶總理的算術機器說明》；法國工藝博物館算術機館藏
+    status: draft
+  - id: eu.1644-torricelli
+    type: science
+    title: 托里切利用水銀管測氣壓
+    start: "1644-06-11"
+    place: eu.florence
+    importance: 2
+    people:
+      - 埃萬傑利斯塔・托里切利
+      - 文森佐・維維亞尼
+    evidence:
+      - inscription
+    kid: 實驗把水銀留在倒轉的玻璃管裡，觀察液面高低。這成了研究空氣壓力的方法。
+    detail: 卡片以存世書信日期為準，首次實驗另常稱 1643 或 1644 年。
+    sources:
+      - 托里切利致米開朗基羅・里奇書（1644 年 6 月 11 日）
+    status: draft

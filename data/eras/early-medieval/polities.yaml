@@ -1,0 +1,1566 @@
+polities:
+  - id: eu.east-rome
+    name: 東羅馬
+    flag: 東
+    color: "#8C5FA8"
+    kind: court
+    active:
+      from: 0395-01
+    identities:
+      - from: ~641-07
+        name: 拜占庭帝國
+        flag: 東
+    capitals:
+      - place: eu.constantinople
+        from: 476-09
+    leaders:
+      - name: 芝諾
+        from: 476-09
+        to: 491-04-09
+      - name: 查士丁尼一世
+        from: 527-08-01
+        to: 565-11-14
+      - name: 毛里斯
+        from: 582-08-13
+        to: 602-11-23
+      - name: 希拉克略
+        from: 610-10-05
+        to: 641-02-11
+      - name: 利奧三世
+        from: 717-03-25
+        to: 741-06-18
+      - name: 瓦西里二世
+        from: 976-01-10
+    sources:
+      - 《羅馬帝國百官志》東部與西部官職表
+      - 普羅科匹厄斯《戰史》
+      - 馬爾切利努斯《編年史》、阿旺什的馬里烏斯《編年史》
+    status: draft
+  - id: eu.suebi
+    name: 蘇維匯王國
+    flag: 蘇
+    color: "#4E9B75"
+    kind: court
+    active:
+      from: ~0411-07
+      to: ~585-07
+    capitals:
+      - place: eu.braga
+        from: 476-09
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.visigoth
+    name: 西哥德王國
+    flag: 西
+    color: "#CB923B"
+    kind: court
+    active:
+      from: ~0418-07
+      to: ~720-07
+    capitals:
+      - place: eu.tolosa
+        from: 476-09
+      - place: eu.toledo
+        from: ~560-07
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.vandal
+    name: 汪達爾王國
+    flag: 汪
+    color: "#476FAD"
+    kind: court
+    active:
+      from: ~0429-07
+      to: ~534-03
+    capitals:
+      - place: eu.carthage
+        from: 476-09
+    leaders:
+      - name: 蓋利默
+        from: ~530-07
+        to: ~534-03
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.soissons
+    name: 蘇瓦松政權
+    flag: 夏
+    color: "#C67493"
+    kind: warlord
+    active:
+      from: ~0464-07
+      to: ~486-07
+    capitals:
+      - place: eu.soissons
+        from: 476-09
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.frank
+    name: 法蘭克王國
+    flag: 法
+    color: "#527CA2"
+    kind: court
+    active:
+      from: ~0450-07
+      to: 843-08
+    identities:
+      - from: 800-12-25
+        name: 法蘭克帝國
+        flag: 法
+    capitals:
+      - place: eu.soissons
+        from: ~486-07
+      - place: eu.paris
+        from: ~508-07
+      - place: eu.aachen
+        from: ~794-07
+    leaders:
+      - name: 克洛維
+        from: ~481-07
+        to: 511-11-27
+      - name: 丕平
+        from: ~751-11
+        to: 768-09-24
+      - name: 查理曼
+        from: 768-10-09
+        to: 814-01-28
+      - name: 虔誠者路易
+        from: 814-01-28
+        to: 840-06-20
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 圖爾奈希爾德里克墓及印戒
+    status: draft
+  - id: eu.burgundy
+    name: 勃艮第王國
+    flag: 勃
+    color: "#657B51"
+    kind: court
+    active:
+      from: ~0413-07
+      to: ~534-07
+    capitals:
+      - place: eu.lyon
+        from: 476-09
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 馬爾切利努斯《編年史》、阿旺什的馬里烏斯《編年史》
+      - 西多尼烏斯・阿波利納里斯《書信集》
+    status: draft
+  - id: eu.odoacer
+    name: 奧多亞克政權
+    flag: 奧
+    color: "#3FAE86"
+    kind: court
+    active:
+      from: 476-09
+      to: 493-03-15
+    capitals:
+      - place: eu.ravenna
+        from: 476-09
+    leaders:
+      - name: 奧多亞克
+        from: 476-09
+        to: 493-03-15
+    sources:
+      - 《瓦勒西亞努斯佚名史》後編
+      - 馬爾庫斯《歷史》佚文
+    status: draft
+  - id: eu.gepid
+    name: 格皮德王國
+    flag: 格
+    color: "#C3A052"
+    kind: court
+    active:
+      from: ~0454
+      to: ~567-07
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.nepos
+    name: 尼波斯政權
+    flag: 尼
+    color: "#B5A056"
+    kind: court
+    active:
+      from: 0475-08
+      to: ~482-07
+    capitals:
+      - place: eu.salona
+        from: 476-09
+    sources:
+      - 馬爾庫斯《歷史》佚文
+      - 《瓦勒西亞努斯佚名史》後編
+    status: draft
+  - id: eu.ostrogoth
+    name: 東哥德人政權
+    flag: 哥
+    color: "#B9577F"
+    kind: court
+    active:
+      from: ~0454
+      to: ~554-10
+    identities:
+      - from: 493-03-15
+        name: 東哥德王國
+        flag: 哥
+    capitals:
+      - place: eu.ravenna
+        from: 493-03-15
+    leaders:
+      - name: 狄奧多里克
+        from: 476-09
+        to: 526-08-30
+      - name: 阿塔拉里克
+        from: 526-08-30
+        to: 534-10-02
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.bosporus
+    name: 博斯普魯斯王國
+    flag: 博
+    color: "#6F8FC8"
+    kind: court
+    active:
+      from: ~-479
+      to: ~527-07
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.sasanian
+    name: 薩珊波斯
+    flag: 波
+    color: "#3F7CC4"
+    kind: court
+    active:
+      from: "0224"
+      to: ~654-07
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.lazica
+    name: 拉齊卡
+    flag: 拉
+    color: "#B1AA61"
+    kind: court
+    active:
+      from: ~0131
+      to: ~697-07
+    sources:
+      - 阿里安《黑海巡航記》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.iberia
+    name: 高加索伊比利亞
+    flag: 伊
+    color: "#6F9F5A"
+    kind: court
+    active:
+      from: ~-301
+      to: ~580-07
+    capitals:
+      - place: eu.tbilisi
+        from: 476-09
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.albania
+    name: 高加索阿爾巴尼亞
+    flag: 阿
+    color: "#9A6FB8"
+    kind: court
+    active:
+      from: ~-199
+      to: ~705-07
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.england
+    name: 英格蘭
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: 927-07-12
+    identities:
+      - from: ~0927
+        name: 英格蘭王國
+        flag: 英
+    capitals:
+      - place: eu.winchester
+        from: 927-07-12
+    status: draft
+  - id: eu.scotland
+    name: 蘇格蘭
+    flag: 蘇格
+    color: "#567CC9"
+    kind: court
+    active:
+      from: ~843-07
+    identities:
+      - from: ~843-07
+        name: 阿爾巴王國
+        flag: 蘇格
+    status: draft
+  - id: eu.strathclyde
+    name: 斯特拉斯克萊德王國
+    flag: 克萊
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: ~870-07
+    status: draft
+  - id: eu.gwynedd
+    name: 圭內斯王國
+    flag: 圭
+    color: "#45C960"
+    kind: court
+    active:
+      from: ~500-07
+    status: draft
+  - id: eu.deheubarth
+    name: 德赫巴斯王國
+    flag: 赫
+    color: "#D56D96"
+    kind: court
+    active:
+      from: ~920-07
+    status: draft
+  - id: eu.morgannwg
+    name: 摩根努格王國
+    flag: 摩根
+    color: "#D5966D"
+    kind: court
+    active:
+      from: ~942-07
+    status: draft
+  - id: eu.dublin
+    name: 都柏林王國
+    flag: 都柏
+    color: "#86BBBB"
+    kind: court
+    active:
+      from: ~853-07
+    capitals:
+      - place: eu.dublin
+        from: ~853-07
+        to: ~902-07
+      - place: eu.dublin
+        from: 917-09
+    status: draft
+  - id: eu.leinster
+    name: 倫斯特王國
+    flag: 倫斯
+    color: "#82264B"
+    kind: court
+    active:
+      from: ~500-07
+    status: draft
+  - id: eu.munster
+    name: 芒斯特王國
+    flag: 芒
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: ~500-07
+    status: draft
+  - id: eu.connacht
+    name: 康諾特王國
+    flag: 康
+    color: "#268282"
+    kind: court
+    active:
+      from: ~500-07
+    status: draft
+  - id: eu.ailech
+    name: 艾列赫王國
+    flag: 艾列
+    color: "#827026"
+    kind: court
+    active:
+      from: ~700-07
+    status: draft
+  - id: eu.airgialla
+    name: 奧爾吉亞拉王國
+    flag: 奧吉
+    color: "#96D56D"
+    kind: court
+    active:
+      from: ~700-07
+    status: draft
+  - id: eu.ulaid
+    name: 烏萊德王國
+    flag: 烏萊
+    color: "#C88979"
+    kind: court
+    active:
+      from: ~500-07
+    status: draft
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active:
+      from: ~900-07
+    identities:
+      - from: ~900-07
+        name: 挪威王國
+        flag: 挪
+    status: draft
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: ~958-07
+    identities:
+      - from: ~958-07
+        name: 丹麥王國
+        flag: 丹
+    status: draft
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: ~970-07
+    identities:
+      - from: ~970-07
+        name: 瑞典王國
+        flag: 瑞典
+    status: draft
+  - id: eu.iceland-commonwealth
+    name: 冰島自由邦
+    flag: 冰邦
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: ~930-07
+    capitals:
+      - place: eu.thingvellir
+        from: ~930-07
+    status: draft
+  - id: eu.leon
+    name: 萊昂王國
+    flag: 萊
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: ~910-07
+    capitals:
+      - place: eu.leon
+        from: ~910-07
+    status: draft
+  - id: eu.castile
+    name: 卡斯提亞
+    flag: 卡
+    color: "#D99C43"
+    kind: court
+    active:
+      from: ~931-07
+    identities:
+      - from: ~0931
+        name: 卡斯提亞伯國
+        flag: 卡
+    status: draft
+  - id: eu.navarre
+    name: 納瓦拉王國
+    flag: 納
+    color: "#AA317A"
+    kind: court
+    active:
+      from: ~824-07
+    status: draft
+  - id: eu.barcelona
+    name: 巴塞隆納伯國
+    flag: 巴塞
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: ~878-07
+    status: draft
+  - id: eu.cordoba
+    name: 哥多華哈里發國
+    flag: 哥
+    color: "#348757"
+    kind: court
+    active:
+      from: 756-05-15
+    identities:
+      - from: "0756"
+        name: 哥多華埃米爾國
+        flag: 哥
+      - from: 0929-01
+        name: 哥多華哈里發國
+        flag: 哥
+    capitals:
+      - place: eu.cordoba
+        from: 756-05-15
+    leaders:
+      - name: 阿卜杜勒·拉赫曼一世
+        from: 756-05
+        to: 788-09-30
+      - name: 阿卜杜勒·拉赫曼三世
+        from: 912-10-16
+        to: 961-10-15
+      - name: 哈卡姆二世
+        from: 961-10-15
+        to: 976-10-16
+    status: draft
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 843-08
+    identities:
+      - from: 0843-08
+        name: 法蘭西王國
+        flag: 法
+    capitals:
+      - place: eu.paris
+        from: 843-08
+    leaders:
+      - name: 禿頭查理
+        from: 843-08
+        to: 877-10-06
+      - name: 雨果·卡佩
+        from: 987-07-03
+        to: 996-10-24
+    status: draft
+  - id: eu.blois
+    name: 布盧瓦伯國
+    flag: 盧瓦
+    color: "#824B26"
+    kind: court
+    active:
+      from: ~960-07
+    status: draft
+  - id: eu.champagne
+    name: 香檳諸伯領
+    flag: 香
+    color: "#31AA31"
+    kind: court
+    active:
+      from: ~956-07
+    status: draft
+  - id: eu.vermandois
+    name: 韋爾芒杜瓦伯國
+    flag: 韋
+    color: "#317731"
+    kind: court
+    active:
+      from: ~900-07
+    status: draft
+  - id: eu.normandy
+    name: 諾曼第公國
+    flag: 諾
+    color: "#7AC945"
+    kind: court
+    active:
+      from: ~911-10
+    capitals:
+      - place: eu.rouen
+        from: ~911-10
+    status: draft
+  - id: eu.anjou
+    name: 安茹伯國
+    flag: 安茹
+    color: "#7E6DD5"
+    kind: court
+    active:
+      from: ~938-07
+    status: draft
+  - id: eu.maine
+    name: 曼恩伯國
+    flag: 曼恩
+    color: "#3D4F6C"
+    kind: court
+    active:
+      from: ~900-07
+    status: draft
+  - id: eu.aquitaine
+    name: 阿基坦公國
+    flag: 阿基
+    color: "#D5826D"
+    kind: court
+    active:
+      from: ~900-07
+    status: draft
+  - id: eu.gascony
+    name: 加斯科涅公國
+    flag: 加斯
+    color: "#9BBB86"
+    kind: court
+    active:
+      from: ~864-07
+    status: draft
+  - id: eu.toulouse
+    name: 土魯斯伯國
+    flag: 土魯
+    color: "#5BC945"
+    kind: court
+    active:
+      from: ~852-07
+    status: draft
+  - id: eu.rouergue
+    name: 魯埃格伯領
+    flag: 魯埃
+    color: "#262682"
+    kind: court
+    active:
+      from: ~871-07
+    status: draft
+  - id: eu.roussillon
+    name: 魯西永伯國
+    flag: 魯西
+    color: "#BB9186"
+    kind: court
+    active:
+      from: ~890-07
+    status: draft
+  - id: eu.flanders
+    name: 佛蘭德伯國
+    flag: 佛
+    color: "#6C3D4F"
+    kind: court
+    active:
+      from: ~862-07
+    status: draft
+  - id: eu.brittany
+    name: 布列塔尼
+    flag: 布列
+    color: "#BB869B"
+    kind: court
+    active:
+      from: ~845-11
+    status: draft
+  - id: eu.burgundy-duchy
+    name: 勃艮第公國
+    flag: 勃公
+    color: "#A160B3"
+    kind: court
+    active:
+      from: ~880-07
+    status: draft
+  - id: eu.arles
+    name: 勃艮第－亞爾勒王國
+    flag: 亞勒
+    color: "#C0D56D"
+    kind: court
+    active:
+      from: ~933-07
+    status: draft
+  - id: eu.provence
+    name: 普羅旺斯伯國
+    flag: 普羅
+    color: "#AA3131"
+    kind: court
+    active:
+      from: ~948-07
+    status: draft
+  - id: eu.hre
+    name: 神聖羅馬帝國
+    flag: 神
+    color: "#B99F62"
+    kind: court
+    active:
+      from: 962-02-02
+    leaders:
+      - name: 奧托一世
+        from: 962-02-02
+        to: 973-05-07
+      - name: 奧托二世
+        from: 973-05-07
+        to: 983-12-07
+      - name: 奧托三世
+        from: 983-12-07
+    status: draft
+  - id: eu.bohemia
+    name: 波希米亞
+    flag: 波希
+    color: "#307C8C"
+    kind: court
+    active:
+      from: ~872-07
+    status: draft
+  - id: eu.bavaria
+    name: 巴伐利亞
+    flag: 巴伐
+    color: "#51AADD"
+    kind: court
+    active:
+      from: ~555-07
+    identities:
+      - from: ~0555
+        name: 巴伐利亞公國
+        flag: 巴伐
+    status: draft
+  - id: eu.papal
+    name: 教宗國
+    flag: 教
+    color: "#A16DD5"
+    kind: court
+    active:
+      from: ~756-06
+    capitals:
+      - place: eu.rome
+        from: ~756-06
+    status: draft
+  - id: eu.venice
+    name: 威尼斯共和國
+    flag: 威
+    color: "#169885"
+    kind: court
+    active:
+      from: ~742-07
+    capitals:
+      - place: eu.venice
+        from: ~742-07
+    status: draft
+  - id: eu.sicily-emirate
+    name: 西西里埃米爾國
+    flag: 西埃
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: ~948-07
+    capitals:
+      - place: eu.palermo
+        from: ~948-07
+    status: draft
+  - id: eu.benevento
+    name: 貝內文托
+    flag: 貝
+    color: "#D56DC0"
+    kind: court
+    active:
+      from: ~570-07
+    status: draft
+  - id: eu.naples-duchy
+    name: 那不勒斯公國
+    flag: 那公
+    color: "#6D82D5"
+    kind: court
+    active:
+      from: ~840-07
+    status: draft
+  - id: eu.logudoro
+    name: 洛古多羅
+    flag: 洛古
+    color: "#5D8226"
+    kind: court
+    active:
+      from: ~950-07
+    status: draft
+  - id: eu.cagliari
+    name: 卡利亞里
+    flag: 卡利
+    color: "#79A9C8"
+    kind: court
+    active:
+      from: ~950-07
+    status: draft
+  - id: eu.hungary
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active:
+      from: ~1000-12
+    capitals:
+      - place: eu.esztergom
+        from: ~1000-12
+    leaders:
+      - name: 史蒂芬一世
+        from: ~1000-12
+    status: draft
+  - id: eu.croatia
+    name: 克羅埃西亞王國
+    flag: 克羅
+    color: "#822626"
+    kind: court
+    active:
+      from: ~925-07
+    status: draft
+  - id: eu.poland
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active:
+      from: ~960-07
+    identities:
+      - from: ~0960
+        name: 波蘭公國
+        flag: 波
+    capitals:
+      - place: eu.gniezno
+        from: ~960-07
+    status: draft
+  - id: eu.rus
+    name: 基輔羅斯
+    flag: 羅斯
+    color: "#7499C1"
+    kind: court
+    active:
+      from: ~882-07
+    capitals:
+      - place: eu.kyiv
+        from: ~882-07
+    leaders:
+      - name: 奧列格
+        from: ~882-07
+        to: ~912-07
+      - name: 弗拉基米爾
+        from: ~980-07
+    status: draft
+  - id: eu.volga-bulgaria
+    name: 伏爾加保加爾
+    flag: 伏保
+    color: "#AA6231"
+    kind: court
+    active:
+      from: ~900-07
+    status: draft
+  - id: eu.bulgaria-first
+    name: 保加利亞第一帝國
+    flag: 保一
+    color: "#86B234"
+    kind: court
+    active:
+      from: ~681-07
+    capitals:
+      - place: eu.pliska
+        from: ~681-07
+      - place: eu.preslav
+        from: ~893-07
+        to: ~971-07
+    status: draft
+  - id: eu.fatimid
+    name: 法提瑪哈里發國
+    flag: 法提
+    color: "#D29B32"
+    kind: court
+    active:
+      from: ~909-07
+    capitals:
+      - place: eu.raqqada
+        from: ~910-01
+        to: ~921-07
+      - place: eu.fustat
+        from: ~973-07
+    status: draft
+  - id: eu.zirid
+    name: 齊里王朝
+    flag: 齊里
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: ~973-07
+    capitals:
+      - place: eu.kairouan
+        from: ~973-07
+    status: draft
+  - id: eu.idrisid
+    name: 伊德里斯王朝
+    flag: 伊德
+    color: "#966DD5"
+    kind: court
+    active:
+      from: ~788-07
+      to: ~987-07
+    status: draft
+  - id: eu.maghrawa
+    name: 馬格拉瓦諸領
+    flag: 馬格
+    color: "#45C994"
+    kind: court
+    active:
+      from: ~987-07
+    status: draft
+  - id: eu.banu-ifran
+    name: 巴努伊夫蘭
+    flag: 伊夫
+    color: "#6C593D"
+    kind: court
+    active:
+      from: ~955-07
+    status: draft
+  - id: eu.barghawata
+    name: 巴爾加瓦塔
+    flag: 巴瓦
+    color: "#C94560"
+    kind: court
+    active:
+      from: ~744-07
+    status: draft
+  - id: eu.hamdan-aleppo
+    name: 阿勒坡哈姆丹王朝
+    flag: 阿哈
+    color: "#6DD596"
+    kind: court
+    active:
+      from: ~944-07
+    status: draft
+  - id: eu.uqaylid
+    name: 歐蓋勒王朝
+    flag: 歐
+    color: "#6C3D3D"
+    kind: court
+    active:
+      from: ~990-07
+    status: draft
+  - id: eu.marwanid
+    name: 馬爾萬王朝
+    flag: 馬爾
+    color: "#C96045"
+    kind: court
+    active:
+      from: ~983-07
+    status: draft
+  - id: eu.buyid
+    name: 布韋希王朝
+    flag: 布韋
+    color: "#45C9C9"
+    kind: court
+    active:
+      from: ~945-12
+    status: draft
+  - id: eu.abbasid
+    name: 阿拔斯哈里發國
+    flag: 阿拔
+    color: "#7199D6"
+    kind: court
+    active:
+      from: 750-01
+      to: ~990-07
+    capitals:
+      - place: eu.baghdad
+        from: 762-07
+    status: draft
+  - id: eu.umayyad
+    name: 倭馬亞哈里發國
+    flag: 倭
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: ~661-07
+      to: 756-05-15
+    capitals:
+      - place: eu.damascus
+        from: ~661-07
+    status: draft
+  - id: eu.vaspurakan
+    name: 瓦斯普拉坎王國
+    flag: 瓦斯
+    color: "#C9C945"
+    kind: court
+    active:
+      from: ~908-07
+    status: draft
+  - id: eu.armenia-bagratid
+    name: 巴格拉提德亞美尼亞
+    flag: 亞美
+    color: "#825D26"
+    kind: court
+    active:
+      from: ~885-07
+    status: draft
+  - id: eu.armenia-kars
+    name: 卡爾斯王國
+    flag: 卡爾
+    color: "#86BBA6"
+    kind: court
+    active:
+      from: ~963-07
+    status: draft
+  - id: eu.georgia-tao
+    name: 陶－克拉爾傑季
+    flag: 陶
+    color: "#C06DD5"
+    kind: court
+    active:
+      from: ~813-07
+      to: ~1000-07
+    status: draft
+  - id: eu.abkhazia-kingdom
+    name: 阿布哈茲王國
+    flag: 阿布
+    color: "#D56DAB"
+    kind: court
+    active:
+      from: ~780-07
+    status: draft
+  - id: eu.tbilisi-emirate
+    name: 提比里斯埃米爾國
+    flag: 提
+    color: "#45C945"
+    kind: court
+    active:
+      from: ~736-07
+    status: draft
+  - id: eu.shirvan
+    name: 希爾凡沙王國
+    flag: 希爾
+    color: "#265D82"
+    kind: court
+    active:
+      from: ~861-07
+    status: draft
+  - id: eu.derbent-emirate
+    name: 傑爾賓特埃米爾國
+    flag: 傑
+    color: "#3D6C3D"
+    kind: court
+    active:
+      from: ~869-07
+    status: draft
+  - id: eu.wessex
+    name: 威塞克斯王國
+    flag: 威塞
+    color: "#AD4A42"
+    kind: court
+    active:
+      from: ~495-07
+      to: 927-07-12
+    capitals:
+      - place: eu.winchester
+        from: ~495-07
+    leaders:
+      - name: 阿佛烈
+        from: 871-04
+        to: 899-10-26
+      - name: 長者愛德華
+        from: 899-10-26
+        to: 924-07-17
+    sources:
+      - 比德《英吉利教會史》卷三第 7 章與《盎格魯－撒克遜編年史》
+    status: draft
+  - id: eu.kent
+    name: 肯特王國
+    flag: 肯
+    color: "#E7AC54"
+    kind: court
+    active:
+      from: ~500-07
+      to: ~829-07
+    capitals:
+      - place: eu.canterbury
+        from: ~500-07
+    sources:
+      - 比德《英吉利教會史》卷一第 25–26 章
+    status: draft
+  - id: eu.sussex
+    name: 蘇塞克斯王國
+    flag: 蘇塞
+    color: "#668E36"
+    kind: court
+    active:
+      from: ~500-07
+      to: ~829-07
+    sources:
+      - 比德《英吉利教會史》卷四第 13、15 章
+    status: draft
+  - id: eu.dumnonia
+    name: 杜姆諾尼亞王國
+    flag: 杜姆
+    color: "#7B67BD"
+    kind: court
+    active:
+      from: ~500-07
+      to: ~936-07
+    sources:
+      - 吉爾達斯《不列顛的毀滅》康斯坦丁段
+    status: draft
+  - id: eu.britannic-alt-clut
+    name: 阿爾特克盧特王國
+    flag: 阿克
+    color: "#41A993"
+    kind: court
+    active:
+      from: ~500-07
+      to: ~870-07
+    sources:
+      - 《阿爾斯特編年史》870 年條
+    status: draft
+  - id: eu.thuringia
+    name: 圖林根王國
+    flag: 圖
+    color: "#A64F73"
+    kind: court
+    active:
+      from: ~500-07
+      to: ~531-07
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷三第 7–8 章
+    status: draft
+  - id: eu.lombards
+    name: 倫巴底王國
+    flag: 倫
+    color: "#E491BD"
+    kind: court
+    active:
+      from: ~525-07
+      to: ~774-06
+    capitals:
+      - place: eu.pavia
+        from: ~525-07
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 7–14、25–27 章
+    status: draft
+  - id: eu.avar
+    name: 阿瓦爾汗國
+    flag: 瓦
+    color: "#9A6740"
+    kind: court
+    active:
+      from: ~567-07
+      to: ~805-07
+    sources:
+      - 米南德《歷史》阿瓦爾圍攻西米烏姆殘篇
+    status: draft
+  - id: eu.spoleto
+    name: 斯波萊托公國
+    flag: 斯
+    color: "#416C92"
+    kind: court
+    active:
+      from: ~571-07
+      to: 962-02-02
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 32 章
+    status: draft
+  - id: eu.mercia
+    name: 麥西亞王國
+    flag: 麥
+    color: "#7751A8"
+    kind: court
+    active:
+      from: ~586-07
+      to: ~874-07
+    sources:
+      - 比德《英吉利教會史》卷二至三潘達諸章
+    status: draft
+  - id: eu.essex
+    name: 埃塞克斯王國
+    flag: 埃塞
+    color: "#437CAE"
+    kind: court
+    active:
+      from: ~587-07
+      to: ~730-07
+    sources:
+      - 比德《英吉利教會史》卷二第 3 章
+    status: draft
+  - id: eu.east-anglia
+    name: 東盎格利亞王國
+    flag: 東盎
+    color: "#59995A"
+    kind: court
+    active:
+      from: ~590-07
+      to: ~880-07
+    sources:
+      - 比德《英吉利教會史》卷二第 15 章
+    status: draft
+  - id: eu.breton-domnonia
+    name: 布列塔尼杜姆諾尼亞
+    flag: 布杜
+    color: "#C29549"
+    kind: court
+    active:
+      from: ~600-07
+      to: ~845-11
+    sources:
+      - 圖爾的格列高利《法蘭克人史》卷五第 16 章
+    status: draft
+  - id: eu.northumbria
+    name: 諾森布里亞王國
+    flag: 諾森
+    color: "#B18043"
+    kind: court
+    active:
+      from: ~604-07
+      to: ~958-07
+    capitals:
+      - place: eu.york
+        from: ~604-07
+    sources:
+      - 比德《英吉利教會史》卷二至三諾森布里亞諸王
+    status: draft
+  - id: eu.rashidun
+    name: 正統哈里發國
+    flag: 哈
+    color: "#289255"
+    kind: court
+    active:
+      from: ~633-07
+      to: ~661-07
+    capitals:
+      - place: eu.medina
+        from: ~633-07
+    sources:
+      - 巴拉祖里《諸國征服史》敘利亞及埃及諸篇
+    status: draft
+  - id: eu.khazaria
+    name: 可薩汗國
+    flag: 可
+    color: "#D46A52"
+    kind: court
+    active:
+      from: ~675-07
+      to: ~965-07
+    sources:
+      - 尼基弗魯斯《簡史》老大保加利亞瓦解段
+    status: draft
+  - id: eu.picts
+    name: 皮克特王國
+    flag: 皮
+    color: "#87599E"
+    kind: court
+    active:
+      from: ~685-07
+      to: ~843-07
+    sources:
+      - 比德《英吉利教會史》卷四第 26 章
+    status: draft
+  - id: eu.tudmir
+    name: 圖德米爾
+    flag: 圖米
+    color: "#AF5C44"
+    kind: court
+    active:
+      from: ~713-04
+      to: ~743-07
+    sources:
+      - 《圖德米爾條約》歐茲里傳本
+    status: draft
+  - id: eu.asturias
+    name: 阿斯圖里亞斯王國
+    flag: 阿斯
+    color: "#3992B2"
+    kind: court
+    active:
+      from: ~722-07
+      to: ~910-07
+    capitals:
+      - place: eu.oviedo
+        from: ~790-07
+    sources:
+      - 《阿方索三世編年史》佩拉約與阿方索一世段
+    status: draft
+  - id: eu.aghlabid
+    name: 阿格拉布王朝
+    flag: 阿格
+    color: "#D5C36D"
+    kind: court
+    active:
+      from: ~800-07
+      to: ~909-07
+    capitals:
+      - place: eu.kairouan
+        from: ~800-07
+    sources:
+      - 伊本·艾西爾《全史》伊卜拉欣受任及繼承條
+    status: draft
+  - id: eu.crete-emirate
+    name: 克里特埃米爾國
+    flag: 克里
+    color: "#427C42"
+    kind: court
+    active:
+      from: ~828-07
+      to: 961-03-07
+    capitals:
+      - place: eu.heraklion
+        from: ~828-07
+    sources:
+      - 《狄奧法內斯續編》卷二克里特遠征段
+    status: draft
+  - id: eu.great-moravia
+    name: 大摩拉維亞
+    flag: 摩
+    color: "#986AC0"
+    kind: court
+    active:
+      from: ~833-07
+      to: ~906-07
+    capitals:
+      - place: eu.mikulcice
+        from: ~833-07
+    sources:
+      - 《巴伐利亞人與卡蘭塔尼亞人改宗記》尼特拉段
+    status: draft
+  - id: eu.west-frank-rebels
+    name: 禿頭查理陣營
+    flag: 查
+    color: "#B04A56"
+    kind: warlord
+    active:
+      from: ~840-07
+      to: 843-08
+    capitals:
+      - place: eu.paris
+        from: ~840-07
+    sources:
+      - 尼塔爾德《歷史》卷一至二
+    status: draft
+  - id: eu.east-frank-rebels
+    name: 日耳曼人路易陣營
+    flag: 路
+    color: "#749244"
+    kind: warlord
+    active:
+      from: ~840-07
+      to: 843-08
+    capitals:
+      - place: eu.ingelheim
+        from: ~840-07
+    sources:
+      - 尼塔爾德《歷史》卷一至二
+    status: draft
+  - id: eu.east-frank
+    name: 東法蘭克王國
+    flag: 東法
+    color: "#D58D42"
+    kind: court
+    active:
+      from: 843-08
+      to: 962-02-02
+    capitals:
+      - place: eu.frankfurt
+        from: 843-08
+    leaders:
+      - name: 日耳曼人路易
+        from: 843-08
+        to: 876-08-28
+      - name: 亨利一世
+        from: ~919-05
+        to: 936-07-02
+      - name: 奧托一世
+        from: 936-08-07
+    sources:
+      - 《富爾達編年史》843 年條
+      - 科爾韋的維杜金德《薩克森事蹟》卷一至三
+    status: draft
+  - id: eu.middle-frank
+    name: 中法蘭克王國
+    flag: 中法
+    color: "#8DC198"
+    kind: court
+    active:
+      from: 843-08
+      to: ~855-09
+    capitals:
+      - place: eu.aachen
+        from: 843-08
+    sources:
+      - 《聖貝爾坦編年史》843、855 年條
+    status: draft
+  - id: eu.italy-carolingian
+    name: 義大利王國
+    flag: 義
+    color: "#86B6D5"
+    kind: court
+    active:
+      from: ~855-09
+      to: 962-02-02
+    capitals:
+      - place: eu.pavia
+        from: ~855-09
+    sources:
+      - 《聖貝爾坦編年史》855 年條
+    status: draft
+  - id: eu.lower-burgundy
+    name: 下勃艮第王國
+    flag: 下勃
+    color: "#387C58"
+    kind: court
+    active:
+      from: ~855-09
+      to: ~933-07
+    capitals:
+      - place: eu.lyon
+        from: ~855-09
+    sources:
+      - 《聖貝爾坦編年史》855、879 年條
+    status: draft
+  - id: eu.lotharingia
+    name: 洛泰林吉亞
+    flag: 洛泰
+    color: "#E491BD"
+    kind: court
+    active:
+      from: ~855-09
+      to: 870-08
+    capitals:
+      - place: eu.aachen
+        from: ~855-09
+    sources:
+      - 《聖貝爾坦編年史》855、870 年條
+    status: draft
+  - id: eu.danelaw
+    name: 英格蘭的維京政權
+    flag: 丹境
+    color: "#4785A9"
+    kind: court
+    active:
+      from: ~866-11
+      to: ~954-07
+    capitals:
+      - place: eu.york
+        from: ~866-11
+        to: 927-07-12
+      - place: eu.york
+        from: ~939-07
+        to: ~944-07
+      - place: eu.york
+        from: ~948-07
+        to: ~954-07
+    sources:
+      - 《盎格魯－撒克遜編年史》865–954 年戰事
+    status: draft
+  - id: eu.tulunid
+    name: 圖倫王朝
+    flag: 圖倫
+    color: "#6F7A32"
+    kind: court
+    active:
+      from: ~868-09
+      to: ~905-07
+    capitals:
+      - place: eu.fustat
+        from: ~868-09
+    sources:
+      - 昆迪《埃及總督與法官書》圖倫家族段
+    status: draft
+  - id: eu.mercia-west
+    name: 西麥西亞
+    flag: 西麥
+    color: "#7E65AD"
+    kind: court
+    active:
+      from: ~886-07
+      to: ~918-07
+    sources:
+      - 《盎格魯－撒克遜編年史》886、918 年條
+    status: draft
+  - id: eu.upper-burgundy
+    name: 上勃艮第王國
+    flag: 上勃
+    color: "#987C6D"
+    kind: court
+    active:
+      from: ~888-01
+      to: ~933-07
+    sources:
+      - 普呂姆的雷吉諾《編年史》888 年條
+    status: draft
+  - id: eu.norman-isles
+    name: 北海群島諸領
+    flag: 北島
+    color: "#A6AB54"
+    kind: court
+    active:
+      from: ~890-07
+      to: ~1000-07
+    sources:
+      - 《奧克尼人薩迦》前段與北海群島考古
+    status: draft
+  - id: eu.magyar
+    name: 馬扎爾部落聯盟
+    flag: 馬扎
+    color: "#C46063"
+    kind: court
+    active:
+      from: ~895-07
+      to: ~1000-12
+    sources:
+      - 君士坦丁七世《帝國行政論》第 38、40 章
+    status: draft
+  - id: eu.ikhshidid
+    name: 伊赫什德王朝
+    flag: 伊赫
+    color: "#387C58"
+    kind: court
+    active:
+      from: ~935-07
+      to: ~978-07
+    capitals:
+      - place: eu.fustat
+        from: ~935-07
+    sources:
+      - 昆迪《埃及總督與法官書》伊本·圖格傑段
+    status: draft
+  - id: eu.slavic-travellers
+    name: 斯拉夫人
+    color: "#877BB0"
+    kind: people
+    active:
+      from: ~599-07
+      to: ~604-07
+    sources:
+      - 《聖德米特里奇蹟集》卷一、二
+    status: draft
+  - id: eu.norse-voyagers
+    name: 維京人
+    color: "#5C8DA8"
+    kind: people
+    active:
+      from: 793-06-08
+      to: 793-09
+    sources:
+      - 《阿爾斯特編年史》及《盎格魯－撒克遜編年史》北歐船隊條目
+    status: draft
+  - id: eu.irish-travellers
+    name: 愛爾蘭修士
+    color: "#5A945D"
+    kind: people
+    active:
+      from: ~590-07
+      to: ~590-09
+    sources:
+      - 博比奧的約納斯《哥倫巴努斯傳》卷一
+    status: draft
+  - id: eu.rustamid
+    name: 魯斯塔姆王朝
+    flag: 魯斯
+    color: "#6B70AA"
+    kind: court
+    active:
+      from: ~903-07
+      to: ~909-07
+    sources:
+      - 伊本·赫勒敦《歷史》魯斯塔姆與伊巴德派諸章
+    status: draft
+  - id: eu.norwegian-iceland
+    name: 冰島早期定居社群
+    flag: 冰聚
+    color: "#596CB9"
+    kind: court
+    active:
+      from: ~874-07
+      to: ~930-07
+    sources:
+      - 阿里的《冰島人書》第 1–3 章
+    status: draft

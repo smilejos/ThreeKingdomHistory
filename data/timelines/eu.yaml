@@ -7,9 +7,9 @@ periods:
   - {id: eu-roman-republic, name: 羅馬共和, start: "~-508", end: "-26", era: rome-republic}
   - {id: eu-hellenistic, name: 亞歷山大與希臘化時代, start: "-335", end: "-145", era: hellenistic}
   - {id: eu-roman-empire, name: 羅馬帝國, start: "-26", end: "476", era: rome-empire}
-  - {id: eu-early-medieval, name: 中世紀前期, start: "476", end: "1000"}
-  - {id: eu-late-medieval, name: 中世紀後期, start: "1000", end: "1453"}
-  - {id: eu-renaissance, name: 文藝復興與宗教改革, start: "1453", end: "1648"}
+  - {id: eu-early-medieval, name: 中世紀前期, start: "476", end: "1000", era: early-medieval}
+  - {id: eu-late-medieval, name: 中世紀後期, start: "1000", end: "1453", era: late-medieval}
+  - {id: eu-renaissance, name: 文藝復興與宗教改革, start: "1453", end: "1648", era: renaissance}
   - {id: eu-absolutism, name: 王權與啟蒙, start: "1648", end: "1789"}
   - {id: eu-revolution, name: 法國大革命與拿破崙, start: "1789", end: "1815"}
   - {id: eu-nation-states, name: 工業與民族國家, start: "1815", end: "1914"}

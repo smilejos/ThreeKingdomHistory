@@ -1,0 +1,716 @@
+events:
+  - id: eu.1618-defenestration
+    type: politics
+    title: 三十年戰爭開始
+    start: "1618-05-23"
+    end: 1618-08
+    place: eu.prague
+    importance: 1
+    sides:
+      - name: 波希米亞新教貴族
+      - polity: eu.austria
+    kid: 一些波希米亞貴族認為宗教權利受侵犯，把王室官員扔出窗外。官員活了下來，反抗卻擴大成戰爭。
+    sources:
+      - 捷克地區 1618 年《波希米亞各等級辯護書》；德國史料與圖像檔案波希米亞起事導讀 https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/ghdi%3Aintroduction-1
+    status: draft
+  - id: eu.1618-brandenburg-prussia
+    type: succession
+    title: 布蘭登堡與普魯士共君
+    start: 1618-08
+    place: eu.konigsberg
+    importance: 2
+    sides:
+      - polity: eu.prussia
+      - polity: eu.ducal-prussia
+    kid: 布蘭登堡選侯繼承普魯士公國。兩地共用統治者，普魯士公爵對波蘭王的效忠仍存在。
+    sources:
+      - 普魯士邦等級與選侯繼承文件，1618 年；克里斯多福・克拉克《鋼鐵王國》共君段
+    status: draft
+  - id: eu.1618-deulino
+    type: alliance
+    title: 傑烏利諾停戰
+    start: 1618-12
+    place: eu.deulino
+    importance: 2
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.russia
+    kid: 波蘭立陶宛聯邦與俄羅斯停戰，聯邦保持斯摩棱斯克並取得切爾尼戈夫等地。
+    detail: 簽署日常見俄方舊曆 12 月 1 日、公曆 12 月 11 日。
+    sources:
+      - 《傑烏利諾停戰協定》（1618 年 12 月）
+    status: draft
+  - id: eu.1619-palatine-bohemia
+    type: succession
+    title: 波希米亞議會改選國王
+    start: "1619-08-26"
+    place: eu.prague
+    importance: 2
+    sides:
+      - polity: eu.bohemian-revolt
+      - polity: eu.palatinate
+      - polity: eu.austria
+    kid: 起事的波希米亞各等級拒絕斐迪南二世，選擇普法爾茨的腓特烈五世為王。
+    sources:
+      - 《波希米亞邦聯章程》與 1619 年 8 月 26 日選王文書
+    status: draft
+  - id: eu.1620-white-mountain
+    type: battle
+    title: 白山戰役
+    start: "1620-11-08"
+    place: eu.white-mountain
+    importance: 2
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.bavaria
+        team: 1
+      - polity: eu.bohemian-revolt
+        team: 2
+    winner: eu.austria
+    kid: 皇帝與巴伐利亞聯軍在布拉格附近擊敗反抗軍，腓特烈逃走，城市落入哈布斯堡手中。
+    sources:
+      - 威廉・拉默梅因《白山戰役》1620 年版畫及戰報；彼得・威爾遜《歐洲的悲劇》白山章
+    status: draft
+  - id: eu.1621-old-town-square
+    type: politics
+    title: 布拉格起事領袖的審判
+    start: "1621-06-21"
+    place: eu.prague
+    importance: 2
+    sides:
+      - polity: eu.austria
+      - name: 波希米亞起事領袖
+    kid: 白山戰役後，哈布斯堡政府處死二十七名起事領袖，另有許多家庭被沒收財產或離鄉。
+    sources:
+      - 保羅・斯卡拉《波希米亞史》1621 年布拉格審判段
+    status: draft
+  - id: eu.1623-bavarian-elector
+    type: politics
+    title: 巴伐利亞取得選侯資格
+    start: "1623-02-25"
+    place: eu.regensburg
+    importance: 2
+    sides:
+      - polity: eu.bavaria
+      - polity: eu.palatinate
+      - polity: eu.austria
+    kid: 皇帝把腓特烈的選侯席位轉給助戰的巴伐利亞公爵。戰敗的普法爾茨仍有部分土地被占。
+    sources:
+      - 雷根斯堡帝國代表會議選侯授予文件（1623 年 2 月 25 日）
+    status: draft
+  - id: eu.1625-danish-intervention
+    type: politics
+    title: 丹麥出兵北德意志
+    start: 1625-06
+    place: eu.nienburg
+    importance: 2
+    sides:
+      - polity: eu.denmark
+      - polity: eu.hre
+    kid: 丹麥國王克里斯蒂安四世進軍，想保護與丹麥相關的北方利益和新教盟友。
+    sources:
+      - 克里斯蒂安四世 1625 年出兵文書；彼得・威爾遜《歐洲的悲劇》丹麥階段
+    status: draft
+  - id: eu.1626-lutter
+    type: battle
+    title: 盧特戰役
+    start: "1626-08-27"
+    place: eu.lutter
+    importance: 2
+    sides:
+      - polity: eu.bavaria
+      - polity: eu.denmark
+    winner: eu.bavaria
+    kid: 蒂利的軍隊擊敗丹麥王。帝國軍接著向北推進，丹麥退出德意志戰場。
+    sources:
+      - 蒂利致巴伐利亞選侯馬克西米連戰報；彼得・威爾遜《歐洲的悲劇》盧特戰役段
+    status: draft
+  - id: eu.1628-stralsund
+    type: siege
+    title: 施特拉爾松德守住港城
+    start: 1628-05
+    place: eu.stralsund
+    importance: 2
+    sides:
+      - name: 施特拉爾松德守軍
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.sweden
+        team: 1
+      - polity: eu.denmark
+        team: 1
+    kid: 帝國軍圍住港城。守軍得到北方跨海援助，港城成為瑞典長期插手戰事的據點。
+    sources:
+      - 《施特拉爾松德－瑞典同盟》（1628 年）；彼得・威爾遜《歐洲的悲劇》施特拉爾松德圍城
+    status: draft
+  - id: eu.1628-silver-fleet
+    type: battle
+    title: 荷蘭艦隊截獲西班牙運銀船
+    start: "1628-09-08"
+    place: eu.amsterdam
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    kid: 皮特・海因在古巴附近截住西班牙船隊。船上的銀來自殖民地礦業，礦工中有被迫勞動的原住民。
+    detail: 實際交戰在古巴馬坦薩斯灣，地點卡定位在荷蘭港口。
+    sources:
+      - 荷蘭西印度公司皮特・海因 1628 年戰報；荷蘭國家博物館皮特・海因戰利品文書
+    status: draft
+  - id: eu.1629-restitution
+    type: politics
+    title: 皇帝發布歸還教產令
+    start: "1629-03-06"
+    place: eu.vienna
+    importance: 2
+    sides:
+      - polity: eu.austria
+      - polity: eu.hre
+    kid: 皇帝要求交回一些在宗教改革後改由新教政權管理的教產。各地能否執行，仍受駐軍控制所影響。
+    sources:
+      - 斐迪南二世《歸還教產令》（1629 年 3 月 6 日）
+    status: draft
+  - id: eu.1629-lubeck-peace
+    type: alliance
+    title: 呂貝克和約
+    start: "1629-05-22"
+    place: eu.lubeck
+    importance: 2
+    sides:
+      - polity: eu.denmark
+      - polity: eu.austria
+    kid: 丹麥退出帝國戰爭，收回被占的本國土地，答應不再干預帝國事務。
+    sources:
+      - 《呂貝克和約》（1629 年 5 月 22 日）
+    status: draft
+  - id: eu.1629-den-bosch
+    type: siege
+    title: 聯省攻取斯海爾托亨博斯
+    start: "1629-09-16"
+    place: eu.s-hertogenbosch
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    winner: eu.netherlands
+    kid: 聯省軍圍了幾個月，奪取這座設防城市。西班牙在北布拉班特少了一個重要據點。
+    sources:
+      - 荷蘭國家檔案館 1629 年斯海爾托亨博斯投降條款
+    status: draft
+  - id: eu.1629-altmark
+    type: alliance
+    title: 阿爾特馬克停戰
+    start: "1629-09-26"
+    place: eu.gdansk
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.commonwealth
+    kid: 瑞典與波蘭立陶宛先停火。瑞典保有里加一帶，還能在一些波羅的海港口收取關稅。
+    detail: 瑞典文書舊曆 9 月 16 日。地點以談判區域主要港口標示。
+    sources:
+      - 《阿爾特馬克停戰協定》（1629 年 9 月 26 日，公曆）
+    status: draft
+  - id: eu.1630-swedish-landing
+    type: politics
+    title: 瑞典軍登陸波美拉尼亞
+    start: "1630-06-26"
+    place: eu.usedom
+    importance: 2
+    sides:
+      - polity: eu.sweden
+    kid: 古斯塔夫二世率軍跨海，在波美拉尼亞登陸。瑞典從北方建立長期用來補給的軍事據點。
+    detail: 瑞典舊曆 6 月 26 日，公曆 7 月 6 日。
+    routes:
+      - polity: eu.sweden
+        kind: naval
+        path:
+          - - 16.7
+            - 56.7
+          - - 15.8
+            - 55.6
+          - - 14.1
+            - 54.49
+          - eu.usedom
+        start: 1630-06
+        end: "1630-06-26"
+        label: 橫渡波羅的海
+    sources:
+      - 瑞典《古斯塔夫二世書信集》烏瑟多姆登陸及《什切青條約》（1630 年）
+    status: draft
+  - id: eu.1631-barwalde
+    type: alliance
+    title: 法國資助瑞典參戰
+    start: "1631-01-13"
+    place: eu.barwalde
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.sweden
+    kid: 法國答應出錢支援瑞典軍，想限制哈布斯堡勢力。這份同盟跨過了天主教和新教的界線。
+    detail: 公曆 1 月 23 日。
+    sources:
+      - 《貝爾瓦爾德條約》（1631 年 1 月 13 日，瑞典舊曆）
+    status: draft
+  - id: eu.1631-magdeburg
+    type: siege
+    title: 馬德堡遭攻破與洗劫
+    start: "1631-05-20"
+    place: eu.magdeburg
+    importance: 2
+    sides:
+      - polity: eu.bavaria
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - name: 馬德堡守軍
+        team: 2
+    kid: 帝國與同盟軍攻入馬德堡，大火和搶掠讓大量居民死傷。各方此後更難談和。
+    detail: 日期採公曆 5 月 20 日，當地舊曆 5 月 10 日。死亡人數與起火原因有爭議。
+    sources:
+      - 奧托・馮・格里克《馬德堡圍城、攻陷與毀滅記》
+    status: draft
+  - id: eu.1631-breitenfeld
+    type: battle
+    title: 布賴滕費爾德戰役
+    start: "1631-09-07"
+    place: eu.breitenfeld
+    importance: 2
+    sides:
+      - polity: eu.sweden
+        team: 1
+      - polity: eu.saxony
+        team: 1
+      - polity: eu.bavaria
+        team: 2
+    winner: eu.sweden
+    kid: 瑞典與薩克森軍打敗蒂利的軍隊。瑞典取得向德意志中部和西部移動的機會。
+    detail: 瑞典舊曆 9 月 7 日，公曆 9 月 17 日。
+    sources:
+      - 古斯塔夫二世的 1631 年布賴滕費爾德戰報；彼得・威爾遜《歐洲的悲劇》布賴滕費爾德段
+    status: draft
+  - id: eu.1632-maastricht
+    type: siege
+    title: 聯省奪取馬斯垂克
+    start: "1632-08-22"
+    place: eu.maastricht
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    winner: eu.netherlands
+    kid: 聯省軍沿默茲河取得多個據點，也攻下馬斯垂克。此後守住城市到戰爭結束。
+    sources:
+      - 《馬斯垂克投降條款》（1632 年 8 月 22 日）
+    status: draft
+  - id: eu.1632-lutzen
+    type: battle
+    title: 呂岑戰役
+    start: "1632-11-06"
+    place: eu.lutzen
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.austria
+    kid: 瑞典軍守住戰場，國王古斯塔夫二世卻在戰鬥中身亡。瑞典仍留在戰爭之中。
+    detail: 瑞典舊曆 11 月 6 日，公曆 11 月 16 日。
+    sources:
+      - 瑞典國家檔案館呂岑戰役軍情書；彼得・威爾遜《歐洲的悲劇》呂岑段
+    status: draft
+  - id: eu.1634-nordlingen
+    type: battle
+    title: 訥德林根戰役
+    start: "1634-09-06"
+    place: eu.nordlingen
+    importance: 2
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.spain
+        team: 1
+      - polity: eu.sweden
+        team: 2
+    winner: eu.austria
+    kid: 哈布斯堡聯軍擊敗瑞典及盟軍。瑞典失去南德許多據點，法國加深介入。
+    sources:
+      - 斐迪南致斐迪南二世的訥德林根戰報；彼得・威爾遜《歐洲的悲劇》訥德林根段
+    status: draft
+  - id: eu.1635-france-war
+    type: politics
+    title: 法國向西班牙宣戰
+    start: "1635-05-19"
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+    kid: 法國政府擔心哈布斯堡從多方施壓，出兵與西班牙正面交戰，也和瑞典繼續合作。
+    sources:
+      - 法國《向西班牙宣戰書》（1635 年 5 月 19 日），法國國家圖書館
+    status: draft
+  - id: eu.1635-prague-peace
+    type: alliance
+    title: 布拉格和約
+    start: "1635-05-30"
+    place: eu.prague
+    importance: 2
+    sides:
+      - polity: eu.austria
+      - polity: eu.saxony
+    kid: 皇帝和薩克森先講和，其他許多帝國邦國跟進。瑞典和法國仍在軍事對抗。
+    sources:
+      - 《布拉格和約》（1635 年 5 月 30 日），普拉格和約附約與盧薩蒂亞條件
+    status: draft
+  - id: eu.1636-wittstock
+    type: battle
+    title: 維特施托克戰役
+    start: "1636-10-04"
+    place: eu.wittstock
+    importance: 2
+    sides:
+      - polity: eu.sweden
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.saxony
+        team: 2
+    winner: eu.sweden
+    kid: 瑞典軍擊敗了皇帝和薩克森的聯軍，再度打開向德意志北部與中部活動的空間。
+    sources:
+      - 約翰・巴內爾《維特施托克戰報》，瑞典國家檔案館；彼得・威爾遜《歐洲的悲劇》
+    status: draft
+  - id: eu.1637-breda-recaptured
+    type: siege
+    title: 聯省收復布雷達
+    start: "1637-10-06"
+    place: eu.breda
+    importance: 2
+    sides:
+      - polity: eu.netherlands
+      - polity: eu.spain
+    winner: eu.netherlands
+    kid: 聯省的軍隊再次圍城，西班牙守兵交出布雷達。
+    detail: 具體投降為 10 月 6 日。卡片以投降日呈現。
+    sources:
+      - 《布雷達投降條款》（1637 年 10 月 6 日）
+    status: draft
+  - id: eu.1638-breisach
+    type: siege
+    title: 布賴薩赫要塞投降
+    start: "1638-12-17"
+    place: eu.breisach
+    importance: 2
+    sides:
+      - name: 伯恩哈德部隊
+      - polity: eu.austria
+    kid: 受法國資助的伯恩哈德取得萊茵河要塞。伯恩哈德去世後，法國接收他的部隊和據點。
+    sources:
+      - 伯恩哈德軍 1638 年布賴薩赫投降條款；彼得・威爾遜《歐洲的悲劇》萊茵河戰事段
+    status: draft
+  - id: eu.1638-baghdad-reconquest
+    type: siege
+    title: 鄂圖曼收復巴格達
+    start: "1638-12-25"
+    place: eu.baghdad
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.safavid
+    winner: eu.ottoman
+    kid: 穆拉德四世的軍隊重新取得巴格達。雙方次年議和，兩河流域大部分留在鄂圖曼手中。
+    sources:
+      - 凱提卜・切萊比《史聞集》1638 年巴格達段
+    status: draft
+  - id: eu.1640-catalan-revolt
+    type: politics
+    title: 加泰隆尼亞爆發起事
+    start: "1640-06-07"
+    place: eu.barcelona
+    importance: 2
+    sides:
+      - name: 加泰隆尼亞起事者
+      - polity: eu.spain
+    kid: 居民不滿軍隊駐扎和戰爭負擔，巴塞隆納爆發衝突。加泰隆尼亞領袖之後向法國求援。
+    sources:
+      - 加泰隆尼亞政府《日誌》第六冊，1640 年六月條 https://dogc.gencat.cat/.content/continguts/serveis/dietaris_generalitat_catalunya/documents/pdf/dietari_vol_06.pdf
+    status: draft
+  - id: eu.1640-portuguese-restoration
+    type: succession
+    title: 葡萄牙恢復本國王室
+    start: "1640-12-01"
+    place: eu.lisbon
+    importance: 2
+    sides:
+      - polity: eu.portugal
+      - polity: eu.spain
+    kid: 葡萄牙的貴族擁立若昂四世，結束與西班牙共君。兩國接著為獨立地位交戰多年。
+    sources:
+      - 葡萄牙《若昂四世推戴文書》（1640 年 12 月）；葡萄牙國家檔案館
+    status: draft
+  - id: eu.1641-montjuic
+    type: battle
+    title: 蒙特惠克戰役
+    start: "1641-01-26"
+    place: eu.barcelona
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+      - name: 加泰隆尼亞守軍
+        team: 1
+      - polity: eu.spain
+        team: 2
+    winner: eu.france
+    kid: 加泰隆尼亞與法國聯軍打退西班牙軍，守住巴塞隆納。此後法國王室取得當地盟友的支持。
+    sources:
+      - 加泰隆尼亞政府《日誌》第六冊，1641 年一月條 https://dogc.gencat.cat/.content/continguts/serveis/dietaris_generalitat_catalunya/documents/pdf/dietari_vol_06.pdf
+    status: draft
+  - id: eu.1641-irish-rebellion
+    type: politics
+    title: 愛爾蘭爆發起事
+    start: "1641-10-23"
+    place: eu.dublin
+    importance: 2
+    sides:
+      - name: 愛爾蘭起事者
+      - name: 英格蘭與蘇格蘭移民
+    kid: 起事者試圖奪回土地與政治權利，部分移民遭攻擊，王室與地方武裝的反擊也傷害平民。
+    detail: 日期採當地儒略曆。證詞須考慮敘事者經歷與立場，勿把後世誇大的死者數字當定論。
+    sources:
+      - 都柏林三一學院《1641 年證詞》 https://1641.tcd.ie/；米歇爾・奧・西奧克魯《上帝的劊子手》愛爾蘭起事段
+    status: draft
+  - id: eu.1642-english-civil-war
+    type: politics
+    title: 英格蘭國王舉旗開戰
+    start: "1642-08-22"
+    place: eu.nottingham
+    importance: 2
+    sides:
+      - polity: eu.english-royalists
+      - polity: eu.england
+    kid: 查理一世與國會在稅收、軍隊和教會上衝突。國王在諾丁漢舉旗，英格蘭進入內戰。
+    detail: 英格蘭舊曆 8 月 22 日，公曆 9 月 1 日。
+    sources:
+      - 查理一世在諾丁漢的舉旗公告與同時代戰報（1642 年 8 月 22 日）；英國國會內戰檔案
+    status: draft
+  - id: eu.1642-second-breitenfeld
+    type: battle
+    title: 第二次布賴滕費爾德戰役
+    start: "1642-10-23"
+    place: eu.breitenfeld
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.austria
+    winner: eu.sweden
+    kid: 托斯滕松的瑞典軍再次在萊比錫附近擊敗帝國軍，接著取得萊比錫。
+    detail: 公曆 11 月 2 日，瑞典舊曆 10 月 23 日。採戰場薩克森當地舊曆。
+    sources:
+      - 倫納特・托斯滕松的 1642 年戰報；彼得・威爾遜《歐洲的悲劇》第二次布賴滕費爾德段
+    status: draft
+  - id: eu.1642-kilkenny-confederacy
+    type: founding
+    title: 愛爾蘭邦聯在基爾肯尼開會
+    start: "1642-10-24"
+    place: eu.kilkenny
+    importance: 2
+    sides:
+      - polity: eu.ireland-confederate
+    kid: 多個愛爾蘭天主教地方勢力組成議會，試著協調軍隊、宗教權利與治理。
+    sources:
+      - 《愛爾蘭邦聯大會文書》，基爾肯尼第一次大會（1642 年 10 月）
+    status: draft
+  - id: eu.1644-marston-moor
+    type: battle
+    title: 馬斯頓荒原戰役
+    start: "1644-07-02"
+    place: eu.marston-moor
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.scotland
+        team: 1
+      - polity: eu.english-royalists
+        team: 2
+    winner: eu.england
+    kid: 國會派和蘇格蘭軍在約克附近打敗王黨，國王此後難以控制英格蘭北部。
+    detail: 英格蘭儒略曆 7 月 2 日，公曆 7 月 12 日。
+    sources:
+      - 里奧納德・沃森《馬斯頓荒原戰報》（1644 年）；英格蘭歷史遺產委員會戰場登錄
+    status: draft
+  - id: eu.1644-freiburg
+    type: battle
+    title: 弗賴堡保衛與反攻
+    start: "1644-08-03"
+    place: eu.freiburg
+    importance: 2
+    sides:
+      - polity: eu.bavaria
+        team: 1
+      - polity: eu.france
+        team: 2
+    kid: 巴伐利亞守住所占的弗賴堡，法軍接著把進攻轉往萊茵河下游。
+    sources:
+      - 法國昂吉安公爵 1644 年戰報；彼得・威爾遜《歐洲的悲劇》弗賴堡戰役段
+    status: draft
+  - id: eu.1645-naseby
+    type: battle
+    title: 納斯比戰役
+    start: "1645-06-14"
+    place: eu.naseby
+    importance: 2
+    sides:
+      - polity: eu.england
+      - polity: eu.english-royalists
+    winner: eu.england
+    kid: 國會的新模範軍擊潰王黨主力。王黨雖仍守住一些城，難再組成同樣規模的軍隊。
+    detail: 英格蘭舊曆 6 月 14 日，公曆 6 月 24 日。
+    sources:
+      - 托馬斯・費爾法克斯致英格蘭國會納斯比戰報（1645 年 6 月 14 日）
+    status: draft
+  - id: eu.1645-bromsebro
+    type: alliance
+    title: 布勒姆瑟布魯和約
+    start: "1645-08-13"
+    place: eu.bromsebro
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.denmark
+    kid: 丹麥－挪威把哥特蘭、耶姆特蘭等地交給瑞典。瑞典船商也得到通行海峽的優惠。
+    detail: 公曆 8 月 23 日。
+    sources:
+      - 《布勒姆瑟布魯和約》（1645 年 8 月 13 日，當地儒略曆）
+    status: draft
+  - id: eu.1645-chania
+    type: siege
+    title: 干尼亞落入鄂圖曼手中
+    start: "1645-08-22"
+    place: eu.chania
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.venice
+    winner: eu.ottoman
+    kid: 鄂圖曼軍取得克里特西部的干尼亞，威尼斯還守住坎迪亞。島上戰事繼續多年。
+    sources:
+      - 安德烈亞・瓦利耶《坎迪亞戰爭史》1645 年干尼亞段
+    status: draft
+  - id: eu.1646-oxford
+    type: surrender
+    title: 牛津王黨據點投降
+    start: "1646-06-24"
+    place: eu.oxford
+    importance: 2
+    sides:
+      - polity: eu.england
+      - polity: eu.english-royalists
+    kid: 牛津向國會軍投降。查理先前已離城，英格蘭第一次內戰接近尾聲。
+    detail: 英格蘭舊曆 6 月 24 日進駐，公曆 7 月 4 日。條款在較早日期議定。
+    sources:
+      - 《牛津投降條款》（1646 年 6 月），費爾法克斯軍文書
+    status: draft
+  - id: eu.1648-khmelnytsky
+    type: politics
+    title: 赫梅利尼茨基起事擴大
+    start: 1648-05
+    place: eu.zhovti-vody
+    importance: 2
+    sides:
+      - polity: eu.cossacks
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+      - polity: eu.crimea
+        team: 1
+    kid: 哥薩克聯合克里米亞汗軍擊敗聯邦軍隊，建立自己的政府。部分猶太社群和平民在戰亂中遭到殺害。
+    detail: 五月包括若夫季沃迪及科爾孫兩次戰事。各段死亡人數各有說法，起事軍、其他部隊與群眾的行為須區辨。
+    sources:
+      - 納坦・漢諾威《深淵之泥》（1653 年）；《目擊者編年史》1648 年條；《烏克蘭百科》〈哥薩克－波蘭戰爭〉 https://www.encyclopediaofukraine.com/pages%5CC%5CO%5CCossack6PolishWar.htm
+    status: draft
+  - id: eu.1648-dutch-munster
+    type: alliance
+    title: 西班牙承認荷蘭獨立
+    start: "1648-05-15"
+    place: eu.munster
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - polity: eu.netherlands
+    kid: 西班牙和荷蘭在明斯特交換確認文書，結束長年交戰，西班牙承認聯省獨立。
+    detail: 條約於 1 月 30 日簽署，5 月 15 日經交換批准。此為不同於帝國十月和約的文件。
+    sources:
+      - 西班牙與聯省《明斯特和約》原件，荷蘭國家檔案館；威斯特法倫歷史研究站 https://www.lwl.org/westfaelischer-friede-download/wfe-t/wfe-txt1-38.htm
+    status: draft
+  - id: eu.1648-zusmarshausen
+    type: battle
+    title: 楚斯馬斯豪森戰役
+    start: "1648-05-17"
+    place: eu.zusmarshausen
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.sweden
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.bavaria
+        team: 2
+    kid: 法軍和瑞典軍逼退帝國與巴伐利亞軍，把戰線再次推進巴伐利亞。
+    sources:
+      - 蒂雷納書信及瑞典卡爾・古斯塔夫・弗蘭格爾戰報；彼得・威爾遜《歐洲的悲劇》末期戰事
+    status: draft
+  - id: eu.1648-prague-siege
+    type: siege
+    title: 瑞典軍攻入布拉格左岸
+    start: "1648-07-26"
+    end: "1648-10-24"
+    place: eu.prague
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.austria
+    kid: 瑞典軍攻入布拉格一部分並拿走許多藏品。橋對面的守軍撐到和約消息傳來。
+    detail: 只攻入城堡與小城區，整格仍取哈布斯堡色。
+    sources:
+      - 捷克國家圖書館 1648 年布拉格圍城記錄；瑞典王室 1648 年戰利品清冊
+    status: draft
+  - id: eu.1648-preston
+    type: battle
+    title: 普雷斯頓戰役
+    start: "1648-08-17"
+    place: eu.preston
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.english-royalists
+        team: 2
+      - name: 蘇格蘭參戰軍
+        team: 2
+    winner: eu.england
+    kid: 國會軍打敗支持查理一世的聯軍，第二次英格蘭內戰的主要戰事很快結束。
+    detail: 英格蘭舊曆 8 月 17 日開始，公曆 8 月 27 日。蘇格蘭內部對參戰有分歧。
+    sources:
+      - 奧利佛・克倫威爾致下議院議長普雷斯頓戰報（1648 年 8 月 20 日）
+    status: draft
+  - id: eu.1648-westphalia
+    type: alliance
+    title: 西發里亞和約
+    start: "1648-10-24"
+    place: eu.munster
+    importance: 1
+    sides:
+      - polity: eu.austria
+      - polity: eu.hre
+      - polity: eu.france
+      - polity: eu.sweden
+    kid: 皇帝、諸邦、法國和瑞典議和。帝國也承認改革宗的法律地位，三十年戰爭結束。
+    detail: 公曆 10 月 24 日，瑞典儒略曆 10 月 14 日。條文確認瑞士免於帝國法院管轄。法國與西班牙繼續交戰。
+    sources:
+      - 《明斯特和約》與《奧斯納布呂克和約》（1648 年 10 月 24 日） https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/peace-treaties-of-westphalia-october-14-24-1648
+    status: draft

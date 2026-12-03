@@ -93,6 +93,8 @@ type EraMeta = {
   topics?: string[];
   /** 沒有勢力統治的格子怎麼稱呼，例如臺灣的「原住民族的土地」（預設「沒有人管理」） */
   unowned?: string;
+  /** 沒有土地的勢力不插旗、不列在圖例 */
+  land_only?: boolean;
   /** 勢力一覽數格子用的單位，例如臺灣用「區」（預設「郡」） */
   unit_noun?: string;
   /** 屬於哪個地區（預設 cn）；沒被引用的地點只自動載入同地區命名空間的（cn.…、tw.…） */
@@ -408,7 +410,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, unowned: meta.unowned, unitNoun: meta.unit_noun, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, unowned: meta.unowned, unitNoun: meta.unit_noun, landOnly: meta.land_only, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,

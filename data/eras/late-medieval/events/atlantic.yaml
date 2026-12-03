@@ -1,0 +1,1451 @@
+events:
+  - id: eu.1002-st-brice
+    type: politics
+    title: 聖布萊斯日的殺戮
+    start: "1002-11-13"
+    place: eu.oxford
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 埃塞爾雷德二世
+      - name: 在英格蘭的丹麥人
+        team: 2
+    kid: 英王下令對境內丹麥人動手，許多人遇害。這道命令在各地實行到什麼程度，史料說得並不清楚。
+    detail: 牛津特許狀提供地方證據。
+    sources:
+      - 《盎格魯－撒克遜編年史》1002 年條
+      - 埃塞爾雷德二世 1004 年特許狀 Sawyer 909
+    status: draft
+  - id: eu.1013-swein
+    type: succession
+    title: 斯韋恩控制英格蘭
+    start: 1013-12
+    place: eu.gainsborough
+    importance: 2
+    sides:
+      - polity: eu.denmark
+        team: 1
+        leaders:
+          - 斯韋恩一世
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 埃塞爾雷德二世
+    kid: 丹麥王斯韋恩進軍，英王逃往諾曼第。斯韋恩很快去世，英格蘭人再請原來的國王回國。
+    detail: 統治未滿一年，格色不改。
+    sources:
+      - 《盎格魯－撒克遜編年史》1013–1014 年條
+    status: draft
+  - id: eu.1014-clontarf
+    type: battle
+    title: 克朗塔夫戰役
+    start: "1014-04-23"
+    place: eu.clontarf
+    importance: 2
+    sides:
+      - polity: eu.munster
+        team: 1
+        leaders:
+          - 布萊恩·博魯
+      - polity: eu.dublin
+        team: 2
+        leaders:
+          - 錫特里克
+      - polity: eu.leinster
+        team: 2
+        leaders:
+          - 馬爾莫達
+    winner: eu.munster
+    kid: 愛爾蘭的布萊恩和都柏林、倫斯特的聯軍交戰。布萊恩一方守住優勢，他本人卻在這一天遇害。
+    detail: 都柏林王位仍由錫特里克保有。
+    sources:
+      - 《阿爾斯特編年史》1014 年條
+    status: draft
+  - id: eu.1016-assandun
+    type: battle
+    title: 阿桑頓戰役
+    start: "1016-10-18"
+    place: eu.assandun
+    importance: 2
+    sides:
+      - polity: eu.denmark
+        team: 1
+        leaders:
+          - 克努特
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 埃德蒙二世
+    winner: eu.denmark
+    kid: 克努特打敗埃德蒙後，兩人先同意分治。埃德蒙去世，克努特接掌全王國，英格蘭仍有自己的法律。
+    detail: 阿桑頓候選地有阿欣頓與阿什登。
+    sources:
+      - 《盎格魯－撒克遜編年史》1016 年條
+    status: draft
+  - id: eu.1034-strathclyde
+    type: politics
+    title: 斯特拉斯克萊德併入蘇格蘭
+    start: ~1034-07
+    place: eu.glasgow
+    importance: 3
+    sides:
+      - polity: eu.scotland
+      - polity: eu.strathclyde
+    kid: 原來有自己國王的克萊德河谷，逐漸由蘇格蘭王統治。更往南的坎伯蘭，後來才由英格蘭掌握。
+    detail: 併入經過和日期有爭論，約取十一世紀前半；坎伯蘭保留北方歸屬至 1092。
+    sources:
+      - Tim Clarkson《斯特拉斯克萊德與維京時代的盎格魯－撒克遜人》末章
+    status: draft
+  - id: eu.1035-navarre-succession
+    type: succession
+    title: 桑喬三世諸子分領
+    start: "1035-10-18"
+    place: eu.pamplona
+    importance: 2
+    sides:
+      - polity: eu.navarre
+        leaders:
+          - 桑喬三世
+      - polity: eu.aragon
+        leaders:
+          - 拉米羅一世
+      - polity: eu.castile
+        leaders:
+          - 斐迪南一世
+    kid: 納瓦拉國王去世後，他的兒子各管自己的領地。亞拉岡從比利牛斯山間的小領地長成王國。
+    sources:
+      - José María Lacarra《納瓦拉王國政治史》桑喬大王繼承段
+      - 《聖胡安德拉佩尼亞編年史》早期亞拉岡諸王
+    status: draft
+  - id: eu.1052-gascony
+    type: succession
+    title: 加斯科涅轉入阿基坦王家
+    start: ~1052-07
+    place: eu.bordeaux
+    importance: 3
+    sides:
+      - polity: eu.aquitaine
+      - polity: eu.gascony
+    kid: 親族之間為加斯科涅的繼承權爭執。最後這塊靠近海岸的領地由阿基坦公爵家掌握。
+    detail: 繼承與實際鞏固分期，取十一世紀中葉。
+    sources:
+      - Jean-Bernard Marquette〈加斯科涅公國與阿基坦公爵〉
+    status: draft
+  - id: eu.1066-stamford-bridge
+    type: battle
+    title: 史坦福橋戰役
+    start: "1066-09-25"
+    place: eu.stamford-bridge
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 哈羅德二世
+      - polity: eu.norway
+        team: 2
+        leaders:
+          - 哈拉爾三世
+    winner: eu.england
+    kid: 挪威國王遠征英格蘭，英王哈羅德趕到約克附近迎戰。挪威軍失敗後，哈羅德又得轉身南下。
+    sources:
+      - 《盎格魯－撒克遜編年史》1066 年條
+    status: draft
+  - id: eu.1066-hastings
+    type: battle
+    title: 諾曼人征服英格蘭
+    start: "1066-10-14"
+    end: "1066-12-25"
+    place: eu.hastings
+    importance: 1
+    sides:
+      - polity: eu.normandy
+        team: 1
+        leaders:
+          - 征服者威廉
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 哈羅德二世
+    winner: eu.normandy
+    kid: 諾曼第公爵威廉渡海，在黑斯廷斯打敗英王哈羅德。他在同年聖誕節加冕，北方到幾年後才漸漸服從。
+    detail: 威廉兼有英王與諾曼第公爵兩個身分。英格蘭沿用原 ID，以統治者更替表現。
+    sources:
+      - 《盎格魯－撒克遜編年史》1066 年條
+      - 貝葉掛毯黑斯廷斯與哈羅德段
+    status: draft
+    routes:
+      - polity: eu.normandy
+        kind: naval
+        path:
+          - eu.dive-sur-mer
+          - eu.saint-valery-sur-somme
+          - - 0.91
+            - 50.47
+          - eu.pevensey
+        start: "1066-09-12"
+        end: "1066-09-28"
+        label: 渡過海峽
+      - polity: eu.normandy
+        kind: march
+        path:
+          - eu.pevensey
+          - eu.hastings
+        start: "1066-09-29"
+        end: "1066-10-14"
+        label: 由港口進軍
+  - id: eu.1069-york
+    type: politics
+    title: 北英格蘭反抗諾曼統治
+    start: 1069-09
+    place: eu.york
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 威廉
+      - name: 約克反抗者
+        team: 2
+      - polity: eu.denmark
+        team: 2
+    kid: 北英格蘭有人反抗威廉，丹麥船隊也來援助。威廉派兵重奪約克，並破壞附近村莊，居民因此挨餓、流離失所。
+    detail: 丹麥介入未形成持久地盤。
+    sources:
+      - 奧德里克·維塔利斯《教會史》北方蹂躪段
+      - 《盎格魯－撒克遜編年史》1069 年條
+    status: draft
+  - id: eu.1072-alfonso-union
+    type: succession
+    title: 阿方索六世再統合兩國
+    start: "1072-10-07"
+    place: eu.leon
+    importance: 2
+    sides:
+      - polity: eu.leon
+        leaders:
+          - 阿方索六世
+      - polity: eu.castile
+        leaders:
+          - 桑喬二世
+    kid: 萊昂和卡斯提亞的兄弟打了幾年。桑喬死後，阿方索同時掌管兩個王國。
+    detail: 日期採桑喬死日作政權交接基準，阿方索受承認的過程延至其後。
+    sources:
+      - 《納赫拉編年史》桑喬二世與阿方索六世段
+    status: draft
+  - id: eu.1085-toledo
+    type: surrender
+    title: 托雷多交給阿方索六世
+    start: "1085-05-25"
+    place: eu.toledo
+    importance: 2
+    sides:
+      - polity: eu.castile
+        leaders:
+          - 阿方索六世
+      - polity: eu.taifa-toledo
+        leaders:
+          - 卡迪爾
+    kid: 托雷多的統治者交出城市。基督徒、穆斯林和猶太人在城裡繼續生活，統治權的更換也改變了居民的處境。
+    sources:
+      - 《托雷多第一編年紀》1085 年條
+      - 伊本·巴薩姆《寶庫》托雷多易手段
+    status: draft
+  - id: eu.1086-domesday
+    type: politics
+    title: 《末日審判書》調查
+    start: "1086-08-01"
+    place: eu.winchester
+    importance: 2
+    sides:
+      - polity: eu.england
+        leaders:
+          - 征服者威廉
+    kid: 國王派人記下誰擁有土地、地上有多少農民和牲畜。今天的研究者可以用這份清單了解當時的英格蘭。
+    detail: 1086 年夏調查與索爾茲伯里集會接近，資料成冊時間另有討論。
+    sources:
+      - 英國國家檔案館藏《末日審判書》1086 年調查
+      - 《盎格魯－撒克遜編年史》1085–1086 年條
+    status: draft
+  - id: eu.1086-sagrajas
+    type: battle
+    title: 薩格拉哈斯戰役
+    start: "1086-10-23"
+    place: eu.sagrajas
+    importance: 2
+    sides:
+      - polity: eu.almoravid
+        team: 1
+        leaders:
+          - 優素福·伊本·塔什芬
+      - polity: eu.taifa-seville
+        team: 1
+        leaders:
+          - 穆塔米德
+      - polity: eu.castile
+        team: 2
+        leaders:
+          - 阿方索六世
+    winner: eu.almoravid
+    kid: 安達盧斯的地方王公請北非援軍渡海，在巴達霍斯附近打敗卡斯提亞軍。托雷多仍由阿方索掌握。
+    detail: 本年軍事勝利與 1090 年起吞併泰法分開。
+    sources:
+      - 伊本·阿比·扎爾《芬芳的花園》薩格拉哈斯段
+    status: draft
+  - id: eu.1090-almoravids-iberia
+    type: politics
+    title: 穆拉比特王朝接掌格拉納達
+    start: ~1090-09
+    place: eu.granada
+    importance: 2
+    sides:
+      - polity: eu.almoravid
+        leaders:
+          - 優素福·伊本·塔什芬
+      - polity: eu.taifa-granada
+    kid: 從北非渡海的軍隊先來援助，後來把格拉納達等小王國納入自己的政府。
+    detail: 格拉納達約在 1090 年秋投降，馬拉加亦於該次遠征易手。
+    sources:
+      - 格拉納達阿卜杜拉·伊本·布盧金《回憶錄》失國段
+    status: draft
+  - id: eu.1091-seville-almoravid
+    type: siege
+    title: 穆拉比特軍占領塞維亞
+    start: 1091-09
+    place: eu.seville
+    importance: 2
+    sides:
+      - polity: eu.almoravid
+        team: 1
+      - polity: eu.taifa-seville
+        team: 2
+        leaders:
+          - 穆塔米德
+    winner: eu.almoravid
+    kid: 穆拉比特軍攻下塞維亞，把原來的統治者送往北非。伊比利南部越來越多城市改由同一王朝統治。
+    sources:
+      - 伊本·巴薩姆《寶庫》穆塔米德段
+    status: draft
+  - id: eu.1094-valencia-cid
+    type: siege
+    title: 熙德占領瓦倫西亞
+    start: "1094-06-15"
+    place: eu.valencia
+    importance: 2
+    sides:
+      - name: 熙德軍
+        team: 1
+        leaders:
+          - 羅德里哥·迪亞斯
+      - polity: eu.taifa-valencia
+        team: 2
+    winner: 熙德軍
+    kid: 人稱熙德的羅德里哥帶兵圍城，取得瓦倫西亞。他去世後，妻子希梅娜又守了近三年。
+    detail: 攻城過程與詩歌《熙德之歌》的文學敘事分列。
+    sources:
+      - 《羅德里哥事蹟》瓦倫西亞圍城段
+      - 伊本·巴薩姆《寶庫》瓦倫西亞段
+    status: draft
+  - id: eu.1106-tinchebray
+    type: battle
+    title: 坦什布賴戰役
+    start: "1106-09-28"
+    place: eu.tinchebray
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 亨利一世
+      - polity: eu.normandy
+        team: 2
+        leaders:
+          - 羅伯特
+    winner: eu.england
+    kid: 英王亨利擊敗哥哥羅伯特，接管諾曼第。隔著英吉利海峽的兩片領土，再次由一人掌管。
+    sources:
+      - 《盎格魯－撒克遜編年史》1106 年條
+      - 奧德里克·維塔利斯《教會史》坦什布賴段
+    status: draft
+  - id: eu.1118-zaragoza
+    type: siege
+    title: 亞拉岡占領薩拉戈薩
+    start: "1118-12-18"
+    place: eu.zaragoza
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 阿方索一世
+      - polity: eu.almoravid
+        team: 2
+    winner: eu.aragon
+    kid: 亞拉岡國王圍攻埃布羅河旁的薩拉戈薩。城市投降後，亞拉岡的勢力從山區伸到河谷。
+    sources:
+      - 《薩阿貢第一匿名編年史》阿方索一世段
+      - 伊本·伊扎里《明白的敘述》薩拉戈薩段
+    status: draft
+  - id: eu.1134-navarre-restored
+    type: succession
+    title: 納瓦拉另選國王
+    start: "1134-09-07"
+    place: eu.pamplona
+    importance: 2
+    sides:
+      - polity: eu.navarre
+        leaders:
+          - 加西亞·拉米雷斯
+      - polity: eu.aragon
+    kid: 亞拉岡國王沒有孩子，納瓦拉貴族另選加西亞為王。兩地從此再次有各自的王廷。
+    sources:
+      - 《聖胡安德拉佩尼亞編年史》阿方索一世身後段
+      - Lacarra《納瓦拉王國政治史》加西亞復國段
+    status: draft
+  - id: eu.1137-aragon-barcelona
+    type: alliance
+    title: 亞拉岡與巴塞隆納結成王朝聯合
+    start: "1137-08-11"
+    place: eu.barbastro
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        leaders:
+          - 拉米羅二世
+      - polity: eu.barcelona
+        leaders:
+          - 拉蒙·貝倫格爾四世
+    kid: 亞拉岡國王安排女兒與巴塞隆納伯爵成婚，委託伯爵治理。兩地從此由同一家族掌管，仍各有法律。
+    sources:
+      - 亞拉岡王冠檔案館《拉米羅二世授予拉蒙·貝倫格爾四世的巴爾瓦斯特羅文書》1137 年 8 月 11 日
+    status: draft
+  - id: eu.1138-standard
+    type: battle
+    title: 軍旗戰役
+    start: "1138-08-22"
+    place: eu.battle-of-the-standard
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.scotland
+        team: 2
+        leaders:
+          - 大衛一世
+    winner: eu.england
+    kid: 蘇格蘭國王南下支援瑪蒂達的王位主張，英格蘭北方的軍隊集結抵抗，在諾薩勒頓附近擋住進攻。
+    detail: 1139 年和約讓亨利獲諾森伯蘭，見下一筆。
+    sources:
+      - 艾爾雷德《軍旗戰役記》
+    status: draft
+  - id: eu.1141-lincoln
+    type: battle
+    title: 林肯戰役
+    start: "1141-02-02"
+    place: eu.lincoln
+    importance: 2
+    sides:
+      - polity: eu.anarchy-matilda
+        team: 1
+        leaders:
+          - 格洛斯特的羅伯特
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 史蒂芬
+    winner: eu.anarchy-matilda
+    kid: 史蒂芬和瑪蒂達都說自己才該當國王。瑪蒂達的軍隊俘虜了史蒂芬，但她沒能在倫敦加冕。
+    detail: 西部格取主要支持者控制區；牛津至 1142 年，西南多地持續支持瑪蒂達。
+    sources:
+      - 《史蒂芬王事蹟》林肯戰役段
+      - 馬姆斯伯里的威廉《當代史》1141 年段
+    status: draft
+  - id: eu.1147-lisbon
+    type: siege
+    title: 葡萄牙攻占里斯本
+    start: "1147-10-24"
+    place: eu.lisbon
+    importance: 2
+    sides:
+      - polity: eu.portugal
+        team: 1
+        leaders:
+          - 阿方索一世
+      - name: 北方十字軍
+        team: 1
+      - polity: eu.almoravid
+        team: 2
+    winner: eu.portugal
+    kid: 葡萄牙軍和途中停靠的十字軍聯手圍城。里斯本投降後，有居民遇害或被迫離開。
+    detail: 守城者是穆拉比特王朝瓦解後的地方穆斯林政權；地圖沿用過渡色至城降。
+    sources:
+      - 《攻占里斯本記》圍城與投降段
+    status: draft
+  - id: eu.1149-lleida
+    type: siege
+    title: 萊里達納入亞拉岡王權
+    start: "1149-10-24"
+    place: eu.lleida
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 拉蒙·貝倫格爾四世
+      - polity: eu.almoravid
+        team: 2
+    winner: eu.aragon
+    kid: 巴塞隆納伯爵的軍隊取得萊里達。這座河谷城市和鄰近地帶，逐步納入他掌管的領地。
+    sources:
+      - Thomas N. Bisson《中世紀亞拉岡王權》拉蒙·貝倫格爾四世征服段
+    status: draft
+  - id: eu.1152-eleanor
+    type: alliance
+    title: 阿基坦的艾蓮諾與亨利結婚
+    start: "1152-05-18"
+    place: eu.poitiers
+    importance: 2
+    sides:
+      - polity: eu.aquitaine
+        leaders:
+          - 艾蓮諾
+      - polity: eu.anjou
+        leaders:
+          - 亨利
+    kid: 艾蓮諾自己繼承阿基坦。與安茹的亨利結婚後，這片廣大的土地和亨利家原有的領地聯結起來。
+    detail: 艾蓮諾仍有本身權利；1154 年後僅把共同軍政的核心格合色。
+    sources:
+      - 羅貝爾·德·托里尼《編年史》1152 年條
+    status: draft
+  - id: eu.1154-henry-ii
+    type: succession
+    title: 亨利二世加冕，安茹領地連成一片
+    start: "1154-12-19"
+    place: eu.london
+    importance: 2
+    sides:
+      - polity: eu.england
+        leaders:
+          - 亨利二世
+      - polity: eu.anjou
+      - polity: eu.aquitaine
+    kid: 亨利接任英王，也保有在法蘭西的領地。海峽兩岸受同一王家統治，各處的法律和義務仍不相同。
+    detail: 畫出由英王共同治理的主要領地；阿基坦內陸自主諸侯另行處理。
+    sources:
+      - 《盎格魯－撒克遜編年史》1154 年條
+      - 羅貝爾·德·托里尼《編年史》1154 年條
+    status: draft
+  - id: eu.1170-dublin-taken
+    type: siege
+    title: 盎格魯－諾曼軍進入都柏林
+    start: "1170-09-21"
+    place: eu.dublin
+    importance: 2
+    sides:
+      - name: 倫斯特盟軍
+        team: 1
+        leaders:
+          - 斯特朗博
+      - polity: eu.dublin
+        team: 2
+        leaders:
+          - 阿斯卡爾
+    winner: 倫斯特盟軍
+    kid: 倫斯特國王為了奪回王位，邀來海峽對岸的武裝援軍。他們攻取都柏林，後來在愛爾蘭建立長久據點。
+    detail: 英王到 1171 年才親自渡海確立上位權，格色從占領起使用後繼領地 ID。
+    sources:
+      - 《德莫特與伯爵之歌》都柏林段
+      - 吉拉德斯《征服愛爾蘭》都柏林段
+    status: draft
+  - id: eu.1171-henry-ireland
+    type: politics
+    title: 亨利二世抵達愛爾蘭
+    start: "1171-10-17"
+    place: eu.waterford
+    importance: 2
+    sides:
+      - polity: eu.england
+        leaders:
+          - 亨利二世
+      - polity: eu.ireland-lordship
+      - polity: eu.munster
+    kid: 英王渡海接收諾曼領主的效忠。有些愛爾蘭統治者也與他商議條件，島上依然有許多地方王國。
+    sources:
+      - 吉拉德斯《征服愛爾蘭》亨利二世渡海段
+    status: draft
+  - id: eu.1177-cork
+    type: politics
+    title: 英王分封科克一帶
+    start: ~1177-05
+    place: eu.cork
+    importance: 3
+    sides:
+      - polity: eu.ireland-lordship
+      - polity: eu.munster
+    kid: 英王把科克一帶封給追隨者。城港逐漸由英王體系管理，附近仍有本地領主。
+    detail: 實控按科克城，非分封書所列整片德斯蒙德。約略日期僅作時間軸定位。
+    sources:
+      - 吉拉德斯《征服愛爾蘭》沃特福德會議及分封段
+    status: draft
+  - id: eu.1195-alarcos
+    type: battle
+    title: 阿拉爾科斯戰役
+    start: "1195-07-19"
+    place: eu.alarcos
+    importance: 2
+    sides:
+      - polity: eu.almohad
+        team: 1
+        leaders:
+          - 雅庫布·曼蘇爾
+      - polity: eu.castile
+        team: 2
+        leaders:
+          - 阿方索八世
+    winner: eu.almohad
+    kid: 穆瓦希德軍在阿拉爾科斯打敗卡斯提亞國王，讓南方的城市暫時保住。卡斯提亞花了多年才再度向南攻。
+    sources:
+      - 伊本·伊扎里《明白的敘述》阿拉爾科斯段
+      - 羅德里哥·希梅內斯《西班牙事蹟》阿拉爾科斯段
+    status: draft
+  - id: eu.1204-rouen
+    type: siege
+    title: 腓力二世取得諾曼第
+    start: "1204-06-24"
+    place: eu.rouen
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+        leaders:
+          - 腓力二世
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 約翰
+    winner: eu.france
+    kid: 盧昂在防守多月後向法王投降。英王失去諾曼第大半、安茹和曼恩等地，仍握有西南方領地。
+    sources:
+      - 里戈爾《腓力·奧古斯都事蹟》諾曼第征服段
+      - 威廉·布列塔尼《事蹟》盧昂段
+    status: draft
+  - id: eu.1212-las-navas-de-tolosa
+    type: battle
+    title: 拉斯納瓦斯‧德托洛薩戰役
+    start: "1212-07-16"
+    place: eu.las-navas-de-tolosa
+    importance: 1
+    sides:
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 阿方索八世
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 佩德羅二世
+      - polity: eu.navarre
+        team: 1
+        leaders:
+          - 桑喬七世
+      - polity: eu.almohad
+        team: 2
+        leaders:
+          - 納西爾
+    winner: eu.castile
+    kid: 伊比利北方三位國王合作，越過山區打敗穆瓦希德軍。南方大城並未立即易手，往後幾十年才陸續被攻取。
+    detail: 利納雷斯格以 1212 年後的巴埃薩戰區近似，巴埃薩持久併入一般記 1227 年，格色稍後處理。
+    sources:
+      - 阿方索八世致教宗諾森三世書信（里茲大學當代文本選）
+      - 納西爾關於伊卡卜戰役的書信
+    status: draft
+  - id: eu.1213-muret
+    type: battle
+    title: 米雷戰役
+    start: "1213-09-12"
+    place: eu.muret
+    importance: 2
+    sides:
+      - name: 北法十字軍
+        team: 1
+        leaders:
+          - 西蒙·德·蒙福爾
+      - polity: eu.aragon
+        team: 2
+        leaders:
+          - 佩德羅二世
+      - polity: eu.toulouse
+        team: 2
+        leaders:
+          - 雷蒙六世
+    winner: 北法十字軍
+    kid: 亞拉岡國王跨山援助土魯斯的盟友，卻在米雷戰死。南法各地此後還打了多年。
+    sources:
+      - 彼得·德沃德塞爾奈《阿爾比史》米雷戰役段
+    status: draft
+  - id: eu.1214-bouvines
+    type: battle
+    title: 布汶戰役
+    start: "1214-07-27"
+    place: eu.bouvines
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+        leaders:
+          - 腓力二世
+      - polity: eu.hre
+        team: 2
+        leaders:
+          - 奧托四世
+      - polity: eu.flanders
+        team: 2
+        leaders:
+          - 斐迪南
+    winner: eu.france
+    kid: 法王擊敗由皇帝與佛蘭德伯爵等人組成的聯軍。英王想奪回失地的計畫也跟著落空。
+    sources:
+      - 威廉·布列塔尼《腓力·奧古斯都事蹟》布汶段
+    status: draft
+  - id: eu.1215-magna-carta
+    type: politics
+    title: 《大憲章》
+    start: "1215-06-15"
+    place: eu.runnymede
+    importance: 1
+    sides:
+      - polity: eu.england
+        leaders:
+          - 約翰
+      - name: 英格蘭諸男爵
+    kid: 男爵逼約翰接受《大憲章》，要求國王也得依法行事。這張文書很快失效，後來幾次重頒才有長久影響。
+    sources:
+      - 《大憲章》1215 年版，英國圖書館 Cotton MS Augustus II 106
+      - 美國國家檔案館《大憲章》1297 年藏本說明
+    status: draft
+  - id: eu.1224-la-rochelle
+    type: siege
+    title: 拉羅歇爾改由法王掌握
+    start: "1224-08-03"
+    place: eu.la-rochelle
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+        leaders:
+          - 路易八世
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 亨利三世
+    winner: eu.france
+    kid: 法王的軍隊圍住拉羅歇爾。港口投降後，英王仍管波爾多，在法蘭西的領土又少了一塊。
+    sources:
+      - 尼古拉·德·布雷《路易八世事蹟》拉羅歇爾段
+    status: draft
+  - id: eu.1229-meaux-paris
+    type: politics
+    title: 土魯斯接受巴黎和約
+    start: "1229-04-12"
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.france
+        leaders:
+          - 路易九世
+      - polity: eu.toulouse
+        leaders:
+          - 雷蒙七世
+    kid: 南法多年的戰爭後，土魯斯伯爵交出部分土地，並讓女兒與王家成員成婚。土魯斯還保有一段時間自己的統治者。
+    sources:
+      - 《巴黎和約》1229 年 4 月 12 日
+    status: draft
+  - id: eu.1229-mallorca
+    type: siege
+    title: 亞拉岡攻下馬略卡城
+    start: 1229-12
+    place: eu.palma
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 海梅一世
+      - polity: eu.taifa-mallorca
+        team: 2
+    winner: eu.aragon
+    kid: 亞拉岡國王率船渡海，攻下馬略卡島上的大城。當地穆斯林有些被奴役，有些遷離，新的移民逐漸來定居。
+    detail: 常見城陷日為 12 月 31 日，資料格式以月份表達；群島單格以馬略卡為主，梅諾卡至 1287 年。
+    sources:
+      - 海梅一世《事蹟之書》馬略卡戰役段
+    status: draft
+  - id: eu.1230-castile-leon-permanent
+    type: succession
+    title: 卡斯提亞與萊昂長期聯合
+    start: "1230-09-24"
+    place: eu.leon
+    importance: 2
+    sides:
+      - polity: eu.castile
+        leaders:
+          - 斐迪南三世
+    kid: 萊昂王去世後，斐迪南與兩位有繼承主張的姊妹談妥，由他統治兩國。聯合王權接著把軍隊帶往南方。
+    detail: 9 月以阿方索九世死日定位，繼承協議其後完成。萊昂在格圖上早由同一王室系統管理。
+    sources:
+      - 盧卡斯·德·圖伊《世界編年史》阿方索九世死後段
+      - 《卡里翁協議》1230 年文書
+    status: draft
+  - id: eu.1236-cordoba
+    type: siege
+    title: 卡斯提亞占領哥多華
+    start: "1236-06-29"
+    place: eu.cordoba
+    importance: 2
+    sides:
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 斐迪南三世
+      - name: 哥多華守軍
+        team: 2
+    winner: eu.castile
+    kid: 卡斯提亞士兵先進入外城，國王再帶大軍圍住城池。哥多華守軍最後交城。
+    sources:
+      - 《卡斯提亞諸王拉丁編年史》征服哥多華段
+    status: draft
+  - id: eu.1238-nasrid-granada
+    type: founding
+    title: 納斯里王朝在格拉納達立足
+    start: ~1238-05
+    place: eu.granada
+    importance: 2
+    sides:
+      - polity: eu.granada
+        leaders:
+          - 穆罕默德一世
+    kid: 穆罕默德進入格拉納達，以這座山城建立統治。他與周邊王國作戰，也用談判保住領土。
+    detail: 約略日期僅作時間軸定位。
+    sources:
+      - 伊本·哈提卜《格拉納達史》納斯里王朝創始段
+    status: draft
+  - id: eu.1238-valencia-aragon
+    type: siege
+    title: 海梅一世接收瓦倫西亞
+    start: "1238-09-28"
+    place: eu.valencia
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 海梅一世
+      - polity: eu.taifa-valencia
+        team: 2
+        leaders:
+          - 宰揚
+    winner: eu.aragon
+    kid: 瓦倫西亞守軍同意交城。海梅把它設為有自己法律的王國，與亞拉岡同屬一位君主。
+    sources:
+      - 海梅一世《事蹟之書》瓦倫西亞投降段
+    status: draft
+  - id: eu.1243-alcaraz
+    type: politics
+    title: 穆爾西亞接受卡斯提亞保護
+    start: 1243-04
+    place: eu.murcia
+    importance: 2
+    sides:
+      - polity: eu.castile
+        leaders:
+          - 阿方索
+      - polity: eu.taifa-murcia
+    kid: 穆爾西亞的統治者和卡斯提亞王子談成協議，靠卡斯提亞保護，仍保留本地政府。
+    detail: 卡塔赫納與洛爾卡等地沒有同時服從；大格暫留地方色，待 1266 年駐軍治理。
+    sources:
+      - 《阿爾卡拉斯協議》事見《西班牙大編年史》阿方索王子段
+    status: draft
+  - id: eu.1246-jaen
+    type: politics
+    title: 格拉納達與卡斯提亞議和
+    start: 1246-05
+    place: eu.granada
+    importance: 2
+    sides:
+      - polity: eu.castile
+        leaders:
+          - 斐迪南三世
+      - polity: eu.granada
+        leaders:
+          - 穆罕默德一世
+    kid: 格拉納達統治者交出哈恩，答應向卡斯提亞納貢。格拉納達仍由自己的王朝治理。
+    detail: 哈恩格無獨立格，利納雷斯一帶此時已逐步受卡斯提亞控制。
+    sources:
+      - 《西班牙大編年史》哈恩投降段
+      - 伊本·哈提卜《格拉納達史》穆罕默德一世段
+    status: draft
+  - id: eu.1248-seville
+    type: siege
+    title: 卡斯提亞攻占塞維亞
+    start: "1248-11-23"
+    place: eu.seville
+    importance: 2
+    sides:
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 斐迪南三世
+      - name: 塞維亞市政權
+        team: 2
+    winner: eu.castile
+    kid: 斐迪南從陸地包圍塞維亞，船隊切斷河上補給。城市交給卡斯提亞後，許多穆斯林居民遷離。
+    sources:
+      - 《西班牙大編年史》塞維亞圍城與投降段
+    status: draft
+  - id: eu.1262-iceland-norway
+    type: politics
+    title: 冰島各區先後接受挪威國王
+    start: ~1262-07
+    place: eu.reykjavik
+    importance: 2
+    sides:
+      - polity: eu.norway
+      - polity: eu.iceland-commonwealth
+    kid: 冰島地方領袖經歷多年爭鬥，陸續同意向挪威國王納稅。冰島仍保有自己的議會與法律。
+    detail: 冰島 1262–1264 年逐區移交；法羅與挪威北部、耶姆特蘭參照《挪威王傳》及接縫，在較早時段定位。約略日期僅作時間軸定位。
+    sources:
+      - 《斯圖爾隆加薩迦》冰島歸順段
+      - 《舊約》冰島與挪威王室文件
+    status: draft
+  - id: eu.1266-murcia-aragon
+    type: siege
+    title: 穆爾西亞起事結束
+    start: "1266-02-02"
+    place: eu.murcia
+    importance: 2
+    sides:
+      - polity: eu.aragon
+        team: 1
+        leaders:
+          - 海梅一世
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 阿方索十世
+      - name: 穆德哈爾起事者
+        team: 2
+    kid: 因為政府加強管束，穆爾西亞的穆斯林居民起事。亞拉岡國王率兵進城，後把城交給卡斯提亞。
+    detail: 此為鎮壓起事，卡片不蓋勝印。
+    sources:
+      - 海梅一世《事蹟之書》穆爾西亞段
+    status: draft
+  - id: eu.1271-toulouse-incorporated
+    type: succession
+    title: 土魯斯併入法王領地
+    start: "1271-08-25"
+    place: eu.toulouse
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.toulouse
+    kid: 土魯斯伯爵夫婦先後去世，沒有孩子接班。依先前和約，當地交由法王政府管理。
+    sources:
+      - 《巴黎和約》1229 年繼承條款
+      - 紀堯姆·德·南日《編年史》1271 年條
+    status: draft
+  - id: eu.1282-wales
+    type: battle
+    title: 威爾斯的盧埃林戰死
+    start: "1282-12-11"
+    place: eu.cilmeri
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 愛德華一世
+      - polity: eu.gwynedd
+        team: 2
+        leaders:
+          - 盧埃林
+    winner: eu.england
+    kid: 英王派軍攻打威爾斯，盧埃林在戰鬥中去世。他的弟弟仍抵抗了幾個月，英王之後以新法管理征服區。
+    detail: 格色採達菲德被俘與抵抗結束時點；南威爾斯尚有邊區領主管理。
+    sources:
+      - 《威爾斯諸王編年史》1282–1283 年條
+      - 《魯德蘭法令》1284 年
+    status: draft
+  - id: eu.1297-stirling-bridge
+    type: battle
+    title: 史特靈橋戰役
+    start: "1297-09-11"
+    place: eu.stirling-bridge
+    importance: 2
+    sides:
+      - polity: eu.scotland
+        team: 1
+        leaders:
+          - 威廉·華勒斯
+          - 安德魯·莫瑞
+      - polity: eu.england
+        team: 2
+    winner: eu.scotland
+    kid: 英軍渡過狹窄的橋時，華勒斯與莫瑞帶兵反擊。蘇格蘭人獲勝，擋住英王直接統治的企圖。
+    sources:
+      - 沃爾特·吉斯伯勒《編年史》1297 年戰役段
+    status: draft
+  - id: eu.1302-golden-spurs
+    type: battle
+    title: 金馬刺戰役
+    start: "1302-07-11"
+    place: eu.courtrai
+    importance: 2
+    sides:
+      - polity: eu.flanders
+        team: 1
+      - polity: eu.france
+        team: 2
+    winner: eu.flanders
+    kid: 佛蘭德的市民軍在科特賴克打敗法王軍。這場戰爭也關係到城市居民能否自己管自己的事。
+    sources:
+      - 《根特編年紀》1302 年科特賴克段
+    status: draft
+  - id: eu.1314-bannockburn
+    type: battle
+    title: 班諾克本戰役
+    start: "1314-06-24"
+    place: eu.bannockburn
+    importance: 2
+    sides:
+      - polity: eu.scotland
+        team: 1
+        leaders:
+          - 羅伯特一世
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 愛德華二世
+    winner: eu.scotland
+    kid: 羅伯特守住通往史特靈的道路，擊退英王大軍。蘇格蘭王室的獨立地位更穩固。
+    sources:
+      - 約翰·巴伯《布魯斯》班諾克本段
+    status: draft
+  - id: eu.1328-valois-succession
+    type: succession
+    title: 法王絕嗣與瓦盧瓦繼承
+    start: "1328-02-01"
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.france
+        leaders:
+          - 腓力六世
+      - polity: eu.england
+        leaders:
+          - 愛德華三世
+    kid: 法王去世，留下懷孕的王后。她生下女兒後，法國貴族擁立腓力，英王後來也提出自己的王位權利。
+    detail: 2 月是查理四世死日；腓力先攝政，5 月加冕。
+    sources:
+      - 《法蘭西大編年史》查理四世、腓力六世交接段
+    status: draft
+  - id: eu.1337-hundred-years-war
+    type: politics
+    title: 百年戰爭開始
+    start: "1337-05-24"
+    place: eu.paris
+    importance: 1
+    sides:
+      - polity: eu.france
+        team: 1
+        leaders:
+          - 腓力六世
+      - polity: eu.england
+        team: 2
+        leaders:
+          - 愛德華三世
+    kid: 法王宣布沒收英王在法國的阿基坦領地，兩國為領地和王位主張長期交戰。戰爭當中也有多年休戰。
+    detail: 沒收宣告不等同逐格取得。
+    sources:
+      - 腓力六世 1337 年沒收阿基坦文書
+      - 傅華薩《編年史》百年戰爭起因段
+    status: draft
+  - id: eu.1344-algeciras
+    type: siege
+    title: 卡斯提亞接收阿爾赫西拉斯
+    start: "1344-03-26"
+    place: eu.algeciras
+    importance: 2
+    sides:
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 阿方索十一世
+      - polity: eu.marinid
+        team: 2
+    winner: eu.castile
+    kid: 卡斯提亞在海陸兩面圍堵阿爾赫西拉斯。城中糧食日少，最後談成投降條件。
+    sources:
+      - 《阿方索十一世大編年史》阿爾赫西拉斯圍城段
+    status: draft
+  - id: eu.1346-crecy
+    type: battle
+    title: 克雷西戰役
+    start: "1346-08-26"
+    place: eu.crecy
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 愛德華三世
+      - polity: eu.france
+        team: 2
+        leaders:
+          - 腓力六世
+    winner: eu.england
+    kid: 英軍在北法停下來迎戰。法軍發動多次進攻都失敗，英王接著把軍隊帶往加萊。
+    sources:
+      - 傅華薩《編年史》克雷西戰役段
+    status: draft
+  - id: eu.1347-calais
+    type: siege
+    title: 加萊投降英格蘭
+    start: "1347-08-03"
+    place: eu.calais
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 愛德華三世
+      - polity: eu.france
+        team: 2
+    winner: eu.england
+    kid: 被圍近一年後，加萊交出城市。英格蘭得到往返海峽的重要港口，並遷入新的居民。
+    sources:
+      - 傅華薩《編年史》加萊圍城段
+    status: draft
+  - id: eu.1356-poitiers-battle
+    type: battle
+    title: 普瓦捷戰役
+    start: "1356-09-19"
+    place: eu.poitiers
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 黑太子愛德華
+      - polity: eu.france
+        team: 2
+        leaders:
+          - 約翰二世
+    winner: eu.england
+    kid: 黑太子在普瓦捷附近打敗法軍，抓到法國國王。法國要籌贖金，也得再談領土怎麼分。
+    sources:
+      - 傅華薩《編年史》普瓦捷戰役段
+    status: draft
+  - id: eu.1360-bretigny
+    type: politics
+    title: 布勒丁尼和約
+    start: "1360-05-08"
+    place: eu.bretigny
+    importance: 2
+    sides:
+      - polity: eu.england
+        leaders:
+          - 愛德華三世
+      - polity: eu.france
+        leaders:
+          - 約翰二世
+    kid: 英法談妥釋放法王和暫停打仗。英王獲得更大的西南領地，真正在各地交接仍花了時間。
+    detail: 以條約季節表示其後的移交；百年戰爭並未至此結束。
+    sources:
+      - 《布勒丁尼和約》1360 年 5 月及加萊批准文本
+    status: draft
+  - id: eu.1366-montiel-background
+    type: politics
+    title: 卡斯提亞爆發王位內戰
+    start: "1366-03-16"
+    place: eu.burgos
+    importance: 2
+    sides:
+      - polity: eu.castile
+        leaders:
+          - 佩德羅一世
+      - polity: eu.castile-trastamara
+        leaders:
+          - 恩里克
+    kid: 同父異母的兄弟爭奪卡斯提亞王位，分別得到英、法方面的援助。各城支持的人也不同。
+    sources:
+      - 佩德羅·洛佩斯·德·阿亞拉《佩德羅王編年史》1366 年段
+    status: draft
+  - id: eu.1367-najera
+    type: battle
+    title: 納赫拉戰役
+    start: "1367-04-03"
+    place: eu.najera
+    importance: 2
+    sides:
+      - polity: eu.castile
+        team: 1
+        leaders:
+          - 佩德羅一世
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 黑太子愛德華
+      - polity: eu.castile-trastamara
+        team: 2
+        leaders:
+          - 恩里克
+    winner: eu.castile
+    kid: 英軍幫佩德羅打勝一仗，恩里克逃走。佩德羅沒能一直留住盟軍，兩兄弟又再交戰。
+    sources:
+      - 阿亞拉《佩德羅王編年史》納赫拉段
+    status: draft
+  - id: eu.1369-montiel
+    type: succession
+    title: 卡斯提亞王位改由恩里克繼承
+    start: "1369-03-23"
+    place: eu.montiel
+    importance: 2
+    sides:
+      - polity: eu.castile-trastamara
+        leaders:
+          - 恩里克二世
+      - polity: eu.castile
+        leaders:
+          - 佩德羅一世
+    kid: 恩里克在蒙鐵爾打敗佩德羅。佩德羅遇害後，恩里克掌管全國，卡斯提亞換了王家。
+    sources:
+      - 阿亞拉《佩德羅王編年史》蒙鐵爾段
+    status: draft
+  - id: eu.1372-french-recovery
+    type: politics
+    title: 法方收回普瓦圖與拉羅歇爾
+    start: "1372-09-08"
+    place: eu.la-rochelle
+    importance: 2
+    sides:
+      - polity: eu.france
+        leaders:
+          - 查理五世
+      - polity: eu.england
+    kid: 法王的軍隊和盟友逐漸取得要塞與港口。拉羅歇爾與普瓦捷重新接受法方治理。
+    detail: 利摩日自有子爵政權，阿馬尼亞克伯國加入法方陣營仍保有地方政府。
+    sources:
+      - 傅華薩《編年史》1372 年拉羅歇爾及普瓦圖段
+    status: draft
+  - id: eu.1384-burgundy-flanders
+    type: succession
+    title: 勃艮第公爵承接佛蘭德領地
+    start: "1384-01-30"
+    place: eu.bruges
+    importance: 2
+    sides:
+      - polity: eu.burgundy-duchy
+        leaders:
+          - 勇敢的菲利普
+      - polity: eu.flanders
+    kid: 公爵和妻子繼承佛蘭德及其他領地。這些城市開始由同一家族統治，仍各有地方制度。
+    sources:
+      - 沃恩《勇敢的菲利普》1384 年繼承段
+      - 〈佛蘭德伯爵路易二世死亡與繼承文書〉
+    status: draft
+  - id: eu.1385-aljubarrota
+    type: battle
+    title: 阿爾茹巴羅塔戰役
+    start: "1385-08-14"
+    place: eu.aljubarrota
+    importance: 2
+    sides:
+      - polity: eu.portugal
+        team: 1
+        leaders:
+          - 若昂一世
+      - polity: eu.castile
+        team: 2
+        leaders:
+          - 胡安一世
+    winner: eu.portugal
+    kid: 卡斯提亞國王想取得葡萄牙王位，葡萄牙軍迎戰並取勝。兩國從此繼續有各自的王家。
+    sources:
+      - 費爾南·洛佩斯《若昂一世編年史》阿爾茹巴羅塔段
+    status: draft
+  - id: eu.1415-agincourt
+    type: battle
+    title: 阿金庫爾戰役
+    start: "1415-10-25"
+    place: eu.agincourt
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 亨利五世
+      - polity: eu.france
+        team: 2
+    winner: eu.england
+    kid: 亨利五世率軍穿越法國北部，回加萊途中遇到法軍。英軍獲勝，亨利接著發動新的征服。
+    sources:
+      - 《亨利五世事蹟》阿金庫爾段
+      - 蒙斯特雷《編年史》1415 年段
+    status: draft
+  - id: eu.1420-troyes
+    type: politics
+    title: 特魯瓦條約與法國兩個政府
+    start: "1420-05-21"
+    place: eu.troyes
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+        leaders:
+          - 亨利五世
+      - polity: eu.burgundy-duchy
+        team: 1
+        leaders:
+          - 好人菲利普
+      - polity: eu.france-dauphin
+        team: 2
+        leaders:
+          - 查理
+    kid: 條約要英王日後接法王王位，並排除法國王太子。王太子和支持他的城市另立軍政中心，戰爭繼續。
+    detail: 巴黎由英勃盟友接管；蘭斯、香檳各城控制不齊，格色取主要政府。
+    sources:
+      - 《特魯瓦條約》1420 年批准文本
+      - 《巴黎市民日記》1420 年條
+    status: draft
+  - id: eu.1429-orleans
+    type: battle
+    title: 聖女貞德解圍奧爾良
+    start: "1429-04-29"
+    end: "1429-05-08"
+    place: eu.orleans
+    importance: 1
+    sides:
+      - polity: eu.france-dauphin
+        team: 1
+        leaders:
+          - 聖女貞德
+          - 迪努瓦
+      - polity: eu.england
+        team: 2
+    winner: eu.france-dauphin
+    kid: 英軍圍住奧爾良，想切斷法王一方的補給。貞德帶援兵到來，守軍與援軍一起迫使英軍撤圍。
+    detail: 奧爾良始終在法方手中，4 月 29 日援軍入城，5 月 8 日撤圍。
+    sources:
+      - 《奧爾良圍城日記》1429 年 5 月條
+      - 迪努瓦於貞德平反審判之證詞
+    status: draft
+    routes:
+      - polity: eu.france-dauphin
+        kind: march
+        path:
+          - eu.blois
+          - - 1.66
+            - 47.85
+          - - 1.88
+            - 47.89
+          - eu.orleans
+        start: "1429-04-27"
+        end: "1429-04-29"
+        label: 沿羅亞爾河
+  - id: eu.1429-reims-coronation
+    type: succession
+    title: 查理七世在蘭斯加冕
+    start: "1429-07-17"
+    place: eu.reims
+    importance: 2
+    sides:
+      - polity: eu.france-dauphin
+        leaders:
+          - 查理七世
+    kid: 解圍之後，貞德陪查理前往蘭斯。查理在傳統加冕地戴上王冠，許多城鎮承認他當國王。
+    sources:
+      - 《少女編年史》蘭斯加冕段
+      - 《巴黎市民日記》1429 年條
+    status: draft
+  - id: eu.1435-arras
+    type: politics
+    title: 阿拉斯和約
+    start: "1435-09-21"
+    place: eu.arras
+    importance: 2
+    sides:
+      - polity: eu.france-dauphin
+        leaders:
+          - 查理七世
+      - polity: eu.burgundy-duchy
+        leaders:
+          - 好人菲利普
+    kid: 勃艮第公爵與查理議和，結束長年的對抗。英格蘭少了一個盟友，勃艮第則保住多處領地。
+    sources:
+      - 《阿拉斯和約》1435 年條款
+    status: draft
+  - id: eu.1436-paris-recovered
+    type: politics
+    title: 查理七世一方收回巴黎
+    start: "1436-04-13"
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.france
+        leaders:
+          - 查理七世
+      - polity: eu.france-dauphin
+      - polity: eu.england
+    kid: 查理的軍隊進城，巴黎從英方轉入他的政府。法國原本分裂的王家領地逐步回到同一政府。
+    sources:
+      - 《巴黎市民日記》1436 年 4 月條
+    status: draft
+  - id: eu.1450-cherbourg
+    type: siege
+    title: 法軍收回瑟堡
+    start: "1450-08-12"
+    place: eu.cherbourg
+    importance: 2
+    sides:
+      - polity: eu.france
+        team: 1
+        leaders:
+          - 查理七世
+      - polity: eu.england
+        team: 2
+    winner: eu.france
+    kid: 法軍逐一攻下諾曼第的據點。瑟堡最後開城，英格蘭在諾曼第的統治告終。
+    sources:
+      - 讓·沙蒂耶《查理七世編年史》收復諾曼第段
+    status: draft
+  - id: eu.1451-bayonne
+    type: surrender
+    title: 巴約訥接受法王統治
+    start: "1451-08-20"
+    place: eu.bayonne
+    importance: 2
+    sides:
+      - polity: eu.france
+        leaders:
+          - 查理七世
+      - polity: eu.england
+    kid: 波爾多在六月先向法軍投降，巴約訥也在夏末交城。隔年英軍重回波爾多，巴約訥仍由法王管。
+    sources:
+      - 讓·沙蒂耶《查理七世編年史》1451 年加斯科涅段
+    status: draft
+  - id: eu.1452-bordeaux-retaken
+    type: politics
+    title: 英軍重返波爾多
+    start: "1452-10-23"
+    place: eu.bordeaux
+    importance: 2
+    sides:
+      - polity: eu.england
+        leaders:
+          - 約翰·塔爾博特
+      - polity: eu.france
+    kid: 波爾多城內的英方支持者協助塔爾博特進城。英格蘭又控制這個港口，法王準備再次進攻。
+    sources:
+      - 讓·沙蒂耶《查理七世編年史》塔爾博特進城段
+    status: draft

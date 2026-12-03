@@ -1,0 +1,1628 @@
+# 共用勢力的 ID、基本名稱與顏色依接縫表。active 表示本期版圖或事件的使用範圍。
+polities:
+  - id: eu.abkhazia-principality
+    name: 阿布哈茲公國
+    flag: 阿布
+    color: "#966DD5"
+    kind: court
+    active:
+      from: ~1490-07
+    status: draft
+  - id: eu.algiers
+    name: 阿爾及爾攝政領
+    flag: 阿攝
+    color: "#6C3D64"
+    kind: court
+    active:
+      from: ~1518-07
+    status: draft
+  - id: eu.aq
+    name: 白羊王朝
+    flag: 白羊
+    color: "#31AA62"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1508-07
+    status: draft
+  - id: eu.aragon
+    name: 亞拉岡
+    flag: 亞拉
+    color: "#6DD596"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1516-03
+    identities:
+      - from: "1137-08-11"
+        name: 亞拉岡王權
+        flag: 亞拉
+    capitals:
+      - place: eu.zaragoza
+        from: 1453-06
+        to: 1516-03
+    leaders:
+      - name: 阿方索五世
+        from: 1453-06
+      - name: 胡安二世
+        from: "1458-06-27"
+      - name: 斐迪南二世
+        from: "1479-01-19"
+    status: draft
+  - id: eu.armagnac
+    name: 阿馬尼亞克伯國
+    flag: 阿馬
+    color: "#623D6C"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1473-07
+    status: draft
+  - id: eu.astrakhan
+    name: 阿斯特拉罕汗國
+    flag: 阿斯
+    color: "#AAAA31"
+    kind: court
+    active:
+      from: ~1502-06
+      to: ~1556-08
+    status: draft
+  - id: eu.athens-duchy
+    name: 雅典公國
+    flag: 雅
+    color: "#AAAA31"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1458-06
+    status: draft
+  - id: eu.austria
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: "1156-09-17"
+        name: 奧地利公國
+        flag: 奧
+      - from: "1453-01-06"
+        name: 奧地利大公國
+        flag: 奧
+      - from: "1526-10-23"
+        name: 哈布斯堡君主國
+        flag: 奧
+    capitals:
+      - place: eu.vienna
+        from: 1453-06
+        to: 1583-07
+      - place: eu.prague
+        from: 1583-07
+        to: 1612-01
+      - place: eu.vienna
+        from: 1612-01
+    leaders:
+      - name: 腓特烈三世
+        from: "1453-05-01"
+      - name: 馬克西米連一世
+        from: "1493-08-19"
+      - name: 查理五世
+        from: "1519-01-12"
+      - name: 斐迪南一世
+        from: "1521-04-28"
+      - name: 馬克西米連二世
+        from: "1564-07-25"
+      - name: 魯道夫二世
+        from: "1576-10-12"
+      - name: 馬提亞斯
+        from: "1612-01-20"
+      - name: 斐迪南二世
+        from: "1619-03-20"
+      - name: 斐迪南三世
+        from: "1637-02-15"
+    status: draft
+  - id: eu.bavaria
+    name: 巴伐利亞
+    flag: 巴伐
+    color: "#51AADD"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 巴伐利亞諸公國
+        flag: 巴伐
+      - from: "1623-02-25"
+        name: 巴伐利亞選侯國
+        flag: 巴伐
+    status: draft
+  - id: eu.bohemia
+    name: 波希米亞
+    flag: 波希
+    color: "#307C8C"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1526-10-23"
+    identities:
+      - from: 1453-06
+        name: 波希米亞王國
+        flag: 波希
+    status: draft
+  - id: eu.bohemian-revolt
+    name: 波希米亞起事政府
+    flag: 波起
+    color: "#217F64"
+    kind: local
+    active:
+      from: ~1618-07
+      to: "1620-11-08"
+    capitals:
+      - place: eu.prague
+        from: 1618-07
+        to: "1620-11-08"
+    leaders:
+      - name: 波希米亞執政委員會
+        from: 1618-07
+      - name: 腓特烈五世
+        from: "1619-08-26"
+    kid: 波希米亞各地的代表起事並推舉新國王，白山戰役後瓦解。
+    status: draft
+  - id: eu.bologna
+    name: 波隆那市政權
+    flag: 波隆
+    color: "#7AC945"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1506-11
+    status: draft
+  - id: eu.bosnia
+    name: 波士尼亞中世紀政權
+    flag: 波士
+    color: "#6D82D5"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1463-12
+    status: draft
+  - id: eu.bourbon
+    name: 波旁公國
+    flag: 波旁
+    color: "#31AA31"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1527-07
+    status: draft
+  - id: eu.brittany
+    name: 布列塔尼
+    flag: 布列
+    color: "#BB869B"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1532-08
+    status: draft
+  - id: eu.brunswick
+    name: 布倫瑞克
+    flag: 布瑞
+    color: "#6C4F3D"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.burgundian-netherlands
+    name: 哈布斯堡低地領地
+    flag: 低
+    color: "#16648C"
+    kind: court
+    active:
+      from: "1477-01-05"
+      to: "1555-10-25"
+    kid: 勃艮第的瑪麗繼承低地後，這些土地和哈布斯堡家族連在一起，各地仍有自己的議會。
+    status: draft
+  - id: eu.burgundy-duchy
+    name: 勃艮第公國
+    flag: 勃公
+    color: "#A160B3"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1477-01-05"
+    identities:
+      - from: 1453-06
+        name: 勃艮第公國與低地領地
+        flag: 勃公
+    status: draft
+  - id: eu.candar
+    name: 詹達爾侯國
+    flag: 詹
+    color: "#C879C8"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1461-08
+    status: draft
+  - id: eu.castile
+    name: 卡斯提亞
+    flag: 卡
+    color: "#D99C43"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1516-03
+    identities:
+      - from: 1453-06
+        name: 卡斯提亞王國
+        flag: 卡
+    capitals:
+      - place: eu.toledo
+        from: 1453-06
+        to: 1516-03
+    leaders:
+      - name: 胡安二世
+        from: 1453-06
+      - name: 恩里克四世
+        from: "1454-07-20"
+      - name: 伊莎貝拉一世
+        from: "1474-12-13"
+      - name: 胡安娜一世
+        from: "1504-11-26"
+    status: draft
+  - id: eu.catalan-revolt
+    name: 加泰隆尼亞起事政府
+    flag: 加泰
+    color: "#2B8F88"
+    kind: local
+    active:
+      from: "1640-06-07"
+      to: "1641-01-26"
+    kid: 加泰隆尼亞起事後由地方當局主導，後來接受法國國王為巴塞隆納伯爵。
+    status: draft
+  - id: eu.clandeboye
+    name: 克蘭德博伊領地
+    flag: 克博
+    color: "#86BBB1"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1603-07
+    status: draft
+  - id: eu.clanricarde
+    name: 克蘭里卡德領地
+    flag: 克里
+    color: "#BBBB86"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1642-10-24"
+    status: draft
+  - id: eu.commonwealth
+    name: 波蘭立陶宛聯邦
+    flag: 波立
+    color: "#A63F6E"
+    kind: court
+    active:
+      from: "1569-07-01"
+    capitals:
+      - place: eu.krakow
+        from: "1569-07-01"
+        to: 1596-07
+      - place: eu.warsaw
+        from: 1596-07
+    leaders:
+      - name: 西吉斯蒙德二世
+        from: "1569-07-01"
+      - name: 亨利・德・瓦盧瓦
+        from: 1573-05
+      - name: 安娜與斯特凡・巴托里
+        from: "1576-05-01"
+      - name: 西吉斯蒙德三世
+        from: "1587-08-19"
+      - name: 瓦迪斯瓦夫四世
+        from: "1632-11-08"
+      - name: 王位待選
+        from: "1648-05-20"
+    status: draft
+  - id: eu.cossacks
+    name: 哥薩克酋長國
+    flag: 哥酋
+    color: "#8CACD5"
+    kind: court
+    active:
+      from: 1648-05
+    status: draft
+  - id: eu.courland
+    name: 庫爾蘭公國
+    flag: 庫
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: "1561-11-28"
+    status: draft
+  - id: eu.crimea
+    name: 克里米亞汗國
+    flag: 克汗
+    color: "#34B2B2"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.cyprus-medieval
+    name: 賽普勒斯王國
+    flag: 賽
+    color: "#D5966D"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1489-02-26"
+    status: draft
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 丹麥王國
+        flag: 丹
+      - from: 1536-10
+        name: 丹麥－挪威
+        flag: 丹
+    capitals:
+      - place: eu.copenhagen
+        from: 1453-06
+    leaders:
+      - name: 克里斯蒂安一世
+        from: 1453-06
+      - name: 漢斯
+        from: "1481-05-21"
+      - name: 克里斯蒂安二世
+        from: "1513-02-20"
+      - name: 腓特烈一世
+        from: 1523-04
+      - name: 克里斯蒂安三世
+        from: 1534-07
+      - name: 腓特烈二世
+        from: "1559-01-01"
+      - name: 克里斯蒂安四世
+        from: "1588-04-04"
+      - name: 腓特烈三世
+        from: "1648-02-28"
+    status: draft
+  - id: eu.desmond
+    name: 德斯蒙德伯領
+    flag: 德蒙
+    color: "#268282"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1583-11
+    status: draft
+  - id: eu.dila
+    name: 迪拉政權
+    flag: 迪
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: ~1641-07
+    status: draft
+  - id: eu.don-cossacks
+    name: 頓河哥薩克
+    flag: 頓哥
+    color: "#A44787"
+    kind: local
+    active:
+      from: ~1637-07
+      to: ~1642-07
+    kid: 頓河哥薩克從河口附近向外活動，曾掌握亞速要塞。
+    status: draft
+  - id: eu.ducal-prussia
+    name: 普魯士公國
+    flag: 普公
+    color: "#268226"
+    kind: court
+    active:
+      from: "1525-04-10"
+      to: 1618-08
+    status: draft
+  - id: eu.dutch-rebels
+    name: 低地起義諸省
+    flag: 起省
+    color: "#C1428A"
+    kind: local
+    active:
+      from: ~1572-07
+      to: "1581-07-26"
+    leaders:
+      - name: 威廉・德・奧蘭治
+        from: 1572-07
+    kid: 部分城市和省分建立自己的軍隊與議會，後來宣布不再效忠西班牙國王。
+    status: draft
+  - id: eu.east-rome
+    name: 東羅馬
+    flag: 東
+    color: "#8C5FA8"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1460-05-29"
+    identities:
+      - from: "1204-04-13"
+        name: 尼西亞帝國
+        flag: 東
+      - from: "1261-07-25"
+        name: 拜占庭帝國
+        flag: 東
+      - from: "1453-05-29"
+        name: 摩里亞專制國
+        flag: 摩里
+    status: draft
+  - id: eu.england
+    name: 英格蘭
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 英格蘭王國
+        flag: 英
+      - from: "1642-08-22"
+        name: 英格蘭國會派
+        flag: 議
+    capitals:
+      - place: eu.london
+        from: 1453-06
+    leaders:
+      - name: 亨利六世
+        from: 1453-06
+      - name: 愛德華四世
+        from: "1461-03-04"
+      - name: 亨利六世
+        from: "1470-10-03"
+      - name: 愛德華四世
+        from: "1471-04-11"
+      - name: 愛德華五世
+        from: "1483-04-09"
+      - name: 理查三世
+        from: "1483-06-26"
+      - name: 亨利七世
+        from: "1485-08-22"
+      - name: 亨利八世
+        from: "1509-04-21"
+      - name: 愛德華六世
+        from: "1547-01-28"
+      - name: 瑪麗一世
+        from: "1553-07-19"
+      - name: 伊莉莎白一世
+        from: "1558-11-17"
+      - name: 詹姆士一世
+        from: "1603-03-24"
+      - name: 查理一世
+        from: "1625-03-27"
+      - name: 英格蘭國會
+        from: "1642-08-22"
+    status: draft
+  - id: eu.english-royalists
+    name: 英格蘭王黨
+    flag: 王黨
+    color: "#6DD5D5"
+    kind: warlord
+    active:
+      from: "1642-08-22"
+    capitals:
+      - place: eu.oxford
+        from: 1642-10
+        to: "1646-06-24"
+      - place: eu.cork
+        from: 1648-04
+    leaders:
+      - name: 查理一世
+        from: "1642-08-22"
+    status: draft
+  - id: eu.ernestine-duchies
+    name: 恩斯特系薩克森諸公國
+    flag: 恩薩
+    color: "#4D8274"
+    kind: court
+    active:
+      from: ~1547-05
+      to: 1648-10
+    kid: 這支薩克森家族失去選侯資格後，在圖林根保有自己的公國。
+    status: draft
+  - id: eu.ferrara
+    name: 費拉拉－摩德納
+    flag: 摩德
+    color: "#AA5A31"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 費拉拉－摩德納侯領
+        flag: 摩德
+      - from: "1471-04-14"
+        name: 費拉拉－摩德納公國
+        flag: 摩德
+      - from: 1598-01
+        name: 摩德納公國
+        flag: 摩德
+    status: draft
+  - id: eu.fez-interregnum
+    name: 非斯伊德里斯政權
+    flag: 非斯
+    color: "#2180A3"
+    kind: local
+    active:
+      from: ~1465-07
+      to: ~1472-07
+    kid: 非斯居民起事後推立新的統治者，瓦塔斯家族後來掌權。
+    status: draft
+  - id: eu.florence
+    name: 佛羅倫斯－托斯卡尼
+    flag: 托
+    color: "#773131"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 佛羅倫斯共和國
+        flag: 托
+      - from: "1532-04-27"
+        name: 佛羅倫斯公國
+        flag: 佛羅
+      - from: "1569-08-27"
+        name: 托斯卡尼大公國
+        flag: 托
+    capitals:
+      - place: eu.florence
+        from: 1453-06
+    status: draft
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 0843-08
+        name: 法蘭西王國
+        flag: 法
+    capitals:
+      - place: eu.paris
+        from: 1453-06
+    leaders:
+      - name: 查理七世
+        from: 1453-06
+      - name: 路易十一
+        from: "1461-07-22"
+      - name: 查理八世
+        from: "1483-08-30"
+      - name: 路易十二
+        from: "1498-04-07"
+      - name: 法蘭西斯一世
+        from: "1515-01-01"
+      - name: 亨利二世
+        from: 1547-03
+      - name: 法蘭西斯二世
+        from: "1559-07-10"
+      - name: 查理九世
+        from: "1560-12-05"
+      - name: 亨利三世
+        from: "1574-05-30"
+      - name: 亨利四世
+        from: "1589-08-02"
+      - name: 路易十三
+        from: "1610-05-14"
+      - name: 路易十四
+        from: "1643-05-14"
+    status: draft
+  - id: eu.geneva
+    name: 日內瓦共和國
+    flag: 日瓦
+    color: "#31AA31"
+    kind: court
+    active:
+      from: "1536-05-21"
+    status: draft
+  - id: eu.genoa
+    name: 熱那亞共和國
+    flag: 熱
+    color: "#466C3D"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.georgia
+    name: 喬治亞王國
+    flag: 喬
+    color: "#D56D82"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1490-07
+    status: draft
+  - id: eu.golden-horde
+    name: 金帳汗國
+    flag: 金帳
+    color: "#822664"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1502-06
+    status: draft
+  - id: eu.granada
+    name: 格拉納達王國
+    flag: 格納
+    color: "#6C623D"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1492-01-02"
+    capitals:
+      - place: eu.granada
+        from: 1453-06
+        to: "1492-01-02"
+    status: draft
+  - id: eu.grisons
+    name: 格勞賓登三同盟
+    flag: 格盟
+    color: "#5B45C9"
+    kind: court
+    active:
+      from: ~1471-07
+    status: draft
+  - id: eu.hafsid
+    name: 哈夫斯王朝
+    flag: 哈夫
+    color: "#D5826D"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1574-09
+    status: draft
+  - id: eu.hanover
+    name: 漢諾威
+    flag: 漢
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: ~1635-12
+    identities:
+      - from: 1635-12
+        name: 卡倫貝格公國
+        flag: 漢
+    status: draft
+  - id: eu.hesse-darmstadt
+    name: 黑森－達姆施塔特
+    flag: 黑達
+    color: "#96D56D"
+    kind: court
+    active:
+      from: ~1567-07
+    status: draft
+  - id: eu.hesse-kassel
+    name: 黑森－卡塞爾
+    flag: 黑卡
+    color: "#AA315A"
+    kind: court
+    active:
+      from: ~1567-07
+    status: draft
+  - id: eu.hospital
+    name: 醫院騎士團
+    flag: 醫
+    color: "#6D96D5"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.hre
+    name: 神聖羅馬帝國
+    flag: 神
+    color: "#B99F62"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.hungary
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1527-07
+    status: draft
+  - id: eu.imereti
+    name: 伊梅列季王國
+    flag: 伊梅
+    color: "#4560C9"
+    kind: court
+    active:
+      from: ~1490-07
+      to: ~1633-07
+    status: draft
+  - id: eu.ireland-confederate
+    name: 愛爾蘭天主教邦聯
+    flag: 愛盟
+    color: "#77288A"
+    kind: court
+    active:
+      from: "1642-10-24"
+    capitals:
+      - place: eu.kilkenny
+        from: "1642-10-24"
+    status: draft
+  - id: eu.ireland-lordship
+    name: 愛爾蘭領地
+    flag: 愛領
+    color: "#45C994"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1542-06
+    status: draft
+  - id: eu.isles-lord
+    name: 群島領主
+    flag: 群領
+    color: "#45C960"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1493-07
+    status: draft
+  - id: eu.kalmyk
+    name: 卡爾梅克汗國
+    flag: 卡梅
+    color: "#C9C945"
+    kind: court
+    active:
+      from: ~1637-07
+    status: draft
+  - id: eu.karaman
+    name: 卡拉曼侯國
+    flag: 卡曼
+    color: "#5BC945"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1468-07
+    status: draft
+  - id: eu.kartli
+    name: 卡特利王國
+    flag: 卡特
+    color: "#E26490"
+    kind: court
+    active:
+      from: ~1490-07
+      to: ~1633-07
+    kid: 喬治亞分裂後，提比里斯成為卡特利的中心。
+    status: draft
+  - id: eu.kazan
+    name: 喀山汗國
+    flag: 喀
+    color: "#6D6DD5"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1552-10-02"
+    status: draft
+  - id: eu.limoges
+    name: 利摩日子爵領
+    flag: 利摩
+    color: "#828226"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1607-07
+    status: draft
+  - id: eu.lithuania
+    name: 立陶宛大公國
+    flag: 立
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1569-07-01"
+    capitals:
+      - place: eu.vilnius
+        from: 1453-06
+        to: "1569-07-01"
+    status: draft
+  - id: eu.livonia
+    name: 利沃尼亞邦聯
+    flag: 利
+    color: "#822626"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1561-11-28"
+    status: draft
+  - id: eu.lorraine
+    name: 洛林公國
+    flag: 洛
+    color: "#3D6C59"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1633-09
+    status: draft
+  - id: eu.lucca
+    name: 盧卡
+    flag: 盧卡
+    color: "#382682"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 盧卡共和國
+        flag: 盧卡
+    status: draft
+  - id: eu.maine
+    name: 曼恩伯國
+    flag: 曼恩
+    color: "#3D4F6C"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1481-12
+    status: draft
+  - id: eu.mamluk
+    name: 馬木路克蘇丹國
+    flag: 馬木
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1517-01
+    capitals:
+      - place: eu.cairo
+        from: 1453-06
+        to: 1517-01
+    status: draft
+  - id: eu.man
+    name: 馬恩島領地
+    flag: 馬恩
+    color: "#9BBB86"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.mantua
+    name: 曼圖亞
+    flag: 曼
+    color: "#86B1BB"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 曼圖亞侯國
+        flag: 曼
+      - from: "1530-04-08"
+        name: 曼圖亞公國
+        flag: 曼
+    status: draft
+  - id: eu.marinid
+    name: 馬林王朝
+    flag: 馬林
+    color: "#268226"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1471-08
+    status: draft
+  - id: eu.milan
+    name: 米蘭公國
+    flag: 米
+    color: "#D671AD"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1535-11-02"
+    status: draft
+  - id: eu.mingrelia
+    name: 明格列利亞公國
+    flag: 明
+    color: "#C94560"
+    kind: court
+    active:
+      from: ~1633-07
+    status: draft
+  - id: eu.moldavia
+    name: 摩爾達維亞
+    flag: 摩
+    color: "#4D34B2"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.mulhouse
+    name: 米盧斯共和國
+    flag: 米盧
+    color: "#26824B"
+    kind: court
+    active:
+      from: ~1515-07
+    status: draft
+  - id: eu.naples
+    name: 那不勒斯王國
+    flag: 那
+    color: "#C0D56D"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1504-01
+    status: draft
+  - id: eu.navarre
+    name: 納瓦拉王國
+    flag: 納
+    color: "#AA317A"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1512-07
+    status: draft
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CF6A1A"
+    kind: court
+    active:
+      from: "1581-07-26"
+    identities:
+      - from: "1581-07-26"
+        name: 荷蘭聯省共和國
+        flag: 荷
+    capitals:
+      - place: eu.the-hague
+        from: "1581-07-26"
+    leaders:
+      - name: 聯省議會
+        from: "1581-07-26"
+    status: draft
+  - id: eu.nogai
+    name: 諾蓋汗國
+    flag: 諾蓋
+    color: "#4594C9"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1637-07
+    status: draft
+  - id: eu.nogai-small
+    name: 小諾蓋汗國
+    flag: 小諾
+    color: "#45C945"
+    kind: court
+    active:
+      from: ~1637-07
+    status: draft
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1536-10
+    identities:
+      - from: 1453-06
+        name: 挪威王國
+        flag: 挪
+    status: draft
+  - id: eu.novgorod
+    name: 諾夫哥羅德共和國
+    flag: 諾城
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1478-01
+    status: draft
+  - id: eu.oriel
+    name: 奧里爾領地
+    flag: 奧里
+    color: "#825D26"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1590-07
+    status: draft
+  - id: eu.ormond
+    name: 奧蒙德伯領
+    flag: 奧蒙
+    color: "#79A9C8"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1642-10-24"
+    status: draft
+  - id: eu.ottoman
+    name: 鄂圖曼
+    flag: 鄂
+    color: "#8A5428"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 鄂圖曼帝國
+        flag: 鄂
+    capitals:
+      - place: eu.constantinople
+        from: 1453-06
+    leaders:
+      - name: 穆罕默德二世
+        from: 1453-06
+      - name: 巴耶濟德二世
+        from: "1481-05-22"
+      - name: 塞利姆一世
+        from: "1512-04-24"
+      - name: 蘇萊曼一世
+        from: "1520-09-30"
+      - name: 塞利姆二世
+        from: "1566-09-07"
+      - name: 穆拉德三世
+        from: 1574-12
+      - name: 穆罕默德三世
+        from: 1595-01
+      - name: 艾哈邁德一世
+        from: "1603-12-22"
+      - name: 穆斯塔法一世
+        from: "1617-11-22"
+      - name: 奧斯曼二世
+        from: "1618-02-26"
+      - name: 穆斯塔法一世
+        from: "1622-05-20"
+      - name: 穆拉德四世
+        from: "1623-09-10"
+      - name: 易卜拉欣
+        from: "1640-02-09"
+      - name: 穆罕默德四世
+        from: "1648-08-08"
+    status: draft
+  - id: eu.palatinate
+    name: 萊茵普法爾茨
+    flag: 普法
+    color: "#4545C9"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.papal
+    name: 教宗國
+    flag: 教
+    color: "#A16DD5"
+    kind: court
+    active:
+      from: 1453-06
+    capitals:
+      - place: eu.rome
+        from: 1453-06
+    status: draft
+  - id: eu.parma
+    name: 帕爾馬公國
+    flag: 帕
+    color: "#82265D"
+    kind: court
+    active:
+      from: ~1545-09
+    status: draft
+  - id: eu.poland
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1569-07-01"
+    identities:
+      - from: "1025-04-18"
+        name: 波蘭王國
+        flag: 波
+      - from: 1453-06
+        name: 波蘭王國
+        flag: 波
+    capitals:
+      - place: eu.krakow
+        from: 1453-06
+        to: "1569-07-01"
+    leaders:
+      - name: 卡齊米日四世
+        from: 1453-06
+      - name: 西吉斯蒙德一世
+        from: "1506-12-08"
+      - name: 西吉斯蒙德二世
+        from: "1548-04-01"
+    status: draft
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active:
+      from: 1453-06
+    capitals:
+      - place: eu.lisbon
+        from: 1453-06
+    leaders:
+      - name: 阿方索五世
+        from: 1453-06
+      - name: 若昂二世
+        from: "1481-08-28"
+      - name: 曼努埃爾一世
+        from: "1495-10-25"
+      - name: 若昂三世
+        from: "1521-12-13"
+      - name: 塞巴斯蒂昂
+        from: "1557-06-11"
+      - name: 恩里克
+        from: "1578-08-04"
+      - name: 腓力一世
+        from: "1580-08-25"
+      - name: 腓力二世
+        from: "1598-09-13"
+      - name: 腓力三世
+        from: 1621-03
+      - name: 若昂四世
+        from: "1640-12-01"
+    status: draft
+  - id: eu.provence
+    name: 普羅旺斯伯國
+    flag: 普羅
+    color: "#AA3131"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1481-12
+    status: draft
+  - id: eu.prussia
+    name: 布蘭登堡－普魯士
+    flag: 普
+    color: "#28328A"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1157-06
+        name: 布蘭登堡侯國
+        flag: 普
+      - from: 1618-08
+        name: 布蘭登堡－普魯士
+        flag: 普
+    status: draft
+  - id: eu.pskov
+    name: 普斯科夫共和國
+    flag: 普城
+    color: "#45C945"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1510-01
+    status: draft
+  - id: eu.qara
+    name: 黑羊王朝
+    flag: 黑羊
+    color: "#6DD582"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1468-07
+    status: draft
+  - id: eu.ragusa
+    name: 拉古薩共和國
+    flag: 拉古
+    color: "#D56D96"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.ramadan
+    name: 拉馬贊侯國
+    flag: 拉贊
+    color: "#3D626C"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1608-07
+    status: draft
+  - id: eu.riga-free
+    name: 里加自由市
+    flag: 里加
+    color: "#397193"
+    kind: local
+    active:
+      from: "1561-11-28"
+      to: ~1581-01
+    kid: 利沃尼亞邦聯解體後，里加先保有市政自治，之後接受波蘭立陶宛聯邦統治。
+    status: draft
+  - id: eu.russia
+    name: 俄羅斯
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 莫斯科大公國
+        flag: 俄
+      - from: "1547-01-16"
+        name: 俄羅斯沙皇國
+        flag: 俄
+    capitals:
+      - place: eu.moscow
+        from: 1453-06
+    leaders:
+      - name: 瓦西里二世
+        from: 1453-06
+      - name: 伊凡三世
+        from: "1462-03-27"
+      - name: 瓦西里三世
+        from: "1505-10-27"
+      - name: 伊凡四世
+        from: "1533-12-03"
+      - name: 費奧多爾一世
+        from: "1584-03-18"
+      - name: 鮑里斯・戈杜諾夫
+        from: 1598-02
+      - name: 米哈伊爾・羅曼諾夫
+        from: "1613-02-21"
+      - name: 阿列克謝・米哈伊洛維奇
+        from: "1645-07-13"
+    status: draft
+  - id: eu.ryazan
+    name: 梁贊大公國
+    flag: 梁
+    color: "#45C9AF"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1521-07
+    status: draft
+  - id: eu.saadi
+    name: 薩阿德王朝
+    flag: 薩阿
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: ~1524-07
+    status: draft
+  - id: eu.safavid
+    name: 薩法維王朝
+    flag: 薩法
+    color: "#D5966D"
+    kind: court
+    active:
+      from: ~1501-07
+    capitals:
+      - place: eu.tabriz
+        from: ~1501-07
+        to: 1555-07
+    status: draft
+  - id: eu.sala
+    name: 薩累共和國
+    flag: 薩累
+    color: "#268226"
+    kind: court
+    active:
+      from: ~1627-07
+    status: draft
+  - id: eu.samtskhe
+    name: 薩姆茨赫諸侯國
+    flag: 薩姆
+    color: "#8053A5"
+    kind: court
+    active:
+      from: ~1490-07
+      to: ~1579-07
+    kid: 薩姆茨赫首領在喬治亞南部治理山地，長期面對鄂圖曼擴張。
+    status: draft
+  - id: eu.savoy
+    name: 薩伏依
+    flag: 薩
+    color: "#7D6BCD"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: "1416-02-19"
+        name: 薩伏依公國
+        flag: 薩
+    status: draft
+  - id: eu.savoy-geneva
+    name: 日內瓦主教領
+    flag: 日主
+    color: "#B8C879"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1536-05-21"
+    status: draft
+  - id: eu.saxony
+    name: 薩克森
+    flag: 薩克
+    color: "#5AAA31"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: "1423-01-06"
+        name: 薩克森選侯國
+        flag: 薩克
+    status: draft
+  - id: eu.schleswig-holstein
+    name: 石勒蘇益格－荷爾斯泰因地方諸領
+    flag: 石荷
+    color: "#5D8226"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.scotland
+    name: 蘇格蘭
+    flag: 蘇格
+    color: "#567CC9"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 蘇格蘭王國
+        flag: 蘇格
+    capitals:
+      - place: eu.edinburgh
+        from: 1453-06
+    leaders:
+      - name: 瑪麗一世
+        from: "1542-12-14"
+      - name: 詹姆士六世
+        from: "1567-07-24"
+      - name: 查理一世
+        from: "1625-03-27"
+    status: draft
+  - id: eu.serbia-medieval
+    name: 塞爾維亞中世紀政權
+    flag: 塞古
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1499-07
+    status: draft
+  - id: eu.shirvan
+    name: 希爾凡沙王國
+    flag: 希爾
+    color: "#265D82"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1538-07
+    status: draft
+  - id: eu.siena
+    name: 錫耶納共和國
+    flag: 錫
+    color: "#79C8A9"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1559-04-03"
+    status: draft
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active:
+      from: 1516-03
+    identities:
+      - from: 1516-03
+        name: 西班牙哈布斯堡王室
+        flag: 西
+    capitals:
+      - place: eu.brussels
+        from: 1516-03
+        to: 1517-09
+      - place: eu.valladolid
+        from: 1522-07
+        to: 1561-05
+      - place: eu.madrid
+        from: 1561-05
+    leaders:
+      - name: 查理一世
+        from: 1516-03
+      - name: 腓力二世
+        from: "1556-01-16"
+      - name: 腓力三世
+        from: "1598-09-13"
+      - name: 腓力四世
+        from: 1621-03
+    status: draft
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 瑞典王國
+        flag: 瑞典
+      - from: "1617-02-27"
+        name: 瑞典帝國
+        flag: 瑞典
+    capitals:
+      - place: eu.stockholm
+        from: 1453-06
+    leaders:
+      - name: 古斯塔夫一世
+        from: "1523-06-06"
+      - name: 埃里克十四世
+        from: "1560-09-29"
+      - name: 約翰三世
+        from: "1568-09-30"
+      - name: 西吉斯蒙德
+        from: "1592-11-17"
+      - name: 卡爾九世
+        from: 1604-03
+      - name: 古斯塔夫二世
+        from: "1611-10-30"
+      - name: 克莉絲蒂娜
+        from: "1632-11-06"
+    status: draft
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.teutonic
+    name: 條頓騎士團國
+    flag: 條
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1525-04-10"
+    status: draft
+  - id: eu.theodoro
+    name: 狄奧多羅親王國
+    flag: 狄
+    color: "#82D56D"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1475-12
+    status: draft
+  - id: eu.transylvania
+    name: 外西凡尼亞
+    flag: 外西
+    color: "#8ACA49"
+    kind: court
+    active:
+      from: "1526-11-10"
+    identities:
+      - from: 1526-11
+        name: 東匈牙利王國
+        flag: 外西
+      - from: "1570-08-16"
+        name: 外西凡尼亞親王國
+        flag: 外西
+    status: draft
+  - id: eu.trebizond
+    name: 特拉比松帝國
+    flag: 特拉
+    color: "#3149AA"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1461-08-15"
+    status: draft
+  - id: eu.tunis
+    name: 突尼斯自治政權
+    flag: 突
+    color: "#D56DAB"
+    kind: court
+    active:
+      from: ~1591-10
+    status: draft
+  - id: eu.tver
+    name: 特維爾大公國
+    flag: 特
+    color: "#C88979"
+    kind: court
+    active:
+      from: 1453-06
+      to: 1485-09
+    status: draft
+  - id: eu.tyrconnell
+    name: 蒂爾康奈爾領地
+    flag: 蒂康
+    color: "#313177"
+    kind: court
+    active:
+      from: 1453-06
+      to: "1607-09-14"
+    status: draft
+  - id: eu.valais
+    name: 瓦萊共和政權
+    flag: 瓦萊
+    color: "#C06DD5"
+    kind: court
+    active:
+      from: ~1475-07
+    status: draft
+  - id: eu.venice
+    name: 威尼斯共和國
+    flag: 威
+    color: "#169885"
+    kind: court
+    active:
+      from: 1453-06
+    capitals:
+      - place: eu.venice
+        from: 1453-06
+    status: draft
+  - id: eu.wallachia
+    name: 瓦拉幾亞
+    flag: 瓦
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: 1453-06
+    status: draft
+  - id: eu.wattasid
+    name: 瓦塔斯王朝
+    flag: 瓦塔
+    color: "#D6CC71"
+    kind: court
+    active:
+      from: ~1472-07
+      to: ~1554-09
+    status: draft
+  - id: eu.wurttemberg
+    name: 符騰堡
+    flag: 符
+    color: "#264B82"
+    kind: court
+    active:
+      from: 1453-06
+    identities:
+      - from: 1453-06
+        name: 符騰堡伯國
+        flag: 符
+      - from: "1495-07-21"
+        name: 符騰堡公國
+        flag: 符
+    status: draft
+  - id: eu.zaporizhian-sich
+    name: 札波羅熱塞契
+    flag: 札
+    color: "#6DD582"
+    kind: court
+    active:
+      from: ~1556-07
+    status: draft
+  - id: eu.zayyanid
+    name: 宰揚王朝
+    flag: 宰
+    color: "#79C8C8"
+    kind: court
+    active:
+      from: 1453-06
+      to: ~1556-07
+    status: draft

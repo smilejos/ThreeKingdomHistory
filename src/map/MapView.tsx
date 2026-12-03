@@ -188,6 +188,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     for (const p of data.polities) {
       if (t < p.t0 || t >= p.t1 || p.kind === 'local' || !identityAt(p, t).flag) continue;
       const mine = unitsObj.geometries.map((g, i) => (owners.get(up(g).id) === p.id ? i : -1)).filter((i) => i >= 0);
+      if (!mine.length && data.meta.landOnly) continue;
       const cap = capitalAt(p, t);
       const capPlace = cap && placeById.get(cap.place);
       if (capPlace) {

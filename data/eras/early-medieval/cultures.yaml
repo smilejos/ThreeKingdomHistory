@@ -1,0 +1,353 @@
+cultures:
+  - id: eu.saxons-north
+    name: 薩克森人
+    kind: people
+    from: ~476-09
+    to: ~600-07
+    at:
+      - 8
+      - 53
+    rx: 3.6
+    ry: 1.1
+    angle: 6
+    color: "#6583AE"
+    kid: 北海岸和易北河下游有許多薩克森社群。有些人留在原地，有些人渡過北海。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 比德《英吉利教會史》卷一第 15 章
+      - 北海地區五至六世紀聚落考古
+    status: draft
+  - id: eu.saxons-elbe
+    name: 薩克森人
+    kind: people
+    from: ~600-07
+    to: ~804-07
+    at:
+      - 9
+      - 52.45
+    rx: 3.1
+    ry: 1.05
+    angle: 4
+    color: "#6583AE"
+    kid: 薩克森人分成多個地區，由不同地方首領帶領，後來長期抵抗法蘭克軍。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 《法蘭克王家編年史》772–804 年條
+    status: draft
+  - id: eu.saxons-britain
+    name: 盎格魯人與撒克森人
+    kind: people
+    from: ~476-09
+    to: ~600-07
+    at:
+      - 0.16
+      - 52.3
+    rx: 1.45
+    ry: 2
+    angle: 20
+    color: "#648B9F"
+    kid: 不列顛東部有來自北海對岸的移民，和當地居民長期來往，各地也逐步形成王國。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 比德《英吉利教會史》卷一第 15 章
+      - 英格蘭早期中世紀墓地考古
+    status: draft
+  - id: eu.brythons
+    name: 布立吞人
+    kind: people
+    from: ~476-09
+    to: ~600-07
+    at:
+      - -4.03
+      - 52.43
+    rx: 1.45
+    ry: 2.15
+    angle: 10
+    color: "#B78176"
+    kid: 許多布立吞人住在不列顛西部的河谷和海岸。一些地方首領後來建立自己的王國。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 吉爾達斯《不列顛的毀滅》布立吞諸王段
+    status: draft
+  - id: eu.slavs-north-danube
+    name: 斯拉夫人
+    kind: people
+    from: ~476-09
+    to: ~599-07
+    at:
+      - 27
+      - 48.1
+    rx: 5.5
+    ry: 2.35
+    angle: 15
+    color: "#877BB0"
+    kid: 多瑙河北側的斯拉夫語社群在河流和林地間生活，早期活動範圍只能大致推估。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷七第 14 章
+      - 弗洛林·庫爾塔《斯拉夫人的形成》
+    status: draft
+  - id: eu.slavs-balkan
+    name: 斯拉夫人
+    kind: people
+    from: ~599-07
+    to: ~680-07
+    at:
+      - 23
+      - 43.9
+    rx: 5
+    ry: 2.65
+    angle: -15
+    color: "#877BB0"
+    kid: 有些社群越過多瑙河，在巴爾幹的河谷和平原分批定居。各地過程並不一樣。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 《聖德米特里奇蹟集》卷二
+      - 弗洛林·庫爾塔《斯拉夫人的形成》
+    status: draft
+  - id: eu.slavs-adriatic
+    name: 斯拉夫人
+    kind: people
+    from: ~680-07
+    to: ~925-07
+    at:
+      - 16.8
+      - 45.6
+    rx: 2.55
+    ry: 1.4
+    angle: 30
+    color: "#877BB0"
+    kid: 巴爾幹西部有以斯拉夫語生活的不同社群，分布隨聚落與各地王權變動。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 弗洛林·庫爾塔《中世紀東南歐，500–1250》
+    status: draft
+  - id: eu.slavs-elbe
+    name: 波拉布斯拉夫人
+    kind: people
+    from: ~650-07
+    to: 1001-01
+    at:
+      - 13.1
+      - 53.5
+    rx: 2.3
+    ry: 1.05
+    angle: 8
+    color: "#9878AC"
+    kid: 易北河以東有許多斯拉夫語社群，從河谷到波羅的海各有不同的地方首領。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 《法蘭克王家編年史》阿博德里特條
+      - 梅澤堡的蒂特馬爾《編年史》易北河邊區條
+    status: draft
+  - id: eu.avars-arrival
+    name: 阿瓦爾人
+    kind: people
+    from: ~558-07
+    to: ~567-07
+    at:
+      - 26.5
+      - 46.1
+    rx: 4
+    ry: 1.25
+    angle: -14
+    color: "#9A6740"
+    kid: 阿瓦爾首領與跟隨隊伍來到多瑙河一帶，先跟東羅馬交涉，後來轉向盆地。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 米南德《歷史》阿瓦爾使節殘篇
+    status: draft
+  - id: eu.avars-basin
+    name: 阿瓦爾人
+    kind: people
+    from: ~567-07
+    to: ~805-07
+    at:
+      - 19.7
+      - 46.6
+    rx: 3.35
+    ry: 1.38
+    angle: 11
+    color: "#9A6740"
+    kid: 阿瓦爾人在盆地內設立政權，聚落和墓葬顯示各地相互往來。光暈表示約略活動範圍。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 保羅執事《倫巴底人史》卷一第 27 章
+      - 阿瓦爾盆地墓葬考古
+    status: draft
+  - id: eu.bulgars-steppe
+    name: 保加爾人
+    kind: people
+    from: ~630-07
+    to: ~681-07
+    at:
+      - 35.3
+      - 46.7
+    rx: 4.5
+    ry: 1.4
+    angle: -6
+    color: "#749B45"
+    kid: 保加爾人曾在黑海北側草原生活。後來有一支跟隨阿斯帕魯赫往多瑙河下游。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 尼基弗魯斯《簡史》庫布拉特及阿斯帕魯赫段
+    status: draft
+  - id: eu.vikings-north
+    name: 維京人
+    kind: people
+    from: ~793-06
+    to: ~865-09
+    at:
+      - 8.1
+      - 59.5
+    rx: 3.7
+    ry: 2.15
+    angle: -34
+    color: "#5C8DA8"
+    kid: 北歐有些商人和航海者出海，有的做買賣，有的劫掠，也有人在海外定居。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 阿爾昆致林迪斯法恩修士書
+      - 北歐船葬考古
+    status: draft
+  - id: eu.vikings-atlantic
+    name: 維京人
+    kind: people
+    from: ~865-09
+    to: 1001-01
+    at:
+      - -6.8
+      - 59
+    rx: 4.6
+    ry: 2.75
+    angle: 22
+    color: "#5C8DA8"
+    kid: 北歐船隊往北海島嶼和北大西洋遷移，部分海港形成北歐與當地居民一起生活的社群。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 《阿爾斯特編年史》維京船隊條
+      - 阿里的《冰島人書》第 1 章
+    status: draft
+  - id: eu.vikings-east
+    name: 維京人
+    kind: people
+    from: ~850-07
+    to: ~950-07
+    at:
+      - 29.5
+      - 57.5
+    rx: 3.3
+    ry: 2.5
+    angle: -15
+    color: "#5C8DA8"
+    kid: 一些北歐人沿東歐河道旅行、交易和定居，往南也能抵達黑海。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 《往年紀事》早期瓦良格段
+      - 君士坦丁七世《帝國行政論》第 9 章
+    status: draft
+  - id: eu.magyar-steppe
+    name: 馬扎爾人
+    kind: people
+    from: ~830-07
+    to: ~895-07
+    at:
+      - 29.5
+      - 47.1
+    rx: 4.5
+    ry: 1.45
+    angle: -20
+    color: "#C46063"
+    kid: 馬扎爾社群在黑海北方草原移動。地圖大致標出進入喀爾巴阡盆地前的活動區。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 君士坦丁七世《帝國行政論》第 38 章
+    status: draft
+  - id: eu.magyar-basin
+    name: 馬扎爾人
+    kind: people
+    from: ~895-07
+    to: ~1000-12
+    at:
+      - 19.8
+      - 46.9
+    rx: 3.5
+    ry: 1.65
+    angle: 13
+    color: "#C46063"
+    kid: 馬扎爾人在喀爾巴阡盆地定居，和原來住在這裡的人長期往來。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 君士坦丁七世《帝國行政論》第 38、40 章
+    status: draft
+  - id: eu.pecheneg-steppe
+    name: 佩切涅格人
+    kind: people
+    from: ~895-07
+    to: 1001-01
+    at:
+      - 33.9
+      - 47.1
+    rx: 6.1
+    ry: 1.4
+    angle: 5
+    color: "#6F5CA4"
+    kid: 佩切涅格部落在黑海北方草原移動，在羅斯和東羅馬的商路上有重要影響。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 君士坦丁七世《帝國行政論》第 1–8、37 章
+    status: draft
+  - id: eu.baltic-communities
+    name: 波羅的海東岸諸社群
+    kind: people
+    from: ~600-07
+    to: 1001-01
+    at:
+      - 24.3
+      - 56.1
+    rx: 3.25
+    ry: 2.25
+    angle: 16
+    color: "#8B8453"
+    kid: 波羅的海東岸住著多個說不同語言的社群。有些人到沿岸港口和遠來的商船交易。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 里姆伯特《安斯加傳》庫爾蘭段
+      - 塔西佗後的波羅的海港口考古
+    status: draft
+  - id: eu.sami
+    name: 薩米人
+    kind: people
+    from: ~600-07
+    to: 1001-01
+    at:
+      - 24.8
+      - 68.1
+    rx: 9.2
+    ry: 2.2
+    angle: -10
+    color: "#7B74A3"
+    kid: 北方不同社群利用山地、河流與海岸的資源。十世紀前後有航海者記下與薩米人的交易。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 古英語《奧羅修斯史》卷一奧赫特雷航行記
+      - 北芬諾斯堪底亞考古
+    status: draft
+  - id: eu.amazigh-west
+    name: 柏柏人（阿馬齊格人）
+    kind: people
+    from: ~476-09
+    to: ~788-07
+    at:
+      - -3.1
+      - 32.6
+    rx: 8.55
+    ry: 1.65
+    angle: -9
+    color: "#B77B5A"
+    kid: 北非海岸與內陸住著許多柏柏人社群，各有自己的首領，也會彼此結盟。
+    link: 光暈表示活動範圍的近似
+    sources:
+      - 普羅科匹厄斯《戰爭史》卷四北非戰事
+      - 巴拉祖里《諸國征服史》北非篇
+    status: draft

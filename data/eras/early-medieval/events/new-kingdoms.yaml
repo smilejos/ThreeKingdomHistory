@@ -1,0 +1,634 @@
+events:
+  - id: eu.572-pavia
+    title: 帕維亞開城
+    type: siege
+    start: ~572-06
+    place: eu.pavia
+    importance: 2
+    sides:
+      - polity: eu.lombards
+      - polity: eu.east-rome
+    winner: eu.lombards
+    kid: 帕維亞抵抗倫巴底軍約三年後開城。後來好幾位倫巴底國王以這座城為主要據點。
+    detail: 原文用圍城年數推算，月份是季節近似。
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 27 章
+    status: draft
+  - id: eu.574-dukes
+    title: 倫巴底各公爵分頭治理
+    type: politics
+    start: ~574-07
+    place: eu.pavia
+    importance: 3
+    sides:
+      - polity: eu.lombards
+    kid: 克萊夫去世後，許多公爵各管一座城和周圍土地。約十年後，他們再選出共同的國王。
+    sources:
+      - 保羅執事《倫巴底人史》卷二第 31–32 章、卷三第 16 章
+    status: draft
+  - id: eu.582-sirmium
+    title: 阿瓦爾汗取得西米烏姆
+    type: siege
+    start: ~582-07
+    place: eu.sirmium
+    importance: 2
+    sides:
+      - polity: eu.avar
+      - polity: eu.east-rome
+    winner: eu.avar
+    kid: 阿瓦爾人包圍薩瓦河邊的西米烏姆。城裡糧食不足，東羅馬最後同意交城。
+    detail: 史料重建可定至 582 年，採年中占位。
+    sources:
+      - 米南德《歷史》阿瓦爾圍攻西米烏姆殘篇
+    status: draft
+  - id: eu.585-suebi
+    title: 西哥德兼併蘇維匯王國
+    type: politics
+    start: ~585-07
+    place: eu.braga
+    importance: 2
+    sides:
+      - polity: eu.visigoth
+      - polity: eu.suebi
+    kid: 西哥德王利奧維吉爾德出兵伊比利西北部，蘇維匯末王被迫交出王位。
+    sources:
+      - 約翰·比克拉羅《編年史》585 年條
+    status: draft
+  - id: eu.589-toledo
+    title: 第三次托雷多會議
+    type: politics
+    start: 589-05-08
+    place: eu.toledo
+    importance: 2
+    sides:
+      - polity: eu.visigoth
+    kid: 西哥德王雷卡雷德和主教們在托雷多開會，公開接受尼西亞派的基督教信仰。
+    sources:
+      - 《第三次托雷多會議文書》589 年
+    status: draft
+  - id: eu.597-augustine
+    title: 奧古斯丁到肯特傳教
+    type: politics
+    start: ~597-06
+    place: eu.canterbury
+    importance: 2
+    sides:
+      - polity: eu.kent
+    kid: 羅馬派來的奧古斯丁抵達肯特，國王埃塞爾伯特讓他們在坎特伯里定居並傳教。
+    detail: 傳教團抵達月份未有一致記載，採初夏示意。
+    sources:
+      - 比德《英吉利教會史》卷一第 23–26 章
+    status: draft
+  - id: eu.599-slavs
+    title: 斯拉夫人移居巴爾幹
+    type: migration
+    start: ~599-07
+    end: ~650-07
+    place: eu.thessalonica
+    importance: 2
+    kid: 一些斯拉夫社群越過多瑙河，往巴爾幹各處遷居。過程延續好幾代，有的群體也與阿瓦爾軍一起行動。
+    detail: 起訖是區域遷居的示意，並無單一遷徙年或路線。
+    sources:
+      - 《聖德米特里奇蹟集》卷一、卷二塞薩洛尼基周邊記載
+      - 弗洛林·庫爾塔《斯拉夫人的形成》
+    status: draft
+    routes:
+      - polity: eu.slavic-travellers
+        kind: migration
+        path:
+          - - 25.98
+            - 44.7
+          - - 25.97
+            - 43.88
+          - - 25.68
+            - 43.08
+          - - 24.78
+            - 42.15
+          - - 23.75
+            - 41.45
+          - eu.thessalonica
+        start: ~599-07
+        end: ~604-07
+        label: 多瑙至南方
+  - id: eu.602-phocas
+    title: 福卡斯奪得東羅馬皇位
+    type: succession
+    start: 602-11-23
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - name: 福卡斯的部隊
+    kid: 多瑙河軍隊不願照皇帝的命令在河外過冬，推舉福卡斯。莫里斯失去皇位，後來和家人遇害。
+    sources:
+      - 狄奧菲拉克特·西莫卡塔《歷史》卷八第 6–15 章
+    status: draft
+  - id: eu.610-heraclius
+    title: 希拉克略成為皇帝
+    type: succession
+    start: 610-10-05
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - name: 希拉克略的部隊
+    kid: 希拉克略從北非乘船到帝都，推翻福卡斯。新皇帝接手時，東羅馬正面對波斯軍的進攻。
+    sources:
+      - 《復活節編年史》610 年條
+    status: draft
+  - id: eu.614-jerusalem
+    title: 薩珊軍攻陷耶路撒冷
+    type: siege
+    start: ~614-05
+    place: eu.jerusalem
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - polity: eu.east-rome
+    winner: eu.sasanian
+    kid: 波斯軍攻下耶路撒冷，部分居民被殺害或帶走，城裡珍藏的聖物也被送往波斯。
+    detail: 各傳本對傷亡、宗教社群角色與日期的說法不同。
+    sources:
+      - 安條克·斯特拉特戈斯《耶路撒冷陷落記》
+      - 塞貝奧斯《歷史》薩珊攻取耶路撒冷
+    status: draft
+  - id: eu.619-alexandria
+    title: 薩珊軍控制亞歷山卓
+    type: politics
+    start: ~619-06
+    place: eu.alexandria
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - polity: eu.east-rome
+    kid: 薩珊軍進入埃及並取得亞歷山卓，東羅馬暫時失去重要的糧食供應地。
+    sources:
+      - 塞貝奧斯《歷史》霍斯勞二世對東羅馬作戰
+      - 尼基烏的約翰《編年史》埃及失守敘事
+    status: draft
+  - id: eu.626-avar-siege
+    title: 阿瓦爾軍圍攻君士坦丁堡
+    type: siege
+    start: 626-07-29
+    end: 626-08-07
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.avar
+        team: 1
+      - polity: eu.sasanian
+        team: 1
+      - polity: eu.east-rome
+        team: 2
+    winner: eu.east-rome
+    kid: 阿瓦爾軍和一些斯拉夫隊伍從歐洲一側進攻，薩珊軍在海峽另一邊。帝都守軍擋住攻勢。
+    sources:
+      - 《復活節編年史》626 年條
+    status: draft
+  - id: eu.627-nineveh
+    title: 尼尼微戰役
+    type: battle
+    start: 627-12-12
+    place: eu.nineveh
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.sasanian
+    winner: eu.east-rome
+    kid: 希拉克略帶東羅馬軍深入兩河流域，擊敗薩珊軍。次年波斯宮廷換了君主，雙方議和。
+    sources:
+      - 懺悔者狄奧法內斯《編年史》世界紀年 6118 條
+    status: draft
+  - id: eu.628-persian-peace
+    title: 東羅馬和薩珊波斯議和
+    type: alliance
+    start: ~628-04
+    place: eu.constantinople
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.sasanian
+    kid: 兩國打了二十多年，新的波斯國王同意講和，撤出原屬東羅馬的城鎮。交接花了一些時間。
+    sources:
+      - 塞貝奧斯《歷史》卡瓦德二世與希拉克略議和
+    status: draft
+  - id: eu.632-abu-bakr
+    title: 阿布·伯克爾接掌麥地那
+    type: succession
+    start: 632-06-08
+    place: eu.medina
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+    kid: 穆罕默德去世後，麥地那部分領袖推選阿布·伯克爾。他成為第一位哈里發，也就是社群的領導者。
+    sources:
+      - 塔巴里《歷史》伊斯蘭曆 11 年條
+    status: draft
+  - id: eu.636-conquests
+    title: 穆斯林軍隊取得敘利亞與埃及
+    type: politics
+    start: 636-08
+    end: 642-09
+    place: eu.yarmouk
+    importance: 1
+    sides:
+      - polity: eu.rashidun
+        leaders:
+          - 哈立德·伊本·瓦利德
+          - 阿慕爾·伊本·阿斯
+      - polity: eu.east-rome
+        leaders:
+          - 希拉克略
+    kid: 哈里發的軍隊在雅穆克河一帶擊敗東羅馬，接著進入埃及。到了 642 年，亞歷山卓也交給了他們。
+    detail: 歷史地名敘利亞範圍包括今日敘利亞以外的部分黎凡特地區。
+    sources:
+      - 巴拉祖里《諸國征服史》敘利亞與埃及各篇
+      - 《亞歷山卓牧首史》本雅明一世傳
+    status: draft
+    routes:
+      - polity: eu.rashidun
+        kind: march
+        path:
+          - eu.gaza
+          - - 34.22
+            - 31.25
+          - - 33.82
+            - 31.08
+          - - 32.88
+            - 31.02
+          - eu.pelusium
+        start: ~639-12
+        end: ~640-01
+        label: 經西奈北岸
+  - id: eu.636-yarmouk
+    title: 雅穆克河戰役
+    type: battle
+    start: 636-08-20
+    place: eu.yarmouk
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+      - polity: eu.east-rome
+    winner: eu.rashidun
+    kid: 兩支軍隊為了控制敘利亞在雅穆克河附近交戰。東羅馬軍敗退，哈里發的軍隊站穩了腳步。
+    detail: 採常用的戰役結束日，古代記載對交戰日數與兵力不一。
+    sources:
+      - 巴拉祖里《諸國征服史》雅穆克篇
+      - 托馬斯長老《編年史》636 年相關記載
+    status: draft
+    routes:
+      - polity: eu.rashidun
+        kind: march
+        path:
+          - - 36.11
+            - 32.61
+          - - 35.99
+            - 32.71
+          - eu.yarmouk
+        start: ~636-07
+        end: 636-08-20
+  - id: eu.638-jerusalem
+    title: 耶路撒冷向哈里發交城
+    type: surrender
+    start: ~638-04
+    place: eu.jerusalem
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+      - polity: eu.east-rome
+    kid: 東羅馬軍無法再守住耶路撒冷，城中領袖談成投降。哈里發烏馬爾治下，城市換了政府。
+    detail: 交城紀年也見 637 年說。流行的保障文本有多種後出版本。
+    sources:
+      - 巴拉祖里《諸國征服史》巴勒斯坦篇
+      - 狄奧法內斯《編年史》耶路撒冷交城記載
+    status: draft
+  - id: eu.641-alexandria-treaty
+    title: 亞歷山卓達成撤軍協議
+    type: alliance
+    start: ~641-11
+    place: eu.alexandria
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+      - polity: eu.east-rome
+    kid: 埃及的東羅馬代表與穆斯林將領談成撤軍。東羅馬軍隔年離開，城裡居民由新政府治理。
+    sources:
+      - 尼基烏的約翰《編年史》埃及征服末段
+      - 《亞歷山卓牧首史》本雅明一世傳
+    status: draft
+  - id: eu.642-alexandria
+    title: 穆斯林軍隊接管亞歷山卓
+    type: politics
+    start: 642-09
+    place: eu.alexandria
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+      - polity: eu.east-rome
+    kid: 撤軍期限到了，亞歷山卓轉由哈里發的軍隊治理。東羅馬短暫奪回港城後，又在 646 年失去它。
+    sources:
+      - 巴拉祖里《諸國征服史》亞歷山卓篇
+      - 尼基烏的約翰《編年史》埃及征服末段
+    status: draft
+  - id: eu.643-liguria
+    title: 倫巴底人取得利古里亞沿海
+    type: politics
+    start: ~643-07
+    place: eu.genoa
+    importance: 2
+    sides:
+      - polity: eu.lombards
+      - polity: eu.east-rome
+    kid: 倫巴底國王羅塔里攻取熱那亞等港鎮，東羅馬在義大利西北所掌管的海岸縮小了。
+    detail: 羅塔里攻港的確月不明，以國王在位後期事件年定位。
+    sources:
+      - 保羅執事《倫巴底人史》卷四第 45 章
+    status: draft
+  - id: eu.647-sufetula
+    title: 斯貝特拉戰役
+    type: battle
+    start: ~647-07
+    place: eu.sbeitla
+    importance: 2
+    sides:
+      - polity: eu.rashidun
+      - name: 格列高利的北非軍
+    winner: eu.rashidun
+    kid: 哈里發派軍進攻北非，地方統治者格列高利戰死。軍隊收款後撤走，東羅馬仍控制迦太基。
+    detail: 只有年份能穩妥落在卡片上，年中是排版占位。
+    sources:
+      - 巴拉祖里《諸國征服史》伊夫里基亞篇
+    status: draft
+  - id: eu.651-yazdegerd
+    title: 薩珊末王在木鹿遇害
+    type: death
+    start: ~651-07
+    place: eu.merv
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - polity: eu.rashidun
+    kid: 薩珊末王伊嗣俟三世向東逃到木鹿一帶，最後遇害。此前多處省區已分別向穆斯林軍隊投降。
+    sources:
+      - 塔巴里《歷史》伊嗣俟三世之死
+      - 《胡齊斯坦編年史》薩珊末期
+    status: draft
+  - id: eu.661-umayyad
+    title: 穆阿維葉建立倭馬亞統治
+    type: succession
+    start: ~661-07
+    place: eu.damascus
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+      - polity: eu.rashidun
+    kid: 穆斯林社群數年內戰後，哈桑放棄爭位，穆阿維葉成為哈里發，從大馬士革治理。
+    sources:
+      - 塔巴里《歷史》伊斯蘭曆 41 年條
+    status: draft
+  - id: eu.664-whitby
+    title: 惠特比會議決定復活節算法
+    type: politics
+    start: ~664-07
+    place: eu.whitby
+    importance: 2
+    sides:
+      - polity: eu.northumbria
+    kid: 諾森布里亞的教士對復活節日期意見不同。國王聽完雙方說法後，選擇了羅馬教會的算法。
+    detail: 季節與月份不確定，改以會議年表示。
+    sources:
+      - 比德《英吉利教會史》卷三第 25 章
+    status: draft
+  - id: eu.670-kairouan
+    title: 凱魯萬成為北非基地
+    type: founding
+    start: ~670-07
+    place: eu.kairouan
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+    kid: 倭馬亞將領烏克巴在突尼西亞內陸建立軍事基地。後來，這裡成為商業與學習的城市。
+    sources:
+      - 巴拉祖里《諸國征服史》伊夫里基亞篇
+    status: draft
+  - id: eu.681-bulgaria
+    title: 多瑙河畔形成保加利亞國家
+    type: founding
+    start: ~681-07
+    place: eu.pliska
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-first
+      - polity: eu.east-rome
+    kid: 阿斯帕魯赫率部越過多瑙河。東羅馬答應給付金錢，這一帶形成新的統治中心。
+    detail: 東羅馬議和年通常換算為 681 年，月日未定。
+    sources:
+      - 狄奧法內斯《編年史》世界紀年 6171 條
+      - 尼基弗魯斯《簡史》保加爾遷居段
+    status: draft
+  - id: eu.698-carthage
+    title: 倭馬亞軍攻下迦太基
+    type: siege
+    start: ~698-07
+    place: eu.carthage
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+      - polity: eu.east-rome
+    winner: eu.umayyad
+    kid: 經過反覆爭奪，倭馬亞軍取得迦太基。東羅馬從這個北非港口撤出。
+    detail: 反攻與最後失陷常分列於 697–698 年，終局月份不確定。
+    sources:
+      - 狄奧法內斯《編年史》利昂提奧斯時迦太基失守段
+      - 巴拉祖里《諸國征服史》伊夫里基亞篇
+    status: draft
+  - id: eu.711-iberia
+    title: 穆斯林軍隊進入伊比利
+    type: migration
+    start: ~711-07
+    end: ~714-07
+    place: eu.guadalete
+    importance: 1
+    sides:
+      - polity: eu.umayyad
+        leaders:
+          - 塔里克
+      - polity: eu.visigoth
+        leaders:
+          - 羅德里克
+    kid: 塔里克從北非渡過海峽，擊敗西哥德國王羅德里克。其他軍隊接著抵達，很快取得伊比利多座城鎮。
+    detail: 常見渡海時間為春末，7 月是主要戰事的定位，確切日期及戰地均有爭議。
+    sources:
+      - 《754 年編年史》羅德里克與塔里克段
+      - 巴拉祖里《諸國征服史》安達盧斯篇
+    status: draft
+    routes:
+      - polity: eu.umayyad
+        kind: naval
+        path:
+          - eu.tangier
+          - - -5.65
+            - 35.91
+          - - -5.42
+            - 36
+          - - -5.36
+            - 36.12
+        start: ~711-04
+        end: ~711-05
+        label: 渡過海峽
+      - polity: eu.umayyad
+        kind: march
+        path:
+          - - -5.36
+            - 36.12
+          - - -5.53
+            - 36.22
+          - eu.guadalete
+        start: ~711-06
+        end: 711-07
+  - id: eu.713-tudmir
+    title: 圖德米爾與新統治者簽約
+    type: alliance
+    start: ~713-04
+    place: eu.tudmir-region
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+      - name: 圖德米爾
+    kid: 伊比利東南的一位地方首領同意納貢，換得他和居民保有財產與宗教生活的承諾。
+    detail: 通常換算為 713 年 4 月，流傳的是後世抄錄版本。地圖用今穆爾西亞區域中點。
+    sources:
+      - 《圖德米爾條約》，歐茲里傳本
+    status: draft
+  - id: eu.717-siege
+    title: 君士坦丁堡圍城
+    type: siege
+    start: 717-08-15
+    end: 718-08-15
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - polity: eu.umayyad
+        team: 1
+        leaders:
+          - 馬斯拉馬
+      - polity: eu.east-rome
+        team: 2
+        leaders:
+          - 利奧三世
+      - polity: eu.bulgaria-first
+        team: 2
+        leaders:
+          - 特爾維爾
+    winner: eu.east-rome
+    kid: 倭馬亞軍從陸地和海上包圍帝都。守軍守住城牆和航道，保加利亞軍也攻擊圍城部隊，圍城終於解除。
+    detail: 保加利亞軍的參戰時機各記載不同。
+    sources:
+      - 狄奧法內斯《編年史》世界紀年 6209–6210 條
+      - 尼基弗魯斯《簡史》圍城段
+    status: draft
+  - id: eu.720-narbonne
+    title: 倭馬亞軍控制納博訥
+    type: politics
+    start: ~720-07
+    place: eu.narbo
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+      - polity: eu.visigoth
+    kid: 軍隊從伊比利越過庇里牛斯山，拿下納博訥。這座地中海港城曾是西哥德人留在山北的重鎮。
+    sources:
+      - 《754 年編年史》薩姆赫在高盧段
+      - 《弗雷德加編年史續編》納博訥段
+    status: draft
+  - id: eu.722-covadonga
+    title: 科瓦東加抵抗
+    type: battle
+    start: ~722-07
+    place: eu.covadonga
+    importance: 2
+    sides:
+      - polity: eu.asturias
+      - polity: eu.umayyad
+    winner: eu.asturias
+    kid: 佩拉約與追隨者在伊比利北部山區抵抗。後來的阿斯圖里亞斯王室把這場戰鬥看作王國開端。
+    detail: 後世王室編年，戰鬥日期、規模均有爭議，722 年是傳統約年。
+    sources:
+      - 《阿方索三世編年史》佩拉約段
+    status: draft
+  - id: eu.732-tours
+    title: 圖爾戰役
+    type: battle
+    start: 732-10
+    place: eu.tours
+    importance: 1
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 查理·馬特
+      - polity: eu.umayyad
+        leaders:
+          - 阿卜杜勒·拉赫曼
+    winner: eu.frank
+    kid: 查理·馬特率軍攔下從伊比利北上的部隊。阿卜杜勒·拉赫曼戰死，部隊撤退，法蘭克軍留在當地。
+    detail: 日期常寫 10 月 10 日，也有其他說法。戰場在圖爾與普瓦捷之間，地圖用圖爾定位。
+    sources:
+      - 《754 年編年史》阿卜杜勒·拉赫曼高盧遠征段
+      - 《弗雷德加編年史續編》查理·馬特對安達盧斯軍作戰段
+    status: draft
+  - id: eu.739-berber-revolt
+    title: 北非柏柏人起事
+    type: politics
+    start: ~739-10
+    place: eu.tangier
+    importance: 2
+    sides:
+      - polity: eu.umayyad
+      - name: 柏柏起事者
+    kid: 一些柏柏人社群因稅收和待遇問題反抗總督。起事後，北非西部不再完全聽命於倭馬亞。
+    detail: 起事有 739 年末或 740 年說，採前者近似。各地方政權在之後陸續出現。
+    sources:
+      - 伊本·阿卜杜勒·哈卡姆《埃及與馬格里布征服史》馬伊薩拉起事段
+    status: draft
+  - id: eu.740-acronion
+    title: 阿克羅伊農戰役
+    type: battle
+    start: ~740-07
+    place: eu.afyonkarahisar
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.umayyad
+    winner: eu.east-rome
+    kid: 倭馬亞軍進入安納托利亞後分成幾隊。東羅馬皇帝帶兵在阿克羅伊農擊敗其中一支。
+    detail: 紀年多定為 740 年，交戰確月未定。
+    sources:
+      - 狄奧法內斯《編年史》世界紀年 6231 條
+    status: draft
+  - id: eu.741-martel
+    title: 查理·馬特死後由兩子分掌
+    type: succession
+    start: 741-10-22
+    place: eu.paris
+    importance: 2
+    sides:
+      - polity: eu.frank
+    kid: 查理·馬特死後，卡洛曼與丕平分頭主持法蘭克政務。當時他們仍使用宮相這個職位。
+    sources:
+      - 《弗雷德加編年史續編》查理·馬特去世與分治段
+    status: draft
+  - id: eu.750-zab
+    title: 大札卜河戰役
+    type: battle
+    start: 750-01
+    place: eu.great-zab
+    importance: 2
+    sides:
+      - polity: eu.abbasid
+      - polity: eu.umayyad
+    winner: eu.abbasid
+    kid: 阿拔斯軍在大札卜河擊敗末代倭馬亞哈里發。接下來，大馬士革等城陸續易手。
+    detail: 部分文獻採 1 月 25 日，先採一月的共同精度。各地易手另按進程記。
+    sources:
+      - 塔巴里《歷史》伊斯蘭曆 132 年條
+    status: draft
