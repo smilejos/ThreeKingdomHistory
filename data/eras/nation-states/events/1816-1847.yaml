@@ -1,0 +1,691 @@
+events:
+  - id: "eu.1816-munich-treaty"
+    type: "alliance"
+    title: "慕尼黑條約"
+    start: "1816-04-14"
+    place: "eu.munich"
+    importance: 2
+    sides:
+      - polity: "eu.austria"
+      - polity: "eu.bavaria"
+    kid: "巴伐利亞把薩爾斯堡交回奧地利，取得萊茵河西岸的部分土地。小鎮居民的政府隨著兩國交換領地而改變。"
+    sources:
+      - "奧地利與巴伐利亞《慕尼黑條約》，1816 年 4 月 14 日"
+    status: "draft"
+  - id: "eu.1816-mainz-hesse"
+    type: "politics"
+    title: "美因茲移交黑森"
+    start: "1816-07-08"
+    place: "eu.mainz"
+    importance: 3
+    sides:
+      - polity: "eu.hesse-darmstadt"
+      - polity: "eu.mainz-joint"
+    kid: "拿破崙戰敗後，美因茲先由盟軍共同管理，這時改由黑森大公國治理。"
+    sources:
+      - "《黑森邦史資訊系統》1816 年 7 月條目 https://www.lagis-hessen.de/en/subjects/browse/current/153/section/0/pageSize/50/sn/edb"
+    status: "draft"
+  - id: "eu.1816-two-sicilies"
+    type: "founding"
+    title: "兩西西里王國成立"
+    start: "1816-12-08"
+    place: "eu.naples"
+    importance: 2
+    sides:
+      - polity: "eu.two-sicilies"
+      - polity: "eu.naples"
+      - polity: "eu.sicily"
+    kid: "波旁王室把那不勒斯和西西里島的兩個王國正式合為一國，由那不勒斯管理。"
+    sources:
+      - "費迪南多一世《兩西西里王國基本法》，1816 年 12 月 8 日"
+    status: "draft"
+  - id: "eu.1819-peterloo"
+    type: "politics"
+    title: "彼得盧集會"
+    start: "1819-08-16"
+    place: "eu.manchester"
+    importance: 2
+    sides:
+      - name: "議會改革集會者"
+      - name: "地方騎兵"
+    kid: "大批民眾到曼徹斯特要求國會改革。騎兵奉命進入人群，造成死傷，改革的呼聲傳到全國。"
+    sources:
+      - "曼徹斯特中央圖書館藏彼得盧目擊者約翰・班傑明・史密斯書信"
+    status: "draft"
+  - id: "eu.1820-riego"
+    type: "politics"
+    title: "里耶戈起事"
+    start: "1820-01-01"
+    place: "eu.las-cabezas-de-san-juan"
+    importance: 2
+    sides:
+      - polity: "eu.spain"
+    kid: "西班牙軍官里耶戈要求國王恢復憲法。國王同意了，但幾年後法軍介入，他又拿回了大權。"
+    sources:
+      - "拉斐爾・德爾・里耶戈〈聖胡安鎮起事宣言〉，1820 年"
+    status: "draft"
+  - id: "eu.1821-greek-independence"
+    type: "politics"
+    title: "希臘獨立戰爭"
+    start: "1821-03"
+    end: "1830-02-03"
+    place: "eu.patras"
+    importance: 1
+    sides:
+      - name: "希臘起義者"
+      - polity: "eu.ottoman"
+    kid: "希臘各地出現反抗鄂圖曼統治的起事。起義者建立臨時政府，打了多年，才獲得國際承認。"
+    detail: "三月的起事分散在多地，地點用帕特雷作代表。通行的 3 月 25 日是紀念日，各地起事並非同日。伊普西蘭蒂斯已於公曆 3 月 6 日（儒略曆 2 月 22 日）越境進入摩爾達維亞。"
+    sources:
+      - "希臘國會〈憲政史〉，1821 年地方政府與臨時憲法 https://www.hellenicparliament.gr/en/vouli-ton-ellinon/to-politevma/syntagmatiki-istoria/"
+    status: "draft"
+  - id: "eu.1822-epidaurus"
+    type: "founding"
+    title: "希臘通過臨時憲法"
+    start: "1822-01-13"
+    place: "eu.epidaurus"
+    importance: 2
+    sides:
+      - polity: "eu.greek-provisional"
+      - polity: "eu.ottoman"
+    kid: "各地的希臘代表聚在一起，寫下第一部臨時憲法。戰事還在繼續，他們已開始組織自己的政府。"
+    detail: "採臨時憲法和共和政府成立日。原件日期為儒略曆 1 月 1 日，換算公曆 1 月 13 日。各地在 1821 年已各自起事與組織政府。"
+    sources:
+      - "《埃皮達魯斯臨時憲法》，序言及第一篇 https://pahellenicfoundation.org/2021/resources/Provisional-First-Constitution-of-Liberated-Hellas-1822-at-Epidavros.pdf"
+    status: "draft"
+  - id: "eu.1822-chios"
+    type: "politics"
+    title: "希俄斯島遭鎮壓"
+    start: "1822-04"
+    place: "eu.chios"
+    importance: 2
+    sides:
+      - polity: "eu.ottoman"
+      - name: "希俄斯島居民"
+    kid: "希臘起義擴及希俄斯島後，鄂圖曼軍隊登島鎮壓。許多居民被殺害、被俘或被迫逃離家園。"
+    sources:
+      - "英國駐士麥那領事弗朗西斯・韋里致倫敦公文，1822 年 4 月（英國國家檔案館 FO 78）"
+    status: "draft"
+  - id: "eu.1825-decembrists"
+    type: "politics"
+    title: "十二月黨人起事"
+    start: "1825-12-26"
+    place: "eu.saint-petersburg"
+    importance: 2
+    sides:
+      - name: "十二月黨人"
+      - polity: "eu.russia"
+    kid: "俄國換皇帝時，一些軍官到廣場要求改變統治方式。新皇帝尼古拉一世派兵鎮壓。"
+    detail: "當地儒略曆 12 月 14 日。參與者對君主立憲與建立共和的看法不同。"
+    sources:
+      - "尼古拉一世〈關於 12 月 14 日事件的宣言〉，1825 年"
+    status: "draft"
+  - id: "eu.1826-missolonghi"
+    type: "siege"
+    title: "邁索隆吉圍城"
+    start: "1826-04-22"
+    place: "eu.missolonghi"
+    importance: 2
+    sides:
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.egypt"
+        team: 1
+      - name: "希臘守軍"
+    winner: "eu.ottoman"
+    kid: "邁索隆吉被包圍近一年。糧食快吃完時，守軍和居民試著突圍，許多人沒能逃出去。"
+    detail: "採突圍夜為錨點，當地儒略曆 4 月 10 至 11 日，公曆 4 月 22 至 23 日。"
+    sources:
+      - "托馬斯・戈登《希臘革命史》，邁索隆吉最後圍城節"
+    status: "draft"
+  - id: "eu.1827-yerevan"
+    type: "siege"
+    title: "俄軍進入葉里溫"
+    start: "1827-10-13"
+    place: "eu.yerevan"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.erivan"
+    winner: "eu.russia"
+    kid: "俄軍攻下葉里溫要塞。隔年卡扎爾王朝簽約，把葉里溫割讓給俄國。"
+    detail: "俄方儒略曆 10 月 1 日。"
+    sources:
+      - "伊凡・帕斯克維奇葉里溫捷報，1827 年。《土庫曼恰伊條約》第三條"
+    status: "draft"
+  - id: "eu.1827-navarino"
+    type: "battle"
+    title: "納瓦里諾海戰"
+    start: "1827-10-20"
+    place: "eu.navarino"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.russia"
+        team: 1
+      - polity: "eu.ottoman"
+        team: 2
+      - polity: "eu.egypt"
+        team: 2
+    winner: "eu.britain"
+    kid: "英、法、俄艦隊進入港灣，和鄂圖曼、埃及聯合艦隊交戰。聯合艦隊失去許多船，希臘起義者獲得喘息。"
+    detail: "公曆 10 月 20 日，俄方儒略曆 10 月 8 日。"
+    sources:
+      - "愛德華・科德林頓致英國海軍部戰報，《倫敦公報》1827 年 11 月"
+    status: "draft"
+    routes:
+      - polity: "eu.britain"
+        kind: "naval"
+        path:
+          - - 21.54
+            - 36.86
+          - - 21.67
+            - 36.9
+          - "eu.navarino"
+        label: "聯軍入灣"
+  - id: "eu.1828-turkmenchay"
+    type: "alliance"
+    title: "土庫曼恰伊條約"
+    start: "1828-02-22"
+    place: "eu.torkamanchay"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - name: "伊朗卡扎爾王朝"
+    kid: "戰敗的伊朗承認俄國取得葉里溫和納希契凡。阿拉斯河成為兩國邊界的一部分。"
+    detail: "俄方儒略曆 2 月 10 日。"
+    sources:
+      - "《土庫曼恰伊條約》，1828 年，第三及第四條"
+    status: "draft"
+  - id: "eu.1829-adrianople"
+    type: "alliance"
+    title: "阿德里安堡條約"
+    start: "1829-09-14"
+    place: "eu.edirne"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.ottoman"
+    kid: "俄國迫使鄂圖曼接受停戰條件。條約確認塞爾維亞的權利，也讓俄國控制黑海東岸更多據點。"
+    detail: "俄方儒略曆 9 月 2 日。黑海東岸獲條約承認的權利與切爾克斯地區的實際控制仍有差距。"
+    sources:
+      - "《阿德里安堡條約》，1829 年，第四至第六及第十條"
+    status: "draft"
+  - id: "eu.1830-london-greece"
+    type: "founding"
+    title: "倫敦議定書承認希臘獨立"
+    start: "1830-02-03"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.britain"
+        team: 2
+      - polity: "eu.france"
+        team: 2
+      - polity: "eu.russia"
+        team: 2
+    kid: "英、法、俄承認希臘獨立。這時國界比現在小，希臘政府仍須和鄂圖曼談清邊界。"
+    sources:
+      - "希臘外交部檔案《倫敦議定書》，1830 年 2 月 3 日 https://200years.mfa.gr/en/international-treaties-en/"
+    status: "draft"
+  - id: "eu.1830-egypt-crete"
+    type: "politics"
+    title: "克里特交由埃及治理"
+    start: "~1830-07"
+    place: "eu.chania"
+    importance: 2
+    sides:
+      - polity: "eu.egypt"
+      - polity: "eu.ottoman"
+    kid: "鄂圖曼蘇丹請穆罕默德・阿里的政府管理克里特。島民接著面對新的稅制與行政安排。"
+    detail: "研究常從 1830 年算起。以當年中代表，未見兩格同日交接的文件。"
+    sources:
+      - "克里特歷史博物館〈建立新框架〉，埃及治理時期檔案導覽 https://www.crete-modernhistory.gr/en/orosimo/shaping-the-new-framework-political-changes-and-reforms/"
+    status: "draft"
+  - id: "eu.1830-capture-algiers"
+    type: "siege"
+    title: "法軍攻占阿爾及爾"
+    start: "1830-07-05"
+    place: "eu.algiers"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.algiers"
+    winner: "eu.france"
+    kid: "法軍攻下阿爾及爾，鄂圖曼的阿爾及爾總督投降。許多地方仍由原來的統治者或地方領袖掌管。"
+    sources:
+      - "阿爾及爾投降協定，1830 年 7 月 5 日 https://mjp.univ-perp.fr/constit/dz1830.htm"
+    status: "draft"
+  - id: "eu.1830-july-revolution"
+    type: "politics"
+    title: "七月革命與比利時獨立"
+    start: "1830-07-27"
+    end: "1830-10-04"
+    place: "eu.paris"
+    importance: 1
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.netherlands"
+      - polity: "eu.belgium"
+    kid: "法國人走上街頭，逼退查理十世。同年荷蘭聯合王國南部也爆發起義，組成比利時政府並宣布獨立。"
+    detail: "合卡以巴黎三日革命起算。布魯塞爾起事與宣獨另有事件。巴黎在 7 月 27 至 29 日爆發街壘戰。"
+    sources:
+      - "查理十世《七月敕令》，1830 年 7 月 25 日。比利時臨時政府獨立法令，1830 年 10 月 4 日"
+    status: "draft"
+  - id: "eu.1830-serbian-autonomy"
+    type: "politics"
+    title: "鄂圖曼承認塞爾維亞自治"
+    start: "1830-08"
+    place: "eu.kragujevac"
+    importance: 2
+    sides:
+      - polity: "eu.serbia"
+      - polity: "eu.ottoman"
+    kid: "蘇丹承認塞爾維亞自治，米洛什成為世襲君主。貝爾格勒等要塞仍有鄂圖曼守軍。"
+    detail: "八月採共同勢力表。敕令稍後才在塞爾維亞公開宣讀。"
+    sources:
+      - "鄂圖曼蘇丹塞爾維亞自治敕令，1830 年。米洛什世襲君主敕書"
+    status: "draft"
+  - id: "eu.1830-belgian-independence"
+    type: "founding"
+    title: "比利時宣布獨立"
+    start: "1830-10-04"
+    place: "eu.brussels"
+    importance: 2
+    sides:
+      - polity: "eu.belgium"
+      - polity: "eu.netherlands"
+    kid: "臨時政府宣布比利時獨立。荷蘭還沒同意，邊界也要經過好幾年的談判才定下來。"
+    sources:
+      - "比利時臨時政府獨立法令，1830 年 10 月 4 日"
+    status: "draft"
+  - id: "eu.1830-november-uprising"
+    type: "politics"
+    title: "波蘭十一月起義"
+    start: "1830-11-29"
+    end: "1831-10-21"
+    place: "eu.warsaw"
+    importance: 1
+    sides:
+      - polity: "eu.congress-poland"
+      - polity: "eu.russia"
+    kid: "華沙的軍校學生發動起義，國會也支持抵抗俄皇。俄軍隔年攻下華沙，波蘭人失去許多自治權。"
+    detail: "華沙用公曆 11 月 29 日，俄方資料為儒略曆 11 月 17 日。終點取扎莫希奇最後守軍投降。"
+    sources:
+      - "波蘭議會廢黜尼古拉一世決議，1831 年 1 月 25 日。波蘭數位圖書館藏起義公告"
+    status: "draft"
+  - id: "eu.1831-oran"
+    type: "politics"
+    title: "法軍在奧蘭建立駐地"
+    start: "1831-01"
+    place: "eu.oran"
+    importance: 3
+    sides:
+      - polity: "eu.france"
+    kid: "法軍接管奧蘭港。沿海港口的控制先改變，往內陸走則仍有地方軍隊抵抗。"
+    sources:
+      - "法國國防史檔案館，1 H 系列阿爾及利亞 1830–1848 年檔案，奧蘭占領"
+    status: "draft"
+  - id: "eu.1831-fall-warsaw"
+    type: "siege"
+    title: "俄軍攻入華沙"
+    start: "1831-09-06"
+    end: "1831-09-08"
+    place: "eu.warsaw"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.congress-poland"
+    winner: "eu.russia"
+    kid: "俄軍攻打華沙西邊的防線後進城。波蘭政府和一部分軍隊撤離，起義逐漸失敗。"
+    detail: "俄方儒略曆 8 月 25 至 27 日。華沙在 9 月 8 日由俄軍接收。"
+    sources:
+      - "伊凡・帕斯克維奇攻取華沙軍報，1831 年 9 月"
+    status: "draft"
+  - id: "eu.1831-egypt-levant"
+    type: "politics"
+    title: "埃及軍進入黎凡特"
+    start: "1831-11"
+    place: "eu.acre"
+    importance: 2
+    sides:
+      - polity: "eu.egypt"
+      - polity: "eu.ottoman"
+    kid: "埃及統治者穆罕默德・阿里派兒子領軍。軍隊先攻阿卡，接著控制大馬士革和黎凡特多處城鎮。"
+    sources:
+      - "阿拉伯史家米哈伊爾・米沙卡《見證近東史》，埃及入侵敘利亞段"
+    status: "draft"
+  - id: "eu.1831-canuts"
+    type: "politics"
+    title: "里昂絲織工起事"
+    start: "1831-11-21"
+    place: "eu.lyon"
+    importance: 2
+    sides:
+      - name: "里昂絲織工"
+      - polity: "eu.france"
+    kid: "里昂的絲織工想靠工資養家，要求訂出最低加工費。談判破裂後，工人起事，政府派兵進城。"
+    sources:
+      - "《工廠回聲報》首輪工人起事報導，1831 年 11–12 月"
+    status: "draft"
+  - id: "eu.1832-organic-statute"
+    type: "politics"
+    title: "俄皇改訂波蘭自治制度"
+    start: "1832-02-26"
+    place: "eu.warsaw"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.congress-poland"
+    kid: "俄皇公布新法，把波蘭王國納入帝國管理。原先的國會與軍隊被取消，但仍保留部分本地法律。"
+    detail: "當地俄方儒略曆 2 月 14 日。版圖取正式取消自治軍政，華沙實際在 1831 年 9 月已失守。"
+    sources:
+      - "尼古拉一世《波蘭王國組織章程》，1832 年 2 月"
+    status: "draft"
+  - id: "eu.1832-acre-siege"
+    type: "siege"
+    title: "埃及軍攻下阿卡"
+    start: "1832-05-27"
+    place: "eu.acre"
+    importance: 2
+    sides:
+      - polity: "eu.egypt"
+      - polity: "eu.ottoman"
+    winner: "eu.egypt"
+    kid: "埃及軍包圍阿卡數月後攻下港城，取得繼續向北的據點。黎凡特接下來有數年由埃及政府治理。"
+    detail: "日期採通行公曆。埃及軍的持續管治依各城進度分格。"
+    sources:
+      - "米哈伊爾・米沙卡《見證近東史》，阿卡陷落段"
+    status: "draft"
+  - id: "eu.1832-reform-act"
+    type: "politics"
+    title: "英國第一次國會改革"
+    start: "1832-06-07"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "英國把一些議席移給人口增多的工業城市，也讓更多有一定財產的男子可以投票。"
+    sources:
+      - "英國《1832 年人民代表法》，2 & 3 Will. IV c. 45"
+    status: "draft"
+  - id: "eu.1833-kutahya"
+    type: "politics"
+    title: "屈塔希亞安排"
+    start: "1833-05"
+    place: "eu.kutahya"
+    importance: 2
+    sides:
+      - polity: "eu.egypt"
+      - polity: "eu.ottoman"
+    kid: "蘇丹同意由埃及方面治理黎凡特。穆罕默德・阿里仍是蘇丹名下的地方統治者，卻能統管更廣的土地。"
+    detail: "條文與敕令的日期有差異。格圖以本月統一補齊尚無逐城交接日期的行政地區。"
+    sources:
+      - "《屈塔希亞安排》相關鄂圖曼任命敕令，1833 年 5 月"
+    status: "draft"
+  - id: "eu.1833-factory-act"
+    type: "politics"
+    title: "英國限制工廠童工"
+    start: "1833-08-28"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "紡織廠裡有很多孩子做長工。新法禁止多數未滿九歲的孩子進紡織廠，限制較大孩子的工時，並派人巡查。"
+    sources:
+      - "英國《1833 年工廠法》，3 & 4 Will. IV c. 103"
+    status: "draft"
+  - id: "eu.1834-poor-law"
+    type: "politics"
+    title: "英國修訂濟貧法"
+    start: "1834-08-14"
+    place: "eu.london"
+    importance: 3
+    sides:
+      - polity: "eu.britain"
+    kid: "英國把地方救濟集中管理。許多窮人必須進濟貧院才能得到幫助，夫妻和孩子常被分到不同地方。"
+    sources:
+      - "英國《1834 年濟貧法修正案》，4 & 5 Will. IV c. 76"
+    status: "draft"
+  - id: "eu.1835-tripoli-ottoman"
+    type: "politics"
+    title: "鄂圖曼收回的黎波里"
+    start: "1835-05"
+    place: "eu.tripoli"
+    importance: 2
+    sides:
+      - polity: "eu.ottoman"
+      - polity: "eu.tripoli"
+    kid: "鄂圖曼艦隊到達的黎波里，終結卡拉曼里家族的統治。蘇丹重新派官管理沿岸各地。"
+    sources:
+      - "英國駐的黎波里領事漢默・沃林頓往來文書，1835 年 5 月"
+    status: "draft"
+  - id: "eu.1837-tafna"
+    type: "alliance"
+    title: "塔夫納條約"
+    start: "1837-05-30"
+    place: "eu.tlemcen"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.abdelkader"
+    kid: "法軍和阿卜杜勒・卡德爾暫停交戰。條約把特萊姆森交給他，也讓法國繼續控制部分港口。"
+    sources:
+      - "《塔夫納條約》，1837 年，第 2–4 條 https://mjp.univ-perp.fr/constit/dz1830.htm"
+    status: "draft"
+  - id: "eu.1837-constantine"
+    type: "siege"
+    title: "法軍攻取君士坦丁城"
+    start: "1837-10-13"
+    place: "eu.constantine"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.constantine-bey"
+    winner: "eu.france"
+    kid: "法軍第二次進攻君士坦丁城，攻破城防。艾哈邁德貝伊離開城內，仍在其他地方繼續抵抗。"
+    sources:
+      - "法國國防史檔案館 1 H 系列，1837 年君士坦丁城遠征與攻城文件"
+    status: "draft"
+  - id: "eu.1838-peoples-charter"
+    type: "politics"
+    title: "英國公布《人民憲章》"
+    start: "1838-05"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - name: "憲章運動者"
+    kid: "工人團體公布六項要求，希望成年男子都有投票權，也希望投票時不用公開自己選了誰。"
+    sources:
+      - "倫敦工人協會《人民憲章》，1838 年"
+    status: "draft"
+  - id: "eu.1839-belgium-london"
+    type: "alliance"
+    title: "荷蘭正式承認比利時"
+    start: "1839-04-19"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.netherlands"
+      - polity: "eu.belgium"
+      - polity: "eu.luxembourg"
+    kid: "荷蘭和比利時同意新邊界，部分盧森堡和林堡地區被劃分。列強共同承認比利時是中立國。"
+    sources:
+      - "《倫敦條約》，1839 年，第 1–7 條"
+    status: "draft"
+  - id: "eu.1840-london-convention"
+    type: "alliance"
+    title: "列強要求埃及撤出黎凡特"
+    start: "1840-07-15"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.austria"
+        team: 1
+      - polity: "eu.russia"
+        team: 1
+      - polity: "eu.prussia"
+        team: 1
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.egypt"
+    kid: "英國等列強和鄂圖曼約定，埃及統治家族可以留在埃及，但必須交出黎凡特。"
+    sources:
+      - "《倫敦公約》，1840 年 7 月 15 日"
+    status: "draft"
+  - id: "eu.1840-acre-retaken"
+    type: "battle"
+    title: "盟軍攻取阿卡"
+    start: "1840-11-03"
+    place: "eu.acre"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.austria"
+        team: 1
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.egypt"
+    winner: "eu.ottoman"
+    kid: "英國、奧地利與鄂圖曼等方的艦隊攻下阿卡。埃及軍開始失去沿海據點，統治也逐步瓦解。"
+    sources:
+      - "羅伯特・斯托普福德致英國海軍部阿卡戰報，《倫敦公報》1840 年 12 月"
+    status: "draft"
+  - id: "eu.1841-egypt-firman"
+    type: "politics"
+    title: "埃及取得世襲統治權"
+    start: "1841-02-13"
+    place: "eu.constantinople"
+    importance: 2
+    sides:
+      - polity: "eu.egypt"
+      - polity: "eu.ottoman"
+    kid: "埃及撤出黎凡特後，蘇丹承認穆罕默德・阿里的家族可以世襲統治埃及。埃及仍屬鄂圖曼的宗主權下。"
+    sources:
+      - "鄂圖曼蘇丹〈授予穆罕默德・阿里世襲埃及的敕令〉，1841 年 2 月 13 日"
+    status: "draft"
+  - id: "eu.1842-tlemcen-retaken"
+    type: "politics"
+    title: "法軍重新占領特萊姆森"
+    start: "1842-01"
+    place: "eu.tlemcen"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.abdelkader"
+    kid: "法軍再次進入特萊姆森。阿卜杜勒・卡德爾失去重要據點，仍帶著部隊在別處抵抗。"
+    sources:
+      - "法國國防史檔案館，1 H 系列 1842 年 1 月特萊姆森遠征檔 https://www.servicehistorique.sga.defense.gouv.fr/sites/default/files/notices_files/SHDGR_INV_1H_1_A_93.pdf"
+    status: "draft"
+  - id: "eu.1845-irish-famine"
+    type: "politics"
+    title: "愛爾蘭大饑荒"
+    start: "1845-09"
+    end: "~1852-07"
+    place: "eu.dublin"
+    importance: 1
+    sides:
+      - polity: "eu.britain"
+    kid: "馬鈴薯接連染病，許多靠它維生的家庭陷入飢餓。救濟不足，很多人死於飢餓或疾病，也有很多人離鄉。"
+    detail: "9 月是 1845 年首波疫病報告的月份。終點表傳統分期，饑荒各地結束時間不同。"
+    sources:
+      - "愛爾蘭國家檔案館藏饑荒救濟委員會檔案 RLFC/2 https://nationalarchives.ie/help-with-research/research-guides/famine-records-distress-papers-and-the-relief-commission/"
+    status: "draft"
+  - id: "eu.1846-krakow-revolt"
+    type: "politics"
+    title: "克拉科夫起事"
+    start: "1846-02-22"
+    place: "eu.krakow"
+    importance: 2
+    sides:
+      - name: "波蘭起義者"
+      - polity: "eu.austria"
+    kid: "波蘭起義者想建立新的政府，也承諾改革農民受的束縛。起事很快失敗，克拉科夫後來被奧地利吞併。"
+    sources:
+      - "波蘭革命政府〈告波蘭人民書〉，1846 年 2 月 22 日"
+    status: "draft"
+  - id: "eu.1846-corn-laws"
+    type: "politics"
+    title: "英國廢除穀物法"
+    start: "1846-06-26"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "英國決定逐步取消限制進口穀物的關稅。支持者希望麵包便宜些，地主則擔心本地農產品更難賣。"
+    sources:
+      - "英國《1846 年穀物進口法》，9 & 10 Vict. c. 22"
+    status: "draft"
+  - id: "eu.1846-krakow-annexed"
+    type: "politics"
+    title: "奧地利併入克拉科夫"
+    start: "1846-11-16"
+    place: "eu.krakow"
+    importance: 2
+    sides:
+      - polity: "eu.austria"
+      - polity: "eu.cracow"
+    kid: "起義失敗後，俄、普、奧同意結束自由市的地位，克拉科夫正式成為奧地利的一部分。"
+    sources:
+      - "奧地利皇帝斐迪南一世克拉科夫併入敕書，1846 年 11 月"
+    status: "draft"
+  - id: "eu.1847-soup-kitchens"
+    type: "politics"
+    title: "愛爾蘭設救濟廚房"
+    start: "1847-02-26"
+    place: "eu.dublin"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "飢荒最重的那年，政府設立救濟廚房發放食物，讓數以百萬計的居民得到暫時的幫助。"
+    sources:
+      - "英國《1847 年臨時救濟法》，10 Vict. c. 7。愛爾蘭救濟委員會 RLFC/2"
+    status: "draft"
+  - id: "eu.1847-irish-emigration"
+    type: "migration"
+    title: "饑荒中的愛爾蘭家庭渡海"
+    start: "1847-05"
+    place: "eu.cove"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "家鄉缺糧又失去工作，許多愛爾蘭家庭搭船去北美。不少乘客抵達前就病倒，加拿大檢疫站也擠滿了人。"
+    detail: "五月為魁北克饑荒移民船抵達的起始季節。科夫是示意出發港之一，各船起訖港不同。"
+    sources:
+      - "加拿大格羅斯島 1847 年檢疫與死亡登記。愛爾蘭救濟委員會 1847 年通信"
+    status: "draft"
+    routes:
+      - polity: "eu.britain"
+        kind: "migration"
+        path:
+          - "eu.cove"
+          - - -8.2
+            - 51.57
+          - - -10.22
+            - 51.29
+          - - -17.8
+            - 51.78
+          - - -24
+            - 50.72
+        label: "出發往北美"
+  - id: "eu.1847-sonderbund"
+    type: "politics"
+    title: "瑞士分離同盟戰爭"
+    start: "1847-11-03"
+    end: "1847-11-29"
+    place: "eu.lucerne"
+    importance: 2
+    sides:
+      - polity: "eu.swiss"
+      - name: "分離同盟七邦"
+    kid: "七個天主教為主的邦與瑞士其他邦發生衝突。邦聯軍很快獲勝，隔年各邦建立更緊密的聯邦。"
+    sources:
+      - "瑞士邦聯議會解散分離同盟與出兵決議，1847 年。杜福爾軍務報告"
+    status: "draft"

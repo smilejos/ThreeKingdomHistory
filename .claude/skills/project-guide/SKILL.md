@@ -35,7 +35,7 @@ description: 互動歷史地圖專案的交接手冊：專案目標、已確定�
   - 希臘城邦 `greek-poleis`（約前 800–前 338，201 筆事件；2026-12-04 Codex 初稿＋Claude 審查，全部 draft）：二十多個主要城邦各有顏色，其餘合用「其他希臘城邦」；同盟裡仍自治的城邦用盟主的淡色。
   - 亞歷山大與希臘化時代 `hellenistic`（前 336–前 146，207 筆事件；2026-12-04 Codex 初稿＋Claude 審查，全部 draft）：遠征逐年推進，繼業者依實際控制分色。
   - **476–2000 各期的接縫與共用勢力**：`data/seams/eu/`（8 個交接月份的 559 格歸屬＋ `polities.yaml` 勢力 ID、顏色、國號、起訖，不參與編譯）。8 個時期分開製作，起點與終點版圖、勢力 ID 與顏色都以這裡為準；要改接縫先改這裡，再改前後兩期。
-  - 中世紀前期 `early-medieval`（476–1001，192 筆）、中世紀後期 `late-medieval`（1001–1453，226 筆）、文藝復興與宗教改革 `renaissance`（1453–1648，231 筆）：2026-12-04 Codex 初稿＋Claude 審查，全部 draft。`meta.land_only: true`＝沒有土地的勢力不插旗、不列圖例（歐洲小國興滅頻繁）。
+  - 中世紀前期 `early-medieval`（476–1001，192 筆）、中世紀後期 `late-medieval`（1001–1453，226 筆）、文藝復興與宗教改革 `renaissance`（1453–1648，231 筆）、王權與啟蒙 `absolutism`（1648–1789，205 筆）、工業與民族國家 `nation-states`（1815–1914，220 筆）：2026-12-04 Codex 初稿＋Claude 審查，全部 draft。`meta.land_only: true`＝沒有土地的勢力不插旗、不列圖例（歐洲小國興滅頻繁）。
   - **歐洲 476 年以後的顏色**：同一個勢力每一期同色。`npx tsx tools/recolor-eu.ts`（先 `npm run data`）找出相鄰撞色、只改小勢力，`--write` 一次改寫各期與 `data/seams/eu/polities.yaml`；大國固定色寫在檔案的 `FIXED`。
   - 疆界對照資料：Cliopatria（CC BY 4.0，各年代政權範圍，可產生版圖初稿但**不能照抄**，例如它把圖拉真的美索不達米亞畫到 126 年）、AWMC（ODbL，羅馬行省界線，沒有省名）。Euratlas、CShapes、歐盟 NUTS 有取用或非商業限制，不用。
   - 待討論：神聖羅馬帝國畫一色或分開畫；遠洋航線超出地圖怎麼辦。

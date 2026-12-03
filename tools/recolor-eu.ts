@@ -63,9 +63,9 @@ const rest = clashes(); console.log(rest.length ? `仍太接近（多半是兩�
 if (write) {
   const files = [sharedFile, ...fs.readdirSync('data/eras').map((e) => `data/eras/${e}/polities.yaml`).filter((f) => fs.existsSync(f))];
   for (const f of files) {
-    const src = fs.readFileSync(f, 'utf8'); if (!/id: eu\./.test(src)) continue;
-    const era = f.split('/')[2]; if (f !== sharedFile && !/unit_set: europe\b/.test(fs.readFileSync(`data/eras/${era}/meta.yaml`, 'utf8'))) continue;
-    let cur = ''; const out = src.split('\n').map((l) => { const m = /(?:^|[\s{-])id: (eu\.[\w-]+)/.exec(l); if (m) cur = m[1]; return cur && color[R(cur)] && /color:/.test(l) ? l.replace(/color: ["']?#[0-9A-Fa-f]{6}["']?/, `color: "${color[R(cur)]}"`) : l; }).join('\n');
+    const src = fs.readFileSync(f, 'utf8'); if (!/id: ["']?eu\./.test(src)) continue;
+    const era = f.split('/')[2]; if (f !== sharedFile && !/unit_set: ["']?europe\b/.test(fs.readFileSync(`data/eras/${era}/meta.yaml`, 'utf8'))) continue;
+    let cur = ''; const out = src.split('\n').map((l) => { const m = /(?:^|[\s{-])id: ["']?(eu\.[\w-]+)/.exec(l); if (m) cur = m[1]; return cur && color[R(cur)] && /color:/.test(l) ? l.replace(/color: ["']?#[0-9A-Fa-f]{6}["']?/, `color: "${color[R(cur)]}"`) : l; }).join('\n');
     if (out !== src) fs.writeFileSync(f, out);
   }
 }

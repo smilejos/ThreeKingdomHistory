@@ -1,0 +1,894 @@
+events:
+  - id: "eu.1848-sicilian-revolution"
+    type: "founding"
+    title: "西西里成立革命政府"
+    start: "1848-01-12"
+    end: "1849-05-15"
+    place: "eu.palermo"
+    importance: 2
+    sides:
+      - polity: "eu.sicily-revolutionary"
+      - polity: "eu.two-sicilies"
+    kid: "巴勒摩起義後，西西里人重開議會，想恢復自己的憲法與政府。王國軍隊隔年奪回巴勒摩。"
+    detail: "起始採巴勒摩起事。臨時委員會 1 月下旬成立，議會 3 月開會。墨西拿堡始終有王國駐軍。"
+    sources:
+      - "巴勒摩國家檔案館《卡塔內奧文件》，1848 年西西里議會與臨時政府檔案 https://saassipa.cultura.gov.it/wp-content/uploads/2024/11/139-Carte-Cattaneo-1.pdf#page=20"
+    status: "draft"
+  - id: "eu.1848-revolutions"
+    type: "politics"
+    title: "歐洲 1848 年革命"
+    start: "1848-02-22"
+    end: "1849-08-13"
+    place: "eu.paris"
+    importance: 1
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.austria"
+      - polity: "eu.prussia"
+    kid: "巴黎、維也納、柏林等城接連起事。有人要求選舉和憲法，有人希望建立自己的國家。各地結果各不相同。"
+    detail: "以巴黎二月革命起算，終點取匈牙利主力投降。巴勒摩更早於 1 月 12 日起事。"
+    sources:
+      - "法國臨時政府〈告法國人民書〉，《箴言報》1848 年 2 月。法蘭克福國民議會議事錄"
+    status: "draft"
+  - id: "eu.1848-milan-five-days"
+    type: "battle"
+    title: "米蘭五日革命"
+    start: "1848-03-18"
+    end: "1848-03-22"
+    place: "eu.milan"
+    importance: 2
+    sides:
+      - name: "米蘭起義者"
+      - polity: "eu.austria"
+    winner: "米蘭起義者"
+    kid: "米蘭人築起街壘，迫使奧地利守軍退出。薩丁尼亞隨後參戰，奧軍同年又打回米蘭。"
+    sources:
+      - "卡洛・卡塔內奧《1848 年米蘭起義及其後的戰爭》，五日革命章"
+    status: "draft"
+  - id: "eu.1848-san-marco"
+    type: "founding"
+    title: "威尼斯成立聖馬可共和國"
+    start: "1848-03-22"
+    place: "eu.venice"
+    importance: 2
+    sides:
+      - polity: "eu.san-marco"
+      - polity: "eu.austria"
+    kid: "威尼斯起義者接管城市，宣布共和。奧地利軍最後圍困威尼斯，這個共和國維持了一年多。"
+    sources:
+      - "達尼埃萊・馬寧及威尼斯臨時政府共和公告，1848 年 3 月 22 日"
+    status: "draft"
+  - id: "eu.1848-hungary-april-laws"
+    type: "politics"
+    title: "匈牙利四月法案"
+    start: "1848-04-11"
+    place: "eu.bratislava"
+    importance: 2
+    sides:
+      - polity: "eu.hungary-revolutionary"
+      - polity: "eu.austria"
+    kid: "匈牙利有了向國會負責的政府，農民也免除原先對地主的一些義務。幾個月後，政府與奧地利朝廷交戰。"
+    detail: "本筆採國王在普雷斯堡御准改革法案之日。長期可判定的格先分色。戰場和其他地區的控制快速變化。"
+    sources:
+      - "匈牙利國家檔案館，1848–1849 年部會文件 https://mnl.gov.hu/angol/mnl/ol/archives_of_the_ministry_of_1848_1849"
+    status: "draft"
+  - id: "eu.1848-frankfurt-parliament"
+    type: "politics"
+    title: "法蘭克福國民議會開會"
+    start: "1848-05-18"
+    place: "eu.frankfurt"
+    importance: 2
+    sides:
+      - name: "法蘭克福國民議會"
+    kid: "德意志各地選出代表，到法蘭克福討論共同的憲法。代表們對統一後該包括哪些地方各有想法。"
+    sources:
+      - "法蘭克福國民議會，《第一場會議速記錄》，1848 年 5 月 18 日"
+    status: "draft"
+  - id: "eu.1848-swiss-constitution"
+    type: "founding"
+    title: "瑞士通過聯邦憲法"
+    start: "1848-09-12"
+    place: "eu.bern"
+    importance: 2
+    sides:
+      - polity: "eu.swiss"
+    kid: "瑞士各邦建立聯邦政府，讓中央處理外交等共同事務，各邦仍保有自己的權力。"
+    sources:
+      - "《瑞士聯邦憲法》，1848 年 9 月 12 日 https://www.fedlex.admin.ch/eli/cc/1/3_3_3/fr"
+    status: "draft"
+  - id: "eu.1849-roman-republic"
+    type: "founding"
+    title: "羅馬共和國成立"
+    start: "1849-02-09"
+    place: "eu.rome"
+    importance: 2
+    sides:
+      - name: "羅馬共和國"
+      - polity: "eu.papal"
+    kid: "教宗離開羅馬後，議會宣布共和。幾個月後法軍攻進羅馬，教宗政府恢復統治。"
+    detail: "短期政權由事件呈現。"
+    sources:
+      - "《羅馬共和國成立基本法令》，1849 年 2 月 9 日"
+    status: "draft"
+  - id: "eu.1849-novara"
+    type: "battle"
+    title: "諾瓦拉之戰"
+    start: "1849-03-23"
+    place: "eu.novara"
+    importance: 2
+    sides:
+      - polity: "eu.austria"
+      - polity: "eu.savoy"
+    winner: "eu.austria"
+    kid: "薩丁尼亞再次進攻奧地利卻戰敗。國王卡洛・阿爾貝托退位，由兒子維托里奧・埃馬努埃萊二世繼位。"
+    sources:
+      - "《維尼亞萊停戰協定》，1849 年 3 月 24 日。拉德茨基諾瓦拉戰報"
+    status: "draft"
+  - id: "eu.1849-frankfurt-constitution"
+    type: "politics"
+    title: "法蘭克福議會通過憲法"
+    start: "1849-03-28"
+    place: "eu.frankfurt"
+    importance: 2
+    sides:
+      - name: "法蘭克福國民議會"
+      - polity: "eu.prussia"
+    kid: "代表寫好憲法並推舉普魯士國王當皇帝。國王拒絕接受，憲法沒有成為各邦共同遵守的法律。"
+    sources:
+      - "《德意志帝國憲法》，1849 年 3 月 28 日。腓特烈・威廉四世答覆議會代表團"
+    status: "draft"
+  - id: "eu.1849-hungary-independence"
+    type: "founding"
+    title: "匈牙利國會宣布獨立"
+    start: "1849-04-14"
+    place: "eu.debrecen"
+    importance: 2
+    sides:
+      - polity: "eu.hungary-revolutionary"
+      - polity: "eu.austria"
+    kid: "匈牙利國會宣布脫離哈布斯堡統治，由科蘇特主持政府。奧地利向俄國求援，兩國隨後出兵。"
+    sources:
+      - "匈牙利國會《獨立宣言》，1849 年 4 月 14 日"
+    status: "draft"
+  - id: "eu.1849-vilagos"
+    type: "surrender"
+    title: "匈牙利主力在維拉戈什投降"
+    start: "1849-08-13"
+    place: "eu.siria"
+    importance: 2
+    sides:
+      - name: "匈牙利革命軍"
+      - polity: "eu.russia"
+        team: 2
+      - polity: "eu.austria"
+        team: 2
+    kid: "奧地利與俄國大軍夾擊匈牙利，匈牙利主力向俄軍投降。哈布斯堡重新控制匈牙利大部分地區。"
+    detail: "俄軍儒略曆 8 月 1 日。地點今在羅馬尼亞。"
+    sources:
+      - "阿圖爾・戈爾蓋《我在匈牙利的生涯與作為》，維拉戈什投降節"
+    status: "draft"
+  - id: "eu.1849-venice-surrender"
+    type: "surrender"
+    title: "威尼斯向奧地利投降"
+    start: "1849-08-22"
+    place: "eu.venice"
+    importance: 2
+    sides:
+      - polity: "eu.san-marco"
+      - polity: "eu.austria"
+    kid: "威尼斯被包圍，又遇上疾病和食物短缺。共和政府同意投降，奧地利軍隨後接管城市。"
+    sources:
+      - "威尼斯投降議定書，1849 年 8 月 22 日"
+    status: "draft"
+  - id: "eu.1853-crimean-war"
+    type: "politics"
+    title: "克里米亞戰爭"
+    start: "1853-10-04"
+    end: "1856-03-30"
+    place: "eu.sevastopol"
+    importance: 1
+    sides:
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.russia"
+    kid: "鄂圖曼與俄國開戰，英法等國也加入。戰火燒到克里米亞，許多士兵在戰鬥中或因疾病而死。"
+    detail: "以宣戰起算，俄軍較早進占兩公國，主要攻城在 1854–1855 年。圖釘放戰事核心塞瓦斯托波爾。"
+    sources:
+      - "鄂圖曼對俄戰爭公告，1853 年 10 月。《巴黎條約》，1856 年 3 月 30 日 https://resources.ials.sas.ac.uk/flare/733388"
+    status: "draft"
+  - id: "eu.1855-sevastopol"
+    type: "siege"
+    title: "塞瓦斯托波爾圍城結束"
+    start: "1855-09-08"
+    place: "eu.sevastopol"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.russia"
+    winner: "eu.france"
+    kid: "包圍將近一年後，法軍攻下主要防禦工事。俄軍撤出港城南邊，戰爭開始接近尾聲。"
+    detail: "俄方儒略曆 8 月 27 日。盟軍控制南區，依短期撤出規則保留俄色。"
+    sources:
+      - "佩利西耶攻取馬拉科夫戰報，《箴言報》1855 年 9 月"
+    status: "draft"
+  - id: "eu.1856-paris-treaty"
+    type: "alliance"
+    title: "巴黎條約結束克里米亞戰爭"
+    start: "1856-03-30"
+    place: "eu.paris"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+        team: 1
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.ottoman"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.russia"
+    kid: "各國在巴黎簽約，暫時限制黑海軍事活動。俄國把南比薩拉比亞的一部分交給摩爾達維亞。"
+    sources:
+      - "《巴黎條約》，1856 年，第 11–14、20–22 條 https://resources.ials.sas.ac.uk/flare/733388"
+    status: "draft"
+  - id: "eu.1859-cuza"
+    type: "succession"
+    title: "庫扎成為兩公國共同君主"
+    start: "1859-02-05"
+    place: "eu.bucharest"
+    importance: 2
+    sides:
+      - polity: "eu.moldavia"
+      - polity: "eu.wallachia"
+    kid: "摩爾達維亞選庫扎當君主，瓦拉幾亞也選了他。兩地先共用一位君主，後來才合成一個政府。"
+    detail: "瓦拉幾亞選舉為儒略曆 1 月 24 日。摩爾達維亞在公曆 1 月 17 日（儒略曆 1 月 5 日）先選。"
+    sources:
+      - "瓦拉幾亞選舉議會〈庫扎當選紀錄〉，1859 年"
+    status: "draft"
+  - id: "eu.1859-tuscany-provisional"
+    type: "politics"
+    title: "托斯卡尼更換政府"
+    start: "1859-04-27"
+    place: "eu.florence"
+    importance: 2
+    sides:
+      - polity: "eu.tuscany-provisional"
+      - polity: "eu.florence"
+    kid: "托斯卡尼大公離開佛羅倫斯。地方臨時政府接手，之後舉行投票，決定是否加入薩丁尼亞。"
+    sources:
+      - "托斯卡尼臨時政府 1859 年 4 月 27 日公告與政令"
+    status: "draft"
+  - id: "eu.1859-magenta"
+    type: "battle"
+    title: "馬真塔之戰"
+    start: "1859-06-04"
+    place: "eu.magenta"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.austria"
+    winner: "eu.france"
+    kid: "法國與薩丁尼亞聯軍擊退奧軍，幾天後進入米蘭。倫巴底的統治從此逐步交到薩丁尼亞手中。"
+    sources:
+      - "拿破崙三世馬真塔戰報及米蘭告示，《箴言報》1859 年 6 月"
+    status: "draft"
+  - id: "eu.1859-modena-provisional"
+    type: "politics"
+    title: "摩德納公爵離開"
+    start: "1859-06-11"
+    place: "eu.modena"
+    importance: 3
+    sides:
+      - polity: "eu.central-italy"
+      - polity: "eu.ferrara"
+    kid: "戰局對奧地利不利，摩德納公爵離開首都。各城成立臨時政府，開始商量合併。"
+    sources:
+      - "摩德納臨時政府 1859 年 6 月公告。法里尼 1859 年 9 月政令"
+    status: "draft"
+  - id: "eu.1859-solferino"
+    type: "battle"
+    title: "索爾費里諾之戰"
+    start: "1859-06-24"
+    place: "eu.solferino"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.austria"
+    winner: "eu.france"
+    kid: "法國和薩丁尼亞打敗奧軍。傷兵多到來不及救，目睹現場的杜南後來推動成立紅十字會。"
+    sources:
+      - "亨利・杜南《索爾費里諾回憶錄》，1862 年"
+    status: "draft"
+  - id: "eu.1859-villafranca"
+    type: "alliance"
+    title: "維拉弗蘭卡停戰"
+    start: "1859-07-11"
+    place: "eu.villafranca-di-verona"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.austria"
+    kid: "拿破崙三世與奧地利皇帝議和，約定把倫巴底經法國轉交薩丁尼亞。威尼斯仍在奧地利皇帝治下。"
+    sources:
+      - "《維拉弗蘭卡停戰初約》，1859 年 7 月 11 日"
+    status: "draft"
+  - id: "eu.1859-zurich-treaty"
+    type: "alliance"
+    title: "蘇黎世條約確認倫巴底轉手"
+    start: "1859-11-10"
+    place: "eu.zurich"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+        team: 1
+      - polity: "eu.savoy"
+        team: 1
+      - polity: "eu.austria"
+    kid: "法國、奧地利與薩丁尼亞簽下正式條約。薩丁尼亞得到倫巴底大部分地區，曼圖亞要塞仍由奧地利守著。"
+    sources:
+      - "《蘇黎世條約》，1859 年 11 月 10 日，奧法條約第 4 條及法薩條約"
+    status: "draft"
+  - id: "eu.1860-emilia-annexed"
+    type: "politics"
+    title: "艾米利亞併入薩丁尼亞"
+    start: "1860-03-18"
+    place: "eu.bologna"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.central-italy"
+    kid: "公民投票後，帕爾馬、摩德納和羅馬涅等地加入薩丁尼亞王國。義大利中北部的版圖開始連成一片。"
+    sources:
+      - "薩丁尼亞王室第 4004 號政令，1860 年 3 月 18 日"
+    status: "draft"
+  - id: "eu.1860-tuscany-annexed"
+    type: "politics"
+    title: "托斯卡尼併入薩丁尼亞"
+    start: "1860-03-22"
+    place: "eu.florence"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.tuscany-provisional"
+    kid: "托斯卡尼投票後加入薩丁尼亞王國。佛羅倫斯的地方政府交出獨立的行政權。"
+    sources:
+      - "薩丁尼亞王室第 4014 號政令，1860 年 3 月 22 日"
+    status: "draft"
+  - id: "eu.1860-turin-treaty"
+    type: "alliance"
+    title: "杜林條約"
+    start: "1860-03-24"
+    place: "eu.turin"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.france"
+    kid: "薩丁尼亞承諾把薩伏依和尼斯交給法國。兩地投票後，法國在六月接收。"
+    sources:
+      - "《杜林條約》，1860 年 3 月 24 日。法國薩伏依接收公告"
+    status: "draft"
+  - id: "eu.1860-thousand-landing"
+    type: "politics"
+    title: "加里波底千人遠征登陸"
+    start: "1860-05-11"
+    place: "eu.marsala"
+    importance: 2
+    sides:
+      - name: "千人遠征隊"
+      - polity: "eu.two-sicilies"
+    kid: "加里波底帶著志願軍登陸西西里，加入當地反對波旁王室的戰事。隨後有更多人響應。"
+    sources:
+      - "加里波底《回憶錄》，馬爾薩拉登陸與西西里篇"
+    status: "draft"
+    routes:
+      - polity: "eu.savoy"
+        kind: "naval"
+        path:
+          - "eu.genoa"
+          - - 8.98
+            - 43.7
+          - - 10.02
+            - 42.7
+          - - 10.79
+            - 40.34
+          - - 11.6
+            - 38.04
+          - "eu.marsala"
+        label: "千人赴西西里"
+  - id: "eu.1860-palermo"
+    type: "battle"
+    title: "加里波底攻入巴勒摩"
+    start: "1860-05-27"
+    place: "eu.palermo"
+    importance: 2
+    sides:
+      - name: "千人遠征隊"
+      - polity: "eu.two-sicilies"
+    winner: "千人遠征隊"
+    kid: "加里波底與城內起義者進入巴勒摩，後來與守軍達成停火。這讓他能逐步接管西西里。"
+    detail: "波旁守軍撤離和行政接管在 6 月，部分西西里沿岸據點更晚。"
+    sources:
+      - "巴勒摩停戰協議，1860 年 5 月 30 日。加里波底《回憶錄》巴勒摩節"
+    status: "draft"
+  - id: "eu.1860-savoy-nice-transfer"
+    type: "politics"
+    title: "尼斯與薩伏依移交法國"
+    start: "1860-06-14"
+    place: "eu.nice"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.savoy"
+    kid: "投票後，尼斯與薩伏依正式交給法國。居民由另一個國家管理，原有的地方生活並未一下子消失。"
+    sources:
+      - "1860 年 6 月 14 日尼斯與薩伏依移交議定書"
+    status: "draft"
+  - id: "eu.1860-garibaldi-naples"
+    type: "politics"
+    title: "加里波底進入那不勒斯"
+    start: "1860-09-07"
+    place: "eu.naples"
+    importance: 2
+    sides:
+      - polity: "eu.garibaldi-government"
+      - polity: "eu.two-sicilies"
+    kid: "兩西西里國王離開那不勒斯後，加里波底進城接掌政府。國王仍在北邊的要塞繼續抵抗。"
+    sources:
+      - "加里波底《回憶錄》，進入那不勒斯節。1860 年 9 月那不勒斯獨裁政府政令"
+    status: "draft"
+  - id: "eu.1860-castelfidardo"
+    type: "battle"
+    title: "卡斯泰爾菲達爾多之戰"
+    start: "1860-09-18"
+    place: "eu.castelfidardo"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.papal"
+    winner: "eu.savoy"
+    kid: "薩丁尼亞軍擊敗教宗軍，隨後取得馬爾凱與翁布里亞大部分地區。羅馬仍在教宗手中。"
+    sources:
+      - "薩丁尼亞將領恩里科・恰爾迪尼戰報，1860 年 9 月"
+    status: "draft"
+  - id: "eu.1860-southern-annexation"
+    type: "politics"
+    title: "義大利南方併入薩丁尼亞"
+    start: "1860-12-17"
+    place: "eu.naples"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.two-sicilies"
+    kid: "南方投票支持合併後，薩丁尼亞政府正式接納兩西西里多數地區。波旁王室仍守著少數要塞。"
+    sources:
+      - "薩丁尼亞王室第 4498、4499 號兼併政令，1860 年 12 月 17 日"
+    status: "draft"
+  - id: "eu.1860-papal-provinces-annexed"
+    type: "politics"
+    title: "馬爾凱與翁布里亞併入薩丁尼亞"
+    start: "1860-12-17"
+    place: "eu.ancona"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.papal"
+    kid: "馬爾凱與翁布里亞先由薩丁尼亞軍接管，投票後正式加入薩丁尼亞。教宗仍保有羅馬及周圍土地。"
+    sources:
+      - "薩丁尼亞王室第 4500、4501 號政令，1860 年 12 月 17 日"
+    status: "draft"
+  - id: "eu.1861-gaeta"
+    type: "siege"
+    title: "加埃塔投降"
+    start: "1861-02-13"
+    place: "eu.gaeta"
+    importance: 2
+    sides:
+      - polity: "eu.savoy"
+      - polity: "eu.two-sicilies"
+    winner: "eu.savoy"
+    kid: "薩丁尼亞軍包圍兩西西里王室堅守的加埃塔。國王弗朗切斯科二世最後投降，離開要塞。"
+    sources:
+      - "《加埃塔投降議定書》，1861 年 2 月 13 日"
+    status: "draft"
+  - id: "eu.1861-emancipation"
+    type: "politics"
+    title: "俄國廢除農奴制"
+    start: "1861-03-03"
+    place: "eu.saint-petersburg"
+    importance: 1
+    sides:
+      - polity: "eu.russia"
+    kid: "沙皇亞歷山大二世讓農奴取得人身自由。很多農民還要長期付費來取得土地，生活並沒有立刻好轉。"
+    detail: "簽署日為俄國儒略曆 2 月 19 日，後續發布和實施分階段。"
+    sources:
+      - "亞歷山大二世〈解放農奴宣言〉及總則，1861 年 https://archive.spectator.co.uk/article/30th-march-1861/6/the-russian-emperors-serf-emancipation-manifesto"
+    status: "draft"
+  - id: "eu.1861-italy-founded"
+    type: "founding"
+    title: "義大利王國成立"
+    start: "1861-03-17"
+    place: "eu.turin"
+    importance: 1
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.savoy"
+    kid: "義大利國會宣布維托里奧・埃馬努埃萊二世為義大利國王。當時威尼斯和羅馬還沒加入。"
+    sources:
+      - "義大利第 4671 號法律，1861 年 3 月 17 日 https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1861-03-17;4671"
+    status: "draft"
+  - id: "eu.1862-romanian-government"
+    type: "founding"
+    title: "兩公國成立共同政府"
+    start: "1862-02-05"
+    place: "eu.bucharest"
+    importance: 2
+    sides:
+      - polity: "eu.romania"
+      - polity: "eu.wallachia"
+      - polity: "eu.moldavia"
+    kid: "瓦拉幾亞與摩爾達維亞不再各有一套中央政府。布加勒斯特成為新聯合公國的首都。"
+    detail: "當地儒略曆 1 月 24 日，這天聯合議會開會。共同內閣在此前數日組成。"
+    sources:
+      - "庫扎致聯合議會開會演說，1862 年"
+    status: "draft"
+  - id: "eu.1863-january-uprising"
+    type: "politics"
+    title: "波蘭一月起義"
+    start: "1863-01-22"
+    end: "~1864-07"
+    place: "eu.warsaw"
+    importance: 1
+    sides:
+      - name: "波蘭民族政府"
+      - polity: "eu.russia"
+    kid: "俄國強徵青年入伍，引發新的波蘭起義。起義者組成地下政府，最後被俄軍鎮壓，許多參與者被放逐。"
+    detail: "華沙採公曆，俄方日期為儒略曆 1 月 10 日。各地抵抗直到 1864 年才陸續停止。"
+    sources:
+      - "波蘭臨時民族政府〈一月起義宣言〉，1863 年 1 月 22 日"
+    status: "draft"
+  - id: "eu.1864-second-schleswig-war"
+    type: "politics"
+    title: "第二次石勒蘇益格戰爭"
+    start: "1864-02-01"
+    end: "1864-10-30"
+    place: "eu.flensburg"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+        team: 1
+      - polity: "eu.austria"
+        team: 1
+      - polity: "eu.denmark"
+    kid: "丹麥想把石勒蘇益格和王國扣得更緊，普魯士與奧地利出兵反對。戰敗的丹麥交出兩個公國等地。"
+    sources:
+      - "《維也納和約》，1864 年 10 月 30 日，第 3 條"
+    status: "draft"
+  - id: "eu.1864-ionian-union"
+    type: "politics"
+    title: "伊奧尼亞群島加入希臘"
+    start: "1864-05-21"
+    place: "eu.corfu"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.ionian"
+      - polity: "eu.britain"
+    kid: "英國結束對伊奧尼亞群島的保護，島上政府把行政交給希臘。科孚等島從此成為希臘的一部分。"
+    detail: "移交為公曆 5 月 21 日（希臘儒略曆 5 月 9 日）。"
+    sources:
+      - "《伊奧尼亞群島與希臘合併條約》，1864 年 3 月 29 日。英國移交公告"
+    status: "draft"
+  - id: "eu.1864-circassian-expulsion"
+    type: "politics"
+    title: "高加索戰爭結束與切爾克斯流離"
+    start: "1864-06-02"
+    place: "eu.sochi"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - name: "切爾克斯各社群"
+    kid: "俄軍打敗西北高加索的抵抗。很多切爾克斯人被迫離開家園，渡海前往鄂圖曼，途中有許多人死亡。"
+    detail: "公曆 6 月 2 日為當地俄方儒略曆 5 月 21 日。徵服與驅逐歷時多年，不能只用這一天概括。"
+    sources:
+      - "俄軍卡巴達閱兵與戰事完結通報，1864 年。英國議會《切爾克斯移民通信》，1864 年"
+    status: "draft"
+  - id: "eu.1864-abkhazia-annexed"
+    type: "politics"
+    title: "俄國撤銷阿布哈茲公國"
+    start: "1864-07"
+    place: "eu.sukhumi"
+    importance: 3
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.abkhazia-principality"
+    kid: "俄國解除阿布哈茲親王的統治，把地方交給帝國官員管理。部分居民因此離開家園。"
+    detail: "資料採公曆 7 月。共同勢力表只寫 1864 年，活躍終點依本期月序補定。"
+    sources:
+      - "俄羅斯高加索總督府撤銷阿布哈茲親王權力文件，1864 年"
+    status: "draft"
+  - id: "eu.1864-vienna-peace"
+    type: "alliance"
+    title: "丹麥交出兩公國"
+    start: "1864-10-30"
+    place: "eu.vienna"
+    importance: 2
+    sides:
+      - polity: "eu.denmark"
+      - polity: "eu.prussia"
+        team: 2
+      - polity: "eu.austria"
+        team: 2
+    kid: "丹麥把石勒蘇益格、荷爾斯泰因和勞恩堡的權利交給普魯士與奧地利。兩個勝國後來對如何管理產生爭執。"
+    sources:
+      - "《維也納和約》，1864 年 10 月 30 日，第 3 條"
+    status: "draft"
+  - id: "eu.1865-gastein"
+    type: "alliance"
+    title: "加施泰因協議"
+    start: "1865-08-14"
+    place: "eu.bad-gastein"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+      - polity: "eu.austria"
+    kid: "普魯士負責管理石勒蘇益格，奧地利負責荷爾斯泰因。兩國仍共享權利，分管安排只維持到隔年。"
+    sources:
+      - "《加施泰因協議》，1865 年 8 月 14 日，第 1–2 條"
+    status: "draft"
+  - id: "eu.1866-austro-prussian-war"
+    type: "politics"
+    title: "普奧戰爭"
+    start: "1866-06-14"
+    end: "1866-08-23"
+    place: eu.koniggratz
+    importance: 1
+    sides:
+      - polity: "eu.prussia"
+        team: 1
+      - polity: "eu.italy"
+        team: 1
+      - polity: "eu.austria"
+    kid: "普魯士和奧地利為誰主導德意志開戰。普魯士獲勝，奧地利退出德意志邦聯，義大利也取得威尼西亞。"
+    sources:
+      - "德意志邦聯議會 1866 年 6 月 14 日動員決議。《布拉格和約》第 4–6 條"
+    status: "draft"
+  - id: "eu.1866-koniggratz"
+    type: "battle"
+    title: "柯尼希格雷茨之戰"
+    start: "1866-07-03"
+    place: "eu.koniggratz"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+      - polity: "eu.austria"
+        team: 2
+      - polity: "eu.saxony"
+        team: 2
+    winner: "eu.prussia"
+    kid: "普魯士軍在波希米亞打敗奧地利和薩克森聯軍。這場戰役大致決定了普奧戰爭的結果。"
+    sources:
+      - "普軍總參謀部《1866 年德意志戰役》柯尼希格雷茨戰報章"
+    status: "draft"
+  - id: "eu.1866-prague-treaty"
+    type: "alliance"
+    title: "布拉格和約解散德意志邦聯"
+    start: "1866-08-23"
+    place: "eu.prague"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+      - polity: "eu.austria"
+    kid: "奧地利同意解散舊邦聯，接受普魯士在北德組織新聯邦。某些原本獨立的邦隨後被普魯士併入。"
+    sources:
+      - "《布拉格和約》，1866 年 8 月 23 日，第 4–6 條"
+    status: "draft"
+  - id: "eu.1866-prussian-annexations"
+    type: "politics"
+    title: "普魯士併入漢諾威等邦"
+    start: "1866-09-20"
+    place: "eu.berlin"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+      - polity: "eu.hanover"
+      - polity: "eu.hesse-kassel"
+    kid: "普魯士把漢諾威、黑森選侯國、拿騷和法蘭克福納入本國。北德的版圖因此改變。"
+    sources:
+      - "普魯士兼併法律，1866 年 9 月 20 日 https://upload.wikimedia.org/wikipedia/commons/0/00/The_Map_of_Europe_by_Treaty-_Showing_the_Various_Political_and_Territorial_Changes_Which_Have_Taken_Place_since_the_General_Peace_of_1814%3B_With_Numerous_Maps_and_Notes_V_3_%28IA_MapOfEuropeByTreatyV3%29.pdf#page=165"
+    status: "draft"
+  - id: "eu.1866-venice-treaty"
+    type: "alliance"
+    title: "義大利取得威尼西亞"
+    start: "1866-10-03"
+    place: "eu.vienna"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.austria"
+      - polity: "eu.lombardy-venetia"
+    kid: "普奧戰爭結束後，義大利透過和約接收威尼西亞和曼圖亞地區。當地之後舉行合併投票。"
+    detail: "按期表將 10 月和約作換色節點。威尼斯 10 月 19 日移交，投票在 21–22 日。"
+    sources:
+      - "《維也納和約》，1866 年 10 月 3 日。義大利第 3300 號政令，1866 年 11 月 4 日"
+    status: "draft"
+  - id: "eu.1867-prussian-duchies"
+    type: "politics"
+    title: "普魯士接收兩公國"
+    start: "1867-01-12"
+    place: "eu.kiel"
+    importance: 2
+    sides:
+      - polity: "eu.prussia"
+      - polity: "eu.austria"
+    kid: "石勒蘇益格和荷爾斯泰因在普奧戰後被普魯士併入，兩地改由同一套省級政府管理。"
+    sources:
+      - "普魯士〈石勒蘇益格及荷爾斯泰因占有敕書〉，1867 年 1 月 12 日"
+    status: "draft"
+  - id: "eu.1867-belgrade-fortress"
+    type: "politics"
+    title: "貝爾格勒要塞移交"
+    start: "1867-04-18"
+    place: "eu.belgrade"
+    importance: 2
+    sides:
+      - polity: "eu.serbia"
+      - polity: "eu.ottoman"
+    kid: "鄂圖曼守軍交出貝爾格勒等要塞。塞爾維亞政府終於掌握首都主要防禦據點，仍未取得國際承認的獨立。"
+    detail: "當地儒略曆 4 月 6 日。"
+    sources:
+      - "米哈伊洛三世接收貝爾格勒要塞文書，1867 年"
+    status: "draft"
+  - id: "eu.1867-luxembourg-neutrality"
+    type: "alliance"
+    title: "盧森堡中立條約"
+    start: "1867-05-11"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.luxembourg"
+      - polity: "eu.prussia"
+      - polity: "eu.netherlands"
+    kid: "各國同意保障盧森堡中立，普魯士撤出駐軍。荷蘭國王仍兼任盧森堡大公。"
+    sources:
+      - "《倫敦條約》，1867 年 5 月 11 日，第 1–5 條"
+    status: "draft"
+  - id: "eu.1867-ausgleich"
+    type: "politics"
+    title: "奧匈折衷"
+    start: "1867-06-08"
+    place: "eu.budapest"
+    importance: 1
+    sides:
+      - polity: "eu.austria"
+    kid: "奧地利皇帝也成為匈牙利國王。兩地各有政府和國會，仍共享君主、軍隊與外交事務。"
+    sources:
+      - "匈牙利 1867 年第 XII 號法案。法蘭茲・約瑟夫於布達的加冕紀錄"
+    status: "draft"
+  - id: "eu.1867-north-german-confederation"
+    type: "founding"
+    title: "北德意志邦聯成立"
+    start: "1867-07-01"
+    place: "eu.berlin"
+    importance: 2
+    sides:
+      - polity: "eu.north-germany"
+      - polity: "eu.prussia"
+    kid: "普魯士帶領北德多個邦建立聯邦，有共同憲法和議會。各邦仍保留自己的君主或地方政府。"
+    detail: "憲法於 7 月 1 日生效。地圖從共同軍政層級統一著色。"
+    sources:
+      - "《北德意志邦聯憲法》，1867 年 4 月 16 日。美國駐柏林使節 1867 年 11 月報告 https://germanhistorydocs.org/en/forging-an-empire-bismarckian-germany-1866-1890/politics-i-forging-an-empire"
+    status: "draft"
+  - id: "eu.1870-franco-prussian-war"
+    type: "politics"
+    title: "普法戰爭與德意志帝國成立"
+    start: "1870-07-19"
+    end: "1871-05-10"
+    place: "eu.paris"
+    importance: 1
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.north-germany"
+        team: 2
+      - polity: "eu.bavaria"
+        team: 2
+      - polity: "eu.germany"
+        team: 2
+    kid: "法國向普魯士宣戰。普魯士與其他德意志邦獲勝，組成德意志帝國，法國則改行共和。"
+    detail: "帝國憲制 1871 年 1 月 1 日生效。凡爾賽宣告在 1 月 18 日，法德和約在 5 月。"
+    sources:
+      - "法國宣戰照會，1870 年 7 月 19 日。《德意志帝國憲法》，1871 年。《法蘭克福和約》，1871 年 https://history.state.gov/historicaldocuments/frus1871/d189"
+    status: "draft"
+  - id: "eu.1870-sedan"
+    type: "battle"
+    title: "色當之戰"
+    start: "1870-09-01"
+    end: "1870-09-02"
+    place: "eu.sedan"
+    importance: 2
+    sides:
+      - polity: "eu.north-germany"
+        team: 1
+      - polity: "eu.bavaria"
+        team: 1
+      - polity: "eu.france"
+    winner: "eu.north-germany"
+    kid: "德意志軍包圍法軍，拿破崙三世投降。消息傳回巴黎後，第二帝國很快倒台。"
+    sources:
+      - "《色當投降協定》，1870 年 9 月 2 日"
+    status: "draft"
+  - id: "eu.1870-rome-capture"
+    type: "battle"
+    title: "義大利軍進入羅馬"
+    start: "1870-09-20"
+    place: "eu.rome"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.papal"
+    winner: "eu.italy"
+    kid: "法軍撤出羅馬後，義大利軍攻進城牆。教宗失去統治的土地，義大利隔年把首都遷到羅馬。"
+    sources:
+      - "義大利將領拉法埃萊・卡多爾納 1870 年 9 月戰報及羅馬併入法令"
+    status: "draft"
+  - id: "eu.1871-german-empire"
+    type: "founding"
+    title: "凡爾賽宣布德意志帝國"
+    start: "1871-01-18"
+    place: "eu.versailles"
+    importance: 2
+    sides:
+      - polity: "eu.germany"
+    kid: "德意志各邦擁立普魯士國王威廉一世為皇帝。新帝國成立時，法德兩軍還沒完全停戰。"
+    sources:
+      - "〈告德意志人民書〉，凡爾賽，1871 年 1 月 18 日"
+    status: "draft"
+  - id: "eu.1871-paris-commune"
+    type: "politics"
+    title: "巴黎公社"
+    start: "1871-03-18"
+    end: "1871-05-28"
+    place: "eu.paris"
+    importance: 1
+    sides:
+      - name: "巴黎公社"
+      - polity: "eu.france"
+    kid: "戰後巴黎人與政府軍發生衝突，另選出公社來管理城市。政府軍五月攻回巴黎，許多人死亡或被捕。"
+    detail: "公社起點採 3 月 18 日衝突，3 月 26 日選舉、28 日宣布成立。政府軍 5 月 21 至 28 日進攻。依短期控制規則以卡片呈現。"
+    sources:
+      - "《法蘭西共和國官方公報》巴黎公社版，1871 年 3 月 29 日及 4 月 20 日"
+    status: "draft"
+  - id: "eu.1871-frankfurt-treaty"
+    type: "alliance"
+    title: "法蘭克福和約割讓阿爾薩斯與洛林部分地區"
+    start: "1871-05-10"
+    place: "eu.frankfurt"
+    importance: 2
+    sides:
+      - polity: "eu.germany"
+      - polity: "eu.france"
+    kid: "戰敗的法國交出阿爾薩斯大部分地區和洛林的一部分。居民中有人留下，也有人選擇搬去法國。"
+    sources:
+      - "《法蘭克福和約》，1871 年 5 月 10 日，第 1–2 條 https://de.wikisource.org/wiki/Friedens-Vertrag_zwischen_dem_Deutschen_Reich_und_Frankreich"
+    status: "draft"

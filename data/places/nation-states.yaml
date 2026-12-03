@@ -1,0 +1,72 @@
+# 工業與民族國家歷史地圖：本期新增的地點；已有的城市沿用 data/places 其他檔案
+places:
+  - {id: eu.ancona, name: 安科納, kind: city, coord: [13.4999, 43.6004], tier: 2, modern: 義大利安科納, conf: high, status: draft}
+  - {id: eu.bad-gastein, name: 加施泰因, kind: city, coord: [13.13, 47.12], tier: 2, modern: 奧地利巴德加施泰因, conf: medium, status: draft}
+  - {id: eu.bayreuth, name: 拜魯特, kind: city, coord: [11.58, 49.95], tier: 2, modern: 德國拜魯特, conf: medium, status: draft}
+  - {id: eu.bern, name: 伯恩, kind: city, coord: [7.467, 46.9167], tier: 2, modern: 瑞士伯恩, conf: high, status: draft}
+  - {id: eu.bratislava, name: 普雷斯堡, kind: city, coord: [17.117, 48.15], tier: 2, modern: 斯洛伐克布拉提斯拉瓦, conf: high, status: draft}
+  - {id: eu.brno, name: 布爾諾, kind: city, coord: [16.61, 49.2004], tier: 2, modern: 捷克布爾諾, conf: high, status: draft}
+  - {id: eu.budapest, name: 布達佩斯, kind: city, coord: [19.05, 47.5], tier: 2, modern: 匈牙利布達佩斯, exists: {from: "~1815", to: "1873-11-17"}, conf: medium, status: draft}
+  - {id: eu.castelfidardo, name: 卡斯泰爾菲達爾多戰場, kind: battlefield, coord: [13.55, 43.47], tier: 3, modern: 義大利卡斯泰爾菲達爾多附近, conf: medium, status: draft}
+  - {id: eu.cetinje, name: 采蒂涅, kind: capital, coord: [18.92, 42.39], tier: 2, modern: 蒙特內哥羅采蒂涅, conf: medium, status: draft}
+  - {id: eu.cheltenham, name: 切爾滕納姆, kind: city, coord: [-2.08, 51.9], tier: 2, modern: 英國切爾滕納姆, conf: medium, status: draft}
+  - {id: eu.constanta, name: 康斯坦察, kind: city, coord: [28.61, 44.2027], tier: 2, modern: 羅馬尼亞康斯坦察, conf: high, status: draft}
+  - {id: eu.constantine, name: 君士坦丁城, kind: capital, coord: [6.5999, 36.36], tier: 2, modern: 阿爾及利亞君士坦丁, conf: high, status: draft}
+  - {id: eu.corfu, name: 科孚, kind: city, coord: [19.92, 39.62], tier: 2, modern: 希臘科孚市, conf: medium, status: draft}
+  - {id: eu.cove, name: 科夫, kind: city, coord: [-8.3, 51.85], tier: 2, modern: 愛爾蘭科夫，1849 年後一度稱皇后鎮, exists: {to: "1849-08"}, conf: medium, status: draft}
+  - {id: eu.darlington, name: 達靈頓, kind: city, coord: [-1.55, 54.52], tier: 2, modern: 英國達靈頓, conf: medium, status: draft}
+  - {id: eu.debrecen, name: 德布勒森, kind: capital, coord: [21.63, 47.5305], tier: 2, modern: 匈牙利德布勒森, conf: high, status: draft}
+  - {id: eu.dover, name: 多佛, kind: city, coord: [1.3134, 51.1279], tier: 2, modern: 英國多佛, conf: medium, status: draft}
+  - {id: eu.epidaurus, name: 埃皮達魯斯, kind: site, coord: [23.14, 37.68], tier: 3, modern: 希臘新埃皮達魯斯, conf: medium, status: draft}
+  - {id: eu.epsom, name: 埃普瑟姆, kind: site, coord: [-0.26, 51.31], tier: 3, modern: 英國埃普瑟姆賽馬場, conf: high, status: draft}
+  - {id: eu.flensburg, name: 弗倫斯堡, kind: city, coord: [9.4333, 54.7837], tier: 2, modern: 德國弗倫斯堡, conf: high, status: draft}
+  - {id: eu.gaeta, name: 加埃塔要塞, kind: fort, coord: [13.58, 41.21], tier: 3, modern: 義大利加埃塔, conf: high, status: draft}
+  - {id: eu.hamburg, name: 漢堡, kind: city, coord: [9.9981, 53.552], tier: 2, modern: 德國漢堡, conf: high, status: draft}
+  - {id: eu.ioannina, name: 約阿尼納, kind: city, coord: [20.8509, 39.6679], tier: 2, modern: 希臘約阿尼納, conf: high, status: draft}
+  - {id: eu.kiel, name: 基爾, kind: capital, coord: [10.13, 54.3304], tier: 2, modern: 德國基爾, conf: high, status: draft}
+  - {id: eu.koniggratz, name: 柯尼希格雷茨戰場, kind: battlefield, coord: [15.75, 50.28], tier: 3, modern: 捷克赫拉德茨－克拉洛韋西北，赫盧姆一帶, conf: high, status: draft}
+  - {id: eu.kragujevac, name: 克拉古耶瓦茨, kind: capital, coord: [20.92, 44.02], tier: 2, modern: 塞爾維亞克拉古耶瓦茨, conf: high, status: draft}
+  - {id: eu.kumanovo, name: 庫馬諾沃戰場, kind: battlefield, coord: [21.7, 42.2], tier: 3, modern: 北馬其頓庫馬諾沃北側, conf: medium, status: draft}
+  - {id: eu.kutahya, name: 屈塔希亞, kind: city, coord: [29.93, 39.42], tier: 2, modern: 土耳其屈塔希亞, conf: high, status: draft}
+  - {id: eu.larissa, name: 拉里薩, kind: city, coord: [22.42, 39.6304], tier: 2, modern: 希臘拉里薩, conf: high, status: draft}
+  - {id: eu.las-cabezas-de-san-juan, name: 聖胡安鎮, kind: city, coord: [-5.94, 36.98], tier: 2, modern: 西班牙拉斯卡韋薩斯德聖胡安, conf: medium, status: draft}
+  - {id: eu.lausanne, name: 洛桑, kind: city, coord: [6.65, 46.5304], tier: 2, modern: 瑞士洛桑, conf: high, status: draft}
+  - {id: eu.liverpool, name: 利物浦, kind: city, coord: [-2.98, 53.41], tier: 2, modern: 英國利物浦, conf: medium, status: draft}
+  - {id: eu.lucerne, name: 琉森, kind: city, coord: [8.31, 47.05], tier: 2, modern: 瑞士琉森, conf: medium, status: draft}
+  - {id: eu.magenta, name: 馬真塔戰場, kind: battlefield, coord: [8.87, 45.47], tier: 3, modern: 義大利馬真塔與納維利奧河之間, conf: medium, status: draft}
+  - {id: eu.malye-karmakuly, name: 小卡爾馬庫雷, kind: city, coord: [52.72, 72.37], tier: 2, modern: 俄羅斯新地島南島西岸，小卡爾馬庫雷, exists: {from: "~1877-07"}, conf: medium, status: draft}
+  - {id: eu.manchester, name: 曼徹斯特, kind: city, coord: [-2.2487, 53.4753], tier: 2, modern: 英國曼徹斯特, conf: medium, status: draft}
+  - {id: eu.marsala, name: 馬爾薩拉, kind: city, coord: [12.4387, 37.8054], tier: 2, modern: 義大利西西里馬爾薩拉, conf: high, status: draft}
+  - {id: eu.mascara, name: 馬斯卡拉, kind: capital, coord: [0.14, 35.4004], tier: 2, modern: 阿爾及利亞馬斯卡拉, conf: high, status: draft}
+  - {id: eu.missolonghi, name: 邁索隆吉, kind: city, coord: [21.43, 38.37], tier: 2, modern: 希臘邁索隆吉, conf: medium, status: draft}
+  - {id: eu.montreuil, name: 蒙特勒伊, kind: city, coord: [2.44, 48.86], tier: 2, modern: 法國巴黎東側蒙特勒伊, conf: medium, status: draft}
+  - {id: eu.nafplio, name: 納夫普利翁, kind: capital, coord: [22.8, 37.57], tier: 2, modern: 希臘納夫普利翁, conf: medium, status: draft}
+  - {id: eu.navarino, name: 納瓦里諾灣戰場, kind: battlefield, coord: [21.69, 36.94], tier: 3, modern: 希臘皮洛斯外海納瓦里諾灣, conf: medium, status: draft}
+  - {id: eu.nice, name: 尼斯, kind: city, coord: [7.2631, 43.717], tier: 2, modern: 法國尼斯, conf: high, status: draft}
+  - {id: eu.oslo, name: 克里斯蒂安尼亞, kind: capital, coord: [10.748, 59.9186], tier: 2, modern: 挪威奧斯陸，1877 年後常拼克里斯蒂安尼亞另一形式，1925 年更名, conf: high, status: draft}
+  - {id: eu.panagyurishte, name: 帕納久里什泰, kind: city, coord: [24.18, 42.5], tier: 2, modern: 保加利亞帕納久里什泰, conf: medium, status: draft}
+  - {id: eu.patras, name: 帕特雷, kind: city, coord: [21.73, 38.25], tier: 2, modern: 希臘帕特雷, conf: medium, status: draft}
+  - {id: eu.pleven, name: 普列文, kind: city, coord: [24.6134, 43.4238], tier: 2, modern: 保加利亞普列文, conf: high, status: draft}
+  - {id: eu.plovdiv, name: 普羅夫迪夫, kind: capital, coord: [24.754, 42.154], tier: 2, modern: 保加利亞普羅夫迪夫, conf: high, status: draft}
+  - {id: eu.podgorica, name: 波德戈里察, kind: city, coord: [19.2663, 42.466], tier: 2, modern: 蒙特內哥羅波德戈里察, conf: high, status: draft}
+  - {id: eu.poldhu, name: 波爾杜, kind: site, coord: [-5.26, 50.02], tier: 3, modern: 英國康瓦爾波爾杜電臺舊址, exists: {from: "1900"}, conf: medium, status: draft}
+  - {id: eu.port-said, name: 塞得港, kind: city, coord: [32.29, 31.26], tier: 2, modern: 埃及塞得港, exists: {from: "1859-04"}, conf: high, status: draft}
+  - {id: eu.saint-loup-de-varennes, name: 勒格拉莊園, kind: site, coord: [4.86, 46.72], tier: 3, modern: 法國聖盧德瓦雷訥, conf: medium, status: draft}
+  - {id: eu.sarajevo, name: 塞拉耶佛, kind: city, coord: [18.383, 43.85], tier: 2, modern: 波士尼亞與赫塞哥維納塞拉耶佛, conf: high, status: draft}
+  - {id: eu.sedan, name: 色當戰場, kind: battlefield, coord: [4.94, 49.7], tier: 3, modern: 法國色當及周邊, conf: medium, status: draft}
+  - {id: eu.sevastopol, name: 塞瓦斯托波爾, kind: city, coord: [33.5244, 44.6039], tier: 2, modern: 烏克蘭克里米亞塞瓦斯托波爾, conf: high, status: draft}
+  - {id: eu.siria, name: 維拉戈什, kind: city, coord: [21.64, 46.26], tier: 2, modern: 羅馬尼亞希里亞, conf: medium, status: draft}
+  - {id: eu.sochi, name: 索契, kind: city, coord: [39.73, 43.59], tier: 2, modern: 俄羅斯索契, conf: high, status: draft}
+  - {id: eu.sofia, name: 索菲亞, kind: capital, coord: [23.3147, 42.6853], tier: 2, modern: 保加利亞索菲亞, conf: high, status: draft}
+  - {id: eu.solferino, name: 索爾費里諾戰場, kind: battlefield, coord: [10.56, 45.37], tier: 3, modern: 義大利索爾費里諾附近, conf: medium, status: draft}
+  - {id: eu.sukhumi, name: 蘇呼米, kind: city, coord: [41.02, 43.02], tier: 2, modern: 喬治亞阿布哈茲蘇呼米, conf: high, status: draft}
+  - {id: eu.szeged, name: 塞格德, kind: capital, coord: [20.15, 46.2504], tier: 2, modern: 匈牙利塞格德, conf: high, status: draft}
+  - {id: eu.tell-el-kebir, name: 特勒凱比爾戰場, kind: battlefield, coord: [31.79, 30.56], tier: 3, modern: 埃及特勒凱比爾附近, conf: medium, status: draft}
+  - {id: eu.tlemcen, name: 特萊姆森, kind: city, coord: [-1.32, 34.8904], tier: 2, modern: 阿爾及利亞特萊姆森, conf: high, status: draft}
+  - {id: eu.torkamanchay, name: 土庫曼恰伊, kind: city, coord: [47.39, 37.58], tier: 2, modern: 伊朗托爾卡曼恰伊, conf: medium, status: draft}
+  - {id: eu.uskudar, name: 斯庫塔里, kind: city, coord: [29.02, 41.02], tier: 2, modern: 土耳其伊斯坦堡於斯屈達爾, conf: medium, status: draft}
+  - {id: eu.valentia-island, name: 瓦倫蒂亞島, kind: site, coord: [-10.29, 51.93], tier: 3, modern: 愛爾蘭凱里郡瓦倫蒂亞島電纜站附近, conf: high, status: draft}
+  - {id: eu.villafranca-di-verona, name: 維拉弗蘭卡, kind: city, coord: [10.85, 45.35], tier: 2, modern: 義大利維羅納自由鎮, conf: medium, status: draft}
+  - {id: eu.vlore, name: 發羅拉, kind: capital, coord: [19.4982, 40.4774], tier: 2, modern: 阿爾巴尼亞發羅拉, conf: high, status: draft}
+  - {id: eu.wurzburg, name: 烏茲堡, kind: city, coord: [9.95, 49.8004], tier: 2, modern: 德國烏茲堡, conf: high, status: draft}
+  - {id: eu.yesilkoy, name: 聖斯特凡諾, kind: city, coord: [28.82, 40.96], tier: 2, modern: 土耳其伊斯坦堡耶希爾柯伊, conf: medium, status: draft}
