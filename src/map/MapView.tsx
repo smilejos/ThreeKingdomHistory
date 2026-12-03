@@ -148,10 +148,17 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     for (const p of data.polities) p.capitalsT.forEach((c) => { see(placeSince, c.place, c.t0); see(capitalSince, c.place, c.t0); });
     return { placeSince, capitalSince };
   }, [data]);
+  // landOnly（歐洲）：各期共用一份地點，很多城只當過一陣子首都。只有「現在是某個有土地的勢力的首都」才畫成都城。
+  const capitalsNow = useMemo(() => {
+    if (!data.meta.landOnly) return null;
+    const alive = new Set([...owners.values()].flatMap((o) => o ?? []));
+    return new Set(data.polities.filter((p) => alive.has(p.id)).flatMap((p) => p.capitalsT.filter((c) => t >= c.t0 && t < c.t1).map((c) => c.place)));
+  }, [data, owners, Math.floor(t)]);
   /** 時刻 t 時這個地點要怎麼畫：null＝還沒登場；capital 在當上都城前降為 city */
   const placeKindAt = (p: Data['places'][number], t: number): Data['places'][number]['kind'] | null => {
     // 數萬年的史前時間軸：除了考古遺址，城鎮與港口也等到第一次有記載才畫
     if ((LATE_KINDS.has(p.kind) || (p.kind === 'site' ? !ancient : isDeepTime(data))) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
+    if (capitalsNow && (p.kind === 'capital' || p.kind === 'city')) return capitalsNow.has(p.id) ? 'capital' : 'city';
     if (p.kind === 'capital' && t < (capitalSince.get(p.id) ?? -Infinity)) return 'city';
     return p.kind;
   };

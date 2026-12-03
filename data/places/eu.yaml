@@ -50,7 +50,7 @@ places:
   - {id: eu.pharsalus, name: 法薩盧斯, kind: battlefield, coord: [22.388, 39.288], tier: 3, modern: 希臘法薩拉附近, conf: high}
   - {id: eu.actium, name: 亞克興, kind: battlefield, coord: [20.766, 38.954], tier: 2, modern: 希臘普雷韋扎附近, conf: high}
   - {id: eu.byzantium, name: 拜占庭, kind: city, coord: [28.974, 41.006], tier: 2, modern: 土耳其伊斯坦堡, exists: {to: "330-05"}, conf: high}
-  - {id: eu.constantinople, name: 君士坦丁堡, kind: city, coord: [28.974, 41.006], tier: 1, modern: 土耳其伊斯坦堡, exists: {from: "330-05"}, conf: high}
+  - {id: eu.constantinople, name: 君士坦丁堡, kind: city, coord: [28.974, 41.006], tier: 1, modern: 土耳其伊斯坦堡, exists: {from: "330-05", to: "1930-03-28"}, conf: high}
   - {id: eu.adrianople, name: 阿德里安堡, kind: city, coord: [26.563, 41.676], tier: 2, modern: 土耳其埃迪爾內, conf: high}
   - {id: eu.philippopolis, name: 普羅夫迪夫, kind: city, coord: [24.749, 42.146], tier: 3, modern: 保加利亞普羅夫迪夫, conf: high}
   - {id: eu.nicomedia, name: 尼科米底亞, kind: city, coord: [29.920, 40.765], tier: 2, modern: 土耳其伊茲米特, conf: high}

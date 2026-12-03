@@ -27,7 +27,7 @@ places:
   - {id: eu.rijswijk, name: 里斯維克, kind: city, coord: [4.32, 52.04], tier: 2, modern: 荷蘭里斯韋克, conf: high, status: draft}
   - {id: eu.sremski-karlovci, name: 卡洛維茨, kind: city, coord: [19.93, 45.2], tier: 2, modern: 塞爾維亞斯雷姆斯基卡爾洛夫奇, conf: high, status: draft}
   - {id: eu.szczecin, name: 什切青, kind: city, coord: [14.55, 53.43], tier: 2, modern: 波蘭什切青, conf: high, status: draft}
-  - {id: eu.saint-petersburg, name: 聖彼得堡, kind: capital, coord: [30.32, 59.95], tier: 1, modern: 俄羅斯聖彼得堡, exists: {from: "1703-05-16"}, conf: high, status: draft}
+  - {id: eu.saint-petersburg, name: 聖彼得堡, kind: capital, coord: [30.32, 59.95], tier: 1, modern: 俄羅斯聖彼得堡, exists: {from: "1703-05-16", to: "1914-08"}, conf: high, status: draft}
   - {id: eu.berehove, name: 別列霍韋, kind: city, coord: [22.64, 48.21], tier: 2, modern: 烏克蘭外喀爾巴阡州, conf: high, status: draft}
   - {id: eu.blenheim, name: 布倫海姆戰場, kind: battlefield, coord: [10.61, 48.64], tier: 3, modern: 德國布林德海姆與赫希施泰特間, conf: medium, status: draft}
   - {id: eu.ramillies, name: 拉米伊戰場, kind: battlefield, coord: [4.92, 50.64], tier: 3, modern: 比利時拉米伊, conf: medium, status: draft}
@@ -46,7 +46,7 @@ places:
   - {id: eu.isfahan, name: 伊斯法罕, kind: capital, coord: [51.67, 32.65], tier: 2, modern: 伊朗伊斯法罕, conf: high, status: draft}
   - {id: eu.bitonto, name: 比通托戰場, kind: battlefield, coord: [16.69, 41.1], tier: 3, modern: 義大利比通托近郊, conf: medium, status: draft}
   - {id: eu.mughan, name: 穆甘草原集會地, kind: site, coord: [48.43, 39.65], tier: 3, modern: 亞塞拜然穆甘平原, conf: low, status: draft}
-  - {id: eu.wroclaw, name: 布雷斯勞, kind: city, coord: [17.04, 51.11], tier: 2, modern: 波蘭弗羅茨瓦夫, conf: high, status: draft}
+  - {id: eu.wroclaw, name: 布雷斯勞, kind: city, coord: [17.04, 51.11], tier: 2, modern: 波蘭弗羅茨瓦夫, exists: {to: "1945-12"}, conf: high, status: draft}
   - {id: eu.turku, name: 奧布, kind: city, coord: [22.27, 60.45], tier: 2, modern: 芬蘭土庫, conf: high, status: draft}
   - {id: eu.emden, name: 艾姆登, kind: city, coord: [7.21, 53.36], tier: 2, modern: 德國艾姆登, conf: high, status: draft}
   - {id: eu.fontenoy, name: 豐特努瓦戰場, kind: battlefield, coord: [3.48, 50.57], tier: 3, modern: 比利時豐特努瓦, conf: medium, status: draft}

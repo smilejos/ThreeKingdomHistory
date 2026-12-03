@@ -53,6 +53,8 @@ polities:
     capitals:
       - place: eu.oslo
         from: 1914-07
+      - place: eu.oslo-modern
+        from: "1925-01-01"
   - id: eu.denmark
     name: 丹麥
     flag: 丹
@@ -1455,7 +1457,7 @@ polities:
     sources:
       - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
     capitals:
-      - place: eu.bratislava
+      - place: eu.bratislava-modern
         from: "1939-03-14"
     status: draft
   - id: eu.croatia-war
@@ -1539,7 +1541,7 @@ polities:
     sources:
       - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
     capitals:
-      - place: eu.simferopol
+      - place: eu.simferopol-modern
         from: 1918-11
     status: draft
   - id: eu.transjordan-local
