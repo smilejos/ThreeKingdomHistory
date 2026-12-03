@@ -18,7 +18,7 @@ places:
   - {id: tw.fangshan, name: 枋山, kind: city, coord: [120.655, 22.262], tier: 3, modern: 屏東縣枋山鄉枋山村與枋山溪出海一帶的代表點, conf: medium, status: draft}
   - {id: tw.fuzhou, name: 福州, kind: city, coord: [119.301, 26.085], tier: 2, modern: 福建省福州市鼓樓區舊城一帶, conf: medium, status: draft}
   - {id: tw.gluban, name: 川中島, aliases: [清流部落], kind: city, coord: [121.046, 24.078], tier: 2, modern: 南投縣仁愛鄉互助村清流部落, exists: {from: "1931-05-06"}, conf: high, status: draft}
-  - {id: tw.governor-general, name: 臺灣總督府, kind: capital, coord: [121.512, 25.04], tier: 1, modern: 臺北市中正區重慶南路總統府, exists: {from: "1919-03", to: "1945-10-25"}, conf: high, status: draft}
+  - {id: tw.governor-general, name: 臺灣總督府, kind: site, coord: [121.512, 25.04], tier: 3, modern: 臺北市中正區重慶南路總統府, exists: {from: "1919-03", to: "1945-10-25"}, conf: high, status: draft}
   - {id: tw.guanshan-pass, name: 關山埡口, aliases: [大關山], kind: pass, coord: [120.916, 23.267], tier: 3, modern: 臺東縣海端鄉與高雄市桃源區交界，關山越道路高處, conf: medium, status: draft}
   - {id: tw.guishan-power, name: 龜山發電所, kind: site, coord: [121.545, 24.919], tier: 3, modern: 新北市新店區龜山及新店溪上游舊電廠區, exists: {from: "~1905-08"}, conf: medium, status: draft}
   - {id: tw.hengchun, name: 恆春古城, kind: city, coord: [120.745, 22.004], tier: 2, modern: 屏東縣恆春鎮恆春古城、猴洞山一帶, conf: high, status: draft}

@@ -29,7 +29,7 @@ events:
     type: "work"
     title: "高拱乾編《臺灣府志》"
     start: "~1696-07"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     people: ["高拱乾","府志編纂者"]
     evidence: ["record"]
@@ -50,7 +50,7 @@ events:
     kid: "郁永河從府城到北投一帶採硫，也把途中看到的河流、村莊和生活寫成遊記。"
     detail: "康熙三十六年旅程，取夏季採硫階段。原書對地方社群的描述是作者觀察。"
     routes:
-      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["cn.baodao-tainan-qing","cn.chiayi-qing","cn.changhua-qing","tw.zhuzhan","tw.xinzhuang","tw.beitou"]}
+      - {polity: "cn.qing", kind: "journey", start: "~1697-07", end: "~1697-07", label: "赴北投採硫", path: ["tw.taiwan-fucheng","tw.zhuluo","tw.banxian","tw.zhuzhan","tw.xinzhuang","tw.beitou"]}
     sources: ["郁永河《裨海紀遊》"]
     status: draft
 
@@ -85,7 +85,7 @@ events:
     type: "work"
     title: "《諸羅縣志》記下北路村社"
     start: "~1717-07"
-    place: "cn.chiayi-qing"
+    place: "tw.zhuluo"
     importance: 2
     people: ["周鍾瑄","陳夢林"]
     evidence: ["record"]
@@ -150,7 +150,7 @@ events:
     type: "belief"
     title: "府城的海東書院"
     start: "~1738-08"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     people: ["白起圖","清代臺灣學生"]
     evidence: ["record"]
@@ -362,7 +362,7 @@ events:
     type: "science"
     title: "馬雅各在府城看病"
     start: "1865-06"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 1
     people: ["馬雅各","求診居民"]
     evidence: ["record"]
@@ -470,7 +470,7 @@ events:
     type: "invention"
     title: "第一條電報線通過南部"
     start: "1877-11"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 1
     people: ["丁日昌","蘇汝灼","臺灣電報線施工人員"]
     evidence: ["record"]
@@ -522,7 +522,7 @@ events:
     type: "building"
     title: "臺北府城築起城牆"
     start: "~1884-07"
-    place: "cn.taipei-qing"
+    place: "tw.taipei-city"
     importance: 2
     people: ["陳星聚","臺北府工匠"]
     evidence: ["archaeology"]
@@ -535,7 +535,7 @@ events:
     type: "work"
     title: "府城印出白話字報紙"
     start: "1885-07"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     people: ["巴克禮","臺南印刷工人與教友"]
     evidence: ["inscription"]
@@ -574,7 +574,7 @@ events:
     type: "invention"
     title: "在郵局寄信到別的城鎮"
     start: "1888-02-21"
-    place: "cn.taipei-qing"
+    place: "tw.taipei-city"
     importance: 2
     people: ["劉銘傳","郵務人員"]
     evidence: ["record"]
@@ -587,7 +587,7 @@ events:
     type: "invention"
     title: "臺北一些街道亮起電燈"
     start: "~1888-07"
-    place: "cn.taipei-qing"
+    place: "tw.taipei-city"
     importance: 2
     people: ["劉銘傳","臺北城電燈工人"]
     evidence: ["record"]

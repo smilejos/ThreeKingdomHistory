@@ -19,8 +19,8 @@ polities:
       - {from: "1895-05-25", to: "1895-06-04", name: 唐景崧, title: 總統}
       - {from: "1895-06-04", to: "1895-10-20", name: 劉永福, title: 南部軍政主事}
     capitals:
-      - {from: "1895-05", to: "1895-06-07", place: cn.taipei-qing}
-      - {from: "1895-06-07", place: cn.baodao-tainan-qing}
+      - {from: "1895-05", to: "1895-06-07", place: tw.taipei-city}
+      - {from: "1895-06-07", place: tw.tainan}
     kid: 一些臺灣官員和地方人士成立臺灣民主國，想阻止日本接管。日軍進入臺南後，這個政權結束。
     sources: [《臺灣民主國獨立宣言》, 吳德功《讓臺記》, 中研院臺史所《乙未之役隨軍見聞錄》]
     status: draft
@@ -31,8 +31,8 @@ polities:
     kind: court
     active: {from: "1895-03"}
     capitals:
-      - {from: "1895-06-17", to: "1919-03", place: cn.taipei-qing}
-      - {from: "1919-03", to: "1945-10-25", place: tw.governor-general}
+      - {from: "1895-06-17", to: "~1904-12", place: tw.taipei-city}
+      - {from: "~1904-12", to: "1945-10-25", place: tw.taipei}
     leaders:
       - {from: "1895-05-10", to: "1896-06-02", name: 樺山資紀, title: 臺灣總督}
       - {from: "1896-06-02", to: "1896-10-14", name: 桂太郎, title: 臺灣總督}

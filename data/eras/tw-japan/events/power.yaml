@@ -4,7 +4,7 @@ events:
     type: politics
     title: 馬關條約換約
     start: "1895-05-08"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     kid: 清朝與日本交換批准的條約。條約寫明臺灣和澎湖割讓給日本，消息在臺灣引起反對。
     detail: 清方光緒二十一年四月十四日，折合西曆5月8日。換約在芝罘，地圖指向消息所影響的臺北府城。
@@ -16,7 +16,7 @@ events:
     type: founding
     title: 臺灣民主國成立
     start: "1895-05-25"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 1
     sides:
       - polity: cn.taiwan-republic
@@ -140,7 +140,7 @@ events:
     type: politics
     title: 日軍進入臺北城
     start: "1895-06-07"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 1
     sides:
       - polity: cn.japan
@@ -159,7 +159,7 @@ events:
             - 25.067
           - - 121.606
             - 25.054
-          - cn.taipei-qing
+          - tw.taipei-city
     kid: 唐景崧離開後，臺北城一度混亂。地方人士與日軍交涉，日軍進城，抵抗的重心往南移。
     detail: 唐景崧6月4日離開臺北、其後渡海。日軍先遣隊6月7日進入臺北，總督府6月17日才舉行始政典禮。
     sources:
@@ -170,7 +170,7 @@ events:
     type: founding
     title: 臺灣總督府舉行始政典禮
     start: "1895-06-17"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 1
     sides:
       - polity: cn.japan
@@ -197,7 +197,7 @@ events:
         end: "1895-06-22"
         label: 北路進新竹
         path:
-          - cn.taipei-qing
+          - tw.taipei-city
           - - 121.435
             - 25.035
           - - 121.301
@@ -489,7 +489,7 @@ events:
     type: battle
     title: 日軍攻進嘉義城
     start: "1895-10-09"
-    place: cn.chiayi-qing
+    place: tw.jiayi
     importance: 2
     sides:
       - polity: cn.japan
@@ -508,7 +508,7 @@ events:
             - 23.598
           - - 120.428
             - 23.555
-          - cn.chiayi-qing
+          - tw.jiayi
     kid: 日軍從北面攻進嘉義。守軍南撤後，日軍把嘉義當作往臺南前進的據點。
     sources:
       - 《臺灣文獻》73卷第3期研究所引征臺役史料（10月9日）
@@ -572,7 +572,7 @@ events:
     type: politics
     title: 日軍進入臺南
     start: "1895-10-21"
-    place: cn.baodao-tainan-qing
+    place: tw.tainan
     importance: 1
     sides:
       - polity: cn.japan
@@ -586,14 +586,14 @@ events:
         end: "1895-10-21"
         label: 近衛師團
         path:
-          - cn.chiayi-qing
+          - tw.jiayi
           - - 120.42
             - 23.392
           - - 120.318
             - 23.299
-          - cn.mattau-voc
+          - tw.madou
           - tw.baccluan
-          - cn.baodao-tainan-qing
+          - tw.tainan
       - polity: cn.japan
         kind: march
         start: "1895-10-10"
@@ -608,7 +608,7 @@ events:
           - tw.soulang
           - - 120.175
             - 23.042
-          - cn.baodao-tainan-qing
+          - tw.tainan
       - polity: cn.japan
         kind: march
         start: "1895-10-11"
@@ -621,7 +621,7 @@ events:
           - - 120.278
             - 22.792
           - tw.erzan
-          - cn.baodao-tainan-qing
+          - tw.tainan
     kid: 幾路日軍從不同方向逼近臺南。劉永福離開後，地方人士和日軍交涉，日軍進城，臺灣民主國結束。
     detail: 各路包圍與進城分開，府城進入日取10月21日。清曆光緒二十一年九月初四。
     sources:
@@ -659,7 +659,7 @@ events:
     type: politics
     title: 總督府宣布結束征臺軍事行動
     start: "1895-11-18"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 3
     sides:
       - polity: cn.japan
@@ -675,7 +675,7 @@ events:
     type: battle
     title: 臺北城外的反攻
     start: ~1895-12
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -690,7 +690,7 @@ events:
     type: politics
     title: 六三法公布
     start: "1896-03-30"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 1
     sides:
       - polity: cn.japan
@@ -813,7 +813,7 @@ events:
     type: succession
     title: 兒玉源太郎與後藤新平主政
     start: "1898-02-26"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -829,7 +829,7 @@ events:
     type: politics
     title: 總督府推行保甲
     start: 1898-08
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -842,7 +842,7 @@ events:
     type: politics
     title: 總督府公布匪徒刑罰令
     start: 1898-11
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -871,7 +871,7 @@ events:
     type: politics
     title: 總督府把樟腦納入專賣
     start: 1899-06
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -885,7 +885,7 @@ events:
     type: death
     title: 簡大獅的抗日行動結束
     start: "1900-03-29"
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     kid: 簡大獅在北臺灣帶人反抗日本統治，後來去了福建。清方把他交給日本當局，他被帶回臺北，在那裡失去生命。
     detail: 1900年3月29日在臺北執行死刑。
@@ -897,7 +897,7 @@ events:
     type: politics
     title: 地方改為二十廳
     start: 1901-11
-    place: cn.taipei-qing
+    place: tw.taipei-city
     importance: 2
     sides:
       - polity: cn.japan
@@ -1007,7 +1007,7 @@ events:
     type: politics
     title: 第一次臨時戶口調查
     start: "1905-10-01"
-    place: cn.taipei-qing
+    place: tw.taipei
     importance: 2
     sides:
       - polity: cn.japan
@@ -1075,7 +1075,7 @@ events:
     type: politics
     title: 五年理蕃計畫開始
     start: 1910-04
-    place: cn.taipei-qing
+    place: tw.taipei
     importance: 1
     sides:
       - polity: cn.japan
@@ -1329,7 +1329,7 @@ events:
     type: politics
     title: 西來庵事件後的大審判
     start: 1915-09
-    place: cn.baodao-tainan-qing
+    place: tw.tainan
     importance: 2
     sides:
       - polity: cn.japan
@@ -1435,7 +1435,7 @@ events:
     type: politics
     title: 治警事件
     start: "1923-12-16"
-    place: cn.taipei-qing
+    place: tw.taipei
     importance: 2
     sides:
       - polity: cn.japan
@@ -1472,7 +1472,7 @@ events:
     type: founding
     title: 臺灣民眾黨成立
     start: "1927-07-10"
-    place: cn.taipei-qing
+    place: tw.taipei
     importance: 2
     kid: 蔣渭水等人成立臺灣民眾黨。他們主張臺灣人應有更多參與政治的機會，也關心工人和農民的生活。
     sources:
@@ -1510,7 +1510,7 @@ events:
     type: politics
     title: 臺灣民眾黨被勒令解散
     start: 1931-02
-    place: cn.taipei-qing
+    place: tw.taipei
     importance: 2
     sides:
       - polity: cn.japan
@@ -1721,7 +1721,7 @@ events:
     type: politics
     title: 太平洋戰爭把臺灣捲入戰場
     start: "1941-12-08"
-    place: cn.songshan-air-roc
+    place: tw.taihoku-airfield
     importance: 1
     sides:
       - polity: cn.japan
@@ -1917,7 +1917,7 @@ events:
     type: surrender
     title: 臺灣與澎湖受降接管
     start: "1945-10-25"
-    place: cn.taipei-hall-roc
+    place: tw.taihoku-hall
     importance: 1
     sides:
       - polity: cn.roc

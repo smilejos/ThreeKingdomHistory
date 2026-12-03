@@ -78,7 +78,7 @@ events:
     kid: "西部平原的一些原住民族村社搬到埔里盆地，分別建立村落，也訂下互相合作的約定。"
     detail: "道光三年起有一波明確可考的移住；取 1823 年年中代表起點，延續多年。各村社並非同年出發。"
     routes:
-      - {polity: "cn.qing", kind: "migration", start: "~1823-07", end: "~1825-07", label: "西部遷埔里", path: ["cn.changhua-qing",[120.684,23.977],[120.796,23.979],[120.883,23.998],"tw.puli"]}
+      - {polity: "cn.qing", kind: "migration", start: "~1823-07", end: "~1825-07", label: "西部遷埔里", path: ["tw.changhua",[120.684,23.977],[120.796,23.979],[120.883,23.998],"tw.puli"]}
     sources: ["烏牛欄「公議同立合約字」、文化部烏牛欄遺址與地方研究","陳培桂《淡水廳志》"]
     status: draft
 
@@ -100,7 +100,7 @@ events:
     type: "battle"
     title: "張丙、許成事件"
     start: "~1832-12"
-    place: "cn.chiayi-qing"
+    place: "tw.jiayi"
     importance: 2
     sides:
       - {name: 張丙與許成的隊伍, leaders: [張丙, 許成]}
@@ -139,7 +139,7 @@ events:
     type: "politics"
     title: "鴉片戰爭波及雞籠"
     start: "~1841-10"
-    place: "cn.keelung-port-roc"
+    place: "tw.jilong-port"
     importance: 2
     sides:
       - {polity: cn.qing}
@@ -153,7 +153,7 @@ events:
     type: "death"
     title: "被拘留的英船船員失去生命"
     start: "~1842-08"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     kid: "另一艘英國船在臺灣附近出事後，也有船員被扣留。戰爭快結束時，多名被清方關押的人失去生命，英方提出抗議。"
     detail: "道光二十二年七月初，西曆八月，清方在臺灣處決 Nerbudda 與 Ann 的被俘船員。清廷其後調查臺灣官員的呈報。"
@@ -214,7 +214,7 @@ events:
     type: "alliance"
     title: "換約後逐步開港"
     start: "1860-10"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     kid: "條約換過批准文件後，臺灣開港逐步實行。船商可以在指定港口報關交易。"
     detail: "咸豐十年九月換約，西曆十月。換約、外商先行停泊及海關正式開辦日期分開處理。"
@@ -226,7 +226,7 @@ events:
     title: "戴潮春事件"
     start: "1862-04"
     end: "1864-04"
-    place: "cn.changhua-qing"
+    place: "tw.changhua"
     importance: 1
     kid: "彰化一帶官府查辦地方會黨，引發武力衝突。戴潮春等人攻下縣城，各地村莊有人參戰，也有人守自己的庄。"
     detail: "同治元年三月十七日衝突、十九日彰化陷落，西曆四月十五至十七日。事件餘波見 1864 年條目。"
@@ -279,7 +279,7 @@ events:
     type: "politics"
     title: "雞籠成為附屬通商口"
     start: "1863-01"
-    place: "cn.keelung-port-roc"
+    place: "tw.jilong-port"
     importance: 3
     kid: "雞籠成為淡水的附屬通商口，貨船可以報關。附近的煤礦也讓港口成為補給船隻的地方。"
     detail: "同治元年年底至二年初，西曆 1863 年前後，淡水海關報告有雞籠貿易分項。"
@@ -290,7 +290,7 @@ events:
     type: "battle"
     title: "清軍收回彰化"
     start: "1863-12"
-    place: "cn.changhua-qing"
+    place: "tw.changhua"
     importance: 2
     kid: "清軍和地方鄉勇收回彰化縣城，戴潮春的隊伍失去原來的主要據點。"
     detail: "同治二年十一月初（西曆十二月）丁曰健等取彰化；仍有四塊厝、小埔心等戰鬥。"
@@ -343,7 +343,7 @@ events:
     type: "politics"
     title: "安平開辦海關業務"
     start: "~1865-07"
-    place: "cn.anping-qing"
+    place: "tw.anping"
     importance: 2
     kid: "臺南的貨物可以在安平報關。安平港水不深，大船常在外海等小船把貨載過來。"
     detail: "同治年間安平開始辦理外籍海關業務。安平、打狗的正口與附屬口、關員辦公及正式設關各書用年不同，取 1865 年年中作早期已見時點。"

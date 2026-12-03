@@ -6,9 +6,9 @@ polities:
     kind: court
     active: {from: "1684-01"}
     capitals:
-      - {from: "1684-01", place: cn.baodao-tainan-qing, to: "1721-06"}
-      - {from: "1721-07", place: cn.baodao-tainan-qing}
-      - {from: "1885-10", place: cn.taipei-qing, to: "1895-05-25"}
+      - {from: "1684-01", place: tw.taiwan-fucheng, to: "1721-06"}
+      - {from: "1721-07", place: tw.taiwan-fucheng}
+      - {from: "1885-10", place: tw.taipei-city, to: "1895-05-25"}
     kid: 清廷在臺灣設官、駐軍。隨著平原陸續開墾，府縣越來越多，各地受官府管理的程度也不同。
     sources: [《清實錄》, 《清光緒臺灣通志》]
     status: draft
@@ -19,7 +19,7 @@ polities:
     kind: warlord
     active: {from: "1721-05", to: "1721-08"}
     capitals:
-      - {from: "1721-06", place: cn.baodao-tainan-qing, to: "1721-07"}
+      - {from: "1721-06", place: tw.taiwan-fucheng, to: "1721-07"}
     kid: 朱一貴等人在臺灣南部起兵，短時間進入府城。清廷後來從福建派兵收回府城。
     sources: [藍鼎元《東征集》, 《清聖祖實錄選輯》]
     status: draft
@@ -41,7 +41,7 @@ polities:
     kind: warlord
     active: {from: "1862-04", to: "1864-01"}
     capitals:
-      - {from: "1862-04", place: cn.changhua-qing, to: "1863-12"}
+      - {from: "1862-04", place: tw.changhua, to: "1863-12"}
     kid: 戴潮春的隊伍一度占領彰化縣城。中部不同村莊各有選擇，戰事持續到官兵收回主要據點。
     sources: [吳德功《戴案紀略》, 林豪《東瀛紀事》]
     status: draft
@@ -79,7 +79,7 @@ polities:
     kind: court
     active: {from: "1895-05-25"}
     capitals:
-      - {from: "1895-05-25", place: cn.taipei-qing}
+      - {from: "1895-05-25", place: tw.taipei-city}
     leaders:
       - {from: "1895-05-25", name: 唐景崧, title: 總統}
     kid: 馬關條約簽訂後，臺灣一些官員和民間人士組織臺灣民主國，希望阻止日本接收。
