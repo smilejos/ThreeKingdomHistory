@@ -39,7 +39,7 @@ places:
   - {id: tw.tainan, name: 臺南, aliases: [臺南府城], kind: city, coord: [120.2, 22.995], tier: 3, modern: 臺南市中西區舊城, exists: {from: "~1887-10"}, conf: high}
   - {id: tw.anping, name: 安平, kind: ford, coord: [120.162, 23.001], tier: 3, modern: 臺南市安平區安平古堡周邊舊聚落與舊港, conf: high}
   - {id: tw.madou, name: 麻豆, kind: city, coord: [120.248, 23.181], tier: 3, modern: 臺南市麻豆區舊市街, conf: medium}
-  - {id: tw.jilong-port, name: 雞籠港, aliases: [基隆港], kind: ford, coord: [121.74, 25.14], tier: 3, modern: 基隆市基隆港內港一帶, exists: {to: "~1875-12"}, conf: high}
-  - {id: tw.taipei-city, name: 臺北城, aliases: [臺北府城], kind: city, coord: [121.511, 25.041], tier: 3, modern: 臺北市中正區舊城範圍（城牆約 1904 年拆完）, exists: {from: "~1882-01", to: "~1904-12"}, conf: high}
+  - {id: tw.jilong-port, name: 雞籠港, aliases: [基隆港], kind: ford, coord: [121.74, 25.14], tier: 3, modern: 基隆市基隆港內港一帶, exists: {to: "1876-01-16"}, conf: high}
+  - {id: tw.taipei-city, name: 臺北城, aliases: [臺北府城], kind: city, coord: [121.511, 25.041], tier: 3, modern: 臺北市中正區舊城範圍（城牆約 1904 年拆完）, exists: {from: "1882-03-13", to: "~1904-12"}, conf: high}
   - {id: tw.taihoku-airfield, name: 臺北飛行場, kind: site, coord: [121.552, 25.068], tier: 3, modern: 臺北市松山區松山機場, exists: {from: "1936-03"}, conf: high}
   - {id: tw.taihoku-hall, name: 臺北公會堂, kind: site, coord: [121.51, 25.043], tier: 3, modern: 臺北市中正區中山堂, conf: high}
