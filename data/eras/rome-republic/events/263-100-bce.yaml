@@ -1,0 +1,715 @@
+events:
+  - id: eu.bc263-hiero-alliance
+    type: alliance
+    title: 敘拉古與羅馬結盟
+    start: ~-262-07
+    place: eu.syracuse
+    importance: 2
+    sides: [{polity: eu.syracuse, leaders: [希耶隆二世]}, {polity: eu.rome}]
+    kid: 敘拉古國王希耶隆和羅馬講和，答應提供補給。敘拉古還是自己治理。
+    detail: 敘拉古仍是與羅馬結盟的王國，保留自身顏色。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc262-agrigentum
+    type: siege
+    title: 羅馬攻下阿格里真托
+    start: ~-261-12
+    place: eu.agrigentum
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage, leaders: [漢尼拔・吉斯科]}]
+    winner: eu.rome
+    kid: 羅馬軍包圍迦太基的西西里據點。迦太基守軍突圍，羅馬軍進城。
+    detail: 圍攻和陷落跨前262至前261年，古代記述稱許多居民被賣為奴。前255年前後迦太基軍曾破壞城牆。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc260-mylae
+    type: battle
+    title: 羅馬艦隊在米萊取得勝利
+    start: ~-259-08
+    place: eu.mylae
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [杜伊利烏斯]}, {polity: eu.carthage, leaders: [漢尼拔・吉斯科]}]
+    winner: eu.rome
+    kid: 羅馬造船應戰。水手用木橋跳上對方的船，把海上的交戰變成近距離的戰鬥。
+    detail: 波利比烏斯稱此裝置為「烏鴉」。它是否如敘述般常用、實際結構如何，仍存疑。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc256-ecnomus
+    type: battle
+    title: 羅馬艦隊打開北非航路
+    start: ~-255-07
+    place: eu.ecnomus
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [雷古盧斯]}, {polity: eu.carthage, leaders: [哈米爾卡]}]
+    winner: eu.rome
+    kid: 兩支艦隊在西西里南岸交戰。羅馬船隊突破迦太基的封鎖，載兵渡海到北非。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc254-panormus
+    type: siege
+    title: 羅馬拿下西西里北岸港口
+    start: ~-253-07
+    place: eu.panormus
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage}]
+    winner: eu.rome
+    kid: 羅馬艦隊包圍巴勒摩，打開西西里北岸的港口。迦太基還守著西端的利利俾等地。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc241-aegates-peace
+    type: battle
+    title: 埃加迪群島海戰與西西里和約
+    start: '-240-03'
+    place: eu.aegates
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [卡圖盧斯]}, {polity: eu.carthage, leaders: [漢諾]}]
+    winner: eu.rome
+    kid: 羅馬艦隊切斷西西里西端的補給。迦太基與羅馬講和，撤出在西西里的據點。
+    detail: 戰後西西里西部受羅馬管理。希耶隆二世的敘拉古王國仍保有自己的政府。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc241-mercenary-war
+    type: politics
+    title: 迦太基與欠餉部隊交戰
+    start: ~-240-10
+    place: eu.carthage
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [哈米爾卡・巴卡]}, {name: 欠餉士兵與北非居民}]
+    kid: 迦太基在戰後一時付不出軍餉。一些士兵和北非地方居民起來反抗，戰事持續了幾年。
+    detail: 戰事通常繫於前241至前237年。波利比烏斯的殘酷敘述不轉入兒童說明。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc238-sardinia-corsica
+    type: politics
+    title: 羅馬取得薩丁尼亞與科西嘉據點
+    start: ~-237-01
+    place: eu.carales
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage}]
+    kid: 迦太基還在處理內部戰事。羅馬取得薩丁尼亞的據點，也逐步在科西嘉駐軍。
+    detail: 前238／237年羅馬利用戰後危機取得薩丁尼亞，前227年任命常設法務官。科西嘉的阿拉利亞在前259年曾被攻，實際控制逐步建立。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一, 李維《羅馬史提要》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc237-barcids-in-spain
+    type: politics
+    title: 哈米爾卡渡海到伊比利
+    start: ~-236-07
+    place: eu.gades
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [哈米爾卡・巴卡]}]
+    kid: 迦太基的哈米爾卡從北非渡海。他從港口出發，和半島南部的一些城市結盟，也派兵打下部分地區。
+    detail: 南部早有各自管理的腓尼基港城。巴卡家族逐步掌控據點，實際深入範圍存疑。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc229-illyrian-war
+    type: politics
+    title: 羅馬渡海介入伊利里亞
+    start: ~-228-07
+    place: eu.epidamnus
+    importance: 2
+    sides: [{polity: eu.rome}, {name: 伊利里亞王國, leaders: [特烏塔]}]
+    kid: 羅馬軍渡過亞得里亞海，一些伊利里亞港城改與羅馬結盟。這讓羅馬多了通往希臘的海路。
+    detail: 前229至前228年第一次伊利里亞戰爭，以沿岸接受保護與駐防的城市代表羅馬勢力。內陸伊利里亞人的控制另計。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・伊利里亞戰爭》]
+    status: draft
+  - id: eu.bc227-hasdrubal-city
+    type: founding
+    title: 迦太基建立新迦太基港
+    start: ~-226-01
+    place: eu.carthago-nova
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [哈斯德魯巴]}]
+    kid: 哈斯德魯巴在伊比利半島東南建港。港邊有銀礦，軍隊也能在這裡補給。
+    detail: 建城一般繫於前229至前227年之間。前226年前後另與羅馬訂下限制渡過埃布羅河的協議。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc225-telamon
+    type: battle
+    title: 羅馬在特拉蒙擊退高盧聯軍
+    start: ~-224-07
+    place: eu.telamon
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蓋烏斯・阿提利烏斯]}, {name: 高盧人}]
+    winner: eu.rome
+    kid: 高盧軍隊沿義大利西岸南下。羅馬兩支軍隊從不同方向趕到，在特拉蒙擋住他們。
+    detail: 交戰聯軍包含波伊人、因蘇布里人和從阿爾卑斯山外來的加埃薩泰人。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》]
+    status: draft
+  - id: eu.bc222-mediolanum
+    type: siege
+    title: 羅馬軍進入米蘭
+    start: ~-221-06
+    place: eu.mediolanum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [馬塞盧斯]}, {name: 高盧人}]
+    winner: eu.rome
+    kid: 羅馬軍打敗北義大利的因蘇布里人，進入他們的主要城市米蘭。這一帶後來又因漢尼拔遠征爆發戰鬥。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 普魯塔克《希臘羅馬名人傳》〈馬塞盧斯傳〉]
+    status: draft
+  - id: eu.bc219-saguntum
+    type: siege
+    title: 漢尼拔圍攻薩貢托
+    start: ~-218-12
+    place: eu.saguntum
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [漢尼拔]}, {name: 薩貢托守軍}]
+    winner: eu.carthage
+    kid: 漢尼拔包圍和羅馬友好的薩貢托。城被攻下後，羅馬和迦太基的衝突越來越難平息。
+    detail: 古代作者對埃布羅河協議、薩貢托與羅馬的關係及雙方責任有不同說法。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc218-hannibal-alps
+    type: politics
+    title: 漢尼拔翻越阿爾卑斯山
+    start: ~-217-09
+    place: eu.mons-genevre
+    importance: 1
+    sides: [{polity: eu.carthage, leaders: [漢尼拔]}, {polity: eu.rome}]
+    kid: 漢尼拔帶著步兵、騎兵和戰象，從伊比利走過雪山，進入義大利。一路寒冷難行，抵達時隊伍已縮小。
+    detail: 前218年秋季，月份推估。波利比烏斯與李維都記翻山，路線及山口仍有多種推定。圖線經隆河谷與一個示意山口，無法標出確實渡口或路線。
+    routes: [{polity: eu.carthage, kind: march, path: [eu.carthago-nova, eu.pirene, eu.araxus, [5.7, 45.17], eu.mons-genevre, [7.68, 45.06]], start: ~-217-09, end: ~-217-09, label: 翻越雪山}]
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc218-trebia
+    type: battle
+    title: 特雷比亞河邊的伏擊
+    start: ~-217-12
+    place: eu.trebia
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [漢尼拔]}, {polity: eu.rome, leaders: [塞姆普羅尼烏斯・隆古斯]}]
+    winner: eu.carthage
+    kid: 羅馬軍渡過冰冷的河追擊。漢尼拔安排部隊從側後方出現，羅馬軍損失慘重。
+    detail: 月份取常見推定的羅馬歲末，確切日期及戰場位置仍有爭論。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc217-trasimene
+    type: battle
+    title: 特拉西梅諾湖畔的伏擊
+    start: ~-216-06
+    place: eu.transimene
+    importance: 2
+    sides: [{polity: eu.carthage, leaders: [漢尼拔]}, {polity: eu.rome, leaders: [弗拉米尼烏斯]}]
+    winner: eu.carthage
+    kid: 漢尼拔在湖邊山坡藏起部隊。羅馬軍沿著窄路行進時遭到攻擊，執政官也戰死。
+    detail: 月份與現代曆法的對應不明，不採現代換算日。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc216-cannae
+    type: battle
+    title: 坎尼會戰
+    start: '-215-08'
+    place: eu.cannae
+    importance: 1
+    sides: [{polity: eu.carthage, leaders: [漢尼拔]}, {polity: eu.rome, leaders: [瓦羅、保盧斯]}]
+    winner: eu.carthage
+    kid: 漢尼拔讓中間的部隊一邊打一邊退，兩側再包圍羅馬軍。這場敗仗讓羅馬失去許多士兵，一些盟友也轉向迦太基。
+    detail: 傳統紀日為羅馬曆8月2日。此前費邊多避開正面決戰。格子也含維努西亞殖民據點，坎尼陷落不足以把整格長期歸迦太基。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc212-syracuse
+    type: siege
+    title: 羅馬軍攻進敘拉古
+    start: ~-211-10
+    place: eu.syracuse
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [馬塞盧斯]}, {polity: eu.syracuse, leaders: [阿基米德]}]
+    winner: eu.rome
+    kid: 敘拉古改與迦太基合作，羅馬軍於是圍城。守城者用機械抵擋船隊，城市最後仍被羅馬攻下。
+    detail: 攻陷伴隨掠奪，阿基米德在城陷時遇害。兒童版未採用聚光鏡燒船、臨死對話等後起故事。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈馬塞盧斯傳〉]
+    status: draft
+  - id: eu.bc211-capua
+    type: siege
+    title: 羅馬收回卡普阿
+    start: ~-210-07
+    place: eu.capua
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage, leaders: [漢尼拔]}]
+    winner: eu.rome
+    kid: 羅馬軍包圍卡普阿。漢尼拔曾逼近羅馬想引開圍軍，卡普阿還是向羅馬投降。
+    detail: 羅馬取消卡普阿的自治安排。後世史書記述了對城中領袖的處置。
+    evidence: [record]
+    sources: [李維《羅馬史》, 阿庇安《羅馬史・漢尼拔戰爭》]
+    status: draft
+  - id: eu.bc209-new-carthage
+    type: siege
+    title: 大西庇阿奪取新迦太基
+    start: ~-208-03
+    place: eu.carthago-nova
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [大西庇阿]}, {polity: eu.carthage, leaders: [馬戈]}]
+    winner: eu.rome
+    kid: 大西庇阿趁迦太基軍不在港邊，從水陸兩面攻城。羅馬拿到船、補給品和一座重要港口。
+    detail: 潟湖水位下降如何發生，波利比烏斯與後世解讀有所不同。
+    routes: [{polity: eu.rome, kind: march, path: [eu.tarraco, eu.saguntum, eu.carthago-nova], start: ~-208-03, end: ~-208-03}]
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc209-tarentum-retaken
+    type: siege
+    title: 羅馬重新掌握塔蘭托
+    start: ~-208-08
+    place: eu.tarentum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [費邊]}, {polity: eu.carthage}]
+    winner: eu.rome
+    kid: 羅馬軍攻入塔蘭托，與一直守在海港堡壘的部隊會合。漢尼拔失去重要的港口。
+    detail: 古代作者稱城陷後遭到掠奪，許多居民被奴役。
+    evidence: [record]
+    sources: [李維《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈費邊傳〉]
+    status: draft
+  - id: eu.bc207-metaurus
+    type: battle
+    title: 羅馬軍攔下漢尼拔的援兵
+    start: ~-206-06
+    place: eu.metaurus
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [克勞狄・尼祿]}, {polity: eu.carthage, leaders: [哈斯德魯巴・巴卡]}]
+    winner: eu.rome
+    kid: 漢尼拔的弟弟從西班牙帶援軍越過阿爾卑斯山。羅馬在梅陶魯斯河攔住援軍，兩兄弟沒能會合。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・漢尼拔戰爭》]
+    status: draft
+  - id: eu.bc206-ilipa
+    type: battle
+    title: 伊利帕之戰改變伊比利局勢
+    start: ~-205-05
+    place: eu.ilipa
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [大西庇阿]}, {polity: eu.carthage, leaders: [哈斯德魯巴・吉斯科]}]
+    winner: eu.rome
+    kid: 大西庇阿帶羅馬軍和當地盟軍擊敗迦太基隊伍。迦太基最後幾個據點也相繼離開戰場。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc204-scipio-africa
+    type: politics
+    title: 大西庇阿從西西里渡海
+    start: ~-203-05
+    place: eu.lilybaeum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [大西庇阿]}, {polity: eu.carthage}]
+    kid: 大西庇阿把部隊帶到北非，和馬西尼薩的騎兵合作。迦太基後來把漢尼拔從義大利召回。
+    detail: 艦隊從利利俾出發，在烏提卡附近海岸下船。不同史料對具體登陸點略有歧異。
+    routes: [{polity: eu.rome, kind: naval, path: [eu.lilybaeum, [11.15, 37.4], eu.utica], start: ~-203-05, end: ~-203-05, label: 渡海遠征}]
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・布匿戰爭》]
+    status: draft
+  - id: eu.bc202-zama
+    type: battle
+    title: 札馬會戰
+    start: ~-201-10
+    place: eu.zama
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [大西庇阿], team: 1}, {polity: eu.numidia, leaders: [馬西尼薩], team: 1}, {polity: eu.carthage, leaders: [漢尼拔], team: 2}]
+    winner: eu.rome
+    kid: 大西庇阿和馬西尼薩聯手迎戰漢尼拔。羅馬士兵讓出通道，再和騎兵前後呼應，最後打贏這場仗。
+    detail: 慣用前202年，會戰地究竟為札馬哪一處，或接近納拉加拉，仍有爭議。古代記述中的兵數不同。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・布匿戰爭》]
+    status: draft
+  - id: eu.bc201-second-punic-peace
+    type: politics
+    title: 第二次布匿戰爭結束
+    start: ~-200-04
+    place: eu.carthage
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage}]
+    kid: 迦太基交出大部分戰船和海外據點，也要付賠款。它仍管理北非本地，羅馬則在伊比利站穩了。
+    detail: 札馬戰後和約通常繫於前201年，羅馬限制迦太基出兵的權利，北非諸城並未全部歸羅馬。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・布匿戰爭》]
+    status: draft
+  - id: eu.bc200-second-macedonian-war
+    type: politics
+    title: 羅馬出兵對抗馬其頓
+    start: ~-199-09
+    place: eu.dyrrhachium
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.macedon, leaders: [腓力五世]}]
+    kid: 一些希臘城市向羅馬求助。羅馬軍從亞得里亞海東岸出發，和馬其頓王腓力五世交戰。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc200-panium
+    type: battle
+    title: 塞琉古軍取得南敘利亞
+    start: ~-199-07
+    place: eu.panium
+    importance: 2
+    sides: [{polity: eu.seleucid, leaders: [安條克三世]}, {polity: eu.ptolemy, leaders: [斯科帕斯]}]
+    winner: eu.seleucid
+    kid: 安條克三世打敗托勒密埃及的軍隊。沿海和耶路撒冷一帶的許多城鎮改由塞琉古王國治理。
+    detail: 常見的戰役定年在前200年，部分研究採前198年。格子以主要城鎮開始的軍政交接表示。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc197-cynoscephalae
+    type: battle
+    title: 羅馬在犬首山擊敗馬其頓
+    start: ~-196-06
+    place: eu.cynoscephalae
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [弗拉米尼努斯]}, {polity: eu.macedon, leaders: [腓力五世]}]
+    winner: eu.rome
+    kid: 兩軍在霧中的山坡遇上。羅馬有些部隊繞到馬其頓軍後方，打亂長矛陣。
+    detail: 這次戰勝後馬其頓還有國王，核心國土沒有立即成為羅馬行省。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc197-hispania-provinces
+    type: politics
+    title: 羅馬劃分伊比利兩個行省
+    start: ~-196-01
+    place: eu.tarraco
+    importance: 2
+    kid: 羅馬派官員分管半島上已控制的地區。沿岸城鎮較早納入，許多內陸社群仍由自己管理。
+    detail: 近西班牙與遠西班牙的實際權力範圍小於半島，劃省後仍反覆發生起事和戰爭。
+    evidence: [record]
+    sources: [李維《羅馬史》, 阿庇安《羅馬史・西班牙戰爭》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc196-greek-freedom
+    type: politics
+    title: 羅馬宣布部分希臘城邦自治
+    start: ~-195-07
+    place: eu.corinth
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [弗拉米尼努斯]}, {polity: eu.greek-cities}]
+    kid: 羅馬將領在科林斯的運動會上宣布，一些城可以自己治理。羅馬之後仍會介入希臘各城的爭端。
+    detail: 羅馬在前194年撤出部分駐軍。宣告自治和實際撤軍不是同一年。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc190-magnesia
+    type: battle
+    title: 馬格尼西亞之戰
+    start: ~-189-12
+    place: eu.magnesia-sipylum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [盧基烏斯・西庇阿], team: 1}, {polity: eu.pergamon, leaders: [歐邁尼斯二世], team: 1}, {polity: eu.seleucid, leaders: [安條克三世], team: 2}]
+    winner: eu.rome
+    kid: 羅馬與佩加蒙的盟軍對抗安條克三世。這場勝利讓安條克失去小亞細亞西部許多據點。
+    detail: 前190年底或前189年初，採前190年慣用標年。羅馬與佩加蒙在同一陣營。
+    evidence: [record]
+    sources: [李維《羅馬史》, 阿庇安《羅馬史・敘利亞戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc188-apamea-treaty
+    type: politics
+    title: 阿帕米亞和約改變小亞細亞
+    start: ~-187-07
+    place: eu.apamea-kibotos
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.seleucid, leaders: [安條克三世]}, {polity: eu.pergamon}]
+    kid: 安條克三世答應撤出多處據點。佩加蒙和羅德島分到一些城市，地方勢力也有了更多活動空間。
+    detail: 羅德島取得利西亞部分地區與卡里亞若干城市，許多希臘城市獲承認自治。圖格受限，以主要駐點表示。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 阿庇安《羅馬史・敘利亞戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc181-aquileia
+    type: founding
+    title: 羅馬在東北邊設阿奎萊亞殖民地
+    start: ~-180-01
+    place: eu.aquileia
+    importance: 3
+    kid: 羅馬人在亞得里亞海最北端設殖民地。這座城成了通往阿爾卑斯山東邊的據點。
+    evidence: [record]
+    sources: [李維《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc168-pydna
+    type: battle
+    title: 彼得那之戰結束馬其頓王國
+    start: '-167-06'
+    place: eu.pydna
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [保盧斯]}, {polity: eu.macedon, leaders: [珀耳修斯]}]
+    winner: eu.rome
+    kid: 馬其頓長矛陣走上不平的地面後出現空隙。羅馬軍衝進空隙，國王珀耳修斯後來投降。
+    detail: 馬其頓先被拆成四個受羅馬規制的自治區，至前148年前後才改為行省。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc167-maccabees
+    type: politics
+    title: 猶太地爆發馬加比起義
+    start: ~-166-01
+    place: eu.jerusalem
+    importance: 2
+    sides: [{name: 馬加比家族, leaders: [猶大・馬加比]}, {polity: eu.seleucid, leaders: [安條克四世]}]
+    kid: 塞琉古王國干預耶路撒冷的宗教生活。馬加比家族和支持者組織反抗，幾年後重新使用聖殿。
+    detail: 《馬加比一書》記反抗者一方的解釋。強制措施、城內派別與地方叛亂的先後需對照，聖殿重獻通常定前164年。
+    evidence: [record]
+    sources: [《馬加比一書》, 約瑟夫斯《猶太古史》, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc150-galba-lusitani
+    type: politics
+    title: 羅馬與盧西塔尼亞人衝突升高
+    start: ~-149-01
+    place: eu.olisipo
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [加爾巴]}, {name: 盧西塔尼亞人}]
+    kid: 部分盧西塔尼亞人赴約，希望得到耕地。羅馬將領違反約定，攻擊這些人。後來，反抗擴大了。
+    detail: 加爾巴上任後誘使部分盧西塔尼亞人放下武器，再將他們殺害或賣作奴隸。阿庇安為後世敘事。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc149-third-punic-war
+    type: politics
+    title: 羅馬再度出兵迦太基
+    start: ~-148-05
+    place: eu.utica
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.carthage}]
+    kid: 羅馬軍在烏提卡登岸。羅馬提出的條件會讓迦太基居民離開海邊的城市，迦太基決定抵抗。
+    detail: 戰前迦太基曾在未獲羅馬許可下迎戰馬西尼薩。羅馬要求移城的細節出自阿庇安追述。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・布匿戰爭》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc148-macedonia-province
+    type: politics
+    title: 羅馬在馬其頓設行省
+    start: ~-147-07
+    place: eu.thessalonica
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.macedonian-merides}]
+    kid: 馬其頓再度起兵後被羅馬擊敗。羅馬派官員長期治理，原來的四個自治區就此結束。
+    detail: 安德里斯庫斯短暫掌權的年代為前149至前148年。前148取勝，行省制度確立也有繫於前146年的做法。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史提要》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc147-viriathus
+    type: politics
+    title: 維里阿圖斯帶領盧西塔尼亞人抵抗
+    start: ~-146-01
+    place: eu.olisipo
+    importance: 2
+    end: ~-138-01
+    sides: [{name: 盧西塔尼亞人, leaders: [維里阿圖斯]}, {polity: eu.rome}]
+    kid: 維里阿圖斯帶著熟悉山路的隊伍抵抗羅馬。羅馬有時打仗，有時也和他談條件。
+    detail: 阿庇安是後世敘述。維里阿圖斯在前139年被殺。參與談判者是否接受羅馬指使及回報，史料說法有別。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・西班牙戰爭》]
+    status: draft
+  - id: eu.bc146-carthage-falls
+    type: siege
+    title: 迦太基滅亡
+    start: ~-145-04
+    place: eu.carthage
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [小西庇阿]}, {polity: eu.carthage, leaders: [哈斯德魯巴]}]
+    winner: eu.rome
+    kid: 羅馬軍攻進迦太基，這座城市受到嚴重破壞。戰後，羅馬在北非設立行省。
+    detail: 西庇阿圍城後攻入城內，許多居民死於戰事、飢荒，倖存者多被奴役。戰後非洲行省只包括部分舊迦太基土地。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・布匿戰爭》, 李維《羅馬史提要》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc146-corinth-falls
+    type: siege
+    title: 科林斯遭羅馬軍攻陷
+    start: ~-145-08
+    place: eu.corinth
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [穆米烏斯]}, {name: 亞該亞同盟, leaders: [迪艾奧斯]}]
+    winner: eu.rome
+    kid: 亞該亞同盟和羅馬交戰失敗，科林斯受到嚴重破壞。戰後，羅馬能干預希臘各城的政事。
+    detail: 科林斯城遭洗劫、居民遭殺害或被奴役。希臘各地仍有地方自治，正式亞該亞行省為奧古斯都時期。版圖以羅馬軍事支配與後續管理表示，並非正式行省成立。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》, 李維《羅馬史提要》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc142-hasmonean-autonomy
+    type: politics
+    title: 西門取得猶太地的自治
+    start: ~-141-01
+    place: eu.jerusalem
+    importance: 2
+    sides: [{polity: eu.judaea, leaders: [西門・馬加比]}, {polity: eu.seleucid}]
+    kid: 塞琉古王同意減免徵收。西門和耶路撒冷的領袖自行治理，形成哈斯蒙尼王國的基礎。
+    detail: 前142／141年通常視作哈斯蒙尼實質自治的開端。王號和海岸地區的擴張發生於後續時期。
+    evidence: [record]
+    sources: [《馬加比一書》, 約瑟夫斯《猶太古史》, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc138-brutus-gallaecia
+    type: politics
+    title: 羅馬軍沿伊比利西岸北進
+    start: ~-137-07
+    place: eu.bracara
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [德基穆斯・尤尼烏斯・布魯圖斯]}, {name: 盧西塔尼亞人}]
+    kid: 羅馬將領布魯圖斯從西岸出發，越過河流。沿路一些城鎮向他投降，北部山區仍有社群自行治理。
+    detail: 前138至前136年的遠征主要確立通路和沿岸軍事力量。布拉加古城較晚建立，格子只表示其地區。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・西班牙戰爭》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc133-numantia
+    type: siege
+    title: 努曼提亞結束抵抗
+    start: ~-132-08
+    place: eu.numantia
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [小西庇阿]}, {name: 凱爾特伊比利人}]
+    kid: 小西庇阿帶軍把努曼提亞包圍。城裡食物耗盡後投降，羅馬在伊比利內陸的控制擴大。
+    detail: 居民多人餓死、自殺，倖存者有被奴役者。圍城年通常以前134到前133年表示。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・西班牙戰爭》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc133-gracchus-land
+    type: politics
+    title: 提比略・格拉古推動土地改革
+    start: ~-132-04
+    place: eu.rome
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [提比略・格拉古]}]
+    kid: 有些人占了很多公地，許多小農卻缺田。護民官提比略提議重新分配公地，引起激烈爭執。
+    detail: 法案涉及羅馬公有土地的占用與分配。提比略在選舉衝突中被殺，土地委員會之後仍運作。義大利盟友受影響程度有爭議。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈提比略・格拉古傳〉]
+    status: draft
+  - id: eu.bc133-pergamon-bequest
+    type: politics
+    title: 佩加蒙國王把王國留給羅馬
+    start: ~-132-05
+    place: eu.pergamon
+    importance: 2
+    sides: [{polity: eu.pergamon, leaders: [阿塔羅斯三世]}, {polity: eu.rome}]
+    kid: 阿塔羅斯三世在遺囑裡把王國留給羅馬。有人起來反對，羅馬過了幾年才派官員長期管理。
+    detail: 阿里斯托尼庫斯自稱歐邁尼斯三世。他的抵抗終結及亞細亞行省成形一般分別繫於前130／129年。遺贈當年保持佩加蒙顏色。
+    evidence: [record]
+    sources: [斯特拉波《地理志》, 李維《羅馬史提要》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc130-aristonicus
+    type: surrender
+    title: 佩加蒙王位爭奪告終
+    start: ~-129-07
+    place: eu.pergamon
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.pergamon, leaders: [阿里斯托尼庫斯]}]
+    kid: 阿里斯托尼庫斯召集追隨者抵抗羅馬，後來被羅馬軍打敗。羅馬開始在舊王國設立行省。
+    detail: 戰事末年及行省組織的年代有前130與前129年的分法。
+    evidence: [record]
+    sources: [斯特拉波《地理志》, 李維《羅馬史提要》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc123-gaius-gracchus
+    type: politics
+    title: 蓋約・格拉古提出一連串新法
+    start: ~-122-01
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蓋約・格拉古]}]
+    kid: 蓋約推動穀物補助、修路和設殖民地，希望改善生活。他也提出改變盟友的公民資格，引起爭論。
+    detail: 前122年續任。前121年政治衝突中他與多名支持者死亡。關於其各項法案的通過先後仍有爭論。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈蓋約・格拉古傳〉]
+    status: draft
+  - id: eu.bc123-balearic-conquest
+    type: politics
+    title: 羅馬占領巴利亞利群島
+    start: ~-122-07
+    place: eu.baleares
+    importance: 3
+    kid: 羅馬軍從伊比利往東航行，控制幾個島上的港口。後來，島上出現新的羅馬城鎮。
+    detail: 戰事跨前123至前121年。斯特拉波的海盜敘事呈現羅馬作戰理由，島民觀點少有文字流傳。
+    evidence: [record]
+    sources: [斯特拉波《地理志》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc121-transalpine-gaul
+    type: politics
+    title: 羅馬掌握往伊比利的南高盧通道
+    start: ~-120-08
+    place: eu.vienne
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [法比烏斯・馬克西穆斯]}, {name: 阿洛布羅吉人}, {name: 阿維爾尼人}]
+    kid: 羅馬軍擊敗南高盧的幾支部隊，沿著隆河與海岸建起據點。從義大利陸路去伊比利更方便了。
+    detail: 前125至前121年征服，正式行省命名與制度逐步確立。馬賽此時仍是自治盟友。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc118-narbo
+    type: founding
+    title: 納博訥成為羅馬殖民地
+    start: ~-117-01
+    place: eu.narbo
+    importance: 2
+    sides: [{polity: eu.rome}]
+    kid: 羅馬把一座殖民地建在海岸和陸路交會的地方。人員和物資可以在這裡轉往伊比利。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc112-jugurthine-war
+    type: politics
+    title: 朱古達與羅馬的戰爭升高
+    start: ~-111-01
+    place: eu.cirta
+    importance: 2
+    sides: [{polity: eu.numidia, leaders: [朱古達]}, {polity: eu.rome}]
+    kid: 努米底亞王位發生爭執。朱古達拿下錫爾塔，羅馬決定出兵。
+    detail: 城陷後朱古達部隊殺害王位競爭者與城內多人，包含義大利商人。羅馬正式宣戰通常定在前111年。
+    evidence: [record]
+    sources: [撒路斯提烏斯《朱古達戰爭》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc107-marius-command
+    type: politics
+    title: 馬略接掌北非軍隊
+    start: ~-106-01
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [馬略]}]
+    kid: 馬略當上執政官，接手對朱古達的戰爭。他讓一些原本很少獲准當兵的貧窮公民入伍。
+    detail: 可考的是這次募兵方式，羅馬軍隊專業化經過長期變化，無法用一項「馬略改革」概括。
+    evidence: [record]
+    sources: [撒路斯提烏斯《朱古達戰爭》, 普魯塔克《希臘羅馬名人傳》〈馬略傳〉]
+    status: draft
+  - id: eu.bc105-jugurtha-captured
+    type: surrender
+    title: 朱古達被交給羅馬
+    start: ~-104-07
+    place: eu.cirta
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [馬略, 蘇拉]}, {polity: eu.mauretania, leaders: [布庫斯一世]}, {polity: eu.numidia, leaders: [朱古達]}]
+    kid: 茅利塔尼亞國王布庫斯和羅馬談判，把朱古達交給對方。戰爭結束後，努米底亞仍有自己的國王。
+    detail: 朱古達被擒和在羅馬被處死是兩件事。一般以前105年記被擒，前104年記被處死。
+    evidence: [record]
+    sources: [撒路斯提烏斯《朱古達戰爭》, 普魯塔克《希臘羅馬名人傳》〈馬略傳〉]
+    status: draft
+  - id: eu.bc105-arausio
+    type: battle
+    title: 羅馬軍在阿勞西奧失利
+    start: ~-104-10
+    place: eu.arausio
+    importance: 2
+    sides: [{name: 辛布里人}, {polity: eu.rome, leaders: [凱皮奧]}]
+    winner: 辛布里人
+    kid: 兩支羅馬軍在隆河附近與辛布里人等部隊交戰。羅馬將領沒能合作，軍隊遭到重創。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 普魯塔克《希臘羅馬名人傳》〈馬略傳〉]
+    status: draft
+  - id: eu.bc101-vercellae
+    type: battle
+    title: 羅馬軍在北義大利擊退辛布里人
+    start: ~-100-07
+    place: eu.vercellae
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [馬略、卡圖盧斯]}, {name: 辛布里人}]
+    winner: eu.rome
+    kid: 辛布里人從山口進入義大利。馬略和卡圖盧斯合軍，在平原上打敗他們。
+    detail: 「韋爾切萊會戰」的確切古地點仍有爭議。古代記載大量死傷，也有人遭奴役。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 普魯塔克《希臘羅馬名人傳》〈馬略傳〉]
+    status: draft

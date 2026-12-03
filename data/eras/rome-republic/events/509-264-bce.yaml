@@ -1,0 +1,396 @@
+events:
+  - id: eu.bc509-republic
+    type: founding
+    title: 羅馬趕走國王，建立共和
+    start: ~-508-01
+    place: eu.rome
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [布魯圖斯（共和初年）]}]
+    kid: 羅馬傳說，市民趕走了最後一位國王。後來由選出的官員治理，兩位執政官一起帶領城市。
+    detail: 前509年是羅馬傳統紀年。王政如何結束、早期共和官職如何形成，都缺乏同時代的完整記載。
+    evidence: [legend]
+    sources: [李維《羅馬史》卷一至二, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc494-tribunes
+    type: politics
+    title: 平民爭取護民官
+    start: ~-493-01
+    place: eu.sacred-mount
+    importance: 1
+    kid: 羅馬史書說，平民為了債務和生活壓力集體離開城市。談判後，他們可以選出護民官，替平民說話。
+    detail: 第一次平民撤離及護民官設立屬後世記載。事件地點有聖山、阿文提諾山等說法，此處採李維較偏好的聖山。
+    evidence: [record]
+    sources: [李維《羅馬史》卷二, 哈利卡納蘇斯的狄奧尼西奧斯《羅馬古事記》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc480-himera
+    type: battle
+    title: 西西里城邦守住希梅拉
+    start: ~-479-01
+    place: eu.himera
+    importance: 2
+    sides: [{polity: eu.syracuse, leaders: [蓋隆]}, {polity: eu.carthage, leaders: [哈米爾卡]}]
+    winner: eu.syracuse
+    kid: 迦太基派軍到西西里。敘拉古和阿格里真托的盟軍趕去救援，解除了希梅拉的圍困。
+    detail: 交戰雙方的年代同步傳說存疑。
+    evidence: [record]
+    sources: [希羅多德《歷史》, 狄奧多羅斯《歷史叢書》]
+    status: draft
+  - id: eu.bc450-twelve-tables
+    type: politics
+    title: 羅馬公布十二表法
+    start: ~-449-01
+    place: eu.rome
+    importance: 1
+    kid: 羅馬把法規寫在十二塊板上。人們可以查到欠錢怎麼處理、家產怎麼分，也能知道打官司要走哪些步驟。
+    detail: 傳統分前451、450年兩批立法。原板已失，內容自後世作者引錄重建，公布過程仍有爭議。
+    evidence: [record]
+    sources: [李維《羅馬史》卷三, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc404-egypt-independent
+    type: politics
+    title: 埃及重新由本地法老治理
+    start: ~-403-01
+    place: eu.memphis
+    importance: 3
+    kid: 埃及人趁波斯忙著應付其他戰事，重新建立自己的王朝。
+    evidence: [record]
+    sources: [大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc396-veii
+    type: siege
+    title: 羅馬攻下維伊
+    start: ~-395-01
+    place: eu.veii
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [卡米盧斯]}, {polity: eu.etruria}]
+    winner: eu.rome
+    kid: 羅馬人渡過台伯河，長期圍攻北邊的維伊，最後拿下了這座城。
+    detail: 李維敘事帶有英雄傳說色彩。該格也含凱雷，凱雷並未在同年陷落。
+    evidence: [record]
+    sources: [李維《羅馬史》卷五, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc390-allia
+    type: battle
+    title: 高盧人攻入羅馬
+    start: ~-389-01
+    place: eu.allia
+    importance: 1
+    sides: [{name: 高盧人, leaders: [布倫努斯]}, {polity: eu.rome}]
+    winner: 高盧人
+    kid: 一支高盧軍隊在阿利亞河打敗羅馬軍，接著進入羅馬城。羅馬後來重新整頓城市和軍隊。
+    detail: 採常見的羅馬傳統紀年約前390年。現代學者多推定為前387年，亦見前386年。母鵝示警和卡米盧斯及時救城都是後世傳說。高盧軍撤離後沒有長期治理，因此版圖維持原色。
+    evidence: [record]
+    sources: [李維《羅馬史》卷五, 波利比烏斯《歷史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc367-licinian
+    type: politics
+    title: 平民爭取出任執政官
+    start: ~-366-01
+    place: eu.rome
+    importance: 2
+    kid: 羅馬史書記載，平民提出一連串法案，其中一項讓平民也有機會成為執政官。
+    detail: 李維把法案合為一組。執政官規定的原貌以及土地條款年代，仍有爭論。
+    evidence: [record]
+    sources: [李維《羅馬史》卷六, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc343-first-samnite-war
+    type: politics
+    title: 坎帕尼亞求援，羅馬出兵
+    start: ~-342-01
+    place: eu.capua
+    importance: 2
+    sides: [{polity: eu.rome}, {name: 薩莫奈人}]
+    kid: 卡普阿向羅馬求援，羅馬和薩莫奈人交戰。這是兩方長期爭奪義大利中部的開端。
+    detail: 前343至前341年的第一次薩莫奈戰爭主要出自李維追記。卡普阿求援與投降的細節仍有爭論，正式歸入羅馬體系畫在前338年。
+    evidence: [record]
+    sources: [李維《羅馬史》卷七, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc338-chaeronea
+    type: battle
+    title: 馬其頓在喀羅尼亞取勝
+    start: ~-337-01
+    place: eu.chaeronea
+    importance: 2
+    sides: [{polity: eu.macedon, leaders: [腓力二世]}, {name: 希臘城邦}]
+    winner: eu.macedon
+    kid: 腓力二世的軍隊打敗雅典和底比斯的聯軍。接著，多數希臘城邦加入由馬其頓領導的同盟。
+    detail: 斯巴達未加入。雅典及多處盟邦保留自己的制度。此時只換有可考駐軍的格。
+    evidence: [record]
+    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc338-latin-league
+    type: politics
+    title: 拉丁同盟解散
+    start: ~-337-01
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome}, {name: 拉丁人}]
+    kid: 羅馬打贏拉丁戰爭後，分別和各城訂規則。有些城的居民成為羅馬公民，有些仍能自己管理城內的事。
+    detail: 前340至前338年的戰爭後，各城市獲得不同公民資格或條約地位。卡普阿獲無投票權公民身分。
+    evidence: [record]
+    sources: [李維《羅馬史》卷八, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc336-alexander-succeeds
+    type: succession
+    title: 亞歷山大接掌馬其頓
+    start: ~-335-01
+    place: eu.pella
+    importance: 3
+    sides: [{polity: eu.alexander, leaders: [亞歷山大三世]}]
+    kid: 腓力二世遇害後，他的兒子亞歷山大成為國王。他先穩住馬其頓和希臘，再帶兵渡海。
+    evidence: [record]
+    sources: [阿里安《亞歷山大遠征記》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc333-issus
+    type: battle
+    title: 亞歷山大在伊蘇斯打敗波斯軍
+    start: ~-332-01
+    place: eu.issus
+    importance: 2
+    sides: [{polity: eu.alexander, leaders: [亞歷山大三世]}, {polity: eu.persia, leaders: [大流士三世]}]
+    winner: eu.alexander
+    kid: 亞歷山大帶軍進入小亞細亞，在伊蘇斯擊退波斯王大流士。他接著沿海岸向南前進。
+    detail: 小亞細亞沿海據點從前334年起相繼易手。北岸黑海城市、山區與亞美尼亞各地的實控不能由此戰推定。
+    evidence: [record]
+    sources: [阿里安《亞歷山大遠征記》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc331-gaugamela
+    type: battle
+    title: 高加米拉之戰後，波斯王失去核心地區
+    start: ~-330-01
+    place: eu.gaugamela
+    importance: 2
+    sides: [{polity: eu.alexander, leaders: [亞歷山大三世]}, {polity: eu.persia, leaders: [大流士三世]}]
+    winner: eu.alexander
+    kid: 大流士在高加米拉再度戰敗。亞歷山大接著進入巴比倫，波斯帝國的許多地方轉由他掌管。
+    detail: 亞歷山大先在前332年進入埃及，再於前331年擊敗大流士。亞歷山卓此時才開始建城。
+    evidence: [record]
+    sources: [阿里安《亞歷山大遠征記》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc326-second-samnite-war
+    type: politics
+    title: 羅馬與薩莫奈再度交戰
+    start: ~-325-01
+    place: eu.neapolis
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.samnium}]
+    kid: 羅馬與那不勒斯訂約後，戰事擴大到山區。薩莫奈各部的軍隊一起迎戰。
+    detail: 那不勒斯圍城始於前327年，條約通常繫於前326年。
+    evidence: [record]
+    sources: [李維《羅馬史》卷八]
+    status: draft
+  - id: eu.bc323-alexander-dies
+    type: death
+    title: 亞歷山大在巴比倫病逝
+    start: ~-322-01
+    place: eu.babylon
+    importance: 2
+    sides: [{polity: eu.alexander, leaders: [亞歷山大三世]}]
+    kid: 亞歷山大沒有留下能立刻接掌全國的人。幾位將軍先分管各地，後來為了土地和王位打仗。
+    detail: 巴比倫分封與日後的國號是不同階段。托勒密前323年為總督，至前305／304年才稱王。
+    evidence: [record]
+    sources: [阿里安《亞歷山大遠征記》, 狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc321-caudine-forks
+    type: battle
+    title: 羅馬軍在考狄昂隘谷被包圍
+    start: ~-320-01
+    place: eu.caudine-forks
+    importance: 2
+    sides: [{polity: eu.samnium, leaders: [蓋烏斯・龐提烏斯]}, {polity: eu.rome}]
+    winner: eu.samnium
+    kid: 薩莫奈人堵住山谷兩端。被困住的羅馬軍只好接受停戰條件，才走出山谷。
+    detail: 史書說羅馬軍投降後被迫從矛架下穿過。停戰條款的真實性及延續時間有爭議。
+    evidence: [record]
+    sources: [李維《羅馬史》卷九]
+    status: draft
+  - id: eu.bc314-luceria
+    type: politics
+    title: 羅馬在盧凱里亞設殖民地
+    start: ~-313-01
+    place: eu.luceria
+    importance: 3
+    kid: 羅馬人在阿普利亞建起殖民地。軍隊可以把這裡當成往山區行動的據點。
+    evidence: [record]
+    sources: [李維《羅馬史》卷九]
+    status: draft
+  - id: eu.bc312-seleucus-babylon
+    type: politics
+    title: 塞琉古重返巴比倫
+    start: ~-311-01
+    place: eu.babylon
+    importance: 2
+    sides: [{polity: eu.seleucid, leaders: [塞琉古一世]}]
+    kid: 塞琉古回到巴比倫，重新掌握兩河流域的據點。後來，這裡成為塞琉古王國的根基。
+    evidence: [record]
+    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc304-samnite-peace
+    type: politics
+    title: 第二次薩莫奈戰爭停戰
+    start: ~-303-01
+    place: eu.bovianum
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.samnium}]
+    kid: 羅馬和薩莫奈人再度講和。幾年後，雙方又為控制山區和附近城鎮開戰。
+    evidence: [record]
+    sources: [李維《羅馬史》卷九]
+    status: draft
+  - id: eu.bc301-ipsus
+    type: battle
+    title: 繼業者在伊普蘇斯重新分出地盤
+    start: ~-300-01
+    place: eu.ipsus
+    importance: 2
+    sides: [{polity: eu.seleucid, leaders: [塞琉古一世], team: 1}, {polity: eu.lysimachus, leaders: [利西馬科斯], team: 1}, {polity: eu.antigonids, leaders: [安提柯一世], team: 2}]
+    kid: 亞歷山大的舊將結盟，打敗了安提柯。戰後，小亞細亞和敘利亞的一些城市改由其他將軍治理。
+    detail: 卡山德一方由普萊斯塔爾科斯率軍。塞浦路斯仍由德米特里掌握至約前295／294年。
+    evidence: [record]
+    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc298-third-samnite-war
+    type: politics
+    title: 第三次薩莫奈戰爭開始
+    start: ~-297-01
+    place: eu.bovianum
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.samnium}]
+    kid: 薩莫奈軍和羅馬在山區再開戰。一些伊特拉斯坎城邦和高盧隊伍也加入了對抗羅馬的行動。
+    evidence: [record]
+    sources: [李維《羅馬史》卷十, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc295-sentinum
+    type: battle
+    title: 森提努姆之戰
+    start: ~-294-01
+    place: eu.sentinum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [法比烏斯・魯利安努斯]}, {polity: eu.samnium}, {name: 高盧人}]
+    winner: eu.rome
+    kid: 羅馬軍在森提努姆遇上薩莫奈與高盧等地的盟軍。打贏這一仗後，羅馬更容易把軍隊派到義大利中部。
+    detail: 以薩莫奈與高盧部隊為戰場雙方，伊特拉斯坎與翁布里亞的參戰方式在史書中另有交代。
+    evidence: [record]
+    sources: [李維《羅馬史》卷十]
+    status: draft
+  - id: eu.bc290-samnium-submits
+    type: surrender
+    title: 薩莫奈戰爭告一段落
+    start: ~-289-01
+    place: eu.bovianum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [庫里烏斯・登塔圖斯]}, {polity: eu.samnium}]
+    kid: 羅馬與薩莫奈各部訂立戰後條件。羅馬也在鄰近山區布置據點，勢力跨過義大利中部。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc281-corupedium
+    type: battle
+    title: 利西馬科斯敗於塞琉古
+    start: ~-280-07
+    place: eu.sardis
+    importance: 2
+    sides: [{polity: eu.seleucid, leaders: [塞琉古一世]}, {polity: eu.lysimachus, leaders: [利西馬科斯]}]
+    winner: eu.seleucid
+    kid: 兩位繼業者在薩第斯附近交戰。利西馬科斯戰死，他在小亞細亞的土地分到不同勢力手裡。
+    detail: 科魯佩迪翁位置未定，標薩第斯附近。利西馬科斯死後色雷斯不同地區仍經歷地方競爭。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・敘利亞戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc280-pyrrhic-war
+    type: battle
+    title: 皮洛士渡海參戰
+    start: ~-279-07
+    place: eu.heraclea-lucania
+    importance: 1
+    sides: [{polity: eu.epirus, leaders: [皮洛士], team: 1}, {polity: eu.greek-cities, team: 1}, {polity: eu.rome, team: 2}]
+    winner: eu.epirus
+    kid: 塔蘭托請皮洛士帶兵來幫忙。他用戰象打贏第一仗，雙方都付出很大代價，戰事又打了好幾年。
+    detail: 前280年赫拉克利亞之戰。塔蘭托容許皮洛士駐軍，地圖以其有效軍事控制著色。
+    routes: [{polity: eu.epirus, kind: naval, path: [eu.nicopolis-area, [19.05, 39.82], eu.tarentum], start: ~-279-07, end: ~-279-07}]
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈皮洛士傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc279-asculum
+    type: battle
+    title: 皮洛士在阿斯庫路姆苦戰
+    start: ~-278-07
+    place: eu.asculum-apulum
+    importance: 2
+    sides: [{polity: eu.epirus, leaders: [皮洛士]}, {polity: eu.rome}]
+    winner: eu.epirus
+    kid: 皮洛士又一次擊敗羅馬軍，自己的士兵也有許多死傷。後來，人們用他的名字形容代價很大的勝利。
+    detail: 普魯塔克明列不同作者對戰事與死傷的說法。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈皮洛士傳〉]
+    status: draft
+  - id: eu.bc278-pyrrhus-sicily
+    type: politics
+    title: 皮洛士應邀到西西里
+    start: ~-277-09
+    place: eu.syracuse
+    importance: 2
+    sides: [{polity: eu.epirus, leaders: [皮洛士]}, {polity: eu.syracuse}, {polity: eu.carthage}]
+    kid: 西西里的希臘城市請皮洛士幫忙抵擋迦太基。他渡海過去，幾年後又回到義大利。
+    detail: 皮洛士在島上曾實際掌軍政，西西里各城是否受他控制及何時改變各有差異。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈皮洛士傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc275-beneventum
+    type: battle
+    title: 羅馬在貝內文托擋住皮洛士
+    start: ~-274-07
+    place: eu.beneventum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [庫里烏斯・登塔圖斯]}, {polity: eu.epirus, leaders: [皮洛士]}]
+    winner: eu.rome
+    kid: 皮洛士回到義大利和羅馬交戰。羅馬守住陣地，皮洛士後來離開義大利。
+    detail: 當時地名通常寫馬勒文圖姆。前268年設殖民地後用貝內文圖姆之名。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈皮洛士傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc272-tarentum-surrenders
+    type: surrender
+    title: 塔蘭托向羅馬投降
+    start: ~-271-09
+    place: eu.tarentum
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.epirus}, {polity: eu.greek-cities}]
+    kid: 皮洛士死後，留在塔蘭托的守軍交出城市。羅馬也和義大利南部更多城市結盟。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc270-rhegium
+    type: siege
+    title: 羅馬收復海峽港口雷吉翁
+    start: ~-269-07
+    place: eu.rhegium
+    importance: 2
+    sides: [{polity: eu.rome}, {name: 坎帕尼亞守軍}]
+    kid: 一支羅馬派去的守軍奪取了雷吉翁。羅馬另派軍隊攻城，之後把城市交還原來的居民治理。
+    detail: 此事後羅馬處死投降的守軍。羅馬重建與居民的同盟、掌握軍事控制，故把城市列入羅馬同盟體系。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一]
+    status: draft
+  - id: eu.bc268-ariminum
+    type: founding
+    title: 羅馬在里米尼設殖民地
+    start: ~-267-01
+    place: eu.ariminum
+    importance: 3
+    kid: 羅馬人在亞得里亞海邊設了新殖民地。這讓羅馬在北方多了一個港口和軍事據點。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc264-first-punic-war
+    type: politics
+    title: 第一次布匿戰爭開始
+    start: ~-263-07
+    place: eu.messana
+    importance: 1
+    end: ~-240-01
+    sides: [{polity: eu.rome, leaders: [阿庇烏斯・克勞狄]}, {polity: eu.carthage}]
+    kid: 墨西拿的守軍向外求助。羅馬軍渡過海峽，和迦太基爭奪西西里的港口，戰爭打了二十多年。
+    detail: 墨西拿由馬梅爾廷人控制，羅馬接應後長期進駐。戰爭後續波及島上多個原本自治的城市。
+    evidence: [record]
+    sources: [波利比烏斯《歷史》卷一, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft

@@ -70,7 +70,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
               </li>
             );
           })}
-          {showUnits && <li className="lg-none"><span className={data.meta.unowned ? 'lg-flag plain' : 'lg-flag hatch'} /><span className="lg-name">{archaeology || fuzzy ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
+          {showUnits && <li className="lg-none"><span className={data.meta.unowned ? 'lg-flag plain' : 'lg-flag hatch'} /><span className="lg-name">{archaeology || (fuzzy && !data.meta.unowned) ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
           {groups.map((g, i) => [
             (showUnits || i > 0) && <li key={`sep-${g.label}`} className="lg-sep">{g.label}</li>,
             ...g.list.map((c) => (

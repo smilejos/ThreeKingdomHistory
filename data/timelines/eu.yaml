@@ -4,9 +4,9 @@
 #   依開始年份排序，所以羅馬共和排在亞歷山大之前；兩者年代重疊
 periods:
   - {id: eu-poleis, name: 希臘城邦, start: "~-799", end: "-337"}
-  - {id: eu-roman-republic, name: 羅馬共和, start: "~-508", end: "-26"}
+  - {id: eu-roman-republic, name: 羅馬共和, start: "~-508", end: "-26", era: rome-republic}
   - {id: eu-hellenistic, name: 亞歷山大與希臘化時代, start: "-335", end: "-145"}
-  - {id: eu-roman-empire, name: 羅馬帝國, start: "-26", end: "476"}
+  - {id: eu-roman-empire, name: 羅馬帝國, start: "-26", end: "476", era: rome-empire}
   - {id: eu-early-medieval, name: 中世紀前期, start: "476", end: "1000"}
   - {id: eu-late-medieval, name: 中世紀後期, start: "1000", end: "1453"}
   - {id: eu-renaissance, name: 文藝復興與宗教改革, start: "1453", end: "1648"}

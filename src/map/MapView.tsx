@@ -488,7 +488,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       {hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
-          <div>{ownerText(owners.get(hover.unit.id), polityById, t, fuzzy || archaeology, data.meta.unowned)}</div>
+          <div>{ownerText(owners.get(hover.unit.id), polityById, t, archaeology || (fuzzy && !data.meta.unowned), data.meta.unowned)}</div>
         </div>
       )}
     </div>

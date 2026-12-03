@@ -1,0 +1,1238 @@
+# 起點逐格依 ROME-SEAM.yaml。其後以主城與營區代表實際軍政控制。
+changes:
+  # 前27年1月接縫
+  - {t: "-26-01", unit: rome.latium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.praeneste, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tarracina, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.veii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tarquinii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.clusium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.volaterrae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pisae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.florentia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.umbria, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sena-gallica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ariminum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.picenum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sabini, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.marsi, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.samnium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.beneventum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.capua, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.neapolis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.luceria, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cannae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tarentum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.brundisium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lucania, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.paestum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.heraclea-lucania, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.thurii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.croton, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.rhegium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bononia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.placentia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.mediolanum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cremona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.verona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.patavium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aquileia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.histria, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tridentum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.taurini, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dertona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.genua, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.albingaunum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.syracusae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.messana, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.catina, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.henna, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.agrigentum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.panormus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lilybaeum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carales, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tharros, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.turris, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.corsica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.melita, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.emporiae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.barcino, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tarraco, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ilerda, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.caesaraugusta, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pompaelo, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dertosa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.saguntum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ilici, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carthago-nova, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.numantia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.clunia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bracara, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pallantia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.salmantica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.segovia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.toletum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.segobriga, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.castulo, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.corduba, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hispalis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.gades, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.malaca, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.acci, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.onoba, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.emerita, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.norba, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.olisipo, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pax-iulia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ossonoba, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.conimbriga, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.igaeditani, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.baleares, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.narbo, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tolosa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nemausus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.massilia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.forum-iulii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.valentia-gaul, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.vienna, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.genava, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.burdigala, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aquitania, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aginnum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.segodunum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.santones, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pictones, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lemovices, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.arverni, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bituriges, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lugdunum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aedui, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.alesia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sequani, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.senones, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.parisii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carnutes, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.turones, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.namnetes, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.veneti-gaul, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.rotomagus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.normandy, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.remi, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ambiani, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nervii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.morini, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.atuatuca, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.treveri, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.mediomatrici, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.argentorate, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.raurica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.helvetii, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.mogontiacum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.agrippina, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.vetera, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.emona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.siscia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iader, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.salona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.narona, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.doclea, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dyrrachium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.buthrotum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nicopolis-epirus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lychnidus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.stobi, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pella, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.thessalonica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.philippi, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.larissa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aetolia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.delphi, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.boeotia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.athenae, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.corinthus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.achaia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sparta, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cyclades, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.creta, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aenus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.perinthus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.byzantium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ilium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cyzicus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pergamum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sardis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ephesus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.miletus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.rhodus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.laodicea-lycus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.synnada, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dorylaeum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nicomedia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.heraclea-pontica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.paphlagonia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sinope, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cilicia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.amisus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.salamis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.antiochia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.beroea, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.apamea, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.emesa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.phoenice, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.damascus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.alexandria, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.delta, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pelusium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.memphis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.arsinoe, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hermopolis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ptolemais, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.thebae-egypt, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.syene, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.berenice-red-sea, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.siwa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.oasis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.paraetonium, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cyrene, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.berenice-cyrenaica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.syrtis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.leptis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carthago, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.utica, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hadrumetum, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.zama, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tacape, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.capsa, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hippo, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.theveste, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cirta, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sitifis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.auzia, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.caesarea-mauretania, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.portus-magnus, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pomaria, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.rusaddir, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tingis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.volubilis, owner: eu.rome, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dura, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nisibis, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.singara, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.adiabene, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.anatha, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ctesiphon, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.babylon, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.uruk, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.charax, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.atropatene, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.media, owner: eu.parthia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.serdica, owner: eu.thrace, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.nicopolis-istrum, owner: eu.thrace, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.philippopolis, owner: eu.thrace, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hadrianopolis, owner: eu.thrace, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.anchialus, owner: eu.thrace, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ancyra, owner: eu.galatia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iconium, owner: eu.galatia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.antiochia-pisidia, owner: eu.galatia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.pamphylia, owner: eu.galatia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cilicia-aspera, owner: eu.galatia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.theodosiopolis, owner: eu.armenia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sophene, owner: eu.armenia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tigranocerta, owner: eu.armenia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.artaxata, owner: eu.armenia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.van, owner: eu.armenia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tyana, owner: eu.cappadocia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cappadocia, owner: eu.cappadocia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sebastea, owner: eu.cappadocia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.melitene, owner: eu.cappadocia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.amasea, owner: eu.pontus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.trapezus, owner: eu.pontus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.armenia-minor, owner: eu.pontus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.colchis, owner: eu.pontus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.galilaea, owner: eu.judaea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.caesarea-judaea, owner: eu.judaea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hierosolyma, owner: eu.judaea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.gaza, owner: eu.judaea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bostra, owner: eu.nabataea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.petra, owner: eu.nabataea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hegra, owner: eu.nabataea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sinai, owner: eu.nabataea, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bosporus, owner: eu.bosporus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tanais, owner: eu.bosporus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.maeotae, owner: eu.bosporus, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.noricum, owner: eu.noricum, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iuvavum, owner: eu.noricum, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lycia, owner: eu.lycia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.commagene, owner: eu.commagene, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.palmyra, owner: eu.palmyra, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iberia, owner: eu.iberia, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.albania, owner: eu.albania, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.osroene, owner: eu.osroene, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.augusta-praetoria, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iuliobriga, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.asturica, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lucus, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.alpes-maritimae, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.vallis-poenina, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.batavi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.agri-decumates, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.londinium, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cantiaci, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.camulodunum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iceni, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.noviomagus-regni, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.durnovaria, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.isca-dumnoniorum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.corinium, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.silures, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ordovices, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.viroconium, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ratae, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lindum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.deva, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.eburacum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hadrians-wall, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lowlands, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.caledonia, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hibernia-n, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hibernia-s, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.curia, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.raetia, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.castra-regina, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carnuntum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.savaria, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aquincum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sopianae, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sirmium, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.dalmatia-interior, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.singidunum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.municipium-s, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.naissus, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.scupi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.ratiaria, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.oescus, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.durostorum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.marcianopolis, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tomis, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sarmizegetusa, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.apulum, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.napoca, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.brasov, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.drobeta, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.wallachia, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.carpi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.caspian-gates, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hira, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.gheriat, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.garama, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lambaesis, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.gaetulia, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.atlas, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.frisii, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.chauci, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.bructeri, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.sugambri, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cherusci, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.chatti, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.hermunduri, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.langobardi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.saxones, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.cimbri, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.danube-isles, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.semnones, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.marcomanni, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.quadi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.silingi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.burgundiones, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.rugii, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.gothones, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.lugii, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.venedi, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.aestii, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.iazyges, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.costoboci, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.tyras, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.olbia-pontica, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.chersonesus, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.roxolani, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.goths-dnieper, owner: null, note: 依前27年1月接縫表}
+  - {t: "-26-01", unit: rome.alani, owner: null, note: 依前27年1月接縫表}
+
+  # 奧古斯都時期
+  - {t: "~-24-07", unit: rome.caesarea-mauretania, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.portus-magnus, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.pomaria, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.rusaddir, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.tingis, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.volubilis, owner: eu.mauretania, event: eu.bc25-juba, note: 依狄奧《羅馬史》卷53尤巴受封。東端只取可由凱撒利亞統攝的沿海主城，奧齊亞格不隨轉。}
+  - {t: "~-24-07", unit: rome.augusta-praetoria, owner: eu.rome, event: eu.bc25-salassi}
+  - {t: "~-24-07", unit: rome.ancyra, owner: eu.rome, event: eu.bc25-galatia, note: 潘菲利亞有城市個別安排，著色依主城逐步納入。}
+  - {t: "~-24-07", unit: rome.iconium, owner: eu.rome, event: eu.bc25-galatia, note: 潘菲利亞有城市個別安排，著色依主城逐步納入。}
+  - {t: "~-24-07", unit: rome.antiochia-pisidia, owner: eu.rome, event: eu.bc25-galatia, note: 潘菲利亞有城市個別安排，著色依主城逐步納入。}
+  - {t: "~-24-07", unit: rome.pamphylia, owner: eu.rome, event: eu.bc25-galatia, note: 潘菲利亞有城市個別安排，著色依主城逐步納入。}
+  - {t: "~-24-07", unit: rome.cilicia-aspera, owner: eu.rome, event: eu.bc25-galatia}
+  - {t: "~-19-07", unit: rome.cilicia-aspera, owner: eu.cappadocia, event: eu.bc20-parthian-standards, note: 狄奧《羅馬史》卷54記將海濱奇里乞亞交給阿基勞斯。前25至前20年間先用羅馬接管前加拉提亞王領作過渡。}
+  - {t: "~-18-07", unit: rome.iuliobriga, owner: eu.rome, event: eu.bc19-cantabrian-end}
+  - {t: "~-18-07", unit: rome.asturica, owner: eu.rome, event: eu.bc19-cantabrian-end}
+  - {t: "~-18-07", unit: rome.lucus, owner: eu.rome, event: eu.bc19-cantabrian-end}
+  - {t: "~-14-07", unit: rome.curia, owner: eu.rome, event: eu.bc15-alpine-campaign}
+  - {t: "~-14-07", unit: rome.raetia, owner: eu.rome, event: eu.bc15-alpine-campaign}
+  - {t: "~-14-07", unit: rome.castra-regina, owner: eu.rome, event: eu.bc15-alpine-campaign}
+  - {t: "~-14-07", unit: rome.vallis-poenina, owner: eu.rome, event: eu.bc15-alpine-campaign}
+  - {t: "~-14-07", unit: rome.noricum, owner: eu.rome, event: eu.bc15-noricum}
+  - {t: "~-14-07", unit: rome.iuvavum, owner: eu.rome, event: eu.bc15-noricum}
+  - {t: "~-13-07", unit: rome.alpes-maritimae, owner: eu.rome, event: eu.bc14-maritime-alps}
+  - {t: "~-11-07", unit: rome.batavi, owner: eu.rome, event: eu.bc12-drusus-rhine, note: 以河口軍政及基地納入代表，由部族繼續管理部分內務。}
+  - {t: "~-10-07", unit: rome.bructeri, owner: eu.rome, event: eu.bc11-german-forts, note: 利珀河軍營（奧伯拉登、哈爾滕）代表走廊，格子大於軍營實際範圍。}
+  - {t: "~-10-07", unit: rome.sugambri, owner: eu.rome, event: eu.bc11-german-forts, note: 利珀河軍營（奧伯拉登、哈爾滕）代表走廊，格子大於軍營實際範圍。}
+  - {t: "~-8-07", unit: rome.sirmium, owner: eu.rome, event: eu.bc12-pannonia, note: 狄奧《羅馬史》卷54與《功業錄》，以薩瓦河及南潘諾尼亞主道先行。內達爾馬提亞實控隨軍事走廊推定。}
+  - {t: "~-8-07", unit: rome.sopianae, owner: eu.rome, event: eu.bc12-pannonia, note: 狄奧《羅馬史》卷54與《功業錄》，以薩瓦河及南潘諾尼亞主道先行。內達爾馬提亞實控隨軍事走廊推定。}
+  - {t: "~-8-07", unit: rome.savaria, owner: eu.rome, event: eu.bc12-pannonia, note: 狄奧《羅馬史》卷54與《功業錄》，以薩瓦河及南潘諾尼亞主道先行。內達爾馬提亞實控隨軍事走廊推定。}
+  - {t: "~-8-07", unit: rome.dalmatia-interior, owner: eu.rome, event: eu.bc12-pannonia, note: 狄奧《羅馬史》卷54與《功業錄》，以薩瓦河及南潘諾尼亞主道先行。內達爾馬提亞實控隨軍事走廊推定。}
+  - {t: "~-3-07", unit: rome.gaza, owner: eu.rome, event: eu.bc4-herod}
+  - {t: "~4-07", unit: rome.cherusci, owner: eu.rome, note: 維萊尤斯《羅馬史》記提比略越威悉河與冬營；以威悉河常用軍事走廊近似，卡蒂和易北河以東不著色。}
+  - {t: "~6-07", unit: rome.caesarea-judaea, owner: eu.rome, event: eu.6-judaea-province}
+  - {t: "~6-07", unit: rome.hierosolyma, owner: eu.rome, event: eu.6-judaea-province}
+  - {t: "~6-07", unit: rome.carnuntum, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.singidunum, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.municipium-s, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.naissus, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.scupi, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.ratiaria, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~6-07", unit: rome.oescus, owner: eu.rome, note: 狄奧《羅馬史》、塔西佗《編年史》及《巴林頓地圖集》。卡農圖姆為西元6年備戰基地；默西亞走廊分期不精確，採最早可考軍事體系近似。}
+  - {t: "~9-09", unit: rome.bructeri, owner: null, event: eu.9-teutoburg}
+  - {t: "~9-09", unit: rome.sugambri, owner: null, event: eu.9-teutoburg}
+  - {t: "~9-09", unit: rome.cherusci, owner: null, event: eu.9-teutoburg}
+
+  # 提比略至尼祿
+  - {t: "~17-07", unit: rome.tyana, owner: eu.rome, event: eu.17-cappadocia}
+  - {t: "~17-07", unit: rome.cappadocia, owner: eu.rome, event: eu.17-cappadocia}
+  - {t: "~17-07", unit: rome.sebastea, owner: eu.rome, event: eu.17-cappadocia}
+  - {t: "~17-07", unit: rome.melitene, owner: eu.rome, event: eu.17-cappadocia}
+  - {t: "~17-07", unit: rome.commagene, owner: eu.rome, event: eu.17-commagene-first}
+  - {t: "~17-07", unit: rome.cilicia-aspera, owner: eu.rome, note: 阿基勞斯去世後的短期直接管轄以羅馬色近似；卡利古拉或克勞狄時期由科馬基尼的安條克四世管部分地帶（狄奧《羅馬史》）。實際海岸封地界未明。}
+  - {t: "~19-07", unit: rome.palmyra, owner: eu.rome, event: eu.19-palmyra-roman}
+  - {t: "~38-07", unit: rome.commagene, owner: eu.commagene, event: eu.38-agrippa-restoration}
+  - {t: "~41-07", unit: rome.cilicia-aspera, owner: eu.commagene, note: 克勞狄確認安條克四世領地，沿岸部分山地奇里乞亞歸其王室；塔西佗《編年史》記其軍事管理。大格採沿岸主城表示，界線待考。}
+  - {t: "~41-07", unit: rome.caesarea-judaea, owner: eu.judaea, event: eu.41-agrippa-judaea}
+  - {t: "~41-07", unit: rome.hierosolyma, owner: eu.judaea, event: eu.41-agrippa-judaea}
+  - {t: "~42-07", unit: rome.caesarea-mauretania, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~42-07", unit: rome.portus-magnus, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~42-07", unit: rome.pomaria, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~42-07", unit: rome.rusaddir, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~42-07", unit: rome.tingis, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~42-07", unit: rome.volubilis, owner: eu.rome, event: eu.42-mauretania-provinces}
+  - {t: "~43-07", unit: rome.londinium, owner: eu.rome, event: eu.43-britain-invasion}
+  - {t: "~43-07", unit: rome.cantiaci, owner: eu.rome, event: eu.43-britain-invasion}
+  - {t: "~43-07", unit: rome.camulodunum, owner: eu.rome, event: eu.43-britain-invasion}
+  - {t: "~43-07", unit: rome.lycia, owner: eu.rome, event: eu.43-lycia}
+  - {t: "~44-07", unit: rome.galilaea, owner: eu.rome, event: eu.44-agrippa-death}
+  - {t: "~44-07", unit: rome.caesarea-judaea, owner: eu.rome, event: eu.44-agrippa-death}
+  - {t: "~44-07", unit: rome.hierosolyma, owner: eu.rome, event: eu.44-agrippa-death}
+  - {t: "~45-07", unit: rome.aquincum, owner: eu.rome, note: 阿昆庫姆考古所見一世紀中葉早期輔助軍營，採克勞狄時期近似；晚一世紀才有大型軍團據點。}
+  - {t: "~46-07", unit: rome.serdica, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.nicopolis-istrum, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.philippopolis, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.hadrianopolis, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.anchialus, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.durostorum, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.marcianopolis, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~46-07", unit: rome.tomis, owner: eu.rome, event: eu.46-thrace, note: 下多瑙河東段逐步納入默西亞防務，以色雷斯末次併入年作編碼。}
+  - {t: "~47-07", unit: rome.durnovaria, owner: eu.rome, event: eu.47-britain-west}
+  - {t: "~47-07", unit: rome.corinium, owner: eu.rome, event: eu.47-britain-west}
+  - {t: "~50-07", unit: rome.noviomagus-regni, owner: eu.regni, note: 塔西佗《阿古利可拉傳》及奇切斯特尼普頓與密涅瓦銘文（RIB 91）。科吉杜布努斯在南方為羅馬盟王，採奇切斯特一格。}
+  - {t: "~55-07", unit: rome.viroconium, owner: eu.rome, note: 依英格蘭遺產委員會羅馬不列顛與各地早期軍營考古，約50年代向塞文河及中部設營。}
+  - {t: "~55-07", unit: rome.ratae, owner: eu.rome, note: 依英格蘭遺產委員會羅馬不列顛與各地早期軍營考古，約50年代向塞文河及中部設營。}
+  - {t: "~55-07", unit: rome.lindum, owner: eu.rome, note: 依英格蘭遺產委員會羅馬不列顛與各地早期軍營考古，約50年代向塞文河及中部設營。}
+  - {t: "~60-10", unit: rome.iceni, owner: eu.rome, event: eu.60-boudica, note: 起事後失去王國，轉色用反抗前後的行省化，並非為某場勝利蓋印。}
+  - {t: "~64-07", unit: rome.amasea, owner: eu.rome, event: eu.64-pontus}
+  - {t: "~64-07", unit: rome.trapezus, owner: eu.rome, event: eu.64-pontus}
+  - {t: "~64-07", unit: rome.colchis, owner: eu.lazica, event: eu.64-pontus, note: 格跨科爾基斯沿岸及拉齊卡內陸，優先反映內陸地方王權，不將少數羅馬沿岸駐軍擴為全格實控。阿里安《黑海巡航記》所見拉齊卡王約131年方有明確證據，64起點是便於交接的近似。}
+
+  # 弗拉維時期
+  - {t: "~71-07", unit: rome.eburacum, owner: eu.rome, note: 英格蘭遺產委員會羅馬不列顛及約克早期軍團堡考古。}
+  - {t: "~72-07", unit: rome.commagene, owner: eu.rome, event: eu.72-commagene-final}
+  - {t: "~72-07", unit: rome.cilicia-aspera, owner: eu.rome, event: eu.72-commagene-final}
+  - {t: "~72-07", unit: rome.armenia-minor, owner: eu.rome, event: eu.72-armenia-minor}
+  - {t: "~73-07", unit: rome.agri-decumates, owner: eu.rome, event: eu.73-decumates}
+  - {t: "~74-07", unit: rome.silures, owner: eu.rome, note: 英格蘭遺產委員會羅馬不列顛，參照卡利昂與埃克塞特早期駐軍遺址。南威爾斯與德文分期以約74年整合，埃克塞特起營較早。}
+  - {t: "~74-07", unit: rome.isca-dumnoniorum, owner: eu.rome, note: 英格蘭遺產委員會羅馬不列顛，參照卡利昂與埃克塞特早期駐軍遺址。南威爾斯與德文分期以約74年整合，埃克塞特起營較早。}
+  - {t: "~78-07", unit: rome.ordovices, owner: eu.rome, event: eu.78-agricola-wales}
+  - {t: "~78-07", unit: rome.deva, owner: eu.rome, event: eu.78-agricola-wales}
+  - {t: "~80-07", unit: rome.hadrians-wall, owner: eu.rome, note: 塔西佗《阿古利可拉傳》，文多蘭達及特里蒙提烏姆早期軍營。低地格近似駐軍廊帶，不納入高地。}
+  - {t: "~80-07", unit: rome.lowlands, owner: eu.rome, note: 塔西佗《阿古利可拉傳》，文多蘭達及特里蒙提烏姆早期軍營。低地格近似駐軍廊帶，不納入高地。}
+  - {t: "~80-07", unit: rome.noviomagus-regni, owner: eu.rome, note: 奇切斯特一帶王室在一世紀後期失去自治的精確時間不明，依羅馬化的奇切斯特及費什本遺址的年代近似。}
+  - {t: "~85-07", unit: rome.sarmizegetusa, owner: eu.dacia, event: eu.86-dacian-raid, note: 狄奧《羅馬史》敘圖拉真交戰的達契亞王國。格取喀爾巴阡山地核心與西南渡口，不預設卡爾皮和瓦拉幾亞全為王國實控。}
+  - {t: "~85-07", unit: rome.apulum, owner: eu.dacia, event: eu.86-dacian-raid, note: 狄奧《羅馬史》敘圖拉真交戰的達契亞王國。格取喀爾巴阡山地核心與西南渡口，不預設卡爾皮和瓦拉幾亞全為王國實控。}
+  - {t: "~85-07", unit: rome.napoca, owner: eu.dacia, event: eu.86-dacian-raid, note: 狄奧《羅馬史》敘圖拉真交戰的達契亞王國。格取喀爾巴阡山地核心與西南渡口，不預設卡爾皮和瓦拉幾亞全為王國實控。}
+  - {t: "~85-07", unit: rome.brasov, owner: eu.dacia, event: eu.86-dacian-raid, note: 狄奧《羅馬史》敘圖拉真交戰的達契亞王國。格取喀爾巴阡山地核心與西南渡口，不預設卡爾皮和瓦拉幾亞全為王國實控。}
+  - {t: "~85-07", unit: rome.drobeta, owner: eu.dacia, event: eu.86-dacian-raid, note: 狄奧《羅馬史》敘圖拉真交戰的達契亞王國。格取喀爾巴阡山地核心與西南渡口，不預設卡爾皮和瓦拉幾亞全為王國實控。}
+  - {t: "~87-07", unit: rome.lowlands, owner: null, event: eu.84-mons-graupius, note: 初期北方軍營逐步撤退；約87年至一世紀末各址不同。暫取87年，以約142年再次推進。}
+
+  # 圖拉真與哈德良
+  - {t: "~106-03", unit: rome.bostra, owner: eu.rome, event: eu.106-nabataea, note: 西奈為複合格，以納巴泰交通關鍵點及隨後的羅馬軍道代表。}
+  - {t: "~106-03", unit: rome.petra, owner: eu.rome, event: eu.106-nabataea, note: 西奈為複合格，以納巴泰交通關鍵點及隨後的羅馬軍道代表。}
+  - {t: "~106-03", unit: rome.hegra, owner: eu.rome, event: eu.106-nabataea, note: 西奈為複合格，以納巴泰交通關鍵點及隨後的羅馬軍道代表。}
+  - {t: "~106-03", unit: rome.sinai, owner: eu.rome, event: eu.106-nabataea, note: 西奈為複合格，以納巴泰交通關鍵點及隨後的羅馬軍道代表。}
+  - {t: "~106-07", unit: rome.sarmizegetusa, owner: eu.rome, event: eu.106-dacia}
+  - {t: "~106-07", unit: rome.apulum, owner: eu.rome, event: eu.106-dacia}
+  - {t: "~106-07", unit: rome.napoca, owner: eu.rome, event: eu.106-dacia}
+  - {t: "~106-07", unit: rome.drobeta, owner: eu.rome, event: eu.106-dacia}
+  - {t: "~106-07", unit: rome.brasov, owner: null, event: eu.106-dacia, note: 王國解體後，東側山口的長期羅馬營地較晚才有把握。}
+  - {t: "~114-07", unit: rome.theodosiopolis, owner: eu.rome, event: eu.114-trajan-armenia}
+  - {t: "~114-07", unit: rome.sophene, owner: eu.rome, event: eu.114-trajan-armenia}
+  - {t: "~114-07", unit: rome.tigranocerta, owner: eu.rome, event: eu.114-trajan-armenia}
+  - {t: "~114-07", unit: rome.artaxata, owner: eu.rome, event: eu.114-trajan-armenia}
+  - {t: "~114-07", unit: rome.van, owner: eu.rome, event: eu.114-trajan-armenia}
+  - {t: "~115-07", unit: rome.osroene, owner: eu.rome, event: eu.115-trajan-mesopotamia, note: 由圖拉真東方駐防與安息屬王更替近似；杜拉有圖拉真時硬證據包括帕爾米拉門附近的拉丁銘刻。辛賈爾格包含未攻克的哈特拉，不宣稱哈特拉受羅馬控制。}
+  - {t: "~115-07", unit: rome.nisibis, owner: eu.rome, event: eu.115-trajan-mesopotamia, note: 由圖拉真東方駐防與安息屬王更替近似；杜拉有圖拉真時硬證據包括帕爾米拉門附近的拉丁銘刻。辛賈爾格包含未攻克的哈特拉，不宣稱哈特拉受羅馬控制。}
+  - {t: "~115-07", unit: rome.adiabene, owner: eu.rome, event: eu.115-trajan-mesopotamia, note: 由圖拉真東方駐防與安息屬王更替近似；杜拉有圖拉真時硬證據包括帕爾米拉門附近的拉丁銘刻。辛賈爾格包含未攻克的哈特拉，不宣稱哈特拉受羅馬控制。}
+  - {t: "~115-07", unit: rome.singara, owner: eu.rome, event: eu.115-trajan-mesopotamia, note: 由圖拉真東方駐防與安息屬王更替近似；杜拉有圖拉真時硬證據包括帕爾米拉門附近的拉丁銘刻。辛賈爾格包含未攻克的哈特拉，不宣稱哈特拉受羅馬控制。}
+  - {t: "~115-07", unit: rome.dura, owner: eu.rome, event: eu.115-trajan-mesopotamia, note: 由圖拉真東方駐防與安息屬王更替近似；杜拉有圖拉真時硬證據包括帕爾米拉門附近的拉丁銘刻。辛賈爾格包含未攻克的哈特拉，不宣稱哈特拉受羅馬控制。}
+  - {t: "~117-08", unit: rome.brasov, owner: eu.rome, event: eu.106-dacia, note: 東部營地分期較晚（如庫米達瓦），依《巴林頓地圖集》及達契亞邊塞軍事考古，取哈德良時代起點近似。}
+  - {t: "~117-08", unit: rome.theodosiopolis, owner: eu.armenia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.sophene, owner: eu.armenia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.tigranocerta, owner: eu.armenia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.artaxata, owner: eu.armenia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.van, owner: eu.armenia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.osroene, owner: eu.osroene, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.nisibis, owner: eu.parthia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.singara, owner: eu.parthia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.adiabene, owner: eu.parthia, event: eu.117-hadrian}
+  - {t: "~117-08", unit: rome.dura, owner: eu.parthia, event: eu.117-hadrian}
+  - {t: "~128-07", unit: rome.lambaesis, owner: eu.rome, note: 哈德良視察第三奧古斯塔軍團的蘭巴埃西斯銘文（ILS 2487、9133–9135）。營地早於銘文，以文獻可證的年份著色。}
+
+  # 安敦寧至塞維魯
+  - {t: "~142-07", unit: rome.lowlands, owner: eu.rome, event: eu.142-antonine-wall}
+  - {t: "~162-07", unit: rome.lowlands, owner: null, event: eu.162-antonine-withdrawal}
+  - {t: "~165-07", unit: rome.dura, owner: eu.rome, event: eu.165-verus-ctesiphon}
+  - {t: "~198-01", unit: rome.nisibis, owner: eu.rome, event: eu.198-severus-parthia, note: 辛賈爾是羅馬據點；同格哈特拉仍有王國，羅馬兩次圍攻皆未得手。}
+  - {t: "~198-01", unit: rome.singara, owner: eu.rome, event: eu.198-severus-parthia, note: 辛賈爾是羅馬據點；同格哈特拉仍有王國，羅馬兩次圍攻皆未得手。}
+  - {t: "~198-07", unit: rome.gheriat, owner: eu.rome, note: 邊塞考古，蓋圖利亞取迪米迪堡、的黎波里取格里亞特和布恩傑姆營堡。軍政點線用格代表，不按沙漠腹地全域設防。}
+  - {t: "~198-07", unit: rome.gaetulia, owner: eu.rome, note: 邊塞考古，蓋圖利亞取迪米迪堡、的黎波里取格里亞特和布恩傑姆營堡。軍政點線用格代表，不按沙漠腹地全域設防。}
+  - {t: "~214-07", unit: rome.osroene, owner: eu.rome, event: eu.214-osroene}
+
+  # 三世紀危機
+  - {t: "~224-04", unit: rome.media, owner: eu.sasanian, event: eu.224-sasanian}
+  - {t: "~224-04", unit: rome.atropatene, owner: eu.sasanian, event: eu.224-sasanian}
+  - {t: "~224-04", unit: rome.adiabene, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~224-04", unit: rome.anatha, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~224-04", unit: rome.ctesiphon, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~224-04", unit: rome.babylon, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~224-04", unit: rome.uruk, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~224-04", unit: rome.charax, owner: eu.sasanian, event: eu.224-sasanian, note: 薩珊先取核心據點，兩河南部的接管可能至約226年才落定，按224年王朝更替同步表示；波斯灣口有地方附庸，西岸部族不能一概視為直接管轄。}
+  - {t: "~240-07", unit: rome.singara, owner: eu.sasanian, event: eu.240-hatra, note: 包含哈特拉與辛賈爾之大格，按沙普爾戰事下暫取東側區域控制，北側羅馬軍重新反攻於243年。}
+  - {t: "~243-07", unit: rome.singara, owner: eu.rome, event: eu.243-resaina}
+  - {t: "~252-07", unit: rome.theodosiopolis, owner: eu.sasanian, event: eu.252-armenia-sasanian}
+  - {t: "~252-07", unit: rome.tigranocerta, owner: eu.sasanian, event: eu.252-armenia-sasanian}
+  - {t: "~252-07", unit: rome.artaxata, owner: eu.sasanian, event: eu.252-armenia-sasanian}
+  - {t: "~252-07", unit: rome.van, owner: eu.sasanian, event: eu.252-armenia-sasanian}
+  - {t: "~256-07", unit: rome.dura, owner: eu.sasanian, event: eu.256-dura-fall}
+  - {t: "~260-07", unit: rome.agri-decumates, owner: null, event: eu.260-decumates-end, note: 十一稅地撤營據羅馬邊塞考古；另據迪米迪堡遺址約三世紀中葉停用，借同年代切線分段，兩地非同一措施。}
+  - {t: "~260-07", unit: rome.gaetulia, owner: null, event: eu.260-decumates-end, note: 十一稅地撤營據羅馬邊塞考古；另據迪米迪堡遺址約三世紀中葉停用，借同年代切線分段，兩地非同一措施。}
+  - {t: "~260-07", unit: rome.narbo, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.tolosa, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.nemausus, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.massilia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.forum-iulii, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.alpes-maritimae, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.valentia-gaul, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.vienna, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.genava, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.burdigala, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.aquitania, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.aginnum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.segodunum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.santones, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.pictones, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.lemovices, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.arverni, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.bituriges, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.lugdunum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.aedui, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.alesia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.sequani, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.senones, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.parisii, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.carnutes, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.turones, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.namnetes, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.veneti-gaul, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.rotomagus, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.normandy, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.remi, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ambiani, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.nervii, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.morini, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.atuatuca, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.treveri, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.mediomatrici, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.argentorate, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.raurica, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.helvetii, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.vallis-poenina, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.mogontiacum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.agrippina, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.vetera, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.batavi, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.londinium, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.cantiaci, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.camulodunum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.iceni, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.noviomagus-regni, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.durnovaria, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.isca-dumnoniorum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.corinium, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.silures, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ordovices, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.viroconium, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ratae, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.lindum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.deva, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.eburacum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.hadrians-wall, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.emporiae, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.barcino, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.tarraco, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ilerda, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.caesaraugusta, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.pompaelo, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.dertosa, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.saguntum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ilici, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.carthago-nova, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.numantia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.clunia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.iuliobriga, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.asturica, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.lucus, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.bracara, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.pallantia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.salmantica, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.segovia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.toletum, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.segobriga, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.castulo, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.corduba, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.hispalis, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.gades, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.malaca, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.acci, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.onoba, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.emerita, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.norba, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.olisipo, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.pax-iulia, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.ossonoba, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.conimbriga, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.igaeditani, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~260-07", unit: rome.baleares, owner: eu.gallic-empire, event: eu.260-gallic-empire, note: 只移交原屬羅馬的格（依波斯圖穆斯錢幣、銘文與英格蘭遺產委員會）。南高盧及阿爾卑斯邊界是推估。}
+  - {t: "~270-12", unit: rome.antiochia, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.commagene, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.beroea, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.apamea, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.emesa, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.phoenice, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.damascus, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.palmyra, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.alexandria, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.delta, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.pelusium, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.memphis, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.arsinoe, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.hermopolis, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.ptolemais, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.thebae-egypt, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.syene, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.berenice-red-sea, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.siwa, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.oasis, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.paraetonium, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.bostra, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.petra, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.hegra, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.sinai, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.galilaea, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.caesarea-judaea, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.hierosolyma, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.gaza, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~270-12", unit: rome.osroene, owner: eu.palmyrene-empire, event: eu.270-palmyrene-egypt, note: 杜拉已毀，不能以帕米拉軍事所及畫原城復營；埃及取行省內主要尼羅河與紅海據點。}
+  - {t: "~271-07", unit: rome.cilicia, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.cilicia-aspera, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.tyana, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.cappadocia, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.melitene, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.ancyra, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.iconium, owner: eu.palmyrene-empire, event: eu.271-palmyrene-anatolia, note: 保留沿海亞細亞及比提尼亞的羅馬色，以奇里乞亞至中部主要幹道近似，並非確定省界。}
+  - {t: "~271-07", unit: rome.sarmizegetusa, owner: null, event: eu.271-dacia-evacuation, note: 多瑙河北岸格依退守南岸著色；下達契亞格混含後來少數羅馬橋頭，未等同重設全格軍政。}
+  - {t: "~271-07", unit: rome.apulum, owner: null, event: eu.271-dacia-evacuation, note: 多瑙河北岸格依退守南岸著色；下達契亞格混含後來少數羅馬橋頭，未等同重設全格軍政。}
+  - {t: "~271-07", unit: rome.napoca, owner: null, event: eu.271-dacia-evacuation, note: 多瑙河北岸格依退守南岸著色；下達契亞格混含後來少數羅馬橋頭，未等同重設全格軍政。}
+  - {t: "~271-07", unit: rome.brasov, owner: null, event: eu.271-dacia-evacuation, note: 多瑙河北岸格依退守南岸著色；下達契亞格混含後來少數羅馬橋頭，未等同重設全格軍政。}
+  - {t: "~271-07", unit: rome.drobeta, owner: null, event: eu.271-dacia-evacuation, note: 多瑙河北岸格依退守南岸著色；下達契亞格混含後來少數羅馬橋頭，未等同重設全格軍政。}
+  - {t: "~272-07", unit: rome.cilicia, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.antiochia, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.beroea, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.apamea, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.emesa, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.phoenice, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.damascus, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.alexandria, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.delta, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.pelusium, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.memphis, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.arsinoe, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.hermopolis, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.ptolemais, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.thebae-egypt, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.syene, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.berenice-red-sea, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.siwa, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.oasis, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.paraetonium, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.ancyra, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.iconium, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.cilicia-aspera, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.tyana, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.cappadocia, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.melitene, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.galilaea, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.caesarea-judaea, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.hierosolyma, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.gaza, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.bostra, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.petra, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.hegra, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.sinai, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.commagene, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.palmyra, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~272-07", unit: rome.osroene, owner: eu.rome, event: eu.272-palmyra-fall}
+  - {t: "~274-07", unit: rome.emporiae, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.barcino, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.tarraco, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ilerda, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.caesaraugusta, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.pompaelo, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.dertosa, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.saguntum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ilici, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.carthago-nova, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.numantia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.clunia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.bracara, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.pallantia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.salmantica, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.segovia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.toletum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.segobriga, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.castulo, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.corduba, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.hispalis, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.gades, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.malaca, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.acci, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.onoba, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.emerita, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.norba, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.olisipo, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.pax-iulia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ossonoba, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.conimbriga, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.igaeditani, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.baleares, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.narbo, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.tolosa, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.nemausus, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.massilia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.forum-iulii, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.valentia-gaul, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.vienna, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.genava, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.burdigala, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.aquitania, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.aginnum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.segodunum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.santones, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.pictones, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.lemovices, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.arverni, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.bituriges, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.lugdunum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.aedui, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.alesia, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.sequani, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.senones, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.parisii, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.carnutes, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.turones, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.namnetes, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.veneti-gaul, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.rotomagus, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.normandy, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.remi, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ambiani, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.nervii, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.morini, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.atuatuca, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.treveri, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.mediomatrici, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.argentorate, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.raurica, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.helvetii, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.mogontiacum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.agrippina, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.vetera, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.iuliobriga, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.asturica, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.lucus, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.alpes-maritimae, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.vallis-poenina, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.batavi, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.londinium, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.cantiaci, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.camulodunum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.iceni, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.noviomagus-regni, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.durnovaria, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.isca-dumnoniorum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.corinium, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.silures, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ordovices, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.viroconium, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.ratae, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.lindum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.deva, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.eburacum, owner: eu.rome, event: eu.274-gallic-end}
+  - {t: "~274-07", unit: rome.hadrians-wall, owner: eu.rome, event: eu.274-gallic-end}
+
+  # 晚期統治與東西交接前
+  - {t: "~284-07", unit: rome.volubilis, owner: null, note: 《巴林頓圖集》與沃呂比利斯考古顯示三世紀末羅馬軍政退縮，城市住民延續。未用羅馬或汪達爾宣稱代替。}
+  - {t: "~286-07", unit: rome.londinium, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.cantiaci, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.camulodunum, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.iceni, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.noviomagus-regni, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.durnovaria, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.isca-dumnoniorum, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.corinium, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.silures, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.ordovices, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.viroconium, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.ratae, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.lindum, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.deva, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.eburacum, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~286-07", unit: rome.hadrians-wall, owner: eu.carausius, event: eu.286-carausius}
+  - {t: "~296-07", unit: rome.londinium, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.cantiaci, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.camulodunum, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.iceni, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.noviomagus-regni, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.durnovaria, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.isca-dumnoniorum, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.corinium, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.silures, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.ordovices, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.viroconium, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.ratae, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.lindum, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.deva, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.eburacum, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~296-07", unit: rome.hadrians-wall, owner: eu.rome, event: eu.296-britain-recovery}
+  - {t: "~298-07", unit: rome.theodosiopolis, owner: eu.armenia, event: eu.298-nisibis-treaty}
+  - {t: "~298-07", unit: rome.tigranocerta, owner: eu.armenia, event: eu.298-nisibis-treaty}
+  - {t: "~298-07", unit: rome.artaxata, owner: eu.armenia, event: eu.298-nisibis-treaty}
+  - {t: "~298-07", unit: rome.van, owner: eu.armenia, event: eu.298-nisibis-treaty}
+  - {t: "~360-07", unit: rome.singara, owner: eu.sasanian, note: 阿米亞努斯《羅馬史》記沙普爾二世取辛賈爾，約360年，約維安363年正式割讓。}
+  - {t: "363-07", unit: rome.nisibis, owner: eu.sasanian, event: eu.363-nisibis-cession}
+  - {t: "~387-07", unit: rome.theodosiopolis, owner: eu.rome, event: eu.387-armenia-partition, note: 西側格以羅馬任命與後續實際管理的主城近似；少數王公及延後直轄細節另見報告。}
+  - {t: "~387-07", unit: rome.sophene, owner: eu.rome, event: eu.387-armenia-partition, note: 西側格以羅馬任命與後續實際管理的主城近似；少數王公及延後直轄細節另見報告。}
+
+  # 分治至汪達爾占領迦太基
+  - {t: "395-01", unit: rome.dyrrachium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.buthrotum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.nicopolis-epirus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.lychnidus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.stobi, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.pella, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.thessalonica, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.philippi, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.larissa, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.aetolia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.delphi, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.boeotia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.athenae, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.corinthus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.achaia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sparta, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cyclades, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.creta, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.philippopolis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.hadrianopolis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.anchialus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.aenus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.perinthus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.byzantium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.ilium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cyzicus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.pergamum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sardis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.ephesus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.miletus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.rhodus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.laodicea-lycus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.synnada, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.dorylaeum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.nicomedia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.heraclea-pontica, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.paphlagonia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sinope, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.ancyra, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.iconium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.antiochia-pisidia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.lycia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.pamphylia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cilicia-aspera, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cilicia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.tyana, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cappadocia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sebastea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.amasea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.amisus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.trapezus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.melitene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.salamis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.antiochia, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.commagene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.beroea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.apamea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.emesa, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.phoenice, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.damascus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.palmyra, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.galilaea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.caesarea-judaea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.hierosolyma, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.gaza, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.bostra, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.petra, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.hegra, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sinai, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.armenia-minor, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.theodosiopolis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.sophene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.osroene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.alexandria, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.delta, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.pelusium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.memphis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.arsinoe, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.hermopolis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.ptolemais, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.thebae-egypt, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.syene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.berenice-red-sea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.siwa, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.oasis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.paraetonium, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.cyrene, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.berenice-cyrenaica, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.doclea, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.singidunum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.municipium-s, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.naissus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.scupi, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.ratiaria, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.oescus, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.durostorum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.marcianopolis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.tomis, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.serdica, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "395-01", unit: rome.nicopolis-istrum, owner: eu.east-rome, event: eu.395-division, note: 按《百官志》東伊利里庫姆（達契亞、馬其頓）及東部、埃及、色雷斯等行政領地近似。達爾馬提亞、兩諾里庫姆和潘諾尼亞保留西色。}
+  - {t: "~410-07", unit: rome.londinium, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.cantiaci, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.camulodunum, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.iceni, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.noviomagus-regni, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.durnovaria, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.isca-dumnoniorum, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.corinium, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.silures, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.ordovices, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.viroconium, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.ratae, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.lindum, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.deva, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.eburacum, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.hadrians-wall, owner: null, event: eu.410-britain-end}
+  - {t: "~410-07", unit: rome.veneti-gaul, owner: null, event: eu.410-armorica}
+  - {t: "~411-07", unit: rome.bracara, owner: eu.suebi, event: eu.411-suebi, note: 依希達提烏斯分地記載及布拉加核心。盧戈為混合控制的低信度近似。}
+  - {t: "~411-07", unit: rome.lucus, owner: eu.suebi, event: eu.411-suebi, note: 依希達提烏斯分地記載及布拉加核心。盧戈為混合控制的低信度近似。}
+  - {t: "~411-07", unit: rome.asturica, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.corduba, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.hispalis, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.gades, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.malaca, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.acci, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.onoba, owner: eu.vandal, event: eu.411-vandal-hispania}
+  - {t: "~411-07", unit: rome.emerita, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.norba, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.olisipo, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.pax-iulia, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.ossonoba, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.conimbriga, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.igaeditani, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.segobriga, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~411-07", unit: rome.toletum, owner: eu.alan, event: eu.411-alan-hispania}
+  - {t: "~413-07", unit: rome.argentorate, owner: eu.burgundy, event: eu.413-burgundy-rhine}
+  - {t: "~418-07", unit: rome.tolosa, owner: eu.visigoth, event: eu.418-visigoth-aquitaine, note: 初期只取阿基坦西南、桑特和土魯斯附近的重心；納爾榜留羅馬。}
+  - {t: "~418-07", unit: rome.burdigala, owner: eu.visigoth, event: eu.418-visigoth-aquitaine, note: 初期只取阿基坦西南、桑特和土魯斯附近的重心；納爾榜留羅馬。}
+  - {t: "~418-07", unit: rome.aquitania, owner: eu.visigoth, event: eu.418-visigoth-aquitaine, note: 初期只取阿基坦西南、桑特和土魯斯附近的重心；納爾榜留羅馬。}
+  - {t: "~418-07", unit: rome.santones, owner: eu.visigoth, event: eu.418-visigoth-aquitaine, note: 初期只取阿基坦西南、桑特和土魯斯附近的重心；納爾榜留羅馬。}
+  - {t: "~418-07", unit: rome.toletum, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.segobriga, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.emerita, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.norba, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.olisipo, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.pax-iulia, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.ossonoba, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.conimbriga, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.igaeditani, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.corduba, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.hispalis, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.gades, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.malaca, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.acci, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~418-07", unit: rome.onoba, owner: eu.rome, event: eu.418-visigoth-aquitaine, note: 依希達提烏斯記西哥德代羅馬作戰後，阿蘭和西林吉失去自治。阿斯丁吉仍在伊比利西北。}
+  - {t: "~420-07", unit: rome.corduba, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.hispalis, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.gades, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.malaca, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.acci, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.onoba, owner: eu.vandal, note: 希達提烏斯載西北汪達爾人在419年戰後移入貝提卡；格以新據點近似。}
+  - {t: "~420-07", unit: rome.asturica, owner: eu.rome, note: 同上，阿斯丁吉撤離伊比利西北。蘇維匯後續擴張另列。}
+  - {t: "~428-07", unit: rome.artaxata, owner: eu.sasanian, event: eu.428-armenia-sasanian-province}
+  - {t: "~428-07", unit: rome.van, owner: eu.sasanian, event: eu.428-armenia-sasanian-province}
+  - {t: "~428-07", unit: rome.tigranocerta, owner: eu.sasanian, event: eu.428-armenia-sasanian-province}
+  - {t: "~429-05", unit: rome.tingis, owner: eu.vandal, event: eu.429-vandals-africa, note: 渡海後初期可支持隊伍東行的港口；西部內陸未隨之轉色。}
+  - {t: "~429-05", unit: rome.rusaddir, owner: eu.vandal, event: eu.429-vandals-africa, note: 渡海後初期可支持隊伍東行的港口；西部內陸未隨之轉色。}
+  - {t: "~429-05", unit: rome.portus-magnus, owner: eu.vandal, event: eu.429-vandals-africa, note: 渡海後初期可支持隊伍東行的港口；西部內陸未隨之轉色。}
+  - {t: "~429-05", unit: rome.corduba, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~429-05", unit: rome.hispalis, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~429-05", unit: rome.gades, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~429-05", unit: rome.malaca, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~429-05", unit: rome.acci, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~429-05", unit: rome.onoba, owner: eu.rome, event: eu.429-vandals-africa, note: 主力離開後恢復西羅馬著色，但五世紀南部的地方自治與羅馬官員實控程度仍不清楚。}
+  - {t: "~431-07", unit: rome.hippo, owner: eu.vandal, event: eu.430-hippo-siege, note: 希波圍城撤圍後羅馬軍退離與努米底亞近鄰；約431年的具體控制邊界待考。}
+  - {t: "~431-07", unit: rome.cirta, owner: eu.vandal, event: eu.430-hippo-siege, note: 希波圍城撤圍後羅馬軍退離與努米底亞近鄰；約431年的具體控制邊界待考。}
+  - {t: "~433-07", unit: rome.aquincum, owner: eu.hun, event: eu.433-huns-pannonia, note: 中多瑙河主要據點，不用游牧活動半徑擴大國界。}
+  - {t: "~433-07", unit: rome.sopianae, owner: eu.hun, event: eu.433-huns-pannonia, note: 中多瑙河主要據點，不用游牧活動半徑擴大國界。}
+  - {t: "~433-07", unit: rome.iazyges, owner: eu.hun, event: eu.433-huns-pannonia, note: 中多瑙河主要據點，不用游牧活動半徑擴大國界。}
+  - {t: "~435-02", unit: rome.theveste, owner: eu.vandal, event: eu.435-vandal-treaty, note: 條約範圍無完整文本，按西部港口與努米底亞內陸交通近似。}
+  - {t: "~435-02", unit: rome.caesarea-mauretania, owner: eu.vandal, event: eu.435-vandal-treaty, note: 條約範圍無完整文本，按西部港口與努米底亞內陸交通近似。}
+  - {t: "~436-07", unit: rome.argentorate, owner: eu.rome, event: eu.436-burgundy-defeat}
+  - {t: "439-10", unit: rome.carthago, owner: eu.vandal, event: eu.439-carthage}
+  - {t: "439-10", unit: rome.utica, owner: eu.vandal, event: eu.439-carthage}
+  - {t: "439-10", unit: rome.hadrumetum, owner: eu.vandal, event: eu.439-carthage}
+  - {t: "439-10", unit: rome.zama, owner: eu.vandal, event: eu.439-carthage}
+  - {t: "439-10", unit: rome.tacape, owner: eu.vandal, event: eu.439-carthage}
+  - {t: "439-10", unit: rome.capsa, owner: eu.vandal, event: eu.439-carthage}
+
+  # 五世紀中期至西羅馬結束
+  - {t: "~441-07", unit: rome.sirmium, owner: eu.hun, event: eu.441-huns-balkans}
+  - {t: "~441-07", unit: rome.singidunum, owner: eu.hun, event: eu.441-huns-balkans}
+  - {t: "~442-07", unit: rome.tingis, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~442-07", unit: rome.rusaddir, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~442-07", unit: rome.portus-magnus, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~442-07", unit: rome.caesarea-mauretania, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~442-07", unit: rome.cirta, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~442-07", unit: rome.theveste, owner: eu.rome, event: eu.442-vandal-recognition, note: 西部茅利塔尼亞與部分努米底亞重歸羅馬（條約地理近似）。}
+  - {t: "~439-07", unit: rome.emerita, owner: eu.suebi, note: 希達提烏斯《編年史》瓦倫提尼安三世第15年（439）記雷基拉進入梅里達；卡塞雷斯、薩拉曼卡依交通區隨同近似。}
+  - {t: "~439-07", unit: rome.norba, owner: eu.suebi, note: 希達提烏斯《編年史》瓦倫提尼安三世第15年（439）記雷基拉進入梅里達；卡塞雷斯、薩拉曼卡依交通區隨同近似。}
+  - {t: "~439-07", unit: rome.salmantica, owner: eu.suebi, note: 希達提烏斯《編年史》瓦倫提尼安三世第15年（439）記雷基拉進入梅里達；卡塞雷斯、薩拉曼卡依交通區隨同近似。}
+  - {t: "~443-07", unit: rome.genava, owner: eu.burgundy, event: eu.443-burgundy-savoy, note: 以日內瓦湖與羅訥河上游格近似。}
+  - {t: "~443-07", unit: rome.vallis-poenina, owner: eu.burgundy, event: eu.443-burgundy-savoy, note: 以日內瓦湖與羅訥河上游格近似。}
+  - {t: "~447-07", unit: rome.singidunum, owner: eu.east-rome, note: 普里斯庫斯記多瑙河前線與和約變動；城鎮損壞仍由東方邊軍重建；約447作回歸近似。}
+  - {t: "~450-07", unit: rome.nervii, owner: eu.frank, event: eu.450-frankish-tournai}
+  - {t: "~454-07", unit: rome.sirmium, owner: eu.ostrogoth, event: eu.454-ostrogoth-pannonia}
+  - {t: "~454-07", unit: rome.sopianae, owner: eu.ostrogoth, event: eu.454-ostrogoth-pannonia}
+  - {t: "~454-07", unit: rome.aquincum, owner: null, event: eu.454-nedao, note: 匈人聯盟崩解後，依東羅馬在潘諾尼亞的名義接管調整為不著色，實控缺乏足夠證據。}
+  - {t: "~454-07", unit: rome.iazyges, owner: eu.gepid, event: eu.454-nedao, note: 約達尼斯記格皮德占舊匈人土地與達契亞。取蒂薩河與外西凡尼亞部分主谷，東山地證據較少。}
+  - {t: "~454-07", unit: rome.apulum, owner: eu.gepid, event: eu.454-nedao, note: 約達尼斯記格皮德占舊匈人土地與達契亞。取蒂薩河與外西凡尼亞部分主谷，東山地證據較少。}
+  - {t: "~454-07", unit: rome.napoca, owner: eu.gepid, event: eu.454-nedao, note: 約達尼斯記格皮德占舊匈人土地與達契亞。取蒂薩河與外西凡尼亞部分主谷，東山地證據較少。}
+  - {t: "~455-07", unit: rome.carales, owner: eu.vandal, event: eu.455-vandal-islands, note: 的黎波里納入的年界不清，用約455年代表後段控制。西西里不套用長期整島持有。}
+  - {t: "~455-07", unit: rome.tharros, owner: eu.vandal, event: eu.455-vandal-islands, note: 的黎波里納入的年界不清，用約455年代表後段控制。西西里不套用長期整島持有。}
+  - {t: "~455-07", unit: rome.turris, owner: eu.vandal, event: eu.455-vandal-islands, note: 的黎波里納入的年界不清，用約455年代表後段控制。西西里不套用長期整島持有。}
+  - {t: "~455-07", unit: rome.corsica, owner: eu.vandal, event: eu.455-vandal-islands, note: 的黎波里納入的年界不清，用約455年代表後段控制。西西里不套用長期整島持有。}
+  - {t: "~455-07", unit: rome.leptis, owner: eu.vandal, event: eu.455-vandal-islands, note: 的黎波里納入的年界不清，用約455年代表後段控制。西西里不套用長期整島持有。}
+  - {t: "~455-07", unit: rome.caesarea-mauretania, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.portus-magnus, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.tingis, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.rusaddir, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.cirta, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.theveste, owner: eu.vandal, note: 普羅科匹厄斯及維克多所記汪達爾擴張與西部控制。原羅馬內陸退縮不自動全併。}
+  - {t: "~455-07", unit: rome.sitifis, owner: null, note: 羅馬撤離或地方自治。東茅利塔尼亞內陸的具體摩爾政權很難與單元套合，475年前後僅有零星後續銘文證據。}
+  - {t: "~455-07", unit: rome.auzia, owner: null, note: 羅馬撤離或地方自治。東茅利塔尼亞內陸的具體摩爾政權很難與單元套合，475年前後僅有零星後續銘文證據。}
+  - {t: "~455-07", unit: rome.lambaesis, owner: null, note: 羅馬撤離或地方自治。東茅利塔尼亞內陸的具體摩爾政權很難與單元套合，475年前後僅有零星後續銘文證據。}
+  - {t: "~455-07", unit: rome.pomaria, owner: null, note: 羅馬撤離或地方自治。東茅利塔尼亞內陸的具體摩爾政權很難與單元套合，475年前後僅有零星後續銘文證據。}
+  - {t: "~460-07", unit: rome.agrippina, owner: eu.frank, note: 科隆約459/460年落入法蘭克人手中（萊茵地方考古局及該城晚古代研究）。下游近鄰克桑滕只以同一走廊的支配近似。}
+  - {t: "~460-07", unit: rome.vetera, owner: eu.frank, note: 科隆約459/460年落入法蘭克人手中（萊茵地方考古局及該城晚古代研究）。下游近鄰克桑滕只以同一走廊的支配近似。}
+  - {t: "~461-07", unit: rome.lugdunum, owner: eu.burgundy, event: eu.457-burgundy-rhone}
+  - {t: "~461-07", unit: rome.vienna, owner: eu.burgundy, event: eu.457-burgundy-rhone}
+  - {t: "~461-07", unit: rome.valentia-gaul, owner: eu.burgundy, event: eu.457-burgundy-rhone}
+  - {t: "~461-08", unit: rome.remi, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.ambiani, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.parisii, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.carnutes, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.senones, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.turones, owner: eu.soissons, event: eu.461-aegidius, note: 北高盧的塞納河與奧爾良防區取駐軍可及的主道近似。諾曼第與西面河口歸屬待考。}
+  - {t: "~461-08", unit: rome.rotomagus, owner: null, event: eu.461-aegidius, note: 羅馬中央對高盧西北的軍政已難維持；尚無充分證據表明這幾座主城皆受蘇瓦松支配。}
+  - {t: "~461-08", unit: rome.normandy, owner: null, event: eu.461-aegidius, note: 羅馬中央對高盧西北的軍政已難維持；尚無充分證據表明這幾座主城皆受蘇瓦松支配。}
+  - {t: "~461-08", unit: rome.morini, owner: null, event: eu.461-aegidius, note: 羅馬中央對高盧西北的軍政已難維持；尚無充分證據表明這幾座主城皆受蘇瓦松支配。}
+  - {t: "~461-08", unit: rome.namnetes, owner: null, event: eu.461-aegidius, note: 羅馬中央對高盧西北的軍政已難維持；尚無充分證據表明這幾座主城皆受蘇瓦松支配。}
+  - {t: "~462-07", unit: rome.narbo, owner: eu.visigoth, note: 《高盧編年史》及希達提烏斯所見西哥德取得納爾榜。常列461或462年，此處以約462年表示。}
+  - {t: "~465-07", unit: rome.baleares, owner: eu.vandal, event: eu.455-vandal-islands, note: 普羅科匹厄斯與維克多所述島嶼掌控，巴利阿利確切征服年有分歧。}
+  - {t: "~465-07", unit: rome.iuvavum, owner: null, note: 歐吉皮烏斯《聖塞維里努斯傳》記載多瑙河西段守軍補給及地方防務中斷，一些羅馬居民仍生活於此。採約460年代中後段作地圖分期。}
+  - {t: "~465-07", unit: rome.castra-regina, owner: null, note: 歐吉皮烏斯《聖塞維里努斯傳》記載多瑙河西段守軍補給及地方防務中斷，一些羅馬居民仍生活於此。採約460年代中後段作地圖分期。}
+  - {t: "~468-07", unit: rome.hispalis, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.corduba, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.acci, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.segobriga, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.toletum, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.carthago-nova, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.ilici, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~468-07", unit: rome.saguntum, owner: eu.visigoth, note: 希達提烏斯及約達尼斯，按尤里克時期越山持續擴張，東岸及南部細分期有誤差；部分南方城市可能延續地方自治。}
+  - {t: "~469-07", unit: rome.aginnum, owner: eu.visigoth, event: eu.469-visigoth-loire}
+  - {t: "~469-07", unit: rome.segodunum, owner: eu.visigoth, event: eu.469-visigoth-loire}
+  - {t: "~469-07", unit: rome.pictones, owner: eu.visigoth, event: eu.469-visigoth-loire}
+  - {t: "~469-07", unit: rome.lemovices, owner: eu.visigoth, event: eu.469-visigoth-loire}
+  - {t: "~469-07", unit: rome.bituriges, owner: eu.visigoth, event: eu.469-visigoth-loire}
+  - {t: "~471-07", unit: rome.sirmium, owner: eu.east-rome, note: 約達尼斯所記東哥德離開潘諾尼亞後，以東羅馬在中多瑙河的交接近似；格皮德接管此城通常置於五世紀末。}
+  - {t: "~471-07", unit: rome.sopianae, owner: null, note: 佩奇內陸失去東哥德主要駐軍，不能用東羅馬對邊城西爾米烏姆的控制類推。}
+  - {t: "~472-07", unit: rome.tarraco, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.barcino, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.emporiae, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.caesaraugusta, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.pompaelo, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.dertosa, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.clunia, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.numantia, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.pallantia, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.segovia, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~472-07", unit: rome.ilerda, owner: eu.visigoth, event: eu.472-euric-hispania, note: 據《511年高盧編年史》古典校勘本，潘普洛納、薩拉戈薩、塔拉戈納及沿海城鎮於472/473年先後易手。半島中北部格較屬交通幹道的延伸近似。}
+  - {t: "~473-07", unit: rome.oescus, owner: eu.ostrogoth, note: 約達尼斯《哥德史》所載東哥德獲默西亞安置、以諾瓦埃為基地；格取下多瑙河近鄰，不加全省色。}
+  - {t: "~473-07", unit: rome.nicopolis-istrum, owner: eu.ostrogoth, note: 約達尼斯《哥德史》所載東哥德獲默西亞安置、以諾瓦埃為基地；格取下多瑙河近鄰，不加全省色。}
+  - {t: "~475-07", unit: rome.arverni, owner: eu.visigoth, event: eu.475-auvergne, note: 奧弗涅至475年和約方轉交。}
+  - {t: "~475-07", unit: rome.gades, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.malaca, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.onoba, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.pax-iulia, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.ossonoba, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.conimbriga, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-07", unit: rome.igaeditani, owner: null, note: 希達提烏斯《編年史》可見羅馬行政消退與地方輪替。現有資料難逐一判定大西洋與地中海港口控制者，約475年先撤西羅馬色。}
+  - {t: "~475-10", unit: rome.iader, owner: eu.nepos, event: eu.475-romulus, note: 尼波斯留在達爾馬提亞一帶，仍受東羅馬承認。定居與軍政控制以主要海港和內陸交通格近似。}
+  - {t: "~475-10", unit: rome.salona, owner: eu.nepos, event: eu.475-romulus, note: 尼波斯留在達爾馬提亞一帶，仍受東羅馬承認。定居與軍政控制以主要海港和內陸交通格近似。}
+  - {t: "~475-10", unit: rome.narona, owner: eu.nepos, event: eu.475-romulus, note: 尼波斯留在達爾馬提亞一帶，仍受東羅馬承認。定居與軍政控制以主要海港和內陸交通格近似。}
+  - {t: "~475-10", unit: rome.dalmatia-interior, owner: eu.nepos, event: eu.475-romulus, note: 尼波斯留在達爾馬提亞一帶，仍受東羅馬承認。定居與軍政控制以主要海港和內陸交通格近似。}
+  - {t: "~476-08", unit: rome.massilia, owner: eu.visigoth, event: eu.475-auvergne, note: 尤里克王國取得普羅旺斯的主要羅馬城鎮，多繫476年前後。}
+  - {t: "~476-08", unit: rome.nemausus, owner: eu.visigoth, event: eu.475-auvergne, note: 尤里克王國取得普羅旺斯的主要羅馬城鎮，多繫476年前後。}
+  - {t: "~476-08", unit: rome.forum-iulii, owner: eu.visigoth, event: eu.475-auvergne, note: 尤里克王國取得普羅旺斯的主要羅馬城鎮，多繫476年前後。}
+  - {t: "~476-08", unit: rome.alpes-maritimae, owner: eu.visigoth, event: eu.475-auvergne, note: 尤里克王國取得普羅旺斯的主要羅馬城鎮，多繫476年前後。}
+  - {t: "476-09", unit: rome.latium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.praeneste, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.tarracina, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.veii, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.tarquinii, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.clusium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.volaterrae, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.pisae, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.florentia, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.umbria, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.sena-gallica, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.ariminum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.picenum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.sabini, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.marsi, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.samnium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.beneventum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.capua, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.neapolis, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.luceria, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.cannae, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.tarentum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.brundisium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.lucania, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.paestum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.heraclea-lucania, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.thurii, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.croton, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.rhegium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.bononia, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.placentia, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.mediolanum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.cremona, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.verona, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.patavium, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.aquileia, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.histria, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.tridentum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.taurini, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.augusta-praetoria, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.dertona, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.genua, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.albingaunum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.syracusae, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.messana, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.catina, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.henna, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.agrigentum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.panormus, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.lilybaeum, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.melita, owner: eu.odoacer, event: eu.476-western-end, note: 奧多亞克接掌義大利本部及拉文納朝廷原有的義大利島嶼。薩丁尼亞與科西嘉保留汪達爾色。}
+  - {t: "476-09", unit: rome.castulo, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.aedui, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.alesia, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.sequani, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.atuatuca, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.treveri, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.mediomatrici, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.argentorate, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.raurica, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.helvetii, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.mogontiacum, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.emona, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.siscia, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.syrtis, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.noricum, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.iuliobriga, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.asturica, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.batavi, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.curia, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.raetia, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.carnuntum, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.savaria, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  - {t: "476-09", unit: rome.gheriat, owner: null, event: eu.476-western-end, note: 西部名義朝廷終止。相距太遠且缺接管證據的殘餘據點撤西羅馬色，個別地方軍政可能仍延續；詳見報告。}
+  # 五世紀中葉蘇維匯在伊比利的進退（Claude 依希達提烏斯原文補正）
+  - {t: "~441-07", unit: rome.hispalis, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.corduba, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.gades, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.malaca, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.onoba, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.acci, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.castulo, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.toletum, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.segobriga, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.carthago-nova, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~441-07", unit: rome.ilici, owner: eu.suebi, event: eu.441-suebi-baetica}
+  - {t: "~453-07", unit: rome.acci, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~453-07", unit: rome.castulo, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~453-07", unit: rome.toletum, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~453-07", unit: rome.segobriga, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~453-07", unit: rome.carthago-nova, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~453-07", unit: rome.ilici, owner: eu.rome, note: 希達提烏斯《編年史》在455年回述蘇維匯人已把迦太基納地區還給羅馬；確切年份依452至453年的使節往來推估。}
+  - {t: "~456-12", unit: rome.hispalis, owner: eu.rome, event: eu.456-urbicus, note: 雷基亞爾敗亡後蘇維匯失去南部；其後西哥德軍替羅馬皇帝進駐。}
+  - {t: "~456-12", unit: rome.corduba, owner: eu.rome, event: eu.456-urbicus, note: 雷基亞爾敗亡後蘇維匯失去南部；其後西哥德軍替羅馬皇帝進駐。}
+  - {t: "~456-12", unit: rome.gades, owner: eu.rome, event: eu.456-urbicus, note: 雷基亞爾敗亡後蘇維匯失去南部；其後西哥德軍替羅馬皇帝進駐。}
+  - {t: "~456-12", unit: rome.malaca, owner: eu.rome, event: eu.456-urbicus, note: 雷基亞爾敗亡後蘇維匯失去南部；其後西哥德軍替羅馬皇帝進駐。}
+  - {t: "~456-12", unit: rome.onoba, owner: eu.rome, event: eu.456-urbicus, note: 雷基亞爾敗亡後蘇維匯失去南部；其後西哥德軍替羅馬皇帝進駐。}
+  - {t: "~469-07", unit: rome.emerita, owner: eu.visigoth, note: 希達提烏斯《編年史》記西哥德部隊進到梅里達；483年橋樑銘文可證其後仍由西哥德人管理。}
+  - {t: "~469-07", unit: rome.norba, owner: eu.visigoth, note: 希達提烏斯《編年史》記西哥德部隊進到梅里達；483年橋樑銘文可證其後仍由西哥德人管理。}
+  - {t: "~469-07", unit: rome.olisipo, owner: eu.suebi, note: 希達提烏斯《編年史》記盧西迪烏斯把里斯本交給蘇維匯人。}

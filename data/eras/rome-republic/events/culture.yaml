@@ -1,0 +1,638 @@
+events:
+  - id: eu.bc500-forum
+    type: building
+    title: 羅馬廣場成為公共活動中心
+    start: ~-499-01
+    place: eu.rome-forum
+    importance: 1
+    kid: 羅馬人在低地整理出廣場。人們到這裡交易、集會，也在附近的神廟參加儀式。
+    detail: 鋪地、疏排水與建築分多階段進行。以共和初期的使用情形代表，考古層無單一落成年月。
+    topics: [tech]
+    people: [羅馬市民]
+    evidence: [archaeology]
+    sources: [羅馬競技場考古公園（Parco archeologico del Colosseo）〈羅馬廣場與帕拉蒂尼山〉, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc500-lapis-niger
+    type: work
+    title: 石刻留下早期拉丁文字
+    start: ~-499-01
+    place: eu.lapis-niger
+    importance: 1
+    kid: 羅馬廣場附近有一塊刻字的石頭。文字很古老，拼法和後來的拉丁文有不少差別。
+    detail: 黑石碑銘文是殘缺的祭祀規則或禁令。刻文多定於前六世紀下半至前五世紀初，取時間軸內約前500年作展示。
+    topics: [thought-arts]
+    people: [早期羅馬書寫者]
+    evidence: [inscription, archaeology]
+    sources: [羅馬競技場考古公園（Parco archeologico del Colosseo）〈黑石碑〉, 《拉丁銘文集》CIL I² 1]
+    status: draft
+  - id: eu.bc497-saturn-temple
+    type: belief
+    title: 農神廟成為祭祀與公庫據點
+    start: ~-496-01
+    place: eu.rome-forum
+    importance: 3
+    kid: 羅馬人在廣場旁供奉農神薩圖恩。後來，城裡也把公家的錢和帳冊存在這裡。
+    detail: 首座神廟傳統定年前497或前498年，現存柱廊多屬晚期重建，採約前497年。
+    topics: [thought-arts]
+    people: [羅馬祭司]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》卷二, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈薩圖恩神廟〉]
+    status: draft
+  - id: eu.bc450-greek-vases
+    type: work
+    title: 希臘彩繪陶器運到義大利
+    start: ~-449-01
+    place: eu.tarchna
+    importance: 2
+    kid: 義大利一些家庭買來雅典陶工做的彩陶。考古學家在墓裡找到這些器皿，看見當時買賣和交流的痕跡。
+    detail: 以約前五世紀中葉的貿易及隨葬情形展示。古陶器傳至不同城市的年代各異。
+    topics: [thought-arts]
+    people: [雅典陶工, 伊特拉斯坎人]
+    evidence: [archaeology]
+    sources: [大都會藝術博物館藏品圖錄《伊特拉斯坎藝術》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc312-via-appia
+    type: building
+    title: 阿庇亞大道開始興建
+    start: ~-311-01
+    place: eu.appian-gate
+    importance: 1
+    kid: 羅馬修了一條往南的大道。軍隊、商旅和送信的人可以沿路往返羅馬和卡普阿。
+    detail: 前312年任監察官期間開始，後來延伸到布林迪西。現存不同路段的石鋪路面有多次工程。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》卷九, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈阿庇亞大道〉]
+    status: draft
+  - id: eu.bc312-aqua-appia
+    type: building
+    title: 第一條公用水道把水引進羅馬
+    start: ~-311-01
+    place: eu.rome-forum
+    importance: 1
+    kid: 水道靠地面的高低差把泉水送進城。第一條水道大部分藏在地下，替城裡的人多添一處水源。
+    detail: 前312年開工，故地點標城內供水區而非首段取水處。弗龍提努斯曾主管帝國羅馬供水，撰書時已距工程數百年。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯, 蓋烏斯・普勞提烏斯]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc300-euclid-elements
+    type: science
+    title: 歐幾里得整理幾何知識
+    start: ~-299-01
+    place: eu.alexandria
+    importance: 2
+    kid: 歐幾里得把線、角和圖形的規則排成一個個步驟。學生可以照著理由，自己推算出新的結果。
+    detail: 作品《幾何原本》成書年代常估約前300年，作者與亞歷山卓學術圈的關係見晚期傳述。
+    topics: [tech]
+    people: [歐幾里得]
+    evidence: [record]
+    sources: [歐幾里得《幾何原本》, 普羅克洛《歐幾里得〈幾何原本〉第一卷評註》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc295-mouseion
+    type: building
+    title: 亞歷山卓建立學者共同工作之所
+    start: ~-294-01
+    place: eu.alexandria
+    importance: 2
+    kid: 托勒密家族支持學者在亞歷山卓工作。他們借書、討論，也一起研究數學、地理和古書。
+    detail: 繆思宮和王家圖書館的確切創建者、首建年及建築配置難以確知，採前300年前後作近似。
+    topics: [tech]
+    people: [托勒密一世, 托勒密二世, 亞歷山卓學者]
+    evidence: [record]
+    sources: [斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc280-pharos
+    type: building
+    title: 法羅斯燈塔指引船隻
+    start: ~-279-01
+    place: eu.pharos
+    importance: 2
+    kid: 亞歷山卓港邊立起高燈塔。船員在海上能用它辨認進港方向。
+    detail: 約前280年完成，設計者與捐建者身分有爭論。現址由中世紀城堡覆蓋，部分巨大石構件發現於水下。
+    topics: [tech]
+    people: [托勒密一世, 托勒密二世, 索斯特拉圖斯]
+    evidence: [record, archaeology]
+    sources: [斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc272-anio-vetus
+    type: building
+    title: 第二條水道從阿涅內河引水
+    start: ~-271-01
+    place: eu.aquae-anio
+    importance: 2
+    kid: 羅馬的用水變多，工匠從更遠的河谷引水進城。水道穿過山地，多數水流走在地下。
+    detail: 工程通常定前272年動工，前260年代初完工。地點標取水河谷。
+    topics: [tech]
+    people: [庫里烏斯・登塔圖斯, 羅馬水道工匠]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc250-archimedes
+    type: science
+    title: 阿基米德研究東西為何浮起
+    start: ~-249-01
+    place: eu.syracuse
+    importance: 1
+    kid: 有些東西在水中會浮起來，有些會沉下去。阿基米德用重量和排開的水來解釋這個現象。
+    detail: 《論浮體》成書年代無確切記錄，以阿基米德活動中期表示，不採浴場喊叫的傳說。
+    topics: [tech]
+    people: [阿基米德]
+    evidence: [record]
+    sources: [阿基米德《論浮體》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc245-eratosthenes
+    type: science
+    title: 埃拉托斯特尼測量地球大小
+    start: ~-244-01
+    place: eu.alexandria
+    importance: 2
+    kid: 埃拉托斯特尼比較兩地正午的影子，再用兩地距離估算地球繞一圈有多長。
+    detail: 原作未完整傳世，兩地、距離及結果據克萊奧米德轉述，地點標示其學術活動中心。
+    topics: [tech]
+    people: [埃拉托斯特尼]
+    evidence: [record]
+    sources: [克萊奧米德《天體圓周運動》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc240-livius-andronicus
+    type: work
+    title: 荷馬史詩有了早期拉丁譯本
+    start: ~-239-01
+    place: eu.rome
+    importance: 1
+    kid: 一位懂希臘語和拉丁語的作家，把奧德修斯的冒險寫成拉丁詩。說拉丁語的人也能讀到這個故事。
+    detail: 前240年是他在羅馬公開演劇的傳統紀年，翻譯《奧德賽》的年份未定。譯本僅有後世轉引片段。
+    topics: [thought-arts]
+    people: [李維烏斯・安德羅尼庫斯]
+    evidence: [record]
+    sources: [格利烏斯《阿提卡之夜》, 西塞羅《布魯圖斯》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc220-via-flaminia
+    type: building
+    title: 弗拉米尼亞大道通往亞得里亞海
+    start: ~-219-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬修路穿過亞平寧山區，通往東岸的里米尼。從羅馬往北送糧、行軍和旅行更方便了。
+    detail: 修築約在弗拉米尼烏斯任監察官時。古道多次整修，地點標北端港城。
+    topics: [tech]
+    people: [蓋烏斯・弗拉米尼烏斯, 羅馬道路工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史提要》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc211-denarius
+    type: invention
+    title: 銀幣成為羅馬常用的錢
+    start: ~-210-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 羅馬開始大量使用狄納里銀幣。這種錢方便發軍餉，也能在不同城市裡買東西。
+    detail: 以第二次布匿戰爭期間的鑄幣改革約前211年為基準。早於狄納里的羅馬銀幣已存在。
+    topics: [tech]
+    people: [羅馬鑄幣工匠]
+    evidence: [archaeology, inscription]
+    sources: [麥可・克勞福德《羅馬共和鑄幣》RRC 44, 英國博物館羅馬共和銀幣藏品]
+    status: draft
+  - id: eu.bc205-plautus
+    type: work
+    title: 普勞圖斯寫拉丁喜劇
+    start: ~-204-01
+    place: eu.rome
+    importance: 1
+    kid: 普勞圖斯把希臘喜劇的情節改寫成拉丁語。舞臺上有誤會、雙胞胎和想出點子的角色。
+    detail: 普勞圖斯的創作年代跨前3世紀末至前184年。選約前205年展示，現存劇本的大部分首演年月無法確定。
+    topics: [thought-arts]
+    people: [普勞圖斯]
+    evidence: [record]
+    sources: [普勞圖斯《一罈黃金》《孿生兄弟》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc190-ennius-annals
+    type: work
+    title: 恩尼烏斯用長詩寫羅馬歷史
+    start: ~-189-01
+    place: eu.rome
+    importance: 2
+    kid: 恩尼烏斯把羅馬人的故事寫成拉丁長詩。朗誦時，聽眾能從有節奏的詩句記住故事。
+    detail: 《編年史》寫作橫跨前二世紀初幾十年，取約前190年。作品殘缺，主要自後人引文得知。
+    topics: [thought-arts]
+    people: [恩尼烏斯]
+    evidence: [record]
+    sources: [恩尼烏斯《編年史》殘篇, 西塞羅《布魯圖斯》]
+    status: draft
+  - id: eu.bc187-via-aemilia
+    type: building
+    title: 艾米利亞大道串起波河谷城市
+    start: ~-186-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬從里米尼往平原北邊修路，把原有的殖民城市接在一起。人們沿路運貨，也可在城鎮停下補給。
+    detail: 前187年主要路段相連，終點為皮亞琴察。使用與維修可延續數百年。
+    topics: [tech]
+    people: [馬爾庫斯・艾米利烏斯・雷必達]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc186-bacchanalia-decree
+    type: belief
+    title: 元老院限制酒神祭聚會
+    start: '-185-10'
+    place: eu.rome-forum
+    importance: 2
+    kid: 義大利有人參加酒神祭。羅馬元老院擔心不受監督的聚會，於是要求辦祭典前先取得許可。
+    detail: 青銅銘文自義大利南部發現。李維對酒神祭的描述適合與法令對讀，不能直接視為參與者的觀點。
+    topics: [thought-arts]
+    people: [羅馬元老院, 酒神祭參與者]
+    evidence: [record, inscription]
+    sources: [《酒神祭元老院決議》CIL I² 581, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc184-basilica-porcia
+    type: building
+    title: 羅馬廣場增加有屋頂的公共大廳
+    start: ~-183-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 下雨時，人們也能在有屋頂的大廳談生意、等候審案，不必都擠在露天廣場。
+    detail: 加圖前184年任監察官時建波爾基亞巴西利卡。現存遺構難以辨認，圖釘用古議事區附近。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [李維《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈老加圖傳〉]
+    status: draft
+  - id: eu.bc174-emporium-storehouses
+    type: building
+    title: 台伯河港附近修建大型柱廊
+    start: ~-173-01
+    place: eu.porticus-aemilia
+    importance: 2
+    kid: 運糧和貨物的船沿台伯河進城。港邊的大型柱廊讓搬運和存放貨品有了更多空間。
+    detail: 李維記前193與前174年的相關工程，前二世紀的泰斯塔喬大建築常與柱廊相聯，但也有船庫之說，前174年取李維記載的擴建期。
+    topics: [tech]
+    people: [羅馬港務工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, Pleiades 51787060：Porticus Aemilia]
+    status: draft
+  - id: eu.bc167-greek-art-rome
+    type: work
+    title: 希臘藝術品來到羅馬
+    start: ~-166-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 羅馬取得馬其頓後，把一些雕像和物品帶回城中展示。羅馬的工匠與收藏者也接觸到更多希臘藝術。
+    detail: 俘虜、珍寶與大型戰利品運抵和展示時點約在前167年凱旋期間，題材與數量見後世敘事。
+    topics: [thought-arts]
+    people: [艾米利烏斯・保盧斯]
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈保盧斯傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc166-terence
+    type: work
+    title: 泰倫提烏斯的喜劇登上舞台
+    start: ~-165-01
+    place: eu.rome
+    importance: 2
+    kid: 泰倫提烏斯寫的喜劇讓長輩、年輕人和僕人都有話說。有些角色為一件小事爭吵，後來才發現自己想錯了。
+    detail: 《安德羅斯女子》劇題資料列前166年。作者生平多出於後世傳記，不以完整經歷作事件。
+    topics: [thought-arts]
+    people: [泰倫提烏斯]
+    evidence: [record]
+    sources: [泰倫提烏斯《安德羅斯女子》劇題說明, 蘇維托尼烏斯〈泰倫提烏斯傳〉]
+    status: draft
+  - id: eu.bc160-cato-farming
+    type: work
+    title: 老加圖整理農莊的做法
+    start: ~-159-01
+    place: eu.rome
+    importance: 2
+    kid: 老加圖用拉丁語記下如何照料橄欖、釀酒和管理農莊。今天讀這本書，可以看到當時人怎麼分配農活。
+    detail: 《農業志》成書時間為約前二世紀中葉。內容包含奠基於奴役勞動的管理方式，從文獻理解當時經濟。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [老加圖《農業志》]
+    status: draft
+  - id: eu.bc155-athenian-philosophers
+    type: belief
+    title: 雅典哲學家在羅馬談正義
+    start: ~-154-01
+    place: eu.rome
+    importance: 1
+    kid: 雅典派三位哲學家來談判。他們也公開演說，讓聽眾從不同角度想一想什麼叫公平。
+    detail: 卡爾內阿德斯連續兩天為正義辯護又反駁的故事，出自後來的轉述。三位使節來羅馬有不同文本為證。
+    topics: [thought-arts]
+    people: [卡爾內阿德斯, 狄奧根尼（巴比倫）, 克里托拉奧斯]
+    evidence: [record]
+    sources: [格利烏斯《阿提卡之夜》, 普魯塔克《希臘羅馬名人傳》〈老加圖傳〉]
+    status: draft
+  - id: eu.bc150-polybius-histories
+    type: work
+    title: 波利比烏斯研究羅馬如何壯大
+    start: ~-149-01
+    place: eu.rome
+    importance: 2
+    kid: 一位希臘歷史作者觀察羅馬的制度和戰爭。他問：羅馬怎麼在幾代之間掌握這麼多地方？
+    detail: 《歷史》成書及修訂過程很長，約前二世紀中葉。作者在羅馬長住，又到不同戰區考察。
+    topics: [thought-arts]
+    people: [波利比烏斯]
+    evidence: [record]
+    sources: [波利比烏斯《歷史》]
+    status: draft
+  - id: eu.bc144-aqua-marcia
+    type: building
+    title: 馬爾西亞水道增加羅馬供水
+    start: ~-143-01
+    place: eu.tibur
+    importance: 2
+    kid: 工匠從山區引來泉水。水道有的藏在地下，有的跨過低地，靠很小的斜度慢慢送水。
+    detail: 前144年開始主持工程，後續跨年完工。地點標提布爾與上游水道區。
+    topics: [tech]
+    people: [昆圖斯・馬爾基烏斯・雷克斯]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc142-pons-aemilius
+    type: building
+    title: 羅馬用石拱改造台伯河橋
+    start: ~-141-01
+    place: eu.pons-aemilius
+    importance: 2
+    kid: 台伯河有了更多石砌橋面和橋拱。過河的人和車可以更方便地往返市場與港口。
+    detail: 李維區分前179年的基礎工程與前142年加拱。現存斷橋的上部多經中世紀與近代重建。
+    topics: [tech]
+    people: [羅馬橋梁工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, 羅馬市文化遺產主管機關〈斷橋〉]
+    status: draft
+  - id: eu.bc140-lucilius
+    type: work
+    title: 盧奇利烏斯用詩諷刺時事
+    start: ~-139-01
+    place: eu.rome
+    importance: 3
+    kid: 盧奇利烏斯把街頭和政壇的情景寫進詩裡。有些句子說得尖銳，讓讀者笑完還會想一想。
+    detail: 活動於前二世紀後半，作品只保存殘篇。所標為開始創作的約略時期。
+    topics: [thought-arts]
+    people: [盧奇利烏斯]
+    evidence: [record]
+    sources: [盧奇利烏斯《諷刺詩》殘篇, 昆體良《雄辯術原理》]
+    status: draft
+  - id: eu.bc135-via-egnatia
+    type: building
+    title: 伊格納提亞大道連起港口和馬其頓
+    start: ~-134-01
+    place: eu.dyrrhachium
+    importance: 2
+    kid: 旅行者在亞得里亞海東岸下船後，可以沿大道往馬其頓走。路旁的石碑能告訴他們走了多遠。
+    detail: 工程一般定前二世紀後半，路線與路段年代各異。以西端狄拉奇烏姆作展示。
+    topics: [tech]
+    people: [格奈烏斯・伊格納提烏斯, 羅馬道路工匠]
+    evidence: [record, inscription]
+    sources: [斯特拉波《地理志》, 伊格納提亞大道里程碑（塞薩洛尼基考古博物館）]
+    status: draft
+  - id: eu.bc105-praeneste-sanctuary
+    type: building
+    title: 普雷內斯特神殿用拱和階梯順山而建
+    start: ~-104-01
+    place: eu.praeneste
+    importance: 2
+    kid: 工匠用平台、階梯和拱，把神殿接在山坡上。走上去的人能一層層看見山下的城。
+    detail: 福爾圖娜・普里米格尼亞神殿常定共和晚期，舊說偏向蘇拉時期，由考古各期判定約前二世紀末至前一世紀初。
+    topics: [tech]
+    people: [義大利建築工匠]
+    evidence: [archaeology]
+    sources: [義大利文化部普雷內斯特國家考古博物館館方遺址資料, 維特魯威《建築十書》]
+    status: draft
+  - id: eu.bc78-tabularium
+    type: building
+    title: 羅馬在山坡邊興建公共檔案庫
+    start: ~-77-01
+    place: eu.tabularium
+    importance: 2
+    kid: 廣場後方建起有連排拱門的大樓。羅馬人需要地方保管公共文件，也希望能把山坡上的空間用起來。
+    detail: 前78年是銘文所見工程主持人任執政官時期，傳統辨為檔案庫，部分現代研究質疑整棟用途。
+    topics: [tech]
+    people: [昆圖斯・盧塔提烏斯・卡圖盧斯, 羅馬建築工匠]
+    evidence: [inscription, archaeology]
+    sources: [《拉丁銘文集》CIL VI 1314, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈檔案庫遺址〉]
+    status: draft
+  - id: eu.bc70-pompeii-amphitheatre
+    type: building
+    title: 龐貝以石造圓形劇場容納觀眾
+    start: ~-69-01
+    place: eu.pompeii-amphitheatre
+    importance: 2
+    kid: 龐貝修建了環繞場地的座位。許多人可以同時看到場中表演，人群也能從不同通道進出。
+    detail: 常定約前70年。捐建銘文記兩名地方官，稱呼為觀看表演的空間，角鬥表演常涉及受奴役及受強迫參與者。
+    topics: [tech]
+    people: [蓋烏斯・昆克提烏斯・瓦爾古斯, 馬爾庫斯・波爾基烏斯]
+    evidence: [inscription, archaeology]
+    sources: [龐貝考古公園〈圓形劇場〉, 《拉丁銘文集》CIL X 852]
+    status: draft
+  - id: eu.bc70-verres-speeches
+    type: work
+    title: 西塞羅為西西里人提出控訴
+    start: ~-69-01
+    place: eu.rome
+    importance: 2
+    kid: 西西里的代表說，前總督維勒斯拿走公物和藝術品。西塞羅收集證詞，在羅馬法庭指控他。
+    detail: 存世《反維勒斯演說》含未在法庭實際演出的預備稿。維勒斯離開羅馬，後定罪。
+    topics: [thought-arts]
+    people: [西塞羅, 西西里各城代表]
+    evidence: [record]
+    sources: [西塞羅《反維勒斯演說》]
+    status: draft
+  - id: eu.bc63-cicero-catilinarians
+    type: work
+    title: 西塞羅用演說向聽眾說明危機
+    start: '-62-11'
+    place: eu.rome-forum
+    importance: 1
+    kid: 西塞羅在元老院和羅馬民眾面前演說，說明他為何指控喀提林。這些演說後來成為人們學習拉丁文的作品。
+    detail: 前63年11至12月有四篇演說，版本經作者編訂。台伯河畔政治爭執不能以控方演說當作全部證詞。
+    topics: [thought-arts]
+    people: [西塞羅]
+    evidence: [record]
+    sources: [西塞羅《反喀提林演說》, 撒路斯提烏斯《喀提林陰謀》]
+    status: draft
+  - id: eu.bc62-pons-fabricius
+    type: building
+    title: 法布里奇烏斯橋跨向台伯島
+    start: ~-61-01
+    place: eu.pons-fabricius
+    importance: 3
+    kid: 工匠把石頭砌成兩座大橋拱。行人從羅馬市區踏上橋，就能到台伯河中央的島。
+    detail: 橋上銘文記主持工程的道路管理官，約前62年建成。後世有修繕與欄牆改造。
+    topics: [tech]
+    people: [盧基烏斯・法布里奇烏斯]
+    evidence: [inscription, archaeology]
+    sources: [《拉丁銘文集》CIL VI 1305, 羅馬市文化遺產主管機關〈法布里奇烏斯橋〉]
+    status: draft
+  - id: eu.bc60-antikythera
+    type: invention
+    title: 齒輪盒算出日月週期
+    start: ~-59-01
+    place: eu.antikythera-wreck
+    importance: 1
+    kid: 考古學家在沉船找到一組齒輪。轉動它可以顯示月亮的變化，也能預測可能發生日蝕和月蝕的季節。
+    detail: 前60年取沉船約時，儀器的製造時間可能更早。沉船點用來標發現地，製造地與前面板行星顯示仍在研究。
+    topics: [tech]
+    people: [希臘鐘算工匠]
+    evidence: [inscription, archaeology]
+    sources: [雅典國家考古博物館安提基特拉機械藏品 X 15087, 托尼・弗里斯等〈古希臘天文計算機的齒輪與銘文〉]
+    status: draft
+  - id: eu.bc57-catullus
+    type: work
+    title: 卡圖盧斯用短詩寫生活和感情
+    start: ~-56-01
+    place: eu.rome
+    importance: 2
+    kid: 卡圖盧斯把朋友、愛情和旅行寫進短詩。他有時說笑，有時也寫失望和想念。
+    detail: 多數詩無可確定的成詩年，約前57年作為作者活躍時段。詩集人物和作者經歷未必能逐一對照。
+    topics: [thought-arts]
+    people: [卡圖盧斯]
+    evidence: [record]
+    sources: [卡圖盧斯《詩集》]
+    status: draft
+  - id: eu.bc55-lucretius
+    type: work
+    title: 盧克萊修用長詩談自然
+    start: ~-54-01
+    place: eu.rome
+    importance: 1
+    kid: 盧克萊修想知道森林、海水和身體是怎麼組成的。他把萬物由很小的粒子組成的想法寫成詩。
+    detail: 《物性論》的成書年不詳，約前一世紀中葉。古代原子論是哲學解釋，和現代實驗科學的原子有時代差別。
+    topics: [thought-arts]
+    people: [盧克萊修]
+    evidence: [record]
+    sources: [盧克萊修《物性論》, 西塞羅《致弟昆圖斯書》]
+    status: draft
+  - id: eu.bc55-pompey-theatre
+    type: building
+    title: 龐培為羅馬建大型石造劇場
+    start: ~-54-01
+    place: eu.pompey-theatre
+    importance: 2
+    kid: 羅馬有了一座不用每次重搭座位的石劇場。觀眾坐在半圓形看台上，可以觀看舞台表演。
+    detail: 劇場與神廟前55年開放，配套柱廊、花園和會議空間分期運作。現代街道部分沿著劇場曲線。
+    topics: [tech]
+    people: [龐培, 羅馬建築工匠]
+    evidence: [record, archaeology]
+    sources: [普魯塔克《希臘羅馬名人傳》〈龐培傳〉, 卡西烏斯・狄奧《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc51-caesar-commentaries
+    type: work
+    title: 凱撒記下高盧戰爭
+    start: ~-50-01
+    place: eu.bibracte
+    importance: 2
+    kid: 凱撒把自己如何打仗、和誰談判寫成一部書。讀這本書時，也要記得敘述者正是下令出兵的人。
+    detail: 前七卷何時逐卷發表或集中刊行仍有爭論，採戰事結束前後近似。希爾提烏斯日後續寫第八卷。地點標高盧戰區，寫作地未定。
+    topics: [thought-arts]
+    people: [凱撒, 希爾提烏斯]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》, 希爾提烏斯續《高盧戰記》卷八序言]
+    status: draft
+  - id: eu.bc51-cicero-republic
+    type: work
+    title: 西塞羅寫對話討論政府
+    start: ~-50-01
+    place: eu.rome
+    importance: 2
+    kid: 西塞羅寫幾個角色辯論。他們問誰應該掌權，以及官員和普通公民怎麼一起照顧一個國家。
+    detail: 《論共和國》常視為前54至前51年寫成，作品留存殘缺，設定在更早一代的羅馬。
+    topics: [thought-arts]
+    people: [西塞羅]
+    evidence: [record]
+    sources: [西塞羅《論共和國》]
+    status: draft
+  - id: eu.bc50-boscoreale-painting
+    type: work
+    title: 牆上畫出像真的柱子和遠景
+    start: ~-49-01
+    place: eu.boscoreale
+    importance: 2
+    kid: 維蘇威山旁的一間別墅，把柱子、陽台和遠方的建築畫在牆上。走進小房間，看起來像能望到外面。
+    detail: 大都會館藏博斯科雷亞萊壁畫常定約前50–40年。取前50年為展示時點，房間與其他片段定年有差。
+    topics: [thought-arts]
+    people: [博斯科雷亞萊別墅的畫師]
+    evidence: [archaeology]
+    sources: [大都會藝術博物館藏品圖錄〈博斯科雷亞萊別墅房間〉10.72.2]
+    status: draft
+  - id: eu.bc46-julian-calendar
+    type: science
+    title: 羅馬用新曆整理一年
+    start: ~-45-01
+    place: eu.rome
+    importance: 1
+    kid: 凱撒請人把曆法跟太陽的運行對齊。新曆通常一年有三百六十五天，隔幾年加一天。
+    detail: 前46年是調整的過渡年，前45年1月新曆啟用。羅馬早期曾誤用閏年間隔，後經調整。
+    topics: [tech]
+    people: [凱撒, 索西琴尼, 羅馬曆法制定者]
+    evidence: [record]
+    sources: [蘇維托尼烏斯《羅馬十二帝王傳・凱撒》, 老普林尼《自然史》]
+    status: draft
+  - id: eu.bc45-varro-latin
+    type: work
+    title: 瓦羅研究拉丁字詞的來歷
+    start: ~-44-01
+    place: eu.rome
+    importance: 3
+    kid: 瓦羅比較拉丁語的字詞，想找出它們從哪裡來，也寫下自己觀察到的用法。
+    detail: 《論拉丁語》約成於前47至前45年，原書多已失傳。瓦羅有些語源不符現代語言研究。
+    topics: [thought-arts]
+    people: [瓦羅]
+    evidence: [record]
+    sources: [瓦羅《論拉丁語》]
+    status: draft
+  - id: eu.bc44-cicero-duties
+    type: work
+    title: 西塞羅寫下對做人與公事的想法
+    start: ~-43-11
+    place: eu.rome
+    importance: 2
+    kid: 西塞羅寫給兒子，和他談做選擇時會遇到的問題。如果遵守承諾會帶來麻煩，還要守信用嗎？
+    detail: 《論義務》在前44年後半寫成，以約11月作近似。西塞羅在羅馬與義大利多處活動，本圖標羅馬政治背景。
+    topics: [thought-arts]
+    people: [西塞羅]
+    evidence: [record]
+    sources: [西塞羅《論義務》]
+    status: draft
+  - id: eu.bc42-sallust-catiline
+    type: work
+    title: 撒路斯提烏斯重寫喀提林事件
+    start: ~-41-01
+    place: eu.rome
+    importance: 3
+    kid: 撒路斯提烏斯把幾十年前的政治衝突寫成歷史。他也寫到財富、權力與人們不滿的生活。
+    detail: 寫作年代在退出政治後，採前40年代約時。作者安排的演說不能直接視為逐字紀錄。
+    topics: [thought-arts]
+    people: [撒路斯提烏斯]
+    evidence: [record]
+    sources: [撒路斯提烏斯《喀提林陰謀》]
+    status: draft
+  - id: eu.bc39-virgil-eclogues
+    type: work
+    title: 維吉爾用牧歌寫田野和離鄉
+    start: ~-38-01
+    place: eu.rome
+    importance: 2
+    kid: 維吉爾讓牧人唱歌、辯論。有些角色享受田野生活，有些得離開原來的家園。
+    detail: 《牧歌》各篇約前42至前39年寫成，某些人物或土地事件與作者經歷的對應有爭議。
+    topics: [thought-arts]
+    people: [維吉爾]
+    evidence: [record]
+    sources: [維吉爾《牧歌》]
+    status: draft
+  - id: eu.bc33-agrippa-water
+    type: building
+    title: 阿格里帕修理水道並增加飲水處
+    start: ~-32-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 羅馬水道愈來愈多，舊的管道也需要修理。阿格里帕讓水流到更多水池和噴泉，好讓人們取水。
+    detail: 阿格里帕前33年任市政官，並修築朱利亞水道。水池和噴泉的詳細數目據年代較晚的記述。
+    topics: [tech]
+    people: [阿格里帕, 羅馬水道工匠]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft

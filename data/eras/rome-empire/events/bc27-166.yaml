@@ -1,0 +1,948 @@
+events:
+  - id: eu.bc27-augustus
+    type: politics
+    title: 屋大維獲稱奧古斯都
+    start: "-26-01"
+    place: eu.rome
+    importance: 1
+    kid: 元老院給屋大維「奧古斯都」的尊號。他保留元老院，也掌握許多軍隊。後人常把這一年當作羅馬帝國的起點。
+    detail: 元首制是在數次權力安排中形成的。前27年1月的接縫使用同一勢力 ID。
+    sources:
+      - 狄奧《羅馬史》卷53
+      - 奧古斯都《功業錄》安居拉銘文
+    status: draft
+  - id: eu.bc26-cantabrian-war
+    type: battle
+    title: 羅馬進軍西班牙北部
+    start: ~-25-07
+    end: ~-24-07
+    place: eu.tarraco
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 坎塔布里亞人
+      - name: 阿斯圖里亞人
+    kid: 奧古斯都前往西班牙，羅馬軍隊向北方山區推進。坎塔布里亞人和阿斯圖里亞人繼續抵抗。
+    detail: 前26年皇帝親征，戰事延續多年。
+    sources:
+      - 狄奧《羅馬史》卷53
+    status: draft
+  - id: eu.bc25-juba
+    type: politics
+    title: 尤巴二世治理茅利塔尼亞
+    start: ~-24-07
+    place: eu.caesarea-mauretania
+    importance: 2
+    kid: 奧古斯都把茅利塔尼亞交給尤巴二世。這位國王和羅馬結盟，仍由自己的王室治理當地。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》卷53
+    status: draft
+  - id: eu.bc25-salassi
+    type: battle
+    title: 羅馬控制薩拉西山谷
+    start: ~-24-07
+    place: eu.augusta-praetoria
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 薩拉西人
+    kid: 羅馬軍隊打敗守住山谷的薩拉西人，接著在今天的奧斯塔建立殖民城。
+    detail: 殖民城附近代表山谷與交通要道。狄奧另記被征服者遭出售為奴。
+    sources:
+      - 狄奧《羅馬史》卷53
+    status: draft
+  - id: eu.bc25-galatia
+    type: politics
+    title: 加拉提亞成為行省
+    start: ~-24-07
+    place: eu.ancyra
+    importance: 2
+    kid: 國王阿明塔斯死後，羅馬派官員管轄加拉提亞。原先由國王治理的地區，分批納入羅馬的行政體系。
+    detail: 山地奇里乞亞與潘菲利亞的安排有地方差異，另見報告。
+    sources:
+      - 狄奧《羅馬史》卷53
+    status: draft
+  - id: eu.bc20-parthian-standards
+    type: alliance
+    title: 安息交回羅馬軍旗
+    start: ~-19-07
+    place: eu.artaxata
+    importance: 2
+    kid: 安息交回從羅馬軍隊取得的軍旗和俘虜。同一時期，羅馬也支持提格蘭三世坐上亞美尼亞王位。
+    detail: 地點取亞美尼亞王都作區域代表，交旗地點未在此定位。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 奧古斯都《功業錄》安居拉銘文
+    status: draft
+  - id: eu.bc19-cantabrian-end
+    type: battle
+    title: 西班牙北部戰事告終
+    start: ~-18-07
+    place: eu.iuliobriga
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 坎塔布里亞人
+      - name: 阿斯圖里亞人
+    kid: 阿格里帕率軍擊敗最後一波反抗。羅馬隨後在西班牙北部設軍營、建城，也經營礦場。
+    detail: 三格取到前19年統一表示征服完成，個別羅馬據點成立較晚。
+    sources:
+      - 狄奧《羅馬史》卷54
+    status: draft
+  - id: eu.bc15-alpine-campaign
+    type: battle
+    title: 羅馬控制雷提亞山口
+    start: ~-14-07
+    place: eu.curia
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 雷提亞人
+      - name: 溫德利基人
+    kid: 提比略與德魯蘇斯分路越過阿爾卑斯山，羅馬軍隊控制了往北的山口和通道。
+    detail: 雷根斯堡格先取南岸範圍作示意。當地大軍團堡晚至馬可・奧里略時期。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 奧古斯都《功業錄》安居拉銘文
+    status: draft
+  - id: eu.bc15-noricum
+    type: politics
+    title: 諾里庫姆納入羅馬
+    start: ~-14-07
+    place: eu.virunum
+    importance: 2
+    kid: 諾里庫姆的鐵礦和山路早就和羅馬有往來。奧古斯都時期，羅馬逐步接管這個阿爾卑斯山地王國。
+    detail: 約前15年起算實控。正式行省編制通常繫於克勞狄時期。
+    sources:
+      - 奧古斯都《功業錄》安居拉銘文
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.bc14-maritime-alps
+    type: politics
+    title: 濱海阿爾卑斯納入羅馬
+    start: ~-13-07
+    place: eu.tropaeum-alpium
+    importance: 3
+    kid: 羅馬控制了靠近地中海的高山通道。後來，奧古斯都在山上立起紀功碑，刻下當地多個部族的名字。
+    detail: 征服期約前16至前14年，選前14年呈現；紀功碑約前7至前6年。
+    sources:
+      - 奧古斯都《功業錄》安居拉銘文
+      - 拉蒂爾比奧古斯都阿爾卑斯紀功碑
+    status: draft
+  - id: eu.bc12-drusus-rhine
+    type: battle
+    title: 德魯蘇斯跨過萊茵河
+    start: ~-11-07
+    place: eu.vetera
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 日耳曼人
+    kid: 德魯蘇斯從萊茵河出發，沿河和海岸向東北進軍。羅馬在萊茵河口建立可以長期使用的軍事據點。
+    detail: 前12年主要畫河口；河東堡營依後續年代另列。
+    sources:
+      - 狄奧《羅馬史》卷54
+    status: draft
+  - id: eu.bc12-pannonia
+    type: battle
+    title: 提比略打進潘諾尼亞
+    start: ~-11-07
+    place: eu.sirmium
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 潘諾尼亞人
+    kid: 提比略率軍向薩瓦河邊推進。羅馬先管住南部河道，多瑙河中游的防線還要再花多年建立。
+    detail: 潘諾尼亞戰爭約前12至前9年；本事件標徵服起點，南部兩格選前9年。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 奧古斯都《功業錄》安居拉銘文
+    status: draft
+  - id: eu.bc11-german-forts
+    type: politics
+    title: 羅馬在萊茵河東建軍營
+    start: ~-10-07
+    place: eu.vetera
+    importance: 2
+    kid: 羅馬沿著利珀河往東，在河旁設置軍營。糧食和裝備可以從萊茵河送進山林邊緣。
+    detail: 奧伯拉登木材年代約前11年。哈爾滕等連續營地合在條頓堡附近的複合格。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 卡爾克里澤考古公園與威斯特法倫考古局哈爾滕、奧伯拉登營址
+    status: draft
+  - id: eu.bc8-sigambri
+    type: migration
+    title: 部分蘇甘布里人遷到萊茵河西
+    start: ~-7-07
+    place: eu.vetera
+    importance: 2
+    kid: 提比略繼續在萊茵河東用兵。羅馬把部分蘇甘布里人遷到河的西邊，軍隊仍在東岸活動。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》
+      - 蘇維托尼烏斯《羅馬十二帝王傳》
+    status: draft
+  - id: eu.bc4-herod
+    type: succession
+    title: 希律王去世，領地分治
+    start: ~-3-07
+    place: eu.jerusalem
+    importance: 2
+    kid: 希律王死後，他的幾個兒子分別管理不同地區。羅馬皇帝同意這個安排，也把加薩等城市交給敘利亞。
+    detail: 希律卒年前4年為常用說；另有前1年說。
+    sources:
+      - 約瑟夫斯《猶太古史》
+    status: draft
+  - id: eu.4-tiberius-adoption
+    type: politics
+    title: 奧古斯都收養提比略
+    start: ~4-06
+    place: eu.rome
+    importance: 2
+    kid: 兩名年輕接班人先後去世。奧古斯都收養提比略，還讓他收養年輕的日耳曼尼庫斯。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》
+      - 蘇維托尼烏斯《羅馬十二帝王傳》
+    status: draft
+  - id: eu.6-judaea-province
+    type: politics
+    title: 猶太核心地區改由羅馬官員管轄
+    start: ~6-07
+    place: eu.caesarea-maritima
+    importance: 2
+    kid: 羅馬撤下希律家族的阿基勞斯，派官員接手耶路撒冷周圍。加利利仍由希律・安提帕治理。
+    detail: 阿基勞斯轄猶太、撒馬利亞、以土買。加薩自前4年起列敘利亞，與本次另計。
+    sources:
+      - 約瑟夫斯《猶太古史》
+    status: draft
+  - id: eu.6-illyrian-revolt
+    type: battle
+    title: 潘諾尼亞與達爾馬提亞起事
+    start: ~6-07
+    end: ~9-08
+    place: eu.siscia
+    importance: 2
+    sides:
+      - name: 潘諾尼亞人
+      - name: 達爾馬提亞人
+      - polity: eu.rome
+    kid: 羅馬要徵調士兵時，部分潘諾尼亞人與達爾馬提亞人起來反抗。羅馬因此調回原本準備北征的部隊。
+    detail: 複合格已受直接征服者不因反抗整格改色。
+    sources:
+      - 狄奧《羅馬史》、維萊尤斯・帕特爾庫魯斯《羅馬史》
+      - 維萊尤斯・帕特爾庫魯斯《羅馬史》
+    status: draft
+  - id: eu.9-illyrian-end
+    type: surrender
+    title: 伊利里亞起事結束
+    start: ~9-08
+    place: eu.salona
+    importance: 2
+    kid: 三年戰事後，反抗的首領巴托向提比略投降。羅馬進一步鞏固亞得里亞海東岸與多瑙河間的控制。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》卷56
+      - 維萊尤斯・帕特爾庫魯斯《羅馬史》
+    status: draft
+  - id: eu.9-teutoburg
+    type: battle
+    title: 條頓堡森林之戰
+    start: ~9-09
+    place: eu.teutoburg
+    importance: 1
+    sides:
+      - name: 日耳曼人
+        leaders:
+          - 阿米尼烏斯
+      - polity: eu.rome
+        leaders:
+          - 瓦魯斯
+    winner: 日耳曼人
+    kid: 阿米尼烏斯聯合幾支日耳曼部隊，打敗瓦魯斯率領的羅馬軍。羅馬此後放棄在萊茵河以東的多數營地。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.vetera
+          - - 7.08
+            - 51.66
+          - - 7.61
+            - 51.72
+          - eu.teutoburg
+        label: 行軍方向
+    detail: 月份取常見的秋初重建。卡爾克里澤遺址常被認為是戰場的一部分，完整行軍路徑仍有爭論。
+    sources:
+      - 狄奧《羅馬史》卷56
+      - 卡爾克里澤考古公園與威斯特法倫考古局哈爾滕、奧伯拉登營址
+    status: draft
+  - id: eu.17-cappadocia
+    type: politics
+    title: 卡帕多奇亞改為行省
+    start: ~17-07
+    place: eu.caesarea-cappadocia
+    importance: 2
+    kid: 國王阿基勞斯死後，提比略派官員接管卡帕多奇亞。這裡位在小亞細亞通往東方的重要道路上。
+    detail: 此月為編排用的約值。
+    sources:
+      - 塔西佗《編年史》
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.17-commagene-first
+    type: politics
+    title: 科馬基尼首次改由羅馬管轄
+    start: ~17-07
+    place: eu.samosata
+    importance: 3
+    kid: 科馬基尼國王去世後，羅馬接手幼發拉底河上游這片土地。幾任皇帝後，當地又有了國王。
+    detail: 此月為編排用的約值。
+    sources:
+      - 塔西佗《編年史》
+    status: draft
+  - id: eu.19-palmyra-roman
+    type: politics
+    title: 帕米拉逐步納入羅馬體系
+    start: ~19-07
+    place: eu.palmyra
+    importance: 3
+    kid: 商旅在帕米拉補水、換貨。這座綠洲城市逐步進入羅馬的管轄範圍，當地仍保留自己的議事和交易方式。
+    detail: 17–19年間常與日耳曼尼庫斯的東方整頓連結；確切行政生效日期未明。用約19年代表。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+    status: draft
+  - id: eu.28-frisii
+    type: battle
+    title: 弗里西人反抗羅馬徵收
+    start: ~28-07
+    place: eu.vetera
+    importance: 3
+    sides:
+      - name: 弗里西人
+      - polity: eu.rome
+    kid: 羅馬向弗里西人徵收牛皮，要求越來越重。弗里西人起來反抗，羅馬在北海一帶的影響受到打擊。
+    detail: 事件點使用萊茵河下游的羅馬支援基地作代表。
+    sources:
+      - 塔西佗《編年史》
+    status: draft
+  - id: eu.38-agrippa-restoration
+    type: politics
+    title: 卡利古拉恢復科馬基尼王室
+    start: ~38-07
+    place: eu.samosata
+    importance: 3
+    kid: 卡利古拉把科馬基尼交還給先王的兒子安條克四世。這個小王國再度由自己的國王治理。
+    detail: 賞還常列37或38年；卡利古拉後來撤回，克勞狄於41年再確認。短暫撤回不單獨換色。
+    sources:
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.40-mauretania-king
+    type: death
+    title: 茅利塔尼亞國王去世
+    start: ~40-07
+    place: eu.caesarea-mauretania
+    importance: 2
+    kid: 卡利古拉下令處死茅利塔尼亞國王托勒密。王國內隨後有人起事，羅馬派軍前去作戰。
+    detail: 40年國王遇害；42年前後以兩行省完成接管，分開呈現。
+    sources:
+      - 狄奧《羅馬史》
+      - 蘇維托尼烏斯《羅馬十二帝王傳》
+      - 老普林尼《博物志》
+    status: draft
+  - id: eu.41-claudius
+    type: succession
+    title: 克勞狄成為皇帝
+    start: 41-01
+    place: eu.rome
+    importance: 2
+    kid: 卡利古拉被殺後，禁衛軍擁立他的叔父克勞狄。元老院最後也接受克勞狄當皇帝。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 蘇維托尼烏斯《羅馬十二帝王傳》
+    status: draft
+  - id: eu.41-agrippa-judaea
+    type: politics
+    title: 阿格里帕一世再次治理猶太
+    start: ~41-07
+    place: eu.jerusalem
+    importance: 2
+    kid: 克勞狄把耶路撒冷周圍交給阿格里帕一世。加利利、猶太與撒馬利亞一度又由同一位國王治理。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 約瑟夫斯《猶太古史》
+    status: draft
+  - id: eu.42-mauretania-provinces
+    type: politics
+    title: 羅馬設置茅利塔尼亞兩行省
+    start: ~42-07
+    place: eu.caesarea-mauretania
+    importance: 2
+    kid: 羅馬在北非打完幾場仗後，設立兩個茅利塔尼亞行省。一個以凱撒利亞為中心，另一個靠近直布羅陀海峽。
+    detail: 接管期40–42年；用42年代表行省化。奧齊亞與塞提夫按既有接縫背景另見報告。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 老普林尼《博物志》
+    status: draft
+  - id: eu.43-britain-invasion
+    type: battle
+    title: 羅馬入侵不列顛
+    start: ~43-07
+    place: eu.camulodunum
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 奧盧斯・普勞提烏斯
+          - 克勞狄
+      - name: 不列顛人
+        leaders:
+          - 卡拉塔庫斯
+    kid: 克勞狄派軍渡過海峽，沿河向內陸推進。羅馬攻下科爾切斯特，從島的東南部建立統治。
+    detail: 肯特、泰晤士河下游與科爾切斯特列作最初軍政控制；其他地區後補。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.43-lycia
+    type: politics
+    title: 利西亞成為羅馬行省
+    start: ~43-07
+    place: eu.xanthus
+    importance: 2
+    kid: 克勞狄派官員接手利西亞。當地城邦原有的聯盟仍可辦理一些事務，羅馬總督掌握行省的權力。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》卷60
+    status: draft
+  - id: eu.44-agrippa-death
+    type: succession
+    title: 猶太再由羅馬官員治理
+    start: ~44-07
+    place: eu.caesarea-maritima
+    importance: 2
+    kid: 阿格里帕一世死後，羅馬派官員管轄他原來的土地。耶路撒冷和加利利都進入這次調整。
+    detail: 阿格里帕二世此後有其他領地；共用格無法細切其領地輪廓。
+    sources:
+      - 約瑟夫斯《猶太古史》
+    status: draft
+  - id: eu.46-thrace
+    type: politics
+    title: 色雷斯王國改設行省
+    start: ~46-07
+    place: eu.philippopolis
+    importance: 2
+    kid: 色雷斯末代國王去世後，羅馬派總督接手王國。靠多瑙河的部分地帶後來由默西亞管理。
+    detail: 通說46年，色雷斯王國北界與後來行省疆界不同。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.47-britain-west
+    type: battle
+    title: 羅馬在不列顛西部設營
+    start: ~47-07
+    place: eu.corinium
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 不列顛人
+        leaders:
+          - 卡拉塔庫斯
+    kid: 羅馬軍向不列顛西部推進，在河道與道路旁設營。卡拉塔庫斯到更西邊和當地人一起抵抗。
+    detail: 用47至50年間的早期軍事據點，代表西推的幾個階段。
+    sources:
+      - 塔西佗《編年史》
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.60-boudica
+    type: battle
+    title: 布狄卡領導不列顛起事
+    start: ~60-10
+    place: eu.camulodunum
+    importance: 2
+    sides:
+      - name: 不列顛人
+        leaders:
+          - 布狄卡
+      - polity: eu.rome
+        leaders:
+          - 蘇埃托尼烏斯・保利努斯
+    kid: 羅馬官員接收愛西尼王室的財產，引起反抗。布狄卡聚集隊伍，攻下科爾切斯特和倫敦，最後被羅馬軍擊敗。
+    detail: 通行年代60或61年；城鎮遭焚與居民死傷有考古及敘事證據。
+    sources:
+      - 塔西佗《編年史》
+      - 狄奧《羅馬史》
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.63-armenia-compromise
+    type: alliance
+    title: 羅馬與安息談定亞美尼亞王位
+    start: ~63-07
+    place: eu.artaxata
+    importance: 2
+    kid: 安息王室的梯里達底當亞美尼亞國王，並同意由羅馬皇帝授予王冠。雙方暫時停止爭奪。
+    detail: 63年協議，66年到羅馬受冠。亞美尼亞維持自身王國色。
+    sources:
+      - 塔西佗《編年史》
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.64-pontus
+    type: politics
+    title: 本都東部併入羅馬
+    start: ~64-07
+    place: eu.trapezus
+    importance: 2
+    kid: 尼祿收回本都國王波勒蒙二世的領地，把黑海南岸的幾個地區交給羅馬總督。
+    detail: 多繫64年，另見63年紀年。科爾基斯沿岸與內陸格用不同處理。
+    sources:
+      - 塔西佗《編年史》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.66-jewish-revolt
+    type: battle
+    title: 猶太戰爭爆發
+    start: ~66-07
+    end: ~66-10
+    place: eu.jerusalem
+    importance: 2
+    sides:
+      - name: 猶太起事者
+      - polity: eu.rome
+    kid: 猶太居民與羅馬官員的衝突擴大，反抗者控制了耶路撒冷的要地。羅馬隨後調軍進攻。
+    detail: 宗教、稅收、行政與地方派系等因素交織。
+    sources:
+      - 約瑟夫斯《猶太戰記》
+    status: draft
+  - id: eu.69-bedriacum
+    type: battle
+    title: 貝德里亞庫姆之戰
+    start: 69-04
+    place: eu.bedriacum
+    importance: 2
+    sides:
+      - name: 維特里烏斯軍
+        leaders:
+          - 維特里烏斯
+      - name: 奧托軍
+        leaders:
+          - 奧托
+    kid: 維特里烏斯的軍隊從萊茵河方向翻山到義大利，打敗奧托的軍隊。兩邊都是羅馬人。
+    detail: 四帝之年，同一帝國色。
+    sources:
+      - 塔西佗《歷史》
+    status: draft
+  - id: eu.69-vespasian
+    type: succession
+    title: 東方軍團擁立維斯帕先
+    start: 69-07
+    place: eu.alexandria
+    importance: 2
+    kid: 埃及與敘利亞的軍隊支持維斯帕先當皇帝。他的支持者後來拿下羅馬，結束四帝之年的混戰。
+    sources:
+      - 塔西佗《歷史》
+      - 約瑟夫斯《猶太戰記》
+    status: draft
+  - id: eu.69-batavian-revolt
+    type: battle
+    title: 巴達維人反抗羅馬徵兵
+    start: ~69-08
+    place: eu.vetera
+    importance: 2
+    sides:
+      - name: 巴達維人
+        leaders:
+          - 奇維利斯
+      - polity: eu.rome
+    kid: 奇維利斯帶領巴達維人反抗，包圍萊茵河沿岸的羅馬軍營。羅馬內戰結束後，派兵重新控制河口。
+    detail: 部族起義，不加勝方。早已納入軍事體系的河口按長期實控不另換色。
+    sources:
+      - 塔西佗《歷史》
+    status: draft
+  - id: eu.70-jerusalem
+    type: siege
+    title: 耶路撒冷陷落
+    start: 70-08
+    end: 70-09
+    place: eu.jerusalem
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 提圖斯
+      - name: 猶太起事者
+    kid: 提圖斯的軍隊圍攻耶路撒冷。城裡的第二聖殿被焚毀，許多居民死亡、被俘或離開家園。
+    detail: 儒略曆8月為聖殿被焚的常見換算，羅馬軍至9月攻下上城。
+    sources:
+      - 約瑟夫斯《猶太戰記》卷6
+    status: draft
+  - id: eu.72-commagene-final
+    type: politics
+    title: 科馬基尼正式併入羅馬
+    start: ~72-07
+    place: eu.samosata
+    importance: 2
+    kid: 維斯帕先派敘利亞總督進入科馬基尼，末代國王離開。羅馬把這片土地併入敘利亞行省。
+    detail: 此月為編排用的約值。
+    sources:
+      - 約瑟夫斯《猶太戰記》
+    status: draft
+  - id: eu.72-armenia-minor
+    type: politics
+    title: 小亞美尼亞改由羅馬直接治理
+    start: ~72-07
+    place: eu.satala
+    importance: 3
+    kid: 維斯帕先時期，羅馬把小亞美尼亞納入行省，並在通往幼發拉底河上游的要道駐軍。
+    detail: 沿用約72年分期。小亞美尼亞與亞美尼亞本部是不同地理範圍。
+    sources:
+      - 約瑟夫斯《猶太戰記》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.73-masada
+    type: siege
+    title: 馬薩達要塞陷落
+    start: ~73-04
+    place: eu.masada
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - name: 猶太起事者
+    kid: 羅馬軍修築土坡，攻下死海邊的馬薩達要塞。這是猶太戰爭最後幾處抵抗據點之一。
+    detail: 約瑟夫斯的集體死亡敘事須與考古分讀。常見73或74年說；月取常見春季。
+    sources:
+      - 約瑟夫斯《猶太戰記》
+    status: draft
+  - id: eu.73-decumates
+    type: politics
+    title: 羅馬進入十一稅地
+    start: ~73-07
+    place: eu.arae-flaviae
+    importance: 2
+    kid: 羅馬在萊茵河與多瑙河之間開路、設堡。這一帶後來被稱作十一稅地，替邊防提供一條較短的補給路。
+    detail: 約73–74年以金齊希河谷道路與營地為首段，後續邊線至二世紀續推。
+    sources:
+      - 聯合國教科文組織世界遺產〈羅馬帝國邊界〉
+      - 塔西佗《阿古利可拉傳》
+    status: draft
+  - id: eu.78-agricola-wales
+    type: battle
+    title: 阿古利可拉進入北威爾斯
+    start: ~78-07
+    place: eu.deva
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 阿古利可拉
+      - name: 不列顛人
+    kid: 阿古利可拉攻入北威爾斯和安格爾西島。羅馬其後在山地附近增設堡壘，維持軍隊的補給。
+    detail: 切斯特作羅馬支援據點；軍團大堡的年代與征程有數年落差。
+    sources:
+      - 塔西佗《阿古利可拉傳》
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.84-mons-graupius
+    type: battle
+    title: 羅馬軍深入喀里多尼亞
+    start: ~84-07
+    place: eu.trimontium
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 阿古利可拉
+      - name: 喀里多尼亞人
+    kid: 阿古利可拉的部隊進到今日蘇格蘭。羅馬在北方設了一些軍營，卻沒有長期管住整個高地。
+    detail: 傳統稱格勞皮烏斯山之戰，戰址未定（83或84年）。圖點是南蘇格蘭羅馬營區。
+    sources:
+      - 塔西佗《阿古利可拉傳》
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.86-dacian-raid
+    type: battle
+    title: 達契亞軍與羅馬在多瑙河交戰
+    start: ~86-07
+    place: eu.oescus
+    importance: 2
+    sides:
+      - name: 達契亞人
+      - polity: eu.rome
+    kid: 達契亞軍越過多瑙河，羅馬派兵應戰。圖密善重整默西亞的軍隊，把邊線分成兩段來守。
+    detail: 入侵起於85或86年，首批戰鬥各說略異。
+    sources:
+      - 狄奧《羅馬史》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.98-trajan
+    type: succession
+    title: 圖拉真即位
+    start: 98-01
+    place: eu.colonia-agrippina
+    importance: 2
+    kid: 涅爾瓦去世後，養子圖拉真繼位。圖拉真起初仍在萊茵河邊處理軍務，後來才回到羅馬。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 小普林尼《頌圖拉真詞》
+    status: draft
+  - id: eu.101-dacia-first
+    type: battle
+    title: 圖拉真第一次進軍達契亞
+    start: ~101-07
+    end: ~102-10
+    place: eu.sarmizegetusa
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 圖拉真
+      - polity: eu.dacia
+        leaders:
+          - 德凱巴盧斯
+    kid: 圖拉真率軍渡過多瑙河，穿過山口向達契亞王都前進。德凱巴盧斯議和，仍領有自己的王國。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.singidunum
+          - - 21.22
+            - 44.84
+          - - 22.27
+            - 45.55
+          - eu.sarmizegetusa
+        label: 塔帕埃方向
+    detail: 101–102年。王都作戰區定位；路線取塔帕埃方向的大略通道。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 羅馬圖拉真紀功柱浮雕
+    status: draft
+  - id: eu.106-nabataea
+    type: politics
+    title: 納巴泰改設阿拉伯行省
+    start: ~106-03
+    place: eu.petra
+    importance: 2
+    kid: 羅馬接管納巴泰王國，在通往紅海和沙漠商路的地區設行省。佩特拉仍是沿途的重要城市。
+    detail: 106年軍隊接管與行省成立；3月取行省紀年的傳統起算推估。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 納巴泰阿拉伯行省道路里程碑，博斯特拉至紅海新圖拉真大道
+    status: draft
+  - id: eu.106-dacia
+    type: siege
+    title: 羅馬征服達契亞
+    start: ~106-07
+    end: ~106-08
+    place: eu.sarmizegetusa
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 圖拉真
+      - polity: eu.dacia
+        leaders:
+          - 德凱巴盧斯
+    winner: eu.rome
+    kid: 圖拉真再次帶兵越過多瑙河，攻下達契亞王都。羅馬在多瑙河北岸的部分土地設置行省。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.drobeta
+          - - 22.26
+            - 44.96
+          - - 22.27
+            - 45.55
+          - eu.sarmizegetusa
+        start: ~105-07
+        end: ~106-07
+        label: 渡多瑙河
+    detail: 第二次戰爭為105–106年。東達契亞與下達契亞格按後續可考營區，不將瓦拉幾亞全塗滿。路線涵蓋105–106年第二次戰爭，卡片於106年攻城時出現。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 羅馬圖拉真紀功柱浮雕
+    status: draft
+  - id: eu.114-trajan-armenia
+    type: politics
+    title: 圖拉真把亞美尼亞列為行省
+    start: ~114-07
+    place: eu.artaxata
+    importance: 2
+    kid: 圖拉真率軍進入亞美尼亞，撤下安息扶持的國王。羅馬官員短期接管這片山地和道路。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.antioch
+          - eu.samosata
+          - eu.satala
+          - - 40.76
+            - 39.9
+          - - 43.1
+            - 40.56
+          - eu.artaxata
+        label: 東征方向
+    detail: 主要軍事會見位於埃勒蓋亞。圖點以王都代表；新行省在117年放棄。
+    sources:
+      - 狄奧《羅馬史》卷68
+    status: draft
+  - id: eu.115-trajan-mesopotamia
+    type: battle
+    title: 羅馬向兩河上游推進
+    start: ~115-07
+    place: eu.nisibis
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 圖拉真
+      - polity: eu.parthia
+    kid: 圖拉真的軍隊攻入兩河上游，控制尼西比斯等城。軍隊可以沿著河谷繼續南下。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.artaxata
+          - - 43.1
+            - 40.56
+          - - 41.27
+            - 38.6
+          - eu.amida
+          - eu.nisibis
+        label: 兩河上游
+    detail: 114–115分期有爭議，取115年整體呈現北美索不達米亞據點。
+    sources:
+      - 狄奧《羅馬史》卷68
+    status: draft
+  - id: eu.116-ctesiphon
+    type: battle
+    title: 圖拉真攻入泰西封
+    start: ~116-07
+    place: eu.ctesiphon
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 圖拉真
+      - polity: eu.parthia
+    kid: 羅馬軍沿河攻入安息王都，圖拉真又往波斯灣方向走。幾處城鎮很快反抗，這次占領維持得很短。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.nisibis
+          - - 42.1
+            - 36.62
+          - - 43.15
+            - 36.45
+          - - 43.68
+            - 35.49
+          - - 44.26
+            - 34.55
+          - eu.ctesiphon
+        label: 沿底格里斯河
+    detail: 不滿一年或缺乏明確實控時長的點只在事件和路線呈現，南部兩河保留安息色。
+    sources:
+      - 狄奧《羅馬史》卷68
+    status: draft
+  - id: eu.117-greatest-extent
+    type: politics
+    title: 圖拉真時期的版圖最大
+    start: ~117-01
+    place: eu.ctesiphon
+    importance: 1
+    kid: 圖拉真晚年，羅馬在亞美尼亞和兩河上游控制了一些新地區。更遠的地方只短暫到過，這片大版圖很快縮回。
+    detail: 通常以116–117年指最大擴張。取117年初作快照，並依至少約一年實控原則區分南部軍事所及與著色。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 狄奧《羅馬史》卷69
+    status: draft
+  - id: eu.117-hadrian
+    type: succession
+    title: 哈德良繼位並撤回東方軍隊
+    start: 117-08
+    place: eu.antioch
+    importance: 2
+    kid: 圖拉真去世後，哈德良接掌帝國。他放棄新佔的亞美尼亞和兩河上游，縮短需要守衛的邊界。
+    detail: 117年開始撤軍。昔日屬國奧斯若恩王室恢復，杜拉與北兩河重回安息。
+    sources:
+      - 狄奧《羅馬史》卷69
+      - 尤特羅皮烏斯《羅馬史摘要》
+    status: draft
+  - id: eu.132-bar-kokhba
+    type: battle
+    title: 巴爾・科赫巴領導起事
+    start: ~132-07
+    end: ~135-07
+    place: eu.betar
+    importance: 2
+    sides:
+      - name: 猶太起事者
+        leaders:
+          - 巴爾・科赫巴
+      - polity: eu.rome
+    kid: 猶太起事者再度反抗羅馬，並在猶太山地建立據點。羅馬調來更多軍隊，戰事延續好幾年。
+    detail: 132–135/136年。起因牽涉耶路撒冷重建與宗教政策，細節有爭議。
+    sources:
+      - 狄奧《羅馬史》卷69
+      - 猶大曠野書信洞穴的巴爾・科赫巴時期紙草
+    status: draft
+  - id: eu.162-antonine-withdrawal
+    type: politics
+    title: 羅馬撤回哈德良長城
+    start: ~162-07
+    place: eu.vindolanda
+    importance: 2
+    kid: 羅馬軍陸續離開安敦寧長城的營堡，把主要防線移回較南邊的哈德良長城。
+    detail: 安敦寧長城的停用多置於160年代初，常見162或164年。
+    sources:
+      - 聯合國教科文組織世界遺產〈羅馬帝國邊界〉
+      - 蘇格蘭歷史環境署安敦寧長城遺址
+    status: draft
+  - id: eu.162-parthian-war
+    type: battle
+    title: 羅馬與安息再爭亞美尼亞
+    start: ~162-07
+    place: eu.artaxata
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 盧基烏斯・維魯斯
+      - polity: eu.parthia
+        leaders:
+          - 沃洛加西斯四世
+    kid: 安息出兵干預亞美尼亞王位。盧基烏斯・維魯斯到東方指揮羅馬軍隊，幾年後羅馬支持的國王復位。
+    detail: 戰爭約161–166年，亞美尼亞王室管治的地圖色延續。
+    sources:
+      - 狄奧《羅馬史》
+      - 《羅馬皇帝傳》
+    status: draft
+  - id: eu.165-verus-ctesiphon
+    type: battle
+    title: 羅馬軍再攻泰西封
+    start: ~165-07
+    place: eu.ctesiphon
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - polity: eu.parthia
+    kid: 羅馬反攻兩河流域，攻下泰西封後撤回。幼發拉底河邊的杜拉後來成為羅馬的駐軍城市。
+    detail: 杜拉的羅馬實控常繫約165年；安息王都的短期失守只記事件。
+    sources:
+      - 狄奧《羅馬史》
+      - 《羅馬皇帝傳》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.166-antonine-plague
+    type: politics
+    title: 安敦寧瘟疫流行
+    start: ~166-07
+    place: eu.rome
+    importance: 2
+    kid: 帝國許多地方出現嚴重傳染病，士兵與居民都有人生病。醫師蓋倫記下了部分病人的情況。
+    detail: 以166年前後流行作代表。起點、路徑、病原與死亡規模未定，天花是常見假說。
+    sources:
+      - 蓋倫《治療方法》等著作
+      - 凱爾・哈珀《羅馬的命運》
+    status: draft

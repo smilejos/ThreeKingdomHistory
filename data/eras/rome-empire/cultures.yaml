@@ -1,0 +1,623 @@
+# 光暈表示史料與考古重建的約略生活及遷移範圍。
+cultures:
+  - id: eu.cantabri
+    name: 坎塔布里亞人
+    kind: people
+    color: "#A98C63"
+    from: "-26-01"
+    to: ~-18-07
+    at:
+      - -4.2
+      - 43.13
+    rx: 1.03
+    ry: 0.32
+    angle: 0
+    kid: 坎塔布里亞人在伊比利北部的山地生活，也沿著山谷與鄰近社群來往。
+    link: 以坎塔布里亞山地為中心；撤光暈表示畫面改用羅馬軍政色，當地人口延續。
+    sources:
+      - 狄奧《羅馬史》卷53
+      - 狄奧《羅馬史》卷54
+      - 斯特拉波《地理志》
+    status: draft
+  - id: eu.astures
+    name: 阿斯圖里亞人
+    kind: people
+    color: "#B38B63"
+    from: "-26-01"
+    to: ~-18-07
+    at:
+      - -5.87
+      - 43.02
+    rx: 1.34
+    ry: 0.5
+    angle: -13
+    kid: 阿斯圖里亞人的村落分布在伊比利北部山谷，一些人曾抵抗羅馬軍隊。
+    link: 按斯特拉波所述北伊比利山區近似；部族與後來行省邊界不同。
+    sources:
+      - 狄奧《羅馬史》卷53
+      - 狄奧《羅馬史》卷54
+      - 斯特拉波《地理志》
+    status: draft
+  - id: eu.gauls
+    name: 高盧人
+    kind: people
+    color: "#90966C"
+    from: "-26-01"
+    to: ~50-07
+    at:
+      - 2.7
+      - 46.6
+    rx: 4.1
+    ry: 2.15
+    angle: -12
+    kid: 高盧各地的人有自己的地方傳統，也逐漸和羅馬的城市生活交流。
+    link: 高盧多族的文化分布示意，繼承接縫羅馬底色；50年為早期帝國羅馬化展示階段的約值。
+    sources:
+      - 斯特拉波《地理志》
+      - 塔西佗《編年史》
+    status: draft
+  - id: eu.germani
+    name: 日耳曼人
+    kind: people
+    color: "#879369"
+    from: "-26-01"
+    to: ~250-07
+    at:
+      - 10.2
+      - 51.4
+    rx: 4.05
+    ry: 2.1
+    angle: -10
+    kid: 萊茵河東邊有許多說不同方言的部族。他們有自己的村落，也和羅馬商人做生意。
+    link: 塔西佗的族名範圍寬，暈染取萊茵至易北河的近鄰帶；250年後改用較具名的部族區。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 塔西佗《日耳曼尼亞志》
+    status: draft
+  - id: eu.frisii
+    name: 弗里西人
+    kind: people
+    color: "#799A85"
+    from: "-26-01"
+    to: ~400-07
+    at:
+      - 5.6
+      - 53.08
+    rx: 1.36
+    ry: 0.3
+    angle: 14
+    kid: 弗里西人的一些村落靠著北海，居民在低地和河口生活。
+    link: 古史所見萊茵河口以北的海岸低地。晚期族名與聚落連續性待考。
+    sources:
+      - 塔西佗《編年史》
+      - 塔西佗《日耳曼尼亞志》
+    status: draft
+  - id: eu.batavi
+    name: 巴達維人
+    kind: people
+    color: "#8B9268"
+    from: "-26-01"
+    to: ~100-07
+    at:
+      - 5.7
+      - 51.93
+    rx: 0.85
+    ry: 0.28
+    angle: 3
+    kid: 巴達維人在萊茵河口的水網附近生活。羅馬也從這裡徵調過許多士兵。
+    link: 依塔西佗所述河島與河口；早期帝國後民族和軍隊稱呼逐步分化。
+    sources:
+      - 塔西佗《歷史》
+    status: draft
+  - id: eu.marcomanni
+    name: 馬科曼尼人
+    kind: people
+    color: "#A59860"
+    from: ~-7-07
+    to: ~400-07
+    at:
+      - 14.2
+      - 49.8
+    rx: 1.57
+    ry: 0.76
+    angle: 4
+    kid: 馬科曼尼人的一部分移到山地盆地，在今日捷克一帶生活。
+    link: 維萊尤斯記馬羅波杜斯與波希米亞山地。晚期同名部族的精確分布待考。
+    sources:
+      - 維萊尤斯・帕特爾庫魯斯《羅馬史》
+      - 塔西佗《日耳曼尼亞志》
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.britannic-south
+    name: 不列顛人
+    kind: people
+    color: "#7F9B78"
+    from: "-26-01"
+    to: ~43-07
+    at:
+      - -1.8
+      - 51.57
+    rx: 3.4
+    ry: 1.65
+    angle: 2
+    kid: 不列顛南部有許多部族與聚落。島上的人和海峽另一邊做生意。
+    link: 南不列顛早期示意，43年後換一筆較偏西北的光暈。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.britannic-west
+    name: 不列顛人
+    kind: people
+    color: "#7F9B78"
+    from: ~43-07
+    to: ~84-07
+    at:
+      - -3.35
+      - 52.28
+    rx: 1.85
+    ry: 1.46
+    angle: 16
+    kid: 羅馬接管島的東南後，威爾斯與北方還有許多部族。部分人和羅馬作戰，也有人和它結盟。
+    link: 取西北推進期的威爾斯與布里甘特南側；南方人口與語言延續。
+    sources:
+      - 塔西佗《編年史》
+      - 塔西佗《阿古利可拉傳》
+      - 英格蘭遺產委員會〈羅馬入侵不列顛〉
+    status: draft
+  - id: eu.britannic-late
+    name: 不列顛人
+    kind: people
+    color: "#7F9B78"
+    from: ~410-07
+    to: 476-09
+    at:
+      - -3.9
+      - 52.48
+    rx: 1.65
+    ry: 1.35
+    angle: 13
+    kid: 羅馬官員離開後，不列顛西部居民繼續生活，也重新安排地方的防守。
+    link: 光暈取不列顛西部；不預設全島由單一民族或政權掌握。
+    sources:
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.caledonians
+    name: 喀里多尼亞人
+    kind: people
+    color: "#8F9D78"
+    from: "-26-01"
+    to: ~297-07
+    at:
+      - -4.28
+      - 57.16
+    rx: 1.28
+    ry: 1.08
+    angle: 12
+    kid: 蘇格蘭高地有多個部族，羅馬史書用喀里多尼亞人的稱呼描述其中一些人。
+    link: 按《阿古利可拉傳》戰區和托勒密族名大致近似。
+    sources:
+      - 塔西佗《阿古利可拉傳》
+      - 克勞狄・托勒密《地理學》
+    status: draft
+  - id: eu.picts
+    name: 皮克特人
+    kind: people
+    color: "#8F8DA9"
+    from: ~297-07
+    to: 476-09
+    at:
+      - -4.07
+      - 57.1
+    rx: 1.38
+    ry: 1.17
+    angle: 5
+    kid: 晚期羅馬作者把蘇格蘭北方的一些人稱作皮克特人。他們也曾南下羅馬控制的不列顛。
+    link: 約三世紀末已有此名，採蘇格蘭北部；先後名稱不等於所有部族的直接改名。
+    sources:
+      - 《拉丁頌詞集》
+      - 阿米亞努斯《羅馬史》
+    status: draft
+  - id: eu.hibernians
+    name: 愛爾蘭各族
+    kind: people
+    color: "#86A078"
+    from: "-26-01"
+    to: 476-09
+    at:
+      - -8
+      - 53.43
+    rx: 2.1
+    ry: 1.67
+    angle: 2
+    kid: 愛爾蘭島上生活著許多社群。人們和不列顛隔海來往。
+    link: 托勒密所列愛爾蘭族名與分布為大略地理，早期羅馬沒有在此設行省。
+    sources:
+      - 克勞狄・托勒密《地理學》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.pannonians
+    name: 潘諾尼亞人
+    kind: people
+    color: "#A8926B"
+    from: "-26-01"
+    to: ~9-08
+    at:
+      - 18.3
+      - 45.54
+    rx: 2.28
+    ry: 1.08
+    angle: 2
+    kid: 多瑙河與薩瓦河之間有不少部族。有些人和羅馬軍交戰，有些人也替羅馬服役。
+    link: 光暈取南潘諾尼亞及薩瓦河兩岸，各族細界不明。
+    sources:
+      - 狄奧《羅馬史》卷54
+      - 狄奧《羅馬史》卷56
+      - 奧古斯都《功業錄》安居拉銘文
+    status: draft
+  - id: eu.dalmatians
+    name: 達爾馬提亞人
+    kind: people
+    color: "#9B8E76"
+    from: "-26-01"
+    to: ~9-08
+    at:
+      - 17.3
+      - 44.03
+    rx: 1.9
+    ry: 0.88
+    angle: -17
+    kid: 達爾馬提亞的山谷靠近亞得里亞海。當地幾支隊伍曾和潘諾尼亞人一起反抗。
+    link: 取內陸丘陵和道路上的聚落，海岸主要城仍按接縫羅馬色。
+    sources:
+      - 狄奧《羅馬史》卷56
+      - 維萊尤斯・帕特爾庫魯斯《羅馬史》
+    status: draft
+  - id: eu.dacians
+    name: 達契亞人
+    kind: people
+    color: "#B09970"
+    from: "-26-01"
+    to: ~85-07
+    at:
+      - 24.07
+      - 46.1
+    rx: 2.5
+    ry: 1.36
+    angle: -9
+    kid: 達契亞的部族在多瑙河以北生活，山間有道路，也有可防守的高地。
+    link: 早期部族或小王領，接縫仍依空白。約85年進入德凱巴盧斯前後的王國著色。
+    sources:
+      - 斯特拉波《地理志》
+      - 狄奧《羅馬史》卷68
+    status: draft
+  - id: eu.dacians-late
+    name: 達契亞人
+    kind: people
+    color: "#B09970"
+    from: ~271-07
+    to: ~400-07
+    at:
+      - 25.2
+      - 46.7
+    rx: 2.2
+    ry: 1.06
+    angle: -13
+    kid: 羅馬撤軍後，還有人繼續住在多瑙河以北。當地也陸續有其他族群進入。
+    link: 光暈近似羅馬撤軍後本地居民的部分活動區，文化認同無法逐格確認。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.sarmatian
+    name: 薩爾馬提亞人
+    kind: people
+    color: "#A99272"
+    from: ~20-07
+    to: ~433-07
+    at:
+      - 20.14
+      - 46.5
+    rx: 2.05
+    ry: 1.65
+    angle: -3
+    kid: 雅濟吉斯等薩爾馬提亞人在蒂薩河平原生活。他們常騎馬，也和羅馬進行交易與談判。
+    link: 只取雅濟吉斯的中多瑙河外圍。前期黑海諸薩爾馬提亞群不共用同一橢圓。
+    sources:
+      - 老普林尼《博物志》
+      - 塔西佗《日耳曼尼亞志》
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.goths-vistula
+    name: 哥德人
+    kind: people
+    color: "#848AA5"
+    from: "-26-01"
+    to: ~190-07
+    at:
+      - 19.55
+      - 53.95
+    rx: 2.02
+    ry: 1.48
+    angle: -6
+    kid: 羅馬作者在今天波蘭北部附近記下一些後來常和哥德人連在一起的族名。
+    link: 維斯瓦河口的早期古代族名與考古文化對應有爭議；不將考古器物直接等同一個民族。
+    sources:
+      - 塔西佗《日耳曼尼亞志》
+      - 克勞狄・托勒密《地理學》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.goths-pontic
+    name: 哥德人
+    kind: people
+    color: "#848AA5"
+    from: ~190-07
+    to: ~376-07
+    at:
+      - 29.8
+      - 47.2
+    rx: 5.25
+    ry: 2.34
+    angle: 9
+    kid: 一些哥德社群往黑海以北與多瑙河下游移動，在不同地方和鄰近族群共同生活。
+    link: 從考古與古代敘事歸納約略方向，190年為跨世代遷移的示意起點。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.goths-danube
+    name: 哥德人
+    kind: people
+    color: "#848AA5"
+    from: ~376-07
+    to: ~401-07
+    at:
+      - 26.82
+      - 42.64
+    rx: 2.75
+    ry: 1.22
+    angle: -2
+    kid: 部分哥德人渡過多瑙河，在巴爾幹地區生活。後來有人往西移動，也有人留在當地。
+    link: 按羅馬接納和382年議和的活動區示意。388年後各隊伍並無相同的遷徙路線。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+      - 特米斯提烏斯《演說集》
+    status: draft
+  - id: eu.goths-italy-gaul
+    name: 哥德人
+    kind: people
+    color: "#848AA5"
+    from: ~401-07
+    to: ~418-07
+    at:
+      - 9.6
+      - 43.9
+    rx: 3.5
+    ry: 1.7
+    angle: 10
+    kid: 阿拉里克等人帶隊向義大利移動。後來有些人又到高盧南部建立新的家園。
+    link: 長時段的活動帶，包含若干彼此分離的區域；418年起西哥德王國另著色。
+    sources:
+      - 奧羅修斯《反異教徒史》
+      - 普羅科匹厄斯《戰史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.vandals-silesia
+    name: 汪達爾人
+    kind: people
+    color: "#9B86A4"
+    from: "-26-01"
+    to: ~406-12
+    at:
+      - 17
+      - 51.25
+    rx: 1.84
+    ry: 1.1
+    angle: 8
+    kid: 一些常和後來汪達爾人連在一起的社群，早期在中歐的河谷生活。
+    link: 西利西亞與上奧得河取較保守範圍；部族名稱與考古材料的對應仍有爭議。
+    sources:
+      - 塔西佗《日耳曼尼亞志》
+      - 克勞狄・托勒密《地理學》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.vandals-west
+    name: 汪達爾人
+    kind: people
+    color: "#9B86A4"
+    from: ~406-12
+    to: ~411-07
+    at:
+      - 3.2
+      - 46.9
+    rx: 3.2
+    ry: 1.8
+    angle: 31
+    kid: 一些汪達爾人越過萊茵河，先經過高盧，後來移向伊比利半島。
+    link: 採高盧遷移廊帶中段，年份和路線都有區域差異。411年已有可著色政權。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.huns-steppe
+    name: 匈人
+    kind: people
+    color: "#9B7994"
+    from: ~375-07
+    to: ~410-07
+    at:
+      - 37.35
+      - 47.6
+    rx: 4.65
+    ry: 1.25
+    angle: 5
+    kid: 有些匈人隊伍沿草原向西移動，很快與阿蘭人、哥德人和羅馬接觸。
+    link: 北黑海草原通道的近似光暈，範圍不等於政治控制。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.huns-danubian
+    name: 匈人
+    kind: people
+    color: "#9B7994"
+    from: ~410-07
+    to: ~433-07
+    at:
+      - 21.38
+      - 47.12
+    rx: 2.4
+    ry: 1.24
+    angle: 4
+    kid: 一些匈人團體來到多瑙河中游，和附近居民、羅馬軍隊建立不同的關係。
+    link: 阿提拉時期以前權力集中過程的約略中心。約433年起有史料支持的地盤另著色。
+    sources:
+      - 普里斯庫斯《歷史》佚文
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.alans-steppe
+    name: 阿蘭人
+    kind: people
+    color: "#AE9479"
+    from: ~40-07
+    to: ~375-07
+    at:
+      - 42.55
+      - 45.4
+    rx: 3.05
+    ry: 1.45
+    angle: -4
+    kid: 阿蘭人的一些社群在黑海和裏海之間的草原生活，後來有隊伍往西移動。
+    link: 取頓河下游與北高加索草原，不推成單一界線。
+    sources:
+      - 約瑟夫斯《猶太戰記》
+      - 阿米亞努斯《羅馬史》卷31
+    status: draft
+  - id: eu.alans-west
+    name: 阿蘭人
+    kind: people
+    color: "#AE9479"
+    from: ~375-07
+    to: ~411-07
+    at:
+      - 21.35
+      - 47.8
+    rx: 4.2
+    ry: 1.62
+    angle: -10
+    kid: 有些阿蘭人跟著其他隊伍西移，後來也到高盧和伊比利半島。
+    link: 先用中歐廊帶表示；不是同一批人同時住在各地，413年前後的高盧定居亦不整格著色。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.suebi
+    name: 蘇維匯人
+    kind: people
+    color: "#A19769"
+    from: ~406-12
+    to: ~411-07
+    at:
+      - 2.1
+      - 46.65
+    rx: 2.8
+    ry: 1.65
+    angle: 28
+    kid: 一些蘇維匯人跨過萊茵河，與其他隊伍一起經過高盧，再往伊比利西北走。
+    link: 取高盧遷移中段，不能順接成所有古代蘇維匯部族同時移居。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.burgundians
+    name: 勃艮第人
+    kind: people
+    color: "#9B9B78"
+    from: ~280-07
+    to: ~413-07
+    at:
+      - 9.4
+      - 49.42
+    rx: 2.4
+    ry: 1.06
+    angle: 2
+    kid: 羅馬作者提到勃艮第人走到萊茵河附近。他們後來在河邊建立由國王治理的政權。
+    link: 依晚期史書取中萊茵及東側，不回推波蘭祖居的精確邊界。
+    sources:
+      - 阿米亞努斯《羅馬史》
+      - 阿基坦的普羅斯珀《編年史》
+    status: draft
+  - id: eu.franks
+    name: 法蘭克人
+    kind: people
+    color: "#7E93AC"
+    from: ~290-07
+    to: ~450-07
+    at:
+      - 5.22
+      - 51.04
+    rx: 1.75
+    ry: 1.01
+    angle: 10
+    kid: 法蘭克人的一些隊伍住在萊茵河及其支流附近，後來也進入高盧北部。
+    link: 取下萊茵與塔克桑德里亞；358年的安置視為羅馬管轄內居住。
+    sources:
+      - 《拉丁頌詞集》
+      - 阿米亞努斯《羅馬史》
+      - 圖爾的格列高利《歷史十卷》
+    status: draft
+  - id: eu.alamanni
+    name: 阿勒曼尼人
+    kind: people
+    color: "#A79A73"
+    from: ~260-07
+    to: 476-09
+    at:
+      - 8.84
+      - 48.23
+    rx: 1.65
+    ry: 0.85
+    angle: -2
+    kid: 羅馬撤出部分營堡後，阿勒曼尼人的一些社群在上萊茵河以東生活。
+    link: 十一稅地及近鄰帶，部族聯盟的居住範圍，未建置一個全格同治的政權。
+    sources:
+      - 聯合國教科文組織世界遺產〈羅馬帝國邊界〉
+      - 阿米亞努斯《羅馬史》
+    status: draft
+  - id: eu.saxons
+    name: 薩克森人
+    kind: people
+    color: "#8F889E"
+    from: ~430-07
+    to: 476-09
+    at:
+      - 0.55
+      - 52.12
+    rx: 1.48
+    ry: 1.05
+    angle: -6
+    kid: 有些從北海對岸來的人在不列顛東部定居。不同船隊抵達和落腳的時間不一樣。
+    link: 以早期盎格魯與薩克森聚落較密集的英格蘭東部作示意，不反推傳說建國時間。
+    sources:
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+      - 吉爾達斯《不列顛的毀滅》
+    status: draft
+  - id: eu.garamantes
+    name: 加拉曼特人
+    kind: people
+    color: "#AD9A70"
+    from: "-26-01"
+    to: 476-09
+    at:
+      - 13.15
+      - 26.78
+    rx: 1.6
+    ry: 0.95
+    angle: 6
+    kid: 加拉曼特人在撒哈拉的綠洲附近種植作物，往來商隊也會在這些地方休息。
+    link: 綠洲聚落與商道的尺度遠小於加拉曼特格，王權主要落在綠洲，格留地色。
+    sources:
+      - 塔西佗《歷史》與加拉曼特綠洲考古
+      - 老普林尼《博物志》
+    status: draft
