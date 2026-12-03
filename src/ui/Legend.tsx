@@ -63,7 +63,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
               <li key={p.id} className={highlight === p.id ? 'on' : ''}
                 onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)}
                 title={[p.kid, p.attested && `最早的證據：${p.attested}`].filter(Boolean).join('\n')}>
-                <span className="lg-flag" style={{ background: p.color }}>{identity.flag ?? ''}</span>
+                <span className={`lg-flag ${(identity.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p.color }}>{identity.flag ?? ''}</span>
                 <span className="lg-name">{name}</span>
                 {p.evidence?.map((ev) => <span key={ev} className={`ev-dot ev-${ev}`} title={EVIDENCE[ev].label}>{EVIDENCE[ev].short}</span>)}
                 <span className="lg-n">{n ? `${Math.round(n)} ${noun}` : data.meta.unowned ? '不畫地盤' : '寄居'}</span>

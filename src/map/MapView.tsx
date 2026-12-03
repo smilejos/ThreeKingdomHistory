@@ -517,6 +517,7 @@ const toMonth = (d: string) => { const [, y, m] = /^~?(-?\d+)(?:-(\d+))?/.exec(d
 
 function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean; small?: boolean }) {
   const dark = shade(p.color, -0.5);
+  const two = (identity.flag?.length ?? 0) > 1;
   return (
     <g transform={`translate(${x},${y})${small ? ' scale(0.6)' : ''}`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : small ? 0.75 : 1}>
       <title>{p.kid ? `${identity.name}：${p.kid}` : identity.name}</title>
@@ -527,7 +528,7 @@ function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; id
         fill={p.color} stroke={dark} strokeWidth={1.6} strokeLinejoin="round"
         strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
       <rect x={4} y={-37.5} width={22} height={23} fill="none" stroke={M.cream} strokeOpacity={0.55} strokeWidth={1} />
-      <text x={15} y={-19.5} className="flag-char">{identity.flag}</text>
+      <text x={15} y={two ? -21.5 : -19.5} className={`flag-char ${two ? 'two' : ''}`}>{identity.flag}</text>
       <g transform="translate(0, 18)">
         <rect x={-leader.length * 7 - 7} y={-11} width={leader.length * 14 + 14} height={20} rx={2} fill={M.ink} fillOpacity={0.88} stroke={M.gold} strokeOpacity={0.8} strokeWidth={1} />
         <text y={4} className="flag-name">{leader}</text>
@@ -543,7 +544,7 @@ function MiniFlag({ p, flag, x, lean }: { p: PolityC; flag?: string; x: number; 
       <line x1={0} y1={8} x2={0} y2={-27} stroke={M.wood} strokeWidth={2.4} />
       <path d="M0 -31 L1.8 -26 H-1.8 Z" fill={M.gold} />
       <path d={lean < 0 ? 'M-1 -26 h-17 v17 h17 Z' : 'M1 -26 h17 v17 h-17 Z'} fill={p.color} stroke={dark} strokeWidth={1.4} />
-      <text x={lean < 0 ? -9.5 : 9.5} y={-13.5} className="flag-char small">{flag ?? '?'}</text>
+      <text x={lean < 0 ? -9.5 : 9.5} y={-13.5} className={`flag-char small ${(flag?.length ?? 0) > 1 ? 'two' : ''}`}>{flag ?? '?'}</text>
     </g>
   );
 }
@@ -584,7 +585,7 @@ function Routes({ data, t, events, S, polityById, onlyJourney }: {
                   ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={M.ink} strokeWidth={1.6} strokeLinejoin="round" />
                   : <><rect x={-11} y={-11} width={22} height={22} rx={2} fill={color} stroke={M.ink} strokeWidth={1.6} />
                     <rect x={-8.5} y={-8.5} width={17} height={17} fill="none" stroke={M.gold} strokeOpacity={0.7} strokeWidth={0.9} />
-                    <text y={5} className="token-char">{(p && identityAt(p, t).flag) ?? ''}</text></>}
+                    <text y={5} className={`token-char ${((p && identityAt(p, t).flag?.length) ?? 0) > 1 ? 'two' : ''}`}>{(p && identityAt(p, t).flag) ?? ''}</text></>}
               </g>
             )}
             {r.label && prog > 0.3 && (() => {

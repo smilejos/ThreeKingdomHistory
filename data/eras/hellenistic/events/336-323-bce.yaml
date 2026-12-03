@@ -1,0 +1,1288 @@
+events:
+  - id: eu.bc336-alexander-succeeds
+    type: succession
+    title: 亞歷山大成為國王
+    start: '-335-10'
+    place: eu.aigai
+    importance: 1
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 亞歷山大三世
+    kid: 馬其頓國王腓力二世在婚宴期間遇刺。他的兒子亞歷山大繼承王位，開始爭取軍隊和希臘盟友的支持。
+    detail: 遇刺地在埃蓋劇場。刺客保薩尼亞斯的個人動機見狄奧多羅斯；幕後主使無法證實。十月依任務的起點定位，未有可一致換算的日。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》16.91–94、17.1–2
+      - 阿里安《亞歷山大遠征記》1.1
+    status: draft
+  - id: eu.bc335-thebes-destroyed
+    type: siege
+    title: 底比斯被毀
+    start: ~-334-09
+    place: eu.thebes-cadmea
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 亞歷山大三世
+      - name: 底比斯守軍
+    kid: 底比斯人想擺脫馬其頓控制。亞歷山大攻入城後，城大多被拆毀，許多居民被殺或被賣為奴。
+    detail: 攻城後的處置是亞歷山大允許盟邦代表決定。部分鄰邦居民參與攻擊。倖存者有人流亡，後來卡山德准許重建。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.7–9
+      - 狄奧多羅斯《歷史叢書》17.8–14
+    status: draft
+  - id: eu.bc334-cross-hellespont
+    type: migration
+    title: 馬其頓軍渡海到小亞細亞
+    start: ~-333-04
+    end: ~-333-05
+    place: eu.hellespont
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 亞歷山大三世
+          - 安提帕特
+    kid: 亞歷山大讓安提帕特留守馬其頓，帶士兵和船隻渡過海峽，進入波斯控制的小亞細亞。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.11–12
+      - 狄奧多羅斯《歷史叢書》17.17–18
+    status: draft
+    routes:
+      - polity: eu.macedon
+        kind: march
+        path:
+          - eu.pella
+          - eu.amphipolis
+          - - 24.42
+            - 40.84
+          - - 26.25
+            - 40.43
+          - eu.hellespont
+        start: ~-333-04
+        end: ~-333-05
+        label: 向海峽進軍
+      - polity: eu.macedon
+        kind: naval
+        path:
+          - - 26.4
+            - 40.2
+          - - 26.42
+            - 40.18
+          - - 26.43
+            - 40.16
+        start: ~-333-05
+        end: ~-333-05
+        label: 渡過海峽
+  - id: eu.bc334-granicus
+    type: battle
+    title: 格拉尼庫斯河戰役
+    start: ~-333-05
+    place: eu.granicus
+    importance: 1
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 斯皮特里達提斯
+          - 阿爾西特斯
+    winner: eu.alexander
+    kid: 波斯的總督們在河邊阻攔馬其頓軍。亞歷山大過河獲勝，打開從海峽進入小亞細亞西部的路。
+    detail: 兩部古史對於渡河時刻及開戰順序有不同敘法。阿里安說被俘的希臘傭兵多遭押往馬其頓。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.13–16
+      - 狄奧多羅斯《歷史叢書》17.19–21
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.hellespont
+          - - 26.43
+            - 40.11
+          - - 27.02
+            - 40.25
+          - eu.granicus
+  - id: eu.bc334-sardis-surrenders
+    type: surrender
+    title: 薩第斯交出要塞
+    start: ~-333-06
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 米特瑞涅斯
+    kid: 薩第斯的守將交出要塞和庫房。亞歷山大任命新總督，也允許當地人恢復沿用自己的法律。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.17
+    status: draft
+  - id: eu.bc334-miletus-siege
+    type: siege
+    title: 米利都被圍
+    start: ~-333-08
+    place: eu.miletus
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 赫革西斯特拉托斯
+    winner: eu.alexander
+    kid: 波斯艦隊想救援米利都，卻沒能停進港口。馬其頓軍攻入城，居民的遭遇因身分和投降情況而異。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.18–20
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.ephesus
+          - - 27.43
+            - 37.71
+          - - 27.34
+            - 37.58
+          - eu.miletus
+  - id: eu.bc334-halicarnassus-siege
+    type: siege
+    title: 哈利卡納蘇斯的城防失守
+    start: ~-333-10
+    place: eu.halicarnassus
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+          - 阿妲
+      - polity: eu.persia
+        leaders:
+          - 門農
+          - 奧龍托巴提斯
+    winner: eu.alexander
+    kid: 波斯守軍撤出城區時放火，部分要塞仍抵抗。亞歷山大讓卡里亞王族的阿妲重新治理這一帶。
+    detail: 阿妲已據阿林達，後接受亞歷山大授予卡里亞全境；格以馬其頓治下的總督政府代表，守軍殘部未另畫。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.20–23、2.5.7
+      - 狄奧多羅斯《歷史叢書》17.23–27
+    status: draft
+  - id: eu.bc334-coastal-march
+    type: politics
+    title: 沿利西亞與潘菲利亞進軍
+    start: ~-333-12
+    end: ~-332-02
+    place: eu.xanthus
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 亞歷山大的部隊沿海前進。有的城市交出城門，有的抵抗，沿途也要等水退去才能通行。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.24–28
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.halicarnassus
+          - eu.kaunos
+          - eu.xanthus
+          - - 30.45
+            - 36.82
+          - eu.side
+        start: ~-333-12
+        end: ~-332-02
+        label: 向東沿海
+  - id: eu.bc333-gordium-arrival
+    type: politics
+    title: 遠征軍在戈爾迪翁會合
+    start: ~-332-04
+    place: eu.gordion
+    importance: 2
+    kid: 分路前進的馬其頓軍在戈爾迪翁會合，補足人馬後再向東南走。
+    detail: 打開戈爾迪翁之結的故事另列為傳說。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》1.29、2.3–4
+    status: draft
+  - id: eu.bc333-cilician-gates
+    type: politics
+    title: 軍隊經山口進入奇里乞亞
+    start: ~-332-08
+    end: ~-332-09
+    place: eu.cilician-gates
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 守軍放棄山口，馬其頓軍進到奇里乞亞平原。亞歷山大在塔爾蘇斯生病，軍隊停了一陣。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》2.4–5
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.gordion
+          - - 33.17
+            - 38.37
+          - - 34.63
+            - 37.96
+          - eu.cilician-gates
+          - eu.tarsus
+        start: ~-332-08
+        end: ~-332-09
+        label: 越過山口
+  - id: eu.bc333-issus
+    type: battle
+    title: 伊蘇斯戰役
+    start: ~-332-11
+    place: eu.issus
+    importance: 1
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 大流士三世
+    winner: eu.alexander
+    kid: 大流士帶軍前來，反而走到亞歷山大身後。兩軍在狹窄海岸交戰，波斯軍敗退，大流士的家人被俘。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》2.6–12
+      - 狄奧多羅斯《歷史叢書》17.32–39
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.tarsus
+          - - 35.27
+            - 36.98
+          - - 35.91
+            - 36.97
+          - eu.issus
+  - id: eu.bc332-tyre-siege
+    type: siege
+    title: 泰爾圍城
+    start: ~-331-01
+    end: ~-331-07
+    place: eu.tyre
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 泰爾守軍
+    kid: 泰爾人想保住自己的海島城。馬其頓軍築堤並用船封港，入城後殺害一些居民，也把許多人賣為奴。
+    detail: 圍城約七個月。古代作者記的死亡與遭販賣人數不同；不據此採精確數字。 塞浦路斯各王國倒向亞歷山大、派船協助包圍，仍由各自國王治理。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》2.15–24
+      - 狄奧多羅斯《歷史叢書》17.40–46
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.sidon
+          - - 35.28
+            - 33.4
+          - eu.tyre
+        start: ~-331-01
+        end: ~-331-02
+        label: 沿海向南
+  - id: eu.bc332-gaza-siege
+    type: siege
+    title: 加薩抵抗南下的馬其頓軍
+    start: ~-331-09
+    end: ~-331-11
+    place: eu.gaza
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 巴提斯
+    kid: 加薩守軍拒絕交城。馬其頓軍圍了兩個月，入城後殺死守軍，並把許多家人賣為奴。
+    detail: 阿里安記守城男人與被販賣的婦孺；庫爾提烏斯另載巴提斯受刑的故事，證據不一。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》2.25–27
+      - 狄奧多羅斯《歷史叢書》17.48
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.tyre
+          - eu.akko
+          - - 34.89
+            - 32.49
+          - eu.joppa
+          - eu.gaza
+        start: ~-331-09
+        end: ~-331-11
+  - id: eu.bc332-egypt-entry
+    type: surrender
+    title: 埃及的波斯總督交出政權
+    start: ~-331-12
+    end: ~-330-01
+    place: eu.memphis
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 馬扎克斯
+    kid: 波斯總督馬扎克斯交出埃及的庫房。亞歷山大到孟菲斯祭祀，也安排官員管理河谷。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.1
+      - 狄奧多羅斯《歷史叢書》17.49
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.gaza
+          - - 34.22
+            - 31.11
+          - - 33.75
+            - 31.1
+          - eu.pelusium
+          - - 31.66
+            - 30.76
+          - eu.memphis
+        start: ~-331-12
+        end: ~-330-01
+  - id: eu.bc331-alexandria-found
+    type: founding
+    title: 亞歷山大建立亞歷山卓
+    start: ~-330-01
+    place: eu.alexandria
+    importance: 1
+    kid: 亞歷山大選在尼羅河口附近建城。這裡靠海又能到河谷，後來成了商船和學者往來的地方。
+    detail: 採阿里安所述，先選址、後到錫瓦。狄奧多羅斯次序相反；農曆建城紀念日難定為同一次工程。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.1–2
+      - 狄奧多羅斯《歷史叢書》17.52
+    status: draft
+  - id: eu.bc331-siwa-visit
+    type: politics
+    title: 亞歷山大拜訪錫瓦神殿
+    start: ~-330-02
+    end: ~-330-03
+    place: eu.siwa
+    importance: 2
+    kid: 亞歷山大沿海再穿過沙漠，到錫瓦綠洲請教神殿祭司。他向隨行者說自己得到想要的答覆。
+    detail: 路上的烏鴉或蛇引路屬不同版本；祭司和國王說了什麼不確定。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.3–4
+      - 普魯塔克《亞歷山大傳》26–27
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.alexandria
+          - eu.paraetonium
+          - - 26.82
+            - 31.05
+          - - 26.01
+            - 29.98
+          - eu.siwa
+        start: ~-330-02
+        end: ~-330-03
+        label: 穿越沙漠
+  - id: eu.bc331-tigris-crossing
+    type: politics
+    title: 遠征軍渡過底格里斯河
+    start: ~-330-09
+    end: ~-330-10
+    place: eu.gaugamela
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 馬其頓軍從地中海岸走進兩河流域。渡過底格里斯河後，他們得知波斯軍在東邊集結。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.7–9
+      - 巴比倫《天文日誌》BM 36761
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - - 37.94
+            - 36.66
+          - - 38.04
+            - 36.84
+          - eu.carrhae
+          - eu.nisibis
+          - - 42.44
+            - 36.93
+          - eu.gaugamela
+        start: ~-330-09
+        end: ~-330-10
+        label: 渡過兩河
+  - id: eu.bc331-gaugamela
+    type: battle
+    title: 高加米拉戰役
+    start: '-330-10-01'
+    place: eu.gaugamela
+    importance: 1
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+          - 帕曼紐
+      - polity: eu.persia
+        leaders:
+          - 大流士三世
+          - 馬扎埃烏斯
+    winner: eu.alexander
+    kid: 大流士在適合騎兵的平地迎戰。亞歷山大帶騎兵突破波斯軍，大流士撤退，兩河流域的重鎮相繼開城。
+    detail: 以巴比倫泥板和九月月食定前331年10月1日（逆推儒略曆）。泥板記波斯軍撤離國王；希臘敘事偏重國王撤退。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 巴比倫《天文日誌》BM 36761
+      - 阿里安《亞歷山大遠征記》3.8–15
+    status: draft
+  - id: eu.bc331-babylon-entry
+    type: surrender
+    title: 巴比倫開城
+    start: ~-330-10-21
+    place: eu.babylon
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 馬扎埃烏斯
+    kid: 巴比倫人迎接亞歷山大入城。原波斯官員馬扎埃烏斯繼續當總督，新的守軍接管軍事據點。
+    detail: 泥板月日有殘缺，常重建約10月21日入城；譯本的日序需區分先使節、後國王入城。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.16.3–5
+      - 巴比倫《天文日誌》BM 36761
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.gaugamela
+          - - 44.3
+            - 36.11
+          - - 44.62
+            - 35.01
+          - - 44.41
+            - 33.32
+          - eu.babylon
+  - id: eu.bc331-susa-treasury
+    type: surrender
+    title: 蘇薩交出王室庫藏
+    start: ~-330-12
+    place: eu.susa
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 亞歷山大走到波斯王室的另一處重鎮蘇薩。當地官員交出城和庫藏，部分原有官員留下辦事。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.16.6–9
+      - 狄奧多羅斯《歷史叢書》17.65–66
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.babylon
+          - - 45.82
+            - 32.29
+          - - 47.16
+            - 32.44
+          - eu.susa
+  - id: eu.bc330-persian-gate
+    type: battle
+    title: 波斯門山口交戰
+    start: ~-329-01
+    place: eu.persian-gate
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 阿里奧巴爾札尼斯
+    winner: eu.alexander
+    kid: 阿里奧巴爾札尼斯用山口擋住遠征軍。亞歷山大派一支隊伍繞過去，突破了通向波斯波利斯的道路。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.17–18
+      - 庫爾提烏斯《亞歷山大史》5.3–4
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.susa
+          - - 49.35
+            - 31.34
+          - - 50.84
+            - 30.62
+          - eu.persian-gate
+  - id: eu.bc330-persepolis-entry
+    type: surrender
+    title: 波斯波利斯落入馬其頓軍手中
+    start: ~-329-01-25
+    place: eu.persepolis
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+    kid: 遠征軍進入波斯波利斯，取走王室財物。波斯居民失去家園，有些人在攻占時被殺或被奴役。
+    detail: 狄奧多羅斯記搶掠與殺戮，確切規模不明；此卡與後來的宮殿大火分開。系統以一月下旬排序，無確日。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.18.10–12
+      - 狄奧多羅斯《歷史叢書》17.69–71
+    status: draft
+  - id: eu.bc330-persepolis-fire
+    type: politics
+    title: 波斯波利斯宮殿焚毀
+    start: ~-329-05
+    place: eu.persepolis
+    importance: 2
+    kid: 佔領波斯波利斯後，馬其頓人燒毀了部分王宮。這是波斯人的重要王室場所，也有許多人在這裡工作。
+    detail: 阿里安把焚毀說成報復；狄奧多羅斯與庫爾提烏斯把它和宴飲相連，泰伊絲帶頭的說法無法獨立證實。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.18.11–12
+      - 狄奧多羅斯《歷史叢書》17.72
+      - 庫爾提烏斯《亞歷山大史》5.7
+    status: draft
+  - id: eu.bc330-ecbatana
+    type: surrender
+    title: 大流士離開埃克巴坦那
+    start: ~-329-05
+    place: eu.ecbatana
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.persia
+        leaders:
+          - 大流士三世
+    kid: 大流士一路向東撤。亞歷山大到米底時，讓一些希臘盟軍返鄉，自己帶人繼續追趕。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.19–20
+    status: draft
+  - id: eu.bc330-persia-falls
+    type: death
+    title: 波斯帝國滅亡
+    start: ~-329-07
+    end: ~-329-08
+    place: eu.thara
+    importance: 1
+    kid: 大流士逃往東方時，被自己一方的貴族殺害。阿契美尼德帝國失去最後一位普遍承認的王，東方仍有人抵抗。
+    detail: 貝蘇斯後來以阿爾塔薛西斯名號稱王。這筆採大流士的死亡作帝國斷點，餘部另著色。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.21–22
+      - 《伊朗百科全書》〈大流士三世〉
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.ecbatana
+          - - 49.7
+            - 35.96
+          - eu.rhagae
+          - - 53.38
+            - 35.58
+          - eu.thara
+        start: ~-329-07
+        end: ~-329-08
+        label: 向東追擊
+  - id: eu.bc330-aria-revolt
+    type: battle
+    title: 阿里亞總督再度抵抗
+    start: ~-329-09
+    place: eu.herat-plain
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 阿里亞軍
+        leaders:
+          - 薩提巴爾札尼斯
+    winner: eu.alexander
+    kid: 薩提巴爾札尼斯先接受亞歷山大的安排，等大軍離開就再起兵。遠征軍折返，他跑去投靠貝蘇斯。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.25.1–8
+    status: draft
+  - id: eu.bc330-arachosia
+    type: politics
+    title: 亞歷山大設阿拉霍西亞總督
+    start: ~-329-12
+    end: ~-328-02
+    place: eu.kandahar
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 遠征軍進到阿拉霍西亞。亞歷山大留下總督與守軍，自己再往北走向興都庫什山。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.28.1–2
+      - 庫爾提烏斯《亞歷山大史》7.3
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.zaranj
+          - - 62.39
+            - 31.54
+          - - 64.28
+            - 31.58
+          - eu.kandahar
+          - eu.kabul-valley
+          - eu.kapisa
+        start: ~-329-12
+        end: ~-328-02
+  - id: eu.bc329-hindu-kush
+    type: politics
+    title: 翻越興都庫什山
+    start: ~-328-04
+    end: ~-328-05
+    place: eu.khawak
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.bessus
+        leaders:
+          - 貝蘇斯
+    kid: 馬其頓軍翻過興都庫什山，進入巴克特里亞。貝蘇斯往阿姆河對岸撤退，把沿途的食物帶走或毀掉。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.28.4–10
+      - 庫爾提烏斯《亞歷山大史》7.3–4
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.kapisa
+          - - 69.51
+            - 35.24
+          - eu.khawak
+          - - 69.03
+            - 35.92
+          - eu.bactria-crossing
+          - eu.bactra
+        start: ~-328-04
+        end: ~-328-05
+        label: 越興都庫什
+  - id: eu.bc329-bessus-captured
+    type: surrender
+    title: 貝蘇斯被交給馬其頓軍
+    start: ~-328-06
+    place: eu.oxus-crossing
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 托勒密
+      - polity: eu.bessus
+        leaders:
+          - 貝蘇斯
+    kid: 馬其頓軍渡過阿姆河。貝蘇斯的支持者把他交出，亞歷山大後來以殺害大流士的罪名處死他。
+    detail: 阿里安保留由托勒密押送、或由斯皮塔米尼斯遣使交付的異說。處死時間另晚於捕獲。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》3.29–30、4.7
+      - 庫爾提烏斯《亞歷山大史》7.5
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.bactra
+          - eu.oxus-crossing
+          - - 67.63
+            - 38.35
+          - eu.maracanda
+  - id: eu.bc329-cyropolis
+    type: siege
+    title: 錫爾河一帶的城鎮抵抗
+    start: ~-328-08
+    place: eu.cyropolis
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 粟特守軍
+    kid: 幾座城不願服從亞歷山大。遠征軍攻入居魯士城，又在附近設城安置駐軍，當地居民承受戰火。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.1–4
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.maracanda
+          - - 68.32
+            - 39.94
+          - eu.cyropolis
+          - eu.eschate
+  - id: eu.bc328-sogdia-campaign
+    type: politics
+    title: 馬其頓軍再次進入粟特河谷
+    start: ~-327-05
+    end: ~-327-10
+    place: eu.maracanda
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 粟特人
+        leaders:
+          - 斯皮塔米尼斯
+    kid: 亞歷山大分兵守城與道路。斯皮塔米尼斯帶著粟特騎兵在河谷打敗一支援軍，抵抗延續到冬天。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.15–17
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.bactra
+          - eu.oxus-crossing
+          - - 67.25
+            - 38.35
+          - eu.nautaca
+          - - 66.62
+            - 39.06
+          - eu.maracanda
+        start: ~-327-05
+        end: ~-327-10
+        label: 重入粟特
+  - id: eu.bc328-spitamenes-dies
+    type: death
+    title: 粟特抵抗領袖斯皮塔米尼斯遇害
+    start: ~-327-12
+    place: eu.bactra
+    importance: 2
+    kid: 斯皮塔米尼斯帶騎兵和亞歷山大對抗。盟友後來擔心遭到追擊，殺了他，粟特的戰事仍未全停。
+    detail: 阿里安稱馬薩革泰人殺他；庫爾提烏斯說是他的妻子，細節無從判定。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.16–17
+      - 庫爾提烏斯《亞歷山大史》8.3
+    status: draft
+  - id: eu.bc327-roxana
+    type: alliance
+    title: 亞歷山大和羅克珊娜成婚
+    start: ~-326-05
+    place: eu.bactra
+    importance: 2
+    kid: 亞歷山大與當地貴族的女兒羅克珊娜成婚。這段婚姻也把兩邊的統治家族連在一起。
+    detail: 阿里安把會面置於山寨投降之後；庫爾提烏斯的敘事地點不同，地圖標巴克特里亞活動區。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.19.5–6
+      - 庫爾提烏斯《亞歷山大史》8.4
+    status: draft
+  - id: eu.bc327-cabul-march
+    type: politics
+    title: 亞歷山大再度越過興都庫什山
+    start: ~-326-07
+    end: ~-326-09
+    place: eu.kapisa
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 亞歷山大由巴克特里亞翻山往印度河走。他分兵沿不同河谷前進，並和塔克西拉王交涉。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.22
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.bactra
+          - eu.bactria-crossing
+          - eu.khawak
+          - - 69.51
+            - 35.24
+          - eu.kapisa
+        start: ~-326-07
+        end: ~-326-09
+        label: 第二次越山
+  - id: eu.bc327-massaga
+    type: siege
+    title: 馬薩加守軍抵抗
+    start: ~-326-11
+    place: eu.massaga
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 馬薩加軍民
+    kid: 山城的守軍和援軍一起抵抗。談判後仍發生交戰，有許多人沒能安全離開。
+    detail: 狄奧多羅斯與阿里安對傭兵處置及先毀約的一方說法不同，傷亡數也不同。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.26–27
+      - 狄奧多羅斯《歷史叢書》17.84
+    status: draft
+  - id: eu.bc326-aornos
+    type: siege
+    title: 阿奧爾諾斯的山上據點陷落
+    start: ~-325-02
+    place: eu.aornos
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 阿奧爾諾斯守軍
+    kid: 附近居民和守軍上山避難。馬其頓軍修路攻上山，部分守軍撤離，居民的去向難以確知。
+    detail: 阿里安記載的山頂位置仍有歧說；現圖選皮爾薩爾附近作山區代表。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》4.28–30
+    status: draft
+  - id: eu.bc326-indus-reached
+    type: politics
+    title: 亞歷山大到達印度河
+    start: ~-325-04
+    end: ~-325-05
+    place: eu.indus-crossing
+    importance: 1
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.taxiles
+        leaders:
+          - 塔克西拉王
+    kid: 遠征軍渡過印度河。塔克西拉王帶來禮物和士兵，希望借馬其頓的力量對付隔河的波羅斯。
+    detail: 橋和渡口的精確位置未定。阿比薩拉曾遣使致意；塔克西拉仍保有自己的統治者。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》5.3、5.7–8
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.pushkalavati
+          - - 72.15
+            - 34.06
+          - eu.indus-crossing
+          - eu.taxila
+        start: ~-325-04
+        end: ~-325-05
+        label: 渡印度河
+  - id: eu.bc326-hydaspes
+    type: battle
+    title: 許達斯佩斯河戰役
+    start: ~-325-05
+    end: ~-325-06
+    place: eu.hydaspes
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - polity: eu.porus
+        leaders:
+          - 波羅斯
+    winner: eu.alexander
+    kid: 波羅斯帶戰象守住河岸。亞歷山大從上游渡河獲勝，後來讓波羅斯繼續當王，並給他更多土地。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》5.9–19
+      - 狄奧多羅斯《歷史叢書》17.87–89
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.taxila
+          - - 73.19
+            - 33.45
+          - - 73.48
+            - 33.07
+          - eu.hydaspes
+        start: ~-325-05
+        end: ~-325-06
+  - id: eu.bc326-hyphasis
+    type: politics
+    title: 士兵在比亞斯河拒絕再前進
+    start: ~-325-08
+    end: ~-325-09
+    place: eu.hyphasis
+    importance: 2
+    kid: 士兵長途作戰又遇到大雨，不肯繼續向東。亞歷山大只好同意折返。
+    detail: 古史保存多篇演說，不能逐字視作當場發言。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》5.25–29
+      - 狄奧多羅斯《歷史叢書》17.93–95
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.hydaspes
+          - - 74.36
+            - 32.34
+          - eu.sangala
+          - - 74.88
+            - 31.96
+          - eu.hyphasis
+        start: ~-325-08
+        end: ~-325-08
+      - polity: eu.alexander
+        kind: retreat
+        path:
+          - eu.hyphasis
+          - - 74.88
+            - 31.96
+          - - 74.36
+            - 32.34
+          - eu.hydaspes
+        start: ~-325-08
+        end: ~-325-09
+        label: 向西折返
+  - id: eu.bc326-mallian
+    type: siege
+    title: 馬利人城寨遭圍攻
+    start: ~-325-11
+    end: ~-324-02
+    place: eu.malli
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+      - name: 馬利人
+    kid: 馬其頓軍攻入馬利人城寨，許多守城的人被殺。亞歷山大先進入城內，也受了重傷。
+    detail: 受傷地通常置於木爾坦周邊；馬利人和奧克西德拉卡人的城寨、戰鬥對象在古代作者筆下有出入。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》6.4–11
+      - 狄奧多羅斯《歷史叢書》17.98–99
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: naval
+        path:
+          - eu.hydaspes
+          - - 73.4
+            - 32.63
+          - - 72.19
+            - 31.24
+          - - 71.76
+            - 30.53
+          - eu.malli
+        start: ~-325-11
+        end: ~-324-02
+        label: 順流向南
+  - id: eu.bc325-lower-indus
+    type: politics
+    title: 沿印度河往下游前進
+    start: ~-324-03
+    end: ~-324-07
+    place: eu.indus-confluence
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 大軍沿河往南。有些地方的統治者交出人質或接受駐軍，有些地方仍和馬其頓軍交戰。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》6.12–16
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: naval
+        path:
+          - eu.malli
+          - - 71.15
+            - 29.68
+          - eu.indus-confluence
+          - - 68.82
+            - 27.7
+          - - 68.14
+            - 26.42
+          - eu.patala
+        start: ~-324-03
+        end: ~-324-07
+        label: 進入信德
+  - id: eu.bc325-patala-arrival
+    type: politics
+    title: 遠征軍抵達印度河三角洲
+    start: ~-324-07
+    place: eu.patala
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 遠征軍到了河水分道的地方。許多居民已離開，亞歷山大派人請他們回來，也整修可停船的據點。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》6.17–21
+    status: draft
+  - id: eu.bc325-gedrosia
+    type: politics
+    title: 軍隊穿過格德羅西亞沙漠
+    start: ~-324-08
+    end: ~-324-11
+    place: eu.pura
+    importance: 2
+    kid: 亞歷山大帶一支軍隊走過炎熱的沙漠。水和食物很難找，不少士兵和隨行者死在路上。
+    detail: 實際路線仍有不同重建。現代地點只用綠洲和沿途谷地示意；亞歷山大取此道的理由未定。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》6.21–25
+      - 普魯塔克《亞歷山大傳》66
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: march
+        path:
+          - eu.patala
+          - - 67.03
+            - 24.91
+          - eu.bela
+          - eu.turbat
+          - - 61.76
+            - 26.22
+          - eu.pura
+        start: ~-324-08
+        end: ~-324-11
+        label: 橫越沙漠
+  - id: eu.bc325-nearchus-voyage
+    type: politics
+    title: 尼阿庫斯帶船隊沿海西航
+    start: ~-324-09
+    end: ~-323-02
+    place: eu.coastal-harmozia
+    importance: 2
+    kid: 遠征軍分成兩路。尼阿庫斯等風勢緩和後帶船離開印度河，沿海找淡水，遇到陸路的亞歷山大後又繼續航行。
+    detail: 《印度志》兼載不同紀年；從印度河出航通常推前325年秋，末段抵蘇薩約在前324年春。
+    evidence:
+      - record
+    sources:
+      - 阿里安《印度志》20–36
+      - 阿里安《亞歷山大遠征記》6.28
+    status: draft
+    routes:
+      - polity: eu.alexander
+        kind: naval
+        path:
+          - eu.patala
+          - - 66.55
+            - 24.79
+          - - 65.37
+            - 25.13
+          - eu.ichthyophagi-coast
+          - - 59.94
+            - 25.24
+          - eu.coastal-harmozia
+        start: ~-324-09
+        end: ~-324-11
+        label: 沿馬克蘭航行
+      - polity: eu.alexander
+        kind: naval
+        path:
+          - eu.coastal-harmozia
+          - - 56.23
+            - 26.65
+          - - 55.35
+            - 26.65
+          - - 52.35
+            - 27.04
+          - - 49.1
+            - 29.54
+          - - 48.65
+            - 30.23
+        start: ~-324-12
+        end: ~-323-02
+        label: 進入波斯灣
+  - id: eu.bc324-hephaestion
+    type: death
+    title: 赫費斯提翁在埃克巴坦那病逝
+    start: ~-323-10
+    place: eu.ecbatana
+    importance: 2
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 赫費斯提翁
+    kid: 亞歷山大很親近的將領赫費斯提翁病逝。他命人在各地致哀，並準備大型的葬禮。
+    evidence:
+      - record
+    sources:
+      - 阿里安《亞歷山大遠征記》7.14
+      - 普魯塔克《亞歷山大傳》72
+    status: draft
+  - id: eu.bc323-alexander-dies
+    type: death
+    title: 亞歷山大病逝
+    start: '-322-06-11'
+    place: eu.babylon
+    importance: 1
+    sides:
+      - polity: eu.alexander
+        leaders:
+          - 亞歷山大三世
+    kid: 亞歷山大在巴比倫病了多天後去世。軍隊沒有公認的成年繼承人，將領和士兵開始商量由誰掌權。
+    detail: 巴比倫泥板記阿亞魯月29日；取常見的逆推儒略曆6月11日（亦見6月10日的重建）。死因未定，毒殺說缺乏可靠證據。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 巴比倫《天文日誌》前323年亞雅魯月（ADART I -322 A）
+      - 阿里安《亞歷山大遠征記》7.24–27
+      - 普魯塔克《亞歷山大傳》75–77
+    status: draft
+  - id: eu.bc323-babylon-settlement
+    type: politics
+    title: 巴比倫會議分派總督
+    start: ~-322-06-21
+    place: eu.babylon
+    importance: 2
+    kid: 士兵和將領接受腓力三世，等候羅克珊娜生下孩子。等孩子出生後，兩位國王由攝政和總督代管。
+    detail: 總督分配是在亞歷山大死後逐步形成；地圖在死後當月起分色，依各方取得統治權代表。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.2–4
+      - 庫爾提烏斯《亞歷山大史》10.6–10
+    status: draft
+  - id: eu.bc323-lamian-war
+    type: siege
+    title: 雅典聯軍包圍拉米亞
+    start: ~-322-10
+    end: ~-321-04
+    place: eu.lamia
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 列奧斯特涅斯
+        team: 1
+      - polity: eu.aetolia
+        team: 1
+      - polity: eu.macedon
+        leaders:
+          - 安提帕特
+    kid: 雅典與埃托利亞等盟友希望趁亞歷山大去世恢復自主。安提帕特退進拉米亞，聯軍圍住了城。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.8–13
+      - 保薩尼亞斯《希臘志》1.25.4–5
+    status: draft

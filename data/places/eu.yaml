@@ -24,13 +24,13 @@ places:
   - {id: eu.cirta, name: 錫爾塔, kind: city, coord: [6.613, 36.368], tier: 2, modern: 阿爾及利亞君士坦丁, conf: high}
   - {id: eu.leptis-magna, name: 大萊普提斯, kind: city, coord: [14.297, 32.636], tier: 2, modern: 利比亞胡姆斯附近, conf: high}
   - {id: eu.cyrene, name: 昔蘭尼, kind: city, coord: [21.857, 32.820], tier: 2, modern: 利比亞沙哈特, conf: high}
-  - {id: eu.alexandria, name: 亞歷山卓, kind: city, coord: [29.910, 31.201], tier: 1, modern: 埃及亞歷山卓, conf: high}
+  - {id: eu.alexandria, name: 亞歷山卓, kind: city, coord: [29.910, 31.201], tier: 1, modern: 埃及亞歷山卓, exists: {from: ~-330-01}, conf: high}
   - {id: eu.memphis, name: 孟菲斯, kind: city, coord: [31.255, 29.849], tier: 3, modern: 埃及開羅南方, conf: high}
   - {id: eu.pelusium, name: 佩魯西翁, kind: city, coord: [32.547, 31.043], tier: 3, modern: 埃及西奈半島西北, conf: high}
   - {id: eu.jerusalem, name: 耶路撒冷, kind: city, coord: [35.235, 31.777], tier: 1, modern: 耶路撒冷, conf: high}
   - {id: eu.caesarea-maritima, name: 凱撒利亞, kind: city, coord: [34.892, 32.502], tier: 3, modern: 以色列西北海岸, conf: high}
   - {id: eu.petra, name: 佩特拉, kind: city, coord: [35.383, 30.345], tier: 2, modern: 約旦佩特拉, conf: high}
-  - {id: eu.antioch, name: 安條克, kind: city, coord: [36.177, 36.216], tier: 1, modern: 土耳其安塔基亞, conf: high}
+  - {id: eu.antioch, name: 安條克, kind: city, coord: [36.177, 36.216], tier: 1, modern: 土耳其安塔基亞, exists: {from: ~-299-07}, conf: high}
   - {id: eu.damascus, name: 大馬士革, kind: city, coord: [36.309, 33.512], tier: 2, modern: 敘利亞大馬士革, conf: high}
   - {id: eu.palmyra, name: 帕米拉, kind: city, coord: [38.265, 34.553], tier: 2, modern: 敘利亞帕米拉遺址, conf: high}
   - {id: eu.tyre, name: 泰爾, kind: city, coord: [35.202, 33.269], tier: 3, modern: 黎巴嫩泰爾, conf: high}
@@ -54,7 +54,7 @@ places:
   - {id: eu.adrianople, name: 阿德里安堡, kind: city, coord: [26.563, 41.676], tier: 2, modern: 土耳其埃迪爾內, conf: high}
   - {id: eu.philippopolis, name: 普羅夫迪夫, kind: city, coord: [24.749, 42.146], tier: 3, modern: 保加利亞普羅夫迪夫, conf: high}
   - {id: eu.nicomedia, name: 尼科米底亞, kind: city, coord: [29.920, 40.765], tier: 2, modern: 土耳其伊茲米特, conf: high}
-  - {id: eu.nicaea, name: 尼西亞, kind: city, coord: [29.715, 40.429], tier: 2, modern: 土耳其伊茲尼克, conf: high}
+  - {id: eu.nicaea, name: 尼西亞, kind: city, coord: [29.715, 40.429], tier: 2, modern: 土耳其伊茲尼克, exists: {from: ~-300-07}, conf: high}
   - {id: eu.ephesus, name: 以弗所, kind: city, coord: [27.342, 37.940], tier: 1, modern: 土耳其塞爾丘克附近, conf: high}
   - {id: eu.pergamon, name: 佩加蒙, kind: city, coord: [27.184, 39.133], tier: 2, modern: 土耳其貝爾加馬, conf: high}
   - {id: eu.sinope, name: 錫諾普, kind: city, coord: [35.143, 42.026], tier: 2, modern: 土耳其錫諾普, conf: high}

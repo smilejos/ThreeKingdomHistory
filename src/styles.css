@@ -46,8 +46,11 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .lbl-emperor { font-size: 11px; font-weight: 900; fill: #F4E9CC; stroke: #4A3410; stroke-width: 3px; text-anchor: middle; letter-spacing: 1px; }
 .lbl-route { font-size: 13px; font-weight: 900; fill: #F4E9CC; stroke: #1C1712; stroke-width: 4px; text-anchor: middle; }
 .token-char { font-size: 13px; font-weight: 900; fill: #FBF3DC; text-anchor: middle; stroke: rgba(0,0,0,.45); stroke-width: 2px; }
+.token-char.two { font-size: 9px; stroke-width: 1.5px; }
 .flag-char { font-size: 17px; font-weight: 900; fill: #FBF3DC; text-anchor: middle; stroke: rgba(0,0,0,.5); stroke-width: 2.5px; }
+.flag-char.two { font-size: 11px; stroke-width: 2px; }
 .flag-char.small { font-size: 11px; stroke-width: 2px; }
+.flag-char.small.two { font-size: 8px; stroke-width: 1.5px; }
 .flag-name { font-size: 12px; font-weight: 700; fill: var(--on-dark); text-anchor: middle; letter-spacing: 1px; }
 .flag { transition: opacity .3s; }
 .flag.guest .flag-name { fill: var(--on-dark-soft); }
@@ -77,6 +80,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .legend li { display: flex; align-items: center; gap: 9px; padding: 3px 6px; border-radius: 2px; font-size: 15px; cursor: default; }
 .legend li:hover, .legend li.on { background: rgba(201,164,92,.16); }
 .lg-flag { width: 24px; height: 24px; flex: none; border-radius: 2px; border: 1.5px solid #0E0B08; box-shadow: 0 0 0 1px rgba(201,164,92,.55); display: grid; place-items: center; color: #FBF3DC; font: 900 13px var(--font-title); text-shadow: 0 1px 1px rgba(0,0,0,.6); }
+.lg-flag.two { font-size: 10px; letter-spacing: -.5px; white-space: nowrap; }
 .lg-flag.plain { background: #DED0AA; }
 .lg-flag.hatch { background: repeating-linear-gradient(35deg, #CDBE97 0 4px, #B5A47B 4px 7px); }
 .lg-name { flex: 1; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
@@ -98,6 +102,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .card-sides { margin: 12px 0 4px; display: flex; flex-direction: column; gap: 7px; }
 .side { position: relative; display: flex; align-items: center; gap: 10px; background: rgba(120,90,50,.1); border: 1px solid rgba(90,65,35,.22); border-radius: 2px; padding: 6px 10px; }
 .side-flag { width: 32px; height: 32px; flex: none; border-radius: 2px; border: 1.5px solid var(--ink); box-shadow: inset 0 0 0 2px rgba(255,240,200,.4); display: grid; place-items: center; color: #FBF3DC; font: 900 17px var(--font-title); text-shadow: 0 1px 2px rgba(0,0,0,.5); }
+.side-flag.two { font-size: 13px; letter-spacing: -.5px; white-space: nowrap; }
 .side-text { display: flex; flex-direction: column; font-size: 15px; }
 .side-text b { font-family: var(--font-title); font-weight: 700; }
 .side-text small { color: var(--ink-soft); font-size: 13px; }

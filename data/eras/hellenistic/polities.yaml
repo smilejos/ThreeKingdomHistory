@@ -1,0 +1,1376 @@
+polities:
+  - id: eu.macedon
+    name: 馬其頓
+    flag: 馬
+    color: '#3F7CC4'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-293-07'
+    capitals:
+      - place: eu.pella
+        from: '-335-10'
+    kid: 亞歷山大出征時，安提帕特留在馬其頓。後來卡山德掌權，他的兒子又為王位相爭。
+    sources:
+      - 狄奧多羅斯《歷史叢書》17.17、18.39、19.11、20.53
+      - 普魯塔克《德米特里傳》36–37
+    status: draft
+    leaders:
+      - name: 亞歷山大三世
+        from: '-335-10'
+        to: '-322-06-11'
+        title: 國王
+      - name: 安提帕特
+        from: '-322-06-11'
+        to: '-318-07'
+        title: 留守與攝政
+      - name: 波利伯孔
+        from: '-318-07'
+        to: '-316-10'
+        title: 攝政
+      - name: 奧林匹亞絲
+        from: '-316-10'
+        to: '-315-05'
+        title: 王室掌權者
+      - name: 卡山德
+        from: '-315-05'
+        to: '-304-07'
+        title: 掌權將領
+      - name: 卡山德
+        from: '-304-07'
+        to: '-296-07'
+        title: 國王
+      - name: 卡山德諸子
+        from: '-296-07'
+        to: '-293-07'
+        title: 王位競逐
+  - id: eu.greek-cities
+    name: 希臘城邦
+    flag: 希
+    color: '#93A34C'
+    kind: local
+    active:
+      from: '-335-10'
+    kid: 希臘世界有許多各自治理的城市。地圖用同一種顏色找出它們，每座城市仍有自己的政府。
+    sources:
+      - 狄奧多羅斯《歷史叢書》16.89、17.3
+      - 波利比烏斯《歷史》2.37
+    status: draft
+    identities:
+      - from: '-335-10'
+        name: 其他希臘城邦
+        flag: 希
+  - id: eu.epirus
+    name: 伊庇魯斯
+    flag: 庇
+    color: '#44B286'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-166-07'
+    capitals:
+      - place: eu.dodona
+        from: '-335-10'
+      - place: eu.ambracia
+        from: '-294-07'
+    kid: 伊庇魯斯位於希臘西北。皮洛士曾出兵義大利，後來當地人改由同盟治理。
+    sources:
+      - 普魯塔克《皮洛士傳》5–6
+      - 李維《羅馬史》45.34
+    status: draft
+    identities:
+      - from: '-231-07'
+        name: 伊庇魯斯同盟
+        flag: 庇
+    leaders:
+      - name: 伊庇魯斯的亞歷山大
+        from: '-335-10'
+        to: '-330-07'
+        title: 國王
+      - name: 皮洛士
+        from: '-296-07'
+        to: '-271-07'
+        title: 國王
+  - id: eu.persia
+    name: 阿契美尼德波斯
+    flag: 波
+    color: '#79552B'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-329-07'
+    capitals:
+      - place: eu.persepolis
+        from: '-335-10'
+        to: '-329-01'
+      - place: eu.ecbatana
+        from: '-329-01'
+        to: '-329-06'
+    kid: 大流士三世的帝國由許多總督管理。幾場大敗後，他失去都城，途中被自己一方的貴族殺害。
+    sources:
+      - 阿里安《亞歷山大遠征記》3.15–22
+    status: draft
+    leaders:
+      - name: 大流士三世
+        from: '-335-10'
+        to: '-329-07'
+        title: 國王
+  - id: eu.odrysian
+    name: 奧德里西亞王國
+    flag: 奧
+    color: '#B55E74'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-277-07'
+    kid: 色雷斯的塞泰斯帶兵和利西馬科斯交戰，後來在內陸建立自己的都城。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.14
+      - 保加利亞考古研究所塞托波利斯遺址
+    status: draft
+  - id: eu.bosporus
+    name: 博斯普魯斯王國
+    flag: 博
+    color: '#6F8FC8'
+    kind: court
+    active:
+      from: '-335-10'
+    capitals:
+      - place: eu.panticapaeum
+        from: '-335-10'
+    kid: 刻赤海峽兩岸的城市由同一王家治理。穀物從這裡搭船運往愛琴海。
+    sources:
+      - 狄奧多羅斯《歷史叢書》16.31、20.22–24
+      - 德摩斯梯尼〈反列普提涅斯〉29–33
+    status: draft
+  - id: eu.rhodes
+    name: 羅德島
+    flag: 德
+    color: '#444F7B'
+    kind: court
+    active:
+      from: '-335-10'
+    capitals:
+      - place: eu.rhodus
+        from: '-335-10'
+    kid: 島上的人靠港口交易，也派船保護航線。羅德島有自己的政府，常和附近諸國合作。
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.81–100
+      - 波利比烏斯《歷史》4.46–52
+    status: draft
+  - id: eu.bithynia
+    name: 比提尼亞
+    flag: 比
+    color: '#447B39'
+    kind: court
+    active:
+      from: '-335-10'
+    capitals:
+      - place: eu.nicaea
+        from: '-286-07'
+      - place: eu.nicomedia
+        from: '-263-07'
+    kid: 比提尼亞的統治者守住小亞細亞西北部，後來建立王國，並興建尼科米底亞。
+    sources:
+      - 梅農《赫拉克利亞史》節本 FGrHist 434 F1，第12、20段
+    status: draft
+  - id: eu.athens
+    name: 雅典
+    flag: 雅
+    color: '#138C83'
+    kind: court
+    active:
+      from: '-335-10'
+    capitals:
+      - place: eu.athens
+        from: '-335-10'
+    kid: 雅典保有公民集會和自己的政治生活，但一度被馬其頓派兵駐守。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.18、20.45–46
+      - 保薩尼亞斯《希臘志》1.29.13
+    status: draft
+  - id: eu.sparta
+    name: 斯巴達
+    flag: 斯
+    color: '#0F3652'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-191-07'
+    capitals:
+      - place: eu.sparta
+        from: '-335-10'
+    kid: 斯巴達沒有加入科林斯同盟。它後來一度擴張，最後被迫加入亞該亞同盟。
+    sources:
+      - 阿里安《亞歷山大遠征記》1.1
+      - 普魯塔克《克里奧梅尼傳》28
+      - 李維《羅馬史》35.35–37
+    status: draft
+  - id: eu.aetolia
+    name: 埃托利亞同盟
+    flag: 埃托
+    color: '#686C9A'
+    kind: local
+    active:
+      from: '-335-10'
+    capitals:
+      - place: eu.thermum
+        from: '-335-10'
+    kid: 希臘西部幾個城鎮組成同盟，曾保護德爾菲，也曾和羅馬、馬其頓合作或交戰。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.8
+      - 波利比烏斯《歷史》4.25、5.6–9
+    status: draft
+  - id: eu.kush
+    name: 庫施王國
+    flag: 庫
+    color: '#975FAD'
+    kind: court
+    active:
+      from: '-335-10'
+    kid: 庫施王國在尼羅河上游。河谷提供耕地，也把居民和貿易商連在一起。
+    sources:
+      - 納斯塔森石碑（柏林埃及博物館 2268）
+      - 斯特拉波《地理志》17.1.54
+    status: draft
+  - id: eu.nanda
+    name: 難陀王朝
+    flag: 難
+    color: '#AA6C91'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-320-07'
+    kid: 難陀王朝的都城在地圖以東。馬其頓士兵聽說那裡有大軍，後來在比亞斯河拒絕繼續向東。
+    sources:
+      - 狄奧多羅斯《歷史叢書》17.93
+      - 普魯塔克《亞歷山大傳》62
+    status: draft
+  - id: eu.taxiles
+    name: 塔克西拉王國
+    flag: 塔
+    color: '#3381C3'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-316-07'
+    capitals:
+      - place: eu.taxila
+        from: '-335-10'
+    kid: 塔克西拉的國王選擇和亞歷山大合作，藉此對付隔河的對手波羅斯。
+    sources:
+      - 阿里安《亞歷山大遠征記》5.3、5.8
+      - 狄奧多羅斯《歷史叢書》19.14
+    status: draft
+  - id: eu.porus
+    name: 波羅斯王國
+    flag: 波羅
+    color: '#8670BD'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-316-07'
+    capitals:
+      - place: eu.hydaspes
+        from: '-325-06'
+    kid: 波羅斯帶戰象迎戰亞歷山大。戰敗後，他和對方談和，繼續治理自己的王國。
+    sources:
+      - 阿里安《亞歷山大遠征記》5.18–21
+      - 狄奧多羅斯《歷史叢書》19.14
+    status: draft
+  - id: eu.abhisara
+    name: 阿比薩拉王國
+    flag: 阿比
+    color: '#B97457'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-316-07'
+    kid: 山區的統治者曾和亞歷山大交涉。阿里安記載國王去世後由兒子繼承。
+    sources:
+      - 阿里安《亞歷山大遠征記》5.20、6.27、6.29
+    status: draft
+  - id: eu.asvaka
+    name: 犍陀羅山地諸城
+    flag: 山城
+    color: '#7063A9'
+    kind: local
+    active:
+      from: '-335-10'
+      to: '-325-04'
+    kid: 山谷裡的城寨各有居民和守軍。亞歷山大進軍時，有些城守了很久。
+    sources:
+      - 阿里安《亞歷山大遠征記》4.23–30
+    status: draft
+  - id: eu.alexander
+    name: 亞歷山大的帝國
+    flag: 亞
+    color: '#B95F2B'
+    kind: court
+    active:
+      from: '-333-05'
+      to: '-322-06-11'
+    capitals:
+      - place: eu.sardis
+        from: '-333-05'
+      - place: eu.memphis
+        from: '-331-12'
+        to: '-330-04'
+      - place: eu.babylon
+        from: '-330-10'
+        to: '-329-01'
+      - place: eu.babylon
+        from: '-322-05'
+    kid: 亞歷山大從馬其頓向東打仗，征服波斯大片土地。馬其頓本土另有留守政府。
+    sources:
+      - 阿里安《亞歷山大遠征記》1.11–16、3.16、7.25–26
+    status: draft
+    leaders:
+      - name: 亞歷山大三世
+        from: '-333-05'
+        to: '-322-06-11'
+        title: 國王
+  - id: eu.bessus
+    name: 貝蘇斯政權
+    flag: 貝
+    color: '#B66A9A'
+    kind: warlord
+    active:
+      from: '-329-07'
+      to: '-328-06'
+    capitals:
+      - place: eu.bactra
+        from: '-329-07'
+    kid: 大流士死後，巴克特里亞總督貝蘇斯自立為王，後來被部下交給亞歷山大。
+    sources:
+      - 阿里安《亞歷山大遠征記》3.25、3.28–30
+    status: draft
+  - id: eu.diadochi-regency
+    name: 馬其頓攝政與總督
+    flag: 攝
+    color: '#698984'
+    kind: local
+    active:
+      from: '-322-06-11'
+      to: '-310-05'
+    capitals:
+      - place: eu.babylon
+        from: '-322-06-11'
+    kid: 軍中擁立兩位國王，攝政與總督替他們管事。各地將領逐漸自己做決定。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.2–3、18.39、19.105
+    status: draft
+    leaders:
+      - name: 佩爾狄卡斯
+        from: '-322-06-11'
+        to: '-319-06'
+        title: 攝政
+      - name: 安提帕特
+        from: '-319-10'
+        to: '-318-07'
+        title: 攝政
+      - name: 波利伯孔與諸總督
+        from: '-318-07'
+        to: '-309-08'
+        title: 各方軍政
+  - id: eu.ptolemy
+    name: 托勒密埃及
+    flag: 埃
+    color: '#3FA55B'
+    kind: court
+    active:
+      from: '-322-06-11'
+    capitals:
+      - place: eu.memphis
+        from: '-322-06-11'
+      - place: eu.alexandria
+        from: '-319-07'
+    kid: 托勒密原是埃及總督，後來稱王。他的家族從亞歷山卓管理尼羅河谷和海上港口。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、20.53
+      - 帕羅斯年表 B23
+    status: draft
+    identities:
+      - from: '-304-07'
+        name: 托勒密王國
+        flag: 埃
+    leaders:
+      - name: 托勒密一世
+        from: '-322-06-11'
+        to: '-281-07'
+        title: 總督、後稱王
+      - name: 托勒密二世
+        from: '-281-07'
+        to: '-245-02'
+        title: 國王
+      - name: 托勒密三世
+        from: '-245-02'
+        to: '-220-07'
+        title: 國王
+      - name: 托勒密四世
+        from: '-220-07'
+        to: '-203-07'
+        title: 國王
+      - name: 托勒密五世
+        from: '-203-07'
+        to: '-179-07'
+        title: 國王
+      - name: 托勒密六世
+        from: '-179-07'
+        to: '-163-07'
+        title: 國王（部分時間共治）
+      - name: 托勒密八世
+        from: '-163-07'
+        to: '-162-07'
+        title: 國王
+      - name: 托勒密六世
+        from: '-162-07'
+        title: 國王
+  - id: eu.antigonids
+    name: 安提柯勢力
+    flag: 柯
+    color: '#B24F4F'
+    kind: court
+    active:
+      from: '-322-06-11'
+      to: '-167-06-22'
+    capitals:
+      - place: eu.celaenae
+        from: '-322-06-11'
+      - place: eu.antigoneia-orontes
+        from: '-305-07'
+        to: '-300-07'
+      - place: eu.corinth
+        from: '-300-07'
+        to: '-293-07'
+      - place: eu.pella
+        from: '-293-07'
+        to: '-287-07'
+      - place: eu.pella
+        from: '-276-10'
+    kid: 安提柯和德米特里曾控制小亞細亞。後代在馬其頓建立王朝，一直統治到彼得那戰役。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、20.53
+      - 普魯塔克《德米特里傳》29、37、44
+      - 李維《羅馬史》44.40–42
+    status: draft
+    identities:
+      - from: '-305-07'
+        name: 安提柯王國
+        flag: 柯
+      - from: '-293-07'
+        name: 安提柯王朝的馬其頓
+        flag: 柯
+      - from: '-287-07'
+        name: 安提柯勢力
+        flag: 柯
+      - from: '-276-10'
+        name: 安提柯王朝的馬其頓
+        flag: 柯
+    leaders:
+      - name: 安提柯一世
+        from: '-322-06-11'
+        to: '-300-06'
+        title: 總督、後稱王
+      - name: 德米特里一世
+        from: '-300-06'
+        to: '-282-07'
+        title: 國王
+      - name: 安提柯二世
+        from: '-282-07'
+        to: '-238-07'
+        title: 國王
+      - name: 德米特里二世
+        from: '-238-07'
+        to: '-228-07'
+        title: 國王
+      - name: 安提柯三世
+        from: '-228-07'
+        to: '-220-07'
+        title: 國王
+      - name: 腓力五世
+        from: '-220-07'
+        to: '-178-07'
+        title: 國王
+      - name: 珀耳修斯
+        from: '-178-07'
+        to: '-167-06-22'
+        title: 國王
+  - id: eu.lysimachus
+    name: 利西馬科斯王國
+    flag: 利
+    color: '#7832A6'
+    kind: court
+    active:
+      from: '-322-06-11'
+      to: '-280-02'
+    capitals:
+      - place: eu.lysimachia
+        from: '-308-07'
+    kid: 利西馬科斯先管理色雷斯，後來得到小亞細亞西部，也曾成為馬其頓國王。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、20.29
+      - 查士丁《〈腓力史〉摘要》17.1–2
+    status: draft
+    leaders:
+      - name: 利西馬科斯
+        from: '-322-06-11'
+        to: '-280-02'
+        title: 總督、後稱王
+  - id: eu.atropatene
+    name: 米底阿特羅帕特尼
+    flag: 米
+    color: '#B24F9C'
+    kind: court
+    active:
+      from: '-322-06-11'
+    capitals:
+      - place: eu.gazaca
+        from: '-322-06-11'
+    kid: 波斯出身的阿特羅帕特斯在米底北部維持統治，後來這一帶沿用他的名字。
+    sources:
+      - 斯特拉波《地理志》11.13.1
+      - 狄奧多羅斯《歷史叢書》18.3
+    status: draft
+  - id: eu.phrygia-hellespont
+    name: 赫勒斯滂弗里吉亞
+    flag: 赫弗
+    color: '#9967AC'
+    kind: warlord
+    active:
+      from: '-322-06-11'
+      to: '-318-07'
+    capitals:
+      - place: eu.daskyleion
+        from: '-322-06-11'
+    kid: 赫勒斯滂附近的總督先是萊昂納托斯，後來換成阿里達約斯。安提柯再把這一帶收入自己的地盤。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、18.39、18.51–52
+    status: draft
+  - id: eu.laomedon
+    name: 拉俄墨冬的敘利亞
+    flag: 拉俄
+    color: '#3C5192'
+    kind: warlord
+    active:
+      from: '-322-06-11'
+      to: '-318-04'
+    kid: 亞歷山大死後，拉俄墨冬管敘利亞。托勒密出兵把他抓住，接管了他的地盤。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、18.43
+    status: draft
+  - id: eu.ariarathes-i
+    name: 阿里阿拉特斯的卡帕多奇亞
+    flag: 阿卡
+    color: '#A57FB8'
+    kind: court
+    active:
+      from: '-329-07'
+      to: '-321-09'
+    kid: 亞歷山大的大軍沒有拿下卡帕多奇亞內陸。阿里阿拉特斯繼續統治，後來敗給攝政的部隊。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.16
+      - 狄奧多羅斯《歷史叢書》31.19
+    status: draft
+  - id: eu.eumenes
+    name: 歐邁尼斯勢力
+    flag: 歐
+    color: '#38AF9E'
+    kind: warlord
+    active:
+      from: '-321-09'
+      to: '-315-03'
+    kid: 歐邁尼斯受命管卡帕多奇亞，後來和安提柯爭奪亞洲。盟軍把他交給了對手。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.16、18.29–30、19.44
+    status: draft
+  - id: eu.seleucid
+    name: 塞琉古
+    flag: 塞
+    color: '#DEC354'
+    kind: court
+    active:
+      from: '-319-10'
+    capitals:
+      - place: eu.babylon
+        from: '-319-10'
+      - place: eu.seleucia-tigris
+        from: '-304-01'
+      - place: eu.antioch
+        from: '-299-07'
+    kid: 塞琉古先任巴比倫總督，曾逃往埃及，又回來收復舊地。他和後代建立了跨越兩河的王國。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.39、19.55、19.90–92
+      - 阿庇安《敘利亞戰爭》55–58
+    status: draft
+    identities:
+      - from: '-304-07'
+        name: 塞琉古王國
+        flag: 塞
+    leaders:
+      - name: 塞琉古一世
+        from: '-319-10'
+        to: '-280-08'
+        title: 總督、後稱王
+      - name: 安條克一世
+        from: '-280-08'
+        to: '-260-07'
+        title: 國王
+      - name: 安條克二世
+        from: '-260-07'
+        to: '-245-07'
+        title: 國王
+      - name: 塞琉古二世
+        from: '-245-07'
+        to: '-224-07'
+        title: 國王
+      - name: 塞琉古三世
+        from: '-224-07'
+        to: '-222-07'
+        title: 國王
+      - name: 安條克三世
+        from: '-222-07'
+        to: '-186-07'
+        title: 國王
+      - name: 塞琉古四世
+        from: '-186-07'
+        to: '-174-07'
+        title: 國王
+      - name: 安條克四世
+        from: '-174-07'
+        to: '-163-07'
+        title: 國王
+      - name: 安條克五世
+        from: '-163-07'
+        to: '-161-07'
+        title: 國王
+      - name: 德米特里一世
+        from: '-161-07'
+        to: '-149-07'
+        title: 國王
+      - name: 亞歷山大・巴拉斯
+        from: '-149-07'
+        title: 國王
+  - id: eu.peithon
+    name: 培松的米底
+    flag: 培
+    color: '#425D98'
+    kind: warlord
+    active:
+      from: '-322-06-11'
+      to: '-315-02'
+    capitals:
+      - place: eu.ecbatana
+        from: '-322-06-11'
+    kid: 培松管米底，也想控制其他總督。安提柯戰勝後召他來，處死了他。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3、19.14、19.46
+    status: draft
+  - id: eu.maurya
+    name: 孔雀王朝
+    flag: 孔
+    color: '#537ED1'
+    kind: court
+    active:
+      from: '-320-07'
+      to: '-179-07'
+    capitals:
+      - place: eu.taxila
+        from: '-316-07'
+    kid: 旃陀羅笈多在印度建立新王朝。它往西擴張，後來和塞琉古談和。
+    sources:
+      - 查士丁《〈腓力史〉摘要》15.4
+      - 斯特拉波《地理志》15.2.9
+      - 阿育王詔令
+    status: draft
+    leaders:
+      - name: 旃陀羅笈多
+        from: '-320-07'
+        to: '-296-07'
+        title: 國王
+      - name: 賓頭娑羅
+        from: '-296-07'
+        to: '-267-07'
+        title: 國王
+      - name: 阿育王
+        from: '-267-07'
+        to: '-231-07'
+        title: 國王
+      - name: 阿育王的後繼者
+        from: '-231-07'
+        to: '-184-07'
+        title: 王室
+  - id: eu.armenia
+    name: 亞美尼亞
+    flag: 亞美
+    color: '#D08A3C'
+    kind: court
+    active:
+      from: '-189-07'
+    capitals:
+      - place: eu.artaxata
+        from: '-179-07'
+    kid: 亞美尼亞的本地王族在山地統治。安條克三世戰敗後，阿爾塔克西亞斯建立新的王朝。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3–4
+      - 斯特拉波《地理志》11.14.5、11.14.15
+    status: draft
+    identities:
+      - from: '-189-07'
+        name: 亞美尼亞
+        flag: 亞美
+  - id: eu.nabataea
+    name: 納巴泰
+    flag: 納
+    color: '#8FB83D'
+    kind: court
+    active:
+      from: '-311-07'
+    capitals:
+      - place: eu.petra
+        from: '-311-07'
+    kid: 納巴泰人利用商路和山地守住家園。後來佩特拉成了這個王國的重要據點。
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.94–100
+      - 《馬加比二書》5.8
+    status: draft
+  - id: eu.cappadocia
+    name: 卡帕多奇亞
+    flag: 卡
+    color: '#A57FB8'
+    kind: court
+    active:
+      from: '-300-07'
+    capitals:
+      - place: eu.mazaca
+        from: '-300-07'
+    kid: 卡帕多奇亞王室奪回小亞細亞中部的高原，之後在幾個大國之間維持自己的王國。
+    sources:
+      - 狄奧多羅斯《歷史叢書》31.19
+    status: draft
+  - id: eu.iberia
+    name: 高加索伊比利亞
+    flag: 高伊
+    color: '#6F9F5A'
+    kind: court
+    active:
+      from: '-299-07'
+    capitals:
+      - place: eu.mtskheta
+        from: '-299-07'
+    kid: 這個王國位在高加索南麓。山口和河谷把城鎮連起來，建國時間仍難確定。
+    sources:
+      - 斯特拉波《地理志》11.3
+      - 喬治亞編年史〈卡特利諸王傳〉
+    status: draft
+  - id: eu.pontus
+    name: 本都
+    flag: 本
+    color: '#2E8F8F'
+    kind: court
+    active:
+      from: '-280-07'
+    capitals:
+      - place: eu.amasea
+        from: '-280-07'
+      - place: eu.sinope
+        from: '-182-07'
+    kid: 米特里達梯家族在黑海南岸建立王國，後來攻下港口錫諾普。
+    sources:
+      - 阿庇安《米特里達梯戰爭》9
+      - 波利比烏斯《歷史》23.9
+    status: draft
+  - id: eu.pergamon
+    name: 佩加蒙
+    flag: 佩
+    color: '#C0477F'
+    kind: court
+    active:
+      from: '-280-02'
+    capitals:
+      - place: eu.pergamon
+        from: '-280-02'
+    kid: 佩加蒙從山城和金庫起家。打敗入侵的軍隊後，阿塔羅斯稱王，後代把領土擴到小亞細亞西部。
+    sources:
+      - 斯特拉波《地理志》13.4.1–2
+      - 波利比烏斯《歷史》21.45–46
+    status: draft
+    identities:
+      - from: '-237-07'
+        name: 佩加蒙王國
+        flag: 佩
+    leaders:
+      - name: 菲勒泰羅斯
+        from: '-280-02'
+        to: '-262-07'
+        title: 統治者
+      - name: 歐邁尼斯一世
+        from: '-262-07'
+        to: '-240-07'
+        title: 統治者
+      - name: 阿塔羅斯一世
+        from: '-240-07'
+        to: '-196-07'
+        title: 後稱王
+      - name: 歐邁尼斯二世
+        from: '-196-07'
+        to: '-158-07'
+        title: 國王
+      - name: 阿塔羅斯二世
+        from: '-158-07'
+        title: 國王
+  - id: eu.achaea
+    name: 亞該亞同盟
+    flag: 該
+    color: '#397AC9'
+    kind: local
+    active:
+      from: '-279-07'
+      to: '-145-08'
+    capitals:
+      - place: eu.aigion
+        from: '-279-07'
+    kid: 一些城邦一起開會、選將軍，組成亞該亞同盟。它最後和羅馬開戰，戰敗後被解散。
+    sources:
+      - 波利比烏斯《歷史》2.37–44、38.12–18
+      - 保薩尼亞斯《希臘志》7.16
+    status: draft
+  - id: eu.galatia
+    name: 加拉提亞
+    flag: 加
+    color: '#7FA04A'
+    kind: court
+    active:
+      from: '-277-08'
+    capitals:
+      - place: eu.ancyra
+        from: '-277-08'
+    kid: 渡海來到小亞細亞的高盧人逐漸定居在高原。羅馬人把這個地區稱為加拉提亞。
+    sources:
+      - 李維《羅馬史》38.16
+      - 斯特拉波《地理志》12.5.1
+    status: draft
+  - id: eu.tylis
+    name: 提利斯王國
+    flag: 提
+    color: '#8360A7'
+    kind: court
+    active:
+      from: '-277-07'
+      to: '-211-07'
+    kid: 一些高盧人留在色雷斯，建立提利斯王國，也曾向拜占庭收取財物。王城在哪裡還不清楚。
+    sources:
+      - 波利比烏斯《歷史》4.45–46
+    status: draft
+  - id: eu.cyrenaica
+    name: 昔蘭尼加王國
+    flag: 昔
+    color: '#8B5DA8'
+    kind: court
+    active:
+      from: '-275-07'
+      to: '-245-02'
+    capitals:
+      - place: eu.cyrene
+        from: '-275-07'
+    kid: 馬加斯從埃及獨立，在昔蘭尼統治。後來他的女兒與托勒密王室成婚，兩地重新聯合。
+    sources:
+      - 保薩尼亞斯《希臘志》1.7.1–3
+      - 查士丁《〈腓力史〉摘要》26.3
+    status: draft
+  - id: eu.pyrrhus
+    name: 皮洛士的馬其頓領地
+    flag: 皮
+    color: '#54AFC0'
+    kind: warlord
+    active:
+      from: '-287-07'
+      to: '-284-07'
+    capitals:
+      - place: eu.pella
+        from: '-287-07'
+    kid: 皮洛士一度和利西馬科斯分管馬其頓。當利西馬科斯拉走他的士兵，他退回伊庇魯斯。
+    sources:
+      - 普魯塔克《皮洛士傳》11–12
+    status: draft
+  - id: eu.macedon-interregnum
+    name: 馬其頓王位爭奪
+    flag: 馬
+    color: '#3F7CC4'
+    kind: warlord
+    active:
+      from: '-280-02'
+      to: '-276-10'
+    capitals:
+      - place: eu.pella
+        from: '-280-02'
+    kid: 這幾年馬其頓換了好幾位國王。高盧人南下時，國內仍在爭奪王位。
+    sources:
+      - 查士丁《〈腓力史〉摘要》17.2、24.1–5、25.1–2
+    status: draft
+  - id: eu.parthia
+    name: 安息
+    flag: 安
+    color: '#5166A8'
+    kind: court
+    active:
+      from: '-246-07'
+    capitals:
+      - place: eu.nisa
+        from: '-237-07'
+      - place: eu.hecatompylos
+        from: '-216-07'
+    kid: 阿爾薩克起初在裏海東方建立政權。後來安息往西擴張，奪下伊朗高原和巴比倫。
+    sources:
+      - 查士丁《〈腓力史〉摘要》41.4–6
+      - 阿爾薩克紀元及尼薩陶片
+      - 巴比倫天文日誌前141年條
+    status: draft
+    leaders:
+      - name: 阿爾薩克一世
+        from: '-246-07'
+        to: '-216-07'
+        title: 國王
+      - name: 阿爾薩克二世
+        from: '-216-07'
+        to: '-190-07'
+        title: 國王
+      - name: 米特里達梯一世
+        from: '-170-07'
+        title: 國王
+  - id: eu.andragoras
+    name: 安德拉戈拉斯的帕提亞
+    flag: 拉帕
+    color: '#6F8E44'
+    kind: warlord
+    active:
+      from: '-244-07'
+      to: '-237-07'
+    capitals:
+      - place: eu.hecatompylos
+        from: '-244-07'
+    kid: 帕提亞總督安德拉戈拉斯自己鑄錢，脫離塞琉古。後來阿爾薩克奪下他的地盤。
+    sources:
+      - 安德拉戈拉斯金幣（大英博物館 1882,0704.1）
+      - 查士丁《〈腓力史〉摘要》41.4
+    status: draft
+  - id: eu.greco-bactria
+    name: 巴克特里亞王國
+    flag: 夏
+    color: '#558E57'
+    kind: court
+    active:
+      from: '-244-07'
+    capitals:
+      - place: eu.bactra
+        from: '-244-07'
+    kid: 巴克特里亞的總督有了自己的王國。古錢幣留著國王的肖像，也讓人知道誰曾在這裡掌權。
+    sources:
+      - 查士丁《〈腓力史〉摘要》41.4、41.6
+      - 波利比烏斯《歷史》10.49、11.34
+    status: draft
+    leaders:
+      - name: 狄奧多托斯一世
+        from: '-244-07'
+        to: '-234-07'
+        title: 國王
+      - name: 狄奧多托斯二世
+        from: '-234-07'
+        to: '-224-07'
+        title: 國王
+      - name: 歐緒德摩斯一世
+        from: '-224-07'
+        to: '-199-07'
+        title: 國王
+      - name: 德米特里一世
+        from: '-199-07'
+        to: '-184-07'
+        title: 國王
+      - name: 歐克拉提德斯一世
+        from: '-170-07'
+        title: 國王
+  - id: eu.sophene
+    name: 索菲尼
+    flag: 索
+    color: '#935936'
+    kind: court
+    active:
+      from: '-239-07'
+    capitals:
+      - place: eu.arsamosata
+        from: '-239-07'
+    kid: 索菲尼位在幼發拉底河上游。當地國王一度向安條克三世低頭，後來又建立獨立王權。
+    sources:
+      - 波利比烏斯《歷史》8.23
+      - 斯特拉波《地理志》11.14.5
+      - 阿爾薩美斯錢幣
+    status: draft
+  - id: eu.ardiaei
+    name: 伊利里亞王國
+    flag: 伊利
+    color: '#486B52'
+    kind: court
+    active:
+      from: '-249-07'
+      to: '-167-05'
+    capitals:
+      - place: eu.scodra
+        from: '-249-07'
+      - place: eu.lissus
+        from: '-228-07'
+    kid: 亞得里亞海東岸的王國掌握一些港口。它與羅馬打了幾次仗，最後失去王室。
+    sources:
+      - 波利比烏斯《歷史》2.2–12
+      - 李維《羅馬史》44.30–32、45.26
+    status: draft
+  - id: eu.rome
+    name: 羅馬
+    flag: 羅
+    color: '#B5483A'
+    kind: court
+    active:
+      from: '-167-05'
+    capitals:
+      - place: eu.rome
+        from: '-167-05'
+    kid: 羅馬從亞得里亞海西面渡海，在希臘和馬其頓結盟或交戰，後來建立馬其頓行省。
+    sources:
+      - 波利比烏斯《歷史》2.11–12、18.44–46
+      - 李維《羅馬史》45.29
+      - 尤特羅庇烏斯《羅馬史摘要》4.13–14
+    status: draft
+    leaders:
+      - name: 執政官與元老院
+        from: '-218-06'
+        title: 共和政府
+  - id: eu.pharos-demetrius
+    name: 法羅斯的德米特里
+    flag: 法
+    color: '#4E8B96'
+    kind: warlord
+    active:
+      from: '-227-04'
+      to: '-218-06'
+    kid: 羅馬擊敗泰烏塔後，把一些地方交給法羅斯的德米特里。兩方很快再度開戰。
+    sources:
+      - 波利比烏斯《歷史》2.11、3.16–19
+      - 阿庇安《伊利里亞戰爭》8
+    status: draft
+  - id: eu.achaeus
+    name: 阿凱奧斯勢力
+    flag: 凱
+    color: '#4984A5'
+    kind: warlord
+    active:
+      from: '-219-07'
+      to: '-212-07'
+    capitals:
+      - place: eu.sardis
+        from: '-219-07'
+    kid: 阿凱奧斯原為塞琉古收復小亞細亞，後來自稱為王，最後被安條克三世抓住。
+    sources:
+      - 波利比烏斯《歷史》4.48、5.57、8.15–21
+    status: draft
+  - id: eu.upper-egypt
+    name: 上埃及起義政權
+    flag: 上埃
+    color: '#BD6593'
+    kind: court
+    active:
+      from: '-204-07'
+      to: '-185-08-27'
+    capitals:
+      - place: eu.thebes-egypt
+        from: '-204-07'
+    kid: 上埃及的起義者擁立本地法老，在底比斯一帶治理多年，最後向托勒密軍投降。
+    sources:
+      - 菲萊二號敕令
+      - 《埃及紙草文書》與底比斯本地王紀年契約
+    status: draft
+    leaders:
+      - name: 霍爾溫涅斐爾
+        from: '-204-07'
+        to: '-198-07'
+        title: 法老
+      - name: 安克溫涅斐爾
+        from: '-198-07'
+        to: '-185-08-27'
+        title: 法老
+  - id: eu.indo-greek
+    name: 印度－希臘王國
+    flag: 印希
+    color: '#9B4FA6'
+    kind: court
+    active:
+      from: '-179-07'
+    capitals:
+      - place: eu.taxila
+        from: '-179-07'
+    kid: 一些希臘語王室在印度西北建立政權，錢幣用不同文字，方便各地人辨認。
+    sources:
+      - 阿波羅多托斯一世雙語銀幣
+      - 斯特拉波《地理志》11.11.1
+      - 《彌蘭王問經》
+    status: draft
+    leaders:
+      - name: 米南德一世
+        from: '-164-07'
+        title: 旁遮普的國王
+  - id: eu.shunga
+    name: 巽伽王朝
+    flag: 巽
+    color: '#B47A4D'
+    kind: court
+    active:
+      from: '-184-07'
+    kid: 孔雀王朝結束後，普沙密多羅在印度北部建立新王朝。西北一些地方已有其他統治者。
+    sources:
+      - 波那《戒日王行傳》6
+      - 阿逾陀達那提婆銘文
+    status: draft
+  - id: eu.lycia
+    name: 利西亞同盟
+    flag: 利
+    color: '#4F8FC8'
+    kind: court
+    active:
+      from: '-166-07'
+    capitals:
+      - place: eu.xanthus
+        from: '-166-07'
+    kid: 利西亞的城市後來以同盟形式共同開會。各城在會議中的票數依規模而不同。
+    sources:
+      - 波利比烏斯《歷史》30.5
+      - 斯特拉波《地理志》14.3.3
+    status: draft
+  - id: eu.macedonian-merides
+    name: 馬其頓四自治區
+    flag: 馬
+    color: '#7086B2'
+    kind: local
+    active:
+      from: '-166-07'
+      to: '-148-07'
+    capitals:
+      - place: eu.amphipolis
+        from: '-166-07'
+    kid: 羅馬打敗馬其頓後，把那裡分成四區，各區自行處理許多地方事務。
+    sources:
+      - 李維《羅馬史》45.29–30
+    status: draft
+  - id: eu.andriscus
+    name: 安德里斯庫斯政權
+    flag: 安德
+    color: '#418BA6'
+    kind: warlord
+    active:
+      from: '-148-07'
+      to: '-147-07'
+    capitals:
+      - place: eu.pella
+        from: '-148-07'
+    kid: 安德里斯庫斯聲稱自己是前王的兒子，在馬其頓短暫奪權，隨後被羅馬軍擊敗。
+    sources:
+      - 狄奧多羅斯《歷史叢書》32.9
+      - 李維《羅馬史》摘要49–50
+    status: draft
+  - id: eu.eastern-satraps
+    name: 東部總督聯軍
+    flag: 東督
+    color: '#AE913D'
+    kind: warlord
+    active:
+      from: '-316-07'
+      to: '-310-05'
+    capitals:
+      - place: eu.susa
+        from: '-316-07'
+    kid: 原先在東部任職的各地總督曾一起對付外來的軍隊。後來有人遭撤換，有人轉向新的王國。
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.14–15、19.46–48、19.90–92
+    status: draft
+  - id: eu.musicanus
+    name: 穆西卡努斯王國
+    flag: 穆
+    color: '#8272AF'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-324-06'
+    kid: 印度河沿岸有自己的統治者。穆西卡努斯曾和亞歷山大談和，之後又起兵抵抗。
+    sources:
+      - 阿里安《亞歷山大遠征記》6.15–17
+    status: draft
+  - id: eu.sambus
+    name: 桑布斯王國
+    flag: 桑布
+    color: '#67994F'
+    kind: court
+    active:
+      from: '-335-10'
+      to: '-324-06'
+    kid: 桑布斯在印度河旁的山地掌權。他起初向亞歷山大投降，後來逃離領地。
+    sources:
+      - 阿里安《亞歷山大遠征記》6.16
+    status: draft
+  - id: eu.mallians
+    name: 馬利人城邦
+    flag: 馬利
+    color: '#8F5086'
+    kind: local
+    active:
+      from: '-335-10'
+      to: '-324-02'
+    kid: 馬利人住在旁遮普南部的城鎮。遠征軍南下時，他們在好幾座城抵抗。
+    sources:
+      - 阿里安《亞歷山大遠征記》6.4–11
+    status: draft
+  - id: eu.commagene
+    name: 科馬基尼
+    flag: 科
+    color: '#4F9F7A'
+    kind: court
+    active:
+      from: '-161-07'
+    capitals:
+      - place: eu.samosata
+        from: '-161-07'
+    kid: 塞琉古內亂時，科馬基尼總督自立，守住幼發拉底河西側的丘陵與城鎮。
+    sources:
+      - 狄奧多羅斯《歷史叢書》31.19a
+    status: draft
+  - id: eu.judaea
+    name: 猶太王國
+    flag: 猶
+    color: '#3F8FC4'
+    kind: court
+    active:
+      from: '-151-10'
+    capitals:
+      - place: eu.jerusalem
+        from: '-151-10'
+    kid: 馬加比家族先領導反抗，後來約拿單在耶路撒冷主事。當時仍有塞琉古駐軍。
+    sources:
+      - 《馬加比一書》10.15–21、11.57–74、13.36–52
+    status: draft
+    leaders:
+      - name: 約拿單
+        from: '-151-10'
+        title: 大祭司
+  - id: eu.local-aria
+    name: 阿里亞總督政權
+    flag: 阿里
+    color: '#447C86'
+    kind: warlord
+    active:
+      from: '-329-07'
+      to: '-329-09'
+    capitals:
+      - place: eu.herat-plain
+        from: '-329-07'
+    kid: 大流士去世後，阿里亞總督原地掌權。他一度向亞歷山大交出政務，後來又起兵。
+    sources:
+      - 阿里安《亞歷山大遠征記》3.25、3.28
+    status: draft
+  - id: eu.heraclea
+    name: 赫拉克利亞城邦
+    flag: 赫
+    color: '#795B9B'
+    kind: local
+    active:
+      from: '-277-08'
+    kid: 黑海南岸的赫拉克利亞仍有自己的政府。城裡的人和比提尼亞、加拉提亞等鄰居談判，也要保護港口。
+    sources:
+      - 梅農《赫拉克利亞史》節本，第17–19段
+    status: draft
+  - id: eu.orontid-armenia
+    name: 奧龍特王朝的亞美尼亞
+    flag: 亞奧
+    color: '#2D8491'
+    kind: court
+    active:
+      from: '-329-07'
+      to: '-189-07'
+    capitals:
+      - place: eu.armavir
+        from: '-329-07'
+    kid: 亞美尼亞的奧龍特家族原先受波斯任用。波斯衰落後，王族繼續管理山地和河谷，後來被別的王家取代。
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.3–4
+      - 斯特拉波《地理志》11.14.5、11.14.15
+    status: draft
+  - id: eu.sinope-city
+    name: 錫諾普城邦
+    flag: 錫
+    color: '#795B9B'
+    kind: local
+    active:
+      from: '-277-08'
+      to: '-182-07'
+    capitals:
+      - place: eu.sinope
+        from: '-277-08'
+    kid: 黑海南岸的錫諾普原先自有政府與貿易船隻。後來本都軍佔領港口，改由本都國王治理。
+    sources:
+      - 波利比烏斯《歷史》4.56、23.9
+      - 斯特拉波《地理志》12.3.11
+    status: draft
+  - id: eu.paphlagonia
+    name: 帕夫拉戈尼亞
+    flag: 帕
+    color: '#5879BE'
+    kind: court
+    active:
+      from: '-178-07'
+    kid: 黑海港口南面有帕夫拉戈尼亞的山谷。當地國王遭本都進攻，後來在和約中取回土地與被帶走的居民。
+    sources:
+      - 波利比烏斯《歷史》25.2
+      - 斯特拉波《地理志》12.3.41
+    status: draft
+  - id: eu.persis-frataraka
+    name: 波西斯地方王朝
+    flag: 波西
+    color: '#B87B58'
+    kind: court
+    active:
+      from: '-169-07'
+    capitals:
+      - place: eu.pasargadae
+        from: '-169-07'
+    kid: 波西斯的統治者在自己的錢幣上保留伊朗傳統圖案，也用當地文字寫出名號。
+    sources:
+      - 法爾斯地區的弗拉塔拉卡錢幣
+      - Josef Wiesehöfer《伊朗百科全書》〈法爾斯前伊斯蘭時期〉
+    status: draft
+  - id: eu.elymais
+    name: 埃利邁斯
+    flag: 邁
+    color: '#57865F'
+    kind: court
+    active:
+      from: '-146-07'
+    capitals:
+      - place: eu.susa
+        from: '-146-07'
+    kid: 塞琉古王室內鬥時，埃利邁斯的地方君主拿下蘇薩，鑄出刻著自己名號的錢幣。
+    sources:
+      - 蘇薩所鑄卡姆納斯基雷斯早期銀幣
+      - Georges Le Rider《希臘化與安息時期的蘇薩》
+    status: draft
+  - id: eu.cypriot-kingdoms
+    name: 塞浦路斯諸王國
+    flag: 浦
+    color: '#E05C3E'
+    kind: local
+    active:
+      from: '-335-10'
+      to: '-310-07'
+    capitals:
+      - place: eu.salamis-cyprus
+        from: '-335-10'
+    kid: 塞浦路斯各城由自己的國王治理。有些王在泰爾圍城時派船給亞歷山大，後來又選擇不同的繼業者合作。
+    sources:
+      - 阿里安《亞歷山大遠征記》2.20–22
+      - 狄奧多羅斯《歷史叢書》19.59、19.79、20.21
+      - 帕羅斯年表 B17
+    status: draft

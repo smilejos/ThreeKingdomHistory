@@ -1,0 +1,98 @@
+# 古地點採既有地理錨點；代表點、年代和信度見 REPORT.md。
+places:
+  - {id: eu.thebes-cadmea, name: 底比斯, kind: city, coord: [23.318, 38.32], tier: 2, modern: 希臘底比斯的卡德墨亞城堡, exists: {to: ~-334-09}, conf: high, status: draft}
+  - {id: eu.granicus, name: 格拉尼庫斯河, kind: battlefield, coord: [27.237, 40.293], tier: 3, modern: 土耳其比加河下游, conf: low, status: draft}
+  - {id: eu.hellespont, name: 赫勒斯滂渡口附近, kind: ford, coord: [26.4, 40.21], tier: 3, modern: 土耳其達達尼爾海峽阿比多斯附近, conf: medium, status: draft}
+  - {id: eu.halicarnassus, name: 哈利卡納蘇斯, kind: city, coord: [27.422, 37.04], tier: 2, modern: 土耳其博德魯姆, conf: high, status: draft}
+  - {id: eu.celaenae, name: 凱萊奈, kind: city, coord: [30.172, 38.07], tier: 3, modern: 土耳其迪納爾, exists: {to: ~-279-07}, conf: medium, status: draft}
+  - {id: eu.cilician-gates, name: 奇里乞亞門, kind: pass, coord: [34.79, 37.33], tier: 3, modern: 土耳其居萊克山口, conf: high, status: draft}
+  - {id: eu.side, name: 西代, kind: city, coord: [31.392, 36.768], tier: 3, modern: 土耳其馬納夫加特附近, conf: high, status: draft}
+  - {id: eu.gaza, name: 加薩, kind: city, coord: [34.452, 31.52], tier: 2, modern: 加薩走廊加薩城, conf: medium, status: draft}
+  - {id: eu.sidon, name: 西頓, kind: city, coord: [35.373, 33.562], tier: 3, modern: 黎巴嫩賽達, conf: high, status: draft}
+  - {id: eu.siwa, name: 錫瓦綠洲, kind: site, coord: [25.544, 29.205], tier: 3, modern: 埃及錫瓦綠洲阿格爾米, conf: high, status: draft}
+  - {id: eu.paraetonium, name: 帕拉埃托尼翁, kind: city, coord: [27.237, 31.35], tier: 3, modern: 埃及馬特魯, conf: medium, status: draft}
+  - {id: eu.susa, name: 蘇薩, kind: city, coord: [48.254, 32.19], tier: 1, modern: 伊朗舒什, conf: high, status: draft}
+  - {id: eu.persepolis, name: 波斯波利斯, kind: site, coord: [52.89, 29.935], tier: 2, modern: 伊朗莫爾瓦達什特東北塔赫特賈姆希德, conf: high, status: draft}
+  - {id: eu.pasargadae, name: 帕薩爾加德, kind: site, coord: [53.174, 30.195], tier: 3, modern: 伊朗法爾斯省帕薩爾加德, conf: high, status: draft}
+  - {id: eu.persian-gate, name: 波斯門附近, kind: pass, coord: [51.62, 30.53], tier: 3, modern: 伊朗亞蘇季附近札格羅斯山谷, conf: low, status: draft}
+  - {id: eu.ecbatana, name: 埃克巴坦那, kind: city, coord: [48.516, 34.806], tier: 2, modern: 伊朗哈馬丹, conf: high, status: draft}
+  - {id: eu.rhagae, name: 拉蓋, kind: city, coord: [51.447, 35.594], tier: 3, modern: 伊朗德黑蘭南方雷伊, conf: high, status: draft}
+  - {id: eu.thara, name: 大流士遇害地附近, kind: site, coord: [54.15, 36.02], tier: 3, modern: 伊朗塞姆南至達姆甘古道, conf: low, status: draft}
+  - {id: eu.hecatompylos, name: 百門城附近, kind: city, coord: [54.038, 35.961], tier: 2, modern: 伊朗塞姆南省沙赫雷庫米斯, conf: low, status: draft}
+  - {id: eu.gorgan, name: 希爾卡尼亞, kind: city, coord: [54.42, 36.813], tier: 3, modern: 伊朗戈爾甘平原, conf: medium, status: draft}
+  - {id: eu.herat-plain, name: 阿里亞河谷, kind: city, coord: [62.189, 34.346], tier: 3, modern: 阿富汗赫拉特一帶, conf: medium, status: draft}
+  - {id: eu.zaranj, name: 德蘭吉亞那, kind: city, coord: [61.636, 30.796], tier: 3, modern: 阿富汗、伊朗交界錫斯坦湖盆, conf: low, status: draft}
+  - {id: eu.kandahar, name: 坎大哈古城, kind: city, coord: [65.659, 31.603], tier: 2, modern: 阿富汗舊坎大哈（沙爾伊庫納）, conf: high, status: draft}
+  - {id: eu.kabul-valley, name: 喀布爾谷地, kind: city, coord: [69.171, 34.521], tier: 3, modern: 阿富汗喀布爾, conf: medium, status: draft}
+  - {id: eu.kapisa, name: 迦畢試平原, kind: city, coord: [69.31, 34.993], tier: 3, modern: 阿富汗巴格拉姆附近, conf: medium, status: draft}
+  - {id: eu.khawak, name: 哈瓦克山口, kind: pass, coord: [69.87, 35.57], tier: 3, modern: 阿富汗潘傑希爾河谷北端, conf: low, status: draft}
+  - {id: eu.bactra, name: 巴克特拉, kind: city, coord: [66.901, 36.768], tier: 2, modern: 阿富汗巴爾赫, conf: high, status: draft}
+  - {id: eu.oxus-crossing, name: 阿姆河渡口附近, kind: ford, coord: [67.192, 37.264], tier: 3, modern: 烏茲別克泰爾梅茲附近, conf: low, status: draft}
+  - {id: eu.maracanda, name: 馬拉坎達, kind: city, coord: [66.947, 39.656], tier: 2, modern: 烏茲別克撒馬爾罕的阿夫拉西阿卜丘, conf: high, status: draft}
+  - {id: eu.cyropolis, name: 居魯士城附近, kind: city, coord: [69.262, 40.135], tier: 3, modern: 塔吉克伊斯塔拉夫尚一帶, conf: low, status: draft}
+  - {id: eu.eschate, name: 錫爾河畔亞歷山大城, kind: city, coord: [69.641, 40.265], tier: 3, modern: 塔吉克苦盞附近, exists: {from: ~-328-08}, conf: medium, status: draft}
+  - {id: eu.nautaca, name: 瑙塔卡附近, kind: city, coord: [65.72, 38.89], tier: 3, modern: 烏茲別克卡什卡達里亞河谷, conf: low, status: draft}
+  - {id: eu.ai-khanoum, name: 艾哈農, kind: site, coord: [69.412, 37.166], tier: 3, modern: 阿富汗阿姆河與科克恰河匯流處, exists: {from: ~-299-07, to: ~-144-07}, conf: high, status: draft}
+  - {id: eu.pushkalavati, name: 布色羯邏伐底, kind: city, coord: [71.617, 34.144], tier: 3, modern: 巴基斯坦查爾薩達巴拉希薩爾, conf: high, status: draft}
+  - {id: eu.aornos, name: 阿奧爾諾斯附近, kind: battlefield, coord: [72.91, 34.63], tier: 3, modern: 巴基斯坦印度河上游皮爾薩爾山一帶, conf: low, status: draft}
+  - {id: eu.indus-crossing, name: 印度河上游渡口, kind: ford, coord: [72.36, 33.77], tier: 3, modern: 巴基斯坦阿托克附近印度河, conf: low, status: draft}
+  - {id: eu.taxila, name: 塔克西拉, kind: city, coord: [72.821, 33.744], tier: 2, modern: 巴基斯坦塔克西拉比爾丘一帶, conf: medium, status: draft}
+  - {id: eu.hydaspes, name: 許達斯佩斯河戰場附近, kind: battlefield, coord: [73.73, 32.94], tier: 3, modern: 巴基斯坦傑赫勒姆河上游河谷, conf: low, status: draft}
+  - {id: eu.hyphasis, name: 比亞斯河折返處附近, kind: site, coord: [75.2, 31.82], tier: 3, modern: 印度旁遮普比亞斯河中游附近, conf: low, status: draft}
+  - {id: eu.malli, name: 馬利人城寨附近, kind: fort, coord: [71.453, 30.202], tier: 3, modern: 巴基斯坦木爾坦一帶, conf: low, status: draft}
+  - {id: eu.indus-confluence, name: 印度河與五河合流處, kind: ford, coord: [70.39, 28.95], tier: 3, modern: 巴基斯坦米坦科特西南, conf: medium, status: draft}
+  - {id: eu.patala, name: 帕塔拉附近, kind: city, coord: [67.92, 24.75], tier: 3, modern: 巴基斯坦信德印度河三角洲上端, conf: low, status: draft}
+  - {id: eu.bela, name: 奧里泰谷地, kind: city, coord: [66.32, 26.23], tier: 3, modern: 巴基斯坦俾路支省貝拉附近, conf: medium, status: draft}
+  - {id: eu.pura, name: 普拉附近, kind: site, coord: [60.69, 27.2], tier: 3, modern: 伊朗伊朗沙赫爾綠洲一帶, conf: low, status: draft}
+  - {id: eu.turbat, name: 凱奇河谷, kind: site, coord: [63.072, 25.992], tier: 3, modern: 巴基斯坦俾路支省圖爾伯德附近, conf: medium, status: draft}
+  - {id: eu.ichthyophagi-coast, name: 馬克蘭沿岸, kind: site, coord: [62.3, 25.16], tier: 3, modern: 巴基斯坦瓜達爾外海附近, conf: medium, status: draft}
+  - {id: eu.coastal-harmozia, name: 卡爾曼尼亞沿海會合區, kind: site, coord: [57.04, 27.13], tier: 3, modern: 伊朗米納卜平原沿海, conf: low, status: draft}
+  - {id: eu.lamia, name: 拉米亞, kind: city, coord: [22.443, 38.903], tier: 3, modern: 希臘拉米亞, conf: high, status: draft}
+  - {id: eu.crannon, name: 克蘭農, kind: battlefield, coord: [22.29, 39.51], tier: 3, modern: 希臘色薩利拉里薩西南, conf: medium, status: draft}
+  - {id: eu.triparadisus, name: 特里帕拉迪索斯附近, kind: site, coord: [36.25, 34.31], tier: 3, modern: 黎巴嫩貝卡谷地北段至敘利亞邊境一帶, conf: low, status: draft}
+  - {id: eu.ambracia, name: 安布拉基亞, kind: city, coord: [20.99, 39.155], tier: 2, modern: 希臘阿爾塔, conf: high, status: draft}
+  - {id: eu.thermum, name: 特爾蒙, kind: site, coord: [21.668, 38.559], tier: 3, modern: 希臘特爾莫附近, conf: high, status: draft}
+  - {id: eu.aigion, name: 埃吉翁, kind: city, coord: [22.082, 38.253], tier: 3, modern: 希臘埃伊奧, conf: high, status: draft}
+  - {id: eu.gabiene, name: 加比埃內附近, kind: battlefield, coord: [51.35, 32.57], tier: 3, modern: 伊朗伊斯法罕西邊高原, conf: low, status: draft}
+  - {id: eu.gazaca, name: 加扎卡附近, kind: city, coord: [46.07, 37.36], tier: 3, modern: 伊朗烏爾米耶湖東南一帶, conf: low, status: draft}
+  - {id: eu.lysimachia, name: 利西馬基亞, kind: city, coord: [26.751, 40.548], tier: 3, modern: 土耳其加里波利半島北端博拉耶爾附近, exists: {from: ~-308-07}, conf: medium, status: draft}
+  - {id: eu.corupedium, name: 庫魯佩迪翁附近, kind: battlefield, coord: [27.75, 38.62], tier: 3, modern: 土耳其薩第斯以西格迪茲河谷一帶, conf: low, status: draft}
+  - {id: eu.antigoneia-orontes, name: 奧龍特斯河畔安提戈尼亞附近, kind: city, coord: [36.32, 36.27], tier: 3, modern: 土耳其阿米克平原南緣，位置未定, exists: {from: ~-305-07, to: ~-299-07}, conf: low, status: draft}
+  - {id: eu.seleucia-pieria, name: 塞琉西亞港, kind: city, coord: [35.929, 36.121], tier: 3, modern: 土耳其切夫利克古港, exists: {from: ~-299-07}, conf: high, status: draft}
+  - {id: eu.mazaca, name: 馬札卡附近, kind: city, coord: [35.474, 38.726], tier: 3, modern: 土耳其開塞利埃爾吉耶斯山麓, conf: medium, status: draft}
+  - {id: eu.arsamosata, name: 阿爾薩莫薩塔附近, kind: city, coord: [38.77, 38.67], tier: 3, modern: 土耳其埃拉澤省帕盧西方, conf: low, status: draft}
+  - {id: eu.armavir, name: 阿爾馬維爾, kind: city, coord: [44.034, 40.082], tier: 3, modern: 亞美尼亞阿爾馬維爾丘, conf: high, status: draft}
+  - {id: eu.nisa, name: 尼薩古城, kind: site, coord: [58.205, 37.959], tier: 3, modern: 土庫曼阿什哈巴德西南尼薩遺址, conf: high, status: draft}
+  - {id: eu.asaak, name: 阿薩克附近, kind: site, coord: [58.48, 37.12], tier: 3, modern: 伊朗庫昌盆地一帶，位置未定, conf: low, status: draft}
+  - {id: eu.thebes-egypt, name: 埃及底比斯, kind: city, coord: [32.632, 25.665], tier: 2, modern: 埃及盧克索, conf: high, status: draft}
+  - {id: eu.edfu, name: 埃德富, kind: site, coord: [32.872, 24.978], tier: 3, modern: 埃及埃德富, conf: high, status: draft}
+  - {id: eu.philae, name: 菲萊, kind: site, coord: [32.88, 24.02], tier: 3, modern: 埃及亞斯文以南，菲萊神廟後遷阿吉勒基亞島, conf: high, status: draft}
+  - {id: eu.demetrias, name: 德米特里亞斯, kind: city, coord: [22.924, 39.343], tier: 2, modern: 希臘沃洛斯南郊戈里察及其西南一帶, exists: {from: ~-293-07}, conf: medium, status: draft}
+  - {id: eu.sellasia, name: 塞拉西亞附近, kind: battlefield, coord: [22.44, 37.2], tier: 3, modern: 希臘斯巴達北側歐伊努斯河谷, conf: medium, status: draft}
+  - {id: eu.raphia, name: 拉菲亞, kind: battlefield, coord: [34.24, 31.3], tier: 3, modern: 加薩走廊和埃及交界拉法一帶, conf: medium, status: draft}
+  - {id: eu.joppa, name: 約帕, kind: city, coord: [34.75, 32.053], tier: 3, modern: 以色列特拉維夫雅法, conf: high, status: draft}
+  - {id: eu.akko, name: 阿卡, kind: city, coord: [35.08, 32.921], tier: 3, modern: 以色列阿卡, conf: high, status: draft}
+  - {id: eu.modiin, name: 摩丁附近, kind: city, coord: [35.01, 31.93], tier: 3, modern: 以色列莫迪因一帶, conf: low, status: draft}
+  - {id: eu.scodra, name: 斯科德拉, kind: city, coord: [19.513, 42.06], tier: 3, modern: 阿爾巴尼亞斯庫台, conf: high, status: draft}
+  - {id: eu.sangala, name: 桑加拉附近, kind: battlefield, coord: [74.15, 31.82], tier: 3, modern: 巴基斯坦旁遮普拉合爾以北，位置有爭議, conf: low, status: draft}
+  - {id: eu.massaga, name: 馬薩加附近, kind: fort, coord: [72.19, 34.67], tier: 3, modern: 巴基斯坦斯瓦特河中游一帶, conf: low, status: draft}
+  - {id: eu.lampsacus, name: 蘭普薩庫斯, kind: city, coord: [26.699, 40.347], tier: 3, modern: 土耳其拉普塞基, conf: high, status: draft}
+  - {id: eu.paphos-new, name: 新帕福斯, kind: city, coord: [32.41, 34.75], tier: 3, modern: 塞浦路斯帕福斯考古公園, exists: {from: ~-299-07}, conf: high, status: draft}
+  - {id: eu.bactria-crossing, name: 巴克特里亞上游, kind: ford, coord: [68.28, 36.73], tier: 3, modern: 阿富汗昆都士以南河谷, conf: medium, status: draft}
+  - {id: eu.mathura, name: 馬圖拉, kind: city, coord: [77.67, 27.5], tier: 3, modern: 印度北方邦馬圖拉, conf: high, status: draft}
+  - {id: eu.kaunos, name: 考諾斯, kind: city, coord: [28.622, 36.825], tier: 3, modern: 土耳其達利安河河口西岸, conf: high, status: draft}
+  - {id: eu.seleucia-zeugma, name: 宙格瑪, kind: city, coord: [37.87, 37.058], tier: 3, modern: 土耳其貝爾克斯附近, exists: {from: ~-299-07}, conf: high, status: draft}
+  - {id: eu.callinicus, name: 卡利尼庫斯戰區附近, kind: battlefield, coord: [22.43, 39.65], tier: 3, modern: 希臘拉里薩平原佩涅奧斯河一帶, conf: low, status: draft}
+  - {id: eu.naval-chios, name: 希俄斯外海, kind: battlefield, coord: [26.26, 38.43], tier: 3, modern: 希臘希俄斯島東北外海, conf: medium, status: draft}
+  - {id: eu.ujjain, name: 烏賈因, kind: city, coord: [75.79, 23.19], tier: 3, modern: 印度中央邦烏賈因, conf: high, status: draft}
+  - {id: eu.thebes-restored, name: 底比斯, kind: city, coord: [23.318, 38.32], tier: 2, modern: 希臘底比斯的卡德墨亞與周邊, exists: {from: ~-315-07}, conf: high, status: draft}
+  - {id: eu.lyceum, name: 呂刻昂學園, kind: site, coord: [23.744, 37.976], tier: 3, modern: 希臘雅典里吉利斯街逍遙學園遺址, conf: high, status: draft}
+  - {id: eu.garden-athens, name: 伊比鳩魯的花園附近, kind: site, coord: [23.708, 37.987], tier: 3, modern: 希臘雅典古城西北往學院的大路沿線, conf: low, status: draft}
+  - {id: eu.stoa-poikile, name: 彩繪柱廊, kind: site, coord: [23.724, 37.977], tier: 3, modern: 希臘雅典古市集北側, conf: medium, status: draft}
+  - {id: eu.tanagra, name: 塔納格拉, kind: city, coord: [23.641, 38.296], tier: 3, modern: 希臘維奧蒂亞格里馬達遺址, conf: high, status: draft}
+  - {id: eu.samothrace, name: 薩莫色雷斯島聖區, kind: site, coord: [25.527, 40.501], tier: 3, modern: 希臘薩莫色雷斯島帕萊奧波利, conf: high, status: draft}
+  - {id: eu.heliopolis-egypt, name: 赫利奧波利斯神廟區, kind: site, coord: [31.307, 30.13], tier: 3, modern: 埃及開羅馬塔里亞一帶, conf: high, status: draft}
+  - {id: eu.hermopolis, name: 赫爾莫波利斯, kind: city, coord: [30.804, 27.781], tier: 3, modern: 埃及艾什穆奈因遺址, conf: high, status: draft}
+  - {id: eu.arsinoe-fayyum, name: 法雍文書的農莊附近, kind: site, coord: [30.901, 29.358], tier: 3, modern: 埃及法雍東境哲拉拉村附近, conf: medium, status: draft}
+  - {id: eu.canopus-egypt, name: 卡諾普斯附近, kind: site, coord: [30.072, 31.307], tier: 3, modern: 埃及阿布基爾灣沿岸, conf: high, status: draft}
+  - {id: eu.perga, name: 佩爾加, kind: city, coord: [30.852, 36.962], tier: 3, modern: 土耳其安塔利亞省阿克蘇北方, conf: high, status: draft}

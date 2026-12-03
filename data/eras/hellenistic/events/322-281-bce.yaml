@@ -1,0 +1,802 @@
+events:
+  - id: eu.bc322-crannon
+    type: battle
+    title: 克蘭農戰役後同盟鬆動
+    start: ~-321-08
+    place: eu.crannon
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 安提帕特
+          - 克拉特魯斯
+      - polity: eu.athens
+        leaders:
+          - 安提菲洛斯
+        team: 1
+      - polity: eu.aetolia
+        team: 1
+    winner: eu.macedon
+    kid: 安提帕特帶軍與雅典聯軍交戰。戰後有些城邦各自談和，聯軍失去一起行動的力量。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.16–17
+      - 保薩尼亞斯《希臘志》1.25.5
+    status: draft
+  - id: eu.bc322-athens-settlement
+    type: politics
+    title: 雅典接受馬其頓駐軍
+    start: ~-321-09
+    place: eu.athens
+    importance: 2
+    kid: 雅典戰敗後，馬其頓士兵守住港口的要塞。能參與政治的雅典人變少，部分居民也離開了家園。
+    detail: 土地著色以雅典城內仍由本地人士處理行政為準；港口加守軍、取消薩摩斯移民據點在補充說明。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.18
+      - 普魯塔克《福基翁傳》27–28
+    status: draft
+  - id: eu.bc322-eumenes-cappadocia
+    type: battle
+    title: 歐邁尼斯取得卡帕多奇亞
+    start: ~-321-09
+    place: eu.mazaca
+    importance: 2
+    sides:
+      - polity: eu.diadochi-regency
+        leaders:
+          - 佩爾狄卡斯
+        team: 1
+      - polity: eu.eumenes
+        leaders:
+          - 歐邁尼斯
+        team: 1
+      - polity: eu.ariarathes-i
+        leaders:
+          - 阿里阿拉特斯一世
+    winner: eu.eumenes
+    kid: 卡帕多奇亞的阿里阿拉特斯想保住王國。佩爾狄卡斯擊敗他，交由歐邁尼斯管理。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.16
+      - 普魯塔克《歐邁尼斯傳》3
+    status: draft
+  - id: eu.bc321-maurya-founded
+    type: founding
+    title: 旃陀羅笈多建立孔雀王朝
+    start: ~-320-07
+    place: eu.mathura
+    importance: 2
+    kid: 旃陀羅笈多打敗難陀王室，建立孔雀王朝。它的都城在恆河的華氏城，比地圖最東端還遠。
+    detail: 地圖以王朝勢力內的馬圖拉作提示；不同重建置於前324至前321年左右。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》15.4
+    status: draft
+  - id: eu.bc320-perdiccas-nile
+    type: battle
+    title: 埃及遠征失敗，攝政遇害
+    start: ~-319-06
+    place: eu.memphis
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+      - polity: eu.diadochi-regency
+        leaders:
+          - 佩爾狄卡斯
+    winner: eu.ptolemy
+    kid: 佩爾狄卡斯出兵討伐托勒密。軍隊渡尼羅河失敗，許多士兵死去，部分將領轉而殺害攝政。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.33–37
+      - 《繼業者編年史》BCHP 3 正面第 I 欄22–25行
+    status: draft
+  - id: eu.bc320-triparadisus
+    type: politics
+    title: 繼業者瓜分帝國
+    start: ~-319-10
+    place: eu.triparadisus
+    importance: 1
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 安提帕特
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古
+    kid: 將領重新分配各地。安提帕特接任攝政，托勒密留在埃及，塞琉古分到巴比倫；兩位國王還在位，將領已有自己的軍隊。
+    detail: 巴比倫編年史支持採前320年秋，較早的編年置前321年。原址約在今日黎巴嫩至敘利亞一帶。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.39
+      - 《繼業者編年史》BCHP 3 正面第 I 欄22–27行
+      - 托馬斯・博耶〈佩爾狄卡斯之死與特里帕拉迪索斯會議的年代〉
+    status: draft
+  - id: eu.bc319-laomedon
+    type: surrender
+    title: 托勒密取得敘利亞沿岸
+    start: ~-318-04
+    place: eu.tyre
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 尼卡諾爾
+      - polity: eu.laomedon
+        leaders:
+          - 拉俄墨冬
+    kid: 托勒密派將軍把拉俄墨冬抓住，接管沿海和內陸多座城市的駐軍。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.43
+    status: draft
+  - id: eu.bc319-orkynia
+    type: battle
+    title: 安提柯擊敗歐邁尼斯
+    start: ~-318-05
+    place: eu.mazaca
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+      - polity: eu.eumenes
+        leaders:
+          - 歐邁尼斯
+    winner: eu.antigonids
+    kid: 安提柯打敗歐邁尼斯。歐邁尼斯退進諾拉要塞，等候新的機會。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.40–41
+      - 普魯塔克《歐邁尼斯傳》9–10
+    status: draft
+  - id: eu.bc319-antigonus-hellespont
+    type: politics
+    title: 安提柯接收海峽南岸的總督區
+    start: ~-318-07
+    place: eu.daskyleion
+    importance: 3
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+      - polity: eu.phrygia-hellespont
+        leaders:
+          - 阿里達約斯
+    kid: 阿里達約斯想擴大自己的地盤，前去圍庫濟庫斯。安提柯趁機把他趕離總督區。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》18.51–52
+    status: draft
+  - id: eu.bc317-eudemus-leaves-india
+    type: politics
+    title: 馬其頓軍隊撤離印度西北
+    start: ~-316-07
+    place: eu.taxila
+    importance: 2
+    kid: 歐德摩斯把戰象和軍隊帶去參加將領的內戰。印度西北的舊安排瓦解，孔雀王朝後來掌控這一帶。
+    detail: 狄奧多羅斯說歐德摩斯殺了波羅斯。塔克西拉末年及旃陀羅笈多接管的次序只能粗估。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.14.8
+      - 查士丁《〈腓力史〉摘要》15.4.12–21
+    status: draft
+  - id: eu.bc316-gabiene
+    type: battle
+    title: 加比埃內戰役
+    start: ~-315-02
+    end: ~-315-03
+    place: eu.gabiene
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+      - polity: eu.eumenes
+        leaders:
+          - 歐邁尼斯
+    winner: eu.antigonids
+    kid: 安提柯奪去對方放行李和家眷的營地。歐邁尼斯的士兵想換回家人，把將領交給安提柯。
+    detail: 古史依整個冬季敘述，亦繫前317年末；此處取前316年冬。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.40–44
+      - 普魯塔克《歐邁尼斯傳》16–19
+    status: draft
+  - id: eu.bc316-peithon-executed
+    type: politics
+    title: 安提柯處死米底總督培松
+    start: ~-315-02
+    place: eu.ecbatana
+    importance: 3
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+      - polity: eu.peithon
+        leaders:
+          - 培松
+    kid: 安提柯相信培松想收攏士兵自立，處死了他，另派人管理米底。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.46
+    status: draft
+  - id: eu.bc316-seleucus-flees
+    type: politics
+    title: 塞琉古離開巴比倫
+    start: ~-315-06
+    place: eu.babylon
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+    kid: 安提柯要求塞琉古交代總督的收支。塞琉古擔心被抓，帶少數人逃往托勒密的埃及。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.55–56
+    status: draft
+  - id: eu.bc316-thebes-rebuilt
+    type: founding
+    title: 底比斯得到重建許可
+    start: ~-315-07
+    place: eu.thebes-restored
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 卡山德
+    kid: 卡山德允許流亡的底比斯人回去重建，其他城邦也送來幫助。居民重新有了家園。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.53–54
+      - 保薩尼亞斯《希臘志》9.7.1–2
+    status: draft
+  - id: eu.bc315-antigonus-tyre
+    type: siege
+    title: 安提柯圍攻托勒密軍駐守的泰爾
+    start: ~-314-08
+    end: ~-313-08
+    place: eu.tyre
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+      - polity: eu.ptolemy
+    winner: eu.antigonids
+    kid: 安提柯包圍泰爾，也在鄰近港口造船。托勒密的部隊久等不到救援，只好交出這座港城。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.58–61
+      - 狄奧多羅斯《歷史叢書》19.86
+    status: draft
+  - id: eu.bc312-gaza-successors
+    type: battle
+    title: 托勒密在加薩擊敗德米特里
+    start: ~-311-09
+    place: eu.gaza
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+        team: 1
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    winner: eu.ptolemy
+    kid: 托勒密和塞琉古向北進軍，在加薩打敗德米特里。塞琉古隨即利用這個機會返回兩河流域。
+    detail: 托勒密短暫回到敘利亞，之後撤軍。未將不到一年的占領替全區換色。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.80–86
+    status: draft
+    routes:
+      - polity: eu.ptolemy
+        kind: march
+        path:
+          - eu.pelusium
+          - - 33.75
+            - 31.1
+          - - 34.22
+            - 31.11
+          - eu.gaza
+  - id: eu.bc312-nabataean-resistance
+    type: battle
+    title: 納巴泰人守住山地商路
+    start: ~-311-11
+    place: eu.petra
+    importance: 2
+    sides:
+      - polity: eu.nabataea
+      - polity: eu.antigonids
+        leaders:
+          - 雅典奈奧斯
+          - 德米特里
+    kid: 安提柯的軍隊突然攻擊納巴泰人的一處山寨。納巴泰人趕回，之後和再來的軍隊談判。
+    detail: 狄奧多羅斯稱目的地為「岩石」；與佩特拉遺址是否完全重合未定。這筆標示納巴泰人具持續自治和防衛能力。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.94–100
+    status: draft
+  - id: eu.bc311-seleucus-babylon
+    type: politics
+    title: 塞琉古回到巴比倫
+    start: ~-310-05
+    place: eu.babylon
+    importance: 2
+    kid: 塞琉古帶少數部隊回巴比倫。不少舊部加入他，他又擊退東方來的軍隊。
+    detail: 塞琉古紀元的馬其頓算法從前312年秋起，巴比倫用翌年春為首年。巴比倫泥板證實前311年五月已承認塞琉古；確切入城日未定。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.90–92
+      - 《繼業者編年史》BCHP 3 背面3–4
+      - 巴比倫泥板 BM 22022
+    status: draft
+    routes:
+      - polity: eu.seleucid
+        kind: march
+        path:
+          - eu.gaza
+          - - 34.99
+            - 33.08
+          - eu.damascus
+          - - 40.98
+            - 35.27
+          - - 43.33
+            - 33.45
+          - eu.babylon
+  - id: eu.bc310-alexander-iv-death
+    type: death
+    title: 亞歷山大四世未能親政
+    start: ~-309-08
+    place: eu.amphipolis
+    importance: 2
+    kid: 卡山德讓人殺害被軟禁的亞歷山大四世和他的母親羅克珊娜。王室的繼承人再也無法接管軍隊。
+    detail: 前311、310、309年皆見於重建；狄奧多羅斯只給議和後的相對次序。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》19.105.2–4
+      - 查士丁《〈腓力史〉摘要》15.2
+    status: draft
+  - id: eu.bc308-ptolemy-greece
+    type: politics
+    title: 托勒密介入希臘南部
+    start: ~-307-06
+    place: eu.corinth
+    importance: 3
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+    kid: 托勒密從海上來到希臘，在科林斯和西庫翁留下駐軍，並試著拉攏附近的城邦。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.37
+    status: draft
+  - id: eu.bc307-demetrius-athens
+    type: politics
+    title: 德米特里移除雅典的駐軍
+    start: ~-306-06
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+      - polity: eu.athens
+    kid: 安提柯的兒子德米特里進入雅典港。卡山德支持的治理者離開，雅典公民重新開會處理政事。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.45–46
+      - 普魯塔克《德米特里傳》8–10
+    status: draft
+  - id: eu.bc306-salamis-cyprus
+    type: battle
+    title: 薩拉米斯海戰
+    start: ~-305-06
+    place: eu.salamis-cyprus
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+          - 墨涅拉俄斯
+    winner: eu.antigonids
+    kid: 德米特里在塞浦路斯外海打敗托勒密的艦隊，島上的守軍投降。安提柯父子隨後使用國王稱號。
+    detail: 此前托勒密約前312至前310年間陸續撤換島上地方王。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.47–53
+      - 普魯塔克《德米特里傳》15–18
+    status: draft
+    routes:
+      - polity: eu.antigonids
+        kind: naval
+        path:
+          - - 34.2
+            - 36.14
+          - - 33.1
+            - 35.57
+          - - 34.11
+            - 35.64
+          - - 34.63
+            - 35.59
+          - - 34.1
+            - 35.2
+          - - 34.02
+            - 35.14
+  - id: eu.bc306-antigonus-king
+    type: succession
+    title: 安提柯與德米特里稱王
+    start: ~-305-07
+    place: eu.antigoneia-orontes
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+          - 德米特里
+    kid: 德米特里打勝海戰後，安提柯父子開始自稱國王。別的將領後來也陸續使用王號。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.53
+      - 普魯塔克《德米特里傳》18
+    status: draft
+  - id: eu.bc305-ptolemy-kingship
+    type: succession
+    title: 托勒密採用國王稱號
+    start: ~-304-07
+    place: eu.alexandria
+    importance: 2
+    kid: 托勒密原先以總督身分治理埃及。現在他也使用王號，延續原來的軍隊和政府。
+    detail: 年表記前305／304年；埃及文書有即位與官方紀年起算的差別。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.53.4
+      - 帕羅斯年表 B23
+    status: draft
+  - id: eu.bc305-maurya-treaty
+    type: alliance
+    title: 塞琉古與孔雀王朝談和
+    start: ~-304-07
+    place: eu.kandahar
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古
+      - polity: eu.maurya
+        leaders:
+          - 旃陀羅笈多
+    kid: 塞琉古與旃陀羅笈多談和。孔雀王朝控制了更多西北地區，塞琉古得到戰象，後來把牠們帶去作戰。
+    detail: 通常繫前305至前303年，轉讓範圍、婚姻條款性質皆有爭議；坎大哈另有阿育王碑證明後來的孔雀統治。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》15.2.9
+      - 阿庇安《敘利亞戰爭》55
+      - 查士丁《〈腓力史〉摘要》15.4
+    status: draft
+  - id: eu.bc305-rhodes-siege
+    type: siege
+    title: 羅德島人守住港口
+    start: ~-304-08
+    end: ~-303-07
+    place: eu.rhodus
+    importance: 2
+    sides:
+      - polity: eu.rhodes
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    winner: eu.rhodes
+    kid: 德米特里帶著大型攻城器械圍攻羅德島。島民靠港口接到補給，雙方最後講和，島上仍由原有政府治理。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.81–88、20.91–100
+      - 普魯塔克《德米特里傳》21–22
+    status: draft
+  - id: eu.bc303-demetrius-takes-corinth
+    type: politics
+    title: 德米特里取得科林斯
+    start: ~-302-07
+    place: eu.corinth
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    kid: 德米特里趕走先前的駐軍，接掌科林斯與附近據點。他希望用這些地方對付卡山德。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》20.102–103
+      - 普魯塔克《德米特里傳》25
+    status: draft
+  - id: eu.bc301-ipsus
+    type: battle
+    title: 伊普蘇斯戰役
+    start: ~-300-06
+    place: eu.ipsus
+    importance: 1
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古
+        team: 1
+      - polity: eu.lysimachus
+        leaders:
+          - 利西馬科斯
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯一世
+          - 德米特里
+    winner: eu.seleucid
+    kid: 塞琉古和利西馬科斯聯軍迎戰安提柯父子。塞琉古的戰象阻住回援的騎兵，安提柯戰死，地盤被瓜分。
+    detail: 戰役正文以普魯塔克為主；狄奧多羅斯連續卷只保存到戰前。托勒密沒有出現在決戰戰場。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《德米特里傳》28–30
+      - 狄奧多羅斯《歷史叢書》20.113–115（戰前）
+    status: draft
+    routes:
+      - polity: eu.lysimachus
+        kind: march
+        path:
+          - eu.lampsacus
+          - eu.granicus
+          - - 29.16
+            - 39.51
+          - - 30.52
+            - 39.8
+          - eu.ipsus
+  - id: eu.bc301-ipsus-settlement
+    type: politics
+    title: 決戰後重新分配亞洲土地
+    start: ~-300-07
+    place: eu.ipsus
+    importance: 2
+    kid: 利西馬科斯取得小亞細亞西部，塞琉古得到敘利亞。托勒密實際占著南面的黎凡特，為後來的爭戰留下問題。
+    detail: 安提柯王室保有若干港口與駐屯地。皮斯提迪亞與弗里吉亞邊界以主要道路核心代表。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《德米特里傳》30–31
+      - 阿庇安《敘利亞戰爭》55
+      - 波利比烏斯《歷史》5.67
+    status: draft
+  - id: eu.bc300-antioch-founded
+    type: founding
+    title: 塞琉古興建安條克
+    start: ~-299-07
+    place: eu.antioch
+    importance: 2
+    kid: 塞琉古在奧龍特斯河邊開闢新城，部分居民從鄰近聚落遷來。這裡後來成了塞琉古王國的重鎮。
+    detail: 傳統以安條克興建年為前300年；祭祀日傳說不能直接作確切日期。
+    evidence:
+      - record
+    sources:
+      - 阿庇安《敘利亞戰爭》57
+      - 斯特拉波《地理志》16.2.4–5
+    status: draft
+  - id: eu.bc295-demetrius-athens-recapture
+    type: siege
+    title: 德米特里再次進入雅典
+    start: ~-294-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+      - polity: eu.athens
+        leaders:
+          - 拉卡瑞斯
+    winner: eu.antigonids
+    kid: 城內一度缺糧，德米特里帶兵接管要塞，並送來糧食。雅典人後來還要再爭取撤走駐軍。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《德米特里傳》33–34
+      - 保薩尼亞斯《希臘志》1.25.7–8
+    status: draft
+  - id: eu.bc294-demetrius-macedon
+    type: succession
+    title: 德米特里掌握馬其頓王位
+    start: ~-293-07
+    place: eu.pella
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    kid: 卡山德死後，他的兒子爭王位。德米特里介入，最後得到馬其頓軍隊承認。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《德米特里傳》36–37
+      - 普魯塔克《皮洛士傳》6–7
+    status: draft
+  - id: eu.bc294-cyprus-recovered
+    type: politics
+    title: 托勒密重新掌握塞浦路斯
+    start: ~-293-09
+    place: eu.salamis-cyprus
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    kid: 德米特里忙於希臘的事時，托勒密收回塞浦路斯。這些港口此後長期向埃及的王室效力。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《德米特里傳》35、38
+    status: draft
+  - id: eu.bc288-pyrrhus-and-lysimachus
+    type: politics
+    title: 皮洛士與利西馬科斯分掌馬其頓
+    start: ~-287-07
+    place: eu.pella
+    importance: 2
+    sides:
+      - polity: eu.pyrrhus
+        leaders:
+          - 皮洛士
+        team: 1
+      - polity: eu.lysimachus
+        leaders:
+          - 利西馬科斯
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 德米特里
+    kid: 兩位君主從東西兩面進入馬其頓。士兵轉去支持皮洛士，德米特里離開本土，兩位勝方國王暫時分治。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《皮洛士傳》11–12
+      - 普魯塔克《德米特里傳》44
+    status: draft
+  - id: eu.bc287-athens-recovers
+    type: politics
+    title: 雅典居民奪回城中的要塞
+    start: ~-286-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 奧林匹奧多羅斯
+    kid: 雅典人趁德米特里遠征，拿回城中的要塞，恢復城內的自治。港口還有一段時間由馬其頓人掌握。
+    evidence:
+      - record
+    sources:
+      - 保薩尼亞斯《希臘志》1.26.1–3
+      - 普魯塔克《德米特里傳》46
+    status: draft
+  - id: eu.bc285-lysimachus-macedon
+    type: politics
+    title: 利西馬科斯收攏馬其頓軍隊
+    start: ~-284-07
+    place: eu.pella
+    importance: 2
+    sides:
+      - polity: eu.lysimachus
+        leaders:
+          - 利西馬科斯
+      - polity: eu.pyrrhus
+        leaders:
+          - 皮洛士
+    kid: 利西馬科斯勸說皮洛士的士兵改投自己。皮洛士回到伊庇魯斯，利西馬科斯控制馬其頓本土。
+    evidence:
+      - record
+    sources:
+      - 普魯塔克《皮洛士傳》12
+    status: draft
+  - id: eu.bc282-philetaerus-break
+    type: politics
+    title: 佩加蒙管理者轉向塞琉古
+    start: ~-281-08
+    place: eu.pergamon
+    importance: 2
+    sides:
+      - polity: eu.pergamon
+        leaders:
+          - 菲勒泰羅斯
+    kid: 管佩加蒙金庫的菲勒泰羅斯不再聽利西馬科斯，改向塞琉古求援，並留下自己的人管理山城。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》13.4.1
+      - 保薩尼亞斯《希臘志》1.10.4
+    status: draft
+  - id: eu.bc281-corupedium
+    type: battle
+    title: 庫魯佩迪翁戰役
+    start: ~-280-02
+    place: eu.corupedium
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古一世
+      - polity: eu.lysimachus
+        leaders:
+          - 利西馬科斯
+    winner: eu.seleucid
+    kid: 塞琉古與利西馬科斯交戰，利西馬科斯戰死。塞琉古接管小亞細亞西部的大部分地盤。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》17.1–2
+      - 保薩尼亞斯《希臘志》1.10.4–5
+      - 巴比倫王表 BM 35603
+    status: draft
+  - id: eu.bc281-seleucus-killed
+    type: death
+    title: 塞琉古渡海後遇刺
+    start: ~-280-08
+    place: eu.lysimachia
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古一世
+      - polity: eu.macedon-interregnum
+        leaders:
+          - 托勒密・克勞諾斯
+    kid: 塞琉古想從小亞細亞去馬其頓。托勒密・克勞諾斯途中殺了他，並去爭取士兵支持自己做王。
+    evidence:
+      - record
+    sources:
+      - 阿庇安《敘利亞戰爭》62–63
+      - 查士丁《〈腓力史〉摘要》17.2
+    status: draft

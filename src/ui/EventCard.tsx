@@ -52,7 +52,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
               <div key={i} className="side">
                 {isFight && i > 0 && (s.team ?? `#${i}`) !== (event.sides[i - 1].team ?? `#${i - 1}`) && <div className="vs">VS</div>}
                 {isFight && i > 0 && s.team !== undefined && s.team === event.sides[i - 1].team && <div className="vs ally">＋</div>}
-                <div className="side-flag" style={{ background: p?.color ?? folkColor(s.name) }}>{identity?.flag ?? s.name?.[0] ?? '　'}</div>
+                <div className={`side-flag ${(identity?.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p?.color ?? folkColor(s.name) }}>{identity?.flag ?? s.name?.[0] ?? '　'}</div>
                 <div className="side-text">
                   <b>{s.name ?? (s.leaders.join('、') || identity?.name)}</b>
                   {s.name && s.leaders.length > 0 && <small>{s.leaders.join('、')}</small>}
