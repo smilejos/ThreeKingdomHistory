@@ -186,6 +186,8 @@ export type WorldData = {
   timelines: Record<string, {
     id: string; name: string; note?: string; start: Year; end?: Year;
     era?: string; from?: number;
+    /** 標示「至今」的時期，地圖資料做到哪一年（含） */
+    until?: number;
     /** 這個時間軸支援的主題（勢力更迭一律支援，省略） */
     topics?: TopicT[];
   }[]>;

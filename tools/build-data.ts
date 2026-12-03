@@ -492,7 +492,9 @@ function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<strin
           if (from < range[0] || from >= range[1]) errors.push(`${where}: from ${p.from} 不在時間軸 ${p.era} 範圍內`);
         }
       } else if (p.from) warns.push(`${where}: 有 from 但沒有 era，from 不會生效`);
-      return { id: p.id, name: p.name, note: p.note, start, end, era: p.era, from, topics: p.era ? eraTopics.get(p.era) : undefined };
+      // 標示「至今」的時期，資料實際做到哪一年（並排年代線用，之後的年份不說是哪個時期）
+      const until = !p.end && p.era && eraRange.has(p.era) ? Math.floor(eraRange.get(p.era)![1] / 12) : undefined;
+      return { id: p.id, name: p.name, note: p.note, start, end, era: p.era, from, until, topics: p.era ? eraTopics.get(p.era) : undefined };
     });
   }
 
