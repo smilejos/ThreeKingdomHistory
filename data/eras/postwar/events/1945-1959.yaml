@@ -1,0 +1,871 @@
+events:
+  - id: eu.1945-tangier-restored
+    type: politics
+    title: 丹吉爾恢復國際管理
+    start: "1945-10-11"
+    place: eu.tangier
+    importance: 2
+    kid: 戰爭結束後，西班牙撤出丹吉爾，這座港城又由多國共同管理。港口的地位要等摩洛哥獨立後才再次改變。
+    status: draft
+    detail: 8 月 31 日達成恢復國際制度的協議，10 月接管地方行政。
+    evidence:
+      - record
+    sources:
+      - 法國外交檔案館《丹吉爾國際區》1945 年巴黎協議及行政恢復 https://archivesdiplomatiques.diplomatie.gov.fr/ark:/14366/tfbnk73xwsj2
+  - id: eu.1945-nuremberg-trials
+    type: politics
+    title: 紐倫堡審判
+    start: "1945-11-20"
+    end: "1946-10-01"
+    place: eu.nuremberg
+    importance: 1
+    kid: 戰後，法官在紐倫堡聽取證人和文件，審理納粹領導人的罪行。審判讓世人看見迫害的規模，也追究下令者的責任。
+    status: draft
+    detail: 這裡指國際軍事法庭的主要被告審判。證據記錄了納粹對猶太人及其他群體的有系統迫害與屠殺。
+    sides:
+      - name: 國際軍事法庭
+      - name: 納粹政權被告
+    evidence:
+      - record
+    sources:
+      - 國際軍事法庭《紐倫堡審判紀錄》第一卷，起訴書及判決 https://avalon.law.yale.edu/subject_menus/imt.asp
+  - id: eu.1945-yugoslav-republic
+    type: founding
+    title: 南斯拉夫改為聯邦共和國
+    start: "1945-11-29"
+    place: eu.belgrade
+    importance: 2
+    kid: 南斯拉夫戰後廢除王室，成立聯邦共和國。六個共和國各有政府，對外仍組成同一個國家。
+    status: draft
+    sides:
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 南斯拉夫制憲議會《關於宣告南斯拉夫聯邦人民共和國的聲明》，1945 年 11 月 29 日
+  - id: eu.1946-bornholm-withdrawal
+    type: politics
+    title: 蘇軍撤離博恩霍爾姆島
+    start: "1946-04-05"
+    place: eu.bornholm
+    importance: 2
+    kid: 德軍投降後，蘇軍曾留在丹麥的博恩霍爾姆島。最後一批蘇軍離開，島上恢復由丹麥全面管理。
+    status: draft
+    sides:
+      - polity: eu.bornholm-ussr
+      - polity: eu.denmark
+    evidence:
+      - record
+    sources:
+      - 博恩霍爾姆博物館《二戰與冷戰》 https://bornholmsmuseum.dk/en/visit/bornholm-museum/permanent-exhibitions/ww-ii-cold-war/
+  - id: eu.1946-syria-evacuation
+    type: politics
+    title: 法軍撤離敘利亞
+    start: "1946-04-17"
+    place: eu.damascus
+    importance: 2
+    kid: 敘利亞戰後已有政府，法國軍隊卻還沒全部離開。最後一批法軍撤出，這一天後來成為敘利亞的紀念日。
+    status: draft
+    sides:
+      - polity: eu.syria
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 美國國務院史家辦公室《敘利亞》外交關係沿革 https://history.state.gov/countries/syria
+  - id: eu.1946-jordan-independence
+    type: founding
+    title: 外約旦獨立
+    start: "1946-05-25"
+    place: eu.amman
+    importance: 2
+    kid: 外約旦原本自己管理內政，但英國仍掌握部分權力。新條約簽訂後，當地議會宣告成立獨立王國。
+    status: draft
+    sides:
+      - polity: eu.jordan
+      - polity: eu.britain
+    evidence:
+      - record
+    sources:
+      - 《英國與外約旦同盟條約》，1946 年 3 月 22 日，第 1 條
+      - 約旦王室《國家歷史》1946 年獨立
+  - id: eu.1946-italian-referendum
+    type: politics
+    title: 義大利人投票選共和國
+    start: "1946-06-02"
+    place: eu.rome
+    importance: 2
+    kid: 義大利人投票決定要不要保留國王。共和派獲勝。這也是義大利婦女第一次參加全國性投票。
+    status: draft
+    detail: 6 月 2 日為公投首日，6 月 18 日正式宣布結果。勢力身份日期照共用表取公投日。
+    sides:
+      - polity: eu.italy
+    evidence:
+      - record
+    sources:
+      - 義大利內政部歷史選舉檔案，1946 年 6 月 2 日制度公投
+  - id: eu.1946-kaliningrad-renamed
+    type: politics
+    title: 柯尼斯堡改名加里寧格勒
+    start: "1946-07-04"
+    place: eu.kaliningrad
+    importance: 3
+    kid: 戰後蘇聯接管東普魯士北部。當地原來的柯尼斯堡改了城名，戰後附近的人口也發生很大的變動。
+    status: draft
+    sides:
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 蘇聯最高蘇維埃主席團《關於將柯尼斯堡改名為加里寧格勒之命令》，1946 年 7 月 4 日
+  - id: eu.1947-paris-peace-treaties
+    type: politics
+    title: 戰後巴黎和約簽署
+    start: "1947-02-10"
+    place: eu.trieste
+    importance: 2
+    kid: 盟國和義大利等國簽下和約。的里雅斯特要另設自由區，伊斯特里亞大部分則由南斯拉夫接收。
+    status: draft
+    detail: 和約於 9 月 15 日生效。地點取受影響的的里雅斯特。
+    sides:
+      - polity: eu.italy
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 《對義大利和約》第 3、11、14、21 條及附件六 https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf
+  - id: eu.1947-dodecanese-handover
+    type: politics
+    title: 羅德島等島交希臘管理
+    start: 1947-03
+    place: eu.rhodes
+    importance: 2
+    kid: 英軍把羅德島等島交給希臘管理。多年由義大利統治、戰後暫由英軍管轄的島嶼，正式改由希臘接管。
+    status: draft
+    detail: 3 月 31 日先行移交行政，9 月和約生效，1948 年 3 月 7 日舉行正式合併紀念典禮。開始日期為 1947-03-31。
+    sides:
+      - polity: eu.dodecanese-bma
+      - polity: eu.greece
+    evidence:
+      - record
+    sources:
+      - 希臘國會基金會《多德卡尼薩島群併入希臘》 https://foundation.parliament.gr/en/node/393
+  - id: eu.1947-marshall-plan
+    type: politics
+    title: 馬歇爾計畫
+    start: "1947-06-05"
+    place: eu.paris
+    importance: 1
+    kid: 歐洲許多工廠和鐵路在戰爭中損壞。美國提議出錢幫忙重建，後來多個西歐國家接受，蘇聯和多個東歐政府沒有參加。
+    status: draft
+    detail: 演說在美國劍橋。地圖標在同年召開歐洲合作會議的巴黎。援助於 1948 年立法後實施。
+    sides:
+      - name: 美國
+      - polity: eu.france
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 喬治・馬歇爾《哈佛大學演說》，1947 年 6 月 5 日 https://www.marshallfoundation.org/the-marshall-plan/speech/
+  - id: eu.1947-trieste-free-territory
+    type: politics
+    title: 的里雅斯特自由區分區管理
+    start: "1947-09-15"
+    place: eu.trieste
+    importance: 2
+    kid: 和約生效後，英美繼續管理的里雅斯特市，南斯拉夫管理自由區南部。普拉則交給南斯拉夫。
+    status: draft
+    detail: 自由區原訂總督始終未就任。A 區的里雅斯特依英美軍政著色，B 區無獨立格，普拉屬和約割讓區。
+    sides:
+      - polity: eu.venezia-giulia-amg
+      - polity: eu.trieste-zone-a
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 《對義大利和約》第 21 條及附件七 https://treaties.un.org/doc/Publication/UNTS/Volume%2049/v49.pdf
+  - id: eu.1947-un-partition-plan
+    type: politics
+    title: 聯合國提出巴勒斯坦分治案
+    start: "1947-11-29"
+    place: eu.jerusalem
+    importance: 2
+    kid: 英國準備結束委任統治。聯合國建議設立猶太國、阿拉伯國，並讓耶路撒冷由國際管理。雙方對方案的看法不同。
+    status: draft
+    detail: 猶太機構接受，阿拉伯高級委員會及阿拉伯國家反對。方案未按所畫疆界實施。
+    sides:
+      - name: 猶太機構
+      - name: 阿拉伯高級委員會
+    evidence:
+      - record
+    sources:
+      - 聯合國大會第 181（II）號決議 https://docs.un.org/A/RES/181(II)
+  - id: eu.1947-saar-protectorate
+    type: founding
+    title: 薩爾設立自治政府
+    start: "1947-12-17"
+    place: eu.saarbrucken
+    importance: 2
+    kid: 薩爾的礦業和法國經濟連在一起。新憲法讓薩爾有自己的地方政府，日後居民再投票決定下一步。
+    status: draft
+    detail: 議會於 11 月 8 日及 12 月 15 日審議通過，12 月 17 日公布並生效。
+    sides:
+      - polity: eu.saar
+      - polity: eu.occ-fr
+    evidence:
+      - record
+    sources:
+      - 《薩爾憲法》第 133 條，聯合國《1947 年人權年鑑》附錄 https://digitallibrary.un.org/record/860913/files/1947-E.pdf#page=291
+      - 1956 年《薩爾問題條約》 https://www.cvce.eu/content/publication/1999/4/15/3c15a97a-af5b-437b-95cc-4c24c5136afd/publishable_de.pdf
+  - id: eu.1947-romania-republic
+    type: politics
+    title: 羅馬尼亞廢除君主制
+    start: "1947-12-30"
+    place: eu.bucharest
+    importance: 2
+    kid: 在共產黨掌權的政府施壓下，米哈伊一世退位。羅馬尼亞從王國改為人民共和國。
+    status: draft
+    sides:
+      - polity: eu.romania
+    evidence:
+      - record
+    sources:
+      - 羅馬尼亞《第 363 號法》1947 年 12 月 30 日，成立羅馬尼亞人民共和國
+  - id: eu.1948-czechoslovak-coup
+    type: politics
+    title: 捷克斯洛伐克共產黨掌權
+    start: "1948-02-25"
+    place: eu.prague
+    importance: 2
+    kid: 幾位部長為了抗議共產黨掌控警察而辭職。總統接受改組內閣，共產黨掌握政府，此後反對派更難參與政治。
+    status: draft
+    sides:
+      - polity: eu.czechoslovakia
+    evidence:
+      - record
+    sources:
+      - 《美國外交文件》1948 年第四卷，捷克斯洛伐克二月危機外交電報
+  - id: eu.1948-israel-declaration
+    type: founding
+    title: 以色列宣布建國
+    start: "1948-05-14"
+    place: eu.tel-aviv
+    importance: 2
+    kid: 英國即將離開時，猶太領袖在特拉維夫宣告成立以色列。巴勒斯坦阿拉伯人和鄰近阿拉伯國家反對，戰事隨即擴大。
+    status: draft
+    detail: 海法在英軍最後撤離前已有猶太部隊控制主要市區。耶路撒冷東城與西城分治，戰時整格難以分界。
+    sides:
+      - polity: eu.israel
+      - name: 巴勒斯坦阿拉伯人
+    evidence:
+      - record
+    sources:
+      - 《以色列獨立宣言》，1948 年 5 月 14 日
+      - 美國國務院史家辦公室《阿以戰爭》 https://history.state.gov/milestones/1945-1952/arab-israeli-war
+  - id: eu.1948-arab-israeli-war
+    type: politics
+    title: 第一次阿拉伯與以色列戰爭擴大
+    start: "1948-05-15"
+    place: eu.jerusalem
+    importance: 2
+    kid: 以色列宣布成立後，鄰近阿拉伯國家出兵。城市被分割，許多巴勒斯坦人逃離或被迫離開家園。
+    status: draft
+    detail: 1947 年分治表決後已爆發地方武裝衝突。耶路撒冷東城和西城的軍政控制不同，聖城地位未獲共同解決。
+    sides:
+      - polity: eu.israel
+        team: 1
+      - polity: eu.jordan
+        team: 2
+      - polity: eu.egypt
+        team: 2
+      - polity: eu.syria
+        team: 2
+    evidence:
+      - record
+    sources:
+      - 聯合國巴勒斯坦調解員《進度報告》A/648 https://docs.un.org/A/648
+  - id: eu.1948-jerusalem-old-city
+    type: surrender
+    title: 耶路撒冷舊城由外約旦軍接管
+    start: "1948-05-28"
+    place: eu.jerusalem
+    importance: 3
+    kid: 耶路撒冷巷戰後，外約旦軍接管舊城。猶太居民被迫離開，城的東西兩側逐漸由不同政府管理。
+    status: draft
+    detail: 以舊城代表此格，西耶路撒冷由以色列控制。
+    sides:
+      - polity: eu.jordan
+      - polity: eu.israel
+    evidence:
+      - record
+    sources:
+      - 聯合國巴勒斯坦調解員《進度報告》A/648 https://docs.un.org/A/648
+      - 《以色列與外約旦總停戰協定》附圖 https://docs.un.org/S/1302/Rev.1
+  - id: eu.1948-berlin-blockade
+    type: politics
+    title: 柏林封鎖
+    start: "1948-06-24"
+    end: "1949-05-12"
+    place: eu.west-berlin
+    importance: 1
+    kid: 蘇聯切斷通往西柏林的公路、鐵路和水路。英美改用飛機運來麵粉、煤和藥，城裡的人因此撐過封鎖。
+    status: draft
+    detail: 幣制改革是直接導火線。5 月 11 日至 12 日夜間解除封鎖，空運仍持續數月以備存糧。
+    sides:
+      - polity: eu.occ-ussr
+        team: 1
+      - polity: eu.occ-uk
+        team: 2
+      - polity: eu.occ-us
+        team: 2
+      - polity: eu.occ-fr
+        team: 2
+    evidence:
+      - record
+    sources:
+      - 美國國務院史家辦公室《柏林空運》 https://history.state.gov/milestones/1945-1952/berlin-airlift
+    routes:
+      - polity: eu.occ-us
+        kind: journey
+        path:
+          - eu.frankfurt
+          - - 10.15
+            - 50.27
+          - - 11.18
+            - 51.01
+          - eu.west-berlin
+        start: "1948-06-26"
+        end: "1949-05-12"
+        label: 空運物資
+  - id: eu.1948-tito-stalin-split
+    type: politics
+    title: 南斯拉夫與蘇聯決裂
+    start: "1948-06-28"
+    place: eu.belgrade
+    importance: 2
+    kid: 狄托不願讓蘇聯替南斯拉夫決定政策。蘇聯主導的組織開除南斯拉夫共產黨，兩國關係變得緊張。
+    status: draft
+    sides:
+      - polity: eu.yugoslavia
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 共產黨與工人黨情報局《關於南斯拉夫共產黨情勢的決議》，1948 年 6 月 28 日
+  - id: eu.1948-nhs
+    type: politics
+    title: 英國國民保健署開始服務
+    start: "1948-07-05"
+    place: eu.manchester
+    importance: 2
+    kid: 戰後英國建立由公共經費支撐的醫療服務。從這天起，多數人看病時不用在診間付錢，收入少的人也比較容易求醫。
+    status: draft
+    detail: 在曼徹斯特近郊特拉福德綜合醫院舉行啟動儀式。
+    sides:
+      - polity: eu.britain
+    evidence:
+      - record
+    sources:
+      - 英國《1946 年國民保健服務法》
+      - 英國國家檔案館《國民保健服務的建立》
+  - id: eu.1949-comecon
+    type: alliance
+    title: 經濟互助委員會成立
+    start: "1949-01-25"
+    place: eu.moscow
+    importance: 2
+    kid: 蘇聯和多個東歐國家成立經濟互助委員會，商量彼此需要的煤、機器和原料，之後逐步分工生產。
+    status: draft
+    detail: 創始國於 1 月開會，25 日公開會議決定。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.poland-modern
+      - polity: eu.czechoslovakia
+      - polity: eu.hungary-modern
+      - polity: eu.romania
+      - polity: eu.bulgaria
+    evidence:
+      - record
+    sources:
+      - 《成立經濟互助委員會會議公報》，1949 年 1 月 25 日，全文刊《真理報》
+  - id: eu.1949-gaza-armistice
+    type: surrender
+    title: 埃及與以色列簽署停戰協定
+    start: "1949-02-24"
+    place: eu.gaza-city
+    importance: 2
+    kid: 埃及和以色列同意停戰。加薩走廊由埃及軍政管理，許多戰時失去家園的人留在這條狹長的土地上。
+    status: draft
+    detail: 停戰線在協定中未被認定為永久國界。1948 年埃及軍已控制加薩。
+    sides:
+      - polity: eu.egypt
+      - polity: eu.israel
+    evidence:
+      - record
+    sources:
+      - 《埃及與以色列總停戰協定》第五、六條，聯合國 S/1264 https://docs.un.org/S/1264
+  - id: eu.1949-jerusalem-armistice
+    type: surrender
+    title: 以色列與外約旦劃出停戰線
+    start: "1949-04-03"
+    place: eu.jerusalem
+    importance: 2
+    kid: 外約旦和以色列簽下停戰協定。耶路撒冷居民從此隔著停戰線生活，舊城由外約旦管理，西城由以色列管理。
+    status: draft
+    detail: 格子以耶路撒冷舊城為代表。西城、斯科普斯山飛地與無人地帶需查附圖。
+    sides:
+      - polity: eu.jordan
+      - polity: eu.israel
+    evidence:
+      - record
+    sources:
+      - 《以色列與外約旦總停戰協定》，聯合國 S/1302/Rev.1 https://docs.un.org/S/1302/Rev.1
+  - id: eu.1949-nato
+    type: alliance
+    title: 北約成立
+    start: "1949-04-04"
+    place: eu.brussels
+    importance: 1
+    kid: 美國、加拿大和多個歐洲國家約定，如果其中一國受到武力攻擊，其他成員會一起提供協助。這成了北約。
+    status: draft
+    detail: 公約在華盛頓簽訂，圖標放在後來設有北約總部的布魯塞爾。
+    sides:
+      - name: 美國
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.belgium
+        team: 1
+    evidence:
+      - record
+    sources:
+      - 《北大西洋公約》第 5 條 https://www.nato.int/cps/en/natohq/official_texts_17120.htm
+  - id: eu.1949-two-germanys
+    type: founding
+    title: 兩個德國成立
+    start: "1949-05-23"
+    end: "1949-10-07"
+    place: eu.bonn
+    importance: 1
+    kid: 西部占區先組成西德，幾個月後蘇聯占區成立東德。兩邊各有政府，柏林仍保有四國分區的特殊地位。
+    status: draft
+    detail: 西德先建立，東德成立的變色另有事件。西占盟國仍保有特定權力，薩爾當時未加入。
+    sides:
+      - polity: eu.germany-west
+      - polity: eu.germany-east
+    evidence:
+      - record
+    sources:
+      - 《德意志聯邦共和國基本法》1949 年 5 月 23 日 https://www.gesetze-im-internet.de/gg/
+      - 《德意志民主共和國憲法》1949 年 10 月 7 日
+  - id: eu.1949-gdr-founded
+    type: founding
+    title: 東德成立
+    start: "1949-10-07"
+    place: eu.east-berlin
+    importance: 2
+    kid: 蘇聯占領區成立德意志民主共和國，簡稱東德。東德政府設在柏林東部，與西柏林的行政分開。
+    status: draft
+    sides:
+      - polity: eu.germany-east
+      - polity: eu.occ-ussr
+    evidence:
+      - record
+    sources:
+      - 《德意志民主共和國憲法》，1949 年 10 月 7 日
+  - id: eu.1951-ecsc
+    type: founding
+    title: 歐洲煤鋼共同體
+    start: "1951-04-18"
+    place: eu.paris
+    importance: 1
+    kid: 法國、西德等六國決定一起管理煤和鋼。原本用來造武器的資源，也可以用來重建鐵路和工廠。
+    status: draft
+    detail: 條約於 1952 年 7 月 23 日生效。六國為法國、西德、義大利、比利時、荷蘭和盧森堡。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.germany-west
+        team: 1
+      - polity: eu.italy
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.belgium
+        team: 1
+      - polity: eu.luxembourg
+        team: 1
+    evidence:
+      - record
+    sources:
+      - 《建立歐洲煤鋼共同體條約》，1951 年 4 月 18 日 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11951K/TXT
+  - id: eu.1951-libya-independence
+    type: founding
+    title: 利比亞獨立
+    start: "1951-12-24"
+    place: eu.tripoli
+    importance: 2
+    kid: 戰後分由英法管理的利比亞各地合成獨立王國。伊德里斯在獨立時成為國王。
+    status: draft
+    detail: 本圖只含北部英軍管理區的代表格，法軍所管費贊不在格網中。
+    sides:
+      - polity: eu.libya
+      - polity: eu.libya-bma
+    evidence:
+      - record
+    sources:
+      - 聯合國大會第 289（IV）號決議 https://docs.un.org/A/RES/289(IV)
+      - 美國國務院史家辦公室《利比亞》 https://history.state.gov/countries/libya
+  - id: eu.1952-egypt-free-officers
+    type: politics
+    title: 埃及自由軍官運動掌權
+    start: "1952-07-23"
+    place: eu.cairo
+    importance: 2
+    kid: 一群軍官接管埃及政府，國王不久退位。他們希望埃及能自己作主，並重新分配大地主的土地。
+    status: draft
+    detail: 共和國於 1953 年 6 月 18 日成立。
+    sides:
+      - polity: eu.egypt
+    evidence:
+      - record
+    sources:
+      - 埃及革命指揮委員會 1952 年 7 月 23 日廣播公報
+      - 《一九五二年第 178 號土地改革法》
+  - id: eu.1953-east-german-uprising
+    type: politics
+    title: 東德民眾抗議
+    start: "1953-06-17"
+    place: eu.east-berlin
+    importance: 1
+    kid: 東柏林工人不滿工作量被提高，走上街頭，其他城市也加入。蘇軍和東德當局鎮壓抗議，有人被殺害或逮捕。
+    status: draft
+    detail: 抗議由工作配額擴大到自由選舉等訴求。
+    sides:
+      - polity: eu.germany-east
+      - polity: eu.ussr
+      - name: 工人與民眾
+    evidence:
+      - record
+    sources:
+      - 德國聯邦檔案館《1953 年 6 月 17 日人民起義》檔案選輯
+  - id: eu.1954-crimea-transfer
+    type: politics
+    title: 蘇聯將克里米亞改由烏克蘭加盟共和國管理
+    start: "1954-02-19"
+    place: eu.simferopol-modern
+    importance: 2
+    kid: 蘇聯把克里米亞的行政管理從俄羅斯加盟共和國交給烏克蘭加盟共和國。當時兩者仍屬同一個國家。
+    status: draft
+    sides:
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 蘇聯最高蘇維埃主席團 1954 年 2 月 19 日《克里米亞州移交令》及 4 月 26 日批准法律
+  - id: eu.1954-trieste-handover
+    type: politics
+    title: 的里雅斯特交義大利管理
+    start: "1954-10-26"
+    place: eu.trieste
+    importance: 2
+    kid: 英美把的里雅斯特市交給義大利管理，南斯拉夫也接手自由區南部的民政。港城的軍管生活就此改變。
+    status: draft
+    detail: 10 月 26 日實地接收。B 區格網沒有獨立代表格，1975 年《奧西莫條約》確定邊界。
+    sides:
+      - polity: eu.trieste-zone-a
+      - polity: eu.italy
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 《倫敦備忘錄》1954 年 10 月 5 日 https://treaties.un.org/doc/Publication/UNTS/Volume%20235/v235.pdf
+  - id: eu.1954-algerian-war
+    type: politics
+    title: 阿爾及利亞獨立戰爭開始
+    start: "1954-11-01"
+    place: eu.algiers
+    importance: 2
+    kid: 要求獨立的阿爾及利亞民族解放陣線發動起事。法國政府派軍維持殖民統治，許多平民在長期戰爭中受害。
+    status: draft
+    sides:
+      - polity: eu.france
+      - name: 民族解放陣線
+    evidence:
+      - record
+    sources:
+      - 阿爾及利亞民族解放陣線《十一月一日宣言》，1954 年 11 月 1 日
+      - 《埃維昂協定》1962 年停火條款
+  - id: eu.1955-warsaw-pact-austria
+    type: alliance
+    title: 華沙公約與奧地利復國
+    start: "1955-05-14"
+    end: "1955-05-15"
+    place: eu.vienna
+    importance: 1
+    kid: 西德加入北約後，蘇聯和多個東歐國家組成華沙公約。隔天，四個占領國同意讓奧地利恢復完整主權。
+    status: draft
+    detail: 華沙公約在華沙簽署。奧地利第二共和在 1945 年已成立，1955 年條約結束占領。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.poland-modern
+      - polity: eu.austria-postwar
+    evidence:
+      - record
+    sources:
+      - 《華沙友好合作互助條約》1955 年 5 月 14 日
+      - 《恢復獨立民主奧地利國家條約》，聯合國條約集第 217 卷 https://treaties.un.org/doc/Publication/UNTS/Volume%20217/v217.pdf
+  - id: eu.1955-austrian-state-treaty
+    type: politics
+    title: 奧地利國家條約生效
+    start: "1955-07-27"
+    place: eu.vienna
+    importance: 2
+    kid: 奧地利恢復完整主權，原由四國分區管理的維也納回到同一套行政。其他占領區的外國軍隊在接下來幾個月離開。
+    status: draft
+    detail: 條約生效後 90 日內撤軍。以維也納生效日、其他格 10 月底撤軍交接分開記。
+    sides:
+      - polity: eu.austria-postwar
+      - polity: eu.vienna-allied
+    evidence:
+      - record
+    sources:
+      - 《恢復獨立民主奧地利國家條約》第 20 條 https://treaties.un.org/doc/Publication/UNTS/Volume%20217/v217.pdf
+  - id: eu.1955-austrian-neutrality
+    type: politics
+    title: 奧地利宣布永久中立
+    start: "1955-10-26"
+    place: eu.vienna
+    importance: 2
+    kid: 奧地利四個占領區完成撤軍交接。國會接著通過法律，承諾不加入軍事同盟，也不設外國軍事基地。
+    status: draft
+    detail: 以共用勢力表 10 月 25 日為其餘占領區最晚退場日期。
+    sides:
+      - polity: eu.austria-postwar
+    evidence:
+      - record
+    sources:
+      - 奧地利《中立聯邦憲法》，1955 年 10 月 26 日，BGBl. Nr. 211/1955
+      - 奧地利國會《國慶與中立》
+  - id: eu.1956-morocco-independence
+    type: politics
+    title: 法國承認摩洛哥獨立
+    start: "1956-03-02"
+    place: eu.rabat
+    importance: 2
+    kid: 摩洛哥和法國達成協議，法國結束保護統治。摩洛哥接回多座主要城市，西班牙管理區和丹吉爾分別再談。
+    status: draft
+    sides:
+      - polity: eu.morocco
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 《法摩共同宣言》，1956 年 3 月 2 日
+      - 美國國務院史家辦公室《摩洛哥》 https://history.state.gov/countries/morocco
+  - id: eu.1956-tunisia-independence
+    type: founding
+    title: 突尼西亞獨立
+    start: "1956-03-20"
+    place: eu.tunis
+    importance: 2
+    kid: 經過長期抗爭和談判，法國承認突尼西亞獨立。當地人開始由自己的政府掌管外交和國防。
+    status: draft
+    sides:
+      - polity: eu.tunisia-modern
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 《法突獨立議定書》，1956 年 3 月 20 日
+      - 美國國務院史家辦公室《突尼西亞》 https://history.state.gov/countries/tunisia
+  - id: eu.1956-poznan-protests
+    type: politics
+    title: 波茲南工人抗議
+    start: "1956-06-28"
+    place: eu.poznan
+    importance: 2
+    kid: 工人要求改善工資和工作條件，走上波茲南街頭。軍隊出動鎮壓，造成多人死亡，抗議也讓更多人要求政治改變。
+    status: draft
+    sides:
+      - polity: eu.poland-modern
+      - name: 波茲南工人
+    evidence:
+      - record
+    sources:
+      - 波蘭國家記憶研究院《波茲南 1956 年六月》檔案選輯
+  - id: eu.1956-suez-nationalized
+    type: politics
+    title: 埃及收回蘇伊士運河公司
+    start: "1956-07-26"
+    place: eu.suez
+    importance: 2
+    kid: 埃及宣布接管經營蘇伊士運河的公司，希望用收入建設國家。英國和法國反對，運河危機因此升高。
+    status: draft
+    sides:
+      - polity: eu.egypt
+      - polity: eu.britain
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 埃及《第 285 號法令》1956 年 7 月 26 日，蘇伊士運河公司國有化
+      - 聯合國安全理事會第 118 號決議 https://docs.un.org/S/RES/118(1956)
+  - id: eu.1956-hungarian-revolution
+    type: politics
+    title: 匈牙利革命
+    start: "1956-10-23"
+    end: "1956-11-11"
+    place: eu.budapest
+    importance: 1
+    kid: 匈牙利學生和工人要求自由與改革，新政府打算退出華沙公約。蘇軍進入布達佩斯鎮壓，許多人逃往國外。
+    status: draft
+    detail: 11 月 4 日蘇軍發動大規模軍事介入。蘇聯任命支持它的新政府。
+    sides:
+      - polity: eu.hungary-modern
+      - polity: eu.ussr
+      - name: 革命參與者
+    evidence:
+      - record
+    sources:
+      - 聯合國匈牙利問題特別委員會報告 A/3592 https://docs.un.org/A/3592
+  - id: eu.1956-suez-crisis
+    type: battle
+    title: 蘇伊士危機爆發
+    start: "1956-10-29"
+    end: "1956-11-07"
+    place: eu.el-arish
+    importance: 2
+    kid: 以色列出兵西奈，英法接著出兵運河區。國際壓力和聯合國介入後，外國軍隊陸續撤離，運河留在埃及掌管。
+    status: draft
+    detail: 交戰與政治結果不同，故不指定單一勝方。西奈和加薩占領不到半年，格色不變。
+    sides:
+      - polity: eu.israel
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.egypt
+        team: 2
+    evidence:
+      - record
+    sources:
+      - 聯合國大會第 997（ES-I）、1001（ES-I）號決議 https://docs.un.org/A/RES/1001(ES-I)
+      - 美國國務院史家辦公室《蘇伊士危機》 https://history.state.gov/milestones/1953-1960/suez
+    routes:
+      - polity: eu.israel
+        kind: march
+        path:
+          - eu.tel-aviv
+          - - 34.57
+            - 31.24
+          - eu.el-arish
+        start: "1956-10-29"
+        end: "1956-11-05"
+        label: 西奈戰線
+  - id: eu.1956-tangier-morocco
+    type: politics
+    title: 丹吉爾歸摩洛哥管理
+    start: "1956-10-29"
+    place: eu.tangier
+    importance: 2
+    kid: 摩洛哥獨立後，各國同意終止丹吉爾的國際區制度。這座港城由摩洛哥接管。
+    status: draft
+    sides:
+      - polity: eu.morocco
+      - polity: eu.tangier-international
+    evidence:
+      - record
+    sources:
+      - 《丹吉爾最終宣言及附加議定書》，1956 年 10 月 29 日
+      - 法國外交檔案館《丹吉爾國際區》 https://archivesdiplomatiques.diplomatie.gouv.fr/ark:/14366/tfbnk73xwsj2
+  - id: eu.1957-saar-joins-frg
+    type: politics
+    title: 薩爾加入西德
+    start: "1957-01-01"
+    place: eu.saarbrucken
+    importance: 2
+    kid: 薩爾經過地方公投和法德談判，成為西德的一州。換用西德貨幣和關稅制度則又等了兩年多。
+    status: draft
+    sides:
+      - polity: eu.saar
+      - polity: eu.germany-west
+    evidence:
+      - record
+    sources:
+      - 《薩爾問題條約》第 1 條及經濟過渡條款 https://www.cvce.eu/content/publication/1999/4/15/3c15a97a-af5b-437b-95cc-4c24c5136afd/publishable_de.pdf
+  - id: eu.1957-treaties-of-rome
+    type: alliance
+    title: 羅馬條約
+    start: "1957-03-25"
+    place: eu.rome
+    importance: 1
+    kid: 六個國家在羅馬簽約，要慢慢拆掉彼此做生意的障礙。它們也另訂條約，一起研究如何和平使用核能。
+    status: draft
+    detail: 兩條約於 1958 年元旦生效。
+    sides:
+      - polity: eu.italy
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.germany-west
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.belgium
+        team: 1
+      - polity: eu.luxembourg
+        team: 1
+    evidence:
+      - record
+    sources:
+      - 《建立歐洲經濟共同體條約》 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11957E/TXT
+      - 《建立歐洲原子能共同體條約》1957 年 3 月 25 日
+  - id: eu.1957-soviet-housing
+    type: politics
+    title: 蘇聯加快興建住宅
+    start: 1957-07
+    place: eu.moscow
+    importance: 2
+    kid: 蘇聯很多家庭原本和別人共用廚房與廁所。政府加快蓋公寓，更多人搬進有自己廚房的小住家。
+    status: draft
+    detail: 樓房多用標準化圖樣和預製構件。政策推行多年，住房短缺仍未立即消失。開始日期為 1957-07-31。
+    sides:
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 蘇共中央與蘇聯部長會議第 931 號決議《關於在蘇聯發展住宅建設》，1957 年 7 月 31 日
+  - id: eu.1958-united-arab-republic
+    type: founding
+    title: 埃及與敘利亞組成阿拉伯聯合共和國
+    start: "1958-02-22"
+    place: eu.damascus
+    importance: 2
+    kid: 埃及和敘利亞決定組成同一國家，希望加強阿拉伯國家間的合作。聯合政府設在開羅。
+    status: draft
+    detail: 依公投與公布日合色，敘利亞在 1961 年恢復獨立。沿共用表以埃及 ID 承載聯合國號。
+    sides:
+      - polity: eu.egypt
+      - polity: eu.syria
+    evidence:
+      - record
+    sources:
+      - 聯合國秘書長《關於阿拉伯聯合共和國的通告》，1958 年 2 月 24 日，聯合國年鑑 1958 年會員卷
+  - id: eu.1958-fifth-republic
+    type: politics
+    title: 法國第五共和憲法公布
+    start: "1958-10-04"
+    place: eu.paris
+    importance: 2
+    kid: 阿爾及利亞戰爭讓法國政府陷入危機。法國通過新憲法，讓總統有更大的權力，成立第五共和。
+    status: draft
+    sides:
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 法國《1958 年 10 月 4 日憲法》 https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur

@@ -1,0 +1,550 @@
+events:
+  - id: eu.1960-cyprus-independent
+    type: founding
+    title: 賽普勒斯獨立
+    start: "1960-08-16"
+    place: eu.nicosia
+    importance: 2
+    kid: 賽普勒斯脫離英國殖民統治。希臘裔與土耳其裔居民共同組成新共和國，英國保留兩處基地。
+    status: draft
+    detail: 基地區的邊界小於現有格網，圖上以事件說明。
+    sides:
+      - polity: eu.cyprus
+      - polity: eu.britain
+    evidence:
+      - record
+    sources:
+      - 《賽普勒斯共和國建國條約》，1960 年 8 月 16 日 https://treaties.un.org/doc/Publication/UNTS/Volume%20382/v382.pdf
+  - id: eu.1961-berlin-wall-built
+    type: politics
+    title: 柏林圍牆興建
+    start: "1961-08-13"
+    place: eu.berlin
+    importance: 1
+    kid: 許多東德居民經柏林離開。東德政府封鎖街道，後來築起圍牆，兩邊的家人一下子很難再見面。
+    status: draft
+    sides:
+      - polity: eu.germany-east
+      - polity: eu.west-berlin
+    evidence:
+      - record
+    sources:
+      - 柏林圍牆基金會《柏林圍牆年表》，1961 年 8 月 13 日 https://www.chronik-der-mauer.de/en/
+  - id: eu.1961-non-aligned-movement
+    type: alliance
+    title: 不結盟國家在貝爾格勒開會
+    start: "1961-09-01"
+    end: "1961-09-06"
+    place: eu.belgrade
+    importance: 2
+    kid: 南斯拉夫、印度、埃及等國聚在一起。它們希望自己決定外交政策，不被迫在美國與蘇聯兩邊選隊。
+    status: draft
+    detail: 9 月 1 日開幕，6 日發表宣言。
+    sides:
+      - polity: eu.yugoslavia
+      - polity: eu.egypt
+      - name: 印度
+    evidence:
+      - record
+    sources:
+      - 《不結盟國家政府首長會議宣言》，貝爾格勒，1961 年 9 月 6 日
+  - id: eu.1961-syria-withdraws-uar
+    type: politics
+    title: 敘利亞脫離阿拉伯聯合共和國
+    start: "1961-09-28"
+    place: eu.damascus
+    importance: 2
+    kid: 一些敘利亞軍官反對由開羅集中決定大事，於是接管政府。敘利亞重新由自己的政府治理。
+    status: draft
+    sides:
+      - polity: eu.syria
+      - polity: eu.egypt
+    evidence:
+      - record
+    sources:
+      - 聯合國年鑑 1961 年《會員國代表權》，敘利亞復席通告
+      - 《美國外交文件》1961–1963 年第十七卷，9 月 28 日大馬士革電報
+  - id: eu.1961-guest-workers-turkey
+    type: politics
+    title: 西德與土耳其簽招募勞工協議
+    start: "1961-10-30"
+    place: eu.bonn
+    importance: 2
+    kid: 西德工廠缺人，開始招募土耳其勞工。許多人離家到西德工作，有些家庭後來也在那裡定居。
+    status: draft
+    sides:
+      - polity: eu.germany-west
+      - polity: eu.turkey
+    evidence:
+      - record
+    sources:
+      - 《西德與土耳其勞工招募換文》，1961 年 10 月 30 日
+      - 德國聯邦政府招募協議六十週年檔案 https://www.bundesregierung.de/breg-en/service/archive/merkel-festive-event-integration-1956100
+  - id: eu.1962-evian-ceasefire
+    type: surrender
+    title: 阿爾及利亞停火
+    start: "1962-03-19"
+    place: eu.algiers
+    importance: 2
+    kid: 法國和阿爾及利亞獨立運動的代表談妥停火，並同意讓居民投票決定未來。協議後，暴力和人口外移仍未立刻停止。
+    status: draft
+    sides:
+      - polity: eu.france
+      - name: 民族解放陣線
+    evidence:
+      - record
+    sources:
+      - 《埃維昂協定》停火協定第 1 條，1962 年 3 月 19 日 12 時生效
+  - id: eu.1962-algeria-independence
+    type: founding
+    title: 阿爾及利亞獨立
+    start: "1962-07-03"
+    place: eu.algiers
+    importance: 2
+    kid: 公投中，多數阿爾及利亞人選擇獨立。法國承認結果，阿爾及利亞人接手管理國家。
+    status: draft
+    detail: 7 月 1 日公投，法國 3 日承認，7 月 5 日為阿爾及利亞獨立紀念日。
+    sides:
+      - polity: eu.algeria-modern
+      - polity: eu.france
+    evidence:
+      - record
+    sources:
+      - 法國《承認阿爾及利亞獨立之宣告》，1962 年 7 月 3 日，法國政府公報
+      - 美國國務院史家辦公室《阿爾及利亞》 https://history.state.gov/countries/algeria
+  - id: eu.1964-malta-independence
+    type: founding
+    title: 馬爾他獨立
+    start: "1964-09-21"
+    place: eu.valletta
+    importance: 2
+    kid: 位在地中海的馬爾他脫離英國統治，由自己的議會和政府治理。十年後又改成共和國。
+    status: draft
+    sides:
+      - polity: eu.malta
+      - polity: eu.britain
+    evidence:
+      - record
+    sources:
+      - 《1964 年馬爾他獨立法》 https://www.legislation.gov.uk/ukpga/1964/86/enacted
+      - 馬爾他獨立令 SI 1964/1398
+  - id: eu.1967-greek-junta
+    type: politics
+    title: 希臘軍官發動政變
+    start: "1967-04-21"
+    place: eu.athens
+    importance: 2
+    kid: 一群軍官接管希臘，限制選舉與言論，並逮捕反對者。直到七年後，民選政治才逐步恢復。
+    status: draft
+    sides:
+      - polity: eu.greece
+    evidence:
+      - record
+    sources:
+      - 《美國外交文件》1964–1968 年第十六卷，1967 年 4 月 21 日雅典使館電報
+  - id: eu.1967-six-day-war
+    type: battle
+    title: 六日戰爭
+    start: "1967-06-05"
+    end: "1967-06-10"
+    place: eu.jerusalem
+    importance: 2
+    kid: 以色列與埃及、約旦和敘利亞交戰。戰後以色列控制東耶路撒冷、加薩、西奈及其他土地，許多人被迫離家。
+    status: draft
+    detail: 約旦河西岸和戈蘭高地缺少獨立格。安理會第 242 號要求撤出戰時占領的領土，並確認區內國家和平安全生存的權利。
+    sides:
+      - polity: eu.israel
+        team: 1
+      - polity: eu.egypt
+        team: 2
+      - polity: eu.jordan
+        team: 2
+      - polity: eu.syria
+        team: 2
+    winner: eu.israel
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會第 242 號決議 https://docs.un.org/S/RES/242(1967)
+      - 《美國外交文件》1964–1968 年第十九卷《1967 年阿以危機與戰爭》
+    routes:
+      - polity: eu.israel
+        kind: march
+        path:
+          - eu.tel-aviv
+          - - 34.57
+            - 31.24
+          - eu.el-arish
+        start: "1967-06-05"
+        end: "1967-06-07"
+        label: 西奈戰線
+  - id: eu.1968-prague-spring
+    type: politics
+    title: 布拉格之春
+    start: "1968-01-05"
+    end: "1968-08-21"
+    place: eu.prague
+    importance: 1
+    kid: 杜布切克推動改革，報紙能談更多事情，人們也更敢討論政治。蘇聯和幾個華沙公約國出兵，讓改革停了下來。
+    status: draft
+    detail: 改革從杜布切克出任第一書記開始。8 月 20 日夜間至 21 日入侵，捷克斯洛伐克中央政府延續。
+    sides:
+      - polity: eu.czechoslovakia
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 捷克斯洛伐克共產黨《行動綱領》，1968 年 4 月 5 日
+      - 聯合國安全理事會 S/PV.1441，1968 年 8 月 21 日 https://docs.un.org/S/PV.1441
+  - id: eu.1968-may-1968
+    type: politics
+    title: 法國五月抗議
+    start: "1968-05-03"
+    place: eu.paris
+    importance: 2
+    kid: 學生走上街頭要求改革，工人也加入罷工，許多工廠停工。政府、工會和雇主展開談判，工資和勞動條件跟著改變。
+    status: draft
+    sides:
+      - polity: eu.france
+      - name: 學生與工人
+    evidence:
+      - record
+    sources:
+      - 法國國家檔案館《1968 年五月》檔案選輯
+      - 《格勒內勒談判紀要》，1968 年 5 月 27 日
+  - id: eu.1968-invasion-czechoslovakia
+    type: politics
+    title: 華沙公約部分國家出兵捷克斯洛伐克
+    start: "1968-08-21"
+    place: eu.prague
+    importance: 2
+    kid: 各國軍隊開進布拉格。居民用街頭演說、廣播和其他方式抗議，改革領導人被迫到莫斯科談判。
+    status: draft
+    detail: 部分華沙公約成員未參戰。以政治與軍事干預事件呈現，原政府仍運作。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.poland-modern
+        team: 1
+      - polity: eu.hungary-modern
+        team: 1
+      - polity: eu.bulgaria
+        team: 1
+      - polity: eu.czechoslovakia
+        team: 2
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會會議紀錄 S/PV.1441 https://docs.un.org/S/PV.1441
+      - 《莫斯科議定書》，1968 年 8 月 26 日
+    routes:
+      - polity: eu.ussr
+        kind: march
+        path:
+          - - 17.78
+            - 50.35
+          - - 16.55
+            - 50.16
+          - - 15.19
+            - 50
+          - eu.prague
+        start: "1968-08-21"
+        end: "1968-08-21"
+        label: 入境方向
+  - id: eu.1969-the-troubles
+    type: politics
+    title: 北愛爾蘭衝突
+    start: "1969-08-12"
+    end: "1998-04-10"
+    place: eu.derry
+    importance: 1
+    kid: 有人要求平等權利，也有人擔心北愛爾蘭離開英國。抗議、武裝衝突和鎮壓讓許多家庭受苦，直到各方坐下談和平。
+    status: draft
+    detail: 衝突起點有多種界定。此處取 1969 年德里博格賽德衝突首日，1968 年民權示威為前因。
+    sides:
+      - polity: eu.britain
+      - name: 統一派
+      - name: 民族派
+    evidence:
+      - record
+    sources:
+      - 北愛爾蘭《斯卡曼法庭報告》1969 年騷亂經過
+      - 《貝爾法斯特協議》 https://www.gov.uk/government/publications/the-belfast-agreement
+  - id: eu.1969-libya-coup
+    type: politics
+    title: 利比亞軍官廢除王室
+    start: "1969-09-01"
+    place: eu.tripoli
+    importance: 2
+    kid: 格達費等軍官接管政府，利比亞王國變成共和國。石油收入成了新政府推動政策的重要資源。
+    status: draft
+    sides:
+      - polity: eu.libya
+    evidence:
+      - record
+    sources:
+      - 利比亞革命指揮委員會 1969 年 9 月 1 日第一號公報
+      - 美國國務院史家辦公室《利比亞》 https://history.state.gov/countries/libya
+  - id: eu.1970-warsaw-treaty
+    type: politics
+    title: 西德與波蘭簽訂華沙條約
+    start: "1970-12-07"
+    place: eu.warsaw
+    importance: 2
+    kid: 西德和波蘭承諾尊重現有邊界。同一天，西德總理布朗德到華沙猶太區起義紀念碑前下跪，悼念受害者。
+    status: draft
+    detail: 1990 年統一後另簽德波邊界條約。
+    sides:
+      - polity: eu.germany-west
+      - polity: eu.poland-modern
+    evidence:
+      - record
+    sources:
+      - 《西德與波蘭關係正常化條約》第 1 條，1970 年 12 月 7 日
+      - 德國聯邦檔案館布朗德在華沙猶太區紀念碑下跪照片
+  - id: eu.1972-bloody-sunday
+    type: politics
+    title: 德里民權遊行遭到槍擊
+    start: "1972-01-30"
+    place: eu.derry
+    importance: 2
+    kid: 民眾在北愛爾蘭的德里遊行，反對不經審判羈押。英軍開槍造成多人死亡。多年後，官方調查確認，遇害的人沒有威脅到士兵。
+    status: draft
+    detail: 當天 13 人死亡，另一名傷者後來去世。
+    sides:
+      - polity: eu.britain
+      - name: 民權遊行者
+    evidence:
+      - record
+    sources:
+      - 英國《薩維爾調查報告》2010 年，第 3 卷及總結 https://www.gov.uk/government/publications/report-of-the-bloody-sunday-inquiry
+  - id: eu.1972-basic-treaty
+    type: politics
+    title: 兩德簽署基礎條約
+    start: "1972-12-21"
+    place: eu.east-berlin
+    importance: 2
+    kid: 東德和西德同意平等交往、派代表常駐對方，也商量讓家人更容易往來。隔年兩國都加入聯合國。
+    status: draft
+    sides:
+      - polity: eu.germany-east
+      - polity: eu.germany-west
+    evidence:
+      - record
+    sources:
+      - 《德意志聯邦共和國與德意志民主共和國關係基礎條約》1972 年 12 月 21 日
+      - 聯合國大會第 3050（XXVIII）號決議 https://docs.un.org/A/RES/3050(XXVIII)
+  - id: eu.1973-eec-enlargement
+    type: alliance
+    title: 英國、愛爾蘭和丹麥加入歐洲經濟共同體
+    start: "1973-01-01"
+    place: eu.brussels
+    importance: 2
+    kid: 原本有六國的共同體迎來三位新成員。它們逐步把市場規則接在一起，讓跨境買賣更方便。
+    status: draft
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ireland
+        team: 1
+      - polity: eu.denmark
+        team: 1
+    evidence:
+      - record
+    sources:
+      - 《丹麥、愛爾蘭、英國加入歐洲共同體條約》1972 年 1 月 22 日，歐洲共同體官方公報 L73
+  - id: eu.1973-october-war
+    type: battle
+    title: 十月戰爭
+    start: "1973-10-06"
+    end: "1973-10-25"
+    place: eu.suez
+    importance: 2
+    kid: 埃及和敘利亞出兵，希望奪回先前被占領的土地。戰鬥後各方停火，後續談判才逐步改變西奈的控制線。
+    status: draft
+    detail: 埃軍控制運河東岸一條狹長地帶，以軍一度跨到西岸。阿里什與蘇伊士主城沒有互易，格色維持。
+    sides:
+      - polity: eu.egypt
+        team: 1
+      - polity: eu.syria
+        team: 1
+      - polity: eu.israel
+        team: 2
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會第 338 號決議 https://docs.un.org/S/RES/338(1973)
+      - 《美國外交文件》1969–1976 年第二十五卷《阿以危機與戰爭》
+    routes:
+      - polity: eu.egypt
+        kind: march
+        path:
+          - - 32.12
+            - 30.54
+          - - 32.33
+            - 30.55
+          - - 32.42
+            - 30.54
+        start: "1973-10-06"
+        end: "1973-10-06"
+        label: 跨越運河
+  - id: eu.1974-carnation-revolution
+    type: politics
+    title: 葡萄牙康乃馨革命
+    start: "1974-04-25"
+    place: eu.lisbon
+    importance: 1
+    kid: 葡萄牙軍官推翻威權政府，許多民眾上街支持，把康乃馨送給士兵。之後葡萄牙舉行選舉，殖民戰爭也走向結束。
+    status: draft
+    sides:
+      - polity: eu.portugal
+    evidence:
+      - record
+    sources:
+      - 葡萄牙軍隊運動《軍隊運動綱領》，1974 年 4 月 25 日
+      - 葡萄牙國會《四月二十五日》檔案
+  - id: eu.1974-cyprus-division
+    type: politics
+    title: 賽普勒斯分裂
+    start: "1974-07-20"
+    end: "1974-08-16"
+    place: eu.kyrenia
+    importance: 1
+    kid: 島上發生政變後，土耳其出兵北岸。戰事讓希臘裔和土耳其裔居民大批搬離家園，停火線把島分成南北。
+    status: draft
+    detail: 7 月 15 日政變由希臘軍政府支持，土耳其援引保證條約。8 月土軍控制北部約三分之一。共和國、土耳其與土裔當局對介入合法性與地位看法不同。
+    sides:
+      - polity: eu.turkey
+      - polity: eu.cyprus
+      - name: 土裔賽普勒斯管理方
+    evidence:
+      - record
+    sources:
+      - 聯合國秘書長關於賽普勒斯報告 S/11568 https://docs.un.org/S/11568
+      - 聯合國安理會第 353 號決議 https://docs.un.org/S/RES/353(1974)
+    routes:
+      - polity: eu.turkey
+        kind: naval
+        path:
+          - - 33.93
+            - 36.26
+          - - 33.43
+            - 35.61
+          - eu.kyrenia
+        start: "1974-07-20"
+        end: "1974-07-20"
+        label: 北岸登陸
+  - id: eu.1974-greece-democracy
+    type: politics
+    title: 希臘恢復文人政府
+    start: "1974-07-24"
+    place: eu.athens
+    importance: 2
+    kid: 賽普勒斯危機後，掌權的軍人下台。卡拉曼利斯回到雅典組閣，希臘恢復選舉，年底公投決定廢除王室。
+    status: draft
+    sides:
+      - polity: eu.greece
+    evidence:
+      - record
+    sources:
+      - 希臘國會基金會《民主政體復辟》1974 年檔案
+      - 希臘內政部 1974 年 12 月 8 日公投資料
+  - id: eu.1974-cyprus-ceasefire-line
+    type: surrender
+    title: 賽普勒斯北部停火線形成
+    start: "1974-08-16"
+    place: eu.famagusta
+    importance: 2
+    kid: 停火時，土耳其軍隊已控制法馬古斯塔等城市。聯合國在雙方陣地之間監督停火，尼科西亞仍是一座分開管理的城市。
+    status: draft
+    detail: 8 月第二次攻勢後控制法馬古斯塔。尼科西亞以南側共和國政府所在為格色，英軍基地另見建國條約。
+    sides:
+      - polity: eu.turkey
+      - polity: eu.cyprus
+    evidence:
+      - record
+    sources:
+      - 聯合國賽普勒斯維和報告 S/11568，附 1974 年 12 月部署圖 https://docs.un.org/S/11568
+  - id: eu.1975-cyprus-turkish-federated
+    type: founding
+    title: 賽普勒斯北部土裔當局宣布成立聯邦邦
+    start: "1975-02-13"
+    place: eu.kyrenia
+    importance: 2
+    kid: 北部的土裔領導人宣布成立自己的管理機構，希望與南部談出聯邦安排。島上仍有兩套行政，聯合國繼續居中協調。
+    status: draft
+    detail: 1975 年名稱為土耳其賽普勒斯聯邦邦。土耳其軍隊仍駐北部。
+    sides:
+      - polity: eu.cyprus-north
+      - polity: eu.cyprus
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會第 367 號決議 https://docs.un.org/S/RES/367(1975)
+      - 聯合國秘書長報告 S/11717 https://docs.un.org/S/11717
+  - id: eu.1975-helsinki-final-act
+    type: politics
+    title: 赫爾辛基最後文件
+    start: "1975-08-01"
+    place: eu.helsinki
+    importance: 2
+    kid: 東西兩邊的國家同意尊重邊界、和平解決爭端，也承諾保障基本人權。後來有人用這些承諾要求政府改革。
+    status: draft
+    sides:
+      - polity: eu.finland
+      - polity: eu.ussr
+      - name: 美國
+    evidence:
+      - record
+    sources:
+      - 《歐洲安全與合作會議最後文件》，1975 年 8 月 1 日 https://www.osce.org/helsinki-final-act
+  - id: eu.1975-spanish-transition
+    type: politics
+    title: 西班牙民主轉型
+    start: "1975-11-20"
+    end: "1978-12-29"
+    place: eu.madrid
+    importance: 1
+    kid: 佛朗哥去世後，西班牙逐步開放政黨和選舉。居民又用公投同意新憲法，讓國王和政府都要依憲法行事。
+    status: draft
+    detail: 1977 年 6 月首度舉行轉型期國會選舉，1978 年 12 月 6 日公投通過新憲法。
+    sides:
+      - polity: eu.spain
+    evidence:
+      - record
+    sources:
+      - 西班牙《政治改革法》1/1977
+      - 西班牙《1978 年憲法》 https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229
+  - id: eu.1979-egypt-israel-peace
+    type: politics
+    title: 埃及與以色列簽和平條約
+    start: "1979-03-26"
+    place: eu.el-arish
+    importance: 2
+    kid: 兩國約定停止戰爭，建立正式關係。條約也訂出以色列分段撤離西奈、埃及接管的時間表。
+    status: draft
+    detail: 條約在華盛頓簽署。阿里什於 5 月先交回，後續撤軍直到 1982 年。
+    sides:
+      - polity: eu.egypt
+      - polity: eu.israel
+    evidence:
+      - record
+    sources:
+      - 《埃及與以色列和平條約》第 1 條及附件一，聯合國條約集第 1136 卷 https://treaties.un.org/doc/Publication/UNTS/Volume%201136/v1136.pdf
+  - id: eu.1979-el-arish-return
+    type: politics
+    title: 埃及接回西奈的阿里什
+    start: "1979-05-25"
+    place: eu.el-arish
+    importance: 2
+    kid: 撤軍按和平條約分段進行。阿里什先由埃及接回，西奈其他地方稍後陸續移交。
+    status: draft
+    detail: 西奈格以北部阿里什及主要種子附近為代表，不能表示每一段撤軍線。
+    sides:
+      - polity: eu.egypt
+      - polity: eu.israel
+    evidence:
+      - record
+    sources:
+      - 《美國外交文件》1977–1980 年第九卷《阿以爭端》，1979 年 5 月阿里什交還與合作紀錄
+      - 《埃及與以色列和平條約》附件一

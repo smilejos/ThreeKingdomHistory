@@ -1,0 +1,809 @@
+events:
+  - id: eu.1990-lithuania-independence
+    type: politics
+    title: 立陶宛宣布恢復獨立
+    start: "1990-03-11"
+    place: eu.vilnius
+    importance: 2
+    kid: 立陶宛議會投票，宣布恢復 1940 年前的獨立國家。蘇聯反對。經過封鎖、抗爭和談判，獨立後來獲得承認。
+    status: draft
+    detail: 宣言與實控的版圖轉折分開。1991 年 9 月蘇聯正式承認時與波海三國一起換色。
+    sides:
+      - polity: eu.ussr
+      - name: 立陶宛最高委員會
+    evidence:
+      - record
+    sources:
+      - 立陶宛最高委員會《恢復立陶宛獨立國家法》 https://www.lrs.lt/sip/portal.show?p_a=1710&p_k=2&p_r=35660
+  - id: eu.1990-german-reunification
+    type: politics
+    title: 兩德統一
+    start: "1990-10-03"
+    place: eu.berlin
+    importance: 1
+    kid: 東德各州加入德意志聯邦共和國，東、西柏林也合為一城。隔了四十多年，居民又在同一個德國生活。
+    status: draft
+    detail: 統一沿用聯邦共和國的制度和 ID。「二加四」條約 1991 年 3 月生效，四國權利在統一時停止行使。
+    sides:
+      - polity: eu.germany-west
+      - polity: eu.germany-east
+      - polity: eu.west-berlin
+    evidence:
+      - record
+    sources:
+      - 《兩德統一條約》第 1 條 https://www.gesetze-im-internet.de/einigvtr/
+      - 《關於德國最終解決條約》，1990 年 9 月 12 日
+  - id: eu.1991-vilnius-tv-tower
+    type: politics
+    title: 維爾紐斯電視塔遭到攻擊
+    start: "1991-01-13"
+    place: eu.vilnius
+    importance: 2
+    kid: 蘇軍進入維爾紐斯，要控制播送新聞的設施。居民聚集守護電視塔，有人遇害，獨立運動仍繼續。
+    status: draft
+    sides:
+      - polity: eu.ussr
+      - name: 立陶宛民眾
+    evidence:
+      - record
+    sources:
+      - 立陶宛國會《一月十三日自由捍衛者日》官方紀錄
+  - id: eu.1991-knin-declares-secession
+    type: politics
+    title: 克寧的塞族自治區宣布脫離克羅埃西亞
+    start: "1991-04-01"
+    place: eu.knin
+    importance: 2
+    kid: 在南斯拉夫開始瓦解時，克寧的塞族地方當局拒絕克羅埃西亞政府管轄。地方武裝和政府軍的對峙愈來愈嚴重。
+    status: draft
+    detail: 1990 年自治區已組成。此筆取 1991 年 4 月 1 日自治區執委會宣布脫離作實控代表點。
+    sides:
+      - polity: eu.serb-krajina
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 前南斯拉夫國際刑事法庭《馬蒂奇案》一審判決，IT-95-11-T https://www.icty.org/x/cases/martic/tjug/en/070612.pdf
+  - id: eu.1991-georgia-independence
+    type: founding
+    title: 喬治亞宣布恢復獨立
+    start: "1991-04-09"
+    place: eu.tbilisi
+    importance: 2
+    kid: 喬治亞居民先公投，再由議會宣布恢復獨立。國內仍有地方要求自治或分離，獨立後還面臨新的衝突。
+    status: draft
+    sides:
+      - polity: eu.georgia-modern
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 喬治亞最高委員會《恢復喬治亞國家獨立法》，1991 年 4 月 9 日
+  - id: eu.1991-yugoslav-wars
+    type: politics
+    title: 南斯拉夫戰爭
+    start: "1991-06-25"
+    end: "1999-06-20"
+    place: eu.sarajevo
+    importance: 1
+    kid: 斯洛維尼亞和克羅埃西亞宣布獨立後，戰火陸續波及多地。不同軍隊爭奪控制權，平民遭到驅逐、殺害，不少人逃離家園。
+    status: draft
+    detail: 此為段落總覽，分別記錄斯洛維尼亞、克羅埃西亞、波士尼亞與科索沃；1999 年為本段總覽終點。
+    sides:
+      - polity: eu.yugoslavia
+      - polity: eu.slovenia
+      - polity: eu.croatia-modern
+      - polity: eu.bosnia-modern
+    evidence:
+      - record
+    sources:
+      - 歐洲共同體《布里奧尼宣言》，1991 年 7 月 7 日
+      - 聯合國安理會第 827 號決議 https://docs.un.org/S/RES/827(1993)
+      - 聯合國安理會第 1244 號決議 https://docs.un.org/S/RES/1244(1999)
+  - id: eu.1991-ten-day-war
+    type: battle
+    title: 斯洛維尼亞十日戰爭
+    start: "1991-06-27"
+    end: "1991-07-07"
+    place: eu.ljubljana
+    importance: 2
+    kid: 聯邦軍進入斯洛維尼亞，要重新控制邊境。斯洛維尼亞的部隊抵抗，各方最後同意停火，聯邦軍後來撤走。
+    status: draft
+    detail: 地方政府在停火期間仍運作。斯洛維尼亞按 6 月 25 日宣布獨立及接管行政著色。
+    sides:
+      - polity: eu.yugoslavia
+      - polity: eu.slovenia
+    winner: eu.slovenia
+    evidence:
+      - record
+    sources:
+      - 斯洛維尼亞政府《獨立戰爭》年表 https://www.slovenija2001.gov.si/10years/path/war/
+      - 《布里奧尼宣言》1991 年 7 月 7 日
+    routes:
+      - polity: eu.yugoslavia
+        kind: march
+        path:
+          - eu.zagreb
+          - - 15.62
+            - 45.85
+          - - 15.17
+            - 45.81
+          - eu.ljubljana
+        start: "1991-06-27"
+        end: "1991-07-07"
+        label: 南側入境
+  - id: eu.1991-warsaw-pact-dissolved
+    type: politics
+    title: 華沙公約解散
+    start: "1991-07-01"
+    place: eu.prague
+    importance: 2
+    kid: 東歐各國和蘇聯同意結束華沙公約。原本由它們共同維持的軍事同盟，在冷戰結束時解散。
+    status: draft
+    sides:
+      - polity: eu.ussr
+      - polity: eu.poland-modern
+      - polity: eu.czechoslovakia
+    evidence:
+      - record
+    sources:
+      - 《終止友好合作互助條約議定書》，布拉格，1991 年 7 月 1 日
+  - id: eu.1991-soviet-august-coup
+    type: politics
+    title: 蘇聯八月政變失敗
+    start: "1991-08-19"
+    end: "1991-08-21"
+    place: eu.moscow
+    importance: 2
+    kid: 反對改革的蘇聯官員想奪回權力，把戈巴契夫隔離。民眾和俄羅斯領導人站出來反對，三天後政變失敗。
+    status: draft
+    sides:
+      - polity: eu.ussr
+      - name: 俄羅斯地方政府
+    evidence:
+      - record
+    sources:
+      - 俄羅斯蘇維埃聯邦社會主義共和國《告俄羅斯公民書》，1991 年 8 月 19 日
+      - 《美國外交文件》1989–1992 年第三十一卷《蘇聯》
+  - id: eu.1991-estonia-independence
+    type: founding
+    title: 愛沙尼亞恢復獨立
+    start: "1991-08-20"
+    place: eu.tallinn
+    importance: 2
+    kid: 蘇聯政變期間，愛沙尼亞議會宣布恢復獨立。居民守護廣播設施，讓消息能繼續傳出去。
+    status: draft
+    detail: 9 月 6 日蘇聯在國家委員會正式承認三國。
+    sides:
+      - polity: eu.estonia
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 愛沙尼亞最高委員會《愛沙尼亞國家獨立決議》，1991 年 8 月 20 日，愛沙尼亞國會檔案
+  - id: eu.1991-latvia-independence
+    type: founding
+    title: 拉脫維亞恢復獨立
+    start: "1991-08-21"
+    place: eu.riga
+    importance: 2
+    kid: 拉脫維亞結束恢復獨立的過渡期，宣布原有的國家重新運作。幾週後，蘇聯承認它的獨立。
+    status: draft
+    sides:
+      - polity: eu.latvia
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 拉脫維亞《關於拉脫維亞共和國國家地位的憲法性法律》，1991 年 8 月 21 日 https://likumi.lv/ta/en/en/id/69512
+  - id: eu.1991-ukraine-independence
+    type: founding
+    title: 烏克蘭宣布獨立
+    start: "1991-08-24"
+    place: eu.kyiv
+    importance: 2
+    kid: 烏克蘭議會宣布獨立。幾個月後各地居民投票，多數支持建立由自己治理的國家。
+    status: draft
+    detail: 本圖取國會宣布、行政獨立之日；全民公投為 12 月 1 日。
+    sides:
+      - polity: eu.ukraine
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 烏克蘭最高拉達《烏克蘭獨立宣言》 https://zakon.rada.gov.ua/laws/show/1427-12#Text
+  - id: eu.1991-belarus-independence
+    type: founding
+    title: 白俄羅斯確立獨立
+    start: "1991-08-25"
+    place: eu.minsk
+    importance: 2
+    kid: 蘇聯政變失敗後，白俄羅斯議會把主權宣言升為憲法性法律。白俄羅斯開始以獨立國家對外行事。
+    status: draft
+    detail: 9 月 19 日改稱白俄羅斯共和國。
+    sides:
+      - polity: eu.belarus
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 白俄羅斯最高蘇維埃第 1017-XII 號法律，1991 年 8 月 25 日
+  - id: eu.1991-moldova-independence
+    type: founding
+    title: 摩爾多瓦宣布獨立
+    start: "1991-08-27"
+    place: eu.chisinau
+    importance: 2
+    kid: 摩爾多瓦議會宣布獨立。聶斯特河東岸有地方政府拒絕接受中央管轄，後來爆發武裝衝突。
+    status: draft
+    sides:
+      - polity: eu.moldova
+      - polity: eu.ussr
+      - name: 外聶斯特里亞管理方
+    evidence:
+      - record
+    sources:
+      - 摩爾多瓦議會《獨立宣言》，第 691-XII 號法，1991 年 8 月 27 日
+  - id: eu.1991-baltic-independence-recognized
+    type: politics
+    title: 蘇聯承認波羅的海三國獨立
+    start: "1991-09-06"
+    place: eu.vilnius
+    importance: 2
+    kid: 蘇聯接受三國已恢復獨立的事實。立陶宛、愛沙尼亞和拉脫維亞不久分別加入聯合國。
+    status: draft
+    detail: 立陶宛 1990 年先宣告，愛沙尼亞與拉脫維亞在 1991 年 8 月各自換色。這筆以蘇聯撤回對立陶宛管治主張的官方節點標色。
+    sides:
+      - polity: eu.lithuania-modern
+      - polity: eu.estonia
+      - polity: eu.latvia
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 蘇聯國家委員會關於承認三國獨立的決議 GS-1、GS-2、GS-3，1991 年 9 月 6 日
+      - 聯合國大會第 46/4、46/5、46/6 號決議
+  - id: eu.1991-macedonia-independence
+    type: founding
+    title: 馬其頓舉行獨立公投
+    start: "1991-09-08"
+    place: eu.skopje
+    importance: 2
+    kid: 馬其頓居民投票，多數支持離開南斯拉夫。聯邦軍經商談撤出，這一地區沒有爆發其他共和國那樣的戰事。
+    status: draft
+    detail: 時稱馬其頓共和國，1993 年加入聯合國時採暫稱「前南斯拉夫馬其頓共和國」。現名北馬其頓在本期之後。
+    sides:
+      - polity: eu.macedonia-modern
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 馬其頓國家選舉委員會 1991 年 9 月 8 日公投結果
+      - 聯合國安理會第 817 號決議 https://docs.un.org/S/RES/817(1993)
+  - id: eu.1991-armenia-independence
+    type: founding
+    title: 亞美尼亞宣布獨立
+    start: "1991-09-23"
+    place: eu.yerevan
+    importance: 2
+    kid: 亞美尼亞居民公投支持獨立，議會接著宣布脫離蘇聯。獨立後，政府仍面對納卡衝突與難民問題。
+    status: draft
+    sides:
+      - polity: eu.armenia-modern
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 亞美尼亞最高蘇維埃 1991 年 9 月 23 日獨立決議及 9 月 21 日公投紀錄
+  - id: eu.1991-croatia-independence
+    type: founding
+    title: 克羅埃西亞正式中斷聯邦關係
+    start: "1991-10-08"
+    place: eu.zagreb
+    importance: 2
+    kid: 克羅埃西亞先宣布獨立，再暫緩實施三個月。到十月，議會決定結束與南斯拉夫的國家關係，戰鬥仍在繼續。
+    status: draft
+    sides:
+      - polity: eu.croatia-modern
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 克羅埃西亞議會《中斷與其他共和國及南斯拉夫國家法律關係決議》，NN 53/1991
+      - 《布里奧尼宣言》1991 年 7 月 7 日
+  - id: eu.1991-azerbaijan-independence
+    type: founding
+    title: 亞塞拜然通過獨立憲法法
+    start: "1991-10-18"
+    place: eu.baku
+    importance: 2
+    kid: 亞塞拜然議會通過獨立法，年底居民用公投確認。政府接手中央事務，也同時面對納卡戰事。
+    status: draft
+    sides:
+      - polity: eu.azerbaijan
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 亞塞拜然《國家獨立憲法性法案》，1991 年 10 月 18 日，第 222-XII 號
+  - id: eu.1991-tiraspol-control
+    type: politics
+    title: 提拉斯波爾脫離摩爾多瓦中央控制
+    start: "1991-12-03"
+    place: eu.tiraspol
+    importance: 2
+    kid: 河東地方當局不接受摩爾多瓦中央政府管轄。蘇聯第十四軍也介入，摩爾多瓦政府抗議自己失去對幾處城市的管治。
+    status: draft
+    detail: 按判決轉述的摩爾多瓦政府 12 月 6 日申訴所列 12 月 3 日。地方當局與第十四軍關係密切，1992 年停火後形成較穩固的實控線。
+    sides:
+      - polity: eu.transnistria
+      - polity: eu.moldova
+      - polity: eu.ussr
+    evidence:
+      - record
+    sources:
+      - 歐洲人權法院《伊拉斯庫等訴摩爾多瓦與俄羅斯》判決，第 32–35 段 https://hudoc.echr.coe.int/eng?i=001-61886
+  - id: eu.1991-krajina
+    type: founding
+    title: 克寧成為克拉伊納塞族共和國據點
+    start: "1991-12-19"
+    place: eu.knin
+    importance: 2
+    kid: 克寧一帶的塞族當局宣布成立共和國，拒絕札格雷布政府管轄。兩方爭奪土地，許多居民被逐出原來的家。
+    status: draft
+    detail: 更早已有克寧地方武裝及自治區。本圖從其地方行政整編、宣布共和國時換色。
+    sides:
+      - polity: eu.serb-krajina
+      - polity: eu.croatia-modern
+    evidence:
+      - record
+    sources:
+      - 前南斯拉夫國際刑事法庭《馬蒂奇案》一審判決，IT-95-11-T https://www.icty.org/x/cases/martic/tjug/en/070612.pdf
+  - id: eu.1991-soviet-dissolution
+    type: politics
+    title: 蘇聯解體
+    start: "1991-12-26"
+    place: eu.moscow
+    importance: 1
+    kid: 原本組成蘇聯的各共和國相繼獨立，蘇聯最後停止運作。俄羅斯承接蘇聯在聯合國的席位，鄰國各有政府。
+    status: draft
+    detail: 戈巴契夫前一日辭職。俄羅斯於 24 日致函聯合國續行會員資格，25 日更名並接手中央機構，26 日共和國院通過解體宣告。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.russian-federation
+    evidence:
+      - record
+    sources:
+      - 蘇聯最高蘇維埃共和國院第 142-Н 號宣告，1991 年 12 月 26 日
+      - 俄羅斯 1991 年 12 月 24 日致聯合國秘書長函，檔號 S-1024-0174-0001 https://ask.un.org/faq/378083
+  - id: eu.1992-bosnia-recognized
+    type: founding
+    title: 波士尼亞與赫塞哥維納獲承認
+    start: "1992-04-06"
+    place: eu.sarajevo
+    importance: 2
+    kid: 波士尼亞與赫塞哥維納公投後宣布獨立。部分塞族抵制公投。新國獲國際承認時，武裝衝突也迅速擴大。
+    status: draft
+    detail: 公投於 2 月 29 日至 3 月 1 日舉行。以承認日作整格分離節點。
+    sides:
+      - polity: eu.bosnia-modern
+      - polity: eu.yugoslavia
+      - name: 波士尼亞塞族當局
+    evidence:
+      - record
+    sources:
+      - 歐洲共同體 1992 年 4 月 6 日承認波士尼亞與赫塞哥維納聲明
+      - 聯合國安理會第 755 號決議 https://docs.un.org/S/RES/755(1992)
+  - id: eu.1992-sarajevo-siege
+    type: siege
+    title: 塞拉耶佛圍城
+    start: "1992-04-07"
+    end: "1996-02-29"
+    place: eu.sarajevo
+    importance: 2
+    kid: 包圍市區的軍隊切斷多條通道。城裡的居民缺水、缺電，又得躲避砲擊，許多平民受害。
+    status: draft
+    detail: 4 月上旬開始，常見起點另取 4 月 5 日或 6 日；本筆取專家委員會所列 4 月 7 日圍城起點。正式解除常以 1996 年 2 月 29 日計。
+    sides:
+      - polity: eu.republika-srpska
+      - polity: eu.bosnia-modern
+    evidence:
+      - record
+    sources:
+      - 前南斯拉夫國際刑事法庭《加利奇案》IT-98-29-T 及《德拉戈米爾・米洛舍維奇案》IT-98-29/1-T
+      - 聯合國專家委員會報告 S/1994/674/Add.2 附件六 https://docs.un.org/S/1994/674/Add.2
+  - id: eu.1992-new-yugoslavia
+    type: founding
+    title: 南斯拉夫聯盟共和國成立
+    start: "1992-04-27"
+    place: eu.belgrade
+    importance: 2
+    kid: 塞爾維亞和蒙特內哥羅聯合成立新聯邦，繼續使用南斯拉夫這個名字。其他已獨立的共和國不在其中。
+    status: draft
+    detail: 聯合國沒有承認它自動承繼舊聯邦的會員資格，2000 年重新申請入會。
+    sides:
+      - polity: eu.yugoslavia-fr
+      - polity: eu.yugoslavia
+    evidence:
+      - record
+    sources:
+      - 《南斯拉夫聯盟共和國憲法》，1992 年 4 月 27 日
+      - 聯合國安理會第 777 號決議 https://docs.un.org/S/RES/777(1992)
+  - id: eu.1992-bosnian-serb-army
+    type: politics
+    title: 波士尼亞塞族當局建立軍隊
+    start: "1992-05-12"
+    place: eu.banja-luka
+    importance: 2
+    kid: 波士尼亞塞族當局接收部分聯邦軍部隊，組成自己的軍隊。巴尼亞盧卡和附近許多地方由塞族當局管理。
+    status: draft
+    detail: 塞族議會 1 月已宣告建立共和國。以 5 月 12 日軍政組織成形為代表時間。
+    sides:
+      - polity: eu.republika-srpska
+      - polity: eu.bosnia-modern
+    evidence:
+      - record
+    sources:
+      - 前南斯拉夫國際刑事法庭《姆拉迪奇案》IT-09-92-T 判決，塞族當局與軍隊建立章節 https://www.icty.org/en/case/mladic
+  - id: eu.1992-transnistria-ceasefire
+    type: surrender
+    title: 外聶斯特里亞衝突停火
+    start: "1992-07-21"
+    place: eu.tiraspol
+    importance: 2
+    kid: 摩爾多瓦政府與河東地方當局交戰後停火。河東多處仍由地方當局管理，雙方沒有談成永久的安排。
+    status: draft
+    detail: 俄羅斯和摩爾多瓦總統簽署停火協議。河東當局曾 1990 年宣告分離，停火使其實控線固定。摩爾多瓦與國際社會仍視此區為摩爾多瓦領土。
+    sides:
+      - polity: eu.moldova
+      - polity: eu.transnistria
+      - polity: eu.russian-federation
+    evidence:
+      - record
+    sources:
+      - 《摩爾多瓦共和國外聶斯特河沿岸武裝衝突和平解決原則協議》，1992 年 7 月 21 日
+      - 歐洲人權法院《伊拉斯庫等訴摩爾多瓦與俄羅斯》判決 https://hudoc.echr.coe.int/eng?i=001-61886
+  - id: eu.1993-czech-slovak-split
+    type: founding
+    title: 捷克與斯洛伐克和平分家
+    start: "1993-01-01"
+    place: eu.prague
+    importance: 2
+    kid: 捷克與斯洛伐克的代表談妥分成兩個國家。新年一到，兩地分別由布拉格和布拉提斯拉瓦的政府治理。
+    status: draft
+    sides:
+      - polity: eu.czechia
+      - polity: eu.slovakia
+      - polity: eu.czechoslovakia
+    evidence:
+      - record
+    sources:
+      - 捷克斯洛伐克《聯邦解體憲法性法律》第 542/1992 號，1992 年 11 月 25 日 https://www.zakonyprolidi.cz/cs/1992-542
+  - id: eu.1993-oslo-accords
+    type: politics
+    title: 以巴簽署奧斯陸第一協議
+    start: "1993-09-13"
+    place: eu.jericho
+    importance: 2
+    kid: 以色列政府與巴勒斯坦解放組織互相承認對方代表的地位，並同意先在部分土地實施巴勒斯坦自治。
+    status: draft
+    detail: 經奧斯陸秘密談判，正式在華盛頓簽署。以後續自治區傑里科代表。
+    sides:
+      - polity: eu.israel
+      - name: 巴勒斯坦解放組織
+    evidence:
+      - record
+    sources:
+      - 《臨時自治安排原則宣言》，聯合國 A/48/486 https://docs.un.org/A/48/486
+  - id: eu.1993-sukhumi-falls
+    type: battle
+    title: 阿布哈茲分離武裝控制蘇呼米
+    start: "1993-09-27"
+    place: eu.sukhumi
+    importance: 2
+    kid: 阿布哈茲武裝攻下蘇呼米，喬治亞政府失去當地控制。戰事和迫害讓大量居民離開，其中許多是喬治亞裔。
+    status: draft
+    detail: 分離當局主張獨立，喬治亞主張領土完整。格色只表示本期事實控制，高地克多里河谷另有變動。
+    sides:
+      - polity: eu.abkhazia
+      - polity: eu.georgia-modern
+    winner: eu.abkhazia
+    evidence:
+      - record
+    sources:
+      - 聯合國喬治亞觀察團任務背景 https://peacekeeping.un.org/sites/default/files/past/unomig/background.html
+      - 聯合國安理會第 876 號決議 https://docs.un.org/S/RES/876(1993)
+  - id: eu.1993-european-union
+    type: founding
+    title: 歐洲聯盟成立
+    start: "1993-11-01"
+    place: eu.maastricht
+    importance: 1
+    kid: 歐洲共同體成員按新條約成立歐洲聯盟。除了做生意，各國也開始在外交等領域合作，並規劃共同貨幣。
+    status: draft
+    detail: 1992 年 2 月 7 日簽署，1993 年 11 月 1 日生效。成員仍各自治理，版圖不合色。
+    evidence:
+      - record
+    sources:
+      - 《歐洲聯盟條約》1992 年馬斯垂克簽署本 https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:11992M/TXT
+  - id: eu.1994-washington-agreement
+    type: politics
+    title: 波士尼亞部分交戰方成立聯邦
+    start: "1994-03-18"
+    place: eu.mostar
+    importance: 2
+    kid: 波士尼亞政府和波士尼亞克族代表談妥停火，建立共同的聯邦。莫斯塔爾仍要在國際協助下，慢慢恢復共同管理。
+    status: draft
+    detail: 聯邦之後成為波士尼亞與赫塞哥維納的兩個實體之一。莫斯塔爾由歐盟協助過渡，城市內部分治見報告。
+    sides:
+      - polity: eu.bosnia-modern
+      - name: 波士尼亞克族代表
+    evidence:
+      - record
+    sources:
+      - 《華盛頓協議》1994 年 3 月 18 日，波赫高級代表辦公室《莫斯塔爾改革報告》附件 https://www.ohr.int/archive/report-mostar/pdf/Reforming%20Mostar-Report%20%28EN%29.pdf#page=50
+      - 《歐盟管理莫斯塔爾備忘錄》，1994 年 7 月 5 日
+  - id: eu.1994-gaza-jericho
+    type: politics
+    title: 加薩與傑里科開始移交自治
+    start: "1994-05-04"
+    place: eu.gaza-city
+    importance: 2
+    kid: 以色列與巴勒斯坦解放組織簽約，部分加薩和傑里科行政交給巴勒斯坦自治政府。邊界、定居點和安全問題仍待談。
+    status: draft
+    detail: 協議在開羅簽署。5 月 18 日以軍撤出加薩市，自治政府管理主城，部分地段和對外邊境仍由以方控制。
+    sides:
+      - polity: eu.israel
+      - polity: eu.palestinian-authority
+    evidence:
+      - record
+    sources:
+      - 《加薩走廊及傑里科地區協議》，聯合國 A/49/180 https://docs.un.org/A/49/180
+  - id: eu.1994-karabakh-ceasefire
+    type: surrender
+    title: 納卡戰事停火
+    start: "1994-05-12"
+    place: eu.stepanakert
+    importance: 2
+    kid: 交戰各方同意停火。納卡和周圍部分土地由亞美尼亞方面的部隊控制，許多逃離家園的人仍無法回去。
+    status: draft
+    detail: 納卡當局主張自行治理，亞塞拜然主張領土完整。沒有納卡獨立格，格色不外推到巴庫或葉里溫。
+    sides:
+      - polity: eu.armenia-modern
+      - polity: eu.azerbaijan
+      - name: 納卡亞美尼亞武裝
+    evidence:
+      - record
+    sources:
+      - 歐洲人權法院《奇拉戈夫等訴亞美尼亞》判決，申請編號 13216/05 https://hudoc.echr.coe.int/eng?i=001-155353
+  - id: eu.1994-first-chechen-war
+    type: politics
+    title: 第一次車臣戰爭爆發
+    start: "1994-12-11"
+    place: eu.grozny
+    importance: 2
+    kid: 車臣分離派宣布獨立後，俄羅斯政府出兵，要恢復對當地的管治。格羅茲尼爆發激戰，許多平民受害或逃離。
+    status: draft
+    detail: 車臣未設格，鄰格的傑爾賓特位於達吉斯坦，不能用來代替。指涉分離派 1991 年的建國主張。
+    sides:
+      - polity: eu.russian-federation
+      - name: 車臣分離武裝
+    evidence:
+      - record
+    sources:
+      - 歐洲人權法院《伊薩耶娃訴俄羅斯》，申請編號 57950/00，背景事實 https://hudoc.echr.coe.int/eng?i=001-68379
+      - 歐洲安全與合作組織車臣援助小組紀錄
+  - id: eu.1995-eu-nordic-austria
+    type: alliance
+    title: 奧地利、芬蘭與瑞典加入歐盟
+    start: "1995-01-01"
+    place: eu.vienna
+    importance: 2
+    kid: 三個國家加入歐盟，讓共同市場向北歐和中歐擴大。它們仍有自己的政府，也一起參與訂歐盟規則。
+    status: draft
+    sides:
+      - polity: eu.austria-postwar
+      - polity: eu.finland
+      - polity: eu.sweden
+    evidence:
+      - record
+    sources:
+      - 《奧地利、芬蘭與瑞典入盟條約》，歐洲共同體官方公報 C241
+      - 歐盟《1990 至 1999 年沿革》 https://european-union.europa.eu/principles-countries-history/history-eu/1990-99_en
+  - id: eu.1995-srebrenica
+    type: politics
+    title: 斯雷布雷尼察屠殺
+    start: "1995-07-11"
+    place: eu.srebrenica
+    importance: 2
+    kid: 波士尼亞塞族軍隊攻下聯合國劃設的安全區，殺害八千多名波士尼亞穆斯林男子與男孩，並迫使許多居民離開。
+    status: draft
+    detail: 國際法院及前南斯拉夫國際刑事法庭判定此屠殺構成種族滅絕。此日期為安全區陷落日，殺害延續數日。
+    sides:
+      - polity: eu.republika-srpska
+      - name: 波士尼亞穆斯林居民
+    evidence:
+      - record
+    sources:
+      - 聯合國秘書長《斯雷布雷尼察陷落》A/54/549 https://docs.un.org/A/54/549
+      - 前南斯拉夫國際刑事法庭《克爾斯蒂奇案》IT-98-33-A 上訴判決
+  - id: eu.1995-operation-storm
+    type: battle
+    title: 克羅埃西亞收復克寧
+    start: "1995-08-04"
+    end: "1995-08-07"
+    place: eu.knin
+    importance: 2
+    kid: 克羅埃西亞軍攻進克拉伊納，第二天拿下克寧，結束當地塞族當局的控制。大批塞族居民逃離，留下的人也有人受害。
+    status: draft
+    detail: 8 月 4 日發動攻勢，5 日接管克寧。上訴判決推翻兩名前指揮官定罪，未抹去民眾出逃及已記載的個別罪行。
+    sides:
+      - polity: eu.croatia-modern
+      - polity: eu.serb-krajina
+    winner: eu.croatia-modern
+    evidence:
+      - record
+    sources:
+      - 前南斯拉夫國際刑事法庭《戈托維納等案》IT-06-90 一審與上訴判決 https://www.icty.org/en/case/gotovina
+    routes:
+      - polity: eu.croatia-modern
+        kind: march
+        path:
+          - - 16.38
+            - 43.74
+          - - 16.22
+            - 43.87
+          - eu.knin
+        start: "1995-08-04"
+        end: "1995-08-05"
+        label: 克寧方向
+  - id: eu.1995-dayton-agreement
+    type: politics
+    title: 岱頓協定生效
+    start: "1995-12-14"
+    place: eu.sarajevo
+    importance: 2
+    kid: 各方簽署和平協定，結束波士尼亞戰爭。波士尼亞與赫塞哥維納保留一個國家，境內兩個政治實體各自管理不少事務。
+    status: draft
+    detail: 11 月 21 日於岱頓草簽，12 月 14 日在巴黎簽署。格線無法沿協定的實體邊界細分。
+    sides:
+      - polity: eu.bosnia-modern
+      - polity: eu.republika-srpska
+      - polity: eu.croatia-modern
+      - polity: eu.yugoslavia-fr
+    evidence:
+      - record
+    sources:
+      - 《波士尼亞與赫塞哥維納和平總框架協定》附件二、四 https://www.ohr.int/dayton-peace-agreement/
+  - id: eu.1996-khasavyurt-agreement
+    type: surrender
+    title: 哈薩維尤爾特協議結束首次車臣戰爭
+    start: 1996-08
+    place: eu.grozny
+    importance: 2
+    kid: 車臣部隊重回格羅茲尼後，俄羅斯和車臣分離派同意停火。俄軍撤出大部分地區，車臣的最終地位留待談判。
+    status: draft
+    detail: 簽署地為俄羅斯達吉斯坦的哈薩維尤爾特。格羅茲尼是實際控制改變的代表地點。開始日期為 1996-08-31。
+    sides:
+      - polity: eu.russian-federation
+      - name: 車臣分離武裝
+    evidence:
+      - record
+    sources:
+      - 《俄羅斯聯邦與車臣共和國相互關係原則聲明》，1996 年 8 月 31 日
+      - 歐安組織車臣援助小組 1996 年年報
+  - id: eu.1998-eastern-slavonia-return
+    type: politics
+    title: 東斯拉沃尼亞回歸克羅埃西亞行政
+    start: "1998-01-15"
+    place: eu.vukovar
+    importance: 2
+    kid: 聯合國過渡管理結束，武科瓦爾等地交回克羅埃西亞政府。協議也安排居民返鄉，並保障少數族群的權利。
+    status: draft
+    detail: 奧西耶克主城未被當地塞族武裝長期占領，武科瓦爾無獨立格。
+    sides:
+      - polity: eu.croatia-modern
+      - name: 聯合國過渡管理當局
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會第 1037 號決議與東斯拉沃尼亞過渡管理團任務紀錄 https://peacekeeping.un.org/sites/default/files/past/untaes.htm
+  - id: eu.1998-good-friday-agreement
+    type: politics
+    title: 北愛爾蘭達成和平協議
+    start: "1998-04-10"
+    place: eu.belfast
+    importance: 2
+    kid: 北愛爾蘭各派與英、愛政府同意分享權力，並讓居民用投票決定地位。多數選民在隨後的公投中支持協議。
+    status: draft
+    sides:
+      - polity: eu.britain
+      - polity: eu.ireland
+      - name: 北愛各政黨
+    evidence:
+      - record
+    sources:
+      - 《貝爾法斯特協議》 https://www.gov.uk/government/publications/the-belfast-agreement
+  - id: eu.1999-nato-eastward
+    type: alliance
+    title: 波蘭、捷克與匈牙利加入北約
+    start: "1999-03-12"
+    place: eu.warsaw
+    importance: 2
+    kid: 原本位於冷戰東側的波蘭、捷克和匈牙利加入北約，開始參與同一套共同防禦安排。
+    status: draft
+    sides:
+      - polity: eu.poland-modern
+      - polity: eu.czechia
+      - polity: eu.hungary-modern
+    evidence:
+      - record
+    sources:
+      - 北約《捷克、匈牙利與波蘭加入議定書》及 1999 年 3 月 12 日入約紀錄
+  - id: eu.1999-kosovo-nato-intervention
+    type: politics
+    title: 北約介入科索沃戰事
+    start: "1999-03-24"
+    place: eu.pristina
+    importance: 2
+    kid: 科索沃戰事讓許多居民逃離家園。談判破裂後，北約空襲南斯拉夫。平民受到攻擊，各方也爭論出兵是否合法。
+    status: draft
+    sides:
+      - polity: eu.yugoslavia-fr
+      - name: 北約
+      - name: 科索沃解放軍
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會 S/PV.3988 會議紀錄 https://docs.un.org/S/PV.3988
+      - 前南斯拉夫國際刑事法庭《沙伊諾維奇等案》IT-05-87
+  - id: eu.1999-kosovo-un-administration
+    type: politics
+    title: 維和部隊進入科索沃
+    start: "1999-06-12"
+    end: "1999-06-20"
+    place: eu.pristina
+    importance: 2
+    kid: 南斯拉夫安全部隊撤出，國際維和部隊進入科索沃。聯合國設立過渡行政，戰後仍有居民遇襲或被迫離開。
+    status: draft
+    detail: 聯合國臨時機構與國際安全部隊同時存在。決議下的臨時行政代表實控安排，未判定最終地位。撤軍於 6 月 20 日完成，民政團隊在三座主城分別開始作業。
+    sides:
+      - polity: eu.kosovo-un
+      - polity: eu.yugoslavia-fr
+    evidence:
+      - record
+    sources:
+      - 聯合國安理會第 1244 號決議 https://docs.un.org/S/RES/1244(1999)
+      - 科索沃《軍事技術協議》，1999 年 6 月 9 日
+      - 聯合國秘書長報告 S/1999/779 https://docs.un.org/S/1999/779
+  - id: eu.2000-grozny-retaken
+    type: politics
+    title: 俄軍控制格羅茲尼
+    start: "2000-02-06"
+    place: eu.grozny
+    importance: 2
+    kid: 第二次車臣戰爭中，俄羅斯軍隊再度控制格羅茲尼。激戰使居民逃散，戰事之後仍延續到其他地區。
+    status: draft
+    detail: 俄方 2 月 6 日宣布控制市區，戰事未因此全面結束。無車臣格。
+    sides:
+      - polity: eu.russian-federation
+      - name: 車臣分離武裝
+    evidence:
+      - record
+    sources:
+      - 歐洲人權法院《巴濟耶娃等訴俄羅斯》及《哈希耶夫和阿卡耶娃訴俄羅斯》判決，俄軍在格羅茲尼行動的背景
+  - id: eu.2000-chernobyl-closes
+    type: politics
+    title: 車諾比最後一部反應爐停機
+    start: 2000-12
+    place: eu.chernobyl
+    importance: 2
+    kid: 核災後，廠內還有幾部反應爐繼續供電。烏克蘭這天關閉最後一部，後續仍需清理並管理放射性廢料。
+    status: draft
+    detail: 實際停機日為 12 月 15 日。時間軸終點以 12 月月刻度標示。
+    sides:
+      - polity: eu.ukraine
+    evidence:
+      - record
+    sources:
+      - 國際原子能總署核電反應爐資訊系統 PRIS，Chernobyl-3 停機紀錄 2000 年 12 月 15 日

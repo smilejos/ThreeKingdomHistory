@@ -1,0 +1,1143 @@
+polities:
+  - id: eu.britain
+    name: 英國
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: "1707-05-01"
+    identities:
+      - from: "1927-04-12"
+        name: 大不列顛與北愛爾蘭聯合王國
+        flag: 英
+    status: draft
+    capitals:
+      - place: eu.london
+        from: 1945-09
+  - id: eu.ireland
+    name: 愛爾蘭
+    flag: 愛
+    color: "#77288A"
+    kind: court
+    active:
+      from: "1922-12-06"
+    identities:
+      - from: "1937-12-29"
+        name: 愛爾蘭
+        flag: 愛
+    status: draft
+    capitals:
+      - place: eu.dublin
+        from: 1945-09
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active:
+      from: 1516-01
+    status: draft
+    identities:
+      - from: 1945-09
+        name: 西班牙（佛朗哥政府）
+        flag: 西
+      - from: "1975-11-22"
+        name: 西班牙王國
+        flag: 西
+    capitals:
+      - place: eu.madrid
+        from: 1945-09
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active:
+      from: ~1139
+    identities:
+      - from: "1910-10-05"
+        name: 葡萄牙共和國
+        flag: 葡
+    status: draft
+    capitals:
+      - place: eu.lisbon
+        from: 1945-09
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 0843-08
+    identities:
+      - from: "1944-06-03"
+        name: 法蘭西共和國臨時政府
+        flag: 法
+      - from: "1946-10-27"
+        name: 法蘭西第四共和國
+        flag: 法
+      - from: "1958-10-04"
+        name: 法蘭西第五共和國
+        flag: 法
+    status: draft
+    capitals:
+      - place: eu.paris
+        from: 1945-09
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CF6A1A"
+    kind: court
+    active:
+      from: "1581-07-26"
+    identities:
+      - from: "1830-10-04"
+        name: 荷蘭王國
+        flag: 荷
+    status: draft
+    capitals:
+      - place: eu.amsterdam
+        from: 1945-09
+  - id: eu.belgium
+    name: 比利時
+    flag: 比
+    color: "#B2A534"
+    kind: court
+    active:
+      from: "1830-10-04"
+    status: draft
+    capitals:
+      - place: eu.brussels
+        from: 1945-09
+  - id: eu.luxembourg
+    name: 盧森堡
+    flag: 盧
+    color: "#31AA92"
+    kind: court
+    active:
+      from: "1815-06-09"
+    status: draft
+    capitals:
+      - place: eu.luxembourg
+        from: 1945-09
+  - id: eu.occ-uk
+    name: 英國占領區
+    flag: 英占
+    color: "#E3A6B8"
+    kind: warlord
+    active:
+      from: 1945-07
+      to: "1955-10-25"
+    status: draft
+  - id: eu.occ-us
+    name: 美國占領區
+    flag: 美占
+    color: "#C2A93F"
+    kind: warlord
+    active:
+      from: 1945-07
+      to: "1955-10-25"
+    status: draft
+  - id: eu.occ-fr
+    name: 法國占領區
+    flag: 法占
+    color: "#86B4E8"
+    kind: warlord
+    active:
+      from: 1945-07
+      to: "1955-10-25"
+    status: draft
+  - id: eu.occ-ussr
+    name: 蘇聯占領區
+    flag: 蘇占
+    color: "#A8423C"
+    kind: warlord
+    active:
+      from: 1945-07
+      to: "1955-10-25"
+    status: draft
+  - id: eu.berlin-west-sectors
+    name: 柏林西部三國區
+    flag: 柏西
+    color: "#268226"
+    kind: warlord
+    active:
+      from: 1945-07
+      to: "1949-05-23"
+    status: draft
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: ~1291
+    identities:
+      - from: "1848-09-12"
+        name: 瑞士聯邦
+        flag: 瑞
+    status: draft
+    capitals:
+      - place: eu.bern
+        from: 1945-09
+  - id: eu.vienna-allied
+    name: 維也納四國占領區
+    flag: 維盟
+    color: "#AB6DD5"
+    kind: warlord
+    active:
+      from: 1945-08
+      to: "1955-07-27"
+    status: draft
+  - id: eu.italy
+    name: 義大利
+    flag: 意
+    color: "#63A456"
+    kind: court
+    active:
+      from: "1861-03-17"
+    identities:
+      - from: "1861-03-17"
+        name: 義大利王國
+        flag: 意
+      - from: "1946-06-02"
+        name: 義大利共和國
+        flag: 意
+    status: draft
+    capitals:
+      - place: eu.rome
+        from: 1945-09
+  - id: eu.venezia-giulia-amg
+    name: 威尼斯朱利亞英美軍管區
+    flag: 朱軍
+    color: "#6DD596"
+    kind: warlord
+    active:
+      from: "1945-06-12"
+      to: "1947-09-15"
+    status: draft
+  - id: eu.iceland
+    name: 冰島
+    flag: 冰
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: "1918-12-01"
+    identities:
+      - from: "1944-06-17"
+        name: 冰島共和國
+        flag: 冰
+    status: draft
+    capitals:
+      - place: eu.reykjavik
+        from: 1945-09
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: ~0958
+    identities:
+      - from: "1814-01-14"
+        name: 丹麥王國
+        flag: 丹
+    status: draft
+    capitals:
+      - place: eu.copenhagen
+        from: 1945-09
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active:
+      from: ~0900
+    status: draft
+    identities:
+      - from: 1945-09
+        name: 挪威王國
+        flag: 挪
+    capitals:
+      - place: eu.oslo-modern
+        from: 1945-09
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: ~0970
+    status: draft
+    identities:
+      - from: 1945-09
+        name: 瑞典王國
+        flag: 瑞典
+    capitals:
+      - place: eu.stockholm
+        from: 1945-09
+  - id: eu.finland
+    name: 芬蘭
+    flag: 芬
+    color: "#5BC945"
+    kind: court
+    active:
+      from: "1917-12-06"
+    status: draft
+    capitals:
+      - place: eu.helsinki
+        from: 1945-09
+  - id: eu.ussr
+    name: 蘇聯
+    flag: 蘇
+    color: "#8E1F2B"
+    kind: court
+    active:
+      from: "1922-12-30"
+      to: "1991-12-26"
+    status: draft
+    capitals:
+      - place: eu.moscow
+        from: 1945-09
+  - id: eu.bornholm-ussr
+    name: 博恩霍爾姆蘇軍占區
+    flag: 博蘇
+    color: "#ABD56D"
+    kind: warlord
+    active:
+      from: "1945-05-09"
+      to: "1946-04-05"
+    status: draft
+  - id: eu.poland-modern
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active:
+      from: "1918-11-11"
+    status: draft
+    identities:
+      - from: 1945-09
+        name: 波蘭共和國
+        flag: 波
+      - from: "1952-07-22"
+        name: 波蘭人民共和國
+        flag: 波
+      - from: "1989-12-30"
+        name: 波蘭共和國
+        flag: 波
+    capitals:
+      - place: eu.warsaw
+        from: 1945-09
+  - id: eu.czechoslovakia
+    name: 捷克斯洛伐克
+    flag: 捷斯
+    color: "#79C8C8"
+    kind: court
+    active:
+      from: "1918-10-28"
+      to: "1993-01-01"
+    status: draft
+    identities:
+      - from: "1960-07-11"
+        name: 捷克斯洛伐克社會主義共和國
+        flag: 捷斯
+      - from: "1990-04-23"
+        name: 捷克與斯洛伐克聯邦共和國
+        flag: 捷斯
+    capitals:
+      - place: eu.prague
+        from: 1945-09
+  - id: eu.hungary-modern
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active:
+      from: "1918-11-16"
+    status: draft
+    identities:
+      - from: 1945-09
+        name: 匈牙利王國臨時政府
+        flag: 匈
+      - from: "1946-02-01"
+        name: 匈牙利共和國
+        flag: 匈
+      - from: "1949-08-20"
+        name: 匈牙利人民共和國
+        flag: 匈
+      - from: "1989-10-23"
+        name: 匈牙利共和國
+        flag: 匈
+    capitals:
+      - place: eu.budapest
+        from: 1945-09
+  - id: eu.romania
+    name: 羅馬尼亞
+    flag: 羅
+    color: "#B2D56D"
+    kind: court
+    active:
+      from: "1862-02-05"
+    identities:
+      - from: "1881-03-14"
+        name: 羅馬尼亞王國
+        flag: 羅
+      - from: "1947-12-30"
+        name: 羅馬尼亞人民共和國
+        flag: 羅
+      - from: "1965-08-21"
+        name: 羅馬尼亞社會主義共和國
+        flag: 羅
+      - from: "1989-12-22"
+        name: 羅馬尼亞
+        flag: 羅
+    status: draft
+    capitals:
+      - place: eu.bucharest
+        from: 1945-09
+  - id: eu.yugoslavia
+    name: 南斯拉夫
+    flag: 南
+    color: "#79569A"
+    kind: court
+    active:
+      from: "1918-12-01"
+      to: "1992-04-27"
+    identities:
+      - from: "1945-03-07"
+        name: 民主聯邦南斯拉夫
+        flag: 南
+      - from: "1945-11-29"
+        name: 南斯拉夫聯邦人民共和國
+        flag: 南
+      - from: "1963-04-07"
+        name: 南斯拉夫社會主義聯邦共和國
+        flag: 南
+    status: draft
+    capitals:
+      - place: eu.belgrade
+        from: 1945-09
+  - id: eu.albania-modern
+    name: 阿爾巴尼亞
+    flag: 阿
+    color: "#822664"
+    kind: court
+    active:
+      from: "1912-11-28"
+    identities:
+      - from: 1945-09
+        name: 阿爾巴尼亞臨時民主政府
+        flag: 阿
+      - from: "1946-01-11"
+        name: 阿爾巴尼亞人民共和國
+        flag: 阿
+      - from: "1976-12-28"
+        name: 阿爾巴尼亞人民社會主義共和國
+        flag: 阿
+      - from: "1991-04-29"
+        name: 阿爾巴尼亞共和國
+        flag: 阿
+    status: draft
+    capitals:
+      - place: eu.tirana
+        from: 1945-09
+  - id: eu.bulgaria
+    name: 保加利亞
+    flag: 保
+    color: "#6DD57E"
+    kind: court
+    active:
+      from: "1878-07-13"
+    identities:
+      - from: "1908-09-22"
+        name: 保加利亞王國
+        flag: 保
+      - from: "1946-09-15"
+        name: 保加利亞人民共和國
+        flag: 保
+      - from: "1990-11-15"
+        name: 保加利亞共和國
+        flag: 保
+    status: draft
+    capitals:
+      - place: eu.sofia
+        from: 1945-09
+  - id: eu.turkey
+    name: 土耳其
+    flag: 土
+    color: "#317731"
+    kind: court
+    active:
+      from: "1920-04-23"
+    identities:
+      - from: "1923-10-29"
+        name: 土耳其共和國
+        flag: 土
+    status: draft
+    capitals:
+      - place: eu.ankara
+        from: 1945-09
+  - id: eu.greece
+    name: 希臘
+    flag: 希
+    color: "#407DD8"
+    kind: court
+    active:
+      from: "1830-02-03"
+    identities:
+      - from: "1935-11-03"
+        name: 希臘王國
+        flag: 希
+      - from: "1974-12-08"
+        name: 希臘共和國
+        flag: 希
+    status: draft
+    capitals:
+      - place: eu.athens
+        from: 1945-09
+  - id: eu.dodecanese-bma
+    name: 英軍管理區（多德卡尼薩）
+    flag: 英羅
+    color: "#6D6DD5"
+    kind: warlord
+    active:
+      from: 1945-05
+      to: "1947-04-01"
+    status: draft
+  - id: eu.syria
+    name: 敘利亞
+    flag: 敘
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: "1944-01-01"
+    status: draft
+    capitals:
+      - place: eu.damascus
+        from: 1945-09
+        to: "1958-02-22"
+      - place: eu.damascus
+        from: "1961-09-28"
+  - id: eu.lebanon
+    name: 黎巴嫩
+    flag: 黎
+    color: "#45C945"
+    kind: court
+    active:
+      from: "1943-11-22"
+    status: draft
+    capitals:
+      - place: eu.beirut
+        from: 1945-09
+  - id: eu.jordan
+    name: 外約旦－約旦
+    flag: 約
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: "1921-04-11"
+    identities:
+      - from: "1921-04-11"
+        name: 外約旦埃米爾國
+        flag: 約
+      - from: "1946-05-25"
+        name: 外約旦哈希姆王國
+        flag: 約
+      - from: "1949-04-26"
+        name: 約旦哈希姆王國
+        flag: 約
+    status: draft
+    capitals:
+      - place: eu.amman
+        from: 1945-09
+  - id: eu.iraq
+    name: 伊拉克
+    flag: 伊拉
+    color: "#6DABD5"
+    kind: court
+    active:
+      from: "1932-10-03"
+    status: draft
+    identities:
+      - from: "1958-07-14"
+        name: 伊拉克共和國
+        flag: 伊拉
+    capitals:
+      - place: eu.baghdad
+        from: 1945-09
+  - id: eu.libya-bma
+    name: 英軍管理區（利比亞）
+    flag: 英利
+    color: "#6DD5C0"
+    kind: warlord
+    active:
+      from: 1943-02
+      to: "1951-12-24"
+    status: draft
+  - id: eu.egypt
+    name: 埃及
+    flag: 埃
+    color: "#BE8844"
+    kind: court
+    active:
+      from: "1805-07-09"
+    identities:
+      - from: "1922-03-15"
+        name: 埃及王國
+        flag: 埃
+      - from: "1953-06-18"
+        name: 埃及共和國
+        flag: 埃
+      - from: "1958-02-22"
+        name: 阿拉伯聯合共和國
+        flag: 埃
+      - from: "1971-09-02"
+        name: 阿拉伯埃及共和國
+        flag: 埃
+    status: draft
+    capitals:
+      - place: eu.cairo
+        from: 1945-09
+  - id: eu.austria-postwar
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active:
+      from: "1955-07-27"
+    status: draft
+    capitals:
+      - place: eu.vienna
+        from: "1955-07-27"
+  - id: eu.germany-west
+    name: 德意志聯邦共和國
+    flag: 西德
+    color: "#3C5A86"
+    kind: court
+    active:
+      from: "1949-05-23"
+    status: draft
+    identities:
+      - from: "1990-10-03"
+        name: 德意志聯邦共和國
+        flag: 德
+    capitals:
+      - place: eu.bonn
+        from: "1949-05-23"
+        to: "1990-10-03"
+      - place: eu.berlin
+        from: "1990-10-03"
+  - id: eu.germany-east
+    name: 德意志民主共和國
+    flag: 東德
+    color: "#ABD56D"
+    kind: court
+    active:
+      from: "1949-10-07"
+      to: "1990-10-03"
+    status: draft
+    capitals:
+      - place: eu.east-berlin
+        from: "1949-10-07"
+  - id: eu.west-berlin
+    name: 西柏林
+    flag: 柏西
+    color: "#268226"
+    kind: court
+    active:
+      from: "1949-05-23"
+      to: "1990-10-03"
+    status: draft
+    capitals:
+      - place: eu.west-berlin
+        from: "1949-05-23"
+  - id: eu.tangier-international
+    name: 丹吉爾國際區
+    flag: 丹吉
+    color: "#6C463D"
+    kind: court
+    active:
+      from: "1924"
+      to: "1956-10-29"
+    status: draft
+  - id: eu.libya
+    name: 利比亞
+    flag: 利比
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: "1951-12-24"
+    status: draft
+    identities:
+      - from: "1951-12-24"
+        name: 利比亞聯合王國
+        flag: 利比
+      - from: "1963-04-25"
+        name: 利比亞王國
+        flag: 利比
+      - from: "1969-09-01"
+        name: 阿拉伯利比亞共和國
+        flag: 利比
+      - from: "1977-03-02"
+        name: 阿拉伯利比亞社會主義人民國
+        flag: 利比
+      - from: "1986-04-15"
+        name: 大阿拉伯利比亞社會主義人民國
+        flag: 利比
+    capitals:
+      - place: eu.tripoli
+        from: "1951-12-24"
+  - id: eu.morocco
+    name: 摩洛哥（阿拉維王朝）
+    flag: 摩國
+    color: "#B97937"
+    kind: court
+    active:
+      from: "1956-03-02"
+    status: draft
+    capitals:
+      - place: eu.rabat
+        from: "1956-03-02"
+  - id: eu.cyprus
+    name: 賽普勒斯
+    flag: 賽
+    color: "#D5966D"
+    kind: court
+    active:
+      from: "1960-08-16"
+    status: draft
+    capitals:
+      - place: eu.nicosia
+        from: "1960-08-16"
+  - id: eu.cyprus-north
+    name: 北賽普勒斯
+    flag: 北賽
+    color: "#6D6DD5"
+    kind: court
+    active:
+      from: "1975-02-13"
+    status: draft
+    identities:
+      - from: "1975-02-13"
+        name: 土耳其賽普勒斯聯邦邦
+        flag: 北賽
+      - from: "1983-11-15"
+        name: 北賽普勒斯土耳其共和國
+        flag: 北賽
+  - id: eu.russian-federation
+    name: 俄羅斯聯邦
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active:
+      from: "1991-12-25"
+    status: draft
+    capitals:
+      - place: eu.moscow
+        from: "1991-12-25"
+  - id: eu.yugoslavia-fr
+    name: 南斯拉夫聯盟共和國
+    flag: 南盟
+    color: "#79569A"
+    kind: court
+    active:
+      from: "1992-04-27"
+    status: draft
+    capitals:
+      - place: eu.belgrade
+        from: "1992-04-27"
+  - id: eu.estonia
+    name: 愛沙尼亞
+    flag: 愛沙
+    color: "#B26DD5"
+    kind: court
+    active:
+      from: "1991-08-20"
+    status: draft
+    capitals:
+      - place: eu.tallinn
+        from: "1991-08-20"
+  - id: eu.latvia
+    name: 拉脫維亞
+    flag: 拉
+    color: "#C9459D"
+    kind: court
+    active:
+      from: "1991-08-21"
+    status: draft
+    capitals:
+      - place: eu.riga
+        from: "1991-08-21"
+  - id: eu.lithuania-modern
+    name: 立陶宛
+    flag: 立
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: "1991-09-06"
+    status: draft
+    capitals:
+      - place: eu.vilnius
+        from: "1991-09-06"
+  - id: eu.trieste-zone-a
+    name: 的里雅斯特自由區英美軍管區
+    flag: 的自
+    color: "#C36DD5"
+    kind: warlord
+    active:
+      from: "1947-09-15"
+      to: "1954-10-26"
+    sources:
+      - 《對義大利和約》第 21 條、附件七及 1954 年《倫敦備忘錄》
+    kid: 的里雅斯特自由區的港城由英美管理，南部另由南斯拉夫管理。
+    status: draft
+    capitals:
+      - place: eu.trieste
+        from: "1947-09-15"
+  - id: eu.saar
+    name: 薩爾保護地
+    flag: 薩爾
+    color: "#C241B5"
+    kind: court
+    active:
+      from: "1947-12-17"
+      to: "1957-01-01"
+    sources:
+      - 1947 年《薩爾憲法》、1956 年《薩爾問題條約》
+    kid: 這一帶有自己的政府，煤礦和經濟仍與法國關係密切。
+    status: draft
+    capitals:
+      - place: eu.saarbrucken
+        from: "1947-12-17"
+  - id: eu.israel
+    name: 以色列
+    flag: 以
+    color: "#5360A8"
+    kind: court
+    active:
+      from: "1948-05-14"
+    sources:
+      - 《以色列獨立宣言》，1948 年 5 月 14 日
+    kid: 在英國結束委任統治時宣布成立。
+    status: draft
+    capitals:
+      - place: eu.tel-aviv
+        from: "1948-05-14"
+        to: "1949-12-14"
+      - place: eu.jerusalem
+        from: "1949-12-14"
+  - id: eu.tunisia-modern
+    name: 突尼西亞
+    flag: 突尼
+    color: "#438D83"
+    kind: court
+    active:
+      from: "1956-03-20"
+    sources:
+      - 《法突獨立議定書》，1956 年 3 月 20 日
+    kid: 1956 年脫離法國保護統治，隔年成為共和國。
+    status: draft
+    identities:
+      - from: "1956-03-20"
+        name: 突尼西亞王國
+        flag: 突尼
+      - from: "1957-07-25"
+        name: 突尼西亞共和國
+        flag: 突尼
+    capitals:
+      - place: eu.tunis
+        from: "1956-03-20"
+  - id: eu.algeria-modern
+    name: 阿爾及利亞
+    flag: 阿爾
+    color: "#853F86"
+    kind: court
+    active:
+      from: "1962-07-03"
+    sources:
+      - 《埃維昂協定》及法國 1962 年 7 月 3 日承認宣告
+    kid: 許多人長期爭取獨立，戰後由自己的政府管理。
+    status: draft
+    capitals:
+      - place: eu.algiers
+        from: "1962-07-03"
+  - id: eu.malta
+    name: 馬爾他
+    flag: 馬爾
+    color: "#955EC1"
+    kind: court
+    active:
+      from: "1964-09-21"
+    sources:
+      - 《1964 年馬爾他獨立法》
+    kid: 地中海島國，獨立後十年改為共和國。
+    status: draft
+    identities:
+      - from: "1974-12-13"
+        name: 馬爾他共和國
+        flag: 馬爾
+    capitals:
+      - place: eu.valletta
+        from: "1964-09-21"
+  - id: eu.ukraine
+    name: 烏克蘭
+    flag: 烏
+    color: "#214995"
+    kind: court
+    active:
+      from: "1991-08-24"
+    sources:
+      - 《烏克蘭獨立宣言》及 1991 年 12 月 1 日公投
+    kid: 居民用投票確認議會宣布的獨立。
+    status: draft
+    capitals:
+      - place: eu.kyiv
+        from: "1991-08-24"
+  - id: eu.belarus
+    name: 白俄羅斯
+    flag: 白俄
+    color: "#E8A624"
+    kind: court
+    active:
+      from: "1991-08-25"
+    sources:
+      - 白俄羅斯最高蘇維埃第 1017-XII 號法律
+    kid: 蘇聯解體前後，從加盟共和國成為獨立國家。
+    status: draft
+    capitals:
+      - place: eu.minsk
+        from: "1991-08-25"
+  - id: eu.moldova
+    name: 摩爾多瓦
+    flag: 摩爾
+    color: "#41972E"
+    kind: court
+    active:
+      from: "1991-08-27"
+    sources:
+      - 摩爾多瓦《獨立宣言》，1991 年 8 月 27 日
+    kid: 首都在奇西瑙，聶斯特河沿岸部分地區由另一套當局管理。
+    status: draft
+    capitals:
+      - place: eu.chisinau
+        from: "1991-08-27"
+  - id: eu.transnistria
+    name: 外聶斯特里亞當局
+    flag: 聶東
+    color: "#8D3528"
+    kind: local
+    active:
+      from: "1991-12-03"
+    sources:
+      - 《摩爾多瓦共和國外聶斯特河沿岸武裝衝突和平解決原則協議》，1992 年 7 月 21 日
+    kid: 停火後，提拉斯波爾周圍仍由地方當局管理。
+    status: draft
+    capitals:
+      - place: eu.tiraspol
+        from: "1991-12-03"
+  - id: eu.georgia-modern
+    name: 喬治亞
+    flag: 喬
+    color: "#AD526C"
+    kind: court
+    active:
+      from: "1991-04-09"
+    sources:
+      - 《恢復喬治亞國家獨立法》，1991 年 4 月 9 日
+    kid: 喬治亞恢復獨立後，部分地區發生分離衝突。
+    status: draft
+    capitals:
+      - place: eu.tbilisi
+        from: "1991-04-09"
+  - id: eu.abkhazia
+    name: 阿布哈茲分離當局
+    flag: 阿布
+    color: "#6650B2"
+    kind: local
+    active:
+      from: "1993-09-27"
+    sources:
+      - 聯合國安理會第 876 號決議及聯合國喬治亞觀察團背景資料
+    kid: 控制蘇呼米一帶，與喬治亞政府對這裡的地位有不同主張。
+    status: draft
+    capitals:
+      - place: eu.sukhumi
+        from: "1993-09-27"
+  - id: eu.armenia-modern
+    name: 亞美尼亞
+    flag: 亞美
+    color: "#6757AC"
+    kind: court
+    active:
+      from: "1991-09-23"
+    sources:
+      - 1991 年 9 月 21 日亞美尼亞公投與 9 月 23 日議會決議
+    kid: 居民投票支持獨立，由葉里溫的政府治理。
+    status: draft
+    capitals:
+      - place: eu.yerevan
+        from: "1991-09-23"
+  - id: eu.azerbaijan
+    name: 亞塞拜然
+    flag: 亞塞
+    color: "#E3A65A"
+    kind: court
+    active:
+      from: "1991-10-18"
+    sources:
+      - 1991 年《亞塞拜然國家獨立憲法性法案》
+    kid: 在裡海西岸建立獨立政府，首都在巴庫。
+    status: draft
+    capitals:
+      - place: eu.baku
+        from: "1991-10-18"
+  - id: eu.slovenia
+    name: 斯洛維尼亞
+    flag: 斯洛
+    color: "#298F72"
+    kind: court
+    active:
+      from: "1991-06-25"
+    sources:
+      - 斯洛維尼亞《主權與獨立基本憲章》，1991 年 6 月 25 日
+    kid: 原是南斯拉夫的共和國，1991 年宣布獨立。
+    status: draft
+    capitals:
+      - place: eu.ljubljana
+        from: "1991-06-25"
+  - id: eu.croatia-modern
+    name: 克羅埃西亞
+    flag: 克羅
+    color: "#BF6939"
+    kind: court
+    active:
+      from: "1991-10-08"
+    sources:
+      - 克羅埃西亞議會 1991 年 10 月 8 日解除聯邦關係決議
+    kid: 位在亞得里亞海東岸，獨立初期經歷戰爭。
+    status: draft
+    capitals:
+      - place: eu.zagreb
+        from: "1991-10-08"
+  - id: eu.serb-krajina
+    name: 克拉伊納塞族共和國
+    flag: 克塞
+    color: "#D56DC3"
+    kind: warlord
+    active:
+      from: "1991-04-01"
+      to: "1995-08-05"
+    sources:
+      - 前南斯拉夫國際刑事法庭《馬蒂奇案》一審判決
+    kid: 塞族地方當局以克寧為中心，與克羅埃西亞政府交戰。
+    status: draft
+    identities:
+      - from: "1991-04-01"
+        name: 克拉伊納塞族自治區
+        flag: 克塞
+      - from: "1991-12-19"
+        name: 克拉伊納塞族共和國
+        flag: 克塞
+    capitals:
+      - place: eu.knin
+        from: "1991-04-01"
+  - id: eu.macedonia-modern
+    name: 馬其頓共和國
+    flag: 馬其
+    color: "#356883"
+    kind: court
+    active:
+      from: "1991-09-08"
+    sources:
+      - 馬其頓 1991 年 9 月 8 日公投・聯合國安理會第 817 號決議
+    kid: 透過投票決定脫離南斯拉夫。現在的國名是北馬其頓。
+    status: draft
+    capitals:
+      - place: eu.skopje
+        from: "1991-09-08"
+  - id: eu.bosnia-modern
+    name: 波士尼亞與赫塞哥維納
+    flag: 波赫
+    color: "#257986"
+    kind: court
+    active:
+      from: "1992-04-06"
+    sources:
+      - 聯合國安理會第 755 號決議及《岱頓協定》附件四
+    kid: 獨立後打了幾年仗，和平協定讓國內兩個政治實體共同組成一個國家。
+    status: draft
+    capitals:
+      - place: eu.sarajevo
+        from: "1992-04-06"
+  - id: eu.republika-srpska
+    name: 波士尼亞塞族共和國
+    flag: 波塞
+    color: "#4775BF"
+    kind: local
+    active:
+      from: "1992-05-12"
+      to: "1995-12-14"
+    sources:
+      - 前南斯拉夫國際刑事法庭《姆拉迪奇案》及《岱頓協定》附件四
+    kid: 戰時由塞族當局管治。和平協定後是波士尼亞與赫塞哥維納的一個政治實體。
+    status: draft
+    capitals:
+      - place: eu.banja-luka
+        from: "1998-01-12"
+  - id: eu.kosovo-un
+    name: 科索沃聯合國過渡行政區
+    flag: 科聯
+    color: "#BB582C"
+    kind: local
+    active:
+      from: "1999-06-12"
+    sources:
+      - 聯合國安理會第 1244 號決議及《科索沃軍事技術協議》
+    kid: 戰事後，聯合國暫時負責地方民政，國際部隊維持安全。
+    status: draft
+    capitals:
+      - place: eu.pristina
+        from: "1999-06-12"
+  - id: eu.czechia
+    name: 捷克
+    flag: 捷
+    color: "#45C9C9"
+    kind: court
+    active:
+      from: "1993-01-01"
+    sources:
+      - 捷克斯洛伐克憲法性法律第 542/1992 號
+    kid: 與斯洛伐克和平分家，首都在布拉格。
+    status: draft
+    capitals:
+      - place: eu.prague
+        from: "1993-01-01"
+  - id: eu.slovakia
+    name: 斯洛伐克
+    flag: 斯伐
+    color: "#AC4939"
+    kind: court
+    active:
+      from: "1993-01-01"
+    sources:
+      - 捷克斯洛伐克憲法性法律第 542/1992 號
+    kid: 與捷克和平分家，首都在布拉提斯拉瓦。
+    status: draft
+    capitals:
+      - place: eu.bratislava-modern
+        from: "1993-01-01"
+  - id: eu.palestinian-authority
+    name: 巴勒斯坦自治政府
+    flag: 巴自
+    color: "#499542"
+    kind: local
+    active:
+      from: "1994-05-18"
+    sources:
+      - 《加薩走廊及傑里科地區協議》及 1994 年 5 月撤軍紀錄
+    kid: 以巴協議後，自治政府開始管理加薩市等部分地方。
+    status: draft
+    capitals:
+      - place: eu.gaza-city
+        from: "1994-05-18"
