@@ -1,0 +1,959 @@
+events:
+  - id: eu.1798-roman-republic
+    type: founding
+    title: 羅馬共和國成立
+    start: "1798-02-15"
+    place: eu.rome
+    importance: 2
+    kid: 法軍進入羅馬後，當地宣布成立共和國。教宗庇護六世被迫離開羅馬。
+    sources:
+      - 1798 年 2 月 15 日《羅馬人民主權公告》
+    status: draft
+    sides:
+      - polity: eu.roman-republic
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.papal
+        team: 2
+  - id: eu.1798-helvetic
+    type: founding
+    title: 赫爾維蒂共和國成立
+    start: "1798-04-12"
+    place: eu.aarau
+    importance: 2
+    kid: 法軍進入瑞士後，各地代表在阿勞接受新憲法。從前自治的許多州，改由一個中央政府統治。
+    sources:
+      - 瑞士歷史辭典，赫爾維蒂共和國條；1798 年《赫爾維蒂憲法》
+    status: draft
+    sides:
+      - polity: eu.helvetic
+        team: 1
+      - polity: eu.france
+        team: 1
+  - id: eu.1798-geneva-annexation
+    type: politics
+    title: 日內瓦加入法國
+    start: "1798-04-26"
+    place: eu.genava
+    importance: 2
+    kid: 在法國施壓下，日內瓦簽約交出主權，成為法國的新行政區之一。
+    sources:
+      - 日內瓦州檔案館，1798 年 4 月 26 日合併條約
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.geneva
+        team: 2
+  - id: eu.1798-egypt-expedition
+    type: politics
+    title: 拿破崙遠征埃及
+    start: "1798-05-19"
+    place: eu.toulon
+    importance: 1
+    kid: 拿破崙想打擊英國在東地中海的利益，帶士兵與學者出海。法軍攻占開羅，艦隊卻被英軍打敗。
+    sources:
+      - 拿破崙基金會《埃及遠征》，法軍從土倫出發、馬爾他與埃及段 https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-egyptian-campaign
+    status: draft
+    end: "1798-07-24"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+      - name: 馬木留克軍
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: naval
+        path:
+          - eu.toulon
+          - - 7.4
+            - 41.1
+          - - 7.45
+            - 38.2
+          - - 9.5
+            - 37.6
+          - eu.valletta
+          - eu.alexandria
+        start: "1798-05-19"
+        end: "1798-07-01"
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.alexandria
+          - eu.damanhur
+          - eu.embabeh
+          - eu.cairo
+        start: "1798-07-02"
+        end: "1798-07-24"
+  - id: eu.1798-malta-1798
+    type: surrender
+    title: 醫院騎士團交出馬爾他
+    start: "1798-06-12"
+    place: eu.valletta
+    importance: 2
+    kid: 拿破崙的艦隊途中停靠馬爾他。醫院騎士團在法軍登陸後投降，交出這座地中海島嶼。
+    sources:
+      - 拿破崙基金會《埃及遠征》，馬爾他投降協議與法軍停留 https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-egyptian-campaign
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.hospital
+        team: 2
+  - id: eu.1798-nile
+    type: battle
+    title: 尼羅河海戰
+    start: "1798-08-01"
+    place: eu.aboukir-bay
+    importance: 2
+    kid: 納爾遜的英國艦隊在阿布基爾灣擊潰法國艦隊。法軍仍留在埃及，但從海上獲得支援變得更難。
+    sources:
+      - 英國國家海事博物館，納爾遜阿布基爾灣戰報與戰圖
+    status: draft
+    end: "1798-08-02"
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 納爾遜
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 布呂埃斯
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.britain
+        kind: naval
+        path:
+          - eu.alexandria
+          - eu.aboukir-bay
+        start: "1798-08-01"
+        end: "1798-08-01"
+  - id: eu.1798-cairo-revolt
+    type: battle
+    title: 開羅居民反抗法軍
+    start: "1798-10-21"
+    place: eu.cairo
+    importance: 2
+    kid: 部分開羅人因反對占領與新稅而起事。法軍用武力鎮壓，許多居民喪生。
+    sources:
+      - 拿破崙基金會《埃及遠征》，1798 年 10 月開羅起義；賈巴爾提《埃及紀事》 https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-egyptian-campaign
+    status: draft
+    end: "1798-10-22"
+    sides:
+      - name: 開羅起義者
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1798-piedmont-annexed-later
+    type: politics
+    title: 法軍控制皮埃蒙特
+    start: "1798-12-09"
+    place: eu.turin
+    importance: 2
+    kid: 薩丁尼亞國王放棄在皮埃蒙特的統治，後來退到薩丁尼亞島。法軍在杜林扶植新政府。
+    sources:
+      - 查爾斯・艾斯戴爾《法國戰爭 1792–1815》．第二次反法同盟
+    status: draft
+    sides:
+      - polity: eu.piedmont
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.savoy
+        team: 2
+    detail: 薩丁尼亞島仍由王室控制。共和政制與法國軍事管理交替，法國至 1802 年才正式兼併。
+  - id: eu.1799-parthenopean
+    type: founding
+    title: 帕德諾珀共和國成立
+    start: "1799-01-23"
+    place: eu.neapolis
+    importance: 2
+    kid: 法軍進入那不勒斯，當地共和派成立政府。王室已撤到西西里，半年內支持王室的軍隊又奪回城池。
+    sources:
+      - 葛羅齊《1799 年那不勒斯革命》．共和國的成立與覆亡
+    status: draft
+    sides:
+      - polity: eu.parthenopean
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.naples
+        team: 2
+  - id: eu.1799-corfu-coalition
+    type: surrender
+    title: 俄鄂聯軍拿下科孚島
+    start: "1799-03-03"
+    place: eu.corfu
+    importance: 2
+    kid: 俄國和鄂圖曼聯軍封鎖科孚島數月，迫使法軍投降。兩國後來同意讓島民組織共和國。
+    sources:
+      - 俄羅斯海軍檔案館，烏沙科夫科孚戰役文書；1800 年七島協約
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.ottoman
+        team: 1
+      - polity: eu.france
+        team: 2
+    detail: 俄曆 2 月 20 日。地圖用盟軍的鄂圖曼一方代表共同管領，直到七島共和國成立。
+  - id: eu.1799-acre
+    type: siege
+    title: 阿卡圍城
+    start: "1799-03-19"
+    place: eu.acre
+    importance: 2
+    kid: 法軍沿地中海岸北進，在阿卡遇到鄂圖曼守軍和英國海軍抵抗。拿破崙最後撤回埃及。
+    sources:
+      - 拿破崙基金會《埃及遠征》，敘利亞遠征與阿卡圍城 https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-egyptian-campaign
+    status: draft
+    end: "1799-05-20"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.ottoman
+        leaders:
+          - 傑札爾帕夏
+        team: 2
+      - polity: eu.britain
+        leaders:
+          - 西德尼・史密斯
+        team: 2
+    winner: eu.ottoman
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.el-arish
+          - eu.gaza
+          - eu.jaffa
+          - eu.acre
+        start: "1799-02-20"
+        end: "1799-03-19"
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.acre
+          - eu.jaffa
+          - eu.el-arish
+          - eu.cairo
+        start: "1799-05-20"
+        end: "1799-06-14"
+  - id: eu.1799-cassano
+    type: battle
+    title: 卡薩諾戰役
+    start: "1799-04-27"
+    place: eu.cassano-d-adda
+    importance: 2
+    kid: 蘇沃洛夫率俄奧聯軍擊退法軍，隨後進入米蘭。上一年由法國支持的政府紛紛失去控制。
+    sources:
+      - 克里斯多福・達菲《鷹越阿爾卑斯山》．卡薩諾與米蘭
+    status: draft
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 蘇沃洛夫
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 莫羅
+        team: 2
+      - polity: eu.napoleonic-italy
+        team: 2
+    winner: eu.russia
+    detail: 俄曆 4 月 16 日，聯軍於公曆 4 月 28 日進入米蘭。
+  - id: eu.1799-naples-restored
+    type: battle
+    title: 王黨軍奪回那不勒斯
+    start: "1799-06-13"
+    place: eu.neapolis
+    importance: 2
+    kid: 魯福帶領支持王室的隊伍入城。共和政府倒台，許多支持共和的人後來遭到處決。
+    sources:
+      - 葛羅齊《1799 年那不勒斯革命》．6 月王黨軍入城
+    status: draft
+    sides:
+      - polity: eu.naples
+        leaders:
+          - 魯福樞機
+        team: 1
+      - polity: eu.parthenopean
+        team: 2
+  - id: eu.1799-rome-1799
+    type: surrender
+    title: 羅馬共和國失去羅馬
+    start: "1799-09-30"
+    place: eu.rome
+    importance: 2
+    kid: 那不勒斯軍進入羅馬，法軍撤走。新教宗隔年回到城內，重建教宗政府。
+    sources:
+      - 羅馬市卡比托利歐檔案館，1799 年羅馬交接與那不勒斯軍入城檔案
+    status: draft
+    sides:
+      - polity: eu.naples
+        team: 1
+      - polity: eu.roman-republic
+        team: 2
+      - polity: eu.france
+        team: 2
+  - id: eu.1799-brumaire
+    type: politics
+    title: 霧月政變
+    start: "1799-11-09"
+    place: eu.saint-cloud
+    importance: 1
+    kid: 拿破崙和幾名政界人士逼議院讓步，結束督政府。新政府由三位執政掌權，拿破崙後來成了第一執政。
+    sources:
+      - 法國國民議會，共和八年霧月十八、十九日政變 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1799-11-10"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+          - 西哀士
+    detail: 共和曆八年霧月十八至十九日，公曆 11 月 9 至 10 日。兩院第二天在聖克盧開會。
+  - id: eu.1800-septinsular
+    type: founding
+    title: 七島共和國成立
+    start: "1800-03-21"
+    place: eu.constantinople
+    importance: 2
+    kid: 俄國與鄂圖曼帝國同意讓科孚等島有自己的政府，由鄂圖曼帝國保有宗主地位。
+    sources:
+      - 1800 年《君士坦丁堡協約》俄鄂七島條款
+    status: draft
+    sides:
+      - polity: eu.septinsular
+        team: 1
+      - polity: eu.russia
+        team: 1
+      - polity: eu.ottoman
+        team: 1
+    detail: 俄曆 3 月 9 日。
+  - id: eu.1800-marengo
+    type: battle
+    title: 馬倫哥戰役
+    start: "1800-06-14"
+    place: eu.marengo
+    importance: 2
+    kid: 奧軍先把法軍推退，法軍援兵來到後扭轉戰局。隔天的停戰讓奧軍交出義大利北部許多據點。
+    sources:
+      - 拿破崙基金會，《第二次義大利戰役》．馬倫哥與停戰 https://www.napoleon.org/en/history-of-the-two-empires/timelines/the-second-italian-campaign
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+          - 德賽
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 梅拉斯
+        team: 2
+    winner: eu.france
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.martigny
+          - eu.great-st-bernard-pass
+          - eu.aosta
+          - eu.ivrea
+          - eu.mediolanum
+          - eu.marengo
+        start: "1800-05-15"
+        end: "1800-06-14"
+  - id: eu.1800-alessandria
+    type: surrender
+    title: 亞歷山德里亞停戰協議
+    start: "1800-06-15"
+    place: eu.alessandria
+    importance: 2
+    kid: 馬倫哥戰役後，奧地利同意撤出義大利北部多座要塞。法國支持的共和國重新運作。
+    sources:
+      - 《亞歷山德里亞停戰協議》1800 年 6 月 15 日第 1–4 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 1
+  - id: eu.1800-malta-1800
+    type: surrender
+    title: 馬爾他法軍投降
+    start: "1800-09-05"
+    place: eu.valletta
+    importance: 2
+    kid: 馬爾他居民反抗法國，英國艦隊又封鎖港口。城內補給用盡，法軍交出瓦萊塔。
+    sources:
+      - 馬爾他國家圖書館，1800 年 9 月瓦萊塔投降文件
+    status: draft
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 馬爾他起義者
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1801-luneville
+    type: alliance
+    title: 呂內維爾條約
+    start: "1801-02-09"
+    place: eu.luneville
+    importance: 2
+    kid: 奧地利和法國議和，承認法國控制萊茵河左岸，也承認法國周邊幾個新共和國。
+    sources:
+      - 《呂內維爾條約》第 2、6、7、11 條 https://www.napoleon.org/en/history-of-the-two-empires/articles/treaty-of-luneville/
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 1
+  - id: eu.1801-etruria
+    type: founding
+    title: 議定建立伊特魯里亞王國
+    start: "1801-03-21"
+    place: eu.florence
+    importance: 2
+    kid: 法國與西班牙談妥，用托斯卡尼成立伊特魯里亞王國，由帕爾馬波旁家族的路易統治。
+    sources:
+      - 1801 年《阿蘭胡埃斯條約》法西文本
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.spain
+        team: 1
+  - id: eu.1801-concordat
+    type: alliance
+    title: 法國與教宗簽訂政教協定
+    start: "1801-07-15"
+    place: eu.paris
+    importance: 2
+    kid: 拿破崙和教宗代表達成協議，天主教會恢復公開活動，國家也保有提名主教等權力。
+    sources:
+      - 1801 年《政教協定》第 1、4、5、13、14 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.papal
+        team: 1
+    topics:
+      - power
+      - thought-arts
+  - id: eu.1801-egypt-evacuation
+    type: surrender
+    title: 法軍交出亞歷山卓
+    start: "1801-09-02"
+    place: eu.alexandria
+    importance: 2
+    kid: 英國和鄂圖曼軍隊夾攻，法軍先交出開羅，最後也撤出亞歷山卓。遠征埃及至此結束。
+    sources:
+      - 英國國家陸軍博物館，1801 年埃及遠征；亞歷山卓投降協議
+    status: draft
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ottoman
+        team: 1
+      - polity: eu.france
+        team: 2
+    detail: 投降條款於 8 月 30 日簽定，9 月 2 日完成交接。
+    routes:
+      - polity: eu.britain
+        kind: naval
+        path:
+          - eu.aboukir-bay
+          - eu.alexandria
+        start: "1801-08-17"
+        end: "1801-09-02"
+  - id: eu.1801-georgia-annexed
+    type: politics
+    title: 俄國兼併卡特利－卡赫季
+    start: "1801-09-24"
+    place: eu.tbilisi
+    importance: 2
+    kid: 俄國取消喬治亞東部的王位，把卡特利－卡赫季納入帝國。當地王室失去原有的統治權。
+    sources:
+      - 亞歷山大一世兼併喬治亞宣言，1801 年 9 月
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.kartli-kakheti
+        team: 2
+    detail: 俄曆 9 月 12 日。1801 年初已有保羅一世的兼併宣告，採亞歷山大一世重申兼併為界。
+  - id: eu.1802-amiens
+    type: alliance
+    title: 亞眠和約
+    start: "1802-03-25"
+    place: eu.amiens
+    importance: 2
+    kid: 英法暫時議和，答應歸還部分戰時占地。兩國對馬爾他等地的安排談不攏，隔年又開戰。
+    sources:
+      - 1802 年《亞眠條約》第 3、10 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.spain
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+  - id: eu.1802-slavery-1802
+    type: politics
+    title: 法國維持與恢復部分殖民地奴隸制
+    start: "1802-05-20"
+    place: eu.paris
+    importance: 2
+    kid: 拿破崙政府在若干殖民地維持奴隸制，之後又在瓜地洛普等地恢復奴隸制。取得自由的人再次面對強迫勞動。
+    sources:
+      - 法國奴隸制記憶基金會與國家檔案館，共和十年花月三十日法律與瓜地洛普 7 月 16 日執政府命令 https://memoire-esclavage.org/napoleon-et-le-retablissement-de-lesclavage/lessentiel-dossier-napoleon-et-de
+    status: draft
+    sides:
+      - polity: eu.france
+    detail: 5 月 20 日法律規定亞眠和約歸還地區與好望角以東的法屬殖民地維持舊制。其他地區藉另外的命令恢復，聖多明哥抵抗法國遠征並達成獨立。
+  - id: eu.1802-piedmont-annexed
+    type: politics
+    title: 皮埃蒙特併入法國
+    start: "1802-09-11"
+    place: eu.turin
+    importance: 2
+    kid: 法國把已掌控的皮埃蒙特分成法國的省。薩丁尼亞王室仍在島上統治。
+    sources:
+      - 共和十年果月二十四日元老院法令，皮埃蒙特併入法國
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.piedmont
+        team: 2
+  - id: eu.1803-mediation
+    type: politics
+    title: 瑞士《調停法案》
+    start: "1803-02-19"
+    place: eu.paris
+    importance: 2
+    kid: 拿破崙調停瑞士內部衝突。新方案恢復各州許多自治權，也讓格勞賓登等新州加入。
+    sources:
+      - 瑞士聯邦檔案館，1803 年《調停法案》
+    status: draft
+    sides:
+      - polity: eu.swiss
+        team: 1
+      - polity: eu.helvetic
+        team: 2
+  - id: eu.1803-imperial-recess
+    type: politics
+    title: 帝國代表會議重新分配領地
+    start: "1803-02-25"
+    place: eu.regensburg
+    importance: 2
+    kid: 萊茵河左岸割讓給法國後，德意志的會議用其他領地補償一些君主。多個教會領地和自由城市被併入別邦。
+    sources:
+      - 1803 年《帝國代表會議主要決議》第 1–4、9、24–27 條
+    status: draft
+    sides:
+      - polity: eu.hre
+  - id: eu.1803-hanover-convention
+    type: surrender
+    title: 法軍進入漢諾威
+    start: "1803-06-05"
+    place: eu.hanover
+    importance: 2
+    kid: 英王也是漢諾威選侯。英法復戰後，法軍進入漢諾威，當地軍隊先接受停戰，後來解散。
+    sources:
+      - 1803 年《蘇林根停戰協定》、7 月 5 日《阿特倫堡協定》
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.hanover
+        team: 2
+    detail: 6 月 3 日簽蘇林根公約，6 月 5 日法軍入城。7 月 5 日阿特倫堡公約確認軍隊解散。
+  - id: eu.1803-vertieres
+    type: battle
+    title: 韋爾蒂耶爾戰役
+    start: "1803-11-18"
+    place: eu.haiti-edge
+    importance: 2
+    kid: 德薩林指揮的隊伍打敗法國遠征軍。法軍撤離後，聖多明哥的革命者準備宣布獨立。
+    sources:
+      - 羅蘭・迪布瓦《新世界的復仇者》．韋爾蒂耶爾戰役
+    status: draft
+    sides:
+      - name: 聖多明哥獨立軍
+        leaders:
+          - 德薩林
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 羅尚博
+        team: 2
+    winner: 聖多明哥獨立軍
+    detail: 事件在今海地海地角近郊；使用地圖西緣圖釘。
+  - id: eu.1804-haiti
+    type: founding
+    title: 海地宣告獨立
+    start: "1804-01-01"
+    place: eu.haiti-edge
+    importance: 2
+    kid: 德薩林等人在戈納伊夫宣告獨立，為新國家採用海地這個名稱。曾被奴役的人從殖民統治下建立自己的國家。
+    sources:
+      - 英國國家檔案館，1804 年《海地獨立宣言》原印本 CO 137/111/1
+    status: draft
+    sides:
+      - name: 海地獨立政府
+    detail: 戈納伊夫在加勒比海，使用地圖西緣的圖外圖釘。
+  - id: eu.1804-serbian-uprising
+    type: politics
+    title: 第一次塞爾維亞起義
+    start: "1804-02-15"
+    place: eu.orasac
+    importance: 2
+    kid: 地方武裝首領殺害塞爾維亞村鎮的領袖後，起義者選卡拉喬爾傑領導反抗。起義後來要求更大的自治。
+    sources:
+      - 塞爾維亞歷史博物館，奧拉沙茨集會與第一次起義史料
+    status: draft
+    sides:
+      - name: 塞爾維亞起義者
+        team: 1
+      - name: 鄂圖曼地方軍頭
+        team: 2
+    detail: 採塞爾維亞通行的公曆紀念日 2 月 15 日（聖燭節），集會亦有 2 月 14 日說。
+  - id: eu.1804-emperor
+    type: succession
+    title: 拿破崙稱帝
+    start: "1804-05-18"
+    place: eu.paris
+    importance: 1
+    kid: 元老院宣布拿破崙成為世襲皇帝，後來他在巴黎加冕。法國保留一些革命改革，統治權卻更集中。
+    sources:
+      - 法國國民議會，共和十二年花月二十八日元老院決議 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+    detail: 5 月 18 日建立帝位，12 月 2 日才舉行加冕。
+  - id: eu.1805-italy-kingdom
+    type: founding
+    title: 拿破崙的義大利王國成立
+    start: "1805-03-17"
+    place: eu.mediolanum
+    importance: 2
+    kid: 義大利共和國改為王國，拿破崙兼任國王。米蘭是首都，王國以義大利北部為主。
+    sources:
+      - 拿破崙基金會，《拿破崙如何成為義大利國王》．首份王國憲章 https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur/
+    status: draft
+    sides:
+      - polity: eu.napoleonic-italy
+        leaders:
+          - 拿破崙・波拿巴
+    detail: 3 月 17 日確立王國，拿破崙於 5 月 26 日在米蘭加冕。地點標王國首都。
+  - id: eu.1805-liguria-annexed
+    type: politics
+    title: 利古里亞併入法國
+    start: "1805-06-04"
+    place: eu.genoa
+    importance: 2
+    kid: 法國兼併利古里亞共和國，把熱那亞等港口編入法國的行政省。
+    sources:
+      - 1805 年 6 月 4 日熱那亞與利古里亞合併敕令
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.ligurian
+        team: 2
+  - id: eu.1805-ali-egypt
+    type: succession
+    title: 穆罕默德・阿里掌管埃及
+    start: "1805-07-09"
+    place: eu.cairo
+    importance: 2
+    kid: 埃及經歷法軍撤退後的權力爭奪。地方領袖支持穆罕默德・阿里，鄂圖曼政府承認他出任總督。
+    sources:
+      - 哈立德・法赫米《帕夏的全部人馬》．阿里上台
+    status: draft
+    sides:
+      - polity: eu.egypt
+        team: 1
+      - polity: eu.ottoman
+        team: 1
+    detail: 採共用表承認日期，5 月地方推舉及任命傳達時間有不同記載。
+  - id: eu.1805-trafalgar
+    type: battle
+    title: 特拉法加海戰
+    start: "1805-10-21"
+    place: eu.trafalgar
+    importance: 1
+    kid: 納爾遜率英國艦隊在西班牙外海擊敗法西聯合艦隊。他在戰鬥中受傷去世。
+    sources:
+      - 英國國家海事博物館，科林伍德 1805 年 10 月 22 日戰報與特拉法加戰圖
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 納爾遜
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 維爾納夫
+        team: 2
+      - polity: eu.spain
+        leaders:
+          - 格拉維納
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.france
+        kind: naval
+        path:
+          - eu.gades
+          - eu.trafalgar
+        start: "1805-10-19"
+        end: "1805-10-21"
+  - id: eu.1805-austerlitz
+    type: battle
+    title: 奧斯特里茲戰役
+    start: "1805-12-02"
+    place: eu.austerlitz
+    importance: 1
+    kid: 拿破崙率法軍擊敗俄奧聯軍。奧地利議和並割地，反法同盟受到重挫。
+    sources:
+      - 《大軍公報》第 30 號，1805 年 12 月 3 日發布 https://www.napoleon.org/histoire-des-2-empires/articles/30e-bulletin-de-la-grande-armee-12-frimaire-an-xiv-3-decembre-1805/
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 亞歷山大一世
+          - 庫圖佐夫
+        team: 2
+      - polity: eu.austria
+        leaders:
+          - 法蘭茲一世
+        team: 2
+    winner: eu.france
+    detail: 俄曆 11 月 20 日。公報為法軍官方出版品，只取戰役時間與各軍會戰，不援引其中戰損。
+  - id: eu.1805-pressburg
+    type: alliance
+    title: 普雷斯堡條約
+    start: "1805-12-26"
+    place: eu.bratislava
+    importance: 2
+    kid: 奧地利把威尼西亞等地交給義大利王國，也割出提洛等地。巴伐利亞與符騰堡的君主可稱國王。
+    sources:
+      - 《普雷斯堡條約》第 4、6–8 條 https://www.napoleon-series.org/research/government/diplomatic/c_pressburg.html
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.napoleonic-italy
+        team: 1
+      - polity: eu.austria
+        team: 1
+  - id: eu.1806-joseph-naples
+    type: succession
+    title: 約瑟夫受封那不勒斯國王
+    start: "1806-03-30"
+    place: eu.neapolis
+    importance: 2
+    kid: 法軍控制那不勒斯後，拿破崙讓哥哥約瑟夫當國王。波旁王室仍在西西里。
+    sources:
+      - 1806 年 3 月 30 日拿破崙任命約瑟夫的敕令
+    status: draft
+    sides:
+      - polity: eu.naples-napoleonic
+        leaders:
+          - 約瑟夫・波拿巴
+        team: 1
+      - polity: eu.naples
+        team: 2
+  - id: eu.1806-holland-kingdom
+    type: founding
+    title: 荷蘭王國成立
+    start: "1806-06-05"
+    place: eu.the-hague
+    importance: 2
+    kid: 拿破崙讓弟弟路易當荷蘭國王，取代巴達維亞共和國。荷蘭仍有自己的政府。
+    sources:
+      - 1806 年 5 月 24 日巴黎公約及 6 月 5 日荷蘭代表公告
+    status: draft
+    sides:
+      - polity: eu.netherlands
+        leaders:
+          - 路易・波拿巴
+        team: 1
+      - polity: eu.france
+        team: 1
+  - id: eu.1806-rhine-confederation
+    type: alliance
+    title: 萊茵邦聯成立
+    start: "1806-07-12"
+    place: eu.paris
+    importance: 2
+    kid: 巴伐利亞、符騰堡等邦與法國簽約，在拿破崙的保護下組成萊茵邦聯。各邦仍由自己的君主治理。
+    sources:
+      - 《萊茵邦聯條約》第 1、3、12 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.bavaria
+        team: 1
+      - polity: eu.wurttemberg
+        team: 1
+      - polity: eu.baden
+        team: 1
+  - id: eu.1806-holy-roman-empire-ends
+    type: politics
+    title: 神聖羅馬帝國結束
+    start: "1806-08-06"
+    place: eu.vienna
+    importance: 1
+    kid: 多個邦國退出帝國後，法蘭茲放下神聖羅馬皇帝的稱號。他仍然是奧地利皇帝。
+    sources:
+      - 1806 年 8 月 6 日法蘭茲放棄神聖羅馬帝位聲明
+    status: draft
+    sides:
+      - polity: eu.hre
+        team: 1
+      - polity: eu.austria
+        team: 1
+  - id: eu.1806-jena-blockade
+    type: battle
+    title: 耶拿戰役與大陸封鎖
+    start: "1806-10-14"
+    place: eu.jena
+    importance: 1
+    kid: 法軍在耶拿、奧爾施泰特打敗普軍並進入柏林。拿破崙接著下令封鎖英國商品，希望削弱英國貿易。
+    sources:
+      - 拿破崙基金會，1806 年耶拿、奧爾施泰特戰役年表；1806 年 11 月 21 日《柏林敕令》 https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur/
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+          - 達武
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 霍恩洛厄親王
+          - 布倫瑞克公爵
+        team: 2
+    winner: eu.france
+    detail: 兩場會戰在同一天。封鎖於 11 月 21 日另有事件，法令和各地實施程度有落差。
+  - id: eu.1806-berlin-decree
+    type: politics
+    title: 柏林敕令
+    start: "1806-11-21"
+    place: eu.berlin
+    importance: 2
+    kid: 拿破崙禁止法國與盟國同英國貿易，也不准許多曾到英國的船進港。沿海走私仍持續。
+    sources:
+      - 1806 年《柏林敕令》第 1–2、7 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 2
+  - id: eu.1807-tilsit-russia
+    type: alliance
+    title: 法俄提爾西特和約
+    start: "1807-07-07"
+    place: eu.sovetsk
+    importance: 2
+    kid: 拿破崙和亞歷山大一世在尼曼河畔議和。法俄暫時合作，法國也將接收伊奧尼亞群島。
+    sources:
+      - 1807 年 7 月 7 日《提爾西特和約》法俄秘密條款
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 亞歷山大一世
+        team: 1
+    detail: 俄曆 6 月 25 日。
+  - id: eu.1807-tilsit-prussia
+    type: alliance
+    title: 華沙公國與但澤自由市
+    start: "1807-07-09"
+    place: eu.sovetsk
+    importance: 2
+    kid: 普魯士在和約中失去很多土地。波蘭人得以建立華沙公國，但澤則成為名義獨立的城市。
+    sources:
+      - 法普《提爾西特和約》第 13–21 條 https://www.napoleon.org/en/history-of-the-two-empires/articles/treaty-between-prussia-and-france-tilsit-9-july-1807/
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.warsaw-duchy
+        team: 1
+    detail: 俄曆 6 月 27 日。華沙公國由薩克森國王兼任大公，另有憲法和政府。
+  - id: eu.1807-westphalia
+    type: founding
+    title: 西發里亞王國成立
+    start: "1807-08-18"
+    place: eu.kassel
+    importance: 2
+    kid: 拿破崙讓弟弟熱羅姆治理新王國，首都在卡塞爾。它把若干德意志舊邦領地合在一起。
+    sources:
+      - 1807 年 8 月 18 日西發里亞王國建立敕令，11 月 15 日憲法
+    status: draft
+    sides:
+      - polity: eu.westphalia
+        leaders:
+          - 熱羅姆・波拿巴
+  - id: eu.1807-lisbon-occupation
+    type: politics
+    title: 法軍進入里斯本
+    start: "1807-11-30"
+    place: eu.lisbon
+    importance: 2
+    kid: 葡萄牙王室已出海，朱諾帶領法軍進入里斯本。葡萄牙各地後來起而反抗，英軍也來助戰。
+    sources:
+      - 英國國家陸軍博物館，半島戰爭．1807 年法軍進入葡萄牙
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 朱諾
+        team: 1
+      - polity: eu.portugal
+        team: 2
+    detail: 法軍約九個月後依辛特拉協議撤離。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.alcantara
+          - eu.abrantes
+          - eu.lisbon
+        start: "1807-11-17"
+        end: "1807-11-30"

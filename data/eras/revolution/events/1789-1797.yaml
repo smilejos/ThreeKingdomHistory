@@ -1,0 +1,826 @@
+events:
+  - id: eu.1789-estates-general
+    type: politics
+    title: 三級會議召開
+    start: "1789-05-05"
+    place: eu.versailles
+    importance: 1
+    kid: 國庫缺錢，路易十六召集教士、貴族和平民的代表。第三等級要求每位代表都能投一票。
+    sources:
+      - 法國國民議會，制憲國民議會．三級會議開幕 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise/assemblee-nationale-constituante
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1789-national-assembly
+    type: founding
+    title: 國民議會成立
+    start: "1789-06-17"
+    place: eu.versailles
+    importance: 2
+    kid: 第三等級的代表宣布成立國民議會，主張議員代表全國。後來也有教士和貴族加入。
+    sources:
+      - 法國國民議會，制憲國民議會．6 月 17 日動議 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1789-tennis-court
+    type: politics
+    title: 網球場宣誓
+    start: "1789-06-20"
+    place: eu.versailles
+    importance: 2
+    kid: 代表進不了原來的會場，就到旁邊的室內球場。他們發誓，訂好憲法以前不解散。
+    sources:
+      - 法國國民議會，網球場宣誓 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1789-bastille
+    type: siege
+    title: 攻占巴士底監獄
+    start: "1789-07-14"
+    place: eu.bastille
+    importance: 1
+    kid: 巴黎民眾擔心國王派兵鎮壓，攻占存有火藥的巴士底監獄。這天後來成為法國國慶日。
+    sources:
+      - 法國國民議會，攻占巴士底監獄 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - name: 巴黎民眾
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1789-august-decrees
+    type: politics
+    title: 國民議會廢除封建特權
+    start: "1789-08-04"
+    place: eu.versailles
+    importance: 2
+    kid: 鄉村傳來反抗領主的消息，議員決定取消許多舊特權。有些原本要繳給領主的費用，仍得花錢贖回。
+    sources:
+      - 法國國民議會，8 月 4 日之夜．廢除特權議決 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1789-rights-of-man
+    type: politics
+    title: 《人權和公民權宣言》
+    start: "1789-08-26"
+    place: eu.versailles
+    importance: 1
+    kid: 議員宣告人生而自由、權利平等，法律應由人民共同制定。婦女與殖民地的人仍要為許多權利努力。
+    sources:
+      - 法國國民議會，《人權和公民權宣言》原文 https://questions.assemblee-nationale.fr/dyn/17/divers/texte_reference/02_reglement_assemblee_nationale.pdf#page=297
+    status: draft
+    sides:
+      - polity: eu.france
+    topics:
+      - power
+      - thought-arts
+  - id: eu.1789-october-march
+    type: politics
+    title: 婦女向凡爾賽進發
+    start: "1789-10-05"
+    place: eu.versailles
+    importance: 2
+    kid: 巴黎缺麵包，許多婦女走到凡爾賽向國王請願。隔天，王室搬到巴黎，民眾更能影響朝政。
+    sources:
+      - 法國國民議會，10 月 5、6 日凡爾賽事件 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1789-10-06"
+    sides:
+      - polity: eu.france
+  - id: eu.1791-polish-constitution
+    type: politics
+    title: 波蘭通過五三憲法
+    start: "1791-05-03"
+    place: eu.warsaw
+    importance: 2
+    kid: 波蘭立陶宛的議會修改國家制度，希望政府更能做事，也減少鄰國干涉。
+    sources:
+      - 拿破崙基金會《華沙公國》，1791 年五三憲法及四年議會 https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-duchy-of-warsaw/
+    status: draft
+    sides:
+      - polity: eu.commonwealth
+  - id: eu.1791-varennes
+    type: politics
+    title: 王室出逃受阻
+    start: "1791-06-20"
+    place: eu.varennes-en-argonne
+    importance: 2
+    kid: 路易十六一家悄悄離開巴黎，在瓦雷訥被認出並帶回。許多民眾從此對國王失去信任。
+    sources:
+      - 法國國民議會，國王出逃與瓦雷訥 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1791-06-21"
+    sides:
+      - polity: eu.france
+  - id: eu.1791-saint-domingue-revolt
+    type: politics
+    title: 聖多明哥奴隸起義
+    start: "1791-08-22"
+    place: eu.haiti-edge
+    importance: 2
+    kid: 加勒比海的聖多明哥，許多被奴役的人起而反抗種植園制度。這場革命最後帶來海地的獨立。
+    sources:
+      - 羅蘭・迪布瓦《新世界的復仇者》．1791 年北部起義
+    status: draft
+    sides:
+      - name: 法屬聖多明哥當局
+        team: 1
+      - name: 起義者
+        team: 2
+    detail: 事件發生於今海地北部。圖釘置於地圖西緣，代表圖外的加勒比海。
+  - id: eu.1791-constitution-1791
+    type: politics
+    title: 法國第一部成文憲法
+    start: "1791-09-03"
+    place: eu.paris
+    importance: 2
+    kid: 議會通過憲法，國王仍在位，但他的權力要受法律限制。投票權有性別和財產限制。
+    sources:
+      - 法國國民議會，1791 年憲法全文 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+    detail: 議會在 9 月 3 日定稿，路易十六於 9 月 13 日接受，9 月 14 日宣誓。
+  - id: eu.1791-avignon-annexation
+    type: politics
+    title: 亞維農與沃奈桑併入法國
+    start: "1791-09-14"
+    place: eu.avignon
+    importance: 2
+    kid: 地方居民就歸屬表態後，法國議會同意接收教宗原先管轄的亞維農和沃奈桑。
+    sources:
+      - 《議會檔案》1791 年 9 月 14 日亞維農與沃奈桑法令
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1792-jassy
+    type: alliance
+    title: 雅西條約
+    start: "1792-01-09"
+    place: eu.iasi
+    importance: 2
+    kid: 俄國與鄂圖曼帝國議和，兩國在這一帶以德涅斯特河為界。俄軍撤回河的東岸，雅西回到摩爾達維亞。
+    sources:
+      - 《雅西條約》第 3、4 條
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    detail: 俄國當時的儒略曆為 1791 年 12 月 29 日。
+  - id: eu.1792-war-austria
+    type: politics
+    title: 法國向奧地利宣戰
+    start: "1792-04-20"
+    place: eu.paris
+    importance: 1
+    kid: 法國議會和國王同意向奧地利開戰。有人想保衛革命，也有人希望戰爭能讓國王拿回權力。
+    sources:
+      - 法國國民議會，1792 年 4 月 20 日宣戰法令 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 2
+    detail: 宣戰對象原文為「波希米亞與匈牙利國王」，即哈布斯堡君主法蘭茲。
+  - id: eu.1792-war-polish-constitution
+    type: politics
+    title: 俄軍進入波蘭立陶宛
+    start: "1792-05-18"
+    place: eu.warsaw
+    importance: 2
+    kid: 反對新憲法的部分貴族求助俄國。俄軍越過邊界，波蘭立陶宛軍隊起而抵抗。
+    sources:
+      - 拿破崙基金會《華沙公國》，塔戈維查聯盟與 1792 年保衛憲法戰爭 https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-duchy-of-warsaw/
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+  - id: eu.1792-tuileries
+    type: battle
+    title: 杜樂麗宮遭攻占
+    start: "1792-08-10"
+    place: eu.paris
+    importance: 2
+    kid: 巴黎民眾和各地來的志願軍進攻王宮，守衛抵抗。議會暫停路易十六的王權，王室離開宮殿。
+    sources:
+      - 法國國民議會，1792 年 8 月 10 日王權停止 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - name: 巴黎民眾與志願軍
+        team: 1
+      - name: 王宮瑞士衛隊
+        team: 2
+  - id: eu.1792-september-massacres
+    type: politics
+    title: 九月屠殺
+    start: "1792-09-02"
+    place: eu.paris
+    importance: 2
+    kid: 巴黎傳出敵軍逼近的消息，有人闖進監獄殺害囚犯。受害者有神父、王室支持者，也有一般囚犯。
+    sources:
+      - 法國國民議會，革命年表．1792 年九月屠殺 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1792-09-06"
+    sides:
+      - name: 巴黎攻擊者
+        team: 1
+      - name: 監獄囚犯
+        team: 2
+  - id: eu.1792-valmy
+    type: battle
+    title: 瓦爾密戰役
+    start: "1792-09-20"
+    place: eu.valmy
+    importance: 1
+    kid: 普魯士軍朝巴黎推進。法軍在瓦爾密擋住聯軍，入侵的軍隊後來撤退，巴黎暫時解除威脅。
+    sources:
+      - 法國國民議會，革命年表．1792 年 9 月 20 日瓦爾密之戰 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 凱勒曼
+          - 迪穆里埃
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 布倫瑞克公爵
+        team: 2
+    winner: eu.france
+  - id: eu.1792-abolish-monarchy
+    type: politics
+    title: 國民公會廢除王制
+    start: "1792-09-21"
+    place: eu.paris
+    importance: 2
+    kid: 新選出的國民公會決定廢除王制。隔天起，公文開始採用共和元年的紀年。
+    sources:
+      - 法國國民議會，1792 年 9 月 21 日廢除王制法令 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1792-jemappes
+    type: battle
+    title: 熱馬普戰役
+    start: "1792-11-06"
+    place: eu.mons
+    importance: 2
+    kid: 迪穆里埃率法軍在熱馬普擊破奧軍防線。法軍隨後進入奧屬尼德蘭，控制布魯塞爾等城市。
+    sources:
+      - 《迪穆里埃將軍回憶錄》，1792 年熱馬普戰役
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 迪穆里埃
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 薩克森－特申公爵
+        team: 2
+    winner: eu.france
+  - id: eu.1792-savoy-annexation
+    type: politics
+    title: 薩伏依併入法國
+    start: "1792-11-27"
+    place: eu.paris
+    importance: 2
+    kid: 法軍進入薩伏依後，當地代表決議加入法國。國民公會通過合併，設立白朗峰省。
+    sources:
+      - 《議會檔案》1792 年 11 月 27 日合併薩伏依法令
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.savoy
+        team: 2
+  - id: eu.1793-nice-annexation
+    type: politics
+    title: 尼斯併入法國
+    start: 1793-01
+    place: eu.nice
+    importance: 2
+    kid: 法軍前一年進入尼斯。國民公會通過法令，把居民請求合併的尼斯地區納入法國。
+    sources:
+      - 《議會檔案》1793 年 1 月 31 日尼斯合併法令
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.savoy
+        team: 2
+    detail: 表決日為 1 月 31 日，日期欄記至月，完整日期見本說明。
+  - id: eu.1793-louis-xvi
+    type: death
+    title: 路易十六被處決
+    start: "1793-01-21"
+    place: eu.paris
+    importance: 1
+    kid: 國民公會裁定路易十六有罪，並投票判處死刑。國王在巴黎被處決，歐洲各國反對法國革命的聲音更強。
+    sources:
+      - 法國國民議會，國民公會審判路易十六 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1793-second-partition
+    type: politics
+    title: 第二、三次瓜分波蘭
+    start: "1793-01-23"
+    place: eu.warsaw
+    importance: 1
+    kid: 俄國和普魯士再分走波蘭立陶宛的大片土地。1795 年奧地利也加入瓜分，聯邦失去最後一塊領土。
+    sources:
+      - 德國歷史研究所，《波蘭三次瓜分》地圖 https://germanhistorydocs.org/en/the-holy-roman-empire-1648-1815/the-partitions-of-poland-1772-1795
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+    detail: 本卡以俄普第二次瓜分協議為起點，俄曆為 1 月 12 日。1795 年 10 月 24 日三國最後協議另有事件卡，地圖分兩次換色。
+  - id: eu.1793-vendee-uprising
+    type: politics
+    title: 旺代戰爭爆發
+    start: "1793-03-11"
+    place: eu.cholet
+    importance: 2
+    kid: 徵兵令在法國西部引發抵抗。當地也有人反對政府改變教會和王室制度，衝突很快擴大。
+    sources:
+      - 尚－克萊芒・馬丁《旺代戰爭 1793–1800》．1793 年 3 月起事
+    status: draft
+    sides:
+      - name: 旺代起義者
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1793-neerwinden
+    type: battle
+    title: 內爾溫登戰役
+    start: "1793-03-18"
+    place: eu.neerwinden
+    importance: 2
+    kid: 奧軍擊退迪穆里埃的法軍，收回先前失去的奧屬尼德蘭。迪穆里埃不久後離開法軍。
+    sources:
+      - 《迪穆里埃將軍回憶錄》，1793 年內爾溫登戰役
+    status: draft
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 科堡親王
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 迪穆里埃
+        team: 2
+    winner: eu.austria
+  - id: eu.1793-constitution-1793
+    type: politics
+    title: 法國通過 1793 年憲法
+    start: "1793-06-24"
+    place: eu.paris
+    importance: 2
+    kid: 國民公會通過新憲法，擴大男性的投票權。戰時政府隨後把憲法擱置，沒有照它治理。
+    sources:
+      - 法國國民議會，1793 年憲法全文 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1793-levee-en-masse
+    type: politics
+    title: 國民公會下令全民動員
+    start: "1793-08-23"
+    place: eu.paris
+    importance: 2
+    kid: 為了應付戰爭，法國要求年輕男子入伍，也要其他人準備衣物、糧食或照顧傷患。
+    sources:
+      - 《議會檔案》1793 年 8 月 23 日全民動員法令
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1793-sonthonax
+    type: politics
+    title: 聖多明哥北部廢奴
+    start: "1793-08-29"
+    place: eu.haiti-edge
+    importance: 2
+    kid: 在起義和戰爭持續之時，法國專員桑托納克斯宣布聖多明哥北部的奴隸獲得自由。
+    sources:
+      - 法國國家檔案館與文化部，桑托納克斯 1793 年 8 月 29 日解放公告 https://www.culture.gouv.fr/content/download/310540/file/20220511_DP-AN_Decret-abolition-esclavage.pdf
+    status: draft
+    sides:
+      - name: 法屬聖多明哥當局
+    detail: 事件發生於今海地北部；圖釘為地圖西緣的圖外指示。
+  - id: eu.1793-terror-thermidor
+    type: politics
+    title: 恐怖統治與羅伯斯庇爾倒台
+    start: "1793-09-05"
+    place: eu.paris
+    importance: 1
+    kid: 革命政府加強逮捕和審判，很多人因被認作敵人而失去自由或性命。隔年，議員逮捕羅伯斯庇爾，他遭處決。
+    sources:
+      - 法國國民議會，革命年表．1793 年 9 月 5 日與 1794 年熱月九日 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1794-07-28"
+    sides:
+      - polity: eu.france
+    detail: 以巴黎代表要求強化非常措施的 9 月 5 日開場。恐怖統治的起界有不同分法，並無公會在該日正式通過「恐怖成為每日議程」的法令。
+  - id: eu.1793-suspects-law
+    type: politics
+    title: 《嫌疑犯法》
+    start: "1793-09-17"
+    place: eu.paris
+    importance: 2
+    kid: 國民公會擴大可以拘捕的對象。許多人只因身分、言論或被懷疑反對革命，就可能入獄。
+    sources:
+      - 《議會檔案》1793 年 9 月 17 日《嫌疑犯法》
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1793-toulon
+    type: siege
+    title: 土倫圍城
+    start: "1793-09-18"
+    place: eu.toulon
+    importance: 2
+    kid: 土倫的王黨和反對巴黎政府的人請英西艦隊進港。共和軍包圍土倫，最後迫使艦隊撤走。
+    sources:
+      - 拿破崙《通信全集》第一卷．土倫戰事
+    status: draft
+    end: "1793-12-19"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.britain
+        team: 2
+      - polity: eu.spain
+        team: 2
+      - name: 土倫王黨
+        team: 2
+    winner: eu.france
+  - id: eu.1793-marie-antoinette
+    type: death
+    title: 瑪麗・安東妮走上審判台
+    start: "1793-10-16"
+    place: eu.paris
+    importance: 2
+    kid: 王后瑪麗・安東妮在革命法庭受審。法庭判她有罪，她在巴黎被處決。
+    sources:
+      - 法國國家檔案館，革命法庭審判瑪麗・安東妮卷宗
+    status: draft
+    sides:
+      - polity: eu.france
+    detail: 審判於 10 月 14 日開庭，10 月 16 日判決與處刑。
+  - id: eu.1794-abolition
+    type: politics
+    title: 法國首次廢除殖民地奴隸制
+    start: "1794-02-04"
+    place: eu.paris
+    importance: 2
+    kid: 聖多明哥的代表在國民公會發言後，議員宣布廢除殖民地的奴隸制度。各地能否立刻實行，還要看當地局勢。
+    sources:
+      - 法國國民議會與國家檔案館，國民公會共和二年雨月十六日第 2262 號法令 https://www2.assemblee-nationale.fr/14/evenements/2016/abolition-de-l-esclavage-1794-et-1848/1794-la-premiere-abolition
+    status: draft
+    sides:
+      - polity: eu.france
+    topics:
+      - power
+      - thought-arts
+  - id: eu.1794-kosciuszko
+    type: politics
+    title: 柯斯丘什科在克拉科夫起事
+    start: "1794-03-24"
+    place: eu.krakow
+    importance: 2
+    kid: 柯斯丘什科在市集廣場宣誓，號召大家抵抗瓜分。農民和城鎮居民也加入他的隊伍。
+    sources:
+      - 拿破崙基金會《華沙公國》，柯斯丘什科 1794 年 3 月 24 日起義宣言 https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-duchy-of-warsaw/
+    status: draft
+    sides:
+      - polity: eu.commonwealth
+        team: 1
+      - polity: eu.russia
+        team: 2
+      - polity: eu.prussia
+        team: 2
+  - id: eu.1794-corsica-kingdom
+    type: founding
+    title: 英科西嘉王國成立
+    start: "1794-06-19"
+    place: eu.bastia
+    importance: 2
+    kid: 科西嘉部分領袖請英國協助趕走法軍。島上的會議推舉喬治三世為國王，兩年後法國恢復統治。
+    sources:
+      - 1794 年 6 月 19 日《科西嘉憲法》；英國國家檔案館，吉爾伯特・艾略特任總督檔案
+    status: draft
+    sides:
+      - polity: eu.corsica-kingdom
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1794-fleurus
+    type: battle
+    title: 弗勒呂斯戰役
+    start: "1794-06-26"
+    place: eu.fleurus
+    importance: 2
+    kid: 法軍在弗勒呂斯擊退奧軍，重新控制奧屬尼德蘭。法軍還用氣球在空中觀察戰場。
+    sources:
+      - 法國陸軍博物館，弗勒呂斯戰役與觀測氣球史料
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 儒爾當
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 科堡親王
+        team: 2
+    winner: eu.france
+  - id: eu.1794-thermidor
+    type: politics
+    title: 國民公會逮捕羅伯斯庇爾
+    start: "1794-07-27"
+    place: eu.paris
+    importance: 2
+    kid: 國民公會表決逮捕羅伯斯庇爾和他的同伴。他們隔天被處決，革命政府的統治方式開始改變。
+    sources:
+      - 法國國民議會，國民公會共和二年熱月九日會議 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    end: "1794-07-28"
+    sides:
+      - polity: eu.france
+  - id: eu.1795-batavian-republic
+    type: founding
+    title: 巴達維亞共和國成立
+    start: "1795-01-19"
+    place: eu.amsterdam
+    importance: 2
+    kid: 法軍進入荷蘭，執政逃到英國。荷蘭改革者建立共和國，與法國結盟。
+    sources:
+      - 荷蘭國家檔案館，1795 年巴達維亞革命與新政權文件
+    status: draft
+    sides:
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.france
+        team: 1
+  - id: eu.1795-courland
+    type: politics
+    title: 庫爾蘭併入俄國
+    start: "1795-03-28"
+    place: eu.jelgava
+    importance: 3
+    kid: 掌管庫爾蘭的公爵把統治權交給俄國。今拉脫維亞西部的庫爾蘭從此成為俄國的一部分。
+    sources:
+      - 拉脫維亞國家百科全書，彼得・馮・比隆與 1795 年庫爾蘭轉讓
+    status: draft
+    sides:
+      - polity: eu.courland
+        team: 1
+      - polity: eu.russia
+        team: 2
+    detail: 俄曆 3 月 17 日。
+  - id: eu.1795-hague-treaty
+    type: alliance
+    title: 海牙條約
+    start: "1795-05-16"
+    place: eu.the-hague
+    importance: 2
+    kid: 巴達維亞與法國締結同盟，還把馬斯垂克等地交給法國。新共和國要負擔賠款和駐軍費用。
+    sources:
+      - 1795 年《海牙條約》法荷文本
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+  - id: eu.1795-constitution-1795
+    type: politics
+    title: 共和三年憲法
+    start: "1795-08-22"
+    place: eu.paris
+    importance: 2
+    kid: 法國設立兩個議院，由五名督政官主持政府。新制度想避免權力落在一個人手上。
+    sources:
+      - 法國國民議會，共和三年憲法全文 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1795-belgium-annexation
+    type: politics
+    title: 法國兼併奧屬尼德蘭與列日
+    start: "1795-10-01"
+    place: eu.brussels
+    importance: 2
+    kid: 國民公會把已由法軍控制的奧屬尼德蘭和列日列入法國。這些地方改按法國的省制管理。
+    sources:
+      - 《議會檔案》共和四年葡月九日合併比利時與列日法令
+    status: draft
+    sides:
+      - polity: eu.france
+  - id: eu.1795-third-partition
+    type: politics
+    title: 第三次瓜分的最終協議
+    start: "1795-10-24"
+    place: eu.saint-petersburg
+    importance: 2
+    kid: 俄國、普魯士和奧地利分掉聯邦剩餘的領土。華沙歸普魯士，克拉科夫歸奧地利。
+    sources:
+      - 拿破崙基金會《華沙公國》，1795 年 10 月 24 日第三次瓜分協議 https://www.napoleon.org/en/history-of-the-two-empires/close-up/a-close-up-on-the-duchy-of-warsaw/
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.commonwealth
+        team: 2
+    detail: 俄曆 10 月 13 日。國王斯坦尼斯瓦夫二世於 11 月 25 日退位。
+  - id: eu.1796-first-italian-campaign
+    type: politics
+    title: 拿破崙遠征義大利
+    start: "1796-03-27"
+    place: eu.nice
+    importance: 1
+    kid: 拿破崙到尼斯接掌法軍，接連打退薩丁尼亞和奧地利軍隊。法國扶助義大利部分地區建立共和國。
+    sources:
+      - 拿破崙《通信全集》第一卷．第一次義大利戰役年表
+    status: draft
+    end: "1797-10-17"
+    sides:
+      - polity: eu.france
+        leaders: [拿破崙・波拿巴]
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.savoy
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.nice
+          - eu.albenga
+          - eu.montenotte
+          - eu.dego
+          - eu.acqui-terme
+        start: "1796-04-10"
+        end: "1796-04-17"
+  - id: eu.1796-milan-entry
+    type: politics
+    title: 法軍進入米蘭
+    start: "1796-05-15"
+    place: eu.mediolanum
+    importance: 2
+    kid: 法軍接管米蘭，後來在當地協助建立新政府。附近的曼圖亞要塞仍由奧軍防守。
+    sources:
+      - 拿破崙《通信全集》第一卷．1796 年 5 月米蘭
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 2
+  - id: eu.1797-cispadane
+    type: founding
+    title: 波河此岸共和國採用三色旗
+    start: "1797-01-07"
+    place: eu.reggio-emilia
+    importance: 2
+    kid: 波河以南幾座城市的代表在雷焦艾米利亞開會，為新共和國採用綠、白、紅三色旗。
+    sources:
+      - 義大利眾議院，1797 年 1 月 7 日三色旗決議
+    status: draft
+    sides:
+      - polity: eu.cispadane
+    detail: 波河此岸共和國在 1796 年 10 月已有結盟議會，12 月底的會議集中建立新政府。
+  - id: eu.1797-rivoli
+    type: battle
+    title: 里沃利戰役
+    start: "1797-01-14"
+    place: eu.rivoli
+    importance: 2
+    kid: 法軍在里沃利攔下再次想救援曼圖亞的奧軍。曼圖亞的守軍很快就得談投降。
+    sources:
+      - 拿破崙《通信全集》第一卷．里沃利戰役
+    status: draft
+    end: "1797-01-15"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 阿爾文齊
+        team: 2
+    winner: eu.france
+  - id: eu.1797-mantua
+    type: surrender
+    title: 曼圖亞守軍投降
+    start: "1797-02-02"
+    place: eu.mantua
+    importance: 2
+    kid: 數次援軍都沒能救出曼圖亞。糧食不足的奧軍交出要塞，法軍取得義大利北部的重要據點。
+    sources:
+      - 拿破崙《通信全集》第一卷．曼圖亞投降
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 2
+  - id: eu.1797-tolentino
+    type: alliance
+    title: 托倫蒂諾條約
+    start: "1797-02-19"
+    place: eu.tolentino
+    importance: 2
+    kid: 教宗在法軍壓力下同意交出波隆那、費拉拉和羅馬涅，還要交付賠款與藝術品。
+    sources:
+      - 1797 年《托倫蒂諾條約》第 6–8 條與藝術品條款
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.papal
+        team: 1
+  - id: eu.1797-venice-ends
+    type: politics
+    title: 威尼斯共和國結束
+    start: "1797-05-12"
+    place: eu.venice
+    importance: 2
+    kid: 法軍逼近時，威尼斯大議會表決放棄舊政制，由臨時市政當局接管。威尼斯數百年的共和政體走到終點。
+    sources:
+      - 威尼斯國家檔案館，1797 年 5 月 12 日大議會決議
+    status: draft
+    sides:
+      - polity: eu.venice
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1797-ligurian-republic
+    type: founding
+    title: 利古里亞共和國成立
+    start: "1797-06-06"
+    place: eu.genoa
+    importance: 2
+    kid: 在法國的壓力下，熱那亞改由臨時政府管理，隨後建立以熱那亞為中心的利古里亞共和國。
+    sources:
+      - 1797 年 6 月 6 日《蒙泰貝洛公約》
+    status: draft
+    sides:
+      - polity: eu.ligurian
+        team: 1
+      - polity: eu.france
+        team: 1
+  - id: eu.1797-cisalpine
+    type: founding
+    title: 阿爾卑斯山南共和國成立
+    start: "1797-06-29"
+    place: eu.mediolanum
+    importance: 2
+    kid: 法國支持在米蘭建立共和國。同年夏天，波河此岸共和國併入，新共和國擴展到波河南岸。
+    sources:
+      - 拿破崙基金會，義大利第一戰役年表．阿爾卑斯山南共和國成立 https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur/
+    status: draft
+    sides:
+      - polity: eu.napoleonic-italy
+        team: 1
+      - polity: eu.france
+        team: 1
+  - id: eu.1797-campo-formio
+    type: alliance
+    title: 坎波福爾米奧條約
+    start: "1797-10-17"
+    place: eu.campoformido
+    importance: 2
+    kid: 奧地利承認法國占有原奧屬尼德蘭，並接收威尼斯及達爾馬提亞等舊威尼斯領地。
+    sources:
+      - 《坎波福爾米奧條約》第 3、5、6、8 條 https://www.napoleon-series.org/research/government/diplomatic/c_campoformio1.html
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 1
+    detail: 條約地名為 Campo Formio，簽署通常定位於附近的帕薩里亞諾別墅。地點標示條約所名之城。

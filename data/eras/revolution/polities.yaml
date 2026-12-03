@@ -1,0 +1,1285 @@
+polities:
+  - id: eu.britain
+    name: 英國
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 大不列顛王國
+        flag: 英
+      - from: "1801-01-01"
+        name: 大不列顛與愛爾蘭聯合王國
+        flag: 英
+    status: draft
+    kid: 英國曾與多個歐洲國家聯手對抗法國，也靠海軍保護海上貿易。
+    leaders:
+      - name: 喬治三世
+        from: 1789-05
+        title: 國王
+    capitals:
+      - place: eu.londinium
+        from: 1789-05
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 丹麥－挪威
+        flag: 丹
+      - from: "1814-01-14"
+        name: 丹麥王國
+        flag: 丹
+    status: draft
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 瑞典王國
+        flag: 瑞典
+    status: draft
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+    capitals:
+      - place: eu.lisbon
+        from: 1789-05
+        to: "1807-11-29"
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+    leaders:
+      - name: 查理四世
+        from: 1789-05
+        to: "1808-03-19"
+      - name: 斐迪南七世
+        from: "1808-03-19"
+        to: "1808-05-06"
+      - name: 斐迪南七世
+        from: "1813-12-11"
+    capitals:
+      - place: eu.madrid
+        from: 1789-05
+        to: "1808-12-04"
+      - place: eu.gades
+        from: 1810-02
+        to: 1813-06
+      - place: eu.madrid
+        from: 1813-06
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 法蘭西王國
+        flag: 法
+      - from: "1792-09-22"
+        name: 法蘭西第一共和國
+        flag: 法
+      - from: "1804-05-18"
+        name: 法蘭西第一帝國
+        flag: 法
+      - from: "1814-04-06"
+        name: 法蘭西王國
+        flag: 法
+      - from: "1815-03-20"
+        name: 法蘭西第一帝國
+        flag: 法
+      - from: "1815-07-08"
+        name: 法蘭西王國
+        flag: 法
+    status: draft
+    kid: 法國歷經革命、共和、帝國與王室復辟。各政體共用法國的顏色，旗子上的國號隨時期改變。
+    leaders:
+      - name: 路易十六
+        from: 1789-05
+        to: "1792-08-10"
+        title: 國王
+      - name: 國民公會
+        from: "1792-09-21"
+        to: "1795-11-02"
+      - name: 督政府
+        from: "1795-11-02"
+        to: "1799-11-09"
+      - name: 拿破崙・波拿巴
+        from: "1799-12-13"
+        to: "1804-05-18"
+        title: 第一執政
+      - name: 拿破崙一世
+        from: "1804-05-18"
+        to: "1814-04-06"
+        title: 皇帝
+      - name: 路易十八
+        from: "1814-04-06"
+        to: "1815-03-20"
+        title: 國王
+      - name: 拿破崙一世
+        from: "1815-03-20"
+        to: "1815-06-22"
+        title: 皇帝
+      - name: 路易十八
+        from: "1815-07-08"
+        title: 國王
+    capitals:
+      - place: eu.versailles
+        from: 1789-05
+        to: "1789-10-06"
+      - place: eu.paris
+        from: "1789-10-06"
+  - id: eu.savoy
+    name: 薩伏依
+    flag: 薩
+    color: "#7D6BCD"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 薩丁尼亞王國
+        flag: 薩
+    status: draft
+    leaders:
+      - name: 維托里奧・阿梅迪奧三世
+        from: 1789-05
+        to: "1796-10-16"
+      - name: 卡洛・埃馬努埃萊四世
+        from: "1796-10-16"
+        to: "1802-06-04"
+      - name: 維托里奧・埃馬努埃萊一世
+        from: "1802-06-04"
+    capitals:
+      - place: eu.turin
+        from: 1789-05
+        to: "1798-12-09"
+      - place: eu.cagliari
+        from: 1799-03
+        to: "1814-05-30"
+      - place: eu.turin
+        from: "1814-05-30"
+  - id: eu.genoa
+    name: 熱那亞共和國
+    flag: 熱
+    color: "#466C3D"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1797-06-06"
+    status: draft
+  - id: eu.hre
+    name: 神聖羅馬帝國
+    flag: 神
+    color: "#B99F62"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1806-08-06"
+    status: draft
+  - id: eu.austria
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 哈布斯堡君主國
+        flag: 奧
+      - from: "1804-08-11"
+        name: 奧地利帝國
+        flag: 奧
+    status: draft
+    leaders:
+      - name: 約瑟夫二世
+        from: 1789-05
+        to: "1790-02-20"
+      - name: 利奧波德二世
+        from: "1790-02-20"
+        to: "1792-03-01"
+      - name: 法蘭茲
+        from: "1792-03-01"
+    capitals:
+      - place: eu.vienna
+        from: 1789-05
+  - id: eu.bavaria
+    name: 巴伐利亞
+    flag: 巴伐
+    color: "#51AADD"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 巴伐利亞選侯國
+        flag: 巴伐
+      - from: "1806-01-01"
+        name: 巴伐利亞王國
+        flag: 巴伐
+    status: draft
+  - id: eu.saxony
+    name: 薩克森
+    flag: 薩克
+    color: "#5AAA31"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 薩克森選侯國
+        flag: 薩克
+      - from: "1806-12-11"
+        name: 薩克森王國
+        flag: 薩克
+    status: draft
+  - id: eu.prussia
+    name: 布蘭登堡－普魯士
+    flag: 普
+    color: "#28328A"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 普魯士王國
+        flag: 普
+    status: draft
+    leaders:
+      - name: 腓特烈・威廉二世
+        from: 1789-05
+        to: "1797-11-16"
+      - name: 腓特烈・威廉三世
+        from: "1797-11-16"
+    capitals:
+      - place: eu.berlin
+        from: 1789-05
+  - id: eu.hanover
+    name: 漢諾威
+    flag: 漢
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 漢諾威選侯國
+        flag: 漢
+      - from: 1814-10
+        name: 漢諾威王國
+        flag: 漢
+    status: draft
+  - id: eu.brunswick
+    name: 布倫瑞克
+    flag: 布瑞
+    color: "#6C4F3D"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.hesse-kassel
+    name: 黑森－卡塞爾
+    flag: 黑卡
+    color: "#AA315A"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: "1803-05-15"
+        name: 黑森選侯國
+        flag: 黑卡
+    status: draft
+  - id: eu.hesse-darmstadt
+    name: 黑森－達姆施塔特
+    flag: 黑達
+    color: "#96D56D"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: "1806-08-13"
+        name: 黑森大公國
+        flag: 黑達
+    status: draft
+  - id: eu.wurttemberg
+    name: 符騰堡
+    flag: 符
+    color: "#264B82"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 符騰堡公國
+        flag: 符
+      - from: "1803-02-25"
+        name: 符騰堡選侯國
+        flag: 符
+      - from: "1806-01-01"
+        name: 符騰堡王國
+        flag: 符
+    status: draft
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.grisons
+    name: 格勞賓登三同盟
+    flag: 格盟
+    color: "#5B45C9"
+    kind: court
+    active:
+      from: 1789-05
+      to: 1799-05
+    status: draft
+  - id: eu.geneva
+    name: 日內瓦共和國
+    flag: 日瓦
+    color: "#31AA31"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1815-05-19"
+    status: draft
+  - id: eu.papal
+    name: 教宗國
+    flag: 教
+    color: "#B26DD5"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+    leaders:
+      - name: 庇護六世
+        from: 1789-05
+        to: "1799-08-29"
+      - name: 庇護七世
+        from: "1800-03-14"
+    capitals:
+      - place: eu.rome
+        from: 1789-05
+        to: "1798-02-15"
+      - place: eu.rome
+        from: 1800-07
+        to: "1809-06-10"
+      - place: eu.rome
+        from: "1814-05-24"
+  - id: eu.venice
+    name: 威尼斯共和國
+    flag: 威
+    color: "#169885"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1797-06-28"
+    status: draft
+  - id: eu.florence
+    name: 佛羅倫斯－托斯卡尼
+    flag: 托
+    color: "#773131"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 托斯卡尼大公國
+        flag: 托
+    status: draft
+  - id: eu.lucca
+    name: 盧卡
+    flag: 盧卡
+    color: "#382682"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 盧卡共和國
+        flag: 盧卡
+      - from: "1805-06-23"
+        name: 盧卡及皮翁比諾公國
+        flag: 盧卡
+      - from: "1815-06-09"
+        name: 盧卡公國
+        flag: 盧卡
+    status: draft
+  - id: eu.ferrara
+    name: 費拉拉－摩德納
+    flag: 摩德
+    color: "#AA5A31"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 摩德納公國
+        flag: 摩德
+    status: draft
+  - id: eu.parma
+    name: 帕爾馬公國
+    flag: 帕
+    color: "#79C893"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.naples
+    name: 那不勒斯王國
+    flag: 那
+    color: "#C0D56D"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.sicily
+    name: 西西里王國
+    flag: 西西
+    color: "#3D3D6C"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.commonwealth
+    name: 波蘭立陶宛聯邦
+    flag: 波立
+    color: "#A63F6E"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1795-10-24"
+    status: draft
+    leaders:
+      - name: 斯坦尼斯瓦夫二世
+        from: 1789-05
+        to: "1795-10-24"
+    capitals:
+      - place: eu.warsaw
+        from: 1789-05
+  - id: eu.courland
+    name: 庫爾蘭公國
+    flag: 庫
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1795-03-28"
+    status: draft
+  - id: eu.russia
+    name: 俄羅斯
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 俄羅斯帝國
+        flag: 俄
+    status: draft
+    leaders:
+      - name: 葉卡捷琳娜二世
+        from: 1789-05
+        to: "1796-11-17"
+      - name: 保羅一世
+        from: "1796-11-17"
+        to: "1801-03-24"
+      - name: 亞歷山大一世
+        from: "1801-03-24"
+    capitals:
+      - place: eu.saint-petersburg
+        from: 1789-05
+  - id: eu.ragusa
+    name: 拉古薩共和國
+    flag: 拉古
+    color: "#A16DD5"
+    kind: court
+    active:
+      from: 1789-05
+      to: 1808-02
+    status: draft
+  - id: eu.wallachia
+    name: 瓦拉幾亞
+    flag: 瓦
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.moldavia
+    name: 摩爾達維亞
+    flag: 摩
+    color: "#4D34B2"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.ottoman
+    name: 鄂圖曼
+    flag: 鄂
+    color: "#8A5428"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 鄂圖曼帝國
+        flag: 鄂
+    status: draft
+    capitals:
+      - place: eu.constantinople
+        from: 1789-05
+  - id: eu.hospital
+    name: 醫院騎士團
+    flag: 醫
+    color: "#6D96D5"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1798-06-12"
+    status: draft
+  - id: eu.morocco
+    name: 摩洛哥（阿拉維王朝）
+    flag: 摩國
+    color: "#B97937"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.algiers
+    name: 阿爾及爾攝政領
+    flag: 阿攝
+    color: "#6C3D64"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.tunis
+    name: 突尼斯自治政權
+    flag: 突
+    color: "#D56DAB"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.tripoli
+    name: 的黎波里攝政領
+    flag: 的黎
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.imereti
+    name: 伊梅列季王國
+    flag: 伊梅
+    color: "#4560C9"
+    kind: court
+    active:
+      from: 1789-05
+      to: 1810-02
+    status: draft
+  - id: eu.kartli-kakheti
+    name: 卡特利－卡赫季王國
+    flag: 卡赫
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1801-09-24"
+    status: draft
+  - id: eu.abkhazia-principality
+    name: 阿布哈茲公國
+    flag: 阿布
+    color: "#966DD5"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.erivan
+    name: 葉里溫汗國
+    flag: 葉
+    color: "#623D6C"
+    kind: court
+    active:
+      from: 1789-05
+    status: draft
+  - id: eu.baku-khanate
+    name: 巴庫汗國
+    flag: 巴庫
+    color: "#45C95B"
+    kind: court
+    active:
+      from: 1789-05
+      to: 1806-10
+    status: draft
+  - id: eu.derbent-khanate
+    name: 傑爾賓特汗國
+    flag: 傑汗
+    color: "#D5966D"
+    kind: court
+    active:
+      from: 1789-05
+      to: 1806-07
+    status: draft
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CF6A1A"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 荷蘭聯省共和國
+        flag: 荷
+      - from: "1795-01-19"
+        name: 巴達維亞共和國
+        flag: 荷
+      - from: "1806-06-05"
+        name: 荷蘭王國（波拿巴王朝）
+        flag: 荷
+      - from: 1813-12
+        name: 荷蘭聯合主權公國
+        flag: 荷
+      - from: "1815-03-16"
+        name: 荷蘭聯合王國
+        flag: 荷
+    status: draft
+    leaders:
+      - name: 威廉五世
+        from: 1789-05
+        to: "1795-01-19"
+        title: 執政
+      - name: 路易・波拿巴
+        from: "1806-06-05"
+        to: "1810-07-01"
+        title: 國王
+      - name: 威廉一世
+        from: 1813-12
+        to: "1815-03-16"
+        title: 主權親王
+      - name: 威廉一世
+        from: "1815-03-16"
+        title: 國王
+    capitals:
+      - place: eu.the-hague
+        from: 1789-05
+        to: 1808-04
+      - place: eu.amsterdam
+        from: 1808-04
+        to: "1810-07-09"
+      - place: eu.the-hague
+        from: 1813-11
+  - id: eu.valais
+    name: 瓦萊共和政權
+    flag: 瓦萊
+    color: "#C06DD5"
+    kind: court
+    active:
+      from: 1789-05
+      to: "1815-08-04"
+    status: draft
+  - id: eu.baden
+    name: 巴登
+    flag: 巴登
+    color: "#D56DC0"
+    kind: court
+    active:
+      from: 1789-05
+    identities:
+      - from: 1789-05
+        name: 巴登侯國
+        flag: 巴登
+      - from: "1803-02-25"
+        name: 巴登選侯國
+        flag: 巴登
+      - from: "1806-08-13"
+        name: 巴登大公國
+        flag: 巴登
+    status: draft
+  - id: eu.corsica-kingdom
+    name: 英科西嘉王國
+    flag: 科西
+    color: "#A88463"
+    kind: court
+    active:
+      from: "1794-06-19"
+      to: 1796-10
+    sources:
+      - 1794 年《科西嘉憲法》
+    status: draft
+    leaders:
+      - name: 喬治三世
+        from: "1794-06-19"
+        title: 國王
+  - id: eu.lombardy-admin
+    name: 法軍治下倫巴底行政總署
+    flag: 倫署
+    color: "#B859AF"
+    kind: court
+    active:
+      from: "1796-05-19"
+      to: "1797-06-29"
+    sources:
+      - 義大利國家檔案館，倫巴底行政總署與軍事行政局沿革 https://sias-archivi.cultura.gov.it/cgi-bin/pagina.pl?Chiave=73707&TipoPag=prodente
+    status: draft
+    identities:
+      - from: "1796-05-19"
+        name: 法軍治下倫巴底軍事行政局
+        flag: 倫署
+      - from: "1796-08-25"
+        name: 法軍治下倫巴底行政總署
+        flag: 倫署
+    kid: 法軍解散奧地利設在米蘭的機關，先設軍事行政局，再把民政交給倫巴底行政總署。
+  - id: eu.cispadane
+    name: 波河此岸共和國
+    flag: 波此
+    color: "#B4862E"
+    kind: court
+    active:
+      from: 1796-12
+      to: 1797-07
+    sources:
+      - 雷焦艾米利亞 1796–1797 年代表會議與《托倫蒂諾條約》
+    status: draft
+    capitals:
+      - place: eu.bologna
+        from: 1797-01
+  - id: eu.bergamo-republic
+    name: 貝加莫共和國
+    flag: 貝加
+    color: "#A36C43"
+    kind: court
+    active:
+      from: "1797-03-13"
+      to: "1797-07-08"
+    sources:
+      - 貝加莫國家檔案館，《塞里奧省》檔案指南 https://asbergamo.cultura.gov.it/fileadmin/risorse/Inventari/Dipartimento_del_Serio.pdf
+    status: draft
+  - id: eu.venice-provisional
+    name: 威尼斯臨時市政政府
+    flag: 威市
+    color: "#169885"
+    kind: court
+    active:
+      from: "1797-05-12"
+      to: 1798-01
+    sources:
+      - 威尼斯國家檔案館，1797 年臨時市政政府會議文件
+    status: draft
+  - id: eu.ligurian
+    name: 利古里亞共和國
+    flag: 利共
+    color: "#466C3D"
+    kind: court
+    active:
+      from: "1797-06-06"
+      to: "1805-06-04"
+    sources:
+      - 1797 年《蒙泰貝洛公約》
+    status: draft
+  - id: eu.napoleonic-italy
+    name: 阿爾卑斯山南共和國
+    flag: 山南
+    color: "#63A456"
+    kind: court
+    active:
+      from: "1797-06-29"
+      to: "1814-04-23"
+    sources:
+      - 1797 年阿爾卑斯山南共和國憲法；1802 年義大利共和國憲法；1805 年義大利王國首份憲章
+    status: draft
+    identities:
+      - from: "1802-01-26"
+        name: 義大利共和國
+        flag: 義共
+      - from: "1805-03-17"
+        name: 義大利王國
+        flag: 義
+    leaders:
+      - name: 拿破崙・波拿巴
+        from: "1802-01-26"
+        to: "1805-03-17"
+        title: 總統
+      - name: 拿破崙一世
+        from: "1805-03-17"
+        to: "1814-04-23"
+        title: 國王
+    capitals:
+      - place: eu.mediolanum
+        from: "1797-06-29"
+        to: "1799-04-28"
+      - place: eu.mediolanum
+        from: "1800-06-15"
+        to: 1814-04
+  - id: eu.roman-republic
+    name: 羅馬共和國
+    flag: 羅共
+    color: "#AA7042"
+    kind: court
+    active:
+      from: "1798-02-15"
+      to: "1799-09-30"
+    sources:
+      - 1798 年 2 月 15 日《羅馬人民主權公告》
+    status: draft
+  - id: eu.helvetic
+    name: 赫爾維蒂共和國
+    flag: 赫共
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: "1798-04-12"
+      to: "1803-02-19"
+    status: draft
+    capitals:
+      - place: eu.aarau
+        from: "1798-04-12"
+        to: 1798-09
+      - place: eu.lucerne
+        from: 1798-09
+        to: 1799-05
+      - place: eu.bern
+        from: 1799-05
+        to: "1803-02-19"
+  - id: eu.piedmont
+    name: 皮埃蒙特臨時政府
+    flag: 皮蒙
+    color: "#844270"
+    kind: court
+    active:
+      from: "1798-12-09"
+      to: "1802-09-11"
+    sources:
+      - 共和十年果月二十四日元老院法令；查爾斯・艾斯戴爾《法國戰爭 1792–1815》
+    status: draft
+    identities:
+      - from: "1800-06-15"
+        name: 皮埃蒙特軍政政府
+        flag: 皮蒙
+  - id: eu.parthenopean
+    name: 帕德諾珀共和國
+    flag: 帕共
+    color: "#E39155"
+    kind: court
+    active:
+      from: "1799-01-23"
+      to: "1799-06-13"
+    sources:
+      - 葛羅齊《1799 年那不勒斯革命》
+    status: draft
+  - id: eu.septinsular
+    name: 七島共和國
+    flag: 七島
+    color: "#6DD596"
+    kind: court
+    active:
+      from: "1800-03-21"
+      to: "1807-07-07"
+    status: draft
+  - id: eu.kingdom-etruria
+    name: 伊特魯里亞王國
+    flag: 伊特
+    color: "#9D4F48"
+    kind: court
+    active:
+      from: 1801-06
+      to: 1807-12
+    sources:
+      - 1801 年《阿蘭胡埃斯條約》
+    status: draft
+  - id: eu.salzburg-electorate
+    name: 薩爾斯堡選侯國
+    flag: 薩選
+    color: "#914B65"
+    kind: court
+    active:
+      from: "1803-02-25"
+      to: "1805-12-26"
+    sources:
+      - 1803 年《帝國代表會議主要決議》第 1 條
+    status: draft
+  - id: eu.nassau-orange
+    name: 奧蘭治－拿騷領
+    flag: 拿奧
+    color: "#667A3B"
+    kind: court
+    active:
+      from: "1803-02-25"
+      to: ~1806-10
+    sources:
+      - 1803 年《帝國代表會議主要決議》第 12 條
+    status: draft
+  - id: eu.regensburg
+    name: 雷根斯堡親王國
+    flag: 雷堡
+    color: "#747B48"
+    kind: court
+    active:
+      from: "1803-02-25"
+      to: ~1810-05
+    sources:
+      - 1803 年《帝國代表會議主要決議》第 25 條
+    status: draft
+  - id: eu.serbia-uprising
+    name: 塞爾維亞起義政權
+    flag: 塞義
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: "1804-02-15"
+      to: 1813-10
+    sources:
+      - 塞爾維亞歷史博物館，第一次塞爾維亞起義史料
+    status: draft
+    leaders:
+      - name: 卡拉喬爾傑
+        from: "1804-02-15"
+  - id: eu.egypt
+    name: 埃及
+    flag: 埃
+    color: "#BE8844"
+    kind: court
+    active:
+      from: "1805-07-09"
+    identities:
+      - from: "1805-07-09"
+        name: 穆罕默德・阿里治下的埃及
+        flag: 埃
+    status: draft
+    leaders:
+      - name: 穆罕默德・阿里
+        from: "1805-07-09"
+        title: 總督
+    capitals:
+      - place: eu.cairo
+        from: "1805-07-09"
+  - id: eu.wurzburg
+    name: 維爾茨堡大公國
+    flag: 維堡
+    color: "#9C4786"
+    kind: court
+    active:
+      from: 1806-01
+      to: "1814-06-03"
+    sources:
+      - 1805 年《普雷斯堡條約》第 11 條；1806 年萊茵邦聯入盟文件
+    status: draft
+    identities:
+      - from: 1806-01
+        name: 維爾茨堡選侯國
+        flag: 維堡
+      - from: "1806-09-30"
+        name: 維爾茨堡大公國
+        flag: 維堡
+  - id: eu.naples-napoleonic
+    name: 拿破崙時期那不勒斯王國
+    flag: 那拿
+    color: "#C0D56D"
+    kind: court
+    active:
+      from: "1806-03-30"
+      to: "1815-05-20"
+    status: draft
+    leaders:
+      - name: 約瑟夫・波拿巴
+        from: "1806-03-30"
+        to: "1808-08-01"
+      - name: 繆拉
+        from: "1808-08-01"
+    capitals:
+      - place: eu.neapolis
+        from: "1806-03-30"
+  - id: eu.benevento-principality
+    name: 貝內文托親王國
+    flag: 貝內
+    color: "#995068"
+    kind: court
+    active:
+      from: "1806-06-05"
+      to: "1815-05-20"
+    sources:
+      - 1806 年拿破崙封塔列朗為貝內文托親王敕令；1815 年《維也納議定書》第 103 條
+    status: draft
+  - id: eu.german-minor
+    name: 德意志小邦
+    flag: 德小
+    color: "#AD9374"
+    kind: local
+    active:
+      from: "1806-08-06"
+    status: draft
+    kid: 這個顏色合畫幾個較小的德意志邦與自由市。各地仍由自己的政府治理。
+  - id: eu.warsaw-duchy
+    name: 華沙公國
+    flag: 華沙
+    color: "#E094AB"
+    kind: court
+    active:
+      from: "1807-07-09"
+      to: 1813-04
+    status: draft
+    leaders:
+      - name: 腓特烈・奧古斯特一世
+        from: "1807-07-09"
+        title: 華沙大公
+    capitals:
+      - place: eu.warsaw
+        from: "1807-07-09"
+  - id: eu.danzig-free-city
+    name: 但澤自由市
+    flag: 但澤
+    color: "#52768B"
+    kind: court
+    active:
+      from: "1807-07-09"
+      to: ~1814-02
+    sources:
+      - 1807 年 7 月 9 日《提爾西特和約》第 19 條
+    status: draft
+  - id: eu.westphalia
+    name: 西發里亞王國
+    flag: 西發
+    color: "#268226"
+    kind: court
+    active:
+      from: "1807-08-18"
+      to: 1814-05
+    status: draft
+    leaders:
+      - name: 熱羅姆・波拿巴
+        from: "1807-08-18"
+    capitals:
+      - place: eu.kassel
+        from: "1807-08-18"
+  - id: eu.berg
+    name: 貝格大公國
+    flag: 貝格
+    color: "#387A8A"
+    kind: court
+    active:
+      from: 1808-05
+      to: 1814-05
+    sources:
+      - 1806 年《萊茵邦聯條約》，1808 年《巴約訥條約》
+    status: draft
+    identities:
+      - from: "1806-07-12"
+        name: 貝格大公國
+        flag: 貝格
+  - id: eu.spain-napoleonic
+    name: 拿破崙時期西班牙王國
+    flag: 約西
+    color: "#39955A"
+    kind: court
+    active:
+      from: "1808-06-06"
+      to: ~1813-07
+    sources:
+      - 1808 年 6 月 6 日任命約瑟夫敕令；《巴約訥憲章》
+    status: draft
+    leaders:
+      - name: 約瑟夫・波拿巴
+        from: "1808-06-06"
+    capitals:
+      - place: eu.madrid
+        from: "1808-12-04"
+  - id: eu.illyria
+    name: 伊利里亞行省
+    flag: 伊行
+    color: "#546D9B"
+    kind: court
+    active:
+      from: "1809-10-14"
+      to: 1814-01
+    sources:
+      - 1809 年《申布倫條約》第 3 條與 1809 年 10 月 14 日設省敕令
+    status: draft
+    kid: 拿破崙設立這組由法國任命總督的行省，管轄部分亞得里亞海沿岸和內地。
+    leaders:
+      - name: 奧古斯特・馬爾蒙
+        from: "1809-10-14"
+        to: 1811-04
+        title: 總督
+    capitals:
+      - place: eu.ljubljana
+        from: "1809-10-14"
+  - id: eu.frankfurt
+    name: 法蘭克福大公國
+    flag: 法蘭
+    color: "#393A78"
+    kind: court
+    active:
+      from: "1810-02-16"
+      to: ~1813-11
+    sources:
+      - 1810 年 2 月 16 日法國與達爾貝格條約
+    status: draft
+  - id: eu.warsaw-occupation
+    name: 華沙公國臨時管理區
+    flag: 華管
+    color: "#68523D"
+    kind: court
+    active:
+      from: 1813-02
+      to: "1815-06-09"
+    sources:
+      - 亞歷山大一世 1813 年 3 月設華沙公國臨時最高委員會文書
+    status: draft
+  - id: eu.genoa-restored
+    name: 熱那亞復辟共和政府
+    flag: 熱復
+    color: "#466C3D"
+    kind: court
+    active:
+      from: "1814-04-26"
+      to: "1815-01-07"
+    sources:
+      - 威廉・班廷克 1814 年 4 月 26 日重建熱那亞政府公告；維也納會議最後議定書第 85 條
+    status: draft
+  - id: eu.lower-rhine-admin
+    name: 萊茵河左岸聯軍管理區
+    flag: 萊管
+    color: "#46624C"
+    kind: court
+    active:
+      from: 1814-05
+      to: "1815-04-05"
+    sources:
+      - 1814 年下萊茵、中萊茵總督區行政文書；1815 年《維也納議定書》第 23–25 條
+    status: draft
+  - id: eu.belgium-admin
+    name: 比利時臨時管理區
+    flag: 比管
+    color: "#8E5151"
+    kind: court
+    active:
+      from: 1814-05
+      to: "1815-03-16"
+    sources:
+      - 1814 年《巴黎和約》第 6 條與 1814 年比利時臨時總督公告
+    status: draft
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active:
+      from: "1814-02-19"
+    identities:
+      - from: "1814-05-17"
+        name: 挪威王國
+        flag: 挪
+    status: draft
+    leaders:
+      - name: 克里斯蒂安・弗雷德里克
+        from: "1814-05-17"
+        to: "1814-10-10"
+      - name: 卡爾十三世
+        from: "1814-11-04"
+        title: 國王
+    capitals:
+      - place: eu.oslo
+        from: "1814-02-19"
+  - id: eu.mainz-joint
+    name: 美因茲共同管理區
+    flag: 美因
+    color: "#708226"
+    kind: local
+    active:
+      from: 1814-06
+    status: draft
+  - id: eu.lombardy-venetia
+    name: 倫巴底－威尼西亞王國
+    flag: 倫威
+    color: "#6DD5C0"
+    kind: court
+    active:
+      from: "1815-04-07"
+    status: draft
+  - id: eu.congress-poland
+    name: 波蘭會議王國
+    flag: 會波
+    color: "#E094AB"
+    kind: court
+    active:
+      from: "1815-06-09"
+    status: draft
+  - id: eu.cracow
+    name: 克拉科夫自由市
+    flag: 克拉
+    color: "#45C945"
+    kind: court
+    active:
+      from: "1815-06-09"
+    status: draft
+  - id: eu.luxembourg
+    name: 盧森堡
+    flag: 盧
+    color: "#31AA92"
+    kind: court
+    active:
+      from: "1815-06-09"
+    status: draft
+  - id: eu.serbia
+    name: 塞爾維亞
+    flag: 塞
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: "1815-04-23"
+    identities:
+      - from: "1815-04-23"
+        name: 塞爾維亞自治政權
+        flag: 塞
+    status: draft
+    leaders:
+      - name: 米洛什・奧布雷諾維奇
+        from: "1815-04-23"
+  - id: eu.ionian
+    name: 伊奧尼亞群島合眾國
+    flag: 伊奧
+    color: "#6DD596"
+    kind: court
+    active:
+      from: "1815-11-05"
+    status: draft
+  - id: eu.marche-murat
+    name: 繆拉治下馬爾凱臨時政府
+    flag: 馬凱
+    color: "#70BCD0"
+    kind: local
+    active:
+      from: "~1814-01"
+      to: "1815-06-03"
+    kid: 拿破崙失去義大利後，繆拉的部隊在馬爾凱設立臨時政府。這個政府管轄安科納及周邊地方。
+    sources:
+      - 義大利國家檔案館，安科納那不勒斯政府檔案 1814–1815 https://sias-archivi.cultura.gov.it/cgi-bin/pagina.pl?Chiave=434152&TipoPag=comparc
+    status: draft
