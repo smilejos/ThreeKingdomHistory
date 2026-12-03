@@ -1,0 +1,409 @@
+# 亞歷山大與希臘化時代（前 336–前 146）的地理單元。
+# 西部沿用羅馬格的地名與座標，再依希臘城邦、愛琴海島嶼、小亞細亞和黎凡特的爭奪地細切。
+# 東部以古波斯總督區內的城市、河谷、山口和綠洲為骨架。地點涵蓋整個時段，格界是 Voronoi 近似。
+# 城市定位用 Pleiades，近代代表點用 Natural Earth，控制格形的手定點另列。詳見 GEO-HELLENISTIC-REPORT.md。
+unit_set: hellenistic
+map:
+  projection: {parallels: [26.5, 42.5], center: 48.25}
+  units_bbox: [18.5, 22.5, 78, 46.8]
+  units_lat: 34.65
+  base_bbox: [-18, 7, 108, 64]
+  relief_bbox: [-18, 10, 108, 60]
+  view: [19.6, 26.2, 75.4, 45.0]
+  land: [ne50m]
+  seed_radius: 2.75
+  min_area: 0.001
+  relief_z: 5
+  skip_lakes: [Reservoir, Lake Razazah, Lake Hammar, Sarygamysh Köli, North Aral Sea, South Aral Sea]
+  label_groups:
+    巴爾幹: [馬其頓, 色雷斯]
+    希臘: [希臘, 愛琴海]
+    黎凡特: [敘利亞, 黎凡特]
+    河中: [粟特]
+    印度西北: [旁遮普]
+    阿拉伯: [南緣]
+    大夏: [巴克特里亞]
+    馬克蘭: [格德羅西亞]
+    信德: [印度河下游]
+    坎大哈: [阿拉霍西亞]
+    伊朗高原: [伊朗西部, 伊朗東部]
+units:
+  # 馬其頓
+  - {id: hellenistic.dyrrachium, name: 迪拉奇烏姆, zhou: 馬其頓, seat: "Dyrrachium", anchors: ["Apollonia", "Byllis"]}
+  - {id: hellenistic.buthrotum, name: 伊庇魯斯, zhou: 馬其頓, seat: "Buthrotum", anchors: ["Antigoneia"]}
+  - {id: hellenistic.nicopolis-epirus, name: 亞克興, zhou: 馬其頓, seat: "Actium", anchors: ["Nicopolis", "Kassope"]}
+  - {id: hellenistic.lychnidus, name: 奧赫里德, zhou: 馬其頓, seat: "Lychnidus", anchors: ["Heraclea"]}
+  - {id: hellenistic.stobi, name: 斯托比, zhou: 馬其頓, seat: "Stobi", anchors: ["Bargala"]}
+  - {id: hellenistic.pella, name: 佩拉, zhou: 馬其頓, seat: "Pella", anchors: ["Beroia", "Edessa"], aliases: [{"name":"佩拉城"}]}
+  - {id: hellenistic.thessalonica, name: 塞薩洛尼基, zhou: 馬其頓, seat: "Thessalonica", anchors: []}
+  - {id: hellenistic.philippi, name: 腓立比, zhou: 馬其頓, seat: "Philippi", anchors: ["Neapolis", "薩索斯海峽北岸"]}
+  - {id: hellenistic.larissa, name: 色薩利, zhou: 馬其頓, seat: "Larisa", anchors: ["Tricca"]}
+  - {id: hellenistic.aigai, name: 埃蓋, zhou: 馬其頓, seat: "Aigai", anchors: ["Aiane", "Pydna", "Dion"]}
+  - {id: hellenistic.pelagonia, name: 佩拉戈尼亞, zhou: 馬其頓, seat: "Stuberra", anchors: []}
+  - {id: hellenistic.chalcidice, name: 卡爾基迪基, zhou: 馬其頓, seat: "Olynthus", anchors: ["Potidaea"]}
+  - {id: hellenistic.dodona, name: 多多納, zhou: 馬其頓, seat: "Dodona", anchors: ["Aiginion"]}
+  - {id: hellenistic.ambracia, name: 安布拉基亞, zhou: 馬其頓, seat: "Ambracia", anchors: []}
+  - {id: hellenistic.scodra, name: 斯科德拉, zhou: 馬其頓, seat: "Scodra", anchors: ["Olcinium"]}
+  - {id: hellenistic.dardania, name: 達達尼亞, zhou: 馬其頓, seat: "Ulpiana", anchors: []}
+  - {id: hellenistic.amphipolis, name: 安菲波利斯, zhou: 馬其頓, seat: "Amphipolis", anchors: [], aliases: [{"name":"安菲波里斯"}]}
+  - {id: hellenistic.corcyra, name: 科西拉島, zhou: 馬其頓, seat: "Corcyra", anchors: []}
+  - {id: hellenistic.lissus, name: 利蘇斯, zhou: 馬其頓, seat: "Lissus", anchors: []}
+  - {id: hellenistic.meteon, name: 梅泰翁, zhou: 馬其頓, seat: "Meteon", anchors: []}
+  # 希臘
+  - {id: hellenistic.aetolia, name: 埃托利亞, zhou: 希臘, seat: "Naupactus", anchors: []}
+  - {id: hellenistic.delphi, name: 德爾菲, zhou: 希臘, seat: "Delphi", anchors: ["Amphissa"]}
+  - {id: hellenistic.boeotia, name: 底比斯, zhou: 希臘, seat: "Thebae", anchors: ["Orchomenus", "Thespiai"], aliases: [{"name":"底比斯與尤比亞","note":"羅馬單元同名格在此拆開。"}]}
+  - {id: hellenistic.athenae, name: 雅典, zhou: 希臘, seat: "Athenae", anchors: ["Aegina"]}
+  - {id: hellenistic.corinthus, name: 科林斯, zhou: 希臘, seat: "Corinthus", anchors: ["Epidauros", "Sicyon"]}
+  - {id: hellenistic.achaia, name: 亞該亞, zhou: 希臘, seat: "Patrae", anchors: ["Olympia"]}
+  - {id: hellenistic.sparta, name: 斯巴達, zhou: 希臘, seat: "Sparta", anchors: ["Kythera"]}
+  - {id: hellenistic.pharsalus, name: 法薩盧斯, zhou: 希臘, seat: "Pharsalus", anchors: [], aliases: [{"name":"法爾薩洛斯"}]}
+  - {id: hellenistic.demetrias, name: 德米特里亞斯, zhou: 希臘, seat: "Demetrias", anchors: [], aliases: [{"name":"德米特里阿斯"}]}
+  - {id: hellenistic.thermum, name: 特爾蒙, zhou: 希臘, seat: "Thermum", anchors: []}
+  - {id: hellenistic.lamia, name: 拉米亞, zhou: 希臘, seat: "Lamia", anchors: []}
+  - {id: hellenistic.acarnania, name: 阿卡納尼亞, zhou: 希臘, seat: "Stratos", anchors: ["Same"]}
+  - {id: hellenistic.chalcis, name: 尤比亞, zhou: 希臘, seat: "Chalcis", anchors: []}
+  - {id: hellenistic.eretria, name: 埃雷特里亞, zhou: 希臘, seat: "Eretria", anchors: ["Carystus"]}
+  - {id: hellenistic.megara, name: 墨伽拉, zhou: 希臘, seat: "Megara", anchors: []}
+  - {id: hellenistic.argos, name: 阿爾戈斯, zhou: 希臘, seat: "Argos", anchors: ["Mantineia"]}
+  - {id: hellenistic.aigion, name: 埃吉翁, zhou: 希臘, seat: "Aigion", anchors: []}
+  - {id: hellenistic.elis, name: 伊利斯, zhou: 希臘, seat: "Elis", anchors: ["Zacynthus"]}
+  - {id: hellenistic.megalopolis, name: 梅加洛波利斯, zhou: 希臘, seat: "Megalopolis", anchors: ["Tegea"]}
+  - {id: hellenistic.messene, name: 美塞尼亞, zhou: 希臘, seat: "Messene", anchors: []}
+  # 愛琴海
+  - {id: hellenistic.cyclades, name: 基克拉澤斯群島, zhou: 愛琴海, seat: "Naxos", anchors: ["Paros", "Andros", "Delos", "Thera"]}
+  - {id: hellenistic.creta, name: 克里特, zhou: 愛琴海, seat: "Gortyna", anchors: []}
+  - {id: hellenistic.rhodus, name: 羅德島, zhou: 愛琴海, seat: "Rhodos", anchors: ["Lindos", "Karpathos"]}
+  - {id: hellenistic.lemnos, name: 利姆諾斯島, zhou: 愛琴海, seat: "Hephaistia", anchors: []}
+  - {id: hellenistic.thasos, name: 薩索斯島, zhou: 愛琴海, seat: "Thasos", anchors: []}
+  - {id: hellenistic.samothrace, name: 薩莫色雷斯島, zhou: 愛琴海, seat: "Samothrace", anchors: []}
+  - {id: hellenistic.cnossus, name: 克諾索斯, zhou: 愛琴海, seat: "Cnossus", anchors: ["Lyttos"]}
+  - {id: hellenistic.cydonia, name: 基多尼亞, zhou: 愛琴海, seat: "Cydonia", anchors: []}
+  - {id: hellenistic.lesbos, name: 萊斯博斯島, zhou: 愛琴海, seat: "Mytilene", anchors: []}
+  - {id: hellenistic.chios, name: 希俄斯島, zhou: 愛琴海, seat: "Chios", anchors: []}
+  - {id: hellenistic.samos, name: 薩摩斯島, zhou: 愛琴海, seat: "Samos", anchors: []}
+  - {id: hellenistic.kos, name: 科斯島, zhou: 愛琴海, seat: "Kos", anchors: []}
+  # 色雷斯
+  - {id: hellenistic.philippopolis, name: 普羅夫迪夫, zhou: 色雷斯, seat: "Philippopolis", anchors: ["Augusta Traiana", "Seuthopolis"]}
+  - {id: hellenistic.hadrianopolis, name: 阿德里安堡, zhou: 色雷斯, seat: "Hadrianopolis", anchors: ["Kabyle"]}
+  - {id: hellenistic.anchialus, name: 布爾加斯, zhou: 色雷斯, seat: "Anchialus", anchors: ["Apollonia"]}
+  - {id: hellenistic.aenus, name: 愛琴海北岸, zhou: 色雷斯, seat: "Aenus", anchors: ["Maroneia"]}
+  - {id: hellenistic.perinthus, name: 佩林托斯, zhou: 色雷斯, seat: "Perinthus", anchors: ["Callipolis", "Sestos"]}
+  - {id: hellenistic.byzantium, name: 拜占庭（君士坦丁堡）, zhou: 色雷斯, seat: "Byzantium", anchors: ["Selymbria"]}
+  - {id: hellenistic.abdera, name: 阿布德拉, zhou: 色雷斯, seat: "Abdera", anchors: []}
+  - {id: hellenistic.lysimachia, name: 利西馬基亞, zhou: 色雷斯, seat: "Lysimacheia", anchors: []}
+  - {id: hellenistic.serdica, name: 塞爾迪卡, zhou: 色雷斯, seat: "Serdica", anchors: ["Pautalia"]}
+  - {id: hellenistic.odessus, name: 敖德索斯, zhou: 色雷斯, seat: "Odessos", anchors: []}
+  - {id: hellenistic.histria, name: 伊斯特羅斯, zhou: 色雷斯, seat: "Istros", anchors: ["Callatis", "Tomis"]}
+  - {id: hellenistic.pleven, name: 多瑙河南岸, zhou: 色雷斯, seat: "Pleven", anchors: ["Dimum", "Nicopolis ad Istrum"]}
+  - {id: hellenistic.ratiaria, name: 拉提亞里亞, zhou: 色雷斯, seat: "Ratiaria", anchors: []}
+  - {id: hellenistic.dimum-north, name: 多瑙河北岸, zhou: 色雷斯, seat: "多瑙河北岸", anchors: []}
+  # 黑海北岸
+  - {id: hellenistic.tyras, name: 提拉斯, zhou: 黑海北岸, seat: "Tyras", anchors: ["Noviodunum", "多瑙河北岸河口"]}
+  - {id: hellenistic.olbia-pontica, name: 奧爾比亞, zhou: 黑海北岸, seat: "Olbia", anchors: []}
+  - {id: hellenistic.chersonesus, name: 克索尼索斯, zhou: 黑海北岸, seat: "Chersonesus", anchors: ["Kerkinitis"]}
+  - {id: hellenistic.bosporus, name: 博斯普魯斯, zhou: 黑海北岸, seat: "Panticapaeum", anchors: ["Theodosia", "Myrmekion", "Nymphaion"]}
+  - {id: hellenistic.tanais, name: 頓河口, zhou: 黑海北岸, seat: "頓河口南岸", anchors: []}
+  - {id: hellenistic.maeotae, name: 庫班, zhou: 黑海北岸, seat: "Gorgippia", anchors: ["Krasnodar"]}
+  - {id: hellenistic.roxolani, name: 亞速海北岸, zhou: 黑海北岸, seat: "亞速海西北岸", anchors: []}
+  - {id: hellenistic.alani, name: 阿蘭, zhou: 黑海北岸, seat: "Stavropol", anchors: ["Vladikavkaz", "Elista"]}
+  - {id: hellenistic.neapolis-scythica, name: 斯基泰新城, zhou: 黑海北岸, seat: "Neapolis Scythica", anchors: []}
+  - {id: hellenistic.phanagoria, name: 法納戈里亞, zhou: 黑海北岸, seat: "Phanagoria", anchors: ["刻赤海峽東岸"]}
+  - {id: hellenistic.perekop, name: 彼列科普地峽, zhou: 黑海北岸, seat: "彼列科普", anchors: []}
+  - {id: hellenistic.odesa, name: 聶伯河口西岸, zhou: 黑海北岸, seat: "Odessa", anchors: []}
+  - {id: hellenistic.kherson, name: 聶伯河口東岸, zhou: 黑海北岸, seat: "Kherson", anchors: []}
+  # 小亞細亞
+  - {id: hellenistic.ilium, name: 特洛伊, zhou: 小亞細亞, seat: "Ilium", anchors: ["Dardanos"]}
+  - {id: hellenistic.cyzicus, name: 庫濟庫斯, zhou: 小亞細亞, seat: "Cyzicus", anchors: ["Miletopolis"]}
+  - {id: hellenistic.pergamum, name: 佩加蒙, zhou: 小亞細亞, seat: "Pergamum", anchors: ["Atarneus", "埃奧利亞西岬", "Assos"]}
+  - {id: hellenistic.sardis, name: 薩第斯, zhou: 小亞細亞, seat: "Sardis", anchors: ["Iulia Gordos", "Philadelphia"]}
+  - {id: hellenistic.ephesus, name: 以弗所, zhou: 小亞細亞, seat: "Ephesus", anchors: ["Erythrai", "伊奧尼亞西岬"]}
+  - {id: hellenistic.miletus, name: 米利都, zhou: 小亞細亞, seat: "Miletus", anchors: ["Mylasa", "Priene", "Alabanda"]}
+  - {id: hellenistic.laodicea-lycus, name: 老底嘉, zhou: 小亞細亞, seat: "Laodicea", anchors: ["Cibyra", "Tripolis", "Colossae"]}
+  - {id: hellenistic.synnada, name: 弗里吉亞, zhou: 小亞細亞, seat: "Synnada", anchors: ["Aezani", "Ipsos"]}
+  - {id: hellenistic.dorylaeum, name: 多里萊烏姆, zhou: 小亞細亞, seat: "Dorylaeum", anchors: ["Cotiaeum"], aliases: [{"name":"多律萊翁"}]}
+  - {id: hellenistic.nicomedia, name: 尼科米底亞, zhou: 小亞細亞, seat: "Nicomedia", anchors: []}
+  - {id: hellenistic.heraclea-pontica, name: 比提尼亞海岸, zhou: 小亞細亞, seat: "Heraclea", anchors: ["Claudiopolis"]}
+  - {id: hellenistic.paphlagonia, name: 帕夫拉戈尼亞, zhou: 小亞細亞, seat: "Amastris", anchors: ["Pompeiopolis", "Tieion"]}
+  - {id: hellenistic.sinope, name: 錫諾普, zhou: 小亞細亞, seat: "Sinope", anchors: ["Boyabat"]}
+  - {id: hellenistic.ancyra, name: 加拉提亞, zhou: 小亞細亞, seat: "Ancyra", anchors: ["Tavium"]}
+  - {id: hellenistic.iconium, name: 利考尼亞, zhou: 小亞細亞, seat: "Iconium", anchors: ["Laodicea Combusta", "Laranda"]}
+  - {id: hellenistic.antiochia-pisidia, name: 皮西迪亞, zhou: 小亞細亞, seat: "Antiochia", anchors: ["Sagalassus"]}
+  - {id: hellenistic.lycia, name: 利西亞, zhou: 小亞細亞, seat: "Xanthus", anchors: ["Myra", "Oenoanda"]}
+  - {id: hellenistic.pamphylia, name: 潘菲利亞, zhou: 小亞細亞, seat: "Perge", anchors: ["Phaselis", "Selge", "Termessos"]}
+  - {id: hellenistic.cilicia-aspera, name: 山地奇里乞亞, zhou: 小亞細亞, seat: "Seleucia", anchors: ["Anemurium"]}
+  - {id: hellenistic.cilicia, name: 奇里乞亞, zhou: 小亞細亞, seat: "Tarsus", anchors: ["Anazarbus", "Soloi"]}
+  - {id: hellenistic.tyana, name: 提亞納, zhou: 小亞細亞, seat: "Tyana", anchors: ["Archelais"]}
+  - {id: hellenistic.cappadocia, name: 卡帕多奇亞, zhou: 小亞細亞, seat: "Caesarea", anchors: ["Comana"]}
+  - {id: hellenistic.sebastea, name: 塞巴斯提亞, zhou: 小亞細亞, seat: "Sebasteia", anchors: []}
+  - {id: hellenistic.amasea, name: 本都, zhou: 小亞細亞, seat: "Amaseia", anchors: ["Zela", "Neocaesarea"]}
+  - {id: hellenistic.amisus, name: 阿米蘇斯, zhou: 小亞細亞, seat: "Amisos", anchors: []}
+  - {id: hellenistic.trapezus, name: 特拉比松, zhou: 小亞細亞, seat: "Trapezus", anchors: ["Cerasus"]}
+  - {id: hellenistic.melitene, name: 梅利泰內, zhou: 小亞細亞, seat: "Melitene", anchors: ["Arabissus"]}
+  - {id: hellenistic.granicus, name: 格拉尼庫斯河谷, zhou: 小亞細亞, seat: "Granicus", anchors: []}
+  - {id: hellenistic.lampsacus, name: 蘭普薩庫斯, zhou: 小亞細亞, seat: "Lampsakos", anchors: []}
+  - {id: hellenistic.smyrna, name: 士麥那, zhou: 小亞細亞, seat: "Smyrna", anchors: ["Cyme", "Teos"]}
+  - {id: hellenistic.halicarnassus, name: 哈利卡納蘇斯, zhou: 小亞細亞, seat: "Halicarnassus", anchors: ["Stratonikeia"]}
+  - {id: hellenistic.aphrodisias, name: 阿芙洛狄西亞斯, zhou: 小亞細亞, seat: "Aphrodisias", anchors: []}
+  - {id: hellenistic.celaenae, name: 凱萊奈, zhou: 小亞細亞, seat: "Kelainai", anchors: [], aliases: [{"name":"阿帕梅亞（弗里吉亞）"}]}
+  - {id: hellenistic.pessinus, name: 佩西努斯, zhou: 小亞細亞, seat: "Pessinus", anchors: ["Gordion"]}
+  - {id: hellenistic.nicaea, name: 尼西亞, zhou: 小亞細亞, seat: "Nicaea", anchors: [], aliases: [{"name":"尼凱亞"}]}
+  - {id: hellenistic.prusa, name: 普魯薩, zhou: 小亞細亞, seat: "Prusa", anchors: []}
+  - {id: hellenistic.chalcedon, name: 卡爾西頓, zhou: 小亞細亞, seat: "Chalcedon", anchors: [], aliases: [{"name":"迦克墩"}]}
+  - {id: hellenistic.prusias, name: 普魯西亞斯, zhou: 小亞細亞, seat: "Prusias ad Hypium", anchors: []}
+  - {id: hellenistic.gangra, name: 岡格拉, zhou: 小亞細亞, seat: "Gangra", anchors: []}
+  - {id: hellenistic.comana-pontica, name: 本都科馬納, zhou: 小亞細亞, seat: "Comana Pontica", anchors: []}
+  - {id: hellenistic.side, name: 西代, zhou: 小亞細亞, seat: "Side", anchors: []}
+  - {id: hellenistic.issos, name: 伊蘇斯, zhou: 小亞細亞, seat: "Issus", anchors: []}
+  - {id: hellenistic.sangarius-east, name: 薩卡里亞河東岸, zhou: 小亞細亞, seat: "薩卡里亞河下游東岸", anchors: []}
+  - {id: hellenistic.sangarius-west, name: 薩卡里亞河西岸, zhou: 小亞細亞, seat: "薩卡里亞河下游西岸", anchors: []}
+  - {id: hellenistic.kaunos, name: 考諾斯, zhou: 小亞細亞, seat: "Kaunos", anchors: ["Loryma", "Physkos"]}
+  # 塞浦路斯
+  - {id: hellenistic.salamis, name: 塞浦路斯, zhou: 塞浦路斯, seat: "Salamis", anchors: ["Amathus"]}
+  - {id: hellenistic.kition, name: 基提翁, zhou: 塞浦路斯, seat: "Kition", anchors: ["Lapethos"]}
+  - {id: hellenistic.paphos, name: 帕福斯, zhou: 塞浦路斯, seat: "Paphos", anchors: ["Soloi"]}
+  # 敘利亞
+  - {id: hellenistic.antiochia, name: 安條克, zhou: 敘利亞, seat: "Antiochia", anchors: []}
+  - {id: hellenistic.commagene, name: 科馬基尼, zhou: 敘利亞, seat: "Samosata", anchors: ["Germanicea"]}
+  - {id: hellenistic.beroea, name: 阿勒坡, zhou: 敘利亞, seat: "Beroea", anchors: ["Cyrrhus", "Hierapolis"]}
+  - {id: hellenistic.apamea, name: 阿帕梅亞, zhou: 敘利亞, seat: "Apamea", anchors: ["Epiphania"]}
+  - {id: hellenistic.emesa, name: 埃梅薩, zhou: 敘利亞, seat: "Emesa", anchors: ["Arethousa"]}
+  - {id: hellenistic.phoenice, name: 腓尼基（泰爾）, zhou: 敘利亞, seat: "Tyrus", anchors: ["泰爾南側海岸"], aliases: [{"name":"泰爾"},{"name":"推羅"}]}
+  - {id: hellenistic.damascus, name: 大馬士革, zhou: 敘利亞, seat: "Damascus", anchors: ["Nazala"]}
+  - {id: hellenistic.palmyra, name: 帕米拉, zhou: 敘利亞, seat: "Palmyra", anchors: ["Resapha"]}
+  - {id: hellenistic.dura, name: 杜拉, zhou: 敘利亞, seat: "Dura", anchors: ["Circesium", "Callinicum"]}
+  - {id: hellenistic.seleucia-pieria, name: 塞琉西亞港, zhou: 敘利亞, seat: "Seleucia Pieria", anchors: []}
+  - {id: hellenistic.zeugma, name: 宙格瑪, zhou: 敘利亞, seat: "Zeugma", anchors: []}
+  - {id: hellenistic.laodicea-mare, name: 拉塔基亞, zhou: 敘利亞, seat: "Laodicea", anchors: []}
+  - {id: hellenistic.heliopolis, name: 巴勒貝克, zhou: 敘利亞, seat: "Heliopolis", anchors: []}
+  - {id: hellenistic.tripolis-phoenice, name: 的黎波里, zhou: 敘利亞, seat: "Tripolis", anchors: ["Arados", "Marathos"]}
+  - {id: hellenistic.byblos, name: 比布魯斯, zhou: 敘利亞, seat: "Byblos", anchors: []}
+  - {id: hellenistic.berytus, name: 貝魯特, zhou: 敘利亞, seat: "Berytus", anchors: []}
+  - {id: hellenistic.sidon, name: 西頓, zhou: 敘利亞, seat: "Sidon", anchors: []}
+  # 黎凡特
+  - {id: hellenistic.galilaea, name: 加利利, zhou: 黎凡特, seat: "Sepphoris", anchors: ["Tiberias", "Scythopolis", "Gadara"]}
+  - {id: hellenistic.caesarea-judaea, name: 斯特拉頓塔, zhou: 黎凡特, seat: "Caesarea", anchors: ["Dor"], aliases: [{"name":"凱撒利亞","note":"後世改名。"}]}
+  - {id: hellenistic.hierosolyma, name: 耶路撒冷, zhou: 黎凡特, seat: "Hierosolyma", anchors: ["Hebron"]}
+  - {id: hellenistic.gaza, name: 加薩, zhou: 黎凡特, seat: "Gaza", anchors: ["Elusa", "Rhinocorura", "Ascalon"]}
+  - {id: hellenistic.bostra, name: 博斯特拉, zhou: 黎凡特, seat: "Bostra", anchors: ["Azraq"]}
+  - {id: hellenistic.petra, name: 佩特拉, zhou: 黎凡特, seat: "Petra", anchors: ["Aila", "Zoara", "Al Qurayyat"]}
+  - {id: hellenistic.hegra, name: 漢志北部, zhou: 黎凡特, seat: "Hegra", anchors: ["Tabuk"]}
+  - {id: hellenistic.sinai, name: 西奈, zhou: 黎凡特, seat: "Pharan", anchors: []}
+  - {id: hellenistic.akko, name: 阿卡, zhou: 黎凡特, seat: "Akko", anchors: [], aliases: [{"name":"托勒邁斯"}]}
+  - {id: hellenistic.samaria, name: 撒馬利亞, zhou: 黎凡特, seat: "Samaria", anchors: ["Shechem", "約旦河西岸"]}
+  - {id: hellenistic.paneas, name: 潘尼亞斯, zhou: 黎凡特, seat: "Paneas", anchors: []}
+  - {id: hellenistic.joppa, name: 約帕, zhou: 黎凡特, seat: "Ioppe", anchors: []}
+  - {id: hellenistic.marisa, name: 瑪瑞沙, zhou: 黎凡特, seat: "Marisa", anchors: ["Azotos"]}
+  - {id: hellenistic.jericho, name: 耶利哥, zhou: 黎凡特, seat: "Jericho", anchors: ["Dibon"]}
+  - {id: hellenistic.philadelphia-amman, name: 拉巴, zhou: 黎凡特, seat: "Philadelphia", anchors: ["Gerasa", "約旦河東岸"]}
+  # 埃及
+  - {id: hellenistic.alexandria, name: 亞歷山卓, zhou: 埃及, seat: "Alexandria", anchors: ["Canopus", "Rosetta"]}
+  - {id: hellenistic.delta, name: 尼羅河三角洲, zhou: 埃及, seat: "Athribis", anchors: ["Sais"]}
+  - {id: hellenistic.pelusium, name: 佩魯西翁, zhou: 埃及, seat: "Pelusium", anchors: []}
+  - {id: hellenistic.memphis, name: 孟菲斯, zhou: 埃及, seat: "Memphis", anchors: ["Babylon", "Heliopolis"]}
+  - {id: hellenistic.arsinoe, name: 法雍, zhou: 埃及, seat: "Arsinoe", anchors: ["Herakleopolis"]}
+  - {id: hellenistic.hermopolis, name: 赫爾莫波利斯, zhou: 埃及, seat: "Hermopolis", anchors: ["Lycopolis"]}
+  - {id: hellenistic.ptolemais, name: 托勒密城, zhou: 埃及, seat: "Ptolemais", anchors: ["Abydos", "Panopolis"]}
+  - {id: hellenistic.thebae-egypt, name: 埃及底比斯, zhou: 埃及, seat: "Thebae", anchors: ["Latopolis"]}
+  - {id: hellenistic.syene, name: 亞斯文, zhou: 埃及, seat: "Syene", anchors: ["Elephantine"]}
+  - {id: hellenistic.berenice-red-sea, name: 紅海港口, zhou: 埃及, seat: "Berenice", anchors: ["Myos Hormos", "Mons Claudianus"]}
+  - {id: hellenistic.siwa, name: 錫瓦綠洲, zhou: 埃及, seat: "Ammon", anchors: ["利比亞荒漠北緣"]}
+  - {id: hellenistic.oasis, name: 大綠洲, zhou: 埃及, seat: "Hibis", anchors: []}
+  - {id: hellenistic.paraetonium, name: 馬特魯, zhou: 埃及, seat: "Paraetonium", anchors: []}
+  - {id: hellenistic.tanis, name: 塔尼斯, zhou: 埃及, seat: "Tanis", anchors: ["Damietta"]}
+  - {id: hellenistic.bubastis, name: 布巴斯提斯, zhou: 埃及, seat: "Boubastis", anchors: ["Bousiris", "Sebennytos"]}
+  - {id: hellenistic.oxyrhynchus, name: 俄克喜林庫斯, zhou: 埃及, seat: "Oxyrhynchus", anchors: []}
+  - {id: hellenistic.coptos, name: 科普托斯, zhou: 埃及, seat: "Coptos", anchors: ["Tentyra"]}
+  - {id: hellenistic.apollinopolis, name: 埃德富, zhou: 埃及, seat: "Apollonopolis", anchors: []}
+  - {id: hellenistic.bahariya, name: 巴哈里亞綠洲, zhou: 埃及, seat: "Bahariya", anchors: []}
+  - {id: hellenistic.dakhla, name: 達赫拉綠洲, zhou: 埃及, seat: "Trimithis", anchors: []}
+  - {id: hellenistic.sallum, name: 卡塔巴特摩斯, zhou: 埃及, seat: "Catabathmus", anchors: ["Marmarica"]}
+  - {id: hellenistic.nubia, name: 努比亞河谷, zhou: 埃及, seat: "Qasr Ibrim", anchors: ["Pselchis"]}
+  - {id: hellenistic.farafra, name: 法拉夫拉綠洲, zhou: 埃及, seat: "法拉夫拉", anchors: []}
+  - {id: hellenistic.clysma, name: 蘇伊士灣北端, zhou: 埃及, seat: "Clysma", anchors: []}
+  # 高加索
+  - {id: hellenistic.armenia-minor, name: 小亞美尼亞, zhou: 高加索, seat: "Satala", anchors: ["Nicopolis"]}
+  - {id: hellenistic.theodosiopolis, name: 上亞美尼亞, zhou: 高加索, seat: "Theodosiopolis", anchors: ["Kars"]}
+  - {id: hellenistic.sophene, name: 索菲尼, zhou: 高加索, seat: "Arsamosata", anchors: ["Amida"]}
+  - {id: hellenistic.tigranocerta, name: 提格拉諾塞塔, zhou: 高加索, seat: "Tigranocerta", anchors: ["Bitlis"]}
+  - {id: hellenistic.artaxata, name: 阿爾塔沙特, zhou: 高加索, seat: "Artaxata", anchors: ["Nakhchivan", "Sevan", "阿拉斯河西段南岸"]}
+  - {id: hellenistic.van, name: 凡湖, zhou: 高加索, seat: "Van", anchors: ["Manzikert"]}
+  - {id: hellenistic.colchis, name: 科爾基斯, zhou: 高加索, seat: "Phasis", anchors: ["Archaeopolis", "Dioscurias"]}
+  - {id: hellenistic.iberia, name: 高加索伊比利亞, zhou: 高加索, seat: "Harmozica", anchors: ["Gori", "Borjomi", "阿拉扎尼河中游"]}
+  - {id: hellenistic.albania, name: 高加索阿爾巴尼亞, zhou: 高加索, seat: "Kabalaka", anchors: ["Barda", "Sheki", "Sabirabad", "Baku"]}
+  - {id: hellenistic.caspian-gates, name: 裏海西岸, zhou: 高加索, seat: "Derbent", anchors: ["Quba"]}
+  - {id: hellenistic.armavir, name: 阿爾馬維爾, zhou: 高加索, seat: "Armaouira", anchors: ["阿拉斯河西段北岸"]}
+  - {id: hellenistic.kabardino, name: 高加索北麓, zhou: 高加索, seat: "Nalchik", anchors: []}
+  - {id: hellenistic.armavir-kuban, name: 庫班河上游, zhou: 高加索, seat: "Armavir", anchors: []}
+  # 兩河流域
+  - {id: hellenistic.osroene, name: 奧斯若恩, zhou: 兩河流域, seat: "Edessa", anchors: []}
+  - {id: hellenistic.nisibis, name: 尼西比斯, zhou: 兩河流域, seat: "Nisibis", anchors: ["Dara"]}
+  - {id: hellenistic.singara, name: 辛賈爾, zhou: 兩河流域, seat: "Singara", anchors: ["Hatra"]}
+  - {id: hellenistic.adiabene, name: 阿迪亞貝納, zhou: 兩河流域, seat: "Arbela", anchors: ["Kirkuk"]}
+  - {id: hellenistic.anatha, name: 幼發拉底河中游, zhou: 兩河流域, seat: "Anatha", anchors: ["Hit"]}
+  - {id: hellenistic.ctesiphon, name: 泰西封, zhou: 兩河流域, seat: "Ctesiphon", anchors: ["Opis", "Deru"]}
+  - {id: hellenistic.babylon, name: 巴比倫, zhou: 兩河流域, seat: "Babylon", anchors: ["Nippur"]}
+  - {id: hellenistic.hira, name: 希拉, zhou: 兩河流域, seat: "Hira", anchors: []}
+  - {id: hellenistic.uruk, name: 烏魯克, zhou: 兩河流域, seat: "Uruk", anchors: ["Larsa"]}
+  - {id: hellenistic.charax, name: 波斯灣口, zhou: 兩河流域, seat: "Charax", anchors: []}
+  - {id: hellenistic.susa, name: 蘇薩, zhou: 兩河流域, seat: "Susa", anchors: ["Shushtar", "Ramhormoz"]}
+  - {id: hellenistic.carrhae, name: 卡萊, zhou: 兩河流域, seat: "Carrhae", anchors: ["Tell Abyad", "Tell Fekheriye"]}
+  - {id: hellenistic.gaugamela, name: 高加米拉, zhou: 兩河流域, seat: "Gaugamela", anchors: []}
+  - {id: hellenistic.nineveh, name: 尼尼微, zhou: 兩河流域, seat: "Nineveh", anchors: ["Assur"]}
+  - {id: hellenistic.seleucia-tigris, name: 底格里斯河畔塞琉西亞, zhou: 兩河流域, seat: "Seleucia", anchors: []}
+  - {id: hellenistic.ur, name: 烏爾, zhou: 兩河流域, seat: "Ur", anchors: []}
+  # 伊朗西部
+  - {id: hellenistic.atropatene, name: 阿特羅帕特尼, zhou: 伊朗西部, seat: "Tabriz", anchors: ["Takht-i Suleiman"]}
+  - {id: hellenistic.media, name: 米底, zhou: 伊朗西部, seat: "Ecbatana", anchors: ["Zanjan"]}
+  - {id: hellenistic.kermanshah, name: 札格羅斯山口, zhou: 伊朗西部, seat: "Kermanshah", anchors: ["Bisutun"]}
+  - {id: hellenistic.nahavand, name: 納哈萬德, zhou: 伊朗西部, seat: "Laodicea", anchors: ["Kangavar"]}
+  - {id: hellenistic.rhagae, name: 拉蓋, zhou: 伊朗西部, seat: "Rhagai", anchors: ["Qazvin", "Amol", "Qom"]}
+  - {id: hellenistic.urmia, name: 烏爾米耶湖, zhou: 伊朗西部, seat: "Orumiyeh", anchors: []}
+  - {id: hellenistic.gorgan, name: 希爾卡尼亞, zhou: 伊朗西部, seat: "Qal'eh Khandan", anchors: ["Tepe Hissar"], aliases: [{"name":"希爾卡尼亞平原"}]}
+  - {id: hellenistic.arak, name: 米底高原東緣, zhou: 伊朗西部, seat: "Arak", anchors: []}
+  - {id: hellenistic.dehloran, name: 札格羅斯南麓, zhou: 伊朗西部, seat: "德赫洛蘭", anchors: []}
+  # 波西斯
+  - {id: hellenistic.persepolis, name: 波斯波利斯, zhou: 波西斯, seat: "Persepolis", anchors: ["Tal-i Malyan", "Gur", "Bishapur", "Bushehr", "Siraf"]}
+  - {id: hellenistic.pasargadae, name: 帕薩爾加德, zhou: 波西斯, seat: "Pasargadae", anchors: []}
+  - {id: hellenistic.gabae, name: 加拜, zhou: 波西斯, seat: "Gay", anchors: []}
+  - {id: hellenistic.geh, name: 卡爾曼尼亞, zhou: 波西斯, seat: "Bardasir", anchors: []}
+  - {id: hellenistic.jift, name: 哈利勒河谷, zhou: 波西斯, seat: "Jiroft", anchors: ["Bam"]}
+  - {id: hellenistic.bandar-abbas, name: 荷姆茲海峽北岸, zhou: 波西斯, seat: "Bandar Abbas", anchors: ["Qeshm"], aliases: [{"name":"荷姆茲海峽"}]}
+  - {id: hellenistic.yazd, name: 亞茲德綠洲, zhou: 波西斯, seat: "Yazd", anchors: []}
+  - {id: hellenistic.shahrbabak, name: 卡爾曼尼亞高原, zhou: 波西斯, seat: "沙赫爾巴巴克", anchors: ["Darab"]}
+  # 裏海東岸
+  - {id: hellenistic.hecatompylos, name: 百門城, zhou: 裏海東岸, seat: "Hecatompylos", anchors: ["比亞爾賈曼德"]}
+  - {id: hellenistic.nisa, name: 尼薩, zhou: 裏海東岸, seat: "Nisa", anchors: ["Bojnurd", "科佩特山北麓"], aliases: [{"name":"尼薩亞"}]}
+  - {id: hellenistic.apavarctica, name: 安息東谷, zhou: 裏海東岸, seat: "Quchan", anchors: ["Asaak", "Sabzevar"]}
+  - {id: hellenistic.mashhad, name: 圖斯平原, zhou: 裏海東岸, seat: "Mashhad", anchors: []}
+  - {id: hellenistic.balkan, name: 裏海東岸, zhou: 裏海東岸, seat: "Balkanabat", anchors: ["Dehistan"]}
+  - {id: hellenistic.khwarezm, name: 花剌子模, zhou: 裏海東岸, seat: "Akchakhan-kala", anchors: [], aliases: [{"name":"花剌子模綠洲"}]}
+  - {id: hellenistic.aktau, name: 曼格斯套半島, zhou: 裏海東岸, seat: "Aktau", anchors: []}
+  - {id: hellenistic.beineu, name: 裏海東北岸, zhou: 裏海東岸, seat: "Beyneu", anchors: []}
+  - {id: hellenistic.nukus, name: 阿姆河下游, zhou: 裏海東岸, seat: "Nukus", anchors: []}
+  # 伊朗東部
+  - {id: hellenistic.merv, name: 木鹿綠洲, zhou: 伊朗東部, seat: "Merv", anchors: ["Sarakhs", "捷詹河尾閭"], aliases: [{"name":"馬爾吉亞那"},{"name":"梅爾夫"}]}
+  - {id: hellenistic.herat, name: 赫拉特, zhou: 伊朗東部, seat: "Harey", anchors: ["Ghurian", "Kushka"]}
+  - {id: hellenistic.chaghcharan, name: 赫里河上游, zhou: 伊朗東部, seat: "Chaghcharan", anchors: []}
+  - {id: hellenistic.farah, name: 法拉河谷, zhou: 伊朗東部, seat: "Farah", anchors: []}
+  - {id: hellenistic.zaranj, name: 德蘭吉亞那, zhou: 伊朗東部, seat: "Dahan-i Ghulaman", anchors: ["Zabol", "內赫班丹"], aliases: [{"name":"錫斯坦"},{"name":"札蘭卡"}]}
+  - {id: hellenistic.bost, name: 博斯特, zhou: 伊朗東部, seat: "Bost", anchors: ["Lashkar Gah", "Gereshk", "Delaram"]}
+  - {id: hellenistic.khash, name: 哈什高原, zhou: 伊朗東部, seat: "Khash", anchors: ["Zahedan"]}
+  - {id: hellenistic.tabas, name: 塔巴斯綠洲, zhou: 伊朗東部, seat: "塔巴斯", anchors: []}
+  - {id: hellenistic.khur, name: 胡爾綠洲, zhou: 伊朗東部, seat: "胡爾", anchors: []}
+  - {id: hellenistic.birjand, name: 比爾詹德山麓, zhou: 伊朗東部, seat: "Birjand", anchors: ["胡斯夫"]}
+  # 巴克特里亞
+  - {id: hellenistic.bactra, name: 巴克特拉, zhou: 巴克特里亞, seat: "Bactra", anchors: [], aliases: [{"name":"巴爾赫"}]}
+  - {id: hellenistic.shibirghan, name: 西巴克特里亞, zhou: 巴克特里亞, seat: "Sheberghan", anchors: ["Andkhoy", "Maymana", "Aqcha"]}
+  - {id: hellenistic.kunduz, name: 昆都士, zhou: 巴克特里亞, seat: "Kunduz", anchors: ["Baghlan", "Aybak", "Surkh Kotal"]}
+  - {id: hellenistic.ai-khanoum, name: 艾哈農, zhou: 巴克特里亞, seat: "Ai Khanoum", anchors: ["Taloqan", "Kulob"]}
+  - {id: hellenistic.faizabad, name: 巴達赫尚, zhou: 巴克特里亞, seat: "Feyzabad", anchors: []}
+  - {id: hellenistic.wakhan, name: 瓦罕, zhou: 巴克特里亞, seat: "瓦罕河谷", anchors: []}
+  - {id: hellenistic.bamiyan, name: 巴米揚, zhou: 巴克特里亞, seat: "Bamiyan", anchors: []}
+  - {id: hellenistic.termez, name: 鐵爾梅茲, zhou: 巴克特里亞, seat: "Tarmita", anchors: ["Kampyr Tepe", "Dalverzin Tepe"]}
+  - {id: hellenistic.qabodiyon, name: 阿姆河東岸, zhou: 巴克特里亞, seat: "Takht-i Sangin", anchors: ["Khulm"]}
+  - {id: hellenistic.vakhsh, name: 瓦赫什谷地, zhou: 巴克特里亞, seat: "Qurghonteppa", anchors: []}
+  # 粟特
+  - {id: hellenistic.maracanda, name: 撒馬爾罕, zhou: 粟特, seat: "Maracanda", anchors: ["Shahrisabz", "Sarazm"], aliases: [{"name":"馬拉坎達"}]}
+  - {id: hellenistic.bukhara, name: 布哈拉, zhou: 粟特, seat: "Bukhara", anchors: ["Paykend"]}
+  - {id: hellenistic.nautaca, name: 瑙塔卡, zhou: 粟特, seat: "Nautaca", anchors: ["Derbent"]}
+  - {id: hellenistic.cyropolis, name: 居魯士城附近, zhou: 粟特, seat: "Cyropolis", anchors: [], aliases: [{"name":"居魯士城"}]}
+  - {id: hellenistic.eschate, name: 錫爾河谷, zhou: 粟特, seat: "Alexandria Eschate", anchors: [], aliases: [{"name":"最遠的亞歷山卓"},{"name":"苦盞"}]}
+  - {id: hellenistic.tashkent, name: 塔什干綠洲, zhou: 粟特, seat: "Kanka", anchors: []}
+  - {id: hellenistic.ferghana, name: 費爾干納, zhou: 粟特, seat: "Kokand", anchors: ["Andijon", "Osh", "阿賴谷地"]}
+  - {id: hellenistic.naryn, name: 納倫河谷, zhou: 粟特, seat: "Naryn", anchors: []}
+  - {id: hellenistic.talas, name: 塔拉斯谷地, zhou: 粟特, seat: "Taraz", anchors: ["Shymkent"]}
+  - {id: hellenistic.aral-lower, name: 錫爾河下游, zhou: 粟特, seat: "Qyzylorda", anchors: []}
+  - {id: hellenistic.ustyurt, name: 烏斯秋爾特高原, zhou: 粟特, seat: "烏斯秋爾特中部", anchors: []}
+  - {id: hellenistic.balkhash, name: 伊犁河下游, zhou: 粟特, seat: "伊犁河三角洲", anchors: []}
+  - {id: hellenistic.chuy, name: 楚河谷地, zhou: 粟特, seat: "Bishkek", anchors: []}
+  - {id: hellenistic.kucha, name: 天山西南麓, zhou: 粟特, seat: "天山山麓", anchors: []}
+  # 阿拉霍西亞
+  - {id: hellenistic.kandahar, name: 坎大哈, zhou: 阿拉霍西亞, seat: "Old Kandahar citadel", anchors: ["阿爾甘達布上谷", "Qalat"], aliases: [{"name":"亞歷山卓（阿拉霍西亞）"}]}
+  - {id: hellenistic.ghazni, name: 加茲尼, zhou: 阿拉霍西亞, seat: "Ghazni", anchors: ["Gardez"]}
+  - {id: hellenistic.quetta, name: 奎達盆地, zhou: 阿拉霍西亞, seat: "Quetta", anchors: ["Zhob", "Pishin", "Sibi", "Kalat"]}
+  # 格德羅西亞
+  - {id: hellenistic.pura, name: 普拉附近, zhou: 格德羅西亞, seat: "Iranshahr", anchors: ["Bampur"]}
+  - {id: hellenistic.jask, name: 賈斯克海岸, zhou: 格德羅西亞, seat: "Jask", anchors: []}
+  - {id: hellenistic.chabahar, name: 恰巴哈爾灣, zhou: 格德羅西亞, seat: "Chabahar", anchors: []}
+  - {id: hellenistic.turbat, name: 凱奇河谷, zhou: 格德羅西亞, seat: "Turbat", anchors: ["Gwadar", "Panjgur", "Pasni", "Ormara"]}
+  - {id: hellenistic.bela, name: 奧里泰谷地, zhou: 格德羅西亞, seat: "Bela", anchors: ["Awaran", "哈布河西岸"]}
+  # 犍陀羅
+  - {id: hellenistic.kapisa, name: 迦畢試, zhou: 犍陀羅, seat: "Kapisa", anchors: ["Charikar"]}
+  - {id: hellenistic.kabul, name: 喀布爾谷地, zhou: 犍陀羅, seat: "Kabul", anchors: []}
+  - {id: hellenistic.nagarahara, name: 那揭羅曷, zhou: 犍陀羅, seat: "Hadda", anchors: ["Asadabad"]}
+  - {id: hellenistic.chitral, name: 吉德拉爾, zhou: 犍陀羅, seat: "Chitral", anchors: []}
+  - {id: hellenistic.barikot, name: 巴里科特, zhou: 犍陀羅, seat: "Barikot", anchors: ["Mingora"]}
+  - {id: hellenistic.pushkalavati, name: 布色羯邏伐底, zhou: 犍陀羅, seat: "Peukelaotis", anchors: [], aliases: [{"name":"普什卡拉瓦蒂"}]}
+  - {id: hellenistic.peshawar, name: 白沙瓦, zhou: 犍陀羅, seat: "Purushapura", anchors: ["Kohat"]}
+  - {id: hellenistic.aornos, name: 阿奧爾諾斯附近, zhou: 犍陀羅, seat: "阿奧爾諾斯山區", anchors: []}
+  - {id: hellenistic.taxila, name: 塔克西拉, zhou: 犍陀羅, seat: "Bhir Mound", anchors: ["Abbottabad"], aliases: [{"name":"呾叉始羅"}]}
+  - {id: hellenistic.attock, name: 印度河上游渡口, zhou: 犍陀羅, seat: "Attock", anchors: []}
+  - {id: hellenistic.bannu, name: 班努盆地, zhou: 犍陀羅, seat: "Akra", anchors: []}
+  # 旁遮普
+  - {id: hellenistic.hydaspes, name: 傑赫勒姆渡口, zhou: 旁遮普, seat: "Jhelum", anchors: [], aliases: [{"name":"許達斯佩斯河渡口"}]}
+  - {id: hellenistic.nicaea-hydaspes, name: 許達斯佩斯河東岸, zhou: 旁遮普, seat: "許達斯佩斯河東岸", anchors: ["Gujrat"]}
+  - {id: hellenistic.sialkot, name: 薩迦拉, zhou: 旁遮普, seat: "Sagala", anchors: ["Jammu"]}
+  - {id: hellenistic.lahore, name: 拉維河上游, zhou: 旁遮普, seat: "Lahore", anchors: ["Firozpur"]}
+  - {id: hellenistic.amritsar, name: 阿姆利則平原, zhou: 旁遮普, seat: "Amritsar", anchors: []}
+  - {id: hellenistic.jalandhar, name: 比亞斯河東岸, zhou: 旁遮普, seat: "Jalandhar", anchors: ["比亞斯河對岸"]}
+  - {id: hellenistic.batala, name: 比亞斯河西岸, zhou: 旁遮普, seat: "Batala", anchors: ["Gurdaspur", "比亞斯河西岸"]}
+  - {id: hellenistic.harappa, name: 哈拉帕, zhou: 旁遮普, seat: "Harappa", anchors: ["Jhang", "Okara", "Pakpattan"]}
+  - {id: hellenistic.multan, name: 木爾坦, zhou: 旁遮普, seat: "Multan", anchors: ["Ahmadpur Sial"]}
+  - {id: hellenistic.sargodha, name: 旁遮普西部, zhou: 旁遮普, seat: "Sargodha", anchors: ["Pind Dadan Khan"]}
+  - {id: hellenistic.ludhiana, name: 薩特萊傑河東部, zhou: 旁遮普, seat: "Ludhiana", anchors: ["Bathinda"]}
+  - {id: hellenistic.patiala, name: 旁遮普東緣, zhou: 旁遮普, seat: "Patiala", anchors: []}
+  - {id: hellenistic.karnal, name: 亞穆納河西岸, zhou: 旁遮普, seat: "Karnal", anchors: ["Hisar"]}
+  - {id: hellenistic.delhi, name: 德里平原, zhou: 旁遮普, seat: "Delhi", anchors: []}
+  - {id: hellenistic.ajmer, name: 阿傑梅爾山地, zhou: 旁遮普, seat: "Ajmer", anchors: []}
+  - {id: hellenistic.alwar, name: 阿爾瓦爾, zhou: 旁遮普, seat: "Alwar", anchors: ["Churu", "Jaipur", "Karauli"]}
+  - {id: hellenistic.kota, name: 昌巴爾河谷, zhou: 旁遮普, seat: "Kota", anchors: ["Jhalawar"]}
+  - {id: hellenistic.jodhpur, name: 馬爾瓦爾, zhou: 旁遮普, seat: "Jodhpur", anchors: ["Bikaner"]}
+  - {id: hellenistic.barmer, name: 塔爾南部, zhou: 旁遮普, seat: "Barmer", anchors: ["Jaisalmer"]}
+  - {id: hellenistic.udaipur, name: 梅瓦爾, zhou: 旁遮普, seat: "Udaipur", anchors: []}
+  - {id: hellenistic.ahmedabad, name: 薩巴爾馬蒂河谷, zhou: 旁遮普, seat: "Ahmedabad", anchors: ["Palanpur"]}
+  - {id: hellenistic.ujjain, name: 烏賈因, zhou: 旁遮普, seat: "Ujjain", anchors: ["Dahod", "Ratlam", "Mandsaur", "帕爾巴蒂河谷"]}
+  - {id: hellenistic.shivpuri, name: 馬爾瓦東緣, zhou: 旁遮普, seat: "Shivpuri", anchors: ["Guna", "Narwar", "Sheopur"]}
+  - {id: hellenistic.mathura, name: 馬圖拉, zhou: 旁遮普, seat: "Mathura", anchors: []}
+  # 印度河下游
+  - {id: hellenistic.dera-ismail, name: 德拉伊斯梅爾汗, zhou: 印度河下游, seat: "Dera Ismail Khan", anchors: ["Layyah"]}
+  - {id: hellenistic.mianwali, name: 印度河東岸, zhou: 印度河下游, seat: "Mianwali", anchors: []}
+  - {id: hellenistic.dera-ghazi, name: 印度河中游西岸, zhou: 印度河下游, seat: "Dera Ghazi Khan", anchors: []}
+  - {id: hellenistic.mithankot, name: 五河匯流口, zhou: 印度河下游, seat: "Mithankot", anchors: ["Rahim Yar Khan"]}
+  - {id: hellenistic.bahawalpur, name: 薩特萊傑河下游, zhou: 印度河下游, seat: "Bahawalpur", anchors: ["Uch Sharif"]}
+  - {id: hellenistic.sukkur, name: 蘇庫爾, zhou: 印度河下游, seat: "Sukkur", anchors: ["Mohenjo-daro", "Khairpur", "Larkana"]}
+  - {id: hellenistic.sehwan, name: 塞赫萬, zhou: 印度河下游, seat: "Sehwan", anchors: ["Nawabshah"]}
+  - {id: hellenistic.hyderabad, name: 印度河三角洲北緣, zhou: 印度河下游, seat: "Hyderabad", anchors: ["Brahmanabad"]}
+  - {id: hellenistic.patala, name: 帕塔拉附近, zhou: 印度河下游, seat: "Thatta", anchors: ["Badin"]}
+  - {id: hellenistic.karachi, name: 印度河西口, zhou: 印度河下游, seat: "Karachi", anchors: ["哈布河東岸"]}
+  - {id: hellenistic.pano-aqil, name: 印度河匯流帶, zhou: 印度河下游, seat: "印度河中下游", anchors: []}
+  - {id: hellenistic.jacobabad, name: 信德西部, zhou: 印度河下游, seat: "Jacobabad", anchors: []}
+  - {id: hellenistic.kutch, name: 卡奇灣, zhou: 印度河下游, seat: "Bhuj", anchors: ["Nagar Parkar", "卡奇鹽沼北緣"]}
+  # 南緣
+  - {id: hellenistic.thaj, name: 塔季, zhou: 南緣, seat: "Thaj", anchors: []}
+  - {id: hellenistic.dilmun, name: 巴林, zhou: 南緣, seat: "Tylos", anchors: ["Al Hufuf", "Al Qatif"]}
+  - {id: hellenistic.qatar, name: 卡達半島, zhou: 南緣, seat: "Ad Dawhah", anchors: []}
+  - {id: hellenistic.dibba, name: 荷姆茲海峽南岸, zhou: 南緣, seat: "Dibba", anchors: ["Mleiha", "Suhar", "穆桑代姆角"]}
+  - {id: hellenistic.muscat, name: 馬斯喀特, zhou: 南緣, seat: "Muscat", anchors: ["Nizwa"]}
+  - {id: hellenistic.al-ula, name: 德丹, zhou: 南緣, seat: "Dedan", anchors: ["Tabuk"]}
+  - {id: hellenistic.tayma, name: 泰馬綠洲, zhou: 南緣, seat: "Tayma", anchors: ["朱拜"]}
+  - {id: hellenistic.dumat, name: 杜馬綠洲, zhou: 南緣, seat: "Adummatu", anchors: []}
+  - {id: hellenistic.kuwait, name: 科威特灣西岸, zhou: 南緣, seat: "Kuwait", anchors: ["Ikaros"]}
+  # 昔蘭尼加
+  - {id: hellenistic.cyrene, name: 昔蘭尼, zhou: 昔蘭尼加, seat: "Cyrene", anchors: ["Darnis"]}
+  - {id: hellenistic.barca, name: 巴爾卡, zhou: 昔蘭尼加, seat: "Barca", anchors: []}
+  - {id: hellenistic.berenice-cyrenaica, name: 班加西, zhou: 昔蘭尼加, seat: "Berenice", anchors: []}
+# 留白點只約束地理格子的外緣，鄰近河谷、山口與綠洲仍成格。
+blanks:
+  # 伊朗中央沙漠
+  - [57.24, 34.18]
+  - [58.95, 29.9]
+  # 卡拉庫姆沙漠
+  - [58.70, 40.16]
+  # 阿拉伯沙漠與埃及西部
+  - [42.7, 25.6]
+  - [44.5, 24.5]
+  - [46.0, 22.9]
+  - [39.7, 25.0]
+  - [28.0, 23.5]
+  - [23.7, 23.3]

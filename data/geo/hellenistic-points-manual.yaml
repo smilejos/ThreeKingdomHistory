@@ -1,0 +1,151 @@
+# 手定點供分開河岸、山口、荒地與邊緣地帶。低信度的點僅代表一帶，詳見報告。
+points:
+  "色雷斯/多瑙河北岸": {coord: [25.23,43.93], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "黑海北岸/頓河口南岸": {coord: [39.37,46.72], src: "manual", conf: "low", note: "種子在格網內，古城遺址在北界外。"}
+  "黑海北岸/Krasnodar": {coord: [39.5,45.1], src: "manual", conf: "medium"}
+  "黑海北岸/亞速海西北岸": {coord: [35.38,46.63], src: "manual", conf: "low", note: "種子在格網內，代表亞速海西北岸。"}
+  "黑海北岸/Stavropol": {coord: [42.5,45.2], src: "manual", conf: "medium"}
+  "黑海北岸/Vladikavkaz": {coord: [44,43.5], src: "manual", conf: "medium"}
+  "黑海北岸/Elista": {coord: [44.5,46.5], src: "manual", conf: "medium"}
+  "黑海北岸/刻赤海峽東岸": {coord: [36.62,45.33], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "小亞細亞/埃奧利亞西岬": {coord: [26.76,39.3], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "小亞細亞/伊奧尼亞西岬": {coord: [26.22,38.48], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "小亞細亞/Tripolis": {coord: [28.95,38.04], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "小亞細亞/Boyabat": {coord: [34.78,41.46], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "小亞細亞/薩卡里亞河下游東岸": {coord: [30.74,40.92], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "小亞細亞/薩卡里亞河下游西岸": {coord: [30.18,40.93], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "敘利亞/泰爾南側海岸": {coord: [35.19,33.19], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "黎凡特/Azraq": {coord: [36.82,31.88], src: "manual", conf: "medium"}
+  "黎凡特/Al Qurayyat": {coord: [37.34,31.33], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "黎凡特/Tabuk": {coord: [36.57,28.38], src: "manual", conf: "medium"}
+  "黎凡特/約旦河西岸": {coord: [35.42,32.28], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "黎凡特/約旦河東岸": {coord: [35.65,32.25], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "埃及/利比亞荒漠北緣": {coord: [24,28.3], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "埃及/Damietta": {coord: [31.82,31.42], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "埃及/Bahariya": {coord: [28.9,28.35], src: "manual", conf: "medium"}
+  "埃及/Catabathmus": {coord: [25.14,31.56], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "埃及/Marmarica": {coord: [25.1,31.6], src: "manual", conf: "medium"}
+  "埃及/法拉夫拉": {coord: [27.97,27.06], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "高加索/Kars": {coord: [43.1,40.6], src: "manual", conf: "medium"}
+  "高加索/Bitlis": {coord: [42.1,38.4], src: "manual", conf: "medium"}
+  "高加索/Nakhchivan": {coord: [45.5,39.1], src: "manual", conf: "medium"}
+  "高加索/Sevan": {coord: [44.96,40.55], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "高加索/阿拉斯河西段南岸": {coord: [44.08,39.86], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "高加索/Van": {coord: [43.35,38.5], src: "manual", conf: "medium"}
+  "高加索/Manzikert": {coord: [42.54,39.15], src: "manual", conf: "medium"}
+  "高加索/Gori": {coord: [43.9,41.95], src: "manual", conf: "medium"}
+  "高加索/Borjomi": {coord: [43.3,41.6], src: "manual", conf: "medium"}
+  "高加索/阿拉扎尼河中游": {coord: [46.1,41.8], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "高加索/Barda": {coord: [47.1,40.3], src: "manual", conf: "medium"}
+  "高加索/Sheki": {coord: [46.6,41.4], src: "manual", conf: "medium"}
+  "高加索/Sabirabad": {coord: [48.48,40.01], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "高加索/Baku": {coord: [49.3,40.5], src: "manual", conf: "medium"}
+  "高加索/Derbent": {coord: [48.1,42], src: "manual", conf: "medium"}
+  "高加索/Quba": {coord: [48.51,41.36], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "高加索/阿拉斯河西段北岸": {coord: [44.14,40.18], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "兩河流域/Kirkuk": {coord: [44.4,35.47], src: "manual", conf: "medium"}
+  "兩河流域/Hit": {coord: [42.83,33.64], src: "manual", conf: "medium"}
+  "兩河流域/Hira": {coord: [44.3,31.95], src: "manual", conf: "medium"}
+  "兩河流域/Shushtar": {coord: [48.85,32.05], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "兩河流域/Ramhormoz": {coord: [49.6,31.28], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "兩河流域/Tell Abyad": {coord: [38.96,36.7], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗西部/Tabriz": {coord: [46.3,38.08], src: "manual", conf: "medium"}
+  "伊朗西部/Takht-i Suleiman": {coord: [47.23,36.6], src: "manual", conf: "medium"}
+  "伊朗西部/Kermanshah": {coord: [47.07,34.31], src: "manual", conf: "medium"}
+  "伊朗西部/德赫洛蘭": {coord: [47.27,32.69], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "波西斯/Jiroft": {coord: [57.74,28.68], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "波西斯/Bandar Abbas": {coord: [56.28,27.19], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "波西斯/Qeshm": {coord: [55.87,26.89], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "波西斯/沙赫爾巴巴克": {coord: [55.12,30.11], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "波西斯/Darab": {coord: [54.55,28.75], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "裏海東岸/比亞爾賈曼德": {coord: [55.8,35.6], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "裏海東岸/科佩特山北麓": {coord: [57.6,38.7], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "裏海東岸/Sabzevar": {coord: [57.68,36.21], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "裏海東岸/Aktau": {coord: [51.17,43.65], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/Sarakhs": {coord: [61.16,36.54], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/捷詹河尾閭": {coord: [61.7,39.35], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "伊朗東部/Ghurian": {coord: [61.47,34.35], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/Kushka": {coord: [62.35,35.28], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/內赫班丹": {coord: [60.04,31.54], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "伊朗東部/Gereshk": {coord: [64.58,31.82], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/Delaram": {coord: [63.43,32.07], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/Khash": {coord: [61.22,28.22], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "伊朗東部/塔巴斯": {coord: [56.92,33.61], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "伊朗東部/胡爾": {coord: [55.08,33.78], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "伊朗東部/胡斯夫": {coord: [58.89,32.79], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "巴克特里亞/Andkhoy": {coord: [65.12,36.95], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "巴克特里亞/Maymana": {coord: [64.77,35.92], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "巴克特里亞/Aqcha": {coord: [66.18,36.91], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "巴克特里亞/Kunduz": {coord: [68.86,36.73], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "巴克特里亞/瓦罕河谷": {coord: [73.1,37.02], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "巴克特里亞/Khulm": {coord: [67.7,36.69], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "粟特/Paykend": {coord: [64,39.59], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "粟特/Nautaca": {coord: [65.72,38.89], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "粟特/Kanka": {coord: [69.08,40.8], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "粟特/阿賴谷地": {coord: [72.15,39.72], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "粟特/烏斯秋爾特中部": {coord: [56.1,44.8], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "粟特/伊犁河三角洲": {coord: [74.45,45.17], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "粟特/天山山麓": {coord: [75.35,39.85], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "阿拉霍西亞/阿爾甘達布上谷": {coord: [66.07,32.29], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "阿拉霍西亞/Pishin": {coord: [67,30.58], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "阿拉霍西亞/Sibi": {coord: [67.88,29.54], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "阿拉霍西亞/Kalat": {coord: [66.59,29.03], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Iranshahr": {coord: [60.69,27.2], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Bampur": {coord: [60.45,27.19], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Jask": {coord: [57.77,25.65], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Panjgur": {coord: [64.1,26.97], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Pasni": {coord: [63.47,25.26], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Ormara": {coord: [64.63,25.21], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Bela": {coord: [66.32,26.23], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/Awaran": {coord: [65.24,26.46], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "格德羅西亞/哈布河西岸": {coord: [66.76,25.04], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "犍陀羅/Chitral": {coord: [71.79,35.85], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "犍陀羅/Mingora": {coord: [72.36,34.78], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "犍陀羅/阿奧爾諾斯山區": {coord: [72.91,34.63], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "犍陀羅/Attock": {coord: [72.36,33.77], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Jhelum": {coord: [73.73,32.94], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/許達斯佩斯河東岸": {coord: [73.79,32.84], src: "manual", conf: "low", note: "東岸幾何種子，城址和戰場位置未定。"}
+  "旁遮普/Sagala": {coord: [74.54,32.49], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Firozpur": {coord: [74.61,30.93], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/比亞斯河對岸": {coord: [75.54,31.48], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "旁遮普/Batala": {coord: [75.2,31.82], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Gurdaspur": {coord: [75.4,32.04], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/比亞斯河西岸": {coord: [75.21,31.47], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "旁遮普/Pakpattan": {coord: [73.37,30.34], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Ahmadpur Sial": {coord: [71.75,30.67], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Pind Dadan Khan": {coord: [73.04,32.59], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Bathinda": {coord: [74.95,30.21], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Churu": {coord: [74.95,28.3], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Karauli": {coord: [77.03,26.5], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Jhalawar": {coord: [76.16,24.59], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Barmer": {coord: [71.4,25.75], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Jaisalmer": {coord: [70.91,26.91], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Palanpur": {coord: [72.43,24.17], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Dahod": {coord: [74.25,22.84], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Mandsaur": {coord: [75.07,24.07], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/帕爾巴蒂河谷": {coord: [76.77,23.96], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "旁遮普/Shivpuri": {coord: [77.66,25.42], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Guna": {coord: [77.31,24.65], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Narwar": {coord: [77.91,25.65], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "旁遮普/Sheopur": {coord: [76.7,25.67], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Layyah": {coord: [70.94,30.96], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Mianwali": {coord: [71.55,32.58], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Mithankot": {coord: [70.39,28.95], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Uch Sharif": {coord: [71.06,29.24], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Khairpur": {coord: [68.76,27.53], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Sehwan": {coord: [67.86,26.43], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Brahmanabad": {coord: [68.74,25.88], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Thatta": {coord: [67.92,24.75], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Badin": {coord: [68.84,24.66], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/哈布河東岸": {coord: [66.91,25.04], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "印度河下游/印度河中下游": {coord: [69.65,27.98], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "印度河下游/Jacobabad": {coord: [68.44,28.28], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/Nagar Parkar": {coord: [70.76,24.36], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "印度河下游/卡奇鹽沼北緣": {coord: [71.22,23.6], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "南緣/Ad Dawhah": {coord: [51.53,25.29], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "南緣/Dibba": {coord: [56.26,25.62], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "南緣/Mleiha": {coord: [55.89,25.12], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "南緣/穆桑代姆角": {coord: [56.28,26.17], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "南緣/朱拜": {coord: [40.94,28], src: "manual", conf: "low", note: "手定地理種子，供控制格形。"}
+  "南緣/Adummatu": {coord: [39.87,29.81], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
+  "昔蘭尼加/Barca": {coord: [20.88,32.48], src: "manual", conf: "low", note: "約略地理定位，供切格使用。"}
