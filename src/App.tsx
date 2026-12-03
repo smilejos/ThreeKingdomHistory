@@ -35,7 +35,7 @@ export function App() {
     const periods = world!.timelines[region.id] ?? [];
     const period = periods.find((p) => p.id === pid && p.era);
     // #/cn/tech：年代線也可以直接帶主題
-    if (!period) return <RegionPage region={region} periods={periods} others={parallelRegions(world!).filter((r) => r.id !== region.id)} lens={initialLens(pid ?? lensSeg)} />;
+    if (!period) return <RegionPage region={region} periods={periods} lens={initialLens(pid ?? lensSeg)} />;
     return <EraPage key={period.id} region={region} period={period} siblings={periods.filter((p) => p.era === period.era)} lens={initialLens(lensSeg)} />;
   }
 }

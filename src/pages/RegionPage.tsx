@@ -1,6 +1,5 @@
 import type { WorldData } from '../data/schema';
 import { href, useDocTitle } from '../lib/route';
-import { PARALLEL } from '../lib/parallel';
 import { yearText } from '../lib/time';
 import { LENSES, lensAvailable, rememberLens, type Lens } from '../lib/lens';
 
@@ -8,7 +7,7 @@ type Region = WorldData['regions'][number];
 type Period = WorldData['timelines'][string][number];
 
 /** 地區年代線：朝代由上（古）而下（今），左右交錯排在一條縱軸兩側，每格大小相近。上方先選主題。 */
-export function RegionPage({ region, periods, others, lens }: { region: Region; periods: Period[]; others: Region[]; lens: Lens }) {
+export function RegionPage({ region, periods, lens }: { region: Region; periods: Period[]; lens: Lens }) {
   useDocTitle(`${region.name}歷史地圖`);
   const pick = (l: Lens) => { rememberLens(l); window.location.hash = href(region.id, ...(l === 'power' ? [] : [l])); };
   return (
@@ -18,7 +17,6 @@ export function RegionPage({ region, periods, others, lens }: { region: Region; 
         <h1>{region.name}</h1>
         <p>想看哪一種歷史？選好以後，點一個{region.id === 'cn' ? '朝代' : '時期'}</p>
         <LensTabs lens={lens} onPick={pick} />
-        {others.length > 0 && <a className="pl-link" href={href(PARALLEL)}>和{others.map((o) => o.name).join('、')}排在一起看 ▶</a>}
       </header>
       <ol className="periods">
         {periods.map((p, i) => {

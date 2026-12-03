@@ -6,7 +6,7 @@ import { yearText } from '../lib/time';
 
 /** 並排年代線：各地區用同一條年份刻度，移動滑鼠（或捲動）就看到同一年各地是什麼時期 */
 export function ParallelPage({ world }: { world: WorldData }) {
-  useDocTitle('同一年，各地的歷史');
+  useDocTitle('世界一起看');
   const regions = useMemo(() => parallelRegions(world), [world]);
   const layout = useMemo(() => layoutParallel(regions.map((r) => world.timelines[r.id])), [regions, world]);
   const ticks = useMemo(() => parallelTicks(layout), [layout]);
@@ -36,7 +36,7 @@ export function ParallelPage({ world }: { world: WorldData }) {
       onPointerLeave={() => { pointer.current = undefined; update(); }}>
       <a className="back" href={href()}>◀ 世界地圖</a>
       <header className="page-head">
-        <h1>同一年，各地的歷史</h1>
+        <h1>世界一起看</h1>
         <div className="pl-now" aria-live="polite">
           <b className="pl-year">{year > 0 ? `${year} 年` : `前 ${1 - year} 年`}</b>
           {regions.map((r, i) => {

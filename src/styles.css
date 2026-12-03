@@ -283,10 +283,9 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
 .src-license { font-size: 12px; color: var(--ink-soft); }
 
 /* ── 並排年代線 ── */
-.pl-link { display: inline-block; margin-top: 10px; pointer-events: auto; font: 700 15px var(--font-title); color: var(--gold-2); text-underline-offset: 4px; }
-.world-page .pl-link { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); margin: 0; padding: 10px 22px; font-size: 18px; text-decoration: none;
+.pl-link { position: absolute; left: 50%; bottom: 22px; transform: translateX(-50%); padding: 10px 22px; font: 700 18px var(--font-title); color: var(--gold-2); text-decoration: none;
   border: 1px solid var(--gold); border-radius: 4px; background: var(--panel-bg); box-shadow: var(--panel-frame); }
-.world-page .pl-link:hover { background: #3A2F22; }
+.pl-link:hover { background: #3A2F22; }
 .parallel-page .page-head { padding-bottom: 10px; background: linear-gradient(180deg, rgba(15, 26, 38, 1) 88%, rgba(15, 26, 38, 0)); }
 .pl-wrap, .pl-now { width: min(860px, calc(100% - 32px)); margin: 0 auto; }
 .pl-wrap { padding: 6px 0 80px; }

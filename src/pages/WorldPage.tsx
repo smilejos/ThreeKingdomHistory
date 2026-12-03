@@ -15,7 +15,6 @@ const MARGIN = { top: 96, right: 20, bottom: 20, left: 20 };
 /** 世界地圖：地區入口（中國、台灣、歐洲、北美洲）＋古代文明分布 */
 export function WorldPage({ world }: { world: WorldData }) {
   useDocTitle('歷史地圖');
-  const together = parallelRegions(world);
   const [topo, setTopo] = useState<Topology>();
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
 
@@ -111,7 +110,7 @@ export function WorldPage({ world }: { world: WorldData }) {
         <p>點一個地方，開始看它的歷史</p>
       </header>
 
-      {together.length > 1 && <a className="pl-link" href={href(PARALLEL)}>{together.map((r) => r.name).join('、')}排在一起看 ▶</a>}
+      {parallelRegions(world).length > 1 && <a className="pl-link" href={href(PARALLEL)}>世界一起看 ▶</a>}
 
       <div className="world-key">
         <span className="key-civ" />古代文明出現的地方（大約時間）
