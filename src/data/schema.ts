@@ -233,6 +233,8 @@ export const UnitSetMap = z.object({
   /** 地形資料解析度：60s＝ETOPO 1 弧分（約 1.8 公里，全國尺度夠用）；15s＝ETOPO 15 弧秒（約 450 公尺，
    *  範圍小的地圖用，例如臺灣），只在 relief_bbox 內使用，需先由 tools/fetch-raw.sh 下載對應圖塊 */
   relief_dem: z.enum(['60s', '15s']).default('60s'),
+  /** 底圖不畫的湖：Natural Earth 的湖名，或整類（'Reservoir' = 現代水庫） */
+  skip_lakes: z.array(z.string()).default([]),
   base_bbox: BBox,
   relief_bbox: BBox,
   view: BBox,

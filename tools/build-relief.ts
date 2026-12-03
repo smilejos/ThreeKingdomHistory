@@ -21,36 +21,64 @@ import { ROOT, unitSetMap, unitSetsFromArgs } from './unit-sets';
 
 const OUT = path.join(ROOT, 'public/data/geo');
 
-// 原始格網（與 fetch-raw.sh 一致）：緯度索引 5160 起、共 4×960 列；經度索引 14760 起、共 5400 欄
-const LAT0 = 5160, LON0 = 14760, ROWS = 3840, COLS = 5400;
-// 下載範圍（經緯度）；各單元集的 map.relief_bbox 必須在這之內，否則要先擴充 fetch-raw.sh 與上面的格網常數
-const DEM = { w: 66, s: -4, e: 156, n: 60 };
+// 原始格網（與 fetch-raw.sh 一致）：ETOPO 全球格網（每度 60 格）的兩塊，各分四段下載
+//   lat0／lon0：起始列、欄（自南緯 90、西經 180 起算）；每塊 3840 列
+type Block = { file: string; lat0: number; lon0: number; cols: number };
+const ROWS = 3840;
+const BLOCKS: Block[] = [
+  { file: 'z', lat0: 5160, lon0: 14760, cols: 5400 }, // 經度 66–156、緯度 -4–60（東亞）
+  { file: 'w', lat0: 6000, lon0: 9000, cols: 5760 }, // 經度 -30–66、緯度 10–74（歐洲、地中海、西亞）
+];
+// 各塊的經緯度範圍；單元集的 map.relief_bbox 必須落在某一塊內，或落在兩塊相接後的共同緯度內
+const blockBox = (b: Block) => ({ w: b.lon0 / 60 - 180, e: (b.lon0 + b.cols) / 60 - 180, s: b.lat0 / 60 - 90, n: (b.lat0 + ROWS) / 60 - 90 });
+/** relief_bbox 需要哪幾塊；涵蓋不到時回傳 null */
+function blocksFor([w, s, e, n]: [number, number, number, number]): Block[] | null {
+  const hit = BLOCKS.filter((b) => { const x = blockBox(b); return x.w < e && x.e > w; }).sort((a, b) => a.lon0 - b.lon0);
+  if (!hit.length) return null;
+  const boxes = hit.map(blockBox);
+  const ok = boxes[0].w <= w && boxes[boxes.length - 1].e >= e
+    && boxes.every((x, i) => x.s <= s && x.n >= n && (i === 0 || boxes[i - 1].e === x.w));
+  return ok ? hit : null;
+}
 const SHADE_W = 3600; // 陰影圖寬度（像素）；色圖用一半解析度
 // 地形誇張倍率：預設 7（全國尺度下山勢才看得出來），各單元集可用 map.relief_z 調整
 const EARTH_R = 6371008.8;
 
 // ── 讀 ETOPO（OPeNDAP .dods：文字 DDS + "Data:\n" + 兩個長度 + float32 big-endian）──
-function readDem() {
-  const z = new Float32Array(ROWS * COLS);
+const demCache = new Map<string, Float32Array>();
+function readDem(b: Block) {
+  const hit = demCache.get(b.file);
+  if (hit) return hit;
+  const z = new Float32Array(ROWS * b.cols);
   for (let k = 0; k < 4; k++) {
-    const buf = fs.readFileSync(path.join(ROOT, `raw/etopo/z_${k}.dods`));
+    const buf = fs.readFileSync(path.join(ROOT, `raw/etopo/${b.file}_${k}.dods`));
     const at = buf.indexOf('\nData:\n') + 7;
     const n = buf.readUInt32BE(at);
-    if (n !== 960 * COLS) throw new Error(`z_${k}.dods 長度不符：${n}`);
-    for (let i = 0; i < n; i++) z[k * 960 * COLS + i] = buf.readFloatBE(at + 8 + i * 4);
+    if (n !== 960 * b.cols) throw new Error(`${b.file}_${k}.dods 長度不符：${n}`);
+    for (let i = 0; i < n; i++) z[k * 960 * b.cols + i] = buf.readFloatBE(at + 8 + i * 4);
   }
+  demCache.set(b.file, z);
   return z;
 }
 
-function sampler(z: Float32Array) {
+function sampler(blocks: Block[]) {
+  const parts = blocks.map((b) => ({ ...b, z: readDem(b) }));
+  const first = parts[0], last = parts[parts.length - 1];
+  // 相接的各塊只取共同的緯度
+  const lat0 = Math.max(...parts.map((b) => b.lat0)), lat1 = Math.min(...parts.map((b) => b.lat0 + ROWS));
+  const lon0 = first.lon0, lon1 = last.lon0 + last.cols;
+  const at = (i: number, j: number) => {
+    const b = parts.length === 1 || j < last.lon0 ? first : last;
+    return b.z[(i - b.lat0) * b.cols + (j - b.lon0)];
+  };
+  const w = lon0 / 60 - 180 + 0.02, e = lon1 / 60 - 180 - 0.02, s = lat0 / 60 - 90 + 0.02, n = lat1 / 60 - 90 - 0.02;
   return (lon: number, lat: number) => {
     // 超出下載範圍就當作深海（陸地圖會被前端用陸地輪廓裁切，不受影響）
-    if (lon < 66.02 || lon > 155.98 || lat < -3.98 || lat > 59.98) return NaN;
-    const fi = (lat + 90) * 60 - 0.5 - LAT0, fj = (lon + 180) * 60 - 0.5 - LON0;
-    const i = Math.max(0, Math.min(ROWS - 2, Math.floor(fi))), j = Math.max(0, Math.min(COLS - 2, Math.floor(fj)));
+    if (lon < w || lon > e || lat < s || lat > n) return NaN;
+    const fi = (lat + 90) * 60 - 0.5, fj = (lon + 180) * 60 - 0.5;
+    const i = Math.max(lat0, Math.min(lat1 - 2, Math.floor(fi))), j = Math.max(lon0, Math.min(lon1 - 2, Math.floor(fj)));
     const di = Math.min(1, Math.max(0, fi - i)), dj = Math.min(1, Math.max(0, fj - j));
-    const a = z[i * COLS + j], b = z[i * COLS + j + 1], c = z[(i + 1) * COLS + j], d = z[(i + 1) * COLS + j + 1];
-    return (a * (1 - dj) + b * dj) * (1 - di) + (c * (1 - dj) + d * dj) * di;
+    return (at(i, j) * (1 - dj) + at(i, j + 1) * dj) * (1 - di) + (at(i + 1, j) * (1 - dj) + at(i + 1, j + 1) * dj) * di;
   };
 }
 
@@ -124,15 +152,15 @@ async function main() {
   const sets = unitSetsFromArgs();
   const cfgs = sets.map((id) => {
     const cfg = unitSetMap(id);
-    const [w, s, e, n] = cfg.relief_bbox;
-    if (w < DEM.w || s < DEM.s || e > DEM.e || n > DEM.n) {
-      throw new Error(`${id} 的 map.relief_bbox [${cfg.relief_bbox}] 超出 ETOPO 下載範圍 [${DEM.w}, ${DEM.s}, ${DEM.e}, ${DEM.n}]：請先擴充 tools/fetch-raw.sh 與 build-relief.ts 的格網常數`);
+    const blocks = blocksFor(cfg.relief_bbox);
+    if (!blocks) {
+      throw new Error(`${id} 的 map.relief_bbox [${cfg.relief_bbox}] 超出 ETOPO 下載範圍（${BLOCKS.map((b) => { const x = blockBox(b); return `[${x.w}, ${x.s}, ${x.e}, ${x.n}]`; }).join('、')}）：請先擴充 tools/fetch-raw.sh 與 build-relief.ts 的 BLOCKS`);
     }
-    return { id, cfg };
+    return { id, cfg, blocks };
   });
   console.log('讀取 ETOPO…');
-  const sample = sampler(readDem());
-  for (const { id, cfg } of cfgs) {
+  for (const { id, cfg, blocks } of cfgs) {
+    const sample = sampler(blocks);
     buildRelief(id, cfg, cfg.relief_dem === '15s' ? await fineSampler(cfg.relief_bbox, sample) : sample);
   }
   console.log('完成');

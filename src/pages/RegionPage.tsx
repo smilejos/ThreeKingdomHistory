@@ -22,6 +22,8 @@ export function RegionPage({ region, periods, lens }: { region: Region; periods:
         {periods.map((p, i) => {
           const ready = !!p.era && lensAvailable(lens, p.topics);
           const years = `${yearText(p.start)} – ${p.end ? yearText(p.end) : '至今'}`;
+          // 名稱較長的時期（歐洲）：年份放到名稱下面，牌子才放得下
+          const long = p.name.length > 5 ? ' long' : '';
           const body = (
             <>
               <b className="pd-name">{p.name}</b>
@@ -35,8 +37,8 @@ export function RegionPage({ region, periods, lens }: { region: Region; periods:
           return (
             <li key={p.id} className={i % 2 ? 'right' : 'left'}>
               {ready
-                ? <a className="period ready" href={href(region.id, p.id, ...(lens === 'power' ? [] : [lens]))}>{body}</a>
-                : <div className="period soon" aria-disabled="true">{body}</div>}
+                ? <a className={`period ready${long}`} href={href(region.id, p.id, ...(lens === 'power' ? [] : [lens]))}>{body}</a>
+                : <div className={`period soon${long}`} aria-disabled="true">{body}</div>}
             </li>
           );
         })}

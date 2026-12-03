@@ -280,6 +280,7 @@ routes:
   ```
   前後一年淡入淡出；畫在郡格上方，不必重切單元。環的方向不拘。
 - **手繪河道** `data/geo/<單元集>-rivers.yaml`（選填）：Natural Earth 沒有的河（臺灣各溪），`rivers: [{name, rank: 1|2|3, coords: [[經, 緯], …], sources}]`，由出海口或上游依序列點皆可；`npm run geo` 會併進底圖。
+- **歐洲例外**（使用者 2026-12-03 同意）：12 個時期共用 4 套單元集，羅馬兩期用 `rome`（見 project-guide §1）。座標用 Pleiades（CC BY 3.0），`-points.yaml` 每點記 `pid` 與 `title`，不用 CHGIS。
 - **一個朝代一套單元集**（使用者決定，2026-12-01）：東漢＝`han140`；西晉、唐等每個朝代各自新建（`jin280-units.yaml`、`tang740-units.yaml`），以該朝一部地理志的一個斷代為準。不要拿別代的單元集修補、也不要為了新朝代改 `han140`。命名與步驟見 project-guide §10。
 
 ### 授權注意

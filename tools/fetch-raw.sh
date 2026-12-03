@@ -23,6 +23,11 @@ for k in 0 1 2 3; do
   i0=$((5160 + k * 960)); i1=$((i0 + 959))
   [ -f raw/etopo/z_$k.dods ] || curl -sfL --retry 5 --retry-delay 20 --retry-all-errors -o raw/etopo/z_$k.dods "$ETOPO?z.z%5B$i0:1:$i1%5D%5B14760:1:20159%5D"
 done
+# 同一份資料的西半塊：經度 -30–66、緯度 10–74（歐洲、地中海、西亞），與上面那塊在經度 66 相接
+for k in 0 1 2 3; do
+  i0=$((6000 + k * 960)); i1=$((i0 + 959))
+  [ -f raw/etopo/w_$k.dods ] || curl -sfL --retry 5 --retry-delay 20 --retry-all-errors -o raw/etopo/w_$k.dods "$ETOPO?z.z%5B$i0:1:$i1%5D%5B9000:1:14759%5D"
+done
 # ETOPO 2022 15 弧秒（公有領域）：只給 map.relief_dem: 15s 的單元集（臺灣）用，15°×15° 圖塊、以左上角命名
 ETOPO15=https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif
 mkdir -p raw/etopo15

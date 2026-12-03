@@ -28,7 +28,7 @@ export function ParallelPage({ world }: { world: WorldData }) {
   }, [layout]);
 
   const year = layout.year(px);
-  const active = layout.columns.map((cs) => cs.find((c) => px >= c.top && px < c.bottom));
+  const active = layout.columns.map((cs) => cs.filter((c) => px >= c.top && px < c.bottom));
 
   return (
     <div className="region-page parallel-page" ref={page} onScroll={update}
@@ -40,9 +40,9 @@ export function ParallelPage({ world }: { world: WorldData }) {
         <div className="pl-now" aria-live="polite">
           <b className="pl-year">{year > 0 ? `${year} 年` : `前 ${1 - year} 年`}</b>
           {regions.map((r, i) => {
-            const c = active[i];
+            const now = active[i], c = now[0];
             const over = c?.p.until !== undefined && year > c.p.until;
-            return <span key={r.id}><i>{r.name}</i>{over ? <em>地圖只到 {c.p.until} 年</em> : <b>{c?.p.name}</b>}</span>;
+            return <span key={r.id}><i>{r.name}</i>{over ? <em>地圖只到 {c.p.until} 年</em> : <b className={now.length > 1 ? 'two' : undefined}>{now.map((x) => x.p.name).join('、')}</b>}</span>;
           })}
         </div>
       </header>
@@ -58,7 +58,7 @@ export function ParallelPage({ world }: { world: WorldData }) {
                 const body = <span className="pl-text"><b>{c.p.name}</b><small>{years}{c.p.note && `・${c.p.note}`}</small></span>;
                 // 「至今」的格子裡，地圖還沒做到的年份畫淡
                 const rest = c.p.until !== undefined && c.p.until + 1 < c.y1 && <i className="pl-rest" style={{ top: layout.pos(c.p.until + 1) - c.top }} />;
-                const cls = `pl-card${c.deep ? ' deep' : ''}${active[i] === c ? ' on' : ''}`;
+                const cls = `pl-card${c.deep ? ' deep' : ''}${active[i].includes(c) ? ' on' : ''}${c.lane === undefined ? '' : c.lane ? ' half right' : ' half'}`;
                 const style = { top: c.top, height: c.bottom - c.top - 3 };
                 return c.p.era
                   ? <a key={c.p.id} className={cls} style={style} href={href(regions[i].id, c.p.id)} title={`${c.p.name}　${years}`}>{body}{rest}</a>
