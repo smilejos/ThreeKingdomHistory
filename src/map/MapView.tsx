@@ -287,11 +287,29 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   })();
   const placeVisible = (tier: number, id: string) => tier === 1 || (tier === 2 && k >= 1.8) || k >= 3 || activePlaceIds.has(id);
 
-  // 旗幟避讓：太近的往上疊
+  // 旗幟避讓：太近的往上疊。landOnly（歐洲）小國太多，疊起來會插到別國去，
+  // 所以大國先放，放不下的小國先不插旗（放大地圖後位置分開就會出現）；正在發生的事件的參與者優先。
   const flagPos = useMemo(() => {
+    const at = (f: (typeof flags)[number]): XY => [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+    if (data.meta.landOnly) {
+      const star = new Set(activeEvents.flatMap((e) => e.sides.map((x) => x.polity)));
+      const s = culture ? 0.6 : 1;
+      const taken: [number, number, number, number][] = [];
+      const out: ((typeof flags)[number] & { sx: number; sy: number })[] = [];
+      for (const f of [...flags].sort((a, b) => Number(star.has(b.p.id)) - Number(star.has(a.p.id)) || b.count - a.count)) {
+        const [x, y] = at(f);
+        const half = ((leaderAt(f.p, t)?.name ?? identityAt(f.p, t).name).length * 7 + 5) * s;
+        for (const [dx, dy] of [[0, 0], [0, -20], [18, -10], [-18, -10], [0, 18]]) {
+          const b: [number, number, number, number] = [x + dx - half, y + dy - 40 * s, x + dx + Math.max(half, 30 * s), y + dy + 26 * s];
+          if (taken.some((q) => b[0] < q[2] && q[0] < b[2] && b[1] < q[3] && q[1] < b[3])) continue;
+          taken.push(b); out.push({ ...f, sx: x + dx, sy: y + dy }); break;
+        }
+      }
+      return out;
+    }
     const placed: XY[] = [];
     return flags.map((f) => {
-      let [x, y] = [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+      let [x, y] = at(f);
       for (let tries = 0; tries < 6; tries++) {
         if (!placed.some((q) => Math.abs(q[0] - x) < 34 && Math.abs(q[1] - y) < 34)) break;
         x += 22; y -= 18;
@@ -299,7 +317,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       placed.push([x, y]);
       return { ...f, sx: x, sy: y };
     });
-  }, [flags, tf]);
+  }, [flags, tf, activeEvents, culture, data]);
 
   // 標籤避讓：依重要度排序，重疊的次要標籤隱藏（圖示仍保留，除非圖示也被蓋住）
   const layout = useMemo(() => {
