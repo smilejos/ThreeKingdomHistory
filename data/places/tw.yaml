@@ -15,7 +15,7 @@ places:
   - {id: tw.sapat, name: 掃叭社, kind: city, coord: [121.322, 23.470], tier: 3, modern: 花蓮縣瑞穗鄉舞鶴臺地一帶的代表點, conf: low}
   - {id: tw.dadu, name: 大肚社, kind: city, coord: [120.544, 24.147], tier: 2, modern: 臺中市大肚區大肚臺地西麓一帶, conf: medium}
   - {id: tw.shalu, name: 沙轆社, kind: city, coord: [120.560, 24.233], tier: 2, modern: 臺中市沙鹿區舊聚落周邊, conf: medium}
-  - {id: tw.banxian, name: 半線, kind: city, coord: [120.541, 24.080], tier: 2, modern: 彰化市舊城周邊的區域代表點，營址待考, conf: medium}
+  - {id: tw.banxian, name: 半線, kind: city, coord: [120.541, 24.080], tier: 2, modern: 彰化市舊城周邊的區域代表點，營址待考, exists: {to: "~1723-07"}, conf: medium}
   - {id: tw.zhuzhan, name: 竹塹社, kind: city, coord: [120.980, 24.808], tier: 2, modern: 新竹市區與頭前溪下游一帶的代表點, conf: low}
   - {id: tw.shalian, name: 水沙連, kind: city, coord: [120.902, 23.846], tier: 2, modern: 南投縣魚池鄉日月潭周邊的區域代表點，交戰確點待考, conf: low}
   - {id: tw.zhushan, name: 竹圍, kind: city, coord: [120.686, 23.759], tier: 3, modern: 南投縣竹山鎮舊聚落一帶, exists: {from: "~1668-07"}, conf: medium}
@@ -32,3 +32,14 @@ places:
   - {id: tw.baccluan, name: 目加溜灣社, aliases: [目加溜灣], kind: city, coord: [120.293, 23.133], tier: 2, modern: 臺南市善化區善化舊聚落一帶, conf: medium}
   - {id: tw.lanyu, name: 蘭嶼, kind: city, coord: [121.551, 22.052], tier: 2, modern: 臺東縣蘭嶼鄉島內代表點, conf: high}
   - {id: tw.shuili-dadu, name: 水裡社, kind: city, coord: [120.534, 24.183], tier: 3, modern: 臺中市龍井區今水裡港及大肚溪口北側一帶的代表點, conf: low}
+  # 以下地點的名稱依年代分開：同一地方改名時前後相接（cn.* 的同地點是給中國明、清、民國時間軸用的）
+  - {id: tw.changhua, name: 彰化, kind: city, coord: [120.54, 24.08], tier: 3, modern: 彰化縣彰化市舊城, exists: {from: "~1723-07"}, conf: high}
+  - {id: tw.zhuluo, name: 諸羅, aliases: [諸羅山], kind: city, coord: [120.449, 23.48], tier: 3, modern: 嘉義市東區舊市區, exists: {to: "1788-01"}, conf: high}
+  - {id: tw.taiwan-fucheng, name: 臺灣府城, kind: capital, coord: [120.2, 22.995], tier: 3, modern: 臺南市中西區舊城, exists: {to: "~1887-10"}, conf: high}
+  - {id: tw.tainan, name: 臺南, aliases: [臺南府城], kind: city, coord: [120.2, 22.995], tier: 3, modern: 臺南市中西區舊城, exists: {from: "~1887-10"}, conf: high}
+  - {id: tw.anping, name: 安平, kind: ford, coord: [120.162, 23.001], tier: 3, modern: 臺南市安平區安平古堡周邊舊聚落與舊港, conf: high}
+  - {id: tw.madou, name: 麻豆, kind: city, coord: [120.248, 23.181], tier: 3, modern: 臺南市麻豆區舊市街, conf: medium}
+  - {id: tw.jilong-port, name: 雞籠港, aliases: [基隆港], kind: ford, coord: [121.74, 25.14], tier: 3, modern: 基隆市基隆港內港一帶, exists: {to: "~1875-12"}, conf: high}
+  - {id: tw.taipei-city, name: 臺北城, aliases: [臺北府城], kind: city, coord: [121.511, 25.041], tier: 3, modern: 臺北市中正區舊城範圍（城牆約 1904 年拆完）, exists: {from: "~1882-01", to: "~1904-12"}, conf: high}
+  - {id: tw.taihoku-airfield, name: 臺北飛行場, kind: site, coord: [121.552, 25.068], tier: 3, modern: 臺北市松山區松山機場, exists: {from: "1936-03"}, conf: high}
+  - {id: tw.taihoku-hall, name: 臺北公會堂, kind: site, coord: [121.51, 25.043], tier: 3, modern: 臺北市中正區中山堂, conf: high}

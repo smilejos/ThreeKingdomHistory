@@ -1,5 +1,5 @@
 places:
-  - {id: tw.taipei, name: "臺北", kind: capital, coord: [121.512,25.04], tier: 1, modern: "臺北市中正區中央政府機關一帶（代表點）", conf: high, status: draft}
+  - {id: tw.taipei, name: "臺北", kind: capital, coord: [121.512,25.04], tier: 1, modern: "臺北市中正區中央政府機關一帶（代表點）", exists: {from: "~1904-12"}, conf: high, status: draft}
   - {id: tw.tobacco-228, name: "天馬茶房舊址", kind: site, coord: [121.51,25.054], tier: 3, modern: "臺北市大同區南京西路與延平北路交會一帶", exists: {from: "~1939"}, conf: high, status: draft}
   - {id: tw.executive-office-1945, name: "臺灣省行政長官公署舊址", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區今行政院院區", exists: {from: "1945-10-25", to: "1947-05-17"}, conf: high, status: draft}
   - {id: tw.legislative-yuan, name: "立法院", kind: site, coord: [121.52,25.043], tier: 3, modern: "臺北市中正區中山南路立法院院區", exists: {from: "~1960"}, conf: high, status: draft}
@@ -22,7 +22,7 @@ places:
   - {id: tw.tzu-chi, name: "慈濟靜思精舍", kind: site, coord: [121.59,24.044], tier: 3, modern: "花蓮縣新城鄉康樂村靜思精舍", exists: {from: "1969-05-10"}, conf: high, status: draft}
   - {id: tw.puming-temple, name: "普明寺", kind: site, coord: [121.590,24.045], tier: 3, modern: "花蓮縣新城鄉靜思精舍旁普明寺一帶", exists: {from: "~1963"}, conf: medium, status: draft}
   - {id: tw.foguangshan, name: "佛光山", kind: site, coord: [120.446,22.751], tier: 3, modern: "高雄市大樹區佛光山寺", exists: {from: "1967-05"}, conf: high, status: draft}
-  - {id: tw.jiayi, name: "嘉義", kind: city, coord: [120.449,23.48], tier: 2, modern: "嘉義市東區舊市區（代表點）", conf: high, status: draft}
+  - {id: tw.jiayi, name: "嘉義", kind: city, coord: [120.449,23.48], tier: 2, modern: "嘉義市東區舊市區（代表點）", exists: {from: "1788-01"}, conf: high, status: draft}
   - {id: tw.taichung, name: "臺中", kind: city, coord: [120.683,24.139], tier: 2, modern: "臺中市中區及鄰近舊市區（代表點）", conf: high, status: draft}
   - {id: tw.dadu-ntus, name: "東海大學", kind: site, coord: [120.6,24.18], tier: 3, modern: "臺中市西屯區東海大學校園", exists: {from: "1955-11"}, conf: high, status: draft}
   - {id: tw.nmns, name: "國立自然科學博物館", kind: site, coord: [120.666,24.157], tier: 3, modern: "臺中市北區國立自然科學博物館", exists: {from: "1986-01-01"}, conf: high, status: draft}

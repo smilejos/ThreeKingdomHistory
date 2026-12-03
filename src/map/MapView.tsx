@@ -14,8 +14,7 @@ import { CULTURE_KEEP_MONTHS, eventIcon, isCultureLens, type Lens } from '../lib
 import { eventTopics } from '../data/schema';
 import {
   ownershipAt, ownershipKey, capitalAt, identityAt, leaderAt, eventWindow, trackAt,
-  type Data, type EventC, type Owner, type PolityC,
-} from '../lib/state';
+  isDeepTime, type Data, type EventC, type Owner, type PolityC } from '../lib/state';
 
 type UnitProps = { id: string; name: string; zhou: string; seat: [number, number]; frontier: boolean };
 /** 地形圖在 scale=1、translate=[0,0] 投影座標中的範圍（tools/build-relief.ts 產生） */
@@ -151,7 +150,8 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [data]);
   /** 時刻 t 時這個地點要怎麼畫：null＝還沒登場；capital 在當上都城前降為 city */
   const placeKindAt = (p: Data['places'][number], t: number): Data['places'][number]['kind'] | null => {
-    if ((LATE_KINDS.has(p.kind) || (p.kind === 'site' && !ancient)) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
+    // 數萬年的史前時間軸：除了考古遺址，城鎮與港口也等到第一次有記載才畫
+    if ((LATE_KINDS.has(p.kind) || (p.kind === 'site' ? !ancient : isDeepTime(data))) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
     if (p.kind === 'capital' && t < (capitalSince.get(p.id) ?? -Infinity)) return 'city';
     return p.kind;
   };

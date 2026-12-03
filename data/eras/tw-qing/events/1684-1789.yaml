@@ -3,7 +3,7 @@ events:
     type: "founding"
     title: "清廷設臺灣府與三縣"
     start: "1684-05-27"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 1
     kid: "鄭氏投降後，清廷在臺灣設一個府、三個縣，派官員來管理。府城就在今天的臺南。"
     detail: "康熙二十三年四月十四日（西曆 1684 年 5 月 27 日），清廷設臺灣府及臺灣、鳳山、諸羅三縣。名義轄區廣於實際治理。"
@@ -25,7 +25,7 @@ events:
     type: "politics"
     title: "清軍在臺澎部署守備"
     start: "~1684-07"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     kid: "清軍在府城和澎湖分設軍隊，派兵守城、港口和海路，兵員由福建各地輪調。"
     detail: "康熙二十三年初設軍制，年中排位。府志的營汛表記有後續調整。"
@@ -36,7 +36,7 @@ events:
     type: "politics"
     title: "臺灣府由福建管轄"
     start: "~1684-07"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 3
     kid: "清廷把臺灣府交給福建的官員管理，另外派巡道到府城，巡察官吏和海防。"
     detail: "康熙二十三年設臺廈道，取當年年中。臺廈道轄區包括福建沿海部分地方。"
@@ -58,7 +58,7 @@ events:
     type: "migration"
     title: "南部墾地延伸到諸羅"
     start: "~1696-07"
-    place: "cn.chiayi-qing"
+    place: "tw.zhuluo"
     importance: 2
     kid: "官府在南部已有城鎮和田地，沿海和河邊的村莊也逐漸連成一片，向諸羅附近延伸。"
     detail: "康熙三十五年《臺灣府志》的街里、營汛與康熙五十六年《諸羅縣志》互核。用前者成書年份作第一個可靠截面，月份採年中，非一次開墾。"
@@ -69,7 +69,7 @@ events:
     type: "politics"
     title: "諸羅縣官移到諸羅山"
     start: "~1704-07"
-    place: "cn.chiayi-qing"
+    place: "tw.zhuluo"
     importance: 2
     kid: "早期諸羅縣借用府城辦公。縣治移到諸羅山後，官員更靠近當地的市街和村莊。"
     detail: "康熙四十三年移治諸羅山，取年中；諸羅縣舊治佳里興與官員實際僑治府城的說法需區分。"
@@ -122,7 +122,7 @@ events:
       - {polity: "tw.zhu-yigui", leaders: ["朱一貴","杜君英"]}
       - {polity: "cn.qing"}
     routes:
-      - {polity: "tw.zhu-yigui", kind: "march", start: "1721-05", end: "1721-06", label: "南路北上", path: ["tw.neimen",[120.34,22.88],"tw.erzan","cn.baodao-tainan-qing"]}
+      - {polity: "tw.zhu-yigui", kind: "march", start: "1721-05", end: "1721-06", label: "南路北上", path: ["tw.neimen",[120.34,22.88],"tw.erzan","tw.taiwan-fucheng"]}
     sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
     status: draft
 
@@ -130,7 +130,7 @@ events:
     type: "battle"
     title: "朱一貴攻入府城"
     start: "1721-06"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 2
     kid: "朱一貴一方攻入府城，清朝官兵離開。起事者中有些人對如何分配指揮權意見不同。"
     detail: "康熙六十年五月初克府城，農曆五月跨西曆五月下旬至六月；版圖採六月月格近似。"
@@ -164,7 +164,7 @@ events:
       - {polity: "tw.zhu-yigui", leaders: ["朱一貴"]}
     routes:
       - {polity: "cn.qing", kind: "naval", start: "1721-07", end: "1721-07", label: "福建渡海", path: ["cn.xiamen-qing",[119.05,24.01],"cn.luermen-qing"]}
-      - {polity: "cn.qing", kind: "march", start: "1721-07", end: "1721-07", label: "進入府城", path: ["cn.luermen-qing",[120.145,23.045],"cn.baodao-tainan-qing"]}
+      - {polity: "cn.qing", kind: "march", start: "1721-07", end: "1721-07", label: "進入府城", path: ["cn.luermen-qing",[120.145,23.045],"tw.taiwan-fucheng"]}
     sources: ["藍鼎元《東征集·平臺紀略》","《清聖祖實錄選輯》"]
     status: draft
 
@@ -186,7 +186,7 @@ events:
     type: "founding"
     title: "增設彰化縣與淡水同知"
     start: "~1723-07"
-    place: "cn.changhua-qing"
+    place: "tw.changhua"
     importance: 1
     kid: "清廷在半線設彰化縣，也讓淡水同知負責北部事務。官府從府城往北增加了管理的地方。"
     detail: "雍正元年議設彰化縣、淡水海防同知。取年中，次年縣官到任。淡水廳官署早期駐彰化，竹塹長期辦公另見 1756。"
@@ -259,7 +259,7 @@ events:
     type: "politics"
     title: "清廷規劃界間村社"
     start: "~1745-07"
-    place: "cn.baodao-tainan-qing"
+    place: "tw.taiwan-fucheng"
     importance: 3
     kid: "官府打算在移民村莊與山區部落之間留一帶土地，由已和官府往來的村社居住。"
     detail: "乾隆九年十二月高山上奏，西曆翌年初。乾隆十年部議覆准，取年中；清代官稱見原文。"
@@ -365,7 +365,7 @@ events:
     type: "battle"
     title: "林爽文攻下彰化"
     start: "1787-01"
-    place: "cn.changhua-qing"
+    place: "tw.changhua"
     importance: 2
     kid: "林爽文的隊伍從大里杙攻下彰化縣城。縣城短時間由起事者掌握，附近許多村莊也被捲進戰事。"
     detail: "據《欽定平定臺灣紀略》卷一，乾隆五十一年十一月二十九日攻陷彰化。該農曆日為西曆 1787 年一月。"
@@ -373,7 +373,7 @@ events:
       - {polity: "tw.lin-shuangwen", leaders: ["林爽文"]}
       - {polity: "cn.qing", leaders: ["孫景燧","俞峻"]}
     routes:
-      - {polity: "tw.lin-shuangwen", kind: "march", start: "1787-01", end: "1787-01", label: "攻入彰化", path: ["tw.dali",[120.598,24.086],"cn.changhua-qing"]}
+      - {polity: "tw.lin-shuangwen", kind: "march", start: "1787-01", end: "1787-01", label: "攻入彰化", path: ["tw.dali",[120.598,24.086],"tw.changhua"]}
     sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
     status: draft
 
@@ -426,7 +426,7 @@ events:
     title: "諸羅被圍"
     start: "~1787-07"
     end: "1787-12"
-    place: "cn.chiayi-qing"
+    place: "tw.zhuluo"
     importance: 2
     kid: "林爽文一方包圍諸羅，城內糧食越來越少。守城的軍民等了幾個月，才等到清軍援兵。"
     detail: "乾隆五十二年夏秋間圍城，取西曆七月排位；戰事有不同階段。"
@@ -449,7 +449,7 @@ events:
       - {polity: "tw.lin-shuangwen"}
     routes:
       - {polity: "cn.qing", kind: "naval", start: "1787-12", end: "1787-12", label: "援軍渡海", path: ["cn.xiamen-qing",[119.42,24.18],"cn.lukang-qing"]}
-      - {polity: "cn.qing", kind: "march", start: "1787-12", end: "1787-12", label: "南下解圍", path: ["cn.lukang-qing","cn.changhua-qing",[120.471,23.826],"tw.douliu-qing","cn.chiayi-qing"]}
+      - {polity: "cn.qing", kind: "march", start: "1787-12", end: "1787-12", label: "南下解圍", path: ["cn.lukang-qing","tw.changhua",[120.471,23.826],"tw.douliu-qing","tw.zhuluo"]}
     sources: ["《欽定平定臺灣紀略》","《清高宗實錄選輯》"]
     status: draft
 
@@ -457,7 +457,7 @@ events:
     type: "politics"
     title: "諸羅縣改名嘉義縣"
     start: "1787-12"
-    place: "cn.chiayi-qing"
+    place: "tw.zhuluo"
     importance: 2
     kid: "諸羅解圍後，乾隆皇帝把諸羅縣改名嘉義縣，表達對守城軍民的嘉許。"
     detail: "乾隆五十二年十一月改名之諭，西曆十二月。改名、解圍、消息抵臺各有時間。"
