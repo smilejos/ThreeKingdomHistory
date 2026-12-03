@@ -381,7 +381,7 @@ units:
   - {id: europe.banska-bystrica, name: 上匈牙利山地, zhou: 多瑙河, seat: 上匈牙利山地, anchors: []}
   - {id: europe.kosice, name: 科希策, zhou: 多瑙河, seat: 科希策, anchors: ["沙里什"], aliases: [{"name": "卡紹", "note": "德語"}, {"name": "考紹", "note": "匈牙利語"}]}
   - {id: europe.komarno, name: 科馬爾諾, zhou: 多瑙河, seat: 科馬爾諾, anchors: []}
-  - {id: europe.budapest, name: 布達與佩斯, zhou: 多瑙河, seat: 布達與佩斯, anchors: [], aliases: [{"name": "布達佩斯", "note": "布達、舊布達與佩斯於 1873 年合併後"}]}
+  - {id: europe.budapest, name: 布達佩斯, zhou: 多瑙河, seat: 布達與佩斯, anchors: [], aliases: [{"name": "布達佩斯", "note": "布達、舊布達與佩斯於 1873 年合併後"}]}
   - {id: europe.gyor, name: 小匈牙利平原, zhou: 多瑙河, seat: 小匈牙利平原, anchors: ["薩瓦里亞"]}
   - {id: europe.veszprem, name: 巴拉頓湖北, zhou: 多瑙河, seat: 巴拉頓湖北, anchors: []}
   - {id: europe.pecs, name: 佩奇, zhou: 多瑙河, seat: 佩奇, anchors: []}
@@ -405,7 +405,7 @@ units:
   - {id: europe.iasi, name: 雅西, zhou: 多瑙河, seat: 雅西, anchors: ["摩爾達維亞西部", "普魯特河01甲", "普魯特河02甲", "普魯特河03甲", "普魯特河04甲", "摩爾達維亞南緣01甲"]}
   # 巴爾幹
   - {id: europe.ljubljana, name: 克拉尼斯卡, zhou: 巴爾幹, seat: 克拉尼斯卡, anchors: ["下施蒂里亞", "伊松佐河谷01乙", "亞得里亞海岸01乙"]}
-  - {id: europe.zagreb, name: 薩格勒布, zhou: 巴爾幹, seat: 薩格勒布, anchors: []}
+  - {id: europe.zagreb, name: 札格雷布, zhou: 巴爾幹, seat: 薩格勒布, anchors: []}
   - {id: europe.osijek, name: 斯拉沃尼亞, zhou: 巴爾幹, seat: 斯拉沃尼亞, anchors: []}
   - {id: europe.rijeka, name: 里耶卡, zhou: 巴爾幹, seat: 里耶卡, anchors: ["茨雷斯島"], aliases: [{"name": "阜姆", "note": "義大利語名菲烏梅，兩戰間常用"}]}
   - {id: europe.pula, name: 伊斯特里亞, zhou: 巴爾幹, seat: 伊斯特里亞, anchors: ["亞得里亞海岸02乙", "伊斯特里亞西岸", "烏奇卡山地"]}
@@ -535,7 +535,7 @@ units:
   - {id: europe.sukhumi, name: 阿布哈茲海岸, zhou: 高加索, seat: 阿布哈茲海岸, anchors: ["黑海東岸01甲", "高加索山01甲"]}
   - {id: europe.kutaisi, name: 伊梅列季, zhou: 高加索, seat: 伊梅列季, anchors: ["高加索山02甲"]}
   - {id: europe.batumi, name: 阿扎爾海岸, zhou: 高加索, seat: 阿扎爾海岸, anchors: ["安納托利亞東緣03乙"]}
-  - {id: europe.tbilisi, name: 第比利斯, zhou: 高加索, seat: 第比利斯, anchors: []}
+  - {id: europe.tbilisi, name: 提比里斯, zhou: 高加索, seat: 第比利斯, anchors: []}
   - {id: europe.derbent, name: 傑爾賓特, zhou: 高加索, seat: 傑爾賓特, anchors: ["裏海西北岸"]}
   - {id: europe.yerevan, name: 葉里溫, zhou: 高加索, seat: 葉里溫, anchors: ["安納托利亞東緣01乙", "安納托利亞東緣02乙", "卡爾斯高原01乙"]}
   - {id: europe.baku, name: 巴庫, zhou: 高加索, seat: 巴庫, anchors: ["占賈", "裏海西南岸", "庫拉河下游"]}
@@ -553,7 +553,7 @@ units:
   - {id: europe.al-aqabah, name: 亞喀巴, zhou: 近東, seat: 亞喀巴, anchors: ["西奈沿緣03乙"]}
   - {id: europe.mosul, name: 摩蘇爾, zhou: 近東, seat: 摩蘇爾, anchors: ["艾比爾", "敘利亞兩河邊緣02乙", "敘利亞兩河邊緣03乙", "上底格里斯山麓", "小扎布河谷"]}
   - {id: europe.baghdad, name: 巴格達, zhou: 近東, seat: 巴格達, anchors: ["幼發拉底河中游", "迪亞拉河下游", "扎格羅斯山西側"]}
-  - {id: europe.basra, name: 巴士拉, zhou: 近東, seat: 巴士拉, anchors: ["底格里斯河下游濕地", "阿拉伯河下游"]}
+  - {id: europe.basra, name: 巴斯拉, zhou: 近東, seat: 巴士拉, anchors: ["底格里斯河下游濕地", "阿拉伯河下游"]}
   - {id: europe.al-qaim, name: 幼發拉底河東段, zhou: 近東, seat: 幼發拉底河東段, anchors: ["敘利亞兩河邊緣01乙"]}
   # 北非
   - {id: europe.tangier, name: 丹吉爾, zhou: 北非, seat: 丹吉爾, anchors: ["休達", "海峽非洲岸"]}

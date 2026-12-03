@@ -1,0 +1,1574 @@
+polities:
+  - id: eu.britain
+    name: 英國
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active:
+      from: "1707-05-01"
+    identities:
+      - from: "1707-05-01"
+        name: 大不列顛王國
+        flag: 英
+      - from: "1801-01-01"
+        name: 大不列顛與愛爾蘭聯合王國
+        flag: 英
+      - from: "1927-04-12"
+        name: 大不列顛與北愛爾蘭聯合王國
+        flag: 英
+    status: draft
+    capitals:
+      - place: eu.london
+        from: 1914-07
+  - id: eu.ireland
+    name: 愛爾蘭
+    flag: 愛
+    color: "#77288A"
+    kind: court
+    active:
+      from: "1922-12-06"
+    identities:
+      - from: "1922-12-06"
+        name: 愛爾蘭自由邦
+        flag: 愛
+      - from: "1937-12-29"
+        name: 愛爾蘭
+        flag: 愛
+    status: draft
+    capitals:
+      - place: eu.dublin
+        from: "1922-12-06"
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active:
+      from: ~0900
+    status: draft
+    identities:
+      - from: 1914-07
+        name: 挪威王國
+        flag: 挪
+    capitals:
+      - place: eu.oslo
+        from: 1914-07
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active:
+      from: ~0958
+    identities:
+      - from: "1814-01-14"
+        name: 丹麥王國
+        flag: 丹
+    status: draft
+    capitals:
+      - place: eu.copenhagen
+        from: 1914-07
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#0E9190"
+    kind: court
+    active:
+      from: ~0970
+    status: draft
+    identities:
+      - from: 1914-07
+        name: 瑞典王國
+        flag: 瑞典
+    capitals:
+      - place: eu.stockholm
+        from: 1914-07
+  - id: eu.iceland
+    name: 冰島
+    flag: 冰
+    color: "#6DC0D5"
+    kind: court
+    active:
+      from: "1918-12-01"
+    identities:
+      - from: "1918-12-01"
+        name: 冰島王國
+        flag: 冰
+      - from: "1944-06-17"
+        name: 冰島共和國
+        flag: 冰
+    status: draft
+    capitals:
+      - place: eu.reykjavik
+        from: "1918-12-01"
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active:
+      from: ~1139
+    identities:
+      - from: "1910-10-05"
+        name: 葡萄牙共和國
+        flag: 葡
+    status: draft
+    capitals:
+      - place: eu.lisbon
+        from: 1914-07
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active:
+      from: 1516-01
+    status: draft
+    identities:
+      - from: 1914-07
+        name: 西班牙王國
+        flag: 西
+      - from: "1931-04-14"
+        name: 西班牙第二共和國
+        flag: 西
+      - from: "1939-04-01"
+        name: 西班牙（佛朗哥政府）
+        flag: 西
+    capitals:
+      - place: eu.madrid
+        from: 1914-07
+        to: "1936-11-06"
+      - place: eu.valencia
+        from: "1936-11-06"
+        to: 1937-10
+      - place: eu.barcelona
+        from: 1937-10
+        to: 1939-01
+      - place: eu.madrid
+        from: "1939-04-01"
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active:
+      from: 0843-08
+    identities:
+      - from: 0843-08
+        name: 法蘭西王國
+        flag: 法
+      - from: "1792-09-22"
+        name: 法蘭西第一共和國
+        flag: 法
+      - from: "1804-05-18"
+        name: 法蘭西第一帝國
+        flag: 法
+      - from: "1814-04-06"
+        name: 法蘭西王國
+        flag: 法
+      - from: "1815-03-20"
+        name: 法蘭西第一帝國
+        flag: 法
+      - from: "1815-07-08"
+        name: 法蘭西王國
+        flag: 法
+      - from: "1848-02-24"
+        name: 法蘭西第二共和國
+        flag: 法
+      - from: "1852-12-02"
+        name: 法蘭西第二帝國
+        flag: 法
+      - from: "1870-09-04"
+        name: 法蘭西第三共和國
+        flag: 法
+      - from: "1942-11-11"
+        name: 法屬北非盟軍協作政府
+        flag: 法
+      - from: "1943-06-03"
+        name: 法國民族解放委員會
+        flag: 法
+      - from: "1944-06-03"
+        name: 法蘭西共和國臨時政府
+        flag: 法
+    status: draft
+    capitals:
+      - place: eu.paris
+        from: 1914-07
+        to: "1940-06-14"
+      - place: eu.paris
+        from: "1944-08-25"
+    sources:
+      - 1919 年《凡爾賽條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13
+    kid: 法國參與兩次世界大戰，戰時本土被占領，1944 年臨時政府收復巴黎。
+  - id: eu.austria
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active:
+      from: "0976"
+      to: "1938-03-13"
+    identities:
+      - from: "1156-09-17"
+        name: 奧地利公國
+        flag: 奧
+      - from: "1453-01-06"
+        name: 奧地利大公國
+        flag: 奧
+      - from: "1526-10-23"
+        name: 哈布斯堡君主國
+        flag: 奧
+      - from: "1804-08-11"
+        name: 奧地利帝國
+        flag: 奧
+      - from: "1867-06-08"
+        name: 奧匈帝國
+        flag: 奧
+      - from: "1918-11-12"
+        name: 德意志奧地利共和國
+        flag: 奧
+      - from: "1919-10-21"
+        name: 奧地利共和國
+        flag: 奧
+      - from: "1934-05-01"
+        name: 奧地利聯邦國
+        flag: 奧
+    status: draft
+    capitals:
+      - place: eu.vienna
+        from: 1914-07
+    sources:
+      - 1919 年《聖日耳曼條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13/ch25
+    kid: 奧匈帝國在一戰末解體，奧地利另建共和國，1938 年被德國兼併。
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active:
+      from: ~1291
+    identities:
+      - from: "1848-09-12"
+        name: 瑞士聯邦
+        flag: 瑞
+    status: draft
+    capitals:
+      - place: eu.bern
+        from: 1914-07
+  - id: eu.italy
+    name: 義大利
+    flag: 意
+    color: "#63A456"
+    kind: court
+    active:
+      from: "1861-03-17"
+    identities:
+      - from: "1861-03-17"
+        name: 義大利王國
+        flag: 意
+    status: draft
+    capitals:
+      - place: eu.rome
+        from: 1914-07
+        to: "1943-09-08"
+      - place: eu.brindisi
+        from: "1943-09-10"
+        to: "1944-02-11"
+      - place: eu.salerno
+        from: "1944-02-11"
+        to: "1944-07-15"
+      - place: eu.rome
+        from: "1944-07-15"
+  - id: eu.italian-social
+    name: 義大利社會共和國
+    flag: 義社
+    color: "#6DD596"
+    kind: court
+    active:
+      from: "1943-09-23"
+      to: "1945-04-25"
+    status: draft
+    capitals:
+      - place: eu.salo
+        from: "1943-09-23"
+    leaders:
+      - name: 貝尼托・墨索里尼
+        from: "1943-09-23"
+        title: 政府首長
+  - id: eu.hungary-modern
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active:
+      from: "1918-11-16"
+    status: draft
+    identities:
+      - from: "1918-11-16"
+        name: 匈牙利人民共和國
+        flag: 匈
+      - from: "1920-03-01"
+        name: 匈牙利王國
+        flag: 匈
+      - from: "1944-12-22"
+        name: 匈牙利王國臨時政府
+        flag: 匈
+    capitals:
+      - place: eu.budapest
+        from: "1918-11-16"
+  - id: eu.poland-modern
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active:
+      from: "1918-11-11"
+    status: draft
+    capitals:
+      - place: eu.warsaw
+        from: "1918-11-11"
+        to: "1939-09-28"
+      - place: eu.lublin
+        from: "1944-07-22"
+        to: "1945-01-17"
+      - place: eu.warsaw
+        from: "1945-01-17"
+    sources:
+      - 波蘭獨立博物館「1918 年 11 月 11 日」日期史料
+    kid: 波蘭重新建國後在第二次大戰遭德蘇占領，戰後國界向西移。
+  - id: eu.lithuania-modern
+    name: 立陶宛
+    flag: 立
+    color: "#D5D56D"
+    kind: court
+    active:
+      from: "1918-02-16"
+    status: draft
+    capitals:
+      - place: eu.kaunas
+        from: 1919-01
+        to: "1939-10-28"
+      - place: eu.vilnius
+        from: "1939-10-28"
+        to: 1940-06
+  - id: eu.estonia
+    name: 愛沙尼亞
+    flag: 愛沙
+    color: "#B26DD5"
+    kind: court
+    active:
+      from: "1918-02-24"
+    status: draft
+    capitals:
+      - place: eu.tallinn
+        from: "1918-02-24"
+  - id: eu.latvia
+    name: 拉脫維亞
+    flag: 拉
+    color: "#C9459D"
+    kind: court
+    active:
+      from: "1918-11-18"
+    status: draft
+    capitals:
+      - place: eu.riga
+        from: "1918-11-18"
+  - id: eu.russia
+    name: 俄羅斯
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active:
+      from: ~1263
+      to: "1917-11-08"
+    identities:
+      - from: ~1263
+        name: 莫斯科大公國
+        flag: 俄
+      - from: "1547-01-16"
+        name: 俄羅斯沙皇國
+        flag: 俄
+      - from: "1721-10-22"
+        name: 俄羅斯帝國
+        flag: 俄
+      - from: "1917-09-14"
+        name: 俄羅斯共和國
+        flag: 俄
+    status: draft
+    capitals:
+      - place: eu.saint-petersburg
+        from: 1914-07
+        to: 1914-08
+      - place: eu.petrograd
+        from: 1914-08
+        to: "1917-11-08"
+    leaders:
+      - name: 尼古拉二世
+        from: 1914-07
+        title: 沙皇
+      - name: 格奧爾基・李沃夫
+        from: "1917-03-15"
+        title: 臨時政府首長
+      - name: 亞歷山大・克倫斯基
+        from: "1917-07-21"
+        title: 臨時政府首長
+    sources:
+      - 美國國會圖書館「蘇聯檔案揭密」展覽〈內部運作：革命與內戰〉 https://www.loc.gov/exhibits/archives/intn.html
+    kid: 俄國參與第一次世界大戰，革命後先後成立臨時和蘇維埃政府。
+  - id: eu.russian-sfsr
+    name: 蘇維埃俄羅斯
+    flag: 蘇俄
+    color: "#6D6DD5"
+    kind: court
+    active:
+      from: "1917-11-08"
+      to: "1922-12-30"
+    status: draft
+    capitals:
+      - place: eu.petrograd
+        from: "1917-11-08"
+        to: "1918-03-12"
+      - place: eu.moscow
+        from: "1918-03-12"
+    leaders:
+      - name: 弗拉基米爾・列寧
+        from: "1917-11-08"
+        title: 人民委員會主席
+  - id: eu.ussr
+    name: 蘇聯
+    flag: 蘇
+    color: "#8E1F2B"
+    kind: court
+    active:
+      from: "1922-12-30"
+    status: draft
+    capitals:
+      - place: eu.moscow
+        from: "1922-12-30"
+    leaders:
+      - name: 弗拉基米爾・列寧
+        from: "1922-12-30"
+        title: 人民委員會主席
+      - name: 阿列克謝・李可夫
+        from: "1924-02-02"
+        title: 人民委員會主席
+      - name: 約瑟夫・史達林
+        from: 1929-12
+        title: 主要領導人
+    sources:
+      - 1922 年 12 月 30 日第一屆全蘇維埃代表大會《成立蘇聯條約》與宣言
+    kid: 蘇聯由數個蘇維埃共和國組成，擊退德軍，成為戰勝國之一。
+  - id: eu.bulgaria
+    name: 保加利亞
+    flag: 保
+    color: "#6DD57E"
+    kind: court
+    active:
+      from: "1878-07-13"
+    identities:
+      - from: "1908-09-22"
+        name: 保加利亞王國
+        flag: 保
+    status: draft
+    capitals:
+      - place: eu.sofia
+        from: 1914-07
+  - id: eu.romania
+    name: 羅馬尼亞
+    flag: 羅
+    color: "#B2D56D"
+    kind: court
+    active:
+      from: "1862-02-05"
+    identities:
+      - from: "1862-02-05"
+        name: 摩爾達維亞與瓦拉幾亞聯合公國
+        flag: 羅
+      - from: "1881-03-14"
+        name: 羅馬尼亞王國
+        flag: 羅
+    status: draft
+    capitals:
+      - place: eu.bucharest
+        from: 1914-07
+  - id: eu.serbia
+    name: 塞爾維亞
+    flag: 塞
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: "1815"
+      to: "1918-12-01"
+    identities:
+      - from: "1815"
+        name: 塞爾維亞自治政權
+        flag: 塞
+      - from: 1830-08
+        name: 塞爾維亞公國
+        flag: 塞
+      - from: "1882-02-22"
+        name: 塞爾維亞王國
+        flag: 塞
+    status: draft
+    capitals:
+      - place: eu.belgrade
+        from: 1914-07
+  - id: eu.montenegro
+    name: 蒙特內哥羅
+    flag: 蒙
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: ~1697
+      to: "1918-12-01"
+    status: draft
+    capitals:
+      - place: eu.cetinje
+        from: 1914-07
+  - id: eu.albania-modern
+    name: 阿爾巴尼亞
+    flag: 阿
+    color: "#822664"
+    kind: court
+    active:
+      from: "1912-11-28"
+    identities:
+      - from: "1912-11-28"
+        name: 阿爾巴尼亞公國
+        flag: 阿
+      - from: "1925-01-21"
+        name: 阿爾巴尼亞共和國
+        flag: 阿
+      - from: "1928-09-01"
+        name: 阿爾巴尼亞王國
+        flag: 阿
+      - from: "1944-10-22"
+        name: 阿爾巴尼亞臨時民主政府
+        flag: 阿
+    status: draft
+    capitals:
+      - place: eu.durres
+        from: 1914-07
+        to: 1916-02
+      - place: eu.tirana
+        from: 1920-02
+        to: 1939-04
+      - place: eu.tirana
+        from: 1944-11
+  - id: eu.yugoslavia
+    name: 南斯拉夫
+    flag: 南
+    color: "#79569A"
+    kind: court
+    active:
+      from: "1918-12-01"
+    identities:
+      - from: "1918-12-01"
+        name: 塞爾維亞人、克羅埃西亞人與斯洛維尼亞人王國
+        flag: 南
+      - from: "1929-10-03"
+        name: 南斯拉夫王國
+        flag: 南
+      - from: "1945-03-07"
+        name: 民主聯邦南斯拉夫
+        flag: 南
+    status: draft
+    capitals:
+      - place: eu.belgrade
+        from: "1918-12-01"
+  - id: eu.greece
+    name: 希臘
+    flag: 希
+    color: "#407DD8"
+    kind: court
+    active:
+      from: "1830-02-03"
+    identities:
+      - from: "1832-07-21"
+        name: 希臘王國
+        flag: 希
+      - from: "1924-03-25"
+        name: 希臘共和國
+        flag: 希
+      - from: "1935-11-03"
+        name: 希臘王國
+        flag: 希
+    status: draft
+    capitals:
+      - place: eu.athens
+        from: 1914-07
+  - id: eu.ottoman
+    name: 鄂圖曼
+    flag: 鄂
+    color: "#8A5428"
+    kind: court
+    active:
+      from: ~1299
+      to: "1922-11-01"
+    status: draft
+    identities:
+      - from: 1914-07
+        name: 鄂圖曼帝國
+        flag: 鄂
+    capitals:
+      - place: eu.constantinople
+        from: 1914-07
+  - id: eu.turkey
+    name: 土耳其
+    flag: 土
+    color: "#317731"
+    kind: court
+    active:
+      from: "1920-04-23"
+    identities:
+      - from: "1920-04-23"
+        name: 土耳其大國民議會政府
+        flag: 土
+      - from: "1923-10-29"
+        name: 土耳其共和國
+        flag: 土
+    status: draft
+    capitals:
+      - place: eu.ankara
+        from: "1920-04-23"
+    leaders:
+      - name: 穆斯塔法・凱末爾
+        from: "1920-04-23"
+        title: 議長，後任總統
+      - name: 伊斯梅特・伊諾努
+        from: "1938-11-11"
+        title: 總統
+    sources:
+      - 土耳其大國民議會 1923 年 10 月 29 日第 364 號憲法修正法
+    kid: 安卡拉政府建立共和國，取代原先的鄂圖曼帝國。
+  - id: eu.egypt
+    name: 埃及
+    flag: 埃
+    color: "#BE8844"
+    kind: court
+    active:
+      from: "1922-02-28"
+    identities:
+      - from: "1805-07-09"
+        name: 埃及自治政權
+        flag: 埃
+      - from: "1922-03-15"
+        name: 埃及王國
+        flag: 埃
+    status: draft
+    capitals:
+      - place: eu.cairo
+        from: "1922-02-28"
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CF6A1A"
+    kind: court
+    active:
+      from: "1581-07-26"
+    identities:
+      - from: "1581-07-26"
+        name: 荷蘭聯省共和國
+        flag: 荷
+      - from: "1795-01-19"
+        name: 巴達維亞共和國
+        flag: 荷
+      - from: "1806-06-05"
+        name: 荷蘭王國（波拿巴王朝）
+        flag: 荷
+      - from: "1815-03-16"
+        name: 荷蘭聯合王國
+        flag: 荷
+      - from: "1830-10-04"
+        name: 荷蘭王國
+        flag: 荷
+    status: draft
+    capitals:
+      - place: eu.the-hague
+        from: 1914-07
+  - id: eu.belgium
+    name: 比利時
+    flag: 比
+    color: "#B2A534"
+    kind: court
+    active:
+      from: "1830-10-04"
+    status: draft
+    capitals:
+      - place: eu.brussels
+        from: 1914-07
+  - id: eu.luxembourg
+    name: 盧森堡
+    flag: 盧
+    color: "#31AA92"
+    kind: court
+    active:
+      from: "1815-06-09"
+    status: draft
+    capitals:
+      - place: eu.luxembourg
+        from: 1914-07
+  - id: eu.germany
+    name: 德國
+    flag: 德
+    color: "#3C5A86"
+    kind: court
+    active:
+      from: "1871-01-01"
+      to: "1945-06-05"
+    identities:
+      - from: "1871-01-01"
+        name: 德意志帝國
+        flag: 德
+      - from: 1919-08
+        name: 威瑪共和國
+        flag: 德
+      - from: "1933-01-30"
+        name: 德國（納粹政府）
+        flag: 德
+    status: draft
+    capitals:
+      - place: eu.berlin
+        from: 1914-07
+    leaders:
+      - name: 威廉二世
+        from: 1914-07
+        title: 皇帝
+      - name: 弗里德里希・艾伯特
+        from: "1919-02-11"
+        title: 總統
+      - name: 保羅・馮・興登堡
+        from: "1925-05-12"
+        title: 總統
+      - name: 阿道夫・希特勒
+        from: "1933-01-30"
+        title: 總理及納粹領袖
+      - name: 卡爾・鄧尼茨
+        from: "1945-04-30"
+        title: 戰末總統
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    kid: 德國經歷帝國、共和與納粹獨裁，兩次世界大戰都戰敗。
+  - id: eu.czechoslovakia
+    name: 捷克斯洛伐克
+    flag: 捷斯
+    color: "#79C8C8"
+    kind: court
+    active:
+      from: "1918-10-28"
+    status: draft
+    capitals:
+      - place: eu.prague
+        from: "1918-10-28"
+  - id: eu.finland
+    name: 芬蘭
+    flag: 芬
+    color: "#31AA31"
+    kind: court
+    active:
+      from: "1917-12-06"
+    status: draft
+    capitals:
+      - place: eu.helsinki
+        from: "1917-12-06"
+  - id: eu.iraq
+    name: 伊拉克
+    flag: 伊拉
+    color: "#6DABD5"
+    kind: court
+    active:
+      from: "1932-10-03"
+    status: draft
+    capitals:
+      - place: eu.baghdad
+        from: "1932-10-03"
+  - id: eu.jordan
+    name: 外約旦－約旦
+    flag: 約
+    color: "#6DD5D5"
+    kind: court
+    active:
+      from: 1921-04
+    identities:
+      - from: "1921-04-11"
+        name: 外約旦埃米爾國
+        flag: 約
+    status: draft
+    capitals:
+      - place: eu.amman
+        from: 1921-04
+  - id: eu.syria
+    name: 敘利亞
+    flag: 敘
+    color: "#D56DD5"
+    kind: court
+    active:
+      from: "1944-01-01"
+    status: draft
+    capitals:
+      - place: eu.damascus
+        from: "1944-01-01"
+  - id: eu.lebanon
+    name: 黎巴嫩
+    flag: 黎
+    color: "#45C945"
+    kind: court
+    active:
+      from: "1943-11-22"
+    status: draft
+    capitals:
+      - place: eu.tripoli-lebanon
+        from: "1943-11-22"
+  - id: eu.tangier-international
+    name: 丹吉爾國際區
+    flag: 丹吉
+    color: "#6C463D"
+    kind: court
+    active:
+      from: "1924"
+    status: draft
+    capitals:
+      - place: eu.tangier
+        from: "1924"
+  - id: eu.tangier-moroccan
+    name: 丹吉爾特區
+    flag: 丹特
+    color: "#6DD5AB"
+    kind: court
+    active:
+      from: "1912-11-27"
+      to: 1924-05
+    status: draft
+    capitals:
+      - place: eu.tangier
+        from: 1914-07
+  - id: eu.libya-bma
+    name: 英軍管理區（利比亞）
+    flag: 英利
+    color: "#6DD5C0"
+    kind: warlord
+    active:
+      from: 1943-02
+    status: draft
+    capitals:
+      - place: eu.tripoli
+        from: 1943-02
+  - id: eu.dodecanese-bma
+    name: 英軍管理區（多德卡尼薩）
+    flag: 英羅
+    color: "#6D6DD5"
+    kind: warlord
+    active:
+      from: 1945-05
+    status: draft
+    capitals:
+      - place: eu.rhodes
+        from: 1945-05
+  - id: eu.occ-fr
+    name: 法國占領區
+    flag: 法占
+    color: "#86B4E8"
+    kind: warlord
+    active:
+      from: 1945-07
+    status: draft
+  - id: eu.occ-us
+    name: 美國占領區
+    flag: 美占
+    color: "#C2A93F"
+    kind: warlord
+    active:
+      from: 1945-07
+    status: draft
+  - id: eu.occ-uk
+    name: 英國占領區
+    flag: 英占
+    color: "#E3A6B8"
+    kind: warlord
+    active:
+      from: 1945-07
+    status: draft
+  - id: eu.occ-ussr
+    name: 蘇聯占領區
+    flag: 蘇占
+    color: "#A8423C"
+    kind: warlord
+    active:
+      from: 1945-07
+    status: draft
+  - id: eu.berlin-west-sectors
+    name: 柏林西部三國區
+    flag: 柏西
+    color: "#268226"
+    kind: warlord
+    active:
+      from: 1945-07
+    status: draft
+  - id: eu.vienna-allied
+    name: 維也納四國占領區
+    flag: 維盟
+    color: "#AB6DD5"
+    kind: warlord
+    active:
+      from: 1945-08
+    status: draft
+  - id: eu.venezia-giulia-amg
+    name: 威尼斯朱利亞英美軍管區
+    flag: 朱軍
+    color: "#6DD596"
+    kind: warlord
+    active:
+      from: "1945-06-12"
+    status: draft
+  - id: eu.bornholm-ussr
+    name: 博恩霍爾姆蘇軍占區
+    flag: 博蘇
+    color: "#ABD56D"
+    kind: warlord
+    active:
+      from: "1945-05-09"
+    status: draft
+  - id: eu.vichy
+    name: 維琪法國
+    flag: 維
+    color: "#6D6DD5"
+    kind: court
+    active:
+      from: "1940-07-10"
+      to: "1944-08-20"
+    status: draft
+    capitals:
+      - place: eu.vichy
+        from: "1940-07-10"
+    leaders:
+      - name: 菲利普・貝當
+        from: "1940-07-10"
+        title: 國家元首
+  - id: eu.finland-red
+    name: 芬蘭紅軍政府
+    flag: 芬紅
+    color: "#9A3462"
+    kind: court
+    active:
+      from: 1918-02
+      to: "1918-04-14"
+    kid: 芬蘭紅衛隊與人民代表團控制南部城市，內戰失敗後失去據點。
+    sources:
+      - 芬蘭戰爭博物館與坦佩雷博物館「1918 年坦佩雷」展覽
+    capitals:
+      - place: eu.tampere
+        from: 1918-02
+    status: draft
+  - id: eu.ukraine-central
+    name: 烏克蘭人民共和國（中央拉達）
+    flag: 拉達
+    color: "#D69835"
+    kind: court
+    active:
+      from: "1917-11-20"
+      to: "1918-04-29"
+    kid: 由中央拉達建立，先自治後獨立，在德軍介入下短暫恢復首都。
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    capitals:
+      - place: eu.kyiv
+        from: "1917-11-20"
+    status: draft
+  - id: eu.ukraine-ssr
+    name: 烏克蘭蘇維埃共和國
+    flag: 烏蘇
+    color: "#A33D3E"
+    kind: court
+    active:
+      from: 1918-01
+      to: "1922-12-30"
+    kid: 布爾什維克建立的烏克蘭政府，1922 年成為蘇聯的創始成員。
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    capitals:
+      - place: eu.kharkiv
+        from: 1918-01
+    status: draft
+  - id: eu.ukraine-hetmanate
+    name: 烏克蘭國
+    flag: 赫特
+    color: "#61AAB4"
+    kind: court
+    active:
+      from: "1918-04-29"
+      to: 1918-12
+    kid: 斯科羅帕茨基在德軍支援下組成政府，德國戰敗後垮臺。
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    capitals:
+      - place: eu.kyiv
+        from: "1918-04-29"
+    status: draft
+  - id: eu.ukraine-directory
+    name: 烏克蘭人民共和國（督政府）
+    flag: 烏督
+    color: "#D69835"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1920-11
+    kid: 督政府推翻斯科羅帕茨基，恢復人民共和國，後來在戰爭中失去控制區。
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    capitals:
+      - place: eu.kyiv
+        from: 1918-12
+    status: draft
+  - id: eu.west-ukraine
+    name: 西烏克蘭人民共和國
+    flag: 西烏
+    color: "#856039"
+    kind: court
+    active:
+      from: "1918-11-22"
+      to: 1919-07
+    kid: 加利西亞的烏克蘭領袖在奧匈解體後建政，隨後與波蘭軍交戰。
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    capitals:
+      - place: eu.ternopil
+        from: "1918-11-22"
+    status: draft
+  - id: eu.caucasus-commission
+    name: 外高加索聯合政府
+    flag: 高聯
+    color: "#BB8F86"
+    kind: court
+    active:
+      from: 1917-11
+      to: "1918-05-28"
+    kid: 俄國革命後組成區域政府，短暫建成聯邦，1918 年分裂成三國。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.tbilisi
+        from: 1917-11
+    status: draft
+  - id: eu.georgia-dem
+    name: 喬治亞民主共和國
+    flag: 喬
+    color: "#DDA52F"
+    kind: court
+    active:
+      from: "1918-05-26"
+      to: 1921-03
+    kid: 第一次世界大戰末期成立，1921 年被紅軍攻占。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.tbilisi
+        from: "1918-05-26"
+    status: draft
+  - id: eu.armenia-first
+    name: 亞美尼亞第一共和國
+    flag: 亞
+    color: "#6355A1"
+    kind: court
+    active:
+      from: "1918-05-28"
+      to: 1920-12
+    kid: 在鄂圖曼與俄羅斯帝國瓦解時建國，1920 年底蘇維埃化。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.yerevan
+        from: "1918-05-28"
+    status: draft
+  - id: eu.azerbaijan-dem
+    name: 亞塞拜然民主共和國
+    flag: 亞塞
+    color: "#428B96"
+    kind: court
+    active:
+      from: 1918-09
+      to: 1920-04
+    kid: 外高加索聯邦解散後獨立，以巴庫為首都，1920 年失去政權。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.baku
+        from: 1918-09
+    status: draft
+  - id: eu.georgia-ssr
+    name: 喬治亞蘇維埃共和國
+    flag: 喬蘇
+    color: "#94396C"
+    kind: court
+    active:
+      from: "1921-02-25"
+      to: 1922-03
+    kid: 紅軍攻占提比里斯後成立，1922 年加入外高加索聯邦。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.tbilisi
+        from: "1921-02-25"
+    status: draft
+  - id: eu.armenia-ssr
+    name: 亞美尼亞蘇維埃共和國
+    flag: 亞蘇
+    color: "#577FAC"
+    kind: court
+    active:
+      from: 1920-12
+      to: 1922-03
+    kid: 1920 年成立，1922 年加入外高加索聯邦。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.yerevan
+        from: 1920-12
+    status: draft
+  - id: eu.azerbaijan-ssr
+    name: 亞塞拜然蘇維埃共和國
+    flag: 塞蘇
+    color: "#46B289"
+    kind: court
+    active:
+      from: 1920-04
+      to: 1922-03
+    kid: 紅軍占巴庫後成立，1922 年加入外高加索聯邦。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.baku
+        from: 1920-04
+    status: draft
+  - id: eu.transcaucasia-ssr
+    name: 外高加索蘇維埃聯邦
+    flag: 高蘇
+    color: "#A16DD5"
+    kind: court
+    active:
+      from: 1922-03
+      to: "1922-12-30"
+    kid: 由喬治亞、亞美尼亞、亞塞拜然三個蘇維埃共和國組成，1922 年加入蘇聯。
+    sources:
+      - 1922 年 12 月 30 日第一屆全蘇維埃代表大會《成立蘇聯條約》與宣言
+    capitals:
+      - place: eu.tbilisi
+        from: 1922-03
+    status: draft
+  - id: eu.belarus-ssr
+    name: 白俄羅斯蘇維埃共和國
+    flag: 白蘇
+    color: "#E26747"
+    kind: court
+    active:
+      from: 1920-08
+      to: "1922-12-30"
+    kid: 蘇維埃政權在波蘇戰後控制白俄羅斯東部，後成為蘇聯創始成員。
+    sources:
+      - 1922 年 12 月 30 日第一屆全蘇維埃代表大會《成立蘇聯條約》與宣言
+    capitals:
+      - place: eu.minsk
+        from: 1920-08
+    status: draft
+  - id: eu.kars-council
+    name: 卡爾斯地方委員會
+    flag: 卡委
+    color: "#5BBF99"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1919-04
+    kid: 鄂圖曼軍撤出後組成地方政府，1919 年英軍令其解散。
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    capitals:
+      - place: eu.kars
+        from: 1918-12
+    status: draft
+  - id: eu.white-east
+    name: 俄國東部白軍政權
+    flag: 東白
+    color: "#AC6735"
+    kind: warlord
+    active:
+      from: 1918-06
+      to: 1919-07
+    kid: 俄國內戰中，東部反布爾什維克政權曾沿窩瓦河與鐵路西進。
+    sources:
+      - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
+    capitals:
+      - place: eu.samara
+        from: 1918-06
+    status: draft
+  - id: eu.white-north
+    name: 俄國北方白軍政權
+    flag: 北白
+    color: "#D3A37A"
+    kind: warlord
+    active:
+      from: "1918-08-02"
+      to: 1920-02
+    kid: 北方反布爾什維克政府在協約國干涉下，以阿爾漢格爾斯克為基地。
+    sources:
+      - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
+    capitals:
+      - place: eu.archangel
+        from: "1918-08-02"
+    status: draft
+  - id: eu.white-south
+    name: 俄國南方白軍政權
+    flag: 南白
+    color: "#666255"
+    kind: warlord
+    active:
+      from: 1918-08
+      to: 1920-11
+    kid: 鄧尼金等人在南部建立反布爾什維克政權，紅軍於 1920 年把主力逼出大陸。
+    sources:
+      - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
+    capitals:
+      - place: eu.krasnodar
+        from: 1918-08
+    status: draft
+  - id: eu.yugo-provisional
+    name: 斯洛維尼亞人、克羅埃西亞人與塞爾維亞人國
+    flag: 南委
+    color: "#C57D37"
+    kind: court
+    active:
+      from: 1918-11
+      to: "1918-12-01"
+    kid: 前奧匈南斯拉夫各地的短暫聯合政權，後與塞爾維亞組成王國。
+    sources:
+      - 美國國務院史家辦公室〈南斯拉夫：承認與外交關係〉 https://history.state.gov/countries/yugoslavia
+    capitals:
+      - place: eu.zagreb
+        from: 1918-11
+    status: draft
+  - id: eu.shkoder-allied
+    name: 斯庫台協約國管理區
+    flag: 斯管
+    color: "#D26953"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1920-08
+    kid: 第一次世界大戰結束後，由協約國短暫管理。
+    sources:
+      - 英國國家陸軍博物館〈塞薩洛尼基戰役〉 https://www.nam.ac.uk/explore/salonika-campaign
+    capitals:
+      - place: eu.shkoder
+        from: 1918-12
+    status: draft
+  - id: eu.occ-rhine-fr
+    name: 萊茵法國占領區
+    flag: 萊法
+    color: "#79AAD9"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1930-06
+    kid: 停戰後法國軍隊管理部分萊茵河左岸及橋頭。
+    sources:
+      - 1918 年對德停戰協定文本 https://history.state.gov/historicaldocuments/frus1919Parisv02/d1
+    capitals:
+      - place: eu.mainz
+        from: 1918-12
+    status: draft
+  - id: eu.occ-rhine-uk
+    name: 萊茵英國占領區
+    flag: 萊英
+    color: "#DA8D63"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1926-01
+    kid: 英軍戰後進駐科隆橋頭，後按和約撤離。
+    sources:
+      - 1918 年對德停戰協定文本 https://history.state.gov/historicaldocuments/frus1919Parisv02/d1
+    capitals:
+      - place: eu.cologne
+        from: 1918-12
+    status: draft
+  - id: eu.occ-rhine-us
+    name: 萊茵美國占領區
+    flag: 萊美
+    color: "#788293"
+    kind: court
+    active:
+      from: 1918-12
+      to: 1923-02
+    kid: 美軍戰後管理科布倫茲等地，撤出後由法軍接手部分地區。
+    sources:
+      - 1918 年對德停戰協定文本 https://history.state.gov/historicaldocuments/frus1919Parisv02/d1
+    capitals:
+      - place: eu.koblenz
+        from: 1918-12
+    status: draft
+  - id: eu.latvian-landeswehr
+    name: 波羅的海地方軍
+    flag: 波地
+    color: "#B58E30"
+    kind: court
+    active:
+      from: 1919-05
+      to: 1919-07
+    kid: 和拉脫維亞政府及蘇維埃軍隊角力，一度控制里加。
+    sources:
+      - 拉脫維亞外交部 1918 年建國和獨立戰爭檔案
+    capitals:
+      - place: eu.riga
+        from: 1919-05
+    status: draft
+  - id: eu.hungary-soviet
+    name: 匈牙利蘇維埃共和國
+    flag: 匈蘇
+    color: "#A33539"
+    kind: court
+    active:
+      from: "1919-03-21"
+      to: "1919-08-01"
+    kid: 1919 年匈牙利建立的蘇維埃政府，歷經戰事後倒臺。
+    sources:
+      - 彼得・帕斯托《兩次革命之間的匈牙利》，1918–1919 年卡羅伊政權與蘇維埃政府諸章
+    capitals:
+      - place: eu.budapest
+        from: "1919-03-21"
+    status: draft
+  - id: eu.syria-arab
+    name: 大馬士革阿拉伯政府
+    flag: 敘阿
+    color: "#72AB61"
+    kind: court
+    active:
+      from: 1918-09
+      to: "1920-07-25"
+    kid: 費薩爾領導的阿拉伯政府於 1920 年宣布建國，旋遭法國接管。
+    sources:
+      - 菲利普・庫里《敘利亞與法國委任統治》，邁薩隆戰役與法軍接管章
+    capitals:
+      - place: eu.damascus
+        from: 1918-09
+    status: draft
+  - id: eu.saar-league
+    name: 國聯薩爾管理區
+    flag: 薩爾
+    color: "#B5771E"
+    kind: court
+    active:
+      from: "1920-01-10"
+      to: "1935-03-01"
+    kid: 一戰後國聯管理薩爾，當地居民在公投後回歸德國。
+    sources:
+      - 國際聯盟薩爾投票委員會 1935 年 1 月報告
+    capitals:
+      - place: eu.saarbrucken
+        from: "1920-01-10"
+    status: draft
+  - id: eu.memel-allied
+    name: 克萊佩達協約國管理區
+    flag: 克管
+    color: "#D39949"
+    kind: court
+    active:
+      from: 1920-01
+      to: 1923-01
+    kid: 一戰後由協約國交法軍管理，1923 年為立陶宛接管。
+    sources:
+      - 1919 年《凡爾賽條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13
+    capitals:
+      - place: eu.klaipeda
+        from: 1920-01
+    status: draft
+  - id: eu.danzig
+    name: 但澤自由市
+    flag: 但澤
+    color: "#56AF79"
+    kind: court
+    active:
+      from: "1920-11-15"
+      to: "1939-09-01"
+    kid: 國聯保護下的自治城市，波蘭有約定的港口和外交權利。
+    sources:
+      - 《凡爾賽條約》第 100–108 條；1920 年《但澤－波蘭公約》
+    capitals:
+      - place: eu.gdansk
+        from: "1920-11-15"
+    status: draft
+  - id: eu.central-lithuania
+    name: 中立陶宛共和國
+    flag: 中立
+    color: "#AD5635"
+    kind: court
+    active:
+      from: "1920-10-09"
+      to: 1922-03
+    kid: 熱利戈夫斯基的部隊控制維爾紐斯後成立，隨後併入波蘭。
+    sources:
+      - 1921 年《里加和約》第二、三條；波蘭《法律日報》1921 年第 49 號第 300 件
+    capitals:
+      - place: eu.vilnius
+        from: "1920-10-09"
+    status: draft
+  - id: eu.hejaz
+    name: 漢志王國
+    flag: 漢志
+    color: "#3C9982"
+    kind: court
+    active:
+      from: "1917-07-06"
+      to: 1925-06
+    kid: 阿拉伯起義後形成的王國，曾管理亞喀巴一帶。
+    sources:
+      - 英國國家陸軍博物館〈埃及與巴勒斯坦戰役〉 https://www.nam.ac.uk/explore/egypt-and-palestine-campaign
+    capitals:
+      - place: eu.al-aqabah
+        from: "1917-07-06"
+    status: draft
+  - id: eu.spain-nationalist
+    name: 西班牙國民派
+    flag: 西國
+    color: "#9D4026"
+    kind: court
+    active:
+      from: 1936-07
+      to: "1939-04-01"
+    kid: 在內戰中由佛朗哥掌權，隨著共和國戰敗而統治全國。
+    sources:
+      - 美國大屠殺紀念館〈西班牙內戰〉 https://encyclopedia.ushmm.org/content/en/article/spanish-civil-war
+    capitals:
+      - place: eu.burgos
+        from: 1936-07
+    status: draft
+    leaders:
+      - name: 法蘭西斯科・佛朗哥
+        from: "1936-10-01"
+        title: 政權首長
+  - id: eu.slovakia-war
+    name: 斯洛伐克國
+    flag: 斯
+    color: "#46B16B"
+    kind: court
+    active:
+      from: "1939-03-14"
+      to: 1945-04
+    kid: 在德國施壓下成立，戰時依附納粹德國。
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    capitals:
+      - place: eu.bratislava
+        from: "1939-03-14"
+    status: draft
+  - id: eu.croatia-war
+    name: 克羅埃西亞獨立國
+    flag: 克
+    color: "#C18F39"
+    kind: court
+    active:
+      from: "1941-04-10"
+      to: 1945-05
+    kid: 烏斯塔沙在軸心國支持下建立的政權，迫害多個族群與反對者。
+    sources:
+      - 美國大屠殺紀念館〈雅塞諾瓦茨〉 https://encyclopedia.ushmm.org/content/en/article/jasenovac
+    capitals:
+      - place: eu.zagreb
+        from: "1941-04-10"
+    status: draft
+  - id: eu.italy-amg
+    name: 義大利盟軍軍政府
+    flag: 義盟
+    color: "#B36C36"
+    kind: court
+    active:
+      from: 1943-07
+      to: 1944-02
+    kid: 盟軍占領西西里和南義後暫管民政，再陸續移交義大利王國。
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    capitals:
+      - place: eu.palermo
+        from: 1943-07
+    status: draft
+  - id: eu.allied-west-field
+    name: 西方盟軍軍管區
+    flag: 西盟
+    color: "#8698BB"
+    kind: court
+    active:
+      from: 1944-10
+      to: 1945-07
+    kid: 戰敗前後由推進的西方盟軍部隊暫行管理，之後移交議定占領區。
+    sources:
+      - 盟國 1945 年 6 月 5 日《關於德國戰敗的宣言》，比文斯編美國條約集 https://avalon.law.yale.edu/wwii/ger01.asp
+    status: draft
+  - id: eu.allied-east-field
+    name: 蘇軍軍管區
+    flag: 蘇軍
+    color: "#D46C22"
+    kind: court
+    active:
+      from: 1945-01
+      to: 1945-08
+    kid: 紅軍在德軍撤退後先行接管，隨後依各地協議轉為正式占領區或各國行政。
+    sources:
+      - 盟國 1945 年 6 月 5 日《關於德國戰敗的宣言》，比文斯編美國條約集 https://avalon.law.yale.edu/wwii/ger01.asp
+    status: draft
+  - id: eu.hatay
+    name: 哈塔伊國
+    flag: 哈塔
+    color: "#6863A7"
+    kind: court
+    active:
+      from: "1938-09-02"
+      to: "1939-07-23"
+    kid: 原屬法國委任統治的地區短暫成立地方政權，1939 年加入土耳其。
+    sources:
+      - 美國《外交文件》1939 年近東卷，法土關係與亞歷山大勒塔交接外交資料
+    capitals:
+      - place: eu.antakya
+        from: "1938-09-02"
+    status: draft
+  - id: eu.crimea-regional
+    name: 克里米亞地方政府
+    flag: 克政
+    color: "#887EAF"
+    kind: court
+    active:
+      from: 1918-11
+      to: 1919-04
+    kid: 德軍撤退後成立的地方政府，1919 年先後由蘇維埃軍與白軍接管。
+    sources:
+      - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
+    capitals:
+      - place: eu.simferopol
+        from: 1918-11
+    status: draft
+  - id: eu.transjordan-local
+    name: 外約旦地方政府
+    flag: 外地
+    color: "#8159A4"
+    kind: court
+    active:
+      from: 1920-07
+      to: 1921-04
+    kid: 大馬士革政府倒臺後，地方領袖暫分管各城，之後由外約旦埃米爾政府整合。
+    sources:
+      - 瑪麗・威爾遜《阿布杜拉國王、英國與約旦的建立》，1920 年地方政府及 1921 年會議各章
+    capitals:
+      - place: eu.amman
+        from: 1920-07
+    status: draft
+  - id: eu.french-levant-admin
+    name: 法屬黎凡特軍政區
+    flag: 黎法
+    color: "#7858AA"
+    kind: court
+    active:
+      from: "1941-07-14"
+      to: 1944-01
+    kid: 維琪方面停戰後，法國駐黎凡特代表接掌敘利亞和黎巴嫩，兩地逐步成立獨立政府。
+    sources:
+      - 澳洲戰爭紀念館〈敘利亞戰役八十年〉行動年表及館藏 https://www.awm.gov.au/syrian-campaign
+    capitals:
+      - place: eu.damascus
+        from: "1941-07-14"
+    status: draft

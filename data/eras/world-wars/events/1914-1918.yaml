@@ -1,0 +1,1044 @@
+events:
+  - id: eu.1914-great-war
+    type: politics
+    title: 第一次世界大戰爆發
+    start: "1914-07-28"
+    place: eu.sarajevo
+    importance: 1
+    kid: 奧匈帝國向塞爾維亞宣戰。原本在巴爾幹的衝突，幾天內就把歐洲幾個大國捲入戰爭。
+    detail: 刺殺發生於 6 月 28 日。地圖標示危機起點塞拉耶佛，事件日期用奧匈宣戰日。
+    sides:
+      - polity: eu.austria
+      - polity: eu.serbia
+    sources:
+      - 奧匈帝國 1914 年 7 月 28 日對塞爾維亞宣戰電文；美國國會圖書館第一次世界大戰年表 https://www.loc.gov/collections/stars-and-stripes/articles-and-essays/a-world-at-war/timeline-1914-1921/
+    status: draft
+  - id: eu.1914-luxembourg
+    type: politics
+    title: 德軍占領盧森堡
+    start: "1914-08-02"
+    place: eu.luxembourg
+    importance: 2
+    kid: 德軍進入中立的盧森堡，控制鐵路等交通設施，準備向法國進軍。
+    sides:
+      - polity: eu.germany
+      - polity: eu.luxembourg
+    sources:
+      - 蘇菲・德・斯哈普德賴弗〈比利時與法國的軍事占領〉，《第一次世界大戰國際百科》
+    status: draft
+  - id: eu.1914-belgium-invasion
+    type: battle
+    title: 德軍入侵比利時
+    start: "1914-08-04"
+    place: eu.liege
+    importance: 2
+    kid: 德軍穿過中立的比利時以攻打法國。比利時軍抵抗，英國也在這天對德宣戰。
+    detail: 城市在 8 月上旬失守，最後一座列日要塞於 8 月 16 日投降。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.belgium
+        team: 2
+    winner: eu.germany
+    sources:
+      - 英國帝國戰爭博物館〈第一次世界大戰最初的戰役〉
+    status: draft
+  - id: eu.1914-tannenberg
+    type: battle
+    title: 坦能堡戰役
+    start: "1914-08-26"
+    end: "1914-08-30"
+    place: eu.tannenberg
+    importance: 2
+    kid: 俄軍打進東普魯士。德軍集中兵力反擊，包圍俄國第二軍團。
+    detail: 此役的主要交戰通常定為 8 月 26 至 30 日。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.russia
+        team: 2
+    winner: eu.germany
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1914-galicia
+    type: battle
+    title: 俄軍進入利沃夫
+    start: "1914-09-03"
+    place: eu.lviv
+    importance: 2
+    kid: 俄軍在加利西亞打敗奧匈軍，進入這座當時也叫倫貝格的城。
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.austria
+        team: 2
+    winner: eu.russia
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1914-marne
+    type: battle
+    title: 馬恩河戰役
+    start: "1914-09-06"
+    end: "1914-09-12"
+    place: eu.marne
+    importance: 1
+    kid: 德軍逼近巴黎時，法軍和英軍一起反擊。德軍被迫後退，巴黎躲過了這次攻勢。
+    detail: 採 9 月 6 日全面反攻起算。烏爾克河方向的前哨交戰於 5 日展開。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.france
+    sources:
+      - 英國帝國戰爭博物館〈第一次世界大戰最初的戰役〉
+    status: draft
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.paris
+          - eu.marne
+        start: "1914-09-06"
+        end: "1914-09-12"
+        label: 協約國反攻
+  - id: eu.1914-ypres
+    type: battle
+    title: 第一次伊普爾戰役
+    start: "1914-10-19"
+    end: "1914-11-22"
+    place: eu.ypres
+    importance: 2
+    kid: 德軍想打到海峽港口，英、法和比利時軍守住伊普爾一帶，西線開始長期僵持。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.belgium
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國帝國戰爭博物館〈伊普爾戰役〉與伊普爾河灣展品
+    status: draft
+  - id: eu.1914-ottoman-entry
+    type: politics
+    title: 鄂圖曼帝國加入戰爭
+    start: "1914-10-29"
+    place: eu.sevastopol
+    importance: 2
+    kid: 鄂圖曼艦隊襲擊俄國黑海港口，俄、英、法隨後宣戰，戰火擴大到西亞。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.russia
+    sources:
+      - 穆斯塔法・阿克薩卡爾《1914 年的鄂圖曼戰爭之路》，末章黑海襲擊及參戰
+    status: draft
+  - id: eu.1914-cyprus
+    type: politics
+    title: 英國宣布併入賽普勒斯
+    start: "1914-11-05"
+    place: eu.nicosia
+    importance: 3
+    kid: 英國原先已管理賽普勒斯。與鄂圖曼帝國開戰後，英國宣布把這座島併入帝國。
+    sides:
+      - polity: eu.britain
+    sources:
+      - 《1914 年賽普勒斯併入命令》
+    status: draft
+  - id: eu.1914-basra
+    type: battle
+    title: 英印部隊進入巴斯拉
+    start: "1914-11-22"
+    place: eu.basra
+    importance: 2
+    kid: 英國指揮的印度部隊從波斯灣進入伊拉克南部，占領港城巴斯拉。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈美索不達米亞戰役〉 https://www.nam.ac.uk/explore/mesopotamia-campaign
+    status: draft
+  - id: eu.1914-egypt-protectorate
+    type: politics
+    title: 英國宣布埃及為保護國
+    start: "1914-12-18"
+    place: eu.cairo
+    importance: 2
+    kid: 英國宣布保護國，撤換埃及原有統治者。埃及與鄂圖曼帝國的名義關係也告結束。
+    sides:
+      - polity: eu.britain
+    sources:
+      - 英國政府 1914 年 12 月 18 日埃及保護國公告
+    status: draft
+  - id: eu.1914-christmas
+    type: alliance
+    title: 西線局部耶誕休戰
+    start: "1914-12-24"
+    end: "1914-12-26"
+    place: eu.ypres
+    importance: 2
+    kid: 部分前線士兵在耶誕節走出戰壕，交換小禮物。其他地段仍在交戰，休戰很快就結束。
+    sides:
+      - polity: eu.britain
+      - polity: eu.germany
+    sources:
+      - 英國帝國戰爭博物館〈1914 年耶誕休戰〉 https://www.iwm.org.uk/history/the-real-story-of-the-christmas-truce
+    status: draft
+  - id: eu.1915-second-ypres
+    type: battle
+    title: 第二次伊普爾戰役
+    start: "1915-04-22"
+    end: "1915-05-25"
+    place: eu.ypres
+    importance: 2
+    kid: 德軍使用毒氣，造成大量傷亡。加拿大等部隊守住部分防線，德軍沒有奪下伊普爾。
+    detail: 戰線縮小，雙方都未取得足以改變西線的突破。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.germany
+        team: 2
+    sources:
+      - 英國帝國戰爭博物館〈伊普爾戰役〉與伊普爾河灣展品
+    status: draft
+  - id: eu.1915-armenians
+    type: politics
+    title: 亞美尼亞人的遭遇
+    start: "1915-04-24"
+    place: eu.constantinople
+    importance: 2
+    kid: 鄂圖曼政府逮捕亞美尼亞社群領袖，接著強迫許多家庭離家。許多人在途中或被驅逐後遇害。
+    detail: 4 月 24 日為君士坦丁堡大搜捕的紀念起點。多數研究者與多國稱此為亞美尼亞種族滅絕，土耳其政府反對此定性。受害者也包括在各地遭屠殺與強制遷移的人。
+    sides:
+      - polity: eu.ottoman
+    sources:
+      - 美國大屠殺紀念館〈亞美尼亞種族滅絕，1915–1916〉 https://encyclopedia.ushmm.org/content/en/article/the-armenian-genocide-1915-16-overview
+    status: draft
+  - id: eu.1915-gallipoli
+    type: battle
+    title: 加里波利戰役
+    start: "1915-04-25"
+    end: "1916-01-09"
+    place: eu.gallipoli-landings
+    importance: 1
+    kid: 英法聯軍和澳紐部隊登陸，想打通往黑海的海路。鄂圖曼軍守住半島，登陸部隊最後撤走。
+    detail: 2 月與 3 月的海軍攻勢在登陸前。這裡以陸戰及撤離為範圍。
+    sides:
+      - polity: eu.ottoman
+        team: 1
+      - polity: eu.britain
+        team: 2
+      - polity: eu.france
+        team: 2
+    winner: eu.ottoman
+    sources:
+      - 澳洲戰爭紀念館〈加里波利戰役〉 https://www.awm.gov.au/articles/encyclopedia/gallipoli
+    status: draft
+    routes:
+      - polity: eu.britain
+        kind: naval
+        path:
+          - - 25.95
+            - 39.92
+          - - 26.06
+            - 40.08
+          - - 26.23
+            - 40.24
+        start: "1915-04-25"
+        end: "1915-04-25"
+        label: 半島登陸
+  - id: eu.1915-gorlice
+    type: battle
+    title: 戈爾利采－塔爾努夫攻勢
+    start: "1915-05-02"
+    end: "1915-06-22"
+    place: eu.gorlice
+    importance: 2
+    kid: 德軍和奧匈軍打穿俄軍防線，接著奪回加利西亞多座城市。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.russia
+        team: 2
+    winner: eu.germany
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1915-warsaw-falls
+    type: battle
+    title: 德軍進入華沙
+    start: "1915-08-05"
+    place: eu.warsaw
+    importance: 2
+    kid: 俄軍從波蘭向東撤退，德軍進入華沙。其他俄軍駐守的城市也接連失守。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.russia
+        team: 2
+    winner: eu.germany
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1915-bulgaria-axis
+    type: alliance
+    title: 保加利亞加入同盟國
+    start: "1915-09-06"
+    place: eu.sofia
+    importance: 2
+    kid: 保加利亞與同盟國簽約，希望取得在巴爾幹戰爭中失去的地區，接著參戰。
+    sides:
+      - polity: eu.bulgaria
+      - polity: eu.germany
+    sources:
+      - 英國國家陸軍博物館〈塞薩洛尼基戰役〉 https://www.nam.ac.uk/explore/salonika-campaign
+    status: draft
+  - id: eu.1915-serbia-1915
+    type: battle
+    title: 同盟國占領塞爾維亞
+    start: "1915-10-06"
+    end: "1915-11-25"
+    place: eu.belgrade
+    importance: 2
+    kid: 德軍和奧匈軍從北面進攻，保加利亞從東面加入。塞爾維亞軍撤過山地，再向亞得里亞海撤離。
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.germany
+        team: 1
+      - polity: eu.bulgaria
+        team: 1
+      - polity: eu.serbia
+        team: 2
+    winner: eu.austria
+    sources:
+      - 英國國家陸軍博物館〈塞薩洛尼基戰役〉 https://www.nam.ac.uk/explore/salonika-campaign
+    status: draft
+    routes:
+      - polity: eu.serbia
+        kind: retreat
+        path:
+          - eu.prizren
+          - eu.shkoder
+          - eu.durres
+        start: 1915-11
+        end: 1915-12
+        label: 經山區撤離
+  - id: eu.1916-montenegro
+    type: politics
+    title: 奧匈軍占領蒙特內哥羅
+    start: "1916-01-17"
+    place: eu.cetinje
+    importance: 3
+    kid: 奧匈軍越過洛夫琴山，進入首都采蒂涅。蒙特內哥羅軍隊停止抵抗。
+    detail: 采蒂涅 1 月 13 日失守。事件採 17 日政府接受投降條件的節點，正式解除武裝協定於 25 日簽訂。
+    sides:
+      - polity: eu.austria
+      - polity: eu.montenegro
+    sources:
+      - 伊麗莎白・羅伯茲《黑山王國》，第一次世界大戰章
+    status: draft
+  - id: eu.1916-erzurum
+    type: battle
+    title: 俄軍進入埃爾祖魯姆
+    start: "1916-02-16"
+    place: eu.erzurum
+    importance: 2
+    kid: 俄軍在冬季越過山地，攻下鄂圖曼帝國在安那托利亞東部的要塞。
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.russia
+    sources:
+      - 麥可・雷諾茲《帝國破碎》，1914–1918 年高加索戰事各章
+    status: draft
+  - id: eu.1916-verdun-somme
+    type: battle
+    title: 凡爾登與索姆河戰役
+    start: "1916-02-21"
+    end: "1916-12-18"
+    place: eu.verdun
+    importance: 1
+    kid: 德軍想拿下凡爾登。英法軍又在索姆河發動攻勢。兩場戰役打了許多月，傷亡很多，戰線變動很小。
+    detail: 兩場戰役分處兩地。凡爾登為 2 月 21 日至 12 月 18 日，索姆河為 7 月 1 日至 11 月 18 日。凡爾登守住，索姆河沒有戰略性突破。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+    sources:
+      - 凡爾登紀念館〈1916 年凡爾登戰役〉 https://memorial-verdun.fr/
+      - 英國帝國戰爭博物館〈索姆河戰役的五件事〉 https://www.iwm.org.uk/history/5-things-you-need-to-know-about-the-battle-of-the-somme
+    status: draft
+  - id: eu.1916-easter-rising
+    type: politics
+    title: 愛爾蘭復活節起義
+    start: "1916-04-24"
+    end: "1916-04-29"
+    place: eu.dublin
+    importance: 2
+    kid: 愛爾蘭獨立運動人士在都柏林宣布成立共和國。英軍鎮壓起義，獨立運動仍繼續。
+    sides:
+      - polity: eu.britain
+    sources:
+      - 愛爾蘭國家圖書館「1916 年起義」展覽檔案 https://www.nli.ie/1916/
+    status: draft
+  - id: eu.1916-brusilov
+    type: battle
+    title: 布魯西洛夫攻勢
+    start: "1916-06-04"
+    end: "1916-09-20"
+    place: eu.lutsk
+    importance: 2
+    kid: 俄軍在幾處同時進攻，奧匈軍失去盧茨克等地。俄軍最後也因傷亡和補給壓力停下來。
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.austria
+        team: 2
+      - polity: eu.germany
+        team: 2
+    winner: eu.russia
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1916-romania-entry
+    type: politics
+    title: 羅馬尼亞加入協約國
+    start: "1916-08-27"
+    place: eu.bucharest
+    importance: 2
+    kid: 羅馬尼亞向奧匈宣戰，軍隊進入外西凡尼亞。德、奧、保隨後反攻。
+    sides:
+      - polity: eu.romania
+      - polity: eu.austria
+    sources:
+      - 格倫・托里《第一次世界大戰中的羅馬尼亞戰線》，1916 年戰役章
+    status: draft
+  - id: eu.1916-bucharest
+    type: battle
+    title: 同盟國進入布加勒斯特
+    start: "1916-12-06"
+    place: eu.bucharest
+    importance: 2
+    kid: 德軍和盟友占領羅馬尼亞首都。羅馬尼亞政府遷到雅西，繼續抵抗。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.bulgaria
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.romania
+        team: 2
+    winner: eu.germany
+    sources:
+      - 格倫・托里《第一次世界大戰中的羅馬尼亞戰線》，1916 年戰役章
+    status: draft
+  - id: eu.1917-unrestricted
+    type: politics
+    title: 德國恢復無限制潛艦戰
+    start: "1917-02-01"
+    place: eu.berlin
+    importance: 2
+    kid: 德國擴大攻擊前往盟國的商船。這讓原本中立的美國更接近參戰。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 德國 1917 年 1 月 31 日對美通知，《美國外交文件》1917 年世界大戰補編
+    status: draft
+  - id: eu.1917-russian-revolution
+    type: politics
+    title: 俄國革命
+    start: "1917-03-08"
+    end: "1917-11-08"
+    place: eu.petrograd
+    importance: 1
+    kid: 彼得格勒的示威讓沙皇退位。新政府仍參戰，到了十一月，布爾什維克奪取首都的政權。
+    detail: 日期用公曆。3 月 8 日是當時儒略曆 2 月 23 日，11 月 7 日是儒略曆 10 月 25 日，所以分別稱二月革命和十月革命。
+    sides:
+      - polity: eu.russia
+      - polity: eu.russian-sfsr
+    sources:
+      - 美國國會圖書館「蘇聯檔案揭密」展覽〈內部運作：革命與內戰〉 https://www.loc.gov/exhibits/archives/intn.html
+    status: draft
+  - id: eu.1917-baghdad
+    type: battle
+    title: 英印部隊占領巴格達
+    start: "1917-03-11"
+    place: eu.baghdad
+    importance: 2
+    kid: 鄂圖曼軍撤出巴格達。從南方來的英印部隊進城，兩河流域戰線繼續北移。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈美索不達米亞戰役〉 https://www.nam.ac.uk/explore/mesopotamia-campaign
+    status: draft
+  - id: eu.1917-us-enters
+    type: politics
+    title: 美國加入第一次世界大戰
+    start: "1917-04-06"
+    place: eu.london
+    importance: 2
+    kid: 美國國會對德宣戰，後來把士兵和物資送到歐洲，支援協約國。
+    detail: 宣戰地為華盛頓，地圖標出英美協調與赴歐交通的歐洲端。
+    sides:
+      - polity: eu.britain
+      - polity: eu.france
+      - polity: eu.germany
+    sources:
+      - 美國國會 1917 年 4 月 6 日對德宣戰聯合決議 https://www.archives.gov/milestone-documents/declaration-of-war-with-germany
+    status: draft
+  - id: eu.1917-passchendaele
+    type: battle
+    title: 帕森達勒戰役
+    start: 1917-07
+    end: "1917-11-10"
+    place: eu.passchendaele
+    importance: 2
+    kid: 英國及其自治領的部隊冒著大雨打進泥濘的戰場，攻占村莊，仍沒能突破整條防線。
+    detail: 7 月 31 日開始，格式只收至 30 日，主日期按月存。未取戰略勝方。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.germany
+        team: 2
+    sources:
+      - 英國帝國戰爭博物館〈伊普爾戰役〉與伊普爾河灣展品
+    status: draft
+  - id: eu.1917-riga
+    type: battle
+    title: 德軍進入里加
+    start: "1917-09-03"
+    place: eu.riga
+    importance: 2
+    kid: 德軍越過道加瓦河，俄軍撤離，里加成了德軍控制的港城。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.russia
+        team: 2
+    winner: eu.germany
+    sources:
+      - 格哈德・格羅斯〈東線〉，《第一次世界大戰國際百科》 https://encyclopedia.1914-1918-online.net/wp-content/uploads/2023/01/ams/959258/pdf/1914-1918-Online-eastern_front-2014-10-08.pdf
+    status: draft
+  - id: eu.1917-caporetto
+    type: battle
+    title: 卡波雷托戰役
+    start: "1917-10-24"
+    end: "1917-11-19"
+    place: eu.kobarid
+    importance: 2
+    kid: 德軍和奧匈軍突破義大利防線，把義軍逼退到皮亞韋河一帶。
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.germany
+        team: 1
+      - polity: eu.italy
+        team: 2
+    winner: eu.austria
+    sources:
+      - 約翰・古奇《義大利軍隊與第一次世界大戰》，伊松佐與維托里奧威尼托章
+    status: draft
+  - id: eu.1917-balfour
+    type: politics
+    title: 《貝爾福宣言》
+    start: "1917-11-02"
+    place: eu.london
+    importance: 2
+    kid: 英國政府表示支持在巴勒斯坦建立猶太民族家園，也寫下要尊重當地非猶太社群的公民與宗教權利。
+    sides:
+      - polity: eu.britain
+    sources:
+      - 《貝爾福宣言》原信，英國圖書館檔案 https://www.iwm.org.uk/history/what-was-the-balfour-declaration
+    status: draft
+  - id: eu.1917-october
+    type: politics
+    title: 布爾什維克控制彼得格勒
+    start: "1917-11-07"
+    place: eu.petrograd
+    importance: 2
+    kid: 列寧領導的布爾什維克推翻臨時政府，接掌彼得格勒，其他地區的控制仍須爭奪。
+    detail: 公曆 11 月 7 日為當地當時的儒略曆 10 月 25 日。莫斯科於公曆 11 月中旬才確立新政權控制。
+    sides:
+      - polity: eu.russian-sfsr
+      - polity: eu.russia
+    sources:
+      - 美國國會圖書館「蘇聯檔案揭密」展覽〈內部運作：革命與內戰〉 https://www.loc.gov/exhibits/archives/intn.html
+    status: draft
+  - id: eu.1917-finland
+    type: founding
+    title: 芬蘭宣布獨立
+    start: "1917-12-06"
+    place: eu.helsinki
+    importance: 2
+    kid: 芬蘭國會通過獨立宣言，芬蘭離開原來的俄羅斯帝國。
+    sides:
+      - polity: eu.finland
+    sources:
+      - 芬蘭國會 1917 年 12 月 6 日獨立決議
+    status: draft
+  - id: eu.1917-jerusalem
+    type: battle
+    title: 鄂圖曼軍撤出耶路撒冷
+    start: "1917-12-09"
+    place: eu.jerusalem
+    importance: 2
+    kid: 英國與自治領部隊從南方推進，鄂圖曼軍撤離耶路撒冷。
+    detail: 12 月 9 日市方交出城市，艾倫比 11 日入城。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈埃及與巴勒斯坦戰役〉 https://www.nam.ac.uk/explore/egypt-and-palestine-campaign
+    status: draft
+  - id: eu.1918-finnish-civil-war
+    type: battle
+    title: 芬蘭內戰
+    start: "1918-01-27"
+    end: "1918-05-15"
+    place: eu.tampere
+    importance: 2
+    kid: 芬蘭獨立後，紅軍與白軍爭奪政權。白軍在德軍介入下獲勝，戰事也使許多家庭受害。
+    sides:
+      - polity: eu.finland
+        team: 1
+      - name: 芬蘭紅軍
+        team: 2
+    winner: eu.finland
+    sources:
+      - 芬蘭戰爭博物館與坦佩雷博物館「1918 年坦佩雷」展覽
+    status: draft
+  - id: eu.1918-ukraine-treaty
+    type: alliance
+    title: 烏克蘭人民共和國與同盟國簽約
+    start: "1918-02-09"
+    place: eu.brest-belarus
+    importance: 2
+    kid: 烏克蘭人民共和國向同盟國求援，德、奧軍隨後進入烏克蘭，與蘇維埃軍交戰。
+    sides:
+      - polity: eu.ukraine-central
+      - polity: eu.germany
+      - polity: eu.austria
+    sources:
+      - 加拿大烏克蘭研究所〈烏克蘭－蘇維埃戰爭，1917–1921〉 https://www.encyclopediaofukraine.com/pages/U/K/Ukrainian6SovietWar1917hD721.htm
+    status: draft
+  - id: eu.1918-lithuania
+    type: founding
+    title: 立陶宛獨立宣言
+    start: "1918-02-16"
+    place: eu.vilnius
+    importance: 2
+    kid: 立陶宛委員會宣布獨立。德軍仍控制當地，立陶宛要到戰後才能建立自己的政府。
+    sides:
+      - polity: eu.lithuania-modern
+    sources:
+      - 立陶宛委員會 1918 年 2 月 16 日獨立法案
+    status: draft
+  - id: eu.1918-estonia
+    type: founding
+    title: 愛沙尼亞獨立宣言
+    start: "1918-02-24"
+    place: eu.tallinn
+    importance: 2
+    kid: 愛沙尼亞宣布成立共和國。德軍隔日進入塔林，獨立政府要等戰事結束才開始運作。
+    sides:
+      - polity: eu.estonia
+    sources:
+      - 愛沙尼亞外交部《獨立宣言》及《塔爾圖和約》外交檔案 https://vm.ee/en/tartu-peace
+    status: draft
+  - id: eu.1918-brest
+    type: alliance
+    title: 《布列斯特－立陶夫斯克條約》
+    start: "1918-03-03"
+    place: eu.brest-belarus
+    importance: 2
+    kid: 蘇維埃俄羅斯和同盟國簽約退出世界大戰。它放棄了對不少西部地區的控制。
+    sides:
+      - polity: eu.russian-sfsr
+      - polity: eu.germany
+      - polity: eu.austria
+      - polity: eu.ottoman
+      - polity: eu.bulgaria
+    sources:
+      - 1918 年《布列斯特－立陶夫斯克條約》，美國《外交文件》收錄 https://history.state.gov/historicaldocuments/frus1918Russiav01/d443
+    status: draft
+  - id: eu.1918-spring-offensive
+    type: battle
+    title: 德軍春季攻勢
+    start: "1918-03-21"
+    end: "1918-07-18"
+    place: eu.somme
+    importance: 2
+    kid: 德軍把兵力移到西線，想趕在更多美軍抵達前打垮對手。它推進了一段路，仍沒能擊敗協約國。
+    detail: 含 3 月至 7 月數波攻勢，終點取協約國大反攻日。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.france
+    sources:
+      - 美國陸軍戰史中心《第一次世界大戰中的美國陸軍》戰役紀錄 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-I/
+    status: draft
+  - id: eu.1918-georgia
+    type: founding
+    title: 喬治亞宣布獨立
+    start: "1918-05-26"
+    place: eu.tbilisi
+    importance: 2
+    kid: 外高加索的聯合政府解體後，喬治亞在提比里斯成立自己的共和國。
+    sides:
+      - polity: eu.georgia-dem
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    status: draft
+  - id: eu.1918-caucasus-republics
+    type: founding
+    title: 亞美尼亞與亞塞拜然成立共和國
+    start: "1918-05-28"
+    place: eu.yerevan
+    importance: 2
+    kid: 外高加索聯盟瓦解後，亞美尼亞和亞塞拜然各自建國，邊界與首都的控制仍在改變。
+    sides:
+      - polity: eu.armenia-first
+      - polity: eu.azerbaijan-dem
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    status: draft
+  - id: eu.1918-second-marne
+    type: battle
+    title: 第二次馬恩河戰役
+    start: "1918-07-15"
+    end: "1918-08-06"
+    place: eu.marne
+    importance: 2
+    kid: 德軍再次進攻馬恩河，法軍和盟軍擋下攻勢，再反擊把前線向北推。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.france
+    sources:
+      - 美國陸軍戰史中心《第一次世界大戰中的美國陸軍》戰役紀錄 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-I/
+    status: draft
+  - id: eu.1918-romanovs
+    type: death
+    title: 末代沙皇一家遇害
+    start: "1918-07-17"
+    place: eu.yekaterinburg
+    importance: 2
+    kid: 俄國內戰期間，遭拘禁的前沙皇尼古拉二世一家被布爾什維克當局殺害。
+    sides:
+      - polity: eu.russian-sfsr
+    sources:
+      - 美國國會圖書館「蘇聯檔案揭密」展覽〈內部運作：革命與內戰〉 https://www.loc.gov/exhibits/archives/intn.html
+    status: draft
+  - id: eu.1918-vardar
+    type: battle
+    title: 瓦爾達爾攻勢
+    start: "1918-09-15"
+    end: "1918-09-29"
+    place: eu.skopje
+    importance: 2
+    kid: 塞爾維亞、法國等部隊從南方突破防線，迫使保加利亞退出戰爭。
+    sides:
+      - polity: eu.serbia
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.greece
+        team: 1
+      - polity: eu.bulgaria
+        team: 2
+    winner: eu.serbia
+    sources:
+      - 英國國家陸軍博物館〈塞薩洛尼基戰役〉 https://www.nam.ac.uk/explore/salonika-campaign
+    status: draft
+    routes:
+      - polity: eu.serbia
+        kind: march
+        path:
+          - eu.thessalonica
+          - eu.dobro-pole
+          - eu.skopje
+        start: "1918-09-15"
+        end: "1918-09-29"
+        label: 北進塞爾維亞
+  - id: eu.1918-megiddo
+    type: battle
+    title: 米吉多戰役
+    start: "1918-09-19"
+    end: "1918-09-25"
+    place: eu.megiddo
+    importance: 2
+    kid: 英軍與盟友突破鄂圖曼軍在巴勒斯坦的防線，往北推進到敘利亞。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈埃及與巴勒斯坦戰役〉 https://www.nam.ac.uk/explore/egypt-and-palestine-campaign
+    status: draft
+  - id: eu.1918-meuse-argonne
+    type: battle
+    title: 默茲－阿爾貢攻勢
+    start: "1918-09-26"
+    end: "1918-11-11"
+    place: eu.argonne
+    importance: 2
+    kid: 美軍與法軍在法國東北連續進攻，壓迫德軍的重要交通線，戰事一直打到停戰。
+    detail: 美軍為主要部隊，勝方欄採美軍。
+    sides:
+      - name: 美軍
+        team: 1
+      - polity: eu.france
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: 美軍
+    sources:
+      - 美國陸軍戰史中心《第一次世界大戰中的美國陸軍》戰役紀錄 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-I/
+    status: draft
+  - id: eu.1918-salonika-armistice
+    type: surrender
+    title: 保加利亞簽署停戰
+    start: "1918-09-29"
+    place: eu.thessalonica
+    importance: 2
+    kid: 前線遭突破後，保加利亞同意撤出占領區，停止與協約國交戰。
+    sides:
+      - polity: eu.bulgaria
+      - polity: eu.serbia
+    sources:
+      - 英國國家陸軍博物館〈塞薩洛尼基戰役〉 https://www.nam.ac.uk/explore/salonika-campaign
+    status: draft
+  - id: eu.1918-damascus
+    type: battle
+    title: 協約國部隊進入大馬士革
+    start: "1918-10-01"
+    place: eu.damascus
+    importance: 2
+    kid: 阿拉伯部隊與協約國軍進入大馬士革。鄂圖曼帝國對敘利亞的控制告終。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 阿拉伯起義軍
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈埃及與巴勒斯坦戰役〉 https://www.nam.ac.uk/explore/egypt-and-palestine-campaign
+    status: draft
+  - id: eu.1918-vittorio
+    type: battle
+    title: 維托里奧威尼托戰役
+    start: "1918-10-24"
+    end: "1918-11-04"
+    place: eu.vittorio-veneto
+    importance: 2
+    kid: 義大利軍與盟友越過皮亞韋河，奧匈前線崩潰，奧匈政府同意停戰。
+    sides:
+      - polity: eu.italy
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.austria
+        team: 2
+    winner: eu.italy
+    sources:
+      - 約翰・古奇《義大利軍隊與第一次世界大戰》，伊松佐與維托里奧威尼托章
+    status: draft
+  - id: eu.1918-czechoslovakia
+    type: founding
+    title: 捷克斯洛伐克宣布成立
+    start: "1918-10-28"
+    place: eu.prague
+    importance: 2
+    kid: 捷克與斯洛伐克的代表推動建立新國家。布拉格率先宣布成立，斯洛伐克代表兩天後支持加入。
+    sides:
+      - polity: eu.czechoslovakia
+    sources:
+      - 捷克斯洛伐克 1918 年第 11 號法律與斯洛伐克《馬丁宣言》
+    status: draft
+  - id: eu.1918-mudros
+    type: surrender
+    title: 《穆德洛斯停戰協定》
+    start: "1918-10-30"
+    place: eu.limnos
+    importance: 2
+    kid: 鄂圖曼帝國停止作戰，協約國得以通過海峽並進駐部分要地。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.britain
+    sources:
+      - 1918 年《穆德洛斯停戰協定》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1918Supp01v01
+    status: draft
+  - id: eu.1918-civil-war
+    type: politics
+    title: 俄國內戰與波蘇戰爭
+    start: ~1918-11
+    end: "1921-03-18"
+    place: eu.moscow
+    importance: 1
+    kid: 俄國紅軍與白軍爭奪政權，許多地方也建立自己的政府。波蘭與蘇維埃交戰後，雙方在里加議定邊界。
+    detail: 俄國內戰在 1918 年已多處爆發，無統一起日。以 11 月下旬波羅的海戰線擴大、接續世界大戰停戰的階段作為本卡起點。遠東餘戰延至 1922 年。
+    sides:
+      - polity: eu.russian-sfsr
+      - polity: eu.white-south
+      - polity: eu.poland-modern
+    sources:
+      - 美國國務院史家辦公室〈布利特出使蘇維埃俄國〉 https://history.state.gov/milestones/1914-1920/bullitt-mission
+      - 1921 年《里加和約》第二、三條；波蘭《法律日報》1921 年第 49 號第 300 件
+    status: draft
+  - id: eu.1918-german-republic
+    type: politics
+    title: 德國宣布共和
+    start: "1918-11-09"
+    place: eu.berlin
+    importance: 2
+    kid: 德皇退位的消息公布後，柏林宣布成立共和國，新政府接手戰敗後的德國。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 德國聯邦檔案館《威瑪共和》十一月革命檔案
+    status: draft
+  - id: eu.1918-armistice
+    type: surrender
+    title: 停戰
+    start: "1918-11-11"
+    place: eu.compiegne
+    importance: 1
+    kid: 德國與協約國在火車車廂裡簽署協定。十一點起，西線停止交火，四年多的戰爭終於告一段落。
+    sides:
+      - polity: eu.germany
+      - polity: eu.france
+      - polity: eu.britain
+    sources:
+      - 1918 年對德停戰協定文本 https://history.state.gov/historicaldocuments/frus1919Parisv02/d1
+    status: draft
+  - id: eu.1918-poland
+    type: founding
+    title: 波蘭重建國家
+    start: "1918-11-11"
+    place: eu.warsaw
+    importance: 2
+    kid: 皮蘇斯基在華沙接掌軍隊。波蘭重建政府，接下來幾年還得處理邊界爭議。
+    sides:
+      - polity: eu.poland-modern
+    sources:
+      - 波蘭獨立博物館「1918 年 11 月 11 日」日期史料
+    status: draft
+  - id: eu.1918-austria-republic
+    type: founding
+    title: 德意志奧地利共和國成立
+    start: "1918-11-12"
+    place: eu.vienna
+    importance: 2
+    kid: 奧匈帝國解體後，維也納的新政府宣布成立共和國，多數德語區由它接管。
+    sides:
+      - polity: eu.austria
+    sources:
+      - 1919 年《聖日耳曼條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13/ch25
+    status: draft
+  - id: eu.1918-constantinople-occupied
+    type: politics
+    title: 協約國艦隊進駐君士坦丁堡
+    start: "1918-11-13"
+    place: eu.constantinople
+    importance: 2
+    kid: 停戰後，協約國艦隊抵達海峽首都。1920 年擴大占領，鄂圖曼政府仍在城中活動。
+    detail: 用英國色表示多國軍事占領的首都格。
+    sides:
+      - polity: eu.britain
+      - polity: eu.ottoman
+    sources:
+      - 艾瑞克・薩克《土耳其現代史》，民族抵抗與共和國成立章
+    status: draft
+  - id: eu.1918-hungary
+    type: founding
+    title: 匈牙利宣布共和
+    start: "1918-11-16"
+    place: eu.budapest
+    importance: 2
+    kid: 與奧地利分離後，匈牙利在布達佩斯宣布成立共和國。新政府仍面對邊界和糧食等難題。
+    sides:
+      - polity: eu.hungary-modern
+    sources:
+      - 1920 年《特里亞農條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13/ch27
+    status: draft
+  - id: eu.1918-latvia
+    type: founding
+    title: 拉脫維亞宣布獨立
+    start: "1918-11-18"
+    place: eu.riga
+    importance: 2
+    kid: 拉脫維亞代表在里加宣布獨立。接下來仍要和德軍殘部、蘇維埃部隊等爭奪控制。
+    sides:
+      - polity: eu.latvia
+    sources:
+      - 拉脫維亞外交部 1918 年建國和獨立戰爭檔案
+    status: draft
+  - id: eu.1918-yugoslavia
+    type: founding
+    title: 南斯拉夫的前身成立
+    start: "1918-12-01"
+    place: eu.belgrade
+    importance: 2
+    kid: 塞爾維亞與前奧匈的南斯拉夫人地區合組王國，首都設在貝爾格勒。
+    sides:
+      - polity: eu.yugoslavia
+    sources:
+      - 美國國務院史家辦公室〈南斯拉夫：承認與外交關係〉 https://history.state.gov/countries/yugoslavia
+    status: draft
+  - id: eu.1918-greater-poland
+    type: politics
+    title: 大波蘭起義
+    start: "1918-12-27"
+    place: eu.poznan
+    importance: 2
+    kid: 波茲南爆發起義，反對德國統治。波蘭部隊取得區內多數地方，後來由和約確認歸屬。
+    sides:
+      - polity: eu.poland-modern
+      - polity: eu.germany
+    sources:
+      - 波茲南大波蘭獨立博物館「大波蘭起義」展覽年表
+    status: draft

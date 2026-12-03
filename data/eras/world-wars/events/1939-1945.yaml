@@ -1,0 +1,1224 @@
+events:
+  - id: eu.1939-slovakia
+    type: founding
+    title: 斯洛伐克國成立
+    start: "1939-03-14"
+    place: eu.bratislava
+    importance: 2
+    kid: 在德國施壓下，斯洛伐克宣布脫離捷克斯洛伐克，新政府倚賴納粹德國。
+    sides:
+      - polity: eu.slovakia-war
+      - polity: eu.germany
+      - polity: eu.czechoslovakia
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1939-prague
+    type: politics
+    title: 德軍進入布拉格
+    start: "1939-03-15"
+    place: eu.prague
+    importance: 2
+    kid: 德軍進占捷克地區，隔天設立波希米亞與摩拉維亞保護國，由德國掌握主要權力。
+    sides:
+      - polity: eu.germany
+      - polity: eu.czechoslovakia
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1939-memel
+    type: politics
+    title: 德國接管克萊佩達
+    start: "1939-03-23"
+    place: eu.klaipeda
+    importance: 2
+    kid: 德國要求立陶宛交出當地，立陶宛在軍事威脅下接受，德軍隨即進城。
+    sides:
+      - polity: eu.germany
+      - polity: eu.lithuania-modern
+    sources:
+      - 1939 年 3 月 22 日德立《克萊佩達地區移交條約》
+    status: draft
+  - id: eu.1939-albania
+    type: battle
+    title: 義大利占領阿爾巴尼亞
+    start: "1939-04-07"
+    end: "1939-04-12"
+    place: eu.durres
+    importance: 2
+    kid: 義大利部隊登陸，阿爾巴尼亞國王出走。義大利扶植新政府，並控制國家事務。
+    sides:
+      - polity: eu.italy
+        team: 1
+      - polity: eu.albania-modern
+        team: 2
+    winner: eu.italy
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1939-molotov
+    type: alliance
+    title: 德蘇簽署互不侵犯條約
+    start: "1939-08-23"
+    place: eu.moscow
+    importance: 2
+    kid: 德國與蘇聯答應暫不攻擊對方，另以秘密協議劃分在東歐的勢力範圍。
+    sides:
+      - polity: eu.germany
+      - polity: eu.ussr
+    sources:
+      - 1939 年《德蘇互不侵犯條約》及秘密議定書 https://avalon.law.yale.edu/20th_century/addsepro.asp
+    status: draft
+  - id: eu.1939-poland-invasion
+    type: battle
+    title: 德國進攻波蘭、二戰爆發
+    start: "1939-09-01"
+    end: "1939-10-06"
+    place: eu.warsaw
+    importance: 1
+    kid: 德軍進攻波蘭，英國與法國對德宣戰。蘇軍隨後從東邊進入，波蘭被兩國分占。
+    detail: 蘇聯自 9 月 17 日另從東面入侵。華沙 28 日投降，最後一批成建制抵抗於 10 月初告終。流亡政府在境外續存。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.slovakia-war
+        team: 1
+      - polity: eu.poland-modern
+        team: 2
+    winner: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+    routes:
+      - polity: eu.germany
+        kind: march
+        path:
+          - eu.gdansk
+          - eu.mlawa
+          - eu.warsaw
+        start: "1939-09-01"
+        end: "1939-09-28"
+        label: 北線推進
+  - id: eu.1939-soviet-poland
+    type: battle
+    title: 蘇軍進入波蘭東部
+    start: "1939-09-17"
+    place: eu.brest-belarus
+    importance: 2
+    kid: 波蘭正抵抗德軍時，蘇軍從東面越界。德蘇隨後商定占領線，波蘭政府在國外繼續運作。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.poland-modern
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1939-winter-war
+    type: battle
+    title: 蘇芬冬季戰爭
+    start: "1939-11-30"
+    end: "1940-03-13"
+    place: eu.vyborg
+    importance: 2
+    kid: 蘇聯進攻芬蘭，芬軍抵抗了三個多月。芬蘭保住獨立，但割讓了一些土地。
+    detail: 1940 年和約使維堡、拉多加湖以北等地割讓。芬蘭未在這份和約中割讓佩察莫全區。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.finland
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 1940 年 3 月 12 日《莫斯科和平條約》第二條；芬蘭國家檔案館冬季戰爭史料
+    status: draft
+  - id: eu.1940-katyn
+    type: politics
+    title: 卡廷與其他地點的波蘭戰俘遭殺害
+    start: "1940-03-05"
+    end: ~1940-05
+    place: eu.katyn
+    importance: 2
+    kid: 蘇聯領導層批准處決許多波蘭戰俘和囚犯，受害者包括軍官、公務員等。家屬多年後才得知真相。
+    detail: 3 月 5 日為蘇聯政治局批准日期，處決主要在 4 至 5 月。卡廷是數個地點之一。蘇聯於 1990 年公開承認責任。
+    sides:
+      - polity: eu.ussr
+    sources:
+      - 卡廷博物館卡廷事件時間線；蘇聯政治局 1940 年 3 月 5 日特別檔案
+    status: draft
+  - id: eu.1940-denmark-norway
+    type: battle
+    title: 德國入侵丹麥與挪威
+    start: "1940-04-09"
+    end: "1940-06-10"
+    place: eu.oslo
+    importance: 2
+    kid: 德軍同時攻擊兩國。丹麥當天投降，挪威與盟軍抵抗到六月，挪威政府撤往英國。
+    detail: 挪威主力於 6 月 10 日投降。丹麥本土政府在占領下仍運作到 1943 年。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.denmark
+        team: 2
+      - polity: eu.norway
+        team: 2
+      - polity: eu.britain
+        team: 2
+      - polity: eu.france
+        team: 2
+    winner: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1940-france-falls
+    type: battle
+    title: 敦克爾克與法國戰敗
+    start: "1940-05-10"
+    end: "1940-06-25"
+    place: eu.dunkerque
+    importance: 1
+    kid: 德軍穿過低地國家和法國北部。英法等部隊從敦克爾克搭船撤走，法國政府隨後同意停戰。
+    detail: 撤離為 5 月 26 日至 6 月 4 日。6 月 14 日德軍進巴黎，6 月 22 日簽法德停戰文件，25 日生效。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.france
+        team: 2
+      - polity: eu.britain
+        team: 2
+      - polity: eu.belgium
+        team: 2
+      - polity: eu.netherlands
+        team: 2
+    winner: eu.germany
+    sources:
+      - 英國帝國戰爭博物館「敦克爾克撤離」檔案 https://www.iwm.org.uk/history/what-you-need-to-know-about-the-dunkirk-evacuations
+      - 1940 年 6 月 22 日法德停戰協定 https://avalon.law.yale.edu/wwii/frgearm.asp
+    status: draft
+    routes:
+      - polity: eu.britain
+        kind: naval
+        path:
+          - eu.dunkerque
+          - - 2.02
+            - 51.18
+          - eu.dover
+        start: "1940-05-26"
+        end: "1940-06-04"
+        label: 渡海撤離
+      - polity: eu.germany
+        kind: march
+        path:
+          - eu.sedan
+          - eu.amiens
+          - eu.calais
+        start: "1940-05-13"
+        end: "1940-05-26"
+        label: 向海峽推進
+  - id: eu.1940-baltic-annexation
+    type: politics
+    title: 蘇聯占領並吞波羅的海三國
+    start: "1940-06-14"
+    end: "1940-08-06"
+    place: eu.tallinn
+    importance: 2
+    kid: 蘇聯在威脅下派兵占領立陶宛、拉脫維亞和愛沙尼亞，扶植政府，再把三國併入蘇聯。
+    detail: 6 月軍事占領，8 月併入。美國等國不承認其合法性，地圖按控制換色。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.estonia
+      - polity: eu.latvia
+      - polity: eu.lithuania-modern
+    sources:
+      - 美國國務院《外交文件》1940 年卷，波羅的海三國蘇聯占領與不承認政策 https://history.state.gov/historicaldocuments/frus1940v01
+    status: draft
+  - id: eu.1940-bessarabia
+    type: politics
+    title: 蘇聯接管比薩拉比亞與北布科維納
+    start: "1940-06-28"
+    place: eu.chisinau
+    importance: 2
+    kid: 在蘇聯的最後通牒下，羅馬尼亞軍撤離。蘇軍進入比薩拉比亞和北布科維納。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.romania
+    sources:
+      - 美國《外交文件》1940 年，蘇聯最後通牒與羅馬尼亞撤離電文 https://history.state.gov/historicaldocuments/frus1940v01
+    status: draft
+  - id: eu.1940-vichy
+    type: founding
+    title: 維琪政府成立
+    start: "1940-07-10"
+    place: eu.vichy
+    importance: 2
+    kid: 法國國會把權力交給貝當。維琪政府管理南部等地，北部和大西洋沿岸由德軍占領。
+    detail: 7 月 10 日全權法通過，11 日憲制文件建立法蘭西國。北非與部分海外地區一度受維琪管轄。
+    sides:
+      - polity: eu.vichy
+      - polity: eu.germany
+    sources:
+      - 1940 年 7 月 10 日法國全權法與 7 月 11 日維琪《憲制命令》
+    status: draft
+  - id: eu.1940-britain
+    type: battle
+    title: 不列顛戰役
+    start: "1940-07-10"
+    end: 1940-10
+    place: eu.london
+    importance: 1
+    kid: 德軍空襲英國，想先取得空中的優勢。英國皇家空軍和各國飛行員守住天空，德國擱置登陸。
+    detail: 英國皇家空軍慣用終日為 10 月 31 日，日期格式只能按月。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國皇家空軍博物館〈不列顛戰役的階段〉 https://www.rafmuseum.org.uk/our-collection/supporting-research/online-exhibitions/introduction-to-the-phases-of-the-battle-of-britain/
+    status: draft
+  - id: eu.1940-transylvania
+    type: alliance
+    title: 第二次維也納裁決
+    start: "1940-08-30"
+    place: eu.cluj-napoca
+    importance: 2
+    kid: 德、義裁定把外西凡尼亞北部交給匈牙利，許多居民因此換了治理者。
+    sides:
+      - polity: eu.hungary-modern
+      - polity: eu.romania
+      - polity: eu.germany
+      - polity: eu.italy
+    sources:
+      - 1940 年 8 月 30 日第二次維也納裁決文本，《德國外交政策文件》D 輯
+    status: draft
+  - id: eu.1940-blitz
+    type: politics
+    title: 英國城市遭大規模空襲
+    start: "1940-09-07"
+    end: "1941-05-11"
+    place: eu.london
+    importance: 2
+    kid: 德軍連續轟炸倫敦等城市。居民到地下車站等處躲避，許多人失去家人或住家。
+    detail: 以倫敦大空襲起迄為節點，英國其他城市受襲時間不完全相同。
+    sides:
+      - polity: eu.britain
+      - polity: eu.germany
+    sources:
+      - 英國帝國戰爭博物館〈倫敦大轟炸初夜〉 https://www.iwm.org.uk/history/the-first-night-of-the-blitz
+    status: draft
+  - id: eu.1940-craiova
+    type: alliance
+    title: 南多布羅加交還保加利亞
+    start: "1940-09-07"
+    place: eu.dobrich
+    importance: 2
+    kid: 羅馬尼亞和保加利亞簽約移交南多布羅加。條約也造成居民被要求遷移。
+    sides:
+      - polity: eu.romania
+      - polity: eu.bulgaria
+    sources:
+      - 1940 年 9 月 7 日《克拉約瓦條約》及人口交換附約
+    status: draft
+  - id: eu.1940-greco-italian
+    type: battle
+    title: 義大利從阿爾巴尼亞進攻希臘
+    start: "1940-10-28"
+    end: "1941-04-23"
+    place: eu.ioannina
+    importance: 2
+    kid: 義軍越界，希臘軍抵抗並反推到阿爾巴尼亞。隔年德軍從另一方向進攻，希臘停止抵抗。
+    detail: 結果欄指義大利單獨進攻遭挫敗，德軍介入另列事件。
+    sides:
+      - polity: eu.greece
+        team: 1
+      - polity: eu.italy
+        team: 2
+    winner: eu.greece
+    sources:
+      - 英國國防軍戰史《地中海與中東》第二卷，希臘戰事章
+    status: draft
+  - id: eu.1941-balkans
+    type: battle
+    title: 軸心國入侵南斯拉夫與希臘
+    start: "1941-04-06"
+    end: "1941-04-30"
+    place: eu.belgrade
+    importance: 2
+    kid: 德軍與盟友從多面進攻，南斯拉夫政府流亡。希臘本土也被占領，部分部隊撤往克里特。
+    detail: 南斯拉夫於 4 月 17 日簽署投降。希臘本土由德、義、保分區控制。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.italy
+        team: 1
+      - polity: eu.hungary-modern
+        team: 1
+      - polity: eu.bulgaria
+        team: 1
+      - polity: eu.yugoslavia
+        team: 2
+      - polity: eu.greece
+        team: 2
+      - polity: eu.britain
+        team: 2
+    winner: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1941-croatia
+    type: founding
+    title: 克羅埃西亞獨立國成立
+    start: "1941-04-10"
+    place: eu.zagreb
+    importance: 2
+    kid: 軸心國入侵後，烏斯塔沙建立政權，控制克羅埃西亞和波士尼亞等地，並迫害許多居民。
+    detail: 其政權迫害並殺害塞爾維亞人、猶太人、羅姆人及政治反對者。
+    sides:
+      - polity: eu.croatia-war
+      - polity: eu.germany
+      - polity: eu.italy
+    sources:
+      - 美國大屠殺紀念館〈雅塞諾瓦茨〉 https://encyclopedia.ushmm.org/content/en/article/jasenovac
+    status: draft
+  - id: eu.1941-crete
+    type: battle
+    title: 克里特島戰役
+    start: "1941-05-20"
+    end: "1941-06-01"
+    place: eu.chania
+    importance: 2
+    kid: 德軍以空降部隊攻打克里特島。守軍反擊後撤離，島上仍有居民和游擊隊抵抗占領。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.greece
+        team: 2
+      - polity: eu.britain
+        team: 2
+    winner: eu.germany
+    sources:
+      - 紐西蘭文化與遺產部〈克里特島戰役〉 https://nzhistory.govt.nz/war/the-battle-for-crete
+    status: draft
+  - id: eu.1941-syria-lebanon
+    type: battle
+    title: 盟軍攻入敘利亞與黎巴嫩
+    start: "1941-06-08"
+    end: "1941-07-14"
+    place: eu.damascus
+    importance: 2
+    kid: 英軍、澳洲部隊與自由法軍進攻維琪政府控制的敘利亞和黎巴嫩，接管主要城市。
+    detail: 6 月 21 日進入大馬士革，7 月 12 日停止交戰，14 日簽署停戰協定。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 自由法軍
+        team: 1
+      - polity: eu.vichy
+        team: 2
+    winner: eu.britain
+    sources:
+      - 澳洲戰爭紀念館〈敘利亞戰役八十年〉行動年表及館藏 https://www.awm.gov.au/syrian-campaign
+    status: draft
+  - id: eu.1941-barbarossa
+    type: battle
+    title: 德國進攻蘇聯
+    start: "1941-06-22"
+    end: "1941-12-05"
+    place: eu.minsk
+    importance: 1
+    kid: 德國和盟友突然進攻蘇聯，占領大片地區。蘇聯依然抵抗，德軍到了冬天也沒拿下莫斯科。
+    detail: 多國分批參戰。勝方欄指德國未能在 1941 年打垮蘇聯的戰略結果。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+      - polity: eu.romania
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 美國大屠殺紀念館〈入侵蘇聯，1941 年 6 月〉 https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941
+    status: draft
+    routes:
+      - polity: eu.germany
+        kind: march
+        path:
+          - eu.brest-belarus
+          - eu.minsk
+          - eu.smolensk
+        start: "1941-06-22"
+        end: "1941-07-16"
+        label: 東線中段
+      - polity: eu.germany
+        kind: march
+        path:
+          - eu.kaunas
+          - eu.riga
+          - eu.pskov
+        start: "1941-06-22"
+        end: "1941-07-09"
+        label: 東線北段
+  - id: eu.1941-holocaust
+    type: politics
+    title: 猶太人大屠殺
+    start: "1941-06-22"
+    end: "1945-05-08"
+    place: eu.auschwitz
+    importance: 1
+    kid: 納粹領導下令，軍警與合作者殺害約六百萬猶太人。羅姆人和身心障礙者等也遭殺害。有人反抗，也有人冒險救助。
+    detail: 納粹自 1933 年迫害猶太人，1941 年德軍侵蘇後，屠殺迅速擴大，1945 年隨納粹戰敗而告終。受害群體遭遇的政策與目的各有差異。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈大屠殺導論〉 https://encyclopedia.ushmm.org/content/en/article/introduction-to-the-holocaust
+      - 美國大屠殺紀念館〈救援〉 https://encyclopedia.ushmm.org/content/en/article/rescue
+      - 美國大屠殺紀念館〈歐洲羅姆人種族滅絕〉 https://encyclopedia.ushmm.org/content/en/article/genocide-of-european-roma-gypsies-1939-1945
+      - 美國大屠殺紀念館〈身心障礙者殺害計畫〉 https://encyclopedia.ushmm.org/content/en/article/euthanasia-program
+    status: draft
+  - id: eu.1941-leningrad-siege
+    type: siege
+    title: 列寧格勒圍城
+    start: "1941-09-08"
+    end: "1944-01-27"
+    place: eu.leningrad
+    importance: 2
+    kid: 德軍包圍列寧格勒，許多居民死於饑寒與砲火。城市一直守著，蘇軍最後解除封鎖。
+    detail: 芬軍在北面作戰但未攻入城市。列寧格勒格始終由蘇聯控制。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 安娜・里德《列寧格勒：一座被圍困的城市》，圍城始末各章
+    status: draft
+  - id: eu.1941-kyiv
+    type: battle
+    title: 基輔失守
+    start: "1941-09-19"
+    place: eu.kyiv
+    importance: 2
+    kid: 德軍包圍大批蘇軍，進入基輔。這座城市在占領下受到迫害，直到兩年後蘇軍才收復。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.ussr
+        team: 2
+    winner: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈入侵蘇聯，1941 年 6 月〉 https://encyclopedia.ushmm.org/content/en/article/invasion-of-the-soviet-union-june-1941
+    status: draft
+  - id: eu.1941-babyn-yar
+    type: politics
+    title: 巴賓雅爾大屠殺
+    start: "1941-09-29"
+    end: "1941-09-30"
+    place: eu.babyn-yar
+    importance: 2
+    kid: 德軍占領基輔後，納粹軍警及合作者在城郊殺害大批猶太居民，之後也在同一帶殺害其他受害者。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈基輔與巴賓雅爾〉 https://encyclopedia.ushmm.org/content/en/article/kiev-and-babi-yar
+    status: draft
+  - id: eu.1941-moscow
+    type: battle
+    title: 蘇軍在莫斯科近郊反攻
+    start: "1941-12-05"
+    end: "1942-01-07"
+    place: eu.moscow
+    importance: 2
+    kid: 德軍進攻首都受阻，蘇軍在冬天反擊，將德軍推離莫斯科。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 美國陸軍戰史中心《從莫斯科到史達林格勒：東線決戰》 https://history.army.mil/Publications/Publications-Catalog/Moscow-to-Stalingrad/
+    status: draft
+  - id: eu.1942-wannsee
+    type: politics
+    title: 萬湖會議
+    start: "1942-01-20"
+    place: eu.wannsee
+    importance: 2
+    kid: 納粹官員聚在柏林郊區，商定如何讓各部門合作，把各地猶太人驅逐並殺害。
+    detail: 會議是部門間協調，屠殺已在多地展開。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 萬湖會議紀念館《萬湖會議紀錄》 https://www.ghwk.de/en/conference/the-minutes
+    status: draft
+  - id: eu.1942-case-blue
+    type: battle
+    title: 德軍南進窩瓦河與高加索
+    start: "1942-06-28"
+    end: "1942-11-18"
+    place: eu.rostov-on-don
+    importance: 2
+    kid: 德軍占領頓河畔羅斯托夫，再分向窩瓦河與高加索，想奪取交通線與石油。
+    detail: 標示夏秋攻勢的推進，未能取得整體戰略勝利。
+    sides:
+      - polity: eu.germany
+        team: 1
+      - polity: eu.ussr
+        team: 2
+    sources:
+      - 厄爾・齊姆克《從史達林格勒到柏林：德軍在東線》，1942–1945 年各戰役章
+    status: draft
+  - id: eu.1942-stalingrad
+    type: battle
+    title: 史達林格勒戰役
+    start: "1942-08-23"
+    end: "1943-02-02"
+    place: eu.stalingrad
+    importance: 1
+    kid: 德軍打進城裡，蘇軍從外圍反包圍。城內外經過長期交戰，德軍守在包圍圈裡的部隊最後投降。
+    detail: 整場會戰可從 7 月 17 日頓河附近交戰起算，本卡取 8 月 23 日攻抵城市周邊。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+      - polity: eu.romania
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 美國陸軍戰史中心《從莫斯科到史達林格勒》末章會戰與投降
+    status: draft
+    routes:
+      - polity: eu.ussr
+        kind: march
+        path:
+          - eu.serafimovich
+          - eu.kalach-on-don
+        start: "1942-11-19"
+        end: "1942-11-23"
+        label: 外圍反攻
+  - id: eu.1942-el-alamein
+    type: battle
+    title: 第二次阿拉曼戰役
+    start: "1942-10-23"
+    end: "1942-11-11"
+    place: eu.el-alamein
+    importance: 2
+    kid: 英國與盟軍在埃及突破軸心國防線，德、義軍開始向利比亞撤退。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+      - polity: eu.italy
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國國家陸軍博物館〈第二次阿拉曼戰役〉 https://www.nam.ac.uk/explore/second-battle-el-alamein
+    status: draft
+  - id: eu.1942-torch
+    type: battle
+    title: 盟軍在法屬北非登陸
+    start: "1942-11-08"
+    end: "1942-11-11"
+    place: eu.algiers
+    importance: 2
+    kid: 英、美部隊在摩洛哥和阿爾及利亞登陸。維琪部隊停止抵抗後，北非成了盟軍向東推進的基地。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.vichy
+        team: 2
+    winner: eu.britain
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1942-anton
+    type: politics
+    title: 德義占領維琪法國南區
+    start: "1942-11-11"
+    place: eu.vichy
+    importance: 2
+    kid: 北非的維琪部隊與盟軍停火後，德、義進入南法。維琪政府仍在運作，但失去軍事自主。
+    sides:
+      - polity: eu.germany
+      - polity: eu.italy
+      - polity: eu.vichy
+    sources:
+      - 美國陸軍戰史中心《跨海峽攻勢》，法國南區占領小節 https://history.army.mil/portals/143/Images/Publications/catalog/7-4.pdf#page=162
+    status: draft
+  - id: eu.1943-tripoli
+    type: battle
+    title: 英軍進入的黎波里
+    start: "1943-01-23"
+    place: eu.tripoli
+    importance: 2
+    kid: 英軍向西追擊撤退的德、義部隊，占領利比亞首府。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+      - polity: eu.italy
+        team: 2
+    winner: eu.britain
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1943-warsaw-ghetto
+    type: politics
+    title: 華沙猶太區起義
+    start: "1943-04-19"
+    end: "1943-05-16"
+    place: eu.warsaw
+    importance: 2
+    kid: 面對納粹強迫押送，華沙猶太區的居民組織抵抗。德軍鎮壓起義，許多居民遇害或被帶走。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈華沙猶太區起義〉 https://encyclopedia.ushmm.org/content/en/article/warsaw-ghetto-uprising
+    status: draft
+  - id: eu.1943-tunisia
+    type: battle
+    title: 軸心國部隊在突尼西亞投降
+    start: "1943-05-07"
+    end: "1943-05-13"
+    place: eu.tunis
+    importance: 2
+    kid: 盟軍控制突尼斯市，最後一批德、義軍投降，北非戰事告一段落。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+      - polity: eu.italy
+        team: 2
+    winner: eu.britain
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1943-kursk
+    type: battle
+    title: 庫斯克戰役
+    start: "1943-07-05"
+    end: "1943-08-23"
+    place: eu.kursk
+    importance: 2
+    kid: 德軍試圖夾攻蘇軍突出部，被蘇軍擋住。蘇軍隨後反攻，奪回多座城市。
+    detail: 7 月 5 日為德軍攻勢開始，8 月 23 日蘇軍收復哈爾科夫，合計為較廣的會戰範圍。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 厄爾・齊姆克《從史達林格勒到柏林：德軍在東線》，1942–1945 年各戰役章
+    status: draft
+  - id: eu.1943-sicily
+    type: battle
+    title: 盟軍登陸西西里
+    start: "1943-07-10"
+    end: "1943-08-17"
+    place: eu.syracuse
+    importance: 2
+    kid: 盟軍從海上登陸西西里，最後控制全島。軸心國一部分軍隊撤到義大利本土。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.italy
+        team: 2
+      - polity: eu.germany
+        team: 2
+    winner: eu.britain
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1943-italy-armistice
+    type: surrender
+    title: 義大利停戰，德軍接管北部
+    start: "1943-09-08"
+    place: eu.rome
+    importance: 2
+    kid: 義大利王國公布和盟軍停戰，德軍占領北部與中部。墨索里尼隨後在德軍支持下另建政府。
+    detail: 9 月 3 日簽署，8 日公布。9 月 23 日以義大利社會共和國分色。
+    sides:
+      - polity: eu.italy
+      - polity: eu.germany
+      - polity: eu.italian-social
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1943-danish-rescue
+    type: migration
+    title: 丹麥居民協助猶太人渡海
+    start: "1943-10-01"
+    end: "1943-10-10"
+    place: eu.copenhagen
+    importance: 2
+    kid: 德國占領當局準備逮捕丹麥的猶太人。許多居民幫忙藏匿、找船，把數千人送到願意接納他們的瑞典。
+    detail: 主要行動在 10 月上旬，之後仍有多批渡海。約七千名猶太人及數百名親屬抵達瑞典，仍有人遭逮捕及遣送。
+    sides:
+      - polity: eu.denmark
+      - polity: eu.sweden
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈丹麥猶太人的救援〉 https://encyclopedia.ushmm.org/content/en/article/rescue-in-denmark
+    status: draft
+  - id: eu.1943-kyiv-return
+    type: battle
+    title: 蘇軍收復基輔
+    start: "1943-11-06"
+    place: eu.kyiv
+    importance: 2
+    kid: 蘇軍渡過第聶伯河後收復基輔。城市結束了兩年多的德軍占領。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 厄爾・齊姆克《從史達林格勒到柏林：德軍在東線》，1942–1945 年各戰役章
+    status: draft
+  - id: eu.1943-lebanon
+    type: founding
+    title: 黎巴嫩政府恢復職務
+    start: "1943-11-22"
+    place: eu.tripoli-lebanon
+    importance: 2
+    kid: 法國當局先逮捕黎巴嫩領袖，後來在抗議和外界壓力下釋放他們。這天成為黎巴嫩的獨立紀念日。
+    sides:
+      - polity: eu.lebanon
+      - polity: eu.france
+    sources:
+      - 美國國務院史家辦公室〈黎巴嫩：承認與外交關係〉；《外交文件》1943 年近東卷 https://history.state.gov/countries/lebanon
+    status: draft
+  - id: eu.1943-tehran
+    type: alliance
+    title: 德黑蘭會議
+    start: "1943-11-28"
+    end: "1943-12-01"
+    place: eu.tehran
+    importance: 2
+    kid: 美、英、蘇三國領導人在伊朗開會，同意在法國西部開闢新戰場，與東線攻勢互相配合。
+    sides:
+      - polity: eu.britain
+      - polity: eu.ussr
+    sources:
+      - 美國《外交文件》〈開羅與德黑蘭會議，1943 年〉 https://history.state.gov/historicaldocuments/frus1943CairoTehran
+    status: draft
+  - id: eu.1944-hungary-occupation
+    type: politics
+    title: 德軍占領匈牙利，猶太人遭押送
+    start: "1944-03-19"
+    end: "1944-07-09"
+    place: eu.budapest
+    importance: 2
+    kid: 德軍進入匈牙利。納粹官員和匈牙利當局把約四十四萬名猶太人押上火車，多數人在奧斯威辛遇害。有些外交官和居民設法救人。
+    detail: 押送集中在 1944 年 5 月 15 日至 7 月 9 日。瑞典外交官瓦倫伯格、瑞士外交官盧茨等人發放保護文件，並設立受保護的房舍。匈牙利政府仍存在，版圖維持匈牙利色。
+    sides:
+      - polity: eu.germany
+      - polity: eu.hungary-modern
+    sources:
+      - 美國大屠殺紀念館《大屠殺百科》匈牙利各條（1944 年德國占領、匈牙利猶太人遭遣送）
+    status: draft
+  - id: eu.1944-rome
+    type: battle
+    title: 盟軍進入羅馬
+    start: "1944-06-04"
+    place: eu.rome
+    importance: 2
+    kid: 盟軍突破義大利中部的德軍防線，進入羅馬。義大利王國逐步接回解放區的行政。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.britain
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1944-normandy
+    type: battle
+    title: 諾曼第登陸
+    start: "1944-06-06"
+    end: "1944-08-25"
+    place: eu.normandy
+    importance: 1
+    kid: 英、美、加拿大等部隊渡過海峽，在法國北岸登陸。盟軍建立一片立足地，接著向法國內陸推進。
+    detail: 登陸為 6 月 6 日，諾曼第戰役在 8 月結束。8 月 25 日巴黎解放另列一筆。
+    sides:
+      - polity: eu.britain
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.britain
+    sources:
+      - 英國帝國戰爭博物館〈諾曼第登陸〉 https://www.iwm.org.uk/history/what-you-need-to-know-about-d-day
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+    routes:
+      - polity: eu.britain
+        kind: naval
+        path:
+          - eu.portsmouth
+          - - -0.95
+            - 50.27
+          - - -0.71
+            - 49.62
+          - - -0.62
+            - 49.34
+        start: "1944-06-06"
+        end: "1944-06-06"
+        label: 渡海登陸
+  - id: eu.1944-iceland
+    type: founding
+    title: 冰島成立共和國
+    start: "1944-06-17"
+    place: eu.thingvellir
+    importance: 2
+    kid: 冰島人投票結束與丹麥的共主關係，在議會舉行儀式，成立共和國。
+    sides:
+      - polity: eu.iceland
+      - polity: eu.denmark
+    sources:
+      - 冰島國會「國會簡史」及 1944 年憲法；美國國務院史家辦公室〈冰島〉 https://history.state.gov/countries/iceland
+    status: draft
+  - id: eu.1944-bagration
+    type: battle
+    title: 蘇軍發動巴格拉基昂攻勢
+    start: "1944-06-22"
+    end: "1944-08-19"
+    place: eu.minsk
+    importance: 2
+    kid: 蘇軍擊退德軍在白俄羅斯一帶的主力，收復明斯克，再向波蘭方向推進。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 厄爾・齊姆克《從史達林格勒到柏林：德軍在東線》，1942–1945 年各戰役章
+    status: draft
+    routes:
+      - polity: eu.ussr
+        kind: march
+        path:
+          - eu.mahilyow
+          - eu.minsk
+          - eu.vilnius
+        start: "1944-06-22"
+        end: "1944-07-13"
+        label: 蘇軍西進
+  - id: eu.1944-warsaw-uprising
+    type: politics
+    title: 華沙起義
+    start: "1944-08-01"
+    end: "1944-10-02"
+    place: eu.warsaw
+    importance: 2
+    kid: 波蘭地下軍和居民起事，想在德軍撤退前解放首都。德軍鎮壓起義，許多居民遇害或被迫離開。
+    detail: 此為 1944 年全城起義，與 1943 年華沙猶太區起義為不同事件。
+    sides:
+      - polity: eu.poland-modern
+      - polity: eu.germany
+    sources:
+      - 華沙起義博物館〈1944 年華沙起義〉 https://www.1944.pl/en
+    status: draft
+  - id: eu.1944-dragoon
+    type: battle
+    title: 盟軍在法國南部登陸
+    start: "1944-08-15"
+    end: "1944-08-28"
+    place: eu.marseille
+    importance: 2
+    kid: 盟軍從地中海登陸，法軍收復馬賽等港口，接著向北與其他盟軍會合。
+    sides:
+      - polity: eu.france
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.france
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1944-romania-turn
+    type: politics
+    title: 羅馬尼亞退出軸心國
+    start: "1944-08-23"
+    place: eu.bucharest
+    importance: 2
+    kid: 羅馬尼亞國王撤換安東內斯庫政府，宣布停火，接著轉而對德國作戰。
+    sides:
+      - polity: eu.romania
+      - polity: eu.germany
+      - polity: eu.ussr
+    sources:
+      - 美國《外交文件》1944 年第四卷，羅馬尼亞停戰談判及電文 https://history.state.gov/historicaldocuments/frus1944v04
+    status: draft
+  - id: eu.1944-paris
+    type: battle
+    title: 巴黎解放
+    start: "1944-08-25"
+    place: eu.paris
+    importance: 2
+    kid: 巴黎居民起事，法軍與美軍進城。德軍守備部隊投降，法國臨時政府回到巴黎。
+    sides:
+      - polity: eu.france
+        team: 1
+      - name: 美軍
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.france
+    sources:
+      - 巴黎解放博物館「巴黎解放」館藏與年表 https://www.museeliberation-leclerc-moulin.paris.fr/ressources/ressource-pour-les-scolaires/eclairage-sur-une-oeuvre-la-liberation-de-paris
+    status: draft
+  - id: eu.1944-bulgaria-turn
+    type: politics
+    title: 保加利亞退出軸心國
+    start: "1944-09-08"
+    end: "1944-09-09"
+    place: eu.sofia
+    importance: 2
+    kid: 蘇聯向保加利亞宣戰並出兵。保加利亞政權更替，轉而對德國作戰。
+    sides:
+      - polity: eu.bulgaria
+      - polity: eu.ussr
+      - polity: eu.germany
+    sources:
+      - 美國《外交文件》1944 年第三卷，對保加利亞停戰條件與政局電文 https://history.state.gov/historicaldocuments/frus1944v03
+    status: draft
+  - id: eu.1944-finland-armistice
+    type: surrender
+    title: 芬蘭與蘇聯、英國停戰
+    start: "1944-09-19"
+    place: eu.helsinki
+    importance: 2
+    kid: 芬蘭同意恢復多數戰前議定的邊界，割讓佩察莫，並要求還留在芬蘭的德軍離開。
+    sides:
+      - polity: eu.finland
+      - polity: eu.ussr
+      - polity: eu.britain
+    sources:
+      - 《芬蘭停戰協定》1944 年 9 月 19 日，領土與撤軍條款
+    status: draft
+  - id: eu.1944-athens
+    type: politics
+    title: 德軍撤離雅典
+    start: "1944-10-12"
+    place: eu.athens
+    importance: 2
+    kid: 德軍撤出雅典，希臘政府回到首都。先前一起抵抗占領的不同團體，很快又為未來的政府發生衝突。
+    sides:
+      - polity: eu.greece
+      - polity: eu.germany
+    sources:
+      - 理查・克洛格《簡明希臘史》，占領與解放章
+    status: draft
+  - id: eu.1944-belgrade
+    type: battle
+    title: 貝爾格勒解放
+    start: "1944-10-20"
+    place: eu.belgrade
+    importance: 2
+    kid: 南斯拉夫游擊隊與蘇軍協力奪回貝爾格勒，德軍向北撤退。
+    sides:
+      - polity: eu.yugoslavia
+        team: 1
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.yugoslavia
+    sources:
+      - 約佐・托馬塞維奇《南斯拉夫的戰爭與革命，1941–1945：占領與合作》，1944 年德軍撤退及游擊隊章
+    status: draft
+  - id: eu.1944-bulge
+    type: battle
+    title: 阿登戰役
+    start: "1944-12-16"
+    end: "1945-01-25"
+    place: eu.bastogne
+    importance: 2
+    kid: 德軍在阿登森林一帶突然反攻，一度把盟軍防線推成凸形。盟軍穩住防線，再收回失地。
+    sides:
+      - name: 美軍
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: 美軍
+    sources:
+      - 美國陸軍戰史中心歐非中東戰區各戰役摘要 https://history.army.mil/Research/Reference-Topics/Army-Campaigns/Brief-Summaries/World-War-II/World-War-II-European-African-Middle-Eastern-Theater/
+    status: draft
+  - id: eu.1945-vistula-oder
+    type: battle
+    title: 蘇軍由維斯瓦河推向奧得河
+    start: "1945-01-12"
+    end: "1945-02-03"
+    place: eu.warsaw
+    importance: 2
+    kid: 蘇軍從波蘭向西推進，與波蘭部隊進入華沙，並逼近德國首都。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.poland-modern
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 厄爾・齊姆克《從史達林格勒到柏林：德軍在東線》，1942–1945 年各戰役章
+    status: draft
+  - id: eu.1945-auschwitz
+    type: politics
+    title: 奧斯威辛集中營獲解放
+    start: "1945-01-27"
+    place: eu.auschwitz
+    importance: 2
+    kid: 蘇軍進入集中營，找到仍活著的囚犯。在此之前，已有大量猶太人和其他受害者被納粹殺害。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.germany
+    sources:
+      - 奧斯威辛－比克瑙國立博物館〈解放〉 https://www.auschwitz.org/en/history/liberation/
+    status: draft
+  - id: eu.1945-yalta
+    type: alliance
+    title: 雅爾達會議
+    start: "1945-02-04"
+    end: "1945-02-11"
+    place: eu.yalta
+    importance: 2
+    kid: 美、英、蘇領導人討論德國戰敗後的占領、波蘭的未來，以及籌組聯合國的安排。
+    sides:
+      - polity: eu.britain
+      - polity: eu.ussr
+    sources:
+      - 美國國務院史家辦公室〈雅爾達會議〉及《外交文件》會議紀錄 https://history.state.gov/milestones/1937-1945/yalta-conf
+    status: draft
+  - id: eu.1945-dresden
+    type: politics
+    title: 德勒斯登遭盟軍轟炸
+    start: "1945-02-13"
+    end: "1945-02-15"
+    place: eu.dresden
+    importance: 2
+    kid: 英、美空軍轟炸德勒斯登。大火摧毀市中心，許多平民失去生命或居所。
+    detail: 市政府歷史委員會估計死亡至多約 25,000 人。舊有宣傳數字遠高於研究結果。
+    sides:
+      - polity: eu.britain
+      - polity: eu.germany
+    sources:
+      - 德勒斯登市 2010 年歷史委員會《1945 年 2 月空襲死亡人數調查結案報告》
+    status: draft
+  - id: eu.1945-berlin
+    type: battle
+    title: 柏林戰役
+    start: "1945-04-16"
+    end: "1945-05-02"
+    place: eu.berlin
+    importance: 2
+    kid: 蘇軍包圍柏林，攻進市區。德軍在首都的守備部隊於五月初投降。
+    sides:
+      - polity: eu.ussr
+        team: 1
+      - polity: eu.germany
+        team: 2
+    winner: eu.ussr
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1945-german-surrender
+    type: surrender
+    title: 德國投降
+    start: "1945-05-07"
+    end: "1945-05-09"
+    place: eu.berlin
+    importance: 1
+    kid: 德國軍方無條件投降，歐洲戰事告終。盟國接管德國，許多被迫離鄉的人開始尋找家人。
+    detail: 5 月 7 日在蘭斯簽字，8 日晚生效。柏林另行簽署，莫斯科當時已進入 5 月 9 日。
+    sides:
+      - polity: eu.germany
+      - polity: eu.britain
+      - polity: eu.ussr
+      - polity: eu.france
+    sources:
+      - 美國國家檔案局《德國投降書》 https://www.archives.gov/milestone-documents/surrender-of-germany
+    status: draft
+  - id: eu.1945-allied-control
+    type: politics
+    title: 盟國宣布接管德國
+    start: "1945-06-05"
+    place: eu.berlin
+    importance: 2
+    kid: 美、英、法、蘇四國共同承擔德國最高管理權。之後，各自進駐商定的占領區。
+    sides:
+      - polity: eu.occ-us
+      - polity: eu.occ-uk
+      - polity: eu.occ-fr
+      - polity: eu.occ-ussr
+    sources:
+      - 盟國 1945 年 6 月 5 日《關於德國戰敗的宣言》，比文斯編美國條約集 https://avalon.law.yale.edu/wwii/ger01.asp
+    status: draft
+  - id: eu.1945-potsdam
+    type: alliance
+    title: 波茲坦會議
+    start: "1945-07-17"
+    end: "1945-08-02"
+    place: eu.potsdam
+    importance: 2
+    kid: 美、英、蘇討論如何管理戰敗的德國，並同意由波蘭管理部分原德國土地，邊界留待和約處理。
+    detail: 會議協議還涉及德裔人口轉移。各地實際接管有些早於會議。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.britain
+      - polity: eu.poland-modern
+    sources:
+      - 1945 年《波茲坦會議議定書》，德國與波蘭行政條款及第十三節 https://avalon.law.yale.edu/20th_century/decade17.asp
+    status: draft
+  - id: eu.1945-forced-migration
+    type: migration
+    title: 戰後的強迫遷徙
+    start: "1945-08-02"
+    place: eu.wroclaw
+    importance: 2
+    kid: 國界改變後，許多波蘭人與德裔居民被迫離開住處。有人逃離戰事，也有人在軍隊或政府命令下搬遷。
+    detail: 波茲坦協議第十三節要求轉移應有秩序且合乎人道，現實中發生逼遷、暴力、死亡及家庭分散。波蘭人口移出東部領土涉及另行協議。
+    sides:
+      - polity: eu.poland-modern
+      - polity: eu.ussr
+    sources:
+      - 1945 年《波茲坦會議議定書》，德國與波蘭行政條款及第十三節 https://avalon.law.yale.edu/20th_century/decade17.asp
+      - 雷・道格拉斯《有秩序且合乎人道：二戰後德裔人口的驅逐》
+    status: draft
+  - id: eu.1945-japan-accepts
+    type: surrender
+    title: 日本宣布接受投降條件
+    start: "1945-08-15"
+    place: eu.london
+    importance: 2
+    kid: 歐洲停戰幾個月後，日本也宣布接受投降。九月二日正式簽字，世界大戰告終。
+    detail: 宣告地東京、簽署地東京灣均超出地圖。日期取 8 月 15 日天皇廣播，9 月 2 日簽署在時間軸終點月初之後。
+    sources:
+      - 美國國家檔案局《日本投降書》與說明 https://www.archives.gov/milestone-documents/surrender-of-japan
+    status: draft
