@@ -46,7 +46,7 @@ places:
   - {id: eu.delphi, name: 德爾菲, kind: site, coord: [22.501, 38.482], tier: 3, modern: 希臘德爾菲, conf: high}
   - {id: eu.pella, name: 佩拉, kind: city, coord: [22.518, 40.754], tier: 2, modern: 希臘佩拉, conf: high}
   - {id: eu.thessalonica, name: 塞薩洛尼基, kind: city, coord: [22.953, 40.628], tier: 2, modern: 希臘塞薩洛尼基, conf: high}
-  - {id: eu.philippi, name: 腓立比, kind: city, coord: [24.285, 41.013], tier: 2, modern: 希臘卡瓦拉附近, conf: high}
+  - {id: eu.philippi, name: 腓立比, kind: city, coord: [24.285, 41.013], tier: 2, modern: 希臘卡瓦拉附近, conf: high, exists: {from: ~-355-07}}
   - {id: eu.pharsalus, name: 法薩盧斯, kind: battlefield, coord: [22.388, 39.288], tier: 3, modern: 希臘法薩拉附近, conf: high}
   - {id: eu.actium, name: 亞克興, kind: battlefield, coord: [20.766, 38.954], tier: 2, modern: 希臘普雷韋扎附近, conf: high}
   - {id: eu.byzantium, name: 拜占庭, kind: city, coord: [28.974, 41.006], tier: 2, modern: 土耳其伊斯坦堡, exists: {to: "330-05"}, conf: high}

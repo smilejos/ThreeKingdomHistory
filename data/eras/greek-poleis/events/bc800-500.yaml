@@ -1,0 +1,501 @@
+events:
+  - id: eu.bc776-olympics
+    type: founding
+    title: 第一屆奧林匹克運動會
+    start: ~-775-08
+    place: eu.olympia
+    importance: 1
+    kid: 希臘人到奧林匹亞比賽。後人留下的名單說，第一位賽跑冠軍是伊利斯的科羅伊波斯。
+    detail: 夏季節慶取約八月。前 776 是後世勝者表的傳統起點，現有證據不足以確認它是最早一屆。
+    evidence:
+      - record
+    sources:
+      - 保薩尼亞斯《希臘志》 5.8.5–6
+      - 國際奧會《古代奧林匹克運動會》
+    status: draft
+  - id: eu.bc753-founding-rome
+    type: founding
+    title: 羅馬在臺伯河畔興起
+    start: ~-752-07
+    place: eu.rome
+    importance: 3
+    kid: 臺伯河旁的小聚落逐漸連成城市。傳說羅慕路斯建立了這座城，羅馬人也用傳統年份紀念建城。
+    detail: 前 753 是瓦羅傳統紀年，七月為年度標記；建城傳統另有四月二十一日，與聚落形成不是同一回事。
+    evidence:
+      - legend
+      - archaeology
+    sources:
+      - 李維《羅馬史》 1.6–7
+      - 羅馬帕拉蒂諾丘鐵器時代茅屋遺址
+    status: draft
+  - id: eu.bc750-overseas-settlements
+    type: migration
+    title: 希臘人到海外建立新城邦
+    start: ~-749-07
+    place: eu.cumae
+    importance: 1
+    kid: 一些希臘人渡海找田地、港口和交易機會。他們在義大利等地建立新城，和原來住在那裡的人往來，也曾起衝突。
+    detail: 是數代移民的起始標記。庫米格和近岸皮特庫薩伊的遺存只能近似呈現聚落擴張。
+    evidence:
+      - record
+      - archaeology
+    sources:
+      - 斯特拉波《地理志》 5.4.4
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2–5
+    status: draft
+    routes:
+      - polity: eu.greek-cities
+        kind: migration
+        path:
+          - eu.chalcis
+          - - 24.25
+            - 37.65
+          - - 22.46
+            - 35.9
+          - - 18.95
+            - 37.36
+          - - 13.61
+            - 38.87
+          - eu.cumae
+        label: 跨海移居
+  - id: eu.bc735-naxos-sicily
+    type: founding
+    title: 西西里納克索斯建立
+    start: ~-734-07
+    place: eu.naxos-sicily
+    importance: 2
+    kid: 來自尤比亞的移民在埃特納火山東邊建立納克索斯，港邊有獻給阿波羅的祭壇。
+    detail: 依修昔底德比敘拉古早一年之相對紀年；採前 735 年的傳統絕對年代。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.3.1
+    status: draft
+  - id: eu.bc734-syracuse-foundation
+    type: founding
+    title: 科林斯移民建立敘拉古
+    start: ~-733-07
+    place: eu.syracuse
+    importance: 2
+    kid: 科林斯移民在海灣旁建立敘拉古，趕走奧提吉亞島上的西庫利居民，之後城市也擴展到對岸。
+    detail: 前 734 為一般採用的傳統編年，原文記相對年。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.3.2
+    status: draft
+  - id: eu.bc733-corcyra-settlement
+    type: founding
+    title: 科林斯移民定居科西拉
+    start: ~-732-07
+    place: eu.corcyra
+    importance: 3
+    kid: 科林斯人渡海到科西拉設立城邦。兩座城後來各自管理，還曾為了港口和海路起爭執。
+    detail: 斯特拉波將科西拉與敘拉古的移殖聯繫在同一時代；此用約前 733 年。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》 6.2.4
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.25
+    status: draft
+  - id: eu.bc730-messenian-conquest
+    type: battle
+    title: 斯巴達征服美塞尼亞
+    start: ~-729-07
+    end: ~-723-07
+    place: eu.sparta
+    importance: 1
+    sides:
+      - polity: eu.sparta
+        team: 1
+      - name: 美塞尼亞人
+        team: 2
+    kid: 斯巴達向西跨過山脈，奪取美塞尼亞的田地。許多居民成為希洛人，得把收成的一部分交給斯巴達人。
+    detail: 第一次征服採前八世紀後段的示意斷點。保薩尼亞斯的後世紀年為前 743–724，詩歌只說戰事歷時約二十年。
+    evidence:
+      - record
+    sources:
+      - 提爾泰奧斯殘篇 5–7（West 編號）
+      - 保薩尼亞斯《希臘志》 4.4–14
+    status: draft
+  - id: eu.bc728-hyblaea-foundation
+    type: founding
+    title: 西西里墨伽拉建立
+    start: ~-727-07
+    place: eu.megara-hyblaea
+    importance: 3
+    kid: 一隊墨伽拉人在西西里幾度遷居，最後得到當地西庫利首領協助，在海邊建新城。
+    detail: 建城年份依原文相對紀年換算為約前 728 年。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.4.1–2
+    status: draft
+  - id: eu.bc720-sybaris-foundation
+    type: founding
+    title: 敘巴里斯吸引移民
+    start: ~-719-07
+    place: eu.sybaris
+    importance: 3
+    kid: 來自希臘亞該亞的移民住進義大利南部的河口平原，這裡適合耕田，也靠近海上商路。
+    detail: 前 720 是約略傳統紀年；斯特拉波提供建城者的傳承。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》 6.1.13
+    status: draft
+  - id: eu.bc709-cypriot-tribute-assyria
+    type: politics
+    title: 塞浦路斯諸王向亞述納貢
+    start: ~-708-07
+    place: eu.kition
+    importance: 2
+    kid: 亞述國王在石碑上說，塞浦路斯多位國王承認他的地位。島上各城仍有自己的國王。
+    detail: 石碑常繫於前 709 年，也有前 707 年的紀年；此處只記納貢關係。
+    evidence:
+      - inscription
+    sources:
+      - 基提翁薩爾貢二世石碑（柏林 VA 968）
+    status: draft
+  - id: eu.bc706-taras-foundation
+    type: founding
+    title: 塔蘭托建立
+    start: ~-705-07
+    place: eu.tarentum
+    importance: 2
+    kid: 一批從斯巴達出發的人在義大利南部建起塔蘭托，和住在附近的梅薩皮亞人做鄰居。
+    detail: 斯特拉波引多種建城故事。採約前 706 年的傳統紀年；移民身分與經過有歧說。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》 6.3.2–3
+    status: draft
+  - id: eu.bc689-gela-founded
+    type: founding
+    title: 傑拉建立
+    start: ~-688-07
+    place: eu.gela
+    importance: 3
+    kid: 羅德島和克里特島有人移居西西里，在河邊建起傑拉。他們帶來了家鄉的一些生活規矩。
+    detail: 修昔底德記敘拉古建立四十五年後，採約前 689 年。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.4.3
+    status: draft
+  - id: eu.bc650-macedon-aigai
+    type: founding
+    title: 馬其頓王國在埃蓋一帶興起
+    start: ~-649-07
+    place: eu.aigai
+    importance: 2
+    kid: 在希臘北方，馬其頓的王室以埃蓋附近為中心，逐漸掌管周圍的平原。
+    detail: 王族故事記錄遠晚於建國，前 650 僅表示約前七世紀，且早期疆界不明。
+    evidence:
+      - record
+      - archaeology
+    sources:
+      - 希羅多德《歷史》 8.137–139
+      - 埃蓋考古遺址及王室墓葬
+    status: draft
+  - id: eu.bc631-cyrene-foundation
+    type: founding
+    title: 錫拉移民建立昔蘭尼
+    start: ~-630-07
+    place: eu.cyrene
+    importance: 2
+    kid: 錫拉島的人渡海到北非，在山丘上建立昔蘭尼，從附近的泉水取水。
+    detail: 希羅多德保留兩種傳承，採約前 631 年的通行編年。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 4.145–159
+    status: draft
+  - id: eu.bc621-draco
+    type: politics
+    title: 雅典寫下德拉古的法律
+    start: ~-620-07
+    place: eu.athens
+    importance: 2
+    kid: 雅典把部分規則寫下來，讓居民知道哪些事會受罰。後來梭倫修改了不少法律。
+    detail: 約前 621／620 年；第 4 章的政制細節有爭議。
+    evidence:
+      - record
+      - inscription
+    sources:
+      - 亞里斯多德學派《雅典政制》 4、7.1
+      - 希臘銘文集（IG） I³ 104（重刻德拉古殺人法）
+    status: draft
+  - id: eu.bc600-smyrna-lydia
+    type: siege
+    title: 呂底亞攻取古士麥那
+    start: ~-599-09
+    place: eu.smyrna
+    importance: 3
+    sides:
+      - polity: eu.lydia
+        team: 1
+      - name: 士麥那
+        team: 2
+    winner: eu.lydia
+    kid: 呂底亞軍隊攻打士麥那。港邊的聚落仍有人生活，城邦的發展一度受阻。
+    detail: 現地約前 600 年的破壞層常與阿呂亞特斯相聯；此取約前 600 年，月份無從確定。
+    sources:
+      - 希羅多德《歷史》 1.16
+      - 斯特拉波《地理志》 14.1.37
+      - 拜拉克勒古士麥那發掘
+    status: draft
+  - id: eu.bc594-solon
+    type: politics
+    title: 梭倫改革
+    start: ~-593-07
+    place: eu.athens
+    importance: 1
+    kid: 有些雅典人欠債後連自由也失去了。梭倫取消部分債務，禁止拿人身作借貸擔保，讓被賣的人有機會回家。
+    detail: 執政官年常換作前 594／593 年；後世傳記對取消債務的方式也有異說。
+    evidence:
+      - record
+    sources:
+      - 亞里斯多德學派《雅典政制》 5–9
+      - 普魯塔克《希臘羅馬名人傳》 〈梭倫傳〉15–19
+    status: draft
+  - id: eu.bc580-akragas-founded
+    type: founding
+    title: 傑拉移民建立阿克拉加斯
+    start: ~-579-07
+    place: eu.agrigentum
+    importance: 3
+    kid: 傑拉人沿西西里南岸往西走，在兩條河之間的高地建立阿克拉加斯。
+    detail: 修昔底德記傑拉建立約一百零八年後，採約前 580 年。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.4.4
+    status: draft
+  - id: eu.bc560-croesus
+    type: politics
+    title: 克羅伊斯向小亞沿岸城邦收貢
+    start: ~-559-07
+    place: eu.sardis
+    importance: 2
+    kid: 克羅伊斯接掌呂底亞。他先攻打以弗所，又讓不少沿岸城邦繳納貢金。
+    detail: 前 560 為約年。米利都用既有協定延續相對自主；克羅伊斯與島邦多為結好，未一律著色。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 1.6、1.26–28
+    status: draft
+  - id: eu.bc560-amasis-cyprus
+    type: politics
+    title: 塞浦路斯諸王向埃及納貢
+    start: ~-559-07
+    place: eu.salamis-cyprus
+    importance: 2
+    kid: 埃及法老阿瑪西斯讓塞浦路斯諸王交貢。島上的城和居民仍由本地王室治理。
+    detail: 在阿瑪西斯二世前 570 至前 526 年在位期間，約年為示意。實施範圍和開始年未明；島上的本地王國延續。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 2.182.2
+      - 基提翁與薩拉米斯同時期的王室遺存
+    status: draft
+  - id: eu.bc550-peloponnese-alliance
+    type: alliance
+    title: 斯巴達與伯羅奔尼撒諸城結盟
+    start: ~-549-07
+    place: eu.sparta
+    importance: 2
+    kid: 斯巴達和一些鄰近城邦互相承諾出兵。各城仍管自己的事，盟約也不是同一天簽成。
+    detail: 同盟由雙邊盟約逐步形成，這一年只先繪泰格亞與斯巴達的關係；第五世紀名單不能整批回推。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 1.65–68、5.74–75
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.19、2.9
+    status: draft
+  - id: eu.bc550-carthage-west
+    type: politics
+    title: 迦太基與西西里西部港口
+    start: ~-549-07
+    place: eu.motya
+    importance: 2
+    kid: 西西里西部早有腓尼基人住在港邊。迦太基逐步介入這些港口的防務和往來。
+    detail: 前六世紀中葉約示莫提亞、帕諾爾莫斯與馬爾他的勢力連結，港口歸屬開始時間難以逐年核定。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2.6
+      - 狄奧多羅斯《歷史叢書》 5.12
+    status: draft
+  - id: eu.bc546-sardis-falls
+    type: siege
+    title: 居魯士攻下薩第斯
+    start: ~-545-12
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 居魯士二世
+        team: 1
+      - polity: eu.lydia
+        leaders:
+          - 克羅伊斯
+        team: 2
+    winner: eu.persia
+    kid: 波斯國王居魯士攻下薩第斯，呂底亞王國結束。小亞細亞沿海城邦陸續面對波斯的軍隊。
+    detail: 採傳統約前 546 年。希羅多德敘述冬季攻城；《拿波尼度年代記》受損地名不足以定年，另有前 547 年等說。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 1.75–92
+    status: draft
+  - id: eu.bc545-harpagus
+    type: battle
+    title: 波斯軍隊收服小亞西岸
+    start: ~-544-07
+    place: eu.phocaea
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 哈爾帕古斯
+        team: 1
+      - name: 沿岸希臘城邦
+        team: 2
+    kid: 波斯將領哈爾帕古斯攻向海邊。部分福凱亞居民乘船離開，沿岸多座城後來由波斯總督管轄。
+    detail: 前 546 年後數年的征服合為約前 545 年的斷點。利西亞與卡里亞史料能支持部分格、不能支持所有山區。
+    sources:
+      - 希羅多德《歷史》 1.162–177
+    status: draft
+  - id: eu.bc538-polycrates
+    type: politics
+    title: 波利克拉特斯掌權
+    start: ~-537-07
+    place: eu.samos
+    importance: 2
+    kid: 波利克拉特斯接掌薩摩斯島，打造船隊。島上的商人、工匠與水手常與遠方交流。
+    detail: 掌權起年缺精確紀錄，採約前 538 年。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 3.39–44、3.60
+    status: draft
+  - id: eu.bc525-cambyses-egypt
+    type: battle
+    title: 波斯進入埃及
+    start: ~-524-05
+    place: eu.pelusium
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 岡比西斯二世
+        team: 1
+      - name: 埃及第二十六王朝
+        team: 2
+    winner: eu.persia
+    kid: 波斯國王岡比西斯擊敗埃及軍隊，接管埃及。塞浦路斯諸王此後也協助波斯出船。
+    detail: 戰事在岡比西斯前 525 年埃及遠征期間，取春末。島上繼續有本地王室，且埃及本土無本套地格。
+    sources:
+      - 希羅多德《歷史》 3.1–16、3.19
+    status: draft
+  - id: eu.bc513-darius-thrace
+    type: politics
+    title: 大流士越過博斯普魯斯海峽
+    start: ~-512-08
+    place: eu.byzantium
+    importance: 2
+    kid: 波斯國王大流士率軍越過海峽。返回亞洲前，他留下軍隊，接著控制色雷斯沿岸的一些據點。
+    detail: 斯基泰遠征常繫前 513／512 年；採夏末。要塞和港口著色，內陸部族未一併改色。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 4.83–89、4.143–144、5.1–2、5.10–15
+    status: draft
+    routes:
+      - polity: eu.persia
+        kind: march
+        path:
+          - eu.sardis
+          - eu.daskyleion
+          - - 29.2
+            - 41.03
+          - eu.byzantium
+          - eu.perinthus
+          - eu.doriscus
+        label: 越過海峽
+  - id: eu.bc510-hippias-exile
+    type: politics
+    title: 雅典放逐希庇阿斯
+    start: ~-509-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 克里奧墨尼斯一世
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 希庇阿斯
+        team: 2
+    kid: 斯巴達派兵到了雅典。掌權的希庇阿斯離開城邦，雅典各派重新爭論該怎麼管城。
+    detail: 候選日期主要是前 511／510 執政官年。
+    sources:
+      - 希羅多德《歷史》 5.62–65
+      - 亞里斯多德學派《雅典政制》 19
+    status: draft
+  - id: eu.bc510-sybaris-destroyed
+    type: battle
+    title: 克羅頓擊敗敘巴里斯
+    start: ~-509-07
+    place: eu.sybaris
+    importance: 2
+    sides:
+      - name: 克羅頓
+        team: 1
+      - name: 敘巴里斯
+        team: 2
+    winner: 克羅頓
+    kid: 南義大利兩座鄰近的城邦開戰。克羅頓取勝，敘巴里斯居民失去家園，有人到別處落腳。
+    detail: 採常用約前 510 年；敘巴里斯故城崩解，後來圖里伊另立。
+    sources:
+      - 希羅多德《歷史》 5.44–45
+      - 斯特拉波《地理志》 6.1.13
+    status: draft
+  - id: eu.bc508-cleisthenes
+    type: politics
+    title: 克里斯提尼改革與雅典民主
+    start: ~-507-07
+    place: eu.athens
+    importance: 1
+    kid: 克里斯提尼讓不同地方的雅典公民一起議事。能投票的是男性公民；婦女、奴隸和外邦居民不能參加公民大會。
+    detail: 推估前 508／507 執政官年。公民資格還隨後來的法律調整；這裡指公民大會的參政權。
+    evidence:
+      - record
+    sources:
+      - 亞里斯多德學派《雅典政制》 20–22、42.1
+      - 希羅多德《歷史》 5.66–73
+    status: draft
+  - id: eu.bc506-chalcis-campaign
+    type: battle
+    title: 雅典在卡爾基斯安置公民移民
+    start: ~-505-06
+    place: eu.chalcis
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 卡爾基斯
+        team: 2
+      - polity: eu.thebes
+        team: 2
+    winner: eu.athens
+    kid: 雅典擊退底比斯人，也打敗尤比亞的卡爾基斯。雅典公民分得敗方貴族的土地，一部分卡爾基斯人失去了田地。
+    detail: 依戰役順序取約前 506 年的早夏。著色代表大規模土地分配的卡爾基斯格。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 5.74–77
+    status: draft

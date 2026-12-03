@@ -1,0 +1,920 @@
+events:
+  - id: eu.bc499-ionian-revolt
+    type: politics
+    title: 愛奧尼亞城邦起義
+    start: ~-498-06
+    end: ~-493-10
+    place: eu.miletus
+    importance: 1
+    sides:
+      - polity: eu.miletus
+        leaders:
+          - 阿里斯塔哥拉斯
+        team: 1
+      - polity: eu.athens
+        team: 1
+      - name: 埃雷特里亞
+        team: 1
+      - polity: eu.persia
+        team: 2
+    kid: 米利都人不再聽從波斯，附近幾座城也跟著起事。雅典和埃雷特里亞派了船來幫忙。
+    detail: 前 499 年的納克索斯遠征後開始，持續至前 494 年米利都陷落、前 493 年波斯再收復島嶼。展示起事於初夏；各城恢復自治的時間不完全相同。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 5.28–38、5.97–103
+    status: draft
+  - id: eu.bc498-sardis-fire
+    type: battle
+    title: 起義軍進入薩第斯
+    start: ~-497-06
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.miletus
+        team: 1
+      - polity: eu.athens
+        team: 1
+      - name: 埃雷特里亞
+        team: 1
+      - polity: eu.persia
+        team: 2
+    kid: 愛奧尼亞人和盟友闖進薩第斯下城。火燒到房屋和神廟，起義軍很快撤走，波斯仍守住衛城。
+    detail: 依出征順序取前 498 年的初夏。下城只有短期闖入，不畫長期控制的色塊。
+    sources:
+      - 希羅多德《歷史》 5.99–103
+    status: draft
+    routes:
+      - polity: eu.miletus
+        kind: march
+        path:
+          - eu.ephesus
+          - - 27.67
+            - 38.16
+          - eu.sardis
+        label: 前往薩第斯
+  - id: eu.bc497-cyprus-revolt
+    type: battle
+    title: 塞浦路斯諸城反抗波斯
+    start: ~-496-06
+    place: eu.salamis-cyprus
+    importance: 2
+    sides:
+      - polity: eu.cypriot-kingdoms
+        leaders:
+          - 奧涅西洛斯
+        team: 1
+      - name: 愛奧尼亞船隊
+        team: 1
+      - polity: eu.persia
+        team: 2
+      - name: 基提翁
+        team: 2
+    winner: eu.persia
+    kid: 塞浦路斯薩拉米斯的奧涅西洛斯號召各城起事，基提翁仍站在波斯一邊。波斯軍重掌局勢後，各城繼續由本地王治理。
+    detail: 起義與反攻跨前 498–497 年，取前 497 年出戰季，島上本地王國合色延續。
+    sources:
+      - 希羅多德《歷史》 5.104–116
+    status: draft
+  - id: eu.bc494-lade
+    type: battle
+    title: 拉德島海戰
+    start: ~-493-08
+    place: eu.lade
+    importance: 2
+    sides:
+      - polity: eu.persia
+        team: 1
+      - name: 愛奧尼亞船隊
+        team: 2
+      - polity: eu.miletus
+        team: 2
+    winner: eu.persia
+    kid: 愛奧尼亞船隊在米利都外海迎戰波斯。部分盟船撤離，波斯船隊取勝，米利都失去海上的支援。
+    detail: 取夏末估月；各支船隊出走經過主要依希羅多德。
+    sources:
+      - 希羅多德《歷史》 6.6–17
+    status: draft
+  - id: eu.bc494-miletus-falls
+    type: siege
+    title: 波斯攻陷米利都
+    start: ~-493-10
+    place: eu.miletus
+    importance: 2
+    sides:
+      - polity: eu.persia
+        team: 1
+      - polity: eu.miletus
+        team: 2
+    winner: eu.persia
+    kid: 波斯包圍米利都，進入城內。許多居民被殺或被迫遷往遠方，起義很快平息。
+    detail: 在拉德島戰後取秋季月為斷點。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 6.18–22
+    status: draft
+  - id: eu.bc493-islands-retaken
+    type: politics
+    title: 波斯重掌愛琴海東部諸島
+    start: ~-492-05
+    place: eu.chios
+    importance: 2
+    kid: 過冬後，波斯船隊控制了希俄斯、列斯博斯等島，也重掌海峽沿岸的城。
+    detail: 原文記在米利都陷落後過冬，翌年春出兵。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 6.31–33
+    status: draft
+  - id: eu.bc492-mardonius-athon
+    type: politics
+    title: 大流士派馬爾多尼奧斯出征
+    start: ~-491-06
+    end: ~-491-09
+    place: eu.mount-athos
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 馬爾多尼奧斯
+        team: 1
+    kid: 波斯軍隊越過海峽，攻取塔索斯並讓馬其頓服從。阿索斯山外海的暴風讓波斯失去許多船和水手。
+    detail: 行軍於春季開始，以初夏呈現北愛琴作戰。馬其頓仍有本地王室，保留本色。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 6.43–45
+    status: draft
+    routes:
+      - polity: eu.persia
+        kind: naval
+        path:
+          - eu.abydos
+          - - 25.57
+            - 40.24
+          - eu.thasos
+          - - 24.48
+            - 40.19
+          - eu.mount-athos
+        start: ~-491-05
+        end: ~-491-07
+        label: 北愛琴遠征
+  - id: eu.bc490-eretria-falls
+    type: siege
+    title: 波斯攻陷埃雷特里亞
+    start: ~-489-08
+    place: eu.eretria
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 達提斯
+        team: 1
+      - name: 埃雷特里亞
+        team: 2
+    winner: eu.persia
+    kid: 大流士的船隊包圍埃雷特里亞。城破後，部分居民被帶走，城裡的祭祀場所也遭破壞。
+    detail: 在馬拉松前約數日到數週，取夏末作相對月份。占領短暫。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 6.94–101、6.119
+    status: draft
+  - id: eu.bc490-marathon
+    type: battle
+    title: 馬拉松戰役
+    start: ~-489-09
+    place: eu.marathon
+    importance: 1
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 米太亞德
+        team: 1
+      - name: 普拉提亞
+        team: 1
+      - polity: eu.persia
+        leaders:
+          - 達提斯
+          - 小阿塔佛尼斯
+        team: 2
+    winner: eu.athens
+    kid: 雅典和普拉提亞在馬拉松平原迎戰波斯。波斯軍退回船上，船隊沒有攻下雅典便離開。
+    detail: 參考卡爾涅亞節及滿月的曆法推算取九月約值，另有八月說。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 6.102–117
+    status: draft
+    routes:
+      - polity: eu.persia
+        kind: naval
+        path:
+          - - 26.61
+            - 37.71
+          - eu.naxos
+          - eu.delos
+          - - 24.59
+            - 37.91
+          - eu.eretria
+          - eu.marathon
+        start: ~-489-06
+        end: ~-489-09
+        label: 波斯船隊
+      - polity: eu.athens
+        kind: march
+        path:
+          - eu.athens
+          - - 23.84
+            - 38.05
+          - eu.marathon
+        label: 雅典出兵
+  - id: eu.bc485-gelon-syracuse
+    type: politics
+    title: 蓋隆移到敘拉古掌權
+    start: ~-484-07
+    place: eu.syracuse
+    importance: 2
+    kid: 傑拉的統治者蓋隆進入敘拉古。他把一些城市的居民遷到敘拉古，讓這裡成為他的新大本營。
+    detail: 前 485 年取慣用約年；移民與控制變化為數年內漸進發生。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 7.153–156
+    status: draft
+  - id: eu.bc480-xerxes-crossing
+    type: politics
+    title: 薛西斯跨海進軍希臘
+    start: ~-479-05
+    end: ~-479-08
+    place: eu.abydos
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 薛西斯一世
+        team: 1
+    kid: 波斯國王薛西斯帶大軍向西走。他讓船連成浮橋，軍隊從亞洲渡到歐洲，再沿海岸南下。
+    detail: 古文說離薩第斯後於春季出發、七天渡過海峽。起於春末，軍與船路線以證實的主要停靠點近似。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 7.20–25、7.33–37、7.54–60、7.122–131
+    status: draft
+    routes:
+      - polity: eu.persia
+        kind: march
+        path:
+          - eu.sardis
+          - eu.scamander-mouth
+          - eu.abydos
+          - eu.chersonese-sestos
+          - eu.doriscus
+        start: ~-479-05
+        end: ~-479-06
+        label: 陸軍渡海
+      - polity: eu.persia
+        kind: march
+        path:
+          - eu.doriscus
+          - - 24.86
+            - 41.08
+          - eu.acanthus
+          - eu.therme
+          - - 22.36
+            - 39.79
+          - eu.thermopylae
+        start: ~-479-06
+        end: ~-479-08
+        label: 陸軍南行
+      - polity: eu.persia
+        kind: naval
+        path:
+          - eu.abydos
+          - - 25.91
+            - 40.08
+          - - 24.44
+            - 40.76
+          - - 23.93
+            - 40.34
+          - - 23.53
+            - 39.34
+          - eu.artemision
+        start: ~-479-06
+        end: ~-479-08
+        label: 船隊沿海
+  - id: eu.bc480-thermopylae
+    type: battle
+    title: 溫泉關之戰
+    start: ~-479-08
+    place: eu.thermopylae
+    importance: 1
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 薛西斯一世
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 列奧尼達
+        team: 2
+      - name: 忒斯庇亞
+        team: 2
+      - name: 底比斯守關隊
+        team: 2
+    winner: eu.persia
+    kid: 波斯大軍往南走，列奧尼達和其他希臘城邦的戰士在狹窄的溫泉關擋住他們。波斯軍繞到後方，最後通過山口。
+    detail: 取常見八月晚夏說。斯巴達之外尚有忒斯庇亞、底比斯等隊伍；希羅多德對底比斯人的責難不能視為定論。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 7.201–233
+      - 肯尼斯・薩克斯〈希羅多德與溫泉關戰役的定年〉
+    status: draft
+  - id: eu.bc480-artemision
+    type: battle
+    title: 阿耳忒彌西翁海戰
+    start: ~-479-08
+    place: eu.artemision
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 歐律比亞德斯
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 地米斯托克利
+        team: 1
+      - polity: eu.persia
+        team: 2
+    kid: 希臘船隊在尤比亞島北端阻住波斯船隊。得知溫泉關失守後，希臘船隊往南撤。
+    detail: 和溫泉關同步，採晚夏八月。
+    sources:
+      - 希羅多德《歷史》 8.1–23
+    status: draft
+    routes:
+      - polity: eu.athens
+        kind: retreat
+        path:
+          - eu.artemision
+          - - 23.58
+            - 38.82
+          - eu.chalcis
+          - - 24.12
+            - 38.01
+          - - 23.98
+            - 37.56
+          - eu.salamis-strait
+        label: 聯軍船隊撤退
+  - id: eu.bc480-acropolis-sacked
+    type: siege
+    title: 波斯進入雅典衛城
+    start: ~-479-09
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.persia
+        leaders:
+          - 薛西斯一世
+        team: 1
+      - polity: eu.athens
+        team: 2
+    winner: eu.persia
+    kid: 雅典多數居民乘船避難，仍有人留守衛城。波斯軍攻破衛城並燒毀神廟。
+    detail: 在溫泉關後、薩拉米斯海戰前，採約九月。不把短暫軍事占領畫成全年疆界。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 8.40–55
+    status: draft
+  - id: eu.bc480-salamis
+    type: battle
+    title: 薩拉米斯海戰
+    start: ~-479-09
+    place: eu.salamis-strait
+    importance: 1
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 地米斯托克利
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 歐律比亞德斯
+        team: 1
+      - polity: eu.corinth
+        team: 1
+      - polity: eu.persia
+        leaders:
+          - 薛西斯一世
+        team: 2
+    winner: eu.athens
+    kid: 希臘船隊在薩拉米斯島旁迎戰波斯。狹窄海面讓波斯眾多船隻難以展開，希臘聯軍取勝。
+    detail: 曆法與相對日期推算常放在九月下旬。古文不能唯一確定現代日期。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 8.56–96
+      - 埃斯庫羅斯《波斯人》353–432
+    status: draft
+    routes:
+      - polity: eu.persia
+        kind: naval
+        path:
+          - - 23.73
+            - 37.88
+          - - 23.59
+            - 37.9
+          - eu.salamis-strait
+        label: 波斯船隊
+      - polity: eu.athens
+        kind: naval
+        path:
+          - - 23.52
+            - 37.93
+          - eu.salamis-strait
+        label: 希臘聯軍
+  - id: eu.bc480-himera-syracuse
+    type: battle
+    title: 希梅拉戰役
+    start: ~-479-09
+    place: eu.himera
+    importance: 2
+    sides:
+      - polity: eu.syracuse
+        leaders:
+          - 蓋隆
+        team: 1
+      - polity: eu.akragas
+        leaders:
+          - 泰隆
+        team: 1
+      - polity: eu.carthage
+        leaders:
+          - 哈米爾卡
+        team: 2
+    winner: eu.syracuse
+    kid: 迦太基軍在西西里北岸登陸。敘拉古與阿克拉加斯來援，希梅拉保住了城。
+    detail: 古文把戰役和同年希臘本土大戰連在一起，但各自所指日期不同。僅押在秋季，不宣稱與薩拉米斯同日。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 7.165–167
+      - 狄奧多羅斯《歷史叢書》 11.20–26
+    status: draft
+    routes:
+      - polity: eu.carthage
+        kind: naval
+        path:
+          - eu.carthage
+          - - 11.27
+            - 37.48
+          - - 12.18
+            - 38.08
+          - - 13.6
+            - 38.12
+          - eu.himera
+        label: 迦太基橫渡
+  - id: eu.bc479-plataea
+    type: battle
+    title: 普拉提亞戰役
+    start: ~-478-08
+    place: eu.plataea
+    importance: 1
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 保薩尼亞斯
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 阿里斯提德斯
+        team: 1
+      - polity: eu.corinth
+        team: 1
+      - polity: eu.persia
+        leaders:
+          - 馬爾多尼奧斯
+        team: 2
+      - polity: eu.thebes
+        team: 2
+    winner: eu.sparta
+    kid: 希臘聯軍在普拉提亞迎戰留在希臘的波斯軍隊。波斯將領馬爾多尼奧斯戰死，波斯軍撤離希臘中部。
+    detail: 依戰役日序及古希臘曆法取夏末。希羅多德的同日敘事不等於可換算的現代日期。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 9.19–89
+    status: draft
+    routes:
+      - polity: eu.sparta
+        kind: march
+        path:
+          - eu.corinth
+          - eu.megara
+          - - 23.53
+            - 38.14
+          - eu.plataea
+        label: 聯軍陸進
+  - id: eu.bc479-mycale
+    type: battle
+    title: 米卡萊之戰
+    start: ~-478-08
+    place: eu.mycale
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 列奧堤基德斯
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 克桑西波斯
+        team: 1
+      - polity: eu.persia
+        team: 2
+    winner: eu.athens
+    kid: 希臘船隊渡海到小亞細亞，登岸攻打波斯的營地。波斯軍敗退，愛琴海東部一些城邦再度脫離波斯。
+    detail: 沿用普拉提亞夏末斷點。接受島邦盟友的順序見 9.105–106；小亞內地未因此脫離波斯。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 9.90–106
+    status: draft
+    routes:
+      - polity: eu.athens
+        kind: naval
+        path:
+          - - 26.45
+            - 37.78
+          - eu.samos
+          - eu.mycale
+        label: 聯軍登岸
+  - id: eu.bc478-sestos-falls
+    type: siege
+    title: 雅典軍攻下塞斯托斯
+    start: ~-477-03
+    place: eu.chersonese-sestos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 克桑西波斯
+        team: 1
+      - polity: eu.persia
+        team: 2
+    winner: eu.athens
+    kid: 薛西斯撤走後，雅典軍仍留在海峽附近。守軍缺糧，退出塞斯托斯，雅典控制了附近的渡口。
+    detail: 圍城跨冬，取初春；亦常以戰季前 479／478 年表示。
+    evidence:
+      - record
+    sources:
+      - 希羅多德《歷史》 9.114–121
+    status: draft
+  - id: eu.bc478-delian-league
+    type: alliance
+    title: 提洛同盟成立
+    start: ~-477-08
+    place: eu.delos
+    importance: 1
+    sides:
+      - polity: eu.athens
+        team: 1
+      - polity: eu.delian-league
+        team: 1
+    kid: 雅典和一群希臘城邦結盟，防備波斯再來。各城派船或出錢，盟友把共同的錢存在提洛島。
+    detail: 通常繫於前 478／477 年，取其起年夏末。創始名冊沒有留存，以文本確知的島邦先入圖。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.94–99
+    status: draft
+  - id: eu.bc476-eion
+    type: siege
+    title: 雅典同盟攻取埃昂
+    start: ~-475-07
+    place: eu.eion
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 客蒙
+        team: 1
+      - polity: eu.delian-league
+        team: 1
+      - polity: eu.persia
+        team: 2
+    winner: eu.athens
+    kid: 客蒙帶同盟軍包圍斯特律蒙河口的埃昂。攻下據點後，同盟能使用這座靠近木材和礦區的港口。
+    detail: 僅確知前 476／475 年前後，具體季節未記。地格後來以安菲波利斯為名。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.98.1
+      - 普魯塔克《希臘羅馬名人傳》 〈客蒙傳〉7
+    status: draft
+  - id: eu.bc475-odrysian-rise
+    type: founding
+    title: 奧德里西亞王國在色雷斯興起
+    start: ~-474-07
+    place: eu.odrysia-centre
+    importance: 2
+    kid: 特瑞斯擴大奧德里西亞王室的勢力。色雷斯仍有多支各自生活的族群，有些城則向國王納貢。
+    detail: 創建年代不詳，前五世紀前半取約前 475 年作圖，只畫赫布羅斯谷地核心。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.29.2–3、2.96–97
+    status: draft
+  - id: eu.bc475-skyros
+    type: politics
+    title: 雅典殖民斯基羅斯
+    start: ~-474-07
+    place: eu.skyros
+    importance: 2
+    kid: 雅典人占了斯基羅斯島，將原居民逐出或奴役，安排自己的移民住下。
+    detail: 事件一般放在前 476／475 至前 470 年間，沒有確切月。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.98.2
+      - 普魯塔克《希臘羅馬名人傳》 〈客蒙傳〉8
+    status: draft
+  - id: eu.bc466-eurymedon
+    type: battle
+    title: 歐律墨冬河之戰
+    start: ~-465-08
+    place: eu.eurymedon
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 客蒙
+        team: 1
+      - polity: eu.delian-league
+        team: 1
+      - polity: eu.persia
+        team: 2
+    winner: eu.athens
+    kid: 客蒙率聯軍到小亞細亞南岸，先打敗波斯船隊，再上岸攻擊波斯營地。此後同盟的船更常到這片海域。
+    detail: 早期編年存在前 469／468與前 466 年等說；取約前 466 年航海季。不因此把皮西迪亞等內陸標作雅典。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.100.1
+      - 普魯塔克《希臘羅馬名人傳》 〈客蒙傳〉12–13
+    status: draft
+  - id: eu.bc465-thasos-revolt
+    type: siege
+    title: 塔索斯與雅典爭奪港口和礦區
+    start: ~-464-06
+    end: ~-462-07
+    place: eu.thasos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 客蒙
+        team: 1
+      - name: 塔索斯
+        team: 2
+    winner: eu.athens
+    kid: 塔索斯想退出同盟。雅典圍攻這座島，塔索斯最後拆掉城牆、交出船隻，也失去對岸的礦區。
+    detail: 圍城三年，取前 465 年起始和前 463 年落點。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.100.2–101.3
+    status: draft
+  - id: eu.bc464-helot-revolt
+    type: politics
+    title: 地震後希洛人起事
+    start: ~-463-07
+    end: ~-454-07
+    place: eu.ithome
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        team: 1
+      - name: 美塞尼亞希洛人
+        team: 2
+    kid: 斯巴達發生大地震後，受支配的希洛人起來反抗。一些人守在伊索米山，後來獲准帶家人離開。
+    detail: 地震傳統定於約前 464 年；修昔底德稱戰爭到第十年才結束，現代編年對十年算法有爭議。只畫伊索米山所在格的長期爭奪。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.101–103
+      - 狄奧多羅斯《歷史叢書》 11.63–64
+      - 保薩尼亞斯《希臘志》 4.24.5–7
+    status: draft
+  - id: eu.bc457-oenophyta
+    type: battle
+    title: 雅典取得維奧蒂亞多處城鎮
+    start: ~-456-07
+    place: eu.oenophyta
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 米羅尼德斯
+        team: 1
+      - name: 維奧蒂亞聯軍
+        team: 2
+    winner: eu.athens
+    kid: 雅典打敗維奧蒂亞軍，掌握許多城鎮。部分城被要求拆牆或交出人質。
+    detail: 取比塔納格拉晚約兩個月的夏季。底比斯本城是否長期受占領不明，初稿保留城格自治。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.108.2–3
+    status: draft
+  - id: eu.bc455-naupactus-settlement
+    type: migration
+    title: 美塞尼亞人遷往瑙帕克圖斯
+    start: ~-454-07
+    place: eu.naupactus
+    importance: 2
+    kid: 伊索米守軍和家人離開伯羅奔尼撒。雅典讓他們住進科林斯灣邊的瑙帕克圖斯。
+    detail: 原文相對於伊索米之圍的終點。多種絕對紀年，取前 455 年約點。此處顯示移民受雅典保護而有社群自治。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.103.1–3
+    status: draft
+    routes:
+      - polity: eu.delian-league
+        kind: migration
+        path:
+          - eu.ithome
+          - - 21.66
+            - 37.37
+          - - 21.21
+            - 38.18
+          - eu.naupactus
+        label: 美塞尼亞移居
+  - id: eu.bc454-treasury-transfer
+    type: politics
+    title: 提洛同盟金庫移到雅典
+    start: ~-453-07
+    place: eu.athens
+    importance: 2
+    kid: 同盟把共同的錢移到雅典。雅典開始把各城繳款的一部分刻在石碑上，所以我們知道不少城也參加了同盟。
+    detail: 移庫取前 454／453 年起年。銘文是獻給雅典娜的六十分之一額，石片殘缺；有些名單只能依復原。
+    evidence:
+      - inscription
+    sources:
+      - 希臘銘文集（IG） I³ 259（前 454
+      - 453 年貢額表）
+    status: draft
+  - id: eu.bc451-citizenship-law
+    type: politics
+    title: 雅典收緊公民資格
+    start: ~-450-07
+    place: eu.athens
+    importance: 2
+    kid: 雅典通過伯里克利的提議，公民身分的父母條件變嚴。即使住在雅典，外邦居民仍沒有公民大會的投票權。
+    detail: 安提多托斯執政官年，採前 451／450 年。婦女身分影響子女資格，但婦女仍無公民大會表決權。
+    evidence:
+      - record
+    sources:
+      - 亞里斯多德學派《雅典政制》 26.4、42.1
+      - 普魯塔克《希臘羅馬名人傳》 〈伯里克利傳〉37
+    status: draft
+  - id: eu.bc447-coronea
+    type: battle
+    title: 雅典失去在維奧蒂亞的控制
+    start: ~-446-09
+    place: eu.coronea
+    importance: 2
+    sides:
+      - name: 維奧蒂亞流亡者
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 托爾米德斯
+        team: 2
+    winner: 維奧蒂亞流亡者
+    kid: 雅典追趕離開各城的反對者，卻在科羅涅亞附近戰敗。雅典同意撤出維奧蒂亞，換回被俘的士兵。
+    detail: 前 447／446 年，取戰季末約月。古城旁的確切交戰點未定。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.113
+    status: draft
+  - id: eu.bc446-euboea-revolt
+    type: politics
+    title: 雅典重掌尤比亞
+    start: ~-445-08
+    place: eu.euboea-histiaea
+    importance: 2
+    kid: 尤比亞諸城起事。雅典再度派兵控制島上，並把希斯提艾亞的居民遷走，安排雅典移民。
+    detail: 雅典在賽季中平定尤比亞。只有希斯提艾亞有明記趕走居民，不把其他盟城一律改成雅典本色。
+    evidence:
+      - record
+      - inscription
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.114
+      - 希臘銘文集（IG） I³ 40（卡爾基斯法令）
+    status: draft
+  - id: eu.bc444-thurii
+    type: founding
+    title: 圖里伊在敘巴里斯附近建立
+    start: ~-443-07
+    place: eu.thurii
+    importance: 2
+    kid: 許多城市的人到義大利南方建立圖里伊。昔日敘巴里斯的倖存者曾回來，後來和新移民起了爭執。
+    detail: 前 444／443 常用於重建圖里伊，狄奧多羅斯的各階段編年有偏移。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 12.9–11
+      - 斯特拉波《地理志》 6.1.13
+    status: draft
+  - id: eu.bc443-pericles
+    type: politics
+    title: 伯里克利領導雅典
+    start: ~-442-07
+    end: ~-428-09
+    place: eu.athens
+    importance: 1
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 伯里克利
+        team: 1
+    kid: 雅典人一再選伯里克利當將軍。他勸公民支持造船、建設和同盟政策，也經常在公民大會上說明他的主張。
+    detail: 約前 443 年陶片放逐政敵後的領導期，結束取前 429 年秋病逝；他以選任將軍身分施政。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.65.8–10
+      - 普魯塔克《希臘羅馬名人傳》 〈伯里克利傳〉14–16
+    status: draft
+  - id: eu.bc440-samos-revolt
+    type: siege
+    title: 雅典圍攻薩摩斯
+    start: ~-439-06
+    end: ~-438-05
+    place: eu.samos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 伯里克利
+        team: 1
+      - name: 薩摩斯反抗者
+        team: 2
+    winner: eu.athens
+    kid: 薩摩斯與米利都爭地，雅典介入。薩摩斯反抗，圍城數月後交還戰俘並拆去城牆。
+    detail: 戰爭跨前 440–439 年，取初夏起、翌春末降；波斯對薩摩斯的援助有限。薩摩斯戰後仍有本地政府。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.115–117
+    status: draft
+  - id: eu.bc437-amphipolis-foundation
+    type: founding
+    title: 雅典在河彎建安菲波利斯
+    start: ~-436-07
+    place: eu.amphipolis
+    importance: 2
+    kid: 雅典移民在斯特律蒙河彎建立安菲波利斯。這條河是通往木材和城外礦區的要道。
+    detail: 修昔底德用前 424 年失守往回推約十三年，近似前 437／436 年。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 4.102
+    status: draft
+  - id: eu.bc433-sybota
+    type: battle
+    title: 敘波塔海戰
+    start: ~-432-08
+    place: eu.sybota
+    importance: 2
+    sides:
+      - polity: eu.corinth
+        team: 1
+      - name: 科西拉
+        team: 2
+      - polity: eu.athens
+        team: 2
+    kid: 科林斯與科西拉為港口與盟友交戰。雅典出船協助科西拉，讓科林斯和雅典的關係更緊張。
+    detail: 約前 433 年晚夏；雙方均稱獲勝，無勝方欄。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.24–55
+    status: draft
+  - id: eu.bc432-potidaea-revolt
+    type: siege
+    title: 波提狄亞脫離雅典同盟
+    start: ~-431-09
+    end: ~-428-02
+    place: eu.potidaea
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 波提狄亞
+        team: 2
+      - polity: eu.corinth
+        team: 2
+    kid: 波提狄亞同時和雅典、科林斯有關係。雅典要求它拆去一段城牆，它選擇反抗，接著被雅典圍住。
+    detail: 圍城起於前 432 年戰季，投降跨前 430／429 冬季；分開記錄降城與移民。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 1.56–66、2.70
+    status: draft

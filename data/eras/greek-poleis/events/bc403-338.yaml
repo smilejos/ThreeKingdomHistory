@@ -1,0 +1,701 @@
+events:
+  - id: eu.bc403-democracy-restored
+    type: politics
+    title: 雅典恢復民主
+    start: ~-402-05
+    end: ~-402-09
+    place: eu.piraeus
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 色拉敘布洛斯
+        team: 1
+      - name: 雅典民主派
+        team: 1
+      - name: 雅典三十人政權
+        team: 2
+    kid: 流亡的雅典人從菲勒回到港區，推翻三十人對雅典的控制。雙方和解，公民重新推選官員。
+    detail: 前 404／403 年冬反攻，初夏結束主要軍事行動，和解及政制恢復延至前 403 年秋。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 2.4.1–43
+      - 亞里斯多德學派《雅典政制》 38–40
+    status: draft
+  - id: eu.bc401-cunaxa
+    type: battle
+    title: 庫納克薩戰役
+    start: ~-400-09
+    place: eu.cunaxa
+    importance: 2
+    sides:
+      - name: 小居魯士軍
+        team: 1
+      - name: 希臘傭兵
+        team: 1
+      - polity: eu.persia
+        leaders:
+          - 阿爾塔薛西斯二世
+        team: 2
+    winner: eu.persia
+    kid: 波斯王弟小居魯士帶著希臘傭兵與哥哥爭王位。小居魯士在戰役中死去，遠道而來的傭兵頓時失去雇主。
+    detail: 常換算成前 401 年九月，具體日和戰地地望都有歧說；地點在本期底圖之外。
+    sources:
+      - 色諾芬《遠征記》 1.7–10
+    status: draft
+  - id: eu.bc401-ten-thousand
+    type: politics
+    title: 色諾芬與萬人退卻
+    start: ~-400-10
+    end: ~-398-03
+    place: eu.trapezus
+    importance: 2
+    sides:
+      - name: 希臘傭兵
+        leaders:
+          - 色諾芬
+          - 凱里索福斯
+        team: 1
+    kid: 小居魯士死後，這些希臘士兵得自己找路返鄉。色諾芬等人帶隊翻過山地，到黑海的港口才終於見到海。
+    detail: 前 401 年秋離開巴比倫北方，前 400 年抵黑海，部分人翌年才抵小亞西北；途經古地名定位不一，路線只表方向。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《遠征記》 3.1–4.8、6.1–6、7.1–8
+    status: draft
+    routes:
+      - polity: eu.greek-cities
+        kind: retreat
+        path:
+          - eu.cunaxa
+          - - 43.32
+            - 36.35
+          - eu.carduchian-mountains
+          - - 41.23
+            - 38.35
+          - eu.gymnias
+          - eu.trapezus
+        start: ~-400-10
+        end: ~-399-03
+        label: 北上至黑海
+      - polity: eu.greek-cities
+        kind: naval
+        path:
+          - eu.trapezus
+          - - 37.27
+            - 41.22
+          - eu.sinope
+          - - 32.99
+            - 42.12
+          - - 29.36
+            - 41.29
+          - eu.byzantium
+        start: ~-399-05
+        end: ~-399-09
+        label: 沿黑海返航
+  - id: eu.bc398-motya-falls
+    type: siege
+    title: 敘拉古進攻莫提亞
+    start: ~-397-06
+    place: eu.motya
+    importance: 2
+    sides:
+      - polity: eu.syracuse
+        leaders:
+          - 狄奧尼修斯一世
+        team: 1
+      - polity: eu.carthage
+        team: 2
+    winner: eu.syracuse
+    kid: 敘拉古圍攻迦太基的島港莫提亞，攻下城後，迦太基軍又重返附近，在對岸建立新的據點。
+    detail: 狄奧多羅斯的執政官年跨前 398／397，現代常把攻城置於前 397 或 398；採前 398 夏開戰，前 397 夏後迦太基重返。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 14.47–55
+    status: draft
+  - id: eu.bc397-messana-ruin
+    type: battle
+    title: 迦太基攻毀墨西拿
+    start: ~-396-08
+    place: eu.messana
+    importance: 2
+    sides:
+      - polity: eu.carthage
+        leaders:
+          - 希米爾科
+        team: 1
+      - name: 墨西拿守軍
+        team: 2
+    winner: eu.carthage
+    kid: 迦太基軍為控制西西里海峽，攻入墨西拿。居民逃到附近，敘拉古日後又讓一批移民在這裡重建。
+    detail: 前 397 年戰季取約夏末，敘拉古的重建以另筆前 396 年約值表示。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 14.56–59、14.78
+    status: draft
+  - id: eu.bc392-corinth-argos-union
+    type: politics
+    title: 科林斯與阿爾戈斯一度聯合
+    start: ~-391-07
+    place: eu.corinth
+    importance: 2
+    kid: 戰爭讓科林斯發生內鬥。親阿爾戈斯的人更緊密地和阿爾戈斯合作，暫時撤去兩地的界標。
+    detail: 約前 392 年，月未詳。聯合的政治性質有歧說；依拆界、共同政制在科林斯格暫採阿爾戈斯色。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 4.4.1–8
+    status: draft
+  - id: eu.bc387-kings-peace
+    type: alliance
+    title: 波斯國王推動各城議和
+    start: ~-386-12
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.persia
+        team: 1
+      - polity: eu.sparta
+        team: 1
+      - polity: eu.athens
+        team: 2
+      - polity: eu.thebes
+        team: 2
+    kid: 波斯國王要求希臘各城停戰，也宣告小亞細亞的城歸他管。海上幾座島則依法留給雅典。
+    detail: 締約常跨前 387／386 年冬，十二月為播放約點。利姆諾斯、因布羅斯、斯基羅斯明列雅典保有；塞浦路斯諸王仍治理本地。
+    sources:
+      - 色諾芬《希臘史》 5.1.25–36
+    status: draft
+  - id: eu.bc382-cadmea-taken
+    type: politics
+    title: 斯巴達軍占領底比斯衛城
+    start: ~-381-08
+    place: eu.thebes
+    importance: 2
+    kid: 斯巴達將軍經過底比斯，趁城內政爭進入衛城。底比斯流亡者準備回來，挑戰新政府。
+    detail: 前 382 年戰季，古文提到祭典及正午，取約夏末；實際軍事控制延續三年至前 379／378 年。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 5.2.25–36
+    status: draft
+  - id: eu.bc379-thebes-liberated
+    type: politics
+    title: 底比斯人趕走駐軍
+    start: ~-378-12
+    place: eu.thebes
+    importance: 2
+    kid: 流亡者回到底比斯推翻親斯巴達的領導者。衛城的斯巴達駐軍撤走，底比斯重新自治。
+    detail: 前 379／378 冬夜，部分文獻採前 378 起年，此處用前 379 年冬末段。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 5.4.1–13
+      - 普魯塔克《希臘羅馬名人傳》 〈佩洛皮達斯傳〉7–13
+    status: draft
+  - id: eu.bc378-second-league
+    type: alliance
+    title: 第二次雅典海上同盟成立
+    start: ~-377-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - polity: eu.second-athenian-league
+        team: 1
+    kid: 雅典邀請各城再次結盟，承諾讓盟友自己治理。希俄斯等一些島城加入，但各城互相保有權利。
+    detail: 法令屬前 378／377 執政官年，近代也常以春季前 377 表示；此用執政官年開頭約七月。
+    evidence:
+      - inscription
+    sources:
+      - 第二次雅典海上同盟法令（RO 22）
+      - 狄奧多羅斯《歷史叢書》 15.28–30
+    status: draft
+  - id: eu.bc375-jason-tagus
+    type: politics
+    title: 費賴的伊阿宋領導色薩利
+    start: ~-374-07
+    place: eu.pherai
+    importance: 2
+    kid: 費賴的伊阿宋取得色薩利軍隊的指揮。他能召集不少騎兵，也和希臘南方的城邦談判。
+    detail: 約前 375／374，古文未定月份；地方城邦仍在，聯合統帥畫淡紅色。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 6.1.2–19
+    status: draft
+  - id: eu.bc371-leuctra
+    type: battle
+    title: 留克特拉戰役
+    start: ~-370-07
+    place: eu.leuctra
+    importance: 1
+    sides:
+      - polity: eu.thebes
+        leaders:
+          - 伊巴密濃達
+        team: 1
+      - name: 維奧蒂亞聯軍
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 克萊翁布羅托斯一世
+        team: 2
+    winner: eu.thebes
+    kid: 斯巴達軍進入維奧蒂亞，底比斯率聯軍迎戰。斯巴達軍敗退，底比斯開始能在希臘南方發揮更大影響。
+    detail: 普魯塔克記維奧蒂亞曆希卡托姆拜翁月第五日；取對應約七月，儒略日期換算有歧說。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 6.4.2–26
+      - 狄奧多羅斯《歷史叢書》 15.51–56
+      - 普魯塔克《希臘羅馬名人傳》 〈阿格西勞斯傳〉28
+    status: draft
+    routes:
+      - polity: eu.sparta
+        kind: march
+        path:
+          - eu.elatea
+          - - 22.93
+            - 38.35
+          - - 23.1
+            - 38.25
+          - eu.leuctra
+        label: 沿山麓前進
+  - id: eu.bc369-messene-founded
+    type: founding
+    title: 美塞尼亞人建立美塞涅
+    start: ~-368-04
+    place: eu.messene
+    importance: 2
+    kid: 底比斯軍南下後，美塞尼亞人脫離斯巴達。外地的美塞尼亞人回到伊索米山旁，和居民一起建起新城。
+    detail: 底比斯遠征在前 370／369 冬；建城習慣列前 369 年，取翌春約點。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 6.5.21–35
+      - 保薩尼亞斯《希臘志》 4.26–27
+      - 狄奧多羅斯《歷史叢書》 15.66
+    status: draft
+  - id: eu.bc369-arcadian-federation
+    type: founding
+    title: 阿卡迪亞人聚集到梅加洛波利斯
+    start: ~-368-05
+    place: eu.megalopolis
+    importance: 2
+    kid: 住在山地的人把幾處聚落合在一起，建立一座新城，讓阿卡迪亞人開會和守衛家園。
+    detail: 建城是分階段的，初期約前 370／369；狄奧多羅斯另列更晚的一年，不指定某日。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 7.1.22–26
+      - 保薩尼亞斯《希臘志》 8.27
+      - 狄奧多羅斯《歷史叢書》 15.72.4
+    status: draft
+  - id: eu.bc365-samos-cleruchy
+    type: politics
+    title: 雅典公民遷入薩摩斯
+    start: ~-364-08
+    place: eu.samos
+    importance: 2
+    kid: 雅典將領提摩太圍攻薩摩斯並接管島上土地。雅典安排公民在島上定居，許多原居民被逐出。
+    detail: 提摩太的戰事在前 366／365，十個月圍城後殖民開始，約用前 365 年夏末。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 18.18.9
+      - 伊索克拉底《交換財產辯》111
+      - 斯特拉波《地理志》14.1.18
+    status: draft
+  - id: eu.bc362-mantinea-second
+    type: battle
+    title: 底比斯與南方城邦再戰曼丁尼亞
+    start: ~-361-07
+    place: eu.mantinea
+    importance: 2
+    sides:
+      - polity: eu.thebes
+        leaders:
+          - 伊巴密濃達
+        team: 1
+      - name: 部分阿卡迪亞城邦
+        team: 1
+      - polity: eu.sparta
+        team: 2
+      - polity: eu.athens
+        team: 2
+      - name: 曼丁尼亞
+        team: 2
+    kid: 底比斯在曼丁尼亞附近和斯巴達、雅典等軍交戰。伊巴密濃達戰死後，兩方都沒能把勝負變成長久的掌控。
+    detail: 夏季出征，採約七月。戰局和政治結果不同，無勝方欄。
+    sources:
+      - 色諾芬《希臘史》 7.5.15–27
+      - 狄奧多羅斯《歷史叢書》 15.84–89
+    status: draft
+  - id: eu.bc360-crenides-founded
+    type: founding
+    title: 塔索斯人建立克雷尼德斯
+    start: ~-359-07
+    place: eu.crenides
+    importance: 3
+    kid: 一些塔索斯居民渡海移往北方的平原，在有泉水的地方建城。鄰近山地有可開採的金屬礦。
+    detail: 塔索斯人移殖採約前 360／359 年，古文只記年度順序。
+    evidence:
+      - record
+      - archaeology
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.3.7、16.8.6
+      - 希臘文化部腓立比遺址資料
+    status: draft
+  - id: eu.bc359-philip-accession
+    type: succession
+    title: 腓力二世成為馬其頓國王
+    start: ~-358-07
+    place: eu.pella
+    importance: 1
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+        team: 1
+    kid: 馬其頓在北邊的戰鬥失去國王。腓力接下王位，重新組織軍隊，也和附近的對手談和。
+    detail: 統治開始在前 359 年，軍事與即位先後存在攝政說。七月僅為年度落點；任務採即位年。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.1–4
+      - 查士丁《腓力史摘要》7.5
+    status: draft
+  - id: eu.bc358-philip-illyria
+    type: battle
+    title: 腓力擊退巴爾狄利斯
+    start: ~-357-06
+    place: eu.lyncestis-area
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+        team: 1
+      - name: 伊利里亞軍
+        leaders:
+          - 巴爾狄利斯
+        team: 2
+    winner: eu.macedon
+    kid: 馬其頓軍與伊利里亞軍交戰。腓力擊退巴爾狄利斯，讓馬其頓王的控制擴到西邊的高地。
+    detail: 在腓力即位後首幾次戰季，取前 358 年初夏。西部地方貴族仍可保有地位。
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.4.3–7、16.8.1
+    status: draft
+  - id: eu.bc357-amphipolis-philip
+    type: siege
+    title: 腓力攻下安菲波利斯
+    start: ~-356-08
+    place: eu.amphipolis
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+        team: 1
+      - name: 安菲波利斯
+        team: 2
+    winner: eu.macedon
+    kid: 腓力用攻城器械打下河邊的安菲波利斯。馬其頓因此更容易取得附近的木材和金屬。
+    detail: 按執政官年約前 357／356；取前 357 年晚夏。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.8.2–3
+    status: draft
+  - id: eu.bc357-social-war
+    type: battle
+    title: 雅典與部分海上盟友開戰
+    start: ~-356-08
+    end: ~-354-07
+    place: eu.chios
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 希俄斯
+        team: 2
+      - name: 羅德
+        team: 2
+      - name: 科斯
+        team: 2
+      - name: 拜占庭
+        team: 2
+    kid: 希俄斯、羅德等盟友不願受雅典指揮，彼此聯手抵抗。雅典試著阻止它們離去，最後同意停戰。
+    detail: 前 357 年戰季起、前 355 年約年結束；同盟部分安排之後仍存，圖上淡色聯盟只畫到主要反叛城獨立。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.7、16.21–22
+      - 伊索克拉底《論和平》
+    status: draft
+  - id: eu.bc356-sacred-war
+    type: politics
+    title: 福基斯占領德爾菲
+    start: ~-355-07
+    end: ~-345-08
+    place: eu.delphi
+    importance: 2
+    sides:
+      - polity: eu.phocis
+        team: 1
+      - polity: eu.thebes
+        team: 2
+      - name: 德爾菲近鄰同盟
+        team: 2
+    kid: 福基斯人遭神廟聯盟處以罰金，於是出兵占住德爾菲，並取用神廟財物養兵。其他城邦反對，戰事延續多年。
+    detail: 開戰常取前 356／355；此用前 356 年七月表示年度。福基斯與德爾菲長期實控有換色。
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.23–33、16.56–60
+    status: draft
+  - id: eu.bc356-philippoi-founded
+    type: founding
+    title: 克雷尼德斯改名腓立比
+    start: ~-355-07
+    place: eu.philippi
+    importance: 2
+    kid: 腓力接掌克雷尼德斯，把城擴大並改用自己的名字。附近的礦山為馬其頓帶來收入。
+    detail: 約前 356 年，史料未留下改名月份；原城地點在同一斷點換名。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.8.6–7
+      - 阿庇安《內戰史》4.105
+    status: draft
+  - id: eu.bc353-sestos-cleruchy
+    type: siege
+    title: 雅典再占塞斯托斯
+    start: ~-352-08
+    place: eu.chersonese-sestos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 卡瑞斯
+        team: 1
+      - name: 塞斯托斯
+        team: 2
+    kid: 雅典將領卡瑞斯攻下塞斯托斯。成年男子被殺，其他一些居民被賣作奴隸；之後雅典人來此定居。
+    detail: 以執政官年前 353／352 年夏末估月，持續控制海峽據點。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.34.3–4
+    status: draft
+  - id: eu.bc352-crocus-field
+    type: battle
+    title: 克羅庫斯平原戰役
+    start: ~-351-07
+    place: eu.pagasae
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+        team: 1
+      - polity: eu.thessalian-league
+        team: 1
+      - polity: eu.phocis
+        leaders:
+          - 奧諾馬爾科斯
+        team: 2
+    winner: eu.macedon
+    kid: 腓力幫色薩利盟友抵擋福基斯。他擊敗福基斯軍，接著取得色薩利軍隊的指揮權。
+    detail: 常見前 353 或前 352；取前 352 夏季。菲賴和海港受馬其頓軍控制，其餘色薩利城仍自治，由共同統帥統攝。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.35–36
+    status: draft
+  - id: eu.bc348-olynthus-falls
+    type: siege
+    title: 馬其頓攻下奧林索斯
+    start: ~-347-09
+    place: eu.olynthus
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+        team: 1
+      - polity: eu.chalcidian-league
+        team: 2
+    winner: eu.macedon
+    kid: 奧林索斯向雅典求援，馬其頓攻破城牆時援軍未能扭轉戰局。城市遭摧毀，許多居民被賣作奴隸。
+    detail: 前 349–348 年戰事，末次圍城取前 348 年夏末至初秋。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.52–55
+      - 狄摩西尼《奧林索斯辭》1–3
+    status: draft
+  - id: eu.bc346-sacred-war-ends
+    type: alliance
+    title: 和約與神聖戰爭結束
+    start: ~-345-08
+    place: eu.delphi
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        team: 1
+      - polity: eu.thebes
+        team: 1
+      - polity: eu.phocis
+        team: 2
+    kid: 雅典先與腓力談成和約。福基斯隨後交出德爾菲，腓力成為管理神廟事務的同盟成員。
+    detail: 前 346 春夏間數次立誓，結束神聖戰爭取夏末。德爾菲回復聖所自治，馬其頓取得關口駐地。
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.59–60
+      - 狄摩西尼《論使節》158–164
+    status: draft
+  - id: eu.bc344-timoleon-arrives
+    type: politics
+    title: 提摩萊翁到西西里
+    start: ~-343-07
+    place: eu.syracuse
+    importance: 2
+    kid: 敘拉古有人向科林斯求援。提摩萊翁到達後，先在島上取得落腳處，後來接收狄奧尼修斯二世的據點。
+    detail: 到達約前 344 年，另有前 345／344 年說，城內接管分階段進行。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.65–70
+      - 普魯塔克《希臘羅馬名人傳》 〈提摩萊翁傳〉7–13
+    status: draft
+  - id: eu.bc342-epirus-alexander
+    type: succession
+    title: 伊庇魯斯王位由亞歷山大一世接掌
+    start: ~-341-07
+    place: eu.dodona
+    importance: 2
+    sides:
+      - polity: eu.epirus
+        leaders:
+          - 亞歷山大一世
+        team: 1
+    kid: 腓力支持伊庇魯斯的一位王族接任國王。他也叫亞歷山大，是日後遠征波斯的亞歷山大的舅舅。
+    detail: 狄奧多羅斯記索西革涅斯執政官年，常換作前 342／341；取約前 342，摩洛西亞王室仍自己治理。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.72.1、16.91.4
+    status: draft
+  - id: eu.bc341-philip-thrace
+    type: politics
+    title: 腓力向色雷斯推進
+    start: ~-340-07
+    place: eu.odrysia-centre
+    importance: 2
+    kid: 腓力出兵色雷斯，使一些國王失去土地和獨立出兵的能力。沿岸仍有城邦自己管理港口。
+    detail: 擴張歷經前 342 至 340 年；取前 341 年，格色表示直接控制較明確的內陸核心。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.71、16.74–76
+      - 狄摩西尼《論刻索涅索斯局勢》6–8、37–39
+    status: draft
+  - id: eu.bc339-crimisus-battle
+    type: battle
+    title: 提摩萊翁打退迦太基軍
+    start: ~-338-06
+    place: eu.crimisus
+    importance: 2
+    sides:
+      - polity: eu.syracuse
+        leaders:
+          - 提摩萊翁
+        team: 1
+      - name: 西西里盟軍
+        team: 1
+      - polity: eu.carthage
+        team: 2
+    winner: eu.syracuse
+    kid: 提摩萊翁率西西里聯軍在河邊與迦太基軍交戰。迦太基敗退後，兩方談定各自活動的範圍。
+    detail: 狄奧多羅斯的編年常換算前 339 年，亦常見前 341 年；採前 339 年、播種後的春末夏初。河流辨識有歧見。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.77–82
+      - 普魯塔克《希臘羅馬名人傳》 〈提摩萊翁傳〉25–34
+    status: draft
+  - id: eu.bc339-late-elatea
+    type: politics
+    title: 腓力進入埃拉提亞
+    start: ~-338-11
+    place: eu.elatea
+    importance: 2
+    sides:
+      - polity: eu.macedon
+        team: 1
+      - polity: eu.athens
+        team: 2
+      - polity: eu.thebes
+        team: 2
+    kid: 馬其頓軍進入中希臘的埃拉提亞，消息傳到雅典後，雅典與一向有爭執的底比斯決定一起抵抗。
+    detail: 多放在前 339／338 年冬前，取晚秋。從這裡進入維奧蒂亞的道路示於下一筆。
+    evidence:
+      - record
+    sources:
+      - 狄摩西尼《論王冠》169–187
+      - 狄奧多羅斯《歷史叢書》 16.84–85
+    status: draft
+  - id: eu.bc338-latin-settlement
+    type: politics
+    title: 羅馬重整拉丁姆各城的關係
+    start: ~-337-07
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.rome
+        team: 1
+    kid: 羅馬打完拉丁戰爭，讓一些城的居民成為羅馬公民，也和另一些城各自訂約。各城保有的權利不同。
+    detail: 李維以羅馬執政官年份記事，沒有可確定的月份；七月是年度落點。卡普阿和庫米本地政制延續，拉丁姆格代表主要整合腹地。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》 8.13–14
+    status: draft
+  - id: eu.bc338-chaeronea-macedonian-victory
+    type: battle
+    title: 喀羅尼亞戰役
+    start: ~-337-08
+    place: eu.chaeronea
+    importance: 1
+    sides:
+      - polity: eu.macedon
+        leaders:
+          - 腓力二世
+          - 亞歷山大
+        team: 1
+      - polity: eu.athens
+        team: 2
+      - polity: eu.thebes
+        team: 2
+    winner: eu.macedon
+    kid: 腓力率馬其頓軍在喀羅尼亞打敗雅典和底比斯的聯軍。底比斯失去部分自主，雅典仍保有自己的公民大會。
+    detail: 傳統八月，常引用前 338 年八月二日的換算；史料紀日與現代曆轉換並無一致足夠把握，取約月。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.85–87
+      - 保薩尼亞斯《希臘志》 9.40.10
+      - 普魯塔克《希臘羅馬名人傳》 〈德摩斯梯尼傳〉19–20
+    status: draft
+    routes:
+      - polity: eu.macedon
+        kind: march
+        path:
+          - eu.elatea
+          - - 22.68
+            - 38.535
+          - eu.chaeronea
+        label: 馬其頓軍南下

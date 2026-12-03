@@ -1,0 +1,287 @@
+cultures:
+  - id: eu.poleis-ilir
+    name: 伊利里亞諸部
+    color: "#A9644D"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 20.1
+      - 41.7
+    rx: 1.28
+    ry: 0.91
+    angle: -12
+    kind: people
+    kid: 亞得里亞海東岸和內陸山谷住著多個社群。居民有自己的首領，也和港口商人往來。
+    sources:
+      - 希羅多德《歷史》 4.49
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.80、4.124–125
+    status: draft
+  - id: eu.poleis-epi
+    name: 伊庇魯斯諸部
+    color: "#549A76"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 20.52
+      - 39.95
+    rx: 0.97
+    ry: 0.6
+    angle: -16
+    kind: people
+    kid: 摩洛西亞人、卡奧尼亞人和其他社群住在山地與河谷。後來有些由國王或地方議事者治理。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.80.5–7
+      - 斯特拉波《地理志》 7.7.5–6
+    status: draft
+  - id: eu.poleis-pai
+    name: 培奧尼亞人
+    color: "#A08151"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 22.25
+      - 41.61
+    rx: 0.89
+    ry: 0.62
+    angle: -10
+    kind: people
+    kid: 培奧尼亞人住在河谷和高地。有些人被波斯遷走，也有首領後來與馬其頓交戰。
+    sources:
+      - 希羅多德《歷史》 5.12–17
+      - 狄奧多羅斯《歷史叢書》 16.4.2
+    status: draft
+  - id: eu.poleis-thr
+    name: 色雷斯諸部
+    color: "#BA6C4F"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 25.96
+      - 42.39
+    rx: 2
+    ry: 0.73
+    angle: 10
+    kind: people
+    kid: 色雷斯有許多大小社群。有些在奧德里西亞國王的勢力內，其餘仍由各地居民自行治理。
+    sources:
+      - 希羅多德《歷史》 5.3–10
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.96–98
+    status: draft
+  - id: eu.poleis-trib
+    name: 特里巴利人
+    color: "#7E7753"
+    from: ~-599-01
+    to: ~-337-12
+    at:
+      - 22.29
+      - 43.28
+    rx: 1.05
+    ry: 0.4
+    angle: -8
+    kind: people
+    kid: 特里巴利人生活在色雷斯西北方。他們與鄰近部族、奧德里西亞王國和馬其頓往來。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.96.4
+      - 查士丁《腓力史摘要》9.3
+    status: draft
+  - id: eu.poleis-bith
+    name: 比提尼亞諸部
+    color: "#557B92"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 30.1
+      - 40.68
+    rx: 1.25
+    ry: 0.42
+    angle: 2
+    kind: people
+    kid: 比提尼亞的村落分布在海峽以東的丘陵和河谷。有些村受波斯總督支配，有自己的頭人。
+    sources:
+      - 希羅多德《歷史》 7.75
+      - 色諾芬《希臘史》 3.2.2–5
+    status: draft
+  - id: eu.poleis-pis
+    name: 皮西迪亞諸部
+    color: "#655767"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 30.27
+      - 37.33
+    rx: 0.98
+    ry: 0.58
+    angle: 16
+    kind: people
+    kid: 皮西迪亞沿山地分成許多村和城市。波斯統治附近的平原時，山上的居民仍有許多自己的頭人。
+    sources:
+      - 色諾芬《遠征記》 1.1.11、1.2.1
+      - 斯特拉波《地理志》 12.7.1
+    status: draft
+  - id: eu.poleis-phe
+    name: 腓尼基移民港口
+    color: "#AD5863"
+    from: ~-749-01
+    to: ~-549-07
+    at:
+      - 12.9
+      - 38.02
+    rx: 0.89
+    ry: 0.26
+    angle: 8
+    kind: people
+    kid: 腓尼基商人在西西里西部港灣設立據點，與當地居民交換貨物，也和遠方城市往來。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2.6
+    status: draft
+  - id: eu.poleis-sikel-east
+    name: 西庫利人
+    color: "#8B8954"
+    from: ~-799-01
+    to: ~-449-07
+    at:
+      - 14.65
+      - 37.54
+    rx: 1.03
+    ry: 0.5
+    angle: 14
+    kind: people
+    kid: 西庫利人在西西里東部和內陸有村落。部分聚落和希臘城邦交易，有些居民因建城或戰爭離開家園。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2.4–5、6.3
+      - 狄奧多羅斯《歷史叢書》 11.76、11.88
+    status: draft
+  - id: eu.poleis-sikel-hills
+    name: 西庫利人
+    color: "#8B8954"
+    from: ~-449-07
+    to: ~-337-12
+    at:
+      - 14.26
+      - 37.62
+    rx: 0.71
+    ry: 0.46
+    angle: -5
+    kind: people
+    kid: 希臘沿岸城邦擴張時，西庫利人的聚落也在變動。內陸山地光暈表示仍能見到其社群的區域。
+    sources:
+      - 狄奧多羅斯《歷史叢書》 11.88、11.91–92、12.8
+    status: draft
+  - id: eu.poleis-ely
+    name: 愛利米人
+    color: "#96648B"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 12.86
+      - 37.98
+    rx: 0.65
+    ry: 0.32
+    angle: 5
+    kind: people
+    kid: 愛利米人在西西里西部有塞傑斯塔等據點，曾和希臘城邦締盟，也曾向迦太基求助。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2.3、6.6.2
+      - 狄奧多羅斯《歷史叢書》 13.43–44
+    status: draft
+  - id: eu.poleis-sikan
+    name: 西卡尼人
+    color: "#726845"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 13.5
+      - 37.63
+    rx: 0.68
+    ry: 0.34
+    angle: 0
+    kind: people
+    kid: 古代作者把西西里中西部的一些居民稱為西卡尼人。他們住在丘陵，和其他社群同島生活。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.2.2–5
+      - 狄奧多羅斯《歷史叢書》 5.6
+    status: draft
+  - id: eu.poleis-luc
+    name: 盧卡尼亞人
+    color: "#8C5C40"
+    from: ~-429-01
+    to: ~-337-12
+    at:
+      - 15.83
+      - 40.25
+    rx: 0.87
+    ry: 0.56
+    angle: 27
+    kind: people
+    kid: 義大利南部的盧卡尼亞社群向山地和海岸擴展，部分港城和他們交換貨物，也曾開戰。
+    sources:
+      - 斯特拉波《地理志》 6.1.2–3
+      - 狄奧多羅斯《歷史叢書》 16.15.1
+    status: draft
+  - id: eu.poleis-bru
+    name: 布魯提亞人
+    color: "#A95C45"
+    from: ~-355-07
+    to: ~-337-12
+    at:
+      - 16.05
+      - 39.24
+    rx: 0.61
+    ry: 0.55
+    angle: -15
+    kind: people
+    kid: 義大利南端有些山地居民聯手行動。古代作者稱他們為布魯提亞人，一些沿海城因而改變盟友。
+    sources:
+      - 狄奧多羅斯《歷史叢書》 16.15
+      - 斯特拉波《地理志》 6.1.4
+    status: draft
+  - id: eu.poleis-mes
+    name: 梅薩皮亞人
+    color: "#857D43"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 17.94
+      - 40.42
+    rx: 0.72
+    ry: 0.29
+    angle: -35
+    kind: people
+    kid: 梅薩皮亞人住在義大利東南端，和塔蘭托等希臘港城做鄰居，留下自己的語言銘文。
+    sources:
+      - 希羅多德《歷史》 7.170
+      - 梅薩皮亞語鏤刻銘文
+    status: draft
+  - id: eu.poleis-lib
+    name: 昔蘭尼周邊利比亞諸部
+    color: "#A36E48"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 22.08
+      - 31.87
+    rx: 1.54
+    ry: 0.47
+    angle: -6
+    kind: people
+    kid: 北非沿海與內陸有許多放牧、耕作的社群。希臘人來建城以後，有人與新居民交易，也有人為土地交戰。
+    sources:
+      - 希羅多德《歷史》 4.158–160、4.168–199
+    status: draft
+  - id: eu.poleis-umb
+    name: 翁布里亞人
+    color: "#758058"
+    from: ~-799-01
+    to: ~-337-12
+    at:
+      - 12.82
+      - 42.73
+    rx: 0.65
+    ry: 0.41
+    angle: 20
+    kind: people
+    kid: 亞平寧山附近的居民有自己的語言與祭祀。他們與伊特拉斯坎城邦、羅馬以及其他山地社群為鄰。
+    sources:
+      - 希羅多德《歷史》 1.94
+      - 伊古維烏姆青銅板（翁布里亞語，年代晚於本期）
+    status: draft

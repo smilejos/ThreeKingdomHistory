@@ -1,0 +1,518 @@
+polities:
+  - id: eu.athens
+    name: 雅典
+    flag: 雅
+    color: "#138C83"
+    kind: court
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.athens
+        from: ~-799-01
+    kid: 雅典人住在阿提卡。公民後來可以投票決定城邦大事。
+    sources:
+      - 亞里斯多德學派《雅典政制》21–22
+    status: draft
+    leaders:
+      - name: 庇西特拉圖
+        from: ~-545-07
+        to: ~-527-07
+        title: 僭主
+      - name: 希庇阿斯
+        from: ~-527-07
+        to: ~-509-07
+        title: 僭主
+      - name: 伯里克利
+        from: ~-442-07
+        to: ~-428-09
+        title: 將軍
+  - id: eu.sparta
+    name: 斯巴達
+    flag: 斯
+    color: "#0F3652"
+    kind: court
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.sparta
+        from: ~-799-01
+    kid: 斯巴達公民長年受軍事訓練，許多田地則由受支配的希洛人耕作。
+    sources:
+      - 色諾芬《斯巴達政制》5–7
+      - 修昔底德《伯羅奔尼撒戰爭史》4.80
+    status: draft
+    leaders:
+      - name: 列奧尼達
+        from: ~-489-07
+        to: ~-479-08
+        title: 國王之一
+  - id: eu.thebes
+    name: 底比斯
+    flag: 底
+    color: "#A33C76"
+    kind: court
+    active:
+      from: ~-799-01
+      to: ~-337-10
+    capitals:
+      - place: eu.thebes
+        from: ~-799-01
+    kid: 底比斯是維奧蒂亞的大城，曾領導一個由鄰近城邦組成的聯盟。
+    sources:
+      - 色諾芬《希臘史》5.1.32–33、6.3.18–20
+    status: draft
+    leaders:
+      - name: 伊巴密濃達
+        from: ~-370-07
+        to: ~-361-07
+        title: 維奧蒂亞軍指揮官之一
+  - id: eu.corinth
+    name: 科林斯
+    flag: 科
+    color: "#97402A"
+    kind: court
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.corinth
+        from: ~-799-01
+    kid: 科林斯位在接通兩片海的地峽，商船和陸路旅人往來頻繁。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》1.13
+    status: draft
+  - id: eu.argos
+    name: 阿爾戈斯
+    flag: 阿
+    color: "#E6992C"
+    kind: court
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.argos
+        from: ~-799-01
+    kid: 阿爾戈斯位在伯羅奔尼撒東北部，常與斯巴達爭奪邊地。
+    sources:
+      - 希羅多德《歷史》1.82、7.148–152
+    status: draft
+  - id: eu.miletus
+    name: 米利都
+    flag: 米
+    color: "#E64C78"
+    kind: court
+    active:
+      from: ~-799-01
+      to: ~-493-10
+    capitals:
+      - place: eu.miletus
+        from: ~-799-01
+    kid: 米利都是小亞細亞的港口。它和鄰近城邦一起反抗波斯。
+    sources:
+      - 希羅多德《歷史》1.17–22、5.28–38、6.18–22
+    status: draft
+  - id: eu.samos
+    name: 薩摩斯
+    flag: 薩
+    color: "#705295"
+    kind: court
+    active:
+      from: ~-799-01
+      to: ~-477-08
+    capitals:
+      - place: eu.samos
+        from: ~-799-01
+    kid: 薩摩斯島面向小亞細亞，船隊曾在愛琴海十分活躍。
+    sources:
+      - 希羅多德《歷史》3.39–60
+      - 修昔底德《伯羅奔尼撒戰爭史》1.115–117
+    status: draft
+    leaders:
+      - name: 波利克拉特斯
+        from: ~-537-07
+        to: ~-521-07
+        title: 僭主
+  - id: eu.delian-league
+    name: 提洛同盟
+    flag: 提
+    color: "#62D1CB"
+    kind: local
+    active:
+      from: ~-477-08
+      to: ~-403-05
+    kid: 雅典和許多海邊城邦結盟。有的出船，有的繳錢，最初一起對抗波斯。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》1.96–99
+    status: draft
+  - id: eu.peloponnesian-league
+    name: 伯羅奔尼撒同盟
+    flag: 伯
+    color: "#7197CF"
+    kind: local
+    active:
+      from: ~-549-07
+      to: ~-364-07
+    kid: 斯巴達和許多城邦有軍事盟約。盟友平時各自治理，需要時才一起出兵。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》1.67–88、2.9
+    status: draft
+  - id: eu.second-athenian-league
+    name: 第二次雅典海上同盟
+    flag: 海
+    color: "#83BCE4"
+    kind: local
+    active:
+      from: ~-377-07
+      to: ~-354-07
+    kid: 一些海邊城邦再次和雅典結盟，立約保障盟友的自治。
+    sources:
+      - 第二次雅典海上同盟法令（RO 22）
+    status: draft
+  - id: eu.thessalian-league
+    name: 色薩利同盟
+    flag: 色
+    color: "#DD5056"
+    kind: local
+    active:
+      from: ~-374-07
+      to: ~-351-07
+    capitals:
+      - place: eu.pherai
+        from: ~-374-07
+    kid: 費賴的伊阿宋一度號召色薩利各城，組成有騎兵的共同軍隊。
+    sources:
+      - 色諾芬《希臘史》6.1.2–19
+      - 狄奧多羅斯《歷史叢書》16.35
+    status: draft
+    leaders:
+      - name: 伊阿宋
+        from: ~-374-07
+        to: ~-369-07
+        title: 色薩利共同統帥
+  - id: eu.chalcidian-league
+    name: 卡爾基狄基同盟
+    flag: 狄
+    color: "#C78F2A"
+    kind: local
+    active:
+      from: ~-431-09
+      to: ~-347-09
+    capitals:
+      - place: eu.olynthus
+        from: ~-431-09
+    kid: 一些城邦以奧林索斯為中心，聯合管理市場和防務。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》1.58
+      - 色諾芬《希臘史》5.2.11–19
+    status: draft
+  - id: eu.messenia
+    name: 美塞尼亞
+    flag: 美
+    color: "#BE5725"
+    kind: court
+    active:
+      from: ~-368-04
+    capitals:
+      - place: eu.messene
+        from: ~-368-04
+    kid: 脫離斯巴達後，美塞尼亞人興建美塞涅城，重新建立自己的家園。
+    sources:
+      - 保薩尼亞斯《希臘志》4.26–27
+    status: draft
+  - id: eu.phocis
+    name: 福基斯
+    flag: 福
+    color: "#6A485C"
+    kind: local
+    active:
+      from: ~-355-07
+      to: ~-345-08
+    capitals:
+      - place: eu.elatea
+        from: ~-355-07
+    kid: 福基斯的軍隊曾控制德爾菲，因而和捍衛神廟的城邦打了多年。
+    sources:
+      - 狄奧多羅斯《歷史叢書》16.23–25、16.59–60
+    status: draft
+  - id: eu.lydia
+    name: 呂底亞
+    flag: 呂
+    color: "#CB762C"
+    kind: court
+    active:
+      from: ~-799-01
+      to: ~-545-12
+    capitals:
+      - place: eu.sardis
+        from: ~-799-01
+    kid: 呂底亞的王住在薩第斯。他們曾向小亞細亞西岸的希臘城邦收取貢金。
+    sources:
+      - 希羅多德《歷史》1.6、1.26–28、1.84
+    status: draft
+    leaders:
+      - name: 克羅伊斯
+        from: ~-559-07
+        to: ~-545-12
+        title: 國王
+  - id: eu.phrygia
+    name: 弗里吉亞
+    flag: 弗
+    color: "#456A4F"
+    kind: court
+    active:
+      from: ~-799-01
+      to: ~-589-07
+    capitals:
+      - place: eu.gordion
+        from: ~-799-01
+    kid: 弗里吉亞的王居住在戈爾迪翁，附近的工匠留下木器、金屬器和墓塚。
+    sources:
+      - 賓州大學博物館戈爾迪翁考古計畫
+      - 希羅多德《歷史》1.14、1.28
+    status: draft
+  - id: eu.cypriot-kingdoms
+    name: 塞浦路斯諸王國
+    flag: 塞
+    color: "#E05C3E"
+    kind: local
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.salamis-cyprus
+        from: ~-799-01
+    kid: 塞浦路斯有好幾個城邦王國。它們常需向更強的國王納貢，本地仍有自己的國王。
+    sources:
+      - 基提翁薩爾貢石碑（柏林 VA 968）
+      - 希羅多德《歷史》5.104–115
+    status: draft
+  - id: eu.akragas
+    name: 阿克拉加斯
+    flag: 克
+    color: "#315F45"
+    kind: court
+    active:
+      from: ~-579-07
+      to: ~-405-12
+    capitals:
+      - place: eu.agrigentum
+        from: ~-579-07
+    kid: 傑拉人移居西西里南岸，建立阿克拉加斯。城裡後來蓋了許多大石神廟。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》6.4.4
+      - 狄奧多羅斯《歷史叢書》13.80–91
+    status: draft
+  - id: eu.rome
+    name: 羅馬
+    flag: 羅
+    color: "#B5483A"
+    kind: court
+    active:
+      from: ~-752-07
+    capitals:
+      - place: eu.rome
+        from: ~-752-07
+    kid: 羅馬在臺伯河畔逐步興起。早期有國王，後來由執政官和元老院治理。
+    sources:
+      - 李維《羅馬史》1.6–7、1.59–60
+    status: draft
+  - id: eu.etruria
+    name: 伊特拉斯坎城邦
+    flag: 伊
+    color: "#99499A"
+    kind: local
+    active:
+      from: ~-799-01
+    capitals:
+      - place: eu.tarchna
+        from: ~-799-01
+    kid: 伊特拉斯坎城市分布在羅馬北方。它們各自治理，也有共同祭祀。
+    sources:
+      - 李維《羅馬史》5.1–2
+      - 塔爾奎尼亞墓葬壁畫
+    status: draft
+  - id: eu.greek-cities
+    name: 其他希臘城邦
+    flag: 希
+    color: "#93A34C"
+    kind: local
+    active:
+      from: ~-799-01
+    kid: 同色的城邦各有自己的政府，例如克里特島上的克諾索斯與戈爾廷。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》6.1–5
+      - 戈爾廷法典（IC IV 72）
+    status: draft
+  - id: eu.syracuse
+    name: 敘拉古
+    flag: 敘
+    color: "#D57E92"
+    kind: court
+    active:
+      from: ~-733-07
+    capitals:
+      - place: eu.syracuse
+        from: ~-733-07
+    kid: 敘拉古建在西西里的海灣。它先後抵擋迦太基與雅典，成為島上強大的城邦。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》6.3、7.85–87
+      - 狄奧多羅斯《歷史叢書》11.20–26
+    status: draft
+    leaders:
+      - name: 蓋隆
+        from: ~-484-07
+        to: ~-477-07
+        title: 僭主
+      - name: 希耶隆一世
+        from: ~-477-07
+        to: ~-466-07
+        title: 僭主
+      - name: 狄奧尼修斯一世
+        from: ~-404-05
+        to: ~-366-07
+        title: 僭主
+      - name: 狄奧尼修斯二世
+        from: ~-366-07
+        to: ~-356-08
+        title: 僭主
+      - name: 提摩萊翁
+        from: ~-343-07
+        to: ~-336-01
+        title: 將領
+  - id: eu.carthage
+    name: 迦太基
+    flag: 迦
+    color: "#7A4FB0"
+    kind: court
+    active:
+      from: ~-549-07
+    capitals:
+      - place: eu.carthage
+        from: ~-549-07
+    kid: 迦太基的船往來北非和西西里。它在西西里西部有港口，也與敘拉古競爭。
+    sources:
+      - 狄奧多羅斯《歷史叢書》11.20–26、14.47–55
+    status: draft
+  - id: eu.persia
+    name: 阿契美尼德波斯
+    flag: 波
+    color: "#79552B"
+    kind: court
+    active:
+      from: ~-545-12
+    capitals:
+      - place: eu.sardis
+        from: ~-545-12
+    kid: 波斯國王讓總督治理小亞細亞，也向一些保有國王的地方收貢。
+    sources:
+      - 希羅多德《歷史》1.84–94、3.89–97
+    status: draft
+    leaders:
+      - name: 居魯士二世
+        from: ~-545-12
+        to: ~-529-07
+        title: 國王
+      - name: 岡比西斯二世
+        from: ~-529-07
+        to: ~-521-09
+        title: 國王
+      - name: 大流士一世
+        from: ~-521-09
+        to: ~-485-11
+        title: 國王
+      - name: 薛西斯一世
+        from: ~-485-11
+        to: ~-464-08
+        title: 國王
+      - name: 阿爾塔薛西斯一世
+        from: ~-464-08
+        to: ~-423-07
+        title: 國王
+      - name: 大流士二世
+        from: ~-422-07
+        to: ~-403-03
+        title: 國王
+      - name: 阿爾塔薛西斯二世
+        from: ~-403-03
+        to: ~-358-07
+        title: 國王
+      - name: 阿爾塔薛西斯三世
+        from: ~-358-07
+        to: ~-337-09
+        title: 國王
+      - name: 阿爾塞斯
+        from: ~-337-09
+        title: 國王
+  - id: eu.macedon
+    name: 馬其頓
+    flag: 馬
+    color: "#3F7CC4"
+    kind: court
+    active:
+      from: ~-649-07
+    capitals:
+      - place: eu.aigai
+        from: ~-649-07
+        to: ~-398-06
+      - place: eu.pella
+        from: ~-398-06
+    kid: 馬其頓由國王統治。腓力二世把北方各地連在一起，並介入南方城邦的戰爭。
+    sources:
+      - 希羅多德《歷史》8.137–139
+      - 狄奧多羅斯《歷史叢書》16.1–4
+    status: draft
+    leaders:
+      - name: 亞歷山大一世
+        from: ~-497-07
+        to: ~-453-07
+        title: 國王
+      - name: 阿基勞斯一世
+        from: ~-412-07
+        to: ~-398-06
+        title: 國王
+      - name: 阿明塔斯三世
+        from: ~-392-07
+        to: ~-369-07
+        title: 國王
+      - name: 佩爾狄卡斯三世
+        from: ~-364-07
+        to: ~-358-07
+        title: 國王
+      - name: 腓力二世
+        from: ~-358-07
+        title: 國王
+  - id: eu.odrysian
+    name: 奧德里西亞王國
+    flag: 奧
+    color: "#B55E74"
+    kind: court
+    active:
+      from: ~-474-07
+      to: ~-340-07
+    kid: 色雷斯的奧德里西亞國王向一部分部族和海邊城市收貢，疆域隨王室分合改變。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》2.29、2.96–98
+      - 狄奧多羅斯《歷史叢書》16.71
+    status: draft
+    leaders:
+      - name: 西塔爾克斯
+        from: ~-430-07
+        to: ~-423-07
+        title: 國王
+      - name: 科提斯一世
+        from: ~-382-07
+        to: ~-358-07
+        title: 國王
+  - id: eu.epirus
+    name: 伊庇魯斯
+    flag: 庇
+    color: "#44B286"
+    kind: court
+    active:
+      from: ~-429-07
+    kid: 伊庇魯斯西北有多支社群。摩洛西亞的王把一部分山地與聖所連在一起，也與馬其頓王室結親。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》2.80.5–7
+      - 狄奧多羅斯《歷史叢書》16.72
+    status: draft
+    leaders:
+      - name: 亞歷山大一世（伊庇魯斯）
+        from: ~-341-07
+        title: 國王

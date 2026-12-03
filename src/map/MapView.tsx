@@ -447,7 +447,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
         <g className="flags">
           {flagPos.map(({ p, sx, sy, guest }) => (
-            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} small={culture} />
+            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? identityAt(p, t).name} dim={!!highlight && highlight !== p.id} small={culture} />
           ))}
         </g>
 

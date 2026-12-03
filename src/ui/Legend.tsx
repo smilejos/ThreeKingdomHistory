@@ -58,7 +58,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
           {fuzzy && <li className="lg-note">邊界是推估的，只表示大概範圍</li>}
           {showUnits && rows.map(({ p, n }) => {
             const identity = identityAt(p, t);
-            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
+            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? identity.name;
             return (
               <li key={p.id} className={highlight === p.id ? 'on' : ''}
                 onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)}
