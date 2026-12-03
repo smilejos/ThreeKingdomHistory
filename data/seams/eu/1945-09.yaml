@@ -1,0 +1,320 @@
+# 每格一個歸屬。null 為缺少有效政權覆蓋或史料不足。格線與國界的差異請見 REPORT.md。
+seam: "1945-09"
+names:
+  eu.britain: 大不列顛與北愛爾蘭聯合王國
+  eu.spain: 西班牙（佛朗哥政府）
+  eu.portugal: 葡萄牙共和國
+  eu.france: 法蘭西共和國臨時政府
+  eu.netherlands: 荷蘭王國
+  eu.swiss: 瑞士聯邦
+  eu.italy: 義大利王國
+  eu.iceland: 冰島共和國
+  eu.denmark: 丹麥王國
+  eu.norway: 挪威王國
+  eu.sweden: 瑞典王國
+  eu.hungary-modern: 匈牙利王國臨時政府
+  eu.romania: 羅馬尼亞王國
+  eu.yugoslavia: 民主聯邦南斯拉夫
+  eu.albania-modern: 阿爾巴尼亞臨時民主政府
+  eu.bulgaria: 保加利亞王國
+  eu.turkey: 土耳其共和國
+  eu.greece: 希臘王國
+  eu.jordan: 外約旦埃米爾國
+  eu.egypt: 埃及王國
+owners:
+  eu.britain: [europe.london, europe.dover, europe.brighton, europe.southend-on-sea, europe.winchester,
+    europe.plymouth, europe.penzance, europe.bath, europe.oxford, europe.birmingham, europe.chester,
+    europe.manchester, europe.leicester, europe.nottingham, europe.cambridge, europe.norwich,
+    europe.ipswich, europe.york, europe.carlisle, europe.newcastle, europe.cardiff, europe.swansea,
+    europe.aberystwyth, europe.caernarfon, europe.edinburgh, europe.dumfries, europe.glasgow,
+    europe.aberdeen, europe.inverness, europe.stornoway, europe.kirkwall, europe.lerwick,
+    europe.douglas, europe.isle-of-wight, europe.derry, europe.belfast, europe.gibraltar,
+    europe.valletta, europe.nicosia, europe.famagusta, europe.kyrenia, europe.haifa, europe.jerusalem,
+    europe.gaza-city]
+  eu.ireland: [europe.dublin, europe.kilkenny, europe.cork, europe.limerick, europe.galway, europe.donegal,
+    europe.muineachan]
+  eu.spain: [europe.santiago-de-compostela, europe.oviedo, europe.santander, europe.bilbao, europe.pamplona,
+    europe.jaca, europe.zaragoza, europe.lleida, europe.barcelona, europe.girona, europe.valencia,
+    europe.alicante, europe.murcia, europe.palma, europe.leon, europe.salamanca, europe.burgos,
+    europe.segovia, europe.madrid, europe.toledo, europe.albacete, europe.merida, europe.badajoz,
+    europe.linares, europe.cordoba, europe.seville, europe.huelva, europe.algeciras, europe.malaga,
+    europe.granada, europe.almeria, europe.tangier]
+  eu.portugal: [europe.braga, europe.porto, europe.guarda, europe.coimbra, europe.lisbon, europe.evora, europe.faro]
+  eu.france: [europe.paris, europe.orleans, europe.tours, europe.blois, europe.bourges, europe.troyes,
+    europe.reims, europe.amiens, europe.arras, europe.calais, europe.lille, europe.rouen, europe.caen,
+    europe.cherbourg, europe.le-mans, europe.angers, europe.nantes, europe.rennes, europe.brest,
+    europe.poitier, europe.la-rochelle, europe.limoges, europe.bordeaux, europe.biarritz, europe.auch,
+    europe.toulouse, europe.perpignan, europe.beziers, europe.clermont-ferrand, europe.lyon,
+    europe.dijon, europe.besancon, europe.grenoble, europe.annecy, europe.avignon, europe.marseille,
+    europe.nice, europe.bastia, europe.nancy, europe.metz, europe.strasbourg, europe.mulhouse,
+    europe.carpentras, europe.fez, europe.rabat, europe.marrakesh, europe.agadir, europe.tlemcen,
+    europe.oran, europe.algiers, europe.constantine, europe.tunis, europe.qairouan, europe.gabes]
+  eu.netherlands: [europe.amsterdam, europe.the-hague, europe.middelburg, europe.utrecht, europe.arnhem,
+    europe.groningen, europe.leeuwarden, europe.s-hertogenbosch, europe.maastricht]
+  eu.belgium: [europe.antwerpen, europe.brugge, europe.brussels, europe.mons, europe.namur, europe.liege]
+  eu.luxembourg: [europe.luxembourg]
+  eu.occ-uk: [europe.flensburg, europe.kiel, europe.lubeck, europe.hamburg, europe.emden, europe.oldenburg,
+    europe.osnabruck, europe.hanover, europe.braunschweig, europe.luneburg, europe.munster,
+    europe.essen, europe.cologne, europe.aachen, europe.klagenfurt, europe.graz]
+  eu.occ-us: [europe.bremen, europe.mannheim, europe.frankfurt, europe.giessen, europe.kassel, europe.fulda,
+    europe.wurzburg, europe.nurnberg, europe.hof, europe.regensburg, europe.passau, europe.munich,
+    europe.augsburg, europe.stuttgart, europe.karlsruhe, europe.salzburg, europe.linz]
+  eu.occ-fr: [europe.koblenz, europe.trier, europe.saarbrucken, europe.mainz, europe.freiburg, europe.innsbruck]
+  eu.occ-ussr: [europe.schwerin, europe.stralsund, europe.magdeburg, europe.salzwedel, europe.erfurt,
+    europe.eisenach, europe.leipzig, europe.wittenberg, europe.dresden, europe.chemnitz, europe.gorlitz,
+    europe.cottbus, europe.potsdam, europe.neuruppin, europe.prenzlau, europe.berlin,
+    europe.frankfurt-an-der-oder, europe.eisenstadt]
+  eu.berlin-west-sectors: [europe.west-berlin]
+  eu.swiss: [europe.geneva, europe.lausanne, europe.sion, europe.bern, europe.basel, europe.luzern,
+    europe.zurich, europe.chur, europe.bellinzona]
+  eu.vienna-allied: [europe.vienna]
+  eu.italy: [europe.aosta, europe.turin, europe.novara, europe.como, europe.milan, europe.bergamo,
+    europe.cremona, europe.verona, europe.mantua, europe.trento, europe.bolzano, europe.venice,
+    europe.udine, europe.genoa, europe.parma, europe.modena, europe.ferrara, europe.bologna,
+    europe.ravenna, europe.lucca, europe.pisa, europe.florence, europe.siena, europe.grosseto,
+    europe.ancona, europe.urbino, europe.perugia, europe.spoleto, europe.rome, europe.frosinone,
+    europe.l-aquila, europe.campobasso, europe.naples, europe.benevento, europe.foggia, europe.bari,
+    europe.lecce, europe.catanzaro, europe.messina, europe.catania, europe.palermo, europe.sassari,
+    europe.cagliari]
+  eu.venezia-giulia-amg: [europe.trieste, europe.pula]
+  eu.iceland: [europe.reykjavik, europe.isafjor-ur, europe.akureyri, europe.egilssta-ir]
+  eu.denmark: [europe.torshavn, europe.arhus, europe.aalborg, europe.odense, europe.copenhagen]
+  eu.norway: [europe.bergen, europe.stavanger, europe.oslo, europe.trondheim, europe.bodo, europe.svolv-r,
+    europe.tromso, europe.hammerfest, europe.kirkenes]
+  eu.sweden: [europe.malmo, europe.goteborg, europe.karlstad, europe.linkoping, europe.visby, europe.stockholm,
+    europe.uppsala, europe.ostersund, europe.umea, europe.lulea, europe.kiruna]
+  eu.finland: [europe.turku, europe.mariehamn, europe.helsinki, europe.tampere, europe.vaasa, europe.joensuu,
+    europe.lappeenranta, europe.oulu, europe.sodankyla]
+  eu.ussr: [europe.vyborg, europe.svetogorsk, europe.murmansk, europe.nikel, europe.sortavala, europe.tallinn,
+    europe.tartu, europe.narva, europe.kuressaare, europe.riga, europe.jelgava, europe.ventspils,
+    europe.daugavpils, europe.valmiera, europe.klaipeda, europe.siauliai, europe.kaunas, europe.vilnius,
+    europe.kaliningrad, europe.chernyakhovsk, europe.lviv, europe.uzhgorod, europe.chernivtsi,
+    europe.ternopil, europe.lutsk, europe.zhytomyr, europe.kyiv, europe.chernihiv, europe.sumy,
+    europe.kharkiv, europe.poltava, europe.uman, europe.vinnytsya, europe.kamyanets-podilskyy,
+    europe.dnipro, europe.zaporizhzhya, europe.donetsk, europe.mariupol, europe.kherson, europe.odessa,
+    europe.izmayil, europe.chisinau, europe.balti, europe.tiraspol, europe.simferopol,
+    europe.sevastopol, europe.kerch, europe.brest-belarus, europe.pinsk, europe.hrodna, europe.minsk,
+    europe.polatsk, europe.mahilyow, europe.pskov, europe.velikiy-novgorod, europe.saint-petersburg,
+    europe.petrozavodsk, europe.kem, europe.smolensk, europe.bryansk, europe.kursk, europe.tver,
+    europe.vologda, europe.moscow, europe.tula, europe.ryazan, europe.yaroslavl, europe.vladimir,
+    europe.kostroma, europe.nizhny-novgorod, europe.voronezh, europe.rostov, europe.krasnodar,
+    europe.stavropol, europe.sochi, europe.sukhumi, europe.kutaisi, europe.batumi, europe.tbilisi,
+    europe.derbent, europe.yerevan, europe.baku, europe.archangel, europe.krasino, europe.naryan-mar,
+    europe.syktyvkar, europe.pechora, europe.inta, europe.kirov, europe.kazan, europe.ulyanovsk,
+    europe.samara, europe.saratov, europe.volgograd, europe.astrakhan, europe.elista, europe.perm,
+    europe.solikamsk, europe.ufa, europe.orenburg, europe.magnitogorsk]
+  eu.bornholm-ussr: [europe.r-nne]
+  eu.poland-modern: [europe.szczecin, europe.koszalin, europe.gdansk, europe.elblag, europe.olsztyn, europe.torun,
+    europe.bydgoszcz, europe.poznan, europe.krosno-odrzanskie, europe.gorzow-wielkopolski, europe.zary,
+    europe.wroclaw, europe.opole, europe.kalisz, europe.lodz, europe.warsaw, europe.bialystok,
+    europe.suwalki, europe.lublin, europe.krakow, europe.rzeszow]
+  eu.czechoslovakia: [europe.prague, europe.plzen, europe.ceske-budejovice, europe.cheb, europe.usti-nad-labem,
+    europe.liberec, europe.brno, europe.ostrava, europe.znojmo, europe.bratislava, europe.zilina,
+    europe.banska-bystrica, europe.kosice, europe.komarno]
+  eu.hungary-modern: [europe.budapest, europe.gyor, europe.veszprem, europe.pecs, europe.eger, europe.miskolc,
+    europe.szeged, europe.debrecen, europe.kecskemet]
+  eu.romania: [europe.satu-mare, europe.oradea, europe.timisoara, europe.cluj-napoca, europe.sibiu, europe.brasov,
+    europe.miercurea-ciuc, europe.craiova, europe.bucharest, europe.braila, europe.constanta,
+    europe.suceava, europe.iasi]
+  eu.yugoslavia: [europe.ljubljana, europe.zagreb, europe.osijek, europe.rijeka, europe.split, europe.dubrovnik,
+    europe.banja-luka, europe.sarajevo, europe.mostar, europe.novi-sad, europe.belgrade,
+    europe.kragujevac, europe.nis, europe.pec, europe.pristina, europe.prizren, europe.podgorica,
+    europe.skopje, europe.bitola, europe.knin]
+  eu.albania-modern: [europe.shkoder, europe.durres, europe.vlore]
+  eu.bulgaria: [europe.sofia, europe.turnovo, europe.ruse, europe.dobrich, europe.burgas, europe.plovdiv]
+  eu.turkey: [europe.edirne, europe.istanbul, europe.canakkale, europe.izmit, europe.bursa, europe.izmir,
+    europe.eskisehir, europe.ankara, europe.kastamonu, europe.trabzon, europe.antalya, europe.konya,
+    europe.kayseri, europe.adana, europe.sivas, europe.erzurum, europe.diyarbakir, europe.van,
+    europe.kars, europe.antakya, europe.sanliurfa]
+  eu.greece: [europe.thessaloniki, europe.komotini, europe.ioanina, europe.larissa, europe.kerkira,
+    europe.chalkida, europe.athens, europe.patra, europe.arcadia, europe.sparti, europe.ermoupoli,
+    europe.mitilini, europe.hios, europe.hania, europe.iraklio]
+  eu.dodecanese-bma: [europe.rodos]
+  eu.syria: [europe.aleppo, europe.damascus, europe.dayr-az-zawr]
+  eu.lebanon: [europe.tarabulus]
+  eu.jordan: [europe.amman, europe.al-aqabah]
+  eu.iraq: [europe.mosul, europe.baghdad, europe.basra, europe.al-qaim]
+  eu.libya-bma: [europe.tripoli, europe.surt, europe.banghazi, europe.tubruq]
+  eu.egypt: [europe.matruh, europe.el-alamein, europe.alexandria, europe.cairo, europe.suez, europe.el-arish,
+    europe.asyut, europe.luxor, europe.aswan]
+notes:
+  europe.reykjavik: 冰島於 1944 年成立共和國，美軍繼續依協議駐防，主權行政由冰島政府掌握。
+  europe.isafjor-ur: 冰島於 1944 年成立共和國，美軍繼續依協議駐防，主權行政由冰島政府掌握。
+  europe.akureyri: 冰島於 1944 年成立共和國，美軍繼續依協議駐防，主權行政由冰島政府掌握。
+  europe.egilssta-ir: 冰島於 1944 年成立共和國，美軍繼續依協議駐防，主權行政由冰島政府掌握。
+  europe.gibraltar: 英治直布羅陀、馬爾他及賽普勒斯各格以同屬政權著色。
+  europe.valletta: 英治直布羅陀、馬爾他及賽普勒斯各格以同屬政權著色。
+  europe.kyrenia: 英治直布羅陀、馬爾他及賽普勒斯各格以同屬政權著色。
+  europe.maastricht: 馬斯垂克與北布拉班特由恢復的荷蘭政府管轄。
+  europe.s-hertogenbosch: 馬斯垂克與北布拉班特由恢復的荷蘭政府管轄。
+  europe.mons: 蒙斯屬比利時，解除德國占領後恢復政務。
+  europe.geneva: 日內瓦屬瑞士。
+  europe.koblenz: 德國萊茵普法爾茨西部、薩爾和南巴登，以及奧地利北提洛依占區圖。薩爾保護地 1947 年才另設，1945 年先用法占色。
+  europe.trier: 德國萊茵普法爾茨西部、薩爾和南巴登，以及奧地利北提洛依占區圖。薩爾保護地 1947 年才另設，1945 年先用法占色。
+  europe.saarbrucken: 德國萊茵普法爾茨西部、薩爾和南巴登，以及奧地利北提洛依占區圖。薩爾保護地 1947 年才另設，1945 年先用法占色。
+  europe.freiburg: 德國萊茵普法爾茨西部、薩爾和南巴登，以及奧地利北提洛依占區圖。薩爾保護地 1947 年才另設，1945 年先用法占色。
+  europe.innsbruck: 德國萊茵普法爾茨西部、薩爾和南巴登，以及奧地利北提洛依占區圖。薩爾保護地 1947 年才另設，1945 年先用法占色。
+  europe.mainz: 萊茵左岸的美因茲核心在法占區，右岸兵站部分入美占，依城中心分色。見 Truman 藏占領區地圖及 GHDI。
+  europe.bremen: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.mannheim: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.stuttgart: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.karlsruhe: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.frankfurt: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.giessen: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.kassel: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.fulda: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.wurzburg: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.nurnberg: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.hof: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.regensburg: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.passau: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.munich: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.augsburg: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.salzburg: 按占領區地圖，北巴登及北符騰堡為美占，不來梅港區為飛地。奧地利薩爾斯堡、美占上奧地利的南岸另作同色。
+  europe.linz: 林茲市跨多瑙河，南岸主城在美占，烏爾法爾及以北為蘇占。依 1945 年 7 月奧地利分區協定及市中心取色。
+  europe.flensburg: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.kiel: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.lubeck: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.hamburg: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.emden: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.oldenburg: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.osnabruck: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.hanover: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.braunschweig: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.luneburg: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.munster: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.essen: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.cologne: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.aachen: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.klagenfurt: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.graz: 德國西北及奧地利克恩頓、施蒂里亞，按 1945 年分區協定和占區圖。奧地利東提洛也為英占，但在北提洛格內只能註明。
+  europe.schwerin: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.stralsund: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.magdeburg: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.salzwedel: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.erfurt: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.eisenach: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.leipzig: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.wittenberg: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.dresden: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.chemnitz: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.gorlitz: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.cottbus: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.potsdam: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.neuruppin: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.prenzlau: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.frankfurt-an-der-oder: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.eisenstadt: 德國蘇占區與奧地利布根蘭。奧得河及尼斯河城市格有部分東岸，依主點歸蘇方，東岸另有波蘭行政。
+  europe.berlin: 格名為柏林東區，採蘇聯扇區。柏林整體有四國管理架構，不能與周圍蘇占區當成一個城市政府。
+  europe.west-berlin: 英、美、法三扇區只能用一格，合用西部三國占領 ID。依分區議定書和 GHDI 扇區圖。
+  europe.vienna: 西方各國自 7 月末進城，8 月已議定扇區。9 月 2 日取四國分區，盟管委員會及市指揮機構自 9 月 11 日共同運作。見奧地利分區協定及 FRUS 1945 年 9 月 11 日電文。
+  europe.szczecin: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.koszalin: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.gdansk: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.elblag: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.olsztyn: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.torun: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.bydgoszcz: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.poznan: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.krosno-odrzanskie: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.gorzow-wielkopolski: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.zary: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.wroclaw: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.opole: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.kalisz: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.lodz: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.warsaw: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.bialystok: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.suwalki: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.lublin: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.krakow: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.rzeszow: 波蘭臨時政府在本國恢復行政，原東普魯士南部、但澤、西里西亞等由波蘭行政。依《波茲坦議定書》、什切青實際移交與 GHDI 圖。什切青是線西例外。
+  europe.kaliningrad: 北東普魯士由蘇聯軍政接收。當時城市稱柯尼斯堡，1946 年才改現名。
+  europe.chernyakhovsk: 北東普魯士由蘇聯軍政接收。當時城市稱柯尼斯堡，1946 年才改現名。
+  europe.tallinn: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.tartu: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.narva: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.kuressaare: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.riga: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.jelgava: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.ventspils: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.daugavpils: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.valmiera: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.klaipeda: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.siauliai: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.kaunas: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.vilnius: 三國在 1940 年受蘇聯兼併、1941–44/45 年德占後由蘇聯恢復實控。依戰時 FRUS，不延伸為對兼併的承認。
+  europe.uzhgorod: 捷蘇 1945-06-29 簽割讓條約，當地由蘇方主導的外喀爾巴阡機關控制。批准流程延至 1946 年。
+  europe.prague: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.plzen: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.ceske-budejovice: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.cheb: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.usti-nad-labem: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.liberec: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.brno: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.ostrava: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.znojmo: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.bratislava: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.zilina: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.banska-bystrica: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.kosice: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.komarno: 捷克斯洛伐克政府已恢復行政。美蘇部隊仍駐部分地區至年底，未設與德奧等同的占領政府。
+  europe.budapest: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.gyor: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.veszprem: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.pecs: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.eger: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.miskolc: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.szeged: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.debrecen: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.kecskemet: 停戰後有匈牙利臨時政府與盟國管制委員會，蘇軍主導監督及駐防。依本地日常行政分色，外西凡尼亞各格依下條。
+  europe.satu-mare: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.oradea: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.timisoara: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.cluj-napoca: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.sibiu: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.brasov: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.miercurea-ciuc: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.craiova: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.bucharest: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.braila: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.constanta: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.suceava: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.iasi: 1945 年 3 月恢復羅馬尼亞在北外西凡尼亞行政。蘇軍和盟管委員會仍監督，政府日常運作與直接併入蘇聯有別。
+  europe.sofia: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.turnovo: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.ruse: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.dobrich: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.burgas: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.plovdiv: 保加利亞有本國政府及軍隊，1944 年停戰後受蘇聯主導的盟軍委員會監督。南多布羅加 1940 年已割回。
+  europe.trieste: 1945 年 6 月貝爾格勒協定按摩根線分管。的里雅斯特城和普拉市飛地由英美共同軍管。普拉整格大於飛地，外圍伊斯特拉大部應為南斯拉夫軍管。
+  europe.pula: 1945 年 6 月貝爾格勒協定按摩根線分管。的里雅斯特城和普拉市飛地由英美共同軍管。普拉整格大於飛地，外圍伊斯特拉大部應為南斯拉夫軍管。
+  europe.rijeka: 里耶卡位於摩根線 B 區，由南斯拉夫軍政管理，主權條約要到 1947 年。
+  europe.rodos: 1945 年 5 月英軍接收投降德軍，1947 年移交希臘，在本接縫保留軍管色。
+  europe.hania: 干尼亞附近持守的德軍在 1945 年 5 月投降，9 月西克里特恢復希臘行政。
+  europe.r-nne: 博恩霍爾姆本地民政仍在，蘇軍 1945 年 5 月至 1946 年 4 月駐島並軍控，使用占區專色。
+  europe.mosul: 伊拉克 1932 年已獨立。英軍仍駐並有影響力，伊政府管理日常行政與領土。
+  europe.baghdad: 伊拉克 1932 年已獨立。英軍仍駐並有影響力，伊政府管理日常行政與領土。
+  europe.basra: 伊拉克 1932 年已獨立。英軍仍駐並有影響力，伊政府管理日常行政與領土。
+  europe.al-qaim: 伊拉克 1932 年已獨立。英軍仍駐並有影響力，伊政府管理日常行政與領土。
+  europe.amman: 外約旦埃米爾國有本地行政，外交與軍事受英國約束，1946 年才取得完全獨立。
+  europe.al-aqabah: 外約旦埃米爾國有本地行政，外交與軍事受英國約束，1946 年才取得完全獨立。
+  europe.aleppo: 已有敘利亞政府。法軍仍駐防且 5 月曾與政府衝突，1946 年離境，1945 年接縫按本地行政。
+  europe.damascus: 已有敘利亞政府。法軍仍駐防且 5 月曾與政府衝突，1946 年離境，1945 年接縫按本地行政。
+  europe.dayr-az-zawr: 已有敘利亞政府。法軍仍駐防且 5 月曾與政府衝突，1946 年離境，1945 年接縫按本地行政。
+  europe.tarabulus: 黎巴嫩政府已獨立執政，法軍駐防時程與主權分開。
+  europe.tangier: 丹吉爾於 1940 年為西班牙占領，1945 年 10 月才恢復國際行政，9 月按實控。
+  europe.tripoli: 英軍自 1943 年管理昔蘭尼加及的黎波里塔尼亞，費贊另由法軍管理。本單元集只畫相關沿海。
+  europe.surt: 英軍自 1943 年管理昔蘭尼加及的黎波里塔尼亞，費贊另由法軍管理。本單元集只畫相關沿海。
+  europe.banghazi: 英軍自 1943 年管理昔蘭尼加及的黎波里塔尼亞，費贊另由法軍管理。本單元集只畫相關沿海。
+  europe.tubruq: 英軍自 1943 年管理昔蘭尼加及的黎波里塔尼亞，費贊另由法軍管理。本單元集只畫相關沿海。
+  europe.cairo: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.suez: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.matruh: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.el-alamein: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.alexandria: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.el-arish: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.asyut: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.luxor: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.aswan: 埃及王國有政府、軍隊和外交。1936 年英軍依條約駐蘇伊士區，戰時亦有額外駐防，不以據點擴色至整格。
+  europe.kirkenes: 東芬馬克有挪威重建的地方行政。蘇軍參與解放後仍暫駐，至 1945 年 9 月下旬撤離。依本國行政著色，蘇軍駐地在格註。

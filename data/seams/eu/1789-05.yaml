@@ -1,0 +1,212 @@
+# 每格一個歸屬。null 為缺少有效政權覆蓋或史料不足。格線與國界的差異請見 REPORT.md。
+seam: "1789-05"
+names:
+  eu.britain: 大不列顛王國
+  eu.france: 法蘭西王國
+  eu.savoy: 薩丁尼亞王國
+  eu.netherlands: 荷蘭聯省共和國
+  eu.austria: 哈布斯堡君主國
+  eu.denmark: 丹麥－挪威
+  eu.prussia: 普魯士王國
+  eu.hanover: 漢諾威選侯國
+  eu.bavaria: 巴伐利亞選侯國
+  eu.wurttemberg: 符騰堡公國
+  eu.baden: 巴登侯國
+  eu.sweden: 瑞典王國
+  eu.saxony: 薩克森選侯國
+  eu.ferrara: 摩德納公國
+  eu.lucca: 盧卡共和國
+  eu.florence: 托斯卡尼大公國
+  eu.russia: 俄羅斯帝國
+  eu.ottoman: 鄂圖曼帝國
+owners:
+  eu.britain: [europe.london, europe.dover, europe.brighton, europe.southend-on-sea, europe.winchester,
+    europe.plymouth, europe.penzance, europe.bath, europe.oxford, europe.birmingham, europe.chester,
+    europe.manchester, europe.leicester, europe.nottingham, europe.cambridge, europe.norwich,
+    europe.ipswich, europe.york, europe.carlisle, europe.newcastle, europe.cardiff, europe.swansea,
+    europe.aberystwyth, europe.caernarfon, europe.edinburgh, europe.dumfries, europe.glasgow,
+    europe.aberdeen, europe.inverness, europe.stornoway, europe.kirkwall, europe.lerwick,
+    europe.douglas, europe.isle-of-wight, europe.dublin, europe.kilkenny, europe.cork, europe.limerick,
+    europe.galway, europe.donegal, europe.muineachan, europe.derry, europe.belfast, europe.gibraltar]
+  eu.spain: [europe.santiago-de-compostela, europe.oviedo, europe.santander, europe.bilbao, europe.pamplona,
+    europe.jaca, europe.zaragoza, europe.lleida, europe.barcelona, europe.girona, europe.valencia,
+    europe.alicante, europe.murcia, europe.palma, europe.leon, europe.salamanca, europe.burgos,
+    europe.segovia, europe.madrid, europe.toledo, europe.albacete, europe.merida, europe.badajoz,
+    europe.linares, europe.cordoba, europe.seville, europe.huelva, europe.algeciras, europe.malaga,
+    europe.granada, europe.almeria, europe.oran]
+  eu.portugal: [europe.braga, europe.porto, europe.guarda, europe.coimbra, europe.lisbon, europe.evora, europe.faro]
+  eu.france: [europe.mulhouse, europe.paris, europe.orleans, europe.tours, europe.blois, europe.bourges, europe.troyes,
+    europe.reims, europe.amiens, europe.arras, europe.calais, europe.lille, europe.rouen, europe.caen,
+    europe.cherbourg, europe.le-mans, europe.angers, europe.nantes, europe.rennes, europe.brest,
+    europe.poitier, europe.la-rochelle, europe.limoges, europe.bordeaux, europe.biarritz, europe.auch,
+    europe.toulouse, europe.perpignan, europe.beziers, europe.clermont-ferrand, europe.lyon,
+    europe.dijon, europe.besancon, europe.grenoble, europe.marseille, europe.bastia, europe.nancy, europe.metz, europe.strasbourg]
+  eu.savoy: [europe.nice, europe.annecy, europe.aosta, europe.turin, europe.novara, europe.sassari, europe.cagliari]
+  eu.papal: [europe.avignon, europe.carpentras, europe.ferrara, europe.bologna, europe.ravenna, europe.ancona, europe.urbino,
+    europe.perugia, europe.spoleto, europe.rome, europe.frosinone]
+  eu.netherlands: [europe.amsterdam, europe.the-hague, europe.middelburg, europe.utrecht, europe.arnhem,
+    europe.groningen, europe.leeuwarden, europe.s-hertogenbosch, europe.maastricht]
+  eu.austria: [europe.antwerpen, europe.brugge, europe.brussels, europe.mons, europe.namur, europe.luxembourg,
+    europe.freiburg, europe.innsbruck, europe.klagenfurt, europe.linz, europe.graz, europe.vienna,
+    europe.eisenstadt, europe.como, europe.milan, europe.cremona, europe.mantua, europe.trento,
+    europe.bolzano, europe.trieste, europe.rzeszow, europe.prague, europe.plzen,
+    europe.ceske-budejovice, europe.cheb, europe.usti-nad-labem, europe.liberec, europe.brno,
+    europe.ostrava, europe.znojmo, europe.bratislava, europe.zilina, europe.banska-bystrica,
+    europe.kosice, europe.komarno, europe.budapest, europe.gyor, europe.veszprem, europe.pecs,
+    europe.eger, europe.miskolc, europe.szeged, europe.debrecen, europe.kecskemet, europe.satu-mare,
+    europe.oradea, europe.timisoara, europe.cluj-napoca, europe.sibiu, europe.brasov,
+    europe.miercurea-ciuc, europe.suceava, europe.ljubljana, europe.zagreb, europe.osijek,
+    europe.rijeka, europe.novi-sad, europe.lviv, europe.uzhgorod, europe.chernivtsi,
+    europe.ternopil]
+  eu.hre: [europe.passau, europe.liege, europe.lubeck, europe.hamburg, europe.bremen, europe.oldenburg, europe.osnabruck,
+    europe.munster, europe.essen, europe.cologne, europe.aachen, europe.koblenz, europe.trier,
+    europe.saarbrucken, europe.mainz, europe.frankfurt, europe.fulda, europe.wurzburg, europe.nurnberg,
+    europe.hof, europe.regensburg, europe.augsburg, europe.schwerin, europe.erfurt, europe.eisenach,
+    europe.salzburg]
+  eu.denmark: [europe.flensburg, europe.kiel, europe.reykjavik, europe.isafjor-ur, europe.akureyri,
+    europe.egilssta-ir, europe.torshavn, europe.bergen, europe.stavanger, europe.oslo, europe.trondheim,
+    europe.bodo, europe.svolv-r, europe.tromso, europe.hammerfest, europe.kirkenes, europe.arhus,
+    europe.aalborg, europe.odense, europe.copenhagen, europe.r-nne]
+  eu.prussia: [europe.cottbus, europe.emden, europe.magdeburg, europe.salzwedel, europe.potsdam, europe.neuruppin, europe.prenzlau,
+    europe.berlin, europe.west-berlin, europe.frankfurt-an-der-oder, europe.klaipeda,
+    europe.kaliningrad, europe.chernyakhovsk, europe.szczecin, europe.koszalin, europe.elblag,
+    europe.olsztyn, europe.bydgoszcz, europe.krosno-odrzanskie, europe.gorzow-wielkopolski, europe.wroclaw, europe.opole]
+  eu.hanover: [europe.hanover, europe.luneburg]
+  eu.brunswick: [europe.braunschweig]
+  eu.bavaria: [europe.mannheim, europe.munich]
+  eu.hesse-darmstadt: [europe.giessen]
+  eu.hesse-kassel: [europe.kassel]
+  eu.wurttemberg: [europe.stuttgart]
+  eu.baden: [europe.karlsruhe]
+  eu.sweden: [europe.stralsund, europe.malmo, europe.goteborg, europe.karlstad, europe.linkoping, europe.visby,
+    europe.stockholm, europe.uppsala, europe.ostersund, europe.umea, europe.lulea, europe.kiruna,
+    europe.turku, europe.mariehamn, europe.helsinki, europe.tampere, europe.vaasa, europe.joensuu,
+    europe.lappeenranta, europe.oulu, europe.sodankyla]
+  eu.saxony: [europe.zary, europe.leipzig, europe.wittenberg, europe.dresden, europe.chemnitz, europe.gorlitz]
+  eu.geneva: [europe.geneva]
+  eu.swiss: [europe.lausanne, europe.bern, europe.basel, europe.luzern, europe.zurich, europe.bellinzona]
+  eu.valais: [europe.sion]
+  eu.grisons: [europe.chur]
+  eu.venice: [europe.pula, europe.bergamo, europe.verona, europe.venice, europe.udine, europe.split, europe.knin,
+    europe.kerkira]
+  eu.genoa: [europe.genoa]
+  eu.parma: [europe.parma]
+  eu.ferrara: [europe.modena]
+  eu.lucca: [europe.lucca]
+  eu.florence: [europe.pisa, europe.florence, europe.siena, europe.grosseto]
+  eu.naples: [europe.l-aquila, europe.campobasso, europe.naples, europe.benevento, europe.foggia, europe.bari,
+    europe.lecce, europe.catanzaro]
+  eu.sicily: [europe.messina, europe.catania, europe.palermo]
+  eu.hospital: [europe.valletta]
+  eu.russia: [europe.vyborg, europe.svetogorsk, europe.murmansk, europe.nikel, europe.sortavala, europe.tallinn,
+    europe.tartu, europe.narva, europe.kuressaare, europe.riga, europe.daugavpils, europe.valmiera,
+    europe.iasi, europe.kyiv, europe.chernihiv, europe.sumy, europe.kharkiv, europe.poltava,
+    europe.dnipro, europe.zaporizhzhya, europe.donetsk, europe.mariupol, europe.kherson,
+    europe.simferopol, europe.sevastopol, europe.kerch, europe.polatsk, europe.mahilyow, europe.pskov,
+    europe.velikiy-novgorod, europe.saint-petersburg, europe.petrozavodsk, europe.kem, europe.smolensk,
+    europe.bryansk, europe.kursk, europe.tver, europe.vologda, europe.moscow, europe.tula,
+    europe.ryazan, europe.yaroslavl, europe.vladimir, europe.kostroma, europe.nizhny-novgorod,
+    europe.voronezh, europe.rostov, europe.krasnodar, europe.stavropol, europe.archangel,
+    europe.naryan-mar, europe.syktyvkar, europe.pechora, europe.inta, europe.kirov, europe.kazan,
+    europe.ulyanovsk, europe.samara, europe.saratov, europe.volgograd, europe.astrakhan, europe.elista,
+    europe.perm, europe.solikamsk, europe.ufa, europe.orenburg, europe.magnitogorsk]
+  eu.courland: [europe.jelgava, europe.ventspils]
+  eu.commonwealth: [europe.siauliai, europe.kaunas, europe.vilnius, europe.gdansk, europe.torun, europe.poznan,
+    europe.kalisz, europe.lodz, europe.warsaw, europe.bialystok, europe.suwalki, europe.lublin,
+    europe.krakow, europe.lutsk, europe.zhytomyr, europe.uman, europe.vinnytsya,
+    europe.kamyanets-podilskyy, europe.brest-belarus, europe.pinsk, europe.hrodna, europe.minsk]
+  eu.wallachia: [europe.craiova, europe.bucharest, europe.braila]
+  eu.ottoman: [europe.constanta, europe.banja-luka, europe.sarajevo, europe.mostar, europe.belgrade,
+    europe.kragujevac, europe.nis, europe.pec, europe.pristina, europe.prizren, europe.podgorica,
+    europe.shkoder, europe.durres, europe.vlore, europe.skopje, europe.bitola, europe.sofia,
+    europe.turnovo, europe.ruse, europe.dobrich, europe.burgas, europe.plovdiv, europe.edirne,
+    europe.thessaloniki, europe.komotini, europe.ioanina, europe.larissa, europe.chalkida,
+    europe.athens, europe.patra, europe.arcadia, europe.sparti, europe.ermoupoli, europe.mitilini,
+    europe.hios, europe.rodos, europe.hania, europe.iraklio, europe.odessa, europe.izmayil,
+    europe.tiraspol, europe.istanbul, europe.canakkale, europe.izmit, europe.bursa, europe.izmir,
+    europe.eskisehir, europe.ankara, europe.kastamonu, europe.trabzon, europe.antalya, europe.konya,
+    europe.kayseri, europe.adana, europe.sivas, europe.erzurum, europe.diyarbakir, europe.van,
+    europe.kars, europe.nicosia, europe.famagusta, europe.kyrenia, europe.batumi, europe.antakya,
+    europe.sanliurfa, europe.aleppo, europe.damascus, europe.dayr-az-zawr, europe.tarabulus,
+    europe.haifa, europe.jerusalem, europe.gaza-city, europe.amman, europe.al-aqabah, europe.mosul,
+    europe.baghdad, europe.basra, europe.al-qaim, europe.matruh, europe.el-alamein, europe.alexandria,
+    europe.cairo, europe.suez, europe.el-arish, europe.asyut, europe.luxor, europe.aswan]
+  eu.ragusa: [europe.dubrovnik]
+  eu.moldavia: [europe.chisinau, europe.balti]
+  null: [europe.sochi, europe.krasino]
+  eu.abkhazia-principality: [europe.sukhumi]
+  eu.imereti: [europe.kutaisi]
+  eu.kartli-kakheti: [europe.tbilisi]
+  eu.derbent-khanate: [europe.derbent]
+  eu.erivan: [europe.yerevan]
+  eu.baku-khanate: [europe.baku]
+  eu.morocco: [europe.tangier, europe.fez, europe.rabat, europe.marrakesh, europe.agadir]
+  eu.algiers: [europe.tlemcen, europe.algiers, europe.constantine]
+  eu.tunis: [europe.tunis, europe.qairouan, europe.gabes]
+  eu.tripoli: [europe.tripoli, europe.surt, europe.banghazi, europe.tubruq]
+notes:
+  europe.gibraltar: 1704 年占領之後由英國長期管治，1713 年《烏特勒支條約》確認割讓。
+  europe.valletta: 馬爾他仍由騎士團自治至 1798 年。
+  europe.mons: 蒙斯屬奧屬尼德蘭，依 Shepherd 1786 圖和 1789 年革命前的行政界。
+  europe.milan: 米蘭與曼圖亞由奧地利治理。托斯卡尼和薩丁尼亞保有自己的政府，依 Shepherd 1786 圖。
+  europe.novara: 諾瓦拉屬薩丁尼亞王國在皮埃蒙特的領地，米蘭另屬奧地利。
+  europe.mantua: 米蘭與曼圖亞由奧地利治理。托斯卡尼和薩丁尼亞保有自己的政府，依 Shepherd 1786 圖。
+  europe.geneva: 日內瓦仍是獨立共和國。1798 年法國併入。
+  europe.bellinzona: 提契諾為瑞士邦聯共管地。沃州屬伯恩，仍用邦聯色。
+  europe.lausanne: 提契諾為瑞士邦聯共管地。沃州屬伯恩，仍用邦聯色。
+  europe.chur: 三同盟仍獨立，未成正式瑞士邦。
+  europe.sion: 瓦萊共和體按自治軍政分色。
+  europe.maastricht: 馬斯垂克以聯省守備為準，聯省的南部直轄地也獨立於奧屬低地。
+  europe.s-hertogenbosch: 馬斯垂克以聯省守備為準，聯省的南部直轄地也獨立於奧屬低地。
+  europe.liege: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.lubeck: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.hamburg: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.bremen: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.aachen: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.cologne: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.nurnberg: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.regensburg: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.augsburg: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.salzburg: 列日、薩爾斯堡等為主教領，多個港城、帝國城為自由市。按 1786 年 Shepherd 圖在 1789 年仍在的邊界近似。
+  europe.osnabruck: 1789 年奧斯納布呂克的主教有獨立軍政身分，和漢諾威近鄰，合帝國小邦色。
+  europe.hanover: 主教與韋爾夫家族輪替，1789 年奧斯納布呂克主教是英王之子，主教領仍自主，以下一條帝國色呈現。
+  europe.luneburg: 主教與韋爾夫家族輪替，1789 年奧斯納布呂克主教是英王之子，主教領仍自主，以下一條帝國色呈現。
+  europe.braunschweig: 布倫瑞克維持獨立小公國，和漢諾威分色。
+  europe.kassel: 黑森－卡塞爾有獨立軍政，1803 年始升選侯。
+  europe.giessen: 吉森的上黑森以達姆施塔特支系著色。
+  europe.stuttgart: 符騰堡公國。此格以斯圖加特核心代表。
+  europe.klaipeda: 梅梅爾屬東普魯士，不能整格畫成波蘭立陶宛。依 Shepherd 1786 圖。
+  europe.torun: 托倫在第一次瓜分後仍屬波蘭立陶宛，1793 年才歸普魯士。
+  europe.gdansk: 1772 年東西普魯士有了陸路，仍排除格但斯克及托倫。1793 年兩城才歸普魯士。
+  europe.pisa: 哈布斯堡－洛林的托斯卡尼大公擁有本國政府，不能和奧地利本國合色。
+  europe.florence: 哈布斯堡－洛林的托斯卡尼大公擁有本國政府，不能和奧地利本國合色。
+  europe.siena: 哈布斯堡－洛林的托斯卡尼大公擁有本國政府，不能和奧地利本國合色。
+  europe.grosseto: 哈布斯堡－洛林的托斯卡尼大公擁有本國政府，不能和奧地利本國合色。
+  europe.modena: 埃斯特摩德納公國，政治上保有地方政府。
+  europe.lucca: 盧卡共和政府保持自治。
+  europe.parma: 帕爾馬由波旁旁系君主在地執政，與馬德里分色。
+  europe.messina: 波旁王室共君，但此月仍是分別行政的西西里、那不勒斯兩國，直到 1816 年才合併。
+  europe.catania: 波旁王室共君，但此月仍是分別行政的西西里、那不勒斯兩國，直到 1816 年才合併。
+  europe.palermo: 波旁王室共君，但此月仍是分別行政的西西里、那不勒斯兩國，直到 1816 年才合併。
+  europe.suceava: 蘇恰瓦一帶為 1775 年割入奧地利的布科維納，取主城。
+  europe.craiova: 1789 年五月克拉約瓦軍情反覆，現保留瓦拉幾亞。Ward 地圖 105 及戰事日期可做下一輪覆核。
+  europe.bucharest: 1789-05 採瓦拉幾亞政府控制的主城，布加勒斯特 1789 年 11 月才遭奧軍占領。格西部奧軍在奧爾泰尼亞已有據點，列存疑。
+  europe.brasov: 布拉索夫屬奧地利治下的外西凡尼亞。瓦拉幾亞以喀爾巴阡山南側為本。
+  europe.iasi: 雅西 1788 年秋由俄軍再進駐並在摩爾達維亞越冬，1789 年五月按俄方軍政。依雅西歷史圖及 1788–89 年戰事檔。
+  europe.chisinau: 兩格按摩爾達維亞行政，俄軍越冬與作戰通道部分穿越，沒有足夠證據確認這兩格與雅西同等直管。
+  europe.balti: 兩格按摩爾達維亞行政，俄軍越冬與作戰通道部分穿越，沒有足夠證據確認這兩格與雅西同等直管。
+  europe.odessa: 1789 年五月哈吉貝伊仍在鄂圖曼手上，9 月俄軍才取得。格北的奧恰基夫已於 1788 年 12 月失守，依主點和海灣兩側分說。
+  europe.hania: 克里特由鄂圖曼統治，兩格一致。
+  europe.derbent: 傑爾賓特地方王權受庫巴汗影響，按地方汗國色，控制線存疑。
+  europe.baku: 巴庫地方汗國有實際港城治理。
+  europe.yerevan: 葉里溫是伊朗宗主下的地方汗國，採汗國軍政區。
+  europe.tlemcen: 內陸特萊姆森按阿爾及爾攝政政權代表，奧蘭直到 1792 年仍在西班牙軍管。
+  europe.oran: 奧蘭 1732 年被西班牙再次取得，1792 年撤離。依港口主點。
+  europe.gabes: 加貝斯屬突尼斯貝伊地方政府。
+  europe.banghazi: 昔蘭尼加沿海為卡拉曼里政府勢力，東端港鎮治理鬆散，圖上邊緣存疑。
+  europe.tubruq: 昔蘭尼加沿海為卡拉曼里政府勢力，東端港鎮治理鬆散，圖上邊緣存疑。
+  europe.kyiv: 基輔 1667 年停戰後由俄方掌握，1686 年條約確認。奧倫堡自 1743 年於今址建堡，城市及河口軍政屬俄方，草原哈薩克勢力有滲入。
+  europe.orenburg: 基輔 1667 年停戰後由俄方掌握，1686 年條約確認。奧倫堡自 1743 年於今址建堡，城市及河口軍政屬俄方，草原哈薩克勢力有滲入。
+  europe.kiel: 1773 年後丹王統合哥托普土地，1806 年才脫離帝國制度。1789 年本格按軍政一體處理。
+  europe.mulhouse: 米盧斯仍由自治政府治理，而周圍的上阿爾薩斯鄉村已由法國控制。按主城分色，參照 Shepherd 約 1786 年圖。
+  europe.karlsruhe: 1771 年巴登兩支重合，卡爾斯魯厄是新巴登侯國的政府中心。依 Shepherd 1786 年圖與巴登沿革。

@@ -1,0 +1,2237 @@
+# 歐洲 476–2000 各時期共用勢力。接縫採 owners、names 與 flags。
+# active 是政權可用起訖，局部失地、短暫中斷及重新建政依各期實際控制。
+polities:
+  - id: eu.east-rome
+    name: 東羅馬
+    flag: 東
+    color: "#8C5FA8"
+    kind: court
+    active: {from: "0395-01", to: "1460-05-29"}
+    note: "395 年分治沿用羅馬帝國資料。1204–1261 君士坦丁堡受拉丁帝國統治，尼西亞繼承線維持本 ID。1453 年首都陷落後只為摩里亞殘部續用至 1460 年，伊庇魯斯和特拉比松另編。"
+    identities:
+      - {from: "1204-04-13", name: 尼西亞帝國, flag: 東}
+      - {from: "1261-07-25", name: 拜占庭帝國, flag: 東}
+      - {from: "1453-05-29", name: 摩里亞專制國, flag: 摩里}
+  - id: eu.suebi
+    name: 蘇維匯王國
+    flag: 蘇
+    color: "#4E9B75"
+    kind: court
+    active: {from: "~0411-07", to: "0585"}
+    note: "伊比利西北部王國，585 年被西哥德吞併。"
+  - id: eu.visigoth
+    name: 西哥德王國
+    flag: 西
+    color: "#CB923B"
+    kind: court
+    active: {from: "~0418-07", to: "~0720"}
+    note: "圖盧茲王國遷往伊比利後延續，711 年敗亡，塞普提曼尼亞殘餘約至 720 年。"
+  - id: eu.vandal
+    name: 汪達爾王國
+    flag: 汪
+    color: "#476FAD"
+    kind: court
+    active: {from: "~0429-07", to: "0534"}
+    note: "北非王國及西地中海島嶼，533–534 年被東羅馬征服。"
+  - id: eu.soissons
+    name: 蘇瓦松政權
+    flag: 夏
+    color: "#C67493"
+    kind: warlord
+    active: {from: "~0464-07", to: "~0486"}
+    note: "敘阿格里烏斯控制的高盧北部，約 486 年被法蘭克征服。"
+  - id: eu.frank
+    name: 法蘭克王國
+    flag: 法
+    color: "#527CA2"
+    kind: court
+    active: {from: "~0450-07", to: "0843-08"}
+    note: "沿用羅馬期 ID。843 年凡爾登條約後西法蘭克、東法蘭克與中法蘭克各編。"
+  - id: eu.burgundy
+    name: 勃艮第王國
+    flag: 勃
+    color: "#657B51"
+    kind: court
+    active: {from: "~0413-07", to: "0534"}
+    note: "晚古代王國，534 年被法蘭克兼併。後來的亞爾勒王國、勃艮第公國和勃艮第伯國各別建 ID。"
+  - id: eu.odoacer
+    name: 奧多亞克政權
+    flag: 奧
+    color: "#3FAE86"
+    kind: court
+    active: {from: "0476-09", to: "0493-03"}
+    note: "奧多亞塞控制義大利至 493 年拉文納陷落。"
+  - id: eu.gepid
+    name: 格皮德王國
+    flag: 格
+    color: "#C3A052"
+    kind: court
+    active: {from: "~0454", to: "0567"}
+    note: "中多瑙平原王國，567 年敗亡。殘餘地方社群續存。"
+  - id: eu.nepos
+    name: 尼波斯政權
+    flag: 尼
+    color: "#B5A056"
+    kind: court
+    active: {from: "0475-08", to: "0480"}
+    note: "尼波斯退守達爾馬提亞，約 480 年遇害。"
+  - id: eu.ostrogoth
+    name: 東哥德人政權
+    flag: 哥
+    color: "#55936D"
+    kind: court
+    active: {from: "~0454", to: "~0554"}
+    note: "476 年在巴爾幹，493 年後建立義大利王國。主要軍事抵抗約至 554 年。"
+  - id: eu.bosporus
+    name: 博斯普魯斯王國
+    flag: 博
+    color: "#6F8FC8"
+    kind: court
+    active: {from: "~-479", to: "~0527"}
+    note: "沿用羅馬期 ID。刻赤海峽王國的末期年表難定，約 6 世紀前葉轉入東羅馬勢力範圍。"
+  - id: eu.sasanian
+    name: 薩珊波斯
+    flag: 波
+    color: "#3F7CC4"
+    kind: court
+    active: {from: "0224", to: "0651"}
+    note: "薩珊王朝，651 年末王死亡。"
+  - id: eu.lazica
+    name: 拉齊卡
+    flag: 拉
+    color: "#B1AA61"
+    kind: court
+    active: {from: "~0131", to: "~0697"}
+    note: "拉齊卡王國，晚期逐步受東羅馬直接控制。"
+  - id: eu.iberia
+    name: 高加索伊比利亞
+    flag: 伊
+    color: "#6F9F5A"
+    kind: court
+    active: {from: "~-301", to: "0580"}
+    note: "卡爾特利古王國約於 580 年失去王制，與後來的伊比利亞諸公和卡特利王國分開。"
+  - id: eu.albania
+    name: 高加索阿爾巴尼亞
+    flag: 阿
+    color: "#9A6FB8"
+    kind: court
+    active: {from: "~-199", to: "0705"}
+    note: "古高加索阿爾巴尼亞，後期在薩珊與哈里發勢力下逐步失去自治。"
+  - id: eu.england
+    name: 英格蘭
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active: {from: "~0927", to: "1707-05-01"}
+    note: "英格蘭王國及內戰後由原中央制度轉成的共和國與護國政體。1642–49 王黨和國會實際分治，王黨使用 eu.english-royalists。1707 年併入新建大不列顛。"
+    identities:
+      - {from: "~0927", name: 英格蘭王國, flag: 英}
+      - {from: "1642-08-22", name: 英格蘭國會派, flag: 議}
+      - {from: "1649-05-19", name: 英格蘭共和國, flag: 英}
+      - {from: "1653-12-16", name: 英格蘭護國政體, flag: 英}
+      - {from: "1659-05-07", name: 英格蘭共和國, flag: 英}
+      - {from: "1660-05-29", name: 英格蘭王國, flag: 英}
+  - id: eu.britain
+    name: 英國
+    flag: 英
+    color: "#D04B51"
+    kind: court
+    active: {from: "1707-05-01"}
+    note: "1707 年英格蘭與蘇格蘭合組新國會。1801 年納入愛爾蘭，1922 年後大部分愛爾蘭退出，1927 年修正國會與國號用語。"
+    identities:
+      - {from: "1707-05-01", name: 大不列顛王國, flag: 英}
+      - {from: "1801-01-01", name: 大不列顛與愛爾蘭聯合王國, flag: 英}
+      - {from: "1927-04-12", name: 大不列顛與北愛爾蘭聯合王國, flag: 英}
+  - id: eu.scotland
+    name: 蘇格蘭
+    flag: 蘇格
+    color: "#567CC9"
+    kind: court
+    active: {from: "~0843", to: "1707-05-01"}
+    note: "早期稱阿爾巴，王國形成與稱呼演變漸進。1603 年共君後仍有獨立國會與法律，1707 年合組大不列顛。"
+  - id: eu.english-royalists
+    name: 英格蘭王黨
+    flag: 王黨
+    color: "#6DD5D5"
+    kind: warlord
+    active: {from: "1642-08-22", to: "1649-01-30"}
+    note: "依實際控制與英格蘭國會方分色。查理二世 1649 年後在蘇格蘭和愛爾蘭的控制另依當地主體。"
+  - id: eu.strathclyde
+    name: 斯特拉斯克萊德王國
+    flag: 克萊
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "~0870", to: "~1070"}
+    note: "克萊德河谷及坎布里亞地帶的布立吞王國，11 世紀併入蘇格蘭的時間有歧說。"
+  - id: eu.gwynedd
+    name: 圭內斯王國
+    flag: 圭
+    color: "#45C960"
+    kind: court
+    active: {from: "~0450", to: "1283"}
+    note: "北威爾斯王國，13 世紀為抗英核心，1282–83 年遭征服。"
+  - id: eu.powys
+    name: 波伊斯王國
+    flag: 波伊
+    color: "#6D6DD5"
+    kind: court
+    active: {from: "~0500", to: "1160"}
+    note: "威爾斯中東部，1160 年分成兩支。"
+  - id: eu.deheubarth
+    name: 德赫巴斯王國
+    flag: 赫
+    color: "#D56D96"
+    kind: court
+    active: {from: "~0920", to: "~1283"}
+    note: "威爾斯西南部，13 世紀後葉併入英格蘭。"
+  - id: eu.morgannwg
+    name: 摩根努格王國
+    flag: 摩根
+    color: "#D5966D"
+    kind: court
+    active: {from: "~0942", to: "~1093"}
+    note: "南威爾斯格拉摩根一帶，11 世紀末諾曼領主逐步取得沿海。"
+  - id: eu.dublin
+    name: 都柏林王國
+    flag: 都柏
+    color: "#86BBBB"
+    kind: court
+    active: {from: "~0853", to: "1170-09"}
+    note: "港口的北歐－蓋爾王國。902–917 年有中斷，1170 年盎格魯諾曼人占都柏林。"
+  - id: eu.leinster
+    name: 倫斯特王國
+    flag: 倫斯
+    color: "#82264B"
+    kind: court
+    active: {from: "~0500", to: "~1171"}
+    note: "中世紀愛爾蘭東南部王國，12 世紀諾曼入侵後控制瓦解。"
+  - id: eu.munster
+    name: 芒斯特王國
+    flag: 芒
+    color: "#D5D56D"
+    kind: court
+    active: {from: "~0500", to: "~1118"}
+    note: "布萊恩勢力的核心，12 世紀初分成托蒙德、德斯蒙德。"
+  - id: eu.connacht
+    name: 康諾特王國
+    flag: 康
+    color: "#268282"
+    kind: court
+    active: {from: "~0500", to: "~1235"}
+    note: "愛爾蘭西部王國，13 世紀諾曼人入侵後分治。"
+  - id: eu.ailech
+    name: 艾列赫王國
+    flag: 艾列
+    color: "#827026"
+    kind: court
+    active: {from: "~0700", to: "~1185"}
+    note: "北伊尼爾王統，以多尼戈爾與福伊爾河流域為代表。"
+  - id: eu.airgialla
+    name: 奧爾吉亞拉王國
+    flag: 奧吉
+    color: "#96D56D"
+    kind: court
+    active: {from: "~0700", to: "~1190"}
+    note: "愛爾蘭中北部地方王國，以莫納亨附近代表。"
+  - id: eu.ulaid
+    name: 烏萊德王國
+    flag: 烏萊
+    color: "#C88979"
+    kind: court
+    active: {from: "~0500", to: "~1201"}
+    note: "愛爾蘭東北部王國，以貝爾法斯特灣周邊陸地代表。"
+  - id: eu.ireland-confederate
+    name: 愛爾蘭天主教邦聯
+    flag: 愛盟
+    color: "#77288A"
+    kind: court
+    active: {from: "1642-10", to: "1649-01-17"}
+    note: "基爾肯尼政府與查理一世總督於 1649 年締結和約，此前分色。"
+  - id: eu.ireland
+    name: 愛爾蘭
+    flag: 愛
+    color: "#77288A"
+    kind: court
+    active: {from: "1922-12-06"}
+    note: "愛爾蘭自由邦至本國憲法及共和制度沿用同一 ID。"
+    identities:
+      - {from: "1922-12-06", name: 愛爾蘭自由邦, flag: 愛}
+      - {from: "1937-12-29", name: 愛爾蘭, flag: 愛}
+  - id: eu.isles
+    name: 群島王國
+    flag: 群島
+    color: "#966DD5"
+    kind: court
+    active: {from: "~1079", to: "1266-07-02"}
+    note: "馬恩島和西方群島的北歐－蓋爾王國，1266 年《伯斯條約》移交蘇格蘭。"
+  - id: eu.man
+    name: 馬恩島領地
+    flag: 馬恩
+    color: "#9BBB86"
+    kind: court
+    active: {from: "1405", to: "1765-06"}
+    note: "以斯坦利家族自 1405 年承領起算。1765 年英國收回主要領主權，王室屬地以英國管理色標示。"
+  - id: eu.norway
+    name: 挪威
+    flag: 挪
+    color: "#E76D83"
+    kind: court
+    active: {from: "~0900"}
+    note: "早期統一漸進。1380–1814 與丹麥共君，由丹麥中央合色。1814 年重建本國憲法、議會，與瑞典共君但接縫分色，1905 年終止共君。"
+  - id: eu.denmark
+    name: 丹麥
+    flag: 丹
+    color: "#9A49AD"
+    kind: court
+    active: {from: "~0958"}
+    note: "1380 年起與挪威共君，十六世紀後由哥本哈根共治。1814 年失去挪威本土，冰島與法羅群島仍由丹麥管理。"
+    identities:
+      - {from: "1814-01-14", name: 丹麥王國, flag: 丹}
+  - id: eu.sweden
+    name: 瑞典
+    flag: 瑞典
+    color: "#007EAF"
+    kind: court
+    active: {from: "~0970"}
+    note: "早期王權以斯韋阿與約塔的核心表示。卡爾馬聯盟及瑞典挪威共君期間按各王國實際政府處理。"
+  - id: eu.iceland
+    name: 冰島
+    flag: 冰
+    color: "#6DC0D5"
+    kind: court
+    active: {from: "1918-12-01"}
+    note: "獨立冰島王國與丹麥共君，1944 年改共和國，憲制與機關延續。"
+    identities:
+      - {from: "1918-12-01", name: 冰島王國, flag: 冰}
+      - {from: "1944-06-17", name: 冰島共和國, flag: 冰}
+  - id: eu.iceland-commonwealth
+    name: 冰島自由邦
+    flag: 冰邦
+    color: "#6DC0D5"
+    kind: court
+    active: {from: "0930", to: "~1264"}
+    note: "議會組成的自由邦，1262–64 年逐步接受挪威王權。"
+  - id: eu.leon
+    name: 萊昂王國
+    flag: 萊
+    color: "#6DD5D5"
+    kind: court
+    active: {from: "0910", to: "1230"}
+    note: "阿斯圖里亞斯王室移往萊昂後起算，1230 年兩冠長期合一後沿用卡斯提亞。"
+  - id: eu.castile
+    name: 卡斯提亞
+    flag: 卡
+    color: "#D99C43"
+    kind: court
+    active: {from: "~0931", to: "1715-11-28"}
+    note: "1001 年為卡斯提亞伯國，1065 年後王國，1230 年與萊昂永久共君。1479 年與亞拉岡共君仍各守制度，分色至整合。"
+    identities:
+      - {from: "~0931", name: 卡斯提亞伯國, flag: 卡}
+      - {from: "1065", name: 卡斯提亞王國, flag: 卡}
+  - id: eu.navarre
+    name: 納瓦拉王國
+    flag: 納
+    color: "#AA317A"
+    kind: court
+    active: {from: "~0824", to: "1620-10"}
+    note: "初以潘普洛納為核心，1157 年起桑喬六世統治時期使用納瓦拉稱呼。南部至 1512–1515 年由西班牙王室併入，北部至 1620 年。"
+  - id: eu.aragon
+    name: 亞拉岡
+    flag: 亞拉
+    color: "#6DD596"
+    kind: court
+    active: {from: "1035", to: "1716-01-16"}
+    note: "1035 年建立王國，1137 年起與巴塞隆納結合，保留各地制度。1479 年與卡斯提亞共君，至 1707–1716 年新基本法令整合。"
+    identities:
+      - {from: "1035", name: 亞拉岡王國, flag: 亞拉}
+      - {from: "1137-08-11", name: 亞拉岡王權, flag: 亞拉}
+  - id: eu.barcelona
+    name: 巴塞隆納伯國
+    flag: 巴塞
+    color: "#D56DD5"
+    kind: court
+    active: {from: "~0878", to: "1137-08-11"}
+    note: "加泰隆尼亞沿海諸伯以巴塞隆納為首，1137 年與亞拉岡王室結合後按亞拉岡王權記。"
+  - id: eu.cordoba
+    name: 哥多華哈里發國
+    flag: 哥
+    color: "#348757"
+    kind: court
+    active: {from: "0756", to: "1031"}
+    note: "756 年建立埃米爾國，929 年改稱哈里發，1031 年廢除哈里發，地方泰法各有 ID。"
+    identities:
+      - {from: "0756", name: 哥多華埃米爾國, flag: 哥}
+      - {from: "0929-01", name: 哥多華哈里發國, flag: 哥}
+  - id: eu.granada
+    name: 格拉納達王國
+    flag: 格納
+    color: "#6C623D"
+    kind: court
+    active: {from: "1238", to: "1492-01-02"}
+    note: "奈斯爾王朝，自取得格拉納達起算。"
+  - id: eu.portugal
+    name: 葡萄牙
+    flag: 葡
+    color: "#7150B1"
+    kind: court
+    active: {from: "~1139"}
+    note: "1143 年薩莫拉承認王號。1580–1640 與西班牙共君但保留葡國法律及殖民政府。1640 年復立本國王室，1668 年獲承認，1910 年共和。"
+    identities:
+      - {from: "1910-10-05", name: 葡萄牙共和國, flag: 葡}
+  - id: eu.spain
+    name: 西班牙
+    flag: 西
+    color: "#E6AD27"
+    kind: court
+    active: {from: "1516-01"}
+    note: "1453 年兩冠分色。1516 年共主後陸續整合對外軍政，1648 年接縫把馬德里能統一調動的本土與直管屬地合色，地方制度保留至 1707–1716 年新基本法令。"
+  - id: eu.france
+    name: 法國
+    flag: 法
+    color: "#267AD1"
+    kind: court
+    active: {from: "0843-08"}
+    note: "西法蘭克至現代保留同一中央國家脈絡。中世紀王領和自主大封臣分開。維琪與自由法國各有並立 ID，1944 年臨時政府續用法國 ID。"
+    identities:
+      - {from: "0843-08", name: 法蘭西王國, flag: 法}
+      - {from: "1792-09-22", name: 法蘭西第一共和國, flag: 法}
+      - {from: "1804-05-18", name: 法蘭西第一帝國, flag: 法}
+      - {from: "1814-04-06", name: 法蘭西王國, flag: 法}
+      - {from: "1815-03-20", name: 法蘭西第一帝國, flag: 法}
+      - {from: "1815-07-08", name: 法蘭西王國, flag: 法}
+      - {from: "1848-02-24", name: 法蘭西第二共和國, flag: 法}
+      - {from: "1852-12-02", name: 法蘭西第二帝國, flag: 法}
+      - {from: "1870-09-04", name: 法蘭西第三共和國, flag: 法}
+      - {from: "1944-06-03", name: 法蘭西共和國臨時政府, flag: 法}
+      - {from: "1946-10-27", name: 法蘭西第四共和國, flag: 法}
+      - {from: "1958-10-04", name: 法蘭西第五共和國, flag: 法}
+  - id: eu.blois
+    name: 布盧瓦伯國
+    flag: 盧瓦
+    color: "#824B26"
+    kind: court
+    active: {from: "~0960", to: "~1230"}
+    note: "1001 年控制布盧瓦與圖爾，1044 年失圖爾。家系與香檳有共君階段，地方領地各自歸類。"
+  - id: eu.champagne
+    name: 香檳諸伯領
+    flag: 香
+    color: "#31AA31"
+    kind: court
+    active: {from: "~0956", to: "1284-08"}
+    note: "約 1000 年以特魯瓦、莫城伯系為主，蘭斯另看教會領。後形成香檳伯國，1284 年隨女伯爵婚姻進王領體系。"
+  - id: eu.vermandois
+    name: 韋爾芒杜瓦伯國
+    flag: 韋
+    color: "#317731"
+    kind: court
+    active: {from: "~0900", to: "~1215"}
+    note: "卡洛林系伯國。亞眠格只代表伯領周緣，核心在聖康坦。"
+  - id: eu.normandy
+    name: 諾曼第公國
+    flag: 諾
+    color: "#7AC945"
+    kind: court
+    active: {from: "0911", to: "1204-06"}
+    note: "1066 年之後與英格蘭時有共君，法國本土諾曼第 1204 年被法王兼併，英王一度再占時直接照實控。"
+  - id: eu.anjou
+    name: 安茹伯國
+    flag: 安茹
+    color: "#45AFC9"
+    kind: court
+    active: {from: "~0930", to: "1204"}
+    note: "1001 年的早期安茹伯國及金雀花家系，與 14–15 世紀瓦盧瓦－安茹領地分開。"
+  - id: eu.maine
+    name: 曼恩伯國
+    flag: 曼恩
+    color: "#3D4F6C"
+    kind: court
+    active: {from: "~0900", to: "1481"}
+    note: "沿用地區伯領，以 1453 年尚存的瓦盧瓦－安茹旁支作末期延續。中間由諾曼、金雀花與英軍掌權時另按當期實控。"
+  - id: eu.aquitaine
+    name: 阿基坦公國
+    flag: 阿基
+    color: "#D5826D"
+    kind: court
+    active: {from: "~0900", to: "1204"}
+    note: "以普瓦捷為核心的公國。12 世紀與英格蘭共君後依在地王室統治情況交接，後來英王直接控制殘餘加斯科涅時用英格蘭。"
+  - id: eu.gascony
+    name: 加斯科涅公國
+    flag: 加斯
+    color: "#9BBB86"
+    kind: court
+    active: {from: "~0864", to: "~1063"}
+    note: "獨立公系，11 世紀併入阿基坦。"
+  - id: eu.toulouse
+    name: 土魯斯伯國
+    flag: 土魯
+    color: "#6DD582"
+    kind: court
+    active: {from: "~0852", to: "1271-08"}
+    note: "南法重要伯國，末期伯夫婦無嗣，由法王接收。"
+  - id: eu.rouergue
+    name: 魯埃格伯領
+    flag: 魯埃
+    color: "#262682"
+    kind: court
+    active: {from: "~0800", to: "~1065"}
+    note: "土魯斯旁支及貝濟耶領地以同色簡化，11 世紀後由土魯斯及地方領主分承。"
+  - id: eu.roussillon
+    name: 魯西永伯國
+    flag: 魯西
+    color: "#BB9186"
+    kind: court
+    active: {from: "~0900", to: "1172"}
+    note: "加泰隆尼亞伯國，末代伯爵將其留給亞拉岡君主。"
+  - id: eu.flanders
+    name: 佛蘭德伯國
+    flag: 佛
+    color: "#6C3D4F"
+    kind: court
+    active: {from: "0862", to: "1384-01-30"}
+    note: "兩側領地先後受法王和皇帝封授，實際由同一位伯治理。1384 年納入勃艮第政治體系。"
+  - id: eu.brittany
+    name: 布列塔尼
+    flag: 布列
+    color: "#BB869B"
+    kind: court
+    active: {from: "~0845", to: "1532-08"}
+    note: "9 世紀王國階段至中世紀公爵領，同一地方政權脈絡。1532 年詔令正式與法國合一。"
+  - id: eu.burgundy-duchy
+    name: 勃艮第公國
+    flag: 勃公
+    color: "#A160B3"
+    kind: court
+    active: {from: "~0880", to: "1477-01-05"}
+    note: "11 世紀已有可自治的公爵領，1363 年轉瓦盧瓦系，1384 年起整合低地諸領。1477 年勃艮第本部分收回法國，低地與伯國後續轉哈布斯堡。"
+  - id: eu.arles
+    name: 勃艮第－亞爾勒王國
+    flag: 亞勒
+    color: "#C0D56D"
+    kind: court
+    active: {from: "0933", to: "1032-09-06"}
+    note: "上、下勃艮第王國於 933 年合一，末王逝世後併神聖羅馬帝國。與晚古代勃艮第王國及法蘭西公國分開。"
+  - id: eu.provence
+    name: 普羅旺斯伯國
+    flag: 普羅
+    color: "#AA3131"
+    kind: court
+    active: {from: "~0948", to: "1481-12"}
+    note: "1453 年普羅旺斯由瓦盧瓦－安茹家族治理，1481 年納入法國。尼斯 1388 年轉薩伏依。"
+  - id: eu.armagnac
+    name: 阿馬尼亞克伯國
+    flag: 阿馬
+    color: "#623D6C"
+    kind: court
+    active: {from: "~0960", to: "~1481"}
+    note: "以奧什附近為代表，15 世紀末遭法王收領。"
+  - id: eu.bourbon
+    name: 波旁公國
+    flag: 波旁
+    color: "#31AA31"
+    kind: court
+    active: {from: "1327-12", to: "1527"}
+    note: "以波旁內地和奧弗涅的部分領地代表，1527 年沒收結束公爵的實際自主。"
+  - id: eu.limoges
+    name: 利摩日子爵領
+    flag: 利摩
+    color: "#828226"
+    kind: court
+    active: {from: "~0887", to: "1607"}
+    note: "1460 年代以前由布列塔尼旁支掌握，後隨同一政權系統轉至阿爾布雷與納瓦拉王室，1607 年併入王領。"
+  - id: eu.savoy
+    name: 薩伏依
+    flag: 薩
+    color: "#7D6BCD"
+    kind: court
+    active: {from: "~1003", to: "1861-03-17"}
+    note: "早期伯國，1416 年升公國，1720 年依海牙安排取得薩丁尼亞王號，1861 年建立新義大利王國。"
+    identities:
+      - {from: "~1003", name: 薩伏依伯國, flag: 薩}
+      - {from: "1416-02-19", name: 薩伏依公國, flag: 薩}
+      - {from: "1720-08", name: 薩丁尼亞王國, flag: 薩}
+  - id: eu.genoa
+    name: 熱那亞共和國
+    flag: 熱
+    color: "#466C3D"
+    kind: court
+    active: {from: "~1099", to: "1797-06"}
+    note: "自治共和國與科西嘉等領地。1797 年利古里亞共和國及之後併法另依政權處理。"
+  - id: eu.lorraine
+    name: 洛林公國
+    flag: 洛
+    color: "#3D6C59"
+    kind: court
+    active: {from: "0959", to: "1766-02-23"}
+    note: "上洛林公國系統，16–17 世紀反覆被法占領，1766 年正式入法。"
+  - id: eu.hre
+    name: 神聖羅馬帝國
+    flag: 神
+    color: "#B99F62"
+    kind: court
+    active: {from: "0962-02-02", to: "1806-08-06"}
+    note: "以奧托一世加冕起算。小邦、主教領、自由市用帝國色，大邦按實際自主分色。西羅馬與帝國各自編號。"
+  - id: eu.german-minor
+    name: 德意志小邦
+    flag: 德小
+    color: "#AD9374"
+    kind: local
+    active: {from: "1806-07-12", to: "1871-01-01"}
+    note: "地圖統稱，收萊茵邦聯、德意志邦聯的未另分色小邦及過渡小邦。保留各地方政府的事實，從未有一個名叫德意志小邦的政府。"
+  - id: eu.austria
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active: {from: "0976", to: "1938-03-13"}
+    note: "從東部邊區至奧地利公國、哈布斯堡君主國、帝國、奧匈及戰間奧地利。13 世紀奧地利已有可辨的獨立軍政，哈布斯堡家族約 1282 年起據奧地利。1867–1918 共同行政部分續編於奧匈，詳見報告。"
+    identities:
+      - {from: "1156-09-17", name: 奧地利公國, flag: 奧}
+      - {from: "1453-01-06", name: 奧地利大公國, flag: 奧}
+      - {from: "1526-10-23", name: 哈布斯堡君主國, flag: 奧}
+      - {from: "1804-08-11", name: 奧地利帝國, flag: 奧}
+      - {from: "1867-06-08", name: 奧匈帝國, flag: 奧}
+      - {from: "1918-11-12", name: 德意志奧地利共和國, flag: 奧}
+      - {from: "1919-10-21", name: 奧地利共和國, flag: 奧}
+      - {from: "1934-05-01", name: 奧地利聯邦國, flag: 奧}
+  - id: eu.austria-postwar
+    name: 奧地利
+    flag: 奧
+    color: "#E98186"
+    kind: court
+    active: {from: "1945-04-27"}
+    note: "第二共和成立後有本國政府，1945 年接縫格用各軍事占領當局。1955 年條約生效後恢復完整主權畫色。"
+  - id: eu.bohemia
+    name: 波希米亞
+    flag: 波希
+    color: "#307C8C"
+    kind: court
+    active: {from: "~0870", to: "1526-10-23"}
+    note: "普熱米斯爾公國至王國，約 1000 年已能自行用兵，1212 年金璽確認王權。1526 年由哈布斯堡掌冠，1627 後中央直接整合更明顯。"
+  - id: eu.bavaria
+    name: 巴伐利亞
+    flag: 巴伐
+    color: "#51AADD"
+    kind: court
+    active: {from: "~0555", to: "1871-01-01"}
+    note: "早期公國和後續復置公國以地區治理線表示，1180 年維特爾斯巴赫掌權後分色，1623 年升選侯，1806 年升王國。"
+    identities:
+      - {from: "~0555", name: 巴伐利亞公國, flag: 巴伐}
+      - {from: "1623-02-25", name: 巴伐利亞選侯國, flag: 巴伐}
+      - {from: "1806-01-01", name: 巴伐利亞王國, flag: 巴伐}
+  - id: eu.saxony
+    name: 薩克森
+    flag: 薩克
+    color: "#CA7049"
+    kind: court
+    active: {from: "1423", to: "1871-01-01"}
+    note: "1423 年維滕家族獲選侯，為這裡的薩克森核心。舊部族公國、阿斯坎尼家系、1485 年分家的諸小邦另判。"
+    identities:
+      - {from: "1423-01-06", name: 薩克森選侯國, flag: 薩克}
+      - {from: "1806-12-11", name: 薩克森王國, flag: 薩克}
+  - id: eu.prussia
+    name: 布蘭登堡－普魯士
+    flag: 普
+    color: "#28328A"
+    kind: court
+    active: {from: "1157-06", to: "1871-01-01"}
+    note: "1157 年布蘭登堡邊區獨立行動。1618 年與普魯士公國共君，1657 年普魯士脫離波蘭宗主權，1701 年升王國。1871 後成聯邦內邦，接縫用德國。"
+    identities:
+      - {from: "1157-06", name: 布蘭登堡侯國, flag: 普}
+      - {from: "1618-08", name: 布蘭登堡－普魯士, flag: 普}
+      - {from: "1701-01-18", name: 普魯士王國, flag: 普}
+  - id: eu.hanover
+    name: 漢諾威
+    flag: 漢
+    color: "#D5D56D"
+    kind: court
+    active: {from: "1635-12", to: "1866-09-20"}
+    note: "1635 年卡倫貝格支系成立，1636 年以漢諾威為政治中心；1692 年授選侯，1708 年入選侯團，1814 年王國。1714–1837 與英國共君仍另色。"
+    identities:
+      - {from: "1635-12", name: 卡倫貝格公國, flag: 漢}
+      - {from: "1708", name: 漢諾威選侯國, flag: 漢}
+      - {from: "1814-10", name: 漢諾威王國, flag: 漢}
+  - id: eu.brunswick
+    name: 布倫瑞克
+    flag: 布瑞
+    color: "#6C4F3D"
+    kind: court
+    active: {from: "1235-08", to: "1871-01-01"}
+    note: "1235 年成帝國公國並多次兄弟分封，本表主要代表沃爾芬比特爾系及 1815 年公國；其他支系各看領地。"
+  - id: eu.hesse-kassel
+    name: 黑森－卡塞爾
+    flag: 黑卡
+    color: "#822626"
+    kind: court
+    active: {from: "1567", to: "1866-09-20"}
+    note: "1567 年黑森分家後有獨立統治，1803 年成選侯，1807–1813 年西發里亞佔領另色，1866 年普魯士兼併。"
+    identities:
+      - {from: "1803-05-15", name: 黑森選侯國, flag: 黑卡}
+  - id: eu.hesse-darmstadt
+    name: 黑森－達姆施塔特
+    flag: 黑達
+    color: "#96D56D"
+    kind: court
+    active: {from: "1567", to: "1871-01-01"}
+    note: "1567 年自黑森分家，1806 年成黑森大公國，1871 年後用德國聯邦色。"
+    identities:
+      - {from: "1806-08-13", name: 黑森大公國, flag: 黑達}
+  - id: eu.wurttemberg
+    name: 符騰堡
+    flag: 符
+    color: "#264B82"
+    kind: court
+    active: {from: "1083", to: "1871-01-01"}
+    note: "11 世紀起有伯爵，1495 年公國並已具自主行動，1806 年升王國，1871 年入帝國。"
+    identities:
+      - {from: "1083", name: 符騰堡伯國, flag: 符}
+      - {from: "1495-07-21", name: 符騰堡公國, flag: 符}
+      - {from: "1806-01-01", name: 符騰堡王國, flag: 符}
+  - id: eu.palatinate
+    name: 萊茵普法爾茨
+    flag: 普法
+    color: "#4545C9"
+    kind: court
+    active: {from: "1214", to: "1777-12-30"}
+    note: "自維特爾斯巴赫掌選侯核心起，1648 年恢復獨立選侯。1777 年與巴伐利亞同一選侯政府，1789 曼海姆格用巴伐利亞。"
+  - id: eu.swiss
+    name: 瑞士
+    flag: 瑞
+    color: "#6DD56D"
+    kind: court
+    active: {from: "~1291"}
+    note: "舊邦聯以獨立行動與共同領地分色，1648 年確認脫離帝國司法。1798 年赫爾維蒂共和另編，邦聯復建延續至聯邦國。"
+    identities:
+      - {from: "1848-09-12", name: 瑞士聯邦, flag: 瑞}
+  - id: eu.helvetic
+    name: 赫爾維蒂共和國
+    flag: 赫共
+    color: "#6DD56D"
+    kind: court
+    active: {from: "1798-04-12", to: "1803-02-19"}
+    note: "法國主導的中央集權式瑞士政體，與舊邦聯及 1803 年重建邦聯分開。"
+  - id: eu.grisons
+    name: 格勞賓登三同盟
+    flag: 格盟
+    color: "#6D82D5"
+    kind: court
+    active: {from: "1471", to: "1799"}
+    note: "三個山區同盟有自己的條約與政府，1799 年選擇加入赫爾維蒂共和。"
+  - id: eu.geneva
+    name: 日內瓦共和國
+    flag: 日瓦
+    color: "#31AA31"
+    kind: court
+    active: {from: "1536-05", to: "1798-04"}
+    note: "城市議會獨立治理，1798 年併法，1813 年末恢復，1815 年成瑞士邦。1453 年仍歸主教領。"
+  - id: eu.savoy-geneva
+    name: 日內瓦主教領
+    flag: 日主
+    color: "#B8C879"
+    kind: court
+    active: {from: "~1032", to: "1536-05"}
+    note: "以城內主教的世俗統治為準，薩伏依與主教在城及近郊權利交錯。"
+  - id: eu.papal
+    name: 教宗國
+    flag: 教
+    color: "#9B61BF"
+    kind: court
+    active: {from: "0756", to: "1870-09-20"}
+    note: "教宗持有世俗政權，遇 1798、1809、1849 等中斷依各期實控。阿維農和沃奈桑亦屬教宗，時期依各地交接。"
+  - id: eu.milan
+    name: 米蘭公國
+    flag: 米
+    color: "#D671AD"
+    kind: court
+    active: {from: "1395-09-05", to: "~1535-11"}
+    note: "維斯孔蒂至斯福爾扎。1535 年後西班牙哈布斯堡取得，後續歸西班牙或奧地利中央。"
+  - id: eu.venice
+    name: 威尼斯共和國
+    flag: 威
+    color: "#169885"
+    kind: court
+    active: {from: "~0812", to: "1797-05-12"}
+    note: "威尼斯城市自治早於 812 年，跨國條約後尤清楚。自行作戰並在 15 世紀建陸地領地，1797 年共和終結。"
+  - id: eu.florence
+    name: 佛羅倫斯－托斯卡尼
+    flag: 托
+    color: "#773131"
+    kind: court
+    active: {from: "~1115", to: "1859-04-27"}
+    note: "自治城市共和國，1532 年改公國，1569 年升大公國。哈布斯堡－洛林繼承仍有托斯卡尼政府。"
+    identities:
+      - {from: "~1115", name: 佛羅倫斯共和國, flag: 托}
+      - {from: "1532-04-27", name: 佛羅倫斯公國, flag: 佛羅}
+      - {from: "1569-08-27", name: 托斯卡尼大公國, flag: 托}
+  - id: eu.siena
+    name: 錫耶納共和國
+    flag: 錫
+    color: "#79C8A9"
+    kind: court
+    active: {from: "~1125", to: "1559-04-03"}
+    note: "1555 年主城陷落。蒙塔爾奇諾殘餘 1559 年結束。"
+  - id: eu.lucca
+    name: 盧卡
+    flag: 盧卡
+    color: "#382682"
+    kind: court
+    active: {from: "~1160", to: "1847-10-05"}
+    note: "自治共和政府、法國附庸公國與 1815 年公國按當期制度改名。1847 年轉托斯卡尼。"
+    identities:
+      - {from: "~1160", name: 盧卡共和國, flag: 盧卡}
+      - {from: "1805-06-23", name: 盧卡及皮翁比諾公國, flag: 盧卡}
+      - {from: "1815-06-09", name: 盧卡公國, flag: 盧卡}
+  - id: eu.ferrara
+    name: 費拉拉－摩德納
+    flag: 摩德
+    color: "#BB9186"
+    kind: court
+    active: {from: "~1264", to: "1859-06-11"}
+    note: "埃斯特家族 1264 年起掌費拉拉，1288 年掌摩德納。1598 年失費拉拉，保留摩德納。1796–1814 法國政權時土地另編。"
+    identities:
+      - {from: "~1264", name: 埃斯特領地, flag: 摩德}
+      - {from: "1598-01", name: 摩德納公國, flag: 摩德}
+  - id: eu.mantua
+    name: 曼圖亞
+    flag: 曼
+    color: "#86B1BB"
+    kind: court
+    active: {from: "1328-08", to: "1708"}
+    note: "貢扎加獨立軍政起算。1530 年公國，1708 年轉奧地利。"
+  - id: eu.parma
+    name: 帕爾馬公國
+    flag: 帕
+    color: "#82265D"
+    kind: court
+    active: {from: "1545-08", to: "1859-06"}
+    note: "由法爾內塞至波旁家族，哈布斯堡短治和拿破崙併入按實控，1814–15 復置，1859 年合併運動開始。"
+  - id: eu.naples
+    name: 那不勒斯王國
+    flag: 那
+    color: "#C0D56D"
+    kind: court
+    active: {from: "1282-03", to: "1816-12-08"}
+    note: "1282 年與西西里分離。1453 年阿方索五世共君而本地行政獨立。1504 年西班牙王室設總督，1713–34 奧地利、1734 波旁重建；1806 年本土拿破崙政權另編。"
+  - id: eu.sicily
+    name: 西西里王國
+    flag: 西西
+    color: "#3D3D6C"
+    kind: court
+    active: {from: "1130-12-25", to: "1816-12-08"}
+    note: "1282 年後專指島上王國，1409 年亞拉岡王室直轄。1713–1720 年薩伏依，1720–1734 年奧地利，1734 年與那不勒斯共君，1816 年正式合併。"
+  - id: eu.two-sicilies
+    name: 兩西西里王國
+    flag: 兩西
+    color: "#C0D56D"
+    kind: court
+    active: {from: "1816-12-08", to: "1861-03-17"}
+    note: "由那不勒斯與西西里兩個王國在 1816 年正式合併，1861 年納入義大利。"
+  - id: eu.sicily-emirate
+    name: 西西里埃米爾國
+    flag: 西埃
+    color: "#6DD5C0"
+    kind: court
+    active: {from: "~0948", to: "~1091"}
+    note: "卡爾比德家族保有地方軍政，11 世紀割據及諾曼征服按年份逐地接。"
+  - id: eu.benevento
+    name: 貝內文托
+    flag: 貝
+    color: "#D56DC0"
+    kind: court
+    active: {from: "~0570", to: "1077"}
+    note: "倫巴底公國，774 年後稱親王國，1077 年教宗接管城區。部分舊領早已分離。"
+  - id: eu.salerno
+    name: 薩萊諾親王國
+    flag: 薩萊
+    color: "#263882"
+    kind: court
+    active: {from: "0849", to: "1077"}
+    note: "從貝內文托分出，諾曼人 1076–77 年征服。"
+  - id: eu.capua
+    name: 卡普阿親王國
+    flag: 卡普
+    color: "#268226"
+    kind: court
+    active: {from: "0900", to: "1156"}
+    note: "倫巴底與後來的諾曼親王，12 世紀逐步併入西西里王權。"
+  - id: eu.naples-duchy
+    name: 那不勒斯公國
+    flag: 那公
+    color: "#6D82D5"
+    kind: court
+    active: {from: "~0840", to: "1137"}
+    note: "9 世紀以來享高度自主，1137 年被諾曼西西里征服。與後來的那不勒斯王國另編。"
+  - id: eu.logudoro
+    name: 洛古多羅
+    flag: 洛古
+    color: "#5D8226"
+    kind: court
+    active: {from: "~0950", to: "~1259"}
+    note: "薩丁尼亞北部的地方王國，早期起點是約略值。"
+  - id: eu.cagliari
+    name: 卡利亞里
+    flag: 卡利
+    color: "#79A9C8"
+    kind: court
+    active: {from: "~0950", to: "1258"}
+    note: "薩丁尼亞南部的地方王國，早期起點是約略值。"
+  - id: eu.lombardy-venetia
+    name: 倫巴底－威尼西亞王國
+    flag: 倫威
+    color: "#6DD5C0"
+    kind: court
+    active: {from: "1815-04-07", to: "1866-10-03"}
+    note: "奧地利帝國冠領，按任務另標出共同政府與總督層級。1859 年失大部分倫巴底，1866 年失威尼西亞。"
+  - id: eu.italy
+    name: 義大利
+    flag: 意
+    color: "#63A456"
+    kind: court
+    active: {from: "1861-03-17"}
+    note: "薩丁尼亞政府主導統一，建國後另編。1946 年君主制轉共和，國家沿用同一 ID。"
+    identities:
+      - {from: "1861-03-17", name: 義大利王國, flag: 意}
+      - {from: "1946-06-02", name: 義大利共和國, flag: 意}
+  - id: eu.italian-social
+    name: 義大利社會共和國
+    flag: 義社
+    color: "#6DD596"
+    kind: court
+    active: {from: "1943-09-23", to: "1945-04-25"}
+    note: "德國支持的北義並立政權，與南方義大利政府分色。"
+  - id: eu.hungary
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active: {from: "~1000-12", to: "1526-08-29"}
+    note: "伊什特萬加冕採約 1000 年聖誕節，另有 1001 年元旦說。1526 年後王家匈牙利入哈布斯堡體系、東方王國後成外西凡尼亞。"
+  - id: eu.hungary-modern
+    name: 匈牙利
+    flag: 匈
+    color: "#B75978"
+    kind: court
+    active: {from: "1918-11-16"}
+    note: "奧匈解體後單獨建國，1919 年匈牙利蘇維埃共和政權短暫並立時可另編。"
+  - id: eu.transylvania
+    name: 外西凡尼亞
+    flag: 外西
+    color: "#8ACA49"
+    kind: court
+    active: {from: "1526-11", to: "1711-04-29"}
+    note: "從東匈牙利王國至外西凡尼亞親王國，1570 年施派爾條約改稱。1691 年開始哈布斯堡常態管制，拉科齊起事後自治軍政結束。"
+    identities:
+      - {from: "1526-11", name: 東匈牙利王國, flag: 外西}
+      - {from: "1570-08-16", name: 外西凡尼亞親王國, flag: 外西}
+  - id: eu.croatia
+    name: 克羅埃西亞王國
+    flag: 克羅
+    color: "#822626"
+    kind: court
+    active: {from: "~0925", to: "1102"}
+    note: "1102 年與匈牙利共君，王國身分保留。在沒有獨立外政軍政的階段以掌中央權的政權色表示。"
+  - id: eu.poland
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active: {from: "~0960", to: "1569-07-01"}
+    note: "皮雅斯特政權始期至盧布林聯合。1025 年正式加冕，王國階段有分裂與復合。雅蓋隆共主期仍維持本國機構。"
+    identities:
+      - {from: "~0960", name: 波蘭公國, flag: 波}
+  - id: eu.lithuania
+    name: 立陶宛大公國
+    flag: 立
+    color: "#D5D56D"
+    kind: court
+    active: {from: "~1236", to: "1569-07-01"}
+    note: "明道加斯建立核心，1386 年起與波蘭多次共君，1569 年前另有軍隊、行政與邊界。"
+  - id: eu.commonwealth
+    name: 波蘭立陶宛聯邦
+    flag: 波立
+    color: "#B56EB6"
+    kind: court
+    active: {from: "1569-07-01", to: "1795-10-24"}
+    note: "共同選王、國會和對外決策，接縫用聯邦色。兩邊軍隊、財政、法律仍分立，兩人民族憲法改革依時期說明。"
+  - id: eu.congress-poland
+    name: 波蘭會議王國
+    flag: 會波
+    color: "#E094AB"
+    kind: court
+    active: {from: "1815-06-09", to: "1832-02-26"}
+    note: "與俄羅斯共君，1815 年憲法、政府和軍隊分立。1832 年組織法取代憲法並撤本軍之後用俄羅斯色。"
+  - id: eu.cracow
+    name: 克拉科夫自由市
+    flag: 克拉
+    color: "#268226"
+    kind: court
+    active: {from: "1815-06-09", to: "1846-11-16"}
+    note: "維也納議定受三國保護的自治城市，1846 年由奧地利吞併。"
+  - id: eu.poland-modern
+    name: 波蘭
+    flag: 波
+    color: "#E094AB"
+    kind: court
+    active: {from: "1918-11-11"}
+    note: "現代獨立國家。1939 年本土分占、流亡政府續存，1945 年境內臨時民族團結政府接手。以國家延續標 ID，政府改組由身份或註記表達。"
+  - id: eu.poland-exile
+    name: 波蘭流亡政府
+    flag: 波流
+    color: "#3D6C46"
+    kind: court
+    active: {from: "1939-09-30", to: "1990-12-22"}
+    note: "境外政府延續戰前憲政線，1945 年臨時民族團結政府控制本土；有必要描出並立機關時用此 ID。"
+  - id: eu.lithuania-modern
+    name: 立陶宛
+    flag: 立
+    color: "#D5D56D"
+    kind: court
+    active: {from: "1918-02-16"}
+    note: "1940 年由蘇聯占領並併入，接縫按實控用蘇聯。1990 年宣布恢復獨立，沿用現代立陶宛 ID。"
+  - id: eu.estonia
+    name: 愛沙尼亞
+    flag: 愛沙
+    color: "#D56DC0"
+    kind: court
+    active: {from: "1918-02-24"}
+    note: "1940 年由蘇聯占領並併入，1941–44 年德軍占領，1991 年恢復獨立。"
+  - id: eu.latvia
+    name: 拉脫維亞
+    flag: 拉
+    color: "#D56DAB"
+    kind: court
+    active: {from: "1918-11-18"}
+    note: "1940 年由蘇聯占領並併入，1941–44 年德軍占領，1991 年恢復獨立。"
+  - id: eu.teutonic
+    name: 條頓騎士團國
+    flag: 條
+    color: "#6DD5D5"
+    kind: court
+    active: {from: "~1230", to: "1525-04-10"}
+    note: "普魯士軍事修會國家，1466 年成波蘭封臣，1525 年改為世俗普魯士公國。"
+  - id: eu.ducal-prussia
+    name: 普魯士公國
+    flag: 普公
+    color: "#268226"
+    kind: court
+    active: {from: "1525-04-10", to: "1618"}
+    note: "1525 年世俗化，1618 年由布蘭登堡選侯繼承。波蘭宗主權至 1657 年。"
+  - id: eu.livonia
+    name: 利沃尼亞邦聯
+    flag: 利
+    color: "#822626"
+    kind: court
+    active: {from: "~1237", to: "1561-11-28"}
+    note: "騎士團、各主教領和里加共同區域色，實際各有治理，1561–62 年解體。"
+  - id: eu.courland
+    name: 庫爾蘭公國
+    flag: 庫
+    color: "#6DD5C0"
+    kind: court
+    active: {from: "1561-11-28", to: "1795-03-28"}
+    note: "利沃尼亞修會領改世俗公國，波蘭立陶宛宗主之下有自家統治者與軍政，1795 年併俄。"
+  - id: eu.rus
+    name: 基輔羅斯
+    flag: 羅斯
+    color: "#7499C1"
+    kind: court
+    active: {from: "~0882", to: "~1240"}
+    note: "10–11 世紀以基輔王統統攝，12 世紀各地逐步自主。1240 年基輔被蒙古攻取作總稱終點。"
+  - id: eu.novgorod
+    name: 諾夫哥羅德共和國
+    flag: 諾城
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "1136", to: "1478-01"}
+    note: "1136 年自治制度明確，1478 年併莫斯科。"
+  - id: eu.pskov
+    name: 普斯科夫共和國
+    flag: 普城
+    color: "#45C945"
+    kind: court
+    active: {from: "1348", to: "1510-01"}
+    note: "1348 年取得明確自治地位，1510 年併莫斯科。"
+  - id: eu.tver
+    name: 特維爾大公國
+    flag: 特
+    color: "#C88979"
+    kind: court
+    active: {from: "~1247", to: "1485-09"}
+    note: "以獨立軍政自羅斯分出，1485 年併莫斯科。"
+  - id: eu.ryazan
+    name: 梁贊大公國
+    flag: 梁
+    color: "#45C9AF"
+    kind: court
+    active: {from: "~1129", to: "1521"}
+    note: "自羅斯分出，保有自己的領主至被莫斯科吞併。"
+  - id: eu.vladimir
+    name: 弗拉基米爾大公國
+    flag: 弗
+    color: "#AA31AA"
+    kind: court
+    active: {from: "1157", to: "1363"}
+    note: "東北羅斯的王位中心。14 世紀大公稱號多次爭奪，1360 年代後由莫斯科掌握。"
+  - id: eu.galicia-volhynia
+    name: 加利西亞－沃里尼亞
+    flag: 加沃
+    color: "#C06DD5"
+    kind: court
+    active: {from: "1199", to: "1340"}
+    note: "羅斯西南政權，末王 1340 年死後分由波蘭、立陶宛與地方軍政爭奪。"
+  - id: eu.russia
+    name: 俄羅斯
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active: {from: "~1263", to: "1917-10-25"}
+    note: "莫斯科公國至大公國、沙皇國、帝國和 1917 年臨時政府延續中央機關，10 月革命另編。"
+    identities:
+      - {from: "~1263", name: 莫斯科大公國, flag: 俄}
+      - {from: "1547-01-16", name: 俄羅斯沙皇國, flag: 俄}
+      - {from: "1721-10-22", name: 俄羅斯帝國, flag: 俄}
+      - {from: "1917-09-01", name: 俄羅斯共和國, flag: 俄}
+  - id: eu.russian-sfsr
+    name: 蘇維埃俄羅斯
+    flag: 蘇俄
+    color: "#6D6DD5"
+    kind: court
+    active: {from: "1917-10-25", to: "1922-12-30"}
+    note: "革命後的蘇維埃政府。加入蘇聯時共和國繼續存在，聯盟統治範圍用 eu.ussr。"
+  - id: eu.ussr
+    name: 蘇聯
+    flag: 蘇
+    color: "#8E1F2B"
+    kind: court
+    active: {from: "1922-12-30", to: "1991-12-26"}
+    note: "聯邦條約創立，1991 年聯邦解體。1945 年國境含併入的波羅的海三國，海外軍事占區另編。"
+  - id: eu.russian-federation
+    name: 俄羅斯聯邦
+    flag: 俄
+    color: "#33784B"
+    kind: court
+    active: {from: "1991-12-25"}
+    note: "由蘇聯的俄羅斯共和國接續，按 1991 年更名起算。承接蘇聯部分國際地位，地圖另編。"
+  - id: eu.golden-horde
+    name: 金帳汗國
+    flag: 金帳
+    color: "#827026"
+    kind: court
+    active: {from: "~1242", to: "1502"}
+    note: "蒙古西部汗國，15 世紀分出克里米亞、喀山等。1502 年大帳汗國覆亡。"
+  - id: eu.great-horde
+    name: 大帳汗國
+    flag: 大帳
+    color: "#D56DD5"
+    kind: court
+    active: {from: "~1459", to: "1502"}
+    note: "金帳晚期的核心繼承政權。1453 年仍使用金帳汗國色；15 世紀後半單獨建檔時用本 ID。"
+  - id: eu.crimea
+    name: 克里米亞汗國
+    flag: 克汗
+    color: "#34B2B2"
+    kind: court
+    active: {from: "~1441", to: "1783-04-19"}
+    note: "哈吉・格來建立汗國。1475 年後接受鄂圖曼宗主權，汗國本部保有軍政，港口直轄地分開著色。"
+  - id: eu.kazan
+    name: 喀山汗國
+    flag: 喀
+    color: "#6D6DD5"
+    kind: court
+    active: {from: "1438", to: "1552-10"}
+    note: "金帳分出的汗國，1552 年莫斯科征服。"
+  - id: eu.astrakhan
+    name: 阿斯特拉罕汗國
+    flag: 阿斯
+    color: "#AAAA31"
+    kind: court
+    active: {from: "~1466", to: "1556"}
+    note: "金帳分出的汗國，1556 年俄羅斯併入。"
+  - id: eu.nogai
+    name: 諾蓋汗國
+    flag: 諾蓋
+    color: "#4594C9"
+    kind: court
+    active: {from: "~1440", to: "~1634"}
+    note: "大諾蓋聯盟於 17 世紀前葉解體，西移各支可在克里米亞宗主下另編。"
+  - id: eu.nogai-small
+    name: 小諾蓋汗國
+    flag: 小諾
+    color: "#45C945"
+    kind: court
+    active: {from: "~1557", to: "~1770"}
+    note: "諾蓋分支往庫班河及黑海北岸遷移，與克里米亞汗國有宗主關係，各支控制依時期。"
+  - id: eu.kalmyk
+    name: 卡爾梅克汗國
+    flag: 卡梅
+    color: "#C9C945"
+    kind: court
+    active: {from: "~1630", to: "1771"}
+    note: "伏爾加下游汗國，1771 年大移徙後遭俄國撤銷。"
+  - id: eu.kazakh
+    name: 哈薩克汗國
+    flag: 哈
+    color: "#AB6DD5"
+    kind: court
+    active: {from: "~1465", to: "~1847"}
+    note: "早期統一，後分三玉茲，19 世紀各地先後被俄羅斯收編。"
+  - id: eu.volga-bulgaria
+    name: 伏爾加保加爾
+    flag: 伏保
+    color: "#AA6231"
+    kind: court
+    active: {from: "~0900", to: "1236"}
+    note: "伏爾加河商業和軍政中心，922 年正式採伊斯蘭教，1236 年被蒙古征服。"
+  - id: eu.pechenegs
+    name: 佩切涅格聯盟
+    flag: 佩
+    color: "#3131AA"
+    kind: court
+    active: {from: "~0890", to: "1091-04-29"}
+    note: "只在可辨軍政中心的期間選擇著色，遊牧範圍仍以族群光暈處理。"
+  - id: eu.kimek
+    name: 基馬克－欽察汗國
+    flag: 基欽
+    color: "#5D2682"
+    kind: court
+    active: {from: "~0840", to: "~1050"}
+    note: "草原支系界線粗略，只在有汗權核心的格取色。"
+  - id: eu.bulgaria-first
+    name: 保加利亞第一帝國
+    flag: 保一
+    color: "#86B234"
+    kind: court
+    active: {from: "0681", to: "1018"}
+    note: "第一次保加利亞帝國被東羅馬征服後結束。"
+  - id: eu.bulgaria-second
+    name: 保加利亞第二帝國
+    flag: 保二
+    color: "#86B234"
+    kind: court
+    active: {from: "1185", to: "1396"}
+    note: "阿森王朝起義後建立新的國家，鄂圖曼併入約以 1396 年算。"
+  - id: eu.bulgaria
+    name: 保加利亞
+    flag: 保
+    color: "#86B234"
+    kind: court
+    active: {from: "1878-07-13"}
+    note: "柏林條約下自治公國，控制範圍按當期軍政，1908 年宣布獨立王國，1946 年共和。"
+    identities:
+      - {from: "1908-09-22", name: 保加利亞王國, flag: 保}
+      - {from: "1946-09-15", name: 保加利亞人民共和國, flag: 保}
+      - {from: "1990-11-15", name: 保加利亞共和國, flag: 保}
+  - id: eu.serbia-medieval
+    name: 塞爾維亞中世紀政權
+    flag: 塞古
+    color: "#D56DD5"
+    kind: court
+    active: {from: "~1217", to: "1459-06-20"}
+    note: "王國、帝國、拉扎爾的摩拉瓦塞爾維亞及繼承的專制公國。內部分裂各按當期實控處理。"
+  - id: eu.bosnia
+    name: 波士尼亞中世紀政權
+    flag: 波士
+    color: "#6D82D5"
+    kind: court
+    active: {from: "~1154", to: "1463"}
+    note: "波士尼亞督軍領至 1377 年王國，1463 年中心被鄂圖曼征服。"
+  - id: eu.ragusa
+    name: 拉古薩共和國
+    flag: 拉古
+    color: "#D56D96"
+    kind: court
+    active: {from: "1358-06-27", to: "1808-01-31"}
+    note: "1358 年後自主外交較清楚，後向鄂圖曼納貢仍有政府，1808 年法軍撤共和。"
+  - id: eu.wallachia
+    name: 瓦拉幾亞
+    flag: 瓦
+    color: "#6DC0D5"
+    kind: court
+    active: {from: "~1330", to: "1862-02-05"}
+    note: "1330 年確立實際自主。鄂圖曼宗主下仍有本地政府，1859 共君，1862 合併政府後用羅馬尼亞。"
+  - id: eu.moldavia
+    name: 摩爾達維亞
+    flag: 摩
+    color: "#4D34B2"
+    kind: court
+    active: {from: "~1359", to: "1862-02-05"}
+    note: "約 1359 年確立自主，鄂圖曼宗主下仍有本國政府，1859 共君，1862 合併政府後用羅馬尼亞。"
+  - id: eu.romania
+    name: 羅馬尼亞
+    flag: 羅
+    color: "#8A6328"
+    kind: court
+    active: {from: "1862-02-05"}
+    note: "1862 年兩邦政府合一。1877 宣告獨立、1878 條約確認，1881 王國，1947 共和。"
+    identities:
+      - {from: "1862-02-05", name: 摩爾達維亞與瓦拉幾亞聯合公國, flag: 羅}
+      - {from: "1881-03-14", name: 羅馬尼亞王國, flag: 羅}
+      - {from: "1947-12-30", name: 羅馬尼亞人民共和國, flag: 羅}
+      - {from: "1965-08-21", name: 羅馬尼亞社會主義共和國, flag: 羅}
+      - {from: "1989-12-22", name: 羅馬尼亞, flag: 羅}
+  - id: eu.serbia
+    name: 塞爾維亞
+    flag: 塞
+    color: "#D56DD5"
+    kind: court
+    active: {from: "1815", to: "1918-12-01"}
+    note: "第二次起事後逐步建立本國軍政，1830 承認自治，1878 承認獨立，1882 王國。1918 年組成新南斯拉夫國家。"
+    identities:
+      - {from: "1815", name: 塞爾維亞自治政權, flag: 塞}
+      - {from: "1830-08", name: 塞爾維亞公國, flag: 塞}
+      - {from: "1882-02-22", name: 塞爾維亞王國, flag: 塞}
+  - id: eu.montenegro
+    name: 蒙特內哥羅
+    flag: 蒙
+    color: "#6DD5D5"
+    kind: court
+    active: {from: "~1697", to: "1918-11"}
+    note: "自采蒂涅主教政權至公國、王國，1878 年承認獨立。1918 年加入塞國的程序有爭議，其後用南斯拉夫國家色。"
+  - id: eu.albania-modern
+    name: 阿爾巴尼亞
+    flag: 阿
+    color: "#82264B"
+    kind: court
+    active: {from: "1912-11-28"}
+    note: "1912 宣告獨立，1913 列強認可，1914 年3月威廉親王抵任。內戰、外軍占領以當期實控為準。"
+    identities:
+      - {from: "1912-11-28", name: 阿爾巴尼亞公國, flag: 阿}
+  - id: eu.albania-league
+    name: 萊什聯盟
+    flag: 萊什
+    color: "#82264B"
+    kind: court
+    active: {from: "1444-03-02", to: "~1479"}
+    note: "以史坎德培時期的地方領主聯盟為準，核心防區有自治軍政。"
+  - id: eu.yugoslavia
+    name: 南斯拉夫
+    flag: 南
+    color: "#79569A"
+    kind: court
+    active: {from: "1918-12-01", to: "~1992-04"}
+    note: "塞爾維亞人、克羅埃西亞人與斯洛維尼亞人王國、南斯拉夫王國至二戰後聯邦。1941–45 實控分裂時各自著色，1992 年新聯邦另編。"
+    identities:
+      - {from: "1918-12-01", name: 塞爾維亞人、克羅埃西亞人與斯洛維尼亞人王國, flag: 南}
+      - {from: "1929-10-03", name: 南斯拉夫王國, flag: 南}
+      - {from: "1945-03-07", name: 民主聯邦南斯拉夫, flag: 南}
+      - {from: "1945-11-29", name: 南斯拉夫聯邦人民共和國, flag: 南}
+      - {from: "1963-04-07", name: 南斯拉夫社會主義聯邦共和國, flag: 南}
+  - id: eu.yugoslavia-fr
+    name: 南斯拉夫聯盟共和國
+    flag: 南盟
+    color: "#79569A"
+    kind: court
+    active: {from: "1992-04-27"}
+    note: "由塞爾維亞、蒙特內哥羅組成，與舊南斯拉夫聯邦另編。"
+  - id: eu.greece
+    name: 希臘
+    flag: 希
+    color: "#407DD8"
+    kind: court
+    active: {from: "1830-02-03"}
+    note: "倫敦議定書承認獨立，1832 年王國，1924–35 共和及 1974 年後共和，各按國號改稱。"
+    identities:
+      - {from: "1832-07-21", name: 希臘王國, flag: 希}
+      - {from: "1924-03-25", name: 希臘共和國, flag: 希}
+      - {from: "1935-11-03", name: 希臘王國, flag: 希}
+      - {from: "1974-12-08", name: 希臘共和國, flag: 希}
+  - id: eu.ionian
+    name: 伊奧尼亞群島合眾國
+    flag: 伊奧
+    color: "#6DD596"
+    kind: court
+    active: {from: "1815-11-05", to: "1864-05-21"}
+    note: "巴黎條約下英國保護的自治政體，行政交接有時差，1815 年接縫採新安排。"
+  - id: eu.septinsular
+    name: 七島共和國
+    flag: 七島
+    color: "#6DD596"
+    kind: court
+    active: {from: "1800-03-21", to: "1807-07"}
+    note: "俄鄂保護下的自治政府，1807 年失於法軍，與後來英國保護的群島合眾國分開。"
+  - id: eu.ottoman
+    name: 鄂圖曼
+    flag: 鄂
+    color: "#8A5428"
+    kind: court
+    active: {from: "~1299", to: "1922-11-01"}
+    note: "從安納托利亞侯國到帝國，宗主國與直接省治分開。1922 年廢蘇丹制，安卡拉政府另編。"
+  - id: eu.turkey
+    name: 土耳其
+    flag: 土
+    color: "#8A6328"
+    kind: court
+    active: {from: "1920-04-23"}
+    note: "安卡拉大國民議會政府與蘇丹政府並立，自 1923 年改共和國。"
+    identities:
+      - {from: "1920-04-23", name: 土耳其大國民議會政府, flag: 土}
+      - {from: "1923-10-29", name: 土耳其共和國, flag: 土}
+  - id: eu.trebizond
+    name: 特拉比松帝國
+    flag: 特拉
+    color: "#3149AA"
+    kind: court
+    active: {from: "1204-04", to: "1461-08-15"}
+    note: "1204 年起在黑海南岸自行統治，1461 年歸鄂圖曼。"
+  - id: eu.epirus-medieval
+    name: 伊庇魯斯專制國
+    flag: 伊庇
+    color: "#AFE094"
+    kind: court
+    active: {from: "~1205", to: "1479"}
+    note: "多次換王室並曾喪失自主，15 世紀後期失最後島嶼。"
+  - id: eu.theodoro
+    name: 狄奧多羅親王國
+    flag: 狄
+    color: "#82D56D"
+    kind: court
+    active: {from: "~1300", to: "1475-12"}
+    note: "克里米亞山區與港口，自行治理至鄂圖曼攻陷曼古普。"
+  - id: eu.athens-duchy
+    name: 雅典公國
+    flag: 雅
+    color: "#AAAA31"
+    kind: court
+    active: {from: "1205", to: "1458-06"}
+    note: "由十字軍後的諸王朝治理。1456 年城區落入鄂圖曼，衛城延至 1458 年。"
+  - id: eu.hospital
+    name: 醫院騎士團
+    flag: 醫
+    color: "#6D96D5"
+    kind: court
+    active: {from: "1309", to: "1798-06-12"}
+    note: "以羅德島為主要領地，1522 年失，1530 年移馬爾他。僅有領地時上色。"
+  - id: eu.cyprus-medieval
+    name: 賽普勒斯王國
+    flag: 賽
+    color: "#D5966D"
+    kind: court
+    active: {from: "1192", to: "1489-02-26"}
+    note: "呂西尼昂王國至卡特琳娜割讓威尼斯。法馬古斯塔 1373–1464 年由熱那亞掌控。"
+  - id: eu.cyprus
+    name: 賽普勒斯
+    flag: 賽
+    color: "#D5966D"
+    kind: court
+    active: {from: "1960-08-16"}
+    note: "從英國殖民統治獨立。1974 年後按實控處理北部，英軍基地小於格幅。"
+  - id: eu.cyprus-north
+    name: 北賽普勒斯
+    flag: 北賽
+    color: "#6D6DD5"
+    kind: court
+    active: {from: "1975-02-13"}
+    note: "1975 年北部事實政府，1983 年宣布建立土耳其共和國。以地理中性稱呼呈現實際行政。"
+  - id: eu.karaman
+    name: 卡拉曼侯國
+    flag: 卡曼
+    color: "#ABD56D"
+    kind: court
+    active: {from: "~1250", to: "~1487"}
+    note: "安納托利亞侯國，核心 1468 年後陸續被鄂圖曼接收。"
+  - id: eu.candar
+    name: 詹達爾侯國
+    flag: 詹
+    color: "#966DD5"
+    kind: court
+    active: {from: "~1291", to: "1461"}
+    note: "卡斯塔莫努、錫諾普一帶侯國，1461 年被鄂圖曼併入。"
+  - id: eu.ramadan
+    name: 拉馬贊侯國
+    flag: 拉贊
+    color: "#3D626C"
+    kind: court
+    active: {from: "~1352", to: "1608"}
+    note: "奇里乞亞侯國，先依馬木路克，16 世紀後在鄂圖曼下保留世襲地方統治至 1608 年。"
+  - id: eu.mamluk
+    name: 馬木路克蘇丹國
+    flag: 馬木
+    color: "#6DD5C0"
+    kind: court
+    active: {from: "1250-05", to: "1517-01"}
+    note: "埃及及敘利亞的軍事王朝，1517 年軍政併入鄂圖曼。"
+  - id: eu.ayyubid
+    name: 阿尤布王朝
+    flag: 阿尤
+    color: "#6DD56D"
+    kind: court
+    active: {from: "1171-09", to: "1260"}
+    note: "埃及 1250 年改朝，敘利亞主要中央政權 1260 年結束，哈馬旁支至 1341 年。"
+  - id: eu.fatimid
+    name: 法提瑪哈里發國
+    flag: 法提
+    color: "#D29B32"
+    kind: court
+    active: {from: "0909", to: "1171-09"}
+    note: "從易弗里基亞至埃及、近東。北非齊里自治後分色。"
+  - id: eu.zirid
+    name: 齊里王朝
+    flag: 齊里
+    color: "#6DD56D"
+    kind: court
+    active: {from: "0972", to: "1148"}
+    note: "法提瑪遷埃及後控制易弗里基亞。常以 1040 年代改宗主記正式切割，1001 年按自有軍政分色。"
+  - id: eu.hammadid
+    name: 哈馬德王朝
+    flag: 哈馬
+    color: "#C06DD5"
+    kind: court
+    active: {from: "1014", to: "1152"}
+    note: "由齊里家族分出，在今阿爾及利亞有獨立地方軍政，後為穆瓦希德納入。"
+  - id: eu.idrisid
+    name: 伊德里斯王朝
+    flag: 伊德
+    color: "#966DD5"
+    kind: court
+    active: {from: "0788", to: "0985"}
+    note: "摩洛哥早期王朝，約 1001 時已失中央核心。"
+  - id: eu.maghrawa
+    name: 馬格拉瓦諸領
+    flag: 馬格
+    color: "#45C994"
+    kind: court
+    active: {from: "~0987", to: "~1070"}
+    note: "非斯一帶澤納塔統治者，有時向哥多華納貢。西格勒馬薩等不同支系個別處理。"
+  - id: eu.banu-ifran
+    name: 巴努伊夫蘭
+    flag: 伊夫
+    color: "#6C593D"
+    kind: court
+    active: {from: "~0955", to: "~1059"}
+    note: "澤納塔集團，主要取摩洛哥西北與特萊姆森可辨地方政權。"
+  - id: eu.barghawata
+    name: 巴爾加瓦塔
+    flag: 巴瓦
+    color: "#C94560"
+    kind: court
+    active: {from: "~0744", to: "~1148"}
+    note: "摩洛哥大西洋平原政權，與近郊各澤納塔政權畫界不確。"
+  - id: eu.almoravid
+    name: 穆拉比特王朝
+    flag: 穆拉
+    color: "#C0D56D"
+    kind: court
+    active: {from: "~1040", to: "1147-03"}
+    note: "北非和伊比利建立王朝，1147 年失馬拉喀什。巴利亞利殘餘依地方政權另列。"
+  - id: eu.almohad
+    name: 穆瓦希德王朝
+    flag: 穆瓦
+    color: "#D56DAB"
+    kind: court
+    active: {from: "~1121", to: "1269"}
+    note: "先控制摩洛哥，再及北非和伊比利，1269 年馬拉喀什陷落。"
+  - id: eu.marinid
+    name: 馬林王朝
+    flag: 馬林
+    color: "#268226"
+    kind: court
+    active: {from: "~1244", to: "1465"}
+    note: "摩洛哥王朝末段瓦塔斯實掌宰相職。1465 年末王死，1472 後瓦塔斯另色。"
+  - id: eu.wattasid
+    name: 瓦塔斯王朝
+    flag: 瓦塔
+    color: "#D6CC71"
+    kind: court
+    active: {from: "1472", to: "1554"}
+    note: "非斯王朝，短暫復辟後終於薩阿德。"
+  - id: eu.zayyanid
+    name: 宰揚王朝
+    flag: 宰
+    color: "#79C8C8"
+    kind: court
+    active: {from: "1235", to: "~1556"}
+    note: "以特萊姆森為中心，後期與西班牙、鄂圖曼反覆角力，最終納入阿爾及爾。"
+  - id: eu.hafsid
+    name: 哈夫斯王朝
+    flag: 哈夫
+    color: "#D5826D"
+    kind: court
+    active: {from: "1229", to: "1574-09"}
+    note: "主要控制突尼斯，鄂圖曼和西班牙一度占海港，1574 年滅。"
+  - id: eu.saadi
+    name: 薩阿德王朝
+    flag: 薩阿
+    color: "#D56DD5"
+    kind: court
+    active: {from: "~1510", to: "1659"}
+    note: "自摩洛哥南部興起，1554 年最終取得非斯。17 世紀北部已分立，末王 1659 年死。"
+  - id: eu.dila
+    name: 迪拉政權
+    flag: 迪
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "~1641", to: "1668"}
+    note: "迪拉宗教聯盟控制非斯等地，後由阿拉維王朝降服。"
+  - id: eu.sala
+    name: 薩累共和國
+    flag: 薩累
+    color: "#268226"
+    kind: court
+    active: {from: "~1627", to: "1666"}
+    note: "布雷格雷格河口軍政共同體，沿岸一格以河口代表。"
+  - id: eu.morocco
+    name: 摩洛哥（阿拉維王朝）
+    flag: 摩國
+    color: "#B97937"
+    kind: court
+    active: {from: "~1666"}
+    note: "1660 年代完成北部統一。1912–1956 保護國時期按實際法西行政，丹吉爾 1920 年代後另看國際區。"
+  - id: eu.algiers
+    name: 阿爾及爾攝政領
+    flag: 阿攝
+    color: "#6C3D4F"
+    kind: court
+    active: {from: "1518", to: "1830-07-05"}
+    note: "鄂圖曼宗主下晚期有自治軍政。奧蘭 1509–1708 與 1732–1792 年西班牙駐治。"
+  - id: eu.tunis
+    name: 突尼斯自治政權
+    flag: 突
+    color: "#D56DAB"
+    kind: court
+    active: {from: "~1591", to: "1881-05-12"}
+    note: "代伊與貝伊取得實權後獨立處理，1705 年侯賽因王朝，1881 年法國保護政府以法色。"
+  - id: eu.tripoli
+    name: 的黎波里攝政領
+    flag: 的黎
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "~1711", to: "1835-05"}
+    note: "卡拉曼里王朝地方政府，酋長實際控制程度不一，1835 年恢復鄂圖曼直接行政。"
+  - id: eu.egypt
+    name: 埃及
+    flag: 埃
+    color: "#BE8844"
+    kind: court
+    active: {from: "1805-07-09"}
+    note: "穆罕默德・阿里王朝自治至英占、埃及王國、共和。1882–1922 年接縫依英國對軍隊與政府的主導程度著色，1950 年代蘇伊士駐軍小於格幅。"
+    identities:
+      - {from: "1805-07-09", name: 埃及自治政權, flag: 埃}
+      - {from: "1922-03-15", name: 埃及王國, flag: 埃}
+      - {from: "1953-06-18", name: 埃及共和國, flag: 埃}
+      - {from: "1958-02-22", name: 阿拉伯聯合共和國, flag: 埃}
+      - {from: "1971-09-02", name: 阿拉伯埃及共和國, flag: 埃}
+  - id: eu.hamdan-aleppo
+    name: 阿勒坡哈姆丹王朝
+    flag: 阿哈
+    color: "#6DD596"
+    kind: court
+    active: {from: "0944", to: "1002"}
+    note: "塞義夫系控制阿勒坡，1002 年由盧盧直接掌統治。10 世紀末向東羅馬納貢仍保有地方政府。"
+  - id: eu.uqaylid
+    name: 歐蓋勒王朝
+    flag: 歐
+    color: "#6C3D3D"
+    kind: court
+    active: {from: "0990", to: "1096"}
+    note: "摩蘇爾一帶在哈姆丹之後轉歐蓋勒王朝。"
+  - id: eu.marwanid
+    name: 馬爾萬王朝
+    flag: 馬爾
+    color: "#C96045"
+    kind: court
+    active: {from: "~0983", to: "1085"}
+    note: "以迪亞巴克爾地區為中心，後納入塞爾柱。"
+  - id: eu.buyid
+    name: 布韋希王朝
+    flag: 布韋
+    color: "#45C9C9"
+    kind: court
+    active: {from: "~0934", to: "1055-12"}
+    note: "945 年掌巴格達，保有哈里發名位，實際軍政以布韋希色。"
+  - id: eu.abbasid
+    name: 阿拔斯哈里發國
+    flag: 阿拔
+    color: "#7199D6"
+    kind: court
+    active: {from: "0750-01", to: "1258-02"}
+    note: "巴格達王朝；畢爾麥克等地方軍政府實控時照地方畫。1261 年開羅名義哈里發不等於巴格達國家復立。"
+  - id: eu.umayyad
+    name: 倭馬亞哈里發國
+    flag: 倭
+    color: "#6DD5D5"
+    kind: court
+    active: {from: "0661", to: "0750"}
+    note: "大馬士革哈里發王朝。756 年伊比利哥多華倭馬亞酋長國是另一政權。"
+  - id: eu.seljuk
+    name: 大塞爾柱帝國
+    flag: 塞柱
+    color: "#D6CC71"
+    kind: court
+    active: {from: "1037", to: "1194"}
+    note: "11 世紀入巴格達。帝國分裂期區分地方蘇丹。"
+  - id: eu.rum
+    name: 羅姆蘇丹國
+    flag: 羅姆
+    color: "#9BBB86"
+    kind: court
+    active: {from: "~1077", to: "~1308"}
+    note: "安納托利亞塞爾柱國，後期依附蒙古，仍有本地政府至瓦解。"
+  - id: eu.vaspurakan
+    name: 瓦斯普拉坎王國
+    flag: 瓦斯
+    color: "#C9C945"
+    kind: court
+    active: {from: "0908", to: "~1021"}
+    note: "凡湖的阿爾茨魯尼王國，1021–22 年王室交給東羅馬。"
+  - id: eu.armenia-bagratid
+    name: 巴格拉提德亞美尼亞
+    flag: 亞美
+    color: "#825D26"
+    kind: court
+    active: {from: "0885", to: "1045"}
+    note: "由阿紹特一世恢復王國，非羅馬時代的阿爾塔什王國。"
+  - id: eu.armenia-kars
+    name: 卡爾斯王國
+    flag: 卡爾
+    color: "#86BBA6"
+    kind: court
+    active: {from: "0963", to: "1065"}
+    note: "阿尼王家旁支，1065 年交東羅馬。"
+  - id: eu.georgia-tao
+    name: 陶－克拉爾傑季
+    flag: 陶
+    color: "#C06DD5"
+    kind: court
+    active: {from: "~0813", to: "~1008"}
+    note: "高加索伊比利亞後來的巴格拉提德公國。陶南部約 1000 年因大衛三世逝世轉東羅馬。"
+  - id: eu.abkhazia-kingdom
+    name: 阿布哈茲王國
+    flag: 阿布
+    color: "#D56DAB"
+    kind: court
+    active: {from: "~0780", to: "1008"}
+    note: "巴格拉特三世自 978 年為阿布哈茲國王，1008 年再承東部王統，形成統一喬治亞。"
+  - id: eu.georgia
+    name: 喬治亞王國
+    flag: 喬
+    color: "#D56D82"
+    kind: court
+    active: {from: "1008", to: "~1490"}
+    note: "巴格拉特三世合國，15 世紀末地方王國各自鞏固。現代國家另編。"
+  - id: eu.imereti
+    name: 伊梅列季王國
+    flag: 伊梅
+    color: "#4560C9"
+    kind: court
+    active: {from: "~1463", to: "1810-02"}
+    note: "西喬治亞王國，1810 年俄國廢王兼併。"
+  - id: eu.kartli-kakheti
+    name: 卡特利－卡赫季王國
+    flag: 卡赫
+    color: "#D56DD5"
+    kind: court
+    active: {from: "1762", to: "1801-09"}
+    note: "東喬治亞兩王國合一，1783 年受俄保護，1801 年遭併。"
+  - id: eu.abkhazia-principality
+    name: 阿布哈茲公國
+    flag: 阿布
+    color: "#966DD5"
+    kind: court
+    active: {from: "~1463", to: "1864"}
+    note: "莎爾瓦希澤自主公國，1810 年受俄保護仍有親王統治。"
+  - id: eu.mingrelia
+    name: 明格列利亞公國
+    flag: 明
+    color: "#C94560"
+    kind: court
+    active: {from: "~1557", to: "1867-01"}
+    note: "達迪亞尼地方自治政權。1803 年受俄保護，1867 年正式撤公國。"
+  - id: eu.tbilisi-emirate
+    name: 提比里斯埃米爾國
+    flag: 提
+    color: "#45C945"
+    kind: court
+    active: {from: "~0736", to: "1122"}
+    note: "第比利斯地區的地方埃米爾國，末期城市長老治理。"
+  - id: eu.shirvan
+    name: 希爾凡沙王國
+    flag: 希爾
+    color: "#265D82"
+    kind: court
+    active: {from: "0861", to: "1538"}
+    note: "巴庫與裏海西岸，1538 年併薩法維。"
+  - id: eu.derbent-emirate
+    name: 傑爾賓特埃米爾國
+    flag: 傑
+    color: "#3D6C3D"
+    kind: court
+    active: {from: "~0869", to: "~1075"}
+    note: "達爾班德港口的地方領主，有時受希爾凡或外部王權制約。"
+  - id: eu.qara
+    name: 黑羊王朝
+    flag: 黑羊
+    color: "#6DD582"
+    kind: court
+    active: {from: "~1375", to: "1468"}
+    note: "西亞及亞美尼亞高地，1467–68 年敗給白羊王朝。"
+  - id: eu.aq
+    name: 白羊王朝
+    flag: 白羊
+    color: "#31AA62"
+    kind: court
+    active: {from: "~1378", to: "1508"}
+    note: "安納托利亞東南及兩河上游，後及伊朗，1501–08 年相繼滅於薩法維。"
+  - id: eu.safavid
+    name: 薩法維王朝
+    flag: 薩法
+    color: "#D5966D"
+    kind: court
+    active: {from: "1501", to: "1736-03"}
+    note: "伊朗及高加索諸地，1722 年後中央實控多次中斷。"
+  - id: eu.qajar
+    name: 卡扎爾王朝
+    flag: 卡扎
+    color: "#6DD582"
+    kind: court
+    active: {from: "~1789", to: "1925-10-31"}
+    note: "統一伊朗常以 1796 加冕算。1815 年葉里溫仍受卡扎爾君主宗主與任命制度節制，地方實際政府另色。"
+  - id: eu.erivan
+    name: 葉里溫汗國
+    flag: 葉
+    color: "#623D6C"
+    kind: court
+    active: {from: "~1747", to: "1827-10"}
+    note: "伊朗宗主下的地方政府。1827 年俄軍攻下城，1828 年條約正式割讓。"
+  - id: eu.baku-khanate
+    name: 巴庫汗國
+    flag: 巴庫
+    color: "#268226"
+    kind: court
+    active: {from: "~1747", to: "1806"}
+    note: "納迪爾沙死後自主，俄國占領後併。"
+  - id: eu.derbent-khanate
+    name: 傑爾賓特汗國
+    flag: 傑汗
+    color: "#D5966D"
+    kind: court
+    active: {from: "~1747", to: "1806"}
+    note: "納迪爾沙死後的地方汗國，受庫巴支配過一段時期，俄國占領後解體。"
+  - id: eu.netherlands
+    name: 荷蘭
+    flag: 荷
+    color: "#CA7049"
+    kind: court
+    active: {from: "1581-07-26"}
+    note: "聯省 1581 年宣布脫離西班牙，1648 年獲承認。1795–1813 法國革命附庸、荷蘭王國與併法以實控和身份處理，1813 年恢復奧蘭治政府，1815 年聯合王國。"
+    identities:
+      - {from: "1581-07-26", name: 荷蘭聯省共和國, flag: 荷}
+      - {from: "1795-01-19", name: 巴達維亞共和國, flag: 荷}
+      - {from: "1806-06-05", name: 荷蘭王國（波拿巴王朝）, flag: 荷}
+      - {from: "1815-03-16", name: 荷蘭聯合王國, flag: 荷}
+      - {from: "1830-10-04", name: 荷蘭王國, flag: 荷}
+  - id: eu.belgium
+    name: 比利時
+    flag: 比
+    color: "#B2A534"
+    kind: court
+    active: {from: "1830-10-04"}
+    note: "比利時臨時政府宣布獨立，1839 年荷蘭最終承認。"
+  - id: eu.luxembourg
+    name: 盧森堡
+    flag: 盧
+    color: "#31AA92"
+    kind: court
+    active: {from: "1815-06-09"}
+    note: "維也納會議另立大公國，與荷蘭君主共君及參加德意志邦聯。1815 年要塞由普軍駐防，領國行政和荷蘭關係緊密，按報告使用。"
+  - id: eu.germany
+    name: 德國
+    flag: 德
+    color: "#3C5A86"
+    kind: court
+    active: {from: "1871-01-01", to: "1945-06-05"}
+    note: "由普魯士主導新建帝國，中央國家制度有延續。1918–19 轉共和，1933 年中央國家被納粹政府掌控。1945 年盟軍接管以占領區編。"
+    identities:
+      - {from: "1871-01-01", name: 德意志帝國, flag: 德}
+      - {from: "1919-08", name: 威瑪共和國, flag: 德}
+      - {from: "1933-01-30", name: 德國（納粹政府）, flag: 德}
+  - id: eu.germany-west
+    name: 德意志聯邦共和國
+    flag: 西德
+    color: "#3C5A86"
+    kind: court
+    active: {from: "1949-05-23"}
+    note: "1949 年成立，1990 年東部加入既存聯邦。沒有另開統一後的 ID。"
+  - id: eu.germany-east
+    name: 德意志民主共和國
+    flag: 東德
+    color: "#ABD56D"
+    kind: court
+    active: {from: "1949-10-07", to: "1990-10-03"}
+    note: "蘇占區建國，1990 年加入德意志聯邦共和國。"
+  - id: eu.czechoslovakia
+    name: 捷克斯洛伐克
+    flag: 捷斯
+    color: "#2B8997"
+    kind: court
+    active: {from: "1918-10-28", to: "1992-12-31"}
+    note: "1939 年國內分治，戰後政府恢復本土。1993 年捷克與斯洛伐克各立。"
+  - id: eu.finland
+    name: 芬蘭
+    flag: 芬
+    color: "#31AA31"
+    kind: court
+    active: {from: "1917-12-06"}
+    note: "1917 年獨立此後國家延續。1809 年芬蘭大公國另編。"
+  - id: eu.finland-duchy
+    name: 芬蘭大公國
+    flag: 芬公
+    color: "#31AA31"
+    kind: court
+    active: {from: "1809-03-29", to: "1917-12-06"}
+    note: "博爾沃議會與既有法律建立自治政府，俄皇兼大公。防務、外交由帝國掌控，1815、1914 接縫按帝國色附註自治。"
+  - id: eu.united-states
+    name: 美國
+    flag: 美
+    color: "#638B9D"
+    kind: court
+    active: {from: "1776-07-04"}
+    note: "與臺灣和中國地圖美國顏色相同。歐洲占領區用專屬 ID。"
+  - id: eu.japan
+    name: 日本
+    flag: 日
+    color: "#C24F6A"
+    kind: court
+    active: {from: "~1868-01"}
+    note: "共用自明治政府起算的近代資料 ID，1947 年新憲法下國家延續。歐洲接縫主要用於跨時期事件關聯。"
+  - id: eu.iran
+    name: 伊朗
+    flag: 伊朗
+    color: "#263882"
+    kind: court
+    active: {from: "1925-12-15"}
+    note: "巴勒維王朝及 1979 年後伊斯蘭共和。卡扎爾為另一王朝 ID。"
+  - id: eu.iraq
+    name: 伊拉克
+    flag: 伊拉
+    color: "#6DABD5"
+    kind: court
+    active: {from: "1932-10-03"}
+    note: "由英國委任統治獨立，1941 年英軍再介入，王國政府仍延續。1958 年共和。"
+  - id: eu.jordan
+    name: 外約旦－約旦
+    flag: 約
+    color: "#6DD5D5"
+    kind: court
+    active: {from: "1921-04-11"}
+    note: "外約旦埃米爾政府成立後自行施政，外交國防受英方節制。1946 年獨立王國，1949 年換約旦國號。"
+    identities:
+      - {from: "1921-04-11", name: 外約旦埃米爾國, flag: 約}
+      - {from: "1946-05-25", name: 外約旦哈希姆王國, flag: 約}
+      - {from: "1949-04-26", name: 約旦哈希姆王國, flag: 約}
+  - id: eu.syria
+    name: 敘利亞
+    flag: 敘
+    color: "#D56DD5"
+    kind: court
+    active: {from: "1944-01-01"}
+    note: "1943 年本地政府就任，1944 年初接部分行政機關。1945 年聯合國創始會員，法軍 1946 年完成撤離。"
+  - id: eu.lebanon
+    name: 黎巴嫩
+    flag: 黎
+    color: "#45C945"
+    kind: court
+    active: {from: "1943-11-22"}
+    note: "獨立政府恢復職務起算，法軍至 1946 年撤離。"
+  - id: eu.palestine-mandate
+    name: 英屬巴勒斯坦委任統治地
+    flag: 巴委
+    color: "#262682"
+    kind: court
+    active: {from: "1920-07-01", to: "1948-05-14"}
+    note: "從英國文官行政起算。國聯委任 1923 年生效，1948 年英治結束。"
+  - id: eu.libya
+    name: 利比亞
+    flag: 利比
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "1951-12-24"}
+    note: "英法分管後獨立。1969 王朝終結及政體變更照當期身份。"
+  - id: eu.tangier-international
+    name: 丹吉爾國際區
+    flag: 丹吉
+    color: "#6C463D"
+    kind: court
+    active: {from: "1924", to: "1956-10"}
+    note: "1923 公約建立，1925 年起國際行政常態化。1940 年西班牙占領，1945 年10月回國際行政，1956 年併獨立摩洛哥。"
+  - id: eu.tangier-moroccan
+    name: 丹吉爾特區
+    flag: 丹特
+    color: "#6DD5AB"
+    kind: court
+    active: {from: "1912-11-27", to: "1924"}
+    note: "法西保護協定先保留特殊地位，國際章程正式生效以前按蘇丹下的過渡行政。"
+  - id: eu.libya-bma
+    name: 英軍管理區（利比亞）
+    flag: 英利
+    color: "#6DD5C0"
+    kind: warlord
+    active: {from: "1943-02", to: "1951-12-24"}
+    note: "英軍管理的昔蘭尼加與的黎波里塔尼亞，費贊另受法軍管理。"
+  - id: eu.dodecanese-bma
+    name: 英軍管理區（多德卡尼薩）
+    flag: 英羅
+    color: "#6D6DD5"
+    kind: warlord
+    active: {from: "1945-05", to: "1947-03-31"}
+    note: "1945 年德軍投降後英軍接管，1947 年轉由希臘行政。"
+  - id: eu.occ-fr
+    name: 法國占領區
+    flag: 法占
+    color: "#86B4E8"
+    kind: warlord
+    active: {from: "1945-07", to: "1955-10-25"}
+    note: "德國與奧地利法軍占領區共用圖例。德國本區 1949 年交聯邦政府，奧地利軍隊 1955 年撤離。"
+  - id: eu.occ-us
+    name: 美國占領區
+    flag: 美占
+    color: "#C2A93F"
+    kind: warlord
+    active: {from: "1945-07", to: "1955-10-25"}
+    note: "德奧美軍管區；不來梅港群飛地按港區取色。德國本區 1949 年交聯邦政府，奧地利 1955 年撤軍。"
+  - id: eu.occ-uk
+    name: 英國占領區
+    flag: 英占
+    color: "#E3A6B8"
+    kind: warlord
+    active: {from: "1945-07", to: "1955-10-25"}
+    note: "德奧英軍管區。德國本區 1949 年交聯邦政府，奧地利 1955 年撤軍。"
+  - id: eu.occ-ussr
+    name: 蘇聯占領區
+    flag: 蘇占
+    color: "#A8423C"
+    kind: warlord
+    active: {from: "1945-07", to: "1955-10-25"}
+    note: "德奧蘇軍管區，德國本區 1949 年交民主共和國，奧地利 1955 年撤軍。"
+  - id: eu.berlin-west-sectors
+    name: 柏林西部三國區
+    flag: 柏西
+    color: "#268226"
+    kind: warlord
+    active: {from: "1945-07", to: "1949-05-23"}
+    note: "現有一格覆蓋英美法三扇區，以共同圖例顯示。1949 年後西柏林仍保特殊占領地位。"
+  - id: eu.west-berlin
+    name: 西柏林
+    flag: 柏西
+    color: "#268226"
+    kind: court
+    active: {from: "1949-05-23", to: "1990-10-03"}
+    note: "三個西方扇區的城市行政實體，與西德密切連結但有四強特殊地位。"
+  - id: eu.vienna-allied
+    name: 維也納四國占領區
+    flag: 維盟
+    color: "#AB6DD5"
+    kind: warlord
+    active: {from: "1945-08", to: "1955-07-27"}
+    note: "城市一格合併四方扇區和第一區共同管理的狀態。"
+  - id: eu.venezia-giulia-amg
+    name: 威尼斯朱利亞英美軍管區
+    flag: 朱軍
+    color: "#6DD596"
+    kind: warlord
+    active: {from: "1945-06-12", to: "1947-09-15"}
+    note: "摩根線 A 區與普拉飛地。城市主點繪色，飛地輪廓超出格線精度。"
+  - id: eu.bornholm-ussr
+    name: 博恩霍爾姆蘇軍占區
+    flag: 博蘇
+    color: "#ABD56D"
+    kind: warlord
+    active: {from: "1945-05-09", to: "1946-04-05"}
+    note: "丹麥本土復國後，蘇軍仍駐本島受降並掌軍事控制，地方行政仍為丹麥。島有獨立格，軍事分占另色。"
+  - id: eu.ireland-lordship
+    name: 愛爾蘭領地
+    flag: 愛領
+    color: "#45C994"
+    kind: court
+    active: {from: "1171", to: "1542"}
+    note: "以英王作領主，英方直接治理的都柏林與帕萊等地按情況取英色，其他地方王國續用本色。"
+  - id: eu.navarre-south
+    name: 納瓦拉（西班牙王冠）
+    flag: 納南
+    color: "#AA317A"
+    kind: court
+    active: {from: "1515-07", to: "~1841"}
+    note: "保留本地法制，但中央軍隊與對外事務歸卡斯提亞與西班牙，接縫依中央色。"
+  - id: eu.burgundy-county
+    name: 勃艮第伯國
+    flag: 勃伯
+    color: "#BB86B1"
+    kind: court
+    active: {from: "~0982", to: "1678-09-17"}
+    note: "弗朗什孔泰，以帝國伯領起算。15 世紀受勃艮第諸公，後由哈布斯堡西班牙系掌握，1678 年轉法。"
+  - id: eu.florence-pisa
+    name: 比薩共和國
+    flag: 比薩
+    color: "#822670"
+    kind: court
+    active: {from: "~1050", to: "1509-06-08"}
+    note: "1406 年被佛羅倫斯占領，1494–1509 年恢復自治。"
+  - id: eu.epirus-despot
+    name: 阿爾塔專制國
+    flag: 阿爾
+    color: "#C06DD5"
+    kind: court
+    active: {from: "~1358", to: "1416"}
+    note: "阿爾巴尼亞地方統治者在伊庇魯斯與阿爾塔建立政權，後被托科家族吞併。"
+  - id: eu.cephalonia
+    name: 凱法利尼亞與扎金索斯伯國
+    flag: 凱扎
+    color: "#CA9749"
+    kind: court
+    active: {from: "~1185", to: "1479"}
+    note: "伊奧尼亞群島的十字軍領地，托科家族延伸至伊庇魯斯。"
+  - id: eu.muscovy-nizhny
+    name: 下諾夫哥羅德－蘇茲達爾
+    flag: 下諾
+    color: "#D56DAB"
+    kind: court
+    active: {from: "1341", to: "1392"}
+    note: "東北羅斯公國，1392 年被莫斯科奪取大公權，後有短暫復歸爭奪。"
+  - id: eu.muscovy-smolensk
+    name: 斯摩稜斯克公國
+    flag: 斯摩
+    color: "#C9C945"
+    kind: court
+    active: {from: "~1127", to: "1404"}
+    note: "自羅斯分立後掌地，後併立陶宛。"
+  - id: eu.cossacks
+    name: 哥薩克酋長國
+    flag: 哥酋
+    color: "#8CACD5"
+    kind: court
+    active: {from: "1648", to: "1764-11"}
+    note: "赫梅利尼茨基起事建立政府，1648 年實控核心見接縫格註，1649 年茲博里夫劃分較清楚。1654 年後受俄宗主。右岸和左岸先後失自治。"
+  - id: eu.zaporizhian-sich
+    name: 札波羅熱塞契
+    flag: 札
+    color: "#6DD582"
+    kind: court
+    active: {from: "~1556", to: "1775-06"}
+    note: "下第聶伯軍政共同體，18 世紀末由俄羅斯取消。與北方酋長國有協作、上下隸屬交替。"
+  - id: eu.french-free
+    name: 自由法國
+    flag: 自由
+    color: "#C06DD5"
+    kind: court
+    active: {from: "1940-06-18", to: "1944-06-03"}
+    note: "海外與抵抗體制。1943 年起納入民族解放委員會，1944 年組臨時政府續用法國主體。"
+  - id: eu.vichy
+    name: 維琪法國
+    flag: 維
+    color: "#6D6DD5"
+    kind: court
+    active: {from: "1940-07-10", to: "1944-08-20"}
+    note: "與自由法國並立，以實際能行使軍政的地區著色。"
+  - id: eu.naples-napoleonic
+    name: 拿破崙時期那不勒斯王國
+    flag: 那拿
+    color: "#C0D56D"
+    kind: court
+    active: {from: "1806-03-30", to: "1815-05"}
+    note: "約瑟夫和繆拉政權，與波旁控制的西西里區分。"
+  - id: eu.westphalia
+    name: 西發里亞王國
+    flag: 西發
+    color: "#268226"
+    kind: court
+    active: {from: "1807-08-18", to: "1813-10"}
+    note: "法國主導的新王國，萊茵邦聯成員，萊比錫戰後消失。"
+  - id: eu.warsaw-duchy
+    name: 華沙公國
+    flag: 華沙
+    color: "#E094AB"
+    kind: court
+    active: {from: "1807-07-09", to: "1815-06-09"}
+    note: "提爾西特新設波蘭公國，與薩克森共君而行政軍隊另立。1813 年俄軍接管，1815 年重新分割。"
+  - id: eu.isles-lord
+    name: 群島領主
+    flag: 群領
+    color: "#45C960"
+    kind: court
+    active: {from: "~1336", to: "1493"}
+    note: "蘇格蘭王國內麥克唐納家族，以獨立軍事與對外聯盟分色，1493 年王室沒收。與 1266 年前的群島王國分開。"
+  - id: eu.bologna
+    name: 波隆那市政權
+    flag: 波隆
+    color: "#7AC945"
+    kind: court
+    active: {from: "~1443", to: "1506-11"}
+    note: "本蒂沃利奧家族控制城市，保留教宗宗主關係。1506 年教宗重新直接掌控。"
+  - id: eu.valais
+    name: 瓦萊共和政權
+    flag: 瓦萊
+    color: "#C06DD5"
+    kind: court
+    active: {from: "~1475", to: "1815-08"}
+    note: "瓦萊主教與七區分享權力，17 世紀區議會掌主要軍政。1798–1813 有赫爾維蒂、羅丹共和與法國等更迭，1815 年加入瑞士。"
+  - id: eu.baden
+    name: 巴登
+    flag: 巴登
+    color: "#D56DC0"
+    kind: court
+    active: {from: "~1112", to: "1871-01-01"}
+    note: "邊侯國多次分支，1771 年重合。1806 年成大公國，1871 年在聯邦內以德國色。"
+    identities:
+      - {from: "~1112", name: 巴登侯國, flag: 巴登}
+      - {from: "1806-08-13", name: 巴登大公國, flag: 巴登}
+  - id: eu.mainz-joint
+    name: 美因茲共同管理區
+    flag: 美因
+    color: "#708226"
+    kind: local
+    active: {from: "1814-06", to: "1816-07"}
+    note: "萊茵左岸盟軍臨時安排，以奧地利與巴伐利亞共同行政為主。1816 年美因茲交黑森大公國。"
+  - id: eu.schleswig-holstein
+    name: 石勒蘇益格－荷爾斯泰因地方諸領
+    flag: 石荷
+    color: "#5D8226"
+    kind: court
+    active: {from: "1386", to: "1773-06-01"}
+    note: "1453 年以阿道夫八世的地方共治為主。1460 年丹王承領，1544 年哥托普支系分領；交錯地區以掌關鍵城市的軍政方取色。"
+  - id: eu.ormond
+    name: 奧蒙德伯領
+    flag: 奧蒙
+    color: "#79A9C8"
+    kind: court
+    active: {from: "1328-11", to: "~1642"}
+    note: "巴特勒家族掌愛爾蘭東南部軍政。邦聯戰爭後按實際陣營或各地政府處理，伯爵稱號續存。"
+  - id: eu.desmond
+    name: 德斯蒙德伯領
+    flag: 德蒙
+    color: "#268282"
+    kind: court
+    active: {from: "1329-08", to: "1583-11"}
+    note: "菲茨傑拉德家族的芒斯特伯領，1583 年叛亂終結後失去主要軍政領地。"
+  - id: eu.clanricarde
+    name: 克蘭里卡德領地
+    flag: 克里
+    color: "#C87979"
+    kind: court
+    active: {from: "~1333", to: "~1652"}
+    note: "伯克家族下支掌西愛爾蘭，1543 年獲英王授伯爵，後至十七世紀軍政分裂。"
+  - id: eu.tyrconnell
+    name: 蒂爾康奈爾領地
+    flag: 蒂康
+    color: "#313177"
+    kind: court
+    active: {from: "~1200", to: "1607-09"}
+    note: "歐唐納家族掌多尼戈爾與周邊。1607 年伯爵流亡後軍政由英方接收。"
+  - id: eu.oriel
+    name: 奧里爾領地
+    flag: 奧里
+    color: "#825D26"
+    kind: court
+    active: {from: "~1250", to: "~1590"}
+    note: "麥克馬洪家族掌莫納亨一帶。16 世紀末王室干預與領地分割後地方實權瓦解。"
+  - id: eu.clandeboye
+    name: 克蘭德博伊領地
+    flag: 克博
+    color: "#86BBB1"
+    kind: court
+    active: {from: "~1347", to: "~1603"}
+    note: "歐尼爾旁支在貝爾法斯特灣及東阿爾斯特的領地。英格蘭東北堡壘和本地軍政交錯。"
+  - id: eu.mulhouse
+    name: 米盧斯共和國
+    flag: 米盧
+    color: "#26824B"
+    kind: court
+    active: {from: "~1347", to: "1798-03-15"}
+    note: "米盧斯帝國自由市發展出自治民政，1515 年與瑞士各邦締結同盟。1798 年併入法國。上阿爾薩斯周邊各領地仍依其自身軍政。"
