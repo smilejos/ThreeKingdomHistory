@@ -288,6 +288,9 @@ events:
         team: 2
         leaders:
           - 托提拉
+    routes:
+      - {polity: eu.east-rome, kind: naval, path: [eu.constantinople, [23.0, 36.2], [15.4, 36.6], [11.0, 35.4], [10.3, 36.85]], start: "533-06", end: "533-09", label: 渡海到北非}
+      - {polity: eu.east-rome, kind: march, path: [[15.3, 37.07], [15.65, 38.1], [14.25, 40.85], eu.rome, eu.ravenna], start: "~535-12", end: "~540-05", label: 北上義大利}
     kid: 查士丁尼先派軍打下汪達爾王國，再與東哥德人爭奪義大利。東羅馬擴大了版圖，長年的戰爭也重創當地。
     detail: 554 年以《國事詔書》和殘部戰事作階段終點，部分據點仍抵抗。
     sources:
