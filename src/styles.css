@@ -296,7 +296,7 @@ text { font-family: var(--font-title); paint-order: stroke; stroke-linejoin: rou
   border: 1px solid var(--gold); border-radius: 4px; background: var(--panel-bg); box-shadow: var(--panel-frame); }
 .pl-link:hover { background: #3A2F22; }
 .parallel-page .page-head { padding-bottom: 10px; background: linear-gradient(180deg, rgba(15, 26, 38, 1) 88%, rgba(15, 26, 38, 0)); }
-.pl-wrap, .pl-now { width: min(1080px, calc(100% - 32px)); margin: 0 auto; }
+.pl-wrap, .pl-now { width: min(1240px, calc(100% - 32px)); margin: 0 auto; }
 .pl-wrap { padding: 6px 0 80px; }
 .pl-now, .pl-board { display: grid; grid-template-columns: 100px; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; column-gap: 12px; }
 .pl-now { margin-top: 12px; align-items: center; min-height: 40px; }
