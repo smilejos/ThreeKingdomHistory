@@ -1,5 +1,5 @@
 import { useMemo, useState } from 'react';
-import { ownershipAt, ownershipKey, identityAt, leaderAt, type Data } from '../lib/state';
+import { ownershipAt, ownershipKey, identityAt, polityLabel, type Data } from '../lib/state';
 import { isApprox } from '../lib/time';
 import { EVIDENCE, type Evidence } from './evidence';
 import { ICON_LEGEND, isCultureLens, type Lens } from '../lib/lens';
@@ -15,8 +15,10 @@ function mergeByName(list: CultureC[]) {
   return [...m.values()];
 }
 
-export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
+export function Legend({ data, t, highlight, onHighlight, only, counts, onOnly, lens = 'power' }: {
   data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void; lens?: Lens;
+  /** 只看這個勢力的事件；counts 是目前主題與事件多寡之下，各勢力有幾個事件 */
+  only?: string; counts: Map<string, number>; onOnly: (id?: string) => void;
 }) {
   const [open, setOpen] = useState(true);
   const key = ownershipKey(data, t);
@@ -58,11 +60,18 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
           {fuzzy && <li className="lg-note">邊界是推估的，只表示大概範圍</li>}
           {showUnits && rows.map(({ p, n }) => {
             const identity = identityAt(p, t);
-            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? identity.name;
+            const name = polityLabel(p, t);
+            const events = counts.get(p.id) ?? 0;
+            const picked = only === p.id;
+            const can = events > 0 || picked;
+            const toggle = () => { if (can) onOnly(picked ? undefined : p.id); };
+            const hint = picked ? '點一下，看回所有勢力的事件' : events ? `${events} 個事件，點一下只看它的事件` : '這裡沒有它的事件';
             return (
-              <li key={p.id} className={highlight === p.id ? 'on' : ''}
+              <li key={p.id} className={`${highlight === p.id ? 'on' : ''}${picked ? ' picked' : ''}${can ? ' can' : ''}`}
+                role="button" tabIndex={can ? 0 : -1} aria-pressed={picked} aria-disabled={!can}
+                onClick={toggle} onKeyDown={(e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); } }}
                 onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)}
-                title={[p.kid, p.attested && `最早的證據：${p.attested}`].filter(Boolean).join('\n')}>
+                title={[name, p.kid, p.attested && `最早的證據：${p.attested}`, `（${hint}）`].filter(Boolean).join('\n')}>
                 <span className={`lg-flag ${(identity.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p.color }}>{identity.flag ?? ''}</span>
                 <span className="lg-name">{name}</span>
                 {p.evidence?.map((ev) => <span key={ev} className={`ev-dot ev-${ev}`} title={EVIDENCE[ev].label}>{EVIDENCE[ev].short}</span>)}

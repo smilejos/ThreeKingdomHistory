@@ -102,6 +102,8 @@ export const Event = z.object({
    *  team：同一陣營用同一數字（例如赤壁的孫、劉同為 1）；省略時各自一隊 */
   sides: z.array(z.object({ polity: Id.optional(), name: z.string().min(1).max(14).optional(), leaders: z.array(z.string()).default([]), troops: z.string().optional(), team: z.number().int().optional() })
     .refine((s) => !s.polity !== !s.name, 'sides 的每一方要寫 polity 或 name，擇一')).default([]),
+  /** 篩選事件用：和哪些勢力有關。事件卡不顯示；sides、路線裡已有的不用寫，只有程式推算不到時才寫（例如事件發生在地圖外、原住民族的土地上） */
+  related: z.array(Id).min(1).optional(),
   /** 勝方：勢力 ID，或 sides 裡某一方的 name */
   winner: z.string().optional(),
   /** 給國小學童看的說明，80 字以內，口語、正向、避免血腥細節 */
@@ -256,7 +258,8 @@ export type CompiledData = {
   /** 依時間排序 */
   territory: { t: number; unit: string; owner: string | string[] | null; event?: string }[];
   /** yearOnly：月份不明，畫面只顯示年份（about＝連年份也是約略的，前面加「約」） */
-  events: (EventT & { t0: number; t1: number; yearOnly?: 'about' | 'exact'; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
+  /** polities：和哪些勢力有關（點勢力一覽篩選用），編譯時算出，見 tools/build-data.ts 的 relatedPolities */
+  events: (EventT & { t0: number; t1: number; polities: string[]; yearOnly?: 'about' | 'exact'; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
   tracks: (TrackT & { t1?: number; pointsT: { t: number; place: string }[] })[];
   decor: Decor;
   /** 考古學文化光暈（上古時代） */

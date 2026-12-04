@@ -3,7 +3,7 @@ import { MapView, type Geo } from '../map/MapView';
 import { Timeline } from '../ui/Timeline';
 import { EventCard } from '../ui/EventCard';
 import { Legend } from '../ui/Legend';
-import { focusEvent, pace, type Data, type EventC } from '../lib/state';
+import { cardExpired, changesOf, focusEvent, pace, polityLabel, type Data, type EventC } from '../lib/state';
 import { href, useDocTitle } from '../lib/route';
 import { themeColor } from '../theme';
 import type { WorldData } from '../data/schema';
@@ -53,7 +53,17 @@ function Player({ data: full, geo, start, periods, back, lens, onLens }: {
   // 依主題篩選事件；事件多寡由孩子自己選（預設 meta.detail），只影響事件，版圖照常變化
   const [detail, setDetail] = useState<Detail>(() => initialDetail(full.meta.detail));
   const pickDetail = (d: Detail) => { rememberDetail(d); setDetail(d); };
-  const data = useMemo(() => ({ ...full, events: eventsForLens(full.events, lens, full.meta.topics, detail) }), [full, lens, detail]);
+  const lensEvents = useMemo(() => eventsForLens(full.events, lens, full.meta.topics, detail), [full, lens, detail]);
+  // 點勢力一覽：只看和這個勢力有關的事件；版圖照常變化
+  const [only, setOnly] = useState<string>();
+  const onlyPolity = only ? full.polities.find((p) => p.id === only) : undefined;
+  const counts = useMemo(() => {
+    const m = new Map<string, number>();
+    for (const e of lensEvents) for (const p of e.polities) m.set(p, (m.get(p) ?? 0) + 1);
+    return m;
+  }, [lensEvents]);
+  const data = useMemo(() => ({ ...full, events: only ? lensEvents.filter((e) => e.polities.includes(only)) : lensEvents }), [full, lensEvents, only]);
+  const changes = useMemo(() => changesOf(full, only), [full, only]);
   const [t, setT] = useState(start);
   const [playing, setPlaying] = useState(false);
   const [speed, setSpeed] = useState(1);
@@ -62,8 +72,8 @@ function Player({ data: full, geo, start, periods, back, lens, onLens }: {
   const [dismissed, setDismissed] = useState<string>();
   const [highlight, setHighlight] = useState<string>();
   const tRef = useRef(t);
-  // 換主題或事件多寡時，原本開著的事件卡可能已經不顯示
-  useEffect(() => { setSelected(undefined); setDismissed(undefined); }, [lens, detail]);
+  // 換主題、事件多寡或勢力時，原本開著的事件卡可能已經不顯示
+  useEffect(() => { setSelected(undefined); setDismissed(undefined); }, [lens, detail, only]);
 
   // 播放迴圈
   useEffect(() => {
@@ -72,15 +82,17 @@ function Player({ data: full, geo, start, periods, back, lens, onLens }: {
     const step = (now: number) => {
       const dt = Math.min(0.1, (now - last) / 1000);
       last = now;
-      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current, lens === 'power');
+      let nt = tRef.current + dt * BASE_RATE * speed * pace(data, tRef.current, lens === 'power', changes);
       if (nt >= data.meta.end) { nt = data.meta.end; setPlaying(false); }
       tRef.current = nt;
       setT(nt);
+      // 播放中跳到上一個／下一個事件時，卡片照播放節奏收起，不會一直停在畫面上
+      setSelected((e) => (e && cardExpired(data, e, nt, lens === 'power') ? undefined : e));
       raf = requestAnimationFrame(step);
     };
     raf = requestAnimationFrame(step);
     return () => cancelAnimationFrame(raf);
-  }, [playing, speed, data, lens]);
+  }, [playing, speed, data, lens, changes]);
 
   // 同一條時間軸掛在年代線的好幾格（例如大航海時代與鄭氏時期）：標題跟著播放時間換成當下那一格
   const begin = (p: Period) => p.from ?? p.start.y * 12;
@@ -102,7 +114,7 @@ function Player({ data: full, geo, start, periods, back, lens, onLens }: {
       <MapView data={data} geo={geo} t={t} focus={shown} follow={follow} lens={lens}
         onUserMove={() => setFollow(false)}
         onSelectEvent={(e) => { setSelected(e); setPlaying(false); }}
-        highlight={highlight} />
+        highlight={highlight ?? (onlyPolity && t >= onlyPolity.t0 && t < onlyPolity.t1 ? only : undefined)} allEvents={full.events} />
 
       <a className="back" href={back.href}>◀ {back.label}</a>
 
@@ -110,9 +122,14 @@ function Player({ data: full, geo, start, periods, back, lens, onLens }: {
         <h1>{title}{note && <small>（{note}）</small>}</h1>
         <LensTabs lens={lens} onPick={onLens} available={(l) => lensAvailable(l, full.meta.topics)} />
         <DetailTabs detail={detail} onPick={pickDetail} />
+        {onlyPolity && (
+          <button className="only-chip" onClick={() => setOnly(undefined)} title="看回所有勢力的事件">
+            <i style={{ background: onlyPolity.color }} />只看：{polityLabel(onlyPolity, t)}<small>{data.events.length} 個事件</small><span aria-hidden>×</span>
+          </button>
+        )}
       </header>
 
-      <Legend data={data} t={t} highlight={highlight} onHighlight={setHighlight} lens={lens} />
+      <Legend data={data} t={t} highlight={highlight} onHighlight={setHighlight} only={only} counts={counts} onOnly={setOnly} lens={lens} />
 
       {shown && <EventCard data={data} event={shown} onClose={() => { setSelected(undefined); setDismissed(shown.id); }} />}
 

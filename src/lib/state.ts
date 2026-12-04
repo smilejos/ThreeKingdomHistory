@@ -70,6 +70,25 @@ export function leaderAt(p: PolityC, t: number) {
   return !prev && first && first.t0 - t < LEADER_GAP ? first : undefined;
 }
 
+/** 勢力一覽上的稱呼：朝廷、外族、改過國號的用當時的名稱，其他用領袖名字。t 超出存在時間時取頭尾 */
+export function polityLabel(p: PolityC, t: number) {
+  const at = Math.max(p.t0, Math.min(t, p.t1 - 0.01));
+  const identity = identityAt(p, at);
+  return p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, at)?.name ?? identity.name;
+}
+
+/** 和某勢力有關的版圖變更（取得或失去土地）；沒指定勢力就是全部 */
+export function changesOf(data: Data, polity?: string): Data['territory'] {
+  if (!polity) return data.territory;
+  const has = (o: Owner | undefined) => (Array.isArray(o) ? o.includes(polity) : o === polity);
+  const before = new Map<string, Owner>();
+  return data.territory.filter((c) => {
+    const prev = before.get(c.unit);
+    before.set(c.unit, c.owner);
+    return has(prev) || has(c.owner);
+  });
+}
+
 /** 事件「在場」的時間窗：從開始到結束月底，再延長 linger 個月淡出 */
 export function eventWindow(e: EventC, linger = 1.5) {
   return { t0: e.t0, t1: e.t1 + 1 + linger };
@@ -95,8 +114,9 @@ export const isDeepTime = (data: Data) => data.meta.mode === 'archaeology' && da
  *    也就是不管空檔多長，都在大約 ARRIVE_SECONDS 秒內平順減速抵達下一個錨點。
  *    錨點：下一個事件；只有勢力更迭（power）時，版圖變化也算錨點。
  * power：勢力更迭主題。文化主題沒有「結局」，長期事件（如稷下學宮）結束時不放慢、不跳卡。
+ * changes：當錨點的版圖變化；只看某個勢力時只給它的（changesOf）。
  */
-export function pace(data: Data, t: number, power = true) {
+export function pace(data: Data, t: number, power = true, changes = data.territory) {
   let rate = 1;
   for (const e of data.events) {
     if (e.t0 > t + 0.01) break;
@@ -122,10 +142,18 @@ export function pace(data: Data, t: number, power = true) {
   if (nextEvent) fast = Math.min(fast, approach(nextEvent.t0 - t));
   if (deep) for (const c of data.cultures ?? []) if (c.t0 > t) fast = Math.min(fast, approach(c.t0 - t));
   if (power) {
-    const nextChange = data.territory.find((c) => effectiveT(c.t, data) > t);
+    const nextChange = changes.find((c) => effectiveT(c.t, data) > t);
     if (nextChange) fast = Math.min(fast, approach(effectiveT(nextChange.t, data) - t));
   }
   return fast;
+}
+
+/** 事件開始後，卡片顯示到什麼時候 */
+const headEnd = (e: EventC) => e.t0 + (e.importance === 1 ? 2.5 : 1.6);
+
+/** 播放中按「上一個／下一個事件」跳出的卡片，什麼時候該收起來：顯示時間到了，或輪到更晚開始的事件 */
+export function cardExpired(data: Data, e: EventC, t: number, endings = true) {
+  return t >= headEnd(e) || (focusEvent(data, t, endings)?.t0 ?? -Infinity) > e.t0;
 }
 
 /** 目前應該顯示卡片的事件：最近開始、仍在時間窗內、重要度最高者 */
@@ -134,8 +162,7 @@ export function focusEvent(data: Data, t: number, endings = true): EventC | unde
   for (const e of data.events) {
     if (e.t0 > t) break;
     if (e.importance > 2) continue;
-    const head = e.t0 + (e.importance === 1 ? 2.5 : 1.6);
-    const inHead = t < head;
+    const inHead = t < headEnd(e);
     const inEnd = endings && t >= e.t1 && t < e.t1 + 1.3; // 長期事件的結局（只有勢力更迭）
     if (!inHead && !inEnd) continue;
     if (!best || e.importance < best.importance || (e.importance === best.importance && e.t0 >= best.t0)) best = e;

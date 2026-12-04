@@ -9,9 +9,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import yaml from 'js-yaml';
-import { neighbors } from 'topojson-client';
+import { feature, neighbors } from 'topojson-client';
 import { themeColor } from '../src/theme';
 import type { Topology, GeometryCollection } from 'topojson-specification';
+import type { MultiPolygon, Polygon, Position } from 'geojson';
 import { z } from 'zod';
 import {
   Place, Polity, TerritoryChange, Event, Culture, Era, Track, Region, Civilization, Period, Topic, DataSource, Slug, DateStr, Coord, eventTopics, toT, toYear,
@@ -357,10 +358,38 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
     if (typeof w === 'string') { needPlace(w, where); return placeById.get(w)?.coord ?? [0, 0]; }
     return w;
   };
+  const unitAt = unitLocator(meta.unit_set);
+  const changesByEvent = new Map<string, string[]>();
+  {
+    const before = new Map<string, string | string[] | null>();
+    for (const c of territoryOut) {
+      if (c.event) changesByEvent.set(c.event, [...(changesByEvent.get(c.event) ?? []), ...[c.owner ?? []].flat(), ...[before.get(c.unit) ?? []].flat()]);
+      before.set(c.unit, c.owner);
+    }
+  }
+  /**
+   * 事件和哪些勢力有關（畫面上點勢力一覽篩選事件用）：
+   * 1. 事件卡上的勢力（sides）、路線所屬的勢力，加上手動指定的 related
+   * 2. 都沒有：因這個事件取得或失去土地的勢力
+   * 3. 還是沒有（多半是文化事件）：事件開始時統治那個地點的勢力
+   */
+  const relatedPolities = (e: z.infer<typeof Event>, t0: number): string[] => {
+    const named = [...e.sides.flatMap((s) => s.polity ?? []), ...e.routes.map((r) => r.polity), ...(e.related ?? [])];
+    if (named.length) return [...new Set(named)];
+    const changed = changesByEvent.get(e.id);
+    if (changed?.length) return [...new Set(changed)];
+    const coord = placeById.get(e.place)?.coord;
+    const unit = coord && unitAt(coord);
+    if (!unit) return [];
+    let owner: string | string[] | null = null;
+    for (const c of territoryOut) { if (c.t > t0) break; if (c.unit === unit) owner = c.owner; }
+    return [owner ?? []].flat();
+  };
   const eventsOut = events.map((e) => {
     const where = `event ${e.id}`;
     needPlace(e.place, where);
     e.sides.forEach((s) => { if (s.polity) needPolity(s.polity, where); });
+    e.related?.forEach((p) => needPolity(p, `${where} related`));
     if (e.winner && !e.sides.some((s) => s.name === e.winner)) needPolity(e.winner, where);
     const t0 = safeT(e.start, where, T0), t1 = safeT(e.end, where, t0);
     if (t1 < t0) errors.push(`${where}: end 早於 start`);
@@ -378,7 +407,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
       return { ...r, t0: safeT(r.start, where, t0), t1: safeT(r.end, where, t1), coords: r.path.map((w) => resolveWp(w, `${where} route#${ri}`)) };
     });
     const yearOnly = meta.region === 'eu' ? yearOnlyOf(e, t0) : undefined;
-    return { ...e, t0, t1, ...(yearOnly ? { yearOnly } : {}), routesT };
+    return { ...e, t0, t1, polities: relatedPolities(e, t0), ...(yearOnly ? { yearOnly } : {}), routesT };
   }).sort((a, b) => a.t0 - b.t0);
 
   const tracksOut = tracks.map((tr) => {
@@ -518,6 +547,60 @@ function compileWorld(eraRange: Map<string, [number, number]>, partOf: Map<strin
   };
   console.log(`[world] 地區 ${regions.length}（可進入 ${out.regions.filter((r) => r.ready).length}）、古文明 ${civs.length}、年代線 ${Object.keys(timelines).join('、')}`);
   if (!CHECK_ONLY && errors.length === 0) fs.writeFileSync(path.join(ROOT, 'public/data/world.json'), JSON.stringify(out));
+}
+
+/** 經緯度 → 所在的格子。海邊的城市可能落在簡化過的海岸線外，取 COAST_TOLERANCE 度以內最近的格子 */
+const COAST_TOLERANCE = 0.25;
+const locators = new Map<string, (c: [number, number]) => string | undefined>();
+function unitLocator(unitSet: string) {
+  const had = locators.get(unitSet);
+  if (had) return had;
+  const p = path.join(ROOT, `public/data/geo/${unitSet}.json`);
+  let units: { id: string; polys: Position[][][]; box: [number, number, number, number] }[] = [];
+  if (fs.existsSync(p)) {
+    const topo = JSON.parse(fs.readFileSync(p, 'utf8')) as Topology;
+    units = feature(topo, topo.objects.units as GeometryCollection<{ id: string }>).features.map((f) => {
+      const g = f.geometry as Polygon | MultiPolygon;
+      const polys = g.type === 'Polygon' ? [g.coordinates] : g.coordinates;
+      const box: [number, number, number, number] = [Infinity, Infinity, -Infinity, -Infinity];
+      for (const [x, y] of polys.flat(2)) { box[0] = Math.min(box[0], x); box[1] = Math.min(box[1], y); box[2] = Math.max(box[2], x); box[3] = Math.max(box[3], y); }
+      return { id: f.properties.id, polys, box };
+    });
+  }
+  const inRing = ([px, py]: Position, r: Position[]) => {
+    let hit = false;
+    for (let i = 0, j = r.length - 1; i < r.length; j = i++) {
+      const [x1, y1] = r[i], [x2, y2] = r[j];
+      if ((y1 > py) !== (y2 > py) && px < ((x2 - x1) * (py - y1)) / (y2 - y1) + x1) hit = !hit;
+    }
+    return hit;
+  };
+  const ringDist = ([px, py]: Position, r: Position[]) => {
+    const k = Math.cos((py * Math.PI) / 180);
+    let best = Infinity;
+    for (let i = 1; i < r.length; i++) {
+      const ax = (r[i - 1][0] - px) * k, ay = r[i - 1][1] - py, bx = (r[i][0] - px) * k, by = r[i][1] - py;
+      const dx = bx - ax, dy = by - ay, len = dx * dx + dy * dy;
+      const s = len ? Math.max(0, Math.min(1, -(ax * dx + ay * dy) / len)) : 0;
+      best = Math.min(best, Math.hypot(ax + s * dx, ay + s * dy));
+    }
+    return best;
+  };
+  const cache = new Map<string, string | undefined>();
+  const find = (c: [number, number]) => {
+    const key = c.join();
+    if (cache.has(key)) return cache.get(key);
+    const near = units.filter(({ box: [x0, y0, x1, y1] }) => c[0] >= x0 - 1 && c[0] <= x1 + 1 && c[1] >= y0 - 1 && c[1] <= y1 + 1);
+    let id = near.find((u) => u.polys.some(([outer, ...holes]) => inRing(c, outer) && !holes.some((h) => inRing(c, h))))?.id;
+    if (!id) {
+      let best = COAST_TOLERANCE;
+      for (const u of near) for (const [outer] of u.polys) { const d = ringDist(c, outer); if (d < best) { best = d; id = u.id; } }
+    }
+    cache.set(key, id);
+    return id;
+  };
+  locators.set(unitSet, find);
+  return find;
 }
 
 function unitAdjacency(unitSet: string): [string, string][] {

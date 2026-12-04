@@ -31,6 +31,8 @@ type Props = {
   onUserMove: () => void;
   onSelectEvent: (e: EventC) => void;
   highlight?: string;
+  /** 沒有篩選過的全部事件，用來決定古戰場等地點什麼時候登場 */
+  allEvents: EventC[];
   /** 主題鏡頭：文化類主題調淡底圖、縮小旗幟、事件以圖示標在地點上 */
   lens?: Lens;
 };
@@ -42,7 +44,7 @@ const MARGIN = { top: 74, right: 24, bottom: 176, left: 24 };
 /** 因某段史事才有名的地點：第一次被事件或勢力引用之前不畫 */
 const LATE_KINDS = new Set(['battlefield', 'fort', 'hometown']);
 
-export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight, lens = 'power' }: Props) {
+export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight, allEvents, lens = 'power' }: Props) {
   const culture = isCultureLens(lens);
   const svgRef = useRef<SVGSVGElement>(null);
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
@@ -140,14 +142,14 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   const { placeSince, capitalSince } = useMemo(() => {
     const placeSince = new Map<string, number>(), capitalSince = new Map<string, number>();
     const see = (m: Map<string, number>, id: string, t0: number) => { if (!(m.get(id)! <= t0)) m.set(id, t0); };
-    for (const e of data.events) {
+    for (const e of allEvents) {
       const t0 = eventWindow(e).t0;
       see(placeSince, e.place, t0);
       e.routes.forEach((r) => r.path.forEach((w) => typeof w === 'string' && see(placeSince, w, t0)));
     }
     for (const p of data.polities) p.capitalsT.forEach((c) => { see(placeSince, c.place, c.t0); see(capitalSince, c.place, c.t0); });
     return { placeSince, capitalSince };
-  }, [data]);
+  }, [data, allEvents]);
   // landOnly（歐洲）：各期共用一份地點，很多城只當過一陣子首都。只有「現在是某個有土地的勢力的首都」才畫成都城。
   const capitalsNow = useMemo(() => {
     if (!data.meta.landOnly) return null;
