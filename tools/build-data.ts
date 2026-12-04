@@ -219,6 +219,15 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
 }
 
 
+/**
+ * 歐洲資料的約定：只知道年份的事件寫 ~YYYY-07（或 ~YYYY-01），月份只是排序用的落點，畫面只顯示年份。
+ * 活字印刷以前連年份也多半是推估的，保留「約」；之後多是初版、落成等確定的年份，說明裡寫「約 1485 年」之類才加「約」。
+ */
+function yearOnlyOf(e: z.infer<typeof Event>, t0: number): 'about' | 'exact' | undefined {
+  if (!/^~-?\d+(-0[17])?$/.test(e.start)) return undefined;
+  return t0 < 1453 * 12 || /約\s?\d{4}|約在|約定/.test(e.detail ?? '') ? 'about' : 'exact';
+}
+
 function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number, z.infer<typeof Topic>[] | undefined] {
   const src = readEraSource(dir);
   const meta = src.meta;
@@ -368,7 +377,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
       needPolity(r.polity, `${where} route#${ri}`);
       return { ...r, t0: safeT(r.start, where, t0), t1: safeT(r.end, where, t1), coords: r.path.map((w) => resolveWp(w, `${where} route#${ri}`)) };
     });
-    return { ...e, t0, t1, routesT };
+    const yearOnly = meta.region === 'eu' ? yearOnlyOf(e, t0) : undefined;
+    return { ...e, t0, t1, ...(yearOnly ? { yearOnly } : {}), routesT };
   }).sort((a, b) => a.t0 - b.t0);
 
   const tracksOut = tracks.map((tr) => {

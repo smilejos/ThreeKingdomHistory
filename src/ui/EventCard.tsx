@@ -21,7 +21,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
   });
   const month = monthLabel(event.t0, event.start);
   const approx = isApprox(data.meta, event.t0);
-  const date = approx
+  const date = approx || event.yearOnly
     ? westernLabel(event.t0, data.eras)
     : globalEra
       ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
@@ -36,7 +36,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
-      <div className="card-date">{approx || event.start.startsWith('~') ? '約 ' : ''}{date}</div>
+      <div className="card-date">{approx || (event.yearOnly ? event.yearOnly === 'about' : event.start.startsWith('~')) ? '約 ' : ''}{date}</div>
       {event.evidence && event.evidence.length > 0 && (
         <div className="card-evidence">
           {event.evidence.map((ev) => <span key={ev} className={`ev ev-${ev}`} title={EVIDENCE[ev].hint}>{EVIDENCE[ev].label}</span>)}

@@ -255,7 +255,8 @@ export type CompiledData = {
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
   /** 依時間排序 */
   territory: { t: number; unit: string; owner: string | string[] | null; event?: string }[];
-  events: (EventT & { t0: number; t1: number; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
+  /** yearOnly：月份不明，畫面只顯示年份（about＝連年份也是約略的，前面加「約」） */
+  events: (EventT & { t0: number; t1: number; yearOnly?: 'about' | 'exact'; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
   tracks: (TrackT & { t1?: number; pointsT: { t: number; place: string }[] })[];
   decor: Decor;
   /** 考古學文化光暈（上古時代） */

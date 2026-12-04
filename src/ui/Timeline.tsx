@@ -38,6 +38,13 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
   }, [data.events]);
   const month = Math.floor(t);
   const leapDate = t >= month + 0.5 ? leapMonths.get(month) : undefined;
+  // 這個月的事件都只知道年份：月份只是落點，不顯示（和事件卡一致）
+  const yearOnlyMonths = useMemo(() => {
+    const s = new Set<number>();
+    for (const e of data.events) if (e.yearOnly) s.add(Math.floor(e.t0));
+    for (const e of data.events) if (!e.yearOnly) s.delete(Math.floor(e.t0));
+    return s;
+  }, [data.events]);
   const polityColor = new Map(data.polities.map((p) => [p.id, p.color]));
 
   // 橫軸寬度（算刻度文字會不會太擠）
@@ -105,7 +112,7 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
       <div className="tl-controls">
         <div className="tl-date">
           <div className="tl-era">{label ? <>{label.era}<b>{label.year}</b></> : `${approx ? '約 ' : ''}${westernLabel(t, data.eras)}`}</div>
-          <div className="tl-month">{approx ? '年代是推估的' : <>{monthLabel(t, leapDate)}{label && <span>　{westernLabel(t, data.eras)}</span>}</>}</div>
+          <div className="tl-month">{approx ? '年代是推估的' : yearOnlyMonths.has(month) ? '\u00a0' : <>{monthLabel(t, leapDate)}{label && <span>　{westernLabel(t, data.eras)}</span>}</>}</div>
         </div>
         <div className="tl-buttons">
           <button className="btn-step" onClick={() => onStep(-1)} title="上一個事件">⏮</button>
