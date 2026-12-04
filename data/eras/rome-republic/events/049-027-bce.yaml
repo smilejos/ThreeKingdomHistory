@@ -1,0 +1,305 @@
+events:
+  - id: eu.bc49-rubicon
+    type: politics
+    title: 凱撒渡過盧比孔河
+    start: '-48-01'
+    place: eu.rubicon
+    importance: 1
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.rome, leaders: [龐培]}]
+    kid: 元老院要求凱撒交出兵權。凱撒帶軍跨過行省邊界往羅馬前進，雙方就此打起內戰。
+    detail: 採前49年1月的傳統羅馬紀月。古盧比孔河位置有不同說法，名言的版本也不一致。
+    routes: [{polity: eu.caesar, kind: march, path: [eu.ravenna, eu.rubicon, eu.ariminum], start: '-48-01', end: '-48-01', label: 進入義大利}]
+    evidence: [record]
+    sources: [凱撒《內戰記》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉, 阿庇安《內戰史》]
+    status: draft
+  - id: eu.bc49-cisalpine-citizenship
+    type: politics
+    title: 山南高盧居民取得羅馬公民權
+    start: ~-48-03
+    place: eu.mediolanum
+    importance: 3
+    sides: [{polity: eu.caesar, leaders: [凱撒]}]
+    kid: 凱撒推動讓山南高盧的居民成為羅馬公民。這讓波河一帶更緊密地連上義大利其他地方。
+    evidence: [record]
+    sources: [卡西烏斯・狄奧《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc49-massilia-siege
+    type: siege
+    title: 凱撒部隊圍攻馬賽
+    start: ~-48-04
+    place: eu.massilia
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [德基穆斯・布魯圖斯]}, {name: 馬賽守軍, leaders: [多米提烏斯]}]
+    winner: eu.caesar
+    kid: 馬賽不肯讓凱撒接管城市。他留下部隊在港外和城外圍攻，馬賽最後講和。
+    detail: 圍攻跨前49年數月，秋季投降後馬賽保留若干地方權利，失去大批周邊土地與軍政自主。
+    evidence: [record]
+    sources: [凱撒《內戰記》, 阿庇安《內戰史》]
+    status: draft
+    end: ~-48-10
+  - id: eu.bc49-ilerda
+    type: battle
+    title: 凱撒在伊萊爾達迫使龐培部隊投降
+    start: '-48-08'
+    place: eu.ilerda
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.rome, leaders: [阿弗拉尼烏斯、佩特雷烏斯]}]
+    winner: eu.caesar
+    kid: 凱撒先去伊比利阻斷龐培在西方的補給。他包圍伊萊爾達附近的軍隊，迫使對方投降。
+    detail: 近期研究的現代曆換算和羅馬原紀月有落差。本稿採任務指定前49年8月快照，代表伊萊爾達投降及西、南行省連續接收。
+    routes: [{polity: eu.caesar, kind: march, path: [eu.narbo, eu.pirene, eu.ilerda], start: '-48-08', end: '-48-08', label: 西進伊比利}]
+    evidence: [record]
+    sources: [凱撒《內戰記》, 阿庇安《內戰史》]
+    status: draft
+  - id: eu.bc48-dyrrhachium
+    type: battle
+    title: 龐培在狄拉奇烏姆突破封鎖
+    start: ~-47-07
+    place: eu.dyrrhachium
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.caesar, leaders: [凱撒]}]
+    winner: eu.rome
+    kid: 凱撒想用長長的工事困住龐培軍。龐培找到突破口，凱撒只好退往希臘內陸。
+    detail: 保留龐培方對沿岸的控制。古代紀月如同法薩盧斯，不可直接視同推算儒略曆。
+    evidence: [record]
+    sources: [凱撒《內戰記》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉]
+    status: draft
+  - id: eu.bc48-pharsalus
+    type: battle
+    title: 法薩盧斯之戰
+    start: '-47-08'
+    place: eu.pharsalus
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.rome, leaders: [龐培]}]
+    winner: eu.caesar
+    kid: 龐培的騎兵想從側面包住凱撒軍，卻被預先部署的步兵攔下。龐培戰敗後離開希臘。
+    detail: 慣用羅馬紀月8月，與今人推算的儒略曆可能差數週。龐培後來赴埃及遇害，原陣營在北非和伊比利繼續作戰。
+    routes: [{polity: eu.caesar, kind: march, path: [eu.dyrrhachium, [20.95, 39.72], [21.8, 39.55], eu.pharsalus], start: ~-47-07, end: '-47-08', label: 轉入色薩利}, {polity: eu.rome, kind: march, path: [eu.dyrrhachium, [21.3, 40.45], eu.pharsalus], start: ~-47-07, end: '-47-08', label: 追向戰場}]
+    evidence: [record]
+    sources: [凱撒《內戰記》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉, 阿庇安《內戰史》]
+    status: draft
+  - id: eu.bc48-alexandrian-war
+    type: politics
+    title: 凱撒介入埃及王位之爭
+    start: ~-47-10
+    place: eu.alexandria
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.ptolemy, leaders: [克麗奧佩脫拉七世, 托勒密十三世]}]
+    kid: 凱撒到了埃及，介入克麗奧佩脫拉和她弟弟的王位爭執。亞歷山卓打了一場仗，女王後來重新執政。
+    detail: 埃及仍由托勒密王室治理。戰後塞浦路斯回到托勒密王室控制。圖書館藏書究竟受多少損害，古代記載不同。
+    evidence: [record]
+    sources: [凱撒《內戰記》, 佚名《亞歷山卓戰記》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉]
+    status: draft
+  - id: eu.bc47-zela
+    type: battle
+    title: 凱撒在澤拉擊敗法爾納克
+    start: ~-46-08
+    place: eu.zela
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.bosporus, leaders: [法爾納克二世]}]
+    winner: eu.caesar
+    kid: 法爾納克帶兵進入本都舊地。凱撒從埃及趕來，在澤拉打敗他，使這次奪地行動告終。
+    detail: 這次戰事未形成持續一年以上的占領，所以只記事件。博斯普魯斯王國後來仍存在。
+    evidence: [record]
+    sources: [佚名《亞歷山卓戰記》, 阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉]
+    status: draft
+  - id: eu.bc46-thapsus
+    type: battle
+    title: 凱撒在塔普蘇斯擊敗元老院軍
+    start: '-45-04'
+    place: eu.thapsus
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒], team: 1}, {polity: eu.rome, leaders: [梅特盧斯・西庇阿], team: 2}, {polity: eu.numidia, leaders: [尤巴一世], team: 2}]
+    winner: eu.caesar
+    kid: 元老院的軍隊與努米底亞結盟，在北非迎戰凱撒。凱撒勝利後，羅馬把努米底亞的一部分改成行省。
+    detail: 南部與東部的詳細放置是格子近似。錫爾塔周邊曾交給西提烏斯，格子依羅馬支配表示。
+    evidence: [record]
+    sources: [佚名《阿非利加戰記》, 阿庇安《內戰史》, 普魯塔克《希臘羅馬名人傳》〈小加圖傳〉]
+    status: draft
+  - id: eu.bc45-munda
+    type: battle
+    title: 孟達會戰結束凱撒內戰
+    start: '-44-03'
+    place: eu.munda
+    importance: 2
+    sides: [{polity: eu.caesar, leaders: [凱撒]}, {polity: eu.rome, leaders: [格奈烏斯・龐培]}]
+    winner: eu.caesar
+    kid: 凱撒到伊比利南部，和龐培支持者交戰。孟達會戰獲勝後，羅馬本土與行省重歸同一方。
+    detail: 通常定儒略曆前45年3月17日，古戰場位置未明。倖存的塞克斯圖斯・龐培日後另外集結艦隊。
+    evidence: [record]
+    sources: [佚名《西班牙戰記》, 卡西烏斯・狄奧《羅馬史》, 阿庇安《內戰史》]
+    status: draft
+  - id: eu.bc44-caesar-killed
+    type: death
+    title: 凱撒遇刺
+    start: '-43-03'
+    place: eu.pompey-theatre
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [凱撒, 布魯圖斯, 卡西烏斯]}]
+    kid: 一些元老擔心凱撒長久掌握大權，在一次集會上殺害了他。人們對誰能治理羅馬的爭執，接著演變成新的內戰。
+    detail: 儒略曆3月15日。集會場所在龐培劇場建築群的會議廳。參與者動機不盡相同，不能僅用「為了共和」概括。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉, 蘇維托尼烏斯《羅馬十二帝王傳・凱撒》]
+    status: draft
+  - id: eu.bc43-mutina
+    type: battle
+    title: 元老院軍解除穆提納包圍
+    start: ~-42-04
+    place: eu.mutina
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [赫爾提烏斯、屋大維]}, {name: 安東尼軍, leaders: [安東尼]}]
+    winner: eu.rome
+    kid: 安東尼想取得山南高盧，包圍穆提納。元老院派軍協助解圍，屋大維也帶兵加入。
+    detail: 此時安東尼尚未分得東部行省。此役後元老院兩位執政官皆死去，安東尼則與雷必達會合。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc43-liberators-east
+    type: politics
+    title: 布魯圖斯與卡西烏斯在東方集兵
+    start: ~-42-05
+    place: eu.antioch
+    importance: 2
+    sides: [{polity: eu.liberators, leaders: [布魯圖斯, 卡西烏斯]}, {polity: eu.rome}]
+    kid: 凱撒遇害後，布魯圖斯在馬其頓一帶掌軍，卡西烏斯在敘利亞召集部隊，準備應付來自羅馬的軍隊。
+    detail: 軍隊與地方總督歸附有先後。小亞細亞部分地區是徵收或路過，不能一概視為長期占領。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 普魯塔克《希臘羅馬名人傳》〈布魯圖斯傳〉]
+    status: draft
+  - id: eu.bc43-second-triumvirate
+    type: alliance
+    title: 安東尼、屋大維與雷必達組成三頭同盟
+    start: '-42-11'
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [屋大維, 安東尼, 雷必達]}]
+    kid: 三人聯手，依法取得治理和調動軍隊的權力。他們也公布名單，追捕反對者。
+    detail: 三人會談在波隆那一帶小島。前43年11月《提提亞法》在羅馬通過，事件定位於立法地。公敵名單含處死和沒收。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc43-cicero-death
+    type: death
+    title: 西塞羅在內戰中遇害
+    start: '-42-12'
+    place: eu.formiae
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [西塞羅]}]
+    kid: 西塞羅曾發表演說反對安東尼。三頭同盟成立後把他列入追捕名單，西塞羅在離開時被殺害。
+    detail: 遇害地在福爾米亞附近。遺體遭公開陳列的細節見後世史書。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 普魯塔克《希臘羅馬名人傳》〈西塞羅傳〉]
+    status: draft
+  - id: eu.bc42-sextus-sicily
+    type: politics
+    title: 塞克斯圖斯・龐培奪下西西里
+    start: ~-41-01
+    place: eu.messana
+    importance: 2
+    sides: [{polity: eu.sextus-pompey, leaders: [塞克斯圖斯・龐培]}, {polity: eu.rome}]
+    kid: 龐培的兒子靠艦隊取得西西里港口。他的船能阻擋往義大利送糧的航路。
+    detail: 前43年末至前42年逐步取得西西里和海上優勢。薩丁尼亞則到前40年前後。馬爾他的駐軍歸屬難判，本稿維持羅馬色。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc42-philippi
+    type: battle
+    title: 腓立比會戰結束刺殺者的抵抗
+    start: '-41-10'
+    place: eu.philippi
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [屋大維、安東尼]}, {polity: eu.liberators, leaders: [布魯圖斯、卡西烏斯]}]
+    winner: eu.rome
+    kid: 屋大維與安東尼帶軍到馬其頓，和布魯圖斯、卡西烏斯交戰。打了兩次後，三頭同盟的軍隊取勝。
+    detail: 兩次戰鬥相隔約三週，按前42年10月記。卡西烏斯與布魯圖斯各在敗局後自盡。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 普魯塔克《希臘羅馬名人傳》〈布魯圖斯傳〉, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc40-brundisium-treaty
+    type: alliance
+    title: 布林迪西協定暫時平息紛爭
+    start: '-39-10'
+    place: eu.brundisium
+    importance: 2
+    sides: [{polity: eu.antony, leaders: [安東尼]}, {polity: eu.rome, leaders: [屋大維, 雷必達]}]
+    kid: 安東尼和屋大維談好：安東尼管羅馬領地東部，屋大維管西部。雷必達仍在北非掌兵。
+    detail: 伊利里亞界線在斯科德拉附近，沿岸格只以主要指揮勢力表現。埃及仍是獨立王國。雷必達的非洲依約定併入 eu.rome。
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 卡西烏斯・狄奧《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈安東尼傳〉]
+    status: draft
+  - id: eu.bc37-herod-jerusalem
+    type: siege
+    title: 希律取得耶路撒冷
+    start: ~-36-07
+    place: eu.jerusalem
+    importance: 2
+    sides: [{polity: eu.judaea, leaders: [希律], team: 1}, {polity: eu.antony, leaders: [索西烏斯], team: 1}, {name: 哈斯蒙尼守軍, leaders: [安提柯], team: 2}]
+    kid: 羅馬支持希律成為猶太王。希律和羅馬軍攻進耶路撒冷，取代了哈斯蒙尼家族最後一位掌權者。
+    detail: 前40年安息支持安提柯入主耶路撒冷，希律同年獲羅馬承認。前37年才掌握城。連續使用猶太王國 ID，王室更替寫在領袖與事件。
+    evidence: [record]
+    sources: [約瑟夫斯《猶太古史》卷十四, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc36-naulochus
+    type: battle
+    title: 阿格里帕擊敗塞克斯圖斯的艦隊
+    start: '-35-09'
+    place: eu.naulochus
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [阿格里帕]}, {polity: eu.sextus-pompey, leaders: [塞克斯圖斯・龐培]}]
+    winner: eu.rome
+    kid: 屋大維的將領阿格里帕率艦隊打贏海戰。塞克斯圖斯離開西西里，羅馬恢復對島上港口的控制。
+    detail: 儒略曆前36年9月3日。雷必達同時在島上有軍隊，事後被屋大維排除於三頭政治之外。
+    routes: [{polity: eu.rome, kind: naval, path: [eu.rhegium, [15.47, 38.35], eu.naulochus], start: '-35-09', end: '-35-09', label: 西西里海戰}]
+    evidence: [record]
+    sources: [阿庇安《內戰史》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc35-octavian-illyria
+    type: politics
+    title: 屋大維把軍隊帶進伊利里亞
+    start: ~-34-06
+    place: eu.siscia
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [屋大維]}, {name: 潘諾尼亞人}]
+    kid: 屋大維帶兵沿山路和河道進入伊利里亞，在塞格斯提卡留下軍事據點。
+    detail: 前35至前33年遠征並未控制整個多瑙河以南。塞格斯提卡在庫帕河與薩瓦河交會處。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・伊利里亞戰爭》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc34-alexandria-donations
+    type: politics
+    title: 安東尼在亞歷山卓宣布封地
+    start: ~-33-10
+    place: eu.alexandria
+    importance: 2
+    sides: [{polity: eu.antony, leaders: [安東尼]}, {polity: eu.ptolemy, leaders: [克麗奧佩脫拉七世]}]
+    kid: 安東尼和克麗奧佩脫拉替幾個孩子宣布頭銜與封地。部分土地仍由原來的國王和官員管理。
+    detail: 「亞歷山卓捐贈」兼有政治表演、實際讓地與對未征服土地的宣稱。敘利亞主格只記可考的主導勢力。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈安東尼傳〉, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc31-actium
+    type: battle
+    title: 亞克興海戰
+    start: '-30-09'
+    place: eu.actium
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [屋大維, 阿格里帕], team: 1}, {polity: eu.antony, leaders: [安東尼], team: 2}, {polity: eu.ptolemy, leaders: [克麗奧佩脫拉七世], team: 2}]
+    winner: eu.rome
+    kid: 屋大維的船隊堵住安東尼和克麗奧佩脫拉的艦隊。兩人離開戰場，屋大維取得海上優勢。
+    detail: 儒略曆前31年9月2日。關於安東尼與克麗奧佩脫拉行動目的、戰前逃離計畫等，羅馬傳統與現代解讀各有說法。
+    routes: [{polity: eu.rome, kind: naval, path: [[20.6, 39.04], eu.actium-gulf, eu.actium], start: '-30-09', end: '-30-09', label: 封鎖灣口}, {polity: eu.ptolemy, kind: retreat, path: [eu.actium, eu.actium-gulf, [20.29, 37.83], [21.55, 35.1]], start: '-30-09', end: '-30-09', label: 埃及船隊離場}]
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈安東尼傳〉, 卡西烏斯・狄奧《羅馬史》卷五十]
+    status: draft
+  - id: eu.bc30-egypt-annexed
+    type: politics
+    title: 羅馬接管托勒密埃及
+    start: '-29-08'
+    place: eu.alexandria
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [屋大維]}, {polity: eu.antony, leaders: [安東尼]}, {polity: eu.ptolemy, leaders: [克麗奧佩脫拉七世]}]
+    kid: 屋大維的軍隊進入亞歷山卓。安東尼與克麗奧佩脫拉相繼死去，埃及由羅馬派官員管理。
+    detail: 儒略曆前30年8月。克麗奧佩脫拉之死傳統記為自盡，死法無定論。埃及受屋大維派遣的長官管理。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈安東尼傳〉, 卡西烏斯・狄奧《羅馬史》卷五十一, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft

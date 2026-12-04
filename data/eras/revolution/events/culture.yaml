@@ -1,0 +1,896 @@
+events:
+  - id: eu.1789-blake-innocence
+    type: work
+    title: 布雷克製作《天真之歌》
+    start: ~1789-07
+    place: eu.londinium
+    importance: 3
+    kid: 布雷克把自己的詩和圖畫印在一起，讓詩也能像圖畫書一樣閱讀。
+    sources:
+      - 威廉・布雷克檔案，《天真之歌》1789 年印本
+    status: draft
+    people:
+      - 威廉・布雷克
+    evidence:
+      - record
+    detail: 僅知初版年份，置於年中。
+  - id: eu.1789-lavoisier-chemistry
+    type: science
+    title: 拉瓦節出版《化學基礎論》
+    start: ~1789-07
+    place: eu.paris
+    importance: 2
+    kid: 拉瓦節用稱量和實驗解釋物質怎麼改變，並整理新的化學名稱，讓別人更容易重做實驗。
+    sources:
+      - 拉瓦節《化學基礎論》1789 年巴黎初版與瑪麗－安娜版圖
+    status: draft
+    people:
+      - 安托萬・拉瓦節
+      - 瑪麗－安娜・拉瓦節
+    evidence:
+      - record
+    detail: 初版標示 1789 年，置於年中。
+  - id: eu.1790-burke-reflections
+    type: work
+    title: 柏克出版《法國大革命反思》
+    start: "1790-11-01"
+    place: eu.londinium
+    importance: 2
+    kid: 英國議員柏克寫書質疑革命的做法，引起其他作者反駁。歐洲讀者從書報上一起爭論法國。
+    sources:
+      - 愛德蒙・柏克《法國大革命反思》1790 年首版與出版公告
+    status: draft
+    people:
+      - 愛德蒙・柏克
+    evidence:
+      - record
+  - id: eu.1791-metre-definition
+    type: science
+    title: 法國採用公尺計畫
+    start: "1791-03-26"
+    place: eu.paris
+    importance: 1
+    kid: 學者想讓每個地方用同一種長度。他們提議按地球的大小定出一公尺，再派人去測量。
+    sources:
+      - 國際度量衡局，第 19 屆國際度量衡大會報告．孔多塞的提案與 1791 年表決
+    status: draft
+    people:
+      - 孔多塞
+      - 讓－夏爾・德・博爾達
+    evidence:
+      - record
+  - id: eu.1791-de-gouges
+    type: belief
+    title: 奧蘭普・德古熱發表《女權宣言》
+    start: 1791-09
+    place: eu.paris
+    importance: 1
+    kid: 德古熱模仿《人權和公民權宣言》，要求婦女也有平等參政和發言的權利。
+    sources:
+      - 法國國家圖書館，奧蘭普・德古熱《婦女與女性公民權利宣言》1791 年印本
+    status: draft
+    people:
+      - 奧蘭普・德古熱
+    evidence:
+      - record
+    detail: 初版小冊只印年份，出版通行定於九月，確切日未採。
+  - id: eu.1791-magic-flute
+    type: work
+    title: 莫札特《魔笛》首演
+    start: "1791-09-30"
+    place: eu.vienna
+    importance: 2
+    kid: 莫札特和席卡內德把冒險、歌唱和魔法放進同一齣歌劇。《魔笛》在維也納面向市民的劇院演出。
+    sources:
+      - 國際莫札特基金會，《魔笛》首演劇目與總譜，作品 620
+    status: draft
+    people:
+      - 沃夫岡・阿瑪迪斯・莫札特
+      - 伊曼紐爾・席卡內德
+    evidence:
+      - record
+  - id: eu.1792-marseillaise
+    type: work
+    title: 《馬賽曲》誕生
+    start: "1792-04-25"
+    place: eu.strasbourg
+    importance: 2
+    kid: 軍官魯熱・德・利爾在史特拉斯堡寫了一首軍歌。馬賽志願軍唱著它到巴黎，這首歌因而得名。
+    sources:
+      - 法國國民議會，〈馬賽曲〉館藏與革命年表．4 月 25 至 26 日
+    status: draft
+    people:
+      - 魯熱・德・利爾
+    evidence:
+      - record
+    detail: 當夜開始創作，翌晨帶去試唱。
+  - id: eu.1792-meridian-survey
+    type: journey
+    title: 德朗布爾與梅尚出發測地
+    start: ~1792-06
+    place: eu.paris
+    importance: 2
+    kid: 兩組測量員分頭量城鎮之間的角度和距離，合起來算出敦克爾克到巴塞隆納沿線的地球弧長。
+    sources:
+      - 國際度量衡局，德朗布爾與梅尚測地 1792–1798 https://www.bipm.org/en/-/2024-10-01-metre-radio
+    status: draft
+    people:
+      - 讓－巴蒂斯特・德朗布爾
+      - 皮耶・梅尚
+    evidence:
+      - record
+    detail: 六月為測量任務開展，南北組別分頭出發，取月級估計。
+    topics:
+      - tech
+    routes:
+      - polity: eu.france
+        kind: journey
+        path:
+          - eu.paris
+          - eu.dunkerque
+        start: 1792-06
+        end: 1793-06
+      - polity: eu.france
+        kind: journey
+        path:
+          - eu.paris
+          - eu.perpignan
+          - eu.barcelona
+        start: 1792-06
+        end: 1793-06
+  - id: eu.1792-wollstonecraft
+    type: belief
+    title: 沃斯通克拉夫特出版《女權辯護》
+    start: ~1792-07
+    place: eu.londinium
+    importance: 2
+    kid: 沃斯通克拉夫特主張，女孩和男孩都應有機會受教育，長大後才能更自主地生活。
+    sources:
+      - 大英圖書館，瑪麗・沃斯通克拉夫特《女權辯護》1792 年首版
+    status: draft
+    people:
+      - 瑪麗・沃斯通克拉夫特
+    evidence:
+      - record
+    detail: 初版書名頁只有年份，置於年中。
+  - id: eu.1793-louvre-opens
+    type: building
+    title: 羅浮宮向公眾開放
+    start: "1793-08-10"
+    place: eu.paris
+    importance: 2
+    kid: 原來的王宮開設公共博物館。一般人也能進去看過去由王室、教會等收藏的藝術品。
+    sources:
+      - 羅浮宮，博物館沿革與 1793 年開館藏品目錄
+    status: draft
+    people:
+      - 羅浮宮博物館管理委員會
+    evidence:
+      - record
+    detail: 取首次正式開幕，後來展廳仍曾因整修關閉。
+    topics:
+      - thought-arts
+  - id: eu.1793-festival-reason
+    type: belief
+    title: 巴黎舉行理性節
+    start: "1793-11-10"
+    place: eu.paris
+    importance: 2
+    kid: 巴黎有人把聖母院改作慶典場所，歌頌理性。各地對宗教的做法不同，也有人繼續信仰天主教。
+    sources:
+      - 法國國家圖書館，1793 年巴黎理性節圖像與共和二年霧月二十日記錄
+    status: draft
+    people:
+      - 巴黎公社
+      - 歌劇表演者
+    evidence:
+      - record
+  - id: eu.1793-marat-david
+    type: work
+    title: 大衛獻上《馬拉之死》
+    start: "1793-11-14"
+    place: eu.paris
+    importance: 2
+    kid: 畫家大衛把遇害的馬拉畫成革命紀念人物，送給國民公會。構圖表現大衛的立場。
+    sources:
+      - 比利時皇家美術館，大衛《馬拉之死》館藏 3260；國民公會共和二年霧月二十四日記錄
+    status: draft
+    people:
+      - 賈克－路易・大衛
+    evidence:
+      - record
+    detail: 日期採向國民公會獻畫日。
+  - id: eu.1794-supreme-being
+    type: belief
+    title: 最高存在節
+    start: "1794-06-08"
+    place: eu.paris
+    importance: 2
+    kid: 革命政府在巴黎辦大型典禮，歌頌它所稱的最高存在。大衛安排場景，羅伯斯庇爾在活動中致詞。
+    sources:
+      - 法國國家圖書館，《最高存在節》版畫與共和二年牧月二十日節程
+    status: draft
+    people:
+      - 羅伯斯庇爾
+      - 賈克－路易・大衛
+    evidence:
+      - record
+  - id: eu.1794-chappe-telegraph
+    type: invention
+    title: 夏普通訊塔傳來里爾消息
+    start: "1794-08"
+    place: eu.lille
+    importance: 1
+    kid: 人在一座塔讀懂遠處塔頂的手臂姿勢，再做同樣的動作。消息就能一站一站傳到巴黎。
+    sources:
+      - 法國工藝博物館，《光學電報》導讀與模型典藏 https://www.arts-et-metiers.net/sites/arts-et-metiers/files/2021-10/field_media_document-445-fo_telegraphe-optique.pdf
+    status: draft
+    people:
+      - 克洛德・夏普
+      - 伊尼亞斯・夏普
+    evidence:
+      - record
+    detail: 里爾與巴黎線於 1794 年啟用，以傳報勒凱努瓦軍情的示例定位。
+  - id: eu.1794-polytechnique
+    type: founding
+    title: 中央公共工程學校成立
+    start: "1794-09-28"
+    place: eu.paris
+    importance: 2
+    kid: 革命政府創辦學校，培養能測量、畫圖和設計工程的人。隔年學校改稱綜合理工學校。
+    sources:
+      - 巴黎綜合理工學校檔案，1794 年 9 月 28 日設校法令
+    status: draft
+    people:
+      - 加斯帕爾・蒙日
+      - 拉札爾・卡諾
+    evidence:
+      - record
+    detail: 法令先設中央公共工程學校，12 月開課。
+    topics:
+      - tech
+  - id: eu.1794-arts-metiers
+    type: building
+    title: 法國設立工藝保存館
+    start: "1794-10-10"
+    place: eu.paris
+    importance: 2
+    kid: 葛雷瓜爾建議把工具、機器和模型收在一起，讓工匠和學生研究別人怎麼做出好用的器具。
+    sources:
+      - 法國工藝博物館，葛雷瓜爾的共和三年葡月十九日報告及設立法令
+    status: draft
+    people:
+      - 亨利・葛雷瓜爾
+    evidence:
+      - record
+  - id: eu.1795-metric-law
+    type: science
+    title: 法國制定公制度量衡
+    start: "1795-04-07"
+    place: eu.paris
+    importance: 2
+    kid: 法國用一套新單位統一各地的長度、容量和重量。新單位以十進位換算，買賣時比較好算。
+    sources:
+      - 共和三年芽月十八日《度量衡法》
+    status: draft
+    people:
+      - 國民公會
+      - 國家度量衡委員會
+    evidence:
+      - record
+  - id: eu.1795-marseillaise-anthem
+    type: work
+    title: 《馬賽曲》成為國歌
+    start: "1795-07-14"
+    place: eu.paris
+    importance: 3
+    kid: 國民公會採用這首從軍歌流傳開來的曲子作國歌。它日後曾被停用，也再次被定為國歌。
+    sources:
+      - 法國國民議會，共和三年穫月二十六日關於《馬賽曲》的法令
+    status: draft
+    people:
+      - 魯熱・德・利爾
+      - 國民公會
+    evidence:
+      - record
+  - id: eu.1795-paris-conservatoire
+    type: founding
+    title: 巴黎音樂院成立
+    start: "1795-08-03"
+    place: eu.paris
+    importance: 3
+    kid: 法國設立音樂院，要教歌唱和演奏樂器，也培養公共典禮需要的樂手。
+    sources:
+      - 巴黎國立高等音樂舞蹈學院，共和三年熱月十六日創設法令
+    status: draft
+    people:
+      - 貝爾納・薩雷特
+      - 弗朗索瓦－約瑟夫・戈塞克
+    evidence:
+      - record
+    topics:
+      - thought-arts
+  - id: eu.1795-institut-de-france
+    type: founding
+    title: 法蘭西學會成立
+    start: "1795-10-25"
+    place: eu.paris
+    importance: 3
+    kid: 學會把研究科學、文學、藝術等領域的人聚在一起，成為革命後新的全國學術組織。
+    sources:
+      - 法蘭西學會，共和四年霧月三日創設法令
+    status: draft
+    people:
+      - 皮耶－克洛德－弗朗索瓦・多努
+      - 國民公會
+    evidence:
+      - record
+    topics:
+      - thought-arts
+  - id: eu.1796-jenner
+    type: science
+    title: 簡納試驗牛痘接種
+    start: "1796-05-14"
+    place: eu.berkeley
+    importance: 1
+    kid: 醫師簡納注意到，有些得過牛痘的人後來沒有得天花。他研究這個現象，成為疫苗史上的轉折。
+    sources:
+      - 愛德華・簡納《牛痘的原因與影響之探究》1798 年，第 17 例
+    status: draft
+    people:
+      - 愛德華・簡納
+      - 莎拉・奈姆斯
+      - 詹姆斯・菲普斯
+    evidence:
+      - record
+    detail: 簡納在兒童身上做試驗。今日人體研究已有嚴格倫理規範。
+  - id: eu.1796-laplace-system
+    type: science
+    title: 拉普拉斯出版《宇宙體系論》
+    start: ~1796-07
+    place: eu.paris
+    importance: 2
+    kid: 拉普拉斯用自然規律解釋太陽和行星如何運行，也提出太陽系可能從轉動的氣體形成。
+    sources:
+      - 拉普拉斯《宇宙體系論》共和四年初版
+    status: draft
+    people:
+      - 皮耶－西蒙・拉普拉斯
+    evidence:
+      - record
+    detail: 初版僅採年份，置於年中。
+  - id: eu.1797-goethe-schiller-ballads
+    type: work
+    title: 歌德與席勒寫敘事詩
+    start: ~1797-07
+    place: eu.weimar
+    importance: 3
+    kid: 兩位作家互寄作品，寫了能用來朗誦的故事詩。席勒的年刊把不少新詩送到讀者手中。
+    sources:
+      - 席勒編《1798 年繆思年鑑》初版；歌德與席勒 1797 年通信
+    status: draft
+    people:
+      - 約翰・沃夫岡・馮・歌德
+      - 弗里德里希・席勒
+    evidence:
+      - record
+    detail: 指 1797 年兩人的創作期，作品各有完稿時間。
+  - id: eu.1798-creation-haydn
+    type: work
+    title: 海頓《創世紀》首次演出
+    start: "1798-04-30"
+    place: eu.vienna
+    importance: 2
+    kid: 海頓寫了一部由歌者和樂團合力演出的作品，用音樂描繪光明、動物和世界的出現。
+    sources:
+      - 海頓研究所，《創世紀》演出資料與作品目錄 Hob. XXI:2
+    status: draft
+    people:
+      - 約瑟夫・海頓
+    evidence:
+      - record
+    detail: 維也納施瓦岑貝格宮為首次私人演出，1799 年另有首次公開演出。
+  - id: eu.1798-jenner-inquiry
+    type: science
+    title: 簡納出版牛痘研究
+    start: ~1798-07
+    place: eu.londinium
+    importance: 3
+    kid: 簡納把多年觀察和試驗記錄印成小冊子，讓其他醫師能檢視他的結果。
+    sources:
+      - 愛德華・簡納《牛痘的原因與影響之探究》1798 年倫敦初版
+    status: draft
+    people:
+      - 愛德華・簡納
+    evidence:
+      - record
+    detail: 初版僅取年份，置於年中。
+  - id: eu.1798-institut-egypte
+    type: founding
+    title: 埃及研究院成立
+    start: "1798-08-22"
+    place: eu.cairo
+    importance: 2
+    kid: 隨法軍來到埃及的學者在開羅組成研究院。他們測繪地形、記錄動植物及古蹟。
+    sources:
+      - 《埃及研究院會議紀錄》，共和六年熱月五日；拿破崙基金會埃及遠征年表
+    status: draft
+    people:
+      - 加斯帕爾・蒙日
+      - 克洛德－路易・貝托萊
+    evidence:
+      - record
+    topics:
+      - tech
+  - id: eu.1799-metre-standards
+    type: science
+    title: 公尺和公斤原器交存
+    start: "1799-06-22"
+    place: eu.paris
+    importance: 2
+    kid: 科學家把製成的一公尺和一公斤標準交給國家保存。日後各地能拿自己的器具和標準比對。
+    sources:
+      - 國際度量衡局，第 25 屆國際度量衡大會報告第 32 頁，1799 年 6 月 22 日交存
+    status: draft
+    people:
+      - 讓－巴蒂斯特・德朗布爾
+      - 皮耶・梅尚
+      - 路易・勒費弗爾－吉諾
+    evidence:
+      - record
+  - id: eu.1799-rosetta-stone
+    type: science
+    title: 羅塞塔石碑出土
+    start: 1799-07
+    place: eu.fort-julien
+    importance: 1
+    kid: 法國工兵發現一塊刻有三種文字的大石碑。後來學者把文字放在一起對照，逐步讀懂古埃及文字。
+    sources:
+      - 大英博物館，羅塞塔石碑 EA24 與《解讀古埃及》展覽資料 https://www.britishmuseum.org/sites/default/files/2022-10/Hieroglyphs_unlocking_ancient_Egypt_large_print_guide_The_British_Museum.pdf
+    status: draft
+    people:
+      - 皮耶－弗朗索瓦・布夏爾
+      - 法國工兵
+    evidence:
+      - inscription
+    detail: 採大英博物館的 1799 年 7 月，當日有不同說法，暫未選定日期。
+    topics:
+      - tech
+  - id: eu.1799-david-sabines
+    type: work
+    title: 大衛展出《薩賓婦女》
+    start: "1799-12-21"
+    place: eu.paris
+    importance: 2
+    kid: 大衛畫古代故事裡的婦女站在兩支軍隊中間，試著讓親人停戰。巴黎觀眾買票就能進去看。
+    sources:
+      - 羅浮宮，大衛《薩賓婦女》INV 3691 https://collections.louvre.fr/en/ark:/53355/cl010065426
+    status: draft
+    people:
+      - 賈克－路易・大衛
+    evidence:
+      - record
+    detail: 取首次付費展覽開幕日。
+  - id: eu.1800-volta-pile
+    type: invention
+    title: 伏打介紹電池
+    start: "1800-03-20"
+    place: eu.como
+    importance: 1
+    kid: 伏打把不同材料做成一疊，得到能持續一段時間的電流。科學家從此有了新的工具研究電。
+    sources:
+      - 英國皇家學會，伏打致約瑟夫・班克斯信，1800 年 3 月 20 日，《哲學會刊》第 90 卷
+    status: draft
+    people:
+      - 亞歷山德羅・伏打
+    evidence:
+      - record
+    detail: 日期取署名於科莫的書信。
+  - id: eu.1800-beethoven-first
+    type: work
+    title: 貝多芬第一號交響曲首演
+    start: "1800-04-02"
+    place: eu.vienna
+    importance: 3
+    kid: 貝多芬在維也納辦音樂會，讓大家聽他寫的新交響曲，也演出前輩作曲家的音樂。
+    sources:
+      - 貝多芬之家，第一號交響曲作品 21 首演資料
+    status: draft
+    people:
+      - 路德維希・范・貝多芬
+    evidence:
+      - record
+  - id: eu.1801-gauss-disquisitiones
+    type: science
+    title: 高斯出版《算術研究》
+    start: ~1801-07
+    place: eu.leipzig
+    importance: 2
+    kid: 高斯把數字除完剩多少的規律寫成一套方法，讓人可以用一致的記號研究整數。
+    sources:
+      - 卡爾・弗里德里希・高斯《算術研究》1801 年萊比錫初版
+    status: draft
+    people:
+      - 卡爾・弗里德里希・高斯
+    evidence:
+      - record
+    detail: 初版年份確定，採年中，不用序文署日代替出版日。
+  - id: eu.1801-volta-paris
+    type: science
+    title: 伏打在巴黎展示電池
+    start: "1801-11-07"
+    place: eu.paris
+    importance: 3
+    kid: 伏打到巴黎向學者展示電池。法國研究者得以親眼看見這種新的電流來源。
+    sources:
+      - 法蘭西學會，伏打 1801 年 11 月示範會議紀錄
+    status: draft
+    people:
+      - 亞歷山德羅・伏打
+    evidence:
+      - record
+  - id: eu.1802-genie-du-christianisme
+    type: work
+    title: 夏多布里昂出版《基督教真諦》
+    start: 1802-04
+    place: eu.paris
+    importance: 3
+    kid: 法國剛恢復天主教公開活動，夏多布里昂也寫書談宗教如何影響藝術、文學和生活。
+    sources:
+      - 法國國家圖書館，夏多布里昂《基督教真諦》1802 年初版
+    status: draft
+    people:
+      - 弗朗索瓦－勒內・德・夏多布里昂
+    evidence:
+      - record
+    detail: 取首版出版月。
+  - id: eu.1802-heiligenstadt-testament
+    type: work
+    title: 貝多芬寫下《海利根施塔特遺書》
+    start: "1802-10-06"
+    place: eu.vienna
+    importance: 2
+    kid: 貝多芬的聽力越來越差。他寫信告訴弟弟自己的苦惱，也說音樂是他想繼續活下去的理由。
+    sources:
+      - 貝多芬之家，《海利根施塔特遺書》1802 年 10 月 6 日與 10 日手稿
+    status: draft
+    people:
+      - 路德維希・范・貝多芬
+    evidence:
+      - record
+    detail: 文件寫於海利根施塔特，今維也納北部。信件生前未寄出。
+  - id: eu.1803-fourcroy-pharmacy
+    type: founding
+    title: 法國改革藥師教育
+    start: "1803-04-11"
+    place: eu.paris
+    importance: 3
+    kid: 法國以法律規定藥師要受訓和通過考試，並在巴黎等城設立藥學學校。
+    sources:
+      - 共和十一年芽月二十一日《藥學法》；巴黎大學藥學院校史
+    status: draft
+    people:
+      - 安托萬－弗朗索瓦・德・富克魯瓦
+    evidence:
+      - record
+    detail: 共和曆十一年芽月二十一日。
+    topics:
+      - tech
+  - id: eu.1803-balmis-expedition
+    type: journey
+    title: 西班牙疫苗遠征出航
+    start: "1803-11-30"
+    place: eu.a-coruna
+    importance: 2
+    kid: 船隊從西班牙去往美洲，希望把天花疫苗帶到海外。同行孩童承擔了傳遞疫苗的負擔。
+    sources:
+      - 西班牙印度事務總檔案館，巴爾米斯皇家疫苗遠征，1803 年啟航名單
+    status: draft
+    people:
+      - 弗朗西斯科・哈維爾・德・巴爾米斯
+      - 伊莎貝爾・森達爾
+    evidence:
+      - record
+    detail: 航線越出歐洲地圖，圖卡用出發港。
+    topics:
+      - tech
+  - id: eu.1804-penydarren
+    type: invention
+    title: 特里維西克試行蒸汽機車
+    start: "1804-02-21"
+    place: eu.merthyr-tydfil
+    importance: 1
+    kid: 特里維西克讓蒸汽機拉著載貨車走上鐵軌。機車能拖動重物，但當時有些鐵軌承受不了它。
+    sources:
+      - 威爾斯國家博物館，佩尼達倫機車模型；特里維西克 1804 年 2 月 22 日書信
+    status: draft
+    people:
+      - 理查・特里維西克
+    evidence:
+      - record
+  - id: eu.1804-civil-code
+    type: work
+    title: 《拿破崙法典》頒布
+    start: "1804-03-21"
+    place: eu.paris
+    importance: 1
+    kid: 法國把契約、財產和家庭規則編進一部民法典。它讓各地有共同法律，也限制了已婚女性在家庭中的權利。
+    sources:
+      - 共和十二年風月三十日《法國人民民法典》，第 213、217、544 條
+    status: draft
+    people:
+      - 拿破崙・波拿巴
+      - 讓－艾蒂安－馬里・波塔利斯
+    evidence:
+      - record
+    detail: 當年名稱為《法國人民民法典》，1807 年才正式改稱《拿破崙法典》。
+    topics:
+      - thought-arts
+  - id: eu.1805-eroica
+    type: work
+    title: 貝多芬《英雄》公開首演
+    start: "1805-04-07"
+    place: eu.vienna
+    importance: 1
+    kid: 《英雄》比許多當時的交響曲更長，音樂一會兒激昂，一會兒哀傷。手稿的題名原本寫著拿破崙的姓，後來被刪去。
+    sources:
+      - 貝多芬之家，第三號交響曲作品 55 首演資料與手稿題名頁
+    status: draft
+    people:
+      - 路德維希・范・貝多芬
+    evidence:
+      - record
+    detail: 採維也納河畔劇院公開首演日，之前已有私人演出。存世譜稿可見波拿巴字樣被刪除。貝多芬因稱帝消息當場撕毀譜頁的說法來自後來的回憶。
+  - id: eu.1805-dalton-atoms-paper
+    type: science
+    title: 道耳頓發表早期原子重量表
+    start: ~1805-07
+    place: eu.manchester
+    importance: 3
+    kid: 道耳頓用原子的想法來解釋氣體怎麼混合，也試著列出不同原子的相對重量。
+    sources:
+      - 約翰・道耳頓〈論水與其他液體吸收氣體〉，《曼徹斯特文哲學會會刊》1805 年
+    status: draft
+    people:
+      - 約翰・道耳頓
+    evidence:
+      - record
+    detail: 論文於 1803 年宣讀，1805 年刊印，置於年中。
+  - id: eu.1806-arc-de-triomphe
+    type: building
+    title: 拿破崙下令修建凱旋門
+    start: "1806-02-18"
+    place: eu.paris
+    importance: 2
+    kid: 拿破崙下令在巴黎興建大拱門，紀念法軍出征。工程跨過幾次政權更替，很多年後才完成。
+    sources:
+      - 法國國家古蹟中心，凱旋門起建與 1806 年 2 月 18 日敕令 https://www.paris-arc-de-triomphe.fr/decouvrir/genese-et-premiere-pierre
+    status: draft
+    people:
+      - 拿破崙・波拿巴
+      - 讓－弗朗索瓦－泰雷茲・夏爾格蘭
+    evidence:
+      - record
+    detail: 2 月 18 日發布建造敕令，8 月 15 日奠基，工程延至 1836 年才完工。
+  - id: eu.1807-hegel-phenomenology
+    type: work
+    title: 黑格爾出版《精神現象學》
+    start: ~1807-07
+    place: eu.bamberg
+    importance: 2
+    kid: 黑格爾請讀者想一想，人如何改變自己認識世界的方式。書在邦貝格與維爾茲堡出版。
+    sources:
+      - 格奧爾格・威廉・弗里德里希・黑格爾《精神現象學》1807 年初版書名頁
+    status: draft
+    people:
+      - 格奧爾格・威廉・弗里德里希・黑格爾
+    evidence:
+      - record
+    detail: 初版年份確定，置於年中。
+  - id: eu.1808-david-coronation
+    type: work
+    title: 大衛展出《拿破崙加冕》
+    start: "1808-02-07"
+    place: eu.paris
+    importance: 2
+    kid: 拿破崙請大衛畫加冕典禮。畫面選了拿破崙替約瑟芬戴上皇冠的一刻，有些人物的位置經過安排。
+    sources:
+      - 羅浮宮，大衛《拿破崙一世與約瑟芬加冕》INV 3699 https://collections.louvre.fr/ark:/53355/cl010065720
+    status: draft
+    people:
+      - 賈克－路易・大衛
+    evidence:
+      - record
+  - id: eu.1808-goethe-faust
+    type: work
+    title: 歌德《浮士德》第一部出版
+    start: ~1808-07
+    place: eu.tubingen
+    importance: 2
+    kid: 浮士德想知道更多，也想對人生有新的體驗。歌德讓他和一位神祕來客立下約定，再寫出這個選擇的後果。
+    sources:
+      - 德國文本檔案，歌德《浮士德：悲劇》1808 年科塔印本
+    status: draft
+    people:
+      - 約翰・沃夫岡・馮・歌德
+    evidence:
+      - record
+    detail: 採圖賓根初版出版年，置於年中。作品故事中的超自然情節為文學。
+  - id: eu.1808-dalton-new-system
+    type: science
+    title: 道耳頓出版《化學哲學新體系》
+    start: ~1808-07
+    place: eu.manchester
+    importance: 2
+    kid: 道耳頓提出，同一種元素的原子有共同特點，不同元素能按簡單比例組成新物質。
+    sources:
+      - 約翰・道耳頓《化學哲學新體系》第一卷第一部，1808 年初版
+    status: draft
+    people:
+      - 約翰・道耳頓
+    evidence:
+      - record
+    detail: 採第一部出版年，置於年中。
+  - id: eu.1810-appert-prize
+    type: invention
+    title: 阿佩爾獲得食品保存獎金
+    start: "1810-01-25"
+    place: eu.paris
+    importance: 2
+    kid: 法國政府獎勵阿佩爾的保存食物方法，也要求他把方法寫出來，讓別人能使用。
+    sources:
+      - 尼古拉・阿佩爾《保存各種動植物食品的方法》1810 年版，內政部書信
+    status: draft
+    people:
+      - 尼古拉・阿佩爾
+    evidence:
+      - record
+    detail: 採內政部獎勵書信所署日期。
+  - id: eu.1810-appert-book
+    type: invention
+    title: 阿佩爾公開食品裝瓶保存法
+    start: ~1810-07
+    place: eu.paris
+    importance: 2
+    kid: 阿佩爾把食物放在密封容器中加熱，讓食物能存更久。他用過玻璃瓶，後來也有人使用金屬罐。
+    sources:
+      - 威康典藏，阿佩爾《保存各種動植物食品的方法》1810 年巴黎首版 https://wellcomecollection.org/works/n4qmmn5u
+    status: draft
+    people:
+      - 尼古拉・阿佩爾
+    evidence:
+      - record
+    detail: 首版只取年份，置於年中。
+  - id: eu.1810-goethe-colours
+    type: science
+    title: 歌德出版《色彩論》
+    start: ~1810-07
+    place: eu.tubingen
+    importance: 3
+    kid: 歌德記錄人眼在明暗和背景變化時看到的顏色。他的一些解釋和當時的光學理論不同。
+    sources:
+      - 歌德《色彩論》1810 年科塔初版
+    status: draft
+    people:
+      - 約翰・沃夫岡・馮・歌德
+    evidence:
+      - record
+    detail: 初版年份確定，置於年中。
+  - id: eu.1810-durand-can
+    type: invention
+    title: 杜蘭取得食品容器專利
+    start: "1810-08-25"
+    place: eu.londinium
+    importance: 2
+    kid: 杜蘭取得英國保存食品的專利，其中包括金屬容器。金屬罐後來用於大量保存和搬運食物。
+    sources:
+      - 英國專利彙編，彼得・杜蘭 1810 年第 3372 號專利
+    status: draft
+    people:
+      - 彼得・杜蘭
+    evidence:
+      - record
+  - id: eu.1810-berlin-university
+    type: founding
+    title: 柏林大學開始教學
+    start: "1810-10-15"
+    place: eu.berlin
+    importance: 2
+    kid: 普魯士改革教育，在柏林開辦大學。學生在這裡學習，也能參與學者所做的研究。
+    sources:
+      - 柏林洪堡大學校史檔案，1810 年首學期；威廉・馮・洪堡大學構想文稿
+    status: draft
+    people:
+      - 威廉・馮・洪堡
+    evidence:
+      - record
+    topics:
+      - thought-arts
+  - id: eu.1811-sense-sensibility
+    type: work
+    title: 珍・奧斯汀出版《理性與感性》
+    start: 1811-10
+    place: eu.londinium
+    importance: 2
+    kid: 奧斯汀匿名出版第一部小說，寫一對姊妹怎樣面對金錢和感情的難題。封面只說作者是一位女士。
+    sources:
+      - 大英圖書館，《理性與感性》1811 年初版與匿名出版紀錄
+    status: draft
+    people:
+      - 珍・奧斯汀
+    evidence:
+      - record
+    detail: 通行書目列十月末，日欄在現行格式受限。
+  - id: eu.1812-grimm-tales
+    type: work
+    title: 《格林童話》第一卷出版
+    start: "1812-12-20"
+    place: eu.berlin
+    importance: 2
+    kid: 格林兄弟從親友、說故事的人和文字收集故事，再整理成冊。後來的版本改過不少文字。
+    sources:
+      - 卡塞爾大學圖書館，格林兄弟《兒童與家庭童話》1812 年首卷及手校本
+    status: draft
+    people:
+      - 雅各布・格林
+      - 威廉・格林
+    evidence:
+      - record
+  - id: eu.1813-pride-prejudice
+    type: work
+    title: 珍・奧斯汀出版《傲慢與偏見》
+    start: "1813-01-28"
+    place: eu.londinium
+    importance: 1
+    kid: 伊莉莎白和達西一開始以為自己很懂對方，後來才發現看錯了。奧斯汀也寫出當時婚姻、家產與階級的關係。
+    sources:
+      - 大英圖書館，《傲慢與偏見》1813 年初版與 1 月 28 日出版公告
+    status: draft
+    people:
+      - 珍・奧斯汀
+    evidence:
+      - record
+  - id: eu.1813-beethoven-seventh
+    type: work
+    title: 貝多芬第七號交響曲首演
+    start: "1813-12-08"
+    place: eu.vienna
+    importance: 2
+    kid: 維也納為戰爭傷兵舉辦慈善音樂會。貝多芬指揮演出他的新交響曲，讓觀眾用聽音樂支持傷兵。
+    sources:
+      - 貝多芬之家，第七號交響曲作品 92 首演節目
+    status: draft
+    people:
+      - 路德維希・范・貝多芬
+    evidence:
+      - record
+  - id: eu.1814-goya-third-may
+    type: work
+    title: 哥雅畫《1808 年 5 月 3 日》
+    start: ~1814-07
+    place: eu.madrid
+    importance: 1
+    kid: 哥雅在六年後回看馬德里遭鎮壓的經過，把焦點放在被處決的居民，讓人看見戰爭落在誰身上。
+    sources:
+      - 亞拉岡哥雅基金會，《1808 年 5 月 3 日》藏品資料與 1814 年定年 https://fundaciongoyaenaragon.es/eng/obra/el-tres-de-mayo-de-1808/181
+    status: draft
+    people:
+      - 弗朗西斯科・哥雅
+    evidence:
+      - record
+    detail: 館藏定年為 1814 年，作畫日不明，置於年中。
+  - id: eu.1814-stephenson-blucher
+    type: invention
+    title: 史蒂芬生試行礦場機車
+    start: ~1814-07
+    place: eu.killingworth
+    importance: 2
+    kid: 史蒂芬生在礦場用蒸汽機車拖煤車。短程試驗讓工程師了解，要改良機車也要改良鐵軌。
+    sources:
+      - 英國國家鐵路博物館，喬治・史蒂芬生與基林沃斯煤礦早期機車史料
+    status: draft
+    people:
+      - 喬治・史蒂芬生
+    evidence:
+      - record
+    detail: 首部機車通常記為 1814 年夏季，採七月估計。

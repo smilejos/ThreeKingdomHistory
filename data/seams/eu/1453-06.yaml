@@ -1,0 +1,391 @@
+# 每格一個歸屬。null 為缺少有效政權覆蓋或史料不足。格線與國界的差異請見 REPORT.md。
+seam: "1453-06"
+names:
+  eu.england: 英格蘭王國
+  eu.scotland: 蘇格蘭王國
+  eu.norway: 挪威王國
+  eu.castile: 卡斯提亞王國
+  eu.aragon: 亞拉岡王權
+  eu.france: 法蘭西王國
+  eu.burgundy-duchy: 勃艮第公國與低地領地
+  eu.savoy: 薩伏依公國
+  eu.austria: 奧地利大公國
+  eu.bavaria: 巴伐利亞諸公國
+  eu.wurttemberg: 符騰堡伯國
+  eu.prussia: 布蘭登堡侯國
+  eu.saxony: 薩克森選侯國
+  eu.bohemia: 波希米亞王國
+  eu.mantua: 曼圖亞侯國
+  eu.ferrara: 費拉拉－摩德納侯領
+  eu.lucca: 盧卡共和國
+  eu.florence: 佛羅倫斯共和國
+  eu.denmark: 丹麥王國
+  eu.sweden: 瑞典王國
+  eu.poland: 波蘭王國
+  eu.ottoman: 鄂圖曼帝國
+  eu.east-rome: 摩里亞專制國
+  eu.russia: 莫斯科大公國
+flags:
+  eu.east-rome: 摩里
+owners:
+  eu.england: [europe.london, europe.dover, europe.brighton, europe.southend-on-sea, europe.winchester,
+    europe.plymouth, europe.penzance, europe.bath, europe.oxford, europe.birmingham, europe.chester,
+    europe.manchester, europe.leicester, europe.nottingham, europe.cambridge, europe.norwich,
+    europe.ipswich, europe.york, europe.carlisle, europe.newcastle, europe.cardiff, europe.swansea,
+    europe.aberystwyth, europe.caernarfon, europe.isle-of-wight, europe.calais, europe.bordeaux]
+  eu.scotland: [europe.edinburgh, europe.dumfries, europe.glasgow, europe.aberdeen, europe.inverness]
+  eu.isles-lord: [europe.stornoway]
+  eu.norway: [europe.ostersund, europe.kirkwall, europe.lerwick, europe.reykjavik, europe.isafjor-ur, europe.akureyri,
+    europe.egilssta-ir, europe.torshavn, europe.bergen, europe.stavanger, europe.oslo, europe.trondheim,
+    europe.bodo, europe.svolv-r, europe.tromso, europe.hammerfest]
+  eu.man: [europe.douglas]
+  eu.ireland-lordship: [europe.dublin, europe.cork]
+  eu.ormond: [europe.kilkenny]
+  eu.desmond: [europe.limerick]
+  eu.clanricarde: [europe.galway]
+  eu.tyrconnell: [europe.donegal, europe.derry]
+  eu.oriel: [europe.muineachan]
+  eu.clandeboye: [europe.belfast]
+  eu.castile: [europe.santiago-de-compostela, europe.oviedo, europe.santander, europe.bilbao, europe.alicante,
+    europe.murcia, europe.leon, europe.salamanca, europe.burgos, europe.segovia, europe.madrid,
+    europe.toledo, europe.albacete, europe.merida, europe.badajoz, europe.linares, europe.cordoba,
+    europe.seville, europe.huelva, europe.algeciras]
+  eu.navarre: [europe.pamplona]
+  eu.aragon: [europe.jaca, europe.zaragoza, europe.lleida, europe.barcelona, europe.girona, europe.valencia,
+    europe.palma, europe.perpignan, europe.messina, europe.catania, europe.palermo, europe.sassari,
+    europe.cagliari, europe.valletta]
+  eu.granada: [europe.gibraltar, europe.malaga, europe.granada, europe.almeria]
+  eu.portugal: [europe.braga, europe.porto, europe.guarda, europe.coimbra, europe.lisbon, europe.evora, europe.faro]
+  eu.france: [europe.paris, europe.orleans, europe.tours, europe.blois, europe.bourges, europe.troyes,
+    europe.reims, europe.rouen, europe.caen, europe.cherbourg, europe.poitier,
+    europe.la-rochelle, europe.biarritz, europe.toulouse, europe.beziers, europe.lyon, europe.grenoble]
+  eu.burgundy-duchy: [europe.amiens, europe.arras, europe.lille, europe.dijon, europe.besancon, europe.amsterdam, europe.the-hague,
+    europe.middelburg, europe.s-hertogenbosch, europe.maastricht, europe.antwerpen, europe.brugge,
+    europe.brussels, europe.mons, europe.namur, europe.luxembourg]
+  eu.maine: [europe.le-mans]
+  eu.provence: [europe.angers, europe.marseille]
+  eu.brittany: [europe.nantes, europe.rennes, europe.brest]
+  eu.limoges: [europe.limoges]
+  eu.armagnac: [europe.auch]
+  eu.bourbon: [europe.clermont-ferrand]
+  eu.savoy: [europe.annecy, europe.nice, europe.lausanne, europe.aosta, europe.turin]
+  eu.papal: [europe.avignon, europe.carpentras, europe.ravenna, europe.ancona, europe.urbino, europe.perugia,
+    europe.spoleto, europe.rome, europe.frosinone]
+  eu.genoa: [europe.bastia, europe.genoa, europe.mitilini, europe.hios, europe.kerch, europe.famagusta]
+  eu.lorraine: [europe.nancy]
+  eu.hre: [europe.koszalin, europe.metz, europe.strasbourg, europe.utrecht, europe.arnhem, europe.groningen, europe.leeuwarden,
+    europe.liege, europe.lubeck, europe.hamburg, europe.bremen, europe.emden, europe.oldenburg,
+    europe.osnabruck, europe.munster, europe.essen, europe.cologne, europe.aachen, europe.koblenz,
+    europe.trier, europe.saarbrucken, europe.mainz, europe.frankfurt, europe.giessen, europe.kassel,
+    europe.fulda, europe.wurzburg, europe.nurnberg, europe.hof, europe.regensburg, europe.passau,
+    europe.augsburg, europe.karlsruhe, europe.freiburg, europe.schwerin, europe.stralsund,
+    europe.magdeburg, europe.erfurt, europe.sion, europe.basel, europe.chur, europe.salzburg,
+    europe.trento, europe.szczecin]
+  eu.austria: [europe.mulhouse, europe.innsbruck, europe.klagenfurt, europe.linz, europe.graz, europe.vienna,
+    europe.eisenstadt, europe.bolzano, europe.trieste, europe.ljubljana]
+  eu.schleswig-holstein: [europe.flensburg, europe.kiel]
+  eu.brunswick: [europe.hanover, europe.braunschweig, europe.luneburg]
+  eu.palatinate: [europe.mannheim]
+  eu.bavaria: [europe.munich]
+  eu.wurttemberg: [europe.stuttgart]
+  eu.prussia: [europe.salzwedel, europe.cottbus, europe.potsdam, europe.neuruppin, europe.prenzlau, europe.berlin,
+    europe.west-berlin, europe.frankfurt-an-der-oder]
+  eu.saxony: [europe.eisenach, europe.leipzig, europe.wittenberg, europe.dresden, europe.chemnitz]
+  eu.bohemia: [europe.krosno-odrzanskie, europe.gorlitz, europe.zary, europe.wroclaw, europe.opole, europe.prague, europe.plzen,
+    europe.ceske-budejovice, europe.cheb, europe.usti-nad-labem, europe.liberec, europe.brno,
+    europe.ostrava, europe.znojmo]
+  eu.savoy-geneva: [europe.geneva]
+  eu.swiss: [europe.bern, europe.luzern, europe.zurich]
+  eu.milan: [europe.bellinzona, europe.novara, europe.como, europe.milan, europe.cremona, europe.parma]
+  eu.venice: [europe.pula, europe.bergamo, europe.verona, europe.venice, europe.udine, europe.split, europe.shkoder,
+    europe.durres, europe.kerkira, europe.chalkida, europe.ermoupoli, europe.hania, europe.iraklio]
+  eu.mantua: [europe.mantua]
+  eu.ferrara: [europe.modena, europe.ferrara]
+  eu.bologna: [europe.bologna]
+  eu.lucca: [europe.lucca]
+  eu.florence: [europe.pisa, europe.florence]
+  eu.siena: [europe.siena, europe.grosseto]
+  eu.naples: [europe.l-aquila, europe.campobasso, europe.naples, europe.benevento, europe.foggia, europe.bari,
+    europe.lecce, europe.catanzaro]
+  eu.denmark: [europe.malmo, europe.visby, europe.arhus, europe.aalborg, europe.odense,
+    europe.copenhagen, europe.r-nne]
+  eu.sweden: [europe.goteborg, europe.karlstad, europe.linkoping, europe.stockholm, europe.uppsala, europe.umea,
+    europe.lulea, europe.kiruna, europe.turku, europe.mariehamn, europe.helsinki, europe.tampere,
+    europe.vaasa, europe.joensuu, europe.lappeenranta, europe.oulu, europe.vyborg, europe.svetogorsk]
+  null: [europe.sodankyla, europe.kirkenes, europe.murmansk, europe.nikel, europe.kharkiv, europe.dnipro,
+    europe.zaporizhzhya, europe.donetsk, europe.krasnodar, europe.stavropol, europe.sochi,
+    europe.krasino, europe.naryan-mar, europe.pechora, europe.inta, europe.kirov, europe.perm,
+    europe.solikamsk, europe.ufa, europe.orenburg, europe.magnitogorsk]
+  eu.novgorod: [europe.sortavala, europe.velikiy-novgorod, europe.saint-petersburg, europe.petrozavodsk, europe.kem,
+    europe.archangel, europe.syktyvkar]
+  eu.livonia: [europe.tallinn, europe.tartu, europe.narva, europe.kuressaare, europe.riga, europe.jelgava,
+    europe.ventspils, europe.daugavpils, europe.valmiera]
+  eu.teutonic: [europe.klaipeda, europe.kaliningrad, europe.chernyakhovsk, europe.gdansk,
+    europe.elblag, europe.olsztyn, europe.torun, europe.gorzow-wielkopolski]
+  eu.lithuania: [europe.siauliai, europe.kaunas, europe.vilnius, europe.bialystok, europe.suwalki, europe.lutsk,
+    europe.zhytomyr, europe.kyiv, europe.chernihiv, europe.sumy, europe.poltava, europe.uman,
+    europe.vinnytsya, europe.brest-belarus, europe.pinsk, europe.hrodna, europe.minsk, europe.polatsk,
+    europe.mahilyow, europe.smolensk, europe.bryansk, europe.kursk]
+  eu.poland: [europe.bydgoszcz, europe.poznan, europe.kalisz, europe.lodz, europe.warsaw, europe.lublin,
+    europe.krakow, europe.rzeszow, europe.lviv, europe.ternopil, europe.kamyanets-podilskyy]
+  eu.hungary: [europe.bratislava, europe.zilina, europe.banska-bystrica, europe.kosice, europe.komarno,
+    europe.budapest, europe.gyor, europe.veszprem, europe.pecs, europe.eger, europe.miskolc,
+    europe.szeged, europe.debrecen, europe.kecskemet, europe.satu-mare, europe.oradea, europe.timisoara,
+    europe.cluj-napoca, europe.sibiu, europe.brasov, europe.miercurea-ciuc, europe.zagreb,
+    europe.osijek, europe.rijeka, europe.novi-sad, europe.belgrade, europe.knin, europe.uzhgorod]
+  eu.wallachia: [europe.craiova, europe.bucharest, europe.braila]
+  eu.ottoman: [europe.constanta, europe.vlore, europe.skopje, europe.bitola, europe.sofia, europe.turnovo,
+    europe.ruse, europe.dobrich, europe.burgas, europe.plovdiv, europe.edirne, europe.thessaloniki,
+    europe.komotini, europe.ioanina, europe.larissa, europe.istanbul, europe.canakkale, europe.izmit,
+    europe.bursa, europe.izmir, europe.eskisehir, europe.ankara, europe.antalya, europe.kayseri,
+    europe.sivas]
+  eu.moldavia: [europe.suceava, europe.iasi, europe.chernivtsi, europe.izmayil, europe.chisinau, europe.balti]
+  eu.ragusa: [europe.dubrovnik]
+  eu.bosnia: [europe.banja-luka, europe.sarajevo, europe.mostar]
+  eu.serbia-medieval: [europe.kragujevac, europe.nis, europe.pec, europe.pristina, europe.prizren, europe.podgorica]
+  eu.athens-duchy: [europe.athens]
+  eu.east-rome: [europe.patra, europe.arcadia, europe.sparti]
+  eu.hospital: [europe.rodos]
+  eu.crimea: [europe.mariupol, europe.kherson, europe.odessa, europe.tiraspol, europe.simferopol]
+  eu.theodoro: [europe.sevastopol]
+  eu.pskov: [europe.pskov]
+  eu.tver: [europe.tver]
+  eu.russia: [europe.vologda, europe.moscow, europe.tula, europe.yaroslavl, europe.vladimir, europe.kostroma,
+    europe.nizhny-novgorod]
+  eu.ryazan: [europe.ryazan]
+  eu.golden-horde: [europe.voronezh, europe.rostov, europe.saratov, europe.volgograd, europe.astrakhan]
+  eu.candar: [europe.kastamonu]
+  eu.trebizond: [europe.trabzon]
+  eu.karaman: [europe.konya]
+  eu.ramadan: [europe.adana]
+  eu.qara: [europe.kars, europe.erzurum, europe.van, europe.yerevan, europe.mosul, europe.baghdad, europe.basra]
+  eu.aq: [europe.diyarbakir, europe.sanliurfa, europe.dayr-az-zawr, europe.al-qaim]
+  eu.georgia: [europe.sukhumi, europe.kutaisi, europe.batumi, europe.tbilisi]
+  eu.cyprus-medieval: [europe.nicosia, europe.kyrenia]
+  eu.shirvan: [europe.derbent, europe.baku]
+  eu.mamluk: [europe.antakya, europe.aleppo, europe.damascus, europe.tarabulus, europe.haifa, europe.jerusalem,
+    europe.gaza-city, europe.amman, europe.al-aqabah, europe.banghazi, europe.tubruq, europe.matruh,
+    europe.el-alamein, europe.alexandria, europe.cairo, europe.suez, europe.el-arish, europe.asyut,
+    europe.luxor, europe.aswan]
+  eu.marinid: [europe.tangier, europe.fez, europe.rabat, europe.marrakesh, europe.agadir]
+  eu.zayyanid: [europe.tlemcen, europe.oran, europe.algiers]
+  eu.hafsid: [europe.constantine, europe.tunis, europe.qairouan, europe.gabes, europe.tripoli, europe.surt]
+  eu.kazan: [europe.kazan, europe.ulyanovsk]
+  eu.nogai: [europe.samara, europe.elista]
+notes:
+  europe.bordeaux: 1452 年塔爾博特重新取得波爾多，直到 1453 年 10 月才向法王投降。參見 Matthew《中世紀歐洲地圖集》百年戰爭圖及後續戰事。
+  europe.biarritz: 巴約訥在 1451 年收歸法王，里昂是王家據點。阿維農仍由教宗治理，單列於下。
+  europe.lyon: 巴約訥在 1451 年收歸法王，里昂是王家據點。阿維農仍由教宗治理，單列於下。
+  europe.avignon: 阿維農 1348 年由教宗購得，與沃奈桑分列兩格，共用教宗色。1791 年法國才併入。
+  europe.douglas: 斯坦利家族自 1405 年承領，島內軍政和英格蘭王國分開。
+  europe.kirkwall: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.lerwick: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.bergen: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.stavanger: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.oslo: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.trondheim: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.bodo: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.svolv-r: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.tromso: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.hammerfest: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.reykjavik: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.isafjor-ur: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.akureyri: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.egilssta-ir: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.torshavn: 卡爾馬共主下仍有挪威王國制度。奧克尼與設得蘭直到 1468–69 年才被抵押給蘇格蘭。各島依當時行政組成取色。
+  europe.stornoway: 以羅斯伯兼群島領主的希伯來群島勢力著色，1493 年被王室沒收。
+  europe.visby: 哥得蘭由丹麥國王取得，後續瑞典占領尚未發生。
+  europe.umea: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.lulea: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.kiruna: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.goteborg: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.karlstad: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.linkoping: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.stockholm: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.uppsala: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.turku: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.mariehamn: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.helsinki: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.tampere: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.vaasa: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.joensuu: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.lappeenranta: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.oulu: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.vyborg: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.svetogorsk: 1448 年起卡爾八世在瑞典掌位，本接縫瑞典與丹麥分開。芬蘭沿岸以瑞典堡壘網取色，北方腹地存疑。
+  europe.sodankyla: 芬諾斯堪地亞遠北仍有薩米使用地與各國徵稅權重疊，欠缺足以著色的軍政控制。
+  europe.murmansk: 芬諾斯堪地亞遠北仍有薩米使用地與各國徵稅權重疊，欠缺足以著色的軍政控制。
+  europe.nikel: 芬諾斯堪地亞遠北仍有薩米使用地與各國徵稅權重疊，欠缺足以著色的軍政控制。
+  europe.pamplona: 1453 年納瓦拉內戰持續，潘普洛納由胡安二世支持者控制，仍用納瓦拉王國 ID。
+  europe.gibraltar: 格拉納達在 1333 年收復直布羅陀，卡斯提亞 1462 年才取得，按格內主點取色。
+  europe.parma: 帕爾馬在斯福爾扎軍政體系下，與 1545 年另建的帕爾馬公國分開。
+  europe.geneva: 日內瓦當時仍有主教及城市自治機構。薩伏依影響廣，採市域主點。
+  europe.nice: 尼斯 1388 年起入薩伏依。洛桑格覆蓋沃州，市內主教領與薩伏依在格內並存，採區域控制。
+  europe.lausanne: 尼斯 1388 年起入薩伏依。洛桑格覆蓋沃州，市內主教領與薩伏依在格內並存，採區域控制。
+  europe.maastricht: 由列日主教和布拉班特共管。依布拉班特所屬的勃艮第政治體系取一色，列日權利保留於格註。
+  europe.nancy: 公爵與安茹王室共君而領地行政分開，南洛林取獨立色。
+  europe.metz: 梅斯、雷根斯堡與奧格斯堡為帝國城市。薩爾格取拿騷－薩爾布呂肯等小邦合色，容易受近似大格影響。
+  europe.saarbrucken: 梅斯、雷根斯堡與奧格斯堡為帝國城市。薩爾格取拿騷－薩爾布呂肯等小邦合色，容易受近似大格影響。
+  europe.regensburg: 梅斯、雷根斯堡與奧格斯堡為帝國城市。薩爾格取拿騷－薩爾布呂肯等小邦合色，容易受近似大格影響。
+  europe.augsburg: 梅斯、雷根斯堡與奧格斯堡為帝國城市。薩爾格取拿騷－薩爾布呂肯等小邦合色，容易受近似大格影響。
+  europe.trento: 特倫托、薩爾斯堡、帕紹屬主教領，前後波美拉尼亞此時仍由地方公爵統治，依大邦／小邦規則用帝國色。
+  europe.salzburg: 特倫托、薩爾斯堡、帕紹屬主教領，前後波美拉尼亞此時仍由地方公爵統治，依大邦／小邦規則用帝國色。
+  europe.passau: 特倫托、薩爾斯堡、帕紹屬主教領，前後波美拉尼亞此時仍由地方公爵統治，依大邦／小邦規則用帝國色。
+  europe.stralsund: 特倫托、薩爾斯堡、帕紹屬主教領，前後波美拉尼亞此時仍由地方公爵統治，依大邦／小邦規則用帝國色。
+  europe.szczecin: 特倫托、薩爾斯堡、帕紹屬主教領，前後波美拉尼亞此時仍由地方公爵統治，依大邦／小邦規則用帝國色。
+  europe.munich: 以維特爾斯巴赫公爵實控地取色，公國分支及自由城市依格註。
+  europe.mannheim: 曼海姆格以萊茵選侯領為主要控制者，與特里爾領分開。Ward《劍橋近代史地圖集》帝國西部後續圖可對照。
+  europe.hanover: 布倫瑞克－呂訥堡諸支均有軍政，1453 年以同一公爵系統作地區色，帝國城市與旁支例外存疑。
+  europe.braunschweig: 布倫瑞克－呂訥堡諸支均有軍政，1453 年以同一公爵系統作地區色，帝國城市與旁支例外存疑。
+  europe.luneburg: 布倫瑞克－呂訥堡諸支均有軍政，1453 年以同一公爵系統作地區色，帝國城市與旁支例外存疑。
+  europe.stuttgart: 符騰堡伯爵領已可獨立用兵，1495 年才升格公國，用伯國名稱。
+  europe.leipzig: 維滕家族 1423 年取得選侯，薩克森選侯與圖林根這時仍可分支共管，艾森納赫取區域控制。
+  europe.wittenberg: 維滕家族 1423 年取得選侯，薩克森選侯與圖林根這時仍可分支共管，艾森納赫取區域控制。
+  europe.dresden: 維滕家族 1423 年取得選侯，薩克森選侯與圖林根這時仍可分支共管，艾森納赫取區域控制。
+  europe.chemnitz: 維滕家族 1423 年取得選侯，薩克森選侯與圖林根這時仍可分支共管，艾森納赫取區域控制。
+  europe.eisenach: 維滕家族 1423 年取得選侯，薩克森選侯與圖林根這時仍可分支共管，艾森納赫取區域控制。
+  europe.erfurt: 愛爾福特市大量自治但宗主為美因茲主教，西發里亞前採帝國小邦格。
+  europe.prague: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.plzen: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.ceske-budejovice: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.cheb: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.usti-nad-labem: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.liberec: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.brno: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.ostrava: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.znojmo: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.wroclaw: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.opole: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.gorlitz: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.zary: 5–6 月波希米亞仍有波傑布拉德攝政。拉迪斯拉斯同年秋加冕也不消滅王冠的獨立機構。西里西亞、上下盧薩蒂亞是王冠領地。依 Stauber 研究及王冠領土圖。
+  europe.cottbus: 布蘭登堡 1445/1455 年分批取得科特布斯領，1453 依已有據點表示，下盧薩蒂亞周緣仍有波希米亞權利。
+  europe.bratislava: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.zilina: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.banska-bystrica: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.kosice: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.komarno: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.budapest: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.gyor: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.veszprem: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.pecs: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.eger: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.miskolc: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.szeged: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.debrecen: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.kecskemet: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.satu-mare: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.oradea: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.timisoara: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.cluj-napoca: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.sibiu: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.brasov: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.miercurea-ciuc: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.zagreb: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.osijek: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.rijeka: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.novi-sad: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.uzhgorod: 匈牙利王冠地有自己的國會與軍隊，和奧地利、波希米亞的共君分開。布拉索夫在外西凡尼亞歷史區，此時由匈牙利王冠治理。
+  europe.hania: 克里特與達爾馬提亞沿岸的威尼斯軍政。克寧內陸格跨界，沿海區的控制不能完全代表整格。
+  europe.split: 克里特與達爾馬提亞沿岸的威尼斯軍政。克寧內陸格跨界，沿海區的控制不能完全代表整格。
+  europe.knin: 克寧內陸堡與周邊仍屬匈牙利－克羅埃西亞。威尼斯掌握沿海港口，依格主點優先。
+  europe.mantua: 貢扎加自 1328 年自治，1433 年為侯國，1430 年代後仍有軍政。
+  europe.modena: 埃斯特領，費拉拉 1452 年升公國並非此時，1452 年提升的是摩德納與雷焦。用共用地區主名。
+  europe.ferrara: 埃斯特領，費拉拉 1452 年升公國並非此時，1452 年提升的是摩德納與雷焦。用共用地區主名。
+  europe.lucca: 盧卡城市共和國有自己的政府。
+  europe.siena: 錫耶納共和國控制南托斯卡尼內陸及部分馬雷馬海岸，與佛羅倫斯分開。
+  europe.grosseto: 錫耶納共和國控制南托斯卡尼內陸及部分馬雷馬海岸，與佛羅倫斯分開。
+  europe.bologna: 本蒂沃利奧家族控制市政。教宗宗主權仍在，1506 年才重新直接掌城。
+  europe.famagusta: 法馬古斯塔與卡法屬熱那亞港口體系。塞瓦斯托波爾格較接近狄奧多羅本地控制，由下條覆蓋。
+  europe.sevastopol: 格主點附近代表狄奧多羅的克里米亞西南部，東面的熱那亞卡法口岸沒有可單獨上色的小格。
+  europe.kyrenia: 凱里尼亞由呂西尼昂王國管治，地圖取城港主點。
+  europe.rodos: 1453 年騎士團只控制羅德。馬爾他由亞拉岡的西西里王室體系管理，依下條。
+  europe.valletta: 馬爾他隸屬西西里王冠體系，在 1530 年才移給騎士團。
+  europe.l-aquila: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.campobasso: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.naples: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.benevento: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.foggia: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.bari: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.lecce: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.catanzaro: 1442 年阿方索征服那不勒斯後和亞拉岡共君，那不勒斯仍有本地政府、宮廷和軍事機構。貝內文托教宗飛地小於格幅。
+  europe.athens: 1453 年仍由阿恰約利家族統治，鄂圖曼後至 1456 年占雅典市，1458 年取得衛城。
+  europe.patra: 5 月首都失守後，帕特雷、阿卡迪亞和米斯特拉的摩里亞仍由巴列奧略皇族治理，1460 年才失去；同 ID 保留殘部。
+  europe.arcadia: 5 月首都失守後，帕特雷、阿卡迪亞和米斯特拉的摩里亞仍由巴列奧略皇族治理，1460 年才失去；同 ID 保留殘部。
+  europe.sparti: 5 月首都失守後，帕特雷、阿卡迪亞和米斯特拉的摩里亞仍由巴列奧略皇族治理，1460 年才失去；同 ID 保留殘部。
+  europe.shkoder: 斯庫台主城威尼斯管治至 1479 年；格南側含多個地方領主。
+  europe.durres: 都拉斯由威尼斯控制到 1501 年。萊什聯盟與鄂圖曼在格內鄰接，格線粗略。
+  europe.pec: 1453 多個城市仍屬塞爾維亞專制公國，1455 年起大幅失守。普里茲倫交接年份或屬較早，存疑。
+  europe.pristina: 1453 多個城市仍屬塞爾維亞專制公國，1455 年起大幅失守。普里茲倫交接年份或屬較早，存疑。
+  europe.prizren: 1453 多個城市仍屬塞爾維亞專制公國，1455 年起大幅失守。普里茲倫交接年份或屬較早，存疑。
+  europe.belgrade: 貝爾格勒自 1427 年由匈牙利掌堡，鄂圖曼 1521 年才取城。周邊格用塞爾維亞本國色。
+  europe.torun: 托倫與梅梅爾為條頓領，諾伊馬克在 1454–55 年才轉回布蘭登堡。
+  europe.bydgoszcz: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.poznan: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.kalisz: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.lodz: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.warsaw: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.lublin: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.krakow: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.rzeszow: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.lviv: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.ternopil: 依十五世紀政區圖及後續盧布林聯合前的兩國制度，取波蘭王冠地。下維斯瓦波蘭與條頓邊緣依各主城另判。
+  europe.klaipeda: 托倫與梅梅爾為條頓領，諾伊馬克在 1454–55 年才轉回布蘭登堡。
+  europe.gorzow-wielkopolski: 托倫與梅梅爾為條頓領，諾伊馬克在 1454–55 年才轉回布蘭登堡。
+  europe.siauliai: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.kaunas: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.vilnius: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.suwalki: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.lutsk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.zhytomyr: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.kyiv: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.chernihiv: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.sumy: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.poltava: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.uman: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.vinnytsya: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.kamyanets-podilskyy: 卡緬涅茨主城在波蘭王冠的波多利亞西部。立陶宛控制波多利亞東部，依主點分色。
+  europe.brest-belarus: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.pinsk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.hrodna: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.minsk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.polatsk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.mahilyow: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.smolensk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.bryansk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.kursk: 與波蘭共主仍有獨立政府。南界與草原河谷、卡緬涅茨代表點、東部邊堡的控制線是近似。
+  europe.kharkiv: 草原與林地交界缺少可支持整格的駐政，採無有效控制。
+  europe.bialystok: 1453 年主點在立陶宛波德拉謝，後由盧布林聯合轉波蘭。
+  europe.pskov: 普斯科夫自 1348 年由諾夫哥羅德承認自治，1510 年才被莫斯科吞併。
+  europe.tver: 特維爾獨立至 1485 年。
+  europe.ryazan: 梁贊仍保本國王公，1521 年才被莫斯科併入。
+  europe.tula: 圖拉邊地於 15 世紀前半受莫斯科；下諾夫哥羅德 1392 年後逐步由莫斯科穩定掌握。
+  europe.nizhny-novgorod: 圖拉邊地於 15 世紀前半受莫斯科；下諾夫哥羅德 1392 年後逐步由莫斯科穩定掌握。
+  europe.naryan-mar: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.pechora: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.inta: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.solikamsk: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.kirov: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.perm: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.krasino: 北方納貢、獵場與小據點的範圍難以等同連片統治。大彼爾姆 1451 年受莫斯科授職但仍有地方首領，索利卡姆斯克一格先保守留白。
+  europe.kem: 以港灣聚落及白海交通網表示諾夫哥羅德北方實控，越往內陸證據越弱。
+  europe.archangel: 以港灣聚落及白海交通網表示諾夫哥羅德北方實控，越往內陸證據越弱。
+  europe.dnipro: 主要為多方進出的草原，克里米亞、立陶宛和金帳交界難確定，尚無可代表整格的穩定駐政。
+  europe.zaporizhzhya: 主要為多方進出的草原，克里米亞、立陶宛和金帳交界難確定，尚無可代表整格的穩定駐政。
+  europe.donetsk: 主要為多方進出的草原，克里米亞、立陶宛和金帳交界難確定，尚無可代表整格的穩定駐政。
+  europe.kerch: 刻赤格取熱那亞的刻赤港口行政，周圍克里米亞汗國軍政並存。
+  europe.elista: 草原東南與金帳殘餘各支混合，取諾蓋勢力近似，列存疑。
+  europe.derbent: 15 世紀希爾凡沙在傑爾賓特的軍政影響延續，邊堡與北側山地單格仍存疑。
+  europe.tlemcen: 特萊姆森是宰揚王朝中心，早期取樣落空。
+  europe.gabes: 加貝斯在哈夫斯軍政體系之中，半乾旱腹地的自治程度較高。
+  europe.flensburg: 阿道夫八世同時是石勒蘇益格公爵與荷爾斯泰因伯爵，自行軍政。1460 年丹麥王承兩地。
+  europe.kiel: 阿道夫八世同時是石勒蘇益格公爵與荷爾斯泰因伯爵，自行軍政。1460 年丹麥王承兩地。
+  europe.orenburg: 今奧倫堡未建，諾蓋勢力可及西部草原，當月無法定出格主點軍政，留地色。
+  europe.dublin: 都柏林及帕萊有英王另設的愛爾蘭行政，科克以有王室特許的主城表示，市外德斯蒙德等領地只在格註。依 Durham 論文圖 3 及 Downham《中世紀愛爾蘭》圖 5。
+  europe.cork: 都柏林及帕萊有英王另設的愛爾蘭行政，科克以有王室特許的主城表示，市外德斯蒙德等領地只在格註。依 Durham 論文圖 3 及 Downham《中世紀愛爾蘭》圖 5。
+  europe.kilkenny: 基爾肯尼都城與其伯領取奧蒙德實控。格還包含王室特許港口沃特福德與偏東的其他領主，為格線近似。依 Durham 1420–1452 年圖 3。
+  europe.limerick: 格名芒斯特、座標在利默里克以南，取德斯蒙德伯領。利默里克市本身有王室市政特許，格外圍另有蓋爾領主。參照 Downham 地圖 5。
+  europe.galway: 康諾特格的格名與主要覆蓋遠大於戈爾韋港市，取伯克家族的克蘭里卡德領。港市及其他領地仍有自己的制度。依 Downham 地圖 5，格比例存疑。
+  europe.donegal: 多尼戈爾採歐唐納家族蒂爾康奈爾。福伊爾河口取西側活動圈，跨入東岸歐卡漢及歐尼爾領地，主點與格界分配存疑。參照 Durham 地圖 3 與 Downham 地圖 5。
+  europe.derry: 多尼戈爾採歐唐納家族蒂爾康奈爾。福伊爾河口取西側活動圈，跨入東岸歐卡漢及歐尼爾領地，主點與格界分配存疑。參照 Durham 地圖 3 與 Downham 地圖 5。
+  europe.muineachan: 莫納亨主點按麥克馬洪家族奧里爾領地，周邊阿爾斯特權力交錯。參照 Durham 地圖 3。
+  europe.belfast: 取貝爾法斯特一帶歐尼爾旁支。格內包括北岸的其他領主及英方卡里克弗格斯堡，顏色為主點近似。參照 Durham 地圖 3。

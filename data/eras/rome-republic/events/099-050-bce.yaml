@@ -1,0 +1,439 @@
+events:
+  - id: eu.bc91-social-war
+    type: politics
+    title: 義大利盟友為公民權起兵
+    start: ~-90-11
+    place: eu.corfinium
+    importance: 2
+    sides: [{polity: eu.italian-league, leaders: [波帕迪烏斯・西洛]}, {polity: eu.rome}]
+    kid: 不少義大利盟友長年替羅馬出兵，卻沒有同樣的公民權。他們在山區組織新政府，和羅馬打仗。
+    detail: 盟軍首都先在科爾菲尼烏姆，後移往薩莫奈地區。部分仍忠於羅馬的義大利殖民城市維持羅馬色。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc90-citizenship
+    type: politics
+    title: 羅馬逐步授予義大利盟友公民權
+    start: ~-89-11
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.italian-league}]
+    kid: 戰事還在打，羅馬開始讓符合條件的盟友登記為公民。許多城鎮陸續放下武器。
+    detail: 前90年《尤利烏斯法》與前89年法令的適用對象不同。山南高盧的拉丁權及前49年公民權另記。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.bc88-mithridates-asia
+    type: politics
+    title: 米特里達梯軍進入亞細亞行省
+    start: ~-87-05
+    place: eu.ephesus
+    importance: 2
+    sides: [{polity: eu.pontus, leaders: [米特里達梯六世]}, {polity: eu.rome}]
+    kid: 本都軍打進小亞細亞西部，一些城市站到本都一方。戰事很快波及本地的羅馬與義大利居民。
+    detail: 古代史書稱本都王下令殺害義大利人與羅馬人，死亡數字各異。羅德島未降，此處只畫可考的軍政據點。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 阿庇安《內戰史》卷一]
+    status: draft
+  - id: eu.bc88-sulla-marches
+    type: politics
+    title: 蘇拉帶軍隊進入羅馬
+    start: ~-87-07
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蘇拉, 馬略]}]
+    kid: 馬略和蘇拉爭奪出征本都的指揮權。蘇拉帶著自己的軍隊進城，讓羅馬人看見軍隊也能干預城內政事。
+    detail: 馬略稍後與秦納返回羅馬，雙方支持者遭殺害。依任務約定馬略與蘇拉的內戰只記事件。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈蘇拉傳〉]
+    status: draft
+  - id: eu.bc86-athens-sulla
+    type: siege
+    title: 蘇拉攻陷雅典
+    start: ~-85-03
+    place: eu.athens
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蘇拉]}, {polity: eu.pontus, leaders: [阿爾刻勞斯]}]
+    winner: eu.rome
+    kid: 雅典領袖接受本都的援助。蘇拉包圍雅典和港口，城裡缺糧，羅馬軍最後攻進城內。
+    detail: 雅典和平民在圍城與攻陷時遭受劫掠、飢荒與殺戮。阿爾刻勞斯主要守比雷埃夫斯港。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈蘇拉傳〉]
+    status: draft
+  - id: eu.bc85-dardanus-treaty
+    type: politics
+    title: 羅馬與本都暫時停戰
+    start: ~-84-08
+    place: eu.ilium-near
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蘇拉]}, {polity: eu.pontus, leaders: [米特里達梯六世]}]
+    kid: 蘇拉要求本都王交出船和賠款，離開先前占領的地區。米特里達梯仍保有本都王位。
+    detail: 達達努斯和約通常定前85年。短期重分配需分開區分本都原有領地與羅馬後續併吞。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈蘇拉傳〉]
+    status: draft
+  - id: eu.bc82-sulla-dictatorship
+    type: politics
+    title: 蘇拉出任獨裁官
+    start: ~-81-12
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [蘇拉]}]
+    kid: 蘇拉在內戰中得勝後，取得集中權力的職位。他改了政府的規則，也公布名單追捕對手。
+    detail: 公敵處置名單涉及處死、沒收財產。蘇拉稍後交還獨裁官職，也曾任執政官。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈蘇拉傳〉]
+    status: draft
+  - id: eu.bc80-sertorius
+    type: politics
+    title: 塞多留在伊比利組織反抗
+    start: ~-79-07
+    place: eu.olisipo
+    importance: 2
+    sides: [{polity: eu.sertorius, leaders: [塞多留]}, {polity: eu.rome}]
+    kid: 羅馬將領塞多留和伊比利當地的支持者結盟。在羅馬內戰的餘波中，他帶兵對抗元老院派來的軍隊。
+    detail: 以盧西塔尼亞與埃布羅河上游等可見補給據點近似。遠征所至未必長期控制。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈塞多留傳〉]
+    status: draft
+  - id: eu.bc74-bithynia-bequest
+    type: politics
+    title: 比提尼亞遺贈羅馬，本都再出兵
+    start: ~-73-01
+    place: eu.nicomedia
+    importance: 2
+    sides: [{polity: eu.rome}, {polity: eu.pontus, leaders: [米特里達梯六世]}]
+    kid: 比提尼亞國王去世，把王國留給羅馬。米特里達梯不願羅馬掌管鄰國，於是派軍越過邊界。
+    detail: 尼科美德四世去世與戰爭起點可見前75與前74年兩種表記。庫濟庫斯守住圍城，並未換色。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈盧庫盧斯傳〉]
+    status: draft
+  - id: eu.bc74-cyrene-province
+    type: politics
+    title: 羅馬開始常設管理昔蘭尼加
+    start: ~-73-01
+    place: eu.cyrene
+    importance: 3
+    kid: 一位托勒密國王在遺囑中把昔蘭尼加留給羅馬。羅馬過了二十多年才派官員長期管理。
+    detail: 托勒密・阿庇翁前96年去世，遺贈時有城鎮得到自治，之後才組織行省，約前75／74年。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc73-spartacus
+    type: politics
+    title: 斯巴達克斯起義
+    start: ~-72-07
+    place: eu.capua
+    importance: 1
+    end: ~-70-01
+    sides: [{name: 角鬥士與起義者, leaders: [斯巴達克斯]}, {polity: eu.rome, leaders: [克拉蘇]}]
+    kid: 斯巴達克斯和一群受奴役的角鬥士逃出學校。越來越多人加入，他們一起尋找離開羅馬控制的路。
+    detail: 路線從卡普阿到維蘇威只畫起義的早期行程。後續曾北上、再折返南方，具體意圖有爭論。起義後許多俘虜被羅馬處死。
+    routes: [{polity: eu.spartacus, kind: march, path: [eu.capua, eu.vesuvius-base], start: ~-72-07, end: ~-72-07, label: 起義者行程}]
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈克拉蘇傳〉]
+    status: draft
+  - id: eu.bc72-sertorius-end
+    type: death
+    title: 塞多留陣營瓦解
+    start: ~-71-07
+    place: eu.osca
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.sertorius, leaders: [佩爾佩爾納]}]
+    kid: 塞多留被身邊的人殺害。羅馬將領龐培接著擊敗他的繼任者，收回反抗者控制的地區。
+    detail: 起義結局通常定在前72年。根據普魯塔克的敘事，遇害時的宴會可能在塞多留的東部據點奧斯卡。
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈塞多留傳〉]
+    status: draft
+  - id: eu.bc71-spartacus-final
+    type: battle
+    title: 斯巴達克斯起義告終
+    start: ~-70-04
+    place: eu.luceria
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [克拉蘇]}, {name: 角鬥士與起義者, leaders: [斯巴達克斯]}]
+    kid: 羅馬派克拉蘇帶大軍圍堵起義者。斯巴達克斯在最後的戰鬥中戰死，起義隊伍四散。
+    detail: 具體戰場仍有異說，地點用南義大利地區錨點。阿庇安記剩下的俘虜有大批遭到處刑。
+    routes: [{polity: eu.rome, kind: march, path: [eu.capua, eu.beneventum, eu.luceria], start: ~-70-04, end: ~-70-04, label: 羅馬軍推進}]
+    evidence: [record]
+    sources: [阿庇安《內戰史》卷一, 普魯塔克《希臘羅馬名人傳》〈克拉蘇傳〉]
+    status: draft
+  - id: eu.bc69-tigranocerta
+    type: battle
+    title: 盧庫盧斯攻入提格蘭的新都
+    start: ~-68-10
+    place: eu.tigranocerta
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [盧庫盧斯]}, {polity: eu.armenia, leaders: [提格蘭二世]}]
+    winner: eu.rome
+    kid: 本都國王逃到亞美尼亞。羅馬將領盧庫盧斯追過山地，攻進提格蘭新建的都城。
+    detail: 爭議古城址採錫爾萬區域示意。亞美尼亞王仍控制國內大片地區，僅短時佔領不換色。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈盧庫盧斯傳〉]
+    status: draft
+  - id: eu.bc67-pompey-pirates
+    type: politics
+    title: 羅馬授權龐培整頓地中海航路
+    start: ~-66-03
+    place: eu.piratical-cilicia
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {name: 海上劫掠隊伍}]
+    kid: 商船常在航路上遇到劫船。羅馬給龐培指揮權，讓他分區巡航。有些投降的人獲准在陸地安家。
+    detail: 前67年《加比尼亞法》給予廣泛海陸權限。安置降者見古代作者，細節與數字宜審慎。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉]
+    status: draft
+  - id: eu.bc67-crete
+    type: politics
+    title: 羅馬取得克里特島上的據點
+    start: ~-66-07
+    place: eu.creta
+    importance: 2
+    kid: 羅馬軍圍攻多座城後，克里特的抵抗告一段落。羅馬開始派官員管理這座島。
+    detail: 梅特盧斯征服多繫於前69至前67年，行省組織及和昔蘭尼加合治的時間應分開。
+    evidence: [record]
+    sources: [李維《羅馬史提要》, 卡西烏斯・狄奧《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc66-pompey-tigranes
+    type: politics
+    title: 提格蘭和龐培議和
+    start: ~-65-09
+    place: eu.artaxata
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.armenia, leaders: [提格蘭二世]}]
+    kid: 亞美尼亞國王提格蘭向龐培交出一些征服來的土地。他依然做亞美尼亞國王。
+    detail: 提格蘭保有本土，索菲尼短期安排與幼發拉底河以東的歸屬變化不能簡化為羅馬併吞。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉]
+    status: draft
+  - id: eu.bc64-syria-province
+    type: politics
+    title: 龐培設立敘利亞行省
+    start: ~-63-07
+    place: eu.antioch
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.seleucid}]
+    kid: 塞琉古王室已經失去大部分力量。龐培在敘利亞設置羅馬行省，周圍一些王國仍自行治理。
+    detail: 行省設立一般定前64年，有的年表以東方戰後處理前63年列出。局部城市仍有自治或由地方家族管理。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・敘利亞戰爭》, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉, 大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc63-pontus-settlement
+    type: politics
+    title: 本都戰爭告終，龐培重劃東方
+    start: ~-62-05
+    place: eu.sinope
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.pontus, leaders: [米特里達梯六世]}]
+    kid: 米特里達梯在黑海北方死去。龐培把本都西部和比提尼亞一帶交給羅馬官員，東部的一些城市仍有自己的統治者。
+    detail: 本都西部成為羅馬行省，東部是多個地方王、廟領和自由城市，為接縫使用本都 ID 表示具有連續性的部分。
+    evidence: [record]
+    sources: [阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc63-jerusalem
+    type: siege
+    title: 龐培介入耶路撒冷的王位爭執
+    start: ~-62-09
+    place: eu.jerusalem
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [龐培]}, {polity: eu.judaea, leaders: [亞里斯多布魯斯二世]}]
+    winner: eu.rome
+    kid: 猶太地兩兄弟為統治權爭吵，請羅馬人介入。龐培帶兵攻進耶路撒冷，留下地方領袖處理政事。
+    detail: 龐培進入聖殿區，扶立許爾堪二世為大祭司。猶太地成為羅馬支配下的附屬政體，部分沿海城分出。
+    evidence: [record]
+    sources: [約瑟夫斯《猶太古史》卷十四, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉]
+    status: draft
+  - id: eu.bc63-catiline
+    type: politics
+    title: 西塞羅揭發喀提林的計畫
+    start: '-62-11'
+    place: eu.rome
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [西塞羅, 喀提林]}]
+    kid: 西塞羅說喀提林正在組織武裝行動。元老院辯論如何應對，接著派軍阻止他的隊伍。
+    detail: 現存演說與撒路斯提烏斯的敘事反映作者立場。幾名涉案者未經一般公民審判便被處死，後來引起爭議。
+    evidence: [record]
+    sources: [撒路斯提烏斯《喀提林陰謀》, 西塞羅《反喀提林演說》]
+    status: draft
+  - id: eu.bc60-first-triumvirate
+    type: alliance
+    title: 前三頭同盟
+    start: ~-59-11
+    place: eu.rome
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [凱撒, 龐培, 克拉蘇]}]
+    kid: 凱撒、龐培和克拉蘇各有想推動的事。他們私下約好互相幫忙，成了羅馬政壇強大的組合。
+    detail: 「前三頭同盟」是後世名稱，此次為私下政治協議，和前43年依法成立的第二次三頭同盟不同。結盟也有定於前59年的做法。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈凱撒傳〉, 普魯塔克《希臘羅馬名人傳》〈龐培傳〉, 阿庇安《內戰史》]
+    status: draft
+  - id: eu.bc58-helvetii
+    type: battle
+    title: 凱撒在高盧迎戰赫爾維蒂人
+    start: ~-57-06
+    place: eu.bibracte
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 赫爾維蒂人}]
+    kid: 赫爾維蒂人想離開原居地。凱撒調軍攔截，擊敗他們後要求倖存者回到原來的地方。
+    detail: 凱撒的遠征記是主戰者的自述，涉及大批遷徙者死亡或失散，不能直接採信其數字。埃杜伊人原是盟友，此處著色表示羅馬軍隊長期利用其軍政據點。
+    routes: [{polity: eu.rome, kind: march, path: [eu.genava, eu.saone, eu.bibracte], start: ~-57-06, end: ~-57-06, label: 高盧內陸}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷一]
+    status: draft
+  - id: eu.bc58-ariovistus
+    type: battle
+    title: 凱撒軍把阿里奧維斯圖斯趕回萊茵河以東
+    start: ~-57-09
+    place: eu.argentorate-area
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 日耳曼人, leaders: [阿里奧維斯圖斯]}]
+    winner: eu.rome
+    kid: 凱撒和渡過萊茵河的阿里奧維斯圖斯交戰。許多逃離戰場的人往萊茵河另一邊撤退。
+    detail: 古戰場未確定位，標阿爾薩斯平原。當年不畫成羅馬統治萊茵河右岸。
+    routes: [{polity: eu.rome, kind: march, path: [eu.bibracte, [6.03, 47.24], eu.argentorate-area], start: ~-57-09, end: ~-57-09, label: 朝萊茵河}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷一]
+    status: draft
+  - id: eu.bc57-belgae
+    type: battle
+    title: 凱撒軍與比利時高盧諸部交戰
+    start: ~-56-07
+    place: eu.sabis
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 比利時高盧人}]
+    kid: 比利時高盧多支隊伍試圖阻止羅馬北進。凱撒接受雷米人的協助，擊敗內爾維人等對手。
+    detail: 凱撒記載薩比斯河戰事及俘虜遭奴役。薩比斯通常比定塞勒河或桑布爾河，實地仍有爭議。
+    routes: [{polity: eu.rome, kind: march, path: [eu.bibracte, eu.bibrax, eu.sabis], start: ~-56-07, end: ~-56-07, label: 北進高盧}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷二]
+    status: draft
+  - id: eu.bc56-veneti
+    type: battle
+    title: 凱撒的艦隊和維內蒂人在海灣交戰
+    start: ~-55-08
+    place: eu.veneti-bay
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [德基穆斯・布魯圖斯]}, {name: 維內蒂人}]
+    kid: 維內蒂人的帆船善於在大西洋岸航行。羅馬造船應戰，同時派軍到高盧西部和西南部。
+    detail: 凱撒稱維內蒂領袖被處死、居民被賣為奴。海戰地點只能粗估。羅馬另派克拉蘇率軍征戰阿基塔尼亞。
+    routes: [{polity: eu.rome, kind: naval, path: [[-2.11, 47.23], eu.veneti-bay], start: ~-55-08, end: ~-55-08, label: 西岸海戰}, {polity: eu.rome, kind: march, path: [eu.tolosa, eu.garumna, [-0.6, 44.83]], start: ~-55-08, end: ~-55-08, label: 西南行軍}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷三]
+    status: draft
+  - id: eu.bc55-first-britain
+    type: politics
+    title: 凱撒第一次渡海到不列顛
+    start: ~-54-08
+    place: eu.kent-coast
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 不列顛人}]
+    kid: 凱撒短暫渡海探察。士兵從海灘上岸，遇到當地隊伍抵抗，又在天氣轉壞前回到高盧。
+    detail: 前55年先跨萊茵河，又在夏末短期登陸不列顛。兩次行動皆無持久占領。出發港與登陸地未定，萊茵河路線只示活動方向。
+    routes: [{polity: eu.rome, kind: march, path: [eu.treveri, [7.47, 50.44], [7.58, 50.48]], start: ~-54-08, end: ~-54-08, label: 跨越萊茵河}, {polity: eu.rome, kind: naval, path: [eu.gesoriacum, eu.kent-coast], start: ~-54-08, end: ~-54-08, label: 渡海登陸}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷四]
+    status: draft
+  - id: eu.bc54-second-britain
+    type: politics
+    title: 凱撒第二次進入不列顛
+    start: ~-53-07
+    place: eu.thames
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 不列顛人, leaders: [卡西維勞努斯]}]
+    kid: 凱撒帶更多船和士兵渡海，向內陸前進。和當地領袖達成條件後，軍隊同年回到高盧。
+    detail: 凱撒提到越過泰晤士河的作戰和人質，渡點與前進路徑未確定。羅馬沒有持續駐軍。
+    routes: [{polity: eu.rome, kind: naval, path: [eu.gesoriacum, eu.kent-coast], start: ~-53-07, end: ~-53-07, label: 渡海登陸}, {polity: eu.rome, kind: march, path: [eu.kent-coast, [0.19, 51.43], eu.thames], start: ~-53-07, end: ~-53-07, label: 進入內陸}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷五]
+    status: draft
+  - id: eu.bc54-ambiorix
+    type: battle
+    title: 安比奧里克斯攻擊羅馬冬營
+    start: ~-53-11
+    place: eu.atuatuca
+    importance: 2
+    sides: [{name: 比利時高盧人, leaders: [安比奧里克斯]}, {polity: eu.rome, leaders: [薩比努斯、科塔]}]
+    winner: 比利時高盧人
+    kid: 埃布羅尼斯人引誘羅馬軍離開營地，在路上伏擊。羅馬的另一座營地也被圍，直到凱撒帶援軍抵達。
+    detail: 凱撒敘事將安比奧里克斯的說辭記為誘敵。兩座冬營位置均不確定。
+    routes: [{polity: eu.rome, kind: march, path: [eu.bibrax, [4.61, 50.47], eu.atuatuca], start: ~-53-11, end: ~-53-11, label: 救援方向}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷五]
+    status: draft
+  - id: eu.bc53-carrhae
+    type: battle
+    title: 克拉蘇在卡萊敗於安息
+    start: ~-52-06
+    place: eu.carrhae
+    importance: 2
+    sides: [{polity: eu.parthia, leaders: [蘇雷納]}, {polity: eu.rome, leaders: [克拉蘇]}]
+    winner: eu.parthia
+    kid: 克拉蘇的軍隊進入兩河上游平原。安息的騎兵反覆攻擊，羅馬軍敗退，克拉蘇也失去性命。
+    detail: 羅馬軍遭重創、許多兵士被俘。這場戰敗並未讓羅馬丟失敘利亞整個行省。
+    evidence: [record]
+    sources: [普魯塔克《希臘羅馬名人傳》〈克拉蘇傳〉, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.bc53-rhine-return
+    type: politics
+    title: 凱撒再渡萊茵河，回軍高盧
+    start: ~-52-07
+    place: eu.treveri
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 比利時高盧人, leaders: [安比奧里克斯]}, {name: 日耳曼人}]
+    kid: 凱撒再次帶兵渡過萊茵河，後來轉回高盧。他讓軍隊分頭搜尋反抗羅馬的社群。
+    detail: 戰記描述羅馬對埃布羅尼斯村落進行報復，許多居民逃散。橋址、渡點與各部控制存疑，不畫長期右岸占領。
+    routes: [{polity: eu.rome, kind: march, path: [eu.treveri, [7.46, 50.42], [7.6, 50.46]], start: ~-52-07, end: ~-52-07, label: 再次渡河}, {polity: eu.rome, kind: march, path: [eu.treveri, eu.atuatuca], start: ~-52-07, end: ~-52-07, label: 回到高盧}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷六]
+    status: draft
+  - id: eu.bc52-gergovia
+    type: battle
+    title: 凱撒在格爾戈維亞失利
+    start: ~-51-06
+    place: eu.gergovia
+    importance: 2
+    sides: [{name: 高盧人, leaders: [維欽托利]}, {polity: eu.rome, leaders: [凱撒]}]
+    winner: 高盧人
+    kid: 維欽托利守住山城，羅馬軍攻城時被擊退。更多高盧社群加入他的聯盟。
+    routes: [{polity: eu.rome, kind: march, path: [eu.vienne, [3.57, 45.56], eu.gergovia], start: ~-51-06, end: ~-51-06, label: 攻向山城}]
+    evidence: [record]
+    sources: [凱撒《高盧戰記》卷七]
+    status: draft
+  - id: eu.bc52-alesia
+    type: siege
+    title: 阿萊西亞之戰
+    start: ~-51-09
+    place: eu.alesia
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 高盧人, leaders: [維欽托利]}]
+    kid: 維欽托利帶高盧軍守阿萊西亞。凱撒築起兩圈工事，擋住城裡和外援的隊伍。最後，守軍投降。
+    detail: 城內缺糧，部分非戰鬥人員遭逐出，援軍亦有大量傷亡。凱撒是參戰作者，兵力與傷亡數字不能照單全收。遺址考古可佐證圍城工事。
+    routes: [{polity: eu.rome, kind: march, path: [eu.gergovia, eu.bibracte, eu.alesia], start: ~-51-09, end: ~-51-09, label: 往阿萊西亞}, {polity: eu.rome, kind: march, path: [eu.lutetia, [3.27, 48.03], eu.alesia], start: ~-51-09, end: ~-51-09, label: 北方軍會合}]
+    evidence: [record, archaeology]
+    sources: [凱撒《高盧戰記》卷七]
+    status: draft
+  - id: eu.bc51-uxellodunum
+    type: siege
+    title: 羅馬攻下烏克塞洛杜努姆
+    start: ~-50-08
+    place: eu.uxellodunum
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [凱撒]}, {name: 高盧人, leaders: [德拉佩斯、盧克特里烏斯]}]
+    kid: 高盧戰事還沒完全結束。羅馬軍圍住山頂據點，切斷取水的道路，守軍最後投降。
+    detail: 希爾提烏斯描述凱撒下令對俘虜施以肢體刑。羅馬行省的細部組織在日後才逐步建立。
+    routes: [{polity: eu.rome, kind: march, path: [eu.bibracte, [2.47, 45.49], eu.uxellodunum], start: ~-50-08, end: ~-50-08, label: 西南據點}]
+    evidence: [record]
+    sources: [希爾提烏斯續《高盧戰記》卷八]
+    status: draft
+  - id: eu.bc50-gaul-winter
+    type: politics
+    title: 凱撒在高盧集結軍隊
+    start: ~-49-11
+    place: eu.bibracte
+    importance: 2
+    kid: 大規模戰鬥平息後，羅馬軍在高盧過冬。凱撒一面安排各地，一面與羅馬的政治對手僵持。
+    detail: 前50年以整頓而非另造一次征服為主，駐營與地方合作的細節出自凱撒陣營。
+    routes: [{polity: eu.rome, kind: march, path: [eu.alesia, eu.bibracte, [4.84, 46.78]], start: ~-49-11, end: ~-49-11, label: 行省調動}]
+    evidence: [record]
+    sources: [希爾提烏斯續《高盧戰記》卷八, 普魯塔克《希臘羅馬名人傳》〈凱撒傳〉]
+    status: draft

@@ -1,0 +1,353 @@
+# 希臘城邦與早期羅馬（約前 800–前 336）地理單元。範圍從馬賽、迦太基到黑海；義大利中北部以外的舊格沿用希臘城邦版。
+# 沿海依城邦與島嶼分格，內陸用谷地、盆地與山地分格。
+# 《希臘城邦清冊》分區與《巴林頓圖集》圖幅供比對。格界由種子點與現代陸地近似。
+# 格名涵蓋數個世紀。同一格內的附屬聚落、盟約、主權與城名須依各時期史料判定。
+unit_set: greece
+map:
+  projection: {parallels: [33, 45], center: 21}
+  units_bbox: [4.4, 31.2, 38.2, 47.6]
+  units_lat: 38.5
+  base_bbox: [-1.5, 27.5, 45, 51]
+  relief_bbox: [-1.5, 27.5, 45, 51]
+  view: [10.5, 35.0, 28.8, 42.6]
+  land: [ne10m]
+  seed_radius: 1.5
+  min_area: 0.000035
+  relief_dem: 15s
+  relief_z: 4.3
+  skip_lakes: [Reservoir]
+  label_groups:
+    伯羅奔尼撒: [地峽, 阿爾戈利斯, 拉科尼亞, 美塞尼亞, 伊利斯, 阿卡迪亞, 亞該亞]
+    西北沿岸: [伊利里亞, 伊庇魯斯, 西部諸島]
+    愛琴諸島: [愛琴北島, 環列群島, 東南諸島]
+    安納托利亞: [小亞西岸, 安納托利亞]
+    義大利: [義大利中部, 義大利]
+    黑海北岸: [多瑙河以北與黑海北岸]
+    薩丁尼亞與科西嘉: [西西里與諸島]
+    迦太基: [北非]
+    努米底亞: [努米底亞與茅利塔尼亞]
+    中希臘: [中希臘, 維奧蒂亞, 阿提卡, 尤比亞]
+units:
+  # 阿提卡
+  - {id: greece.athens, name: 雅典, zhou: 阿提卡, seat: "Athens", anchors: ["Acharnae", "Peiraieus", "薩拉米斯海峽東岸", "比雷埃夫斯西岸"]}
+  - {id: greece.marathon, name: 馬拉松, zhou: 阿提卡, seat: "Marathon", anchors: ["Rhamnous"]}
+  - {id: greece.eleusis, name: 埃琉西斯, zhou: 阿提卡, seat: "Eleusis"}
+  - {id: greece.sounion, name: 蘇尼翁, zhou: 阿提卡, seat: "Sounion", anchors: ["Thorikos"], aliases: [{name: 蘇尼翁角, note: 雅典南部海角一帶}]}
+  - {id: greece.salamis, name: 薩拉米斯, zhou: 阿提卡, seat: "Salamis", anchors: ["薩拉米斯島西部", "薩拉米斯島東南部"]}
+  # 地峽
+  - {id: greece.megara, name: 墨伽拉, zhou: 地峽, seat: "Megara", anchors: ["Aigosthena", "墨伽拉灣北岸"]}
+  - {id: greece.corinth, name: 科林斯, zhou: 地峽, seat: "Corinth", anchors: ["Lechaion", "Kenchreai"]}
+  - {id: greece.sicyon, name: 西庫翁, zhou: 地峽, seat: "Sikyon"}
+  - {id: greece.phlius, name: 弗利烏斯, zhou: 地峽, seat: "Phleious"}
+  - {id: greece.aegina, name: 埃伊納, zhou: 地峽, seat: "Aigina", anchors: ["埃伊納島東部"]}
+  # 阿爾戈利斯
+  - {id: greece.argos, name: 阿爾戈斯, zhou: 阿爾戈利斯, seat: "Argos", anchors: ["Mykenai", "Tiryns", "Nauplia", "Asine"]}
+  - {id: greece.epidaurus, name: 埃皮達魯斯, zhou: 阿爾戈利斯, seat: "Epidauros"}
+  - {id: greece.troezen, name: 特羅曾, zhou: 阿爾戈利斯, seat: "Troizen", anchors: ["Methana"]}
+  - {id: greece.hermione, name: 赫米奧涅, zhou: 阿爾戈利斯, seat: "Hermione", anchors: ["Halieis"]}
+  - {id: greece.thyrea, name: 梯瑞亞, zhou: 阿爾戈利斯, seat: "Thyrea"}
+  # 拉科尼亞
+  - {id: greece.sparta, name: 斯巴達, zhou: 拉科尼亞, seat: "Sparta", anchors: ["Amyklai", "Sellasia"]}
+  - {id: greece.gytheion, name: 吉提翁, zhou: 拉科尼亞, seat: "Gytheion", anchors: ["Helos", "Akriai", "Boiai", "Epidauros Limera"]}
+  - {id: greece.kardamyle, name: 卡達米利, zhou: 拉科尼亞, seat: "Kardamyle", anchors: ["Tainaron", "Oitylos"]}
+  - {id: greece.kythera, name: 基西拉島, zhou: 拉科尼亞, seat: "Kythera", anchors: ["基西拉島西部", "基西拉島北岸"]}
+  # 美塞尼亞
+  - {id: greece.messene, name: 美塞尼亞, zhou: 美塞尼亞, seat: "Messene", anchors: ["Thouria", "Eira", "Malthi"], aliases: [{name: 美塞涅, note: 前 4 世紀建立的城名，座標代表美塞尼亞腹地}]}
+  - {id: greece.pylos, name: 皮洛斯, zhou: 美塞尼亞, seat: "Pylos", anchors: ["斯法克特里亞島"]}
+  - {id: greece.methone-messenia, name: 墨托涅, zhou: 美塞尼亞, seat: "Methone", anchors: ["Asine"]}
+  # 伊利斯
+  - {id: greece.elis, name: 伊利斯, zhou: 伊利斯, seat: "Elis", anchors: ["Kyllene"]}
+  - {id: greece.olympia, name: 奧林匹亞, zhou: 伊利斯, seat: "Olympia"}
+  - {id: greece.lepraeum, name: 勒普瑞翁, zhou: 伊利斯, seat: "Lepreon"}
+  # 阿卡迪亞
+  - {id: greece.tegea, name: 泰格亞, zhou: 阿卡迪亞, seat: "Tegea"}
+  - {id: greece.mantinea, name: 曼丁尼亞, zhou: 阿卡迪亞, seat: "Mantineia", anchors: ["Orchomenos"]}
+  - {id: greece.megalopolis, name: 梅加洛波利斯, zhou: 阿卡迪亞, seat: "Megalopolis", anchors: ["Heraia", "Alipheira"]}
+  - {id: greece.pheneus, name: 費涅奧斯, zhou: 阿卡迪亞, seat: "Pheneos", anchors: ["Stymphalos", "Kleitor", "Psophis"]}
+  # 亞該亞
+  - {id: greece.patrai, name: 帕特雷, zhou: 亞該亞, seat: "Patrai", anchors: ["Dyme"]}
+  - {id: greece.aigion, name: 艾吉翁, zhou: 亞該亞, seat: "Aigion"}
+  - {id: greece.aigeira, name: 艾蓋拉, zhou: 亞該亞, seat: "Aigeira", anchors: ["Pellene"]}
+  # 維奧蒂亞
+  - {id: greece.thebes, name: 底比斯, zhou: 維奧蒂亞, seat: "Thebes"}
+  - {id: greece.tanagra, name: 塔納格拉, zhou: 維奧蒂亞, seat: "Tanagra", anchors: ["Aulis", "尤里波斯海峽西口"]}
+  - {id: greece.plataea, name: 普拉提亞, zhou: 維奧蒂亞, seat: "Plataia"}
+  - {id: greece.thespiae, name: 忒斯庇亞, zhou: 維奧蒂亞, seat: "Thespiai", anchors: ["Leuktra", "Kreusis"]}
+  - {id: greece.orchomenos, name: 奧爾科梅諾斯, zhou: 維奧蒂亞, seat: "Orchomenos"}
+  - {id: greece.chaeronea, name: 喀羅尼亞, zhou: 維奧蒂亞, seat: "Chaironeia", anchors: ["Lebadeia"], aliases: [{name: 凱羅尼亞, note: 喀羅尼亞的另一常見譯名}]}
+  - {id: greece.haliartus, name: 哈利阿爾圖斯, zhou: 維奧蒂亞, seat: "Haliartos", anchors: ["Koroneia", "Akraiphia"]}
+  - {id: greece.oropos, name: 奧羅波斯, zhou: 維奧蒂亞, seat: "Oropos", anchors: ["Amphiaraion"]}
+  # 中希臘
+  - {id: greece.delphi, name: 德爾菲, zhou: 中希臘, seat: "Delphoi", anchors: ["Kirrha", "Amphissa", "Chaleion"]}
+  - {id: greece.elatea, name: 埃拉提亞, zhou: 中希臘, seat: "Elateia", anchors: ["Tithorea", "Daulis"]}
+  - {id: greece.naupactus, name: 瑙帕克圖斯, zhou: 中希臘, seat: "Naupaktos", anchors: ["Antirrhion"]}
+  - {id: greece.opous, name: 奧普斯, zhou: 中希臘, seat: "Opous", anchors: ["Kynos", "尤比亞海峽西岸", "馬利亞科斯灣東口"]}
+  - {id: greece.thermopylae, name: 溫泉關, zhou: 中希臘, seat: "Thermopylai", anchors: ["Trachis", "馬利亞科斯灣南岸"]}
+  - {id: greece.lamia, name: 拉米亞, zhou: 中希臘, seat: "Lamia", anchors: ["奧雷奧斯海峽北岸", "拉米亞灣北岸"]}
+  - {id: greece.thermon, name: 埃托利亞, zhou: 中希臘, seat: "Thermon", anchors: ["Kalydon", "Pleuron"]}
+  - {id: greece.stratos, name: 斯特拉托斯, zhou: 中希臘, seat: "Stratos", anchors: ["Oiniadai", "Leukas", "萊夫卡斯島南部"]}
+  # 尤比亞
+  - {id: greece.histiaea, name: 尤比亞北部, zhou: 尤比亞, seat: "Hestiaia", anchors: ["Artemision", "尤比亞北端", "尤比亞西北岸"]}
+  - {id: greece.chalcis, name: 卡爾基斯, zhou: 尤比亞, seat: "Chalkis", anchors: ["尤里波斯海峽東口", "尤比亞中西部"]}
+  - {id: greece.eretria, name: 埃雷特里亞, zhou: 尤比亞, seat: "Eretria", anchors: ["尤比亞中東部"]}
+  - {id: greece.carystus, name: 尤比亞南部, zhou: 尤比亞, seat: "Karystos", anchors: ["Styra"]}
+  - {id: greece.peparethos, name: 北斯波拉澤群島, zhou: 尤比亞, seat: "Skiathos", anchors: ["Peparethos"]}
+  # 色薩利
+  - {id: greece.larissa, name: 拉里薩, zhou: 色薩利, seat: "Larisa", anchors: ["Atrax"]}
+  - {id: greece.pharsalus, name: 法薩盧斯, zhou: 色薩利, seat: "Pharsalos", anchors: ["Skotoussa"], aliases: [{name: 法薩羅斯, note: 同地的另一譯名}]}
+  - {id: greece.pherai, name: 費賴, zhou: 色薩利, seat: "Pherai"}
+  - {id: greece.pagasae, name: 帕加賽, zhou: 色薩利, seat: "Pagasai", anchors: ["Iolkos", "佩利翁山地", "佩利翁半島南部", "佩利翁半島東端"]}
+  - {id: greece.trikka, name: 特里卡, zhou: 色薩利, seat: "Trikka", anchors: ["Gomphoi"]}
+  - {id: greece.phthiotis, name: 弗提奧提斯, zhou: 色薩利, seat: "Halos", anchors: ["奧特里斯山"]}
+  - {id: greece.perrhaibia, name: 佩賴比亞, zhou: 色薩利, seat: "Olosson", anchors: ["Gonnoi", "坦佩谷南口", "Homolion"]}
+  # 伊庇魯斯
+  - {id: greece.dodona, name: 多多納, zhou: 伊庇魯斯, seat: "Dodona", anchors: ["Passaron"]}
+  - {id: greece.ambracia, name: 安布拉基亞, zhou: 伊庇魯斯, seat: "Ambrakia", anchors: ["Amphilochian Argos"]}
+  - {id: greece.cassope, name: 卡索佩, zhou: 伊庇魯斯, seat: "Kassope", anchors: ["Ephyra"]}
+  - {id: greece.phoenice, name: 腓尼刻, zhou: 伊庇魯斯, seat: "Phoinike", anchors: ["Bouthroton", "科西拉海峽東岸", "伊庇魯斯北岸", "伊庇魯斯海岬"]}
+  # 伊利里亞
+  - {id: greece.apollonia, name: 阿波羅尼亞, zhou: 伊利里亞, seat: "Apollonia", anchors: ["Orikos"]}
+  - {id: greece.epidamnos, name: 埃皮丹努斯, zhou: 伊利里亞, seat: "Epidamnos", anchors: [], aliases: [{name: 狄拉基翁, note: 同地的後期城名}], radius: 0.42}
+  - {id: greece.scodra, name: 斯科德拉, zhou: 伊利里亞, seat: "Skodra", anchors: ["Lissos", "迪林河上游"], radius: 0.8}
+  # 西部諸島
+  - {id: greece.corcyra, name: 科西拉島, zhou: 西部諸島, seat: "Korkyra", anchors: ["科西拉島北部", "科西拉島南端"]}
+  - {id: greece.cephallenia, name: 凱法利尼亞島, zhou: 西部諸島, seat: "Krane", anchors: ["Same", "Ithake"]}
+  - {id: greece.zakynthos, name: 扎金索斯島, zhou: 西部諸島, seat: "Zakynthos", anchors: ["扎金索斯島西部"]}
+  # 馬其頓
+  - {id: greece.pella, name: 佩拉, zhou: 馬其頓, seat: "Pella", anchors: ["Ichna"], aliases: [{name: 佩拉城, note: 此處指下馬其頓的佩拉}]}
+  - {id: greece.aigai, name: 埃蓋, zhou: 馬其頓, seat: "Aigai", anchors: ["Beroia"]}
+  - {id: greece.dion, name: 狄翁, zhou: 馬其頓, seat: "Dion", anchors: ["Herakleion"]}
+  - {id: greece.eordaea, name: 埃奧爾德亞, zhou: 馬其頓, seat: "Eordaia", anchors: ["埃奧爾德亞北部", "Edessa", "Mieza"]}
+  - {id: greece.orestis, name: 奧雷斯提斯, zhou: 馬其頓, seat: "Orestis", anchors: ["哈利阿克蒙河上游"]}
+  - {id: greece.lyncestis, name: 林克斯提斯, zhou: 馬其頓, seat: "Herakleia Lynkestis", anchors: ["林克斯提斯北部", "Pelagonia", "Stuberra"]}
+  - {id: greece.paeonia, name: 培奧尼亞, zhou: 馬其頓, seat: "Stobi", anchors: ["阿克西奧斯河上游", "Idomene", "Gortynia"]}
+  - {id: greece.therme, name: 塞爾墨, zhou: 馬其頓, seat: "Therme", anchors: ["Sindos"]}
+  - {id: greece.olynthus, name: 奧林索斯, zhou: 馬其頓, seat: "Olynthos", anchors: ["Mekyberna", "卡爾基狄基中央"]}
+  - {id: greece.potidaea, name: 波提狄亞, zhou: 馬其頓, seat: "Poteidaia", anchors: ["Mende"]}
+  - {id: greece.torone, name: 托羅涅, zhou: 馬其頓, seat: "Torone", anchors: ["Sermyle"]}
+  - {id: greece.acanthus, name: 阿坎索斯, zhou: 馬其頓, seat: "Akanthos", anchors: ["Stageira", "阿索斯半島"]}
+  - {id: greece.amphipolis, name: 安菲波利斯, zhou: 馬其頓, seat: "Amphipolis", anchors: ["Argilos", "Siris", "Herakleia Sintike"]}
+  - {id: greece.krenides, name: 克雷尼德斯, zhou: 馬其頓, seat: "Krenides", anchors: ["Neapolis", "塔索斯海峽北岸", "內斯托斯河口西岸"], aliases: [{name: 腓立比, note: 馬其頓擴張後的城名}]}
+  # 色雷斯
+  - {id: greece.thasos, name: 塔索斯島, zhou: 色雷斯, seat: "Thasos", anchors: ["塔索斯島南部", "塔索斯島西北岸"]}
+  - {id: greece.abdera, name: 阿布德拉, zhou: 色雷斯, seat: "Abdera", anchors: ["Dikaia", "內斯托斯河口東岸", "Maroneia", "Stryme"]}
+  - {id: greece.aenus, name: 艾諾斯, zhou: 色雷斯, seat: "Ainos", anchors: ["馬里查河西岸"]}
+  - {id: greece.doriscus, name: 多里斯科斯, zhou: 色雷斯, seat: "Doriskos", anchors: ["馬里查河東岸"]}
+  - {id: greece.samothrace, name: 薩莫色雷斯島, zhou: 色雷斯, seat: "Samothrake"}
+  - {id: greece.odrysia, name: 赫布羅斯谷地, zhou: 色雷斯, seat: "Philippopolis", anchors: ["赫布羅斯西段谷地", "馬里查河上游谷地", "赫布羅斯谷地", "羅多彼山西段", "羅多彼山東段", "Kabyle", "通賈河谷"]}
+  - {id: greece.triballi, name: 特里巴利, zhou: 色雷斯, seat: "伊斯克爾河上游", anchors: ["巴爾幹山脈西段", "Serdica", "索菲亞盆地東部"]}
+  - {id: greece.apollonia-pontica, name: 黑海阿波羅尼亞, zhou: 色雷斯, seat: "Apollonia Pontike", anchors: ["Mesambria", "Odessos"], radius: 0.5}
+  - {id: greece.perinthus, name: 佩林托斯, zhou: 色雷斯, seat: "Perinthos", anchors: ["Bisanthe", "黑海西南沿岸", "Salmydessos"]}
+  # 海峽
+  - {id: greece.byzantium, name: 拜占庭城, zhou: 海峽, seat: "Byzantion", anchors: ["博斯普魯斯西岸", "博斯普魯斯西岸北段", "博斯普魯斯西岸中段", "博斯普魯斯西岸南段", "博斯普魯斯西岸北岬", "博斯普魯斯西岸入口"]}
+  - {id: greece.chalcedon, name: 卡爾西登, zhou: 海峽, seat: "Kalchedon", anchors: ["博斯普魯斯東岸", "博斯普魯斯東岸北段", "博斯普魯斯東岸中段", "博斯普魯斯東岸南段", "博斯普魯斯東岸北岬"]}
+  - {id: greece.selymbria, name: 塞林布里亞, zhou: 海峽, seat: "Selymbria"}
+  - {id: greece.sestos, name: 塞斯托斯, zhou: 海峽, seat: "Sestos", anchors: ["Madytos", "Elaious"]}
+  - {id: greece.cardia, name: 卡迪亞, zhou: 海峽, seat: "Kardia", anchors: ["Agora"]}
+  - {id: greece.abydos, name: 阿比多斯, zhou: 海峽, seat: "Abydos", anchors: ["Dardanos"]}
+  - {id: greece.lampsacus, name: 蘭普薩庫斯, zhou: 海峽, seat: "Lampsakos", anchors: ["Paisos", "Parion", "Priapos"]}
+  - {id: greece.cyzicus, name: 庫濟庫斯, zhou: 海峽, seat: "Kyzikos", anchors: ["卡皮達半島"]}
+  # 愛琴北島
+  - {id: greece.lesbos, name: 列斯博斯島, zhou: 愛琴北島, seat: "Mytilene", anchors: ["Methymna", "Eresos", "Antissa", "Pyrrha", "列斯博斯島東北岸", "列斯博斯島東南端"]}
+  - {id: greece.chios, name: 希俄斯島, zhou: 愛琴北島, seat: "Chios", anchors: ["希俄斯島北部", "希俄斯島南部"]}
+  - {id: greece.samos, name: 薩摩斯島, zhou: 愛琴北島, seat: "Samos", anchors: ["薩摩斯島西部"]}
+  - {id: greece.lemnos, name: 利姆諾斯島, zhou: 愛琴北島, seat: "Hephaistia", anchors: ["Myrina"]}
+  - {id: greece.imbros, name: 因布羅斯島, zhou: 愛琴北島, seat: "Imbros", anchors: ["因布羅斯島西部"]}
+  - {id: greece.tenedos, name: 特內多斯島, zhou: 愛琴北島, seat: "Tenedos"}
+  - {id: greece.skyros, name: 斯基羅斯島, zhou: 愛琴北島, seat: "Skyros", anchors: ["斯基羅斯島南部"]}
+  - {id: greece.ikaria, name: 伊卡里亞島, zhou: 愛琴北島, seat: "Oinoe", anchors: ["伊卡里亞島西部"]}
+  # 環列群島
+  - {id: greece.mykonos, name: 米科諾斯島, zhou: 環列群島, seat: "Mykonos", anchors: ["米科諾斯島東部", "Delos"]}
+  - {id: greece.naxos, name: 納克索斯島, zhou: 環列群島, seat: "Naxos", anchors: ["納克索斯島東部", "納克索斯島南部"]}
+  - {id: greece.paros, name: 帕羅斯島, zhou: 環列群島, seat: "Paros", anchors: ["帕羅斯島南部"]}
+  - {id: greece.andros, name: 安德羅斯島, zhou: 環列群島, seat: "Andros", anchors: ["安德羅斯島北部"]}
+  - {id: greece.tenos, name: 蒂諾斯島, zhou: 環列群島, seat: "Tenos", anchors: ["蒂諾斯島西部"]}
+  - {id: greece.keos, name: 凱奧斯島, zhou: 環列群島, seat: "Ioulis", anchors: ["Karthaia"]}
+  - {id: greece.syros, name: 錫羅斯島, zhou: 環列群島, seat: "Syros", anchors: ["錫羅斯島南部"]}
+  - {id: greece.melos, name: 米洛斯島, zhou: 環列群島, seat: "Melos", anchors: ["米洛斯島東部"]}
+  - {id: greece.siphnos, name: 錫弗諾斯島, zhou: 環列群島, seat: "Siphnos"}
+  - {id: greece.kythnos, name: 基斯諾斯島, zhou: 環列群島, seat: "Kythnos", anchors: ["基斯諾斯島南部"]}
+  - {id: greece.seriphos, name: 塞里福斯島, zhou: 環列群島, seat: "Seriphos"}
+  - {id: greece.thera, name: 錫拉島, zhou: 環列群島, seat: "Thera", anchors: ["錫拉島西北部"]}
+  - {id: greece.ios, name: 伊奧斯島, zhou: 環列群島, seat: "Ios", anchors: ["伊奧斯島東部"]}
+  - {id: greece.amorgos, name: 阿莫爾戈斯島, zhou: 環列群島, seat: "Arkesine", anchors: ["Aigiale"]}
+  # 東南諸島
+  - {id: greece.rhodes, name: 羅德島, zhou: 東南諸島, seat: "Rhodos", anchors: ["Ialysos", "Lindos", "Kamiros", "羅德島南部"]}
+  - {id: greece.kos, name: 科斯島, zhou: 東南諸島, seat: "Kos", anchors: ["Halasarna", "科斯島西部", "Nisyros", "蒂洛斯島"]}
+  - {id: greece.kalymnos, name: 卡利姆諾斯島, zhou: 東南諸島, seat: "Pothaia", anchors: ["Leros", "Patmos"]}
+  - {id: greece.karpathos, name: 卡爾帕索斯島, zhou: 東南諸島, seat: "Karpathos", anchors: ["卡爾帕索斯島北部", "Kasos"]}
+  - {id: greece.astypalaia, name: 阿斯蒂帕萊阿島, zhou: 東南諸島, seat: "Astypalaia", anchors: ["阿斯蒂帕萊阿島東部"]}
+  # 克里特
+  - {id: greece.knossos, name: 克諾索斯, zhou: 克里特, seat: "Knossos", anchors: ["Amnisos", "Lyttos"]}
+  - {id: greece.gortyn, name: 戈爾廷, zhou: 克里特, seat: "Gortyn", anchors: ["Phaistos", "Matala"]}
+  - {id: greece.kydonia, name: 基多尼亞, zhou: 克里特, seat: "Kydonia", anchors: ["Aptera", "Polyrrhenia", "Phalasarna"]}
+  - {id: greece.eleutherna, name: 埃琉特爾納, zhou: 克里特, seat: "Eleutherna", anchors: ["Rhithymna", "Sybrita"]}
+  - {id: greece.olous, name: 奧盧斯, zhou: 克里特, seat: "Olous", anchors: ["Lato", "Dreros"]}
+  - {id: greece.praisos, name: 普萊索斯, zhou: 克里特, seat: "Praisos", anchors: ["Itanos", "Hierapytna"]}
+  # 愛奧尼亞
+  - {id: greece.phocaea, name: 福凱亞, zhou: 愛奧尼亞, seat: "Phokaia"}
+  - {id: greece.clazomenae, name: 克拉佐門尼, zhou: 愛奧尼亞, seat: "Klazomenai"}
+  - {id: greece.smyrna, name: 士麥那, zhou: 愛奧尼亞, seat: "Smyrna", anchors: ["士麥那灣東部"], aliases: [{name: 士每拿, note: 同地的另一譯名}]}
+  - {id: greece.erythrae, name: 埃律特萊半島, zhou: 愛奧尼亞, seat: "Erythrai", anchors: ["切什梅岬", "卡拉布倫半島西岸", "卡拉布倫半島"]}
+  - {id: greece.teos, name: 特奧斯, zhou: 愛奧尼亞, seat: "Teos"}
+  - {id: greece.lebedos, name: 勒貝多斯, zhou: 愛奧尼亞, seat: "Lebedos"}
+  - {id: greece.colophon, name: 科洛封, zhou: 愛奧尼亞, seat: "Kolophon", anchors: ["Notion"]}
+  - {id: greece.ephesus, name: 以弗所, zhou: 愛奧尼亞, seat: "Ephesos", anchors: ["凱斯特河谷"]}
+  - {id: greece.priene, name: 普里耶涅, zhou: 愛奧尼亞, seat: "Priene", anchors: ["Mykale", "米卡萊角", "米安德河口北岸"]}
+  - {id: greece.myus, name: 米烏斯, zhou: 愛奧尼亞, seat: "Myous"}
+  - {id: greece.miletus, name: 米利都, zhou: 愛奧尼亞, seat: "Miletos", anchors: ["Didyma", "米安德河口南岸", "米安德河下游南岸"]}
+  # 小亞西岸
+  - {id: greece.ilion, name: 伊利昂, zhou: 小亞西岸, seat: "Ilion", anchors: ["Sigeion", "Neandria", "特內多斯海峽東岸"]}
+  - {id: greece.assos, name: 阿索斯城, zhou: 小亞西岸, seat: "Assos", anchors: ["Gargara", "特洛阿斯西南岬", "Adramytteion", "Antandros", "列斯博斯海峽北岸", "列斯博斯海峽東岸"]}
+  - {id: greece.pergamon, name: 佩加蒙, zhou: 小亞西岸, seat: "Pergamon", anchors: ["Elaia", "阿德拉米提翁灣南岸"]}
+  - {id: greece.kyme, name: 庫邁, zhou: 小亞西岸, seat: "Kyme", anchors: ["Myrina", "Aigai"]}
+  - {id: greece.daskyleion, name: 達斯庫利翁, zhou: 小亞西岸, seat: "Daskyleion", anchors: ["Miletopolis"], aliases: [{name: 達斯基利翁, note: 同地的另一譯名}]}
+  - {id: greece.bithynia, name: 比提尼亞, zhou: 小亞西岸, seat: "Astakos", anchors: ["Kios", "比提尼亞山地"]}
+  - {id: greece.heraclea-pontica, name: 黑海南岸, zhou: 小亞西岸, seat: "Herakleia Pontike", anchors: ["Tios", "黑海沿岸東段", "帕夫拉戈尼亞西段谷地", "Pompeiopolis", "帕夫拉戈尼亞山地"], radius: 0.45}
+  - {id: greece.sardis, name: 薩第斯, zhou: 小亞西岸, seat: "Sardeis", anchors: ["赫爾穆斯河谷", "赫爾穆斯河北岸", "Thyateira", "呂底亞北部谷地"]}
+  - {id: greece.philadelphia, name: 呂底亞東境, zhou: 小亞西岸, seat: "Philadelphia", anchors: ["Blaundos", "Maionia", "Magnesia ad Sipylum", "赫爾穆斯河下游北岸"]}
+  - {id: greece.magnesia-meander, name: 米安德河谷, zhou: 小亞西岸, seat: "Magnesia on the Maiandros", anchors: ["Tralleis", "Nysa", "米安德河下游北岸", "米安德河中游北岸"]}
+  # 小亞南岸
+  - {id: greece.halicarnassus, name: 哈利卡納蘇斯, zhou: 小亞南岸, seat: "Halikarnassos", anchors: ["Theangela", "博德魯姆半島西部", "科斯海峽北岸"]}
+  - {id: greece.cnidus, name: 克尼多斯, zhou: 小亞南岸, seat: "Knidos", anchors: ["達特恰半島中段", "達特恰半島北岸", "達特恰半島南岸"]}
+  - {id: greece.iasus, name: 伊阿索斯, zhou: 小亞南岸, seat: "Iasos", anchors: ["Bargylia"]}
+  - {id: greece.mylasa, name: 米拉薩, zhou: 小亞南岸, seat: "Mylasa", anchors: ["Labraunda"]}
+  - {id: greece.alinda, name: 阿林達, zhou: 小亞南岸, seat: "Alinda", anchors: ["Alabanda", "米安德河中游南岸", "米安德河灣曲南側"]}
+  - {id: greece.caunus, name: 考努斯, zhou: 小亞南岸, seat: "Kaunos", anchors: ["卡里亞東部", "羅德島海峽北岸", "博茲布倫半島"]}
+  - {id: greece.xanthos, name: 克桑托斯, zhou: 小亞南岸, seat: "Xanthos", anchors: ["Patara", "Tlos", "Limyra", "Myra"]}
+  - {id: greece.perge, name: 佩爾格, zhou: 小亞南岸, seat: "Perge", anchors: ["Aspendos", "Phaselis", "Olympos", "Side", "Korakesion"]}
+  - {id: greece.kelenderis, name: 凱倫德里斯, zhou: 小亞南岸, seat: "Kelenderis", anchors: ["Anemourion", "托魯斯山南坡", "Soloi", "Korykos"]}
+  # 安納托利亞
+  - {id: greece.phrygia-west, name: 西弗里吉亞, zhou: 安納托利亞, seat: "Aizanoi", anchors: ["Kotiaeion", "西弗里吉亞北部"]}
+  - {id: greece.gordion, name: 戈爾迪翁, zhou: 安納托利亞, seat: "Gordion", anchors: ["Dorylaion", "桑加里烏斯上游"], aliases: [{name: 戈爾迪安, note: 同地的另一譯名}]}
+  - {id: greece.ankyra, name: 安居拉, zhou: 安納托利亞, seat: "Ankyra", anchors: ["安居拉北部", "安居拉東側"]}
+  - {id: greece.celaenae, name: 刻萊奈, zhou: 安納托利亞, seat: "Kelainai", anchors: ["Synnada", "弗里吉亞交界山地", "Kibyra", "東卡里亞山地"]}
+  - {id: greece.pisidia, name: 皮西迪亞, zhou: 安納托利亞, seat: "Sagalassos", anchors: ["Termessos", "Antiocheia Pisidias"]}
+  - {id: greece.lycaonia, name: 呂考尼亞, zhou: 安納托利亞, seat: "Ikonion", anchors: ["Lystra", "呂考尼亞東部", "呂考尼亞南部"]}
+  # 塞浦路斯
+  - {id: greece.paphos, name: 帕福斯, zhou: 塞浦路斯, seat: "Palaipaphos", anchors: ["塞浦路斯西部"]}
+  - {id: greece.soloi-cyprus, name: 塞浦路斯索洛伊, zhou: 塞浦路斯, seat: "Soloi", anchors: ["Marion"]}
+  - {id: greece.kourion, name: 庫里翁, zhou: 塞浦路斯, seat: "Kourion", anchors: ["Amathous"]}
+  - {id: greece.tamassos, name: 塔馬索斯, zhou: 塞浦路斯, seat: "Tamassos", anchors: ["Idalion"]}
+  - {id: greece.kition, name: 基提翁, zhou: 塞浦路斯, seat: "Kition", aliases: [{name: 基提昂, note: 同地的另一譯名}], radius: 0.6}
+  - {id: greece.salamis-cyprus, name: 塞浦路斯薩拉米斯, zhou: 塞浦路斯, seat: "Salamis", anchors: ["Enkomi"], radius: 0.7}
+  - {id: greece.kyrenia, name: 凱里尼亞, zhou: 塞浦路斯, seat: "Keryneia", anchors: ["Lapethos", "Chytroi", "Karpasia"], radius: 0.6}
+  # 南義大利
+  - {id: greece.cumae, name: 庫米, zhou: 南義大利, seat: "Kyme", anchors: ["Pithekoussai"], aliases: [{name: 庫邁, note: 義大利庫米的另一譯名，與小亞細亞的庫邁分列}]}
+  - {id: greece.neapolis-italy, name: 那不勒斯, zhou: 南義大利, seat: "Neapolis", anchors: ["Nola", "Pompeii"]}
+  - {id: greece.capua, name: 卡普阿, zhou: 南義大利, seat: "Capua", anchors: ["Teanum Sidicinum"], aliases: [{name: 卡普亞, note: 同地的另一譯名}]}
+  - {id: greece.samnium, name: 薩姆尼烏姆, zhou: 南義大利, seat: "Bovianum", anchors: ["Aesernia", "Allifae"]}
+  - {id: greece.lucania, name: 盧卡尼亞, zhou: 南義大利, seat: "Volcei", anchors: ["Grumentum"]}
+  - {id: greece.poseidonia, name: 波塞多尼亞, zhou: 南義大利, seat: "Poseidonia", anchors: ["Velia"], aliases: [{name: 帕埃斯圖姆, note: 波塞多尼亞後來的拉丁城名}]}
+  - {id: greece.taras, name: 塔蘭托, zhou: 南義大利, seat: "Taras", anchors: ["塔蘭托平原"]}
+  - {id: greece.messapia, name: 梅薩皮亞, zhou: 南義大利, seat: "Brentesion", anchors: ["Hydrous", "Mandonion"]}
+  - {id: greece.metapontum, name: 梅塔蓬圖姆, zhou: 南義大利, seat: "Metapontion"}
+  - {id: greece.siris-italy, name: 義大利錫里斯, zhou: 南義大利, seat: "Siris", anchors: ["Herakleia"]}
+  - {id: greece.sybaris, name: 敘巴里斯, zhou: 南義大利, seat: "Sybaris", aliases: [{name: 圖里伊, note: 前 5 世紀在同一帶建立的新城，時間軸用共同地格}]}
+  - {id: greece.kroton, name: 克羅頓, zhou: 南義大利, seat: "Kroton", anchors: ["Krimisa", "克羅頓南部"]}
+  - {id: greece.locri, name: 洛克里, zhou: 南義大利, seat: "Lokroi Epizephyrioi", anchors: ["Kaulonia"]}
+  - {id: greece.rhegion, name: 雷吉翁, zhou: 南義大利, seat: "Rhegion", anchors: ["墨西拿海峽義岸北端", "墨西拿海峽東岸南口"]}
+  - {id: greece.temesa, name: 忒墨薩, zhou: 南義大利, seat: "Temesa", anchors: ["Terina", "布魯提亞山地", "Hipponion", "Medma", "Laos"]}
+  # 西西里
+  - {id: greece.syracuse, name: 敘拉古, zhou: 西西里, seat: "Syrakousai", anchors: ["敘拉古大港西岸", "Akrai"]}
+  - {id: greece.megara-hyblaea, name: 西西里墨伽拉, zhou: 西西里, seat: "Megara Hyblaia", anchors: ["Thapsos"], aliases: [{name: 許布拉墨伽拉, note: 與希臘本土的墨伽拉分列}]}
+  - {id: greece.leontinoi, name: 倫蒂尼, zhou: 西西里, seat: "Leontinoi"}
+  - {id: greece.katane, name: 卡塔尼亞, zhou: 西西里, seat: "Katane", anchors: ["Adranon"]}
+  - {id: greece.naxos-sicily, name: 西西里納克索斯, zhou: 西西里, seat: "Naxos", anchors: ["埃特納東坡"]}
+  - {id: greece.messana, name: 墨西拿, zhou: 西西里, seat: "Zankle", anchors: ["墨西拿海峽西岸北端", "墨西拿海峽西岸南口", "Mylai", "Tyndaris"], aliases: [{name: 贊克勒, note: 墨西拿的早期城名}]}
+  - {id: greece.lipara, name: 利帕里島, zhou: 西西里, seat: "Lipara"}
+  - {id: greece.himera, name: 希梅拉, zhou: 西西里, seat: "Himera", anchors: ["希梅拉河南側"]}
+  - {id: greece.gela, name: 傑拉, zhou: 西西里, seat: "Gela", anchors: ["傑拉平原"]}
+  - {id: greece.kamarina, name: 卡馬里納, zhou: 西西里, seat: "Kamarina", anchors: ["伊布萊山南坡"]}
+  - {id: greece.akragas, name: 阿克拉加斯, zhou: 西西里, seat: "Akragas", anchors: ["阿克拉加斯北部"], aliases: [{name: 阿格里真托, note: 同地的今名}]}
+  - {id: greece.selinous, name: 塞利努斯, zhou: 西西里, seat: "Selinous", anchors: ["塞利努斯腹地"]}
+  - {id: greece.segesta, name: 塞傑斯塔, zhou: 西西里, seat: "Segesta", anchors: ["Entella"]}
+  - {id: greece.panormos, name: 帕諾爾莫斯, zhou: 西西里, seat: "Panormos", anchors: ["Solous"]}
+  - {id: greece.motya, name: 莫提亞, zhou: 西西里, seat: "Motya", anchors: ["Lilybaion"]}
+  - {id: greece.eryx, name: 埃律克斯, zhou: 西西里, seat: "Eryx", anchors: ["Drepanon"]}
+  - {id: greece.sikelia, name: 西庫利山地, zhou: 西西里, seat: "Henna", anchors: ["Morgantina", "Agyrion", "西西里中部山地", "Halaesa", "內布羅迪山地東段"]}
+  - {id: greece.malta, name: 馬爾他, zhou: 西西里, seat: "Melita", anchors: ["Gaulos"]}
+  # 昔蘭尼
+  - {id: greece.cyrene, name: 昔蘭尼, zhou: 昔蘭尼, seat: "Kyrene", anchors: ["Apollonia", "綠山南坡", "綠山東段"], aliases: [{name: 昔蘭尼加, note: 格名指昔蘭尼城一帶，其所在區域稱昔蘭尼加}]}
+  - {id: greece.barca, name: 巴爾卡, zhou: 昔蘭尼, seat: "Barke", anchors: ["Ptolemais", "綠山西段", "Taucheira"]}
+  - {id: greece.euesperides, name: 尤斯佩里德斯, zhou: 昔蘭尼, seat: "Euesperides", anchors: ["班加西西南海岸", "班加西東南平原"]}
+  - {id: greece.marmarica, name: 馬爾馬里卡, zhou: 昔蘭尼, seat: "Antipyrgos", anchors: ["馬爾馬里卡東緣", "馬爾馬里卡沿岸", "馬爾馬里卡沿岸高地", "Darnis", "昔蘭尼東部海岸"]}
+  # 義大利中部
+  - {id: greece.rome, name: 羅馬城, zhou: 義大利中部, seat: "Roma", anchors: ["Ostia"]}
+  - {id: greece.latium, name: 拉丁姆, zhou: 義大利中部, seat: "Lavinium", anchors: ["Antium", "Lanuvium"]}
+  # 利比亞西岸
+  - {id: greece.tripolis, name: 的黎波里沿岸, zhou: 利比亞西岸, seat: "Oea", anchors: ["Sabratha", "Lepcis Magna", "傑法拉沿海平原", "傑法拉西緣"]}
+  - {id: greece.syrtis, name: 蘇爾特西岸, zhou: 利比亞西岸, seat: "蘇爾特灣西岸", anchors: ["蘇爾特灣西南岸"]}
+  - {id: greece.nafusa, name: 納富薩山地, zhou: 利比亞西岸, seat: "納富薩山西部", anchors: ["納富薩山東部", "塔爾胡納丘陵", "蘇爾特西部高地"]}
+# 利比亞內陸與東南邊角留白。留白種子只拘束格界。
+  # ── 義大利中北部、西地中海與黑海北岸（前 509 年起羅馬也在這張圖上；取自 rome 單元集）──
+  # 義大利
+  - {id: greece.praeneste, name: 東拉丁姆, zhou: 義大利, seat: "Praeneste", anchors: ["Anagnia", "Fregellae"]}
+  - {id: greece.tarracina, name: 南拉丁姆海岸, zhou: 義大利, seat: "Tarracina", anchors: ["Formiae"]}
+  - {id: greece.veii, name: 維伊, zhou: 義大利, seat: "Veii", anchors: ["Caere"]}
+  - {id: greece.tarquinii, name: 塔爾奎尼, zhou: 義大利, seat: "Tarquinii", anchors: ["Vulci", "Volsinii"]}
+  - {id: greece.clusium, name: 克魯西烏姆, zhou: 義大利, seat: "Clusium", anchors: ["Perusia", "Arretium"]}
+  - {id: greece.volaterrae, name: 沃拉特雷, zhou: 義大利, seat: "Volaterrae", anchors: ["Populonium", "Rusellae"]}
+  - {id: greece.pisae, name: 比薩, zhou: 義大利, seat: "Pisae", anchors: ["Luca", "Luna"]}
+  - {id: greece.florentia, name: 佛羅倫斯, zhou: 義大利, seat: "Florentia", anchors: ["Faesulae", "Pistoriae"]}
+  - {id: greece.umbria, name: 翁布里亞, zhou: 義大利, seat: "Spoletium", anchors: ["Iguvium", "Narnia"]}
+  - {id: greece.sena-gallica, name: 高盧人海岸, zhou: 義大利, seat: "Sena Gallica", anchors: ["Pisaurum"]}
+  - {id: greece.ariminum, name: 里米尼與拉溫納, zhou: 義大利, seat: "Ariminum", anchors: ["Ravenna", "Forum Livi"]}
+  - {id: greece.picenum, name: 皮凱努姆, zhou: 義大利, seat: "Asculum", anchors: ["Firmum Picenum", "Ancona"]}
+  - {id: greece.sabini, name: 薩賓, zhou: 義大利, seat: "Reate", anchors: ["Amiternum"]}
+  - {id: greece.marsi, name: 馬爾西與佩利尼, zhou: 義大利, seat: "Corfinium", anchors: ["Alba Fucens", "Teate"]}
+  - {id: greece.beneventum, name: 貝內文托, zhou: 義大利, seat: "Beneventum", anchors: ["Aeclanum", "Compsa"]}
+  - {id: greece.luceria, name: 北阿普利亞, zhou: 義大利, seat: "Luceria", anchors: ["Arpi", "Sipontum", "Teanum Apulum"]}
+  - {id: greece.cannae, name: 坎尼, zhou: 義大利, seat: "Cannae", anchors: ["Canusium", "Venusia", "Barium"]}
+  - {id: greece.bononia, name: 波隆那, zhou: 義大利, seat: "Bononia", anchors: ["Mutina"]}
+  - {id: greece.placentia, name: 皮亞琴察與帕爾馬, zhou: 義大利, seat: "Placentia", anchors: ["Parma"]}
+  - {id: greece.mediolanum, name: 米蘭, zhou: 義大利, seat: "Mediolanum", anchors: ["Ticinum", "Comum"]}
+  - {id: greece.cremona, name: 克雷莫納與布雷西亞, zhou: 義大利, seat: "Cremona", anchors: ["Brixia"]}
+  - {id: greece.verona, name: 維羅納, zhou: 義大利, seat: "Verona", anchors: ["Mantua"]}
+  - {id: greece.patavium, name: 帕多瓦, zhou: 義大利, seat: "Patavium", anchors: ["Altinum"]}
+  - {id: greece.aquileia, name: 阿奎萊亞, zhou: 義大利, seat: "Aquileia", anchors: ["Iulium Carnicum"]}
+  - {id: greece.histria, name: 伊斯特里亞, zhou: 義大利, seat: "Pola", anchors: ["Tergeste"]}
+  - {id: greece.taurini, name: 杜林, zhou: 義大利, seat: "Augusta Taurinorum", anchors: ["Segusio", "Vercellae"]}
+  - {id: greece.dertona, name: 托爾托納, zhou: 義大利, seat: "Dertona", anchors: ["Hasta"]}
+  - {id: greece.genua, name: 熱那亞, zhou: 義大利, seat: "Genua", anchors: []}
+  - {id: greece.albingaunum, name: 西利古里亞, zhou: 義大利, seat: "Albingaunum", anchors: ["Albintimilium"]}
+  # 西西里與諸島
+  - {id: greece.carales, name: 南薩丁尼亞, zhou: 西西里與諸島, seat: "Carales", anchors: ["Sulci"]}
+  - {id: greece.tharros, name: 中薩丁尼亞, zhou: 西西里與諸島, seat: "Tharros", anchors: ["Forum Traiani"]}
+  - {id: greece.turris, name: 北薩丁尼亞, zhou: 西西里與諸島, seat: "Turris Libisonis", anchors: ["Olbia"]}
+  - {id: greece.corsica, name: 科西嘉, zhou: 西西里與諸島, seat: "Aleria", anchors: ["Mariana", "Aiacium"]}
+  # 高盧
+  - {id: greece.massilia, name: 馬賽, zhou: 高盧, seat: "Massalia", anchors: ["Arelate", "Aquae Sextiae"], radius: 0.42}
+  - {id: greece.alpes-maritimae, name: 濱海阿爾卑斯, zhou: 高盧, seat: "Cemenelum", anchors: ["Ebrodunum", "Dinia"]}
+  # 阿爾卑斯與多瑙河
+  - {id: greece.tomis, name: 托米斯, zhou: 阿爾卑斯與多瑙河, seat: "Tomis", anchors: ["Histria", "Troesmis"], radius: 0.5}
+  # 小亞細亞
+  - {id: greece.sinope, name: 錫諾普, zhou: 小亞細亞, seat: "Sinope", anchors: [], radius: 0.45}
+  - {id: greece.cappadocia, name: 卡帕多奇亞, zhou: 小亞細亞, seat: "Caesarea", anchors: ["Comana"]}
+  - {id: greece.amasea, name: 本都, zhou: 小亞細亞, seat: "Amaseia", anchors: ["Zela", "Neocaesarea"]}
+  - {id: greece.amisus, name: 阿米蘇斯, zhou: 小亞細亞, seat: "Amisos", anchors: [], radius: 0.7}
+  # 北非
+  - {id: greece.carthago, name: 迦太基, zhou: 北非, seat: "Carthago", anchors: ["Neapolis"]}
+  - {id: greece.utica, name: 烏提卡, zhou: 北非, seat: "Utica", anchors: ["Hippo Diarrhytus", "Thabraca"]}
+  - {id: greece.hadrumetum, name: 蘇塞, zhou: 北非, seat: "Hadrumetum", anchors: ["Thysdrus"]}
+  - {id: greece.zama, name: 札馬, zhou: 北非, seat: "Zama", anchors: ["Sicca", "Sufetula"]}
+  - {id: greece.tacape, name: 加貝斯, zhou: 北非, seat: "Tacapae", anchors: ["Gigthis"]}
+  - {id: greece.capsa, name: 加夫薩, zhou: 北非, seat: "Capsa", anchors: ["Thelepte", "Nepte"]}
+  # 努米底亞與茅利塔尼亞
+  - {id: greece.hippo, name: 希波, zhou: 努米底亞與茅利塔尼亞, seat: "Hippo Regius", anchors: ["Calama"]}
+  - {id: greece.theveste, name: 特貝薩, zhou: 努米底亞與茅利塔尼亞, seat: "Theveste", anchors: ["Madauros"]}
+  - {id: greece.cirta, name: 錫爾塔, zhou: 努米底亞與茅利塔尼亞, seat: "Cirta", anchors: ["Rusicade"]}
+  # 多瑙河以北與黑海北岸
+  - {id: greece.tyras, name: 提拉斯, zhou: 多瑙河以北與黑海北岸, seat: "Tyras", anchors: ["Chisinau"], radius: 0.5}
+  - {id: greece.olbia-pontica, name: 奧爾比亞, zhou: 多瑙河以北與黑海北岸, seat: "Olbia", anchors: ["Kryvyi Rih"], radius: 0.41}
+  - {id: greece.chersonesus, name: 克索尼索斯, zhou: 多瑙河以北與黑海北岸, seat: "Chersonesus", anchors: ["Neapolis Scythica"], radius: 0.35}
+  - {id: greece.bosporus, name: 博斯普魯斯, zhou: 多瑙河以北與黑海北岸, seat: "Panticapaeum", anchors: ["Theodosia", "Phanagoria"], radius: 0.6}
+blanks:
+  - [20.15, 31.51]
+  - [21.15, 31.51]
+  - [22.11, 31.52]
+  - [23.04, 31.51]
+  - [23.92, 31.51]
+  - [24.53, 31.51]
+  - [29.55, 31.53]
+  - [30.7, 31.51]

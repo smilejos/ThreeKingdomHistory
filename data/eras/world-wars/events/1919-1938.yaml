@@ -1,0 +1,535 @@
+events:
+  - id: eu.1919-versailles
+    type: alliance
+    title: 巴黎和會與《凡爾賽條約》
+    start: "1919-01-18"
+    end: "1919-06-28"
+    place: eu.versailles
+    importance: 1
+    kid: 戰勝國在巴黎開會，和德國簽訂條約。德國失去部分領土，並須限制軍備和支付賠款。
+    detail: 和會 1 月 18 日開幕，對德條約 6 月 28 日簽署、1920 年 1 月 10 日生效。其他戰敗國各有和約。
+    sides:
+      - polity: eu.france
+      - polity: eu.britain
+      - polity: eu.germany
+      - polity: eu.italy
+    sources:
+      - 1919 年《凡爾賽條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13
+    status: draft
+  - id: eu.1919-irish-dail
+    type: founding
+    title: 愛爾蘭第一屆議會集會
+    start: "1919-01-21"
+    place: eu.dublin
+    importance: 2
+    kid: 爭取獨立的愛爾蘭議員在都柏林集會，宣布成立共和國。英國還掌握行政，獨立戰爭隨即展開。
+    sides:
+      - polity: eu.britain
+    sources:
+      - 愛爾蘭國會 1919 年 1 月 21 日第一屆議會會議紀錄 https://www.oireachtas.ie/en/debates/debate/dail/1919-01-21/
+    status: draft
+  - id: eu.1919-hungarian-soviet
+    type: founding
+    title: 匈牙利蘇維埃共和國成立
+    start: "1919-03-21"
+    end: "1919-08-01"
+    place: eu.budapest
+    importance: 2
+    kid: 匈牙利政局改變，庫恩等人組成蘇維埃政府。戰事和經濟壓力使它只維持了幾個月。
+    sides:
+      - polity: eu.hungary-soviet
+      - polity: eu.hungary-modern
+    sources:
+      - 彼得・帕斯托《兩次革命之間的匈牙利》，1918–1919 年卡羅伊政權與蘇維埃政府諸章
+    status: draft
+  - id: eu.1919-smyrna
+    type: battle
+    title: 希臘軍登陸士麥那
+    start: "1919-05-15"
+    place: eu.izmir
+    importance: 2
+    kid: 希臘在協約國支持下進駐士麥那一帶，土耳其民族運動反對，兩方接著開戰。
+    detail: 士麥那為今日伊茲密爾，登陸後為軍事占領。
+    sides:
+      - polity: eu.greece
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    winner: eu.greece
+    sources:
+      - 艾瑞克・薩克《土耳其現代史》，民族抵抗與共和國成立章
+    status: draft
+  - id: eu.1919-saint-germain
+    type: alliance
+    title: 《聖日耳曼條約》
+    start: "1919-09-10"
+    place: eu.vienna
+    importance: 2
+    kid: 奧地利接受新國界，承認前帝國部分地區組成其他國家。奧地利也不能自行和德國合併。
+    detail: 條約禁止未經國聯同意變更獨立地位。南提洛等地在停戰後已有軍事占領。
+    sides:
+      - polity: eu.austria
+      - polity: eu.italy
+      - polity: eu.czechoslovakia
+    sources:
+      - 1919 年《聖日耳曼條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13/ch25
+    status: draft
+  - id: eu.1920-league
+    type: founding
+    title: 國際聯盟成立
+    start: "1920-01-10"
+    place: eu.geneva
+    importance: 2
+    kid: 第一次世界大戰結束後，多國建立國際聯盟，希望透過談判處理衝突。美國國會沒有同意加入。
+    sides:
+      - polity: eu.france
+      - polity: eu.britain
+    sources:
+      - 國際聯盟盟約；美國國務院史家辦公室〈國際聯盟〉 https://history.state.gov/milestones/1914-1920/league
+    status: draft
+  - id: eu.1920-ankara-assembly
+    type: founding
+    title: 土耳其大國民議會開幕
+    start: "1920-04-23"
+    place: eu.ankara
+    importance: 2
+    kid: 凱末爾等人在安卡拉召開議會，組織抵抗占領的政府，和君士坦丁堡的蘇丹政府並立。
+    sides:
+      - polity: eu.turkey
+      - polity: eu.ottoman
+    sources:
+      - 艾瑞克・薩克《土耳其現代史》，民族抵抗與共和國成立章
+    status: draft
+  - id: eu.1920-trianon
+    type: alliance
+    title: 《特里亞農條約》
+    start: "1920-06-04"
+    place: eu.budapest
+    importance: 2
+    kid: 匈牙利和協約國簽約。新國界讓許多原屬匈牙利的地區和居民進入鄰國。
+    sides:
+      - polity: eu.hungary-modern
+      - polity: eu.czechoslovakia
+      - polity: eu.romania
+      - polity: eu.yugoslavia
+    sources:
+      - 1920 年《特里亞農條約》，美國《外交文件》 https://history.state.gov/historicaldocuments/frus1919Parisv13/ch27
+    status: draft
+  - id: eu.1920-maysalun
+    type: battle
+    title: 邁薩隆戰役
+    start: "1920-07-24"
+    place: eu.maysalun
+    importance: 2
+    kid: 法軍擊敗敘利亞阿拉伯王國的部隊，次日進入大馬士革，建立法國的統治。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.syria-arab
+        team: 2
+    winner: eu.france
+    sources:
+      - 菲利普・庫里《敘利亞與法國委任統治》，邁薩隆戰役與法軍接管章
+    status: draft
+  - id: eu.1920-sevres
+    type: alliance
+    title: 《色佛爾條約》
+    start: "1920-08-10"
+    place: eu.constantinople
+    importance: 2
+    kid: 蘇丹政府簽下戰後條約，但安卡拉政府拒絕接受。新的談判後，雙方改以《洛桑條約》處理。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.turkey
+    sources:
+      - 1920 年《色佛爾條約》文本 https://wwi.lib.byu.edu/index.php/Peace_Treaty_of_S%C3%A8vres
+    status: draft
+  - id: eu.1920-warsaw
+    type: battle
+    title: 華沙戰役
+    start: "1920-08-12"
+    end: "1920-08-25"
+    place: eu.warsaw
+    importance: 2
+    kid: 蘇維埃紅軍打到華沙附近，波蘭軍反攻，守住首都並把戰線向東推。
+    sides:
+      - polity: eu.poland-modern
+        team: 1
+      - polity: eu.russian-sfsr
+        team: 2
+    winner: eu.poland-modern
+    sources:
+      - 1921 年《里加和約》第二、三條；波蘭《法律日報》1921 年第 49 號第 300 件
+    status: draft
+  - id: eu.1920-danzig
+    type: founding
+    title: 但澤自由市成立
+    start: "1920-11-15"
+    place: eu.gdansk
+    importance: 2
+    kid: 但澤成為國聯保護下的自由市。波蘭能使用港口，城市仍有自己的政府。
+    sides:
+      - polity: eu.danzig
+      - polity: eu.poland-modern
+    sources:
+      - 《凡爾賽條約》第 100–108 條；1920 年《但澤－波蘭公約》
+    status: draft
+  - id: eu.1921-georgia-soviet
+    type: battle
+    title: 紅軍進入提比里斯
+    start: "1921-02-25"
+    place: eu.tbilisi
+    importance: 2
+    kid: 蘇維埃紅軍攻進提比里斯，喬治亞原政府撤離，蘇維埃政府掌握城市。
+    sides:
+      - polity: eu.russian-sfsr
+        team: 1
+      - polity: eu.georgia-dem
+        team: 2
+    winner: eu.russian-sfsr
+    sources:
+      - 理查德・霍瓦尼西安《亞美尼亞共和國》與麥可・雷諾茲《帝國破碎》的外高加索建國及蘇維埃化諸章
+    status: draft
+  - id: eu.1921-riga
+    type: alliance
+    title: 《里加和約》
+    start: "1921-03-18"
+    place: eu.riga
+    importance: 2
+    kid: 波蘭同蘇維埃俄羅斯與蘇維埃烏克蘭簽約，劃定波蘭的東部邊界。
+    sides:
+      - polity: eu.poland-modern
+      - polity: eu.russian-sfsr
+      - polity: eu.ukraine-ssr
+    sources:
+      - 1921 年《里加和約》第二、三條；波蘭《法律日報》1921 年第 49 號第 300 件
+    status: draft
+  - id: eu.1921-anglo-irish
+    type: alliance
+    title: 《英愛條約》
+    start: "1921-12-06"
+    place: eu.dublin
+    importance: 2
+    kid: 英國和愛爾蘭代表同意建立愛爾蘭自由邦。北愛爾蘭隨後選擇留在聯合王國。
+    detail: 1922 年 12 月 6 日自由邦正式成立，北愛議會翌日啟動退出程序。
+    sides:
+      - polity: eu.britain
+      - polity: eu.ireland
+    sources:
+      - 愛爾蘭國會《英愛條約》原文與 1921–1922 年辯論檔案 https://www.oireachtas.ie/en/visit-and-learn/centenaries/treaty-debates/
+    status: draft
+  - id: eu.1922-egypt-independence
+    type: politics
+    title: 英國承認埃及獨立
+    start: "1922-02-28"
+    place: eu.cairo
+    importance: 2
+    kid: 英國結束保護國，埃及改由自己的政府治理，不過英國仍保留駐軍和部分權力。
+    sides:
+      - polity: eu.egypt
+      - polity: eu.britain
+    sources:
+      - 英國政府 1922 年 2 月 28 日《對埃及宣言》
+    status: draft
+  - id: eu.1922-izmir
+    type: battle
+    title: 土耳其軍收復士麥那
+    start: "1922-09-09"
+    place: eu.izmir
+    importance: 2
+    kid: 土耳其民族運動的軍隊進入士麥那，希臘軍撤離。大火和強迫遷移使許多居民失去家園。
+    detail: 大火於 9 月 13 日開始，人員責任與死傷估計存在爭議。人口交換由翌年另訂公約。
+    sides:
+      - polity: eu.turkey
+        team: 1
+      - polity: eu.greece
+        team: 2
+    winner: eu.turkey
+    sources:
+      - 艾瑞克・薩克《土耳其現代史》，民族抵抗與共和國成立章
+    status: draft
+  - id: eu.1922-rome-march
+    type: politics
+    title: 墨索里尼進軍羅馬
+    start: "1922-10-28"
+    end: "1922-10-30"
+    place: eu.rome
+    importance: 1
+    kid: 法西斯黨集結隊伍要求掌權。國王沒有批准戒嚴，反而請墨索里尼組閣。
+    detail: 法西斯黨 28 日動員，國王 29 日召墨索里尼，30 日就任。
+    sides:
+      - polity: eu.italy
+    sources:
+      - 朱利亞・阿爾巴內塞《進軍羅馬》，1922 年 10 月政變章
+    status: draft
+  - id: eu.1922-ussr
+    type: founding
+    title: 蘇聯成立
+    start: "1922-12-30"
+    place: eu.moscow
+    importance: 2
+    kid: 蘇維埃俄羅斯、烏克蘭、白俄羅斯及外高加索聯邦組成蘇聯，新國家的中央設在莫斯科。
+    sides:
+      - polity: eu.ussr
+      - polity: eu.russian-sfsr
+      - polity: eu.ukraine-ssr
+      - polity: eu.belarus-ssr
+      - polity: eu.transcaucasia-ssr
+    sources:
+      - 1922 年 12 月 30 日第一屆全蘇維埃代表大會《成立蘇聯條約》與宣言
+    status: draft
+  - id: eu.1923-ruhr
+    type: politics
+    title: 法比軍占領魯爾
+    start: "1923-01-11"
+    end: "1925-08-25"
+    place: eu.essen
+    importance: 2
+    kid: 法國與比利時派兵進入魯爾工業區，催討德國拖欠的賠款。德國政府號召工人停工抵抗。
+    detail: 控制限於占領工業帶。以埃森、杜伊斯堡時局理解，固定格僅埃森對應本次長期控制核心。
+    sides:
+      - polity: eu.france
+      - polity: eu.belgium
+      - polity: eu.germany
+    sources:
+      - 德國聯邦檔案館〈魯爾占領開始〉及〈魯爾撤離開始〉 https://weimar.bundesarchiv.de/WEIMAR/DE/Content/Dokumente-zur-Zeitgeschichte/1923-01-11_ruhrbesetzung.html
+    status: draft
+  - id: eu.1923-lausanne
+    type: alliance
+    title: 《洛桑條約》
+    start: "1923-07-24"
+    place: eu.constantinople
+    importance: 2
+    kid: 新條約確認土耳其的主權和大部分邊界，後來協約國撤出海峽首都。
+    detail: 人口交換由 1923 年 1 月 30 日另一公約規定。協約國 10 月撤離，土軍 10 月 6 日正式進入。
+    sides:
+      - polity: eu.turkey
+      - polity: eu.britain
+      - polity: eu.greece
+    sources:
+      - 1923 年《洛桑條約》與希土人口交換公約 https://treaties.un.org/doc/Publication/UNTS/LON/Volume%2028/v28.pdf
+    status: draft
+  - id: eu.1923-turkish-republic
+    type: founding
+    title: 土耳其共和國成立
+    start: "1923-10-29"
+    place: eu.ankara
+    importance: 1
+    kid: 在安卡拉，議會宣布成立共和國，選出凱末爾擔任總統，土耳其開始由共和政府治理。
+    sides:
+      - polity: eu.turkey
+    sources:
+      - 土耳其大國民議會 1923 年 10 月 29 日第 364 號憲法修正法
+    status: draft
+  - id: eu.1925-locarno
+    type: alliance
+    title: 《洛迦諾公約》談判完成
+    start: "1925-10-16"
+    place: eu.locarno
+    importance: 2
+    kid: 德國與法國、比利時等國談好保障西部邊界，希望用協商避免再開戰。德國東部的邊界沒有得到同樣的保障。
+    detail: 10 月 16 日在洛迦諾議定，12 月 1 日在倫敦簽署。
+    sides:
+      - polity: eu.germany
+      - polity: eu.france
+      - polity: eu.belgium
+      - polity: eu.britain
+      - polity: eu.italy
+    sources:
+      - 1925 年《洛迦諾公約》之《相互保證條約》及所附仲裁條約，國際聯盟《條約集》第 54 卷
+    status: draft
+  - id: eu.1929-depression
+    type: politics
+    title: 經濟大恐慌
+    start: "1929-10-29"
+    place: eu.london
+    importance: 1
+    kid: 美國股市崩跌後，經濟危機跨越大西洋。歐洲的工廠倒閉、失業增多，許多家庭生活變得困難。
+    detail: 股災發生於紐約，地圖取倫敦表示金融衝擊傳至歐洲。各國衰退的起點與成因不同。
+    sources:
+      - 美國聯邦準備體系史料〈1929 年股市崩跌〉 https://www.federalreservehistory.org/essays/stock-market-crash-of-1929
+    status: draft
+  - id: eu.1932-iraq
+    type: founding
+    title: 伊拉克加入國際聯盟
+    start: "1932-10-03"
+    place: eu.baghdad
+    importance: 2
+    kid: 伊拉克加入國際聯盟，英國委任統治結束，部分英軍與英國影響仍然存在。
+    sides:
+      - polity: eu.iraq
+      - polity: eu.britain
+    sources:
+      - 國際聯盟 1932 年 10 月 3 日伊拉克入會紀錄
+    status: draft
+  - id: eu.1932-holodomor
+    type: politics
+    title: 烏克蘭大饑荒
+    start: ~1932-12
+    end: ~1933-08
+    place: eu.kyiv
+    importance: 2
+    kid: 蘇聯政府強收糧食，又限制居民離開飢荒區，烏克蘭有數百萬人死亡。其他蘇聯地區也發生饑荒。
+    detail: 饑荒跨越 1932–1933 年。起始以 1932 年底徵糧與黑名單措施加劇為節點，結束取 1933 年夏季的約略範圍。許多國家與學者定性為種族滅絕，研究者對政策意圖與定性仍有爭論。
+    sides:
+      - polity: eu.ussr
+    sources:
+      - 烏克蘭饑荒研究與教育聯盟「1932–1933 年大饑荒年表」與收錄徵糧、限制遷徙文件 https://education.holodomor.ca/teaching-materials/timeline-the-ukrainian-genocide/
+    status: draft
+  - id: eu.1933-hitler
+    type: politics
+    title: 希特勒出任總理
+    start: "1933-01-30"
+    place: eu.berlin
+    importance: 1
+    kid: 德國總統任命希特勒為總理。納粹黨接著打壓反對者，一步步拆掉民主制度。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈阿道夫・希特勒重要日期〉 https://encyclopedia.ushmm.org/content/en/article/adolf-hitler-key-dates
+    status: draft
+  - id: eu.1933-enabling
+    type: politics
+    title: 德國國會通過《授權法》
+    start: "1933-03-23"
+    place: eu.berlin
+    importance: 2
+    kid: 納粹在威脅與壓制反對派的情況下推動法律，讓政府能繞過國會立法，獨裁統治加速形成。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 德國《帝國法律公報》1933 年〈消除人民與國家困境法〉；德國聯邦議院《授權法》史料
+    status: draft
+  - id: eu.1935-saar
+    type: politics
+    title: 薩爾公民投票
+    start: "1935-01-13"
+    place: eu.saarbrucken
+    importance: 2
+    kid: 在國聯管理約十五年後，多數薩爾選民投票選擇重回德國。
+    detail: 3 月 1 日移交，不用投票日換色。
+    sides:
+      - polity: eu.saar-league
+      - polity: eu.germany
+    sources:
+      - 國際聯盟薩爾投票委員會 1935 年 1 月報告
+    status: draft
+  - id: eu.1935-nuremberg-laws
+    type: politics
+    title: 《紐倫堡法》通過
+    start: "1935-09-15"
+    place: eu.nurnberg
+    importance: 2
+    kid: 納粹政府用法律剝奪猶太人的公民權，還干涉婚姻。越來越多家庭因出身遭到排斥。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈紐倫堡法〉與兩項法律文本 https://encyclopedia.ushmm.org/content/en/article/nuremberg-laws
+    status: draft
+  - id: eu.1936-rhineland
+    type: politics
+    title: 德軍進入萊茵非軍事區
+    start: "1936-03-07"
+    place: eu.cologne
+    importance: 2
+    kid: 希特勒派兵進入萊茵區，違反戰後協定。英國和法國沒有出兵阻止。
+    sides:
+      - polity: eu.germany
+      - polity: eu.france
+    sources:
+      - 德國政府 1936 年 3 月 7 日對洛迦諾締約國備忘錄，美國《外交文件》
+    status: draft
+  - id: eu.1936-spanish-war
+    type: battle
+    title: 西班牙內戰
+    start: "1936-07-17"
+    end: "1939-04-01"
+    place: eu.madrid
+    importance: 1
+    kid: 部分軍官發動叛變，西班牙分成兩方。外國也給予援助。佛朗哥一方最後勝出，獨裁政權掌權。
+    detail: 以 7 月 17 日西屬摩洛哥起事開始，翌日蔓延至本土。共和政府保有既有西班牙 ID，佛朗哥政權獨立分色直到接縫前合併。
+    sides:
+      - polity: eu.spain-nationalist
+        team: 1
+      - polity: eu.spain
+        team: 2
+    winner: eu.spain-nationalist
+    sources:
+      - 美國大屠殺紀念館〈西班牙內戰〉 https://encyclopedia.ushmm.org/content/en/article/spanish-civil-war
+    status: draft
+  - id: eu.1937-guernica-bombing
+    type: politics
+    title: 格爾尼卡遭轟炸
+    start: "1937-04-26"
+    place: eu.guernica
+    importance: 2
+    kid: 支援佛朗哥的德國與義大利飛機轟炸巴斯克城鎮格爾尼卡。許多居民遇難，城鎮嚴重受損。
+    detail: 死傷估計差異很大，兒童說明不填爭議數字。
+    sides:
+      - polity: eu.germany
+      - polity: eu.italy
+      - polity: eu.spain-nationalist
+    sources:
+      - 美國大屠殺紀念館〈西班牙內戰〉 https://encyclopedia.ushmm.org/content/en/article/spanish-civil-war
+      - 索菲亞王后國家藝術中心《重讀格爾尼卡》藝術品及創作年表 https://guernica.museoreinasofia.es/en
+    status: draft
+  - id: eu.1938-anschluss
+    type: politics
+    title: 德軍進入奧地利
+    start: "1938-03-12"
+    place: eu.vienna
+    importance: 2
+    kid: 德軍進入奧地利，納粹政府隔天宣布合併。反對者與猶太居民隨即受到更嚴重的迫害。
+    sides:
+      - polity: eu.germany
+      - polity: eu.austria
+    sources:
+      - 美國大屠殺紀念館〈第二次世界大戰重要日期〉 https://encyclopedia.ushmm.org/content/en/article/world-war-ii-key-dates
+    status: draft
+  - id: eu.1938-munich
+    type: alliance
+    title: 慕尼黑協定
+    start: "1938-09-29"
+    end: "1938-09-30"
+    place: eu.liberec
+    importance: 1
+    kid: 英、法、德、義同意把捷克斯洛伐克的蘇臺德地區交給德國。捷克斯洛伐克沒有參與談判，只能接受。
+    detail: 會議 29 日召開，協定在 30 日凌晨簽署，德軍 10 月起接收各區。地點標在蘇臺德地區。
+    sides:
+      - polity: eu.germany
+      - polity: eu.britain
+      - polity: eu.france
+      - polity: eu.italy
+      - polity: eu.czechoslovakia
+    sources:
+      - 《慕尼黑協定》原文及附件，英國《條約叢書》1938 年第 22 號 https://avalon.law.yale.edu/imt/munich1.asp
+    status: draft
+  - id: eu.1938-vienna-award
+    type: alliance
+    title: 第一次維也納裁決
+    start: "1938-11-02"
+    place: eu.komarno
+    importance: 2
+    kid: 德國和義大利裁定，把斯洛伐克南部和喀爾巴阡南緣的一些地區交給匈牙利。
+    sides:
+      - polity: eu.germany
+      - polity: eu.italy
+      - polity: eu.czechoslovakia
+      - polity: eu.hungary-modern
+    sources:
+      - 1938 年 11 月 2 日第一次維也納裁決文本，《德國外交政策文件》D 輯
+    status: draft
+  - id: eu.1938-november-pogrom
+    type: politics
+    title: 納粹發動十一月反猶暴行
+    start: "1938-11-09"
+    end: "1938-11-10"
+    place: eu.berlin
+    importance: 2
+    kid: 納粹當局煽動並組織攻擊。猶太人的會堂、店鋪和住家遭到破壞，許多人被逮捕或殺害。
+    detail: 又稱「水晶之夜」。以「十一月反猶暴行」說明受害事實。
+    sides:
+      - polity: eu.germany
+    sources:
+      - 美國大屠殺紀念館〈十一月反猶暴行〉 https://encyclopedia.ushmm.org/content/en/article/kristallnacht
+    status: draft

@@ -1,0 +1,642 @@
+events:
+  - id: "eu.1876-bulgarian-april-uprising"
+    type: "politics"
+    title: "保加利亞四月起義"
+    start: "1876-05-02"
+    place: "eu.panagyurishte"
+    importance: 2
+    sides:
+      - name: "保加利亞起義者"
+      - polity: "eu.ottoman"
+    kid: "部分保加利亞人起事，要求脫離鄂圖曼統治。官方與地方武裝鎮壓，許多平民遇害。"
+    detail: "通稱依儒略曆，4 月 20 日等於公曆 5 月 2 日。事件時間以 5 月 2 日為準。"
+    sources:
+      - "沃爾特・巴林〈保加利亞暴行調查報告〉，英國議會文件，1876 年"
+    status: "draft"
+  - id: "eu.1877-russo-turkish-war"
+    type: "politics"
+    title: "俄土戰爭與柏林會議"
+    start: "1877-04-24"
+    end: "1878-07-13"
+    place: eu.pleven
+    importance: 1
+    sides:
+      - polity: "eu.russia"
+        team: 1
+      - polity: "eu.romania"
+        team: 1
+      - polity: "eu.ottoman"
+    kid: "俄國與鄂圖曼開戰。戰後列強在柏林重畫部分邊界，承認幾個巴爾幹國家獨立，也安排其他地方的統治。"
+    detail: "俄國宣戰為儒略曆 4 月 12 日。地點用結局的柏林會議，主要戰場在巴爾幹與高加索。"
+    sources:
+      - "《聖斯特凡諾條約》。《柏林條約》，1878 年 7 月 13 日 https://history.state.gov/historicaldocuments/frus1878/d523"
+    status: "draft"
+  - id: "eu.1877-novaya-zemlya-settlements"
+    type: "politics"
+    title: "新地島建立第一處常住聚落"
+    start: "~1877-07"
+    place: "eu.malye-karmakuly"
+    importance: 3
+    sides:
+      - polity: "eu.russia"
+    kid: "北冰洋的新地島出現第一處常住聚落。有些涅涅茨人遷到島上，以狩獵和漁業維生。"
+    detail: "1877 年的小卡爾馬庫雷是首個常住聚落。克拉西諾代表格內南部狩獵與通航區，俄國逐步設立據點，沒有一日改管全格的紀錄。"
+    sources:
+      - "Vadim I. Starkov〈The Population of Novaya Zemlya from 1877 to 1956〉 https://www.tandfonline.com/doi/abs/10.1080/10889379609377600"
+    status: "draft"
+  - id: "eu.1877-pleven"
+    type: "siege"
+    title: "普列文圍城"
+    start: "1877-07-20"
+    end: "1877-12-10"
+    place: "eu.pleven"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+        team: 1
+      - polity: "eu.romania"
+        team: 1
+      - polity: "eu.ottoman"
+    winner: "eu.russia"
+    kid: "鄂圖曼守軍在普列文擋住俄國與羅馬尼亞聯軍數月。最後守軍的補給短缺，突圍失敗並投降。"
+    detail: "俄方儒略曆 7 月 8 日至 11 月 28 日。"
+    sources:
+      - "俄軍普列文戰報及鄂圖曼奧斯曼帕夏戰事往來，1877 年"
+    status: "draft"
+  - id: "eu.1878-san-stefano"
+    type: "alliance"
+    title: "聖斯特凡諾初步和約"
+    start: "1878-03-03"
+    place: "eu.yesilkoy"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.ottoman"
+    kid: "俄國與鄂圖曼簽下初約，規劃成立幅員很大的保加利亞公國。其他列強要求重議，邊界後來大幅縮小。"
+    detail: "俄方儒略曆 2 月 19 日。未按初約宣稱畫大保加利亞。"
+    sources:
+      - "《聖斯特凡諾條約》，1878 年，第 6–11 條 https://history.state.gov/historicaldocuments/frus1878/d515"
+    status: "draft"
+  - id: "eu.1878-cyprus-convention"
+    type: "alliance"
+    title: "英國取得管理賽普勒斯的權利"
+    start: "1878-06-04"
+    place: "eu.constantinople"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+      - polity: "eu.ottoman"
+    kid: "鄂圖曼同意英國到賽普勒斯駐軍並治理。島嶼名義上仍屬鄂圖曼，居民開始由英國官員管理。"
+    sources:
+      - "《賽普勒斯公約》，1878 年 6 月 4 日。英國首任總督加尼特・沃爾斯利赴任公報"
+    status: "draft"
+  - id: "eu.1878-berlin-treaty"
+    type: "alliance"
+    title: "柏林條約改定巴爾幹邊界"
+    start: "1878-07-13"
+    place: "eu.berlin"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+      - polity: "eu.ottoman"
+      - polity: "eu.austria"
+      - polity: "eu.greece"
+      - polity: "eu.serbia"
+      - polity: "eu.montenegro"
+      - polity: "eu.romania"
+      - polity: "eu.bulgaria"
+    kid: "條約確認塞爾維亞、蒙特內哥羅和羅馬尼亞獨立。保加利亞自治，奧匈則開始接手波士尼亞的行政。"
+    detail: "波士尼亞依逐城接管另記。新的保加利亞自治和東魯米利亞是不同安排。"
+    sources:
+      - "《柏林條約》，1878 年，第 1–25、26–46、58–60 條 https://history.state.gov/historicaldocuments/frus1878/d523"
+    status: "draft"
+  - id: "eu.1878-sarajevo-occupied"
+    type: "battle"
+    title: "奧匈軍進入塞拉耶佛"
+    start: "1878-08-19"
+    place: "eu.sarajevo"
+    importance: 2
+    sides:
+      - polity: "eu.austria"
+      - name: "波士尼亞地方抵抗者"
+    kid: "柏林條約授權奧匈接管波士尼亞。地方有人抵抗，奧匈軍打進塞拉耶佛後建立占領行政。"
+    sources:
+      - "奧匈總參謀部《1878 年波士尼亞、赫塞哥維納與新帕扎爾軍事行動》，塞拉耶佛戰事章"
+    status: "draft"
+  - id: "eu.1878-dobruja-transfer"
+    type: "politics"
+    title: "羅馬尼亞接管北多布羅加"
+    start: "1878-11-26"
+    place: "eu.constanta"
+    importance: 2
+    sides:
+      - polity: "eu.romania"
+      - polity: "eu.ottoman"
+    kid: "羅馬尼亞軍政人員接管北多布羅加，得到黑海港口。俄國則拿回多瑙河口西北的南比薩拉比亞。"
+    detail: "羅馬尼亞告示日期為儒略曆 11 月 14 日並於同日出發，公曆為 11 月 26 日。採條約後實際接管的 11 月。"
+    sources:
+      - "《柏林條約》第 45–46 條。卡羅爾一世〈告多布羅加居民〉，1878 年"
+    status: "draft"
+  - id: "eu.1879-podgorica-transfer"
+    type: "politics"
+    title: "波德戈里察交由蒙特內哥羅"
+    start: "1879-02-08"
+    place: "eu.podgorica"
+    importance: 2
+    sides:
+      - polity: "eu.montenegro"
+      - polity: "eu.ottoman"
+    kid: "柏林條約劃定新邊界後，波德戈里察改由蒙特內哥羅管治。周邊若干邊界的交接仍有阻力。"
+    detail: "蒙特內哥羅當地儒略曆 1 月 27 日。"
+    sources:
+      - "《柏林條約》第 28 條。蒙特內哥羅國家檔案館《檔案紀事》，1879 年 2 月接管 https://dacg.me/wp-content/uploads/2019/04/Arhivski_Z_br1_2016-1.pdf#page=268"
+    status: "draft"
+  - id: "eu.1881-bardo"
+    type: "alliance"
+    title: "法國迫使突尼斯簽《巴爾杜條約》"
+    start: "1881-05-12"
+    place: "eu.tunis"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.tunis"
+    kid: "法軍進入突尼斯後，貝伊簽約接受法國保護。當地政府還在，外交與軍事的決定受到法國控制。"
+    sources:
+      - "《巴爾杜條約》，1881 年 5 月 12 日，第 2–6 條"
+    status: "draft"
+  - id: "eu.1881-thessaly"
+    type: "politics"
+    title: "色薩利交給希臘"
+    start: "1881-07-02"
+    place: "eu.larissa"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.ottoman"
+    kid: "希臘透過談判取得色薩利大部分地區和阿爾塔。許多新居民開始在希臘政府下生活。"
+    detail: "希臘與鄂圖曼 7 月公約日期當地儒略曆 6 月 20 日。各城實際移交分批進行。"
+    sources:
+      - "《君士坦丁堡公約》，1881 年 5 月 24 日。希臘與鄂圖曼交接公約，1881 年 7 月 2 日"
+    status: "draft"
+  - id: "eu.1882-egypt-occupation"
+    type: "battle"
+    title: "英國占領埃及"
+    start: "1882-09-13"
+    place: "eu.tell-el-kebir"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+      - name: "阿拉比派埃及軍"
+    winner: "eu.britain"
+    kid: "埃及軍官阿拉比反對外國左右國家事務，英軍則出兵維護自身利益。埃及軍戰敗，英國此後長期掌控埃及軍政。"
+    detail: "9 月 13 日特勒凱比爾戰役，英軍次日進入開羅。基迪夫政府保留，埃及到 1914 年 12 月才正式成為英國保護國。"
+    sources:
+      - "加奈特・沃爾斯利特勒凱比爾戰報，《倫敦公報》1882 年。英國《埃及事務通信》，1882 年議會文件"
+    status: "draft"
+  - id: "eu.1883-la-marsa"
+    type: "alliance"
+    title: "馬爾薩公約擴大法國在突尼斯的管治"
+    start: "1883-06-08"
+    place: "eu.tunis"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.tunis"
+    kid: "法國要求突尼斯貝伊接受由法方決定的改革。突尼斯人仍有本地官署，許多重要決策卻改由法方掌控。"
+    sources:
+      - "《馬爾薩公約》，1883 年 6 月 8 日，第 1–2 條"
+    status: "draft"
+  - id: "eu.1884-berlin-conference"
+    type: "alliance"
+    title: "柏林西非會議"
+    start: "1884-11-15"
+    end: "1885-02-26"
+    place: "eu.berlin"
+    importance: 1
+    sides:
+      - polity: "eu.germany"
+      - polity: "eu.britain"
+      - polity: "eu.france"
+      - polity: "eu.portugal"
+      - polity: "eu.belgium"
+    kid: "列強在柏林商定通商和殖民占領的規則，沒有邀請非洲各地居民代表決定自己的土地。"
+    detail: "文件並未在會議上一次畫完非洲的國界。會議所涉剛果等地超出本圖。"
+    sources:
+      - "《柏林會議總議定書》，1885 年 2 月 26 日，尤其第 34–35 條 https://archiv.diplo.de/arc-en/the-political-archive/general-act-2684414"
+    status: "draft"
+  - id: "eu.1885-east-rumelia-union"
+    type: "politics"
+    title: "東魯米利亞與保加利亞合一"
+    start: "1885-09-18"
+    place: "eu.plovdiv"
+    importance: 2
+    sides:
+      - polity: "eu.bulgaria"
+      - polity: "eu.east-rumelia"
+      - polity: "eu.ottoman"
+    kid: "東魯米利亞的地方起事者接管省政府，請保加利亞君主入主。合一先成為事實，隔年才獲外交安排。"
+    detail: "起事為儒略曆 9 月 6 日。1886 年協議給予保加利亞君主東魯米利亞總督職。"
+    sources:
+      - "保加利亞亞歷山大一世合一公告，1885 年。《托普哈內協議》，1886 年"
+    status: "draft"
+  - id: "eu.1888-matchgirls-strike"
+    type: "politics"
+    title: "倫敦火柴女工罷工"
+    start: "1888-07-05"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - name: "火柴女工"
+      - name: "火柴工廠資方"
+    kid: "工廠的女孩和婦女為罰款、低工資和危險的工作環境罷工。廠方後來答應取消部分罰款並與工人談判。"
+    sources:
+      - "安妮・貝森特〈倫敦的白人奴役〉，《連結》1888 年 6 月 23 日。罷工委員會紀錄"
+    status: "draft"
+  - id: "eu.1892-ellis-island"
+    type: "migration"
+    title: "埃利斯島移民站啟用"
+    start: "1892-01-01"
+    place: "eu.liverpool"
+    importance: 2
+    sides:
+      - polity: "eu.britain"
+    kid: "許多歐洲移民從利物浦等港口坐船到美國。紐約的新移民站檢查旅客文件和健康，再讓人們繼續上路。"
+    detail: "圖釘標常見的歐洲出發港，埃利斯島位於本地圖之外。"
+    sources:
+      - "美國國家公園署埃利斯島移民站檔案，1892 年 1 月首批入境紀錄"
+    status: "draft"
+  - id: "eu.1894-dreyfus"
+    type: "politics"
+    title: "德雷福斯案與反猶偏見"
+    start: "1894-12-22"
+    place: "eu.paris"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+    kid: "猶太裔軍官德雷福斯被誤判洩密。後來有人揭開證據的問題，這件事引發人們對反猶偏見和司法公正的爭論。"
+    sources:
+      - "法國最高法院 1906 年 7 月 12 日撤銷德雷福斯定罪判決。1894 年軍事法庭判決"
+    status: "draft"
+  - id: "eu.1898-cretan-state"
+    type: "founding"
+    title: "克里特自治政府成立"
+    start: "1898-12-21"
+    place: "eu.chania"
+    importance: 2
+    sides:
+      - polity: "eu.cretan-state"
+      - polity: "eu.ottoman"
+    kid: "列強介入後，鄂圖曼撤出克里特的主要駐軍。克里特組成自治政府，由喬治王子擔任高級專員。"
+    detail: "喬治王子抵克里特的公曆日期，當地儒略曆 12 月 9 日。"
+    sources:
+      - "美國駐雅典使節關於克里特政府報告 https://history.state.gov/historicaldocuments/frus1905/d442"
+    status: "draft"
+  - id: "eu.1905-russian-revolution"
+    type: "politics"
+    title: "俄國 1905 年革命"
+    start: "1905-01-22"
+    end: "1905-12"
+    place: "eu.saint-petersburg"
+    importance: 1
+    sides:
+      - name: "彼得堡請願者"
+      - polity: "eu.russia"
+    kid: "俄國工人向沙皇請願，軍隊向人群開火。罷工和抗議擴及帝國各地，沙皇承諾設立有立法權的議會。"
+    detail: "血腥星期日為俄國儒略曆 1 月 9 日，公曆 1 月 22 日。以莫斯科十二月起事受鎮壓為此卡結尾。"
+    sources:
+      - "格奧爾基・加彭〈工人致沙皇請願書〉。俄國〈十月宣言〉，1905 年"
+    status: "draft"
+  - id: "eu.1905-norway-independence"
+    type: "politics"
+    title: "挪威獨立"
+    start: "1905-06-07"
+    end: "1905-10-26"
+    place: "eu.oslo"
+    importance: 1
+    sides:
+      - polity: "eu.norway"
+      - polity: "eu.sweden"
+    kid: "挪威國會宣布結束與瑞典共用君主的關係。兩國談判和平分開，挪威隨後選出自己的國王。"
+    sources:
+      - "挪威國會 1905 年 6 月 7 日決議及卡爾斯塔德談判文件 https://www.stortinget.no/no/Stortinget-og-demokratiet/Historikk/stortinget-og-utenrikspolitikken/stortinget-og-utenrikspolitikken-for-1917/"
+    status: "draft"
+  - id: "eu.1905-october-manifesto"
+    type: "politics"
+    title: "沙皇頒布《十月宣言》"
+    start: "1905-10-30"
+    place: "eu.saint-petersburg"
+    importance: 2
+    sides:
+      - polity: "eu.russia"
+    kid: "全國罷工壓力下，沙皇承諾給人民基本自由，並讓新設的國家杜馬參與立法。"
+    detail: "當地儒略曆 10 月 17 日。"
+    sources:
+      - "尼古拉二世〈十月宣言〉，1905 年"
+    status: "draft"
+  - id: "eu.1908-bulgarian-independence"
+    type: "founding"
+    title: "保加利亞宣布獨立"
+    start: "1908-10-05"
+    place: "eu.veliko-tarnovo"
+    importance: 2
+    sides:
+      - polity: "eu.bulgaria"
+      - polity: "eu.ottoman"
+    kid: "斐迪南宣布保加利亞不再受鄂圖曼宗主權管轄，並改稱沙皇。保加利亞原本已有自己的政府。"
+    detail: "當地儒略曆 9 月 22 日。國號日期沿用共用勢力表。"
+    sources:
+      - "保加利亞《獨立宣言》，特爾諾沃，1908 年"
+    status: "draft"
+  - id: "eu.1908-bosnian-crisis"
+    type: "politics"
+    title: "波士尼亞危機"
+    start: "1908-10-06"
+    end: "1909-03"
+    place: "eu.sarajevo"
+    importance: 1
+    sides:
+      - polity: "eu.austria"
+      - polity: "eu.serbia"
+      - polity: "eu.ottoman"
+    kid: "奧匈正式併吞已由它管理的波士尼亞與赫塞哥維納。塞爾維亞等方面反對，歐洲各國關係變得緊張。"
+    sources:
+      - "法蘭茲・約瑟夫〈告波士尼亞與赫塞哥維納人民書〉，1908 年 10 月。1909 年奧鄂議定書"
+    status: "draft"
+  - id: "eu.1910-portugal-republic"
+    type: "founding"
+    title: "葡萄牙共和國成立"
+    start: "1910-10-05"
+    place: "eu.lisbon"
+    importance: 2
+    sides:
+      - polity: "eu.portugal"
+    kid: "軍人與共和派在里斯本推翻王室，組成臨時政府。國王曼努埃爾二世離開葡萄牙。"
+    sources:
+      - "葡萄牙《政府日報》共和國臨時政府公告，1910 年 10 月"
+    status: "draft"
+  - id: "eu.1911-italo-turkish-war"
+    type: "politics"
+    title: "義土戰爭"
+    start: "1911-09-29"
+    end: "1912-10-18"
+    place: "eu.tripoli"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.ottoman"
+    kid: "義大利為了取得北非領地向鄂圖曼宣戰，先占領利比亞主要港口，並在愛琴海進攻島嶼。"
+    sources:
+      - "義大利向鄂圖曼的宣戰照會，1911 年 9 月 29 日。《烏希條約》"
+    status: "draft"
+  - id: "eu.1911-tripoli-italian"
+    type: "politics"
+    title: "義大利軍接管的黎波里港"
+    start: "1911-10-05"
+    place: "eu.tripoli"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.ottoman"
+    kid: "義軍登陸並接管的黎波里港，之後陸續控制東部港口。內陸仍有鄂圖曼軍和地方武裝抵抗。"
+    sources:
+      - "義大利海軍的黎波里行動戰報，1911 年 10 月。1911 年義大利國會文件"
+    status: "draft"
+  - id: "eu.1912-fez-treaty"
+    type: "alliance"
+    title: "非斯條約與摩洛哥保護國"
+    start: "1912-03-30"
+    place: "eu.fez"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.morocco"
+    kid: "摩洛哥蘇丹在壓力下簽約，讓法國派代表主導改革、軍事與外交。蘇丹仍然在位。"
+    sources:
+      - "《非斯條約》，1912 年 3 月 30 日，第 1–5 條"
+    status: "draft"
+  - id: "eu.1912-rhodes-occupied"
+    type: "politics"
+    title: "義大利軍登陸羅德島"
+    start: "1912-05-04"
+    place: "eu.rhodes"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.ottoman"
+    kid: "義大利軍為了向鄂圖曼施壓，占領羅德島。戰後撤軍安排沒有實現，義大利繼續管這座島。"
+    sources:
+      - "義大利遠征軍羅德島戰報，1912 年 5 月。《烏希條約》第 2 條"
+    status: "draft"
+  - id: "eu.1912-balkan-wars"
+    type: "politics"
+    title: "巴爾幹戰爭"
+    start: "1912-10-08"
+    end: "1913-09-29"
+    place: "eu.thessalonica"
+    importance: 1
+    sides:
+      - polity: "eu.montenegro"
+        team: 1
+      - polity: "eu.serbia"
+        team: 1
+      - polity: "eu.greece"
+        team: 1
+      - polity: "eu.bulgaria"
+        team: 1
+      - polity: "eu.ottoman"
+      - polity: "eu.romania"
+    kid: "巴爾幹數國先聯手擊敗鄂圖曼，隔年又為分地互相作戰。戰後邊界改變，許多居民被迫離開家園。"
+    detail: "蒙特內哥羅先宣戰，儒略曆 9 月 25 日。第二次戰爭的鄂保邊界另由 1913 年公曆 9 月 29 日和約確認。"
+    sources:
+      - "《倫敦條約》，1913 年 5 月 30 日。《布加勒斯特條約》，1913 年 8 月 10 日 https://en.wikisource.org/wiki/Treaty_of_Bucharest"
+    status: "draft"
+  - id: "eu.1912-ouchy-treaty"
+    type: "alliance"
+    title: "烏希條約"
+    start: "1912-10-18"
+    place: "eu.lausanne"
+    importance: 2
+    sides:
+      - polity: "eu.italy"
+      - polity: "eu.ottoman"
+    kid: "鄂圖曼與義大利議和，鄂圖曼撤走駐利比亞官兵。義大利能管主要港口，許多內陸居民仍有效抵抗。"
+    sources:
+      - "《烏希條約》，1912 年 10 月 18 日，第 2 條及同日安排"
+    status: "draft"
+  - id: "eu.1912-kumanovo"
+    type: "battle"
+    title: "庫馬諾沃之戰"
+    start: "1912-10-23"
+    end: "1912-10-24"
+    place: "eu.kumanovo"
+    importance: 2
+    sides:
+      - polity: "eu.serbia"
+      - polity: "eu.ottoman"
+    winner: "eu.serbia"
+    kid: "塞爾維亞軍打退鄂圖曼軍，幾天後進入斯科普里。鄂圖曼失去馬其頓北部的核心據點。"
+    detail: "塞爾維亞儒略曆 10 月 10 至 11 日。"
+    sources:
+      - "塞爾維亞第一軍團庫馬諾沃戰報，1912 年"
+    status: "draft"
+  - id: "eu.1912-thessaloniki-surrender"
+    type: "surrender"
+    title: "希臘軍接收塞薩洛尼基"
+    start: "1912-11-08"
+    place: "eu.thessalonica"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.ottoman"
+    kid: "希臘軍先抵達港城，鄂圖曼守將同意投降。塞薩洛尼基成為希臘控制的港口。"
+    detail: "當地儒略曆 10 月 26 日。"
+    sources:
+      - "塔赫辛帕夏與希臘軍《塞薩洛尼基交接議定書》，1912 年"
+    status: "draft"
+  - id: "eu.1912-tangier"
+    type: "alliance"
+    title: "摩洛哥保護區另留丹吉爾"
+    start: "1912-11-27"
+    place: "eu.tangier"
+    importance: 2
+    sides:
+      - polity: "eu.france"
+      - polity: "eu.spain"
+      - polity: "eu.tangier-moroccan"
+    kid: "法西兩國劃定各自的摩洛哥保護區，另把丹吉爾留作有特別地位的港口。"
+    sources:
+      - "《法西摩洛哥協定》，1912 年 11 月 27 日，丹吉爾保留條款"
+    status: "draft"
+  - id: "eu.1912-albanian-independence"
+    type: "founding"
+    title: "阿爾巴尼亞宣布獨立"
+    start: "1912-11-28"
+    place: "eu.vlore"
+    importance: 2
+    sides:
+      - polity: "eu.albania-modern"
+      - polity: "eu.ottoman"
+    kid: "阿爾巴尼亞的代表在發羅拉宣布獨立，組成臨時政府。新國邊界和哪些地方能交接仍須談判。"
+    sources:
+      - "伊斯梅爾・捷馬利等《阿爾巴尼亞獨立宣言》，1912 年 11 月 28 日"
+    status: "draft"
+  - id: "eu.1913-ioannina"
+    type: "surrender"
+    title: "希臘軍接收約阿尼納"
+    start: "1913-03-06"
+    place: "eu.ioannina"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.ottoman"
+    kid: "鄂圖曼守軍在長期圍困後投降，希臘軍進入約阿尼納。"
+    detail: "希臘儒略曆 2 月 21 日。"
+    sources:
+      - "埃薩特帕夏投降協議與希臘軍總部戰報，1913 年"
+    status: "draft"
+  - id: "eu.1913-london-balkan"
+    type: "alliance"
+    title: "倫敦條約結束第一次巴爾幹戰爭"
+    start: "1913-05-30"
+    place: "eu.london"
+    importance: 2
+    sides:
+      - polity: "eu.ottoman"
+      - polity: "eu.serbia"
+        team: 2
+      - polity: "eu.greece"
+        team: 2
+      - polity: "eu.bulgaria"
+        team: 2
+      - polity: "eu.montenegro"
+        team: 2
+    kid: "鄂圖曼交出歐洲的大部分領土。阿爾巴尼亞由列強另行安排，勝方仍不知道怎麼分配一些土地。"
+    detail: "巴爾幹儒略曆 5 月 17 日。第一次戰爭結束後，鄂圖曼於同年收回埃迪爾內。"
+    sources:
+      - "《倫敦條約》，1913 年 5 月 30 日，第 2–5 條"
+    status: "draft"
+  - id: "eu.1913-second-balkan-war"
+    type: "politics"
+    title: "第二次巴爾幹戰爭爆發"
+    start: "1913-06-29"
+    place: "eu.skopje"
+    importance: 2
+    sides:
+      - polity: "eu.bulgaria"
+      - polity: "eu.serbia"
+        team: 2
+      - polity: "eu.greece"
+        team: 2
+      - polity: "eu.romania"
+        team: 2
+      - polity: "eu.montenegro"
+        team: 2
+      - polity: "eu.ottoman"
+    kid: "保加利亞與舊盟友為分地交戰，羅馬尼亞和鄂圖曼也出兵。保加利亞最後交出部分領土。"
+    detail: "保方採儒略曆 6 月 16 日的初次攻擊為公曆 6 月 29 日。羅馬尼亞、鄂圖曼在戰事開始後才參戰。"
+    sources:
+      - "《布加勒斯特條約》，1913 年，第 2–5 條。《君士坦丁堡條約》，1913 年"
+    status: "draft"
+  - id: "eu.1913-bucharest-treaty"
+    type: "alliance"
+    title: "布加勒斯特條約重新畫界"
+    start: "1913-08-10"
+    place: "eu.bucharest"
+    importance: 2
+    sides:
+      - polity: "eu.romania"
+        team: 1
+      - polity: "eu.serbia"
+        team: 1
+      - polity: "eu.greece"
+        team: 1
+      - polity: "eu.montenegro"
+        team: 1
+      - polity: "eu.bulgaria"
+    kid: "保加利亞把南多布羅加交給羅馬尼亞，塞爾維亞和希臘取得馬其頓多處土地。各國重新劃定邊界。"
+    detail: "羅馬尼亞與保加利亞儒略曆 7 月 28 日。"
+    sources:
+      - "《布加勒斯特條約》，1913 年，第 2–5 條 https://en.wikisource.org/wiki/Treaty_of_Bucharest"
+    status: "draft"
+  - id: "eu.1913-constantinople-treaty"
+    type: "alliance"
+    title: "鄂圖曼確認收回埃迪爾內"
+    start: "1913-09-29"
+    place: "eu.constantinople"
+    importance: 2
+    sides:
+      - polity: "eu.ottoman"
+      - polity: "eu.bulgaria"
+    kid: "鄂圖曼在第二次巴爾幹戰爭中收回埃迪爾內，和保加利亞簽約確認新邊界。"
+    detail: "保方儒略曆 9 月 16 日。"
+    sources:
+      - "《君士坦丁堡條約》，1913 年 9 月 29 日，第 1 條及界線附件 https://archives.saltresearch.org/handle/123456789/105035"
+    status: "draft"
+  - id: "eu.1913-crete-union"
+    type: "politics"
+    title: "克里特正式加入希臘"
+    start: "1913-12-14"
+    place: "eu.chania"
+    importance: 2
+    sides:
+      - polity: "eu.greece"
+      - polity: "eu.cretan-state"
+    kid: "克里特先自治多年，巴爾幹戰後正式加入希臘。希臘國王在干尼亞參加升旗儀式。"
+    detail: "升旗公曆 12 月 14 日，當地儒略曆 12 月 1 日。"
+    sources:
+      - "希臘政府克里特合併公告。《倫敦條約》第 4 條"
+    status: "draft"
+  - id: "eu.1914-sarajevo-assassination"
+    type: "death"
+    title: "塞拉耶佛刺殺"
+    start: "1914-06-28"
+    place: "eu.sarajevo"
+    importance: 1
+    sides:
+      - polity: "eu.austria"
+      - name: "青年波士尼亞成員"
+    kid: "奧匈皇位繼承人斐迪南大公和妻子蘇菲在塞拉耶佛遇刺去世。各國政府接下來的選擇，使危機升高成戰爭。"
+    detail: "事發地用公曆。刺客普林西普是波士尼亞塞族人，與青年波士尼亞有關。塞爾維亞軍事秘密組織人士曾協助，不能把全體塞爾維亞人視作同一方。"
+    sources:
+      - "塞拉耶佛刺殺案審判紀錄，1914 年。奧匈外交檔案，1914 年 6–7 月"
+    status: "draft"

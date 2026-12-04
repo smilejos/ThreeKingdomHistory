@@ -1,0 +1,130 @@
+# 每格一個歸屬。null 為缺少有效政權覆蓋或史料不足。格線與國界的差異請見 REPORT.md。
+seam: "0476-09"
+owners:
+  null: [europe.london, europe.dover, europe.brighton, europe.southend-on-sea, europe.winchester,
+    europe.plymouth, europe.penzance, europe.bath, europe.oxford, europe.birmingham, europe.chester,
+    europe.manchester, europe.leicester, europe.nottingham, europe.cambridge, europe.norwich,
+    europe.ipswich, europe.york, europe.carlisle, europe.newcastle, europe.cardiff, europe.swansea,
+    europe.aberystwyth, europe.caernarfon, europe.edinburgh, europe.dumfries, europe.glasgow,
+    europe.aberdeen, europe.inverness, europe.stornoway, europe.kirkwall, europe.lerwick,
+    europe.douglas, europe.isle-of-wight, europe.dublin, europe.kilkenny, europe.cork, europe.limerick,
+    europe.galway, europe.donegal, europe.muineachan, europe.derry, europe.belfast, europe.oviedo,
+    europe.santander, europe.bilbao, europe.leon, europe.linares, europe.huelva, europe.algeciras,
+    europe.gibraltar, europe.malaga, europe.guarda, europe.coimbra, europe.evora, europe.faro,
+    europe.calais, europe.rouen, europe.caen, europe.cherbourg, europe.nantes, europe.rennes,
+    europe.brest, europe.dijon, europe.besancon, europe.nancy, europe.metz, europe.strasbourg,
+    europe.mulhouse, europe.amsterdam, europe.the-hague, europe.middelburg, europe.utrecht,
+    europe.arnhem, europe.groningen, europe.leeuwarden, europe.s-hertogenbosch, europe.maastricht,
+    europe.antwerpen, europe.namur, europe.liege, europe.luxembourg, europe.flensburg, europe.kiel,
+    europe.lubeck, europe.hamburg, europe.bremen, europe.emden, europe.oldenburg, europe.osnabruck,
+    europe.hanover, europe.braunschweig, europe.luneburg, europe.munster, europe.essen, europe.koblenz,
+    europe.trier, europe.saarbrucken, europe.mainz, europe.mannheim, europe.frankfurt, europe.giessen,
+    europe.kassel, europe.fulda, europe.wurzburg, europe.nurnberg, europe.hof, europe.regensburg,
+    europe.passau, europe.munich, europe.augsburg, europe.stuttgart, europe.karlsruhe, europe.freiburg,
+    europe.schwerin, europe.stralsund, europe.magdeburg, europe.salzwedel, europe.erfurt,
+    europe.eisenach, europe.leipzig, europe.wittenberg, europe.dresden, europe.chemnitz, europe.gorlitz,
+    europe.cottbus, europe.potsdam, europe.neuruppin, europe.prenzlau, europe.berlin,
+    europe.west-berlin, europe.frankfurt-an-der-oder, europe.lausanne, europe.bern, europe.basel,
+    europe.luzern, europe.zurich, europe.chur, europe.innsbruck, europe.salzburg, europe.klagenfurt,
+    europe.linz, europe.graz, europe.vienna, europe.eisenstadt, europe.reykjavik, europe.isafjor-ur,
+    europe.akureyri, europe.egilssta-ir, europe.torshavn, europe.bergen, europe.stavanger, europe.oslo,
+    europe.trondheim, europe.bodo, europe.svolv-r, europe.tromso, europe.hammerfest, europe.malmo,
+    europe.goteborg, europe.karlstad, europe.linkoping, europe.visby, europe.stockholm, europe.uppsala,
+    europe.ostersund, europe.umea, europe.lulea, europe.kiruna, europe.turku, europe.mariehamn,
+    europe.helsinki, europe.tampere, europe.vaasa, europe.joensuu, europe.lappeenranta, europe.oulu,
+    europe.sodankyla, europe.kirkenes, europe.vyborg, europe.svetogorsk, europe.murmansk, europe.nikel,
+    europe.arhus, europe.aalborg, europe.odense, europe.copenhagen, europe.r-nne, europe.sortavala,
+    europe.tallinn, europe.tartu, europe.narva, europe.kuressaare, europe.riga, europe.jelgava,
+    europe.ventspils, europe.daugavpils, europe.valmiera, europe.klaipeda, europe.siauliai,
+    europe.kaunas, europe.vilnius, europe.kaliningrad, europe.chernyakhovsk, europe.szczecin,
+    europe.koszalin, europe.gdansk, europe.elblag, europe.olsztyn, europe.torun, europe.bydgoszcz,
+    europe.poznan, europe.krosno-odrzanskie, europe.gorzow-wielkopolski, europe.zary, europe.wroclaw,
+    europe.opole, europe.kalisz, europe.lodz, europe.warsaw, europe.bialystok, europe.suwalki,
+    europe.lublin, europe.krakow, europe.rzeszow, europe.prague, europe.plzen, europe.ceske-budejovice,
+    europe.cheb, europe.usti-nad-labem, europe.liberec, europe.brno, europe.ostrava, europe.znojmo,
+    europe.bratislava, europe.zilina, europe.banska-bystrica, europe.kosice, europe.komarno,
+    europe.budapest, europe.gyor, europe.veszprem, europe.pecs, europe.miskolc, europe.brasov,
+    europe.miercurea-ciuc, europe.craiova, europe.bucharest, europe.braila, europe.suceava, europe.iasi,
+    europe.ljubljana, europe.zagreb, europe.lviv, europe.uzhgorod, europe.chernivtsi, europe.ternopil,
+    europe.lutsk, europe.zhytomyr, europe.kyiv, europe.chernihiv, europe.sumy, europe.kharkiv,
+    europe.poltava, europe.uman, europe.vinnytsya, europe.kamyanets-podilskyy, europe.dnipro,
+    europe.zaporizhzhya, europe.kherson, europe.odessa, europe.chisinau, europe.balti, europe.tiraspol,
+    europe.simferopol, europe.sevastopol, europe.brest-belarus, europe.pinsk, europe.hrodna,
+    europe.minsk, europe.polatsk, europe.mahilyow, europe.pskov, europe.velikiy-novgorod,
+    europe.saint-petersburg, europe.petrozavodsk, europe.kem, europe.smolensk, europe.bryansk,
+    europe.kursk, europe.tver, europe.vologda, europe.moscow, europe.tula, europe.ryazan,
+    europe.yaroslavl, europe.vladimir, europe.kostroma, europe.nizhny-novgorod, europe.voronezh,
+    europe.stavropol, europe.derbent, europe.fez, europe.rabat, europe.marrakesh, europe.agadir,
+    europe.tlemcen, europe.algiers, europe.surt, europe.archangel, europe.krasino, europe.naryan-mar,
+    europe.syktyvkar, europe.pechora, europe.inta, europe.kirov, europe.kazan, europe.ulyanovsk,
+    europe.samara, europe.saratov, europe.volgograd, europe.astrakhan, europe.elista, europe.perm,
+    europe.solikamsk, europe.ufa, europe.orenburg, europe.magnitogorsk]
+  eu.suebi: [europe.santiago-de-compostela, europe.salamanca, europe.braga, europe.porto, europe.lisbon]
+  eu.visigoth: [europe.pamplona, europe.jaca, europe.zaragoza, europe.lleida, europe.barcelona, europe.girona,
+    europe.valencia, europe.alicante, europe.murcia, europe.burgos, europe.segovia, europe.madrid,
+    europe.toledo, europe.albacete, europe.merida, europe.badajoz, europe.cordoba, europe.seville,
+    europe.granada, europe.almeria, europe.bourges, europe.poitier, europe.la-rochelle, europe.limoges,
+    europe.bordeaux, europe.biarritz, europe.auch, europe.toulouse, europe.perpignan, europe.beziers,
+    europe.clermont-ferrand, europe.avignon, europe.marseille, europe.nice]
+  eu.vandal: [europe.palma, europe.bastia, europe.sassari, europe.cagliari, europe.tangier, europe.oran,
+    europe.constantine, europe.tunis, europe.qairouan, europe.gabes, europe.tripoli]
+  eu.soissons: [europe.paris, europe.orleans, europe.tours, europe.blois, europe.troyes, europe.reims,
+    europe.amiens, europe.le-mans, europe.angers]
+  eu.frank: [europe.arras, europe.lille, europe.brugge, europe.brussels, europe.mons, europe.cologne,
+    europe.aachen]
+  eu.burgundy: [europe.lyon, europe.grenoble, europe.annecy, europe.carpentras, europe.geneva, europe.sion]
+  eu.odoacer: [europe.bellinzona, europe.aosta, europe.turin, europe.novara, europe.como, europe.milan,
+    europe.bergamo, europe.cremona, europe.verona, europe.mantua, europe.trento, europe.bolzano,
+    europe.venice, europe.udine, europe.trieste, europe.genoa, europe.parma, europe.modena,
+    europe.ferrara, europe.bologna, europe.ravenna, europe.lucca, europe.pisa, europe.florence,
+    europe.siena, europe.grosseto, europe.ancona, europe.urbino, europe.perugia, europe.spoleto,
+    europe.rome, europe.frosinone, europe.l-aquila, europe.campobasso, europe.naples, europe.benevento,
+    europe.foggia, europe.bari, europe.lecce, europe.catanzaro, europe.messina, europe.catania,
+    europe.palermo, europe.valletta, europe.pula]
+  eu.gepid: [europe.eger, europe.szeged, europe.debrecen, europe.kecskemet, europe.satu-mare, europe.oradea,
+    europe.timisoara, europe.cluj-napoca, europe.sibiu]
+  eu.east-rome: [europe.constanta, europe.osijek, europe.novi-sad, europe.belgrade, europe.kragujevac, europe.nis,
+    europe.pec, europe.pristina, europe.prizren, europe.podgorica, europe.shkoder, europe.durres,
+    europe.vlore, europe.skopje, europe.bitola, europe.sofia, europe.dobrich, europe.burgas,
+    europe.plovdiv, europe.edirne, europe.thessaloniki, europe.komotini, europe.ioanina, europe.larissa,
+    europe.kerkira, europe.chalkida, europe.athens, europe.patra, europe.arcadia, europe.sparti,
+    europe.ermoupoli, europe.mitilini, europe.hios, europe.rodos, europe.hania, europe.iraklio,
+    europe.izmayil, europe.istanbul, europe.canakkale, europe.izmit, europe.bursa, europe.izmir,
+    europe.eskisehir, europe.ankara, europe.kastamonu, europe.trabzon, europe.antalya, europe.konya,
+    europe.kayseri, europe.adana, europe.sivas, europe.erzurum, europe.diyarbakir, europe.kars,
+    europe.nicosia, europe.famagusta, europe.kyrenia, europe.antakya, europe.sanliurfa, europe.aleppo,
+    europe.damascus, europe.tarabulus, europe.haifa, europe.jerusalem, europe.gaza-city, europe.amman,
+    europe.al-aqabah, europe.banghazi, europe.tubruq, europe.matruh, europe.el-alamein,
+    europe.alexandria, europe.cairo, europe.suez, europe.el-arish, europe.asyut, europe.luxor,
+    europe.aswan]
+  eu.nepos: [europe.rijeka, europe.split, europe.dubrovnik, europe.banja-luka, europe.sarajevo, europe.mostar,
+    europe.knin]
+  eu.ostrogoth: [europe.turnovo, europe.ruse]
+  eu.bosporus: [europe.donetsk, europe.mariupol, europe.kerch, europe.rostov, europe.krasnodar]
+  eu.sasanian: [europe.van, europe.yerevan, europe.dayr-az-zawr, europe.mosul, europe.baghdad, europe.basra,
+    europe.al-qaim]
+  eu.lazica: [europe.sochi, europe.sukhumi, europe.kutaisi, europe.batumi]
+  eu.iberia: [europe.tbilisi]
+  eu.albania: [europe.baku]
+notes:
+  europe.valletta: 原 14×14 面積取樣漏掉此小島。依羅馬帝國終點 rome.melita 的 476 年 9 月紀錄補奧多亞克色。當時島上直接軍政仍存疑。
+  europe.linares: 主點對應 rome.castulo，羅馬帝國終點已因接管者難考而退色。
+  europe.huelva: 以 rome.gades 與 rome.malaca 的羅馬帝國終點為準，主要控制者仍待查。南端各固定格保持留白。
+  europe.algeciras: 以 rome.gades 與 rome.malaca 的羅馬帝國終點為準，主要控制者仍待查。南端各固定格保持留白。
+  europe.gibraltar: 以 rome.gades 與 rome.malaca 的羅馬帝國終點為準，主要控制者仍待查。南端各固定格保持留白。
+  europe.malaga: 以 rome.gades 與 rome.malaca 的羅馬帝國終點為準，主要控制者仍待查。南端各固定格保持留白。
+  europe.coimbra: 以 rome.conimbriga 的羅馬帝國終點為準。希達提烏斯記 468 年蘇維匯攻城，仍不足推到 476 年的長期治理。
+  europe.pula: 普拉城位於義大利東北的伊斯特拉側，維持原疊合。不以伊斯特拉整片代表尼波斯的達爾馬提亞。
+  europe.donetsk: 沿用 rome.tanais 和 rome.maeotae 的終點色。古格按塔奈斯與庫班據點投影，內陸管轄邊緣存疑。
+  europe.mariupol: 沿用 rome.tanais 和 rome.maeotae 的終點色。古格按塔奈斯與庫班據點投影，內陸管轄邊緣存疑。
+  europe.rostov: 沿用 rome.tanais 和 rome.maeotae 的終點色。古格按塔奈斯與庫班據點投影，內陸管轄邊緣存疑。
+  europe.krasnodar: 沿用 rome.tanais 和 rome.maeotae 的終點色。古格按塔奈斯與庫班據點投影，內陸管轄邊緣存疑。
+  europe.sochi: 原取樣偏向北方，格的黑海岸主點落在 rome.colchis。按該格的拉齊卡色，西北海岸實控深度存疑。
+  europe.grosseto: 保留義大利本土主座；本格與科西嘉格在厄爾巴島共用一段格邊，島上各部分無法獨立著色。沿用兩方在羅馬時間軸的顏色。
+  europe.bastia: 科西嘉由汪達爾控制，依羅馬帝國終點。格形另涵蓋部分托斯卡尼外島，固定共邊使檢查報出與義大利政權的近色。
+  europe.sarajevo: 內達爾馬提亞沿用原時間軸的推定。共邊在波士尼亞北方的固定格線，尼波斯軍政在內陸的深度存疑。參見 Dzino《成為斯拉夫人，成為克羅埃西亞人》羅馬晚期伊利里庫姆圖。
+  europe.novi-sad: 伏伊伏丁那主點在原 rome.sirmium，依羅馬帝國終點採東羅馬。格東北另跨格皮德領，格皮德接管西米烏姆的年份有異說。
+  europe.arras: 阿圖瓦格主點落在原 rome.nervii 的法蘭克控制區。原面積疊合吸入西側留白。
+  europe.timisoara: 巴納特主點對應格皮德的 rome.iazyges，依原終點主城處理。
+  europe.ermoupoli: 基克拉澤斯格主點在安德羅斯島，依 rome.cyclades 終點的東羅馬色。
+  europe.constantine: 君士坦丁主城即羅馬的色爾塔，對應原格 rome.cirta 的汪達爾軍政。格內荒漠與自治區仍較廣。

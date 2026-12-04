@@ -1,0 +1,582 @@
+events:
+  - id: eu.bc431-peloponnesian-war
+    type: battle
+    title: 伯羅奔尼撒戰爭爆發
+    start: ~-430-03
+    place: eu.plataea
+    importance: 1
+    sides:
+      - polity: eu.thebes
+        team: 1
+      - name: 普拉提亞
+        team: 2
+    kid: 底比斯人夜裡進入普拉提亞，想把它拉離雅典。普拉提亞人抵抗，雅典和斯巴達的盟友很快加入戰爭。
+    detail: 修昔底德說在春初、斯巴達入侵前約八十天；取約三月，戰爭持續多次停戰與復戰至前 404。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.1–7
+    status: draft
+  - id: eu.bc431-attica-invasion
+    type: politics
+    title: 斯巴達第一次進入阿提卡
+    start: ~-430-06
+    place: eu.eleusis
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 阿基達摩斯二世
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 伯里克利
+        team: 2
+    kid: 斯巴達軍進入阿提卡。伯里克利勸農村居民先到雅典城牆內避難，讓船隊去攻擊對方海岸。
+    detail: 修昔底德用收成將熟的時節，取初夏；短期劫掠不改格。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.10–23
+    status: draft
+    routes:
+      - polity: eu.sparta
+        kind: march
+        path:
+          - eu.sparta
+          - - 22.38
+            - 37.49
+          - eu.corinth
+          - eu.megara
+          - eu.eleusis
+        label: 斯巴達北上
+  - id: eu.bc431-aegina-expulsion
+    type: migration
+    title: 埃伊納人被迫離島
+    start: ~-430-08
+    place: eu.aegina
+    importance: 2
+    kid: 雅典把埃伊納島民趕走，派雅典人住進島上。斯巴達讓部分島民搬到自己的邊地。
+    detail: 原文歸於戰爭第一年夏季；取夏末約位。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.27
+    status: draft
+  - id: eu.bc430-athens-plague
+    type: story
+    title: 雅典爆發大流行病
+    start: ~-429-06
+    place: eu.athens
+    importance: 2
+    kid: 許多避難的人擠在雅典，城裡流行一種病。修昔底德自己得過病，把他所見的情形寫了下來。
+    detail: 第二年夏、斯巴達軍入境不久。病原仍未知，不能由古稱直接認定為鼠疫。
+    evidence:
+      - record
+    topics:
+      - power
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.47–54
+    status: draft
+  - id: eu.bc429-potidaea-falls
+    type: surrender
+    title: 波提狄亞投降
+    start: ~-428-02
+    place: eu.potidaea
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 波提狄亞
+        team: 2
+    kid: 波提狄亞的糧食用完了。守軍接受雅典的條件，居民離開城邦，後來雅典人移來住。
+    detail: 修昔底德放在前 430／429 年冬，採翌年二月，移民有時間差。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.70
+    status: draft
+  - id: eu.bc429-naupactus-naval
+    type: battle
+    title: 瑙帕克圖斯海戰
+    start: ~-428-08
+    place: eu.naupactus
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 佛爾米翁
+        team: 1
+      - polity: eu.sparta
+        team: 2
+      - polity: eu.corinth
+        team: 2
+    winner: eu.athens
+    kid: 兩支船隊在科林斯灣交戰。佛爾米翁的雅典船隊守住海口，瑙帕克圖斯未被斯巴達盟船奪下。
+    detail: 兩次海戰在第三年夏相隔短期，合記在夏末。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 2.83–92
+    status: draft
+    routes:
+      - polity: eu.athens
+        kind: naval
+        path:
+          - eu.naupactus
+          - - 21.83
+            - 38.35
+          - - 21.71
+            - 38.32
+        label: 守住灣口
+  - id: eu.bc428-mytilene-revolt
+    type: siege
+    title: 米蒂利尼脫離雅典同盟
+    start: ~-427-07
+    end: ~-426-06
+    place: eu.mytilene
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 米蒂利尼
+        team: 2
+    kid: 列斯博斯島上的米蒂利尼想擺脫雅典。雅典派船圍城，島上仍有少數城市站在雅典一邊。
+    detail: 同盟分裂在前 428 年夏，隔年夏投降。格無法分開米蒂利尼和米堤姆納。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 3.2–18、3.25–28
+    status: draft
+  - id: eu.bc427-mytilene-debate
+    type: politics
+    title: 雅典重議如何處置米蒂利尼
+    start: ~-426-06
+    place: eu.mytilene
+    importance: 2
+    kid: 雅典公民本來要嚴懲整座城，第二天改變決定。第二艘船趕去送新命令，救下許多居民。
+    detail: 米蒂利尼投降後，採初夏。首謀部分被處死，另有土地分配。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 3.35–50
+    status: draft
+  - id: eu.bc427-plataea-falls
+    type: siege
+    title: 普拉提亞投降
+    start: ~-426-07
+    place: eu.plataea
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        team: 1
+      - polity: eu.thebes
+        team: 1
+      - name: 普拉提亞
+        team: 2
+    kid: 普拉提亞被圍困兩年，城內沒糧只好投降。斯巴達一方處死了留下的守軍，底比斯接管城地。
+    detail: 第五個戰季夏，取約七月；此條為有組織守軍的圍城，結局涉及戰俘處決，省略勝方。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 3.20–24、3.52–68
+    status: draft
+  - id: eu.bc427-corcyra-civil-war
+    type: politics
+    title: 科西拉爆發內鬥
+    start: ~-426-08
+    place: eu.corcyra
+    importance: 2
+    kid: 有些科西拉人想靠向雅典，有些想靠向斯巴達。兩派的衝突失控，許多居民遭到殺害。
+    detail: 原文記第五戰年夏。沒有可靠可切分多年的城內版圖，城市仍以原色顯示。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 3.69–85
+    status: draft
+  - id: eu.bc425-pylos-fort
+    type: siege
+    title: 雅典在皮洛斯建立據點
+    start: ~-424-05
+    place: eu.pylos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 德摩斯梯尼
+        team: 1
+      - polity: eu.sparta
+        team: 2
+    winner: eu.athens
+    kid: 風把雅典船隊逼到皮洛斯。他們在海邊築防地，斯巴達軍前來攻打。
+    detail: 本戰季早段取約五月；皮洛斯成為多年據點，斯法克特里亞另記。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 4.2–15
+    status: draft
+  - id: eu.bc424-brasidas-amphipolis
+    type: battle
+    title: 布拉西達取得安菲波利斯
+    start: ~-423-12
+    place: eu.amphipolis
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 布拉西達
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 優克勒斯
+          - 修昔底德
+        team: 2
+    winner: eu.sparta
+    kid: 布拉西達在安菲波利斯提出投降條件，居民可留下財物或離開。雅典援軍到達時，城已易手。
+    detail: 發生在第八年冬，約十二月；阿坎索斯較早、托羅涅較晚，分別隨前後戰季記錄。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 4.78–88、4.102–108、4.110–116
+    status: draft
+    routes:
+      - polity: eu.sparta
+        kind: march
+        path:
+          - eu.acanthus
+          - - 23.83
+            - 40.63
+          - eu.amphipolis-pass
+          - eu.amphipolis
+        label: 沿河抵達
+  - id: eu.bc421-nicias-peace
+    type: alliance
+    title: 尼基阿斯和約
+    start: ~-420-03
+    place: eu.sparta
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 尼基阿斯
+        team: 1
+      - polity: eu.sparta
+        team: 2
+    kid: 打了十年，斯巴達和雅典約好停戰、歸還俘虜和一些地方。安菲波利斯等地的實際交還並不順利。
+    detail: 修昔底德稱冬末、初春，並給雅典與斯巴達月份，現代換算取約三／四月。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 5.14–24、5.35
+    status: draft
+  - id: eu.bc418-mantinea
+    type: battle
+    title: 曼丁尼亞戰役
+    start: ~-417-08
+    place: eu.mantinea
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 阿基斯二世
+        team: 1
+      - polity: eu.argos
+        team: 2
+      - polity: eu.athens
+        team: 2
+      - name: 曼丁尼亞
+        team: 2
+    winner: eu.sparta
+    kid: 斯巴達擊敗阿爾戈斯、曼丁尼亞和雅典的聯軍。戰後曼丁尼亞再次和斯巴達合作。
+    detail: 前 418 年夏末。結盟是戰後安排，年度圖用同一戰季近似。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 5.57–81
+    status: draft
+  - id: eu.bc416-melos-siege
+    type: siege
+    title: 雅典圍攻米洛斯
+    start: ~-415-06
+    end: ~-414-01
+    place: eu.melos
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - name: 米洛斯
+        team: 2
+    kid: 米洛斯想維持自己的決定，雅典派兵圍城。投降後，很多島民被殺或被賣作奴隸，雅典移民接管了島。
+    detail: 第五卷夏季敘事，圍城跨至前 416／415 年冬，另筆記投降後的版圖。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 5.84–116
+    status: draft
+  - id: eu.bc415-sicily-expedition
+    type: politics
+    title: 雅典遠征西西里
+    start: ~-414-06
+    end: ~-412-09
+    place: eu.syracuse
+    importance: 1
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 尼基阿斯
+          - 亞西比德
+        team: 1
+      - polity: eu.syracuse
+        team: 2
+    kid: 塞傑斯塔向雅典求援。雅典派大船隊前往西西里，希望幫盟友，也想擴大勢力，最後和敘拉古展開戰爭。
+    detail: 原文說在盛夏，約六月至七月；主力由比雷埃夫斯出發，盟船於科西拉集合。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 6.6–32、6.42–52
+    status: draft
+    routes:
+      - polity: eu.athens
+        kind: naval
+        path:
+          - eu.piraeus
+          - - 23.63
+            - 36.4
+          - - 21.14
+            - 37.64
+          - eu.corcyra
+          - - 18
+            - 38.74
+          - eu.rhegium
+        start: ~-414-06
+        end: ~-414-07
+        label: 雅典渡海
+      - polity: eu.athens
+        kind: naval
+        path:
+          - eu.rhegium
+          - - 15.66
+            - 37.6
+          - eu.catana
+          - - 15.3
+            - 37.2
+          - eu.syracuse
+        start: ~-414-07
+        end: ~-414-11
+        label: 沿島岸南下
+  - id: eu.bc413-decelea-fort
+    type: politics
+    title: 斯巴達在德凱利亞駐軍
+    start: ~-412-04
+    place: eu.decelea
+    importance: 2
+    kid: 斯巴達在阿提卡山口建據點，雅典人更難用陸路運糧。許多在雅典受奴役的人也趁戰時逃走。
+    detail: 第十九年春初。要塞遠小於固定的雅典格，阿提卡城鎮控制未整格改色。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 7.19、7.27–28
+    status: draft
+  - id: eu.bc413-sicily-defeat
+    type: battle
+    title: 雅典遠征軍在西西里敗退
+    start: ~-412-09
+    place: eu.syracuse
+    importance: 2
+    sides:
+      - polity: eu.syracuse
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 吉利普斯
+        team: 1
+      - polity: eu.athens
+        leaders:
+          - 尼基阿斯
+          - 德摩斯梯尼
+        team: 2
+    winner: eu.syracuse
+    kid: 雅典船隊無法離開敘拉古大港，只好從陸上撤退。敘拉古俘虜大批士兵，許多人死於囚禁。
+    detail: 月食後及戰季末常換算為九月，最後一役和投降不能精確到現代某日。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 7.50、7.59–87
+    status: draft
+    routes:
+      - polity: eu.athens
+        kind: retreat
+        path:
+          - eu.epipolae
+          - - 15.13
+            - 37.01
+          - - 15.12
+            - 36.94
+          - - 15.1
+            - 36.89
+        label: 遠征軍撤退
+  - id: eu.bc412-aegean-revolts
+    type: politics
+    title: 希俄斯與沿岸城邦離開雅典
+    start: ~-411-07
+    place: eu.chios
+    importance: 2
+    kid: 雅典在西西里戰敗後，希俄斯和米利都等城離開同盟。斯巴達派船支援，也與波斯談條件。
+    detail: 取前 412 年夏；不同島城倒向與復歸各有時間差。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 8.14–18、8.25–29
+    status: draft
+  - id: eu.bc411-four-hundred
+    type: politics
+    title: 雅典四百人掌權
+    start: ~-410-06
+    place: eu.athens
+    importance: 2
+    kid: 戰爭中，雅典有一群人把權力集中到四百人的議會。駐在薩摩斯的雅典軍隊拒絕服從，雅典不久又更換政制。
+    detail: 春末至夏初，事件記改組起點。薩摩斯是軍隊基地，並無被對立政府長期掌握的獨立雅典格。
+    evidence:
+      - record
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 8.63–77、8.89–98
+      - 亞里斯多德學派《雅典政制》 29–33
+    status: draft
+  - id: eu.bc411-euboea-lost
+    type: battle
+    title: 雅典在尤比亞外海失利
+    start: ~-410-09
+    place: eu.eretria
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        team: 1
+      - name: 埃雷特里亞
+        team: 1
+      - polity: eu.athens
+        team: 2
+    winner: eu.sparta
+    kid: 伯羅奔尼撒的船隊在埃雷特里亞外海打敗雅典。大多數尤比亞城邦離開雅典，島北的雅典殖民地仍留在雅典一邊。
+    detail: 第二十一戰年末，近秋季。奧羅波斯早於同年的海戰失去。
+    sources:
+      - 修昔底德《伯羅奔尼撒戰爭史》 8.60、8.95–96
+    status: draft
+  - id: eu.bc409-selinus-falls
+    type: siege
+    title: 迦太基攻陷塞利努斯與希梅拉
+    start: ~-408-06
+    place: eu.selinous
+    importance: 2
+    sides:
+      - polity: eu.carthage
+        leaders:
+          - 漢尼拔
+        team: 1
+      - name: 塞利努斯
+        team: 2
+      - name: 希梅拉
+        team: 2
+    winner: eu.carthage
+    kid: 塞傑斯塔向迦太基求援。迦太基軍接連攻下塞利努斯與希梅拉，許多居民死去或被俘。
+    detail: 前 409 年戰季，春末夏初約值。希梅拉城後廢，附近沿岸納入迦太基勢力，後續有新聚落。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 13.43–44、13.54–62
+    status: draft
+  - id: eu.bc406-arginusae-battle
+    type: battle
+    title: 阿吉紐賽海戰
+    start: ~-405-08
+    place: eu.arginusae
+    importance: 2
+    sides:
+      - polity: eu.athens
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 卡利克拉提達斯
+        team: 2
+    winner: eu.athens
+    kid: 雅典船隊打敗斯巴達船隊。風暴讓救援沒能完成，許多落水水手失去性命，雅典因此追究將領責任。
+    detail: 取航行季末的常見約八月。戰後將領審判與處決詳見《希臘史》1.7。
+    sources:
+      - 色諾芬《希臘史》 1.6.24–38、1.7
+      - 狄奧多羅斯《歷史叢書》 13.97–103
+    status: draft
+  - id: eu.bc406-akragas-falls
+    type: siege
+    title: 迦太基占領阿克拉加斯
+    start: ~-405-12
+    place: eu.agrigentum
+    importance: 2
+    sides:
+      - polity: eu.carthage
+        leaders:
+          - 希米爾科
+        team: 1
+      - polity: eu.akragas
+        team: 2
+    winner: eu.carthage
+    kid: 迦太基軍圍困阿克拉加斯。守軍和居民撤走後，城市失守，逃難的人往西西里別處找住處。
+    detail: 原文為八個月的圍城和冬初撤離，此處記陷城。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 13.80–91
+    status: draft
+  - id: eu.bc405-aegospotami
+    type: battle
+    title: 羊河口戰役
+    start: ~-404-09
+    place: eu.aegospotami
+    importance: 2
+    sides:
+      - polity: eu.sparta
+        leaders:
+          - 呂山德
+        team: 1
+      - polity: eu.athens
+        team: 2
+    winner: eu.sparta
+    kid: 斯巴達在海峽奪走雅典大部分船隻，切斷重要的糧食路線。許多雅典俘虜被殺，雅典很難繼續打仗。
+    detail: 通常繫於前 405 年夏末或初秋；古文給相對日序，無可換算確日。
+    sources:
+      - 色諾芬《希臘史》 2.1.20–32
+    status: draft
+    routes:
+      - polity: eu.sparta
+        kind: naval
+        path:
+          - - 26.75
+            - 40.35
+          - eu.aegospotami
+        label: 斯巴達船隊
+  - id: eu.bc405-sicily-dionysius-peace
+    type: alliance
+    title: 敘拉古與迦太基訂約
+    start: ~-404-09
+    place: eu.syracuse
+    importance: 2
+    kid: 敘拉古的狄奧尼修斯與迦太基議和。幾座沿岸城市可以讓居民回去住，但必須交貢，也要遵守城防限制。
+    detail: 傑拉與卡馬里納戰後，約秋季。和約區分直接管領、納貢的城市與仍自治的城。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》 13.108–114
+    status: draft
+  - id: eu.bc404-athens-surrenders
+    type: surrender
+    title: 雅典投降
+    start: ~-403-05
+    place: eu.athens
+    importance: 1
+    sides:
+      - polity: eu.athens
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 呂山德
+        team: 2
+    kid: 城裡糧食不夠，雅典向斯巴達投降。雅典拆掉通往港口的長牆，交出大部分船隻，也失去海上同盟。
+    detail: 普魯塔克記雅典曆慕尼基翁月十六日的傳承；現代曆法換算取約四／五月，資料以五月交接。
+    sources:
+      - 色諾芬《希臘史》 2.2.10–23
+      - 普魯塔克《希臘羅馬名人傳》 〈呂山德傳〉15
+    status: draft
+  - id: eu.bc404-thirty
+    type: politics
+    title: 三十人執政與雅典流亡者
+    start: ~-403-08
+    place: eu.athens
+    importance: 2
+    kid: 斯巴達支持由三十人接管雅典。他們奪取一些人的財產，殺害或趕走反對者，流亡者在城外組織反抗。
+    detail: 戰後同年的夏季至秋季起，確切月份不明。斯巴達軍守衛城、地方政府仍在，未畫作斯巴達領土。
+    evidence:
+      - record
+    sources:
+      - 色諾芬《希臘史》 2.3.11–56
+      - 亞里斯多德學派《雅典政制》 34–37
+    status: draft

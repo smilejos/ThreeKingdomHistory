@@ -1,0 +1,50 @@
+# 戰後歷史地圖：本期新增的地點；已有的城市沿用 data/places 其他檔案
+places:
+  - {id: eu.baikonur, name: 拜科努爾太空發射場, kind: site, coord: [63.34, 45.92], tier: 3, modern: 哈薩克拜科努爾太空發射場, exists: {from: "1955-06-02"}, conf: high, status: draft}
+  - {id: eu.banja-luka, name: 巴尼亞盧卡, kind: city, coord: [17.19, 44.77], tier: 3, modern: 波士尼亞與赫塞哥維納巴尼亞盧卡, conf: high, status: draft}
+  - {id: eu.beirut, name: 貝魯特, kind: capital, coord: [35.5, 33.89], tier: 2, modern: 黎巴嫩貝魯特, conf: high, status: draft}
+  - {id: eu.belfast, name: 貝爾法斯特, kind: city, coord: [-5.93, 54.6], tier: 3, modern: 英國北愛爾蘭貝爾法斯特, conf: high, status: draft}
+  - {id: eu.bilbao, name: 畢爾包, kind: city, coord: [-2.93, 43.26], tier: 3, modern: 西班牙畢爾包, conf: high, status: draft}
+  - {id: eu.bonn, name: 波昂, kind: capital, coord: [7.1, 50.74], tier: 2, modern: 德國波昂, conf: high, status: draft}
+  - {id: eu.bornholm, name: 博恩霍爾姆島, kind: city, coord: [14.7, 55.1], tier: 3, modern: 丹麥倫訥, conf: high, status: draft}
+  - {id: eu.bratislava-modern, name: 布拉提斯拉瓦, kind: capital, coord: [17.11, 48.15], tier: 2, modern: 斯洛伐克布拉提斯拉瓦, exists: {from: "1919-03"}, conf: high, status: draft}
+  - {id: eu.cannes, name: 坎城, kind: city, coord: [7.02, 43.55], tier: 3, modern: 法國坎城, conf: high, status: draft}
+  - {id: eu.cern, name: 歐洲核子研究組織, kind: site, coord: [6.06, 46.23], tier: 3, modern: 瑞士梅蘭與法國邊界, exists: {from: "1954-09-29"}, conf: high, status: draft}
+  - {id: eu.channel-tunnel, name: 英法海底隧道, kind: site, coord: [1.48, 51.02], tier: 3, modern: 多佛海峽, exists: {from: "1994-05-06"}, conf: medium, status: draft}
+  - {id: eu.chernobyl, name: 車諾比核電廠, kind: site, coord: [30.1, 51.39], tier: 3, modern: 烏克蘭車諾比核電廠, exists: {from: "1977-09-26"}, conf: high, status: draft}
+  - {id: eu.darmstadt, name: 達姆施塔特, kind: city, coord: [8.65, 49.87], tier: 3, modern: 德國達姆施塔特, conf: high, status: draft}
+  - {id: eu.derry, name: 德里, kind: city, coord: [-7.32, 55], tier: 3, modern: 英國北愛爾蘭德里，又稱倫敦德里, conf: high, status: draft}
+  - {id: eu.east-berlin, name: 東柏林, kind: city, coord: [13.42, 52.52], tier: 3, modern: 德國柏林東部, exists: {from: "1945-07", to: "1990-10-03"}, conf: high, status: draft}
+  - {id: eu.enfield, name: 恩菲爾德, kind: city, coord: [-0.08, 51.65], tier: 3, modern: 英國倫敦恩菲爾德, conf: high, status: draft}
+  - {id: eu.gaza-city, name: 加薩市, kind: city, coord: [34.47, 31.5], tier: 3, modern: 加薩走廊加薩市, conf: high, status: draft}
+  - {id: eu.gothenburg, name: 哥德堡, kind: city, coord: [11.97, 57.71], tier: 3, modern: 瑞典哥德堡, conf: high, status: draft}
+  - {id: eu.grozny, name: 格羅茲尼, kind: city, coord: [45.69, 43.32], tier: 3, modern: 俄羅斯車臣格羅茲尼, conf: high, status: draft}
+  - {id: eu.hatfield, name: 哈特菲爾德, kind: city, coord: [-0.23, 51.76], tier: 3, modern: 英國哈特菲爾德, conf: high, status: draft}
+  - {id: eu.jericho, name: 傑里科, kind: city, coord: [35.45, 31.86], tier: 3, modern: 約旦河西岸傑里科, conf: high, status: draft}
+  - {id: eu.kaliningrad, name: 加里寧格勒, kind: city, coord: [20.51, 54.71], tier: 3, modern: 俄羅斯加里寧格勒, exists: {from: "1946-07-04"}, conf: high, status: draft}
+  - {id: eu.knin, name: 克寧, kind: city, coord: [16.2, 44.04], tier: 3, modern: 克羅埃西亞克寧, conf: high, status: draft}
+  - {id: eu.kyrenia, name: 凱里尼亞, kind: city, coord: [33.32, 35.34], tier: 3, modern: 賽普勒斯凱里尼亞, conf: high, status: draft}
+  - {id: eu.lugano, name: 盧加諾, kind: city, coord: [8.95, 46], tier: 3, modern: 瑞士盧加諾, conf: high, status: draft}
+  - {id: eu.mostar, name: 莫斯塔爾, kind: city, coord: [17.81, 43.34], tier: 3, modern: 波士尼亞與赫塞哥維納莫斯塔爾, conf: high, status: draft}
+  - {id: eu.noordwijk, name: 諾德韋克, kind: city, coord: [4.43, 52.22], tier: 3, modern: 荷蘭諾德韋克, conf: high, status: draft}
+  - {id: eu.nuremberg, name: 紐倫堡, kind: city, coord: [11.08, 49.45], tier: 3, modern: 德國紐倫堡, conf: high, status: draft}
+  - {id: eu.obninsk, name: 奧布寧斯克, kind: city, coord: [36.59, 55.1], tier: 3, modern: 俄羅斯奧布寧斯克, conf: high, status: draft}
+  - {id: eu.oldham, name: 奧爾德姆, kind: city, coord: [-2.11, 53.54], tier: 3, modern: 英國奧爾德姆, conf: high, status: draft}
+  - {id: eu.oosterschelde, name: 東斯海爾德河口, kind: city, coord: [3.7, 51.62], tier: 3, modern: 荷蘭澤蘭省東斯海爾德河口, conf: high, status: draft}
+  - {id: eu.oosterscheldekering, name: 東斯海爾德防洪閘, kind: site, coord: [3.7, 51.62], tier: 3, modern: 荷蘭澤蘭省東斯海爾德河口, exists: {from: "1986-10-04"}, conf: high, status: draft}
+  - {id: eu.oresund-bridge, name: 厄勒海峽大橋, kind: site, coord: [12.85, 55.59], tier: 3, modern: 丹麥與瑞典之間的厄勒海峽, exists: {from: "2000-07-01"}, conf: high, status: draft}
+  - {id: eu.oslo-modern, name: 奧斯陸, kind: capital, coord: [10.75, 59.91], tier: 2, modern: 挪威奧斯陸, exists: {from: "1925-01-01"}, conf: high, status: draft}
+  - {id: eu.pleumeur-bodou, name: 普勒默爾博杜, kind: city, coord: [-3.52, 48.78], tier: 3, modern: 法國布列塔尼普勒默爾博杜, conf: high, status: draft}
+  - {id: eu.pristina, name: 普里斯提納, kind: city, coord: [21.16, 42.66], tier: 3, modern: 科索沃普里斯提納, conf: high, status: draft}
+  - {id: eu.roslin, name: 羅斯林研究所, kind: site, coord: [-3.17, 55.86], tier: 3, modern: 英國蘇格蘭羅斯林研究所, conf: high, status: draft}
+  - {id: eu.schengen, name: 申根, kind: city, coord: [6.36, 49.47], tier: 3, modern: 盧森堡申根, conf: high, status: draft}
+  - {id: eu.sellafield, name: 塞拉菲爾德, kind: city, coord: [-3.5, 54.42], tier: 3, modern: 英國坎布里亞塞拉菲爾德, conf: high, status: draft}
+  - {id: eu.simferopol-modern, name: 辛菲洛普, kind: city, coord: [34.1, 44.95], tier: 3, modern: 烏克蘭克里米亞辛菲洛普, conf: high, status: draft}
+  - {id: eu.srebrenica, name: 斯雷布雷尼察, kind: city, coord: [19.3, 44.1], tier: 3, modern: 波士尼亞與赫塞哥維納斯雷布雷尼察, conf: high, status: draft}
+  - {id: eu.stepanakert, name: 斯捷潘納克特, kind: city, coord: [46.75, 39.82], tier: 3, modern: 亞塞拜然漢肯德，又稱斯捷潘納克特, conf: high, status: draft}
+  - {id: eu.suez, name: 蘇伊士, kind: city, coord: [32.55, 29.97], tier: 3, modern: 埃及蘇伊士, conf: high, status: draft}
+  - {id: eu.tel-aviv, name: 特拉維夫, kind: city, coord: [34.78, 32.08], tier: 3, modern: 以色列特拉維夫, conf: high, status: draft}
+  - {id: eu.tiraspol, name: 提拉斯波爾, kind: city, coord: [29.63, 46.84], tier: 3, modern: 摩爾多瓦外聶斯特里亞提拉斯波爾, conf: high, status: draft}
+  - {id: eu.trieste, name: 的里雅斯特, kind: city, coord: [13.77, 45.65], tier: 3, modern: 義大利的里雅斯特, conf: high, status: draft}
+  - {id: eu.vukovar, name: 武科瓦爾, kind: city, coord: [19, 45.35], tier: 3, modern: 克羅埃西亞武科瓦爾, conf: high, status: draft}
+  - {id: eu.west-berlin, name: 西柏林, kind: city, coord: [13.28, 52.5], tier: 3, modern: 德國柏林西部, exists: {from: "1945-07", to: "1990-10-03"}, conf: high, status: draft}

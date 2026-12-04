@@ -1,0 +1,452 @@
+events:
+  - id: eu.751-ravenna
+    title: 倫巴底人取得拉溫納
+    type: politics
+    start: ~751-07
+    place: eu.ravenna
+    importance: 2
+    sides:
+      - polity: eu.lombards
+      - polity: eu.east-rome
+    kid: 阿斯托爾夫取得拉溫納，東羅馬在義大利北部的總督區就此結束。數年後，丕平把若干城鎮交給教宗。
+    sources:
+      - 《教宗列傳》斯德望二世傳
+      - 《法蘭克王家編年史》754–756 年條
+    status: draft
+  - id: eu.751-pepin
+    title: 丕平成為法蘭克國王
+    type: succession
+    start: ~751-11
+    place: eu.soissons
+    importance: 1
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 丕平
+          - 希爾德里克三世
+    kid: 一直主持政務的丕平得到貴族支持，取代希爾德里克三世。墨洛溫王族的統治轉由卡洛林家族承接。
+    detail: 編年傳本的紀年與受膏細節不同，常用 751 年末。754 年另有教宗為丕平一家受膏。
+    sources:
+      - 《法蘭克王家編年史》749–751 年段
+      - 《弗雷德加編年史續編》丕平受膏段
+    status: draft
+  - id: eu.754-pepin-anointing
+    title: 教宗為丕平一家受膏
+    type: politics
+    start: 754-07-28
+    place: eu.saint-denis
+    importance: 2
+    sides:
+      - polity: eu.frank
+    kid: 教宗到法蘭克王國，為丕平和兩個兒子舉行儀式。他也請丕平協助抵擋倫巴底人的軍隊。
+    sources:
+      - 《教宗列傳》斯德望二世傳
+      - 《聖德尼受膏補記》
+    status: draft
+  - id: eu.756-cordoba
+    title: 哥多華埃米爾國成立
+    type: founding
+    start: 756-05-15
+    place: eu.cordoba
+    importance: 2
+    sides:
+      - polity: eu.cordoba
+      - name: 優素福總督
+    kid: 倖存的倭馬亞王族阿卜杜勒·拉赫曼在伊比利取得哥多華，建立由自己治理的政權。
+    sources:
+      - 《安達盧斯史事彙編》阿卜杜勒·拉赫曼一世渡海與穆薩拉之役
+    status: draft
+  - id: eu.756-donation
+    title: 教宗取得新領地
+    type: politics
+    start: ~756-06
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.lombards
+      - polity: eu.papal
+    kid: 丕平打敗倫巴底軍後，把拉溫納一帶等城鎮交給教宗，教宗由此掌管更多土地。
+    sources:
+      - 《教宗列傳》斯德望二世傳，丕平兩次遠征與交城段
+    status: draft
+  - id: eu.759-narbonne
+    title: 法蘭克取得納博訥
+    type: politics
+    start: ~759-07
+    place: eu.narbo
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.cordoba
+    kid: 圍城幾年後，城內居民同意把城交給丕平。法蘭克王國因此取得地中海北岸的一處港口。
+    sources:
+      - 《弗雷德加編年史續編》丕平取得納博訥段
+    status: draft
+  - id: eu.768-charlemagne
+    title: 查理與卡洛曼成為國王
+    type: succession
+    start: 768-10-09
+    place: eu.noyon
+    importance: 2
+    sides:
+      - polity: eu.frank
+    kid: 丕平去世後，兩個兒子分別加冕。卡洛曼在三年後去世，查理接掌了兄弟原有的地區。
+    sources:
+      - 《法蘭克王家編年史》768、771 年條
+    status: draft
+  - id: eu.772-saxons
+    title: 查理曼首次進攻薩克森
+    type: politics
+    start: ~772-07
+    place: eu.eresburg
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - name: 薩克森人
+    kid: 法蘭克軍攻取薩克森的埃雷斯堡，也摧毀一處重要的信仰場所。雙方此後又打了許多年。
+    detail: 年條未載確月，取夏季近似。
+    sources:
+      - 《法蘭克王家編年史》772 年條
+      - 艾因哈德《查理曼傳》第 7 章
+    status: draft
+    routes:
+      - polity: eu.frank
+        kind: march
+        path:
+          - eu.ingelheim
+          - - 8.25
+            - 50.28
+          - - 8.56
+            - 50.8
+          - eu.eresburg
+        start: ~772-05
+        end: ~772-07
+        label: 進入薩克森
+  - id: eu.773-pavia
+    title: 查理曼接管倫巴底王國
+    type: siege
+    start: ~773-09
+    end: ~774-06
+    place: eu.pavia
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.lombards
+    winner: eu.frank
+    kid: 法蘭克軍跨過阿爾卑斯山，圍住帕維亞。城裡投降後，查理曼也成為倫巴底國王。
+    detail: 從 773 年秋進入義大利，774 年初夏帕維亞開城。
+    sources:
+      - 《法蘭克王家編年史》773–774 年條
+      - 艾因哈德《查理曼傳》第 6 章
+    status: draft
+    routes:
+      - polity: eu.frank
+        kind: march
+        path:
+          - eu.lyon
+          - - 6.35
+            - 45.57
+          - - 6.89
+            - 45.24
+          - - 7.71
+            - 45.1
+          - - 8.81
+            - 45.26
+          - eu.pavia
+        start: ~773-09
+        end: ~774-06
+        label: 翻越阿爾卑斯
+  - id: eu.778-roncevaux
+    title: 龍塞斯瓦列斯山口伏擊
+    type: battle
+    start: 778-08-15
+    place: eu.roncevaux
+    importance: 2
+    sides:
+      - name: 巴斯克部隊
+      - polity: eu.frank
+    winner: 巴斯克部隊
+    kid: 查理曼從伊比利撤回時，有巴斯克部隊伏擊後衛。法蘭克將領羅蘭戰死。
+    detail: 日子依埃吉哈德墓誌。《羅蘭之歌》是後世文學，卡片採艾因哈德所述巴斯克伏擊。
+    sources:
+      - 艾因哈德《查理曼傳》第 9 章
+      - 埃吉哈德墓誌
+    status: draft
+    routes:
+      - polity: eu.frank
+        kind: retreat
+        path:
+          - - -1.65
+            - 42.82
+          - eu.roncevaux
+        start: 778-08-15
+        end: 778-08-15
+  - id: eu.782-verden
+    title: 費爾登事件
+    type: politics
+    start: ~782-10
+    place: eu.verden
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - name: 薩克森人
+    kid: 薩克森人反抗法蘭克統治。查理曼要求交出參與者，許多被交出的人遭處決，戰事仍未結束。
+    detail: 原文記 4500 人，數字與敘事立場須保留。時序在松塔爾山戰事後，月日不確定。
+    sources:
+      - 《法蘭克王家編年史》782 年條
+    status: draft
+  - id: eu.785-widukind
+    title: 維杜金德投降並受洗
+    type: surrender
+    start: ~785-07
+    place: eu.attigny
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - name: 薩克森人
+    kid: 薩克森領袖維杜金德向查理曼投降並受洗。這場儀式後，部分薩克森人仍繼續反抗。
+    detail: 受洗確月未見一致記載，改以年中近似。
+    sources:
+      - 《法蘭克王家編年史》785 年條
+    status: draft
+  - id: eu.788-bavaria
+    title: 查理曼接掌巴伐利亞
+    type: politics
+    start: ~788-06
+    place: eu.ingelheim
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.bavaria
+    kid: 法蘭克的集會剝奪了塔西洛的公爵地位。查理曼讓官員直接治理巴伐利亞。
+    detail: 任命和審判跨月，慣用六月定位因格爾海姆集會。
+    sources:
+      - 《法蘭克王家編年史》788 年條
+    status: draft
+  - id: eu.793-lindisfarne
+    title: 維京人登陸林迪斯法恩
+    type: battle
+    start: 793-06-08
+    place: eu.lindisfarne
+    importance: 1
+    sides:
+      - name: 維京人
+      - name: 林迪斯法恩修士
+    kid: 北海航海者突然襲擊海島修道院，掠走物品，也讓一些修士喪生。消息傳開後，沿海社群開始擔心再遇襲。
+    detail: 常用 6 月 8 日見北部紀年傳統，部分《編年史》傳本日期不一致。
+    sources:
+      - 《盎格魯－撒克遜編年史》793 年條
+      - 阿爾昆致林迪斯法恩修士書
+    status: draft
+    routes:
+      - polity: eu.norse-voyagers
+        kind: naval
+        path:
+          - - 5.3
+            - 59
+          - - 3.08
+            - 57.67
+          - - 0.8
+            - 56.75
+          - - -1.18
+            - 56
+          - eu.lindisfarne
+        start: ~793-05
+        end: 793-06-08
+        label: 橫渡北海
+  - id: eu.796-avar-ring
+    title: 法蘭克軍進入阿瓦爾據點
+    type: politics
+    start: ~796-07
+    place: eu.gyor
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.avar
+    kid: 阿瓦爾領袖之間發生衝突，法蘭克軍深入多瑙河中游，奪取汗國多年收集的財物。
+    detail: 阿瓦爾主要據點位置未能確定，吉奧爾只代表多瑙河中游。
+    sources:
+      - 《法蘭克王家編年史》795–796 年條
+    status: draft
+  - id: eu.800-coronation
+    title: 查理曼加冕
+    type: politics
+    start: 800-12-25
+    place: eu.rome
+    importance: 1
+    sides:
+      - polity: eu.frank
+        leaders:
+          - 查理曼
+      - polity: eu.papal
+        leaders:
+          - 良三世
+    kid: 聖誕節這天，教宗良三世在羅馬為查理曼戴上皇冠。西歐再次出現使用皇帝稱號的統治者。
+    detail: 編年按聖誕起歲而列入 801 年條。儒略曆民用年為 800 年。
+    sources:
+      - 《法蘭克王家編年史》801 年條聖誕段
+      - 艾因哈德《查理曼傳》第 28 章
+    status: draft
+  - id: eu.801-barcelona
+    title: 法蘭克軍接管巴塞隆納
+    type: siege
+    start: 801-04
+    place: eu.barcelona
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.cordoba
+    winner: eu.frank
+    kid: 查理曼的兒子路易率軍圍城。巴塞隆納投降後，成為法蘭克王國面向伊比利的一處邊防據點。
+    sources:
+      - 天文學家《虔誠者路易傳》巴塞隆納圍城段
+      - 埃爾莫爾杜斯《頌虔誠者路易》卷一
+    status: draft
+    routes:
+      - polity: eu.frank
+        kind: march
+        path:
+          - - 3
+            - 43.18
+          - - 2.97
+            - 42.49
+          - - 2.82
+            - 41.99
+          - eu.barcelona
+        start: ~800-09
+        end: 801-04
+  - id: eu.804-saxon-end
+    title: 薩克森戰事大致結束
+    type: politics
+    start: ~804-07
+    place: eu.bremen
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - name: 薩克森人
+    kid: 長年的征戰告一段落。法蘭克王國管轄薩克森多處，查理曼也把一些家族強制遷離原居地。
+    detail: 分區易手時間不同，804 年是北部最後一輪重大戰事。
+    sources:
+      - 《法蘭克王家編年史》804 年條
+      - 艾因哈德《查理曼傳》第 7 章
+    status: draft
+  - id: eu.811-pliska
+    title: 保加利亞軍擊敗尼基弗魯斯
+    type: battle
+    start: 811-07-26
+    place: eu.pliska
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-first
+      - polity: eu.east-rome
+    winner: eu.bulgaria-first
+    kid: 東羅馬軍攻打保加利亞後，在撤離途中遭到包圍。皇帝尼基弗魯斯一世戰死。
+    detail: 伏擊的山口位置有爭議，地圖以普利斯卡標示戰事背景。
+    sources:
+      - 《811 年編年史》
+      - 狄奧法內斯《編年史》世界紀年 6303 條
+    status: draft
+  - id: eu.812-aachen-treaty
+    title: 東羅馬與查理曼議和
+    type: alliance
+    start: ~812-07
+    place: eu.aachen
+    importance: 2
+    sides:
+      - polity: eu.frank
+      - polity: eu.east-rome
+      - polity: eu.venice
+    kid: 東羅馬使節在亞琛承認查理曼的皇帝稱號。雙方也處理了亞得里亞海一帶的爭議。
+    detail: 月份未能確定，改採年中示意。威尼斯此後仍在東羅馬勢力圈，實際政務由本地領袖處理。
+    sources:
+      - 《法蘭克王家編年史》812 年條
+    status: draft
+  - id: eu.814-louis
+    title: 路易繼承查理曼
+    type: succession
+    start: 814-01-28
+    place: eu.aachen
+    importance: 2
+    sides:
+      - polity: eu.frank
+    kid: 查理曼在亞琛病逝。他生前已讓兒子路易分享帝位，路易隨後接掌整個帝國。
+    sources:
+      - 艾因哈德《查理曼傳》第 30 章
+      - 《法蘭克王家編年史》814 年條
+    status: draft
+  - id: eu.827-sicily
+    title: 阿格拉布軍登陸西西里
+    type: politics
+    start: ~827-06
+    place: eu.mazara-del-vallo
+    importance: 2
+    sides:
+      - polity: eu.aghlabid
+      - polity: eu.east-rome
+    kid: 北非軍隊渡海登陸西西里西部。島上城市分批易手，東羅馬仍守住東部許多年。
+    detail: 登陸常換算為 6 月 17 日。回曆換算與傳本有細微差異。
+    sources:
+      - 伊本·艾西爾《全史》伊斯蘭曆 212 年條
+    status: draft
+    routes:
+      - polity: eu.aghlabid
+        kind: naval
+        path:
+          - eu.carthage
+          - - 11.75
+            - 37.09
+          - - 12.27
+            - 37.7
+          - eu.mazara-del-vallo
+        start: ~827-06-10
+        end: ~827-06-17
+  - id: eu.831-palermo
+    title: 阿格拉布軍攻下巴勒摩
+    type: siege
+    start: 831-09
+    place: eu.palermo
+    importance: 2
+    sides:
+      - polity: eu.aghlabid
+      - polity: eu.east-rome
+    winner: eu.aghlabid
+    kid: 東羅馬守軍守了約一年後，阿格拉布軍進入巴勒摩。這座港城後來成為島上新政權的中心。
+    sources:
+      - 伊本·艾西爾《全史》伊斯蘭曆 216 年條
+      - 《劍橋西西里編年史》巴勒摩陷落條
+    status: draft
+  - id: eu.841-fontenoy
+    title: 豐特努瓦戰役
+    type: battle
+    start: 841-06-25
+    place: eu.fontenoy-en-puisaye
+    importance: 2
+    sides:
+      - polity: eu.west-frank-rebels
+        team: 1
+      - polity: eu.east-frank-rebels
+        team: 1
+      - polity: eu.frank
+        team: 2
+      - name: 阿基坦丕平軍
+        team: 2
+    kid: 查理和路易聯軍擊敗兄長洛泰爾與他的盟友。傷亡很重，兄弟之間仍要再談分地。
+    sources:
+      - 尼塔爾德《歷史》卷二第 10 章
+    status: draft
+  - id: eu.842-strasbourg
+    title: 史特拉斯堡誓約
+    type: alliance
+    start: 842-02-14
+    place: eu.strasbourg
+    importance: 2
+    sides:
+      - polity: eu.west-frank-rebels
+        team: 1
+      - polity: eu.east-frank-rebels
+        team: 1
+    kid: 路易和查理公開承諾互助。兩人各用對方士兵能聽懂的語言宣誓，士兵也各自作出承諾。
+    sources:
+      - 尼塔爾德《歷史》卷三第 5 章
+    status: draft

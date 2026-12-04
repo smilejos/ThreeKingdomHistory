@@ -148,19 +148,27 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     for (const p of data.polities) p.capitalsT.forEach((c) => { see(placeSince, c.place, c.t0); see(capitalSince, c.place, c.t0); });
     return { placeSince, capitalSince };
   }, [data]);
+  // landOnly（歐洲）：各期共用一份地點，很多城只當過一陣子首都。只有「現在是某個有土地的勢力的首都」才畫成都城。
+  const capitalsNow = useMemo(() => {
+    if (!data.meta.landOnly) return null;
+    const alive = new Set([...owners.values()].flatMap((o) => o ?? []));
+    return new Set(data.polities.filter((p) => alive.has(p.id)).flatMap((p) => p.capitalsT.filter((c) => t >= c.t0 && t < c.t1).map((c) => c.place)));
+  }, [data, owners, Math.floor(t)]);
   /** 時刻 t 時這個地點要怎麼畫：null＝還沒登場；capital 在當上都城前降為 city */
   const placeKindAt = (p: Data['places'][number], t: number): Data['places'][number]['kind'] | null => {
     // 數萬年的史前時間軸：除了考古遺址，城鎮與港口也等到第一次有記載才畫
     if ((LATE_KINDS.has(p.kind) || (p.kind === 'site' ? !ancient : isDeepTime(data))) && t < (placeSince.get(p.id) ?? -Infinity)) return null;
+    if (capitalsNow && (p.kind === 'capital' || p.kind === 'city')) return capitalsNow.has(p.id) ? 'capital' : 'city';
     if (p.kind === 'capital' && t < (capitalSince.get(p.id) ?? -Infinity)) return 'city';
     return p.kind;
   };
 
   const ownerKeyOf = (o: Owner | undefined) => (o === null || o === undefined ? '∅' : Array.isArray(o) ? o.slice().sort().join('+') : o);
   const factionBorder = useMemo(() => path(mesh(geo.units, unitsObj, (a, b) => {
-    if (a === b) return true;
+    // 最外圈的邊：歐洲的無主格子不畫（荒原上會出現一圈圈弧線），海岸線由陸地輪廓另外畫；臺灣的格子外圈就是海岸，照畫
+    if (a === b) return !data.meta.unowned || data.meta.unitSet === 'taiwan' || ownerKeyOf(owners.get((a as never as { properties: UnitProps }).properties.id)) !== '∅';
     return ownerKeyOf(owners.get((a as never as { properties: UnitProps }).properties.id)) !== ownerKeyOf(owners.get((b as never as { properties: UnitProps }).properties.id));
-  })) ?? '', [owners, path, geo]);
+  })) ?? '', [owners, path, geo, data.meta]);
 
   const stripes = useMemo(() => {
     const s = new Map<string, [string, string]>();
@@ -188,6 +196,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
     for (const p of data.polities) {
       if (t < p.t0 || t >= p.t1 || p.kind === 'local' || !identityAt(p, t).flag) continue;
       const mine = unitsObj.geometries.map((g, i) => (owners.get(up(g).id) === p.id ? i : -1)).filter((i) => i >= 0);
+      if (!mine.length && data.meta.landOnly) continue;
       const cap = capitalAt(p, t);
       const capPlace = cap && placeById.get(cap.place);
       if (capPlace) {
@@ -286,11 +295,29 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   })();
   const placeVisible = (tier: number, id: string) => tier === 1 || (tier === 2 && k >= 1.8) || k >= 3 || activePlaceIds.has(id);
 
-  // 旗幟避讓：太近的往上疊
+  // 旗幟避讓：太近的往上疊。landOnly（歐洲）小國太多，疊起來會插到別國去，
+  // 所以大國先放，放不下的小國先不插旗（放大地圖後位置分開就會出現）；正在發生的事件的參與者優先。
   const flagPos = useMemo(() => {
+    const at = (f: (typeof flags)[number]): XY => [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+    if (data.meta.landOnly) {
+      const star = new Set(activeEvents.flatMap((e) => e.sides.map((x) => x.polity)));
+      const s = culture ? 0.6 : 1;
+      const taken: [number, number, number, number][] = [];
+      const out: ((typeof flags)[number] & { sx: number; sy: number })[] = [];
+      for (const f of [...flags].sort((a, b) => Number(star.has(b.p.id)) - Number(star.has(a.p.id)) || b.count - a.count)) {
+        const [x, y] = at(f);
+        const half = ((leaderAt(f.p, t)?.name ?? identityAt(f.p, t).name).length * 7 + 5) * s;
+        for (const [dx, dy] of [[0, 0], [0, -20], [18, -10], [-18, -10], [0, 18]]) {
+          const b: [number, number, number, number] = [x + dx - half, y + dy - 40 * s, x + dx + Math.max(half, 30 * s), y + dy + 26 * s];
+          if (taken.some((q) => b[0] < q[2] && q[0] < b[2] && b[1] < q[3] && q[1] < b[3])) continue;
+          taken.push(b); out.push({ ...f, sx: x + dx, sy: y + dy }); break;
+        }
+      }
+      return out;
+    }
     const placed: XY[] = [];
     return flags.map((f) => {
-      let [x, y] = [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+      let [x, y] = at(f);
       for (let tries = 0; tries < 6; tries++) {
         if (!placed.some((q) => Math.abs(q[0] - x) < 34 && Math.abs(q[1] - y) < 34)) break;
         x += 22; y -= 18;
@@ -298,7 +325,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       placed.push([x, y]);
       return { ...f, sx: x, sy: y };
     });
-  }, [flags, tf]);
+  }, [flags, tf, activeEvents, culture, data]);
 
   // 標籤避讓：依重要度排序，重疊的次要標籤隱藏（圖示仍保留，除非圖示也被蓋住）
   const layout = useMemo(() => {
@@ -447,7 +474,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
         <g className="flags">
           {flagPos.map(({ p, sx, sy, guest }) => (
-            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? p.name} dim={!!highlight && highlight !== p.id} small={culture} />
+            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? identityAt(p, t).name} dim={!!highlight && highlight !== p.id} small={culture} />
           ))}
         </g>
 
@@ -488,7 +515,7 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       {hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
-          <div>{ownerText(owners.get(hover.unit.id), polityById, t, fuzzy || archaeology, data.meta.unowned)}</div>
+          <div>{ownerText(owners.get(hover.unit.id), polityById, t, archaeology || (fuzzy && !data.meta.unowned), data.meta.unowned)}</div>
         </div>
       )}
     </div>
@@ -517,6 +544,7 @@ const toMonth = (d: string) => { const [, y, m] = /^~?(-?\d+)(?:-(\d+))?/.exec(d
 
 function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean; small?: boolean }) {
   const dark = shade(p.color, -0.5);
+  const two = (identity.flag?.length ?? 0) > 1;
   return (
     <g transform={`translate(${x},${y})${small ? ' scale(0.6)' : ''}`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : small ? 0.75 : 1}>
       <title>{p.kid ? `${identity.name}：${p.kid}` : identity.name}</title>
@@ -527,7 +555,7 @@ function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; id
         fill={p.color} stroke={dark} strokeWidth={1.6} strokeLinejoin="round"
         strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
       <rect x={4} y={-37.5} width={22} height={23} fill="none" stroke={M.cream} strokeOpacity={0.55} strokeWidth={1} />
-      <text x={15} y={-19.5} className="flag-char">{identity.flag}</text>
+      <text x={15} y={two ? -21.5 : -19.5} className={`flag-char ${two ? 'two' : ''}`}>{identity.flag}</text>
       <g transform="translate(0, 18)">
         <rect x={-leader.length * 7 - 7} y={-11} width={leader.length * 14 + 14} height={20} rx={2} fill={M.ink} fillOpacity={0.88} stroke={M.gold} strokeOpacity={0.8} strokeWidth={1} />
         <text y={4} className="flag-name">{leader}</text>
@@ -543,7 +571,7 @@ function MiniFlag({ p, flag, x, lean }: { p: PolityC; flag?: string; x: number; 
       <line x1={0} y1={8} x2={0} y2={-27} stroke={M.wood} strokeWidth={2.4} />
       <path d="M0 -31 L1.8 -26 H-1.8 Z" fill={M.gold} />
       <path d={lean < 0 ? 'M-1 -26 h-17 v17 h17 Z' : 'M1 -26 h17 v17 h-17 Z'} fill={p.color} stroke={dark} strokeWidth={1.4} />
-      <text x={lean < 0 ? -9.5 : 9.5} y={-13.5} className="flag-char small">{flag ?? '?'}</text>
+      <text x={lean < 0 ? -9.5 : 9.5} y={-13.5} className={`flag-char small ${(flag?.length ?? 0) > 1 ? 'two' : ''}`}>{flag ?? '?'}</text>
     </g>
   );
 }
@@ -584,7 +612,7 @@ function Routes({ data, t, events, S, polityById, onlyJourney }: {
                   ? <path d="M-11 2 h22 l-5 7 h-12 Z M0 2 V-12 L9 -1 Z" fill={color} stroke={M.ink} strokeWidth={1.6} strokeLinejoin="round" />
                   : <><rect x={-11} y={-11} width={22} height={22} rx={2} fill={color} stroke={M.ink} strokeWidth={1.6} />
                     <rect x={-8.5} y={-8.5} width={17} height={17} fill="none" stroke={M.gold} strokeOpacity={0.7} strokeWidth={0.9} />
-                    <text y={5} className="token-char">{(p && identityAt(p, t).flag) ?? ''}</text></>}
+                    <text y={5} className={`token-char ${((p && identityAt(p, t).flag?.length) ?? 0) > 1 ? 'two' : ''}`}>{(p && identityAt(p, t).flag) ?? ''}</text></>}
               </g>
             )}
             {r.label && prog > 0.3 && (() => {

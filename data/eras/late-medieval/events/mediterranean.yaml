@@ -1,0 +1,901 @@
+events:
+  - id: eu.1009-holy-sepulchre
+    type: politics
+    title: 聖墓教堂被拆毀
+    start: ~1009-10
+    place: eu.jerusalem
+    importance: 2
+    sides:
+      - polity: eu.fatimid
+        leaders:
+          - 哈基姆
+    kid: 法提瑪哈里發下令拆毀耶路撒冷的聖墓教堂。數十年後，拜占庭與法提瑪政府協商，教堂才得以重建。
+    detail: 亞赫亞以伊斯蘭曆記載；換算說法不同，取 1009 年秋。
+    sources:
+      - 安條克的亞赫亞《編年史》哈基姆治下教堂毀壞段
+    status: draft
+  - id: eu.1018-bulgaria-first-fall
+    type: politics
+    title: 拜占庭接收保加利亞諸城
+    start: 1018-02
+    place: eu.ohrid
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+        leaders:
+          - 巴西爾二世
+      - polity: eu.bulgaria-first
+        leaders:
+          - 伊凡·弗拉迪斯拉夫
+    kid: 保加利亞君主在戰事中去世，各地首領陸續交城。拜占庭取得大片巴爾幹土地，仍讓奧赫里德有自己的大主教。
+    detail: 2 月為保加利亞君主去世的通行月份，後續受降歷數月。
+    sources:
+      - 約翰·斯基里澤斯《歷史概要》巴西爾二世末期段
+      - 巴西爾二世致奧赫里德大主教敕令
+    status: draft
+  - id: eu.1054-east-west-schism
+    type: politics
+    title: 東西教會分裂
+    start: "1054-07-16"
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - polity: eu.east-rome
+        leaders:
+          - 米海爾·凱魯拉里奧斯
+      - polity: eu.papal
+        leaders:
+          - 洪貝爾特
+    kid: 來自羅馬的使者和君士坦丁堡的教會領袖，因教會權力與儀式吵了起來。雙方互相譴責，後來人用這一年標記分裂。
+    detail: 7 月 16 日使節在聖索菲亞放下絕罰書，東方會議隨後回應；當時行動針對個別人士，分裂為長期過程。
+    sources:
+      - 米海爾·凱魯拉里奧斯致安條克彼得書（福坦莫大學史料庫）
+      - 君士坦丁堡主教會議對羅馬使節的諭令
+    status: draft
+  - id: eu.1061-messina-normans
+    type: siege
+    title: 諾曼軍渡海取墨西拿
+    start: 1061-05
+    place: eu.messina
+    importance: 2
+    sides:
+      - polity: eu.sicily-norman
+        team: 1
+        leaders:
+          - 羅傑一世
+      - polity: eu.sicily-emirate
+        team: 2
+    winner: eu.sicily-norman
+    kid: 諾曼人越過海峽，先在西西里島的墨西拿立足。島上其他城市又抵抗了很多年。
+    sources:
+      - 馬拉特拉《羅傑伯爵事蹟》渡海取墨西拿段
+    status: draft
+  - id: eu.1071-bari
+    type: siege
+    title: 巴里向諾曼軍投降
+    start: "1071-04-16"
+    place: eu.bari
+    importance: 2
+    sides:
+      - polity: eu.sicily-norman
+        team: 1
+        leaders:
+          - 羅伯特·吉斯卡爾
+      - polity: eu.east-rome
+        team: 2
+    winner: eu.sicily-norman
+    kid: 諾曼軍在陸上和海上圍住巴里。這座港口投降後，拜占庭在義大利半島的主要據點消失了。
+    sources:
+      - 普利亞的威廉《羅伯特·吉斯卡爾事蹟》巴里段
+    status: draft
+  - id: eu.1071-manzikert
+    type: battle
+    title: 曼齊刻爾特戰役
+    start: "1071-08-26"
+    place: eu.manzikert
+    importance: 1
+    sides:
+      - polity: eu.seljuk
+        team: 1
+        leaders:
+          - 阿爾普·阿爾斯蘭
+      - polity: eu.east-rome
+        team: 2
+        leaders:
+          - 羅曼努斯四世
+    winner: eu.seljuk
+    kid: 拜占庭皇帝帶軍到東部邊境，被塞爾柱軍俘虜。皇帝獲釋後，國內又爆發爭位，安納托利亞各地逐漸易手。
+    detail: 戰役本身未讓全安納托利亞即刻換色；之後才按各城控制分開記。
+    sources:
+      - 米海爾·阿塔利亞特斯《歷史》曼齊刻爾特戰役段
+    status: draft
+  - id: eu.1072-palermo
+    type: siege
+    title: 巴勒摩交給諾曼軍
+    start: "1072-01-10"
+    place: eu.palermo
+    importance: 2
+    sides:
+      - polity: eu.sicily-norman
+        team: 1
+        leaders:
+          - 羅傑一世
+          - 羅伯特·吉斯卡爾
+      - polity: eu.sicily-emirate
+        team: 2
+    winner: eu.sicily-norman
+    kid: 諾曼軍從海陸圍住巴勒摩，守方商定條件後交城。西西里不同語言、不同宗教的居民繼續在島上生活。
+    sources:
+      - 馬拉特拉《羅傑伯爵事蹟》巴勒摩段
+    status: draft
+  - id: eu.1077-canossa
+    type: politics
+    title: 卡諾莎事件
+    start: "1077-01-28"
+    place: eu.canossa
+    importance: 1
+    sides:
+      - polity: eu.hre
+        leaders:
+          - 亨利四世
+      - polity: eu.papal
+        leaders:
+          - 額我略七世
+    kid: 國王和教宗為誰能任命主教而爭執。遭教宗譴責後，亨利到卡諾莎請求寬恕，教宗暫時解除絕罰。
+    detail: 採教宗書信約定日期；雪地等待的描寫因記載而異。
+    sources:
+      - 額我略七世致德意志諸侯書，約 1077 年 1 月 28 日（教宗書信簿 IV.12）
+      - 蘭佩特《編年史》1077 年條
+    status: draft
+  - id: eu.1081-dyrrhachium
+    type: battle
+    title: 都拉斯戰役
+    start: "1081-10-18"
+    place: eu.durres
+    importance: 2
+    sides:
+      - polity: eu.sicily-norman
+        team: 1
+        leaders:
+          - 羅伯特·吉斯卡爾
+      - polity: eu.east-rome
+        team: 2
+        leaders:
+          - 阿歷克塞一世
+    winner: eu.sicily-norman
+    kid: 諾曼人從義大利渡海，擊敗前來解圍的拜占庭皇帝。港城次年陷落，諾曼人幾年後退出。
+    detail: 1082 年初陷城，1085 年拜占庭取回。
+    sources:
+      - 安娜·科穆寧娜《阿歷克塞傳》都拉斯戰事段
+    status: draft
+  - id: eu.1091-levounion
+    type: battle
+    title: 列武尼翁戰役
+    start: "1091-04-29"
+    place: eu.levounion
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+        team: 1
+        leaders:
+          - 阿歷克塞一世
+      - name: 庫曼援軍
+        team: 1
+      - name: 佩切涅格軍
+        team: 2
+    winner: eu.east-rome
+    kid: 佩切涅格勢力進逼首都附近。皇帝聯合庫曼騎兵擊敗他們，許多佩切涅格人喪生。
+    detail: 拜占庭宮廷敘事對傷亡的敘述帶有立場。
+    sources:
+      - 安娜·科穆寧娜《阿歷克塞傳》列武尼翁段
+    status: draft
+  - id: eu.1095-clermont
+    type: politics
+    title: 克萊蒙會議號召十字軍
+    start: "1095-11-27"
+    place: eu.clermont-ferrand
+    importance: 2
+    sides:
+      - polity: eu.papal
+        leaders:
+          - 烏爾巴諾二世
+      - polity: eu.east-rome
+        leaders:
+          - 阿歷克塞一世
+    kid: 拜占庭向西方求援，教宗召集人們前往東方。參加者有的為朝聖與信仰，也有人追求領地和名聲。
+    detail: 各版演說都是整理或後記，不能當逐字記錄。
+    sources:
+      - 教宗烏爾巴諾二世致佛蘭德信眾書
+      - 富爾徹《耶路撒冷遠征史》克萊蒙演說段
+    status: draft
+  - id: eu.1096-mainz-persecution
+    type: politics
+    title: 美因茲猶太社群遭襲
+    start: "1096-05-27"
+    place: eu.mainz
+    importance: 2
+    sides:
+      - name: 艾米科的隊伍
+        team: 1
+      - name: 美因茲猶太社群
+        team: 2
+    kid: 有些往東去的十字軍隊伍把本來住在萊茵河沿岸的猶太人當成敵人。美因茲等城的居民遇害，也有人被迫改宗。
+    detail: 兩份希伯來敘事與拉丁回憶的細節要分開理解。
+    sources:
+      - 所羅門·巴爾·西姆松《1096 年迫害編年史》美因茲段
+      - 《美因茲匿名記》美因茲段
+    status: draft
+  - id: eu.1097-nicaea
+    type: siege
+    title: 尼西亞向拜占庭交城
+    start: "1097-06-19"
+    place: eu.iznik
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+        team: 1
+        leaders:
+          - 阿歷克塞一世
+      - name: 十字軍諸領主
+        team: 1
+      - polity: eu.rum
+        team: 2
+        leaders:
+          - 基利傑阿爾斯蘭一世
+    winner: eu.east-rome
+    kid: 十字軍和拜占庭一起包圍尼西亞。守將把城交給皇帝，十字軍則繼續往東前進。
+    sources:
+      - 《法蘭克人事蹟》尼西亞圍城段
+      - 安娜·科穆寧娜《阿歷克塞傳》尼西亞段
+    status: draft
+  - id: eu.1098-edessa
+    type: founding
+    title: 埃德薩出現十字軍伯國
+    start: "1098-03-10"
+    place: eu.sanliurfa
+    importance: 2
+    sides:
+      - polity: eu.edessa
+        leaders:
+          - 鮑德溫一世
+      - name: 埃德薩地方居民
+    kid: 鮑德溫接受埃德薩領主收為義子。當地發生反抗，原領主死後，鮑德溫接掌城市。
+    sources:
+      - 亞琛的阿爾伯特《耶路撒冷史》鮑德溫在埃德薩段
+      - 馬修《埃德薩編年史》埃德薩易主段
+    status: draft
+  - id: eu.1098-antioch
+    type: siege
+    title: 十字軍攻下安條克
+    start: "1098-06-03"
+    place: eu.antioch
+    importance: 2
+    sides:
+      - name: 十字軍諸領主
+        team: 1
+        leaders:
+          - 博希蒙德
+      - name: 安條克守軍
+        team: 2
+        leaders:
+          - 亞吉西揚
+    winner: 十字軍諸領主
+    kid: 十字軍圍城多月後進入安條克，很快又被援軍反圍。守住城市後，博希蒙德建立自己的公國，拜占庭也主張這座城。
+    sources:
+      - 《法蘭克人事蹟》安條克入城與反圍段
+      - 伊本·阿西爾《歷史大全》安條克段
+    status: draft
+  - id: eu.1099-jerusalem-crusaders
+    type: siege
+    title: 第一次十字軍攻占耶路撒冷
+    start: "1099-06-07"
+    end: "1099-07-15"
+    place: eu.jerusalem
+    importance: 1
+    sides:
+      - name: 十字軍諸領主
+        team: 1
+        leaders:
+          - 布永的戈弗雷
+      - polity: eu.fatimid
+        team: 2
+        leaders:
+          - 伊夫提哈爾·道拉
+    winner: 十字軍諸領主
+    kid: 十字軍圍城後攻入耶路撒冷，殺害許多穆斯林和猶太居民。攻城者在此建立政權，拜占庭皇帝原先期待收回失地。
+    detail: 6 月 7 日圍城開始，7 月 15 日陷落。拉丁材料、後出的阿拉伯材料與東羅馬宮廷材料對目標和傷亡的著眼點不同。
+    sources:
+      - 《法蘭克人事蹟》耶路撒冷段
+      - 伊本·阿西爾《歷史大全》1099 年耶路撒冷段
+      - 安娜·科穆寧娜《阿歷克塞傳》十字軍誓約段
+    status: draft
+    routes:
+      - polity: eu.jerusalem
+        kind: march
+        path:
+          - eu.ramla
+          - - 34.98
+            - 31.83
+          - eu.jerusalem
+        start: "1099-06-06"
+        end: "1099-06-07"
+        label: 沿山路到城
+  - id: eu.1104-acre-crusaders
+    type: siege
+    title: 耶路撒冷王國取得阿卡
+    start: "1104-05-26"
+    place: eu.acre
+    importance: 2
+    sides:
+      - polity: eu.jerusalem
+        team: 1
+        leaders:
+          - 鮑德溫一世
+      - polity: eu.genoa
+        team: 1
+      - polity: eu.fatimid
+        team: 2
+    winner: eu.jerusalem
+    kid: 鮑德溫請來熱那亞船隊，一起封住阿卡。取得這座港口後，海上補給較容易抵達耶路撒冷王國。
+    detail: 沒有阿卡格，阿卡臨近海法格代表北部港口帶；海法本城先於 1100 年失守。
+    sources:
+      - 富爾徹《耶路撒冷遠征史》1104 年阿卡段
+    status: draft
+  - id: eu.1109-tripoli-crusaders
+    type: siege
+    title: 十字軍建立的黎波里伯國
+    start: "1109-07-12"
+    place: eu.tripoli-lebanon
+    importance: 2
+    sides:
+      - name: 十字軍諸領主
+        team: 1
+        leaders:
+          - 貝特朗
+      - polity: eu.fatimid
+        team: 2
+    winner: 十字軍諸領主
+    kid: 城裡求援幾年後，守軍仍擋不住海陸合圍。攻城一方控制這座港口，建立的黎波里伯國。
+    sources:
+      - 伊本·蓋拉尼西《大馬士革編年史》1109 年段
+      - 富爾徹《耶路撒冷遠征史》的黎波里段
+    status: draft
+  - id: eu.1122-worms
+    type: politics
+    title: 沃姆斯宗教協約
+    start: "1122-09-23"
+    place: eu.worms
+    importance: 2
+    sides:
+      - polity: eu.hre
+        leaders:
+          - 亨利五世
+      - polity: eu.papal
+        leaders:
+          - 嘉禮二世
+    kid: 國王與教宗談成協議，教會有權選自己的主教，皇帝仍可就主教掌管的土地授予世俗權力。
+    sources:
+      - 《沃姆斯宗教協約》亨利五世與嘉禮二世文書
+    status: draft
+  - id: eu.1130-norman-sicily
+    type: succession
+    title: 羅傑二世加冕西西里國王
+    start: "1130-12-25"
+    place: eu.palermo
+    importance: 2
+    sides:
+      - polity: eu.sicily
+        leaders:
+          - 羅傑二世
+    kid: 羅傑二世把西西里島與南義多處領地放在同一王廷之下。王廷使用拉丁文、希臘文和阿拉伯文。
+    sources:
+      - 法爾科《貝內文托編年史》1130 年條
+      - 亞歷山大《羅傑王事蹟》加冕段
+    status: draft
+  - id: eu.1144-edessa-falls
+    type: siege
+    title: 贊吉攻下埃德薩
+    start: "1144-12-24"
+    place: eu.sanliurfa
+    importance: 2
+    sides:
+      - polity: eu.zengid
+        team: 1
+        leaders:
+          - 贊吉
+      - polity: eu.edessa
+        team: 2
+    winner: eu.zengid
+    kid: 贊吉趁伯爵外出時包圍埃德薩。城市陷落，西歐得知消息後發動第二次十字軍。
+    sources:
+      - 伊本·阿西爾《歷史大全》埃德薩陷落段
+      - 敘利亞人米海爾《編年史》埃德薩段
+    status: draft
+  - id: eu.1148-damascus
+    type: siege
+    title: 第二次十字軍圍攻大馬士革
+    start: "1148-07-24"
+    end: "1148-07-28"
+    place: eu.damascus
+    importance: 2
+    sides:
+      - name: 十字軍聯軍
+        team: 1
+        leaders:
+          - 路易七世
+          - 康拉德三世
+      - polity: eu.damascus-burid
+        team: 2
+        leaders:
+          - 穆因丁·烏努爾
+    kid: 十字軍來到大馬士革城外。城內求援，圍城者又為策略爭吵，幾天後撤走。
+    sources:
+      - 提爾的威廉《海外事蹟史》大馬士革段
+      - 伊本·蓋拉尼西《大馬士革編年史》1148 年條
+    status: draft
+  - id: eu.1171-fatimid-end
+    type: politics
+    title: 薩拉丁在埃及結束法提瑪王朝
+    start: "1171-09-10"
+    place: eu.cairo
+    importance: 2
+    sides:
+      - polity: eu.ayyubid
+        leaders:
+          - 薩拉丁
+      - polity: eu.fatimid
+        leaders:
+          - 阿迪德
+    kid: 薩拉丁在開羅掌握軍政，改用巴格達哈里發的名義主持禱告。法提瑪最後一位哈里發不久病逝。
+    detail: 僅移交當時仍在法提瑪體系的格，敘利亞早已分治。
+    sources:
+      - 伊本·阿西爾《歷史大全》法提瑪王朝終結段
+    status: draft
+  - id: eu.1187-hattin
+    type: battle
+    title: 哈丁戰役
+    start: "1187-07-04"
+    place: eu.hattin
+    importance: 2
+    sides:
+      - polity: eu.ayyubid
+        team: 1
+        leaders:
+          - 薩拉丁
+      - polity: eu.jerusalem
+        team: 2
+        leaders:
+          - 居伊
+    winner: eu.ayyubid
+    kid: 耶路撒冷的軍隊出發救援太巴列。薩拉丁在哈丁打敗對手，接著攻取王國許多城鎮。
+    sources:
+      - 巴哈丁·伊本·沙達德《薩拉丁傳》哈丁段
+      - 《聖地陷落記》哈丁段
+    status: draft
+  - id: eu.1187-jerusalem-saladin
+    type: surrender
+    title: 薩拉丁收復耶路撒冷
+    start: "1187-10-02"
+    place: eu.jerusalem
+    importance: 1
+    sides:
+      - polity: eu.ayyubid
+        leaders:
+          - 薩拉丁
+      - polity: eu.jerusalem
+        leaders:
+          - 巴里安
+    kid: 薩拉丁和城中守將談妥交城。許多居民繳錢後離開，有些付不起的人被俘或遭奴役，也有人獲得釋放。
+    detail: 拉丁與穆斯林記載可對讀贖金、解救及奴役。
+    sources:
+      - 《聖地陷落記》耶路撒冷投降段
+      - 伊馬德丁·伊斯法哈尼《征服聖城》
+    status: draft
+  - id: eu.1191-acre-third
+    type: siege
+    title: 第三次十字軍取回阿卡
+    start: "1191-07-12"
+    place: eu.acre
+    importance: 2
+    sides:
+      - name: 第三次十字軍
+        team: 1
+        leaders:
+          - 理查一世
+          - 腓力二世
+      - polity: eu.ayyubid
+        team: 2
+        leaders:
+          - 薩拉丁
+    winner: 第三次十字軍
+    kid: 從歐洲來的軍隊和本地十字軍一起圍攻阿卡，終於迫使守軍交城。阿卡成了耶路撒冷王國的新中心。
+    sources:
+      - 《理查遠征記》阿卡投降段
+      - 巴哈丁《薩拉丁傳》1191 年阿卡段
+    status: draft
+  - id: eu.1192-jaffa
+    type: politics
+    title: 理查與薩拉丁議和
+    start: "1192-09-02"
+    place: eu.jaffa
+    importance: 2
+    sides:
+      - polity: eu.jerusalem
+      - polity: eu.ayyubid
+        leaders:
+          - 薩拉丁
+      - polity: eu.england
+        leaders:
+          - 理查一世
+    kid: 兩方都打得疲憊，終於同意停戰。十字軍保有一段海岸，基督徒可以前往耶路撒冷朝聖。
+    sources:
+      - 巴哈丁《薩拉丁傳》1192 年議和段
+      - 《理查遠征記》雅法和約段
+    status: draft
+  - id: eu.1204-constantinople-fourth
+    type: siege
+    title: 第四次十字軍攻陷君士坦丁堡
+    start: "1204-04-13"
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - name: 第四次十字軍
+        team: 1
+        leaders:
+          - 蒙費拉的博尼法喬
+      - polity: eu.venice
+        team: 1
+        leaders:
+          - 恩里科·丹多洛
+      - polity: eu.east-rome
+        team: 2
+        leaders:
+          - 阿歷克塞五世
+    winner: 第四次十字軍
+    kid: 原要去東地中海的十字軍捲入拜占庭王位爭端，最後攻入首都並洗劫城中。拜占庭居民承受了戰火，王室在別處重建政府。
+    detail: 拉丁、威尼斯及拜占庭繼承國各自建政，部分格的占領到 1205 年才完成。
+    sources:
+      - 尼基塔斯·霍尼亞提斯《歷史》1204 年陷城段
+      - 維爾阿杜安《征服君士坦丁堡》1204 年 4 月段
+    status: draft
+  - id: eu.1205-adrianople
+    type: battle
+    title: 阿德里安堡戰役
+    start: "1205-04-14"
+    place: eu.edirne
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-second
+        team: 1
+        leaders:
+          - 卡洛揚
+      - name: 庫曼援軍
+        team: 1
+      - polity: eu.latin-empire
+        team: 2
+        leaders:
+          - 鮑德溫一世
+    winner: eu.bulgaria-second
+    kid: 拉丁帝國想控制色雷斯，保加利亞軍受當地反抗者邀請前來。拉丁皇帝被俘，保加利亞也未永久取得首都。
+    sources:
+      - 維爾阿杜安《征服君士坦丁堡》阿德里安堡段
+    status: draft
+  - id: eu.1224-thessalonica-epirus
+    type: politics
+    title: 伊庇魯斯統治者取得塞薩洛尼基
+    start: 1224-12
+    place: eu.thessalonica
+    importance: 2
+    sides:
+      - polity: eu.epirus-medieval
+        leaders:
+          - 狄奧多羅斯
+      - polity: eu.thessalonica
+    kid: 伊庇魯斯的軍隊拿下塞薩洛尼基，拉丁王國告終。這位統治者也聲稱自己有權繼承拜占庭。
+    sources:
+      - 喬治·阿克羅波利特斯《歷史》狄奧多羅斯取塞薩洛尼基段
+    status: draft
+  - id: eu.1229-jerusalem-frederick
+    type: politics
+    title: 腓特烈二世協議取得耶路撒冷
+    start: "1229-02-18"
+    place: eu.jaffa
+    importance: 2
+    sides:
+      - polity: eu.hre
+        leaders:
+          - 腓特烈二世
+      - polity: eu.ayyubid
+        leaders:
+          - 卡米勒
+      - polity: eu.jerusalem
+    kid: 皇帝和埃及蘇丹談成停戰。耶路撒冷大部分由基督教王權管理，聖殿山的穆斯林宗教活動仍受保障。
+    sources:
+      - 伊本·瓦西勒《消除憂慮》1229 年和約段
+      - 腓特烈二世致亨利三世書
+    status: draft
+  - id: eu.1244-jerusalem-khwarazm
+    type: politics
+    title: 花剌子模軍攻入耶路撒冷
+    start: "1244-08-23"
+    place: eu.jerusalem
+    importance: 2
+    sides:
+      - name: 花剌子模軍
+      - polity: eu.jerusalem
+      - polity: eu.ayyubid
+    kid: 花剌子模軍進城，許多居民遇害或出逃。耶路撒冷此後回到埃及方面的統治之下。
+    detail: 8 月 23 日取守方最後交城。
+    sources:
+      - 耶路撒冷宗主教羅貝爾致西方教會書
+      - 伊本·瓦西勒《消除憂慮》1244 年段
+    status: draft
+  - id: eu.1250-mamluks
+    type: politics
+    title: 馬木路克軍人掌權
+    start: "1250-05-02"
+    place: eu.cairo
+    importance: 2
+    sides:
+      - polity: eu.mamluk
+        leaders:
+          - 沙賈爾·杜爾
+      - polity: eu.ayyubid
+        leaders:
+          - 圖蘭沙
+    kid: 埃及軍中的馬木路克原有許多人是被買來受訓的軍人。他們推翻蘇丹，與沙賈爾·杜爾建立新政府。
+    detail: 先換埃及與其直屬走廊，敘利亞各地稍後接收。
+    sources:
+      - 伊本·瓦西勒《消除憂慮》圖蘭沙與沙賈爾·杜爾段
+      - 沙賈爾·杜爾鑄幣
+    status: draft
+  - id: eu.1258-baghdad-mongols
+    type: siege
+    title: 旭烈兀攻下巴格達
+    start: "1258-02-10"
+    place: eu.baghdad
+    importance: 2
+    sides:
+      - polity: eu.ilkhanate
+        team: 1
+        leaders:
+          - 旭烈兀
+      - name: 巴格達哈里發軍
+        team: 2
+        leaders:
+          - 穆斯塔綏木
+    winner: eu.ilkhanate
+    kid: 蒙古軍攻下巴格達，原有哈里發政權結束，許多居民遇害。伊兒汗國此後掌管兩河流域多地。
+    detail: 摩蘇爾臣服後另有 1262 年攻滅地方政權，格色粗略處理。
+    sources:
+      - 拉施德丁《史集》旭烈兀取巴格達段
+      - 朱瓦伊尼《世界征服者史》旭烈兀敘事
+    status: draft
+  - id: eu.1260-ain-jalut
+    type: battle
+    title: 艾因賈魯特戰役
+    start: "1260-09-03"
+    place: eu.ain-jalut
+    importance: 2
+    sides:
+      - polity: eu.mamluk
+        team: 1
+        leaders:
+          - 忽禿思
+          - 拜巴爾
+      - polity: eu.ilkhanate
+        team: 2
+        leaders:
+          - 怯的不花
+    winner: eu.mamluk
+    kid: 蒙古軍已在敘利亞占領一些城市。埃及的馬木路克軍迎戰取勝，隨後接管敘利亞的大城。
+    sources:
+      - 伊本·阿卜杜勒·扎希爾《拜巴爾傳》艾因賈魯特段
+      - 拉施德丁《史集》敘利亞戰役段
+    status: draft
+  - id: eu.1261-constantinople-recovered
+    type: politics
+    title: 拜占庭收復君士坦丁堡
+    start: "1261-07-25"
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - polity: eu.east-rome
+        leaders:
+          - 米海爾八世
+          - 阿歷克塞·斯特拉特戈普洛斯
+      - polity: eu.latin-empire
+    kid: 尼西亞方面的一支部隊發現守軍大多離城，便進入君士坦丁堡。米海爾八世回到舊都，拉丁帝國結束。
+    sources:
+      - 喬治·阿克羅波利特斯《歷史》1261 年收復段
+    status: draft
+  - id: eu.1266-benevento
+    type: battle
+    title: 貝內文托戰役
+    start: "1266-02-26"
+    place: eu.benevento
+    importance: 2
+    sides:
+      - name: 安茹的查理軍
+        team: 1
+        leaders:
+          - 查理一世
+      - polity: eu.sicily
+        team: 2
+        leaders:
+          - 曼弗雷德
+    winner: 安茹的查理軍
+    kid: 教宗支持的查理進軍南義。曼弗雷德戰死後，查理接管了西西里王國。
+    sources:
+      - 薩利姆貝內《編年史》曼弗雷德死與查理即位段
+    status: draft
+  - id: eu.1268-antioch-falls
+    type: siege
+    title: 馬木路克攻下安條克
+    start: "1268-05-18"
+    place: eu.antioch
+    importance: 2
+    sides:
+      - polity: eu.mamluk
+        team: 1
+        leaders:
+          - 拜巴爾
+      - polity: eu.antioch
+        team: 2
+    winner: eu.mamluk
+    kid: 拜巴爾率軍取得安條克，原來的十字軍公國失去首府。居民中有人被殺害，也有人被俘。
+    sources:
+      - 伊本·阿卜杜勒·扎希爾《拜巴爾傳》安條克段及致博希蒙德書
+    status: draft
+  - id: eu.1282-sicilian-vespers
+    type: politics
+    title: 西西里晚禱起事
+    start: "1282-03-30"
+    place: eu.palermo
+    importance: 2
+    sides:
+      - polity: eu.sicily
+      - polity: eu.aragon
+        leaders:
+          - 佩德羅三世
+      - polity: eu.naples
+        leaders:
+          - 查理一世
+    kid: 巴勒摩居民反抗查理的統治，起事波及全島。亞拉岡國王來援，西西里島與義大利半島南部由兩方分治。
+    detail: 鎮壓和民眾攻擊不加勝方印。查理一方仍稱西西里國王，地圖用那不勒斯方便辨識。
+    sources:
+      - 薩巴·馬拉斯皮納《西西里事蹟》1282 年起事段
+    status: draft
+  - id: eu.1289-tripoli-falls
+    type: siege
+    title: 的黎波里伯國陷落
+    start: "1289-04-26"
+    place: eu.tripoli-lebanon
+    importance: 2
+    sides:
+      - polity: eu.mamluk
+        team: 1
+        leaders:
+          - 嘉拉溫
+      - polity: eu.tripoli-crusader
+        team: 2
+    winner: eu.mamluk
+    kid: 蘇丹率兵攻入的黎波里。伯國消失，倖存居民有人乘船離開。
+    sources:
+      - 《提爾聖殿騎士編年史》1289 年的黎波里段
+    status: draft
+  - id: eu.1291-acre-falls
+    type: siege
+    title: 阿卡陷落
+    start: "1291-05-18"
+    place: eu.acre
+    importance: 1
+    sides:
+      - polity: eu.mamluk
+        team: 1
+        leaders:
+          - 哈利勒
+      - polity: eu.jerusalem
+        team: 2
+      - name: 聖殿騎士團
+        team: 2
+      - name: 醫院騎士團
+        team: 2
+    winner: eu.mamluk
+    kid: 馬木路克軍攻入阿卡，城中的居民有人遇害、有人乘船逃走。十字軍在這段海岸的最後一批主要據點相繼失守。
+    detail: 阿卡為主要據點之一，其他沿岸據點在同年稍後仍陸續失守。
+    sources:
+      - 《提爾聖殿騎士編年史》阿卡段
+      - 阿布·菲達《人類史略》阿卡段
+    status: draft
+  - id: eu.1306-rhodes-hospital
+    type: politics
+    title: 醫院騎士團開始取得羅德島
+    start: 1306-06
+    place: eu.rhodes
+    importance: 2
+    sides:
+      - polity: eu.hospital
+      - polity: eu.east-rome
+    kid: 醫院騎士團離開原來的東方基地，轉往羅德島。他們花了數年才控制島上的主要城鎮。
+    detail: 最終入城常用 8 月 15 日，年份有 1309、1310 等說，採約 1310 年。
+    sources:
+      - Anthony Luttrell〈醫院騎士團在羅德島，1306–1421〉羅德島征服段
+    status: draft
+  - id: eu.1347-black-death
+    type: story
+    title: 黑死病
+    start: 1347-10
+    end: ~1351-07
+    place: eu.messina
+    importance: 1
+    topics:
+      - power
+    kid: 船把瘟疫帶到一些地中海港口，之後多地暴發疫情。許多人去世，倖存者的工作與生活也變了。
+    detail: 墨西拿是有明確早期記載的地中海港口之一；各地暴發和退去時間不同，之後仍有多次疫情。約略日期僅作時間軸定位。
+    sources:
+      - 米凱萊·達·皮亞扎《西西里史》墨西拿疫情段
+      - 薄伽丘《十日談》首日序
+      - Maria Spyrou 等〈黑死病病原的來源〉
+    status: draft
+  - id: eu.1349-strasbourg-persecution
+    type: politics
+    title: 史特拉斯堡猶太社群遭迫害
+    start: "1349-02-14"
+    place: eu.strasbourg
+    importance: 2
+    sides:
+      - name: 史特拉斯堡市政當局
+        team: 1
+      - name: 史特拉斯堡猶太社群
+        team: 2
+    kid: 瘟疫期間，有人造謠說猶太人毒害水井。史特拉斯堡許多猶太居民因此被殺害，也有人被趕出城。
+    detail: 迫害在當地疫情暴發前就已發生，毒害水井是謠言。
+    sources:
+      - 雅各布·特溫格·馮·柯尼希斯霍芬《編年史》史特拉斯堡猶太人段
+      - 教宗克勉六世 1348 年保護猶太人敕書
+    status: draft
+  - id: eu.1442-naples-aragon
+    type: politics
+    title: 亞拉岡的阿方索五世取得那不勒斯
+    start: "1442-06-02"
+    place: eu.naples
+    importance: 2
+    sides:
+      - polity: eu.naples
+        leaders:
+          - 阿方索五世
+      - polity: eu.aragon
+    kid: 阿方索攻入那不勒斯，成了當地國王。他也統治亞拉岡，但那不勒斯仍有本地政府。
+    detail: 貝內文托城本身的教宗飛地和大格腹地不等同。
+    sources:
+      - 巴爾托洛梅奧·法喬《阿方索王事蹟》那不勒斯圍城段
+    status: draft
+  - id: eu.1453-constantinople-falls
+    type: siege
+    title: 君士坦丁堡陷落
+    start: "1453-04-06"
+    end: "1453-05-29"
+    place: eu.constantinople
+    importance: 1
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 穆罕默德二世
+      - polity: eu.east-rome
+        team: 2
+        leaders:
+          - 君士坦丁十一世
+      - name: 熱那亞援軍
+        team: 2
+        leaders:
+          - 朱斯蒂尼亞尼
+    winner: eu.ottoman
+    kid: 鄂圖曼軍封住君士坦丁堡，守軍也從城牆和港口抵抗。五月城陷，許多居民被俘，拜占庭在摩里亞的領地仍保留幾年。
+    detail: 圍城起於 4 月，城陷與換色對齊 5 月 29 日。
+    sources:
+      - 杜卡斯《拜占庭史》1453 年圍城段
+      - 尼科洛·巴爾巴羅《君士坦丁堡圍城日記》1453 年 4–5 月
+      - 克里托布洛斯《穆罕默德二世史》陷城段
+    status: draft

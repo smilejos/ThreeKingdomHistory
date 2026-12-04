@@ -1,0 +1,870 @@
+events:
+  - id: eu.1915-flanders-fields
+    type: work
+    title: 〈在法蘭德斯戰場〉
+    start: "1915-05-03"
+    place: eu.ypres
+    importance: 2
+    kid: 加拿大軍醫麥克雷寫詩悼念戰友。詩裡的罌粟花後來成了紀念戰爭死難者的象徵。
+    detail: 作品在 1915 年 12 月刊於《Punch》。
+    topics:
+      - thought-arts
+    people:
+      - 約翰・麥克雷
+    evidence:
+      - inscription
+    sources:
+      - 加拿大戰爭博物館「在法蘭德斯戰場」手稿與史料 https://www.warmuseum.ca/firstworldwar/history/after-the-war/remembrance/in-flanders-fields/
+    status: draft
+  - id: eu.1915-cavell
+    type: science
+    title: 護理師卡維爾在布魯塞爾遇害
+    start: "1915-10-12"
+    place: eu.brussels
+    importance: 2
+    kid: 卡維爾照顧不同陣營的傷兵，也協助一批人離開占領區。德國占領當局逮捕並處決她。
+    topics:
+      - tech
+    people:
+      - 伊迪絲・卡維爾
+    evidence:
+      - record
+    sources:
+      - 英國帝國戰爭博物館〈伊迪絲・卡維爾〉檔案
+    status: draft
+  - id: eu.1916-dada
+    type: belief
+    title: 蘇黎世的達達藝術
+    start: "1916-02-05"
+    place: eu.zurich
+    importance: 2
+    kid: 一些逃離戰事的藝術家在蘇黎世聚會，用出人意料的詩和表演，挑戰當時習慣的藝術形式。
+    detail: 以伏爾泰酒館開幕為節點。
+    topics:
+      - thought-arts
+    people:
+      - 胡戈・巴爾
+      - 艾咪・亨寧斯
+    evidence:
+      - record
+    sources:
+      - 蘇黎世伏爾泰酒館「達達在蘇黎世」開館史 https://www.cabaretvoltaire.ch/
+    status: draft
+  - id: eu.1916-tank-first
+    type: invention
+    title: 坦克首次投入戰場
+    start: "1916-09-15"
+    place: eu.somme
+    importance: 2
+    kid: 英軍在索姆河一帶首次使用坦克。這些車子能越過一些障礙，但常故障或陷在泥裡。
+    topics:
+      - tech
+    people:
+      - 英國陸軍
+    evidence:
+      - inscription
+    sources:
+      - 英國戰車博物館「坦克首次投入作戰」1916 年索姆河館藏史
+    status: draft
+  - id: eu.1917-parade
+    type: work
+    title: 芭蕾舞劇《遊行》首演
+    start: "1917-05-18"
+    place: eu.paris
+    importance: 3
+    kid: 作曲家薩替、畫家畢卡索等人合做一齣舞劇，把馬戲與街頭表演搬到舞臺上。
+    topics:
+      - thought-arts
+    people:
+      - 艾瑞克・薩替
+      - 巴勃羅・畢卡索
+    evidence:
+      - inscription
+    sources:
+      - 法國國家圖書館《遊行》1917 年巴黎節目單與舞劇檔案
+    status: draft
+  - id: eu.1917-gueules-cassees
+    type: science
+    title: 戰傷者的手術與復健
+    start: ~1917-07
+    place: eu.sidcup
+    importance: 3
+    kid: 戰場傷患需要長期照護。醫師改進臉部重建手術，也幫病人學著重新吃飯和說話。
+    detail: 1917 年夏季，吉利斯在英國席德卡普的專科醫院收治傷患，取約略月份。
+    topics:
+      - tech
+    people:
+      - 哈羅德・吉利斯
+    evidence:
+      - inscription
+    sources:
+      - 英國皇家外科醫學院哈羅德・吉利斯館藏與引介
+    status: draft
+  - id: eu.1918-uk-vote
+    type: politics
+    title: 英國部分女性取得國會投票權
+    start: "1918-02-06"
+    place: eu.london
+    importance: 2
+    kid: 新法律先讓符合一定年齡與條件的女性投票。十年後，女性才和男性按同樣條件投票。
+    topics:
+      - thought-arts
+    people:
+      - 英國國會
+    evidence:
+      - inscription
+    sources:
+      - 英國國會 1918 年《人民代表法》與 1928 年《平等選舉權法》 https://commonslibrary.parliament.uk/research-briefings/cbp-8361/
+    status: draft
+  - id: eu.1918-gassed
+    type: work
+    title: 薩金特記錄受毒氣傷害的士兵
+    start: ~1918-08
+    place: eu.arras
+    importance: 2
+    kid: 畫家薩金特看見士兵互相扶著，就把這一幕畫成《毒氣》。作品讓人看見戰爭對身體的傷害。
+    detail: 1918 年 8 月見到救護站場景，繪畫作品在 1919 年完成。
+    topics:
+      - thought-arts
+    people:
+      - 約翰・辛格・薩金特
+    evidence:
+      - record
+    sources:
+      - 英國帝國戰爭博物館薩金特《毒氣》館藏 https://memorials.iwm.org.uk/memorial/82025
+    status: draft
+  - id: eu.1918-influenza
+    type: science
+    title: 流感大流行
+    start: ~1918-10
+    place: eu.paris
+    importance: 1
+    kid: 流感從一地傳到另一地，戰時部隊和旅客的移動使防疫更難。許多家庭在戰爭之外又面對疾病。
+    detail: 第二波於 1918 年秋季最嚴重。疾病來源未定，「西班牙流感」不是起源證據。
+    topics:
+      - tech
+    people:
+      - 各國醫護與公共衛生人員
+    evidence:
+      - record
+    sources:
+      - 美國疾病管制與預防中心〈1918 年流感大流行三波〉 https://archive.cdc.gov/www_cdc_gov/flu/pandemic-resources/1918-commemoration/three-waves.htm
+    status: draft
+  - id: eu.1919-bauhaus
+    type: belief
+    title: 包浩斯成立
+    start: 1919-04
+    place: eu.weimar
+    importance: 1
+    kid: 葛羅培斯創辦學校，讓學生一起學藝術、工藝和設計，再把這些本領用在日常物品與房屋上。
+    detail: 以 1919 年 4 月創校與綱領發布為節點。
+    topics:
+      - thought-arts
+    people:
+      - 華特・葛羅培斯
+    evidence:
+      - record
+    sources:
+      - 包浩斯檔案館〈包浩斯十四年年表〉 https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/
+    status: draft
+  - id: eu.1919-eclipse
+    type: science
+    title: 日食觀測檢驗相對論
+    start: "1919-05-29"
+    place: eu.london
+    importance: 1
+    kid: 英國研究團隊在兩地拍日食，量星光經過太陽旁時如何偏轉。結果使更多人認識愛因斯坦的理論。
+    detail: 觀測在普林西比島及巴西索布拉爾。地圖標倫敦的公布與研究協調地。
+    topics:
+      - tech
+    people:
+      - 亞瑟・愛丁頓
+      - 法蘭克・戴森
+      - 亞伯特・愛因斯坦
+    evidence:
+      - inscription
+    sources:
+      - 戴森、愛丁頓與戴維森〈1919 年 5 月 29 日日全食觀測測定光偏折〉，英國皇家學會《哲學彙刊》
+    status: draft
+  - id: eu.1920-caligari
+    type: work
+    title: 《卡里加里博士的小屋》首映
+    start: "1920-02-26"
+    place: eu.berlin
+    importance: 3
+    kid: 這部德國默片用斜斜的街道和奇特的影子，讓觀眾感受到角色眼中的不安。
+    topics:
+      - thought-arts
+    people:
+      - 羅伯特・威內
+    evidence:
+      - inscription
+    sources:
+      - 德國電影資料館《卡里加里博士的小屋》影片與首映目錄
+    status: draft
+  - id: eu.1921-rur
+    type: work
+    title: 《羅梭的萬能工人》演出
+    start: "1921-01-25"
+    place: eu.prague
+    importance: 3
+    kid: 捷克作家恰佩克寫了一齣關於人造工人的戲，讓「機器人」這個詞傳到世界各地。
+    detail: 首輪演出在 1921 年。布拉格國家劇院於 1 月 25 日首演，此處採該日。
+    topics:
+      - thought-arts
+    people:
+      - 卡雷爾・恰佩克
+    evidence:
+      - inscription
+    sources:
+      - 布拉格國家劇院《羅梭的萬能工人》演出檔案，1921 年 1 月 25 日
+    status: draft
+  - id: eu.1921-bcg
+    type: science
+    title: 卡介苗首次用在人身上
+    start: ~1921-07
+    place: eu.paris
+    importance: 2
+    kid: 法國研究人員培養疫苗，希望保護孩子免於嚴重結核病。1921 年首度在巴黎給一名嬰兒使用。
+    detail: 使用在 1921 年夏季，取約略月份。
+    topics:
+      - tech
+    people:
+      - 阿爾貝・卡爾梅特
+      - 卡米耶・介蘭
+    evidence:
+      - inscription
+    sources:
+      - 巴斯德研究院「卡介苗」百年史料
+    status: draft
+  - id: eu.1922-ulysses
+    type: work
+    title: 《尤利西斯》出版
+    start: "1922-02-02"
+    place: eu.paris
+    importance: 2
+    kid: 喬伊斯把故事放在都柏林的一天，用不同的說話方式，寫普通人看見和想到的事情。
+    topics:
+      - thought-arts
+    people:
+      - 詹姆斯・喬伊斯
+      - 席薇亞・畢奇
+    evidence:
+      - inscription
+    sources:
+      - 詹姆斯・喬伊斯《尤利西斯》，巴黎莎士比亞書店 1922 年初版
+    status: draft
+  - id: eu.1922-waste-land
+    type: work
+    title: 艾略特發表《荒原》
+    start: 1922-10
+    place: eu.london
+    importance: 3
+    kid: 艾略特在長詩裡拼接不同聲音和場景，許多讀者從中讀出戰後的不安。
+    detail: 日期採倫敦《標準》雜誌 1922 年 10 月創刊號刊期。
+    topics:
+      - thought-arts
+    people:
+      - 湯瑪斯・史登斯・艾略特
+    evidence:
+      - inscription
+    sources:
+      - 艾略特〈荒原〉，倫敦《標準》第一卷第一期，1922 年 10 月
+    status: draft
+  - id: eu.1922-bbc
+    type: invention
+    title: BBC 開始例行廣播
+    start: "1922-11-14"
+    place: eu.london
+    importance: 1
+    kid: 廣播把新聞、音樂和故事送進家裡。沒有習慣看報紙的人，也能從收音機得知消息。
+    topics:
+      - tech
+    people:
+      - 約翰・里斯
+      - BBC 廣播團隊
+    evidence:
+      - inscription
+    sources:
+      - BBC 百年館藏〈BBC 的歷史〉，1922 年 11 月、1932 年 12 月、1936 年 11 月條 https://www.bbc.com/historyofthebbc
+    status: draft
+  - id: eu.1923-insulin
+    type: science
+    title: 胰島素研究獲諾貝爾獎
+    start: "1923-12-10"
+    place: eu.stockholm
+    importance: 2
+    kid: 醫師和研究人員找到能控制血糖的方法。胰島素讓許多原本病得很重的糖尿病人能繼續生活。
+    detail: 成果主要在加拿大多倫多，本卡標示瑞典頒獎地，日期取 1923 年 12 月 10 日。
+    topics:
+      - tech
+    people:
+      - 弗雷德里克・班廷
+      - 約翰・麥克勞德
+      - 查爾斯・貝斯特
+      - 詹姆斯・科利普
+    evidence:
+      - inscription
+    sources:
+      - 諾貝爾獎基金會 1923 年生理學或醫學獎頒獎演說 https://www.nobelprize.org/prizes/medicine/1923/ceremony-speech/
+    status: draft
+  - id: eu.1924-surrealist
+    type: belief
+    title: 超現實主義宣言
+    start: "1924-10-15"
+    place: eu.paris
+    importance: 1
+    kid: 布勒東提議讓夢、想像和意外的聯想進入藝術。不同地方的藝術家開始嘗試這種創作。
+    topics:
+      - thought-arts
+    people:
+      - 安德烈・布勒東
+    evidence:
+      - record
+    sources:
+      - 安德烈・布勒東《超現實主義宣言》，1924 年巴黎初版
+    status: draft
+  - id: eu.1925-trial
+    type: work
+    title: 卡夫卡的《審判》出版
+    start: ~1925-07
+    place: eu.berlin
+    importance: 2
+    kid: 卡夫卡寫了一個人忽然被捕、卻不知道理由的故事。朋友布羅德在他去世後整理出版。
+    detail: 採 1925 年首版的書目年份，未確定出版月份。
+    topics:
+      - thought-arts
+    people:
+      - 法蘭茲・卡夫卡
+      - 馬克斯・布羅德
+    evidence:
+      - inscription
+    sources:
+      - 法蘭茲・卡夫卡《審判》，柏林施米德出版社 1925 年初版
+    status: draft
+  - id: eu.1925-quantum
+    type: science
+    title: 量子力學的新算法
+    start: "1925-07-29"
+    place: eu.gottingen
+    importance: 1
+    kid: 海森堡用新的數學方法描述原子裡看不見的變化。其他研究者一起把這套方法發展成量子力學。
+    detail: 以論文收稿日期作節點。工作部分在黑爾戈蘭島完成。
+    topics:
+      - tech
+    people:
+      - 維爾納・海森堡
+      - 馬克斯・玻恩
+      - 帕斯夸爾・約當
+    evidence:
+      - inscription
+    sources:
+      - 海森堡〈運動學與力學關係的量子理論重釋〉，《物理學期刊》33 卷，1925 年 https://doi.org/10.1007/BF01328377
+    status: draft
+  - id: eu.1926-baird
+    type: invention
+    title: 貝爾德示範電視
+    start: "1926-01-26"
+    place: eu.london
+    importance: 2
+    kid: 貝爾德向觀眾展示，活動影像可以經由訊號送到另一臺機器上，就像廣播也能看見畫面。
+    topics:
+      - tech
+    people:
+      - 約翰・羅傑・貝爾德
+    evidence:
+      - inscription
+    sources:
+      - 英國科學博物館貝爾德示範用電視接收器館藏 https://collection.sciencemuseumgroup.org.uk/objects/co34789
+    status: draft
+  - id: eu.1926-dessau
+    type: building
+    title: 德紹包浩斯校舍開幕
+    start: "1926-12-04"
+    place: eu.dessau
+    importance: 2
+    kid: 玻璃外牆把光線帶進工作室，課堂、工坊和宿舍連在一起，校舍本身也成了設計示範。
+    topics:
+      - tech
+    people:
+      - 華特・葛羅培斯
+    evidence:
+      - record
+    sources:
+      - 包浩斯檔案館〈包浩斯十四年年表〉 https://www.bauhaus.de/en/discover/article/14-years-of-bauhaus/
+    status: draft
+  - id: eu.1927-metropolis
+    type: work
+    title: 電影《大都會》首映
+    start: "1927-01-10"
+    place: eu.berlin
+    importance: 2
+    kid: 德國導演郎格想像一座高樓與機器組成的城市，裡面的工人和掌權者過著很不一樣的生活。
+    topics:
+      - thought-arts
+    people:
+      - 佛萊茲・郎格
+      - 蒂亞・馮・哈堡
+    evidence:
+      - inscription
+    sources:
+      - 德國電影資料館《大都會》影片與首映目錄
+    status: draft
+  - id: eu.1928-equal-vote
+    type: politics
+    title: 英國女性取得平等投票權
+    start: "1928-07-02"
+    place: eu.london
+    importance: 2
+    kid: 英國改變選舉規則，年滿二十一歲的女性和男性可以依相同條件投票。
+    topics:
+      - thought-arts
+    people:
+      - 英國國會
+    evidence:
+      - inscription
+    sources:
+      - 英國國會 1918 年《人民代表法》與 1928 年《平等選舉權法》 https://commonslibrary.parliament.uk/research-briefings/cbp-8361/
+    status: draft
+  - id: eu.1928-threepenny
+    type: work
+    title: 《三便士歌劇》首演
+    start: 1928-08
+    place: eu.berlin
+    importance: 3
+    kid: 布萊希特和魏爾用街頭故事加上歌曲，讓觀眾想想金錢和權力怎麼改變人的選擇。
+    detail: 首演為 8 月 31 日，格式以月登錄。
+    topics:
+      - thought-arts
+    people:
+      - 貝托爾特・布萊希特
+      - 庫爾特・魏爾
+    evidence:
+      - inscription
+    sources:
+      - 庫爾特・魏爾基金會《三便士歌劇》作品與首演檔案
+    status: draft
+  - id: eu.1928-penicillin
+    type: science
+    title: 弗萊明發現青黴素（1928）
+    start: 1928-09
+    place: eu.london
+    importance: 1
+    kid: 弗萊明看見培養皿上一塊黴菌附近沒有細菌。後來的研究者把這個發現發展成能救人的藥。
+    detail: 發現於 1928 年 9 月，正式論文 1929 年發表。9 月 28 日常被用作紀念日，紀錄不宜視為確定的實驗日。
+    topics:
+      - tech
+    people:
+      - 亞歷山大・弗萊明
+      - 霍華德・弗洛里
+      - 恩斯特・錢恩
+    evidence:
+      - inscription
+    sources:
+      - 弗萊明〈青黴菌培養物的抗菌作用〉，1929 年；諾貝爾獎基金會弗萊明、弗洛里及錢恩得獎資料 https://www.nobelprize.org/prizes/medicine/1945/summary/
+    status: draft
+  - id: eu.1929-all-quiet
+    type: work
+    title: 《西線無戰事》出版
+    start: "1929-01-29"
+    place: eu.berlin
+    importance: 1
+    kid: 雷馬克從年輕士兵的眼睛寫戰爭，讓讀者看見害怕、失去朋友和難以回到日常生活的感受。
+    detail: 1928 年先在《福斯報》連載，1929 年出版單行本。
+    topics:
+      - thought-arts
+    people:
+      - 埃里希・瑪利亞・雷馬克
+    evidence:
+      - inscription
+    sources:
+      - 雷馬克《西線無戰事》，柏林普羅皮萊恩出版社 1929 年初版
+    status: draft
+  - id: eu.1929-a-room
+    type: work
+    title: 吳爾芙出版《自己的房間》
+    start: 1929-10
+    place: eu.london
+    importance: 2
+    kid: 吳爾芙問，為什麼以前有那麼少女性能留下作品？她談到讀書的機會、自己的收入和安靜的空間。
+    detail: 單行本於 1929 年 10 月出版。地圖取英國出版地。
+    topics:
+      - thought-arts
+    people:
+      - 維吉尼亞・吳爾芙
+    evidence:
+      - inscription
+    sources:
+      - 維吉尼亞・吳爾芙《自己的房間》，倫敦霍加斯出版社 1929 年初版
+    status: draft
+  - id: eu.1930-jet-patent
+    type: invention
+    title: 惠特爾提出噴射引擎專利
+    start: "1930-01-16"
+    place: eu.london
+    importance: 3
+    kid: 惠特爾把用氣流推動飛機的構想寫成專利。他和同事花了多年，才讓引擎真正運轉。
+    detail: 專利申請為 1930 年 1 月 16 日。
+    topics:
+      - tech
+    people:
+      - 法蘭克・惠特爾
+    evidence:
+      - inscription
+    sources:
+      - 法蘭克・惠特爾英國專利第 347206 號 https://patents.google.com/patent/GB347206A/en
+    status: draft
+  - id: eu.1930-mahagonny
+    type: work
+    title: 《馬哈貢尼城的興衰》首演
+    start: "1930-03-09"
+    place: eu.leipzig
+    importance: 3
+    kid: 魏爾和布萊希特用一座虛構城市的故事，讓觀眾思考連快樂都能買賣時，會發生什麼事。
+    detail: 1930 年 3 月 9 日在萊比錫首演。
+    topics:
+      - thought-arts
+    people:
+      - 庫爾特・魏爾
+      - 貝托爾特・布萊希特
+    evidence:
+      - inscription
+    sources:
+      - 庫爾特・魏爾基金會《馬哈貢尼城的興衰》作品與首演檔案
+    status: draft
+  - id: eu.1931-persistence
+    type: work
+    title: 達利畫出《記憶的堅持》
+    start: ~1931-07
+    place: eu.cadaques
+    importance: 2
+    kid: 達利把像融化一樣的鐘放進安靜的風景，讓熟悉的東西看起來像夢一樣奇特。
+    detail: 作品館藏登記為 1931 年。取常被指為風景靈感的加泰隆尼亞海岸。
+    topics:
+      - thought-arts
+    people:
+      - 薩爾瓦多・達利
+    evidence:
+      - inscription
+    sources:
+      - 紐約現代藝術博物館《記憶的堅持》館藏 https://www.moma.org/collection/works/79018
+    status: draft
+  - id: eu.1932-neutron
+    type: science
+    title: 查兌克確認中子的存在
+    start: "1932-02-17"
+    place: eu.cambridge
+    importance: 2
+    kid: 查兌克從實驗看出，原子核裡有不帶電的粒子。研究者因此更懂得原子如何組成。
+    detail: 以〈中子可能存在〉論文的署日計，刊出於 2 月 27 日。
+    topics:
+      - tech
+    people:
+      - 詹姆斯・查兌克
+    evidence:
+      - inscription
+    sources:
+      - 查兌克〈中子可能存在〉，《自然》129 卷，1932 年 https://doi.org/10.1038/129312a0
+    status: draft
+  - id: eu.1932-empire-service
+    type: invention
+    title: BBC 開始海外廣播
+    start: "1932-12-19"
+    place: eu.london
+    importance: 3
+    kid: BBC 用短波把廣播傳到遠方。不同地方的聽眾可以在相隔很遠的情況下聽到同一節目。
+    topics:
+      - tech
+    people:
+      - BBC 海外廣播團隊
+    evidence:
+      - inscription
+    sources:
+      - BBC 百年館藏〈BBC 的歷史〉，1922 年 11 月、1932 年 12 月、1936 年 11 月條 https://www.bbc.com/historyofthebbc
+    status: draft
+  - id: eu.1933-book-burning
+    type: politics
+    title: 納粹支持的焚書行動
+    start: "1933-05-10"
+    place: eu.berlin
+    importance: 2
+    kid: 受納粹支持的學生組織把不合政權想法的書拿去燒。被排斥的作者包括猶太作家和反對者。
+    topics:
+      - thought-arts
+    people:
+      - 德國學生組織
+      - 約瑟夫・戈培爾
+    evidence:
+      - record
+    sources:
+      - 美國大屠殺紀念館〈焚書〉 https://encyclopedia.ushmm.org/content/en/article/book-burning
+    status: draft
+  - id: eu.1935-radar
+    type: invention
+    title: 英國進行雷達驗證實驗
+    start: "1935-02-26"
+    place: eu.daventry
+    importance: 2
+    kid: 研究人員用無線電回波發現遠處的飛機，幫助地面在看見飛機前先知道它來了。
+    topics:
+      - tech
+    people:
+      - 羅伯特・華生－瓦特
+      - 阿諾德・威爾金斯
+    evidence:
+      - record
+    sources:
+      - 英國科學博物館華生－瓦特 1935 年雷達設備館藏 https://collection.sciencemuseumgroup.org.uk/objects/co35028/
+    status: draft
+  - id: eu.1936-peter-wolf
+    type: work
+    title: 《彼得與狼》首次演出
+    start: "1936-05-02"
+    place: eu.moscow
+    importance: 3
+    kid: 浦羅柯菲夫讓不同樂器代表不同角色，孩子聽音樂就能分辨故事裡的彼得、鳥和狼。
+    detail: 採作品目錄所載 1936 年 5 月 2 日莫斯科首演。
+    topics:
+      - thought-arts
+    people:
+      - 謝爾蓋・浦羅柯菲夫
+    evidence:
+      - inscription
+    sources:
+      - 浦羅柯菲夫《彼得與狼》作品 67；浦羅柯菲夫檔案館作品與首演資料
+    status: draft
+  - id: eu.1936-blood-bank
+    type: science
+    title: 西班牙內戰中的輸血服務
+    start: ~1936-09
+    place: eu.barcelona
+    importance: 3
+    kid: 醫護團隊把捐來的血保存並送到前線附近，讓更多傷患能及時輸血。
+    detail: 巴塞隆納輸血服務於 1936 年夏末開始組織，地圖取約 1936 年 9 月。
+    topics:
+      - tech
+    people:
+      - 弗雷德里克・杜蘭・霍爾達
+    evidence:
+      - inscription
+    sources:
+      - 琳達・帕卡德〈西班牙內戰的輸血〉，《輸血醫學評論》；加泰隆尼亞醫學史博物館杜蘭・霍爾達檔案
+    status: draft
+  - id: eu.1936-tv-service
+    type: invention
+    title: BBC 開辦定期電視播送
+    start: "1936-11-02"
+    place: eu.london
+    importance: 2
+    kid: 倫敦開始定時播出電視節目。家裡有電視的人可以接收到現場表演和新聞畫面。
+    topics:
+      - tech
+    people:
+      - BBC 電視團隊
+    evidence:
+      - inscription
+    sources:
+      - BBC 百年館藏〈BBC 的歷史〉，1922 年 11 月、1932 年 12 月、1936 年 11 月條 https://www.bbc.com/historyofthebbc
+    status: draft
+  - id: eu.1937-guernica
+    type: work
+    title: 畢卡索畫出《格爾尼卡》
+    start: "1937-05-01"
+    end: "1937-06-04"
+    place: eu.paris
+    importance: 1
+    kid: 西班牙小鎮遭轟炸後，畢卡索在巴黎畫出驚慌的人與動物，把平民的痛苦帶到世界眼前。
+    detail: 5 月 1 日開始草圖，朵拉・瑪爾以照片記錄創作。畫作後在巴黎博覽會西班牙館展出。
+    topics:
+      - thought-arts
+    people:
+      - 巴勃羅・畢卡索
+      - 朵拉・瑪爾
+    evidence:
+      - inscription
+    sources:
+      - 索菲亞王后國家藝術中心《重讀格爾尼卡》藝術品及創作年表 https://guernica.museoreinasofia.es/en
+    status: draft
+  - id: eu.1938-fission
+    type: science
+    title: 核分裂的發現（1938）
+    start: "1938-12-22"
+    end: "1939-01-16"
+    place: eu.berlin
+    importance: 1
+    kid: 哈恩與史特拉斯曼在實驗中發現奇怪的產物，麥特納和弗里施解釋，那是重原子核分裂了。
+    detail: 12 月 22 日為德國實驗論文收件，1939 年 1 月 16 日為理論解釋收稿。麥特納當時流亡瑞典。
+    topics:
+      - tech
+    people:
+      - 奧托・哈恩
+      - 弗里茨・史特拉斯曼
+      - 莉澤・麥特納
+      - 奧托・弗里施
+    evidence:
+      - inscription
+    sources:
+      - 哈恩與史特拉斯曼〈受中子照射的鈾所生成的鹼土金屬〉，1939 年；麥特納與弗里施〈中子造成的鈾分裂〉，1939 年 https://doi.org/10.1038/143239a0
+    status: draft
+  - id: eu.1939-polish-enigma
+    type: invention
+    title: 波蘭分享解讀恩尼格瑪的成果
+    start: "1939-07-25"
+    place: eu.warsaw
+    importance: 2
+    kid: 波蘭數學家在戰爭前已讀出部分德軍密碼。他們把成果分享給英國和法國，讓研究能接著做下去。
+    detail: 會議在華沙近郊皮雷一帶，7 月 25 日起進行。
+    topics:
+      - tech
+    people:
+      - 馬里安・雷耶夫斯基
+      - 耶日・魯日茨基
+      - 亨里克・齊加爾斯基
+    evidence:
+      - record
+    sources:
+      - 布萊切利園〈波蘭密碼破譯者〉博物館研究檔案 https://bletchleypark.org.uk/
+    status: draft
+  - id: eu.1939-heinkel
+    type: invention
+    title: 噴射飛機首次飛行
+    start: "1939-08-27"
+    place: eu.rostock
+    importance: 2
+    kid: 一架用噴射引擎推動的試驗飛機在德國飛上天。這種引擎後來改變了長途飛行。
+    topics:
+      - tech
+    people:
+      - 漢斯・馮・奧海因
+      - 埃里希・瓦西茨
+    evidence:
+      - record
+    sources:
+      - 德意志博物館亨克爾 He 178 與早期噴射飛行資料
+    status: draft
+  - id: eu.1940-turing
+    type: invention
+    title: 圖靈等人協作解讀密碼
+    start: 1940-03
+    place: eu.bletchley-park
+    importance: 2
+    kid: 圖靈和同事用機器協助檢查許多密碼組合，再由團隊判讀訊息。工作建立在波蘭研究者的成果上。
+    detail: 1940 年 3 月第一臺英國 Bombe 運作，日分資料有差故按月。卡片只呈現歷史與協作。
+    topics:
+      - tech
+    people:
+      - 艾倫・圖靈
+      - 戈登・韋爾奇曼
+      - 哈羅德・基恩
+    evidence:
+      - record
+    sources:
+      - 布萊切利園「圖靈與 Bombe」館藏及英國科學博物館圖靈展覽 https://bletchleypark.org.uk/
+    status: draft
+  - id: eu.1941-penicillin-trial
+    type: science
+    title: 牛津團隊以青黴素治療病人
+    start: "1941-02-12"
+    place: eu.oxford
+    importance: 2
+    kid: 研究團隊把青黴素做成可用的藥，開始治療嚴重感染的病人。藥量有限，後來才有大量生產。
+    topics:
+      - tech
+    people:
+      - 霍華德・弗洛里
+      - 恩斯特・錢恩
+      - 諾曼・希特利
+    evidence:
+      - inscription
+    sources:
+      - 弗萊明〈青黴菌培養物的抗菌作用〉，1929 年；諾貝爾獎基金會弗萊明、弗洛里及錢恩得獎資料 https://www.nobelprize.org/prizes/medicine/1945/summary/
+    status: draft
+  - id: eu.1942-anne-diary
+    type: work
+    title: 安妮・法蘭克寫日記
+    start: "1942-06-12"
+    end: "1944-08-01"
+    place: eu.amsterdam
+    importance: 1
+    kid: 安妮收到一本日記，寫下躲避納粹迫害時的日常、爭吵和夢想。這些頁面在戰後被保存並出版。
+    detail: 6 月 12 日十三歲生日收到日記，7 月 6 日躲進密室。8 月 1 日最後一篇，1947 年初版。
+    topics:
+      - thought-arts
+    people:
+      - 安妮・法蘭克
+    evidence:
+      - inscription
+    sources:
+      - 安妮・法蘭克之家〈安妮・法蘭克日記〉 https://research.annefrank.org/en/onderwerpen/77e2d1df-a034-4a82-88b2-2a5ab0bb9471/
+    status: draft
+  - id: eu.1943-white-rose
+    type: belief
+    title: 白玫瑰成員因反抗納粹遇害
+    start: "1943-02-22"
+    place: eu.munich
+    importance: 2
+    kid: 慕尼黑學生散發傳單，呼籲人們反對納粹暴行。當局逮捕並殺害數名成員，傳單仍傳到了別處。
+    topics:
+      - thought-arts
+    people:
+      - 蘇菲・蕭爾
+      - 漢斯・蕭爾
+      - 克里斯多福・普羅布斯特
+    evidence:
+      - record
+    sources:
+      - 白玫瑰基金會 1943 年傳單、審判與處決檔案 https://www.weisse-rose-stiftung.de/
+    status: draft
+  - id: eu.1943-little-prince
+    type: work
+    title: 《小王子》出版
+    start: "1943-04-06"
+    place: eu.lyon
+    importance: 1
+    kid: 聖艾修伯里用一個離開小星球的孩子，寫下友誼、想念，以及怎麼照顧自己重視的人。
+    detail: 在紐約出版法、英語版本。地圖標作者出生地里昂。部分書目僅標 4 月。
+    topics:
+      - thought-arts
+    people:
+      - 安托萬・德・聖艾修伯里
+    evidence:
+      - inscription
+    sources:
+      - 聖艾修伯里《小王子》，紐約雷納爾與希區考克出版社 1943 年初版；摩根圖書館手稿展
+    status: draft
+  - id: eu.1944-colossus
+    type: invention
+    title: 巨像電腦投入工作
+    start: 1944-02
+    place: eu.bletchley-park
+    importance: 2
+    kid: 工程師用電子元件做出能快速處理訊息的機器。它幫忙判讀戰時密碼，也留下早期電腦的經驗。
+    detail: 第一臺於 1944 年 2 月起投入工作，依博物館資料按月。
+    topics:
+      - tech
+    people:
+      - 湯米・佛勞爾斯
+      - 馬克斯・紐曼
+    evidence:
+      - record
+    sources:
+      - 英國國家電腦博物館〈巨像電腦〉 https://www.tnmoc.org/colossus
+    status: draft
+  - id: eu.1944-v2
+    type: invention
+    title: V-2 火箭襲擊城市
+    start: "1944-09-08"
+    place: eu.london
+    importance: 3
+    kid: 德國向倫敦和巴黎附近發射火箭，造成居民傷亡。火箭的生產也使用集中營囚犯的強迫勞動。
+    detail: 只呈現歷史影響。襲擊地與生產地分開。
+    topics:
+      - tech
+    people:
+      - 德國軍方
+      - 遭強迫勞動的囚犯
+    evidence:
+      - record
+    sources:
+      - 英國帝國戰爭博物館 V-2 襲擊史料；美國大屠殺紀念館〈多拉－米特爾堡〉 https://encyclopedia.ushmm.org/content/en/article/dora-mittelbau
+    status: draft

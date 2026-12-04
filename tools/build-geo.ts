@@ -35,6 +35,8 @@ type Pt = { coord: [number, number]; conf?: string; src?: string };
 type Unit = {
   id: string; name: string; zhou: string; seat: string; anchors?: string[];
   frontier?: boolean; aliases?: { name: string; note?: string }[];
+  /** 這一格種子點的影響半徑（度），省略時用 map.seed_radius；例如孤立的殖民城市要比周圍小 */
+  radius?: number;
 };
 
 const readYaml = <T>(p: string) => yaml.load(fs.readFileSync(path.join(ROOT, p), 'utf8')) as T;
@@ -126,7 +128,7 @@ function buildUnitSet(set: string) {
   LAND_BBOX = cfg.base_bbox;
   KX = Math.cos((cfg.units_lat * Math.PI) / 180);
   RADIUS = cfg.seed_radius;
-  const unitsDoc = readYaml<{ units: Unit[] }>(`data/geo/${set}-units.yaml`);
+  const unitsDoc = readYaml<{ units: Unit[]; blanks?: [number, number][] }>(`data/geo/${set}-units.yaml`);
   const auto = readYaml<{ points: Record<string, Pt> }>(`data/geo/${set}-points.yaml`).points;
   const manualFile = `data/geo/${set}-points-manual.yaml`;
   const manual = fs.existsSync(path.join(ROOT, manualFile)) ? readYaml<{ points: Record<string, Pt> }>(manualFile).points : {};
@@ -140,22 +142,24 @@ function buildUnitSet(set: string) {
   };
 
   // 1. 種子點
-  const seeds: { unit: string; coord: [number, number]; isSeat: boolean }[] = [];
+  const seeds: { unit: string; coord: [number, number]; isSeat: boolean; radius?: number }[] = [];
   const warnings: string[] = [];
   const seats: Record<string, [number, number]> = {};
   for (const u of unitsDoc.units) {
     const seat = lookup(u.zhou, u.seat);
     if (!seat) { warnings.push(`缺治所座標：${u.name} ${u.seat}`); continue; }
     seats[u.id] = seat.coord;
-    seeds.push({ unit: u.id, coord: seat.coord, isSeat: true });
+    seeds.push({ unit: u.id, coord: seat.coord, isSeat: true, radius: u.radius });
     for (const a of u.anchors ?? []) {
       const p = lookup(u.zhou, a);
       if (!p) { warnings.push(`略過屬縣（無座標）：${u.name} ${a}`); continue; }
       const d = Math.hypot((p.coord[0] - seat.coord[0]) * KX, p.coord[1] - seat.coord[1]);
       if (d > RADIUS * 4) warnings.push(`屬縣距治所過遠（${d.toFixed(1)}°），可能消歧義錯誤：${u.name} ${a}`);
-      seeds.push({ unit: u.id, coord: p.coord, isSeat: false });
+      seeds.push({ unit: u.id, coord: p.coord, isSeat: false, radius: u.radius });
     }
   }
+  // 留白點（blanks:）：沙漠、荒原的種子，擋住旁邊的格子往裡長；自己不成格，只露出地色
+  for (const c of unitsDoc.blanks ?? []) seeds.push({ unit: '', coord: c, isSeat: false });
   // 同座標去重（同城不同名），避免 Voronoi 退化
   const seen = new Set<string>();
   const uniq = seeds.filter((s) => {
@@ -172,10 +176,11 @@ function buildUnitSet(set: string) {
   // 3. 每格 ∩ 圓，依郡收集
   const byUnit = new Map<string, Polygon[]>();
   uniq.forEach((s, i) => {
+    if (!s.unit) return;
     const cell = vor.cellPolygon(i);
     if (!cell) return;
     const ring: Ring = cell.map(([x, y]) => [x / KX, y] as [number, number]);
-    const r = s.isSeat ? RADIUS * 1.1 : RADIUS;
+    const r = (s.radius ?? RADIUS) * (s.isSeat ? 1.1 : 1);
     const clipped = polygonClipping.intersection([ring], [circle(s.coord, r)]);
     const arr = byUnit.get(s.unit) ?? [];
     for (const p of clipped) arr.push(p);
@@ -209,8 +214,8 @@ function buildUnitSet(set: string) {
   write(`public/data/geo/${set}.json`, unitsTopo);
 
   // 5. 底圖：陸地、湖泊、河流
-  const lakes = filterLakes();
-  const rivers = filterRivers();
+  const lakes = filterLakes(cfg.skip_lakes);
+  const rivers = filterRivers(set);
   rivers.features.push(...manualRivers(set));
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
   let baseTopo: any = topology({
@@ -246,8 +251,10 @@ function inBbox(g: GeoJSON.Geometry) {
   return cs.some(([x, y]) => x >= BBOX[0] && x <= BBOX[2] && y >= BBOX[1] && y <= BBOX[3]);
 }
 
-// 河流白名單：Natural Earth 名稱 → 古名、等級（1 大河 2 支流）
-const RIVERS: Record<string, { zh: string; rank: number; lonMax?: number }> = {
+// 預設的河流白名單（中國）：Natural Earth 名稱 → 古名、等級（1 大河 2 支流）
+// 其他地區在 data/geo/<單元集>-rivers.yaml 的 natural_earth: 自己列，會整份取代這張表
+type RiverPick = { zh: string; rank: number; lonMax?: number };
+const RIVERS: Record<string, RiverPick> = {
   'Huang': { zh: '河水', rank: 1 },
   'Chang Jiang': { zh: '江水', rank: 1 },
   'Yangtze': { zh: '江水', rank: 1 },
@@ -277,11 +284,25 @@ const RIVERS: Record<string, { zh: string; rank: number; lonMax?: number }> = {
   'Fuchun': { zh: '浙江', rank: 3 },
 };
 
-function filterRivers(): GeoJSON.FeatureCollection {
+type RiversDoc = {
+  natural_earth?: Record<string, { name: string; rank?: number }>;
+  rivers?: { name: string; rank?: number; coords: [number, number][] }[];
+};
+const riversDoc = (set: string): RiversDoc => {
+  const rel = `data/geo/${set}-rivers.yaml`;
+  return fs.existsSync(path.join(ROOT, rel)) ? readYaml<RiversDoc>(rel) ?? {} : {};
+};
+
+function filterRivers(set: string): GeoJSON.FeatureCollection {
+  const own = riversDoc(set).natural_earth;
+  const picks: Record<string, RiverPick> = own
+    ? Object.fromEntries(Object.entries(own).map(([k, v]) => [k, { zh: v.name, rank: v.rank ?? 2 }]))
+    : RIVERS;
+  const found = new Set<string>();
   const gj = JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_10m_rivers_lake_centerlines.geojson'), 'utf8'));
   const features = gj.features.filter((f: GeoJSON.Feature) => {
     const name = (f.properties as { name?: string })?.name;
-    const r = name ? RIVERS[name] : undefined;
+    const r = name && Object.hasOwn(picks, name) ? picks[name] : undefined;
     if (!r || !f.geometry || !inBbox(f.geometry)) return false;
     if (r.lonMax) {
       const first = (f.geometry as GeoJSON.LineString).coordinates?.[0];
@@ -291,29 +312,31 @@ function filterRivers(): GeoJSON.FeatureCollection {
     return true;
   }).map((f: GeoJSON.Feature) => {
     const name = (f.properties as { name: string }).name;
-    return { type: 'Feature', properties: { name: RIVERS[name].zh, rank: RIVERS[name].rank }, geometry: f.geometry };
+    found.add(name);
+    return { type: 'Feature', properties: { name: picks[name].zh, rank: picks[name].rank }, geometry: f.geometry };
   });
+  if (own) for (const k of Object.keys(own)) if (!found.has(k)) console.warn(`data/geo/${set}-rivers.yaml：Natural Earth 在這個範圍沒有河流 ${k}`);
   return { type: 'FeatureCollection', features };
 }
 
 /**
  * 手繪河道（data/geo/<單元集>-rivers.yaml，選填）：Natural Earth 沒有的河（例如臺灣各溪）。
  *   rivers: [{ name, rank: 1 大河 | 2 支流 | 3 小河, coords: [[經, 緯], …], sources }]
+ * 同一個檔案的 natural_earth: { <Natural Earth 河名>: { name, rank } } 指定要用哪些現成河流（見 filterRivers）
  */
 function manualRivers(set: string): GeoJSON.Feature[] {
   const rel = `data/geo/${set}-rivers.yaml`;
-  if (!fs.existsSync(path.join(ROOT, rel))) return [];
-  const doc = readYaml<{ rivers?: { name: string; rank?: number; coords: [number, number][] }[] }>(rel);
-  return (doc.rivers ?? []).map((r) => {
+  return (riversDoc(set).rivers ?? []).map((r) => {
     if (!Array.isArray(r.coords) || r.coords.length < 2) throw new Error(`${rel} ${r.name}: coords 至少要兩個點`);
     return { type: 'Feature', properties: { name: r.name, rank: r.rank ?? 2 }, geometry: { type: 'LineString', coordinates: r.coords } };
   });
 }
 
-function filterLakes(): GeoJSON.FeatureCollection {
+function filterLakes(skip: string[]): GeoJSON.FeatureCollection {
   const gj = JSON.parse(fs.readFileSync(path.join(ROOT, 'raw/ne/ne_10m_lakes.geojson'), 'utf8'));
   const features = gj.features.filter((f: GeoJSON.Feature) => {
-    const p = f.properties as { scalerank?: number };
+    const p = f.properties as { scalerank?: number; name?: string; featurecla?: string };
+    if (skip.includes(p.name ?? '') || skip.includes(p.featurecla ?? '')) return false;
     return f.geometry && inBbox(f.geometry) && (p.scalerank ?? 9) <= 4;
   }).map((f: GeoJSON.Feature) => ({ type: 'Feature', properties: {}, geometry: f.geometry }));
   return { type: 'FeatureCollection', features };

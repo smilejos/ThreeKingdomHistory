@@ -1,0 +1,795 @@
+# Pleiades（CC BY 3.0）以 pid 查地點。Natural Earth 城市（公有領域）以 ne_id 查代表點。
+# 經緯度四捨五入至 0.001 度。信度評估用於定位。
+points:
+  "馬其頓/Dyrrachium": {coord: [19.447,41.316], src: "pleiades", pid: 481818, title: "Dyrr(h)achium/Epidamnos", conf: "high"}
+  "馬其頓/Apollonia": {coord: [19.469,40.72], src: "pleiades", pid: 481728, title: "Apollonia", conf: "high"}
+  "馬其頓/Byllis": {coord: [19.738,40.541], src: "pleiades", pid: 481777, title: "Byllis", conf: "high"}
+  "馬其頓/Buthrotum": {coord: [20.021,39.746], src: "pleiades", pid: 530824, title: "Bouthroton", conf: "high"}
+  "馬其頓/Antigoneia": {coord: [20.219,40.053], src: "pleiades", pid: 481722, title: "Antigoneia", conf: "high"}
+  "馬其頓/Actium": {coord: [20.766,38.954], src: "pleiades", pid: 530771, title: "Actium", conf: "high"}
+  "馬其頓/Nicopolis": {coord: [20.736,39.016], src: "pleiades", pid: 531013, title: "Nicopolis", conf: "high"}
+  "馬其頓/Kassope": {coord: [20.676,39.145], src: "pleiades", pid: 530922, title: "Kassope", conf: "high"}
+  "馬其頓/Lychnidus": {coord: [20.794,41.115], src: "pleiades", pid: 481900, title: "Lychnidos", conf: "high"}
+  "馬其頓/Heraclea": {coord: [21.342,41.011], src: "pleiades", pid: 481861, title: "Herakleia", conf: "high"}
+  "馬其頓/Stobi": {coord: [21.974,41.552], src: "pleiades", pid: 491731, title: "Stobi", conf: "high"}
+  "馬其頓/Bargala": {coord: [22.268,41.801], src: "pleiades", pid: 491538, title: "Bargala", conf: "high"}
+  "馬其頓/Pella": {coord: [22.518,40.754], src: "pleiades", pid: 491687, title: "Pella/Diokletianoupolis", conf: "high"}
+  "馬其頓/Beroia": {coord: [22.201,40.522], src: "pleiades", pid: 491546, title: "Ber(r)oia", conf: "high"}
+  "馬其頓/Edessa": {coord: [22.054,40.8], src: "pleiades", pid: 491585, title: "Edessa (Macedonia)", conf: "high"}
+  "馬其頓/Thessalonica": {coord: [22.953,40.628], src: "pleiades", pid: 491741, title: "Thessalonica", conf: "high"}
+  "馬其頓/Philippi": {coord: [24.285,41.013], src: "pleiades", pid: 501482, title: "Krenides/Philippi/Col. Augusta Iulia Philippensis", conf: "high"}
+  "馬其頓/Neapolis": {coord: [24.414,40.934], src: "pleiades", pid: 501523, title: "Neapolis (Kavalla)", conf: "high"}
+  "馬其頓/薩索斯海峽北岸": {coord: [24.592,40.971], src: "pleiades", pid: 501569, title: "Pistyros", conf: "high"}
+  "馬其頓/Larisa": {coord: [22.412,39.64], src: "pleiades", pid: 542465599, title: "Second ancient theater, Larisa", conf: "high"}
+  "馬其頓/Tricca": {coord: [21.783,39.569], src: "pleiades", pid: 541163, title: "Trikka", conf: "high"}
+  "馬其頓/Aigai": {coord: [22.322,40.48], src: "pleiades", pid: 491512, title: "Aigeai", conf: "high"}
+  "馬其頓/Aiane": {coord: [21.821,40.165], src: "pleiades", pid: 491511, title: "Aiane", conf: "high"}
+  "馬其頓/Pydna": {coord: [22.615,40.398], src: "pleiades", pid: 491703, title: "Pydna", conf: "high"}
+  "馬其頓/Dion": {coord: [22.491,40.176], src: "pleiades", pid: 491572, title: "Dion", conf: "high"}
+  "馬其頓/Stuberra": {coord: [21.397,41.244], src: "pleiades", pid: 482008, title: "Stuberra", conf: "high"}
+  "馬其頓/Olynthus": {coord: [23.354,40.295], src: "pleiades", pid: 491678, title: "Olynthos", conf: "high"}
+  "馬其頓/Potidaea": {coord: [23.328,40.194], src: "pleiades", pid: 491701, title: "Poteidaia/Kassandreia", conf: "high"}
+  "馬其頓/Dodona": {coord: [20.788,39.546], src: "pleiades", pid: 530843, title: "Dodona (Epirus)", conf: "high"}
+  "馬其頓/Aiginion": {coord: [21.363,39.828], src: "pleiades", pid: 530787, title: "Aiginion", conf: "high"}
+  "馬其頓/Ambracia": {coord: [20.99,39.155], src: "pleiades", pid: 530794, title: "Ambracia", conf: "high"}
+  "馬其頓/Scodra": {coord: [19.513,42.06], src: "pleiades", pid: 481986, title: "Scodra", conf: "high"}
+  "馬其頓/Olcinium": {coord: [19.224,41.93], src: "pleiades", pid: 481931, title: "Olcinium/Vicinium", conf: "high"}
+  "馬其頓/Ulpiana": {coord: [21.175,42.597], src: "pleiades", pid: 482027, title: "Ulpiana", conf: "high"}
+  "馬其頓/Amphipolis": {coord: [23.842,40.826], src: "pleiades", pid: 501347, title: "Amphipolis", conf: "high"}
+  "馬其頓/Corcyra": {coord: [19.907,39.608], src: "pleiades", pid: 530834, title: "Corcyra (settlement)", conf: "high"}
+  "馬其頓/Lissus": {coord: [19.644,41.783], src: "pleiades", pid: 481896, title: "Lissus", conf: "high"}
+  "馬其頓/Meteon": {coord: [19.362,42.473], src: "pleiades", pid: 481914, title: "Meteon", conf: "high"}
+  "希臘/Naupactus": {coord: [21.831,38.4], src: "pleiades", pid: 540960, title: "Naupactus", conf: "high"}
+  "希臘/Delphi": {coord: [22.501,38.482], src: "pleiades", pid: 540726, title: "Delphi", conf: "high"}
+  "希臘/Amphissa": {coord: [22.374,38.518], src: "pleiades", pid: 540630, title: "Amphissa", conf: "high"}
+  "希臘/Thebae": {coord: [23.318,38.32], src: "pleiades", pid: 541138, title: "Thebai/Thebae", conf: "high"}
+  "希臘/Orchomenus": {coord: [22.975,38.493], src: "pleiades", pid: 540987, title: "Orchomenos/Orchomenus (Boeotia)", conf: "high"}
+  "希臘/Thespiai": {coord: [23.152,38.295], src: "pleiades", pid: 541141, title: "Thespiai", conf: "high"}
+  "希臘/Athenae": {coord: [23.724,37.972], src: "pleiades", pid: 579885, title: "Athenae", conf: "medium"}
+  "希臘/Aegina": {coord: [23.489,37.735], src: "pleiades", pid: 579844, title: "Aegina (island)", conf: "high"}
+  "希臘/Corinthus": {coord: [22.879,37.906], src: "pleiades", pid: 570182, title: "Corinthus/Korinthos", conf: "high"}
+  "希臘/Epidauros": {coord: [23.16,37.633], src: "pleiades", pid: 570228, title: "Epidauros", conf: "high"}
+  "希臘/Sicyon": {coord: [22.712,37.984], src: "pleiades", pid: 570668, title: "Sicyon/Demetrias", conf: "high"}
+  "希臘/Patrae": {coord: [21.739,38.243], src: "pleiades", pid: 570567, title: "Patra(e)", conf: "high"}
+  "希臘/Olympia": {coord: [21.63,37.639], src: "pleiades", pid: 584889481, title: "Temple of Hera, Olympia", conf: "high"}
+  "希臘/Sparta": {coord: [22.425,37.082], src: "pleiades", pid: 570685, title: "Sparta", conf: "high"}
+  "希臘/Kythera": {coord: [23.029,36.23], src: "pleiades", pid: 570400, title: "Kythera (settlement)", conf: "high"}
+  "希臘/Pharsalus": {coord: [22.388,39.288], src: "pleiades", pid: 541042, title: "Pharsalus", conf: "high"}
+  "希臘/Demetrias": {coord: [22.924,39.343], src: "pleiades", pid: 540730, title: "Demetrias (Magnesian)", conf: "high"}
+  "希臘/Thermum": {coord: [21.668,38.559], src: "pleiades", pid: 541139, title: "Thermon", conf: "high"}
+  "希臘/Lamia": {coord: [22.443,38.903], src: "pleiades", pid: 540902, title: "Lamia", conf: "high"}
+  "希臘/Stratos": {coord: [21.319,38.672], src: "pleiades", pid: 531104, title: "Stratos", conf: "high"}
+  "希臘/Same": {coord: [20.648,38.251], src: "pleiades", pid: 531093, title: "Same/Samos (settlement)", conf: "high"}
+  "希臘/Chalcis": {coord: [23.622,38.457], src: "pleiades", pid: 540703, title: "Chalcis (Euboea)", conf: "high"}
+  "希臘/Eretria": {coord: [23.795,38.4], src: "pleiades", pid: 579925, title: "Eretria (Euboea)", conf: "high"}
+  "希臘/Carystus": {coord: [24.431,38.035], src: "pleiades", pid: 570336, title: "Karystos", conf: "high"}
+  "希臘/Megara": {coord: [23.34,37.985], src: "pleiades", pid: 570468, title: "Megara", conf: "high"}
+  "希臘/Argos": {coord: [22.72,37.631], src: "pleiades", pid: 570106, title: "Argos", conf: "high"}
+  "希臘/Mantineia": {coord: [22.393,37.617], src: "pleiades", pid: 570459, title: "Mantineia/Antigoneia", conf: "high"}
+  "希臘/Aigion": {coord: [22.082,38.253], src: "pleiades", pid: 570049, title: "Aigion", conf: "high"}
+  "希臘/Elis": {coord: [21.374,37.891], src: "pleiades", pid: 570220, title: "Elis (city)", conf: "high"}
+  "希臘/Zacynthus": {coord: [20.895,37.791], src: "pleiades", pid: 531154, title: "Zakythos/Zacynthus (settlement)", conf: "high"}
+  "希臘/Megalopolis": {coord: [22.126,37.414], src: "pleiades", pid: 570467, title: "Megalopolis", conf: "high"}
+  "希臘/Tegea": {coord: [22.421,37.455], src: "pleiades", pid: 570707, title: "Tegea", conf: "high"}
+  "希臘/Messene": {coord: [21.92,37.175], src: "pleiades", pid: 570479, title: "Messene", conf: "high"}
+  "愛琴海/Naxos": {coord: [25.378,37.104], src: "pleiades", pid: 599821, title: "Naxos (settlement)", conf: "high"}
+  "愛琴海/Paros": {coord: [25.151,37.086], src: "pleiades", pid: 599867, title: "Paros (settlement)", conf: "high"}
+  "愛琴海/Andros": {coord: [24.826,37.816], src: "pleiades", pid: 589692, title: "Andros (settlement)", conf: "high"}
+  "愛琴海/Delos": {coord: [25.268,37.397], src: "pleiades", pid: 599587, title: "Delos (settlement)", conf: "high"}
+  "愛琴海/Thera": {coord: [25.478,36.363], src: "pleiades", pid: 599971, title: "Thera (settlement)", conf: "high"}
+  "愛琴海/Gortyna": {coord: [24.947,35.062], src: "pleiades", pid: 589796, title: "Gortyn(a)", conf: "high"}
+  "愛琴海/Rhodos": {coord: [28.228,36.443], src: "pleiades", pid: 590030, title: "Rhodos (settlement)", conf: "high"}
+  "愛琴海/Lindos": {coord: [28.088,36.091], src: "pleiades", pid: 589913, title: "Lindos", conf: "high"}
+  "愛琴海/Karpathos": {coord: [27.16,35.597], src: "pleiades", pid: 589841, title: "Karpathos (island)", conf: "high"}
+  "愛琴海/Hephaistia": {coord: [25.318,39.965], src: "pleiades", pid: 550569, title: "Hephaistia", conf: "high"}
+  "愛琴海/Thasos": {coord: [24.718,40.782], src: "pleiades", pid: 501634, title: "Thasos (settlement)", conf: "high"}
+  "愛琴海/Samothrace": {coord: [25.534,40.502], src: "pleiades", pid: 501596, title: "Samothrace (settlement)", conf: "high"}
+  "愛琴海/Cnossus": {coord: [25.163,35.298], src: "pleiades", pid: 589872, title: "Knosos/Col. Iulia Nobilis Cnosos", conf: "high"}
+  "愛琴海/Lyttos": {coord: [25.368,35.208], src: "pleiades", pid: 589918, title: "Lyktos", conf: "high"}
+  "愛琴海/Cydonia": {coord: [24.019,35.516], src: "pleiades", pid: 589886, title: "Kydonia", conf: "high"}
+  "愛琴海/Mytilene": {coord: [26.547,39.11], src: "pleiades", pid: 550763, title: "Mytilene", conf: "high"}
+  "愛琴海/Chios": {coord: [26.133,38.372], src: "pleiades", pid: 550496, title: "Chios (settlement)", conf: "high"}
+  "愛琴海/Samos": {coord: [26.944,37.688], src: "pleiades", pid: 599925, title: "Samos (settlement)", conf: "high"}
+  "愛琴海/Kos": {coord: [27.29,36.894], src: "pleiades", pid: 599728, title: "Kos (settlement)", conf: "high"}
+  "色雷斯/Philippopolis": {coord: [24.749,42.146], src: "pleiades", pid: 216927, title: "Philippopolis/Trimontium", conf: "high"}
+  "色雷斯/Augusta Traiana": {coord: [25.625,42.425], src: "pleiades", pid: 216731, title: "Beroe/Augusta Traiana", conf: "high"}
+  "色雷斯/Seuthopolis": {coord: [25.363,42.612], src: "pleiades", pid: 216981, title: "Seuthopolis", conf: "high"}
+  "色雷斯/Hadrianopolis": {coord: [26.563,41.676], src: "pleiades", pid: 501428, title: "Hadrianoupolis", conf: "high"}
+  "色雷斯/Kabyle": {coord: [26.483,42.55], src: "pleiades", pid: 216859, title: "Kabyle", conf: "high"}
+  "色雷斯/Anchialus": {coord: [27.641,42.556], src: "pleiades", pid: 216702, title: "Anchialus", conf: "high"}
+  "色雷斯/Apollonia": {coord: [27.694,42.42], src: "pleiades", pid: 216706, title: "Apollonia Pontica/Sozopolis", conf: "high"}
+  "色雷斯/Aenus": {coord: [26.086,40.725], src: "pleiades", pid: 501337, title: "Ainos", conf: "high"}
+  "色雷斯/Maroneia": {coord: [25.511,40.874], src: "pleiades", pid: 501507, title: "Maroneia", conf: "high"}
+  "色雷斯/Perinthus": {coord: [27.953,40.971], src: "pleiades", pid: 511357, title: "Perinthus/Heraclea", conf: "high"}
+  "色雷斯/Callipolis": {coord: [26.681,40.414], src: "pleiades", pid: 501450, title: "Kallipo(u)lis", conf: "high"}
+  "色雷斯/Sestos": {coord: [26.389,40.213], src: "pleiades", pid: 501609, title: "Sestos", conf: "high"}
+  "色雷斯/Byzantium": {coord: [28.974,41.006], src: "pleiades", pid: 520985, title: "Byzantium", conf: "high"}
+  "色雷斯/Selymbria": {coord: [28.248,41.078], src: "pleiades", pid: 511414, title: "Sely(m)bria/Eudoxiopolis", conf: "high"}
+  "色雷斯/Abdera": {coord: [24.974,40.933], src: "pleiades", pid: 501323, title: "Abdera", conf: "high"}
+  "色雷斯/Lysimacheia": {coord: [26.751,40.548], src: "pleiades", pid: 501458, title: "Kardia/Lysimacheia", conf: "high"}
+  "色雷斯/Serdica": {coord: [23.343,42.723], src: "pleiades", pid: 207439, title: "Serdica", conf: "high"}
+  "色雷斯/Pautalia": {coord: [22.692,42.275], src: "pleiades", pid: 481949, title: "Pautalia", conf: "high"}
+  "色雷斯/Odessos": {coord: [27.913,43.206], src: "pleiades", pid: 216904, title: "Odessus", conf: "high"}
+  "色雷斯/Istros": {coord: [28.775,44.548], src: "pleiades", pid: 216839, title: "Histria", conf: "high"}
+  "色雷斯/Callatis": {coord: [28.583,43.817], src: "pleiades", pid: 216744, title: "Callatis", conf: "high"}
+  "色雷斯/Tomis": {coord: [28.65,44.173], src: "pleiades", pid: 217016, title: "Tomis", conf: "high"}
+  "色雷斯/Pleven": {coord: [24.613,43.424], src: "natural_earth", ne_id: 1159145057, title: "Pleven", conf: "medium"}
+  "色雷斯/Dimum": {coord: [25.129,43.651], src: "pleiades", pid: 216790, title: "Dimum", conf: "high"}
+  "色雷斯/Nicopolis ad Istrum": {coord: [25.612,43.218], src: "pleiades", pid: 216895, title: "Nicopolis ad Istrum", conf: "high"}
+  "色雷斯/Ratiaria": {coord: [22.912,43.814], src: "pleiades", pid: 207376, title: "Ratiaria", conf: "high"}
+  "黑海北岸/Tyras": {coord: [30.35,46.201], src: "pleiades", pid: 226800, title: "Tyras/Ophioussa", conf: "high"}
+  "黑海北岸/Noviodunum": {coord: [28.492,45.271], src: "pleiades", pid: 216900, title: "Noviodunum", conf: "high"}
+  "黑海北岸/多瑙河北岸河口": {coord: [28.139,45.379], src: "pleiades", pid: 216791, title: "Dinogetia", conf: "high"}
+  "黑海北岸/Olbia": {coord: [31.906,46.692], src: "pleiades", pid: 226546, title: "Borysthenes/Olbia", conf: "high"}
+  "黑海北岸/Chersonesus": {coord: [33.492,44.611], src: "pleiades", pid: 226564, title: "Chersonesos", conf: "high"}
+  "黑海北岸/Kerkinitis": {coord: [33.361,45.204], src: "pleiades", pid: 226658, title: "Kerkinitis?", conf: "high"}
+  "黑海北岸/Panticapaeum": {coord: [36.469,45.351], src: "pleiades", pid: 854719, title: "Pantikapaion/Bosp(h)orus", conf: "high"}
+  "黑海北岸/Theodosia": {coord: [35.379,45.046], src: "pleiades", pid: 854743, title: "Theodosia", conf: "high"}
+  "黑海北岸/Myrmekion": {coord: [36.522,45.353], src: "pleiades", pid: 854710, title: "Myrmekion", conf: "high"}
+  "黑海北岸/Nymphaion": {coord: [36.418,45.237], src: "pleiades", pid: 854715, title: "Nymphaion", conf: "high"}
+  "黑海北岸/Gorgippia": {coord: [37.31,44.894], src: "pleiades", pid: 825265, title: "Gorgippia/Sindikos Limen", conf: "high"}
+  "黑海北岸/Neapolis Scythica": {coord: [34.12,44.942], src: "pleiades", pid: 226695, title: "Neapolis", conf: "high"}
+  "黑海北岸/Phanagoria": {coord: [36.96,45.276], src: "pleiades", pid: 854724, title: "Phanagor(e)ia", conf: "high"}
+  "黑海北岸/彼列科普": {coord: [33.693,46.162], src: "pleiades", pid: 226777, title: "Perekop", conf: "high"}
+  "黑海北岸/Odessa": {coord: [30.708,46.492], src: "natural_earth", ne_id: 1159149325, title: "Odessa", conf: "medium"}
+  "黑海北岸/Kherson": {coord: [32.601,46.633], src: "natural_earth", ne_id: 1159134159, title: "Kherson", conf: "medium"}
+  "小亞細亞/Ilium": {coord: [26.239,39.957], src: "pleiades", pid: 550595, title: "Ilium/Troia", conf: "high"}
+  "小亞細亞/Dardanos": {coord: [26.374,40.08], src: "pleiades", pid: 501393, title: "Dardanos", conf: "high"}
+  "小亞細亞/Cyzicus": {coord: [27.883,40.386], src: "pleiades", pid: 511218, title: "Cyzicus", conf: "high"}
+  "小亞細亞/Miletopolis": {coord: [28.316,40.083], src: "pleiades", pid: 511318, title: "Miletopolis", conf: "high"}
+  "小亞細亞/Pergamum": {coord: [27.184,39.133], src: "pleiades", pid: 550812, title: "Pergamum", conf: "high"}
+  "小亞細亞/Atarneus": {coord: [26.921,39.091], src: "pleiades", pid: 550469, title: "Atarneus", conf: "high"}
+  "小亞細亞/Assos": {coord: [26.336,39.49], src: "pleiades", pid: 550463, title: "Assos/Apollonia", conf: "high"}
+  "小亞細亞/Sardis": {coord: [28.04,38.488], src: "pleiades", pid: 550867, title: " Sardis/Hyde?", conf: "high"}
+  "小亞細亞/Iulia Gordos": {coord: [28.314,38.877], src: "pleiades", pid: 550601, title: "Iulia Gordos/*Porotta?", conf: "high"}
+  "小亞細亞/Philadelphia": {coord: [28.517,38.35], src: "pleiades", pid: 550822, title: "Philadelpheia", conf: "high"}
+  "小亞細亞/Ephesus": {coord: [27.342,37.94], src: "pleiades", pid: 599612, title: "Ephesus/Arsinoe(ia)", conf: "high"}
+  "小亞細亞/Erythrai": {coord: [26.481,38.383], src: "pleiades", pid: 550535, title: "Erythrai", conf: "high"}
+  "小亞細亞/Miletus": {coord: [27.279,37.53], src: "pleiades", pid: 599799, title: "Miletus", conf: "high"}
+  "小亞細亞/Mylasa": {coord: [27.79,37.303], src: "pleiades", pid: 599809, title: "Mylasa", conf: "high"}
+  "小亞細亞/Priene": {coord: [27.297,37.661], src: "pleiades", pid: 599905, title: "Priene/‘Lince’?", conf: "high"}
+  "小亞細亞/Alabanda": {coord: [27.983,37.597], src: "pleiades", pid: 599479, title: "Alabanda/Antiocheia Chrysaoron", conf: "high"}
+  "小亞細亞/Laodicea": {coord: [29.107,37.836], src: "pleiades", pid: 638955, title: "Laodicea ad Lycum/Diospolis/Roas", conf: "high"}
+  "小亞細亞/Cibyra": {coord: [29.492,37.159], src: "pleiades", pid: 638804, title: "Cibyra", conf: "high"}
+  "小亞細亞/Colossae": {coord: [29.26,37.787], src: "pleiades", pid: 638811, title: "Colossae", conf: "high"}
+  "小亞細亞/Synnada": {coord: [30.546,38.534], src: "pleiades", pid: 609538, title: "Synnada", conf: "high"}
+  "小亞細亞/Aezani": {coord: [29.609,39.201], src: "pleiades", pid: 609292, title: "Aizanoi", conf: "high"}
+  "小亞細亞/Ipsos": {coord: [30.549,38.856], src: "pleiades", pid: 609415, title: "Ipsos", conf: "low", note: "戰場位置存疑，採 Pleiades 的城址定位。"}
+  "小亞細亞/Dorylaeum": {coord: [30.517,39.775], src: "pleiades", pid: 609367, title: "Dorylaion", conf: "high"}
+  "小亞細亞/Cotiaeum": {coord: [29.985,39.418], src: "pleiades", pid: 609444, title: "Kotiaeion", conf: "high"}
+  "小亞細亞/Nicomedia": {coord: [29.92,40.765], src: "pleiades", pid: 511337, title: "Nicomedia", conf: "high"}
+  "小亞細亞/Heraclea": {coord: [31.417,41.283], src: "pleiades", pid: 844944, title: "Heraclea", conf: "high"}
+  "小亞細亞/Claudiopolis": {coord: [31.586,40.756], src: "pleiades", pid: 844879, title: "Bithynion/Claudiopolis/Hadriana", conf: "high"}
+  "小亞細亞/Amastris": {coord: [32.386,41.747], src: "pleiades", pid: 844856, title: "Amastris/Sesamos", conf: "high"}
+  "小亞細亞/Pompeiopolis": {coord: [34.214,41.518], src: "pleiades", pid: 845041, title: "Pompeiopolis/Sebaste", conf: "high"}
+  "小亞細亞/Tieion": {coord: [32.032,41.571], src: "pleiades", pid: 845084, title: "Tios/Tieion", conf: "high"}
+  "小亞細亞/Sinope": {coord: [35.143,42.026], src: "pleiades", pid: 857321, title: "Sinope", conf: "high"}
+  "小亞細亞/Ancyra": {coord: [32.859,39.944], src: "pleiades", pid: 619103, title: "Ancyra (Galatia)", conf: "high"}
+  "小亞細亞/Tavium": {coord: [34.518,39.858], src: "pleiades", pid: 619267, title: "Taouion/Tabia", conf: "high"}
+  "小亞細亞/Iconium": {coord: [32.492,37.872], src: "pleiades", pid: 648647, title: "Iconium/Claudiconium", conf: "high"}
+  "小亞細亞/Laodicea Combusta": {coord: [32.376,38.189], src: "pleiades", pid: 619197, title: "Laodikeia (Katakekaumene)/Claudiolaodicea", conf: "medium"}
+  "小亞細亞/Laranda": {coord: [33.216,37.182], src: "pleiades", pid: 648693, title: "Laranda", conf: "high"}
+  "小亞細亞/Antiochia": {coord: [31.19,38.305], src: "pleiades", pid: 609307, title: "Antiochia/Col. Caesarea", conf: "high"}
+  "小亞細亞/Sagalassus": {coord: [30.514,37.673], src: "pleiades", pid: 639087, title: "Sagalassos", conf: "high"}
+  "小亞細亞/Xanthus": {coord: [29.32,36.357], src: "pleiades", pid: 639166, title: "Xanthos", conf: "high"}
+  "小亞細亞/Myra": {coord: [29.985,36.259], src: "pleiades", pid: 639005, title: "Myra", conf: "high"}
+  "小亞細亞/Oenoanda": {coord: [29.555,36.811], src: "pleiades", pid: 639013, title: "Oenoanda/Termessos Mikra", conf: "high"}
+  "小亞細亞/Perge": {coord: [30.853,36.964], src: "pleiades", pid: 639048, title: "Perge", conf: "high"}
+  "小亞細亞/Phaselis": {coord: [30.552,36.523], src: "pleiades", pid: 639051, title: "Phaselis", conf: "high"}
+  "小亞細亞/Selge": {coord: [31.126,37.225], src: "pleiades", pid: 639100, title: "Selge", conf: "high"}
+  "小亞細亞/Termessos": {coord: [30.463,36.984], src: "pleiades", pid: 639139, title: "Termessos", conf: "high"}
+  "小亞細亞/Seleucia": {coord: [33.921,36.379], src: "pleiades", pid: 648771, title: "Seleucia ad Calycadnum/Tracheia", conf: "high"}
+  "小亞細亞/Anemurium": {coord: [32.803,36.024], src: "pleiades", pid: 648557, title: "Anemurium", conf: "high"}
+  "小亞細亞/Tarsus": {coord: [34.896,36.914], src: "pleiades", pid: 648789, title: "Tarsus/Antiochia ad Cydnum", conf: "high"}
+  "小亞細亞/Anazarbus": {coord: [35.898,37.256], src: "pleiades", pid: 658378, title: "Anazarbos/Caesarea/Ioustin(ian)oupolis", conf: "high"}
+  "小亞細亞/Soloi": {coord: [34.539,36.74], src: "pleiades", pid: 648781, title: "Soloi/Pompeiopolis", conf: "high"}
+  "小亞細亞/Tyana": {coord: [34.572,37.823], src: "pleiades", pid: 648801, title: "Tyana/Col. Aurelia Antoniniana", conf: "high"}
+  "小亞細亞/Archelais": {coord: [34.027,38.371], src: "pleiades", pid: 619164, title: "Garsaura/Col. Claudia Archelais/Koloneia", conf: "high"}
+  "小亞細亞/Caesarea": {coord: [35.474,38.726], src: "pleiades", pid: 629035, title: "Mazaka/Eusebeia/Caesarea", conf: "high"}
+  "小亞細亞/Comana": {coord: [36.324,38.331], src: "pleiades", pid: 628959, title: "Comana/Hierapolis/Chryse", conf: "high"}
+  "小亞細亞/Sebasteia": {coord: [37.017,39.749], src: "pleiades", pid: 629075, title: "Sebasteia/Megalopolis?/Talaura?", conf: "high"}
+  "小亞細亞/Amaseia": {coord: [35.828,40.667], src: "pleiades", pid: 857018, title: "Amaseia", conf: "high"}
+  "小亞細亞/Zela": {coord: [35.89,40.304], src: "pleiades", pid: 857382, title: "Zela", conf: "high"}
+  "小亞細亞/Neocaesarea": {coord: [37.02,40.589], src: "pleiades", pid: 857177, title: "Kabeira/Neocaesarea/Diospolis/Sebaste/Hadriane", conf: "high"}
+  "小亞細亞/Amisos": {coord: [36.331,41.293], src: "pleiades", pid: 857024, title: "Amisus/Peiraieus", conf: "high"}
+  "小亞細亞/Trapezus": {coord: [39.723,41.004], src: "pleiades", pid: 857359, title: "Trapezus", conf: "high"}
+  "小亞細亞/Cerasus": {coord: [38.398,40.919], src: "pleiades", pid: 857185, title: "Kerasous/Pharnakeia", conf: "high"}
+  "小亞細亞/Melitene": {coord: [38.361,38.382], src: "pleiades", pid: 629040, title: "Melitene", conf: "high"}
+  "小亞細亞/Arabissus": {coord: [36.912,38.246], src: "pleiades", pid: 628925, title: "Arabissos/Tripotamos", conf: "high"}
+  "小亞細亞/Granicus": {coord: [27.237,40.293], src: "pleiades", pid: 800531031, title: "Granicus (battlefield)", conf: "low", note: "採 Pleiades 約略戰場位置，格名指整段河谷。"}
+  "小亞細亞/Lampsakos": {coord: [26.699,40.347], src: "pleiades", pid: 501570, title: "Pityoussa/Lampsacus", conf: "high"}
+  "小亞細亞/Smyrna": {coord: [27.141,38.417], src: "pleiades", pid: 550893, title: "Smyrna/Eurydikeia", conf: "high"}
+  "小亞細亞/Cyme": {coord: [26.938,38.76], src: "pleiades", pid: 550506, title: "Cyme", conf: "high"}
+  "小亞細亞/Teos": {coord: [26.785,38.177], src: "pleiades", pid: 550913, title: "Teos", conf: "high"}
+  "小亞細亞/Halicarnassus": {coord: [27.422,37.04], src: "pleiades", pid: 599636, title: "Halicarnassus/Halikarnassos", conf: "high"}
+  "小亞細亞/Stratonikeia": {coord: [28.062,37.314], src: "pleiades", pid: 599947, title: "Stratonikeia", conf: "high"}
+  "小亞細亞/Aphrodisias": {coord: [28.724,37.709], src: "pleiades", pid: 638753, title: "Aphrodisias", conf: "high"}
+  "小亞細亞/Kelainai": {coord: [30.172,38.07], src: "pleiades", pid: 638751, title: "Apamea/Kelainai/Kibotos", conf: "high"}
+  "小亞細亞/Pessinus": {coord: [31.584,39.333], src: "pleiades", pid: 609500, title: "Pessinous/Iustinianoupolis", conf: "high"}
+  "小亞細亞/Gordion": {coord: [31.978,39.65], src: "pleiades", pid: 609393, title: "Gordion/Vindia?", conf: "high"}
+  "小亞細亞/Nicaea": {coord: [29.715,40.429], src: "pleiades", pid: 511268, title: "Helikore/Nicaea", conf: "high"}
+  "小亞細亞/Prusa": {coord: [29.064,40.183], src: "pleiades", pid: 511384, title: "Prusa", conf: "high"}
+  "小亞細亞/Chalcedon": {coord: [29.023,40.998], src: "pleiades", pid: 520988, title: "Chalcedon", conf: "high"}
+  "小亞細亞/Prusias ad Hypium": {coord: [31.12,40.914], src: "pleiades", pid: 845049, title: "Prusias ad Hypium/Kieros", conf: "high"}
+  "小亞細亞/Gangra": {coord: [33.613,40.601], src: "pleiades", pid: 844926, title: "Gangra", conf: "high"}
+  "小亞細亞/Comana Pontica": {coord: [36.639,40.358], src: "pleiades", pid: 857095, title: "Comana Pontica/Hierocaesarea", conf: "high"}
+  "小亞細亞/Side": {coord: [31.392,36.768], src: "pleiades", pid: 639105, title: "Side", conf: "high"}
+  "小亞細亞/Issus": {coord: [36.157,36.854], src: "pleiades", pid: 658490, title: "Issus/Nikopolis", conf: "high"}
+  "小亞細亞/Kaunos": {coord: [28.622,36.825], src: "pleiades", pid: 638796, title: "Caunus", conf: "high"}
+  "小亞細亞/Loryma": {coord: [28.008,36.577], src: "pleiades", pid: 599774, title: "Loryma", conf: "high"}
+  "小亞細亞/Physkos": {coord: [28.277,36.863], src: "pleiades", pid: 599888, title: "Physkos", conf: "high"}
+  "塞浦路斯/Salamis": {coord: [33.903,35.18], src: "pleiades", pid: 707617, title: "Salamis/Konstantia", conf: "high"}
+  "塞浦路斯/Amathus": {coord: [33.149,34.713], src: "pleiades", pid: 214795234, title: "Amathus necropolis", conf: "high"}
+  "塞浦路斯/Kition": {coord: [33.632,34.921], src: "pleiades", pid: 707534, title: "Kition", conf: "high"}
+  "塞浦路斯/Lapethos": {coord: [33.198,35.358], src: "pleiades", pid: 707555, title: "Lapethos/Lepethis Phoinikon", conf: "high"}
+  "塞浦路斯/Paphos": {coord: [32.407,34.757], src: "pleiades", pid: 707586, title: "(Nea) Paphos", conf: "high"}
+  "塞浦路斯/Soloi": {coord: [32.813,35.138], src: "pleiades", pid: 707624, title: "Soloi/Aipeia?", conf: "high"}
+  "敘利亞/Antiochia": {coord: [36.177,36.216], src: "pleiades", pid: 658381, title: "Antiochia/Theoupolis", conf: "high"}
+  "敘利亞/Samosata": {coord: [38.53,37.526], src: "pleiades", pid: 658587, title: "Samosata", conf: "high"}
+  "敘利亞/Germanicea": {coord: [36.926,37.584], src: "pleiades", pid: 658474, title: "Germanikeia", conf: "high"}
+  "敘利亞/Beroea": {coord: [37.163,36.199], src: "pleiades", pid: 658409, title: "Beroia", conf: "high"}
+  "敘利亞/Cyrrhus": {coord: [36.96,36.745], src: "pleiades", pid: 658446, title: "Cyrrus/Hagioupolis", conf: "high"}
+  "敘利亞/Hierapolis": {coord: [37.956,36.526], src: "pleiades", pid: 658480, title: "Hierapolis/Bambyke", conf: "high"}
+  "敘利亞/Apamea": {coord: [36.402,35.421], src: "pleiades", pid: 668335, title: "Pella/Apamea", conf: "high"}
+  "敘利亞/Epiphania": {coord: [36.749,35.133], src: "pleiades", pid: 668182, title: "Amathe/Epiphaneia", conf: "high"}
+  "敘利亞/Emesa": {coord: [36.719,34.738], src: "pleiades", pid: 668261, title: "Εmesa", conf: "high"}
+  "敘利亞/Arethousa": {coord: [36.735,34.96], src: "pleiades", pid: 668199, title: "Areth(o)usa", conf: "high"}
+  "敘利亞/Tyrus": {coord: [35.202,33.269], src: "pleiades", pid: 678437, title: "Tyrus/Col. Septimia Severa", conf: "high"}
+  "敘利亞/Damascus": {coord: [36.309,33.512], src: "pleiades", pid: 678106, title: "Damascus", conf: "high"}
+  "敘利亞/Nazala": {coord: [37.251,34.246], src: "pleiades", pid: 668315, title: "Nazala", conf: "high"}
+  "敘利亞/Palmyra": {coord: [38.265,34.553], src: "pleiades", pid: 668331, title: "Palmyra", conf: "high"}
+  "敘利亞/Resapha": {coord: [38.758,35.629], src: "pleiades", pid: 668354, title: "Resapha/Sergioupolis", conf: "high"}
+  "敘利亞/Dura": {coord: [40.73,34.748], src: "pleiades", pid: 893990, title: "D(o)ura/Europos", conf: "high"}
+  "敘利亞/Circesium": {coord: [40.43,35.157], src: "pleiades", pid: 893974, title: "Circesium/Qarquza/Habora/Phaliga?", conf: "high"}
+  "敘利亞/Callinicum": {coord: [39.057,35.95], src: "pleiades", pid: 668318, title: "Nicephorium/Callinicum/Leontopolis", conf: "high"}
+  "敘利亞/Seleucia Pieria": {coord: [35.929,36.121], src: "pleiades", pid: 658483, title: "Hydatos Potamoi/Seleukeia Pieria", conf: "high"}
+  "敘利亞/Zeugma": {coord: [37.87,37.058], src: "pleiades", pid: 658636, title: "Zeugma", conf: "high"}
+  "敘利亞/Laodicea": {coord: [35.777,35.519], src: "pleiades", pid: 668290, title: "Laodicea", conf: "high"}
+  "敘利亞/Heliopolis": {coord: [36.204,34.006], src: "pleiades", pid: 678179, title: "Heliopolis/Col. Iulia Augusta Felix", conf: "high"}
+  "敘利亞/Tripolis": {coord: [35.812,34.449], src: "pleiades", pid: 668394, title: "Tripolis", conf: "high"}
+  "敘利亞/Arados": {coord: [35.859,34.858], src: "pleiades", pid: 668197, title: "Arados", conf: "high"}
+  "敘利亞/Marathos": {coord: [35.907,34.839], src: "pleiades", pid: 668306, title: "Marathos", conf: "high"}
+  "敘利亞/Byblos": {coord: [35.646,34.119], src: "pleiades", pid: 668216, title: "Byblos", conf: "high"}
+  "敘利亞/Berytus": {coord: [35.511,33.899], src: "pleiades", pid: 678060, title: "Beirut", conf: "high"}
+  "敘利亞/Sidon": {coord: [35.373,33.562], src: "pleiades", pid: 678393, title: "Sidon/Col. Aurelia Pia", conf: "high"}
+  "黎凡特/Sepphoris": {coord: [35.279,32.753], src: "pleiades", pid: 678387, title: "Sepphoris/Diocaesarea", conf: "high"}
+  "黎凡特/Tiberias": {coord: [35.542,32.788], src: "pleiades", pid: 678431, title: "Tiberias", conf: "high"}
+  "黎凡特/Scythopolis": {coord: [35.503,32.504], src: "pleiades", pid: 678378, title: "Scythopolis/Nysa", conf: "high"}
+  "黎凡特/Gadara": {coord: [35.677,32.656], src: "pleiades", pid: 678142, title: "Gadara/Pompeia", conf: "high"}
+  "黎凡特/Caesarea": {coord: [34.892,32.502], src: "pleiades", pid: 678401, title: "Stratonos Pyrgos/Caesarea", conf: "high"}
+  "黎凡特/Dor": {coord: [34.917,32.618], src: "pleiades", pid: 678121, title: "Dor(a)", conf: "high"}
+  "黎凡特/Hierosolyma": {coord: [35.235,31.777], src: "pleiades", pid: 687928, title: "Ierusalem/Hierosolyma/Col. Aelia Capitolina", conf: "high"}
+  "黎凡特/Hebron": {coord: [35.102,31.525], src: "pleiades", pid: 687915, title: "Hebron", conf: "high"}
+  "黎凡特/Gaza": {coord: [34.452,31.52], src: "pleiades", pid: 687902, title: "Gaza", conf: "high"}
+  "黎凡特/Elusa": {coord: [34.655,31.097], src: "pleiades", pid: 687890, title: "Elousa", conf: "high"}
+  "黎凡特/Rhinocorura": {coord: [33.797,31.112], src: "pleiades", pid: 688016, title: "Rhinocolura", conf: "high"}
+  "黎凡特/Ascalon": {coord: [34.551,31.665], src: "pleiades", pid: 687839, title: "Ashqelon/Ascalon", conf: "high"}
+  "黎凡特/Bostra": {coord: [36.481,32.52], src: "pleiades", pid: 678073, title: "Bostra/Col. Nova Traiana Alexandriana", conf: "high"}
+  "黎凡特/Petra": {coord: [35.383,30.345], src: "pleiades", pid: 697725, title: "Petra", conf: "high"}
+  "黎凡特/Aila": {coord: [35,29.531], src: "pleiades", pid: 746700, title: "Aelana/Aila", conf: "high"}
+  "黎凡特/Zoara": {coord: [35.482,31.027], src: "pleiades", pid: 697768, title: "Zoara", conf: "high"}
+  "黎凡特/Hegra": {coord: [37.952,26.798], src: "pleiades", pid: 814675, title: "Egra/Meda'in Salih", conf: "high"}
+  "黎凡特/Pharan": {coord: [33.61,28.718], src: "pleiades", pid: 746792, title: "Pharan", conf: "high"}
+  "黎凡特/Akko": {coord: [35.08,32.921], src: "pleiades", pid: 678010, title: "Ake/Ptolemais", conf: "high"}
+  "黎凡特/Samaria": {coord: [35.19,32.276], src: "pleiades", pid: 678370, title: "Samaria/Sebaste", conf: "high"}
+  "黎凡特/Shechem": {coord: [35.282,32.214], src: "pleiades", pid: 678403, title: "Sychem", conf: "high"}
+  "黎凡特/Paneas": {coord: [35.693,33.248], src: "pleiades", pid: 678324, title: "Paneas/Caesarea Philippi", conf: "high"}
+  "黎凡特/Ioppe": {coord: [34.75,32.053], src: "pleiades", pid: 687931, title: "Ioppe", conf: "high"}
+  "黎凡特/Marisa": {coord: [34.898,31.593], src: "pleiades", pid: 687966, title: "Marisa", conf: "high"}
+  "黎凡特/Azotos": {coord: [34.658,31.756], src: "pleiades", pid: 687838, title: "Ashdod/Azotos (Mesogeios)", conf: "high"}
+  "黎凡特/Jericho": {coord: [35.444,31.871], src: "pleiades", pid: 687917, title: "Jericho", conf: "high"}
+  "黎凡特/Dibon": {coord: [35.781,31.499], src: "pleiades", pid: 697654, title: "Dibon", conf: "high"}
+  "黎凡特/Philadelphia": {coord: [35.935,31.955], src: "pleiades", pid: 697728, title: "Amman/Philadelpheia", conf: "high"}
+  "黎凡特/Gerasa": {coord: [35.891,32.28], src: "pleiades", pid: 678158, title: "Gerasa/Antiochia ad Chrysorhoam", conf: "high"}
+  "埃及/Alexandria": {coord: [29.91,31.201], src: "pleiades", pid: 727070, title: "Alexandria", conf: "high"}
+  "埃及/Canopus": {coord: [30.058,31.313], src: "pleiades", pid: 727097, title: "Canopus", conf: "high"}
+  "埃及/Rosetta": {coord: [30.39,31.46], src: "natural_earth", ne_id: 1159140431, title: "Rashid", conf: "medium"}
+  "埃及/Athribis": {coord: [31.184,30.471], src: "pleiades", pid: 727078, title: "Athribis (Lower Egypt)", conf: "high"}
+  "埃及/Sais": {coord: [30.774,30.967], src: "pleiades", pid: 727217, title: "Sais", conf: "high"}
+  "埃及/Pelusium": {coord: [32.547,31.043], src: "pleiades", pid: 727192, title: "Pelusium", conf: "high"}
+  "埃及/Memphis": {coord: [31.255,29.849], src: "pleiades", pid: 736963, title: "Memphis", conf: "high"}
+  "埃及/Babylon": {coord: [31.23,30.006], src: "pleiades", pid: 727082, title: "Babylon/al-Fusṭāṭ/Old Cairo", conf: "high"}
+  "埃及/Heliopolis": {coord: [31.307,30.129], src: "pleiades", pid: 727117, title: "Heliopolis", conf: "high"}
+  "埃及/Arsinoe": {coord: [30.84,29.315], src: "pleiades", pid: 736948, title: "Krokodilopolis/Ptolemais Euergetis", conf: "high"}
+  "埃及/Herakleopolis": {coord: [30.935,29.086], src: "pleiades", pid: 736920, title: "Herakleopolis", conf: "high"}
+  "埃及/Hermopolis": {coord: [30.804,27.781], src: "pleiades", pid: 756574, title: "Hermopolis Magna/Schmun", conf: "high"}
+  "埃及/Lycopolis": {coord: [31.183,27.181], src: "pleiades", pid: 756593, title: "Lykopolis/Siout", conf: "high"}
+  "埃及/Ptolemais": {coord: [31.803,26.477], src: "pleiades", pid: 756635, title: "Ptolemais Hermiou/Psoi", conf: "high"}
+  "埃及/Abydos": {coord: [31.918,26.185], src: "pleiades", pid: 756512, title: "Abydos/Ebot", conf: "high"}
+  "埃及/Panopolis": {coord: [31.745,26.565], src: "pleiades", pid: 756613, title: "Panopolis/Schmin", conf: "high"}
+  "埃及/Thebae": {coord: [32.632,25.665], src: "pleiades", pid: 786017, title: "Diospolis Magna/Thebai", conf: "high"}
+  "埃及/Latopolis": {coord: [32.553,25.294], src: "pleiades", pid: 786059, title: "Latopolis", conf: "high"}
+  "埃及/Syene": {coord: [32.901,24.089], src: "pleiades", pid: 786123, title: "Syene", conf: "high"}
+  "埃及/Elephantine": {coord: [32.889,24.09], src: "pleiades", pid: 786021, title: "Elephantine", conf: "high"}
+  "埃及/Berenice": {coord: [35.475,23.911], src: "pleiades", pid: 785986, title: "Berenice/Berenike", conf: "high"}
+  "埃及/Myos Hormos": {coord: [34.244,26.157], src: "pleiades", pid: 786069, title: "Myos Hormos?", conf: "high"}
+  "埃及/Mons Claudianus": {coord: [33.487,26.809], src: "pleiades", pid: 766348, title: "Mons Claudianus", conf: "medium"}
+  "埃及/Ammon": {coord: [25.544,29.205], src: "pleiades", pid: 716520, title: "Ammon", conf: "high"}
+  "埃及/Hibis": {coord: [30.555,25.476], src: "pleiades", pid: 776181, title: "Hibis", conf: "high"}
+  "埃及/Paraetonium": {coord: [27.237,31.35], src: "pleiades", pid: 716615, title: "Paraetonium/Ammonia", conf: "high"}
+  "埃及/Tanis": {coord: [31.884,30.975], src: "pleiades", pid: 727236, title: "Tanis", conf: "high"}
+  "埃及/Boubastis": {coord: [31.511,30.572], src: "pleiades", pid: 727088, title: "Boubastis", conf: "high"}
+  "埃及/Bousiris": {coord: [31.239,30.913], src: "pleiades", pid: 727090, title: "Bousiris", conf: "high"}
+  "埃及/Sebennytos": {coord: [31.24,30.964], src: "pleiades", pid: 727227, title: "Sebennytos", conf: "high"}
+  "埃及/Oxyrhynchus": {coord: [30.652,28.543], src: "pleiades", pid: 736983, title: "Oxyrhynchus/Pemje", conf: "high"}
+  "埃及/Coptos": {coord: [32.816,25.996], src: "pleiades", pid: 786010, title: "Coptos", conf: "high"}
+  "埃及/Tentyra": {coord: [32.67,26.143], src: "pleiades", pid: 786127, title: "Tentyra", conf: "high"}
+  "埃及/Apollonopolis": {coord: [32.872,24.978], src: "pleiades", pid: 785974, title: "Apollonopolis Magna", conf: "high"}
+  "埃及/Trimithis": {coord: [28.871,25.668], src: "pleiades", pid: 776235, title: "Trimithis", conf: "high"}
+  "埃及/Qasr Ibrim": {coord: [31.993,22.65], src: "pleiades", pid: 798093, title: "Pide", conf: "high"}
+  "埃及/Pselchis": {coord: [32.749,23.196], src: "pleiades", pid: 795846, title: "Pselchis", conf: "high"}
+  "埃及/Clysma": {coord: [32.56,29.97], src: "pleiades", pid: 727101, title: "Clysma", conf: "high"}
+  "高加索/Satala": {coord: [39.598,40.028], src: "pleiades", pid: 874684, title: "Satala", conf: "high"}
+  "高加索/Nicopolis": {coord: [38.144,40.149], src: "pleiades", pid: 857248, title: "Nicopolis", conf: "high"}
+  "高加索/Theodosiopolis": {coord: [41.276,39.908], src: "pleiades", pid: 874373, title: "Erzurum", conf: "high"}
+  "高加索/Arsamosata": {coord: [39.511,38.661], src: "pleiades", pid: 874354, title: "Arsamosata", conf: "high"}
+  "高加索/Amida": {coord: [40.233,37.912], src: "pleiades", pid: 874298, title: "Ad Tygrem/Amida", conf: "high"}
+  "高加索/Tigranocerta": {coord: [41.382,37.977], src: "pleiades", pid: 874774, title: "Tigranocerta/Cholimma/Chlomaron", conf: "high"}
+  "高加索/Artaxata": {coord: [44.575,39.882], src: "pleiades", pid: 874361, title: "Artaxata", conf: "high"}
+  "高加索/Phasis": {coord: [41.692,42.136], src: "pleiades", pid: 857275, title: "Phasis (settlement)", conf: "high"}
+  "高加索/Archaeopolis": {coord: [42.194,42.357], src: "pleiades", pid: 857041, title: "Archaiopolis", conf: "high"}
+  "高加索/Dioscurias": {coord: [41.011,42.998], src: "pleiades", pid: 857107, title: "Dioscurias/Sebastopolis", conf: "high"}
+  "高加索/Harmozica": {coord: [44.675,41.839], src: "pleiades", pid: 863799, title: "Harmozike", conf: "high"}
+  "高加索/Kabalaka": {coord: [47.846,40.981], src: "pleiades", pid: 863768, title: "Chabala", conf: "high"}
+  "高加索/Armaouira": {coord: [44.034,40.082], src: "pleiades", pid: 863745, title: "Armaouira", conf: "high"}
+  "高加索/Nalchik": {coord: [43.618,43.498], src: "natural_earth", ne_id: 1159149521, title: "Nalchik", conf: "medium"}
+  "高加索/Armavir": {coord: [41.13,45], src: "natural_earth", ne_id: 1159137389, title: "Armavir", conf: "medium"}
+  "兩河流域/Edessa": {coord: [38.787,37.149], src: "pleiades", pid: 658457, title: "Edessa/Antiochia ad Callirhoem", conf: "high"}
+  "兩河流域/Nisibis": {coord: [41.215,37.068], src: "pleiades", pid: 874623, title: "Nisibis/Antiochia", conf: "high"}
+  "兩河流域/Dara": {coord: [40.948,37.18], src: "pleiades", pid: 874444, title: "Dara/Anastasioupolis", conf: "high"}
+  "兩河流域/Singara": {coord: [41.862,36.322], src: "pleiades", pid: 874699, title: "Singara", conf: "high"}
+  "兩河流域/Hatra": {coord: [42.718,35.588], src: "pleiades", pid: 894004, title: "Hatra", conf: "high"}
+  "兩河流域/Arbela": {coord: [44.009,36.191], src: "pleiades", pid: 874341, title: "Arbela/Arba-ilu", conf: "high"}
+  "兩河流域/Anatha": {coord: [41.979,34.468], src: "pleiades", pid: 893936, title: "Anatho", conf: "high"}
+  "兩河流域/Ctesiphon": {coord: [44.581,33.095], src: "pleiades", pid: 893976, title: "Ctesiphon", conf: "high"}
+  "兩河流域/Opis": {coord: [44.702,33.184], src: "pleiades", pid: 894056, title: "Opis", conf: "high"}
+  "兩河流域/Deru": {coord: [45.937,33.119], src: "pleiades", pid: 903013, title: "Deru/Beth Daraya/[Badra]", conf: "high"}
+  "兩河流域/Babylon": {coord: [44.425,32.537], src: "pleiades", pid: 893951, title: "Babylon", conf: "high"}
+  "兩河流域/Nippur": {coord: [45.231,32.127], src: "pleiades", pid: 912910, title: "Nippur/Nufar/‘Hippareni’", conf: "high"}
+  "兩河流域/Uruk": {coord: [45.639,31.323], src: "pleiades", pid: 912986, title: "Uruk/Orchoe/Erech/Orikut", conf: "high"}
+  "兩河流域/Larsa": {coord: [45.852,31.283], src: "pleiades", pid: 912897, title: "Larsa", conf: "high"}
+  "兩河流域/Charax": {coord: [47.563,30.809], src: "pleiades", pid: 912872, title: "Jebel Khayabir/Alexandria?/Antiochia?/Spasinou Charax?/Karkh Maisan?/[Astarabad Ardashir]?", conf: "high"}
+  "兩河流域/Susa": {coord: [48.254,32.19], src: "pleiades", pid: 912936, title: "Susa/Seleucia ad Eulaeum", conf: "high"}
+  "兩河流域/Carrhae": {coord: [39.031,36.864], src: "pleiades", pid: 658427, title: "Harran/Carrhae", conf: "high"}
+  "兩河流域/Tell Fekheriye": {coord: [40.071,36.843], src: "pleiades", pid: 413537087, title: "Tell Fekheriye", conf: "high"}
+  "兩河流域/Gaugamela": {coord: [43.494,36.573], src: "pleiades", pid: 874478, title: "Gaugamela", conf: "low", note: "古戰場定位有異說，採 Pleiades 的約略定位。"}
+  "兩河流域/Nineveh": {coord: [43.16,36.361], src: "pleiades", pid: 874621, title: "Nineveh/Ninos", conf: "high"}
+  "兩河流域/Assur": {coord: [43.261,35.456], src: "pleiades", pid: 893945, title: "Ashur/‘Lamban’?/‘Liba(nai)’?", conf: "high"}
+  "兩河流域/Seleucia": {coord: [44.524,33.098], src: "pleiades", pid: 894084, title: "Seleucia/Sliq Kharawta", conf: "high"}
+  "兩河流域/Ur": {coord: [46.105,30.961], src: "pleiades", pid: 912985, title: "Ur(i)", conf: "high"}
+  "伊朗西部/Ecbatana": {coord: [48.516,34.806], src: "pleiades", pid: 903021, title: "Ecbatana/Hagmatana/Achmeta/Epiphaneia/Ahmadan", conf: "high"}
+  "伊朗西部/Zanjan": {coord: [48.5,36.67], src: "natural_earth", ne_id: 1159130771, title: "Zanjan", conf: "medium"}
+  "伊朗西部/Bisutun": {coord: [47.432,34.388], src: "pleiades", pid: 903002, title: "Bisutun/Bagistana/Vastan?/Baptana", conf: "high"}
+  "伊朗西部/Laodicea": {coord: [48.377,34.189], src: "pleiades", pid: 903088, title: "Nemavand/Laodicea/Niphaunda", conf: "high"}
+  "伊朗西部/Kangavar": {coord: [47.956,34.503], src: "pleiades", pid: 903054, title: "[Kangavar]/Concobar", conf: "high"}
+  "伊朗西部/Rhagai": {coord: [51.447,35.594], src: "pleiades", pid: 903104, title: "Rhaga(i)/Europos/Arsakia/Ray", conf: "high"}
+  "伊朗西部/Qazvin": {coord: [50,36.27], src: "natural_earth", ne_id: 1159148675, title: "Qazvin", conf: "medium"}
+  "伊朗西部/Amol": {coord: [52.363,36.471], src: "natural_earth", ne_id: 1159142603, title: "Amol", conf: "medium"}
+  "伊朗西部/Qom": {coord: [50.948,34.652], src: "natural_earth", ne_id: 1159148671, title: "Qom", conf: "medium"}
+  "伊朗西部/Orumiyeh": {coord: [45,37.53], src: "natural_earth", ne_id: 1159130775, title: "Urmia", conf: "medium"}
+  "伊朗西部/Qal'eh Khandan": {coord: [54.42,36.813], src: "pleiades", pid: 942303, title: "Qal'eh Khandan/Zadrakarta?", conf: "low", note: "遺址與扎德拉卡塔的對應存疑，作希爾卡尼亞定位。"}
+  "伊朗西部/Tepe Hissar": {coord: [54.385,36.154], src: "pleiades", pid: 942329, title: "Tepe Hissar", conf: "high"}
+  "伊朗西部/Arak": {coord: [49.7,34.08], src: "natural_earth", ne_id: 1159142663, title: "Arak", conf: "medium"}
+  "波西斯/Persepolis": {coord: [52.89,29.935], src: "pleiades", pid: 922695, title: "Persepolis/Parsa/Persai/Sat Setun", conf: "high"}
+  "波西斯/Tal-i Malyan": {coord: [52.41,30.003], src: "pleiades", pid: 922729, title: "Tal-i Malyan/[Anzan]", conf: "high"}
+  "波西斯/Gur": {coord: [52.533,28.853], src: "pleiades", pid: 922617, title: "Ardashir-Khurra/Gur/[Firuzabad]", conf: "high"}
+  "波西斯/Bishapur": {coord: [51.571,29.778], src: "pleiades", pid: 922740, title: "Veh Shapur/Bishapur", conf: "high"}
+  "波西斯/Bushehr": {coord: [50.83,28.92], src: "natural_earth", ne_id: 1159148665, title: "Bandar-e Bushehr", conf: "medium"}
+  "波西斯/Siraf": {coord: [52.337,27.67], src: "pleiades", pid: 29762, title: "[Siraf]", conf: "high"}
+  "波西斯/Pasargadae": {coord: [53.174,30.195], src: "pleiades", pid: 922693, title: "Pasargadae/Batrakatash", conf: "high"}
+  "波西斯/Gay": {coord: [51.679,32.651], src: "pleiades", pid: 902990, title: "Aspadana/(I)Spahan/Gay/Gabai?", conf: "high"}
+  "波西斯/Bardasir": {coord: [57.069,30.273], src: "pleiades", pid: 29802, title: "Veh Ardashir/[Bardasir]/[Govasir]", conf: "high"}
+  "波西斯/Bam": {coord: [58.362,29.108], src: "natural_earth", ne_id: 1159147315, title: "Bam", conf: "medium"}
+  "波西斯/Yazd": {coord: [54.37,31.92], src: "natural_earth", ne_id: 1159150123, title: "Yazd", conf: "medium"}
+  "裏海東岸/Hecatompylos": {coord: [54.038,35.961], src: "pleiades", pid: 942276, title: "Hecatompylos?/Komish/[(Shahr-i) Qumis]", conf: "low", note: "採 Pleiades 的庫米斯候選址。"}
+  "裏海東岸/Nisa": {coord: [58.205,37.959], src: "pleiades", pid: 952093, title: "Nisa(ia)/Parthaunisa/Mithradatkert/Shahr-ram-Peroz", conf: "medium"}
+  "裏海東岸/Bojnurd": {coord: [57.32,37.47], src: "natural_earth", ne_id: 1159130795, title: "Bojnurd", conf: "medium"}
+  "裏海東岸/Quchan": {coord: [58.501,37.112], src: "natural_earth", ne_id: 1159142717, title: "Quchan", conf: "medium"}
+  "裏海東岸/Asaak": {coord: [58.496,37.217], src: "pleiades", pid: 952067, title: "Asaak/Arsace", conf: "high"}
+  "裏海東岸/Mashhad": {coord: [59.568,36.272], src: "natural_earth", ne_id: 1159151421, title: "Mashhad", conf: "medium"}
+  "裏海東岸/Balkanabat": {coord: [54.365,39.512], src: "natural_earth", ne_id: 1159134289, title: "Balkanabat", conf: "medium"}
+  "裏海東岸/Dehistan": {coord: [54.625,38.27], src: "pleiades", pid: 673092243, title: "Dehistan/Mishrian", conf: "high"}
+  "裏海東岸/Akchakhan-kala": {coord: [60.719,41.828], src: "pleiades", pid: 556491522, title: "Akchakhan-Kala", conf: "high"}
+  "裏海東岸/Beyneu": {coord: [55.1,45.183], src: "natural_earth", ne_id: 1159148677, title: "Beyneu", conf: "medium"}
+  "裏海東岸/Nukus": {coord: [59.615,42.47], src: "natural_earth", ne_id: 1159149341, title: "Nukus", conf: "medium"}
+  "伊朗東部/Merv": {coord: [62.18,37.662], src: "pleiades", pid: 332324145, title: "Gyaur-Kala, Merv", conf: "high"}
+  "伊朗東部/Harey": {coord: [62.189,34.346], src: "pleiades", pid: 961874, title: "Alexandria Ariorum/Artacavan/Harey", conf: "high"}
+  "伊朗東部/Chaghcharan": {coord: [65.25,34.517], src: "natural_earth", ne_id: 1159120569, title: "Chaghcharan", conf: "medium"}
+  "伊朗東部/Farah": {coord: [62.097,32.392], src: "natural_earth", ne_id: 1159148989, title: "Farah", conf: "medium"}
+  "伊朗東部/Dahan-i Ghulaman": {coord: [61.636,30.796], src: "pleiades", pid: 29540, title: "Dahan-i Ghulaman/Zra(n)ka?", conf: "low", note: "遺址與古代札蘭卡的對應存疑，作錫斯坦代表點。"}
+  "伊朗東部/Zabol": {coord: [61.481,31.021], src: "natural_earth", ne_id: 1159148689, title: "Zabol", conf: "medium"}
+  "伊朗東部/Bost": {coord: [64.357,31.508], src: "pleiades", pid: 59747, title: "Bigis/Bestia Desolata/Parabeste", conf: "high"}
+  "伊朗東部/Lashkar Gah": {coord: [64.36,31.583], src: "natural_earth", ne_id: 1159120587, title: "Lashkar Gah", conf: "medium"}
+  "伊朗東部/Zahedan": {coord: [60.83,29.5], src: "natural_earth", ne_id: 1159148693, title: "Zahedan", conf: "medium"}
+  "伊朗東部/Birjand": {coord: [59.22,32.88], src: "natural_earth", ne_id: 1159148685, title: "Birjand", conf: "medium"}
+  "巴克特里亞/Bactra": {coord: [66.901,36.768], src: "pleiades", pid: 961886, title: "Bactra/Zariaspa", conf: "high", note: "定位用巴爾赫古城。"}
+  "巴克特里亞/Sheberghan": {coord: [65.738,36.658], src: "natural_earth", ne_id: 1159132181, title: "Sheberghan", conf: "medium"}
+  "巴克特里亞/Baghlan": {coord: [68.699,36.139], src: "natural_earth", ne_id: 1159147709, title: "Baghlan", conf: "medium"}
+  "巴克特里亞/Aybak": {coord: [68.04,36.261], src: "natural_earth", ne_id: 1159120765, title: "Aybak", conf: "medium"}
+  "巴克特里亞/Surkh Kotal": {coord: [68.566,36.05], src: "pleiades", pid: 971878, title: "Surkh Kotal", conf: "high"}
+  "巴克特里亞/Ai Khanoum": {coord: [69.412,37.166], src: "pleiades", pid: 971693, title: "Ai Khanoum (Alexandria Oxiana?)", conf: "high", note: "考古隊確認遺址在阿姆河與科克恰河交會處，古城名存疑。"}
+  "巴克特里亞/Taloqan": {coord: [69.54,36.73], src: "natural_earth", ne_id: 1159120693, title: "Taloqan", conf: "medium"}
+  "巴克特里亞/Kulob": {coord: [69.776,37.921], src: "natural_earth", ne_id: 1159134349, title: "Kulob", conf: "medium"}
+  "巴克特里亞/Feyzabad": {coord: [70.579,37.13], src: "natural_earth", ne_id: 1159144621, title: "Feyzabad", conf: "medium"}
+  "巴克特里亞/Bamiyan": {coord: [67.837,34.822], src: "pleiades", pid: 60476, title: "Cartana/Karnasa/Tetrogonis", conf: "high"}
+  "巴克特里亞/Tarmita": {coord: [67.192,37.264], src: "pleiades", pid: 971886, title: "Tarmita/Termez", conf: "high"}
+  "巴克特里亞/Kampyr Tepe": {coord: [67.028,37.41], src: "pleiades", pid: 961921, title: "Kampyr tepe", conf: "high"}
+  "巴克特里亞/Dalverzin Tepe": {coord: [67.861,38.1], src: "pleiades", pid: 971739, title: "Dal'verzin tepe", conf: "high"}
+  "巴克特里亞/Takht-i Sangin": {coord: [68.285,37.099], src: "pleiades", pid: 971882, title: "Takht-i Sangin", conf: "high"}
+  "巴克特里亞/Qurghonteppa": {coord: [68.771,37.837], src: "natural_earth", ne_id: 1159127083, title: "Qurghonteppa", conf: "medium"}
+  "粟特/Maracanda": {coord: [66.947,39.656], src: "pleiades", pid: 59915, title: "Marakanda", conf: "high"}
+  "粟特/Shahrisabz": {coord: [66.831,39.062], src: "natural_earth", ne_id: 1159134331, title: "Shahrisabz", conf: "medium"}
+  "粟特/Sarazm": {coord: [67.46,39.508], src: "pleiades", pid: 85264970, title: "Sarazm", conf: "high"}
+  "粟特/Bukhara": {coord: [64.423,39.768], src: "pleiades", pid: 762205391, title: "Bukhara", conf: "high"}
+  "粟特/Derbent": {coord: [66.974,38.208], src: "pleiades", pid: 566823184, title: "Iron Gates Wall (Darband, Uzbekistan)", conf: "high"}
+  "粟特/Cyropolis": {coord: [69.262,40.135], src: "pleiades", pid: 59781, title: "Cyropolis/Kyra", conf: "low", note: "古城址有異說，採 Pleiades 約略定位。"}
+  "粟特/Alexandria Eschate": {coord: [69.641,40.265], src: "pleiades", pid: 59672, title: "Alexandria Eschate", conf: "high"}
+  "粟特/Kokand": {coord: [70.94,40.54], src: "natural_earth", ne_id: 1159134339, title: "Qoqon", conf: "medium"}
+  "粟特/Andijon": {coord: [72.34,40.79], src: "natural_earth", ne_id: 1159149347, title: "Andijan", conf: "medium"}
+  "粟特/Osh": {coord: [72.79,40.54], src: "natural_earth", ne_id: 1159136477, title: "Osh", conf: "medium"}
+  "粟特/Naryn": {coord: [75.991,41.426], src: "natural_earth", ne_id: 1159128371, title: "Naryn", conf: "medium"}
+  "粟特/Taraz": {coord: [71.365,42.9], src: "natural_earth", ne_id: 1159150145, title: "Taraz", conf: "medium"}
+  "粟特/Shymkent": {coord: [69.595,42.32], src: "natural_earth", ne_id: 1159150143, title: "Shymkent", conf: "medium"}
+  "粟特/Qyzylorda": {coord: [65.465,44.8], src: "natural_earth", ne_id: 1159150109, title: "Qyzylorda", conf: "medium"}
+  "粟特/Bishkek": {coord: [74.583,42.875], src: "natural_earth", ne_id: 1159150813, title: "Bishkek", conf: "medium"}
+  "阿拉霍西亞/Old Kandahar citadel": {coord: [65.659,31.603], src: "pleiades", pid: 630721027, title: "Old Kandahar citadel", conf: "high", note: "定位用老坎大哈城堡遺址。"}
+  "阿拉霍西亞/Qalat": {coord: [66.887,32.112], src: "natural_earth", ne_id: 1159144613, title: "Qalat", conf: "medium"}
+  "阿拉霍西亞/Ghazni": {coord: [68.418,33.563], src: "natural_earth", ne_id: 1159144617, title: "Ghazni", conf: "medium"}
+  "阿拉霍西亞/Gardez": {coord: [69.215,33.6], src: "natural_earth", ne_id: 1159146005, title: "Gardiz", conf: "medium"}
+  "阿拉霍西亞/Quetta": {coord: [67.023,30.222], src: "natural_earth", ne_id: 1159149471, title: "Quetta", conf: "medium"}
+  "阿拉霍西亞/Zhob": {coord: [69.439,31.349], src: "natural_earth", ne_id: 1159136405, title: "Zhob", conf: "medium"}
+  "格德羅西亞/Chabahar": {coord: [60.63,25.3], src: "natural_earth", ne_id: 1159142721, title: "Chabahar", conf: "medium"}
+  "格德羅西亞/Turbat": {coord: [63.072,25.992], src: "natural_earth", ne_id: 1159146461, title: "Turbat", conf: "medium"}
+  "格德羅西亞/Gwadar": {coord: [62.329,25.139], src: "natural_earth", ne_id: 1159136401, title: "Gwadar", conf: "medium"}
+  "犍陀羅/Kapisa": {coord: [69.31,34.993], src: "pleiades", pid: 59668, title: "Alexandria/Kapisa", conf: "high"}
+  "犍陀羅/Charikar": {coord: [69.168,35.018], src: "natural_earth", ne_id: 1159144637, title: "Charikar", conf: "medium"}
+  "犍陀羅/Kabul": {coord: [69.171,34.521], src: "pleiades", pid: 59885, title: "Kabul", conf: "high"}
+  "犍陀羅/Hadda": {coord: [70.469,34.366], src: "pleiades", pid: 704746176, title: "Hadda", conf: "high"}
+  "犍陀羅/Asadabad": {coord: [71.15,34.866], src: "natural_earth", ne_id: 1159120671, title: "Asadabad", conf: "medium"}
+  "犍陀羅/Barikot": {coord: [72.213,34.681], src: "pleiades", pid: 59740, title: "Bazira", conf: "high"}
+  "犍陀羅/Peukelaotis": {coord: [71.617,34.144], src: "pleiades", pid: 59993, title: "Peukelaotis/Kaspatyros?", conf: "high"}
+  "犍陀羅/Purushapura": {coord: [71.579,34.012], src: "pleiades", pid: 569531631, title: "Peshawar", conf: "high"}
+  "犍陀羅/Kohat": {coord: [71.433,33.603], src: "natural_earth", ne_id: 1159128393, title: "Kohat", conf: "medium"}
+  "犍陀羅/Bhir Mound": {coord: [72.821,33.744], src: "pleiades", pid: 107421148, title: "Bhir Mound", conf: "high", note: "定位用比爾土丘，與聯合國教科文組織遺址 139-003 相符。"}
+  "犍陀羅/Abbottabad": {coord: [73.2,34.15], src: "natural_earth", ne_id: 1159128399, title: "Abbottabad", conf: "medium"}
+  "犍陀羅/Akra": {coord: [70.635,32.877], src: "pleiades", pid: 59666, title: "Akra", conf: "high"}
+  "旁遮普/Gujrat": {coord: [74.08,32.58], src: "natural_earth", ne_id: 1159128323, title: "Gujrat", conf: "medium"}
+  "旁遮普/Jammu": {coord: [74.845,32.714], src: "natural_earth", ne_id: 1159149155, title: "Jammu", conf: "medium"}
+  "旁遮普/Lahore": {coord: [74.348,31.562], src: "natural_earth", ne_id: 1159151285, title: "Lahore", conf: "medium"}
+  "旁遮普/Amritsar": {coord: [74.868,31.642], src: "natural_earth", ne_id: 1159150975, title: "Amritsar", conf: "medium"}
+  "旁遮普/Jalandhar": {coord: [75.567,31.337], src: "natural_earth", ne_id: 1159149167, title: "Jullundur", conf: "medium"}
+  "旁遮普/Harappa": {coord: [72.865,30.63], src: "pleiades", pid: 93441396, title: "Harappa", conf: "high"}
+  "旁遮普/Jhang": {coord: [72.325,31.28], src: "natural_earth", ne_id: 1159136427, title: "Jhang", conf: "medium"}
+  "旁遮普/Okara": {coord: [73.45,30.81], src: "natural_earth", ne_id: 1159136423, title: "Okara", conf: "medium"}
+  "旁遮普/Multan": {coord: [71.453,30.202], src: "natural_earth", ne_id: 1159150647, title: "Multan", conf: "medium"}
+  "旁遮普/Sargodha": {coord: [72.675,32.085], src: "natural_earth", ne_id: 1159136431, title: "Sargodha", conf: "medium"}
+  "旁遮普/Ludhiana": {coord: [75.87,30.93], src: "natural_earth", ne_id: 1159150137, title: "Ludhiana", conf: "medium"}
+  "旁遮普/Patiala": {coord: [76.385,30.32], src: "natural_earth", ne_id: 1159142729, title: "Patiala", conf: "medium"}
+  "旁遮普/Karnal": {coord: [76.97,29.68], src: "natural_earth", ne_id: 1159141729, title: "Karnal", conf: "medium"}
+  "旁遮普/Hisar": {coord: [75.725,29.17], src: "natural_earth", ne_id: 1159130443, title: "Hisar", conf: "medium"}
+  "旁遮普/Delhi": {coord: [77.228,28.672], src: "natural_earth", ne_id: 1159151405, title: "Delhi", conf: "medium"}
+  "旁遮普/Ajmer": {coord: [74.64,26.45], src: "natural_earth", ne_id: 1159130807, title: "Ajmer", conf: "medium"}
+  "旁遮普/Alwar": {coord: [76.605,27.545], src: "natural_earth", ne_id: 1159142761, title: "Alwar", conf: "medium"}
+  "旁遮普/Jaipur": {coord: [75.808,26.923], src: "natural_earth", ne_id: 1159151423, title: "Jaipur", conf: "medium"}
+  "旁遮普/Kota": {coord: [75.833,25.182], src: "natural_earth", ne_id: 1159150139, title: "Kota", conf: "medium"}
+  "旁遮普/Jodhpur": {coord: [73.015,26.294], src: "natural_earth", ne_id: 1159150141, title: "Jodhpur", conf: "medium"}
+  "旁遮普/Bikaner": {coord: [73.332,28.015], src: "natural_earth", ne_id: 1159142753, title: "Bikaner", conf: "medium"}
+  "旁遮普/Udaipur": {coord: [73.73,24.6], src: "natural_earth", ne_id: 1159147319, title: "Udaipur", conf: "medium"}
+  "旁遮普/Ahmedabad": {coord: [72.578,23.032], src: "natural_earth", ne_id: 1159151433, title: "Ahmedabad", conf: "medium"}
+  "旁遮普/Ujjain": {coord: [75.79,23.19], src: "natural_earth", ne_id: 1159142893, title: "Ujjain", conf: "medium"}
+  "旁遮普/Ratlam": {coord: [75.03,23.35], src: "natural_earth", ne_id: 1159142899, title: "Ratlam", conf: "medium"}
+  "旁遮普/Mathura": {coord: [77.67,27.5], src: "natural_earth", ne_id: 1159130833, title: "Mathura", conf: "medium"}
+  "印度河下游/Dera Ismail Khan": {coord: [70.899,31.829], src: "natural_earth", ne_id: 1159136485, title: "Dera Ismail Khan", conf: "medium"}
+  "印度河下游/Dera Ghazi Khan": {coord: [70.635,30.06], src: "natural_earth", ne_id: 1159136437, title: "Dera Ghazi Khan", conf: "medium"}
+  "印度河下游/Rahim Yar Khan": {coord: [70.295,28.42], src: "natural_earth", ne_id: 1159128343, title: "Rahim Yar Khan", conf: "medium"}
+  "印度河下游/Bahawalpur": {coord: [71.675,29.39], src: "natural_earth", ne_id: 1159146467, title: "Bahawalpur", conf: "medium"}
+  "印度河下游/Sukkur": {coord: [68.849,27.714], src: "natural_earth", ne_id: 1159146471, title: "Sukkur", conf: "medium"}
+  "印度河下游/Mohenjo-daro": {coord: [68.138,27.325], src: "pleiades", pid: 902113570, title: "Moenjodaro", conf: "high"}
+  "印度河下游/Larkana": {coord: [68.207,27.562], src: "natural_earth", ne_id: 1159149473, title: "Larkana", conf: "medium"}
+  "印度河下游/Nawabshah": {coord: [68.4,26.245], src: "natural_earth", ne_id: 1159136445, title: "Nawabshah", conf: "medium"}
+  "印度河下游/Hyderabad": {coord: [68.373,25.382], src: "natural_earth", ne_id: 1159150649, title: "Hyderabad", conf: "medium"}
+  "印度河下游/Karachi": {coord: [66.988,24.872], src: "natural_earth", ne_id: 1159151287, title: "Karachi", conf: "medium"}
+  "印度河下游/Bhuj": {coord: [69.674,23.234], src: "natural_earth", ne_id: 1159142973, title: "Bhuj", conf: "medium"}
+  "南緣/Thaj": {coord: [48.727,26.878], src: "pleiades", pid: 932483, title: "Thaj/Gerra?/Carra?", conf: "high"}
+  "南緣/Tylos": {coord: [50.547,26.01], src: "pleiades", pid: 932485, title: "Tylos (island)", conf: "high"}
+  "南緣/Al Hufuf": {coord: [49.586,25.349], src: "natural_earth", ne_id: 1159146455, title: "Hofuf", conf: "medium"}
+  "南緣/Al Qatif": {coord: [50.012,26.52], src: "natural_earth", ne_id: 1159128287, title: "Al-Qatif", conf: "medium"}
+  "南緣/Suhar": {coord: [56.734,24.362], src: "natural_earth", ne_id: 1159146591, title: "Suhar", conf: "medium"}
+  "南緣/Muscat": {coord: [58.378,23.585], src: "natural_earth", ne_id: 1159150717, title: "Muscat", conf: "medium"}
+  "南緣/Nizwa": {coord: [57.531,22.926], src: "natural_earth", ne_id: 1159148149, title: "Nizwa", conf: "medium"}
+  "南緣/Dedan": {coord: [37.923,26.613], src: "pleiades", pid: 814671, title: "Dedan/al-'Ula", conf: "high"}
+  "南緣/Tabuk": {coord: [36.555,28.384], src: "natural_earth", ne_id: 1159149445, title: "Tabuk", conf: "medium"}
+  "南緣/Tayma": {coord: [38.55,27.622], src: "pleiades", pid: 814739, title: "Thaima", conf: "high"}
+  "南緣/Kuwait": {coord: [47.976,29.372], src: "natural_earth", ne_id: 1159151361, title: "Kuwait City", conf: "medium"}
+  "南緣/Ikaros": {coord: [48.331,29.434], src: "pleiades", pid: 912841, title: "E-kara/Icarus (island)", conf: "high"}
+  "昔蘭尼加/Cyrene": {coord: [21.857,32.82], src: "pleiades", pid: 373778, title: "Cyrene", conf: "high"}
+  "昔蘭尼加/Darnis": {coord: [22.64,32.766], src: "pleiades", pid: 373780, title: "Darnis", conf: "high"}
+  "昔蘭尼加/Berenice": {coord: [20.064,32.125], src: "pleiades", pid: 373757, title: "Berenice", conf: "high"}
+  # 以下取自 rome-points.yaml
+  "義大利/Roma": {coord: [12.492, 41.89], src: pleiades, pid: 423025, title: "Roma", conf: medium}
+  "義大利/Ostia": {coord: [12.289, 41.754], src: pleiades, pid: 422995, title: "Ostia", conf: high}
+  "義大利/Lanuvium": {coord: [12.698, 41.675], src: pleiades, pid: 422956, title: "Lanuvium", conf: high}
+  "義大利/Antium": {coord: [12.629, 41.448], src: pleiades, pid: 422837, title: "Antium", conf: high}
+  "義大利/Praeneste": {coord: [12.892, 41.839], src: pleiades, pid: 423013, title: "Praeneste", conf: high}
+  "義大利/Anagnia": {coord: [13.159, 41.742], src: pleiades, pid: 422833, title: "Anagnia", conf: high}
+  "義大利/Fregellae": {coord: [13.539, 41.537], src: pleiades, pid: 432846, title: "Fregellae", conf: high}
+  "義大利/Tarracina": {coord: [13.249, 41.291], src: pleiades, pid: 433143, title: "Tarracina(e)/Anxur", conf: high}
+  "義大利/Formiae": {coord: [13.604, 41.256], src: pleiades, pid: 432839, title: "Formiae", conf: high}
+  "義大利/Veii": {coord: [12.391, 42.021], src: pleiades, pid: 423116, title: "Veii", conf: high}
+  "義大利/Caere": {coord: [12.108, 42.002], src: pleiades, pid: 422859, title: "Caere", conf: high}
+  "義大利/Tarquinii": {coord: [11.791, 42.257], src: pleiades, pid: 413332, title: "Tarchna/Tarquinii", conf: high}
+  "義大利/Vulci": {coord: [11.632, 42.419], src: pleiades, pid: 413393, title: "Vulci", conf: high}
+  "義大利/Volsinii": {coord: [11.985, 42.648], src: pleiades, pid: 413389, title: "Volsinii", conf: high}
+  "義大利/Clusium": {coord: [11.948, 43.017], src: pleiades, pid: 413096, title: "Clusium", conf: high}
+  "義大利/Perusia": {coord: [12.39, 43.111], src: pleiades, pid: 413248, title: "Perusia", conf: high}
+  "義大利/Arretium": {coord: [11.863, 43.471], src: pleiades, pid: 413032, title: "Arretium", conf: high}
+  "義大利/Volaterrae": {coord: [10.86, 43.402], src: pleiades, pid: 403292, title: "Velathri/Volaterrae", conf: high}
+  "義大利/Populonium": {coord: [10.49, 42.988], src: pleiades, pid: 403212, title: "Fufluna/Populonium", conf: high}
+  "義大利/Rusellae": {coord: [11.16, 42.828], src: pleiades, pid: 413288, title: "Rusellae", conf: high}
+  "義大利/Pisae": {coord: [10.4, 43.719], src: pleiades, pid: 403253, title: "Pisae", conf: high}
+  "義大利/Luca": {coord: [10.507, 43.842], src: pleiades, pid: 403234, title: "Luca", conf: high}
+  "義大利/Luna": {coord: [10.017, 44.064], src: pleiades, pid: 403235, title: "Luna", conf: high}
+  "義大利/Florentia": {coord: [11.256, 43.77], src: pleiades, pid: 413138, title: "Florentia", conf: high}
+  "義大利/Faesulae": {coord: [11.294, 43.808], src: pleiades, pid: 413124, title: "Faesulae", conf: high}
+  "義大利/Pistoriae": {coord: [10.918, 43.933], src: pleiades, pid: 403254, title: "Pistoriae", conf: high}
+  "義大利/Spoletium": {coord: [12.738, 42.745], src: pleiades, pid: 413320, title: "Spoletium", conf: high}
+  "義大利/Iguvium": {coord: [12.573, 43.355], src: pleiades, pid: 413174, title: "Iguvium", conf: high}
+  "義大利/Narnia": {coord: [12.516, 42.519], src: pleiades, pid: 413225, title: "Nequinum/Narnia", conf: high}
+  "義大利/Sena Gallica": {coord: [13.218, 43.715], src: pleiades, pid: 413310, title: "Sena Gallica", conf: high}
+  "義大利/Pisaurum": {coord: [12.916, 43.912], src: pleiades, pid: 413256, title: "Pisaurum", conf: high}
+  "義大利/Ariminum": {coord: [12.563, 44.059], src: pleiades, pid: 393379, title: "Ariminum", conf: high}
+  "義大利/Ravenna": {coord: [12.197, 44.416], src: pleiades, pid: 393480, title: "Ravenna", conf: high}
+  "義大利/Forum Livi": {coord: [12.043, 44.221], src: pleiades, pid: 393426, title: "Forum Livii", conf: high}
+  "義大利/Asculum": {coord: [13.575, 42.855], src: pleiades, pid: 413036, title: "Asculum", conf: high}
+  "義大利/Firmum Picenum": {coord: [13.717, 43.161], src: pleiades, pid: 413135, title: "Firmum Picenum", conf: high}
+  "義大利/Ancona": {coord: [13.516, 43.619], src: pleiades, pid: 413014, title: "Ancon(a)", conf: high}
+  "義大利/Reate": {coord: [12.861, 42.403], src: pleiades, pid: 413283, title: "Reate", conf: high}
+  "義大利/Amiternum": {coord: [13.306, 42.4], src: pleiades, pid: 413013, title: "Amiternum", conf: high}
+  "義大利/Corfinium": {coord: [13.839, 42.122], src: pleiades, pid: 413105, title: "Corfinium", conf: high}
+  "義大利/Alba Fucens": {coord: [13.411, 42.08], src: pleiades, pid: 413005, title: "Alba Fucens", conf: high}
+  "義大利/Teate": {coord: [14.166, 42.345], src: pleiades, pid: 413333, title: "Teate", conf: high}
+  "義大利/Bovianum": {coord: [14.474, 41.487], src: pleiades, pid: 432725, title: "Bovianum", conf: high}
+  "義大利/Aesernia": {coord: [14.232, 41.596], src: pleiades, pid: 432652, title: "Aesernia", conf: high}
+  "義大利/Larinum": {coord: [14.919, 41.807], src: pleiades, pid: 442629, title: "Larinum", conf: high}
+  "義大利/Beneventum": {coord: [14.781, 41.13], src: pleiades, pid: 432721, title: "Beneventum/Maleventum", conf: high}
+  "義大利/Aeclanum": {coord: [15.01, 41.054], src: pleiades, pid: 442451, title: "Aeclanum", conf: high}
+  "義大利/Compsa": {coord: [15.33, 40.87], src: pleiades, pid: 442550, title: "Compsa", conf: high}
+  "義大利/Capua": {coord: [14.25, 41.086], src: pleiades, pid: 432754, title: "Capua", conf: high}
+  "義大利/Teanum Sidicinum": {coord: [14.07, 41.25], src: pleiades, pid: 433146, title: "Teanum Sidicinum", conf: high}
+  "義大利/Neapolis": {coord: [14.253, 40.84], src: pleiades, pid: 433014, title: "Parthenope/Neapolis", conf: high}
+  "義大利/Pompeii": {coord: [14.491, 40.75], src: pleiades, pid: 222138654, title: "Regio I, Pompeii", conf: high}
+  "義大利/Salernum": {coord: [14.766, 40.678], src: pleiades, pid: 433075, title: "Salernum", conf: high}
+  "義大利/Luceria": {coord: [15.335, 41.509], src: pleiades, pid: 442640, title: "Luceria/Noukeria (Apoulon)", conf: high}
+  "義大利/Arpi": {coord: [15.555, 41.476], src: pleiades, pid: 442476, title: "Argos Hippium/Arpi/Argyripa", conf: high}
+  "義大利/Sipontum": {coord: [15.891, 41.609], src: pleiades, pid: 442797, title: "Sipous/Sipontum", conf: high}
+  "義大利/Teanum Apulum": {coord: [15.261, 41.739], src: pleiades, pid: 442815, title: "Teanum Apulum", conf: high}
+  "義大利/Cannae": {coord: [16.152, 41.297], src: pleiades, pid: 442523, title: "Cannae", conf: high}
+  "義大利/Canusium": {coord: [16.066, 41.221], src: pleiades, pid: 442525, title: "Canusium", conf: high}
+  "義大利/Venusia": {coord: [15.827, 40.969], src: pleiades, pid: 442847, title: "Venusia", conf: high}
+  "義大利/Barium": {coord: [16.87, 41.129], src: pleiades, pid: 442500, title: "Barium", conf: high}
+  "義大利/Tarentum": {coord: [17.233, 40.474], src: pleiades, pid: 442810, title: "Taras/Tarentum/Neptunia", conf: medium}
+  "義大利/Genusia": {coord: [16.757, 40.581], src: pleiades, pid: 442598, title: "Genusia", conf: high}
+  "義大利/Brundisium": {coord: [17.943, 40.639], src: pleiades, pid: 442509, title: "Brundisium/Brentesion", conf: high}
+  "義大利/Lupiae": {coord: [18.172, 40.352], src: pleiades, pid: 442642, title: "Lupia(e)", conf: high}
+  "義大利/Grumentum": {coord: [15.907, 40.285], src: pleiades, pid: 442603, title: "Grumentum", conf: high}
+  "義大利/Potentia": {coord: [15.802, 40.638], src: pleiades, pid: 442735, title: "Potentia", conf: high}
+  "義大利/Paestum": {coord: [15.005, 40.421], src: pleiades, pid: 442733, title: "Poseidonia/Paestum", conf: high}
+  "義大利/Velia": {coord: [15.156, 40.161], src: pleiades, pid: 452488, title: "Velia/Elea", conf: high}
+  "義大利/Heraclea": {coord: [16.67, 40.22], src: pleiades, pid: 452333, title: "Heraclea", conf: high}
+  "義大利/Metapontum": {coord: [16.824, 40.384], src: pleiades, pid: 442658, title: "Metapontum", conf: high}
+  "義大利/Thurii": {coord: [16.494, 39.717], src: pleiades, pid: 452457, title: "Sybaris/Thurii/Copia", conf: high}
+  "義大利/Consentia": {coord: [16.254, 39.295], src: pleiades, pid: 452308, title: "Consentia", conf: high}
+  "義大利/Croton": {coord: [17.128, 39.081], src: pleiades, pid: 452317, title: "Croto(n)", conf: high}
+  "義大利/Scolacium": {coord: [16.594, 38.808], src: pleiades, pid: 452439, title: "Scylletium/Scolacium", conf: high}
+  "義大利/Regium": {coord: [15.644, 38.109], src: pleiades, pid: 452416, title: "Rhegion/Regium", conf: high}
+  "義大利/Locri Epizephyrii": {coord: [16.244, 38.226], src: pleiades, pid: 452369, title: "Lokroi Epizephyrioi", conf: high}
+  "義大利/Bononia": {coord: [11.346, 44.495], src: pleiades, pid: 393421, title: "Felsina/Bononia", conf: high}
+  "義大利/Mutina": {coord: [10.925, 44.647], src: pleiades, pid: 383715, title: "Mutina", conf: high}
+  "義大利/Placentia": {coord: [9.698, 45.053], src: pleiades, pid: 383741, title: "Placentia", conf: high}
+  "義大利/Parma": {coord: [10.328, 44.802], src: pleiades, pid: 383737, title: "Parma", conf: high}
+  "義大利/Mediolanum": {coord: [9.188, 45.464], src: pleiades, pid: 383706, title: "Mediolan(i)um", conf: high}
+  "義大利/Ticinum": {coord: [9.157, 45.186], src: pleiades, pid: 383798, title: "Ticinum", conf: high}
+  "義大利/Comum": {coord: [9.086, 45.812], src: pleiades, pid: 383627, title: "Comum", conf: high}
+  "義大利/Cremona": {coord: [10.026, 45.134], src: pleiades, pid: 383628, title: "Cremona", conf: high}
+  "義大利/Brixia": {coord: [10.223, 45.54], src: pleiades, pid: 383603, title: "Brixia", conf: high}
+  "義大利/Verona": {coord: [10.996, 45.442], src: pleiades, pid: 383816, title: "Verona", conf: medium}
+  "義大利/Mantua": {coord: [10.798, 45.161], src: pleiades, pid: 383704, title: "Mantua", conf: high}
+  "義大利/Patavium": {coord: [11.877, 45.41], src: pleiades, pid: 393473, title: "Patavium", conf: high}
+  "義大利/Altinum": {coord: [12.4, 45.546], src: pleiades, pid: 393374, title: "Altinum", conf: high}
+  "義大利/Aquileia": {coord: [13.371, 45.77], src: pleiades, pid: 187290, title: "Aquileia", conf: high}
+  "義大利/Iulium Carnicum": {coord: [13.026, 46.461], src: pleiades, pid: 187430, title: "Iulium Carnicum", conf: high}
+  "義大利/Pola": {coord: [13.841, 44.87], src: pleiades, pid: 197448, title: "Pola", conf: high}
+  "義大利/Tergeste": {coord: [13.772, 45.649], src: pleiades, pid: 187578, title: "Tergeste", conf: high}
+  "義大利/Tridentum": {coord: [11.119, 46.067], src: pleiades, pid: 383804, title: "Trident(i)um", conf: high}
+  "義大利/Augusta Taurinorum": {coord: [7.686, 45.072], src: pleiades, pid: 383580, title: "Augusta Taurinorum", conf: high}
+  "義大利/Segusio": {coord: [7.048, 45.138], src: pleiades, pid: 167919, title: "Segusio", conf: high}
+  "義大利/Vercellae": {coord: [8.426, 45.321], src: pleiades, pid: 383815, title: "Vercellae", conf: high}
+  "義大利/Augusta Praetoria": {coord: [7.316, 45.737], src: pleiades, pid: 383579, title: "Augusta Praetoria", conf: high}
+  "義大利/Dertona": {coord: [8.865, 44.897], src: pleiades, pid: 383633, title: "Dertona", conf: high}
+  "義大利/Hasta": {coord: [8.207, 44.901], src: pleiades, pid: 383669, title: "Hasta", conf: high}
+  "義大利/Genua": {coord: [8.932, 44.406], src: pleiades, pid: 383664, title: "Genua", conf: high}
+  "義大利/Albingaunum": {coord: [8.215, 44.048], src: pleiades, pid: 157803, title: "Album Ingaunum/Albingaunum", conf: high}
+  "義大利/Albintimilium": {coord: [7.626, 43.789], src: pleiades, pid: 157802, title: "Alb(i)um Intimilium/Albintimilium", conf: high}
+  "西西里與諸島/Syracusae": {coord: [15.283, 37.07], src: pleiades, pid: 462503, title: "Syracusae/Syrakousai", conf: medium}
+  "西西里與諸島/Messana": {coord: [15.557, 38.192], src: pleiades, pid: 462538, title: "Zancle/Messana", conf: high}
+  "西西里與諸島/Tauromenium": {coord: [15.292, 37.852], src: pleiades, pid: 462506, title: "Tauromenium", conf: high}
+  "西西里與諸島/Catina": {coord: [15.088, 37.503], src: pleiades, pid: 462270, title: "Katane/Catina", conf: high}
+  "西西里與諸島/Leontini": {coord: [14.998, 37.285], src: pleiades, pid: 462279, title: "Leontini", conf: high}
+  "西西里與諸島/Henna": {coord: [14.28, 37.567], src: pleiades, pid: 462236, title: "(H)Enna", conf: high}
+  "西西里與諸島/Halaesa": {coord: [14.263, 37.999], src: pleiades, pid: 462225, title: "Halaesa", conf: high}
+  "西西里與諸島/Agrigentum": {coord: [13.585, 37.291], src: pleiades, pid: 462086, title: "Akragas/Agrigentum", conf: high}
+  "西西里與諸島/Gela": {coord: [14.258, 37.063], src: pleiades, pid: 462214, title: "Gela", conf: high}
+  "西西里與諸島/Panhormus": {coord: [13.352, 38.111], src: pleiades, pid: 462410, title: "Pan(h)ormus", conf: high}
+  "西西里與諸島/Thermae Himeraeae": {coord: [13.696, 37.985], src: pleiades, pid: 462513, title: "Thermae Himeraeae", conf: high}
+  "西西里與諸島/Lilybaeum": {coord: [12.43, 37.803], src: pleiades, pid: 462281, title: "Lilybaeum", conf: high}
+  "西西里與諸島/Selinus": {coord: [12.825, 37.588], src: pleiades, pid: 462489, title: "Selinus", conf: high}
+  "西西里與諸島/Drepanum": {coord: [12.518, 38.017], src: pleiades, pid: 462187, title: "Drepanum", conf: high}
+  "西西里與諸島/Carales": {coord: [9.11, 39.215], src: pleiades, pid: 471899, title: "Caralis", conf: high}
+  "西西里與諸島/Sulci": {coord: [8.451, 39.071], src: pleiades, pid: 472024, title: "Sulci(s)", conf: high}
+  "西西里與諸島/Tharros": {coord: [8.441, 39.875], src: pleiades, pid: 472032, title: "Tharros", conf: high}
+  "西西里與諸島/Forum Traiani": {coord: [8.811, 39.996], src: pleiades, pid: 471947, title: "Hydata Hypsitana/Forum Traiani", conf: high}
+  "西西里與諸島/Turris Libisonis": {coord: [8.396, 40.837], src: pleiades, pid: 472035, title: "Turris Libisonis", conf: high}
+  "西西里與諸島/Olbia": {coord: [9.5, 40.923], src: pleiades, pid: 471987, title: "Olbia", conf: high}
+  "西西里與諸島/Aleria": {coord: [9.51, 42.102], src: pleiades, pid: 472048, title: "Alalie/Aleria", conf: high}
+  "西西里與諸島/Mariana": {coord: [9.496, 42.539], src: pleiades, pid: 472096, title: "Mariana", conf: high}
+  "西西里與諸島/Aiacium": {coord: [8.737, 41.919], src: pleiades, pid: 472047, title: "Agiation", conf: high}
+  "西西里與諸島/Melita": {coord: [14.4, 35.885], src: pleiades, pid: 462310, title: "Melita", conf: medium}
+  "西班牙/Emporiae": {coord: [3.115, 42.133], src: pleiades, pid: 246382, title: "Emporiae", conf: high}
+  "西班牙/Gerunda": {coord: [2.827, 41.987], src: pleiades, pid: 246406, title: "Gerunda", conf: high}
+  "西班牙/Barcino": {coord: [2.17, 41.388], src: pleiades, pid: 246343, title: "Col. Barcino", conf: high}
+  "西班牙/Iluro": {coord: [2.448, 41.54], src: pleiades, pid: 246436, title: "Iluro", conf: high}
+  "西班牙/Iesso": {coord: [1.29, 41.787], src: pleiades, pid: 246428, title: "Ies(s)os", conf: high}
+  "西班牙/Tarraco": {coord: [1.258, 41.117], src: pleiades, pid: 246349, title: "Col. Tarraco", conf: high}
+  "西班牙/Ilerda": {coord: [0.626, 41.616], src: pleiades, pid: 246431, title: "Ilerda", conf: high}
+  "西班牙/Osca": {coord: [-0.407, 42.139], src: pleiades, pid: 246539, title: "Osca/Urbs Victrix", conf: high}
+  "西班牙/Caesaraugusta": {coord: [-0.877, 41.654], src: pleiades, pid: 246344, title: "Col. Caesaraugusta", conf: high}
+  "西班牙/Bilbilis": {coord: [-1.603, 41.382], src: pleiades, pid: 246247, title: "Bilbilis (Augusta)", conf: high}
+  "西班牙/Pompelo": {coord: [-1.644, 42.818], src: pleiades, pid: 246567, title: "Pompelo", conf: high}
+  "西班牙/Calagurris": {coord: [-1.963, 42.303], src: pleiades, pid: 246279, title: "Calagurris (Nassica) Iulia", conf: high}
+  "西班牙/Dertosa": {coord: [0.521, 40.811], src: pleiades, pid: 246369, title: "Dertosa/Hibera Iulia Ilercavonia", conf: high}
+  "西班牙/Saguntum": {coord: [-0.277, 39.678], src: pleiades, pid: 266021, title: "Saguntum/Arse", conf: high}
+  "西班牙/Valentia": {coord: [-0.377, 39.47], src: pleiades, pid: 266090, title: "Valentia", conf: high}
+  "西班牙/Ilici": {coord: [-0.695, 38.24], src: pleiades, pid: 265922, title: "Ilici/Helike", conf: high}
+  "西班牙/Dianium": {coord: [0.108, 38.843], src: pleiades, pid: 265880, title: "Dianium/Hemeroskopeion", conf: high}
+  "西班牙/Saetabis": {coord: [-0.518, 38.988], src: pleiades, pid: 266018, title: "Saetabis", conf: high}
+  "西班牙/Carthago Nova": {coord: [-0.988, 37.603], src: pleiades, pid: 265849, title: "Carthago Nova/Col. Urbs Iulia", conf: high}
+  "西班牙/Eliocroca": {coord: [-1.699, 37.671], src: pleiades, pid: 265891, title: "Eliocroca?", conf: high}
+  "西班牙/Salmantica": {coord: [-5.663, 40.965], src: pleiades, pid: 236642, title: "Salmantica", conf: high}
+  "西班牙/Ocelum Duri": {coord: [-5.746, 41.503], src: pleiades, pid: 236577, title: "Ocelum Duri", conf: high}
+  "西班牙/Avela": {coord: [-4.701, 40.656], src: pleiades, pid: 236361, title: "Avila/Obila?", conf: high}
+  "西班牙/Segovia": {coord: [-4.119, 40.949], src: pleiades, pid: 236658, title: "Segovia", conf: high}
+  "西班牙/Complutum": {coord: [-3.387, 40.473], src: pleiades, pid: 246352, title: "Complutum", conf: high}
+  "西班牙/Toletum": {coord: [-4.024, 39.857], src: pleiades, pid: 266066, title: "Toletum", conf: high}
+  "西班牙/Consabura": {coord: [-3.607, 39.46], src: pleiades, pid: 265876, title: "Consabura/Consabrum", conf: high}
+  "西班牙/Segobriga": {coord: [-2.813, 39.885], src: pleiades, pid: 266036, title: "Segobriga", conf: high}
+  "西班牙/Valeria": {coord: [-2.149, 39.811], src: pleiades, pid: 266092, title: "Valeria", conf: high}
+  "西班牙/Libisosa": {coord: [-2.355, 38.942], src: pleiades, pid: 265949, title: "Libisosa", conf: high}
+  "西班牙/Castulo": {coord: [-3.624, 38.036], src: pleiades, pid: 265855, title: "Castulo", conf: high}
+  "西班牙/Oretum": {coord: [-3.726, 38.761], src: pleiades, pid: 265990, title: "Oretum", conf: high}
+  "西班牙/Corduba": {coord: [-4.779, 37.885], src: pleiades, pid: 256128, title: "Corduba/Col. Patricia", conf: high}
+  "西班牙/Sisapo": {coord: [-4.518, 38.646], src: pleiades, pid: 266043, title: "Sisapo", conf: high}
+  "西班牙/Astigi": {coord: [-5.08, 37.541], src: pleiades, pid: 255996, title: "Astigi/Col. Augusta Firma", conf: high}
+  "西班牙/Hispalis": {coord: [-5.996, 37.383], src: pleiades, pid: 256210, title: "Hispalis/Col. Romula", conf: high}
+  "西班牙/Italica": {coord: [-6.044, 37.442], src: pleiades, pid: 256231, title: "Italica", conf: medium}
+  "西班牙/Gades": {coord: [-6.293, 36.529], src: pleiades, pid: 256177, title: "Gadeira/Gades/Col. Augusta Gaditana", conf: high}
+  "西班牙/Baelo": {coord: [-5.774, 36.09], src: pleiades, pid: 256005, title: "B(a)elo", conf: high}
+  "西班牙/Carteia": {coord: [-5.409, 36.185], src: pleiades, pid: 256063, title: "Carteia/Calpe/Karpessos", conf: high}
+  "西班牙/Malaca": {coord: [-4.42, 36.72], src: pleiades, pid: 265963, title: "Malaca", conf: high}
+  "西班牙/Munda": {coord: [-5.142, 37.42], src: pleiades, pid: 256314, title: "Munda", conf: high}
+  "西班牙/Sexi": {coord: [-3.691, 36.735], src: pleiades, pid: 266038, title: "Sexi/Saxetanum", conf: high}
+  "西班牙/Acci": {coord: [-3.135, 37.3], src: pleiades, pid: 265765, title: "Acci/Col. Iulia Gemella", conf: high}
+  "西班牙/Iliberri": {coord: [-3.598, 37.176], src: pleiades, pid: 265921, title: "Iliberri", conf: high}
+  "西班牙/Urci": {coord: [-2.452, 36.913], src: pleiades, pid: 266085, title: "El Chuche (settlement)", conf: high}
+  "西班牙/Basti": {coord: [-2.733, 37.512], src: pleiades, pid: 265823, title: "Basti", conf: high}
+  "西班牙/Onoba Aestuaria": {coord: [-6.95, 37.257], src: pleiades, pid: 256346, title: "O(sso)noba", conf: high}
+  "西班牙/Emerita Augusta": {coord: [-6.341, 38.918], src: pleiades, pid: 256155, title: "Emerita Augusta", conf: medium}
+  "西班牙/Metellinum": {coord: [-5.957, 38.965], src: pleiades, pid: 256298, title: "Metellinum", conf: high}
+  "西班牙/Norba": {coord: [-6.372, 39.474], src: pleiades, pid: 256327, title: "Norba/Col. Norbensis Caesarina", conf: high}
+  "西班牙/Capera": {coord: [-6.101, 40.167], src: pleiades, pid: 236405, title: "Capera", conf: high}
+  "西班牙/Turgalium": {coord: [-5.881, 39.458], src: pleiades, pid: 256491, title: "Turgalium", conf: high}
+  "西班牙/Pax Iulia": {coord: [-7.865, 38.016], src: pleiades, pid: 256358, title: "Pax Iulia/Pax Augusta/Col. Pacensis", conf: high}
+  "西班牙/Ebora": {coord: [-7.908, 38.572], src: pleiades, pid: 256151, title: "Ebora", conf: high}
+  "西班牙/Ossonoba": {coord: [-7.935, 37.015], src: pleiades, pid: 256345, title: "Ossonoba", conf: high}
+  "高盧/Narbo": {coord: [3.004, 43.184], src: pleiades, pid: 246347, title: "Col. Narbo Martius", conf: high}
+  "高盧/Baeterrae": {coord: [3.218, 43.342], src: pleiades, pid: 148056, title: "Col. Baeterrae", conf: high}
+  "高盧/Ruscino": {coord: [2.945, 42.709], src: pleiades, pid: 246348, title: "Col. Ruscino", conf: high}
+  "高盧/Tolosa": {coord: [1.443, 43.604], src: pleiades, pid: 246694, title: "Tolosa", conf: high}
+  "高盧/Carcaso": {coord: [2.364, 43.206], src: pleiades, pid: 246294, title: "Carcas(s)o/Col. Iulia", conf: high}
+  "高盧/Nemausus": {coord: [4.354, 43.843], src: pleiades, pid: 148142, title: "Nemausus", conf: high}
+  "高盧/Alba": {coord: [4.6, 44.561], src: pleiades, pid: 167629, title: "Alba Helviorum", conf: high}
+  "高盧/Massalia": {coord: [5.382, 43.297], src: pleiades, pid: 148127, title: "Massalia/Massilia", conf: high}
+  "高盧/Arelate": {coord: [4.631, 43.678], src: pleiades, pid: 148217, title: "Theline/Col. Arelate/Constantina", conf: high}
+  "高盧/Aquae Sextiae": {coord: [5.445, 43.526], src: pleiades, pid: 148053, title: "Col. Aquae Sextiae", conf: high}
+  "高盧/Forum Iulii": {coord: [6.736, 43.433], src: pleiades, pid: 157836, title: "Col. Forum Iulii", conf: high}
+  "高盧/Reii": {coord: [6.091, 43.819], src: pleiades, pid: 157805, title: "Alebaece Reiorum Apollinarium/Apollinaris Reiorum/Reii", conf: high}
+  "高盧/Cemenelum": {coord: [7.276, 43.719], src: pleiades, pid: 157834, title: "Cemenelum", conf: high}
+  "高盧/Ebrodunum": {coord: [6.496, 44.564], src: pleiades, pid: 167750, title: "Eburodunum", conf: high}
+  "高盧/Dinia": {coord: [6.231, 44.091], src: pleiades, pid: 157843, title: "Dinia", conf: high}
+  "高盧/Valentia": {coord: [4.89, 44.931], src: pleiades, pid: 167718, title: "Col. Valentia", conf: high}
+  "高盧/Vasio": {coord: [5.073, 44.24], src: pleiades, pid: 148228, title: "Vasio", conf: high}
+  "高盧/Dea Augusta": {coord: [5.37, 44.752], src: pleiades, pid: 167716, title: "Col. Dea Vocontiorum", conf: high}
+  "高盧/Vienna": {coord: [4.876, 45.525], src: pleiades, pid: 167719, title: "Col. Vienna", conf: high}
+  "高盧/Cularo": {coord: [5.732, 45.193], src: pleiades, pid: 167734, title: "Cularo/Gratianopolis", conf: high}
+  "高盧/Genava": {coord: [6.144, 46.202], src: pleiades, pid: 177528, title: "Genava", conf: high}
+  "高盧/Aquae": {coord: [5.916, 45.689], src: pleiades, pid: 167650, title: "Aquae Sextiae", conf: high}
+  "高盧/Axima": {coord: [6.653, 45.557], src: pleiades, pid: 167663, title: "Axima/Forum Claudii Ceutronum", conf: high}
+  "高盧/Aquae Tarbellicae": {coord: [-1.053, 43.709], src: pleiades, pid: 246173, title: "Aquae Terebellicae", conf: high}
+  "高盧/Beneharnum": {coord: [-0.435, 43.333], src: pleiades, pid: 246237, title: "Bene(h)arnum", conf: high}
+  "高盧/Lugdunum": {coord: [0.572, 43.027], src: pleiades, pid: 246477, title: "Lugdunum Convenarum", conf: high}
+  "高盧/Augusta Auscorum": {coord: [0.585, 43.646], src: pleiades, pid: 246379, title: "Elimberrum", conf: high}
+  "高盧/Octodurus": {coord: [7.074, 46.101], src: pleiades, pid: 167859, title: "Octodurus/Forum Claudii Vallensium", conf: high}
+  "高盧/Sedunum": {coord: [7.358, 46.232], src: pleiades, pid: 177630, title: "*Sedunum", conf: high}
+  "阿爾卑斯與多瑙河/Curia": {coord: [9.533, 46.849], src: pleiades, pid: 187357, title: "Curia", conf: high}
+  "阿爾卑斯與多瑙河/Brigantium": {coord: [9.747, 47.503], src: pleiades, pid: 187325, title: "Brigantium", conf: high}
+  "阿爾卑斯與多瑙河/Augusta Vindelicum": {coord: [10.895, 48.365], src: pleiades, pid: 118580, title: "Augusta Vindelicum/Aelia Augusta", conf: high}
+  "阿爾卑斯與多瑙河/Cambodunum": {coord: [10.327, 47.727], src: pleiades, pid: 187335, title: "Cambodunum (Raetia)", conf: high}
+  "阿爾卑斯與多瑙河/Veldidena": {coord: [11.4, 47.254], src: pleiades, pid: 187608, title: "Veldidena", conf: high}
+  "阿爾卑斯與多瑙河/Virunum": {coord: [14.364, 46.7], src: pleiades, pid: 197583, title: "Virunum", conf: high}
+  "阿爾卑斯與多瑙河/Teurnia": {coord: [13.447, 46.823], src: pleiades, pid: 187583, title: "Teurnia", conf: high}
+  "阿爾卑斯與多瑙河/Flavia Solva": {coord: [15.569, 46.769], src: pleiades, pid: 197273, title: "Flavia Solva", conf: high}
+  "阿爾卑斯與多瑙河/Iuvavum": {coord: [13.046, 47.799], src: pleiades, pid: 187432, title: "Iuvavum", conf: high}
+  "阿爾卑斯與多瑙河/Ovilava": {coord: [14.015, 48.173], src: pleiades, pid: 118901, title: "Ovilava", conf: high}
+  "阿爾卑斯與多瑙河/Lauriacum": {coord: [14.475, 48.222], src: pleiades, pid: 118802, title: "Lauriacum", conf: high}
+  "阿爾卑斯與多瑙河/Emona": {coord: [14.506, 46.051], src: pleiades, pid: 197258, title: "Emona", conf: high}
+  "阿爾卑斯與多瑙河/Celeia": {coord: [15.272, 46.22], src: pleiades, pid: 197206, title: "Celeia", conf: high}
+  "阿爾卑斯與多瑙河/Vindobona": {coord: [16.374, 48.207], src: pleiades, pid: 128537, title: "Vindobona", conf: high}
+  "阿爾卑斯與多瑙河/Carnuntum": {coord: [16.868, 48.113], src: pleiades, pid: 128376, title: "Carnuntum", conf: high}
+  "阿爾卑斯與多瑙河/Savaria": {coord: [16.622, 47.235], src: pleiades, pid: 197498, title: "Savaria", conf: high}
+  "阿爾卑斯與多瑙河/Arrabona": {coord: [17.5, 47.5], src: pleiades, pid: 197141, title: "Arrabona", conf: medium}
+  "阿爾卑斯與多瑙河/Poetovio": {coord: [15.87, 46.42], src: pleiades, pid: 197446, title: "Poetovio", conf: high}
+  "阿爾卑斯與多瑙河/Iader": {coord: [15.224, 44.116], src: pleiades, pid: 197312, title: "Iader", conf: high}
+  "阿爾卑斯與多瑙河/Senia": {coord: [14.901, 44.99], src: pleiades, pid: 197505, title: "Senia", conf: high}
+  "阿爾卑斯與多瑙河/Salona": {coord: [16.483, 43.54], src: pleiades, pid: 197488, title: "Salona", conf: high}
+  "阿爾卑斯與多瑙河/Delminium": {coord: [17.314, 43.645], src: pleiades, pid: 197244, title: "Delminium", conf: high}
+  "阿爾卑斯與多瑙河/Narona": {coord: [17.599, 43.046], src: pleiades, pid: 197400, title: "Narona", conf: high}
+  "阿爾卑斯與多瑙河/Epidaurum": {coord: [18.219, 42.581], src: pleiades, pid: 197263, title: "Epidaurum", conf: high}
+  "昔蘭尼加與的黎波里/Macomades": {coord: [16.588, 31.205], src: pleiades, pid: 363959, title: "Euphranta/Macomades", conf: high}
+  "昔蘭尼加與的黎波里/Lepcis Magna": {coord: [14.297, 32.636], src: pleiades, pid: 344448, title: "Neapolis/Lepcis Magna", conf: high}
+  "昔蘭尼加與的黎波里/Oea": {coord: [13.175, 32.898], src: pleiades, pid: 344456, title: "Oea", conf: high}
+  "昔蘭尼加與的黎波里/Gholaia": {coord: [15.413, 30.578], src: pleiades, pid: 344377, title: "Gholaia", conf: high}
+  "昔蘭尼加與的黎波里/Cidamus": {coord: [9.5, 30.136], src: pleiades, pid: 344341, title: "Cidamus", conf: high}
+  "北非/Carthago": {coord: [10.323, 36.853], src: pleiades, pid: 314921, title: "Carthago", conf: high}
+  "北非/Neapolis": {coord: [10.718, 36.44], src: pleiades, pid: 315093, title: "Neapolis", conf: high}
+  "北非/Utica": {coord: [10.06, 37.056], src: pleiades, pid: 315248, title: "Utica", conf: high}
+  "北非/Hippo Diarrhytus": {coord: [9.873, 37.276], src: pleiades, pid: 315038, title: "Hippo Diarrhytus", conf: high}
+  "北非/Thabraca": {coord: [8.75, 36.957], src: pleiades, pid: 315192, title: "Thabraca", conf: high}
+  "北非/Hadrumetum": {coord: [10.639, 35.826], src: pleiades, pid: 324716, title: "Hadrumetum/Iustinianopolis", conf: high}
+  "北非/Thysdrus": {coord: [10.708, 35.296], src: pleiades, pid: 324835, title: "Thysdrus", conf: high}
+  "北非/Zama": {coord: [9.286, 36.112], src: pleiades, pid: 315267, title: "Zama Regia/Zama *Maior", conf: high}
+  "北非/Sicca": {coord: [8.712, 36.181], src: pleiades, pid: 315152, title: "Sicca Veneria", conf: high}
+  "北非/Sufetula": {coord: [9.119, 35.241], src: pleiades, pid: 324816, title: "Sufetula", conf: high}
+  "北非/Tacapae": {coord: [10.109, 33.886], src: pleiades, pid: 344496, title: "Tacape", conf: high}
+  "北非/Gigthis": {coord: [10.677, 33.532], src: pleiades, pid: 344380, title: "Gigthis", conf: high}
+  "北非/Capsa": {coord: [8.786, 34.421], src: pleiades, pid: 324684, title: "Capsa (Iustiniana)", conf: high}
+  "北非/Thelepte": {coord: [8.595, 34.979], src: pleiades, pid: 324828, title: "Thelepte", conf: high}
+  "北非/Nepte": {coord: [7.916, 33.868], src: pleiades, pid: 334482, title: "Aggarsel Nepte/Castra Neptitana", conf: high}
+  "努米底亞與茅利塔尼亞/Hippo Regius": {coord: [7.75, 36.883], src: pleiades, pid: 305090, title: "Hippo Regius", conf: high}
+  "努米底亞與茅利塔尼亞/Calama": {coord: [7.428, 36.464], src: pleiades, pid: 305039, title: "Calama", conf: high}
+  "努米底亞與茅利塔尼亞/Theveste": {coord: [8.122, 35.404], src: pleiades, pid: 324831, title: "Theveste", conf: high}
+  "努米底亞與茅利塔尼亞/Madauros": {coord: [7.902, 36.078], src: pleiades, pid: 315065, title: "Madauros", conf: high}
+  "努米底亞與茅利塔尼亞/Cirta": {coord: [6.613, 36.368], src: pleiades, pid: 305064, title: "Cirta/Constantina", conf: high}
+  "努米底亞與茅利塔尼亞/Rusicade": {coord: [6.906, 36.881], src: pleiades, pid: 305137, title: "Rusicade/Thapsus", conf: high}
+  "努米底亞與茅利塔尼亞/Lambaesis": {coord: [6.255, 35.49], src: pleiades, pid: 334570, title: "Lambaesis", conf: high}
+  "努米底亞與茅利塔尼亞/Vescera": {coord: [5.727, 34.856], src: pleiades, pid: 334663, title: "Vescera", conf: high}
+  "努米底亞與茅利塔尼亞/Gemellae": {coord: [5.523, 34.637], src: pleiades, pid: 334553, title: "Gemellae", conf: high}
+  "努米底亞與茅利塔尼亞/Sitifis": {coord: [5.404, 36.192], src: pleiades, pid: 305153, title: "Sitifis", conf: high}
+  "努米底亞與茅利塔尼亞/Saldae": {coord: [5.058, 36.741], src: pleiades, pid: 305142, title: "Saldae", conf: high}
+  "努米底亞與茅利塔尼亞/Auzia": {coord: [3.691, 36.144], src: pleiades, pid: 295221, title: "Auzia", conf: high}
+  "努米底亞與茅利塔尼亞/Icosium": {coord: [3.053, 36.769], src: pleiades, pid: 295276, title: "Icosium", conf: high}
+  "努米底亞與茅利塔尼亞/Caesarea": {coord: [2.192, 36.607], src: pleiades, pid: 295279, title: "Iol Caesarea", conf: high}
+  "努米底亞與茅利塔尼亞/Cartennae": {coord: [1.311, 36.51], src: pleiades, pid: 295240, title: "Cartenna", conf: high}
+  "努米底亞與茅利塔尼亞/Oppidum Novum": {coord: [1.966, 36.262], src: pleiades, pid: 295319, title: "Oppidum Novum", conf: high}
+  "努米底亞與茅利塔尼亞/Portus Magnus": {coord: [-0.266, 35.808], src: pleiades, pid: 285503, title: "Portus Magnus", conf: high}
+  "努米底亞與茅利塔尼亞/Tasaccora": {coord: [-0.191, 35.531], src: pleiades, pid: 285529, title: "Tasaccora", conf: high}
+  "努米底亞與茅利塔尼亞/Pomaria": {coord: [-1.315, 34.879], src: pleiades, pid: 285501, title: "Pomaria", conf: high}
+  "努米底亞與茅利塔尼亞/Altava": {coord: [-1.031, 34.904], src: pleiades, pid: 285413, title: "Altava", conf: high}
+  "努米底亞與茅利塔尼亞/Castellum Dimmidi": {coord: [3.498, 34.156], src: pleiades, pid: 334518, title: "Castellum Dimmidi", conf: high}
+  "努米底亞與茅利塔尼亞/Rusaddir": {coord: [-2.939, 35.292], src: pleiades, pid: 285512, title: "Rusaddir", conf: high}
+  "努米底亞與茅利塔尼亞/Tingis": {coord: [-5.81, 35.788], src: pleiades, pid: 275736, title: "Tingi", conf: high}
+  "努米底亞與茅利塔尼亞/Lixus": {coord: [-6.11, 35.2], src: pleiades, pid: 275666, title: "Lixus", conf: high}
+  "努米底亞與茅利塔尼亞/Volubilis": {coord: [-5.555, 34.073], src: pleiades, pid: 275740, title: "Volubilis", conf: high}
+  "努米底亞與茅利塔尼亞/Sala": {coord: [-6.821, 34.007], src: pleiades, pid: 275696, title: "Sala", conf: high}
+  "西班牙/Palma": {coord: [2.65, 39.569], src: pleiades, pid: 265998, title: "Palma", conf: high}
+  "西班牙/Pollentia": {coord: [3.123, 39.849], src: pleiades, pid: 266004, title: "Pollentia", conf: high}
+  "西班牙/Mago": {coord: [4.265, 39.889], src: pleiades, pid: 265960, title: "Mago", conf: high}
+  "西班牙/Ebusus": {coord: [1.432, 38.908], src: pleiades, pid: 265883, title: "Ebusus", conf: high}

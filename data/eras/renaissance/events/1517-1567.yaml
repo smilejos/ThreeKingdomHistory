@@ -1,0 +1,718 @@
+events:
+  - id: eu.1517-ridaniya
+    type: battle
+    title: 鄂圖曼攻取開羅
+    start: "1517-01-22"
+    place: eu.cairo
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.mamluk
+    winner: eu.ottoman
+    kid: 鄂圖曼軍在開羅城外擊敗馬木路克軍。埃及改由鄂圖曼派官治理，地方上仍有馬木路克勢力。
+    sources:
+      - 伊本・伊亞斯《時代花朵》1517 年里達尼亞戰役與開羅段
+    status: draft
+  - id: eu.1517-luther-theses
+    type: belief
+    title: 馬丁路德提出九十五條論綱
+    start: 1517-10
+    place: eu.wittenberg
+    importance: 1
+    topics:
+      - power
+    people:
+      - 馬丁路德
+    evidence:
+      - inscription
+    kid: 路德想和人辯論教會應怎樣談悔改與贖罪券。他的主張經印刷傳開，宗教改革逐漸擴大。
+    detail: 存世書信記於 1517 年 10 月 31 日。把論綱釘上教堂門的故事出自稍後記載，有無其事仍有爭議。資料格式以十月記。
+    sources:
+      - 馬丁路德致美因茲大主教阿爾布雷希特書（1517 年 10 月 31 日）及《九十五條論綱》 https://www.hapuls.de/node/1687
+    status: draft
+  - id: eu.1519-imperial-election
+    type: succession
+    title: 查理五世當選皇帝
+    start: "1519-06-28"
+    place: eu.frankfurt
+    importance: 1
+    sides:
+      - polity: eu.hre
+      - polity: eu.spain
+    kid: 帝國的選侯推舉查理為羅馬人的國王。他已掌西班牙王權和低地領地，後來正式加冕為皇帝。
+    detail: 1519 年選的是「羅馬人的國王」，1530 年在波隆那由教宗加冕為皇帝。標題依任務清單。
+    sources:
+      - 查理五世《選舉條件書》（1519 年）；德國史料與圖像檔案選舉條件書版
+    status: draft
+  - id: eu.1519-magellan
+    type: journey
+    title: 麥哲倫船隊環球
+    start: "1519-09-20"
+    end: "1522-09-06"
+    place: eu.sanlucar
+    importance: 1
+    sides:
+      - polity: eu.spain
+    topics:
+      - power
+    people:
+      - 斐迪南・麥哲倫
+      - 胡安・塞巴斯提安・艾爾卡諾
+    evidence:
+      - record
+    kid: 船隊向西穿過海峽與太平洋。麥哲倫在麥克坦戰死，艾爾卡諾帶一艘船回歐洲，完成環航。
+    detail: 8 月 10 日船隊離塞維亞，9 月 20 日出海。麥克坦居民在拉普拉普等人領導下抵抗。船上被奴役的翻譯恩里克後來下落不明。
+    routes:
+      - polity: eu.spain
+        kind: journey
+        path:
+          - eu.sanlucar
+          - - -9
+            - 35
+          - - -15
+            - 31
+          - - -17.1
+            - 28.09
+          - - -22
+            - 20
+          - - -24
+            - 15
+        start: "1519-09-20"
+        end: "1519-10-14"
+        label: 自歐洲出海
+      - polity: eu.spain
+        kind: journey
+        path:
+          - - -28
+            - 25
+          - - -23
+            - 34
+          - - -15
+            - 37
+          - - -10
+            - 36
+          - eu.sanlucar
+        start: "1522-08-01"
+        end: "1522-09-06"
+        label: 返回西班牙
+    sources:
+      - 安東尼奧・皮加費塔《麥哲倫航海記》，美國國會圖書館手稿 https://www.loc.gov/item/2021667606/
+      - 皮加費塔《環球首航》英譯 https://edspace.american.edu/justinjacobs/wp-content/uploads/sites/986/2024/01/First-Voyage-around-the-World.pdf
+    status: draft
+  - id: eu.1520-stockholm-bloodbath
+    type: politics
+    title: 斯德哥爾摩的處決事件
+    start: "1520-11-08"
+    place: eu.stockholm
+    importance: 2
+    sides:
+      - polity: eu.denmark
+      - polity: eu.sweden
+    kid: 丹麥國王克里斯蒂安二世加冕為瑞典國王後，許多反對者被處死，反抗因此擴大。
+    sources:
+      - 奧勞斯・彼得里《瑞典編年史》斯德哥爾摩事件段
+    status: draft
+  - id: eu.1521-worms
+    type: politics
+    title: 路德在沃姆斯受詢
+    start: "1521-04-17"
+    place: eu.worms
+    importance: 2
+    sides:
+      - polity: eu.hre
+    kid: 查理五世召路德到帝國議會解釋，他沒有收回主張。皇帝隨後發布禁令。
+    sources:
+      - 《沃姆斯帝國議會文件》（Deutsche Reichstagsakten），路德 4 月 17–18 日答詢
+    status: draft
+  - id: eu.1521-tenochtitlan
+    type: siege
+    title: 特諾奇蒂特蘭陷落
+    start: "1521-08-13"
+    place: eu.seville
+    importance: 2
+    sides:
+      - polity: eu.spain
+        team: 1
+      - name: 特諾奇蒂特蘭守軍
+        team: 2
+      - name: 特拉斯卡拉等盟軍
+        team: 1
+    kid: 科爾特斯聯合反對墨西加人的城邦打下首都。圍城和天花使許多人死去，殖民統治隨後展開。
+    detail: 地點設於歐洲航線連結港塞維亞，戰場在今墨西哥市。西班牙和原住民盟軍同隊。
+    sources:
+      - 科爾特斯《第三封報告書》；《佛羅倫斯手抄本》卷 12 墨西加人的征服記憶
+    status: draft
+  - id: eu.1521-belgrade-falls
+    type: siege
+    title: 鄂圖曼攻下貝爾格勒
+    start: "1521-08-29"
+    place: eu.belgrade
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.hungary
+    winner: eu.ottoman
+    kid: 匈牙利守軍交出貝爾格勒。鄂圖曼取得可繼續進入多瑙河平原的基地。
+    sources:
+      - 《蘇萊曼遠征日誌》1521 年 8 月貝爾格勒條
+    status: draft
+  - id: eu.1522-rhodes
+    type: siege
+    title: 羅德島守軍投降
+    start: "1522-12-22"
+    place: eu.rhodes
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.hospital
+    kid: 蘇萊曼圍住羅德島。醫院騎士團同意撤離，日後移往馬爾他。
+    sources:
+      - 雅克・德・波旁《羅德島圍城記》（1522 年）
+    status: draft
+  - id: eu.1523-vasa
+    type: succession
+    title: 古斯塔夫・瓦薩當選瑞典國王
+    start: "1523-06-06"
+    place: eu.strangnas
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.denmark
+    kid: 瑞典推舉古斯塔夫為王。瑞典結束與丹麥共王的安排，建立自己的王室。
+    sources:
+      - 瑞典國家檔案館 1523 年斯特蘭格奈斯選王文書
+    status: draft
+  - id: eu.1524-peasants-war
+    type: politics
+    title: 德意志農民戰爭
+    start: ~1524-06
+    end: 1525-07
+    place: eu.stuhlingen
+    importance: 1
+    sides:
+      - name: 農民聯隊
+      - name: 諸侯與施瓦本同盟
+    kid: 農民不滿勞役、租稅和喪失使用土地的權利，提出要求並組織抗爭。諸侯派兵鎮壓，許多人死傷。
+    detail: 約 1524 年初夏自施蒂林根一帶擴大。各地訴求與參與者不同。
+    sources:
+      - 《施瓦本農民十二條》，美國國會圖書館藏本 https://www.loc.gov/exhibits/dres/dres1.html；彼得・布利克勒《1525 年革命》
+    status: draft
+  - id: eu.1525-pavia
+    type: battle
+    title: 帕維亞戰役
+    start: "1525-02-24"
+    place: eu.pavia
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - polity: eu.france
+    winner: eu.spain
+    kid: 查理五世的軍隊打敗法軍，俘虜法王法蘭西斯一世。米蘭仍是兩家爭奪的重心。
+    sources:
+      - 法蘭西斯一世致薩伏依的露易絲書，1525 年帕維亞被俘後；圭恰迪尼《義大利史》帕維亞段
+    status: draft
+  - id: eu.1525-prussian-homage
+    type: founding
+    title: 普魯士公國建立
+    start: "1525-04-10"
+    place: eu.krakow
+    importance: 2
+    sides:
+      - polity: eu.ducal-prussia
+      - polity: eu.poland
+      - polity: eu.teutonic
+    kid: 條頓騎士團長成為世俗領主，向波蘭王行臣服禮，改用普魯士公爵的身分治理。
+    sources:
+      - 《克拉科夫條約》（1525 年 4 月 8 日）與 4 月 10 日臣服禮文書
+    status: draft
+  - id: eu.1525-frankenhausen
+    type: battle
+    title: 弗蘭肯豪森的農民軍遭鎮壓
+    start: "1525-05-15"
+    place: eu.frankenhausen
+    importance: 2
+    sides:
+      - name: 諸侯聯軍
+      - name: 農民聯隊
+    kid: 諸侯軍在弗蘭肯豪森打散農民隊伍。許多參與者死傷，領袖閔采爾被俘。
+    sources:
+      - 彼得・布利克勒《1525 年革命》弗蘭肯豪森段
+    status: draft
+  - id: eu.1526-mohacs
+    type: battle
+    title: 莫哈赤戰役
+    start: "1526-08-29"
+    place: eu.mohacs
+    importance: 1
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.hungary
+    winner: eu.ottoman
+    kid: 蘇萊曼擊敗匈牙利軍，國王路易二世在撤退時死去。匈牙利貴族推舉兩位對立國王。
+    detail: 鄂圖曼在戰後到布達，當年撤走。中部永久駐防從 1541 年開始。
+    routes:
+      - polity: eu.ottoman
+        kind: march
+        path:
+          - eu.belgrade
+          - - 19.83
+            - 45.28
+          - - 18.69
+            - 45.55
+          - eu.mohacs
+        start: 1526-07
+        end: "1526-08-29"
+        label: 沿河往匈牙利
+    sources:
+      - 伊什特萬・布羅達里奇《匈牙利人與蘇萊曼在莫哈赤交戰真記》
+      - 匈牙利國家遺產研究所莫哈赤史料展 https://mohacs500.nori.gov.hu/kuldetesunk/vandorkiallitas/3-tablo
+    status: draft
+  - id: eu.1526-bohemian-election
+    type: succession
+    title: 波希米亞推選斐迪南
+    start: "1526-10-23"
+    place: eu.prague
+    importance: 2
+    sides:
+      - polity: eu.austria
+      - polity: eu.bohemia
+    kid: 波希米亞議會推選哈布斯堡的斐迪南為王。波希米亞仍有自己的議會和法律。
+    sources:
+      - 《波希米亞議會記錄》1526 年斐迪南選舉文書
+    status: draft
+  - id: eu.1526-hungarian-rivals
+    type: succession
+    title: 匈牙利出現兩個王位主張
+    start: "1526-11-10"
+    place: eu.szekesfehervar
+    importance: 2
+    sides:
+      - polity: eu.transylvania
+      - polity: eu.austria
+    kid: 一部分貴族推舉札波堯伊，另一批支持哈布斯堡的斐迪南。兩方都組織了自己的軍隊。
+    detail: 札波堯伊 11 月 10 日獲選，次日加冕。斐迪南在 12 月獲另一派選舉。
+    sources:
+      - 匈牙利議會文書，1526 年塞克什白堡與普雷斯堡推舉；瑪爾塔・豐特等《中世紀至近代匈牙利史》
+    status: draft
+  - id: eu.1527-sack-of-rome
+    type: politics
+    title: 帝國軍攻進羅馬
+    start: "1527-05-06"
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - polity: eu.papal
+    kid: 缺餉的帝國軍攻入羅馬。居民遭到搶掠和傷害，教宗退入城堡避難。
+    sources:
+      - 本韋努托・切利尼《自傳》羅馬劫掠段；圭恰迪尼《義大利史》1527 年羅馬段
+    status: draft
+  - id: eu.1529-vienna
+    type: siege
+    title: 維也納第一次圍城
+    start: "1529-09-27"
+    end: "1529-10-15"
+    place: eu.vienna
+    importance: 1
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.austria
+    kid: 蘇萊曼的軍隊圍住維也納。守軍撐住，攻城軍遇上補給和天候問題，終於撤走。
+    detail: 開圍常記 9 月 27 日，最後總攻為 10 月 14 日，翌日開始撤走。
+    routes:
+      - polity: eu.ottoman
+        kind: march
+        path:
+          - eu.belgrade
+          - eu.buda
+          - - 17.64
+            - 47.69
+          - eu.vienna
+        start: 1529-08
+        end: "1529-09-27"
+        label: 沿多瑙河推進
+    sources:
+      - 鄂圖曼《蘇萊曼遠征日誌》1529 年維也納段
+      - 彼得・施特恩・馮・拉巴赫《1529 年維也納圍城》 https://de.wikisource.org/wiki/Seite:Belagerung_Wiens_013.jpg
+    status: draft
+  - id: eu.1530-malta-grant
+    type: politics
+    title: 醫院騎士團獲封馬爾他
+    start: "1530-03-23"
+    place: eu.malta-grand-harbour
+    importance: 2
+    sides:
+      - polity: eu.hospital
+      - polity: eu.spain
+    kid: 查理五世把馬爾他交由騎士團治理。騎士團離開羅德島後有了新的基地。
+    detail: 騎士團同年十月抵達，所在地標採馬爾他大港的馬爾他格；瓦萊塔城至 1566 年才奠基。
+    sources:
+      - 查理五世《馬爾他授封狀》（1530 年 3 月 23 日）
+    status: draft
+  - id: eu.1530-augsburg-confession
+    type: politics
+    title: 《奧格斯堡信綱》呈交皇帝
+    start: "1530-06-25"
+    place: eu.augsburg
+    importance: 2
+    sides:
+      - polity: eu.hre
+      - polity: eu.saxony
+    kid: 一些諸侯和城市向皇帝說明路德宗的信仰。這份文件日後成為議和時的重要依據。
+    sources:
+      - 梅蘭希通等《奧格斯堡信綱》及 1530 年 6 月 25 日帝國議會呈交記錄
+    status: draft
+  - id: eu.1532-brittany-union
+    type: politics
+    title: 布列塔尼正式併入法國
+    start: 1532-08
+    place: eu.vannes
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.brittany
+    kid: 布列塔尼與法國共主多年後，正式與王國合一。當地仍保有議會和部分特權。
+    sources:
+      - 《布列塔尼與法國聯合詔令》（1532 年 8 月）
+    status: draft
+  - id: eu.1534-supremacy
+    type: politics
+    title: 英王亨利八世與羅馬決裂
+    start: 1534-11
+    place: eu.london
+    importance: 1
+    sides:
+      - polity: eu.england
+      - polity: eu.papal
+    kid: 英格蘭國會通過法律，承認國王是本國教會的最高領袖。原由教宗掌握的權力改由王室掌握。
+    sources:
+      - 英國國會檔案《最高權威法》（26 Henry VIII c. 1） https://www.parliament.uk/about/living-heritage/transformingsociety/private-lives/religion/collections/common-prayer/act-of-supremacy/
+    status: draft
+  - id: eu.1534-baghdad
+    type: politics
+    title: 蘇萊曼入主巴格達
+    start: "1534-11-28"
+    place: eu.baghdad
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.safavid
+    kid: 鄂圖曼軍取得巴格達，鄂圖曼與薩法維在兩河流域拉鋸的範圍因此改變。
+    sources:
+      - 馬特拉克奇・納蘇赫《伊拉克兩地遠征驛程記》巴格達段
+    status: draft
+  - id: eu.1535-sforza-dies
+    type: succession
+    title: 斯福爾扎繼承線中斷
+    start: "1535-11-02"
+    place: eu.mediolanum
+    importance: 2
+    sides:
+      - polity: eu.milan
+      - polity: eu.spain
+    kid: 米蘭公爵去世且沒有子嗣。查理五世接管米蘭，稍後交給兒子腓力。
+    sources:
+      - 弗朗切斯科・圭恰迪尼《義大利史》法蘭切斯科二世身後段
+    status: draft
+  - id: eu.1536-geneva-reform
+    type: politics
+    title: 日內瓦採納宗教改革
+    start: "1536-05-21"
+    place: eu.geneva
+    importance: 2
+    sides:
+      - polity: eu.geneva
+      - polity: eu.savoy-geneva
+    kid: 日內瓦市民大會同意推行改革。城市脫離主教的世俗統治，市議會掌權。
+    sources:
+      - 日內瓦國家檔案館《市議會紀錄》1536 年 5 月 21 日
+    status: draft
+  - id: eu.1541-buda
+    type: politics
+    title: 鄂圖曼接管布達
+    start: "1541-08-29"
+    place: eu.buda
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.transylvania
+      - polity: eu.austria
+    kid: 鄂圖曼在布達設下長期駐軍。匈牙利西北由哈布斯堡統治，東部由札波堯伊家族治理。
+    sources:
+      - 蓋薩・帕爾菲《十六世紀匈牙利王國與哈布斯堡君主國》布達失陷段
+      - 匈牙利歷史研究所〈土耳其時代的布達〉 https://budavar.abtk.hu/en/the-history-of-the-site/buda-in-the-turkish-era.html
+    status: draft
+  - id: eu.1542-ireland-crown
+    type: politics
+    title: 愛爾蘭王冠法生效
+    start: 1542-06
+    place: eu.dublin
+    importance: 2
+    sides:
+      - polity: eu.england
+      - polity: eu.ireland-lordship
+    kid: 亨利八世改稱愛爾蘭國王。都柏林的治理延續，許多地方首領依然有自己的勢力。
+    detail: 法規常按議會屆次列為 1541 年，王號於 1542 年公開宣告。
+    sources:
+      - 愛爾蘭議會《愛爾蘭王冠法》（33 Henry VIII c. 1）
+    status: draft
+  - id: eu.1542-new-laws
+    type: politics
+    title: 西班牙頒布《新法》
+    start: "1542-11-20"
+    place: eu.barcelona
+    importance: 2
+    sides:
+      - polity: eu.spain
+    kid: 西班牙王室試著禁止奴役美洲原住民，並限制殖民者強迫他們工作的權力。殖民地有人拒絕遵守。
+    sources:
+      - 《印度群島新法》（1542 年 11 月 20 日，巴塞隆納）
+    status: draft
+  - id: eu.1547-muhlberg
+    type: battle
+    title: 米爾貝格戰役
+    start: "1547-04-24"
+    place: eu.muhlberg
+    importance: 2
+    sides:
+      - polity: eu.spain
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.saxony
+        team: 1
+      - name: 恩斯特系薩克森選侯軍
+        team: 2
+    winner: eu.spain
+    kid: 皇帝擊敗施馬爾卡爾登同盟的軍隊。獲劃入皇帝一方的莫里茨日後也反過來抗衡皇帝。
+    detail: 薩克森阿爾布雷希特系莫里茨助皇帝，恩斯特系約翰・腓特烈在另一方。
+    sources:
+      - 《維滕貝格投降條款》（1547 年 5 月 19 日）及蒂齊亞諾《米爾貝格戰役中的查理五世》館藏文獻
+    status: draft
+  - id: eu.1552-metz
+    type: politics
+    title: 法軍進駐梅斯
+    start: "1552-04-18"
+    place: eu.metz
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.hre
+    kid: 法王出兵占住梅斯等城，並在皇帝反攻時守住梅斯。法國到 1648 年才取得條約承認。
+    sources:
+      - 《尚博爾條約》（1552 年 1 月 15 日）；貝特朗・德・薩利尼亞克《梅斯圍城記》
+    status: draft
+  - id: eu.1552-passau
+    type: alliance
+    title: 帕紹條約
+    start: "1552-08-02"
+    place: eu.passau
+    importance: 2
+    sides:
+      - polity: eu.austria
+      - polity: eu.saxony
+    kid: 皇帝一方與德意志諸侯議和，允許路德宗在新安排談定前繼續存在。
+    sources:
+      - 《帕紹條約》（1552 年 8 月 2 日）
+    status: draft
+  - id: eu.1552-kazan
+    type: siege
+    title: 莫斯科軍攻下喀山
+    start: "1552-10-02"
+    place: eu.kazan
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.kazan
+    winner: eu.russia
+    kid: 莫斯科軍攻入喀山，汗國失去首都。韃靼人和伏爾加河流域的其他居民面對新的統治。
+    sources:
+      - 《喀山史》1552 年圍城段；伊莎貝爾・德・馬達里亞加《伊凡雷帝》喀山章
+    status: draft
+  - id: eu.1555-siena
+    type: siege
+    title: 錫耶納城投降
+    start: "1555-04-17"
+    place: eu.siena
+    importance: 2
+    sides:
+      - polity: eu.florence
+      - polity: eu.spain
+      - polity: eu.siena
+    kid: 圍城使居民缺糧，錫耶納交出城。共和派還在蒙塔爾奇諾繼續抵抗。
+    sources:
+      - 奧蘭多・馬拉沃爾蒂《錫耶納史》1555 年投降段
+    status: draft
+  - id: eu.1555-amasya
+    type: alliance
+    title: 阿馬西亞和約
+    start: "1555-05-29"
+    place: eu.amasya
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.safavid
+    kid: 兩邊在多年交戰後議和，暫時劃分高加索與兩河一帶的控制範圍。
+    sources:
+      - 鄂圖曼與薩法維《阿馬西亞和約》文書（1555 年）
+    status: draft
+  - id: eu.1555-augsburg
+    type: alliance
+    title: 奧格斯堡和約
+    start: "1555-09-25"
+    place: eu.augsburg
+    importance: 1
+    sides:
+      - polity: eu.hre
+      - polity: eu.austria
+      - polity: eu.saxony
+    kid: 帝國准許各地統治者在天主教與路德宗之間選擇。居民若無法接受，可以搬到別處，但這個安排沒有保障所有信仰。
+    sources:
+      - 《奧格斯堡宗教和約》（1555 年 9 月 25 日） https://germanhistorydocs.org/en/from-the-reformations-to-the-thirty-years-war-1500-1648/the-religious-peace-of-augsburg-september-25-1555
+    status: draft
+  - id: eu.1555-low-countries-abdication
+    type: succession
+    title: 查理五世交出低地統治權
+    start: "1555-10-25"
+    place: eu.brussels
+    importance: 2
+    sides:
+      - polity: eu.burgundian-netherlands
+      - polity: eu.spain
+    kid: 查理五世把低地領地交給兒子腓力。這些地方來自勃艮第的繼承，各有議會和特權。
+    sources:
+      - 查理五世《布魯塞爾退位演說》（1555 年 10 月 25 日）
+    status: draft
+  - id: eu.1556-philip-ii
+    type: succession
+    title: 腓力二世承接西班牙王權
+    start: "1556-01-16"
+    place: eu.brussels
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - polity: eu.austria
+    kid: 查理五世把西班牙諸王冠交給兒子。帝國皇位後來由弟弟斐迪南接掌，兩支哈布斯堡分開治理。
+    sources:
+      - 查理五世授權腓力二世的讓位文書（1556 年 1 月 16 日）
+    status: draft
+  - id: eu.1556-astrakhan
+    type: politics
+    title: 莫斯科兼併阿斯特拉罕
+    start: ~1556-08
+    place: eu.astrakhan
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.astrakhan
+    kid: 莫斯科取得伏爾加河出海口的重要城鎮，能控制更多往返裏海的路線。
+    sources:
+      - 伊莎貝爾・德・馬達里亞加《伊凡雷帝》阿斯特拉罕段
+    status: draft
+  - id: eu.1558-livonian-war
+    type: politics
+    title: 莫斯科出兵利沃尼亞
+    start: 1558-01
+    place: eu.narva
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.livonia
+    kid: 莫斯科軍攻向波羅的海沿岸的利沃尼亞，想取得通商港口，鄰近國家也逐一介入。
+    sources:
+      - 約翰內斯・雷納《利沃尼亞史》1558 年入侵條
+    status: draft
+  - id: eu.1558-calais
+    type: siege
+    title: 法國收復加萊
+    start: "1558-01-07"
+    place: eu.calais
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.england
+    winner: eu.france
+    kid: 法軍攻下英格蘭在法國本土的最後據點。加萊回到法王治理。
+    sources:
+      - 弗朗索瓦・德・吉斯給亨利二世的加萊戰報（1558 年）；《卡托－康布雷齊和約》英法條款
+    status: draft
+  - id: eu.1559-cateau
+    type: alliance
+    title: 卡托－康布雷齊和約
+    start: "1559-04-03"
+    place: eu.le-cateau-cambresis
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.spain
+    kid: 法國與西班牙結束長年的義大利戰爭。西班牙繼續控制米蘭和那不勒斯，薩伏依收回大部分領地。
+    sources:
+      - 《卡托－康布雷齊和約》（1559 年 4 月 2–3 日），法國國家圖書館 https://catalogue.bnf.fr/ark:/12148/cb119704054
+    status: draft
+  - id: eu.1559-elizabeth-settlement
+    type: politics
+    title: 伊莉莎白重建英格蘭教會安排
+    start: "1559-04-29"
+    place: eu.london
+    importance: 2
+    sides:
+      - polity: eu.england
+    kid: 國會重立王室對英格蘭教會的權力，也要求使用同一套禮拜方式。信仰不同的人仍面臨限制。
+    sources:
+      - 《最高權威法》與《禮拜統一法》（1 Elizabeth I c. 1、2，1559 年）
+    status: draft
+  - id: eu.1561-vilnius-pact
+    type: alliance
+    title: 利沃尼亞邦聯瓦解
+    start: "1561-11-28"
+    place: eu.vilnius
+    importance: 2
+    sides:
+      - polity: eu.livonia
+      - polity: eu.lithuania
+      - polity: eu.courland
+    kid: 利沃尼亞各地尋求外援。里加灣南側成立庫爾蘭公國，其他地區分別轉向瑞典或立陶宛等地。
+    detail: 里加留作自由市至 1581 年，納爾瓦和塔爾圖當時為莫斯科軍佔領。
+    sources:
+      - 《維爾紐斯協約》（Pacta subiectionis，1561 年 11 月 28 日）
+    status: draft
+  - id: eu.1562-wassy
+    type: politics
+    title: 瓦西的信徒遇害
+    start: "1562-03-01"
+    place: eu.wassy
+    importance: 2
+    sides:
+      - name: 吉斯公爵隨從
+      - name: 胡格諾派會眾
+    kid: 吉斯公爵隨從攻擊正在聚會的新教徒，許多人死傷。法國各地的宗教衝突很快演變成戰爭。
+    sources:
+      - 《1562 年瓦西事件》天主教及新教兩方印本，法國國家圖書館 Gallica；馬克・格林格拉斯《法國宗教戰爭》
+    status: draft
+  - id: eu.1565-malta-siege
+    type: siege
+    title: 馬爾他大圍城
+    start: "1565-05-18"
+    end: "1565-09-11"
+    place: eu.birgu
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.hospital
+    kid: 鄂圖曼船隊登陸圍攻騎士團。島民和守軍撐過幾個月，援軍抵達後鄂圖曼撤走。
+    sources:
+      - 法蘭西斯科・巴爾比・迪・科雷焦《1565 年馬爾他圍城日記》
+    status: draft
+  - id: eu.1566-beeldenstorm
+    type: politics
+    title: 低地地區的聖像破壞
+    start: "1566-08-10"
+    place: eu.steenvoorde
+    importance: 2
+    sides:
+      - polity: eu.spain
+      - name: 部分加爾文派群眾
+    kid: 一些新教徒闖入教堂，破壞他們反對崇敬的聖像。天主教社群失去珍視的物件，王室隨後加強鎮壓。
+    sources:
+      - 馬庫斯・范・瓦爾內韋克《尼德蘭騷亂紀事》1566 年破壞聖像段
+    status: draft

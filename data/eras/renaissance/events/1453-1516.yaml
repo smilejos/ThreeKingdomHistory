@@ -1,0 +1,719 @@
+events:
+  - id: eu.1453-castillon
+    type: battle
+    title: 卡斯蒂永戰役
+    start: "1453-07-17"
+    place: eu.castillon
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.england
+    kid: 法軍用火炮守住營地，英軍將領塔爾博特戰死。波爾多失去重要援軍。
+    detail: 勝方為法軍。英格蘭的最後據點還有加萊。
+    sources:
+      - 讓・沙蒂耶《查理七世紀事》卡斯蒂永戰役
+    status: draft
+  - id: eu.1453-bordeaux
+    type: surrender
+    title: 百年戰爭結束
+    start: "1453-10-19"
+    place: eu.bordeaux
+    importance: 1
+    sides:
+      - polity: eu.france
+      - polity: eu.england
+    kid: 法軍在卡斯蒂永得勝後，波爾多再次向法王投降。英法這場打了好幾代的戰爭就此收尾，英格蘭仍握有加萊。
+    detail: 1453 年是通行的終戰年，當年沒有一份正式的英法終戰條約。
+    sources:
+      - 讓・沙蒂耶《查理七世紀事》波爾多投降
+    status: draft
+  - id: eu.1458-athens
+    type: surrender
+    title: 鄂圖曼控制雅典衛城
+    start: 1458-06
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.athens-duchy
+    kid: 鄂圖曼先取得雅典城區，衛城守軍後來也交出堡壘。雅典公國失去核心。
+    sources:
+      - 拉奧尼科斯・哈爾科孔迪利斯《歷史證明》雅典失陷段
+    status: draft
+  - id: eu.1459-smederevo
+    type: surrender
+    title: 斯梅代雷沃投降
+    start: "1459-06-20"
+    place: eu.smederevo
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.serbia-medieval
+    kid: 守軍交出塞爾維亞最後一座主要首都堡壘，鄂圖曼接管這一帶。
+    sources:
+      - 克里托布洛斯《穆罕默德二世史》塞爾維亞投降段
+    status: draft
+  - id: eu.1460-morea
+    type: surrender
+    title: 鄂圖曼接管摩里亞
+    start: "1460-05-29"
+    place: eu.mystras
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.east-rome
+    kid: 鄂圖曼軍隊進入米斯特拉斯，東羅馬皇室在希臘南部的統治走到終點。
+    detail: 少數要塞其後才投降。摩奈姆瓦夏的後續事態與米斯特拉斯不同。
+    sources:
+      - 斯弗蘭齊斯《小編年史》摩里亞失陷條
+    status: draft
+  - id: eu.1461-trebizond
+    type: surrender
+    title: 特拉比松投降
+    start: "1461-08-15"
+    place: eu.trapezus
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.trebizond
+    winner: eu.ottoman
+    kid: 鄂圖曼陸軍和船隊從兩面逼近。特拉比松交出城池，黑海南岸的帝國結束。
+    sources:
+      - 克里托布洛斯《穆罕默德二世史》特拉比松遠征段
+    status: draft
+  - id: eu.1462-gibraltar
+    type: surrender
+    title: 卡斯提亞奪取直布羅陀
+    start: "1462-08-20"
+    place: eu.gibraltar
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.granada
+    kid: 卡斯提亞軍奪下海峽旁的山城。它後來成為控制兩片海洋往來的重要據點。
+    sources:
+      - 直布羅陀文化遺產部〈歷史年表〉1462、1501 條 https://www.ministryforheritage.gi/explore-our-heritage/timelines
+    status: draft
+  - id: eu.1462-lesbos
+    type: siege
+    title: 萊斯博斯島失守
+    start: 1462-09
+    place: eu.mytilene
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.genoa
+    winner: eu.ottoman
+    kid: 鄂圖曼軍從海上圍住米蒂利尼。熱那亞出身的島上領主交城，居民面對遷徙與新統治。
+    sources:
+      - 克里托布洛斯《穆罕默德二世史》萊斯博斯島遠征段
+    status: draft
+  - id: eu.1463-bosnia
+    type: politics
+    title: 波士尼亞王國覆亡
+    start: ~1463-06
+    place: eu.jajce
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.bosnia
+    kid: 鄂圖曼攻入波士尼亞，國王被俘。匈牙利後來守住部分北方要塞，戰線還在變。
+    detail: 國王被捕與王城易手多在春末至初夏，格子按核心城市。
+    sources:
+      - 拉奧尼科斯・哈爾科孔迪利斯《歷史證明》波士尼亞遠征段
+    status: draft
+  - id: eu.1466-torun
+    type: alliance
+    title: 第二次托倫和約
+    start: "1466-10-19"
+    place: eu.torun
+    importance: 2
+    sides:
+      - polity: eu.poland
+      - polity: eu.teutonic
+    kid: 波蘭取得格但斯克等港口和土地，條頓騎士團仍治理東部領地，並向波蘭王效忠。
+    sources:
+      - 《第二次托倫和約》（1466 年 10 月 19 日）
+    status: draft
+  - id: eu.1468-karaman
+    type: politics
+    title: 鄂圖曼奪取科尼亞
+    start: ~1468-07
+    place: eu.konya
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.karaman
+    kid: 鄂圖曼取得科尼亞。卡拉曼家族仍在其他地方抵抗，地方統治逐步被瓦解。
+    sources:
+      - 法蒂赫時代《阿希克帕夏扎德史》卡拉曼遠征段
+    status: draft
+  - id: eu.1469-royal-marriage
+    type: alliance
+    title: 卡斯提亞與亞拉岡聯姻
+    start: "1469-10-19"
+    place: eu.valladolid
+    importance: 1
+    sides:
+      - polity: eu.castile
+      - polity: eu.aragon
+    kid: 卡斯提亞的伊莎貝拉與亞拉岡的斐迪南結婚。兩個王家聯手，兩地仍各有法律和政府。
+    detail: 婚禮為 10 月 19 日。1479 年斐迪南繼承亞拉岡後，共同王權才穩定成形。
+    sources:
+      - 《天主教雙王婚姻協議》（1469 年塞爾韋拉條款）；拉斐爾・多明格斯・卡薩斯《天主教雙王的藝術與禮儀》
+    status: draft
+  - id: eu.1470-negroponte
+    type: siege
+    title: 內格羅蓬特失守
+    start: "1470-07-12"
+    place: eu.chalkida
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.venice
+    winner: eu.ottoman
+    kid: 鄂圖曼攻下優卑亞島的威尼斯堡城。威尼斯少了一個重要的愛琴海港口。
+    sources:
+      - 焦瓦尼・馬里亞・安焦萊洛《土耳其人史》內格羅蓬特段
+    status: draft
+  - id: eu.1471-tangier
+    type: politics
+    title: 葡萄牙進駐丹吉爾
+    start: 1471-08
+    place: eu.tangier
+    importance: 2
+    sides:
+      - polity: eu.portugal
+    kid: 葡軍攻下附近的阿爾西拉後，丹吉爾守軍撤離，葡萄牙接收了海峽南岸的港口。
+    sources:
+      - 魯伊・德・皮納《阿方索五世編年史》阿爾西拉與丹吉爾段
+    status: draft
+  - id: eu.1473-otlukbeli
+    type: battle
+    title: 奧特盧克貝利戰役
+    start: "1473-08-11"
+    place: eu.otlukbeli
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.aq
+    winner: eu.ottoman
+    kid: 鄂圖曼擊敗白羊王朝的軍隊。白羊仍保有國家，但難以向安納托利亞西邊擴張。
+    sources:
+      - 安焦萊洛《土耳其人史》烏尊哈桑戰事段
+    status: draft
+  - id: eu.1475-caffa
+    type: siege
+    title: 卡法落入鄂圖曼手中
+    start: 1475-06
+    place: eu.feodosia
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.genoa
+    winner: eu.ottoman
+    kid: 鄂圖曼拿下熱那亞在克里米亞的重要港口，一些居民被迫離鄉。鄂圖曼勢力進入黑海北岸。
+    sources:
+      - 米歇爾・巴拉爾《熱那亞人的羅馬尼亞》所引 1475 年卡法失陷文書
+    status: draft
+  - id: eu.1477-nancy
+    type: battle
+    title: 南錫戰役與勃艮第分裂
+    start: "1477-01-05"
+    place: eu.nancy
+    importance: 2
+    sides:
+      - polity: eu.lorraine
+      - polity: eu.burgundy-duchy
+    winner: eu.lorraine
+    kid: 大膽查理在南錫戰死。法王奪回公國本部，他的女兒瑪麗則維持低地領地。
+    sources:
+      - 菲利普・德・科米納《回憶錄》南錫戰役與勃艮第繼承
+    status: draft
+  - id: eu.1478-novgorod
+    type: politics
+    title: 莫斯科兼併諾夫哥羅德
+    start: 1478-01
+    place: eu.novgorod
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.novgorod
+    kid: 伊凡三世接管城市，把象徵市民集會的鐘移走。諾夫哥羅德從此由莫斯科治理。
+    sources:
+      - 《莫斯科編年彙編》1477–1478 年諾夫哥羅德條
+    status: draft
+  - id: eu.1480-ugra
+    type: politics
+    title: 烏格拉河對峙
+    start: 1480-10
+    place: eu.ugra
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.golden-horde
+    kid: 莫斯科軍和大帳汗國隔河對峙，汗軍後來撤走。莫斯科不再接受汗國的支配。
+    sources:
+      - 《莫斯科編年彙編》1480 年烏格拉河條
+    status: draft
+  - id: eu.1481-provence
+    type: succession
+    title: 法王接收普羅旺斯
+    start: 1481-12
+    place: eu.marseille
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.provence
+    kid: 安茹家族的伯爵去世後，按遺囑由法王接手普羅旺斯。當地仍保有部分舊制度。
+    sources:
+      - 安茹的查理四世遺囑（1481 年），見法國國家檔案館普羅旺斯繼承文書
+    status: draft
+  - id: eu.1482-arras
+    type: alliance
+    title: 阿拉斯和約
+    start: "1482-12-23"
+    place: eu.arras
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.burgundian-netherlands
+    kid: 法王和哈布斯堡家族暫時議和。阿圖瓦和勃艮第伯國隨一樁擬議婚約轉給法方。
+    sources:
+      - 《阿拉斯和約》（1482 年 12 月 23 日）
+    status: draft
+  - id: eu.1484-moldavian-ports
+    type: politics
+    title: 鄂圖曼取得基利亞與白城
+    start: 1484-08
+    place: eu.kiliya
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.moldavia
+    kid: 兩座河口要塞相繼易手，摩爾達維亞失去通向黑海的重要港口。
+    sources:
+      - 格里戈雷・烏雷凱《摩爾達維亞編年史》斯特凡三世條
+    status: draft
+  - id: eu.1485-bosworth
+    type: battle
+    title: 薔薇戰爭結束與都鐸王朝
+    start: "1485-08-22"
+    place: eu.bosworth
+    importance: 1
+    sides:
+      - name: 都鐸軍
+      - name: 理查三世軍
+    winner: 都鐸軍
+    kid: 亨利・都鐸在博斯沃思擊敗理查三世，成為亨利七世。英格蘭開始由都鐸王朝統治。
+    detail: 1487 年斯托克原野仍有王位爭奪。這張卡以 1485 年王朝交替為重點。
+    sources:
+      - 波利多爾・維吉爾《英格蘭史》博斯沃思戰役；英格蘭歷史遺產委員會戰場紀錄 https://historicengland.org.uk/listing/heritage-gateway/results/record/25e5c862-668d-4de6-9373-fa165ada34ac/MLE3234
+    status: draft
+  - id: eu.1485-tver
+    type: politics
+    title: 莫斯科兼併特維爾
+    start: 1485-09
+    place: eu.tver
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.tver
+    kid: 特維爾大公逃離後，伊凡三世將這個曾和莫斯科競爭的公國納入統治。
+    sources:
+      - 《莫斯科編年彙編》1485 年特維爾條
+    status: draft
+  - id: eu.1487-malaga
+    type: siege
+    title: 馬拉加投降
+    start: "1487-08-18"
+    place: eu.malaga
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.granada
+    kid: 卡斯提亞攻下格拉納達的重要港口。許多穆斯林居民失去自由，被賣為奴。
+    sources:
+      - 埃爾南多・德爾・普爾加《天主教雙王紀事》馬拉加之圍
+    status: draft
+  - id: eu.1489-cyprus-venice
+    type: politics
+    title: 威尼斯接收賽普勒斯
+    start: "1489-02-26"
+    place: eu.famagusta
+    importance: 2
+    sides:
+      - polity: eu.venice
+      - polity: eu.cyprus-medieval
+    kid: 女王卡特琳娜交出統治權。威尼斯接管這座位在東地中海的島嶼。
+    sources:
+      - 喬治・布斯特羅尼奧斯《賽普勒斯紀事》卡特琳娜退位段
+    status: draft
+  - id: eu.1492-granada
+    type: surrender
+    title: 格拉納達投降
+    start: "1492-01-02"
+    place: eu.granada
+    importance: 1
+    sides:
+      - polity: eu.castile
+        team: 1
+      - polity: eu.aragon
+        team: 1
+      - polity: eu.granada
+        team: 2
+    kid: 格拉納達的統治者交出城池。伊比利半島最後一個穆斯林王國結束，城裡的穆斯林居民仍在生活。
+    sources:
+      - 哥倫布《首航日誌》序言（拉斯・卡薩斯節錄本） https://ems.kcl.ac.uk/content/etext/e020.html
+    status: draft
+  - id: eu.1492-alhambra-decree
+    type: migration
+    title: 王室下令驅逐猶太人
+    start: 1492-03
+    place: eu.granada
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.aragon
+    kid: 兩地君主命令猶太人改信基督宗教或離開。許多家庭被迫丟下家園，移居葡萄牙、北非或鄂圖曼領地。
+    detail: 原件日期為儒略曆 3 月 31 日，資料格式以三月記。
+    sources:
+      - 《阿爾罕布拉詔令》（1492 年 3 月 31 日），西曼卡斯總檔案館 https://www.fau.edu/artsandletters/pjhr/chhre/pdf/hh-alhambra-1492-english.pdf
+    status: draft
+  - id: eu.1492-columbus
+    type: journey
+    title: 哥倫布首航
+    start: "1492-08-03"
+    end: "1493-03-15"
+    place: eu.palos
+    importance: 1
+    sides:
+      - polity: eu.castile
+    topics:
+      - power
+    people:
+      - 克里斯多福・哥倫布
+    evidence:
+      - record
+    kid: 哥倫布往西航行，到達泰諾人等族群生活的加勒比海。此後歐洲殖民擴張，原住民面對征服、疫病和奴役。
+    detail: 航線畫到大西洋底圖邊緣。1492 年 10 月 12 日登陸的島嶼原住民稱瓜納哈尼，對應今天哪一座島仍有爭論。
+    routes:
+      - polity: eu.castile
+        kind: journey
+        path:
+          - eu.palos
+          - - -10
+            - 35
+          - - -15
+            - 30
+          - - -17.1
+            - 28.09
+          - - -22
+            - 27
+          - - -30
+            - 25
+        start: "1492-08-03"
+        end: "1492-10-12"
+        label: 航向加勒比海
+    sources:
+      - 哥倫布《首航日誌》1492 年 8 月 3 日、10 月 12 日及 10 月 14 日（拉斯・卡薩斯節錄本） https://ems.kcl.ac.uk/content/etext/e020.html
+    status: draft
+  - id: eu.1493-senlis
+    type: alliance
+    title: 桑利斯條約
+    start: "1493-05-23"
+    place: eu.senlis
+    importance: 3
+    sides:
+      - polity: eu.france
+      - polity: eu.burgundian-netherlands
+    kid: 雙方取消原擬婚姻帶來的安排，阿圖瓦和勃艮第伯國重回哈布斯堡家族手中。
+    sources:
+      - 《桑利斯條約》（1493 年 5 月 23 日）
+    status: draft
+  - id: eu.1493-isles
+    type: politics
+    title: 蘇格蘭王室接管群島領主權
+    start: ~1493-07
+    place: eu.stornoway
+    importance: 2
+    sides:
+      - polity: eu.scotland
+      - polity: eu.isles-lord
+    kid: 蘇格蘭國王取消群島領主的權力，但各島的家族首領仍有地方影響力。
+    sources:
+      - 《蘇格蘭議會檔案》詹姆士四世時期群島領主沒收案（1493 年）
+    status: draft
+  - id: eu.1494-tordesillas
+    type: alliance
+    title: 托德西利亞斯條約
+    start: "1494-06-07"
+    place: eu.tordesillas
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.portugal
+    kid: 兩國畫一條海上的線，約定各自取得海外土地的範圍。原住民族沒有參與決定。
+    sources:
+      - 《托德西利亞斯條約》（1494 年 6 月 7 日），印度總檔案館
+    status: draft
+  - id: eu.1494-italian-wars
+    type: politics
+    title: 義大利戰爭開始
+    start: "1494-09-02"
+    place: eu.turin
+    importance: 1
+    sides:
+      - polity: eu.france
+      - polity: eu.naples
+    kid: 法王查理八世率軍越過阿爾卑斯山，想奪取那不勒斯。義大利各國開始改組同盟。
+    detail: 法王主隊經蒙熱內夫爾山口、蘇薩抵達杜林。其他軍隊有不同路線。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - [6.64, 44.90]
+          - [6.72, 44.93]
+          - [6.88, 44.95]
+          - [7.05, 45.14]
+          - eu.turin
+        start: "1494-09-02"
+        end: "1494-09-05"
+        label: 越過阿爾卑斯
+    sources:
+      - 菲利普・德・科米納《回憶錄》查理八世進入義大利段 https://upload.wikimedia.org/wikipedia/commons/4/4d/California_Digital_Library_%28IA_memoirsofphilipd02commiala%29.pdf#page=140
+    status: draft
+  - id: eu.1497-gama-departure
+    type: journey
+    title: 達伽馬船隊從里斯本啟程
+    start: "1497-07-08"
+    end: "1498-05-20"
+    place: eu.lisbon
+    importance: 2
+    sides:
+      - polity: eu.portugal
+    topics:
+      - power
+    people:
+      - 瓦斯科・達伽馬
+    evidence:
+      - record
+    kid: 葡萄牙船隊出航，準備繞過非洲南端尋找前往印度的海路。
+    routes:
+      - polity: eu.portugal
+        kind: journey
+        path:
+          - eu.lisbon
+          - - -12
+            - 35
+          - - -17.5
+            - 29
+          - - -21
+            - 22
+          - - -24
+            - 15
+        start: "1497-07-08"
+        end: "1497-08-03"
+        label: 航向非洲外海
+    sources:
+      - 無名作者《達伽馬首次印度航行記》1497 年 7 月 8 日條 https://www.gutenberg.org/files/46440/46440-h/46440-h.htm
+    status: draft
+  - id: eu.1498-gama-india
+    type: journey
+    title: 達伽馬到印度
+    start: "1498-05-20"
+    place: eu.lisbon
+    importance: 1
+    sides:
+      - polity: eu.portugal
+    topics:
+      - power
+    people:
+      - 瓦斯科・達伽馬
+    evidence:
+      - record
+    kid: 達伽馬繞過非洲抵達卡利卡特。印度洋本來就有活躍貿易，葡萄牙後來也用軍力爭奪航路。
+    detail: 事件日期為印度到達日。歐洲端以里斯本標點，航路在 1497 年出航卡播映。
+    sources:
+      - 無名作者《達伽馬首次印度航行記》1498 年五月卡利卡特條 https://www.gutenberg.org/files/46440/46440-h/46440-h.htm
+    status: draft
+  - id: eu.1499-milan-france
+    type: politics
+    title: 法國奪取米蘭
+    start: 1499-09
+    place: eu.mediolanum
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.milan
+    kid: 路易十二派兵攻入米蘭。斯福爾扎家族曾短暫奪回城池，後來又被法軍趕走。
+    sources:
+      - 馬里諾・薩努多《日記》1499 年 9 月米蘭條
+    status: draft
+  - id: eu.1500-cabral
+    type: journey
+    title: 卡布拉爾船隊抵達巴西
+    start: "1500-04-22"
+    place: eu.lisbon
+    importance: 2
+    sides:
+      - polity: eu.portugal
+    topics:
+      - power
+    people:
+      - 佩德羅・阿爾瓦雷斯・卡布拉爾
+    evidence:
+      - record
+    kid: 葡萄牙船隊來到原住民族居住的海岸。此後殖民者擴張，原住民土地被奪，也有人被迫勞動。
+    routes:
+      - polity: eu.portugal
+        kind: journey
+        path:
+          - eu.lisbon
+          - - -11
+            - 35
+          - - -17
+            - 30
+          - - -22
+            - 24
+          - - -26
+            - 17
+          - - -30
+            - 15
+        start: "1500-03-09"
+        end: "1500-04-22"
+        label: 航向南美洲
+    sources:
+      - 佩羅・瓦斯・德・卡米尼亞致曼努埃爾一世書（1500 年 5 月 1 日），葡萄牙國家檔案館
+    status: draft
+  - id: eu.1501-safavids
+    type: founding
+    title: 伊斯瑪儀建立薩法維王朝
+    start: ~1501-07
+    place: eu.tabriz
+    importance: 2
+    sides:
+      - polity: eu.safavid
+      - polity: eu.aq
+    kid: 伊斯瑪儀進入大不里士，自立為沙阿，宣布以什葉派為國家信仰。
+    sources:
+      - 哈桑・貝格・魯姆魯《最佳編年史》伊斯瑪儀即位條；大都會藝術博物館伊朗年表 https://82nd-and-fifth.metmuseum.org/toah/ht/08/wai.html
+    status: draft
+  - id: eu.1502-great-horde
+    type: politics
+    title: 克里米亞汗國擊敗大帳汗國
+    start: ~1502-06
+    place: eu.saray
+    importance: 2
+    sides:
+      - polity: eu.crimea
+      - polity: eu.golden-horde
+    kid: 克里米亞的汗擊敗長期對手。伏爾加河岸和草原的控制隨後分散到不同勢力。
+    sources:
+      - 艾倫・費雪《克里米亞韃靼人》門格里・格來與大帳汗國段
+    status: draft
+  - id: eu.1504-naples-spanish
+    type: politics
+    title: 亞拉岡接掌那不勒斯
+    start: 1504-01
+    place: eu.neapolis
+    importance: 2
+    sides:
+      - polity: eu.aragon
+      - polity: eu.naples
+    kid: 法軍退出主要據點後，斐迪南的總督治理那不勒斯。後來它成為西班牙王室的領地。
+    sources:
+      - 弗朗切斯科・圭恰迪尼《義大利史》加里利亞諾戰後安排
+    status: draft
+  - id: eu.1506-bologna
+    type: politics
+    title: 教宗接管波隆那
+    start: 1506-11
+    place: eu.bologna
+    importance: 2
+    sides:
+      - polity: eu.papal
+      - polity: eu.bologna
+    kid: 教宗儒略二世進入波隆那，本蒂沃利奧家族離城，教宗重新直接管理城市。
+    sources:
+      - 帕里斯・德・格拉西斯《儒略二世日記》1506 年波隆那入城條
+    status: draft
+  - id: eu.1509-oran
+    type: siege
+    title: 卡斯提亞攻占奧蘭
+    start: "1509-05-17"
+    place: eu.oran
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.zayyanid
+    kid: 卡斯提亞的遠征軍攻取北非港口奧蘭，當地居民遭遇戰火和俘掠。
+    sources:
+      - 胡安・德・巴列霍《西斯內羅斯樞機傳》奧蘭遠征段
+    status: draft
+  - id: eu.1510-pskov
+    type: politics
+    title: 莫斯科兼併普斯科夫
+    start: 1510-01
+    place: eu.pskov
+    importance: 2
+    sides:
+      - polity: eu.russia
+      - polity: eu.pskov
+    kid: 瓦西里三世取消普斯科夫的市民集會，一些家庭被遷走，城市改由莫斯科治理。
+    sources:
+      - 《普斯科夫第三編年史》1510 年吞併條
+    status: draft
+  - id: eu.1512-navarre
+    type: politics
+    title: 南納瓦拉遭佔領
+    start: 1512-07
+    place: eu.pamplona
+    importance: 2
+    sides:
+      - polity: eu.castile
+      - polity: eu.navarre
+    kid: 斐迪南的軍隊進入潘普洛納，納瓦拉王室在庇里牛斯山北面保住一部分領土。
+    sources:
+      - 何塞・馬里亞・拉卡拉《納瓦拉王國政治史》1512 年征服段
+    status: draft
+  - id: eu.1512-medici-return
+    type: politics
+    title: 梅第奇家族重返佛羅倫斯
+    start: 1512-09
+    place: eu.florence
+    importance: 2
+    sides:
+      - polity: eu.florence
+    kid: 外軍攻下鄰近的普拉托，佛羅倫斯共和政府倒台，梅第奇家族返回掌權。
+    sources:
+      - 弗朗切斯科・圭恰迪尼《義大利史》普拉托與梅第奇回歸段
+    status: draft
+  - id: eu.1515-marignano
+    type: battle
+    title: 馬里尼亞諾戰役
+    start: "1515-09-13"
+    place: eu.marignano
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.swiss
+    winner: eu.france
+    kid: 法王法蘭西斯一世擊敗來援的瑞士軍，重新控制米蘭。
+    sources:
+      - 法蘭西斯一世致母親薩伏依的露易絲書，1515 年馬里尼亞諾戰報
+    status: draft
+  - id: eu.1516-marj-dabiq
+    type: battle
+    title: 馬爾季達比克戰役
+    start: "1516-08-24"
+    place: eu.marj-dabiq
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.mamluk
+    winner: eu.ottoman
+    kid: 塞利姆的軍隊擊敗馬木路克軍，阿勒坡與敘利亞多地此後改由鄂圖曼統治。
+    sources:
+      - 伊本・伊亞斯《時代花朵》1516 年敘利亞戰事條
+    status: draft

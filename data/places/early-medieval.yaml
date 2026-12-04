@@ -1,0 +1,113 @@
+# 中世紀前期歷史地圖：本期新增的地點；已有的城市沿用 data/places 其他檔案
+places:
+  - {id: eu.aachen, name: 亞琛, kind: capital, coord: [6.083, 50.775], tier: 1, modern: 德國亞琛, conf: medium, status: draft}
+  - {id: eu.ad-decimum, name: 十里地戰場, kind: battlefield, coord: [10.29, 36.745], tier: 3, modern: 突尼西亞突尼斯南郊約地, conf: low, status: draft}
+  - {id: eu.afyonkarahisar, name: 阿克羅伊農戰場, kind: battlefield, coord: [30.54, 38.76], tier: 3, modern: 土耳其阿菲永卡拉希薩爾附近, conf: low, status: draft}
+  - {id: eu.aire-sur-ladour, name: 阿杜爾河畔艾爾, kind: city, coord: [-0.26, 43.7], tier: 3, modern: 法國阿杜爾河畔艾爾, conf: medium, status: draft}
+  - {id: eu.arles, name: 亞爾勒, kind: city, coord: [4.63, 43.68], tier: 3, modern: 法國亞爾勒, conf: medium, status: draft}
+  - {id: eu.attigny, name: 阿蒂尼, kind: city, coord: [4.58, 49.48], tier: 3, modern: 法國阿蒂尼, conf: medium, status: draft}
+  - {id: eu.baghdad, name: 巴格達, kind: capital, coord: [44.36, 33.34], tier: 2, modern: 伊拉克巴格達, exists: {from: "762-07"}, conf: high, status: draft}
+  - {id: eu.ballon, name: 巴隆戰場, kind: battlefield, coord: [-2.11, 47.67], tier: 3, modern: 法國雷東附近, conf: low, status: draft}
+  - {id: eu.barcelona, name: 巴塞隆納, kind: city, coord: [2.175, 41.383], tier: 1, modern: 西班牙巴塞隆納, conf: medium, status: draft}
+  - {id: eu.bergen, name: 卑爾根, kind: site, coord: [5.32, 60.39], tier: 3, modern: 挪威卑爾根一帶的海岸, conf: medium, status: draft}
+  - {id: eu.bolgar, name: 博爾加爾, kind: capital, coord: [49.06, 54.98], tier: 2, modern: 俄羅斯韃靼斯坦博爾加爾遺址, conf: medium, status: draft}
+  - {id: eu.braga, name: 布拉加, kind: city, coord: [-8.43, 41.55], tier: 3, modern: 葡萄牙布拉加, conf: medium, status: draft}
+  - {id: eu.bremen, name: 不來梅, kind: city, coord: [8.81, 53.08], tier: 3, modern: 德國不來梅, conf: medium, status: draft}
+  - {id: eu.brenta, name: 布倫塔河戰場, kind: battlefield, coord: [11.92, 45.5], tier: 3, modern: 義大利帕多瓦東北布倫塔河流域, conf: low, status: draft}
+  - {id: eu.brunanburh, name: 布魯南堡戰場, kind: battlefield, coord: [-3, 53.33], tier: 3, modern: 英國威勒爾半島布朗伯勒假說, conf: low, status: draft}
+  - {id: eu.canterbury, name: 坎特伯里, kind: capital, coord: [1.08, 51.28], tier: 2, modern: 英國坎特伯里, conf: medium, status: draft}
+  - {id: eu.cividale, name: 奇維達萊, kind: city, coord: [13.43, 46.09], tier: 3, modern: 義大利弗留利奇維達萊, conf: medium, status: draft}
+  - {id: eu.cluny, name: 克呂尼, kind: site, coord: [4.66, 46.43], tier: 3, modern: 法國克呂尼修道院, exists: {from: "~910-09"}, conf: high, status: draft}
+  - {id: eu.cordoba, name: 哥多華, kind: capital, coord: [-4.78, 37.88], tier: 1, modern: 西班牙哥多華, conf: medium, status: draft}
+  - {id: eu.covadonga, name: 科瓦東加, kind: battlefield, coord: [-5.05, 43.31], tier: 3, modern: 西班牙阿斯圖里亞斯科瓦東加, conf: low, status: draft}
+  - {id: eu.dublin, name: 都柏林, kind: capital, coord: [-6.26, 53.34], tier: 2, modern: 愛爾蘭都柏林, conf: medium, status: draft}
+  - {id: eu.durrow, name: 杜羅, kind: site, coord: [-7.49, 53.32], tier: 3, modern: 愛爾蘭杜羅修道院舊址, conf: high, status: draft}
+  - {id: eu.eamont-bridge, name: 埃蒙特橋, kind: site, coord: [-2.74, 54.65], tier: 3, modern: 英國彭里斯南方埃蒙特河一帶, conf: low, status: draft}
+  - {id: eu.edington, name: 埃丁頓戰場, kind: battlefield, coord: [-2.11, 51.28], tier: 3, modern: 英國威爾特郡埃丁頓, conf: low, status: draft}
+  - {id: eu.eresburg, name: 埃雷斯堡, kind: fort, coord: [8.85, 51.45], tier: 3, modern: 德國上馬斯貝格山丘, conf: medium, status: draft}
+  - {id: eu.esztergom, name: 埃斯泰爾戈姆, kind: capital, coord: [18.74, 47.8], tier: 2, modern: 匈牙利埃斯泰爾戈姆, conf: medium, status: draft}
+  - {id: eu.fontenoy-en-puisaye, name: 豐特努瓦戰場, kind: battlefield, coord: [3.31, 47.65], tier: 3, modern: 法國普伊賽地區豐特努瓦, conf: medium, status: draft}
+  - {id: eu.frankfurt, name: 法蘭克福, kind: city, coord: [8.68, 50.11], tier: 3, modern: 德國美因河畔法蘭克福, conf: medium, status: draft}
+  - {id: eu.fritzlar, name: 弗里茨拉爾, kind: city, coord: [9.27, 51.13], tier: 3, modern: 德國弗里茨拉爾, conf: medium, status: draft}
+  - {id: eu.fustat, name: 福斯塔特, kind: capital, coord: [31.23, 30.01], tier: 2, modern: 埃及開羅舊城, exists: {from: "~641-07"}, conf: high, status: draft}
+  - {id: eu.gandersheim, name: 甘德斯海姆, kind: site, coord: [10.02, 51.87], tier: 3, modern: 德國巴特甘德斯海姆修道院, exists: {from: "~856-07"}, conf: high, status: draft}
+  - {id: eu.genoa, name: 熱那亞, kind: city, coord: [8.93, 44.41], tier: 3, modern: 義大利熱那亞, conf: medium, status: draft}
+  - {id: eu.gniezno, name: 格涅茲諾, kind: capital, coord: [17.6, 52.54], tier: 2, modern: 波蘭格涅茲諾, conf: medium, status: draft}
+  - {id: eu.great-zab, name: 大札卜河戰場, kind: battlefield, coord: [43.48, 36.04], tier: 3, modern: 伊拉克摩蘇爾東南大札卜河下游, conf: low, status: draft}
+  - {id: eu.guadalete, name: 伊比利海峽附近戰場, kind: battlefield, coord: [-5.77, 36.28], tier: 3, modern: 西班牙拉漢達一帶的定位假說, conf: low, status: draft}
+  - {id: eu.gyor, name: 吉奧爾, kind: site, coord: [17.63, 47.69], tier: 3, modern: 匈牙利吉奧爾，代表多瑙河中游, conf: low, status: draft}
+  - {id: eu.haithabu, name: 海澤比, kind: site, coord: [9.56, 54.49], tier: 3, modern: 德國哈德比遺址, exists: {from: "~770-07"}, conf: high, status: draft}
+  - {id: eu.heraklion, name: 赫拉克利翁, kind: city, coord: [25.13, 35.34], tier: 3, modern: 希臘克里特島伊拉克利翁，古坎迪亞, conf: medium, status: draft}
+  - {id: eu.ingelheim, name: 因格爾海姆, kind: site, coord: [8.05, 49.98], tier: 3, modern: 德國萊茵河畔因格爾海姆宮址, conf: medium, status: draft}
+  - {id: eu.iona, name: 愛奧那島, kind: site, coord: [-6.39, 56.33], tier: 3, modern: 英國蘇格蘭愛奧那島修道院, conf: high, status: draft}
+  - {id: eu.isonzo, name: 伊松佐河戰場, kind: battlefield, coord: [13.48, 45.83], tier: 3, modern: 義大利伊松佐河下游, conf: low, status: draft}
+  - {id: eu.jarrow, name: 賈羅, kind: site, coord: [-1.46, 54.98], tier: 3, modern: 英國賈羅聖保羅修道院, exists: {from: "~681-07"}, conf: high, status: draft}
+  - {id: eu.jelling, name: 耶靈, kind: site, coord: [9.42, 55.76], tier: 3, modern: 丹麥耶靈石碑, conf: high, status: draft}
+  - {id: eu.kairouan, name: 凱魯萬, kind: capital, coord: [10.1, 35.68], tier: 2, modern: 突尼西亞開羅安, exists: {from: "~670-07"}, conf: high, status: draft}
+  - {id: eu.kecskemet, name: 凱奇凱梅特, kind: site, coord: [19.69, 46.91], tier: 3, modern: 匈牙利凱奇凱梅特，代表盆地中部, conf: low, status: draft}
+  - {id: eu.kyiv, name: 基輔, kind: capital, coord: [30.52, 50.45], tier: 1, modern: 烏克蘭基輔, conf: medium, status: draft}
+  - {id: eu.lechfeld, name: 萊希費爾德戰場, kind: battlefield, coord: [10.88, 48.24], tier: 3, modern: 德國奧格斯堡以南萊希河平原, conf: medium, status: draft}
+  - {id: eu.leon, name: 萊昂, kind: capital, coord: [-5.57, 42.6], tier: 2, modern: 西班牙萊昂, conf: medium, status: draft}
+  - {id: eu.lindisfarne, name: 林迪斯法恩, kind: site, coord: [-1.8, 55.67], tier: 3, modern: 英國諾森伯蘭聖島, conf: high, status: draft}
+  - {id: eu.london, name: 倫敦, kind: city, coord: [-0.09, 51.51], tier: 1, modern: 英國倫敦古城與泰晤士河畔, conf: medium, status: draft}
+  - {id: eu.lower-don, name: 頓河下游, kind: site, coord: [39.7, 47.23], tier: 3, modern: 俄羅斯頓河畔羅斯托夫一帶，代表下頓河而非現代城市, conf: low, status: draft}
+  - {id: eu.luxeuil-les-bains, name: 呂克瑟伊, kind: site, coord: [6.38, 47.82], tier: 3, modern: 法國呂克瑟伊萊班修道院, conf: medium, status: draft}
+  - {id: eu.lyon, name: 里昂, kind: capital, coord: [4.83, 45.76], tier: 2, modern: 法國里昂, conf: medium, status: draft}
+  - {id: eu.maldon, name: 莫爾登戰場, kind: battlefield, coord: [0.7, 51.72], tier: 3, modern: 英國埃塞克斯莫爾登附近黑水河, conf: medium, status: draft}
+  - {id: eu.mazara-del-vallo, name: 馬扎拉德爾瓦洛, kind: city, coord: [12.59, 37.65], tier: 3, modern: 義大利西西里西部馬扎拉, conf: medium, status: draft}
+  - {id: eu.medina, name: 麥地那, kind: capital, coord: [39.61, 24.47], tier: 2, modern: 沙烏地阿拉伯麥地那, conf: medium, status: draft}
+  - {id: eu.medina-azahara, name: 麥地那阿札哈拉, kind: site, coord: [-4.87, 37.89], tier: 3, modern: 西班牙哥多華西郊宮城遺址, exists: {from: "~936-07"}, conf: high, status: draft}
+  - {id: eu.meerssen, name: 梅爾森, kind: city, coord: [5.75, 50.89], tier: 3, modern: 荷蘭梅爾森, conf: medium, status: draft}
+  - {id: eu.merv, name: 木鹿, kind: site, coord: [62.18, 37.66], tier: 3, modern: 土庫曼古梅爾夫遺址, conf: high, status: draft}
+  - {id: eu.mikulcice, name: 米庫爾契采, kind: site, coord: [17.09, 48.81], tier: 3, modern: 捷克米庫爾契采考古遺址, conf: high, status: draft}
+  - {id: eu.mons-lactarius, name: 乳山戰場, kind: battlefield, coord: [14.51, 40.73], tier: 3, modern: 義大利維蘇威火山南側約地, conf: low, status: draft}
+  - {id: eu.monte-cassino, name: 卡西諾山, kind: site, coord: [13.81, 41.49], tier: 3, modern: 義大利卡西諾山修道院, exists: {from: "~529-07"}, conf: high, status: draft}
+  - {id: eu.nineveh, name: 尼尼微附近戰場, kind: battlefield, coord: [43.17, 36.36], tier: 3, modern: 伊拉克摩蘇爾對岸尼尼微遺址一帶, conf: low, status: draft}
+  - {id: eu.novgorod, name: 諾夫哥羅德, kind: capital, coord: [31.28, 58.52], tier: 2, modern: 俄羅斯大諾夫哥羅德及南方古城址, exists: {from: "~850-07"}, conf: medium, status: draft}
+  - {id: eu.noyon, name: 努瓦永, kind: city, coord: [3, 49.58], tier: 3, modern: 法國努瓦永, conf: medium, status: draft}
+  - {id: eu.orleans, name: 奧爾良, kind: capital, coord: [1.91, 47.9], tier: 2, modern: 法國奧爾良, conf: medium, status: draft}
+  - {id: eu.oseberg, name: 奧塞貝格, kind: site, coord: [10.43, 59.32], tier: 3, modern: 挪威滕斯貝格北方船葬出土地, conf: high, status: draft}
+  - {id: eu.oviedo, name: 奧維耶多, kind: capital, coord: [-5.84, 43.36], tier: 2, modern: 西班牙阿斯圖里亞斯奧維耶多, exists: {from: "~761-07"}, conf: high, status: draft}
+  - {id: eu.palermo, name: 巴勒摩, kind: capital, coord: [13.36, 38.12], tier: 2, modern: 義大利西西里島巴勒摩, conf: medium, status: draft}
+  - {id: eu.pannonian-plain, name: 喀爾巴阡盆地中部, kind: site, coord: [19.63, 47.05], tier: 3, modern: 匈牙利多瑙河與蒂薩河之間, conf: low, status: draft}
+  - {id: eu.paris, name: 巴黎, kind: capital, coord: [2.35, 48.85], tier: 1, modern: 法國巴黎西堤島, conf: medium, status: draft}
+  - {id: eu.pavia, name: 帕維亞, kind: capital, coord: [9.16, 45.18], tier: 2, modern: 義大利帕維亞, conf: medium, status: draft}
+  - {id: eu.pliska, name: 普利斯卡, kind: capital, coord: [27.12, 43.39], tier: 2, modern: 保加利亞普利斯卡古都遺址, conf: high, status: draft}
+  - {id: eu.poznan, name: 波茲南, kind: capital, coord: [16.95, 52.41], tier: 2, modern: 波蘭波茲南主教座堂島, conf: medium, status: draft}
+  - {id: eu.preslav, name: 普雷斯拉夫, kind: capital, coord: [26.82, 43.15], tier: 2, modern: 保加利亞大普雷斯拉夫古城, conf: medium, status: draft}
+  - {id: eu.prum, name: 普呂姆, kind: site, coord: [6.42, 50.21], tier: 3, modern: 德國普呂姆修道院, conf: medium, status: draft}
+  - {id: eu.raqqada, name: 拉卡達, kind: capital, coord: [10.03, 35.6], tier: 2, modern: 突尼西亞開羅安以南王城遺址, exists: {from: "~876-07"}, conf: medium, status: draft}
+  - {id: eu.reims, name: 蘭斯, kind: city, coord: [4.03, 49.25], tier: 3, modern: 法國蘭斯, conf: medium, status: draft}
+  - {id: eu.reykjavik, name: 雷克雅維克, kind: site, coord: [-21.94, 64.15], tier: 2, modern: 冰島雷克雅維克早期定居點, exists: {from: "~870-07"}, conf: high, status: draft}
+  - {id: eu.roncevaux, name: 龍塞斯瓦列斯山口, kind: pass, coord: [-1.32, 43.02], tier: 3, modern: 西班牙與法國邊境庇里牛斯山口, conf: medium, status: draft}
+  - {id: eu.rouen, name: 盧昂, kind: capital, coord: [1.1, 49.44], tier: 2, modern: 法國盧昂, conf: medium, status: draft}
+  - {id: eu.ruthwell, name: 魯斯韋爾, kind: site, coord: [-3.41, 54.99], tier: 3, modern: 英國蘇格蘭魯斯韋爾十字架, conf: high, status: draft}
+  - {id: eu.saint-clair-sur-epte, name: 埃普特河畔聖克萊爾, kind: site, coord: [1.69, 49.21], tier: 3, modern: 法國埃普特河畔聖克萊爾, conf: medium, status: draft}
+  - {id: eu.saint-denis, name: 聖德尼, kind: site, coord: [2.36, 48.94], tier: 3, modern: 法國聖德尼大教堂, conf: high, status: draft}
+  - {id: eu.sbeitla, name: 斯貝特拉, kind: city, coord: [9.12, 35.24], tier: 3, modern: 突尼西亞斯貝特拉, conf: medium, status: draft}
+  - {id: eu.seligenstadt, name: 塞利根施塔特, kind: site, coord: [8.98, 50.04], tier: 3, modern: 德國塞利根施塔特修道院, conf: high, status: draft}
+  - {id: eu.simancas, name: 錫曼卡斯戰場, kind: battlefield, coord: [-4.83, 41.59], tier: 3, modern: 西班牙錫曼卡斯與皮蘇埃爾加河, conf: medium, status: draft}
+  - {id: eu.soissons, name: 蘇瓦松, kind: capital, coord: [3.33, 49.38], tier: 2, modern: 法國蘇瓦松, conf: medium, status: draft}
+  - {id: eu.squillace, name: 斯奎拉切, kind: site, coord: [16.51, 38.78], tier: 3, modern: 義大利斯奎拉切附近維瓦里烏姆約地, conf: low, status: draft}
+  - {id: eu.strasbourg, name: 史特拉斯堡, kind: city, coord: [7.75, 48.58], tier: 3, modern: 法國史特拉斯堡, conf: medium, status: draft}
+  - {id: eu.sutton-hoo, name: 薩頓胡, kind: site, coord: [1.34, 52.09], tier: 3, modern: 英國薩福克薩頓胡船葬遺址, conf: high, status: draft}
+  - {id: eu.taginae, name: 塔吉奈戰場, kind: battlefield, coord: [12.78, 43.23], tier: 3, modern: 義大利瓜爾多塔迪諾附近, conf: low, status: draft}
+  - {id: eu.tangier, name: 丹吉爾, kind: city, coord: [-5.8, 35.78], tier: 3, modern: 摩洛哥丹吉爾, conf: medium, status: draft}
+  - {id: eu.tbilisi, name: 提比里斯, kind: capital, coord: [44.79, 41.7], tier: 2, modern: 喬治亞提比里斯, conf: medium, status: draft}
+  - {id: eu.thetford, name: 塞特福德, kind: city, coord: [0.75, 52.41], tier: 3, modern: 英國諾福克塞特福德, conf: medium, status: draft}
+  - {id: eu.thingvellir, name: 辛格韋德利, kind: site, coord: [-21.12, 64.26], tier: 3, modern: 冰島辛格韋德利國家公園, conf: high, status: draft}
+  - {id: eu.toledo, name: 托雷多, kind: capital, coord: [-4.02, 39.86], tier: 2, modern: 西班牙托雷多, conf: medium, status: draft}
+  - {id: eu.tours, name: 圖爾, kind: city, coord: [0.69, 47.39], tier: 2, modern: 法國圖爾，亦代表圖爾與普瓦捷之間的戰區, conf: medium, status: draft}
+  - {id: eu.trelleborg, name: 特雷勒堡, kind: fort, coord: [11.27, 55.39], tier: 3, modern: 丹麥西蘭島斯勞厄爾瑟市西方環形堡壘, exists: {from: "~980-07"}, conf: high, status: draft}
+  - {id: eu.tricamarum, name: 特里卡馬魯姆戰場, kind: battlefield, coord: [10.05, 36.84], tier: 3, modern: 突尼西亞迦太基以西約地, conf: low, status: draft}
+  - {id: eu.tudmir-region, name: 穆爾西亞地區, kind: site, coord: [-1.13, 37.99], tier: 3, modern: 西班牙穆爾西亞周邊，代表圖德米爾地區, conf: low, status: draft}
+  - {id: eu.unstrut, name: 溫斯特魯特河戰場, kind: battlefield, coord: [11.35, 51.28], tier: 3, modern: 德國溫斯特魯特河中游約地, conf: low, status: draft}
+  - {id: eu.venice, name: 威尼斯, kind: capital, coord: [12.34, 45.44], tier: 2, modern: 義大利威尼斯里亞爾托, exists: {from: "~810-07"}, conf: high, status: draft}
+  - {id: eu.verden, name: 費爾登, kind: city, coord: [9.23, 52.92], tier: 3, modern: 德國阿勒河畔費爾登, conf: medium, status: draft}
+  - {id: eu.verdun, name: 凡爾登, kind: city, coord: [5.39, 49.16], tier: 3, modern: 法國凡爾登, conf: medium, status: draft}
+  - {id: eu.verona, name: 維洛納, kind: city, coord: [10.99, 45.44], tier: 3, modern: 義大利維洛納, conf: medium, status: draft}
+  - {id: eu.vouille, name: 武耶戰場, kind: battlefield, coord: [0.17, 46.64], tier: 3, modern: 法國維埃納省武耶附近, conf: medium, status: draft}
+  - {id: eu.whitby, name: 惠特比, kind: site, coord: [-0.61, 54.49], tier: 3, modern: 英國惠特比修道院, conf: medium, status: draft}
+  - {id: eu.winchester, name: 溫徹斯特, kind: capital, coord: [-1.31, 51.06], tier: 2, modern: 英國溫徹斯特, conf: medium, status: draft}
+  - {id: eu.yarmouk, name: 雅穆克河戰場, kind: battlefield, coord: [35.88, 32.82], tier: 3, modern: 敘利亞與約旦界河的下游一帶, conf: low, status: draft}
+  - {id: eu.york, name: 約克, kind: capital, coord: [-1.08, 53.96], tier: 2, modern: 英國約克, conf: medium, status: draft}

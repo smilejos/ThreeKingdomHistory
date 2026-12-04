@@ -3,7 +3,7 @@
 sources:
   - id: natural-earth
     name: Natural Earth
-    use: 世界地圖和中國地圖的陸地、河流、湖泊輪廓
+    use: 世界地圖和各地區地圖的陸地、河流、湖泊輪廓
     license: 公有領域
     url: https://www.naturalearthdata.com/
   - id: etopo-2022
@@ -17,6 +17,12 @@ sources:
     license: 依 CHGIS 使用條款
     url: https://chgis.fas.harvard.edu/
     regions: [cn]
+  - id: pleiades
+    name: Pleiades 古代地名庫
+    use: 羅馬時代古城的位置，用來推算地圖上每一區的範圍
+    license: CC BY 3.0
+    url: https://pleiades.stoa.org/
+    regions: [eu]
   - id: moi-boundaries
     name: 內政部「直轄市、縣市界線（TWD97 經緯度）」
     use: 臺灣、澎湖、金門、馬祖的海岸線

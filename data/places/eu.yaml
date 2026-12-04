@@ -1,0 +1,102 @@
+# 歐洲地點（跨時期共用）。座標取自 Pleiades（CC BY 3.0），與 data/geo/rome-points*.yaml 相同。
+# 由 Claude 先建，羅馬共和與帝國兩份時間軸共用；各時期新增的地點放自己的檔案，合併時再去重。
+places:
+  - {id: eu.rome, name: 羅馬, kind: capital, coord: [12.492, 41.890], tier: 1, modern: 義大利羅馬, conf: medium}
+  - {id: eu.ostia, name: 奧斯提亞, kind: city, coord: [12.289, 41.754], tier: 3, modern: 義大利羅馬西南，古河港, conf: high}
+  - {id: eu.veii, name: 維伊, kind: city, coord: [12.391, 42.021], tier: 3, modern: 義大利羅馬北方, conf: high}
+  - {id: eu.capua, name: 卡普阿, kind: city, coord: [14.250, 41.086], tier: 2, modern: 義大利聖塔瑪麗亞卡普阿韋泰雷, conf: high}
+  - {id: eu.neapolis, name: 那不勒斯, kind: city, coord: [14.253, 40.840], tier: 2, modern: 義大利那不勒斯, conf: high}
+  - {id: eu.pompeii, name: 龐貝, kind: city, coord: [14.491, 40.750], tier: 2, modern: 義大利龐貝遺址, exists: {to: "79-12"}, conf: high}
+  - {id: eu.tarentum, name: 塔蘭托, kind: city, coord: [17.233, 40.474], tier: 2, modern: 義大利塔蘭托, conf: medium}
+  - {id: eu.brundisium, name: 布林迪西, kind: city, coord: [17.943, 40.639], tier: 2, modern: 義大利布林迪西, conf: high}
+  - {id: eu.cannae, name: 坎尼, kind: battlefield, coord: [16.152, 41.297], tier: 2, modern: 義大利巴列塔附近, conf: high}
+  - {id: eu.ariminum, name: 里米尼, kind: city, coord: [12.563, 44.059], tier: 2, modern: 義大利里米尼, conf: high}
+  - {id: eu.ravenna, name: 拉溫納, kind: city, coord: [12.197, 44.416], tier: 2, modern: 義大利拉溫納, conf: high}
+  - {id: eu.mediolanum, name: 米蘭, kind: city, coord: [9.188, 45.464], tier: 1, modern: 義大利米蘭, conf: high}
+  - {id: eu.aquileia, name: 阿奎萊亞, kind: city, coord: [13.371, 45.770], tier: 2, modern: 義大利阿奎萊亞, conf: high}
+  - {id: eu.syracuse, name: 敘拉古, kind: city, coord: [15.283, 37.070], tier: 1, modern: 義大利西西里島夕拉庫沙, conf: medium}
+  - {id: eu.messana, name: 墨西拿, kind: city, coord: [15.557, 38.192], tier: 2, modern: 義大利西西里島墨西拿, conf: high}
+  - {id: eu.lilybaeum, name: 利利俾, kind: city, coord: [12.430, 37.803], tier: 3, modern: 義大利西西里島馬爾薩拉, conf: high}
+  - {id: eu.carthage, name: 迦太基, kind: city, coord: [10.323, 36.853], tier: 1, modern: 突尼西亞突尼斯近郊, conf: high}
+  - {id: eu.utica, name: 烏提卡, kind: city, coord: [10.060, 37.056], tier: 3, modern: 突尼西亞北部, conf: high}
+  - {id: eu.zama, name: 札馬, kind: battlefield, coord: [9.286, 36.112], tier: 2, modern: 突尼西亞西北部，確切位置有不同說法, conf: low}
+  - {id: eu.hippo, name: 希波, kind: city, coord: [7.750, 36.883], tier: 3, modern: 阿爾及利亞安納巴, conf: high}
+  - {id: eu.cirta, name: 錫爾塔, kind: city, coord: [6.613, 36.368], tier: 2, modern: 阿爾及利亞君士坦丁, conf: high}
+  - {id: eu.leptis-magna, name: 大萊普提斯, kind: city, coord: [14.297, 32.636], tier: 2, modern: 利比亞胡姆斯附近, conf: high}
+  - {id: eu.cyrene, name: 昔蘭尼, kind: city, coord: [21.857, 32.820], tier: 2, modern: 利比亞沙哈特, conf: high}
+  - {id: eu.alexandria, name: 亞歷山卓, kind: city, coord: [29.910, 31.201], tier: 1, modern: 埃及亞歷山卓, exists: {from: ~-330-01}, conf: high}
+  - {id: eu.memphis, name: 孟菲斯, kind: city, coord: [31.255, 29.849], tier: 3, modern: 埃及開羅南方, conf: high}
+  - {id: eu.pelusium, name: 佩魯西翁, kind: city, coord: [32.547, 31.043], tier: 3, modern: 埃及西奈半島西北, conf: high}
+  - {id: eu.jerusalem, name: 耶路撒冷, kind: city, coord: [35.235, 31.777], tier: 1, modern: 耶路撒冷, conf: high}
+  - {id: eu.caesarea-maritima, name: 凱撒利亞, kind: city, coord: [34.892, 32.502], tier: 3, modern: 以色列西北海岸, conf: high}
+  - {id: eu.petra, name: 佩特拉, kind: city, coord: [35.383, 30.345], tier: 2, modern: 約旦佩特拉, conf: high}
+  - {id: eu.antioch, name: 安條克, kind: city, coord: [36.177, 36.216], tier: 1, modern: 土耳其安塔基亞, exists: {from: ~-299-07}, conf: high}
+  - {id: eu.damascus, name: 大馬士革, kind: city, coord: [36.309, 33.512], tier: 2, modern: 敘利亞大馬士革, conf: high}
+  - {id: eu.palmyra, name: 帕米拉, kind: city, coord: [38.265, 34.553], tier: 2, modern: 敘利亞帕米拉遺址, conf: high}
+  - {id: eu.tyre, name: 泰爾, kind: city, coord: [35.202, 33.269], tier: 3, modern: 黎巴嫩泰爾, conf: high}
+  - {id: eu.edessa, name: 埃德薩, kind: city, coord: [38.787, 37.149], tier: 2, modern: 土耳其尚勒烏爾法, conf: high}
+  - {id: eu.carrhae, name: 卡萊, kind: city, coord: [39.031, 36.864], tier: 2, modern: 土耳其哈蘭, conf: high}
+  - {id: eu.nisibis, name: 尼西比斯, kind: city, coord: [41.215, 37.068], tier: 2, modern: 土耳其努賽賓, conf: high}
+  - {id: eu.ctesiphon, name: 泰西封, kind: city, coord: [44.581, 33.095], tier: 1, modern: 伊拉克巴格達東南, conf: high}
+  - {id: eu.babylon, name: 巴比倫, kind: city, coord: [44.425, 32.537], tier: 2, modern: 伊拉克希拉附近, conf: high}
+  - {id: eu.artaxata, name: 阿爾塔沙特, kind: city, coord: [44.575, 39.882], tier: 2, modern: 亞美尼亞阿爾塔沙特, conf: high}
+  - {id: eu.athens, name: 雅典, kind: city, coord: [23.724, 37.972], tier: 1, modern: 希臘雅典, conf: medium}
+  - {id: eu.corinth, name: 科林斯, kind: city, coord: [22.879, 37.906], tier: 2, modern: 希臘科林斯, conf: high}
+  - {id: eu.sparta, name: 斯巴達, kind: city, coord: [22.425, 37.082], tier: 2, modern: 希臘斯巴達, conf: high}
+  - {id: eu.delphi, name: 德爾菲, kind: site, coord: [22.501, 38.482], tier: 3, modern: 希臘德爾菲, conf: high}
+  - {id: eu.pella, name: 佩拉, kind: city, coord: [22.518, 40.754], tier: 2, modern: 希臘佩拉, conf: high}
+  - {id: eu.thessalonica, name: 塞薩洛尼基, kind: city, coord: [22.953, 40.628], tier: 2, modern: 希臘塞薩洛尼基, conf: high}
+  - {id: eu.philippi, name: 腓立比, kind: city, coord: [24.285, 41.013], tier: 2, modern: 希臘卡瓦拉附近, conf: high, exists: {from: ~-355-07}}
+  - {id: eu.pharsalus, name: 法薩盧斯, kind: battlefield, coord: [22.388, 39.288], tier: 3, modern: 希臘法薩拉附近, conf: high}
+  - {id: eu.actium, name: 亞克興, kind: battlefield, coord: [20.766, 38.954], tier: 2, modern: 希臘普雷韋扎附近, conf: high}
+  - {id: eu.byzantium, name: 拜占庭, kind: city, coord: [28.974, 41.006], tier: 2, modern: 土耳其伊斯坦堡, exists: {to: "330-05"}, conf: high}
+  - {id: eu.constantinople, name: 君士坦丁堡, kind: city, coord: [28.974, 41.006], tier: 1, modern: 土耳其伊斯坦堡, exists: {from: "330-05", to: "1930-03-28"}, conf: high}
+  - {id: eu.adrianople, name: 阿德里安堡, kind: city, coord: [26.563, 41.676], tier: 2, modern: 土耳其埃迪爾內, conf: high}
+  - {id: eu.philippopolis, name: 普羅夫迪夫, kind: city, coord: [24.749, 42.146], tier: 3, modern: 保加利亞普羅夫迪夫, conf: high}
+  - {id: eu.nicomedia, name: 尼科米底亞, kind: city, coord: [29.920, 40.765], tier: 2, modern: 土耳其伊茲米特, conf: high}
+  - {id: eu.nicaea, name: 尼西亞, kind: city, coord: [29.715, 40.429], tier: 2, modern: 土耳其伊茲尼克, exists: {from: ~-300-07}, conf: high}
+  - {id: eu.ephesus, name: 以弗所, kind: city, coord: [27.342, 37.940], tier: 1, modern: 土耳其塞爾丘克附近, conf: high}
+  - {id: eu.pergamon, name: 佩加蒙, kind: city, coord: [27.184, 39.133], tier: 2, modern: 土耳其貝爾加馬, conf: high}
+  - {id: eu.sinope, name: 錫諾普, kind: city, coord: [35.143, 42.026], tier: 2, modern: 土耳其錫諾普, conf: high}
+  - {id: eu.trapezus, name: 特拉比松, kind: city, coord: [39.723, 41.004], tier: 3, modern: 土耳其特拉布宗, conf: high}
+  - {id: eu.tarsus, name: 塔爾蘇斯, kind: city, coord: [34.896, 36.914], tier: 3, modern: 土耳其塔爾蘇斯, conf: high}
+  - {id: eu.serdica, name: 索非亞, kind: city, coord: [23.343, 42.723], tier: 3, modern: 保加利亞索非亞, conf: high}
+  - {id: eu.naissus, name: 尼什, kind: city, coord: [21.894, 43.316], tier: 3, modern: 塞爾維亞尼什, conf: high}
+  - {id: eu.sirmium, name: 西爾米烏姆, kind: city, coord: [19.610, 44.973], tier: 2, modern: 塞爾維亞斯雷姆斯卡米特羅維察, conf: high}
+  - {id: eu.salona, name: 薩洛納, kind: city, coord: [16.483, 43.540], tier: 3, modern: 克羅埃西亞斯普利特附近, conf: high}
+  - {id: eu.singidunum, name: 貝爾格勒, kind: city, coord: [20.458, 44.813], tier: 3, modern: 塞爾維亞貝爾格勒, conf: high}
+  - {id: eu.carnuntum, name: 卡農圖姆, kind: fort, coord: [16.868, 48.113], tier: 3, modern: 奧地利維也納東方, conf: high}
+  - {id: eu.aquincum, name: 阿昆庫姆, kind: fort, coord: [19.050, 47.564], tier: 3, modern: 匈牙利布達佩斯, conf: high}
+  - {id: eu.augusta-treverorum, name: 特里爾, kind: city, coord: [6.642, 49.752], tier: 2, modern: 德國特里爾, conf: medium}
+  - {id: eu.colonia-agrippina, name: 科隆, kind: city, coord: [6.960, 50.941], tier: 2, modern: 德國科隆, conf: high}
+  - {id: eu.mogontiacum, name: 美因茲, kind: fort, coord: [8.274, 49.999], tier: 3, modern: 德國美因茲, conf: high}
+  - {id: eu.lugdunum, name: 里昂, kind: city, coord: [0.572, 43.027], tier: 2, modern: 法國里昂, conf: high}
+  - {id: eu.alesia, name: 阿萊西亞, kind: battlefield, coord: [4.504, 47.537], tier: 2, modern: 法國阿利斯聖蘭, conf: high}
+  - {id: eu.gergovia, name: 格爾戈維亞, kind: battlefield, coord: [3.124, 45.718], tier: 3, modern: 法國克萊蒙費朗附近, conf: high}
+  - {id: eu.bibracte, name: 比布拉克特, kind: city, coord: [4.036, 46.926], tier: 3, modern: 法國伯夫雷山, conf: high}
+  - {id: eu.lutetia, name: 巴黎（盧泰西亞）, kind: city, coord: [2.346, 48.854], tier: 2, modern: 法國巴黎, conf: high}
+  - {id: eu.massilia, name: 馬賽, kind: city, coord: [5.382, 43.297], tier: 2, modern: 法國馬賽, conf: high}
+  - {id: eu.narbo, name: 納博訥, kind: city, coord: [3.004, 43.184], tier: 3, modern: 法國納博訥, conf: high}
+  - {id: eu.tolosa, name: 土魯斯, kind: city, coord: [1.443, 43.604], tier: 3, modern: 法國土魯斯, conf: high}
+  - {id: eu.saguntum, name: 薩貢托, kind: city, coord: [-0.277, 39.678], tier: 2, modern: 西班牙薩貢托, conf: high}
+  - {id: eu.carthago-nova, name: 新迦太基, kind: city, coord: [-0.988, 37.603], tier: 2, modern: 西班牙卡塔赫納, conf: high}
+  - {id: eu.tarraco, name: 塔拉戈納, kind: city, coord: [1.258, 41.117], tier: 3, modern: 西班牙塔拉戈納, conf: high}
+  - {id: eu.numantia, name: 努曼提亞, kind: city, coord: [-2.444, 41.809], tier: 3, modern: 西班牙索里亞附近, conf: high}
+  - {id: eu.corduba, name: 哥多華, kind: city, coord: [-4.779, 37.885], tier: 3, modern: 西班牙哥多華, conf: high}
+  - {id: eu.gades, name: 加地斯, kind: city, coord: [-6.293, 36.529], tier: 2, modern: 西班牙加地斯, conf: high}
+  - {id: eu.londinium, name: 倫敦, kind: city, coord: [-0.089, 51.513], tier: 2, modern: 英國倫敦, exists: {from: "~47"}, conf: high}
+  - {id: eu.camulodunum, name: 科爾切斯特, kind: city, coord: [0.901, 51.890], tier: 3, modern: 英國科爾切斯特, conf: high}
+  - {id: eu.eboracum, name: 約克, kind: fort, coord: [-1.082, 53.958], tier: 3, modern: 英國約克, exists: {from: "~71"}, conf: high}
+  - {id: eu.teutoburg, name: 條頓堡森林, kind: battlefield, coord: [8.130, 52.410], tier: 2, modern: 德國卡爾克里澤（多數學者認為的戰場）, conf: medium}
+  - {id: eu.sarmizegetusa, name: 薩米澤傑圖薩, kind: capital, coord: [23.310, 45.620], tier: 2, modern: 羅馬尼亞奧勒什蒂耶山地（達契亞王都）, exists: {to: "106-12"}, conf: high}
+  # 兩個時期都用到，由各自的檔案移來
+  - {id: eu.chaeronea, name: 喀羅尼亞, kind: city, coord: [22.841, 38.494], tier: 3, modern: 希臘維奧蒂亞喀羅尼亞, conf: medium, status: draft}
+  - {id: eu.issus, name: 伊蘇斯, kind: battlefield, coord: [36.157, 36.854], tier: 3, modern: 土耳其伊斯肯德倫灣北端一帶, conf: low, status: draft}
+  - {id: eu.panticapaeum, name: 潘提卡派翁, kind: capital, coord: [36.469, 45.351], tier: 3, modern: 刻赤的米特里達梯山一帶, conf: high, status: draft}
+  - {id: eu.ancyra, name: 安居拉, kind: capital, coord: [32.859, 39.944], tier: 3, modern: 土耳其安卡拉, conf: medium, status: draft}
+  - {id: eu.genava, name: 日內瓦, kind: city, coord: [6.144, 46.202], tier: 3, modern: 瑞士日內瓦, conf: high, status: draft}
+  - {id: eu.siscia, name: 錫薩克, kind: city, coord: [16.371, 45.483], tier: 3, modern: 克羅埃西亞錫薩克及對岸聚落, conf: medium, status: draft}
+  - {id: eu.amasea, name: 阿馬塞亞, kind: city, coord: [35.828, 40.667], tier: 3, modern: 土耳其阿馬西亞, conf: high, status: draft}
+  - {id: eu.xanthus, name: 克桑托斯, kind: capital, coord: [29.32, 36.357], tier: 2, modern: 土耳其安塔利亞省克尼克, conf: high, status: draft}
+  - {id: eu.mtskheta, name: 姆茨赫塔, kind: city, coord: [44.72, 41.84], tier: 3, modern: 喬治亞姆茨赫塔, conf: medium, status: draft}
+  - {id: eu.samosata, name: 薩莫薩塔, kind: capital, coord: [38.53, 37.526], tier: 2, modern: 土耳其阿德亞曼省薩姆薩特古址，今淹沒, conf: high, status: draft}

@@ -1,0 +1,514 @@
+events:
+  - id: eu.170-marcomanni
+    type: battle
+    title: 多瑙河戰事波及義大利北部
+    start: ~170-07
+    place: eu.aquileia
+    importance: 2
+    sides:
+      - name: 馬科曼尼人
+      - polity: eu.rome
+    kid: 馬科曼尼人和盟友越過羅馬邊界，甚至抵達義大利北部。馬可・奧里略把軍隊調到多瑙河反攻。
+    detail: 圍攻阿奎萊亞常繫約170年，日期仍有爭議。
+    sources:
+      - 狄奧《羅馬史》
+      - 《羅馬皇帝傳》
+    status: draft
+  - id: eu.180-commodus
+    type: succession
+    title: 康茂德接掌帝國
+    start: 180-03
+    place: eu.vindobona
+    importance: 2
+    kid: 馬可・奧里略在多瑙河前線去世。原本已與他共治的兒子康茂德接手，隨後與一些鄰族議和。
+    detail: 卒地有維也納與西爾米烏姆之說，地圖取前者。
+    sources:
+      - 狄奧《羅馬史》
+      - 《羅馬皇帝傳》
+    status: draft
+  - id: eu.192-commodus-end
+    type: death
+    title: 康茂德統治結束
+    start: 192-12
+    place: eu.rome
+    importance: 2
+    kid: 康茂德遭親信策劃殺害。元老院支持佩爾蒂納克斯當皇帝，但禁衛軍和各地軍隊很快加入爭權。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.193-severus
+    type: succession
+    title: 多瑙河軍團擁立塞維魯
+    start: 193-04
+    place: eu.carnuntum
+    importance: 2
+    kid: 塞維魯在多瑙河邊得到軍隊支持，帶兵進入羅馬。他接著還要與其他被擁立的羅馬將領交戰。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.194-issus
+    type: battle
+    title: 塞維魯擊敗尼格爾
+    start: ~194-07
+    place: eu.issus
+    importance: 2
+    sides:
+      - name: 塞維魯軍
+        leaders:
+          - 塞維魯
+      - name: 尼格爾軍
+        leaders:
+          - 尼格爾
+    kid: 塞維魯的軍隊在伊蘇斯一帶打敗尼格爾。東部的羅馬軍隊陸續轉向塞維魯。
+    detail: 此月為編排用的約值。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.197-lugdunum
+    type: battle
+    title: 里昂的羅馬內戰
+    start: 197-02
+    place: eu.lugdunum
+    importance: 2
+    sides:
+      - name: 塞維魯軍
+        leaders:
+          - 塞維魯
+      - name: 阿爾比努斯軍
+        leaders:
+          - 阿爾比努斯
+    kid: 羅馬的兩支軍隊在高盧交戰。塞維魯打敗阿爾比努斯，掌握帝國西部的軍隊。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.198-severus-parthia
+    type: battle
+    title: 塞維魯攻入泰西封
+    start: ~198-01
+    place: eu.ctesiphon
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 塞維魯
+      - polity: eu.parthia
+    kid: 塞維魯率軍向安息進攻，拿下泰西封。羅馬後來在兩河上游維持一個有軍隊駐守的行省。
+    detail: 南部攻掠不足一年。羅馬美索不達米亞行省常繫195–198年；以198年代表持續軍政控制。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.208-severus-britain
+    type: politics
+    title: 塞維魯前往不列顛北部
+    start: ~208-07
+    place: eu.eboracum
+    importance: 2
+    kid: 塞維魯和兩個兒子到不列顛，從北方的約克指揮作戰。軍隊深入牆外，羅馬後來又把邊防留在長城一帶。
+    detail: 越牆遠征和少數營地不推成蘇格蘭全格的實控。
+    sources:
+      - 狄奧《羅馬史》
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+    status: draft
+  - id: eu.211-severus-death
+    type: succession
+    title: 塞維魯的兩個兒子接班
+    start: 211-02
+    place: eu.eboracum
+    importance: 2
+    kid: 塞維魯死在約克。卡拉卡拉與蓋塔共同繼位，兩人卻很難合作。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.212-citizenship
+    type: politics
+    title: 帝國自由人普遍獲羅馬公民權
+    start: ~212-07
+    place: eu.rome
+    importance: 1
+    kid: 卡拉卡拉下令，帝國境內大部分自由居民都能成為羅馬公民。他們因此多了一層共同身分。
+    detail: 《安敦尼努斯敕令》通常定於212年。吉森紙草40號殘損，特定被排除人群的身分仍有爭論；奴隸不在授權對象內。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 吉森紙草40號（《安敦尼努斯敕令》殘片）
+      - 狄奧《羅馬史》
+    status: draft
+  - id: eu.214-osroene
+    type: politics
+    title: 奧斯若恩王都受羅馬接管
+    start: ~214-07
+    place: eu.edessa
+    importance: 3
+    kid: 卡拉卡拉拘留奧斯若恩的國王。羅馬加強對埃德薩及周邊的管理，控制通往兩河流域的要道。
+    detail: 地方王室後續一度復位，末次見於242–244年前後；此格代表埃德薩一帶持續的羅馬軍政支配。
+    sources:
+      - 狄奧《羅馬史》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.217-caracalla-end
+    type: death
+    title: 卡拉卡拉在東方去世
+    start: 217-04
+    place: eu.carrhae
+    importance: 2
+    kid: 卡拉卡拉前往卡萊附近時遇害。禁衛軍長官馬克里努斯當上皇帝，接手與安息的戰事。
+    sources:
+      - 狄奧《羅馬史》
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.224-sasanian
+    type: battle
+    title: 阿爾達希爾擊敗安息末代君主
+    start: ~224-04
+    place: eu.ctesiphon
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+        leaders:
+          - 阿爾達希爾一世
+      - polity: eu.parthia
+        leaders:
+          - 阿爾達班
+    kid: 阿爾達希爾打敗安息的阿爾達班，建立薩珊王朝。新王朝從伊朗高原逐步控制原來的安息領地。
+    detail: 霍爾米茲達甘戰場未在圖上定位，以隨後取得的泰西封代表。224為王朝更替，兩河核心可能至約226年才落定；版圖約224年同步表示王朝更替；泰西封旗幟約226年出現。
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.235-crisis
+    type: succession
+    title: 三世紀危機開始
+    start: 235-03
+    place: eu.mogontiacum
+    importance: 1
+    kid: 邊軍擁立馬克西米努斯取代原來的皇帝。接下來幾十年，羅馬同時面對爭位、邊境戰爭和經濟困難。
+    detail: 235年是後世用來分期的起點；不同地區及年代遭遇並不相同。
+    sources:
+      - 希羅狄安《馬可・奧里略以後的帝國史》
+    status: draft
+  - id: eu.240-hatra
+    type: siege
+    title: 薩珊攻破哈特拉
+    start: ~240-07
+    place: eu.hatra
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - name: 哈特拉守軍
+    kid: 薩珊軍攻下沙漠邊緣的哈特拉。這座曾經擋住羅馬圍攻的城，後來逐漸荒廢。
+    detail: 約240–241年。哈特拉與前後期的辛賈爾同格，此時以薩珊對主要道路的控制代表。
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 聯合國教科文組織世界遺產〈哈特拉〉
+    status: draft
+  - id: eu.243-resaina
+    type: battle
+    title: 羅馬軍在雷薩伊納反攻
+    start: ~243-07
+    place: eu.resaina
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - polity: eu.sasanian
+    kid: 年輕皇帝戈爾迪安三世派兵迎戰薩珊。羅馬在兩河上游取得勝利，接著沿河向南。
+    detail: 戰後實控按北美索不達米亞據點畫，行軍所及的兩河南部不改色。
+    sources:
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 《羅馬皇帝傳》
+    status: draft
+  - id: eu.249-cyprian-plague
+    type: politics
+    title: 賽普勒斯瘟疫流行
+    start: ~249-07
+    place: eu.carthage
+    importance: 2
+    kid: 羅馬帝國又遇上大規模的傳染病。迦太基的主教賽普勒斯寫下病痛和許多家庭遇到的困難。
+    detail: 約249年起流行，賽普勒斯有關記述較晚。病原未定，地點用其寫作與活動城市。
+    sources:
+      - 賽普勒斯《論死亡》
+      - 凱爾・哈珀《羅馬的命運》
+    status: draft
+  - id: eu.251-abrittus
+    type: battle
+    title: 阿布里圖斯之戰
+    start: ~251-06
+    place: eu.abrittus
+    importance: 2
+    sides:
+      - name: 哥德人
+        leaders:
+          - 克尼瓦
+      - polity: eu.rome
+        leaders:
+          - 德西烏斯
+    kid: 哥德部隊在多瑙河以南打敗德西烏斯的軍隊。德西烏斯與他的兒子在戰事中死亡。
+    detail: 251年夏；6月是通行重建，戰場精確位置仍有討論。
+    sources:
+      - 約達尼斯《哥德史》
+      - 尤特羅皮烏斯《羅馬史摘要》
+    status: draft
+  - id: eu.252-armenia-sasanian
+    type: politics
+    title: 薩珊勢力進入亞美尼亞
+    start: ~252-07
+    place: eu.artaxata
+    importance: 2
+    kid: 沙普爾一世加強對亞美尼亞的控制。亞美尼亞王室有人逃到羅馬，王位成了兩國長期爭奪的焦點。
+    detail: 約252–253年，以薩珊王室統治大亞美尼亞的核心格為準；索菲尼地方政權的細界待考。
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.256-dura-fall
+    type: siege
+    title: 杜拉在圍攻後失去羅馬駐軍
+    start: ~256-07
+    place: eu.dura-europos
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+      - polity: eu.rome
+    kid: 薩珊的軍隊圍攻幼發拉底河邊的杜拉。這座羅馬駐軍城陷落後，長期沒有恢復原來的生活。
+    detail: 約256年。城址棄置，格歸屬用周邊走廊中斷及薩珊在東岸的支配近似。
+    sources:
+      - 耶魯大學美術館杜拉歐羅波斯考古資料
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.260-valerian
+    type: battle
+    title: 皇帝瓦勒良被波斯俘虜
+    start: ~260-06
+    place: eu.edessa
+    importance: 1
+    sides:
+      - polity: eu.sasanian
+        leaders:
+          - 沙普爾一世
+      - polity: eu.rome
+        leaders:
+          - 瓦勒良
+    winner: eu.sasanian
+    kid: 瓦勒良帶兵與薩珊波斯交戰，在埃德薩一帶被沙普爾一世俘虜。羅馬的東部軍隊因此需要重新組織。
+    detail: 約260年夏。沙普爾銘文與羅馬、基督教作者對俘獲過程的敘述不同。
+    evidence:
+      - record
+      - inscription
+    sources:
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+    status: draft
+  - id: eu.260-gallic-empire
+    type: founding
+    title: 高盧帝國出現
+    start: ~260-07
+    place: eu.colonia-agrippina
+    importance: 2
+    kid: 萊茵河軍隊擁立波斯圖穆斯。高盧、不列顛和西班牙的一些地方承認他，形成羅馬西部的另一個朝廷。
+    detail: 由錢幣、官銜及紀念銘文推知各地承認情形，西班牙範圍近似。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 美國錢幣學會 OCRE 高盧皇帝幣與奧格斯堡勝利祭壇銘文
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+    status: draft
+  - id: eu.260-decumates-end
+    type: politics
+    title: 羅馬放棄十一稅地邊線
+    start: ~260-07
+    place: eu.arae-flaviae
+    importance: 2
+    kid: 萊茵河與多瑙河之間的許多羅馬堡壘停用。羅馬慢慢把主要防線移回較容易守住的河段。
+    detail: 不是所有駐地同年撤離。260年常用作邊線瓦解的近似點。
+    sources:
+      - 聯合國教科文組織世界遺產〈羅馬帝國邊界〉
+    status: draft
+  - id: eu.262-odaenathus
+    type: battle
+    title: 帕米拉出兵抵擋薩珊
+    start: ~262-07
+    place: eu.nisibis
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 奧登納圖斯
+      - polity: eu.sasanian
+    kid: 帕米拉的領袖奧登納圖斯帶兵反擊薩珊，又往兩河地區推進。此時他仍以羅馬的名義行動。
+    detail: 東方全區仍主要以羅馬色呈現；遠征範圍不視為帕米拉帝國。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+    status: draft
+  - id: eu.269-gallic-spain
+    type: politics
+    title: 伊比利亞多地重歸羅馬中央
+    start: ~269-07
+    place: eu.tarraco
+    importance: 3
+    kid: 高盧帝國換領袖時，伊比利亞的地方官逐漸轉回承認羅馬中央。北面的高盧仍由自己的朝廷治理。
+    detail: 以波斯圖穆斯死後近似；各地回歸月份與邊界缺少直接記載。
+    sources:
+      - 美國錢幣學會 OCRE 高盧皇帝幣與奧格斯堡勝利祭壇銘文
+      - 《羅馬皇帝傳》
+    status: draft
+  - id: eu.270-palmyrene-egypt
+    type: battle
+    title: 帕米拉進兵敘利亞與埃及
+    start: ~270-12
+    place: eu.alexandria
+    importance: 2
+    sides:
+      - polity: eu.palmyrene-empire
+        leaders:
+          - 芝諾比亞
+      - polity: eu.rome
+    kid: 芝諾比亞派軍控制敘利亞和埃及。亞歷山卓鑄造的錢幣，是今天了解這場權力變動的線索。
+    detail: 錢幣與紙草顯示270年底已控制埃及；部分小亞細亞格於271年另列。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+    status: draft
+  - id: eu.271-palmyrene-anatolia
+    type: politics
+    title: 帕米拉勢力進到小亞細亞
+    start: ~271-07
+    place: eu.ancyra
+    importance: 2
+    kid: 芝諾比亞的勢力沿道路進到小亞細亞。東方一些城市改由帕米拉指揮，但仍有城市留在羅馬一方。
+    detail: 以能維持約一年的軍事或行政中心代表，安居拉與更西北範圍待核；272年才公開使用皇帝頭銜。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+    status: draft
+  - id: eu.271-dacia-evacuation
+    type: politics
+    title: 羅馬撤出多瑙河北岸行省
+    start: ~271-07
+    place: eu.drobeta
+    importance: 2
+    kid: 奧勒良把守軍移到多瑙河以南，也有居民跟著搬遷。羅馬南岸後來另設一個也叫達契亞的行省。
+    detail: 撤離約271–275年常見，以271年象徵實控撤退。不推定原居民全數離開。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.272-palmyra-fall
+    type: siege
+    title: 奧勒良收復帕米拉
+    start: ~272-07
+    place: eu.palmyra
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 奧勒良
+      - polity: eu.palmyrene-empire
+        leaders:
+          - 芝諾比亞
+    winner: eu.rome
+    kid: 奧勒良在敘利亞打敗帕米拉的軍隊，接著進到綠洲城市。芝諾比亞被俘，東部多地回到羅馬中央治理。
+    detail: 帕米拉在次年再起事；各格回歸月份是近似，初次攻陷常置於272年夏。
+    evidence:
+      - record
+      - inscription
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+      - 佐西穆斯《新史》
+    status: draft
+  - id: eu.274-gallic-end
+    type: battle
+    title: 高盧帝國重回羅馬
+    start: ~274-07
+    place: eu.chalons
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 奧勒良
+      - polity: eu.gallic-empire
+        leaders:
+          - 泰特里庫斯一世
+    winner: eu.rome
+    kid: 奧勒良在高盧迎戰泰特里庫斯的軍隊。羅馬重新管理高盧和不列顛。
+    detail: 常置於沙隆附近。泰特里庫斯是否預先倒向奧勒良，敘事有分歧。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 美國錢幣學會 OCRE 高盧皇帝幣與奧格斯堡勝利祭壇銘文
+    status: draft
+  - id: eu.284-diocletian
+    type: succession
+    title: 軍隊擁立戴克里先
+    start: 284-11
+    place: eu.nicomedia
+    importance: 2
+    kid: 東方的軍隊擁立戴克里先。他擊敗另一位皇帝卡里努斯後，開始重新安排帝國的治理方式。
+    detail: 擁立地一般繫於尼科米底亞附近。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 拉克坦提烏斯《迫害者之死》
+    status: draft
+  - id: eu.286-carausius
+    type: founding
+    title: 卡勞修斯在不列顛自立
+    start: ~286-07
+    place: eu.londinium
+    importance: 2
+    kid: 指揮艦隊的卡勞修斯在不列顛自立。他有自己的軍隊和錢幣，羅馬中央多年後才取回島上的行省。
+    detail: 多繫286或287年。不列顛各行省分色；高盧港口的控制細節另記。
+    sources:
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+      - 大英博物館卡勞修斯與阿萊克圖斯錢幣
+      - 《拉丁頌詞集》
+    status: draft
+  - id: eu.293-tetrarchy
+    type: politics
+    title: 四帝共治
+    start: 293-03
+    place: eu.nicomedia
+    importance: 1
+    kid: 戴克里先安排四位統治者分工。兩位資深皇帝帶著兩位副手，各自守衛帝國的一部分。
+    detail: 293年兩位副帝受任，具體日月有重建差異。地圖保留帝國整體，政務中心用事件說明。
+    sources:
+      - 拉克坦提烏斯《迫害者之死》
+      - 尤特羅皮烏斯《羅馬史摘要》
+    status: draft
+  - id: eu.296-britain-recovery
+    type: battle
+    title: 羅馬取回不列顛行省
+    start: ~296-07
+    place: eu.londinium
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - polity: eu.carausius
+        leaders:
+          - 阿萊克圖斯
+    winner: eu.rome
+    kid: 君士坦提烏斯派船渡海。他的部隊打敗阿萊克圖斯，倫敦和不列顛其他地區回到羅馬中央。
+    detail: 此月為編排用的約值。
+    sources:
+      - 《拉丁頌詞集》
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+    status: draft
+  - id: eu.298-nisibis-treaty
+    type: alliance
+    title: 羅馬與薩珊談定東方邊界
+    start: ~298-07
+    place: eu.nisibis
+    importance: 2
+    kid: 伽列里烏斯擊敗薩珊軍隊後，雙方談定新的邊界。羅馬掌握更多東方要道，亞美尼亞也恢復自己的王室。
+    detail: 戰事與條約常列297–299年，採298年。底格里斯河外附屬區未全畫成羅馬直轄。
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 《拉丁頌詞集》
+    status: draft

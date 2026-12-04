@@ -1,0 +1,817 @@
+events:
+  - id: eu.312-milvian-bridge
+    type: battle
+    title: 米爾維安大橋之戰
+    start: 312-10
+    place: eu.milvian-bridge
+    importance: 2
+    sides:
+      - name: 君士坦丁軍
+        leaders:
+          - 君士坦丁
+      - name: 馬克森提烏斯軍
+        leaders:
+          - 馬克森提烏斯
+    winner: 君士坦丁軍
+    kid: 君士坦丁和馬克森提烏斯在羅馬城外交戰。君士坦丁取勝，取得帝國西部的主要權力。
+    detail: 兩位基督教作者對戰前異象的記述不同。
+    sources:
+      - 拉克坦提烏斯《迫害者之死》
+      - 優西比烏《君士坦丁傳》
+    status: draft
+  - id: eu.324-chrysopolis
+    type: battle
+    title: 君士坦丁擊敗李錫尼
+    start: 324-09
+    place: eu.chrysopolis
+    importance: 2
+    sides:
+      - name: 君士坦丁軍
+        leaders:
+          - 君士坦丁
+      - name: 李錫尼軍
+        leaders:
+          - 李錫尼
+    winner: 君士坦丁軍
+    kid: 兩位羅馬皇帝在海峽附近交戰。君士坦丁打敗李錫尼，成為帝國唯一的皇帝。
+    sources:
+      - 優西比烏《君士坦丁傳》
+      - 佐西穆斯《新史》
+    status: draft
+  - id: eu.359-amida
+    type: siege
+    title: 薩珊波斯攻下阿米達
+    start: 359-10
+    place: eu.amida
+    importance: 2
+    sides:
+      - polity: eu.sasanian
+        leaders:
+          - 沙普爾二世
+      - polity: eu.rome
+    kid: 沙普爾二世圍攻阿米達，攻下城牆。守軍和居民受到波及，戰爭後來仍在兩河上游持續。
+    detail: 阿米亞努斯曾在城中，記圍城73日；攻陷後未維持一年實控。
+    sources:
+      - 阿米亞努斯《羅馬史》
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+    status: draft
+  - id: eu.363-julian-persia
+    type: battle
+    title: 尤利安自波斯前線撤退
+    start: 363-06
+    place: eu.ctesiphon
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 尤利安
+      - polity: eu.sasanian
+        leaders:
+          - 沙普爾二世
+    kid: 尤利安率軍抵達泰西封附近，卻無法攻城。羅馬軍撤退時再度交戰，尤利安受傷去世。
+    detail: 用泰西封代表遠征末段，去世地點在後續撤退路上。
+    sources:
+      - 阿米亞努斯《羅馬史》卷25
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+    status: draft
+  - id: eu.363-nisibis-cession
+    type: alliance
+    title: 羅馬將尼西比斯割讓給波斯
+    start: 363-07
+    place: eu.nisibis
+    importance: 2
+    kid: 新皇帝約維安與薩珊波斯議和，交出尼西比斯等地，換取羅馬軍安全撤離。城裡的一些居民也因此搬走。
+    detail: 條約常繫6月底或7月。辛賈爾已於360年被拿下。複合格以主要城鎮為準。
+    sources:
+      - 阿米亞努斯《羅馬史》卷25
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+    status: draft
+  - id: eu.364-valentinian-valens
+    type: politics
+    title: 瓦倫提尼安與瓦倫斯分治
+    start: 364-03
+    place: eu.constantinople
+    importance: 2
+    kid: 瓦倫提尼安把東部交給弟弟瓦倫斯，自己管理西部。兩人分頭守衛當時很長的帝國邊線。
+    detail: 以立瓦倫斯為共治皇帝與主要城市為標記；仍維持單一帝國色。
+    sources:
+      - 阿米亞努斯《羅馬史》
+    status: draft
+  - id: eu.375-huns-west
+    type: migration
+    title: 匈人西進黑海北方
+    start: ~375-07
+    place: eu.tanais
+    importance: 2
+    kid: 匈人進入黑海北方的草原，與阿蘭人和哥德人交戰。部分哥德人接著往羅馬邊界移動。
+    routes:
+      - polity: eu.hun
+        kind: migration
+        path:
+          - - 46.66
+            - 46.45
+          - - 43.95
+            - 46.37
+          - eu.tanais
+          - - 35.27
+            - 47.59
+        label: 草原西遷
+    detail: 約370年代。路線只示北高加索至黑海北岸的大方向，當時不把整片草原當成匈人國土。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.376-goths-danube
+    type: migration
+    title: 哥德人渡過多瑙河
+    start: ~376-07
+    place: eu.durostorum
+    importance: 2
+    kid: 部分哥德人為躲避匈人，得到羅馬許可渡河。許多人到了南岸後缺糧，與羅馬官員發生衝突。
+    routes:
+      - polity: eu.visigoth
+        kind: migration
+        path:
+          - - 28.04
+            - 45.45
+          - - 27.25
+            - 44.14
+          - eu.durostorum
+          - eu.nicopolis-istrum
+        label: 向南渡河
+    detail: 渡口精確地點不定，路線取多瑙河下游與色雷斯。用後續西哥德的識別色示部分遷移隊伍。
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+    status: draft
+  - id: eu.378-adrianople
+    type: battle
+    title: 哈德良堡之戰
+    start: 378-08
+    place: eu.adrianople
+    importance: 1
+    sides:
+      - name: 哥德人
+        leaders:
+          - 弗里提格恩
+      - polity: eu.rome
+        leaders:
+          - 瓦倫斯
+    winner: 哥德人
+    kid: 瓦倫斯率羅馬軍迎戰哥德人。羅馬軍戰敗，瓦倫斯也在戰事中死亡。
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - eu.constantinople
+          - - 28.18
+            - 41.17
+          - - 27.37
+            - 41.13
+          - eu.adrianople
+        label: 色雷斯軍道
+    sources:
+      - 阿米亞努斯《羅馬史》卷31
+    status: draft
+  - id: eu.382-gothic-settlement
+    type: alliance
+    title: 羅馬與部分哥德人議和
+    start: 382-10
+    place: eu.constantinople
+    importance: 2
+    kid: 戰爭延續幾年後，羅馬和部分哥德人議和。一些哥德人留在多瑙河南邊，並替帝國出兵。
+    detail: 協議全文未存。安置區與法律地位待考，因此保留羅馬行省色。
+    sources:
+      - 特米斯提烏斯《演說集》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.387-armenia-partition
+    type: alliance
+    title: 羅馬與波斯瓜分亞美尼亞
+    start: ~387-07
+    place: eu.artaxata
+    importance: 2
+    kid: 羅馬和薩珊波斯分管亞美尼亞的西部與東部。大片東部仍由亞美尼亞的國王治理，受到波斯監督。
+    detail: 有約384–390年的分期，採常見387年。索菲尼此前已有羅馬支持的地方王公，分區用主城近似；波斯側王室到428年才終止。
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.390-thessalonica-massacre
+    type: politics
+    title: 塞薩洛尼基居民遭到鎮壓
+    start: ~390-07
+    place: eu.thessalonica
+    importance: 2
+    kid: 城裡發生騷亂後，皇帝派軍鎮壓，許多居民死亡。主教安布羅修寫信要求皇帝為此認錯。
+    detail: 古代敘事的死傷數字和帝王懺悔細節有歧異。
+    sources:
+      - 安布羅修《書信集》
+      - 狄奧多雷《教會史》
+    status: draft
+  - id: eu.395-division
+    type: politics
+    title: 羅馬帝國分東西
+    start: 395-01
+    place: eu.mediolanum
+    importance: 1
+    kid: 狄奧多西一世去世後，兩個兒子各自掌管東部和西部。東邊以君士坦丁堡為中心，西邊的朝廷先留在米蘭。
+    detail: 以《百官志》所見東伊利里庫姆歸東、西伊利里庫姆歸西重建。兩朝仍自認同屬羅馬。
+    sources:
+      - 佐西穆斯《新史》
+      - 《羅馬帝國百官志》東部與西部官職表
+    status: draft
+  - id: eu.402-ravenna-court
+    type: politics
+    title: 西羅馬朝廷移往拉文納
+    start: ~402-07
+    place: eu.ravenna
+    importance: 2
+    kid: 西羅馬皇帝把主要朝廷搬往拉文納。這裡周圍有水道和沼澤，能走海路補給。
+    detail: 通常繫於402年，皇帝和官署可在多地活動。
+    sources:
+      - 普羅科匹厄斯《戰史》
+      - 佐西穆斯《新史》
+    status: draft
+  - id: eu.406-rhine-crossing
+    type: migration
+    title: 多支隊伍跨過萊茵河
+    start: ~406-12
+    place: eu.mogontiacum
+    importance: 2
+    kid: 汪達爾人、蘇維匯人與阿蘭人等越過萊茵河，進入高盧。有些人後來又移往伊比利半島。
+    detail: 406年底為通行說，另有405年說；地圖點取美因茲，確切渡點未定。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.409-hispania-migration
+    type: migration
+    title: 汪達爾等隊伍進入伊比利半島
+    start: 409-10
+    place: eu.tarraco
+    importance: 2
+    kid: 從萊茵河來的幾支隊伍越過庇里牛斯山，在伊比利各地生活與作戰。幾年後才出現較穩定的地方分治。
+    detail: 標塔拉戈納作半島東北代表，確切越境通道有異說。
+    sources:
+      - 希達提烏斯《編年史》
+      - 奧羅修斯《反異教徒史》
+    status: draft
+  - id: eu.410-britain-end
+    type: politics
+    title: 不列顛多地改由地方自行防守
+    start: ~410-07
+    place: eu.londinium
+    importance: 2
+    kid: 羅馬政府在不列顛能調動的軍隊越來越少。島上許多地方開始自行組織防守，羅馬的行省統治逐步結束。
+    detail: 約407–410年代的過程。佐西穆斯所載諭書究竟寄往不列顛或布魯提烏姆，有歧說；不硬定某天。
+    sources:
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+      - 佐西穆斯《新史》
+    status: draft
+  - id: eu.410-armorica
+    type: politics
+    title: 阿摩里卡部分社群轉為自治
+    start: ~410-07
+    place: eu.vorgium
+    importance: 3
+    kid: 今天的布列塔尼一帶，有些社群驅逐帝國官員，嘗試自行防守。高盧西北各地的選擇並不相同。
+    detail: 佐西穆斯所稱阿摩里卡兼含更廣範圍。撤色只取布列塔尼核心格；南特及盧昂另有延續軍政的證據。
+    sources:
+      - 佐西穆斯《新史》
+    status: draft
+  - id: eu.410-sack-rome
+    type: siege
+    title: 西哥德人攻入羅馬
+    start: 410-08
+    place: eu.rome
+    importance: 1
+    sides:
+      - name: 哥德人
+        leaders:
+          - 阿拉里克
+      - polity: eu.rome
+    kid: 阿拉里克率隊進入羅馬，城裡好幾天遭到劫掠。隊伍接著離開，西羅馬朝廷仍在拉文納。
+    routes:
+      - polity: eu.visigoth
+        kind: march
+        path:
+          - - 12.35
+            - 44.15
+          - - 12.58
+            - 43.18
+          - - 12.68
+            - 42.56
+          - eu.milvian-bridge
+          - eu.rome
+        label: 往羅馬方向
+    detail: 此時隊伍是後來西哥德王國的前身，路線借用後續勢力的配色。未滿一年，不整格換色。線條呈現史料可比較的走廊，沿途細節仍有不確定。
+    sources:
+      - 佐西穆斯《新史》
+      - 奧羅修斯《反異教徒史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.411-suebi
+    type: founding
+    title: 蘇維匯人在西北伊比利立足
+    start: ~411-07
+    place: eu.bracara-augusta
+    importance: 2
+    kid: 伊比利半島經過數年戰亂後，蘇維匯人在西北角建立自己的政權。他們的主要城市之一是今天的布拉加。
+    detail: 沿用411年分地記載。西北尚有汪達爾人與羅馬殘餘控制區。
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.411-vandal-hispania
+    type: founding
+    title: 汪達爾人在伊比利分地
+    start: ~411-07
+    place: eu.hispalis
+    importance: 3
+    kid: 兩支汪達爾隊伍分別在伊比利的西北部和南部立足，跟其他新住民及當地居民相鄰。
+    detail: 阿斯丁吉汪達爾取西北阿斯圖里亞格近似；西林吉汪達爾取南部主要城市。伊比利阿蘭人另列。
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.411-alan-hispania
+    type: founding
+    title: 阿蘭人在伊比利中西部立足
+    start: ~411-07
+    place: eu.emerita-augusta
+    importance: 3
+    kid: 一部分阿蘭人在伊比利半島中西部建立政權。後來他們與西哥德人作戰，倖存隊伍有一部分投靠汪達爾人。
+    detail: 只畫可用盧西塔尼亞行政核心近似的數格。迦太基行省內陸和東岸細界待考。
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.413-burgundy-rhine
+    type: founding
+    title: 勃艮第人在萊茵河邊建國
+    start: ~413-07
+    place: eu.borbetomagus
+    importance: 2
+    kid: 一些勃艮第人獲准在萊茵河附近定居，形成由國王領導的政權。後來他們又被移到羅訥河上游附近。
+    detail: 413年傳統繫於中萊茵，沃姆斯作定位。套用共用格時只畫與上萊茵西側有關的一格，低信度。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 普羅斯珀《編年史》與《勃艮第法典》所載王系
+    status: draft
+  - id: eu.418-visigoth-aquitaine
+    type: founding
+    title: 西哥德人定居阿基坦
+    start: ~418-07
+    place: eu.tolosa
+    importance: 2
+    kid: 西羅馬在阿基坦安置西哥德人。西哥德人在土魯斯等地建立由自己的國王領導的政權，也曾替羅馬出兵。
+    detail: 常列418或419年；疆界及軍人如何取得資源仍有爭論。僅畫可用主要城市重建的範圍。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.428-armenia-sasanian-province
+    type: politics
+    title: 波斯轄下的亞美尼亞改由總督治理
+    start: ~428-07
+    place: eu.artaxata
+    importance: 2
+    kid: 亞美尼亞東部最後一位國王失去王位。薩珊改派總督管理，當地有勢力的家族仍掌握許多事務。
+    detail: 分治後約四十年，東部改為波斯行政治理。西部有自己的演變。
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 拉扎爾・帕爾佩齊《亞美尼亞史》
+    status: draft
+  - id: eu.429-vandals-africa
+    type: migration
+    title: 汪達爾人渡海到北非
+    start: ~429-05
+    place: eu.tingis
+    importance: 2
+    kid: 蓋薩里克帶著汪達爾人和部分阿蘭人渡過海峽。他們先在北非西側登陸，沿海往東走。
+    routes:
+      - polity: eu.vandal
+        kind: naval
+        path:
+          - - -5.61
+            - 36.02
+          - eu.tingis
+          - - -5.23
+            - 35.92
+          - - -2.7
+            - 35.8
+        label: 渡海至北非
+    detail: 渡口精確位置未定；以直布羅陀海峽兩岸近似。登陸格僅登陸後約一年仍能控制的西部港口才著色。
+    sources:
+      - 希達提烏斯《編年史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.430-hippo-siege
+    type: siege
+    title: 汪達爾人圍攻希波
+    start: ~430-07
+    place: eu.hippo
+    importance: 2
+    sides:
+      - polity: eu.vandal
+        leaders:
+          - 蓋薩里克
+      - polity: eu.rome
+    kid: 汪達爾人圍住北非的希波，城裡糧食吃緊。主教奧古斯丁在圍城期間病逝，戰事還持續了一段時間。
+    detail: 430年圍城、約431年羅馬軍退離後才以實控著色。
+    sources:
+      - 波西狄烏斯《奧古斯丁傳》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.433-huns-pannonia
+    type: politics
+    title: 匈人勢力在多瑙河中游立足
+    start: ~433-07
+    place: eu.sirmium
+    importance: 2
+    kid: 匈人領袖在多瑙河中游建立強大的軍事同盟。羅馬有時和他們合作，也曾讓出一些地方。
+    detail: 約430年代。只畫有中多瑙河控制依據的格；西爾米烏姆用約441年表示後續擴張。
+    sources:
+      - 普里斯庫斯《歷史》佚文
+      - 阿基坦的普羅斯珀《編年史》
+    status: draft
+  - id: eu.435-vandal-treaty
+    type: alliance
+    title: 西羅馬承認汪達爾人在北非立足
+    start: ~435-02
+    place: eu.hippo
+    importance: 2
+    kid: 西羅馬與蓋薩里克議和，承認他的隊伍掌管北非一些地區。當時迦太基還由西羅馬控制。
+    detail: 條約全文未存，範圍以希波、努米底亞主要交通線與西部沿海據點近似。
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+    status: draft
+  - id: eu.436-burgundy-defeat
+    type: battle
+    title: 萊茵河的勃艮第政權遭擊敗
+    start: ~436-07
+    place: eu.borbetomagus
+    importance: 2
+    sides:
+      - name: 匈人
+      - polity: eu.burgundy
+    kid: 羅馬軍與匈人先後攻擊萊茵河附近的勃艮第人。舊王國瓦解，部分居民後來遷到另一片土地。
+    detail: 此月為編排用的約值。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 普羅斯珀《編年史》與《勃艮第法典》所載王系
+    status: draft
+  - id: eu.439-carthage
+    type: siege
+    title: 汪達爾人拿下迦太基
+    start: 439-10
+    place: eu.carthage
+    importance: 2
+    sides:
+      - polity: eu.vandal
+        leaders:
+          - 蓋薩里克
+      - polity: eu.rome
+    winner: eu.vandal
+    kid: 蓋薩里克的軍隊攻下港口迦太基。汪達爾王國有了新的都城，也能從這裡派船到地中海各地。
+    detail: 古代記載突出出其不意的接收；資料型別用攻城以顯示雙方。
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.441-huns-balkans
+    type: battle
+    title: 匈人攻入中多瑙河的羅馬要地
+    start: ~441-07
+    place: eu.singidunum
+    importance: 2
+    sides:
+      - polity: eu.hun
+        leaders:
+          - 阿提拉
+          - 布列達
+      - polity: eu.east-rome
+    kid: 阿提拉和布列達率軍進攻多瑙河附近，攻下橋頭、城鎮和要塞。有些城後來又回到東羅馬手上。
+    detail: 441–443年戰局。西爾米烏姆和辛吉杜努姆分別按其控制期處理。
+    sources:
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.442-vandal-recognition
+    type: alliance
+    title: 西羅馬與汪達爾王國再訂和約
+    start: ~442-07
+    place: eu.carthage
+    importance: 2
+    kid: 西羅馬承認蓋薩里克掌管迦太基等富庶地區，部分西側地區回到羅馬。兩邊仍透過海上貿易往來。
+    detail: 和約後西部回歸的區域用努米底亞西部及茅利塔尼亞沿海主城近似。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.443-burgundy-savoy
+    type: migration
+    title: 勃艮第人移居薩帕烏狄亞
+    start: ~443-07
+    place: eu.genava
+    importance: 2
+    kid: 羅馬把部分勃艮第人安置在日內瓦附近。他們後來沿羅訥河發展出新的王國。
+    routes:
+      - polity: eu.burgundy
+        kind: migration
+        path:
+          - eu.borbetomagus
+          - eu.argentorate
+          - - 7.59
+            - 47.56
+          - - 6.16
+            - 46.55
+          - eu.genava
+        label: 移居日內瓦
+    detail: 薩帕烏狄亞確界不明，初期以日內瓦及阿爾卑斯西北一格表示。線條呈現史料可比較的走廊，沿途細節仍有不確定。
+    sources:
+      - 《452年高盧編年史》443年條
+    status: draft
+  - id: eu.450-frankish-tournai
+    type: politics
+    title: 法蘭克人在高盧北部建立據點
+    start: ~450-07
+    place: eu.turnacum
+    importance: 2
+    kid: 一些法蘭克人在高盧北部定居，並有自己的領袖與軍隊。圖爾奈逐漸成為他們的重要據點。
+    detail: 克洛狄奧與希爾德里克之間的年代與領界難定，以約450年表示地方政權成形。
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 圖爾奈希爾德里克墓及印戒
+    status: draft
+  - id: eu.451-catalaunian-plains
+    type: battle
+    title: 卡塔隆平原之戰
+    start: ~451-06
+    place: eu.chalons
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 艾提烏斯
+        team: 1
+      - polity: eu.visigoth
+        leaders:
+          - 狄奧多里克一世
+        team: 1
+      - polity: eu.hun
+        leaders:
+          - 阿提拉
+    kid: 阿提拉率軍進入高盧。艾提烏斯把西羅馬與西哥德等隊伍組在一起迎戰，匈人軍隊後來離開高盧。
+    routes:
+      - polity: eu.hun
+        kind: march
+        path:
+          - - 8.36
+            - 49.63
+          - eu.augusta-treverorum
+          - - 4.04
+            - 49.26
+          - eu.chalons
+        label: 進入高盧
+    detail: 日期常置於451年6月，確切戰場有沙隆、特魯瓦周邊等說。古史所報大軍規模不採。線條呈現史料可比較的走廊，沿途細節仍有不確定。
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.454-nedao
+    type: battle
+    title: 多瑙河聯盟擊敗匈人繼承者
+    start: ~454-07
+    place: eu.sirmium
+    importance: 2
+    sides:
+      - name: 格皮德人
+      - polity: eu.hun
+    kid: 阿提拉死後，原本跟隨匈人的一些部隊起來反抗。他們擊敗阿提拉的繼承者，匈人的聯盟逐漸解體。
+    detail: 內達奧河地望不明，取西爾米烏姆區域代表；454或455年。
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.454-ostrogoth-pannonia
+    type: migration
+    title: 東哥德人在潘諾尼亞立足
+    start: ~454-07
+    place: eu.sirmium
+    importance: 2
+    kid: 匈人聯盟解體後，一些東哥德人留在潘諾尼亞。羅馬接受他們在多瑙河附近居住，他們也保有自己的領袖。
+    routes:
+      - polity: eu.ostrogoth
+        kind: migration
+        path:
+          - - 19.3
+            - 45.73
+          - eu.sirmium
+          - - 18.66
+            - 45.61
+          - - 18.24
+            - 46.08
+        label: 潘諾尼亞
+    detail: 約454–456年，只畫幾個潘諾尼亞據點；東哥德義大利王國在任務範圍以後。
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.455-vandal-sack
+    type: siege
+    title: 汪達爾人進入羅馬
+    start: 455-06
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.vandal
+        leaders:
+          - 蓋薩里克
+      - polity: eu.rome
+    kid: 蓋薩里克率船隊抵達義大利，進入羅馬劫掠並帶走一些居民。汪達爾軍最後乘船離去。
+    detail: 短期佔領，羅馬城不換色。西地中海島嶼的長期控制另計。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 希達提烏斯《編年史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.455-vandal-islands
+    type: politics
+    title: 汪達爾人控制西地中海一些島嶼
+    start: ~455-07
+    place: eu.carthage
+    importance: 2
+    kid: 汪達爾人的船隊從北非出發，逐步控制薩丁尼亞等島嶼。在西地中海航行時，人們得留意新的勢力。
+    detail: 薩丁尼亞與科西嘉採約455年；巴利阿利晚些，西西里多為襲擊或短期控制。
+    sources:
+      - 普羅科匹厄斯《戰史》
+      - 維克多《北非行省受迫害史》
+    status: draft
+  - id: eu.457-burgundy-rhone
+    type: politics
+    title: 勃艮第勢力擴至羅訥河谷
+    start: ~457-07
+    place: eu.lugdunum
+    importance: 2
+    kid: 勃艮第人從日內瓦一帶走向羅訥河谷，里昂逐步成為重要據點。部分高盧地方勢力曾與他們合作。
+    detail: 456/457年接納與458年馬約里安進城先後存在；以約461年里昂較持續的治理換色。
+    sources:
+      - 西多尼烏斯・阿波利納里斯《書信集》
+      - 阿旺什的馬里烏斯《編年史》456年條
+    status: draft
+  - id: eu.461-aegidius
+    type: politics
+    title: 高盧北部的羅馬軍隊自立管理
+    start: ~461-08
+    place: eu.augusta-suessionum
+    importance: 2
+    kid: 西羅馬皇帝馬約里安死後，將軍埃吉迪烏斯拒絕接受新的朝廷安排。他和部下留在高盧北部管理地方。
+    detail: 核心在蘇瓦松及周圍，外圍邊界未明；沿用該政權 ID 接續夏克立烏斯。
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.463-orleans
+    type: battle
+    title: 北高盧軍隊阻擋西哥德人
+    start: ~463-07
+    place: eu.cenabum
+    importance: 2
+    sides:
+      - polity: eu.soissons
+        leaders:
+          - 埃吉迪烏斯
+      - polity: eu.visigoth
+    kid: 西哥德軍沿羅亞爾河進攻，在奧爾良附近遇上北高盧的羅馬軍。西哥德隊伍遭到擊退。
+    detail: 此月為編排用的約值。
+    sources:
+      - 希達提烏斯《編年史》
+      - 圖爾的格列高利《歷史十卷》
+    status: draft
+  - id: eu.468-cape-bon
+    type: battle
+    title: 羅馬船隊在北非外海失利
+    start: ~468-07
+    place: eu.cape-bon
+    importance: 2
+    sides:
+      - polity: eu.vandal
+        leaders:
+          - 蓋薩里克
+      - polity: eu.east-rome
+        leaders:
+          - 巴西利斯庫斯
+        team: 1
+      - polity: eu.rome
+        leaders:
+          - 馬爾切利努斯
+        team: 1
+    kid: 東、西羅馬合作派出船隊，想收復迦太基。汪達爾人破壞了許多船隻，羅馬的遠征因此失敗。
+    detail: 此月為編排用的約值。
+    sources:
+      - 普羅科匹厄斯《戰史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.469-visigoth-loire
+    type: battle
+    title: 西哥德人阻止羅馬援軍
+    start: ~469-07
+    place: eu.deols
+    importance: 2
+    sides:
+      - polity: eu.visigoth
+        leaders:
+          - 尤里克
+      - name: 里奧塔穆斯軍
+    kid: 西哥德軍擊敗從大西洋一側來援的部隊，接著向羅亞爾河附近擴張。西羅馬在高盧的地盤越來越小。
+    detail: 援軍來自不列顛或高盧不列顛移民，領袖里奧塔穆斯的來歷未定。
+    sources:
+      - 約達尼斯《哥德史》
+      - 西多尼烏斯・阿波利納里斯《書信集》
+    status: draft
+  - id: eu.472-euric-hispania
+    type: politics
+    title: 西哥德人控制西班牙東北部要道
+    start: ~472-07
+    place: eu.tarraco
+    importance: 2
+    kid: 西哥德國王尤里克派出的隊伍越過庇里牛斯山，控制塔拉戈納和薩拉戈薩等城，擴大半島東北的地盤。
+    detail: 《511年高盧編年史》通行校勘本約繫472或473年。分路進兵與各城易手月份未明。
+    sources:
+      - 《511年高盧編年史》（Burgess 校勘本）
+    status: draft
+  - id: eu.475-auvergne
+    type: politics
+    title: 西羅馬交出奧弗涅
+    start: ~475-07
+    place: eu.arverni
+    importance: 2
+    kid: 西哥德軍圍攻奧弗涅多時，西羅馬最後同意交出這個地方。當地居民改由西哥德王國管理。
+    detail: 475年和約；普羅旺斯、亞爾與馬賽約476年另列。
+    sources:
+      - 西多尼烏斯・阿波利納里斯《書信集》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.475-romulus
+    type: succession
+    title: 羅慕路斯・奧古斯都被擁立
+    start: 475-10
+    place: eu.ravenna
+    importance: 2
+    kid: 將軍奧雷斯特把皇帝尼波斯趕出義大利，推自己的兒子羅慕路斯・奧古斯都當皇帝。尼波斯仍留在達爾馬提亞。
+    detail: 東羅馬繼續承認尼波斯，至480年他才死亡；用地方政權色保存其管區。
+    sources:
+      - 《瓦勒西亞努斯佚名史》後編
+      - 馬爾庫斯《歷史》佚文
+    status: draft
+  - id: eu.476-western-end
+    type: politics
+    title: 西羅馬結束
+    start: 476-09
+    place: eu.ravenna
+    importance: 1
+    kid: 奧多亞克接管義大利，讓年輕的羅慕路斯・奧古斯都退位。後人常用這一年作西羅馬帝國的終點，東羅馬仍繼續存在。
+    detail: 476年9月為慣用分期。達爾馬提亞的尼波斯仍受東羅馬承認到480年。奧多亞克與東羅馬皇帝的關係另有政治安排。
+    sources:
+      - 《瓦勒西亞努斯佚名史》後編
+      - 馬爾庫斯《歷史》佚文
+      - 馬爾切利努斯《編年史》476年條
+    status: draft
+  - id: eu.441-suebi-baetica
+    type: politics
+    title: 蘇維匯人控制伊比利南部
+    start: ~441-07
+    place: eu.hispalis
+    importance: 2
+    sides:
+      - polity: eu.suebi
+        leaders:
+          - 雷基拉
+    kid: 蘇維匯國王雷基拉先進入梅里達，又拿下塞維亞。伊比利半島南部的許多地方，有十多年由他們管理。
+    detail: 希達提烏斯記雷基拉取得塞維亞後，把貝提卡與迦太基納兩省納入自己權下。446年羅馬將領維圖斯南下失利，迦太基納後來交還羅馬。
+    evidence:
+      - record
+    sources:
+      - 希達提烏斯《編年史》瓦倫提尼安三世第15、17、22年條
+    status: draft
+  - id: eu.456-urbicus
+    type: battle
+    title: 奧爾比戈河之戰
+    start: 456-10
+    place: eu.urbicus
+    importance: 2
+    sides:
+      - polity: eu.visigoth
+        leaders:
+          - 狄奧多里克二世
+      - polity: eu.suebi
+        leaders:
+          - 雷基亞爾
+    winner: eu.visigoth
+    kid: 西哥德國王得到羅馬皇帝同意，帶兵進入伊比利半島。他在河邊打敗蘇維匯軍，蘇維匯的地盤縮回西北部。
+    detail: 希達提烏斯記戰場在距阿斯托加十二羅馬里的烏爾比庫斯河，日期為10月5日。雷基亞爾同年12月去世。
+    evidence:
+      - record
+    sources:
+      - 希達提烏斯《編年史》馬爾基安與阿維圖斯共治第2年條
+    status: draft

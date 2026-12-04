@@ -1,0 +1,1423 @@
+events:
+  - id: eu.1808-ragusa-ends
+    type: politics
+    title: 拉古薩共和國撤銷
+    start: 1808-01
+    place: eu.dubrovnik
+    importance: 2
+    kid: 法軍早已進駐杜布羅夫尼克，這次正式撤銷當地共和國。拉古薩後來編入伊利里亞行省。
+    sources:
+      - 杜布羅夫尼克國家檔案館，馬爾蒙 1808 年 1 月 31 日撤銷拉古薩共和國公告
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.ragusa
+        team: 2
+    detail: 原公告發布於 1 月 31 日，現行日期欄僅能到 30 日，故記到月。法軍早在 1806 年進城，地圖以共和國撤銷日期作換色。
+  - id: eu.1808-spanish-resistance
+    type: battle
+    title: 西班牙反抗法軍
+    start: "1808-05-02"
+    place: eu.madrid
+    importance: 1
+    kid: 馬德里居民與駐城法軍發生衝突。法軍鎮壓起事，但反抗蔓延，各地組織起來抵抗法國。
+    sources:
+      - 普拉多博物館，哥雅《1808 年 5 月 2 日》與《1808 年 5 月 3 日》藏品資料
+    status: draft
+    sides:
+      - name: 馬德里起義者
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 繆拉
+        team: 2
+    detail: 5 月 3 日法軍處決被拘捕者。另見 1814 年哥雅畫作事件。
+  - id: eu.1808-joseph-spain
+    type: succession
+    title: 約瑟夫受封西班牙國王
+    start: "1808-06-06"
+    place: eu.bayonne
+    importance: 2
+    kid: 拿破崙讓哥哥約瑟夫改任西班牙國王。效忠原王室的各地委員會繼續抵抗，他只能統治軍隊控制的地區。
+    sources:
+      - 1808 年 6 月 6 日拿破崙任命約瑟夫的敕令
+    status: draft
+    sides:
+      - polity: eu.spain-napoleonic
+        leaders:
+          - 約瑟夫・波拿巴
+        team: 1
+      - polity: eu.spain
+        team: 2
+  - id: eu.1808-bailen
+    type: battle
+    title: 拜倫戰役
+    start: "1808-07-19"
+    place: eu.bailen
+    importance: 2
+    kid: 西班牙軍在安達盧西亞切斷法軍的去路，迫使迪蓬投降。約瑟夫一度撤出馬德里。
+    sources:
+      - 西班牙陸軍博物館，1808 年拜倫戰役與投降協議
+    status: draft
+    sides:
+      - polity: eu.spain
+        leaders:
+          - 卡斯塔尼奧斯
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 迪蓬
+        team: 2
+    winner: eu.spain
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.corduba
+          - eu.andujar
+          - eu.bailen
+        start: "1808-07-01"
+        end: "1808-07-19"
+  - id: eu.1808-vimeiro
+    type: battle
+    title: 維梅魯戰役
+    start: "1808-08-21"
+    place: eu.vimeiro
+    importance: 2
+    kid: 英軍在葡萄牙打退朱諾的法軍。之後簽訂撤軍協議，法軍離開葡萄牙。
+    sources:
+      - 英國國家陸軍博物館．維梅魯與辛特拉協議 https://www.nam.ac.uk/explore/peninsular-war
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.portugal
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 朱諾
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.britain
+        kind: march
+        path:
+          - eu.maceira-bay
+          - eu.vimeiro
+        start: "1808-08-20"
+        end: "1808-08-21"
+  - id: eu.1808-madrid-capitulates
+    type: surrender
+    title: 法軍再度控制馬德里
+    start: "1808-12-04"
+    place: eu.madrid
+    importance: 2
+    kid: 拿破崙率大軍翻越山口，馬德里投降。約瑟夫得以重回首都，南部和多個地方仍在抵抗。
+    sources:
+      - 若澤・戈麥斯・德阿特切《獨立戰爭》．索莫謝拉與馬德里投降
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.spain-napoleonic
+        team: 1
+      - polity: eu.spain
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.burgos
+          - eu.somosierra
+          - eu.madrid
+        start: "1808-11-23"
+        end: "1808-12-04"
+  - id: eu.1809-zaragoza
+    type: siege
+    title: 薩拉戈薩陷落
+    start: "1809-02-20"
+    place: eu.zaragoza
+    importance: 2
+    kid: 法軍第二次包圍薩拉戈薩。城內長時間缺糧，又流行疾病，最後向法軍投降，許多居民喪生。
+    sources:
+      - 西班牙陸軍博物館，薩拉戈薩第二次圍城與投降
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拉納
+        team: 1
+      - polity: eu.spain
+        leaders:
+          - 帕拉福克斯
+        team: 2
+    detail: 本卡取 2 月 20 日投降，法軍隔天入城。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.tudela
+          - eu.zaragoza
+        start: "1808-12-19"
+        end: "1809-02-20"
+  - id: eu.1809-papal-annexation
+    type: politics
+    title: 拿破崙下令兼併教宗國
+    start: "1809-05-17"
+    place: eu.vienna
+    importance: 2
+    kid: 法軍已進駐羅馬，拿破崙又下令把教宗的領土併入法國。教宗後來遭到拘押。
+    sources:
+      - 1809 年 5 月 17 日拿破崙兼併教宗國敕令
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.papal
+        team: 2
+    detail: 敕令五月在維也納簽署，教宗國於 6 月 10 日正式廢除，本圖在六月變更。
+  - id: eu.1809-aspern
+    type: battle
+    title: 阿斯佩恩－埃斯林戰役
+    start: "1809-05-21"
+    place: eu.aspern-essling
+    importance: 2
+    kid: 法軍渡過多瑙河後遭奧軍反擊，過河的橋也受損。拿破崙的部隊退到河中島上。
+    sources:
+      - 拿破崙基金會，1809 年年表．阿斯佩恩與埃斯林 https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur/
+    status: draft
+    end: "1809-05-22"
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 卡爾大公
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 2
+    winner: eu.austria
+  - id: eu.1809-wagram
+    type: battle
+    title: 瓦格拉姆戰役
+    start: "1809-07-05"
+    place: eu.wagram
+    importance: 2
+    kid: 法軍再次跨過多瑙河，這次迫使奧軍撤退。雙方都有大量傷亡，奧地利後來再度議和。
+    sources:
+      - 拿破崙基金會，《拿破崙通信全集》第九卷年表．1809 年 7 月 5–6 日瓦格拉姆戰役 https://www.napoleon.org/histoire-des-2-empires/chronologies/chronologie-de-la-correspondance-generale-de-napoleon-bonaparte-tome-9-wagram-fevrier-1809-fevrier-1810/
+    status: draft
+    end: "1809-07-06"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.saxony
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 卡爾大公
+        team: 2
+    winner: eu.france
+  - id: eu.1809-fredrikshamn
+    type: alliance
+    title: 瑞典割讓芬蘭
+    start: "1809-09-17"
+    place: eu.hamina
+    importance: 2
+    kid: 瑞典把芬蘭和奧蘭群島交給俄國。沙皇成為芬蘭大公，芬蘭繼續保有一些自己的法律和制度。
+    sources:
+      - 1809 年《弗雷德里克港條約》第 4、5 條及波爾沃議會記錄
+    status: draft
+    sides:
+      - polity: eu.sweden
+        team: 1
+      - polity: eu.russia
+        team: 1
+    detail: 俄曆 9 月 5 日。1815 接縫以俄色表示沙皇治下芬蘭，自治制度和本地法律見本卡。
+  - id: eu.1809-schoenbrunn
+    type: alliance
+    title: 申布倫條約
+    start: "1809-10-14"
+    place: eu.vienna
+    importance: 2
+    kid: 奧地利把部分亞得里亞海沿岸交給法國，法國設立伊利里亞行省。華沙公國也取得新的土地。
+    sources:
+      - 《申布倫條約》第 3 條 https://www.napoleon.org/en/history-of-the-two-empires/articles/39720
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.warsaw-duchy
+        team: 1
+    detail: 伊利里亞行省由法國任命總督，屬法蘭西帝國，為呈現特殊行政區另設地圖色。
+  - id: eu.1810-holland-annexed
+    type: politics
+    title: 荷蘭併入法國
+    start: "1810-07-09"
+    place: eu.amsterdam
+    importance: 2
+    kid: 路易・波拿巴退位後，拿破崙將荷蘭併入法國，改由帝國直接管理。
+    sources:
+      - 1810 年 7 月 9 日朗布依埃合併敕令
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.netherlands
+        team: 2
+  - id: eu.1810-busaco
+    type: battle
+    title: 布薩科戰役
+    start: "1810-09-27"
+    place: eu.bussaco
+    importance: 2
+    kid: 英葡聯軍守住山脊，擋下法軍的正面進攻。法軍繞過山脊後，聯軍退入里斯本以北的防線。
+    sources:
+      - 英國國家陸軍博物館．布薩科與托雷斯韋德拉斯防線 https://www.nam.ac.uk/explore/peninsular-war
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.portugal
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 馬塞納
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.almeida
+          - eu.viseu
+          - eu.bussaco
+        start: "1810-08-28"
+        end: "1810-09-27"
+      - polity: eu.britain
+        kind: retreat
+        path:
+          - eu.bussaco
+          - eu.coimbra
+          - eu.torres-vedras
+        start: "1810-09-28"
+        end: "1810-10-10"
+  - id: eu.1810-hanseatic-annexation
+    type: politics
+    title: 法國兼併北海沿岸
+    start: "1810-12-13"
+    place: eu.hamburg
+    importance: 2
+    kid: 為了管得住大陸封鎖，拿破崙把漢堡、不來梅等北海港口及內陸通道併入帝國。
+    sources:
+      - 1810 年 12 月 13 日元老院決議，北海沿岸併入帝國
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.german-minor
+        team: 2
+      - polity: eu.westphalia
+        team: 2
+  - id: eu.1812-cadiz-constitution
+    type: politics
+    title: 西班牙公布加地斯憲法
+    start: "1812-03-19"
+    place: eu.gades
+    importance: 2
+    kid: 抵抗法國的代表在加地斯通過憲法，規定國王的權力要受法律限制。西班牙與海外領地都有代表參與。
+    sources:
+      - 西班牙眾議院，1812 年《加地斯憲法》原文
+    status: draft
+    sides:
+      - polity: eu.spain
+  - id: eu.1812-bucharest
+    type: alliance
+    title: 布加勒斯特條約
+    start: "1812-05-28"
+    place: eu.bucharest
+    importance: 2
+    kid: 俄國和鄂圖曼帝國議和。俄國保留普魯特河以東的土地，摩爾達維亞失去東半部。
+    sources:
+      - 1812 年《布加勒斯特條約》第 4、5、8 條
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - polity: eu.ottoman
+        team: 1
+    detail: 俄曆 5 月 16 日。東部常稱比薩拉比亞。瓦拉幾亞和摩爾達維亞西部由原有政權復管。
+  - id: eu.1812-russian-campaign
+    type: politics
+    title: 拿破崙遠征俄國
+    start: "1812-06-24"
+    place: eu.kaunas
+    importance: 1
+    kid: 法軍於六月越過尼曼河。俄軍向內地退，拿破崙進了莫斯科仍等不到議和，撤退時許多士兵因缺糧、寒冷和戰鬥而喪命。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征》，尼曼河至莫斯科．1812 年 6 月越界；莫斯科至尼曼河．撤退 https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/
+    status: draft
+    end: "1812-12-14"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.napoleonic-italy
+        team: 1
+      - polity: eu.warsaw-duchy
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 亞歷山大一世
+        team: 2
+    detail: 首支法軍過河日為俄曆 6 月 12 日，末段撤出約為俄曆 12 月 2 日。補給短缺、疾病、戰鬥和嚴寒都造成損失。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.kaunas
+          - eu.vilnius
+          - eu.vitebsk
+          - eu.smolensk
+          - eu.borodino
+          - eu.moscow
+        start: "1812-06-24"
+        end: "1812-09-14"
+  - id: eu.1812-salamanca
+    type: battle
+    title: 薩拉曼卡戰役
+    start: "1812-07-22"
+    place: eu.salamanca
+    importance: 2
+    kid: 威靈頓率聯軍打敗馬爾蒙。聯軍一度進入馬德里，但法軍稍後又奪回首都。
+    sources:
+      - 英國國家陸軍博物館．薩拉曼卡 https://www.nam.ac.uk/explore/peninsular-war
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.portugal
+        team: 1
+      - polity: eu.spain
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 馬爾蒙
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.britain
+        kind: march
+        path:
+          - eu.salamanca
+          - eu.arapiles
+        start: "1812-07-21"
+        end: "1812-07-22"
+  - id: eu.1812-smolensk
+    type: battle
+    title: 斯摩棱斯克戰役
+    start: "1812-08-16"
+    place: eu.smolensk
+    importance: 2
+    kid: 法軍向斯摩棱斯克進攻，俄軍守了兩天後撤離。部分城區遭焚毀，居民也受了戰爭的苦。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征》，尼曼河至莫斯科．斯摩棱斯克 https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/
+    status: draft
+    end: "1812-08-18"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 巴克萊・德托利
+        team: 2
+    winner: eu.france
+    detail: 俄曆 8 月 4–6 日，結束日含法軍入城。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.rosslavl-road
+          - eu.smolensk
+        start: "1812-08-16"
+        end: "1812-08-18"
+  - id: eu.1812-borodino
+    type: battle
+    title: 博羅季諾戰役
+    start: "1812-09-07"
+    place: eu.borodino
+    importance: 2
+    kid: 法俄兩軍傷亡很多。俄軍夜裡撤出，法軍得以走向莫斯科，俄軍主力則保存下來。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征》，尼曼河至莫斯科．博羅季諾 https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 庫圖佐夫
+        team: 2
+    detail: 俄曆 8 月 26 日。法軍取得戰場，未消滅俄軍主力。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.gzhatsk
+          - eu.borodino
+        start: "1812-09-05"
+        end: "1812-09-07"
+  - id: eu.1812-moscow
+    type: politics
+    title: 法軍進入莫斯科
+    start: "1812-09-14"
+    place: eu.moscow
+    importance: 2
+    kid: 居民多已疏散，法軍進城不久就發生大火。拿破崙等不到俄國同意議和，一個多月後撤離。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征》，尼曼河至莫斯科．進城與火災 https://www.napoleon.org/en/history-of-the-two-empires/timelines/napoleons-russian-campaign-from-the-niemen-to-moscow/
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.russia
+        team: 2
+    detail: 俄曆 9 月 2 日。起火原因涉及多處火點、縱火與失火等說法，無法歸給單一人或命令。
+  - id: eu.1812-maloyaroslavets
+    type: battle
+    title: 小雅羅斯拉韋茨戰役
+    start: "1812-10-24"
+    place: eu.maloyaroslavets
+    importance: 2
+    kid: 法軍撤離莫斯科後想走南路，和俄軍反覆爭奪一座城。拿破崙隨後決定沿已打過仗的老路折返。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征：從莫斯科到尼曼河》．小雅羅斯拉韋茨
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 歐仁・德・博阿爾內
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 多赫圖羅夫
+        team: 2
+    detail: 俄曆 10 月 12 日。
+    routes:
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.moscow
+          - eu.maloyaroslavets
+          - eu.borodino
+          - eu.smolensk
+        start: "1812-10-19"
+        end: "1812-11-09"
+  - id: eu.1812-berezina
+    type: battle
+    title: 別列津納河渡河戰
+    start: "1812-11-26"
+    place: eu.berezina
+    importance: 2
+    kid: 法軍在俄軍追擊下架橋過河。部分軍隊逃出包圍，但許多士兵和隨行的人未能安全過河。
+    sources:
+      - 拿破崙基金會《1812 年俄國遠征：從莫斯科到尼曼河》．別列津納河
+    status: draft
+    end: "1812-11-29"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 奇恰戈夫
+          - 維特根施泰因
+        team: 2
+    detail: 俄曆 11 月 14–17 日。法軍殘部渡河，代價很重，因此這裡省略勝負印記。
+    routes:
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.borisov
+          - eu.berezina
+          - eu.zembin
+          - eu.vilnius
+        start: "1812-11-25"
+        end: "1812-12-09"
+  - id: eu.1813-lutzen
+    type: battle
+    title: 呂岑戰役
+    start: "1813-05-02"
+    place: eu.lutzen
+    importance: 2
+    kid: 俄普聯軍突擊法軍行軍路上的村鎮，法軍援兵趕來後迫使聯軍撤退。兩邊傷亡都很重。
+    sources:
+      - 拿破崙基金會《1813 年，走向萊比錫戰役》，1813 年 5 月 2 日呂岑戰役 https://www.napoleon.org/en/history-of-the-two-empires/timelines/1813-and-the-lead-up-to-the-battle-of-leipzig
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 維特根施泰因
+        team: 2
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 2
+    winner: eu.france
+    detail: 俄曆 4 月 20 日。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.weissenfels
+          - eu.lutzen
+        start: "1813-05-01"
+        end: "1813-05-02"
+  - id: eu.1813-bautzen
+    type: battle
+    title: 包岑戰役
+    start: "1813-05-20"
+    place: eu.bautzen
+    importance: 2
+    kid: 法軍在包岑迫使俄普聯軍後撤，但沒能包圍對方。兩軍在六月暫時停戰。
+    sources:
+      - 拿破崙基金會《1813 年，走向萊比錫戰役》，1813 年 5 月 20–21 日包岑戰役 https://www.napoleon.org/en/history-of-the-two-empires/timelines/1813-and-the-lead-up-to-the-battle-of-leipzig
+    status: draft
+    end: "1813-05-21"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 維特根施泰因
+        team: 2
+      - polity: eu.prussia
+        team: 2
+    winner: eu.france
+    detail: 俄曆 5 月 8–9 日。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.dresden
+          - eu.bautzen
+        start: "1813-05-13"
+        end: "1813-05-20"
+  - id: eu.1813-vitoria
+    type: battle
+    title: 維多利亞戰役
+    start: "1813-06-21"
+    place: eu.vitoria-gasteiz
+    importance: 2
+    kid: 威靈頓率英、西、葡聯軍擊敗約瑟夫和法軍。法軍退往庇里牛斯山，約瑟夫失去在西班牙的王位。
+    sources:
+      - 英國國家陸軍博物館．維多利亞 https://www.nam.ac.uk/explore/peninsular-war
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.spain
+        team: 1
+      - polity: eu.portugal
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 茹爾當
+        team: 2
+      - polity: eu.spain-napoleonic
+        leaders:
+          - 約瑟夫・波拿巴
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.britain
+        kind: march
+        path:
+          - eu.medina-de-pomar
+          - eu.vitoria-gasteiz
+        start: "1813-06-18"
+        end: "1813-06-21"
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.vitoria-gasteiz
+          - eu.pamplona
+        start: "1813-06-21"
+        end: "1813-06-24"
+  - id: eu.1813-dresden
+    type: battle
+    title: 德勒斯登戰役
+    start: "1813-08-26"
+    place: eu.dresden
+    importance: 2
+    kid: 剛加入反法同盟的奧軍和俄普軍一起進攻德勒斯登。法軍趕回支援，迫使聯軍後撤。
+    sources:
+      - 拿破崙基金會《1813 年，走向萊比錫戰役》，1813 年 8 月 26–27 日德勒斯登戰役 https://www.napoleon.org/en/history-of-the-two-empires/timelines/1813-and-the-lead-up-to-the-battle-of-leipzig
+    status: draft
+    end: "1813-08-27"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 施瓦岑貝格
+        team: 2
+      - polity: eu.russia
+        team: 2
+      - polity: eu.prussia
+        team: 2
+    winner: eu.france
+    detail: 俄曆 8 月 14–15 日。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.stolpen
+          - eu.dresden
+        start: "1813-08-25"
+        end: "1813-08-26"
+  - id: eu.1813-ried
+    type: alliance
+    title: 巴伐利亞改與奧地利結盟
+    start: "1813-10-08"
+    place: eu.ried-im-innkreis
+    importance: 2
+    kid: 奧地利保證巴伐利亞仍是獨立王國，巴伐利亞轉而加入反法同盟。其他萊茵邦聯成員很快也陸續退出。
+    sources:
+      - 1813 年 10 月 8 日《里德條約》
+    status: draft
+    sides:
+      - polity: eu.bavaria
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.france
+        team: 2
+  - id: eu.1813-leipzig
+    type: battle
+    title: 萊比錫戰役
+    winner: eu.austria
+    start: "1813-10-16"
+    place: eu.leipzig
+    importance: 1
+    kid: 俄、普、奧、瑞典等國軍隊在萊比錫打敗拿破崙。法軍退回萊茵河以西，在德意志的勢力迅速瓦解。
+    sources:
+      - 拿破崙基金會《1813 年，走向萊比錫戰役》，10 月 16–19 日萊比錫戰役；法國陸軍博物館《萊比錫戰役》戰圖 https://www.napoleon.org/en/history-of-the-two-empires/timelines/1813-and-the-lead-up-to-the-battle-of-leipzig
+    status: draft
+    end: "1813-10-19"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.warsaw-duchy
+        leaders:
+          - 波尼亞托夫斯基
+        team: 1
+      - polity: eu.austria
+        leaders:
+          - 施瓦岑貝格
+        team: 2
+      - polity: eu.russia
+        team: 2
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 2
+      - polity: eu.sweden
+        leaders:
+          - 貝納多特
+        team: 2
+    detail: 俄曆 10 月 4–7 日。部分薩克森部隊在 18 日轉到聯軍一方。
+    routes:
+      - polity: eu.austria
+        kind: march
+        path:
+          - eu.zwenkau
+          - eu.markkleeberg
+          - eu.leipzig
+        start: "1813-10-16"
+        end: "1813-10-19"
+      - polity: eu.prussia
+        kind: march
+        path:
+          - eu.schkeuditz
+          - eu.mockern
+          - eu.leipzig
+        start: "1813-10-16"
+        end: "1813-10-19"
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.leipzig
+          - eu.markranstadt
+          - eu.lutzen
+        start: "1813-10-19"
+        end: "1813-10-19"
+  - id: eu.1813-gulistan
+    type: alliance
+    title: 古利斯坦條約
+    start: "1813-10-24"
+    place: eu.gulistan
+    importance: 2
+    kid: 俄國和卡扎爾王朝議和。卡扎爾王朝承認俄國控制高加索多地，葉里溫汗國仍在俄國疆界之外。
+    sources:
+      - 1813 年《古利斯坦條約》第 2、3 條
+    status: draft
+    sides:
+      - polity: eu.russia
+        team: 1
+      - name: 卡扎爾王朝
+        team: 1
+    detail: 俄曆 10 月 12 日。簽約地為卡拉巴赫的古利斯坦村，俄軍早已接收部分地區，條約確認其範圍。
+  - id: eu.1813-hanau
+    type: battle
+    title: 哈瑙戰役
+    start: "1813-10-30"
+    place: eu.hanau
+    importance: 2
+    kid: 巴伐利亞與奧地利的部隊試圖在哈瑙截住退回法國的法軍。拿破崙打通道路，繼續朝萊茵河撤退。
+    sources:
+      - 拿破崙基金會《1814 年法國戰役紀事》，1813 年末回撤，哈瑙至萊茵河 https://www.napoleon.org/en/history-of-the-two-empires/articles/200-years-ago-1814-the-french-campaign-step-by-step
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.bavaria
+        leaders:
+          - 弗雷德
+        team: 2
+      - polity: eu.austria
+        team: 2
+    winner: eu.france
+    detail: 戰鬥發生於公曆 10 月 30–31 日，終日欄因格式限制省略。
+    routes:
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.gelnhausen
+          - eu.hanau
+          - eu.frankfurt
+          - eu.mogontiacum
+        start: "1813-10-29"
+        end: "1813-11-02"
+  - id: eu.1813-orange-returns
+    type: politics
+    title: 奧蘭治親王回到荷蘭
+    start: "1813-11-30"
+    place: eu.the-hague
+    importance: 2
+    kid: 法國在荷蘭的軍政控制瓦解。威廉回到荷蘭，不久接受主權親王稱號。
+    sources:
+      - 荷蘭國家檔案館，1813 年威廉登岸及接受主權的文書
+    status: draft
+    sides:
+      - polity: eu.netherlands
+        leaders:
+          - 威廉一世
+  - id: eu.1814-kiel
+    type: alliance
+    title: 基爾條約
+    start: "1814-01-14"
+    place: eu.kiel
+    importance: 2
+    kid: 丹麥在戰敗後答應把挪威交給瑞典國王。挪威人卻組織自己的政府，準備開會訂憲法。
+    sources:
+      - 挪威國會，《基爾條約》第 4 條及手稿 https://www.stortinget.no/no/stortinget-og-demokratiet/grunnloven/grunnloven-18142014/kieltraktaten-av-14-januar-1814/
+    status: draft
+    sides:
+      - polity: eu.denmark
+        team: 1
+      - polity: eu.sweden
+        team: 1
+  - id: eu.1814-brienne
+    type: battle
+    title: 布里埃納戰役
+    start: "1814-01-29"
+    place: eu.brienne-le-chateau
+    importance: 2
+    kid: 拿破崙在法國東部向布呂歇爾進攻，奪取布里埃納。聯軍撤到附近與援軍會合。
+    sources:
+      - 拿破崙基金會《1814 年法國戰役紀事》，1 月 29 日布里埃納戰役 https://www.napoleon.org/en/history-of-the-two-empires/articles/200-years-ago-1814-the-french-campaign-step-by-step
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 2
+      - polity: eu.russia
+        team: 2
+    winner: eu.france
+    detail: 俄曆 1 月 17 日。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.saint-dizier
+          - eu.brienne-le-chateau
+        start: "1814-01-27"
+        end: "1814-01-29"
+  - id: eu.1814-la-rothiere
+    type: battle
+    title: 拉羅蒂耶爾戰役
+    start: "1814-02-01"
+    place: eu.la-rothiere
+    importance: 2
+    kid: 聯軍會合後反攻，法軍在風雪中撤離布里埃納一帶，退往特魯瓦。
+    sources:
+      - 拿破崙基金會《1814 年法國戰役紀事》，1814 年 2 月 1 日拉羅蒂耶爾戰役 https://www.napoleon.org/en/history-of-the-two-empires/articles/200-years-ago-1814-the-french-campaign-step-by-step
+    status: draft
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 1
+      - polity: eu.russia
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 2
+    winner: eu.prussia
+    detail: 俄曆 1 月 20 日。
+    routes:
+      - polity: eu.france
+        kind: retreat
+        path:
+          - eu.la-rothiere
+          - eu.brienne-le-chateau
+          - eu.lesmont
+          - eu.troyes
+        start: "1814-02-01"
+        end: "1814-02-03"
+  - id: eu.1814-montmirail
+    type: battle
+    title: 蒙米拉伊戰役
+    start: "1814-02-11"
+    place: eu.montmirail
+    importance: 2
+    kid: 法軍在蒙米拉伊打退前進中的俄普兩軍。拿破崙贏了這一仗，但聯軍仍從別處向巴黎逼近。
+    sources:
+      - 拿破崙基金會《1814 年法國戰役紀事》，2 月 10–15 日香波貝爾與蒙米拉伊 https://www.napoleon.org/en/history-of-the-two-empires/articles/200-years-ago-1814-the-french-campaign-step-by-step
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.russia
+        leaders:
+          - 薩肯
+        team: 2
+      - polity: eu.prussia
+        leaders:
+          - 約克
+        team: 2
+    winner: eu.france
+    detail: 俄曆 1 月 30 日。
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.champaubert
+          - eu.montmirail
+        start: "1814-02-10"
+        end: "1814-02-11"
+  - id: eu.1814-paris-battle
+    type: battle
+    title: 聯軍逼近巴黎
+    start: "1814-03-30"
+    place: eu.paris
+    importance: 2
+    kid: 法軍在巴黎北面防守，俄普奧聯軍攻進外圍。法國代表同意投降，聯軍隔天進城。
+    sources:
+      - 拿破崙基金會《1814 年法國戰役紀事》，3 月 30–31 日巴黎作戰及交接協議 https://www.napoleon.org/en/history-of-the-two-empires/articles/200-years-ago-1814-the-french-campaign-step-by-step
+    status: draft
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 亞歷山大一世
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 馬爾蒙
+          - 莫蒂埃
+        team: 2
+    winner: eu.russia
+    detail: 俄曆 3 月 18–19 日。
+    routes:
+      - polity: eu.russia
+        kind: march
+        path:
+          - eu.bondy
+          - eu.pantin
+          - eu.paris
+        start: "1814-03-29"
+        end: "1814-03-30"
+  - id: eu.1814-abdication-first
+    type: politics
+    title: 拿破崙第一次退位
+    start: "1814-04-06"
+    place: eu.fontainebleau
+    importance: 2
+    kid: 巴黎落入聯軍之手後，拿破崙在楓丹白露無條件退位。路易十八復位，拿破崙被安排到厄爾巴島。
+    sources:
+      - 1814 年 4 月 6 日拿破崙無條件退位文書；11 日《楓丹白露條約》
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+          - 路易十八
+  - id: eu.1814-toulouse
+    type: battle
+    title: 土魯斯戰役
+    start: "1814-04-10"
+    place: eu.tolosa
+    importance: 2
+    kid: 威靈頓的聯軍在土魯斯與蘇爾特交戰。雙方還未得知巴黎政局已變，法軍隨後撤出城市。
+    sources:
+      - 英國國家陸軍博物館．土魯斯；威靈頓 1814 年 4 月 12 日戰報 https://www.nam.ac.uk/explore/peninsular-war
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.spain
+        team: 1
+      - polity: eu.portugal
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 蘇爾特
+        team: 2
+    detail: 戰役結果有不同說法，兩軍都宣稱達成目標。
+    routes:
+      - polity: eu.britain
+        kind: march
+        path:
+          - eu.grenade
+          - eu.tolosa
+        start: "1814-04-06"
+        end: "1814-04-10"
+  - id: eu.1814-norway-constitution
+    type: founding
+    title: 挪威通過憲法
+    start: "1814-05-17"
+    place: eu.eidsvoll
+    importance: 2
+    kid: 代表在埃茲沃爾通過憲法，並選克里斯蒂安・弗雷德里克當國王。挪威後來和瑞典共戴一位國王，仍保有憲法。
+    sources:
+      - 挪威國會，1814 年 5 月 17 日憲法與 11 月修訂文書
+    status: draft
+    sides:
+      - polity: eu.norway
+        leaders:
+          - 克里斯蒂安・弗雷德里克
+  - id: eu.1814-paris-first
+    type: alliance
+    title: 第一次巴黎和約
+    start: "1814-05-30"
+    place: eu.paris
+    importance: 2
+    kid: 路易十八的政府與聯軍議和。法國失去革命戰爭中併入的許多領地，各國再到維也納談歐洲的安排。
+    sources:
+      - 1814 年《巴黎和約》第 2–3、7、32 條
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.russia
+        team: 1
+  - id: eu.1814-vienna-congress
+    type: alliance
+    title: 維也納會議
+    start: 1814-09
+    place: eu.vienna
+    importance: 1
+    kid: 各國代表到維也納商量怎麼重畫邊界、維持和平。波蘭、薩克森與義大利等地的歸屬重新安排。
+    sources:
+      - 《維也納會議最後議定書》第 1–15、53–64、65–73、85–104 條 https://worldjpn.net/documents/texts/pw/18150609.O1E.html
+    status: draft
+    end: "1815-06-09"
+    sides:
+      - polity: eu.austria
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.russia
+        team: 1
+      - polity: eu.france
+        team: 1
+    detail: 代表於 1814 年 9 月起到場，原訂 10 月 1 日的正式開幕延後，談判由各委員會分別進行。終點採總議定書簽署日。
+  - id: eu.1814-sweden-norway
+    type: alliance
+    title: 挪威與瑞典共戴一位國王
+    start: "1814-11-04"
+    place: eu.oslo
+    importance: 2
+    kid: 挪威議會修訂憲法，選瑞典國王兼任挪威國王。挪威保有自己的議會和政府。
+    sources:
+      - 挪威國會，1814 年 11 月 4 日憲法與國王選舉記錄
+    status: draft
+    sides:
+      - polity: eu.norway
+        team: 1
+      - polity: eu.sweden
+        team: 1
+  - id: eu.1815-golfe-juan
+    type: politics
+    title: 拿破崙離開厄爾巴島返回法國
+    start: "1815-03-01"
+    place: eu.golfe-juan
+    importance: 2
+    kid: 拿破崙搭船回到法國，沿途得到一些軍隊支持。3 月 20 日他回到巴黎，路易十八已離開。
+    sources:
+      - 拿破崙基金會，百日王朝年表．儒安灣登陸至巴黎 https://www.napoleon.org/histoire-des-2-empires/biographies/napoleon-ier-1769-1821-empereur/
+    status: draft
+    end: "1815-03-20"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+    routes:
+      - polity: eu.france
+        kind: naval
+        path:
+          - eu.portoferraio
+          - eu.golfe-juan
+        start: "1815-02-26"
+        end: "1815-03-01"
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.golfe-juan
+          - eu.grasse
+          - eu.digne
+          - eu.gap
+          - eu.grenoble
+          - eu.lyon
+        start: "1815-03-01"
+        end: "1815-03-10"
+  - id: eu.1815-united-netherlands
+    type: founding
+    title: 荷蘭聯合王國成立
+    start: "1815-03-16"
+    place: eu.the-hague
+    importance: 2
+    kid: 威廉宣布成為國王。原荷蘭與比利時一帶組成新王國，希望讓法國北面的邊界更穩定。
+    sources:
+      - 1815 年 3 月 16 日威廉一世公告；《維也納議定書》第 65–67 條
+    status: draft
+    sides:
+      - polity: eu.netherlands
+        leaders:
+          - 威廉一世
+  - id: eu.1815-lombardy-venetia
+    type: founding
+    title: 倫巴底－威尼西亞王國成立
+    start: "1815-04-07"
+    place: eu.mediolanum
+    importance: 2
+    kid: 奧地利把倫巴底與威尼西亞合成一個王國，由奧皇兼任國王，派官員治理。
+    sources:
+      - 奧地利國家檔案館，1815 年 4 月 7 日成立倫巴底－威尼西亞王國敕令
+    status: draft
+    sides:
+      - polity: eu.lombardy-venetia
+        team: 1
+      - polity: eu.austria
+        team: 1
+  - id: eu.1815-second-serbian-uprising
+    type: politics
+    title: 第二次塞爾維亞起義
+    start: "1815-04-23"
+    place: eu.takovo
+    importance: 2
+    kid: 米洛什在塔科沃號召反抗。起義後他和鄂圖曼官員談判，塞爾維亞得到更多地方自治。
+    sources:
+      - 塞爾維亞歷史博物館，塔科沃集會與米洛什自治談判
+    status: draft
+    sides:
+      - polity: eu.serbia
+        leaders:
+          - 米洛什・奧布雷諾維奇
+        team: 1
+      - polity: eu.ottoman
+        team: 2
+    detail: 塔科沃集會用公曆 4 月 23 日。年內談判建立事實自治，正式敕令在 1830 年。為了反映談判後控制，格子於下半年變更。
+  - id: eu.1815-tolentino-murat
+    type: battle
+    title: 托倫蒂諾戰役
+    start: "1815-05-02"
+    place: eu.tolentino
+    importance: 2
+    kid: 繆拉向奧地利開戰，希望在義大利爭取支持。奧軍在托倫蒂諾擊敗他，那不勒斯波旁王室隨後復位。
+    sources:
+      - 奧地利戰爭檔案館，1815 年義大利戰役與《卡薩蘭扎協定》
+    status: draft
+    end: "1815-05-03"
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 比安基
+        team: 1
+      - polity: eu.naples-napoleonic
+        leaders:
+          - 繆拉
+        team: 2
+    winner: eu.austria
+    routes:
+      - polity: eu.naples-napoleonic
+        kind: march
+        path:
+          - eu.macerata
+          - eu.tolentino
+        start: "1815-05-01"
+        end: "1815-05-02"
+  - id: eu.1815-ligny
+    type: battle
+    title: 利尼戰役
+    start: "1815-06-16"
+    place: eu.ligny
+    importance: 2
+    kid: 拿破崙率法軍打敗布呂歇爾的普軍。普軍退向瓦夫爾，後來趕去支援威靈頓。
+    sources:
+      - 英國國家陸軍博物館，1817 年柯爾本利尼、四臂村與滑鐵盧戰圖 https://collection.nam.ac.uk/detail.php?acc=1971-02-33-546-1
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 2
+    winner: eu.france
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.charleroi
+          - eu.fleurus
+          - eu.ligny
+        start: "1815-06-15"
+        end: "1815-06-16"
+      - polity: eu.prussia
+        kind: retreat
+        path:
+          - eu.ligny
+          - eu.tilly
+          - eu.wavre
+        start: "1815-06-16"
+        end: "1815-06-17"
+  - id: eu.1815-quatre-bras
+    type: battle
+    title: 四臂村戰役
+    start: "1815-06-16"
+    place: eu.quatre-bras
+    importance: 2
+    kid: 法軍想占住路口，攔住威靈頓的隊伍。聯軍守住路口，隔天才往滑鐵盧南面的陣地撤去。
+    sources:
+      - 英國國家陸軍博物館，1817 年柯爾本四臂村戰圖及哈里斯少校藏品紀錄 https://collection.nam.ac.uk/detail.php?acc=1971-02-33-546-1
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 內伊
+        team: 1
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 2
+      - polity: eu.netherlands
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.gosselies
+          - eu.frasnes-lez-gosselies
+          - eu.quatre-bras
+        start: "1815-06-15"
+        end: "1815-06-16"
+  - id: eu.1815-waterloo
+    type: battle
+    title: 滑鐵盧戰役
+    start: "1815-06-18"
+    place: eu.waterloo
+    importance: 1
+    kid: 法軍進攻威靈頓的聯軍，布呂歇爾的普軍趕到助戰。拿破崙戰敗，四天後再次退位。
+    sources:
+      - 英國國家陸軍博物館，威靈頓 1815 年 6 月 19 日戰報與 1817 年滑鐵盧戰圖 https://collection.nam.ac.uk/detail.php?acc=1971-02-33-546-1
+    status: draft
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 威靈頓
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 布呂歇爾
+        team: 1
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+        team: 2
+    winner: eu.britain
+    routes:
+      - polity: eu.britain
+        kind: retreat
+        path:
+          - eu.quatre-bras
+          - eu.genappe
+          - eu.waterloo
+        start: "1815-06-17"
+        end: "1815-06-17"
+      - polity: eu.prussia
+        kind: march
+        path:
+          - eu.wavre
+          - eu.lasne
+          - eu.plancenoit
+          - eu.waterloo
+        start: "1815-06-18"
+        end: "1815-06-18"
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.genappe
+          - eu.la-belle-alliance
+          - eu.waterloo
+        start: "1815-06-18"
+        end: "1815-06-18"
+  - id: eu.1815-wavre
+    type: battle
+    title: 瓦夫爾戰役
+    start: "1815-06-18"
+    place: eu.wavre
+    importance: 2
+    kid: 格魯希率法軍在瓦夫爾和普軍後衛交戰。普軍其他部隊已去滑鐵盧支援威靈頓。
+    sources:
+      - 英國國家陸軍博物館，1817 年穆德福德《尼德蘭戰役史》．瓦夫爾戰役 https://collection.nam.ac.uk/detail.php?acc=1971-02-33-546-1
+    status: draft
+    end: "1815-06-19"
+    sides:
+      - polity: eu.france
+        leaders:
+          - 格魯希
+        team: 1
+      - polity: eu.prussia
+        leaders:
+          - 蒂爾曼
+        team: 2
+    routes:
+      - polity: eu.france
+        kind: march
+        path:
+          - eu.gembloux
+          - eu.walhain
+          - eu.wavre
+        start: "1815-06-18"
+        end: "1815-06-18"
+  - id: eu.1815-abdication-second
+    type: politics
+    title: 拿破崙再次退位
+    start: "1815-06-22"
+    place: eu.paris
+    importance: 2
+    kid: 滑鐵盧落敗後，拿破崙把皇位留給兒子，但兒子沒有實際掌權。路易十八在七月再次回到巴黎。
+    sources:
+      - 法國國民議會，1815 年 6 月 22 日拿破崙退位文書 https://www.assemblee-nationale.fr/dyn/histoire-et-patrimoine/revolution-francaise
+    status: draft
+    sides:
+      - polity: eu.france
+        leaders:
+          - 拿破崙・波拿巴
+  - id: eu.1815-ionian-protectorate
+    type: founding
+    title: 伊奧尼亞群島組成新政體
+    start: "1815-11-05"
+    place: eu.corfu
+    importance: 2
+    kid: 歐洲列強同意讓伊奧尼亞群島有自己的政府，並由英國保護。科孚是這個群島政體的中心。
+    sources:
+      - 1815 年《伊奧尼亞群島條約》第 1、2 條
+    status: draft
+    sides:
+      - polity: eu.ionian
+        team: 1
+      - polity: eu.britain
+        team: 1
+  - id: eu.1815-paris-second
+    type: alliance
+    title: 第二次巴黎和約
+    start: "1815-11-20"
+    place: eu.paris
+    importance: 2
+    kid: 滑鐵盧之後，法國接受賠款、駐軍和更小的疆界。歐洲各國再依新條件調整邊境。
+    sources:
+      - 1815 年《巴黎和約》第 1、4、5 條及軍事協議 https://mjp.univ-perp.fr/traites/1815paris.htm
+    status: draft
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.prussia
+        team: 1
+      - polity: eu.russia
+        team: 1

@@ -1,0 +1,95 @@
+# 原屬「羅馬共和」時間軸，2026-12-04 併入這一期（時期改成前後相接，同一件事只出現一次）
+events:
+  - id: eu.bc509-republic
+    type: founding
+    title: 羅馬趕走國王，建立共和
+    start: ~-508-01
+    place: eu.rome
+    importance: 1
+    sides: [{polity: eu.rome, leaders: [布魯圖斯（共和初年）]}]
+    kid: 羅馬傳說，市民趕走了最後一位國王。後來由選出的官員治理，兩位執政官一起帶領城市。
+    detail: 前509年是羅馬傳統紀年。王政如何結束、早期共和官職如何形成，都缺乏同時代的完整記載。
+    evidence: [legend]
+    sources: [李維《羅馬史》卷一至二, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc494-tribunes
+    type: politics
+    title: 平民爭取護民官
+    start: ~-493-01
+    place: eu.sacred-mount
+    importance: 1
+    kid: 羅馬史書說，平民為了債務和生活壓力集體離開城市。談判後，他們可以選出護民官，替平民說話。
+    detail: 第一次平民撤離及護民官設立屬後世記載。事件地點有聖山、阿文提諾山等說法，此處採李維較偏好的聖山。
+    evidence: [record]
+    sources: [李維《羅馬史》卷二, 哈利卡納蘇斯的狄奧尼西奧斯《羅馬古事記》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc450-twelve-tables
+    type: politics
+    title: 羅馬公布十二表法
+    start: ~-449-01
+    place: eu.rome
+    importance: 1
+    kid: 羅馬把法規寫在十二塊板上。人們可以查到欠錢怎麼處理、家產怎麼分，也能知道打官司要走哪些步驟。
+    detail: 傳統分前451、450年兩批立法。原板已失，內容自後世作者引錄重建，公布過程仍有爭議。
+    evidence: [record]
+    sources: [李維《羅馬史》卷三, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc404-egypt-independent
+    type: politics
+    title: 埃及重新由本地法老治理
+    start: ~-403-01
+    place: eu.memphis
+    importance: 3
+    kid: 埃及人趁波斯忙著應付其他戰事，重新建立自己的王朝。
+    evidence: [record]
+    sources: [大都會藝術博物館《帝國之間的世界》年表]
+    status: draft
+  - id: eu.bc396-veii
+    type: siege
+    title: 羅馬攻下維伊
+    start: ~-395-01
+    place: eu.veii
+    importance: 2
+    sides: [{polity: eu.rome, leaders: [卡米盧斯]}, {polity: eu.etruria}]
+    winner: eu.rome
+    kid: 羅馬人渡過台伯河，長期圍攻北邊的維伊，最後拿下了這座城。
+    detail: 李維敘事帶有英雄傳說色彩。該格也含凱雷，凱雷並未在同年陷落。
+    evidence: [record]
+    sources: [李維《羅馬史》卷五, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc390-allia
+    type: battle
+    title: 高盧人攻入羅馬
+    start: ~-389-01
+    place: eu.allia
+    importance: 1
+    sides: [{name: 高盧人, leaders: [布倫努斯]}, {polity: eu.rome}]
+    winner: 高盧人
+    kid: 一支高盧軍隊在阿利亞河打敗羅馬軍，接著進入羅馬城。羅馬後來重新整頓城市和軍隊。
+    detail: 採常見的羅馬傳統紀年約前390年。現代學者多推定為前387年，亦見前386年。母鵝示警和卡米盧斯及時救城都是後世傳說。高盧軍撤離後沒有長期治理，因此版圖維持原色。
+    evidence: [record]
+    sources: [李維《羅馬史》卷五, 波利比烏斯《歷史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc367-licinian
+    type: politics
+    title: 平民爭取出任執政官
+    start: ~-366-01
+    place: eu.rome
+    importance: 2
+    kid: 羅馬史書記載，平民提出一連串法案，其中一項讓平民也有機會成為執政官。
+    detail: 李維把法案合為一組。執政官規定的原貌以及土地條款年代，仍有爭論。
+    evidence: [record]
+    sources: [李維《羅馬史》卷六, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc343-first-samnite-war
+    type: politics
+    title: 坎帕尼亞求援，羅馬出兵
+    start: ~-342-01
+    place: eu.capua
+    importance: 2
+    sides: [{polity: eu.rome}, {name: 薩莫奈人}]
+    kid: 卡普阿向羅馬求援，羅馬和薩莫奈人交戰。這是兩方長期爭奪義大利中部的開端。
+    detail: 前343至前341年的第一次薩莫奈戰爭主要出自李維追記。卡普阿求援與投降的細節仍有爭論，正式歸入羅馬體系畫在前338年。
+    evidence: [record]
+    sources: [李維《羅馬史》卷七, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft

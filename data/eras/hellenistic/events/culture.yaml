@@ -1,0 +1,1415 @@
+events:
+  - id: eu.bc335-lyceum
+    type: belief
+    title: 亞里斯多德在呂刻昂教學
+    start: ~-334-07
+    place: eu.lyceum
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 亞里斯多德
+    evidence:
+      - record
+    kid: 亞里斯多德先教過年輕的亞歷山大，後來在雅典和學生研究動物、政事和推理。
+    detail: 教導王子約在前343／342年（本時間軸以前）。本卡定位雅典學園；呂刻昂本來也是公共體育與集會場所。
+    sources:
+      - 第歐根尼·拉爾修《名哲言行錄》5.1–2、5.10
+      - 普魯塔克《亞歷山大傳》7
+    status: draft
+  - id: eu.bc334-aristotle-constitutions
+    type: work
+    title: 呂刻昂學者比較各城政體
+    start: ~-333-07
+    place: eu.lyceum
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 亞里斯多德
+      - 呂刻昂學者
+    evidence:
+      - record
+    kid: 學者收集各城的法律和制度。他們比較誰能當官、怎麼投票，也整理雅典曾經如何改變。
+    detail: 《雅典政制》是學園集體政體研究中完整倖存一部；作者歸屬與定稿時間仍有爭論。
+    sources:
+      - 《雅典政制》1–41
+      - 第歐根尼·拉爾修《名哲言行錄》5.27
+    status: draft
+  - id: eu.bc333-gordian-knot
+    type: story
+    title: 傳說中的戈爾迪翁之結
+    start: ~-332-04
+    place: eu.gordion
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 亞歷山大三世
+    evidence:
+      - legend
+      - record
+    kid: 傳說有個誰也解不開的繩結。有人說亞歷山大用劍斬開，也有人說他拔掉固定車軛的木栓。
+    detail: 阿里安並列斬斷與拔栓兩說。此卡只呈現傳說，不用它解釋戰爭結果。
+    sources:
+      - 阿里安《亞歷山大遠征記》2.3
+      - 普魯塔克《亞歷山大傳》18
+    status: draft
+  - id: eu.bc332-tyre-causeway
+    type: building
+    title: 通往泰爾的海上堤道
+    start: ~-331-07
+    place: eu.tyre
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 馬其頓工程人員
+      - 泰爾守軍
+    evidence:
+      - record
+      - archaeology
+    kid: 馬其頓軍用石頭和木材從岸上把路修向海島，守軍從船上和城牆上阻止工程。泥沙後來把兩岸連得更寬。
+    detail: 工程利用水下淺脊。堤道和後來自然堆積造就今日半島；當年的路寬與細部無法由現況直接求得。
+    sources:
+      - 阿里安《亞歷山大遠征記》2.18–24
+      - Nick Marriner等〈古泰爾在建堤前後的地形演變〉（PNAS）
+    status: draft
+  - id: eu.bc330-alexander-coin
+    type: invention
+    title: 各地鑄造同式的亞歷山大銀幣
+    start: ~-329-07
+    place: eu.tarsus
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 亞歷山大王室鑄幣工匠
+    evidence:
+      - archaeology
+    kid: 許多城市使用差不多的銀幣。硬幣上一面是赫拉克勒斯，一面是坐著的宙斯，人們帶到別處也容易辨認。
+    detail: 幣制及出圖先後以鑄幣標記和窖藏復原；不少帶亞歷山大王名的錢在其死後發行。
+    sources:
+      - 大英博物館〈塔爾蘇斯鑄亞歷山大四德拉克馬〉
+      - Martin Price《亞歷山大大帝與腓力阿里達約斯名義的鑄幣》
+    status: draft
+  - id: eu.bc325-nearchus-geography
+    type: journey
+    title: 尼阿庫斯記下航線與海岸
+    start: ~-324-10
+    place: eu.coastal-harmozia
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 尼阿庫斯
+      - 奧涅西克里托斯
+    evidence:
+      - record
+    kid: 領航人記下哪裡能找水、哪裡適合停船。後來的人讀他的記錄，知道印度河與伊朗沿岸如何相接。
+    detail: 尼阿庫斯原著已失；阿里安大量採用其敘事，海岸聚落名稱仍有未定位者。
+    sources:
+      - 阿里安《印度志》20–36
+      - 斯特拉波《地理志》15.2.4–16
+    status: draft
+  - id: eu.bc323-theophrastus-plants
+    type: science
+    title: 泰奧弗拉斯托斯記錄植物
+    start: ~-322-07
+    place: eu.lyceum
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 泰奧弗拉斯托斯
+    evidence:
+      - record
+    kid: 他把不同植物的根、葉子和種子放在一起比較，也收進旅人從亞洲帶回的植物見聞。
+    detail: 前323年後任呂刻昂學園主持人，著作經多年編成，卷四包含遠征後流通的地理知識。
+    sources:
+      - 泰奧弗拉斯托斯《植物研究》1.1、4.4
+    status: draft
+  - id: eu.bc322-menander-new-comedy
+    type: work
+    title: 米南德用生活故事寫喜劇
+    start: ~-321-07
+    place: eu.dionysus-theatre
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 米南德
+    evidence:
+      - record
+    kid: 米南德在雅典寫喜劇，讓家人、鄰居和爭吵登上舞臺。觀眾看到台上人物像自己生活裡會遇到的人。
+    detail: 這筆代表初登戲劇舞臺；保存最完整的《恨世者》上演較晚。
+    sources:
+      - 《蘇達》〈米南德〉
+      - 米南德《恨世者》紙草 Bodmer IV
+    status: draft
+  - id: eu.bc320-tanagra-figures
+    type: work
+    title: 陶工做小巧的塔納格拉陶偶
+    start: ~-319-07
+    place: eu.tanagra
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 塔納格拉陶工
+    evidence:
+      - archaeology
+    kid: 人們把醒目的服飾、手勢和姿態做成小陶偶。陶工用模具翻製，再把陶偶上色。
+    detail: 「塔納格拉陶偶」亦指風格，出土地與出產地常不同；這筆放在維奧蒂亞類型得名的城址。
+    sources:
+      - 大都會藝術博物館藏品〈Terracotta statuette of a standing woman〉（塔納格拉類型）
+      - 羅浮宮〈Tanagra〉展覽圖錄
+    status: draft
+  - id: eu.bc316-menander-dyskolos
+    type: work
+    title: 《恨世者》的劇本被保存下來
+    start: ~-315-07
+    place: eu.dionysus-theatre
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 米南德
+    evidence:
+      - inscription
+      - record
+    kid: 劇裡，討厭和人來往的老人在危險時得到鄰居幫忙。作者寫出普通人互相照顧的故事。
+    detail: 紙草卷首記演出在前317／316年，晚期抄本保存了作品。此卡按演出年份編排。
+    sources:
+      - 米南德《恨世者》卷首演出說明（P.Bodmer IV）及全劇
+    status: draft
+  - id: eu.bc315-samos-theatre
+    type: building
+    title: 薩摩斯修築劇場
+    start: ~-314-07
+    place: eu.samos
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 薩摩斯城工匠
+    evidence:
+      - archaeology
+    kid: 工匠沿著山坡安排觀眾席。人們坐在高低不同的石階，也能看到下方的表演空間。
+    detail: 劇場早期年代與後來修建不一；採希臘化階段示意。
+    sources:
+      - 薩摩斯考古遺址管理單位〈古代劇場〉
+      - Pleiades〈Samos〉
+    status: draft
+  - id: eu.bc312-seleucid-era
+    type: science
+    title: 巴比倫抄寫者延續王國紀年
+    start: ~-311-07
+    place: eu.babylon
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 巴比倫抄寫者
+      - 塞琉古一世
+    evidence:
+      - inscription
+    kid: 巴比倫的抄寫者在泥板上記錄年、月和星象。塞琉古王國形成後，有一套連續的紀年可把不同地方的日期互相比對。
+    detail: 馬其頓版紀元從前312年秋起，巴比倫版從前311年春起；指紀年制度逐步形成，並非同日改制。
+    sources:
+      - 《繼業者編年史》BCHP 3 背面3–4
+      - 巴比倫泥板 BM 22022
+    status: draft
+  - id: eu.bc307-epicurus-garden
+    type: belief
+    title: 伊比鳩魯建立花園學派
+    start: ~-306-07
+    place: eu.garden-athens
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 伊比鳩魯
+      - 花園學派的學生
+    evidence:
+      - record
+    kid: 伊比鳩魯請學生在花園裡一起討論。對他來說，有朋友、少一點恐懼，也能讓生活更快樂。
+    detail: 復返雅典與開設花園分別可見前307與前306年的現代換算。花園地點約略。
+    sources:
+      - 第歐根尼·拉爾修《名哲言行錄》10.9–11、10.122–135
+    status: draft
+  - id: eu.bc300-zeno-stoa
+    type: belief
+    title: 芝諾在彩繪柱廊教學
+    start: ~-299-07
+    place: eu.stoa-poikile
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 基提翁的芝諾
+      - 斯多葛學派學生
+    evidence:
+      - record
+    kid: 芝諾在雅典柱廊和人談如何生活。他的學生認為，可以練習管好自己的決定，遇到變化時也能沉著。
+    detail: 學派名稱取自柱廊（stoa）；開始講學的年代大約在前300年前後。
+    sources:
+      - 第歐根尼·拉爾修《名哲言行錄》7.1–16、7.87–89
+    status: draft
+  - id: eu.bc300-euclid-elements
+    type: work
+    title: 歐幾里得寫《幾何原本》
+    start: ~-299-07
+    place: eu.alexandria
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 歐幾里得
+    evidence:
+      - record
+    kid: 先說清楚什麼是點和線，再一步一步證明圖形的性質。歐幾里得用這樣的順序整理了幾何與數的知識。
+    detail: 《原本》也包含整數、比例與立體幾何；原卷不存，今本經後代傳抄，早期生平主要靠晚出材料。
+    sources:
+      - 歐幾里得《幾何原本》卷一、卷七
+      - 普羅克洛《〈幾何原本〉卷一注》68（Friedlein頁碼）
+    status: draft
+  - id: eu.bc300-seleucia-plan
+    type: building
+    title: 底格里斯河邊興建塞琉西亞
+    start: ~-299-07
+    place: eu.seleucia-tigris
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 塞琉古一世
+      - 塞琉西亞建城工匠
+    evidence:
+      - record
+      - archaeology
+    kid: 塞琉古在河邊建了新城，工匠把街道分成許多街區。船和商人能沿著底格里斯河來到這裡。
+    detail: 新城建立一般放在前305至前300年前後，發掘所見街區歷經多次改建。
+    sources:
+      - 阿庇安《敘利亞戰爭》57–58
+      - 斯特拉波《地理志》16.1.5
+      - 都靈大學塞琉西亞考古任務研究
+    status: draft
+  - id: eu.bc300-ai-khanoum-city
+    type: building
+    title: 艾哈農在兩河交會處興建城市
+    start: ~-299-07
+    place: eu.ai-khanoum
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 艾哈農居民
+      - 建築工匠
+    evidence:
+      - archaeology
+    kid: 在阿姆河和支流交會處，人們造了宮殿、劇場和練習體育的地方，也採用當地熟悉的建築方式。
+    detail: 遺址自前四世紀末延續至前二世紀中葉；最早建城者及古城名未定。常見庭院與柱式跨越不同建造階段。
+    sources:
+      - 法國駐阿富汗考古團艾哈農發掘報告（MDAFA 21、30）
+      - 法國文化部〈艾哈農〉遺址專頁
+    status: draft
+  - id: eu.bc298-gandhara-taxila-trade
+    type: building
+    title: 塔克西拉的市集連起河谷與山路
+    start: ~-297-07
+    place: eu.taxila
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 塔克西拉商人和工匠
+    evidence:
+      - archaeology
+    kid: 去山口、去印度河或去旁遮普的商旅會經過塔克西拉。考古學家挖到街道、陶器和錢幣。
+    detail: 比爾丘地層跨越多代；地方鐵器、貨幣和遺物的年代不能一概同會於某年。
+    sources:
+      - 巴基斯坦考古部塔克西拉比爾丘發掘
+      - John Marshall《塔克西拉》卷一（比爾丘）
+    status: draft
+  - id: eu.bc295-mouseion
+    type: building
+    title: 亞歷山卓圖書館與繆斯宮
+    start: ~-294-07
+    place: eu.alexandria
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 托勒密王室
+      - 亞歷山卓學者
+    evidence:
+      - record
+    kid: 王室讓學者在繆斯宮一起研究。圖書館收集和抄寫書卷，讓不同城市的作品能放在一起閱讀。
+    detail: 繆斯宮與圖書館的機構關係、創建者和早期藏書量有爭議；斯特拉波見到的是晚得多的設施。
+    sources:
+      - 斯特拉波《地理志》17.1.8
+      - 《阿里斯提亞書信》9–11、28–33
+    status: draft
+  - id: eu.bc295-herophilus
+    type: science
+    title: 希羅菲盧斯研究人體
+    start: ~-294-07
+    place: eu.alexandria
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 希羅菲盧斯
+    evidence:
+      - record
+    kid: 希羅菲盧斯仔細觀察人的身體，研究腦、神經及脈搏。他的發現幫助後來的人分辨不同的身體構造。
+    detail: 原作多失傳。人體解剖見後世作者說法；活體解剖的指控具爭議，兒童卡省略。
+    sources:
+      - 塞爾蘇斯《醫學論》序23–26
+      - Heinrich von Staden《希羅菲盧斯：早期亞歷山卓醫學》證詞集
+    status: draft
+  - id: eu.bc294-demetrias-city
+    type: building
+    title: 港邊興建德米特里亞斯
+    start: ~-293-07
+    place: eu.demetrias
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 德米特里一世
+      - 色薩利居民
+    evidence:
+      - record
+      - archaeology
+    kid: 新城面對深水港，周圍不同村鎮的人陸續遷來。城牆與海港讓這裡成為往返色薩利的重要據點。
+    sources:
+      - 斯特拉波《地理志》9.5.15
+      - 沃洛斯考古博物館德米特里亞斯館藏
+    status: draft
+  - id: eu.bc292-theophrastus-characters
+    type: work
+    title: 泰奧弗拉斯托斯把個性寫成小故事
+    start: ~-291-07
+    place: eu.lyceum
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 泰奧弗拉斯托斯
+    evidence:
+      - record
+    kid: 有愛說好話的人，也有人總想省小錢。作者拿日常的動作來寫人物，讀起來就像看見他們站在面前。
+    detail: 收錄的性格小品可能源自不同時期的描寫；現存序文的真偽有爭議。
+    sources:
+      - 泰奧弗拉斯托斯《人物性格》1–5、21–24
+    status: draft
+  - id: eu.bc285-arsinoe-samothrace
+    type: building
+    title: 阿爾西諾伊在薩莫色雷斯建圓殿
+    start: ~-284-07
+    place: eu.samothrace
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 阿爾西諾伊二世
+      - 聖區工匠
+    evidence:
+      - inscription
+      - archaeology
+    kid: 王后出錢在祭祀場所建一座大圓殿。石塊一層層圍成圓形，讓人可以聚集。
+    detail: 阿爾西諾伊為利西馬科斯王后時興建的說法常見，落成日期未定。
+    sources:
+      - 薩莫色雷斯考古博物館〈阿爾西諾伊圓殿〉
+      - 聖區圓殿獻銘 IG XII.8 227
+    status: draft
+  - id: eu.bc283-serapis
+    type: belief
+    title: 亞歷山卓祭祀塞拉皮斯
+    start: ~-282-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 托勒密王室
+      - 埃及及希臘居民
+    evidence:
+      - record
+      - archaeology
+    kid: 亞歷山卓有人祭祀塞拉皮斯。這位神結合了埃及與希臘居民熟悉的形象，兩地的人都能在此參與祭典。
+    detail: 古史的神像起源故事有不同版本；現存可紀年的主要神殿建築另晚於托勒密一世。
+    sources:
+      - 普魯塔克《伊西絲與歐西里斯》28
+      - 塔西佗《歷史》4.83–84
+      - 亞歷山卓塞拉皮斯神殿考古
+    status: draft
+  - id: eu.bc282-new-paphos-port
+    type: building
+    title: 新帕福斯港成為海上據點
+    start: ~-281-07
+    place: eu.paphos-new
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 塞浦路斯港口工匠
+      - 托勒密王室官員
+    evidence:
+      - archaeology
+    kid: 港口附近建起街道和倉儲空間。船隻能從這裡往返埃及和東地中海沿岸。
+    detail: 島上行政中心的轉移、擴港與街道各自有不同成形年代。
+    sources:
+      - 塞浦路斯古物部新帕福斯考古
+      - 波蘭地中海考古中心帕福斯研究計畫
+    status: draft
+  - id: eu.bc280-pharos
+    type: building
+    title: 法羅斯燈塔指引船隻進港
+    start: ~-279-07
+    place: eu.pharos
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 索斯特拉托斯
+      - 托勒密王室工程人員
+    evidence:
+      - record
+      - archaeology
+    kid: 在港口外，人們蓋起高大的燈塔。水手遠遠辨認塔的位置，夜裡還可以靠火光找方向。
+    detail: 斯特拉波記索斯特拉托斯獻塔；法羅斯塔址發現巨型石件，塔高、光學裝置和落成日仍有不同重建。
+    sources:
+      - 斯特拉波《地理志》17.1.6
+      - 亞歷山卓古物中心 CEAlex 法羅斯水下考古
+    status: draft
+  - id: eu.bc280-colossus
+    type: work
+    title: 羅德島豎起太陽神巨像
+    start: ~-279-07
+    place: eu.rhodus
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 林都斯的卡瑞斯
+      - 羅德島工匠
+    evidence:
+      - record
+    kid: 羅德島人在圍城結束後打造巨大的太陽神像。它後來被地震震倒，還是讓許多旅人想去看看。
+    detail: 起訖年份是古史和編年資料回推；沒有證據支持巨像跨站在港口兩邊。
+    sources:
+      - 老普林尼《博物志》34.41
+      - 斯特拉波《地理志》14.2.5
+    status: draft
+  - id: eu.bc280-manetho
+    type: work
+    title: 曼涅托整理埃及王朝
+    start: ~-279-07
+    place: eu.heliopolis-egypt
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 曼涅托
+    evidence:
+      - record
+    kid: 埃及祭司曼涅托把國王的世次用希臘語寫出來。說希臘語的人也能讀到埃及王朝的歷史。
+    detail: 作品只由後人引文保存，部分卷段互異。祭司與赫利奧波利斯有關的傳統有疑，地點為宗教地理活動區。
+    sources:
+      - 曼涅托《埃及史》殘篇（優西比烏斯《編年史》
+      - 辛克洛斯保存）
+      - 約瑟夫斯《猶太古史》反阿庇安 1.73–105
+    status: draft
+  - id: eu.bc278-delphi-soteria
+    type: belief
+    title: 德爾菲舉辦索特里亞祭典
+    start: ~-277-07
+    place: eu.delphi
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 埃托利亞同盟
+      - 德爾菲祭司
+    evidence:
+      - inscription
+      - record
+    kid: 當地人在高盧軍撤離後舉辦祭典與競技，感謝得到保護。各地後來派人來比賽、奏樂和致敬。
+    detail: 祭典制度改革可能較晚。神明親自出戰見古史與紀念敘述，未寫為史實。
+    sources:
+      - 《德爾菲銘文集》FD III.3 215
+      - 保薩尼亞斯《希臘志》10.23.1–5
+    status: draft
+  - id: eu.bc277-zenodotus-edits-homer
+    type: work
+    title: 芝諾多托斯比對《荷馬史詩》
+    start: ~-276-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 芝諾多托斯
+    evidence:
+      - record
+    kid: 同一首史詩有時抄得不一樣。芝諾多托斯逐句比較書卷，把他覺得可疑的行標出來。
+    detail: 最早校本文本無完整手稿，後世古注保留個別異文。
+    sources:
+      - 《蘇達》〈芝諾多托斯〉
+      - A. Ludwich《荷馬文本批評》所輯《伊里亞德》古注
+    status: draft
+  - id: eu.bc275-aristarchus-sun
+    type: science
+    title: 阿里斯塔克斯提出地球繞太陽
+    start: ~-274-07
+    place: eu.samos
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 薩摩斯的阿里斯塔克斯
+    evidence:
+      - record
+    kid: 阿里斯塔克斯想過這樣的模型：地球在轉，也會繞著太陽走。他還用數學比較太陽和月亮的大小與遠近。
+    detail: 日心著作未存，由阿基米德轉述；現存《論日月大小與距離》無此主張。標故鄉，不作觀測場的斷定。
+    sources:
+      - 阿基米德《數沙者》開頭
+      - 阿里斯塔克斯《論日月大小與距離》
+    status: draft
+  - id: eu.bc275-aratus-phaenomena
+    type: work
+    title: 阿拉托斯把星座寫進詩
+    start: ~-274-07
+    place: eu.pella
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 索利的阿拉托斯
+    evidence:
+      - record
+    kid: 阿拉托斯用詩句介紹夜空的圖案和星星出沒的次序。沒有星圖時，熟記詩句也能幫助認星。
+    detail: 古傳說安提柯二世邀他到佩拉；詩吸收歐多克索斯更早的天文描述。
+    sources:
+      - 阿拉托斯《物象》1–44、96–136
+      - 阿拉托斯古傳（Vitae Arati）
+    status: draft
+  - id: eu.bc275-septuagint
+    type: work
+    title: 猶太經文開始譯成希臘語
+    start: ~-274-07
+    place: eu.alexandria
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 亞歷山卓猶太譯者
+    evidence:
+      - record
+    kid: 有些猶太家庭平常說希臘語。譯者把經文譯成這種語言，讓更多人能讀到祖先傳下的故事與律法。
+    detail: 先翻譯《摩西五經》，其他經卷後來陸續彙集。「七十二位譯者同時完成」是晚出的傳說。
+    sources:
+      - 《阿里斯提亞書信》301–311
+      - 《七十士譯本》〈創世記〉等早期希臘譯本
+    status: draft
+  - id: eu.bc270-delphi-maxims-ai
+    type: work
+    title: 艾哈農居民刻下來自德爾菲的箴言
+    start: ~-269-07
+    place: eu.ai-khanoum
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 克雷阿爾科斯
+      - 艾哈農刻字者
+    evidence:
+      - inscription
+      - archaeology
+    kid: 石刻勸人小時候學好規矩、長大後做公正的人。它把來自德爾菲的文字帶到了遠方的城市。
+    detail: 石座說搬錄者名為克雷阿爾科斯；是否為同名哲學家未定。
+    sources:
+      - 艾哈農基涅阿斯祠箴言銘文（SEG 54.1569）
+      - 法國文化部〈艾哈農〉
+    status: draft
+  - id: eu.bc270-hibeh-papyrus
+    type: work
+    title: 紙草卷保存希臘語閱讀材料
+    start: ~-269-07
+    place: eu.hermopolis
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 埃及紙草書手
+    evidence:
+      - inscription
+      - archaeology
+    kid: 有人把文學和演說抄在紙草上。紙草破了以後有時會被拿去做別的東西，讓殘頁意外保存到今天。
+    detail: 圖上以中埃及的赫爾莫波利斯提示周圍紙草出土地帶；希貝實際位置更北。卷段斷代依字形與考古。
+    sources:
+      - 《希貝文書》P.Hibeh I 13、I 15
+    status: draft
+  - id: eu.bc269-anatomy-erasistratus
+    type: science
+    title: 埃拉西斯特拉托斯研究心臟
+    start: ~-268-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 埃拉西斯特拉托斯
+    evidence:
+      - record
+    kid: 埃拉西斯特拉托斯觀察心臟和血管的構造，想弄清身體裡的液體怎麼移動。後人留下許多對他學說的討論。
+    detail: 此處採亞歷山卓早期醫學傳統定位。其工作地與生平部分不可考，無證據證明任職於圖書館。
+    sources:
+      - 蓋倫《論希波克拉底與柏拉圖的學說》1.5
+      - 塞爾蘇斯《醫學論》序23–26
+    status: draft
+  - id: eu.bc265-theocritus-idylls
+    type: work
+    title: 泰奧克里托斯寫城市與牧人的詩
+    start: ~-264-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 泰奧克里托斯
+    evidence:
+      - record
+    kid: 詩人寫過牧人的歌，也寫亞歷山卓兩位朋友結伴去看節慶。讀者能從詩裡想像當時的日常。
+    detail: 第15、17首含托勒密宮廷及城市背景；其他詩的寫作地不一。
+    sources:
+      - 泰奧克里托斯《牧歌》7、15、17
+    status: draft
+  - id: eu.bc260-ashoka-kandahar
+    type: work
+    title: 阿育王在坎大哈刻雙語詔令
+    start: ~-259-07
+    place: eu.kandahar
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 阿育王
+      - 希臘語及亞蘭語書寫者
+    evidence:
+      - inscription
+      - archaeology
+    kid: 阿育王請人把詔令刻成希臘語和亞蘭語，說要尊重家人、少傷害生物。說不同語言的居民都能知道王的主張。
+    detail: 石刻說王在位已滿十年，需用存疑的灌頂紀年換算。詔令兩種文字的說法不完全相同。
+    sources:
+      - 坎大哈希臘文—亞蘭文雙語石刻 KAI 279
+      - 《印度銘文考》34.1
+    status: draft
+  - id: eu.bc257-ctesibius-clock
+    type: invention
+    title: 克特西比烏斯改良水鐘
+    start: ~-256-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 克特西比烏斯
+    evidence:
+      - record
+    kid: 水一點一點流入容器，浮標就越升越高。工匠讓浮標依刻度表示時間，把水變成時鐘。
+    detail: 維特魯威晚出；是否每一種齒輪、季節校正結構都由此人創制不明。
+    sources:
+      - 維特魯威《建築十書》9.8.2–7
+    status: draft
+  - id: eu.bc255-zenon-papyri
+    type: science
+    title: 法雍的紙草記下農田與交易
+    start: ~-254-07
+    place: eu.arsinoe-fayyum
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 阿波羅尼奧斯
+      - 芝諾與法雍居民
+    evidence:
+      - inscription
+    kid: 管事的人寫下農田收成、雇工和支出。這些紙草讓我們知道，運河旁的農田怎麼來水、日常買賣怎麼記帳。
+    detail: 芝諾檔案年代橫跨約前261至前229年，法雍文書密集期在前250年代。
+    sources:
+      - 《芝諾文書》P.Cair.Zen. I 59001等帳書、書信
+      - 密西根大學數位紙草館芝諾檔案
+    status: draft
+  - id: eu.bc255-argonautica
+    type: work
+    title: 阿波羅尼奧斯寫《阿爾戈船英雄記》
+    start: ~-254-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 羅德島的阿波羅尼奧斯
+    evidence:
+      - record
+    kid: 詩人把尋找金羊毛的傳說寫成長詩。他安排船隊經過許多海域，也讓讀者看到隊員之間的選擇和爭執。
+    detail: 傳記所載亞歷山卓、羅德島及不同版本先後有爭議；以亞歷山卓學術圈代表。
+    sources:
+      - 阿波羅尼奧斯《阿爾戈船英雄記》1.1–22、4.553–658
+      - 《蘇達》〈阿波羅尼奧斯〉
+    status: draft
+  - id: eu.bc250-aristonax-inscription
+    type: work
+    title: 坎大哈的募捐文字用希臘語
+    start: ~-249-07
+    place: eu.kandahar
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 阿里斯托納克斯
+      - 當地書寫者
+    evidence:
+      - inscription
+    kid: 一塊石座刻下奉獻者的名字。這讓我們知道，有人把希臘語寫在坎大哈的公共物品上。
+    detail: 石座在再利用的牆上發現，銘文年代依字形，奉獻內容有缺字。
+    sources:
+      - 坎大哈阿里斯托納克斯石座銘文（Rougemont《伊朗與中亞希臘銘文》7）
+      - 《伊朗百科全書》坎大哈考古條
+    status: draft
+  - id: eu.bc250-callimachus-catalogue
+    type: work
+    title: 卡利馬科斯整理作家與書卷目錄
+    start: ~-249-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 卡利馬科斯
+    evidence:
+      - record
+    kid: 書卷越來越多，卡利馬科斯把作者和作品依類別排好。想找史書、演說或詩，就可以先查有哪些作者。
+    detail: 《書目》原本不存；後世保存少量引文。是否等同圖書館實際排架表仍有疑。
+    sources:
+      - 《蘇達》〈卡利馬科斯〉
+      - 卡利馬科斯《書目》殘篇（Pfeiffer 429–453）
+    status: draft
+  - id: eu.bc250-bactrian-portraits
+    type: work
+    title: 巴克特里亞錢幣刻出國王的臉
+    start: ~-249-07
+    place: eu.bactra
+    importance: 3
+    topics:
+      - thought-arts
+    people:
+      - 狄奧多托斯一世
+      - 巴克特里亞鑄幣工匠
+    evidence:
+      - archaeology
+    kid: 遠離愛琴海的巴克特里亞工匠，也在錢幣上刻肖像和希臘文字。後人常用這些錢幣認出王的名字。
+    detail: 有些肖像配前朝王名；幣序可能早於正式自立。
+    sources:
+      - 大都會藝術博物館《佩加蒙與古代希臘化王國》巴克特里亞鑄幣章
+      - 狄奧多托斯金銀幣
+    status: draft
+  - id: eu.bc246-berenice-coma
+    type: work
+    title: 詩把王后的頭髮寫成星群
+    start: ~-245-07
+    place: eu.alexandria
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 卡利馬科斯
+      - 貝勒尼基二世
+      - 科農
+    evidence:
+      - record
+    kid: 王后祈求出征的國王平安，剪下一綹頭髮獻祭。詩把頭髮寫成天空的星群，人們後來把這個名稱留給一片星空。
+    detail: 詩中頭髮升天是傳說；非提出所在星群真正新出現。
+    sources:
+      - 卡利馬科斯《起源》殘篇110
+      - 卡圖盧斯第66首
+      - 海吉努斯《天文學》2.24
+    status: draft
+  - id: eu.bc245-geography-pytheas
+    type: work
+    title: 地理學者讀到北方海域的旅行記
+    start: ~-244-07
+    place: eu.alexandria
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 皮西亞斯
+      - 後來的希臘地理學者
+    evidence:
+      - record
+    kid: 皮西亞斯的書說，往北走，白天會變得很長。後來的地理學者讀他的記錄，有人相信，也有人質疑。
+    detail: 皮西亞斯出海地馬賽在本圖顯示重點以西，本卡定位亞歷山卓的後世地理研究；原書不存，不能確定旅行所有落點。
+    sources:
+      - 斯特拉波《地理志》1.4.2、2.4.1–2
+      - 老普林尼《博物志》4.104
+    status: draft
+  - id: eu.bc245-eratosthenes
+    type: science
+    title: 埃拉托斯特尼估算地球有多大
+    start: ~-244-07
+    place: eu.alexandria
+    importance: 1
+    topics:
+      - tech
+    people:
+      - 埃拉托斯特尼
+    evidence:
+      - record
+    kid: 埃拉托斯特尼比較兩地正午的影子，再用兩地距離來推算繞地球一圈有多遠。
+    detail: 後世所錄數值有 250,000 與 252,000 斯塔迪昂；單位和兩地假設都影響換算。
+    sources:
+      - 克雷奧米德斯《天體的圓周運動》1.10
+      - 斯特拉波《地理志》1.4.1
+    status: draft
+  - id: eu.bc238-canopus-decree
+    type: work
+    title: 卡諾普斯敕令用三種文字行款
+    start: '-237-03-07'
+    place: eu.canopus-egypt
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 托勒密三世
+      - 埃及祭司
+    evidence:
+      - inscription
+      - archaeology
+    kid: 祭司把決議用三套字寫出來，還提議每四年多加一天，讓節日和季節不會越差越遠。
+    detail: 石碑存多件。此卡標聚會地卡諾普斯；閏日提議未在當時普遍實施。
+    sources:
+      - 卡諾普斯敕令 OGIS 56
+      - 大英博物館《象形文字：解讀古埃及》展覽圖錄
+    status: draft
+  - id: eu.bc237-edfu-temple
+    type: building
+    title: 埃德富鷹神廟開始興建
+    start: '-236-08-23'
+    place: eu.edfu
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 托勒密三世
+      - 荷魯斯神廟工匠
+    evidence:
+      - inscription
+      - archaeology
+    kid: 工匠開始替荷魯斯神興建新的神廟。不同世代繼續加建，經過很久才完成今天看得到的各部分。
+    detail: 銘文記前237年開始；工程多階段，後期戰事曾拖延。
+    sources:
+      - 埃德富神廟建造紀年銘文（Chassinat《埃德富神廟》VII 5–10）
+    status: draft
+  - id: eu.bc225-rhodes-earthquake
+    type: building
+    title: 羅德島地震後修復房屋與港口
+    start: ~-224-07
+    place: eu.rhodus
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 羅德島居民
+      - 地中海各國援助者
+    evidence:
+      - record
+    kid: 地震損壞羅德島的房屋和港口，太陽神巨像也倒了。商人和其他國王送來木材、糧食和錢幫忙。
+    detail: 古代年表與現代重建有前227、226或225年。修復工項由波利比烏斯記錄。
+    sources:
+      - 波利比烏斯《歷史》5.88–90
+      - 斯特拉波《地理志》14.2.5
+    status: draft
+  - id: eu.bc220-pontic-tolls
+    type: science
+    title: 海峽通行費牽動穀物航路
+    start: ~-219-07
+    place: eu.byzantium
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 拜占庭港務官
+      - 羅德島商人
+    evidence:
+      - record
+    kid: 從黑海載糧的船常要走過拜占庭。城市開始收取過路費，羅德島商人擔心船貨變貴，派代表來交涉。
+    detail: 議和常繫前220年。事件本身也屬外交，這裡聚焦航線和貿易。
+    sources:
+      - 波利比烏斯《歷史》4.38–52
+    status: draft
+  - id: eu.bc210-ai-khanoum-plate
+    type: work
+    title: 艾哈農的銀盤描出城裡的信仰
+    start: ~-209-07
+    place: eu.ai-khanoum
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 艾哈農使用者
+      - 銀器工匠
+    evidence:
+      - archaeology
+    kid: 銀盤上有乘車的女神、翅膀人物與像月亮的圖案。考古學家在艾哈農的神殿找到它。
+    detail: 器物可能是在城外製作；神像圖案有希臘與西亞傳統。製作、供奉和入土年份各異。
+    sources:
+      - 法國駐阿富汗考古團艾哈農發掘
+      - 阿富汗國家博物館〈鍍金銀盤上的庫柏勒〉
+    status: draft
+  - id: eu.bc208-ai-temple-plan
+    type: building
+    title: 艾哈農神殿混合不同建築方法
+    start: ~-207-07
+    place: eu.ai-khanoum
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 艾哈農居民
+      - 神廟工匠
+    evidence:
+      - archaeology
+    kid: 工匠用當地習慣的牆面和屋室造神廟，裡面也有人放入熟悉的希臘式雕像。
+    detail: 神殿稱「凹壁神廟」；可能奉祀的神、雕像原來的姿勢仍未定。
+    sources:
+      - 《艾哈農發掘報告》法國駐阿富汗考古團（MDAFA 30）主神殿
+      - 法國文化部〈艾哈農〉
+    status: draft
+  - id: eu.bc205-apollonius-conics
+    type: work
+    title: 阿波羅尼奧斯研究圓錐的切面
+    start: ~-204-07
+    place: eu.perga
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 佩爾加的阿波羅尼奧斯
+    evidence:
+      - record
+    kid: 拿不同角度去切圓錐，切面會變成不同形狀。阿波羅尼奧斯用數學解釋橢圓、拋物線和雙曲線。
+    detail: 佩爾加是公認的出身地；著作在亞歷山卓與佩加蒙學術圈流傳，部分卷由阿拉伯文譯本保存。
+    sources:
+      - 阿波羅尼奧斯《圓錐曲線》卷一序、卷四序
+    status: draft
+  - id: eu.bc202-ai-bactrian-gymnasium
+    type: building
+    title: 艾哈農建起體育與學習場地
+    start: ~-201-07
+    place: eu.ai-khanoum
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 艾哈農工匠
+      - 體育館的使用者
+    evidence:
+      - inscription
+      - archaeology
+    kid: 居民在大院裡練習體育，也在那裡學習和集會。石刻提到兩位與體育有關的神。
+    detail: 已知遺構包括長廊和大庭院，建造分期仍有不同重建。
+    sources:
+      - 法國駐阿富汗考古團《艾哈農發掘報告》體育館
+      - 艾哈農荷米斯與赫拉克勒斯奉獻銘文
+    status: draft
+  - id: eu.bc196-rosetta
+    type: work
+    title: 羅塞塔石碑記下三套文字
+    start: '-195-03-27'
+    place: eu.memphis
+    importance: 1
+    topics:
+      - thought-arts
+    people:
+      - 托勒密五世
+      - 孟菲斯祭司會議
+    evidence:
+      - inscription
+      - archaeology
+    kid: 一份決議刻成象形文字、埃及民眾體和希臘文。後來的人用讀得懂的希臘文和其他兩段相對照，學會讀更多埃及文字。
+    detail: 決議在孟菲斯通過；這件現存石碑在羅塞塔附近被發現。兩地以發文地為事件位置。
+    sources:
+      - 孟菲斯敕令（羅塞塔石碑，大英博物館 EA 24）
+    status: draft
+  - id: eu.bc190-samothrace-nike
+    type: work
+    title: 薩莫色雷斯立起有翼勝利女神像
+    start: ~-189-07
+    place: eu.samothrace
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 薩莫色雷斯神殿雕刻工匠
+    evidence:
+      - archaeology
+    kid: 雕刻家把女神放在石造船頭上。衣褶和翅膀像被海風吹著，讓人一眼就想到船在海上前進。
+    detail: 年代約前二世紀初。奉獻人、原來紀念哪場戰事都沒有共識。
+    sources:
+      - 羅浮宮〈Winged Victory of Samothrace〉Ma 2369
+      - 薩莫色雷斯考古博物館 D 廳
+    status: draft
+  - id: eu.bc190-hipparchus-birth
+    type: science
+    title: 星表學者喜帕恰斯出生於尼西亞
+    start: ~-189-07
+    place: eu.nicaea
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 喜帕恰斯
+    evidence:
+      - record
+    kid: 喜帕恰斯出生於尼西亞。他長大後把自己和前人的觀測放在一起比較，發現星空的位置會慢慢改變。
+    detail: 生日不明；主要有確據的觀測多在本期後半至下期，出生地有斯特拉波記載。
+    sources:
+      - 斯特拉波《地理志》12.4.9
+      - 托勒密《天文學大成》3.1、7.2–3
+    status: draft
+  - id: eu.bc180-pergamon-library
+    type: building
+    title: 佩加蒙王室建立圖書館
+    start: ~-179-07
+    place: eu.pergamon
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 歐邁尼斯二世
+      - 佩加蒙抄書人
+    evidence:
+      - record
+      - archaeology
+    kid: 佩加蒙的國王出錢收藏書卷，讓學者能在城裡閱讀和研究。
+    detail: 傳說羊皮紙因兩地圖書館競爭才發明，無從證實；羊皮早就被拿來書寫。
+    sources:
+      - 斯特拉波《地理志》13.4.2
+      - 維特魯威《建築十書》卷七序4
+      - 大都會藝術博物館《佩加蒙與古代希臘化王國》圖錄
+    status: draft
+  - id: eu.bc175-parthian-coins
+    type: invention
+    title: 安息錢幣同時用本地肖像和希臘字母
+    start: ~-174-07
+    place: eu.nisa
+    importance: 3
+    topics:
+      - tech
+    people:
+      - 安息鑄幣工匠
+    evidence:
+      - inscription
+      - archaeology
+    kid: 安息的銀幣印著穿本地服飾的人，也刻了希臘字母。有人即使不會讀字，也能從圖像知道是誰發行的。
+    detail: 這種錢幣初期已出現；採前二世紀前半流通時段。尼薩是王國遺址定位，不保證每一枚錢幣都在此鑄。
+    sources:
+      - 安息阿爾薩克早期王室銀幣（大英博物館 安息鑄幣收藏）
+      - 尼薩考古報告
+    status: draft
+  - id: eu.bc170-pergamon-altar
+    type: work
+    title: 佩加蒙工匠雕刻大祭壇
+    start: ~-169-07
+    place: eu.pergamon
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 歐邁尼斯二世
+      - 佩加蒙雕刻工匠
+    evidence:
+      - archaeology
+    kid: 人們爬上寬廣石階時，看見牆上刻的神與巨人。工匠讓手臂、衣角和表情都好像正在動。
+    detail: 大祭壇通常繫歐邁尼斯二世王室計畫。完整獻辭未存，工程起訖、奉獻場合仍有不同解釋。
+    sources:
+      - 柏林國家博物館佩加蒙大祭壇及紋飾（古代典藏）
+      - 大都會藝術博物館《從佩加蒙到羅馬》圖錄
+    status: draft
+  - id: eu.bc167-war-spoils-art
+    type: work
+    title: 佩拉的王室藏品被送往羅馬
+    start: ~-166-07
+    place: eu.pella
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 埃米利烏斯・包路斯
+      - 馬其頓工匠
+    evidence:
+      - record
+    kid: 羅馬打敗馬其頓後，把雕像、金銀器和一些書卷帶走。原來收藏這些物品的家庭或城裡的人失去了它們。
+    detail: 書卷由勝方將領留給兒子的記載出普魯塔克；戰利品種類與數量仍有作者立場。
+    sources:
+      - 普魯塔克《埃米利烏斯·包路斯傳》28、32–34
+      - 李維《羅馬史》45.39–40
+    status: draft
+  - id: eu.bc160-menander-coin
+    type: invention
+    title: 印度－希臘錢幣把兩種文字刻在正反面
+    start: ~-159-07
+    place: eu.taxila
+    importance: 2
+    topics:
+      - tech
+    people:
+      - 米南德一世
+      - 印度西北鑄幣工匠
+    evidence:
+      - inscription
+      - archaeology
+    kid: 米南德的銀幣一面刻希臘字，一面刻印度西北的佉盧文。做生意的人可以用自己熟悉的文字讀到王名。
+    detail: 錢幣不直接證明《彌蘭王問經》的對談真實發生；米南德與書中彌蘭王通常比定為同一人。
+    sources:
+      - 大英博物館米南德希臘文—佉盧文雙語幣
+      - 《彌蘭王問經》序
+    status: draft
+  - id: eu.bc155-athenian-philosophers
+    type: journey
+    title: 三位雅典哲學家出發去羅馬
+    start: ~-154-07
+    place: eu.athens
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 卡爾內阿德斯
+      - 狄奧革涅斯
+      - 克里托勞斯
+    evidence:
+      - record
+    kid: 雅典派三位老師到羅馬談一項罰款。他們也公開講課，羅馬有人喜歡聽，也有人擔心年輕人受到影響。
+    detail: 事件從雅典出發，主要講學地在羅馬。此處顯示希臘哲學跨地中海交流。
+    sources:
+      - 普魯塔克《老加圖傳》22
+      - 奧盧斯・格利烏斯《阿提卡之夜》6.14.8–10
+    status: draft
+  - id: eu.bc150-polybius-history
+    type: work
+    title: 波利比烏斯追問羅馬如何擴張
+    start: ~-149-07
+    place: eu.megalopolis
+    importance: 2
+    topics:
+      - thought-arts
+    people:
+      - 波利比烏斯
+    evidence:
+      - record
+    kid: 波利比烏斯比較不同地方發生的事情，想知道羅馬怎麼在短時間影響那麼多城市。他也提醒讀者要查問親眼見過的人。
+    detail: 《歷史》編寫多年，大部分在羅馬與旅行途中；本卡放作者故鄉，不視為寫作地。
+    sources:
+      - 波利比烏斯《歷史》1.1–4、3.1–5、12.25e–28a
+    status: draft
+  # 羅馬與西地中海
+  - id: eu.bc312-via-appia
+    type: building
+    title: 阿庇亞大道開始興建
+    start: ~-311-01
+    place: eu.appian-gate
+    importance: 1
+    kid: 羅馬修了一條往南的大道。軍隊、商旅和送信的人可以沿路往返羅馬和卡普阿。
+    detail: 前312年任監察官期間開始，後來延伸到布林迪西。現存不同路段的石鋪路面有多次工程。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》卷九, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈阿庇亞大道〉]
+    status: draft
+  - id: eu.bc312-aqua-appia
+    type: building
+    title: 第一條公用水道把水引進羅馬
+    start: ~-311-01
+    place: eu.rome-forum
+    importance: 1
+    kid: 水道靠地面的高低差把泉水送進城。第一條水道大部分藏在地下，替城裡的人多添一處水源。
+    detail: 前312年開工，故地點標城內供水區而非首段取水處。弗龍提努斯曾主管帝國羅馬供水，撰書時已距工程數百年。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯, 蓋烏斯・普勞提烏斯]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc272-anio-vetus
+    type: building
+    title: 第二條水道從阿涅內河引水
+    start: ~-271-01
+    place: eu.aquae-anio
+    importance: 2
+    kid: 羅馬的用水變多，工匠從更遠的河谷引水進城。水道穿過山地，多數水流走在地下。
+    detail: 工程通常定前272年動工，前260年代初完工。地點標取水河谷。
+    topics: [tech]
+    people: [庫里烏斯・登塔圖斯, 羅馬水道工匠]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc250-archimedes
+    type: science
+    title: 阿基米德研究東西為何浮起
+    start: ~-249-01
+    place: eu.syracuse
+    importance: 1
+    kid: 有些東西在水中會浮起來，有些會沉下去。阿基米德用重量和排開的水來解釋這個現象。
+    detail: 《論浮體》成書年代無確切記錄，以阿基米德活動中期表示，不採浴場喊叫的傳說。
+    topics: [tech]
+    people: [阿基米德]
+    evidence: [record]
+    sources: [阿基米德《論浮體》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc240-livius-andronicus
+    type: work
+    title: 荷馬史詩有了早期拉丁譯本
+    start: ~-239-01
+    place: eu.rome
+    importance: 1
+    kid: 一位懂希臘語和拉丁語的作家，把奧德修斯的冒險寫成拉丁詩。說拉丁語的人也能讀到這個故事。
+    detail: 前240年是他在羅馬公開演劇的傳統紀年，翻譯《奧德賽》的年份未定。譯本僅有後世轉引片段。
+    topics: [thought-arts]
+    people: [李維烏斯・安德羅尼庫斯]
+    evidence: [record]
+    sources: [格利烏斯《阿提卡之夜》, 西塞羅《布魯圖斯》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc220-via-flaminia
+    type: building
+    title: 弗拉米尼亞大道通往亞得里亞海
+    start: ~-219-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬修路穿過亞平寧山區，通往東岸的里米尼。從羅馬往北送糧、行軍和旅行更方便了。
+    detail: 修築約在弗拉米尼烏斯任監察官時。古道多次整修，地點標北端港城。
+    topics: [tech]
+    people: [蓋烏斯・弗拉米尼烏斯, 羅馬道路工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史提要》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc211-denarius
+    type: invention
+    title: 銀幣成為羅馬常用的錢
+    start: ~-210-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 羅馬開始大量使用狄納里銀幣。這種錢方便發軍餉，也能在不同城市裡買東西。
+    detail: 以第二次布匿戰爭期間的鑄幣改革約前211年為基準。早於狄納里的羅馬銀幣已存在。
+    topics: [tech]
+    people: [羅馬鑄幣工匠]
+    evidence: [archaeology, inscription]
+    sources: [麥可・克勞福德《羅馬共和鑄幣》RRC 44, 英國博物館羅馬共和銀幣藏品]
+    status: draft
+  - id: eu.bc205-plautus
+    type: work
+    title: 普勞圖斯寫拉丁喜劇
+    start: ~-204-01
+    place: eu.rome
+    importance: 1
+    kid: 普勞圖斯把希臘喜劇的情節改寫成拉丁語。舞臺上有誤會、雙胞胎和想出點子的角色。
+    detail: 普勞圖斯的創作年代跨前3世紀末至前184年。選約前205年展示，現存劇本的大部分首演年月無法確定。
+    topics: [thought-arts]
+    people: [普勞圖斯]
+    evidence: [record]
+    sources: [普勞圖斯《一罈黃金》《孿生兄弟》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc190-ennius-annals
+    type: work
+    title: 恩尼烏斯用長詩寫羅馬歷史
+    start: ~-189-01
+    place: eu.rome
+    importance: 2
+    kid: 恩尼烏斯把羅馬人的故事寫成拉丁長詩。朗誦時，聽眾能從有節奏的詩句記住故事。
+    detail: 《編年史》寫作橫跨前二世紀初幾十年，取約前190年。作品殘缺，主要自後人引文得知。
+    topics: [thought-arts]
+    people: [恩尼烏斯]
+    evidence: [record]
+    sources: [恩尼烏斯《編年史》殘篇, 西塞羅《布魯圖斯》]
+    status: draft
+  - id: eu.bc187-via-aemilia
+    type: building
+    title: 艾米利亞大道串起波河谷城市
+    start: ~-186-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬從里米尼往平原北邊修路，把原有的殖民城市接在一起。人們沿路運貨，也可在城鎮停下補給。
+    detail: 前187年主要路段相連，終點為皮亞琴察。使用與維修可延續數百年。
+    topics: [tech]
+    people: [馬爾庫斯・艾米利烏斯・雷必達]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc186-bacchanalia-decree
+    type: belief
+    title: 元老院限制酒神祭聚會
+    start: '-185-10'
+    place: eu.rome-forum
+    importance: 2
+    kid: 義大利有人參加酒神祭。羅馬元老院擔心不受監督的聚會，於是要求辦祭典前先取得許可。
+    detail: 青銅銘文自義大利南部發現。李維對酒神祭的描述適合與法令對讀，不能直接視為參與者的觀點。
+    topics: [thought-arts]
+    people: [羅馬元老院, 酒神祭參與者]
+    evidence: [record, inscription]
+    sources: [《酒神祭元老院決議》CIL I² 581, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc184-basilica-porcia
+    type: building
+    title: 羅馬廣場增加有屋頂的公共大廳
+    start: ~-183-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 下雨時，人們也能在有屋頂的大廳談生意、等候審案，不必都擠在露天廣場。
+    detail: 加圖前184年任監察官時建波爾基亞巴西利卡。現存遺構難以辨認，圖釘用古議事區附近。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [李維《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈老加圖傳〉]
+    status: draft
+  - id: eu.bc174-emporium-storehouses
+    type: building
+    title: 台伯河港附近修建大型柱廊
+    start: ~-173-01
+    place: eu.porticus-aemilia
+    importance: 2
+    kid: 運糧和貨物的船沿台伯河進城。港邊的大型柱廊讓搬運和存放貨品有了更多空間。
+    detail: 李維記前193與前174年的相關工程，前二世紀的泰斯塔喬大建築常與柱廊相聯，但也有船庫之說，前174年取李維記載的擴建期。
+    topics: [tech]
+    people: [羅馬港務工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, Pleiades 51787060：Porticus Aemilia]
+    status: draft
+  - id: eu.bc166-terence
+    type: work
+    title: 泰倫提烏斯的喜劇登上舞台
+    start: ~-165-01
+    place: eu.rome
+    importance: 2
+    kid: 泰倫提烏斯寫的喜劇讓長輩、年輕人和僕人都有話說。有些角色為一件小事爭吵，後來才發現自己想錯了。
+    detail: 《安德羅斯女子》劇題資料列前166年。作者生平多出於後世傳記，不以完整經歷作事件。
+    topics: [thought-arts]
+    people: [泰倫提烏斯]
+    evidence: [record]
+    sources: [泰倫提烏斯《安德羅斯女子》劇題說明, 蘇維托尼烏斯〈泰倫提烏斯傳〉]
+    status: draft
+  - id: eu.bc160-cato-farming
+    type: work
+    title: 老加圖整理農莊的做法
+    start: ~-159-01
+    place: eu.rome
+    importance: 2
+    kid: 老加圖用拉丁語記下如何照料橄欖、釀酒和管理農莊。今天讀這本書，可以看到當時人怎麼分配農活。
+    detail: 《農業志》成書時間為約前二世紀中葉。內容包含奠基於奴役勞動的管理方式，從文獻理解當時經濟。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [老加圖《農業志》]
+    status: draft

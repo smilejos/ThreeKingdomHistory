@@ -233,6 +233,8 @@ export const UnitSetMap = z.object({
   /** 地形資料解析度：60s＝ETOPO 1 弧分（約 1.8 公里，全國尺度夠用）；15s＝ETOPO 15 弧秒（約 450 公尺，
    *  範圍小的地圖用，例如臺灣），只在 relief_bbox 內使用，需先由 tools/fetch-raw.sh 下載對應圖塊 */
   relief_dem: z.enum(['60s', '15s']).default('60s'),
+  /** 底圖不畫的湖：Natural Earth 的湖名，或整類（'Reservoir' = 現代水庫） */
+  skip_lakes: z.array(z.string()).default([]),
   base_bbox: BBox,
   relief_bbox: BBox,
   view: BBox,
@@ -247,13 +249,14 @@ export type MapMeta = { parallels: [number, number]; center: number; view: [numb
 export type CompiledData = {
   /** detail：預設顯示到第幾級重要度的事件（1 只看重大、2 加一般、3 全部）；畫面上可由「事件多寡」切換；版圖變更不受影響 */
   /** approxUntil：這個時間點以前只顯示約略的西元年（不顯示月份與紀年） */
-  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; /** 沒有勢力統治的格子怎麼稱呼（預設「沒有人管理」） */ unowned?: string; /** 圖例數格子的單位（預設「郡」） */ unitNoun?: string; generated: string };
+  meta: { title: string; unitSet: string; map: MapMeta; start: number; end: number; detail: number; approxUntil?: number; mode?: 'archaeology'; territoryFrom?: number; /** 除勢力更迭外支援的主題 */ topics?: TopicT[]; /** 沒有勢力統治的格子怎麼稱呼（預設「沒有人管理」） */ unowned?: string; /** 圖例數格子的單位（預設「郡」） */ unitNoun?: string; /** 沒有土地的勢力不插旗、不列在圖例（歐洲小國興滅頻繁；中國要顯示「寄居」所以不設） */ landOnly?: boolean; generated: string };
   eras: (EraT & { t: number; t1?: number })[];
   places: PlaceT[];
   polities: (PolityT & { t0: number; t1: number; identitiesT: { name: string; flag: string; t0: number }[]; capitalsT: { place: string; t0: number; t1: number }[]; leadersT: { name: string; title?: string; t0: number; t1: number }[] })[];
   /** 依時間排序 */
   territory: { t: number; unit: string; owner: string | string[] | null; event?: string }[];
-  events: (EventT & { t0: number; t1: number; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
+  /** yearOnly：月份不明，畫面只顯示年份（about＝連年份也是約略的，前面加「約」） */
+  events: (EventT & { t0: number; t1: number; yearOnly?: 'about' | 'exact'; routesT: (RouteT & { t0: number; t1: number; coords: [number, number][] })[] })[];
   tracks: (TrackT & { t1?: number; pointsT: { t: number; place: string }[] })[];
   decor: Decor;
   /** 考古學文化光暈（上古時代） */

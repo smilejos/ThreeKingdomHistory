@@ -1,0 +1,950 @@
+events:
+  - id: eu.1025-boleslaw
+    type: succession
+    title: 波蘭首位國王加冕
+    start: ~1025-04
+    place: eu.gniezno
+    importance: 2
+    sides:
+      - polity: eu.poland
+        leaders:
+          - 波列斯瓦夫一世
+    kid: 波列斯瓦夫成為波蘭首位戴上王冠的統治者。後來的波蘭君主仍經歷王號中斷。
+    detail: 有復活節加冕說，取約 4 月。
+    sources:
+      - 維波《康拉德二世事蹟》波列斯瓦夫段
+      - 《希爾德斯海姆編年史》1025 年條
+    status: draft
+  - id: eu.1031-cordoba-dissolves
+    type: politics
+    title: 哥多華哈里發國瓦解
+    start: ~1031-11
+    place: eu.cordoba
+    importance: 2
+    sides:
+      - polity: eu.cordoba
+      - polity: eu.taifa-cordoba
+      - polity: eu.taifa-seville
+      - polity: eu.taifa-toledo
+      - polity: eu.taifa-zaragoza
+    kid: 內戰拖了二十多年。哥多華廢除哈里發，各城由地方王公掌管，這些小國後來被稱作泰法。
+    detail: 地方分治在 1031 年前已形成，約取年底作正式廢止後的斷面；跨城格按主要城鎮。
+    sources:
+      - 伊本·哈揚《史料輯錄》哥多華內戰段
+      - 伊本·伊扎里《明白的敘述》哈里發國末期段
+    status: draft
+  - id: eu.1054-yaroslav
+    type: succession
+    title: 雅羅斯拉夫諸子分領
+    start: "1054-02-20"
+    place: eu.kyiv
+    importance: 2
+    sides:
+      - polity: eu.rus
+        leaders:
+          - 雅羅斯拉夫一世
+    kid: 基輔大公把城市交給兒子們分管，希望他們彼此合作。後來王公之間仍多次爭位。
+    detail: 同一王族下先保留羅斯底色，長期自主者逐步分出。
+    sources:
+      - 《往年紀事》1054 年條
+    status: draft
+  - id: eu.1055-seljuk-baghdad
+    type: politics
+    title: 塞爾柱軍進入巴格達
+    start: "1055-12-18"
+    place: eu.baghdad
+    importance: 2
+    sides:
+      - polity: eu.seljuk
+        leaders:
+          - 圖格里勒
+      - polity: eu.buyid
+      - name: 阿拔斯哈里發國
+    kid: 巴格達的哈里發接受塞爾柱統治者進城。哈里發保留宗教地位，軍政主導權從布韋希王朝轉到塞爾柱。
+    detail: 摩蘇爾的歐蓋勒地方王公保留至約 1096 年。
+    sources:
+      - 伊本·阿西爾《歷史大全》伊斯蘭曆 447 年條
+    status: draft
+  - id: eu.1073-rum-formed
+    type: founding
+    title: 羅姆蘇丹國在安納托利亞立足
+    start: ~1073-07
+    place: eu.iznik
+    importance: 2
+    sides:
+      - polity: eu.rum
+        leaders:
+          - 蘇萊曼
+      - polity: eu.east-rome
+    kid: 拜占庭內戰時，突厥領袖在安納托利亞奪得據點。蘇萊曼後來以尼西亞為中心，建立羅姆蘇丹國。
+    detail: 約取 1081 年政治斷面，格色表示多座內陸據點逐步易手；建國常用 1077 年，年代有爭議。
+    sources:
+      - 安娜·科穆寧娜《阿歷克塞傳》蘇萊曼及尼西亞段
+      - Claude Cahen《前鄂圖曼土耳其》羅姆初期
+    status: draft
+  - id: eu.1130-italian-communes
+    type: politics
+    title: 義大利海港與內陸城市自治
+    start: ~1130-07
+    place: eu.genoa
+    importance: 2
+    sides:
+      - polity: eu.genoa
+      - polity: eu.florence
+      - polity: eu.siena
+    kid: 熱那亞的商人與城市領袖能自行選官，其他義大利城市也各自管理自己的事務。
+    detail: 約略日期僅作時間軸定位。
+    sources:
+      - 卡法羅《熱那亞編年史》執政官段
+      - Chris Wickham《夢遊走向城市公社》佛羅倫斯等章
+    status: draft
+  - id: eu.1136-novgorod
+    type: politics
+    title: 諾夫哥羅德放逐王公
+    start: "1136-05-28"
+    place: eu.novgorod
+    importance: 2
+    sides:
+      - polity: eu.novgorod
+        leaders:
+          - 弗謝沃洛德
+    kid: 諾夫哥羅德人罷免王公。城市的各個機構以後仍邀請王公領軍，並與他議定權限。
+    detail: 北方納貢與移居範圍逐步擴張。
+    sources:
+      - 《諾夫哥羅德第一編年史》1136 年條
+    status: draft
+  - id: eu.1138-polish-fragmentation
+    type: succession
+    title: 波蘭王公分領
+    start: "1138-10-28"
+    place: eu.krakow
+    importance: 2
+    sides:
+      - polity: eu.poland
+        leaders:
+          - 波列斯瓦夫三世
+    kid: 波蘭王公去世後，把土地分給兒子，並給年長者領導權。兄弟各管一地，後來為權力打了許多仗。
+    detail: 西里西亞諸公與皮雅斯特各支仍以波蘭王家底色簡化；各地易手另記。
+    sources:
+      - 文森提·卡德武貝克《波蘭編年史》波列斯瓦夫三世身後段
+    status: draft
+  - id: eu.1157-brandenburg
+    type: politics
+    title: 阿爾布雷希特重取得布蘭登堡
+    start: "1157-06-11"
+    place: eu.brandenburg
+    importance: 2
+    sides:
+      - polity: eu.prussia
+        leaders:
+          - 熊阿爾布雷希特
+      - name: 布蘭登堡的雅克薩
+    kid: 阿爾布雷希特取得哈維爾河邊的要塞，建立布蘭登堡侯國。附近一些地帶到後來才逐步由這個侯國控制。
+    detail: 叢集為十二至十三世紀逐段控制，柏林聚落並非 1157 年即直接著色。
+    sources:
+      - 海因里希·馮·安特衛普《布蘭登堡城攻取記》
+    status: draft
+  - id: eu.1167-lombard-league
+    type: alliance
+    title: 倫巴底城市結成同盟
+    start: 1167-04
+    place: eu.milan
+    importance: 2
+    sides:
+      - polity: eu.milan
+      - name: 倫巴底同盟
+      - polity: eu.hre
+        leaders:
+          - 腓特烈一世
+    kid: 米蘭等城為了保住自治權，彼此答應互相支援。它們與皇帝的爭執後來打到戰場。
+    detail: 各城並非米蘭臣屬；此處應分開表示，米蘭色限米蘭城，其餘依後來實控。
+    sources:
+      - 《倫巴底同盟盟誓》1167 年諸文書
+      - Otto 與 Acerbus Morena《腓特烈一世事蹟》米蘭重建段
+    status: draft
+  - id: eu.1176-legnano
+    type: battle
+    title: 萊尼亞諾戰役
+    start: "1176-05-29"
+    place: eu.legnano
+    importance: 2
+    sides:
+      - name: 倫巴底同盟
+        team: 1
+      - polity: eu.hre
+        team: 2
+        leaders:
+          - 腓特烈一世
+    winner: 倫巴底同盟
+    kid: 皇帝的軍隊和倫巴底同盟在米蘭附近相遇。城市聯軍獲勝，日後與皇帝談成自治安排。
+    sources:
+      - 《科隆王家編年史》1176 年條
+      - 《康斯坦茲和約》1183 年
+    status: draft
+  - id: eu.1185-bulgaria-second
+    type: founding
+    title: 保加利亞第二帝國建立
+    start: 1185-10
+    place: eu.veliko-tarnovo
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-second
+        leaders:
+          - 阿森
+          - 彼得
+      - polity: eu.east-rome
+    kid: 巴爾幹居民反抗拜占庭的徵稅與統治。阿森兄弟以特爾諾沃為據點，建立新的保加利亞政權。
+    detail: 11 世紀東西邊界不同，早期北部先按都城與控制點，南部格取後續鞏固近似。
+    sources:
+      - 尼基塔斯·霍尼亞提斯《歷史》阿森、彼得起事段
+    status: draft
+  - id: eu.1192-cyprus-lusignan
+    type: politics
+    title: 呂西尼昂家取得賽普勒斯
+    start: 1192-05
+    place: eu.nicosia
+    importance: 2
+    sides:
+      - polity: eu.cyprus-medieval
+        leaders:
+          - 居伊
+      - polity: eu.england
+        leaders:
+          - 理查一世
+    kid: 失去耶路撒冷的居伊接手賽普勒斯。這個島國成為東地中海的十字軍補給與貿易據點。
+    detail: 理查於 1191 年征服，短期交聖殿騎士團，1192 年由居伊接手。
+    sources:
+      - 《理查遠征記》賽普勒斯段
+      - 《埃爾努爾編年史》居伊購島段
+    status: draft
+  - id: eu.1201-riga-founded
+    type: founding
+    title: 里加成為主教與商人的新城
+    start: 1201-08
+    place: eu.riga
+    importance: 2
+    sides:
+      - name: 里加主教
+        leaders:
+          - 阿爾伯特
+    kid: 來自德意志的主教在道加瓦河出海口附近立城。商船在這裡交易，傳教與軍事擴張也從這裡展開。
+    detail: 早期為主教政權，利沃尼亞邦聯諸部分到後來才成形。
+    sources:
+      - 利沃尼亞的亨利《編年史》1201 年里加段
+    status: draft
+  - id: eu.1219-lyndanisse
+    type: battle
+    title: 丹麥軍在林達尼塞取勝
+    start: "1219-06-15"
+    place: eu.tallinn
+    importance: 2
+    sides:
+      - polity: eu.denmark
+        team: 1
+        leaders:
+          - 瓦爾德馬二世
+      - name: 愛沙尼亞北部部族
+        team: 2
+    winner: eu.denmark
+    kid: 丹麥軍在後來的塔林附近打勝仗，開始在愛沙尼亞北部設據點。當地居民後來仍起事抵抗。
+    detail: 丹麥旗自天而降是後世傳說。
+    sources:
+      - 利沃尼亞的亨利《編年史》林達尼塞段
+    status: draft
+  - id: eu.1223-kalka
+    type: battle
+    title: 卡爾卡河戰役
+    start: 1223-05
+    place: eu.kalka
+    importance: 2
+    sides:
+      - name: 蒙古軍
+        team: 1
+        leaders:
+          - 哲別
+          - 速不台
+      - polity: eu.rus
+        team: 2
+      - name: 庫曼軍
+        team: 2
+    winner: 蒙古軍
+    kid: 庫曼人向羅斯王公求援，兩方集軍迎戰蒙古軍。聯軍失敗後蒙古軍離開，十多年後才大規模回來。
+    detail: 日期常寫 5 月 31 日，格式只容 1–30 日，保留到月；戰場河段亦有爭論。
+    sources:
+      - 《伊帕季耶夫編年史》卡爾卡河段
+    status: draft
+  - id: eu.1227-saaremaa
+    type: politics
+    title: 薩雷馬島進入利沃尼亞教領體系
+    start: 1227-02
+    place: eu.kuressaare
+    importance: 2
+    sides:
+      - polity: eu.livonia
+      - name: 薩雷馬居民
+    kid: 十字軍利用冰封海面到達薩雷馬。居民接受洗禮，各地之後由教會與騎士團分別治理。
+    detail: 塔爾圖 1224 年陷落，其他格依十三世紀至其後的治所代表，詳見修正時間。
+    sources:
+      - 利沃尼亞的亨利《編年史》薩雷馬末章
+    status: draft
+  - id: eu.1230-klokotnitsa
+    type: battle
+    title: 克洛科特尼察戰役
+    start: "1230-03-09"
+    place: eu.klokotnitsa
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-second
+        team: 1
+        leaders:
+          - 伊凡·阿森二世
+      - polity: eu.epirus-medieval
+        team: 2
+        leaders:
+          - 狄奧多羅斯
+    winner: eu.bulgaria-second
+    kid: 伊庇魯斯統治者進軍保加利亞，被伊凡·阿森俘虜。戰後不少巴爾幹城鎮接受保加利亞統治。
+    detail: 塞薩洛尼基有本地統治者並一度受其上位權，續用本地色。
+    sources:
+      - 喬治·阿克羅波利特斯《歷史》克洛科特尼察段
+      - 特爾諾沃四十殉道者教堂阿森銘文
+    status: draft
+  - id: eu.1231-teutonic-prussia
+    type: politics
+    title: 條頓騎士團進入普魯士
+    start: ~1231-07
+    place: eu.torun
+    importance: 2
+    sides:
+      - polity: eu.teutonic
+      - name: 古普魯士居民
+    kid: 騎士團沿維斯瓦河設堡壘，與當地部族交戰。後來許多城鎮改由騎士團管轄。
+    detail: 約略日期僅作時間軸定位。
+    sources:
+      - 彼得·馮·杜斯堡《普魯士編年史》騎士團初期諸戰段
+    status: draft
+  - id: eu.1236-lithuania-formed
+    type: founding
+    title: 立陶宛的明道加斯逐漸統合諸地
+    start: ~1236-07
+    place: eu.vilnius
+    importance: 2
+    sides:
+      - polity: eu.lithuania
+        leaders:
+          - 明道加斯
+    kid: 明道加斯與其他地方領袖爭奪權力，逐漸統合立陶宛的核心。後來他接受洗禮並加冕。
+    detail: 約略日期僅作時間軸定位。
+    sources:
+      - 《伊帕季耶夫編年史》明道加斯諸條
+      - 《利沃尼亞押韻編年史》立陶宛段
+    status: draft
+  - id: eu.1237-mongol-eastern-europe
+    type: politics
+    title: 蒙古軍進入東歐
+    start: 1237-12
+    end: "1241-04-11"
+    place: eu.ryazan
+    importance: 1
+    sides:
+      - polity: eu.golden-horde
+        team: 1
+        leaders:
+          - 拔都
+          - 速不台
+      - polity: eu.rus
+        team: 2
+      - polity: eu.ryazan
+        team: 2
+      - name: 波蘭與匈牙利軍
+        team: 2
+    routes:
+      - {polity: eu.golden-horde, kind: march, path: [[48.0, 54.5], eu.ryazan, [40.4, 56.13], [33.5, 57.0]], start: "1237-12", end: "1238-03", label: 冬天攻入羅斯}
+      - {polity: eu.golden-horde, kind: march, path: [[38.5, 49.5], eu.kyiv, [24.0, 49.8], eu.krakow, [16.2, 51.2]], start: "1240-11", end: "1241-04", label: 北路進波蘭}
+      - {polity: eu.golden-horde, kind: march, path: [eu.kyiv, [23.5, 48.6], [20.9, 47.95]], start: "1241-01", end: "1241-04", label: 南路進匈牙利}
+    kid: 蒙古軍先攻梁贊等羅斯城鎮，後來攻下基輔，又進入波蘭和匈牙利。很多居民遇害或逃離，有些王公此後得向蒙古政權納貢。
+    detail: 以後繼金帳汗國 ID 呈現拔都集團的草原控制；羅斯王公後來納貢，但仍各自治理。
+    sources:
+      - 《諾夫哥羅德第一編年史》1237–1238 年段
+      - 拉施德丁《史集》拔都西征段
+      - 羅傑《匈牙利遭韃靼人毀壞的哀歌》
+    status: draft
+  - id: eu.1240-kyiv-mongols
+    type: siege
+    title: 蒙古軍攻陷基輔
+    start: "1240-12-06"
+    place: eu.kyiv
+    importance: 2
+    sides:
+      - polity: eu.golden-horde
+        team: 1
+        leaders:
+          - 拔都
+      - name: 基輔守軍
+        team: 2
+        leaders:
+          - 德米特羅
+    winner: eu.golden-horde
+    kid: 蒙古軍圍攻基輔，最後進入城內。許多居民遇害，倖存者日後在毀壞的城市重建生活。
+    detail: 通行日期為 12 月 6 日，編年記載時間有差異。
+    sources:
+      - 《伊帕季耶夫編年史》基輔圍城段
+      - 拉施德丁《史集》拔都西征段
+    status: draft
+  - id: eu.1241-mohi
+    type: battle
+    title: 穆希戰役
+    start: "1241-04-11"
+    place: eu.mohi
+    importance: 2
+    sides:
+      - polity: eu.golden-horde
+        team: 1
+        leaders:
+          - 拔都
+          - 速不台
+      - polity: eu.hungary
+        team: 2
+        leaders:
+          - 貝拉四世
+    winner: eu.golden-horde
+    kid: 蒙古軍在紹約河畔打敗匈牙利軍。貝拉逃往亞得里亞海一帶，蒙古軍撤出後他才回國重建。
+    detail: 匈牙利保留本國色；蒙古軍撤離，未建立持久地方政府。
+    sources:
+      - 羅傑《匈牙利遭韃靼人毀壞的哀歌》紹約河戰事段
+    status: draft
+  - id: eu.1242-lake-peipus
+    type: battle
+    title: 楚德湖冰上戰役
+    start: "1242-04-05"
+    place: eu.lake-peipus
+    importance: 2
+    sides:
+      - polity: eu.novgorod
+        team: 1
+        leaders:
+          - 亞歷山大·涅夫斯基
+      - polity: eu.livonia
+        team: 2
+        leaders:
+          - 利沃尼亞騎士團
+    winner: eu.novgorod
+    kid: 諾夫哥羅德的軍隊與利沃尼亞騎士在湖區交戰。亞歷山大取勝，這一帶的勢力大致維持原狀。
+    sources:
+      - 《諾夫哥羅德第一編年史》1242 年條
+      - 《利沃尼亞押韻編年史》冰上戰役段
+    status: draft
+  - id: eu.1243-kose-dag
+    type: battle
+    title: 克塞山戰役
+    start: "1243-06-26"
+    place: eu.kose-dag
+    importance: 2
+    sides:
+      - name: 蒙古軍
+        team: 1
+        leaders:
+          - 拜住
+      - polity: eu.rum
+        team: 2
+        leaders:
+          - 凱霍斯魯二世
+    winner: 蒙古軍
+    kid: 蒙古軍在山地打敗羅姆蘇丹的軍隊。羅姆保有本地蘇丹，此後得向蒙古方面納貢。
+    sources:
+      - 伊本·比比《崇高政務記》克塞山段
+      - 拉施德丁《史集》拜住征戰段
+    status: draft
+  - id: eu.1278-marchfeld
+    type: battle
+    title: 馬希費爾德戰役
+    start: "1278-08-26"
+    place: eu.marchfeld
+    importance: 2
+    sides:
+      - polity: eu.hre
+        team: 1
+        leaders:
+          - 魯道夫一世
+      - polity: eu.hungary
+        team: 1
+        leaders:
+          - 拉斯洛四世
+      - polity: eu.bohemia
+        team: 2
+        leaders:
+          - 奧托卡二世
+    winner: eu.hre
+    kid: 魯道夫與匈牙利軍聯手，打敗波希米亞國王。哈布斯堡家因此在奧地利站穩。
+    sources:
+      - 《奧地利韻文編年史》馬希費爾德段
+    status: draft
+  - id: eu.1282-serbian-expansion
+    type: politics
+    title: 塞爾維亞軍進入斯科普里
+    start: 1282-10
+    place: eu.skopje
+    importance: 2
+    sides:
+      - polity: eu.serbia-medieval
+        leaders:
+          - 米盧廷
+      - polity: eu.east-rome
+    kid: 米盧廷率軍向南，從拜占庭手中取得斯科普里。這裡後來成為塞爾維亞重要的統治中心。
+    detail: 斯科普里 1282 年、其他格按前後數十年核心領地粗略投影，馬其頓部分據 1299 年婚約獲承認。
+    sources:
+      - 達尼洛二世《塞爾維亞諸王與大主教傳》米盧廷傳
+    status: draft
+  - id: eu.1291-swiss-charter
+    type: alliance
+    title: 中部山谷訂下互助盟約
+    start: 1291-08
+    place: eu.rutli
+    importance: 2
+    sides:
+      - name: 烏里、施維茨與下瓦爾登
+    kid: 阿爾卑斯山間的幾個社群答應彼此支援，共同處理爭議。後來加入的城市與山谷越來越多。
+    detail: 憲章未指明簽署地，呂特利是傳統紀念地；範圍小於共用格，地圖從後續入盟城替換。
+    sources:
+      - 瑞士聯邦檔案館《1291 年聯邦憲章》
+    status: draft
+  - id: eu.1308-gdansk
+    type: politics
+    title: 條頓騎士團接管格但斯克
+    start: 1308-11
+    place: eu.gdansk
+    importance: 2
+    sides:
+      - polity: eu.teutonic
+      - polity: eu.poland
+        leaders:
+          - 瓦迪斯瓦夫一世
+    kid: 波蘭方面請騎士團來援。騎士團取得格但斯克後，卻自己留住城市，部分居民在接管中遇害。
+    detail: 死傷數有爭議，城市爭議未於 1309 年結束。
+    sources:
+      - 1320 年波蘭與條頓騎士團訴訟證詞
+      - 彼得·馮·杜斯堡《普魯士編年史》波美拉尼亞段
+    status: draft
+  - id: eu.1323-noteborg
+    type: politics
+    title: 瑞典與諾夫哥羅德訂邊界
+    start: "1323-08-12"
+    place: eu.shlisselburg
+    importance: 2
+    sides:
+      - polity: eu.sweden
+      - polity: eu.novgorod
+    kid: 兩方經過多年爭鬥，簽下約定分管卡累利阿。北方邊線在哪裡，後人仍有不同解讀。
+    detail: 北部界線不能按現代國界反推。
+    sources:
+      - 《諾特堡條約》1323 年文本
+    status: draft
+  - id: eu.1326-bursa
+    type: siege
+    title: 鄂圖曼取得布爾薩
+    start: "1326-04-06"
+    place: eu.bursa
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 奧爾汗
+      - polity: eu.east-rome
+        team: 2
+    winner: eu.ottoman
+    kid: 鄂圖曼軍包圍布爾薩多年，城中守方終於交城。奧爾汗把這裡變成重要的王家據點。
+    sources:
+      - 阿希克帕夏扎德《鄂圖曼家族史》布爾薩段
+      - 尼基弗魯斯·格里高拉斯《羅馬史》奧爾汗早期段
+    status: draft
+  - id: eu.1346-serbian-empire
+    type: succession
+    title: 杜尚加冕塞爾維亞皇帝
+    start: "1346-04-16"
+    place: eu.skopje
+    importance: 2
+    sides:
+      - polity: eu.serbia-medieval
+        leaders:
+          - 斯特凡·杜尚
+    kid: 杜尚已取得巴爾幹多地，在斯科普里加冕。他把王國擴張為帝國，仍有不少地方由各地領主治理。
+    sources:
+      - 《杜尚法典》序言
+      - 尼基弗魯斯·格里高拉斯《羅馬史》杜尚擴張段
+    status: draft
+  - id: eu.1354-gallipoli
+    type: politics
+    title: 鄂圖曼在加里波利建立據點
+    start: "1354-03-02"
+    place: eu.gallipoli
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        leaders:
+          - 蘇萊曼帕夏
+      - polity: eu.east-rome
+    kid: 地震使加里波利城牆受損，居民離開。鄂圖曼軍隨後進城，往後更容易渡過海峽進入巴爾幹。
+    detail: 單格跨達達尼爾兩岸，表示海峽據點；1366–1376 年控制一度中斷，另見變更。
+    sources:
+      - 約翰·坎塔庫澤努斯《歷史》加里波利地震與占領段
+    status: draft
+  - id: eu.1359-moldavia
+    type: founding
+    title: 摩爾達維亞出現自主王公
+    start: ~1359-07
+    place: eu.suceava
+    importance: 2
+    sides:
+      - polity: eu.moldavia
+        leaders:
+          - 博格丹一世
+    kid: 來自山脈另一側的博格丹在摩爾達維亞掌權。當地王公逐漸掌握通向黑海的商路。
+    detail: 約略日期僅作時間軸定位。
+    sources:
+      - 匈牙利路易一世 1365 年關於博格丹的文書
+      - 《摩爾達維亞匿名編年史》建國段
+    status: draft
+  - id: eu.1362-blue-waters
+    type: battle
+    title: 藍水戰役與立陶宛南拓
+    start: ~1362-09
+    place: eu.blue-waters
+    importance: 2
+    sides:
+      - polity: eu.lithuania
+        team: 1
+        leaders:
+          - 阿爾吉爾達斯
+      - polity: eu.golden-horde
+        team: 2
+    winner: eu.lithuania
+    kid: 立陶宛大公的軍隊打敗草原方面的統治者，向烏克蘭中南部擴張。城鎮多交給地方王公治理。
+    detail: 1362 或 1363 年說；記載僅說秋季，標約。
+    sources:
+      - 《立陶宛編年史》波多利亞敘事
+      - 《羅戈日編年記》藍水記載
+    status: draft
+  - id: eu.1370-stralsund
+    type: politics
+    title: 漢薩城市與丹麥簽約
+    start: "1370-05-24"
+    place: eu.stralsund
+    importance: 2
+    sides:
+      - polity: eu.denmark
+      - name: 漢薩同盟城市
+    kid: 北方港口為貿易規則與丹麥交戰。和約讓漢薩城市的商人能更方便經過海峽、買賣貨物。
+    sources:
+      - 《史特拉爾松德和約》1370 年 5 月 24 日
+    status: draft
+  - id: eu.1371-maritsa
+    type: battle
+    title: 馬里查河戰役
+    start: "1371-09-26"
+    place: eu.maritsa
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+      - polity: eu.serbia-medieval
+        team: 2
+        leaders:
+          - 武卡欣
+          - 烏格列沙
+    winner: eu.ottoman
+    kid: 塞爾維亞南部的領主向鄂圖曼軍進攻，兩名領主都在戰鬥中去世。巴爾幹各地此後更難聯手。
+    detail: 多地先納貢，未立即由鄂圖曼直接治理。
+    sources:
+      - 塞爾維亞修士以賽亞譯稿後記
+      - 哈爾科孔迪利斯《歷史》馬里查河戰役段
+    status: draft
+  - id: eu.1380-kulikovo
+    type: battle
+    title: 庫利科沃戰役
+    start: "1380-09-08"
+    place: eu.kulikovo
+    importance: 1
+    sides:
+      - polity: eu.russia
+        team: 1
+        leaders:
+          - 德米特里·頓斯科伊
+      - name: 羅斯諸侯援軍
+        team: 1
+      - polity: eu.golden-horde
+        team: 2
+        leaders:
+          - 馬麥
+    winner: eu.russia
+    kid: 莫斯科大公聯合幾位羅斯王公，打敗金帳汗國的馬麥。戰後莫斯科更有號召力，仍得面對草原上的其他軍隊。
+    detail: 《頓河彼岸之歌》為文學記憶，兵力與決鬥傳說不當作史實。
+    sources:
+      - 《頓河彼岸之歌》庫利科沃段
+      - 《羅戈日編年記》1380 年條
+    status: draft
+  - id: eu.1382-tokhtamysh
+    type: siege
+    title: 脫脫迷失攻入莫斯科
+    start: "1382-08-26"
+    place: eu.moscow
+    importance: 2
+    sides:
+      - polity: eu.golden-horde
+        team: 1
+        leaders:
+          - 脫脫迷失
+      - polity: eu.russia
+        team: 2
+    winner: eu.golden-horde
+    kid: 庫利科沃戰役兩年後，另一位金帳汗國統治者攻入莫斯科。城中有人遇害，莫斯科再度納貢。
+    detail: 短期攻占後撤回，莫斯科格不改色。
+    sources:
+      - 《羅戈日編年記》1382 年條
+    status: draft
+  - id: eu.1385-krewo
+    type: alliance
+    title: 克雷沃文書連接波蘭與立陶宛
+    start: "1385-08-14"
+    place: eu.kreva
+    importance: 2
+    sides:
+      - polity: eu.lithuania
+        leaders:
+          - 約蓋拉
+      - polity: eu.poland
+        leaders:
+          - 雅德維加
+    kid: 立陶宛大公同意受洗、與波蘭女王成婚。他後來成為波蘭國王，兩國仍各有自己的治理機構。
+    detail: 文書用語所指的法律關係有爭議；兩國各色。
+    sources:
+      - 《克雷沃文書》1385 年 8 月 14 日
+    status: draft
+  - id: eu.1389-kosovo
+    type: battle
+    title: 科索沃戰役
+    start: "1389-06-15"
+    place: eu.kosovo-field
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 穆拉德一世
+      - polity: eu.serbia-medieval
+        team: 2
+        leaders:
+          - 拉扎爾
+    kid: 塞爾維亞領主聯軍與鄂圖曼軍在科索沃交戰，兩方主要統治者都去世。戰後塞爾維亞部分領主接受鄂圖曼上位權。
+    detail: 日期採儒略曆 6 月 15 日；戰果與穆拉德遇害過程的敘述不一，不加勝方。
+    sources:
+      - 佛羅倫斯政府致特夫爾特科一世書，1389 年 10 月
+      - 君士坦丁《斯特凡·拉扎列維奇傳》科索沃段
+    status: draft
+  - id: eu.1393-tarnovo-falls
+    type: siege
+    title: 鄂圖曼攻取特爾諾沃
+    start: "1393-07-17"
+    place: eu.veliko-tarnovo
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 巴耶塞特一世
+      - polity: eu.bulgaria-second
+        team: 2
+    winner: eu.ottoman
+    kid: 鄂圖曼軍攻下保加利亞王都。維丁等地還有地方統治者，幾年後也失去地盤。
+    sources:
+      - 額我略·灑姆布拉克《頌歐提米》特爾諾沃陷落段
+    status: draft
+  - id: eu.1396-nicopolis
+    type: battle
+    title: 尼科波利斯戰役
+    start: "1396-09-25"
+    place: eu.nikopol
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 巴耶塞特一世
+      - polity: eu.hungary
+        team: 2
+        leaders:
+          - 西吉斯蒙德
+      - name: 西歐十字軍
+        team: 2
+    winner: eu.ottoman
+    kid: 匈牙利國王與西歐援軍試著阻止鄂圖曼向多瑙河發展。鄂圖曼軍獲勝，繼續在保加利亞北部鞏固統治。
+    sources:
+      - 傅華薩《編年史》第四部尼科波利斯段
+      - 約翰內斯·席爾特貝格《旅行記》尼科波利斯段
+    status: draft
+  - id: eu.1397-kalmar-union
+    type: alliance
+    title: 卡爾馬聯盟
+    start: "1397-06-17"
+    place: eu.kalmar
+    importance: 1
+    sides:
+      - polity: eu.denmark
+        leaders:
+          - 瑪格麗特一世
+          - 埃里克
+      - polity: eu.norway
+      - polity: eu.sweden
+    kid: 丹麥、挪威和瑞典在卡爾馬承認同一位國王。瑪格麗特仍主持聯盟，各國保有自己的法律和機構。
+    detail: 6 月 17 日為加冕，7 月才簽認可文書；地圖依各國政府分色。
+    sources:
+      - 丹麥國家檔案館《埃里克加冕文書》1397 年 7 月 13 日
+      - 《卡爾馬聯盟文書》1397 年
+    status: draft
+  - id: eu.1402-ankara
+    type: battle
+    title: 安卡拉戰役
+    start: "1402-07-20"
+    place: eu.ankara
+    importance: 2
+    sides:
+      - name: 帖木兒軍
+        team: 1
+        leaders:
+          - 帖木兒
+      - polity: eu.ottoman
+        team: 2
+        leaders:
+          - 巴耶塞特一世
+    winner: 帖木兒軍
+    kid: 帖木兒擊敗鄂圖曼蘇丹，俘虜巴耶塞特。他的兒子們接著爭位，鄂圖曼過了十多年才再度合一。
+    detail: 只分出三個較能由共用格表示的早期權力中心，兄弟內戰中區域又多次易手。
+    sources:
+      - 沙拉夫丁·阿里·雅茲迪《勝利之書》安卡拉段
+      - 杜卡斯《拜占庭史》鄂圖曼分裂段
+    status: draft
+  - id: eu.1410-grunwald
+    type: battle
+    title: 格倫瓦德戰役
+    start: "1410-07-15"
+    place: eu.grunwald
+    importance: 1
+    sides:
+      - polity: eu.poland
+        team: 1
+        leaders:
+          - 瓦迪斯瓦夫二世
+      - polity: eu.lithuania
+        team: 1
+        leaders:
+          - 維陶塔斯
+      - polity: eu.teutonic
+        team: 2
+        leaders:
+          - 烏爾里希·馮·容金根
+    winner: eu.poland
+    kid: 波蘭與立陶宛聯手，打敗條頓騎士團。騎士團仍守住首府，勢力卻因這場失敗大受打擊。
+    detail: 1411 年托倫和約實際移交另有細節，未把騎士團全境換色。
+    sources:
+      - 《波蘭國王瓦迪斯瓦夫與十字軍衝突記》格倫瓦德段
+      - 揚·德烏戈什《波蘭編年史》1410 年條
+    status: draft
+  - id: eu.1413-ottoman-reunited
+    type: politics
+    title: 穆罕默德一世結束王位內戰
+    start: "1413-07-05"
+    place: eu.edirne
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        leaders:
+          - 穆罕默德一世
+      - polity: eu.ottoman-suleyman
+      - polity: eu.ottoman-mehmed
+    kid: 巴耶塞特的兒子爭位多年，穆罕默德最後擊敗兄弟的軍隊，重新掌握鄂圖曼的主要領地。
+    detail: 魯米利亞先後由蘇萊曼與穆薩掌控，兩者在格圖合用同一區域陣營。
+    sources:
+      - 杜卡斯《拜占庭史》鄂圖曼王子爭位段
+    status: draft
+  - id: eu.1430-thessaloniki-ottoman
+    type: siege
+    title: 鄂圖曼取下塞薩洛尼基
+    start: "1430-03-29"
+    place: eu.thessalonica
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 穆拉德二世
+      - polity: eu.venice
+        team: 2
+    winner: eu.ottoman
+    kid: 威尼斯接手塞薩洛尼基後守了幾年。穆拉德的軍隊攻入城裡，不少居民被俘。
+    sources:
+      - 約翰·阿納格諾斯特斯《塞薩洛尼基陷落記》1430 年段
+    status: draft
+  - id: eu.1441-horde-fragmentation
+    type: politics
+    title: 金帳汗國分出數個政權
+    start: ~1441-07
+    place: eu.simferopol
+    importance: 2
+    sides:
+      - polity: eu.crimea
+      - polity: eu.kazan
+      - polity: eu.nogai
+      - polity: eu.golden-horde
+    kid: 金帳汗國諸支各自掌握王廷、草原或城鎮。克里米亞、喀山等地漸由自己的統治者管理。
+    detail: 草原只能按大致遊牧及納貢範圍，近海港城也可能由另一方治理。約略日期僅作時間軸定位。
+    sources:
+      - I. V. Zaytsev《阿斯特拉罕汗國》金帳汗國解體段
+      - István Vásáry〈金帳汗國的繼承諸國〉
+      - 《喀山史》烏魯·穆罕默德段
+    status: draft
+  - id: eu.1444-varna
+    type: battle
+    title: 瓦爾納戰役
+    start: "1444-11-10"
+    place: eu.varna
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 穆拉德二世
+      - polity: eu.poland
+        team: 2
+        leaders:
+          - 瓦迪斯瓦夫三世
+      - polity: eu.hungary
+        team: 2
+        leaders:
+          - 匈雅提
+    winner: eu.ottoman
+    kid: 波蘭和匈牙利等地的軍隊在黑海邊交戰。年輕的國王陣亡，鄂圖曼保住巴爾幹的地盤。
+    sources:
+      - 安德烈亞斯·德·帕拉蒂奧《瓦爾納戰役書信》
+      - 揚·德烏戈什《波蘭編年史》1444 年條
+    status: draft
+  - id: eu.1448-second-kosovo
+    type: battle
+    title: 第二次科索沃戰役
+    start: "1448-10-17"
+    end: "1448-10-19"
+    place: eu.kosovo-field
+    importance: 2
+    sides:
+      - polity: eu.ottoman
+        team: 1
+        leaders:
+          - 穆拉德二世
+      - polity: eu.hungary
+        team: 2
+        leaders:
+          - 匈雅提
+    winner: eu.ottoman
+    kid: 匈雅提再率軍南下，卻在科索沃敗給鄂圖曼軍。聯軍未能把鄂圖曼趕出巴爾幹。
+    sources:
+      - 哈爾科孔迪利斯《歷史》1448 年科索沃段
+    status: draft

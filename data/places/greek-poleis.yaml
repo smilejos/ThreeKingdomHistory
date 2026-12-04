@@ -1,0 +1,114 @@
+# 沿用 greece 地理單元的 Pleiades 座標，另補以文獻或遺址定位的地點。
+places:
+  - {id: eu.argos, name: 阿爾戈斯, kind: capital, coord: [22.72, 37.631], tier: 1, modern: 希臘阿爾戈斯, conf: high}
+  - {id: eu.thebes, name: 底比斯, kind: capital, coord: [23.318, 38.32], tier: 1, modern: 希臘底比斯卡德墨亞城丘, conf: high}
+  - {id: eu.samos, name: 薩摩斯島, kind: capital, coord: [26.944, 37.688], tier: 1, modern: 希臘薩摩斯島畢達哥利翁, conf: high}
+  - {id: eu.miletus, name: 米利都, kind: capital, coord: [27.279, 37.53], tier: 1, modern: 土耳其巴拉特附近米利都古城, conf: high}
+  - {id: eu.megara, name: 墨伽拉, kind: capital, coord: [23.34, 37.985], tier: 2, modern: 希臘墨伽拉, conf: high, exists: {from: ~-749-07}}
+  - {id: eu.olympia, name: 奧林匹亞, kind: site, coord: [21.631, 37.639], tier: 3, modern: 希臘奧林匹亞遺址, conf: high}
+  - {id: eu.aigai, name: 埃蓋, kind: capital, coord: [22.322, 40.48], tier: 2, modern: 希臘韋爾吉納王宮與墓地, conf: high, exists: {from: ~-649-07}}
+  - {id: eu.gordion, name: 戈爾迪翁, kind: capital, coord: [31.978, 39.65], tier: 2, modern: 土耳其亞瑟赫於克, conf: high}
+  - {id: eu.salamis-cyprus, name: 塞浦路斯薩拉米斯, kind: capital, coord: [33.903, 35.18], tier: 2, modern: 塞浦路斯法馬古斯塔北方薩拉米斯遺址, conf: high}
+  - {id: eu.pherai, name: 費賴, kind: capital, coord: [22.754, 39.379], tier: 2, modern: 希臘韋萊斯蒂諾, conf: high}
+  - {id: eu.olynthus, name: 奧林索斯, kind: capital, coord: [23.354, 40.295], tier: 2, modern: 希臘卡爾基狄基的奧林索斯遺址, conf: high, exists: {from: ~-799-01, to: ~-347-10}}
+  - {id: eu.messene, name: 美塞涅, kind: capital, coord: [21.92, 37.175], tier: 2, modern: 希臘伊索米山麓美塞涅遺址, conf: high, exists: {from: ~-368-04}}
+  - {id: eu.elatea, name: 埃拉提亞, kind: city, coord: [22.78, 38.646], tier: 2, modern: 希臘埃拉蒂亞附近古城, conf: high}
+  - {id: eu.cumae, name: 庫米, kind: city, coord: [14.056, 40.848], tier: 2, modern: 義大利庫馬古城, conf: high, exists: {from: ~-749-07}}
+  - {id: eu.naxos-sicily, name: 西西里納克索斯, kind: city, coord: [15.268, 37.822], tier: 2, modern: 義大利西西里賈爾迪尼－納克索斯, conf: high, exists: {from: ~-734-07, to: ~-402-07}}
+  - {id: eu.megara-hyblaea, name: 西西里墨伽拉, kind: city, coord: [15.182, 37.204], tier: 2, modern: 義大利西西里奧古斯塔灣畔遺址, conf: high, exists: {from: ~-727-07}}
+  - {id: eu.sybaris, name: 敘巴里斯, kind: city, coord: [16.494, 39.717], tier: 2, modern: 義大利卡薩諾阿洛約尼附近古城區, conf: high, exists: {from: ~-719-07, to: ~-509-08}}
+  - {id: eu.croton, name: 克羅頓, kind: city, coord: [17.128, 39.081], tier: 2, modern: 義大利克羅托內, conf: high, exists: {from: ~-709-07}}
+  - {id: eu.corcyra, name: 科西拉島, kind: city, coord: [19.907, 39.608], tier: 2, modern: 希臘科孚島古科西拉城, conf: high, exists: {from: ~-732-07}}
+  - {id: eu.gela, name: 傑拉, kind: city, coord: [14.258, 37.063], tier: 2, modern: 義大利西西里傑拉, conf: high, exists: {from: ~-688-07}}
+  - {id: eu.phocaea, name: 福凱亞, kind: city, coord: [26.757, 38.67], tier: 2, modern: 土耳其福恰, conf: high}
+  - {id: eu.kition, name: 基提翁, kind: city, coord: [33.632, 34.921], tier: 2, modern: 塞浦路斯拉納卡古城區, conf: high}
+  - {id: eu.chalcis, name: 卡爾基斯, kind: city, coord: [23.622, 38.457], tier: 2, modern: 希臘尤比亞島哈爾基斯, conf: high}
+  - {id: eu.eleusis, name: 埃琉西斯, kind: city, coord: [23.537, 38.041], tier: 2, modern: 希臘埃萊夫西納古城, conf: high}
+  - {id: eu.smyrna, name: 士麥那, kind: city, coord: [27.17, 38.464], tier: 2, modern: 土耳其伊茲密爾拜拉克勒古士麥那遺址, conf: high}
+  - {id: eu.thasos, name: 塔索斯島, kind: city, coord: [24.718, 40.782], tier: 2, modern: 希臘塔索斯島利梅納斯, conf: high, exists: {from: ~-679-07}}
+  - {id: eu.potidaea, name: 波提狄亞, kind: city, coord: [23.328, 40.194], tier: 2, modern: 希臘新波提狄亞地峽, conf: high, exists: {from: ~-599-07}}
+  - {id: eu.euboea-histiaea, name: 希斯提艾亞, kind: city, coord: [23.091, 38.947], tier: 2, modern: 希臘尤比亞島北部奧雷伊一帶, conf: high}
+  - {id: eu.marathon, name: 馬拉松, kind: battlefield, coord: [23.97, 38.147], tier: 2, modern: 希臘馬拉松平原, conf: high}
+  - {id: eu.thermopylae, name: 溫泉關, kind: pass, coord: [22.544, 38.796], tier: 2, modern: 希臘拉米亞東南，古海岸關隘, conf: high}
+  - {id: eu.salamis-strait, name: 薩拉米斯海峽, kind: battlefield, coord: [23.574, 37.964], tier: 2, modern: 希臘薩拉米斯島東岸與比雷埃夫斯之間, conf: medium}
+  - {id: eu.plataea, name: 普拉提亞, kind: city, coord: [23.274, 38.221], tier: 2, modern: 希臘基泰隆山北麓普拉提亞古城, conf: high}
+  - {id: eu.eretria, name: 埃雷特里亞, kind: city, coord: [23.795, 38.4], tier: 2, modern: 希臘尤比亞島埃雷特里亞, conf: high}
+  - {id: eu.chersonese-sestos, name: 塞斯托斯, kind: city, coord: [26.389, 40.213], tier: 2, modern: 土耳其達達尼爾海峽歐洲岸, conf: high}
+  - {id: eu.abydos, name: 阿比多斯, kind: city, coord: [26.411, 40.194], tier: 2, modern: 土耳其納拉角一帶, conf: high}
+  - {id: eu.doriscus, name: 多里斯科斯, kind: fort, coord: [26.164, 40.874], tier: 3, modern: 希臘埃夫羅斯河下游一帶, conf: high, exists: {from: ~-511-07}}
+  - {id: eu.artemision, name: 阿耳忒彌西翁, kind: battlefield, coord: [23.34, 39.05], tier: 3, modern: 希臘尤比亞島北端近海, conf: medium}
+  - {id: eu.acanthus, name: 阿坎索斯, kind: city, coord: [23.887, 40.393], tier: 2, modern: 希臘伊埃里索斯, conf: high}
+  - {id: eu.therme, name: 塞爾墨, kind: city, coord: [22.944, 40.582], tier: 2, modern: 希臘塞薩洛尼基灣東岸一帶, conf: low}
+  - {id: eu.mount-athos, name: 阿索斯山岬, kind: mountain, coord: [24.4, 40.13], tier: 3, modern: 希臘阿索斯半島南端外海, conf: high}
+  - {id: eu.naxos, name: 納克索斯島, kind: city, coord: [25.378, 37.104], tier: 2, modern: 希臘納克索斯島霍拉一帶, conf: high}
+  - {id: eu.lade, name: 拉德島, kind: battlefield, coord: [27.177, 37.523], tier: 3, modern: 土耳其米利都西北，古島現已成陸地, conf: low}
+  - {id: eu.mycale, name: 米卡萊角, kind: battlefield, coord: [27.13, 37.65], tier: 3, modern: 土耳其迪萊克山脈西端一帶, conf: medium}
+  - {id: eu.paros, name: 帕羅斯島, kind: city, coord: [25.151, 37.086], tier: 2, modern: 希臘帕羅斯島帕里基亞, conf: high}
+  - {id: eu.piraeus, name: 比雷埃夫斯, kind: city, coord: [23.645, 37.937], tier: 2, modern: 希臘雅典西南比雷埃夫斯港, conf: high}
+  - {id: eu.delos, name: 提洛島, kind: site, coord: [25.267, 37.4], tier: 3, modern: 希臘提洛島阿波羅聖所, conf: high}
+  - {id: eu.daskyleion, name: 達斯庫利翁, kind: city, coord: [28.051, 40.132], tier: 2, modern: 土耳其班德爾馬南方希薩爾泰佩, conf: high}
+  - {id: eu.perinthus, name: 佩林托斯, kind: city, coord: [27.953, 40.971], tier: 2, modern: 土耳其馬爾馬拉埃雷利西, conf: high, exists: {from: ~-619-07}}
+  - {id: eu.motya, name: 莫提亞, kind: city, coord: [12.468, 37.867], tier: 2, modern: 義大利西西里聖潘塔萊奧島, conf: high}
+  - {id: eu.chios, name: 希俄斯島, kind: city, coord: [26.133, 38.372], tier: 2, modern: 希臘希俄斯島東岸希俄斯古城, conf: high}
+  - {id: eu.scamander-mouth, name: 斯卡曼德河口, kind: ford, coord: [26.19, 39.96], tier: 3, modern: 土耳其特洛伊平原下游古河口一帶, conf: medium}
+  - {id: eu.odrysia-centre, name: 奧德里西亞腹地, kind: city, coord: [24.749, 42.146], tier: 3, modern: 保加利亞赫布羅斯河流域，早期政治中心未能精確定位, conf: high}
+  - {id: eu.eion, name: 埃昂, kind: fort, coord: [23.873, 40.789], tier: 3, modern: 希臘斯特律蒙河口古港一帶, conf: medium}
+  - {id: eu.skyros, name: 斯基羅斯島, kind: city, coord: [24.565, 38.903], tier: 2, modern: 希臘斯基羅斯島, conf: high}
+  - {id: eu.eurymedon, name: 歐律墨冬河下游, kind: battlefield, coord: [31.17, 36.89], tier: 3, modern: 土耳其科普律河下游與古河口一帶, conf: low}
+  - {id: eu.ithome, name: 伊索米山, kind: fort, coord: [21.929, 37.184], tier: 3, modern: 希臘美塞尼亞伊索米山, conf: high}
+  - {id: eu.aegina, name: 埃伊納, kind: city, coord: [23.424, 37.75], tier: 2, modern: 希臘埃伊納島古港, conf: high}
+  - {id: eu.oenophyta, name: 奧伊諾菲塔, kind: battlefield, coord: [23.638, 38.306], tier: 3, modern: 希臘阿索波斯河下游平原，古戰場地望未定, conf: low}
+  - {id: eu.naupactus, name: 瑙帕克圖斯, kind: city, coord: [21.831, 38.4], tier: 2, modern: 希臘納夫帕克托斯, conf: high}
+  - {id: eu.thurii, name: 圖里伊, kind: city, coord: [16.487, 39.724], tier: 2, modern: 義大利西巴里平原帕科德爾卡瓦洛一帶, conf: medium, exists: {from: ~-443-07}}
+  - {id: eu.amphipolis, name: 安菲波利斯, kind: city, coord: [23.842, 40.826], tier: 2, modern: 希臘安菲波利斯遺址, conf: high, exists: {from: ~-436-07}}
+  - {id: eu.sybota, name: 敘波塔外海, kind: battlefield, coord: [20.21, 39.4], tier: 3, modern: 希臘科孚島南部與伊庇魯斯海岸之間, conf: medium}
+  - {id: eu.mantinea, name: 曼丁尼亞, kind: city, coord: [22.393, 37.617], tier: 2, modern: 希臘阿卡迪亞曼丁尼亞古城, conf: high}
+  - {id: eu.pylos, name: 皮洛斯, kind: fort, coord: [21.66, 36.952], tier: 3, modern: 希臘納瓦里諾灣北側科律法西翁岬, conf: high}
+  - {id: eu.melos, name: 米洛斯島, kind: city, coord: [24.423, 36.744], tier: 2, modern: 希臘米洛斯島古城特里皮蒂一帶, conf: high}
+  - {id: eu.mytilene, name: 米蒂利尼, kind: city, coord: [26.56, 39.11], tier: 2, modern: 希臘列斯博斯島米蒂利尼, conf: high}
+  - {id: eu.amphipolis-pass, name: 安菲波利斯河橋一帶, kind: ford, coord: [23.835, 40.829], tier: 3, modern: 希臘斯特律蒙河舊河道，橋址不明, conf: low}
+  - {id: eu.epipolae, name: 埃皮波萊高地, kind: battlefield, coord: [15.23, 37.086], tier: 3, modern: 義大利敘拉古西北高地, conf: medium}
+  - {id: eu.catana, name: 卡塔尼亞, kind: city, coord: [15.088, 37.503], tier: 2, modern: 義大利西西里卡塔尼亞, conf: high, exists: {from: ~-728-07}}
+  - {id: eu.decelea, name: 德凱利亞, kind: fort, coord: [23.792, 38.133], tier: 3, modern: 希臘阿提卡塔托伊附近, conf: medium}
+  - {id: eu.arginusae, name: 阿吉紐賽群島, kind: battlefield, coord: [26.82, 39.04], tier: 3, modern: 土耳其加里普島與卡萊姆島近海, conf: medium}
+  - {id: eu.aegospotami, name: 羊河口, kind: battlefield, coord: [26.599, 40.332], tier: 3, modern: 土耳其達達尼爾海峽西岸，確切河口有爭議, conf: low}
+  - {id: eu.selinous, name: 塞利努斯, kind: city, coord: [12.819, 37.644], tier: 2, modern: 義大利西西里塞利農特遺址, conf: high, exists: {from: ~-634-07}}
+  - {id: eu.cunaxa, name: 庫納克薩, kind: battlefield, coord: [44.23, 33.2], tier: 3, modern: 伊拉克巴格達與巴比倫北方的幼發拉底河平原，戰地未定, conf: low}
+  - {id: eu.carduchian-mountains, name: 卡爾杜基山地, kind: mountain, coord: [42.5, 37.35], tier: 3, modern: 土耳其東南、伊拉克北部山區，行經線有爭議, conf: low}
+  - {id: eu.gymnias, name: 金尼亞斯一帶, kind: city, coord: [41.666, 39.985], tier: 3, modern: 土耳其東北部高地，城址未定，僅作路線轉折, conf: low}
+  - {id: eu.cnidus, name: 克尼多斯, kind: city, coord: [27.373, 36.688], tier: 2, modern: 土耳其達特恰半島西端古城，較早城址有爭議, conf: high}
+  - {id: eu.leuctra, name: 留克特拉, kind: battlefield, coord: [23.182, 38.254], tier: 2, modern: 希臘底比斯西南萊夫克特拉一帶, conf: high}
+  - {id: eu.megalopolis, name: 梅加洛波利斯, kind: city, coord: [22.126, 37.414], tier: 2, modern: 希臘阿卡迪亞梅加洛波利斯遺址, conf: high, exists: {from: ~-368-05}}
+  - {id: eu.dodona, name: 多多納, kind: site, coord: [20.788, 39.546], tier: 3, modern: 希臘約阿尼納西南多多納遺址, conf: high}
+  - {id: eu.pagasae, name: 帕加賽, kind: city, coord: [22.944, 39.311], tier: 2, modern: 希臘沃洛斯灣西岸古港一帶, conf: high}
+  - {id: eu.crenides, name: 克雷尼德斯, kind: city, coord: [24.285, 41.013], tier: 2, modern: 希臘克里尼德斯附近，後改名腓立比, conf: high, exists: {from: ~-359-07, to: ~-355-07}}
+  - {id: eu.crimisus, name: 克里米索斯河一帶, kind: battlefield, coord: [12.88, 37.91], tier: 3, modern: 義大利西西里西部，常比定貝利切河或聖巴托洛梅奧河水系, conf: low}
+  - {id: eu.ellada-delphi, name: 德爾菲阿波羅聖所, kind: site, coord: [22.501, 38.482], tier: 3, modern: 希臘德爾菲遺址, conf: high}
+  - {id: eu.pnyx, name: 普尼克斯山, kind: site, coord: [23.719, 37.971], tier: 3, modern: 希臘雅典衛城西南, conf: high}
+  - {id: eu.lyncestis-area, name: 林克斯提斯高地, kind: city, coord: [21.342, 41.011], tier: 3, modern: 今北馬其頓比托拉與希臘弗洛里納附近, conf: high}
+  - {id: eu.pithekoussai, name: 皮特庫薩伊, kind: site, coord: [13.886, 40.752], tier: 3, modern: 義大利伊斯基亞島拉科阿梅諾墓地一帶, conf: high}
+  - {id: eu.dipylon, name: 迪皮隆墓區, kind: site, coord: [23.718, 37.979], tier: 3, modern: 希臘雅典凱拉米科斯遺址, conf: high}
+  - {id: eu.ascra, name: 阿斯克拉一帶, kind: hometown, coord: [23.09, 38.32], tier: 3, modern: 希臘赫利孔山北麓，阿斯克拉古城地望未定, conf: low}
+  - {id: eu.lesbos, name: 列斯博斯島, kind: city, coord: [26.547, 39.11], tier: 2, modern: 希臘列斯博斯島，以格內米蒂利尼為代表, conf: high}
+  - {id: eu.asklepieion, name: 埃皮達魯斯阿斯克勒庇俄斯聖所, kind: site, coord: [23.075, 37.597], tier: 3, modern: 希臘埃皮達魯斯西南內陸的聖所, conf: high}
+  - {id: eu.epidaurus-theatre, name: 埃皮達魯斯劇場, kind: site, coord: [23.079, 37.595], tier: 3, modern: 希臘埃皮達魯斯阿斯克勒庇俄斯聖所東南, conf: high, exists: {from: ~-339-07}}
+  - {id: eu.gortyn, name: 戈爾廷, kind: city, coord: [24.947, 35.062], tier: 2, modern: 希臘克里特島戈爾廷遺址, conf: high}
+  - {id: eu.kos, name: 科斯島, kind: city, coord: [27.29, 36.894], tier: 2, modern: 希臘科斯島科斯市附近, conf: high}
+  - {id: eu.pella-curse, name: 佩拉墓地, kind: site, coord: [22.524, 40.761], tier: 3, modern: 希臘佩拉古城一帶, conf: medium}
+  - {id: eu.parthenon, name: 帕德嫩神廟, kind: site, coord: [23.726, 37.972], tier: 3, modern: 希臘雅典衛城, conf: high, exists: {from: ~-446-07}}
+  - {id: eu.dionysus-theatre, name: 酒神劇場, kind: site, coord: [23.728, 37.97], tier: 3, modern: 希臘雅典衛城南麓的酒神聖所, conf: high}
+  - {id: eu.academy, name: 柏拉圖學院, kind: site, coord: [23.708, 37.994], tier: 3, modern: 希臘雅典學院考古公園，校舍確切範圍不明, conf: high, exists: {from: ~-386-07}}
+  - {id: eu.samos-tunnel, name: 歐帕利諾斯水道, kind: site, coord: [26.93, 37.695], tier: 3, modern: 希臘薩摩斯島畢達哥利翁北側, conf: high, exists: {from: ~-549-07}}
+  - {id: eu.temple-hera-samos, name: 薩摩斯赫拉聖所, kind: site, coord: [26.886, 37.671], tier: 3, modern: 希臘薩摩斯島伊雷翁, conf: high}
+  - {id: eu.temple-artemis, name: 以弗所阿耳忒彌斯神廟, kind: site, coord: [27.363, 37.949], tier: 3, modern: 土耳其塞爾丘克, conf: high}
+  - {id: eu.temple-zeus-olympia, name: 奧林匹亞宙斯神廟, kind: site, coord: [21.63, 37.637], tier: 3, modern: 希臘奧林匹亞遺址, conf: high, exists: {from: ~-469-07}}
+  - {id: eu.propylaia, name: 雅典衛城山門, kind: site, coord: [23.724, 37.972], tier: 3, modern: 希臘雅典衛城西端, conf: high, exists: {from: ~-436-07}}
+  - {id: eu.erechtheion, name: 厄瑞克忒翁神廟, kind: site, coord: [23.726, 37.973], tier: 3, modern: 希臘雅典衛城北側, conf: high, exists: {from: ~-420-07}}
+  - {id: eu.athena-nike, name: 雅典娜勝利神廟, kind: site, coord: [23.725, 37.971], tier: 3, modern: 希臘雅典衛城山門西南, conf: high, exists: {from: ~-426-07}}
+  - {id: eu.long-walls, name: 雅典長牆一帶, kind: site, coord: [23.69, 37.952], tier: 3, modern: 希臘雅典與比雷埃夫斯之間，古牆已多不存, conf: medium, exists: {from: ~-460-07}}
+  - {id: eu.laurion, name: 勞里翁銀礦, kind: site, coord: [24.006, 37.727], tier: 3, modern: 希臘阿提卡東南拉夫里奧礦區, conf: high}
+  - {id: eu.acragas-temples, name: 阿克拉加斯神殿谷, kind: site, coord: [13.588, 37.291], tier: 3, modern: 義大利西西里阿格里真托神殿谷, conf: high}
+  - {id: eu.mausoleum, name: 摩索拉斯陵墓, kind: site, coord: [27.424, 37.038], tier: 3, modern: 土耳其博德魯姆陵墓遺址, conf: high, exists: {from: ~-352-07}}
+  - {id: eu.tholos-delphi, name: 德爾菲圓形神廟, kind: site, coord: [22.507, 38.481], tier: 3, modern: 希臘德爾菲雅典娜普羅奈亞聖所, conf: high, exists: {from: ~-379-07}}
+  - {id: eu.abdera-culture, name: 阿布德拉, kind: city, coord: [24.974, 40.933], tier: 2, modern: 希臘桑西東南、阿夫迪拉古城遺址, conf: high, exists: {from: ~-664-07}}
+  - {id: eu.coronea, name: 科羅涅亞, kind: battlefield, coord: [22.96, 38.39], tier: 3, modern: 希臘維奧蒂亞科羅涅亞古城一帶, conf: medium}

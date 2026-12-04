@@ -1,0 +1,253 @@
+# 每格一個歸屬。null 為缺少有效政權覆蓋或史料不足。格線與國界的差異請見 REPORT.md。
+seam: "1001-01"
+names:
+  eu.england: 英格蘭王國
+  eu.scotland: 阿爾巴王國
+  eu.norway: 挪威王國
+  eu.castile: 卡斯提亞伯國
+  eu.france: 法蘭西王國
+  eu.denmark: 丹麥王國
+  eu.bavaria: 巴伐利亞公國
+  eu.east-rome: 拜占庭帝國
+  eu.sweden: 瑞典王國
+  eu.poland: 波蘭公國
+owners:
+  eu.england: [europe.london, europe.dover, europe.brighton, europe.southend-on-sea, europe.winchester,
+    europe.plymouth, europe.penzance, europe.bath, europe.oxford, europe.birmingham, europe.chester,
+    europe.manchester, europe.leicester, europe.nottingham, europe.cambridge, europe.norwich,
+    europe.ipswich, europe.york, europe.newcastle, europe.isle-of-wight]
+  eu.strathclyde: [europe.carlisle, europe.dumfries]
+  eu.morgannwg: [europe.cardiff]
+  eu.deheubarth: [europe.swansea, europe.aberystwyth]
+  eu.gwynedd: [europe.caernarfon]
+  eu.scotland: [europe.edinburgh, europe.glasgow, europe.aberdeen, europe.inverness]
+  eu.norway: [europe.stornoway, europe.kirkwall, europe.lerwick, europe.bergen, europe.stavanger, europe.oslo,
+    europe.trondheim, europe.bodo, europe.svolv-r]
+  null: [europe.svetogorsk, europe.vyborg, europe.douglas, europe.lubeck, europe.schwerin, europe.stralsund, europe.neuruppin, europe.prenzlau,
+    europe.berlin, europe.west-berlin, europe.frankfurt-an-der-oder, europe.torshavn, europe.tromso,
+    europe.hammerfest, europe.ostersund, europe.umea, europe.lulea, europe.kiruna, europe.turku,
+    europe.mariehamn, europe.helsinki, europe.tampere, europe.vaasa, europe.joensuu,
+    europe.lappeenranta, europe.oulu, europe.sodankyla, europe.kirkenes, europe.murmansk, europe.nikel, europe.sortavala, europe.tallinn, europe.tartu,
+    europe.narva, europe.kuressaare, europe.riga, europe.jelgava, europe.ventspils, europe.daugavpils,
+    europe.valmiera, europe.klaipeda, europe.siauliai, europe.kaunas, europe.vilnius,
+    europe.kaliningrad, europe.chernyakhovsk, europe.elblag, europe.olsztyn, europe.bialystok,
+    europe.suwalki, europe.brasov, europe.craiova, europe.bucharest, europe.braila, europe.suceava,
+    europe.iasi, europe.chernivtsi, europe.uman, europe.vinnytsya, europe.kamyanets-podilskyy,
+    europe.dnipro, europe.zaporizhzhya, europe.donetsk, europe.mariupol, europe.kherson, europe.odessa,
+    europe.izmayil, europe.chisinau, europe.balti, europe.tiraspol, europe.simferopol, europe.kerch,
+    europe.petrozavodsk, europe.kem, europe.ryazan, europe.kostroma, europe.nizhny-novgorod,
+    europe.voronezh, europe.rostov, europe.krasnodar, europe.stavropol, europe.sochi, europe.al-qaim,
+    europe.marrakesh, europe.agadir, europe.archangel, europe.krasino, europe.naryan-mar,
+    europe.syktyvkar, europe.pechora, europe.inta, europe.kirov, europe.saratov, europe.volgograd,
+    europe.astrakhan, europe.elista, europe.perm, europe.solikamsk, europe.ufa, europe.orenburg,
+    europe.magnitogorsk]
+  eu.dublin: [europe.dublin]
+  eu.leinster: [europe.kilkenny]
+  eu.munster: [europe.cork, europe.limerick]
+  eu.connacht: [europe.galway]
+  eu.ailech: [europe.donegal, europe.derry]
+  eu.airgialla: [europe.muineachan]
+  eu.ulaid: [europe.belfast]
+  eu.leon: [europe.santiago-de-compostela, europe.oviedo, europe.leon, europe.salamanca, europe.braga,
+    europe.porto]
+  eu.castile: [europe.santander, europe.burgos, europe.segovia]
+  eu.navarre: [europe.bilbao, europe.pamplona, europe.jaca]
+  eu.cordoba: [europe.zaragoza, europe.lleida, europe.valencia, europe.alicante, europe.murcia, europe.palma,
+    europe.madrid, europe.toledo, europe.albacete, europe.merida, europe.badajoz, europe.linares,
+    europe.cordoba, europe.seville, europe.huelva, europe.algeciras, europe.gibraltar, europe.malaga,
+    europe.granada, europe.almeria, europe.guarda, europe.coimbra, europe.lisbon, europe.evora,
+    europe.faro, europe.tangier]
+  eu.barcelona: [europe.barcelona, europe.girona]
+  eu.france: [europe.paris, europe.orleans, europe.reims]
+  eu.blois: [europe.tours, europe.blois]
+  eu.aquitaine: [europe.bourges, europe.poitier, europe.la-rochelle, europe.limoges, europe.bordeaux,
+    europe.clermont-ferrand]
+  eu.champagne: [europe.troyes]
+  eu.vermandois: [europe.amiens]
+  eu.flanders: [europe.arras, europe.calais, europe.lille, europe.brugge]
+  eu.normandy: [europe.rouen, europe.caen, europe.cherbourg]
+  eu.maine: [europe.le-mans]
+  eu.anjou: [europe.angers]
+  eu.brittany: [europe.nantes, europe.rennes, europe.brest]
+  eu.gascony: [europe.biarritz, europe.auch]
+  eu.toulouse: [europe.toulouse]
+  eu.roussillon: [europe.perpignan]
+  eu.rouergue: [europe.beziers]
+  eu.arles: [europe.lyon, europe.besancon, europe.grenoble, europe.annecy, europe.geneva, europe.lausanne,
+    europe.sion, europe.bern, europe.basel, europe.luzern, europe.aosta]
+  eu.burgundy-duchy: [europe.dijon]
+  eu.provence: [europe.avignon, europe.marseille, europe.nice, europe.carpentras]
+  eu.hre: [europe.bastia, europe.nancy, europe.metz, europe.strasbourg, europe.mulhouse, europe.amsterdam,
+    europe.the-hague, europe.middelburg, europe.utrecht, europe.arnhem, europe.groningen,
+    europe.leeuwarden, europe.s-hertogenbosch, europe.maastricht, europe.antwerpen, europe.brussels,
+    europe.mons, europe.namur, europe.liege, europe.luxembourg, europe.kiel, europe.hamburg,
+    europe.bremen, europe.emden, europe.oldenburg, europe.osnabruck, europe.hanover,
+    europe.braunschweig, europe.luneburg, europe.munster, europe.essen, europe.cologne, europe.aachen,
+    europe.koblenz, europe.trier, europe.saarbrucken, europe.mainz, europe.mannheim, europe.frankfurt,
+    europe.giessen, europe.kassel, europe.fulda, europe.wurzburg, europe.nurnberg, europe.hof,
+    europe.augsburg, europe.stuttgart, europe.karlsruhe, europe.freiburg, europe.magdeburg,
+    europe.salzwedel, europe.erfurt, europe.eisenach, europe.leipzig, europe.wittenberg, europe.dresden,
+    europe.chemnitz, europe.gorlitz, europe.cottbus, europe.potsdam, europe.zurich, europe.chur,
+    europe.bellinzona, europe.innsbruck, europe.salzburg, europe.klagenfurt, europe.linz, europe.graz,
+    europe.vienna, europe.turin, europe.novara, europe.como, europe.milan, europe.bergamo,
+    europe.cremona, europe.verona, europe.mantua, europe.trento, europe.bolzano, europe.udine,
+    europe.trieste, europe.genoa, europe.parma, europe.modena, europe.ferrara, europe.bologna,
+    europe.ravenna, europe.lucca, europe.pisa, europe.florence, europe.siena, europe.grosseto,
+    europe.ancona, europe.urbino, europe.perugia, europe.spoleto, europe.l-aquila, europe.zary,
+    europe.ljubljana, europe.pula]
+  eu.denmark: [europe.flensburg, europe.malmo, europe.arhus, europe.aalborg, europe.odense, europe.copenhagen,
+    europe.r-nne]
+  eu.bavaria: [europe.regensburg, europe.passau, europe.munich]
+  eu.hungary: [europe.eisenstadt, europe.bratislava, europe.zilina, europe.banska-bystrica, europe.kosice,
+    europe.komarno, europe.budapest, europe.gyor, europe.veszprem, europe.pecs, europe.eger,
+    europe.miskolc, europe.szeged, europe.debrecen, europe.kecskemet, europe.satu-mare, europe.oradea,
+    europe.timisoara, europe.cluj-napoca, europe.sibiu, europe.miercurea-ciuc, europe.novi-sad,
+    europe.uzhgorod]
+  eu.venice: [europe.venice]
+  eu.papal: [europe.rome, europe.frosinone]
+  eu.benevento: [europe.campobasso, europe.benevento]
+  eu.naples-duchy: [europe.naples]
+  eu.east-rome: [europe.foggia, europe.bari, europe.lecce, europe.catanzaro, europe.dubrovnik, europe.burgas,
+    europe.edirne, europe.thessaloniki, europe.komotini, europe.larissa, europe.kerkira,
+    europe.chalkida, europe.athens, europe.patra, europe.arcadia, europe.sparti, europe.ermoupoli,
+    europe.mitilini, europe.hios, europe.rodos, europe.hania, europe.iraklio, europe.sevastopol,
+    europe.istanbul, europe.canakkale, europe.izmit, europe.bursa, europe.izmir, europe.eskisehir,
+    europe.ankara, europe.kastamonu, europe.trabzon, europe.antalya, europe.konya, europe.kayseri,
+    europe.adana, europe.sivas, europe.erzurum, europe.nicosia, europe.famagusta, europe.kyrenia,
+    europe.antakya]
+  eu.sicily-emirate: [europe.messina, europe.catania, europe.palermo, europe.valletta]
+  eu.logudoro: [europe.sassari]
+  eu.cagliari: [europe.cagliari]
+  eu.iceland-commonwealth: [europe.reykjavik, europe.isafjor-ur, europe.akureyri, europe.egilssta-ir]
+  eu.sweden: [europe.goteborg, europe.karlstad, europe.linkoping, europe.visby, europe.stockholm, europe.uppsala]
+  eu.poland: [europe.szczecin, europe.koszalin, europe.gdansk, europe.torun, europe.bydgoszcz, europe.poznan,
+    europe.krosno-odrzanskie, europe.gorzow-wielkopolski, europe.wroclaw, europe.opole, europe.kalisz,
+    europe.lodz, europe.warsaw, europe.lublin, europe.krakow, europe.rzeszow]
+  eu.bohemia: [europe.prague, europe.plzen, europe.ceske-budejovice, europe.cheb, europe.usti-nad-labem,
+    europe.liberec, europe.brno, europe.ostrava, europe.znojmo]
+  eu.bulgaria-first: [europe.constanta, europe.belgrade, europe.kragujevac, europe.nis, europe.pec, europe.pristina,
+    europe.prizren, europe.podgorica, europe.shkoder, europe.durres, europe.vlore, europe.skopje,
+    europe.bitola, europe.sofia, europe.turnovo, europe.ruse, europe.dobrich, europe.plovdiv,
+    europe.ioanina]
+  eu.croatia: [europe.zagreb, europe.osijek, europe.rijeka, europe.split, europe.banja-luka, europe.sarajevo,
+    europe.mostar, europe.knin]
+  eu.rus: [europe.lviv, europe.ternopil, europe.lutsk, europe.zhytomyr, europe.kyiv, europe.chernihiv,
+    europe.sumy, europe.kharkiv, europe.poltava, europe.brest-belarus, europe.pinsk, europe.hrodna,
+    europe.minsk, europe.polatsk, europe.mahilyow, europe.pskov, europe.velikiy-novgorod,
+    europe.saint-petersburg, europe.smolensk, europe.bryansk, europe.kursk, europe.tver, europe.vologda,
+    europe.moscow, europe.tula, europe.yaroslavl, europe.vladimir]
+  eu.marwanid: [europe.diyarbakir]
+  eu.vaspurakan: [europe.van]
+  eu.armenia-kars: [europe.kars]
+  eu.abkhazia-kingdom: [europe.sukhumi, europe.kutaisi, europe.batumi]
+  eu.tbilisi-emirate: [europe.tbilisi]
+  eu.derbent-emirate: [europe.derbent]
+  eu.armenia-bagratid: [europe.yerevan]
+  eu.shirvan: [europe.baku]
+  eu.hamdan-aleppo: [europe.sanliurfa, europe.aleppo, europe.dayr-az-zawr]
+  eu.fatimid: [europe.damascus, europe.tarabulus, europe.haifa, europe.jerusalem, europe.gaza-city, europe.amman,
+    europe.al-aqabah, europe.tripoli, europe.surt, europe.banghazi, europe.tubruq, europe.matruh,
+    europe.el-alamein, europe.alexandria, europe.cairo, europe.suez, europe.el-arish, europe.asyut,
+    europe.luxor, europe.aswan]
+  eu.uqaylid: [europe.mosul]
+  eu.buyid: [europe.baghdad, europe.basra]
+  eu.maghrawa: [europe.fez]
+  eu.barghawata: [europe.rabat]
+  eu.banu-ifran: [europe.tlemcen]
+  eu.zirid: [europe.oran, europe.algiers, europe.constantine, europe.tunis, europe.qairouan, europe.gabes]
+  eu.volga-bulgaria: [europe.kazan, europe.ulyanovsk, europe.samara]
+notes:
+  europe.swansea: 德赫巴斯由馬雷迪德於 10 世紀末統治，約 1000 年後再次分立。按 劍橋約 1000 年圖與 Davies 記述將西部兩格取當地核心，格界存疑。
+  europe.aberystwyth: 德赫巴斯由馬雷迪德於 10 世紀末統治，約 1000 年後再次分立。按 劍橋約 1000 年圖與 Davies 記述將西部兩格取當地核心，格界存疑。
+  europe.cardiff: 格名以今日卡地夫定位，實為格拉摩根沿岸，地方王公的暫時統治範圍與內陸布里赫尼奧格不能整格互換。依 Davies《威爾斯史》與約 1000 年西北圖。
+  europe.carlisle: 卡萊爾、鄧弗里斯是克萊德及坎布里亞邊區。阿爾巴、斯特拉斯克萊德和英格蘭控制深度依年代並不一致，按 Davies 與 劍橋約 1000 年圖取區域王國，列存疑。
+  europe.dumfries: 卡萊爾、鄧弗里斯是克萊德及坎布里亞邊區。阿爾巴、斯特拉斯克萊德和英格蘭控制深度依年代並不一致，按 Davies 與 劍橋約 1000 年圖取區域王國，列存疑。
+  europe.dublin: 1000 年格倫馬馬戰後西格特里格重回港城，按《阿爾斯特編年史》1000 年條，港區代表都柏林王國。
+  europe.kilkenny: 取近 1000 年愛爾蘭東南王國版圖，基爾肯尼周邊兼含奧斯雷格，見《阿爾斯特編年史》及 劍橋約 1000 年圖，存疑。
+  europe.cork: 布萊恩統治芒斯特，利默里克的北歐港口已受其軍政節制，依《阿爾斯特編年史》近 1000 年條。
+  europe.limerick: 布萊恩統治芒斯特，利默里克的北歐港口已受其軍政節制，依《阿爾斯特編年史》近 1000 年條。
+  europe.galway: 康諾特是地方王國，約 1000 年地圖及《阿爾斯特編年史》支持區域政權，海岸線界地為推估。
+  europe.donegal: 北伊尼爾艾列赫，以多尼戈爾和福伊爾河流域代表，參見《阿爾斯特編年史》。
+  europe.derry: 北伊尼爾艾列赫，以多尼戈爾和福伊爾河流域代表，參見《阿爾斯特編年史》。
+  europe.muineachan: 近今莫納亨以奧爾吉亞拉地區王國為代表，界線是約略值。
+  europe.belfast: 以貝爾法斯特灣南側及唐郡北部的烏萊德為代表，西北涉及北伊尼爾，界線存疑。
+  europe.douglas: 法羅與馬恩的北歐地方統治約 1000 年難以繫於挪威王廷。保留地色並辨識殖民與地方首領，不以國界投影。
+  europe.kirkenes: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.umea: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.lulea: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.kiruna: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.ostersund: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.lubeck: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.schwerin: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.stralsund: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.neuruppin: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.prenzlau: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.berlin: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.west-berlin: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.frankfurt-an-der-oder: 約 1000 年圖籍在馬恩、薩米地帶及易北河以東多只給族群或鬆散控制。未證實足以代表整格的軍政，保留地色。
+  europe.torshavn: 法羅與馬恩的北歐地方統治約 1000 年難以繫於挪威王廷。保留地色並辨識殖民與地方首領，不以國界投影。
+  europe.bodo: 哈洛加蘭是早期挪威沿岸軍政圈，以博德近海為代表，內陸薩米地區的治理較少。
+  europe.goteborg: 約 1000 年瑞典核心取斯韋阿與約塔的主要陸地，哥得蘭自治與納貢程度存疑。對讀劍橋 1000 年地圖。
+  europe.linkoping: 約 1000 年瑞典核心取斯韋阿與約塔的主要陸地，哥得蘭自治與納貢程度存疑。對讀劍橋 1000 年地圖。
+  europe.visby: 約 1000 年瑞典核心取斯韋阿與約塔的主要陸地，哥得蘭自治與納貢程度存疑。對讀劍橋 1000 年地圖。
+  europe.pamplona: 納瓦拉王權與亞拉岡伯區及比斯開領主關係，約 1000 年界線未定。按劍橋 1000 年圖和 Collins 的伊比利敘述取潘普洛納勢力。
+  europe.jaca: 納瓦拉王權與亞拉岡伯區及比斯開領主關係，約 1000 年界線未定。按劍橋 1000 年圖和 Collins 的伊比利敘述取潘普洛納勢力。
+  europe.bilbao: 納瓦拉王權與亞拉岡伯區及比斯開領主關係，約 1000 年界線未定。按劍橋 1000 年圖和 Collins 的伊比利敘述取潘普洛納勢力。
+  europe.barcelona: 985 年阿爾曼索爾劫掠後未長期接管巴塞隆納，伯爵持續控制。劍橋 1000 年圖與伊比利研究。
+  europe.girona: 985 年阿爾曼索爾劫掠後未長期接管巴塞隆納，伯爵持續控制。劍橋 1000 年圖與伊比利研究。
+  europe.algeciras: 取約 1000 年海峽伊比利岸。馬爾他應由西西里埃米爾國另取色，見各格說明。
+  europe.gibraltar: 取約 1000 年海峽伊比利岸。馬爾他應由西西里埃米爾國另取色，見各格說明。
+  europe.valletta: 約 1000 年馬爾他與西西里東岸隨卡爾比德軍政體系。馬爾他 870 年後聚落與 11 世紀再殖民時間有爭議。
+  europe.messina: 約 1000 年馬爾他與西西里東岸隨卡爾比德軍政體系。馬爾他 870 年後聚落與 11 世紀再殖民時間有爭議。
+  europe.dijon: 1001 年仍有獨立行動的勃艮第公爵亨利，法王在 1002 年其死後才展開接收。依劍橋約 1000 年圖及法國封臣研究。
+  europe.troyes: 近 1000 年區內尚為特魯瓦等伯領，依早期香檳領地傳承取區域色。
+  europe.reims: 蘭斯主教有高度地方權力，保留王室／主教聯繫的法國色，不用後世香檳伯國界。
+  europe.carpentras: 約 1000 年名義在亞爾勒王國內，普羅旺斯伯能自行治理與出兵。依劍橋 1000 年圖及勃艮第／普羅旺斯區域關係。
+  europe.avignon: 約 1000 年名義在亞爾勒王國內，普羅旺斯伯能自行治理與出兵。依劍橋 1000 年圖及勃艮第／普羅旺斯區域關係。
+  europe.marseille: 約 1000 年名義在亞爾勒王國內，普羅旺斯伯能自行治理與出兵。依劍橋 1000 年圖及勃艮第／普羅旺斯區域關係。
+  europe.nice: 約 1000 年名義在亞爾勒王國內，普羅旺斯伯能自行治理與出兵。依劍橋 1000 年圖及勃艮第／普羅旺斯區域關係。
+  europe.brno: 1001 採波希米亞核心加摩拉維亞的近似，波蘭進入各地的精確年份有歧說。據 1000 年劍橋圖與梅澤堡主教蒂特馬爾記錄，後期勿把這項投影當界約。
+  europe.ostrava: 1001 採波希米亞核心加摩拉維亞的近似，波蘭進入各地的精確年份有歧說。據 1000 年劍橋圖與梅澤堡主教蒂特馬爾記錄，後期勿把這項投影當界約。
+  europe.znojmo: 1001 採波希米亞核心加摩拉維亞的近似，波蘭進入各地的精確年份有歧說。據 1000 年劍橋圖與梅澤堡主教蒂特馬爾記錄，後期勿把這項投影當界約。
+  europe.vilnius: 約 1000 年立陶宛及約特文吉人邊區，劍橋圖未畫入羅斯核心。部落政權控制深度未確定。
+  europe.bialystok: 約 1000 年立陶宛及約特文吉人邊區，劍橋圖未畫入羅斯核心。部落政權控制深度未確定。
+  europe.suwalki: 約 1000 年立陶宛及約特文吉人邊區，劍橋圖未畫入羅斯核心。部落政權控制深度未確定。
+  europe.lublin: 盧布林格按維斯瓦河與布格河之間的皮雅斯特核心側取色。東緣切分是近似。
+  europe.venice: 1000 年彼得羅二世遠征達爾馬提亞，威尼斯本城自行掌軍政。劍橋 1000 年圖與威尼斯海權研究。
+  europe.vienna: 巴本堡邊區仍為帝國小格，奧地利晚至中世紀盛期才分色。
+  europe.linz: 巴本堡邊區仍為帝國小格，奧地利晚至中世紀盛期才分色。
+  europe.munich: 巴伐利亞公爵已有獨立軍政，三格以公爵領為代表。雷根斯堡教會特權及帕紹主教領混在格內，見劍橋約 1000 年圖。
+  europe.regensburg: 巴伐利亞公爵已有獨立軍政，三格以公爵領為代表。雷根斯堡教會特權及帕紹主教領混在格內，見劍橋約 1000 年圖。
+  europe.passau: 巴伐利亞公爵已有獨立軍政，三格以公爵領為代表。雷根斯堡教會特權及帕紹主教領混在格內，見劍橋約 1000 年圖。
+  europe.naples: 那不勒斯、阿馬爾菲及薩萊諾均屬不同政府，按主城那不勒斯取色，格內無法分海岸諸國。
+  europe.frosinone: 格跨教宗國與卡普阿北緣，依主點保留教宗國。
+  europe.thessaloniki: 塞薩洛尼基未落入保加利亞，克里特於 961 年重新由東羅馬掌握。劍橋約 1000 年圖與《劍橋拜占庭帝國史》。
+  europe.hania: 塞薩洛尼基未落入保加利亞，克里特於 961 年重新由東羅馬掌握。劍橋約 1000 年圖與《劍橋拜占庭帝國史》。
+  europe.craiova: 保加利亞在下多瑙北岸的影響有記載，未證明約 1001 年三格主點仍受其持續治理，保留地色。
+  europe.bucharest: 保加利亞在下多瑙北岸的影響有記載，未證明約 1001 年三格主點仍受其持續治理，保留地色。
+  europe.braila: 保加利亞在下多瑙北岸的影響有記載，未證明約 1001 年三格主點仍受其持續治理，保留地色。
+  europe.kazan: 約 1000 年伏爾加保加爾核心在伏爾加、卡馬河會合區，以城鎮網代表，外圍薩馬拉存疑。
+  europe.ulyanovsk: 約 1000 年伏爾加保加爾核心在伏爾加、卡馬河會合區，以城鎮網代表，外圍薩馬拉存疑。
+  europe.samara: 約 1000 年伏爾加保加爾核心在伏爾加、卡馬河會合區，以城鎮網代表，外圍薩馬拉存疑。
+  europe.erzurum: 陶南部領域由大衛三世身故後劃入東羅馬，1000 或 1001 年有年代差；以東羅馬已接收的投影處理。
+  europe.kars: 卡爾斯巴格拉提德旁支依地方王室取色，與大衛三世遺領分開。
+  europe.tbilisi: 提比里斯直到 1122 年才被喬治亞王國掌握，依高加索地區王國圖。
+  europe.derbent: 港城依地方埃米爾，向希爾凡等鄰政權的依附稱號和年份有歧異。
+  europe.diyarbakir: 迪亞巴克爾地區採馬爾萬地方王朝，控制範圍見近東區域研究。
+  europe.mosul: 摩蘇爾約 990 年轉入歐蓋勒家族。
+  europe.damascus: 大馬士革由法提瑪任命總督，統治仍因地方反抗與周邊戰事而反覆。
+  europe.gabes: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.oran: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.algiers: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.constantine: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.tunis: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.qairouan: 法提瑪遷埃及後由齊里家族持有西部行政，奧蘭與當地澤納塔的接觸帶存疑。
+  europe.fez: 非斯核心由馬格拉瓦地方統治者掌握，哥多華的干預與進貢依年份波動。
+  europe.tlemcen: 特萊姆森邊地依澤納塔巴努伊夫蘭軍政線，與非斯馬格拉瓦勢力競爭。
+  europe.rabat: 河口以南大西洋平原代表巴爾加瓦塔。河兩側有其他澤納塔勢力，單格有存疑。
+  europe.marrakesh: 馬拉喀什尚未建立，蘇斯與山地有多個地方群體，未以哥多華色填滿。
+  europe.agadir: 馬拉喀什尚未建立，蘇斯與山地有多個地方群體，未以哥多華色填滿。
+  europe.perpignan: 魯西永伯國仍獨立，北界有小片過渡地。
+  europe.l-aquila: 現代城市 13 世紀才興起，格以舊斯波萊托邊地的帝國權力為近似，倫巴底地方勢力分布存疑。
+  europe.al-qaim: 幼發拉底中游各地方群體、布韋希及哈姆丹後繼勢力時有交錯，這格缺 1001 年行政錨點。
+  europe.orenburg: 今奧倫堡格落在欽察、基馬克與其他草原群體活動區的西緣。缺乏可把全格繫於基馬克汗國的證據，保留地色。

@@ -21,7 +21,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
   });
   const month = monthLabel(event.t0, event.start);
   const approx = isApprox(data.meta, event.t0);
-  const date = approx
+  const date = approx || event.yearOnly
     ? westernLabel(event.t0, data.eras)
     : globalEra
       ? `${globalEra.era}${globalEra.year}${month}・${westernLabel(event.t0, data.eras)}`
@@ -36,7 +36,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
       <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
-      <div className="card-date">{approx || event.start.startsWith('~') ? '約 ' : ''}{date}</div>
+      <div className="card-date">{approx || (event.yearOnly ? event.yearOnly === 'about' : event.start.startsWith('~')) ? '約 ' : ''}{date}</div>
       {event.evidence && event.evidence.length > 0 && (
         <div className="card-evidence">
           {event.evidence.map((ev) => <span key={ev} className={`ev ev-${ev}`} title={EVIDENCE[ev].hint}>{EVIDENCE[ev].label}</span>)}
@@ -52,7 +52,7 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
               <div key={i} className="side">
                 {isFight && i > 0 && (s.team ?? `#${i}`) !== (event.sides[i - 1].team ?? `#${i - 1}`) && <div className="vs">VS</div>}
                 {isFight && i > 0 && s.team !== undefined && s.team === event.sides[i - 1].team && <div className="vs ally">＋</div>}
-                <div className="side-flag" style={{ background: p?.color ?? folkColor(s.name) }}>{identity?.flag ?? s.name?.[0] ?? '　'}</div>
+                <div className={`side-flag ${(identity?.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p?.color ?? folkColor(s.name) }}>{identity?.flag ?? s.name?.[0] ?? '　'}</div>
                 <div className="side-text">
                   <b>{s.name ?? (s.leaders.join('、') || identity?.name)}</b>
                   {s.name && s.leaders.length > 0 && <small>{s.leaders.join('、')}</small>}

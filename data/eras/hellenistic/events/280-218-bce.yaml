@@ -1,0 +1,461 @@
+events:
+  - id: eu.bc280-achaea-refounded
+    type: founding
+    title: 亞該亞城邦重組同盟
+    start: ~-279-07
+    place: eu.aigion
+    importance: 2
+    sides:
+      - polity: eu.achaea
+    kid: 派特雷等幾座城市先組起同盟，附近的城市後來陸續加入，共同選出官員和將領。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》2.41–43
+    status: draft
+  - id: eu.bc279-gauls-greece-asia
+    type: migration
+    title: 高盧人進入希臘與小亞細亞
+    start: ~-278-10
+    end: ~-277-08
+    place: eu.delphi
+    importance: 1
+    sides:
+      - name: 高盧人
+        leaders:
+          - 布倫努斯
+      - polity: eu.aetolia
+        leaders:
+          - 波利阿耳科斯
+    kid: 有些高盧人南下希臘，在德爾菲附近受到阻擋。另一些人隔年渡到小亞細亞，後來在高原定居。
+    detail: 德爾菲戰事通常繫前279年秋；渡海主要繫前278／277年，與希臘隊伍走不同路。古史的神蹟敘事未用於版圖。
+    evidence:
+      - record
+    sources:
+      - 保薩尼亞斯《希臘志》10.19–23
+      - 查士丁《〈腓力史〉摘要》24.4–8
+      - 李維《羅馬史》38.16
+    status: draft
+    routes:
+      - polity: eu.galatia
+        kind: march
+        path:
+          - - 21.7
+            - 41.9
+          - - 21.84
+            - 40.92
+          - - 22.38
+            - 39.67
+          - eu.lamia
+          - eu.thermopylae
+          - eu.delphi
+        start: ~-278-10
+        end: ~-278-11
+        label: 高盧人南下
+      - polity: eu.galatia
+        kind: naval
+        path:
+          - eu.byzantium
+          - - 29
+            - 41.015
+          - - 29.038
+            - 41.022
+          - - 29.015
+            - 41.027
+        start: ~-277-07
+        end: ~-277-08
+        label: 另一支渡海
+  - id: eu.bc277-lysimachia-gauls
+    type: battle
+    title: 安提柯二世擊退高盧人
+    start: ~-276-10
+    place: eu.lysimachia
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯二世
+      - name: 高盧人
+    winner: eu.antigonids
+    kid: 安提柯二世在色雷斯擊退一支高盧軍。他更能說服馬其頓軍隊接受他的領導，後來成為國王。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》25.1–2
+      - 第歐根尼·拉爾修《名哲言行錄》2.141
+    status: draft
+  - id: eu.bc276-magas-independence
+    type: politics
+    title: 馬加斯讓昔蘭尼加脫離埃及
+    start: ~-275-07
+    place: eu.cyrene
+    importance: 2
+    sides:
+      - polity: eu.cyrenaica
+        leaders:
+          - 馬加斯
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密二世
+    kid: 馬加斯在昔蘭尼當了多年總督。托勒密二世與塞琉古王室交戰時，他建立自己的王國。
+    evidence:
+      - record
+    sources:
+      - 保薩尼亞斯《希臘志》1.7.1–3
+      - 查士丁《〈腓力史〉摘要》26.3
+    status: draft
+  - id: eu.bc274-first-syrian-war
+    type: politics
+    title: 第一次敘利亞戰爭
+    start: ~-273-04
+    end: ~-270-07
+    place: eu.damascus
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密二世
+      - polity: eu.seleucid
+        leaders:
+          - 安條克一世
+    kid: 托勒密二世和安條克一世開戰。塞琉古軍來到敘利亞，雙方也爭奪小亞細亞的港口和航線。
+    detail: 日誌記安條克的軍事行動，未保存完整和約。大馬士革的易手時間與幅度取約略；托勒密在米利都的影響可能在戰前即已形成。
+    evidence:
+      - inscription
+    sources:
+      - 巴比倫《天文日誌》ADART I -273B 正面29′–39′
+      - 米利都銘文 I.Milet 139（後續效忠）
+    status: draft
+  - id: eu.bc268-chremonidean-alliance
+    type: alliance
+    title: 雅典與斯巴達結盟對抗馬其頓
+    start: ~-267-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.athens
+        leaders:
+          - 克雷莫尼德斯
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 阿瑞烏斯一世
+        team: 1
+      - polity: eu.ptolemy
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯二世
+    kid: 雅典和斯巴達決定互相支援，希望讓希臘城市保住自治。埃及的托勒密二世派艦隊協助。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 克雷莫尼德斯決議 IG II² 686＋687
+      - 保薩尼亞斯《希臘志》3.6.4–6
+    status: draft
+  - id: eu.bc262-athens-capitulates
+    type: surrender
+    title: 雅典向安提柯二世投降
+    start: ~-261-07
+    place: eu.athens
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯二世
+      - polity: eu.athens
+    kid: 援軍無法打通往雅典的道路。雅典最後投降，安提柯二世讓軍隊留守要塞。
+    evidence:
+      - record
+    sources:
+      - 保薩尼亞斯《希臘志》3.6.4–6
+      - 優西比烏斯《編年史》安提柯二世條
+    status: draft
+  - id: eu.bc260-second-syrian-war
+    type: politics
+    title: 第二次敘利亞戰爭
+    start: ~-259-07
+    end: ~-252-07
+    place: eu.miletus
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克二世
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密二世
+    kid: 米利都的統治者反抗托勒密一方。安條克二世趁機奪取這座港城，在愛琴海沿岸擴大勢力。
+    detail: 戰爭約前261／260至前253年。銘文與阿庇安能支持米利都從爭奪轉入塞琉古勢力，時間取期間估畫。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 阿庇安《敘利亞戰爭》65
+      - 米利都銘文 I.Milet 139
+      - 迪迪馬銘文 I.Didyma 358
+    status: draft
+  - id: eu.bc247-parthia-founded
+    type: founding
+    title: 安息建國
+    start: ~-246-07
+    place: eu.asaak
+    importance: 1
+    kid: 阿爾薩克帶領帕尼人，在裏海東邊建立勢力。安息王室後來用這段時間當作紀年的起點。
+    detail: 前247年為紀元換算，阿薩克的地點未定。前238年左右擊敗安德拉戈拉斯才取得帕提亞核心。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》41.4
+      - 尼薩陶片（阿爾薩克紀元）
+      - 《伊朗百科全書》〈阿爾薩克王朝〉
+    status: draft
+  - id: eu.bc246-ptolemy-iii
+    type: succession
+    title: 托勒密三世即位
+    start: ~-245-02
+    place: eu.alexandria
+    importance: 2
+    kid: 托勒密三世接掌埃及，與來自昔蘭尼加的貝勒尼基成婚。兩地重新由同一王室治理。
+    detail: 即位在前246年初，王室婚姻與早期恢復管轄的時點可能不同。
+    evidence:
+      - record
+    sources:
+      - 卡諾普斯敕令 OGIS 56
+      - 托勒密三世即位年埃及及希臘文紙草紀年
+    status: draft
+  - id: eu.bc246-third-syrian-war
+    type: politics
+    title: 第三次敘利亞戰爭
+    start: ~-245-09
+    end: ~-240-07
+    place: eu.seleucia-pieria
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密三世
+      - polity: eu.seleucid
+        leaders:
+          - 塞琉古二世
+    kid: 塞琉古兩支王室爭位後，托勒密三世出兵。他一度走入兩河流域，戰後長期保住安條克附近的港口。
+    detail: 托勒密在內陸的遠征與稱功文字未一概當作持久統治。塞琉西亞港直到前219年才被安條克三世奪回。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 《古羅布紙草》P.Gurob 1
+      - 卡諾普斯敕令 OGIS 56
+      - 波利比烏斯《歷史》5.58
+    status: draft
+  - id: eu.bc245-bactria-independent
+    type: politics
+    title: 巴克特里亞的總督自行稱王
+    start: ~-244-07
+    place: eu.bactra
+    importance: 2
+    sides:
+      - polity: eu.greco-bactria
+        leaders:
+          - 狄奧多托斯一世
+    kid: 巴克特里亞的總督狄奧多托斯有了自己的王國。它的地盤在阿姆河兩邊，和塞琉古政府逐漸分開。
+    detail: 獨立常繫前250至前239年左右；部分錢幣先用安條克王名，不能只靠頭像判定某一年獨立。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》41.4
+      - 狄奧多托斯以王號鑄幣（大英博物館希臘—巴克特里亞錢幣）
+    status: draft
+  - id: eu.bc243-aratus-corinth
+    type: siege
+    title: 亞該亞同盟奪回科林斯
+    start: ~-242-07
+    place: eu.corinth
+    importance: 2
+    sides:
+      - polity: eu.achaea
+        leaders:
+          - 阿拉托斯
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯二世
+    winner: eu.achaea
+    kid: 阿拉托斯趁夜帶人爬上要塞，趕走馬其頓守軍。科林斯加入亞該亞同盟，附近的城市也陸續加入。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》2.43.4
+      - 普魯塔克《阿拉托斯傳》16–24
+    status: draft
+  - id: eu.bc238-arsaces-takes-parthia
+    type: battle
+    title: 阿爾薩克攻取帕提亞總督區
+    start: ~-237-07
+    place: eu.hecatompylos
+    importance: 2
+    sides:
+      - polity: eu.parthia
+        leaders:
+          - 阿爾薩克一世
+      - polity: eu.andragoras
+        leaders:
+          - 安德拉戈拉斯
+    winner: eu.parthia
+    kid: 阿爾薩克從裏海東方擴張，打敗已自行掌權的安德拉戈拉斯，控制帕提亞的一些河谷和綠洲。
+    evidence:
+      - record
+    sources:
+      - 查士丁《〈腓力史〉摘要》41.4
+      - 《伊朗百科全書》〈阿爾薩克王朝〉
+    status: draft
+  - id: eu.bc238-attalus-galatians
+    type: battle
+    title: 佩加蒙擊敗南下的加拉提亞軍隊
+    start: ~-237-07
+    place: eu.pergamon
+    importance: 2
+    sides:
+      - polity: eu.pergamon
+        leaders:
+          - 阿塔羅斯一世
+      - polity: eu.galatia
+    winner: eu.pergamon
+    kid: 阿塔羅斯不再向來襲的軍隊交款，在佩加蒙附近作戰得勝，後來開始自稱國王。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》18.41.7–8
+      - 斯特拉波《地理志》13.4.2
+      - 佩加蒙勝利獻銘 OGIS 269
+    status: draft
+  - id: eu.bc229-illyrian-war
+    type: politics
+    title: 羅馬介入伊利里亞戰爭
+    start: ~-228-08
+    end: ~-227-04
+    place: eu.epidamnus
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 格奈烏斯・富爾維烏斯
+      - polity: eu.ardiaei
+        leaders:
+          - 泰烏塔
+    kid: 羅馬軍渡過亞得里亞海，解救受圍城市。泰烏塔同意限制船隊活動，沿岸幾座城改與羅馬結盟。
+    detail: 科西拉、阿波羅尼亞、埃皮達姆諾斯仍有自己的政府；羅馬在本圖先以軍事掌控明顯的地段及後續戰事呈現。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》2.8–12
+      - 阿庇安《伊利里亞戰爭》7–8
+    status: draft
+  - id: eu.bc224-achaea-macedon
+    type: alliance
+    title: 亞該亞請馬其頓援助
+    start: ~-223-07
+    place: eu.corinth
+    importance: 2
+    sides:
+      - polity: eu.achaea
+        leaders:
+          - 阿拉托斯
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯三世
+    kid: 斯巴達的軍隊連續獲勝，亞該亞向馬其頓求援。馬其頓答應，也要求重新駐守科林斯要塞。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》2.47–54
+      - 普魯塔克《阿拉托斯傳》38–45
+    status: draft
+  - id: eu.bc222-sellasia
+    type: battle
+    title: 塞拉西亞戰役
+    start: ~-221-07
+    place: eu.sellasia
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 安提柯三世
+        team: 1
+      - polity: eu.achaea
+        leaders:
+          - 斐洛波伊門
+        team: 1
+      - polity: eu.sparta
+        leaders:
+          - 克里奧梅尼三世
+    winner: eu.antigonids
+    kid: 馬其頓和亞該亞聯軍打敗斯巴達。克里奧梅尼逃到埃及，斯巴達仍有自己的治理者，但不得再維持原來的擴張。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》2.65–70
+      - 普魯塔克《克里奧梅尼傳》27–30
+    status: draft
+  - id: eu.bc220-achaeus-claims
+    type: politics
+    title: 阿凱奧斯自稱國王
+    start: ~-219-07
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.achaeus
+        leaders:
+          - 阿凱奧斯
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+    kid: 阿凱奧斯原替安條克三世管理小亞細亞。趁王國在別處打仗，他在此建立自己的統治。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》4.48、5.57
+    status: draft
+  - id: eu.bc219-fourth-syrian-war
+    type: siege
+    title: 第四次敘利亞戰爭擴大
+    start: ~-218-04
+    end: ~-217-08
+    place: eu.seleucia-pieria
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密四世
+    winner: eu.seleucid
+    kid: 安條克三世奪回安條克的出海口，又沿海向南。沿岸官員有的投降，托勒密四世只好集合軍隊應戰。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》5.58–64、5.66–72
+    status: draft
+  - id: eu.bc219-second-illyrian-war
+    type: battle
+    title: 羅馬再向伊利里亞出兵
+    start: ~-218-06
+    place: eu.lissus
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 盧基烏斯・埃米利烏斯
+      - polity: eu.pharos-demetrius
+        leaders:
+          - 法羅斯的德米特里
+    winner: eu.rome
+    kid: 法羅斯的德米特里重新擴充船隊，羅馬派軍擊敗他。他逃到馬其頓，羅馬在沿岸恢復自己的影響。
+    detail: 德米特里的核心在地圖較西端。利蘇斯格以受他控制的狄馬列軍事區代表，利蘇斯城確切歸附時間未明。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》3.16–19
+      - 阿庇安《伊利里亞戰爭》8
+    status: draft

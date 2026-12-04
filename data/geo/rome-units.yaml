@@ -1,0 +1,437 @@
+# 地中海世界：羅馬共和（前 509–前 27）與羅馬帝國（前 27–476）共用的一套格子
+# （2026-12-03 使用者決定：歐洲 12 個時期用 4 套格子，這是第 3 套；依疊合測試決定，不是一期一套）。
+# 羅馬的行省常常改劃，所以格子以城市、部族地區為單位，比行省小；行省只寫進事件與 aliases。
+# 義大利切得最細（共和早期逐一兼併各族），高盧依部族（civitas）切，才看得出凱撒逐年推進。
+# 邊界外的日耳曼尼亞、多瑙河以北、黑海北岸、愛爾蘭、亞美尼亞、美索不達米亞也有格子。
+# seat／anchors 用拉丁地名，座標見 rome-points.yaml（Pleiades）；zhou 是地理分區，不是行省。
+unit_set: rome
+map:
+  projection: {parallels: [30, 50], center: 18}
+  units_bbox: [-11.5, 22.5, 50.5, 59]
+  units_lat: 42
+  base_bbox: [-29, 12, 65, 68]
+  relief_bbox: [-29, 12, 65, 68]
+  view: [-9, 27.5, 42, 54]
+  land: [ne50m]
+  seed_radius: 1.6
+  min_area: 0.004
+  relief_z: 6
+  skip_lakes: [Reservoir, Lake Razazah]
+  # 畫面上的大區標籤用短名，滑鼠提示仍顯示完整分區
+  label_groups:
+    西西里: [西西里與諸島]
+    伊利里亞: [阿爾卑斯與多瑙河]
+    馬其頓: [馬其頓與伊庇魯斯]
+    黑海北岸: [多瑙河以北與黑海北岸]
+    亞美尼亞: [亞美尼亞與高加索]
+    兩河流域: [美索不達米亞與波斯]
+    猶太: [猶太與阿拉伯]
+    利比亞: [昔蘭尼加與的黎波里]
+    茅利塔尼亞: [努米底亞與茅利塔尼亞]
+units:
+  # 義大利
+  - {id: rome.latium, name: 羅馬與拉丁姆, zhou: 義大利, seat: "Roma", anchors: ["Ostia", "Lanuvium", "Antium"]}
+  - {id: rome.praeneste, name: 東拉丁姆, zhou: 義大利, seat: "Praeneste", anchors: ["Anagnia", "Fregellae"]}
+  - {id: rome.tarracina, name: 南拉丁姆海岸, zhou: 義大利, seat: "Tarracina", anchors: ["Formiae"]}
+  - {id: rome.veii, name: 維伊, zhou: 義大利, seat: "Veii", anchors: ["Caere"]}
+  - {id: rome.tarquinii, name: 塔爾奎尼, zhou: 義大利, seat: "Tarquinii", anchors: ["Vulci", "Volsinii"]}
+  - {id: rome.clusium, name: 克魯西烏姆, zhou: 義大利, seat: "Clusium", anchors: ["Perusia", "Arretium"]}
+  - {id: rome.volaterrae, name: 沃拉特雷, zhou: 義大利, seat: "Volaterrae", anchors: ["Populonium", "Rusellae"]}
+  - {id: rome.pisae, name: 比薩, zhou: 義大利, seat: "Pisae", anchors: ["Luca", "Luna"]}
+  - {id: rome.florentia, name: 佛羅倫斯, zhou: 義大利, seat: "Florentia", anchors: ["Faesulae", "Pistoriae"]}
+  - {id: rome.umbria, name: 翁布里亞, zhou: 義大利, seat: "Spoletium", anchors: ["Iguvium", "Narnia"]}
+  - {id: rome.sena-gallica, name: 高盧人海岸, zhou: 義大利, seat: "Sena Gallica", anchors: ["Pisaurum"]}
+  - {id: rome.ariminum, name: 里米尼與拉溫納, zhou: 義大利, seat: "Ariminum", anchors: ["Ravenna", "Forum Livi"]}
+  - {id: rome.picenum, name: 皮凱努姆, zhou: 義大利, seat: "Asculum", anchors: ["Firmum Picenum", "Ancona"]}
+  - {id: rome.sabini, name: 薩賓, zhou: 義大利, seat: "Reate", anchors: ["Amiternum"]}
+  - {id: rome.marsi, name: 馬爾西與佩利尼, zhou: 義大利, seat: "Corfinium", anchors: ["Alba Fucens", "Teate"]}
+  - {id: rome.samnium, name: 薩莫奈, zhou: 義大利, seat: "Bovianum", anchors: ["Aesernia", "Larinum"]}
+  - {id: rome.beneventum, name: 貝內文托, zhou: 義大利, seat: "Beneventum", anchors: ["Aeclanum", "Compsa"]}
+  - {id: rome.capua, name: 卡普阿, zhou: 義大利, seat: "Capua", anchors: ["Teanum Sidicinum"]}
+  - {id: rome.neapolis, name: 那不勒斯與龐貝, zhou: 義大利, seat: "Neapolis", anchors: ["Pompeii", "Salernum"]}
+  - {id: rome.luceria, name: 北阿普利亞, zhou: 義大利, seat: "Luceria", anchors: ["Arpi", "Sipontum", "Teanum Apulum"]}
+  - {id: rome.cannae, name: 坎尼, zhou: 義大利, seat: "Cannae", anchors: ["Canusium", "Venusia", "Barium"]}
+  - {id: rome.tarentum, name: 塔蘭托, zhou: 義大利, seat: "Tarentum", anchors: ["Genusia"]}
+  - {id: rome.brundisium, name: 布林迪西, zhou: 義大利, seat: "Brundisium", anchors: ["Lupiae"]}
+  - {id: rome.lucania, name: 盧卡尼亞, zhou: 義大利, seat: "Grumentum", anchors: ["Potentia"]}
+  - {id: rome.paestum, name: 帕埃斯圖姆, zhou: 義大利, seat: "Paestum", anchors: ["Velia"]}
+  - {id: rome.heraclea-lucania, name: 赫拉克利亞, zhou: 義大利, seat: "Heraclea", anchors: ["Metapontum"]}
+  - {id: rome.thurii, name: 圖里, zhou: 義大利, seat: "Thurii", anchors: ["Consentia"]}
+  - {id: rome.croton, name: 克羅頓, zhou: 義大利, seat: "Croton", anchors: ["Scolacium"]}
+  - {id: rome.rhegium, name: 雷吉翁, zhou: 義大利, seat: "Regium", anchors: ["Locri Epizephyrii"]}
+  - {id: rome.bononia, name: 波隆那, zhou: 義大利, seat: "Bononia", anchors: ["Mutina"]}
+  - {id: rome.placentia, name: 皮亞琴察與帕爾馬, zhou: 義大利, seat: "Placentia", anchors: ["Parma"]}
+  - {id: rome.mediolanum, name: 米蘭, zhou: 義大利, seat: "Mediolanum", anchors: ["Ticinum", "Comum"]}
+  - {id: rome.cremona, name: 克雷莫納與布雷西亞, zhou: 義大利, seat: "Cremona", anchors: ["Brixia"]}
+  - {id: rome.verona, name: 維羅納, zhou: 義大利, seat: "Verona", anchors: ["Mantua"]}
+  - {id: rome.patavium, name: 帕多瓦, zhou: 義大利, seat: "Patavium", anchors: ["Altinum"]}
+  - {id: rome.aquileia, name: 阿奎萊亞, zhou: 義大利, seat: "Aquileia", anchors: ["Iulium Carnicum"]}
+  - {id: rome.histria, name: 伊斯特里亞, zhou: 義大利, seat: "Pola", anchors: ["Tergeste"]}
+  - {id: rome.tridentum, name: 特倫托, zhou: 義大利, seat: "Tridentum"}
+  - {id: rome.taurini, name: 杜林, zhou: 義大利, seat: "Augusta Taurinorum", anchors: ["Segusio", "Vercellae"]}
+  - {id: rome.augusta-praetoria, name: 奧斯塔谷地, zhou: 義大利, seat: "Augusta Praetoria"}
+  - {id: rome.dertona, name: 托爾托納, zhou: 義大利, seat: "Dertona", anchors: ["Hasta"]}
+  - {id: rome.genua, name: 熱那亞, zhou: 義大利, seat: "Genua"}
+  - {id: rome.albingaunum, name: 西利古里亞, zhou: 義大利, seat: "Albingaunum", anchors: ["Albintimilium"]}
+  # 西西里與諸島
+  - {id: rome.syracusae, name: 敘拉古, zhou: 西西里與諸島, seat: "Syracusae"}
+  - {id: rome.messana, name: 墨西拿, zhou: 西西里與諸島, seat: "Messana", anchors: ["Tauromenium"]}
+  - {id: rome.catina, name: 卡塔尼亞, zhou: 西西里與諸島, seat: "Catina", anchors: ["Leontini"]}
+  - {id: rome.henna, name: 恩納, zhou: 西西里與諸島, seat: "Henna", anchors: ["Halaesa"]}
+  - {id: rome.agrigentum, name: 阿格里真托, zhou: 西西里與諸島, seat: "Agrigentum", anchors: ["Gela"]}
+  - {id: rome.panormus, name: 巴勒摩, zhou: 西西里與諸島, seat: "Panhormus", anchors: ["Thermae Himeraeae"]}
+  - {id: rome.lilybaeum, name: 利利俾, zhou: 西西里與諸島, seat: "Lilybaeum", anchors: ["Selinus", "Drepanum"]}
+  - {id: rome.carales, name: 南薩丁尼亞, zhou: 西西里與諸島, seat: "Carales", anchors: ["Sulci"]}
+  - {id: rome.tharros, name: 中薩丁尼亞, zhou: 西西里與諸島, seat: "Tharros", anchors: ["Forum Traiani"]}
+  - {id: rome.turris, name: 北薩丁尼亞, zhou: 西西里與諸島, seat: "Turris Libisonis", anchors: ["Olbia"]}
+  - {id: rome.corsica, name: 科西嘉, zhou: 西西里與諸島, seat: "Aleria", anchors: ["Mariana", "Aiacium"]}
+  - {id: rome.melita, name: 馬爾他, zhou: 西西里與諸島, seat: "Melita"}
+  # 西班牙
+  - {id: rome.emporiae, name: 安普利亞斯, zhou: 西班牙, seat: "Emporiae", anchors: ["Gerunda"]}
+  - {id: rome.barcino, name: 巴塞隆納, zhou: 西班牙, seat: "Barcino", anchors: ["Iluro", "Iesso"]}
+  - {id: rome.tarraco, name: 塔拉戈納, zhou: 西班牙, seat: "Tarraco"}
+  - {id: rome.ilerda, name: 萊里達, zhou: 西班牙, seat: "Ilerda", anchors: ["Osca"]}
+  - {id: rome.caesaraugusta, name: 薩拉戈薩, zhou: 西班牙, seat: "Caesaraugusta", anchors: ["Bilbilis"]}
+  - {id: rome.pompaelo, name: 潘普洛納, zhou: 西班牙, seat: "Pompelo", anchors: ["Calagurris"]}
+  - {id: rome.dertosa, name: 埃布羅河口, zhou: 西班牙, seat: "Dertosa"}
+  - {id: rome.saguntum, name: 薩貢托, zhou: 西班牙, seat: "Saguntum", anchors: ["Valentia"]}
+  - {id: rome.ilici, name: 埃爾切, zhou: 西班牙, seat: "Ilici", anchors: ["Dianium", "Saetabis"]}
+  - {id: rome.carthago-nova, name: 新迦太基, zhou: 西班牙, seat: "Carthago Nova", anchors: ["Eliocroca"]}
+  - {id: rome.numantia, name: 努曼提亞, zhou: 西班牙, seat: "Numantia", anchors: ["Uxama"]}
+  - {id: rome.clunia, name: 克盧尼亞, zhou: 西班牙, seat: "Clunia", anchors: ["Segisamo"]}
+  - {id: rome.iuliobriga, name: 坎塔布里亞, zhou: 西班牙, seat: "Iuliobriga", anchors: ["Flaviobriga"]}
+  - {id: rome.asturica, name: 阿斯圖里亞, zhou: 西班牙, seat: "Asturica Augusta", anchors: ["Legio", "Gigia"]}
+  - {id: rome.lucus, name: 盧戈, zhou: 西班牙, seat: "Lucus Augusti", anchors: ["Brigantium", "Iria Flavia"]}
+  - {id: rome.bracara, name: 布拉加, zhou: 西班牙, seat: "Bracara Augusta", anchors: ["Aquae Flaviae"]}
+  - {id: rome.pallantia, name: 瓦凱伊, zhou: 西班牙, seat: "Pallantia", anchors: ["Cauca"]}
+  - {id: rome.salmantica, name: 薩拉曼卡, zhou: 西班牙, seat: "Salmantica", anchors: ["Ocelum Duri", "Avela"]}
+  - {id: rome.segovia, name: 塞哥維亞, zhou: 西班牙, seat: "Segovia", anchors: ["Complutum"]}
+  - {id: rome.toletum, name: 托雷多, zhou: 西班牙, seat: "Toletum", anchors: ["Consabura"]}
+  - {id: rome.segobriga, name: 塞哥布里加, zhou: 西班牙, seat: "Segobriga", anchors: ["Valeria", "Libisosa"]}
+  - {id: rome.castulo, name: 卡斯圖洛, zhou: 西班牙, seat: "Castulo", anchors: ["Oretum"]}
+  - {id: rome.corduba, name: 哥多華, zhou: 西班牙, seat: "Corduba", anchors: ["Sisapo", "Astigi"]}
+  - {id: rome.hispalis, name: 塞維亞, zhou: 西班牙, seat: "Hispalis", anchors: ["Italica"]}
+  - {id: rome.gades, name: 加地斯, zhou: 西班牙, seat: "Gades", anchors: ["Baelo", "Carteia"]}
+  - {id: rome.malaca, name: 馬拉加, zhou: 西班牙, seat: "Malaca", anchors: ["Munda", "Sexi"]}
+  - {id: rome.acci, name: 格拉納達, zhou: 西班牙, seat: "Acci", anchors: ["Iliberri", "Urci", "Basti"]}
+  - {id: rome.onoba, name: 韋爾瓦, zhou: 西班牙, seat: "Onoba Aestuaria"}
+  - {id: rome.emerita, name: 梅里達, zhou: 西班牙, seat: "Emerita Augusta", anchors: ["Metellinum"]}
+  - {id: rome.norba, name: 卡塞雷斯, zhou: 西班牙, seat: "Norba", anchors: ["Capera", "Turgalium"]}
+  - {id: rome.olisipo, name: 里斯本, zhou: 西班牙, seat: "Olisipo", anchors: ["Scallabis"]}
+  - {id: rome.pax-iulia, name: 貝雅, zhou: 西班牙, seat: "Pax Iulia", anchors: ["Ebora"]}
+  - {id: rome.ossonoba, name: 法羅, zhou: 西班牙, seat: "Ossonoba"}
+  - {id: rome.conimbriga, name: 科英布拉, zhou: 西班牙, seat: "Conimbriga", anchors: ["Aeminium"]}
+  - {id: rome.igaeditani, name: 盧西塔尼亞山區, zhou: 西班牙, seat: "Igaeditania", anchors: ["Lancia Oppidana"]}
+  - {id: rome.baleares, name: 巴利亞利群島, zhou: 西班牙, seat: "Palma", anchors: ["Pollentia", "Mago", "Ebusus"]}
+  # 高盧
+  - {id: rome.narbo, name: 納博訥, zhou: 高盧, seat: "Narbo", anchors: ["Baeterrae", "Ruscino"]}
+  - {id: rome.tolosa, name: 土魯斯, zhou: 高盧, seat: "Tolosa", anchors: ["Carcaso"]}
+  - {id: rome.nemausus, name: 尼姆, zhou: 高盧, seat: "Nemausus", anchors: ["Alba"]}
+  - {id: rome.massilia, name: 馬賽, zhou: 高盧, seat: "Massalia", anchors: ["Arelate", "Aquae Sextiae"]}
+  - {id: rome.forum-iulii, name: 弗雷瑞斯, zhou: 高盧, seat: "Forum Iulii", anchors: ["Reii"]}
+  - {id: rome.alpes-maritimae, name: 濱海阿爾卑斯, zhou: 高盧, seat: "Cemenelum", anchors: ["Ebrodunum", "Dinia"]}
+  - {id: rome.valentia-gaul, name: 瓦朗斯, zhou: 高盧, seat: "Valentia", anchors: ["Vasio", "Dea Augusta"]}
+  - {id: rome.vienna, name: 維埃納, zhou: 高盧, seat: "Vienna", anchors: ["Cularo"]}
+  - {id: rome.genava, name: 日內瓦, zhou: 高盧, seat: "Genava", anchors: ["Aquae", "Axima"]}
+  - {id: rome.burdigala, name: 波爾多, zhou: 高盧, seat: "Burdigala", anchors: ["Elusa"]}
+  - {id: rome.aquitania, name: 阿基坦, zhou: 高盧, seat: "Aquae Tarbellicae", anchors: ["Beneharnum", "Lugdunum", "Augusta Auscorum"]}
+  - {id: rome.aginnum, name: 阿讓與卡奧爾, zhou: 高盧, seat: "Aginnum", anchors: ["Divona", "Vesunna"]}
+  - {id: rome.segodunum, name: 羅德茲, zhou: 高盧, seat: "Segodunum", anchors: ["Anderitum"]}
+  - {id: rome.santones, name: 桑特, zhou: 高盧, seat: "Mediolanum", anchors: ["Iculisma"]}
+  - {id: rome.pictones, name: 普瓦捷, zhou: 高盧, seat: "Limonum", anchors: ["Ratiatum"]}
+  - {id: rome.lemovices, name: 利摩日, zhou: 高盧, seat: "Augustoritum"}
+  - {id: rome.arverni, name: 奧弗涅, zhou: 高盧, seat: "Augustonemetum", anchors: ["Gergovia", "Ruessium"]}
+  - {id: rome.bituriges, name: 布爾日, zhou: 高盧, seat: "Avaricum", anchors: ["Argentomagus"]}
+  - {id: rome.lugdunum, name: 里昂, zhou: 高盧, seat: "Lugdunum 2", anchors: ["Forum Segusiavorum"]}
+  - {id: rome.aedui, name: 埃杜伊, zhou: 高盧, seat: "Bibracte", anchors: ["Augustodunum", "Cabillonum", "Decetia"]}
+  - {id: rome.alesia, name: 阿萊西亞, zhou: 高盧, seat: "Alesia", anchors: ["Andematunnum", "Dibio"]}
+  - {id: rome.sequani, name: 貝桑松, zhou: 高盧, seat: "Vesontio", anchors: ["Epomanduodurum"]}
+  - {id: rome.senones, name: 桑斯, zhou: 高盧, seat: "Agedincum", anchors: ["Autessiodurum", "Augustobona"]}
+  - {id: rome.parisii, name: 巴黎, zhou: 高盧, seat: "Lutetia", anchors: ["Iantinum"]}
+  - {id: rome.carnutes, name: 夏特與奧爾良, zhou: 高盧, seat: "Cenabum", anchors: ["Autricum"]}
+  - {id: rome.turones, name: 圖爾, zhou: 高盧, seat: "Caesarodunum", anchors: ["Iuliomagus", "Vindinum"]}
+  - {id: rome.namnetes, name: 南特, zhou: 高盧, seat: "Condevicnum", anchors: ["Condate"]}
+  - {id: rome.veneti-gaul, name: 布列塔尼, zhou: 高盧, seat: "Darioritum", anchors: ["Vorgium", "Fanum Martis"]}
+  - {id: rome.rotomagus, name: 盧昂, zhou: 高盧, seat: "Rotomagus", anchors: ["Iuliobona", "Mediolanum 2"]}
+  - {id: rome.normandy, name: 諾曼第, zhou: 高盧, seat: "Augustodurum", anchors: ["Cosedia", "Noviomagus"]}
+  - {id: rome.remi, name: 蘭斯, zhou: 高盧, seat: "Durocortorum", anchors: ["Augusta Suessionum", "Durocatalaunum"]}
+  - {id: rome.ambiani, name: 亞眠, zhou: 高盧, seat: "Samarobriva", anchors: ["Caesaromagus"]}
+  - {id: rome.nervii, name: 內爾維, zhou: 高盧, seat: "Bagacum", anchors: ["Nemetacum", "Turnacum", "Camaracum"]}
+  - {id: rome.morini, name: 布洛涅, zhou: 高盧, seat: "Gesoriacum", anchors: ["Tarvenna", "Castellum Menapiorum"]}
+  - {id: rome.atuatuca, name: 通格倫, zhou: 高盧, seat: "Atuatuca"}
+  - {id: rome.treveri, name: 特里爾, zhou: 高盧, seat: "Augusta Treverorum", anchors: ["Orolaunum", "Beda"]}
+  - {id: rome.mediomatrici, name: 梅斯, zhou: 高盧, seat: "Divodurum", anchors: ["Tullum", "Virodunum"]}
+  - {id: rome.argentorate, name: 史特拉斯堡, zhou: 高盧, seat: "Argentorate", anchors: ["Noviomagus 2"]}
+  - {id: rome.raurica, name: 巴塞爾, zhou: 高盧, seat: "Augusta Raurica", anchors: ["Argentovaria"]}
+  - {id: rome.helvetii, name: 瑞士, zhou: 高盧, seat: "Aventicum", anchors: ["Vindonissa", "Salodurum"]}
+  - {id: rome.vallis-poenina, name: 瓦萊, zhou: 高盧, seat: "Octodurus", anchors: ["Sedunum"]}
+  - {id: rome.mogontiacum, name: 美因茲, zhou: 高盧, seat: "Mogontiacum", anchors: ["Bingium"]}
+  - {id: rome.agrippina, name: 科隆, zhou: 高盧, seat: "Colonia Agrippina", anchors: ["Bonna", "Novaesium"]}
+  - {id: rome.vetera, name: 克桑滕, zhou: 高盧, seat: "Vetera", anchors: ["Traiana"]}
+  - {id: rome.batavi, name: 巴達維, zhou: 高盧, seat: "Noviomagus 3", anchors: ["Forum Hadriani", "Traiectum"]}
+  - {id: rome.agri-decumates, name: 十一稅地, zhou: 高盧, seat: "Arae Flaviae", anchors: ["Lopodunum", "Sumelocenna"]}
+  # 不列顛
+  - {id: rome.londinium, name: 倫敦, zhou: 不列顛, seat: "Londinium", anchors: ["Verulamium"]}
+  - {id: rome.cantiaci, name: 肯特, zhou: 不列顛, seat: "Durovernum", anchors: ["Durobrivae"]}
+  - {id: rome.camulodunum, name: 科爾切斯特, zhou: 不列顛, seat: "Camulodunum"}
+  - {id: rome.iceni, name: 愛西尼, zhou: 不列顛, seat: "Venta", anchors: ["Durovigutum"]}
+  - {id: rome.noviomagus-regni, name: 奇切斯特, zhou: 不列顛, seat: "Noviomagus", anchors: ["Calleva", "Venta 2"]}
+  - {id: rome.durnovaria, name: 多切斯特, zhou: 不列顛, seat: "Durnovaria", anchors: ["Aquae Sulis"]}
+  - {id: rome.isca-dumnoniorum, name: 德文與康瓦爾, zhou: 不列顛, seat: "Isca", anchors: ["Nemetostatio", "Tregony"]}
+  - {id: rome.corinium, name: 賽倫塞斯特, zhou: 不列顛, seat: "Corinium", anchors: ["Glevum"]}
+  - {id: rome.silures, name: 南威爾斯, zhou: 不列顛, seat: "Isca 2", anchors: ["Moridunum"]}
+  - {id: rome.ordovices, name: 北威爾斯, zhou: 不列顛, seat: "Segontium", anchors: ["Mediomanum"]}
+  - {id: rome.viroconium, name: 羅克斯特, zhou: 不列顛, seat: "Viroconium"}
+  - {id: rome.ratae, name: 萊斯特, zhou: 不列顛, seat: "Ratae", anchors: ["Manduessedum"]}
+  - {id: rome.lindum, name: 林肯, zhou: 不列顛, seat: "Lindum", anchors: ["Durobrivae 2"]}
+  - {id: rome.deva, name: 切斯特, zhou: 不列顛, seat: "Deva", anchors: ["Mamucium"]}
+  - {id: rome.eburacum, name: 約克, zhou: 不列顛, seat: "Eburacum", anchors: ["Isurium", "Petuaria"]}
+  - {id: rome.hadrians-wall, name: 哈德良長城, zhou: 不列顛, seat: "Luguvalium", anchors: ["Vindolanda", "Pons Aelius"]}
+  - {id: rome.lowlands, name: 蘇格蘭低地, zhou: 不列顛, seat: "Trimontium", anchors: ["Castledykes", "Glenlochar"]}
+  - {id: rome.caledonia, name: 喀里多尼亞, zhou: 不列顛, seat: "Pinnata Castra", anchors: ["Inverness", "Aberdeen", "Argyll", "Sutherland"]}
+  - {id: rome.hibernia-n, name: 北伊韋尼亞, zhou: 不列顛, seat: "Emain Macha", anchors: ["Cruachan"]}
+  - {id: rome.hibernia-s, name: 南伊韋尼亞, zhou: 不列顛, seat: "Tara", anchors: ["Cashel", "Cork"]}
+  # 阿爾卑斯與多瑙河
+  - {id: rome.curia, name: 庫爾, zhou: 阿爾卑斯與多瑙河, seat: "Curia", anchors: ["Brigantium"]}
+  - {id: rome.raetia, name: 雷提亞, zhou: 阿爾卑斯與多瑙河, seat: "Augusta Vindelicum", anchors: ["Cambodunum", "Veldidena"]}
+  - {id: rome.castra-regina, name: 雷根斯堡, zhou: 阿爾卑斯與多瑙河, seat: "Castra Regina", anchors: ["Sorviodurum"]}
+  - {id: rome.noricum, name: 諾里庫姆, zhou: 阿爾卑斯與多瑙河, seat: "Virunum", anchors: ["Teurnia", "Flavia Solva"]}
+  - {id: rome.iuvavum, name: 薩爾斯堡, zhou: 阿爾卑斯與多瑙河, seat: "Iuvavum", anchors: ["Ovilava", "Lauriacum"]}
+  - {id: rome.emona, name: 盧比安納, zhou: 阿爾卑斯與多瑙河, seat: "Emona", anchors: ["Celeia"]}
+  - {id: rome.carnuntum, name: 維也納, zhou: 阿爾卑斯與多瑙河, seat: "Vindobona", anchors: ["Carnuntum"]}
+  - {id: rome.savaria, name: 松博特海伊, zhou: 阿爾卑斯與多瑙河, seat: "Savaria", anchors: ["Arrabona", "Poetovio"]}
+  - {id: rome.aquincum, name: 布達佩斯, zhou: 阿爾卑斯與多瑙河, seat: "Aquincum", anchors: ["Gorsium", "Brigetio"]}
+  - {id: rome.sopianae, name: 佩奇, zhou: 阿爾卑斯與多瑙河, seat: "Sopianae", anchors: ["Mogentiana"]}
+  - {id: rome.siscia, name: 錫薩克, zhou: 阿爾卑斯與多瑙河, seat: "Siscia", anchors: ["Andautonia"]}
+  - {id: rome.sirmium, name: 西爾米烏姆, zhou: 阿爾卑斯與多瑙河, seat: "Sirmium", anchors: ["Mursa", "Cibalae"]}
+  - {id: rome.iader, name: 札達爾, zhou: 阿爾卑斯與多瑙河, seat: "Iader", anchors: ["Senia"]}
+  - {id: rome.salona, name: 薩洛納, zhou: 阿爾卑斯與多瑙河, seat: "Salona", anchors: ["Delminium"]}
+  - {id: rome.narona, name: 納羅納, zhou: 阿爾卑斯與多瑙河, seat: "Narona", anchors: ["Epidaurum"]}
+  - {id: rome.dalmatia-interior, name: 內達爾馬提亞, zhou: 阿爾卑斯與多瑙河, seat: "Domavia", anchors: ["Sarajevo", "Salviae", "Baloie"]}
+  - {id: rome.doclea, name: 多克萊亞, zhou: 阿爾卑斯與多瑙河, seat: "Doclea", anchors: ["Scodra"]}
+  - {id: rome.singidunum, name: 貝爾格勒, zhou: 阿爾卑斯與多瑙河, seat: "Singidunum", anchors: ["Viminacium"]}
+  - {id: rome.municipium-s, name: 西莫西亞, zhou: 阿爾卑斯與多瑙河, seat: "Municipium S", anchors: ["Ulpiana"]}
+  - {id: rome.naissus, name: 尼什, zhou: 阿爾卑斯與多瑙河, seat: "Naissus", anchors: ["Horreum Margi"]}
+  - {id: rome.scupi, name: 史高比耶, zhou: 阿爾卑斯與多瑙河, seat: "Scupi"}
+  - {id: rome.ratiaria, name: 拉提亞里亞, zhou: 阿爾卑斯與多瑙河, seat: "Ratiaria", anchors: ["Bononia"]}
+  - {id: rome.serdica, name: 索非亞, zhou: 阿爾卑斯與多瑙河, seat: "Serdica", anchors: ["Pautalia"]}
+  - {id: rome.oescus, name: 埃斯庫斯, zhou: 阿爾卑斯與多瑙河, seat: "Oescus", anchors: ["Novae", "Melta"]}
+  - {id: rome.nicopolis-istrum, name: 尼科波利斯, zhou: 阿爾卑斯與多瑙河, seat: "Nicopolis ad Istrum", anchors: ["Abritus"]}
+  - {id: rome.durostorum, name: 杜羅斯托魯姆, zhou: 阿爾卑斯與多瑙河, seat: "Durostorum"}
+  - {id: rome.marcianopolis, name: 瓦爾納, zhou: 阿爾卑斯與多瑙河, seat: "Odessus", anchors: ["Marcianopolis"]}
+  - {id: rome.tomis, name: 托米斯, zhou: 阿爾卑斯與多瑙河, seat: "Tomis", anchors: ["Histria", "Troesmis"]}
+  # 達契亞
+  - {id: rome.sarmizegetusa, name: 達契亞山地, zhou: 達契亞, seat: "Sarmizegetusa", anchors: ["Tibiscum"]}
+  - {id: rome.apulum, name: 阿普魯姆, zhou: 達契亞, seat: "Apulum", anchors: ["Potaissa"]}
+  - {id: rome.napoca, name: 納波卡, zhou: 達契亞, seat: "Napoca", anchors: ["Porolissum"]}
+  - {id: rome.brasov, name: 東達契亞, zhou: 達契亞, seat: "Angustia", anchors: ["Cumidava"]}
+  - {id: rome.drobeta, name: 下達契亞, zhou: 達契亞, seat: "Drobeta", anchors: ["Romula"]}
+  - {id: rome.wallachia, name: 瓦拉幾亞平原, zhou: 達契亞, seat: "Bucharest", anchors: ["Buzau", "Calarasi", "Giurgiu", "Braila"]}
+  - {id: rome.carpi, name: 卡爾皮, zhou: 達契亞, seat: "Piroboridava", anchors: ["Iasi"]}
+  # 馬其頓與伊庇魯斯
+  - {id: rome.dyrrachium, name: 迪拉奇烏姆, zhou: 馬其頓與伊庇魯斯, seat: "Dyrrachium", anchors: ["Apollonia"]}
+  - {id: rome.buthrotum, name: 伊庇魯斯, zhou: 馬其頓與伊庇魯斯, seat: "Buthrotum", anchors: ["Dodona", "Corcyra"]}
+  - {id: rome.nicopolis-epirus, name: 亞克興, zhou: 馬其頓與伊庇魯斯, seat: "Nicopolis", anchors: ["Actium"]}
+  - {id: rome.lychnidus, name: 奧赫里德, zhou: 馬其頓與伊庇魯斯, seat: "Lychnidus", anchors: ["Heraclea"]}
+  - {id: rome.stobi, name: 斯托比, zhou: 馬其頓與伊庇魯斯, seat: "Stobi"}
+  - {id: rome.pella, name: 佩拉, zhou: 馬其頓與伊庇魯斯, seat: "Pella", anchors: ["Beroia", "Edessa"]}
+  - {id: rome.thessalonica, name: 塞薩洛尼基, zhou: 馬其頓與伊庇魯斯, seat: "Thessalonica", anchors: ["Potidaea"]}
+  - {id: rome.philippi, name: 腓立比, zhou: 馬其頓與伊庇魯斯, seat: "Philippi", anchors: ["Amphipolis"]}
+  - {id: rome.larissa, name: 色薩利, zhou: 馬其頓與伊庇魯斯, seat: "Larisa", anchors: ["Pharsalus", "Demetrias", "Tricca"]}
+  # 希臘
+  - {id: rome.aetolia, name: 埃托利亞, zhou: 希臘, seat: "Naupactus", anchors: ["Thermum"]}
+  - {id: rome.delphi, name: 德爾菲, zhou: 希臘, seat: "Delphi", anchors: ["Lamia"]}
+  - {id: rome.boeotia, name: 底比斯與尤比亞, zhou: 希臘, seat: "Thebae", anchors: ["Chalcis", "Carystus"]}
+  - {id: rome.athenae, name: 雅典, zhou: 希臘, seat: "Athenae"}
+  - {id: rome.corinthus, name: 科林斯, zhou: 希臘, seat: "Corinthus", anchors: ["Argos"]}
+  - {id: rome.achaia, name: 亞該亞, zhou: 希臘, seat: "Patrae", anchors: ["Elis", "Olympia"]}
+  - {id: rome.sparta, name: 斯巴達, zhou: 希臘, seat: "Sparta", anchors: ["Megalopolis", "Messene"]}
+  - {id: rome.cyclades, name: 基克拉澤斯群島, zhou: 希臘, seat: "Naxos", anchors: ["Paros", "Andros"]}
+  - {id: rome.creta, name: 克里特, zhou: 希臘, seat: "Gortyna", anchors: ["Cnossus", "Cydonia"]}
+  # 色雷斯
+  - {id: rome.philippopolis, name: 普羅夫迪夫, zhou: 色雷斯, seat: "Philippopolis", anchors: ["Augusta Traiana"]}
+  - {id: rome.hadrianopolis, name: 阿德里安堡, zhou: 色雷斯, seat: "Hadrianopolis"}
+  - {id: rome.anchialus, name: 布爾加斯, zhou: 色雷斯, seat: "Anchialus", anchors: ["Apollonia"]}
+  - {id: rome.aenus, name: 愛琴海北岸, zhou: 色雷斯, seat: "Aenus", anchors: ["Abdera", "Maroneia"]}
+  - {id: rome.perinthus, name: 佩林托斯, zhou: 色雷斯, seat: "Perinthus", anchors: ["Callipolis"]}
+  - {id: rome.byzantium, name: 拜占庭（君士坦丁堡）, zhou: 色雷斯, seat: "Byzantium", anchors: ["Selymbria"]}
+  # 小亞細亞
+  - {id: rome.ilium, name: 特洛伊, zhou: 小亞細亞, seat: "Ilium", anchors: ["Assos"]}
+  - {id: rome.cyzicus, name: 庫濟庫斯, zhou: 小亞細亞, seat: "Cyzicus", anchors: ["Miletopolis"]}
+  - {id: rome.pergamum, name: 佩加蒙, zhou: 小亞細亞, seat: "Pergamum", anchors: ["Mytilene"]}
+  - {id: rome.sardis, name: 薩第斯, zhou: 小亞細亞, seat: "Sardis", anchors: ["Iulia Gordos", "Philadelphia"]}
+  - {id: rome.ephesus, name: 以弗所, zhou: 小亞細亞, seat: "Ephesus", anchors: ["Smyrna", "Chios", "Samos"]}
+  - {id: rome.miletus, name: 米利都, zhou: 小亞細亞, seat: "Miletus", anchors: ["Halicarnassus", "Mylasa"]}
+  - {id: rome.rhodus, name: 羅德島, zhou: 小亞細亞, seat: "Rhodos", anchors: ["Lindos"]}
+  - {id: rome.laodicea-lycus, name: 老底嘉, zhou: 小亞細亞, seat: "Laodicea", anchors: ["Aphrodisias", "Cibyra"]}
+  - {id: rome.synnada, name: 弗里吉亞, zhou: 小亞細亞, seat: "Synnada", anchors: ["Aezani"]}
+  - {id: rome.dorylaeum, name: 多里萊烏姆, zhou: 小亞細亞, seat: "Dorylaeum", anchors: ["Cotiaeum"]}
+  - {id: rome.nicomedia, name: 尼科米底亞, zhou: 小亞細亞, seat: "Nicomedia", anchors: ["Nicaea", "Prusa"]}
+  - {id: rome.heraclea-pontica, name: 比提尼亞海岸, zhou: 小亞細亞, seat: "Heraclea", anchors: ["Claudiopolis"]}
+  - {id: rome.paphlagonia, name: 帕夫拉戈尼亞, zhou: 小亞細亞, seat: "Amastris", anchors: ["Gangra", "Pompeiopolis"]}
+  - {id: rome.sinope, name: 錫諾普, zhou: 小亞細亞, seat: "Sinope"}
+  - {id: rome.ancyra, name: 加拉提亞, zhou: 小亞細亞, seat: "Ancyra", anchors: ["Pessinus", "Tavium"]}
+  - {id: rome.iconium, name: 利考尼亞, zhou: 小亞細亞, seat: "Iconium", anchors: ["Laodicea Combusta", "Laranda"]}
+  - {id: rome.antiochia-pisidia, name: 皮西迪亞, zhou: 小亞細亞, seat: "Antiochia", anchors: ["Sagalassus"]}
+  - {id: rome.lycia, name: 利西亞, zhou: 小亞細亞, seat: "Xanthus", anchors: ["Myra", "Oenoanda"]}
+  - {id: rome.pamphylia, name: 潘菲利亞, zhou: 小亞細亞, seat: "Perge", anchors: ["Side"]}
+  - {id: rome.cilicia-aspera, name: 山地奇里乞亞, zhou: 小亞細亞, seat: "Seleucia", anchors: ["Anemurium"]}
+  - {id: rome.cilicia, name: 奇里乞亞, zhou: 小亞細亞, seat: "Tarsus", anchors: ["Anazarbus", "Issus"]}
+  - {id: rome.tyana, name: 提亞納, zhou: 小亞細亞, seat: "Tyana", anchors: ["Archelais"]}
+  - {id: rome.cappadocia, name: 卡帕多奇亞, zhou: 小亞細亞, seat: "Caesarea", anchors: ["Comana"]}
+  - {id: rome.sebastea, name: 塞巴斯提亞, zhou: 小亞細亞, seat: "Sebasteia"}
+  - {id: rome.amasea, name: 本都, zhou: 小亞細亞, seat: "Amaseia", anchors: ["Zela", "Neocaesarea"]}
+  - {id: rome.amisus, name: 阿米蘇斯, zhou: 小亞細亞, seat: "Amisos"}
+  - {id: rome.trapezus, name: 特拉比松, zhou: 小亞細亞, seat: "Trapezus", anchors: ["Cerasus"]}
+  - {id: rome.melitene, name: 梅利泰內, zhou: 小亞細亞, seat: "Melitene", anchors: ["Arabissus"]}
+  - {id: rome.salamis, name: 塞浦路斯, zhou: 小亞細亞, seat: "Salamis", anchors: ["Paphos", "Amathus"]}
+  # 敘利亞
+  - {id: rome.antiochia, name: 安條克, zhou: 敘利亞, seat: "Antiochia", anchors: ["Seleucia Pieria"]}
+  - {id: rome.commagene, name: 科馬基尼, zhou: 敘利亞, seat: "Samosata", anchors: ["Zeugma", "Germanicea"]}
+  - {id: rome.beroea, name: 阿勒坡, zhou: 敘利亞, seat: "Beroea", anchors: ["Cyrrhus", "Hierapolis"]}
+  - {id: rome.apamea, name: 阿帕梅亞, zhou: 敘利亞, seat: "Apamea", anchors: ["Laodicea", "Epiphania"]}
+  - {id: rome.emesa, name: 埃梅薩, zhou: 敘利亞, seat: "Emesa", anchors: ["Heliopolis"]}
+  - {id: rome.phoenice, name: 腓尼基, zhou: 敘利亞, seat: "Tyrus", anchors: ["Berytus", "Tripolis"]}
+  - {id: rome.damascus, name: 大馬士革, zhou: 敘利亞, seat: "Damascus", anchors: ["Nazala"]}
+  - {id: rome.palmyra, name: 帕米拉, zhou: 敘利亞, seat: "Palmyra", anchors: ["Resapha"]}
+  - {id: rome.dura, name: 杜拉, zhou: 敘利亞, seat: "Dura", anchors: ["Circesium", "Callinicum"]}
+  # 猶太與阿拉伯
+  - {id: rome.galilaea, name: 加利利, zhou: 猶太與阿拉伯, seat: "Tiberias", anchors: ["Sepphoris"]}
+  - {id: rome.caesarea-judaea, name: 凱撒利亞, zhou: 猶太與阿拉伯, seat: "Caesarea", anchors: ["Samaria"]}
+  - {id: rome.hierosolyma, name: 耶路撒冷, zhou: 猶太與阿拉伯, seat: "Hierosolyma", anchors: ["Hebron"]}
+  - {id: rome.gaza, name: 加薩, zhou: 猶太與阿拉伯, seat: "Gaza", anchors: ["Elusa", "Rhinocorura"]}
+  - {id: rome.bostra, name: 博斯特拉, zhou: 猶太與阿拉伯, seat: "Bostra", anchors: ["Philadelphia", "Azraq"]}
+  - {id: rome.petra, name: 佩特拉, zhou: 猶太與阿拉伯, seat: "Petra", anchors: ["Aila", "Zoara"]}
+  - {id: rome.hegra, name: 漢志北部, zhou: 猶太與阿拉伯, seat: "Hegra", anchors: ["Tabuk"]}
+  - {id: rome.sinai, name: 西奈, zhou: 猶太與阿拉伯, seat: "Pharan", anchors: ["Clysma"]}
+  # 亞美尼亞與高加索
+  - {id: rome.armenia-minor, name: 小亞美尼亞, zhou: 亞美尼亞與高加索, seat: "Satala", anchors: ["Nicopolis"]}
+  - {id: rome.theodosiopolis, name: 上亞美尼亞, zhou: 亞美尼亞與高加索, seat: "Theodosiopolis", anchors: ["Kars"]}
+  - {id: rome.sophene, name: 索菲尼, zhou: 亞美尼亞與高加索, seat: "Arsamosata", anchors: ["Amida"]}
+  - {id: rome.tigranocerta, name: 提格拉諾塞塔, zhou: 亞美尼亞與高加索, seat: "Tigranocerta", anchors: ["Bitlis"]}
+  - {id: rome.artaxata, name: 阿爾塔沙特, zhou: 亞美尼亞與高加索, seat: "Artaxata", anchors: ["Nakhchivan"]}
+  - {id: rome.van, name: 凡湖, zhou: 亞美尼亞與高加索, seat: "Van", anchors: ["Manzikert"]}
+  - {id: rome.colchis, name: 科爾基斯, zhou: 亞美尼亞與高加索, seat: "Phasis", anchors: ["Archaeopolis", "Dioscurias"]}
+  - {id: rome.iberia, name: 高加索伊比利亞, zhou: 亞美尼亞與高加索, seat: "Harmozica", anchors: ["Gori", "Borjomi"]}
+  - {id: rome.albania, name: 高加索阿爾巴尼亞, zhou: 亞美尼亞與高加索, seat: "Kabalaka", anchors: ["Barda", "Sheki"]}
+  - {id: rome.caspian-gates, name: 裏海西岸, zhou: 亞美尼亞與高加索, seat: "Derbent", anchors: ["Baku"]}
+  # 美索不達米亞與波斯
+  - {id: rome.osroene, name: 奧斯若恩, zhou: 美索不達米亞與波斯, seat: "Edessa", anchors: ["Carrhae"]}
+  - {id: rome.nisibis, name: 尼西比斯, zhou: 美索不達米亞與波斯, seat: "Nisibis", anchors: ["Dara"]}
+  - {id: rome.singara, name: 辛賈爾, zhou: 美索不達米亞與波斯, seat: "Singara", anchors: ["Hatra"]}
+  - {id: rome.adiabene, name: 阿迪亞貝納, zhou: 美索不達米亞與波斯, seat: "Arbela", anchors: ["Nineveh", "Kirkuk"]}
+  - {id: rome.anatha, name: 幼發拉底河中游, zhou: 美索不達米亞與波斯, seat: "Anatha", anchors: ["Hit"]}
+  - {id: rome.ctesiphon, name: 泰西封, zhou: 美索不達米亞與波斯, seat: "Ctesiphon", anchors: ["Seleucia"]}
+  - {id: rome.babylon, name: 巴比倫, zhou: 美索不達米亞與波斯, seat: "Babylon", anchors: ["Nippur"]}
+  - {id: rome.hira, name: 希拉, zhou: 美索不達米亞與波斯, seat: "Hira"}
+  - {id: rome.uruk, name: 烏魯克, zhou: 美索不達米亞與波斯, seat: "Uruk"}
+  - {id: rome.charax, name: 波斯灣口, zhou: 美索不達米亞與波斯, seat: "Charax", anchors: ["Susa"]}
+  - {id: rome.atropatene, name: 阿特羅帕特尼, zhou: 美索不達米亞與波斯, seat: "Tabriz", anchors: ["Takht-i Suleiman"]}
+  - {id: rome.media, name: 米底, zhou: 美索不達米亞與波斯, seat: "Ecbatana", anchors: ["Kermanshah"]}
+  # 埃及
+  - {id: rome.alexandria, name: 亞歷山卓, zhou: 埃及, seat: "Alexandria", anchors: ["Canopus"]}
+  - {id: rome.delta, name: 尼羅河三角洲, zhou: 埃及, seat: "Athribis", anchors: ["Tanis", "Sais"]}
+  - {id: rome.pelusium, name: 佩魯西翁, zhou: 埃及, seat: "Pelusium"}
+  - {id: rome.memphis, name: 孟菲斯, zhou: 埃及, seat: "Memphis", anchors: ["Babylon"]}
+  - {id: rome.arsinoe, name: 法雍, zhou: 埃及, seat: "Arsinoe", anchors: ["Oxyrhynchus"]}
+  - {id: rome.hermopolis, name: 赫爾莫波利斯, zhou: 埃及, seat: "Hermopolis", anchors: ["Lycopolis"]}
+  - {id: rome.ptolemais, name: 托勒密城, zhou: 埃及, seat: "Ptolemais"}
+  - {id: rome.thebae-egypt, name: 埃及底比斯, zhou: 埃及, seat: "Thebae", anchors: ["Coptos"]}
+  - {id: rome.syene, name: 亞斯文, zhou: 埃及, seat: "Syene", anchors: ["Apollonopolis"]}
+  - {id: rome.berenice-red-sea, name: 紅海港口, zhou: 埃及, seat: "Berenice", anchors: ["Myos Hormos", "Mons Claudianus"]}
+  - {id: rome.siwa, name: 錫瓦綠洲, zhou: 埃及, seat: "Ammon", anchors: ["Bahariya"]}
+  - {id: rome.oasis, name: 大綠洲, zhou: 埃及, seat: "Hibis", anchors: ["Trimithis"]}
+  - {id: rome.paraetonium, name: 馬特魯, zhou: 埃及, seat: "Paraetonium", anchors: ["Marmarica"]}
+  # 昔蘭尼加與的黎波里
+  - {id: rome.cyrene, name: 昔蘭尼, zhou: 昔蘭尼加與的黎波里, seat: "Cyrene", anchors: ["Darnis"]}
+  - {id: rome.berenice-cyrenaica, name: 班加西, zhou: 昔蘭尼加與的黎波里, seat: "Berenice", anchors: ["Boreum"]}
+  - {id: rome.syrtis, name: 大錫爾特灣, zhou: 昔蘭尼加與的黎波里, seat: "Macomades", anchors: ["Ras Lanuf"]}
+  - {id: rome.leptis, name: 大萊普提斯, zhou: 昔蘭尼加與的黎波里, seat: "Lepcis Magna", anchors: ["Oea"]}
+  - {id: rome.gheriat, name: 的黎波里邊境, zhou: 昔蘭尼加與的黎波里, seat: "Gholaia", anchors: ["Cidamus", "Gheriat"]}
+  - {id: rome.garama, name: 加拉曼特, zhou: 昔蘭尼加與的黎波里, seat: "Garama", anchors: ["Murzuq"]}
+  # 北非
+  - {id: rome.carthago, name: 迦太基, zhou: 北非, seat: "Carthago", anchors: ["Neapolis"]}
+  - {id: rome.utica, name: 烏提卡, zhou: 北非, seat: "Utica", anchors: ["Hippo Diarrhytus", "Thabraca"]}
+  - {id: rome.hadrumetum, name: 蘇塞, zhou: 北非, seat: "Hadrumetum", anchors: ["Thysdrus"]}
+  - {id: rome.zama, name: 札馬, zhou: 北非, seat: "Zama", anchors: ["Sicca", "Sufetula"]}
+  - {id: rome.tacape, name: 加貝斯, zhou: 北非, seat: "Tacapae", anchors: ["Gigthis"]}
+  - {id: rome.capsa, name: 加夫薩, zhou: 北非, seat: "Capsa", anchors: ["Thelepte", "Nepte"]}
+  # 努米底亞與茅利塔尼亞
+  - {id: rome.hippo, name: 希波, zhou: 努米底亞與茅利塔尼亞, seat: "Hippo Regius", anchors: ["Calama"]}
+  - {id: rome.theveste, name: 特貝薩, zhou: 努米底亞與茅利塔尼亞, seat: "Theveste", anchors: ["Madauros"]}
+  - {id: rome.cirta, name: 錫爾塔, zhou: 努米底亞與茅利塔尼亞, seat: "Cirta", anchors: ["Rusicade"]}
+  - {id: rome.lambaesis, name: 蘭巴埃西斯, zhou: 努米底亞與茅利塔尼亞, seat: "Lambaesis", anchors: ["Vescera", "Gemellae"]}
+  - {id: rome.sitifis, name: 塞提夫, zhou: 努米底亞與茅利塔尼亞, seat: "Sitifis", anchors: ["Saldae"]}
+  - {id: rome.auzia, name: 奧齊亞, zhou: 努米底亞與茅利塔尼亞, seat: "Auzia", anchors: ["Icosium"]}
+  - {id: rome.caesarea-mauretania, name: 茅利塔尼亞凱撒利亞, zhou: 努米底亞與茅利塔尼亞, seat: "Caesarea", anchors: ["Cartennae", "Oppidum Novum"]}
+  - {id: rome.portus-magnus, name: 奧蘭, zhou: 努米底亞與茅利塔尼亞, seat: "Portus Magnus", anchors: ["Tasaccora"]}
+  - {id: rome.pomaria, name: 特萊姆森, zhou: 努米底亞與茅利塔尼亞, seat: "Pomaria", anchors: ["Altava"]}
+  - {id: rome.gaetulia, name: 蓋圖利亞高原, zhou: 努米底亞與茅利塔尼亞, seat: "Castellum Dimmidi", anchors: ["El Bayadh", "Ain Sefra"]}
+  - {id: rome.rusaddir, name: 梅利利亞, zhou: 努米底亞與茅利塔尼亞, seat: "Rusaddir", anchors: ["Taza"]}
+  - {id: rome.tingis, name: 丹吉爾, zhou: 努米底亞與茅利塔尼亞, seat: "Tingis", anchors: ["Lixus"]}
+  - {id: rome.volubilis, name: 沃呂比利斯, zhou: 努米底亞與茅利塔尼亞, seat: "Volubilis", anchors: ["Sala"]}
+  - {id: rome.atlas, name: 亞特拉斯山區, zhou: 努米底亞與茅利塔尼亞, seat: "Marrakesh", anchors: ["Mogador", "Figuig"]}
+  # 日耳曼尼亞
+  - {id: rome.frisii, name: 弗里西, zhou: 日耳曼尼亞, seat: "Leeuwarden", anchors: ["Groningen"]}
+  - {id: rome.chauci, name: 考契, zhou: 日耳曼尼亞, seat: "Bremen", anchors: ["Oldenburg"]}
+  - {id: rome.bructeri, name: 條頓堡森林, zhou: 日耳曼尼亞, seat: "Kalkriese", anchors: ["Haltern", "Paderborn", "Munster"]}
+  - {id: rome.sugambri, name: 蘇甘布里, zhou: 日耳曼尼亞, seat: "Essen", anchors: ["Siegen", "Remscheid"]}
+  - {id: rome.cherusci, name: 凱魯斯奇, zhou: 日耳曼尼亞, seat: "Hildesheim", anchors: ["Göttingen"]}
+  - {id: rome.chatti, name: 卡蒂, zhou: 日耳曼尼亞, seat: "Fritzlar", anchors: ["Giessen", "Fulda", "Limburg"]}
+  - {id: rome.hermunduri, name: 赫蒙杜里, zhou: 日耳曼尼亞, seat: "Erfurt", anchors: ["Bamberg", "Leipzig", "Nuremberg"]}
+  - {id: rome.langobardi, name: 倫巴底, zhou: 日耳曼尼亞, seat: "Lüneburg", anchors: ["Magdeburg"]}
+  - {id: rome.saxones, name: 薩克森人, zhou: 日耳曼尼亞, seat: "Schleswig", anchors: ["Lübeck"]}
+  - {id: rome.cimbri, name: 辛布里, zhou: 日耳曼尼亞, seat: "Aarhus", anchors: ["Aalborg", "Ribe"]}
+  - {id: rome.danube-isles, name: 丹麥諸島, zhou: 日耳曼尼亞, seat: "Odense", anchors: ["Roskilde"]}
+  - {id: rome.semnones, name: 塞姆諾內斯, zhou: 日耳曼尼亞, seat: "Berlin", anchors: ["Neubrandenburg"]}
+  - {id: rome.marcomanni, name: 馬科曼尼（波希米亞）, zhou: 日耳曼尼亞, seat: "Prague", anchors: ["Pilsen", "Hradec", "Budweis", "Cham", "Krumau"]}
+  - {id: rome.quadi, name: 夸迪, zhou: 日耳曼尼亞, seat: "Brno", anchors: ["Nitra", "Olomouc", "Weinviertel", "Trnava", "Levice"]}
+  - {id: rome.silingi, name: 汪達爾（西利西亞）, zhou: 日耳曼尼亞, seat: "Wroclaw", anchors: ["Lubusz"]}
+  - {id: rome.burgundiones, name: 勃艮第, zhou: 日耳曼尼亞, seat: "Poznan", anchors: ["Bydgoszcz"]}
+  - {id: rome.rugii, name: 魯吉, zhou: 日耳曼尼亞, seat: "Kolobrzeg", anchors: ["Slupsk"]}
+  - {id: rome.gothones, name: 哥德（維斯瓦河口）, zhou: 日耳曼尼亞, seat: "Elblag", anchors: ["Torun"]}
+  - {id: rome.lugii, name: 盧吉, zhou: 日耳曼尼亞, seat: "Lodz", anchors: ["Krakow"]}
+  - {id: rome.venedi, name: 維內蒂, zhou: 日耳曼尼亞, seat: "Warsaw", anchors: ["Lublin"]}
+  - {id: rome.aestii, name: 埃斯蒂, zhou: 日耳曼尼亞, seat: "Königsberg", anchors: ["Kaunas"]}
+  # 多瑙河以北與黑海北岸
+  - {id: rome.iazyges, name: 雅濟吉斯, zhou: 多瑙河以北與黑海北岸, seat: "Szeged", anchors: ["Szolnok", "Debrecen", "Godollo", "Kecskemet", "Baja", "Subotica", "Banat"]}
+  - {id: rome.costoboci, name: 科斯托博西, zhou: 多瑙河以北與黑海北岸, seat: "Lviv", anchors: ["Chernivtsi", "Kosice"]}
+  - {id: rome.tyras, name: 提拉斯, zhou: 多瑙河以北與黑海北岸, seat: "Tyras", anchors: ["Chisinau"]}
+  - {id: rome.olbia-pontica, name: 奧爾比亞, zhou: 多瑙河以北與黑海北岸, seat: "Olbia", anchors: ["Kryvyi Rih"]}
+  - {id: rome.chersonesus, name: 克索尼索斯, zhou: 多瑙河以北與黑海北岸, seat: "Chersonesus", anchors: ["Neapolis Scythica"]}
+  - {id: rome.bosporus, name: 博斯普魯斯, zhou: 多瑙河以北與黑海北岸, seat: "Panticapaeum", anchors: ["Theodosia", "Phanagoria"]}
+  - {id: rome.tanais, name: 塔奈斯, zhou: 多瑙河以北與黑海北岸, seat: "Tanais", anchors: ["Mariupol"]}
+  - {id: rome.maeotae, name: 庫班, zhou: 多瑙河以北與黑海北岸, seat: "Gorgippia", anchors: ["Krasnodar"]}
+  - {id: rome.roxolani, name: 羅克索拉尼, zhou: 多瑙河以北與黑海北岸, seat: "Zaporizhzhia", anchors: ["Kharkiv"]}
+  - {id: rome.goths-dnieper, name: 聶伯河中游, zhou: 多瑙河以北與黑海北岸, seat: "Kyiv", anchors: ["Uman", "Zhytomyr", "Poltava"]}
+  - {id: rome.alani, name: 阿蘭, zhou: 多瑙河以北與黑海北岸, seat: "Stavropol", anchors: ["Vladikavkaz", "Elista"]}
+# 留白點：沙漠裡的種子，擋住旁邊的格子往裡長，自己不成格（只露出地色）
+blanks:
+  - [40.6, 32.9]
+  - [41.6, 32.1]
+  - [42.6, 32.9]
+  - [42.9, 31.4]
+  - [43.6, 30.6]
+  - [39.2, 33.3]
+  - [38.4, 32.3]
+  - [39.6, 31.5]
+  - [37.9, 30.9]
+  - [44.9, 30.2]
+  - [46.2, 29.6]
+  - [38.3, 29.6]
+  - [21.6, 31.4]
+  - [20.9, 30.5]
+  - [23.0, 31.5]
+  - [22.2, 30.6]
+  - [24.4, 30.6]
+  - [17.4, 29.8]
+  - [18.9, 29.5]
+  - [16.0, 30.0]
+  - [10.0, 32.4]
+  - [9.0, 32.9]
+  - [11.6, 31.7]
+  - [8.6, 33.0]
+  - [7.3, 33.2]
+  - [5.6, 33.6]
+  - [13.0, 31.2]
+  - [32.8, 27.9]

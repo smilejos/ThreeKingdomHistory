@@ -1,0 +1,729 @@
+events:
+  - id: eu.843-verdun
+    title: 凡爾登條約三分帝國
+    type: alliance
+    start: 843-08
+    place: eu.verdun
+    importance: 1
+    sides:
+      - polity: eu.france
+        leaders:
+          - 禿頭查理
+      - polity: eu.east-frank
+        leaders:
+          - 日耳曼人路易
+      - polity: eu.middle-frank
+        leaders:
+          - 洛泰爾一世
+    kid: 查理曼的三個孫子結束爭位戰，分掌帝國的西部、東部和中部。洛泰爾保留皇帝稱號。
+    sources:
+      - 《聖貝爾坦編年史》843 年條
+      - 《富爾達編年史》843 年條
+    status: draft
+  - id: eu.845-paris-raid
+    title: 維京船隊沿塞納河進攻巴黎
+    type: siege
+    start: ~845-03
+    place: eu.paris
+    importance: 2
+    sides:
+      - name: 維京人
+      - polity: eu.france
+    kid: 北歐船隊沿塞納河攻入巴黎。禿頭查理付了一筆錢，船隊才離開。
+    detail: 圍攻在復活節前後，月分取近似。史料無法認定首領就是傳說的拉格納。
+    sources:
+      - 《聖貝爾坦編年史》845 年條
+    status: draft
+    routes:
+      - polity: eu.norse-voyagers
+        kind: naval
+        path:
+          - - 0.16
+            - 49.48
+          - - 0.8
+            - 49.44
+          - - 1.1
+            - 49.43
+          - - 1.5
+            - 49.2
+          - - 1.72
+            - 49
+          - eu.paris
+        start: ~845-03
+        end: ~845-03
+        label: 沿塞納河
+  - id: eu.845-ballon
+    title: 巴隆戰役
+    type: battle
+    start: 845-11-22
+    place: eu.ballon
+    importance: 2
+    sides:
+      - polity: eu.brittany
+      - polity: eu.france
+    winner: eu.brittany
+    kid: 布列塔尼領袖諾米諾埃打退法蘭克國王查理的軍隊，布列塔尼因此能繼續由本地領袖治理。
+    detail: 日期依戰事紀年，戰地在雷東附近，精確位置不明。
+    sources:
+      - 《聖貝爾坦編年史》845 年條
+    status: draft
+  - id: eu.855-prum
+    title: 洛泰爾分地給三個兒子
+    type: politics
+    start: ~855-09
+    place: eu.prum
+    importance: 2
+    sides:
+      - polity: eu.middle-frank
+      - polity: eu.lotharingia
+      - polity: eu.italy-carolingian
+      - polity: eu.lower-burgundy
+    kid: 洛泰爾退下王位，把中法蘭克分給三個兒子。義大利、洛泰林吉亞和普羅旺斯各有了自己的統治者。
+    sources:
+      - 《聖貝爾坦編年史》855 年條
+      - 普呂姆的雷吉諾《編年史》855 年條
+    status: draft
+  - id: eu.865-boris
+    title: 保加利亞的鮑里斯接受洗禮
+    type: politics
+    start: ~865-07
+    place: eu.pliska
+    importance: 2
+    sides:
+      - polity: eu.bulgaria-first
+      - polity: eu.east-rome
+    kid: 鮑里斯與東羅馬往來後受洗，又向羅馬教宗詢問怎樣在國內設立教會。新信仰在各地逐步推展。
+    detail: 通常定於 864 或 865 年，鮑里斯要求改宗，引起部分貴族反抗。
+    sources:
+      - 教宗尼各老一世《答保加利亞人提問》866 年序
+      - 《聖貝爾坦編年史》866 年條
+    status: draft
+  - id: eu.865-great-army
+    title: 維京大軍在英格蘭過冬
+    type: migration
+    start: ~865-09
+    place: eu.thetford
+    importance: 2
+    sides:
+      - polity: eu.danelaw
+      - polity: eu.east-anglia
+    kid: 一支規模較大的北歐軍隊到達東盎格利亞，取得馬匹。後來他們轉往北方，攻取約克。
+    detail: 部分傳本採 866 年條，記的是自 865 年秋開始的冬季。
+    sources:
+      - 《盎格魯－撒克遜編年史》866 年條
+      - 阿塞爾《阿佛烈王傳》第 21 章
+    status: draft
+    routes:
+      - polity: eu.danelaw
+        kind: naval
+        path:
+          - - 4.32
+            - 55.67
+          - - 2.83
+            - 54.21
+          - - 1.87
+            - 53.1
+          - - 1.7
+            - 52.58
+          - - 1.62
+            - 52.48
+        start: ~865-09
+        end: ~865-10
+  - id: eu.867-york
+    title: 維京軍守住約克
+    type: battle
+    start: 867-03-21
+    place: eu.york
+    importance: 2
+    sides:
+      - polity: eu.danelaw
+      - polity: eu.northumbria
+    winner: eu.danelaw
+    kid: 諾森布里亞兩位爭位者暫時合作，試圖奪回約克。兩人戰死，城鎮仍由維京軍掌握。
+    sources:
+      - 《盎格魯－撒克遜編年史》867 年條
+      - 達勒姆的西緬《諸王史》867 年條
+    status: draft
+    routes:
+      - polity: eu.danelaw
+        kind: march
+        path:
+          - eu.thetford
+          - - 0.27
+            - 52.72
+          - - -0.23
+            - 53.23
+          - - -0.45
+            - 53.66
+          - eu.york
+        start: ~866-09
+        end: ~866-11
+  - id: eu.870-meerssen
+    title: 梅爾森條約重分洛泰林吉亞
+    type: alliance
+    start: 870-08
+    place: eu.meerssen
+    importance: 2
+    sides:
+      - polity: eu.france
+      - polity: eu.east-frank
+      - polity: eu.lotharingia
+    kid: 洛泰爾二世沒有留下合法繼承人。兩位叔父在梅爾森談妥，分取他原來掌管的土地。
+    sources:
+      - 《聖貝爾坦編年史》870 年條
+      - 《梅爾森分割文書》870 年
+    status: draft
+  - id: eu.878-alfred
+    title: 阿佛烈大王抵擋維京人
+    type: battle
+    start: 878-05
+    place: eu.edington
+    importance: 1
+    sides:
+      - polity: eu.wessex
+        leaders:
+          - 阿佛烈
+      - polity: eu.danelaw
+        leaders:
+          - 古斯倫
+    winner: eu.wessex
+    kid: 阿佛烈重新召集威塞克斯軍，在埃丁頓打敗古斯倫的部隊。古斯倫投降並受洗，之後到東盎格利亞定居。
+    detail: 戰場常定位於威爾特郡埃丁頓，亦有其他主張。
+    sources:
+      - 《盎格魯－撒克遜編年史》878、880 年條
+      - 阿塞爾《阿佛烈王傳》第 54–56 章
+    status: draft
+    routes:
+      - polity: eu.wessex
+        kind: march
+        path:
+          - - -2.93
+            - 51.05
+          - - -2.5
+            - 51.11
+          - - -2.31
+            - 51.18
+          - eu.edington
+        start: 878-05
+        end: 878-05
+  - id: eu.878-syracuse
+    title: 阿格拉布軍攻陷敘拉古
+    type: siege
+    start: 878-05-21
+    place: eu.syracuse
+    importance: 2
+    sides:
+      - polity: eu.aghlabid
+      - polity: eu.east-rome
+    winner: eu.aghlabid
+    kid: 敘拉古長期受圍，居民非常缺糧。城破後，許多倖存者被帶離家園，島上仍有東羅馬據點。
+    sources:
+      - 修士狄奧多西〈敘拉古陷落書信〉
+      - 《劍橋西西里編年史》敘拉古陷落條
+    status: draft
+  - id: eu.882-kyiv
+    title: 基輔羅斯興起
+    type: founding
+    start: ~882-07
+    place: eu.kyiv
+    importance: 1
+    sides:
+      - polity: eu.rus
+        leaders:
+          - 奧列格
+    kid: 後來的編年史說，奧列格帶人沿河來到基輔。北方和南方的商路逐漸連起，基輔成為統治中心。
+    detail: 882 年是後世編年所給的傳統時間。考古顯示河道聚落與政治整合有較長歷程。
+    sources:
+      - 《往年紀事》世界紀年 6390 條
+    status: draft
+    routes:
+      - polity: eu.rus
+        kind: migration
+        path:
+          - eu.novgorod
+          - - 31.62
+            - 57.35
+          - - 31.25
+            - 55.5
+          - - 32.05
+            - 54.78
+          - - 30.95
+            - 52.43
+          - eu.kyiv
+        start: ~882-07
+        end: ~882-07
+        label: 東歐河道
+  - id: eu.885-paris-siege
+    title: 巴黎守住塞納河橋
+    type: siege
+    start: 885-11-25
+    end: ~886-10
+    place: eu.paris
+    importance: 2
+    sides:
+      - name: 維京人
+      - polity: eu.france
+    kid: 北歐船隊要求通過巴黎的橋，守城的人不肯。長期圍城後，皇帝提出給錢並讓船隊改道。
+    detail: 法王厄德在圍城時仍是巴黎伯爵，後來才當選國王。
+    sources:
+      - 阿博《巴黎圍城記》卷一至二
+      - 《聖瓦斯特編年史》885–886 年條
+    status: draft
+  - id: eu.887-charles-deposed
+    title: 查理三世失去東法蘭克王位
+    type: succession
+    start: ~887-11
+    place: eu.frankfurt
+    importance: 2
+    sides:
+      - polity: eu.east-frank
+      - polity: eu.france
+      - polity: eu.italy-carolingian
+    kid: 阿努爾夫得到支持，取代統治過多個王國的查理三世。各地接著推舉各自的國王。
+    sources:
+      - 《富爾達編年史》887–888 年條
+      - 普呂姆的雷吉諾《編年史》888 年條
+    status: draft
+  - id: eu.895-magyars
+    title: 馬扎爾人進入喀爾巴阡盆地
+    type: migration
+    start: ~895-07
+    end: ~900-07
+    place: eu.pannonian-plain
+    importance: 1
+    sides:
+      - polity: eu.magyar
+    kid: 馬扎爾人分批越過山脈，到多瑙河中游定居。周圍原有摩拉維亞人、法蘭克人與保加利亞人的據點。
+    detail: 895 年是傳統約年，定居是多年過程，路線僅展示可能走廊。
+    sources:
+      - 君士坦丁七世《帝國行政論》第 38、40 章
+      - 《富爾達編年史》894–896 年條
+    status: draft
+    routes:
+      - polity: eu.magyar
+        kind: migration
+        path:
+          - - 28.5
+            - 47.1
+          - - 26.2
+            - 48.4
+          - - 23.18
+            - 48.83
+          - - 22.28
+            - 48.62
+          - - 21.72
+            - 47.76
+          - eu.pannonian-plain
+        start: ~895-07
+        end: ~900-07
+        label: 經喀爾巴阡
+  - id: eu.899-brenta
+    title: 布倫塔河戰役
+    type: battle
+    start: 899-09-24
+    place: eu.brenta
+    importance: 2
+    sides:
+      - polity: eu.magyar
+      - polity: eu.italy-carolingian
+    winner: eu.magyar
+    kid: 馬扎爾軍進入義大利，擊敗國王貝倫加爾的部隊，接著繼續在北義活動。
+    detail: 日期見紀年傳統，戰地取布倫塔河流域示意。
+    sources:
+      - 克雷莫納的柳特普蘭德《報應錄》卷二，馬扎爾人與貝倫加爾交戰段
+    status: draft
+  - id: eu.902-dublin-expelled
+    title: 都柏林的北歐統治者被逐
+    type: politics
+    start: ~902-07
+    place: eu.dublin
+    importance: 2
+    sides:
+      - polity: eu.leinster
+      - polity: eu.dublin
+    kid: 愛爾蘭兩支地方軍隊合攻都柏林。北歐領袖失去港城，之後才有人率軍回來。
+    sources:
+      - 《阿爾斯特編年史》902 年第 2 條
+    status: draft
+  - id: eu.909-fatimid
+    title: 法提瑪勢力取得北非
+    type: founding
+    start: ~909-07
+    place: eu.raqqada
+    importance: 2
+    sides:
+      - polity: eu.fatimid
+      - polity: eu.aghlabid
+    kid: 庫塔馬部隊協助推翻阿格拉布王朝。烏拜德·阿拉建立新的哈里發政權。
+    detail: 909 年舊朝失地，首位哈里發於 910 年初進入拉卡達。
+    sources:
+      - 卡迪·努爾曼《傳教開端》阿格拉布覆亡與馬赫迪入城段
+    status: draft
+  - id: eu.911-normandy
+    title: 諾曼第公國建立
+    type: founding
+    start: ~911-10
+    place: eu.saint-clair-sur-epte
+    importance: 1
+    sides:
+      - polity: eu.normandy
+        leaders:
+          - 羅洛
+      - polity: eu.france
+        leaders:
+          - 單純者查理
+    kid: 西法蘭克國王讓北歐首領羅洛治理塞納河下游的一部分。羅洛此後守住這個河口，諾曼第逐步擴大。
+    detail: 本條取題目中的諾曼第支線。911 年協議是後世敘事給的約年，原件未存，確月未定。克呂尼另見文化事件。
+    sources:
+      - 聖康坦的杜多《諾曼首領史》卷二羅洛受地段
+      - 查理三世 918 年敕書
+    status: draft
+  - id: eu.917-dublin-return
+    title: 北歐船隊重返都柏林
+    type: politics
+    start: 917-09
+    place: eu.dublin
+    importance: 2
+    sides:
+      - polity: eu.dublin
+      - polity: eu.leinster
+    kid: 西特里克的部隊在愛爾蘭交戰後進入都柏林，港城重新成為北歐－蓋爾領袖的基地。
+    sources:
+      - 《阿爾斯特編年史》917 年第 3–4 條
+    status: draft
+  - id: eu.919-henry
+    title: 亨利一世接掌東法蘭克
+    type: succession
+    start: ~919-05
+    place: eu.fritzlar
+    importance: 2
+    sides:
+      - polity: eu.east-frank
+    kid: 康拉德去世後，部分貴族推舉薩克森公爵亨利為王。他後來也和其他公爵達成協議。
+    sources:
+      - 科爾韋的維杜金德《薩克森事蹟》卷一第 25–27 章
+    status: draft
+  - id: eu.927-aethelstan
+    title: 埃塞爾斯坦取得約克
+    type: politics
+    start: 927-07-12
+    place: eu.eamont-bridge
+    importance: 2
+    sides:
+      - polity: eu.england
+      - polity: eu.danelaw
+    kid: 約克的統治者去世後，埃塞爾斯坦接管當地。他又與不列顛北方統治者會面，勢力因此擴大。
+    detail: 12 日是編年記會盟的日子，約克交接在同年較早發生。
+    sources:
+      - 《盎格魯－撒克遜編年史》926／927 年會盟條
+      - 馬姆斯伯里的威廉《英格蘭諸王事蹟》卷二
+    status: draft
+  - id: eu.929-caliphate
+    title: 哥多華改稱哈里發國
+    type: politics
+    start: 929-01-16
+    place: eu.cordoba
+    importance: 2
+    sides:
+      - polity: eu.cordoba
+    kid: 阿卜杜勒·拉赫曼三世宣布使用哈里發稱號。由哥多華治理的國家改用新的國號。
+    sources:
+      - 伊本·哈揚《穆克塔比斯》阿卜杜勒·拉赫曼三世紀，伊斯蘭曆 316 年條
+    status: draft
+  - id: eu.930-althing
+    title: 冰島組成全島議會
+    type: founding
+    start: ~930-07
+    place: eu.thingvellir
+    importance: 2
+    sides:
+      - polity: eu.iceland-commonwealth
+    kid: 不同地方的首領與居民到辛格韋德利集會，宣讀法律、處理糾紛。議會後來每年舉行。
+    detail: 傳統推算約 930 年，議會在夏季舉行。
+    sources:
+      - 阿里的《冰島人書》第 2–3 章
+    status: draft
+  - id: eu.936-otto
+    title: 奧托在亞琛加冕為王
+    type: succession
+    start: 936-08-07
+    place: eu.aachen
+    importance: 2
+    sides:
+      - polity: eu.east-frank
+    kid: 亨利一世去世後，奧托在亞琛受冠成為國王。各公爵在儀式上分別擔任職務。
+    sources:
+      - 科爾韋的維杜金德《薩克森事蹟》卷二第 1–2 章
+    status: draft
+  - id: eu.937-brunanburh
+    title: 布魯南堡戰役
+    type: battle
+    start: ~937-07
+    place: eu.brunanburh
+    importance: 2
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.dublin
+        team: 2
+      - polity: eu.scotland
+        team: 2
+      - polity: eu.strathclyde
+        team: 2
+    winner: eu.england
+    kid: 埃塞爾斯坦擊敗由以都柏林、阿爾巴和斯特拉斯克萊德為主的聯軍，保持英格蘭北部的地盤。
+    detail: 戰場未有定論，圖取布朗伯勒假說。季節不確定，年中為占位。
+    sources:
+      - 《盎格魯－撒克遜編年史》937 年〈布魯南堡戰役詩〉
+    status: draft
+  - id: eu.939-simancas
+    title: 錫曼卡斯戰役
+    type: battle
+    start: ~939-08
+    place: eu.simancas
+    importance: 2
+    sides:
+      - polity: eu.leon
+        team: 1
+      - polity: eu.navarre
+        team: 1
+      - polity: eu.cordoba
+        team: 2
+    winner: eu.leon
+    kid: 萊昂國王拉米羅二世與盟軍守住杜羅河一帶，擊退哥多華的大軍。
+    detail: 戰事在夏季，採 8 月近似。
+    sources:
+      - 《桑皮羅編年史》拉米羅二世段
+      - 伊本·哈揚《穆克塔比斯》伊斯蘭曆 327 年條
+    status: draft
+  - id: eu.955-lechfeld
+    title: 萊希費爾德戰役
+    type: battle
+    start: 955-08-10
+    place: eu.lechfeld
+    importance: 1
+    sides:
+      - polity: eu.east-frank
+        leaders:
+          - 奧托一世
+      - polity: eu.magyar
+        leaders:
+          - 布爾丘
+          - 萊爾
+    winner: eu.east-frank
+    kid: 奧托率軍解救奧格斯堡，打敗圍城的馬扎爾軍。此後，大隊馬扎爾軍很少再向西遠征。
+    sources:
+      - 科爾韋的維杜金德《薩克森事蹟》卷三第 44–49 章
+      - 格哈德《聖烏爾里希傳》圍城段
+    status: draft
+  - id: eu.961-crete
+    title: 東羅馬收復克里特
+    type: siege
+    start: 961-03-07
+    place: eu.heraklion
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.crete-emirate
+    winner: eu.east-rome
+    kid: 東羅馬圍攻克里特島的主要港城，最後進城。島上的埃米爾政權結束。
+    sources:
+      - 執事良《歷史》卷一至二克里特遠征段
+    status: draft
+  - id: eu.962-otto-coronation
+    title: 奧托一世加冕
+    type: politics
+    start: 962-02-02
+    place: eu.rome
+    importance: 1
+    sides:
+      - polity: eu.hre
+        leaders:
+          - 奧托一世
+      - polity: eu.papal
+        leaders:
+          - 若望十二世
+    kid: 奧托進入羅馬，教宗若望十二世為他加冕。王權與義大利的部分領地從此更緊密地連在一起。
+    detail: 「神聖羅馬帝國」是後來才逐漸定型的稱呼，地圖依專案慣例從加冕起使用。
+    sources:
+      - 《雷吉諾編年史續編》962 年條
+      - 克雷莫納的柳特普蘭德《奧托史》
+    status: draft
+  - id: eu.965-khazars
+    title: 羅斯軍進攻可薩汗國
+    type: politics
+    start: ~965-07
+    place: eu.lower-don
+    importance: 2
+    sides:
+      - polity: eu.rus
+      - polity: eu.khazaria
+    kid: 斯維亞托斯拉夫帶羅斯軍打敗可薩軍，奪取一處要塞。後來的記載還提到下伏爾加的城鎮遭到破壞。
+    detail: 965 年與伊本·豪卡勒所敘約 968–969 年的攻擊可能是不同輪。羅斯未因此取得所有可薩地區。
+    sources:
+      - 《往年紀事》世界紀年 6473 條
+      - 伊本·豪卡勒《地貌書》可薩與羅斯進攻段
+    status: draft
+  - id: eu.966-mieszko
+    title: 梅什科一世受洗
+    type: politics
+    start: ~966-04
+    place: eu.poznan
+    importance: 2
+    sides:
+      - polity: eu.poland
+      - polity: eu.bohemia
+    kid: 波蘭領袖梅什科接受基督教洗禮。他的妻子多布拉瓦來自信奉基督教的波希米亞。
+    detail: 受洗地點與月日未定，復活節日期屬推估。
+    sources:
+      - 梅澤堡的蒂特馬爾《編年史》卷四第 55–56 章
+      - 《克拉科夫教士會編年史》966 年條
+    status: draft
+  - id: eu.969-egypt-fatimid
+    title: 法提瑪軍進入埃及
+    type: politics
+    start: 969-07-06
+    place: eu.fustat
+    importance: 2
+    sides:
+      - polity: eu.fatimid
+      - polity: eu.ikhshidid
+    kid: 焦海爾率法提瑪部隊進入舊都福斯塔特，並在附近建設新城。哈里發後來也遷到這裡。
+    sources:
+      - 馬格里齊《法提瑪諸哈里發史》伊斯蘭曆 358 年條
+      - 伊本·祖拉克埃及征服記殘存引文
+    status: draft
+  - id: eu.969-antioch
+    title: 東羅馬再度取得安條克
+    type: politics
+    start: 969-10-28
+    place: eu.antioch
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.hamdan-aleppo
+    kid: 東羅馬部隊攻入安條克，控制這座靠近地中海的重鎮，讓南部邊境向外推進。
+    sources:
+      - 安條克的葉海亞《編年史》安條克失守條
+      - 執事良《歷史》卷五
+    status: draft
+  - id: eu.971-dorostolon
+    title: 多瑙河畔的羅斯軍與東羅馬議和
+    type: siege
+    start: 971-07
+    place: eu.durostorum
+    importance: 2
+    sides:
+      - polity: eu.east-rome
+      - polity: eu.rus
+    winner: eu.east-rome
+    kid: 東羅馬軍圍住多羅斯托隆，斯維亞托斯拉夫最後和皇帝議和並撤走。保加利亞東部部分城鎮由東羅馬接管。
+    detail: 圍城自春季延續到夏季，用七月議和當作交接時間。
+    sources:
+      - 執事良《歷史》卷八至九，多羅斯托隆圍城及議和段
+    status: draft
+  - id: eu.972-theophanu
+    title: 狄奧法諾與奧托二世成婚
+    type: alliance
+    start: 972-04-14
+    place: eu.rome
+    importance: 2
+    sides:
+      - polity: eu.hre
+      - polity: eu.east-rome
+    kid: 東羅馬的狄奧法諾嫁給奧托二世。這場婚姻讓兩個皇室建立更緊密的關係。
+    sources:
+      - 《狄奧法諾婚書》972 年 4 月 14 日
+    status: draft
+  - id: eu.973-zirid
+    title: 齊里家族在北非接掌政務
+    type: politics
+    start: ~973-07
+    place: eu.kairouan
+    importance: 2
+    sides:
+      - polity: eu.zirid
+      - polity: eu.fatimid
+    kid: 法提瑪哈里發遷往埃及，把北非政務交給布盧金。齊里家族從此在當地世襲治理。
+    detail: 任命與交接約在 972–973 年，另依後續治理逐步換色。
+    sources:
+      - 伊本·艾西爾《全史》布盧金掌理伊夫里基亞諸條
+      - 麥可·布雷特〈帝國外交：法提瑪與齊里〉
+    status: draft
+  - id: eu.987-capet
+    title: 雨果·卡佩成為國王
+    type: succession
+    start: 987-07-03
+    place: eu.noyon
+    importance: 2
+    sides:
+      - polity: eu.france
+    kid: 路易五世去世後，貴族選出雨果·卡佩。地方公爵和伯爵仍然管著自己的領地。
+    detail: 選舉與加冕地點分別傳為桑利斯與努瓦永，採常用的 7 月 3 日加冕紀年。
+    sources:
+      - 蘭斯的里謝《歷史》卷四，雨果當選與受膏段
+    status: draft
+  - id: eu.988-vladimir
+    title: 基輔大公弗拉基米爾受洗
+    type: politics
+    start: ~988-07
+    place: eu.kyiv
+    importance: 1
+    sides:
+      - polity: eu.rus
+        leaders:
+          - 弗拉基米爾
+      - polity: eu.east-rome
+        leaders:
+          - 安娜
+    kid: 弗拉基米爾接受基督教洗禮，與東羅馬皇室聯姻，並要求基輔居民一起受洗。各地的信仰轉變花了更長時間。
+    detail: 現存編年對受洗地與軍事、婚姻的先後有歧見。採 988 年傳統年，不指定月日。
+    sources:
+      - 《往年紀事》世界紀年 6496 條
+      - 安條克的葉海亞《編年史》瓦西里二世與羅斯結盟段
+    status: draft
+  - id: eu.991-maldon
+    title: 莫爾登戰役
+    type: battle
+    start: 991-08-10
+    place: eu.maldon
+    importance: 2
+    sides:
+      - name: 維京人
+      - polity: eu.england
+    winner: 維京人
+    kid: 北歐船隊在英格蘭東岸登陸，地方軍首領伯爾特諾特戰死。英格蘭王廷之後付錢，希望船隊離開。
+    detail: 死日另見 8 月 11 日，詩中的對話屬文學呈現。
+    sources:
+      - 《盎格魯－撒克遜編年史》991 年條
+      - 古英語詩〈莫爾登戰役〉
+      - 《伊利修道院史》伯爾特諾特紀念日
+    status: draft
+  - id: eu.1000-gniezno
+    title: 格涅茲諾會晤
+    type: alliance
+    start: 1000-03
+    place: eu.gniezno
+    importance: 2
+    sides:
+      - polity: eu.poland
+      - polity: eu.hre
+    kid: 奧托三世到格涅茲諾朝聖，與波蘭領袖波列斯瓦夫見面。當地也建立總主教座。
+    sources:
+      - 梅澤堡的蒂特馬爾《編年史》卷四第 45–46 章
+    status: draft
+  - id: eu.1000-stephen
+    title: 史蒂芬加冕為匈牙利國王
+    type: founding
+    start: ~1000-12
+    place: eu.esztergom
+    importance: 2
+    sides:
+      - polity: eu.hungary
+      - polity: eu.magyar
+    kid: 史蒂芬成為國王後，建立主教區，也把王國分成由官員管理的地方。他的家族原先已掌握盆地多處。
+    detail: 採接縫的 1000 年末說，另有 1001 年元旦說。
+    sources:
+      - 梅澤堡的蒂特馬爾《編年史》卷四第 59 章
+      - 《聖史蒂芬大傳》加冕段
+    status: draft

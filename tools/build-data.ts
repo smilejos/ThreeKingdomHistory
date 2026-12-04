@@ -93,6 +93,8 @@ type EraMeta = {
   topics?: string[];
   /** 沒有勢力統治的格子怎麼稱呼，例如臺灣的「原住民族的土地」（預設「沒有人管理」） */
   unowned?: string;
+  /** 沒有土地的勢力不插旗、不列在圖例 */
+  land_only?: boolean;
   /** 勢力一覽數格子用的單位，例如臺灣用「區」（預設「郡」） */
   unit_noun?: string;
   /** 屬於哪個地區（預設 cn）；沒被引用的地點只自動載入同地區命名空間的（cn.…、tw.…） */
@@ -216,6 +218,15 @@ function mergeParts(dir: string, meta: EraMeta): EraSource {
   };
 }
 
+
+/**
+ * 歐洲資料的約定：只知道年份的事件寫 ~YYYY-07（或 ~YYYY-01），月份只是排序用的落點，畫面只顯示年份。
+ * 活字印刷以前連年份也多半是推估的，保留「約」；之後多是初版、落成等確定的年份，說明裡寫「約 1485 年」之類才加「約」。
+ */
+function yearOnlyOf(e: z.infer<typeof Event>, t0: number): 'about' | 'exact' | undefined {
+  if (!/^~-?\d+(-0[17])?$/.test(e.start)) return undefined;
+  return t0 < 1453 * 12 || /約\s?\d{4}|約在|約定/.test(e.detail ?? '') ? 'about' : 'exact';
+}
 
 function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: Map<string, PlaceT>): [number, number, z.infer<typeof Topic>[] | undefined] {
   const src = readEraSource(dir);
@@ -366,7 +377,8 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
       needPolity(r.polity, `${where} route#${ri}`);
       return { ...r, t0: safeT(r.start, where, t0), t1: safeT(r.end, where, t1), coords: r.path.map((w) => resolveWp(w, `${where} route#${ri}`)) };
     });
-    return { ...e, t0, t1, routesT };
+    const yearOnly = meta.region === 'eu' ? yearOnlyOf(e, t0) : undefined;
+    return { ...e, t0, t1, ...(yearOnly ? { yearOnly } : {}), routesT };
   }).sort((a, b) => a.t0 - b.t0);
 
   const tracksOut = tracks.map((tr) => {
@@ -408,7 +420,7 @@ function compileEra(dir: string, eraId: string, allPlaces: PlaceT[], placeById: 
   } catch (e) { errors.push(String((e as Error).message)); }
   const out: CompiledData = {
     decor,
-    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, unowned: meta.unowned, unitNoun: meta.unit_noun, generated: new Date().toISOString() },
+    meta: { title: meta.title, unitSet: meta.unit_set, map, start: T0, end: T1, detail, approxUntil: meta.approx_until ? toT(meta.approx_until) : undefined, mode: meta.mode, territoryFrom: meta.territory_from ? toT(meta.territory_from) : undefined, topics: eraTopicList, unowned: meta.unowned, unitNoun: meta.unit_noun, landOnly: meta.land_only, generated: new Date().toISOString() },
     eras: eras.map((e) => ({ ...e, t: toT(e.start), t1: e.to ? toT(e.to) : undefined })).sort((a, b) => a.t - b.t),
     places: placesOut,
     polities: politiesOut,

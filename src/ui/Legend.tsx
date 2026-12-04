@@ -33,7 +33,7 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
       for (const x of list) count.set(x, (count.get(x) ?? 0) + (Array.isArray(o) ? 0.5 : 1));
     }
     return data.polities
-      .filter((p) => t >= p.t0 && t < p.t1 && (count.get(p.id) || p.capitalsT.some((c) => t >= c.t0 && t < c.t1)))
+      .filter((p) => t >= p.t0 && t < p.t1 && (count.get(p.id) || !data.meta.landOnly && p.capitalsT.some((c) => t >= c.t0 && t < c.t1)))
       .map((p) => ({ p, n: count.get(p.id) ?? 0 }))
       .sort((a, b) => (a.p.kind === 'local' ? 1 : 0) - (b.p.kind === 'local' ? 1 : 0) || b.n - a.n);
   }, [key, data, Math.floor(t)]);
@@ -58,19 +58,19 @@ export function Legend({ data, t, highlight, onHighlight, lens = 'power' }: {
           {fuzzy && <li className="lg-note">邊界是推估的，只表示大概範圍</li>}
           {showUnits && rows.map(({ p, n }) => {
             const identity = identityAt(p, t);
-            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? p.name;
+            const name = p.kind === 'local' || p.kind === 'court' || p.kind === 'people' || identity !== p ? identity.name : leaderAt(p, t)?.name ?? identity.name;
             return (
               <li key={p.id} className={highlight === p.id ? 'on' : ''}
                 onMouseEnter={() => onHighlight(p.id)} onMouseLeave={() => onHighlight(undefined)}
                 title={[p.kid, p.attested && `最早的證據：${p.attested}`].filter(Boolean).join('\n')}>
-                <span className="lg-flag" style={{ background: p.color }}>{identity.flag ?? ''}</span>
+                <span className={`lg-flag ${(identity.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p.color }}>{identity.flag ?? ''}</span>
                 <span className="lg-name">{name}</span>
                 {p.evidence?.map((ev) => <span key={ev} className={`ev-dot ev-${ev}`} title={EVIDENCE[ev].label}>{EVIDENCE[ev].short}</span>)}
                 <span className="lg-n">{n ? `${Math.round(n)} ${noun}` : data.meta.unowned ? '不畫地盤' : '寄居'}</span>
               </li>
             );
           })}
-          {showUnits && <li className="lg-none"><span className={data.meta.unowned ? 'lg-flag plain' : 'lg-flag hatch'} /><span className="lg-name">{archaeology || fuzzy ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
+          {showUnits && <li className="lg-none"><span className={data.meta.unowned ? 'lg-flag plain' : 'lg-flag hatch'} /><span className="lg-name">{archaeology || (fuzzy && !data.meta.unowned) ? '不清楚' : data.meta.unowned ?? '沒有人管理'}</span></li>}
           {groups.map((g, i) => [
             (showUnits || i > 0) && <li key={`sep-${g.label}`} className="lg-sep">{g.label}</li>,
             ...g.list.map((c) => (

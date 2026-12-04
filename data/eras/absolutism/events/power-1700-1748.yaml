@@ -1,0 +1,788 @@
+events:
+  - id: eu.1700-great-northern-war
+    type: alliance
+    title: 大北方戰爭開始
+    start: '1700-02-12'
+    end: '1721-08-30'
+    place: eu.riga
+    importance: 1
+    kid: 薩克森、丹麥和俄國先後攻打瑞典，想奪取波羅的海沿岸據點。瑞典年輕的國王卡爾十二世率軍迎戰。
+    detail: 以薩克森軍向里加開戰為起點，採其公曆日期。終點採俄方舊曆。
+    sides:
+      - polity: eu.saxony
+        team: 1
+      - polity: eu.denmark
+        team: 1
+      - polity: eu.russia
+        team: 1
+      - polity: eu.sweden
+        team: 2
+    sources:
+      - 羅伯特・弗羅斯特《北方戰爭》大北方戰爭章
+      - 《尼斯塔德條約》
+    status: draft
+  - id: eu.1701-prussian-crown
+    type: succession
+    title: 普魯士國王加冕
+    start: '1701-01-18'
+    place: eu.konigsberg
+    importance: 2
+    kid: 布蘭登堡選侯在柯尼斯堡加冕，在帝國疆界以外的普魯士取得王號。他仍保有布蘭登堡選侯的身分。
+    detail: 稱號是「在普魯士的國王」，當時西普魯士還在波蘭王室治下。
+    sides:
+      - polity: eu.prussia
+        leaders:
+          - 腓特烈一世
+    sources:
+      - 普魯士國家秘密檔案館腓特烈一世加冕紀錄
+      - 1700 年《王冠條約》
+    status: draft
+  - id: eu.1703-saint-petersburg
+    type: founding
+    title: 聖彼得堡建城
+    start: '1703-05-16'
+    place: eu.saint-petersburg
+    importance: 1
+    kid: 俄軍控制涅瓦河口後，彼得一世在河中的島上建堡。新城讓俄國有了通往波羅的海的重要港口。
+    detail: 俄國舊曆 5 月 16 日，公曆 5 月 27 日。以彼得保羅要塞奠基為建城日。
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 彼得一世
+      - polity: eu.sweden
+    sources:
+      - 彼得一世《書信與文書》1703 年涅瓦河口書信
+      - 聖彼得堡國立歷史博物館彼得保羅要塞年表
+    status: draft
+  - id: eu.1703-rakoczi
+    type: politics
+    title: 拉科齊起事
+    start: '1703-06-16'
+    end: '1711-04-29'
+    place: eu.berehove
+    importance: 2
+    kid: 匈牙利一些貴族與農民反抗哈布斯堡統治，由拉科齊領導。起事者控制過大片地區，後來和皇帝議和。
+    detail: 拉科齊新軍控制與外西凡尼亞自治核心部分重合，格僅標駐治較持久的北部。
+    sides:
+      - polity: eu.transylvania
+        leaders:
+          - 費倫茨二世・拉科齊
+      - polity: eu.austria
+    sources:
+      - 拉科齊《回憶錄》
+      - 《薩特馬爾和約》1711 年
+    status: draft
+  - id: eu.1704-gibraltar
+    type: siege
+    title: 英荷軍取得直布羅陀
+    start: '1704-07-24'
+    place: eu.gibraltar
+    importance: 2
+    winner: eu.england
+    kid: 英格蘭和荷蘭艦隊迫使直布羅陀投降。守住這些堡壘，就能監看大西洋與地中海之間的船隻。
+    detail: 英格蘭舊曆 7 月 24 日，公曆 8 月 4 日。以投降日換色。
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.spain
+        team: 2
+    sources:
+      - 喬治・魯克海軍公文，英國國家檔案館海軍部檔案
+      - 《烏特勒支和約》第十條
+    status: draft
+  - id: eu.1704-blenheim
+    type: battle
+    title: 布倫海姆戰役
+    start: '1704-08-13'
+    place: eu.blenheim
+    importance: 2
+    winner: eu.england
+    kid: 英格蘭與哈布斯堡的軍隊在多瑙河附近戰勝法軍和巴伐利亞軍，減輕了維也納受到的威脅。
+    detail: 巴伐利亞公曆 8 月 13 日，英方舊曆 8 月 2 日。
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.austria
+        team: 1
+      - polity: eu.france
+        team: 2
+      - polity: eu.bavaria
+        team: 2
+    sources:
+      - 馬爾博羅公爵戰報，1704 年 8 月
+      - 英國國立陸軍博物館布倫海姆戰役文物
+    status: draft
+  - id: eu.1706-ramillies
+    type: battle
+    title: 拉米伊戰役
+    start: '1706-05-23'
+    place: eu.ramillies
+    importance: 2
+    winner: eu.england
+    kid: 馬爾博羅指揮的盟軍擊退法軍。西屬尼德蘭的多座城市隨後向盟軍開門。
+    detail: 盟軍共同管理的城市交接分期。地圖以共同軍政標示核心城市。
+    sides:
+      - polity: eu.england
+        team: 1
+      - polity: eu.netherlands
+        team: 1
+      - polity: eu.france
+        team: 2
+      - polity: eu.spain
+        team: 2
+    sources:
+      - 馬爾博羅公爵拉米伊戰報，1706 年
+      - 英國國立陸軍博物館拉米伊藏品
+    status: draft
+  - id: eu.1707-union
+    type: politics
+    title: 英格蘭與蘇格蘭合併
+    start: '1707-05-01'
+    place: eu.london
+    importance: 1
+    kid: 英格蘭和蘇格蘭多年共用一位君主。兩地國會同意成立大不列顛王國，共用一個國會，蘇格蘭仍保留自己的法律。
+    detail: 採舊曆 5 月 1 日，公曆 5 月 12 日。愛爾蘭另有王國和議會。
+    sides:
+      - polity: eu.england
+      - polity: eu.scotland
+      - polity: eu.britain
+    sources:
+      - 《合併條約》第一、三、十九條
+      - 英國議會檔案館 1707 年《合併法》 https://www.legislation.gov.uk/aep/Ann/6/11/contents
+    status: draft
+  - id: eu.1708-baturyn-change
+    type: politics
+    title: 酋長國的中心移到赫盧希夫
+    start: '1708-11-02'
+    place: eu.hlukhiv
+    importance: 3
+    kid: 俄國和瑞典開戰時，酋長馬澤帕轉向瑞典。俄軍摧毀巴圖林，之後親俄的酋長把政務中心移到赫盧希夫。
+    detail: 巴圖林遭攻擊為 1708 年舊曆 11 月 2 日（新曆 11 月 13 日），事件按該次攻擊落點。
+    sides:
+      - polity: eu.cossacks
+      - polity: eu.russia
+      - polity: eu.sweden
+    sources:
+      - 加拿大烏克蘭研究所《烏克蘭百科全書》巴圖林、赫盧希夫條
+      - 彼得一世《書信與文書》
+    status: draft
+  - id: eu.1708-mantua-habsburg
+    type: politics
+    title: 哈布斯堡接管曼圖亞
+    start: '1708-07-05'
+    place: eu.mantua
+    importance: 2
+    kid: 曼圖亞最後一任公爵支持法國，失去皇帝的承認。他去世後，曼圖亞由哈布斯堡治理。
+    sides:
+      - polity: eu.mantua
+      - polity: eu.austria
+    sources:
+      - 約瑟夫一世沒收貢扎加封地文書，曼圖亞國家檔案館
+      - 《巴登和約》1714 年
+    status: draft
+  - id: eu.1709-poltava
+    type: battle
+    title: 波爾塔瓦戰役
+    start: '1709-06-27'
+    place: eu.poltava-battle
+    importance: 1
+    winner: eu.russia
+    kid: 彼得一世的軍隊擊敗深入烏克蘭的瑞典軍。卡爾十二世逃入鄂圖曼領地，瑞典此後難以掌握戰爭主動。
+    detail: 俄國舊曆 6 月 27 日，新曆 7 月 8 日，瑞典曆則為 6 月 28 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.sweden
+        leaders:
+          - 卡爾十二世
+    sources:
+      - 彼得一世波爾塔瓦戰報與 1709 年書信
+      - 羅伯特・弗羅斯特《北方戰爭》
+    status: draft
+  - id: eu.1710-riga-russian
+    type: surrender
+    title: 里加向俄國投降
+    start: '1710-07-04'
+    place: eu.riga
+    importance: 2
+    kid: 俄軍圍攻里加，城內又爆發疫病。城市向俄軍投降，瑞典失去波羅的海重要港口。
+    detail: 俄方舊曆 7 月 4 日，公曆 7 月 15 日。塔林、薩雷馬各有交接日期。
+    sides:
+      - polity: eu.russia
+      - polity: eu.sweden
+    sources:
+      - 《里加投降書》1710 年
+      - 拉脫維亞國家歷史檔案館相關文書
+    status: draft
+  - id: eu.1710-tallinn-russian
+    type: surrender
+    title: 塔林向俄國投降
+    start: '1710-09-29'
+    place: eu.tallinn
+    importance: 2
+    kid: 俄軍控制周邊後，塔林的官員談判交城。俄國答應保留部分地方權利，並在往後的條約取得這一帶。
+    detail: 俄方舊曆 9 月 29 日，公曆 10 月 10 日。
+    sides:
+      - polity: eu.russia
+      - polity: eu.sweden
+    sources:
+      - 《雷瓦爾投降書》1710 年
+      - 愛沙尼亞國家檔案館
+    status: draft
+  - id: eu.1711-szatmar-peace
+    type: politics
+    title: 薩特馬爾和約
+    start: '1711-04-29'
+    place: eu.satu-mare
+    importance: 2
+    kid: 拉科齊的軍隊因缺糧和疫病而削弱。雙方議和，許多起事者得到赦免，哈布斯堡保住匈牙利的統治。
+    detail: 和約達成與翌日馬伊泰尼軍隊宣誓分列。
+    sides:
+      - polity: eu.austria
+      - polity: eu.transylvania
+    sources:
+      - 《薩特馬爾和約》1711 年 4 月 29 日
+    status: draft
+  - id: eu.1711-pruth
+    type: politics
+    title: 普魯特河之役與議和
+    start: '1711-07-12'
+    place: eu.husi
+    importance: 2
+    kid: 俄軍被鄂圖曼軍困在河邊。彼得一世以交還亞速等條件換取撤軍，暫時失去通往亞速海的基地。
+    detail: 採俄國舊曆 7 月 12 日，公曆 7 月 23 日。城防撤交稍晚。
+    sides:
+      - polity: eu.russia
+      - polity: eu.ottoman
+    sources:
+      - 彼得一世《書信與文書》普魯特遠征
+      - 《普魯特河條約》1711 年
+    status: draft
+  - id: eu.1711-tripoli-karamanli
+    type: politics
+    title: 卡拉曼里家族掌管的黎波里
+    start: ~1711-07
+    place: eu.tripoli
+    importance: 2
+    kid: 艾哈邁德・卡拉曼里掌握的黎波里的軍政。他仍承認鄂圖曼蘇丹的地位，但由自己的家族長期治理。
+    detail: 掌權通常記為 1711 年，蘇丹承認與地方政權形成的時間不同。
+    sides:
+      - polity: eu.tripoli
+      - polity: eu.ottoman
+    sources:
+      - 艾哈邁德・納伊卜《的黎波里治理史》卡拉曼里王朝章
+    status: draft
+  - id: eu.1713-utrecht
+    type: politics
+    title: 烏特勒支和約
+    start: '1713-04-11'
+    place: eu.utrecht
+    importance: 1
+    kid: 多個國家同意讓腓力五世保住西班牙王位，法國與西班牙不得合併。英國得到直布羅陀與米諾卡島等據點。
+    detail: 4 月 11 日為主要條約起始，英西一約 7 月 13 日簽訂。西西里交薩伏依另有接管日期。
+    sides:
+      - polity: eu.britain
+      - polity: eu.france
+      - polity: eu.spain
+      - polity: eu.savoy
+      - polity: eu.netherlands
+    sources:
+      - 《烏特勒支和約》英西第十、十一條與英法各條
+      - 荷蘭國家檔案館條約文本
+    status: draft
+  - id: eu.1713-sicily-savoy
+    type: politics
+    title: 薩伏依接收西西里
+    start: '1713-10-10'
+    place: eu.palermo
+    importance: 2
+    kid: 薩伏依公爵依烏特勒支安排接管西西里，成了國王。幾年後列強要求他用西西里交換薩丁尼亞。
+    detail: 以維托里奧・阿梅迪奧二世抵達巴勒摩的月份呈現移交。
+    sides:
+      - polity: eu.savoy
+      - polity: eu.spain
+    sources:
+      - 《烏特勒支和約》西班牙－薩伏依條約
+      - 薩伏依宮廷西西里接管文件
+    status: draft
+  - id: eu.1714-rastatt
+    type: politics
+    title: 拉什塔特和約
+    start: '1714-03-07'
+    place: eu.rastatt
+    importance: 2
+    kid: 哈布斯堡與法國議和，接收西屬尼德蘭、米蘭、那不勒斯與薩丁尼亞等大片領地。各地實際交接日期不同。
+    detail: 西屬尼德蘭的共同軍政在 1715 年《屏障條約》後收束，義大利多處早已由皇帝軍占領。
+    sides:
+      - polity: eu.austria
+      - polity: eu.france
+      - polity: eu.spain
+    sources:
+      - 《拉什塔特和約》1714 年 3 月 7 日
+      - 謝潑德《歷史地圖集》1713–1721 年領土調整圖
+    status: draft
+  - id: eu.1714-hanover-britain
+    type: succession
+    title: 漢諾威選侯成為英王
+    start: '1714-08-01'
+    place: eu.london
+    importance: 2
+    kid: 安妮女王去世後，漢諾威選侯喬治繼承英國王位。他同時治理兩地，兩地仍各有行政和法律。
+    detail: 英國舊曆 8 月 1 日對應新曆 8 月 12 日。
+    sides:
+      - polity: eu.britain
+        leaders:
+          - 喬治一世
+      - polity: eu.hanover
+    sources:
+      - 英國《王位繼承法》1701 年
+      - 英國國家檔案館喬治一世即位公告
+    status: draft
+  - id: eu.1714-barcelona-siege
+    type: siege
+    title: 西班牙王位戰爭中的巴塞隆納陷落
+    start: '1714-09-11'
+    place: eu.barcelona
+    importance: 2
+    winner: eu.spain
+    kid: 部分加泰隆尼亞人支持哈布斯堡王位人選，抵抗波旁軍。巴塞隆納投降後，腓力五世改變了當地許多自治制度。
+    detail: 兩方爭的是同一西班牙王位，城市自治和戰爭後續法律另行交代。
+    sides:
+      - polity: eu.spain
+        team: 1
+      - polity: eu.france
+        team: 1
+      - name: 巴塞隆納守軍
+        team: 2
+    sources:
+      - 加泰隆尼亞政府《總會日誌》1714 年 9 月
+      - 《加泰隆尼亞新基本法令》1716 年
+    status: draft
+  - id: eu.1715-barrier-treaty
+    type: politics
+    title: 屏障條約安排低地守備
+    start: '1715-11-15'
+    place: eu.antwerp
+    importance: 2
+    kid: 荷蘭希望在南方有要塞能擋住法軍。奧地利接掌這一帶，荷蘭獲准在一些城駐軍。
+    detail: 守備權不等於民政歸屬。
+    sides:
+      - polity: eu.austria
+      - polity: eu.britain
+      - polity: eu.netherlands
+    sources:
+      - 《屏障條約》1715 年 11 月 15 日
+    status: draft
+  - id: eu.1716-petrovaradin
+    type: battle
+    title: 彼得羅瓦拉丁戰役
+    start: '1716-08-05'
+    place: eu.petrovaradin
+    importance: 2
+    winner: eu.austria
+    kid: 鄂圖曼與哈布斯堡再度交戰。歐根親王保住多瑙河要塞，隨後把戰線推向巴納特。
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 歐根親王
+      - polity: eu.ottoman
+    sources:
+      - 歐根親王戰報，1716 年 8 月
+      - 奧地利國家檔案館
+    status: draft
+  - id: eu.1716-timisoara
+    type: surrender
+    title: 哈布斯堡接管蒂米什瓦拉
+    start: '1716-10-12'
+    place: eu.timisoara
+    importance: 2
+    kid: 哈布斯堡軍打下一座守住巴納特的重要要塞，取得往多瑙河下游推進的基地。
+    sides:
+      - polity: eu.austria
+      - polity: eu.ottoman
+    sources:
+      - 歐根親王蒂米什瓦拉戰報，1716 年
+      - 《帕薩羅維茨條約》
+    status: draft
+  - id: eu.1717-belgrade
+    type: siege
+    title: 哈布斯堡軍攻下貝爾格勒
+    start: '1717-08-16'
+    place: eu.belgrade
+    importance: 2
+    winner: eu.austria
+    kid: 歐根親王率軍打退前來救援的鄂圖曼軍，守軍隨後交城。貝爾格勒成了哈布斯堡保衛多瑙河的要塞。
+    detail: 8 月 16 日為擊潰援軍日期，守軍隔日議降。
+    sides:
+      - polity: eu.austria
+        leaders:
+          - 歐根親王
+      - polity: eu.ottoman
+    sources:
+      - 歐根親王貝爾格勒戰報，1717 年
+      - 奧地利國家檔案館
+    status: draft
+  - id: eu.1718-passarowitz
+    type: politics
+    title: 帕薩羅維茨條約
+    start: '1718-07-21'
+    place: eu.pozarevac
+    importance: 2
+    kid: 鄂圖曼承認哈布斯堡取得巴納特、貝爾格勒和小瓦拉幾亞，同時從威尼斯手中保住已奪回的摩里亞。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.austria
+      - polity: eu.venice
+    sources:
+      - 《帕薩羅維茨條約》1718 年 7 月 21 日
+      - 謝潑德《歷史地圖集》1713–1721 年領土調整圖
+    status: draft
+  - id: eu.1720-stockholm-prussia
+    type: politics
+    title: 瑞典把什切青一帶交給普魯士
+    start: '1720-01-21'
+    place: eu.stockholm
+    importance: 2
+    kid: 大北方戰爭後期，瑞典把什切青和佩訥河以南的部分土地交給普魯士。瑞典仍保有更北面的施特拉爾松德。
+    detail: 瑞典舊曆 1 月 21 日，普魯士公曆 2 月 1 日。
+    sides:
+      - polity: eu.sweden
+      - polity: eu.prussia
+    sources:
+      - 《斯德哥爾摩條約》瑞典－普魯士約，1720 年
+      - 謝潑德《歷史地圖集》1713–1721 年領土調整圖
+    status: draft
+  - id: eu.1720-sardinia-exchange
+    type: politics
+    title: 薩伏依交出西西里並接收薩丁尼亞
+    start: '1720-08-08'
+    place: eu.cagliari
+    importance: 2
+    kid: 薩伏依家族把西西里交給哈布斯堡，換到薩丁尼亞島，保住王號。杜林仍是王室治理的中心。
+    sides:
+      - polity: eu.savoy
+      - polity: eu.austria
+    sources:
+      - 《四國同盟條約》1718 年交換條款
+      - 薩丁尼亞王室接管文件 1720 年
+    status: draft
+  - id: eu.1721-nystad
+    type: politics
+    title: 尼斯塔德條約
+    start: '1721-08-30'
+    place: eu.uusikaupunki
+    importance: 2
+    kid: 瑞典把愛沙尼亞、里夫蘭、英格里亞和部分卡累利阿交給俄國。俄軍撤離芬蘭多數地區，俄國保有新出海口。
+    detail: 俄方舊曆 8 月 30 日，新曆 9 月 10 日。維堡、里加等城在和約前已受俄方控制。
+    sides:
+      - polity: eu.sweden
+      - polity: eu.russia
+    sources:
+      - 《尼斯塔德條約》1721 年，俄羅斯國家古文書檔案館
+      - 芬蘭國家檔案館
+    status: draft
+  - id: eu.1721-russian-empire
+    type: politics
+    title: 俄國採用帝國國號
+    start: '1721-10-22'
+    place: eu.saint-petersburg
+    importance: 2
+    kid: 戰後，元老院和教會把皇帝稱號授給彼得一世。俄國以帝國名義同其他歐洲王室交往。
+    detail: 俄國舊曆 10 月 22 日，公曆 11 月 2 日。
+    sides:
+      - polity: eu.russia
+        leaders:
+          - 彼得一世
+    sources:
+      - 俄羅斯元老院與至聖治理會授予皇帝稱號文書，1721 年 10 月 22 日
+    status: draft
+  - id: eu.1723-petersburg-persia
+    type: politics
+    title: 俄國取得裏海西岸駐地
+    start: '1723-09-12'
+    place: eu.saint-petersburg
+    importance: 2
+    kid: 彼得派兵到裏海西岸，控制傑爾賓特和巴庫。伊朗使節簽署條約，但薩法維君主不接受割地。
+    detail: 俄方舊曆，公曆 9 月 23 日。傑爾賓特自 1722 年已換駐軍。
+    sides:
+      - polity: eu.russia
+      - polity: eu.safavid
+    sources:
+      - 《聖彼得堡條約》1723 年，俄波斯裏海沿岸駐軍條款
+    status: draft
+  - id: eu.1734-bitonto
+    type: battle
+    title: 比通托戰役
+    start: '1734-05-25'
+    place: eu.bitonto
+    importance: 2
+    winner: eu.spain
+    kid: 西班牙王子卡洛斯的軍隊擊敗哈布斯堡軍，在那不勒斯建立波旁王室。這個王國有自己的政府。
+    detail: 首都在 5 月 10 日迎接卡洛斯。5 月 25 日的戰役確認較長期控制。
+    sides:
+      - polity: eu.spain
+      - polity: eu.austria
+      - polity: eu.naples
+    sources:
+      - 《維也納和約》1738 年義大利王位條款
+      - 比通托市檔案館 1734 年戰事
+    status: draft
+  - id: eu.1736-nader-shah
+    type: succession
+    title: 納迪爾成為伊朗君主
+    start: '1736-03-08'
+    place: eu.mughan
+    importance: 2
+    kid: 納迪爾召集軍政首領推舉自己當沙阿，建立阿夫沙爾王朝。伊朗軍還掌有高加索若干城市。
+    detail: 日期採公曆換算。
+    sides:
+      - polity: eu.afshar
+      - polity: eu.safavid
+    sources:
+      - 米爾札・馬赫迪汗《征服世界史》納迪爾即位
+      - 《伊朗百科全書》納迪爾沙條
+    status: draft
+  - id: eu.1737-tuscany-lorraine
+    type: succession
+    title: 洛林的法蘭茲繼承托斯卡尼
+    start: '1737-07-09'
+    place: eu.florence
+    importance: 2
+    kid: 美第奇家族最後一位大公去世，洛林公爵法蘭茲繼承托斯卡尼。當地原有政府繼續辦事。
+    sides:
+      - polity: eu.florence
+      - polity: eu.lorraine
+    sources:
+      - 《維也納和約》托斯卡尼繼承條款
+      - 佛羅倫斯國家檔案館梅第奇家族晚期文件
+    status: draft
+  - id: eu.1738-vienna-peace
+    type: politics
+    title: 維也納和約結束波蘭王位繼承戰爭
+    start: '1738-11-18'
+    place: eu.vienna
+    importance: 2
+    kid: 奧古斯特三世保住波蘭王位。另一位候選人斯坦尼斯瓦夫得到洛林，法國與各方也確認義大利的領地安排。
+    detail: 1735 年已有初步和約，斯坦尼斯瓦夫 1737 年接管洛林。
+    sides:
+      - polity: eu.commonwealth
+      - polity: eu.saxony
+      - polity: eu.france
+      - polity: eu.austria
+      - polity: eu.lorraine
+      - polity: eu.naples
+      - polity: eu.sicily
+    sources:
+      - 《維也納和約》1738 年 11 月 18 日
+      - 謝潑德《歷史地圖集》1735–1763 年領土調整圖
+    status: draft
+  - id: eu.1739-belgrade-peace
+    type: politics
+    title: 貝爾格勒條約
+    start: '1739-09-18'
+    place: eu.belgrade
+    importance: 2
+    kid: 哈布斯堡把貝爾格勒和多瑙河南岸部分土地交還鄂圖曼，小瓦拉幾亞也回到瓦拉幾亞政權。
+    sides:
+      - polity: eu.austria
+      - polity: eu.ottoman
+      - polity: eu.wallachia
+    sources:
+      - 《貝爾格勒條約》1739 年 9 月 18 日
+      - 謝潑德《歷史地圖集》1735–1763 年領土調整圖
+    status: draft
+  - id: eu.1740-silesia
+    type: politics
+    title: 普魯士取得西里西亞
+    start: '1740-12-16'
+    end: '1742-06-11'
+    place: eu.wroclaw
+    importance: 1
+    kid: 腓特烈二世趁瑪麗亞・泰瑞莎剛繼承領地時出兵，控制西里西亞大部。和約確認了普魯士的新領土。
+    detail: 起點是普軍越境日，終點為初步和約。部分南部山區仍由哈布斯堡治理。
+    sides:
+      - polity: eu.prussia
+        leaders:
+          - 腓特烈二世
+      - polity: eu.austria
+        leaders:
+          - 瑪麗亞・泰瑞莎
+    sources:
+      - 《布雷斯勞初步和約》1742 年 6 月 11 日
+      - 《柏林和約》1742 年 7 月 28 日
+    status: draft
+  - id: eu.1743-abo
+    type: politics
+    title: 奧布條約
+    start: '1743-08-07'
+    place: eu.turku
+    importance: 2
+    kid: 瑞典想取回失去的波羅的海領地，卻再次戰敗。俄國在新和約中取得芬蘭東南更多土地。
+    detail: 瑞典舊曆 8 月 7 日，新曆 8 月 18 日。新增割地以屈米河一帶為主。
+    sides:
+      - polity: eu.sweden
+      - polity: eu.russia
+    sources:
+      - 《奧布條約》1743 年
+      - 芬蘭國家檔案館
+    status: draft
+  - id: eu.1744-east-frisia
+    type: politics
+    title: 普魯士接管東弗里西亞
+    start: '1744-05-25'
+    place: eu.emden
+    importance: 2
+    kid: 東弗里西亞親王去世且沒有子嗣，普魯士依舊有的繼承權接收沿海地區，艾姆登港也隨之易手。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.hre
+    sources:
+      - 東弗里西亞國家檔案館 1744 年繼承與接管文件
+      - 腓特烈二世《我的時代史》
+    status: draft
+  - id: eu.1745-fontenoy
+    type: battle
+    title: 豐特努瓦戰役
+    start: '1745-05-11'
+    place: eu.fontenoy
+    importance: 2
+    winner: eu.france
+    kid: 法軍為了攻下圖爾奈，阻擋前來救援的盟軍。法軍取勝之後，將戰線推進到奧屬尼德蘭更多城市。
+    sides:
+      - polity: eu.france
+        team: 1
+      - polity: eu.britain
+        team: 2
+      - polity: eu.netherlands
+        team: 2
+      - polity: eu.austria
+        team: 2
+    sources:
+      - 薩克斯元帥豐特努瓦戰報
+      - 法國陸軍博物館戰役圖像
+    status: draft
+  - id: eu.1745-dresden-peace
+    type: politics
+    title: 德勒斯登和約
+    start: '1745-12-25'
+    place: eu.dresden
+    importance: 2
+    kid: 奧地利、薩克森和普魯士停戰。腓特烈二世保有西里西亞，並承認瑪麗亞・泰瑞莎的丈夫當選皇帝。
+    sides:
+      - polity: eu.prussia
+      - polity: eu.austria
+      - polity: eu.saxony
+    sources:
+      - 《德勒斯登和約》1745 年 12 月 25 日
+    status: draft
+  - id: eu.1746-culloden
+    type: battle
+    title: 卡洛登戰役
+    start: '1746-04-16'
+    place: eu.culloden
+    importance: 2
+    winner: eu.britain
+    kid: 查理王子想替斯圖亞特家族奪回王位。他的軍隊在卡洛登戰敗，許多支持者隨後受到懲罰。
+    detail: 英國舊曆 4 月 16 日，新曆 4 月 27 日。
+    sides:
+      - polity: eu.britain
+      - name: 詹姆斯派軍隊
+        leaders:
+          - 查理・愛德華
+    sources:
+      - 坎伯蘭公爵卡洛登戰報，1746 年 4 月
+      - 蘇格蘭歷史環境局戰場登錄
+    status: draft
+  - id: eu.1747-nader-death
+    type: death
+    title: 納迪爾沙遇害，高加索地方汗國興起
+    start: '1747-06-20'
+    place: eu.quchan
+    importance: 2
+    kid: 納迪爾沙遇害後，伊朗王室不再能命令高加索各地。葉里溫、巴庫和傑爾賓特等地的統治者各自掌權。
+    detail: 本圖以納迪爾死後的分治為長期變動，個別汗國開始自主的年月仍有差異。
+    sides:
+      - polity: eu.afshar
+      - polity: eu.erivan
+      - polity: eu.baku-khanate
+      - polity: eu.derbent-khanate
+    sources:
+      - 米爾札・馬赫迪汗《征服世界史》末段
+      - 《伊朗百科全書》納迪爾沙與各汗國條
+    status: draft
+  - id: eu.1748-aix-1748
+    type: politics
+    title: 亞琛和約結束奧地利王位繼承戰爭
+    start: '1748-10-18'
+    place: eu.aachen
+    importance: 2
+    kid: 各國確認瑪麗亞・泰瑞莎保住大部分領地，普魯士保有西里西亞，帕爾馬交給西班牙波旁家族的一位王子。
+    sides:
+      - polity: eu.austria
+      - polity: eu.prussia
+      - polity: eu.france
+      - polity: eu.britain
+      - polity: eu.spain
+      - polity: eu.parma
+    sources:
+      - 《亞琛和約》1748 年 10 月 18 日
+      - 謝潑德《歷史地圖集》1735–1763 年領土調整圖
+    status: draft
+  - id: eu.1705-luneburg-inheritance
+    type: politics
+    title: 漢諾威選侯繼承呂訥堡
+    start: '1705-08-28'
+    place: eu.luneburg
+    importance: 3
+    kid: 策勒的公爵去世後，漢諾威選侯繼承他的領地，呂訥堡格也歸同一政府管理。
+    sides:
+      - polity: eu.hanover
+      - polity: eu.brunswick
+    sources:
+      - 下薩克森州檔案館策勒宮廷繼承檔案，1705 年
+    status: draft
+  - id: eu.1715-morea-lost
+    type: politics
+    title: 鄂圖曼重占摩里亞
+    start: ~1715-09
+    place: eu.nauplion
+    importance: 2
+    kid: 鄂圖曼軍重攻伯羅奔尼撒半島，威尼斯守軍失去多座城堡。1718 年和約確認鄂圖曼治理大部分半島。
+    detail: 主要城鎮於夏季逐一失守，本圖以秋初軍政穩定的月份近似。
+    sides:
+      - polity: eu.ottoman
+      - polity: eu.venice
+    sources:
+      - 《帕薩羅維茨條約》威鄂條款
+      - 威尼斯國家檔案館摩里亞戰事文書
+    status: draft
+  - id: eu.1732-oran-spanish
+    type: politics
+    title: 西班牙重新占領奧蘭
+    start: ~1732-07
+    place: eu.oran
+    importance: 3
+    kid: 西班牙遠征軍攻回奧蘭港。阿爾及爾攝政領仍管周圍不少地區，地圖只將港城所在的格換色。
+    detail: 6 月下旬登陸，接管落在 6 月底至 7 月初。
+    sides:
+      - polity: eu.spain
+      - polity: eu.algiers
+    sources:
+      - 西班牙皇家歷史學院奧蘭遠征圖與文書 1732 年
+    status: draft
+  - id: eu.1734-novara-savoy
+    type: politics
+    title: 薩伏依取得諾瓦拉一帶
+    start: ~1734-07
+    place: eu.novara
+    importance: 3
+    kid: 薩伏依的軍隊進占米蘭附近，戰後只保有諾瓦拉等部分地區。奧地利重新管理米蘭。
+    detail: 1733–1734 年先有軍事占領，1738 年和約確認保有地。取可證占領年，逐城交接月待查。
+    sides:
+      - polity: eu.savoy
+      - polity: eu.austria
+    sources:
+      - 《維也納和約》1738 年薩伏依割地條款
+      - 謝潑德《歷史地圖集》1735–1763 年領土調整圖
+    status: draft

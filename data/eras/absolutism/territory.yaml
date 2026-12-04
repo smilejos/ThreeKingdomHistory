@@ -1,0 +1,848 @@
+changes:
+  - {t: 1648-11, unit: europe.london, owner: eu.england}
+  - {t: 1648-11, unit: europe.dover, owner: eu.england}
+  - {t: 1648-11, unit: europe.brighton, owner: eu.england}
+  - {t: 1648-11, unit: europe.southend-on-sea, owner: eu.england}
+  - {t: 1648-11, unit: europe.winchester, owner: eu.england}
+  - {t: 1648-11, unit: europe.plymouth, owner: eu.england}
+  - {t: 1648-11, unit: europe.penzance, owner: eu.england}
+  - {t: 1648-11, unit: europe.bath, owner: eu.england}
+  - {t: 1648-11, unit: europe.oxford, owner: eu.england}
+  - {t: 1648-11, unit: europe.birmingham, owner: eu.england}
+  - {t: 1648-11, unit: europe.chester, owner: eu.england}
+  - {t: 1648-11, unit: europe.manchester, owner: eu.england}
+  - {t: 1648-11, unit: europe.leicester, owner: eu.england}
+  - {t: 1648-11, unit: europe.nottingham, owner: eu.england}
+  - {t: 1648-11, unit: europe.cambridge, owner: eu.england}
+  - {t: 1648-11, unit: europe.norwich, owner: eu.england}
+  - {t: 1648-11, unit: europe.ipswich, owner: eu.england}
+  - {t: 1648-11, unit: europe.york, owner: eu.england}
+  - {t: 1648-11, unit: europe.carlisle, owner: eu.england}
+  - {t: 1648-11, unit: europe.newcastle, owner: eu.england}
+  - {t: 1648-11, unit: europe.cardiff, owner: eu.england}
+  - {t: 1648-11, unit: europe.swansea, owner: eu.england}
+  - {t: 1648-11, unit: europe.aberystwyth, owner: eu.england}
+  - {t: 1648-11, unit: europe.caernarfon, owner: eu.england}
+  - {t: 1648-11, unit: europe.edinburgh, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.dumfries, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.glasgow, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.aberdeen, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.inverness, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.stornoway, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.kirkwall, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.lerwick, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.douglas, owner: eu.man}
+  - {t: 1648-11, unit: europe.isle-of-wight, owner: eu.england}
+  - {t: 1648-11, unit: europe.dublin, owner: eu.england}
+  - {t: 1648-11, unit: europe.kilkenny, owner: eu.ireland-confederate}
+  - {t: 1648-11, unit: europe.cork, owner: eu.english-royalists}
+  - {t: 1648-11, unit: europe.limerick, owner: eu.ireland-confederate}
+  - {t: 1648-11, unit: europe.galway, owner: eu.ireland-confederate}
+  - {t: 1648-11, unit: europe.donegal, owner: eu.ireland-confederate}
+  - {t: 1648-11, unit: europe.muineachan, owner: eu.ireland-confederate}
+  - {t: 1648-11, unit: europe.derry, owner: eu.england}
+  - {t: 1648-11, unit: europe.belfast, owner: eu.scotland}
+  - {t: 1648-11, unit: europe.santiago-de-compostela, owner: eu.spain}
+  - {t: 1648-11, unit: europe.oviedo, owner: eu.spain}
+  - {t: 1648-11, unit: europe.santander, owner: eu.spain}
+  - {t: 1648-11, unit: europe.bilbao, owner: eu.spain}
+  - {t: 1648-11, unit: europe.pamplona, owner: eu.spain}
+  - {t: 1648-11, unit: europe.jaca, owner: eu.spain}
+  - {t: 1648-11, unit: europe.zaragoza, owner: eu.spain}
+  - {t: 1648-11, unit: europe.lleida, owner: eu.spain}
+  - {t: 1648-11, unit: europe.barcelona, owner: eu.france}
+  - {t: 1648-11, unit: europe.girona, owner: eu.france}
+  - {t: 1648-11, unit: europe.valencia, owner: eu.spain}
+  - {t: 1648-11, unit: europe.alicante, owner: eu.spain}
+  - {t: 1648-11, unit: europe.murcia, owner: eu.spain}
+  - {t: 1648-11, unit: europe.palma, owner: eu.spain}
+  - {t: 1648-11, unit: europe.leon, owner: eu.spain}
+  - {t: 1648-11, unit: europe.salamanca, owner: eu.spain}
+  - {t: 1648-11, unit: europe.burgos, owner: eu.spain}
+  - {t: 1648-11, unit: europe.segovia, owner: eu.spain}
+  - {t: 1648-11, unit: europe.madrid, owner: eu.spain}
+  - {t: 1648-11, unit: europe.toledo, owner: eu.spain}
+  - {t: 1648-11, unit: europe.albacete, owner: eu.spain}
+  - {t: 1648-11, unit: europe.merida, owner: eu.spain}
+  - {t: 1648-11, unit: europe.badajoz, owner: eu.spain}
+  - {t: 1648-11, unit: europe.linares, owner: eu.spain}
+  - {t: 1648-11, unit: europe.cordoba, owner: eu.spain}
+  - {t: 1648-11, unit: europe.seville, owner: eu.spain}
+  - {t: 1648-11, unit: europe.huelva, owner: eu.spain}
+  - {t: 1648-11, unit: europe.algeciras, owner: eu.spain}
+  - {t: 1648-11, unit: europe.gibraltar, owner: eu.spain}
+  - {t: 1648-11, unit: europe.malaga, owner: eu.spain}
+  - {t: 1648-11, unit: europe.granada, owner: eu.spain}
+  - {t: 1648-11, unit: europe.almeria, owner: eu.spain}
+  - {t: 1648-11, unit: europe.braga, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.porto, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.guarda, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.coimbra, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.lisbon, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.evora, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.faro, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.paris, owner: eu.france}
+  - {t: 1648-11, unit: europe.orleans, owner: eu.france}
+  - {t: 1648-11, unit: europe.tours, owner: eu.france}
+  - {t: 1648-11, unit: europe.blois, owner: eu.france}
+  - {t: 1648-11, unit: europe.bourges, owner: eu.france}
+  - {t: 1648-11, unit: europe.troyes, owner: eu.france}
+  - {t: 1648-11, unit: europe.reims, owner: eu.france}
+  - {t: 1648-11, unit: europe.amiens, owner: eu.france}
+  - {t: 1648-11, unit: europe.arras, owner: eu.france}
+  - {t: 1648-11, unit: europe.calais, owner: eu.france}
+  - {t: 1648-11, unit: europe.lille, owner: eu.spain}
+  - {t: 1648-11, unit: europe.rouen, owner: eu.france}
+  - {t: 1648-11, unit: europe.caen, owner: eu.france}
+  - {t: 1648-11, unit: europe.cherbourg, owner: eu.france}
+  - {t: 1648-11, unit: europe.le-mans, owner: eu.france}
+  - {t: 1648-11, unit: europe.angers, owner: eu.france}
+  - {t: 1648-11, unit: europe.nantes, owner: eu.france}
+  - {t: 1648-11, unit: europe.rennes, owner: eu.france}
+  - {t: 1648-11, unit: europe.brest, owner: eu.france}
+  - {t: 1648-11, unit: europe.poitier, owner: eu.france}
+  - {t: 1648-11, unit: europe.la-rochelle, owner: eu.france}
+  - {t: 1648-11, unit: europe.limoges, owner: eu.france}
+  - {t: 1648-11, unit: europe.bordeaux, owner: eu.france}
+  - {t: 1648-11, unit: europe.biarritz, owner: eu.france}
+  - {t: 1648-11, unit: europe.auch, owner: eu.france}
+  - {t: 1648-11, unit: europe.toulouse, owner: eu.france}
+  - {t: 1648-11, unit: europe.perpignan, owner: eu.france}
+  - {t: 1648-11, unit: europe.beziers, owner: eu.france}
+  - {t: 1648-11, unit: europe.clermont-ferrand, owner: eu.france}
+  - {t: 1648-11, unit: europe.lyon, owner: eu.france}
+  - {t: 1648-11, unit: europe.dijon, owner: eu.france}
+  - {t: 1648-11, unit: europe.besancon, owner: eu.spain}
+  - {t: 1648-11, unit: europe.grenoble, owner: eu.france}
+  - {t: 1648-11, unit: europe.annecy, owner: eu.savoy}
+  - {t: 1648-11, unit: europe.avignon, owner: eu.papal}
+  - {t: 1648-11, unit: europe.marseille, owner: eu.france}
+  - {t: 1648-11, unit: europe.nice, owner: eu.savoy}
+  - {t: 1648-11, unit: europe.bastia, owner: eu.genoa}
+  - {t: 1648-11, unit: europe.nancy, owner: eu.france}
+  - {t: 1648-11, unit: europe.metz, owner: eu.france}
+  - {t: 1648-11, unit: europe.strasbourg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.mulhouse, owner: eu.france}
+  - {t: 1648-11, unit: europe.carpentras, owner: eu.papal}
+  - {t: 1648-11, unit: europe.amsterdam, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.the-hague, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.middelburg, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.utrecht, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.arnhem, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.groningen, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.leeuwarden, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.s-hertogenbosch, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.maastricht, owner: eu.netherlands}
+  - {t: 1648-11, unit: europe.antwerpen, owner: eu.spain}
+  - {t: 1648-11, unit: europe.brugge, owner: eu.spain}
+  - {t: 1648-11, unit: europe.brussels, owner: eu.spain}
+  - {t: 1648-11, unit: europe.mons, owner: eu.spain}
+  - {t: 1648-11, unit: europe.namur, owner: eu.spain}
+  - {t: 1648-11, unit: europe.liege, owner: eu.hre}
+  - {t: 1648-11, unit: europe.luxembourg, owner: eu.spain}
+  - {t: 1648-11, unit: europe.flensburg, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.kiel, owner: eu.schleswig-holstein}
+  - {t: 1648-11, unit: europe.lubeck, owner: eu.hre}
+  - {t: 1648-11, unit: europe.hamburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.bremen, owner: eu.hre}
+  - {t: 1648-11, unit: europe.emden, owner: eu.hre}
+  - {t: 1648-11, unit: europe.oldenburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.osnabruck, owner: eu.hre}
+  - {t: 1648-11, unit: europe.hanover, owner: eu.hanover}
+  - {t: 1648-11, unit: europe.braunschweig, owner: eu.brunswick}
+  - {t: 1648-11, unit: europe.luneburg, owner: eu.brunswick}
+  - {t: 1648-11, unit: europe.munster, owner: eu.hre}
+  - {t: 1648-11, unit: europe.essen, owner: eu.hre}
+  - {t: 1648-11, unit: europe.cologne, owner: eu.hre}
+  - {t: 1648-11, unit: europe.aachen, owner: eu.hre}
+  - {t: 1648-11, unit: europe.koblenz, owner: eu.hre}
+  - {t: 1648-11, unit: europe.trier, owner: eu.hre}
+  - {t: 1648-11, unit: europe.saarbrucken, owner: eu.hre}
+  - {t: 1648-11, unit: europe.mainz, owner: eu.hre}
+  - {t: 1648-11, unit: europe.mannheim, owner: eu.palatinate}
+  - {t: 1648-11, unit: europe.frankfurt, owner: eu.hre}
+  - {t: 1648-11, unit: europe.giessen, owner: eu.hesse-darmstadt}
+  - {t: 1648-11, unit: europe.kassel, owner: eu.hesse-kassel}
+  - {t: 1648-11, unit: europe.fulda, owner: eu.hre}
+  - {t: 1648-11, unit: europe.wurzburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.nurnberg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.hof, owner: eu.hre}
+  - {t: 1648-11, unit: europe.regensburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.passau, owner: eu.hre}
+  - {t: 1648-11, unit: europe.munich, owner: eu.bavaria}
+  - {t: 1648-11, unit: europe.augsburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.stuttgart, owner: eu.wurttemberg}
+  - {t: 1648-11, unit: europe.karlsruhe, owner: eu.hre}
+  - {t: 1648-11, unit: europe.freiburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.schwerin, owner: eu.hre}
+  - {t: 1648-11, unit: europe.stralsund, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.magdeburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.salzwedel, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.erfurt, owner: eu.hre}
+  - {t: 1648-11, unit: europe.eisenach, owner: eu.hre}
+  - {t: 1648-11, unit: europe.leipzig, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.wittenberg, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.dresden, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.chemnitz, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.gorlitz, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.cottbus, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.potsdam, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.neuruppin, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.prenzlau, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.berlin, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.west-berlin, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.frankfurt-an-der-oder, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.geneva, owner: eu.geneva}
+  - {t: 1648-11, unit: europe.lausanne, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.sion, owner: eu.valais}
+  - {t: 1648-11, unit: europe.bern, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.basel, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.luzern, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.zurich, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.chur, owner: eu.grisons}
+  - {t: 1648-11, unit: europe.bellinzona, owner: eu.swiss}
+  - {t: 1648-11, unit: europe.innsbruck, owner: eu.austria}
+  - {t: 1648-11, unit: europe.salzburg, owner: eu.hre}
+  - {t: 1648-11, unit: europe.klagenfurt, owner: eu.austria}
+  - {t: 1648-11, unit: europe.linz, owner: eu.austria}
+  - {t: 1648-11, unit: europe.graz, owner: eu.austria}
+  - {t: 1648-11, unit: europe.vienna, owner: eu.austria}
+  - {t: 1648-11, unit: europe.eisenstadt, owner: eu.austria}
+  - {t: 1648-11, unit: europe.aosta, owner: eu.savoy}
+  - {t: 1648-11, unit: europe.turin, owner: eu.savoy}
+  - {t: 1648-11, unit: europe.novara, owner: eu.spain}
+  - {t: 1648-11, unit: europe.como, owner: eu.spain}
+  - {t: 1648-11, unit: europe.milan, owner: eu.spain}
+  - {t: 1648-11, unit: europe.bergamo, owner: eu.venice}
+  - {t: 1648-11, unit: europe.cremona, owner: eu.spain}
+  - {t: 1648-11, unit: europe.verona, owner: eu.venice}
+  - {t: 1648-11, unit: europe.mantua, owner: eu.mantua}
+  - {t: 1648-11, unit: europe.trento, owner: eu.hre}
+  - {t: 1648-11, unit: europe.bolzano, owner: eu.austria}
+  - {t: 1648-11, unit: europe.venice, owner: eu.venice}
+  - {t: 1648-11, unit: europe.udine, owner: eu.venice}
+  - {t: 1648-11, unit: europe.trieste, owner: eu.austria}
+  - {t: 1648-11, unit: europe.genoa, owner: eu.genoa}
+  - {t: 1648-11, unit: europe.parma, owner: eu.parma}
+  - {t: 1648-11, unit: europe.modena, owner: eu.ferrara}
+  - {t: 1648-11, unit: europe.ferrara, owner: eu.papal}
+  - {t: 1648-11, unit: europe.bologna, owner: eu.papal}
+  - {t: 1648-11, unit: europe.ravenna, owner: eu.papal}
+  - {t: 1648-11, unit: europe.lucca, owner: eu.lucca}
+  - {t: 1648-11, unit: europe.pisa, owner: eu.florence}
+  - {t: 1648-11, unit: europe.florence, owner: eu.florence}
+  - {t: 1648-11, unit: europe.siena, owner: eu.florence}
+  - {t: 1648-11, unit: europe.grosseto, owner: eu.florence}
+  - {t: 1648-11, unit: europe.ancona, owner: eu.papal}
+  - {t: 1648-11, unit: europe.urbino, owner: eu.papal}
+  - {t: 1648-11, unit: europe.perugia, owner: eu.papal}
+  - {t: 1648-11, unit: europe.spoleto, owner: eu.papal}
+  - {t: 1648-11, unit: europe.rome, owner: eu.papal}
+  - {t: 1648-11, unit: europe.frosinone, owner: eu.papal}
+  - {t: 1648-11, unit: europe.l-aquila, owner: eu.spain}
+  - {t: 1648-11, unit: europe.campobasso, owner: eu.spain}
+  - {t: 1648-11, unit: europe.naples, owner: eu.spain}
+  - {t: 1648-11, unit: europe.benevento, owner: eu.spain}
+  - {t: 1648-11, unit: europe.foggia, owner: eu.spain}
+  - {t: 1648-11, unit: europe.bari, owner: eu.spain}
+  - {t: 1648-11, unit: europe.lecce, owner: eu.spain}
+  - {t: 1648-11, unit: europe.catanzaro, owner: eu.spain}
+  - {t: 1648-11, unit: europe.messina, owner: eu.spain}
+  - {t: 1648-11, unit: europe.catania, owner: eu.spain}
+  - {t: 1648-11, unit: europe.palermo, owner: eu.spain}
+  - {t: 1648-11, unit: europe.sassari, owner: eu.spain}
+  - {t: 1648-11, unit: europe.cagliari, owner: eu.spain}
+  - {t: 1648-11, unit: europe.valletta, owner: eu.hospital}
+  - {t: 1648-11, unit: europe.reykjavik, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.isafjor-ur, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.akureyri, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.egilssta-ir, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.torshavn, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.bergen, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.stavanger, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.oslo, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.trondheim, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.bodo, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.svolv-r, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.tromso, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.hammerfest, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.malmo, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.goteborg, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.karlstad, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.linkoping, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.visby, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.stockholm, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.uppsala, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.ostersund, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.umea, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.lulea, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.kiruna, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.turku, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.mariehamn, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.helsinki, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.tampere, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.vaasa, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.joensuu, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.lappeenranta, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.oulu, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.sodankyla, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.kirkenes, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.vyborg, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.svetogorsk, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.murmansk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.nikel, owner: eu.russia}
+  - {t: 1648-11, unit: europe.arhus, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.aalborg, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.odense, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.copenhagen, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.r-nne, owner: eu.denmark}
+  - {t: 1648-11, unit: europe.sortavala, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.tallinn, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.tartu, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.narva, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.kuressaare, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.riga, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.jelgava, owner: eu.courland}
+  - {t: 1648-11, unit: europe.ventspils, owner: eu.courland}
+  - {t: 1648-11, unit: europe.daugavpils, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.valmiera, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.klaipeda, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.siauliai, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.kaunas, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.vilnius, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.kaliningrad, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.chernyakhovsk, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.szczecin, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.koszalin, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.gdansk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.elblag, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.olsztyn, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.torun, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.bydgoszcz, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.poznan, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.krosno-odrzanskie, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.gorzow-wielkopolski, owner: eu.prussia}
+  - {t: 1648-11, unit: europe.zary, owner: eu.saxony}
+  - {t: 1648-11, unit: europe.wroclaw, owner: eu.austria}
+  - {t: 1648-11, unit: europe.opole, owner: eu.austria}
+  - {t: 1648-11, unit: europe.kalisz, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.lodz, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.warsaw, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.bialystok, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.suwalki, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.lublin, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.krakow, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.rzeszow, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.prague, owner: eu.austria}
+  - {t: 1648-11, unit: europe.plzen, owner: eu.austria}
+  - {t: 1648-11, unit: europe.ceske-budejovice, owner: eu.austria}
+  - {t: 1648-11, unit: europe.cheb, owner: eu.austria}
+  - {t: 1648-11, unit: europe.usti-nad-labem, owner: eu.austria}
+  - {t: 1648-11, unit: europe.liberec, owner: eu.austria}
+  - {t: 1648-11, unit: europe.brno, owner: eu.austria}
+  - {t: 1648-11, unit: europe.ostrava, owner: eu.austria}
+  - {t: 1648-11, unit: europe.znojmo, owner: eu.austria}
+  - {t: 1648-11, unit: europe.bratislava, owner: eu.austria}
+  - {t: 1648-11, unit: europe.zilina, owner: eu.austria}
+  - {t: 1648-11, unit: europe.banska-bystrica, owner: eu.austria}
+  - {t: 1648-11, unit: europe.kosice, owner: eu.austria}
+  - {t: 1648-11, unit: europe.komarno, owner: eu.austria}
+  - {t: 1648-11, unit: europe.budapest, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.gyor, owner: eu.austria}
+  - {t: 1648-11, unit: europe.veszprem, owner: eu.austria}
+  - {t: 1648-11, unit: europe.pecs, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.eger, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.miskolc, owner: eu.austria}
+  - {t: 1648-11, unit: europe.szeged, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.debrecen, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.kecskemet, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.satu-mare, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.oradea, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.timisoara, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.cluj-napoca, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.sibiu, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.brasov, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.miercurea-ciuc, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.craiova, owner: eu.wallachia}
+  - {t: 1648-11, unit: europe.bucharest, owner: eu.wallachia}
+  - {t: 1648-11, unit: europe.braila, owner: eu.wallachia}
+  - {t: 1648-11, unit: europe.constanta, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.suceava, owner: eu.moldavia}
+  - {t: 1648-11, unit: europe.iasi, owner: eu.moldavia}
+  - {t: 1648-11, unit: europe.ljubljana, owner: eu.austria}
+  - {t: 1648-11, unit: europe.zagreb, owner: eu.austria}
+  - {t: 1648-11, unit: europe.osijek, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.rijeka, owner: eu.austria}
+  - {t: 1648-11, unit: europe.pula, owner: eu.venice}
+  - {t: 1648-11, unit: europe.split, owner: eu.venice}
+  - {t: 1648-11, unit: europe.dubrovnik, owner: eu.ragusa}
+  - {t: 1648-11, unit: europe.banja-luka, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sarajevo, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.mostar, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.novi-sad, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.belgrade, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kragujevac, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.nis, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.pec, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.pristina, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.prizren, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.podgorica, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.shkoder, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.durres, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.vlore, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.skopje, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.bitola, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sofia, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.turnovo, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.ruse, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.dobrich, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.burgas, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.plovdiv, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.edirne, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.knin, owner: eu.venice}
+  - {t: 1648-11, unit: europe.thessaloniki, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.komotini, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.ioanina, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.larissa, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kerkira, owner: eu.venice}
+  - {t: 1648-11, unit: europe.chalkida, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.athens, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.patra, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.arcadia, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sparti, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.ermoupoli, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.mitilini, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.hios, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.rodos, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.hania, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.iraklio, owner: eu.venice}
+  - {t: 1648-11, unit: europe.lviv, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.uzhgorod, owner: eu.transylvania}
+  - {t: 1648-11, unit: europe.chernivtsi, owner: eu.moldavia}
+  - {t: 1648-11, unit: europe.ternopil, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.lutsk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.zhytomyr, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.kyiv, owner: eu.cossacks}
+  - {t: 1648-11, unit: europe.chernihiv, owner: eu.cossacks}
+  - {t: 1648-11, unit: europe.sumy, owner: null}
+  - {t: 1648-11, unit: europe.kharkiv, owner: null}
+  - {t: 1648-11, unit: europe.poltava, owner: eu.cossacks}
+  - {t: 1648-11, unit: europe.uman, owner: eu.cossacks}
+  - {t: 1648-11, unit: europe.vinnytsya, owner: eu.cossacks}
+  - {t: 1648-11, unit: europe.kamyanets-podilskyy, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.dnipro, owner: eu.zaporizhian-sich}
+  - {t: 1648-11, unit: europe.zaporizhzhya, owner: eu.zaporizhian-sich}
+  - {t: 1648-11, unit: europe.donetsk, owner: null}
+  - {t: 1648-11, unit: europe.mariupol, owner: null}
+  - {t: 1648-11, unit: europe.kherson, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.odessa, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.izmayil, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.chisinau, owner: eu.moldavia}
+  - {t: 1648-11, unit: europe.balti, owner: eu.moldavia}
+  - {t: 1648-11, unit: europe.tiraspol, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.simferopol, owner: eu.crimea}
+  - {t: 1648-11, unit: europe.sevastopol, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kerch, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.brest-belarus, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.pinsk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.hrodna, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.minsk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.polatsk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.mahilyow, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.pskov, owner: eu.russia}
+  - {t: 1648-11, unit: europe.velikiy-novgorod, owner: eu.russia}
+  - {t: 1648-11, unit: europe.saint-petersburg, owner: eu.sweden}
+  - {t: 1648-11, unit: europe.petrozavodsk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.kem, owner: eu.russia}
+  - {t: 1648-11, unit: europe.smolensk, owner: eu.commonwealth}
+  - {t: 1648-11, unit: europe.bryansk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.kursk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.tver, owner: eu.russia}
+  - {t: 1648-11, unit: europe.vologda, owner: eu.russia}
+  - {t: 1648-11, unit: europe.moscow, owner: eu.russia}
+  - {t: 1648-11, unit: europe.tula, owner: eu.russia}
+  - {t: 1648-11, unit: europe.ryazan, owner: eu.russia}
+  - {t: 1648-11, unit: europe.yaroslavl, owner: eu.russia}
+  - {t: 1648-11, unit: europe.vladimir, owner: eu.russia}
+  - {t: 1648-11, unit: europe.kostroma, owner: eu.russia}
+  - {t: 1648-11, unit: europe.nizhny-novgorod, owner: eu.russia}
+  - {t: 1648-11, unit: europe.voronezh, owner: eu.russia}
+  - {t: 1648-11, unit: europe.rostov, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.krasnodar, owner: eu.nogai-small}
+  - {t: 1648-11, unit: europe.stavropol, owner: null}
+  - {t: 1648-11, unit: europe.istanbul, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.canakkale, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.izmit, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.bursa, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.izmir, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.eskisehir, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.ankara, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kastamonu, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.trabzon, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.antalya, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.konya, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kayseri, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.adana, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sivas, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.erzurum, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.diyarbakir, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.van, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kars, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.nicosia, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.famagusta, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.kyrenia, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sochi, owner: null}
+  - {t: 1648-11, unit: europe.sukhumi, owner: eu.abkhazia-principality}
+  - {t: 1648-11, unit: europe.kutaisi, owner: eu.mingrelia}
+  - {t: 1648-11, unit: europe.batumi, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.tbilisi, owner: eu.safavid}
+  - {t: 1648-11, unit: europe.derbent, owner: eu.safavid}
+  - {t: 1648-11, unit: europe.yerevan, owner: eu.safavid}
+  - {t: 1648-11, unit: europe.baku, owner: eu.safavid}
+  - {t: 1648-11, unit: europe.antakya, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.sanliurfa, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.aleppo, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.damascus, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.dayr-az-zawr, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.tarabulus, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.haifa, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.jerusalem, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.gaza-city, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.amman, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.al-aqabah, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.mosul, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.baghdad, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.basra, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.al-qaim, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.tangier, owner: eu.portugal}
+  - {t: 1648-11, unit: europe.fez, owner: eu.dila}
+  - {t: 1648-11, unit: europe.rabat, owner: eu.sala}
+  - {t: 1648-11, unit: europe.marrakesh, owner: eu.saadi}
+  - {t: 1648-11, unit: europe.agadir, owner: eu.saadi}
+  - {t: 1648-11, unit: europe.tlemcen, owner: eu.algiers}
+  - {t: 1648-11, unit: europe.oran, owner: eu.spain}
+  - {t: 1648-11, unit: europe.algiers, owner: eu.algiers}
+  - {t: 1648-11, unit: europe.constantine, owner: eu.algiers}
+  - {t: 1648-11, unit: europe.tunis, owner: eu.tunis}
+  - {t: 1648-11, unit: europe.qairouan, owner: eu.tunis}
+  - {t: 1648-11, unit: europe.gabes, owner: eu.tunis}
+  - {t: 1648-11, unit: europe.tripoli, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.surt, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.banghazi, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.tubruq, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.matruh, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.el-alamein, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.alexandria, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.cairo, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.suez, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.el-arish, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.asyut, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.luxor, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.aswan, owner: eu.ottoman}
+  - {t: 1648-11, unit: europe.archangel, owner: eu.russia}
+  - {t: 1648-11, unit: europe.krasino, owner: null}
+  - {t: 1648-11, unit: europe.naryan-mar, owner: eu.russia}
+  - {t: 1648-11, unit: europe.syktyvkar, owner: eu.russia}
+  - {t: 1648-11, unit: europe.pechora, owner: eu.russia}
+  - {t: 1648-11, unit: europe.inta, owner: eu.russia}
+  - {t: 1648-11, unit: europe.kirov, owner: eu.russia}
+  - {t: 1648-11, unit: europe.kazan, owner: eu.russia}
+  - {t: 1648-11, unit: europe.ulyanovsk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.samara, owner: eu.russia}
+  - {t: 1648-11, unit: europe.saratov, owner: eu.russia}
+  - {t: 1648-11, unit: europe.volgograd, owner: eu.russia}
+  - {t: 1648-11, unit: europe.astrakhan, owner: eu.russia}
+  - {t: 1648-11, unit: europe.elista, owner: eu.kalmyk}
+  - {t: 1648-11, unit: europe.perm, owner: eu.russia}
+  - {t: 1648-11, unit: europe.solikamsk, owner: eu.russia}
+  - {t: 1648-11, unit: europe.ufa, owner: eu.russia}
+  - {t: 1648-11, unit: europe.orenburg, owner: null}
+  - {t: 1648-11, unit: europe.magnitogorsk, owner: null}
+  - {t: '1649-01-17', unit: europe.kilkenny, owner: eu.irish-royalists, event: eu.1649-ormond-peace, note: 邦聯與王黨總督協議後由王黨聯軍管守。}
+  - {t: '1649-01-17', unit: europe.limerick, owner: eu.irish-royalists, event: eu.1649-ormond-peace, note: 邦聯與王黨總督協議後由王黨聯軍管守。}
+  - {t: '1649-01-17', unit: europe.galway, owner: eu.irish-royalists, event: eu.1649-ormond-peace, note: 邦聯與王黨總督協議後由王黨聯軍管守。}
+  - {t: '1649-01-17', unit: europe.donegal, owner: eu.irish-royalists, event: eu.1649-ormond-peace, note: 邦聯與王黨總督協議後由王黨聯軍管守。}
+  - {t: '1649-01-17', unit: europe.muineachan, owner: eu.irish-royalists, event: eu.1649-ormond-peace, note: 邦聯與王黨總督協議後由王黨聯軍管守。}
+  - {t: '1649-10-16', unit: europe.cork, owner: eu.england, note: 科克駐軍倒向國會。參奧蒙德 1649 年致王室書信、克倫威爾致倫索爾同年 11 月書。}
+  - {t: '1649-12-13', unit: europe.belfast, owner: eu.england, note: 卡里克弗格斯蘇格蘭駐軍向國會軍投降，參克倫威爾致倫索爾同年 12 月書。}
+  - {t: '1650-03-28', unit: europe.kilkenny, owner: eu.england, note: 克倫威爾 1650 年 4 月 2 日報告基爾肯尼議降。}
+  - {t: '1650-09-07', unit: europe.edinburgh, owner: eu.england, note: 鄧巴後國會軍掌控低地重要路線。參克倫威爾 1650 年 9 月軍報，愛丁堡城堡另於 12 月投降。}
+  - {t: '1650-09-07', unit: europe.dumfries, owner: eu.england, note: 鄧巴後國會軍掌控低地重要路線。參克倫威爾 1650 年 9 月軍報，愛丁堡城堡另於 12 月投降。}
+  - {t: '1650-09-07', unit: europe.glasgow, owner: eu.england, note: 鄧巴後國會軍掌控低地重要路線。參克倫威爾 1650 年 9 月軍報，愛丁堡城堡另於 12 月投降。}
+  - {t: 1651-09, unit: europe.aberdeen, owner: eu.england, note: 1651 年末蒙克部駐軍擴及北部。參蘇格蘭國家檔案館護國政府軍政文書。}
+  - {t: 1651-09, unit: europe.inverness, owner: eu.england, note: 1651 年末蒙克部駐軍擴及北部。參蘇格蘭國家檔案館護國政府軍政文書。}
+  - {t: '1651-10-27', unit: europe.limerick, owner: eu.england, event: eu.1651-limerick}
+  - {t: '1652-05-12', unit: europe.galway, owner: eu.england, event: eu.1652-galway, note: 西部守軍投降與北中部整合分期，以西部主要據點的交接作近似。}
+  - {t: '1652-05-12', unit: europe.donegal, owner: eu.england, event: eu.1652-galway, note: 西部守軍投降與北中部整合分期，以西部主要據點的交接作近似。}
+  - {t: '1652-05-12', unit: europe.muineachan, owner: eu.england, event: eu.1652-galway, note: 西部守軍投降與北中部整合分期，以西部主要據點的交接作近似。}
+  - {t: '1652-10-13', unit: europe.barcelona, owner: eu.spain, event: eu.1652-barcelona-returns}
+  - {t: '1652-10-13', unit: europe.girona, owner: eu.spain, event: eu.1652-barcelona-returns}
+  - {t: '1653-05-04', unit: europe.koszalin, owner: eu.prussia, event: eu.1653-stettin-recess}
+  - {t: '1654-04-12', unit: europe.stornoway, owner: eu.england, event: eu.1654-scottish-union-ordinance, note: 軍事管治與合併法令覆及北部島嶼。地方組織仍延續。}
+  - {t: '1654-04-12', unit: europe.kirkwall, owner: eu.england, event: eu.1654-scottish-union-ordinance, note: 軍事管治與合併法令覆及北部島嶼。地方組織仍延續。}
+  - {t: '1654-04-12', unit: europe.lerwick, owner: eu.england, event: eu.1654-scottish-union-ordinance, note: 軍事管治與合併法令覆及北部島嶼。地方組織仍延續。}
+  - {t: 1654-07, unit: europe.sumy, owner: eu.russia, note: 據卡爾可夫、蘇梅市建城史，斯洛博達哥薩克陸續形成聚落，向沙皇效忠。建城傳統採 1650 年代，呈現東側屯墾而非割地。}
+  - {t: 1654-07, unit: europe.kharkiv, owner: eu.russia, note: 據卡爾可夫、蘇梅市建城史，斯洛博達哥薩克陸續形成聚落，向沙皇效忠。建城傳統採 1650 年代，呈現東側屯墾而非割地。}
+  - {t: '1654-09-23', unit: europe.smolensk, owner: eu.russia, event: eu.1654-smolensk}
+  - {t: '1655-08-08', unit: europe.vilnius, owner: eu.russia, event: eu.1655-vilnius-falls}
+  - {t: '1658-02-26', unit: europe.malmo, owner: eu.sweden, event: eu.1658-roskilde}
+  - {t: '1658-02-26', unit: europe.trondheim, owner: eu.sweden, event: eu.1658-roskilde}
+  - {t: '1658-02-26', unit: europe.r-nne, owner: eu.sweden, event: eu.1658-roskilde}
+  - {t: 1658-12, unit: europe.r-nne, owner: eu.denmark, note: 博恩霍爾姆起事後恢復丹麥治理，1660 年獲條約承認。參丹麥國家檔案館《哥本哈根條約》。}
+  - {t: ~1659-07, unit: europe.marrakesh, owner: null, note: 薩阿德末王被殺，首都周邊改由地方權力管治，約 1669 年納入阿拉維王朝。據納西里《馬格里布諸國史》。}
+  - {t: ~1659-07, unit: europe.agadir, owner: null, note: 薩阿德末王被殺，首都周邊改由地方權力管治，約 1669 年納入阿拉維王朝。據納西里《馬格里布諸國史》。}
+  - {t: '1660-05-29', unit: europe.edinburgh, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.dumfries, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.glasgow, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.aberdeen, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.inverness, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.stornoway, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.kirkwall, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-05-29', unit: europe.lerwick, owner: eu.scotland, event: eu.1660-restoration}
+  - {t: '1660-06-06', unit: europe.trondheim, owner: eu.denmark, event: eu.1660-copenhagen-peace}
+  - {t: '1661-02-28', unit: europe.nancy, owner: eu.lorraine, note: 《文森條約》恢復洛林公爵權利，法國仍保留部分戰略地帶。}
+  - {t: '1661-12-02', unit: europe.vilnius, owner: eu.commonwealth, note: 城堡俄軍投降，議和前聯邦已恢復治理。見維爾紐斯大學城市史 1661 年條。}
+  - {t: '1662-01-30', unit: europe.tangier, owner: eu.england, event: eu.1662-tangier-english}
+  - {t: ~1666-07, unit: europe.fez, owner: eu.morocco, event: eu.1666-alaouite-fez, note: 非斯與布雷格雷格河口的阿拉維整合均在 1660 年代，初稿以 1666 年落點，細日期待查。}
+  - {t: ~1666-07, unit: europe.rabat, owner: eu.morocco, event: eu.1666-alaouite-fez, note: 非斯與布雷格雷格河口的阿拉維整合均在 1660 年代，初稿以 1666 年落點，細日期待查。}
+  - {t: '1667-01-30', unit: europe.kyiv, owner: eu.russia, event: eu.1667-andrusovo, note: 依俄軍駐城與停戰條款，左岸其他格仍按酋長國自治。}
+  - {t: '1667-01-30', unit: europe.uman, owner: eu.commonwealth, event: eu.1667-andrusovo, note: 右岸恢復聯邦行政有過程，名義權利、哥薩克地方軍政及鄂圖曼干預另見報告。}
+  - {t: '1667-01-30', unit: europe.vinnytsya, owner: eu.commonwealth, event: eu.1667-andrusovo, note: 右岸恢復聯邦行政有過程，名義權利、哥薩克地方軍政及鄂圖曼干預另見報告。}
+  - {t: '1668-05-02', unit: europe.lille, owner: eu.france, event: eu.1668-aix-la-chapelle}
+  - {t: ~1669-07, unit: europe.marrakesh, owner: eu.morocco, note: 據納西里《馬格里布諸國史》穆萊・拉希德收復馬拉喀什及蘇斯整合，採同年年中。}
+  - {t: ~1669-07, unit: europe.agadir, owner: eu.morocco, note: 據納西里《馬格里布諸國史》穆萊・拉希德收復馬拉喀什及蘇斯整合，採同年年中。}
+  - {t: '1669-09-05', unit: europe.iraklio, owner: eu.ottoman, event: eu.1669-candia}
+  - {t: 1670-08, unit: europe.nancy, owner: eu.france, note: 法軍再占洛林，公爵離開，見《里斯維克條約》洛林條款。}
+  - {t: '1672-10-18', unit: europe.kamyanets-podilskyy, owner: eu.ottoman, event: eu.1672-buchach}
+  - {t: '1677-12-22', unit: europe.szczecin, owner: eu.prussia, note: 什切青在布蘭登堡圍攻後投降，見普芬道夫波美拉尼亞戰事，日期依當地舊曆。}
+  - {t: '1678-09-17', unit: europe.besancon, owner: eu.france, event: eu.1678-nijmegen-spain}
+  - {t: '1679-02-05', unit: europe.freiburg, owner: eu.france, event: eu.1679-nijmegen-emperor}
+  - {t: '1679-06-29', unit: europe.szczecin, owner: eu.sweden, event: eu.1679-saint-germain}
+  - {t: '1680-06-04', unit: europe.magdeburg, owner: eu.prussia, event: eu.1680-magdeburg}
+  - {t: '1681-09-30', unit: europe.strasbourg, owner: eu.france, event: eu.1681-strasbourg}
+  - {t: '1684-02-05', unit: europe.tangier, owner: eu.morocco, event: eu.1684-tangier-evacuation}
+  - {t: '1684-08-15', unit: europe.luxembourg, owner: eu.france, event: eu.1684-ratisbon, note: 法軍同年 6 月攻下，8 月協議確認暫占。}
+  - {t: '1686-09-02', unit: europe.budapest, owner: eu.austria, event: eu.1686-buda}
+  - {t: '1686-10-14', unit: europe.pecs, owner: eu.austria, note: 佩奇重新由哈布斯堡軍接管，佩奇市史 1686 年條。}
+  - {t: '1686-10-23', unit: europe.szeged, owner: eu.austria, note: 塞格德駐軍離開後哈布斯堡控制蒂薩河中段。凱奇凱梅特依區域軍政合色，參匈牙利國家軍事史博物館 1686 年戰事。}
+  - {t: '1686-10-23', unit: europe.kecskemet, owner: eu.austria, note: 塞格德駐軍離開後哈布斯堡控制蒂薩河中段。凱奇凱梅特依區域軍政合色，參匈牙利國家軍事史博物館 1686 年戰事。}
+  - {t: ~1687-09, unit: europe.patra, owner: eu.venice, note: 威尼斯進占伯羅奔尼撒主城及腹地，按莫羅西尼 1687 年戰報及《卡洛維茨條約》。}
+  - {t: ~1687-09, unit: europe.arcadia, owner: eu.venice, note: 威尼斯進占伯羅奔尼撒主城及腹地，按莫羅西尼 1687 年戰報及《卡洛維茨條約》。}
+  - {t: ~1687-09, unit: europe.sparti, owner: eu.venice, note: 威尼斯進占伯羅奔尼撒主城及腹地，按莫羅西尼 1687 年戰報及《卡洛維茨條約》。}
+  - {t: '1687-09-29', unit: europe.osijek, owner: eu.austria, note: 鄂圖曼軍撤離後哈布斯堡接守，參奧西耶克地方博物館軍事邊疆史。}
+  - {t: '1687-12-17', unit: europe.eger, owner: eu.austria, note: 埃格爾守軍撤出，參埃格爾堡博物館鄂圖曼時期城史。}
+  - {t: '1690-12-04', unit: europe.cluj-napoca, owner: eu.austria, event: eu.1690-transylvanian-diploma, note: 依常駐軍與總督體制換色，地方議會與法律保留。}
+  - {t: '1690-12-04', unit: europe.sibiu, owner: eu.austria, event: eu.1690-transylvanian-diploma, note: 依常駐軍與總督體制換色，地方議會與法律保留。}
+  - {t: '1690-12-04', unit: europe.brasov, owner: eu.austria, event: eu.1690-transylvanian-diploma, note: 依常駐軍與總督體制換色，地方議會與法律保留。}
+  - {t: '1690-12-04', unit: europe.miercurea-ciuc, owner: eu.austria, event: eu.1690-transylvanian-diploma, note: 依常駐軍與總督體制換色，地方議會與法律保留。}
+  - {t: '1692-06-05', unit: europe.oradea, owner: eu.austria, note: 哈布斯堡軍受降瓦拉德要塞，續管東匈牙利據點。參奧地利國家檔案館 1692 年圍城文書。}
+  - {t: '1692-06-05', unit: europe.debrecen, owner: eu.austria, note: 哈布斯堡軍受降瓦拉德要塞，續管東匈牙利據點。參奧地利國家檔案館 1692 年圍城文書。}
+  - {t: '1696-07-19', unit: europe.rostov, owner: eu.russia, event: eu.1696-azov-taken}
+  - {t: '1697-10-30', unit: europe.freiburg, owner: eu.austria, note: 法帝《里斯維克條約》歸還弗萊堡。}
+  - {t: '1697-10-30', unit: europe.luxembourg, owner: eu.spain, note: 《里斯維克條約》後法國歸還西屬盧森堡。}
+  - {t: '1697-10-30', unit: europe.nancy, owner: eu.lorraine, note: 《里斯維克條約》允許利奧波德恢復公國，翌年正式返都。}
+  - {t: '1699-01-26', unit: europe.novi-sad, owner: eu.austria, event: eu.1699-karlowitz, note: 以多瑙河彼得羅瓦拉丁軍政歸屬為準。}
+  - {t: '1699-01-26', unit: europe.kamyanets-podilskyy, owner: eu.commonwealth, event: eu.1699-karlowitz}
+  - {t: '1703-05-16', unit: europe.saint-petersburg, owner: eu.russia, event: eu.1703-saint-petersburg}
+  - {t: '1704-07-13', unit: europe.tartu, owner: eu.russia, note: 俄軍圍攻後接收城市，日期依俄國舊曆，見塔爾圖市史 1704 年條。}
+  - {t: '1704-07-24', unit: europe.gibraltar, owner: eu.england, event: eu.1704-gibraltar}
+  - {t: '1704-08-09', unit: europe.narva, owner: eu.russia, note: 俄方舊曆 8 月 9 日，新曆 8 月 20 日，見彼得一世納爾瓦戰報。}
+  - {t: '1705-08-28', unit: europe.luneburg, owner: eu.hanover, event: eu.1705-luneburg-inheritance}
+  - {t: 1706-06, unit: europe.brussels, owner: [eu.england, eu.netherlands], note: 依馬爾博羅拉米伊戰報及低地交接文書，主要城市於會戰後數週投降，由英荷共同軍政接收。}
+  - {t: 1706-06, unit: europe.antwerpen, owner: [eu.england, eu.netherlands], note: 依馬爾博羅拉米伊戰報及低地交接文書，主要城市於會戰後數週投降，由英荷共同軍政接收。}
+  - {t: 1706-06, unit: europe.brugge, owner: [eu.england, eu.netherlands], note: 依馬爾博羅拉米伊戰報及低地交接文書，主要城市於會戰後數週投降，由英荷共同軍政接收。}
+  - {t: 1706-09, unit: europe.milan, owner: eu.austria, note: 法軍在杜林失敗後退出倫巴底。見歐根親王米蘭軍政文書及《拉什塔特和約》。}
+  - {t: 1706-09, unit: europe.como, owner: eu.austria, note: 法軍在杜林失敗後退出倫巴底。見歐根親王米蘭軍政文書及《拉什塔特和約》。}
+  - {t: 1706-09, unit: europe.cremona, owner: eu.austria, note: 法軍在杜林失敗後退出倫巴底。見歐根親王米蘭軍政文書及《拉什塔特和約》。}
+  - {t: 1706-09, unit: europe.novara, owner: eu.austria, note: 法軍在杜林失敗後退出倫巴底。見歐根親王米蘭軍政文書及《拉什塔特和約》。}
+  - {t: '1707-05-01', unit: europe.brussels, owner: [eu.britain, eu.netherlands], event: eu.1707-union, note: 1707 年後由新設大不列顛繼承英格蘭在共同軍政中的席位。}
+  - {t: '1707-05-01', unit: europe.antwerpen, owner: [eu.britain, eu.netherlands], event: eu.1707-union, note: 1707 年後由新設大不列顛繼承英格蘭在共同軍政中的席位。}
+  - {t: '1707-05-01', unit: europe.brugge, owner: [eu.britain, eu.netherlands], event: eu.1707-union, note: 1707 年後由新設大不列顛繼承英格蘭在共同軍政中的席位。}
+  - {t: '1707-05-01', unit: europe.london, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.dover, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.brighton, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.southend-on-sea, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.winchester, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.plymouth, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.penzance, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.bath, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.oxford, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.birmingham, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.chester, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.manchester, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.leicester, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.nottingham, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.cambridge, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.norwich, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.ipswich, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.york, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.carlisle, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.newcastle, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.cardiff, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.swansea, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.aberystwyth, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.caernarfon, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.isle-of-wight, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.dublin, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.derry, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.kilkenny, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.limerick, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.galway, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.donegal, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.muineachan, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.cork, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.edinburgh, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.dumfries, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.glasgow, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.aberdeen, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.inverness, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.stornoway, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.kirkwall, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.lerwick, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.belfast, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-05-01', unit: europe.gibraltar, owner: eu.britain, event: eu.1707-union, note: 愛爾蘭色對應王室軍政，愛爾蘭王國及議會存續。}
+  - {t: '1707-07-07', unit: europe.l-aquila, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.campobasso, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.naples, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.benevento, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.foggia, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.bari, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.lecce, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: '1707-07-07', unit: europe.catanzaro, owner: eu.austria, note: 帝國軍進入那不勒斯，1714 年條約確認。貝內文托市有教宗飛地，實色採周圍區域，見報告。}
+  - {t: 1708-01, unit: europe.oran, owner: eu.algiers, note: 穆斯塔法・本・優素福所部攻占奧蘭，參西班牙皇家歷史學院奧蘭 1708–1732 年占領研究。}
+  - {t: '1708-07-05', unit: europe.mantua, owner: eu.austria, event: eu.1708-mantua-habsburg}
+  - {t: 1708-09, unit: europe.sassari, owner: eu.austria, note: 英荷艦隊協助奧方王位候選人取得薩丁尼亞，見《拉什塔特和約》及謝潑德圖。}
+  - {t: 1708-09, unit: europe.cagliari, owner: eu.austria, note: 英荷艦隊協助奧方王位候選人取得薩丁尼亞，見《拉什塔特和約》及謝潑德圖。}
+  - {t: 1710-06, unit: europe.sortavala, owner: eu.russia, note: 1770 前俄方控制起點依 1710 年謝爾多博爾占領，到 1721 年條約確認。參芬蘭國家檔案館舊芬蘭圖。}
+  - {t: '1710-06-13', unit: europe.vyborg, owner: eu.russia, note: 維堡投降，俄方舊曆，援引 1710 年投降書與《尼斯塔德條約》。同格北方部分直至條約才割讓。}
+  - {t: '1710-06-13', unit: europe.svetogorsk, owner: eu.russia, note: 維堡投降，俄方舊曆，援引 1710 年投降書與《尼斯塔德條約》。同格北方部分直至條約才割讓。}
+  - {t: '1710-07-04', unit: europe.riga, owner: eu.russia, event: eu.1710-riga-russian, note: 里加及其軍政腹地陸續受俄軍接管。}
+  - {t: '1710-07-04', unit: europe.valmiera, owner: eu.russia, event: eu.1710-riga-russian, note: 里加及其軍政腹地陸續受俄軍接管。}
+  - {t: '1710-09-29', unit: europe.tallinn, owner: eu.russia, event: eu.1710-tallinn-russian, note: 薩雷馬同年秋受降，依《尼斯塔德條約》及愛沙尼亞國家檔案館相關文件。}
+  - {t: '1710-09-29', unit: europe.kuressaare, owner: eu.russia, event: eu.1710-tallinn-russian, note: 薩雷馬同年秋受降，依《尼斯塔德條約》及愛沙尼亞國家檔案館相關文件。}
+  - {t: '1711-04-29', unit: europe.satu-mare, owner: eu.austria, event: eu.1711-szatmar-peace, note: 拉科齊勢力投降，駐治據點移交。}
+  - {t: '1711-04-29', unit: europe.uzhgorod, owner: eu.austria, event: eu.1711-szatmar-peace, note: 拉科齊勢力投降，駐治據點移交。}
+  - {t: ~1711-07, unit: europe.tripoli, owner: eu.tripoli, event: eu.1711-tripoli-karamanli, note: 王朝掌地方軍政，遠端沿岸有間接管轄。}
+  - {t: ~1711-07, unit: europe.surt, owner: eu.tripoli, event: eu.1711-tripoli-karamanli, note: 王朝掌地方軍政，遠端沿岸有間接管轄。}
+  - {t: ~1711-07, unit: europe.banghazi, owner: eu.tripoli, event: eu.1711-tripoli-karamanli, note: 王朝掌地方軍政，遠端沿岸有間接管轄。}
+  - {t: ~1711-07, unit: europe.tubruq, owner: eu.tripoli, event: eu.1711-tripoli-karamanli, note: 王朝掌地方軍政，遠端沿岸有間接管轄。}
+  - {t: 1712-01, unit: europe.rostov, owner: eu.ottoman, note: 依 1711 年普魯特條約，在 1712 年初實際還城。}
+  - {t: '1713-10-10', unit: europe.messina, owner: eu.savoy, event: eu.1713-sicily-savoy}
+  - {t: '1713-10-10', unit: europe.catania, owner: eu.savoy, event: eu.1713-sicily-savoy}
+  - {t: '1713-10-10', unit: europe.palermo, owner: eu.savoy, event: eu.1713-sicily-savoy}
+  - {t: '1714-03-07', unit: europe.luxembourg, owner: eu.austria, event: eu.1714-rastatt, note: 條約與逐步交接取主要行政歸屬，部分軍隊仍為盟軍或荷方駐防。}
+  - {t: '1714-03-07', unit: europe.namur, owner: eu.austria, event: eu.1714-rastatt, note: 條約與逐步交接取主要行政歸屬，部分軍隊仍為盟軍或荷方駐防。}
+  - {t: '1714-03-07', unit: europe.mons, owner: eu.austria, event: eu.1714-rastatt, note: 條約與逐步交接取主要行政歸屬，部分軍隊仍為盟軍或荷方駐防。}
+  - {t: 1715-08, unit: europe.patra, owner: eu.ottoman, note: 1715 年鄂圖曼攻取半島，參威尼斯國家檔案館戰事文書及《帕薩羅維茨條約》。}
+  - {t: 1715-08, unit: europe.arcadia, owner: eu.ottoman, note: 1715 年鄂圖曼攻取半島，參威尼斯國家檔案館戰事文書及《帕薩羅維茨條約》。}
+  - {t: 1715-08, unit: europe.sparti, owner: eu.ottoman, note: 1715 年鄂圖曼攻取半島，參威尼斯國家檔案館戰事文書及《帕薩羅維茨條約》。}
+  - {t: '1715-11-15', unit: europe.antwerpen, owner: eu.austria, event: eu.1715-barrier-treaty}
+  - {t: '1715-11-15', unit: europe.brugge, owner: eu.austria, event: eu.1715-barrier-treaty}
+  - {t: '1715-11-15', unit: europe.brussels, owner: eu.austria, event: eu.1715-barrier-treaty}
+  - {t: '1716-10-12', unit: europe.timisoara, owner: eu.austria, event: eu.1716-timisoara}
+  - {t: '1717-08-16', unit: europe.belgrade, owner: eu.austria, event: eu.1717-belgrade, note: 依貝爾格勒要塞與北塞爾維亞主要城鎮實控。}
+  - {t: '1717-08-16', unit: europe.kragujevac, owner: eu.austria, event: eu.1717-belgrade, note: 依貝爾格勒要塞與北塞爾維亞主要城鎮實控。}
+  - {t: '1718-07-21', unit: europe.craiova, owner: eu.austria, event: eu.1718-passarowitz}
+  - {t: '1720-01-21', unit: europe.szczecin, owner: eu.prussia, event: eu.1720-stockholm-prussia}
+  - {t: '1720-08-08', unit: europe.sassari, owner: eu.savoy, event: eu.1720-sardinia-exchange}
+  - {t: '1720-08-08', unit: europe.cagliari, owner: eu.savoy, event: eu.1720-sardinia-exchange}
+  - {t: '1720-08-08', unit: europe.messina, owner: eu.austria, event: eu.1720-sardinia-exchange}
+  - {t: '1720-08-08', unit: europe.catania, owner: eu.austria, event: eu.1720-sardinia-exchange}
+  - {t: '1720-08-08', unit: europe.palermo, owner: eu.austria, event: eu.1720-sardinia-exchange}
+  - {t: '1722-08-23', unit: europe.derbent, owner: eu.russia, note: 俄方舊曆，彼得一世《書信與文書》裏海遠征條。}
+  - {t: '1723-09-12', unit: europe.baku, owner: eu.russia, event: eu.1723-petersburg-persia}
+  - {t: ~1732-07, unit: europe.oran, owner: eu.spain, event: eu.1732-oran-spanish}
+  - {t: '1734-05-10', unit: europe.l-aquila, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.campobasso, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.naples, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.benevento, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.foggia, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.bari, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.lecce, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: '1734-05-10', unit: europe.catanzaro, owner: eu.naples, note: 以卡洛斯進入首都及其後穩定控制表示，見《維也納和約》。}
+  - {t: ~1734-07, unit: europe.novara, owner: eu.savoy, event: eu.1734-novara-savoy}
+  - {t: 1734-08, unit: europe.messina, owner: eu.sicily, note: 波旁軍進入巴勒摩，墨西拿城堡翌年投降，和約確認兩王國共君。}
+  - {t: 1734-08, unit: europe.catania, owner: eu.sicily, note: 波旁軍進入巴勒摩，墨西拿城堡翌年投降，和約確認兩王國共君。}
+  - {t: 1734-08, unit: europe.palermo, owner: eu.sicily, note: 波旁軍進入巴勒摩，墨西拿城堡翌年投降，和約確認兩王國共君。}
+  - {t: '1735-03-10', unit: europe.derbent, owner: eu.safavid, note: 《占賈條約》俄伊條款，日期採俄國舊曆。}
+  - {t: '1735-03-10', unit: europe.baku, owner: eu.safavid, note: 《占賈條約》俄伊條款，日期採俄國舊曆。}
+  - {t: '1735-10-03', unit: europe.parma, owner: eu.austria, note: 維也納初步和約安排帕爾馬暫由哈布斯堡管治，1748 年交西班牙波旁的菲利普。}
+  - {t: '1736-03-08', unit: europe.derbent, owner: eu.afshar, event: eu.1736-nader-shah}
+  - {t: '1736-03-08', unit: europe.baku, owner: eu.afshar, event: eu.1736-nader-shah}
+  - {t: '1736-03-08', unit: europe.yerevan, owner: eu.afshar, event: eu.1736-nader-shah}
+  - {t: '1736-03-08', unit: europe.tbilisi, owner: eu.afshar, event: eu.1736-nader-shah}
+  - {t: '1739-09-18', unit: europe.belgrade, owner: eu.ottoman, event: eu.1739-belgrade-peace}
+  - {t: '1739-09-18', unit: europe.kragujevac, owner: eu.ottoman, event: eu.1739-belgrade-peace}
+  - {t: '1739-09-18', unit: europe.craiova, owner: eu.wallachia, event: eu.1739-belgrade-peace}
+  - {t: '1742-06-11', unit: europe.wroclaw, owner: eu.prussia, note: 《布雷斯勞初步和約》確認。}
+  - {t: '1742-06-11', unit: europe.opole, owner: eu.prussia, note: 《布雷斯勞初步和約》確認。}
+  - {t: '1743-04-19', unit: europe.orenburg, owner: eu.russia, note: 奧倫堡遷至現址，俄方舊曆；奧倫堡市史城建年表。}
+  - {t: 1743-07, unit: europe.magnitogorsk, owner: eu.russia, note: 烏拉河軍事線建立磁山堡，據馬格尼托哥爾斯克市史，先有勘察後有駐軍。}
+  - {t: '1744-05-25', unit: europe.emden, owner: eu.prussia, event: eu.1744-east-frisia}
+  - {t: '1746-02-22', unit: europe.brussels, owner: eu.france, note: 法軍攻下布魯塞爾，亞琛和約後歸還。}
+  - {t: 1746-05, unit: europe.antwerpen, owner: eu.france, note: 法軍接收城塞，亞琛和約後歸還。}
+  - {t: 1746-09, unit: europe.namur, owner: eu.france, note: 法軍攻下那慕爾，亞琛和約後歸還。}
+  - {t: '1747-06-20', unit: europe.baku, owner: eu.baku-khanate, event: eu.1747-nader-death}
+  - {t: '1747-06-20', unit: europe.derbent, owner: eu.derbent-khanate, event: eu.1747-nader-death}
+  - {t: '1747-06-20', unit: europe.yerevan, owner: eu.erivan, event: eu.1747-nader-death}
+  - {t: '1747-06-20', unit: europe.tbilisi, owner: eu.kartli, event: eu.1747-nader-death, note: 波斯 1744 年任命泰穆拉茲二世與赫拉克略二世分治，納迪爾死後獨立治理更明確。}
+  - {t: '1748-10-18', unit: europe.parma, owner: eu.parma, event: eu.1748-aix-1748}
+  - {t: '1748-10-18', unit: europe.brussels, owner: eu.austria, event: eu.1748-aix-1748}
+  - {t: '1748-10-18', unit: europe.antwerpen, owner: eu.austria, event: eu.1748-aix-1748}
+  - {t: '1748-10-18', unit: europe.namur, owner: eu.austria, event: eu.1748-aix-1748}
+  - {t: ~1755-07, unit: europe.bastia, owner: [eu.genoa, eu.corsica], note: 帕奧利建立自治政府後控制島上多數腹地，熱那亞尚掌握巴斯蒂亞等港，跨沿海與內陸的科西嘉格用雙色。見帕奧利書信與《凡爾賽條約》。}
+  - {t: '1756-10-16', unit: europe.dresden, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1756-10-16', unit: europe.leipzig, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1756-10-16', unit: europe.chemnitz, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1756-10-16', unit: europe.zary, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1756-10-16', unit: europe.wittenberg, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1756-10-16', unit: europe.gorlitz, owner: eu.prussia, note: 皮爾納投降後普軍在薩克森軍政駐治。德勒斯登於 1759 年重回帝國聯軍手中，其他格有反覆。}
+  - {t: '1758-01-11', unit: europe.kaliningrad, owner: eu.russia, event: eu.1758-koenigsberg-occupation, note: 俄軍占領政府管東普魯士，個別港口的進駐早於柯尼斯堡。}
+  - {t: '1758-01-11', unit: europe.chernyakhovsk, owner: eu.russia, event: eu.1758-koenigsberg-occupation, note: 俄軍占領政府管東普魯士，個別港口的進駐早於柯尼斯堡。}
+  - {t: '1758-01-11', unit: europe.klaipeda, owner: eu.russia, event: eu.1758-koenigsberg-occupation, note: 俄軍占領政府管東普魯士，個別港口的進駐早於柯尼斯堡。}
+  - {t: '1759-09-04', unit: europe.dresden, owner: eu.saxony, note: 德勒斯登普軍降於帝國聯軍，後續圍城未重新奪城。}
+  - {t: '1762-04-24', unit: europe.kaliningrad, owner: eu.prussia, event: eu.1762-petersburg-peace}
+  - {t: '1762-04-24', unit: europe.chernyakhovsk, owner: eu.prussia, event: eu.1762-petersburg-peace}
+  - {t: '1762-04-24', unit: europe.klaipeda, owner: eu.prussia, event: eu.1762-petersburg-peace}
+  - {t: ~1762-07, unit: europe.tbilisi, owner: eu.kartli-kakheti, event: eu.1762-kartli-kakheti}
+  - {t: '1763-02-15', unit: europe.leipzig, owner: eu.saxony, event: eu.1763-hubertusburg}
+  - {t: '1763-02-15', unit: europe.chemnitz, owner: eu.saxony, event: eu.1763-hubertusburg}
+  - {t: '1763-02-15', unit: europe.zary, owner: eu.saxony, event: eu.1763-hubertusburg}
+  - {t: '1763-02-15', unit: europe.wittenberg, owner: eu.saxony, event: eu.1763-hubertusburg}
+  - {t: '1763-02-15', unit: europe.gorlitz, owner: eu.saxony, event: eu.1763-hubertusburg}
+  - {t: '1764-11-10', unit: europe.chernihiv, owner: eu.russia, event: eu.1764-hetmanate-end}
+  - {t: '1764-11-10', unit: europe.poltava, owner: eu.russia, event: eu.1764-hetmanate-end}
+  - {t: 1765-06, unit: europe.douglas, owner: eu.britain, note: 《馬恩島購買法》及馬恩島國家遺產館交接文件。圖色代表英國王室掌海關及主權，島議會續存。}
+  - {t: '1766-02-23', unit: europe.nancy, owner: eu.france, event: eu.1766-lorraine-france}
+  - {t: '1768-05-15', unit: europe.bastia, owner: eu.france, event: eu.1768-corsica-versailles, note: 主城與沿海軍政移交，島內抵抗直到 1769 年。}
+  - {t: 1769-09, unit: europe.iasi, owner: eu.russia, note: 俄軍在第一場俄鄂戰爭占雅西，參鮑爾俄軍測繪檔及摩爾達維亞地圖研究。}
+  - {t: 1770-08, unit: europe.kutaisi, owner: eu.imereti, event: eu.1770-kutaisi-imereti}
+  - {t: 1771-10, unit: europe.elista, owner: eu.russia, note: 卡爾梅克人外遷後俄國取消汗位，見帕拉斯《俄羅斯帝國各省遊記》。}
+  - {t: '1771-10-21', unit: europe.karlsruhe, owner: eu.baden, note: 《巴登繼承條約》及巴登州檔案館繼承文書。格跨巴登兩系領地，合一後按共同接縫另色。}
+  - {t: '1772-08-05', unit: europe.olsztyn, owner: eu.prussia, event: eu.1772-first-partition, note: 普魯士取得瓦爾米亞與王室普魯士西部，但格但斯克與托倫留在聯邦。}
+  - {t: '1772-08-05', unit: europe.elblag, owner: eu.prussia, event: eu.1772-first-partition, note: 普魯士取得瓦爾米亞與王室普魯士西部，但格但斯克與托倫留在聯邦。}
+  - {t: '1772-08-05', unit: europe.bydgoszcz, owner: eu.prussia, event: eu.1772-first-partition, note: 普魯士取得瓦爾米亞與王室普魯士西部，但格但斯克與托倫留在聯邦。}
+  - {t: '1772-08-05', unit: europe.daugavpils, owner: eu.russia, event: eu.1772-first-partition}
+  - {t: '1772-08-05', unit: europe.polatsk, owner: eu.russia, event: eu.1772-first-partition}
+  - {t: '1772-08-05', unit: europe.mahilyow, owner: eu.russia, event: eu.1772-first-partition}
+  - {t: '1772-08-05', unit: europe.rzeszow, owner: eu.austria, event: eu.1772-first-partition}
+  - {t: '1772-08-05', unit: europe.lviv, owner: eu.austria, event: eu.1772-first-partition}
+  - {t: '1772-08-05', unit: europe.ternopil, owner: eu.austria, event: eu.1772-first-partition}
+  - {t: 1773-12, unit: europe.kiel, owner: eu.denmark, note: 《皇村條約》年底哥托普領交割。}
+  - {t: ~1774-07, unit: europe.donetsk, owner: eu.russia, note: 北岸據點開始轉由俄方管轄，定居點細部年月另見報告。}
+  - {t: ~1774-07, unit: europe.mariupol, owner: eu.russia, note: 北岸據點開始轉由俄方管轄，定居點細部年月另見報告。}
+  - {t: ~1774-07, unit: europe.kherson, owner: eu.russia, note: 北岸據點開始轉由俄方管轄，定居點細部年月另見報告。}
+  - {t: '1774-07-10', unit: europe.iasi, owner: eu.moldavia, event: eu.1774-kucuk-kaynarca, note: 俄軍撤出並恢復摩爾達維亞的地方政府，鄂圖曼保有宗主權。}
+  - {t: '1774-07-10', unit: europe.kerch, owner: eu.russia, event: eu.1774-kucuk-kaynarca, note: 刻赤與頓河口要塞按條約交接。}
+  - {t: '1774-07-10', unit: europe.rostov, owner: eu.russia, event: eu.1774-kucuk-kaynarca, note: 刻赤與頓河口要塞按條約交接。}
+  - {t: '1775-05-07', unit: europe.suceava, owner: eu.austria, event: eu.1775-bukovina}
+  - {t: '1775-05-07', unit: europe.chernivtsi, owner: eu.austria, event: eu.1775-bukovina}
+  - {t: '1775-06-04', unit: europe.dnipro, owner: eu.russia, event: eu.1775-sich}
+  - {t: '1775-06-04', unit: europe.zaporizhzhya, owner: eu.russia, event: eu.1775-sich}
+  - {t: '1777-04-24', unit: europe.stavropol, owner: eu.russia, note: 高加索軍事線築堡，參俄羅斯國家檔案館亞速－莫茲多克防線計畫。日期採帝國批准日舊曆，實際築城在秋季。}
+  - {t: '1777-07-24', unit: europe.trento, owner: eu.austria, event: eu.1777-trento-customs, note: 按接縫採奧色表現關稅、礦務與軍防聯繫。協定未撤主教政府，正式兼併在 1803 年。}
+  - {t: '1777-12-30', unit: europe.mannheim, owner: eu.bavaria, event: eu.1777-palatinate-bavaria}
+  - {t: '1783-04-08', unit: europe.simferopol, owner: eu.russia, event: eu.1783-crimea-annexed, note: 依宣言及俄方接管克里米亞、塔曼和庫班。小諾蓋的部眾分散、遷徙，不能視為精確單一邊界。}
+  - {t: '1783-04-08', unit: europe.sevastopol, owner: eu.russia, event: eu.1783-crimea-annexed, note: 依宣言及俄方接管克里米亞、塔曼和庫班。小諾蓋的部眾分散、遷徙，不能視為精確單一邊界。}
+  - {t: '1783-04-08', unit: europe.krasnodar, owner: eu.russia, event: eu.1783-crimea-annexed, note: 依宣言及俄方接管克里米亞、塔曼和庫班。小諾蓋的部眾分散、遷徙，不能視為精確單一邊界。}
+  - {t: ~1788-11, unit: europe.iasi, owner: eu.russia, event: eu.1788-iasi-occupation}

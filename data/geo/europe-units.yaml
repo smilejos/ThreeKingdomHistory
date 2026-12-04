@@ -1,0 +1,681 @@
+# 歐洲 476–2000 年共用格子。用城市、河谷、半島、島嶼和延續較久的地區當種子。
+# 各地區共享同一套格界。德意志、低地、義大利和數次易手的地帶切得較細。
+# 格界由沃羅諾伊法推得。河流兩側以種子點約束，沿岸裁切採 Natural Earth 1:50m。
+# 北非內陸及西亞沙漠用留白點擋住格子。地理邊界與各期代表性見 GEO-EUROPE-REPORT.md。
+unit_set: europe
+map:
+  projection: {parallels: [42, 62], center: 16}
+  units_bbox: [-25, 24, 61, 71.5]
+  units_lat: 50
+  base_bbox: [-30, 15, 66, 74]
+  relief_bbox: [-30, 15, 66, 74]
+  view: [-8, 38, 28, 58]
+  land: [ne50m]
+  seed_radius: 3.6
+  min_area: 0.00035
+  relief_z: 5
+  skip_lakes: [Reservoir, Lake Razazah]
+  label_groups:
+    英愛群島: [不列顛, 愛爾蘭]
+    中歐: [德意志, 阿爾卑斯]
+    巴爾幹: [巴爾幹, 愛琴海]
+    多瑙流域: [多瑙河]
+units:
+  # 不列顛
+  - {id: europe.london, name: 倫敦, zhou: 不列顛, seat: 倫敦, anchors: []}
+  - {id: europe.dover, name: 肯特, zhou: 不列顛, seat: 肯特格內點, anchors: ["肯特"]}
+  - {id: europe.brighton, name: 蘇塞克斯, zhou: 不列顛, seat: 蘇塞克斯, anchors: []}
+  - {id: europe.southend-on-sea, name: 埃塞克斯, zhou: 不列顛, seat: 埃塞克斯, anchors: []}
+  - {id: europe.winchester, name: 溫徹斯特, zhou: 不列顛, seat: 溫徹斯特, anchors: ["索倫特北岸", "索倫特西北岸"]}
+  - {id: europe.plymouth, name: 德文, zhou: 不列顛, seat: 德文格內點, anchors: ["德文", "布里斯托灣南岸"]}
+  - {id: europe.penzance, name: 康瓦爾, zhou: 不列顛, seat: 康瓦爾, anchors: []}
+  - {id: europe.bath, name: 薩默塞特, zhou: 不列顛, seat: 薩默塞特, anchors: ["塞文灣南岸", "森麻實西端"]}
+  - {id: europe.oxford, name: 牛津, zhou: 不列顛, seat: 牛津, anchors: []}
+  - {id: europe.birmingham, name: 麥西亞腹地, zhou: 不列顛, seat: 麥西亞腹地, anchors: []}
+  - {id: europe.chester, name: 切斯特, zhou: 不列顛, seat: 切斯特, anchors: []}
+  - {id: europe.manchester, name: 蘭開夏, zhou: 不列顛, seat: 蘭開夏, anchors: []}
+  - {id: europe.leicester, name: 萊斯特, zhou: 不列顛, seat: 萊斯特, anchors: []}
+  - {id: europe.nottingham, name: 諾丁漢, zhou: 不列顛, seat: 諾丁漢, anchors: ["林肯"]}
+  - {id: europe.cambridge, name: 劍橋, zhou: 不列顛, seat: 劍橋, anchors: ["彼得伯勒"]}
+  - {id: europe.norwich, name: 諾福克, zhou: 不列顛, seat: 諾福克, anchors: []}
+  - {id: europe.ipswich, name: 薩福克, zhou: 不列顛, seat: 薩福克, anchors: []}
+  - {id: europe.york, name: 約克, zhou: 不列顛, seat: 約克, anchors: ["亨伯河口"]}
+  - {id: europe.carlisle, name: 坎伯蘭, zhou: 不列顛, seat: 坎伯蘭, anchors: []}
+  - {id: europe.newcastle, name: 諾森布里亞, zhou: 不列顛, seat: 諾森布里亞, anchors: []}
+  - {id: europe.cardiff, name: 格拉摩根, zhou: 不列顛, seat: 格拉摩根, anchors: []}
+  - {id: europe.swansea, name: 威爾斯西南, zhou: 不列顛, seat: 威爾斯西南, anchors: []}
+  - {id: europe.aberystwyth, name: 威爾斯中部, zhou: 不列顛, seat: 威爾斯中部格內點, anchors: ["威爾斯中部"]}
+  - {id: europe.caernarfon, name: 圭內斯, zhou: 不列顛, seat: 圭內斯格內點, anchors: ["圭內斯"]}
+  - {id: europe.edinburgh, name: 洛錫安, zhou: 不列顛, seat: 洛錫安, anchors: []}
+  - {id: europe.dumfries, name: 加洛韋, zhou: 不列顛, seat: 加洛韋, anchors: ["加洛韋角", "加洛韋西岸"]}
+  - {id: europe.glasgow, name: 克萊德河谷, zhou: 不列顛, seat: 克萊德河谷, anchors: ["泰河谷", "金泰爾半島", "加洛韋南端"]}
+  - {id: europe.aberdeen, name: 亞伯丁, zhou: 不列顛, seat: 亞伯丁, anchors: []}
+  - {id: europe.inverness, name: 因弗內斯, zhou: 不列顛, seat: 因弗內斯, anchors: ["西高地", "凱斯內斯", "蘇格蘭西北角", "羅斯西北山地"]}
+  - {id: europe.stornoway, name: 赫布里底群島, zhou: 不列顛, seat: 赫布里底群島, anchors: ["外赫布里底南島", "斯凱島附近"]}
+  - {id: europe.kirkwall, name: 奧克尼群島, zhou: 不列顛, seat: 奧克尼群島, anchors: []}
+  - {id: europe.lerwick, name: 設德蘭群島, zhou: 不列顛, seat: 設德蘭群島格內點, anchors: ["設德蘭群島"]}
+  - {id: europe.douglas, name: 曼島, zhou: 不列顛, seat: 曼島格內點, anchors: ["曼島"]}
+  - {id: europe.isle-of-wight, name: 懷特島, zhou: 不列顛, seat: 懷特島, anchors: ["懷特島西端"]}
+  # 愛爾蘭
+  - {id: europe.dublin, name: 都柏林, zhou: 愛爾蘭, seat: 都柏林, anchors: []}
+  - {id: europe.kilkenny, name: 倫斯特, zhou: 愛爾蘭, seat: 倫斯特, anchors: ["沃特福德"]}
+  - {id: europe.cork, name: 科克, zhou: 愛爾蘭, seat: 科克, anchors: []}
+  - {id: europe.limerick, name: 芒斯特, zhou: 愛爾蘭, seat: 芒斯特, anchors: []}
+  - {id: europe.galway, name: 康諾特, zhou: 愛爾蘭, seat: 康諾特, anchors: ["斯萊戈"]}
+  - {id: europe.donegal, name: 多尼戈爾, zhou: 愛爾蘭, seat: 多尼戈爾, anchors: ["多尼戈爾北岸"]}
+  - {id: europe.muineachan, name: 莫納亨, zhou: 愛爾蘭, seat: 莫納亨, anchors: ["愛爾蘭邊區西段", "愛爾蘭邊區東段"]}
+  - {id: europe.derry, name: 福伊爾河口, zhou: 愛爾蘭, seat: 福伊爾河口, anchors: [], aliases: [{"name": "德里／倫敦德里", "note": "倫敦德里之名始見於 1613 年王室特許狀"}]}
+  - {id: europe.belfast, name: 貝爾法斯特, zhou: 愛爾蘭, seat: 貝爾法斯特, anchors: ["泰隆", "安特里姆北岸", "北部邊區西段", "北部邊區東段", "安特里姆海岸北角", "安特里姆海岸東線", "安特里姆內陸"]}
+  # 伊比利
+  - {id: europe.santiago-de-compostela, name: 加利西亞西部, zhou: 伊比利, seat: 加利西亞西部, anchors: ["加利西亞內地", "葡西山地01乙", "葡西山地02乙", "加利西亞南端"]}
+  - {id: europe.oviedo, name: 阿斯圖里亞斯, zhou: 伊比利, seat: 阿斯圖里亞斯, anchors: []}
+  - {id: europe.santander, name: 坎塔布里亞, zhou: 伊比利, seat: 坎塔布里亞, anchors: []}
+  - {id: europe.bilbao, name: 比斯開, zhou: 伊比利, seat: 比斯開, anchors: ["吉普斯夸", "阿拉瓦"]}
+  - {id: europe.pamplona, name: 納瓦拉, zhou: 伊比利, seat: 納瓦拉, anchors: ["里奧哈"]}
+  - {id: europe.jaca, name: 上亞拉岡, zhou: 伊比利, seat: 上亞拉岡, anchors: ["上亞拉岡山地"]}
+  - {id: europe.zaragoza, name: 亞拉岡, zhou: 伊比利, seat: 亞拉岡, anchors: ["特魯埃爾"]}
+  - {id: europe.lleida, name: 萊里達, zhou: 伊比利, seat: 萊里達, anchors: []}
+  - {id: europe.barcelona, name: 巴塞隆納, zhou: 伊比利, seat: 巴塞隆納, anchors: ["塔拉戈納"]}
+  - {id: europe.girona, name: 赫羅納, zhou: 伊比利, seat: 赫羅納, anchors: []}
+  - {id: europe.valencia, name: 瓦倫西亞, zhou: 伊比利, seat: 瓦倫西亞, anchors: ["卡斯特利翁"]}
+  - {id: europe.alicante, name: 阿利坎特, zhou: 伊比利, seat: 阿利坎特, anchors: []}
+  - {id: europe.murcia, name: 穆爾西亞, zhou: 伊比利, seat: 穆爾西亞, anchors: ["卡塔赫納"]}
+  - {id: europe.palma, name: 巴利亞利群島, zhou: 伊比利, seat: 巴利亞利群島, anchors: []}
+  - {id: europe.leon, name: 萊昂, zhou: 伊比利, seat: 萊昂, anchors: ["薩莫拉", "葡西山地03乙", "葡西河谷01乙"]}
+  - {id: europe.salamanca, name: 薩拉曼卡, zhou: 伊比利, seat: 薩拉曼卡, anchors: ["葡西河谷02乙", "葡西山地04乙", "葡西山地05乙"]}
+  - {id: europe.burgos, name: 布哥斯, zhou: 伊比利, seat: 布哥斯, anchors: ["瓦拉多利德"]}
+  - {id: europe.segovia, name: 塞哥維亞, zhou: 伊比利, seat: 塞哥維亞, anchors: ["索里亞"]}
+  - {id: europe.madrid, name: 馬德里, zhou: 伊比利, seat: 馬德里, anchors: ["瓜達拉哈拉", "中部卡斯提亞"]}
+  - {id: europe.toledo, name: 托雷多, zhou: 伊比利, seat: 托雷多, anchors: ["拉曼查西部"]}
+  - {id: europe.albacete, name: 拉曼查東部, zhou: 伊比利, seat: 拉曼查東部, anchors: []}
+  - {id: europe.merida, name: 埃斯特雷馬杜拉, zhou: 伊比利, seat: 埃斯特雷馬杜拉, anchors: ["葡西山地06乙"]}
+  - {id: europe.badajoz, name: 巴達霍斯, zhou: 伊比利, seat: 巴達霍斯, anchors: ["葡西山地07乙", "葡西山地08乙"]}
+  - {id: europe.linares, name: 哈恩山麓, zhou: 伊比利, seat: 哈恩山麓, anchors: []}
+  - {id: europe.cordoba, name: 哥多華, zhou: 伊比利, seat: 哥多華, anchors: []}
+  - {id: europe.seville, name: 塞維亞, zhou: 伊比利, seat: 塞維亞, anchors: ["加的斯"]}
+  - {id: europe.huelva, name: 韋爾瓦, zhou: 伊比利, seat: 韋爾瓦, anchors: ["瓜地亞納河01乙", "瓜地亞納河02乙"]}
+  - {id: europe.algeciras, name: 阿爾赫西拉斯, zhou: 伊比利, seat: 阿爾赫西拉斯, anchors: ["直布羅陀灣北岸", "直布羅陀灣西岸"]}
+  - {id: europe.gibraltar, name: 直布羅陀, zhou: 伊比利, seat: 直布羅陀格內點, anchors: ["直布羅陀", "直布羅陀陸側", "直布羅陀半島近陸側"]}
+  - {id: europe.malaga, name: 馬拉加, zhou: 伊比利, seat: 馬拉加, anchors: ["瓜迪亞羅河北岸", "地峽東北岸"]}
+  - {id: europe.granada, name: 格拉納達, zhou: 伊比利, seat: 格拉納達, anchors: []}
+  - {id: europe.almeria, name: 阿爾梅里亞, zhou: 伊比利, seat: 阿爾梅里亞, anchors: []}
+  - {id: europe.braga, name: 米尼奧, zhou: 伊比利, seat: 米尼奧, anchors: ["葡西山地01甲", "葡西山地02甲"]}
+  - {id: europe.porto, name: 波多, zhou: 伊比利, seat: 波多, anchors: []}
+  - {id: europe.guarda, name: 貝拉高地, zhou: 伊比利, seat: 貝拉高地, anchors: ["特拉斯山區", "布朗庫堡", "葡西山地03甲", "葡西河谷01甲", "葡西河谷02甲", "葡西山地04甲", "葡西山地05甲", "葡西山地06甲"]}
+  - {id: europe.coimbra, name: 科英布拉, zhou: 伊比利, seat: 科英布拉, anchors: []}
+  - {id: europe.lisbon, name: 里斯本, zhou: 伊比利, seat: 里斯本格內點, anchors: ["里斯本"]}
+  - {id: europe.evora, name: 上阿連特茹, zhou: 伊比利, seat: 上阿連特茹, anchors: ["下阿連特茹", "葡西山地07甲", "葡西山地08甲", "瓜地亞納河01甲"]}
+  - {id: europe.faro, name: 阿爾加維, zhou: 伊比利, seat: 阿爾加維格內點, anchors: ["阿爾加維", "瓜地亞納河02甲"]}
+  # 法蘭西
+  - {id: europe.paris, name: 巴黎, zhou: 法蘭西, seat: 巴黎, anchors: ["塞納河上游"]}
+  - {id: europe.orleans, name: 奧爾良, zhou: 法蘭西, seat: 奧爾良, anchors: []}
+  - {id: europe.tours, name: 圖賴訥, zhou: 法蘭西, seat: 圖賴訥, anchors: []}
+  - {id: europe.blois, name: 布盧瓦, zhou: 法蘭西, seat: 布盧瓦, anchors: []}
+  - {id: europe.bourges, name: 貝里, zhou: 法蘭西, seat: 貝里, anchors: ["訥韋爾"]}
+  - {id: europe.troyes, name: 南香檳, zhou: 法蘭西, seat: 南香檳, anchors: []}
+  - {id: europe.reims, name: 北香檳, zhou: 法蘭西, seat: 北香檳, anchors: []}
+  - {id: europe.amiens, name: 皮卡第, zhou: 法蘭西, seat: 皮卡第, anchors: []}
+  - {id: europe.arras, name: 阿圖瓦, zhou: 法蘭西, seat: 阿圖瓦, anchors: ["加萊沿岸01乙", "加萊沿岸02乙", "加萊沿岸03乙"]}
+  - {id: europe.calais, name: 加萊, zhou: 法蘭西, seat: 加萊格內點, anchors: ["加萊", "加萊沿岸01甲", "加萊沿岸02甲", "加萊沿岸03甲", "加萊城內"]}
+  - {id: europe.lille, name: 里爾, zhou: 法蘭西, seat: 里爾, anchors: []}
+  - {id: europe.rouen, name: 魯昂, zhou: 法蘭西, seat: 魯昂, anchors: ["上諾曼第"]}
+  - {id: europe.caen, name: 卡昂, zhou: 法蘭西, seat: 卡昂, anchors: []}
+  - {id: europe.cherbourg, name: 科唐坦, zhou: 法蘭西, seat: 科唐坦, anchors: []}
+  - {id: europe.le-mans, name: 曼恩, zhou: 法蘭西, seat: 曼恩, anchors: []}
+  - {id: europe.angers, name: 安茹, zhou: 法蘭西, seat: 安茹, anchors: []}
+  - {id: europe.nantes, name: 南特, zhou: 法蘭西, seat: 南特, anchors: []}
+  - {id: europe.rennes, name: 雷恩, zhou: 法蘭西, seat: 雷恩, anchors: ["布列塔尼北岸"]}
+  - {id: europe.brest, name: 布列塔尼西端, zhou: 法蘭西, seat: 布列塔尼西端, anchors: ["莫爾比昂"]}
+  - {id: europe.poitier, name: 普瓦圖, zhou: 法蘭西, seat: 普瓦圖, anchors: []}
+  - {id: europe.la-rochelle, name: 歐尼斯, zhou: 法蘭西, seat: 歐尼斯格內點, anchors: ["歐尼斯"]}
+  - {id: europe.limoges, name: 利穆贊, zhou: 法蘭西, seat: 利穆贊, anchors: []}
+  - {id: europe.bordeaux, name: 波爾多, zhou: 法蘭西, seat: 波爾多, anchors: ["昂古萊姆", "阿讓"]}
+  - {id: europe.biarritz, name: 巴斯克北部, zhou: 法蘭西, seat: 巴斯克北部, anchors: []}
+  - {id: europe.auch, name: 加斯科涅, zhou: 法蘭西, seat: 加斯科涅, anchors: ["比戈爾"]}
+  - {id: europe.toulouse, name: 土魯斯, zhou: 法蘭西, seat: 土魯斯, anchors: []}
+  - {id: europe.perpignan, name: 魯西永, zhou: 法蘭西, seat: 魯西永, anchors: []}
+  - {id: europe.beziers, name: 下朗格多克, zhou: 法蘭西, seat: 下朗格多克, anchors: ["尼姆", "隆河北側平地"]}
+  - {id: europe.clermont-ferrand, name: 奧弗涅, zhou: 法蘭西, seat: 奧弗涅, anchors: ["韋萊"]}
+  - {id: europe.lyon, name: 里昂, zhou: 法蘭西, seat: 里昂, anchors: ["薩伏依西緣01乙"]}
+  - {id: europe.dijon, name: 勃艮第, zhou: 法蘭西, seat: 勃艮第, anchors: ["歐塞爾"]}
+  - {id: europe.besancon, name: 弗朗什孔泰, zhou: 法蘭西, seat: 弗朗什孔泰, anchors: ["法瑞山地01甲", "法瑞山地03甲"]}
+  - {id: europe.grenoble, name: 多菲內, zhou: 法蘭西, seat: 多菲內, anchors: ["法義山脊01甲", "法義山脊02甲", "薩伏依西緣02乙", "教皇領沃奈桑03乙"]}
+  - {id: europe.annecy, name: 薩伏依, zhou: 法蘭西, seat: 薩伏依, anchors: ["法瑞山地02甲", "法瑞山地04甲", "薩伏依西緣01甲", "薩伏依西緣02甲"]}
+  - {id: europe.avignon, name: 亞維農, zhou: 法蘭西, seat: 亞維農, anchors: []}
+  - {id: europe.marseille, name: 普羅旺斯, zhou: 法蘭西, seat: 普羅旺斯, anchors: ["教皇領沃奈桑01乙", "教皇領沃奈桑02乙", "隆河三角洲東側"]}
+  - {id: europe.nice, name: 尼斯, zhou: 法蘭西, seat: 尼斯, anchors: ["法義山脊03甲", "法義山脊04甲"]}
+  - {id: europe.bastia, name: 科西嘉, zhou: 法蘭西, seat: 科西嘉, anchors: []}
+  - {id: europe.nancy, name: 南洛林, zhou: 法蘭西, seat: 南洛林, anchors: []}
+  - {id: europe.metz, name: 梅斯, zhou: 法蘭西, seat: 梅斯, anchors: ["凡爾登", "盧森堡周緣03乙"]}
+  - {id: europe.strasbourg, name: 下阿爾薩斯, zhou: 法蘭西, seat: 下阿爾薩斯, anchors: ["萊茵河上游03甲", "萊茵河上游04甲", "萊茵河上游05甲", "下阿爾薩斯南界"]}
+  - {id: europe.mulhouse, name: 上阿爾薩斯, zhou: 法蘭西, seat: 上阿爾薩斯, anchors: ["萊茵河上游01甲", "萊茵河上游02甲", "上阿爾薩斯北界"]}
+  - {id: europe.carpentras, name: 沃奈桑, zhou: 法蘭西, seat: 沃奈桑, anchors: ["教皇領沃奈桑01甲", "教皇領沃奈桑02甲", "教皇領沃奈桑03甲"]}
+  # 低地國
+  - {id: europe.amsterdam, name: 北荷蘭, zhou: 低地國, seat: 北荷蘭, anchors: []}
+  - {id: europe.the-hague, name: 南荷蘭, zhou: 低地國, seat: 南荷蘭, anchors: []}
+  - {id: europe.middelburg, name: 澤蘭, zhou: 低地國, seat: 澤蘭, anchors: []}
+  - {id: europe.utrecht, name: 烏特勒支, zhou: 低地國, seat: 烏特勒支, anchors: []}
+  - {id: europe.arnhem, name: 海爾德蘭, zhou: 低地國, seat: 海爾德蘭, anchors: ["上艾瑟爾"]}
+  - {id: europe.groningen, name: 格羅寧根, zhou: 低地國, seat: 格羅寧根, anchors: []}
+  - {id: europe.leeuwarden, name: 弗里斯蘭, zhou: 低地國, seat: 弗里斯蘭, anchors: []}
+  - {id: europe.s-hertogenbosch, name: 北布拉班特, zhou: 低地國, seat: 北布拉班特, anchors: ["肯彭"]}
+  - {id: europe.maastricht, name: 馬斯垂克, zhou: 低地國, seat: 馬斯垂克, anchors: []}
+  - {id: europe.antwerpen, name: 安特衛普, zhou: 低地國, seat: 安特衛普, anchors: []}
+  - {id: europe.brugge, name: 布魯日, zhou: 低地國, seat: 布魯日, anchors: ["根特"]}
+  - {id: europe.brussels, name: 布拉班特, zhou: 低地國, seat: 布拉班特, anchors: []}
+  - {id: europe.mons, name: 埃諾, zhou: 低地國, seat: 埃諾, anchors: []}
+  - {id: europe.namur, name: 那慕爾, zhou: 低地國, seat: 那慕爾, anchors: ["盧森堡周緣01乙", "盧森堡周緣02乙"]}
+  - {id: europe.liege, name: 列日, zhou: 低地國, seat: 列日, anchors: ["洛翁"]}
+  - {id: europe.luxembourg, name: 盧森堡, zhou: 低地國, seat: 盧森堡, anchors: ["阿爾隆", "盧森堡周緣01甲", "盧森堡周緣02甲", "盧森堡周緣03甲", "盧森堡周緣04甲", "盧森堡周緣05甲"]}
+  # 德意志
+  - {id: europe.flensburg, name: 石勒蘇益格, zhou: 德意志, seat: 石勒蘇益格, anchors: ["丹德邊界01乙", "丹德邊界02乙"]}
+  - {id: europe.kiel, name: 荷爾斯泰因, zhou: 德意志, seat: 荷爾斯泰因, anchors: []}
+  - {id: europe.lubeck, name: 呂貝克, zhou: 德意志, seat: 呂貝克, anchors: ["東西德界01甲"]}
+  - {id: europe.hamburg, name: 漢堡, zhou: 德意志, seat: 漢堡, anchors: []}
+  - {id: europe.bremen, name: 不來梅, zhou: 德意志, seat: 不來梅, anchors: []}
+  - {id: europe.emden, name: 東弗里西亞, zhou: 德意志, seat: 東弗里西亞, anchors: []}
+  - {id: europe.oldenburg, name: 奧爾登堡, zhou: 德意志, seat: 奧爾登堡, anchors: []}
+  - {id: europe.osnabruck, name: 奧斯納布呂克, zhou: 德意志, seat: 奧斯納布呂克, anchors: ["拉文斯貝格"]}
+  - {id: europe.hanover, name: 漢諾威, zhou: 德意志, seat: 漢諾威, anchors: ["哥廷根", "東西德界05甲"]}
+  - {id: europe.braunschweig, name: 布倫瑞克, zhou: 德意志, seat: 布倫瑞克, anchors: ["東西德界03甲", "東西德界04甲"]}
+  - {id: europe.luneburg, name: 呂訥堡, zhou: 德意志, seat: 呂訥堡, anchors: ["易北河下游01甲", "東西德界02甲"]}
+  - {id: europe.munster, name: 明斯特, zhou: 德意志, seat: 明斯特, anchors: []}
+  - {id: europe.essen, name: 魯爾河谷, zhou: 德意志, seat: 魯爾河谷, anchors: ["杜塞道夫"]}
+  - {id: europe.cologne, name: 科隆, zhou: 德意志, seat: 科隆, anchors: ["波昂"]}
+  - {id: europe.aachen, name: 亞琛, zhou: 德意志, seat: 亞琛, anchors: []}
+  - {id: europe.koblenz, name: 中萊茵河谷, zhou: 德意志, seat: 中萊茵河谷, anchors: []}
+  - {id: europe.trier, name: 特里爾, zhou: 德意志, seat: 特里爾, anchors: ["盧森堡周緣04乙", "盧森堡周緣05乙"]}
+  - {id: europe.saarbrucken, name: 薩爾, zhou: 德意志, seat: 薩爾, anchors: []}
+  - {id: europe.mainz, name: 美因茲, zhou: 德意志, seat: 美因茲, anchors: []}
+  - {id: europe.mannheim, name: 萊茵普法爾茨, zhou: 德意志, seat: 萊茵普法爾茨, anchors: ["西普法爾茨"]}
+  - {id: europe.frankfurt, name: 法蘭克福, zhou: 德意志, seat: 法蘭克福, anchors: []}
+  - {id: europe.giessen, name: 上黑森, zhou: 德意志, seat: 上黑森, anchors: []}
+  - {id: europe.kassel, name: 卡塞爾, zhou: 德意志, seat: 卡塞爾, anchors: ["東西德界06甲"]}
+  - {id: europe.fulda, name: 富爾達, zhou: 德意志, seat: 富爾達, anchors: ["東西德界07甲", "東西德界08甲"]}
+  - {id: europe.wurzburg, name: 維爾茲堡, zhou: 德意志, seat: 維爾茲堡, anchors: []}
+  - {id: europe.nurnberg, name: 紐倫堡, zhou: 德意志, seat: 紐倫堡, anchors: ["法蘭克尼亞中部"]}
+  - {id: europe.hof, name: 霍夫, zhou: 德意志, seat: 霍夫, anchors: ["科堡", "東西德界09甲", "東西德界10甲", "波希米亞山脊01乙"]}
+  - {id: europe.regensburg, name: 雷根斯堡, zhou: 德意志, seat: 雷根斯堡, anchors: ["波希米亞山脊02乙"]}
+  - {id: europe.passau, name: 帕紹, zhou: 德意志, seat: 帕紹, anchors: ["因河下游01甲", "因河下游02甲"]}
+  - {id: europe.munich, name: 慕尼黑, zhou: 德意志, seat: 慕尼黑, anchors: ["因河谷", "施瓦本與巴伐利亞01乙", "阿爾卑斯山01甲", "阿爾卑斯山02甲", "阿爾卑斯山03甲", "阿爾卑斯山04甲", "薩爾察赫河01甲"]}
+  - {id: europe.augsburg, name: 奧格斯堡, zhou: 德意志, seat: 奧格斯堡, anchors: ["烏爾姆", "施瓦本與巴伐利亞01甲", "施瓦本與巴伐利亞02乙", "施瓦本與巴伐利亞03乙"]}
+  - {id: europe.stuttgart, name: 符騰堡, zhou: 德意志, seat: 符騰堡, anchors: ["施瓦本與巴伐利亞02甲", "施瓦本與巴伐利亞03甲"]}
+  - {id: europe.karlsruhe, name: 北巴登, zhou: 德意志, seat: 北巴登, anchors: ["萊茵河上游04乙", "萊茵河上游05乙"]}
+  - {id: europe.freiburg, name: 布賴斯高, zhou: 德意志, seat: 布賴斯高, anchors: ["康斯坦茲", "萊茵河上游01乙", "萊茵河上游02乙", "萊茵河上游03乙"]}
+  - {id: europe.schwerin, name: 西梅克倫堡, zhou: 德意志, seat: 西梅克倫堡, anchors: ["羅斯托克", "易北河下游01乙", "東西德界01乙"]}
+  - {id: europe.stralsund, name: 前波美拉尼亞, zhou: 德意志, seat: 前波美拉尼亞, anchors: []}
+  - {id: europe.magdeburg, name: 馬德堡, zhou: 德意志, seat: 馬德堡, anchors: ["哈茨山麓", "東西德界04乙"]}
+  - {id: europe.salzwedel, name: 舊馬克, zhou: 德意志, seat: 舊馬克, anchors: ["東西德界02乙", "東西德界03乙"]}
+  - {id: europe.erfurt, name: 愛爾福特, zhou: 德意志, seat: 愛爾福特, anchors: ["薩勒河谷", "東西德界08乙", "東西德界09乙"]}
+  - {id: europe.eisenach, name: 艾森納赫, zhou: 德意志, seat: 艾森納赫, anchors: ["東西德界05乙", "東西德界06乙", "東西德界07乙"]}
+  - {id: europe.leipzig, name: 萊比錫, zhou: 德意志, seat: 萊比錫, anchors: []}
+  - {id: europe.wittenberg, name: 維滕貝格, zhou: 德意志, seat: 維滕貝格, anchors: []}
+  - {id: europe.dresden, name: 德勒斯登, zhou: 德意志, seat: 德勒斯登, anchors: []}
+  - {id: europe.chemnitz, name: 厄爾士山麓, zhou: 德意志, seat: 厄爾士山麓, anchors: ["格拉", "東西德界10乙"]}
+  - {id: europe.gorlitz, name: 西盧薩蒂亞, zhou: 德意志, seat: 西盧薩蒂亞, anchors: ["奧得尼斯線07甲", "奧得尼斯線08甲", "奧得尼斯線09甲"]}
+  - {id: europe.cottbus, name: 科特布斯, zhou: 德意志, seat: 科特布斯, anchors: ["奧得尼斯線05甲", "奧得尼斯線06甲"]}
+  - {id: europe.potsdam, name: 波茨坦, zhou: 德意志, seat: 波茨坦, anchors: ["柏林西區01乙", "柏林西區02乙", "柏林西區07乙", "柏林東區04乙"]}
+  - {id: europe.neuruppin, name: 布蘭登堡, zhou: 德意志, seat: 布蘭登堡, anchors: ["柏林西區03乙", "柏林西區04乙", "柏林東區01乙", "奧得尼斯線02甲"]}
+  - {id: europe.prenzlau, name: 烏克馬克, zhou: 德意志, seat: 烏克馬克, anchors: ["奧得尼斯線01甲"]}
+  - {id: europe.berlin, name: 柏林東區, zhou: 德意志, seat: 柏林東區格內點, anchors: ["柏林東區", "柏林西區05乙", "柏林西區06乙", "柏林東區01甲", "柏林東區02甲", "柏林東區03甲", "柏林東區04甲", "柏林市中心01乙", "柏林市中心02乙"], aliases: [{"name": "東柏林", "note": "1945 年起為蘇聯占領區，1949–1990 年通稱東柏林"}]}
+  - {id: europe.west-berlin, name: 柏林西區, zhou: 德意志, seat: 柏林西區, anchors: ["柏林西區01甲", "柏林西區02甲", "柏林西區03甲", "柏林西區04甲", "柏林西區05甲", "柏林西區06甲", "柏林西區07甲", "柏林市中心01甲", "柏林市中心02甲"], aliases: [{"name": "西柏林", "note": "1945–1990 年的西方三國占領區"}]}
+  - {id: europe.frankfurt-an-der-oder, name: 奧得河畔法蘭克福, zhou: 德意志, seat: 奧得河畔法蘭克福, anchors: ["柏林東區02乙", "柏林東區03乙", "奧得尼斯線03甲", "奧得尼斯線04甲"]}
+  # 阿爾卑斯
+  - {id: europe.geneva, name: 日內瓦, zhou: 阿爾卑斯, seat: 日內瓦, anchors: ["法瑞山地02乙", "法瑞山地03乙"]}
+  - {id: europe.lausanne, name: 沃州, zhou: 阿爾卑斯, seat: 沃州, anchors: ["納沙泰爾", "法瑞山地01乙", "法瑞山地04乙"]}
+  - {id: europe.sion, name: 瓦萊, zhou: 阿爾卑斯, seat: 瓦萊, anchors: ["瑞義山脊05甲"]}
+  - {id: europe.bern, name: 伯恩, zhou: 阿爾卑斯, seat: 伯恩, anchors: ["弗里堡"]}
+  - {id: europe.basel, name: 巴塞爾, zhou: 阿爾卑斯, seat: 巴塞爾, anchors: []}
+  - {id: europe.luzern, name: 琉森, zhou: 阿爾卑斯, seat: 琉森, anchors: []}
+  - {id: europe.zurich, name: 蘇黎世, zhou: 阿爾卑斯, seat: 蘇黎世, anchors: ["聖加侖"]}
+  - {id: europe.chur, name: 格勞賓登, zhou: 阿爾卑斯, seat: 格勞賓登, anchors: ["瑞義山脊01甲"]}
+  - {id: europe.bellinzona, name: 提契諾, zhou: 阿爾卑斯, seat: 提契諾, anchors: ["瑞義山脊02甲", "瑞義山脊03甲", "瑞義山脊04甲"]}
+  - {id: europe.innsbruck, name: 北提洛, zhou: 阿爾卑斯, seat: 北提洛, anchors: ["福拉爾貝格", "阿爾卑斯山01乙", "阿爾卑斯山02乙", "阿爾卑斯山03乙"]}
+  - {id: europe.salzburg, name: 薩爾斯堡, zhou: 阿爾卑斯, seat: 薩爾斯堡, anchors: ["阿爾卑斯山04乙", "薩爾察赫河01乙"]}
+  - {id: europe.klagenfurt, name: 克恩頓, zhou: 阿爾卑斯, seat: 克恩頓, anchors: ["山前地帶01乙"]}
+  - {id: europe.linz, name: 上奧地利, zhou: 阿爾卑斯, seat: 上奧地利, anchors: ["因河下游01乙", "因河下游02乙", "波希米亞山脊03乙"]}
+  - {id: europe.graz, name: 施蒂里亞, zhou: 阿爾卑斯, seat: 施蒂里亞, anchors: []}
+  - {id: europe.vienna, name: 維也納, zhou: 阿爾卑斯, seat: 維也納, anchors: ["維也納新城"]}
+  - {id: europe.eisenstadt, name: 萊塔河東, zhou: 阿爾卑斯, seat: 萊塔河東, anchors: []}
+  # 義大利
+  - {id: europe.aosta, name: 奧斯塔, zhou: 義大利, seat: 奧斯塔, anchors: ["瑞義山脊05乙"]}
+  - {id: europe.turin, name: 杜林, zhou: 義大利, seat: 杜林, anchors: ["庫內奧", "蒙費拉托", "法義山脊01乙", "法義山脊02乙", "法義山脊03乙", "皮埃蒙特南界", "利古里亞山地北側"]}
+  - {id: europe.novara, name: 諾瓦拉, zhou: 義大利, seat: 諾瓦拉, anchors: ["瑞義山脊04乙"]}
+  - {id: europe.como, name: 科莫, zhou: 義大利, seat: 科莫, anchors: ["瑞義山脊02乙", "瑞義山脊03乙"]}
+  - {id: europe.milan, name: 米蘭, zhou: 義大利, seat: 米蘭, anchors: ["帕維亞"]}
+  - {id: europe.bergamo, name: 貝加莫, zhou: 義大利, seat: 貝加莫, anchors: ["布雷西亞", "瑞義山脊01乙"]}
+  - {id: europe.cremona, name: 克雷莫納, zhou: 義大利, seat: 克雷莫納, anchors: []}
+  - {id: europe.verona, name: 維洛納, zhou: 義大利, seat: 維洛納, anchors: []}
+  - {id: europe.mantua, name: 曼圖亞, zhou: 義大利, seat: 曼圖亞, anchors: []}
+  - {id: europe.trento, name: 特倫托, zhou: 義大利, seat: 特倫托, anchors: []}
+  - {id: europe.bolzano, name: 南提洛, zhou: 義大利, seat: 南提洛, anchors: []}
+  - {id: europe.venice, name: 威尼斯, zhou: 義大利, seat: 威尼斯格內點, anchors: ["威尼斯", "特雷維索", "威尼斯潟湖北緣", "威尼斯潟湖西南", "皮亞韋河口西側"]}
+  - {id: europe.udine, name: 弗留利, zhou: 義大利, seat: 弗留利, anchors: ["山前地帶01甲", "伊松佐河谷01甲", "馬拉諾潟湖"]}
+  - {id: europe.trieste, name: 的里雅斯特, zhou: 義大利, seat: 的里雅斯特, anchors: ["亞得里亞海岸01甲", "亞得里亞海岸02甲"]}
+  - {id: europe.genoa, name: 熱那亞, zhou: 義大利, seat: 熱那亞, anchors: ["西利古里亞", "拉斯佩齊亞", "法義山脊04乙", "熱那亞海灣西緣", "阿爾本加海岸"]}
+  - {id: europe.parma, name: 帕爾馬, zhou: 義大利, seat: 帕爾馬, anchors: ["皮亞琴察"]}
+  - {id: europe.modena, name: 莫德納, zhou: 義大利, seat: 莫德納, anchors: []}
+  - {id: europe.ferrara, name: 費拉拉, zhou: 義大利, seat: 費拉拉, anchors: ["波河三角洲北支"]}
+  - {id: europe.bologna, name: 波隆那, zhou: 義大利, seat: 波隆那, anchors: []}
+  - {id: europe.ravenna, name: 拉溫納, zhou: 義大利, seat: 拉溫納, anchors: ["波河三角洲南支"]}
+  - {id: europe.lucca, name: 盧卡, zhou: 義大利, seat: 盧卡, anchors: ["馬薩與卡拉拉"]}
+  - {id: europe.pisa, name: 比薩, zhou: 義大利, seat: 比薩, anchors: []}
+  - {id: europe.florence, name: 佛羅倫斯, zhou: 義大利, seat: 佛羅倫斯, anchors: ["阿雷佐"]}
+  - {id: europe.siena, name: 錫耶納, zhou: 義大利, seat: 錫耶納, anchors: []}
+  - {id: europe.grosseto, name: 托斯卡尼南岸, zhou: 義大利, seat: 托斯卡尼南岸, anchors: []}
+  - {id: europe.ancona, name: 安科納, zhou: 義大利, seat: 安科納, anchors: []}
+  - {id: europe.urbino, name: 烏爾比諾, zhou: 義大利, seat: 烏爾比諾, anchors: []}
+  - {id: europe.perugia, name: 佩魯賈, zhou: 義大利, seat: 佩魯賈, anchors: []}
+  - {id: europe.spoleto, name: 斯波萊托, zhou: 義大利, seat: 斯波萊托, anchors: []}
+  - {id: europe.rome, name: 羅馬, zhou: 義大利, seat: 羅馬, anchors: ["維泰博"]}
+  - {id: europe.frosinone, name: 拉齊奧南部, zhou: 義大利, seat: 拉齊奧南部, anchors: []}
+  - {id: europe.l-aquila, name: 阿布魯佐, zhou: 義大利, seat: 阿布魯佐, anchors: ["佩斯卡拉"]}
+  - {id: europe.campobasso, name: 莫利塞, zhou: 義大利, seat: 莫利塞, anchors: []}
+  - {id: europe.naples, name: 那不勒斯, zhou: 義大利, seat: 那不勒斯, anchors: ["薩萊諾"]}
+  - {id: europe.benevento, name: 貝內文托, zhou: 義大利, seat: 貝內文托, anchors: []}
+  - {id: europe.foggia, name: 福賈, zhou: 義大利, seat: 福賈, anchors: []}
+  - {id: europe.bari, name: 巴里, zhou: 義大利, seat: 巴里, anchors: []}
+  - {id: europe.lecce, name: 薩倫托, zhou: 義大利, seat: 薩倫托, anchors: []}
+  - {id: europe.catanzaro, name: 卡拉布里亞, zhou: 義大利, seat: 卡拉布里亞, anchors: ["巴西利卡塔"]}
+  - {id: europe.messina, name: 墨西拿, zhou: 義大利, seat: 墨西拿, anchors: []}
+  - {id: europe.catania, name: 卡塔尼亞, zhou: 義大利, seat: 卡塔尼亞, anchors: ["西西里南岸"]}
+  - {id: europe.palermo, name: 巴勒摩, zhou: 義大利, seat: 巴勒摩, anchors: ["西西里西部"]}
+  - {id: europe.sassari, name: 北薩丁尼亞, zhou: 義大利, seat: 北薩丁尼亞, anchors: []}
+  - {id: europe.cagliari, name: 南薩丁尼亞, zhou: 義大利, seat: 南薩丁尼亞格內點, anchors: ["南薩丁尼亞"]}
+  - {id: europe.valletta, name: 馬爾他, zhou: 義大利, seat: 馬爾他格內點, anchors: ["馬爾他", "馬爾他本島中部"]}
+  # 北歐
+  - {id: europe.reykjavik, name: 冰島西南, zhou: 北歐, seat: 冰島西南, anchors: []}
+  - {id: europe.isafjor-ur, name: 冰島西峽灣, zhou: 北歐, seat: 冰島西峽灣, anchors: []}
+  - {id: europe.akureyri, name: 冰島北岸, zhou: 北歐, seat: 冰島北岸, anchors: []}
+  - {id: europe.egilssta-ir, name: 冰島東部, zhou: 北歐, seat: 冰島東部, anchors: ["冰島東南"]}
+  - {id: europe.torshavn, name: 法羅群島, zhou: 北歐, seat: 法羅群島, anchors: []}
+  - {id: europe.bergen, name: 西峽灣, zhou: 北歐, seat: 西峽灣, anchors: []}
+  - {id: europe.stavanger, name: 挪威西南, zhou: 北歐, seat: 挪威西南, anchors: ["阿格德"]}
+  - {id: europe.oslo, name: 奧斯陸, zhou: 北歐, seat: 奧斯陸, anchors: ["挪威東部", "斯堪地那維亞山脈01甲", "斯堪地那維亞山脈02甲", "斯堪地那維亞山脈03甲"], aliases: [{"name": "克里斯蒂安尼亞", "note": "1624–1877 年"}, {"name": "克里斯蒂亞尼亞", "note": "1877–1924 年"}]}
+  - {id: europe.trondheim, name: 特倫德拉格, zhou: 北歐, seat: 特倫德拉格, anchors: ["斯堪地那維亞山脈04甲", "斯堪地那維亞山脈05甲", "斯堪地那維亞山脈06甲"]}
+  - {id: europe.bodo, name: 諾爾蘭, zhou: 北歐, seat: 諾爾蘭格內點, anchors: ["諾爾蘭", "海爾格蘭", "斯堪地那維亞山脈07甲", "斯堪地那維亞山脈08甲", "斯堪地那維亞山脈09甲"]}
+  - {id: europe.svolv-r, name: 羅弗敦群島, zhou: 北歐, seat: 羅弗敦群島, anchors: []}
+  - {id: europe.tromso, name: 特羅姆瑟, zhou: 北歐, seat: 特羅姆瑟格內點, anchors: ["特羅姆瑟", "斯堪地那維亞山脈10甲"]}
+  - {id: europe.hammerfest, name: 芬馬克, zhou: 北歐, seat: 芬馬克, anchors: ["瓦朗厄爾"]}
+  - {id: europe.malmo, name: 斯科訥, zhou: 北歐, seat: 斯科訥, anchors: ["布萊金厄", "西斯科訥", "東斯科訥"]}
+  - {id: europe.goteborg, name: 哥德堡, zhou: 北歐, seat: 哥德堡, anchors: []}
+  - {id: europe.karlstad, name: 韋姆蘭, zhou: 北歐, seat: 韋姆蘭, anchors: ["達拉納", "斯堪地那維亞山脈01乙", "斯堪地那維亞山脈02乙", "斯堪地那維亞山脈03乙"]}
+  - {id: europe.linkoping, name: 東約塔蘭, zhou: 北歐, seat: 東約塔蘭, anchors: ["斯莫蘭", "卡爾馬灣西側", "厄蘭島"]}
+  - {id: europe.visby, name: 哥特蘭島, zhou: 北歐, seat: 哥特蘭島, anchors: []}
+  - {id: europe.stockholm, name: 斯德哥爾摩, zhou: 北歐, seat: 斯德哥爾摩, anchors: []}
+  - {id: europe.uppsala, name: 烏普蘭, zhou: 北歐, seat: 烏普蘭, anchors: []}
+  - {id: europe.ostersund, name: 耶姆特蘭, zhou: 北歐, seat: 耶姆特蘭, anchors: ["斯堪地那維亞山脈04乙", "斯堪地那維亞山脈05乙"]}
+  - {id: europe.umea, name: 西博滕, zhou: 北歐, seat: 西博滕, anchors: ["梅德爾帕德", "斯堪地那維亞山脈06乙", "斯堪地那維亞山脈07乙"]}
+  - {id: europe.lulea, name: 北博滕, zhou: 北歐, seat: 北博滕, anchors: ["斯堪地那維亞山脈08乙"]}
+  - {id: europe.kiruna, name: 瑞典拉普蘭, zhou: 北歐, seat: 瑞典拉普蘭, anchors: ["斯堪地那維亞山脈09乙", "斯堪地那維亞山脈10乙"]}
+  - {id: europe.turku, name: 圖爾庫, zhou: 北歐, seat: 圖爾庫, anchors: [], aliases: [{"name": "奧布", "note": "瑞典語名，瑞典統治時期常用"}]}
+  - {id: europe.mariehamn, name: 奧蘭群島, zhou: 北歐, seat: 奧蘭群島, anchors: []}
+  - {id: europe.helsinki, name: 赫爾辛基, zhou: 北歐, seat: 赫爾辛基, anchors: [], aliases: [{"name": "赫爾辛福斯", "note": "瑞典語名，1550 年建城時使用"}]}
+  - {id: europe.tampere, name: 海梅, zhou: 北歐, seat: 海梅, anchors: []}
+  - {id: europe.vaasa, name: 東博滕, zhou: 北歐, seat: 東博滕格內點, anchors: ["東博滕"]}
+  - {id: europe.joensuu, name: 北卡累利阿, zhou: 北歐, seat: 北卡累利阿, anchors: ["薩沃湖區", "卡累利阿割讓帶03甲", "卡累利阿割讓帶04甲", "卡累利阿割讓帶05甲", "卡累利阿割讓帶06甲"]}
+  - {id: europe.lappeenranta, name: 塞馬湖南岸, zhou: 北歐, seat: 塞馬湖南岸, anchors: ["卡累利阿割讓帶01甲", "卡累利阿割讓帶02甲"]}
+  - {id: europe.oulu, name: 奧盧, zhou: 北歐, seat: 奧盧, anchors: ["托爾尼奧河東", "芬俄邊境01甲", "芬俄邊境02甲"]}
+  - {id: europe.sodankyla, name: 芬蘭拉普蘭, zhou: 北歐, seat: 芬蘭拉普蘭, anchors: ["凱米河上游", "薩拉割讓帶01甲", "佩察莫地帶02乙"]}
+  - {id: europe.kirkenes, name: 帕斯維克河谷, zhou: 北歐, seat: 帕斯維克河谷, anchors: ["佩察莫地帶01乙"]}
+  - {id: europe.vyborg, name: 卡累利阿地峽, zhou: 北歐, seat: 卡累利阿地峽, anchors: ["卡累利阿割讓帶01乙", "卡累利阿割讓帶02乙", "拉多加湖南西"], aliases: [{"name": "維堡", "note": "瑞典語、歷史通稱"}, {"name": "維普里", "note": "芬蘭語，1917–1940、1941–1944 年"}]}
+  - {id: europe.svetogorsk, name: 武奧克西河下游, zhou: 北歐, seat: 武奧克西河下游, anchors: []}
+  - {id: europe.murmansk, name: 科拉半島, zhou: 北歐, seat: 科拉半島, anchors: ["白海西岸", "芬俄邊境02乙", "薩拉割讓帶01乙"]}
+  - {id: europe.nikel, name: 佩察莫, zhou: 北歐, seat: 佩察莫, anchors: ["佩察莫地帶01甲", "佩察莫地帶02甲"]}
+  - {id: europe.arhus, name: 東日德蘭, zhou: 北歐, seat: 東日德蘭, anchors: ["西日德蘭", "丹德邊界01甲", "丹德邊界02甲", "小貝爾特西岸"]}
+  - {id: europe.aalborg, name: 北日德蘭, zhou: 北歐, seat: 北日德蘭, anchors: []}
+  - {id: europe.odense, name: 菲英島, zhou: 北歐, seat: 菲英島, anchors: ["菲英島東岸"]}
+  - {id: europe.copenhagen, name: 西蘭島, zhou: 北歐, seat: 西蘭島格內點, anchors: ["西蘭島", "西蘭北端", "洛蘭島", "西蘭西岸"]}
+  - {id: europe.r-nne, name: 博恩霍爾姆島, zhou: 北歐, seat: 博恩霍爾姆島, anchors: []}
+  - {id: europe.sortavala, name: 拉多加湖北岸, zhou: 北歐, seat: 拉多加湖北岸, anchors: ["卡累利阿割讓帶03乙"]}
+  # 波羅的海
+  - {id: europe.tallinn, name: 愛沙尼亞北岸, zhou: 波羅的海, seat: 愛沙尼亞北岸, anchors: ["派爾努"], aliases: [{"name": "雷瓦爾", "note": "德語舊名，1918 年後愛沙尼亞語塔林成為正式名稱"}]}
+  - {id: europe.tartu, name: 塔爾圖, zhou: 波羅的海, seat: 塔爾圖, anchors: ["波羅的海東岸01甲"]}
+  - {id: europe.narva, name: 納爾瓦, zhou: 波羅的海, seat: 納爾瓦, anchors: ["納爾瓦河01甲"]}
+  - {id: europe.kuressaare, name: 薩雷馬島, zhou: 波羅的海, seat: 薩雷馬島, anchors: []}
+  - {id: europe.riga, name: 里加, zhou: 波羅的海, seat: 里加, anchors: []}
+  - {id: europe.jelgava, name: 瑟米加利亞, zhou: 波羅的海, seat: 瑟米加利亞, anchors: []}
+  - {id: europe.ventspils, name: 庫爾蘭, zhou: 波羅的海, seat: 庫爾蘭, anchors: []}
+  - {id: europe.daugavpils, name: 拉特加爾, zhou: 波羅的海, seat: 拉特加爾, anchors: ["拉特加爾東界"]}
+  - {id: europe.valmiera, name: 維澤梅, zhou: 波羅的海, seat: 維澤梅, anchors: []}
+  - {id: europe.klaipeda, name: 梅梅爾海岸, zhou: 波羅的海, seat: 梅梅爾海岸, anchors: ["涅曼河下游01甲", "東普魯士01甲"], aliases: [{"name": "梅梅爾", "note": "德語舊名，1923 年歸立陶宛，1939–1945 年又歸德國"}, {"name": "克萊佩達", "note": "立陶宛語"}]}
+  - {id: europe.siauliai, name: 薩莫吉希亞, zhou: 波羅的海, seat: 薩莫吉希亞, anchors: ["立陶宛北部"]}
+  - {id: europe.kaunas, name: 考納斯, zhou: 波羅的海, seat: 考納斯, anchors: ["寇松線附近01乙"]}
+  - {id: europe.vilnius, name: 維爾紐斯, zhou: 波羅的海, seat: 維爾紐斯, anchors: [], aliases: [{"name": "維爾諾", "note": "波蘭語，1920–1939 年波蘭控制時期"}]}
+  - {id: europe.kaliningrad, name: 柯尼斯堡, zhou: 波羅的海, seat: 柯尼斯堡, anchors: ["涅曼河下游01乙", "東普魯士02甲", "北庫爾斯沙嘴南緣"], aliases: [{"name": "加里寧格勒", "note": "1946 年改名"}]}
+  - {id: europe.chernyakhovsk, name: 普雷戈利亞河谷, zhou: 波羅的海, seat: 普雷戈利亞河谷, anchors: ["東普魯士01乙", "東普魯士03甲"], aliases: [{"name": "因斯特堡", "note": "1946 年改名切爾尼亞霍夫斯克"}]}
+  # 波蘭
+  - {id: europe.szczecin, name: 什切青, zhou: 波蘭, seat: 什切青, anchors: ["奧得尼斯線01乙"], aliases: [{"name": "斯德丁", "note": "德語名，1945 年前通用"}]}
+  - {id: europe.koszalin, name: 波美拉尼亞, zhou: 波蘭, seat: 波美拉尼亞, anchors: ["維斯瓦河口03乙"]}
+  - {id: europe.gdansk, name: 維斯瓦河口, zhou: 波蘭, seat: 維斯瓦河口, anchors: ["維斯瓦河口01甲", "維斯瓦河口02甲", "維斯瓦河口03甲"], aliases: [{"name": "但澤", "note": "德語名，1920–1939 年為但澤自由市"}, {"name": "格但斯克", "note": "波蘭語名，1945 年起為波蘭市名"}]}
+  - {id: europe.elblag, name: 埃爾布隆格, zhou: 波蘭, seat: 埃爾布隆格, anchors: ["維斯瓦河口01乙"], aliases: [{"name": "埃爾賓", "note": "德語名，1945 年前通用"}]}
+  - {id: europe.olsztyn, name: 瓦爾米亞, zhou: 波蘭, seat: 瓦爾米亞, anchors: ["馬祖里", "東普魯士02乙", "東普魯士03乙", "維斯瓦河下游02乙"]}
+  - {id: europe.torun, name: 托倫, zhou: 波蘭, seat: 托倫, anchors: ["維斯瓦河下游01甲", "維斯瓦河下游02甲"]}
+  - {id: europe.bydgoszcz, name: 比得哥什, zhou: 波蘭, seat: 比得哥什, anchors: ["維斯瓦河下游", "維斯瓦河口02乙", "維斯瓦河下游01乙"]}
+  - {id: europe.poznan, name: 大波蘭, zhou: 波蘭, seat: 大波蘭, anchors: []}
+  - {id: europe.krosno-odrzanskie, name: 奧得河灣, zhou: 波蘭, seat: 奧得河灣, anchors: ["下西里西亞北部", "奧得尼斯線04乙", "奧得尼斯線05乙"]}
+  - {id: europe.gorzow-wielkopolski, name: 諾伊馬克, zhou: 波蘭, seat: 諾伊馬克, anchors: ["奧得尼斯線02乙", "奧得尼斯線03乙"]}
+  - {id: europe.zary, name: 東盧薩蒂亞, zhou: 波蘭, seat: 東盧薩蒂亞, anchors: ["奧得尼斯線06乙", "奧得尼斯線07乙", "奧得尼斯線08乙", "奧得尼斯線09乙"]}
+  - {id: europe.wroclaw, name: 弗羅茨瓦夫, zhou: 波蘭, seat: 弗羅茨瓦夫, anchors: [], aliases: [{"name": "布雷斯勞", "note": "德語名，1945 年前通用"}]}
+  - {id: europe.opole, name: 上西里西亞, zhou: 波蘭, seat: 上西里西亞, anchors: ["卡托維茲"]}
+  - {id: europe.kalisz, name: 卡利什, zhou: 波蘭, seat: 卡利什, anchors: []}
+  - {id: europe.lodz, name: 羅茲, zhou: 波蘭, seat: 羅茲, anchors: []}
+  - {id: europe.warsaw, name: 華沙, zhou: 波蘭, seat: 華沙, anchors: ["馬佐夫舍"]}
+  - {id: europe.bialystok, name: 比亞韋斯托克, zhou: 波蘭, seat: 比亞韋斯托克, anchors: ["寇松線附近02甲", "寇松線附近03甲"]}
+  - {id: europe.suwalki, name: 蘇瓦烏基, zhou: 波蘭, seat: 蘇瓦烏基, anchors: ["寇松線附近01甲"]}
+  - {id: europe.lublin, name: 盧布林, zhou: 波蘭, seat: 盧布林, anchors: ["布格河01甲", "布格河02甲", "布格河03甲"]}
+  - {id: europe.krakow, name: 克拉科夫, zhou: 波蘭, seat: 克拉科夫, anchors: ["聖十字山", "加利西亞南緣01乙"]}
+  - {id: europe.rzeszow, name: 桑河谷, zhou: 波蘭, seat: 桑河谷, anchors: ["普熱梅希爾", "寇松線附近04甲", "寇松線附近05甲", "加利西亞南緣01甲"]}
+  # 多瑙河
+  - {id: europe.prague, name: 波希米亞, zhou: 多瑙河, seat: 波希米亞, anchors: ["波希米亞東部"]}
+  - {id: europe.plzen, name: 比爾森, zhou: 多瑙河, seat: 比爾森, anchors: ["波希米亞山脊02甲"]}
+  - {id: europe.ceske-budejovice, name: 南波希米亞, zhou: 多瑙河, seat: 南波希米亞, anchors: ["波希米亞山脊03甲"]}
+  - {id: europe.cheb, name: 埃格河谷, zhou: 多瑙河, seat: 埃格河谷, anchors: ["波希米亞山脊01甲"]}
+  - {id: europe.usti-nad-labem, name: 易北河上游, zhou: 多瑙河, seat: 易北河上游, anchors: []}
+  - {id: europe.liberec, name: 呂貝雷茨, zhou: 多瑙河, seat: 呂貝雷茨, anchors: []}
+  - {id: europe.brno, name: 摩拉維亞, zhou: 多瑙河, seat: 摩拉維亞, anchors: ["奧洛穆茨"]}
+  - {id: europe.ostrava, name: 西里西亞南麓, zhou: 多瑙河, seat: 西里西亞南麓, anchors: []}
+  - {id: europe.znojmo, name: 濟諾伊莫, zhou: 多瑙河, seat: 濟諾伊莫, anchors: []}
+  - {id: europe.bratislava, name: 布拉提斯拉瓦, zhou: 多瑙河, seat: 布拉提斯拉瓦, anchors: ["小喀爾巴阡山"], aliases: [{"name": "普雷斯堡", "note": "德語舊名"}, {"name": "波若尼", "note": "匈牙利語舊名"}, {"name": "布拉提斯拉瓦", "note": "1919 年起的正式名稱"}]}
+  - {id: europe.zilina, name: 瓦赫河谷, zhou: 多瑙河, seat: 瓦赫河谷, anchors: []}
+  - {id: europe.banska-bystrica, name: 上匈牙利山地, zhou: 多瑙河, seat: 上匈牙利山地, anchors: []}
+  - {id: europe.kosice, name: 科希策, zhou: 多瑙河, seat: 科希策, anchors: ["沙里什"], aliases: [{"name": "卡紹", "note": "德語"}, {"name": "考紹", "note": "匈牙利語"}]}
+  - {id: europe.komarno, name: 科馬爾諾, zhou: 多瑙河, seat: 科馬爾諾, anchors: []}
+  - {id: europe.budapest, name: 布達佩斯, zhou: 多瑙河, seat: 布達與佩斯, anchors: [], aliases: [{"name": "布達佩斯", "note": "布達、舊布達與佩斯於 1873 年合併後"}]}
+  - {id: europe.gyor, name: 小匈牙利平原, zhou: 多瑙河, seat: 小匈牙利平原, anchors: ["薩瓦里亞"]}
+  - {id: europe.veszprem, name: 巴拉頓湖北, zhou: 多瑙河, seat: 巴拉頓湖北, anchors: []}
+  - {id: europe.pecs, name: 佩奇, zhou: 多瑙河, seat: 佩奇, anchors: []}
+  - {id: europe.eger, name: 埃格爾, zhou: 多瑙河, seat: 埃格爾, anchors: []}
+  - {id: europe.miskolc, name: 米什科爾茨, zhou: 多瑙河, seat: 米什科爾茨, anchors: []}
+  - {id: europe.szeged, name: 塞格德, zhou: 多瑙河, seat: 塞格德, anchors: []}
+  - {id: europe.debrecen, name: 德布勒森, zhou: 多瑙河, seat: 德布勒森, anchors: ["克勒什河谷"]}
+  - {id: europe.kecskemet, name: 多瑙蒂薩河間, zhou: 多瑙河, seat: 多瑙蒂薩河間, anchors: []}
+  - {id: europe.satu-mare, name: 薩圖馬雷, zhou: 多瑙河, seat: 薩圖馬雷, anchors: []}
+  - {id: europe.oradea, name: 奧拉迪亞, zhou: 多瑙河, seat: 奧拉迪亞, anchors: []}
+  - {id: europe.timisoara, name: 巴納特, zhou: 多瑙河, seat: 巴納特, anchors: ["阿拉德"]}
+  - {id: europe.cluj-napoca, name: 外西凡尼亞, zhou: 多瑙河, seat: 外西凡尼亞, anchors: ["比斯特里察"], aliases: [{"name": "科洛日瓦爾", "note": "匈牙利語"}, {"name": "克勞森堡", "note": "德語"}, {"name": "克盧日－納波卡", "note": "1974 年起的正式名稱"}]}
+  - {id: europe.sibiu, name: 錫比烏, zhou: 多瑙河, seat: 錫比烏, anchors: [], aliases: [{"name": "赫爾曼施塔特", "note": "德語名"}, {"name": "瑟本", "note": "匈牙利語名"}]}
+  - {id: europe.brasov, name: 布拉索夫, zhou: 多瑙河, seat: 布拉索夫, anchors: []}
+  - {id: europe.miercurea-ciuc, name: 塞凱伊地, zhou: 多瑙河, seat: 塞凱伊地, anchors: []}
+  - {id: europe.craiova, name: 奧爾特尼亞, zhou: 多瑙河, seat: 奧爾特尼亞, anchors: ["下多瑙河01甲", "下多瑙河02甲"]}
+  - {id: europe.bucharest, name: 瓦拉幾亞, zhou: 多瑙河, seat: 瓦拉幾亞, anchors: ["下多瑙河03甲", "下多瑙河04甲", "下多瑙河05甲", "摩爾達維亞南緣01乙"]}
+  - {id: europe.braila, name: 多瑙河下游, zhou: 多瑙河, seat: 多瑙河下游, anchors: ["下多瑙河06甲"]}
+  - {id: europe.constanta, name: 北多布羅加, zhou: 多瑙河, seat: 北多布羅加, anchors: ["下多瑙河06乙", "南多布羅加01甲", "南多布羅加02甲"]}
+  - {id: europe.suceava, name: 布科維納南部, zhou: 多瑙河, seat: 布科維納南部, anchors: []}
+  - {id: europe.iasi, name: 雅西, zhou: 多瑙河, seat: 雅西, anchors: ["摩爾達維亞西部", "普魯特河01甲", "普魯特河02甲", "普魯特河03甲", "普魯特河04甲", "摩爾達維亞南緣01甲"]}
+  # 巴爾幹
+  - {id: europe.ljubljana, name: 克拉尼斯卡, zhou: 巴爾幹, seat: 克拉尼斯卡, anchors: ["下施蒂里亞", "伊松佐河谷01乙", "亞得里亞海岸01乙"]}
+  - {id: europe.zagreb, name: 札格雷布, zhou: 巴爾幹, seat: 薩格勒布, anchors: []}
+  - {id: europe.osijek, name: 斯拉沃尼亞, zhou: 巴爾幹, seat: 斯拉沃尼亞, anchors: []}
+  - {id: europe.rijeka, name: 里耶卡, zhou: 巴爾幹, seat: 里耶卡, anchors: ["茨雷斯島"], aliases: [{"name": "阜姆", "note": "義大利語名菲烏梅，兩戰間常用"}]}
+  - {id: europe.pula, name: 伊斯特里亞, zhou: 巴爾幹, seat: 伊斯特里亞, anchors: ["亞得里亞海岸02乙", "伊斯特里亞西岸", "烏奇卡山地"]}
+  - {id: europe.split, name: 達爾馬提亞, zhou: 巴爾幹, seat: 達爾馬提亞格內點, anchors: ["達爾馬提亞", "札達爾", "達爾馬提亞山地01甲", "達爾馬提亞山地02甲", "達爾馬提亞山地03甲", "達爾馬提亞山地04乙", "拉古薩沿岸02乙", "達爾馬提亞外島"]}
+  - {id: europe.dubrovnik, name: 杜布羅夫尼克, zhou: 巴爾幹, seat: 杜布羅夫尼克, anchors: ["拉古薩沿岸01甲", "拉古薩沿岸02甲", "拉古薩沿岸03甲"], aliases: [{"name": "拉古薩", "note": "共和國時期，至 1808 年；義大利語舊名"}]}
+  - {id: europe.banja-luka, name: 波士尼亞西北, zhou: 巴爾幹, seat: 波士尼亞西北, anchors: ["達爾馬提亞山地01乙", "達爾馬提亞山地05乙"]}
+  - {id: europe.sarajevo, name: 波士尼亞, zhou: 巴爾幹, seat: 波士尼亞, anchors: ["波士尼亞東北"]}
+  - {id: europe.mostar, name: 赫塞哥維納, zhou: 巴爾幹, seat: 赫塞哥維納, anchors: ["達爾馬提亞山地02乙", "達爾馬提亞山地03乙", "拉古薩沿岸01乙"]}
+  - {id: europe.novi-sad, name: 伏伊伏丁那, zhou: 巴爾幹, seat: 伏伊伏丁那, anchors: ["貝蓋河谷"]}
+  - {id: europe.belgrade, name: 貝爾格勒, zhou: 巴爾幹, seat: 貝爾格勒, anchors: []}
+  - {id: europe.kragujevac, name: 舒馬迪亞, zhou: 巴爾幹, seat: 舒馬迪亞, anchors: ["西摩拉瓦河"]}
+  - {id: europe.nis, name: 尼什, zhou: 巴爾幹, seat: 尼什, anchors: []}
+  - {id: europe.pec, name: 梅托希亞, zhou: 巴爾幹, seat: 梅托希亞, anchors: []}
+  - {id: europe.pristina, name: 科索沃平原, zhou: 巴爾幹, seat: 科索沃平原, anchors: []}
+  - {id: europe.prizren, name: 普里茲倫, zhou: 巴爾幹, seat: 普里茲倫, anchors: []}
+  - {id: europe.podgorica, name: 蒙特內哥羅, zhou: 巴爾幹, seat: 蒙特內哥羅, anchors: ["拉古薩沿岸03乙"], aliases: [{"name": "狄托格勒", "note": "1946–1992 年"}]}
+  - {id: europe.shkoder, name: 斯庫台, zhou: 巴爾幹, seat: 斯庫台, anchors: ["德林河上游"]}
+  - {id: europe.durres, name: 都拉斯, zhou: 巴爾幹, seat: 都拉斯格內點, anchors: ["都拉斯"]}
+  - {id: europe.vlore, name: 發羅拉, zhou: 巴爾幹, seat: 發羅拉, anchors: ["科爾察", "薩蘭達沿岸"]}
+  - {id: europe.skopje, name: 斯科普里, zhou: 巴爾幹, seat: 斯科普里, anchors: []}
+  - {id: europe.bitola, name: 佩拉戈尼亞, zhou: 巴爾幹, seat: 佩拉戈尼亞, anchors: []}
+  - {id: europe.sofia, name: 索菲亞, zhou: 巴爾幹, seat: 索菲亞, anchors: ["保加利亞西北", "下多瑙河01乙"]}
+  - {id: europe.turnovo, name: 特爾諾沃, zhou: 巴爾幹, seat: 特爾諾沃, anchors: ["普列文", "下多瑙河02乙", "下多瑙河03乙"]}
+  - {id: europe.ruse, name: 魯塞, zhou: 巴爾幹, seat: 魯塞, anchors: ["下多瑙河04乙", "下多瑙河05乙"]}
+  - {id: europe.dobrich, name: 南多布羅加, zhou: 巴爾幹, seat: 南多布羅加, anchors: ["南多布羅加01乙", "南多布羅加02乙"]}
+  - {id: europe.burgas, name: 布爾加斯, zhou: 巴爾幹, seat: 布爾加斯, anchors: ["瓦爾納"]}
+  - {id: europe.plovdiv, name: 上色雷斯, zhou: 巴爾幹, seat: 上色雷斯, anchors: ["羅多彼山東部"]}
+  - {id: europe.edirne, name: 阿德里安堡, zhou: 巴爾幹, seat: 阿德里安堡, anchors: ["馬里查河01乙", "加里波利半島", "薩羅斯灣", "泰基爾達沿岸"], aliases: [{"name": "埃迪爾內", "note": "鄂圖曼及土耳其語名，鄂圖曼征服於 14 世紀"}]}
+  - {id: europe.knin, name: 迪納拉山地, zhou: 巴爾幹, seat: 迪納拉山地, anchors: ["達爾馬提亞山地04甲", "達爾馬提亞山地05甲"]}
+  # 愛琴海
+  - {id: europe.thessaloniki, name: 塞薩洛尼基, zhou: 愛琴海, seat: 塞薩洛尼基, anchors: ["馬其頓東岸"]}
+  - {id: europe.komotini, name: 西色雷斯, zhou: 愛琴海, seat: 西色雷斯, anchors: ["馬里查河01甲", "馬里查河02甲"]}
+  - {id: europe.ioanina, name: 伊庇魯斯, zhou: 愛琴海, seat: 伊庇魯斯, anchors: ["伊庇魯斯近岸", "薩羅尼克灣以北", "希臘西岸南端"]}
+  - {id: europe.larissa, name: 色薩利, zhou: 愛琴海, seat: 色薩利, anchors: ["中希臘", "科林斯灣北岸", "優卑亞海峽西北岸"]}
+  - {id: europe.kerkira, name: 科孚島, zhou: 愛琴海, seat: 科孚島格內點, anchors: ["科孚島", "科孚島北端"]}
+  - {id: europe.chalkida, name: 優卑亞島, zhou: 愛琴海, seat: 優卑亞島格內點, anchors: ["優卑亞島", "優卑亞中段", "優卑亞南端", "優卑亞北部"]}
+  - {id: europe.athens, name: 阿提卡, zhou: 愛琴海, seat: 阿提卡, anchors: ["阿提卡北岸", "雅典西北山區"]}
+  - {id: europe.patra, name: 亞該亞, zhou: 愛琴海, seat: 亞該亞, anchors: []}
+  - {id: europe.arcadia, name: 阿卡迪亞, zhou: 愛琴海, seat: 阿卡迪亞, anchors: ["麥西尼亞", "阿卡迪亞東緣"]}
+  - {id: europe.sparti, name: 拉科尼亞, zhou: 愛琴海, seat: 拉科尼亞, anchors: ["梅塞尼亞"]}
+  - {id: europe.ermoupoli, name: 基克拉澤斯群島, zhou: 愛琴海, seat: 安德羅斯島, anchors: ["基克拉澤斯群島"]}
+  - {id: europe.mitilini, name: 萊斯博斯島, zhou: 愛琴海, seat: 萊斯博斯島格內點, anchors: ["萊斯博斯島", "萊斯博斯島西端"]}
+  - {id: europe.hios, name: 希俄斯島, zhou: 愛琴海, seat: 希俄斯島, anchors: []}
+  - {id: europe.rodos, name: 羅德島, zhou: 愛琴海, seat: 羅德島格內點, anchors: ["羅德島", "羅德島南端", "羅德島西岸"]}
+  - {id: europe.hania, name: 克里特西部, zhou: 愛琴海, seat: 克里特西部, anchors: []}
+  - {id: europe.iraklio, name: 克里特中東部, zhou: 愛琴海, seat: 克里特中東部, anchors: [], aliases: [{"name": "坎迪亞", "note": "威尼斯統治時期的城市名"}, {"name": "伊拉克利翁", "note": "今名"}]}
+  # 黑海北岸
+  - {id: europe.lviv, name: 利維夫, zhou: 黑海北岸, seat: 利維夫, anchors: ["德羅霍貝奇", "布格河03乙", "寇松線附近04乙", "寇松線附近05乙"], aliases: [{"name": "倫貝格", "note": "哈布斯堡時期德語名"}, {"name": "利沃夫", "note": "波蘭語名，兩戰間通用"}, {"name": "利沃夫", "note": "亦為俄語名的常見轉譯"}]}
+  - {id: europe.uzhgorod, name: 外喀爾巴阡, zhou: 黑海北岸, seat: 外喀爾巴阡, anchors: []}
+  - {id: europe.chernivtsi, name: 布科維納北部, zhou: 黑海北岸, seat: 布科維納北部, anchors: [], aliases: [{"name": "切爾諾維茨", "note": "1775–1918 年奧地利統治時期德語名"}]}
+  - {id: europe.ternopil, name: 加利西亞東部, zhou: 黑海北岸, seat: 加利西亞東部, anchors: []}
+  - {id: europe.lutsk, name: 沃里尼亞, zhou: 黑海北岸, seat: 沃里尼亞, anchors: ["科韋利", "羅夫諾", "布格河02乙"]}
+  - {id: europe.zhytomyr, name: 日托米爾, zhou: 黑海北岸, seat: 日托米爾, anchors: []}
+  - {id: europe.kyiv, name: 基輔, zhou: 黑海北岸, seat: 基輔, anchors: []}
+  - {id: europe.chernihiv, name: 切爾尼希夫, zhou: 黑海北岸, seat: 切爾尼希夫, anchors: ["聶伯河左岸"]}
+  - {id: europe.sumy, name: 蘇梅, zhou: 黑海北岸, seat: 蘇梅, anchors: []}
+  - {id: europe.kharkiv, name: 哈爾科夫, zhou: 黑海北岸, seat: 哈爾科夫, anchors: []}
+  - {id: europe.poltava, name: 波塔瓦, zhou: 黑海北岸, seat: 波塔瓦, anchors: []}
+  - {id: europe.uman, name: 烏曼, zhou: 黑海北岸, seat: 烏曼, anchors: ["切爾卡瑟"]}
+  - {id: europe.vinnytsya, name: 文尼察, zhou: 黑海北岸, seat: 文尼察, anchors: []}
+  - {id: europe.kamyanets-podilskyy, name: 波多利亞, zhou: 黑海北岸, seat: 波多利亞, anchors: []}
+  - {id: europe.dnipro, name: 聶伯河灣, zhou: 黑海北岸, seat: 聶伯河灣, anchors: ["因胡爾河谷"], aliases: [{"name": "葉卡捷琳諾斯拉夫", "note": "帝俄時期常用，1926 年前"}, {"name": "第聶伯羅彼得羅夫斯克", "note": "1926–2016 年"}]}
+  - {id: europe.zaporizhzhya, name: 札波羅熱, zhou: 黑海北岸, seat: 札波羅熱, anchors: ["梅利托波爾", "佩雷科普地峽02乙"]}
+  - {id: europe.donetsk, name: 頓巴斯, zhou: 黑海北岸, seat: 頓巴斯, anchors: ["盧甘斯克", "頓河與頓巴斯01甲", "頓河與頓巴斯02甲", "頓河與頓巴斯03甲"]}
+  - {id: europe.mariupol, name: 亞速海北岸, zhou: 黑海北岸, seat: 亞速海北岸, anchors: []}
+  - {id: europe.kherson, name: 聶伯河口, zhou: 黑海北岸, seat: 聶伯河口, anchors: ["布格河口", "佩雷科普地峽01乙"]}
+  - {id: europe.odessa, name: 敖德薩, zhou: 黑海北岸, seat: 敖德薩, anchors: []}
+  - {id: europe.izmayil, name: 布賈克, zhou: 黑海北岸, seat: 布賈克, anchors: ["普魯特河04乙"]}
+  - {id: europe.chisinau, name: 比薩拉比亞, zhou: 黑海北岸, seat: 比薩拉比亞, anchors: ["普魯特河02乙", "普魯特河03乙"]}
+  - {id: europe.balti, name: 伯爾茲, zhou: 黑海北岸, seat: 伯爾茲, anchors: ["普魯特河01乙"]}
+  - {id: europe.tiraspol, name: 聶斯特河東, zhou: 黑海北岸, seat: 聶斯特河東, anchors: []}
+  - {id: europe.simferopol, name: 克里米亞中部, zhou: 黑海北岸, seat: 克里米亞中部, anchors: ["克里米亞北部", "佩雷科普地峽01甲", "佩雷科普地峽02甲"]}
+  - {id: europe.sevastopol, name: 塞瓦斯托波爾, zhou: 黑海北岸, seat: 塞瓦斯托波爾, anchors: []}
+  - {id: europe.kerch, name: 刻赤, zhou: 黑海北岸, seat: 刻赤, anchors: []}
+  # 東歐平原
+  - {id: europe.brest-belarus, name: 布列斯特, zhou: 東歐平原, seat: 布列斯特, anchors: ["寇松線附近03乙", "布格河01乙"]}
+  - {id: europe.pinsk, name: 波列西亞, zhou: 東歐平原, seat: 波列西亞, anchors: []}
+  - {id: europe.hrodna, name: 格羅德諾, zhou: 東歐平原, seat: 格羅德諾, anchors: ["上涅曼河", "寇松線附近02乙"]}
+  - {id: europe.minsk, name: 明斯克, zhou: 東歐平原, seat: 明斯克, anchors: []}
+  - {id: europe.polatsk, name: 波洛茨克, zhou: 東歐平原, seat: 波洛茨克, anchors: ["維捷布斯克"]}
+  - {id: europe.mahilyow, name: 莫吉廖夫, zhou: 東歐平原, seat: 莫吉廖夫, anchors: ["戈梅利"]}
+  - {id: europe.pskov, name: 普斯科夫, zhou: 東歐平原, seat: 普斯科夫, anchors: ["大盧基", "波羅的海東岸01乙", "普斯科夫南界"]}
+  - {id: europe.velikiy-novgorod, name: 諾夫哥羅德, zhou: 東歐平原, seat: 諾夫哥羅德, anchors: []}
+  - {id: europe.saint-petersburg, name: 涅瓦河口, zhou: 東歐平原, seat: 涅瓦河口, anchors: ["納爾瓦河01乙"], aliases: [{"name": "聖彼得堡", "note": "1703–1914 年、1991 年起"}, {"name": "彼得格勒", "note": "1914–1924 年"}, {"name": "列寧格勒", "note": "1924–1991 年"}]}
+  - {id: europe.petrozavodsk, name: 奧涅加湖, zhou: 東歐平原, seat: 奧涅加湖, anchors: ["卡累利阿割讓帶04乙", "卡累利阿割讓帶05乙"]}
+  - {id: europe.kem, name: 卡累利阿北部, zhou: 東歐平原, seat: 卡累利阿北部, anchors: ["卡累利阿割讓帶06乙", "芬俄邊境01乙"]}
+  - {id: europe.smolensk, name: 斯摩棱斯克, zhou: 東歐平原, seat: 斯摩棱斯克, anchors: []}
+  - {id: europe.bryansk, name: 布良斯克, zhou: 東歐平原, seat: 布良斯克, anchors: []}
+  - {id: europe.kursk, name: 庫爾斯克, zhou: 東歐平原, seat: 庫爾斯克, anchors: ["別爾哥羅德", "頓河丘陵01乙"]}
+  - {id: europe.tver, name: 特維爾, zhou: 東歐平原, seat: 特維爾, anchors: []}
+  - {id: europe.vologda, name: 沃洛格達, zhou: 東歐平原, seat: 沃洛格達, anchors: ["別洛湖以南"]}
+  - {id: europe.moscow, name: 莫斯科, zhou: 東歐平原, seat: 莫斯科, anchors: []}
+  - {id: europe.tula, name: 圖拉, zhou: 東歐平原, seat: 圖拉, anchors: ["奧廖爾"]}
+  - {id: europe.ryazan, name: 梁贊, zhou: 東歐平原, seat: 梁贊, anchors: []}
+  - {id: europe.yaroslavl, name: 雅羅斯拉夫爾, zhou: 東歐平原, seat: 雅羅斯拉夫爾, anchors: []}
+  - {id: europe.vladimir, name: 弗拉基米爾, zhou: 東歐平原, seat: 弗拉基米爾, anchors: []}
+  - {id: europe.kostroma, name: 科斯特羅馬, zhou: 東歐平原, seat: 科斯特羅馬, anchors: []}
+  - {id: europe.nizhny-novgorod, name: 下諾夫哥羅德, zhou: 東歐平原, seat: 下諾夫哥羅德, anchors: [], aliases: [{"name": "高爾基", "note": "1932–1990 年"}]}
+  - {id: europe.voronezh, name: 沃羅涅什, zhou: 東歐平原, seat: 沃羅涅什, anchors: ["頓河丘陵01甲"]}
+  - {id: europe.rostov, name: 頓河下游, zhou: 東歐平原, seat: 頓河下游, anchors: ["頓河與頓巴斯01乙", "頓河與頓巴斯02乙", "頓河與頓巴斯03乙"]}
+  - {id: europe.krasnodar, name: 庫班, zhou: 東歐平原, seat: 庫班, anchors: ["克拉斯諾達爾丘陵01乙"]}
+  - {id: europe.stavropol, name: 斯塔夫羅波爾, zhou: 東歐平原, seat: 斯塔夫羅波爾, anchors: ["捷列克河上游", "高加索山01乙", "高加索山02乙"]}
+  # 安納托利亞
+  - {id: europe.istanbul, name: 博斯普魯斯, zhou: 安納托利亞, seat: 博斯普魯斯格內點, anchors: ["博斯普魯斯", "博斯普魯斯01甲", "博斯普魯斯02甲", "博斯普魯斯03甲", "博斯普魯斯西岸北段", "馬爾馬拉西北岸"], aliases: [{"name": "君士坦丁堡", "note": "330 年建都後的傳統稱名，1453 年後仍見於外語"}, {"name": "伊斯坦堡", "note": "1930 年起土耳其要求國際郵務採用的形式"}]}
+  - {id: europe.canakkale, name: 達達尼爾海峽, zhou: 安納托利亞, seat: 達達尼爾海峽格內點, anchors: ["達達尼爾海峽", "馬里查河02乙", "埃德雷米特灣北岸", "埃德雷米特灣南岸"]}
+  - {id: europe.izmit, name: 馬爾馬拉東岸, zhou: 安納托利亞, seat: 馬爾馬拉東岸, anchors: ["博斯普魯斯01乙", "博斯普魯斯02乙", "博斯普魯斯03乙", "博斯普魯斯東岸北段"]}
+  - {id: europe.bursa, name: 布爾薩, zhou: 安納托利亞, seat: 布爾薩, anchors: ["馬爾馬拉南岸", "卡拉比加灣"]}
+  - {id: europe.izmir, name: 士麥那, zhou: 安納托利亞, seat: 士麥那, anchors: ["內愛琴", "北士麥那海岸", "福卡灣", "士麥那山丘北麓"], aliases: [{"name": "伊茲密爾", "note": "土耳其語名，20 世紀國際使用漸廣"}]}
+  - {id: europe.eskisehir, name: 埃斯基謝希爾, zhou: 安納托利亞, seat: 埃斯基謝希爾, anchors: []}
+  - {id: europe.ankara, name: 安卡拉, zhou: 安納托利亞, seat: 安卡拉, anchors: []}
+  - {id: europe.kastamonu, name: 帕夫拉戈尼亞, zhou: 安納托利亞, seat: 帕夫拉戈尼亞, anchors: []}
+  - {id: europe.trabzon, name: 特拉比松, zhou: 安納托利亞, seat: 特拉比松, anchors: ["薩姆松"]}
+  - {id: europe.antalya, name: 安塔利亞, zhou: 安納托利亞, seat: 安塔利亞, anchors: ["呂基亞海岸", "達拉曼岸側"]}
+  - {id: europe.konya, name: 科尼亞, zhou: 安納托利亞, seat: 科尼亞, anchors: []}
+  - {id: europe.kayseri, name: 卡帕多奇亞, zhou: 安納托利亞, seat: 卡帕多奇亞, anchors: []}
+  - {id: europe.adana, name: 奇里乞亞, zhou: 安納托利亞, seat: 奇里乞亞, anchors: []}
+  - {id: europe.sivas, name: 錫瓦斯, zhou: 安納托利亞, seat: 錫瓦斯, anchors: []}
+  - {id: europe.erzurum, name: 埃爾祖魯姆, zhou: 安納托利亞, seat: 埃爾祖魯姆, anchors: ["安納托利亞東緣02甲", "安納托利亞東緣03甲", "卡爾斯高原02乙"]}
+  - {id: europe.diyarbakir, name: 迪亞巴克爾, zhou: 安納托利亞, seat: 迪亞巴克爾, anchors: ["馬拉蒂亞"]}
+  - {id: europe.van, name: 凡湖, zhou: 安納托利亞, seat: 凡湖, anchors: ["安納托利亞東緣01甲"]}
+  - {id: europe.kars, name: 卡爾斯, zhou: 安納托利亞, seat: 卡爾斯, anchors: ["卡爾斯高原01甲", "卡爾斯高原02甲"]}
+  - {id: europe.nicosia, name: 賽普勒斯中西部, zhou: 安納托利亞, seat: 賽普勒斯中西部, anchors: ["賽普勒斯西岸"]}
+  - {id: europe.famagusta, name: 賽普勒斯東岸, zhou: 安納托利亞, seat: 賽普勒斯東岸, anchors: []}
+  - {id: europe.kyrenia, name: 賽普勒斯北岸, zhou: 安納托利亞, seat: 賽普勒斯北岸, anchors: []}
+  # 高加索
+  - {id: europe.sochi, name: 黑海東岸, zhou: 高加索, seat: 黑海東岸, anchors: ["克拉斯諾達爾丘陵01甲", "黑海東岸01乙"]}
+  - {id: europe.sukhumi, name: 阿布哈茲海岸, zhou: 高加索, seat: 阿布哈茲海岸, anchors: ["黑海東岸01甲", "高加索山01甲"]}
+  - {id: europe.kutaisi, name: 伊梅列季, zhou: 高加索, seat: 伊梅列季, anchors: ["高加索山02甲"]}
+  - {id: europe.batumi, name: 阿扎爾海岸, zhou: 高加索, seat: 阿扎爾海岸, anchors: ["安納托利亞東緣03乙"]}
+  - {id: europe.tbilisi, name: 提比里斯, zhou: 高加索, seat: 第比利斯, anchors: []}
+  - {id: europe.derbent, name: 傑爾賓特, zhou: 高加索, seat: 傑爾賓特, anchors: ["裏海西北岸"]}
+  - {id: europe.yerevan, name: 葉里溫, zhou: 高加索, seat: 葉里溫, anchors: ["安納托利亞東緣01乙", "安納托利亞東緣02乙", "卡爾斯高原01乙"]}
+  - {id: europe.baku, name: 巴庫, zhou: 高加索, seat: 巴庫, anchors: ["占賈", "裏海西南岸", "庫拉河下游"]}
+  # 近東
+  - {id: europe.antakya, name: 安條克, zhou: 近東, seat: 安條克, anchors: ["阿馬努斯山南緣", "敘利亞北岸"]}
+  - {id: europe.sanliurfa, name: 埃德薩, zhou: 近東, seat: 埃德薩, anchors: ["埃德薩平原南段"], aliases: [{"name": "烏爾法", "note": "鄂圖曼及近代通稱"}, {"name": "尚勒烏爾法", "note": "1984 年加上「尚勒」"}]}
+  - {id: europe.aleppo, name: 阿勒坡, zhou: 近東, seat: 阿勒坡, anchors: ["幼發拉底河西側"]}
+  - {id: europe.damascus, name: 大馬士革, zhou: 近東, seat: 大馬士革, anchors: ["霍姆斯", "敘利亞西部山地", "卡拉蒙山中段", "反黎巴嫩山南端"]}
+  - {id: europe.dayr-az-zawr, name: 代爾祖爾, zhou: 近東, seat: 代爾祖爾, anchors: ["拉卡", "敘利亞兩河邊緣01甲", "敘利亞兩河邊緣02甲", "敘利亞兩河邊緣03甲"]}
+  - {id: europe.tarabulus, name: 黎凡特的黎波里, zhou: 近東, seat: 黎凡特的黎波里格內點, anchors: ["黎凡特的黎波里", "托爾托薩", "西頓", "敘利亞沿岸北緣", "黎巴嫩山北部", "貝卡谷地", "利塔尼河上游", "利塔尼河下游"]}
+  - {id: europe.haifa, name: 阿卡灣, zhou: 近東, seat: 阿卡灣格內點, anchors: ["阿卡灣", "加利利北界"]}
+  - {id: europe.jerusalem, name: 耶路撒冷, zhou: 近東, seat: 耶路撒冷, anchors: []}
+  - {id: europe.gaza-city, name: 加薩, zhou: 近東, seat: 加薩, anchors: ["西奈沿緣01乙", "西奈沿緣02乙"]}
+  - {id: europe.amman, name: 安曼, zhou: 近東, seat: 安曼, anchors: ["卡拉克"]}
+  - {id: europe.al-aqabah, name: 亞喀巴, zhou: 近東, seat: 亞喀巴, anchors: ["西奈沿緣03乙"]}
+  - {id: europe.mosul, name: 摩蘇爾, zhou: 近東, seat: 摩蘇爾, anchors: ["艾比爾", "敘利亞兩河邊緣02乙", "敘利亞兩河邊緣03乙", "上底格里斯山麓", "小扎布河谷"]}
+  - {id: europe.baghdad, name: 巴格達, zhou: 近東, seat: 巴格達, anchors: ["幼發拉底河中游", "迪亞拉河下游", "扎格羅斯山西側"]}
+  - {id: europe.basra, name: 巴斯拉, zhou: 近東, seat: 巴士拉, anchors: ["底格里斯河下游濕地", "阿拉伯河下游"]}
+  - {id: europe.al-qaim, name: 幼發拉底河東段, zhou: 近東, seat: 幼發拉底河東段, anchors: ["敘利亞兩河邊緣01乙"]}
+  # 北非
+  - {id: europe.tangier, name: 丹吉爾, zhou: 北非, seat: 丹吉爾, anchors: ["休達", "海峽非洲岸"]}
+  - {id: europe.fez, name: 非斯, zhou: 北非, seat: 非斯, anchors: ["梅利利亞", "摩阿邊境01甲", "摩阿邊境02甲", "摩阿邊境03甲"]}
+  - {id: europe.rabat, name: 拉巴特, zhou: 北非, seat: 拉巴特, anchors: []}
+  - {id: europe.marrakesh, name: 馬拉喀什, zhou: 北非, seat: 馬拉喀什, anchors: []}
+  - {id: europe.agadir, name: 蘇斯河谷, zhou: 北非, seat: 蘇斯河谷, anchors: []}
+  - {id: europe.tlemcen, name: 特萊姆森, zhou: 北非, seat: 特萊姆森, anchors: ["摩阿邊境01乙", "摩阿邊境02乙", "摩阿邊境03乙"]}
+  - {id: europe.oran, name: 奧蘭, zhou: 北非, seat: 奧蘭, anchors: []}
+  - {id: europe.algiers, name: 阿爾及爾, zhou: 北非, seat: 阿爾及爾, anchors: ["卡比利亞"]}
+  - {id: europe.constantine, name: 君士坦丁, zhou: 北非, seat: 君士坦丁, anchors: []}
+  - {id: europe.tunis, name: 突尼斯, zhou: 北非, seat: 突尼斯, anchors: []}
+  - {id: europe.qairouan, name: 凱魯萬, zhou: 北非, seat: 凱魯萬, anchors: []}
+  - {id: europe.gabes, name: 加貝斯, zhou: 北非, seat: 加貝斯, anchors: []}
+  - {id: europe.tripoli, name: 北非的黎波里, zhou: 北非, seat: 北非的黎波里格內點, anchors: ["北非的黎波里", "米蘇拉塔"]}
+  - {id: europe.surt, name: 錫德拉灣, zhou: 北非, seat: 錫德拉灣, anchors: []}
+  - {id: europe.banghazi, name: 班加西, zhou: 北非, seat: 班加西格內點, anchors: ["班加西"]}
+  - {id: europe.tubruq, name: 托布魯克, zhou: 北非, seat: 托布魯克, anchors: ["德爾納"]}
+  - {id: europe.matruh, name: 馬特魯港, zhou: 北非, seat: 馬特魯港, anchors: []}
+  - {id: europe.el-alamein, name: 阿拉曼, zhou: 北非, seat: 阿拉曼, anchors: []}
+  - {id: europe.alexandria, name: 亞歷山卓, zhou: 北非, seat: 亞歷山卓, anchors: []}
+  - {id: europe.cairo, name: 開羅, zhou: 北非, seat: 開羅, anchors: ["尼羅河三角洲", "貝尼蘇韋夫", "開羅與西奈01甲"]}
+  - {id: europe.suez, name: 蘇伊士, zhou: 北非, seat: 蘇伊士, anchors: ["西奈南部", "開羅與西奈01乙"]}
+  - {id: europe.el-arish, name: 西奈, zhou: 北非, seat: 西奈, anchors: ["西奈沿緣01甲", "西奈沿緣02甲", "西奈沿緣03甲", "西奈中段"]}
+  - {id: europe.asyut, name: 中埃及, zhou: 北非, seat: 中埃及, anchors: ["明亞", "吉爾賈"]}
+  - {id: europe.luxor, name: 上埃及, zhou: 北非, seat: 上埃及, anchors: ["基納"]}
+  - {id: europe.aswan, name: 亞斯文, zhou: 北非, seat: 亞斯文, anchors: []}
+  # 窩瓦烏拉
+  - {id: europe.archangel, name: 阿爾漢格爾斯克, zhou: 窩瓦烏拉, seat: 阿爾漢格爾斯克, anchors: ["梅津河口", "梅津河上游"]}
+  - {id: europe.krasino, name: 新地島南部, zhou: 窩瓦烏拉, seat: 新地島南部, anchors: ["新地島西岸", "瓦伊加奇島"]}
+  - {id: europe.naryan-mar, name: 伯朝拉河口, zhou: 窩瓦烏拉, seat: 伯朝拉河口, anchors: ["伯朝拉海沿岸"]}
+  - {id: europe.syktyvkar, name: 維切格達河, zhou: 窩瓦烏拉, seat: 維切格達河, anchors: ["烏赫塔", "科米森林西段"]}
+  - {id: europe.pechora, name: 伯朝拉河中游, zhou: 窩瓦烏拉, seat: 伯朝拉河中游, anchors: []}
+  - {id: europe.inta, name: 北烏拉山, zhou: 窩瓦烏拉, seat: 北烏拉山, anchors: ["極地烏拉山西麓"]}
+  - {id: europe.kirov, name: 維亞特卡, zhou: 窩瓦烏拉, seat: 維亞特卡, anchors: []}
+  - {id: europe.kazan, name: 喀山, zhou: 窩瓦烏拉, seat: 喀山, anchors: []}
+  - {id: europe.ulyanovsk, name: 辛比爾斯克, zhou: 窩瓦烏拉, seat: 辛比爾斯克, anchors: [], aliases: [{"name": "烏里揚諾夫斯克", "note": "1924 年改名"}]}
+  - {id: europe.samara, name: 薩馬拉, zhou: 窩瓦烏拉, seat: 薩馬拉, anchors: [], aliases: [{"name": "古比雪夫", "note": "1935–1991 年"}]}
+  - {id: europe.saratov, name: 薩拉托夫, zhou: 窩瓦烏拉, seat: 薩拉托夫, anchors: []}
+  - {id: europe.volgograd, name: 窩瓦河下游, zhou: 窩瓦烏拉, seat: 窩瓦河下游, anchors: [], aliases: [{"name": "察里津", "note": "1925 年前"}, {"name": "史達林格勒", "note": "1925–1961 年"}, {"name": "伏爾加格勒", "note": "1961 年起"}]}
+  - {id: europe.astrakhan, name: 阿斯特拉罕, zhou: 窩瓦烏拉, seat: 阿斯特拉罕, anchors: []}
+  - {id: europe.elista, name: 卡爾梅克草原, zhou: 窩瓦烏拉, seat: 卡爾梅克草原, anchors: []}
+  - {id: europe.perm, name: 彼爾姆, zhou: 窩瓦烏拉, seat: 彼爾姆, anchors: []}
+  - {id: europe.solikamsk, name: 卡馬河上游, zhou: 窩瓦烏拉, seat: 卡馬河上游, anchors: ["切爾登"]}
+  - {id: europe.ufa, name: 烏法, zhou: 窩瓦烏拉, seat: 烏法, anchors: ["南烏拉山西麓"]}
+  - {id: europe.orenburg, name: 烏拉河中游, zhou: 窩瓦烏拉, seat: 烏拉河中游, anchors: ["烏拉河上游", "烏拉河左岸草原"]}
+  - {id: europe.magnitogorsk, name: 南烏拉山, zhou: 窩瓦烏拉, seat: 南烏拉山, anchors: []}
+# 留白點只控制格形，不產生可著色的單元。
+blanks:
+  - [-11.3, 28.0]
+  - [-10.0, 28.0]
+  - [-8.7, 28.9]
+  - [-7.0, 29.4]
+  - [-4.3, 30.1]
+  - [-1.5, 30.5]
+  - [1.0, 31.2]
+  - [3.3, 31.6]
+  - [5.5, 31.2]
+  - [7.5, 31.0]
+  - [9.4, 31.5]
+  - [10.3, 31.35]
+  - [12.0, 31.4]
+  - [13.3, 31.0]
+  - [15.4, 30.8]
+  - [17.2, 30.1]
+  - [18.8, 29.8]
+  - [20.5, 30.3]
+  - [22.2, 30.6]
+  - [24.1, 30.5]
+  - [25.2, 30.2]
+  - [27.0, 30.65]
+  - [28.4, 30.2]
+  - [29.0, 29.0]
+  - [28.3, 27.3]
+  - [29.1, 25.5]
+  - [29.8, 24.1]
+  - [34.3, 24.7]
+  - [33.6, 27.5]
+  - [32.5, 28.8]
+  - [34.5, 28.1]
+  - [35.65, 29.0]
+  - [36.9, 29.0]
+  - [37.8, 30.3]
+  - [38.0, 31.4]
+  - [38.8, 32.4]
+  - [40.0, 32.0]
+  - [41.9, 31.2]
+  - [43.0, 30.1]
+  - [44.6, 29.1]
+  - [47.2, 28.5]
+  - [49.0, 28.0]
+  - [50.0, 25.0]
+  - [53.0, 27.0]
+  - [56.0, 25.5]
+  - [59.0, 24.9]
+  - [-24.75, 69.1]
+  - [-24.4, 70.7]
+  - [51.25, 39.5]
+  - [52.95, 40.5]
+  - [54.65, 41.7]
+  - [56.6, 41.2]
+  - [58.4, 39.55]
+  - [60.35, 37.68]
+  - [51.1, 45.55]
+  - [53.2, 44.82]
+  - [55.3, 44.46]
+  - [57.4, 43.62]
+  - [59.4, 43.1]
+  - [44.98, 36.79]
+  - [45.58, 35.72]
+  - [46.05, 34.55]
+  - [46.05, 34.1]
+  - [46.65, 33.35]
+  - [47.36, 32.55]
+  - [47.98, 31.79]
+  - [48.44, 30.58]
+  - [49.0, 30.1]
+  - [47.23, 38.82]
+  - [49.03, 38.3]
+  - [50.25, 36.82]
+  - [51.4, 35.0]
+  - [52.74, 33.7]
+  - [54.1, 31.4]
+  - [56.66, 29.3]
+  - [59.55, 28.65]

@@ -1,0 +1,747 @@
+events:
+  - id: eu.bc217-raphia
+    type: battle
+    title: 拉菲亞戰役
+    start: '-216-06-22'
+    place: eu.raphia
+    importance: 1
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密四世
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+    winner: eu.ptolemy
+    kid: 托勒密四世訓練了更多埃及步兵，在拉菲亞擊退安條克三世。他守住埃及，並收回前幾年失去的南部沿岸。
+    detail: 採現代研究6月22日的逆推儒略曆對讀，亦見6月23日；北面的塞琉西亞港沒有交回。
+    evidence:
+      - inscription
+      - record
+    sources:
+      - 波利比烏斯《歷史》5.79–87
+      - 拉菲亞敕令（孟菲斯祭司會議，前217年）
+    status: draft
+    routes:
+      - polity: eu.ptolemy
+        kind: march
+        path:
+          - eu.pelusium
+          - - 33.75
+            - 31.1
+          - - 33.92
+            - 31.12
+          - eu.raphia
+  - id: eu.bc216-achaeus-besieged
+    type: siege
+    title: 安條克三世收復薩第斯
+    start: ~-215-07
+    end: ~-212-07
+    place: eu.sardis
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+        team: 1
+      - polity: eu.pergamon
+        leaders:
+          - 阿塔羅斯一世
+        team: 1
+      - polity: eu.achaeus
+        leaders:
+          - 阿凱奧斯
+    winner: eu.seleucid
+    kid: 安條克三世和佩加蒙合作，包圍薩第斯。阿凱奧斯以為有人會救他，出城後卻被捕，隨後被處死。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》7.15–18、8.15–23
+    status: draft
+  - id: eu.bc212-antiochus-east
+    type: politics
+    title: 安條克三世開始向東整頓
+    start: ~-211-05
+    end: ~-210-10
+    place: eu.arsamosata
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.sophene
+        leaders:
+          - 薛西斯
+    kid: 安條克三世先到索菲尼，和當地國王談判，再前往米底一帶。他想讓東方各地重新接受他的領導。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》8.23、10.27–31
+    status: draft
+    routes:
+      - polity: eu.seleucid
+        kind: march
+        path:
+          - eu.antioch
+          - eu.seleucia-zeugma
+          - eu.carrhae
+          - - 39.85
+            - 38.2
+          - eu.arsamosata
+          - eu.ecbatana
+        start: ~-211-05
+        end: ~-210-10
+        label: 走向東方
+  - id: eu.bc212-tylis-ends
+    type: politics
+    title: 提利斯王國在色雷斯瓦解
+    start: ~-211-07
+    place: eu.byzantium
+    importance: 3
+    sides:
+      - polity: eu.tylis
+        leaders:
+          - 卡瓦羅斯
+    kid: 拜占庭曾向提利斯王國交付財物。地方軍隊後來打垮提利斯，這筆定期繳交的財物也停止了。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》4.45–46
+    status: draft
+  - id: eu.bc209-parthian-campaign
+    type: battle
+    title: 安條克三世與安息交戰
+    start: ~-208-05
+    end: ~-208-10
+    place: eu.hecatompylos
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.parthia
+        leaders:
+          - 阿爾薩克二世
+    kid: 安條克三世穿越乾旱地帶進入帕提亞。安息王和他協議後保住王位，塞琉古軍繼續往東。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》10.27–31
+      - 查士丁《〈腓力史〉摘要》41.5
+    status: draft
+    routes:
+      - polity: eu.seleucid
+        kind: march
+        path:
+          - eu.ecbatana
+          - - 49.83
+            - 35.26
+          - eu.rhagae
+          - - 53.1
+            - 35.57
+          - eu.hecatompylos
+          - eu.gorgan
+        start: ~-208-05
+        end: ~-208-10
+        label: 通過帕提亞
+  - id: eu.bc208-bactra-siege
+    type: siege
+    title: 巴克特里亞守住王國
+    start: ~-207-06
+    end: ~-205-07
+    place: eu.bactra
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.greco-bactria
+        leaders:
+          - 歐緒德摩斯一世
+    kid: 安條克三世打到巴克特里亞，雙方僵持很久。最後他承認歐緒德摩斯為王，並和他談定婚約。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》10.49、11.34
+    status: draft
+    routes:
+      - polity: eu.seleucid
+        kind: march
+        path:
+          - eu.gorgan
+          - - 57.54
+            - 37.49
+          - - 61.82
+            - 37.67
+          - - 64.77
+            - 36.95
+          - eu.bactra
+        start: ~-207-06
+        end: ~-207-08
+        label: 前往巴克特拉
+  - id: eu.bc205-upper-egypt-uprising
+    type: politics
+    title: 上埃及出現本地法老
+    start: ~-204-07
+    place: eu.thebes-egypt
+    importance: 2
+    sides:
+      - polity: eu.upper-egypt
+        leaders:
+          - 霍爾溫涅斐爾
+      - polity: eu.ptolemy
+    kid: 上埃及的起義者希望脫離亞歷山卓的治理，擁立本地法老。在底比斯一帶，有人改用新王的年號寫契約。
+    detail: 霍爾溫涅斐爾和安克溫涅斐爾可由本地文書區分。這裡用同一政權表示起義的政治延續。
+    evidence:
+      - inscription
+    sources:
+      - 菲萊二號敕令
+      - 底比斯出土以霍爾溫涅斐爾紀年的契約
+    status: draft
+  - id: eu.bc202-fifth-syrian-war
+    type: politics
+    title: 第五次敘利亞戰爭
+    start: ~-201-07
+    place: eu.damascus
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密五世
+    kid: 小國王托勒密五世剛接掌埃及。安條克三世又向南進軍，想把托勒密家族在黎凡特的地盤拿下。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》15.20、16.18–19、28.1
+      - 約瑟夫斯《猶太古史》12.129–131
+    status: draft
+  - id: eu.bc201-chios-sea-battle
+    type: battle
+    title: 希俄斯外海的聯軍阻擋腓力五世
+    start: ~-200-06
+    place: eu.naval-chios
+    importance: 2
+    sides:
+      - polity: eu.pergamon
+        leaders:
+          - 阿塔羅斯一世
+        team: 1
+      - polity: eu.rhodes
+        leaders:
+          - 塞奧菲利斯庫斯
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 腓力五世
+    kid: 腓力五世帶艦隊向東擴張。佩加蒙和羅德島聯手和他交戰，讓他難以控制愛琴海航線。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》16.1–9
+    status: draft
+  - id: eu.bc200-panium
+    type: battle
+    title: 潘尼亞斯戰役
+    start: ~-199-06
+    place: eu.panium
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.ptolemy
+        leaders:
+          - 斯科帕斯
+    winner: eu.seleucid
+    kid: 安條克三世在約旦河上游打敗托勒密的軍隊。埃及失去黎凡特的大部分據點，附近城市改聽塞琉古的命令。
+    detail: 潘尼亞斯常見前200年，亦見前198年。托勒密殘軍轉入西頓，版圖於戰後分段處理。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》16.18–19
+      - 約瑟夫斯《猶太古史》12.129–146
+    status: draft
+  - id: eu.bc200-second-macedonian-war
+    type: politics
+    title: 羅馬再次向馬其頓開戰
+    start: ~-199-09
+    place: eu.dyrrhachium
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 蘇爾皮基烏斯
+      - polity: eu.antigonids
+        leaders:
+          - 腓力五世
+    kid: 希臘和小亞細亞一些盟友請羅馬幫忙。羅馬軍渡海，從亞得里亞海東岸對馬其頓推進。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》31.5–8、31.14–18
+    status: draft
+    routes:
+      - polity: eu.rome
+        kind: naval
+        path:
+          - eu.brundisium
+          - - 18.55
+            - 40.66
+          - - 19.25
+            - 41
+          - eu.dyrrhachium
+  - id: eu.bc199-sidon-surrenders
+    type: surrender
+    title: 西頓的托勒密守軍投降
+    start: ~-198-07
+    place: eu.sidon
+    importance: 2
+    sides:
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.ptolemy
+        leaders:
+          - 斯科帕斯
+    kid: 潘尼亞斯戰敗後，斯科帕斯退到西頓。被圍後守軍交出港城，埃及更難回到黎凡特沿岸。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》16.18–19
+      - 耶柔米《但以理書註》11.15
+    status: draft
+  - id: eu.bc197-cynoscephalae
+    type: battle
+    title: 犬首山戰役
+    start: ~-196-06
+    place: eu.cynoscephalae
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 弗拉米尼努斯
+        team: 1
+      - polity: eu.aetolia
+        team: 1
+      - polity: eu.antigonids
+        leaders:
+          - 腓力五世
+    winner: eu.rome
+    kid: 兩軍在丘陵遇上。馬其頓的長矛隊形難在山坡上一起轉向，羅馬軍趁空隙瓦解對方陣形。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》18.18–27
+      - 李維《羅馬史》33.6–10
+      - 普魯塔克《弗拉米尼努斯傳》8
+    status: draft
+  - id: eu.bc196-greek-freedom
+    type: politics
+    title: 羅馬在科林斯宣布希臘城邦自治
+    start: ~-195-06
+    place: eu.corinth
+    importance: 2
+    kid: 運動會上，弗拉米尼努斯宣告多地可以自行治理。羅馬的駐軍還留了幾年，後來才撤出部分要塞。
+    detail: 前196年的宣告與前194年的撤軍分開；科林斯要塞到前194才交付同盟。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》18.44–46
+      - 李維《羅馬史》33.32
+      - 普魯塔克《弗拉米尼努斯傳》10
+    status: draft
+  - id: eu.bc192-sparta-achaia
+    type: politics
+    title: 斯巴達被併入亞該亞同盟
+    start: ~-191-07
+    place: eu.sparta
+    importance: 2
+    sides:
+      - polity: eu.achaea
+        leaders:
+          - 斐洛波伊門
+      - polity: eu.sparta
+        leaders:
+          - 納比斯
+    kid: 斯巴達的納比斯遭盟軍將領殺害。亞該亞同盟趁局勢混亂進城，把斯巴達納入同盟。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》35.35–37
+      - 波利比烏斯《歷史》21.32
+    status: draft
+  - id: eu.bc191-thermopylae-antiochus
+    type: battle
+    title: 安條克三世在溫泉關敗退
+    start: ~-190-04
+    place: eu.thermopylae
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 阿基利烏斯
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+        team: 2
+      - polity: eu.aetolia
+        team: 2
+    winner: eu.rome
+    kid: 安條克三世和埃托利亞盟友守住山口，羅馬軍從山上繞到側後方。他只好退回海邊，再渡海撤走。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》36.15–19
+      - 阿庇安《敘利亞戰爭》17–20
+    status: draft
+  - id: eu.bc190-magnesia
+    type: battle
+    title: 馬格尼西亞戰役
+    start: ~-189-12
+    place: eu.magnesia-sipylum
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 盧基烏斯・西庇阿
+        team: 1
+      - polity: eu.pergamon
+        leaders:
+          - 歐邁尼斯二世
+        team: 1
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+    winner: eu.rome
+    kid: 羅馬和佩加蒙聯軍在小亞細亞對上安條克三世。塞琉古軍戰敗後開始談判，準備退出大片土地。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》37.37–44
+      - 阿庇安《敘利亞戰爭》30–36
+    status: draft
+    routes:
+      - polity: eu.rome
+        kind: march
+        path:
+          - - 26.4
+            - 40.2
+          - - 26.65
+            - 39.85
+          - eu.granicus
+          - eu.pergamon
+          - eu.magnesia-sipylum
+  - id: eu.bc188-apamea-treaty
+    type: alliance
+    title: 阿帕梅亞和約
+    start: ~-187-07
+    place: eu.apamea-kibotos
+    importance: 2
+    sides:
+      - polity: eu.rome
+      - polity: eu.seleucid
+        leaders:
+          - 安條克三世
+      - polity: eu.pergamon
+        leaders:
+          - 歐邁尼斯二世
+      - polity: eu.rhodes
+    kid: 安條克三世同意撤出托魯斯山以西大部分土地。羅馬把其中多地交給佩加蒙，也讓羅德島取得利西亞和部分卡里亞。
+    detail: 有些過去繳貢的城須改向佩加蒙繳納；先前維持自治的許多希臘城市仍有自己的政府。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》21.42–46
+      - 李維《羅馬史》38.38–39
+    status: draft
+  - id: eu.bc186-upper-egypt-defeated
+    type: surrender
+    title: 托勒密軍重掌上埃及
+    start: '-185-08-27'
+    place: eu.philae
+    importance: 2
+    sides:
+      - polity: eu.ptolemy
+        leaders:
+          - 托勒密五世
+      - polity: eu.upper-egypt
+        leaders:
+          - 安克溫涅斐爾
+    kid: 埃及南方的起義政權被擊敗。托勒密五世重新管到底比斯一帶，有些參與者後來獲准返鄉。
+    evidence:
+      - inscription
+    sources:
+      - 菲萊二號敕令（後期托勒密五世祭司敕令）
+    status: draft
+  - id: eu.bc185-shunga-founded
+    type: succession
+    title: 孔雀王朝結束，巽伽接掌
+    start: ~-184-07
+    place: eu.ujjain
+    importance: 2
+    kid: 孔雀王朝最後一位君主遇害，將領普沙密多羅建立巽伽王朝。印度西北的地方也開始改由不同的王統治。
+    detail: 波那的記載晚出；銘文確認普沙密多羅名號，無法給出地圖最西邊同時換色的界線。
+    evidence:
+      - record
+    sources:
+      - 波那《戒日王行傳》6
+      - 阿逾陀達那提婆銘文
+    status: draft
+  - id: eu.bc183-pontus-sinope
+    type: siege
+    title: 本都奪取港口錫諾普
+    start: ~-182-07
+    place: eu.sinope
+    importance: 2
+    sides:
+      - polity: eu.pontus
+        leaders:
+          - 法爾納克一世
+      - name: 錫諾普守軍
+    winner: eu.pontus
+    kid: 本都國王法爾納克帶兵拿下錫諾普。這座黑海港城後來成了本都國王的重要大本營。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》23.9
+      - 斯特拉波《地理志》12.3.11
+    status: draft
+  - id: eu.bc180-indo-greek-expansion
+    type: politics
+    title: 印度西北出現印度－希臘王國
+    start: ~-179-07
+    place: eu.taxila
+    importance: 2
+    kid: 希臘語王室翻山進入犍陀羅和旁遮普。往後的錢幣用了當地文字，這些王國也和鄰近居民往來。
+    detail: 斯特拉波把遠征與德米特里、米南德相連；無法逐年復原前180至前150年的王者與疆界，只畫錢幣密集的核心。
+    evidence:
+      - record
+    sources:
+      - 斯特拉波《地理志》11.11.1
+      - 阿波羅多托斯一世雙語銀幣
+      - 塔克西拉錢幣與考古層
+    status: draft
+  - id: eu.bc171-third-macedonian-war
+    type: battle
+    title: 卡利尼庫斯戰役
+    start: ~-170-08
+    place: eu.callinicus
+    importance: 2
+    sides:
+      - polity: eu.antigonids
+        leaders:
+          - 珀耳修斯
+      - polity: eu.rome
+        leaders:
+          - 克拉蘇
+    winner: eu.antigonids
+    kid: 珀耳修斯帶馬其頓騎兵出戰，在色薩利擊退羅馬軍。這場勝利沒有結束戰事，兩軍還在附近對峙。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》42.57–60
+    status: draft
+  - id: eu.bc168-gentius-surrenders
+    type: surrender
+    title: 根提烏斯向羅馬投降
+    start: ~-167-05
+    place: eu.scodra
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 阿尼基烏斯
+      - polity: eu.ardiaei
+        leaders:
+          - 根提烏斯
+    kid: 根提烏斯和馬其頓結盟。羅馬很快進到他的首都，國王投降，伊利里亞王室失去治理權。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》44.30–32
+      - 阿庇安《伊利里亞戰爭》9
+    status: draft
+  - id: eu.bc168-pydna
+    type: battle
+    title: 彼得那戰役
+    start: '-167-06-22'
+    place: eu.pydna
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 埃米利烏斯・包路斯
+      - polity: eu.antigonids
+        leaders:
+          - 珀耳修斯
+    winner: eu.rome
+    kid: 羅馬軍在彼得那打敗馬其頓。國王珀耳修斯逃走後投降，羅馬接管王國，隔年再宣布分區治理。
+    detail: 戰前夜月食可與前168年6月21日比對，因此採逆推儒略曆6月22日；李維羅馬舊曆日不同。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》44.36–42
+      - 普魯塔克《埃米利烏斯·包路斯傳》16–23
+      - A. E. Samuel〈李維與前168至前167年的年代〉
+    status: draft
+  - id: eu.bc168-eleusis-ultimatum
+    type: politics
+    title: 羅馬使節要求安條克離開埃及
+    start: ~-167-07
+    place: eu.alexandria
+    importance: 2
+    kid: 安條克四世的軍隊到了亞歷山卓附近。羅馬使節要求他撤軍，他接受條件，埃及仍由托勒密王室治理。
+    detail: 前170–168年屬第六次敘利亞戰爭；占領和撤出各地時序不一，持久的終點色仍屬托勒密。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》45.10–12
+      - 波利比烏斯《歷史》29.27
+      - 狄奧多羅斯《歷史叢書》31.2
+    status: draft
+  - id: eu.bc167-merides
+    type: politics
+    title: 羅馬把馬其頓分成四個自治區
+    start: ~-166-07
+    place: eu.amphipolis
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 埃米利烏斯・包路斯
+      - polity: eu.macedonian-merides
+    kid: 羅馬宣告四個地區各有會議，還規定部分稅收與往來。馬其頓失去了共同的國王。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》45.29–30
+    status: draft
+  - id: eu.bc167-epirus-sacked
+    type: politics
+    title: 羅馬軍攻擊伊庇魯斯聚落
+    start: ~-166-07
+    place: eu.dodona
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 埃米利烏斯・包路斯
+      - polity: eu.epirus
+    kid: 馬其頓戰敗後，羅馬軍攻擊伊庇魯斯許多聚落。許多人失去家園，有人被賣為奴，當地治理也變了。
+    detail: 李維和普魯塔克援引的大數字無法獨立核實；羅馬軍在前167年展開懲罰，地方盟友的情況不同。
+    evidence:
+      - record
+    sources:
+      - 李維《羅馬史》45.34
+      - 普魯塔克《埃米利烏斯·包路斯傳》29
+    status: draft
+  - id: eu.bc167-maccabees
+    type: politics
+    title: 馬加比起義
+    start: ~-166-11
+    place: eu.modiin
+    importance: 1
+    sides:
+      - name: 猶太起義者
+        leaders:
+          - 瑪他提亞
+      - polity: eu.seleucid
+        leaders:
+          - 安條克四世
+    kid: 塞琉古王室禁止一些猶太習俗。摩丁的瑪他提亞與追隨者反抗，後來由他的兒子猶大領導。
+    detail: 《馬加比一、二書》的敘事明顯站在反抗者一方；政令的適用範圍、各地反應不一。此時耶路撒冷有塞琉古駐軍。
+    evidence:
+      - record
+    sources:
+      - 《馬加比一書》1.41–64、2.1–48
+      - 《馬加比二書》6.1–11
+    status: draft
+  - id: eu.bc164-temple-rededicated
+    type: politics
+    title: 耶路撒冷神殿重新啟用
+    start: ~-163-12
+    place: eu.jerusalem
+    importance: 2
+    kid: 猶大的隊伍整修遭破壞的神殿，重新舉行祭典。有些城區與要塞還沒有交出，戰事繼續。
+    detail: 《馬加比一書》給基斯流月25日與塞琉古紀年；通常換算至前164年初冬，確切儒略日因算法不同。
+    evidence:
+      - record
+    sources:
+      - 《馬加比一書》4.36–59
+      - 《馬加比二書》10.1–8
+    status: draft
+  - id: eu.bc152-jonathan-high-priest
+    type: politics
+    title: 約拿單出任大祭司
+    start: ~-151-10
+    place: eu.jerusalem
+    importance: 2
+    kid: 塞琉古王位有人競爭，亞歷山大・巴拉斯任命約拿單為大祭司，希望得到地方支持。約拿單開始在耶路撒冷執掌更多事務。
+    detail: 按大祭司與首都行政的實際控制著色，塞琉古仍有駐軍、對外的正式免貢較晚。
+    evidence:
+      - record
+    sources:
+      - 《馬加比一書》10.15–21
+      - 約瑟夫斯《猶太古史》13.43–48
+    status: draft
+  - id: eu.bc149-andriscus
+    type: succession
+    title: 安德里斯庫斯在馬其頓奪權
+    start: ~-148-07
+    place: eu.pella
+    importance: 2
+    kid: 安德里斯庫斯說自己是珀耳修斯的兒子。他得到色雷斯援助，打敗馬其頓的守軍，短暫成為國王。
+    detail: 他先控制馬其頓，直到隔年敗亡，和單次短期軍事奪城不同。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》32.9
+      - 李維《羅馬史》摘要49–50
+    status: draft
+  - id: eu.bc148-macedonia-province
+    type: battle
+    title: 羅馬擊敗安德里斯庫斯
+    start: ~-147-07
+    place: eu.pydna
+    importance: 2
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 梅特盧斯
+      - polity: eu.andriscus
+        leaders:
+          - 安德里斯庫斯
+    winner: eu.rome
+    kid: 羅馬派梅特盧斯打敗安德里斯庫斯。馬其頓的四區不再自行治理，羅馬往後派官員管理這裡。
+    detail: 決戰多繫前148年。行省的組織過程可延至前146年，地圖以戰後的實際接管起算。
+    evidence:
+      - record
+    sources:
+      - 狄奧多羅斯《歷史叢書》32.9
+      - 李維《羅馬史》摘要50
+      - 尤特羅庇烏斯《羅馬史摘要》4.13–14
+    status: draft
+  - id: eu.bc146-corinth-falls
+    type: siege
+    title: 科林斯陷落
+    start: ~-145-08
+    place: eu.corinth
+    importance: 1
+    sides:
+      - polity: eu.rome
+        leaders:
+          - 穆米烏斯
+      - polity: eu.achaea
+        leaders:
+          - 迪艾奧斯
+    kid: 羅馬打敗亞該亞同盟後進入科林斯。城市被毀，許多居民被賣為奴。附近一些城仍繼續由當地人治理。
+    detail: 保薩尼亞斯稱婦女與兒童遭販賣。羅馬立即處置科林斯並解散戰時同盟，不能把全希臘畫成同年成立的亞該亞行省。
+    evidence:
+      - record
+    sources:
+      - 波利比烏斯《歷史》38.12–18、39.2–5
+      - 保薩尼亞斯《希臘志》7.15–16
+    status: draft

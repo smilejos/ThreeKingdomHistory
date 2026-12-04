@@ -1,0 +1,1689 @@
+# 1001 年 1 月接縫對齊共享表，其後只記格子實際換手。
+changes:
+  # 1001-01 接縫
+  - {t: "1001-01", unit: europe.london, owner: eu.england}
+  - {t: "1001-01", unit: europe.dover, owner: eu.england}
+  - {t: "1001-01", unit: europe.brighton, owner: eu.england}
+  - {t: "1001-01", unit: europe.southend-on-sea, owner: eu.england}
+  - {t: "1001-01", unit: europe.winchester, owner: eu.england}
+  - {t: "1001-01", unit: europe.plymouth, owner: eu.england}
+  - {t: "1001-01", unit: europe.penzance, owner: eu.england}
+  - {t: "1001-01", unit: europe.bath, owner: eu.england}
+  - {t: "1001-01", unit: europe.oxford, owner: eu.england}
+  - {t: "1001-01", unit: europe.birmingham, owner: eu.england}
+  - {t: "1001-01", unit: europe.chester, owner: eu.england}
+  - {t: "1001-01", unit: europe.manchester, owner: eu.england}
+  - {t: "1001-01", unit: europe.leicester, owner: eu.england}
+  - {t: "1001-01", unit: europe.nottingham, owner: eu.england}
+  - {t: "1001-01", unit: europe.cambridge, owner: eu.england}
+  - {t: "1001-01", unit: europe.norwich, owner: eu.england}
+  - {t: "1001-01", unit: europe.ipswich, owner: eu.england}
+  - {t: "1001-01", unit: europe.york, owner: eu.england}
+  - {t: "1001-01", unit: europe.carlisle, owner: eu.strathclyde}
+  - {t: "1001-01", unit: europe.newcastle, owner: eu.england}
+  - {t: "1001-01", unit: europe.cardiff, owner: eu.morgannwg}
+  - {t: "1001-01", unit: europe.swansea, owner: eu.deheubarth}
+  - {t: "1001-01", unit: europe.aberystwyth, owner: eu.deheubarth}
+  - {t: "1001-01", unit: europe.caernarfon, owner: eu.gwynedd}
+  - {t: "1001-01", unit: europe.edinburgh, owner: eu.scotland}
+  - {t: "1001-01", unit: europe.dumfries, owner: eu.strathclyde}
+  - {t: "1001-01", unit: europe.glasgow, owner: eu.scotland}
+  - {t: "1001-01", unit: europe.aberdeen, owner: eu.scotland}
+  - {t: "1001-01", unit: europe.inverness, owner: eu.scotland}
+  - {t: "1001-01", unit: europe.stornoway, owner: eu.norway}
+  - {t: "1001-01", unit: europe.kirkwall, owner: eu.norway}
+  - {t: "1001-01", unit: europe.lerwick, owner: eu.norway}
+  - {t: "1001-01", unit: europe.douglas, owner: null}
+  - {t: "1001-01", unit: europe.isle-of-wight, owner: eu.england}
+  - {t: "1001-01", unit: europe.dublin, owner: eu.dublin}
+  - {t: "1001-01", unit: europe.kilkenny, owner: eu.leinster}
+  - {t: "1001-01", unit: europe.cork, owner: eu.munster}
+  - {t: "1001-01", unit: europe.limerick, owner: eu.munster}
+  - {t: "1001-01", unit: europe.galway, owner: eu.connacht}
+  - {t: "1001-01", unit: europe.donegal, owner: eu.ailech}
+  - {t: "1001-01", unit: europe.muineachan, owner: eu.airgialla}
+  - {t: "1001-01", unit: europe.derry, owner: eu.ailech}
+  - {t: "1001-01", unit: europe.belfast, owner: eu.ulaid}
+  - {t: "1001-01", unit: europe.santiago-de-compostela, owner: eu.leon}
+  - {t: "1001-01", unit: europe.oviedo, owner: eu.leon}
+  - {t: "1001-01", unit: europe.santander, owner: eu.castile}
+  - {t: "1001-01", unit: europe.bilbao, owner: eu.navarre}
+  - {t: "1001-01", unit: europe.pamplona, owner: eu.navarre}
+  - {t: "1001-01", unit: europe.jaca, owner: eu.navarre}
+  - {t: "1001-01", unit: europe.zaragoza, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.lleida, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.barcelona, owner: eu.barcelona}
+  - {t: "1001-01", unit: europe.girona, owner: eu.barcelona}
+  - {t: "1001-01", unit: europe.valencia, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.alicante, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.murcia, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.palma, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.leon, owner: eu.leon}
+  - {t: "1001-01", unit: europe.salamanca, owner: eu.leon}
+  - {t: "1001-01", unit: europe.burgos, owner: eu.castile}
+  - {t: "1001-01", unit: europe.segovia, owner: eu.castile}
+  - {t: "1001-01", unit: europe.madrid, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.toledo, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.albacete, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.merida, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.badajoz, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.linares, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.cordoba, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.seville, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.huelva, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.algeciras, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.gibraltar, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.malaga, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.granada, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.almeria, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.braga, owner: eu.leon}
+  - {t: "1001-01", unit: europe.porto, owner: eu.leon}
+  - {t: "1001-01", unit: europe.guarda, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.coimbra, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.lisbon, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.evora, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.faro, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.paris, owner: eu.france}
+  - {t: "1001-01", unit: europe.orleans, owner: eu.france}
+  - {t: "1001-01", unit: europe.tours, owner: eu.blois}
+  - {t: "1001-01", unit: europe.blois, owner: eu.blois}
+  - {t: "1001-01", unit: europe.bourges, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.troyes, owner: eu.champagne}
+  - {t: "1001-01", unit: europe.reims, owner: eu.france}
+  - {t: "1001-01", unit: europe.amiens, owner: eu.vermandois}
+  - {t: "1001-01", unit: europe.arras, owner: eu.flanders}
+  - {t: "1001-01", unit: europe.calais, owner: eu.flanders}
+  - {t: "1001-01", unit: europe.lille, owner: eu.flanders}
+  - {t: "1001-01", unit: europe.rouen, owner: eu.normandy}
+  - {t: "1001-01", unit: europe.caen, owner: eu.normandy}
+  - {t: "1001-01", unit: europe.cherbourg, owner: eu.normandy}
+  - {t: "1001-01", unit: europe.le-mans, owner: eu.maine}
+  - {t: "1001-01", unit: europe.angers, owner: eu.anjou}
+  - {t: "1001-01", unit: europe.nantes, owner: eu.brittany}
+  - {t: "1001-01", unit: europe.rennes, owner: eu.brittany}
+  - {t: "1001-01", unit: europe.brest, owner: eu.brittany}
+  - {t: "1001-01", unit: europe.poitier, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.la-rochelle, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.limoges, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.bordeaux, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.biarritz, owner: eu.gascony}
+  - {t: "1001-01", unit: europe.auch, owner: eu.gascony}
+  - {t: "1001-01", unit: europe.toulouse, owner: eu.toulouse}
+  - {t: "1001-01", unit: europe.perpignan, owner: eu.roussillon}
+  - {t: "1001-01", unit: europe.beziers, owner: eu.rouergue}
+  - {t: "1001-01", unit: europe.clermont-ferrand, owner: eu.aquitaine}
+  - {t: "1001-01", unit: europe.lyon, owner: eu.arles}
+  - {t: "1001-01", unit: europe.dijon, owner: eu.burgundy-duchy}
+  - {t: "1001-01", unit: europe.besancon, owner: eu.arles}
+  - {t: "1001-01", unit: europe.grenoble, owner: eu.arles}
+  - {t: "1001-01", unit: europe.annecy, owner: eu.arles}
+  - {t: "1001-01", unit: europe.avignon, owner: eu.provence}
+  - {t: "1001-01", unit: europe.marseille, owner: eu.provence}
+  - {t: "1001-01", unit: europe.nice, owner: eu.provence}
+  - {t: "1001-01", unit: europe.bastia, owner: eu.hre}
+  - {t: "1001-01", unit: europe.nancy, owner: eu.hre}
+  - {t: "1001-01", unit: europe.metz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.strasbourg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.mulhouse, owner: eu.hre}
+  - {t: "1001-01", unit: europe.carpentras, owner: eu.provence}
+  - {t: "1001-01", unit: europe.amsterdam, owner: eu.hre}
+  - {t: "1001-01", unit: europe.the-hague, owner: eu.hre}
+  - {t: "1001-01", unit: europe.middelburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.utrecht, owner: eu.hre}
+  - {t: "1001-01", unit: europe.arnhem, owner: eu.hre}
+  - {t: "1001-01", unit: europe.groningen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.leeuwarden, owner: eu.hre}
+  - {t: "1001-01", unit: europe.s-hertogenbosch, owner: eu.hre}
+  - {t: "1001-01", unit: europe.maastricht, owner: eu.hre}
+  - {t: "1001-01", unit: europe.antwerpen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.brugge, owner: eu.flanders}
+  - {t: "1001-01", unit: europe.brussels, owner: eu.hre}
+  - {t: "1001-01", unit: europe.mons, owner: eu.hre}
+  - {t: "1001-01", unit: europe.namur, owner: eu.hre}
+  - {t: "1001-01", unit: europe.liege, owner: eu.hre}
+  - {t: "1001-01", unit: europe.luxembourg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.flensburg, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.kiel, owner: eu.hre}
+  - {t: "1001-01", unit: europe.lubeck, owner: null}
+  - {t: "1001-01", unit: europe.hamburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.bremen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.emden, owner: eu.hre}
+  - {t: "1001-01", unit: europe.oldenburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.osnabruck, owner: eu.hre}
+  - {t: "1001-01", unit: europe.hanover, owner: eu.hre}
+  - {t: "1001-01", unit: europe.braunschweig, owner: eu.hre}
+  - {t: "1001-01", unit: europe.luneburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.munster, owner: eu.hre}
+  - {t: "1001-01", unit: europe.essen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.cologne, owner: eu.hre}
+  - {t: "1001-01", unit: europe.aachen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.koblenz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.trier, owner: eu.hre}
+  - {t: "1001-01", unit: europe.saarbrucken, owner: eu.hre}
+  - {t: "1001-01", unit: europe.mainz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.mannheim, owner: eu.hre}
+  - {t: "1001-01", unit: europe.frankfurt, owner: eu.hre}
+  - {t: "1001-01", unit: europe.giessen, owner: eu.hre}
+  - {t: "1001-01", unit: europe.kassel, owner: eu.hre}
+  - {t: "1001-01", unit: europe.fulda, owner: eu.hre}
+  - {t: "1001-01", unit: europe.wurzburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.nurnberg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.hof, owner: eu.hre}
+  - {t: "1001-01", unit: europe.regensburg, owner: eu.bavaria}
+  - {t: "1001-01", unit: europe.passau, owner: eu.bavaria}
+  - {t: "1001-01", unit: europe.munich, owner: eu.bavaria}
+  - {t: "1001-01", unit: europe.augsburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.stuttgart, owner: eu.hre}
+  - {t: "1001-01", unit: europe.karlsruhe, owner: eu.hre}
+  - {t: "1001-01", unit: europe.freiburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.schwerin, owner: null}
+  - {t: "1001-01", unit: europe.stralsund, owner: null}
+  - {t: "1001-01", unit: europe.magdeburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.salzwedel, owner: eu.hre}
+  - {t: "1001-01", unit: europe.erfurt, owner: eu.hre}
+  - {t: "1001-01", unit: europe.eisenach, owner: eu.hre}
+  - {t: "1001-01", unit: europe.leipzig, owner: eu.hre}
+  - {t: "1001-01", unit: europe.wittenberg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.dresden, owner: eu.hre}
+  - {t: "1001-01", unit: europe.chemnitz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.gorlitz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.cottbus, owner: eu.hre}
+  - {t: "1001-01", unit: europe.potsdam, owner: eu.hre}
+  - {t: "1001-01", unit: europe.neuruppin, owner: null}
+  - {t: "1001-01", unit: europe.prenzlau, owner: null}
+  - {t: "1001-01", unit: europe.berlin, owner: null}
+  - {t: "1001-01", unit: europe.west-berlin, owner: null}
+  - {t: "1001-01", unit: europe.frankfurt-an-der-oder, owner: null}
+  - {t: "1001-01", unit: europe.geneva, owner: eu.arles}
+  - {t: "1001-01", unit: europe.lausanne, owner: eu.arles}
+  - {t: "1001-01", unit: europe.sion, owner: eu.arles}
+  - {t: "1001-01", unit: europe.bern, owner: eu.arles}
+  - {t: "1001-01", unit: europe.basel, owner: eu.arles}
+  - {t: "1001-01", unit: europe.luzern, owner: eu.arles}
+  - {t: "1001-01", unit: europe.zurich, owner: eu.hre}
+  - {t: "1001-01", unit: europe.chur, owner: eu.hre}
+  - {t: "1001-01", unit: europe.bellinzona, owner: eu.hre}
+  - {t: "1001-01", unit: europe.innsbruck, owner: eu.hre}
+  - {t: "1001-01", unit: europe.salzburg, owner: eu.hre}
+  - {t: "1001-01", unit: europe.klagenfurt, owner: eu.hre}
+  - {t: "1001-01", unit: europe.linz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.graz, owner: eu.hre}
+  - {t: "1001-01", unit: europe.vienna, owner: eu.hre}
+  - {t: "1001-01", unit: europe.eisenstadt, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.aosta, owner: eu.arles}
+  - {t: "1001-01", unit: europe.turin, owner: eu.hre}
+  - {t: "1001-01", unit: europe.novara, owner: eu.hre}
+  - {t: "1001-01", unit: europe.como, owner: eu.hre}
+  - {t: "1001-01", unit: europe.milan, owner: eu.hre}
+  - {t: "1001-01", unit: europe.bergamo, owner: eu.hre}
+  - {t: "1001-01", unit: europe.cremona, owner: eu.hre}
+  - {t: "1001-01", unit: europe.verona, owner: eu.hre}
+  - {t: "1001-01", unit: europe.mantua, owner: eu.hre}
+  - {t: "1001-01", unit: europe.trento, owner: eu.hre}
+  - {t: "1001-01", unit: europe.bolzano, owner: eu.hre}
+  - {t: "1001-01", unit: europe.venice, owner: eu.venice}
+  - {t: "1001-01", unit: europe.udine, owner: eu.hre}
+  - {t: "1001-01", unit: europe.trieste, owner: eu.hre}
+  - {t: "1001-01", unit: europe.genoa, owner: eu.hre}
+  - {t: "1001-01", unit: europe.parma, owner: eu.hre}
+  - {t: "1001-01", unit: europe.modena, owner: eu.hre}
+  - {t: "1001-01", unit: europe.ferrara, owner: eu.hre}
+  - {t: "1001-01", unit: europe.bologna, owner: eu.hre}
+  - {t: "1001-01", unit: europe.ravenna, owner: eu.hre}
+  - {t: "1001-01", unit: europe.lucca, owner: eu.hre}
+  - {t: "1001-01", unit: europe.pisa, owner: eu.hre}
+  - {t: "1001-01", unit: europe.florence, owner: eu.hre}
+  - {t: "1001-01", unit: europe.siena, owner: eu.hre}
+  - {t: "1001-01", unit: europe.grosseto, owner: eu.hre}
+  - {t: "1001-01", unit: europe.ancona, owner: eu.hre}
+  - {t: "1001-01", unit: europe.urbino, owner: eu.hre}
+  - {t: "1001-01", unit: europe.perugia, owner: eu.hre}
+  - {t: "1001-01", unit: europe.spoleto, owner: eu.hre}
+  - {t: "1001-01", unit: europe.rome, owner: eu.papal}
+  - {t: "1001-01", unit: europe.frosinone, owner: eu.papal}
+  - {t: "1001-01", unit: europe.l-aquila, owner: eu.hre}
+  - {t: "1001-01", unit: europe.campobasso, owner: eu.benevento}
+  - {t: "1001-01", unit: europe.naples, owner: eu.naples-duchy}
+  - {t: "1001-01", unit: europe.benevento, owner: eu.benevento}
+  - {t: "1001-01", unit: europe.foggia, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.bari, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.lecce, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.catanzaro, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.messina, owner: eu.sicily-emirate}
+  - {t: "1001-01", unit: europe.catania, owner: eu.sicily-emirate}
+  - {t: "1001-01", unit: europe.palermo, owner: eu.sicily-emirate}
+  - {t: "1001-01", unit: europe.sassari, owner: eu.logudoro}
+  - {t: "1001-01", unit: europe.cagliari, owner: eu.cagliari}
+  - {t: "1001-01", unit: europe.valletta, owner: eu.sicily-emirate}
+  - {t: "1001-01", unit: europe.reykjavik, owner: eu.iceland-commonwealth}
+  - {t: "1001-01", unit: europe.isafjor-ur, owner: eu.iceland-commonwealth}
+  - {t: "1001-01", unit: europe.akureyri, owner: eu.iceland-commonwealth}
+  - {t: "1001-01", unit: europe.egilssta-ir, owner: eu.iceland-commonwealth}
+  - {t: "1001-01", unit: europe.torshavn, owner: null}
+  - {t: "1001-01", unit: europe.bergen, owner: eu.norway}
+  - {t: "1001-01", unit: europe.stavanger, owner: eu.norway}
+  - {t: "1001-01", unit: europe.oslo, owner: eu.norway}
+  - {t: "1001-01", unit: europe.trondheim, owner: eu.norway}
+  - {t: "1001-01", unit: europe.bodo, owner: eu.norway}
+  - {t: "1001-01", unit: europe.svolv-r, owner: eu.norway}
+  - {t: "1001-01", unit: europe.tromso, owner: null}
+  - {t: "1001-01", unit: europe.hammerfest, owner: null}
+  - {t: "1001-01", unit: europe.malmo, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.goteborg, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.karlstad, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.linkoping, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.visby, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.stockholm, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.uppsala, owner: eu.sweden}
+  - {t: "1001-01", unit: europe.ostersund, owner: null}
+  - {t: "1001-01", unit: europe.umea, owner: null}
+  - {t: "1001-01", unit: europe.lulea, owner: null}
+  - {t: "1001-01", unit: europe.kiruna, owner: null}
+  - {t: "1001-01", unit: europe.turku, owner: null}
+  - {t: "1001-01", unit: europe.mariehamn, owner: null}
+  - {t: "1001-01", unit: europe.helsinki, owner: null}
+  - {t: "1001-01", unit: europe.tampere, owner: null}
+  - {t: "1001-01", unit: europe.vaasa, owner: null}
+  - {t: "1001-01", unit: europe.joensuu, owner: null}
+  - {t: "1001-01", unit: europe.lappeenranta, owner: null}
+  - {t: "1001-01", unit: europe.oulu, owner: null}
+  - {t: "1001-01", unit: europe.sodankyla, owner: null}
+  - {t: "1001-01", unit: europe.kirkenes, owner: null}
+  - {t: "1001-01", unit: europe.vyborg, owner: null}
+  - {t: "1001-01", unit: europe.svetogorsk, owner: null}
+  - {t: "1001-01", unit: europe.murmansk, owner: null}
+  - {t: "1001-01", unit: europe.nikel, owner: null}
+  - {t: "1001-01", unit: europe.arhus, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.aalborg, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.odense, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.copenhagen, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.r-nne, owner: eu.denmark}
+  - {t: "1001-01", unit: europe.sortavala, owner: null}
+  - {t: "1001-01", unit: europe.tallinn, owner: null}
+  - {t: "1001-01", unit: europe.tartu, owner: null}
+  - {t: "1001-01", unit: europe.narva, owner: null}
+  - {t: "1001-01", unit: europe.kuressaare, owner: null}
+  - {t: "1001-01", unit: europe.riga, owner: null}
+  - {t: "1001-01", unit: europe.jelgava, owner: null}
+  - {t: "1001-01", unit: europe.ventspils, owner: null}
+  - {t: "1001-01", unit: europe.daugavpils, owner: null}
+  - {t: "1001-01", unit: europe.valmiera, owner: null}
+  - {t: "1001-01", unit: europe.klaipeda, owner: null}
+  - {t: "1001-01", unit: europe.siauliai, owner: null}
+  - {t: "1001-01", unit: europe.kaunas, owner: null}
+  - {t: "1001-01", unit: europe.vilnius, owner: null}
+  - {t: "1001-01", unit: europe.kaliningrad, owner: null}
+  - {t: "1001-01", unit: europe.chernyakhovsk, owner: null}
+  - {t: "1001-01", unit: europe.szczecin, owner: eu.poland}
+  - {t: "1001-01", unit: europe.koszalin, owner: eu.poland}
+  - {t: "1001-01", unit: europe.gdansk, owner: eu.poland}
+  - {t: "1001-01", unit: europe.elblag, owner: null}
+  - {t: "1001-01", unit: europe.olsztyn, owner: null}
+  - {t: "1001-01", unit: europe.torun, owner: eu.poland}
+  - {t: "1001-01", unit: europe.bydgoszcz, owner: eu.poland}
+  - {t: "1001-01", unit: europe.poznan, owner: eu.poland}
+  - {t: "1001-01", unit: europe.krosno-odrzanskie, owner: eu.poland}
+  - {t: "1001-01", unit: europe.gorzow-wielkopolski, owner: eu.poland}
+  - {t: "1001-01", unit: europe.zary, owner: eu.hre}
+  - {t: "1001-01", unit: europe.wroclaw, owner: eu.poland}
+  - {t: "1001-01", unit: europe.opole, owner: eu.poland}
+  - {t: "1001-01", unit: europe.kalisz, owner: eu.poland}
+  - {t: "1001-01", unit: europe.lodz, owner: eu.poland}
+  - {t: "1001-01", unit: europe.warsaw, owner: eu.poland}
+  - {t: "1001-01", unit: europe.bialystok, owner: null}
+  - {t: "1001-01", unit: europe.suwalki, owner: null}
+  - {t: "1001-01", unit: europe.lublin, owner: eu.poland}
+  - {t: "1001-01", unit: europe.krakow, owner: eu.poland}
+  - {t: "1001-01", unit: europe.rzeszow, owner: eu.poland}
+  - {t: "1001-01", unit: europe.prague, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.plzen, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.ceske-budejovice, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.cheb, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.usti-nad-labem, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.liberec, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.brno, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.ostrava, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.znojmo, owner: eu.bohemia}
+  - {t: "1001-01", unit: europe.bratislava, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.zilina, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.banska-bystrica, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.kosice, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.komarno, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.budapest, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.gyor, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.veszprem, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.pecs, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.eger, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.miskolc, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.szeged, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.debrecen, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.kecskemet, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.satu-mare, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.oradea, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.timisoara, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.cluj-napoca, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.sibiu, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.brasov, owner: null}
+  - {t: "1001-01", unit: europe.miercurea-ciuc, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.craiova, owner: null}
+  - {t: "1001-01", unit: europe.bucharest, owner: null}
+  - {t: "1001-01", unit: europe.braila, owner: null}
+  - {t: "1001-01", unit: europe.constanta, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.suceava, owner: null}
+  - {t: "1001-01", unit: europe.iasi, owner: null}
+  - {t: "1001-01", unit: europe.ljubljana, owner: eu.hre}
+  - {t: "1001-01", unit: europe.zagreb, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.osijek, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.rijeka, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.pula, owner: eu.hre}
+  - {t: "1001-01", unit: europe.split, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.dubrovnik, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.banja-luka, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.sarajevo, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.mostar, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.novi-sad, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.belgrade, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.kragujevac, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.nis, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.pec, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.pristina, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.prizren, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.podgorica, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.shkoder, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.durres, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.vlore, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.skopje, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.bitola, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.sofia, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.turnovo, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.ruse, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.dobrich, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.burgas, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.plovdiv, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.edirne, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.knin, owner: eu.croatia}
+  - {t: "1001-01", unit: europe.thessaloniki, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.komotini, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.ioanina, owner: eu.bulgaria-first}
+  - {t: "1001-01", unit: europe.larissa, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.kerkira, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.chalkida, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.athens, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.patra, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.arcadia, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.sparti, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.ermoupoli, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.mitilini, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.hios, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.rodos, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.hania, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.iraklio, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.lviv, owner: eu.rus}
+  - {t: "1001-01", unit: europe.uzhgorod, owner: eu.hungary}
+  - {t: "1001-01", unit: europe.chernivtsi, owner: null}
+  - {t: "1001-01", unit: europe.ternopil, owner: eu.rus}
+  - {t: "1001-01", unit: europe.lutsk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.zhytomyr, owner: eu.rus}
+  - {t: "1001-01", unit: europe.kyiv, owner: eu.rus}
+  - {t: "1001-01", unit: europe.chernihiv, owner: eu.rus}
+  - {t: "1001-01", unit: europe.sumy, owner: eu.rus}
+  - {t: "1001-01", unit: europe.kharkiv, owner: eu.rus}
+  - {t: "1001-01", unit: europe.poltava, owner: eu.rus}
+  - {t: "1001-01", unit: europe.uman, owner: null}
+  - {t: "1001-01", unit: europe.vinnytsya, owner: null}
+  - {t: "1001-01", unit: europe.kamyanets-podilskyy, owner: null}
+  - {t: "1001-01", unit: europe.dnipro, owner: null}
+  - {t: "1001-01", unit: europe.zaporizhzhya, owner: null}
+  - {t: "1001-01", unit: europe.donetsk, owner: null}
+  - {t: "1001-01", unit: europe.mariupol, owner: null}
+  - {t: "1001-01", unit: europe.kherson, owner: null}
+  - {t: "1001-01", unit: europe.odessa, owner: null}
+  - {t: "1001-01", unit: europe.izmayil, owner: null}
+  - {t: "1001-01", unit: europe.chisinau, owner: null}
+  - {t: "1001-01", unit: europe.balti, owner: null}
+  - {t: "1001-01", unit: europe.tiraspol, owner: null}
+  - {t: "1001-01", unit: europe.simferopol, owner: null}
+  - {t: "1001-01", unit: europe.sevastopol, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.kerch, owner: null}
+  - {t: "1001-01", unit: europe.brest-belarus, owner: eu.rus}
+  - {t: "1001-01", unit: europe.pinsk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.hrodna, owner: eu.rus}
+  - {t: "1001-01", unit: europe.minsk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.polatsk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.mahilyow, owner: eu.rus}
+  - {t: "1001-01", unit: europe.pskov, owner: eu.rus}
+  - {t: "1001-01", unit: europe.velikiy-novgorod, owner: eu.rus}
+  - {t: "1001-01", unit: europe.saint-petersburg, owner: eu.rus}
+  - {t: "1001-01", unit: europe.petrozavodsk, owner: null}
+  - {t: "1001-01", unit: europe.kem, owner: null}
+  - {t: "1001-01", unit: europe.smolensk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.bryansk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.kursk, owner: eu.rus}
+  - {t: "1001-01", unit: europe.tver, owner: eu.rus}
+  - {t: "1001-01", unit: europe.vologda, owner: eu.rus}
+  - {t: "1001-01", unit: europe.moscow, owner: eu.rus}
+  - {t: "1001-01", unit: europe.tula, owner: eu.rus}
+  - {t: "1001-01", unit: europe.ryazan, owner: null}
+  - {t: "1001-01", unit: europe.yaroslavl, owner: eu.rus}
+  - {t: "1001-01", unit: europe.vladimir, owner: eu.rus}
+  - {t: "1001-01", unit: europe.kostroma, owner: null}
+  - {t: "1001-01", unit: europe.nizhny-novgorod, owner: null}
+  - {t: "1001-01", unit: europe.voronezh, owner: null}
+  - {t: "1001-01", unit: europe.rostov, owner: null}
+  - {t: "1001-01", unit: europe.krasnodar, owner: null}
+  - {t: "1001-01", unit: europe.stavropol, owner: null}
+  - {t: "1001-01", unit: europe.istanbul, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.canakkale, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.izmit, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.bursa, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.izmir, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.eskisehir, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.ankara, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.kastamonu, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.trabzon, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.antalya, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.konya, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.kayseri, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.adana, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.sivas, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.erzurum, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.diyarbakir, owner: eu.marwanid}
+  - {t: "1001-01", unit: europe.van, owner: eu.vaspurakan}
+  - {t: "1001-01", unit: europe.kars, owner: eu.armenia-kars}
+  - {t: "1001-01", unit: europe.nicosia, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.famagusta, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.kyrenia, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.sochi, owner: null}
+  - {t: "1001-01", unit: europe.sukhumi, owner: eu.abkhazia-kingdom}
+  - {t: "1001-01", unit: europe.kutaisi, owner: eu.abkhazia-kingdom}
+  - {t: "1001-01", unit: europe.batumi, owner: eu.abkhazia-kingdom}
+  - {t: "1001-01", unit: europe.tbilisi, owner: eu.tbilisi-emirate}
+  - {t: "1001-01", unit: europe.derbent, owner: eu.derbent-emirate}
+  - {t: "1001-01", unit: europe.yerevan, owner: eu.armenia-bagratid}
+  - {t: "1001-01", unit: europe.baku, owner: eu.shirvan}
+  - {t: "1001-01", unit: europe.antakya, owner: eu.east-rome}
+  - {t: "1001-01", unit: europe.sanliurfa, owner: eu.hamdan-aleppo}
+  - {t: "1001-01", unit: europe.aleppo, owner: eu.hamdan-aleppo}
+  - {t: "1001-01", unit: europe.damascus, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.dayr-az-zawr, owner: eu.hamdan-aleppo}
+  - {t: "1001-01", unit: europe.tarabulus, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.haifa, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.jerusalem, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.gaza-city, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.amman, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.al-aqabah, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.mosul, owner: eu.uqaylid}
+  - {t: "1001-01", unit: europe.baghdad, owner: eu.buyid}
+  - {t: "1001-01", unit: europe.basra, owner: eu.buyid}
+  - {t: "1001-01", unit: europe.al-qaim, owner: null}
+  - {t: "1001-01", unit: europe.tangier, owner: eu.cordoba}
+  - {t: "1001-01", unit: europe.fez, owner: eu.maghrawa}
+  - {t: "1001-01", unit: europe.rabat, owner: eu.barghawata}
+  - {t: "1001-01", unit: europe.marrakesh, owner: null}
+  - {t: "1001-01", unit: europe.agadir, owner: null}
+  - {t: "1001-01", unit: europe.tlemcen, owner: eu.banu-ifran}
+  - {t: "1001-01", unit: europe.oran, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.algiers, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.constantine, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.tunis, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.qairouan, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.gabes, owner: eu.zirid}
+  - {t: "1001-01", unit: europe.tripoli, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.surt, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.banghazi, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.tubruq, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.matruh, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.el-alamein, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.alexandria, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.cairo, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.suez, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.el-arish, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.asyut, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.luxor, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.aswan, owner: eu.fatimid}
+  - {t: "1001-01", unit: europe.archangel, owner: null}
+  - {t: "1001-01", unit: europe.krasino, owner: null}
+  - {t: "1001-01", unit: europe.naryan-mar, owner: null}
+  - {t: "1001-01", unit: europe.syktyvkar, owner: null}
+  - {t: "1001-01", unit: europe.pechora, owner: null}
+  - {t: "1001-01", unit: europe.inta, owner: null}
+  - {t: "1001-01", unit: europe.kirov, owner: null}
+  - {t: "1001-01", unit: europe.kazan, owner: eu.volga-bulgaria}
+  - {t: "1001-01", unit: europe.ulyanovsk, owner: eu.volga-bulgaria}
+  - {t: "1001-01", unit: europe.samara, owner: eu.volga-bulgaria}
+  - {t: "1001-01", unit: europe.saratov, owner: null}
+  - {t: "1001-01", unit: europe.volgograd, owner: null}
+  - {t: "1001-01", unit: europe.astrakhan, owner: null}
+  - {t: "1001-01", unit: europe.elista, owner: null}
+  - {t: "1001-01", unit: europe.perm, owner: null}
+  - {t: "1001-01", unit: europe.solikamsk, owner: null}
+  - {t: "1001-01", unit: europe.ufa, owner: null}
+  - {t: "1001-01", unit: europe.orenburg, owner: null}
+  - {t: "1001-01", unit: europe.magnitogorsk, owner: null}
+  # 1008
+  - {t: "~1008-07", unit: europe.sukhumi, owner: eu.georgia, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  - {t: "~1008-07", unit: europe.kutaisi, owner: eu.georgia, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  - {t: "~1008-07", unit: europe.batumi, owner: eu.georgia, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  # 1018
+  - {t: "1018-02", unit: europe.constanta, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.belgrade, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.kragujevac, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.nis, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.pec, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.pristina, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.prizren, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.podgorica, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.shkoder, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.durres, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.vlore, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.skopje, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.bitola, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.sofia, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.turnovo, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.ruse, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.dobrich, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.plovdiv, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  - {t: "1018-02", unit: europe.ioanina, owner: eu.east-rome, event: eu.1018-bulgaria-first-fall}
+  # 1021
+  - {t: "~1021-07", unit: europe.van, owner: eu.east-rome, note: "拜占庭先後接管亞美尼亞王國。亞里斯塔克斯·拉斯蒂韋爾齊《歷史》阿尼與卡爾斯段。約略日期僅作時間軸定位。"}
+  # 1023
+  - {t: "~1023-07", unit: europe.biarritz, owner: eu.labourd, note: "拉布爾子爵治理巴約訥附近。Jean-Bernard Marquette《加斯科涅公國》拉布爾子爵領段。格位以巴約訥主點代表拉布爾，英王到十二世紀末更直接行使權力。"}
+  # 1031
+  - {t: "~1031-11", unit: europe.cordoba, owner: eu.taifa-cordoba, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.seville, owner: eu.taifa-seville, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.linares, owner: eu.taifa-seville, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.toledo, owner: eu.taifa-toledo, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.madrid, owner: eu.taifa-toledo, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.albacete, owner: eu.taifa-toledo, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.zaragoza, owner: eu.taifa-zaragoza, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.lleida, owner: eu.taifa-zaragoza, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.granada, owner: eu.taifa-granada, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.malaga, owner: eu.taifa-granada, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.badajoz, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.merida, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.lisbon, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.evora, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.faro, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.coimbra, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.guarda, owner: eu.taifa-badajoz, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.murcia, owner: eu.taifa-murcia, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.alicante, owner: eu.taifa-murcia, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.valencia, owner: eu.taifa-valencia, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.palma, owner: eu.taifa-mallorca, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.almeria, owner: eu.taifa-almeria, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.algeciras, owner: eu.taifa-algeciras, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.gibraltar, owner: eu.taifa-algeciras, event: eu.1031-cordoba-dissolves}
+  - {t: "~1031-11", unit: europe.huelva, owner: eu.taifa-huelva, event: eu.1031-cordoba-dissolves}
+  # 1032
+  - {t: "~1032-09", unit: europe.lyon, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.besancon, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.grenoble, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.annecy, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.geneva, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.lausanne, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.sion, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.bern, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.basel, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.luzern, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-09", unit: europe.aosta, owner: eu.hre, note: "亞爾勒王位移入帝國。維波《康拉德二世事蹟》勃艮第繼承段；The New Cambridge Medieval History 卷四〈勃艮第與普羅旺斯〉。1032 年魯道夫三世死後，康拉德在 1033 年加冕，1034 年才完成主要競爭。約略日期僅作時間軸定位。"}
+  - {t: "~1032-10", unit: europe.besancon, owner: eu.burgundy-county, note: "上勃艮第由本地伯爵治理。維波《康拉德二世事蹟》勃艮第段；Jean Richard《勃艮第諸公爵》伯國段。約略日期僅作時間軸定位。"}
+  # 1034
+  - {t: "~1034-07", unit: europe.dumfries, owner: eu.scotland, event: eu.1034-strathclyde}
+  - {t: "~1034-07", unit: europe.carlisle, owner: eu.scotland, event: eu.1034-strathclyde}
+  # 1035
+  - {t: "~1035-07", unit: europe.torshavn, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1035-07", unit: europe.annecy, owner: eu.geneva-county, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  - {t: "1035-10-18", unit: europe.jaca, owner: eu.aragon, event: eu.1035-navarre-succession}
+  # 1045
+  - {t: "~1045-07", unit: europe.yerevan, owner: eu.east-rome, note: "拜占庭先後接管亞美尼亞王國。亞里斯塔克斯·拉斯蒂韋爾齊《歷史》阿尼與卡爾斯段。約略日期僅作時間軸定位。"}
+  # 1050
+  - {t: "~1050-07", unit: europe.linz, owner: eu.austria, note: "巴本堡家擴張奧地利邊區。Karl Lechner《巴本堡家族》十一世紀邊區擴張段；《匈牙利彩繪編年史》十一世紀西部邊境段。艾森施塔特城確立哈布斯堡控制晚至十五世紀，約取邊區格後另校正。"}
+  - {t: "~1050-07", unit: europe.vienna, owner: eu.austria, note: "巴本堡家擴張奧地利邊區。Karl Lechner《巴本堡家族》十一世紀邊區擴張段；《匈牙利彩繪編年史》十一世紀西部邊境段。艾森施塔特城確立哈布斯堡控制晚至十五世紀，約取邊區格後另校正。"}
+  # 1052
+  - {t: "~1052-07", unit: europe.auch, owner: eu.armagnac, event: eu.1052-gascony}
+  # 1055
+  - {t: "~1055-07", unit: europe.algiers, owner: eu.hammadid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1055-07", unit: europe.constantine, owner: eu.hammadid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "1055-12-18", unit: europe.baghdad, owner: eu.seljuk, event: eu.1055-seljuk-baghdad}
+  - {t: "1055-12-18", unit: europe.basra, owner: eu.seljuk, event: eu.1055-seljuk-baghdad}
+  # 1059
+  - {t: "1059-08", unit: europe.foggia, owner: eu.sicily-norman, note: "教宗在梅爾菲承認諾曼領主。阿馬圖斯《諾曼人史》梅爾菲段。公爵權獲承認後分色，部分拜占庭城鎮仍守到 1071 年。"}
+  - {t: "1059-08", unit: europe.catanzaro, owner: eu.sicily-norman, note: "教宗在梅爾菲承認諾曼領主。阿馬圖斯《諾曼人史》梅爾菲段。公爵權獲承認後分色，部分拜占庭城鎮仍守到 1071 年。"}
+  # 1061
+  - {t: "1061-05", unit: europe.messina, owner: eu.sicily-norman, event: eu.1061-messina-normans}
+  # 1063
+  - {t: "~1063-07", unit: europe.le-mans, owner: eu.normandy, note: "諾曼第的威廉控制曼恩。奧德里克·維塔利斯《教會史》威廉取得曼恩段。1063 年夏作為城鎮易手斷面。約略日期僅作時間軸定位。"}
+  # 1064
+  - {t: "1064-07-09", unit: europe.coimbra, owner: eu.castile, note: "科英布拉向斐迪南投降。《哥德人年代記》科英布拉條；《沉默者史》斐迪南西部戰事段。瓜達格表示山地在北方王權勢力範圍，城市特許狀到 1199 年。"}
+  - {t: "1064-07-09", unit: europe.guarda, owner: eu.castile, note: "科英布拉向斐迪南投降。《哥德人年代記》科英布拉條；《沉默者史》斐迪南西部戰事段。瓜達格表示山地在北方王權勢力範圍，城市特許狀到 1199 年。"}
+  # 1065
+  - {t: "~1065-07", unit: europe.kars, owner: eu.east-rome, note: "拜占庭先後接管亞美尼亞王國。亞里斯塔克斯·拉斯蒂韋爾齊《歷史》阿尼與卡爾斯段。約略日期僅作時間軸定位。"}
+  - {t: "1065-12-27", unit: europe.coimbra, owner: eu.leon, note: "斐迪南一世身後分領。《沉默者史》斐迪南一世身後安排段。加利西亞另由加西亞統治，此斷面以西部萊昂王室繼承線近似，後續再分出葡萄牙。"}
+  - {t: "1065-12-27", unit: europe.guarda, owner: eu.leon, note: "斐迪南一世身後分領。《沉默者史》斐迪南一世身後安排段。加利西亞另由加西亞統治，此斷面以西部萊昂王室繼承線近似，後續再分出葡萄牙。"}
+  # 1070
+  - {t: "~1070-07", unit: europe.nancy, owner: eu.lorraine, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  # 1071
+  - {t: "1071-04-16", unit: europe.bari, owner: eu.sicily-norman, event: eu.1071-bari}
+  - {t: "1071-04-16", unit: europe.lecce, owner: eu.sicily-norman, event: eu.1071-bari}
+  - {t: "~1071-07", unit: europe.douglas, owner: eu.isles, note: "戈德雷德控制馬恩島。《馬恩與群島編年史》戈德雷德三次渡海段。克羅文的年代依晚出編年史近似。約略日期僅作時間軸定位。"}
+  # 1072
+  - {t: "1072-01-10", unit: europe.palermo, owner: eu.sicily-norman, event: eu.1072-palermo}
+  # 1076
+  - {t: "1076-06-04", unit: europe.pamplona, owner: eu.aragon, note: "納瓦拉王位與邊地重分。《聖胡安德拉佩尼亞編年史》桑喬·拉米雷斯段；Lacarra《納瓦拉王國政治史》1076 年分割段。"}
+  - {t: "1076-06-04", unit: europe.bilbao, owner: eu.castile, note: "納瓦拉王位與邊地重分。《聖胡安德拉佩尼亞編年史》桑喬·拉米雷斯段；Lacarra《納瓦拉王國政治史》1076 年分割段。"}
+  - {t: "~1076-07", unit: europe.damascus, owner: eu.seljuk, note: "大馬士革及周邊先由突厥軍人控制。伊本·蓋拉尼西《大馬士革編年史》阿齊茲與突突什段。外約旦一度有十字軍要塞，也有沙漠社群長期活動，安曼格僅作主要城鎮區權力的代理。"}
+  - {t: "~1076-07", unit: europe.amman, owner: eu.seljuk, note: "大馬士革及周邊先由突厥軍人控制。伊本·蓋拉尼西《大馬士革編年史》阿齊茲與突突什段。外約旦一度有十字軍要塞，也有沙漠社群長期活動，安曼格僅作主要城鎮區權力的代理。"}
+  # 1077
+  - {t: "~1077-12", unit: europe.benevento, owner: eu.papal, note: "西西里國王統合南義半島。法爾科《貝內文托編年史》羅傑二世與那不勒斯段。貝內文托城為教宗飛地，格跨南義腹地，1453 依接縫依南義。約略日期僅作時間軸定位。"}
+  # 1081
+  - {t: "~1081-07", unit: europe.oran, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.tlemcen, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.tangier, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.fez, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.rabat, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.marrakesh, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.agadir, owner: eu.almoravid, note: "齊里王朝失去內陸重鎮。伊本·赫勒敦《歷史緒論及柏柏爾史》希拉勒遷徙與齊里段。齊里仍守伊夫里基亞沿海；不把部族遷徙畫成同一有界國家。約略日期僅作時間軸定位。"}
+  - {t: "~1081-07", unit: europe.izmit, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.bursa, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.eskisehir, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.ankara, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.konya, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.kayseri, owner: eu.rum, event: eu.1073-rum-formed}
+  - {t: "~1081-07", unit: europe.sivas, owner: eu.rum, event: eu.1073-rum-formed}
+  # 1082
+  - {t: "1082-02", unit: europe.durres, owner: eu.sicily-norman, event: eu.1081-dyrrhachium}
+  # 1085
+  - {t: "1085-05-25", unit: europe.toledo, owner: eu.castile, event: eu.1085-toledo}
+  - {t: "1085-05-25", unit: europe.madrid, owner: eu.castile, event: eu.1085-toledo}
+  - {t: "1085-07-17", unit: europe.durres, owner: eu.east-rome, note: "吉斯卡爾去世，拜占庭收回港口。安娜·科穆寧娜《阿歷克塞傳》吉斯卡爾病逝段。去世日用於標記撤退階段。"}
+  # 1086
+  - {t: "~1086-07", unit: europe.aleppo, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.sanliurfa, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.diyarbakir, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.dayr-az-zawr, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.erzurum, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.kars, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.van, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  - {t: "~1086-07", unit: europe.yerevan, owner: eu.seljuk, note: "塞爾柱軍進入敘利亞內陸。伊本·蓋拉尼西《大馬士革編年史》突突什上台前後段。約略日期僅作時間軸定位。"}
+  # 1090
+  - {t: "~1090-09", unit: europe.granada, owner: eu.almoravid, event: eu.1090-almoravids-iberia}
+  - {t: "~1090-09", unit: europe.malaga, owner: eu.almoravid, event: eu.1090-almoravids-iberia}
+  # 1091
+  - {t: "~1091-07", unit: europe.catania, owner: eu.sicily-norman, note: "諾曼軍結束西西里征服。馬拉特拉《羅傑伯爵事蹟》諾托與馬爾他段。約略日期僅作時間軸定位。"}
+  - {t: "~1091-07", unit: europe.valletta, owner: eu.sicily-norman, note: "諾曼軍結束西西里征服。馬拉特拉《羅傑伯爵事蹟》諾托與馬爾他段。約略日期僅作時間軸定位。"}
+  - {t: "1091-09", unit: europe.seville, owner: eu.almoravid, event: eu.1091-seville-almoravid}
+  - {t: "1091-09", unit: europe.cordoba, owner: eu.almoravid, event: eu.1091-seville-almoravid}
+  - {t: "1091-09", unit: europe.linares, owner: eu.almoravid, event: eu.1091-seville-almoravid}
+  - {t: "1091-09", unit: europe.algeciras, owner: eu.almoravid, event: eu.1091-seville-almoravid}
+  - {t: "1091-09", unit: europe.huelva, owner: eu.almoravid, event: eu.1091-seville-almoravid}
+  # 1092
+  - {t: "1092-05", unit: europe.carlisle, owner: eu.england, note: "英王在卡萊爾建堡。《盎格魯－撒克遜編年史》1092 年條。"}
+  # 1093
+  - {t: "~1093-07", unit: europe.cardiff, owner: eu.england, note: "諾曼領主在格拉摩根建立軍政據點。John Davies《威爾斯史》諾曼邊區段。1090 年代初，卡地夫代表邊區領主軍政。約略日期僅作時間軸定位。"}
+  # 1094
+  - {t: "1094-06-15", unit: europe.valencia, owner: eu.cid, event: eu.1094-valencia-cid}
+  - {t: "~1094-07", unit: europe.badajoz, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.merida, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.evora, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.faro, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.lisbon, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.almeria, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.gibraltar, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.alicante, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  - {t: "~1094-07", unit: europe.murcia, owner: eu.almoravid, note: "穆拉比特王朝接管巴達霍斯。伊本·伊扎里《明白的敘述》巴達霍斯段。取約 1094 年斷面，其他南部泰法的易手分布於 1090 年代；阿爾梅里亞與穆爾西亞較早。"}
+  # 1096
+  - {t: "~1096-07", unit: europe.mosul, owner: eu.seljuk, event: eu.1055-seljuk-baghdad}
+  # 1097
+  - {t: "1097-06-19", unit: europe.izmit, owner: eu.east-rome, event: eu.1097-nicaea}
+  - {t: "1097-06-19", unit: europe.bursa, owner: eu.east-rome, event: eu.1097-nicaea}
+  - {t: "~1097-11", unit: europe.chernihiv, owner: eu.chernihiv-principality, note: "留別奇會議確認羅斯諸王公的世襲地。《往年紀事》1097 年留別奇會議段；Martin Dimnik《切爾尼戈夫王朝》奧列格世系章。北方分支與南方各城曾分治，格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1097-11", unit: europe.sumy, owner: eu.chernihiv-principality, note: "留別奇會議確認羅斯諸王公的世襲地。《往年紀事》1097 年留別奇會議段；Martin Dimnik《切爾尼戈夫王朝》奧列格世系章。北方分支與南方各城曾分治，格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1097-11", unit: europe.poltava, owner: eu.chernihiv-principality, note: "留別奇會議確認羅斯諸王公的世襲地。《往年紀事》1097 年留別奇會議段；Martin Dimnik《切爾尼戈夫王朝》奧列格世系章。北方分支與南方各城曾分治，格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1097-11", unit: europe.bryansk, owner: eu.chernihiv-principality, note: "留別奇會議確認羅斯諸王公的世襲地。《往年紀事》1097 年留別奇會議段；Martin Dimnik《切爾尼戈夫王朝》奧列格世系章。北方分支與南方各城曾分治，格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1097-11", unit: europe.kursk, owner: eu.chernihiv-principality, note: "留別奇會議確認羅斯諸王公的世襲地。《往年紀事》1097 年留別奇會議段；Martin Dimnik《切爾尼戈夫王朝》奧列格世系章。北方分支與南方各城曾分治，格級近似。約略日期僅作時間軸定位。"}
+  # 1098
+  - {t: "1098-03-10", unit: europe.sanliurfa, owner: eu.edessa, event: eu.1098-edessa}
+  - {t: "1098-06-03", unit: europe.antakya, owner: eu.antioch, event: eu.1098-antioch}
+  # 1099
+  - {t: "1099-07-15", unit: europe.jerusalem, owner: eu.jerusalem, event: eu.1099-jerusalem-crusaders}
+  # 1100
+  - {t: "~1100-07", unit: europe.clermont-ferrand, owner: eu.auvergne, note: "阿基坦內陸由地方領主管理。Jean Richard《法蘭西封建制度》西南封臣段；Jean-Marie de La Mure《波旁公爵史》克萊蒙段。克萊蒙格涵蓋奧弗涅多方領土，1327 取波旁公爵升格後近似。"}
+  - {t: "~1100-07", unit: europe.ryazan, owner: eu.ryazan, note: "梁贊出現獨立王公。Martin Dimnik《切爾尼戈夫王朝》穆羅姆與梁贊分支段。約略日期僅作時間軸定位。"}
+  # 1101
+  - {t: "~1101-07", unit: europe.bourges, owner: eu.france, note: "法王取得布爾日與貝里核心。敘熱《路易六世事蹟》布爾日納入王領段；Jean Dunbabin《建造中的法蘭西》貝里段。約略日期僅作時間軸定位。"}
+  # 1102
+  - {t: "~1102-05", unit: europe.valencia, owner: eu.almoravid, note: "穆拉比特王朝接管瓦倫西亞。《羅德里哥事蹟》希梅娜撤出段；伊本·伊扎里《明白的敘述》1102 年瓦倫西亞段。撤離與王朝入城取同一春季斷面。"}
+  - {t: "1102-05", unit: europe.zagreb, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.osijek, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.rijeka, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.knin, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.split, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.banja-luka, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.sarajevo, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "1102-05", unit: europe.mostar, owner: eu.hungary, note: "克羅埃西亞與匈牙利共君。《克羅埃西亞－匈牙利國王科洛曼 1102 年扎達爾文書》；Nada Klaić《中世紀早期克羅埃西亞史》科洛曼段。地圖以共用王權表示其軍政控制；《約定條款》傳本較晚，原協議細節存疑。"}
+  - {t: "~1102-07", unit: europe.diyarbakir, owner: eu.belek, note: "贊吉以摩蘇爾與阿勒坡為基地。伊本·阿西爾《阿塔貝克王朝史》贊吉受命段。約略日期僅作時間軸定位。"}
+  # 1104
+  - {t: "1104-05-26", unit: europe.haifa, owner: eu.jerusalem, event: eu.1104-acre-crusaders}
+  - {t: "~1104-07", unit: europe.damascus, owner: eu.damascus-burid, note: "大馬士革及周邊先由突厥軍人控制。伊本·蓋拉尼西《大馬士革編年史》阿齊茲與突突什段。外約旦一度有十字軍要塞，也有沙漠社群長期活動，安曼格僅作主要城鎮區權力的代理。"}
+  - {t: "~1104-07", unit: europe.amman, owner: eu.damascus-burid, note: "大馬士革及周邊先由突厥軍人控制。伊本·蓋拉尼西《大馬士革編年史》阿齊茲與突突什段。外約旦一度有十字軍要塞，也有沙漠社群長期活動，安曼格僅作主要城鎮區權力的代理。"}
+  # 1106
+  - {t: "1106-09-28", unit: europe.rouen, owner: eu.england, event: eu.1106-tinchebray}
+  - {t: "1106-09-28", unit: europe.caen, owner: eu.england, event: eu.1106-tinchebray}
+  - {t: "1106-09-28", unit: europe.cherbourg, owner: eu.england, event: eu.1106-tinchebray}
+  # 1109
+  - {t: "1109-07-12", unit: europe.tarabulus, owner: eu.tripoli-crusader, event: eu.1109-tripoli-crusaders}
+  # 1115
+  - {t: "~1115-07", unit: europe.mantua, owner: eu.mantua-commune, note: "費拉拉與曼圖亞由各自的城市家族掌權。里科巴爾多《費拉拉編年史》；《曼圖亞編年紀》1328 年條。約略日期僅作時間軸定位。"}
+  # 1116
+  - {t: "~1116-07", unit: europe.palma, owner: eu.almoravid, note: "穆拉比特王朝接管馬略卡島。《馬略卡之書》比薩遠征末段；Hugh Kennedy《穆斯林伊比利政治史》穆拉比特段。約略日期僅作時間軸定位。"}
+  - {t: "~1116-07", unit: europe.bologna, owner: eu.bologna-commune, note: "波隆那取得自治權利。亨利五世《波隆那特許狀》1116 年；Gina Fasoli《中世紀波隆那》市政章。約略日期僅作時間軸定位。"}
+  # 1118
+  - {t: "1118-12-18", unit: europe.zaragoza, owner: eu.aragon, event: eu.1118-zaragoza}
+  # 1120
+  - {t: "~1120-07", unit: europe.limoges, owner: eu.limoges, note: "阿基坦內陸由地方領主管理。Jean Richard《法蘭西封建制度》西南封臣段；Jean-Marie de La Mure《波旁公爵史》克萊蒙段。克萊蒙格涵蓋奧弗涅多方領土，1327 取波旁公爵升格後近似。"}
+  - {t: "~1120-07", unit: europe.pisa, owner: eu.florence-pisa, note: "比薩城由公社與商業領袖管治。貝爾納多·馬拉戈內《比薩編年史》十二世紀市政與艦隊段。約略日期僅作時間軸定位。"}
+  # 1122
+  - {t: "~1122-07", unit: europe.tbilisi, owner: eu.georgia, note: "大衛四世取得提比里斯。《喬治亞編年史》大衛四世傳。只確認 1122 年份，取約年中。"}
+  # 1124
+  - {t: "~1124-07", unit: europe.donegal, owner: eu.tyrconnell, note: "蒂爾康奈爾地方王權興起。《阿爾斯特編年史》十二世紀前期奧唐奈與塞內爾科奈爾條；Clare Downham《中世紀愛爾蘭》區域王權段。福伊爾河口王權長期交錯，此為格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1124-07", unit: europe.derry, owner: eu.tyrconnell, note: "蒂爾康奈爾地方王權興起。《阿爾斯特編年史》十二世紀前期奧唐奈與塞內爾科奈爾條；Clare Downham《中世紀愛爾蘭》區域王權段。福伊爾河口王權長期交錯，此為格級近似。約略日期僅作時間軸定位。"}
+  - {t: "~1124-07", unit: europe.geneva, owner: eu.savoy-geneva, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  # 1125
+  - {t: "~1125-07", unit: europe.siena, owner: eu.siena, event: eu.1130-italian-communes}
+  # 1127
+  - {t: "~1127-07", unit: europe.smolensk, owner: eu.muscovy-smolensk, note: "斯摩稜斯克成為自行治理的公國。《伊帕季耶夫編年史》羅斯季斯拉夫與斯摩稜斯克段。布良斯克後來另有王公，取羅斯西部近似。"}
+  - {t: "~1127-07", unit: europe.bryansk, owner: eu.muscovy-smolensk, note: "斯摩稜斯克成為自行治理的公國。《伊帕季耶夫編年史》羅斯季斯拉夫與斯摩稜斯克段。布良斯克後來另有王公，取羅斯西部近似。"}
+  - {t: "~1127-12", unit: europe.mosul, owner: eu.zengid, note: "贊吉以摩蘇爾與阿勒坡為基地。伊本·阿西爾《阿塔貝克王朝史》贊吉受命段。約略日期僅作時間軸定位。"}
+  # 1128
+  - {t: "1128-06", unit: europe.aleppo, owner: eu.zengid, note: "贊吉以摩蘇爾與阿勒坡為基地。伊本·阿西爾《阿塔貝克王朝史》贊吉受命段。約略日期僅作時間軸定位。"}
+  - {t: "1128-06-24", unit: europe.braga, owner: eu.portugal, note: "聖馬梅德戰役。《盧西塔尼亞編年史》聖馬梅德段。先畫擁有自主政府的伯領，1139–1143 年國王稱號才逐步獲承認。"}
+  - {t: "1128-06-24", unit: europe.porto, owner: eu.portugal, note: "聖馬梅德戰役。《盧西塔尼亞編年史》聖馬梅德段。先畫擁有自主政府的伯領，1139–1143 年國王稱號才逐步獲承認。"}
+  - {t: "1128-06-24", unit: europe.coimbra, owner: eu.portugal, note: "聖馬梅德戰役。《盧西塔尼亞編年史》聖馬梅德段。先畫擁有自主政府的伯領，1139–1143 年國王稱號才逐步獲承認。"}
+  - {t: "1128-06-24", unit: europe.guarda, owner: eu.portugal, note: "聖馬梅德戰役。《盧西塔尼亞編年史》聖馬梅德段。先畫擁有自主政府的伯領，1139–1143 年國王稱號才逐步獲承認。"}
+  # 1130
+  - {t: "~1130-07", unit: europe.genoa, owner: eu.genoa, event: eu.1130-italian-communes}
+  - {t: "1130-12-25", unit: europe.foggia, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.bari, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.lecce, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.catanzaro, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.messina, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.catania, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.palermo, owner: eu.sicily, event: eu.1130-norman-sicily}
+  - {t: "1130-12-25", unit: europe.valletta, owner: eu.sicily, event: eu.1130-norman-sicily}
+  # 1134
+  - {t: "1134-09-07", unit: europe.pamplona, owner: eu.navarre, event: eu.1134-navarre-restored}
+  # 1135
+  - {t: "~1135-07", unit: europe.modena, owner: eu.modena-commune, note: "費拉拉與曼圖亞由各自的城市家族掌權。里科巴爾多《費拉拉編年史》；《曼圖亞編年紀》1328 年條。約略日期僅作時間軸定位。"}
+  # 1136
+  - {t: "1136-05-28", unit: europe.velikiy-novgorod, owner: eu.novgorod, event: eu.1136-novgorod}
+  - {t: "1136-05-28", unit: europe.saint-petersburg, owner: eu.novgorod, event: eu.1136-novgorod}
+  - {t: "1136-05-28", unit: europe.sortavala, owner: eu.novgorod, event: eu.1136-novgorod}
+  # 1137
+  - {t: "1137-08-11", unit: europe.barcelona, owner: eu.aragon, event: eu.1137-aragon-barcelona}
+  - {t: "1137-08-11", unit: europe.girona, owner: eu.aragon, event: eu.1137-aragon-barcelona}
+  # 1138
+  - {t: "~1138-07", unit: europe.florence, owner: eu.florence, event: eu.1130-italian-communes}
+  # 1139
+  - {t: "1139-04-09", unit: europe.carlisle, owner: eu.scotland, note: "達勒姆和約。理查德·赫克瑟姆《史蒂芬王事蹟》第二次達勒姆和約段。"}
+  - {t: "1139-04-09", unit: europe.newcastle, owner: eu.scotland, note: "達勒姆和約。理查德·赫克瑟姆《史蒂芬王事蹟》第二次達勒姆和約段。"}
+  - {t: "~1139-07", unit: europe.naples, owner: eu.sicily, note: "西西里國王統合南義半島。法爾科《貝內文托編年史》羅傑二世與那不勒斯段。貝內文托城為教宗飛地，格跨南義腹地，1453 依接縫依南義。約略日期僅作時間軸定位。"}
+  - {t: "~1139-07", unit: europe.l-aquila, owner: eu.sicily, note: "西西里國王統合南義半島。法爾科《貝內文托編年史》羅傑二世與那不勒斯段。貝內文托城為教宗飛地，格跨南義腹地，1453 依接縫依南義。約略日期僅作時間軸定位。"}
+  - {t: "~1139-07", unit: europe.campobasso, owner: eu.sicily, note: "西西里國王統合南義半島。法爾科《貝內文托編年史》羅傑二世與那不勒斯段。貝內文托城為教宗飛地，格跨南義腹地，1453 依接縫依南義。約略日期僅作時間軸定位。"}
+  # 1141
+  - {t: "1141-02-02", unit: europe.oxford, owner: eu.anarchy-matilda, event: eu.1141-lincoln}
+  - {t: "1141-02-02", unit: europe.bath, owner: eu.anarchy-matilda, event: eu.1141-lincoln}
+  - {t: "1141-02-02", unit: europe.plymouth, owner: eu.anarchy-matilda, event: eu.1141-lincoln}
+  # 1142
+  - {t: "1142-12", unit: europe.oxford, owner: eu.england, note: "瑪蒂達離開牛津城堡。《史蒂芬王事蹟》牛津圍城段。雪地白衣故事出自近當代敘事，細節各本不同。"}
+  # 1144
+  - {t: "1144-01", unit: europe.rouen, owner: eu.anjou, note: "安茹的若弗魯瓦接管諾曼第。《安茹伯爵若弗魯瓦傳》征服諾曼第段。"}
+  - {t: "1144-01", unit: europe.caen, owner: eu.anjou, note: "安茹的若弗魯瓦接管諾曼第。《安茹伯爵若弗魯瓦傳》征服諾曼第段。"}
+  - {t: "1144-01", unit: europe.cherbourg, owner: eu.anjou, note: "安茹的若弗魯瓦接管諾曼第。《安茹伯爵若弗魯瓦傳》征服諾曼第段。"}
+  - {t: "1144-01", unit: europe.le-mans, owner: eu.anjou, note: "安茹的若弗魯瓦接管諾曼第。《安茹伯爵若弗魯瓦傳》征服諾曼第段。"}
+  - {t: "1144-12-24", unit: europe.sanliurfa, owner: eu.zengid, event: eu.1144-edessa-falls}
+  # 1147
+  - {t: "~1147-07", unit: europe.marrakesh, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1147-07", unit: europe.fez, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1147-07", unit: europe.rabat, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1147-07", unit: europe.tangier, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1147-07", unit: europe.agadir, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1147-07", unit: europe.tlemcen, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "1147-10-24", unit: europe.lisbon, owner: eu.portugal, event: eu.1147-lisbon}
+  # 1149
+  - {t: "1149-10-24", unit: europe.lleida, owner: eu.aragon, event: eu.1149-lleida}
+  # 1150
+  - {t: "~1150-07", unit: europe.vladimir, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1150-07", unit: europe.moscow, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1150-07", unit: europe.yaroslavl, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1150-07", unit: europe.kostroma, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1150-07", unit: europe.vologda, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1154
+  - {t: "1154-04", unit: europe.damascus, owner: eu.zengid, note: "贊吉以摩蘇爾與阿勒坡為基地。伊本·阿西爾《阿塔貝克王朝史》贊吉受命段。約略日期僅作時間軸定位。"}
+  - {t: "1154-12-19", unit: europe.rouen, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.caen, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.cherbourg, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.le-mans, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.angers, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.plymouth, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.bath, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.poitier, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.la-rochelle, owner: eu.england, event: eu.1154-henry-ii}
+  - {t: "1154-12-19", unit: europe.bordeaux, owner: eu.england, event: eu.1154-henry-ii}
+  # 1157
+  - {t: "1157-06-11", unit: europe.potsdam, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "~1157-07", unit: europe.carlisle, owner: eu.england, note: "英王收回北部邊郡。威廉·紐堡《英格蘭事蹟史》亨利二世與馬爾科姆段。取 1157 年夏切斯特會晤前後。"}
+  - {t: "~1157-07", unit: europe.newcastle, owner: eu.england, note: "英王收回北部邊郡。威廉·紐堡《英格蘭事蹟史》亨利二世與馬爾科姆段。取 1157 年夏切斯特會晤前後。"}
+  # 1159
+  - {t: "~1159-07", unit: europe.tunis, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.qairouan, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.gabes, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.constantine, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.algiers, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.tripoli, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1159-07", unit: europe.surt, owner: eu.almohad, note: "穆瓦希德王朝東進到伊夫里基亞。伊本·阿西爾《歷史大全》阿卜杜勒·穆明東征段；Abun-Nasr《馬格里布史》穆瓦希德東征段。約略日期僅作時間軸定位。"}
+  # 1160
+  - {t: "~1160-07", unit: europe.lucca, owner: eu.lucca, event: eu.1130-italian-communes}
+  - {t: "~1160-07", unit: europe.lubeck, owner: eu.hre, note: "波羅的海南岸諸地逐步納入帝國諸侯體系。赫爾莫德《斯拉夫人編年史》易北河以東各章。部分地區短期由丹麥控制，帝國色概括未另標出的地方政權。約略日期僅作時間軸定位。"}
+  - {t: "~1160-07", unit: europe.schwerin, owner: eu.hre, note: "波羅的海南岸諸地逐步納入帝國諸侯體系。赫爾莫德《斯拉夫人編年史》易北河以東各章。部分地區短期由丹麥控制，帝國色概括未另標出的地方政權。約略日期僅作時間軸定位。"}
+  # 1165
+  - {t: "1165-11-30", unit: europe.evora, owner: eu.portugal, note: "埃武拉改由葡萄牙統治。《聖克魯斯編年紀》埃武拉條；José Mattoso《阿方索·恩里克斯》傑拉爾多段。"}
+  # 1167
+  - {t: "1167-04", unit: europe.milan, owner: eu.milan, event: eu.1167-lombard-league}
+  # 1168
+  - {t: "~1168-07", unit: europe.stralsund, owner: eu.hre, note: "波羅的海南岸諸地逐步納入帝國諸侯體系。赫爾莫德《斯拉夫人編年史》易北河以東各章。部分地區短期由丹麥控制，帝國色概括未另標出的地方政權。約略日期僅作時間軸定位。"}
+  # 1170
+  - {t: "~1170-07", unit: europe.leipzig, owner: eu.saxony, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "~1170-07", unit: europe.dresden, owner: eu.saxony, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "~1170-07", unit: europe.chemnitz, owner: eu.saxony, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "1170-09-21", unit: europe.dublin, owner: eu.ireland-lordship, event: eu.1170-dublin-taken}
+  # 1171
+  - {t: "1171-09-10", unit: europe.gaza-city, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.al-aqabah, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.banghazi, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.tubruq, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.matruh, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.el-alamein, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.alexandria, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.cairo, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.suez, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.el-arish, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.asyut, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.luxor, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  - {t: "1171-09-10", unit: europe.aswan, owner: eu.ayyubid, event: eu.1171-fatimid-end}
+  # 1172
+  - {t: "~1172-07", unit: europe.granada, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.malaga, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.cordoba, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.seville, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.huelva, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.algeciras, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.gibraltar, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.almeria, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.murcia, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.alicante, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "~1172-07", unit: europe.faro, owner: eu.almohad, note: "穆瓦希德王朝攻下馬拉喀什。伊本·伊扎里《明白的敘述》阿卜杜勒·穆明段；Abun-Nasr《馬格里布史》穆瓦希德政府段。馬格里布與伊比利分段接管。約略日期僅作時間軸定位。"}
+  - {t: "1172-07", unit: europe.perpignan, owner: eu.aragon, note: "魯西永逐步連入巴塞隆納王廷。Thomas N. Bisson《中世紀亞拉岡王權》阿方索二世段。版圖用 1172 年繼承。約略日期僅作時間軸定位。"}
+  # 1174
+  - {t: "1174-10", unit: europe.damascus, owner: eu.ayyubid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  - {t: "1174-10", unit: europe.amman, owner: eu.ayyubid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  # 1175
+  - {t: "~1175-07", unit: europe.kilkenny, owner: eu.ireland-lordship, note: "盎格魯－諾曼領主接管倫斯特核心。吉拉德斯《征服愛爾蘭》斯特朗博繼承與溫莎段。約略日期僅作時間軸定位。"}
+  # 1177
+  - {t: "~1177-05", unit: europe.cork, owner: eu.ireland-lordship, event: eu.1177-cork}
+  # 1181
+  - {t: "1181-07", unit: europe.szczecin, owner: eu.hre, note: "西波美拉尼亞諸公逐步自治。埃博《班貝格的奧托傳》波美拉尼亞段；《腓特烈一世帝國文書》1181 年波吉斯瓦夫段。科沙林屬波美拉尼亞地方領域，十四世紀後為卡明主教領的一部分，採共用帝國小邦色。約略日期僅作時間軸定位。"}
+  - {t: "1181-07", unit: europe.koszalin, owner: eu.hre, note: "西波美拉尼亞諸公逐步自治。埃博《班貝格的奧托傳》波美拉尼亞段；《腓特烈一世帝國文書》1181 年波吉斯瓦夫段。科沙林屬波美拉尼亞地方領域，十四世紀後為卡明主教領的一部分，採共用帝國小邦色。約略日期僅作時間軸定位。"}
+  # 1183
+  - {t: "~1183-06", unit: europe.aleppo, owner: eu.ayyubid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  - {t: "~1183-06", unit: europe.sanliurfa, owner: eu.ayyubid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  # 1185
+  - {t: "~1185-07", unit: europe.dayr-az-zawr, owner: eu.ayyubid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  - {t: "1185-07", unit: europe.amiens, owner: eu.france, note: "法蘭西北部地方伯領重組。Theodore Evergates《香檳的貴族》伯領重組章；Jean Dunbabin《建造中的法蘭西》韋爾芒杜瓦段。亞眠 1185 年透過布夫條約併入王領；布盧瓦短暫共領另列。"}
+  - {t: "1185-10", unit: europe.turnovo, owner: eu.bulgaria-second, event: eu.1185-bulgaria-second}
+  - {t: "1185-10", unit: europe.ruse, owner: eu.bulgaria-second, event: eu.1185-bulgaria-second}
+  - {t: "1185-10", unit: europe.dobrich, owner: eu.bulgaria-second, event: eu.1185-bulgaria-second}
+  - {t: "1185-10", unit: europe.constanta, owner: eu.bulgaria-second, event: eu.1185-bulgaria-second}
+  # 1186
+  - {t: "~1186-07", unit: europe.kragujevac, owner: eu.serbia-medieval, note: "尼曼雅家族統合塞爾維亞核心。斯特凡《聖西緬傳》；Fine《中世紀後期巴爾幹》尼曼雅段。約略日期僅作時間軸定位。"}
+  - {t: "~1186-07", unit: europe.podgorica, owner: eu.serbia-medieval, note: "尼曼雅家族統合塞爾維亞核心。斯特凡《聖西緬傳》；Fine《中世紀後期巴爾幹》尼曼雅段。約略日期僅作時間軸定位。"}
+  # 1187
+  - {t: "1187-07-10", unit: europe.haifa, owner: eu.ayyubid, event: eu.1187-hattin}
+  - {t: "1187-10-02", unit: europe.jerusalem, owner: eu.ayyubid, event: eu.1187-jerusalem-saladin}
+  # 1190
+  - {t: "~1190-07", unit: europe.banja-luka, owner: eu.bosnia, note: "庫林班統治波士尼亞。《庫林班特許狀》1189 年；Fine《中世紀後期巴爾幹》波士尼亞段。莫斯塔爾格含胡姆部分，統合主要在十四世紀。約略日期僅作時間軸定位。"}
+  - {t: "~1190-07", unit: europe.sarajevo, owner: eu.bosnia, note: "庫林班統治波士尼亞。《庫林班特許狀》1189 年；Fine《中世紀後期巴爾幹》波士尼亞段。莫斯塔爾格含胡姆部分，統合主要在十四世紀。約略日期僅作時間軸定位。"}
+  - {t: "~1190-07", unit: europe.mostar, owner: eu.bosnia, note: "庫林班統治波士尼亞。《庫林班特許狀》1189 年；Fine《中世紀後期巴爾幹》波士尼亞段。莫斯塔爾格含胡姆部分，統合主要在十四世紀。約略日期僅作時間軸定位。"}
+  # 1191
+  - {t: "1191-07-12", unit: europe.haifa, owner: eu.jerusalem, event: eu.1191-acre-third}
+  # 1192
+  - {t: "1192-05", unit: europe.nicosia, owner: eu.cyprus-medieval, event: eu.1192-cyprus-lusignan}
+  - {t: "1192-05", unit: europe.kyrenia, owner: eu.cyprus-medieval, event: eu.1192-cyprus-lusignan}
+  - {t: "1192-05", unit: europe.famagusta, owner: eu.cyprus-medieval, event: eu.1192-cyprus-lusignan}
+  # 1193
+  - {t: "~1193-07", unit: europe.biarritz, owner: eu.england, note: "拉布爾子爵治理巴約訥附近。Jean-Bernard Marquette《加斯科涅公國》拉布爾子爵領段。格位以巴約訥主點代表拉布爾，英王到十二世紀末更直接行使權力。"}
+  # 1195
+  - {t: "~1195-08", unit: europe.albacete, owner: eu.almohad, note: "卡斯提亞前線向拉曼查移動。Julio González《卡斯提亞的阿方索八世》卡拉特拉瓦邊境段。格範圍過大，征服前後代表多個聚落。約略日期僅作時間軸定位。"}
+  # 1199
+  - {t: "~1199-07", unit: europe.lviv, owner: eu.galicia-volhynia, event: eu.1236-lithuania-formed}
+  - {t: "~1199-07", unit: europe.ternopil, owner: eu.galicia-volhynia, event: eu.1236-lithuania-formed}
+  - {t: "~1199-07", unit: europe.lutsk, owner: eu.galicia-volhynia, event: eu.1236-lithuania-formed}
+  # 1200
+  - {t: "~1200-07", unit: europe.sofia, owner: eu.bulgaria-second, note: "保加利亞第二帝國向西擴大。Fine《中世紀後期巴爾幹》卡洛揚章；尼基塔斯·霍尼亞提斯《歷史》卡洛揚段。各格分別在約 1190–1203 年間易手，取 1200 附近的斷面。"}
+  - {t: "~1200-07", unit: europe.nis, owner: eu.bulgaria-second, note: "保加利亞第二帝國向西擴大。Fine《中世紀後期巴爾幹》卡洛揚章；尼基塔斯·霍尼亞提斯《歷史》卡洛揚段。各格分別在約 1190–1203 年間易手，取 1200 附近的斷面。"}
+  - {t: "~1200-07", unit: europe.skopje, owner: eu.bulgaria-second, note: "保加利亞第二帝國向西擴大。Fine《中世紀後期巴爾幹》卡洛揚章；尼基塔斯·霍尼亞提斯《歷史》卡洛揚段。各格分別在約 1190–1203 年間易手，取 1200 附近的斷面。"}
+  # 1201
+  - {t: "1201-08", unit: europe.riga, owner: eu.livonia, event: eu.1201-riga-founded}
+  # 1204
+  - {t: "1204-04", unit: europe.trabzon, owner: eu.trebizond, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.istanbul, owner: eu.latin-empire, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.edirne, owner: eu.latin-empire, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.canakkale, owner: eu.latin-empire, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.thessaloniki, owner: eu.thessalonica, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.larissa, owner: eu.thessalonica, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.ioanina, owner: eu.epirus-medieval, event: eu.1204-constantinople-fourth}
+  - {t: "1204-04-13", unit: europe.kerkira, owner: eu.epirus-medieval, event: eu.1204-constantinople-fourth}
+  - {t: "1204-06-24", unit: europe.rouen, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.caen, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.cherbourg, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.angers, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.le-mans, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.tours, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.poitier, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-06-24", unit: europe.blois, owner: eu.france, event: eu.1204-rouen}
+  - {t: "1204-08", unit: europe.blois, owner: eu.blois, note: "布盧瓦與香檳分開治理。Theodore Evergates《香檳的貴族》布盧瓦－香檳家族段。布盧瓦到 1397 年才賣給奧爾良公爵；香檳自與未來法王結婚後逐步轉入共同治理。約略日期僅作時間軸定位。"}
+  - {t: "~1204-09", unit: europe.plovdiv, owner: eu.bulgaria-second, event: eu.1185-bulgaria-second}
+  # 1205
+  - {t: "~1205-07", unit: europe.belfast, owner: eu.ulster-earldom, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  - {t: "~1205-07", unit: europe.athens, owner: eu.athens-duchy, event: eu.1204-constantinople-fourth}
+  - {t: "~1205-07", unit: europe.patra, owner: eu.achaea-medieval, event: eu.1204-constantinople-fourth}
+  - {t: "~1205-07", unit: europe.arcadia, owner: eu.achaea-medieval, event: eu.1204-constantinople-fourth}
+  - {t: "~1205-07", unit: europe.sparti, owner: eu.achaea-medieval, event: eu.1204-constantinople-fourth}
+  - {t: "~1205-07", unit: europe.dubrovnik, owner: eu.venice, note: "拉古薩獲得自行治理的權利。《維謝格拉德協議》1358 年 6 月 27 日。"}
+  # 1207
+  - {t: "1207-03-05", unit: europe.antalya, owner: eu.rum, note: "羅姆蘇丹國接收安塔利亞。伊本·比比《崇高政務記》第一次安塔利亞征服段。"}
+  - {t: "~1207-07", unit: europe.ermoupoli, owner: eu.archipelago, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  # 1208
+  - {t: "~1208-07", unit: europe.turin, owner: eu.savoy, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  - {t: "~1208-07", unit: europe.aosta, owner: eu.savoy, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  # 1211
+  - {t: "~1211-07", unit: europe.hania, owner: eu.venice, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  - {t: "~1211-07", unit: europe.iraklio, owner: eu.venice, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  # 1212
+  - {t: "~1212-07", unit: europe.kars, owner: eu.georgia, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  - {t: "~1212-07", unit: europe.yerevan, owner: eu.georgia, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  # 1214
+  - {t: "1214-10", unit: europe.mannheim, owner: eu.palatinate, note: "巴伐利亞的帝國直屬城市與家族諸領分立。Benno Hubensteiner《巴伐利亞史》帝國城市與維特爾斯巴赫段。曼海姆格表示萊茵普法爾茨附近的權力中心。約略日期僅作時間軸定位。"}
+  # 1216
+  - {t: "~1216-07", unit: europe.chalkida, owner: eu.venice, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  # 1217
+  - {t: "~1217-07", unit: europe.passau, owner: eu.hre, note: "巴伐利亞的帝國直屬城市與家族諸領分立。Benno Hubensteiner《巴伐利亞史》帝國城市與維特爾斯巴赫段。曼海姆格表示萊茵普法爾茨附近的權力中心。約略日期僅作時間軸定位。"}
+  # 1219
+  - {t: "1219-06-15", unit: europe.tallinn, owner: eu.danish-estonia, event: eu.1219-lyndanisse}
+  - {t: "1219-06-15", unit: europe.narva, owner: eu.danish-estonia, event: eu.1219-lyndanisse}
+  # 1220
+  - {t: "~1220-07", unit: europe.ancona, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  - {t: "~1220-07", unit: europe.urbino, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  - {t: "~1220-07", unit: europe.perugia, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  - {t: "~1220-07", unit: europe.spoleto, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  # 1221
+  - {t: "1221-07", unit: europe.nizhny-novgorod, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1224
+  - {t: "1224-08-03", unit: europe.la-rochelle, owner: eu.france, event: eu.1224-la-rochelle}
+  - {t: "1224-12", unit: europe.thessaloniki, owner: eu.epirus-medieval, event: eu.1224-thessalonica-epirus}
+  - {t: "1224-12", unit: europe.larissa, owner: eu.epirus-medieval, event: eu.1224-thessalonica-epirus}
+  # 1227
+  - {t: "1227-02", unit: europe.kuressaare, owner: eu.livonia, event: eu.1227-saaremaa}
+  - {t: "1227-02", unit: europe.tartu, owner: eu.livonia, event: eu.1227-saaremaa}
+  - {t: "1227-02", unit: europe.jelgava, owner: eu.livonia, event: eu.1227-saaremaa}
+  - {t: "1227-02", unit: europe.ventspils, owner: eu.livonia, event: eu.1227-saaremaa}
+  - {t: "1227-02", unit: europe.daugavpils, owner: eu.livonia, event: eu.1227-saaremaa}
+  - {t: "1227-02", unit: europe.valmiera, owner: eu.livonia, event: eu.1227-saaremaa}
+  # 1229
+  - {t: "1229-02-18", unit: europe.jerusalem, owner: eu.jerusalem, event: eu.1229-jerusalem-frederick}
+  - {t: "1229-04-12", unit: europe.beziers, owner: eu.france, event: eu.1229-meaux-paris}
+  - {t: "~1229-07", unit: europe.tunis, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "~1229-07", unit: europe.qairouan, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "~1229-07", unit: europe.gabes, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "~1229-07", unit: europe.constantine, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "~1229-07", unit: europe.tripoli, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "~1229-07", unit: europe.surt, owner: eu.hafsid, note: "哈夫斯王朝在突尼斯自主。伊本·赫勒敦《柏柏爾史》阿布·札卡里亞段；Abun-Nasr《馬格里布史》哈夫斯獨立段。約略日期僅作時間軸定位。"}
+  - {t: "1229-12", unit: europe.palma, owner: eu.aragon, event: eu.1229-mallorca}
+  # 1230
+  - {t: "1230-03-09", unit: europe.bitola, owner: eu.bulgaria-second, event: eu.1230-klokotnitsa}
+  - {t: "1230-03-09", unit: europe.vlore, owner: eu.bulgaria-second, event: eu.1230-klokotnitsa}
+  - {t: "1230-03-09", unit: europe.durres, owner: eu.bulgaria-second, event: eu.1230-klokotnitsa}
+  - {t: "~1230-04", unit: europe.thessaloniki, owner: eu.thessalonica-greek, event: eu.1230-klokotnitsa}
+  - {t: "~1230-04", unit: europe.larissa, owner: eu.thessalonica-greek, event: eu.1230-klokotnitsa}
+  - {t: "~1230-07", unit: europe.merida, owner: eu.castile, note: "萊昂軍占領梅里達與巴達霍斯。盧卡斯·德·圖伊《世界編年史》阿方索九世南征段。約略日期僅作時間軸定位。"}
+  - {t: "~1230-07", unit: europe.badajoz, owner: eu.castile, note: "萊昂軍占領梅里達與巴達霍斯。盧卡斯·德·圖伊《世界編年史》阿方索九世南征段。約略日期僅作時間軸定位。"}
+  - {t: "~1230-07", unit: europe.berlin, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "~1230-07", unit: europe.west-berlin, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "~1230-07", unit: europe.neuruppin, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "1230-09-24", unit: europe.santiago-de-compostela, owner: eu.castile, event: eu.1230-castile-leon-permanent}
+  - {t: "1230-09-24", unit: europe.oviedo, owner: eu.castile, event: eu.1230-castile-leon-permanent}
+  - {t: "1230-09-24", unit: europe.leon, owner: eu.castile, event: eu.1230-castile-leon-permanent}
+  - {t: "1230-09-24", unit: europe.salamanca, owner: eu.castile, event: eu.1230-castile-leon-permanent}
+  # 1231
+  - {t: "~1231-07", unit: europe.torun, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  # 1235
+  - {t: "~1235-07", unit: europe.galway, owner: eu.burke-connacht, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  - {t: "1235-08", unit: europe.braunschweig, owner: eu.brunswick, note: "布倫瑞克－呂訥堡取得公國地位。腓特烈二世《布倫瑞克－呂訥堡授封文書》1235 年。"}
+  - {t: "1235-08", unit: europe.luneburg, owner: eu.brunswick, note: "布倫瑞克－呂訥堡取得公國地位。腓特烈二世《布倫瑞克－呂訥堡授封文書》1235 年。"}
+  - {t: "1235-08", unit: europe.hanover, owner: eu.brunswick, note: "布倫瑞克－呂訥堡取得公國地位。腓特烈二世《布倫瑞克－呂訥堡授封文書》1235 年。"}
+  # 1236
+  - {t: "1236-06-29", unit: europe.cordoba, owner: eu.castile, event: eu.1236-cordoba}
+  - {t: "1236-06-29", unit: europe.linares, owner: eu.castile, event: eu.1236-cordoba}
+  - {t: "~1236-07", unit: europe.tlemcen, owner: eu.zayyanid, note: "宰揚王朝以特萊姆森為中心。伊本·赫勒敦《柏柏爾史》宰揚王朝開創段。約略日期僅作時間軸定位。"}
+  - {t: "~1236-07", unit: europe.oran, owner: eu.zayyanid, note: "宰揚王朝以特萊姆森為中心。伊本·赫勒敦《柏柏爾史》宰揚王朝開創段。約略日期僅作時間軸定位。"}
+  - {t: "~1236-07", unit: europe.algiers, owner: eu.zayyanid, note: "宰揚王朝以特萊姆森為中心。伊本·赫勒敦《柏柏爾史》宰揚王朝開創段。約略日期僅作時間軸定位。"}
+  - {t: "~1236-07", unit: europe.vilnius, owner: eu.lithuania, event: eu.1236-lithuania-formed}
+  - {t: "~1236-07", unit: europe.kaunas, owner: eu.lithuania, event: eu.1236-lithuania-formed}
+  - {t: "~1236-07", unit: europe.siauliai, owner: eu.lithuania, event: eu.1236-lithuania-formed}
+  - {t: "~1236-07", unit: europe.salzwedel, owner: eu.prussia, note: "布蘭登堡的主要地區再次換王家。《菲爾斯滕瓦爾德條約》1373 年；《布蘭登堡地籍》1375 年。科特布斯分兩次取得，格取 1445 年首段。"}
+  - {t: "~1236-11", unit: europe.samara, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "~1236-11", unit: europe.kazan, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "~1236-11", unit: europe.ulyanovsk, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  # 1237
+  - {t: "1237-07", unit: europe.elblag, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  - {t: "1237-12", unit: europe.saratov, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "1237-12", unit: europe.volgograd, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "1237-12", unit: europe.astrakhan, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "1237-12", unit: europe.rostov, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  - {t: "1237-12", unit: europe.voronezh, owner: eu.golden-horde, event: eu.1237-mongol-eastern-europe}
+  # 1238
+  - {t: "~1238-05", unit: europe.granada, owner: eu.granada, event: eu.1238-nasrid-granada}
+  - {t: "~1238-05", unit: europe.malaga, owner: eu.granada, event: eu.1238-nasrid-granada}
+  - {t: "~1238-05", unit: europe.almeria, owner: eu.granada, event: eu.1238-nasrid-granada}
+  - {t: "1238-09-28", unit: europe.valencia, owner: eu.aragon, event: eu.1238-valencia-aragon}
+  # 1239
+  - {t: "~1239-07", unit: europe.split, owner: eu.split-commune, note: "拉古薩獲得自行治理的權利。《維謝格拉德協議》1358 年 6 月 27 日。"}
+  # 1240
+  - {t: "~1240-07", unit: europe.brest-belarus, owner: eu.galicia-volhynia, event: eu.1236-lithuania-formed}
+  - {t: "~1240-07", unit: europe.pinsk, owner: eu.galicia-volhynia, event: eu.1236-lithuania-formed}
+  - {t: "~1240-07", unit: europe.kharkiv, owner: null, event: eu.1441-horde-fragmentation}
+  # 1243
+  - {t: "~1243-07", unit: europe.albacete, owner: eu.castile, note: "卡斯提亞前線向拉曼查移動。Julio González《卡斯提亞的阿方索八世》卡拉特拉瓦邊境段。格範圍過大，征服前後代表多個聚落。約略日期僅作時間軸定位。"}
+  # 1244
+  - {t: "1244-08-23", unit: europe.jerusalem, owner: eu.ayyubid, event: eu.1244-jerusalem-khwarazm}
+  # 1245
+  - {t: "1245-11", unit: europe.regensburg, owner: eu.hre, note: "巴伐利亞的帝國直屬城市與家族諸領分立。Benno Hubensteiner《巴伐利亞史》帝國城市與維特爾斯巴赫段。曼海姆格表示萊茵普法爾茨附近的權力中心。約略日期僅作時間軸定位。"}
+  # 1246
+  - {t: "1246-12", unit: europe.thessaloniki, owner: eu.east-rome, note: "尼西亞接收塞薩洛尼基。喬治·阿克羅波利特斯《歷史》約翰三世進入塞薩洛尼基段。色薩利反覆拉鋸，伊庇魯斯本地諸侯後來逐步在當地立足。"}
+  # 1247
+  - {t: "~1247-07", unit: europe.tver, owner: eu.vladimir, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1248
+  - {t: "~1248-07", unit: europe.fez, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  - {t: "1248-11-23", unit: europe.seville, owner: eu.castile, event: eu.1248-seville}
+  - {t: "1248-11-23", unit: europe.huelva, owner: eu.castile, event: eu.1248-seville}
+  # 1249
+  - {t: "1249-03", unit: europe.faro, owner: eu.portugal, note: "葡萄牙取得法魯。《葡萄牙七王編年史》阿方索三世法魯段；《巴達霍斯條約》1267 年邊界條款。"}
+  # 1250
+  - {t: "1250-05-02", unit: europe.cairo, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.alexandria, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.el-alamein, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.matruh, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.suez, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.el-arish, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.asyut, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.luxor, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.aswan, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.banghazi, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.tubruq, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.gaza-city, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "1250-05-02", unit: europe.al-aqabah, owner: eu.mamluk, event: eu.1250-mamluks}
+  - {t: "~1250-07", unit: europe.muineachan, owner: eu.oriel, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.frankfurt-an-der-oder, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "~1250-07", unit: europe.prenzlau, owner: eu.prussia, event: eu.1157-brandenburg}
+  - {t: "~1250-07", unit: europe.stuttgart, owner: eu.wurttemberg, note: "符騰堡家族在內卡河立足。Gerhard Raff《符騰堡家族》早期領地段。取控制史圖的十三世紀中期。"}
+  - {t: "~1250-07", unit: europe.hrodna, owner: eu.lithuania, event: eu.1236-lithuania-formed}
+  - {t: "~1250-07", unit: europe.turku, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.mariehamn, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.helsinki, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.tampere, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.vaasa, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1250-07", unit: europe.larissa, owner: eu.epirus-medieval, note: "尼西亞接收塞薩洛尼基。喬治·阿克羅波利特斯《歷史》約翰三世進入塞薩洛尼基段。色薩利反覆拉鋸，伊庇魯斯本地諸侯後來逐步在當地立足。"}
+  # 1252
+  - {t: "~1252-07", unit: europe.klaipeda, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  # 1255
+  - {t: "~1255-07", unit: europe.kaliningrad, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  - {t: "~1255-07", unit: europe.chernyakhovsk, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  # 1257
+  - {t: "~1257-07", unit: europe.gorzow-wielkopolski, owner: eu.prussia, note: "布蘭登堡的主要地區再次換王家。《菲爾斯滕瓦爾德條約》1373 年；《布蘭登堡地籍》1375 年。科特布斯分兩次取得，格取 1445 年首段。"}
+  # 1258
+  - {t: "1258-02-10", unit: europe.baghdad, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.basra, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.al-qaim, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.erzurum, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.van, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.yerevan, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "1258-02-10", unit: europe.diyarbakir, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "~1258-07", unit: europe.cagliari, owner: eu.florence-pisa, note: "亞拉岡在薩丁尼亞建立統治。拉蒙·蒙塔內爾《編年史》薩丁尼亞遠征段；Bisson《中世紀亞拉岡王權》薩丁尼亞段。卡利亞里舊法官國在征服前由比薩勢力為主，卡利亞里格以舊政權前後銜接待補。約略日期僅作時間軸定位。"}
+  # 1260
+  - {t: "~1260-07", unit: europe.dayr-az-zawr, owner: eu.ilkhanate, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.brasov, owner: eu.hungary, note: "匈牙利加強統管布拉索夫一帶。匈牙利《特蘭西瓦尼亞文書集》十三世紀布拉索夫條。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.simferopol, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.mariupol, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.kherson, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.odessa, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.tiraspol, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1260-07", unit: europe.izmayil, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "1260-09-03", unit: europe.damascus, owner: eu.mamluk, event: eu.1260-ain-jalut}
+  - {t: "1260-09-03", unit: europe.amman, owner: eu.mamluk, event: eu.1260-ain-jalut}
+  - {t: "1260-09-03", unit: europe.aleppo, owner: eu.mamluk, event: eu.1260-ain-jalut}
+  - {t: "1260-09-03", unit: europe.jerusalem, owner: eu.mamluk, event: eu.1260-ain-jalut}
+  # 1261
+  - {t: "1261-07-25", unit: europe.edirne, owner: eu.east-rome, event: eu.1261-constantinople-recovered}
+  - {t: "1261-07-25", unit: europe.istanbul, owner: eu.east-rome, event: eu.1261-constantinople-recovered}
+  - {t: "1261-07-25", unit: europe.canakkale, owner: eu.east-rome, event: eu.1261-constantinople-recovered}
+  # 1262
+  - {t: "1262-07", unit: europe.mosul, owner: eu.ilkhanate, event: eu.1258-baghdad-mongols}
+  - {t: "~1262-07", unit: europe.sparti, owner: eu.east-rome, note: "拜占庭接收摩里亞的堡壘。《摩里亞編年史》關於佩拉戈尼亞之後的交堡段。伯羅奔尼撒各城分次移交。約略日期僅作時間軸定位。"}
+  - {t: "~1262-07", unit: europe.verona, owner: eu.verona-scaliger, note: "斯卡拉家控制維洛納。帕多瓦的羅蘭迪諾《特雷維索邊區編年史》埃澤利諾死後段；G. M. Varanini《維洛納史》斯卡拉時代。貝加莫多次易手，十三與十四世紀有本地自治、維斯孔蒂等支配者，另依地圖細化。約略日期僅作時間軸定位。"}
+  # 1264
+  - {t: "1264-02", unit: europe.ferrara, owner: eu.ferrara, note: "費拉拉與曼圖亞由各自的城市家族掌權。里科巴爾多《費拉拉編年史》；《曼圖亞編年紀》1328 年條。約略日期僅作時間軸定位。"}
+  - {t: "~1264-07", unit: europe.reykjavik, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1264-07", unit: europe.isafjor-ur, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1264-07", unit: europe.akureyri, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1264-07", unit: europe.egilssta-ir, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1264-07", unit: europe.eisenach, owner: eu.saxony, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  # 1266
+  - {t: "1266-02-02", unit: europe.murcia, owner: eu.castile, event: eu.1266-murcia-aragon}
+  - {t: "1266-02-02", unit: europe.alicante, owner: eu.castile, event: eu.1266-murcia-aragon}
+  - {t: "1266-07-02", unit: europe.douglas, owner: eu.scotland, note: "伯斯條約移交西方群島。《伯斯條約》1266 年 7 月 2 日。"}
+  - {t: "1266-07-02", unit: europe.stornoway, owner: eu.scotland, note: "伯斯條約移交西方群島。《伯斯條約》1266 年 7 月 2 日。"}
+  # 1267
+  - {t: "~1267-07", unit: europe.kerkira, owner: eu.angevin-corfu, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  # 1268
+  - {t: "1268-05-18", unit: europe.antakya, owner: eu.mamluk, event: eu.1268-antioch-falls}
+  # 1269
+  - {t: "~1269-09", unit: europe.marrakesh, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  - {t: "~1269-09", unit: europe.rabat, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  - {t: "~1269-09", unit: europe.tangier, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  - {t: "~1269-09", unit: europe.agadir, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  # 1270
+  - {t: "~1270-07", unit: europe.dnipro, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1270-07", unit: europe.zaporizhzhya, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1270-07", unit: europe.donetsk, owner: eu.golden-horde, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  # 1271
+  - {t: "1271-08-25", unit: europe.toulouse, owner: eu.france, event: eu.1271-toulouse-incorporated}
+  # 1272
+  - {t: "~1272-07", unit: europe.limerick, owner: eu.ireland-lordship, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  - {t: "~1272-07", unit: europe.sassari, owner: eu.sassari-commune, note: "亞拉岡在薩丁尼亞建立統治。拉蒙·蒙塔內爾《編年史》薩丁尼亞遠征段；Bisson《中世紀亞拉岡王權》薩丁尼亞段。卡利亞里舊法官國在征服前由比薩勢力為主，卡利亞里格以舊政權前後銜接待補。約略日期僅作時間軸定位。"}
+  # 1274
+  - {t: "1274-01", unit: europe.carpentras, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  # 1275
+  - {t: "~1275-07", unit: europe.algeciras, owner: eu.marinid, note: "馬林王朝逐步接管摩洛哥。伊本·阿比·扎爾《芬芳的花園》馬林征服段。約略日期僅作時間軸定位。"}
+  # 1278
+  - {t: "1278-06", unit: europe.ravenna, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  # 1282
+  - {t: "1282-03-30", unit: europe.naples, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.l-aquila, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.benevento, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.campobasso, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.foggia, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.bari, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.lecce, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-03-30", unit: europe.catanzaro, owner: eu.naples, event: eu.1282-sicilian-vespers}
+  - {t: "1282-10", unit: europe.skopje, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-10", unit: europe.bitola, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-10", unit: europe.nis, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-10", unit: europe.pec, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-10", unit: europe.pristina, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-10", unit: europe.prizren, owner: eu.serbia-medieval, event: eu.1282-serbian-expansion}
+  - {t: "1282-12", unit: europe.graz, owner: eu.austria, event: eu.1278-marchfeld}
+  - {t: "1282-12", unit: europe.klagenfurt, owner: eu.austria, event: eu.1278-marchfeld}
+  - {t: "1282-12", unit: europe.ljubljana, owner: eu.austria, event: eu.1278-marchfeld}
+  # 1283
+  - {t: "1283-06", unit: europe.caernarfon, owner: eu.england, event: eu.1282-wales}
+  - {t: "1283-06", unit: europe.aberystwyth, owner: eu.england, event: eu.1282-wales}
+  - {t: "1283-06", unit: europe.swansea, owner: eu.england, event: eu.1282-wales}
+  - {t: "~1283-07", unit: europe.moscow, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1284
+  - {t: "~1284-07", unit: europe.bastia, owner: eu.genoa, event: eu.1130-italian-communes}
+  # 1285
+  - {t: "~1285-07", unit: europe.tver, owner: eu.tver, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1285-07", unit: europe.lausanne, owner: eu.savoy, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  # 1289
+  - {t: "1289-04-26", unit: europe.tarabulus, owner: eu.mamluk, event: eu.1289-tripoli-falls}
+  - {t: "~1289-07", unit: europe.modena, owner: eu.ferrara, note: "費拉拉與曼圖亞由各自的城市家族掌權。里科巴爾多《費拉拉編年史》；《曼圖亞編年紀》1328 年條。約略日期僅作時間軸定位。"}
+  # 1291
+  - {t: "1291-05-18", unit: europe.haifa, owner: eu.mamluk, event: eu.1291-acre-falls}
+  # 1300
+  - {t: "~1300-07", unit: europe.tromso, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1300-07", unit: europe.hammerfest, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1300-07", unit: europe.ostersund, owner: eu.norway, event: eu.1262-iceland-norway}
+  - {t: "~1300-07", unit: europe.tula, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1304
+  - {t: "1304-07", unit: europe.hios, owner: eu.genoa, note: "熱那亞在黑海取得港口據點。《寧法永條約》1261 年；Michel Balard《熱那亞的羅馬尼亞》黑海商站段。刻赤格只代表黑海港口帶，不等於整個刻赤半島。約略日期僅作時間軸定位。"}
+  # 1308
+  - {t: "~1308-07", unit: europe.konya, owner: eu.karaman, note: "安納托利亞地方侯國興起。Claude Cahen《前鄂圖曼土耳其》羅姆末期及侯國章；《鄂圖曼帝國史》Halil İnalcık 早期諸侯國段。約略日期僅作時間軸定位。"}
+  - {t: "~1308-07", unit: europe.antalya, owner: eu.karaman, note: "安納托利亞地方侯國興起。Claude Cahen《前鄂圖曼土耳其》羅姆末期及侯國章；《鄂圖曼帝國史》Halil İnalcık 早期諸侯國段。約略日期僅作時間軸定位。"}
+  - {t: "1308-11", unit: europe.gdansk, owner: eu.teutonic, event: eu.1308-gdansk}
+  # 1309
+  - {t: "~1309-07", unit: europe.kastamonu, owner: eu.candar, note: "安納托利亞地方侯國興起。Claude Cahen《前鄂圖曼土耳其》羅姆末期及侯國章；《鄂圖曼帝國史》Halil İnalcık 早期諸侯國段。約略日期僅作時間軸定位。"}
+  - {t: "1309-09-12", unit: europe.gibraltar, owner: eu.castile, note: "卡斯提亞首次取得直布羅陀。《斐迪南四世編年史》直布羅陀段。"}
+  # 1310
+  - {t: "~1310-08", unit: europe.rodos, owner: eu.hospital, event: eu.1306-rhodes-hospital}
+  # 1312
+  - {t: "1312-04", unit: europe.lyon, owner: eu.france, note: "里昂接受法王保護並移交。《維埃納條約》1312 年里昂權利段；里昂市檔案館 1307 年文書。約略日期僅作時間軸定位。"}
+  # 1314
+  - {t: "1314-11", unit: europe.troyes, owner: eu.france, note: "布盧瓦與香檳分開治理。Theodore Evergates《香檳的貴族》布盧瓦－香檳家族段。布盧瓦到 1397 年才賣給奧爾良公爵；香檳自與未來法王結婚後逐步轉入共同治理。約略日期僅作時間軸定位。"}
+  # 1318
+  - {t: "~1318-07", unit: europe.kerch, owner: eu.genoa, note: "熱那亞在黑海取得港口據點。《寧法永條約》1261 年；Michel Balard《熱那亞的羅馬尼亞》黑海商站段。刻赤格只代表黑海港口帶，不等於整個刻赤半島。約略日期僅作時間軸定位。"}
+  # 1320
+  - {t: "~1320-07", unit: europe.arcadia, owner: eu.east-rome, note: "拜占庭接收摩里亞的堡壘。《摩里亞編年史》關於佩拉戈尼亞之後的交堡段。伯羅奔尼撒各城分次移交。約略日期僅作時間軸定位。"}
+  - {t: "~1320-07", unit: europe.polatsk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1320-07", unit: europe.minsk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1320-07", unit: europe.mahilyow, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1320-07", unit: europe.pinsk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1320-07", unit: europe.brest-belarus, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  # 1323
+  - {t: "~1323-07", unit: europe.joensuu, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1323-07", unit: europe.lappeenranta, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1323-07", unit: europe.oulu, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "1323-08-12", unit: europe.vyborg, owner: eu.sweden, event: eu.1323-noteborg}
+  - {t: "1323-08-12", unit: europe.svetogorsk, owner: eu.sweden, event: eu.1323-noteborg}
+  - {t: "1323-08-12", unit: europe.petrozavodsk, owner: eu.novgorod, event: eu.1323-noteborg}
+  - {t: "1323-08-12", unit: europe.kem, owner: eu.novgorod, event: eu.1323-noteborg}
+  # 1324
+  - {t: "~1324-07", unit: europe.mulhouse, owner: eu.austria, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  - {t: "~1324-07", unit: europe.cagliari, owner: eu.aragon, note: "亞拉岡在薩丁尼亞建立統治。拉蒙·蒙塔內爾《編年史》薩丁尼亞遠征段；Bisson《中世紀亞拉岡王權》薩丁尼亞段。卡利亞里舊法官國在征服前由比薩勢力為主，卡利亞里格以舊政權前後銜接待補。約略日期僅作時間軸定位。"}
+  - {t: "~1324-07", unit: europe.sassari, owner: eu.aragon, note: "亞拉岡在薩丁尼亞建立統治。拉蒙·蒙塔內爾《編年史》薩丁尼亞遠征段；Bisson《中世紀亞拉岡王權》薩丁尼亞段。卡利亞里舊法官國在征服前由比薩勢力為主，卡利亞里格以舊政權前後銜接待補。約略日期僅作時間軸定位。"}
+  # 1326
+  - {t: "1326-04-06", unit: europe.bursa, owner: eu.ottoman, event: eu.1326-bursa}
+  - {t: "1326-04-06", unit: europe.eskisehir, owner: eu.ottoman, event: eu.1326-bursa}
+  # 1327
+  - {t: "~1327-07", unit: europe.opole, owner: eu.bohemia, note: "西里西亞諸公逐步加入波希米亞王冠。《特倫欽條約》1335 年；《納姆斯勞條約》1348 年。克羅斯諾末期歸波希米亞王冠下的西里西亞，地方仍由皮雅斯特系王公治理。約略日期僅作時間軸定位。"}
+  - {t: "~1327-12", unit: europe.clermont-ferrand, owner: eu.bourbon, note: "阿基坦內陸由地方領主管理。Jean Richard《法蘭西封建制度》西南封臣段；Jean-Marie de La Mure《波旁公爵史》克萊蒙段。克萊蒙格涵蓋奧弗涅多方領土，1327 取波旁公爵升格後近似。"}
+  # 1328
+  - {t: "~1328-07", unit: europe.vladimir, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1328-07", unit: europe.yaroslavl, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1328-07", unit: europe.kostroma, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "1328-08", unit: europe.mantua, owner: eu.mantua, note: "費拉拉與曼圖亞由各自的城市家族掌權。里科巴爾多《費拉拉編年史》；《曼圖亞編年紀》1328 年條。約略日期僅作時間軸定位。"}
+  - {t: "1328-11", unit: europe.kilkenny, owner: eu.ormond, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  # 1329
+  - {t: "~1329-07", unit: europe.gorlitz, owner: eu.bohemia, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "~1329-07", unit: europe.zary, owner: eu.bohemia, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "1329-08", unit: europe.limerick, owner: eu.desmond, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  - {t: "1329-08", unit: europe.hios, owner: eu.east-rome, note: "熱那亞在黑海取得港口據點。《寧法永條約》1261 年；Michel Balard《熱那亞的羅馬尼亞》黑海商站段。刻赤格只代表黑海港口帶，不等於整個刻赤半島。約略日期僅作時間軸定位。"}
+  # 1330
+  - {t: "~1330-07", unit: europe.umea, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1330-07", unit: europe.lulea, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "~1330-07", unit: europe.kiruna, owner: eu.sweden, note: "瑞典王權沿波羅的海向東與北延伸。《埃里克編年史》芬蘭遠征與新堡段；Philip Line《瑞典王國的形成》東境段。芬蘭內陸、拉普蘭與北岸色塊涵蓋地方社群及徵稅範圍，邊界低信心。約略日期僅作時間軸定位。"}
+  - {t: "1330-11-09", unit: europe.craiova, owner: eu.wallachia, note: "瓦拉幾亞在波薩達擊退匈牙利。《匈牙利彩繪編年史》查理一世瓦拉幾亞遠征段。戰場確址不明，採喀爾巴阡南麓示意。"}
+  - {t: "1330-11-09", unit: europe.bucharest, owner: eu.wallachia, note: "瓦拉幾亞在波薩達擊退匈牙利。《匈牙利彩繪編年史》查理一世瓦拉幾亞遠征段。戰場確址不明，採喀爾巴阡南麓示意。"}
+  - {t: "1330-11-09", unit: europe.braila, owner: eu.wallachia, note: "瓦拉幾亞在波薩達擊退匈牙利。《匈牙利彩繪編年史》查理一世瓦拉幾亞遠征段。戰場確址不明，採喀爾巴阡南麓示意。"}
+  # 1331
+  - {t: "1331-07", unit: europe.pula, owner: eu.venice, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  # 1332
+  - {t: "~1332-07", unit: europe.bergamo, owner: eu.verona-scaliger, note: "斯卡拉家控制維洛納。帕多瓦的羅蘭迪諾《特雷維索邊區編年史》埃澤利諾死後段；G. M. Varanini《維洛納史》斯卡拉時代。貝加莫多次易手，十三與十四世紀有本地自治、維斯孔蒂等支配者，另依地圖細化。約略日期僅作時間軸定位。"}
+  - {t: "~1332-08", unit: europe.bergamo, owner: eu.milan, note: "威尼斯在義大利北部取得陸上領地。弗拉維奧·比翁多《義大利圖志》威尼斯陸地領域段；Michael Knapton〈威尼斯陸地領地〉。約略日期僅作時間軸定位。"}
+  - {t: "1332-11", unit: europe.luzern, owner: eu.swiss, note: "瑞士山谷同盟接納鄰近城市。瑞士《聯邦憲章》1332、1351、1353 年盟約。約略日期僅作時間軸定位。"}
+  # 1333
+  - {t: "1333-06-17", unit: europe.gibraltar, owner: eu.marinid, note: "直布羅陀由穆斯林聯軍收復。《阿方索十一世大編年史》1333 年直布羅陀圍城段。後由馬林方面交予格拉納達；採 1374 年。"}
+  - {t: "~1333-07", unit: europe.galway, owner: eu.clanricarde, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  # 1334
+  - {t: "~1334-07", unit: europe.grosseto, owner: eu.siena, event: eu.1130-italian-communes}
+  # 1335
+  - {t: "~1335-07", unit: europe.como, owner: eu.milan, note: "維斯孔蒂家在米蘭及鄰近城市掌權。加爾瓦諾·菲亞馬《米蘭編年史》維斯孔蒂段；《米蘭公國史》Jane Black 維斯孔蒂權力駁議。約略日期僅作時間軸定位。"}
+  - {t: "~1335-07", unit: europe.novara, owner: eu.milan, note: "維斯孔蒂家在米蘭及鄰近城市掌權。加爾瓦諾·菲亞馬《米蘭編年史》維斯孔蒂段；《米蘭公國史》Jane Black 維斯孔蒂權力駁議。約略日期僅作時間軸定位。"}
+  - {t: "~1335-07", unit: europe.cremona, owner: eu.milan, note: "維斯孔蒂家在米蘭及鄰近城市掌權。加爾瓦諾·菲亞馬《米蘭編年史》維斯孔蒂段；《米蘭公國史》Jane Black 維斯孔蒂權力駁議。約略日期僅作時間軸定位。"}
+  - {t: "1335-11", unit: europe.wroclaw, owner: eu.bohemia, note: "西里西亞諸公逐步加入波希米亞王冠。《特倫欽條約》1335 年；《納姆斯勞條約》1348 年。克羅斯諾末期歸波希米亞王冠下的西里西亞，地方仍由皮雅斯特系王公治理。約略日期僅作時間軸定位。"}
+  # 1337
+  - {t: "~1337-07", unit: europe.izmit, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  # 1340
+  - {t: "~1340-07", unit: europe.dayr-az-zawr, owner: eu.jabrid, note: "阿尤布王朝接管阿勒坡。伊本·阿西爾《歷史大全》阿勒坡易主段。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.baghdad, owner: eu.jabrid, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1340-07", unit: europe.basra, owner: eu.jabrid, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1340-07", unit: europe.mosul, owner: eu.jabrid, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1340-07", unit: europe.al-qaim, owner: eu.jabrid, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1340-07", unit: europe.bellinzona, owner: eu.milan, note: "維斯孔蒂家在米蘭及鄰近城市掌權。加爾瓦諾·菲亞馬《米蘭編年史》維斯孔蒂段；《米蘭公國史》Jane Black 維斯孔蒂權力駁議。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.lutsk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.erzurum, owner: eu.jabrid, note: "兩河上游的地方勢力承接伊兒汗領域。Wing《札剌亦兒王朝》汗國解體章；John Woods《白羊王朝》迪亞巴克爾地方政權段。地方領地交疊；凡城、埃爾祖魯姆和底格里斯上游先後由不同支派掌控。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.van, owner: eu.jabrid, note: "兩河上游的地方勢力承接伊兒汗領域。Wing《札剌亦兒王朝》汗國解體章；John Woods《白羊王朝》迪亞巴克爾地方政權段。地方領地交疊；凡城、埃爾祖魯姆和底格里斯上游先後由不同支派掌控。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.yerevan, owner: eu.jabrid, note: "兩河上游的地方勢力承接伊兒汗領域。Wing《札剌亦兒王朝》汗國解體章；John Woods《白羊王朝》迪亞巴克爾地方政權段。地方領地交疊；凡城、埃爾祖魯姆和底格里斯上游先後由不同支派掌控。約略日期僅作時間軸定位。"}
+  - {t: "~1340-07", unit: europe.diyarbakir, owner: eu.jabrid, note: "兩河上游的地方勢力承接伊兒汗領域。Wing《札剌亦兒王朝》汗國解體章；John Woods《白羊王朝》迪亞巴克爾地方政權段。地方領地交疊；凡城、埃爾祖魯姆和底格里斯上游先後由不同支派掌控。約略日期僅作時間軸定位。"}
+  # 1341
+  - {t: "1341-07", unit: europe.nizhny-novgorod, owner: eu.muscovy-nizhny, note: "特維爾王公擴大東北羅斯的影響。《羅戈日編年記》特維爾的米哈伊爾晚期諸條。下諾夫哥羅德－蘇茲達爾 1341 年由新公爵取得；1392 年莫斯科接管。"}
+  # 1344
+  - {t: "1344-03-26", unit: europe.algeciras, owner: eu.castile, event: eu.1344-algeciras}
+  # 1345
+  - {t: "~1345-07", unit: europe.belfast, owner: eu.clandeboye, note: "愛爾蘭各地政權重組。Clare Downham《中世紀愛爾蘭》征服與邊區各章；英格蘭《特許卷宗日曆》1329、1338 年冊。戈爾韋城的王家自治與腹地支系有別；以接縫採克蘭里卡德，保留爭議。約略日期僅作時間軸定位。"}
+  # 1346
+  - {t: "1346-04-16", unit: europe.larissa, owner: eu.serbia-medieval, event: eu.1346-serbian-empire}
+  - {t: "1346-04-16", unit: europe.ioanina, owner: eu.serbia-medieval, event: eu.1346-serbian-empire}
+  - {t: "1346-04-16", unit: europe.vlore, owner: eu.serbia-medieval, event: eu.1346-serbian-empire}
+  - {t: "1346-04-16", unit: europe.durres, owner: eu.serbia-medieval, event: eu.1346-serbian-empire}
+  - {t: "1346-04-16", unit: europe.shkoder, owner: eu.serbia-medieval, event: eu.1346-serbian-empire}
+  - {t: "~1346-07", unit: europe.parma, owner: eu.milan, note: "維斯孔蒂家在米蘭及鄰近城市掌權。加爾瓦諾·菲亞馬《米蘭編年史》維斯孔蒂段；《米蘭公國史》Jane Black 維斯孔蒂權力駁議。約略日期僅作時間軸定位。"}
+  - {t: "1346-08-29", unit: europe.tallinn, owner: eu.livonia, note: "丹麥將愛沙尼亞北部交出。《丹麥文書集》1346 年北愛沙尼亞出售文書。"}
+  - {t: "1346-08-29", unit: europe.narva, owner: eu.livonia, note: "丹麥將愛沙尼亞北部交出。《丹麥文書集》1346 年北愛沙尼亞出售文書。"}
+  - {t: "1346-09", unit: europe.hios, owner: eu.genoa, note: "熱那亞在黑海取得港口據點。《寧法永條約》1261 年；Michel Balard《熱那亞的羅馬尼亞》黑海商站段。刻赤格只代表黑海港口帶，不等於整個刻赤半島。約略日期僅作時間軸定位。"}
+  # 1347
+  - {t: "1347-08-03", unit: europe.calais, owner: eu.england, event: eu.1347-calais}
+  # 1348
+  - {t: "1348-06", unit: europe.avignon, owner: eu.papal, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  - {t: "1348-07", unit: europe.pskov, owner: eu.pskov, note: "諾夫哥羅德承認普斯科夫自治。《普斯科夫第一編年史》博洛托沃段；Janet Martin《中世紀俄羅斯》諾夫哥羅德北方貿易段。約略日期僅作時間軸定位。"}
+  # 1349
+  - {t: "1349-03-30", unit: europe.grenoble, owner: eu.france, note: "多菲內移交法王家。《羅芒條約》1349 年 3 月 30 日。"}
+  - {t: "~1349-07", unit: europe.lviv, owner: eu.poland, note: "波蘭王室取得加利西亞核心。揚科·查恩庫夫《編年史》卡齊米日東部政策段；Paul W. Knoll《波蘭君主國的興起》羅斯遠征章。約略日期僅作時間軸定位。"}
+  - {t: "~1349-07", unit: europe.ternopil, owner: eu.poland, note: "波蘭王室取得加利西亞核心。揚科·查恩庫夫《編年史》卡齊米日東部政策段；Paul W. Knoll《波蘭君主國的興起》羅斯遠征章。約略日期僅作時間軸定位。"}
+  # 1350
+  - {t: "~1350-07", unit: europe.stornoway, owner: eu.isles-lord, note: "群島領主逐步自治。Donald Gregory《西高地與群島史》約翰·伊斯萊段。接縫取群島領主。路易斯島麥克勞德的自治程度另見報告。"}
+  - {t: "~1350-07", unit: europe.archangel, owner: eu.novgorod, note: "諾夫哥羅德承認普斯科夫自治。《普斯科夫第一編年史》博洛托沃段；Janet Martin《中世紀俄羅斯》諾夫哥羅德北方貿易段。約略日期僅作時間軸定位。"}
+  - {t: "~1350-07", unit: europe.syktyvkar, owner: eu.novgorod, note: "諾夫哥羅德承認普斯科夫自治。《普斯科夫第一編年史》博洛托沃段；Janet Martin《中世紀俄羅斯》諾夫哥羅德北方貿易段。約略日期僅作時間軸定位。"}
+  # 1351
+  - {t: "1351-05", unit: europe.zurich, owner: eu.swiss, note: "瑞士山谷同盟接納鄰近城市。瑞士《聯邦憲章》1332、1351、1353 年盟約。約略日期僅作時間軸定位。"}
+  # 1352
+  - {t: "~1352-07", unit: europe.adana, owner: eu.ramadan, note: "安納托利亞地方侯國興起。Claude Cahen《前鄂圖曼土耳其》羅姆末期及侯國章；《鄂圖曼帝國史》Halil İnalcık 早期諸侯國段。約略日期僅作時間軸定位。"}
+  # 1353
+  - {t: "1353-03", unit: europe.bern, owner: eu.swiss, note: "瑞士山谷同盟接納鄰近城市。瑞士《聯邦憲章》1332、1351、1353 年盟約。約略日期僅作時間軸定位。"}
+  - {t: "~1353-07", unit: europe.olsztyn, owner: eu.teutonic, event: eu.1231-teutonic-prussia}
+  # 1354
+  - {t: "1354-03-02", unit: europe.canakkale, owner: eu.ottoman, event: eu.1354-gallipoli}
+  # 1355
+  - {t: "1355-07", unit: europe.mitilini, owner: eu.genoa, note: "熱那亞在黑海取得港口據點。《寧法永條約》1261 年；Michel Balard《熱那亞的羅馬尼亞》黑海商站段。刻赤格只代表黑海港口帶，不等於整個刻赤半島。約略日期僅作時間軸定位。"}
+  - {t: "~1355-07", unit: europe.krosno-odrzanskie, owner: eu.bohemia, note: "西里西亞諸公逐步加入波希米亞王冠。《特倫欽條約》1335 年；《納姆斯勞條約》1348 年。克羅斯諾末期歸波希米亞王冠下的西里西亞，地方仍由皮雅斯特系王公治理。約略日期僅作時間軸定位。"}
+  # 1356
+  - {t: "~1356-07", unit: europe.bryansk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  # 1358
+  - {t: "1358-06-27", unit: europe.dubrovnik, owner: eu.ragusa, note: "拉古薩獲得自行治理的權利。《維謝格拉德協議》1358 年 6 月 27 日。"}
+  # 1359
+  - {t: "~1359-07", unit: europe.suceava, owner: eu.moldavia, event: eu.1359-moldavia}
+  - {t: "~1359-07", unit: europe.iasi, owner: eu.moldavia, event: eu.1359-moldavia}
+  # 1360
+  - {t: "1360-05-08", unit: europe.poitier, owner: eu.england, event: eu.1360-bretigny}
+  - {t: "1360-05-08", unit: europe.la-rochelle, owner: eu.england, event: eu.1360-bretigny}
+  - {t: "~1360-07", unit: europe.dnipro, owner: null, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1360-07", unit: europe.zaporizhzhya, owner: null, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  - {t: "~1360-07", unit: europe.donetsk, owner: null, note: "金帳汗國掌握克里米亞腹地和黑海北岸若干據點。Marie Favereau《金帳汗國》黑海貿易、諾蓋、脫脫各段；Michel Balard《熱那亞的羅馬尼亞》克里米亞卷。黑海港口常有地方或熱那亞市政，固定格表示腹地與主要節點；大動亂期間陸續解體。約略日期僅作時間軸定位。"}
+  # 1361
+  - {t: "~1361-07", unit: europe.edirne, owner: eu.ottoman, note: "鄂圖曼掌握阿德里安堡。Elizabeth A. Zachariadou〈阿德里安堡征服前後〉；Patrick Balfour《鄂圖曼諸世紀》穆拉德一世段。阿德里安堡失陷有 1361、1362 與 1369 年等說；另以約 1361 年作圖，日無定論。"}
+  - {t: "~1361-07", unit: europe.burgas, owner: eu.ottoman, note: "鄂圖曼掌握阿德里安堡。Elizabeth A. Zachariadou〈阿德里安堡征服前後〉；Patrick Balfour《鄂圖曼諸世紀》穆拉德一世段。阿德里安堡失陷有 1361、1362 與 1369 年等說；另以約 1361 年作圖，日無定論。"}
+  - {t: "1361-07-27", unit: europe.visby, owner: eu.denmark, note: "瓦爾德馬四世接管哥得蘭。《維斯比編年史》1361 年條；瓦爾德馬四世 1361 年維斯比特許狀。"}
+  - {t: "~1361-08", unit: europe.komotini, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1362
+  - {t: "~1362-09", unit: europe.kyiv, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.uman, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.vinnytsya, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.zhytomyr, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.chernihiv, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.sumy, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.poltava, owner: eu.lithuania, event: eu.1362-blue-waters}
+  - {t: "~1362-09", unit: europe.kamyanets-podilskyy, owner: eu.lithuania, event: eu.1362-blue-waters}
+  # 1363
+  - {t: "1363-01", unit: europe.innsbruck, owner: eu.austria, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  - {t: "1363-01", unit: europe.bolzano, owner: eu.austria, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  # 1366
+  - {t: "1366-03-16", unit: europe.burgos, owner: eu.castile-trastamara, event: eu.1366-montiel-background}
+  - {t: "1366-03-16", unit: europe.santander, owner: eu.castile-trastamara, event: eu.1366-montiel-background}
+  - {t: "1366-03-16", unit: europe.leon, owner: eu.castile-trastamara, event: eu.1366-montiel-background}
+  - {t: "1366-03-16", unit: europe.oviedo, owner: eu.castile-trastamara, event: eu.1366-montiel-background}
+  - {t: "1366-03-16", unit: europe.santiago-de-compostela, owner: eu.castile-trastamara, event: eu.1366-montiel-background}
+  - {t: "1366-08", unit: europe.canakkale, owner: eu.east-rome, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1369
+  - {t: "1369-03-23", unit: europe.santiago-de-compostela, owner: eu.castile, event: eu.1369-montiel}
+  - {t: "1369-03-23", unit: europe.oviedo, owner: eu.castile, event: eu.1369-montiel}
+  - {t: "1369-03-23", unit: europe.leon, owner: eu.castile, event: eu.1369-montiel}
+  - {t: "1369-03-23", unit: europe.santander, owner: eu.castile, event: eu.1369-montiel}
+  - {t: "1369-03-23", unit: europe.burgos, owner: eu.castile, event: eu.1369-montiel}
+  # 1370
+  - {t: "~1370-07", unit: europe.kursk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  # 1372
+  - {t: "1372-09-08", unit: europe.poitier, owner: eu.france, event: eu.1372-french-recovery}
+  - {t: "1372-09-08", unit: europe.la-rochelle, owner: eu.france, event: eu.1372-french-recovery}
+  # 1374
+  - {t: "~1374-07", unit: europe.gibraltar, owner: eu.granada, note: "直布羅陀由穆斯林聯軍收復。《阿方索十一世大編年史》1333 年直布羅陀圍城段。後由馬林方面交予格拉納達；採 1374 年。"}
+  - {t: "1374-10", unit: europe.famagusta, owner: eu.genoa, note: "熱那亞取得法馬古斯塔。《賽普勒斯的萊昂提奧斯·馬凱拉斯編年史》1373–1374 年段。約略日期僅作時間軸定位。"}
+  # 1376
+  - {t: "~1376-07", unit: europe.canakkale, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1382
+  - {t: "~1382-07", unit: europe.derbent, owner: eu.shirvan, note: "喬治亞取得高加索南部城鎮。《喬治亞編年史》塔瑪拉傳。阿布哈茲、伊比利合一以巴格拉特三世交接表示；傑爾賓特格以晚期希爾凡勢力近似。約略日期僅作時間軸定位。"}
+  - {t: "1382-09", unit: europe.trieste, owner: eu.austria, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  # 1383
+  - {t: "~1383-07", unit: europe.ermoupoli, owner: eu.venice, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  - {t: "~1383-07", unit: europe.sofia, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1384
+  - {t: "1384-01-30", unit: europe.arras, owner: eu.burgundy-duchy, event: eu.1384-burgundy-flanders}
+  - {t: "1384-01-30", unit: europe.lille, owner: eu.burgundy-duchy, event: eu.1384-burgundy-flanders}
+  - {t: "1384-01-30", unit: europe.brugge, owner: eu.burgundy-duchy, event: eu.1384-burgundy-flanders}
+  - {t: "1384-01-30", unit: europe.besancon, owner: eu.burgundy-duchy, event: eu.1384-burgundy-flanders}
+  # 1386
+  - {t: "~1386-07", unit: europe.kerkira, owner: eu.venice, note: "威尼斯取得克里特與愛琴海支點。《羅馬尼亞分割條約》1204 年；David Jacoby〈威尼斯在克里特的殖民統治〉。錫羅斯長期由群島公國管領；1383 後威尼斯上位權不等同直轄，終點依接縫。約略日期僅作時間軸定位。"}
+  - {t: "~1386-08", unit: europe.flensburg, owner: eu.schleswig-holstein, note: "石勒蘇益格交地方家族世襲。丹麥《1386 年石勒蘇益格授封文書》；Carsten Jahnke《漢薩史》海峽諸侯段。約略日期僅作時間軸定位。"}
+  - {t: "~1386-08", unit: europe.kiel, owner: eu.schleswig-holstein, note: "石勒蘇益格交地方家族世襲。丹麥《1386 年石勒蘇益格授封文書》；Carsten Jahnke《漢薩史》海峽諸侯段。約略日期僅作時間軸定位。"}
+  # 1387
+  - {t: "1387-04", unit: europe.thessaloniki, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1388
+  - {t: "~1388-09", unit: europe.nice, owner: eu.savoy, note: "尼斯接受薩伏依保護。《尼斯歸附薩伏依文書》1388 年 9 月。約略日期僅作時間軸定位。"}
+  # 1390
+  - {t: "~1390-07", unit: europe.izmir, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  # 1391
+  - {t: "~1391-07", unit: europe.antalya, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  - {t: "~1391-07", unit: europe.ankara, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  - {t: "~1391-07", unit: europe.kayseri, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  - {t: "~1391-07", unit: europe.sivas, owner: eu.ottoman, note: "鄂圖曼接收尼科米底亞。尼基弗魯斯·格里高拉斯《羅馬史》尼科米底亞投降段；Cemal Kafadar《兩個世界之間》鄂圖曼初期段。伊茲密爾格以城區分治近似，帖木兒 1402 年毀拉丁堡，1415 年後鄂圖曼接續。約略日期僅作時間軸定位。"}
+  # 1392
+  - {t: "~1392-07", unit: europe.skopje, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  - {t: "~1392-07", unit: europe.bitola, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  - {t: "1392-07", unit: europe.nizhny-novgorod, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  - {t: "~1392-07", unit: europe.chernivtsi, owner: eu.moldavia, event: eu.1359-moldavia}
+  - {t: "~1392-07", unit: europe.balti, owner: eu.moldavia, event: eu.1359-moldavia}
+  - {t: "~1392-07", unit: europe.chisinau, owner: eu.moldavia, event: eu.1359-moldavia}
+  - {t: "~1392-07", unit: europe.izmayil, owner: eu.moldavia, event: eu.1359-moldavia}
+  - {t: "1392-08", unit: europe.durres, owner: eu.venice, note: "亞得里亞海東岸港口接受威尼斯治理。John V. A. Fine《中世紀後期巴爾幹》都拉斯與斯庫台段。約略日期僅作時間軸定位。"}
+  # 1393
+  - {t: "~1393-07", unit: europe.larissa, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  - {t: "1393-07-17", unit: europe.turnovo, owner: eu.ottoman, event: eu.1393-tarnovo-falls}
+  - {t: "1393-07-17", unit: europe.ruse, owner: eu.ottoman, event: eu.1393-tarnovo-falls}
+  - {t: "1393-07-17", unit: europe.dobrich, owner: eu.ottoman, event: eu.1393-tarnovo-falls}
+  - {t: "1393-07-17", unit: europe.plovdiv, owner: eu.ottoman, event: eu.1393-tarnovo-falls}
+  - {t: "1393-07-17", unit: europe.constanta, owner: eu.ottoman, event: eu.1393-tarnovo-falls}
+  # 1396
+  - {t: "1396-04", unit: europe.shkoder, owner: eu.venice, note: "亞得里亞海東岸港口接受威尼斯治理。John V. A. Fine《中世紀後期巴爾幹》都拉斯與斯庫台段。約略日期僅作時間軸定位。"}
+  # 1397
+  - {t: "1397-06", unit: europe.blois, owner: eu.france, note: "布盧瓦與香檳分開治理。Theodore Evergates《香檳的貴族》布盧瓦－香檳家族段。布盧瓦到 1397 年才賣給奧爾良公爵；香檳自與未來法王結婚後逐步轉入共同治理。約略日期僅作時間軸定位。"}
+  - {t: "~1397-07", unit: europe.vologda, owner: eu.russia, note: "東北羅斯王廷逐漸自主。《勞倫特編年史》尤里及安德烈王公各年條。雅羅斯拉夫爾、科斯特羅馬曾有本地王公；雅羅斯拉夫爾完整併入在 1463 年，接縫較早歸莫斯科。約略日期僅作時間軸定位。"}
+  # 1401
+  - {t: "1401-07", unit: europe.baghdad, owner: eu.timurid, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1401-08", unit: europe.annecy, owner: eu.savoy, note: "薩伏依家族擴大西阿爾卑斯領域。Eugene Cox《薩伏依的鷹》奧斯塔與皮埃蒙特段；《薩伏依的綠伯爵》沃州、日內瓦段。洛桑城在主教手中，周邊沃州是薩伏依領；日內瓦依城內主教。約略日期僅作時間軸定位。"}
+  # 1402
+  - {t: "1402-07", unit: europe.gorzow-wielkopolski, owner: eu.teutonic, note: "布蘭登堡的主要地區再次換王家。《菲爾斯滕瓦爾德條約》1373 年；《布蘭登堡地籍》1375 年。科特布斯分兩次取得，格取 1445 年首段。"}
+  - {t: "1402-07-20", unit: europe.edirne, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.burgas, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.turnovo, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.ruse, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.dobrich, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.plovdiv, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.constanta, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.sofia, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.skopje, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.bitola, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.komotini, owner: eu.ottoman-suleyman, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.ankara, owner: eu.ottoman-mehmed, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.kayseri, owner: eu.ottoman-mehmed, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.sivas, owner: eu.ottoman-mehmed, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.bursa, owner: eu.ottoman-isa, event: eu.1402-ankara}
+  - {t: "1402-07-20", unit: europe.eskisehir, owner: eu.ottoman-isa, event: eu.1402-ankara}
+  # 1403
+  - {t: "1403-02", unit: europe.thessaloniki, owner: eu.east-rome, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  - {t: "1403-07", unit: europe.belgrade, owner: eu.serbia-medieval, note: "貝爾格勒交還匈牙利王權。《塔塔協議》1426 年及君士坦丁《斯特凡·拉扎列維奇傳》末段。約略日期僅作時間軸定位。"}
+  # 1404
+  - {t: "~1404-07", unit: europe.smolensk, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  # 1405
+  - {t: "1405-06", unit: europe.verona, owner: eu.venice, note: "威尼斯在義大利北部取得陸上領地。弗拉維奧·比翁多《義大利圖志》威尼斯陸地領域段；Michael Knapton〈威尼斯陸地領地〉。約略日期僅作時間軸定位。"}
+  - {t: "~1405-10", unit: europe.douglas, owner: eu.man, note: "英王把馬恩島交予史坦利家。英格蘭《專利卷宗日曆》亨利四世 1405 年馬恩島授予條。約略日期僅作時間軸定位。"}
+  # 1406
+  - {t: "~1406-10", unit: europe.pisa, owner: eu.florence, note: "佛羅倫斯接管比薩。《比薩編年史》1406 年陷城條。約略日期僅作時間軸定位。"}
+  # 1409
+  - {t: "1409-07", unit: europe.messina, owner: eu.aragon, note: "西西里轉由亞拉岡王系直接管領。Bisson《中世紀亞拉岡王權》西西里繼承段。1409 父王接掌，至 1412 年再納入亞拉岡王系，市鎮仍有本地機構。"}
+  - {t: "1409-07", unit: europe.catania, owner: eu.aragon, note: "西西里轉由亞拉岡王系直接管領。Bisson《中世紀亞拉岡王權》西西里繼承段。1409 父王接掌，至 1412 年再納入亞拉岡王系，市鎮仍有本地機構。"}
+  - {t: "1409-07", unit: europe.palermo, owner: eu.aragon, note: "西西里轉由亞拉岡王系直接管領。Bisson《中世紀亞拉岡王權》西西里繼承段。1409 父王接掌，至 1412 年再納入亞拉岡王系，市鎮仍有本地機構。"}
+  - {t: "1409-07", unit: europe.valletta, owner: eu.aragon, note: "西西里轉由亞拉岡王系直接管領。Bisson《中世紀亞拉岡王權》西西里繼承段。1409 父王接掌，至 1412 年再納入亞拉岡王系，市鎮仍有本地機構。"}
+  # 1410
+  - {t: "1410-08", unit: europe.baghdad, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1410-08", unit: europe.basra, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1410-08", unit: europe.mosul, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1410-08", unit: europe.erzurum, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1410-08", unit: europe.van, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1410-08", unit: europe.yerevan, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  # 1411
+  - {t: "~1411-07", unit: europe.kars, owner: eu.qara, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  # 1413
+  - {t: "1413-07-05", unit: europe.burgas, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.edirne, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.komotini, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.constanta, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.skopje, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.bitola, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.sofia, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.turnovo, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.ruse, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.dobrich, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.plovdiv, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.ankara, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.kayseri, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.sivas, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.bursa, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  - {t: "1413-07-05", unit: europe.eskisehir, owner: eu.ottoman, event: eu.1413-ottoman-reunited}
+  # 1417
+  - {t: "~1417-07", unit: europe.vlore, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1419
+  - {t: "1419-01-19", unit: europe.rouen, owner: eu.england, note: "英王亨利五世取得盧昂。約翰·佩奇《圍攻盧昂》；蒙斯特雷《編年史》盧昂段。"}
+  - {t: "1419-01-19", unit: europe.caen, owner: eu.england, note: "英王亨利五世取得盧昂。約翰·佩奇《圍攻盧昂》；蒙斯特雷《編年史》盧昂段。"}
+  - {t: "1419-01-19", unit: europe.cherbourg, owner: eu.england, note: "英王亨利五世取得盧昂。約翰·佩奇《圍攻盧昂》；蒙斯特雷《編年史》盧昂段。"}
+  # 1420
+  - {t: "1420-05-21", unit: europe.paris, owner: eu.england, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.amiens, owner: eu.england, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.troyes, owner: eu.england, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.reims, owner: eu.england, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.bourges, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.orleans, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.tours, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.blois, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.poitier, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-05-21", unit: europe.la-rochelle, owner: eu.france-dauphin, event: eu.1420-troyes}
+  - {t: "1420-06", unit: europe.udine, owner: eu.venice, note: "威尼斯在義大利北部取得陸上領地。弗拉維奧·比翁多《義大利圖志》威尼斯陸地領域段；Michael Knapton〈威尼斯陸地領地〉。約略日期僅作時間軸定位。"}
+  - {t: "1420-07", unit: europe.split, owner: eu.venice, note: "亞得里亞海東岸港口接受威尼斯治理。John V. A. Fine《中世紀後期巴爾幹》都拉斯與斯庫台段。約略日期僅作時間軸定位。"}
+  - {t: "~1420-07", unit: europe.sevastopol, owner: eu.theodoro, note: "克里米亞沿岸的狄奧多羅自治。Alexander Vasiliev《克里米亞哥德人》狄奧多羅章。約略日期僅作時間軸定位。"}
+  # 1422
+  - {t: "~1422-09", unit: europe.bialystok, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  - {t: "~1422-09", unit: europe.suwalki, owner: eu.lithuania, note: "立陶宛王公向東接收羅斯諸城。Stephen C. Rowell《立陶宛的崛起》格迪米納斯統治章；《立陶宛編年史》維陶塔斯東征段。約略日期僅作時間軸定位。"}
+  # 1423
+  - {t: "1423-01", unit: europe.wittenberg, owner: eu.saxony, note: "韋廷家與圖林根領地接續。The New Cambridge Medieval History 卷五〈帝國諸侯與公國〉；Karlheinz Blaschke《薩克森史》中世紀侯國段。1423 年韋廷家獲薩克森選侯權與維滕貝格；較早用侯領顯示名。約略日期僅作時間軸定位。"}
+  - {t: "1423-09", unit: europe.thessaloniki, owner: eu.venice, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1427
+  - {t: "~1427-07", unit: europe.belgrade, owner: eu.hungary, note: "貝爾格勒交還匈牙利王權。《塔塔協議》1426 年及君士坦丁《斯特凡·拉扎列維奇傳》末段。約略日期僅作時間軸定位。"}
+  # 1428
+  - {t: "1428-04", unit: europe.bergamo, owner: eu.venice, note: "威尼斯在義大利北部取得陸上領地。弗拉維奧·比翁多《義大利圖志》威尼斯陸地領域段；Michael Knapton〈威尼斯陸地領地〉。約略日期僅作時間軸定位。"}
+  # 1429
+  - {t: "1429-03", unit: europe.namur, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1429-06", unit: europe.patra, owner: eu.east-rome, note: "拜占庭接收摩里亞的堡壘。《摩里亞編年史》關於佩拉戈尼亞之後的交堡段。伯羅奔尼撒各城分次移交。約略日期僅作時間軸定位。"}
+  - {t: "1429-07-17", unit: europe.troyes, owner: eu.france-dauphin, event: eu.1429-reims-coronation}
+  - {t: "1429-07-17", unit: europe.reims, owner: eu.france-dauphin, event: eu.1429-reims-coronation}
+  # 1430
+  - {t: "1430-03-29", unit: europe.thessaloniki, owner: eu.ottoman, event: eu.1430-thessaloniki-ottoman}
+  - {t: "~1430-07", unit: europe.kamyanets-podilskyy, owner: eu.poland, note: "波蘭王室取得加利西亞核心。揚科·查恩庫夫《編年史》卡齊米日東部政策段；Paul W. Knoll《波蘭君主國的興起》羅斯遠征章。約略日期僅作時間軸定位。"}
+  - {t: "1430-08", unit: europe.brussels, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1430-08", unit: europe.antwerpen, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1430-08", unit: europe.s-hertogenbosch, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1430-08", unit: europe.maastricht, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1430-10", unit: europe.ioanina, owner: eu.ottoman, note: "鄂圖曼逐步掌握內陸要城。Halil İnalcık《鄂圖曼帝國古典時代》巴爾幹擴張段；John V. A. Fine《中世紀後期巴爾幹》鄂圖曼諸征服段。塞薩洛尼基 1403 歸還、1423 轉威尼斯。伊庇魯斯與阿爾巴尼亞沿岸各格以港城治所代表。約略日期僅作時間軸定位。"}
+  # 1433
+  - {t: "1433-04", unit: europe.amsterdam, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1433-04", unit: europe.the-hague, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1433-04", unit: europe.middelburg, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  - {t: "1433-04", unit: europe.mons, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  # 1434
+  - {t: "1434-11", unit: europe.angers, owner: eu.provence, note: "勒內兼掌安茹與普羅旺斯。Noël Coulet 等《勒內王》安茹與普羅旺斯段。接縫將勒內的安茹畫為普羅旺斯 ID，曼恩自其弟掌權起另色。約略日期僅作時間軸定位。"}
+  # 1435
+  - {t: "~1435-07", unit: europe.diyarbakir, owner: eu.aq, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1435-07", unit: europe.sanliurfa, owner: eu.aq, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1435-07", unit: europe.dayr-az-zawr, owner: eu.aq, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "~1435-07", unit: europe.al-qaim, owner: eu.aq, note: "伊兒汗解體後，札剌亦兒在巴格達掌權。Patrick Wing《札剌亦兒王朝》巴格達立足章。札剌亦兒領域與黑羊、白羊控制交錯，幼發拉底中游由主要據點估算。卡爾斯在帖木兒遠征之後，以黑羊王朝約 1411 年起對亞美尼亞高地的控制近似，與更新後接縫一致。"}
+  - {t: "1435-09-21", unit: europe.amiens, owner: eu.burgundy-duchy, event: eu.1435-arras}
+  # 1436
+  - {t: "1436-04-13", unit: europe.paris, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.orleans, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.reims, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.tours, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.blois, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.bourges, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.poitier, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.la-rochelle, owner: eu.france, event: eu.1436-paris-recovered}
+  - {t: "1436-04-13", unit: europe.troyes, owner: eu.france, event: eu.1436-paris-recovered}
+  # 1438
+  - {t: "~1438-07", unit: europe.kazan, owner: eu.kazan, event: eu.1441-horde-fragmentation}
+  - {t: "~1438-07", unit: europe.ulyanovsk, owner: eu.kazan, event: eu.1441-horde-fragmentation}
+  # 1440
+  - {t: "~1440-07", unit: europe.samara, owner: eu.nogai, event: eu.1441-horde-fragmentation}
+  - {t: "~1440-07", unit: europe.elista, owner: eu.nogai, event: eu.1441-horde-fragmentation}
+  # 1441
+  - {t: "~1441-07", unit: europe.simferopol, owner: eu.crimea, event: eu.1441-horde-fragmentation}
+  - {t: "~1441-07", unit: europe.odessa, owner: eu.crimea, event: eu.1441-horde-fragmentation}
+  - {t: "~1441-07", unit: europe.tiraspol, owner: eu.crimea, event: eu.1441-horde-fragmentation}
+  - {t: "~1441-07", unit: europe.kherson, owner: eu.crimea, event: eu.1441-horde-fragmentation}
+  - {t: "~1441-07", unit: europe.mariupol, owner: eu.crimea, event: eu.1441-horde-fragmentation}
+  - {t: "1441-10", unit: europe.le-mans, owner: eu.maine, note: "勒內兼掌安茹與普羅旺斯。Noël Coulet 等《勒內王》安茹與普羅旺斯段。接縫將勒內的安茹畫為普羅旺斯 ID，曼恩自其弟掌權起另色。約略日期僅作時間軸定位。"}
+  # 1443
+  - {t: "~1443-07", unit: europe.bologna, owner: eu.bologna, note: "教宗重申義大利中部的行政權。《諾森三世事蹟》教宗領土收復段；Daniel Waley《十三世紀教宗國》各地章。安科納、烏爾比諾等地在教宗上位權下保有相當自治，格子簡化。約略日期僅作時間軸定位。"}
+  - {t: "1443-11", unit: europe.luxembourg, owner: eu.burgundy-duchy, note: "低地諸領陸續轉入勃艮第王家。Richard Vaughan《好人菲利普》荷蘭、布拉班特、盧森堡接管各段。那慕爾 1421 年購得繼承權，1429 年實接；馬斯垂克城另有列日共治。約略日期僅作時間軸定位。"}
+  # 1445
+  - {t: "~1445-07", unit: europe.eisenstadt, owner: eu.austria, note: "蒂羅爾諸領後來轉入哈布斯堡家。蒂羅爾瑪格麗特 1363 年讓與文書；《哈布斯堡史》Paula Sutter Fichtner 蒂羅爾段。普拉按 1331 年的威尼斯接管。米盧斯後來為帝國自由市，終點依共用接縫表選色。約略日期僅作時間軸定位。"}
+  - {t: "1445-07", unit: europe.cottbus, owner: eu.prussia, note: "布蘭登堡的主要地區再次換王家。《菲爾斯滕瓦爾德條約》1373 年；《布蘭登堡地籍》1375 年。科特布斯分兩次取得，格取 1445 年首段。"}
+  # 1447
+  - {t: "1447-08", unit: europe.milan, owner: eu.milans-ambrosian, note: "米蘭領主後來取得公爵頭銜。文策爾《授吉安·加萊亞佐·維斯孔蒂米蘭公爵文書》1395 年。維斯孔蒂家絕嗣後，米蘭市民建立短期共和政府，1450 年史佛札接管。"}
+  # 1449
+  - {t: "1449-10-29", unit: europe.rouen, owner: eu.france, note: "法軍進入盧昂。讓·沙蒂耶《查理七世編年史》盧昂進城段。"}
+  # 1450
+  - {t: "1450-02", unit: europe.milan, owner: eu.milan, note: "米蘭領主後來取得公爵頭銜。文策爾《授吉安·加萊亞佐·維斯孔蒂米蘭公爵文書》1395 年。維斯孔蒂家絕嗣後，米蘭市民建立短期共和政府，1450 年史佛札接管。"}
+  - {t: "1450-07-01", unit: europe.caen, owner: eu.france, note: "法軍接管卡昂。讓·沙蒂耶《查理七世編年史》卡昂交城段。"}
+  - {t: "1450-08-12", unit: europe.cherbourg, owner: eu.france, event: eu.1450-cherbourg}
+  # 1451
+  - {t: "1451-08-20", unit: europe.biarritz, owner: eu.france, event: eu.1451-bayonne}
+  - {t: "1451-08-20", unit: europe.bordeaux, owner: eu.france, event: eu.1451-bayonne}
+  # 1452
+  - {t: "1452-10-23", unit: europe.bordeaux, owner: eu.england, event: eu.1452-bordeaux-retaken}
+  # 1453
+  - {t: "1453-05-29", unit: europe.istanbul, owner: eu.ottoman, event: eu.1453-constantinople-falls}
+  # 整合審查補正（2026-12-04）
+  - {t: "~1091-07", unit: europe.albacete, owner: eu.almoravid, note: "托雷多泰法 1085 年滅亡後，拉曼查東部先後由地方王公與穆拉比特控制。"}
+  - {t: "~1158-07", unit: europe.albacete, owner: eu.almohad, note: "穆瓦希德王朝逐步接收安達盧斯內陸。"}
+  - {t: "~1150-07", unit: europe.merida, owner: eu.almohad, note: "穆瓦希德軍接收巴達霍斯與梅里達。"}
+  - {t: "~1150-07", unit: europe.badajoz, owner: eu.almohad, note: "穆瓦希德軍接收巴達霍斯與梅里達。"}
+  - {t: "~1157-07", unit: europe.linares, owner: eu.almohad, note: "穆瓦希德軍收回阿爾梅里亞與哈恩山區。"}
+  - {t: "~1172-07", unit: europe.valencia, owner: eu.almohad, note: "伊本·馬爾達尼什去世後，其家族歸順穆瓦希德王朝。"}
+  - {t: "~1147-07", unit: europe.oran, owner: eu.almohad, note: "穆瓦希德軍攻取奧蘭與特萊姆森。"}
+  - {t: "~1202-07", unit: europe.erzurum, owner: eu.rum, note: "羅姆蘇丹接收薩爾圖克人的埃爾祖魯姆。"}
+  - {t: "~1157-07", unit: europe.baghdad, owner: eu.abbasid, note: "塞爾柱蘇丹圍攻巴格達失敗，哈里發恢復對伊拉克的實際統治。"}
+  - {t: "~1157-07", unit: europe.basra, owner: eu.abbasid, note: "塞爾柱蘇丹圍攻巴格達失敗，哈里發恢復對伊拉克的實際統治。"}
+  - {t: "~1207-07", unit: europe.van, owner: eu.ayyubid, note: "阿尤布家族取得阿赫拉特與凡湖一帶。"}
+  - {t: "~1225-07", unit: europe.canakkale, owner: eu.east-rome, note: "尼西亞帝國取得小亞細亞西北岸。"}
+  - {t: "~1246-12", unit: europe.edirne, owner: eu.east-rome, note: "尼西亞皇帝約翰三世已控制色雷斯多數城鎮。"}
+  - {t: "~1308-07", unit: europe.eskisehir, owner: eu.ottoman, note: "羅姆蘇丹國終結，奧斯曼家族在薩卡里亞河一帶自立。"}
+  - {t: "~1308-07", unit: europe.ankara, owner: eu.ilkhanate, note: "羅姆蘇丹國終結，安納托利亞中部由伊兒汗國總督治理。"}
+  - {t: "~1335-12", unit: europe.ankara, owner: eu.eretna, note: "伊兒汗國瓦解，總督埃雷特納在錫瓦斯、開塞利一帶自立。"}
+  - {t: "~1308-07", unit: europe.kayseri, owner: eu.ilkhanate, note: "羅姆蘇丹國終結，安納托利亞中部由伊兒汗國總督治理。"}
+  - {t: "~1335-12", unit: europe.kayseri, owner: eu.eretna, note: "伊兒汗國瓦解，總督埃雷特納在錫瓦斯、開塞利一帶自立。"}
+  - {t: "~1308-07", unit: europe.sivas, owner: eu.ilkhanate, note: "羅姆蘇丹國終結，安納托利亞中部由伊兒汗國總督治理。"}
+  - {t: "~1335-12", unit: europe.sivas, owner: eu.eretna, note: "伊兒汗國瓦解，總督埃雷特納在錫瓦斯、開塞利一帶自立。"}
+  - {t: "~1354-07", unit: europe.ankara, owner: eu.ottoman, note: "奧爾汗之子蘇萊曼取得安卡拉。"}
+  - {t: "~1260-01", unit: europe.sanliurfa, owner: eu.ilkhanate, note: "蒙古軍渡過幼發拉底河，攻取埃德薩。"}
+  - {t: "~1340-07", unit: europe.sanliurfa, owner: eu.mamluk, note: "伊兒汗國瓦解後，埃德薩一帶多受馬木路克方面控制。"}
+  - {t: "~1243-07", unit: europe.dnipro, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.zaporizhzhya, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.donetsk, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.mariupol, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.kherson, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.odessa, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.izmayil, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.tiraspol, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.simferopol, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.krasnodar, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.stavropol, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.elista, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.chisinau, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1243-07", unit: europe.balti, owner: eu.golden-horde, note: "拔都西征後，黑海北岸與高加索以北的草原歸金帳汗國放牧與管轄（加爾平尼《蒙古史》第 9 章）。"}
+  - {t: "~1441-07", unit: europe.krasnodar, owner: null, note: "金帳汗國分裂，當地由不同部族居住，未能判定單一政權。"}
+  - {t: "~1441-07", unit: europe.stavropol, owner: null, note: "金帳汗國分裂，當地由不同部族居住，未能判定單一政權。"}
+  - {t: "~1308-07", unit: europe.izmir, owner: eu.anatolian-beyliks, note: "艾登、薩魯漢、門特瑟等土耳其侯國陸續取得愛琴海東岸；士麥那港區 1344 年起另有十字軍守軍，依腹地畫色。"}

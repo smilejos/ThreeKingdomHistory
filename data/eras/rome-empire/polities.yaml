@@ -1,0 +1,1069 @@
+# 領袖欄列代表性的在位者。共同治理及接班空檔詳見事件與報告。
+polities:
+  - id: eu.rome
+    name: 羅馬
+    flag: 羅
+    color: "#B5483A"
+    kind: court
+    active:
+      from: "-26-01"
+      to: 476-09
+    identities:
+      - from: "-26-01"
+        name: 羅馬帝國
+        flag: 羅
+      - from: 395-01
+        name: 西羅馬
+        flag: 羅
+    leaders:
+      - name: 奧古斯都
+        from: "-26-01"
+      - name: 提比略
+        from: 14-08
+      - name: 卡利古拉
+        from: 37-03
+      - name: 克勞狄
+        from: 41-01
+      - name: 尼祿
+        from: 54-10
+      - name: 加爾巴
+        from: 68-06
+      - name: 奧托
+        from: 69-01
+      - name: 維特里烏斯
+        from: 69-04
+      - name: 維斯帕先
+        from: 69-12
+      - name: 提圖斯
+        from: 79-06
+      - name: 圖密善
+        from: 81-09
+      - name: 涅爾瓦
+        from: 96-09
+      - name: 圖拉真
+        from: 98-01
+      - name: 哈德良
+        from: 117-08
+      - name: 安敦寧・庇護
+        from: 138-07
+      - name: 馬可・奧里略與盧基烏斯・維魯斯
+        from: 161-03
+      - name: 馬可・奧里略
+        from: 169-01
+      - name: 康茂德
+        from: 180-03
+      - name: 佩爾蒂納克斯
+        from: 192-12
+      - name: 狄狄烏斯・尤利安努斯
+        from: 193-03
+      - name: 塞維魯
+        from: 193-06
+      - name: 卡拉卡拉與蓋塔
+        from: 211-02
+      - name: 卡拉卡拉
+        from: 211-12
+      - name: 馬克里努斯
+        from: 217-04
+      - name: 埃拉伽巴路斯
+        from: 218-06
+      - name: 亞歷山大・塞維魯
+        from: 222-03
+      - name: 馬克西米努斯
+        from: 235-03
+      - name: 戈爾迪安三世
+        from: 238-07
+      - name: 阿拉伯人腓力
+        from: 244-02
+      - name: 德西烏斯
+        from: 249-09
+      - name: 加盧斯
+        from: 251-06
+      - name: 瓦勒良與加里恩努斯
+        from: 253-08
+      - name: 加里恩努斯
+        from: 260-06
+      - name: 克勞狄二世
+        from: 268-09
+      - name: 奧勒良
+        from: 270-09
+      - name: 塔西佗
+        from: 275-12
+      - name: 普羅布斯
+        from: 276-07
+      - name: 卡魯斯
+        from: 282-09
+      - name: 卡里努斯與努梅里安
+        from: 283-07
+      - name: 戴克里先
+        from: 284-11
+      - name: 四帝共治
+        from: 293-03
+      - name: 四帝繼任
+        from: 305-05
+      - name: 君士坦丁
+        from: 324-09
+      - name: 君士坦丁的三個兒子
+        from: 337-09
+      - name: 君士坦提烏斯二世與馬格嫩提烏斯
+        from: 350-01
+      - name: 君士坦提烏斯二世
+        from: 353-08
+      - name: 尤利安
+        from: 361-11
+      - name: 約維安
+        from: 363-06
+      - name: 瓦倫提尼安與瓦倫斯
+        from: 364-03
+      - name: 格拉提安、瓦倫提尼安二世與瓦倫斯
+        from: 375-11
+      - name: 格拉提安、瓦倫提尼安二世與狄奧多西一世
+        from: 379-01
+      - name: 瓦倫提尼安二世與狄奧多西一世
+        from: 383-08
+      - name: 狄奧多西一世與尤金尼烏斯
+        from: 392-05
+      - name: 狄奧多西一世
+        from: 394-09
+      - name: 霍諾留
+        from: 395-01
+      - name: 約翰
+        from: 423-11
+      - name: 瓦倫提尼安三世
+        from: 425-10
+      - name: 佩特羅尼烏斯・馬克西穆斯
+        from: 455-03
+      - name: 阿維圖斯
+        from: 455-07
+      - name: 馬約里安
+        from: 457-04
+      - name: 利比烏斯・塞維魯
+        from: 461-11
+      - name: 安特米烏斯
+        from: 467-04
+      - name: 奧利布里烏斯
+        from: 472-07
+      - name: 格利凱里烏斯
+        from: 473-03
+      - name: 尼波斯
+        from: 474-06
+      - name: 羅慕路斯・奧古斯都
+        from: 475-10
+    capitals:
+      - place: eu.rome
+        from: "-26-01"
+      - place: eu.mediolanum
+        from: 286-01
+      - place: eu.mediolanum
+        from: 395-01
+      - place: eu.ravenna
+        from: ~402-07
+    kid: 羅馬皇帝治理地中海周圍許多地方。395年起，地圖保留原來的顏色代表西羅馬。
+    sources:
+      - 狄奧《羅馬史》
+      - 奧古斯都《功業錄》安居拉銘文
+      - 《羅馬帝國百官志》東部與西部官職表
+      - 《瓦勒西亞努斯佚名史》後編
+    status: draft
+  - id: eu.parthia
+    name: 安息
+    flag: 安
+    color: "#5166A8"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~224-04
+    leaders:
+      - name: 弗拉特斯四世
+        from: "-26-01"
+        to: ~-1-01
+      - name: 在位者待考
+        from: ~-1-01
+        to: ~51-07
+      - name: 沃洛加西斯一世
+        from: ~51-07
+        to: ~78-07
+      - name: 在位者待考
+        from: ~78-07
+        to: ~109-07
+      - name: 奧斯羅埃斯一世
+        from: ~109-07
+        to: ~129-07
+      - name: 在位者待考
+        from: ~129-07
+        to: ~191-07
+      - name: 沃洛加西斯五世
+        from: ~191-07
+        to: ~208-07
+      - name: 在位者待考
+        from: ~208-07
+        to: ~213-07
+      - name: 阿爾達班
+        from: ~213-07
+        to: ~224-04
+    capitals:
+      - place: eu.ctesiphon
+        from: "-26-01"
+    kid: 安息的王室管理兩河流域與伊朗高原，多次與羅馬爭奪商道和邊地。
+    sources:
+      - 狄奧《羅馬史》
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.armenia
+    name: 亞美尼亞
+    flag: 亞
+    color: "#D08A3C"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~428-07
+    leaders:
+      - name: 阿爾塔克西亞斯二世
+        from: "-26-01"
+        to: ~-19-07
+      - name: 在位者待考
+        from: ~-19-07
+        to: ~63-07
+      - name: 梯里達底一世
+        from: ~63-07
+        to: ~88-07
+      - name: 在位者待考
+        from: ~88-07
+        to: ~298-07
+      - name: 梯里達底三世
+        from: ~298-07
+        to: ~330-07
+      - name: 在位者待考
+        from: ~330-07
+        to: ~428-07
+    capitals:
+      - place: eu.artaxata
+        from: "-26-01"
+        to: ~114-07
+      - place: eu.artaxata
+        from: 117-08
+        to: ~252-07
+      - place: eu.artaxata
+        from: ~298-07
+    kid: 亞美尼亞的山地位在兩個大帝國之間。國王常要同周圍的強國來往。
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 狄奧《羅馬史》卷68
+      - 阿米亞努斯《羅馬史》卷25
+    status: draft
+  - id: eu.pontus
+    name: 本都
+    flag: 本
+    color: "#2E8F8F"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~72-07
+    leaders:
+      - name: 波勒蒙一世
+        from: "-26-01"
+        to: ~-7-07
+      - name: 在位者待考
+        from: ~-7-07
+        to: ~38-07
+      - name: 波勒蒙二世
+        from: ~38-07
+        to: ~64-07
+      - name: 阿里斯托布魯斯
+        from: ~64-07
+    capitals:
+      - place: eu.trapezus
+        from: "-26-01"
+        to: ~64-07
+      - place: eu.satala
+        from: ~64-07
+    kid: 本都靠近黑海南岸，王室也曾管理鄰近山地。羅馬分批接收這些地方。
+    sources:
+      - 狄奧《羅馬史》
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.cappadocia
+    name: 卡帕多奇亞
+    flag: 卡
+    color: "#A57FB8"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~17-07
+    leaders:
+      - name: 阿基勞斯
+        from: "-26-01"
+    capitals:
+      - place: eu.caesarea-cappadocia
+        from: "-26-01"
+    kid: 卡帕多奇亞位在小亞細亞高原。阿基勞斯治理多年，後來羅馬在當地設行省。
+    sources:
+      - 塔西佗《編年史》
+      - 狄奧《羅馬史》卷54
+    status: draft
+  - id: eu.galatia
+    name: 加拉提亞
+    flag: 加
+    color: "#7FA04A"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~-24-07
+    leaders:
+      - name: 阿明塔斯
+        from: "-26-01"
+    capitals:
+      - place: eu.ancyra
+        from: "-26-01"
+    kid: 阿明塔斯是加拉提亞的國王。他去世後，羅馬派官員接管。
+    sources:
+      - 狄奧《羅馬史》卷53
+    status: draft
+  - id: eu.thrace
+    name: 色雷斯
+    flag: 色
+    color: "#4F86B0"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~46-07
+    leaders:
+      - name: 羅伊墨塔爾克斯一世
+        from: "-26-01"
+        to: ~12-07
+      - name: 在位者待考
+        from: ~12-07
+        to: ~38-07
+      - name: 羅伊墨塔爾克斯三世
+        from: ~38-07
+    capitals:
+      - place: eu.philippopolis
+        from: "-26-01"
+    kid: 幾位色雷斯國王輪流治理巴爾幹東部的山谷和平原，後來羅馬接手。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.noricum
+    name: 諾里庫姆
+    flag: 諾
+    color: "#5F9C6E"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~-14-07
+    leaders: []
+    capitals:
+      - place: eu.magdalensberg
+        from: "-26-01"
+    kid: 諾里庫姆的山路和鐵礦使這裡很早便與羅馬來往，後來羅馬接管。
+    sources:
+      - 奧古斯都《功業錄》安居拉銘文
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.judaea
+    name: 猶太王國
+    flag: 猶
+    color: "#3F8FC4"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~44-07
+    leaders:
+      - name: 希律王
+        from: "-26-01"
+      - name: 希律・阿基勞斯與希律・安提帕
+        from: ~-3-07
+      - name: 希律・安提帕
+        from: ~6-07
+      - name: 阿格里帕一世
+        from: ~39-07
+    capitals:
+      - place: eu.jerusalem
+        from: "-26-01"
+        to: ~6-07
+      - place: eu.sepphoris
+        from: ~6-07
+      - place: eu.tiberias
+        from: ~20-07
+      - place: eu.jerusalem
+        from: ~41-07
+    kid: 希律家族的幾位統治者治理不同地區。羅馬有時另外派官員從海邊的凱撒利亞管事。
+    sources:
+      - 約瑟夫斯《猶太古史》
+    status: draft
+  - id: eu.nabataea
+    name: 納巴泰
+    flag: 納
+    color: "#8FB83D"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~106-03
+    leaders:
+      - name: 在位者待考
+        from: "-26-01"
+        to: ~-8-07
+      - name: 阿瑞塔斯四世
+        from: ~-8-07
+      - name: 馬利庫斯二世
+        from: ~40-07
+      - name: 拉貝爾二世
+        from: ~70-07
+    capitals:
+      - place: eu.petra
+        from: "-26-01"
+    kid: 納巴泰人經營沙漠上的商路。商隊會在他們的城市佩特拉休息、找水和交換貨物。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 納巴泰阿拉伯行省道路里程碑，博斯特拉至紅海新圖拉真大道
+    status: draft
+  - id: eu.commagene
+    name: 科馬基尼
+    flag: 科
+    color: "#4F9F7A"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~72-07
+    leaders:
+      - name: 在位者待考
+        from: "-26-01"
+        to: ~38-07
+      - name: 安條克四世
+        from: ~38-07
+    capitals:
+      - place: eu.samosata
+        from: "-26-01"
+        to: ~17-07
+      - place: eu.samosata
+        from: ~38-07
+    kid: 科馬基尼守著幼發拉底河上的道路。它一度改由羅馬管轄，後來又有自己的國王。
+    sources:
+      - 塔西佗《編年史》
+      - 約瑟夫斯《猶太戰記》
+    status: draft
+  - id: eu.osroene
+    name: 奧斯若恩
+    flag: 奧
+    color: "#C4708F"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~214-07
+    leaders:
+      - name: 在位者待考
+        from: "-26-01"
+        to: ~177-07
+      - name: 阿布加爾八世
+        from: ~177-07
+      - name: 阿布加爾九世
+        from: ~212-07
+    capitals:
+      - place: eu.edessa
+        from: "-26-01"
+        to: ~115-07
+      - place: eu.edessa
+        from: 117-08
+    kid: 奧斯若恩的都城埃德薩在兩河上游，經過這裡可走向敘利亞和美索不達米亞。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 狄奧《羅馬史》卷69
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.palmyra
+    name: 帕米拉
+    flag: 帕
+    color: "#B98AC0"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~19-07
+    leaders:
+      - name: 在位者待考
+        from: "-26-01"
+    capitals:
+      - place: eu.palmyra
+        from: "-26-01"
+    kid: 帕米拉是商隊停靠的綠洲城市，位在羅馬和安息中間，替兩邊運送貨物。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+    status: draft
+  - id: eu.palmyrene-empire
+    name: 帕米拉帝國
+    flag: 帕
+    color: "#B98AC0"
+    kind: court
+    active:
+      from: ~270-12
+      to: ~272-07
+    leaders:
+      - name: 芝諾比亞與瓦巴拉圖斯
+        from: ~270-12
+    capitals:
+      - place: eu.palmyra
+        from: ~270-12
+    kid: 羅馬忙著應付各地戰事時，帕米拉的芝諾比亞和兒子管理了敘利亞、埃及等東方地區。
+    sources:
+      - 法國文化部〈帕米拉〉考古專題
+      - 美國錢幣學會 OCRE 芝諾比亞及瓦巴拉圖斯幣與羅馬時期埃及紙草
+    status: draft
+  - id: eu.lycia
+    name: 利西亞同盟
+    flag: 利
+    color: "#4F8FC8"
+    kind: court
+    active:
+      from: "-26-01"
+      to: ~43-07
+    leaders: []
+    capitals:
+      - place: eu.xanthus
+        from: "-26-01"
+    kid: 利西亞的城市結成同盟，共同商量一些大事。羅馬併入後，地方事務仍有自己的做法。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 斯特拉波《地理志》
+    status: draft
+  - id: eu.iberia
+    name: 高加索伊比利亞
+    flag: 伊
+    color: "#6F9F5A"
+    kind: court
+    active:
+      from: "-26-01"
+    leaders: []
+    capitals:
+      - place: eu.mtskheta
+        from: "-26-01"
+    kid: 高加索伊比利亞在今天喬治亞東部一帶。山谷道路把它和羅馬、波斯及鄰國連在一起。
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.albania
+    name: 高加索阿爾巴尼亞
+    flag: 阿
+    color: "#9A6FB8"
+    kind: court
+    active:
+      from: "-26-01"
+    leaders: []
+    capitals:
+      - place: eu.kabalaka
+        from: "-26-01"
+    kid: 高加索阿爾巴尼亞在裏海附近。不同時期，它和周圍的大國有各種往來。
+    sources:
+      - 《伊朗百科全書》〈亞美尼亞與伊朗：前伊斯蘭時期〉
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.bosporus
+    name: 博斯普魯斯王國
+    flag: 博
+    color: "#6F8FC8"
+    kind: court
+    active:
+      from: "-26-01"
+    leaders:
+      - name: 在位者待考
+        from: "-26-01"
+        to: ~14-07
+      - name: 阿斯普爾戈斯
+        from: ~14-07
+        to: ~37-07
+      - name: 在位者待考
+        from: ~37-07
+        to: ~45-07
+      - name: 科提斯一世
+        from: ~45-07
+        to: ~63-07
+      - name: 在位者待考
+        from: ~63-07
+        to: ~314-07
+      - name: 雷斯庫波里斯六世
+        from: ~314-07
+        to: ~342-07
+      - name: 在位者待考
+        from: ~342-07
+    capitals:
+      - place: eu.panticapaeum
+        from: "-26-01"
+    kid: 博斯普魯斯王國位在黑海北方的海峽兩岸，來往船隻把它與地中海的城市連起來。
+    sources:
+      - 狄奧《羅馬史》卷60
+      - 塔爾伯特主編《巴林頓希臘羅馬世界地圖集》
+    status: draft
+  - id: eu.mauretania
+    name: 茅利塔尼亞
+    flag: 茅
+    color: "#A5A050"
+    kind: court
+    active:
+      from: ~-24-07
+      to: ~42-07
+    leaders:
+      - name: 尤巴二世
+        from: ~-24-07
+      - name: 托勒密
+        from: ~23-07
+        to: ~40-07
+      - name: 在位者待考
+        from: ~40-07
+        to: ~42-07
+    capitals:
+      - place: eu.caesarea-mauretania
+        from: ~-24-07
+    kid: 尤巴二世與兒子治理北非沿海的王國。羅馬後來在這裡設立兩個行省。
+    sources:
+      - 狄奧《羅馬史》卷53
+      - 狄奧《羅馬史》卷60
+      - 老普林尼《博物志》
+    status: draft
+  - id: eu.east-rome
+    name: 東羅馬
+    flag: 東
+    color: "#8C5FA8"
+    kind: court
+    active:
+      from: 395-01
+    leaders:
+      - name: 阿卡狄烏斯
+        from: 395-01
+      - name: 狄奧多西二世
+        from: 408-05
+      - name: 馬爾西安
+        from: 450-07
+      - name: 利奧一世
+        from: 457-02
+      - name: 利奧二世與芝諾
+        from: 474-01
+      - name: 巴西利斯庫斯
+        from: 475-01
+      - name: 芝諾
+        from: 476-08
+    capitals:
+      - place: eu.constantinople
+        from: 395-01
+    kid: 東羅馬以君士坦丁堡為中心。西部的皇帝退位後，東羅馬仍繼續治理許多地方。
+    sources:
+      - 《羅馬帝國百官志》東部與西部官職表
+      - 普羅科匹厄斯《戰史》
+      - 馬爾切利努斯《編年史》、阿旺什的馬里烏斯《編年史》
+    status: draft
+  - id: eu.sasanian
+    name: 薩珊波斯
+    flag: 波
+    color: "#3F7CC4"
+    kind: court
+    active:
+      from: ~224-04
+    leaders:
+      - name: 阿爾達希爾一世
+        from: ~224-04
+      - name: 沙普爾一世
+        from: ~240-07
+        to: ~272-07
+      - name: 在位者待考
+        from: ~272-07
+        to: 309-07
+      - name: 沙普爾二世
+        from: 309-07
+        to: ~379-07
+      - name: 在位者待考
+        from: ~379-07
+        to: ~457-07
+      - name: 卑路斯一世
+        from: ~457-07
+    capitals:
+      - place: eu.ctesiphon
+        from: ~226-07
+    kid: 薩珊王朝接管安息的許多土地。它以泰西封為主要都城，時常與羅馬爭奪邊境。
+    sources:
+      - Daryaee、Rezakhani 等《伊朗百科全書》〈薩珊王朝史〉
+      - 沙普爾一世卡巴聖殿三語紀功銘文（ŠKZ）
+    status: draft
+  - id: eu.dacia
+    name: 達契亞
+    flag: 達
+    color: "#489E9A"
+    kind: court
+    active:
+      from: ~85-07
+      to: ~106-07
+    leaders:
+      - name: 在位者待考
+        from: ~85-07
+        to: ~87-07
+      - name: 德凱巴盧斯
+        from: ~87-07
+    capitals:
+      - place: eu.sarmizegetusa
+        from: ~85-07
+    kid: 達契亞王國以山地要塞為據點。德凱巴盧斯與羅馬交戰，後來王國被羅馬征服。
+    sources:
+      - 狄奧《羅馬史》卷68
+      - 羅馬圖拉真紀功柱浮雕
+    status: draft
+  - id: eu.regni
+    name: 雷格尼王國
+    flag: 雷
+    color: "#8A9740"
+    kind: court
+    active:
+      from: ~50-07
+      to: ~80-07
+    leaders:
+      - name: 提比略・克勞狄・科吉杜布努斯
+        from: ~50-07
+    capitals:
+      - place: eu.noviomagus
+        from: ~50-07
+    kid: 住在不列顛南部的一些人，由與羅馬結盟的國王治理。
+    sources:
+      - 塔西佗《阿古利可拉傳》
+      - 奇切斯特尼普頓與密涅瓦銘文（RIB 91）
+    status: draft
+  - id: eu.lazica
+    name: 拉齊卡
+    flag: 拉
+    color: "#B1AA61"
+    kind: court
+    active:
+      from: ~64-07
+    leaders: []
+    capitals:
+      - place: eu.archaeopolis
+        from: ~131-07
+    kid: 黑海東岸山地的一些社群由拉齊卡國王治理。海邊某些地方另有羅馬駐軍。
+    sources:
+      - 阿里安《黑海巡航記》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.gallic-empire
+    name: 高盧帝國
+    flag: 高
+    color: "#6F9B9B"
+    kind: court
+    active:
+      from: ~260-07
+      to: ~274-07
+    leaders:
+      - name: 波斯圖穆斯
+        from: ~260-07
+      - name: 馬略
+        from: ~269-07
+      - name: 維克托里努斯
+        from: ~269-10
+      - name: 泰特里庫斯一世
+        from: ~271-07
+    capitals:
+      - place: eu.colonia-agrippina
+        from: ~260-07
+      - place: eu.augusta-treverorum
+        from: ~271-07
+    kid: 波斯圖穆斯得到西部軍隊支持。高盧和不列顛等地一度有自己的羅馬朝廷。
+    sources:
+      - 尤特羅皮烏斯《羅馬史摘要》
+      - 美國錢幣學會 OCRE 高盧皇帝幣與奧格斯堡勝利祭壇銘文
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+    status: draft
+  - id: eu.carausius
+    name: 不列顛割據政權
+    flag: 不
+    color: "#D69A57"
+    kind: warlord
+    active:
+      from: ~286-07
+      to: ~296-07
+    leaders:
+      - name: 卡勞修斯
+        from: ~286-07
+      - name: 阿萊克圖斯
+        from: ~293-07
+    capitals:
+      - place: eu.londinium
+        from: ~286-07
+    kid: 卡勞修斯與接班人靠艦隊和軍隊治理不列顛，也打造自己的錢幣。
+    sources:
+      - 英格蘭遺產委員會〈羅馬不列顛導論〉
+      - 大英博物館卡勞修斯與阿萊克圖斯錢幣
+      - 《拉丁頌詞集》
+    status: draft
+  - id: eu.vandal
+    name: 汪達爾王國
+    flag: 汪
+    color: "#476FAD"
+    kind: court
+    active:
+      from: ~411-07
+    leaders:
+      - name: 貢德里克
+        from: ~411-07
+      - name: 蓋薩里克
+        from: ~428-07
+    capitals:
+      - place: eu.hispalis
+        from: ~411-07
+        to: ~418-07
+      - place: eu.hispalis
+        from: ~420-07
+        to: ~429-05
+      - place: eu.hippo
+        from: ~431-07
+      - place: eu.carthage
+        from: 439-10
+    kid: 汪達爾人與部分阿蘭人跨過海峽，到北非建起王國，後來以迦太基為都城。
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 普羅科匹厄斯《戰史》
+    status: draft
+  - id: eu.suebi
+    name: 蘇維匯王國
+    flag: 蘇
+    color: "#4E9B75"
+    kind: court
+    active:
+      from: ~411-07
+    leaders:
+      - name: 赫爾梅里克
+        from: ~411-07
+      - name: 雷基拉
+        from: ~438-07
+      - name: 雷基亞爾
+        from: ~448-07
+      - name: 雷米斯蒙德
+        from: ~464-07
+        to: ~469-07
+      - name: 在位者待考
+        from: ~469-07
+    capitals:
+      - place: eu.bracara-augusta
+        from: ~411-07
+    kid: 蘇維匯人在伊比利半島西北部定居，布拉加是他們重要的城市。
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.alan
+    name: 伊比利阿蘭王國
+    flag: 蘭
+    color: "#9161A8"
+    kind: court
+    active:
+      from: ~411-07
+      to: ~418-07
+    leaders:
+      - name: 阿達克
+        from: ~411-07
+    capitals:
+      - place: eu.emerita-augusta
+        from: ~411-07
+    kid: 部分阿蘭隊伍在伊比利中部與西部立足。戰敗後，有些人加入汪達爾人。
+    sources:
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.visigoth
+    name: 西哥德王國
+    flag: 西
+    color: "#CB923B"
+    kind: court
+    active:
+      from: ~418-07
+    leaders:
+      - name: 狄奧多里克一世
+        from: ~418-07
+      - name: 托里斯蒙德
+        from: ~451-07
+      - name: 狄奧多里克二世
+        from: ~453-07
+      - name: 尤里克
+        from: ~466-07
+    capitals:
+      - place: eu.tolosa
+        from: ~418-07
+    kid: 部分哥德隊伍在阿基坦建立王國，後來把地盤擴展到伊比利半島的一些地方。
+    sources:
+      - 希達提烏斯《編年史》
+      - 阿基坦的普羅斯珀《編年史》
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.burgundy
+    name: 勃艮第王國
+    flag: 勃
+    color: "#657B51"
+    kind: court
+    active:
+      from: ~413-07
+    leaders:
+      - name: 貢達哈爾
+        from: ~413-07
+        to: ~436-07
+      - name: 在位者待考
+        from: ~436-07
+        to: ~456-07
+      - name: 貢迪奧克
+        from: ~456-07
+        to: ~473-07
+      - name: 在位者待考
+        from: ~473-07
+    capitals:
+      - place: eu.borbetomagus
+        from: ~413-07
+        to: ~436-07
+      - place: eu.genava
+        from: ~443-07
+      - place: eu.lugdunum
+        from: ~461-07
+    kid: 勃艮第人在萊茵河邊的王國瓦解後，一些居民移到日內瓦附近，他們的王國後來擴張到里昂。
+    sources:
+      - 阿基坦的普羅斯珀《編年史》
+      - 馬爾切利努斯《編年史》、阿旺什的馬里烏斯《編年史》
+      - 西多尼烏斯・阿波利納里斯《書信集》
+    status: draft
+  - id: eu.hun
+    name: 匈人聯盟
+    flag: 匈
+    color: "#61496D"
+    kind: people
+    active:
+      from: ~433-07
+      to: ~454-07
+    leaders:
+      - name: 在位者待考
+        from: ~433-07
+        to: ~434-07
+      - name: 阿提拉與布列達
+        from: ~434-07
+      - name: 阿提拉
+        from: ~445-07
+      - name: 艾拉克
+        from: ~453-07
+    capitals:
+      - place: eu.sirmium
+        from: ~433-07
+        to: ~454-07
+    kid: 匈人領袖在多瑙河附近集結許多隊伍。阿提拉去世後，原來的同盟很快分散。
+    sources:
+      - 普里斯庫斯《歷史》佚文
+      - 阿米亞努斯《羅馬史》卷31
+      - 約達尼斯《哥德史》
+    status: draft
+  - id: eu.frank
+    name: 法蘭克王國
+    flag: 法
+    color: "#527CA2"
+    kind: court
+    active:
+      from: ~450-07
+    leaders:
+      - name: 在位者待考
+        from: ~450-07
+        to: ~458-07
+      - name: 希爾德里克一世
+        from: ~458-07
+    capitals:
+      - place: eu.turnacum
+        from: ~450-07
+    kid: 法蘭克人的一些隊伍在高盧北部定居，圖爾奈後來成為一個重要據點。
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 圖爾奈希爾德里克墓及印戒
+    status: draft
+  - id: eu.ostrogoth
+    name: 東哥德人政權
+    flag: 哥
+    color: "#B9577F"
+    kind: court
+    active:
+      from: ~454-07
+    leaders:
+      - name: 瓦拉米爾
+        from: ~454-07
+      - name: 狄奧德米爾
+        from: ~469-07
+      - name: 狄奧多里克
+        from: ~474-07
+    capitals:
+      - place: eu.sirmium
+        from: ~454-07
+        to: ~471-07
+      - place: eu.novae
+        from: ~473-07
+    kid: 部分東哥德人先在潘諾尼亞立足，後來有些隊伍搬到巴爾幹其他地方。
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.gepid
+    name: 格皮德王國
+    flag: 格
+    color: "#C3A052"
+    kind: court
+    active:
+      from: ~454-07
+    leaders:
+      - name: 阿爾達里克
+        from: ~454-07
+    capitals: []
+    kid: 格皮德人參與打敗阿提拉的繼承者，之後在多瑙河北方的一些河谷定居。
+    sources:
+      - 約達尼斯《哥德史》
+      - 普里斯庫斯《歷史》佚文
+    status: draft
+  - id: eu.soissons
+    name: 蘇瓦松政權
+    flag: 夏
+    color: "#C67493"
+    kind: warlord
+    active:
+      from: ~461-08
+    leaders:
+      - name: 埃吉迪烏斯
+        from: ~461-08
+      - name: 夏克立烏斯
+        from: ~465-07
+    capitals:
+      - place: eu.augusta-suessionum
+        from: ~461-08
+    kid: 埃吉迪烏斯和夏克立烏斯在高盧北部管理一些原本屬於西羅馬的城鎮。
+    sources:
+      - 圖爾的格列高利《歷史十卷》
+      - 希達提烏斯《編年史》
+    status: draft
+  - id: eu.nepos
+    name: 尼波斯政權
+    flag: 尼
+    color: "#B5A056"
+    kind: court
+    active:
+      from: ~475-10
+    leaders:
+      - name: 尼波斯
+        from: ~475-10
+    capitals:
+      - place: eu.salona
+        from: ~475-10
+    kid: 尼波斯離開義大利後在達爾馬提亞繼續治理，東羅馬仍承認他是西方皇帝。
+    sources:
+      - 馬爾庫斯《歷史》佚文
+      - 《瓦勒西亞努斯佚名史》後編
+    status: draft
+  - id: eu.odoacer
+    name: 奧多亞克政權
+    flag: 奧
+    color: "#3FAE86"
+    kind: court
+    active:
+      from: 476-09
+    leaders:
+      - name: 奧多亞克
+        from: 476-09
+    capitals:
+      - place: eu.ravenna
+        from: 476-09
+    kid: 奧多亞克讓西羅馬的年輕皇帝退位，接著治理義大利。
+    sources:
+      - 《瓦勒西亞努斯佚名史》後編
+      - 馬爾庫斯《歷史》佚文
+    status: draft

@@ -1,0 +1,40 @@
+cultures:
+  - id: eu.circassians-caucasus
+    name: 切爾克斯人（高加索）
+    kind: people
+    color: "#C58C6A"
+    from: "1815-12"
+    to: "1864-06-02"
+    at: [39.95, 43.90]
+    rx: 2.9
+    ry: 0.9
+    angle: 28
+    kid: 切爾克斯人的許多社群長期生活在西北高加索山脈和黑海東岸。俄軍征服後，很多家庭被迫離開。
+    sources: ["英國議會《安置切爾克斯移民通信》，1864 年"]
+    status: draft
+  - id: eu.circassians-anatolia
+    name: 切爾克斯人（安納托利亞聚落）
+    kind: people
+    color: "#C58C6A"
+    from: "~1860-07"
+    to: "1914-07"
+    at: [36.5, 38.9]
+    rx: 1.0
+    ry: 0.5
+    angle: 20
+    kid: 很多從高加索離開的切爾克斯家庭在鄂圖曼各地落腳，這裡是烏尊亞伊拉高原的聚落之一。
+    sources: ["Vladimir Hamed-Troyansky《Imperial Refuge》，烏尊亞伊拉專章"]
+    status: draft
+  - id: eu.nenets-novaya-zemlya
+    name: 涅涅茨人（新地島聚落）
+    kind: people
+    color: "#74B89E"
+    from: "~1877-07"
+    to: "1914-07"
+    at: [53.0, 72.0]
+    rx: 2.0
+    ry: 0.65
+    angle: -20
+    kid: 一些涅涅茨家庭從大陸移居新地島，在島上狩獵、漁撈。這裡畫的是島南的部分聚落。
+    sources: ["Vadim I. Starkov〈The Population of Novaya Zemlya from 1877 to 1956〉 https://doi.org/10.1089/10889379609377600"]
+    status: draft

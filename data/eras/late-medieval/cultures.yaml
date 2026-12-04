@@ -1,0 +1,136 @@
+cultures:
+  - id: eu.sami-medieval
+    name: 薩米人
+    color: "#A687C4"
+    from: 1001-01
+    to: 1453-06
+    at:
+      - 25
+      - 68.5
+    rx: 10.4
+    ry: 2.7
+    kid: 北方山地與海岸的薩米社群從事捕魚、狩獵和馴鹿活動。
+    sources:
+      - Lars Ivar Hansen、Bjørnar Olsen《薩米人史至 1750 年》
+    kind: people
+    status: draft
+  - id: eu.prussians-medieval
+    name: 古普魯士人
+    color: "#B58146"
+    from: 1001-01
+    to: 1283-08
+    at:
+      - 20.2
+      - 54.4
+    rx: 2.1
+    ry: 0.9
+    kid: 古普魯士人住在波羅的海南岸，多個社群各有自己的領袖。
+    sources:
+      - 彼得·馮·杜斯堡《普魯士編年史》普魯士諸部
+    kind: people
+    status: draft
+  - id: eu.polabian-slavs-medieval
+    name: 波拉比亞斯拉夫人
+    color: "#599DB2"
+    from: 1001-01
+    to: 1168-07
+    at:
+      - 13
+      - 53.3
+    rx: 3.4
+    ry: 1
+    kid: 易北河以東住著不同的斯拉夫社群，有些築城保護聚落。
+    sources:
+      - 赫爾莫德《斯拉夫人編年史》
+    kind: people
+    status: draft
+  - id: eu.pechenegs-medieval
+    name: 佩切涅格人
+    color: "#BD7468"
+    from: 1001-01
+    to: ~1050-07
+    at:
+      - 30.2
+      - 46.1
+    rx: 5.5
+    ry: 1.8
+    kid: 佩切涅格諸部在黑海以北草原活動，也與羅斯和拜占庭往來。
+    sources:
+      - 《往年紀事》羅斯與佩切涅格段
+    kind: people
+    status: draft
+  - id: eu.pechenegs-medieval-danube
+    name: 佩切涅格人
+    color: "#BD7468"
+    from: ~1050-07
+    to: "1091-04-29"
+    at:
+      - 27.5
+      - 44.6
+    rx: 3.8
+    ry: 1.2
+    kid: 一部分佩切涅格人後來向多瑙河下游移動。
+    sources:
+      - 安娜·科穆寧娜《阿歷克塞傳》佩切涅格段
+    kind: people
+    status: draft
+  - id: eu.cumans-steppe
+    name: 庫曼人
+    color: "#C69856"
+    from: ~1050-07
+    to: ~1237-12
+    at:
+      - 34
+      - 47
+    rx: 7
+    ry: 2.3
+    kid: 庫曼人散居黑海以北草原，數個部落時而合作、時而各自行動。
+    sources:
+      - 《往年紀事》1061 年條；《伊帕季耶夫編年史》卡爾卡河段
+    kind: people
+    status: draft
+  - id: eu.cumans-hungary
+    name: 庫曼人
+    color: "#C69856"
+    from: ~1237-12
+    to: ~1270-07
+    at:
+      - 21
+      - 46.9
+    rx: 2.1
+    ry: 0.8
+    kid: 蒙古軍西征時，有些庫曼人進入匈牙利，並在平原定居。
+    sources:
+      - 羅傑《匈牙利遭韃靼人毀壞的哀歌》庫曼難民段
+    kind: people
+    status: draft
+  - id: eu.estonians-medieval
+    name: 愛沙尼亞諸社群
+    color: "#6E92AB"
+    from: 1001-01
+    to: 1227-02
+    at:
+      - 25.1
+      - 58.8
+    rx: 2.4
+    ry: 0.8
+    kid: 愛沙尼亞地區有多個自治聚落，居民在海岸與內陸生活。
+    sources:
+      - 利沃尼亞的亨利《編年史》愛沙尼亞諸地記載
+    kind: people
+    status: draft
+  - id: eu.karelians-medieval
+    name: 卡累利阿人
+    color: "#A77F66"
+    from: 1001-01
+    to: 1323-08
+    at:
+      - 31.3
+      - 62.2
+    rx: 3.6
+    ry: 1.9
+    kid: 森林與湖泊之間，卡累利阿社群沿水路往來和交易。
+    sources:
+      - 《諾夫哥羅德第一編年史》卡累利阿諸條
+    kind: people
+    status: draft

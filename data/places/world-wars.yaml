@@ -1,0 +1,85 @@
+# 兩次世界大戰歷史地圖：本期新增的地點；已有的城市沿用 data/places 其他檔案
+places:
+  - {id: eu.luxembourg, name: 盧森堡市, kind: capital, coord: [6.13, 49.61], tier: 2, modern: 盧森堡盧森堡市, conf: high, status: draft}
+  - {id: eu.liege, name: 列日, kind: city, coord: [5.57, 50.64], tier: 3, modern: 比利時列日, conf: high, status: draft}
+  - {id: eu.tannenberg, name: 坦能堡戰場, kind: battlefield, coord: [20.14, 53.49], tier: 3, modern: 波蘭斯滕巴爾克一帶, conf: high, status: draft}
+  - {id: eu.lviv, name: 利沃夫, kind: city, coord: [24.03, 49.84], tier: 3, modern: 烏克蘭利維夫, conf: high, status: draft}
+  - {id: eu.marne, name: 馬恩河戰場, kind: battlefield, coord: [2.87, 49.01], tier: 3, modern: 法國莫城以北的烏爾克河流域, conf: high, status: draft}
+  - {id: eu.ypres, name: 伊普爾, kind: city, coord: [2.89, 50.85], tier: 3, modern: 比利時伊普爾, conf: high, status: draft}
+  - {id: eu.basra, name: 巴斯拉, kind: city, coord: [47.78, 30.51], tier: 3, modern: 伊拉克巴斯拉, conf: high, status: draft}
+  - {id: eu.gorlice, name: 戈爾利采, kind: city, coord: [21.17, 49.66], tier: 3, modern: 波蘭戈爾利采, conf: high, status: draft}
+  - {id: eu.erzurum, name: 埃爾祖魯姆, kind: city, coord: [41.27, 39.9], tier: 3, modern: 土耳其埃爾祖魯姆, conf: high, status: draft}
+  - {id: eu.lutsk, name: 盧茨克, kind: city, coord: [25.32, 50.75], tier: 3, modern: 烏克蘭盧茨克, conf: high, status: draft}
+  - {id: eu.somme, name: 索姆河戰場, kind: battlefield, coord: [2.71, 50.02], tier: 3, modern: 法國阿爾貝與佩羅訥之間, conf: high, status: draft}
+  - {id: eu.petrograd, name: 彼得格勒, kind: capital, coord: [30.32, 59.95], tier: 2, modern: 俄羅斯聖彼得堡, exists: {from: "1914-08", to: "1924-01-26"}, conf: high, status: draft}
+  - {id: eu.leningrad, name: 列寧格勒, kind: city, coord: [30.32, 59.95], tier: 3, modern: 俄羅斯聖彼得堡, exists: {from: "1924-01-26"}, conf: high, status: draft}
+  - {id: eu.passchendaele, name: 帕森達勒, kind: battlefield, coord: [3.02, 50.9], tier: 3, modern: 比利時帕森達勒, conf: high, status: draft}
+  - {id: eu.kobarid, name: 卡波雷托, kind: city, coord: [13.58, 46.25], tier: 3, modern: 斯洛維尼亞科巴里德, conf: high, status: draft}
+  - {id: eu.helsinki, name: 赫爾辛基, kind: capital, coord: [24.94, 60.17], tier: 2, modern: 芬蘭赫爾辛基, conf: high, status: draft}
+  - {id: eu.tampere, name: 坦佩雷, kind: city, coord: [23.76, 61.5], tier: 3, modern: 芬蘭坦佩雷, conf: high, status: draft}
+  - {id: eu.brest-belarus, name: 布列斯特, kind: city, coord: [23.69, 52.1], tier: 3, modern: 白俄羅斯布列斯特, conf: high, status: draft}
+  - {id: eu.yekaterinburg, name: 葉卡捷琳堡, kind: city, coord: [60.6, 56.84], tier: 3, modern: 俄羅斯葉卡捷琳堡, exists: {to: "1924-11-14"}, conf: high, status: draft}
+  - {id: eu.archangel, name: 阿爾漢格爾斯克, kind: city, coord: [40.54, 64.54], tier: 3, modern: 俄羅斯阿爾漢格爾斯克, conf: high, status: draft}
+  - {id: eu.megiddo, name: 米吉多, kind: battlefield, coord: [35.18, 32.59], tier: 3, modern: 以色列米吉多一帶, conf: high, status: draft}
+  - {id: eu.argonne, name: 阿爾貢森林, kind: battlefield, coord: [5.01, 49.22], tier: 3, modern: 法國阿爾貢森林, conf: high, status: draft}
+  - {id: eu.vittorio-veneto, name: 維托里奧威尼托, kind: battlefield, coord: [12.3, 45.99], tier: 3, modern: 義大利維托里奧威尼托, conf: high, status: draft}
+  - {id: eu.limnos, name: 穆德洛斯, kind: city, coord: [25.27, 39.87], tier: 3, modern: 希臘利姆諾斯島穆德洛斯, conf: high, status: draft}
+  - {id: eu.compiegne, name: 貢比涅, kind: site, coord: [2.83, 49.42], tier: 3, modern: 法國貢比涅森林停戰地, conf: high, status: draft}
+  - {id: eu.izmir, name: 士麥那, kind: city, coord: [27.14, 38.42], tier: 3, modern: 土耳其伊茲密爾, exists: {to: "1930-03-28"}, conf: high, status: draft}
+  - {id: eu.maysalun, name: 邁薩隆山口, kind: battlefield, coord: [36.06, 33.56], tier: 3, modern: 敘利亞大馬士革西郊, conf: high, status: draft}
+  - {id: eu.essen, name: 埃森, kind: city, coord: [7.01, 51.46], tier: 3, modern: 德國埃森, conf: high, status: draft}
+  - {id: eu.istanbul, name: 伊斯坦堡, kind: city, coord: [28.97, 41.01], tier: 3, modern: 土耳其伊斯坦堡, exists: {from: "1930-03-28"}, conf: high, status: draft}
+  - {id: eu.saarbrucken, name: 薩爾布呂肯, kind: city, coord: [6.99, 49.24], tier: 3, modern: 德國薩爾布呂肯, conf: high, status: draft}
+  - {id: eu.guernica, name: 格爾尼卡, kind: city, coord: [-2.68, 43.31], tier: 3, modern: 西班牙格爾尼卡, conf: high, status: draft}
+  - {id: eu.liberec, name: 利貝雷茨, kind: city, coord: [15.06, 50.77], tier: 3, modern: 捷克利貝雷茨, conf: high, status: draft}
+  - {id: eu.komarno, name: 科馬爾諾, kind: city, coord: [18.13, 47.76], tier: 3, modern: 斯洛伐克科馬爾諾, conf: high, status: draft}
+  - {id: eu.klaipeda, name: 克萊佩達, kind: city, coord: [21.12, 55.71], tier: 3, modern: 立陶宛克萊佩達, conf: high, status: draft}
+  - {id: eu.vyborg, name: 維堡, kind: city, coord: [28.75, 60.71], tier: 3, modern: 俄羅斯維堡, conf: high, status: draft}
+  - {id: eu.katyn, name: 卡廷, kind: site, coord: [31.79, 54.77], tier: 3, modern: 俄羅斯斯摩棱斯克以西卡廷森林, conf: high, status: draft}
+  - {id: eu.chisinau, name: 奇西瑙, kind: city, coord: [28.83, 47.01], tier: 3, modern: 摩爾多瓦奇西瑙, conf: high, status: draft}
+  - {id: eu.vichy, name: 維琪, kind: city, coord: [3.43, 46.12], tier: 3, modern: 法國維琪, conf: high, status: draft}
+  - {id: eu.cluj-napoca, name: 克盧日, kind: city, coord: [23.59, 46.77], tier: 3, modern: 羅馬尼亞克盧日－納波卡, conf: high, status: draft}
+  - {id: eu.dobrich, name: 多布里奇, kind: city, coord: [27.83, 43.57], tier: 3, modern: 保加利亞多布里奇, conf: high, status: draft}
+  - {id: eu.zagreb, name: 札格雷布, kind: capital, coord: [15.98, 45.81], tier: 2, modern: 克羅埃西亞札格雷布, conf: high, status: draft}
+  - {id: eu.minsk, name: 明斯克, kind: capital, coord: [27.56, 53.9], tier: 2, modern: 白俄羅斯明斯克, conf: high, status: draft}
+  - {id: eu.auschwitz, name: 奧斯威辛－比克瑙, kind: site, coord: [19.2, 50.03], tier: 3, modern: 波蘭奧斯威辛國立博物館, exists: {from: "1940-05"}, conf: high, status: draft}
+  - {id: eu.babyn-yar, name: 巴賓雅爾, kind: site, coord: [30.45, 50.47], tier: 3, modern: 烏克蘭基輔巴賓雅爾紀念地, conf: high, status: draft}
+  - {id: eu.wannsee, name: 萬湖會議紀念地, kind: site, coord: [13.17, 52.42], tier: 3, modern: 德國柏林萬湖區會議別墅, conf: high, status: draft}
+  - {id: eu.rostov-on-don, name: 頓河畔羅斯托夫, kind: city, coord: [39.72, 47.22], tier: 3, modern: 俄羅斯頓河畔羅斯托夫, conf: high, status: draft}
+  - {id: eu.stalingrad, name: 史達林格勒, kind: city, coord: [44.51, 48.71], tier: 3, modern: 俄羅斯伏爾加格勒, exists: {from: "1925-04-10"}, conf: high, status: draft}
+  - {id: eu.el-alamein, name: 阿拉曼, kind: battlefield, coord: [28.95, 30.83], tier: 3, modern: 埃及阿拉曼, conf: high, status: draft}
+  - {id: eu.kursk, name: 庫斯克, kind: city, coord: [36.19, 51.73], tier: 3, modern: 俄羅斯庫斯克, conf: high, status: draft}
+  - {id: eu.tehran, name: 德黑蘭, kind: capital, coord: [51.39, 35.69], tier: 2, modern: 伊朗德黑蘭, conf: high, status: draft}
+  - {id: eu.normandy, name: 諾曼第登陸海岸, kind: battlefield, coord: [-0.85, 49.36], tier: 3, modern: 法國奧馬哈海灘一帶, conf: high, status: draft}
+  - {id: eu.bastogne, name: 巴斯托涅, kind: city, coord: [5.72, 50], tier: 3, modern: 比利時巴斯托涅, conf: high, status: draft}
+  - {id: eu.yalta, name: 雅爾達, kind: city, coord: [34.17, 44.49], tier: 3, modern: 烏克蘭克里米亞雅爾達, conf: high, status: draft}
+  - {id: eu.potsdam, name: 波茲坦, kind: city, coord: [13.06, 52.4], tier: 3, modern: 德國波茲坦, conf: high, status: draft}
+  - {id: eu.cadaques, name: 卡達克斯, kind: city, coord: [3.28, 42.29], tier: 3, modern: 西班牙卡達克斯, conf: high, status: draft}
+  - {id: eu.sidcup, name: 席德卡普, kind: city, coord: [0.1, 51.43], tier: 3, modern: 英國大倫敦席德卡普, conf: high, status: draft}
+  - {id: eu.gottingen, name: 哥廷根, kind: city, coord: [9.94, 51.54], tier: 3, modern: 德國哥廷根, conf: high, status: draft}
+  - {id: eu.dessau, name: 德紹, kind: city, coord: [12.24, 51.84], tier: 3, modern: 德國德紹, conf: high, status: draft}
+  - {id: eu.daventry, name: 達文特里, kind: city, coord: [-1.16, 52.26], tier: 3, modern: 英國達文特里附近, conf: high, status: draft}
+  - {id: eu.rostock, name: 羅斯托克, kind: city, coord: [12.13, 54.09], tier: 3, modern: 德國羅斯托克, conf: high, status: draft}
+  - {id: eu.bletchley-park, name: 布萊切利園, kind: site, coord: [-0.74, 52], tier: 3, modern: 英國密爾頓凱因斯布萊切利園, conf: high, status: draft}
+  - {id: eu.samara, name: 薩馬拉, kind: city, coord: [50.1, 53.2], tier: 3, modern: 俄羅斯薩馬拉, exists: {to: "1935-01-27"}, conf: high, status: draft}
+  - {id: eu.krasnodar, name: 葉卡捷琳諾達爾, kind: city, coord: [38.97, 45.04], tier: 3, modern: 俄羅斯克拉斯諾達爾, exists: {to: "1920-12"}, conf: high, status: draft}
+  - {id: eu.ternopil, name: 特爾諾皮爾, kind: city, coord: [25.6, 49.55], tier: 3, modern: 烏克蘭特爾諾皮爾, conf: high, status: draft}
+  - {id: eu.shkoder, name: 斯庫台, kind: city, coord: [19.51, 42.07], tier: 3, modern: 阿爾巴尼亞斯庫台, conf: high, status: draft}
+  - {id: eu.kars, name: 卡爾斯, kind: city, coord: [43.1, 40.6], tier: 3, modern: 土耳其卡爾斯, conf: high, status: draft}
+  - {id: eu.koblenz, name: 科布倫茲, kind: city, coord: [7.59, 50.36], tier: 3, modern: 德國科布倫茲, conf: high, status: draft}
+  - {id: eu.al-aqabah, name: 亞喀巴, kind: city, coord: [35.01, 29.53], tier: 3, modern: 約旦亞喀巴, conf: high, status: draft}
+  - {id: eu.prizren, name: 普里茲倫, kind: city, coord: [20.74, 42.21], tier: 3, modern: 科索沃普里茲倫, conf: high, status: draft}
+  - {id: eu.dobro-pole, name: 多布羅波列, kind: battlefield, coord: [21.82, 41], tier: 3, modern: 希臘與北馬其頓交界的沃拉斯山地, conf: high, status: draft}
+  - {id: eu.mlawa, name: 姆瓦瓦, kind: city, coord: [20.38, 53.11], tier: 3, modern: 波蘭姆瓦瓦, conf: high, status: draft}
+  - {id: eu.serafimovich, name: 謝拉菲莫維奇, kind: city, coord: [42.74, 49.58], tier: 3, modern: 俄羅斯伏爾加格勒州謝拉菲莫維奇, conf: high, status: draft}
+  - {id: eu.kalach-on-don, name: 頓河畔卡拉奇, kind: city, coord: [43.53, 48.69], tier: 3, modern: 俄羅斯伏爾加格勒州頓河畔卡拉奇, conf: high, status: draft}
+  - {id: eu.mahilyow, name: 莫吉廖夫, kind: city, coord: [30.34, 53.9], tier: 3, modern: 白俄羅斯莫吉廖夫, conf: high, status: draft}
+  - {id: eu.brindisi, name: 布林迪西, kind: city, coord: [17.94, 40.63], tier: 3, modern: 義大利布林迪西, conf: high, status: draft}
+  - {id: eu.salerno, name: 薩萊諾, kind: city, coord: [14.77, 40.68], tier: 3, modern: 義大利薩萊諾, conf: high, status: draft}
+  - {id: eu.salo, name: 薩洛, kind: city, coord: [10.53, 45.61], tier: 3, modern: 義大利薩洛, conf: high, status: draft}
+  - {id: eu.tirana, name: 地拉那, kind: capital, coord: [19.82, 41.33], tier: 2, modern: 阿爾巴尼亞地拉那, conf: high, status: draft}
+  - {id: eu.amman, name: 安曼, kind: capital, coord: [35.93, 31.95], tier: 2, modern: 約旦安曼, conf: high, status: draft}
+  - {id: eu.kharkiv, name: 哈爾科夫, kind: city, coord: [36.23, 49.99], tier: 3, modern: 烏克蘭哈爾科夫, conf: high, status: draft}
+  - {id: eu.antakya, name: 安塔基亞, kind: city, coord: [36.16, 36.21], tier: 3, modern: 土耳其安塔基亞, conf: high, status: draft}
+  - {id: eu.locarno, name: 洛迦諾, kind: city, coord: [8.8, 46.17], tier: 3, modern: 瑞士洛迦諾, conf: high, status: draft}
+  - {id: eu.gallipoli-landings, name: 加里波利登陸區, kind: battlefield, coord: [26.28, 40.25], tier: 3, modern: 土耳其加里波利半島安扎克灣一帶, conf: medium, status: draft}
