@@ -1217,3 +1217,199 @@ events:
     sources:
       - 波利比烏斯《歷史》1.1–4、3.1–5、12.25e–28a
     status: draft
+  # 羅馬與西地中海
+  - id: eu.bc312-via-appia
+    type: building
+    title: 阿庇亞大道開始興建
+    start: ~-311-01
+    place: eu.appian-gate
+    importance: 1
+    kid: 羅馬修了一條往南的大道。軍隊、商旅和送信的人可以沿路往返羅馬和卡普阿。
+    detail: 前312年任監察官期間開始，後來延伸到布林迪西。現存不同路段的石鋪路面有多次工程。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》卷九, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈阿庇亞大道〉]
+    status: draft
+  - id: eu.bc312-aqua-appia
+    type: building
+    title: 第一條公用水道把水引進羅馬
+    start: ~-311-01
+    place: eu.rome-forum
+    importance: 1
+    kid: 水道靠地面的高低差把泉水送進城。第一條水道大部分藏在地下，替城裡的人多添一處水源。
+    detail: 前312年開工，故地點標城內供水區而非首段取水處。弗龍提努斯曾主管帝國羅馬供水，撰書時已距工程數百年。
+    topics: [tech]
+    people: [阿庇烏斯・克勞狄・凱庫斯, 蓋烏斯・普勞提烏斯]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc272-anio-vetus
+    type: building
+    title: 第二條水道從阿涅內河引水
+    start: ~-271-01
+    place: eu.aquae-anio
+    importance: 2
+    kid: 羅馬的用水變多，工匠從更遠的河谷引水進城。水道穿過山地，多數水流走在地下。
+    detail: 工程通常定前272年動工，前260年代初完工。地點標取水河谷。
+    topics: [tech]
+    people: [庫里烏斯・登塔圖斯, 羅馬水道工匠]
+    evidence: [record, archaeology]
+    sources: [弗龍提努斯《羅馬水道志》]
+    status: draft
+  - id: eu.bc250-archimedes
+    type: science
+    title: 阿基米德研究東西為何浮起
+    start: ~-249-01
+    place: eu.syracuse
+    importance: 1
+    kid: 有些東西在水中會浮起來，有些會沉下去。阿基米德用重量和排開的水來解釋這個現象。
+    detail: 《論浮體》成書年代無確切記錄，以阿基米德活動中期表示，不採浴場喊叫的傳說。
+    topics: [tech]
+    people: [阿基米德]
+    evidence: [record]
+    sources: [阿基米德《論浮體》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
+    status: draft
+  - id: eu.bc240-livius-andronicus
+    type: work
+    title: 荷馬史詩有了早期拉丁譯本
+    start: ~-239-01
+    place: eu.rome
+    importance: 1
+    kid: 一位懂希臘語和拉丁語的作家，把奧德修斯的冒險寫成拉丁詩。說拉丁語的人也能讀到這個故事。
+    detail: 前240年是他在羅馬公開演劇的傳統紀年，翻譯《奧德賽》的年份未定。譯本僅有後世轉引片段。
+    topics: [thought-arts]
+    people: [李維烏斯・安德羅尼庫斯]
+    evidence: [record]
+    sources: [格利烏斯《阿提卡之夜》, 西塞羅《布魯圖斯》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc220-via-flaminia
+    type: building
+    title: 弗拉米尼亞大道通往亞得里亞海
+    start: ~-219-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬修路穿過亞平寧山區，通往東岸的里米尼。從羅馬往北送糧、行軍和旅行更方便了。
+    detail: 修築約在弗拉米尼烏斯任監察官時。古道多次整修，地點標北端港城。
+    topics: [tech]
+    people: [蓋烏斯・弗拉米尼烏斯, 羅馬道路工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史提要》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc211-denarius
+    type: invention
+    title: 銀幣成為羅馬常用的錢
+    start: ~-210-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 羅馬開始大量使用狄納里銀幣。這種錢方便發軍餉，也能在不同城市裡買東西。
+    detail: 以第二次布匿戰爭期間的鑄幣改革約前211年為基準。早於狄納里的羅馬銀幣已存在。
+    topics: [tech]
+    people: [羅馬鑄幣工匠]
+    evidence: [archaeology, inscription]
+    sources: [麥可・克勞福德《羅馬共和鑄幣》RRC 44, 英國博物館羅馬共和銀幣藏品]
+    status: draft
+  - id: eu.bc205-plautus
+    type: work
+    title: 普勞圖斯寫拉丁喜劇
+    start: ~-204-01
+    place: eu.rome
+    importance: 1
+    kid: 普勞圖斯把希臘喜劇的情節改寫成拉丁語。舞臺上有誤會、雙胞胎和想出點子的角色。
+    detail: 普勞圖斯的創作年代跨前3世紀末至前184年。選約前205年展示，現存劇本的大部分首演年月無法確定。
+    topics: [thought-arts]
+    people: [普勞圖斯]
+    evidence: [record]
+    sources: [普勞圖斯《一罈黃金》《孿生兄弟》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc190-ennius-annals
+    type: work
+    title: 恩尼烏斯用長詩寫羅馬歷史
+    start: ~-189-01
+    place: eu.rome
+    importance: 2
+    kid: 恩尼烏斯把羅馬人的故事寫成拉丁長詩。朗誦時，聽眾能從有節奏的詩句記住故事。
+    detail: 《編年史》寫作橫跨前二世紀初幾十年，取約前190年。作品殘缺，主要自後人引文得知。
+    topics: [thought-arts]
+    people: [恩尼烏斯]
+    evidence: [record]
+    sources: [恩尼烏斯《編年史》殘篇, 西塞羅《布魯圖斯》]
+    status: draft
+  - id: eu.bc187-via-aemilia
+    type: building
+    title: 艾米利亞大道串起波河谷城市
+    start: ~-186-01
+    place: eu.ariminum
+    importance: 2
+    kid: 羅馬從里米尼往平原北邊修路，把原有的殖民城市接在一起。人們沿路運貨，也可在城鎮停下補給。
+    detail: 前187年主要路段相連，終點為皮亞琴察。使用與維修可延續數百年。
+    topics: [tech]
+    people: [馬爾庫斯・艾米利烏斯・雷必達]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bc186-bacchanalia-decree
+    type: belief
+    title: 元老院限制酒神祭聚會
+    start: '-185-10'
+    place: eu.rome-forum
+    importance: 2
+    kid: 義大利有人參加酒神祭。羅馬元老院擔心不受監督的聚會，於是要求辦祭典前先取得許可。
+    detail: 青銅銘文自義大利南部發現。李維對酒神祭的描述適合與法令對讀，不能直接視為參與者的觀點。
+    topics: [thought-arts]
+    people: [羅馬元老院, 酒神祭參與者]
+    evidence: [record, inscription]
+    sources: [《酒神祭元老院決議》CIL I² 581, 李維《羅馬史》]
+    status: draft
+  - id: eu.bc184-basilica-porcia
+    type: building
+    title: 羅馬廣場增加有屋頂的公共大廳
+    start: ~-183-01
+    place: eu.rome-forum
+    importance: 2
+    kid: 下雨時，人們也能在有屋頂的大廳談生意、等候審案，不必都擠在露天廣場。
+    detail: 加圖前184年任監察官時建波爾基亞巴西利卡。現存遺構難以辨認，圖釘用古議事區附近。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [李維《羅馬史》, 普魯塔克《希臘羅馬名人傳》〈老加圖傳〉]
+    status: draft
+  - id: eu.bc174-emporium-storehouses
+    type: building
+    title: 台伯河港附近修建大型柱廊
+    start: ~-173-01
+    place: eu.porticus-aemilia
+    importance: 2
+    kid: 運糧和貨物的船沿台伯河進城。港邊的大型柱廊讓搬運和存放貨品有了更多空間。
+    detail: 李維記前193與前174年的相關工程，前二世紀的泰斯塔喬大建築常與柱廊相聯，但也有船庫之說，前174年取李維記載的擴建期。
+    topics: [tech]
+    people: [羅馬港務工匠]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》, Pleiades 51787060：Porticus Aemilia]
+    status: draft
+  - id: eu.bc166-terence
+    type: work
+    title: 泰倫提烏斯的喜劇登上舞台
+    start: ~-165-01
+    place: eu.rome
+    importance: 2
+    kid: 泰倫提烏斯寫的喜劇讓長輩、年輕人和僕人都有話說。有些角色為一件小事爭吵，後來才發現自己想錯了。
+    detail: 《安德羅斯女子》劇題資料列前166年。作者生平多出於後世傳記，不以完整經歷作事件。
+    topics: [thought-arts]
+    people: [泰倫提烏斯]
+    evidence: [record]
+    sources: [泰倫提烏斯《安德羅斯女子》劇題說明, 蘇維托尼烏斯〈泰倫提烏斯傳〉]
+    status: draft
+  - id: eu.bc160-cato-farming
+    type: work
+    title: 老加圖整理農莊的做法
+    start: ~-159-01
+    place: eu.rome
+    importance: 2
+    kid: 老加圖用拉丁語記下如何照料橄欖、釀酒和管理農莊。今天讀這本書，可以看到當時人怎麼分配農活。
+    detail: 《農業志》成書時間為約前二世紀中葉。內容包含奠基於奴役勞動的管理方式，從文獻理解當時經濟。
+    topics: [tech]
+    people: [老加圖]
+    evidence: [record]
+    sources: [老加圖《農業志》]
+    status: draft

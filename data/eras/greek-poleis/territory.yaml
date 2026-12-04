@@ -213,7 +213,6 @@ changes:
   - {t: ~-799-01, unit: greece.barca, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
   - {t: ~-799-01, unit: greece.euesperides, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
   - {t: ~-799-01, unit: greece.marmarica, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
-  - {t: ~-799-01, unit: greece.etruria, owner: eu.etruria, note: 塔爾奎尼亞等城的維拉諾瓦至早期伊特拉斯坎文化延續，只代表此格多個城的核心。}
   - {t: ~-799-01, unit: greece.rome, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
   - {t: ~-799-01, unit: greece.latium, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
   - {t: ~-799-01, unit: greece.umbria, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
@@ -676,7 +675,7 @@ changes:
   - {t: ~-340-07, unit: greece.odrysia, owner: eu.macedon, event: eu.bc341-philip-thrace, note: 依狄奧多羅斯16.71、16.74，色雷斯內陸與多里斯科斯道路控制；仍保留希臘港市和部分部族地。}
   - {t: ~-340-07, unit: greece.doriscus, owner: eu.macedon, event: eu.bc341-philip-thrace, note: 依狄奧多羅斯16.71、16.74，色雷斯內陸與多里斯科斯道路控制；仍保留希臘港市和部分部族地。}
   - {t: ~-338-11, unit: greece.elatea, owner: eu.macedon, event: eu.bc339-late-elatea}
-  - {t: ~-337-07, unit: greece.latium, owner: eu.rome, event: eu.bc338-latin-settlement, note: 李維8.14；拉丁姆格涵蓋逐步納入的多城，以羅馬直接整合的主要區域示意。卡普阿、庫米不一併換色。}
+  - {t: ~-337-07, unit: greece.latium, owner: eu.rome, event: eu.bc338-latin-settlement, note: 李維8.14；拉丁姆格涵蓋逐步納入的多城，以羅馬直接整合的主要區域示意。庫米不一併換色。}
   - {t: ~-337-08, unit: greece.thebes, owner: eu.macedon, event: eu.bc338-chaeronea-macedonian-victory, note: 前338年戰後在卡德墨亞入駐馬其頓軍並更換政制，地格以衛城實控為主。}
   - {t: ~-337-10, unit: greece.orchomenos, owner: eu.greek-cities, note: 保薩尼亞斯9.1.8、9.37.8，戰後復建的安排，以同年秋的政治斷點約示，完整重建需多年。}
   - {t: ~-337-10, unit: greece.plataea, owner: eu.greek-cities, note: 保薩尼亞斯9.1.8、9.37.8，戰後復建的安排，以同年秋的政治斷點約示，完整重建需多年。}
@@ -710,3 +709,101 @@ changes:
   - {t: ~-337-10, unit: greece.oropos, owner: eu.athens, note: 保薩尼亞斯 1.34.1：腓力把奧羅波斯交給雅典。}
   - {t: ~-341-07, unit: greece.cassope, owner: eu.epirus, event: eu.bc342-epirus-alexander, note: 狄摩西尼 7.32：腓力把卡索佩亞的沿岸城鎮交給伊庇魯斯王亞歷山大。}
   - {t: ~-531-07, unit: greece.megalopolis, owner: eu.peloponnesian-league, note: 修昔底德 5.33、5.67：阿卡迪亞南部各村落跟隨斯巴達出兵；加入年代依其他阿卡迪亞城約示。}
+  # ── 義大利中北部、西地中海與黑海（前 509 年以後取自原「羅馬共和」時間軸）──
+  - {t: ~-799-01, unit: greece.praeneste, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.tarracina, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.veii, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.tarquinii, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.clusium, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.volaterrae, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.pisae, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.florentia, owner: eu.etruria, note: 伊特拉斯坎城市承接鐵器時代的維拉諾瓦文化，早期只代表此格主要城市。大都會藝術博物館義大利半島年表。}
+  - {t: ~-799-01, unit: greece.sena-gallica, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.ariminum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.picenum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.sabini, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.marsi, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.beneventum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.luceria, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.cannae, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.bononia, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.placentia, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.mediolanum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.cremona, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.verona, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.patavium, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.aquileia, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.histria, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.taurini, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.dertona, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.genua, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.albingaunum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.carales, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.tharros, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.turris, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.corsica, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.massilia, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.alpes-maritimae, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.tomis, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.sinope, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.cappadocia, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.amasea, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.amisus, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.carthago, owner: eu.carthage, note: 迦太基與烏提卡是腓尼基移民建立的港口，傳統年代早於前 800 年；整格只代表港口及近郊。}
+  - {t: ~-799-01, unit: greece.utica, owner: eu.carthage, note: 迦太基與烏提卡是腓尼基移民建立的港口，傳統年代早於前 800 年；整格只代表港口及近郊。}
+  - {t: ~-799-01, unit: greece.hadrumetum, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.zama, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.tacape, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.capsa, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.hippo, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.theveste, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.cirta, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.tyras, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.olbia-pontica, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.chersonesus, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-799-01, unit: greece.bosporus, owner: null, note: 約前 800 年的整格歸屬未能確認，保留地色。}
+  - {t: ~-655-07, unit: greece.tomis, owner: eu.greek-cities, note: 米利都移民約前 657 年建立伊斯特羅斯，托米斯稍晚；歐西比烏斯《編年史》年份，只代表沿岸港口。}
+  - {t: ~-630-07, unit: greece.sinope, owner: eu.greek-cities, note: 米利都移民約前 631 年（歐西比烏斯《編年史》）定居錫諾普。}
+  - {t: ~-599-07, unit: greece.massilia, owner: eu.greek-cities, note: 弗凱亞移民約前 600 年建立馬賽，修昔底德《伯羅奔尼撒戰爭史》1.13、斯特拉波《地理志》4.1。}
+  - {t: ~-599-07, unit: greece.olbia-pontica, owner: eu.greek-cities, note: 米利都移民約前六世紀初定居奧爾比亞，希羅多德《歷史》4.17–18 記其居民；只代表河口城鎮。}
+  - {t: ~-574-07, unit: greece.bosporus, owner: eu.greek-cities, note: 米利都移民約前六世紀前半建立潘提卡派翁，斯特拉波《地理志》7.4.4；只代表海峽兩岸城鎮。}
+  - {t: ~-563-07, unit: greece.amisus, owner: eu.greek-cities, note: 希臘移民約前 564 年建立阿米蘇斯（偽斯基姆諾斯）。}
+  - {t: ~-549-07, unit: greece.hadrumetum, owner: eu.carthage, note: 迦太基約前六世紀中葉起帶領北非沿岸的腓尼基港口，年代概估。查士丁 18.7。}
+  - {t: ~-549-07, unit: greece.tyras, owner: eu.greek-cities, note: 聶斯特河口的米利都移民聚落，約前六世紀；只代表河口城鎮。}
+  - {t: ~-545-12, unit: greece.sinope, owner: eu.persia, event: eu.bc546-sardis-falls, note: 呂底亞失陷後黑海南岸一併示意為波斯治下，確年不詳。希羅多德《歷史》3.90。}
+  - {t: ~-545-12, unit: greece.cappadocia, owner: eu.persia, event: eu.bc546-sardis-falls, note: 哈利斯河以東原屬米底，居魯士與克羅伊斯交戰時已在波斯一方。希羅多德《歷史》1.72–76。}
+  - {t: ~-545-12, unit: greece.amasea, owner: eu.persia, event: eu.bc546-sardis-falls, note: 哈利斯河以東原屬米底，居魯士與克羅伊斯交戰時已在波斯一方。希羅多德《歷史》1.72–76。}
+  - {t: ~-545-12, unit: greece.amisus, owner: eu.persia, event: eu.bc546-sardis-falls, note: 呂底亞失陷後黑海南岸一併示意為波斯治下，確年不詳。希羅多德《歷史》3.90。}
+  - {t: ~-534-07, unit: greece.carales, owner: eu.carthage, note: 阿拉利亞海戰後迦太基介入薩丁尼亞，查士丁 18.7；年代概估。}
+  - {t: ~-534-07, unit: greece.tharros, owner: eu.carthage, note: 阿拉利亞海戰後迦太基介入薩丁尼亞，查士丁 18.7；年代概估。}
+  - {t: ~-529-07, unit: greece.bononia, owner: eu.etruria, note: 伊特拉斯坎人約前六世紀後半進入波河流域，李維《羅馬史》5.33；年代依考古概估。}
+  - {t: ~-529-07, unit: greece.placentia, owner: eu.etruria, note: 伊特拉斯坎人約前六世紀後半進入波河流域，李維《羅馬史》5.33；年代依考古概估。}
+  - {t: ~-529-07, unit: greece.cremona, owner: eu.etruria, note: 伊特拉斯坎人約前六世紀後半進入波河流域，李維《羅馬史》5.33；年代依考古概估。}
+  - {t: ~-529-07, unit: greece.verona, owner: eu.etruria, note: 伊特拉斯坎人約前六世紀後半進入波河流域，李維《羅馬史》5.33；年代依考古概估。}
+  - {t: ~-527-07, unit: greece.chersonesus, owner: eu.greek-cities, note: 考古見前六世紀末的希臘聚落，傳統建城在前 422／421 年，取較早的考古年代。}
+  - {t: ~-508-01, unit: greece.turris, owner: eu.carthage, note: 第一次羅馬條約把薩丁尼亞列為迦太基的勢力範圍。波利比烏斯《歷史》3.22。}
+  - {t: ~-508-01, unit: greece.zama, owner: eu.carthage, note: 迦太基內陸腹地的擴張年代不詳，沿用前 509 年第一次羅馬條約時的概略範圍。波利比烏斯《歷史》3.22。}
+  - {t: ~-508-01, unit: greece.tacape, owner: eu.carthage, note: 小蘇爾特灣沿岸貿易站，沿用前 509 年第一次羅馬條約時的概略範圍。波利比烏斯《歷史》3.22。}
+  - {t: ~-479-01, unit: greece.bosporus, owner: eu.bosporus, note: 狄奧多羅斯《歷史叢書》。以海峽兩岸主要城市的聯合為王國起點近似。}
+  - {t: ~-395-01, unit: greece.veii, owner: eu.rome, event: eu.bc396-veii, note: 以主要治所維伊代表此格。}
+  - {t: ~-394-01, unit: greece.placentia, owner: null, note: 波利比烏斯《歷史》2.17記凱爾特人把伊特拉斯坎人逐出波河平原並占據其地；發生在高盧人攻入羅馬之前，年份為推估。}
+  - {t: ~-394-01, unit: greece.cremona, owner: null, note: 波利比烏斯《歷史》2.17記凱爾特人把伊特拉斯坎人逐出波河平原並占據其地；發生在高盧人攻入羅馬之前，年份為推估。}
+  - {t: ~-394-01, unit: greece.verona, owner: null, note: 波利比烏斯《歷史》2.17記凱爾特人把伊特拉斯坎人逐出波河平原並占據其地；發生在高盧人攻入羅馬之前，年份為推估。}
+  - {t: ~-349-01, unit: greece.bononia, owner: null, note: 波利比烏斯《歷史》2.17記凱爾特人把伊特拉斯坎人逐出波河平原並占據其地；波隆那較晚由波伊人取得，年份依考古推估。}
+  - {t: ~-337-01, unit: greece.praeneste, owner: eu.rome, event: eu.bc338-latin-settlement, note: 東拉丁姆以戰後條約體系表示，卡普阿採無投票權公民資格與戰後盟約。}
+  # 與下一期交接時校正
+  - {t: ~-477-04, unit: greece.perinthus, owner: eu.greek-cities, note: 波斯退出歐洲一側後各城自主，比照海峽諸城。修昔底德《伯羅奔尼撒戰爭史》1.94–95。}
+  - {t: ~-453-07, unit: greece.perinthus, owner: eu.delian-league, event: eu.bc454-treasury-transfer, note: 佩林托斯列入雅典貢金表，比照海峽諸城。}
+  - {t: ~-403-05, unit: greece.perinthus, owner: eu.greek-cities, event: eu.bc404-athens-surrenders, note: 雅典投降後各城自主；前 340 年仍能抵抗腓力。狄奧多羅斯《歷史叢書》16.74。}
+  - {t: ~-376-07, unit: greece.bithynia, owner: eu.bithynia, note: 巴斯約前 377 年起領導比提尼亞人，門農《赫拉克利亞史》殘篇 12；名義上仍在波斯治下。}
+  - {t: ~-366-07, unit: greece.thermon, owner: eu.aetolia, note: 前 367 年雅典銘文已提到埃托利亞人的共同組織；只代表同盟核心。}
+  - {t: ~-363-07, unit: greece.cyzicus, owner: eu.greek-cities, note: 庫濟庫斯前 364 年得雅典軍援而解圍，之後自行防守。狄奧多羅斯《歷史叢書》15.81。}
+  - {t: ~-337-07, unit: greece.messana, owner: eu.greek-cities, note: 提摩萊翁與迦太基議和後，西西里東岸各希臘城自主。狄奧多羅斯《歷史叢書》16.82。}
+  - {t: ~-337-07, unit: greece.katane, owner: eu.greek-cities, note: 提摩萊翁與迦太基議和後，西西里東岸各希臘城自主。狄奧多羅斯《歷史叢書》16.82。}
+  - {t: ~-337-07, unit: greece.naxos-sicily, owner: eu.greek-cities, note: 提摩萊翁與迦太基議和後，西西里東岸各希臘城自主。狄奧多羅斯《歷史叢書》16.82。}
+  - {t: ~-511-07, unit: greece.tripolis, owner: eu.carthage, note: 迦太基人與當地人趕走多里歐斯的移民，沿岸成為其勢力範圍。希羅多德《歷史》5.42。}
+  - {t: ~-511-07, unit: greece.syrtis, owner: eu.carthage, note: 迦太基人與當地人趕走多里歐斯的移民，沿岸成為其勢力範圍。希羅多德《歷史》5.42。}
+  - {t: ~-545-12, unit: greece.lycaonia, owner: eu.persia, event: eu.bc546-sardis-falls, note: 安納托利亞高原一併示意為波斯總督區，當地社群常自行其是。}
+  - {t: ~-337-08, unit: greece.capua, owner: eu.rome, event: eu.bc338-latin-settlement, note: 卡普阿取得無投票權的羅馬公民身分，地方政制延續。李維《羅馬史》8.14。}
+  - {t: ~-337-09, unit: greece.naupactus, owner: eu.aetolia, note: 腓力二世把瑙帕克圖斯交給埃托利亞人。斯特拉波《地理志》9.4.7。}
+  - {t: ~-799-01, unit: greece.scodra, owner: null, note: 伊利里亞諸部的土地，保留地色。}

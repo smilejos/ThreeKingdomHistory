@@ -382,10 +382,10 @@ polities:
     color: "#7A4FB0"
     kind: court
     active:
-      from: ~-549-07
+      from: ~-799-01
     capitals:
       - place: eu.carthage
-        from: ~-549-07
+        from: ~-799-01
     kid: 迦太基的船往來北非和西西里。它在西西里西部有港口，也與敘拉古競爭。
     sources:
       - 狄奧多羅斯《歷史叢書》11.20–26、14.47–55
@@ -516,3 +516,36 @@ polities:
       - name: 亞歷山大一世（伊庇魯斯）
         from: ~-341-07
         title: 國王
+  - id: eu.bosporus
+    name: 博斯普魯斯王國
+    flag: 博
+    color: '#6F8FC8'
+    kind: court
+    active: {from: ~-479-01}
+    capitals: [{place: eu.panticapaeum, from: ~-479-01}]
+    leaders: [{name: 博斯普魯斯王國, from: ~-479-01, to: ~-437-01}, {name: 斯巴托科斯一世, from: ~-437-01, title: 國王, to: ~-432-01}, {name: 博斯普魯斯王國, from: ~-432-01}]
+    kid: 刻赤海峽兩岸的港城組成王國。船隻把小麥運到其他希臘城市。
+    sources: [狄奧多羅斯《歷史叢書》, 斯特拉波《地理志》]
+    status: draft
+  - id: eu.bithynia
+    name: 比提尼亞
+    flag: 比
+    color: '#447B39'
+    kind: court
+    active: {from: ~-376-07}
+    capitals: []
+    kid: 比提尼亞的統治者守住小亞細亞西北部，後來建立王國，並興建尼科米底亞。
+    sources: [梅農《赫拉克利亞史》節本 FGrHist 434 F1，第12、20段]
+    status: draft
+    leaders: [{name: 巴斯, from: ~-376-07}]
+  - id: eu.aetolia
+    name: 埃托利亞同盟
+    flag: 埃托
+    color: '#686C9A'
+    kind: local
+    active: {from: ~-366-07}
+    capitals: [{place: eu.thermum, from: ~-366-07}]
+    kid: 希臘西部幾個城鎮組成同盟，曾保護德爾菲，也曾和羅馬、馬其頓合作或交戰。
+    sources: [狄奧多羅斯《歷史叢書》18.8, 波利比烏斯《歷史》4.25、5.6–9]
+    status: draft
+    leaders: []

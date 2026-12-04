@@ -148,15 +148,10 @@ polities:
     flag: 德
     color: '#444F7B'
     kind: court
-    active:
-      from: '-335-10'
-    capitals:
-      - place: eu.rhodus
-        from: '-335-10'
+    active: {from: '-331-07'}
+    capitals: [{place: eu.rhodus, from: '-331-07'}]
     kid: 島上的人靠港口交易，也派船保護航線。羅德島有自己的政府，常和附近諸國合作。
-    sources:
-      - 狄奧多羅斯《歷史叢書》20.81–100
-      - 波利比烏斯《歷史》4.46–52
+    sources: [狄奧多羅斯《歷史叢書》20.81–100, 波利比烏斯《歷史》4.46–52]
     status: draft
   - id: eu.bithynia
     name: 比提尼亞
@@ -1028,21 +1023,12 @@ polities:
     flag: 羅
     color: '#B5483A'
     kind: court
-    active:
-      from: '-167-05'
-    capitals:
-      - place: eu.rome
-        from: '-167-05'
-    kid: 羅馬從亞得里亞海西面渡海，在希臘和馬其頓結盟或交戰，後來建立馬其頓行省。
-    sources:
-      - 波利比烏斯《歷史》2.11–12、18.44–46
-      - 李維《羅馬史》45.29
-      - 尤特羅庇烏斯《羅馬史摘要》4.13–14
+    active: {from: '-335-10'}
+    capitals: [{place: eu.rome, from: '-335-10'}]
+    leaders: [{name: 執政官與元老院, from: '-335-10'}]
+    kid: 羅馬起初是一座城。它靠選出的官員處理政事，經過結盟和征戰，逐步掌管地中海許多地方。
+    sources: [李維《羅馬史》, 波利比烏斯《歷史》, 阿庇安《內戰史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
     status: draft
-    leaders:
-      - name: 執政官與元老院
-        from: '-218-06'
-        title: 共和政府
   - id: eu.pharos-demetrius
     name: 法羅斯的德米特里
     flag: 法
@@ -1374,3 +1360,102 @@ polities:
       - 狄奧多羅斯《歷史叢書》19.59、19.79、20.21
       - 帕羅斯年表 B17
     status: draft
+  - id: eu.syracuse
+    name: 敘拉古
+    flag: 敘
+    color: '#D57E92'
+    kind: court
+    active: {from: '-335-10', to: ~-211-10}
+    capitals: [{place: eu.syracuse, from: '-335-10'}]
+    leaders: []
+    kid: 敘拉古是西西里的港城。有時它和迦太基交戰，有時它和羅馬結盟。
+    sources: [希羅多德《歷史》, 狄奧多羅斯《歷史叢書》, 波利比烏斯《歷史》]
+    status: draft
+  - id: eu.carthage
+    name: 迦太基
+    flag: 迦
+    color: '#7A4FB0'
+    kind: court
+    active: {from: '-335-10', to: ~-145-04}
+    capitals: [{place: eu.carthage, from: '-335-10'}]
+    leaders: []
+    kid: 迦太基是北非的大港。它的船到各地做生意，也和羅馬打了三次大戰。
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・布匿戰爭》]
+    status: draft
+  - id: eu.numidia
+    name: 努米底亞
+    flag: 努
+    color: '#44657B'
+    kind: court
+    active: {from: ~-202-01}
+    capitals: [{place: eu.cirta, from: ~-202-01}]
+    leaders: [{name: 馬西尼薩, from: ~-202-01, title: 國王, to: ~-147-01}, {name: 密西普薩, from: ~-147-01, title: 國王}]
+    kid: 努米底亞在北非。它的騎兵曾幫過迦太基，也幫過羅馬，國王想替自己的家園爭取更大的空間。
+    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・布匿戰爭》, 撒路斯提烏斯《朱古達戰爭》]
+    status: draft
+  - id: eu.samnium
+    name: 薩莫奈同盟
+    flag: 薩
+    color: '#23889F'
+    kind: local
+    active: {from: ~-325-01, to: ~-289-01}
+    capitals: [{place: eu.bovianum, from: ~-325-01}]
+    leaders: []
+    kid: 幾支住在義大利中部山地的薩莫奈人聯手作戰。他們和羅馬爭奪附近的城市。
+    sources: [李維《羅馬史》卷八至十, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.etruria
+    name: 伊特拉斯坎城邦
+    flag: 伊
+    color: '#99499A'
+    kind: local
+    active: {from: '-335-10', to: ~-264-01}
+    capitals: []
+    leaders: []
+    kid: 羅馬北邊有許多伊特拉斯坎城市。它們會一起祭祀，有時也聯手打仗。
+    sources: [李維《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.phoenicians
+    name: 腓尼基港城
+    flag: 腓
+    color: '#AF6050'
+    kind: local
+    active: {from: '-335-10', to: ~-236-07}
+    capitals: [{place: eu.gades, from: '-335-10'}]
+    leaders: []
+    kid: 來自地中海東岸的商人在伊比利半島南岸建立港城，船隻載著金屬、魚貨和陶器往來。
+    sources: [斯特拉波《地理志》, 理查德・塔爾伯特主編《巴林頓希臘羅馬世界地圖集》]
+    status: draft
+  - id: eu.mauretania
+    name: 茅利塔尼亞
+    flag: 茅
+    color: '#A5A050'
+    kind: court
+    active: {from: ~-205-01}
+    capitals: []
+    leaders: [{name: 布庫斯一世, from: ~-205-01, title: 國王}]
+    kid: 茅利塔尼亞在北非西部。布庫斯與羅馬合作，換得努米底亞的一部分土地。
+    sources: [撒路斯提烏斯《朱古達戰爭》, 阿庇安《羅馬史・布匿戰爭》, 卡西烏斯・狄奧《羅馬史》]
+    status: draft
+  - id: eu.noricum
+    name: 諾里庫姆
+    flag: 諾
+    color: '#5F9C6E'
+    kind: court
+    active: {from: ~-169-01}
+    capitals: []
+    leaders: []
+    kid: 諾里庫姆在阿爾卑斯山東邊。當地的鐵很有名，王國和羅馬做生意。
+    sources: [斯特拉波《地理志》, 李維《羅馬史提要》]
+    status: draft
+  - id: eu.messenia
+    name: 美塞尼亞
+    flag: 美
+    color: '#BE5725'
+    kind: court
+    active: {from: '-335-10', to: '-190-07'}
+    capitals: [{place: eu.messene, from: '-335-10'}]
+    kid: 脫離斯巴達後，美塞尼亞人興建美塞涅城，重新建立自己的家園。
+    sources: [保薩尼亞斯《希臘志》4.26–27]
+    status: draft
+    leaders: []

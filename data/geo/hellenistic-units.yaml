@@ -1,15 +1,16 @@
-# 亞歷山大與希臘化時代（前 336–前 146）的地理單元。
+# 亞歷山大與羅馬崛起（前 336–前 146）的地理單元：東到印度，西到伊比利（檔尾的西地中海格取自 rome 單元集）。
+# 
 # 西部沿用羅馬格的地名與座標，再依希臘城邦、愛琴海島嶼、小亞細亞和黎凡特的爭奪地細切。
 # 東部以古波斯總督區內的城市、河谷、山口和綠洲為骨架。地點涵蓋整個時段，格界是 Voronoi 近似。
 # 城市定位用 Pleiades，近代代表點用 Natural Earth，控制格形的手定點另列。詳見 GEO-HELLENISTIC-REPORT.md。
 unit_set: hellenistic
 map:
-  projection: {parallels: [26.5, 42.5], center: 48.25}
-  units_bbox: [18.5, 22.5, 78, 46.8]
+  projection: {parallels: [28, 46], center: 34}
+  units_bbox: [-11.5, 22.5, 78, 50.5]
   units_lat: 34.65
-  base_bbox: [-18, 7, 108, 64]
-  relief_bbox: [-18, 10, 108, 60]
-  view: [19.6, 26.2, 75.4, 45.0]
+  base_bbox: [-29, 8, 108, 64]
+  relief_bbox: [-29, 10.5, 108, 60]
+  view: [-8, 24.5, 74, 47.5]
   land: [ne50m]
   seed_radius: 2.75
   min_area: 0.001
@@ -18,6 +19,11 @@ map:
   label_groups:
     巴爾幹: [馬其頓, 色雷斯]
     希臘: [希臘, 愛琴海]
+    西西里: [西西里與諸島]
+    利比亞: [昔蘭尼加與的黎波里]
+    伊利里亞: [阿爾卑斯與多瑙河]
+    迦太基: [北非]
+    努米底亞: [努米底亞與茅利塔尼亞]
     黎凡特: [敘利亞, 黎凡特]
     河中: [粟特]
     印度西北: [旁遮普]
@@ -93,14 +99,14 @@ units:
   - {id: hellenistic.abdera, name: 阿布德拉, zhou: 色雷斯, seat: "Abdera", anchors: []}
   - {id: hellenistic.lysimachia, name: 利西馬基亞, zhou: 色雷斯, seat: "Lysimacheia", anchors: []}
   - {id: hellenistic.serdica, name: 塞爾迪卡, zhou: 色雷斯, seat: "Serdica", anchors: ["Pautalia"]}
-  - {id: hellenistic.odessus, name: 敖德索斯, zhou: 色雷斯, seat: "Odessos", anchors: []}
-  - {id: hellenistic.histria, name: 伊斯特羅斯, zhou: 色雷斯, seat: "Istros", anchors: ["Callatis", "Tomis"]}
+  - {id: hellenistic.odessus, name: 敖德索斯, zhou: 色雷斯, seat: "Odessos", anchors: [], radius: 0.7}
+  - {id: hellenistic.histria, name: 伊斯特羅斯, zhou: 色雷斯, seat: "Istros", anchors: ["Callatis", "Tomis"], radius: 0.7}
   - {id: hellenistic.pleven, name: 多瑙河南岸, zhou: 色雷斯, seat: "Pleven", anchors: ["Dimum", "Nicopolis ad Istrum"]}
   - {id: hellenistic.ratiaria, name: 拉提亞里亞, zhou: 色雷斯, seat: "Ratiaria", anchors: []}
   - {id: hellenistic.dimum-north, name: 多瑙河北岸, zhou: 色雷斯, seat: "多瑙河北岸", anchors: []}
   # 黑海北岸
-  - {id: hellenistic.tyras, name: 提拉斯, zhou: 黑海北岸, seat: "Tyras", anchors: ["Noviodunum", "多瑙河北岸河口"]}
-  - {id: hellenistic.olbia-pontica, name: 奧爾比亞, zhou: 黑海北岸, seat: "Olbia", anchors: []}
+  - {id: hellenistic.tyras, name: 提拉斯, zhou: 黑海北岸, seat: "Tyras", anchors: ["Noviodunum", "多瑙河北岸河口"], radius: 0.6}
+  - {id: hellenistic.olbia-pontica, name: 奧爾比亞, zhou: 黑海北岸, seat: "Olbia", anchors: [], radius: 0.6}
   - {id: hellenistic.chersonesus, name: 克索尼索斯, zhou: 黑海北岸, seat: "Chersonesus", anchors: ["Kerkinitis"]}
   - {id: hellenistic.bosporus, name: 博斯普魯斯, zhou: 黑海北岸, seat: "Panticapaeum", anchors: ["Theodosia", "Myrmekion", "Nymphaion"]}
   - {id: hellenistic.tanais, name: 頓河口, zhou: 黑海北岸, seat: "頓河口南岸", anchors: []}
@@ -394,6 +400,140 @@ units:
   - {id: hellenistic.barca, name: 巴爾卡, zhou: 昔蘭尼加, seat: "Barca", anchors: []}
   - {id: hellenistic.berenice-cyrenaica, name: 班加西, zhou: 昔蘭尼加, seat: "Berenice", anchors: []}
 # 留白點只約束地理格子的外緣，鄰近河谷、山口與綠洲仍成格。
+  # ── 西地中海（羅馬、迦太基、伊比利、高盧南部；取自 rome 單元集）──
+  # 義大利
+  - {id: hellenistic.latium, name: 羅馬與拉丁姆, zhou: 義大利, seat: "Roma", anchors: ["Ostia", "Lanuvium", "Antium"], radius: 1.6}
+  - {id: hellenistic.praeneste, name: 東拉丁姆, zhou: 義大利, seat: "Praeneste", anchors: ["Anagnia", "Fregellae"], radius: 1.6}
+  - {id: hellenistic.tarracina, name: 南拉丁姆海岸, zhou: 義大利, seat: "Tarracina", anchors: ["Formiae"], radius: 1.6}
+  - {id: hellenistic.veii, name: 維伊, zhou: 義大利, seat: "Veii", anchors: ["Caere"], radius: 1.6}
+  - {id: hellenistic.tarquinii, name: 塔爾奎尼, zhou: 義大利, seat: "Tarquinii", anchors: ["Vulci", "Volsinii"], radius: 1.6}
+  - {id: hellenistic.clusium, name: 克魯西烏姆, zhou: 義大利, seat: "Clusium", anchors: ["Perusia", "Arretium"], radius: 1.6}
+  - {id: hellenistic.volaterrae, name: 沃拉特雷, zhou: 義大利, seat: "Volaterrae", anchors: ["Populonium", "Rusellae"], radius: 1.6}
+  - {id: hellenistic.pisae, name: 比薩, zhou: 義大利, seat: "Pisae", anchors: ["Luca", "Luna"], radius: 1.6}
+  - {id: hellenistic.florentia, name: 佛羅倫斯, zhou: 義大利, seat: "Florentia", anchors: ["Faesulae", "Pistoriae"], radius: 1.6}
+  - {id: hellenistic.umbria, name: 翁布里亞, zhou: 義大利, seat: "Spoletium", anchors: ["Iguvium", "Narnia"], radius: 1.6}
+  - {id: hellenistic.sena-gallica, name: 高盧人海岸, zhou: 義大利, seat: "Sena Gallica", anchors: ["Pisaurum"], radius: 1.6}
+  - {id: hellenistic.ariminum, name: 里米尼與拉溫納, zhou: 義大利, seat: "Ariminum", anchors: ["Ravenna", "Forum Livi"], radius: 1.6}
+  - {id: hellenistic.picenum, name: 皮凱努姆, zhou: 義大利, seat: "Asculum", anchors: ["Firmum Picenum", "Ancona"], radius: 1.6}
+  - {id: hellenistic.sabini, name: 薩賓, zhou: 義大利, seat: "Reate", anchors: ["Amiternum"], radius: 1.6}
+  - {id: hellenistic.marsi, name: 馬爾西與佩利尼, zhou: 義大利, seat: "Corfinium", anchors: ["Alba Fucens", "Teate"], radius: 1.6}
+  - {id: hellenistic.samnium, name: 薩莫奈, zhou: 義大利, seat: "Bovianum", anchors: ["Aesernia", "Larinum"], radius: 1.6}
+  - {id: hellenistic.beneventum, name: 貝內文托, zhou: 義大利, seat: "Beneventum", anchors: ["Aeclanum", "Compsa"], radius: 1.6}
+  - {id: hellenistic.capua, name: 卡普阿, zhou: 義大利, seat: "Capua", anchors: ["Teanum Sidicinum"], radius: 1.6}
+  - {id: hellenistic.neapolis, name: 那不勒斯與龐貝, zhou: 義大利, seat: "Neapolis", anchors: ["Pompeii", "Salernum"], radius: 1.6}
+  - {id: hellenistic.luceria, name: 北阿普利亞, zhou: 義大利, seat: "Luceria", anchors: ["Arpi", "Sipontum", "Teanum Apulum"], radius: 1.6}
+  - {id: hellenistic.cannae, name: 坎尼, zhou: 義大利, seat: "Cannae", anchors: ["Canusium", "Venusia", "Barium"], radius: 1.6}
+  - {id: hellenistic.tarentum, name: 塔蘭托, zhou: 義大利, seat: "Tarentum", anchors: ["Genusia"], radius: 1.6}
+  - {id: hellenistic.brundisium, name: 布林迪西, zhou: 義大利, seat: "Brundisium", anchors: ["Lupiae"], radius: 1.6}
+  - {id: hellenistic.lucania, name: 盧卡尼亞, zhou: 義大利, seat: "Grumentum", anchors: ["Potentia"], radius: 1.6}
+  - {id: hellenistic.paestum, name: 帕埃斯圖姆, zhou: 義大利, seat: "Paestum", anchors: ["Velia"], radius: 1.6}
+  - {id: hellenistic.heraclea-lucania, name: 赫拉克利亞, zhou: 義大利, seat: "Heraclea", anchors: ["Metapontum"], radius: 1.6}
+  - {id: hellenistic.thurii, name: 圖里, zhou: 義大利, seat: "Thurii", anchors: ["Consentia"], radius: 1.6}
+  - {id: hellenistic.croton, name: 克羅頓, zhou: 義大利, seat: "Croton", anchors: ["Scolacium"], radius: 1.6}
+  - {id: hellenistic.rhegium, name: 雷吉翁, zhou: 義大利, seat: "Regium", anchors: ["Locri Epizephyrii"], radius: 1.6}
+  - {id: hellenistic.bononia, name: 波隆那, zhou: 義大利, seat: "Bononia", anchors: ["Mutina"], radius: 1.6}
+  - {id: hellenistic.placentia, name: 皮亞琴察與帕爾馬, zhou: 義大利, seat: "Placentia", anchors: ["Parma"], radius: 1.6}
+  - {id: hellenistic.mediolanum, name: 米蘭, zhou: 義大利, seat: "Mediolanum", anchors: ["Ticinum", "Comum"], radius: 1.6}
+  - {id: hellenistic.cremona, name: 克雷莫納與布雷西亞, zhou: 義大利, seat: "Cremona", anchors: ["Brixia"], radius: 1.6}
+  - {id: hellenistic.verona, name: 維羅納, zhou: 義大利, seat: "Verona", anchors: ["Mantua"], radius: 1.6}
+  - {id: hellenistic.patavium, name: 帕多瓦, zhou: 義大利, seat: "Patavium", anchors: ["Altinum"], radius: 1.6}
+  - {id: hellenistic.aquileia, name: 阿奎萊亞, zhou: 義大利, seat: "Aquileia", anchors: ["Iulium Carnicum"], radius: 1.6}
+  - {id: hellenistic.histria-adriatic, name: 伊斯特里亞, zhou: 義大利, seat: "Pola", anchors: ["Tergeste"], radius: 1.6}
+  - {id: hellenistic.tridentum, name: 特倫托, zhou: 義大利, seat: "Tridentum", anchors: [], radius: 1.6}
+  - {id: hellenistic.taurini, name: 杜林, zhou: 義大利, seat: "Augusta Taurinorum", anchors: ["Segusio", "Vercellae"], radius: 1.6}
+  - {id: hellenistic.augusta-praetoria, name: 奧斯塔谷地, zhou: 義大利, seat: "Augusta Praetoria", anchors: [], radius: 1.6}
+  - {id: hellenistic.dertona, name: 托爾托納, zhou: 義大利, seat: "Dertona", anchors: ["Hasta"], radius: 1.6}
+  - {id: hellenistic.genua, name: 熱那亞, zhou: 義大利, seat: "Genua", anchors: [], radius: 1.6}
+  - {id: hellenistic.albingaunum, name: 西利古里亞, zhou: 義大利, seat: "Albingaunum", anchors: ["Albintimilium"], radius: 1.6}
+  # 西西里與諸島
+  - {id: hellenistic.syracusae, name: 敘拉古, zhou: 西西里與諸島, seat: "Syracusae", anchors: [], radius: 1.6}
+  - {id: hellenistic.messana, name: 墨西拿, zhou: 西西里與諸島, seat: "Messana", anchors: ["Tauromenium"], radius: 1.6}
+  - {id: hellenistic.catina, name: 卡塔尼亞, zhou: 西西里與諸島, seat: "Catina", anchors: ["Leontini"], radius: 1.6}
+  - {id: hellenistic.henna, name: 恩納, zhou: 西西里與諸島, seat: "Henna", anchors: ["Halaesa"], radius: 1.6}
+  - {id: hellenistic.agrigentum, name: 阿格里真托, zhou: 西西里與諸島, seat: "Agrigentum", anchors: ["Gela"], radius: 1.6}
+  - {id: hellenistic.panormus, name: 巴勒摩, zhou: 西西里與諸島, seat: "Panhormus", anchors: ["Thermae Himeraeae"], radius: 1.6}
+  - {id: hellenistic.lilybaeum, name: 利利俾, zhou: 西西里與諸島, seat: "Lilybaeum", anchors: ["Selinus", "Drepanum"], radius: 1.6}
+  - {id: hellenistic.carales, name: 南薩丁尼亞, zhou: 西西里與諸島, seat: "Carales", anchors: ["Sulci"], radius: 1.6}
+  - {id: hellenistic.tharros, name: 中薩丁尼亞, zhou: 西西里與諸島, seat: "Tharros", anchors: ["Forum Traiani"], radius: 1.6}
+  - {id: hellenistic.turris, name: 北薩丁尼亞, zhou: 西西里與諸島, seat: "Turris Libisonis", anchors: ["Olbia"], radius: 1.6}
+  - {id: hellenistic.corsica, name: 科西嘉, zhou: 西西里與諸島, seat: "Aleria", anchors: ["Mariana", "Aiacium"], radius: 1.6}
+  - {id: hellenistic.melita, name: 馬爾他, zhou: 西西里與諸島, seat: "Melita", anchors: [], radius: 1.6}
+  # 西班牙
+  - {id: hellenistic.baleares, name: 巴利亞利群島, zhou: 西班牙, seat: "Palma", anchors: ["Pollentia", "Mago", "Ebusus"], radius: 1.6}
+  - {id: hellenistic.emporiae, name: 安普利亞斯, zhou: 西班牙, seat: "Emporiae", anchors: ["Gerunda"], radius: 1.6}
+  - {id: hellenistic.barcino, name: 巴塞隆納, zhou: 西班牙, seat: "Barcino", anchors: ["Iluro", "Iesso"], radius: 1.6}
+  - {id: hellenistic.tarraco, name: 塔拉戈納, zhou: 西班牙, seat: "Tarraco", anchors: [], radius: 1.6}
+  - {id: hellenistic.ilerda, name: 萊里達, zhou: 西班牙, seat: "Ilerda", anchors: ["Osca"], radius: 1.6}
+  - {id: hellenistic.caesaraugusta, name: 薩拉戈薩, zhou: 西班牙, seat: "Caesaraugusta", anchors: ["Bilbilis"], radius: 1.6}
+  - {id: hellenistic.pompaelo, name: 潘普洛納, zhou: 西班牙, seat: "Pompelo", anchors: ["Calagurris"], radius: 1.6}
+  - {id: hellenistic.dertosa, name: 埃布羅河口, zhou: 西班牙, seat: "Dertosa", anchors: [], radius: 1.6}
+  - {id: hellenistic.saguntum, name: 薩貢托, zhou: 西班牙, seat: "Saguntum", anchors: ["Valentia"], radius: 1.6}
+  - {id: hellenistic.ilici, name: 埃爾切, zhou: 西班牙, seat: "Ilici", anchors: ["Dianium", "Saetabis"], radius: 1.6}
+  - {id: hellenistic.carthago-nova, name: 新迦太基, zhou: 西班牙, seat: "Carthago Nova", anchors: ["Eliocroca"], radius: 1.6}
+  - {id: hellenistic.salmantica, name: 薩拉曼卡, zhou: 西班牙, seat: "Salmantica", anchors: ["Ocelum Duri", "Avela"], radius: 1.6}
+  - {id: hellenistic.segovia, name: 塞哥維亞, zhou: 西班牙, seat: "Segovia", anchors: ["Complutum"], radius: 1.6}
+  - {id: hellenistic.toletum, name: 托雷多, zhou: 西班牙, seat: "Toletum", anchors: ["Consabura"], radius: 1.6}
+  - {id: hellenistic.segobriga, name: 塞哥布里加, zhou: 西班牙, seat: "Segobriga", anchors: ["Valeria", "Libisosa"], radius: 1.6}
+  - {id: hellenistic.castulo, name: 卡斯圖洛, zhou: 西班牙, seat: "Castulo", anchors: ["Oretum"], radius: 1.6}
+  - {id: hellenistic.corduba, name: 哥多華, zhou: 西班牙, seat: "Corduba", anchors: ["Sisapo", "Astigi"], radius: 1.6}
+  - {id: hellenistic.hispalis, name: 塞維亞, zhou: 西班牙, seat: "Hispalis", anchors: ["Italica"], radius: 1.6}
+  - {id: hellenistic.gades, name: 加地斯, zhou: 西班牙, seat: "Gades", anchors: ["Baelo", "Carteia"], radius: 1.6}
+  - {id: hellenistic.malaca, name: 馬拉加, zhou: 西班牙, seat: "Malaca", anchors: ["Munda", "Sexi"], radius: 1.6}
+  - {id: hellenistic.acci, name: 格拉納達, zhou: 西班牙, seat: "Acci", anchors: ["Iliberri", "Urci", "Basti"], radius: 1.6}
+  - {id: hellenistic.onoba, name: 韋爾瓦, zhou: 西班牙, seat: "Onoba Aestuaria", anchors: [], radius: 1.6}
+  - {id: hellenistic.emerita, name: 梅里達, zhou: 西班牙, seat: "Emerita Augusta", anchors: ["Metellinum"], radius: 1.6}
+  - {id: hellenistic.norba, name: 卡塞雷斯, zhou: 西班牙, seat: "Norba", anchors: ["Capera", "Turgalium"], radius: 1.6}
+  - {id: hellenistic.pax-iulia, name: 貝雅, zhou: 西班牙, seat: "Pax Iulia", anchors: ["Ebora"], radius: 1.6}
+  - {id: hellenistic.ossonoba, name: 法羅, zhou: 西班牙, seat: "Ossonoba", anchors: [], radius: 1.6}
+  # 高盧
+  - {id: hellenistic.narbo, name: 納博訥, zhou: 高盧, seat: "Narbo", anchors: ["Baeterrae", "Ruscino"], radius: 1.6}
+  - {id: hellenistic.tolosa, name: 土魯斯, zhou: 高盧, seat: "Tolosa", anchors: ["Carcaso"], radius: 1.6}
+  - {id: hellenistic.nemausus, name: 尼姆, zhou: 高盧, seat: "Nemausus", anchors: ["Alba"], radius: 1.6}
+  - {id: hellenistic.massilia, name: 馬賽, zhou: 高盧, seat: "Massalia", anchors: ["Arelate", "Aquae Sextiae"], radius: 1.6}
+  - {id: hellenistic.forum-iulii, name: 弗雷瑞斯, zhou: 高盧, seat: "Forum Iulii", anchors: ["Reii"], radius: 1.6}
+  - {id: hellenistic.alpes-maritimae, name: 濱海阿爾卑斯, zhou: 高盧, seat: "Cemenelum", anchors: ["Ebrodunum", "Dinia"], radius: 1.6}
+  - {id: hellenistic.valentia-gaul, name: 瓦朗斯, zhou: 高盧, seat: "Valentia", anchors: ["Vasio", "Dea Augusta"], radius: 1.6}
+  - {id: hellenistic.vienna, name: 維埃納, zhou: 高盧, seat: "Vienna", anchors: ["Cularo"], radius: 1.6}
+  - {id: hellenistic.genava, name: 日內瓦, zhou: 高盧, seat: "Genava", anchors: ["Aquae", "Axima"], radius: 1.6}
+  - {id: hellenistic.aquitania, name: 阿基坦, zhou: 高盧, seat: "Aquae Tarbellicae", anchors: ["Beneharnum", "Lugdunum", "Augusta Auscorum"], radius: 1.6}
+  - {id: hellenistic.vallis-poenina, name: 瓦萊, zhou: 高盧, seat: "Octodurus", anchors: ["Sedunum"], radius: 1.6}
+  # 阿爾卑斯與多瑙河
+  - {id: hellenistic.curia, name: 庫爾, zhou: 阿爾卑斯與多瑙河, seat: "Curia", anchors: ["Brigantium"], radius: 1.6}
+  - {id: hellenistic.raetia, name: 雷提亞, zhou: 阿爾卑斯與多瑙河, seat: "Augusta Vindelicum", anchors: ["Cambodunum", "Veldidena"], radius: 1.6}
+  - {id: hellenistic.noricum, name: 諾里庫姆, zhou: 阿爾卑斯與多瑙河, seat: "Virunum", anchors: ["Teurnia", "Flavia Solva"], radius: 1}
+  - {id: hellenistic.iuvavum, name: 薩爾斯堡, zhou: 阿爾卑斯與多瑙河, seat: "Iuvavum", anchors: ["Ovilava", "Lauriacum"], radius: 0.8}
+  - {id: hellenistic.emona, name: 盧比安納, zhou: 阿爾卑斯與多瑙河, seat: "Emona", anchors: ["Celeia"], radius: 1.6}
+  - {id: hellenistic.carnuntum, name: 維也納, zhou: 阿爾卑斯與多瑙河, seat: "Vindobona", anchors: ["Carnuntum"], radius: 1.6}
+  - {id: hellenistic.savaria, name: 松博特海伊, zhou: 阿爾卑斯與多瑙河, seat: "Savaria", anchors: ["Arrabona", "Poetovio"], radius: 1.6}
+  - {id: hellenistic.iader, name: 札達爾, zhou: 阿爾卑斯與多瑙河, seat: "Iader", anchors: ["Senia"], radius: 1.6}
+  - {id: hellenistic.salona, name: 薩洛納, zhou: 阿爾卑斯與多瑙河, seat: "Salona", anchors: ["Delminium"], radius: 1.6}
+  - {id: hellenistic.narona, name: 納羅納, zhou: 阿爾卑斯與多瑙河, seat: "Narona", anchors: ["Epidaurum"], radius: 1.6}
+  # 昔蘭尼加與的黎波里
+  - {id: hellenistic.syrtis, name: 大錫爾特灣, zhou: 昔蘭尼加與的黎波里, seat: "Macomades", anchors: ["Ras Lanuf"], radius: 1.6}
+  - {id: hellenistic.leptis, name: 大萊普提斯, zhou: 昔蘭尼加與的黎波里, seat: "Lepcis Magna", anchors: ["Oea"], radius: 1.6}
+  - {id: hellenistic.gheriat, name: 的黎波里邊境, zhou: 昔蘭尼加與的黎波里, seat: "Gholaia", anchors: ["Cidamus", "Gheriat"], radius: 1.6}
+  # 北非
+  - {id: hellenistic.carthago, name: 迦太基, zhou: 北非, seat: "Carthago", anchors: ["Neapolis"], radius: 1.6}
+  - {id: hellenistic.utica, name: 烏提卡, zhou: 北非, seat: "Utica", anchors: ["Hippo Diarrhytus", "Thabraca"], radius: 1.6}
+  - {id: hellenistic.hadrumetum, name: 蘇塞, zhou: 北非, seat: "Hadrumetum", anchors: ["Thysdrus"], radius: 1.6}
+  - {id: hellenistic.zama, name: 札馬, zhou: 北非, seat: "Zama", anchors: ["Sicca", "Sufetula"], radius: 1.6}
+  - {id: hellenistic.tacape, name: 加貝斯, zhou: 北非, seat: "Tacapae", anchors: ["Gigthis"], radius: 1.6}
+  - {id: hellenistic.capsa, name: 加夫薩, zhou: 北非, seat: "Capsa", anchors: ["Thelepte", "Nepte"], radius: 1.6}
+  # 努米底亞與茅利塔尼亞
+  - {id: hellenistic.hippo, name: 希波, zhou: 努米底亞與茅利塔尼亞, seat: "Hippo Regius", anchors: ["Calama"], radius: 1.6}
+  - {id: hellenistic.theveste, name: 特貝薩, zhou: 努米底亞與茅利塔尼亞, seat: "Theveste", anchors: ["Madauros"], radius: 1.6}
+  - {id: hellenistic.cirta, name: 錫爾塔, zhou: 努米底亞與茅利塔尼亞, seat: "Cirta", anchors: ["Rusicade"], radius: 1.6}
+  - {id: hellenistic.lambaesis, name: 蘭巴埃西斯, zhou: 努米底亞與茅利塔尼亞, seat: "Lambaesis", anchors: ["Vescera", "Gemellae"], radius: 1.6}
+  - {id: hellenistic.sitifis, name: 塞提夫, zhou: 努米底亞與茅利塔尼亞, seat: "Sitifis", anchors: ["Saldae"], radius: 1.6}
+  - {id: hellenistic.auzia, name: 奧齊亞, zhou: 努米底亞與茅利塔尼亞, seat: "Auzia", anchors: ["Icosium"], radius: 1.6}
+  - {id: hellenistic.caesarea-mauretania, name: 茅利塔尼亞凱撒利亞, zhou: 努米底亞與茅利塔尼亞, seat: "Caesarea", anchors: ["Cartennae", "Oppidum Novum"], radius: 1.6}
+  - {id: hellenistic.portus-magnus, name: 奧蘭, zhou: 努米底亞與茅利塔尼亞, seat: "Portus Magnus", anchors: ["Tasaccora"], radius: 1.6}
+  - {id: hellenistic.pomaria, name: 特萊姆森, zhou: 努米底亞與茅利塔尼亞, seat: "Pomaria", anchors: ["Altava"], radius: 1.6}
+  - {id: hellenistic.gaetulia, name: 蓋圖利亞高原, zhou: 努米底亞與茅利塔尼亞, seat: "Castellum Dimmidi", anchors: ["El Bayadh", "Ain Sefra"], radius: 1.6}
+  - {id: hellenistic.rusaddir, name: 梅利利亞, zhou: 努米底亞與茅利塔尼亞, seat: "Rusaddir", anchors: ["Taza"], radius: 1.6}
+  - {id: hellenistic.tingis, name: 丹吉爾, zhou: 努米底亞與茅利塔尼亞, seat: "Tingis", anchors: ["Lixus"], radius: 1.6}
+  - {id: hellenistic.volubilis, name: 沃呂比利斯, zhou: 努米底亞與茅利塔尼亞, seat: "Volubilis", anchors: ["Sala"], radius: 1.6}
+  - {id: hellenistic.atlas, name: 亞特拉斯山區, zhou: 努米底亞與茅利塔尼亞, seat: "Marrakesh", anchors: ["Mogador", "Figuig"], radius: 1.6}
 blanks:
   # 伊朗中央沙漠
   - [57.24, 34.18]

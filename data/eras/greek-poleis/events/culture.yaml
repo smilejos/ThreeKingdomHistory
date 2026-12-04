@@ -1136,3 +1136,56 @@ events:
       - 保薩尼亞斯《希臘志》 2.27.5
       - 埃皮達魯斯劇場早期建築遺構
     status: draft
+  # 羅馬與義大利
+  - id: eu.bc500-forum
+    type: building
+    title: 羅馬廣場成為公共活動中心
+    start: ~-499-01
+    place: eu.rome-forum
+    importance: 1
+    kid: 羅馬人在低地整理出廣場。人們到這裡交易、集會，也在附近的神廟參加儀式。
+    detail: 鋪地、疏排水與建築分多階段進行。以共和初期的使用情形代表，考古層無單一落成年月。
+    topics: [tech]
+    people: [羅馬市民]
+    evidence: [archaeology]
+    sources: [羅馬競技場考古公園（Parco archeologico del Colosseo）〈羅馬廣場與帕拉蒂尼山〉, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft
+  - id: eu.bc500-lapis-niger
+    type: work
+    title: 石刻留下早期拉丁文字
+    start: ~-499-01
+    place: eu.lapis-niger
+    importance: 1
+    kid: 羅馬廣場附近有一塊刻字的石頭。文字很古老，拼法和後來的拉丁文有不少差別。
+    detail: 黑石碑銘文是殘缺的祭祀規則或禁令。刻文多定於前六世紀下半至前五世紀初，取時間軸內約前500年作展示。
+    topics: [thought-arts]
+    people: [早期羅馬書寫者]
+    evidence: [inscription, archaeology]
+    sources: [羅馬競技場考古公園（Parco archeologico del Colosseo）〈黑石碑〉, 《拉丁銘文集》CIL I² 1]
+    status: draft
+  - id: eu.bc497-saturn-temple
+    type: belief
+    title: 農神廟成為祭祀與公庫據點
+    start: ~-496-01
+    place: eu.rome-forum
+    importance: 3
+    kid: 羅馬人在廣場旁供奉農神薩圖恩。後來，城裡也把公家的錢和帳冊存在這裡。
+    detail: 首座神廟傳統定年前497或前498年，現存柱廊多屬晚期重建，採約前497年。
+    topics: [thought-arts]
+    people: [羅馬祭司]
+    evidence: [record, archaeology]
+    sources: [李維《羅馬史》卷二, 羅馬競技場考古公園（Parco archeologico del Colosseo）〈薩圖恩神廟〉]
+    status: draft
+  - id: eu.bc450-greek-vases
+    type: work
+    title: 希臘彩繪陶器運到義大利
+    start: ~-449-01
+    place: eu.tarchna
+    importance: 2
+    kid: 義大利一些家庭買來雅典陶工做的彩陶。考古學家在墓裡找到這些器皿，看見當時買賣和交流的痕跡。
+    detail: 以約前五世紀中葉的貿易及隨葬情形展示。古陶器傳至不同城市的年代各異。
+    topics: [thought-arts]
+    people: [雅典陶工, 伊特拉斯坎人]
+    evidence: [archaeology]
+    sources: [大都會藝術博物館藏品圖錄《伊特拉斯坎藝術》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
+    status: draft

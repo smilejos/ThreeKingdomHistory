@@ -1,11 +1,12 @@
 # 歐洲年代線（世界地圖 → 歐洲 → 這份清單 → 各時期時間軸）。
-# 12 個時期、4 套格子（2026-12-03 使用者決定，依疊合測試）：希臘城邦、希臘化各一套，羅馬兩期共用 rome，476 年以後 8 期共用一套。
+# 12 個時期、4 套格子（2026-12-03 使用者決定，依疊合測試）：第 1 期 greece、第 2 期 hellenistic、羅馬共和晚期與羅馬帝國共用 rome，476 年以後 8 期共用 europe。
+#   2026-12-04 使用者決定：希臘與羅馬的前三期改成前後相接，同一件事只出現一次。
 #   start / end：天文紀年（-508 = 西元前 509 年）；"~" 表示約略；沒有 era 的時期顯示「製作中」
-#   依開始年份排序，所以羅馬共和排在亞歷山大之前；兩者年代重疊
+#   依開始年份排序，前後相接、不重疊
 periods:
-  - {id: eu-poleis, name: 希臘城邦, start: "~-799", end: "-337", era: greek-poleis}
-  - {id: eu-roman-republic, name: 羅馬共和, start: "~-508", end: "-26", era: rome-republic}
-  - {id: eu-hellenistic, name: 亞歷山大與希臘化時代, start: "-335", end: "-145", era: hellenistic}
+  - {id: eu-poleis, name: 希臘城邦與早期羅馬, start: "~-799", end: "-335", era: greek-poleis}
+  - {id: eu-hellenistic, name: 亞歷山大與羅馬崛起, start: "-335", end: "-145", era: hellenistic}
+  - {id: eu-roman-republic, name: 羅馬共和晚期, start: "-145", end: "-26", era: rome-republic}
   - {id: eu-roman-empire, name: 羅馬帝國, start: "-26", end: "476", era: rome-empire}
   - {id: eu-early-medieval, name: 中世紀前期, start: "476", end: "1000", era: early-medieval}
   - {id: eu-late-medieval, name: 中世紀後期, start: "1000", end: "1453", era: late-medieval}

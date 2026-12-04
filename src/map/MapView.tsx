@@ -165,9 +165,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
   const ownerKeyOf = (o: Owner | undefined) => (o === null || o === undefined ? '∅' : Array.isArray(o) ? o.slice().sort().join('+') : o);
   const factionBorder = useMemo(() => path(mesh(geo.units, unitsObj, (a, b) => {
-    if (a === b) return true;
+    // 最外圈的邊：歐洲的無主格子不畫（荒原上會出現一圈圈弧線），海岸線由陸地輪廓另外畫；臺灣的格子外圈就是海岸，照畫
+    if (a === b) return !data.meta.unowned || data.meta.unitSet === 'taiwan' || ownerKeyOf(owners.get((a as never as { properties: UnitProps }).properties.id)) !== '∅';
     return ownerKeyOf(owners.get((a as never as { properties: UnitProps }).properties.id)) !== ownerKeyOf(owners.get((b as never as { properties: UnitProps }).properties.id));
-  })) ?? '', [owners, path, geo]);
+  })) ?? '', [owners, path, geo, data.meta]);
 
   const stripes = useMemo(() => {
     const s = new Map<string, [string, string]>();

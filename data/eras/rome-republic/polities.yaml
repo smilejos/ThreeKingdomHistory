@@ -4,154 +4,32 @@ polities:
     flag: 羅
     color: '#B5483A'
     kind: court
-    active: {from: '-508-01'}
-    capitals: [{place: eu.rome, from: '-508-01', to: '-48-02'}, {place: eu.brundisium, from: '-48-02', to: '-48-03'}, {place: eu.dyrrhachium, from: '-48-03', to: '-47-08'}, {place: eu.utica, from: '-47-08', to: '-45-04'}, {place: eu.corduba, from: '-45-04', to: '-44-03'}, {place: eu.rome, from: '-44-03'}]
-    leaders: [{name: 執政官與元老院, from: '-508-01', to: '-48-01'}, {name: 龐培, title: 元老院方主將, from: '-48-01', to: '-47-09'}, {name: 元老院軍, from: '-47-09', to: '-44-03'}, {name: 凱撒, title: 獨裁官, from: '-44-03', to: '-43-03'}, {name: 羅馬, from: '-43-03', to: '-42-11'}, {name: 屋大維, title: 三頭之一, from: '-42-11', to: '-29-08'}, {name: 屋大維, from: '-29-08'}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.rome, from: '-145-12', to: '-48-02'}, {place: eu.brundisium, from: '-48-02', to: '-48-03'}, {place: eu.dyrrhachium, from: '-48-03', to: '-47-08'}, {place: eu.utica, from: '-47-08', to: '-45-04'}, {place: eu.corduba, from: '-45-04', to: '-44-03'}, {place: eu.rome, from: '-44-03'}]
+    leaders: [{name: 執政官與元老院, from: '-145-12', to: '-48-01'}, {name: 龐培, title: 元老院方主將, from: '-48-01', to: '-47-09'}, {name: 元老院軍, from: '-47-09', to: '-44-03'}, {name: 凱撒, title: 獨裁官, from: '-44-03', to: '-43-03'}, {name: 羅馬, from: '-43-03', to: '-42-11'}, {name: 屋大維, title: 三頭之一, from: '-42-11', to: '-29-08'}, {name: 屋大維, from: '-29-08'}]
     kid: 羅馬起初是一座城。它靠選出的官員處理政事，經過結盟和征戰，逐步掌管地中海許多地方。
     sources: [李維《羅馬史》, 波利比烏斯《歷史》, 阿庇安《內戰史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
     status: draft
     identities: [{from: '-48-01', name: 羅馬（龐培與元老院）, flag: 羅}, {from: '-44-03', name: 羅馬, flag: 羅}, {from: '-39-10', name: 羅馬（屋大維）, flag: 羅}, {from: '-29-08', name: 羅馬, flag: 羅}]
-  - id: eu.etruria
-    name: 伊特拉斯坎城邦
-    flag: 伊
-    color: '#99499A'
-    kind: local
-    active: {from: '-508-01', to: ~-264-01}
-    capitals: []
-    leaders: []
-    kid: 羅馬北邊有許多伊特拉斯坎城市。它們會一起祭祀，有時也聯手打仗。
-    sources: [李維《羅馬史》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
-    status: draft
   - id: eu.greek-cities
     name: 希臘城邦
     flag: 希
     color: '#93A34C'
     kind: local
-    active: {from: '-508-01', to: ~-48-10}
+    active: {from: '-145-12', to: ~-48-10}
     capitals: []
     leaders: []
     kid: 希臘人沿著海岸建立許多城市。每座城各自管理，也和遠方的城市做生意。
     sources: [希羅多德《歷史》, 斯特拉波《地理志》, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
-    status: draft
-  - id: eu.syracuse
-    name: 敘拉古
-    flag: 敘
-    color: '#D57E92'
-    kind: court
-    active: {from: '-508-01', to: ~-211-10}
-    capitals: [{place: eu.syracuse, from: '-508-01'}]
-    leaders: []
-    kid: 敘拉古是西西里的港城。有時它和迦太基交戰，有時它和羅馬結盟。
-    sources: [希羅多德《歷史》, 狄奧多羅斯《歷史叢書》, 波利比烏斯《歷史》]
-    status: draft
-  - id: eu.phoenicians
-    name: 腓尼基港城
-    flag: 腓
-    color: '#AF6050'
-    kind: local
-    active: {from: '-508-01', to: ~-236-07}
-    capitals: [{place: eu.gades, from: '-508-01'}]
-    leaders: []
-    kid: 來自地中海東岸的商人在伊比利半島南岸建立港城，船隻載著金屬、魚貨和陶器往來。
-    sources: [斯特拉波《地理志》, 理查德・塔爾伯特主編《巴林頓希臘羅馬世界地圖集》]
-    status: draft
-  - id: eu.carthage
-    name: 迦太基
-    flag: 迦
-    color: '#7A4FB0'
-    kind: court
-    active: {from: '-508-01', to: ~-145-04}
-    capitals: [{place: eu.carthage, from: '-508-01'}]
-    leaders: []
-    kid: 迦太基是北非的大港。它的船到各地做生意，也和羅馬打了三次大戰。
-    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・布匿戰爭》]
-    status: draft
-  - id: eu.persia
-    name: 阿契美尼德波斯
-    flag: 波
-    color: '#79552B'
-    kind: court
-    active: {from: '-508-01', to: ~-329-01}
-    capitals: []
-    leaders: [{name: 大流士一世, from: '-508-01', title: 國王, to: ~-485-01}, {name: 薛西斯一世, from: ~-485-01, title: 國王, to: ~-464-01}, {name: 阿契美尼德波斯, from: ~-464-01, to: ~-335-01}, {name: 大流士三世, from: ~-335-01, title: 國王}]
-    kid: 波斯國王派官員管理各地。帝國跨越許多山脈、河流和沙漠。
-    sources: [希羅多德《歷史》, 阿里安《亞歷山大遠征記》, 大都會藝術博物館《帝國之間的世界》年表]
-    status: draft
-  - id: eu.macedon
-    name: 馬其頓
-    flag: 馬
-    color: '#3F7CC4'
-    kind: court
-    active: {from: '-508-01', to: '-167-06'}
-    capitals: [{place: eu.pella, from: ~-399-01}]
-    leaders: [{name: 馬其頓, from: '-508-01', to: ~-358-01}, {name: 腓力二世, from: ~-358-01, title: 國王, to: ~-335-01}, {name: 馬其頓, from: ~-335-01, to: ~-178-01}, {name: 珀耳修斯, from: ~-178-01, title: 國王}]
-    kid: 馬其頓國王腓力二世建立強大的軍隊。後來，亞歷山大帶著這支軍隊遠征。
-    sources: [希羅多德《歷史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-    evidence: [record, archaeology]
-  - id: eu.late-egypt
-    name: 埃及本土王朝
-    flag: 埃
-    color: '#4A8C8A'
-    kind: court
-    active: {from: ~-403-01, to: ~-342-01}
-    capitals: [{place: eu.memphis, from: ~-403-01}]
-    leaders: []
-    kid: 埃及人從波斯手中奪回政權，一度又由本地的法老治理。
-    sources: [大都會藝術博物館《帝國之間的世界》年表, 阿里安《亞歷山大遠征記》]
-    status: draft
-  - id: eu.alexander
-    name: 亞歷山大的帝國
-    flag: 亞
-    color: '#B95F2B'
-    kind: court
-    active: {from: ~-335-01, to: ~-322-01}
-    capitals: [{place: eu.pella, from: ~-335-01}]
-    leaders: [{name: 亞歷山大三世, from: ~-335-01, title: 馬其頓國王}]
-    kid: 亞歷山大從馬其頓帶兵東征，征服波斯。將軍們在他死後各自掌管不同地區。
-    sources: [阿里安《亞歷山大遠征記》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.samnium
-    name: 薩莫奈同盟
-    flag: 薩
-    color: '#23889F'
-    kind: local
-    active: {from: ~-325-01, to: ~-289-01}
-    capitals: [{place: eu.bovianum, from: ~-325-01}]
-    leaders: []
-    kid: 幾支住在義大利中部山地的薩莫奈人聯手作戰。他們和羅馬爭奪附近的城市。
-    sources: [李維《羅馬史》卷八至十, 大都會藝術博物館〈羅馬共和〉與義大利半島年表]
-    status: draft
-  - id: eu.epirus
-    name: 伊庇魯斯
-    flag: 庇
-    color: '#44B286'
-    kind: court
-    active: {from: ~-329-01, to: ~-166-01}
-    capitals: [{place: eu.nicopolis-area, from: ~-329-01}]
-    leaders: [{name: 伊庇魯斯, from: ~-329-01, to: ~-296-01}, {name: 皮洛士, from: ~-296-01, title: 國王, to: ~-271-01}, {name: 伊庇魯斯, from: ~-271-01, to: ~-166-01}]
-    kid: 伊庇魯斯在希臘西北。國王皮洛士渡海到義大利，幫助塔蘭托對抗羅馬。
-    sources: [普魯塔克《希臘羅馬名人傳》〈皮洛士傳〉, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.odrysian
-    name: 奧德里西亞王國
-    flag: 奧
-    color: '#B55E74'
-    kind: court
-    active: {from: ~-479-01, to: ~-340-01}
-    capitals: []
-    leaders: [{name: 奧德里西亞王國, from: ~-479-01, to: ~-430-01}, {name: 西塔爾克斯, from: ~-430-01, title: 國王, to: ~-423-01}, {name: 奧德里西亞王國, from: ~-423-01, to: ~-382-01}, {name: 科提斯一世, from: ~-382-01, title: 國王, to: ~-358-01}, {name: 奧德里西亞王國, from: ~-358-01, to: ~-340-01}]
-    kid: 色雷斯一帶的國王靠結盟和征戰擴大勢力。國王換人時，有些城市也會改變立場。
-    sources: [希羅多德《歷史》, 狄奧多羅斯《歷史叢書》, 斯特拉波《地理志》]
     status: draft
   - id: eu.bosporus
     name: 博斯普魯斯王國
     flag: 博
     color: '#6F8FC8'
     kind: court
-    active: {from: ~-479-01}
-    capitals: [{place: eu.panticapaeum, from: ~-479-01}]
-    leaders: [{name: 博斯普魯斯王國, from: ~-479-01, to: ~-437-01}, {name: 斯巴托科斯一世, from: ~-437-01, title: 國王, to: ~-432-01}, {name: 博斯普魯斯王國, from: ~-432-01, to: ~-62-01}, {name: 法爾納克二世, title: 國王, from: ~-62-01, to: ~-46-01}, {name: 阿桑德羅斯, title: 統治者、後為國王, from: ~-46-01}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.panticapaeum, from: '-145-12'}]
+    leaders: [{name: 博斯普魯斯王國, from: '-145-12', to: ~-62-01}, {name: 法爾納克二世, title: 國王, from: ~-62-01, to: ~-46-01}, {name: 阿桑德羅斯, title: 統治者、後為國王, from: ~-46-01}]
     kid: 刻赤海峽兩岸的港城組成王國。船隻把小麥運到其他希臘城市。
     sources: [狄奧多羅斯《歷史叢書》, 斯特拉波《地理志》]
     status: draft
@@ -160,53 +38,20 @@ polities:
     flag: 埃
     color: '#3FA55B'
     kind: court
-    active: {from: ~-322-01, to: '-29-08'}
-    capitals: [{place: eu.memphis, from: ~-322-01}, {place: eu.alexandria, from: ~-304-01}]
-    leaders: [{name: 托勒密一世, from: ~-322-01, title: 總督、後為國王, to: ~-281-01}, {name: 托勒密二世, from: ~-281-01, title: 國王, to: ~-245-01}, {name: 托勒密三世, from: ~-245-01, title: 國王, to: ~-221-01}, {name: 托勒密埃及, from: ~-221-01, to: ~-50-01}, {name: 克麗奧佩脫拉七世, from: ~-50-01, title: 女王}]
+    active: {from: '-145-12', to: '-29-08'}
+    capitals: [{place: eu.alexandria, from: '-145-12'}]
+    leaders: [{name: 托勒密埃及, from: '-145-12', to: ~-50-01}, {name: 克麗奧佩脫拉七世, from: ~-50-01, title: 女王}]
     kid: 托勒密家族在埃及用法老頭銜統治。亞歷山卓的港口、圖書館和學者都很有名。
     sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表, 大都會藝術博物館《帝國之間的世界》年表]
-    status: draft
-  - id: eu.antigonids
-    name: 安提柯勢力
-    flag: 柯
-    color: '#B24F4F'
-    kind: court
-    active: {from: ~-322-01, to: ~-293-01}
-    capitals: []
-    leaders: [{name: 安提柯一世, from: ~-322-01, title: 總督、後為國王}]
-    kid: 亞歷山大死後，他的一位將軍安提柯在小亞細亞掌權。其他將軍聯手與他爭戰。
-    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.lysimachus
-    name: 利西馬科斯王國
-    flag: 利
-    color: '#7832A6'
-    kind: court
-    active: {from: ~-322-01, to: ~-280-07}
-    capitals: [{place: eu.anchialus, from: ~-322-01}]
-    leaders: [{name: 利西馬科斯, from: ~-322-01, title: 總督、後為國王}]
-    kid: 利西馬科斯分到色雷斯，後來又得到小亞細亞的部分地方。
-    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.diadochi-regency
-    name: 馬其頓攝政與總督
-    flag: 攝
-    color: '#698984'
-    kind: local
-    active: {from: ~-322-01, to: ~-300-01}
-    capitals: [{place: eu.babylon, from: ~-322-01}]
-    leaders: []
-    kid: 亞歷山大的將軍先照協議分管各地。有人後來另立王國，原先的分配也一直改變。
-    sources: [狄奧多羅斯《歷史叢書》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
   - id: eu.seleucid
     name: 塞琉古
     flag: 塞
-    color: "#DEC354"
+    color: '#DEC354'
     kind: court
-    active: {from: ~-311-01, to: ~-63-07}
-    capitals: [{place: eu.babylon, from: ~-311-01}, {place: eu.seleucia-tigris, from: ~-304-01}, {place: eu.antioch, from: ~-299-01}]
-    leaders: [{name: 塞琉古一世, from: ~-311-01, title: 總督、後為國王, to: ~-280-01}, {name: 塞琉古, from: ~-280-01, to: ~-222-01}, {name: 安條克三世, from: ~-222-01, title: 國王, to: ~-186-01}, {name: 塞琉古, from: ~-186-01, to: ~-174-01}, {name: 安條克四世, from: ~-174-01, title: 國王, to: ~-163-01}, {name: 塞琉古, from: ~-163-01, to: ~-63-07}]
+    active: {from: '-145-12', to: ~-63-07}
+    capitals: [{place: eu.antioch, from: '-145-12'}]
+    leaders: [{name: 塞琉古, from: '-145-12', to: ~-63-07}]
     kid: 塞琉古的王國從兩河流域伸向敘利亞和小亞細亞。後來一些地方改由本地國王治理。
     sources: [狄奧多羅斯《歷史叢書》, 阿庇安《羅馬史・敘利亞戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表, 大都會藝術博物館《帝國之間的世界》年表]
     status: draft
@@ -215,9 +60,9 @@ polities:
     flag: 亞
     color: '#D08A3C'
     kind: court
-    active: {from: ~-319-01}
-    capitals: [{place: eu.artaxata, from: ~-179-01}]
-    leaders: [{name: 亞美尼亞, from: ~-319-01, to: ~-188-01}, {name: 阿爾塔克西亞斯一世, from: ~-188-01, title: 國王, to: ~-159-01}, {name: 亞美尼亞, from: ~-159-01, to: ~-94-01}, {name: 提格蘭二世, from: ~-94-01, title: 國王, to: ~-54-01}, {name: 阿爾塔瓦斯德二世, from: ~-54-01, title: 國王, to: ~-33-01}, {name: 亞美尼亞, from: ~-33-01}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.artaxata, from: '-145-12'}]
+    leaders: [{name: 亞美尼亞, from: '-145-12', to: ~-94-01}, {name: 提格蘭二世, from: ~-94-01, title: 國王, to: ~-54-01}, {name: 阿爾塔瓦斯德二世, from: ~-54-01, title: 國王, to: ~-33-01}, {name: 亞美尼亞, from: ~-33-01}]
     kid: 亞美尼亞的王國在山地和河谷間。提格蘭大帝一度控制周圍許多地區。
     sources: [斯特拉波《地理志》, 阿庇安《羅馬史・米特里達梯戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -226,7 +71,7 @@ polities:
     flag: 米
     color: '#B24F9C'
     kind: court
-    active: {from: ~-322-01}
+    active: {from: '-145-12'}
     capitals: []
     leaders: []
     kid: 米底北部的總督建立了自己的王國，在山地與鄰國之間維持統治。
@@ -237,9 +82,9 @@ polities:
     flag: 本
     color: '#2E8F8F'
     kind: court
-    active: {from: ~-280-01}
-    capitals: [{place: eu.amasea, from: ~-280-01}, {place: eu.sinope, from: ~-180-01}]
-    leaders: [{name: 米特里達梯一世, from: ~-280-01, title: 國王, to: ~-265-01}, {name: 本都, from: ~-265-01, to: ~-119-01}, {name: 米特里達梯六世, from: ~-119-01, title: 國王, to: ~-62-01}, {name: 本都, from: ~-62-01, to: ~-36-01}, {name: 波勒蒙一世, from: ~-36-01, title: 國王}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.sinope, from: '-145-12'}]
+    leaders: [{name: 本都, from: '-145-12', to: ~-119-01}, {name: 米特里達梯六世, from: ~-119-01, title: 國王, to: ~-62-01}, {name: 本都, from: ~-62-01, to: ~-36-01}, {name: 波勒蒙一世, from: ~-36-01, title: 國王}]
     kid: 本都位在黑海南岸。米特里達梯六世一度控制黑海多處港口，和羅馬打了三次戰爭。
     sources: [阿庇安《羅馬史・米特里達梯戰爭》, 斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -248,9 +93,9 @@ polities:
     flag: 卡
     color: '#A57FB8'
     kind: court
-    active: {from: ~-279-01}
+    active: {from: '-145-12'}
     capitals: []
-    leaders: [{name: 卡帕多奇亞, from: ~-279-01, to: ~-254-01}, {name: 阿里阿拉特三世, from: ~-254-01, title: 國王, to: ~-219-01}, {name: 卡帕多奇亞, from: ~-219-01, to: ~-94-01}, {name: 阿里奧巴爾贊斯一世, from: ~-94-01, title: 國王, to: ~-62-01}, {name: 卡帕多奇亞, from: ~-62-01, to: ~-35-01}, {name: 阿爾刻勞斯, from: ~-35-01, title: 國王}]
+    leaders: [{name: 卡帕多奇亞, from: '-145-12', to: ~-94-01}, {name: 阿里奧巴爾贊斯一世, from: ~-94-01, title: 國王, to: ~-62-01}, {name: 卡帕多奇亞, from: ~-62-01, to: ~-35-01}, {name: 阿爾刻勞斯, from: ~-35-01, title: 國王}]
     kid: 卡帕多奇亞在小亞細亞內陸。它的統治者往來於附近各國，後來接受羅馬的支持。
     sources: [阿庇安《羅馬史・米特里達梯戰爭》, 斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -259,9 +104,9 @@ polities:
     flag: 比
     color: '#447B39'
     kind: court
-    active: {from: ~-296-01, to: ~-73-01}
-    capitals: [{place: eu.nicomedia, from: ~-263-01}]
-    leaders: [{name: 齊波伊特斯, from: ~-296-01, title: 國王, to: ~-277-01}, {name: 尼科美德一世, from: ~-277-01, title: 國王, to: ~-254-01}, {name: 比提尼亞, from: ~-254-01, to: ~-93-01}, {name: 尼科美德四世, from: ~-93-01, title: 國王}]
+    active: {from: '-145-12', to: ~-73-01}
+    capitals: [{place: eu.nicomedia, from: '-145-12'}]
+    leaders: [{name: 比提尼亞, from: '-145-12', to: ~-93-01}, {name: 尼科美德四世, from: ~-93-01, title: 國王}]
     kid: 比提尼亞的國王掌管小亞細亞西北的一些城市。最後一任國王把王國留給羅馬。
     sources: [阿庇安《羅馬史・米特里達梯戰爭》, 斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -270,9 +115,9 @@ polities:
     flag: 佩
     color: '#C0477F'
     kind: court
-    active: {from: ~-281-01, to: ~-128-01}
-    capitals: [{place: eu.pergamon, from: ~-281-01}]
-    leaders: [{name: 菲萊泰羅斯, from: ~-281-01, title: 統治者, to: ~-262-01}, {name: 佩加蒙, from: ~-262-01, to: ~-240-01}, {name: 阿塔羅斯一世, from: ~-240-01, title: 國王, to: ~-196-01}, {name: 歐邁尼斯二世, from: ~-196-01, title: 國王, to: ~-158-01}, {name: 佩加蒙, from: ~-158-01, to: ~-137-01}, {name: 阿塔羅斯三世, from: ~-137-01, title: 國王, to: ~-132-01}, {name: 阿里斯托尼庫斯, from: ~-132-01, title: 王位主張者}]
+    active: {from: '-145-12', to: ~-128-01}
+    capitals: [{place: eu.pergamon, from: '-145-12'}]
+    leaders: [{name: 佩加蒙, from: '-145-12', to: ~-137-01}, {name: 阿塔羅斯三世, from: ~-137-01, title: 國王, to: ~-132-01}, {name: 阿里斯托尼庫斯, from: ~-132-01, title: 王位主張者}]
     kid: 佩加蒙的統治者從一座山城開始，後來掌管小亞細亞西部許多城市。
     sources: [斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -281,20 +126,20 @@ polities:
     flag: 努
     color: '#44657B'
     kind: court
-    active: {from: ~-202-01, to: '-45-04'}
-    capitals: [{place: eu.cirta, from: ~-202-01}]
-    leaders: [{name: 馬西尼薩, from: ~-202-01, title: 國王, to: ~-147-01}, {name: 密西普薩, from: ~-147-01, title: 國王, to: ~-117-01}, {name: 朱古達, from: ~-117-01, title: 國王, to: ~-104-01}, {name: 努米底亞, from: ~-104-01, to: ~-87-01}, {name: 希耶姆普薩爾二世, from: ~-87-01, title: 國王, to: ~-59-01}, {name: 尤巴一世, from: ~-59-01, title: 國王}]
+    active: {from: '-145-12', to: '-45-04'}
+    capitals: [{place: eu.cirta, from: '-145-12'}]
+    leaders: [{name: 密西普薩, from: '-145-12', title: 國王, to: ~-117-01}, {name: 朱古達, from: ~-117-01, title: 國王, to: ~-104-01}, {name: 努米底亞, from: ~-104-01, to: ~-87-01}, {name: 希耶姆普薩爾二世, from: ~-87-01, title: 國王, to: ~-59-01}, {name: 尤巴一世, from: ~-59-01, title: 國王}]
     kid: 努米底亞在北非。它的騎兵曾幫過迦太基，也幫過羅馬，國王想替自己的家園爭取更大的空間。
     sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・布匿戰爭》, 撒路斯提烏斯《朱古達戰爭》]
     status: draft
   - id: eu.mauretania
     name: 茅利塔尼亞
     flag: 茅
-    color: "#A5A050"
+    color: '#A5A050'
     kind: court
-    active: {from: ~-205-01}
+    active: {from: '-145-12'}
     capitals: []
-    leaders: [{name: 布庫斯一世, from: ~-205-01, title: 國王, to: ~-79-01}, {name: 茅利塔尼亞, from: ~-79-01, to: ~-48-01}, {name: 布庫斯二世, from: ~-48-01, title: 國王, to: ~-32-01}, {name: 茅利塔尼亞, from: ~-32-01}]
+    leaders: [{name: 布庫斯一世, from: '-145-12', title: 國王, to: ~-79-01}, {name: 茅利塔尼亞, from: ~-79-01, to: ~-48-01}, {name: 布庫斯二世, from: ~-48-01, title: 國王, to: ~-32-01}, {name: 茅利塔尼亞, from: ~-32-01}]
     kid: 茅利塔尼亞在北非西部。布庫斯與羅馬合作，換得努米底亞的一部分土地。
     sources: [撒路斯提烏斯《朱古達戰爭》, 阿庇安《羅馬史・布匿戰爭》, 卡西烏斯・狄奧《羅馬史》]
     status: draft
@@ -303,9 +148,9 @@ polities:
     flag: 安
     color: '#5166A8'
     kind: court
-    active: {from: ~-140-01}
+    active: {from: '-145-12'}
     capitals: [{place: eu.seleucia-tigris, from: ~-140-01}]
-    leaders: [{name: 安息, from: ~-140-01, to: ~-170-01}, {name: 米特里達梯一世, from: ~-170-01, title: 國王, to: ~-131-01}, {name: 安息, from: ~-131-01, to: ~-56-01}, {name: 奧羅德斯二世, from: ~-56-01, title: 國王, to: ~-36-01}, {name: 弗拉特斯四世, from: ~-36-01, title: 國王}]
+    leaders: [{name: 米特里達梯一世, from: '-145-12', title: 國王, to: ~-131-01}, {name: 安息, from: ~-131-01, to: ~-56-01}, {name: 奧羅德斯二世, from: ~-56-01, title: 國王, to: ~-36-01}, {name: 弗拉特斯四世, from: ~-36-01, title: 國王}]
     kid: 安息原本在伊朗東北。後來它控制兩河流域，成為羅馬在東方的重要對手。
     sources: [大都會藝術博物館《帝國之間的世界》年表, 阿庇安《羅馬史・米特里達梯戰爭》, 普魯塔克《希臘羅馬名人傳》〈克拉蘇傳〉]
     status: draft
@@ -314,7 +159,7 @@ polities:
     flag: 諾
     color: '#5F9C6E'
     kind: court
-    active: {from: ~-169-01}
+    active: {from: '-145-12'}
     capitals: []
     leaders: []
     kid: 諾里庫姆在阿爾卑斯山東邊。當地的鐵很有名，王國和羅馬做生意。
@@ -325,30 +170,19 @@ polities:
     flag: 加
     color: '#7FA04A'
     kind: court
-    active: {from: ~-277-01}
-    capitals: [{place: eu.ancyra, from: ~-277-01}]
-    leaders: [{name: 加拉提亞, from: ~-277-01, to: ~-63-01}, {name: 戴奧塔魯斯, from: ~-63-01, title: 王、原為分區首領, to: ~-39-01}, {name: 加拉提亞, from: ~-39-01, to: ~-35-01}, {name: 阿明塔斯, from: ~-35-01, title: 國王}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.ancyra, from: '-145-12'}]
+    leaders: [{name: 加拉提亞, from: '-145-12', to: ~-63-01}, {name: 戴奧塔魯斯, from: ~-63-01, title: 王、原為分區首領, to: ~-39-01}, {name: 加拉提亞, from: ~-39-01, to: ~-35-01}, {name: 阿明塔斯, from: ~-35-01, title: 國王}]
     kid: 一些來自歐洲的凱爾特人定居在小亞細亞中部。後來這一帶出現羅馬支持的加拉提亞國王。
     sources: [斯特拉波《地理志》, 阿庇安《羅馬史・米特里達梯戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.ardiaei
-    name: 伊利里亞王國
-    flag: 伊
-    color: '#486B52'
-    kind: court
-    active: {from: ~-249-01, to: ~-167-01}
-    capitals: [{place: eu.lissus, from: ~-249-01}]
-    leaders: [{name: 阿格隆, from: ~-249-01, title: 國王, to: ~-230-01}, {name: 特烏塔, from: ~-230-01, title: 攝政王后, to: ~-227-01}, {name: 伊利里亞王國, from: ~-227-01, to: ~-180-01}, {name: 根提烏斯, from: ~-180-01, title: 國王, to: ~-167-01}]
-    kid: 亞得里亞海東岸的伊利里亞王國握有船隊和港口，也與羅馬爭奪海上通路。
-    sources: [波利比烏斯《歷史》, 阿庇安《羅馬史・伊利里亞戰爭》, 李維《羅馬史》]
     status: draft
   - id: eu.rhodes
     name: 羅德島
     flag: 德
     color: '#444F7B'
     kind: court
-    active: {from: ~-304-01, to: ~-41-01}
-    capitals: [{place: eu.rhodus, from: ~-304-01}]
+    active: {from: '-145-12', to: ~-41-01}
+    capitals: [{place: eu.rhodus, from: '-145-12'}]
     leaders: []
     kid: 羅德島靠船隊和港口與各地往來，也一度掌管小亞細亞南岸一些城市。
     sources: [波利比烏斯《歷史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
@@ -358,22 +192,11 @@ polities:
     flag: 利
     color: '#4F8FC8'
     kind: court
-    active: {from: ~-166-01}
-    capitals: [{place: eu.xanthus, from: ~-166-01}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.xanthus, from: '-145-12'}]
     leaders: []
     kid: 利西亞的好些城市共組同盟。各城派代表一起討論重要的事。
     sources: [波利比烏斯《歷史》, 斯特拉波《地理志》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
-    status: draft
-  - id: eu.macedonian-merides
-    name: 馬其頓四自治區
-    flag: 馬
-    color: '#7086B2'
-    kind: local
-    active: {from: '-167-06', to: ~-147-07}
-    capitals: [{place: eu.thessalonica, from: '-167-06'}]
-    leaders: []
-    kid: 馬其頓國王投降後，羅馬把當地分為四區，各區自行辦理一些政務，並向羅馬繳稅。
-    sources: [李維《羅馬史》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
   - id: eu.judaea
     name: 猶太王國
@@ -391,9 +214,9 @@ polities:
     flag: 索
     color: '#935936'
     kind: court
-    active: {from: ~-249-01, to: ~-82-01}
+    active: {from: '-145-12', to: ~-82-01}
     capitals: []
-    leaders: [{name: 索菲尼, from: ~-249-01, to: ~-188-01}, {name: 札里亞德里斯, from: ~-188-01, title: 國王}]
+    leaders: [{name: 札里亞德里斯, from: '-145-12', title: 國王}]
     kid: 索菲尼在亞美尼亞高地西南。這個小王國守著通往幼發拉底河的道路。
     sources: [斯特拉波《地理志》, 阿庇安《羅馬史・米特里達梯戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
     status: draft
@@ -411,11 +234,11 @@ polities:
   - id: eu.nabataea
     name: 納巴泰
     flag: 納
-    color: "#8FB83D"
+    color: '#8FB83D'
     kind: court
-    active: {from: ~-167-01}
-    capitals: [{place: eu.petra, from: ~-167-01}]
-    leaders: [{name: 阿瑞塔斯一世, from: ~-167-01, title: 國王, to: ~-149-01}, {name: 納巴泰, from: ~-149-01, to: ~-86-01}, {name: 阿瑞塔斯三世, from: ~-86-01, title: 國王, to: ~-61-01}, {name: 納巴泰, from: ~-61-01, to: ~-58-01}, {name: 馬利庫斯一世, from: ~-58-01, title: 國王, to: ~-29-01}, {name: 奧博達斯三世, from: ~-29-01, title: 國王}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.petra, from: '-145-12'}]
+    leaders: [{name: 納巴泰, from: '-145-12', to: ~-86-01}, {name: 阿瑞塔斯三世, from: ~-86-01, title: 國王, to: ~-61-01}, {name: 納巴泰, from: ~-61-01, to: ~-58-01}, {name: 馬利庫斯一世, from: ~-58-01, title: 國王, to: ~-29-01}, {name: 奧博達斯三世, from: ~-29-01, title: 國王}]
     kid: 納巴泰人用水池和水道在乾燥山區生活。他們也管理經過佩特拉的商路。
     sources: [《馬加比一書》, 狄奧多羅斯《歷史叢書》, 約瑟夫斯《猶太古史》, 大都會藝術博物館《帝國之間的世界》年表]
     status: draft
@@ -424,8 +247,8 @@ polities:
     flag: 伊
     color: '#6F9F5A'
     kind: court
-    active: {from: ~-299-01}
-    capitals: [{place: eu.mtskheta, from: ~-299-01}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.mtskheta, from: '-145-12'}]
     leaders: []
     kid: 高加索山南有一個伊比利亞王國。河谷和山口讓人可以穿越山區往來。
     sources: [斯特拉波《地理志》, 阿庇安《羅馬史・米特里達梯戰爭》, 大都會藝術博物館《佩加蒙與古代希臘化王國》年表]
@@ -446,9 +269,9 @@ polities:
     flag: 科
     color: '#4F9F7A'
     kind: court
-    active: {from: ~-162-01}
-    capitals: [{place: eu.samosata, from: ~-162-01}]
-    leaders: [{name: 托勒密（科馬基尼）, from: ~-162-01, title: 統治者, to: ~-129-01}, {name: 科馬基尼, from: ~-129-01, to: ~-69-01}, {name: 安條克一世, from: ~-69-01, title: 國王, to: ~-35-01}, {name: 科馬基尼, from: ~-35-01}]
+    active: {from: '-145-12'}
+    capitals: [{place: eu.samosata, from: '-145-12'}]
+    leaders: [{name: 托勒密（科馬基尼）, from: '-145-12', title: 統治者, to: ~-129-01}, {name: 科馬基尼, from: ~-129-01, to: ~-69-01}, {name: 安條克一世, from: ~-69-01, title: 國王, to: ~-35-01}, {name: 科馬基尼, from: ~-35-01}]
     kid: 科馬基尼在幼發拉底河上游。國王用希臘與伊朗兩地的傳統來裝飾紀念碑。
     sources: [狄奧多羅斯《歷史叢書》, 斯特拉波《地理志》, 大都會藝術博物館《帝國之間的世界》年表]
     status: draft
@@ -510,7 +333,7 @@ polities:
   - id: eu.liberators
     name: 布魯圖斯與卡西烏斯
     flag: 布
-    color: "#9B75BD"
+    color: '#9B75BD'
     kind: warlord
     active: {from: ~-42-05, to: '-41-10'}
     capitals: [{place: eu.athens, from: ~-42-05}, {place: eu.antioch, from: '-42-06', to: '-41-10'}]
@@ -532,7 +355,7 @@ polities:
   - id: eu.antony
     name: 安東尼勢力
     flag: 東
-    color: "#243A80"
+    color: '#243A80'
     kind: warlord
     active: {from: '-39-10', to: '-29-08'}
     capitals: [{place: eu.athens, from: '-39-10'}]
@@ -554,7 +377,7 @@ polities:
   - id: eu.dacia
     name: 布雷比斯塔的達契亞王國
     flag: 達
-    color: "#489E9A"
+    color: '#489E9A'
     kind: court
     active: {from: ~-81-01, to: ~-43-01}
     capitals: []
@@ -562,3 +385,14 @@ polities:
     kid: 布雷比斯塔把許多達契亞與蓋塔社群組織在一起。他死後，這個王國分成幾個地區。
     sources: [斯特拉波《地理志》, 狄奧尼索波利斯《阿科爾尼翁敕書》IGBulg I² 13]
     status: draft
+  - id: eu.paphlagonia
+    name: 帕夫拉戈尼亞
+    flag: 帕
+    color: '#5879BE'
+    kind: court
+    active: {from: '-145-12', to: ~-106-01}
+    kid: 黑海港口南面有帕夫拉戈尼亞的山谷。當地國王遭本都進攻，後來在和約中取回土地與被帶走的居民。
+    sources: [波利比烏斯《歷史》25.2, 斯特拉波《地理志》12.3.41]
+    status: draft
+    capitals: []
+    leaders: []

@@ -31,7 +31,7 @@ done
 # ETOPO 2022 15 弧秒（公有領域）：只給 map.relief_dem: 15s 的單元集（臺灣、希臘）用，15°×15° 圖塊、以左上角命名
 ETOPO15=https://www.ngdc.noaa.gov/mgg/global/relief/ETOPO2022/data/15s/15s_surface_elev_gtif
 mkdir -p raw/etopo15
-for t in N30E105 N30E120 N45E000 N45E015 N45E030; do
+for t in N30E105 N30E120 N30W015 N30E000 N30E015 N30E030 N45W015 N45E000 N45E015 N45E030 N60W015 N60E000 N60E015 N60E030; do
   [ -f raw/etopo15/$t.tif ] || curl -sfL --retry 5 --retry-delay 20 -o raw/etopo15/$t.tif "$ETOPO15/ETOPO_2022_v1_15s_${t}_surface.tif"
 done
 # 歐洲的疆界對照與古地名（只在切格子、對照版圖時用，不進版控）

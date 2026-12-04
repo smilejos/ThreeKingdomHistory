@@ -35,6 +35,8 @@ type Pt = { coord: [number, number]; conf?: string; src?: string };
 type Unit = {
   id: string; name: string; zhou: string; seat: string; anchors?: string[];
   frontier?: boolean; aliases?: { name: string; note?: string }[];
+  /** 這一格種子點的影響半徑（度），省略時用 map.seed_radius；例如孤立的殖民城市要比周圍小 */
+  radius?: number;
 };
 
 const readYaml = <T>(p: string) => yaml.load(fs.readFileSync(path.join(ROOT, p), 'utf8')) as T;
@@ -140,20 +142,20 @@ function buildUnitSet(set: string) {
   };
 
   // 1. 種子點
-  const seeds: { unit: string; coord: [number, number]; isSeat: boolean }[] = [];
+  const seeds: { unit: string; coord: [number, number]; isSeat: boolean; radius?: number }[] = [];
   const warnings: string[] = [];
   const seats: Record<string, [number, number]> = {};
   for (const u of unitsDoc.units) {
     const seat = lookup(u.zhou, u.seat);
     if (!seat) { warnings.push(`缺治所座標：${u.name} ${u.seat}`); continue; }
     seats[u.id] = seat.coord;
-    seeds.push({ unit: u.id, coord: seat.coord, isSeat: true });
+    seeds.push({ unit: u.id, coord: seat.coord, isSeat: true, radius: u.radius });
     for (const a of u.anchors ?? []) {
       const p = lookup(u.zhou, a);
       if (!p) { warnings.push(`略過屬縣（無座標）：${u.name} ${a}`); continue; }
       const d = Math.hypot((p.coord[0] - seat.coord[0]) * KX, p.coord[1] - seat.coord[1]);
       if (d > RADIUS * 4) warnings.push(`屬縣距治所過遠（${d.toFixed(1)}°），可能消歧義錯誤：${u.name} ${a}`);
-      seeds.push({ unit: u.id, coord: p.coord, isSeat: false });
+      seeds.push({ unit: u.id, coord: p.coord, isSeat: false, radius: u.radius });
     }
   }
   // 留白點（blanks:）：沙漠、荒原的種子，擋住旁邊的格子往裡長；自己不成格，只露出地色
@@ -178,7 +180,7 @@ function buildUnitSet(set: string) {
     const cell = vor.cellPolygon(i);
     if (!cell) return;
     const ring: Ring = cell.map(([x, y]) => [x / KX, y] as [number, number]);
-    const r = s.isSeat ? RADIUS * 1.1 : RADIUS;
+    const r = (s.radius ?? RADIUS) * (s.isSeat ? 1.1 : 1);
     const clipped = polygonClipping.intersection([ring], [circle(s.coord, r)]);
     const arr = byUnit.get(s.unit) ?? [];
     for (const p of clipped) arr.push(p);
