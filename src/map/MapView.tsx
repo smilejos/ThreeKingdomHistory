@@ -12,6 +12,7 @@ import { smooth, partial, toPath, type XY } from './route';
 import { isApprox } from '../lib/time';
 import { CULTURE_KEEP_MONTHS, eventIcon, isCultureLens, type Lens } from '../lib/lens';
 import { eventTopics } from '../data/schema';
+import { mapBox, type Form } from '../lib/device';
 import {
   ownershipAt, ownershipKey, capitalAt, identityAt, leaderAt, eventWindow, trackAt,
   isDeepTime, type Data, type EventC, type Owner, type PolityC } from '../lib/state';
@@ -35,7 +36,12 @@ type Props = {
   allEvents: EventC[];
   /** 主題鏡頭：文化類主題調淡底圖、縮小旗幟、事件以圖示標在地點上 */
   lens?: Lens;
+  /** 版面種類；手機版的圖示與文字縮小，並改用點的方式看說明 */
+  form?: Form;
 };
+
+/** 手機版點地圖後顯示的說明 */
+type Info = { title: string; sub?: string; text?: string };
 
 const up = (g: { properties?: unknown }) => g.properties as UnitProps;
 
@@ -44,13 +50,20 @@ const MARGIN = { top: 74, right: 24, bottom: 176, left: 24 };
 /** 因某段史事才有名的地點：第一次被事件或勢力引用之前不畫 */
 const LATE_KINDS = new Set(['battlefield', 'fort', 'hometown']);
 
-export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight, allEvents, lens = 'power' }: Props) {
+export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent, highlight, allEvents, lens = 'power', form = 'desktop' }: Props) {
+  const mobile = form !== 'desktop';
+  const [info, setInfo] = useState<Info>();
   const culture = isCultureLens(lens);
-  const svgRef = useRef<SVGSVGElement>(null);
+  /** 接收拖曳縮放的元素：電腦版是 svg，手機版是包住各層的 div */
+  const svgRef = useRef<SVGSVGElement & HTMLDivElement>(null);
   const [size, setSize] = useState({ w: window.innerWidth, h: window.innerHeight });
   const [tf, setTf] = useState<ZoomTransform>(zoomIdentity);
+  // 手機版：每一格都重畫整張向量地圖太吃力。移動中只搬動、縮放已經畫好的底圖（顯示晶片很快），停下來才重畫清楚。
+  // rest＝上次停下來時的位置，決定要標哪些文字、插哪些旗；drawn＝底圖是照哪個位置畫的。電腦版兩者都等於 tf。
+  const [restM, setRest] = useState<ZoomTransform>(zoomIdentity);
+  const [drawnM, setDrawn] = useState<ZoomTransform>(zoomIdentity);
   const [hover, setHover] = useState<{ x: number; y: number; unit: UnitProps } | null>(null);
-  const zoomRef = useRef<ZoomBehavior<SVGSVGElement, unknown>>();
+  const zoomRef = useRef<ZoomBehavior<Element, unknown>>();
   const autoMove = useRef(false);
   const archaeology = data.meta.mode === 'archaeology';
   // 上古時代（考古模式或有考古文化光暈）：遺址依 exists 自己出現；其他時代的遺址照 tier 顯示、被事件引用後才出現
@@ -80,10 +93,11 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
 
   // 投影與預設視野由單元集的 map: 設定決定（邊郡可拖曳查看）
   const { parallels, center, view: [vx0, vy0, vx1, vy1] } = data.meta.map;
+  const box = mapBox(form, size.w, size.h);
   const projection: GeoProjection = useMemo(() => geoConicEqualArea().parallels(parallels).rotate([-center, 0]).fitExtent(
-    [[MARGIN.left + 200, MARGIN.top], [size.w - MARGIN.right - 40, size.h - MARGIN.bottom]],
+    mobile ? [[box.x0, box.y0], [box.x1, box.y1]] : [[MARGIN.left + 200, MARGIN.top], [size.w - MARGIN.right - 40, size.h - MARGIN.bottom]],
     { type: 'MultiPoint', coordinates: [[vx0, vy0], [vx1, vy1], [vx0, vy1], [vx1, vy0]] } as GeoJSON.MultiPoint,
-  ), [size, parallels[0], parallels[1], center, vx0, vy0, vx1, vy1]);
+  ), [size, form, parallels[0], parallels[1], center, vx0, vy0, vx1, vy1]);
   const path = useMemo(() => geoPath(projection), [projection]);
   const relief = useMemo(() => {
     const s = projection.scale(), [tx, ty] = projection.translate(), r = geo.relief;
@@ -91,6 +105,11 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [projection, geo]);
   const P = (c: [number, number]): XY => projection(c) as XY;
   const S = (c: [number, number]): XY => { const p = P(c); return [tf.applyX(p[0]), tf.applyY(p[1])]; };
+  const rest = mobile ? restM : tf, drawn = mobile ? drawnM : tf;
+  /** 排版時的螢幕座標（文字避讓用） */
+  const SR = (c: [number, number]): XY => { const p = P(c); return [rest.applyX(p[0]), rest.applyY(p[1])]; };
+  /** 排版算好的位置 → 移動中的位置；p 是它在地圖上的錨點（投影座標） */
+  const moved = (p: XY, x: number, y: number): XY => (mobile ? [x + tf.applyX(p[0]) - rest.applyX(p[0]), y + tf.applyY(p[1]) - rest.applyY(p[1])] : [x, y]);
 
   const unitPaths = useMemo(() => unitFeatures.map((f) => ({ id: f.properties.id, props: f.properties, d: path(f) ?? '' })), [unitFeatures, path]);
   const staticPaths = useMemo(() => ({
@@ -239,38 +258,62 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   }, [activeEvents]);
 
   // ── 縮放 ──
+  const view = useRef(size); view.current = size;
+  const drawnRef = useRef(drawnM); drawnRef.current = drawnM;
   useEffect(() => {
-    const svg = select(svgRef.current!);
-    const z = d3zoom<SVGSVGElement, unknown>().scaleExtent([0.8, 9])
-      .on('zoom', (ev) => { setTf(ev.transform); if (ev.sourceEvent && !autoMove.current) onUserMove(); });
+    const el = select<Element, unknown>(svgRef.current!);
+    let settle = 0, redrawn = 0;
+    const z = d3zoom<Element, unknown>().scaleExtent([0.8, 9])
+      .on('zoom', (ev) => {
+        setTf(ev.transform);
+        if (ev.sourceEvent && !autoMove.current) { onUserMove(); setInfo(undefined); }
+        // 手機版：移到底圖沒畫到的地方，先補畫一次（不要太頻繁）
+        if (mobile && performance.now() - redrawn > 300 && !covers(drawnRef.current, ev.transform, view.current)) { redrawn = performance.now(); setDrawn(ev.transform); }
+      });
+    if (mobile) z
+      .on('start', () => window.clearTimeout(settle))
+      .on('end', (ev) => { window.clearTimeout(settle); settle = window.setTimeout(() => { setRest(ev.transform); setDrawn(ev.transform); }, 100); });
     zoomRef.current = z;
-    svg.call(z).on('dblclick.zoom', null);
-  }, []);
+    el.call(z).on('dblclick.zoom', null);
+    // 換版面時接收手勢的元素也換了，從全圖開始
+    setTf(zoomIdentity); setRest(zoomIdentity); setDrawn(zoomIdentity);
+    return () => { window.clearTimeout(settle); el.interrupt().on('.zoom', null); };
+  }, [mobile]);
+
+  // 手機版整張圖比較小，要能放得更大；手機轉向時回到全圖
+  useEffect(() => {
+    zoomRef.current!.scaleExtent([0.8, mobile ? 20 : 9]);
+    if (mobile && !follow) select<Element, unknown>(svgRef.current!).call(zoomRef.current!.transform, zoomIdentity);
+  }, [form]);
+  useEffect(() => setInfo(undefined), [mobile, focus?.id, highlight, lens]);
 
   // 鏡頭跟隨重大事件
   useEffect(() => {
     if (!follow || !zoomRef.current) return;
-    const svg = select(svgRef.current!);
+    const svg = select<Element, unknown>(svgRef.current!);
     let target = zoomIdentity;
     if (focus && focus.importance === 1) {
       const pts: XY[] = [P(placeById.get(focus.place)!.coord), ...focus.routesT.flatMap((r) => r.coords.map((c) => P(c)))];
       const xs = pts.map((p) => p[0]), ys = pts.map((p) => p[1]);
       let [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-      const minSpan = 260;
+      const minSpan = mobile ? (box.x1 - box.x0) * 0.32 : 260;
       if (x1 - x0 < minSpan) { const c = (x0 + x1) / 2; x0 = c - minSpan / 2; x1 = c + minSpan / 2; }
       if (y1 - y0 < minSpan * 0.6) { const c = (y0 + y1) / 2; y0 = c - minSpan * 0.3; y1 = c + minSpan * 0.3; }
-      const availW = size.w - MARGIN.left - 400, availH = size.h - MARGIN.top - MARGIN.bottom;
-      const k = Math.min(3.2, Math.max(1, 0.8 * Math.min(availW / (x1 - x0), availH / (y1 - y0))));
-      const cx = MARGIN.left + availW / 2, cy = MARGIN.top + availH / 2;
+      const availW = mobile ? box.x1 - box.x0 : size.w - MARGIN.left - 400;
+      const availH = mobile ? box.y1 - box.y0 : size.h - MARGIN.top - MARGIN.bottom;
+      const k = Math.min(mobile ? 4 : 3.2, Math.max(1, 0.8 * Math.min(availW / (x1 - x0), availH / (y1 - y0))));
+      const cx = (mobile ? box.x0 : MARGIN.left) + availW / 2, cy = (mobile ? box.y0 : MARGIN.top) + availH / 2;
       target = zoomIdentity.translate(cx, cy).scale(k).translate(-(x0 + x1) / 2, -(y0 + y1) / 2);
     }
     autoMove.current = true;
     svg.transition().duration(1400).ease(easeCubicInOut).call(zoomRef.current.transform, target)
       .on('end interrupt', () => { autoMove.current = false; });
-  }, [focus?.id, follow, size]);
+  }, [focus?.id, follow, size, form]);
 
-  const k = tf.k;
-  const zhouShown = showUnits && !archaeology && k < 3.2;
+  const k = rest.k;
+  const zhouShown = showUnits && !archaeology && k < (mobile ? 5 : 3.2);
+  // 手機版的圖示大小（電腦版 = 1）
+  const u = mobile ? 0.75 : 1;
   // 文化／族群名稱：大的光暈先放；族群名稱和已放的名稱或大區名重疊時，改放光暈內其他位置，
   // 都放不下就先不標（放大地圖後名稱分開，就會出現）。臺灣的族群光暈小而密，靠這個避免名稱疊在一起。
   const cultureLabels = (() => {
@@ -280,15 +323,15 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       const w = [...text].length * (size + gap) / 2;
       return [x - w, y - size, x + w, y + 5];
     };
-    const taken: Box[] = zhouShown ? zhouLabels.map(({ z, c }) => box(tf.applyX(c[0]), tf.applyY(c[1]), z, 23, 8)) : [];
+    const taken: Box[] = zhouShown ? zhouLabels.map(({ z, c }) => box(rest.applyX(c[0]), rest.applyY(c[1]), z, mobile ? 15 : 23, mobile ? 2 : 8)) : [];
     const out: { c: (typeof cultureShapes)[number]['c']; o: number; x: number; y: number }[] = [];
     const live = cultureShapes.map(({ c }) => ({ c, o: cultureFade(c) })).filter((l) => l.o > 0).sort((a, b) => b.c.rx * b.c.ry - a.c.rx * a.c.ry);
     for (const { c, o } of live) {
       const folk = c.kind === 'people';
       const spots: [number, number][] = folk ? [[0, 0], [0, 0.45], [0, -0.45], [0.45, 0], [-0.45, 0]] : [[0, 0.62]];
       for (const [fx, fy] of spots) {
-        const [x, y] = S([c.at[0] + c.rx * fx, c.at[1] + c.ry * fy]);
-        const b = folk ? box(x, y, c.name, 17, 2) : box(x, y, c.name, 22, 4);
+        const [x, y] = SR([c.at[0] + c.rx * fx, c.at[1] + c.ry * fy]);
+        const b = mobile ? box(x, y, c.name, folk ? 13 : 15, 1) : folk ? box(x, y, c.name, 17, 2) : box(x, y, c.name, 22, 4);
         if (folk && taken.some((a) => hit(a, b))) continue;
         taken.push(b); out.push({ c, o, x, y }); break;
       }
@@ -300,7 +343,31 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
   // 旗幟避讓：太近的往上疊。landOnly（歐洲）小國太多，疊起來會插到別國去，
   // 所以大國先放，放不下的小國先不插旗（放大地圖後位置分開就會出現）；正在發生的事件的參與者優先。
   const flagPos = useMemo(() => {
-    const at = (f: (typeof flags)[number]): XY => [tf.applyX(f.at[0]), tf.applyY(f.at[1])];
+    const at = (f: (typeof flags)[number]): XY => [rest.applyX(f.at[0]), rest.applyY(f.at[1])];
+    if (mobile) {
+      // 手機：大國和正在發生的事件先放，放不下的先不插旗（放大地圖就會出現）；名牌只在有空位時才寫
+      const star = new Set(activeEvents.flatMap((e) => e.sides.map((x) => x.polity)));
+      const s = u * (culture ? 0.7 : 1);
+      type B = [number, number, number, number];
+      const hit = (b: B, list: B[]) => list.some((q) => b[0] < q[2] && q[0] < b[2] && b[1] < q[3] && q[1] < b[3]);
+      const taken: B[] = [];
+      const out: ((typeof flags)[number] & { sx: number; sy: number; name?: boolean })[] = [];
+      for (const f of [...flags].sort((a, b) => Number(star.has(b.p.id)) - Number(star.has(a.p.id)) || b.count - a.count)) {
+        const [x, y] = at(f);
+        for (const [dx, dy] of [[0, 0], [0, -14], [14, -8], [-14, -8], [0, 14]]) {
+          const b: B = [x + dx - 4, y + dy - 44 * s, x + dx + 33 * s, y + dy + 6 * s];
+          if (hit(b, taken)) continue;
+          taken.push(b); out.push({ ...f, sx: x + dx, sy: y + dy }); break;
+        }
+      }
+      for (const f of out) {
+        const half = (leaderAt(f.p, t)?.name ?? identityAt(f.p, t).name).length * 6 + 5;
+        const b: B = [f.sx - half, f.sy + 7 * s, f.sx + half, f.sy + 29 * s];
+        f.name = !hit(b, taken);
+        if (f.name) taken.push(b);
+      }
+      return out;
+    }
     if (data.meta.landOnly) {
       const star = new Set(activeEvents.flatMap((e) => e.sides.map((x) => x.polity)));
       const s = culture ? 0.6 : 1;
@@ -327,12 +394,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       placed.push([x, y]);
       return { ...f, sx: x, sy: y };
     });
-  }, [flags, tf, activeEvents, culture, data]);
+  }, [flags, rest, activeEvents, culture, data, mobile]);
 
   // 標籤避讓：依重要度排序，重疊的次要標籤隱藏（圖示仍保留，除非圖示也被蓋住）
   const layout = useMemo(() => {
     type R = [number, number, number, number];
-    const rects: R[] = flagPos.map((f) => [f.sx - 6, f.sy - 44, f.sx + 34, f.sy + 30] as R);
+    const rects: R[] = flagPos.map((f) => [f.sx - 6 * u, f.sy - 44 * u, f.sx + 34 * u, f.sy + 30 * u] as R);
     const hit = (r: R) => rects.some((q) => r[0] < q[2] && r[2] > q[0] && r[1] < q[3] && r[3] > q[1]);
     const list = data.places
       .filter((p) => (placeVisible(p.tier, p.id) || (p.kind === 'site' && ancient)) && (!p.exists?.from || t >= toMonth(p.exists.from)) && (!p.exists?.to || t < toMonth(p.exists.to)))
@@ -342,10 +409,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       .sort((a, b) => a.prio - b.prio);
     const places: { p: Data['places'][number]; kind: string; x: number; y: number; sz: number; label: boolean }[] = [];
     for (const { p, kind } of list) {
-      const [x, y] = S(p.coord);
-      const sz = kind === 'capital' ? 24 : p.tier === 1 ? 20 : 16;
+      const [x, y] = SR(p.coord);
+      const sz = (kind === 'capital' ? 24 : p.tier === 1 ? 20 : 16) * u;
       const icon: R = [x - sz / 2, y - sz / 2, x + sz / 2, y + sz / 2];
-      const fs = p.tier === 1 || kind === 'capital' ? 15 : 12;
+      const fs = p.tier === 1 || kind === 'capital' ? (mobile ? 13 : 15) : 12;
       const lbl: R = [x + sz / 2 + 2, y - fs * 0.7, x + sz / 2 + 4 + p.name.length * fs, y + fs * 0.45];
       const active = activePlaceIds.has(p.id);
       if (!active && hit(icon)) continue;
@@ -354,50 +421,66 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       if (label) rects.push(lbl);
       places.push({ p, kind, x, y, sz, label });
     }
-    const units: { id: string; name: string; x: number; y: number }[] = [];
-    if (k >= 3.2 && showUnits && !fuzzy) for (const u of unitPaths) {
-      const [x, y] = S(u.props.seat);
+    const units: { id: string; name: string; seat: [number, number]; x: number; y: number }[] = [];
+    if (k >= (mobile ? 5 : 3.2) && showUnits && !fuzzy) for (const u of unitPaths) {
+      const [x, y] = SR(u.props.seat);
       const r: R = [x - u.props.name.length * 5.5, y + 12, x + u.props.name.length * 5.5, y + 26];
       if (hit(r)) continue;
       rects.push(r);
-      units.push({ id: u.id, name: u.props.name, x, y });
+      units.push({ id: u.id, name: u.props.name, seat: u.props.seat, x, y });
     }
-    return { places, units };
-  }, [tf, flagPos, activePlaceIds, data, Math.floor(t)]);
+    // 手機版：大區名和旗幟、地名重疊就先不寫
+    const zhou = zhouLabels.map(({ z, c }) => ({ z, c, x: rest.applyX(c[0]), y: rest.applyY(c[1]) })).filter(({ z, x, y }) => {
+      if (!mobile) return true;
+      const w = z.length * 8.5, r: R = [x - w, y - 14, x + w, y + 4];
+      if (hit(r)) return false;
+      rects.push(r);
+      return true;
+    });
+    return { places, units, zhou };
+  }, [rest, flagPos, activePlaceIds, data, zhouLabels, Math.floor(t)]);
+
+  // 手機版沒有滑鼠可以移上去：點勢力旗、地點、郡，在標題列下方顯示說明
+  const tell = (x: Info) => (mobile ? (e: React.MouseEvent) => { e.stopPropagation(); setInfo(x); } : undefined);
+  const tellUnit = (x: UnitProps) => {
+    const o = owners.get(x.id);
+    return tell({
+      title: x.name, sub: x.zhou,
+      text: ownerText(o, polityById, t, archaeology || (fuzzy && !data.meta.unowned), data.meta.unowned),
+    });
+  };
 
   const emperorTrack = data.tracks.find((tr) => tr.id === 'emperor');
   const emperorPlace = emperorTrack && trackAt(emperorTrack, t);
 
-  return (
-    <div className="map-wrap">
-      <svg ref={svgRef} width={size.w} height={size.h} className="map" onMouseLeave={() => setHover(null)}>
-        <Defs stripes={stripes} k={tf.k} />
-        <rect width={size.w} height={size.h} fill="url(#sea-g)" />
-
-        <g transform={tf.toString()}>
+  const dk = drawn.k, over = overscan(size);
+  // 隨地圖縮放的底圖：地形、版圖、河流、國界
+  const baseLayer = (
+        <g transform={drawn.toString()}>
           {/* 地形：海底深度 → 海紋 → 陸地高度色（以陸地輪廓裁切）*/}
           <image href={`./data/geo/${geo.set}-relief-sea.jpg`} {...relief} preserveAspectRatio="none" />
           <rect {...relief} fill="url(#waves)" />
-          <path d={staticPaths.land} fill="none" stroke={M.coastGlow} strokeOpacity={0.4} strokeWidth={8 / k} strokeLinejoin="round" />
+          <path d={staticPaths.land} fill="none" stroke={M.coastGlow} strokeOpacity={0.4} strokeWidth={8 / dk} strokeLinejoin="round" />
           <clipPath id="land-clip"><path d={staticPaths.land} /></clipPath>
           <path d={staticPaths.land} fill={M.land} />
           <image href={`./data/geo/${geo.set}-relief-land.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)" />
           {showUnits && <g filter={fuzzy ? 'url(#fuzzy-units)' : 'url(#wobble)'} opacity={unitFade}>
-            {fuzzy && <filter id="fuzzy-units" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation={3.5 / k} /></filter>}
+            {fuzzy && <filter id="fuzzy-units" x="-5%" y="-5%" width="110%" height="110%"><feGaussianBlur stdDeviation={3.5 / dk} /></filter>}
             <g className="units">
               {unitPaths.map((u) => (
                 <path key={u.id} d={u.d} fill={fillOf(owners.get(u.id))}
                   opacity={(highlight && owners.get(u.id) !== highlight ? 0.3 : fuzzy ? (u.props.frontier ? 0.4 : 0.5) : u.props.frontier ? 0.68 : 0.8) * (culture ? 0.45 : 1)}
-                  onMouseMove={(e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
+                  onClick={tellUnit(u.props)}
+                  onMouseMove={mobile ? undefined : (e) => setHover({ x: e.clientX, y: e.clientY, unit: u.props })} />
               ))}
             </g>
           </g>}
           {cultureShapes.length > 0 && (
             <g className="cultures" pointerEvents="none">
-              <filter id="culture-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10 / k} /></filter>
+              <filter id="culture-blur" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation={10 / dk} /></filter>
               {cultureShapes.map(({ c, d }) => {
                 const o = cultureFade(c);
-                return o > 0 ? <path key={c.id} d={d} fill={c.color} fillOpacity={(showUnits ? 0.22 : 0.5) * o} stroke={c.color} strokeOpacity={(showUnits ? 0.6 : 0.9) * o} strokeWidth={3 / k} strokeDasharray={`${8 / k} ${6 / k}`} filter="url(#culture-blur)" /> : null;
+                return o > 0 ? <path key={c.id} d={d} fill={c.color} fillOpacity={(showUnits ? 0.22 : 0.5) * o} stroke={c.color} strokeOpacity={(showUnits ? 0.6 : 0.9) * o} strokeWidth={3 / dk} strokeDasharray={`${8 / dk} ${6 / dk}`} filter="url(#culture-blur)" /> : null;
               })}
             </g>
           )}
@@ -407,47 +490,52 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
                 <clipPath id={`coast-${w.id}`}><path d={d} /></clipPath>
                 <image href={`./data/geo/${geo.set}-relief-sea.jpg`} {...relief} preserveAspectRatio="none" clipPath={`url(#coast-${w.id})`} />
                 <rect {...relief} fill="url(#waves)" clipPath={`url(#coast-${w.id})`} />
-                <path d={d} fill="none" stroke={M.coast} strokeWidth={1.2 / k} strokeDasharray={`${4 / k} ${3 / k}`} />
+                <path d={d} fill="none" stroke={M.coast} strokeWidth={1.2 / dk} strokeDasharray={`${4 / dk} ${3 / dk}`} />
               </g>
             ))}
           </g>}
           {/* 地形陰影：正片疊底壓在勢力顏色上，山脊起伏透出來 */}
           <image href={`./data/geo/${geo.set}-relief-shade.jpg`} {...relief} preserveAspectRatio="none" clipPath="url(#land-clip)"
-            opacity={Math.max(0.55, Math.min(1, 1.25 - k * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
+            opacity={Math.max(0.55, Math.min(1, 1.25 - dk * 0.2))} style={{ mixBlendMode: 'multiply' }} pointerEvents="none" />
           <g filter="url(#wobble)" pointerEvents="none">
-            <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / k} />
-            {showUnits && !fuzzy && <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / k} strokeDasharray={`${3 / k} ${3 / k}`} />}
-            <path d={staticPaths.lakes} fill={M.lake} stroke={M.lakeEdge} strokeWidth={0.8 / k} />
-            <path d={staticPaths.riversMinor} fill="none" stroke={M.riverMinor} strokeWidth={1.1 / k} strokeLinecap="round" strokeLinejoin="round" />
-            <path d={staticPaths.riversMajor} fill="none" stroke={M.river} strokeWidth={2.4 / k} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={staticPaths.land} fill="none" stroke={M.coast} strokeWidth={1.4 / dk} />
+            {showUnits && !fuzzy && <path d={staticPaths.unitMesh} fill="none" stroke={M.unitMesh} strokeOpacity={0.35} strokeWidth={0.8 / dk} strokeDasharray={`${3 / dk} ${3 / dk}`} />}
+            <path d={staticPaths.lakes} fill={M.lake} stroke={M.lakeEdge} strokeWidth={0.8 / dk} />
+            <path d={staticPaths.riversMinor} fill="none" stroke={M.riverMinor} strokeWidth={1.1 / dk} strokeLinecap="round" strokeLinejoin="round" />
+            <path d={staticPaths.riversMajor} fill="none" stroke={M.river} strokeWidth={2.4 / dk} strokeLinecap="round" strokeLinejoin="round" />
             {showUnits && (fuzzy
-              ? <path d={factionBorder} fill="none" stroke={M.border} strokeOpacity={0.45 * unitFade} strokeWidth={1.6 / k} strokeDasharray={`${6 / k} ${5 / k}`} strokeLinejoin="round" strokeLinecap="round" />
+              ? <path d={factionBorder} fill="none" stroke={M.border} strokeOpacity={0.45 * unitFade} strokeWidth={1.6 / dk} strokeDasharray={`${6 / dk} ${5 / dk}`} strokeLinejoin="round" strokeLinecap="round" />
               : <>
-                <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / k} strokeLinejoin="round" strokeLinecap="round" />
-                <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / k} strokeLinejoin="round" strokeLinecap="round" />
+                <path d={factionBorder} fill="none" stroke={M.border} strokeWidth={2.8 / dk} strokeLinejoin="round" strokeLinecap="round" />
+                <path d={factionBorder} fill="none" stroke={M.borderGold} strokeOpacity={0.55} strokeWidth={0.7 / dk} strokeLinejoin="round" strokeLinecap="round" />
               </>)}
           </g>
         </g>
-
+  );
+  // 螢幕座標層：文字、旗幟、路線、事件標記
+  const liveLayer = (
+    <>
         {/* ── 螢幕座標層（圖示不隨縮放變大）── */}
         <g className="decor" pointerEvents="none">
           {/* 山勢由地形圖呈現，這裡只標山名 */}
-          {data.decor.mountains.map((m) => { const [x, y] = S(m.at); return k >= 1.8 || m.big ? <text key={m.name} x={x} y={y + 4} className="lbl-mountain">{m.name}</text> : null; })}
-          {data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
+          {data.decor.mountains.map((m) => { const [x, y] = S(m.at); return k >= (mobile ? 3 : 1.8) || (m.big && !mobile) ? <text key={m.name} x={x} y={y + 4} className="lbl-mountain">{m.name}</text> : null; })}
+          {(!mobile || k >= 2) && data.decor.rivers.map((r, i) => { const [x, y] = S(r.at); return <text key={i} x={x} y={y} className="lbl-river">{r.name}</text>; })}
           {data.decor.seas.map((s) => { const [x, y] = S(s.at); return <text key={s.name} x={x} y={y} className={s.land ? 'lbl-island' : 'lbl-sea'}>{s.name}</text>; })}
           {data.decor.peoples.map((p) => { const [x, y] = S(p.at); return <text key={p.name} x={x} y={y} className="lbl-people">{p.name}</text>; })}
-          {cultureLabels.map(({ c, o, x, y }) => (
+          {cultureLabels.map(({ c, o, x: x0, y: y0 }) => { const [x, y] = moved(P(c.at), x0, y0); return (
             <text key={c.id} x={x} y={y} className={c.kind === 'people' ? 'lbl-culture lbl-folk' : 'lbl-culture'} opacity={Math.min(1, o + 0.2)} fill={shade(c.color, -0.45)}>{c.name}</text>
-          ))}
-          {zhouShown && zhouLabels.map(({ z, c }) => <text key={z} x={tf.applyX(c[0])} y={tf.applyY(c[1])} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>)}
-          {layout.units.map((u) => <text key={u.id} x={u.x} y={u.y + 22} className="lbl-unit">{u.name}</text>)}
+          ); })}
+          {zhouShown && layout.zhou.map(({ z, c, x: x0, y: y0 }) => { const [x, y] = moved(c, x0, y0); return <text key={z} x={x} y={y} className="lbl-zhou" opacity={k < 1.6 ? 1 : 0.55}>{z}</text>; })}
+          {layout.units.map((u) => { const [x, y] = moved(P(u.seat), u.x, u.y); return <text key={u.id} x={x} y={y + 22} className="lbl-unit">{u.name}</text>; })}
         </g>
 
         <g className="places">
-          {layout.places.map(({ p, kind, x, y, sz, label }) => {
+          {layout.places.map(({ p, kind, x: x0, y: y0, sz, label }) => {
+            const [x, y] = moved(P(p.coord), x0, y0);
             const icon = `i-${kind}`;
             return (
-              <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${kind}`}>
+              <g key={p.id} transform={`translate(${x},${y})`} className={`place place-${kind}`}
+                onClick={p.kid && kind === p.kind ? tell({ title: p.name, text: p.kid }) : undefined}>
                 <use href={`#${icon}`} x={-sz / 2} y={-sz / 2} width={sz} height={sz} filter="url(#soft-shadow)" />
                 {label && <text x={sz / 2 + 3} y={4} className={`lbl-place tier-${p.tier}`}>{p.name}</text>}
                 {/* 都城在當上都城前，說明（例如「曹操把皇帝接來這裡」）還沒發生，不顯示 */}
@@ -475,9 +563,10 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
         </g>
 
         <g className="flags">
-          {flagPos.map(({ p, sx, sy, guest }) => (
-            <Flag key={p.id} p={p} identity={identityAt(p, t)} x={sx} y={sy} guest={guest} leader={leaderAt(p, t)?.name ?? identityAt(p, t).name} dim={!!highlight && highlight !== p.id} small={culture} />
-          ))}
+          {flagPos.map(({ p, at, sx, sy, guest, ...f }) => { const [x, y] = moved(at, sx, sy); return (
+            <Flag key={p.id} scale={mobile ? u : undefined} name={!mobile || (f as { name?: boolean }).name}
+              onClick={tell({ title: identityAt(p, t).name, sub: leaderAt(p, t)?.name, text: p.kid })} p={p} identity={identityAt(p, t)} x={x} y={y} guest={guest} leader={leaderAt(p, t)?.name ?? identityAt(p, t).name} dim={!!highlight && highlight !== p.id} small={culture} />
+          ); })}
         </g>
 
         {emperorPlace && placeById.get(emperorPlace) && (() => {
@@ -497,11 +586,12 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
           {activeEvents.filter(isFight).map((e) => {
             const pl = placeById.get(e.place); if (!pl) return null;
             const [x, y] = S(pl.coord);
-            const r = e.importance === 1 ? 17 : e.importance === 2 ? 14 : 11;
+            const r = (e.importance === 1 ? 17 : e.importance === 2 ? 14 : 11) * (mobile ? 0.9 : 1);
             const color = polityById.get(e.sides[0]?.polity ?? '')?.color ?? '#C0392B';
             const fade = Math.max(0, Math.min(1, eventWindow(e).t1 - t));
             return (
               <g key={e.id} transform={`translate(${x},${y - r - 10})`} className="event-marker" opacity={fade} onClick={() => onSelectEvent(e)}>
+                {mobile && <circle r={24} fill="transparent" />}
                 {e.importance === 1 && <circle r={r + 5} className="ring" stroke={color} />}
                 <use href="#i-swords" x={-r} y={-r} width={r * 2} height={r * 2} className="pulse" filter="url(#soft-shadow)" />
                 <title>{e.title}</title>
@@ -509,12 +599,45 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
             );
           })}
         </g>
+    </>
+  );
+  const paperLayer = (
+    <>
+      <rect width={size.w} height={size.h} filter="url(#paper)" pointerEvents="none" />
+      <rect width={size.w} height={size.h} fill="url(#vignette)" pointerEvents="none" />
+    </>
+  );
 
-        <rect width={size.w} height={size.h} filter="url(#paper)" pointerEvents="none" />
-        <rect width={size.w} height={size.h} fill="url(#vignette)" pointerEvents="none" />
-      </svg>
+  return (
+    <div className="map-wrap">
+      {mobile ? (
+        <div className="map map-stack" ref={svgRef} style={{ width: size.w, height: size.h }} onClick={() => setInfo(undefined)}>
+          <div className="map-drawn" style={{ left: -over.x, top: -over.y, transformOrigin: `${over.x}px ${over.y}px`, transform: `translate(${tf.x - drawn.x * (tf.k / drawn.k)}px,${tf.y - drawn.y * (tf.k / drawn.k)}px) scale(${tf.k / drawn.k})` }}>
+            <svg width={size.w + over.x * 2} height={size.h + over.y * 2} viewBox={`${-over.x} ${-over.y} ${size.w + over.x * 2} ${size.h + over.y * 2}`}>
+              <Defs stripes={stripes} k={dk} />
+              {baseLayer}
+            </svg>
+          </div>
+          <svg className="map-live" width={size.w} height={size.h}>{liveLayer}</svg>
+          <svg className="map-paper" width={size.w} height={size.h}>{paperLayer}</svg>
+        </div>
+      ) : (
+        <svg ref={svgRef} width={size.w} height={size.h} className="map" onMouseLeave={() => setHover(null)}>
+          <Defs stripes={stripes} k={dk} />
+          <rect width={size.w} height={size.h} fill="url(#sea-g)" />
+          {baseLayer}
+          {liveLayer}
+          {paperLayer}
+        </svg>
+      )}
 
-      {hover && (
+      {mobile && info && (
+        <div className="m-info" role="status" onClick={() => setInfo(undefined)}>
+          <b>{info.title}</b>{info.sub && info.sub !== info.title && <span>（{info.sub}）</span>}
+          {info.text && <div>{info.text}</div>}
+        </div>
+      )}
+      {!mobile && hover && (
         <div className="tooltip" style={{ left: hover.x + 14, top: hover.y + 10 }}>
           <b>{hover.unit.name}</b><span>（{hover.unit.zhou}）</span>
           <div>{ownerText(owners.get(hover.unit.id), polityById, t, archaeology || (fuzzy && !data.meta.unowned), data.meta.unowned)}</div>
@@ -522,6 +645,15 @@ export function MapView({ data, geo, t, focus, follow, onUserMove, onSelectEvent
       )}
     </div>
   );
+}
+
+/** 手機版底圖四周多畫的範圍（px）：移動時邊緣不會馬上露出空白 */
+const overscan = (size: { w: number; h: number }) => ({ x: Math.round(size.w * 0.25), y: Math.round(size.h * 0.2) });
+
+/** 照 drawn 畫好的底圖（含多畫的範圍）移到 now 之後，還能不能蓋滿整個畫面 */
+function covers(drawn: ZoomTransform, now: ZoomTransform, size: { w: number; h: number }) {
+  const r = now.k / drawn.k, o = overscan(size), dx = now.x - drawn.x * r, dy = now.y - drawn.y * r;
+  return dx - o.x * r <= 0 && dy - o.y * r <= 0 && dx + (size.w + o.x) * r >= size.w && dy + (size.h + o.y) * r >= size.h;
 }
 
 function ownerText(o: Owner | undefined, polities: Map<string, PolityC>, t: number, uncertain = false, unowned?: string) {
@@ -544,11 +676,11 @@ function clockwise(r: [number, number][]): [number, number][] {
 /** 日期字串 → 月序數（支援西元前的負數年，例如 "-1749"、"~-1299-03"） */
 const toMonth = (d: string) => { const [, y, m] = /^~?(-?\d+)(?:-(\d+))?/.exec(d)!; return Number(y) * 12 + (m ? Number(m) - 1 : 0); };
 
-function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean; small?: boolean }) {
+function Flag({ p, identity, x, y, guest, leader, dim, small, scale = 1, name = true, onClick }: { scale?: number; name?: boolean; onClick?: (e: React.MouseEvent) => void; p: PolityC; identity: ReturnType<typeof identityAt>; x: number; y: number; guest: boolean; leader: string; dim: boolean; small?: boolean }) {
   const dark = shade(p.color, -0.5);
   const two = (identity.flag?.length ?? 0) > 1;
   return (
-    <g transform={`translate(${x},${y})${small ? ' scale(0.6)' : ''}`} className={`flag ${guest ? 'guest' : ''}`} opacity={dim ? 0.35 : small ? 0.75 : 1}>
+    <g transform={`translate(${x},${y})${scale !== 1 ? ` scale(${small ? scale * 0.7 : scale})` : small ? ' scale(0.6)' : ''}`} className={`flag ${guest ? 'guest' : ''}`} onClick={onClick} opacity={dim ? 0.35 : small ? 0.75 : 1}>
       <title>{p.kid ? `${identity.name}：${p.kid}` : identity.name}</title>
       <line x1={0} y1={6} x2={0} y2={-41} stroke={M.wood} strokeWidth={3} />
       <path d="M0 -49 L2.6 -41 H-2.6 Z" fill={M.gold} stroke={M.goldDark} strokeWidth={0.8} strokeLinejoin="round" />
@@ -558,10 +690,10 @@ function Flag({ p, identity, x, y, guest, leader, dim, small }: { p: PolityC; id
         strokeDasharray={guest ? '4 3' : undefined} filter="url(#soft-shadow)" />
       <rect x={4} y={-37.5} width={22} height={23} fill="none" stroke={M.cream} strokeOpacity={0.55} strokeWidth={1} />
       <text x={15} y={two ? -21.5 : -19.5} className={`flag-char ${two ? 'two' : ''}`}>{identity.flag}</text>
-      <g transform="translate(0, 18)">
+      {name && <g transform="translate(0, 18)">
         <rect x={-leader.length * 7 - 7} y={-11} width={leader.length * 14 + 14} height={20} rx={2} fill={M.ink} fillOpacity={0.88} stroke={M.gold} strokeOpacity={0.8} strokeWidth={1} />
         <text y={4} className="flag-name">{leader}</text>
-      </g>
+      </g>}
     </g>
   );
 }

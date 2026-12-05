@@ -18,7 +18,7 @@ export function SourcesButton({ sources, region }: { sources: WorldData['sources
   const list = [...sources].sort((a, b) => rank(a) - rank(b));
   return (
     <div className="sources" ref={ref}>
-      <button className="sources-btn" onClick={() => setOpen(!open)} aria-expanded={open} title="這個地圖用了哪些資料">ⓘ 資料來源</button>
+      <button className="sources-btn" onClick={() => setOpen(!open)} aria-expanded={open} title="這個地圖用了哪些資料">ⓘ<span className="src-text"> 資料來源</span></button>
       {open && (
         <div className="sources-panel" role="dialog" aria-label="資料來源">
           <button className="card-close" onClick={() => setOpen(false)} aria-label="關閉">×</button>

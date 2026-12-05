@@ -12,7 +12,7 @@ export function RegionPage({ region, periods, lens }: { region: Region; periods:
   const pick = (l: Lens) => { rememberLens(l); window.location.hash = href(region.id, ...(l === 'power' ? [] : [l])); };
   return (
     <div className="region-page">
-      <a className="back" href={href()}>◀ 世界地圖</a>
+      <a className="back" href={href()}>◀<span className="back-text"> 世界地圖</span></a>
       <header className="page-head">
         <h1>{region.name}</h1>
         <p>想看哪一種歷史？選好以後，點一個{region.id === 'cn' ? '朝代' : '時期'}</p>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { identityAt, type Data, type EventC } from '../lib/state';
 import { eraLabel, isApprox, monthLabel, westernLabel } from '../lib/time';
 import { EVIDENCE } from './evidence';
@@ -9,8 +9,32 @@ const TYPE_LABEL: Record<string, string> = {
   work: '作品', belief: '思想與宗教', invention: '發明與技術', building: '工程與建築', science: '天文、曆法、醫學', journey: '交流與旅行',
 };
 
-export function EventCard({ data, event, onClose }: { data: Data; event: EventC; onClose: () => void }) {
+export function EventCard({ data, event, onClose, sheet, onExpand }: {
+  data: Data; event: EventC; onClose: () => void;
+  /** 手機直放：卡片先露出標題和兩行說明，點一下或往上滑才看全文 */
+  sheet?: boolean; onExpand?: () => void;
+}) {
   const [more, setMore] = useState(false);
+  const [open, setOpen] = useState(false);
+  const cardRef = useRef<HTMLDivElement>(null);
+  const touchY = useRef<number>();
+  const swiped = useRef(false);
+  useEffect(() => { setOpen(false); cardRef.current?.scrollTo(0, 0); }, [event.id]);
+  const expand = () => { setOpen(true); onExpand?.(); };
+  const fold = () => { setOpen(false); cardRef.current?.scrollTo(0, 0); };
+  const sheetProps = sheet ? {
+    onTouchStart: (e: React.TouchEvent) => { touchY.current = e.touches[0].clientY; swiped.current = false; },
+    onTouchEnd: (e: React.TouchEvent) => {
+      if (touchY.current === undefined) return;
+      const dy = e.changedTouches[0].clientY - touchY.current;
+      touchY.current = undefined;
+      if (Math.abs(dy) < 36) return;
+      swiped.current = true;
+      // 往上滑展開；往下滑先收合，已經收合就關掉（正在捲動內文時不算）
+      if (dy < 0) { if (!open) expand(); } else if (!open) onClose(); else if ((cardRef.current?.scrollTop ?? 0) <= 0) fold();
+    },
+    onClick: () => { if (!open && !swiped.current) expand(); swiped.current = false; },
+  } : {};
   const polity = new Map(data.polities.map((p) => [p.id, p]));
   const globalEra = eraLabel(data.eras, event.t0);
   const participants = [...new Set(event.sides.flatMap((side) => side.polity ?? []))];
@@ -32,8 +56,9 @@ export function EventCard({ data, event, onClose }: { data: Data; event: EventC;
   const isFight = event.type === 'battle' || event.type === 'siege';
 
   return (
-    <div className={`event-card imp-${event.importance}`} key={event.id}>
-      <button className="card-close" onClick={onClose} aria-label="關閉">×</button>
+    <div className={`event-card imp-${event.importance}${sheet ? (open ? ' open' : ' peek') : ''}`} key={event.id} ref={cardRef} {...sheetProps}>
+      {sheet && <button className="card-grip" onClick={(e) => { e.stopPropagation(); if (open) fold(); else expand(); }} aria-expanded={open}>{open ? '收起 ▾' : '看全文 ▴'}</button>}
+      <button className="card-close" onClick={(e) => { e.stopPropagation(); onClose(); }} aria-label="關閉">×</button>
       <div className="card-type">{TYPE_LABEL[event.type]}</div>
       <h2>{event.title}</h2>
       <div className="card-date">{approx || (event.yearOnly ? event.yearOnly === 'about' : event.start.startsWith('~')) ? '約 ' : ''}{date}</div>
