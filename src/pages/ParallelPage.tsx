@@ -34,7 +34,7 @@ export function ParallelPage({ world }: { world: WorldData }) {
     <div className="region-page parallel-page" ref={page} onScroll={update}
       onPointerMove={(e) => { if (e.pointerType === 'mouse') { pointer.current = e.clientY; update(); } }}
       onPointerLeave={() => { pointer.current = undefined; update(); }}>
-      <a className="back" href={href()}>◀ 世界地圖</a>
+      <a className="back" href={href()}>◀<span className="back-text"> 世界地圖</span></a>
       <header className="page-head">
         <h1>世界一起看</h1>
         <div className="pl-now" aria-live="polite">

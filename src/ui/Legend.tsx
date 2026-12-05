@@ -15,12 +15,16 @@ function mergeByName(list: CultureC[]) {
   return [...m.values()];
 }
 
-export function Legend({ data, t, highlight, onHighlight, only, counts, onOnly, lens = 'power' }: {
+export function Legend({ data, t, highlight, onHighlight, only, counts, onOnly, lens = 'power', mobile }: {
   data: Data; t: number; highlight?: string; onHighlight: (id?: string) => void; lens?: Lens;
   /** 只看這個勢力的事件；counts 是目前主題與事件多寡之下，各勢力有幾個事件 */
   only?: string; counts: Map<string, number>; onOnly: (id?: string) => void;
+  /** 手機版：沒有滑鼠可以移上去，點一下展開介紹，再按鈕選「只看它的事件」 */
+  mobile?: boolean;
 }) {
   const [open, setOpen] = useState(true);
+  const [info, setInfo] = useState<string>();
+  const tapInfo = (id: string) => setInfo((x) => (x === id ? undefined : id));
   const key = ownershipKey(data, t);
   const archaeology = data.meta.mode === 'archaeology';
   const tFrom = data.meta.territoryFrom;
@@ -65,6 +69,26 @@ export function Legend({ data, t, highlight, onHighlight, only, counts, onOnly, 
             const picked = only === p.id;
             const can = events > 0 || picked;
             const toggle = () => { if (can) onOnly(picked ? undefined : p.id); };
+            if (mobile) {
+              const on = info === p.id;
+              return (
+                <li key={p.id} className={`m-row${picked ? ' picked' : ''}${on ? ' on' : ''}`}>
+                  <button className="m-row-head" onClick={() => tapInfo(p.id)} aria-expanded={on}>
+                    <span className={`lg-flag ${(identity.flag?.length ?? 0) > 1 ? 'two' : ''}`} style={{ background: p.color }}>{identity.flag ?? ''}</span>
+                    <span className="lg-name">{name}</span>
+                    {p.evidence?.map((ev) => <span key={ev} className={`ev-dot ev-${ev}`}>{EVIDENCE[ev].short}</span>)}
+                    <span className="lg-n">{n ? `${Math.round(n)} ${noun}` : data.meta.unowned ? '不畫地盤' : '寄居'} {on ? '▴' : '▾'}</span>
+                  </button>
+                  {on && (
+                    <div className="m-row-info">
+                      {p.kid && <p>{p.kid}</p>}
+                      {p.attested && <p>最早的證據：{p.attested}</p>}
+                      {can ? <button onClick={toggle}>{picked ? '看回所有勢力的事件' : `只看它的 ${events} 個事件`}</button> : <small>這裡沒有它的事件</small>}
+                    </div>
+                  )}
+                </li>
+              );
+            }
             const hint = picked ? '點一下，看回所有勢力的事件' : events ? `${events} 個事件，點一下只看它的事件` : '這裡沒有它的事件';
             return (
               <li key={p.id} className={`${highlight === p.id ? 'on' : ''}${picked ? ' picked' : ''}${can ? ' can' : ''}`}
@@ -83,16 +107,16 @@ export function Legend({ data, t, highlight, onHighlight, only, counts, onOnly, 
           {groups.map((g, i) => [
             (showUnits || i > 0) && <li key={`sep-${g.label}`} className="lg-sep">{g.label}</li>,
             ...g.list.map((c) => (
-              <li key={c.id} title={c.kid}>
+              <li key={c.id} title={c.kid} className={mobile && c.kid ? 'm-tap' : undefined} onClick={mobile && c.kid ? () => tapInfo(c.id) : undefined}>
                 <span className="lg-flag lg-glow" style={{ background: c.color }} />
-                <span className="lg-name">{c.name}{c.kind !== 'people' && c.link && <small>{c.link}</small>}</span>
+                <span className="lg-name">{c.name}{c.kind !== 'people' && c.link && <small>{c.link}</small>}{mobile && info === c.id && <small className="m-kid">{c.kid}</small>}</span>
               </li>
             )),
           ])}
           {archaeology && !showUnits && !cultures.length && <li className="lg-none"><span className="lg-name">這段時間還沒有找到大型遺址</span></li>}
           {archaeology && <li className="lg-sep">我們怎麼知道？</li>}
           {archaeology && (Object.keys(EVIDENCE) as Evidence[]).map((ev) => (
-            <li key={ev} title={EVIDENCE[ev].hint}><span className={`ev ev-${ev}`}>{EVIDENCE[ev].label}</span></li>
+            <li key={ev} title={EVIDENCE[ev].hint}><span className={`ev ev-${ev}`}>{EVIDENCE[ev].label}</span>{mobile && <small className="m-kid">{EVIDENCE[ev].hint}</small>}</li>
           ))}
         </ul>
       )}

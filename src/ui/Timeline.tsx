@@ -20,10 +20,18 @@ type Props = {
   onStep: (dir: 1 | -1) => void;
   onFollow: (v: boolean) => void;
   onSelectEvent: (e: EventC) => void;
+  /** 手機版：速度與鏡頭收進選單；點橫軸時自動選最近的事件點 */
+  mobile?: boolean;
 };
 
-export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, onSpeed, onStep, onFollow, onSelectEvent }: Props) {
+/** 手機版：手指點下去離事件點多近（px）就算點到它 */
+const TAP_REACH = 22;
+/** 手機版：手指移動超過這個距離（px）才算拖曳 */
+const DRAG_FROM = 6;
+
+export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, onSpeed, onStep, onFollow, onSelectEvent, mobile }: Props) {
   const barRef = useRef<HTMLDivElement>(null);
+  const press = useRef<{ x: number; moved: boolean }>();
   const { start, end } = data.meta;
   const approx = isApprox(data.meta, t);
   const label = approx ? undefined : eraLabel(data.eras, t);
@@ -107,6 +115,36 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
     }
   }
 
+  // 手機版：事件點太小，手指點不準。點一下＝選最近的事件點，附近沒有才跳到那一年；移動手指＝拖曳
+  const tapAt = (clientX: number) => {
+    const r = barRef.current!.getBoundingClientRect(), px = clientX - r.left;
+    let best: EventC | undefined, score = Infinity;
+    for (const e of data.events) {
+      if (isCtx(e) && !ctxShown.has(e.id)) continue;
+      const d = Math.abs(scale.x(e.t0 + 0.5) * r.width - px);
+      // 一樣近的時候，重要的事件優先
+      if (d <= TAP_REACH && d + e.importance * 3 < score) { best = e; score = d + e.importance * 3; }
+    }
+    if (best) onSelectEvent(best); else seekFromEvent(clientX);
+  };
+  const barHandlers = mobile ? {
+    onPointerDown: (e: React.PointerEvent) => { barRef.current!.setPointerCapture(e.pointerId); press.current = { x: e.clientX, moved: false }; },
+    onPointerMove: (e: React.PointerEvent) => {
+      const p = press.current;
+      if (!p) return;
+      if (!p.moved && Math.abs(e.clientX - p.x) < DRAG_FROM) return;
+      if (!p.moved) { p.moved = true; setDragT(t); }
+      seekFromEvent(e.clientX);
+    },
+    onPointerUp: (e: React.PointerEvent) => { const p = press.current; press.current = undefined; if (p && !p.moved) tapAt(e.clientX); setDragT(undefined); },
+    onPointerCancel: () => { press.current = undefined; setDragT(undefined); },
+  } : {
+    onPointerDown: (e: React.PointerEvent) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); setDragT(t); seekFromEvent(e.clientX); },
+    onPointerMove: (e: React.PointerEvent) => { if (e.buttons) seekFromEvent(e.clientX); },
+    onPointerUp: () => setDragT(undefined),
+    onPointerCancel: () => setDragT(undefined),
+  };
+
   return (
     <div className="timeline">
       <div className="tl-controls">
@@ -119,22 +157,11 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
           <button className="btn-play" onClick={onToggle} title={playing ? '暫停' : '播放'}>{playing ? '❚❚' : '▶'}</button>
           <button className="btn-step" onClick={() => onStep(1)} title="下一個事件">⏭</button>
         </div>
-        <div className="tl-options">
-          <div className="seg">
-            {[[0.5, '慢'], [1, '中'], [2, '快']].map(([s, l]) => (
-              <button key={s} className={speed === s ? 'on' : ''} onClick={() => onSpeed(s as number)}>{l}</button>
-            ))}
-          </div>
-          <label className="follow"><input type="checkbox" checked={follow} onChange={(e) => onFollow(e.target.checked)} /> 鏡頭跟著事件走</label>
-        </div>
+        {!mobile && <PlayOptions speed={speed} follow={follow} onSpeed={onSpeed} onFollow={onFollow} />}
       </div>
 
       <div className="tl-track-wrap">
-        <div className="tl-bar" ref={barRef}
-          onPointerDown={(e) => { (e.target as HTMLElement).setPointerCapture(e.pointerId); setDragT(t); seekFromEvent(e.clientX); }}
-          onPointerMove={(e) => { if (e.buttons) seekFromEvent(e.clientX); }}
-          onPointerUp={() => setDragT(undefined)}
-          onPointerCancel={() => setDragT(undefined)}>
+        <div className="tl-bar" ref={barRef} {...barHandlers}>
           {split && <>
             <div className="tl-zone l" style={{ left: 0, width: `${pct(scale.f0)}%` }} />
             <div className="tl-zone r" style={{ left: `${pct(scale.f1)}%`, right: 0 }} />
@@ -159,6 +186,20 @@ export function Timeline({ data, t, playing, speed, follow, onSeek, onToggle, on
           <div className="tl-knob" style={{ left: `${pct(t)}%` }} />
         </div>
       </div>
+    </div>
+  );
+}
+
+/** 播放速度與鏡頭跟隨：電腦版在時間軸左下，手機版在 ☰ 選單 */
+export function PlayOptions({ speed, follow, onSpeed, onFollow }: Pick<Props, 'speed' | 'follow' | 'onSpeed' | 'onFollow'>) {
+  return (
+    <div className="tl-options">
+      <div className="seg">
+        {[[0.5, '慢'], [1, '中'], [2, '快']].map(([s, l]) => (
+          <button key={s} className={speed === s ? 'on' : ''} onClick={() => onSpeed(s as number)}>{l}</button>
+        ))}
+      </div>
+      <label className="follow"><input type="checkbox" checked={follow} onChange={(e) => onFollow(e.target.checked)} /> 鏡頭跟著事件走</label>
     </div>
   );
 }
